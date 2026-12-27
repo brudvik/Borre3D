@@ -8,13 +8,15 @@ What is measured, what is assumed, and all sources are listed for visitors in th
 Credits: Widerøe / National Library of Norway (public domain), ©norgeibilder.no, ©Kartverket (CC BY 4.0),
 ©OpenStreetMap contributors (ODbL), and A.B. Wilse / Norsk Folkemuseum (model for the church).
 
-**Must be cleared before the model is published:**
+**Pictures used by permission** (told by the project owner, 27 December 2026):
 
-- `church-glass.jpg` is made from pictures in a paper by Kristine Aas Frøysa, who has given permission to use them with
-  credit (told by the project owner, 27 December 2026). The credit is in the panel "Hva er ekte?" and must stay there.
-  The stained glass itself is by Sverre Pettersen (1927). He died on
-  15 March 1959, so his work is normally protected to the end of 2029. That permission is not in place.
-- Pictures from the Facebook group "Du vet du kommer fra Borre" may be used as models, by agreement with the group.
+- `church-glass.jpg` is made from pictures in a paper by Kristine Aas Frøysa, who has given permission with credit.
+- The stained glass is by Sverre Pettersen (1884–1959), and is normally protected to the end of 2029. His heirs gave
+  Frøysa permission, with credit to him, and with the right to pass it on for use in local history. Ask again before
+  any other use, such as a commercial one.
+- Pictures from the Facebook group "Du vet du kommer fra Borre" may be used, by agreement with the group.
+
+The credits are in the panel "Hva er ekte?" and must stay there.
 
 ## Church
 

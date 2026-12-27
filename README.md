@@ -65,5 +65,5 @@ Add these to the address of `index.html`:
 
 ## Rights
 
-See [sources and decisions](pilot/docs/SOURCES.md#rights) before publishing anything. Some of the pictures must be
-cleared first.
+See [sources and decisions](pilot/docs/SOURCES.md#rights) before publishing anything. Some of the
+pictures are used by permission, with conditions.
