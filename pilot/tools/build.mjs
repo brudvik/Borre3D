@@ -12,7 +12,7 @@ import { bundle } from './bundle.mjs';
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 /** Style sheets in the order they are applied. */
-const STYLES = ['base', 'hud', 'controls', 'panels', 'touch', 'responsive'];
+const STYLES = ['base', 'hud', 'controls', 'panels', 'contribute', 'touch', 'responsive', 'phone'];
 
 /** Data files, by the name they have in the `DATA` object. */
 const DATA_FILES = ['scene', 'buildings', 'register', 'facades', 'places'];
@@ -65,6 +65,7 @@ export function buildPage() {
   ].join('\n');
   return text('src/page/index.html')
     .replace('<!-- build:about -->', () => text('src/page/about.html'))
+    .replace('<!-- build:contribute -->', () => text('src/page/contribute.html'))
     .replace('<!-- build:styles -->', () => `<style>\n${styles}</style>`)
     .replace('<!-- build:scripts -->', () => scripts);
 }

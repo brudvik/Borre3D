@@ -81,6 +81,10 @@ export function initToolbar() {
     o.hidden = !o.hidden;
     byId('about-button').setAttribute('aria-expanded', !o.hidden);
   };
+  byId('time-button').onclick = () => {
+    const open = document.querySelector('nav').classList.toggle('time-open');
+    byId('time-button').setAttribute('aria-expanded', open);
+  };
   addEventListener('resize', resizeView);
   byId('time-slider').oninput = () => {
     state.timeRunning = false;

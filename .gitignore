@@ -12,3 +12,6 @@ node_modules/
 
 # Large intermediate files used by the data pipeline
 /pilot/work/
+
+# The finished site, made by npm run site
+/artifacts/

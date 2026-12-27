@@ -5,9 +5,13 @@ maps, lidar data, drawings and local knowledge. The text in the model is Norwegi
 
 `pilot/index.html` is the whole model in one file. It needs no server and no network. It is generated, and not in git.
 
+Served by the [API](backend/README.md), the model also gets a form where visitors can send in pictures and information.
+The form is hidden when there is no server.
+
 ## Commands
 
-Node 20 or later is enough. There are no packages to install.
+Node 20 or later is enough for the model. The API needs .NET 10, and the admin needs `npm install --prefix admin`. The
+tests of the API and the site need Docker, and Node 22.
 
 | Command | What it does |
 | --- | --- |
@@ -15,6 +19,10 @@ Node 20 or later is enough. There are no packages to install.
 | `npm test` | quick tests: code rules, bundler and data |
 | `npm run test:browser` | opens the model in headless Chrome and uses it (about two minutes) |
 | `npm run test:browser -- hud houses` | only some of the scenarios in `pilot/tests/browser/scenarios` |
+| `npm run site` | makes the finished site in `artifacts/site`: model, API and admin |
+| `npm run test:backend` | the API against MySQL 5.7 and 8.4 in Docker |
+| `npm run test:admin` | unit tests of the admin |
+| `npm run test:site` | the finished site in Chrome: setup with a passkey, sending in from a phone, reading it |
 | `npm run prepare` | turns on the git hook that runs `npm test` before every commit (once per clone) |
 
 ## Folders
@@ -28,13 +36,15 @@ Node 20 or later is enough. There are no packages to install.
 | `pilot/tools` | the build script and a small bundler |
 | `pilot/pipeline` | Python scripts that measure the photos and maps, and write `pilot/data` |
 | `pilot/tests` | unit tests and browser tests |
+| `backend` | [the API](backend/README.md): .NET 10, MySQL and CQRS |
+| `admin` | the admin: Angular |
 | `research` | catalogues of the collected material; the pictures themselves are not in git |
 
 ## Code rules
 
 `npm test` fails if any of these are broken, and the git hook stops the commit:
 
-- No file is longer than 300 lines, and no line is longer than 120 characters.
+- No file is longer than 300 lines, and no line is longer than 120 characters (140 in C#).
 - Every file says at the top what it is for. Every top-level name in the model has a comment.
 - Names and comments are in English. Text for the visitor is Norwegian.
 - No circular imports, no unused modules, and no top-level name used twice.

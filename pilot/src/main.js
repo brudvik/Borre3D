@@ -1,9 +1,10 @@
 /**
  * @file Start-up: builds the world, opens the address the visitor asked for, and starts drawing.
  */
+import { canContribute, initContribute } from './contribute/contribute.js';
 import { byId } from './core/helpers.js';
 import { obstacles } from './core/meshes.js';
-import { isMobile, renderer, scene } from './core/stage.js';
+import { isMobile, renderer, scene, view } from './core/stage.js';
 import { state } from './core/state.js';
 import { groundHeight } from './core/terrain.js';
 import { goToHouse, initHousePicking, selectHouse } from './hud/house-card.js';
@@ -68,6 +69,27 @@ function standAt(x, y, direction, pitch = 0) {
   state.pitch = (pitch * Math.PI) / 180;
 }
 
+/**
+ * Refreshes a card that was opened before the server had answered, so that it gets the button for sending in.
+ */
+function refreshCard() {
+  const card = byId('house-card');
+  if (canContribute && !card.hidden) selectHouse(findHouse(card.dataset.house));
+}
+
+/**
+ * Explains what happened if the browser takes the graphics memory back, which phones do when they need it.
+ */
+function watchGraphicsMemory() {
+  view.addEventListener('webglcontextlost', () => {
+    const box = document.createElement('div');
+    box.id = 'loading';
+    box.innerHTML = '<div>Mobilen trengte minnet til noe annet. <button>Last inn på nytt</button></div>';
+    box.querySelector('button').onclick = () => location.reload();
+    document.body.append(box);
+  });
+}
+
 /** What the browser tests may use. */
 const testApi = {
   scene,
@@ -97,6 +119,8 @@ initPlayButton();
 initHud();
 initGraphicsSwitch();
 initHousePicking();
+watchGraphicsMemory();
+initContribute().then(refreshCard);
 resizeView();
 buildWorld().then(() => {
   if (isMobile) sharedUniforms.uCloudSteps.value = 7;

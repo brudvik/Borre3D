@@ -4,7 +4,9 @@
 export default async function ({ pilot, wait, check }) {
   const find = (selector) => document.querySelector(selector);
   const box = (selector) => find(selector).getBoundingClientRect();
-  const controls = [...document.querySelectorAll('#buttons button, #play-button, #time-slider')];
+  const all = [...document.querySelectorAll('#buttons button, #play-button, #time-slider')];
+  // the buttons for time and for sending in are only there on phones and on a server
+  const controls = all.filter((control) => control.offsetWidth);
   const fits = (control) => {
     const { left, right, height } = control.getBoundingClientRect();
     return left >= 0 && right <= innerWidth && height >= 44;
@@ -12,6 +14,8 @@ export default async function ({ pilot, wait, check }) {
   check('all controls are visible and large enough', controls.every(fits), controls.length);
   const nameOf = (control) => control.getAttribute('aria-label') || control.querySelector('span').textContent;
   check('all controls have a name', controls.every(nameOf));
+
+  check('the form is hidden without a server', !find('#contribute-button').offsetWidth);
 
   find('#places-button').click();
   await wait(100);

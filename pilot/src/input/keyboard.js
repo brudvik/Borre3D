@@ -26,18 +26,22 @@ const KEY_MAP = {
   ShiftRight: 'shift',
 };
 
+/** Fields where the keys write text, and must not move the visitor. */
+const WRITING = 'input, textarea, select';
+
 /**
  * Connects the keyboard.
  */
 export function initKeyboard() {
   addEventListener('keydown', (e) => {
-    if (e.code == 'KeyF' && !e.repeat && !e.ctrlKey && !e.metaKey && e.target.tagName != 'INPUT') {
+    if (e.ctrlKey || e.metaKey || e.target.matches?.(WRITING)) return;
+    if (e.code == 'KeyF' && !e.repeat) {
       toggleFlight();
       return;
     }
     const k = KEY_MAP[e.code];
     if (e.code == 'Space' && (!state.flying || e.target.tagName == 'BUTTON')) return;
-    if (!k || e.ctrlKey || e.metaKey || e.target.tagName == 'INPUT') return;
+    if (!k) return;
     keys[state.orbiting && k == 'q' ? 'a' : state.orbiting && k == 'e' ? 'd' : k] = 1;
     if (e.code.startsWith('Arrow') || e.code == 'Space') e.preventDefault();
   });

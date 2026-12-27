@@ -1,0 +1,156 @@
+/* Phones: a low top bar, the time of day behind a button, and panels that leave room for the view. */
+nav i {
+  font-style: normal;
+}
+nav b,
+#time-button {
+  display: none;
+}
+#joystick,
+#altitude,
+#hint,
+nav {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+#places,
+#about,
+#house-card {
+  overscroll-behavior: contain;
+}
+@media (max-width: 860px), (max-height: 500px) and (pointer: coarse) {
+  #time-button {
+    display: grid;
+  }
+  nav {
+    padding: max(4px, env(safe-area-inset-top)) max(4px, env(safe-area-inset-right)) 0
+      max(4px, env(safe-area-inset-left));
+    gap: 0;
+    grid-template-areas: "title" "compass" "time";
+  }
+  nav:not(.time-open) #time-box {
+    display: none;
+  }
+  #time-box {
+    padding: 0 12px 0 6px;
+  }
+  nav.time-open {
+    padding-bottom: 4px;
+  }
+  nav.time-open #heading {
+    display: none;
+  }
+  #buttons {
+    gap: 0;
+    min-width: 0;
+  }
+  #buttons .icon {
+    flex: 1 1 auto;
+    min-width: 44px;
+    padding: 0 2px;
+  }
+  #buttons .icon i {
+    display: none;
+  }
+  #buttons .icon b {
+    display: inline;
+    font-weight: inherit;
+  }
+  #about,
+  #contribute {
+    inset: auto 0 0;
+    width: auto;
+    max-height: calc(100dvh - 72px - env(safe-area-inset-top));
+    border-radius: 14px 14px 0 0;
+    padding-bottom: max(18px, env(safe-area-inset-bottom));
+    z-index: 5;
+  }
+  #house-card {
+    max-height: 48dvh;
+    border-radius: 14px 14px 0 0;
+    padding-bottom: max(16px, env(safe-area-inset-bottom));
+  }
+  #places {
+    left: 8px;
+    width: calc(100vw - 16px);
+    max-height: calc(100dvh - var(--hud, 60px) - 20px);
+    padding: 4px 10px 12px;
+  }
+  #places h2 {
+    margin-left: 8px;
+  }
+  #places div {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  }
+  #places button {
+    padding: 0 8px;
+  }
+  #joystick {
+    left: max(18px, env(safe-area-inset-left));
+    bottom: calc(40px + env(safe-area-inset-bottom));
+  }
+  #altitude {
+    right: max(18px, env(safe-area-inset-right));
+    bottom: calc(40px + env(safe-area-inset-bottom));
+  }
+  #hint {
+    bottom: calc(176px + env(safe-area-inset-bottom));
+  }
+}
+/* A phone held sideways: everything in one row, and panels at the side instead of at the bottom. */
+@media (max-height: 500px) and (pointer: coarse) {
+  nav {
+    grid-template-columns: minmax(380px, 1.1fr) minmax(0, 1fr);
+    grid-template-areas: "title compass" "time time";
+    gap: 0 14px;
+  }
+  h1 {
+    display: none;
+  }
+  #buttons {
+    flex: 1;
+  }
+  #house-card,
+  #about,
+  #contribute {
+    inset: calc(var(--hud, 60px) + 6px) max(6px, env(safe-area-inset-right)) 6px auto;
+    width: min(400px, 52vw);
+    max-height: none;
+    border-radius: 12px;
+    padding-bottom: 16px;
+  }
+  #joystick {
+    bottom: 22px;
+  }
+  #altitude {
+    bottom: 22px;
+  }
+  #hint {
+    bottom: 12px;
+    width: auto;
+    left: 170px;
+    right: 90px;
+    transform: none;
+  }
+}
+@media (max-width: 860px) and (pointer: coarse) {
+  body:has(#house-card:not([hidden])) :is(#joystick, #hint, #altitude) {
+    bottom: calc(48dvh + 16px);
+  }
+  body:has(#house-card:not([hidden])) #hint {
+    display: none;
+  }
+}
+@media (max-height: 500px) and (pointer: coarse) {
+  body:has(:is(#house-card, #about, #contribute):not([hidden])) #heading {
+    display: none;
+  }
+  body:has(#house-card:not([hidden])) #joystick {
+    bottom: 22px;
+  }
+  body:has(#house-card:not([hidden])) #altitude {
+    right: calc(min(400px, 52vw) + 20px);
+    bottom: 22px;
+  }
+}

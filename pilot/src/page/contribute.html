@@ -1,0 +1,72 @@
+<form id="contribute-form" novalidate>
+  <button type="button" class="close" id="contribute-close" aria-label="Lukk">×</button>
+  <h2 id="contribute-title">Send inn det du vet</h2>
+  <p>Bilder, tegninger, minner eller rettinger. Alt som gjelder Borre rundt 1960, er nyttig.</p>
+  <p id="contribute-house" hidden>
+    <span></span>
+    <button type="button">Gjelder noe annet</button>
+  </p>
+  <label id="contribute-place">
+    Hvilket sted eller hus?
+    <input name="place" maxlength="160" />
+  </label>
+  <label>
+    Hva sender du?
+    <select name="kind">
+      <option value="information">En opplysning</option>
+      <option value="picture">Bilder eller filer</option>
+      <option value="memory">Et minne eller en historie</option>
+      <option value="correction">En feil i modellen</option>
+    </select>
+  </label>
+  <label>
+    Fortell
+    <textarea name="message" rows="5" maxlength="10000"></textarea>
+  </label>
+  <label id="drop-zone">
+    <b>Legg ved filer</b>
+    <span id="drop-text"></span>
+    <input type="file" id="file-field" multiple />
+  </label>
+  <ul id="file-list" aria-label="Filer som følger med" hidden></ul>
+  <label id="contribute-credit" hidden>
+    Hvem har tatt bildene, eller eier dem?
+    <input name="credit" maxlength="160" />
+  </label>
+  <label>
+    <span>
+      Navnet ditt
+      <small>valgfritt</small>
+    </span>
+    <input name="name" maxlength="160" autocomplete="name" />
+  </label>
+  <label>
+    <span>
+      E-post eller telefon
+      <small>valgfritt, hvis vi kan spørre om mer</small>
+    </span>
+    <input name="contact" maxlength="160" autocomplete="email" />
+  </label>
+  <div class="trap" aria-hidden="true">
+    <label>
+      La dette feltet stå tomt
+      <input name="website" tabindex="-1" autocomplete="off" />
+    </label>
+  </div>
+  <label class="consent">
+    <input type="checkbox" name="mayUse" value="true" />
+    <span>Jeg har lov til å dele dette, og det kan brukes i modellen og husregisteret.</span>
+  </label>
+  <p class="small">
+    Navnet ditt og kontaktinformasjonen vises ikke i modellen. Den som har tatt eller eier bildene, blir
+    kreditert. Vil du ha noe slettet senere, kan du be om det med en ny melding her.
+  </p>
+  <p id="contribute-error" role="alert" hidden></p>
+  <button id="contribute-send">Send inn</button>
+</form>
+<div id="contribute-thanks" tabindex="-1" hidden>
+  <button type="button" class="close" aria-label="Lukk">×</button>
+  <h2>Takk!</h2>
+  <p>Det du sendte, er kommet fram og blir lest. Det tar litt tid før det eventuelt synes i modellen.</p>
+  <button type="button" id="contribute-more">Send inn noe mer</button>
+</div>

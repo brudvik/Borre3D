@@ -8,6 +8,10 @@
     "build": "node pilot/tools/build.mjs",
     "test": "node --test \"pilot/tests/unit/*.test.mjs\"",
     "test:browser": "node pilot/tests/browser/run.mjs",
+    "test:backend": "dotnet test backend/Borre3D.slnx",
+    "test:admin": "npm test --prefix admin",
+    "test:site": "node pilot/tests/site/run.mjs",
+    "site": "node pilot/tools/site.mjs",
     "prepare": "git config core.hooksPath .githooks"
   },
   "engines": { "node": ">=20" }

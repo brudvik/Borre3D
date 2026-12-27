@@ -1,0 +1,191 @@
+/* The form for sending in pictures and information. */
+#contribute {
+  position: fixed;
+  right: 12px;
+  top: calc(var(--hud, 60px) + 10px);
+  z-index: 5;
+  width: min(430px, calc(100vw - 24px));
+  max-height: calc(100dvh - var(--hud, 60px) - 24px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  background: #f6f3ea;
+  border-radius: 10px;
+  box-shadow: 0 8px 32px #0004;
+  padding: 16px 18px;
+  font-size: 15px;
+}
+#contribute h2 {
+  font:
+    600 21px/1.2 Georgia,
+    serif;
+  margin: 0 44px 0 0;
+}
+#contribute p {
+  margin: 0;
+}
+#contribute form,
+#contribute-thanks {
+  display: grid;
+  gap: 14px;
+}
+#contribute-thanks {
+  outline: 0;
+}
+#contribute label {
+  display: grid;
+  gap: 4px;
+  font-weight: 600;
+}
+#contribute small,
+#contribute .small {
+  font-size: 14px;
+  font-weight: 400;
+  color: #55605a;
+}
+/* 16 px keeps phones from zooming in on the field */
+#contribute input,
+#contribute select,
+#contribute textarea {
+  width: 100%;
+  min-height: 44px;
+  padding: 9px 11px;
+  border: 1px solid #80887f;
+  border-radius: 8px;
+  background: #fff;
+  color: #1d2622;
+  font-family: inherit;
+  font-size: 16px;
+  line-height: 1.4;
+}
+#contribute textarea {
+  resize: vertical;
+}
+#contribute :is(input, select, textarea, button):focus-visible {
+  outline: 3px solid #8f2f2a;
+  outline-offset: 2px;
+}
+#contribute button {
+  border: 1px solid #80887f;
+  background: none;
+}
+#contribute button:hover {
+  background: #e9e3d3;
+}
+#contribute .close {
+  position: absolute;
+  right: 6px;
+  top: 6px;
+  width: 44px;
+  padding: 0;
+  border: 0;
+  font-size: 26px;
+}
+#contribute #contribute-send {
+  border: 0;
+  background: #8f2f2a;
+  color: #fff;
+}
+#contribute #contribute-send:hover:enabled {
+  background: #74241f;
+}
+#contribute #contribute-send:disabled {
+  opacity: 0.75;
+  cursor: default;
+}
+#contribute-house {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 8px 8px 12px;
+  border-radius: 8px;
+  background: #e9e3d3;
+}
+#contribute #drop-zone {
+  position: relative;
+  justify-items: center;
+  padding: 16px 12px;
+  border: 2px dashed #80887f;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: 400;
+}
+#drop-zone.over {
+  border-color: #8f2f2a;
+  background: #efe2d6;
+}
+#drop-zone:focus-within {
+  outline: 3px solid #8f2f2a;
+  outline-offset: 2px;
+}
+#contribute #file-field {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+#file-list {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#file-list li {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr) 44px;
+  gap: 10px;
+  align-items: center;
+}
+#file-list img,
+#file-list i {
+  width: 48px;
+  height: 48px;
+  border-radius: 6px;
+  object-fit: cover;
+  background: #ddd6c4;
+}
+#file-list i {
+  display: grid;
+  place-items: center;
+  font-family: inherit;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 600;
+}
+#file-list span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+#file-list button {
+  padding: 0;
+  border: 0;
+  font-size: 22px;
+}
+#contribute .consent {
+  grid-template-columns: 24px 1fr;
+  gap: 12px;
+  align-items: start;
+  font-weight: 400;
+}
+#contribute .consent input {
+  width: 24px;
+  height: 24px;
+  min-height: 0;
+  margin: 0;
+  accent-color: #8f2f2a;
+}
+#contribute-error {
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #f3dcd6;
+  color: #74241f;
+}
+/* Only programs that fill in every field ever see this one. */
+#contribute .trap {
+  position: absolute;
+  left: -9999px;
+}

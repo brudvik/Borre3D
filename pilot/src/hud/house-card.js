@@ -1,6 +1,7 @@
 /**
  * @file The card about a house, with a permanent number others can refer to.
  */
+import { canContribute, openContribute } from '../contribute/contribute.js';
 import { TAU, byId, escapeHtml } from '../core/helpers.js';
 import { view } from '../core/stage.js';
 import { state } from '../core/state.js';
@@ -27,6 +28,20 @@ const BASIS_TEXT = {
 const houseCard = byId('house-card');
 
 /**
+ * How to send in what one knows: with the form, or by hand when the model has no server.
+ *
+ * @param {Object} record - house from the register
+ * @returns {string} HTML
+ */
+function invitation(record) {
+  if (canContribute) return '<p><button id="card-contribute">Send inn det du vet</button></p>';
+  return `<p>
+      Send bilder, tegninger eller opplysninger sammen med nummeret <b>${record.id}</b>
+      til den du fikk modellen av. Nummeret endrer seg aldri.
+    </p>`;
+}
+
+/**
  * The content of the card. All text from the register is escaped.
  *
  * @param {Object} record - house from the register
@@ -49,10 +64,7 @@ function cardHtml(record) {
     ${record.facts.map(paragraph).join('')}
     <h3>Vet du noe om dette?</h3>
     <ul>${record.missing.map((text) => `<li>${escapeHtml(text)}</li>`).join('')}</ul>
-    <p>
-      Send bilder, tegninger eller opplysninger sammen med nummeret <b>${record.id}</b>
-      til den du fikk modellen av. Nummeret endrer seg aldri.
-    </p>
+    ${invitation(record)}
     <h3>Kilder</h3>
     <p>${record.sources.map((source) => escapeHtml(source)).join('<br>')}</p>`;
 }
@@ -71,6 +83,7 @@ export function selectHouse(record) {
   byId('about').hidden = true;
   byId('about-button').setAttribute('aria-expanded', false);
   houseCard.innerHTML = cardHtml(record);
+  houseCard.dataset.house = record.id;
   houseCard.scrollTop = 0;
   const copyText = async (b, t) => {
     let ok = true;
@@ -92,6 +105,7 @@ export function selectHouse(record) {
     selectHouse(null);
     view.focus();
   };
+  if (canContribute) byId('card-contribute').onclick = () => openContribute(record);
   byId('card-copy-id').onclick = (e) => copyText(e.target, record.id);
   byId('card-copy-link').onclick = (e) => copyText(e.target, location.href.split('#')[0] + '#' + record.id);
 }

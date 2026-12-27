@@ -2,7 +2,7 @@
 <html lang="nb">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
     <title>Kirkebakken 1960</title>
     <meta
       name="claude:search"
@@ -52,7 +52,10 @@
               <circle cx="8.6" cy="9.6" r="1.7" />
               <path d="m3.8 17.4 4.9-4.6 3.4 3.1 3.7-3.9 4.6 4.6" />
             </svg>
-            <span>Flyfoto 1960</span>
+            <span>
+              Flyfoto
+              <i>1960</i>
+            </span>
           </button>
           <button class="icon" id="about-button" aria-expanded="false" aria-controls="about">
             <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -60,7 +63,25 @@
               <path d="M9.5 9.6a2.55 2.55 0 1 1 3.7 2.3c-.8.4-1.2.9-1.2 1.8v.3" />
               <path d="M12 16.9v.1" />
             </svg>
-            <span>Hva er ekte?</span>
+            <span>
+              <i>Hva er ekte?</i>
+              <b>Om</b>
+            </span>
+          </button>
+          <button class="icon" id="time-button" aria-expanded="false" aria-controls="time-box">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="8.8" />
+              <path d="M12 6.8V12l3.4 2.2" />
+            </svg>
+            <span>Tid</span>
+          </button>
+          <button class="icon" id="contribute-button" aria-expanded="false" aria-controls="contribute" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 15.4V4.2" />
+              <path d="m7.6 8.4 4.4-4.4 4.4 4.4" />
+              <path d="M4 14.6v3.2a2.4 2.4 0 0 0 2.4 2.4h11.2a2.4 2.4 0 0 0 2.4-2.4v-3.2" />
+            </svg>
+            <span>Send inn</span>
           </button>
         </div>
       </div>
@@ -128,6 +149,9 @@
     </nav>
     <section id="about" hidden><!-- build:about --></section>
     <section id="house-card" aria-live="polite" aria-label="Om huset" hidden></section>
+    <section id="contribute" role="dialog" aria-labelledby="contribute-title" hidden>
+      <!-- build:contribute -->
+    </section>
     <div id="house-label" hidden></div>
     <div id="altitude" hidden>
       <button id="climb" aria-label="Opp">

@@ -8,8 +8,10 @@ import { fileURLToPath } from 'node:url';
 export const REPOSITORY = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../..');
 
 /** Folders that hold no code of our own: libraries, data, output and collected archive material. */
-const SKIPPED =
-  /(^|\/)(\.git|node_modules|vendor|data|work|inputs|__pycache__|0[^/]*)(\/|$)/;
+const SKIPPED = new RegExp(
+  '(^|/)(\\.git|node_modules|vendor|data|work|inputs|__pycache__|0[^/]*' +
+    '|dist|bin|obj|out-tsc|\\.angular|Migrations|App_Data)(/|$)',
+);
 
 /** Generated files. */
 const GENERATED = new Set(['pilot/index.html', 'research/index.html']);
