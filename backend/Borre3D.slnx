@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Borre3D.Domain/Borre3D.Domain.csproj" />
+    <Project Path="src/Borre3D.Application/Borre3D.Application.csproj" />
+    <Project Path="src/Borre3D.Infrastructure/Borre3D.Infrastructure.csproj" />
+    <Project Path="src/Borre3D.Api/Borre3D.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Borre3D.Tests/Borre3D.Tests.csproj" />
+  </Folder>
+</Solution>

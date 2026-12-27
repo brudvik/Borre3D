@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <!-- The HTTP API. It also serves the model and the admin from wwwroot, so one site runs everything. -->
+  <ItemGroup>
+    <ProjectReference Include="..\Borre3D.Infrastructure\Borre3D.Infrastructure.csproj" />
+    <PackageReference Include="Fido2" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="Borre3D.Tests" />
+    <!-- Never publish local data: database settings, keys and files from visitors. -->
+    <Content Remove="App_Data\**" />
+    <None Remove="App_Data\**" />
+  </ItemGroup>
+</Project>

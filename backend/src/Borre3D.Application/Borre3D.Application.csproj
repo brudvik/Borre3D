@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Commands, queries and their handlers. Knows EF Core's DbSet, but not MySQL, files on disk or ASP.NET Core. -->
+  <ItemGroup>
+    <ProjectReference Include="..\Borre3D.Domain\Borre3D.Domain.csproj" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" />
+  </ItemGroup>
+</Project>
