@@ -10,6 +10,7 @@ import { outlineHouse, pickHouse, selectionFrame } from './house-picking.js';
 import { isFree } from '../visitor/collision.js';
 import { setFlying } from '../visitor/flight.js';
 import { markPlaceButton } from '../visitor/place-buttons.js';
+import { bringTrain, onTrainMoved } from '../railway/moving-train.js';
 import { showPhoto } from '../visitor/view.js';
 
 /** The house whose card is open. */
@@ -116,6 +117,7 @@ export function selectHouse(record) {
  * @param {?Object} record - record from the data files
  */
 export function goToHouse(record) {
+  if (record.name == 'toget') bringTrain();
   const [x0, y0, , length, width, base, height] = record.boxes[0];
   let b = null;
   for (const m of [9, 14, 20, 28])
@@ -167,6 +169,7 @@ export function goToHouse(record) {
  * Connects clicking and pointing at houses.
  */
 export function initHousePicking() {
+  onTrainMoved((record) => selected == record && outlineHouse(record));
   view.addEventListener('pointerup', (e) => {
     if (!state.pressed || state.photoMode) return;
     const [a, b, t] = state.pressed;

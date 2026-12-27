@@ -62,6 +62,11 @@ When a rule is broken, split or document the code. Do not raise the limits.
 - **Materials** go through `shading/patch-material.js`, which adds cloud shadows, surface relief and wind.
 - **Ordinary houses** are drawn by `houses/` from `buildings.json` and `facades.json`. Landmarks are drawn by hand in
   `landmarks/`, `church/`, `crossroads/`, `park/` and `railway/`.
+- **What moves** is updated once per frame from `render-loop.js`: the visitor's gait (`visitor/gait.js`), the train
+  (`railway/timetable.js`), the cars (`traffic/`), and animals, birds and smoke (`life/`). Moving things stop the visitor
+  through `movingObstacles` in `visitor/collision.js`.
+- **Sound** is made in the browser (`sound/`), without recordings. It starts after the first click or key.
+- **Wear** on paint, roofs and asphalt is GLSL in `shading/weathering.js`.
 
 ## Addresses
 

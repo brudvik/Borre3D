@@ -9,6 +9,9 @@ import { addDormers, addGabledRoof, addHippedRoof } from './roofs.js';
 import { addFeature } from './wall-features.js';
 import { heightAt } from './wall-geometry.js';
 
+/** The tops of all chimneys: metres east, north and above the sea. */
+export const chimneys = [];
+
 /**
  * Builds one house from its record in buildings.json.
  *
@@ -213,6 +216,8 @@ export function buildHouse(record) {
       build.box(0.62, 1.55, 0.62, wallMat, u * length, ridge - 0.55, 0);
       build.box(0.76, 0.12, 0.76, stoneMat, u * length, ridge + 0.95, 0);
       build.box(0.4, 0.12, 0.4, darkMat, u * length, ridge + 1.03, 0);
+      const along = u * length;
+      chimneys.push([x + Math.cos(angle) * along, y + Math.sin(angle) * along, base + ridge + 1.15]);
     }
   }
   // ventilation cowls on the large barns

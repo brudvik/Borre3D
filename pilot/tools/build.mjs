@@ -15,7 +15,7 @@ export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '
 const STYLES = ['base', 'hud', 'controls', 'panels', 'contribute', 'touch', 'responsive', 'phone'];
 
 /** Data files, by the name they have in the `DATA` object. */
-const DATA_FILES = ['scene', 'buildings', 'register', 'facades', 'places'];
+const DATA_FILES = ['scene', 'buildings', 'register', 'facades', 'places', 'roads'];
 
 /** Pictures, by the name they have in `DATA.images`. */
 const IMAGES = {

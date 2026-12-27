@@ -41,7 +41,13 @@ The credits are in the panel "Hva er ekte?" and must stay there.
 - About 400 farm houses stand on footprints from today's map, where the photo of 1964 shows a roof and a shadow.
 - The breakwater follows the photo of 1964. That it was there in 1960 is local knowledge.
 - The cutting of today's road at the level crossing has been filled in.
-- The train stands at the platform. If it is moved, its boxes in the register must be moved too.
+- The train follows an invented timetable, not a real one. `railway/moving-train.js` moves its boxes in the register.
+
+## Assumed life and wear
+
+Nothing here has a source: where cows and horses grazed, which chimneys smoke, where washing, bicycles, woodpiles,
+mailboxes and milk cans stood, which cars drove by, and how worn each house was. The bell is a synthetic imitation, and
+that it strikes the hours is assumed. The panel "Hva er ekte?" says so to the visitor.
 
 ## Time of day
 

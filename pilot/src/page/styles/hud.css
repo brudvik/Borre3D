@@ -162,6 +162,17 @@ nav .icon[aria-expanded="true"] {
   min-width: 54px;
   text-align: right;
 }
+/* sound is normally on, so the button must not shout about it */
+#sound-button[aria-pressed="true"] {
+  background: none;
+  color: inherit;
+}
+#sound-button[aria-pressed="false"] .waves {
+  display: none;
+}
+#sound-button[aria-pressed="false"] {
+  opacity: 0.6;
+}
 #time-slider {
   -webkit-appearance: none;
   appearance: none;

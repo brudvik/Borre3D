@@ -86,19 +86,32 @@ export function moveFlying(strength, forward, sideways, dt) {
  */
 export function moveWalking(dt, strength, forward, sideways) {
   if (state.hover) state.hover = state.hover < 0.03 ? 0 : state.hover * Math.exp(-dt * 5);
-  if (strength > 0.05) {
-    const v = (((keys.shift ? 8 : 3.2) * Math.min(1, strength)) / strength) * dt,
-      a = -Math.sin(state.yaw) * forward + Math.cos(state.yaw) * sideways,
-      b = Math.cos(state.yaw) * forward + Math.sin(state.yaw) * sideways,
-      X = state.x + a * v,
-      Y = state.y + b * v,
-      isDry = (p, q) => (insideNear(p, q, 5) || insidePark(p, q, 5)) && groundHeight(p, q) > 0.42,
-      stuck = !isFree(state.x, state.y),
-      ok = (p, q) => isDry(p, q) && (stuck || isFree(p, q));
-    if (ok(X, Y)) {
-      state.x = X;
-      state.y = Y;
-    } else if (ok(X, state.y)) state.x = X;
-    else if (ok(state.x, Y)) state.y = Y;
+  // the speed rises and falls softly, and stops a little faster than it starts
+  const top = strength > 0.05 ? ((keys.shift ? 8 : 3.2) * Math.min(1, strength)) / strength : 0,
+    wanted = [
+      (-Math.sin(state.yaw) * forward + Math.cos(state.yaw) * sideways) * top,
+      (Math.cos(state.yaw) * forward + Math.sin(state.yaw) * sideways) * top,
+    ],
+    ease = 1 - Math.exp(-dt * (reducedMotion ? 40 : top ? 7 : 10)),
+    velocity = state.walkVelocity;
+  for (const i of [0, 1]) velocity[i] += (wanted[i] - velocity[i]) * ease;
+  if (Math.hypot(...velocity) < 0.03) {
+    state.walkVelocity = [0, 0];
+    return;
   }
+  const X = state.x + velocity[0] * dt,
+    Y = state.y + velocity[1] * dt,
+    isDry = (p, q) => (insideNear(p, q, 5) || insidePark(p, q, 5)) && groundHeight(p, q) > 0.42,
+    stuck = !isFree(state.x, state.y),
+    ok = (p, q) => isDry(p, q) && (stuck || isFree(p, q));
+  if (ok(X, Y)) {
+    state.x = X;
+    state.y = Y;
+  } else if (ok(X, state.y)) {
+    state.x = X;
+    velocity[1] = 0;
+  } else if (ok(state.x, Y)) {
+    state.y = Y;
+    velocity[0] = 0;
+  } else state.walkVelocity = [0, 0];
 }

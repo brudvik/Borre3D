@@ -17,7 +17,9 @@ export default async function ({ pilot, check }) {
   const drag = (pointerType) => {
     Object.assign(state, { yaw: 0, pitch: 0 });
     const send = (type, clientX, clientY) =>
-      view.dispatchEvent(new PointerEvent(type, { pointerId: 7, pointerType, clientX, clientY, bubbles: true }));
+      view.dispatchEvent(
+        new PointerEvent(type, { pointerId: 7, pointerType, clientX, clientY, bubbles: true }),
+      );
     send('pointerdown', 300, 300);
     send('pointermove', 400, 250);
     send('pointerup', 400, 250);

@@ -24,6 +24,8 @@ export const state = {
   flightTarget: 0,
   /** Flight speed east, north and up. */
   velocity: [0, 0, 0],
+  /** Walking speed east and north, in metres per second. */
+  walkVelocity: [0, 0],
   /** Centre of the overview, metres east. */
   orbitX: -30,
   /** Centre of the overview, metres north. */

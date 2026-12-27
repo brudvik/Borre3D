@@ -1,6 +1,7 @@
 /**
  * @file Adds cloud shadows, surface relief, wind and custom colour code to three.js materials.
  */
+import { WEATHERING_GLSL } from './weathering.js';
 import { CLOUD_GLSL, PEBBLE_GLSL, RELIEF_GLSL } from './shader-chunks.js';
 import { sharedUniforms } from './uniforms.js';
 
@@ -23,6 +24,7 @@ export function patchMaterial(material, options = {}) {
   varying vec3 vWorld;
   varying vec3 vWorldNormal;
   varying vec3 vBaked;
+  varying float vHeight;
   ${options.baked ? 'attribute vec3 baked;' : ''}
   ${options.vertexHead || ''}
 `,
@@ -31,6 +33,7 @@ export function patchMaterial(material, options = {}) {
         '#include <begin_vertex>',
         `#include <begin_vertex>
   ${options.baked ? 'vBaked=baked;' : 'vBaked=vec3(0.);'}
+  vHeight = ${options.baked ? 'baked.y' : 'uv.y'};
   ${
     options.sway
       ? `#ifdef USE_INSTANCING
@@ -76,8 +79,10 @@ export function patchMaterial(material, options = {}) {
   varying vec3 vWorld;
   varying vec3 vWorldNormal;
   varying vec3 vBaked;
+  varying float vHeight;
   ${CLOUD_GLSL}
   ${RELIEF_GLSL}
+  ${options.kind || options.baked ? WEATHERING_GLSL : ''}
   ${options.detailed ? PEBBLE_GLSL : ''}
   ${options.fragmentHead || ''}
 `,
@@ -125,7 +130,9 @@ export function patchMaterial(material, options = {}) {
 `
           : `
   if (!gl_FrontFacing) nw = -nw;
-  vec3 ti = relief(${options.baked ? 'vBaked.x' : options.kind.toFixed(1)}, vWorld, nw, kd2, mk);
+  float kindOf = ${options.baked ? 'vBaked.x' : options.kind.toFixed(1)};
+  vec3 ti = relief(kindOf, vWorld, nw, kd2, mk);
+  diffuseColor.rgb = weather(kindOf, diffuseColor.rgb, vWorld, nw, vHeight, kd2);
 `
     }
     ${

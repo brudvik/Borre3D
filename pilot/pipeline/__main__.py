@@ -13,6 +13,7 @@ from .paths import DATA, WORK
 STEPS = [
     ("buildings", "buildings", "all houses, and data/buildings.json"),
     ("roads", "road_mask", "data/road-mask-near.jpg"),
+    ("road-lines", "road_lines", "data/roads.json, where the cars drive"),
     ("vegetation", "vegetation_1964", "trees and bushes outside the 1960 photos"),
     ("ground-near", "ground_near", "the ground texture around Kirkebakken"),
     ("north-fields", "north_fields", "the fields north of the railway in the 1960 photos"),

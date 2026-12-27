@@ -1,9 +1,10 @@
 /**
  * @file The locomotive, class El 1.
  */
+import { createBuilder } from '../core/builder.js';
 import { canvasTexture, linearColour, paint, standardMaterial } from '../core/materials.js';
 import { windowMaterial } from '../core/window-glass.js';
-import { arch, extrudeProfile, vehicleBuilder } from './vehicle-parts.js';
+import { arch, extrudeProfile } from './vehicle-parts.js';
 
 /**
  * Builds the locomotive, class El 1.
@@ -11,7 +12,7 @@ import { arch, extrudeProfile, vehicleBuilder } from './vehicle-parts.js';
  * @param {Object} parts - measurements and materials of the building this belongs to
  */
 export function buildLocomotive({
-  locomotiveAt,
+  group,
   addWheels,
   blackMat,
   metalMat,
@@ -19,7 +20,7 @@ export function buildLocomotive({
   addBuffers,
   insulatorMat,
 }) {
-  const build = vehicleBuilder(locomotiveAt),
+  const build = createBuilder(0, 0, 0, 0),
     gr = paint('#5b5f45', { roughness: 0.55, side: 2 }),
     gt = paint('#3f3e38'),
     mk = paint('#33362a'),
@@ -189,6 +190,5 @@ export function buildLocomotive({
   for (const X of [-0.8, 0.8])
     for (const q of [-0.6, 0.6]) build.box(0.12, 0.16, 0.12, insulatorMat, X, 3.9, q);
   build.box(0.9, 0.22, 0.8, gt, 2.1, 3.92, 0);
-  build.obstruct(0, 0, 6.5, 1.7);
-  build.finish();
+  build.finish(group);
 }

@@ -2,8 +2,10 @@
  * @file The Horten line around 1960: alignment, and the order in which it is built.
  */
 import { RAILWAY } from './alignment.js';
+import { buildLevelCrossing } from './level-crossing.js';
+import { runTrain } from './moving-train.js';
 import { buildOverheadLine, buildPlatformLamps } from './overhead-line.js';
-import { buildLevelCrossing, buildPlatform, layRails, laySleepers } from './track.js';
+import { buildPlatform, layRails, laySleepers } from './track.js';
 import { buildTrain } from './train.js';
 
 /**
@@ -22,7 +24,7 @@ export function buildRailway() {
   const { wood, iron, insulatorMat, addRod, flushRods } = buildOverheadLine(trackLength);
   buildPlatformLamps(addRod, wood, iron);
   buildPlatform();
-  buildLevelCrossing(roadX, roadAngle, roadY);
+  const moveBarriers = buildLevelCrossing(roadX, roadAngle, roadY);
   flushRods();
-  buildTrain(insulatorMat);
+  runTrain(buildTrain(insulatorMat), roadX, trackLength, moveBarriers);
 }

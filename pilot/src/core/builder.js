@@ -108,7 +108,8 @@ export function createBuilder(x, y, z, angle, shared) {
       );
     }
   };
-  const finish = () => {
+  // with a group, the parts follow the group instead of the place given above
+  const finish = (group) => {
     for (const [mat, l] of K) {
       let n = 0;
       for (const g of l) n += g.attributes.position.count;
@@ -127,6 +128,10 @@ export function createBuilder(x, y, z, angle, shared) {
       g.setAttribute('normal', new THREE.BufferAttribute(q, 3));
       g.setAttribute('uv', new THREE.BufferAttribute(u, 2));
       const o = addMesh(g, mat);
+      if (group) {
+        group.add(o);
+        continue;
+      }
       o.position.set(x, z, -y);
       o.rotation.y = angle;
     }

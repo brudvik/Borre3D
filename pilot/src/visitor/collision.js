@@ -43,6 +43,9 @@ export function canStand(east, north) {
   );
 }
 
+/** Obstacles that move: x, y, angle, half length, half width. The owner changes the numbers in place. */
+export const movingObstacles = [];
+
 /** The obstacles are kept in an 8 m grid, so only the nearest ones are tested. */
 let obstacleCells = null;
 
@@ -72,17 +75,15 @@ export function isFree(east, north) {
         }
     }
   }
-  const l = obstacleCells.get(Math.floor(east / 8) * 8192 + Math.floor(north / 8));
-  return (
-    !l ||
-    !l.some(([hx, wallTop, t, l, w]) => {
-      const dx = east - hx,
-        dy = north - wallTop,
-        cos = Math.cos(t),
-        sin = Math.sin(t);
-      return Math.abs(dx * cos + dy * sin) < l && Math.abs(-dx * sin + dy * cos) < w;
-    })
-  );
+  const nearest = obstacleCells.get(Math.floor(east / 8) * 8192 + Math.floor(north / 8)) ?? [];
+  const covers = ([x, y, angle, length, width]) => {
+    const dx = east - x,
+      dy = north - y,
+      cos = Math.cos(angle),
+      sin = Math.sin(angle);
+    return Math.abs(dx * cos + dy * sin) < length && Math.abs(-dx * sin + dy * cos) < width;
+  };
+  return !nearest.some(covers) && !movingObstacles.some(covers);
 }
 
 /** The register of houses. Their numbers are permanent. */

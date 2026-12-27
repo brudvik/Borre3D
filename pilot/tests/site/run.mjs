@@ -154,7 +154,9 @@ async function review({ page }) {
 /** The owner reads it on a telephone in the light theme, and deletes it. */
 async function readOnPhone({ page }) {
   await page.actAsPhone(390, 844);
-  await page.send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-color-scheme', value: 'light' }] });
+  await page.send('Emulation.setEmulatedMedia', {
+    features: [{ name: 'prefers-color-scheme', value: 'light' }],
+  });
   const fits = 'document.documentElement.scrollWidth <= innerWidth';
   await page.open(`${site.address}/admin/`);
   await page.waitFor("document.querySelector('li a')");

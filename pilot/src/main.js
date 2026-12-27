@@ -15,8 +15,14 @@ import { initHud, initPlayButton, initToolbar } from './hud/toolbar.js';
 import { initJoystick } from './input/joystick.js';
 import { initKeyboard } from './input/keyboard.js';
 import { initPointerInput } from './input/pointer.js';
+import { train } from './railway/moving-train.js';
 import { renderFrame } from './render-loop.js';
 import { sharedUniforms } from './shading/uniforms.js';
+import { strokesLeft } from './sound/church-bell.js';
+import { surfaceAt } from './sound/ground-surface.js';
+import { initSound } from './sound/sound-engine.js';
+import { cars } from './traffic/traffic.js';
+import { gait } from './visitor/gait.js';
 import { HOUSES, isFree } from './visitor/collision.js';
 import { setFlying, toggleFlight } from './visitor/flight.js';
 import { keys } from './visitor/movement.js';
@@ -109,6 +115,11 @@ const testApi = {
   setTimeOfDay,
   standAt,
   timeOfDay: () => timeOfDay,
+  gait,
+  train,
+  cars,
+  strokesLeft,
+  surfaceAt,
 };
 
 initPointerInput();
@@ -116,6 +127,7 @@ initKeyboard();
 initJoystick();
 initToolbar();
 initPlayButton();
+initSound();
 initHud();
 initGraphicsSwitch();
 initHousePicking();

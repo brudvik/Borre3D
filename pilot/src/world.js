@@ -26,6 +26,10 @@ import { buildGreenhouses } from './outdoors/greenhouses.js';
 import { mergeBoxes } from './outdoors/merge-boxes.js';
 import { placePoles, stringPowerLines } from './outdoors/poles.js';
 import { buildPark } from './park/park.js';
+import { readRoadMasks } from './sound/ground-surface.js';
+import { startTraffic } from './traffic/traffic.js';
+import { buildLife } from './life/life.js';
+import { placeGardenThings } from './outdoors/garden-things.js';
 import { buildRailway } from './railway/railway.js';
 import { sharedUniforms } from './shading/uniforms.js';
 import { buildHedges, createHedgeMaterial } from './vegetation/hedges.js';
@@ -116,6 +120,10 @@ export async function buildWorld() {
   buildDistantHouses();
   buildGreenhouses(whitePaint, hedgeMat);
   parkCars();
+  readRoadMasks(roadMaskNearImage, roadMaskParkImage);
+  placeGardenThings();
+  buildLife();
+  startTraffic();
   mergeBoxes();
   byId('loading').remove();
 }

@@ -13,6 +13,11 @@ import { updateParkForest } from './park/park-forest.js';
 import { createBloom } from './shading/bloom.js';
 import { skyDome } from './shading/sky.js';
 import { sharedUniforms, sunDirection } from './shading/uniforms.js';
+import { updateLife } from './life/life.js';
+import { updateTrain } from './railway/moving-train.js';
+import { updateChurchBell } from './sound/church-bell.js';
+import { updateTraffic } from './traffic/traffic.js';
+import { gait, updateGait } from './visitor/gait.js';
 import { keys, moveFlying, moveOrbiting, moveWalking, stick } from './visitor/movement.js';
 
 /** Time of the last frame. */
@@ -73,9 +78,17 @@ export function renderFrame(now) {
       moveWalking(dt, n, f, s);
     }
     state.eyeHeight = groundHeight(state.x, state.y) + 1.7 + state.hover;
-    camera.position.set(state.x, state.eyeHeight, -state.y);
-    camera.rotation.set(state.pitch, state.yaw, 0);
+    updateGait(dt);
+    camera.position.set(
+      state.x + Math.cos(gait.yaw) * gait.shift,
+      state.eyeHeight + gait.rise,
+      -state.y - Math.sin(gait.yaw) * gait.shift,
+    );
+    camera.rotation.set(gait.pitch, gait.yaw, 0);
   }
+  updateTrain(dt);
+  updateTraffic(dt);
+  updateLife(dt);
   aimSun();
   sharedUniforms.uCamera.value.copy(camera.position);
   if (!reducedMotion) {
@@ -91,6 +104,7 @@ export function renderFrame(now) {
   if (state.timeRunning) {
     setTimeOfDay(timeOfDay + dt * 0.12);
   }
+  updateChurchBell(dt);
   drawCompass();
   renderer.info.reset();
   renderer.render(scene, camera);

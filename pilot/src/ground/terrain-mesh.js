@@ -14,6 +14,7 @@ import {
   glslFloat,
 } from '../core/terrain.js';
 import { patchMaterial } from '../shading/patch-material.js';
+import { WORN_ASPHALT_GLSL } from '../shading/weathering.js';
 
 /**
  * Builds one terrain mesh. Coarse meshes are lowered where a finer one covers them.
@@ -66,6 +67,7 @@ export function buildTerrain(grid, texture, isOuter, isPark = false, lowerBy = n
     float d = min(min(f.x, 1. - f.x) * 1.45, min(f.y, 1. - f.y));
     return vec3(smoothstep(.04, .24, d + (h.x - .5) * .05), h);
   }
+  ${isOuter ? '' : WORN_ASPHALT_GLSL}
 `,
       mapCode: `
   ${isOuter ? '' : 'vec3 gravelNormal=vec3(0.);'}
@@ -136,6 +138,7 @@ export function buildTerrain(grid, texture, isOuter, isPark = false, lowerBy = n
         * mix(.75, 1.15, fract(s2.y * 23.));
       gk = mix(gk, sk * mix(.55, 1., smoothstep(.05, .3, s2.x)), large * n2 * .85);
       if (as > .05) {
+        ak = wornAsphalt(ak, vWorld.xz, sp, a1, a3);
         vec2 s3 = kd < 14. ? pebble(vWorld.xz * 70.) : vec2(.3, .5);
         ak *= mix(1., mix(.84, 1.18, s3.y), 1. - smoothstep(4., 14., kd)) * (1. + (a1 - .5) * .16);
         ak = mix(ak, ak * .82, smoothstep(.62, .68, a4) * .5);

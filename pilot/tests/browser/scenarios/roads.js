@@ -3,6 +3,8 @@
  */
 export default async function ({ pilot, check }) {
   // Known obstacles: parked cars, gate posts and signs, and everything on the paved square at the town hall.
+  // Cars on the move are where they should be, and do not count.
+  const isTraffic = (x, y) => pilot.cars.some((car) => car.active && Math.hypot(car.x - x, car.y - y) < 4);
   // In the park, the stones of the pier and the breakwater lie south of y = -390.
   for (const [mask, terrain, allowed, south] of [
     ['roadMaskNear', DATA.scene.nearTerrain, 30, -Infinity],
@@ -29,7 +31,7 @@ export default async function ({ pilot, check }) {
         count++;
         const x = terrain.x0 + ((column + 0.5) / canvas.width) * width;
         const y = terrain.y0 - ((row + 0.5) / canvas.height) * depth;
-        if (y < south) continue;
+        if (y < south || isTraffic(x, y)) continue;
         if (!pilot.isFree(x, y) && !blocked.some(([a, b]) => Math.hypot(a - x, b - y) < 3))
           blocked.push([x, y]);
       }

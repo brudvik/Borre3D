@@ -1,13 +1,14 @@
 /**
  * @file The train: an El 1 with two coaches and a guard's van.
  */
-import { TAU } from '../core/helpers.js';
+import { createBuilder } from '../core/builder.js';
 import { canvasTexture, paint, standardMaterial } from '../core/materials.js';
 import { random, randomBetween } from '../core/random.js';
+import { scene } from '../core/stage.js';
 import { windowMaterial } from '../core/window-glass.js';
-import { RAILWAY } from './alignment.js';
 import { buildLocomotive } from './locomotive.js';
-import { arch, extrudeProfile, vehicleBuilder } from './vehicle-parts.js';
+import { arch, extrudeProfile } from './vehicle-parts.js';
+import { buildWheels } from './wheels.js';
 
 /**
  * Texture of vertical boards.
@@ -40,52 +41,23 @@ function woodenBoards(baseColour, stripeColour) {
  * (Svein Sando 1971), carriages from photos of the last regular passenger train in 1967.
  *
  * @param {THREE.Material} insulatorMat - material of the insulators
+ * @returns {{vehicles: Object[], turnWheels: function(number): void}} what moving-train.js moves
  */
 export function buildTrain(insulatorMat) {
-  const locomotiveAt = RAILWAY.distanceAtX(232) + 6,
-    wheelTexture = canvasTexture(256, 256, (c, w) => {
-      c.fillStyle = '#15140f';
-      c.fillRect(0, 0, w, w);
-      c.translate(w / 2, w / 2);
-      c.strokeStyle = '#5a5852';
-      c.lineWidth = 20;
-      c.beginPath();
-      c.arc(0, 0, 112, 0, 7);
-      c.stroke();
-      c.strokeStyle = '#8a8880';
-      c.lineWidth = 4;
-      c.beginPath();
-      c.arc(0, 0, 122, 0, 7);
-      c.stroke();
-      c.strokeStyle = '#4a4842';
-      c.lineWidth = 9;
-      for (let i = 0; i < 14; i++) {
-        c.rotate(TAU / 14);
-        c.beginPath();
-        c.moveTo(0, 20);
-        c.lineTo(0, 104);
-        c.stroke();
-      }
-      c.fillStyle = '#5d5b54';
-      c.beginPath();
-      c.arc(0, 0, 28, 0, 7);
-      c.fill();
-    }),
-    wheelMat = standardMaterial({ map: wheelTexture, roughness: 0.6 });
-  wheelMat.userData.isGlass = 1;
   const darkSteel = paint('#2b2a27', { metalness: 0.3, roughness: 0.6 }),
     blackMat = paint('#23221f'),
     metalMat = paint('#8f8d86', { metalness: 0.6, roughness: 0.35 });
 
-  const addWheels = (build, X, R) => {
-    for (const e of [-1, 1]) {
-      const g = new THREE.CylinderGeometry(R, R, 0.13, 28);
-      build.add(g, darkSteel, X, R, e * 0.755, Math.PI / 2);
-      const f = new THREE.CircleGeometry(R * 0.985, 28);
-      build.add(f, wheelMat, X, R, e * 0.825, 0, e > 0 ? 0 : Math.PI);
-    }
-    build.add(new THREE.CylinderGeometry(0.08, 0.08, 1.5, 8), darkSteel, X, R, 0, Math.PI / 2);
+  const vehicles = [];
+  const axles = [];
+  // a new group for each vehicle, with its middle this far behind the middle of the locomotive
+  const addVehicle = (behind, length, height) => {
+    const group = new THREE.Group();
+    scene.add(group);
+    vehicles.push({ group, behind, length, height });
+    return group;
   };
+  const addWheels = (build, X, R) => axles.push({ group: vehicles[vehicles.length - 1].group, X, R });
   const addBuffers = (build, X) => {
     const e = Math.sign(X);
     build.box(0.16, 0.42, 2.5, blackMat, X, 0.82, 0);
@@ -114,14 +86,15 @@ export function buildTrain(insulatorMat) {
     build.box(0.45, 0.1, 0.1, blackMat, X + e * 0.2, 0.95, 0);
   };
 
-  buildLocomotive({ locomotiveAt, addWheels, blackMat, metalMat, darkSteel, addBuffers, insulatorMat });
+  const group = addVehicle(0, 13, 4.2);
+  buildLocomotive({ group, addWheels, blackMat, metalMat, darkSteel, addBuffers, insulatorMat });
 
   const br = woodenBoards('#6a3728'),
     br2 = woodenBoards('#643a30'),
     listMat = paint('#4a251c'),
     carRoofMat = paint('#77766f', { roughness: 0.8 });
-  const addWoodenCar = (s, L, type) => {
-    const build = vehicleBuilder(s),
+  const addWoodenCar = (group, L, type) => {
+    const build = createBuilder(0, 0, 0, 0),
       w = 1.5,
       halfLength = L / 2,
       isLuggage = type == 'F',
@@ -215,26 +188,16 @@ export function buildTrain(insulatorMat) {
       build.add(new THREE.CylinderGeometry(0.09, 0.09, 0.24, 10), blackMat, X, 3.98, i % 2 ? 0.45 : -0.45);
       build.add(new THREE.CylinderGeometry(0.17, 0.17, 0.1, 12), blackMat, X, 4.12, i % 2 ? 0.45 : -0.45);
     }
-    build.obstruct(0, 0, halfLength + 0.4, 1.75);
-    build.finish();
+    build.finish(group);
   };
-  const trainBoxes = [];
-  {
-    const q = RAILWAY.at(locomotiveAt);
-    trainBoxes.push([q[0], q[1], q[3], 13, 3, q[2] + 0.4, 4.2]);
-  }
-  let s = locomotiveAt - 6.6;
+  let behind = 6.6;
   for (const [L, carType] of [
     [9.4, 'F'],
     [17, 'C'],
     [17, 'B'],
   ]) {
-    addWoodenCar(s - L / 2 - 0.55, L, carType);
-    {
-      const q = RAILWAY.at(s - L / 2 - 0.55);
-      trainBoxes.push([q[0], q[1], q[3], L, 3.1, q[2] + 0.4, 4.1]);
-    }
-    s -= L + 1.1;
+    addWoodenCar(addVehicle(behind + L / 2 + 0.55, L, 4.1), L, carType);
+    behind += L + 1.1;
   }
-  window.togboks = trainBoxes;
+  return { vehicles, turnWheels: buildWheels(axles, darkSteel) };
 }
