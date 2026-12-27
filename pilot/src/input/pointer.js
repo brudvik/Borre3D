@@ -29,16 +29,21 @@ function pinch(pixels) {
 /**
  * Turns the head, or moves around the village in the view from the air.
  *
+ * The mouse points where to look: right is right, and up is up. A finger pulls the picture along instead, as in maps
+ * and photos on a phone, and so does the view from the air for both.
+ *
  * @param {number} right - pixels to the right
  * @param {number} down - pixels down
+ * @param {boolean} finger - true for touch
  */
-function drag(right, down) {
+function drag(right, down, finger) {
   if (state.orbiting) {
     state.orbitAngle -= right * 0.005;
     state.orbitDistance = clamp(state.orbitDistance + down * 0.6, 60, 900);
   } else if (!state.photoMode) {
-    state.yaw += right * 0.0042;
-    state.pitch = clamp(state.pitch + down * 0.0042, -1.2, 1.2);
+    const turn = finger ? 0.0042 : -0.0042;
+    state.yaw += right * turn;
+    state.pitch = clamp(state.pitch + down * turn, -1.2, 1.2);
   }
 }
 
@@ -58,7 +63,7 @@ export function initPointerInput() {
     const before = pointers.size == 2 && fingerDistance();
     pointers.set(e.pointerId, [e.clientX, e.clientY]);
     if (before) pinch(fingerDistance() - before);
-    else if (pointers.size == 1) drag(e.clientX - last[0], e.clientY - last[1]);
+    else if (pointers.size == 1) drag(e.clientX - last[0], e.clientY - last[1], e.pointerType == 'touch');
   });
   for (const n of ['pointerup', 'pointercancel'])
     view.addEventListener(n, (e) => pointers.delete(e.pointerId));
