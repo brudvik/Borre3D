@@ -1,6 +1,7 @@
 /**
  * @file Everything that lives and moves by itself: animals, birds and smoke.
  */
+import { weather } from '../weather/conditions.js';
 import { state } from '../core/state.js';
 import { buildBirds, updateBirds } from './birds.js';
 import { buildLivestock, updateLivestock } from './livestock.js';
@@ -26,6 +27,7 @@ export function buildLife() {
 export function updateLife(dt) {
   time += dt;
   updateSmoke(time, !state.photoMode);
-  updateBirds(time, !state.photoMode);
+  // birds take shelter from the rain, and are not seen in fog
+  updateBirds(time, !state.photoMode && weather.rain < 0.4 && weather.mist < 0.6);
   updateLivestock(time, !state.photoMode);
 }

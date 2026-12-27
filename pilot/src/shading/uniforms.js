@@ -14,6 +14,14 @@ export const sharedUniforms = {
   roadMaskPark: { value: null },
 
   uTime: { value: 0 },
+  /** How far the wind has moved the clouds, in the scale of the noise. */
+  uCloudDrift: { value: new THREE.Vector2() },
+  /** More or less cloud than on a day with scattered clouds. */
+  uCloudCover: { value: 0 },
+  /** How wet the ground is, 0..1. */
+  uWet: { value: 0 },
+  /** Colour of the haze, as shown on the screen. */
+  uHaze: { value: new THREE.Color() },
   uCloudShadow: { value: 1 },
   uCloudSteps: { value: 14 },
   noiseMap: { value: null },
@@ -30,4 +38,8 @@ export const skyUniforms = {
   goldenHour: { value: 1 },
   redness: { value: 0 },
   envScale: { value: 0 },
+  /** How grey the sky is, 0..1. */
+  uGrey: { value: 0 },
+  /** How much the fog hides the sky, 0..1. */
+  uMist: { value: 0 },
 };

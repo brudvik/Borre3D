@@ -6,12 +6,14 @@
 export const CLOUD_GLSL = `
   uniform float uTime;
   uniform float uCloudShadow;
+  uniform vec2 uCloudDrift;
+  uniform float uCloudCover;
   uniform sampler2D noiseMap;
   uniform vec3 sunDir;
   uniform float daylight;
   float cloudCover(vec2 p) {
-    p = p * .00062 + uTime * vec2(.0011, .0005);
-    return texture2D(noiseMap, p).r * .55 + texture2D(noiseMap, p * 2.3 + .37).r * .27
+    p = p * .00062 + uCloudDrift;
+    return uCloudCover + texture2D(noiseMap, p).r * .55 + texture2D(noiseMap, p * 2.3 + .37).r * .27
       + texture2D(noiseMap, p * 5.1 + .71).r * .18;
   }
   float cloudShade(vec2 p) {
@@ -81,5 +83,33 @@ export const PEBBLE_GLSL = `
       else b = min(b, d);
     }
     return vec2(sqrt(b) - sqrt(a), v);
+  }
+`;
+
+/** Rain on the ground and the walls: darker, smoother, and puddles where the ground is bare. */
+export const WET_GLSL = `
+  uniform float uWet;
+  uniform vec3 uHaze;
+  float puddle = 0.;
+  void wetGround(inout vec3 colour, inout float rough, inout vec3 tilt, vec3 P, float bare, float d) {
+    if (uWet <= 0.) return;
+    float n = texture2D(noiseMap, P.xz * .067).r * .55 + texture2D(noiseMap, P.xz * .29 + .3).r * .45;
+    puddle = smoothstep(.66, .72, n - (1. - uWet) * .25) * smoothstep(.6, .95, bare)
+      * (1. - smoothstep(60., 160., d)) * step(.05, uWet);
+    colour *= mix(1., mix(.80, .56, bare), uWet);
+    colour = mix(colour, colour * .45, puddle);
+    rough *= mix(1., .62, uWet * bare);
+    float ring = texture2D(noiseMap, P.xz * 1.7 + uTime * .21).g - texture2D(noiseMap, P.xz * 1.9 - uTime * .17).g;
+    tilt = mix(tilt, vec3(ring * .05, 0., -ring * .04), puddle);
+  }
+  void wetWall(inout vec3 colour, inout float rough, vec3 N) {
+    float up = smoothstep(.1, .5, N.y);
+    colour *= mix(1., mix(.88, .72, up), uWet);
+    rough *= mix(1., mix(.85, .5, up), uWet);
+  }
+  // the sky in the puddles, most when seen at a low angle
+  vec3 mirrorSky(vec3 colour, vec3 P) {
+    float low = 1. - clamp(normalize(cameraPosition - P).y, 0., 1.);
+    return mix(colour, pow(uHaze, vec3(2.2)), puddle * (.08 + .72 * low * low * low));
   }
 `;

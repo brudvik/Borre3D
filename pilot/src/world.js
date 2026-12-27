@@ -28,6 +28,7 @@ import { placePoles, stringPowerLines } from './outdoors/poles.js';
 import { buildPark } from './park/park.js';
 import { readRoadMasks } from './sound/ground-surface.js';
 import { startTraffic } from './traffic/traffic.js';
+import { buildRain } from './weather/rain.js';
 import { buildLife } from './life/life.js';
 import { placeGardenThings } from './outdoors/garden-things.js';
 import { buildRailway } from './railway/railway.js';
@@ -123,6 +124,7 @@ export async function buildWorld() {
   readRoadMasks(roadMaskNearImage, roadMaskParkImage);
   placeGardenThings();
   buildLife();
+  buildRain();
   startTraffic();
   mergeBoxes();
   byId('loading').remove();

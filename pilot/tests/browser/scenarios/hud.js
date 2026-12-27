@@ -4,7 +4,11 @@
 export default async function ({ pilot, wait, check }) {
   const find = (selector) => document.querySelector(selector);
   const box = (selector) => find(selector).getBoundingClientRect();
-  const all = [...document.querySelectorAll('#buttons button, #play-button, #time-slider, #sound-button')];
+  const all = [
+    ...document.querySelectorAll(
+      '#buttons button, #play-button, #time-slider, #weather-button, #sound-button',
+    ),
+  ];
   // the buttons for time and for sending in are only there on phones and on a server
   const controls = all.filter((control) => control.offsetWidth);
   const fits = (control) => {

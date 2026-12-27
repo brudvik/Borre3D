@@ -16,6 +16,7 @@ import { sharedUniforms, sunDirection } from './shading/uniforms.js';
 import { updateLife } from './life/life.js';
 import { updateTrain } from './railway/moving-train.js';
 import { updateChurchBell } from './sound/church-bell.js';
+import { updateWeather } from './weather/weather.js';
 import { updateTraffic } from './traffic/traffic.js';
 import { gait, updateGait } from './visitor/gait.js';
 import { keys, moveFlying, moveOrbiting, moveWalking, stick } from './visitor/movement.js';
@@ -86,6 +87,7 @@ export function renderFrame(now) {
     );
     camera.rotation.set(gait.pitch, gait.yaw, 0);
   }
+  updateWeather(dt);
   updateTrain(dt);
   updateTraffic(dt);
   updateLife(dt);

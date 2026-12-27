@@ -66,6 +66,7 @@ When a rule is broken, split or document the code. Do not raise the limits.
   (`railway/timetable.js`), the cars (`traffic/`), and animals, birds and smoke (`life/`). Moving things stop the visitor
   through `movingObstacles` in `visitor/collision.js`.
 - **Sound** is made in the browser (`sound/`), without recordings. It starts after the first click or key.
+- **Weather** is a set of numbers in `weather/conditions.js` that light, sky, fog, clouds and wet ground read.
 - **Wear** on paint, roofs and asphalt is GLSL in `shading/weathering.js`.
 
 ## Addresses
@@ -77,6 +78,7 @@ Add these to the address of `index.html`:
 - `#@199,186,95,4,20`: x, y, compass direction, pitch, and height above the ground if flying
 - `#flyfoto`: the aerial photo on top of the model
 - `?kl=21.5#krysset`: time of day
+- `?vaer=regn#krysset`: weather (`klart`, `lettskyet`, `overskyet`, `regn`, `taake` or `skiftende`)
 
 ## Rights
 

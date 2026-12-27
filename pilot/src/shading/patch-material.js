@@ -2,7 +2,7 @@
  * @file Adds cloud shadows, surface relief, wind and custom colour code to three.js materials.
  */
 import { WEATHERING_GLSL } from './weathering.js';
-import { CLOUD_GLSL, PEBBLE_GLSL, RELIEF_GLSL } from './shader-chunks.js';
+import { CLOUD_GLSL, PEBBLE_GLSL, RELIEF_GLSL, WET_GLSL } from './shader-chunks.js';
 import { sharedUniforms } from './uniforms.js';
 
 /**
@@ -81,6 +81,7 @@ export function patchMaterial(material, options = {}) {
   varying vec3 vBaked;
   varying float vHeight;
   ${CLOUD_GLSL}
+  ${WET_GLSL}
   ${RELIEF_GLSL}
   ${options.kind || options.baked ? WEATHERING_GLSL : ''}
   ${options.detailed ? PEBBLE_GLSL : ''}
@@ -90,6 +91,7 @@ export function patchMaterial(material, options = {}) {
       .replace(
         '#include <tonemapping_fragment>',
         `
+  ${options.ground ? 'gl_FragColor.rgb = mirrorSky(gl_FragColor.rgb, vWorld);' : ''}
   gl_FragColor.rgb *= mix(vec3(1.), vec3(.62, .66, .74), cloudShade(vWorld.xz));
 #include <tonemapping_fragment>
 `,
@@ -127,12 +129,14 @@ export function patchMaterial(material, options = {}) {
     vec3(h0 - texture2D(noiseMap, q * .8 + vec2(.01, 0.)).g, 0., h0
     - texture2D(noiseMap, q * .8 + vec2(0., .01)).g) * mix(1., .45, gs) * ff;
   ${options.detailed ? 'ti+=gravelNormal;' : ''}
+  wetGround(diffuseColor.rgb, roughnessFactor, ti, vWorld, gs, kd2);
 `
           : `
   if (!gl_FrontFacing) nw = -nw;
   float kindOf = ${options.baked ? 'vBaked.x' : options.kind.toFixed(1)};
   vec3 ti = relief(kindOf, vWorld, nw, kd2, mk);
   diffuseColor.rgb = weather(kindOf, diffuseColor.rgb, vWorld, nw, vHeight, kd2);
+  wetWall(diffuseColor.rgb, roughnessFactor, nw);
 `
     }
     ${

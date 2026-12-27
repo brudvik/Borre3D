@@ -7,6 +7,7 @@ import { renderer, scene, skyLight, sunLight } from '../core/stage.js';
 import { state } from '../core/state.js';
 import { windowMaterials } from '../core/window-glass.js';
 import { renderEnvironment, skyDome } from '../shading/sky.js';
+import { weather } from '../weather/conditions.js';
 import { sharedUniforms, skyUniforms, sunDirection } from '../shading/uniforms.js';
 
 /**
@@ -80,6 +81,12 @@ const FOG_COLOURS = [
   [42, new THREE.Color(0.79, 0.835, 0.865)],
 ];
 
+/** Colour of the haze in grey weather by day. */
+const GREY_DAY = new THREE.Color(0.7, 0.735, 0.765);
+
+/** Colour of the haze in grey weather by night. */
+const GREY_NIGHT = new THREE.Color(0.05, 0.06, 0.085);
+
 /**
  * Sets the clock, and updates light, sky, fog and lamps.
  *
@@ -94,8 +101,11 @@ export function setTimeOfDay(hours, immediate) {
     daylight = smoothstep(-9, 7, e),
     m = celestialDirection(H + Math.PI, -4, skyUniforms.moonDir.value);
   sharedUniforms.daylight.value = daylight;
-  skyUniforms.goldenHour.value = 1 - smoothstep(24, 46, e);
-  skyUniforms.redness.value = 1 - smoothstep(1, 14, e);
+  const colourful = 1 - weather.grey;
+  skyUniforms.goldenHour.value = (1 - smoothstep(24, 46, e)) * colourful;
+  skyUniforms.redness.value = (1 - smoothstep(1, 14, e)) * colourful;
+  skyUniforms.uGrey.value = weather.grey;
+  skyUniforms.uMist.value = weather.mist;
   // the sun gives light until it is below the horizon, then the moon takes over
   const moonlit = e < -2.5;
   sunDirection.copy(moonlit ? m : s);
@@ -108,13 +118,17 @@ export function setTimeOfDay(hours, immediate) {
     : e < 24
       ? 1.85 * smoothstep(-2.5, 15, e)
       : 1.85 + 0.35 * smoothstep(24, 46, e);
+  sunLight.intensity *= weather.sun;
   if (moonlit) sunLight.color.set('#a9bfee');
   else blendStops(sunLight.color, SUN_COLOURS, e);
   skyLight.intensity = 0.13 + 0.43 * daylight + 0.1 * smoothstep(24, 46, e);
+  skyLight.intensity *= weather.sky;
   skyLight.color.set('#7f97cf').lerp(srgb('#c9d8f0'), daylight);
   skyLight.groundColor.set('#30343f').lerp(srgb('#8f8262'), daylight);
   renderer.toneMappingExposure = 1.12 - 0.2 * daylight;
   blendStops(scene.fog.color, FOG_COLOURS, e);
+  scene.fog.color.lerp(GREY_NIGHT.clone().lerp(GREY_DAY, daylight), weather.grey * 0.9);
+  sharedUniforms.uHaze.value.copy(scene.fog.color);
   // light in the windows: faint at midday, clear at dusk, and most go out late at night
   if (!lampMaterials) {
     const u = new Set();
@@ -139,7 +153,7 @@ export function setTimeOfDay(hours, immediate) {
   for (const [q, b, i] of lampMaterials)
     q.emissiveIntensity =
       b *
-      (e > 24 ? 1 - 0.7 * smoothstep(24, 46, e) : 0.72 + 0.28 * daylight) *
+      (e > 24 ? 1 - 0.7 * smoothstep(24, 46, e) * colourful : 0.72 + 0.28 * daylight) *
       (lateNight && i >= 0 && i != 3 ? 0.03 : 1);
   const na = performance.now();
   if (immediate || (Math.abs(timeOfDay - environmentTime) > 0.2 && na - environmentUpdated > 200)) {

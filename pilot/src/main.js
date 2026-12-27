@@ -27,6 +27,9 @@ import { HOUSES, isFree } from './visitor/collision.js';
 import { setFlying, toggleFlight } from './visitor/flight.js';
 import { keys } from './visitor/movement.js';
 import { PLACES, goToPlace } from './visitor/places.js';
+import { weather } from './weather/conditions.js';
+import { drops } from './weather/rain.js';
+import { initWeather, setWeather } from './weather/weather.js';
 import { resizeView, showPhoto } from './visitor/view.js';
 import { buildWorld } from './world.js';
 
@@ -120,6 +123,9 @@ const testApi = {
   cars,
   strokesLeft,
   surfaceAt,
+  weather,
+  setWeather,
+  isRaining: () => drops.visible,
 };
 
 initPointerInput();
@@ -138,6 +144,7 @@ buildWorld().then(() => {
   if (isMobile) sharedUniforms.uCloudSteps.value = 7;
   openAddress(location.hash.slice(1));
   openTime();
+  initWeather();
   state.ready = true;
   setTimeout(() => (byId('hint').style.opacity = 0), 14000);
   window.pilot = testApi;

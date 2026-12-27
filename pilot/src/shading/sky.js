@@ -33,6 +33,11 @@ export const skyDome = new THREE.Mesh(
   uniform float goldenHour;
   uniform float redness;
   uniform float envScale;
+  uniform vec2 uCloudDrift;
+  uniform float uCloudCover;
+  uniform float uGrey;
+  uniform float uMist;
+  uniform vec3 uHaze;
   float hs(vec3 p) {
     p = fract(p * .3183099 + .1);
     p *= 17.;
@@ -42,8 +47,8 @@ export const skyDome = new THREE.Mesh(
     return texture2DLodEXT(noiseMap, p, 0.).r;
   }
   float cloudCover(vec2 p) {
-    p = p * .00062 + uTime * vec2(.0011, .0005);
-    return s1(p) * .55 + s1(p * 2.3 + .37) * .27 + s1(p * 5.1 + .71) * .18;
+    p = p * .00062 + uCloudDrift;
+    return uCloudCover + s1(p) * .55 + s1(p * 2.3 + .37) * .27 + s1(p * 5.1 + .71) * .18;
   }
   void main() {
     vec3 d = normalize(vD);
@@ -60,7 +65,7 @@ export const skyDome = new THREE.Mesh(
       pow(smoothstep(0., .75, y), .62));
     c += mix(vec3(1., .80, .50), vec3(1., .52, .24), redness)
       * (pow(sd, 1400.) * 2.2 + pow(sd, 60.) * .18 + pow(sd, 9.) * .07)
-      * smoothstep(-.14, .01, sunDir.y);
+      * smoothstep(-.14, .01, sunDir.y) * (1. - uGrey);
     // night: dark sky, stars and moon
     if (daylight < 1.) {
       vec3 night = mix(vec3(.070, .095, .155), vec3(.014, .022, .052), smoothstep(0., .6, y));
@@ -84,6 +89,12 @@ export const skyDome = new THREE.Mesh(
       shaded = mix(shaded, vec3(.66, .70, .77), (1. - goldenHour) * .7);
       lit = mix(lit, vec3(1., .62, .42), redness * .8);
       shaded = mix(shaded, vec3(.42, .36, .46), redness * .8);
+      // under a grey sky the light comes from everywhere, and the clouds differ only a little from each other
+      float lump = s1(uCamera.xz * .00031 + d.xz / d.y * .29 + uCloudDrift * .5) * .6
+        + s1(d.xz / d.y * .83 + uCloudDrift * 1.3) * .4;
+      vec3 grey = mix(vec3(.47, .51, .57), vec3(.74, .77, .80), lump);
+      lit = mix(lit, grey * 1.05, uGrey);
+      shaded = mix(shaded, grey * .92, uGrey);
       lit = mix(vec3(.13, .155, .22), lit, daylight);
       shaded = mix(vec3(.040, .052, .088), shaded, daylight);
       for (int i = 0; i < 18; i++) {
@@ -114,8 +125,9 @@ export const skyDome = new THREE.Mesh(
         * .4;
       c =
         mix(c, mix(vec3(.93, .92, .93), vec3(1., .88, .72), sv) * mix(.13, 1., daylight),
-        smoothstep(.58, .95, w) * .34 * smoothstep(.04, .25, d.y));
+        smoothstep(.58, .95, w) * (1. - uGrey) * .34 * smoothstep(.04, .25, d.y));
     }
+    c = mix(c, uHaze, max(uGrey * exp(-max(d.y, 0.) * 7.), uMist * (1. - .25 * y)));
     gl_FragColor = vec4(c, 1.);
     // the environment map is stored as RGBE
     if (envScale > 0.) {
