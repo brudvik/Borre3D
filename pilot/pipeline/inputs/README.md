@@ -17,7 +17,7 @@ Files the pipeline needs but cannot make itself. They are committed. The large s
 | `terrain-10m.tif` | Heights every 10 m for the wide landscape. | ©Kartverket, CC BY 4.0 |
 | `addresses.json` | Today's addresses: address, x, y, property number, extra name. | ©Kartverket (address register), CC BY 4.0 |
 | `lakes-osm.json` | Outlines of Borrevannet and Adalstjern. | ©OpenStreetMap contributors, ODbL |
-| `church-glass.jpg` | The church windows, prepared by hand from photos in a paper about the church. | **Not cleared.** Must be cleared before the model is published. |
+| `church-glass.jpg` | The church windows, prepared by hand from photos in a paper by Kristine Aas Frøysa. | Used with permission, with credit. The copyright of the artist, Sverre Pettersen, is not checked. |
 
 A new run of `calibration/vegetation_1960.py` gives 1674 plants and not the 1678 in the file, because roads
 and houses were corrected after the file was made.
