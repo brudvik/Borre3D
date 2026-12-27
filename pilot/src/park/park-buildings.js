@@ -69,7 +69,7 @@ export function addCottage(name, wallColour, roofColour, eaves, hipped) {
     if (height > 5.5) build.window('g', 0, eaves + 0.1, eaves + 1.1, 0.8, X, O);
   }
   if (length > 8)
-    build.box(0.55, 1.3, 0.55, paint('#86503f', { kind: 4 }), halfLength * 0.3, height - 0.5, 0);
+    build.box(0.55, 1.3, 0.55, paint('#86503f', { kind: 6 }), halfLength * 0.3, height - 0.5, 0);
   build.finish();
   build.obstruct(0, 0, halfLength + 0.35, halfWidth + 0.35);
 }

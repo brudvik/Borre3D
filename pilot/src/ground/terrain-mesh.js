@@ -128,27 +128,24 @@ export function buildTerrain(grid, texture, isOuter, isPark = false, lowerBy = n
     gk *= mix(1., .62, smoothstep(.44, .495, ad) * (1. - as));
     ak = mix(ak, vec3(.205, .172, .132), (1. - smoothstep(.5, .60, ad + (a1 - .5) * .09)) * .55);
     float n1 = 1. - smoothstep(5., 20., kd), n2 = 1. - smoothstep(16., 60., kd);
-    vec2 g1 = vWorld.xz * 46. + (a1 - .5) * 3., g2 = vWorld.xz * 13. + (a3 - .5) * 4.;
+    vec2 g2 = vWorld.xz * 13. + (a3 - .5) * 4.;
     if (kd < 60.) {
-      vec2 s1 = kd < 30. ? pebble(g1) : vec2(.3, .5), s2 = pebble(g2 + 3.7);
+      vec3 stones = photo(7., vWorld.xz / 2.8);
+      vec2 s2 = pebble(g2 + 3.7);
       float loose = mix(1., .35, sp), large = step(.80, s2.y) * smoothstep(.05, .16, s2.x) * loose;
-      float fine = mix(.76, 1.26, s1.y) * mix(.80, 1., smoothstep(.0, .18, s1.x));
+      float fine = .1 + 1.8 * stones.r;
       gk *= mix(1., fine, n1 * loose);
       vec3 sk = mix(vec3(.40, .37, .33), vec3(.25, .20, .17), fract(s2.y * 9.))
         * mix(.75, 1.15, fract(s2.y * 23.));
       gk = mix(gk, sk * mix(.55, 1., smoothstep(.05, .3, s2.x)), large * n2 * .85);
       if (as > .05) {
         ak = wornAsphalt(ak, vWorld.xz, sp, a1, a3);
-        vec2 s3 = kd < 14. ? pebble(vWorld.xz * 70.) : vec2(.3, .5);
-        ak *= mix(1., mix(.84, 1.18, s3.y), 1. - smoothstep(4., 14., kd)) * (1. + (a1 - .5) * .16);
+        vec3 tar = photo(6., vWorld.xz / 1.5);
+        ak *= (.3 + 1.4 * tar.r) * (1. + (a1 - .5) * .16);
+        gravelNormal += vec3(tar.g - .5, 0., tar.b - .5) * .9 * as;
         ak = mix(ak, ak * .82, smoothstep(.62, .68, a4) * .5);
       }
-      if (kd < 16.) {
-        float e = .012;
-        vec2 sx = pebble(g1 + vec2(e * 46., 0.)), sy = pebble(g1 + vec2(0., e * 46.));
-        gravelNormal = vec3(min(s1.x, .3) - min(sx.x, .3), 0., min(s1.x, .3) - min(sy.x, .3)) * .55
-          * (1. - smoothstep(4., 13., kd)) * gr * loose * (1. - as);
-      }
+      gravelNormal += vec3(stones.g - .5, 0., stones.b - .5) * 1.7 * gr * loose * (1. - as);
     }
     gk *= 1. + (a3 - .5) * .30 + (a1 - .5) * .22;
     float lum0 = dot(k0, vec3(.3, .6, .1));

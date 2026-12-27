@@ -32,6 +32,7 @@ import { buildRain } from './weather/rain.js';
 import { buildLife } from './life/life.js';
 import { placeGardenThings } from './outdoors/garden-things.js';
 import { buildRailway } from './railway/railway.js';
+import { loadSurfaces } from './shading/photo-surface.js';
 import { sharedUniforms } from './shading/uniforms.js';
 import { buildHedges, createHedgeMaterial } from './vegetation/hedges.js';
 import { plantShrubs } from './vegetation/shrubs.js';
@@ -65,6 +66,7 @@ export async function buildWorld() {
     t.encoding = THREE.LinearEncoding;
     sharedUniforms[k].value = t;
   }
+  sharedUniforms.surfaceMap.value = await loadSurfaces(isMobile ? 512 : 1024);
   byId('photo').src = DATA.images.photo1960;
   bakeContactShadows();
 

@@ -18,6 +18,14 @@ Credits: Widerøe / National Library of Norway (public domain), ©norgeibilder.n
 
 The credits are in the panel "Hva er ekte?" and must stay there.
 
+## Surfaces
+
+The wood, roof tiles, brick, stone, plaster, asphalt, gravel and bark are photographs from [Poly Haven](https://polyhaven.com)
+under CC0, which asks for no credit: fine_grained_wood, wood_peeling_paint_weathered, ceramic_roof_01, red_brick_03,
+granular_concrete, white_plaster_rough_01, worn_asphalt, gravel_floor_02, bark_brown_02 and pine_bark. They are not from
+Borre. Only the structure is used; the colours are those of the houses. The originals (1K, `diff` and `nor_gl`) are in
+`research/01_fritt_public-domain/polyhaven_cc0`, which is not in git.
+
 ## Church
 
 - Roof heights are from the surface model of Kartverket. Windows, doors, the turret and the bricked-up door follow

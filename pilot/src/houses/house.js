@@ -211,7 +211,7 @@ export function buildHouse(record) {
     }
   // chimneys
   if ((!isOutbuilding && length > 6.5 && ridge > 4.5) || name == 'v_verksted') {
-    const wallMat = paint(hash % 3 ? '#8b5243' : '#b3aea2', { kind: 4 });
+    const wallMat = paint(hash % 3 ? '#8b5243' : '#b3aea2', { kind: hash % 3 ? 6 : 5 });
     for (const u of length > 11.5 ? [-0.2, 0.22] : [0.12]) {
       build.box(0.62, 1.55, 0.62, wallMat, u * length, ridge - 0.55, 0);
       build.box(0.76, 0.12, 0.76, stoneMat, u * length, ridge + 0.95, 0);

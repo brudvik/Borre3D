@@ -13,7 +13,7 @@ export const WEATHERING_GLSL = `
     float big = texture2D(noiseMap, vec2(s, P.y) * .045 + P.xz * .003).r;
     float fine = texture2D(noiseMap, vec2(s, P.y) * 1.7).g;
     // some houses were painted last year, and some long ago
-    float age = smoothstep(.15, .85, texture2D(noiseMap, floor(P.xz / 26.) * .173).r);
+    float age = smoothstep(.15, .85, texture2D(noiseMap, P.xz * .0083).r);
     if (k < 2.5) {
       // the sun bleaches the south side, and rain draws lines downwards
       vec3 bleached = mix(c, vec3(dot(c, vec3(.3, .6, .1))), .4) * 1.1 + .012;
@@ -25,10 +25,6 @@ export const WEATHERING_GLSL = `
       c *= mix(vec3(1.), vec3(.68, .61, .50), splash * .7);
       float algae = smoothstep(.45, .9, big) * (1. - smoothstep(.4, 2.6, h)) * north * north;
       c *= mix(vec3(1.), vec3(.76, .86, .66), algae * .8);
-      // bare grey wood where the paint has come off
-      float chip = texture2D(noiseMap, vec2(s * .9, P.y * .26)).g * .6 + fine * .4;
-      float bare = smoothstep(.0, .05, chip - .88 + .11 * age) * (1. - smoothstep(.5, 2.8, h));
-      c = mix(c, vec3(.215, .195, .168) * (.8 + .4 * fine), bare * .6 * (1. - smoothstep(12., 45., d)));
     }
     else if (k < 3.5) {
       // moss grows where the sun does not dry the tiles, and lichen makes light spots

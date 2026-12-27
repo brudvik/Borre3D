@@ -40,6 +40,12 @@ The last three may be left out.
 | `A`, `R` | balcony with railing, balcony with a boarded front |
 | `W` | terrace with steps and an awning |
 
+## surfaces/
+
+Photographed surfaces from Poly Haven, packed by `python -m pipeline surfaces`. Red is the brightness (0.5 is the mean;
+in `flakes.jpg` it is where the paint has come off), and green and blue are the slope to the right and upwards. The order
+of the layers is given in `tools/build.mjs`, and used in `shading/photo-surface.js`.
+
 ## scene.json
 
 Terrain grids (`nearTerrain`, `farTerrain`, `parkTerrain`, `wideTerrain`) have the north-west corner `x0`, `y0`, the

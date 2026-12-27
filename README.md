@@ -67,6 +67,7 @@ When a rule is broken, split or document the code. Do not raise the limits.
   through `movingObstacles` in `visitor/collision.js`.
 - **Sound** is made in the browser (`sound/`), without recordings. It starts after the first click or key.
 - **Weather** is a set of numbers in `weather/conditions.js` that light, sky, fog, clouds and wet ground read.
+- **Photographed surfaces** are layers of one texture (`shading/photo-surface.js`), and tint the colours of the houses.
 - **Wear** on paint, roofs and asphalt is GLSL in `shading/weathering.js`.
 
 ## Addresses

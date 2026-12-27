@@ -3,6 +3,7 @@
  */
 import { WEATHERING_GLSL } from './weathering.js';
 import { CLOUD_GLSL, PEBBLE_GLSL, RELIEF_GLSL, WET_GLSL } from './shader-chunks.js';
+import { PHOTO_GLSL } from './photo-surface.js';
 import { sharedUniforms } from './uniforms.js';
 
 /**
@@ -12,6 +13,7 @@ import { sharedUniforms } from './uniforms.js';
  * @param {Object} [options] - settings
  */
 export function patchMaterial(material, options = {}) {
+  const hasPhoto = options.kind || options.baked || options.ground || options.bark;
   const n = JSON.stringify(options);
   material.customProgramCacheKey = () => n + material.type;
   material.onBeforeCompile = (s) => {
@@ -83,6 +85,7 @@ export function patchMaterial(material, options = {}) {
   ${CLOUD_GLSL}
   ${WET_GLSL}
   ${RELIEF_GLSL}
+  ${hasPhoto ? PHOTO_GLSL : ''}
   ${options.kind || options.baked ? WEATHERING_GLSL : ''}
   ${options.detailed ? PEBBLE_GLSL : ''}
   ${options.fragmentHead || ''}
@@ -98,7 +101,7 @@ export function patchMaterial(material, options = {}) {
       );
     if (options.mapCode)
       f = f.replace('#include <map_fragment>', '#include <map_fragment>\n' + options.mapCode);
-    if (material.isMeshStandardMaterial && (options.kind || options.baked || options.ground || options.water))
+    if (material.isMeshStandardMaterial && (hasPhoto || options.water))
       f = f.replace(
         '#include <normal_fragment_maps>',
         `#include <normal_fragment_maps>
@@ -131,10 +134,16 @@ export function patchMaterial(material, options = {}) {
   ${options.detailed ? 'ti+=gravelNormal;' : ''}
   wetGround(diffuseColor.rgb, roughnessFactor, ti, vWorld, gs, kd2);
 `
-          : `
+          : options.bark
+            ? `
+  vec3 ti = barkSurface(diffuseColor.rgb, vWorld, nw, vUv, ${options.bark.map((v) => v.toFixed(2))});
+  wetWall(diffuseColor.rgb, roughnessFactor, nw);
+`
+            : `
   if (!gl_FrontFacing) nw = -nw;
   float kindOf = ${options.baked ? 'vBaked.x' : options.kind.toFixed(1)};
   vec3 ti = relief(kindOf, vWorld, nw, kd2, mk);
+  ti += photoSurface(kindOf, diffuseColor.rgb, roughnessFactor, vWorld, nw, vHeight, kd2);
   diffuseColor.rgb = weather(kindOf, diffuseColor.rgb, vWorld, nw, vHeight, kd2);
   wetWall(diffuseColor.rgb, roughnessFactor, nw);
 `
@@ -159,6 +168,9 @@ export function patchMaterial(material, options = {}) {
         `#include <envmap_fragment>
   {
     vec3 vv = normalize(vWorld - cameraPosition);
+    // some branches are yellower and some are darker
+    float tone = texture2D(noiseMap, vWorld.xz * .19 + vWorld.y * .07).g;
+    outgoingLight *= mix(vec3(.74, .80, .84), vec3(1.24, 1.17, .98), tone);
     outgoingLight += diffuseColor.rgb * vec3(1., .86, .46) * pow(max(dot(vv, sunDir), 0.), 3.) * .55
       * daylight;
   }

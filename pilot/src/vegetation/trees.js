@@ -13,6 +13,9 @@ import { barkTexture, foliageTextures } from './foliage.js';
 import { growTree } from './tree-growth.js';
 import { TREE_TYPES } from './tree-types.js';
 
+/** Layer in the photographed surfaces and strength of the furrows, where it is not the bark of a broadleaf. */
+const BARK = { birch: [8, 0.3], spruce: [9, 0.8], conifer: [9, 1], copperBeech: [8, 0.4] };
+
 /**
  * Plants the trees that were measured in the photos.
  *
@@ -34,7 +37,7 @@ export function plantMeasuredTrees(treeModels) {
           roughness: 1,
           envMapIntensity: 0.2,
         }),
-        { sway: 1 },
+        { sway: 1, bark: BARK[n] ?? [8, 1] },
       ),
       depthMat = new THREE.MeshDepthMaterial({
         depthPacking: THREE.RGBADepthPacking,

@@ -72,7 +72,7 @@ export const whitePaint = paint('#f1efe6');
 export const foundationStone = paint('#8b8880', { kind: 4 });
 
 /** Brick for chimneys. */
-export const chimneyBrick = paint('#86503f', { kind: 4 });
+export const chimneyBrick = paint('#86503f', { kind: 6 });
 
 /**
  * A box of walls, open at the top.

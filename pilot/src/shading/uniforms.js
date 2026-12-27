@@ -22,6 +22,8 @@ export const sharedUniforms = {
   uWet: { value: 0 },
   /** Colour of the haze, as shown on the screen. */
   uHaze: { value: new THREE.Color() },
+  /** Photographed surfaces in layers. */
+  surfaceMap: { value: null },
   uCloudShadow: { value: 1 },
   uCloudSteps: { value: 14 },
   noiseMap: { value: null },

@@ -11,7 +11,7 @@ import { scene } from '../core/stage.js';
 import { groundHeight } from '../core/terrain.js';
 
 /**
- * Drawn textures for plaster and roof tiles.
+ * Drawn colours for plaster and roof tiles. The surface itself comes from photographs.
  */
 function churchTextures() {
   const plaster = canvasTexture(256, 256, (x, w) => {
@@ -32,9 +32,8 @@ function churchTextures() {
     for (let j = 0; j < 16; j++)
       for (let i = 0; i < 16; i++) {
         x.fillStyle = `hsl(${randomBetween(9, 19)},${randomBetween(38, 52)}%,${randomBetween(36, 50)}%)`;
-        x.fillRect(i * 16, j * 16, 15, 13);
-        x.fillStyle = '#0003';
-        x.fillRect(i * 16 + 12, j * 16, 4, 16);
+        x.globalAlpha = 0.35;
+        x.fillRect(i * 16 - 8, j * 16 - 8, 32, 32);
       }
   });
   brick.wrapS = brick.wrapT = 1000;

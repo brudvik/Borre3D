@@ -6,13 +6,53 @@ import { random, randomBetween } from '../core/random.js';
 import { state } from '../core/state.js';
 
 /**
+ * Draws one leaf with a point, a midrib and one side in shade. Petals and needles are plain ellipses.
+ *
+ * @param {CanvasRenderingContext2D} x - drawing context, placed in the middle of the leaf
+ * @param {number} length - half the length
+ * @param {number} width - half the width
+ * @param {boolean} asMask - true when only the outline counts
+ */
+function drawLeaf(x, length, width, asMask) {
+  const isPlain = width > length * 0.75 || width < length * 0.3;
+  x.beginPath();
+  if (isPlain) x.ellipse(0, 0, length, width, 0, 0, 7);
+  else {
+    x.moveTo(-length, 0);
+    x.bezierCurveTo(-length * 0.6, -width * 1.35, length * 0.35, -width * 1.15, length * 1.1, 0);
+    x.bezierCurveTo(length * 0.35, width * 1.15, -length * 0.6, width * 1.35, -length, 0);
+  }
+  x.fill();
+  if (asMask || isPlain) return;
+  x.save();
+  x.clip();
+  x.fillStyle = '#0a140622';
+  x.fillRect(-length, 0, length * 2.2, width * 1.4);
+  x.strokeStyle = '#f4f6c03c';
+  x.lineWidth = length * 0.07;
+  x.beginPath();
+  x.moveTo(-length, 0);
+  x.lineTo(length, 0);
+  for (let k = -2; k < 3; k++)
+    for (const side of [-1, 1]) {
+      x.moveTo(k * length * 0.3, 0);
+      x.lineTo((k + 1.1) * length * 0.3, side * width * 0.85);
+    }
+  x.stroke();
+  x.restore();
+}
+
+/**
  * Draws twigs with leaves: one colour texture and one mask.
  *
  * @param {Object} species - species from TREE_TYPES
  */
 export function foliageTextures(species) {
   const roofColour = (asMask) =>
-    canvasTexture(256, 256, (x, w) => {
+    canvasTexture(512, 512, (x) => {
+      // drawn as if it were 256 wide
+      const w = 256;
+      x.scale(2, 2);
       x.fillStyle = asMask ? '#000' : species.leafColours[0];
       x.fillRect(0, 0, w, w);
       const s0 = state.randomSeed;
@@ -55,9 +95,7 @@ export function foliageTextures(species) {
               g.addColorStop(1, ly < 0.5 ? species.leafColours[1] : species.leafColours[2]);
               x.fillStyle = g;
             }
-            x.beginPath();
-            x.ellipse(0, 0, q, q * species.leafFlatness, 0, 0, 7);
-            x.fill();
+            drawLeaf(x, q, q * species.leafFlatness, asMask);
             x.restore();
           }
         if (d > 0)
@@ -80,7 +118,7 @@ export function foliageTextures(species) {
 }
 
 /**
- * Draws bark, with dark marks for birch.
+ * Draws the colour of bark, with dark marks for birch. The furrows come from photographs.
  *
  * @param {string} colour - CSS colour
  * @param {boolean} isBirch - true for the pattern of birch bark
@@ -92,10 +130,15 @@ export function barkTexture(colour, isBirch) {
     for (let i = 0; i < (isBirch ? 70 : 260); i++) {
       x.fillStyle = isBirch
         ? `rgba(30,26,24,${randomBetween(0.4, 0.9)})`
-        : `rgba(${random() < 0.5 ? '20,15,10' : '190,175,155'},${random() * 0.28})`;
-      isBirch
-        ? x.fillRect(random() * w, random() * h, randomBetween(6, 34), randomBetween(1, 5))
-        : x.fillRect(random() * w, random() * h, randomBetween(1, 4), randomBetween(12, 60));
+        : `rgba(${random() < 0.5 ? '20,15,10' : '190,175,155'},${random() * 0.1})`;
+      if (isBirch) {
+        // marks with thin ends, lying across the stem
+        const [left, top] = [random() * w, random() * h];
+        const [length, height] = [randomBetween(6, 34), randomBetween(1, 5)];
+        x.beginPath();
+        x.ellipse(left + length / 2, top, length / 2, height / 2, 0, 0, 7);
+        x.fill();
+      } else x.fillRect(random() * w, random() * h, randomBetween(1, 4), randomBetween(12, 60));
     }
   });
   t.wrapS = t.wrapT = 1000;

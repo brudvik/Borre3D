@@ -30,6 +30,20 @@ const IMAGES = {
   photo1960: 'photo-1960.jpg',
 };
 
+/** Photographed surfaces, in the order of the layers in `shading/photo-surface.js`. */
+const SURFACES = [
+  'grain',
+  'flakes',
+  'tiles',
+  'brick',
+  'concrete',
+  'plaster',
+  'asphalt',
+  'gravel',
+  'bark',
+  'pine',
+];
+
 /** Reads a text file in the pilot folder. */
 const text = (name) => readFileSync(path.join(ROOT, name), 'utf8').replaceAll('\r\n', '\n');
 
@@ -40,12 +54,10 @@ const text = (name) => readFileSync(path.join(ROOT, name), 'utf8').replaceAll('\
  */
 function readData() {
   const data = Object.fromEntries(DATA_FILES.map((name) => [name, JSON.parse(text(`data/${name}.json`))]));
-  data.images = Object.fromEntries(
-    Object.entries(IMAGES).map(([name, file]) => [
-      name,
-      `data:image/jpeg;base64,${readFileSync(path.join(ROOT, 'data', file)).toString('base64')}`,
-    ]),
-  );
+  const picture = (file) =>
+    `data:image/jpeg;base64,${readFileSync(path.join(ROOT, 'data', file)).toString('base64')}`;
+  data.images = Object.fromEntries(Object.entries(IMAGES).map(([name, file]) => [name, picture(file)]));
+  data.surfaces = SURFACES.map((name) => picture(`surfaces/${name}.jpg`));
   return data;
 }
 
