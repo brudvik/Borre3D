@@ -1,0 +1,63 @@
+/* One contribution, with the review beside it on wide screens. */
+.columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  gap: 24px 40px;
+  margin-top: 16px;
+  align-items: start;
+}
+form {
+  padding: 20px;
+  border-radius: 10px;
+  background: var(--paper);
+}
+.message {
+  font-size: 18px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+dl {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 6px 20px;
+  margin: 0;
+}
+dt {
+  color: var(--quiet);
+}
+dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.files {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 16px;
+}
+figure {
+  margin: 0;
+  min-width: 0;
+}
+img {
+  display: block;
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 8px;
+  background: var(--tint);
+}
+figcaption {
+  display: grid;
+  gap: 2px;
+  padding-top: 6px;
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+.again {
+  color: var(--accent);
+}
+@media (max-width: 860px) {
+  .columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

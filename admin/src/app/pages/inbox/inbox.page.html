@@ -1,0 +1,52 @@
+<div class="stack">
+  <h1>Innsendinger</h1>
+  <div class="row filters" role="group" aria-label="Vis">
+    @for (filter of filters; track filter) {
+    <button [attr.aria-pressed]="status() === filter" (click)="show(filter)">
+      {{ filter ? statuses[filter] : 'Alle' }}&nbsp;<span>{{ count(filter) }}</span>
+    </button>
+    }
+  </div>
+  <form class="row" role="search" (ngSubmit)="find(text.value)">
+    <input
+      #text
+      class="search"
+      type="search"
+      aria-label="Søk"
+      placeholder="Søk i tekst, navn, sted eller husnummer"
+    />
+    <button>Søk</button>
+  </form>
+  @if (list.error(); as error) {
+  <p class="error" role="alert">{{ errorText(error) }}</p>
+  } @if (shown(); as inbox) {
+  <ul>
+    @for (line of inbox.items; track line.id) {
+    <li>
+      <a [routerLink]="['/contributions', line.id]">
+        <span class="top">
+          <b>{{ line.houseId ?? line.place ?? 'Uten sted' }}</b>
+          <span class="status" [class.new]="line.status === 'new'">{{ statuses[line.status] }}</span>
+        </span>
+        <span class="excerpt">{{ line.excerpt || 'Bare filer, ingen tekst' }}</span>
+        <span class="quiet">
+          {{ kinds[line.kind] }} fra {{ line.name ?? 'ukjent' }}, {{ timeText(line.sentAtUtc) }}{{
+          filesText(line.fileCount) }}
+        </span>
+      </a>
+    </li>
+    } @empty {
+    <li class="empty">
+      {{ search() || status() ? 'Ingen innsendinger passer til dette.' : 'Ingen har sendt inn noe ennå. Det
+      folk sender fra modellen, kommer hit.' }}
+    </li>
+    }
+  </ul>
+  @if (pages() > 1) {
+  <div class="row">
+    <button [disabled]="page() === 1" (click)="page.set(page() - 1)">Nyere</button>
+    <span>Side {{ page() }} av {{ pages() }}</span>
+    <button [disabled]="page() >= pages()" (click)="page.set(page() + 1)">Eldre</button>
+  </div>
+  } }
+</div>

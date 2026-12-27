@@ -1,0 +1,43 @@
+{
+  "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
+  "version": 1,
+  "cli": { "packageManager": "npm", "analytics": false },
+  "projects": {
+    "admin": {
+      "projectType": "application",
+      "root": "",
+      "sourceRoot": "src",
+      "prefix": "b3d",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:application",
+          "options": {
+            "browser": "src/main.ts",
+            "baseHref": "/admin/",
+            "outputPath": { "base": "dist", "browser": "" },
+            "tsConfig": "tsconfig.app.json",
+            "styles": ["src/styles/base.css", "src/styles/controls.css"]
+          },
+          "configurations": {
+            "production": {
+              "outputHashing": "all",
+              "budgets": [{ "type": "initial", "maximumWarning": "500kB", "maximumError": "1MB" }]
+            },
+            "development": { "optimization": false, "extractLicenses": false, "sourceMap": true }
+          },
+          "defaultConfiguration": "production"
+        },
+        "serve": {
+          "builder": "@angular/build:dev-server",
+          "options": {
+            "buildTarget": "admin:build:development",
+            "proxyConfig": "proxy.conf.json",
+            "port": 4216,
+            "servePath": "/admin/"
+          }
+        },
+        "test": { "builder": "@angular/build:unit-test" }
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+<main class="gate">
+  <div class="stack">
+    <h1>Sett opp Borre3D</h1>
+    @if (status.error()) {
+    <p class="error" role="alert">Får ikke kontakt med serveren. Last siden på nytt.</p>
+    } @if (status.value(); as setup) { @if (setup.codeRequired) {
+    <label>
+      Kode fra serveren
+      <small>
+        Du er utenfor lokalnettet, eller det er over en time siden serveren startet. Koden står i {{
+        setup.codeFile }} på serveren.
+      </small>
+      <input name="code" autocomplete="off" [ngModel]="code()" (ngModelChange)="code.set($event)" />
+    </label>
+    } @if (setup.step === 'database') {
+    <b3d-database-step [code]="code()" (saved)="status.reload()" />
+    } @else {
+    <p>Databasen er klar. Nå mangler bare passnøkkelen du skal logge inn med.</p>
+    <form class="stack" (ngSubmit)="register()">
+      <label>
+        Navn på passnøkkelen
+        <small>For å kjenne den igjen hvis du legger til flere.</small>
+        <input name="name" maxlength="60" required [ngModel]="name()" (ngModelChange)="name.set($event)" />
+      </label>
+      <p class="quiet">Passnøkkelen virker bare på adressen <b>{{ address }}</b>.</p>
+      @if (onlyHere) {
+      <p class="error">
+        Du er på localhost, så passnøkkelen vil bare virke på denne maskinen. Skal siden ligge på nett, bør du
+        åpne oppsettet på den endelige adressen før du går videre.
+      </p>
+      } @if (error(); as text) {
+      <p class="error" role="alert">{{ text }}</p>
+      }
+      <button class="main" [disabled]="busy()">Registrer passnøkkel</button>
+    </form>
+    } }
+  </div>
+</main>

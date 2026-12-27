@@ -1,0 +1,44 @@
+<form class="stack" (ngSubmit)="save()">
+  <p>Først databasen. Den må være MySQL 5.7 eller nyere. Passordet lagres kryptert på serveren.</p>
+  <div class="two">
+    <label>MySQL-server <input name="host" required [(ngModel)]="details.host" /></label>
+    <label>Port <input name="port" inputmode="numeric" required [(ngModel)]="details.port" /></label>
+  </div>
+  <label>Database <input name="database" required [(ngModel)]="details.database" /></label>
+  <label>Brukernavn <input name="user" autocomplete="off" required [(ngModel)]="details.userName" /></label>
+  <label>
+    Passord
+    <input name="password" type="password" autocomplete="new-password" [(ngModel)]="details.password" />
+  </label>
+  <details>
+    <summary>Finnes ikke databasen ennå?</summary>
+    <div class="stack">
+      <p class="quiet">
+        Oppgi en MySQL-administrator, så lages databasen og tabellene for deg. Kontoen brukes én gang og
+        lagres ikke. Brukeren over må finnes fra før.
+      </p>
+      <label>
+        Administrator
+        <input name="admin" autocomplete="off" placeholder="root" [(ngModel)]="details.adminUserName" />
+      </label>
+      <label>
+        Passord for administrator
+        <input
+          name="adminPassword"
+          type="password"
+          autocomplete="new-password"
+          [(ngModel)]="details.adminPassword"
+        />
+      </label>
+    </div>
+  </details>
+  @if (error(); as text) {
+  <p class="error" role="alert">{{ text }}</p>
+  } @if (version(); as found) {
+  <p class="good" role="status">Det virker. Serveren har MySQL {{ found }}.</p>
+  }
+  <div class="row">
+    <button class="main" [disabled]="busy()">{{ busy() ? 'Vent litt …' : 'Lagre og gå videre' }}</button>
+    <button type="button" [disabled]="busy()" (click)="test()">Test tilkoblingen</button>
+  </div>
+</form>

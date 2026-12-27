@@ -1,0 +1,94 @@
+<a routerLink="/">Alle innsendinger</a>
+@if (item.error(); as error) {
+<p class="error" role="alert">{{ errorText(error) }}</p>
+} @else if (item.value(); as sent) {
+<div class="columns">
+  <article class="stack">
+    <h1>{{ sent.houseId ?? sent.place ?? 'Uten sted' }}</h1>
+    <p class="quiet">{{ kinds[sent.kind] }}, sendt {{ timeText(sent.sentAtUtc) }}</p>
+    @if (sent.message) {
+    <p class="message">{{ sent.message }}</p>
+    }
+    <dl>
+      @if (sent.houseId && sent.place) {
+      <dt>Sted</dt>
+      <dd>{{ sent.place }}</dd>
+      }
+      <dt>Navn</dt>
+      <dd>{{ sent.name ?? 'Ikke oppgitt' }}</dd>
+      <dt>Kontakt</dt>
+      <dd>{{ sent.contact ?? 'Ikke oppgitt' }}</dd>
+      <dt>Skal krediteres</dt>
+      <dd>{{ sent.credit ?? 'Ikke oppgitt' }}</dd>
+    </dl>
+    @if (sent.houseId) {
+    <a [href]="'/#' + sent.houseId" target="_blank">Vis {{ sent.houseId }} i modellen</a>
+    }
+    <h2>Filer</h2>
+    <div class="files">
+      @for (file of sent.files; track file.id) {
+      <figure>
+        @if (file.canShow) {
+        <a [href]="'/api/admin/files/' + file.id + '?show=true'" target="_blank">
+          <img [src]="'/api/admin/files/' + file.id + '?show=true'" [alt]="file.fileName" loading="lazy" />
+        </a>
+        }
+        <figcaption>
+          <a [href]="'/api/admin/files/' + file.id" download>{{ file.fileName }}</a>
+          <span class="quiet">{{ sizeText(file.size) }}</span>
+          @if (file.sentBefore) {
+          <span class="again">Samme fil er sendt inn før</span>
+          }
+        </figcaption>
+      </figure>
+      } @empty {
+      <p class="quiet">Ingen filer fulgte med.</p>
+      }
+    </div>
+    @if (limits.hasValue()) {
+    <b3d-drop-zone [limits]="limits.value()" [busy]="busy() === 'sending'" (files)="addFiles($event)" />
+    }
+  </article>
+  @if (review(); as form) {
+  <form class="stack" (ngSubmit)="save()">
+    <h2>Vurdering</h2>
+    <label>
+      Status
+      <select name="status" [ngModel]="form.status" (ngModelChange)="change({ status: $event })">
+        @for (status of statuses; track status[0]) {
+        <option [value]="status[0]">{{ status[1] }}</option>
+        }
+      </select>
+    </label>
+    <label>
+      Husnummer
+      <input
+        name="house"
+        placeholder="BORRE-009"
+        [ngModel]="form.houseId"
+        (ngModelChange)="change({ houseId: $event })"
+      />
+    </label>
+    <label>
+      Notat
+      <small>Bare du ser dette.</small>
+      <textarea name="note" [ngModel]="form.note" (ngModelChange)="change({ note: $event })"></textarea>
+    </label>
+    <button class="main" [disabled]="!!busy()">Lagre</button>
+    @if (message(); as text) {
+    <p class="good" role="status">{{ text }}</p>
+    } @if (error(); as text) {
+    <p class="error" role="alert">{{ text }}</p>
+    } @if (confirming()) {
+    <p>Innsendingen og filene slettes for godt. Det kan ikke angres.</p>
+    <div class="row">
+      <button type="button" class="main" [disabled]="!!busy()" (click)="remove()">Slett for godt</button>
+      <button type="button" (click)="confirming.set(false)">Avbryt</button>
+    </div>
+    } @else {
+    <button type="button" (click)="confirming.set(true)">Slett innsendingen</button>
+    }
+  </form>
+  }
+</div>
+}

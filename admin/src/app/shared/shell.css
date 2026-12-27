@@ -1,0 +1,65 @@
+/* The bar at the top. It is dark in both themes, like the one in the model. */
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 20px;
+  padding: 8px max(16px, env(safe-area-inset-right)) 8px max(16px, env(safe-area-inset-left));
+  background: var(--bar);
+  color: #f6f3ea;
+}
+b {
+  font:
+    600 20px/1 Georgia,
+    serif;
+}
+nav {
+  display: flex;
+  flex: 1;
+  gap: 4px;
+}
+a,
+button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 8px;
+  color: #e3e1d6;
+  font-size: 15px;
+  text-decoration: none;
+}
+a:hover,
+button:hover:not(:disabled) {
+  background: #ffffff1f;
+}
+.here {
+  background: #ffd23f;
+  color: #141c19;
+}
+.here:hover {
+  background: #ffd23f;
+}
+:focus-visible {
+  outline-color: #ffd23f;
+}
+main {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 28px 16px 64px;
+}
+@media (max-width: 620px) {
+  nav {
+    order: 3;
+    flex-basis: 100%;
+    overflow-x: auto;
+  }
+  button {
+    margin-left: auto;
+  }
+  a {
+    padding: 0 10px;
+    white-space: nowrap;
+  }
+}

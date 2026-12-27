@@ -1,0 +1,86 @@
+/* Colours and basic elements. The colours are those of the model: dark green, paper, red and yellow. */
+:root {
+  color-scheme: light dark;
+  --page: light-dark(#ece7da, #121815);
+  --paper: light-dark(#f9f6ee, #1c2420);
+  --field: light-dark(#ffffff, #141b18);
+  --text: light-dark(#1d2622, #ece9de);
+  --quiet: light-dark(#55605a, #a7b0aa);
+  --line: light-dark(#d5cebc, #35403a);
+  --edge: light-dark(#80887f, #76827b);
+  --accent: light-dark(#8f2f2a, #e5867d);
+  --accent-text: light-dark(#ffffff, #1b0f0d);
+  --tint: light-dark(#efe2d6, #2b2f2a);
+  --good: light-dark(#2b6340, #8bc79f);
+  --bar: #141c19;
+  --focus: light-dark(#8f2f2a, #ffd23f);
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  background: var(--page);
+}
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background: var(--page);
+  color: var(--text);
+  font:
+    16px/1.5 "Segoe UI",
+    system-ui,
+    sans-serif;
+}
+h1,
+h2 {
+  font-family: Georgia, serif;
+  font-weight: 600;
+  line-height: 1.2;
+  margin: 0;
+  text-wrap: balance;
+}
+h1 {
+  font-size: 28px;
+}
+h2 {
+  font-size: 20px;
+}
+p {
+  margin: 0;
+  max-width: 68ch;
+}
+a {
+  color: var(--accent);
+}
+code {
+  font:
+    600 15px/1 Consolas,
+    monospace;
+}
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+.quiet {
+  color: var(--quiet);
+}
+.stack {
+  display: grid;
+  gap: 16px;
+  align-content: start;
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+.gate {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 24px 16px;
+}
+.gate > * {
+  width: min(520px, 100%);
+}
