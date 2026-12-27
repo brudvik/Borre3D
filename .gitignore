@@ -1,0 +1,14 @@
+# Generated output
+/pilot/index.html
+__pycache__/
+node_modules/
+
+# Collected archive material: large, and with mixed licences. The catalogues and README stay in git.
+/research/0*/
+/research/_miniatyrer/
+/research/_verktoy/*.json
+/research/_verktoy/*.log
+/research/_verktoy/*.txt
+
+# Large intermediate files used by the data pipeline
+/pilot/work/

@@ -1,0 +1,6 @@
+python - <<'P'
+s=open("D:/Development/Sources/Borre3D/pilot/index.html",encoding="utf8").read();i=s.rindex("</body>") if "</body>" in s else len(s)
+open("ref/fl.html","w",encoding="utf8").write(s[:i]+'''<script>console.log("RED "+matchMedia('(prefers-reduced-motion:reduce)').matches);const tv=setInterval(()=>{if(!window.pilot)return;clearInterval(tv);let n=0,f=[];const g=setInterval(()=>{const o=[];pilot.sc.traverse(q=>{if(q.isMesh&&q.geometry.attributes.position&&q.geometry.attributes.position.count==161)o.push(q.geometry.attributes.position)});f.push(o.map(p=>[p.getX(157).toFixed(2),p.getY(157).toFixed(2),p.getZ(157).toFixed(2)].join('/')).join(' '));console.log("FLAGG "+f[f.length-1]);if(++n==6){clearInterval(g);console.log("SLUTT")}},500)},300)</script>'''+s[i:])
+P
+timeout 40 "/c/Program Files/Google/Chrome/Application/chrome.exe" --headless=new --user-data-dir="$PWD/chr_fl" --use-angle=d3d11 --window-size=800,500 --remote-debugging-port=0 --enable-logging=stderr --v=0 $1 "file:///$(cygpath -m "$PWD")/ref/fl.html#@-222,-283,340,14,2" >hh/fl.log 2>&1 & p=$!
+for i in $(seq 38); do sleep 1; grep -aqE "SLUTT|Uncaught" hh/fl.log && break; done; kill $p 2>/dev/null; grep -aoE "(RED|FLAGG|Uncaught)[^\"]*" hh/fl.log
