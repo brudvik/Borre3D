@@ -12,7 +12,8 @@ Credits: Widerøe / National Library of Norway (public domain), ©norgeibilder.n
 
 - `church-glass.jpg` is made from pictures in a paper by Kristine Aas Frøysa, who has given permission to use them with
   credit (told by the project owner, 27 December 2026). The credit is in the panel "Hva er ekte?" and must stay there.
-  The stained glass itself is by Sverre Pettersen (1927). His copyright is a separate question, and is not checked.
+  The stained glass itself is by Sverre Pettersen (1927). He died on
+  15 March 1959, so his work is normally protected to the end of 2029. That permission is not in place.
 - Pictures from the Facebook group "Du vet du kommer fra Borre" may be used as models, by agreement with the group.
 
 ## Church
