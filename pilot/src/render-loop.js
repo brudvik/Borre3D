@@ -1,0 +1,122 @@
+/**
+ * @file Draws one frame: movement, light, sky, compass and bloom.
+ */
+import { SCENE, byId, vec3 } from './core/helpers.js';
+import { camera, reducedMotion, renderer, scene, sunLight } from './core/stage.js';
+import { state } from './core/state.js';
+import { groundHeight, insideNear, insidePark } from './core/terrain.js';
+import { drawCompass } from './hud/compass.js';
+import { setSimpleGraphics, simpleGraphics } from './hud/graphics-quality.js';
+import { setTimeOfDay, timeOfDay } from './hud/time-of-day.js';
+import { waveFlags } from './landmarks/flags.js';
+import { updateParkForest } from './park/park-forest.js';
+import { createBloom } from './shading/bloom.js';
+import { skyDome } from './shading/sky.js';
+import { sharedUniforms, sunDirection } from './shading/uniforms.js';
+import { keys, moveFlying, moveOrbiting, moveWalking, stick } from './visitor/movement.js';
+
+/** Time of the last frame. */
+let lastFrame = 0;
+
+renderer.info.autoReset = false;
+
+/** Draws the bloom on top of the frame. */
+const renderBloom = createBloom(renderer);
+
+/**
+ * Draws one frame, and asks for the next.
+ *
+ * @param {number} now - time in milliseconds
+ */
+export function renderFrame(now) {
+  const dt = Math.min(0.05, (now - lastFrame) / 1000);
+  lastFrame = now;
+  requestAnimationFrame(renderFrame);
+  if (!state.ready) return;
+  const K = SCENE.camera;
+  state.grassFields[0].visible =
+    !state.photoMode && !state.orbiting && state.hover < 25 && insideNear(state.x, state.y, -28);
+  state.grassFields[1].visible =
+    !state.photoMode && !state.orbiting && state.hover < 25 && insidePark(state.x, state.y, -28);
+  if (updateParkForest)
+    updateParkForest(
+      state.photoMode ? -40 : state.orbiting ? state.orbitX : state.x,
+      state.photoMode ? 30 : state.orbiting ? state.orbitY : state.y,
+      state.hover > 25 || state.orbiting,
+    );
+  if (state.frameProbe) {
+    state.frameProbe.n++;
+    state.frameProbe.t += dt;
+    if (state.frameProbe.n == 150) {
+      if (state.frameProbe.t / 150 > 0.036) setSimpleGraphics(true);
+      state.frameProbe = null;
+    }
+  }
+  if (state.photoMode) {
+    camera.position.set(K.p[0], K.p[2], -K.p[1]);
+    camera.rotation.set(K.pitch, -K.yaw, K.roll);
+    scene.fog.near = 700;
+    scene.fog.far = 3200;
+  } else if (state.orbiting) {
+    moveOrbiting(dt);
+  } else {
+    scene.fog.near = 140 + Math.min(360, state.hover * 6);
+    scene.fog.far = 3600 + Math.min(3900, state.hover * 50);
+    let f = (keys.w || 0) - (keys.s || 0) - stick.y,
+      s = (keys.d || 0) - (keys.a || 0) + stick.x;
+    if ((f || s) && !state.flying) byId('hint').style.opacity = 0;
+    state.yaw += ((keys.q || 0) - (keys.e || 0)) * 1.7 * dt;
+    const n = Math.hypot(f, s);
+    if (state.flying) {
+      moveFlying(n, f, s, dt);
+    } else {
+      moveWalking(dt, n, f, s);
+    }
+    state.eyeHeight = groundHeight(state.x, state.y) + 1.7 + state.hover;
+    camera.position.set(state.x, state.eyeHeight, -state.y);
+    camera.rotation.set(state.pitch, state.yaw, 0);
+  }
+  aimSun();
+  sharedUniforms.uCamera.value.copy(camera.position);
+  if (!reducedMotion) {
+    sharedUniforms.uTime.value += dt;
+    if (!state.photoMode) waveFlags(sharedUniforms.uTime.value, camera.position.x, -camera.position.z);
+  }
+  sharedUniforms.uCloudShadow.value = state.photoMode ? 0 : sharedUniforms.daylight.value;
+  skyDome.position.set(
+    camera.position.x,
+    state.photoMode ? camera.position.y + 250 : camera.position.y,
+    camera.position.z,
+  );
+  if (state.timeRunning) {
+    setTimeOfDay(timeOfDay + dt * 0.12);
+  }
+  drawCompass();
+  renderer.info.reset();
+  renderer.render(scene, camera);
+  if (!state.photoMode && !simpleGraphics) renderBloom();
+}
+
+/**
+ * Moves the shadow map along with the visitor.
+ */
+function aimSun() {
+  const m = state.photoMode
+      ? vec3(-40, 30, 0)
+      : state.orbiting
+        ? vec3(state.orbitX, groundHeight(state.orbitX, state.orbitY), -state.orbitY)
+        : vec3(
+            state.x - Math.sin(state.yaw) * (45 + Math.min(120, state.hover)),
+            state.hover > 25 ? groundHeight(state.x, state.y) : state.eyeHeight,
+            -state.y - Math.cos(state.yaw) * (45 + Math.min(120, state.hover)),
+          ),
+    u = state.photoMode || state.orbiting || state.hover > 25 ? 230 : 85;
+  m.x = Math.round(m.x / 4) * 4;
+  m.z = Math.round(m.z / 4) * 4;
+  sunLight.target.position.copy(m);
+  sunLight.position.copy(m).addScaledVector(sunDirection, 220);
+  if (sunLight.shadow.camera.right != u) {
+    Object.assign(sunLight.shadow.camera, { left: -u, right: u, top: u, bottom: -u });
+    sunLight.shadow.camera.updateProjectionMatrix();
+  }
+}

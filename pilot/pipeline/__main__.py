@@ -1,0 +1,47 @@
+"""Runs the pipeline: ``python -m pipeline all`` or ``python -m pipeline <step> [<step> ...]``.
+
+Run it from the ``pilot`` folder. The steps are always run in the order below, since most of them read what
+earlier steps wrote to ``work``. ``all`` takes about a minute.
+"""
+import argparse
+import importlib
+import time
+
+from .paths import DATA, WORK
+
+# Step name, module, and what the step makes.
+STEPS = [
+    ("buildings", "buildings", "all houses, and data/buildings.json"),
+    ("roads", "road_mask", "data/road-mask-near.jpg"),
+    ("vegetation", "vegetation_1964", "trees and bushes outside the 1960 photos"),
+    ("ground-near", "ground_near", "the ground texture around Kirkebakken"),
+    ("north-fields", "north_fields", "the fields north of the railway in the 1960 photos"),
+    ("pictures", "pictures", "the memorial, the church windows and the 1960 photo"),
+    ("scene", "scene", "terrain, plants and objects of the near area"),
+    ("park", "park", "Borreparken, Steinbrygga, the lake and data/road-mask-park.jpg"),
+    ("landscape", "landscape", "data/scene.json and the finished ground textures"),
+    ("register", "register", "data/register.json and husregister.csv"),
+]
+
+
+def main():
+    """Read the command line and run the chosen steps in order."""
+    overview = "\n".join(f"  {name:13} {purpose}" for name, _, purpose in STEPS)
+    parser = argparse.ArgumentParser(prog="python -m pipeline", epilog=f"steps, in order:\n{overview}",
+                                     description="Makes the files in pilot/data.",
+                                     formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("steps", nargs="+", metavar="step", choices=["all", *(step[0] for step in STEPS)],
+                        help='one or more step names, or "all"')
+    chosen = parser.parse_args().steps
+    WORK.mkdir(parents=True, exist_ok=True)
+    DATA.mkdir(parents=True, exist_ok=True)
+    for name, module, _ in STEPS:
+        if "all" in chosen or name in chosen:
+            print(f"== {name}", flush=True)
+            start = time.perf_counter()
+            importlib.import_module(f".{module}", __package__).run()
+            print(f"   done in {time.perf_counter() - start:.0f} s", flush=True)
+
+
+if __name__ == "__main__":
+    main()

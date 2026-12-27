@@ -1,0 +1,159 @@
+/**
+ * @file Adds cloud shadows, surface relief, wind and custom colour code to three.js materials.
+ */
+import { CLOUD_GLSL, PEBBLE_GLSL, RELIEF_GLSL } from './shader-chunks.js';
+import { sharedUniforms } from './uniforms.js';
+
+/**
+ * Hooks extra GLSL into a material. The options decide which parts are added.
+ *
+ * @param {THREE.Material} material - material
+ * @param {Object} [options] - settings
+ */
+export function patchMaterial(material, options = {}) {
+  const n = JSON.stringify(options);
+  material.customProgramCacheKey = () => n + material.type;
+  material.onBeforeCompile = (s) => {
+    Object.assign(s.uniforms, sharedUniforms, options.extraUniforms ? material.userData.u : {});
+    s.vertexShader = s.vertexShader
+      .replace(
+        '#include <common>',
+        `#include <common>
+  uniform float uTime;
+  varying vec3 vWorld;
+  varying vec3 vWorldNormal;
+  varying vec3 vBaked;
+  ${options.baked ? 'attribute vec3 baked;' : ''}
+  ${options.vertexHead || ''}
+`,
+      )
+      .replace(
+        '#include <begin_vertex>',
+        `#include <begin_vertex>
+  ${options.baked ? 'vBaked=baked;' : 'vBaked=vec3(0.);'}
+  ${
+    options.sway
+      ? `#ifdef USE_INSTANCING
+  vec2 rootPos = instanceMatrix[3].xz;
+  float vh = position.y * position.y;
+  transformed.x += (sin(uTime * .9 + rootPos.x * .21 + rootPos.y * .13) * .011
+    + sin(uTime * 2.1 + rootPos.x) * .004) * vh;
+  transformed.z += sin(uTime * 1.1 + rootPos.y * .3) * .007 * vh;
+  ${
+    options.sway > 1
+      ? `
+  transformed += vec3(sin(uTime * 3.7 + position.x * 47. + rootPos.x),
+    sin(uTime * 4.3 + position.z * 53.), cos(uTime * 3.1 + position.y * 41.)) * .0035;
+`
+      : ''
+  }
+#endif
+`
+      : ''
+  }
+  ${options.vertexBody || ''}
+`,
+      )
+      .replace(
+        '#include <project_vertex>',
+        `#include <project_vertex>
+  {
+    vec4 w4 = vec4(transformed, 1.);
+    vec3 n4 = objectNormal;
+#ifdef USE_INSTANCING
+    w4 = instanceMatrix * w4;
+    n4 = mat3(instanceMatrix) * n4;
+#endif
+    vWorld = (modelMatrix * w4).xyz;
+    vWorldNormal = mat3(modelMatrix) * n4;
+  }
+`,
+      );
+    let f = s.fragmentShader
+      .replace(
+        '#include <common>',
+        `#include <common>
+  varying vec3 vWorld;
+  varying vec3 vWorldNormal;
+  varying vec3 vBaked;
+  ${CLOUD_GLSL}
+  ${RELIEF_GLSL}
+  ${options.detailed ? PEBBLE_GLSL : ''}
+  ${options.fragmentHead || ''}
+`,
+      )
+      .replace(
+        '#include <tonemapping_fragment>',
+        `
+  gl_FragColor.rgb *= mix(vec3(1.), vec3(.62, .66, .74), cloudShade(vWorld.xz));
+#include <tonemapping_fragment>
+`,
+      );
+    if (options.mapCode)
+      f = f.replace('#include <map_fragment>', '#include <map_fragment>\n' + options.mapCode);
+    if (material.isMeshStandardMaterial && (options.kind || options.baked || options.ground || options.water))
+      f = f.replace(
+        '#include <normal_fragment_maps>',
+        `#include <normal_fragment_maps>
+  {
+    float kd2 = distance(vWorld, cameraPosition), mk = 1.;
+    vec3 nw = normalize(vWorldNormal);
+    ${
+      options.water
+        ? `
+  vec2 q = vWorld.xz;
+  float ff = 1. - smoothstep(120., 900., kd2);
+  vec2 a = q * .021 + uTime * vec2(.006, .004), b = q * .0083 - uTime * vec2(.003, .0035), e =
+    vec2(.006, 0.);
+  float h0 = texture2D(noiseMap, a).g + texture2D(noiseMap, b).r;
+  vec3 ti =
+    vec3(h0 - texture2D(noiseMap, a + e.xy).g - texture2D(noiseMap, b + e.xy).r, 0., h0
+    - texture2D(noiseMap, a + e.yx).g - texture2D(noiseMap, b + e.yx).r) * (.10 + .32 * ff);
+  float n9 = texture2D(noiseMap, q * .0011 + uTime * .0004).r;
+  diffuseColor.rgb *= .82 + .36 * smoothstep(.35, .7, n9);
+`
+        : options.ground
+          ? `
+  float gs = 1. - greenness;
+  float ff = 1. - smoothstep(4., 45., kd2);
+  vec2 q = vWorld.xz;
+  float h0 = texture2D(noiseMap, q * .8).g;
+  vec3 ti =
+    vec3(h0 - texture2D(noiseMap, q * .8 + vec2(.01, 0.)).g, 0., h0
+    - texture2D(noiseMap, q * .8 + vec2(0., .01)).g) * mix(1., .45, gs) * ff;
+  ${options.detailed ? 'ti+=gravelNormal;' : ''}
+`
+          : `
+  if (!gl_FrontFacing) nw = -nw;
+  vec3 ti = relief(${options.baked ? 'vBaked.x' : options.kind.toFixed(1)}, vWorld, nw, kd2, mk);
+`
+    }
+    ${
+      options.baked
+        ? `
+  if (vBaked.x < 2.5 && vBaked.x > .5) mk *= mix(.62, 1., smoothstep(0., .85, vBaked.z))
+    * mix(.72, 1., smoothstep(-.1, .55, vBaked.y));
+`
+        : ''
+    }
+    diffuseColor.rgb *= mk;
+    normal = normalize(normal + mat3(viewMatrix) * ti);
+  }
+`,
+      );
+
+    if (options.translucent)
+      f = f.replace(
+        '#include <envmap_fragment>',
+        `#include <envmap_fragment>
+  {
+    vec3 vv = normalize(vWorld - cameraPosition);
+    outgoingLight += diffuseColor.rgb * vec3(1., .86, .46) * pow(max(dot(vv, sunDir), 0.), 3.) * .55
+      * daylight;
+  }
+`,
+      );
+    s.fragmentShader = f;
+  };
+  return material;
+}

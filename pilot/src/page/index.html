@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="nb">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Kirkebakken 1960</title>
+    <meta
+      name="claude:search"
+      content="Gåbar 3D-modell av Kirkebakken i Borre slik stedet så ut rundt 1960, bygd av gamle flyfoto. Man går rundt i første person mellom kirken, veikrysset, husene og drivhuset, og kan legge det originale flyfotoet over modellen. Virtuell historisk rekonstruksjon, tidsreise."
+    />
+    <!-- build:styles -->
+  </head>
+  <body>
+    <canvas
+      id="view"
+      tabindex="0"
+      aria-label="3D-visning. Gå med piltaster eller W A S D, se deg rundt ved å dra."
+    ></canvas>
+    <img id="photo" alt="" />
+    <nav aria-label="Styring">
+      <div id="title-bar">
+        <h1>Kirkebakken 1960</h1>
+        <div id="buttons">
+          <button class="icon" id="places-button" aria-expanded="false" aria-controls="places">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 21.2s-6.8-6-6.8-11.3a6.8 6.8 0 0 1 13.6 0c0 5.3-6.8 11.3-6.8 11.3z" />
+              <circle cx="12" cy="9.9" r="2.5" />
+            </svg>
+            <span>Steder</span>
+          </button>
+          <button class="icon" id="fly-button" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 3.2 10.4 13.8" />
+              <path d="M21 3.2 14.4 21l-4-7.2L3.2 9.8z" />
+            </svg>
+            <span>
+              Fly
+              <kbd aria-hidden="true">F</kbd>
+            </span>
+          </button>
+          <button class="icon" data-place="luft">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M9 4.2 3.2 6.4v13.4L9 17.6l6 2.2 5.8-2.2V4.2L15 6.4z" />
+              <path d="M9 4.2v13.4" />
+              <path d="M15 6.4v13.4" />
+            </svg>
+            <span>Fra lufta</span>
+          </button>
+          <button class="icon" id="photo-button" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3.2" y="4.6" width="17.6" height="14.8" rx="2.2" />
+              <circle cx="8.6" cy="9.6" r="1.7" />
+              <path d="m3.8 17.4 4.9-4.6 3.4 3.1 3.7-3.9 4.6 4.6" />
+            </svg>
+            <span>Flyfoto 1960</span>
+          </button>
+          <button class="icon" id="about-button" aria-expanded="false" aria-controls="about">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="8.8" />
+              <path d="M9.5 9.6a2.55 2.55 0 1 1 3.7 2.3c-.8.4-1.2.9-1.2 1.8v.3" />
+              <path d="M12 16.9v.1" />
+            </svg>
+            <span>Hva er ekte?</span>
+          </button>
+        </div>
+      </div>
+      <div id="compass-box">
+        <canvas id="compass" role="img" aria-label="Kompass som viser retningen du ser i"></canvas>
+        <span id="heading"></span>
+      </div>
+      <div id="time-box">
+        <button class="icon" id="play-button" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor" d="M8 5.2v13.6L18.8 12z" />
+          </svg>
+          <span>La døgnet gå</span>
+        </button>
+        <input
+          id="time-slider"
+          type="range"
+          min="0"
+          max="23.95"
+          step="0.05"
+          value="16.5"
+          aria-label="Tid på døgnet"
+        />
+        <span id="clock">16.30</span>
+      </div>
+      <div id="places" hidden>
+        <h2>Kirkebakken</h2>
+        <div>
+          <button data-place="krysset">Krysset</button>
+          <button data-place="landhandel">Landhandelen</button>
+          <button data-place="portalen">Kirkeporten</button>
+          <button data-place="kirken">Kirken</button>
+          <button data-place="kirkestien">Stien bak kirken</button>
+          <button data-place="mausoleet">Eydes mausoleum</button>
+          <button data-place="glassmaleri">Glassmaleriene</button>
+          <button data-place="parken">Bautaen</button>
+          <button data-place="solbakken">Solbakken</button>
+          <button data-place="vassbaann">Vassbånn</button>
+          <button data-place="vadlatun">Vadlatun</button>
+          <button data-place="stasjonen">Stasjonen</button>
+          <button data-place="toget">Toget</button>
+          <button data-place="prestegaarden">Prestegården</button>
+        </div>
+        <h2>Raveien og Sandeveien</h2>
+        <div>
+          <button data-place="raveien10">Raveien 10</button>
+          <button data-place="hallingstad">Husene i sør</button>
+          <button data-place="kiosk">Kiosken</button>
+          <button data-place="herredshuset">Herredshuset</button>
+          <button data-place="stotten">Start-støtten</button>
+          <button data-place="gannestad">Gannestad</button>
+          <button data-place="sandeveien">Sandeveien</button>
+          <button data-place="drivhuset">Drivhuset</button>
+        </div>
+        <h2>Borreparken og sjøen</h2>
+        <div>
+          <button data-place="borreparken">Inngangen til Borreparken</button>
+          <button data-place="haugene">Borrehaugene</button>
+          <button data-place="toemmerhuset">Tømmerhuset</button>
+          <button data-place="strandveien">Veien til Steinbrygga</button>
+          <button data-place="steinbrygga">Steinbrygga</button>
+          <button data-place="borrevannet">Borrevannet</button>
+        </div>
+      </div>
+    </nav>
+    <section id="about" hidden><!-- build:about --></section>
+    <section id="house-card" aria-live="polite" aria-label="Om huset" hidden></section>
+    <div id="house-label" hidden></div>
+    <div id="altitude" hidden>
+      <button id="climb" aria-label="Opp">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5.5 15 6.5-6.5 6.5 6.5" /></svg>
+      </button>
+      <button id="descend" aria-label="Ned">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5.5 9 6.5 6.5L18.5 9" /></svg>
+      </button>
+    </div>
+    <div id="joystick" aria-hidden="true"><i></i></div>
+    <div id="hint">
+      Dra for å se deg rundt. Gå med piltastene eller W A S D, Shift for å løpe. F for å fly. Klikk på et hus
+      for å se hva vi vet.
+    </div>
+    <label id="photo-blend">
+      Modell
+      <input
+        id="photo-opacity"
+        type="range"
+        min="0"
+        max="100"
+        value="55"
+        aria-label="Hvor mye av flyfotoet som vises"
+      />
+      Flyfoto
+    </label>
+    <div id="loading" role="status">Bygger Kirkebakken …</div>
+    <!-- build:scripts -->
+  </body>
+</html>

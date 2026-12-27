@@ -1,0 +1,50 @@
+/* Buttons and the slider for the aerial photo. */
+button {
+  font: 600 15px/1 inherit;
+  font-family: inherit;
+  min-height: 44px;
+  padding: 0 15px;
+  border: 0;
+  border-radius: 8px;
+  background: #f6f3eaf2;
+  color: #1d2622;
+  cursor: pointer;
+  pointer-events: auto;
+}
+button:hover {
+  background: #fff;
+}
+button:focus-visible,
+#view:focus-visible,
+input:focus-visible {
+  outline: 3px solid #ffd23f;
+  outline-offset: 2px;
+}
+#view:focus-visible {
+  outline-offset: -3px;
+}
+button[aria-pressed="true"] {
+  background: #8f2f2a;
+  color: #fff;
+}
+#photo-blend {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  transform: translateX(-50%);
+  background: #141c19eb;
+  color: #f6f3ea;
+  border-radius: 10px;
+  padding: 8px 16px;
+  display: none;
+  gap: 12px;
+  align-items: center;
+  font-size: 14px;
+  width: min(430px, 92vw);
+}
+#photo-blend input {
+  flex: 1;
+  height: 28px;
+  accent-color: #ffd23f;
+  min-width: 0;
+}

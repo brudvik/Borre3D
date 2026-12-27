@@ -1,0 +1,66 @@
+"""Terrain of Borreparken and the shore as it was around 1960.
+
+Today's laser heights, but without the new main road, and with the pier and the breakwater of 1964 in place
+of today's marina.
+"""
+import cv2
+import numpy as np
+
+from .points import resolve_line
+from .raster import Canvas, blur, smooth_line
+from .roads import Road, road_line, shared_lines
+from .terrain import wide_height
+
+PARK = Canvas(west=200, north=330, scale=2, width=1500, height=2060)
+PIER_WIDTH = 7.5
+PIER_HEIGHT = 1.55
+
+
+def park_roads(config):
+    """The roads and paths of the park area."""
+    shared = dict(shared_lines(), pier=config["pier"], breakwater=config["breakwater"])
+    known = {"southEast": road_line("southEast")}
+    return [Road(road["name"], resolve_line(road["line"], shared=shared, roads=known), road["width"],
+                 road["surface"]) for road in config["roads"]]
+
+
+def pier_mask(config):
+    """A mask of the pier and the breakwater."""
+    return np.maximum(PARK.stroke(config["pier"], PIER_WIDTH), PARK.stroke(config["breakwater"], PIER_WIDTH))
+
+
+def even_points(line, spacing=4.):
+    """A smoothed line with a point about every ``spacing`` metres, for the 3D model."""
+    points = np.array(smooth_line(line), float)
+    distance = np.r_[0, np.cumsum(np.hypot(*np.diff(points, axis=0).T))]
+    wanted = np.linspace(0, distance[-1], int(distance[-1] / spacing) + 1)
+    return [[round(float(np.interp(value, distance, points[:, axis])), 1) for axis in (0, 1)]
+            for value in wanted]
+
+
+def _remove_modern_road(heights, config):
+    """Level out the new main road by letting the terrain around it flow into the gap."""
+    road = PARK.polygon(config["modernRoadArea"])
+    small = cv2.resize(heights, None, fx=.25, fy=.25, interpolation=cv2.INTER_AREA)
+    gap = cv2.resize(road, (small.shape[1], small.shape[0])) > .05
+    gap = cv2.dilate(gap.astype(np.uint8), np.ones((5, 5))) > 0
+    filled = small.copy()
+    # Start from the typical height close to the road, and smooth until the gap has settled.
+    rows, columns = np.indices(small.shape) - np.array([75, 110])[:, None, None]
+    filled[gap] = np.median(small[~gap & (np.hypot(rows, columns) < 90)])
+    for _ in range(1500):
+        average = cv2.blur(filled, (3, 3))
+        filled[gap] = average[gap]
+    weight = np.clip(blur(cv2.dilate(road, np.ones((9, 9))), 4) * 1.3, 0, 1)
+    filled = cv2.resize(filled, (PARK.width, PARK.height), interpolation=cv2.INTER_CUBIC)
+    return heights * (1 - weight) + filled * weight
+
+
+def park_heights(config, pier):
+    """Heights of every pixel on the park canvas."""
+    heights = _remove_modern_road(wide_height(*PARK.grid()), config)
+    # Everything outside the shoreline of 1954 is sea; the marina came later.
+    sea = PARK.polygon(config["seaSince1954"])
+    heights = np.where((sea > .5) & (heights > -.6), -1.6, heights)
+    heights = np.where(heights < .3, np.minimum(heights, -.2) - 1.2, heights)
+    return np.where(pier > .5, PIER_HEIGHT, heights)

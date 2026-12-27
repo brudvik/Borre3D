@@ -1,0 +1,55 @@
+/**
+ * @file The bar at the top: buttons, place menu, compass, clock and playing the day.
+ */
+export default async function ({ pilot, wait, check }) {
+  const find = (selector) => document.querySelector(selector);
+  const box = (selector) => find(selector).getBoundingClientRect();
+  const controls = [...document.querySelectorAll('#buttons button, #play-button, #time-slider')];
+  const fits = (control) => {
+    const { left, right, height } = control.getBoundingClientRect();
+    return left >= 0 && right <= innerWidth && height >= 44;
+  };
+  check('all controls are visible and large enough', controls.every(fits), controls.length);
+  const nameOf = (control) => control.getAttribute('aria-label') || control.querySelector('span').textContent;
+  check('all controls have a name', controls.every(nameOf));
+
+  find('#places-button').click();
+  await wait(100);
+  const menu = box('#places');
+  check(
+    'the place menu is on top',
+    !!document.elementFromPoint(menu.left + 30, menu.top + 70).closest('#places'),
+  );
+  find('#places-button').click();
+  find('#about-button').click();
+  await wait(50);
+  check('the panel is below the bar', box('#about').top >= box('nav').bottom);
+  find('#about-button').click();
+
+  pilot.standAt(22, -24, 0);
+  await wait(200);
+  const north = find('#heading').textContent;
+  pilot.standAt(22, -24, 90);
+  await wait(200);
+  check('the compass turns', north.startsWith('0°') && find('#heading').textContent.startsWith('90°'), north);
+
+  const slider = find('#time-slider');
+  slider.value = 21;
+  slider.dispatchEvent(new Event('input'));
+  await wait(100);
+  check('the slider sets the clock', find('#clock').textContent == '21.00', find('#clock').textContent);
+  const icon = () => find('#play-button path').getAttribute('d');
+  const playIcon = icon();
+  find('#play-button').click();
+  const start = pilot.timeOfDay();
+  check('the button turns into pause', icon() != playIcon);
+  await wait(1500);
+  find('#play-button').click();
+  const stopped = pilot.timeOfDay();
+  await wait(400);
+  check(
+    'the day passes, and stops',
+    stopped > start && pilot.timeOfDay() == stopped,
+    (stopped - start).toFixed(2),
+  );
+}

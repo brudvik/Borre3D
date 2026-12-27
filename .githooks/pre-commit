@@ -1,0 +1,3 @@
+#!/bin/sh
+# Runs the quick tests before every commit. They guard file size, documentation, language and house numbers.
+exec node --test "pilot/tests/unit/*.test.mjs"

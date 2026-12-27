@@ -1,0 +1,104 @@
+/**
+ * @file Moves the visitor: walking, flying, and circling in the overview.
+ */
+import { camera, reducedMotion, scene } from '../core/stage.js';
+import { state } from '../core/state.js';
+import { groundHeight, insideNear, insidePark } from '../core/terrain.js';
+import { insideHouse, isFree } from './collision.js';
+
+/** Held keys, by movement. */
+export const keys = {};
+
+/** Position of the joystick, -1..1. */
+export const stick = { x: 0, y: 0 };
+
+/**
+ * Circles above the place, seen from the air.
+ *
+ * @param {number} dt - time step in seconds
+ */
+export function moveOrbiting(dt) {
+  scene.fog.near = 400;
+  scene.fog.far = 5200;
+  state.orbitAngle += (((keys.a || 0) - (keys.d || 0)) * 0.8 + (reducedMotion ? 0 : 0.02)) * dt;
+  state.orbitDistance = Math.max(
+    60,
+    Math.min(900, state.orbitDistance + ((keys.s || 0) - (keys.w || 0)) * 70 * dt),
+  );
+  const lz = groundHeight(state.orbitX, state.orbitY);
+  camera.position.set(
+    state.orbitX + Math.sin(state.orbitAngle) * state.orbitDistance,
+    lz + state.orbitDistance * 0.42,
+    -state.orbitY + Math.cos(state.orbitAngle) * state.orbitDistance,
+  );
+  camera.lookAt(state.orbitX, lz, -state.orbitY);
+}
+
+/**
+ * Moves one step while flying, and slides along houses.
+ *
+ * @param {number} strength - length of the input, 0..1 or more
+ * @param {number} forward - forward input
+ * @param {number} sideways - input to the right
+ * @param {number} dt - time step in seconds
+ */
+export function moveFlying(strength, forward, sideways, dt) {
+  const h = Math.max(0, state.flightHeight - groundHeight(state.x, state.y)),
+    v = ((9 + Math.min(110, h * 0.55)) * (keys.shift ? 3 : 1)) / Math.max(1, strength),
+    cp = Math.cos(state.pitch),
+    m = [
+      (-Math.sin(state.yaw) * forward * cp + Math.cos(state.yaw) * sideways) * v,
+      (Math.cos(state.yaw) * forward * cp + Math.sin(state.yaw) * sideways) * v,
+      Math.sin(state.pitch) * forward * v +
+        ((keys.r || 0) - (keys.c || 0)) * (5 + h * 0.4) * (keys.shift ? 2 : 1),
+    ],
+    e = 1 - Math.exp(-dt * (reducedMotion ? 30 : 5));
+  for (let i = 0; i < 3; i++) state.velocity[i] += (m[i] - state.velocity[i]) * e;
+  let X = Math.max(-4250, Math.min(2850, state.x + state.velocity[0] * dt)),
+    Y = Math.max(-2150, Math.min(5550, state.y + state.velocity[1] * dt));
+  state.flightTarget += state.velocity[2] * dt;
+  const floor = (p, q) => Math.max(groundHeight(p, q), 0.35) + 1.6;
+  state.flightTarget = Math.max(floor(X, Y), Math.min(900, state.flightTarget));
+  let Z = state.flightHeight + (state.flightTarget - state.flightHeight) * (1 - Math.exp(-dt * 6));
+  Z = Math.max(Z, floor(X, Y));
+  if (!insideHouse(state.x, state.y, state.flightHeight) && insideHouse(X, Y, Z)) {
+    if (!insideHouse(X, state.y, Z)) Y = state.y;
+    else if (!insideHouse(state.x, Y, Z)) X = state.x;
+    else {
+      X = state.x;
+      Y = state.y;
+    }
+    if (insideHouse(X, Y, Z)) Z = state.flightTarget = state.flightHeight;
+  }
+  state.x = X;
+  state.y = Y;
+  state.flightHeight = Z;
+  state.hover = Math.max(0.001, state.flightHeight - groundHeight(state.x, state.y) - 1.7);
+}
+
+/**
+ * Moves one step on foot, and slides along obstacles.
+ *
+ * @param {number} dt - time step in seconds
+ * @param {number} strength - length of the input, 0..1 or more
+ * @param {number} forward - forward input
+ * @param {number} sideways - input to the right
+ */
+export function moveWalking(dt, strength, forward, sideways) {
+  if (state.hover) state.hover = state.hover < 0.03 ? 0 : state.hover * Math.exp(-dt * 5);
+  if (strength > 0.05) {
+    const v = (((keys.shift ? 8 : 3.2) * Math.min(1, strength)) / strength) * dt,
+      a = -Math.sin(state.yaw) * forward + Math.cos(state.yaw) * sideways,
+      b = Math.cos(state.yaw) * forward + Math.sin(state.yaw) * sideways,
+      X = state.x + a * v,
+      Y = state.y + b * v,
+      isDry = (p, q) => (insideNear(p, q, 5) || insidePark(p, q, 5)) && groundHeight(p, q) > 0.42,
+      stuck = !isFree(state.x, state.y),
+      ok = (p, q) => isDry(p, q) && (stuck || isFree(p, q));
+    if (ok(X, Y)) {
+      state.x = X;
+      state.y = Y;
+    } else if (ok(X, state.y)) state.x = X;
+    else if (ok(state.x, Y)) state.y = Y;
+  }
+}

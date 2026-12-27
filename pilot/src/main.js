@@ -1,0 +1,109 @@
+/**
+ * @file Start-up: builds the world, opens the address the visitor asked for, and starts drawing.
+ */
+import { byId } from './core/helpers.js';
+import { obstacles } from './core/meshes.js';
+import { isMobile, renderer, scene } from './core/stage.js';
+import { state } from './core/state.js';
+import { groundHeight } from './core/terrain.js';
+import { goToHouse, initHousePicking, selectHouse } from './hud/house-card.js';
+import { findHouse, pickHouse } from './hud/house-picking.js';
+import { initGraphicsSwitch } from './hud/graphics-quality.js';
+import { setTimeOfDay, timeOfDay } from './hud/time-of-day.js';
+import { initHud, initPlayButton, initToolbar } from './hud/toolbar.js';
+import { initJoystick } from './input/joystick.js';
+import { initKeyboard } from './input/keyboard.js';
+import { initPointerInput } from './input/pointer.js';
+import { renderFrame } from './render-loop.js';
+import { sharedUniforms } from './shading/uniforms.js';
+import { HOUSES, isFree } from './visitor/collision.js';
+import { setFlying, toggleFlight } from './visitor/flight.js';
+import { keys } from './visitor/movement.js';
+import { PLACES, goToPlace } from './visitor/places.js';
+import { resizeView, showPhoto } from './visitor/view.js';
+import { buildWorld } from './world.js';
+
+/** Time of day when the model opens, in hours. */
+const START_TIME = 16.5;
+
+/**
+ * Opens the address after `#`: the aerial photo, a free position (`@x,y,direction,pitch,height`), a house number
+ * (`BORRE-009`) or the name of a place.
+ *
+ * @param {string} address - the text after `#`
+ */
+function openAddress(address) {
+  if (address == 'flyfoto') showPhoto(true);
+  else if (address[0] == '@') {
+    const [x, y, direction, pitch, height] = address.slice(1).split(',').map(Number);
+    PLACES.here = [x, y, direction, pitch || 0, height];
+    goToPlace('here');
+  } else if (findHouse(address)) goToHouse(findHouse(address));
+  else goToPlace(address in PLACES ? address : 'krysset');
+}
+
+/**
+ * Sets the clock from `?kl=` in the address, or to the default time.
+ */
+function openTime() {
+  const hours = parseFloat(new URLSearchParams(location.search).get('kl'));
+  setTimeOfDay(hours >= 0 && hours <= 24 ? hours : START_TIME, true);
+}
+
+/**
+ * Puts the visitor on the ground at a point. Used by the browser tests.
+ *
+ * @param {number} x - metres east of the origin
+ * @param {number} y - metres north of the origin
+ * @param {number} direction - compass direction in degrees
+ * @param {number} [pitch] - view up or down in degrees
+ */
+function standAt(x, y, direction, pitch = 0) {
+  state.orbiting = false;
+  state.hover = 0;
+  setFlying(false, true);
+  state.x = x;
+  state.y = y;
+  state.yaw = (-direction * Math.PI) / 180;
+  state.pitch = (pitch * Math.PI) / 180;
+}
+
+/** What the browser tests may use. */
+const testApi = {
+  scene,
+  state,
+  obstacles,
+  houses: HOUSES,
+  places: PLACES,
+  keys,
+  info: renderer.info,
+  selectHouse,
+  goToHouse,
+  goToPlace,
+  pickHouse,
+  groundHeight,
+  isFree,
+  toggleFlight,
+  setTimeOfDay,
+  standAt,
+  timeOfDay: () => timeOfDay,
+};
+
+initPointerInput();
+initKeyboard();
+initJoystick();
+initToolbar();
+initPlayButton();
+initHud();
+initGraphicsSwitch();
+initHousePicking();
+resizeView();
+buildWorld().then(() => {
+  if (isMobile) sharedUniforms.uCloudSteps.value = 7;
+  openAddress(location.hash.slice(1));
+  openTime();
+  state.ready = true;
+  setTimeout(() => (byId('hint').style.opacity = 0), 14000);
+  window.pilot = testApi;
+});
+requestAnimationFrame(renderFrame);

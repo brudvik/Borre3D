@@ -1,0 +1,69 @@
+# Borre3D
+
+A walkable 3D model of Kirkebakken in Borre, Horten, as it looked around 1960. It is built from old aerial photos,
+maps, lidar data, drawings and local knowledge. The text in the model is Norwegian; the code is English.
+
+`pilot/index.html` is the whole model in one file. It needs no server and no network. It is generated, and not in git.
+
+## Commands
+
+Node 20 or later is enough. There are no packages to install.
+
+| Command | What it does |
+| --- | --- |
+| `npm run build` | builds `pilot/index.html` |
+| `npm test` | quick tests: code rules, bundler and data |
+| `npm run test:browser` | opens the model in headless Chrome and uses it (about two minutes) |
+| `npm run test:browser -- hud houses` | only some of the scenarios in `pilot/tests/browser/scenarios` |
+| `npm run prepare` | turns on the git hook that runs `npm test` before every commit (once per clone) |
+
+## Folders
+
+| Folder | Content |
+| --- | --- |
+| `pilot/src` | the model, as ES modules; `main.js` starts it and `world.js` builds the village |
+| `pilot/src/page` | HTML, style sheets and the text of the panel "Hva er ekte?" |
+| `pilot/data` | what the model shows: terrain, houses, trees, the house register and ground pictures |
+| `pilot/docs` | [data formats](pilot/docs/DATA.md) and [sources and decisions](pilot/docs/SOURCES.md) |
+| `pilot/tools` | the build script and a small bundler |
+| `pilot/pipeline` | Python scripts that measure the photos and maps, and write `pilot/data` |
+| `pilot/tests` | unit tests and browser tests |
+| `research` | catalogues of the collected material; the pictures themselves are not in git |
+
+## Code rules
+
+`npm test` fails if any of these are broken, and the git hook stops the commit:
+
+- No file is longer than 300 lines, and no line is longer than 120 characters.
+- Every file says at the top what it is for. Every top-level name in the model has a comment.
+- Names and comments are in English. Text for the visitor is Norwegian.
+- No circular imports, no unused modules, and no top-level name used twice.
+- House numbers (`BORRE-001` …) never change. New houses get the next free number.
+
+When a rule is broken, split or document the code. Do not raise the limits.
+
+## How the model works
+
+- **Coordinates** are metres from UTM 33 (242100, 6591430): x is east and y is north. In three.js, y is up and z is
+  south, so a point (x, y) at height h becomes (x, h, -y).
+- **Random numbers** come from a seeded generator (`core/random.js`). The village is built in a fixed order, so every
+  tree looks the same each time. Changing the order in `world.js` changes the trees.
+- **State** that several modules change lives in `core/state.js`.
+- **Materials** go through `shading/patch-material.js`, which adds cloud shadows, surface relief and wind.
+- **Ordinary houses** are drawn by `houses/` from `buildings.json` and `facades.json`. Landmarks are drawn by hand in
+  `landmarks/`, `church/`, `crossroads/`, `park/` and `railway/`.
+
+## Addresses
+
+Add these to the address of `index.html`:
+
+- `#krysset`: a place in the menu (`pilot/data/places.json`)
+- `#BORRE-007`: a house, with its card open
+- `#@199,186,95,4,20`: x, y, compass direction, pitch, and height above the ground if flying
+- `#flyfoto`: the aerial photo on top of the model
+- `?kl=21.5#krysset`: time of day
+
+## Rights
+
+See [sources and decisions](pilot/docs/SOURCES.md#rights) before publishing anything. Some of the pictures must be
+cleared first.

@@ -1,0 +1,96 @@
+/* Hint, joystick and altitude buttons. */
+#view:focus-visible {
+  outline: none;
+}
+#altitude {
+  position: fixed;
+  right: 18px;
+  bottom: 78px;
+  display: none;
+  flex-direction: column;
+  gap: 8px;
+}
+#altitude button {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  padding: 0;
+  border-radius: 50%;
+  background: #141c19d9;
+  color: #f6f3ea;
+  touch-action: none;
+  user-select: none;
+}
+@media (pointer: coarse) {
+  #altitude:not([hidden]) {
+    display: flex;
+  }
+}
+#house-label {
+  position: fixed;
+  background: #1d2622e6;
+  color: #fff;
+  font-size: 14px;
+  padding: 5px 9px;
+  border-radius: 4px;
+  pointer-events: none;
+  max-width: 240px;
+}
+#hint {
+  position: fixed;
+  left: 50%;
+  bottom: 22px;
+  transform: translateX(-50%);
+  color: #fff;
+  text-shadow: 0 1px 5px #000b;
+  font-size: 14px;
+  pointer-events: none;
+  text-align: center;
+  width: 92vw;
+}
+#joystick {
+  position: fixed;
+  left: 18px;
+  bottom: 78px;
+  width: 116px;
+  height: 116px;
+  border-radius: 50%;
+  background: #fff4;
+  border: 2px solid #fff9;
+  display: none;
+  touch-action: none;
+}
+#joystick i {
+  position: absolute;
+  left: 36px;
+  top: 36px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #fffc;
+}
+#loading {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: #aebdc4;
+  font:
+    600 20px Georgia,
+    serif;
+}
+[hidden] {
+  display: none !important;
+}
+#hint {
+  transition: opacity 0.8s;
+}
+@media (pointer: coarse) {
+  #joystick {
+    display: block;
+  }
+  #hint {
+    bottom: 212px;
+  }
+}

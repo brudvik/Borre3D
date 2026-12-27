@@ -1,0 +1,45 @@
+# Sources and decisions
+
+What is measured, what is assumed, and all sources are listed for visitors in the panel "Hva er ekte?"
+(`pilot/src/page/about.html`). This page holds the notes a developer needs.
+
+## Rights
+
+Credits: Widerøe / National Library of Norway (public domain), ©norgeibilder.no, ©Kartverket (CC BY 4.0),
+©OpenStreetMap contributors (ODbL), and A.B. Wilse / Norsk Folkemuseum (model for the church).
+
+**Must be cleared before the model is published:**
+
+- `church-glass.jpg` is made from pictures in a paper by Kristine Aas Frøysa. Both the pictures and Sverre Pettersen's
+  stained glass from 1927 may be protected.
+- Pictures from the Facebook group "Du vet du kommer fra Borre" may be used as models, by agreement with the group.
+
+## Church
+
+- Roof heights are from the surface model of Kartverket. Windows, doors, the turret and the bricked-up door follow
+  photos from 1950 and 1952.
+- The stained glass from west to east: the history of Israel, the life of Jesus, and Joseph, Samuel, Moses and Isaiah.
+- The bell in the turret is by Olsen Nauen (1846, 100 kg). Its size and suspension are estimated. The open shutters are
+  a choice. The bell from 1807 (Borger Riise) is not drawn, because nobody knows where it hung.
+
+## Village
+
+- The town hall follows the working drawings of 31 March 1958. The station was yellow with white windows in 1960 and was
+  painted later (local knowledge, and colour photos from 1967–1977).
+- The Start memorial has been moved since. Its place in 1960 is read from the aerial photo of 1964.
+- The houses in the south follow Widerøe 128834 (24 June 1959). `n_hall357` and `n_hall355` are not in that photo, and
+  are marked as assumed. Whether BORRE-159 and BORRE-160 stood there in 1960 is an open question.
+- The path behind the church follows the aerial photo of 18 May 1964. The door of the Eyde mausoleum faces north.
+- There are no flagpoles at the church gate or the war memorial: photos from 1950 and 1959 show none.
+
+## Landscape, park and railway
+
+- About 400 farm houses stand on footprints from today's map, where the photo of 1964 shows a roof and a shadow.
+- The breakwater follows the photo of 1964. That it was there in 1960 is local knowledge.
+- The cutting of today's road at the level crossing has been filled in.
+- The train stands at the platform. If it is moved, its boxes in the register must be moved too.
+
+## Time of day
+
+The sun follows its path over Borre on 20 August, in Norwegian standard time. The full moon is imagined. The sky is also
+used for reflections, stored as RGBE; without that, everything turns black at night.

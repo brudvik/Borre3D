@@ -1,0 +1,64 @@
+# Data formats
+
+All files are in `pilot/data`. The pipeline writes them, except `facades.json` and `places.json`, which are edited by hand.
+Coordinates are local metres (see the README), angles are radians counter-clockwise from east, and heights are metres
+above sea level unless something else is said.
+
+## buildings.json
+
+One record per ordinary house:
+
+- `name`: permanent internal name. It decides the colours, so it must not change. The names are Norwegian.
+- `box`: `[x, y, angle, length, width, base, eaves, ridge]`; eaves and ridge are measured from `base`
+- `shape` (`gable` or `hip`), `wall`, `roof`: see `WALL_COLOURS` and `ROOF_COLOURS` in `houses/house-types.js`
+- `photoSide`, `photoGable`: which sides the aerial photo shows, -1 or 1
+- `dormers`: list of dormers
+
+## facades.json
+
+Windows and doors read from photos, by house name. `l` is the long wall and `g` is the gable. Sides that are not listed
+get assumed windows. `trim` is the colour of the trim. Each feature is a list:
+
+`[code, position along the wall 0..1, height, width, height of the feature, colour]`
+
+The last three may be left out.
+
+| Code | Feature |
+| --- | --- |
+| `T`, `t` | window with a mullion and a transom, large and small |
+| `S` | window with small panes at the top |
+| `F` | plain window with two panes |
+| `G` | wide window with three panes |
+| `Y` | window with shutters |
+| `K`, `k` | cellar window, small window |
+| `D` | door, with steps and a canopy if it is low on the wall |
+| `B`, `P`, `V` | closed porch, open porch, glazed porch |
+| `L` | light double doors, as on a barn or a garage |
+| `G2` | double doors in the door colour |
+| `X` | hatch or panel in the given colour |
+| `O` | dark opening |
+| `A`, `R` | balcony with railing, balcony with a boarded front |
+| `W` | terrace with steps and an awning |
+
+## scene.json
+
+Terrain grids (`nearTerrain`, `farTerrain`, `parkTerrain`, `wideTerrain`) have the north-west corner `x0`, `y0`, the
+size `nx`, `ny`, the spacing `d`, and `h`: 16-bit heights in centimetres as base64. Beside them are the lists of trees,
+bushes, hedges, fences, stone walls, poles, cars, water and farm houses. `camera` is the camera of the 1960 photo.
+
+## register.json and register-ids.json
+
+The house register: what is known about each house, what is missing, and the sources. The text is Norwegian, since it is
+shown on the cards. `boxes` is what the visitor can click: `[x, y, angle, length, width, base, height]`.
+
+`basis` says what the shape rests on: `drawn`, `photo`, `map`, `lidar` or `assumed`.
+
+`register-ids.json` gives each name its permanent number. **Never delete or change a line.** `pilot/husregister.csv` is
+the same register for Excel.
+
+## Pictures
+
+- `ground-*.jpg`: colours of the ground for each terrain grid
+- `road-mask-near.jpg`, `road-mask-park.jpg`: distance to the edge of the road. Red is gravel and green is asphalt; .5
+  is the edge, and the whole scale is 3 m. Blue is wheel tracks, and setts at the crossroads.
+- `church-glass.jpg`, `start-memorial.jpg`, `photo-1960.jpg`: the stained glass, the memorial and the aerial photo

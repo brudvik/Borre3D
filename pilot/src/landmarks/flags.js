@@ -1,0 +1,88 @@
+/**
+ * @file Flags in the wind.
+ */
+import { addMesh, buildGeometry } from '../core/meshes.js';
+
+/**
+ * Flags in the wind: the cloth is recalculated every frame. The wind blows from the west-northwest and
+ * comes in gusts.
+ */
+const flags = [];
+
+/**
+ * Hoists a flag, and stores how its cloth moves.
+ *
+ * @param {number} x - metres east of the origin
+ * @param {number} y - metres north of the origin
+ * @param {number} z - height above sea level in metres
+ * @param {THREE.Material} material - material
+ */
+export function addFlag(x, y, z, material) {
+  const N = 22,
+    M = 6,
+    L = 2.35,
+    H = 1.7,
+    n = (N + 1) * (M + 1),
+    p = new Float32Array(n * 3),
+    uvs = [],
+    indices = [],
+    phase = x * 0.7;
+  for (let i = 0; i <= N; i++)
+    for (let j = 0; j <= M; j++) {
+      uvs.push(i / N, 1 - j / M);
+      if (i && j) {
+        const a = (i - 1) * (M + 1) + j,
+          b = i * (M + 1) + j;
+        indices.push(a - 1, a, b, a - 1, b, b - 1);
+      }
+    }
+  const g = buildGeometry(p, uvs, indices),
+    o = addMesh(g, material),
+    at = g.attributes.position;
+  o.frustumCulled = false;
+  const pose = (t) => {
+    const v = 0.62 + 0.24 * Math.sin(t * 0.37 + x * 0.02) + 0.14 * Math.sin(t * 0.91 + 1.3 + x * 0.03),
+      A = -0.45 + 0.16 * Math.sin(t * 0.23) + 0.07 * Math.sin(t * 0.8 + phase),
+      cos = Math.cos(A),
+      sin = Math.sin(A),
+      slack = 0.95 * Math.pow(1 - v, 1.4);
+    for (let j = 0; j <= M; j++) {
+      let r = 0,
+        drop = 0;
+      for (let i = 0; i <= N; i++) {
+        const q = i / N,
+          w = j / M;
+        if (i) {
+          const pitch = slack * (0.55 + 0.75 * q) + 0.05 * Math.sin(q * 9 - t * 5 + phase);
+          r += (L / N) * Math.cos(pitch) * 0.975;
+          drop += (L / N) * Math.sin(pitch);
+        }
+        const amplitude = (0.05 + 0.2 * v) * Math.pow(q, 0.75),
+          b =
+            amplitude * Math.sin(q * 7.6 - t * (3.6 + 3 * v) + w * 0.9 + phase) +
+            amplitude * 0.4 * Math.sin(q * 14.5 - t * (6.5 + 4 * v) - w * 1.7 + phase * 2);
+        at.setXYZ(
+          i * (M + 1) + j,
+          x + cos * (r + 0.08) - sin * b,
+          z - w * H - drop + 0.03 * Math.sin(q * 6 - t * 5) * q,
+          -(y + sin * (r + 0.08) + cos * b),
+        );
+      }
+    }
+    at.needsUpdate = true;
+    g.computeVertexNormals();
+  };
+  pose(phase);
+  flags.push({ x, y, pose });
+}
+
+/**
+ * Moves the flags near a point.
+ *
+ * @param {number} time - time in seconds
+ * @param {number} x - metres east of the origin
+ * @param {number} y - metres north of the origin
+ */
+export function waveFlags(time, x, y) {
+  for (const f of flags) if (Math.hypot(f.x - x, f.y - y) < 900) f.pose(time + f.x * 0.05);
+}

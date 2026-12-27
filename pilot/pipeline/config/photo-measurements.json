@@ -1,0 +1,1203 @@
+{
+  "crops": {
+    "z1": {"photo": 1, "origin": [2300, 2700], "scale": 0.5},
+    "t1": {"photo": 1, "origin": [2300, 2700], "scale": 1},
+    "t2": {"photo": 1, "origin": [3700, 2800], "scale": 0.75},
+    "t3": {"photo": 1, "origin": [5400, 2500], "scale": 0.75},
+    "t4": {"photo": 1, "origin": [450, 1300], "scale": 0.75},
+    "t5": {"photo": 1, "origin": [2300, 1700], "scale": 0.75},
+    "t6": {"photo": 1, "origin": [450, 2300], "scale": 0.75},
+    "t7": {"photo": 1, "origin": [450, 3700], "scale": 0.75},
+    "s1": {"photo": 2, "origin": [1900, 2700], "scale": 0.7},
+    "s2": {"photo": 2, "origin": [4000, 2600], "scale": 0.5704},
+    "v1": {"photo": 2, "origin": [3200, 2500], "scale": 1.5},
+    "k1": {"photo": 2, "origin": [430, 1100], "scale": 1.0625},
+    "k2": {"photo": 2, "origin": [430, 2080], "scale": 0.85},
+    "k3": {"photo": 2, "origin": [430, 3000], "scale": 1},
+    "k4": {"photo": 2, "origin": [2150, 3400], "scale": 0.6071},
+    "k5": {"photo": 2, "origin": [4050, 3150], "scale": 0.7556}
+  },
+  "houses": [
+    {
+      "name": "hjorne",
+      "crop": "z1",
+      "shape": "gable",
+      "heading": 55,
+      "length": 17,
+      "width": 8,
+      "wall": "white",
+      "roof": "redBrown",
+      "marks": {"R-": [298, 428], "R+": [594, 410], "E--": [309, 527], "G--": [320, 578]}
+    },
+    {
+      "name": "uthus1",
+      "crop": "t1",
+      "shape": "gable",
+      "heading": 60,
+      "length": 9,
+      "width": 6,
+      "wall": "white",
+      "roof": "red",
+      "marks": {
+        "R-": [865, 650],
+        "R+": [1140, 625],
+        "E--": [905, 750],
+        "E+-": [1165, 728],
+        "E-+": [838, 680]
+      }
+    },
+    {
+      "name": "graatt",
+      "crop": "t1",
+      "shape": "gable",
+      "heading": -25,
+      "length": 14,
+      "width": 10,
+      "wall": "white",
+      "roof": "grey",
+      "marks": {
+        "R+": [875, 475],
+        "R-": [740, 350],
+        "E+-": [695, 610],
+        "E++": [1050, 575],
+        "E--": [565, 487],
+        "G+-": [700, 697],
+        "G++": [1018, 635]
+      }
+    },
+    {
+      "name": "rodtak",
+      "crop": "t1",
+      "shape": "gable",
+      "heading": -20,
+      "length": 10,
+      "width": 8.5,
+      "wall": "white",
+      "roof": "red",
+      "marks": {
+        "R+": [657, 210],
+        "R-": [575, 125],
+        "E+-": [515, 340],
+        "E++": [780, 300],
+        "E--": [433, 245],
+        "G+-": [530, 465]
+      }
+    },
+    {
+      "name": "villa_valm",
+      "crop": "t5",
+      "shape": "hip",
+      "heading": -20,
+      "length": 13,
+      "width": 11,
+      "wall": "white",
+      "roof": "grey",
+      "marks": {
+        "E+-": [985, 800],
+        "E++": [1212, 778],
+        "E--": [885, 722],
+        "G+-": [994, 927],
+        "G++": [1204, 919],
+        "C": [1045, 690]
+      }
+    },
+    {
+      "name": "rodtak2",
+      "crop": "t2",
+      "shape": "gable",
+      "heading": -25,
+      "length": 10,
+      "width": 8,
+      "wall": "white",
+      "roof": "red",
+      "marks": {"R-": [205, 95], "E+-": [190, 262], "G++": [297, 350]}
+    },
+    {
+      "name": "stor1",
+      "crop": "t2",
+      "shape": "gable",
+      "heading": 10,
+      "length": 14,
+      "width": 9,
+      "wall": "white",
+      "roof": "red",
+      "marks": {
+        "R-": [480, 333],
+        "R+": [792, 397],
+        "E--": [400, 447],
+        "E+-": [712, 513],
+        "E++": [873, 455],
+        "G--": [430, 535],
+        "G+-": [700, 597]
+      }
+    },
+    {
+      "name": "stor2",
+      "crop": "t2",
+      "shape": "gable",
+      "heading": 10,
+      "length": 13,
+      "width": 9,
+      "wall": "white",
+      "roof": "greyBrown",
+      "marks": {
+        "R-": [882, 447],
+        "R+": [1175, 508],
+        "E--": [815, 555],
+        "E+-": [1105, 613],
+        "E++": [1237, 553],
+        "G+-": [1100, 688],
+        "G++": [1222, 642]
+      }
+    },
+    {
+      "name": "langhus",
+      "crop": "t3",
+      "shape": "gable",
+      "heading": 12,
+      "length": 16,
+      "width": 8,
+      "wall": "white",
+      "roof": "greyBrown",
+      "marks": {
+        "R-": [172, 632],
+        "R+": [545, 702],
+        "E--": [115, 728],
+        "E+-": [487, 803],
+        "E++": [600, 750],
+        "G--": [138, 855]
+      }
+    },
+    {
+      "name": "laave_ost",
+      "crop": "t2",
+      "shape": "gable",
+      "heading": 10,
+      "length": 15,
+      "width": 9,
+      "wall": "red",
+      "roof": "redBrown",
+      "marks": {
+        "R-": [990, 117],
+        "R+": [1258, 165],
+        "E--": [920, 198],
+        "E+-": [1195, 245],
+        "E++": [1305, 200],
+        "G++": [1290, 322]
+      }
+    },
+    {
+      "name": "bod1",
+      "crop": "t2",
+      "shape": "gable",
+      "heading": 75,
+      "length": 8,
+      "width": 7,
+      "wall": "red",
+      "roof": "grey",
+      "marks": {
+        "R-": [510, 268],
+        "R+": [635, 222],
+        "E--": [580, 330],
+        "E+-": [695, 290],
+        "G+-": [682, 370]
+      }
+    },
+    {
+      "name": "bod2",
+      "crop": "t2",
+      "shape": "gable",
+      "heading": 75,
+      "length": 7,
+      "width": 7,
+      "wall": "red",
+      "roof": "greyBrown",
+      "marks": {
+        "R-": [1070, 400],
+        "R+": [1150, 360],
+        "E--": [1145, 478],
+        "E+-": [1222, 435],
+        "G+-": [1222, 500]
+      }
+    },
+    {
+      "name": "hvitgaard",
+      "crop": "t5",
+      "shape": "gable",
+      "heading": -20,
+      "length": 10,
+      "width": 9,
+      "wall": "white",
+      "roof": "lightGrey",
+      "marks": {
+        "R+": [240, 255],
+        "E+-": [150, 325],
+        "E++": [330, 297],
+        "G+-": [155, 403],
+        "G++": [318, 378],
+        "R-": [165, 212]
+      }
+    },
+    {
+      "name": "hvitgaard_b",
+      "crop": "t5",
+      "shape": "gable",
+      "heading": 15,
+      "length": 12,
+      "width": 8,
+      "wall": "white",
+      "roof": "lightGrey",
+      "marks": {"R-": [97, 190], "E--": [8, 270], "R+": [225, 218], "G--": [25, 360]}
+    },
+    {
+      "name": "laave1",
+      "crop": "t5",
+      "shape": "gable",
+      "heading": -10,
+      "length": 14,
+      "width": 11,
+      "wall": "red",
+      "roof": "greyBrown",
+      "marks": {
+        "R+": [697, 205],
+        "E+-": [622, 278],
+        "E++": [768, 252],
+        "R-": [522, 148],
+        "E--": [450, 222],
+        "G+-": [625, 345],
+        "G++": [757, 335]
+      }
+    },
+    {
+      "name": "laave2",
+      "crop": "t5",
+      "shape": "gable",
+      "heading": 10,
+      "length": 15,
+      "width": 9,
+      "wall": "red",
+      "roof": "greyBrown",
+      "marks": {
+        "R-": [787, 312],
+        "R+": [1010, 383],
+        "E--": [702, 387],
+        "E+-": [920, 467],
+        "E++": [1035, 398],
+        "G--": [710, 470]
+      }
+    },
+    {
+      "name": "vaaning",
+      "crop": "t5",
+      "shape": "gable",
+      "heading": -20,
+      "length": 14,
+      "width": 12,
+      "wall": "white",
+      "roof": "lightGrey",
+      "marks": {
+        "R-": [680, 467],
+        "R+": [820, 550],
+        "E--": [550, 560],
+        "E+-": [692, 653],
+        "E++": [948, 625],
+        "G++": [928, 708],
+        "G--": [575, 655]
+      }
+    },
+    {
+      "name": "floy",
+      "crop": "t5",
+      "shape": "gable",
+      "heading": 60,
+      "length": 7,
+      "width": 5,
+      "wall": "white",
+      "roof": "greyBrown",
+      "marks": {
+        "R-": [870, 482],
+        "R+": [1000, 483],
+        "E--": [903, 560],
+        "E+-": [1010, 548],
+        "G--": [905, 600],
+        "G+-": [1005, 600]
+      }
+    },
+    {
+      "name": "sveitser",
+      "crop": "t5",
+      "shape": "gable",
+      "heading": 50,
+      "length": 11,
+      "width": 8,
+      "wall": "white",
+      "roof": "redBrown",
+      "marks": {
+        "R-": [30, 643],
+        "R+": [265, 625],
+        "E--": [62, 748],
+        "E+-": [285, 735],
+        "G--": [65, 840],
+        "G+-": [277, 828],
+        "E-+": [3, 700],
+        "G-+": [22, 795]
+      }
+    },
+    {
+      "name": "dragevilla",
+      "crop": "t6",
+      "shape": "gable",
+      "heading": 50,
+      "length": 11,
+      "width": 9,
+      "wall": "darkRed",
+      "roof": "darkGrey",
+      "marks": {
+        "R-": [380, 210],
+        "R+": [632, 195],
+        "E--": [400, 328],
+        "E+-": [648, 318],
+        "G+-": [640, 412],
+        "G--": [408, 410]
+      }
+    },
+    {
+      "name": "hvit_ark",
+      "crop": "t4",
+      "shape": "gable",
+      "heading": -25,
+      "length": 12,
+      "width": 9,
+      "wall": "white",
+      "roof": "greyBrown",
+      "marks": {
+        "R+": [1012, 782],
+        "E+-": [912, 885],
+        "E++": [1100, 875],
+        "G++": [1097, 968],
+        "G+-": [918, 975],
+        "R-": [945, 735]
+      }
+    },
+    {
+      "name": "lite_hvitt",
+      "crop": "t6",
+      "shape": "gable",
+      "heading": -30,
+      "length": 9,
+      "width": 6,
+      "wall": "white",
+      "roof": "redBrown",
+      "marks": {
+        "R+": [1130, 245],
+        "E+-": [1060, 300],
+        "E++": [1205, 308],
+        "G+-": [1065, 393],
+        "G++": [1190, 383],
+        "R-": [1045, 190]
+      }
+    },
+    {
+      "name": "hvit_vest",
+      "crop": "t4",
+      "shape": "gable",
+      "heading": -15,
+      "length": 11,
+      "width": 8,
+      "wall": "white",
+      "roof": "greyBrown",
+      "marks": {
+        "R+": [687, 487],
+        "E+-": [610, 573],
+        "E++": [768, 550],
+        "E--": [520, 525],
+        "R-": [590, 452],
+        "G++": [750, 633]
+      }
+    },
+    {
+      "name": "gul_valm",
+      "crop": "t4",
+      "shape": "hip",
+      "heading": -15,
+      "length": 11,
+      "width": 9,
+      "wall": "yellow",
+      "roof": "grey",
+      "marks": {
+        "E+-": [380, 470],
+        "E++": [522, 437],
+        "E--": [255, 430],
+        "G+-": [383, 565],
+        "G++": [520, 545],
+        "C": [385, 408]
+      }
+    },
+    {
+      "name": "bungalow",
+      "crop": "t4",
+      "shape": "hip",
+      "heading": -15,
+      "length": 9,
+      "width": 8,
+      "wall": "white",
+      "roof": "grey",
+      "marks": {
+        "E+-": [145, 485],
+        "E++": [255, 457],
+        "E--": [65, 458],
+        "G+-": [145, 520],
+        "C": [175, 432]
+      }
+    },
+    {
+      "name": "rodtak3",
+      "crop": "t4",
+      "shape": "gable",
+      "heading": -20,
+      "length": 11,
+      "width": 8,
+      "wall": "white",
+      "roof": "red",
+      "marks": {
+        "R+": [840, 650],
+        "E+-": [740, 725],
+        "E++": [922, 697],
+        "R-": [770, 602],
+        "E--": [690, 665],
+        "G++": [912, 770]
+      }
+    },
+    {
+      "name": "rodt_uthus",
+      "crop": "t4",
+      "shape": "gable",
+      "heading": 50,
+      "length": 13,
+      "width": 6,
+      "wall": "red",
+      "roof": "greyBrown",
+      "marks": {
+        "R-": [280, 612],
+        "R+": [508, 598],
+        "E--": [292, 688],
+        "E+-": [520, 675],
+        "G+-": [520, 733]
+      }
+    },
+    {
+      "name": "rodt_uthus2",
+      "crop": "t4",
+      "shape": "gable",
+      "heading": 50,
+      "length": 8,
+      "width": 4,
+      "wall": "red",
+      "roof": "darkGrey",
+      "marks": {
+        "R-": [558, 625],
+        "R+": [690, 620],
+        "E--": [560, 667],
+        "E+-": [693, 660],
+        "G--": [562, 712],
+        "G+-": [690, 705]
+      }
+    },
+    {
+      "name": "blodbok",
+      "crop": "t4",
+      "shape": "gable",
+      "heading": 3,
+      "length": 13,
+      "width": 10,
+      "wall": "white",
+      "roof": "greyBrown",
+      "marks": {
+        "R-": [632, 255],
+        "R+": [770, 262],
+        "E--": [563, 335],
+        "E++": [828, 335],
+        "G--": [580, 407],
+        "G++": [822, 415]
+      }
+    },
+    {
+      "name": "hvit_nv",
+      "crop": "t4",
+      "shape": "gable",
+      "heading": -15,
+      "length": 9,
+      "width": 8,
+      "wall": "white",
+      "roof": "grey",
+      "marks": {
+        "R+": [345, 165],
+        "E+-": [285, 245],
+        "E++": [412, 220],
+        "R-": [265, 150],
+        "E--": [210, 215],
+        "G+-": [290, 318],
+        "G++": [410, 310]
+      }
+    },
+    {
+      "name": "hvit_nv2",
+      "crop": "t4",
+      "shape": "gable",
+      "heading": -15,
+      "length": 9,
+      "width": 8,
+      "wall": "white",
+      "roof": "redBrown",
+      "marks": {
+        "R+": [122, 135],
+        "E+-": [50, 200],
+        "E++": [190, 180],
+        "G++": [188, 235],
+        "G+-": [45, 245]
+      }
+    },
+    {
+      "name": "gult_uthus",
+      "crop": "t4",
+      "shape": "gable",
+      "heading": -20,
+      "length": 11,
+      "width": 8,
+      "wall": "ochre",
+      "roof": "lightGrey",
+      "marks": {
+        "R+": [1092, 410],
+        "E+-": [1020, 490],
+        "E++": [1158, 467],
+        "R-": [945, 375],
+        "G+-": [1030, 548],
+        "G++": [1155, 530]
+      }
+    },
+    {
+      "name": "sor1",
+      "crop": "t7",
+      "shape": "gable",
+      "heading": 55,
+      "length": 9,
+      "width": 8,
+      "wall": "white",
+      "roof": "red",
+      "marks": {
+        "R-": [200, 217],
+        "R+": [460, 210],
+        "E--": [197, 370],
+        "E+-": [457, 365],
+        "G--": [206, 455]
+      }
+    },
+    {
+      "name": "sor2",
+      "crop": "t7",
+      "shape": "gable",
+      "heading": 55,
+      "length": 10,
+      "width": 8,
+      "wall": "white",
+      "roof": "red",
+      "marks": {"R+": [1253, 228], "E+-": [1243, 345], "G+-": [1230, 420], "R-": [945, 235]}
+    },
+    {
+      "name": "sor3",
+      "crop": "t7",
+      "shape": "gable",
+      "heading": 55,
+      "length": 10,
+      "width": 6,
+      "wall": "white",
+      "roof": "redBrown",
+      "marks": {
+        "R-": [907, 380],
+        "R+": [1212, 388],
+        "E--": [898, 468],
+        "E+-": [1205, 470],
+        "G--": [912, 545]
+      }
+    },
+    {
+      "name": "sor4",
+      "crop": "t7",
+      "shape": "hip",
+      "heading": 55,
+      "length": 12,
+      "width": 10,
+      "wall": "white",
+      "roof": "grey",
+      "marks": {"E++": [1370, 543], "E+-": [1360, 628], "C": [1190, 508], "G+-": [1347, 860]}
+    },
+    {
+      "name": "vei1",
+      "crop": "v1",
+      "shape": "gable",
+      "heading": 55,
+      "length": 12,
+      "width": 8,
+      "wall": "white",
+      "roof": "redBrown",
+      "marks": {
+        "R-": [285, 212],
+        "R+": [890, 125],
+        "E--": [370, 540],
+        "E+-": [985, 450],
+        "E-+": [232, 440],
+        "G--": [380, 700],
+        "G+-": [975, 665],
+        "G-+": [245, 610]
+      }
+    },
+    {
+      "name": "vei2",
+      "crop": "s1",
+      "shape": "gable",
+      "heading": 55,
+      "length": 10,
+      "width": 8,
+      "wall": "white",
+      "roof": "grey",
+      "marks": {
+        "R-": [1165, 257],
+        "R+": [1418, 220],
+        "E--": [1212, 362],
+        "E+-": [1455, 325],
+        "G--": [1230, 470],
+        "G+-": [1440, 440]
+      }
+    },
+    {
+      "name": "toetasjes",
+      "crop": "s1",
+      "shape": "gable",
+      "heading": 55,
+      "length": 15,
+      "width": 8,
+      "wall": "redWhite",
+      "roof": "grey",
+      "marks": {
+        "R-": [315, 385],
+        "R+": [680, 330],
+        "E--": [365, 478],
+        "E+-": [715, 415],
+        "G--": [367, 635],
+        "G+-": [700, 580]
+      }
+    },
+    {
+      "name": "garasje",
+      "crop": "s1",
+      "shape": "gable",
+      "heading": -30,
+      "length": 7,
+      "width": 5,
+      "wall": "white",
+      "roof": "redBrown",
+      "marks": {
+        "R+": [200, 75],
+        "E+-": [145, 130],
+        "E++": [262, 112],
+        "R-": [155, 38],
+        "G+-": [150, 182],
+        "G++": [248, 168]
+      }
+    },
+    {
+      "name": "skur",
+      "crop": "s1",
+      "shape": "gable",
+      "heading": 60,
+      "length": 7,
+      "width": 4,
+      "wall": "red",
+      "roof": "green",
+      "marks": {
+        "R-": [430, 95],
+        "R+": [575, 80],
+        "E--": [445, 128],
+        "E+-": [583, 105],
+        "G--": [450, 175],
+        "G+-": [583, 155]
+      }
+    },
+    {
+      "name": "stikk1",
+      "crop": "s2",
+      "shape": "gable",
+      "heading": 55,
+      "length": 10,
+      "width": 8,
+      "wall": "white",
+      "roof": "lightGrey",
+      "marks": {
+        "R-": [350, 695],
+        "R+": [553, 665],
+        "E--": [408, 803],
+        "E+-": [590, 775],
+        "G--": [395, 897],
+        "G+-": [585, 850]
+      }
+    },
+    {
+      "name": "stikk_gar",
+      "crop": "s2",
+      "shape": "gable",
+      "heading": -30,
+      "length": 7,
+      "width": 5,
+      "wall": "white",
+      "roof": "lightGrey",
+      "marks": {
+        "R-": [765, 687],
+        "R+": [832, 717],
+        "E--": [727, 732],
+        "E+-": [798, 765],
+        "E++": [865, 745],
+        "G+-": [795, 797],
+        "G++": [858, 795]
+      }
+    },
+    {
+      "name": "brunt",
+      "crop": "t3",
+      "shape": "gable",
+      "heading": 15,
+      "length": 13,
+      "width": 7,
+      "wall": "ochre",
+      "roof": "greyBrown",
+      "marks": {
+        "R-": [995, 775],
+        "R+": [1430, 815],
+        "E--": [950, 930],
+        "E+-": [1310, 905],
+        "G--": [950, 1000],
+        "G+-": [1310, 1012],
+        "G++": [1405, 985]
+      }
+    },
+    {
+      "name": "anneks",
+      "crop": "t1",
+      "shape": "gable",
+      "heading": 50,
+      "length": 7,
+      "width": 5,
+      "wall": "white",
+      "roof": "greyBrown",
+      "marks": {
+        "R-": [205, 540],
+        "R+": [350, 530],
+        "E--": [225, 622],
+        "E+-": [335, 615],
+        "G--": [228, 697]
+      }
+    },
+    {
+      "name": "v_langtak",
+      "crop": "k1",
+      "shape": "gable",
+      "heading": 10,
+      "length": 17,
+      "width": 8,
+      "wall": "red",
+      "roof": "darkGrey",
+      "marks": {
+        "R-": [460, 205],
+        "E--": [330, 285],
+        "E+-": [600, 318],
+        "G--": [335, 308],
+        "R+": [705, 240]
+      }
+    },
+    {
+      "name": "v_gulvilla",
+      "crop": "k1",
+      "shape": "gable",
+      "heading": -20,
+      "length": 11,
+      "width": 9,
+      "wall": "yellow",
+      "roof": "redBrown",
+      "marks": {
+        "R+": [1385, 405],
+        "R-": [1190, 362],
+        "E--": [1100, 472],
+        "E+-": [1290, 495],
+        "E++": [1433, 455],
+        "G++": [1430, 597],
+        "G+-": [1305, 615]
+      }
+    },
+    {
+      "name": "v_gulfloy",
+      "crop": "k1",
+      "shape": "gable",
+      "heading": 55,
+      "length": 11,
+      "width": 5,
+      "wall": "white",
+      "roof": "red",
+      "marks": {
+        "R-": [925, 507],
+        "R+": [1100, 465],
+        "E--": [962, 543],
+        "E+-": [1105, 527],
+        "E-+": [888, 528],
+        "G--": [968, 603],
+        "G-+": [905, 592],
+        "G+-": [1105, 587]
+      }
+    },
+    {
+      "name": "v_langhvit",
+      "crop": "k1",
+      "shape": "gable",
+      "heading": 55,
+      "length": 14,
+      "width": 10,
+      "wall": "white",
+      "roof": "red",
+      "marks": {
+        "R-": [415, 658],
+        "R+": [670, 597],
+        "E--": [530, 752],
+        "E+-": [792, 690],
+        "E-+": [310, 717],
+        "G+-": [783, 855]
+      }
+    },
+    {
+      "name": "v_rodgavl",
+      "crop": "k1",
+      "shape": "gable",
+      "heading": -30,
+      "length": 10,
+      "width": 8,
+      "wall": "red",
+      "roof": "lightGrey",
+      "marks": {
+        "R+": [147, 730],
+        "E+-": [55, 843],
+        "E++": [230, 803],
+        "G++": [237, 898],
+        "G+-": [75, 930]
+      }
+    },
+    {
+      "name": "v_rodlite",
+      "crop": "k1",
+      "shape": "gable",
+      "heading": 55,
+      "length": 7,
+      "width": 5,
+      "wall": "red",
+      "roof": "lightGrey",
+      "marks": {
+        "R-": [1440, 217],
+        "R+": [1533, 197],
+        "E--": [1482, 250],
+        "E+-": [1560, 232],
+        "G--": [1487, 285],
+        "G+-": [1560, 280]
+      }
+    },
+    {
+      "name": "v_hvitlite",
+      "crop": "k1",
+      "shape": "gable",
+      "heading": -30,
+      "length": 7,
+      "width": 5,
+      "wall": "white",
+      "roof": "grey",
+      "marks": {
+        "R+": [1070, 272],
+        "R-": [1005, 262],
+        "E+-": [1030, 350],
+        "E++": [1113, 302],
+        "G++": [1110, 400]
+      }
+    },
+    {
+      "name": "v_rodtopp",
+      "crop": "k2",
+      "shape": "gable",
+      "heading": 55,
+      "length": 13,
+      "width": 9,
+      "wall": "white",
+      "roof": "red",
+      "marks": {"R+": [280, 230], "E+-": [307, 326], "E--": [25, 358], "G+-": [312, 480]}
+    },
+    {
+      "name": "v_gulvest",
+      "crop": "k2",
+      "shape": "gable",
+      "heading": -30,
+      "length": 11,
+      "width": 9,
+      "wall": "yellow",
+      "roof": "red",
+      "marks": {
+        "R+": [207, 520],
+        "R-": [120, 462],
+        "E+-": [105, 628],
+        "E++": [340, 607],
+        "G+-": [122, 752],
+        "G++": [340, 715]
+      }
+    },
+    {
+      "name": "v_villa",
+      "crop": "k2",
+      "shape": "hip",
+      "heading": 55,
+      "length": 13,
+      "width": 10,
+      "wall": "white",
+      "roof": "redBrown",
+      "marks": {
+        "E--": [1255, 208],
+        "E+-": [1590, 158],
+        "E-+": [1187, 173],
+        "G--": [1275, 365],
+        "G+-": [1585, 330],
+        "C": [1385, 78]
+      }
+    },
+    {
+      "name": "v_verksted",
+      "crop": "k2",
+      "shape": "gable",
+      "heading": 55,
+      "length": 17,
+      "width": 7,
+      "wall": "redWhite",
+      "roof": "greyBrown",
+      "marks": {
+        "R-": [487, 690],
+        "R+": [897, 635],
+        "E--": [512, 787],
+        "E+-": [930, 728],
+        "G+-": [920, 805]
+      }
+    },
+    {
+      "name": "v_rodskjul",
+      "crop": "k3",
+      "shape": "gable",
+      "heading": 55,
+      "length": 8,
+      "width": 5,
+      "wall": "red",
+      "roof": "greyBrown",
+      "marks": {
+        "R-": [110, 215],
+        "R+": [308, 185],
+        "E--": [145, 292],
+        "E+-": [335, 250],
+        "G--": [150, 355],
+        "G+-": [325, 325]
+      }
+    },
+    {
+      "name": "v_liten",
+      "crop": "k3",
+      "shape": "gable",
+      "heading": 55,
+      "length": 12,
+      "width": 6,
+      "wall": "white",
+      "roof": "red",
+      "marks": {
+        "R-": [268, 350],
+        "R+": [612, 290],
+        "E--": [300, 437],
+        "E+-": [645, 383],
+        "G--": [345, 527],
+        "G+-": [643, 487]
+      }
+    },
+    {
+      "name": "v_sorhus",
+      "crop": "k3",
+      "shape": "gable",
+      "heading": 55,
+      "length": 13,
+      "width": 8,
+      "wall": "white",
+      "roof": "redBrown",
+      "marks": {
+        "R-": [748, 450],
+        "R+": [1170, 375],
+        "E--": [803, 587],
+        "E+-": [1225, 512],
+        "E-+": [708, 512],
+        "G--": [828, 800],
+        "G+-": [1223, 725]
+      }
+    },
+    {
+      "name": "v_sorgar",
+      "crop": "k3",
+      "shape": "gable",
+      "heading": -30,
+      "length": 7,
+      "width": 5,
+      "wall": "white",
+      "roof": "red",
+      "marks": {
+        "R-": [1437, 558],
+        "R+": [1530, 608],
+        "E+-": [1467, 675],
+        "E++": [1602, 637],
+        "E--": [1370, 618],
+        "G+-": [1480, 740],
+        "G++": [1590, 712]
+      }
+    },
+    {
+      "name": "v_ark",
+      "crop": "k3",
+      "shape": "gable",
+      "heading": 55,
+      "length": 11,
+      "width": 8,
+      "wall": "white",
+      "roof": "greyBrown",
+      "marks": {"R-": [1030, 88], "R+": [1370, 30], "E+-": [1430, 178], "G+-": [1412, 322]}
+    },
+    {
+      "name": "v_lyshus",
+      "crop": "k4",
+      "shape": "gable",
+      "heading": 55,
+      "length": 10,
+      "width": 8,
+      "wall": "white",
+      "roof": "lightGrey",
+      "marks": {
+        "R-": [452, 133],
+        "R+": [673, 105],
+        "E--": [480, 243],
+        "E+-": [695, 213],
+        "G--": [487, 335],
+        "G+-": [693, 290],
+        "E-+": [440, 190]
+      }
+    },
+    {
+      "name": "v_langskjul",
+      "crop": "k4",
+      "shape": "gable",
+      "heading": 55,
+      "length": 11,
+      "width": 5,
+      "wall": "ochre",
+      "roof": "redBrown",
+      "marks": {
+        "R-": [350, 100],
+        "R+": [570, 60],
+        "E--": [372, 150],
+        "E+-": [583, 110],
+        "G--": [380, 200]
+      }
+    },
+    {
+      "name": "v_gult",
+      "crop": "k4",
+      "shape": "gable",
+      "heading": 55,
+      "length": 13,
+      "width": 9,
+      "wall": "yellow",
+      "roof": "lightGrey",
+      "marks": {
+        "R-": [703, 382],
+        "R+": [977, 340],
+        "E--": [738, 502],
+        "E+-": [1013, 455],
+        "E-+": [683, 437],
+        "G--": [750, 605],
+        "G+-": [1010, 555]
+      }
+    },
+    {
+      "name": "v_mansard",
+      "crop": "k4",
+      "shape": "gable",
+      "heading": 55,
+      "length": 10,
+      "width": 8,
+      "wall": "yellow",
+      "roof": "grey",
+      "marks": {
+        "R-": [1215, 675],
+        "R+": [1425, 638],
+        "E--": [1265, 808],
+        "E+-": [1465, 775],
+        "G--": [1270, 893],
+        "G+-": [1463, 870]
+      }
+    },
+    {
+      "name": "v_mansbod",
+      "crop": "k4",
+      "shape": "gable",
+      "heading": -30,
+      "length": 6,
+      "width": 4,
+      "wall": "yellow",
+      "roof": "grey",
+      "marks": {
+        "R+": [1525, 708],
+        "R-": [1437, 672],
+        "E+-": [1497, 748],
+        "E++": [1555, 730],
+        "G+-": [1497, 797],
+        "G++": [1550, 785]
+      }
+    },
+    {
+      "name": "v_gulskjul",
+      "crop": "k5",
+      "shape": "gable",
+      "heading": -30,
+      "length": 7,
+      "width": 5,
+      "wall": "yellow",
+      "roof": "greyBrown",
+      "marks": {
+        "R-": [100, 68],
+        "R+": [200, 118],
+        "E--": [60, 110],
+        "E+-": [155, 165],
+        "E++": [245, 150],
+        "G+-": [165, 232],
+        "G++": [220, 232]
+      }
+    },
+    {
+      "name": "v_bunga",
+      "crop": "k5",
+      "shape": "hip",
+      "heading": 55,
+      "length": 15,
+      "width": 10,
+      "wall": "yellow",
+      "roof": "lightGrey",
+      "marks": {
+        "E+-": [1540, 930],
+        "E--": [1150, 995],
+        "E-+": [1005, 913],
+        "C": [1270, 845],
+        "G+-": [1530, 1050],
+        "G--": [1170, 1135]
+      }
+    }
+  ]
+}

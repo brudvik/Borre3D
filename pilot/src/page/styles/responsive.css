@@ -1,0 +1,94 @@
+/* Small screens, touch and reduced motion. Comes last, because it overrides the others. */
+@media (max-width: 1280px) {
+  nav:has(#places:not([hidden])) #heading {
+    visibility: hidden;
+  }
+}
+@media (max-width: 1180px) {
+  nav {
+    height: auto;
+    padding: 6px 14px 2px;
+    grid-template-columns: 1fr auto;
+    grid-template-areas: "title time" "compass compass";
+  }
+  #title-bar {
+    grid-area: title;
+  }
+  #time-box {
+    grid-area: time;
+  }
+  #compass-box {
+    grid-area: compass;
+    height: 46px;
+  }
+  #heading {
+    top: calc(100% + 2px);
+  }
+}
+@media (max-width: 860px) {
+  nav {
+    padding: 4px 10px 2px;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "title" "time" "compass";
+  }
+  h1 {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  #buttons {
+    flex: 1;
+    justify-content: space-between;
+  }
+  #time-slider {
+    flex: 1;
+    width: auto;
+    min-width: 0;
+  }
+  #photo-blend {
+    bottom: 16px;
+  }
+  #house-card {
+    left: 0;
+    right: 0;
+    top: auto;
+    bottom: 0;
+    width: auto;
+    max-height: 52vh;
+    border-radius: 10px 10px 0 0;
+    z-index: 3;
+  }
+}
+@media (hover: none) {
+  #buttons .icon {
+    width: auto;
+    min-width: 56px;
+    height: 52px;
+    padding: 0 4px;
+    align-content: center;
+    gap: 4px;
+  }
+  #buttons .icon span,
+  #buttons .icon:first-child span {
+    position: static;
+    transform: none;
+    opacity: 1 !important;
+    visibility: visible;
+    padding: 0;
+    background: none;
+    box-shadow: none;
+    color: inherit;
+    font-size: 12px;
+  }
+  #buttons kbd {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .icon,
+  .icon span {
+    transition: none;
+  }
+}

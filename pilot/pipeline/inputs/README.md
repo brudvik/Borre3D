@@ -1,0 +1,23 @@
+# Pipeline inputs
+
+Files the pipeline needs but cannot make itself. They are committed. The large source photos are read from
+`research/`, which is not committed; see `research/README.md`.
+
+| File | What it is | Source and licence |
+|---|---|---|
+| `camera-2594.npy`, `camera-2595.npy` | Calibrated cameras of the two 1960 colour photos. Made by `calibration/camera_1960.py`. | Own work |
+| `camera-2594-initial.npy` | First estimate of the first camera, from the same tool. Kept for reference. | Own work |
+| `photo-houses.json` | Houses measured in those photos. Made by `calibration/fit_houses.py`. | Own work |
+| `vegetation-1960.json` | Trees and bushes seen in the photos. Made by `calibration/vegetation_1960.py`; see the note below. | Own work |
+| `vegetation-seed.json` | Hand-placed trees and objects that tool starts from. | Own work |
+| `train-boxes.json` | Position and size of the train, measured in the 3D model. | Own work |
+| `church-boxes.json` | Position and size of the parts of Borre church. | Own work, measured in Kartverket's surface model |
+| `ortho-1964.png` | Grey mosaic of the aerial photo from 18 May 1964, 5 pixels per metre. Put together from screenshots, partly temporary ones, so it cannot be made again by a script. | ©norgeibilder.no, must be credited |
+| `terrain-1m.npy` | Heights every metre within 900 m, in local coordinates. | ©Kartverket, CC BY 4.0 |
+| `terrain-10m.tif` | Heights every 10 m for the wide landscape. | ©Kartverket, CC BY 4.0 |
+| `addresses.json` | Today's addresses: address, x, y, property number, extra name. | ©Kartverket (address register), CC BY 4.0 |
+| `lakes-osm.json` | Outlines of Borrevannet and Adalstjern. | ©OpenStreetMap contributors, ODbL |
+| `church-glass.jpg` | The church windows, prepared by hand from photos in a paper about the church. | **Not cleared.** Must be cleared before the model is published. |
+
+A new run of `calibration/vegetation_1960.py` gives 1674 plants and not the 1678 in the file, because roads
+and houses were corrected after the file was made.

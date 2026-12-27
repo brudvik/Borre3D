@@ -1,0 +1,138 @@
+/**
+ * @file Terrain heights: four grids of different resolution, looked up from the finest to the coarsest.
+ */
+import { SCENE } from './helpers.js';
+
+/**
+ * Decodes a base64 string of 16-bit heights in centimetres.
+ *
+ * @param {string} base64 - encoded heights
+ */
+function decodeHeights(base64) {
+  const s = atob(base64),
+    u = new Uint8Array(s.length);
+  for (let i = 0; i < s.length; i++) u[i] = s.charCodeAt(i);
+  return new Int16Array(u.buffer);
+}
+
+for (const g of [SCENE.nearTerrain, SCENE.farTerrain, SCENE.parkTerrain, SCENE.wideTerrain])
+  g.H = decodeHeights(g.h);
+
+/** West edge of the detailed terrain. */
+export const NEAR_X = SCENE.nearTerrain.x0;
+
+/** North edge of the detailed terrain. */
+export const NEAR_Y = SCENE.nearTerrain.y0;
+
+/** Width of the detailed terrain in metres. */
+export const NEAR_WIDTH = (SCENE.nearTerrain.nx - 1) * SCENE.nearTerrain.d;
+
+/** Depth of the detailed terrain in metres. */
+export const NEAR_DEPTH = (SCENE.nearTerrain.ny - 1) * SCENE.nearTerrain.d;
+
+/**
+ * Writes a number as a GLSL float.
+ *
+ * @param {number} value - number
+ */
+export function glslFloat(value) {
+  return value.toFixed(1);
+}
+
+/**
+ * Height in metres at a point, interpolated between the four nearest grid points.
+ *
+ * @param {Object} grid - terrain grid
+ * @param {number} x - metres east of the origin
+ * @param {number} y - metres north of the origin
+ */
+export function sampleGrid(grid, x, y) {
+  const i = (x - grid.x0) / grid.d,
+    j = (grid.y0 - y) / grid.d,
+    a = Math.max(0, Math.min(grid.nx - 2, Math.floor(i))),
+    b = Math.max(0, Math.min(grid.ny - 2, Math.floor(j))),
+    u = Math.min(1, Math.max(0, i - a)),
+    v = Math.min(1, Math.max(0, j - b)),
+    k = b * grid.nx + a,
+    H = grid.H;
+  return (
+    ((H[k] * (1 - u) + H[k + 1] * u) * (1 - v) + (H[k + grid.nx] * (1 - u) + H[k + grid.nx + 1] * u) * v) /
+    100
+  );
+}
+
+/**
+ * Is the point inside the detailed terrain around the church?
+ *
+ * @param {number} x - metres east of the origin
+ * @param {number} y - metres north of the origin
+ * @param {number} [margin] - margin in metres; negative widens the area
+ */
+export function insideNear(x, y, margin = 0) {
+  return (
+    x > NEAR_X + margin &&
+    x < NEAR_X + NEAR_WIDTH - margin &&
+    y > NEAR_Y - NEAR_DEPTH + margin &&
+    y < NEAR_Y - margin
+  );
+}
+
+/** West edge of the park terrain. */
+export const PARK_X = SCENE.parkTerrain.x0;
+
+/** North edge of the park terrain. */
+export const PARK_Y = SCENE.parkTerrain.y0;
+
+/** Width of the park terrain in metres. */
+export const PARK_WIDTH = (SCENE.parkTerrain.nx - 1) * SCENE.parkTerrain.d;
+
+/** Depth of the park terrain in metres. */
+export const PARK_DEPTH = (SCENE.parkTerrain.ny - 1) * SCENE.parkTerrain.d;
+
+/**
+ * Is the point inside the terrain of Borreparken?
+ *
+ * @param {number} x - metres east of the origin
+ * @param {number} y - metres north of the origin
+ * @param {number} [margin] - margin in metres; negative widens the area
+ */
+export function insidePark(x, y, margin = 0) {
+  return (
+    x > PARK_X + margin &&
+    x < PARK_X + PARK_WIDTH - margin &&
+    y > PARK_Y - PARK_DEPTH + margin &&
+    y < PARK_Y - margin
+  );
+}
+
+/**
+ * Is the point inside the coarser terrain around the village?
+ *
+ * @param {number} x - metres east of the origin
+ * @param {number} y - metres north of the origin
+ * @param {number} [margin] - margin in metres; negative widens the area
+ */
+export function insideFar(x, y, margin = 0) {
+  return (
+    x > SCENE.farTerrain.x0 + margin &&
+    x < SCENE.farTerrain.x0 + (SCENE.farTerrain.nx - 1) * 20 - margin &&
+    y < SCENE.farTerrain.y0 - margin &&
+    y > SCENE.farTerrain.y0 - (SCENE.farTerrain.ny - 1) * 20 + margin
+  );
+}
+
+/**
+ * Height of the ground in metres at a point, from the finest grid that covers it.
+ *
+ * @param {number} x - metres east of the origin
+ * @param {number} y - metres north of the origin
+ */
+export function groundHeight(x, y) {
+  return insideNear(x, y)
+    ? sampleGrid(SCENE.nearTerrain, x, y)
+    : insidePark(x, y)
+      ? sampleGrid(SCENE.parkTerrain, x, y)
+      : insideFar(x, y)
+        ? sampleGrid(SCENE.farTerrain, x, y)
+        : sampleGrid(SCENE.wideTerrain, x, y);
+}

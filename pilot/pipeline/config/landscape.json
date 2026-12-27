@@ -1,0 +1,27 @@
+{
+  "mosaicCentres": {
+    "oversikt": [100, -10],
+    "landskap_nord": [100, 990],
+    "landskap_sor": [100, -1010],
+    "landskap_vest": [-1900, -10],
+    "landskap_nordvest": [-1900, 990],
+    "landskap_sorvest": [-1900, -1010],
+    "landskap_nord2": [100, 1990],
+    "landskap_nordvest2": [-1900, 1990],
+    "landskap_x_nord": [300, 490],
+    "landskap_x_nord2": [300, 1490],
+    "landskap_x_sor": [300, -510],
+    "landskap_x_nordvest": [-1700, 490],
+    "landskap_x_nordvest2": [-1700, 1490],
+    "landskap_x_sorvest": [-1700, -510]
+  },
+  "herredshusetCars": {
+    "kind": "car",
+    "heading": -55,
+    "cars": [
+      [-247.2, -240.2, "#c9c6ba"], [-250, -242.8, "#8fa3a8"], [-251.9, -245.2, "#22282c"],
+      [-254.4, -246.9, "#6e2f2c"], [-234.4, -244.6, "#d8d4c6"], [-246.9, -261, "#b9c2bd"],
+      [-239.2, -257.5, "#cfc9b4"], [-236.7, -256.2, "#7d8f86"]
+    ]
+  }
+}

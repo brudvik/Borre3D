@@ -1,0 +1,14 @@
+{
+  "name": "borre3d",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A walkable 3D model of Kirkebakken in Borre around 1960",
+  "type": "module",
+  "scripts": {
+    "build": "node pilot/tools/build.mjs",
+    "test": "node --test \"pilot/tests/unit/*.test.mjs\"",
+    "test:browser": "node pilot/tests/browser/run.mjs",
+    "prepare": "git config core.hooksPath .githooks"
+  },
+  "engines": { "node": ">=20" }
+}
