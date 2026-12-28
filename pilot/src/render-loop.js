@@ -112,7 +112,7 @@ export function renderFrame(now) {
   sharedUniforms.uCamera.value.copy(camera.position);
   if (!reducedMotion) {
     sharedUniforms.uTime.value += dt;
-    if (!state.photoMode) waveFlags(sharedUniforms.uTime.value, camera.position.x, -camera.position.z);
+    if (!state.photoMode) waveFlags(sharedUniforms.uTime.value, dt, camera.position.x, -camera.position.z);
   }
   sharedUniforms.uCloudShadow.value = state.photoMode ? 0 : sharedUniforms.daylight.value;
   skyDome.position.set(
