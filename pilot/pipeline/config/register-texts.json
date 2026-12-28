@@ -428,10 +428,18 @@
       "title": "Vadlatun",
       "facts": [
         "Kirkebakkens Vel ble stiftet på Vadlatun tirsdag 8. juni 1948, med rundt 40 nye medlemmer den første kvelden.",
-        "Formen følger huset slik det står i dag."
+        "Formen følger huset slik det står i dag. Fargene er fra flyfotoet i juli 1960: hvite vegger, rødbrunt tak og et inngangsparti med gavl og store ruter mot veien."
       ],
-      "sources": ["Borreminne 2006, s. 26–27"],
-      "missing": ["Fargen i 1960", "Gamle bilder"]
+      "sources": ["Borreminne 2006, s. 26–27", "Widerøe 2608 (1960)"],
+      "missing": ["Bilder fra bakken"]
+    },
+    "n_k_uthus": {
+      "title": "Huset ved Vadlatun",
+      "facts": [
+        "Hvitt hus med rødbrunt tak og vinduer på loftet, tegnet etter fargebildet fra juli 1960. Plassen er fra kartet fra 1964."
+      ],
+      "sources": ["Widerøe 2608 (1960)", "Kart fra 18. mai 1964"],
+      "missing": ["Hvem som bodde her", "Bilder fra bakken"]
     },
     "prest_hus": {
       "title": "Borre prestegård, hovedhuset",
@@ -466,7 +474,7 @@
     "stasjon": {
       "title": "Borre stasjon",
       "facts": [
-        "Stasjonsbygningen er tegnet etter postkort. Den var gul med hvite vinduer i 1960, og ble malt om senere. Fargebilder fra 1967, 1969 og 1977 viser også den gulfargen.",
+        "Stasjonsbygningen er tegnet etter postkort. Den var gul med hvite vinduer i 1960, og ble malt om senere. Fargebilder fra 1967, 1969 og 1977 viser også den gulfargen. Flyfotoet fra juli 1960 viser rødbrunt tak på stasjonen og grått på godsdelen.",
         "Arnt Ødegaard var stasjonsmester da Kirkebakkens Vel ble stiftet i 1948.",
         "Velforeningen fikk satt opp en telefonkiosk ved stasjonen. Den er ikke tegnet inn ennå."
       ],
@@ -474,6 +482,7 @@
         "Küenholdts postkort (fb_borre_268)",
         "Facebook-bilde fb_borre_270",
         "Norsk Jernbanemuseum, foto Ulf Arne Berntsen 1967–1977",
+        "Widerøe 2608 (1960)",
         "Borreminne 2016, s. 109–115"
       ],
       "missing": ["Når stasjonen ble malt rød", "Hvor telefonkiosken sto"]

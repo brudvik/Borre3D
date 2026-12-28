@@ -477,12 +477,12 @@
       "name": "n_k_uthus",
       "shape": "gable",
       "wall": "white",
-      "roof": "grey",
+      "roof": "redBrown",
       "at": [181.5, 122],
       "heading": 12,
       "size": [8.5, 7.5],
       "eave": 3.2,
-      "ridge": 6.2
+      "ridge": 7
     },
     {
       "name": "n_gods",
@@ -1125,7 +1125,7 @@
       "name": "vadlatun",
       "shape": "hip",
       "wall": "white",
-      "roof": "grey",
+      "roof": "redBrown",
       "at": [155.7, 117.3],
       "heading": 17.4,
       "size": [21.4, 10],

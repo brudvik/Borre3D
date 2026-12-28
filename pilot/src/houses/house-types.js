@@ -58,12 +58,12 @@ export const OLD_HOUSE = new RegExp(
   ].join('|')})$`,
 );
 
-/** Names of outbuildings: no plinth, and few windows. */
+/** Names of outbuildings: no plinth, and few windows. The house by Vadlatun turned out to be a dwelling. */
 export const OUTBUILDING = new RegExp(
-  [
+  `^(?!n_k_uthus$).*(${[
     'uthus|bod|skur|skjul|garasje|laave|rodlite|gods|stabbur|n_g_|anneks|sorgar|stikk_gar|fjos|drift|n_a122b',
     'ved_kirken_b|hvit349|v_langtak|verksted|sor4[03]6|sande1b',
-  ].join('|'),
+  ].join('|')})`,
 );
 
 /** Shades for each wall colour. The name of the house picks one of them. */

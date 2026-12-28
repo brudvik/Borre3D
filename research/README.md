@@ -100,7 +100,7 @@ Prestegården: Widerøe 24.6.1959 (128831, NB, falt i det fri). Kiosken: fb_092 
 ## Tillegg 28.12.2026: Horten, Skoppum, Herredshuset og rutebilen
 
 - Flyfotoet fra 18. mai 1964 (©norgeibilder.no) er brukt helt til Horten og Skoppum. Høyder: Kartverket, CC BY 4.0. Gater: OpenStreetMap, ODbL.
-- Widerøe (NB, falt i det fri): 002601, 002602, 002509, 002606–8, 104620, 104629, 104630, 115424–7, 032471-B og 032460.
+- Widerøe (NB, falt i det fri): 002601, 002602, 002509, 002606–8, 104620, 104629, 104630, 115424–7, 032471-B, 032460, 128831, 128832 og 66106, 103105 (toalettene i Borreparken, 1954).
 - Avganger fra Horten med tog og buss: Gjengangeren 25. mai 1960 s. 7, og de samme 1. november. Andre avisfunn står i `pilot/docs/SOURCES.md`.
 - Rutebilen ble drevet av NSB. A/S Horten Standard kjørte til Fossan, og Paulsen til Åsgårdstrand (lysegul med grønn stripe). De er ikke med i modellen.
 - Herredshuset: kasserer og ligningskontor fra 12. oktober 1959, bibliotek fra 17. november 1959 (tirsdag og fredag 19–21), første møte i kommunestyresalen 29. mars 1960. Bilder fra innsiden er ikke funnet.

@@ -64,7 +64,9 @@ export function buildStation() {
     build = createBuilder(x, y, base, angle),
     wallMat = paint('#c2a05a', { kind: 2, side: 2 }),
     trim = paint('#efece1'),
-    roofMat = paint('#6b635f', { kind: 3, side: 2 }),
+    // the colour picture from July 1960 shows red-brown tiles, and grey only on the goods shed
+    roofMat = paint('#7a4a40', { kind: 3, side: 2 }),
+    shedRoofMat = paint('#5f5d5e', { kind: 3, side: 2 }),
     darkMat = paint('#3a2622'),
     O = { trim, bars: trim, columns: 2, crossBars: 2 },
     halfWidth = width / 2,
@@ -129,7 +131,7 @@ export function buildStation() {
     build.box(0.55, 0.25, 0.55, darkMat, a, ridge + 1.46, 0);
   }
   openBorreRooms([x, y, base, angle], [halfLength, halfWidth], { wall: wallMat, frame: trim });
-  addGoodsShed({ X0, build, wallMat, roofMat, trim, darkMat, x, y, base, angle });
+  addGoodsShed({ X0, build, wallMat, roofMat: shedRoofMat, trim, darkMat, x, y, base, angle });
   placeSign(
     new THREE.PlaneGeometry(1.5, 0.42),
     standardMaterial({

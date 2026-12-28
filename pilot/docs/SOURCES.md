@@ -44,6 +44,16 @@ under CC0, which asks for no credit, except the bus. None of them is from Borre.
 
 The originals are the previews at Freesound, in `research/01_fritt_public-domain/freesound_cc0`, which is not in git.
 
+## Houses
+
+- Shapes, wings, dormers, chimneys and colours of the houses follow Widerøe's oblique photos in Nasjonalbiblioteket: 128831
+  and 128832 (1959), 2607 and 2608 (July 1960, in colour), and 115412 to 115427 (July 1963).
+- The vicarage with its barn and storehouse, Vadlatun with its porch, and the roof of the station follow 2608.
+- Google Street View was only used to see how houses that still stand look today. Nothing from it is stored in the model.
+- The toilets in the park: a low wooden house stands at the edge of the wood in Widerøe 66106 and 103105 (March 1954),
+  and in the same place in the aerial photo from 1964. That it was brown, with four rooms under one roof, is local
+  knowledge. The doors, the side they are on, and the roof are assumed.
+
 ## Church
 
 - Roof heights are from the surface model of Kartverket. Windows, doors, the turret and the bricked-up door follow

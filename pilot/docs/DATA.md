@@ -51,8 +51,8 @@ opposite side).
   its `dormers` from `buildings.json`.
 - `raised`: parts of the wall that go higher, up to `eave`, with a flatter roof
 - `annexes`: lower parts on the long wall (`face` is `l`) or the gable (`g`): `out`, `high` at the house, `low` in front, and
-  `roof`: `lean`, `gable`, `flat` or `deck` (a terrace with a parapet, and with
-  `steps` in front)
+  `roof`: `lean`, `gable`, `flat` or `deck` (a terrace with a parapet, and `steps` in
+  front)
 - `chimneys`: `[to the right, towards the viewer, kind]`, where the kind is `brick`, `white` or `dark`. Without a list the
   chimneys are assumed.
 - `wallColour`, `gableColour`, `plinth` and `plinthColour` replace the ordinary colours and height
