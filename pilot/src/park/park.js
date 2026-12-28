@@ -4,7 +4,8 @@
 import { buildNoticeBoard } from '../crossroads/road-furniture.js';
 import { buildLogHouse } from './log-house.js';
 import { addCottage } from './park-buildings.js';
-import { buildLadderOpening, buildParkGate } from './park-gate.js';
+import { buildNarrowOpening, buildParkGate } from './park-gate.js';
+import { buildParkFlagpoles } from './park-flagpoles.js';
 import { buildFieldHut, buildShoreShed } from './park-sheds.js';
 import { buildParkWalls } from './park-walls.js';
 import { buildToilets } from './park-toilets.js';
@@ -23,7 +24,8 @@ export function buildPark(treeModels, simpleTrees) {
 
   buildParkWalls();
   buildParkGate();
-  buildLadderOpening();
+  buildNarrowOpening();
+  buildParkFlagpoles();
 
   buildLogHouse();
   buildToilets();

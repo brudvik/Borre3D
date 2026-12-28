@@ -59,8 +59,13 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
   011013622718, 011013622720, 011013622721 and 011013622723, CC BY-NC-ND) and photos on Wikimedia Commons from 1987 and 2021. They are only looked at, not used. The gate still stands, with the same boulders on its pillars as in the 1960s.
 - The line of the wall and the place of the gate pillars are measured in Kartverket's laser heights (ground and surface).
   South of about y = -220 trees hide the wall, so the line there is less certain.
-- The photo of the ladder and the pole does not say where it was taken. The narrow opening beside the gate is a guess.
-- The rings on the gate are from 2021. A sign on the southern pillar today is left out, since its age is unknown.
+- The narrow opening beside the gate is in a photo from 2021. The ladder and the pole in one of Dagbladet's photos are
+  left out, since a resident says that no ladder stood there.
+- The rings on the gate are from 2021. That the sign has been there since the park opened, and that there were flagpoles
+  by the gate and by the house, is local knowledge. Their places are measured in photos from the 2010s and 2021. The tall
+  one is about 14.5 m. The height of the two by the gate is assumed.
+- The oaks by the house are in the aerial photo from 1954 and in photos from 1987 and later. The birch by the tall flagpole
+  was small in 1954 and 1964.
 - The sheep are in the photos of the house. How many there were, and that they went there in 1960, is assumed.
 
 ## Church

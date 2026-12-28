@@ -54,6 +54,16 @@ def _choose_kind(in_forest, on_mound, spruce, rng):
     return "broadleaf"
 
 
+def place_known_trees(trees, known):
+    """Put trees that are known from photos on the ground in place of those found near them.
+
+    Each known tree is [kind, x, y, height, how many metres around it that are cleared].
+    """
+    kept = [tree for tree in trees
+            if not any(np.hypot(tree[1] - x, tree[2] - y) < clear for _, x, y, _, clear in known)]
+    return kept + [tree[:4] for tree in known]
+
+
 def find_park_trees(photo, is_photo, heights, forest, road_depth, pier, mounds, rng):
     """Return the trees as [kind, x, y, height]. The burial mounds are kept mostly open."""
     trees = []

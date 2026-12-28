@@ -30,6 +30,7 @@ export default async function ({ pilot, wait, check }) {
   await run('out on the pier', [519, -515, 125, 8], [530, 600, -560, -520]);
   await run('the sea stops', [575, -480, 90, 5], [575, 612, -490, -470]);
   await run('through the park gate', [622, 181, 106, 4], [642, 654, 165, 182]);
+  await run('through the narrow opening beside it', [627.2, 175.5, 192, 4], [620, 628, 160, 167.5]);
   await run('the pillar beside the park gate stops', [628, 183, 98, 2.5], [628, 639.5, 178, 186]);
   await run('the wall of the park stops', [598, 134, 100, 2.5], [600, 608, 128, 138]);
 }

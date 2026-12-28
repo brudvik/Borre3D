@@ -9,7 +9,7 @@ from .aerial import overview
 from .files import read_config, read_json, terrain_grid, write_json
 from .park_ground import make_park_ground
 from .park_terrain import PARK, even_points, mound_hollows, park_heights, park_roads, pier_mask
-from .park_trees import find_park_trees
+from .park_trees import find_park_trees, place_known_trees
 from .paths import DATA, WORK
 from .raster import blur
 from .road_mask import road_channels, write_road_mask
@@ -48,6 +48,7 @@ def _make_park(config, rng):
     taken = np.maximum.reduce([pier, *walls])
     trees = find_park_trees(photo_1954, real_1954 > 200, heights, forest, road_depth, taken,
                             config["mounds"], rng)
+    trees = place_known_trees(trees, config["knownTrees"])
     hollows = mound_hollows(heights, config["mounds"])
     make_park_ground((photo_1954, photo_1964), heights, forest, road_depth, pier, trees, hollows, rng)
     return _park_grid(heights), trees

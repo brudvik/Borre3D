@@ -7,8 +7,9 @@
 import { createBuilder } from '../core/builder.js';
 import { plinthStone, registerBox } from '../core/building-parts.js';
 import { canvasTexture, paint, standardMaterial } from '../core/materials.js';
-import { random, randomBetween } from '../core/random.js';
+import { addMesh } from '../core/meshes.js';
 import { groundHeight } from '../core/terrain.js';
+import { layTurf } from './turf-roof.js';
 
 /** Metres from the ground to the floor. */
 const LOG_FLOOR = 0.5;
@@ -24,23 +25,6 @@ const SOUTH_WALL = -5.4;
 
 /** Width and height of both doors in metres. */
 const LOG_DOOR = [0.86, 1.95];
-
-/** Turf for the roof. */
-function turfMaterial() {
-  const turf = canvasTexture(256, 256, (c, W) => {
-    c.fillStyle = '#5a5634';
-    c.fillRect(0, 0, W, W);
-    for (let i = 0; i < 5200; i++) {
-      c.fillStyle = ['rgba(112,118,62,.5)', 'rgba(52,64,30,.5)', 'rgba(140,116,72,.5)', 'rgba(74,84,40,.55)'][
-        i % 4
-      ];
-      c.fillRect(random() * W, random() * W, randomBetween(1, 3), randomBetween(3, 11));
-    }
-  });
-  turf.wrapS = turf.wrapT = THREE.RepeatWrapping;
-  turf.repeat.set(0.3, 0.3);
-  return standardMaterial({ map: turf, side: 2, kind: 4 });
-}
 
 /** A light door where the boards form squares standing on their corners. */
 function doorMaterial() {
@@ -197,7 +181,10 @@ export function buildLogHouse() {
   buildGallery(build, X, Z);
   buildDoorsAndHatches(build, X, front);
   const overhang = [LOG_OVERHANG, LOG_OVERHANG];
-  build.gableRoof(turfMaterial(), -X, X, 0, Z, LOG_EAVES + 0.14, ridge + 0.14, ...overhang);
+  const turf = layTurf(build, length / 2, width / 2, LOG_EAVES - LOG_OVERHANG * slope + 0.08, ridge + 0.08),
+    grass = addMesh(turf.geometry, turf.material, false);
+  grass.position.set(x, groundHeight(x, y) + LOG_FLOOR, -y);
+  grass.rotation.y = angle;
   build.gableRoof(
     paint('#352b23', { kind: 1, side: 2 }),
     -X,
