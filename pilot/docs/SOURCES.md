@@ -55,6 +55,13 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
   the doors faced the vicarage, is local knowledge. The roof is assumed.
 - The hut in the field (66106, 103105) and the tall shed by the sea (103105) are measured in the same photos. Their use is
   remembered with some doubt. The hut seems to be gone in the aerial photo from 1964, and no photo between shows either.
+- The gate, the wall and the house in Borreparken follow Dagbladet's photos from the early 1960s (DigitaltMuseum
+  011013622718, 011013622720, 011013622721 and 011013622723, CC BY-NC-ND) and photos on Wikimedia Commons from 1987 and 2021. They are only looked at, not used. The gate still stands, with the same boulders on its pillars as in the 1960s.
+- The line of the wall and the place of the gate pillars are measured in Kartverket's laser heights (ground and surface).
+  South of about y = -220 trees hide the wall, so the line there is less certain.
+- The photo of the ladder and the pole does not say where it was taken. The narrow opening beside the gate is a guess.
+- The rings on the gate are from 2021. A sign on the southern pillar today is left out, since its age is unknown.
+- The sheep are in the photos of the house. How many there were, and that they went there in 1960, is assumed.
 
 ## Church
 

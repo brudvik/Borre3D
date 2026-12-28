@@ -115,3 +115,31 @@ export function horseShape() {
   }
   return { body: body.finish(), head: head.finish(), neck: [0.74, 1.34, 0], graze: -1.42 };
 }
+
+/**
+ * A white sheep with its wool on. The head turns around the point `neck`.
+ *
+ * @returns {{body: THREE.BufferGeometry, head: THREE.BufferGeometry, neck: number[], graze: number}}
+ */
+export function sheepShape() {
+  const wool = '#cfc6b2';
+  const face = '#e2dccd';
+  const body = sculptor();
+  body.egg(wool, 0, 0.5, 0, 0.46, 0.25, 0.23);
+  body.egg(wool, -0.3, 0.52, 0, 0.22, 0.24, 0.21);
+  body.egg(wool, 0.3, 0.54, 0, 0.21, 0.23, 0.19);
+  for (const x of [-0.32, 0.3])
+    for (const side of [-1, 1]) {
+      body.stick(face, x, 0.17, side * 0.1, 0.03, 0.02, 0.36);
+      body.stick('#2a2320', x + 0.01, 0.02, side * 0.1, 0.024, 0.03, 0.05);
+    }
+  body.egg(wool, -0.52, 0.42, 0, 0.05, 0.13, 0.05);
+  const head = sculptor();
+  head.egg(wool, 0.1, 0.05, 0, 0.18, 0.13, 0.11, 0.5);
+  head.egg(face, 0.27, 0.13, 0, 0.14, 0.075, 0.065, -0.45);
+  for (const side of [-1, 1]) {
+    head.egg(face, 0.18, 0.17, side * 0.1, 0.03, 0.022, 0.065);
+    head.egg('#16120f', 0.29, 0.16, side * 0.055, 0.012, 0.012, 0.008);
+  }
+  return { body: body.finish(), head: head.finish(), neck: [0.42, 0.64, 0], graze: -1.25 };
+}

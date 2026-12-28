@@ -43,7 +43,10 @@ def _make_park(config, rng):
     write_road_mask(DATA / "road-mask-park.jpg", (channels * 255).astype(np.uint8))
     road_depth = (channels[..., 2] - .5) * 3  # metres inside the road, see edge_distance
     forest = PARK.polygon(config["forest"])
-    trees = find_park_trees(photo_1954, real_1954 > 200, heights, forest, road_depth, pier,
+    # no trees in the wall or in its two openings
+    walls = [PARK.stroke(line, 2.6) for line in config["walls"] + config["wallOpenings"]]
+    taken = np.maximum.reduce([pier, *walls])
+    trees = find_park_trees(photo_1954, real_1954 > 200, heights, forest, road_depth, taken,
                             config["mounds"], rng)
     hollows = mound_hollows(heights, config["mounds"])
     make_park_ground((photo_1954, photo_1964), heights, forest, road_depth, pier, trees, hollows, rng)

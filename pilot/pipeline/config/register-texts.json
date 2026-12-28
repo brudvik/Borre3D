@@ -897,13 +897,18 @@
     },
     {
       "name": "park_hus",
-      "title": "Tømmerhuset i Borreparken",
+      "title": "Huset i Borreparken",
       "facts": [
         "Huset synes i kartene fra 1954 og 1964 og står der fortsatt. Plass, grunnflate og høyde er fra dagens kart og overflatemodell.",
-        "Torvtak og svalgang er tegnet etter et udatert bilde av tømmerhuset i parken. At det er samme hus, er antatt."
+        "Mørkt, stående panel, torvtak, runde stolper med utskjæringer, lyse dører og små luker er tegnet etter Dagbladets bilder fra begynnelsen av 1960-årene. Svalgangen er åpen rundt sørenden, som på et bilde fra 1987.",
+        "Baksiden synes ikke på bildene og er tegnet uten vinduer."
       ],
-      "sources": ["Kart fra 1954 og 1964", "Udatert pressebilde"],
-      "missing": ["Er dette tømmerhuset på bildet? Når ble det bygd?", "Hva det ble brukt til i 1960"],
+      "sources": [
+        "Kart fra 1954 og 1964",
+        "Dagbladet, begynnelsen av 1960-årene (DigitaltMuseum 011013622721 og 011013622723)",
+        "Foto fra 17. mai 1987, Svend Aage Madsen"
+      ],
+      "missing": ["Når huset ble bygd", "Hva det ble brukt til i 1960", "Bilder av baksiden og av rommene inne"],
       "basis": "map",
       "boxes": [{"box": [577.1, 31.2, 1.227, 17.1, 9.3, null, 4.9]}]
     },
@@ -1206,7 +1211,7 @@
       ],
       "basis": "photo",
       "boxes": [
-        {"box": [674, 256, -1.7416, 11, 5, null, 4.2]}
+        {"box": [676.5, 254.3, -1.7416, 11, 5, null, 4.2]}
       ]
     },
     {

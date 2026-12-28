@@ -1,5 +1,6 @@
 /**
- * @file Cows and horses at pasture. Which fields were pastures, and how many animals there were, is assumed.
+ * @file Cows and horses at pasture, and the sheep in Borreparken. Which fields were pastures, and how many animals
+ * there were, is assumed. The sheep are in Dagbladet's photos from the early 1960s.
  */
 import { SCENE, TAU } from '../core/helpers.js';
 import { paint, standardMaterial } from '../core/materials.js';
@@ -8,9 +9,10 @@ import { createRandom } from '../core/random.js';
 import { scene } from '../core/stage.js';
 import { groundHeight } from '../core/terrain.js';
 import { isFree } from '../visitor/collision.js';
-import { cowShape, horseShape } from './animal-shapes.js';
+import { cowShape, horseShape, sheepShape } from './animal-shapes.js';
 
-/** The pastures: corners of the fence in metres, and the animals. The first corner is where the gate stands open. */
+/** The pastures: corners of the fence in metres, and the animals. The first corner is where the gate stands open.
+ * `open` leaves out the fence, and `size` is half the length and width that stop the visitor. */
 const PASTURES = [
   {
     shape: cowShape,
@@ -41,6 +43,19 @@ const PASTURES = [
       [-285, -188],
       [-302, -216],
       [-352, -196],
+    ],
+  },
+  {
+    // the open ground in front of the house in the park, where the stone wall is the fence
+    shape: sheepShape,
+    count: 11,
+    open: true,
+    size: [0.5, 0.25],
+    corners: [
+      [587, 44],
+      [612, 40],
+      [604, 4],
+      [578, 8],
     ],
   },
 ];
@@ -156,7 +171,7 @@ export function buildLivestock() {
   const random = createRandom(1960);
   const coat = standardMaterial({ vertexColors: true, roughness: 0.85 });
   for (const pasture of PASTURES) {
-    buildFence(pasture.corners);
+    if (!pasture.open) buildFence(pasture.corners);
     const animals = findRoom(pasture, random);
     const { body, head: headGeometry, neck, graze } = pasture.shape();
     const [bodies, heads] = [body, headGeometry].map((geometry) => {
@@ -177,7 +192,7 @@ export function buildLivestock() {
       bodies.setMatrixAt(i, animal.matrix);
       const shade = 0.72 + random() * 0.5;
       for (const mesh of [bodies, heads]) mesh.setColorAt(i, tint.setRGB(shade, shade, shade));
-      obstacles.push([x, y, angle, 1.25, 0.6]);
+      obstacles.push([x, y, angle, ...(pasture.size || [1.25, 0.6])]);
     });
     animal.scale.setScalar(1);
     herds.push({ animals, bodies, heads, neck, graze });

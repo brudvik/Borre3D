@@ -2,8 +2,11 @@
  * @file Borreparken and Steinbrygga: builds the park in a fixed order.
  */
 import { buildNoticeBoard } from '../crossroads/road-furniture.js';
-import { addCottage, buildLogHouse, buildParkFence, buildParkGate } from './park-buildings.js';
+import { buildLogHouse } from './log-house.js';
+import { addCottage } from './park-buildings.js';
+import { buildLadderOpening, buildParkGate } from './park-gate.js';
 import { buildFieldHut, buildShoreShed } from './park-sheds.js';
+import { buildParkWalls } from './park-walls.js';
 import { buildToilets } from './park-toilets.js';
 import { plantLakeForest, plantParkForest } from './park-forest.js';
 import { buildPier } from './pier.js';
@@ -18,8 +21,9 @@ export function buildPark(treeModels, simpleTrees) {
   plantParkForest(treeModels, simpleTrees);
   plantLakeForest(simpleTrees);
 
-  buildParkFence();
+  buildParkWalls();
   buildParkGate();
+  buildLadderOpening();
 
   buildLogHouse();
   buildToilets();

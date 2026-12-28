@@ -9,7 +9,7 @@ from .raster import blur
 SHORE_HOUSES = ((424, -509), (442, -525), (458, -544), (485, -568), (339, -567))
 LOG_HOUSE = (577, 31)
 # Around the toilets and the shed by the sea, photos from March 1954 show mostly slender trees without leaves.
-LEAFY_PLACES = ((674, 256), (727.5, -288))
+LEAFY_PLACES = ((676.5, 254.3), (727.5, -288))
 LEAFY_RADIUS = 24
 SMALLEST_DISTANCE_SQUARED = 27
 

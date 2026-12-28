@@ -34,12 +34,15 @@ export default async function ({ pilot, wait, check }) {
   check('the panel is below the bar', box('#about').top >= box('nav').bottom);
   find('#about-button').click();
 
-  pilot.standAt(22, -24, 0);
-  await wait(200);
-  const north = find('#heading').textContent;
-  pilot.standAt(22, -24, 90);
-  await wait(200);
-  check('the compass turns', north.startsWith('0°') && find('#heading').textContent.startsWith('90°'), north);
+  // a busy machine may need more than a moment to draw the compass again
+  const showsHeading = async (degrees) => {
+    pilot.standAt(22, -24, degrees);
+    const end = performance.now() + 5000;
+    while (!find('#heading').textContent.startsWith(`${degrees}°`) && performance.now() < end) await wait(50);
+    return find('#heading').textContent.startsWith(`${degrees}°`);
+  };
+  const north = await showsHeading(0);
+  check('the compass turns', north && (await showsHeading(90)), find('#heading').textContent);
 
   const slider = find('#time-slider');
   slider.value = 21;
