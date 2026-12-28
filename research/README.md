@@ -106,6 +106,5 @@ Prestegården: Widerøe 24.6.1959 (128831, NB, falt i det fri). Kiosken: fb_092 
 - Herredshuset: kasserer og ligningskontor fra 12. oktober 1959, bibliotek fra 17. november 1959 (tirsdag og fredag 19–21), første møte i kommunestyresalen 29. mars 1960. Bilder fra innsiden er ikke funnet.
 
 ### Klipp det kan være verdt å spørre eierne om
-Ingen av disse er lastet ned eller brukt.
-- Volvo B615 fra 1964, kanalen Stoppested: https://www.youtube.com/watch?v=C4hBCoeT9f0 (nærmest bussen i modellen)
+Ingen av disse er lastet ned eller brukt. (Volvo B615 fra 1964, kanalen Stoppested, https://www.youtube.com/watch?v=C4hBCoeT9f0, er i bruk etter avtale.)
 - MrA327: https://www.youtube.com/watch?v=gDn8nuif3Yc

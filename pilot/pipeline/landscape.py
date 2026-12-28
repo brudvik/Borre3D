@@ -13,6 +13,7 @@ from .landscape_trees import find_landscape_trees
 from .north import add_north
 from .paths import DATA, WORK
 from .terrain_seams import fill_level_crossing, join_seams, raise_woods
+from .tree_clearance import clear_houses
 from .west import add_west
 
 
@@ -45,5 +46,7 @@ def run():
     add_north(scene, mosaic)
     join_seams(park, [tile for tile in scene["westTiles"] if tile["picture"] == "north1"])
     join_seams(near, [far, park, *scene["westTiles"]])
+    moved = clear_houses(scene)
     write_json(DATA / "scene.json", scene)
     print(f"{len(scene['distantTrees'])} + {len(scene['wideTrees'])} trees, {len(scene['farHouses'])} houses")
+    print(f"{moved} trees moved out of houses")

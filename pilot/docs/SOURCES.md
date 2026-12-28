@@ -32,14 +32,15 @@ Borre. Only the structure is used; the colours are those of the houses. The orig
 The train is described under "Landscape, park and railway". The other recordings are from [Freesound](https://freesound.org)
 under CC0, which asks for no credit, except the bus. None of them is from Borre. They were measured, not listened to.
 
-| Sound | Recording |
-| --- | --- |
-| Church bell | 321628, extrafonia: a single bell in Pretoro, Italy. No recording of the bells in Borre was found |
-| Birds | 687148, eternalframe: a forest at Dælivann near Oslo in early spring |
-| Wind | 817192, craigsmith: strong wind through trees |
-| Bus | 322145, YleArkisto, **CC BY 4.0, must be credited**: "Linja-auto, bussi, ajoa / Old bus, coach, Volvo B 22/5600" [https://freesound.org/s/322145/], cut and level-adjusted. A Volvo from 1937, older than the one in the model |
-| Horn of the bus | 451697, kyles |
-| Steps | asphalt 637556 (kyles), stone 784301 (SecureSubset), gravel 556002 (Nox_Sound), grass 764531 (ChloePieterse) |
+| Sound                             | Recording                                                                                                                                                                  |
+| --------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Church bell                       | 321628, extrafonia: a single bell in Pretoro, Italy. No recording of the bells in Borre was found                                                                          |
+| Birds                             | 687148, eternalframe: a forest at Dælivann near Oslo in early spring                                                                                                       |
+| Wind                              | 817192, craigsmith: strong wind through trees                                                                                                                              |
+| Bus: idling, starting and driving | **Copyright (c) Stoppested [https://www.youtube.com/watch?v=C4hBCoeT9f0]**, used by agreement, must be credited: a Volvo B615 from 1964, cut by the step `bus-sound`       |
+| Door of the bus                   | 322145, YleArkisto, **CC BY 4.0, must be credited**: "Linja-auto, bussi, ajoa / Old bus, coach, Volvo B 22/5600" [https://freesound.org/s/322145/], cut and level-adjusted |
+| Horn of the bus                   | 451697, kyles                                                                                                                                                              |
+| Steps                             | asphalt 637556 (kyles), stone 784301 (SecureSubset), gravel 556002 (Nox_Sound), grass 764531 (ChloePieterse)                                                               |
 
 The originals are the previews at Freesound, in `research/01_fritt_public-domain/freesound_cc0`, which is not in git.
 

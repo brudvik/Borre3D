@@ -1,8 +1,9 @@
 /**
  * @file The sound of the bus: the engine at a stop and on the road, the start, the door and the horn.
  *
- * The engine and the door are cut from a recording of a Volvo B22 from 1937: YleArkisto, "Linja-auto, bussi, ajoa / Old
- * bus, coach, Volvo B 22/5600", CC BY 4.0 [https://freesound.org/s/322145/]. The horn is by kyles, CC0
+ * The engine is cut from a film of a Volvo B615 from 1964: Copyright (c) Stoppested
+ * [https://www.youtube.com/watch?v=C4hBCoeT9f0]. The door is from YleArkisto, "Linja-auto, bussi, ajoa / Old bus,
+ * coach, Volvo B 22/5600", CC BY 4.0 [https://freesound.org/s/322145/]. The horn is by kyles, CC0
  * [https://freesound.org/s/451697/].
  */
 import { state } from '../core/state.js';
@@ -19,7 +20,7 @@ const HEARING = 700;
 
 /** Single sounds: name of the recording, strength, and metres to where it is half as strong. */
 const SINGLE = {
-  start: ['bus-start', 0.55, 16],
+  start: ['bus-start', 0.47, 16],
   door: ['bus-door-yle', 0.5, 8],
   horn: ['bus-horn', 0.6, 60],
 };
@@ -78,7 +79,7 @@ export function updateBusSound() {
   const cover = now < startsUntil ? 0.25 : 1;
   engine.idle?.way.move(position, 0.32 * (1 - Math.min(1, speed / 3)) * cover);
   if (engine.drive) {
-    engine.drive.way.move(position, speed > 0.2 ? (0.2 + 0.35 * pull) * cover : 0);
+    engine.drive.way.move(position, speed > 0.2 ? (0.13 + 0.22 * pull) * cover : 0);
     engine.drive.source.playbackRate.setTargetAtTime(0.72 + 0.32 * pull, now, 0.25);
   }
   if (signal) {

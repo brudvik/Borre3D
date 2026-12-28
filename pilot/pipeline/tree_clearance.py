@@ -1,0 +1,61 @@
+"""Moves trees that stand inside houses out past the nearest wall. The trees keep their number and order, since the
+page draws its random numbers in that order."""
+
+import math
+
+from .files import read_json
+from .paths import DATA
+
+#: Metres from a wall to the nearest trunk.
+CLEARANCE = 2.0
+
+#: Lists of trees in scene.json.
+TREE_LISTS = ("trees", "distantTrees", "parkTrees", "wideTrees", "westTrees")
+
+#: Houses drawn by hand on the page: x, y, angle, length and width. The goods house and the station in Horten.
+DRAWN_HOUSES = [(1820, 3212, 1.195, 34, 12), (1758, 3188, 1.195, 22, 9.5)]
+
+#: Side of a square in the index of houses, in metres. No house is longer than two of them.
+SQUARE = 60
+
+
+def _push_out(x, y, house):
+    """The point itself, or where it comes out when it stands in the house."""
+    centre_x, centre_y, angle, length, width = house
+    cos, sin = math.cos(angle), math.sin(angle)
+    along = (x - centre_x) * cos + (y - centre_y) * sin
+    across = -(x - centre_x) * sin + (y - centre_y) * cos
+    if abs(along) >= length / 2 or abs(across) >= width / 2:
+        return x, y
+    if length / 2 - abs(along) < width / 2 - abs(across):
+        along = math.copysign(length / 2 + CLEARANCE, along)
+    else:
+        across = math.copysign(width / 2 + CLEARANCE, across)
+    return centre_x + along * cos - across * sin, centre_y + along * sin + across * cos
+
+
+def clear_houses(scene):
+    """Changes the trees of the scene in place, and returns how many were moved."""
+    houses = [tuple(house[:5]) for house in scene["farHouses"]] + DRAWN_HOUSES
+    houses += [tuple(house["box"][:5]) for house in read_json(DATA / "buildings.json")]
+    squares = {}
+    for house in houses:
+        squares.setdefault((int(house[0] // SQUARE), int(house[1] // SQUARE)), []).append(house)
+    moved = 0
+    for name in TREE_LISTS:
+        for tree in scene[name]:
+            first = 1 if isinstance(tree[0], str) else 0
+            start = place = (tree[first], tree[first + 1])
+            for _ in range(4):  # it may come out into the next house
+                before = place
+                column, row = int(place[0] // SQUARE), int(place[1] // SQUARE)
+                for i in (-1, 0, 1):
+                    for j in (-1, 0, 1):
+                        for house in squares.get((column + i, row + j), []):
+                            place = _push_out(*place, house)
+                if place == before:
+                    break
+            if place != start:
+                tree[first : first + 2] = [round(value, 1) for value in place]
+                moved += 1
+    return moved
