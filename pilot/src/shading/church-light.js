@@ -7,7 +7,7 @@
  * from the eye to what it sees, and asking the shadow map at some points on the way. So bars, trees and lamps cut into
  * them.
  */
-import { CHURCH_WINDOWS } from '../church/rooms/church-plan.js';
+import { CHURCH_WINDOWS, SACRISTY, SACRISTY_PANE } from '../church/rooms/church-plan.js';
 import { isMobile, sunLight } from '../core/stage.js';
 
 /** The most lamps. */
@@ -49,6 +49,11 @@ const forEachWindow = (code) =>
     }`;
   }).join('\n');
 
+/** The middle of the glass in the door of the sacristy, for GLSL. */
+const SACRISTY_GLASS = [SACRISTY_PANE.X, SACRISTY_PANE.y, SACRISTY_PANE.Z]
+  .map((value) => value.toFixed(3))
+  .join(', ');
+
 /** Declarations for the light in the church. */
 export const CHURCH_HEAD_GLSL = `
   uniform mat4 uChurch;
@@ -62,9 +67,9 @@ export const CHURCH_HEAD_GLSL = `
   uniform vec3 uBeam;
   uniform mat4 uShadowPlace;
 
-  /** The room a point is in: 0 is the porch, 1 the nave, and 2 the chancel. */
+  /** The room a point is in: 0 is the porch, 1 the nave, 2 the chancel, and 3 the sacristy. */
   float roomAt(float x) {
-    return step(-8.4, x) + step(8.95, x);
+    return step(-8.4, x) + step(8.95, x) + step(${(SACRISTY.west - 0.12).toFixed(3)}, x);
   }
 
   /** The light at a point in the church, in its own coordinates. */
@@ -74,21 +79,29 @@ export const CHURCH_HEAD_GLSL = `
     float deep = room == 1. ? max(smoothstep(-2.7, -3.5, P.z), smoothstep(-4.52, -5.3, P.x)) : 0.;
     float under = P.y < 2.5 ? deep : 0.;
     float above = deep - under;
-    vec3 light = uBounce * (.74 + .26 * N.y) * (1. - .45 * under) * (room == 0. ? .5 : 1.);
+    vec3 light = uBounce * (.74 + .26 * N.y) * (1. - .45 * under) * (room == 0. ? .5 : room == 3. ? .75 : 1.);
     ${forEachWindow(`
       vec3 d = pane - P;
       float away = dot(d, d);
       vec3 l = d / sqrt(away);
-      float same = room == (number == 2. ? 2. : 1.) ? 1. : room == 0. ? 0. : .12;
+      float same = room == (number == 2. ? 2. : 1.) ? 1. : room == 0. || room == 3. ? 0. : .12;
       float area = 4. * size.x * size.y;
       light += uPaneLight * same * area * max(l.z, 0.) * max(dot(N, l) * .8 + .2, 0.) / (away + 1.6);
     `)}
+    if (room == 3.) {
+      // the only daylight comes through the glass in the door, and is thrown around between the white walls
+      vec3 d = vec3(${SACRISTY_GLASS}) - P;
+      float away = dot(d, d);
+      float facing = max(dot(N, d / sqrt(away)) * .7 + .3, 0.);
+      light += uPaneLight * 1.6 * max(d.z / sqrt(away), 0.) * facing / (away + 1.6);
+    }
     for (int i = 0; i < ${MOST_LAMPS}; i++) {
       vec4 lamp = uLamp[i];
       vec3 d = lamp.xyz - P;
       float away = dot(d, d);
       float between = abs(roomAt(lamp.x) - room);
-      float same = between == 0. ? 1. : between == 1. && room > 0. && lamp.x > -8.4 ? .22 : .02;
+      bool open = room > 0. && room < 3. && lamp.x > -8.4 && lamp.x < ${SACRISTY.west.toFixed(3)};
+      float same = between == 0. ? 1. : between == 1. && open ? .22 : .02;
       same *= 1. - above * step(lamp.y, 2.4);
       same *= 1. - .6 * under * step(2.4, lamp.y);
       light += uLampLight * lamp.w * same * max(dot(N, d / sqrt(away)) * .82 + .18, 0.) / (away + .1);
@@ -118,7 +131,8 @@ export const CHURCH_LIGHT_GLSL = `
   {
     vec3 inChurch = (uChurch * vec4(vWorld, 1.)).xyz;
     vec3 light = churchLight(inChurch, normalize(mat3(uChurch) * inverseTransformDirection(normal, viewMatrix)));
-    vec3 tint = throughGlass(inChurch, 1.) * uSunBoost;
+    // the sun does not reach the sacristy
+    vec3 tint = throughGlass(inChurch, 1.) * uSunBoost * step(roomAt(inChurch.x), 2.5);
     reflectedLight.directDiffuse *= tint;
     reflectedLight.directSpecular *= tint;
     reflectedLight.indirectDiffuse = diffuseColor.rgb * light;

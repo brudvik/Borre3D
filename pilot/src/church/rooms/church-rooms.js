@@ -21,6 +21,7 @@ import { buildChurchPews } from './church-pews.js';
 import { churchPlace, insideChurch } from './church-plan.js';
 import { buildChurchPorch } from './church-porch.js';
 import { buildChurchStove, buildPulpit } from './church-pulpit.js';
+import { buildSacristy } from './church-sacristy.js';
 import {
   blockChurchWalls,
   buildChancelCeiling,
@@ -59,6 +60,7 @@ export function buildChurchRooms(glassMap) {
   hangShip(build);
   hangBorreCross(build);
   hangChurchLamps(build);
+  buildSacristy(house);
   blockChurchWalls(house);
   const glass = buildInnerWindows(house, glassMap);
   house.finish();

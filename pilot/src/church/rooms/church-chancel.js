@@ -85,13 +85,18 @@ function buildAltar(build, addFlame) {
   const wide = 2.62;
   const picture = churchPicture('altarpiece', { alphaTest: 0.5, side: 2, roughness: 0.5, metalness: 0.15 });
   const height = (wide * 1232) / 1024;
-  cutOut(build, picture, [wide, height], [back + 0.06, top - 0.02, Z], -Math.PI / 2, {
-    thickness: 0.22,
-    layers: 7,
+  cutOut(build, picture, [wide, height], [back - 0.18, top - 0.02, Z], -Math.PI / 2, {
+    thickness: 0.03,
+    layers: 2,
   });
-  // the table it stands on, and what holds it from behind
-  build.box(CHANCEL.east - back, top - low, 1.5, churchPaint('#4a3b33'), (back + CHANCEL.east) / 2, low, Z);
-  build.box(0.06, 2.4, 1.0, churchPaint('#3b2c25'), back + 0.34, top, Z);
+  // from behind one sees the bare wood, and what holds it up
+  const bare = churchPicture('altarpiece', { alphaTest: 0.5, side: 2, roughness: 0.95, color: '#4a3528' });
+  cutOut(build, bare, [wide, height], [back - 0.13, top - 0.02, Z], -Math.PI / 2, {
+    thickness: 0.12,
+    layers: 5,
+  });
+  for (const e of [-1, 1]) build.box(0.05, 2.3, 0.08, churchPaint('#4a3628'), back + 0.02, top, Z + e * 0.42);
+  for (const y of [0.35, 1.5]) build.box(0.04, 0.1, 1.5, churchPaint('#4a3628'), back + 0.02, top + y, Z);
 }
 
 /**

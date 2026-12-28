@@ -18,6 +18,7 @@ import {
   PORTAL,
   STAIR_DOORS,
   paneOutline,
+  sacristyDoorway,
 } from './church-plan.js';
 import { archOutline, flatWall, levelFloor, rectangle, reveal } from './church-shapes.js';
 
@@ -158,7 +159,7 @@ export function buildChurchWalls(build) {
   const low = CHANCEL.floor;
   build.add(reveal('g', east, archway(floor), CHANCEL.west, archway(floor)), plaster, 0, 0, 0);
   wall('g', CHANCEL.west, rectangle(north, south, low, high + 0.3), [archway(low)]);
-  wall('g', CHANCEL.east, rectangle(north, south, low, high + 0.3));
+  wall('g', CHANCEL.east, rectangle(north, south, low, high + 0.3), [sacristyDoorway(CHANCEL.east)]);
   wall('l', north, rectangle(CHANCEL.west, CHANCEL.east, low, high + 0.3));
   // a door to the churchyard has been bricked up, and is a niche inside
   const niche = archOutline(11.55, 0.4, low, 1.75, 2.15);
@@ -285,7 +286,6 @@ export function blockChurchWalls(house) {
   solid(7.9, 10, -5.6, -1.3);
   solid(9.8, 20.8, 2.35, 5.4);
   solid(9.8, 20.8, -4.6, -2.45);
-  solid(18.15, 20.8, -4.6, 5.4);
   for (const e of [-1, 1]) {
     const [Z0, Z1] = e < 0 ? [-7.4, -0.5] : [0.5, 7.4];
     solid(-9.6, -7.1, Z0, Z1, 0, 1.5);

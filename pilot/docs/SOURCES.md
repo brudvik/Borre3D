@@ -93,6 +93,15 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
   have turned purple.
 - Looked at, but not shown: photos by Wolfmann from 2021 (Wikimedia Commons, CC BY-SA 4.0). What is newer than 1964 in
   them is left out: the organ from 1986, the loose candlesticks and the red carpet.
+- The sacristy is 5.6 x 4.0 m, with a door to the churchyard on the south side
+  ([Borreminne 1998/1999](https://www.borreminne.com/article/176-100-ar-siden-skipsrederen-kjopte-tilbake-borre-kirke),
+  pp. 74-81). The door behind the altar, 1.2 m wide, and the free space of almost a metre there are in Thrap-Meyer's plan. His
+  plan shows a window where photos from the 1950s show the south door. The same text mentions the old chest with iron bands
+  for the silver, and biblical silhouettes, a gift from P. O. Moldenhauer.
+- Local knowledge: the large dark table in the sacristy with six chairs, where the priest gathers those who come to a
+  baptism. The chairs are drawn like those in the chancel in `PA_AMO_5_211` (1974). Assumed: the floor, the lamp, the
+  door leaf, where things stand, how the chest looks, and what the silhouettes show.
+- The altar ring is measured in a photo by Wolfmann (2021): 1.5 m from the middle to the rail, ending at the sides of the altar.
 - The church is locked in real life when nobody is there. That it is always open, and that the lamps are lit in the
   evening, is a choice.
 - Not documented, and assumed: how the steps lie in the porch and what the porch looks like inside (only that there was

@@ -841,6 +841,7 @@
         "Middelalderkirke i stein. Målene er tatt fra dagens overflatemodell, og utseendet er tegnet etter eldre bilder. Glassmaleriene er bygd inn.",
         "Kirken er åpen, og om kvelden er lysene tent. Rommet ble restaurert i 1927–28 av arkitekt Lorents Ree. Domenico Erdmann malte galleriet, orgelhuset og taket i koret, der de fire evangelistene er omgitt av roser og ranker.",
         "Korset mellom vinduene er en kopi av middelalderkorset fra Borre. Sam Eyde ga den til kirken. Dåpsengelen i koret kan senkes ned når noen skal døpes.",
+        "Man kan gå bak alteret. Der er døra inn til sakristiet, der presten samler dåpsfølget rundt et stort, mørkt trebord. I sakristiet står en gammel, jernbeslått kiste til kirkesølvet, og på veggen henger silhuetter med bibelske bilder.",
         "Klokka i tårnet er støpt av Olsen Nauen klokkestøperi i 1846 og veier 100 kg. Kirken har også en klokke fra 1807, støpt av Borger Riise. Den er ikke tegnet, for vi vet ikke hvor den hang i 1960."
       ],
       "sources": [
@@ -850,9 +851,12 @@
         "Widerøe 128832 (1959)",
         "Dokument om kirken og vinduene",
         "Anna-Margrete Olden, Riksantikvaren, 1964 og 1974",
-        "Borreminne 2009, s. 44–53"
+        "Borreminne 2009, s. 44–53",
+        "Borreminne 1998/1999, s. 74–81",
+        "Thrap-Meyers grunnplan, ca. 1870",
+        "Lokalkunnskap"
       ],
-      "missing": ["Hvordan trappene i våpenhuset så ut"],
+      "missing": ["Hvordan trappene i våpenhuset så ut", "Bilder fra sakristiet"],
       "basis": "drawn",
       "boxesFrom": "church-boxes.json"
     },

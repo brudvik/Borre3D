@@ -1,6 +1,6 @@
 /**
- * @file Tests a visit to the church: in through the porch, up to the altar, and up the stairs to the gallery. The lamps
- * are lit in the evening, and the sun and the moon shine in through the glass.
+ * @file Tests a visit to the church: in through the porch, up to the altar, behind it to the sacristy, and up the
+ * stairs to the gallery. The lamps are lit in the evening, and the sun and the moon shine in through the glass.
  */
 
 /** Middle and direction of the church, and the height of the foot of its walls. */
@@ -36,8 +36,33 @@ const WALK = [
     -0.04,
   ],
   [
+    'the back of the altar',
+    [
+      [14.5, 2.2],
+      [17.85, 2.1],
+      [17.85, -0.05],
+    ],
+    -0.04,
+  ],
+  [
+    'the sacristy',
+    [
+      [19, -0.05],
+      [20.6, -0.05],
+      [20.6, -1.1],
+      [23.4, -1.1],
+    ],
+    -0.04,
+  ],
+  [
     'the gallery',
     [
+      [20.6, -1.1],
+      [20.6, -0.05],
+      [17.85, -0.05],
+      [17.85, -2.1],
+      [14.5, -2.1],
+      [13, 0],
       [6.8, 0],
       [-7, 0],
       [-10.4, 0],

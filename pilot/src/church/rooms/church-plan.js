@@ -6,13 +6,33 @@
  * section from about 1870, and what was new in 1928 in the architects' two sections and in photographs.
  */
 import { groundHeight } from '../../core/terrain.js';
-import { archOutline } from './church-shapes.js';
+import { archOutline, rectangle } from './church-shapes.js';
 
 /** The nave: from and to along the church, half its width, the floor, and the ceiling. */
 export const NAVE = { west: -7.35, east: 8.15, half: 5.6, floor: -0.1, beams: 6.5, ceiling: 6.82 };
 
 /** The chancel. Its floor is one step higher. */
 export const CHANCEL = { west: 9.75, east: 18.4, north: -2.7, south: 2.6, floor: 0.06, ceiling: 5.3 };
+
+/** The sacristy, behind the wall that the altar stands before. */
+export const SACRISTY = { west: 19.7, east: 25.3, north: -1.65, south: 2.35, floor: 0.06, ceiling: 3.5 };
+
+/** The door behind the altar: its middle, half its width in the chancel and in the sacristy, and its top. */
+export const SACRISTY_DOOR = { Z: -0.05, outer: 0.64, inner: 0.58, top: 2.03 };
+
+/** The glass in the south door of the sacristy: its middle, and its size. */
+export const SACRISTY_PANE = { X: 23, y: 1.25, Z: 3.74, width: 0.62, height: 0.8 };
+
+/**
+ * The outline of the door behind the altar, on one of the two sides of the wall.
+ *
+ * @param {number} X - that side of the wall
+ */
+export function sacristyDoorway(X) {
+  const { Z, outer, inner, top } = SACRISTY_DOOR;
+  const half = X > CHANCEL.east ? inner : outer;
+  return rectangle(Z - half, Z + half, CHANCEL.floor, top);
+}
 
 /** The arch between them: half its width, where it starts to curve, and its top. */
 export const ARCH = { half: 1.55, spring: 2.5, top: 4.05 };
@@ -59,7 +79,12 @@ export function churchCellars() {
     halfLength,
     halfWidth,
   ];
-  return [area(0.35, 0, 9.7, 6.8), area(14.9, 0.4, 5.3, 4.3), area(-12.5, -0.2, 3.35, 3.7)];
+  return [
+    area(0.35, 0, 9.7, 6.8),
+    area(14.9, 0.4, 5.3, 4.3),
+    area(23.3, 0.7, 3.4, 3.24),
+    area(-12.5, -0.2, 3.35, 3.7),
+  ];
 }
 
 /**
@@ -73,6 +98,6 @@ export function insideChurch(x, y) {
   const [dx, dy] = [x - east, y - north];
   const X = dx * Math.cos(angle) + dy * Math.sin(angle);
   const Z = dx * Math.sin(angle) - dy * Math.cos(angle);
-  if (X < PORCH_ROOM.west - 0.6 || X > CHANCEL.east) return false;
+  if (X < PORCH_ROOM.west - 0.6 || X > SACRISTY.east) return false;
   return Math.abs(Z) < (X > NAVE.west && X < NAVE.east ? NAVE.half : 3.3);
 }

@@ -1,14 +1,21 @@
 /**
- * @file Borre church: walls, roofs, doors and obstacles.
+ * @file Borre church: walls, roofs and doors.
  */
 import { addChurchChimneys, addPorchDetails, addRoughPlaster, addStainedGlass } from './church-details.js';
 import { addPorchFront, addRoofBoards, addTimberFraming } from './church-gables.js';
-import { CHANCEL, CHURCH_WINDOWS, PORCH_ROOM, churchPlace, paneOutline } from './rooms/church-plan.js';
+import {
+  CHANCEL,
+  CHURCH_WINDOWS,
+  PORCH_ROOM,
+  SACRISTY,
+  churchPlace,
+  paneOutline,
+} from './rooms/church-plan.js';
 import { OUTER_DOOR } from './rooms/church-porch.js';
 import { archOutline, flatWall, rectangle } from './rooms/church-shapes.js';
 import { addRidgeTurret, addSpire } from './ridge-turret.js';
 import { canvasTexture, paint, standardMaterial } from '../core/materials.js';
-import { buildGeometry, obstacles } from '../core/meshes.js';
+import { buildGeometry } from '../core/meshes.js';
 import { random, randomBetween } from '../core/random.js';
 import { scene } from '../core/stage.js';
 
@@ -121,8 +128,12 @@ export function buildChurch(churchGlassMap) {
     west: [rectangle(PORCH_ROOM.north - 0.05, PORCH_ROOM.south + 0.05, -0.2, PORCH_ROOM.ceiling + 0.05)],
     east: [rectangle(north - 0.05, south + 0.05, floor - 0.2, ceiling + 0.35)],
   });
-  addSection(10.2, 20.4, -5, 4.2, 5.2, 10.4, 0.55, { south: panes.slice(2), west: 'none' });
-  addSection(20.4, 27, -4, 2.6, 2.8, 6.3);
+  addSection(10.2, 20.4, -5, 4.2, 5.2, 10.4, 0.55, {
+    south: panes.slice(2),
+    west: 'none',
+    east: [rectangle(SACRISTY.north - 0.05, SACRISTY.south + 0.05, floor - 0.2, SACRISTY.ceiling + 0.05)],
+  });
+  addSection(20.4, 27, -4, 2.6, 2.8, 6.3, 0.5, { west: 'none' });
   addSection(-15.9, -9.5, -3.7, 4.1, 4.2, 8.2, 0.5, {
     west: [archOutline(Z, half, PORCH_ROOM.floor, spring, top)],
     east: 'none',
@@ -153,9 +164,4 @@ export function buildChurch(churchGlassMap) {
   const tx = 0.5;
   addRidgeTurret(tx, addPart, block);
   addSpire(addPart, tx, block);
-  const H = (a0, a1, b, b0 = 0) => {
-    const a = (a0 + a1) / 2;
-    obstacles.push([kx0 + cos * a - sin * b0, ky0 + sin * a + cos * b0, t, (a1 - a0) / 2 + 0.4, b + 0.4]);
-  };
-  H(20.4, 27, 3.3, -0.7);
 }
