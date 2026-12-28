@@ -1,101 +1,126 @@
-# Borre3D
+<h1 align="center">Borre 1960</h1>
 
-"Borre 1960": a walkable 3D model of Borre as it looked around 1960, with Kirkebakken, Borreparken, and the road and
-the railway to Skoppum and Horten. It is built from old aerial photos, maps, lidar data, drawings and local knowledge.
-The text in the model is Norwegian; the code is English.
+<p align="center"><strong>Walk through a Norwegian village as it looked around 1960, in your browser.</strong></p>
 
-`npm run build` makes the model in two shapes. Both are generated, and not in git:
+<p align="center">
+  <a href="LICENSE"><img alt="Code: MIT License" src="https://img.shields.io/badge/code-MIT-2EA043"></a>
+  <img alt="three.js r128" src="https://img.shields.io/badge/three.js-r128-000000?logo=threedotjs&logoColor=white">
+  <img alt=".NET 10" src="https://img.shields.io/badge/.NET-10-512BD4?logo=dotnet&logoColor=white">
+  <img alt="Angular 21" src="https://img.shields.io/badge/Angular-21-DD0031?logo=angular&logoColor=white">
+  <img alt="MySQL 5.7 or later" src="https://img.shields.io/badge/MySQL-5.7%2B-4479A1?logo=mysql&logoColor=white">
+  <img alt="Python pipeline" src="https://img.shields.io/badge/pipeline-Python-3776AB?logo=python&logoColor=white">
+  <img alt="Passkeys" src="https://img.shields.io/badge/admin-passkeys-5041D7">
+  <img alt="The model is in Norwegian" src="https://img.shields.io/badge/language-Norsk-BA0C2F">
+</p>
 
-- `pilot/index.html` is a small page for a server. Code, data, pictures and sounds are files in `pilot/assets`, with a
-  checksum in the name, so that browsers fetch each of them only once. Sounds and the aerial photo wait until needed.
-- `pilot/borre-1960.html` is the whole model in one file. It needs no server and no network, and can be given away on a
-  memory stick. `index.html` sends people here when it is opened as a file.
+<p align="center"><a href="https://map.brudvik.org/"><strong>Open the model at map.brudvik.org</strong></a></p>
 
-The model has no framework. Nearly all of it is WebGL, and the few buttons are plain HTML; Angular is used in the admin,
-where there are forms and lists.
+<p align="center">
+  <a href="https://map.brudvik.org/#kirken"><img src="docs/images/church.jpg" alt="Borre church with its churchyard, on a summer day around 1960" width="900"></a>
+</p>
 
-Served by the [API](backend/README.md), the model also gets a form where visitors can send in pictures and information.
-The form is hidden when there is no server.
+---
 
-## Commands
+**Borre 1960** is a walkable 3D model of Borre in Vestfold, Norway: Kirkebakken with the medieval church, the Viking
+Age burial mounds in Borreparken, and the road and the railway to Skoppum and Horten. It is built from old aerial
+photos, maps, lidar data, drawings and local knowledge. Click a house to see what is known about it, where that comes
+from, and what is still missing.
 
-Node 20 or later is enough for the model. The API needs .NET 10, and the admin needs `npm install --prefix admin`. The
-tests of the API and the site need Docker, and Node 22.
+- **Nothing to install.** It runs in the browser, on computers and telephones.
+- **Honest about what is real.** The panel _Hva er ekte?_ tells measured, drawn from pictures and assumed apart.
+- **Open for corrections.** Visitors can send in pictures and what they remember, straight from the model.
 
-| Command                              | What it does                                                                           |
-| ------------------------------------ | -------------------------------------------------------------------------------------- |
-| `npm run build`                      | builds `pilot/index.html` with `pilot/assets`, and `pilot/borre-1960.html`             |
-| `npm start`                          | builds the model, and serves it at http://127.0.0.1:8360                               |
-| `npm test`                           | quick tests: code rules, bundler and data                                              |
-| `npm run test:browser`               | opens the model in headless Chrome and uses it                                         |
-| `npm run test:browser -- hud houses` | only some of the scenarios in `pilot/tests/browser/scenarios`                          |
-| `npm run site`                       | makes the finished site in `artifacts/site`: model, API and admin                      |
-| `.\create-release.ps1`               | makes a ZIP for IIS in `releases`, tries it, and removes those older than 30 days      |
-| `npm run test:backend`               | the API against MySQL 5.7 and 8.4 in Docker                                            |
-| `npm run test:admin`                 | unit tests of the admin                                                                |
-| `npm run test:site`                  | the finished site in Chrome: setup with a passkey, sending in from a phone, reading it |
-| `npm run prepare`                    | turns on the git hook that runs `npm test` before every commit (once per clone)        |
+The text in the model is Norwegian. The code and the documentation are in English.
 
-## Folders
+## What there is to see
 
-| Folder           | Content                                                                               |
-| ---------------- | ------------------------------------------------------------------------------------- |
-| `pilot/src`      | the model, as ES modules; `main.js` starts it and `world.js` builds the village       |
-| `pilot/src/page` | HTML, style sheets and the text of the panel "Hva er ekte?"                           |
-| `pilot/data`     | what the model shows: terrain, houses, trees, the house register and ground pictures  |
-| `pilot/docs`     | [data formats](pilot/docs/DATA.md) and [sources and decisions](pilot/docs/SOURCES.md) |
-| `pilot/tools`    | the build script, a small bundler and a small web server                              |
-| `pilot/pipeline` | Python scripts that measure the photos and maps, and write `pilot/data`               |
-| `pilot/tests`    | unit tests and browser tests                                                          |
-| `backend`        | [the API](backend/README.md): .NET 10, MySQL and CQRS                                 |
-| `admin`          | the admin: Angular                                                                    |
-| `research`       | catalogues of the collected material; the pictures themselves are not in git          |
+### The village
 
-## Code rules
+More than two hundred entries in a register of houses, each with a permanent number, facts and sources. The roads and
+the houses follow the aerial photo of 18 May 1964 and oblique photos from the years around 1960. Walk, or press **F** to
+fly, and lay the aerial photo on top of the model to compare.
 
-`npm test` fails if any of these are broken, and the git hook stops the commit:
+<p>
+  <img src="docs/images/village-from-the-air.jpg" alt="Kirkebakken seen from the air" width="49%">
+  <img src="docs/images/town-hall.jpg" alt="The town hall from 1958, with flags and parked cars" width="49%">
+</p>
 
-- No file is longer than 300 lines, and no line is longer than 120 characters (140 in C#).
-- Every file says at the top what it is for. Every top-level name in the model has a comment.
-- Names and comments are in English. Text for the visitor is Norwegian.
-- No circular imports, no unused modules, and no top-level name used twice.
-- House numbers (`BORRE-001` …) never change. New houses get the next free number.
+### The railway and the bus
 
-When a rule is broken, split or document the code. Do not raise the limits.
+The Horten line runs from Skoppum through Borre to Horten, with timetable, barriers and a whistle before the
+crossings. Get on the train or the bus, sit down, and ride along.
 
-## How the model works
+<p>
+  <img src="docs/images/train.jpg" alt="The train at Borre station" width="49%">
+  <img src="docs/images/bus.jpg" alt="The bus to Skoppum at its stop" width="49%">
+</p>
 
-- **Coordinates** are metres from UTM 33 (242100, 6591430): x is east and y is north. In three.js, y is up and z is
-  south, so a point (x, y) at height h becomes (x, h, -y).
-- **Random numbers** come from a seeded generator (`core/random.js`). The village is built in a fixed order, so every
-  tree looks the same each time. Changing the order in `world.js` changes the trees.
-- **State** that several modules change lives in `core/state.js`.
-- **Materials** go through `shading/patch-material.js`, which adds cloud shadows, surface relief and wind.
-- **Ordinary houses** are drawn by `houses/` from `buildings.json` and `facades.json`. Landmarks are drawn by hand in
-  `landmarks/`, `church/`, `crossroads/`, `park/` and `railway/`.
-- **What moves** is updated once per frame from `render-loop.js`: the visitor's gait (`visitor/gait.js`), the train
-  (`railway/timetable.js`), the bus (`bus/`), the cars (`traffic/`), and animals, birds and smoke (`life/`). Moving things stop the visitor
-  through `movingObstacles` in `visitor/collision.js`.
-- **Sound** comes from recordings in `data/sounds`, and `sound/` decides when and how strong. It starts after the first click or key.
-- **Weather** is a set of numbers in `weather/conditions.js` that light, sky, fog, clouds and wet ground read.
-- **Photographed surfaces** are layers of one texture (`shading/photo-surface.js`), and tint the colours of the houses.
-- **Houses with rooms** (the stations and the town hall) are drawn by `indoors/`. `core/storeys.js` knows the floors, and
-  `visitor/passenger.js` carries those who ride the train or the bus.
-- **Windows** show an imagined room that the shader works out (`shading/glass.js`). It has no geometry.
-- **Wear** on paint, roofs and asphalt is GLSL in `shading/weathering.js`.
+### Inside, and in the evening
 
-## Addresses
+The church, the stations and the town hall have rooms to walk into. Move the time of day and the weather: lamps are lit,
+the church bell strikes, and rain wets the road.
 
-Add these to the address of the model:
+<p>
+  <img src="docs/images/church-inside.jpg" alt="The nave of Borre church, with gallery, pulpit and altarpiece" width="49%">
+  <img src="docs/images/kiosk-evening.jpg" alt="The kiosk with its lights on in the evening" width="49%">
+</p>
 
-- `#krysset`: a place in the menu (`pilot/data/places.json`)
-- `#BORRE-007`: a house, with its card open
-- `#@199,186,95,4,20`: x, y, compass direction, pitch, and height above the ground if flying
-- `#flyfoto`: the aerial photo on top of the model
-- `?kl=21.5#krysset`: time of day
-- `?vaer=regn#krysset`: weather (`klart`, `lettskyet`, `overskyet`, `regn`, `taake` or `skiftende`)
+### Contributions
 
-## Rights
+Served by its own API, the model has a form where visitors send in pictures and information. The owner reads it in an
+admin, and signs in with a passkey. Name and contact are optional, and no IP addresses are stored.
 
-See [sources and decisions](pilot/docs/SOURCES.md#rights) before publishing anything. Some of the
-pictures are used by permission, with conditions.
+## Getting started
+
+The model alone needs **Node 20** or later, and no packages:
+
+```sh
+npm start        # builds the model, and serves it at http://127.0.0.1:8360
+```
+
+The build also makes `pilot/borre-1960.html`: the whole model in one file, which works without a server or a network.
+
+The whole site, with the API and the admin, needs the **.NET 10 SDK** and Node 22 too:
+
+```sh
+npm install --prefix admin
+npm run site     # the finished site in artifacts/site
+```
+
+**On a server:** `.\create-release.ps1` tests, builds and packs everything into one ZIP file for IIS, with instructions
+in Norwegian inside. It needs MySQL 5.7 or later and https. See [backend/README.md](backend/README.md) for installing,
+upgrading and backup.
+
+## Architecture
+
+| Part             | What it holds                                                                       |
+| ---------------- | ----------------------------------------------------------------------------------- |
+| `pilot/src`      | The model: ES modules on three.js, with a small bundler of its own and no framework |
+| `pilot/pipeline` | Python scripts that measure photos, maps and lidar data, and write `pilot/data`     |
+| `backend`        | The API: .NET 10, EF Core and CQRS on MySQL. It also serves the model and the admin |
+| `admin`          | The admin: Angular, with passkeys                                                   |
+| `research`       | Catalogues of the collected material. The pictures themselves are not in git        |
+
+## Documentation
+
+|                                                |                                                               |
+| ---------------------------------------------- | ------------------------------------------------------------- |
+| [Development](pilot/docs/DEVELOPMENT.md)       | Commands, tests, folders, code rules, and how the model works |
+| [Data formats](pilot/docs/DATA.md)             | The files in `pilot/data`                                     |
+| [Sources and decisions](pilot/docs/SOURCES.md) | Where everything comes from, what is uncertain, and rights    |
+| [API and admin](backend/README.md)             | Installing, settings, and how the API is built                |
+
+## License
+
+The **code** is open source under the [MIT License](LICENSE).
+
+The licence does **not** cover the pictures, aerial photos, map data and sounds, or what is made from them. They belong
+to others and have terms of their own; some are used by permission given for this project only. Read
+[sources and rights](pilot/docs/SOURCES.md#rights) before you use any of them elsewhere. Credits: Widerøe / National
+Library of Norway, ©norgeibilder.no, ©Kartverket (CC BY 4.0), ©OpenStreetMap contributors (ODbL), Kristine Aas Frøysa
+and the heirs of Sverre Pettersen. The full list is in the model and in the sources.
+
+Made by **Kjell Arne Brudvik**: [brudvik.org](https://www.brudvik.org/?utm_source=github.com) ·
+[github.com/brudvik](https://github.com/brudvik). Do you know something about Borre around 1960, or have you found a
+mistake? Send it in from [the model](https://map.brudvik.org/), or write an
+[issue](https://github.com/brudvik/Borre3D/issues).

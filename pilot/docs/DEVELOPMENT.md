@@ -1,0 +1,93 @@
+# Development
+
+How to build, test and change Borre 1960. The formats of the data are in [DATA.md](DATA.md), and where everything comes
+from is in [SOURCES.md](SOURCES.md).
+
+`npm run build` makes the model in two shapes. Both are generated, and not in git:
+
+- `pilot/index.html` is a small page for a server. Code, data, pictures and sounds are files in `pilot/assets`, with a
+  checksum in the name, so that browsers fetch each of them only once. Sounds and the aerial photo wait until needed.
+- `pilot/borre-1960.html` is the whole model in one file. It needs no server and no network, and can be given away on a
+  memory stick. `index.html` sends people here when it is opened as a file.
+
+The model has no framework. Nearly all of it is WebGL, and the few buttons are plain HTML; Angular is used in the admin,
+where there are forms and lists.
+
+## Commands
+
+Node 20 or later is enough for the model. The API needs .NET 10, and the admin needs `npm install --prefix admin`. The
+tests of the API and the site need Docker, and Node 22.
+
+| Command                              | What it does                                                                           |
+| ------------------------------------ | -------------------------------------------------------------------------------------- |
+| `npm run build`                      | builds `pilot/index.html` with `pilot/assets`, and `pilot/borre-1960.html`             |
+| `npm start`                          | builds the model, and serves it at http://127.0.0.1:8360                               |
+| `npm test`                           | quick tests: code rules, bundler and data                                              |
+| `npm run test:browser`               | opens the model in headless Chrome and uses it                                         |
+| `npm run test:browser -- hud houses` | only some of the scenarios in `pilot/tests/browser/scenarios`                          |
+| `npm run site`                       | makes the finished site in `artifacts/site`: model, API and admin                      |
+| `.\create-release.ps1`               | makes a ZIP for IIS in `releases`, tries it, and removes those older than 30 days      |
+| `npm run test:backend`               | the API against MySQL 5.7 and 8.4 in Docker                                            |
+| `npm run test:admin`                 | unit tests of the admin                                                                |
+| `npm run test:site`                  | the finished site in Chrome: setup with a passkey, sending in from a phone, reading it |
+| `npm run prepare`                    | turns on the git hook that runs `npm test` before every commit (once per clone)        |
+
+## Folders
+
+| Folder           | Content                                                                              |
+| ---------------- | ------------------------------------------------------------------------------------ |
+| `pilot/src`      | the model, as ES modules; `main.js` starts it and `world.js` builds the village      |
+| `pilot/src/page` | HTML, style sheets and the text of the panel "Hva er ekte?"                          |
+| `pilot/data`     | what the model shows: terrain, houses, trees, the house register and ground pictures |
+| `pilot/docs`     | [data formats](DATA.md) and [sources and decisions](SOURCES.md)                      |
+| `pilot/tools`    | the build script, a small bundler and a small web server                             |
+| `pilot/pipeline` | Python scripts that measure the photos and maps, and write `pilot/data`              |
+| `pilot/tests`    | unit tests and browser tests                                                         |
+| `backend`        | [the API](../../backend/README.md): .NET 10, MySQL and CQRS                          |
+| `admin`          | the admin: Angular                                                                   |
+| `docs/images`    | the pictures in the README                                                           |
+| `research`       | catalogues of the collected material; the pictures themselves are not in git         |
+
+## Code rules
+
+`npm test` fails if any of these are broken, and the git hook stops the commit:
+
+- No file is longer than 300 lines, and no line is longer than 120 characters (140 in C#).
+- Every file says at the top what it is for. Every top-level name in the model has a comment.
+- Names and comments are in English. Text for the visitor is Norwegian.
+- No circular imports, no unused modules, and no top-level name used twice.
+- House numbers (`BORRE-001` …) never change. New houses get the next free number.
+
+When a rule is broken, split or document the code. Do not raise the limits.
+
+## How the model works
+
+- **Coordinates** are metres from UTM 33 (242100, 6591430): x is east and y is north. In three.js, y is up and z is
+  south, so a point (x, y) at height h becomes (x, h, -y).
+- **Random numbers** come from a seeded generator (`core/random.js`). The village is built in a fixed order, so every
+  tree looks the same each time. Changing the order in `world.js` changes the trees.
+- **State** that several modules change lives in `core/state.js`.
+- **Materials** go through `shading/patch-material.js`, which adds cloud shadows, surface relief and wind.
+- **Ordinary houses** are drawn by `houses/` from `buildings.json` and `facades.json`. Landmarks are drawn by hand in
+  `landmarks/`, `church/`, `crossroads/`, `park/` and `railway/`.
+- **What moves** is updated once per frame from `render-loop.js`: the visitor's gait (`visitor/gait.js`), the train
+  (`railway/timetable.js`), the bus (`bus/`), the cars (`traffic/`), and animals, birds and smoke (`life/`). Moving things stop the visitor
+  through `movingObstacles` in `visitor/collision.js`.
+- **Sound** comes from recordings in `data/sounds`, and `sound/` decides when and how strong. It starts after the first click or key.
+- **Weather** is a set of numbers in `weather/conditions.js` that light, sky, fog, clouds and wet ground read.
+- **Photographed surfaces** are layers of one texture (`shading/photo-surface.js`), and tint the colours of the houses.
+- **Houses with rooms** (the stations and the town hall) are drawn by `indoors/`. `core/storeys.js` knows the floors, and
+  `visitor/passenger.js` carries those who ride the train or the bus.
+- **Windows** show an imagined room that the shader works out (`shading/glass.js`). It has no geometry.
+- **Wear** on paint, roofs and asphalt is GLSL in `shading/weathering.js`.
+
+## Addresses
+
+Add these to the address of the model:
+
+- `#krysset`: a place in the menu (`pilot/data/places.json`)
+- `#BORRE-007`: a house, with its card open
+- `#@199,186,95,4,20`: x, y, compass direction, pitch, and height above the ground if flying
+- `#flyfoto`: the aerial photo on top of the model
+- `?kl=21.5#krysset`: time of day
+- `?vaer=regn#krysset`: weather (`klart`, `lettskyet`, `overskyet`, `regn`, `taake` or `skiftende`)
