@@ -75,9 +75,11 @@ function soften(points) {
  * Makes one route: the lane to the right of a line, and the speed the curves allow.
  *
  * @param {number[][]} line - middle of the road, in the direction of travel
+ * @param {function(number, number): Object} [rules] - at a place, the `lane` (metres to the right of the middle) and
+ *   the highest `speed` in metres per second, where they are not as usual
  * @returns {{points: number[][], speeds: number[]}} one point and one speed per metre
  */
-export function createRoute(line) {
+export function createRoute(line, rules = () => ({})) {
   const middle = soften(evenPoints(line));
   const direction = (i) => {
     const a = middle[Math.max(0, i - 3)];
@@ -86,13 +88,18 @@ export function createRoute(line) {
   };
   const points = middle.map(([x, y], i) => {
     const angle = direction(i);
-    return [x + Math.sin(angle) * LANE, y - Math.cos(angle) * LANE];
+    const { lane = LANE } = rules(x, y);
+    return [x + Math.sin(angle) * lane, y - Math.cos(angle) * lane];
   });
-  const speeds = middle.map((_, i) => {
+  const speeds = middle.map((place, i) => {
     let turn = direction(Math.min(middle.length - 1, i + 4)) - direction(Math.max(0, i - 4));
     turn = Math.abs(Math.atan2(Math.sin(turn), Math.cos(turn)));
     const highest = middle[i][0] < COUNTRY_ROAD.west ? COUNTRY_ROAD.speed : CRUISE;
-    return Math.max(4, Math.min(highest, Math.sqrt((CURVE_GRIP * 8) / Math.max(turn, 1e-3))));
+    const { speed = highest } = rules(...place);
+    return Math.min(
+      speed,
+      Math.max(4, Math.min(highest, Math.sqrt((CURVE_GRIP * 8) / Math.max(turn, 1e-3)))),
+    );
   });
   // brake in time for the curve
   for (let i = speeds.length - 2; i >= 0; i--)
@@ -114,7 +121,7 @@ export function createRoutes(roads, north) {
   const whole = [...beyond, ...raveien];
   const junction = raveien.findIndex(([x]) => x < 45);
   const west = [...beyond, ...raveien.slice(0, junction), ...[...sandeveien].reverse().slice(1)];
-  return [whole, [...whole].reverse(), west, [...west].reverse()].map(createRoute);
+  return [whole, [...whole].reverse(), west, [...west].reverse()].map((line) => createRoute(line));
 }
 
 /**
@@ -133,7 +140,7 @@ export function pointOnRoute(route, distance) {
 }
 
 /** The level crossing on Raveien: metres east and north. */
-const CROSSING = [334, 219.3];
+export const CROSSING = [334, 219.3];
 
 /** Metres from the middle of the crossing to the middle of a car that waits. The barrier is 5.4 metres out. */
 const WAIT_BEFORE_CROSSING = 9;

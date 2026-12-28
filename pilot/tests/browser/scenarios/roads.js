@@ -7,7 +7,7 @@ export default async function ({ pilot, check }) {
   const isTraffic = (x, y) => pilot.cars.some((car) => car.active && Math.hypot(car.x - x, car.y - y) < 6);
   // The station at Skoppum stands on the gravel of the platform. On the way to Horten, houses from the photo of 1964
   // stand at the edge of farmyards and streets.
-  const ALLOWED = { west5: 45, north1: 12, north3: 5, north5: 2, north6: 25 };
+  const ALLOWED = { west5: 45, north1: 12, north3: 5, north5: 2, north6: 25, north7: 7 };
   // In the park, the stones of the pier and the breakwater lie south of y = -390.
   for (const [mask, terrain, allowed, south] of [
     ['road-mask-near', DATA.scene.nearTerrain, 30, -Infinity],

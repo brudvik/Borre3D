@@ -19,10 +19,13 @@ import { sharedUniforms, sunDirection } from './shading/uniforms.js';
 import { updateOpenHouses } from './indoors/open-house.js';
 import { updateLife } from './life/life.js';
 import { updateClocks } from './railway/station-clock.js';
+import { updateBus } from './bus/moving-bus.js';
+import { updateBusDoor } from './bus/bus-riding.js';
 import { updateTrain } from './railway/moving-train.js';
 import { updateDoors } from './railway/riding.js';
 import { updateAmbience } from './sound/ambience.js';
 import { updateChurchBell } from './sound/church-bell.js';
+import { updateBusSound } from './sound/bus-sound.js';
 import { updateTrainSound } from './sound/train-sound.js';
 import { updateWeather } from './weather/weather.js';
 import { updateTraffic } from './traffic/traffic.js';
@@ -64,8 +67,9 @@ export function renderFrame(now) {
       state.frameProbe = null;
     }
   }
-  // the train moves first, so that those who ride along keep their place in it
+  // the train and the bus move first, so that those who ride along keep their place in them
   updateTrain(dt);
+  updateBus(dt);
   if (state.photoMode) {
     camera.position.set(K.p[0], K.p[2], -K.p[1]);
     camera.rotation.set(K.pitch, -K.yaw, K.roll);
@@ -96,6 +100,7 @@ export function renderFrame(now) {
   }
   updateWeather(dt);
   updateDoors(dt);
+  updateBusDoor(dt);
   updateOpenHouses(dt);
   updateIndoorLight(sharedUniforms.daylight.value);
   updateClocks();
@@ -118,6 +123,7 @@ export function renderFrame(now) {
   }
   updateChurchBell(dt);
   updateTrainSound(dt);
+  updateBusSound(dt);
   updateAmbience(dt);
   drawCompass();
   renderer.info.reset();

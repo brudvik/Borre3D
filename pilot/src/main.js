@@ -24,6 +24,7 @@ import { ambience } from './sound/ambience.js';
 import { strokesLeft } from './sound/church-bell.js';
 import { surfaceAt } from './sound/ground-surface.js';
 import { initSound } from './sound/sound-engine.js';
+import { bus } from './bus/moving-bus.js';
 import { cars } from './traffic/traffic.js';
 import { gait } from './visitor/gait.js';
 import { HOUSES, isFree } from './visitor/collision.js';
@@ -124,6 +125,7 @@ const testApi = {
   gait,
   train,
   cars,
+  bus,
   strokesLeft,
   ambience,
   surfaceAt,

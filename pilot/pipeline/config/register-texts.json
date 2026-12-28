@@ -815,6 +815,24 @@
       "missing": ["Når brua ble bygd og revet", "Bilder fra veien"],
       "basis": "drawn",
       "boxes": [{"box": [-1812.9, 496.9, -2.336, 15, 5.4, 39.5, 1.6]}]
+    },
+    {
+      "name": "bussen",
+      "title": "Rutebilen Horten–Skoppum",
+      "facts": [
+        "Fra 29. mai 1960 kjørte Statsbanene seks rutebiler fra Horten til Skoppum på hverdager, blant annet klokka 7.15, 13.35 og 22.10. Turen tok et kvarter, og Kirkebakken var holdeplass.",
+        "Bussen er en Volvo tegnet etter bilder av NSB-busser fra slutten av 1950-årene. Hvilke busser som gikk her, er ikke kjent. Skiltnummeret er oppdiktet.",
+        "Tidene for returen og for Kirkebakken er anslått. Mellom de trykte avgangene går det ekstrabusser i modellen, så du slipper å vente i timevis."
+      ],
+      "sources": [
+        "Gjengangeren 9. september 1959, 25. mai 1960 og 24. september 1962",
+        "Ø. S. Kjeldsen i Borreminne 2007, s. 79–90",
+        "Foto av NSB-busser: Halvard Hatlen (CC BY-SA 3.0) og Klaus Forbregd (CC BY-SA 4.0)",
+        "Foto fra innsiden av en Volvo B725: T. Lunde, Vest-Agder-museet (CC BY 2.0)"
+      ],
+      "missing": ["Bilder av rutebilen på Kirkebakken", "Tidene fra Skoppum", "Hvor holdeplassene lå"],
+      "basis": "drawn",
+      "boxes": [{"box": [97, 53, 0.55, 9.6, 2.5, null, 2.6]}]
     }
   ]
 }

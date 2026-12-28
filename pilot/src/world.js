@@ -24,6 +24,7 @@ import { buildGreenhouses } from './outdoors/greenhouses.js';
 import { mergeBoxes } from './outdoors/merge-boxes.js';
 import { placePoles, stringPowerLines } from './outdoors/poles.js';
 import { buildPark } from './park/park.js';
+import { startBus } from './bus/moving-bus.js';
 import { startTraffic } from './traffic/traffic.js';
 import { buildRain } from './weather/rain.js';
 import { buildLife } from './life/life.js';
@@ -93,6 +94,7 @@ export async function buildWorld() {
   buildLife();
   buildRain();
   startTraffic();
+  startBus();
   mergeBoxes();
   byId('loading').remove();
 }

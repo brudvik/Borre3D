@@ -28,12 +28,15 @@ def north_ground():
 
     lines = {}
     for name, line, unknown in (("railway", config["railway"], config["unknownRailLevels"]),
-                                ("road", config["bridgeRoad"], []), ("main", config["road"], [])):
+                                ("road", config["bridgeRoad"], []), ("main", config["road"], []),
+                                ("town", config["townRoad"], []), ("block", config["stationBlock"], [])):
         points, angles = dense(line)
         lines[name] = points, angles, levels_along(heights, points, unknown, NORTH)
     for bridge in config["bridges"]:
         lead_to_bridge(lines["road"], bridge)
     grade(heights, lines["main"][0], lines["main"][2], config["roadWidth"] / 2 + 1, NORTH)
+    grade(heights, lines["block"][0], lines["block"][2], 3.2, NORTH)
+    grade(heights, lines["town"][0], lines["town"][2], config["townRoadWidth"] / 2 + 1, NORTH)
     grade(heights, lines["road"][0], lines["road"][2], 3.2, NORTH)
 
     # every track in the yard lies as high as the main track beside it

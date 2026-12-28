@@ -41,6 +41,7 @@ const GROUND = [
   'north4',
   'north5',
   'north6',
+  'north7',
 ];
 
 /** Areas with a road mask, named `road-mask-near` and so on. */
@@ -73,6 +74,11 @@ const SOUNDS = [
   'steps-stone.mp3',
   'steps-gravel.mp3',
   'steps-grass.mp3',
+  'bus-idle.mp3',
+  'bus-drive.mp3',
+  'bus-start.mp3',
+  'bus-door-yle.mp3',
+  'bus-horn.mp3',
 ];
 
 /** Reads a text file in the pilot folder. */

@@ -28,6 +28,9 @@ const FLEET = [
 /** The cars that drive. */
 export const cars = [];
 
+/** Points along long vehicles that others drive. The cars never pass through them. */
+export const longVehicles = [];
+
 /** The van that was on Sandeveien when the aerial photo was taken. It is only shown with the photo. */
 let photographedVan = null;
 
@@ -116,7 +119,13 @@ export function updateTraffic(dt) {
     car.group.visible = car.active && !state.photoMode;
     if (!car.active) continue;
     const others = cars.filter((other) => other != car && other.active).map(({ x, y }) => [x, y]);
-    drive(car, people, others, dt, train.barrier > 0.02 ? car.route.barrierStop : Infinity);
+    drive(
+      car,
+      [...people, ...longVehicles],
+      others,
+      dt,
+      train.barrier > 0.02 ? car.route.barrierStop : Infinity,
+    );
     placeCar(car);
     // a car at the end of the road stays there while somebody is looking
     const seen = Math.hypot(state.x - car.x, state.y - car.y) < 70;

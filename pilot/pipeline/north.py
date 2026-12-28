@@ -36,6 +36,8 @@ def _grid(west, south, east, north, spacing):
 def _roads(config):
     """The main road, the streets and the tracks between the fields."""
     return [Road("raveien", config["road"], config["roadWidth"], ASPHALT),
+            Road("townRoad", config["townRoad"], config["townRoadWidth"], ASPHALT),
+            Road("stationBlock", config["stationBlock"], 5.2, GRAVEL),
             Road("lindenbrua", config["bridgeRoad"], 4.8, GRAVEL)] + [
                 Road("street", line, width, surface) for line, width, surface in config["streets"]]
 
@@ -112,7 +114,8 @@ def _find_trees(config, image, woods, sea, rng):
     x, y = NORTH.west + columns + .5, NORTH.north - rows - .5
     in_woods = woods[rows, columns]
     keep = _inside(config["tiles"], x, y, 3) & ~((x < 354) & (y < 224)) & ~((x < 954) & (y < 334))
-    lines = [(config["railway"], 6), (config["road"], 5), (config["bridgeRoad"], 5)]
+    lines = [(config["railway"], 6), (config["road"], 5), (config["bridgeRoad"], 5),
+             (config["townRoad"], 5), (config["stationBlock"], 5)]
     lines += [(line, width / 2 + 1.5) for line, width, _ in config["streets"]]
     lines += [(line, 6) for line in config["tracks"].values()]
     for line, distance in lines:
@@ -183,6 +186,8 @@ def add_north(scene, mosaic):
     scene["bridges"] += bridges
     scene["railway"] = [point for point in scene["railway"] if point[1] < 280 or point[0] < 0] + config["railway"]
     scene["northRoad"] = config["road"]
+    scene["townRoad"] = config["townRoad"]
+    scene["stationBlock"] = config["stationBlock"]
     scene["yardTracks"] = list(config["tracks"].values())
     trees = _find_trees(config, image, woods, sea, rng)
     scene["westTrees"] += trees

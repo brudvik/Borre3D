@@ -35,7 +35,7 @@ const PATIENCE = 5;
 export function clearAhead(car, obstacles, reach) {
   const near = obstacles.filter(([x, y]) => Math.hypot(x - car.x, y - car.y) < reach + CLEARANCE);
   if (!near.length) return Infinity;
-  for (let ahead = 2.5; ahead < reach; ahead += 1.5) {
+  for (let ahead = 2.5 + (car.nose ?? 0); ahead < reach; ahead += 1.5) {
     const [px, py] = pointOnRoute(car.route, car.distance + ahead);
     if (near.some(([x, y]) => Math.hypot(x - px, y - py) < CLEARANCE)) return ahead;
   }
@@ -45,7 +45,8 @@ export function clearAhead(car, obstacles, reach) {
 /**
  * Drives one step.
  *
- * @param {Object} car - route, distance, speed, waited, and x and y in metres
+ * @param {Object} car - route, distance, speed, waited, and x and y in metres. A long one also has `nose`, how much
+ *   further it is to its front than in a car, and may have its own `braking`
  * @param {number[][]} people - where people stand
  * @param {number[][]} otherCars - where the other cars are
  * @param {number} dt - time step in seconds
@@ -56,15 +57,16 @@ export function drive(car, people, otherCars, dt, barrier = Infinity) {
   // a car that has passed the line, or cannot stop before it, clears the crossing
   const closed = left > -0.5 && (car.speed * car.speed) / (2 * HARD_BRAKING) <= Math.max(0, left) + 0.5;
   const queueing = closed && left < QUEUE;
-  const reach = 9 + (car.speed * car.speed) / (2 * CAR_BRAKING) + car.speed * 0.6;
+  const { nose = 0, braking = CAR_BRAKING } = car;
+  const reach = 9 + nose + (car.speed * car.speed) / (2 * braking) + car.speed * 0.6;
   const ignoreCars = !queueing && car.waited > PATIENCE + car.number;
   const person = clearAhead(car, people, reach);
   const vehicle = ignoreCars ? Infinity : clearAhead(car, otherCars, reach);
-  const free = Math.max(0, Math.min(Math.min(person, vehicle) - STOP_BEFORE, closed ? left : Infinity));
-  const allowed = Math.min(
-    car.route.speeds[Math.floor(car.distance)] ?? 0,
-    Math.sqrt(2 * CAR_BRAKING * free),
+  const free = Math.max(
+    0,
+    Math.min(Math.min(person, vehicle) - STOP_BEFORE - nose, closed ? left : Infinity),
   );
+  const allowed = Math.min(car.route.speeds[Math.floor(car.distance)] ?? 0, Math.sqrt(2 * braking * free));
   if (car.speed > allowed) car.speed = Math.max(allowed, car.speed - CAR_BRAKING * 2.2 * dt);
   else car.speed = Math.min(allowed, car.speed + CAR_ACCELERATION * dt);
   if (car.speed < 0.05 && free == 0) car.speed = 0;

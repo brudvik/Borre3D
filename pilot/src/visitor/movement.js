@@ -5,6 +5,7 @@ import { isTooSteep } from '../core/bridges.js';
 import { camera, reducedMotion, scene } from '../core/stage.js';
 import { state } from '../core/state.js';
 import { groundHeight, insideDetailed } from '../core/terrain.js';
+import { boardBus } from '../bus/bus-riding.js';
 import { boardTrain } from '../railway/riding.js';
 import { insideHouse, isFree } from './collision.js';
 
@@ -108,7 +109,7 @@ export function moveWalking(dt, strength, forward, sideways) {
     stuck = !isFree(state.x, state.y, feet),
     ok = (p, q) =>
       isDry(p, q) && (stuck || isFree(p, q, feet)) && !isTooSteep([state.x, state.y], [p, q], feet);
-  if (boardTrain(X, Y)) return;
+  if (boardTrain(X, Y) || boardBus(X, Y)) return;
   if (ok(X, Y)) {
     state.x = X;
     state.y = Y;
