@@ -1,0 +1,137 @@
+"""The road and the railway from Kirkebakken to Skoppum station: terrain, ground, road edges and trees.
+
+Part of the step ``landscape``. The lines in config/west.json were traced in the aerial photo of 1964.
+"""
+import cv2
+import numpy as np
+from scipy.spatial import cKDTree
+
+from .files import read_config, terrain_grid, write_jpeg
+from .landscape_colour import crop_transform
+from .landscape_mosaic import LANDSCAPE, PIXEL
+from .landscape_trees import tree_tops
+from .paths import DATA
+from .raster import Canvas, blur, noise
+from .road_mask import road_channels, write_road_mask
+from .roads import ASPHALT, GRAVEL, Road
+from .terrain import surface_height
+from .terrain_seams import join_seams
+from .west_terrain import dense, west_ground, west_height
+
+SPACING = 2  # metres in the ordinary tiles
+FINE, FINE_HALF = .5, 26  # the small tiles at the bridges
+MAX_TREES = 3400
+FOREST_FLOOR = 99, 122.5, 141  # Lab, as in Borreparken
+
+
+def _grid(west, south, east, north, spacing):
+    """A terrain grid."""
+    xs, ys = np.arange(west, east + .01, spacing), np.arange(north, south - .01, -spacing)
+    x, y = np.meshgrid(xs, ys)
+    return terrain_grid(west, north, len(xs), len(ys), spacing, west_height(x, y))
+
+
+def _roads(config):
+    """The paved road, and the gravel at the station."""
+    return [Road("sandeveien", config["road"], config["roadWidth"], ASPHALT),
+            Road("station", config["stationRoad"], config["roadWidth"], GRAVEL)] + [
+                Road("yard", line, width, GRAVEL) for line, width in config["yards"]]
+
+
+def _write_pictures(config, tile, colours, woods, rng):
+    """The road mask and the ground texture of one tile."""
+    west, south, east, north = tile["area"]
+    canvas = Canvas(west, north, 2, (east - west) * 2, (north - south) * 2)
+    channels = road_channels(_roads(config), np.zeros(canvas.shape, "f4"), canvas, houses=False)
+    write_road_mask(DATA / f"road-mask-{tile['name']}.jpg", (channels * 255).astype(np.uint8))
+
+    size = east - west, north - south
+    transform = crop_transform(west, north, 1.)
+    lab = cv2.warpAffine(colours.astype("f4"), transform, size, flags=cv2.INTER_CUBIC)
+    # The photo shows the tops of the trees. Below them is the forest floor.
+    wooded = cv2.warpAffine(blur(woods.astype("f4"), 1.5), transform, size)[..., None]
+    floor = np.array(FOREST_FLOOR, "f4") + noise(rng, size[::-1], 3, 40)[..., None] * np.array([1, .1, .1], "f4")
+    lab = lab * (1 - wooded) + floor * wooded
+    lab[..., 0] += noise(rng, size[::-1], .8, 7)
+    # In the photo, verges and embankments are nearly white. They were grown over with grass.
+    verge = Canvas(west, north, 1, *size)
+    along = [(config["road"] + config["stationRoad"], 26), (config["railway"], 24)]
+    share = np.max([blur(verge.stroke(line, width), 2) for line, width in along], axis=0)[..., None]
+    grown = lab[..., 1] < 121
+    grass = np.median(lab[grown], axis=0) if grown.any() else np.array([128, 118, 142])
+    green = grass + noise(rng, size[::-1], 6, 9)[..., None] * np.array([1, .1, .2], "f4")
+    share = share * np.clip((lab[..., 1:2] - 117) / 5, 0, 1) * (1 - wooded)
+    lab = lab * (1 - share) + green * share
+    # nothing grows on the roads and the tracks
+    bare = cv2.resize(channels[..., 1:].max(-1), size, interpolation=cv2.INTER_AREA) > .46
+    for name in ("railway", "mainLine", "loopLine"):
+        bare |= verge.stroke(dense(config[name])[0][::4], 5.6) > .5
+    lab[bare] = np.minimum(lab[bare], 165) * [1, 0, 0] + np.array([0, 131, 137], "f4")
+    image = cv2.cvtColor(np.clip(lab, 0, 255).astype(np.uint8), cv2.COLOR_LAB2BGR)
+    write_jpeg(DATA / f"ground-{tile['name']}.jpg", image, 84)
+
+
+def _inside(tiles, x, y, margin=0):
+    """Which points are inside any of the tiles."""
+    return np.any([(x > w + margin) & (x < e - margin) & (y > s + margin) & (y < n - margin)
+                   for w, s, e, n in (tile["area"] for tile in tiles)], axis=0)
+
+
+def _find_trees(config, mosaic, woods, water, rng):
+    """Trees that stand in the photo of 1964. Those that are tall today were large trees then, too."""
+    rows, columns, darkness = tree_tops(mosaic, woods, water)
+    x = LANDSCAPE.west + (columns + .5) * PIXEL
+    y = LANDSCAPE.north - (rows + .5) * PIXEL
+    in_woods = woods[rows, columns]
+    keep = _inside(config["tiles"], x, y, 3) & (x < -484)
+    for line, distance in [(config["road"], 5.5), (config["stationRoad"], 5.5), (config["railway"], 6),
+                           (config["mainLine"], 6), (config["loopLine"], 6), *config["yards"]]:
+        away, _ = cKDTree(dense(line)[0]).query(np.c_[x, y])
+        keep &= away > distance
+    for west, south, east, north in config["cleared"]:
+        keep &= (x < west) | (x > east) | (y < south) | (y > north)
+    x, y, in_woods, darkness = [values[keep] for values in (x, y, in_woods, darkness)]
+    to_road, _ = cKDTree(dense(config["road"] + config["stationRoad"])[0]).query(np.c_[x, y])
+    order = np.argsort(to_road + rng.random(len(x)) * 40 - 60 * ~in_woods)[:MAX_TREES]
+    today = np.max([surface_height(x + dx, y + dy) for dx in (-3, 0, 3) for dy in (-3, 0, 3)], axis=0)
+    today -= west_height(x, y)
+    trees = []
+    for i in order:
+        height = rng.uniform(11, 18) if in_woods[i] else rng.uniform(6, 11)
+        if not in_woods[i] and today[i] > 13:
+            height = min(.8 * today[i], 19)
+        if in_woods[i] and (darkness[i] < 74 or rng.random() < .3):
+            kind = "spruce"
+        else:
+            kind = "birch" if rng.random() < .2 else "broadleaf"
+        trees.append([kind, round(float(x[i]), 1), round(float(y[i]), 1), round(float(height), 1)])
+    return trees
+
+
+def add_west(scene, mosaic, colours, woods, water):
+    """Add the tiles, bridges, tracks and trees to the scene, and write the pictures of the tiles."""
+    config = read_config("west")
+    rng = np.random.default_rng(21)
+    tiles = []
+    _, bridges, _ = west_ground()
+    for tile in config["tiles"]:
+        grid = _grid(*tile["area"], SPACING)
+        join_seams(grid, [scene["farTerrain"] if tile["area"][0] > -1140 else scene["wideTerrain"]],
+                   keep=[other["area"] for other in config["tiles"] if other is not tile] + [[-480, -480, 350, 220]])
+        tiles.append(dict(grid, picture=tile["name"]))
+        _write_pictures(config, tile, colours, woods, rng)
+    for bridge in bridges:
+        x, y = np.round(bridge["at"])
+        parent = next(tile for tile in config["tiles"] if _inside([tile], x, y, FINE_HALF))
+        area = [float(v) for v in (x - FINE_HALF, y - FINE_HALF, x + FINE_HALF, y + FINE_HALF)]
+        tiles.insert(0, dict(_grid(*area, FINE), picture=parent["name"], fine=True))
+    scene["westTiles"], scene["bridges"] = tiles, bridges
+    scene["railway"] = config["railway"] + [point for point in scene["railway"] if point[0] > -480]
+    scene["mainLine"], scene["loopLine"] = config["mainLine"], config["loopLine"]
+    scene["westTrees"] = _find_trees(config, mosaic, woods, water, rng)
+    scene["farHouses"] += config["houses"]
+    for name in ("distantTrees", "wideTrees"):
+        trees = np.array(scene[name], float)
+        inside = _inside(config["tiles"], trees[:, 0], trees[:, 1])
+        scene[name] = [tree for tree, hidden in zip(scene[name], inside) if not hidden]
+    print(f"{len(tiles)} tiles and {len(scene['westTrees'])} trees on the way to Skoppum")

@@ -60,8 +60,6 @@ export function addFeature(house, face, side, [k, u, Y, W, H, f]) {
       p(W / 6 + 0.04, Y, 0.08, H);
     } else if (k == 'k') p(0, Y, 0.05, H);
     if (k != 'K') part(W + 0.34, 0.05, 0.17, frameMat, 0, Y - br - 0.03, 0.08);
-    if (k != 'K' && !isOutbuilding)
-      for (const q of [-1, 1]) part(W * 0.17, H - 0.04, 0.02, paint('#efeadb'), q * W * 0.4, Y + 0.02, 0.052);
   } else if (k == 'D') {
     W = W || 0.95;
     H = H || 2.05;

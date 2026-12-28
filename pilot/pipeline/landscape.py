@@ -1,6 +1,6 @@
 """Step ``landscape``: everything outside the detailed areas, read from the 1964 aerial photo.
 
-Writes the finished scene.json and the four ground textures.
+Writes the finished scene.json and the ground textures.
 """
 import numpy as np
 
@@ -10,8 +10,10 @@ from .landscape_houses import find_landscape_houses
 from .landscape_mosaic import build_mosaic, find_woods
 from .landscape_textures import write_textures
 from .landscape_trees import find_landscape_trees
+from .north import add_north
 from .paths import DATA, WORK
 from .terrain_seams import fill_level_crossing, join_seams, raise_woods
+from .west import add_west
 
 
 def _herredshuset_cars():
@@ -21,7 +23,8 @@ def _herredshuset_cars():
 
 
 def run():
-    """Write data/scene.json, ground-near.jpg, ground-far.jpg, ground-park.jpg and ground-wide.jpg."""
+    """Write data/scene.json, ground-near.jpg, ground-far.jpg, ground-park.jpg, ground-wide.jpg and the
+    pictures of the tiles towards Skoppum and Horten."""
     scene = read_json(WORK / "scene-park.json")
     mosaic = build_mosaic()
     woods, water = find_woods(mosaic.image, scene["water"]["lake"])
@@ -38,6 +41,9 @@ def run():
     for grid in (near, far, park):
         fill_level_crossing(grid)
     join_seams(park, [far])
-    join_seams(near, [far, park])
+    add_west(scene, mosaic, colours, woods, water)
+    add_north(scene, mosaic)
+    join_seams(park, [tile for tile in scene["westTiles"] if tile["picture"] == "north1"])
+    join_seams(near, [far, park, *scene["westTiles"]])
     write_json(DATA / "scene.json", scene)
     print(f"{len(scene['distantTrees'])} + {len(scene['wideTrees'])} trees, {len(scene['farHouses'])} houses")

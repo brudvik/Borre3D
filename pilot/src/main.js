@@ -1,6 +1,8 @@
 /**
  * @file Start-up: builds the world, opens the address the visitor asked for, and starts drawing.
  */
+import { norwegianTime } from './core/norwegian-time.js';
+import { handAngles } from './railway/station-clock.js';
 import { canContribute, initContribute } from './contribute/contribute.js';
 import { byId } from './core/helpers.js';
 import { obstacles } from './core/meshes.js';
@@ -18,6 +20,7 @@ import { initPointerInput } from './input/pointer.js';
 import { train } from './railway/moving-train.js';
 import { renderFrame } from './render-loop.js';
 import { sharedUniforms } from './shading/uniforms.js';
+import { ambience } from './sound/ambience.js';
 import { strokesLeft } from './sound/church-bell.js';
 import { surfaceAt } from './sound/ground-surface.js';
 import { initSound } from './sound/sound-engine.js';
@@ -122,10 +125,12 @@ const testApi = {
   train,
   cars,
   strokesLeft,
+  ambience,
   surfaceAt,
   weather,
   setWeather,
   isRaining: () => drops.visible,
+  stationClock: () => handAngles(norwegianTime()),
 };
 
 initPointerInput();

@@ -761,6 +761,60 @@
       "missing": ["Når støtten ble flyttet", "Nærbilder fra den gamle plassen"],
       "basis": "drawn",
       "boxes": [{"box": [-226.2, -273, 0.46, 1, 0.9, null, 2.75]}]
+    },
+    {
+      "name": "skoppum_stasjon",
+      "title": "Skoppum stasjon",
+      "facts": [
+        "Stasjonen ble åpnet i 1881 og er tegnet av Balthazar Lange. Den ligger mellom Vestfoldbanen og Hortenlinjen, så reisende kunne bytte tog over plattformen.",
+        "Plass, grunnflate og høyder er målt i Kartverkets overflatemodell. Fasadene er tegnet etter nyere bilder og et skråfoto fra 1951. Gulfargen er slik huset er i dag, og er antatt for 1960."
+      ],
+      "sources": [
+        "Kartverkets overflatemodell (CC BY 4.0)",
+        "Foto Peter Fiskerstrand (CC BY-SA 4.0)",
+        "Widerøe 32471 (1951)",
+        "Flyfoto 18. mai 1964, Norge i bilder",
+        "Borreminne 2001, s. 46–53"
+      ],
+      "missing": ["Fargen rundt 1960", "Bilder fra plattformen før 1967", "Hvor klokka og rutetavla hang"],
+      "basis": "drawn",
+      "boxes": [
+        {"box": [-2607.4, 1171.8, 1.459, 14.5, 9.4, null, 9]},
+        {"box": [-2609.8, 1161, 1.459, 5.2, 9.6, null, 5.6]},
+        {"box": [-2613.8, 1130.5, 1.459, 8.7, 8.8, null, 6.3]}
+      ]
+    },
+    {
+      "name": "undergangen",
+      "title": "Undergangen i Sandeveien",
+      "facts": [
+        "Hortenlinjen gikk over Sandeveien her. Murene er av huggen stein og står fortsatt. Lysåpning og høyder er målt i dagens terrengmodell.",
+        "Rekkverket på brua var et enkelt trerekkverk før det ble byttet med stål."
+      ],
+      "sources": [
+        "Lokalkjent, 2026",
+        "Kartverkets terrengmodell (CC BY 4.0)",
+        "Flyfoto 18. mai 1964, Norge i bilder"
+      ],
+      "missing": ["Når undergangen ble bygd", "Bilder fra før rekkverket ble byttet"],
+      "basis": "drawn",
+      "boxes": [{"box": [-964.4, 68.6, -0.369, 8, 6, 32.8, 2]}]
+    },
+    {
+      "name": "plankebrua",
+      "title": "Brua over jernbanen",
+      "facts": [
+        "Sandeveien krysset tilbake over Hortenlinjen på en smal bru før den gikk videre mot Skoppum. Murene hadde samme huggen stein som undergangen.",
+        "Dekke av planker og enkelt trerekkverk er tegnet etter et skråfoto fra 1956. Høyde og lengde er anslått etter terrenget. I dag går det sykkelvei her."
+      ],
+      "sources": [
+        "Lokalkjent, 2026",
+        "Widerøe BK-4527 (1956)",
+        "Flyfoto 18. mai 1964, Norge i bilder"
+      ],
+      "missing": ["Når brua ble bygd og revet", "Bilder fra veien"],
+      "basis": "drawn",
+      "boxes": [{"box": [-1812.9, 496.9, -2.336, 15, 5.4, 39.5, 1.6]}]
     }
   ]
 }

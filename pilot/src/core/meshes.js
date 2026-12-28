@@ -36,6 +36,30 @@ export function buildGeometry(positions, uvs, indices) {
 }
 
 /**
+ * One geometry from many without index, so that they are drawn at once.
+ *
+ * @param {THREE.BufferGeometry[]} parts - geometries, in place
+ */
+export function mergeGeometries(parts) {
+  const count = parts.reduce((sum, part) => sum + part.attributes.position.count, 0);
+  const merged = new THREE.BufferGeometry();
+  for (const [name, size] of [
+    ['position', 3],
+    ['normal', 3],
+    ['uv', 2],
+  ]) {
+    const values = new Float32Array(count * size);
+    let at = 0;
+    for (const part of parts) {
+      if (part.attributes[name]) values.set(part.attributes[name].array, at * size);
+      at += part.attributes.position.count;
+    }
+    merged.setAttribute(name, new THREE.BufferAttribute(values, size));
+  }
+  return merged;
+}
+
+/**
  * Adds a loose box. The position is the middle of its underside.
  *
  * @param {number} x - metres east of the origin

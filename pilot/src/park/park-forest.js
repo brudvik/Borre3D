@@ -1,5 +1,5 @@
 /**
- * @file The forest in the park and around the lake. Only the nearest trees get their full shape.
+ * @file The forest in the park, around the lake and on the way to Skoppum. Only the nearest trees get their full shape.
  */
 import { SCENE, TAU } from '../core/helpers.js';
 import { paint } from '../core/materials.js';
@@ -8,18 +8,22 @@ import { isMobile, scene } from '../core/stage.js';
 import { groundHeight, sampleGrid } from '../core/terrain.js';
 import { parkDummy, parkTint } from './park-helpers.js';
 
+/** Trees farther away than this are behind other trees and hills, in metres. */
+const OUT_OF_VIEW = 1300;
+
 /** Redistributes the park trees around a point. Set when the forest is planted. */
 export let updateParkForest = null;
 
 /**
- * The forest: 1747 trees found in the 1954 map. The nearest ones get their full shape, the rest are
- * simple. The list is redistributed when the visitor moves.
+ * The forest: 1747 trees in the park found in the 1954 map, and those along Sandeveien and the railway found in the
+ * photo from 1964. The nearest ones get their full shape, and the rest are simple. Trees far away are left out when the
+ * visitor is on the ground. The list is redistributed when the visitor moves.
  *
  * @param {Object} treeModels - geometries and materials per species
  * @param {Object} simpleTrees - simple tree models
  */
 export function plantParkForest(treeModels, simpleTrees) {
-  const T = SCENE.parkTrees.map(([n, x, y, h]) => ({
+  const T = [...SCENE.parkTrees, ...SCENE.westTrees].map(([n, x, y, h]) => ({
     n: treeModels[n] ? n : 'broadleaf',
     x,
     y,
@@ -58,17 +62,20 @@ export function plantParkForest(treeModels, simpleTrees) {
       false,
     );
   let ax = 1e9,
-    ay = 0;
-  updateParkForest = (x, y) => {
-    if (Math.hypot(x - ax, y - ay) < 7) return;
+    ay = 0,
+    wasAbove = false;
+  updateParkForest = (x, y, fromAbove) => {
+    if (Math.hypot(x - ax, y - ay) < 7 && wasAbove == fromAbove) return;
     ax = x;
     ay = y;
+    wasAbove = fromAbove;
     const k = {},
       e = [0, 0],
       R2 = isMobile ? 38 : 72;
     let s = 0;
     for (const t of T) t.d = Math.hypot(t.x - x, t.y - y);
-    for (const t of T.slice().sort((a, b) => a.d - b.d)) {
+    const shown = fromAbove ? T.slice() : T.filter((t) => t.d < OUT_OF_VIEW);
+    for (const t of shown.sort((a, b) => a.d - b.d)) {
       const g = G[t.n + t.v],
         i = g ? k[t.n + t.v] || 0 : NEAR_LIMIT;
       parkDummy.position.set(t.x, t.z, -t.y);
@@ -127,6 +134,6 @@ export function plantLakeForest(simpleTrees) {
   const f = updateParkForest;
   updateParkForest = (x, y, fromAbove) => {
     for (const o of o2) o.visible = fromAbove;
-    f(x, y);
+    f(x, y, fromAbove);
   };
 }

@@ -3,7 +3,7 @@
  */
 import { vec3 } from './helpers.js';
 import { paint } from './materials.js';
-import { addMesh, buildGeometry, obstacles } from './meshes.js';
+import { addMesh, buildGeometry, mergeGeometries, obstacles } from './meshes.js';
 import { windowMaterial } from './window-glass.js';
 
 /**
@@ -111,23 +111,7 @@ export function createBuilder(x, y, z, angle, shared) {
   // with a group, the parts follow the group instead of the place given above
   const finish = (group) => {
     for (const [mat, l] of K) {
-      let n = 0;
-      for (const g of l) n += g.attributes.position.count;
-      const p = new Float32Array(n * 3),
-        q = new Float32Array(n * 3),
-        u = new Float32Array(n * 2);
-      let i = 0;
-      for (const g of l) {
-        p.set(g.attributes.position.array, i * 3);
-        q.set(g.attributes.normal.array, i * 3);
-        if (g.attributes.uv) u.set(g.attributes.uv.array, i * 2);
-        i += g.attributes.position.count;
-      }
-      const g = new THREE.BufferGeometry();
-      g.setAttribute('position', new THREE.BufferAttribute(p, 3));
-      g.setAttribute('normal', new THREE.BufferAttribute(q, 3));
-      g.setAttribute('uv', new THREE.BufferAttribute(u, 2));
-      const o = addMesh(g, mat);
+      const o = addMesh(mergeGeometries(l), mat);
       if (group) {
         group.add(o);
         continue;

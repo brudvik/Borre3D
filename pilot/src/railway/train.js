@@ -5,7 +5,8 @@ import { createBuilder } from '../core/builder.js';
 import { canvasTexture, paint, standardMaterial } from '../core/materials.js';
 import { random, randomBetween } from '../core/random.js';
 import { scene } from '../core/stage.js';
-import { windowMaterial } from '../core/window-glass.js';
+import { bareGlass } from '../core/window-glass.js';
+import { buildCoach } from './coach.js';
 import { buildLocomotive } from './locomotive.js';
 import { arch, extrudeProfile } from './vehicle-parts.js';
 import { buildWheels } from './wheels.js';
@@ -41,7 +42,8 @@ function woodenBoards(baseColour, stripeColour) {
  * (Svein Sando 1971), carriages from photos of the last regular passenger train in 1967.
  *
  * @param {THREE.Material} insulatorMat - material of the insulators
- * @returns {{vehicles: Object[], turnWheels: function(number): void}} what moving-train.js moves
+ * @returns {Object} what moving-train.js moves: the vehicles with the locomotive first, half the length of the coaches,
+ *   the distance from their middle to the locomotive, and functions that turn the wheels and set the headlights
  */
 export function buildTrain(insulatorMat) {
   const darkSteel = paint('#2b2a27', { metalness: 0.3, roughness: 0.6 }),
@@ -50,14 +52,15 @@ export function buildTrain(insulatorMat) {
 
   const vehicles = [];
   const axles = [];
-  // a new group for each vehicle, with its middle this far behind the middle of the locomotive
-  const addVehicle = (behind, length, height) => {
+  // a new group for each vehicle; the middle of a coach is this far from the middle of all coaches, towards Horten
+  const addVehicle = (offset, length, height) => {
     const group = new THREE.Group();
     scene.add(group);
-    vehicles.push({ group, behind, length, height });
+    vehicles.push({ group, offset, length, height });
     return group;
   };
-  const addWheels = (build, X, R) => axles.push({ group: vehicles[vehicles.length - 1].group, X, R });
+  const addWheels = (build, X, R) =>
+    axles.push({ vehicle: vehicles.length - 1, group: vehicles[vehicles.length - 1].group, X, R });
   const addBuffers = (build, X) => {
     const e = Math.sign(X);
     build.box(0.16, 0.42, 2.5, blackMat, X, 0.82, 0);
@@ -86,118 +89,120 @@ export function buildTrain(insulatorMat) {
     build.box(0.45, 0.1, 0.1, blackMat, X + e * 0.2, 0.95, 0);
   };
 
+  const cabGlass = bareGlass();
   const group = addVehicle(0, 13, 4.2);
-  buildLocomotive({ group, addWheels, blackMat, metalMat, darkSteel, addBuffers, insulatorMat });
+  const setHeadlights = buildLocomotive({
+    group,
+    addWheels,
+    blackMat,
+    metalMat,
+    darkSteel,
+    addBuffers,
+    insulatorMat,
+    cabGlass,
+  });
 
-  const br = woodenBoards('#6a3728'),
-    br2 = woodenBoards('#643a30'),
-    listMat = paint('#4a251c'),
-    carRoofMat = paint('#77766f', { roughness: 0.8 });
-  const addWoodenCar = (group, L, type) => {
-    const build = createBuilder(0, 0, 0, 0),
-      w = 1.5,
-      halfLength = L / 2,
-      isLuggage = type == 'F',
-      mat = isLuggage ? br2 : br;
+  const trim = paint('#4a251c'),
+    roof = paint('#77766f', { roughness: 0.8 }),
+    [boards, vanBoards] = [woodenBoards('#6a3728'), woodenBoards('#643a30')];
+  const half = TRAIN_SET.reduce((sum, { length }) => sum + length + COUPLING, -COUPLING) / 2;
+  let end = half;
+  for (const type of TRAIN_SET) {
+    const { length, pairs } = type;
+    const coach = addVehicle(end - length / 2, length, 4.1);
+    const build = createBuilder(0, 0, 0, 0);
     for (const e of [-1, 1]) {
-      if (isLuggage) addWheels(build, e * 2.9, 0.5);
+      addBuffers(build, e * (length / 2 + 0.02));
+      if (!pairs) addWheels(build, e * 2.9, 0.5);
       else {
-        for (const k of [-1.1, 1.1]) addWheels(build, e * (halfLength - 3) + k, 0.48);
-        build.box(3, 0.22, 1.9, blackMat, e * (halfLength - 3), 0.42, 0);
-        for (const q of [-1, 1]) build.box(2.7, 0.16, 0.08, blackMat, e * (halfLength - 3), 0.52, q * 0.98);
+        const X = e * (length / 2 - 3);
+        for (const k of [-1.1, 1.1]) addWheels(build, X + k, 0.48);
+        build.box(3, 0.22, 1.9, blackMat, X, 0.42, 0);
+        for (const q of [-1, 1]) build.box(2.7, 0.16, 0.08, blackMat, X, 0.52, q * 0.98);
       }
-      addBuffers(build, e * (halfLength + 0.02));
     }
-    build.box(L, 0.26, 2.5, blackMat, 0, 0.98, 0);
-    build.box(L, 2.28, 2 * w, mat, 0, 1.2, 0);
-    extrudeProfile(build, arch(w + 0.08, 3.46, 3.98), -halfLength - 0.12, halfLength + 0.12, carRoofMat);
-    for (const q of [-1, 1]) {
-      build.box(L + 0.2, 0.09, 0.05, listMat, 0, 3.42, q * (w + 0.06));
-      build.box(L, 0.07, 0.05, listMat, 0, 1.98, q * (w + 0.015));
-      build.box(L, 0.1, 0.05, listMat, 0, 1.18, q * (w + 0.015));
-    }
-    if (!isLuggage) {
-      for (const q of [-1, 1]) {
-        build.box(L - 9, 0.07, 0.07, blackMat, 0, 0.42, q * 0.9);
-        for (const e of [-1, 1]) {
-          const l = Math.hypot(2.2, 0.6);
-          build.box(l, 0.07, 0.07, blackMat, e * (halfLength - 4.5 - 1.0), 0.66, q * 0.9, 0, 0, e * 0.27);
-        }
-        for (const X of [-1.4, 1.4]) build.box(0.08, 0.55, 0.08, blackMat, X, 0.42, q * 0.9);
-      }
-      build.box(2, 0.4, 0.7, blackMat, 0.6, 0.55, 0);
-    }
-    const n = isLuggage ? 0 : type == 'B' ? 7 : 9,
-      L2 = L - 4.2;
-    for (const q of [-1, 1]) {
-      for (let i = 0; i < n; i++) {
-        const X = -L2 / 2 + ((i + 0.5) * L2) / n;
-        build.box(1.12, 1.14, 0.05, listMat, X, 2.03, q * (w + 0.012));
-        for (const k of [-0.265, 0.265]) {
-          build.box(0.46, 0.98, 0.04, windowMaterial(), X + k, 2.11, q * (w + 0.03));
-          build.box(0.46, 0.03, 0.05, listMat, X + k, 2.82, q * (w + 0.035));
-        }
-      }
-      if (!isLuggage)
-        for (const e of [-1, 1]) {
-          const X = e * (halfLength - 1.05);
-          build.box(0.86, 2.08, 0.06, listMat, X, 1.22, q * (w + 0.005));
-          build.box(0.72, 1.98, 0.05, mat, X, 1.27, q * (w + 0.02));
-          build.box(0.46, 0.85, 0.04, windowMaterial(), X, 2.2, q * (w + 0.04));
-          for (const k of [-0.5, 0.5]) build.box(0.04, 1.1, 0.05, metalMat, X + k, 1.45, q * (w + 0.06));
-          for (const i of [0, 1])
-            build.box(0.8, 0.04, 0.28, blackMat, X, 0.55 + i * 0.36, q * (w - 0.02 + (1 - i) * 0.12));
-        }
-      else {
-        build.box(2.1, 2.08, 0.07, listMat, -0.3, 1.26, q * (w + 0.02));
-        build.box(1.9, 1.95, 0.06, mat, -0.3, 1.32, q * (w + 0.045));
-        for (const k of [-1.2, 0.6]) build.box(0.05, 2, 0.05, blackMat, k, 1.3, q * (w + 0.08));
-        for (const X of [-halfLength + 1.1, halfLength - 1.2]) {
-          build.box(0.72, 0.7, 0.05, listMat, X, 2.3, q * (w + 0.012));
-          build.box(0.58, 0.56, 0.04, windowMaterial(), X, 2.37, q * (w + 0.03));
-        }
-        build.box(4.6, 0.05, 0.05, blackMat, 0.4, 3.36, q * (w + 0.08));
-      }
-      const roofMat = canvasTexture(512, 64, (c, W, h) => {
-          c.clearRect(0, 0, W, h);
-          c.fillStyle = '#e2d2a6';
-          c.font = '600 40px Arial,sans-serif';
-          c.textBaseline = 'middle';
-          c.textAlign = 'center';
-          c.fillText(isLuggage ? 'N S B' : 'N S B        2', W / 2, h / 2);
-        }),
-        tm = standardMaterial({ map: roofMat, transparent: true, depthWrite: false });
-      tm.userData.isGlass = 1;
-      build.add(
-        new THREE.PlaneGeometry(2.6, 0.32),
-        tm,
-        isLuggage ? 2.9 : 0,
-        1.62,
-        q * (w + 0.03),
-        0,
-        q > 0 ? 0 : Math.PI,
-      );
-    }
-    for (const e of [-1, 1]) {
-      build.box(0.1, 2.1, 0.95, listMat, e * (halfLength + 0.03), 1.24, 0);
-      build.box(0.05, 0.8, 0.5, windowMaterial(), e * (halfLength + 0.09), 2.25, 0);
-      build.box(0.5, 0.06, 1.1, blackMat, e * (halfLength + 0.25), 1.14, 0);
-    }
-    for (let i = 0; i < (isLuggage ? 2 : Math.round(L / 2.4)); i++) {
-      const X = -halfLength + 1.4 + (i * (L - 2.8)) / ((isLuggage ? 2 : Math.round(L / 2.4)) - 1);
-      build.add(new THREE.CylinderGeometry(0.09, 0.09, 0.24, 10), blackMat, X, 3.98, i % 2 ? 0.45 : -0.45);
-      build.add(new THREE.CylinderGeometry(0.17, 0.17, 0.1, 12), blackMat, X, 4.12, i % 2 ? 0.45 : -0.45);
-    }
-    build.finish(group);
-  };
-  let behind = 6.6;
-  for (const [L, carType] of [
-    [9.4, 'F'],
-    [17, 'C'],
-    [17, 'B'],
-  ]) {
-    addWoodenCar(addVehicle(behind + L / 2 + 0.55, L, 4.1), L, carType);
-    behind += L + 1.1;
+    const materials = { trim, roof, blackMat, metalMat, boards: pairs ? boards : vanBoards };
+    if (pairs)
+      Object.assign(vehicles[vehicles.length - 1], buildCoach(coach, type, materials), {
+        pairs,
+        passage: type.passage,
+      });
+    else addVan(build, length, { ...materials, glass: cabGlass });
+    addLettering(build, pairs ? 'N S B        2' : 'N S B', pairs ? 0 : 2.9);
+    build.finish(coach);
+    end -= length + COUPLING;
   }
-  return { vehicles, turnWheels: buildWheels(axles, darkSteel) };
+  return { vehicles, half, reach: half + 7.15, setHeadlights, turnWheels: buildWheels(axles, darkSteel) };
+}
+
+/** Metres between two coaches. */
+const COUPLING = 1.1;
+
+/**
+ * The coaches from the end towards Horten: length, pairs of windows, and the end where one can walk on to the next. The
+ * guard's van has no windows.
+ */
+const TRAIN_SET = [
+  { length: 9.4, pairs: 0 },
+  { length: 17, pairs: 9, passage: -1 },
+  { length: 17, pairs: 7, passage: 1 },
+];
+
+/**
+ * The guard's van.
+ *
+ * @param {Object} build - builder from createBuilder
+ * @param {number} length - its length
+ * @param {Object} materials - boards, trim, roof, blackMat and glass
+ */
+function addVan(build, length, { boards, trim, roof, blackMat, glass }) {
+  const [half, w] = [length / 2, 1.5];
+  build.box(length, 0.26, 2.5, blackMat, 0, 0.98, 0);
+  build.box(length, 2.28, 2 * w, boards, 0, 1.2, 0);
+  extrudeProfile(build, arch(w + 0.08, 3.46, 3.98), -half - 0.12, half + 0.12, roof);
+  for (const q of [-1, 1]) {
+    build.box(length + 0.2, 0.09, 0.05, trim, 0, 3.42, q * (w + 0.06));
+    for (const [Y, height] of [
+      [1.98, 0.07],
+      [1.18, 0.1],
+    ])
+      build.box(length, height, 0.05, trim, 0, Y, q * (w + 0.015));
+    build.box(2.1, 2.08, 0.07, trim, -0.3, 1.26, q * (w + 0.02));
+    build.box(1.9, 1.95, 0.06, boards, -0.3, 1.32, q * (w + 0.045));
+    for (const k of [-1.2, 0.6]) build.box(0.05, 2, 0.05, blackMat, k, 1.3, q * (w + 0.08));
+    for (const X of [-half + 1.1, half - 1.2]) {
+      build.box(0.72, 0.7, 0.05, trim, X, 2.3, q * (w + 0.012));
+      build.box(0.58, 0.56, 0.04, glass, X, 2.37, q * (w + 0.03));
+    }
+    build.box(4.6, 0.05, 0.05, blackMat, 0.4, 3.36, q * (w + 0.08));
+  }
+  for (const e of [-1, 1]) {
+    build.box(0.1, 2.1, 0.95, trim, e * (half + 0.03), 1.24, 0);
+    build.box(0.05, 0.8, 0.5, glass, e * (half + 0.09), 2.25, 0);
+    build.box(0.5, 0.06, 1.1, blackMat, e * (half + 0.25), 1.14, 0);
+    build.add(new THREE.CylinderGeometry(0.09, 0.09, 0.24, 10), blackMat, e * (half - 1.4), 3.98, e * 0.45);
+    build.add(new THREE.CylinderGeometry(0.17, 0.17, 0.1, 12), blackMat, e * (half - 1.4), 4.12, e * 0.45);
+  }
+}
+
+/**
+ * The letters of the railway on both sides of a coach.
+ *
+ * @param {Object} build - builder from createBuilder
+ * @param {string} text - the letters, and the class
+ * @param {number} X - where they are
+ */
+function addLettering(build, text, X) {
+  const map = canvasTexture(512, 64, (c, W, h) => {
+    c.clearRect(0, 0, W, h);
+    c.fillStyle = '#e2d2a6';
+    c.font = '600 40px Arial,sans-serif';
+    c.textBaseline = 'middle';
+    c.textAlign = 'center';
+    c.fillText(text, W / 2, h / 2);
+  });
+  const material = standardMaterial({ map, transparent: true, depthWrite: false });
+  material.userData.isGlass = 1;
+  for (const q of [-1, 1])
+    build.add(new THREE.PlaneGeometry(2.6, 0.32), material, X, 1.62, q * 1.53, 0, q > 0 ? 0 : Math.PI);
 }

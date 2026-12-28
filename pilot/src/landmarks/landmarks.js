@@ -8,6 +8,7 @@ import { buildWarMemorial } from '../church/war-memorial.js';
 import { paint } from '../core/materials.js';
 import { buildKiosk, buildRoadTriangle } from '../crossroads/road-furniture.js';
 import { buildSolbakken } from './solbakken.js';
+import { buildSkoppumStation } from './skoppum-station.js';
 import { buildStation } from './station.js';
 import { buildTownHall } from './town-hall.js';
 import { buildVadlatun } from './vadlatun.js';
@@ -83,4 +84,5 @@ export async function buildLandmarks() {
   buildVicarage();
   buildVicarageWing();
   buildKiosk();
+  buildSkoppumStation();
 }

@@ -5,7 +5,7 @@ import { canContribute, openContribute } from '../contribute/contribute.js';
 import { TAU, byId, escapeHtml } from '../core/helpers.js';
 import { view } from '../core/stage.js';
 import { state } from '../core/state.js';
-import { groundHeight, insideNear, insidePark } from '../core/terrain.js';
+import { groundHeight, insideDetailed } from '../core/terrain.js';
 import { outlineHouse, pickHouse, selectionFrame } from './house-picking.js';
 import { isFree } from '../visitor/collision.js';
 import { setFlying } from '../visitor/flight.js';
@@ -126,8 +126,7 @@ export function goToHouse(record) {
         R = Math.max(length, width) / 2 + m,
         p = x0 + Math.cos(a) * R,
         q = y0 + Math.sin(a) * R;
-      if (!(insideNear(p, q, 6) || insidePark(p, q, 6)) || groundHeight(p, q) < 0.6 || !isFree(p, q))
-        continue;
+      if (!insideDetailed(p, q, 6) || groundHeight(p, q) < 0.6 || !isFree(p, q)) continue;
       let sp = 0;
       for (let k = 0; k < 8; k++)
         if (!isFree(p + Math.cos(k * 0.785) * 2.2, q + Math.sin(k * 0.785) * 2.2)) sp += 2;

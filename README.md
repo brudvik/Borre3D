@@ -65,9 +65,10 @@ When a rule is broken, split or document the code. Do not raise the limits.
 - **What moves** is updated once per frame from `render-loop.js`: the visitor's gait (`visitor/gait.js`), the train
   (`railway/timetable.js`), the cars (`traffic/`), and animals, birds and smoke (`life/`). Moving things stop the visitor
   through `movingObstacles` in `visitor/collision.js`.
-- **Sound** is made in the browser (`sound/`), without recordings. It starts after the first click or key.
+- **Sound** comes from recordings in `data/sounds`, and `sound/` decides when and how strong. It starts after the first click or key.
 - **Weather** is a set of numbers in `weather/conditions.js` that light, sky, fog, clouds and wet ground read.
 - **Photographed surfaces** are layers of one texture (`shading/photo-surface.js`), and tint the colours of the houses.
+- **Windows** show an imagined room that the shader works out (`shading/glass.js`). It has no geometry.
 - **Wear** on paint, roofs and asphalt is GLSL in `shading/weathering.js`.
 
 ## Addresses

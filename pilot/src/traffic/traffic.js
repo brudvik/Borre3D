@@ -4,13 +4,14 @@
 import { SCENE } from '../core/helpers.js';
 import { isMobile, scene } from '../core/stage.js';
 import { state } from '../core/state.js';
+import { roadHeight } from '../core/bridges.js';
 import { groundHeight } from '../core/terrain.js';
 import { train } from '../railway/moving-train.js';
 import { sharedUniforms } from '../shading/uniforms.js';
 import { movingObstacles } from '../visitor/collision.js';
 import { buildCar, headlights } from '../outdoors/car-model.js';
 import { drive } from './driver.js';
-import { createRoutes, pointOnRoute } from './routes.js';
+import { barrierStop, createRoutes, pointOnRoute } from './routes.js';
 
 /** Kinds and colours of the cars. They are assumed. */
 const FLEET = [
@@ -19,10 +20,10 @@ const FLEET = [
   ['car', '#8c2f2a'],
   ['car', '#cfc7ae'],
   ['car', '#54707f'],
+  ['car', '#4d5a3c'],
+  ['van', '#8a7a5c'],
+  ['car', '#22252b'],
 ];
-
-/** The level crossing on Raveien: metres east and north. */
-const CROSSING = [334, 219.3];
 
 /** The cars that drive. */
 export const cars = [];
@@ -60,7 +61,7 @@ function sendCar(car) {
 function placeCar(car) {
   const front = pointOnRoute(car.route, car.distance + 1.3);
   const back = pointOnRoute(car.route, car.distance - 1.25);
-  const [zf, zb] = [groundHeight(...front), groundHeight(...back)];
+  const [zf, zb] = [roadHeight(...front), roadHeight(...back)];
   const angle = Math.atan2(front[1] - back[1], front[0] - back[0]);
   car.group.position.set((front[0] + back[0]) / 2, (zf + zb) / 2, -(front[1] + back[1]) / 2);
   car.group.rotation.set(0, angle, Math.atan2(zf - zb, 2.55));
@@ -71,18 +72,19 @@ function placeCar(car) {
  * Builds the cars, and spreads them along the roads.
  */
 export function startTraffic() {
-  routes = createRoutes(DATA.roads);
+  routes = createRoutes(DATA.roads, DATA.scene.northRoad);
+  for (const route of routes) route.barrierStop = barrierStop(route);
   const add = (type, colour) => {
     const group = new THREE.Group();
     buildCar(type, colour, group);
     scene.add(group);
     return group;
   };
-  FLEET.slice(0, isMobile ? 3 : 5).forEach(([type, colour], number) => {
+  FLEET.slice(0, isMobile ? 4 : 8).forEach(([type, colour], number) => {
     const obstacle = [0, 0, 0, 2.35, 1.05];
     movingObstacles.push(obstacle);
     const route = routes[number % routes.length];
-    const distance = route.points.length * (0.12 + 0.17 * number);
+    const distance = route.points.length * (0.08 + 0.11 * number);
     const [x, y] = pointOnRoute(route, distance);
     const car = { number, group: add(type, colour), obstacle, route, distance, x, y };
     cars.push(Object.assign(car, { speed: 6, waited: 0, pause: 0, active: true }));
@@ -114,10 +116,11 @@ export function updateTraffic(dt) {
     car.group.visible = car.active && !state.photoMode;
     if (!car.active) continue;
     const others = cars.filter((other) => other != car && other.active).map(({ x, y }) => [x, y]);
-    const beforeCrossing = Math.hypot(car.x - CROSSING[0], car.y - CROSSING[1]) > 7;
-    drive(car, train.barrier > 0.02 && beforeCrossing ? [...people, CROSSING] : people, others, dt);
+    drive(car, people, others, dt, train.barrier > 0.02 ? car.route.barrierStop : Infinity);
     placeCar(car);
-    if (car.distance > car.route.points.length - 4)
+    // a car at the end of the road stays there while somebody is looking
+    const seen = Math.hypot(state.x - car.x, state.y - car.y) < 70;
+    if (car.distance > car.route.points.length - 4 && !seen)
       Object.assign(car, { active: false, pause: 10 + pick(30) });
   }
 }

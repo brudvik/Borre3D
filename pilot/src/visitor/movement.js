@@ -1,9 +1,11 @@
 /**
  * @file Moves the visitor: walking, flying, and circling in the overview.
  */
+import { isTooSteep } from '../core/bridges.js';
 import { camera, reducedMotion, scene } from '../core/stage.js';
 import { state } from '../core/state.js';
-import { groundHeight, insideNear, insidePark } from '../core/terrain.js';
+import { groundHeight, insideDetailed } from '../core/terrain.js';
+import { boardTrain } from '../railway/riding.js';
 import { insideHouse, isFree } from './collision.js';
 
 /** Held keys, by movement. */
@@ -101,9 +103,11 @@ export function moveWalking(dt, strength, forward, sideways) {
   }
   const X = state.x + velocity[0] * dt,
     Y = state.y + velocity[1] * dt,
-    isDry = (p, q) => (insideNear(p, q, 5) || insidePark(p, q, 5)) && groundHeight(p, q) > 0.42,
+    isDry = (p, q) => insideDetailed(p, q, 5) && groundHeight(p, q) > 0.42,
     stuck = !isFree(state.x, state.y),
-    ok = (p, q) => isDry(p, q) && (stuck || isFree(p, q));
+    feet = state.eyeHeight - 1.7 - state.hover,
+    ok = (p, q) => isDry(p, q) && (stuck || isFree(p, q)) && !isTooSteep([state.x, state.y], [p, q], feet);
+  if (boardTrain(X, Y)) return;
   if (ok(X, Y)) {
     state.x = X;
     state.y = Y;

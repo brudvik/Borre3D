@@ -1,10 +1,13 @@
 /**
  * @file Draws one frame: movement, light, sky, compass and bloom.
  */
+import { footing } from './core/bridges.js';
 import { SCENE, byId, vec3 } from './core/helpers.js';
+import { updateIndoorLight } from './core/indoor-light.js';
 import { camera, reducedMotion, renderer, scene, sunLight } from './core/stage.js';
 import { state } from './core/state.js';
-import { groundHeight, insideNear, insidePark } from './core/terrain.js';
+import { groundHeight } from './core/terrain.js';
+import { showGrass } from './ground/grass.js';
 import { drawCompass } from './hud/compass.js';
 import { setSimpleGraphics, simpleGraphics } from './hud/graphics-quality.js';
 import { setTimeOfDay, timeOfDay } from './hud/time-of-day.js';
@@ -14,11 +17,16 @@ import { createBloom } from './shading/bloom.js';
 import { skyDome } from './shading/sky.js';
 import { sharedUniforms, sunDirection } from './shading/uniforms.js';
 import { updateLife } from './life/life.js';
+import { updateClocks } from './railway/station-clock.js';
 import { updateTrain } from './railway/moving-train.js';
+import { updateDoors } from './railway/riding.js';
+import { updateAmbience } from './sound/ambience.js';
 import { updateChurchBell } from './sound/church-bell.js';
+import { updateTrainSound } from './sound/train-sound.js';
 import { updateWeather } from './weather/weather.js';
 import { updateTraffic } from './traffic/traffic.js';
 import { gait, updateGait } from './visitor/gait.js';
+import { carryPassenger } from './visitor/passenger.js';
 import { keys, moveFlying, moveOrbiting, moveWalking, stick } from './visitor/movement.js';
 
 /** Time of the last frame. */
@@ -40,10 +48,7 @@ export function renderFrame(now) {
   requestAnimationFrame(renderFrame);
   if (!state.ready) return;
   const K = SCENE.camera;
-  state.grassFields[0].visible =
-    !state.photoMode && !state.orbiting && state.hover < 25 && insideNear(state.x, state.y, -28);
-  state.grassFields[1].visible =
-    !state.photoMode && !state.orbiting && state.hover < 25 && insidePark(state.x, state.y, -28);
+  showGrass(!state.photoMode && !state.orbiting && state.hover < 25);
   if (updateParkForest)
     updateParkForest(
       state.photoMode ? -40 : state.orbiting ? state.orbitX : state.x,
@@ -58,6 +63,8 @@ export function renderFrame(now) {
       state.frameProbe = null;
     }
   }
+  // the train moves first, so that those who ride along keep their place in it
+  updateTrain(dt);
   if (state.photoMode) {
     camera.position.set(K.p[0], K.p[2], -K.p[1]);
     camera.rotation.set(K.pitch, -K.yaw, K.roll);
@@ -73,12 +80,11 @@ export function renderFrame(now) {
     if ((f || s) && !state.flying) byId('hint').style.opacity = 0;
     state.yaw += ((keys.q || 0) - (keys.e || 0)) * 1.7 * dt;
     const n = Math.hypot(f, s);
-    if (state.flying) {
-      moveFlying(n, f, s, dt);
-    } else {
-      moveWalking(dt, n, f, s);
+    if (!carryPassenger({ forward: f, sideways: s }, dt)) {
+      if (state.flying) moveFlying(n, f, s, dt);
+      else moveWalking(dt, n, f, s);
+      if (!state.passenger) placeEyes(dt);
     }
-    state.eyeHeight = groundHeight(state.x, state.y) + 1.7 + state.hover;
     updateGait(dt);
     camera.position.set(
       state.x + Math.cos(gait.yaw) * gait.shift,
@@ -88,7 +94,9 @@ export function renderFrame(now) {
     camera.rotation.set(gait.pitch, gait.yaw, 0);
   }
   updateWeather(dt);
-  updateTrain(dt);
+  updateDoors(dt);
+  updateIndoorLight(sharedUniforms.daylight.value);
+  updateClocks();
   updateTraffic(dt);
   updateLife(dt);
   aimSun();
@@ -107,10 +115,27 @@ export function renderFrame(now) {
     setTimeOfDay(timeOfDay + dt * 0.12);
   }
   updateChurchBell(dt);
+  updateTrainSound(dt);
+  updateAmbience(dt);
   drawCompass();
   renderer.info.reset();
   renderer.render(scene, camera);
   if (!state.photoMode && !simpleGraphics) renderBloom();
+}
+
+/**
+ * Finds the height of the eyes of a visitor on foot or in the air.
+ *
+ * @param {number} dt - time step in seconds
+ */
+function placeEyes(dt) {
+  const feet = state.flying ? 0 : footing(state.x, state.y, state.eyeHeight - 1.7 - state.hover);
+  const eyes = (state.flying ? groundHeight(state.x, state.y) : feet) + 1.7 + state.hover;
+  // those who step down from a vehicle sink to the ground
+  if (state.stepDown !== null) state.stepDown += (eyes - state.stepDown) * (1 - Math.exp(-dt * 9));
+  if (state.stepDown === null || Math.abs(state.stepDown - eyes) < 0.02 || state.stepDown - eyes > 4)
+    state.stepDown = null;
+  state.eyeHeight = state.stepDown ?? eyes;
 }
 
 /**

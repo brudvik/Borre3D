@@ -23,6 +23,7 @@ SURFACES = [
     ("gravel", "gravel_floor_02", .6),
     ("bark", "bark_brown_02", .35),
     ("pine", "pine_bark", .5),
+    ("turf", "sparse_grass", .3),
 ]
 
 

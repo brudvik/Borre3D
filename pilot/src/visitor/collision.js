@@ -2,7 +2,10 @@
  * @file Where the visitor can walk, stand and fly.
  */
 import { obstacles } from '../core/meshes.js';
-import { groundHeight, insideNear, insidePark } from '../core/terrain.js';
+import { groundHeight, insideDetailed } from '../core/terrain.js';
+
+/** In the register, but open below or between the parts, so that the visitor can fly there. */
+const OPEN_BELOW = ['steinbrygga', 'undergangen', 'plankebrua'];
 
 /**
  * Is a point in the air inside a house?
@@ -15,7 +18,7 @@ export function insideHouse(east, north, z) {
   return HOUSES.some(
     (h) =>
       h.basis != 'lidar' &&
-      h.name != 'steinbrygga' &&
+      !OPEN_BELOW.includes(h.name) &&
       h.boxes.some(([a, b, angle, length, width, base, height]) => {
         if (z > base + height + 0.6) return false;
         const cos = Math.cos(angle),
@@ -36,11 +39,7 @@ export function insideHouse(east, north, z) {
  * @param {number} north - metres north of the origin
  */
 export function canStand(east, north) {
-  return (
-    (insideNear(east, north, 6) || insidePark(east, north, 6)) &&
-    groundHeight(east, north) > 0.42 &&
-    isFree(east, north)
-  );
+  return insideDetailed(east, north, 6) && groundHeight(east, north) > 0.42 && isFree(east, north);
 }
 
 /** Obstacles that move: x, y, angle, half length, half width. The owner changes the numbers in place. */

@@ -8,7 +8,7 @@ from .raster import blur
 MAX_DISTANT, MAX_WIDE = 3400, 7000
 
 
-def _tree_tops(mosaic, woods, water):
+def tree_tops(mosaic, woods, water):
     """Rows and columns of dark tops in woods, and of single trees in open land."""
     dark = blur(mosaic.image, 1.)
     surroundings = blur(mosaic.image, 9)
@@ -41,7 +41,7 @@ def find_landscape_trees(mosaic, woods, water, roads, rng):
 
     There are far more tops than the web page can draw, so single trees and wood edges go first.
     """
-    rows, columns, darkness = _tree_tops(mosaic, woods, water)
+    rows, columns, darkness = tree_tops(mosaic, woods, water)
     x = LANDSCAPE.west + (columns + .5) * PIXEL
     y = LANDSCAPE.north - (rows + .5) * PIXEL
     in_woods = woods[rows, columns]

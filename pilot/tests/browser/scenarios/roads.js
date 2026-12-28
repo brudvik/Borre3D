@@ -4,11 +4,17 @@
 export default async function ({ pilot, check }) {
   // Known obstacles: parked cars, gate posts and signs, and everything on the paved square at the town hall.
   // Cars on the move are where they should be, and do not count.
-  const isTraffic = (x, y) => pilot.cars.some((car) => car.active && Math.hypot(car.x - x, car.y - y) < 4);
+  const isTraffic = (x, y) => pilot.cars.some((car) => car.active && Math.hypot(car.x - x, car.y - y) < 6);
+  // The station at Skoppum stands on the gravel of the platform. On the way to Horten, houses from the photo of 1964
+  // stand at the edge of farmyards and streets.
+  const ALLOWED = { west5: 45, north1: 12, north3: 5, north5: 2, north6: 25 };
   // In the park, the stones of the pier and the breakwater lie south of y = -390.
   for (const [mask, terrain, allowed, south] of [
-    ['roadMaskNear', DATA.scene.nearTerrain, 30, -Infinity],
-    ['roadMaskPark', DATA.scene.parkTerrain, 1, -390],
+    ['road-mask-near', DATA.scene.nearTerrain, 30, -Infinity],
+    ['road-mask-park', DATA.scene.parkTerrain, 1, -390],
+    ...DATA.scene.westTiles
+      .filter((tile) => !tile.fine)
+      .map((tile) => [`road-mask-${tile.picture}`, tile, ALLOWED[tile.picture] ?? 0, -Infinity]),
   ]) {
     const image = new Image();
     image.src = DATA.images[mask];

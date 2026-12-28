@@ -23,7 +23,8 @@ const stepLength = (speed) => 0.6 + 0.2 * speed;
  * @param {number} dt - time step in seconds
  */
 export function updateGait(dt) {
-  const moved = Math.hypot(state.x - last.x, state.y - last.y);
+  // a passenger moves with the vehicle, but only takes steps inside it
+  const moved = state.passenger ? state.passenger.moved : Math.hypot(state.x - last.x, state.y - last.y);
   const jumped = moved > JUMP + 40 * dt * (state.flying ? 10 : 1);
   last.x = state.x;
   last.y = state.y;
@@ -42,7 +43,8 @@ export function updateGait(dt) {
   if (walking && moved > 1e-4) {
     const before = Math.floor(gait.steps);
     gait.steps += moved / stepLength(gait.speed);
-    if (Math.floor(gait.steps) > before && gait.speed > 0.5) playFootstep(state.x, state.y, gait.speed);
+    if (Math.floor(gait.steps) > before && gait.speed > 0.5)
+      playFootstep(state.x, state.y, gait.speed, state.passenger);
   }
   // the head is lowest when the foot lands, and leans towards the foot that carries the weight
   const effort = reducedMotion ? 0 : Math.min(1, gait.speed / 3.2) + Math.min(1, gait.speed / 8);

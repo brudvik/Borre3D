@@ -9,9 +9,9 @@ import { scene } from '../core/stage.js';
 /**
  * Makes one copy of a pair of wheels for every axle.
  *
- * @param {Object[]} axles - vehicle group, distance along the vehicle and radius of each axle
+ * @param {Object[]} axles - number and group of the vehicle, distance along it and radius of each axle
  * @param {THREE.Material} darkSteel - material of the wheels
- * @returns {function(number): void} turns the wheels: takes metres rolled forward
+ * @returns {function(number[]): void} turns the wheels: takes metres rolled towards Horten by each vehicle
  */
 export function buildWheels(axles, darkSteel) {
   const wheelTexture = canvasTexture(256, 256, (c, w) => {
@@ -62,9 +62,9 @@ export function buildWheels(axles, darkSteel) {
   const wheel = new THREE.Object3D();
   wheel.rotation.order = 'YXZ';
   return (rolled) => {
-    axles.forEach(({ group, X, R }, i) => {
+    axles.forEach(({ vehicle, group, X, R }, i) => {
       wheel.position.set(X, R, 0);
-      wheel.rotation.z = -rolled / R;
+      wheel.rotation.z = -rolled[vehicle] / R;
       wheel.scale.set(R, R, 1);
       wheel.updateMatrix();
       group.updateMatrixWorld();

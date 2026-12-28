@@ -48,6 +48,10 @@ export const state = {
   photoMode: false,
   /** Height of the eyes above sea level. */
   eyeHeight: 1.7,
+  /** Where a visitor who rides in a vehicle is, or null. */
+  passenger: null,
+  /** Height of the eyes while stepping down from a vehicle, or null. */
+  stepDown: null,
   /** True while the day passes by itself. */
   timeRunning: false,
   /** True when the world is built. */

@@ -3,17 +3,15 @@
  */
 import { buildChurch } from './church/church.js';
 import { placeGravestones } from './church/churchyard.js';
-import { SCENE, byId } from './core/helpers.js';
+import { byId } from './core/helpers.js';
 import { imageTexture, loadImage, paint } from './core/materials.js';
 import { obstacles, sharedDummy } from './core/meshes.js';
 import { state } from './core/state.js';
-import { insideFar, insideNear, insidePark } from './core/terrain.js';
 import { buildCrossroadsFacades } from './crossroads/crossroads.js';
 import { buildGeneralStore } from './crossroads/general-store.js';
 import { buildBenchesAndSign } from './crossroads/road-furniture.js';
 import { bakeContactShadows } from './ground/contact-shadows.js';
-import { createGrass } from './ground/grass.js';
-import { buildTerrain } from './ground/terrain-mesh.js';
+import { buildGround, growGrass, loadGround } from './ground/build-ground.js';
 import { buildWater } from './ground/water.js';
 import { buildDistantHouses } from './houses/distant-houses.js';
 import { flushSharedTiles } from './houses/house-types.js';
@@ -26,7 +24,6 @@ import { buildGreenhouses } from './outdoors/greenhouses.js';
 import { mergeBoxes } from './outdoors/merge-boxes.js';
 import { placePoles, stringPowerLines } from './outdoors/poles.js';
 import { buildPark } from './park/park.js';
-import { readRoadMasks } from './sound/ground-surface.js';
 import { startTraffic } from './traffic/traffic.js';
 import { buildRain } from './weather/rain.js';
 import { buildLife } from './life/life.js';
@@ -42,44 +39,16 @@ import { plantDistantForest, plantMeasuredTrees } from './vegetation/trees.js';
  * Loads the images and builds everything.
  */
 export async function buildWorld() {
-  const [nearImage, farImage, roadMaskNearImage, churchGlassImage, parkImage, roadMaskParkImage, wideImage] =
-    await Promise.all([
-      loadImage(DATA.images.groundNear),
-      loadImage(DATA.images.groundFar),
-
-      loadImage(DATA.images.roadMaskNear),
-
-      loadImage(DATA.images.churchGlass),
-      loadImage(DATA.images.groundPark),
-      loadImage(DATA.images.roadMaskPark),
-      loadImage(DATA.images.groundWide),
-    ]);
+  const [churchGlassImage] = await Promise.all([loadImage(DATA.images.churchGlass), loadGround()]);
   state.startMemorialMap = imageTexture(await loadImage(DATA.images.startMemorial));
   state.startMemorialMap.anisotropy = 8;
   const churchGlassMap = imageTexture(churchGlassImage);
   churchGlassMap.anisotropy = 8;
-  for (const [k, i] of [
-    ['roadMaskNear', roadMaskNearImage],
-    ['roadMaskPark', roadMaskParkImage],
-  ]) {
-    const t = imageTexture(i);
-    t.encoding = THREE.LinearEncoding;
-    sharedUniforms[k].value = t;
-  }
   sharedUniforms.surfaceMap.value = await loadSurfaces(isMobile ? 512 : 1024);
   byId('photo').src = DATA.images.photo1960;
   bakeContactShadows();
 
-  buildTerrain(SCENE.nearTerrain, imageTexture(nearImage), false);
-  buildTerrain(SCENE.parkTerrain, imageTexture(parkImage), false, true, (x, y) =>
-    insideNear(x, y, 4) ? 5 : 0,
-  );
-  buildTerrain(SCENE.farTerrain, imageTexture(farImage), true, false, (x, y) =>
-    insideNear(x, y, 12) || insidePark(x, y, 12) ? 6 : 0,
-  );
-  buildTerrain(SCENE.wideTerrain, imageTexture(wideImage), true, false, (x, y) =>
-    insideFar(x, y, 35) || insidePark(x, y, 35) ? 16 : 0,
-  );
+  buildGround();
   buildWater();
 
   const whitePaint = paint('#e4e3da');
@@ -103,10 +72,7 @@ export async function buildWorld() {
   const simpleTrees = {};
   plantDistantForest(simpleTrees);
 
-  state.grassFields = [
-    createGrass(SCENE.nearTerrain, nearImage, false),
-    createGrass(SCENE.parkTerrain, parkImage, true),
-  ];
+  growGrass();
 
   const hedgeMat = createHedgeMaterial();
   buildHedges(hedgeMat);
@@ -123,7 +89,6 @@ export async function buildWorld() {
   buildDistantHouses();
   buildGreenhouses(whitePaint, hedgeMat);
   parkCars();
-  readRoadMasks(roadMaskNearImage, roadMaskParkImage);
   placeGardenThings();
   buildLife();
   buildRain();

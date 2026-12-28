@@ -49,7 +49,6 @@ export const RELIEF_GLSL = `
 
 /** Pebbles for gravel roads. */
 export const PEBBLE_GLSL = `
-  uniform sampler2D roadMaskNear;
   vec2 h2(vec2 p) {
     vec3 a = fract(vec3(p.xyx) * vec3(.1031, .1030, .0973));
     a += dot(a, a.yzx + 33.33);

@@ -74,7 +74,8 @@ def _landmark_boxes(landmark):
     boxes = []
     for item in landmark["boxes"]:
         box = list(item["box"])
-        box[5] = _ground(*item.get("groundAt", box[:2]))
+        if box[5] is None:
+            box[5] = _ground(*item.get("groundAt", box[:2]))
         boxes.append(box)
     return boxes
 

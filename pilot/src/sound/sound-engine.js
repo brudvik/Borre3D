@@ -1,5 +1,5 @@
 /**
- * @file The sound: switched on and off with a button, and made in the browser without any recordings.
+ * @file The sound: switched on and off with a button. The recordings are in `data/sounds`.
  */
 import { byId } from '../core/helpers.js';
 import { view } from '../core/stage.js';
@@ -23,21 +23,6 @@ let soundOn = true;
  */
 export function soundOutput() {
   return soundOn && context?.state == 'running' ? { context, output: master } : null;
-}
-
-/**
- * Makes a sound buffer from a function.
- *
- * @param {AudioContext} audio - the audio context
- * @param {number} seconds - length
- * @param {function(number): number} sample - gives the sample at a time in seconds
- * @returns {AudioBuffer} mono sound
- */
-export function makeSound(audio, seconds, sample) {
-  const buffer = audio.createBuffer(1, Math.round(seconds * audio.sampleRate), audio.sampleRate);
-  const data = buffer.getChannelData(0);
-  for (let i = 0; i < data.length; i++) data[i] = sample(i / audio.sampleRate);
-  return buffer;
 }
 
 /** Starts the sound, or lets it rest when it is off or the page is hidden. */

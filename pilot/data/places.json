@@ -28,5 +28,8 @@
   "strandveien": [296,-312,150,1],
   "steinbrygga": [519,-515,124,-2],
   "borrevannet": [-560,640,-24,-9,95],
+  "undergangen": [-956,51,-25,3],
+  "plankebrua": [-1790,521.5,-128,-3],
+  "skoppum": [-2621,1099,14,5],
   "luft": null
 }

@@ -2,34 +2,36 @@
  * @file The ground: terrain meshes with a shader for grass, gravel, asphalt and setts.
  */
 import { addMesh, buildGeometry } from '../core/meshes.js';
-import {
-  NEAR_DEPTH,
-  NEAR_WIDTH,
-  NEAR_X,
-  NEAR_Y,
-  PARK_DEPTH,
-  PARK_WIDTH,
-  PARK_X,
-  PARK_Y,
-  glslFloat,
-} from '../core/terrain.js';
 import { patchMaterial } from '../shading/patch-material.js';
 import { WORN_ASPHALT_GLSL } from '../shading/weathering.js';
+
+/**
+ * West and north edge, width and depth of a terrain grid in metres.
+ *
+ * @param {Object} grid - terrain grid
+ */
+export function gridArea(grid) {
+  return new THREE.Vector4(grid.x0, grid.y0, (grid.nx - 1) * grid.d, (grid.ny - 1) * grid.d);
+}
 
 /**
  * Builds one terrain mesh. Coarse meshes are lowered where a finer one covers them.
  *
  * @param {Object} grid - terrain grid
  * @param {THREE.Texture} texture - picture of the ground
- * @param {boolean} isOuter - true for the coarse outer grids
- * @param {boolean} [isPark] - true for the park, false for the village
- * @param {Function} [lowerBy] - how far to lower the ground at a point
+ * @param {Object} [options] - how it is drawn
+ * @param {THREE.Texture} [options.mask] - the road mask, or nothing for the coarse outer grids
+ * @param {boolean} [options.isVillage] - true for the village, which has setts and contact shadows
+ * @param {Function} [options.lowerBy] - how far to lower the ground at a point
+ * @param {THREE.Vector4} [options.area] - what the pictures cover, when it is more than the grid
  */
-export function buildTerrain(grid, texture, isOuter, isPark = false, lowerBy = null) {
-  const [Nx, Ny, Bx, By] = isPark
-      ? [PARK_X, PARK_Y, PARK_WIDTH, PARK_DEPTH]
-      : [NEAR_X, NEAR_Y, NEAR_WIDTH, NEAR_DEPTH],
-    mk = isPark ? 'roadMaskPark' : 'roadMaskNear';
+export function buildTerrain(
+  grid,
+  texture,
+  { mask, isVillage = false, lowerBy, area = gridArea(grid) } = {},
+) {
+  const isOuter = !mask,
+    isPark = !isVillage;
   const positions = [],
     uvs = [],
     indices = [];
@@ -40,7 +42,7 @@ export function buildTerrain(grid, texture, isOuter, isPark = false, lowerBy = n
       let h = grid.H[j * grid.nx + i] / 100;
       if (lowerBy) h -= lowerBy(x, y);
       positions.push(x, h, -y);
-      uvs.push(i / (grid.nx - 1), 1 - j / (grid.ny - 1));
+      uvs.push((x - area.x) / area.z, 1 - (area.y - y) / area.w);
     }
   for (let j = 0; j < grid.ny - 1; j++)
     for (let i = 0; i < grid.nx - 1; i++) {
@@ -52,9 +54,11 @@ export function buildTerrain(grid, texture, isOuter, isPark = false, lowerBy = n
     {
       ground: 1,
       detailed: !isOuter,
-      park: isPark,
+      village: isVillage,
+      extraUniforms: 1,
       fragmentHead: `
-  uniform sampler2D roadMaskPark;
+  uniform sampler2D roadMask;
+  uniform vec4 maskArea;
   float greenness = 0.;
   uniform sampler2D contactMap;
   vec3 cobbles(vec2 p) {
@@ -71,6 +75,7 @@ export function buildTerrain(grid, texture, isOuter, isPark = false, lowerBy = n
 `,
       mapCode: `
   ${isOuter ? '' : 'vec3 gravelNormal=vec3(0.);'}
+  vec3 turfNormal = vec3(0.);
   {
     vec3 k0 = diffuseColor.rgb;
     greenness = smoothstep(.004, .04, k0.g - max(k0.r, k0.b));
@@ -86,13 +91,37 @@ export function buildTerrain(grid, texture, isOuter, isPark = false, lowerBy = n
       mix(diffuseColor.rgb, diffuseColor.rgb
       * mix(vec3(1.22, 1.10, .80), vec3(.80, .94, .74),
       smoothstep(.3, .7, a4 * .6 + a2 * .4)), greenness * .6);
+    {
+      // tufts and straw, near and in the middle distance; the large copy hides that the small one repeats
+      vec3 turf = photo(10., vWorld.xz / 2.3), tufts = photo(10., mat2(.8, .6, -.6, .8) * vWorld.xz / 13.);
+      float far = smoothstep(12., 45., kd);
+      float blades = mix(turf.r, tufts.r, .35 + .5 * far);
+      diffuseColor.rgb *= mix(1., .30 + 1.4 * blades, greenness * (1. - .55 * smoothstep(120., 500., kd)));
+      turfNormal = vec3(turf.g - .5, 0., turf.b - .5) * 1.5 * greenness;
+      // seen from afar, the grass hides its own shadows: darker where it is long
+      float longGrass = smoothstep(.35, .75, texture2D(noiseMap, vWorld.xz * .021).r);
+      diffuseColor.rgb *= mix(1., mix(.92, .70, longGrass), greenness);
+      diffuseColor.rgb *= mix(vec3(1.), vec3(.98, .94, .78), greenness);
+      // clover and dandelions, one in each little square where they grow
+      if (kd < 40. && greenness > .3) {
+        vec2 g = vWorld.xz / .27, cell = floor(g);
+        vec3 h = fract(sin(vec3(dot(cell, vec2(127.1, 311.7)), dot(cell, vec2(269.5, 183.3)),
+          dot(cell, vec2(419.2, 371.9)))) * 43758.5);
+        float grows = smoothstep(.52, .75, texture2D(noiseMap, vWorld.xz * .037 + .2).r);
+        float flower = 1. - smoothstep(.05, .10, length(fract(g) - .2 - .6 * h.xy) * (.7 + .6 * h.y));
+        vec3 colour = h.x > .55 ? vec3(.62, .60, .52) : vec3(.72, .47, .03);
+        diffuseColor.rgb = mix(diffuseColor.rgb, colour, flower * step(h.z, grows * .45)
+          * greenness * (1. - smoothstep(22., 40., kd)));
+      }
+    }
     ${
       isOuter
         ? ''
         : `
-  vec2 vu = vec2((vWorld.x - (${glslFloat(Nx)})) / ${glslFloat(Bx)},
-    (${glslFloat(By - Ny)} - vWorld.z) / ${glslFloat(By)});
-  vec3 vm = texture2D(${mk}, vu).rgb;
+  vec2 vu = vec2(vWorld.x - maskArea.x, maskArea.w - maskArea.y - vWorld.z) / maskArea.zw;
+  vec3 vm = texture2D(roadMask, vu).rgb;
+  // nobody paves an embankment
+  vm.rg *= smoothstep(.84, .93, normalize(vWorldNormal).y);
   // the mask is the distance to the road edge: .5 is the edge, the whole scale spans 3 m
   float ka = (a3 - .5) * .10 + (a1 - .5) * .075, gd = vm.r + ka, ad = vm.g + (a3 - .5) * .022
     + (a1 - .5) * .012, gr = smoothstep(.478, .522, gd), as = smoothstep(.488, .512, ad);
@@ -180,5 +209,6 @@ export function buildTerrain(grid, texture, isOuter, isPark = false, lowerBy = n
 `,
     },
   );
+  m.userData.u = { roadMask: { value: mask ?? null }, maskArea: { value: area } };
   addMesh(buildGeometry(positions, uvs, indices), m, false);
 }

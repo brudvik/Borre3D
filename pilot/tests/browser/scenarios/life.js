@@ -1,5 +1,5 @@
 /**
- * @file Tests what moves: the visitor's gait, the train, the barriers, the cars and the church bell.
+ * @file Tests what moves: the visitor, the train, the barriers, the cars, the church bell, the birds and the wind.
  */
 
 /**
@@ -36,6 +36,7 @@ export default async function ({ pilot, wait, check }) {
   const [startX] = record.boxes[0];
   train.timetable.timer = 0;
   check('the train leaves', await until(() => record.boxes[0][0] > startX + 3, 12));
+  check('and whistles as it starts', train.lastSignal == 'long', train.lastSignal);
   check('the barriers close', await until(() => train.barrier > 0.3, 8), train.barrier.toFixed(2));
   pilot.goToPlace('toget');
   check('the menu brings the train back', Math.abs(record.boxes[0][0] - startX) < 0.1);
@@ -54,4 +55,24 @@ export default async function ({ pilot, wait, check }) {
   pilot.setTimeOfDay(17.1);
   check('the bell strikes five', await until(() => pilot.strokesLeft() > 0, 2), pilot.strokesLeft());
   check('and falls silent', await until(() => pilot.strokesLeft() == 0, 14));
+
+  // the train is about to leave, and a car comes towards the crossing
+  pilot.goToPlace('toget');
+  train.timetable.timer = 8;
+  await until(() => train.barrier > 0.1, 4);
+  const driver = cars.find((one) => one.active);
+  const route = cars.map((one) => one.route).find((one) => one.barrierStop < Infinity);
+  Object.assign(driver, { route, distance: route.barrierStop - 45, speed: 8, waited: 0 });
+  check('a car stops at the barriers', await until(() => driver.speed == 0, 12), driver.speed.toFixed(1));
+  const before = route.barrierStop - driver.distance;
+  check('in front of them', Math.abs(before) < 1, `${before.toFixed(1)} m`);
+  check('and drives on when they open', await until(() => driver.distance > route.barrierStop + 12, 40));
+
+  const { ambience } = pilot;
+  pilot.standAt(-20, -62, 220);
+  pilot.setTimeOfDay(12);
+  check('the birds sing by day', await until(() => ambience.birds > 0.1, 3), ambience.birds.toFixed(2));
+  pilot.setTimeOfDay(0);
+  check('and sleep at night', await until(() => ambience.birds == 0, 3), ambience.birds.toFixed(2));
+  check('the wind blows', ambience.wind > 0.02, ambience.wind.toFixed(2));
 }

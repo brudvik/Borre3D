@@ -19,16 +19,32 @@ const DATA_FILES = ['scene', 'buildings', 'register', 'facades', 'places', 'road
 
 /** Pictures, by the name they have in `DATA.images`. */
 const IMAGES = {
-  groundNear: 'ground-near.jpg',
-  groundFar: 'ground-far.jpg',
-  groundPark: 'ground-park.jpg',
-  groundWide: 'ground-wide.jpg',
-  roadMaskNear: 'road-mask-near.jpg',
-  roadMaskPark: 'road-mask-park.jpg',
   churchGlass: 'church-glass.jpg',
   startMemorial: 'start-memorial.jpg',
   photo1960: 'photo-1960.jpg',
 };
+
+/** Areas with a picture of the ground, named `ground-near` and so on in `DATA.images`. */
+const GROUND = [
+  'near',
+  'far',
+  'park',
+  'wide',
+  'west1',
+  'west2',
+  'west3',
+  'west4',
+  'west5',
+  'north1',
+  'north2',
+  'north3',
+  'north4',
+  'north5',
+  'north6',
+];
+
+/** Areas with a road mask, named `road-mask-near` and so on. */
+const ROAD_MASKS = GROUND.filter((name) => name != 'far' && name != 'wide');
 
 /** Photographed surfaces, in the order of the layers in `shading/photo-surface.js`. */
 const SURFACES = [
@@ -42,6 +58,21 @@ const SURFACES = [
   'gravel',
   'bark',
   'pine',
+  'turf',
+];
+
+/** Recordings, named as in `sound/`. */
+const SOUNDS = [
+  'whistle-short.wav',
+  'whistle-long.wav',
+  'train-rolling.wav',
+  'bell.mp3',
+  'wind.mp3',
+  'birds.mp3',
+  'steps-asphalt.mp3',
+  'steps-stone.mp3',
+  'steps-gravel.mp3',
+  'steps-grass.mp3',
 ];
 
 /** Reads a text file in the pilot folder. */
@@ -57,7 +88,15 @@ function readData() {
   const picture = (file) =>
     `data:image/jpeg;base64,${readFileSync(path.join(ROOT, 'data', file)).toString('base64')}`;
   data.images = Object.fromEntries(Object.entries(IMAGES).map(([name, file]) => [name, picture(file)]));
+  for (const name of GROUND) data.images[`ground-${name}`] = picture(`ground-${name}.jpg`);
+  for (const name of ROAD_MASKS) data.images[`road-mask-${name}`] = picture(`road-mask-${name}.jpg`);
   data.surfaces = SURFACES.map((name) => picture(`surfaces/${name}.jpg`));
+  data.sounds = Object.fromEntries(
+    SOUNDS.map((file) => [
+      path.parse(file).name,
+      readFileSync(path.join(ROOT, 'data/sounds', file)).toString('base64'),
+    ]),
+  );
   return data;
 }
 

@@ -5,15 +5,11 @@
 /** From the middle of the road to the middle of the lane, in metres. */
 const LANE = 1.5;
 
-/** Raveien on the other side of the railway, read from the aerial photo of 1964. */
-const BEYOND_RAILWAY = [
-  [366, 296],
-  [357, 272],
-  [346, 246],
-];
-
 /** Highest speed in metres per second. */
 const CRUISE = 11;
+
+/** Highest speed outside the village, on Sandeveien west of here, in metres per second and metres east. */
+const COUNTRY_ROAD = { speed: 15, west: -520 };
 
 /** How hard the drivers take a curve, in metres per second squared. */
 const CURVE_GRIP = 1.7;
@@ -95,7 +91,8 @@ export function createRoute(line) {
   const speeds = middle.map((_, i) => {
     let turn = direction(Math.min(middle.length - 1, i + 4)) - direction(Math.max(0, i - 4));
     turn = Math.abs(Math.atan2(Math.sin(turn), Math.cos(turn)));
-    return Math.max(4, Math.min(CRUISE, Math.sqrt((CURVE_GRIP * 8) / Math.max(turn, 1e-3))));
+    const highest = middle[i][0] < COUNTRY_ROAD.west ? COUNTRY_ROAD.speed : CRUISE;
+    return Math.max(4, Math.min(highest, Math.sqrt((CURVE_GRIP * 8) / Math.max(turn, 1e-3))));
   });
   // brake in time for the curve
   for (let i = speeds.length - 2; i >= 0; i--)
@@ -106,15 +103,17 @@ export function createRoute(line) {
 /**
  * All routes through the village.
  *
- * `raveien` goes from the railway in the northeast to the southwest, and `sandeveien` from the west to Raveien.
+ * `raveien` goes from Tveiten in the north to the southwest, and `sandeveien` from Skoppum station to Raveien.
  *
  * @param {Object} roads - from roads.json
+ * @param {number[][]} north - Raveien from the railway to Tveiten
  */
-export function createRoutes(roads) {
+export function createRoutes(roads, north) {
   const { raveien, sandeveien } = roads;
-  const whole = [...BEYOND_RAILWAY, ...raveien];
+  const beyond = [...north].reverse().slice(0, -1);
+  const whole = [...beyond, ...raveien];
   const junction = raveien.findIndex(([x]) => x < 45);
-  const west = [...BEYOND_RAILWAY, ...raveien.slice(0, junction), ...[...sandeveien].reverse().slice(1)];
+  const west = [...beyond, ...raveien.slice(0, junction), ...[...sandeveien].reverse().slice(1)];
   return [whole, [...whole].reverse(), west, [...west].reverse()].map(createRoute);
 }
 
@@ -131,4 +130,22 @@ export function pointOnRoute(route, distance) {
   const [a, b] = [route.points[Math.floor(at)], route.points[Math.floor(at) + 1]];
   const share = at - Math.floor(at);
   return [a[0] + (b[0] - a[0]) * share, a[1] + (b[1] - a[1]) * share];
+}
+
+/** The level crossing on Raveien: metres east and north. */
+const CROSSING = [334, 219.3];
+
+/** Metres from the middle of the crossing to the middle of a car that waits. The barrier is 5.4 metres out. */
+const WAIT_BEFORE_CROSSING = 9;
+
+/**
+ * Where on a route a car must wait when the barriers are down.
+ *
+ * @param {Object} route - from createRoutes
+ * @returns {number} distance along the route, or Infinity when it does not cross the railway
+ */
+export function barrierStop(route) {
+  const away = route.points.map(([x, y]) => Math.hypot(x - CROSSING[0], y - CROSSING[1]));
+  const nearest = Math.min(...away);
+  return nearest < 6 ? away.indexOf(nearest) - WAIT_BEFORE_CROSSING : Infinity;
 }

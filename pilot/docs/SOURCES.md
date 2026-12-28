@@ -22,9 +22,24 @@ The credits are in the panel "Hva er ekte?" and must stay there.
 
 The wood, roof tiles, brick, stone, plaster, asphalt, gravel and bark are photographs from [Poly Haven](https://polyhaven.com)
 under CC0, which asks for no credit: fine_grained_wood, wood_peeling_paint_weathered, ceramic_roof_01, red_brick_03,
-granular_concrete, white_plaster_rough_01, worn_asphalt, gravel_floor_02, bark_brown_02 and pine_bark. They are not from
+granular_concrete, white_plaster_rough_01, worn_asphalt, gravel_floor_02, bark_brown_02, pine_bark and
+sparse_grass. They are not from
 Borre. Only the structure is used; the colours are those of the houses. The originals (1K, `diff` and `nor_gl`) are in
 `research/01_fritt_public-domain/polyhaven_cc0`, which is not in git.
+
+## Sounds
+
+The train is described under "Landscape, park and railway". The other recordings are from [Freesound](https://freesound.org)
+under CC0, which asks for no credit. None of them is from Borre.
+
+| Sound | Recording |
+| --- | --- |
+| Church bell | 321628, extrafonia: a single bell in Pretoro, Italy. No recording of the bells in Borre was found |
+| Birds | 687148, eternalframe: a forest at Dælivann near Oslo in early spring |
+| Wind | 817192, craigsmith: strong wind through trees |
+| Steps | asphalt 637556 (kyles), stone 784301 (SecureSubset), gravel 556002 (Nox_Sound), grass 764531 (ChloePieterse) |
+
+The originals are the previews at Freesound, in `research/01_fritt_public-domain/freesound_cc0`, which is not in git.
 
 ## Church
 
@@ -49,12 +64,20 @@ Borre. Only the structure is used; the colours are those of the houses. The orig
 - About 400 farm houses stand on footprints from today's map, where the photo of 1964 shows a roof and a shadow.
 - The breakwater follows the photo of 1964. That it was there in 1960 is local knowledge.
 - The cutting of today's road at the level crossing has been filled in.
+- The saloon of the coaches follows photos of wooden local coaches at DigitaltMuseum (Norsk Jernbanemuseum): litra Co4c
+  in 1951 (JMF017308) and 1954 (JMF017303). The photos are only looked at, not used. They are black and white, so the
+  colours are assumed, and so is that such coaches ran on the Horten line.
+- The whistle and the rolling train are from "EL1 2001 Norsk MuseumsTog", filmed at Bryn and published in 2008.
+  Copyright (c) NjkJarle [https://www.youtube.com/watch?v=DJonIXu1KD0]. Used by agreement with the owner, who must be
+  credited. The whistle is heard after the train has passed, so that it belongs to the El 1 is likely, not certain.
+- The whistle follows NSB's safety rules (Trykk 401, § 310, https://jernbane.net/norge/Trykk401/401_VI.html; edition
+  unknown): one long blast before a crossing and a station. The short blast when leaving for Skoppum is a choice.
 - The train follows an invented timetable, not a real one. `railway/moving-train.js` moves its boxes in the register.
 
 ## Assumed life and wear
 
 Nothing here has a source: where cows and horses grazed, which chimneys smoke, where washing, bicycles, woodpiles,
-mailboxes and milk cans stood, which cars drove by, and how worn each house was. The bell is a synthetic imitation, and
+mailboxes and milk cans stood, which cars drove by, and how worn each house was. The bell is a recording of another bell, and
 that it strikes the hours is assumed. The panel "Hva er ekte?" says so to the visitor.
 
 ## Time of day

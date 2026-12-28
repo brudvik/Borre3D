@@ -10,9 +10,6 @@ export const HORIZON = new THREE.Color(0.89, 0.815, 0.735);
 
 /** Uniforms shared by all patched materials. */
 export const sharedUniforms = {
-  roadMaskNear: { value: null },
-  roadMaskPark: { value: null },
-
   uTime: { value: 0 },
   /** How far the wind has moved the clouds, in the scale of the noise. */
   uCloudDrift: { value: new THREE.Vector2() },

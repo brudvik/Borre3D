@@ -59,8 +59,8 @@ def _covers(grid, x, y, margin):
             & (y < grid["y0"] - margin) & (y > grid["y0"] - (grid["ny"] - 1) * grid["d"] + margin))
 
 
-def join_seams(grid, neighbours):
-    """Let the outermost 12 m of a grid meet the heights of its neighbours."""
+def join_seams(grid, neighbours, keep=()):
+    """Let the outermost 12 m of a grid meet the heights of its neighbours, but not in the areas to keep."""
     own = _heights(grid)
     x, y = _positions(grid)
     wanted = own.copy()
@@ -70,4 +70,6 @@ def join_seams(grid, neighbours):
     border = smooth_step(np.clip(1 - distance / SEAM_WIDTH, 0, 1))
     # A large difference is a real edge in the terrain, such as a quay.
     wanted = np.where(np.abs(wanted - own) > 2.5, own, wanted)
+    for west, south, east, north in keep:
+        wanted = np.where((x >= west) & (x <= east) & (y >= south) & (y <= north), own, wanted)
     grid["h"] = pack_heights(own * (1 - border) + wanted * border)

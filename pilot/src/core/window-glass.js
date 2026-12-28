@@ -1,7 +1,32 @@
 /**
- * @file Window glass: some rooms are lit, some are dim, the rest reflect the sky.
+ * @file Window glass: in some rooms the lamp is on, in some it is dim, and the rest are dark.
  */
-import { canvasTexture, linearColour, paint, standardMaterial } from './materials.js';
+import { BARE_GLASS_OPTIONS, coachGlassOptions } from '../shading/coach-interior.js';
+import { GLASS_OPTIONS } from '../shading/glass.js';
+import { patchMaterial } from '../shading/patch-material.js';
+import { linearColour } from './materials.js';
+
+/**
+ * Glass in front of a room.
+ *
+ * @param {number} lamp - strength of the lamp in the room
+ * @param {Object} [options] - what is behind the glass, for patchMaterial
+ */
+function makeGlass(lamp, options = GLASS_OPTIONS) {
+  const material = patchMaterial(
+    new THREE.MeshStandardMaterial({
+      color: linearColour('#101417'),
+      roughness: 0.05,
+      metalness: 0,
+      envMapIntensity: 1.5,
+      emissive: new THREE.Color(1, 1, 1),
+      emissiveIntensity: lamp,
+    }),
+    options,
+  );
+  material.userData.isGlass = 1;
+  return material;
+}
 
 /** The kinds of window glass, made on first use. */
 export let windowMaterials = null;
@@ -16,54 +41,30 @@ let windowCount = 0;
  */
 export function windowMaterial(alwaysLit) {
   if (!windowMaterials) {
-    const insideNear = (k) =>
-      canvasTexture(64, 96, (c, w, h) => {
-        const g = c.createLinearGradient(0, 0, 0, h);
-        g.addColorStop(0, '#e9b469');
-        g.addColorStop(0.45, '#ffdb96');
-        g.addColorStop(1, '#c98a48');
-        c.fillStyle = g;
-        c.fillRect(0, 0, w, h);
-        c.fillStyle = 'rgba(120,66,24,.5)';
-        for (const [a, b] of [
-          [0, 9 + k * 3],
-          [w - 9 - k * 3, 9 + k * 3],
-        ])
-          c.fillRect(a, 0, b, h);
-        c.fillStyle = 'rgba(255,244,214,.5)';
-        c.fillRect(0, 0, w, 10 + k * 6);
-        if (k) {
-          c.fillStyle = 'rgba(70,38,16,.55)';
-          c.fillRect(20, h - 26, 7, 26);
-          c.beginPath();
-          c.arc(24, h - 34, 11, 0, 7);
-          c.fill();
-        }
-      });
-    const G = (e, k) => {
-      const m = standardMaterial({
-        color: linearColour('#4f5a60'),
-        roughness: 0.1,
-        metalness: 0.4,
-        envMapIntensity: e > 1 ? 0.45 : 0.9,
-        emissive: linearColour('#ffb765'),
-        emissiveIntensity: e,
-        emissiveMap: insideNear(k),
-      });
-      m.userData.isGlass = 1;
-      return m;
-    };
-    const orbitDistance = paint('#5f707a', { roughness: 0.08, metalness: 0.55, envMapIntensity: 1.1 });
+    const dark = makeGlass(0.02);
+    const [bright, medium] = [makeGlass(1.7), makeGlass(1.25)];
     windowMaterials = [
-      G(1.7, 1),
-      G(1.25, 0),
-      orbitDistance,
-      G(0.6, 1),
-      G(1.7, 0),
-      orbitDistance,
-      G(1.25, 1),
-      G(0.35, 0),
+      bright,
+      medium,
+      dark,
+      makeGlass(0.6),
+      makeGlass(1.7),
+      dark,
+      makeGlass(1.25),
+      makeGlass(0.35),
     ];
   }
   return windowMaterials[alwaysLit ? 1 : (windowCount++ * 5 + (windowCount >> 3)) % 8];
 }
+
+/**
+ * Glass in the side of a coach, with the benches of the saloon behind it.
+ *
+ * @param {number} pitch - metres from one pair of windows to the next
+ * @param {number} end - metres from the middle of the coach to the end wall of the saloon
+ * @param {number} sill - height of the lower edge of the windows
+ */
+export const coachGlass = (pitch, end, sill) => makeGlass(1.1, coachGlassOptions(pitch, end, sill));
+
+/** Glass in cabs, vestibules and the guard's van: nobody has curtains or potted plants there. */
+export const bareGlass = () => makeGlass(0.5, BARE_GLASS_OPTIONS);

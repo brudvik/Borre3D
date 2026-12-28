@@ -15,6 +15,12 @@ const CLEARANCE = 2.1;
 /** Distance from the middle of the car to where it should stop before an obstacle. */
 const STOP_BEFORE = 5.6;
 
+/** The hardest braking, in metres per second squared. A driver who would need more than this goes on. */
+const HARD_BRAKING = 6;
+
+/** Nobody overtakes the queue when closed barriers are this near, in metres. */
+const QUEUE = 60;
+
 /** Seconds a driver waits for another car before driving on, so that two never wait for each other. */
 const PATIENCE = 5;
 
@@ -43,13 +49,18 @@ export function clearAhead(car, obstacles, reach) {
  * @param {number[][]} people - where people stand
  * @param {number[][]} otherCars - where the other cars are
  * @param {number} dt - time step in seconds
+ * @param {number} [barrier] - where on the route to wait for closed barriers, or Infinity when they are open
  */
-export function drive(car, people, otherCars, dt) {
+export function drive(car, people, otherCars, dt, barrier = Infinity) {
+  const left = barrier - car.distance;
+  // a car that has passed the line, or cannot stop before it, clears the crossing
+  const closed = left > -0.5 && (car.speed * car.speed) / (2 * HARD_BRAKING) <= Math.max(0, left) + 0.5;
+  const queueing = closed && left < QUEUE;
   const reach = 9 + (car.speed * car.speed) / (2 * CAR_BRAKING) + car.speed * 0.6;
-  const ignoreCars = car.waited > PATIENCE + car.number;
+  const ignoreCars = !queueing && car.waited > PATIENCE + car.number;
   const person = clearAhead(car, people, reach);
   const vehicle = ignoreCars ? Infinity : clearAhead(car, otherCars, reach);
-  const free = Math.max(0, Math.min(person, vehicle) - STOP_BEFORE);
+  const free = Math.max(0, Math.min(Math.min(person, vehicle) - STOP_BEFORE, closed ? left : Infinity));
   const allowed = Math.min(
     car.route.speeds[Math.floor(car.distance)] ?? 0,
     Math.sqrt(2 * CAR_BRAKING * free),
@@ -58,7 +69,7 @@ export function drive(car, people, otherCars, dt) {
   else car.speed = Math.min(allowed, car.speed + CAR_ACCELERATION * dt);
   if (car.speed < 0.05 && free == 0) car.speed = 0;
   if (ignoreCars && car.speed > 4) car.waited = 0;
-  else if (car.speed < 0.3 && vehicle < person) car.waited += dt;
+  else if (car.speed < 0.3 && vehicle < person && !queueing) car.waited += dt;
   car.distance += car.speed * dt;
   [car.x, car.y] = pointOnRoute(car.route, car.distance);
 }

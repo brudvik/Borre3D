@@ -46,6 +46,12 @@ Photographed surfaces from Poly Haven, packed by `python -m pipeline surfaces`. 
 in `flakes.jpg` it is where the paint has come off), and green and blue are the slope to the right and upwards. The order
 of the layers is given in `tools/build.mjs`, and used in `shading/photo-surface.js`.
 
+## sounds/
+
+The whistle and the rolling train come from `python -m pipeline train-sound`, and the rest from `nature-sound`.
+`train-rolling`, `wind` and `birds` are loops. The `steps-` files hold several steps, one in each half second. The
+sources and the credit are in `SOURCES.md`.
+
 ## scene.json
 
 Terrain grids (`nearTerrain`, `farTerrain`, `parkTerrain`, `wideTerrain`) have the north-west corner `x0`, `y0`, the

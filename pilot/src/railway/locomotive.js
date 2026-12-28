@@ -3,13 +3,13 @@
  */
 import { createBuilder } from '../core/builder.js';
 import { canvasTexture, linearColour, paint, standardMaterial } from '../core/materials.js';
-import { windowMaterial } from '../core/window-glass.js';
 import { arch, extrudeProfile } from './vehicle-parts.js';
 
 /**
- * Builds the locomotive, class El 1.
+ * Builds the locomotive, class El 1. It never turns, so it has lamps at both ends.
  *
- * @param {Object} parts - measurements and materials of the building this belongs to
+ * @param {Object} parts - measurements and materials of the vehicle
+ * @returns {function(number): void} lights the lamps in front: 1 for the end towards Horten, and -1 for the other
  */
 export function buildLocomotive({
   group,
@@ -19,13 +19,17 @@ export function buildLocomotive({
   darkSteel,
   addBuffers,
   insulatorMat,
+  cabGlass,
 }) {
   const build = createBuilder(0, 0, 0, 0),
     gr = paint('#5b5f45', { roughness: 0.55, side: 2 }),
     gt = paint('#3f3e38'),
     mk = paint('#33362a'),
     brassMat = paint('#b79a58', { metalness: 0.6, roughness: 0.4 }),
-    halfBody = 1.32;
+    halfBody = 1.32,
+    lampMaterial = () =>
+      standardMaterial({ color: linearColour('#f4ecd2'), emissive: linearColour('#ffe2a8') }),
+    lamps = { 1: lampMaterial(), [-1]: lampMaterial() };
   for (const e of [-1, 1]) {
     for (const X of [2.35, 5]) addWheels(build, e * X, 0.72);
     build.box(4.2, 0.34, 1.4, blackMat, e * 3.67, 0.62, 0);
@@ -70,7 +74,7 @@ export function buildLocomotive({
     }
     for (const q of [-0.78, 0, 0.78]) {
       build.box(0.05, 0.52, 0.56, gr, e * 3.17, 3.05, q);
-      build.box(0.05, 0.42, 0.46, q ? windowMaterial() : paint('#1b2024'), e * 3.19, 3.1, q);
+      build.box(0.05, 0.42, 0.46, q ? cabGlass : paint('#1b2024'), e * 3.19, 3.1, q);
     }
     for (const q of [-0.85, 0.85]) {
       build.add(
@@ -85,7 +89,7 @@ export function buildLocomotive({
       );
       build.add(
         new THREE.CylinderGeometry(0.12, 0.12, 0.03, 14),
-        paint('#f4ecd2', { emissive: linearColour('#ffe2a8'), emissiveIntensity: e > 0 ? 1.6 : 0 }),
+        lamps[e],
         e * 6.21,
         1.72,
         q,
@@ -106,7 +110,7 @@ export function buildLocomotive({
     );
     build.add(
       new THREE.CylinderGeometry(0.14, 0.14, 0.03, 14),
-      paint('#f4ecd2', { emissive: linearColour('#ffe2a8'), emissiveIntensity: e > 0 ? 1.6 : 0 }),
+      lamps[e],
       e * 3.44,
       4.02,
       0,
@@ -122,7 +126,7 @@ export function buildLocomotive({
     }
     for (const q of [-1, 1]) {
       build.box(0.72, 1.85, 0.03, paint('#535740'), e * 2.65, 1.68, q * (halfBody + 0.005));
-      build.box(0.5, 0.6, 0.03, windowMaterial(), e * 2.65, 2.78, q * (halfBody + 0.02));
+      build.box(0.5, 0.6, 0.03, cabGlass, e * 2.65, 2.78, q * (halfBody + 0.02));
       build.box(0.05, 0.9, 0.05, metalMat, e * 2.2, 1.7, q * (halfBody + 0.06));
       for (const i of [0, 1]) build.box(0.5, 0.04, 0.22, blackMat, e * 2.65, 0.75 + i * 0.42, q * 1.25);
       build.add(
@@ -191,4 +195,7 @@ export function buildLocomotive({
     for (const q of [-0.6, 0.6]) build.box(0.12, 0.16, 0.12, insulatorMat, X, 3.9, q);
   build.box(0.9, 0.22, 0.8, gt, 2.1, 3.92, 0);
   build.finish(group);
+  return (front) => {
+    for (const e of [-1, 1]) lamps[e].emissiveIntensity = e == front ? 1.6 : 0;
+  };
 }

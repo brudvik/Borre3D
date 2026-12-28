@@ -1,5 +1,5 @@
 """The centre lines of the two paved roads, for the cars that drive in the model."""
-from .files import write_json
+from .files import read_config, write_json
 from .paths import DATA
 from .roads import road_line
 
@@ -18,4 +18,7 @@ def _smooth_line(name):
 
 def run():
     """Write data/roads.json."""
-    write_json(DATA / "roads.json", {"raveien": _smooth_line("mainRoad"), "sandeveien": _smooth_line("westRoad")})
+    west = read_config("west")
+    onward = [point for point in west["road"] + west["stationRoad"][1:] if point[0] < -506]
+    write_json(DATA / "roads.json", {"raveien": _smooth_line("mainRoad"),
+                                     "sandeveien": onward[::-1] + _smooth_line("westRoad")})

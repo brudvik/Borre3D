@@ -12,6 +12,21 @@ import { RAILWAY } from './alignment.js';
 const OPEN_ANGLE = 1.33;
 
 /**
+ * Lays planks between and beside the rails, where a road crosses.
+ *
+ * @param {number} s - distance along the line in metres
+ * @param {number} width - width of the road in metres
+ */
+export function layPlanks(s, width) {
+  const [x, y, z, r] = RAILWAY.at(s);
+  const planks = paint('#5c4d40');
+  for (const v of [-1.25, -0.5, -0.25, 0, 0.25, 0.5, 1.25]) {
+    const [east, north] = [x - Math.sin(r) * v, y + Math.cos(r) * v];
+    addBox(east, north, z + 0.2, width, 0.165, v * v > 1 ? 0.55 : 0.23, r, planks, false);
+  }
+}
+
+/**
  * The level crossing on Raveien: planks between the rails, and barriers (recalled by Cathrine Holt,
  * Borreminne 2018; the design is assumed).
  *
@@ -21,21 +36,7 @@ const OPEN_ANGLE = 1.33;
  * @returns {function(number): void} moves the barriers: 0 is open and 1 is closed
  */
 export function buildLevelCrossing(roadX, roadAngle, roadY) {
-  const s = RAILWAY.distanceAtX(roadX),
-    [x, y, z, r] = RAILWAY.at(s),
-    planks = paint('#5c4d40');
-  for (const v of [-1.25, -0.5, -0.25, 0, 0.25, 0.5, 1.25])
-    addBox(
-      x - Math.sin(r) * v,
-      y + Math.cos(r) * v,
-      z + 0.2,
-      7.6,
-      0.165,
-      v * v > 1 ? 0.55 : 0.23,
-      r,
-      planks,
-      false,
-    );
+  layPlanks(RAILWAY.distanceAtX(roadX), 7.6);
   const stripes = canvasTexture(512, 32, (c, w, h) => {
       for (let i = 0; i < 10; i++) {
         c.fillStyle = i % 2 ? '#e9e6dc' : '#a5372c';

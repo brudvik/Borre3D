@@ -1,42 +1,23 @@
 /**
- * @file Tests what moves by itself: the timetable, the cars, and when the church bell strikes.
+ * @file Tests what moves by itself: the cars, the clocks, and when the church bell strikes.
  */
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
-import { createTimetable, crossingIsClosed, stepTrain } from '../../src/railway/timetable.js';
+import { norwegianTime } from '../../src/core/norwegian-time.js';
+import { secondsBetween } from '../../src/railway/timetable.js';
 import { strokesBetween } from '../../src/sound/bell-hours.js';
 import { drive } from '../../src/traffic/driver.js';
-import { createRoutes, pointOnRoute } from '../../src/traffic/routes.js';
+import { barrierStop, createRoutes, pointOnRoute } from '../../src/traffic/routes.js';
 
-const LINE = { stop: 3000, length: 53, end: 4600, crossing: 3100 };
-const roads = JSON.parse(readFileSync(new URL('../../data/roads.json', import.meta.url), 'utf8'));
+const data = (name) => JSON.parse(readFileSync(new URL(`../../data/${name}.json`, import.meta.url), 'utf8'));
+const roads = data('roads');
+const { northRoad } = data('scene');
 
-test('the train leaves, comes back from the other side, and stops at the same platform', () => {
-  const train = createTimetable(LINE);
-  const stops = [];
-  let before = train.phase;
-  for (let t = 0; t < 1200; t += 0.05) {
-    stepTrain(train, 0.05);
-    if (train.phase == 'stopped' && before != 'stopped') stops.push([train.direction, train.front]);
-    before = train.phase;
-  }
-  assert.ok(stops.length >= 2, `only ${stops.length} stops`);
-  assert.deepEqual(stops[0], [-1, 3000 - 53 + 6.5]);
-  assert.deepEqual(stops[1], [1, 3000]);
-});
-
-test('the barriers are down whenever the train is on the road, and open when it has gone', () => {
-  const train = createTimetable(LINE);
-  let closed = 0;
-  for (let t = 0; t < 1200; t += 0.05) {
-    stepTrain(train, 0.05);
-    const ends = [train.front + 6.5 * train.direction, train.front - 53 * train.direction];
-    const onRoad = Math.min(...ends) < 3100 && Math.max(...ends) > 3100 && train.phase != 'away';
-    if (onRoad) assert.ok(crossingIsClosed(train), `open at ${train.front.toFixed(0)}`);
-    if (crossingIsClosed(train)) closed += 0.05;
-  }
-  assert.ok(closed > 20 && closed < 300, `closed for ${closed.toFixed(0)} s of 1200`);
+test('the time in between two clocks goes past midnight', () => {
+  assert.equal(secondsBetween(86000, 400), 800);
+  assert.equal(secondsBetween(400, 86000), -800);
+  assert.ok(norwegianTime() >= 0 && norwegianTime() < 86400);
 });
 
 test('the bell strikes when the clock passes an hour, and only forwards', () => {
@@ -55,7 +36,7 @@ test('the bell strikes when the clock passes an hour, and only forwards', () => 
 });
 
 test('the lanes are smooth, and cars that meet have room', () => {
-  const routes = createRoutes(roads);
+  const routes = createRoutes(roads, northRoad);
   for (const { points, speeds } of routes) {
     assert.equal(points.length, speeds.length);
     for (let i = 4; i < points.length; i++) {
@@ -76,7 +57,7 @@ test('the lanes are smooth, and cars that meet have room', () => {
 });
 
 test('a car stops for people, and drives on when they have gone', () => {
-  const [route] = createRoutes(roads);
+  const [route] = createRoutes(roads, northRoad);
   const car = { route, distance: 200, speed: 9, waited: 0, number: 0 };
   [car.x, car.y] = pointOnRoute(route, 200);
   const person = pointOnRoute(route, 260);
@@ -87,8 +68,59 @@ test('a car stops for people, and drives on when they have gone', () => {
   assert.ok(car.distance > 280, 'it drives on');
 });
 
+test('cars wait in line before closed barriers, and drive on when they open', () => {
+  const crossing = createRoutes(roads, northRoad).filter((route) => barrierStop(route) < Infinity);
+  assert.ok(crossing.length >= 2, `${crossing.length} routes cross the railway`);
+  for (const route of crossing) {
+    const line = barrierStop(route);
+    const cars = [40, 62].map((back, number) => {
+      const [x, y] = pointOnRoute(route, line - back);
+      return {
+        number,
+        route,
+        distance: line - back,
+        speed: route.speeds[Math.floor(line - back)],
+        waited: 0,
+        x,
+        y,
+      };
+    });
+    const run = (seconds, barrier) => {
+      for (let t = 0; t < seconds; t += 0.02)
+        for (const car of cars) {
+          const others = cars.filter((other) => other != car);
+          drive(
+            car,
+            [],
+            others.map(({ x, y }) => [x, y]),
+            0.02,
+            barrier,
+          );
+        }
+    };
+    run(60, line);
+    const [first, second] = cars;
+    assert.ok(
+      first.speed == 0 && Math.abs(first.distance - line) < 1,
+      `stops ${line - first.distance} m before`,
+    );
+    assert.ok(second.speed < 0.1 && first.distance - second.distance > 4.7, 'the next car waits behind it');
+    run(30, Infinity);
+    assert.ok(first.distance > line + 40 && second.distance > line + 20, 'both drive on');
+  }
+});
+
+test('a car that is too near to stop clears the crossing', () => {
+  const route = createRoutes(roads, northRoad).find((one) => barrierStop(one) < Infinity);
+  const line = barrierStop(route);
+  const [x, y] = pointOnRoute(route, line - 3);
+  const car = { number: 0, route, distance: line - 3, speed: 12, waited: 0, x, y };
+  for (let t = 0; t < 4; t += 0.02) drive(car, [], [], 0.02, line);
+  assert.ok(car.distance > line + 20, `stands ${car.distance - line} m past the line`);
+});
+
 test('five cars never crash, and never wait forever', () => {
-  const routes = createRoutes(roads);
+  const routes = createRoutes(roads, northRoad);
   const cars = Array.from({ length: 5 }, (_, number) => {
     const route = routes[number % 4];
     const distance = route.points.length * (0.12 + 0.17 * number);
@@ -97,7 +129,7 @@ test('five cars never crash, and never wait forever', () => {
   });
   let laps = 0;
   let nearest = Infinity;
-  for (let t = 0; t < 1500; t += 0.05)
+  for (let t = 0; t < 2400; t += 0.05)
     for (const car of cars) {
       const others = cars.filter((other) => other != car);
       drive(

@@ -2,34 +2,111 @@
  * @file Grass that follows the visitor.
  */
 import { SCENE } from '../core/helpers.js';
-import { canvasTexture, foliageMaterial, imageTexture } from '../core/materials.js';
+import { canvasTexture, foliageMaterial } from '../core/materials.js';
 import { addMesh } from '../core/meshes.js';
 import { random, randomBetween } from '../core/random.js';
 import { isMobile } from '../core/stage.js';
-import { glslFloat } from '../core/terrain.js';
+import { state } from '../core/state.js';
+import { insideNear, insidePark, westTile } from '../core/terrain.js';
+import { gridArea } from './terrain-mesh.js';
+
+/** An area with nothing in it. */
+const NOWHERE = new THREE.Vector4(1e6, 1e6, 1, 1);
+
+/**
+ * What a carpet needs to know about the ground.
+ *
+ * @param {Object} grid - terrain grid
+ * @param {THREE.Texture} picture - picture of the ground
+ */
+export function grassGround(grid, picture) {
+  const heights = new THREE.DataTexture(
+    Float32Array.from(grid.H, (v) => v / 100),
+    grid.nx,
+    grid.ny,
+    THREE.RedFormat,
+    THREE.FloatType,
+  );
+  heights.needsUpdate = true;
+  return { heights, picture, area: gridArea(grid), size: new THREE.Vector3(grid.nx, grid.ny, grid.d) };
+}
+
+/**
+ * Lays a carpet on another ground.
+ *
+ * @param {THREE.Mesh} carpet - from createGrass
+ * @param {Object} ground - from grassGround
+ * @param {THREE.Vector4} [without] - an area where another carpet lies
+ */
+function layCarpet(carpet, ground, without = NOWHERE) {
+  const { heightMap, groundMap, area, size, bare } = carpet.material.userData.u;
+  heightMap.value = ground.heights;
+  groundMap.value = ground.picture;
+  area.value = ground.area;
+  size.value = ground.size;
+  bare.value = without;
+}
+
+/** The ground of the tiles on the way to Skoppum. */
+let westGrounds = [];
+
+/**
+ * Lays the carpets: the village, Borreparken, and two that move from tile to tile on the way to Skoppum.
+ *
+ * @param {Object} village - from grassGround
+ * @param {Object} park - from grassGround
+ * @param {Object[]} west - from grassGround, with the tile
+ */
+export function layGrass(village, park, west) {
+  westGrounds = west;
+  let seed;
+  state.grassFields = [village, park, west[0], west[1]].map((ground, i) => {
+    const carpet = createGrass(i > 0);
+    layCarpet(carpet, ground, i ? village.area : NOWHERE);
+    if (i == 1) seed = state.randomSeed;
+    return carpet;
+  });
+  // what is built after this looks the same, however many carpets there are
+  state.randomSeed = seed;
+}
+
+/**
+ * Shows the carpets where the visitor is.
+ *
+ * @param {boolean} isLow - false when the visitor is too high up to see grass
+ */
+export function showGrass(isLow) {
+  const [village, park, ...moving] = state.grassFields;
+  const { x, y } = state;
+  village.visible = isLow && insideNear(x, y, -28);
+  park.visible = isLow && insidePark(x, y, -28);
+  const here = isLow && westTile(x, y, -28, true) ? westGrounds : [];
+  const tile = westTile(x, y, 0, true);
+  const current = here.find((ground) => ground.tile == tile);
+  const near = SCENE.westTiles.filter((other) => !other.fine && other != tile);
+  const next = here.find(
+    (ground) =>
+      near.includes(ground.tile) &&
+      x > ground.area.x - 28 &&
+      x < ground.area.x + ground.area.z + 28 &&
+      y < ground.area.y + 28 &&
+      y > ground.area.y - ground.area.w - 28,
+  );
+  // the second carpet stops where the first one, or the one in the village, begins
+  const villageArea = gridArea(SCENE.nearTerrain);
+  [current, next].forEach((ground, i) => {
+    moving[i].visible = !!ground;
+    if (ground) layCarpet(moving[i], ground, i && current ? current.area : villageArea);
+  });
+}
 
 /**
  * Grass: a carpet that follows the visitor, coloured and lifted by the ground below.
  *
- * @param {Object} grid - terrain grid
- * @param {HTMLImageElement} groundImage - picture of the ground
- * @param {boolean} isPark - true for the park, false for the village
+ * @param {boolean} isOpen - true outside the village, where there are no contact shadows
  */
-export function createGrass(grid, groundImage, isPark) {
-  // the park carpet stops where the detailed terrain of the village begins
-  const near = SCENE.nearTerrain,
-    outsideVillage = isPark
-      ? `* (1. - step(${glslFloat(near.x0)}, q.x) * step(q.x, ${glslFloat(near.x0 + (near.nx - 1) * near.d)})
-      * step(q.y, ${glslFloat(-(near.y0 - (near.ny - 1) * near.d))}))`
-      : '';
-  const [NEAR_X, NEAR_Y, NEAR_WIDTH, NEAR_DEPTH, D] = [
-      grid.x0,
-      grid.y0,
-      (grid.nx - 1) * grid.d,
-      (grid.ny - 1) * grid.d,
-      grid.d,
-    ],
-    REACH = isMobile ? 17 : 27,
+function createGrass(isOpen) {
+  const REACH = isMobile ? 17 : 27,
     N = isMobile ? 15000 : 62000,
     g = new THREE.InstancedBufferGeometry(),
     p = [],
@@ -58,14 +135,6 @@ export function createGrass(grid, groundImage, isPark) {
   for (let i = 0; i < N * 4; i++) f[i] = random();
   g.setAttribute('seed', new THREE.InstancedBufferAttribute(f, 4));
   g.instanceCount = N;
-  const ht = new THREE.DataTexture(
-    Float32Array.from(grid.H, (v) => v / 100),
-    grid.nx,
-    grid.ny,
-    THREE.RedFormat,
-    THREE.FloatType,
-  );
-  ht.needsUpdate = true;
   const gt = canvasTexture(128, 128, (x, w, h) => {
     x.fillStyle = '#000';
     x.fillRect(0, 0, w, h);
@@ -87,20 +156,21 @@ export function createGrass(grid, groundImage, isPark) {
     {
       extraUniforms: 1,
       translucent: 1,
-      park: isPark,
+      open: isOpen,
       vertexHead: `
   attribute vec4 seed;
   uniform sampler2D heightMap;
   uniform sampler2D groundMap;
   uniform sampler2D contactMap;
+  uniform sampler2D noiseMap;
   uniform vec3 uCamera;
+  uniform vec4 area, bare;
+  uniform vec3 size;
   varying vec3 vGrass;
   float heightAt(vec2 q) {
     vec2 i = floor(q), f = q - i;
-    float a = texture2D(heightMap, (i + .5) / vec2(${glslFloat(grid.nx)}, ${glslFloat(grid.ny)})).r, b =
-      texture2D(heightMap, (i + vec2(1.5, .5)) / vec2(${glslFloat(grid.nx)}, ${glslFloat(grid.ny)})).r, c =
-      texture2D(heightMap, (i + vec2(.5, 1.5)) / vec2(${glslFloat(grid.nx)}, ${glslFloat(grid.ny)})).r, d =
-      texture2D(heightMap, (i + 1.5) / vec2(${glslFloat(grid.nx)}, ${glslFloat(grid.ny)})).r;
+    float a = texture2D(heightMap, (i + .5) / size.xy).r, b = texture2D(heightMap, (i + vec2(1.5, .5)) / size.xy).r,
+      c = texture2D(heightMap, (i + vec2(.5, 1.5)) / size.xy).r, d = texture2D(heightMap, (i + 1.5) / size.xy).r;
     return mix(mix(a, b, f.x), mix(c, d, f.x), f.y);
   }
 `,
@@ -110,19 +180,22 @@ export function createGrass(grid, groundImage, isPark) {
     vec2 q = mod(seed.xy * S0 - uCamera.xz + S0 * .5, S0) - S0 * .5;
     float d = length(q);
     q += uCamera.xz;
-    vec2 uv2 = vec2((q.x - (${glslFloat(NEAR_X)})) / ${glslFloat(NEAR_WIDTH)},
-      (${glslFloat(NEAR_DEPTH - NEAR_Y)} - q.y) / ${glslFloat(NEAR_DEPTH)});
+    vec2 uv2 = vec2(q.x - area.x, area.w - area.y - q.y) / area.zw;
+    vec2 away = vec2(q.x - bare.x, q.y + bare.y);
     vec3 k = pow(texture2D(groundMap, uv2).rgb, vec3(2.2));
-    float gr = smoothstep(.006, .035, k.g - max(k.r, k.b)) * ${isPark ? '1.' : 'step(.55,texture2D(contactMap,uv2).r)'};
-    gr *= step(0., uv2.x) * step(uv2.x, 1.) * step(0., uv2.y) * step(uv2.y, 1.) ${outsideVillage};
+    float gr = smoothstep(.006, .035, k.g - max(k.r, k.b)) * ${isOpen ? '1.' : 'step(.55,texture2D(contactMap,uv2).r)'};
+    gr *= step(0., uv2.x) * step(uv2.x, 1.) * step(0., uv2.y) * step(uv2.y, 1.);
+    gr *= 1. - step(0., away.x) * step(away.x, bare.z) * step(0., away.y) * step(away.y, bare.w);
     float st = gr * (1. - smoothstep(S0 * .34, S0 * .5, d)) * mix(.5, 1.25, seed.z), v = seed.w * 6.283;
+    // long and short patches, and long grass along the walls where the scythe does not reach
+    st *= mix(.62, 1.45, smoothstep(.3, .8, texture2D(noiseMap, q * .021).r));
+    ${isOpen ? '' : 'float close = 1. - texture2D(contactMap, uv2).r;\n    st *= 1. + .8 * smoothstep(.06, .3, close);'}
     vec3 b =
       vec3(position.x * cos(v) - position.z * sin(v), position.y, position.x * sin(v) + position.z
       * cos(v)) * vec3(.34, .24, .34) * st;
     float vi = sin(uTime * 1.7 + q.x * .35 + q.y * .2) * .5 + sin(uTime * 3.3 + q.x * 1.3) * .25;
     b.x += vi * .07 * position.y * st;
-    transformed = vec3(q.x, heightAt(vec2((q.x - (${glslFloat(NEAR_X)})) / ${glslFloat(D)},
-      (${glslFloat(NEAR_Y)} + q.y) / ${glslFloat(D)})) - .02, q.y) + b;
+    transformed = vec3(q.x, heightAt(vec2(q.x - area.x, area.y + q.y) / size.z) - .02, q.y) + b;
     vGrass = k * vec3(.98, 1.2, .74) * mix(.62, 1.75, position.y) * mix(.85, 1.2, seed.z);
     if (seed.z > .985 && position.y > .5) vGrass = vec3(.75, .55, .05);
   }
@@ -131,7 +204,8 @@ export function createGrass(grid, groundImage, isPark) {
       mapCode: 'diffuseColor.rgb=vGrass;',
     },
   );
-  m.userData.u = { heightMap: { value: ht }, groundMap: { value: imageTexture(groundImage) } };
+  const names = ['heightMap', 'groundMap', 'area', 'size', 'bare'];
+  m.userData.u = Object.fromEntries(names.map((name) => [name, { value: null }]));
   const o = addMesh(g, m, false);
   o.frustumCulled = false;
   return o;

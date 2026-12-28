@@ -1,5 +1,5 @@
 /**
- * @file Terrain heights: four grids of different resolution, looked up from the finest to the coarsest.
+ * @file Terrain heights: grids of different resolution, looked up from the finest to the coarsest.
  */
 import { SCENE } from './helpers.js';
 
@@ -15,7 +15,13 @@ function decodeHeights(base64) {
   return new Int16Array(u.buffer);
 }
 
-for (const g of [SCENE.nearTerrain, SCENE.farTerrain, SCENE.parkTerrain, SCENE.wideTerrain])
+for (const g of [
+  SCENE.nearTerrain,
+  SCENE.farTerrain,
+  SCENE.parkTerrain,
+  SCENE.wideTerrain,
+  ...SCENE.westTiles,
+])
   g.H = decodeHeights(g.h);
 
 /** West edge of the detailed terrain. */
@@ -29,15 +35,6 @@ export const NEAR_WIDTH = (SCENE.nearTerrain.nx - 1) * SCENE.nearTerrain.d;
 
 /** Depth of the detailed terrain in metres. */
 export const NEAR_DEPTH = (SCENE.nearTerrain.ny - 1) * SCENE.nearTerrain.d;
-
-/**
- * Writes a number as a GLSL float.
- *
- * @param {number} value - number
- */
-export function glslFloat(value) {
-  return value.toFixed(1);
-}
 
 /**
  * Height in metres at a point, interpolated between the four nearest grid points.
@@ -106,6 +103,47 @@ export function insidePark(x, y, margin = 0) {
 }
 
 /**
+ * The finest tile on the way to Skoppum that covers a point, or undefined.
+ *
+ * @param {number} x - metres east of the origin
+ * @param {number} y - metres north of the origin
+ * @param {number} [margin] - margin in metres; negative widens the area
+ * @param {boolean} [wholeTiles] - leave out the small, fine tiles at the bridges
+ */
+export function westTile(x, y, margin = 0, wholeTiles = false) {
+  return SCENE.westTiles.find(
+    (tile) =>
+      !(wholeTiles && tile.fine) &&
+      x >= tile.x0 + margin &&
+      x <= tile.x0 + (tile.nx - 1) * tile.d - margin &&
+      y <= tile.y0 - margin &&
+      y >= tile.y0 - (tile.ny - 1) * tile.d + margin,
+  );
+}
+
+/**
+ * Is the point where the visitor can walk: the village, Borreparken, or the way to Skoppum?
+ *
+ * @param {number} x - metres east of the origin
+ * @param {number} y - metres north of the origin
+ * @param {number} [margin] - margin in metres; negative widens the area
+ */
+export function insideDetailed(x, y, margin = 0) {
+  return insideNear(x, y, margin) || insidePark(x, y, margin) || !!westTile(x, y, margin);
+}
+
+/**
+ * Is there detailed terrain at the point and everywhere around it?
+ *
+ * @param {number} x - metres east of the origin
+ * @param {number} y - metres north of the origin
+ * @param {number} reach - metres around the point
+ */
+export function isCovered(x, y, reach) {
+  return [-reach, 0, reach].every((a) => [-reach, 0, reach].every((b) => insideDetailed(x + a, y + b)));
+}
+
+/**
  * Is the point inside the coarser terrain around the village?
  *
  * @param {number} x - metres east of the origin
@@ -128,11 +166,7 @@ export function insideFar(x, y, margin = 0) {
  * @param {number} y - metres north of the origin
  */
 export function groundHeight(x, y) {
-  return insideNear(x, y)
-    ? sampleGrid(SCENE.nearTerrain, x, y)
-    : insidePark(x, y)
-      ? sampleGrid(SCENE.parkTerrain, x, y)
-      : insideFar(x, y)
-        ? sampleGrid(SCENE.farTerrain, x, y)
-        : sampleGrid(SCENE.wideTerrain, x, y);
+  if (insideNear(x, y)) return sampleGrid(SCENE.nearTerrain, x, y);
+  if (insidePark(x, y)) return sampleGrid(SCENE.parkTerrain, x, y);
+  return sampleGrid(westTile(x, y) ?? (insideFar(x, y) ? SCENE.farTerrain : SCENE.wideTerrain), x, y);
 }

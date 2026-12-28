@@ -3,6 +3,7 @@
  */
 import { WEATHERING_GLSL } from './weathering.js';
 import { CLOUD_GLSL, PEBBLE_GLSL, RELIEF_GLSL, WET_GLSL } from './shader-chunks.js';
+import { GLASS_LIGHT_GLSL, GLASS_NORMAL_GLSL } from './glass.js';
 import { PHOTO_GLSL } from './photo-surface.js';
 import { sharedUniforms } from './uniforms.js';
 
@@ -101,7 +102,7 @@ export function patchMaterial(material, options = {}) {
       );
     if (options.mapCode)
       f = f.replace('#include <map_fragment>', '#include <map_fragment>\n' + options.mapCode);
-    if (material.isMeshStandardMaterial && (hasPhoto || options.water))
+    if (material.isMeshStandardMaterial && (hasPhoto || options.water || options.glass))
       f = f.replace(
         '#include <normal_fragment_maps>',
         `#include <normal_fragment_maps>
@@ -131,15 +132,18 @@ export function patchMaterial(material, options = {}) {
   vec3 ti =
     vec3(h0 - texture2D(noiseMap, q * .8 + vec2(.01, 0.)).g, 0., h0
     - texture2D(noiseMap, q * .8 + vec2(0., .01)).g) * mix(1., .45, gs) * ff;
+  ti += turfNormal * (1. - gs) * ff;
   ${options.detailed ? 'ti+=gravelNormal;' : ''}
   wetGround(diffuseColor.rgb, roughnessFactor, ti, vWorld, gs, kd2);
 `
-          : options.bark
-            ? `
+          : options.glass
+            ? GLASS_NORMAL_GLSL
+            : options.bark
+              ? `
   vec3 ti = barkSurface(diffuseColor.rgb, vWorld, nw, vUv, ${options.bark.map((v) => v.toFixed(2))});
   wetWall(diffuseColor.rgb, roughnessFactor, nw);
 `
-            : `
+              : `
   if (!gl_FrontFacing) nw = -nw;
   float kindOf = ${options.baked ? 'vBaked.x' : options.kind.toFixed(1)};
   vec3 ti = relief(kindOf, vWorld, nw, kd2, mk);
@@ -162,6 +166,7 @@ export function patchMaterial(material, options = {}) {
 `,
       );
 
+    if (options.glass) f = f.replace('#include <emissivemap_fragment>', GLASS_LIGHT_GLSL);
     if (options.translucent)
       f = f.replace(
         '#include <envmap_fragment>',

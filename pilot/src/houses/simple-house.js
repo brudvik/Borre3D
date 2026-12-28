@@ -1,0 +1,226 @@
+/**
+ * @file One simple house out in the landscape: walls, roof, windows and chimney as coloured polygons.
+ */
+
+/** Wall colours of barns and sheds, when nothing else is known. */
+const BARN_WALLS = ['#5f302c', '#66332f', '#5f4034'];
+
+/** Wall colours of houses, when nothing else is known. */
+const HOUSE_WALLS = ['#cfcdc4', '#cbc8bc', '#c9b98c', '#d2d0c8', '#c6c1ae', '#66332f', '#cfcdc4'];
+
+/** Dark glass. */
+const PANE = '#2f363b';
+
+/** White window frames. */
+const FRAME = '#dedcd2';
+
+/** How far the roof reaches outside the walls, in metres. */
+const OVERHANG = 0.4;
+
+/**
+ * Colour of a roof, from how light it is in the aerial photo of 1964.
+ *
+ * @param {number} brightness - 0 to 255
+ * @param {number} seed - number that belongs to the house
+ */
+function roofColour(brightness, seed) {
+  if (brightness > 150) return ['#8d8b84', '#7d5042'][seed % 2];
+  return brightness > 115 ? ['#7d5042', '#6d534a'][seed % 2] : '#6b6762';
+}
+
+/**
+ * Measures and colours of a house. What the data does not tell is assumed from its size.
+ *
+ * @param {Array} house - x, y, angle, length, width, roof brightness, and perhaps height, wall colour and roof
+ *   colour; the roof may also be `flat`
+ */
+export function describeHouse([x, y, , length, width, brightness, top, wall, roof]) {
+  const seed = [...String(x * 7 + y)].reduce((a, q) => (a * 31 + q.charCodeAt(0)) | 0, 3) >>> 0;
+  const area = length * width;
+  const isFlat = roof == 'flat';
+  const isOutbuilding = area < 62;
+  const isBarn = !isFlat && area > (top ? 260 : 190);
+  let eaves = isBarn ? 4.8 : isOutbuilding ? 2.4 : seed % 3 ? 3.4 : 5.2;
+  let ridge = eaves + (width / 2) * (isBarn ? 0.85 : 0.72);
+  if (top) {
+    ridge = top;
+    eaves = isFlat ? top : Math.max(2.2, top - (width / 2) * 0.78);
+  }
+  const plain = isBarn || (isOutbuilding && seed % 2) ? BARN_WALLS[seed % 3] : HOUSE_WALLS[seed % 7];
+  return {
+    isBarn,
+    isOutbuilding,
+    isFlat,
+    eaves,
+    ridge,
+    wall: wall ?? plain,
+    roof: isFlat ? '#8b8a85' : (roof ?? roofColour(brightness, seed)),
+  };
+}
+
+/**
+ * Draws the windows on the long walls and the gables, one or two storeys high.
+ *
+ * @param {Object} house - from describeHouse
+ * @param {number} length - length in metres
+ * @param {number} width - width in metres
+ * @param {function(string, ...number[][]): void} polygon - draws one polygon
+ * @param {function(number, number, number): number[]} at - a point: along, across and up
+ * @param {boolean} isNear - whether people can walk there, so that the windows need frames
+ */
+function drawWindows({ isBarn, isOutbuilding, isFlat, eaves }, length, width, polygon, at, isNear) {
+  const pane = (place, Y, w, h, e) => {
+    if (isNear && !isBarn)
+      polygon(
+        FRAME,
+        place(-w - 0.09, Y - 0.09, e * 0.03),
+        place(w + 0.09, Y - 0.09, e * 0.03),
+        place(w + 0.09, Y + h + 0.09, e * 0.03),
+        place(-w - 0.09, Y + h + 0.09, e * 0.03),
+      );
+    const colour = isBarn ? '#d8d3c4' : PANE;
+    for (const [a, b] of isNear && !isBarn
+      ? [
+          [-w, -0.03],
+          [0.03, w],
+        ]
+      : [[-w, w]])
+      polygon(
+        colour,
+        ...[a, b].map((u) => place(u, Y, e * 0.05)),
+        ...[b, a].map((u) => place(u, Y + h, e * 0.05)),
+      );
+  };
+  const count = Math.max(2, Math.round(length / (isBarn ? 6 : 3.2)));
+  const storeys = eaves > 5 && !isBarn ? [1, 3.7] : [1];
+  for (const e of [-1, 1]) {
+    for (const Y of storeys)
+      for (let i = 0; i < count; i++) {
+        const u = -length / 2 + ((i + 0.5) * length) / count;
+        pane(
+          (a, h, out) => at(u + a, (e * width) / 2 + out, h),
+          Y,
+          isBarn ? 0.4 : 0.55,
+          isBarn ? 0.9 : 1.2,
+          e,
+        );
+      }
+    if (isBarn || isOutbuilding || isFlat) continue;
+    const gables = eaves + 1.4 < eaves + (width / 2) * 0.78 ? [[0, eaves]] : [];
+    for (const [v, Y] of [[-width / 4, 1], [width / 4, 1], ...gables])
+      pane((a, h, out) => at((e * length) / 2 + out, v + a, h), Y, 0.5, 1.2, e);
+  }
+}
+
+/**
+ * Draws a door with a step on the long side towards the south or the east.
+ *
+ * @param {number} length - length in metres
+ * @param {number} width - width in metres
+ * @param {function(string, ...number[][]): void} polygon - draws one polygon
+ * @param {function(number, number, number): number[]} at - a point: along, across and up
+ */
+function drawDoor(length, width, polygon, at) {
+  const [d, u] = [-width / 2 - 0.06, -length * 0.06];
+  polygon(FRAME, at(u - 0.6, d, 0), at(u + 0.6, d, 0), at(u + 0.6, d, 2.2), at(u - 0.6, d, 2.2));
+  polygon(
+    '#5b4a36',
+    ...[-0.45, 0.45].map((a) => at(u + a, d - 0.02, 0)),
+    at(u + 0.45, d - 0.02, 2.05),
+    at(u - 0.45, d - 0.02, 2.05),
+  );
+}
+
+/**
+ * Draws one house.
+ *
+ * @param {Array} data - as in describeHouse
+ * @param {number} ground - height of the ground in metres
+ * @param {function(string, ...number[][]): void} polygon - draws one polygon
+ * @param {boolean} isNear - whether people can walk there
+ */
+export function drawHouse(data, ground, polygon, isNear) {
+  const [x, y, angle, length, width] = data;
+  const house = describeHouse(data);
+  const { isBarn, isOutbuilding, isFlat, eaves, ridge, wall, roof } = house;
+  const [cos, sin] = [Math.cos(angle), Math.sin(angle)];
+  const at = (a, b, h) => [x + cos * a - sin * b, ground + h, -(y + sin * a + cos * b)];
+  const [l, w] = [length / 2, width / 2];
+  for (const e of [-1, 1]) {
+    polygon(wall, at(-l, e * w, -1.6), at(l, e * w, -1.6), at(l, e * w, eaves), at(-l, e * w, eaves));
+    polygon(
+      wall,
+      at(e * l, -w, -1.6),
+      at(e * l, w, -1.6),
+      at(e * l, w, eaves),
+      at(e * l, 0, ridge),
+      at(e * l, -w, eaves),
+    );
+    if (isNear)
+      polygon(
+        '#77746c',
+        at(-l, e * (w + 0.04), -1.6),
+        at(l, e * (w + 0.04), -1.6),
+        at(l, e * (w + 0.04), 0.3),
+        at(-l, e * (w + 0.04), 0.3),
+      );
+  }
+  drawWindows(house, length, width, polygon, at, isNear);
+  if (isNear && !isBarn && !isOutbuilding) drawDoor(length, width, polygon, at);
+  const o = OVERHANG;
+  if (isFlat) {
+    polygon(
+      roof,
+      at(-l - o, -w - o, ridge),
+      at(l + o, -w - o, ridge),
+      at(l + o, w + o, ridge),
+      at(-l - o, w + o, ridge),
+    );
+    for (const e of [-1, 1]) {
+      const [a, b] = [e * (l + o), e * (w + o)];
+      polygon(
+        FRAME,
+        at(-l - o, b, ridge - 0.35),
+        at(l + o, b, ridge - 0.35),
+        at(l + o, b, ridge),
+        at(-l - o, b, ridge),
+      );
+      polygon(
+        FRAME,
+        at(a, -w - o, ridge - 0.35),
+        at(a, w + o, ridge - 0.35),
+        at(a, w + o, ridge),
+        at(a, -w - o, ridge),
+      );
+    }
+    return;
+  }
+  const slope = (ridge - eaves) / w;
+  for (const e of [-1, 1]) {
+    const edge = eaves - o * slope + 0.1;
+    polygon(
+      roof,
+      at(-l - o, e * (w + o), edge),
+      at(l + o, e * (w + o), edge),
+      at(l + o, 0, ridge + 0.1),
+      at(-l - o, 0, ridge + 0.1),
+    );
+  }
+  if (isBarn || isOutbuilding) return;
+  const corners = [
+    [1, 1],
+    [1, -1],
+    [-1, -1],
+    [-1, 1],
+  ].map(([a, b]) => [length * 0.12 + a * 0.3, b * 0.3]);
+  corners.forEach(([a, b], i) => {
+    const [c, d] = corners[(i + 1) % 4];
+    polygon(
+      '#6e463b',
+      at(a, b, ridge - 0.4),
+      at(c, d, ridge - 0.4),
+      at(c, d, ridge + 0.9),
+      at(a, b, ridge + 0.9),
+    );
+  });
+}

@@ -1,31 +1,17 @@
 /**
  * @file What the ground is made of at a point, read from the road masks.
  */
-import {
-  NEAR_DEPTH,
-  NEAR_WIDTH,
-  NEAR_X,
-  NEAR_Y,
-  PARK_DEPTH,
-  PARK_WIDTH,
-  PARK_X,
-  PARK_Y,
-} from '../core/terrain.js';
 
-/** The masks as pixels, finest first. */
+/** The masks as pixels, in the order they are looked up. */
 const masks = [];
 
 /**
  * Reads the masks: red is gravel, green is asphalt, and blue is setts at the crossroads.
  *
- * @param {HTMLImageElement} near - mask of the village
- * @param {HTMLImageElement} park - mask of Borreparken
+ * @param {Array} pictures - pairs of a mask and the area it covers, from gridArea
  */
-export function readRoadMasks(near, park) {
-  for (const [image, x, y, width, depth] of [
-    [near, NEAR_X, NEAR_Y, NEAR_WIDTH, NEAR_DEPTH],
-    [park, PARK_X, PARK_Y, PARK_WIDTH, PARK_DEPTH],
-  ]) {
+export function readRoadMasks(pictures) {
+  for (const [image, { x, y, z: width, w: depth }] of pictures) {
     const canvas = document.createElement('canvas');
     canvas.width = image.width;
     canvas.height = image.height;
