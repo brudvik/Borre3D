@@ -12,6 +12,7 @@ from .files import pack_heights, read_config, unpack_heights, write_jpeg
 from .landscape_colour import FIELD_BLUE_YELLOW, FIELD_GREEN_RED, FIELD_LIGHTNESS, FIELD_TONES
 from .north_photo import NORTH, find_north_woods, with_wide_mosaic
 from .north_terrain import north_ground, north_height
+from .park_terrain import EVEN_ROADS, park_roads
 from .paths import DATA
 from .raster import blur, noise
 from .road_mask import tile_road_channels, write_road_mask
@@ -43,7 +44,8 @@ def _roads(config):
             Road("townRoad", config["townRoad"], config["townRoadWidth"], ASPHALT),
             Road("stationBlock", config["stationBlock"], 5.2, GRAVEL),
             Road("lindenbrua", config["bridgeRoad"], 4.8, GRAVEL)] + [
-                Road("street", line, width, surface) for line, width, surface in config["streets"]]
+                Road("street", line, width, surface) for line, width, surface in config["streets"]] + [
+                    road for road in park_roads(read_config("park")) if road.name in EVEN_ROADS]
 
 
 def _corners(house, margin=0.):

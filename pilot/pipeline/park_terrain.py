@@ -10,17 +10,19 @@ from .points import resolve_line
 from .raster import Canvas, blur, smooth_line
 from .roads import Road, road_line, shared_lines
 from .terrain import wide_height
+from .west_terrain import dense, grade, levels_along
 
 PARK = Canvas(west=200, north=330, scale=2, width=1500, height=2060)
 PIER_WIDTH = 7.5
 PIER_HEIGHT = 1.55
+EVEN_ROADS = ("parkRoad", "railwayTrack")  # these go across the filled cutting of the new main road
 HOLLOW_REACH = 27  # metres outside a burial mound where earth was dug for it
 
 
 def park_roads(config):
     """The roads and paths of the park area."""
     shared = dict(shared_lines(), pier=config["pier"], breakwater=config["breakwater"])
-    known = {"southEast": road_line("southEast")}
+    known = {name: road_line(name) for name in ("southEast", "parkRoad")}
     return [Road(road["name"], resolve_line(road["line"], shared=shared, roads=known), road["width"],
                  road["surface"]) for road in config["roads"]]
 
@@ -63,7 +65,11 @@ def park_heights(config, pier):
     # Everything outside the shoreline of 1954 is sea; the marina came later.
     sea = PARK.polygon(config["seaSince1954"])
     heights = np.where((sea > .5) & (heights > -.6), -1.6, heights)
-    heights = np.where(heights < .3, np.minimum(heights, -.2) - 1.2, heights)
+    heights = np.where(heights < .3, np.minimum(heights, -.2) - 1.2, heights).astype("f4")
+    for road in park_roads(config):
+        if road.name in EVEN_ROADS:
+            points, _ = dense(road.line)
+            grade(heights, points, levels_along(heights, points, [], PARK), road.width / 2 + .7, PARK)
     return np.where(pier > .5, PIER_HEIGHT, heights)
 
 

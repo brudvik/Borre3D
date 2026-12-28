@@ -32,9 +32,9 @@ def dense(line, spacing=1.):
 
 
 def sample_raster(heights, x, y, area=AREA):
-    """Heights of the 1 m raster at any points."""
-    columns = np.asarray(x - area.west, "f4")
-    rows = np.asarray(area.north - y, "f4")
+    """Heights of a raster at any points."""
+    columns = np.asarray((x - area.west) * area.scale, "f4")
+    rows = np.asarray((area.north - y) * area.scale, "f4")
     sampled = cv2.remap(heights, np.atleast_2d(columns), np.atleast_2d(rows), cv2.INTER_LINEAR,
                         borderMode=cv2.BORDER_REPLICATE)
     return sampled.reshape(columns.shape)
@@ -73,7 +73,7 @@ def grade(heights, points, level, half_width, area=AREA):
     """Build the ground up or dig it down to a level along a line, with slopes on both sides."""
     near = area.stroke(points[::8], 2 * (half_width + REACH)) > .5
     rows, columns = np.nonzero(near)
-    distance, nearest = cKDTree(points).query(np.c_[area.west + columns, area.north - rows])
+    distance, nearest = cKDTree(points).query(np.c_[area.west + columns / area.scale, area.north - rows / area.scale])
     rise = np.maximum(distance - half_width, 0) * SLOPE
     inside = distance < half_width + REACH
     graded = np.clip(heights[rows, columns], level[nearest] - rise, level[nearest] + rise)

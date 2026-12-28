@@ -147,6 +147,10 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
 - Every road line was measured against the photo of 18 May 1964 (©norgeibilder.no) in December 2026. Streets that the
   photo does not show were taken out, and streets that it shows were put in. Roads that were new between 1960 and 1964
   cannot be told apart. At Skoppum the roads west of the main line, and the crossing south of the station, are uncertain.
+- The square at the town hall was skewed in 1964 too: its northern edge does not stand square to the house. The way in
+  was at the northern corner, and a gravel walk led from the road to the main steps. In 1964 the road to Borreparken left
+  Raveien south of the level crossing and followed the track first; a farm road ran on beside the track. Oblique photos
+  from 1951 (Widerøe 32476) show the row of trees, but hardly a road, so it may have been simpler in 1960.
 - Tracks, roads and houses follow the photo of 18 May 1964 (©norgeibilder.no). Heights are Kartverket's (CC BY 4.0), and
   street lines are from OpenStreetMap (ODbL). Houses close to the bus road were moved up to four metres from it.
 - The pond in the wood south of the underpass at Sandeveien is in the photo of 1964, with the same outline as on
