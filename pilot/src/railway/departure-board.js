@@ -1,5 +1,5 @@
 /**
- * @file The boards with the train times at Skoppum and Borre.
+ * @file The boards with the train times at Skoppum, Borre and Horten.
  */
 import { signTexture } from '../core/building-parts.js';
 import { canvasTexture, paint, standardMaterial } from '../core/materials.js';
@@ -16,6 +16,7 @@ const BOARDS = [
   ['SKOPPUM', 0, -2604.75, 1161.3, 41.2, -0.112],
   // on the wall towards the platform
   ['BORRE', 2, 222.5, 186.45, 28.05, 0.15 + Math.PI / 2],
+  ['HORTEN', 5, 1762.79, 3186.93, 4.25, 1.195 - Math.PI / 2],
 ];
 
 /** Number of Horten among the stops of the train. */
@@ -35,11 +36,11 @@ export function printedTime(seconds) {
 }
 
 /**
- * The lines of one half of the sheet: the time in Horten for trains from there, and the time at this station.
+ * The lines of one half of the sheet: the time at this station, and at the three stations.
  *
  * @param {number} station - number of the station on the line
  * @param {number} direction - 1 towards Horten
- * @returns {{horten: string, here: string, days: string, isKnown: boolean}[]}
+ * @returns {{horten: string, here: string, borre: string, skoppum: string, days: string, isKnown: boolean}[]}
  */
 export function linesAt(station, direction) {
   return RUNS.filter((run) => run.direction == direction && run.departures[station] !== null)
@@ -47,13 +48,47 @@ export function linesAt(station, direction) {
     .map((run) => ({
       horten: printedTime(run.departures[HORTEN]),
       here: printedTime(run.departures[station]),
+      borre: run.departures[2] === null ? '–' : printedTime(run.departures[2]),
+      skoppum: printedTime(run.departures[0]),
       days: run.days,
       isKnown: run.known && station == 0,
     }));
 }
 
-/** Middle of the columns on the sheet, 0..1: trains to Horten, and the two times of trains from Horten. */
-const COLUMNS = { here: 0.24, fromHorten: 0.58, arrival: 0.82 };
+/**
+ * What a sheet shows: the headings of the halves with their middle, where they are divided, the headings of the columns
+ * with their middle, and the text in each column for a line.
+ *
+ * @param {number} station - number of the station on the line
+ */
+function sheetPlan(station) {
+  if (station == HORTEN)
+    return {
+      divide: 0.7,
+      halves: [
+        ['Fra Horten', 0.36],
+        ['Til Horten', 0.84],
+      ],
+      columns: [
+        ['går herfra', 0.13, -1, (line) => [line.horten, line.days, true]],
+        ['Borre', 0.35, -1, (line) => [line.borre, '', false]],
+        ['Skoppum', 0.55, -1, (line) => [line.skoppum, '', false]],
+        ['er her', 0.83, 1, (line) => [line.horten, line.days, false]],
+      ],
+    };
+  return {
+    divide: 0.44,
+    halves: [
+      ['Til Horten', 0.24],
+      ['Fra Horten', 0.7],
+    ],
+    columns: [
+      ['går herfra', 0.24, 1, (line) => [line.here, line.days, line.isKnown]],
+      ['går fra Horten', 0.58, -1, (line) => [line.horten, line.days, true]],
+      ['er her', 0.82, -1, (line) => [line.here, '', line.isKnown]],
+    ],
+  };
+}
 
 /**
  * Draws the printed sheet.
@@ -62,6 +97,7 @@ const COLUMNS = { here: 0.24, fromHorten: 0.58, arrival: 0.82 };
  * @param {number} station - number of the station on the line
  */
 function sheetTexture(name, station) {
+  const { divide, halves, columns } = sheetPlan(station);
   return canvasTexture(1024, 1462, (c, w, h) => {
     c.fillStyle = '#efe8d2';
     c.fillRect(0, 0, w, h);
@@ -74,7 +110,7 @@ function sheetTexture(name, station) {
     write('700 60px', 'NORGES STATSBANER', w / 2, 92);
     write('700 116px', name, w / 2, 212);
     write('42px', 'Horten – Borre – Skoppum fra 29. mai 1960', w / 2, 278);
-    const [top, bottom, middle] = [306, h - 190, w * 0.44];
+    const [top, bottom, middle] = [306, h - 190, w * divide];
     c.lineWidth = 5;
     c.strokeRect(36, top, w - 72, bottom - top);
     c.beginPath();
@@ -86,23 +122,16 @@ function sheetTexture(name, station) {
       c.lineTo(x1, y1);
     }
     c.stroke();
-    write('700 50px', 'Til Horten', w * COLUMNS.here, top + 58);
-    write('700 50px', 'Fra Horten', w * 0.7, top + 58);
-    write('38px', 'går herfra', w * COLUMNS.here, top + 116);
-    write('38px', 'går fra Horten', w * COLUMNS.fromHorten, top + 116);
-    write('38px', 'er her', w * COLUMNS.arrival, top + 116);
-    const time = (text, days, isKnown, x, y) => {
-      write(`${isKnown ? '700' : 'italic'} 54px`, text, w * x, y);
-      if (days) write('700 34px', days, w * x + 82, y - 14);
-    };
-    const line = (k) => top + 140 + 66 * (k + 0.86);
-    linesAt(station, 1).forEach(({ here, days, isKnown }, k) =>
-      time(here, days, isKnown, COLUMNS.here, line(k)),
-    );
-    linesAt(station, -1).forEach(({ horten, here, days, isKnown }, k) => {
-      time(horten, days, true, COLUMNS.fromHorten, line(k));
-      time(here, '', isKnown, COLUMNS.arrival, line(k));
-    });
+    for (const [text, x] of halves) write('700 50px', text, w * x, top + 58);
+    for (const [heading, x, direction, read] of columns) {
+      write('38px', heading, w * x, top + 116);
+      linesAt(station, direction).forEach((line, k) => {
+        const [text, days, isKnown] = read(line);
+        const y = top + 140 + 66 * (k + 0.86);
+        write(`${isKnown ? '700' : 'italic'} 54px`, text, w * x, y);
+        if (days) write('700 34px', days, w * x + 82, y - 14);
+      });
+    }
     write('34px', 'a hverdager    b søn- og helligdager', w / 2, h - 138);
     write('34px', 'Uthevet: trykt i Gjengangeren 1958–1960.', w / 2, h - 88);
     write('italic 34px', 'Kursiv: anslått etter kjøretiden.', w / 2, h - 40);

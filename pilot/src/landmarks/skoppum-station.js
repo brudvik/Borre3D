@@ -15,6 +15,7 @@ import {
 } from '../core/building-parts.js';
 import { paint, standardMaterial } from '../core/materials.js';
 import { obstacles } from '../core/meshes.js';
+import { openSkoppumRooms, SKOPPUM_STOREY } from '../indoors/skoppum-rooms.js';
 
 /** Middle of the platform: metres east and north, height of the floors, and the direction to the north end. */
 const PLACE = [-2611, 1150, 40.3, 1.4591];
@@ -32,13 +33,13 @@ const DOOR = paint('#8b8d84');
  * One part of the building: walls, gables, roof, corner boards and foundation.
  *
  * @param {Object} build - builder from createBuilder
- * @param {{x0: number, x1: number, middle: number, half: number, eaves: number, ridge: number}} part - its measures;
- *   X is north and Z is east
+ * @param {{x0: number, x1: number, middle: number, half: number, eaves: number, ridge: number, low: number}} part - its
+ *   measures; X is north and Z is east. The walls start at `low` when there are rooms below
  */
-function addPart(build, { x0, x1, middle, half, eaves, ridge }) {
+function addPart(build, { x0, x1, middle, half, eaves, ridge, low = 0 }) {
   const [z0, z1] = [middle - half, middle + half];
   build.box(x1 - x0 + 0.1, 0.8, 2 * half + 0.1, foundationStone, (x0 + x1) / 2, -0.8, middle);
-  wallBox(build, YELLOW, x0, x1, z0, z1, eaves);
+  wallBox(build, YELLOW, x0, x1, z0, z1, eaves, low);
   for (const X of [x0, x1]) {
     const out = Math.sign(X - (x0 + x1) / 2);
     build.face(YELLOW, [X, eaves, z0], [X, eaves, z1], [X, ridge, middle]);
@@ -118,13 +119,12 @@ function addPlatformRoof(build) {
 function addMainPart(build) {
   const look = { trim: whitePaint, crossBars: 2 };
   addPart(build, { x0: 8.5, x1: 13.7, middle: 0, half: 4.8, eaves: 3, ridge: 5.2 });
-  addPart(build, { x0: 13.7, x1: 28.2, middle: 0.7, half: 4.7, eaves: 5.2, ridge: 8.6 });
+  addPart(build, { x0: 13.7, x1: 28.2, middle: 0.7, half: 4.7, eaves: 5.2, ridge: 8.6, low: SKOPPUM_STOREY });
   build.box(0.08, 2.5, 1.5, whitePaint, 8.47, 0, -1.6);
   build.box(0.08, 2.3, 1.25, DOOR, 8.45, 0, -1.6);
   build.window('g', 1.6, 1, 2.6, 1.1, 8.5, look);
   build.window('g', 0.7, 5.6, 7, 1.0, 13.7, look);
   for (const Z of [-1.5, 2.9]) {
-    build.window('g', Z, 1, 2.7, 1.0, 28.2, look);
     build.window('g', Z, 3.6, 5, 1.0, 28.2, look);
   }
   for (const [side, wing, wall] of [
@@ -132,8 +132,6 @@ function addMainPart(build) {
     [1, 4.8, 5.4],
   ]) {
     build.window('l', side < 0 ? 11 : 9.6, 1, 2.6, 1, wing, look);
-    for (const X of [15.4, 20.6]) build.window('l', X, 1, 2.7, 1, wall, look);
-    addDoor(build, 18, wall, side, 1.2);
     for (const X of [15.4, 18, 20.6]) build.window('l', X, 3.7, 4.9, 1, wall, look);
     addCrossGable(build, side, wall, look);
   }
@@ -155,14 +153,20 @@ function addCrossGable(build, side, wall, look) {
   build.box(x1 - x0, 0.8, 1.5, foundationStone, X, -0.8, wall + side * 0.7);
   build.face(
     YELLOW,
-    [x0, 0, front],
-    [x1, 0, front],
+    [x0, SKOPPUM_STOREY, front],
+    [x1, SKOPPUM_STOREY, front],
     [x1, eaves, front],
     [X, ridge, front],
     [x0, eaves, front],
   );
   for (const end of [x0, x1]) {
-    build.face(YELLOW, [end, 0, wall], [end, 0, front], [end, eaves, front], [end, eaves, wall]);
+    build.face(
+      YELLOW,
+      [end, SKOPPUM_STOREY, wall],
+      [end, SKOPPUM_STOREY, front],
+      [end, eaves, front],
+      [end, eaves, wall],
+    );
     build.box(0.12, eaves, 0.12, whitePaint, end, 0, front);
     const out = Math.sign(end - X);
     const [low, high] = [
@@ -186,8 +190,6 @@ function addCrossGable(build, side, wall, look) {
       tilt,
     );
   }
-  build.window('l', X - 0.8, 1, 2.7, 1, front, look);
-  build.window('l', X + 0.8, 1, 2.7, 1, front, look);
   build.window('l', X, 3.7, 5.2, 1.3, front, look);
 }
 
@@ -203,11 +205,10 @@ export function buildSkoppumStation() {
   for (const [X, Z, length, width] of [
     [-19.65, -0.6, 4.7, 4.75],
     [11.1, 0, 2.95, 5.15],
-    [20.95, 0.7, 7.6, 5.05],
-    [25.9, 0.7, 2.6, 6.4],
   ])
     build.obstruct(X, Z, length, width);
   build.finish();
+  openSkoppumRooms(PLACE, { wall: YELLOW, frame: whitePaint });
   const name = signTexture(
     'SKOPPUM',
     '#efece1',

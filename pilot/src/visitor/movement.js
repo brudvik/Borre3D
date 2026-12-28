@@ -104,9 +104,10 @@ export function moveWalking(dt, strength, forward, sideways) {
   const X = state.x + velocity[0] * dt,
     Y = state.y + velocity[1] * dt,
     isDry = (p, q) => insideDetailed(p, q, 5) && groundHeight(p, q) > 0.42,
-    stuck = !isFree(state.x, state.y),
     feet = state.eyeHeight - 1.7 - state.hover,
-    ok = (p, q) => isDry(p, q) && (stuck || isFree(p, q)) && !isTooSteep([state.x, state.y], [p, q], feet);
+    stuck = !isFree(state.x, state.y, feet),
+    ok = (p, q) =>
+      isDry(p, q) && (stuck || isFree(p, q, feet)) && !isTooSteep([state.x, state.y], [p, q], feet);
   if (boardTrain(X, Y)) return;
   if (ok(X, Y)) {
     state.x = X;

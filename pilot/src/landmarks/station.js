@@ -4,6 +4,10 @@
 import { createBuilder } from '../core/builder.js';
 import { chimneyBrick, foundationStone, placeSign, signTexture, specialBox } from '../core/building-parts.js';
 import { paint, standardMaterial } from '../core/materials.js';
+import { openBorreRooms } from '../indoors/borre-rooms.js';
+
+/** Height of the walls that belong to the rooms on the ground floor. */
+const LOW_STOREY = 3.4;
 
 /**
  * The goods shed.
@@ -66,20 +70,20 @@ export function buildStation() {
     halfWidth = width / 2,
     X0 = -length / 2,
     halfLength = length / 2;
-  build.box(length + 0.1, 1, width + 0.1, foundationStone, 0, -0.95, 0);
+  build.box(length + 0.1, 0.95, width + 0.1, foundationStone, 0, -0.95, 0);
   for (const e of [-1, 1])
     build.face(
       wallMat,
-      [X0, 0, e * halfWidth],
-      [halfLength, 0, e * halfWidth],
+      [X0, LOW_STOREY, e * halfWidth],
+      [halfLength, LOW_STOREY, e * halfWidth],
       [halfLength, eaves, e * halfWidth],
       [X0, eaves, e * halfWidth],
     );
   for (const X of [X0, halfLength]) {
     build.face(
       wallMat,
-      [X, 0, -halfWidth],
-      [X, 0, halfWidth],
+      [X, LOW_STOREY, -halfWidth],
+      [X, LOW_STOREY, halfWidth],
       [X, eaves, halfWidth],
       [X, ridge, 0],
       [X, eaves, -halfWidth],
@@ -102,17 +106,7 @@ export function buildStation() {
   }
   for (const X of [X0, halfLength]) {
     for (const e of [-1.35, 1.35]) build.window('g', e, 4.75, 6.45, 0.95, X, O);
-    build.window('g', -3.05, 1.05, 2.95, 0.95, X, O);
   }
-  build.window('g', 2.6, 1.05, 2.95, 0.95, halfLength, O);
-  for (const a of [-5, -1.7, 1.7, 5.1]) build.window('l', a, 1, 2.95, 1, -halfWidth, O);
-  for (const a of [-3.4, 3.4]) {
-    build.box(1.15, 2.5, 0.1, trim, a, 0.05, -halfWidth - 0.03);
-    build.box(0.95, 2.3, 0.1, darkMat, a, 0.05, -halfWidth - 0.06);
-  }
-  for (const a of [-4.6, -1.3, 4.6]) build.window('l', a, 1, 2.95, 1, halfWidth, O);
-  build.box(1.15, 2.5, 0.1, trim, 1.8, 0.05, halfWidth + 0.03);
-  build.box(0.95, 2.3, 0.1, darkMat, 1.8, 0.05, halfWidth + 0.06);
   build.box(1.6, 0.25, 1, foundationStone, 1.8, -0.25, halfWidth + 0.5);
   // the roof over the platform
   build.face(
@@ -134,7 +128,7 @@ export function buildStation() {
     build.box(0.85, 0.16, 0.85, chimneyBrick, a, ridge + 1.3, 0);
     build.box(0.55, 0.25, 0.55, darkMat, a, ridge + 1.46, 0);
   }
-  build.obstruct(0, 0, length / 2 + 0.35, halfWidth + 0.35);
+  openBorreRooms([x, y, base, angle], [halfLength, halfWidth], { wall: wallMat, frame: trim });
   addGoodsShed({ X0, build, wallMat, roofMat, trim, darkMat, x, y, base, angle });
   placeSign(
     new THREE.PlaneGeometry(1.5, 0.42),

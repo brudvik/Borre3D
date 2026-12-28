@@ -83,11 +83,12 @@ export const chimneyBrick = paint('#86503f', { kind: 6 });
  * @param {number} x1 - end along the building
  * @param {number} z0 - start across the building
  * @param {number} z1 - end across the building
- * @param {number} height - height
+ * @param {number} height - height of the upper edge
+ * @param {number} [low] - height of the lower edge
  */
-export function wallBox(build, wallMat, x0, x1, z0, z1, height) {
-  for (const z of [z0, z1]) build.face(wallMat, [x0, 0, z], [x1, 0, z], [x1, height, z], [x0, height, z]);
-  for (const X of [x0, x1]) build.face(wallMat, [X, 0, z0], [X, 0, z1], [X, height, z1], [X, height, z0]);
+export function wallBox(build, wallMat, x0, x1, z0, z1, height, low = 0) {
+  for (const z of [z0, z1]) build.face(wallMat, [x0, low, z], [x1, low, z], [x1, height, z], [x0, height, z]);
+  for (const X of [x0, x1]) build.face(wallMat, [X, low, z0], [X, low, z1], [X, height, z1], [X, height, z0]);
 }
 
 /**

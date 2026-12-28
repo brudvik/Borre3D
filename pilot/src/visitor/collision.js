@@ -42,7 +42,10 @@ export function canStand(east, north) {
   return insideDetailed(east, north, 6) && groundHeight(east, north) > 0.42 && isFree(east, north);
 }
 
-/** Obstacles that move: x, y, angle, half length, half width. The owner changes the numbers in place. */
+/**
+ * Obstacles that move: x, y, angle, half length, half width, and maybe a range of heights. The
+ * owner changes the numbers in place.
+ */
 export const movingObstacles = [];
 
 /** The obstacles are kept in an 8 m grid, so only the nearest ones are tested. */
@@ -56,8 +59,9 @@ let indexedCount = -1;
  *
  * @param {number} east - metres east of the origin
  * @param {number} north - metres north of the origin
+ * @param {?number} [feet] - height of the feet, when only one storey of a house counts
  */
-export function isFree(east, north) {
+export function isFree(east, north, feet = null) {
   if (indexedCount != obstacles.length) {
     obstacleCells = new Map();
     indexedCount = obstacles.length;
@@ -75,7 +79,8 @@ export function isFree(east, north) {
     }
   }
   const nearest = obstacleCells.get(Math.floor(east / 8) * 8192 + Math.floor(north / 8)) ?? [];
-  const covers = ([x, y, angle, length, width]) => {
+  const covers = ([x, y, angle, length, width, low, high]) => {
+    if (feet !== null && low !== undefined && (feet < low || feet > high)) return false;
     const dx = east - x,
       dy = north - y,
       cos = Math.cos(angle),

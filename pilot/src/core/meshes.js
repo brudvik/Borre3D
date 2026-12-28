@@ -79,7 +79,10 @@ export function addBox(x, y, z, width, height, depth, rotation, material, castSh
   return o;
 }
 
-/** Rotated rectangles nobody can walk through: x, y, angle, half length, half width. */
+/**
+ * Rotated rectangles nobody can walk through: x, y, angle, half length, half width. In houses with several storeys, the
+ * lowest and the highest feet that it stops follow.
+ */
 export const obstacles = [];
 
 /** Helper object for instance matrices, shared to avoid new objects. */

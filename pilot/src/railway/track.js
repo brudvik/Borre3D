@@ -6,6 +6,7 @@ import { canvasTexture, paint, standardMaterial } from '../core/materials.js';
 import { addBox } from '../core/meshes.js';
 import { random, randomBetween } from '../core/random.js';
 import { scene } from '../core/stage.js';
+import { addFloor } from '../core/storeys.js';
 import { RAILWAY, sweepAlongTrack } from './alignment.js';
 
 /** Where sleepers are laid from, north of Skoppum. */
@@ -189,11 +190,38 @@ const BEHIND_EDGE = {
   ],
   wide: [
     [2.5, 0.5],
-    [7.6, 0.54],
-    [8.4, 0.1],
-    [8.9, -0.3],
+    [10.6, 0.54],
+    [11.1, 0.1],
+    [11.6, -0.4],
   ],
 };
+
+/**
+ * Lets the visitor stand on a platform.
+ *
+ * @param {number[][]} section - the cross section, as in BEHIND_EDGE
+ * @param {number} side - 1 to the left of the track, and -1 to the right
+ * @param {Object} track - from createTrack
+ * @param {number} a - start along the track in metres
+ * @param {number} b - end along the track in metres
+ */
+function layPlatformFloor(section, side, track, a, b) {
+  for (let s = a + 1; s < b; s += 2) {
+    const [x, y, z, angle] = track.at(s);
+    section.slice(1).forEach(([far, end], i) => {
+      const [near, start] = section[i];
+      const middle = (side * (near + far)) / 2;
+      const heights = [z + start, z + end];
+      addFloor({
+        at: [x - Math.sin(angle) * middle, y + Math.cos(angle) * middle],
+        angle,
+        half: [1.05, (far - near) / 2 + 0.01],
+        heights: side > 0 ? heights.reverse() : heights,
+        along: 'z',
+      });
+    });
+  }
+}
 
 /**
  * Platform on one side of a track.
@@ -240,6 +268,7 @@ function buildPlatformSide(shape, side, track, a, b) {
     false,
     track,
   );
+  layPlatformFloor([[1.72, 0.5], ...BEHIND_EDGE[shape]], side, track, a, b);
   for (let s = a + 1.1; s < b; s += 1.1) {
     const [x, y, z, r] = track.at(s);
     addBox(

@@ -2,6 +2,7 @@
  * @file The bridges on the way to Skoppum: the ground has one height at each point, and a bridge has two.
  */
 import { SCENE } from './helpers.js';
+import { floorAt } from './storeys.js';
 import { groundHeight } from './terrain.js';
 
 /** Half the width of a bridge deck in metres, by what crosses on top. */
@@ -61,7 +62,8 @@ export function roadHeight(x, y) {
 }
 
 /**
- * What is under the feet: the deck for those who are up there, and the ground for those who pass below.
+ * What is under the feet: the floor of a house or a platform, the deck for those who are up on a bridge, and the
+ * ground for those who pass below.
  *
  * @param {number} x - metres east of the origin
  * @param {number} y - metres north of the origin
@@ -70,6 +72,8 @@ export function roadHeight(x, y) {
 export function footing(x, y, from) {
   const bridge = deckAt(x, y);
   const ground = groundHeight(x, y);
+  const floor = floorAt(x, y, from);
+  if (floor !== null) return Math.max(ground, floor);
   return bridge && from > bridge.upper - 1.2 ? Math.max(ground, bridge.upper) : ground;
 }
 

@@ -16,6 +16,7 @@ import { updateParkForest } from './park/park-forest.js';
 import { createBloom } from './shading/bloom.js';
 import { skyDome } from './shading/sky.js';
 import { sharedUniforms, sunDirection } from './shading/uniforms.js';
+import { updateOpenHouses } from './indoors/open-house.js';
 import { updateLife } from './life/life.js';
 import { updateClocks } from './railway/station-clock.js';
 import { updateTrain } from './railway/moving-train.js';
@@ -95,6 +96,7 @@ export function renderFrame(now) {
   }
   updateWeather(dt);
   updateDoors(dt);
+  updateOpenHouses(dt);
   updateIndoorLight(sharedUniforms.daylight.value);
   updateClocks();
   updateTraffic(dt);
@@ -131,9 +133,15 @@ export function renderFrame(now) {
 function placeEyes(dt) {
   const feet = state.flying ? 0 : footing(state.x, state.y, state.eyeHeight - 1.7 - state.hover);
   const eyes = (state.flying ? groundHeight(state.x, state.y) : feet) + 1.7 + state.hover;
-  // those who step down from a vehicle sink to the ground
+  // those who step up or down do not jump, but those who go to another place do
+  const step = Math.abs(eyes - state.eyeHeight);
+  if (!state.flying && state.stepDown === null && step > 0.12 && step < 2.5) state.stepDown = state.eyeHeight;
   if (state.stepDown !== null) state.stepDown += (eyes - state.stepDown) * (1 - Math.exp(-dt * 9));
-  if (state.stepDown === null || Math.abs(state.stepDown - eyes) < 0.02 || state.stepDown - eyes > 4)
+  if (
+    state.stepDown === null ||
+    Math.abs(state.stepDown - eyes) < 0.02 ||
+    Math.abs(state.stepDown - eyes) > 4
+  )
     state.stepDown = null;
   state.eyeHeight = state.stepDown ?? eyes;
 }
