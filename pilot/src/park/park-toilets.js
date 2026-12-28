@@ -1,7 +1,8 @@
 /**
  * @file The toilets in Borreparken: four privies under one roof, by the edge of the wood north of the gate.
  *
- * Place and size are from aerial photos (1954 and 1964). The brown colour and the four rooms are remembered.
+ * Place and size are from aerial photos (1954 and 1964). The brown colour, the four rooms
+ * and the side of the doors are remembered.
  */
 import { createBuilder } from '../core/builder.js';
 import { plinthStone, registerBox } from '../core/building-parts.js';
@@ -15,7 +16,7 @@ const TOILET_ROOMS = 4;
 const TOILET_EAVES = 2.35;
 
 /**
- * Builds the toilets. The doors are on the side towards the wood; the back is towards the field.
+ * Builds the toilets. The doors are on the long side towards the vicarage, as remembered.
  */
 export function buildToilets() {
   const [x, y, angle, length, width, , ridge] = registerBox('park_do'),

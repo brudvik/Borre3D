@@ -51,8 +51,10 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
 - The vicarage with its barn and storehouse, Vadlatun with its porch, and the roof of the station follow 2608.
 - Google Street View was only used to see how houses that still stand look today. Nothing from it is stored in the model.
 - The toilets in the park: a low wooden house stands at the edge of the wood in Widerøe 66106 and 103105 (March 1954),
-  and in the same place in the aerial photo from 1964. That it was brown, with four rooms under one roof, is local
-  knowledge. The doors, the side they are on, and the roof are assumed.
+  and in the same place in the aerial photo from 1964. That it was brown, with four rooms under one roof, and that
+  the doors faced the vicarage, is local knowledge. The roof is assumed.
+- The hut in the field (66106, 103105) and the tall shed by the sea (103105) are measured in the same photos. Their use is
+  remembered with some doubt. The hut seems to be gone in the aerial photo from 1964, and no photo between shows either.
 
 ## Church
 

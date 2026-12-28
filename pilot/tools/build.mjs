@@ -3,7 +3,7 @@
  *
  * - `index.html` and the folder `assets`, for a server. The page is small. Styles, code, data, pictures and sounds are
  *   files of their own, with a checksum in the name, so that a browser never has to fetch the same file twice.
- * - `kirkebakken.html`: everything in one file, which can be opened without a server.
+ * - `borre-1960.html`: everything in one file, which can be opened without a server.
  *
  * Usage: node pilot/tools/build.mjs
  */
@@ -104,7 +104,7 @@ const SOUNDS = [
 ];
 
 /** The model in one file. The small page sends people here when it is opened without a server. */
-const STANDALONE = 'kirkebakken.html';
+const STANDALONE = 'borre-1960.html';
 
 /** What each kind of picture and sound is called on the web. */
 const MEDIA_TYPES = {

@@ -66,7 +66,7 @@ async function checkCaching() {
   const { headers } = await fetch(`${site.address}/${scene}`);
   assert.match(headers.get('cache-control'), /immutable/);
   assert.match(headers.get('content-encoding'), /br|gzip/);
-  assert.equal((await fetch(`${site.address}/kirkebakken.html`)).status, 404);
+  assert.equal((await fetch(`${site.address}/borre-1960.html`)).status, 404);
   console.log('pass the page is small, and its files are compressed and kept');
 }
 

@@ -14,8 +14,9 @@ export default async function ({ pilot, wait, check }) {
   check('the aerial photo waits until someone wants it', !has(/^photo-1960/));
   document.getElementById('photo-button').click();
   const photo = document.getElementById('photo');
-  for (let i = 0; i < 40 && !photo.naturalWidth; i++) await wait(250);
-  check('the aerial photo is shown', has(/^photo-1960/) && photo.naturalWidth > 1000, photo.naturalWidth);
+  const isShown = () => has(/^photo-1960/) && photo.naturalWidth > 1000;
+  for (let i = 0; i < 40 && !isShown(); i++) await wait(250);
+  check('the aerial photo is shown', isShown(), photo.naturalWidth);
   document.getElementById('photo-button').click();
   check('the world is built', pilot.houses.length > 100, pilot.houses.length);
   const decoded = [];

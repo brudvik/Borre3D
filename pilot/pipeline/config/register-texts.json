@@ -1193,7 +1193,7 @@
       "title": "Toalettene i Borreparken",
       "facts": [
         "Et lavt, mørkt trehus i skogkanten nord for porten. Det synes på to flyfoto fra mars 1954, og noe avlangt ligger på samme sted på flyfotoet fra 1964. Plass og størrelse er målt i bildene, med inntil ti meters feil.",
-        "At dette var toalettene, at huset var brunt og at det var fire avlukker under samme tak, bygger på minner. Dører, tak og innhold er antatt."
+        "At dette var toalettene, at huset var brunt og at det var fire avlukker under samme tak, bygger på minner. Det gjør også at dørene var på langsiden mot prestegården. Vestveggen ligger mørk under takskjegget i bildene. Tak og innhold er antatt."
       ],
       "sources": [
         "Widerøes skråfoto nr. 66106 og 103105 fra mars 1954",
@@ -1202,12 +1202,43 @@
       ],
       "missing": [
         "Bilder på nært hold",
-        "Når toalettene ble bygd og revet",
-        "Hvilken side dørene vendte mot"
+        "Når toalettene ble bygd og revet"
       ],
       "basis": "photo",
       "boxes": [
-        {"box": [674, 256, 1.4, 11, 5, null, 4.2]}
+        {"box": [674, 256, -1.7416, 11, 5, null, 4.2]}
+      ]
+    },
+    {
+      "name": "jorde_hytte",
+      "title": "Hytta på jordet",
+      "facts": [
+        "En liten, mørk hytte med bratt tak ute på jordet mellom prestegården og Borreparken. Plass, form og størrelse er målt i to flyfoto fra mars 1954. Den synes også på flyfotoet fra juni samme år.",
+        "Trolig sto bondens utstyr her. På flyfotoet fra mai 1964 ser hytta ut til å være borte, så det er usikkert om den sto i 1960. Dørene er antatt."
+      ],
+      "sources": [
+        "Widerøes skråfoto nr. 66106 og 103105 fra mars 1954",
+        "Flyfoto 14. juni 1954 og 18. mai 1964, Norge i bilder",
+        "Muntlig opplysning"
+      ],
+      "missing": ["Når hytta ble revet", "Hvem som eide den", "Bilder på nært hold"],
+      "basis": "photo",
+      "boxes": [
+        {"box": [436, 122, -0.455, 7, 5, null, 4.6]}
+      ]
+    },
+    {
+      "name": "park_redskap",
+      "title": "Redskapsboden ved stranda",
+      "facts": [
+        "Et høyt, mørkt og kasseformet hus blant trærne ved stranda, sør i Borreparken. Det synes på et flyfoto fra mars 1954. Der måler det omtrent 4 meter i bredden og 8 meter i høyden.",
+        "Trolig var det en redskapsbod, men det er høyt til å være det. Dybden og døra er antatt, og det er usikkert om huset sto i 1960."
+      ],
+      "sources": ["Widerøes skråfoto nr. 103105 fra mars 1954", "Muntlig opplysning"],
+      "missing": ["Hva huset ble brukt til", "Når det ble bygd og revet", "Bilder på nært hold"],
+      "basis": "photo",
+      "boxes": [
+        {"box": [727.5, -288, 0.67, 4, 4, null, 8]}
       ]
     },
     {

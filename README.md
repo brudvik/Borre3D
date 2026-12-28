@@ -8,7 +8,7 @@ The text in the model is Norwegian; the code is English.
 
 - `pilot/index.html` is a small page for a server. Code, data, pictures and sounds are files in `pilot/assets`, with a
   checksum in the name, so that browsers fetch each of them only once. Sounds and the aerial photo wait until needed.
-- `pilot/kirkebakken.html` is the whole model in one file. It needs no server and no network, and can be given away on a
+- `pilot/borre-1960.html` is the whole model in one file. It needs no server and no network, and can be given away on a
   memory stick. `index.html` sends people here when it is opened as a file.
 
 The model has no framework. Nearly all of it is WebGL, and the few buttons are plain HTML; Angular is used in the admin,
@@ -22,33 +22,33 @@ The form is hidden when there is no server.
 Node 20 or later is enough for the model. The API needs .NET 10, and the admin needs `npm install --prefix admin`. The
 tests of the API and the site need Docker, and Node 22.
 
-| Command | What it does |
-| --- | --- |
-| `npm run build` | builds `pilot/index.html` with `pilot/assets`, and `pilot/kirkebakken.html` |
-| `npm start` | builds the model, and serves it at http://127.0.0.1:8360 |
-| `npm test` | quick tests: code rules, bundler and data |
-| `npm run test:browser` | opens the model in headless Chrome and uses it |
-| `npm run test:browser -- hud houses` | only some of the scenarios in `pilot/tests/browser/scenarios` |
-| `npm run site` | makes the finished site in `artifacts/site`: model, API and admin |
-| `npm run test:backend` | the API against MySQL 5.7 and 8.4 in Docker |
-| `npm run test:admin` | unit tests of the admin |
-| `npm run test:site` | the finished site in Chrome: setup with a passkey, sending in from a phone, reading it |
-| `npm run prepare` | turns on the git hook that runs `npm test` before every commit (once per clone) |
+| Command                              | What it does                                                                           |
+| ------------------------------------ | -------------------------------------------------------------------------------------- |
+| `npm run build`                      | builds `pilot/index.html` with `pilot/assets`, and `pilot/borre-1960.html`             |
+| `npm start`                          | builds the model, and serves it at http://127.0.0.1:8360                               |
+| `npm test`                           | quick tests: code rules, bundler and data                                              |
+| `npm run test:browser`               | opens the model in headless Chrome and uses it                                         |
+| `npm run test:browser -- hud houses` | only some of the scenarios in `pilot/tests/browser/scenarios`                          |
+| `npm run site`                       | makes the finished site in `artifacts/site`: model, API and admin                      |
+| `npm run test:backend`               | the API against MySQL 5.7 and 8.4 in Docker                                            |
+| `npm run test:admin`                 | unit tests of the admin                                                                |
+| `npm run test:site`                  | the finished site in Chrome: setup with a passkey, sending in from a phone, reading it |
+| `npm run prepare`                    | turns on the git hook that runs `npm test` before every commit (once per clone)        |
 
 ## Folders
 
-| Folder | Content |
-| --- | --- |
-| `pilot/src` | the model, as ES modules; `main.js` starts it and `world.js` builds the village |
-| `pilot/src/page` | HTML, style sheets and the text of the panel "Hva er ekte?" |
-| `pilot/data` | what the model shows: terrain, houses, trees, the house register and ground pictures |
-| `pilot/docs` | [data formats](pilot/docs/DATA.md) and [sources and decisions](pilot/docs/SOURCES.md) |
-| `pilot/tools` | the build script, a small bundler and a small web server |
-| `pilot/pipeline` | Python scripts that measure the photos and maps, and write `pilot/data` |
-| `pilot/tests` | unit tests and browser tests |
-| `backend` | [the API](backend/README.md): .NET 10, MySQL and CQRS |
-| `admin` | the admin: Angular |
-| `research` | catalogues of the collected material; the pictures themselves are not in git |
+| Folder           | Content                                                                               |
+| ---------------- | ------------------------------------------------------------------------------------- |
+| `pilot/src`      | the model, as ES modules; `main.js` starts it and `world.js` builds the village       |
+| `pilot/src/page` | HTML, style sheets and the text of the panel "Hva er ekte?"                           |
+| `pilot/data`     | what the model shows: terrain, houses, trees, the house register and ground pictures  |
+| `pilot/docs`     | [data formats](pilot/docs/DATA.md) and [sources and decisions](pilot/docs/SOURCES.md) |
+| `pilot/tools`    | the build script, a small bundler and a small web server                              |
+| `pilot/pipeline` | Python scripts that measure the photos and maps, and write `pilot/data`               |
+| `pilot/tests`    | unit tests and browser tests                                                          |
+| `backend`        | [the API](backend/README.md): .NET 10, MySQL and CQRS                                 |
+| `admin`          | the admin: Angular                                                                    |
+| `research`       | catalogues of the collected material; the pictures themselves are not in git          |
 
 ## Code rules
 

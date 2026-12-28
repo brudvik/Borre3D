@@ -16,7 +16,7 @@ const SKIPPED = new RegExp(
 /** Generated files and folders. */
 const GENERATED = new Set([
   'pilot/index.html',
-  'pilot/kirkebakken.html',
+  'pilot/borre-1960.html',
   'pilot/assets',
   'research/index.html',
 ]);
