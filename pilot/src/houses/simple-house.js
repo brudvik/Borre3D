@@ -8,11 +8,17 @@ const BARN_WALLS = ['#5f302c', '#66332f', '#5f4034'];
 /** Wall colours of houses, when nothing else is known. */
 const HOUSE_WALLS = ['#cfcdc4', '#cbc8bc', '#c9b98c', '#d2d0c8', '#c6c1ae', '#66332f', '#cfcdc4'];
 
+/** Windows with a lamp behind; `kind` is not a surface, and `lamp` makes them glow in the evening. */
+const LIT_PANE = { colour: '#4a4238', kind: 0, lamp: true };
+
 /** Dark glass. */
 const PANE = '#2f363b';
 
 /** White window frames. */
 const FRAME = '#dedcd2';
+
+/** Surfaces that people come close to; the numbers are those of `photoSurface`. */
+const SURFACE = { upright: 1, cladding: 2, tiles: 3, stone: 4, plaster: 5 };
 
 /** How far the roof reaches outside the walls, in metres. */
 const OVERHANG = 0.4;
@@ -69,6 +75,7 @@ export function describeHouse([x, y, , length, width, brightness, top, wall, roo
  * @param {boolean} isNear - whether people can walk there, so that the windows need frames
  */
 function drawWindows({ isBarn, isOutbuilding, isFlat, eaves }, length, width, polygon, at, isNear) {
+  const isHome = !isBarn && !isOutbuilding && !isFlat;
   const pane = (place, Y, w, h, e) => {
     if (isNear && !isBarn)
       polygon(
@@ -78,7 +85,10 @@ function drawWindows({ isBarn, isOutbuilding, isFlat, eaves }, length, width, po
         place(w + 0.09, Y + h + 0.09, e * 0.03),
         place(-w - 0.09, Y + h + 0.09, e * 0.03),
       );
-    const colour = isBarn ? '#d8d3c4' : PANE;
+    // about two windows in five have a lamp behind, and which ones only depends on the place
+    const [px, , pz] = place(0, Y, 0);
+    const isLit = isHome && Math.abs(Math.sin(px * 12.9898 + pz * 78.233 + Y * 3) * 43758.5) % 1 < 0.4;
+    const colour = isBarn ? '#d8d3c4' : isLit ? LIT_PANE : PANE;
     for (const [a, b] of isNear && !isBarn
       ? [
           [-w, -0.03],
@@ -132,11 +142,30 @@ function drawDoor(length, width, polygon, at) {
 }
 
 /**
+ * Draws the boards under the edge of one side of the roof: along the eaves, and up both gables.
+ *
+ * @param {number} side - -1 or 1
+ * @param {number} l - half the length of the roof
+ * @param {number} w - half the width of the roof
+ * @param {number} low - height of the eaves
+ * @param {number} high - height of the ridge
+ * @param {function(string, ...number[][]): void} polygon - draws one polygon
+ * @param {function(number, number, number): number[]} at - a point: along, across and up
+ */
+function drawBargeboards(side, l, w, low, high, polygon, at) {
+  const [b, deep] = [side * w, 0.2];
+  polygon(FRAME, at(-l, b, low - deep), at(l, b, low - deep), at(l, b, low), at(-l, b, low));
+  for (const a of [-l, l])
+    polygon(FRAME, at(a, b, low - deep), at(a, 0, high - deep), at(a, 0, high), at(a, b, low));
+}
+
+/**
  * Draws one house.
  *
  * @param {Array} data - as in describeHouse
  * @param {number} ground - height of the ground in metres
- * @param {function(string, ...number[][]): void} polygon - draws one polygon
+ * @param {function((string|Object), ...number[][]): void} polygon - draws one polygon, in a colour or as
+ *   `{ colour, kind }` with a surface
  * @param {boolean} isNear - whether people can walk there
  */
 export function drawHouse(data, ground, polygon, isNear) {
@@ -144,12 +173,15 @@ export function drawHouse(data, ground, polygon, isNear) {
   const house = describeHouse(data);
   const { isBarn, isOutbuilding, isFlat, eaves, ridge, wall, roof } = house;
   const [cos, sin] = [Math.cos(angle), Math.sin(angle)];
+  const covered = (colour, kind) => (isNear ? { colour, kind } : colour);
+  const boards = isBarn || isOutbuilding ? SURFACE.upright : SURFACE.cladding;
+  const outside = covered(wall, isFlat || (length > 32 && !isBarn) ? SURFACE.plaster : boards);
   const at = (a, b, h) => [x + cos * a - sin * b, ground + h, -(y + sin * a + cos * b)];
   const [l, w] = [length / 2, width / 2];
   for (const e of [-1, 1]) {
-    polygon(wall, at(-l, e * w, -1.6), at(l, e * w, -1.6), at(l, e * w, eaves), at(-l, e * w, eaves));
+    polygon(outside, at(-l, e * w, -1.6), at(l, e * w, -1.6), at(l, e * w, eaves), at(-l, e * w, eaves));
     polygon(
-      wall,
+      outside,
       at(e * l, -w, -1.6),
       at(e * l, w, -1.6),
       at(e * l, w, eaves),
@@ -158,7 +190,7 @@ export function drawHouse(data, ground, polygon, isNear) {
     );
     if (isNear)
       polygon(
-        '#77746c',
+        covered('#77746c', SURFACE.stone),
         at(-l, e * (w + 0.04), -1.6),
         at(l, e * (w + 0.04), -1.6),
         at(l, e * (w + 0.04), 0.3),
@@ -198,8 +230,9 @@ export function drawHouse(data, ground, polygon, isNear) {
   const slope = (ridge - eaves) / w;
   for (const e of [-1, 1]) {
     const edge = eaves - o * slope + 0.1;
+    if (isNear) drawBargeboards(e, l + o, w + o, edge, ridge + 0.1, polygon, at);
     polygon(
-      roof,
+      covered(roof, SURFACE.tiles),
       at(-l - o, e * (w + o), edge),
       at(l + o, e * (w + o), edge),
       at(l + o, 0, ridge + 0.1),

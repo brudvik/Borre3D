@@ -126,11 +126,27 @@ export function buildKiosk() {
   for (let i = 0; i < 6; i++) {
     const X = -137 + i * 1.7,
       Y = -218.2 + i * 0.35,
-      k = addMesh(new THREE.DodecahedronGeometry(0.32, 0), whitePaint);
-    k.position.set(X, groundHeight(X, Y) + 0.12, -Y);
-    k.rotation.set(i, i * 2, 0);
-    k.scale.y = 0.75;
+      k = addMesh(paintedStone(i), whitePaint);
+    k.position.set(X, groundHeight(X, Y) + 0.07, -Y);
+    k.rotation.y = i * 2;
   }
+}
+
+/**
+ * The shape of a stone from the beach, painted white and dug halfway into the ground.
+ *
+ * @param {number} i - number that gives each stone its own shape
+ */
+function paintedStone(i) {
+  const stone = new THREE.IcosahedronGeometry(0.25, 3);
+  const points = stone.attributes.position;
+  for (let j = 0; j < points.count; j++) {
+    const [x, y, z] = [points.getX(j), points.getY(j), points.getZ(j)];
+    const bump =
+      1 + 0.09 * Math.sin(x * 11 + i) + 0.08 * Math.sin(z * 13 + i * 2) + 0.05 * Math.sin(y * 17 + i);
+    points.setXYZ(j, x * bump * (1.05 + (i % 3) * 0.1), y * bump * 0.72, z * bump);
+  }
+  return stone;
 }
 
 /**

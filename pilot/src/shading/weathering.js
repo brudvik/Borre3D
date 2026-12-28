@@ -57,8 +57,8 @@ export const WORN_ASPHALT_GLSL = `
       vec2 size = vec2(.06, .055) + vec2(.11, .10) * r.yz;
       vec2 e = abs(at - (.3 + .4 * r.zw)) - size + (fine - .5) * .014;
       float edge = max(e.x, e.y);
-      c = mix(c, vec3(.080, .079, .081) * (.8 + .4 * fine), (1. - smoothstep(-.006, .006, edge)) * .8);
-      c *= 1. - .4 * (1. - smoothstep(.002, .014, abs(edge)));
+      c = mix(c, vec3(.080, .079, .081) * (.8 + .4 * fine), (1. - smoothstep(-.012, .012, edge)) * .55);
+      c *= 1. - .2 * (1. - smoothstep(.002, .014, abs(edge)));
     }
     // thin cracks where two kinds of noise meet
     float n = texture2D(noiseMap, p * .037).r - texture2D(noiseMap, p * .061 + .5).g * .35 - .32;

@@ -180,6 +180,9 @@ export function patchMaterial(material, options = {}) {
     outgoingLight *= mix(vec3(.74, .80, .84), vec3(1.24, 1.17, .98), tone);
     outgoingLight += diffuseColor.rgb * vec3(1., .86, .46) * pow(max(dot(vv, sunDir), 0.), 3.) * .55
       * daylight;
+    // the eye sees less colour in the moonlight
+    float seen = dot(outgoingLight, vec3(.3, .6, .1));
+    outgoingLight = mix(seen * vec3(.84, .95, 1.12), outgoingLight, mix(.35, 1., daylight));
   }
 `,
       );

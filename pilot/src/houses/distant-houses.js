@@ -13,6 +13,11 @@ import { drawHouse } from './simple-house.js';
 /** The houses are drawn in squares of this many metres, so that only those in view cost time. */
 const SQUARE = 400;
 
+/** Lamps behind some of the windows, lit when it is dark. */
+const LAMPS_GLSL = `
+  if (vBaked.z > 1.5) totalEmissiveRadiance += vec3(.95, .52, .2) * (1. - smoothstep(.12, .5, daylight));
+`;
+
 /**
  * Height of the ground at the highest corner of a house.
  *
@@ -39,7 +44,7 @@ export function buildDistantHouses() {
       roughness: 0.92,
       envMapIntensity: 0.35,
     }),
-    {},
+    { baked: 1, lightCode: LAMPS_GLSL },
   );
   const squares = new Map();
   for (const house of SCENE.farHouses) {
@@ -51,23 +56,29 @@ export function buildDistantHouses() {
   const tints = new Map();
   for (const houses of squares.values()) {
     const positions = [],
-      colours = [];
-    const polygon = (colour, ...points) => {
+      colours = [],
+      surfaces = [];
+    let ground = 0;
+    const polygon = (cover, ...points) => {
+      const { colour, kind, lamp } = cover.colour ? cover : { colour: cover, kind: 0 };
       if (!tints.has(colour)) tints.set(colour, tint.set(colour).convertSRGBToLinear().toArray());
       for (let i = 1; i < points.length - 1; i++)
         for (const k of [0, i, i + 1]) {
           positions.push(...points[k]);
           colours.push(...tints.get(colour));
+          surfaces.push(kind, points[k][1] - ground, lamp ? 2 : 1);
         }
     };
     for (const house of houses) {
       const [x, y, angle, length, width] = house;
       const isNear = !!westTile(x, y);
-      drawHouse(house, highestCorner(house) + (isNear ? 0.1 : 0.25), polygon, isNear);
+      ground = highestCorner(house) + (isNear ? 0.1 : 0.25);
+      drawHouse(house, ground, polygon, isNear);
       if (isNear) obstacles.push([x, y, angle, length / 2 + 0.35, width / 2 + 0.35]);
     }
     const geometry = buildGeometry(positions, new Array((positions.length / 3) * 2).fill(0));
     geometry.setAttribute('color', new THREE.Float32BufferAttribute(colours, 3));
+    geometry.setAttribute('baked', new THREE.Float32BufferAttribute(surfaces, 3));
     addMesh(
       geometry,
       material,
