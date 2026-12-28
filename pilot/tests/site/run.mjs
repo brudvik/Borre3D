@@ -58,6 +58,18 @@ const dropPicture = (selector, name) => `(async () => {
       .dispatchEvent(new DragEvent(type, { bubbles: true, cancelable: true, dataTransfer }));
 })()`;
 
+/** The page is asked for each time, and its files are kept by the browser. */
+async function checkCaching() {
+  const answer = await fetch(`${site.address}/`);
+  assert.equal(answer.headers.get('cache-control'), 'no-cache');
+  const [, scene] = (await answer.text()).match(/src="(assets\/scene\.[^"]+)"/);
+  const { headers } = await fetch(`${site.address}/${scene}`);
+  assert.match(headers.get('cache-control'), /immutable/);
+  assert.match(headers.get('content-encoding'), /br|gzip/);
+  assert.equal((await fetch(`${site.address}/kirkebakken.html`)).status, 404);
+  console.log('pass the page is small, and its files are compressed and kept');
+}
+
 /** The owner, from an empty server to the empty inbox. */
 async function setUp({ page }) {
   await page.send('WebAuthn.enable');
@@ -176,6 +188,7 @@ async function readOnPhone({ page }) {
 
 let failed = false;
 try {
+  await checkCaching();
   await setUp(owner);
   await sendIn(visitor);
   await review(owner);

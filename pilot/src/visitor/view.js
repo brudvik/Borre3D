@@ -12,6 +12,8 @@ import { state } from '../core/state.js';
  */
 export function showPhoto(on) {
   state.photoMode = on;
+  // the photo is large, and most visitors never ask for it
+  if (on && !byId('photo').src) byId('photo').src = DATA.images.photo1960;
   byId('photo-button').setAttribute('aria-pressed', on);
   byId('photo-blend').style.display = on ? 'flex' : 'none';
   byId('photo').style.opacity = on ? byId('photo-opacity').value / 100 : 0;

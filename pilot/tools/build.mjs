@@ -1,9 +1,14 @@
 /**
- * @file Builds index.html: one file with code, styles, data and images, which can be opened without a server.
+ * @file Builds the model in two shapes.
  *
- * Usage: node pilot/tools/build.mjs [output file]
+ * - `index.html` and the folder `assets`, for a server. The page is small. Styles, code, data, pictures and sounds are
+ *   files of their own, with a checksum in the name, so that a browser never has to fetch the same file twice.
+ * - `kirkebakken.html`: everything in one file, which can be opened without a server.
+ *
+ * Usage: node pilot/tools/build.mjs
  */
-import { readFileSync, writeFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { bundle } from './bundle.mjs';
@@ -15,7 +20,7 @@ export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '
 const STYLES = ['base', 'hud', 'controls', 'panels', 'contribute', 'touch', 'responsive', 'phone'];
 
 /** Data files, by the name they have in the `DATA` object. */
-const DATA_FILES = ['scene', 'buildings', 'register', 'facades', 'places', 'roads', 'town-hall'];
+const DATA_FILES = ['buildings', 'register', 'facades', 'places', 'roads', 'town-hall'];
 
 /** Pictures, by the name they have in `DATA.images`. */
 const IMAGES = {
@@ -81,55 +86,135 @@ const SOUNDS = [
   'bus-horn.mp3',
 ];
 
+/** The model in one file. The small page sends people here when it is opened without a server. */
+const STANDALONE = 'kirkebakken.html';
+
+/** What each kind of picture and sound is called on the web. */
+const MEDIA_TYPES = { '.jpg': 'image/jpeg', '.mp3': 'audio/mpeg', '.wav': 'audio/wav' };
+
 /** Reads a text file in the pilot folder. */
 const text = (name) => readFileSync(path.join(ROOT, name), 'utf8').replaceAll('\r\n', '\n');
 
 /**
- * Reads all data and pictures into the object that the page sees as `DATA`.
+ * Puts a file inside the page, as an address that holds the whole file.
  *
- * @returns {Object}
+ * @param {string} name - file name
+ * @param {Buffer} content - the file
+ * @returns {string} address
  */
-function readData() {
+const embed = (name, content) =>
+  `data:${MEDIA_TYPES[path.extname(name)]};base64,${content.toString('base64')}`;
+
+/**
+ * Collects all data. Pictures and sounds become addresses.
+ *
+ * @param {function(string, Buffer): string} place - gives a file an address
+ * @returns {Object} what the page sees as `DATA`, without the scene
+ */
+function readData(place) {
+  const media = (file) => place(path.basename(file), readFileSync(path.join(ROOT, 'data', file)));
   const data = Object.fromEntries(DATA_FILES.map((name) => [name, JSON.parse(text(`data/${name}.json`))]));
-  const picture = (file) =>
-    `data:image/jpeg;base64,${readFileSync(path.join(ROOT, 'data', file)).toString('base64')}`;
-  data.images = Object.fromEntries(Object.entries(IMAGES).map(([name, file]) => [name, picture(file)]));
-  for (const name of GROUND) data.images[`ground-${name}`] = picture(`ground-${name}.jpg`);
-  for (const name of ROAD_MASKS) data.images[`road-mask-${name}`] = picture(`road-mask-${name}.jpg`);
-  data.surfaces = SURFACES.map((name) => picture(`surfaces/${name}.jpg`));
-  data.sounds = Object.fromEntries(
-    SOUNDS.map((file) => [
-      path.parse(file).name,
-      readFileSync(path.join(ROOT, 'data/sounds', file)).toString('base64'),
-    ]),
-  );
+  data.images = Object.fromEntries(Object.entries(IMAGES).map(([name, file]) => [name, media(file)]));
+  for (const name of GROUND) data.images[`ground-${name}`] = media(`ground-${name}.jpg`);
+  for (const name of ROAD_MASKS) data.images[`road-mask-${name}`] = media(`road-mask-${name}.jpg`);
+  data.surfaces = SURFACES.map((name) => media(`surfaces/${name}.jpg`));
+  data.sounds = Object.fromEntries(SOUNDS.map((file) => [path.parse(file).name, media(`sounds/${file}`)]));
   return data;
 }
 
 /**
- * Builds the whole page.
+ * The scripts of the page, in the order they run. The scene is large and seldom changes, so it is a file of its own.
  *
+ * @param {function(string, Buffer): string} place - gives a picture or a sound an address
+ * @returns {Array<[string, string]>} name and code
+ */
+function readScripts(place) {
+  return [
+    ['three.js', text('src/vendor/three.min.js')],
+    ['data.js', `const DATA = ${JSON.stringify(readData(place))};\n`],
+    ['scene.js', `DATA.scene = ${JSON.stringify(JSON.parse(text('data/scene.json')))};\n`],
+    ['model.js', bundle(path.join(ROOT, 'src/main.js'))],
+  ];
+}
+
+/**
+ * Fills in the page.
+ *
+ * @param {string} styles - elements with the styles
+ * @param {string} scripts - elements with the scripts
  * @returns {string} HTML
  */
-export function buildPage() {
-  const styles = STYLES.map((name) => text(`src/page/styles/${name}.css`)).join('\n');
-  // "</script" inside a string would end the script element
-  const data = JSON.stringify(readData()).replaceAll('</', '<\\/');
-  const scripts = [
-    `<script>${text('src/vendor/three.min.js')}</script>`,
-    `<script>const DATA = ${data};</script>`,
-    `<script>\n${bundle(path.join(ROOT, 'src/main.js'))}</script>`,
-  ].join('\n');
+function fillPage(styles, scripts) {
   return text('src/page/index.html')
     .replace('<!-- build:about -->', () => text('src/page/about.html'))
     .replace('<!-- build:contribute -->', () => text('src/page/contribute.html'))
-    .replace('<!-- build:styles -->', () => `<style>\n${styles}</style>`)
+    .replace('<!-- build:styles -->', () => styles)
     .replace('<!-- build:scripts -->', () => scripts);
 }
 
+/** All style sheets as one. */
+const readStyles = () => STYLES.map((name) => text(`src/page/styles/${name}.css`)).join('\n');
+
+/**
+ * Builds the model as one file.
+ *
+ * @returns {string} HTML
+ */
+export function buildStandalone() {
+  // "</script" inside a string would end the script element
+  const scripts = readScripts(embed).map(
+    ([name, code]) =>
+      `<script>\n${/^(data|scene)/.test(name) ? code.replaceAll('</', '<\\/') : code}</script>`,
+  );
+  return fillPage(`<style>\n${readStyles()}</style>`, scripts.join('\n'));
+}
+
+/**
+ * Builds the model for a server.
+ *
+ * @returns {{page: string, assets: Map<string, Buffer>}} the small page, and the files in `assets` by name
+ */
+export function buildSite() {
+  const assets = new Map();
+  const place = (name, content) => {
+    const { name: stem, ext } = path.parse(name);
+    const checksum = createHash('sha256').update(content).digest('hex').slice(0, 10);
+    const file = `${stem}.${checksum}${ext}`;
+    assets.set(file, content);
+    return `assets/${file}`;
+  };
+  const scripts = readScripts(place).map(
+    ([name, code]) => `<script defer src="${place(name, Buffer.from(code))}"></script>`,
+  );
+  // a browser does not let a page without a server read its own pictures
+  const withoutServer = `<script>
+      if (location.protocol == 'file:') location.replace('${STANDALONE}' + location.search + location.hash);
+    </script>`;
+  const styles = `<link rel="stylesheet" href="${place('style.css', Buffer.from(readStyles()))}" />`;
+  return { page: fillPage(`${withoutServer}\n    ${styles}\n    ${scripts.join('\n    ')}`, ''), assets };
+}
+
+/**
+ * Writes the model for a server.
+ *
+ * @param {string} folder - where to put `index.html` and `assets`. Old files in `assets` are removed
+ * @returns {{page: string, assets: Map<string, Buffer>}} what was written
+ */
+export function writeSite(folder) {
+  const site = buildSite();
+  rmSync(path.join(folder, 'assets'), { recursive: true, force: true });
+  mkdirSync(path.join(folder, 'assets'), { recursive: true });
+  for (const [name, content] of site.assets) writeFileSync(path.join(folder, 'assets', name), content);
+  writeFileSync(path.join(folder, 'index.html'), site.page);
+  return site;
+}
+
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  const output = path.resolve(process.argv[2] ?? path.join(ROOT, 'index.html'));
-  const page = buildPage();
-  writeFileSync(output, page);
-  console.log(`${output}: ${Math.round(page.length / 1024)} KB`);
+  const { page, assets } = writeSite(ROOT);
+  const standalone = buildStandalone();
+  writeFileSync(path.join(ROOT, STANDALONE), standalone);
+  const size = (length) => `${Math.round(length / 1024)} KB`;
+  const total = [...assets.values()].reduce((sum, { length }) => sum + length, 0);
+  console.log(`index.html: ${size(page.length)}, and ${assets.size} files in assets: ${size(total)}`);
+  console.log(`${STANDALONE}: ${size(standalone.length)}, everything in one file`);
 }

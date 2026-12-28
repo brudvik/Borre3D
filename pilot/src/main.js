@@ -91,16 +91,37 @@ function refreshCard() {
 }
 
 /**
+ * Covers the model with a message, and a button that loads the page again.
+ *
+ * @param {string} message - what happened
+ */
+function offerReload(message) {
+  document.getElementById('loading')?.remove();
+  const box = document.createElement('div');
+  box.id = 'loading';
+  box.innerHTML = `<div>${message} <button>Last inn på nytt</button></div>`;
+  box.querySelector('button').onclick = () => location.reload();
+  document.body.append(box);
+}
+
+/**
  * Explains what happened if the browser takes the graphics memory back, which phones do when they need it.
  */
 function watchGraphicsMemory() {
-  view.addEventListener('webglcontextlost', () => {
-    const box = document.createElement('div');
-    box.id = 'loading';
-    box.innerHTML = '<div>Mobilen trengte minnet til noe annet. <button>Last inn på nytt</button></div>';
-    box.querySelector('button').onclick = () => location.reload();
-    document.body.append(box);
-  });
+  view.addEventListener('webglcontextlost', () => offerReload('Mobilen trengte minnet til noe annet.'));
+}
+
+/**
+ * Opens the model at the right place and time, once the world is built.
+ */
+function openModel() {
+  if (isMobile) sharedUniforms.uCloudSteps.value = 7;
+  openAddress(location.hash.slice(1));
+  openTime();
+  initWeather();
+  state.ready = true;
+  setTimeout(() => (byId('hint').style.opacity = 0), 14000);
+  window.pilot = testApi;
 }
 
 /** What the browser tests may use. */
@@ -147,13 +168,10 @@ initHousePicking();
 watchGraphicsMemory();
 initContribute().then(refreshCard);
 resizeView();
-buildWorld().then(() => {
-  if (isMobile) sharedUniforms.uCloudSteps.value = 7;
-  openAddress(location.hash.slice(1));
-  openTime();
-  initWeather();
-  state.ready = true;
-  setTimeout(() => (byId('hint').style.opacity = 0), 14000);
-  window.pilot = testApi;
-});
+buildWorld()
+  .then(openModel)
+  .catch((error) => {
+    console.error(error);
+    offerReload('Modellen kunne ikke åpnes.');
+  });
 requestAnimationFrame(renderFrame);

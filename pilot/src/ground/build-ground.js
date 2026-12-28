@@ -3,7 +3,8 @@
  */
 import { specialBox } from '../core/building-parts.js';
 import { SCENE } from '../core/helpers.js';
-import { imageTexture, loadImage } from '../core/materials.js';
+import { loadImage } from '../core/load-image.js';
+import { imageTexture } from '../core/materials.js';
 import { insideFar, insideNear, insidePark, isCovered, westTile } from '../core/terrain.js';
 import { readRoadMasks } from '../sound/ground-surface.js';
 import { grassGround, layGrass } from './grass.js';

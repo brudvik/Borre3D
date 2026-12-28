@@ -3,7 +3,15 @@
 A walkable 3D model of Kirkebakken in Borre, Horten, as it looked around 1960. It is built from old aerial photos,
 maps, lidar data, drawings and local knowledge. The text in the model is Norwegian; the code is English.
 
-`pilot/index.html` is the whole model in one file. It needs no server and no network. It is generated, and not in git.
+`npm run build` makes the model in two shapes. Both are generated, and not in git:
+
+- `pilot/index.html` is a small page for a server. Code, data, pictures and sounds are files in `pilot/assets`, with a
+  checksum in the name, so that browsers fetch each of them only once. Sounds and the aerial photo wait until needed.
+- `pilot/kirkebakken.html` is the whole model in one file. It needs no server and no network, and can be given away on a
+  memory stick. `index.html` sends people here when it is opened as a file.
+
+The model has no framework. Nearly all of it is WebGL, and the few buttons are plain HTML; Angular is used in the admin,
+where there are forms and lists.
 
 Served by the [API](backend/README.md), the model also gets a form where visitors can send in pictures and information.
 The form is hidden when there is no server.
@@ -15,9 +23,10 @@ tests of the API and the site need Docker, and Node 22.
 
 | Command | What it does |
 | --- | --- |
-| `npm run build` | builds `pilot/index.html` |
+| `npm run build` | builds `pilot/index.html` with `pilot/assets`, and `pilot/kirkebakken.html` |
+| `npm start` | builds the model, and serves it at http://127.0.0.1:8360 |
 | `npm test` | quick tests: code rules, bundler and data |
-| `npm run test:browser` | opens the model in headless Chrome and uses it (about two minutes) |
+| `npm run test:browser` | opens the model in headless Chrome and uses it |
 | `npm run test:browser -- hud houses` | only some of the scenarios in `pilot/tests/browser/scenarios` |
 | `npm run site` | makes the finished site in `artifacts/site`: model, API and admin |
 | `npm run test:backend` | the API against MySQL 5.7 and 8.4 in Docker |
@@ -33,7 +42,7 @@ tests of the API and the site need Docker, and Node 22.
 | `pilot/src/page` | HTML, style sheets and the text of the panel "Hva er ekte?" |
 | `pilot/data` | what the model shows: terrain, houses, trees, the house register and ground pictures |
 | `pilot/docs` | [data formats](pilot/docs/DATA.md) and [sources and decisions](pilot/docs/SOURCES.md) |
-| `pilot/tools` | the build script and a small bundler |
+| `pilot/tools` | the build script, a small bundler and a small web server |
 | `pilot/pipeline` | Python scripts that measure the photos and maps, and write `pilot/data` |
 | `pilot/tests` | unit tests and browser tests |
 | `backend` | [the API](backend/README.md): .NET 10, MySQL and CQRS |
@@ -75,7 +84,7 @@ When a rule is broken, split or document the code. Do not raise the limits.
 
 ## Addresses
 
-Add these to the address of `index.html`:
+Add these to the address of the model:
 
 - `#krysset`: a place in the menu (`pilot/data/places.json`)
 - `#BORRE-007`: a house, with its card open

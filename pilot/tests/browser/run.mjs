@@ -11,7 +11,8 @@ import { existsSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSy
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { buildPage } from '../../tools/build.mjs';
+import { buildStandalone, writeSite } from '../../tools/build.mjs';
+import { serve } from '../../tools/serve.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 
@@ -23,6 +24,9 @@ const TIMEOUT = 110;
 
 /** Scenarios that measure speed, and must have the machine to themselves. */
 const ALONE = ['frame-rate'];
+
+/** Scenarios that open the model that is one file, without a server. */
+const WITHOUT_SERVER = ['standalone'];
 
 /** Window size of scenarios that need another one than the default. */
 const WINDOW = { hud: '1920,1080', 'frame-rate': '1920,1080' };
@@ -69,10 +73,11 @@ const waitForModel = setInterval(async () => {
  *
  * @param {string} name - name of the scenario
  * @param {string} page - the built page
- * @param {string} folder - temporary folder
+ * @param {string} folder - temporary folder, which the server serves
+ * @param {string} server - address of the server
  * @returns {Promise<{name: string, lines: string[], failed: boolean}>}
  */
-function runScenario(name, page, folder) {
+function runScenario(name, page, folder, server) {
   const file = path.join(folder, `${name}.html`);
   const end = page.lastIndexOf('</body>');
   writeFileSync(file, page.slice(0, end) + scenarioScript(name) + page.slice(end));
@@ -84,7 +89,7 @@ function runScenario(name, page, folder) {
     '--remote-debugging-port=0',
     '--enable-logging=stderr',
     '--v=0',
-    pathToFileURL(file).href,
+    WITHOUT_SERVER.includes(name) ? pathToFileURL(file).href : `${server}/${name}.html`,
   ]);
   return new Promise((resolve) => {
     let log = '';
@@ -112,12 +117,19 @@ function runScenario(name, page, folder) {
  * @returns {Promise<boolean>} true if everything passed
  */
 async function runAll(names) {
-  const page = buildPage();
   const folder = mkdtempSync(path.join(tmpdir(), 'borre3d-'));
+  const { page } = writeSite(folder);
+  const standalone = names.some((name) => WITHOUT_SERVER.includes(name)) ? buildStandalone() : '';
+  const server = await serve(folder, 0);
   let passed = true;
   const work = async (queue) => {
     for (let name = queue.shift(); name; name = queue.shift()) {
-      const result = await runScenario(name, page, folder);
+      const result = await runScenario(
+        name,
+        WITHOUT_SERVER.includes(name) ? standalone : page,
+        folder,
+        server.address,
+      );
       if (result.failed) passed = false;
       console.log(`${result.failed ? 'FAIL' : 'pass'} ${name}`);
       for (const line of result.lines) console.log(`  ${line.replace('TEST ', '')}`);
@@ -126,6 +138,7 @@ async function runAll(names) {
   const together = names.filter((name) => !ALONE.includes(name));
   await Promise.all(Array.from({ length: PARALLEL }, () => work(together)));
   await work(names.filter((name) => ALONE.includes(name)));
+  server.close();
   try {
     rmSync(folder, { recursive: true, force: true, maxRetries: 5, retryDelay: 300 });
   } catch {

@@ -17,7 +17,7 @@ builder.Services.AddInfrastructure(builder.Configuration);
 builder.Services.AddAdminAuth();
 builder.Services.AddRateLimits();
 builder.Services.AddReverseProxy(builder.Configuration);
-// The model is one large page. Only pages, scripts and styles are compressed; they hold nothing secret.
+// The scene is a large script. Only pages, scripts and styles are compressed; they hold nothing secret.
 builder.Services.AddResponseCompression(o =>
 {
     o.EnableForHttps = true;

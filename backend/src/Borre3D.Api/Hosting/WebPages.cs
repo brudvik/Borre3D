@@ -11,13 +11,15 @@ public static class WebPages
         app.UseDefaultFiles();
         app.UseStaticFiles(new StaticFileOptions
         {
-            // pages must be fetched again after an update; the admin's other files have a checksum in their name
+            // pages must be fetched again after an update; the other files have a checksum in their name
             OnPrepareResponse = c => c.Context.Response.Headers.CacheControl =
                 c.File.Name.EndsWith(".html", StringComparison.OrdinalIgnoreCase)
                     ? "no-cache"
-                    : c.Context.Request.Path.StartsWithSegments("/admin") ? "public, max-age=31536000, immutable" : "public, max-age=3600",
+                    : HasChecksum(c.Context.Request.Path) ? "public, max-age=31536000, immutable" : "public, max-age=3600",
         });
     }
+
+    private static bool HasChecksum(PathString path) => path.StartsWithSegments("/admin") || path.StartsWithSegments("/assets");
 
     /// <summary>Lets the admin handle its own addresses, such as <c>/admin/setup</c>.</summary>
     /// <param name="app">The application.</param>

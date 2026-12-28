@@ -72,19 +72,6 @@ export function canvasTexture(width, height, draw) {
 }
 
 /**
- * Loads an image.
- *
- * @param {string} source - address of the image
- */
-export function loadImage(source) {
-  return new Promise((r) => {
-    const i = new Image();
-    i.onload = () => r(i);
-    i.src = source;
-  });
-}
-
-/**
  * Texture from a loaded image.
  *
  * @param {HTMLImageElement} image - image

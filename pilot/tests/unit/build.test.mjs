@@ -2,13 +2,14 @@
  * @file Tests the bundler, and that the model can be built.
  */
 import assert from 'node:assert/strict';
-import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { after, test } from 'node:test';
 import vm from 'node:vm';
-import { ROOT, buildPage } from '../../tools/build.mjs';
+import { ROOT, buildSite, buildStandalone } from '../../tools/build.mjs';
 import { bundle, collectModules } from '../../tools/bundle.mjs';
+import { serve } from '../../tools/serve.mjs';
 import { ownFiles } from './files.mjs';
 
 const folder = mkdtempSync(path.join(tmpdir(), 'borre3d-bundle-'));
@@ -72,17 +73,53 @@ test('every module is used, and nothing is imported in vain', () => {
   assert.deepEqual(vain, []);
 });
 
-test('the page builds, is the same every time, and its scripts parse', () => {
-  const page = buildPage();
-  assert.equal(buildPage(), page);
-  assert.doesNotMatch(page, /<!-- build:/);
+test('the standalone page builds, is the same every time, and its scripts parse', () => {
+  const page = buildStandalone();
+  assert.equal(buildStandalone(), page);
+  assert.doesNotMatch(page, /<!-- build:|assets\//);
   const scripts = [...page.matchAll(/<script>([\s\S]*?)<\/script>/g)].map((match) => match[1]);
-  assert.equal(scripts.length, 3);
+  assert.equal(scripts.length, 4);
   for (const script of scripts) new vm.Script(script);
 });
 
+test('the page for a server is small, and everything it asks for is there', () => {
+  const { page, assets } = buildSite();
+  assert.ok(page.length < 100 * 1024, `the page is ${page.length} characters`);
+  assert.doesNotMatch(page, /<!-- build:|base64/);
+  const texts = [...assets]
+    .filter(([name]) => /\.(js|css)$/.test(name))
+    .map(([, content]) => String(content));
+  const asked = [page, ...texts].flatMap((code) => [...code.matchAll(/"assets\/([^"]+)"/g)]);
+  assert.deepEqual(new Set(asked.map((match) => match[1])), new Set(assets.keys()));
+  for (const name of assets.keys()) assert.match(name, /^[\w-]+\.[0-9a-f]{10}\.(js|css|jpg|mp3|wav)$/);
+  assert.deepEqual([...buildSite().assets.keys()], [...assets.keys()]);
+});
+
+test('the small server gives the files of the model, and nothing else', async () => {
+  mkdirSync(path.join(folder, 'assets'));
+  writeFileSync(path.join(folder, 'index.html'), 'the page');
+  writeFileSync(path.join(folder, 'assets/a.1.js'), 'code');
+  writeFileSync(path.join(folder, 'secret.txt'), 'secret');
+  const server = await serve(folder, 0);
+  try {
+    const ask = (name) => fetch(server.address + name);
+    assert.equal(await (await ask('/')).text(), 'the page');
+    assert.match((await ask('/assets/a.1.js')).headers.get('content-type'), /javascript/);
+    for (const name of [
+      '/secret.txt',
+      '/assets',
+      '/missing.html',
+      '/..%2f..%2fpackage.json',
+      '/assets/..%5ca.js',
+    ])
+      assert.equal((await ask(name)).status, 404, name);
+  } finally {
+    server.close();
+  }
+});
+
 test('every element the code looks up is on the page', () => {
-  const page = buildPage();
+  const page = buildStandalone();
   const looked = ownFiles(['.js'], 'pilot/src').flatMap(({ text }) => [
     ...text.matchAll(/byId\('([^']+)'\)/g),
   ]);

@@ -13,8 +13,13 @@ const SKIPPED = new RegExp(
     '|dist|bin|obj|out-tsc|\\.angular|Migrations|App_Data)(/|$)',
 );
 
-/** Generated files. */
-const GENERATED = new Set(['pilot/index.html', 'research/index.html']);
+/** Generated files and folders. */
+const GENERATED = new Set([
+  'pilot/index.html',
+  'pilot/kirkebakken.html',
+  'pilot/assets',
+  'research/index.html',
+]);
 
 /**
  * Lists our own files with one of the given extensions.

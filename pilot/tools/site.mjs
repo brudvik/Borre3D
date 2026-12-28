@@ -4,10 +4,10 @@
  * Copy the folder to the server, or run it here. The data folder `App_Data` is never touched.
  */
 import { execFileSync } from 'node:child_process';
-import { cpSync, existsSync, mkdirSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, rmSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { buildPage } from './build.mjs';
+import { writeSite } from './build.mjs';
 
 /** The top of the repository. */
 const REPOSITORY = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
@@ -44,6 +44,6 @@ run(process.execPath, [angular, 'build'], 'admin');
 const pages = path.join(SITE, 'wwwroot');
 rmSync(pages, { recursive: true, force: true });
 mkdirSync(pages, { recursive: true });
-writeFileSync(path.join(pages, 'index.html'), buildPage());
+writeSite(pages);
 cpSync(path.join(REPOSITORY, 'admin/dist'), path.join(pages, 'admin'), { recursive: true });
 console.log(`The site is in ${SITE}`);

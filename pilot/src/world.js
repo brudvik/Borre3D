@@ -4,7 +4,8 @@
 import { buildChurch } from './church/church.js';
 import { placeGravestones } from './church/churchyard.js';
 import { byId } from './core/helpers.js';
-import { imageTexture, loadImage, paint } from './core/materials.js';
+import { loadImage } from './core/load-image.js';
+import { imageTexture, paint } from './core/materials.js';
 import { obstacles, sharedDummy } from './core/meshes.js';
 import { state } from './core/state.js';
 import { buildCrossroadsFacades } from './crossroads/crossroads.js';
@@ -40,13 +41,18 @@ import { plantDistantForest, plantMeasuredTrees } from './vegetation/trees.js';
  * Loads the images and builds everything.
  */
 export async function buildWorld() {
-  const [churchGlassImage] = await Promise.all([loadImage(DATA.images.churchGlass), loadGround()]);
-  state.startMemorialMap = imageTexture(await loadImage(DATA.images.startMemorial));
+  // all at once: one after the other would mean waiting for the network several times
+  const [churchGlassImage, startMemorialImage, surfaces] = await Promise.all([
+    loadImage(DATA.images.churchGlass),
+    loadImage(DATA.images.startMemorial),
+    loadSurfaces(isMobile ? 512 : 1024),
+    loadGround(),
+  ]);
+  state.startMemorialMap = imageTexture(startMemorialImage);
   state.startMemorialMap.anisotropy = 8;
   const churchGlassMap = imageTexture(churchGlassImage);
   churchGlassMap.anisotropy = 8;
-  sharedUniforms.surfaceMap.value = await loadSurfaces(isMobile ? 512 : 1024);
-  byId('photo').src = DATA.images.photo1960;
+  sharedUniforms.surfaceMap.value = surfaces;
   bakeContactShadows();
 
   buildGround();

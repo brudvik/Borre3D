@@ -4,6 +4,7 @@
  * All of them are layers of one texture. Red is the brightness, where .5 is the mean, so that the colours of the houses
  * stay as they are. Green and blue are the slope to the right and upwards. The pictures are from Poly Haven (CC0).
  */
+import { loadImage } from '../core/load-image.js';
 
 /** Texture arrays need WebGL 2. Without it, the surfaces are plain. */
 const HAS_LAYERS = typeof WebGL2RenderingContext != 'undefined';
@@ -16,14 +17,7 @@ const HAS_LAYERS = typeof WebGL2RenderingContext != 'undefined';
  */
 export async function loadSurfaces(size) {
   if (!HAS_LAYERS) return null;
-  const pictures = await Promise.all(
-    DATA.surfaces.map(async (source) => {
-      const image = new Image();
-      image.src = source;
-      await image.decode();
-      return image;
-    }),
-  );
+  const pictures = await Promise.all(DATA.surfaces.map(loadImage));
   const canvas = document.createElement('canvas');
   canvas.width = canvas.height = size;
   const draw = canvas.getContext('2d', { willReadFrequently: true });
