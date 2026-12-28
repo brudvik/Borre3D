@@ -19,18 +19,18 @@ const LAMPS_GLSL = `
 `;
 
 /**
- * Height of the ground at the highest corner of a house.
+ * Height of the ground at the highest and the lowest corner of a house.
  *
  * @param {Array} house - from SCENE.farHouses
  */
-function highestCorner([x, y, angle, length, width]) {
+function cornerHeights([x, y, angle, length, width]) {
   const [cos, sin] = [Math.cos(angle) / 2, Math.sin(angle) / 2];
   const heights = [-1, 1].flatMap((a) =>
     [-1, 1].map((b) =>
       groundHeight(x + cos * a * length - sin * b * width, y + sin * a * length + cos * b * width),
     ),
   );
-  return Math.max(...heights);
+  return { highest: Math.max(...heights), lowest: Math.min(...heights) };
 }
 
 /**
@@ -72,8 +72,9 @@ export function buildDistantHouses() {
     for (const house of houses) {
       const [x, y, angle, length, width] = house;
       const isNear = !!westTile(x, y);
-      ground = highestCorner(house) + (isNear ? 0.1 : 0.25);
-      drawHouse(house, ground, polygon, isNear);
+      const { highest, lowest } = cornerHeights(house);
+      ground = highest + (isNear ? 0.1 : 0.25);
+      drawHouse(house, ground, polygon, isNear, Math.min(-1.6, lowest - ground - 0.6));
       if (isNear) obstacles.push([x, y, angle, length / 2 + 0.35, width / 2 + 0.35]);
     }
     const geometry = buildGeometry(positions, new Array((positions.length / 3) * 2).fill(0));

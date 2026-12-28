@@ -12,13 +12,13 @@ import { canvasTexture, paint, standardMaterial } from '../core/materials.js';
 import { createRandom } from '../core/random.js';
 import { groundHeight } from '../core/terrain.js';
 import { bareGlass } from '../core/window-glass.js';
-import { addEarthRamp } from './earth-ramp.js';
+import { addEarthRamp, RAMP_END } from './earth-ramp.js';
 
 /** Middle of the tall part in metres, and its direction in radians. X runs north along it, and Z east to the yard. */
-const FARM_BARN = [-562.7, -43.1, 1.517];
+const FARM_BARN = [-559.7, -43.2, 1.517];
 
 /** The tall part: half the length and width, and the heights of the eaves and the ridge. */
-const TALL = { X: 6.75, Z: 4, eaves: 4.6, ridge: 7.6 };
+const TALL = { X: 6.75, Z: 3.5, eaves: 4.6, ridge: 7.6 };
 
 /** The lower part in the north: where it ends, and the heights of the eaves and the ridge. */
 const LOWER = { far: 12.45, eaves: 3.4, ridge: 5.8 };
@@ -231,9 +231,9 @@ export function buildSandeveienBarn() {
   build.window('l', 3.3, 1, 1.9, 1, -Z, barnPanes);
 
   // to the right of the ramp are two gates, and the last one was used as a garage
-  for (const a of [8.2, 11]) addGate(build, a, Math.min(-0.05, ground(a, Z) + 0.06), 2.35, 2.5);
+  for (const a of [8.2, 11]) addGate(build, a, -0.05, 2.35, 2.5);
   addLoftGate(build, sheets);
-  addEarthRamp(build, { ...LOFT_GATE, wall: Z, foot: ground(LOFT_GATE.X, Z + 9.5) - 0.12 });
+  addEarthRamp(build, { ...LOFT_GATE, wall: Z, foot: ground(LOFT_GATE.X, Z + RAMP_END) - 0.12 });
   addBarnAnnex(build, sheets);
   build.obstruct((LOWER.far - X) / 2, 0, (X + LOWER.far) / 2 + 0.35, Z + 0.35);
   build.finish();

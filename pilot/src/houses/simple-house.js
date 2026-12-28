@@ -167,8 +167,9 @@ function drawBargeboards(side, l, w, low, high, polygon, at) {
  * @param {function((string|Object), ...number[][]): void} polygon - draws one polygon, in a colour or as
  *   `{ colour, kind }` with a surface
  * @param {boolean} isNear - whether people can walk there
+ * @param {number} foot - how far below `ground` the walls must reach, as a negative height
  */
-export function drawHouse(data, ground, polygon, isNear) {
+export function drawHouse(data, ground, polygon, isNear, foot) {
   const [x, y, angle, length, width] = data;
   const house = describeHouse(data);
   const { isBarn, isOutbuilding, isFlat, eaves, ridge, wall, roof } = house;
@@ -179,11 +180,11 @@ export function drawHouse(data, ground, polygon, isNear) {
   const at = (a, b, h) => [x + cos * a - sin * b, ground + h, -(y + sin * a + cos * b)];
   const [l, w] = [length / 2, width / 2];
   for (const e of [-1, 1]) {
-    polygon(outside, at(-l, e * w, -1.6), at(l, e * w, -1.6), at(l, e * w, eaves), at(-l, e * w, eaves));
+    polygon(outside, at(-l, e * w, foot), at(l, e * w, foot), at(l, e * w, eaves), at(-l, e * w, eaves));
     polygon(
       outside,
-      at(e * l, -w, -1.6),
-      at(e * l, w, -1.6),
+      at(e * l, -w, foot),
+      at(e * l, w, foot),
       at(e * l, w, eaves),
       at(e * l, 0, ridge),
       at(e * l, -w, eaves),
@@ -191,10 +192,18 @@ export function drawHouse(data, ground, polygon, isNear) {
     if (isNear)
       polygon(
         covered('#77746c', SURFACE.stone),
-        at(-l, e * (w + 0.04), -1.6),
-        at(l, e * (w + 0.04), -1.6),
+        at(-l, e * (w + 0.04), foot),
+        at(l, e * (w + 0.04), foot),
         at(l, e * (w + 0.04), 0.3),
         at(-l, e * (w + 0.04), 0.3),
+      );
+    if (isNear)
+      polygon(
+        covered('#77746c', SURFACE.stone),
+        at(e * (l + 0.04), -w, foot),
+        at(e * (l + 0.04), w, foot),
+        at(e * (l + 0.04), w, 0.3),
+        at(e * (l + 0.04), -w, 0.3),
       );
   }
   drawWindows(house, length, width, polygon, at, isNear);

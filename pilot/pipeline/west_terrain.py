@@ -55,6 +55,12 @@ def _remove_modern_ground(heights, polygon):
     heights[part] = heights[part] * (1 - weight) + filled * weight
 
 
+def _level(heights, place):
+    """Raise or lower a yard to one height, with a slope of a few metres around it."""
+    weight = np.clip(blur((AREA.polygon(place["area"]) > .5).astype("f4"), 2) * 1.8, 0, 1)
+    heights += (place["level"] - heights) * weight
+
+
 def levels_along(heights, points, unknown, area=AREA):
     """The height of a road or a track along its line. Where today's ground says nothing, it is even."""
     around = [sample_raster(heights, points[:, 0] + dx, points[:, 1] + dy, area)
@@ -121,6 +127,8 @@ def west_ground():
     heights = wide_height(*AREA.grid()).astype("f4")
     for polygon in config["modernGround"]:
         _remove_modern_ground(heights, polygon)
+    for place in config["levelled"]:
+        _level(heights, place)
     tracks = [dense(config[name])[0] for name in ("mainLine", "loopLine")]
     lines = {}
     for name, line, unknown in (("road", config["road"] + config["stationRoad"][1:], config["unknownRoadLevels"]),

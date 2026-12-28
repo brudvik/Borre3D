@@ -9,6 +9,9 @@ import { turfGround } from '../park/turf-roof.js';
 /** Weathered planks. */
 const GREY_PLANKS = paint('#8a8577', { kind: 1, side: 2 });
 
+/** How far out from the wall the ramp ends, so that a car can pass between it and the main house. */
+export const RAMP_END = 5.3;
+
 /**
  * The earth ramp: a broad bank of grass that stops before the wall, and a bridge of planks over the gap.
  *
@@ -16,7 +19,7 @@ const GREY_PLANKS = paint('#8a8577', { kind: 1, side: 2 });
  * @param {Object} gate - the gate it leads to: middle X, half the width, the sill, the wall, and the ground at the foot
  */
 export function addEarthRamp(build, { X, half, sill, wall, foot }) {
-  const [near, end, top] = [wall + 1.3, wall + 9.5, sill - 0.35];
+  const [near, end, top] = [wall + 1.3, wall + RAMP_END, sill - 0.35];
   const turf = turfGround(createRandom(28));
   /** Cross sections from the wall and out: distance, height, and half the width of the top. */
   const steps = [0, 0.25, 0.5, 0.75, 1].map((t) => [
@@ -67,5 +70,5 @@ export function addEarthRamp(build, { X, half, sill, wall, foot }) {
       tilt,
     );
   for (const e of [-1, 1]) build.box(0.16, 0.2, 1.7, GREY_PLANKS, X + e * 1.1, top - 0.12, wall + 0.75, tilt);
-  build.obstruct(X - 0.8, wall + 3.4, half + 1.9, 3.4);
+  build.obstruct(X - 0.8, wall + RAMP_END / 2, half + 1.9, RAMP_END / 2);
 }

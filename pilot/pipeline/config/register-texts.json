@@ -1122,7 +1122,7 @@
       "facts": [
         "Et av Glenne-brukene, skilt ut da to brødre delte gården i 1864. Hovedhuset ble påbygd i 1936 og fikk funkisstil. I et flyfoto fra det året står stillaset fortsatt ved veggen.",
         "Gårdbrukeren var frilandsgartner og solgte grønnsaker på torget i Horten.",
-        "Hovedhuset, låven med jordrampe, stabburet, sommerhuset og innkjørselen mellom trærne er målt i flyfotoet fra 1964. Den gule malingen er tegnet etter en som bodde her fra 1981.",
+        "Hovedhuset, låven med jordrampe, stabburet, sommerhuset og innkjørselen mellom trærne er målt i flyfotoet fra 1964. Den gule malingen, det røde stabburet, det hvite sommerhuset, trappehuset med inngang mot låven og kjellernedgangen med to lemmer er tegnet etter en som bodde her fra 1981.",
         "Låven er tegnet etter private bilder fra rundt 1990: blågrønne porter, bølgeblikk på taket, hvitkalket mur i sørhjørnet, og planker fra jordrampen til høyloftet. Av de to portene til høyre for rampen ble den borterste brukt som garasje.",
         "Husene er borte, og det står rekkehus på tomta i dag."
       ],
@@ -1140,9 +1140,9 @@
       ],
       "basis": "drawn",
       "boxes": [
-        {"box": [-544.2, -30.9, -0.03, 12, 9, null, 8.3]},
-        {"box": [-560, -40.2, 1.517, 19.2, 8, null, 7.8]},
-        {"box": [-537.4, -44.3, -0.27, 4.6, 3.8, null, 4.6]},
+        {"box": [-541.7, -31.4, -0.03, 12, 9, null, 8.3]},
+        {"box": [-557, -40.4, 1.517, 19.2, 7, null, 7.8]},
+        {"box": [-535.2, -44.6, -0.27, 4.6, 3.8, null, 4.6]},
         {"box": [-569.2, -107.4, -0.585, 8.4, 6.6, null, 5]}
       ]
     },
