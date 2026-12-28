@@ -95,6 +95,10 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
 - The whistle follows NSB's safety rules (Trykk 401, § 310, https://jernbane.net/norge/Trykk401/401_VI.html; edition
   unknown): one long blast before a crossing and a station. The short blast when leaving for Skoppum is a choice.
 - `railway/moving-train.js` moves the boxes of the train in the register.
+- Ditches around the burial mounds: the shapes, with the banks of earth that lead across them, are in Kartverket's
+  laser heights. Bjørn Myhre (Borreminne 1991, pp. 39 and 41) writes that about half of the earth in the mound he
+  examined came from its ditch, and that water still stands in parts of the ditches in winter. The dark, damp ground in
+  them is assumed from that, and from what a resident told us.
 
 ## The way to Skoppum and Horten
 
@@ -129,7 +133,7 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
 ## Assumed life and wear
 
 Nothing here has a source: where cows and horses grazed, which chimneys smoke, where washing, bicycles, woodpiles,
-mailboxes and milk cans stood, which cars drove by, and how worn each house was. The bell is a recording of another bell, and
+mailboxes and milk cans stood, which cars drove by, how worn each house was, and which windows are lit in Horten. The bell is a recording of another bell, and
 that it strikes the hours is assumed. The panel "Hva er ekte?" says so to the visitor.
 
 ## Time of day

@@ -14,6 +14,7 @@ from .terrain import wide_height
 PARK = Canvas(west=200, north=330, scale=2, width=1500, height=2060)
 PIER_WIDTH = 7.5
 PIER_HEIGHT = 1.55
+HOLLOW_REACH = 27  # metres outside a burial mound where earth was dug for it
 
 
 def park_roads(config):
@@ -64,3 +65,14 @@ def park_heights(config, pier):
     heights = np.where((sea > .5) & (heights > -.6), -1.6, heights)
     heights = np.where(heights < .3, np.minimum(heights, -.2) - 1.2, heights)
     return np.where(pier > .5, PIER_HEIGHT, heights)
+
+
+def mound_hollows(heights, mounds):
+    """How many metres deep the ditches and pits around the burial mounds are, measured from their edges."""
+    smooth = blur(heights, 2)
+    disc = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (57, 57))
+    depth = cv2.morphologyEx(smooth.astype("f4"), cv2.MORPH_CLOSE, disc) - smooth
+    x, y = PARK.grid()
+    near = np.maximum.reduce([np.clip((radius + HOLLOW_REACH - np.hypot(x - a, y - b)) / 6, 0, 1)
+                              for a, b, radius in mounds])
+    return depth * near

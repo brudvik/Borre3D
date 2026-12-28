@@ -8,7 +8,7 @@ from scipy.ndimage import map_coordinates
 from .aerial import overview
 from .files import read_config, read_json, terrain_grid, write_json
 from .park_ground import make_park_ground
-from .park_terrain import PARK, even_points, park_heights, park_roads, pier_mask
+from .park_terrain import PARK, even_points, mound_hollows, park_heights, park_roads, pier_mask
 from .park_trees import find_park_trees
 from .paths import DATA, WORK
 from .raster import blur
@@ -21,15 +21,15 @@ LAKE_TREES = 4200
 
 
 def _park_grid(heights):
-    """The terrain of the park, every 3 m."""
+    """The terrain of the park, every 2 m, so that the hollows around the burial mounds are there."""
     south = PARK.north - PARK.height / PARK.scale
     east = PARK.west + PARK.width / PARK.scale
-    xs = np.arange(PARK.west, east + 1, 3.)
-    ys = np.arange(PARK.north, south - 1, -3.)
+    xs = np.arange(PARK.west, east + 1, 2.)
+    ys = np.arange(PARK.north, south - 1, -2.)
     x, y = np.meshgrid(xs, ys)
     cells = [(PARK.north - y) * PARK.scale, (x - PARK.west) * PARK.scale]
-    sampled = map_coordinates(blur(heights, 1.6), cells, order=1, mode="nearest")
-    return terrain_grid(PARK.west, PARK.north, len(xs), len(ys), 3, sampled)
+    sampled = map_coordinates(blur(heights, 1.2), cells, order=1, mode="nearest")
+    return terrain_grid(PARK.west, PARK.north, len(xs), len(ys), 2, sampled)
 
 
 def _make_park(config, rng):
@@ -45,7 +45,8 @@ def _make_park(config, rng):
     forest = PARK.polygon(config["forest"])
     trees = find_park_trees(photo_1954, real_1954 > 200, heights, forest, road_depth, pier,
                             config["mounds"], rng)
-    make_park_ground((photo_1954, photo_1964), heights, forest, road_depth, pier, trees, rng)
+    hollows = mound_hollows(heights, config["mounds"])
+    make_park_ground((photo_1954, photo_1964), heights, forest, road_depth, pier, trees, hollows, rng)
     return _park_grid(heights), trees
 
 

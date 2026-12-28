@@ -53,7 +53,13 @@ def _add_roads(lab, road_depth, pier, grain):
     _blend(lab, pier, 150 + grain * 1.5, 128.5, 131)
 
 
-def make_park_ground(photos, heights, forest, road_depth, pier, trees, rng):
+def _darken_hollows(image, hollows, road_depth):
+    """Damp, dark ground with moss and leaves in the ditches around the burial mounds."""
+    dark = np.clip((hollows - .06) / .5, 0, 1) * (road_depth < 0)
+    image *= 1 - blur(dark, 1.5)[..., None] * np.array([.40, .32, .38], "f4")  # blue, green and red
+
+
+def make_park_ground(photos, heights, forest, road_depth, pier, trees, hollows, rng):
     """Write work/ground-park-clean.jpg. The ``landscape`` step blends its edges."""
     photo_1954, photo_1964 = photos
     grain = noise(rng, PARK.shape, 1, 9)
@@ -68,4 +74,5 @@ def make_park_ground(photos, heights, forest, road_depth, pier, trees, rng):
     for _, x, y, height in trees:
         cv2.circle(shadow, PARK.pixel((x, y)), int(height * .23 * PARK.scale), 1, -1)
     image *= (1 - .24 * blur(shadow, 2.5))[..., None]
+    _darken_hollows(image, hollows, road_depth)
     write_jpeg(WORK / "ground-park-clean.jpg", np.clip(image, 0, 255).astype(np.uint8), 84)
