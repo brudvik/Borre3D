@@ -96,3 +96,16 @@ Prestegården: Widerøe 24.6.1959 (128831, NB, falt i det fri). Kiosken: fb_092 
 - El 1: foto Svein Sando 1971, Wikimedia Commons `File:El1.2005-710331.jpg`, CC BY-SA 4.0. Brukt som forelegg.
 - Norsk Jernbanemuseum på DigitaltMuseum (Ulf Arne Berntsen, 1967–1977): merket «Contact owner». Bare brukt som forelegg, ikke gjengitt.
 - Widerøe 115416–115423 (1963) viser bebyggelsen lenger nord langs Raveien, ikke Kirkebakken, selv om filnavnene sier Borre.
+
+## Tillegg 28.12.2026: Horten, Skoppum, Herredshuset og rutebilen
+
+- Flyfotoet fra 18. mai 1964 (©norgeibilder.no) er brukt helt til Horten og Skoppum. Høyder: Kartverket, CC BY 4.0. Gater: OpenStreetMap, ODbL.
+- Widerøe (NB, falt i det fri): 002601, 002602, 002509, 002606–8, 104620, 104629, 104630, 115424–7, 032471-B og 032460.
+- Avganger fra Horten med tog og buss: Gjengangeren 25. mai 1960 s. 7, og de samme 1. november. Andre avisfunn står i `pilot/docs/SOURCES.md`.
+- Rutebilen ble drevet av NSB. A/S Horten Standard kjørte til Fossan, og Paulsen til Åsgårdstrand (lysegul med grønn stripe). De er ikke med i modellen.
+- Herredshuset: kasserer og ligningskontor fra 12. oktober 1959, bibliotek fra 17. november 1959 (tirsdag og fredag 19–21), første møte i kommunestyresalen 29. mars 1960. Bilder fra innsiden er ikke funnet.
+
+### Klipp det kan være verdt å spørre eierne om
+Ingen av disse er lastet ned eller brukt.
+- Volvo B615 fra 1964, kanalen Stoppested: https://www.youtube.com/watch?v=C4hBCoeT9f0 (nærmest bussen i modellen)
+- MrA327: https://www.youtube.com/watch?v=gDn8nuif3Yc

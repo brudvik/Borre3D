@@ -131,15 +131,18 @@
       "title": "Borre Herredshus",
       "facts": [
         "Bygd mellom 1958 og 1960, etter arbeidstegninger av Kristofer Lange og Eirik Nustad datert 31. mars 1958.",
-        "Tatt i bruk i oktober 1959. Høydene i tegningene stemmer med laserterrenget innen noen desimeter.",
+        "Kassereren og ligningskontoret flyttet inn 12. oktober 1959, og biblioteket i kjelleren åpnet 17. november. Kommunestyret møttes i den nye salen første gang 29. mars 1960, i hestesko foran ordføreren.",
+        "Rommene i alle tre etasjene følger tegningene, og du kan gå inn. Møblene er antatt, for ingen bilder fra innsiden er funnet. Hvilket rom som var kommunestyresal, er en slutning fra 1970. Lysene er slukket om kvelden.",
+        "Høydene i tegningene stemmer med laserterrenget innen noen desimeter.",
         "Hellegangen, trinnhellene, parkeringsplassen og de tre flaggstengene står der flyfotoet fra 18. mai 1964 viser dem. At de tre lyse feltene er fundament for flaggstenger, er tolket ut fra bildet fra 1962."
       ],
       "sources": [
         "Arbeidstegninger fra 1958",
+        "Gjengangeren 10. oktober 1959 og Tønsbergs Blad 30. mars 1960",
         "Fargebilde fra 1. juni 1962 (fb_borre_099)",
         "Flyfoto 18. mai 1964, Norge i bilder"
       ],
-      "missing": ["Bilder av hagen og bedene rundt 1960", "Fargene på dører og vinduer i 1960"]
+      "missing": ["Bilder fra kontorene og kommunestyresalen", "Bilder av hagen og bedene rundt 1960", "Fargene på dører og vinduer i 1960"]
     },
     "solbakken": {
       "title": "Solbakken (Ihlen-huset)",
@@ -833,6 +836,111 @@
       "missing": ["Bilder av rutebilen på Kirkebakken", "Tidene fra Skoppum", "Hvor holdeplassene lå"],
       "basis": "drawn",
       "boxes": [{"box": [97, 53, 0.55, 9.6, 2.5, null, 2.6]}]
+    },
+    {
+      "name": "vold",
+      "title": "Vold",
+      "facts": [
+        "Gården på Vold ligger ved Borreveien nord for jernbanen. Våningshuset og de to store uthusene står der flyfotoet fra 18. mai 1964 viser dem.",
+        "Borreminne 2015 forteller om oppveksten på Vold i 1960-årene."
+      ],
+      "sources": [
+        "Flyfoto 18. mai 1964, Norge i bilder",
+        "Borreminne 2015, s. 54–58"
+      ],
+      "missing": [
+        "Nærbilder av husene rundt 1960"
+      ],
+      "basis": "map",
+      "boxes": [
+        {"box": [359, 508, -0.45, 14, 11, null, 9]},
+        {"box": [341, 546, -1.33, 46, 11.5, null, 9.5]},
+        {"box": [345, 473, 0.607, 27, 20, null, 9.5]}
+      ]
+    },
+    {
+      "name": "granly_skole",
+      "title": "Granly skole",
+      "facts": [
+        "Skolen er fra 1897, med to etasjer og tre klasserom.",
+        "Husene står på plassen sin i flyfotoet fra 1964. Vinduer, dører og farger er antatt."
+      ],
+      "sources": [
+        "Borreminne 1997, s. 89–104",
+        "Flyfoto 18. mai 1964, Norge i bilder"
+      ],
+      "missing": [
+        "Bilder av skolen rundt 1960",
+        "Hva hvert hus ble brukt til"
+      ],
+      "basis": "map",
+      "boxes": [
+        {"box": [346, 1706, 1.5, 42, 11, null, 11.5]},
+        {"box": [330, 1726, -0.03, 18, 10, null, 8]},
+        {"box": [352, 1674, -0.12, 22, 12, null, 9]}
+      ]
+    },
+    {
+      "name": "tveiten",
+      "title": "Tveiten",
+      "facts": [
+        "Gården Tveiten med alleen fra Borreveien. Trærne i alleen er plantet etter et skråfoto fra 1960.",
+        "Husene følger flyfotoet fra 1964. Fargene er antatt."
+      ],
+      "sources": [
+        "Widerøe 002601 (1960)",
+        "Flyfoto 18. mai 1964, Norge i bilder"
+      ],
+      "missing": [
+        "Bilder av husene på nært hold"
+      ],
+      "basis": "map",
+      "boxes": [
+        {"box": [377, 1935, 1.25, 27, 16, null, 8]},
+        {"box": [388, 1938, -0.3, 13, 8, null, 6.5]}
+      ]
+    },
+    {
+      "name": "horten_stasjon",
+      "title": "Horten stasjon",
+      "facts": [
+        "Endestasjonen på Hortenlinjen, som åpnet i 1881. Lokomotivet kjørte rundt vognene her før turen tilbake.",
+        "Du kan gå inn i åpningstiden. Rommene følger NSBs register over stasjonsbygninger. Innredningen er tegnet etter bilder fra Kjelsås stasjon, siden ingen bilder fra innsiden i Horten er funnet.",
+        "Sporene følger flyfotoet fra 18. mai 1964."
+      ],
+      "sources": [
+        "Borreminne 1994, s. 71–77",
+        "NSBs register over stasjonsbygninger, 1990",
+        "Flyfoto 18. mai 1964, Norge i bilder"
+      ],
+      "missing": [
+        "Bilder fra innsiden",
+        "Åpningstidene rundt 1960",
+        "Detaljer på godshuset og krana"
+      ],
+      "basis": "drawn",
+      "boxes": [
+        {"box": [1758, 3188, 1.195, 22, 9.5, null, 9.5]}
+      ]
+    },
+    {
+      "name": "lindenbrua",
+      "title": "Lindenbrua",
+      "facts": [
+        "Veien over jernbanen sør for Horten stasjon. Brua står der flyfotoet fra 1964 viser den.",
+        "Steinmurene er tegnet som på bruene i Sandeveien. Rekkverk og høyde er anslått."
+      ],
+      "sources": [
+        "Flyfoto 18. mai 1964, Norge i bilder"
+      ],
+      "missing": [
+        "Når brua ble bygd",
+        "Bilder på nært hold"
+      ],
+      "basis": "drawn",
+      "boxes": [
+        {"box": [1672, 2942.5, -0.3445, 16, 5.4, 8.9, 1.6]}
+      ]
     }
   ]
 }

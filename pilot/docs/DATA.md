@@ -49,7 +49,7 @@ of the layers is given in `tools/build.mjs`, and used in `shading/photo-surface.
 ## sounds/
 
 The whistle and the rolling train come from `python -m pipeline train-sound`, and the rest from `nature-sound`.
-`train-rolling`, `wind` and `birds` are loops. The `steps-` files hold several steps, one in each half second. The
+`train-rolling`, `wind`, `birds`, `bus-idle` and `bus-drive` are loops. The `bus-` files were cut by hand. The `steps-` files hold several steps, one in each half second. The
 sources and the credit are in `SOURCES.md`.
 
 ## scene.json
@@ -57,6 +57,15 @@ sources and the credit are in `SOURCES.md`.
 Terrain grids (`nearTerrain`, `farTerrain`, `parkTerrain`, `wideTerrain`) have the north-west corner `x0`, `y0`, the
 size `nx`, `ny`, the spacing `d`, and `h`: 16-bit heights in centimetres as base64. Beside them are the lists of trees,
 bushes, hedges, fences, stone walls, poles, cars, water and farm houses. `camera` is the camera of the 1960 photo.
+
+`westTiles` are the terrain tiles towards Skoppum and Horten, each with a `picture`. `northRoad` and `townRoad` are the
+main road from the railway to Horten station, and `stationBlock` is the way the bus turns there.
+
+## town-hall.json
+
+The rooms of the town hall, measured on the drawings from 1958: for each of the three storeys the walls (`side`, `at`,
+`from`, `to`, `thickness`) with their `openings`. Positions are metres from the middle of the house, as in
+`createBuilder`, and heights are above sea level.
 
 ## register.json and register-ids.json
 

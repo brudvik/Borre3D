@@ -32,14 +32,14 @@ function roofColour(brightness, seed) {
  * Measures and colours of a house. What the data does not tell is assumed from its size.
  *
  * @param {Array} house - x, y, angle, length, width, roof brightness, and perhaps height, wall colour and roof
- *   colour; the roof may also be `flat`
+ *   colour; the roof may also be `flat`. Last, `house` when it is large but no barn
  */
-export function describeHouse([x, y, , length, width, brightness, top, wall, roof]) {
+export function describeHouse([x, y, , length, width, brightness, top, wall, roof, use]) {
   const seed = [...String(x * 7 + y)].reduce((a, q) => (a * 31 + q.charCodeAt(0)) | 0, 3) >>> 0;
   const area = length * width;
   const isFlat = roof == 'flat';
   const isOutbuilding = area < 62;
-  const isBarn = !isFlat && area > (top ? 260 : 190);
+  const isBarn = !isFlat && use != 'house' && area > (top ? 260 : 190);
   let eaves = isBarn ? 4.8 : isOutbuilding ? 2.4 : seed % 3 ? 3.4 : 5.2;
   let ridge = eaves + (width / 2) * (isBarn ? 0.85 : 0.72);
   if (top) {

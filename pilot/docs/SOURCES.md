@@ -30,13 +30,15 @@ Borre. Only the structure is used; the colours are those of the houses. The orig
 ## Sounds
 
 The train is described under "Landscape, park and railway". The other recordings are from [Freesound](https://freesound.org)
-under CC0, which asks for no credit. None of them is from Borre.
+under CC0, which asks for no credit, except the bus. None of them is from Borre. They were measured, not listened to.
 
 | Sound | Recording |
 | --- | --- |
 | Church bell | 321628, extrafonia: a single bell in Pretoro, Italy. No recording of the bells in Borre was found |
 | Birds | 687148, eternalframe: a forest at Dælivann near Oslo in early spring |
 | Wind | 817192, craigsmith: strong wind through trees |
+| Bus | 322145, YleArkisto, **CC BY 4.0, must be credited**: "Linja-auto, bussi, ajoa / Old bus, coach, Volvo B 22/5600" [https://freesound.org/s/322145/], cut and level-adjusted. A Volvo from 1937, older than the one in the model |
+| Horn of the bus | 451697, kyles |
 | Steps | asphalt 637556 (kyles), stone 784301 (SecureSubset), gravel 556002 (Nox_Sound), grass 764531 (ChloePieterse) |
 
 The originals are the previews at Freesound, in `research/01_fritt_public-domain/freesound_cc0`, which is not in git.
@@ -72,7 +74,37 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
   credited. The whistle is heard after the train has passed, so that it belongs to the El 1 is likely, not certain.
 - The whistle follows NSB's safety rules (Trykk 401, § 310, https://jernbane.net/norge/Trykk401/401_VI.html; edition
   unknown): one long blast before a crossing and a station. The short blast when leaving for Skoppum is a choice.
-- The train follows an invented timetable, not a real one. `railway/moving-train.js` moves its boxes in the register.
+- `railway/moving-train.js` moves the boxes of the train in the register.
+
+## The way to Skoppum and Horten
+
+- Printed departures from Horten, trains and buses: Gjengangeren, 25 May 1960, p. 7
+  (https://urn.nb.no/URN:NBN:no-nb_digavis_gjengangeren_null_null_19600525_110_120_1). The way back and the times on the
+  way are estimated from the running time. In print and in the model, estimated times are in italics.
+- Extra trains and buses run between the printed ones, so that a visitor never waits for hours. That is a choice.
+- Tracks, roads and houses follow the photo of 18 May 1964 (©norgeibilder.no). Heights are Kartverket's (CC BY 4.0), and
+  street lines are from OpenStreetMap (ODbL). Houses close to the bus road were moved up to four metres from it.
+- Stations: Borreminne 1994 pp. 71–77 and 2001 pp. 46–53, NSB's register of station buildings from 1990 (pp. 134–137 and
+  338–339), and photos of Kjelsås station from about 1950 (Mittet, National Library, public domain). No picture from
+  inside Horten, Borre or Skoppum was found. The upper storeys are closed.
+- Station clocks and opening hours follow the real time in Norway. The slider only changes the light.
+
+## Town hall
+
+- Drawings by Kristofer Lange and Eirik Nustad, 31 March 1958, from the building archive of Horten municipality. Their
+  measures are in `data/town-hall.json`. **The drawings themselves must not be published** before the rights are clear.
+- No picture from inside was found. The furniture is assumed after council chambers in Vang (1954) and Moelv (1955), and
+  offices of the time. That room 214 was the council chamber is concluded from a statement in 1970.
+- Council in a horseshoe, first meeting there on 29 March 1960: Tønsbergs Blad, 30 March 1960, p. 5.
+
+## Bus
+
+- NSB ran it. Stops named in Gjengangeren: Horten station (1 June 1962, p. 7), Johan Riefs gate and Eik (24 September
+  1962, p. 1) and Kirkebakken (9 September 1959, p. 3). Where the poles stood is assumed.
+- The driver crept through the underpass at Glenne and used the horn (Gjengangeren, 21 January 1963, p. 4).
+- The body follows photos of a Volvo B725 of NSB (Halvard Hatlen, CC BY-SA 3.0; Klaus Forbregd, CC BY-SA 4.0), and the
+  inside one from 1957 (T. Lunde, Vest-Agder-museet, CC BY 2.0). Which bus ran here is unknown.
+- History: Ø. S. Kjeldsen, Borreminne 2007, pp. 79–90.
 
 ## Assumed life and wear
 

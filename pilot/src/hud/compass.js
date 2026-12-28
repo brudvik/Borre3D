@@ -16,6 +16,9 @@ const COMPASS_PLACES = [
   ['vann', 'Borrevannet', -900, 1500],
   ['gann', 'Gannestad', -345, -117],
   ['kryss', 'Krysset', -8, -22],
+  ['skoppum', 'Skoppum', -2607, 1160],
+  ['tveiten', 'Tveiten', 377, 1935],
+  ['horten', 'Horten stasjon', 1758, 3188],
 ];
 
 /** Canvas of the compass strip. */
