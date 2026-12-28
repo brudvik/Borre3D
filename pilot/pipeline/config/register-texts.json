@@ -1120,22 +1120,28 @@
       "name": "granly_skole",
       "title": "Granly skole",
       "facts": [
-        "Skolen er fra 1897, med to etasjer og tre klasserom.",
-        "Husene står på plassen sin i flyfotoet fra 1964. Vinduer, dører og farger er antatt."
+        "Skolen åpnet 24. august 1897 som Tveiten skole, med tre klasserom i første etasje og boliger for lærer, lærerinne og vaktmester i andre. Den ble modernisert i 1950, og nybygget med klasserom i to etasjer sto ferdig i 1954.",
+        "Husene er målt i to fargebilder som Widerøe tok i 1960. Vinduene mot veien, takene, skolegården, det turkise gjerdet, flaggstangen og sykkelrekka er tegnet etter dem. Uværsskuret bandt de to husene sammen.",
+        "Gamleskolen ble revet i 1985 og nybygget i 2015. Gangtunnelen under Borreveien fantes ikke i 1960, så gropa etter den er fylt igjen i modellen.",
+        "Klasserommene bak vinduene er innredet slik det var vanlig på den tiden. Ingen bilder viser baksiden mot vest, så vinduene der er antatt."
       ],
       "sources": [
-        "Borreminne 1997, s. 89–104",
+        "Widerøe 002589 og 002603 (1960) og BK 4026 (1956), Nasjonalbiblioteket",
+        "Bilder i Facebook-gruppa «Du vet du kommer fra Borre»",
+        "Postkort 3534, J.H. Küenholdt",
+        "Borreminne 1997, s. 89–104, 2017, s. 92–98, 2018, s. 220, og 2019, s. 137–138",
         "Flyfoto 18. mai 1964, Norge i bilder"
       ],
       "missing": [
-        "Bilder av skolen rundt 1960",
-        "Hva hvert hus ble brukt til"
+        "Bilder av skolen fra vest, og fra klasserommene",
+        "Hva den lave fløyen ble brukt til i 1960",
+        "Hvem som bodde i andre etasje i gamleskolen"
       ],
-      "basis": "map",
+      "basis": "drawn",
       "boxes": [
-        {"box": [346, 1706, 1.5, 42, 11, null, 11.5]},
-        {"box": [330, 1726, -0.03, 18, 10, null, 8]},
-        {"box": [352, 1674, -0.12, 22, 12, null, 9]}
+        {"box": [346.3, 1713, 1.43, 30, 10.5, null, 11]},
+        {"box": [332.2, 1726.3, -0.14, 21.4, 10.6, null, 6.7]},
+        {"box": [353.6, 1673.4, -0.14, 21.4, 11.9, null, 11.5]}
       ]
     },
     {

@@ -8,6 +8,7 @@ from functools import lru_cache
 import numpy as np
 
 from .files import read_config
+from .granly import restore_ground
 from .north_photo import NORTH
 from .raster import blur
 from .terrain import wide_height
@@ -22,6 +23,7 @@ def north_ground():
     """The whole 1 m raster, the bridges, where there was sea, and the lines of the ways."""
     config = read_config("north")
     heights = wide_height(*NORTH.grid()).astype("f4")
+    restore_ground(heights, NORTH)
     sea = NORTH.polygon(config["sea"])
     depth = np.clip(blur(sea, 2.5) * 2 - 1, 0, 1)
     heights = np.where(sea > .5, SEA_BED * depth - .15, np.maximum(heights, .5))

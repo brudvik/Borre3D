@@ -61,3 +61,22 @@ test('every place in the menu exists', () => {
   const [page] = ownFiles(['.html'], 'pilot/src/page').filter(({ name }) => name.endsWith('index.html'));
   for (const [, place] of page.text.matchAll(/data-place="([^"]+)"/g)) assert.ok(place in places, place);
 });
+
+test('wires hang between poles, and nothing stands inside Granly skole', () => {
+  const { poles, wires, farHouses, westTrees } = readJson('pilot/data/scene.json');
+  for (const [a, b] of wires) {
+    assert.ok(poles[a] && poles[b], `${a}-${b}`);
+    assert.ok(Math.hypot(poles[a][0] - poles[b][0], poles[a][1] - poles[b][1]) < 80, `${a}-${b}`);
+  }
+  const school = register.find((house) => house.name == 'granly_skole');
+  const places = [...farHouses, ...westTrees.map(([, x, y]) => [x, y])];
+  for (const { box } of school.boxes.map((box) => (Array.isArray(box) ? { box } : box))) {
+    const [x, y, angle, length, width] = box;
+    const isInside = ([px, py]) => {
+      const [dx, dy] = [px - x, py - y];
+      const along = Math.abs(dx * Math.cos(angle) + dy * Math.sin(angle));
+      return along < length / 2 && Math.abs(dy * Math.cos(angle) - dx * Math.sin(angle)) < width / 2;
+    };
+    assert.deepEqual(places.filter(isInside), []);
+  }
+});

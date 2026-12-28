@@ -2,6 +2,7 @@
  * @file Window glass: in some rooms the lamp is on, in some it is dim, and the rest are dark.
  */
 import { BARE_GLASS_OPTIONS, coachGlassOptions } from '../shading/coach-interior.js';
+import { classroomGlassOptions } from '../shading/classroom.js';
 import { GLASS_OPTIONS } from '../shading/glass.js';
 import { patchMaterial } from '../shading/patch-material.js';
 import { linearColour } from './materials.js';
@@ -76,3 +77,10 @@ export const coachGlass = (pitch, end, sill) => makeGlass(1.1, coachGlassOptions
 
 /** Glass in cabs, vestibules and the guard's van: nobody has curtains or potted plants there. */
 export const bareGlass = () => makeGlass(0.5, BARE_GLASS_OPTIONS);
+
+/**
+ * Glass in a school, where the lamps are off in the evening.
+ *
+ * @param {Object} plan - the rooms behind it, as in classroomGlassOptions
+ */
+export const classroomGlass = (plan) => makeGlass(0.02, classroomGlassOptions(plan));

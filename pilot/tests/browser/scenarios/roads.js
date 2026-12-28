@@ -7,6 +7,8 @@ export default async function ({ pilot, check }) {
   const isTraffic = (x, y) => pilot.cars.some((car) => car.active && Math.hypot(car.x - x, car.y - y) < 6);
   // The station at Skoppum stands on the gravel of the platform. On the way to Horten, houses from the photo of 1964
   // stand at the edge of farmyards and streets.
+  // The yard of Granly skole is gravel all the way to the walls, with bicycles and a car on it.
+  const isSchoolYard = (x, y) => x > 328 && x < 367 && y > 1676 && y < 1745;
   const ALLOWED = { west5: 45, north1: 12, north3: 5, north5: 2, north6: 25, north7: 7 };
   // In the park, the stones of the pier and the breakwater lie south of y = -390.
   for (const [mask, terrain, allowed, south] of [
@@ -37,7 +39,7 @@ export default async function ({ pilot, check }) {
         count++;
         const x = terrain.x0 + ((column + 0.5) / canvas.width) * width;
         const y = terrain.y0 - ((row + 0.5) / canvas.height) * depth;
-        if (y < south || isTraffic(x, y)) continue;
+        if (y < south || isTraffic(x, y) || isSchoolYard(x, y)) continue;
         if (!pilot.isFree(x, y) && !blocked.some(([a, b]) => Math.hypot(a - x, b - y) < 3))
           blocked.push([x, y]);
       }

@@ -8,6 +8,9 @@ import { random, randomBetween } from '../core/random.js';
 import { scene } from '../core/stage.js';
 import { groundHeight } from '../core/terrain.js';
 
+/** Paint on picket fences. The turquoise one stood around Granly skole. */
+const PICKETS = { yellow: '#c39a5c', white: '#e8e6de', turquoise: '#6fa3ae' };
+
 /**
  * Builds rail, masonry and picket fences.
  *
@@ -24,7 +27,7 @@ export function buildFences(whitePaint) {
           addBox(x, y, z - 0.1, 0.09, h + 0.05, 0.09, r, whitePaint);
         } else if (t == 'masonry') addBox(x, y, z - 0.3, d + 0.05, h + 0.3, 0.25, r, whitePaint);
         else {
-          const m = t == 'yellow' ? paint('#c39a5c') : paint('#e8e6de');
+          const m = paint(PICKETS[t]);
           for (const q of [0.3, h - 0.25]) addBox(x, y, z + q, d + 0.02, 0.09, 0.05, r, m);
           const n = Math.round(d / 0.16);
           for (let i = 0; i < n; i++) {

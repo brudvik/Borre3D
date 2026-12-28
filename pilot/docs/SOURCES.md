@@ -157,6 +157,15 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
   Kartverket's map today (CC BY 4.0). Its level is from the laser heights. The colour of the water is assumed.
 - The grove north-east of the underpass, the row of trees along it and the wood to the south are in the same photo. The
   main road of today lies where the grove was. Which kinds of trees and bushes grew there, and each place, is assumed.
+- Granly skole: two colour photos by Widerøe from 1960 (002589 and 002603, National Library) were fitted to the ground.
+  The cameras are in `pipeline/inputs/camera-2589.npy` and `camera-2603.npy`. The school buildings, the shelter, the
+  flagpole, the fences, the nursery and the colours of the houses near by were measured or read in them, and checked
+  against BK 4026 from 1956 and photos from the road (the Facebook group «Du vet du kommer fra Borre»). Both photos show
+  the flagpole without a flag. The history is from Borreminne 1997 pp. 89–104 and 2018 p. 220.
+- The main road past the school follows the asphalt in photo 002589 down to y = 1575, and the photo of 1964 south of it.
+- The west side of the school, what the low wing was used for, the classrooms and the wires between the poles are
+  assumed. The subway, the playground and the sports ground came later, so `pipeline/config/granly.json` lists where the
+  laser heights are replaced by an even slope.
 - Stations: Borreminne 1994 pp. 71–77 and 2001 pp. 46–53, NSB's register of station buildings from 1990 (pp. 134–137 and
   338–339), and photos of Kjelsås station from about 1950 (Mittet, National Library, public domain). No picture from
   inside Horten, Borre or Skoppum was found. The upper storeys are closed.

@@ -75,4 +75,5 @@ export function stringPowerLines() {
   stringWires(n(21), n(22));
   stringWires(n(22), n(23));
   stringWires(n(17), n(18));
+  for (const [a, b] of SCENE.wires) stringWires(n(a), n(b));
 }

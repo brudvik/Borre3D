@@ -23,6 +23,7 @@ import { buildLandmarks } from './landmarks/landmarks.js';
 import { buildTownHallGrounds } from './landmarks/town-hall-grounds.js';
 import { parkCars } from './outdoors/cars.js';
 import { buildFences, buildStoneWalls } from './outdoors/fences.js';
+import { buildGranlyGrounds } from './outdoors/granly-grounds.js';
 import { buildGreenhouses } from './outdoors/greenhouses.js';
 import { mergeBoxes } from './outdoors/merge-boxes.js';
 import { placePoles, stringPowerLines } from './outdoors/poles.js';
@@ -106,6 +107,7 @@ export async function buildWorld() {
   buildTownHallGrounds();
   buildDistantHouses();
   buildGreenhouses(whitePaint, hedgeMat);
+  buildGranlyGrounds(whitePaint, hedgeMat);
   parkCars();
   placeGardenThings();
   await announceStep('Slipper ut folk og dyr …', 0.32);

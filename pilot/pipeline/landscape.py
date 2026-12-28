@@ -5,6 +5,7 @@ Writes the finished scene.json and the ground textures.
 import numpy as np
 
 from .files import read_config, read_json, write_json
+from .granly import add_granly
 from .landscape_colour import colour_landscape
 from .landscape_houses import find_landscape_houses
 from .landscape_mosaic import build_mosaic, find_woods
@@ -44,6 +45,7 @@ def run():
     join_seams(park, [far])
     add_west(scene, mosaic, colours, woods, water)
     add_north(scene, mosaic)
+    add_granly(scene)
     join_seams(park, [tile for tile in scene["westTiles"] if tile["picture"] == "north1"])
     join_seams(near, [far, park, *scene["westTiles"]])
     moved = clear_houses(scene)

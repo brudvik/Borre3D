@@ -9,6 +9,7 @@ from scipy.ndimage import minimum_filter
 from scipy.spatial import cKDTree
 
 from .files import pack_heights, read_config, unpack_heights, write_jpeg
+from .granly import granly_roads
 from .landscape_colour import FIELD_BLUE_YELLOW, FIELD_GREEN_RED, FIELD_LIGHTNESS, FIELD_TONES
 from .north_photo import NORTH, find_north_woods, with_wide_mosaic
 from .north_terrain import north_ground, north_height
@@ -43,8 +44,7 @@ def _roads(config):
     return [Road("raveien", config["road"], config["roadWidth"], ASPHALT),
             Road("townRoad", config["townRoad"], config["townRoadWidth"], ASPHALT),
             Road("stationBlock", config["stationBlock"], 5.2, GRAVEL),
-            Road("lindenbrua", config["bridgeRoad"], 4.8, GRAVEL)] + [
-                Road("street", line, width, surface) for line, width, surface in config["streets"]] + [
+            Road("lindenbrua", config["bridgeRoad"], 4.8, GRAVEL)] + granly_roads(config["streets"]) + [
                     road for road in park_roads(read_config("park")) if road.name in EVEN_ROADS]
 
 

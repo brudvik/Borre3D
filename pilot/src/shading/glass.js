@@ -32,6 +32,21 @@ export const PANE_GLSL = `
   }
 `;
 
+/** Curtains to the sides and a valance on top, 6 cm behind the glass. Some windows have none. */
+export const CURTAIN_GLSL = `
+  vec3 hangCurtains(vec3 c, vec3 d, float lamp) {
+    vec4 r = paneRandom;
+    vec3 k = vec3(paneAt, 0.) + d * (.06 / d.z);
+    float edge = paneSize.x * .5 - abs(k.x), above = paneSize.y - k.y;
+    float wide = paneSize.x * (.10 + .13 * r.z) * (.75 + .35 * smoothstep(0., paneSize.y, abs(k.y - paneSize.y * .35)));
+    float folds = .74 + .26 * sin(k.x * 95. + sin(k.y * 3. + r.x * 9.) * 1.2);
+    float cloth = max(step(edge, wide), step(above, (.09 + .07 * r.w) * (1. + .10 * sin(k.x * 60.))));
+    if (paneSize.y < .55 || r.w < .12) cloth = 0.;
+    vec3 linen = mix(vec3(.80, .77, .69), mix(vec3(.62, .30, .20), vec3(.34, .45, .52), step(.6, r.x)), step(.68, r.y));
+    return mix(c, linen * folds * (vec3(.75, .84, .92) * daylight * .42 + vec3(1., .56, .22) * lamp * .7), cloth);
+  }
+`;
+
 /** Options for patchMaterial. The room is a box behind the window, and the shader finds what the eye meets in it. */
 export const GLASS_OPTIONS = {
   glass: 1,
@@ -44,7 +59,7 @@ export const GLASS_OPTIONS = {
   vPlace = position;
 `,
   fragmentHead: `
-  ${PANE_GLSL}
+  ${PANE_GLSL}${CURTAIN_GLSL}
   vec3 roomBehind(vec3 eye, float lamp) {
     vec3 into = cross(paneUp, paneRight);
     vec3 d = vec3(dot(eye, paneRight), dot(eye, paneUp), max(dot(eye, into), .02));
@@ -86,15 +101,7 @@ export const GLASS_OPTIONS = {
         * (.6 + .9 * texture2D(noiseMap, q * 2.3).g), leaves);
       c = mix(c, vec3(.32, .12, .06) * (outside * 1.8 + .04), pot);
     }
-    // curtains to the sides and a valance on top, 6 cm behind the glass
-    vec3 k = vec3(paneAt, 0.) + d * (.06 / d.z);
-    float edge = paneSize.x * .5 - abs(k.x), above = paneSize.y - k.y;
-    float wide = paneSize.x * (.10 + .13 * r.z) * (.75 + .35 * smoothstep(0., paneSize.y, abs(k.y - paneSize.y * .35)));
-    float folds = .74 + .26 * sin(k.x * 95. + sin(k.y * 3. + r.x * 9.) * 1.2);
-    float cloth = max(step(edge, wide), step(above, (.09 + .07 * r.w) * (1. + .10 * sin(k.x * 60.))));
-    if (paneSize.y < .55 || r.w < .12) cloth = 0.;
-    vec3 linen = mix(vec3(.80, .77, .69), mix(vec3(.62, .30, .20), vec3(.34, .45, .52), step(.6, r.x)), step(.68, r.y));
-    c = mix(c, linen * folds * (vec3(.75, .84, .92) * daylight * .42 + vec3(1., .56, .22) * lamp * .7), cloth);
+    c = hangCurtains(c, d, lamp);
     // the wall is thick, so the edges of the opening are in shade
     vec2 rim = vec2(paneSize.x * .5 - abs(paneAt.x), min(paneAt.y, paneSize.y - paneAt.y));
     return c * mix(.45, 1., smoothstep(0., .07, min(rim.x, rim.y)));

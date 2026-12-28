@@ -76,7 +76,8 @@ size `nx`, `ny`, the spacing `d`, and `h`: 16-bit heights in centimetres as base
 bushes, hedges, fences, stone walls, poles, cars, water and farm houses. `camera` is the camera of the 1960 photo.
 
 `westTiles` are the terrain tiles towards Skoppum and Horten, each with a `picture`. `northRoad` and `townRoad` are the
-main road from the railway to Horten station, and `stationBlock` is the way the bus turns there.
+main road from the railway to Horten station, and `stationBlock` is the way the bus turns there. `wires` are pairs of
+`poles` with wires between them, and `granly` holds the greenhouses and the bushes beside Granly skole.
 
 ## town-hall.json
 
