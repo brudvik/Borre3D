@@ -10,7 +10,6 @@ import { indoorPaint } from '../core/indoor-light.js';
 import { canvasTexture, standardMaterial } from '../core/materials.js';
 import { norwegianTime } from '../core/norwegian-time.js';
 import { printedTime } from '../railway/departure-board.js';
-import { addWallClock } from '../railway/station-clock.js';
 import { hangPicture, placeChair, placeShelves, placeTable, standHere } from './furniture.js';
 
 /** Colours inside the stations: panels, walls above them, frames and doors, and the heights. */
@@ -231,21 +230,6 @@ export function hangTicketRack(house, X, Z, turn) {
     y: 1.25,
     papers: ['#c9b27a', '#b9705a', '#8fa3a0', '#d8d0b8'],
   });
-}
-
-/**
- * A clock on the wall that shows the real time.
- *
- * @param {Object} house - from createOpenHouse
- * @param {number} X - on the wall
- * @param {number} Z - on the wall
- * @param {number} turn - radians
- * @param {number} [y] - height of its middle
- */
-export function hangClock(house, X, Z, turn, y = 2.75) {
-  const { at } = standHere(house, X, Z, turn);
-  const [x, z] = at(0, 0.05);
-  addWallClock(house.inside, [x, y, z], turn);
 }
 
 /**

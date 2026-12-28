@@ -30,10 +30,11 @@ let sinceMessage = MESSAGE_PAUSE;
  * @param {THREE.Group} leaf - gets the parts; the hinge is at its middle, and the leaf lies along X
  * @param {number} width - width, negative when the leaf lies the other way
  * @param {number} height - height
- * @param {{isGlazed: boolean, out: number}} door - glazed or not, and the outside
+ * @param {{isGlazed: boolean, out: number, glass: THREE.Material}} door - glazed or not, the
+ *   outside, and the glass there
  * @param {THREE.Material} material - of the wood
  */
-function buildLeaf(leaf, width, height, { isGlazed, out }, material) {
+function buildLeaf(leaf, width, height, { isGlazed, out, glass }, material) {
   const build = createBuilder(0, 0, 0, 0);
   const [size, middle] = [Math.abs(width), width / 2];
   const rail = 0.12;
@@ -51,7 +52,7 @@ function buildLeaf(leaf, width, height, { isGlazed, out }, material) {
   build.finish(leaf);
   if (!isGlazed || !out) return;
   const glazing = createBuilder(0, 0, 0, 0);
-  oneWayPane(glazing, 'l', middle, glassFrom, [inner, height - glassFrom - rail], 0, out);
+  oneWayPane(glazing, 'l', middle, glassFrom, [inner, height - glassFrom - rail], 0, out, glass);
   leaf.userData.glass = new THREE.Group();
   glazing.finish(leaf.userData.glass);
   leaf.add(leaf.userData.glass);
@@ -64,7 +65,7 @@ function buildLeaf(leaf, width, height, { isGlazed, out }, material) {
  * @param {Object} wall - the wall
  * @param {Object} opening - the door
  */
-export function hangDoor(house, { side, at, out = 0, bottom = 0 }, opening) {
+export function hangDoor(house, { side, at, out = 0, bottom = house.look.floor ?? 0 }, opening) {
   const { width, y1, kind, isGlazed = false, colour = house.look.door } = opening;
   const material = out ? paint(colour) : indoorPaint(house.name, colour);
   const isDouble = width > WIDEST_LEAF;
@@ -73,7 +74,13 @@ export function hangDoor(house, { side, at, out = 0, bottom = 0 }, opening) {
     const pivot = new THREE.Group();
     const leaf = new THREE.Group();
     // seen along X, the outside of a wall along Z is on the other side
-    buildLeaf(leaf, -hinge * (size - 0.003), y1 - opening.y0 - 0.02, { isGlazed, out }, material);
+    buildLeaf(
+      leaf,
+      -hinge * (size - 0.003),
+      y1 - opening.y0 - 0.02,
+      { isGlazed, out, glass: house.look.glass },
+      material,
+    );
     pivot.add(leaf);
     const u = opening.at + (hinge * width) / 2;
     pivot.position.set(side == 'l' ? u : at, opening.y0 + 0.01, side == 'l' ? at : u);
@@ -86,7 +93,14 @@ export function hangDoor(house, { side, at, out = 0, bottom = 0 }, opening) {
   if (kind == 'shut') return house.block(X, Z, halfLength, halfWidth, bottom);
   const ground = house.toGround(X, Z);
   const floor = house.base + bottom;
-  const obstacle = [...ground, house.angle, halfLength, halfWidth, floor - 1, floor + 1.9];
+  const obstacle = [
+    ...ground,
+    house.angle,
+    halfLength,
+    halfWidth,
+    floor - 1,
+    floor + Math.min(2.15, y1 - opening.y0),
+  ];
   movingObstacles.push(obstacle);
   // doors swing into the house
   const swing = opening.swing ?? (out ? -out : 1);

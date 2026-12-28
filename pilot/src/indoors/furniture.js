@@ -5,6 +5,7 @@
  * vertical axis. Without a turn, it is seen from +Z.
  */
 import { indoorPaint, indoorPicture, lampGlobe } from '../core/indoor-light.js';
+import { addWallClock } from '../railway/station-clock.js';
 
 /**
  * Makes boxes and other shapes in the coordinates of one thing.
@@ -15,7 +16,7 @@ import { indoorPaint, indoorPicture, lampGlobe } from '../core/indoor-light.js';
  * @param {number} turn - radians around the vertical axis
  * @param {number} [floor] - height of the floor
  */
-export function standHere(house, X, Z, turn, floor = 0) {
+export function standHere(house, X, Z, turn, floor = house.look.floor ?? 0) {
   const [cos, sin] = [Math.cos(turn), Math.sin(turn)];
   const at = (u, v) => [X + cos * u + sin * v, Z - sin * u + cos * v];
   return {
@@ -47,7 +48,7 @@ export function standHere(house, X, Z, turn, floor = 0) {
  * @param {number} length - metres
  * @param {{hasBack: boolean, floor: number}} [options] - with a back or not, and the height of the floor
  */
-export function placeBench(house, X, Z, turn, length, { hasBack = false, floor = 0 } = {}) {
+export function placeBench(house, X, Z, turn, length, { hasBack = false, floor } = {}) {
   const wood = indoorPaint(house.name, '#4d2f1c', { roughness: 0.6 });
   const { box, block } = standHere(house, X, Z, turn, floor);
   for (const v of [-0.12, 0, 0.12]) box(length, 0.035, 0.105, wood, 0, 0.44, v);
@@ -121,6 +122,21 @@ export function hangPicture(house, X, Z, turn, map, { width, height, y, frame = 
 }
 
 /**
+ * A clock on the wall that shows the real time.
+ *
+ * @param {Object} house - from createOpenHouse
+ * @param {number} X - on the wall
+ * @param {number} Z - on the wall
+ * @param {number} turn - radians
+ * @param {number} [y] - height of its middle
+ */
+export function hangClock(house, X, Z, turn, y = 2.75) {
+  const { at } = standHere(house, X, Z, turn);
+  const [x, z] = at(0, 0.05);
+  addWallClock(house.inside, [x, (house.look.floor ?? 0) + y, z], turn);
+}
+
+/**
  * A table, or a desk with drawers.
  *
  * @param {Object} house - from createOpenHouse
@@ -131,7 +147,7 @@ export function hangPicture(house, X, Z, turn, map, { width, height, y, frame = 
  * @param {{colour: string, hasDrawers: boolean, floor: number}} [options] - looks, and the height of the floor
  */
 export function placeTable(house, X, Z, turn, [width, depth, height], options = {}) {
-  const { colour = '#6a4428', hasDrawers = false, floor = 0 } = options;
+  const { colour = '#6a4428', hasDrawers = false, floor } = options;
   const wood = indoorPaint(house.name, colour, { roughness: 0.6 });
   const { box, block } = standHere(house, X, Z, turn, floor);
   box(width, 0.04, depth, wood, 0, height - 0.04, 0);
@@ -159,7 +175,7 @@ export function placeTable(house, X, Z, turn, [width, depth, height], options = 
  * @param {{colour: string, seat: string, hasArms: boolean, floor: number}} [options] - looks, and height of the floor
  */
 export function placeChair(house, X, Z, turn, options = {}) {
-  const { colour = '#5a3822', seat = colour, hasArms = false, floor = 0 } = options;
+  const { colour = '#5a3822', seat = colour, hasArms = false, floor } = options;
   const wood = indoorPaint(house.name, colour, { roughness: 0.6 });
   const { box } = standHere(house, X, Z, turn, floor);
   box(0.42, 0.045, 0.42, indoorPaint(house.name, seat, { roughness: 0.75 }), 0, 0.43, 0);
@@ -192,7 +208,7 @@ export function placeShelves(house, X, Z, turn, [width, height, depth], options)
     y = 0,
     colour = '#6a4428',
     papers = ['#d9cfb0', '#a8996f', '#7f8a72'],
-    floor = 0,
+    floor,
   } = options;
   const wood = indoorPaint(house.name, colour, { roughness: 0.65 });
   const { box, block } = standHere(house, X, Z, turn, floor);
@@ -249,7 +265,7 @@ export function hangBasin(house, X, Z, turn) {
  * @param {{floor: number, height: number}} [level] - height of the floor, and from there to the ceiling
  */
 export function layFloorAndCeiling(house, [X0, X1, Z0, Z1], floor, ceiling = null, level = {}) {
-  const { floor: base = 0, height = house.look.height } = level;
+  const { floor: base = house.look.floor ?? 0, height = house.look.height - base } = level;
   const material = floor.map
     ? indoorPicture(house.name, floor.map)
     : indoorPaint(house.name, floor.colour, { roughness: 0.7 });

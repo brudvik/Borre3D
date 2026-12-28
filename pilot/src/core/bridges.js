@@ -73,7 +73,7 @@ export function footing(x, y, from) {
   const bridge = deckAt(x, y);
   const ground = groundHeight(x, y);
   const floor = floorAt(x, y, from);
-  if (floor !== null) return Math.max(ground, floor);
+  if (floor !== null) return floor;
   return bridge && from > bridge.upper - 1.2 ? Math.max(ground, bridge.upper) : ground;
 }
 

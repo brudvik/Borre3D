@@ -15,6 +15,20 @@ export function gridArea(grid) {
 }
 
 /**
+ * GLSL that leaves out the ground inside a cellar.
+ *
+ * @param {number[]} cellar - metres east and north, angle, half length and half width
+ */
+function cellarGlsl([x, y, angle, halfLength, halfWidth]) {
+  const number = (value) => value.toFixed(5);
+  return `{
+    vec2 q = vec2(vWorld.x - (${number(x)}), -vWorld.z - (${number(y)}));
+    vec2 axis = vec2(${number(Math.cos(angle))}, ${number(Math.sin(angle))});
+    if (abs(dot(q, axis)) < ${number(halfLength)} && abs(dot(q, vec2(axis.y, -axis.x))) < ${number(halfWidth)}) discard;
+  }`;
+}
+
+/**
  * Builds one terrain mesh. Coarse meshes are lowered where a finer one covers them.
  *
  * @param {Object} grid - terrain grid
@@ -23,12 +37,13 @@ export function gridArea(grid) {
  * @param {THREE.Texture} [options.mask] - the road mask, or nothing for the coarse outer grids
  * @param {boolean} [options.isVillage] - true for the village, which has setts and contact shadows
  * @param {Function} [options.lowerBy] - how far to lower the ground at a point
+ * @param {number[]} [options.cellar] - a house with a cellar one can enter: middle, angle, half length and half width
  * @param {THREE.Vector4} [options.area] - what the pictures cover, when it is more than the grid
  */
 export function buildTerrain(
   grid,
   texture,
-  { mask, isVillage = false, lowerBy, area = gridArea(grid) } = {},
+  { mask, isVillage = false, lowerBy, cellar, area = gridArea(grid) } = {},
 ) {
   const isOuter = !mask,
     isPark = !isVillage;
@@ -74,6 +89,7 @@ export function buildTerrain(
   ${isOuter ? '' : WORN_ASPHALT_GLSL}
 `,
       mapCode: `
+  ${cellar ? cellarGlsl(cellar) : ''}
   ${isOuter ? '' : 'vec3 gravelNormal=vec3(0.);'}
   vec3 turfNormal = vec3(0.);
   {

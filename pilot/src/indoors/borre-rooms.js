@@ -6,6 +6,7 @@
  * the home of the station master, and are closed.
  */
 import {
+  hangClock,
   hangBasin,
   hangLamp,
   layFloorAndCeiling,
@@ -18,7 +19,6 @@ import { createOpenHouse } from './open-house.js';
 import {
   fitTicketWindow,
   furnishOffice,
-  hangClock,
   hangNotices,
   hangPoster,
   hangRoomSign,

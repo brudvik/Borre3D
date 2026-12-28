@@ -138,13 +138,13 @@ export function buildTownHallGrounds() {
   }
   // the bed along the facade towards the car park, and benches
   {
-    const a = [-262.5, -250.5],
-      q = [-250.3, -274],
+    const a = [-259.8, -250.8],
+      q = [-251.5, -267.3],
       d = Math.hypot(q[0] - a[0], q[1] - a[1]),
       r = Math.atan2(q[1] - a[1], q[0] - a[0]),
       n = 44,
       instances = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(0.42, 1), hedgePaint(), n);
-    b((a[0] + q[0]) / 2, (a[1] + q[1]) / 2, groundHeight(-256, -262) - 0.1, d, 0.16, 1.5, r, jo, false);
+    b((a[0] + q[0]) / 2, (a[1] + q[1]) / 2, groundHeight(-255.6, -259) - 0.1, d, 0.16, 1.5, r, jo, false);
     for (let i = 0; i < n; i++) {
       const k = (i + 0.5) / n,
         v = randomBetween(-0.35, 0.35);

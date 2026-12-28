@@ -4,6 +4,7 @@
  * The 2nd class waiting room is shown with tables, because the station had a café; which room it used is not known.
  */
 import {
+  hangClock,
   hangBasin,
   hangLamp,
   layFloorAndCeiling,
@@ -16,7 +17,6 @@ import {
 import {
   fitTicketWindow,
   furnishOffice,
-  hangClock,
   hangNotices,
   hangPoster,
   hangRoomSign,

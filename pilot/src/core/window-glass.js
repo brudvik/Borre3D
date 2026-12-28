@@ -58,6 +58,14 @@ export function windowMaterial(alwaysLit) {
 }
 
 /**
+ * Glass of a room where the lamps are off, also at night.
+ */
+export function darkGlass() {
+  windowMaterial(true);
+  return windowMaterials[2];
+}
+
+/**
  * Glass in the side of a coach, with the benches of the saloon behind it.
  *
  * @param {number} pitch - metres from one pair of windows to the next

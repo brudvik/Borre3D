@@ -1,6 +1,7 @@
 /**
  * @file Loads the pictures of the ground, and builds the terrain and the grass of all areas.
  */
+import { specialBox } from '../core/building-parts.js';
 import { SCENE } from '../core/helpers.js';
 import { imageTexture, loadImage } from '../core/materials.js';
 import { insideFar, insideNear, insidePark, isCovered, westTile } from '../core/terrain.js';
@@ -45,6 +46,7 @@ export function buildGround() {
   buildTerrain(SCENE.nearTerrain, texture('ground-near'), {
     mask: texture('road-mask-near'),
     isVillage: true,
+    cellar: [...specialBox('herredshuset').slice(0, 3), 16.65, 7.15],
   });
   buildTerrain(SCENE.parkTerrain, texture('ground-park'), {
     mask: texture('road-mask-park'),

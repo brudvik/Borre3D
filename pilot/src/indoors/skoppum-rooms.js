@@ -6,6 +6,7 @@
  * windows in the photos. The low wing had the buffet, the ladies' room and the lamp room, and is closed.
  */
 import {
+  hangClock,
   hangBasin,
   hangLamp,
   layFloorAndCeiling,
@@ -19,7 +20,6 @@ import { createOpenHouse } from './open-house.js';
 import {
   fitTicketWindow,
   furnishOffice,
-  hangClock,
   hangNotices,
   hangPoster,
   hangRoomSign,

@@ -6,134 +6,23 @@
  * is `{ side, at, from, to, out, openings, bottom, top }`: side `l` runs along X and `g` along Z, `at`
  * is where its middle is across that, `out` is 1 or -1 for the outside of an outer wall and 0 for an inner wall. An
  * opening is `{ at, width, y0, y1, kind }`, where kind is `window`, `door`, `shut` (a door that never opens),
- * `hatch` or `gap`.
+ * `hatch`, `gap`, or
+ * `pane` (a hole for a window that is made elsewhere).
  */
 import { createBuilder } from '../core/builder.js';
 import { indoorPaint, switchLamps } from '../core/indoor-light.js';
 import { obstacles } from '../core/meshes.js';
-import { openWall, openWindow } from '../core/open-walls.js';
 import { scene } from '../core/stage.js';
 import { state } from '../core/state.js';
 import { addFloor } from '../core/storeys.js';
-import { hangDoor, moveDoors } from './doors.js';
-
-/** Thickness of outer and inner walls in metres. */
-const THICKNESS = { outer: 0.22, inner: 0.14 };
-
-/** How near a wall the visitor can come, and how near the edge of a door, in metres. */
-const WALL_CLEARANCE = { wall: 0.24, door: 0.1 };
+import { moveDoors } from './doors.js';
+import { buildWall } from './plan-walls.js';
 
 /** Metres to the house when what is inside is drawn. */
 const DRAWN_WITHIN = 75;
 
 /** All houses that are open. */
 const openHouses = [];
-
-/**
- * Frames of wood around a door or a hatch, on both sides of the wall.
- *
- * @param {Object} house - from createOpenHouse
- * @param {Object} wall - the wall
- * @param {Object} opening - the door or the hatch
- * @param {number} thickness - of the wall
- * @param {THREE.Material} material - of the frame
- */
-function frameOpening({ inner }, { side, at }, { at: middle, width, y0, y1 }, thickness, material) {
-  const depth = thickness + 0.05;
-  const box = (w, h, u, y) =>
-    side == 'l' ? inner.box(w, h, depth, material, u, y, at) : inner.box(depth, h, w, material, at, y, u);
-  for (const e of [-1, 1]) box(0.1, y1 - y0 + 0.1, middle + e * (width / 2 + 0.04), y0);
-  box(width + 0.18, 0.12, middle, y1 - 0.02);
-}
-
-/**
- * Builds one wall with its openings, and what stops the visitor.
- *
- * @param {Object} house - from createOpenHouse
- * @param {Object} wall - the wall, as described at the top
- */
-function buildWall(house, wall) {
-  const { outer, inner, look, name } = house;
-  const { side, at, from, to, out = 0, openings = [] } = wall;
-  const { bottom = 0, top = look.height } = wall;
-  const thickness = out ? THICKNESS.outer : THICKNESS.inner;
-  const holes = openings.map(({ at: middle, width, y0, y1 }) => [
-    middle - width / 2,
-    middle + width / 2,
-    y0,
-    y1,
-  ]);
-  const line = { side, at, from, to };
-  if (out)
-    // the skin reaches around the corners
-    openWall(
-      outer,
-      { ...line, from: from - thickness / 2, to: to + thickness / 2, bottom, top, openings: holes },
-      [{ material: look.wall, thickness: 0.06, offset: out * (thickness / 2 - 0.03) }],
-    );
-  const panel = (wall.dado ?? look.dado) + bottom;
-  const faces = out ? [-out] : [-1, 1];
-  for (const [low, high, colour] of [
-    [bottom, panel, look.panel],
-    [panel, top, wall.colour ?? look.paint],
-  ]) {
-    const cut = holes
-      .filter(([, , y0, y1]) => y0 < high && y1 > low)
-      .map(([a, b, y0, y1]) => [a, b, Math.max(low, y0), Math.min(high, y1)]);
-    const layers = faces.map((face) => ({
-      material: indoorPaint(name, colour),
-      thickness: out ? thickness - 0.06 : thickness / 2,
-      offset: out ? -out * 0.03 : (face * thickness) / 4,
-    }));
-    openWall(inner, { ...line, bottom: low, top: high, openings: cut }, layers);
-  }
-  const trim = indoorPaint(name, look.trim);
-  for (const face of faces)
-    for (const [y, height, depth] of [[bottom, 0.14, 0.03], ...(look.dado ? [[panel, 0.06, 0.05]] : [])]) {
-      const cut = holes
-        .filter(([, , y0, y1]) => y0 < y + height && y1 > y)
-        .map(([a, b]) => [a, b, y, y + height]);
-      const offset = face * (thickness / 2 + depth / 2);
-      openWall(inner, { ...line, bottom: y, top: y + height, openings: cut }, [
-        { material: trim, thickness: depth, offset },
-      ]);
-    }
-  openings.forEach((opening, i) => {
-    const { kind } = opening;
-    if (kind == 'window') {
-      const settings = { trim: look.frame, columns: 2, crossBars: 2, depth: thickness, ...opening.look };
-      openWindow(outer, side, holes[i], at + (out * thickness) / 2, out, settings);
-    } else if (kind != 'gap') frameOpening(house, wall, opening, thickness, trim);
-    if (kind == 'door' || kind == 'shut') hangDoor(house, wall, opening);
-  });
-  blockWall(house, line, thickness, openings, bottom);
-}
-
-/**
- * Keeps the visitor out of a wall, except at its doors.
- *
- * @param {Object} house - from createOpenHouse
- * @param {{side: string, at: number, from: number, to: number}} line - where the wall is
- * @param {number} thickness - of the wall
- * @param {Object[]} openings - openings of the wall
- * @param {number} bottom - height of the floor it stands on
- */
-function blockWall(house, { side, at, from, to }, thickness, openings, bottom) {
-  const across = thickness / 2 + WALL_CLEARANCE.wall;
-  const block = (a, b) => {
-    if (b - a < 0.02) return;
-    const [middle, half] = [(a + b) / 2, (b - a) / 2];
-    if (side == 'l') house.block(middle, at, half, across, bottom);
-    else house.block(at, middle, across, half, bottom);
-  };
-  let reached = from - across;
-  const ways = openings.filter(({ kind }) => kind == 'door' || kind == 'gap');
-  for (const { at: middle, width } of ways.sort((p, q) => p.at - q.at)) {
-    block(reached, middle - width / 2 + WALL_CLEARANCE.door);
-    reached = middle + width / 2 - WALL_CLEARANCE.door;
-  }
-  block(reached, to + across);
-}
 
 /**
  * Starts a house that the visitor can enter.
@@ -168,9 +57,11 @@ export function createOpenHouse(name, [x, y, z, angle], look, isOpen) {
     floors: [],
     outer: createBuilder(x, y, z, angle),
     inner: createBuilder(0, 0, 0, 0),
-    /** Stops the visitor on one storey: middle and half sizes, and the height of the floor. */
-    block: (X, Z, halfLength, halfWidth, floor = 0) =>
-      obstacles.push([...toGround(X, Z), angle, halfLength, halfWidth, z + floor - 1, z + floor + 1.9]),
+    /** Paint for things in this house. */
+    paint: (colour, options) => indoorPaint(name, colour, options),
+    /** Stops the visitor on one storey: middle and half sizes, the floor, and how high above it. */
+    block: (X, Z, halfLength, halfWidth, floor = 0, height = 2.15) =>
+      obstacles.push([...toGround(X, Z), angle, halfLength, halfWidth, z + floor - 1, z + floor + height]),
     walls: (list) => list.forEach((wall) => buildWall(house, wall)),
     /** A floor to stand on, from X0 to X1 and from Z0 to Z1. With a second height, it rises along X or Z. */
     floor: (X0, X1, Z0, Z1, height = 0, end = height, along = 'x') => {
@@ -208,7 +99,8 @@ function isVisitorInside({ inside, floors }) {
 export function updateOpenHouses(dt) {
   for (const house of openHouses) {
     const away = Math.hypot(state.x - house.inside.position.x, state.y + house.inside.position.z);
-    house.inside.visible = away < DRAWN_WITHIN && !state.orbiting;
+    const isShown = !house.isShown || house.isShown();
+    house.inside.visible = isShown && away < DRAWN_WITHIN && !state.orbiting;
     if (!house.inside.visible) continue;
     const isOpen = house.isOpen();
     switchLamps(house.name, house.lampsAreLit ? house.lampsAreLit() : isOpen);

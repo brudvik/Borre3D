@@ -125,6 +125,9 @@ export function renderFrame(now) {
   if (!state.photoMode && !simpleGraphics) renderBloom();
 }
 
+/** Where the visitor was in the last frame. */
+let lastPlace = [0, 0];
+
 /**
  * Finds the height of the eyes of a visitor on foot or in the air.
  *
@@ -135,7 +138,9 @@ function placeEyes(dt) {
   const eyes = (state.flying ? groundHeight(state.x, state.y) : feet) + 1.7 + state.hover;
   // those who step up or down do not jump, but those who go to another place do
   const step = Math.abs(eyes - state.eyeHeight);
-  if (!state.flying && state.stepDown === null && step > 0.12 && step < 2.5) state.stepDown = state.eyeHeight;
+  const isWalking = !state.flying && Math.hypot(state.x - lastPlace[0], state.y - lastPlace[1]) < 1;
+  lastPlace = [state.x, state.y];
+  if (isWalking && state.stepDown === null && step > 0.12 && step < 2.5) state.stepDown = state.eyeHeight;
   if (state.stepDown !== null) state.stepDown += (eyes - state.stepDown) * (1 - Math.exp(-dt * 9));
   if (
     state.stepDown === null ||
