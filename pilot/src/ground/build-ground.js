@@ -6,10 +6,13 @@ import { SCENE } from '../core/helpers.js';
 import { churchCellars } from '../church/rooms/church-plan.js';
 import { loadImage } from '../core/load-image.js';
 import { imageTexture } from '../core/materials.js';
-import { insideFar, insideNear, insidePark, isCovered, westTile } from '../core/terrain.js';
+import { LOOP_LINE, MAIN_LINE, RAILWAY, SKOPPUM_SIDING, YARD_TRACKS } from '../railway/alignment.js';
+import { LEVEL_CROSSINGS } from '../railway/crossings.js';
 import { readRoadMasks } from '../sound/ground-surface.js';
 import { grassGround, layGrass } from './grass.js';
+import { GROUND_LAYERS } from './ground-layers.js';
 import { buildTerrain, gridArea } from './terrain-mesh.js';
+import { digTrackBeds } from './track-bed.js';
 
 /** Pictures and masks by name, once they are loaded. */
 const pictures = {};
@@ -41,32 +44,33 @@ export async function loadGround() {
 }
 
 /**
- * Builds the terrain. Coarse terrain is lowered where there is finer terrain above it.
+ * The houses in the village with rooms below the ground.
+ */
+function villageCellars() {
+  return [[...specialBox('herredshuset').slice(0, 3), 16.65, 7.15], ...churchCellars()];
+}
+
+/**
+ * Digs the beds of the tracks, and builds the terrain.
  */
 export function buildGround() {
   const texture = (name) => pictures[name].texture;
-  buildTerrain(SCENE.nearTerrain, texture('ground-near'), {
-    mask: texture('road-mask-near'),
-    isVillage: true,
-    cellars: [[...specialBox('herredshuset').slice(0, 3), 16.65, 7.15], ...churchCellars()],
-  });
-  buildTerrain(SCENE.parkTerrain, texture('ground-park'), {
-    mask: texture('road-mask-park'),
-    lowerBy: (x, y) => (insideNear(x, y, 4) ? 5 : 0),
-  });
-  for (const tile of SCENE.westTiles) {
-    const whole = WEST.find(({ picture }) => picture == tile.picture);
-    buildTerrain(tile, texture(`ground-${tile.picture}`), {
-      mask: texture(`road-mask-${tile.picture}`),
-      area: gridArea(whole),
-      lowerBy: (x, y) =>
-        insideNear(x, y, 2) || insidePark(x, y, 2) || (!tile.fine && westTile(x, y, 2)?.fine) ? 14 : 0,
+  digTrackBeds(
+    GROUND_LAYERS,
+    [RAILWAY, MAIN_LINE, LOOP_LINE, SKOPPUM_SIDING, ...YARD_TRACKS],
+    LEVEL_CROSSINGS,
+  );
+  for (const { grid, name, lowerBy } of GROUND_LAYERS) {
+    const isVillage = grid == SCENE.nearTerrain;
+    const whole = WEST.find(({ picture }) => picture == grid.picture);
+    buildTerrain(grid, texture(`ground-${name}`), {
+      mask: pictures[`road-mask-${name}`]?.texture,
+      area: gridArea(whole ?? grid),
+      isVillage,
+      cellars: isVillage ? villageCellars() : [],
+      lowerBy,
     });
   }
-  buildTerrain(SCENE.farTerrain, texture('ground-far'), { lowerBy: (x, y) => (isCovered(x, y, 12) ? 6 : 0) });
-  buildTerrain(SCENE.wideTerrain, texture('ground-wide'), {
-    lowerBy: (x, y) => (insideFar(x, y, 35) || isCovered(x, y, 35) ? 16 : 0),
-  });
   readRoadMasks([
     [pictures['road-mask-near'].image, gridArea(SCENE.nearTerrain)],
     [pictures['road-mask-park'].image, gridArea(SCENE.parkTerrain)],

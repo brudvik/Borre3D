@@ -6,7 +6,8 @@ import { canvasTexture, paint, standardMaterial } from '../core/materials.js';
 import { addBox } from '../core/meshes.js';
 import { random, randomBetween } from '../core/random.js';
 import { scene } from '../core/stage.js';
-import { RAILWAY, sweepAlongTrack } from './alignment.js';
+import { RAILWAY } from './alignment.js';
+import { sweepAlongTrack } from './sweep.js';
 import { layPlatformFloor } from './platform-floor.js';
 
 /** Where sleepers are laid from, north of Skoppum. */

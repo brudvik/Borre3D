@@ -11,7 +11,7 @@ from .files import read_config
 from .north_photo import NORTH
 from .raster import blur
 from .terrain import wide_height
-from .west_terrain import (RAIL_HALF_WIDTH, dense, describe_bridge, grade, lead_to_bridge, levels_along,
+from .west_terrain import (RAIL_HALF_WIDTH, crossing_point, dense, describe_bridge, grade, lead_to_bridge, levels_along,
                            open_bridges, sample_raster)
 
 SEA_BED = -2.2
@@ -33,6 +33,7 @@ def north_ground():
         points, angles = dense(line)
         lines[name] = points, angles, levels_along(heights, points, unknown, NORTH)
     for bridge in config["bridges"]:
+        bridge["at"] = crossing_point(lines, bridge["at"])
         lead_to_bridge(lines["road"], bridge)
     grade(heights, lines["main"][0], lines["main"][2], config["roadWidth"] / 2 + 1, NORTH)
     grade(heights, lines["block"][0], lines["block"][2], 3.2, NORTH)

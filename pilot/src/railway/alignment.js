@@ -1,9 +1,8 @@
 /**
- * @file Where the track runs, and sweeping a profile along it.
+ * @file Where the tracks run, and how high they lie.
  */
 import { carriesRailway } from '../core/bridges.js';
 import { SCENE, vec3 } from '../core/helpers.js';
-import { addMesh, buildGeometry } from '../core/meshes.js';
 import { groundHeight } from '../core/terrain.js';
 
 /**
@@ -80,7 +79,12 @@ export function createTrack(line) {
     /** Distance to the point with this east position. Only east of Skoppum, where there is one. */
     distanceAtX: (x) => nearest((point) => Math.abs(point[0] - x)),
     /** Distance to the point that is nearest to a place. */
-    distanceAt: (x, y) => nearest((point) => Math.hypot(point[0] - x, point[1] - y)),
+    distanceAt: (x, y) => {
+      const s = nearest((point) => Math.hypot(point[0] - x, point[1] - y));
+      const [east, north, , angle] = at(s);
+      const ahead = (x - east) * Math.cos(angle) + (y - north) * Math.sin(angle);
+      return Math.max(0, Math.min(points()[points().length - 1][3], s + Math.max(-2, Math.min(2, ahead))));
+    },
     get length() {
       return points()[points().length - 1][3];
     },
@@ -120,40 +124,3 @@ export const MAIN_LINE = createTrack(SCENE.mainLine);
 
 /** The passing track west of the main line at Skoppum. */
 export const LOOP_LINE = createTrack(SCENE.loopLine);
-
-/**
- * Sweeps a cross section along the track.
- *
- * @param {number[][]} profile - cross section
- * @param {number} from - start along the track in metres
- * @param {number} to - end along the track in metres
- * @param {number} step - length of a step in metres
- * @param {THREE.Material} mat - material
- * @param {boolean} castShadow - cast shadows
- * @param {Object} [track] - from createTrack
- */
-export function sweepAlongTrack(profile, from, to, step, mat, castShadow, track = RAILWAY) {
-  const positions = [],
-    uvs = [],
-    indices = [],
-    N = Math.ceil((to - from) / step),
-    n = profile.length;
-  let L = 0;
-  const l = profile.map((q, i) =>
-    i ? (L += Math.hypot(q[0] - profile[i - 1][0], q[1] - profile[i - 1][1])) : 0,
-  );
-  for (let i = 0; i <= N; i++) {
-    const s = from + ((to - from) * i) / N,
-      [x, y, z, r] = track.at(s);
-    for (let j = 0; j < n; j++) {
-      positions.push(x - Math.sin(r) * profile[j][0], z + profile[j][1], -(y + Math.cos(r) * profile[j][0]));
-      uvs.push(s * 0.5, l[j] * 0.5);
-      if (i && j) {
-        const a = (i - 1) * n + j,
-          b = i * n + j;
-        indices.push(a - 1, b - 1, b, a - 1, b, a);
-      }
-    }
-  }
-  return addMesh(buildGeometry(positions, uvs, indices), mat, castShadow);
-}

@@ -8,19 +8,9 @@ import { RAILWAY } from './alignment.js';
 import { runsOn } from './departures.js';
 import { whistleSignal } from './whistle-signals.js';
 import { pointOfMove, planRounds } from './run-round.js';
+import { OPEN_CROSSINGS } from './crossings.js';
 import { STATIONS, stationDistances } from './stations.js';
 import { createTimetable, crossingIsClosed, middleOfCoaches, stepTrain } from './timetable.js';
-
-/** Roads across the line without barriers, metres east and north: farm tracks and streets on the way to Horten. */
-export const OPEN_CROSSINGS = [
-  [580.2, 485.4],
-  [763.2, 978.2],
-  [1032.8, 1663.7],
-  [1213.5, 1947.1],
-  [1353.9, 2198.7],
-  [1450.3, 2391.9],
-  [1612.4, 2792.4],
-];
 
 /**
  * What others can follow: the timetable, or null before the train is built, how far the barriers are down, where the

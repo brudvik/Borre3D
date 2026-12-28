@@ -11,7 +11,7 @@ import { obstacles } from '../core/meshes.js';
 import { groundHeight } from '../core/terrain.js';
 import { RAILWAY } from './alignment.js';
 import { layPlanks } from './level-crossing.js';
-import { OPEN_CROSSINGS } from './moving-train.js';
+import { OPEN_CROSSINGS } from './crossings.js';
 import { STATIONS } from './stations.js';
 import { buildHaltPlatform } from './track.js';
 
