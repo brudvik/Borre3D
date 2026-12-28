@@ -14,6 +14,7 @@
 </p>
 
 <p align="center"><a href="https://map.brudvik.org/"><strong>Open the model at map.brudvik.org</strong></a></p>
+<p align="center"><a href="https://www.brudvik.org/prosjekter/borre-1960?utm_source=github.com">Project page on brudvik.org</a> · <a href="https://www.brudvik.org/artikler/borre-1960-ga-en-tur-i-fortiden?utm_source=github.com">Article (in Norwegian): how the model was made</a></p>
 
 <p align="center">
   <a href="https://map.brudvik.org/#kirken"><img src="docs/images/church.jpg" alt="Borre church with its churchyard, on a summer day around 1960" width="900"></a>
