@@ -1,7 +1,8 @@
 # Borre3D
 
-A walkable 3D model of Kirkebakken in Borre, Horten, as it looked around 1960. It is built from old aerial photos,
-maps, lidar data, drawings and local knowledge. The text in the model is Norwegian; the code is English.
+"Borre 1960": a walkable 3D model of Borre as it looked around 1960, with Kirkebakken, Borreparken, and the road and
+the railway to Skoppum and Horten. It is built from old aerial photos, maps, lidar data, drawings and local knowledge.
+The text in the model is Norwegian; the code is English.
 
 `npm run build` makes the model in two shapes. Both are generated, and not in git:
 
