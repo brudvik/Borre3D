@@ -4,7 +4,7 @@
  * Copy the folder to the server, or run it here. The data folder `App_Data` is never touched.
  */
 import { execFileSync } from 'node:child_process';
-import { cpSync, existsSync, mkdirSync, rmSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, readFileSync, rmSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { writeSite } from './build.mjs';
@@ -12,8 +12,11 @@ import { writeSite } from './build.mjs';
 /** The top of the repository. */
 const REPOSITORY = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 
-/** The finished site. */
-export const SITE = path.join(REPOSITORY, 'artifacts/site');
+/** The finished site. `create-release.ps1` sets another folder, which is empty. */
+export const SITE = path.resolve(REPOSITORY, process.env.SITE_FOLDER ?? 'artifacts/site');
+
+/** The version in package.json, which the program files also get. */
+const { version } = JSON.parse(readFileSync(path.join(REPOSITORY, 'package.json'), 'utf8'));
 
 /**
  * Runs a program, and stops if it fails.
@@ -35,7 +38,18 @@ if (!existsSync(angular)) {
 
 run(
   'dotnet',
-  ['publish', 'src/Borre3D.Api', '-c', 'Release', '-o', SITE, '--nologo', '-v', 'quiet'],
+  [
+    'publish',
+    'src/Borre3D.Api',
+    '-c',
+    'Release',
+    '-o',
+    SITE,
+    `-p:Version=${version}`,
+    '--nologo',
+    '-v',
+    'quiet',
+  ],
   'backend',
 );
 run(process.execPath, [angular, 'build'], 'admin');

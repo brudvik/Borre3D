@@ -1,0 +1,41 @@
+﻿Borre 1960 - installasjon på IIS
+================================
+
+Pakken inneholder alt: modellen (/), admin (/admin) og API-et (/api).
+
+Dette må finnes på serveren
+---------------------------
+- IIS med .NET 10 Hosting Bundle (ASP.NET Core Runtime 10). Kjør "iisreset" etter at den er installert.
+- MySQL 5.7 eller nyere, med en tom database og en bruker som har alle rettigheter i den.
+- Et sertifikat for map.brudvik.org. Admin bruker passnøkler, og de virker bare over https.
+
+Første gang
+-----------
+1. Pakk ut ZIP-filen til en egen mappe, for eksempel C:\inetpub\map.brudvik.org
+2. Lag et program-utvalg (application pool) med ".NET CLR version" satt til "No Managed Code".
+3. Lag et nettsted som peker på mappen, med https-binding for map.brudvik.org.
+4. Lag mappen App_Data, og gi programutvalget skrivetilgang. I PowerShell som administrator, med navnet på
+   programutvalget i stedet for map.brudvik.org hvis det heter noe annet:
+     mkdir C:\inetpub\map.brudvik.org\App_Data
+     icacls C:\inetpub\map.brudvik.org\App_Data /grant "IIS AppPool\map.brudvik.org:(OI)(CI)M"
+5. Åpne https://map.brudvik.org/admin/setup med en gang, fyll inn MySQL-opplysningene og registrer en passnøkkel.
+   Passnøkkelen hører til adressen, så bruk map.brudvik.org og ikke localhost.
+   Spør siden etter en kode, står den i App_Data\setup-code.txt på serveren.
+
+Oppgradering
+------------
+1. Ta kopi av databasen og App_Data.
+2. Stopp nettstedet og programutvalget.
+3. Slett alt i mappen unntatt App_Data (og appsettings.Production.json, hvis du har laget den).
+4. Pakk ut den nye ZIP-filen i mappen, og start igjen. Tabellene i databasen oppdateres av seg selv ved start.
+
+App_Data inneholder passordet til databasen (kryptert), nøklene og filene folk har sendt inn. Den er aldri med i
+ZIP-filen, og må ikke slettes.
+
+Hvis noe ikke virker
+--------------------
+- Feil 500.19 eller 500.31: Hosting Bundle for .NET 10 mangler.
+- Feil 500.30: se Hendelsesliste > Windows-logger > Program.
+- Alle passnøkler er tapt: stopp nettstedet, kjør "dotnet Borre3D.Api.dll reset-admin" i mappen, start det igjen,
+  og åpne /admin/setup. Det som er sendt inn, blir ikke borte.
+- Står det en proxy foran IIS, må adressen til den inn i ReverseProxy:KnownProxies i appsettings.Production.json.

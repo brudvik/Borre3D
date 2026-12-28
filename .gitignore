@@ -17,3 +17,6 @@ node_modules/
 
 # The finished site, made by npm run site
 /artifacts/
+
+# The ZIP files made by create-release.ps1
+/releases/

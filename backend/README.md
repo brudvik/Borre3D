@@ -7,6 +7,9 @@ the model at `/` and the admin at `/admin`.
 
 ## Install
 
+For IIS: `.\create-release.ps1` in the top folder makes a ZIP in `releases`, with the instructions in `INSTALLER.txt`.
+By hand:
+
 1. Run `npm install --prefix admin` once, and then `npm run site`. The finished site is in `artifacts/site`.
 2. Copy it to the server. On IIS: install the .NET 10 hosting bundle, make a site with https, and let the application
    pool write to the folder `App_Data`. Running it by hand also works: `dotnet Borre3D.Api.dll` in that folder.
@@ -29,31 +32,31 @@ machine. After moving to another one, delete `App_Data/database.json` and `App_D
 
 In `appsettings.json` or environment variables. None are needed.
 
-| Setting | What it does |
-| --- | --- |
-| `Borre3D:DataPath` | the data folder, default `App_Data` |
-| `ConnectionStrings:Borre3D` | the database, instead of the one from setup |
+| Setting                     | What it does                                                                         |
+| --------------------------- | ------------------------------------------------------------------------------------ |
+| `Borre3D:DataPath`          | the data folder, default `App_Data`                                                  |
+| `ConnectionStrings:Borre3D` | the database, instead of the one from setup                                          |
 | `ReverseProxy:KnownProxies` | addresses of a proxy in front of the site; needed for rate limits to work behind one |
-| `Setup:RequireCode` | always ask for the setup code |
+| `Setup:RequireCode`         | always ask for the setup code                                                        |
 
 ## How it is built
 
-| Project | Content |
-| --- | --- |
-| `Borre3D.Domain` | contributions, limits and which files are accepted |
-| `Borre3D.Application` | commands and queries, each with one handler, and our own small dispatcher |
-| `Borre3D.Infrastructure` | EF Core, migrations, files on disk, encrypted settings, setup state |
-| `Borre3D.Api` | thin endpoints, passkeys, rate limits and error answers |
-| `Borre3D.Tests` | rules for the code, and the whole site against MySQL 5.7 and 8.4 in Docker |
+| Project                  | Content                                                                    |
+| ------------------------ | -------------------------------------------------------------------------- |
+| `Borre3D.Domain`         | contributions, limits and which files are accepted                         |
+| `Borre3D.Application`    | commands and queries, each with one handler, and our own small dispatcher  |
+| `Borre3D.Infrastructure` | EF Core, migrations, files on disk, encrypted settings, setup state        |
+| `Borre3D.Api`            | thin endpoints, passkeys, rate limits and error answers                    |
+| `Borre3D.Tests`          | rules for the code, and the whole site against MySQL 5.7 and 8.4 in Docker |
 
-- **Files** are checked by extension *and* content, get a name of our own, and are kept outside the web folder. The
+- **Files** are checked by extension _and_ content, get a name of our own, and are kept outside the web folder. The
   limits are in `ContributionLimits.cs`; `web.config` must allow a little more than the total.
 - **Errors** are keys such as `file.too_large`. The model and the admin turn them into Norwegian.
 - **Privacy:** no addresses are stored. Name and contact are optional, and only shown in the admin. Deleting a
   contribution also deletes its files.
 - **MySQL 5.7** has no window functions or CTEs, and EF Core always writes SQL for 5.7 (`MySqlSupport.cs`).
 - New migration: `dotnet ef migrations add <Name> -p src/Borre3D.Infrastructure -s src/Borre3D.Infrastructure -o
-  Persistence/Migrations`
+Persistence/Migrations`
 
 ## Development
 

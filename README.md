@@ -30,6 +30,7 @@ tests of the API and the site need Docker, and Node 22.
 | `npm run test:browser`               | opens the model in headless Chrome and uses it                                         |
 | `npm run test:browser -- hud houses` | only some of the scenarios in `pilot/tests/browser/scenarios`                          |
 | `npm run site`                       | makes the finished site in `artifacts/site`: model, API and admin                      |
+| `.\create-release.ps1`               | makes a ZIP for IIS in `releases`, tries it, and removes those older than 30 days      |
 | `npm run test:backend`               | the API against MySQL 5.7 and 8.4 in Docker                                            |
 | `npm run test:admin`                 | unit tests of the admin                                                                |
 | `npm run test:site`                  | the finished site in Chrome: setup with a passkey, sending in from a phone, reading it |
