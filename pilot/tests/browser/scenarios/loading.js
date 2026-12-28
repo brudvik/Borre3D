@@ -4,6 +4,7 @@
 export default async function ({ pilot, wait, check }) {
   const fetched = () => performance.getEntriesByType('resource').map(({ name }) => name.split('/').pop());
   const has = (pattern) => fetched().some((name) => pattern.test(name));
+  check('the loading screen is gone', !document.getElementById('loading'));
   check('the page came from a server', location.protocol == 'http:');
   check(
     'the ground, the surfaces and the code are fetched',

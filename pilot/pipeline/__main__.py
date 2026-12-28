@@ -18,6 +18,7 @@ STEPS = [
     ("ground-near", "ground_near", "the ground texture around Kirkebakken"),
     ("north-fields", "north_fields", "the fields north of the railway in the 1960 photos"),
     ("pictures", "pictures", "the memorial, the church windows and the 1960 photo"),
+    ("church-pictures", "church_pictures", "data/church, the altarpiece and other things in the church"),
     ("surfaces", "surfaces", "data/surfaces, photographed wood, tiles, stone and bark"),
     ("train-sound", "train_sound", "data/sounds, the whistle and the rolling train"),
     ("nature-sound", "nature_sound", "data/sounds, the bell, wind, birds and footsteps"),
@@ -31,7 +32,7 @@ STEPS = [
 
 def main():
     """Read the command line and run the chosen steps in order."""
-    overview = "\n".join(f"  {name:13} {purpose}" for name, _, purpose in STEPS)
+    overview = "\n".join(f"  {name:15} {purpose}" for name, _, purpose in STEPS)
     parser = argparse.ArgumentParser(prog="python -m pipeline", epilog=f"steps, in order:\n{overview}",
                                      description="Makes the files in pilot/data.",
                                      formatter_class=argparse.RawDescriptionHelpFormatter)

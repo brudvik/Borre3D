@@ -8,6 +8,7 @@ export default async function ({ wait, check }) {
     'krysset',
     'herredshuset',
     'glassmaleri',
+    'kirkerommet',
     'borreparken',
     'steinbrygga',
     'borrevannet',

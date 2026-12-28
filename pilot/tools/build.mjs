@@ -29,6 +29,23 @@ const IMAGES = {
   photo1960: 'photo-1960.jpg',
 };
 
+/** Pictures cut from photographs of the church inside, named `church-altarpiece` and so on. */
+const CHURCH_PICTURES = [
+  'altarpiece',
+  'pulpit-left',
+  'pulpit-right',
+  'pulpit-canopy',
+  'pulpit-back',
+  'pulpit-stairs',
+  'ceiling',
+  'moses',
+  'peter',
+  'organ-niche',
+  'vault',
+  'painting',
+  'altar-lace',
+];
+
 /** Areas with a picture of the ground, named `ground-near` and so on in `DATA.images`. */
 const GROUND = [
   'near',
@@ -90,7 +107,12 @@ const SOUNDS = [
 const STANDALONE = 'kirkebakken.html';
 
 /** What each kind of picture and sound is called on the web. */
-const MEDIA_TYPES = { '.jpg': 'image/jpeg', '.mp3': 'audio/mpeg', '.wav': 'audio/wav' };
+const MEDIA_TYPES = {
+  '.jpg': 'image/jpeg',
+  '.mp3': 'audio/mpeg',
+  '.wav': 'audio/wav',
+  '.webp': 'image/webp',
+};
 
 /** Reads a text file in the pilot folder. */
 const text = (name) => readFileSync(path.join(ROOT, name), 'utf8').replaceAll('\r\n', '\n');
@@ -117,6 +139,7 @@ function readData(place) {
   data.images = Object.fromEntries(Object.entries(IMAGES).map(([name, file]) => [name, media(file)]));
   for (const name of GROUND) data.images[`ground-${name}`] = media(`ground-${name}.jpg`);
   for (const name of ROAD_MASKS) data.images[`road-mask-${name}`] = media(`road-mask-${name}.jpg`);
+  for (const name of CHURCH_PICTURES) data.images[`church-${name}`] = media(`church/${name}.webp`);
   data.surfaces = SURFACES.map((name) => media(`surfaces/${name}.jpg`));
   data.sounds = Object.fromEntries(SOUNDS.map((file) => [path.parse(file).name, media(`sounds/${file}`)]));
   return data;

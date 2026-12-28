@@ -75,10 +75,71 @@
   inset: 0;
   display: grid;
   place-items: center;
-  background: #aebdc4;
+  background: linear-gradient(#8fa9b8, #c9cfc6 62%, #8c9a72 62.2%, #6f7f58);
+  color: #13231f;
+  text-align: center;
   font:
-    600 20px Georgia,
+    600 17px Georgia,
     serif;
+  transition: opacity 0.5s;
+}
+#loading.done {
+  opacity: 0;
+  pointer-events: none;
+}
+#loading > div {
+  width: min(360px, 76vw);
+  padding: 26px 28px 20px;
+  border-radius: 14px;
+  background: #f5f1e6e8;
+  box-shadow: 0 10px 34px #0003;
+}
+#loading h1 {
+  margin: 0 0 16px;
+  font-size: 26px;
+}
+#loading p {
+  margin: 12px 0 0;
+  min-height: 1.3em;
+}
+#loading-bar {
+  overflow: hidden;
+  height: 10px;
+  border-radius: 5px;
+  background: #13231f26;
+}
+#loading-bar i {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+  border-radius: 5px;
+  background: #9a4a35;
+  transform: translateX(calc(var(--share, 0.03) * 100% - 100%));
+  transition: transform 0.35s ease-out;
+}
+/* the gleam keeps moving while the page is busy, so that nobody thinks it has stopped */
+#loading-bar i::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #fff0, #fff9, #fff0);
+  animation: gleam 1.5s linear infinite;
+  will-change: transform;
+}
+@keyframes gleam {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(100%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #loading-bar i::after {
+    animation: none;
+  }
 }
 [hidden] {
   display: none !important;

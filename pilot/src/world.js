@@ -2,9 +2,11 @@
  * @file Loads the images and builds the whole world in a fixed order.
  */
 import { buildChurch } from './church/church.js';
+import { loadChurchPictures } from './church/rooms/church-paint.js';
+import { buildChurchRooms } from './church/rooms/church-rooms.js';
 import { placeGravestones } from './church/churchyard.js';
-import { byId } from './core/helpers.js';
 import { loadImage } from './core/load-image.js';
+import { announceStep } from './core/loading-screen.js';
 import { imageTexture, paint } from './core/materials.js';
 import { obstacles, sharedDummy } from './core/meshes.js';
 import { state } from './core/state.js';
@@ -47,17 +49,20 @@ export async function buildWorld() {
     loadImage(DATA.images.startMemorial),
     loadSurfaces(isMobile ? 512 : 1024),
     loadGround(),
+    loadChurchPictures(),
   ]);
   state.startMemorialMap = imageTexture(startMemorialImage);
   state.startMemorialMap.anisotropy = 8;
   const churchGlassMap = imageTexture(churchGlassImage);
   churchGlassMap.anisotropy = 8;
   sharedUniforms.surfaceMap.value = surfaces;
+  await announceStep('Legger ut terrenget …', 0);
   bakeContactShadows();
 
   buildGround();
   buildWater();
 
+  await announceStep('Bygger husene …', 0.04);
   const whitePaint = paint('#e4e3da');
 
   for (const h of DATA.buildings) {
@@ -69,8 +74,11 @@ export async function buildWorld() {
   flushSharedTiles();
   buildGeneralStore();
   buildCrossroadsFacades();
+  await announceStep('Bygger kirken …', 0.07);
   buildChurch(churchGlassMap);
+  buildChurchRooms(churchGlassMap);
 
+  await announceStep('Planter trærne …', 0.1);
   const treeModels = {};
   plantMeasuredTrees(treeModels);
   plantShrubs();
@@ -87,20 +95,23 @@ export async function buildWorld() {
   buildStoneWalls();
   placeGravestones();
   buildBenchesAndSign(whitePaint);
+  await announceStep('Bygger Herredshuset og stasjonene …', 0.16);
   await buildLandmarks();
+  await announceStep('Går gjennom Borreparken …', 0.21);
   await buildPark(treeModels, simpleTrees);
   placePoles(whitePaint);
   stringPowerLines();
+  await announceStep('Legger jernbanen …', 0.22);
   buildRailway();
   buildTownHallGrounds();
   buildDistantHouses();
   buildGreenhouses(whitePaint, hedgeMat);
   parkCars();
   placeGardenThings();
+  await announceStep('Slipper ut folk og dyr …', 0.32);
   buildLife();
   buildRain();
   startTraffic();
   startBus();
   mergeBoxes();
-  byId('loading').remove();
 }

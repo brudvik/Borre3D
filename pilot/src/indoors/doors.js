@@ -63,7 +63,7 @@ function buildLeaf(leaf, width, height, { isGlazed, out, glass }, material) {
  *
  * @param {Object} house - from createOpenHouse
  * @param {Object} wall - the wall
- * @param {Object} opening - the door
+ * @param {Object} opening - the door, with `buildLeaf` when its leaves have a look of their own
  */
 export function hangDoor(house, { side, at, out = 0, bottom = house.look.floor ?? 0 }, opening) {
   const { width, y1, kind, isGlazed = false, colour = house.look.door } = opening;
@@ -74,13 +74,12 @@ export function hangDoor(house, { side, at, out = 0, bottom = house.look.floor ?
     const pivot = new THREE.Group();
     const leaf = new THREE.Group();
     // seen along X, the outside of a wall along Z is on the other side
-    buildLeaf(
-      leaf,
-      -hinge * (size - 0.003),
-      y1 - opening.y0 - 0.02,
-      { isGlazed, out, glass: house.look.glass },
-      material,
-    );
+    const [wide, high] = [-hinge * (size - 0.003), y1 - opening.y0 - 0.02];
+    if (opening.buildLeaf) {
+      const build = createBuilder(0, 0, 0, 0);
+      opening.buildLeaf(build, wide, high);
+      build.finish(leaf);
+    } else buildLeaf(leaf, wide, high, { isGlazed, out, glass: house.look.glass }, material);
     pivot.add(leaf);
     const u = opening.at + (hinge * width) / 2;
     pivot.position.set(side == 'l' ? u : at, opening.y0 + 0.01, side == 'l' ? at : u);

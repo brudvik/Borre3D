@@ -52,6 +52,25 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
 - The bell in the turret is by Olsen Nauen (1846, 100 kg). Its size and suspension are estimated. The open shutters are
   a choice. The bell from 1807 (Borger Riise) is not drawn, because nobody knows where it hung.
 
+### Inside the church
+
+- The rooms show the church as it has been since the restoration of 1927-28 (architect Lorents Ree, colours by Domenico
+  Erdmann). Measures: Thrap-Meyer's plan and section from about 1870, and the architects' two sections, printed in
+  [Borreminne 2009](https://www.borreminne.com/article/354-sogneprest-med-vyer-sto-bak-restaureringen-av-borre-kirke),
+  pp. 44-53.
+- Pictures used as surfaces: slides by Anna-Margrete Olden from 1964 and 1974 (Riksantikvaren / Nasjonalbiblioteket,
+  CC BY; `PA_AMO_1_117`, `1_120`, `5_249_A`, `5_249_B` and others), and negatives from the 1920s in Riksantikvaren's
+  archive (`RA_M1_A078`, public domain). They are cut out, straightened and given stronger colours, since the slides
+  have turned purple.
+- Looked at, but not shown: photos by Wolfmann from 2021 (Wikimedia Commons, CC BY-SA 4.0). What is newer than 1964 in
+  them is left out: the organ from 1986, the loose candlesticks and the red carpet.
+- The church is locked in real life when nobody is there. That it is always open, and that the lamps are lit in the
+  evening, is a choice.
+- Not documented, and assumed: how the steps lie in the porch and what the porch looks like inside (only that there was
+  one stair of stone on each side), the exact places of the chandeliers, the distance between the columns, the pews on
+  the gallery, the hymn numbers, and the tops of two paintings in the ceiling that a beam hides in the photo.
+- The windows stand where the model of the outside has them.
+
 ## Village
 
 - The town hall follows the working drawings of 31 March 1958. The station was yellow with white windows in 1960 and was

@@ -96,10 +96,12 @@ export function patchMaterial(material, options = {}) {
         '#include <tonemapping_fragment>',
         `
   ${options.ground ? 'gl_FragColor.rgb = mirrorSky(gl_FragColor.rgb, vWorld);' : ''}
-  gl_FragColor.rgb *= mix(vec3(1.), vec3(.62, .66, .74), cloudShade(vWorld.xz));
+  ${options.isIndoors ? '' : 'gl_FragColor.rgb *= mix(vec3(1.), vec3(.62, .66, .74), cloudShade(vWorld.xz));'}
 #include <tonemapping_fragment>
 `,
       );
+    if (options.lightCode)
+      f = f.replace('#include <aomap_fragment>', '#include <aomap_fragment>\n' + options.lightCode);
     if (options.mapCode)
       f = f.replace('#include <map_fragment>', '#include <map_fragment>\n' + options.mapCode);
     if (material.isMeshStandardMaterial && (hasPhoto || options.water || options.glass))

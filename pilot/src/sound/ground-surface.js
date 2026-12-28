@@ -1,6 +1,7 @@
 /**
  * @file What the ground is made of at a point, read from the road masks.
  */
+import { insideChurch } from '../church/rooms/church-plan.js';
 
 /** The masks as pixels, in the order they are looked up. */
 const masks = [];
@@ -41,6 +42,7 @@ function hasFlagstones(x, y) {
  * @returns {string} `asphalt`, `stone`, `gravel` or `grass`
  */
 export function surfaceAt(x, y) {
+  if (insideChurch(x, y)) return 'stone';
   if (x > 517 && x < 760 && y < -512) return 'stone';
   for (const mask of masks) {
     const column = Math.floor(((x - mask.x) / mask.width) * mask.image.width);

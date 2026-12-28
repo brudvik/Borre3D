@@ -5,7 +5,9 @@ import { norwegianTime } from './core/norwegian-time.js';
 import { handAngles } from './railway/station-clock.js';
 import { canContribute, initContribute } from './contribute/contribute.js';
 import { byId } from './core/helpers.js';
+import { endLoading } from './core/loading-screen.js';
 import { obstacles } from './core/meshes.js';
+import { prepareGraphics } from './core/prepare-graphics.js';
 import { isMobile, renderer, scene, view } from './core/stage.js';
 import { state } from './core/state.js';
 import { groundHeight } from './core/terrain.js';
@@ -114,12 +116,15 @@ function watchGraphicsMemory() {
 /**
  * Opens the model at the right place and time, once the world is built.
  */
-function openModel() {
+async function openModel() {
   if (isMobile) sharedUniforms.uCloudSteps.value = 7;
   openAddress(location.hash.slice(1));
   openTime();
   initWeather();
+  await prepareGraphics(0.36);
   state.ready = true;
+  // the first frame takes longer than the others
+  requestAnimationFrame(() => requestAnimationFrame(endLoading));
   setTimeout(() => (byId('hint').style.opacity = 0), 14000);
   window.pilot = testApi;
 }

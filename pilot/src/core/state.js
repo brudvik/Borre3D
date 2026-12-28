@@ -26,6 +26,8 @@ export const state = {
   velocity: [0, 0, 0],
   /** Walking speed east and north, in metres per second. */
   walkVelocity: [0, 0],
+  /** True while the visitor is in one of the houses that are open. */
+  isIndoors: false,
   /** Centre of the overview, metres east. */
   orbitX: -30,
   /** Centre of the overview, metres north. */

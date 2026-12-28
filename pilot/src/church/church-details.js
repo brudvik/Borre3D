@@ -2,6 +2,9 @@
  * @file Timber framing, stained glass and porch details of the church.
  */
 import { linearColour, paint, standardMaterial } from '../core/materials.js';
+import { CHURCH_WINDOWS, paneOutline } from './rooms/church-plan.js';
+import { paneGeometry } from './rooms/church-glass.js';
+import { flatWall } from './rooms/church-shapes.js';
 
 /**
  * Timber framing in the gables.
@@ -37,7 +40,7 @@ export function addTimberFraming(addPart, beamMat) {
 
 /**
  * The three windows face south and hold Sverre Pettersen's stained glass from 1927; the north wall
- * has none.
+ * has none. This is how they look from outside.
  *
  * @param {THREE.Texture} churchGlassMap - picture of the stained glass
  * @param {Function} addPart - adds a part to the church
@@ -54,36 +57,14 @@ export function addStainedGlass(churchGlassMap, addPart, wood, block) {
       emissive: linearColour('#ffd9a0'),
       emissiveIntensity: 0.8,
       emissiveMap: gv,
-      side: 2,
     });
   vm.userData.isGlass = 1;
-  [
-    [-0.05, -7, 1.35, 1.3, 3.45, 0],
-    [5.5, -7, 1.35, 1.3, 3.45, 1],
-    [15.5, -5, 1.3, 1.25, 2.85, 2],
-  ].forEach(([x, b, h, w, hh, i]) => {
-    const arch = (e, d) => {
-      const q = new THREE.Shape();
-      q.moveTo(-w / 2 - e, -e);
-      q.lineTo(w / 2 + e, -e);
-      q.lineTo(w / 2 + e, hh - 0.12 + e);
-      q.quadraticCurveTo(0, hh + 0.14 + e, -w / 2 - e, hh - 0.12 + e);
-      const g0 = new THREE.ShapeGeometry(q, 10),
-        u = g0.attributes.uv,
-        p = g0.attributes.position;
-      for (let k = 0; k < p.count; k++)
-        u.setXY(
-          k,
-          (i + Math.min(0.999, Math.max(0.001, p.getX(k) / w + 0.5))) / 3,
-          Math.min(1, Math.max(0, p.getY(k) / (hh + 0.02))),
-        );
-      const o = addPart(g0, e ? wood : vm);
-      o.position.set(x, h, -b + d);
-      return o;
-    };
-    arch(0.07, 0.03);
-    arch(0, 0.06);
-    block(x, h - 0.1, b - 0.08, w + 0.24, 0.08, 0.22, paint('#8d8c86'));
+  CHURCH_WINDOWS.forEach((window, i) => {
+    const { X, y, width, outer } = window;
+    addPart(flatWall('l', outer + 0.03, paneOutline(window, 0.07), [paneOutline(window)]), wood);
+    // sunlight goes through the glass
+    addPart(paneGeometry(window, i), vm).castShadow = false;
+    block(X, y - 0.1, 0.08 - outer, width + 0.24, 0.08, 0.22, paint('#8d8c86'));
   });
 }
 

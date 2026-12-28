@@ -169,6 +169,7 @@
           <button data-place="landhandel">Landhandelen</button>
           <button data-place="portalen">Kirkeporten</button>
           <button data-place="kirken">Kirken</button>
+          <button data-place="kirkerommet">Inne i kirken</button>
           <button data-place="kirkestien">Stien bak kirken</button>
           <button data-place="mausoleet">Eydes mausoleum</button>
           <button data-place="glassmaleri">Glassmaleriene</button>
@@ -248,7 +249,15 @@
       />
       Flyfoto
     </label>
-    <div id="loading" role="status">Bygger Kirkebakken …</div>
+    <div id="loading">
+      <div>
+        <h1>Kirkebakken 1960</h1>
+        <div id="loading-bar" role="progressbar" aria-label="Lasting" aria-valuemin="0" aria-valuemax="100">
+          <i></i>
+        </div>
+        <p id="loading-text" role="status">Henter modellen …</p>
+      </div>
+    </div>
     <!-- build:scripts -->
   </body>
 </html>

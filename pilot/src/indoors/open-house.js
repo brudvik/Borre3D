@@ -97,6 +97,7 @@ function isVisitorInside({ inside, floors }) {
  * @param {number} dt - time step in seconds
  */
 export function updateOpenHouses(dt) {
+  state.isIndoors = false;
   for (const house of openHouses) {
     const away = Math.hypot(state.x - house.inside.position.x, state.y + house.inside.position.z);
     const isShown = !house.isShown || house.isShown();
@@ -104,6 +105,8 @@ export function updateOpenHouses(dt) {
     if (!house.inside.visible) continue;
     const isOpen = house.isOpen();
     switchLamps(house.name, house.lampsAreLit ? house.lampsAreLit() : isOpen);
-    moveDoors(house, isOpen || isVisitorInside(house), dt);
+    const isInside = !state.flying && isVisitorInside(house);
+    state.isIndoors ||= isInside;
+    moveDoors(house, isOpen || isInside, dt);
   }
 }

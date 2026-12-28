@@ -16,6 +16,7 @@ import { updateParkForest } from './park/park-forest.js';
 import { createBloom } from './shading/bloom.js';
 import { skyDome } from './shading/sky.js';
 import { sharedUniforms, sunDirection } from './shading/uniforms.js';
+import { churchShadowView, updateChurchLight } from './church/rooms/church-rooms.js';
 import { updateOpenHouses } from './indoors/open-house.js';
 import { updateLife } from './life/life.js';
 import { updateClocks } from './railway/station-clock.js';
@@ -103,6 +104,7 @@ export function renderFrame(now) {
   updateBusDoor(dt);
   updateOpenHouses(dt);
   updateIndoorLight(sharedUniforms.daylight.value);
+  updateChurchLight();
   updateClocks();
   updateTraffic(dt);
   updateLife(dt);
@@ -157,10 +159,18 @@ function placeEyes(dt) {
   state.eyeHeight = state.stepDown ?? eyes;
 }
 
+/** Bias of the shadows outdoors, where the map is coarse. */
+const WIDE_BIAS = -0.0006;
+
+/** Bias of the shadows in the church. */
+const SHARP_BIAS = -0.00009;
+
 /**
  * Moves the shadow map along with the visitor.
  */
 function aimSun() {
+  const close = state.photoMode || state.orbiting ? null : churchShadowView();
+  if (close) return aimShadows(close.middle, close.reach, SHARP_BIAS);
   const m = state.photoMode
       ? vec3(-40, 30, 0)
       : state.orbiting
@@ -173,10 +183,21 @@ function aimSun() {
     u = state.photoMode || state.orbiting || state.hover > 25 ? 230 : 85;
   m.x = Math.round(m.x / 4) * 4;
   m.z = Math.round(m.z / 4) * 4;
-  sunLight.target.position.copy(m);
-  sunLight.position.copy(m).addScaledVector(sunDirection, 220);
-  if (sunLight.shadow.camera.right != u) {
-    Object.assign(sunLight.shadow.camera, { left: -u, right: u, top: u, bottom: -u });
-    sunLight.shadow.camera.updateProjectionMatrix();
-  }
+  aimShadows(m, u, WIDE_BIAS);
+}
+
+/**
+ * Sets what the shadow map covers.
+ *
+ * @param {THREE.Vector3} middle - the middle of it
+ * @param {number} reach - metres from the middle to its edge
+ * @param {number} bias - how far a shadow is moved away from what casts it, as a share of the depth
+ */
+function aimShadows(middle, reach, bias) {
+  sunLight.target.position.copy(middle);
+  sunLight.position.copy(middle).addScaledVector(sunDirection, 220);
+  sunLight.shadow.bias = bias;
+  if (sunLight.shadow.camera.right == reach) return;
+  Object.assign(sunLight.shadow.camera, { left: -reach, right: reach, top: reach, bottom: -reach });
+  sunLight.shadow.camera.updateProjectionMatrix();
 }

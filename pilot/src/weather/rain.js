@@ -18,6 +18,9 @@ const fallen = { value: 0 };
 /** Share of the drops that fall. */
 const strength = { value: 0 };
 
+/** Metres around the eyes where no rain falls. */
+const dry = { value: 0 };
+
 /**
  * Makes the drops: thin streaks that turn towards the eyes, in a box that follows the visitor.
  */
@@ -38,11 +41,12 @@ export function buildRain() {
     transparent: true,
     depthWrite: false,
     side: THREE.DoubleSide,
-    uniforms: { fallen, strength, daylight: sharedUniforms.daylight },
+    uniforms: { fallen, strength, dry, daylight: sharedUniforms.daylight },
     vertexShader: `
   attribute vec4 seed;
   uniform float fallen;
   uniform float strength;
+  uniform float dry;
   varying float vFade;
   varying float vAlong;
   void main() {
@@ -57,7 +61,7 @@ export function buildRain() {
     float width = .0016 + d * .0004;
     p += across * position.x * width - along * position.y * (.28 + seed.w * .22);
     vAlong = position.y;
-    vFade = smoothstep(.4, 1.6, d) * (1. - smoothstep(8., 13., d)) * step(seed.w, strength * 1.01);
+    vFade = smoothstep(.4, 1.6, d) * step(dry, d) * (1. - smoothstep(8., 13., d)) * step(seed.w, strength * 1.01);
     gl_Position = projectionMatrix * viewMatrix * vec4(cameraPosition + p, 1.);
   }
 `,
@@ -85,7 +89,9 @@ export function buildRain() {
  */
 export function updateRain(dt) {
   strength.value = weather.rain;
-  drops.visible = weather.rain > 0.02 && !state.photoMode && !state.orbiting;
+  drops.visible = weather.rain > 0.02 && !state.photoMode && !state.orbiting && !state.isIndoors;
+  // there is a roof on the train and the bus
+  dry.value = state.passenger ? 3.4 : 0;
   // the numbers must stay small enough for the graphics card
   if (drops.visible) fallen.value = (fallen.value + dt) % 1000;
 }

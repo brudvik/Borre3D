@@ -105,6 +105,13 @@ Prestegården: Widerøe 24.6.1959 (128831, NB, falt i det fri). Kiosken: fb_092 
 - Rutebilen ble drevet av NSB. A/S Horten Standard kjørte til Fossan, og Paulsen til Åsgårdstrand (lysegul med grønn stripe). De er ikke med i modellen.
 - Herredshuset: kasserer og ligningskontor fra 12. oktober 1959, bibliotek fra 17. november 1959 (tirsdag og fredag 19–21), første møte i kommunestyresalen 29. mars 1960. Bilder fra innsiden er ikke funnet.
 
+### Borre kirke innvendig
+
+- `02…/nb_riksantikvaren_olden/borre-kirke-interior/`: Anna-Margrete Oldens lysbilder fra 1964 og 1974, CC BY. Utsnitt er brukt som overflater i modellen.
+- `01…/riksantikvaren_borre-kirke-interior/`: negativer fra 1920-årene, falt i det fri. Taket i koret, Peter, hvelvet under orgelet og figuren i nisjen er hentet herfra.
+- `02b…/commons/borre-kirke-interior_2021/`: Wolfmann, CC BY-SA 4.0. Bare brukt som forelegg.
+- Restaureringen 1927–28: Borreminne 2009 s. 44–53.
+
 ### Klipp det kan være verdt å spørre eierne om
 Ingen av disse er lastet ned eller brukt. (Volvo B615 fra 1964, kanalen Stoppested, https://www.youtube.com/watch?v=C4hBCoeT9f0, er i bruk etter avtale.)
 - MrA327: https://www.youtube.com/watch?v=gDn8nuif3Yc

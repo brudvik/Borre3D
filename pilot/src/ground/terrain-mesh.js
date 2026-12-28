@@ -15,17 +15,17 @@ export function gridArea(grid) {
 }
 
 /**
- * GLSL that leaves out the ground inside a cellar.
+ * GLSL that asks whether a point is inside a house with rooms below the ground.
  *
  * @param {number[]} cellar - metres east and north, angle, half length and half width
+ * @param {string} point - GLSL for the point: x to the east, and y to the south
  */
-function cellarGlsl([x, y, angle, halfLength, halfWidth]) {
-  const number = (value) => value.toFixed(5);
-  return `{
-    vec2 q = vec2(vWorld.x - (${number(x)}), -vWorld.z - (${number(y)}));
-    vec2 axis = vec2(${number(Math.cos(angle))}, ${number(Math.sin(angle))});
-    if (abs(dot(q, axis)) < ${number(halfLength)} && abs(dot(q, vec2(axis.y, -axis.x))) < ${number(halfWidth)}) discard;
-  }`;
+export function cellarGlsl([x, y, angle, halfLength, halfWidth], point) {
+  const list = (...values) => `vec2(${values.map((value) => value.toFixed(5)).join(', ')})`;
+  const [cos, sin] = [Math.cos(angle), Math.sin(angle)];
+  const along = `dot(${point} - ${list(x, -y)}, ${list(cos, -sin)})`;
+  const across = `dot(${point} - ${list(x, -y)}, ${list(sin, cos)})`;
+  return `(abs(${along}) < ${halfLength.toFixed(3)} && abs(${across}) < ${halfWidth.toFixed(3)})`;
 }
 
 /**
@@ -37,13 +37,13 @@ function cellarGlsl([x, y, angle, halfLength, halfWidth]) {
  * @param {THREE.Texture} [options.mask] - the road mask, or nothing for the coarse outer grids
  * @param {boolean} [options.isVillage] - true for the village, which has setts and contact shadows
  * @param {Function} [options.lowerBy] - how far to lower the ground at a point
- * @param {number[]} [options.cellar] - a house with a cellar one can enter: middle, angle, half length and half width
+ * @param {number[][]} [options.cellars] - houses with rooms below the ground: middle, angle, half length and half width
  * @param {THREE.Vector4} [options.area] - what the pictures cover, when it is more than the grid
  */
 export function buildTerrain(
   grid,
   texture,
-  { mask, isVillage = false, lowerBy, cellar, area = gridArea(grid) } = {},
+  { mask, isVillage = false, lowerBy, cellars = [], area = gridArea(grid) } = {},
 ) {
   const isOuter = !mask,
     isPark = !isVillage;
@@ -89,7 +89,7 @@ export function buildTerrain(
   ${isOuter ? '' : WORN_ASPHALT_GLSL}
 `,
       mapCode: `
-  ${cellar ? cellarGlsl(cellar) : ''}
+  ${cellars.map((cellar) => `if ${cellarGlsl(cellar, 'vWorld.xz')} discard;`).join('\n')}
   ${isOuter ? '' : 'vec3 gravelNormal=vec3(0.);'}
   vec3 turfNormal = vec3(0.);
   {

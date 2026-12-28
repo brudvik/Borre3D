@@ -91,7 +91,7 @@ test('the page for a server is small, and everything it asks for is there', () =
     .map(([, content]) => String(content));
   const asked = [page, ...texts].flatMap((code) => [...code.matchAll(/"assets\/([^"]+)"/g)]);
   assert.deepEqual(new Set(asked.map((match) => match[1])), new Set(assets.keys()));
-  for (const name of assets.keys()) assert.match(name, /^[\w-]+\.[0-9a-f]{10}\.(js|css|jpg|mp3|wav)$/);
+  for (const name of assets.keys()) assert.match(name, /^[\w-]+\.[0-9a-f]{10}\.(js|css|jpg|webp|mp3|wav)$/);
   assert.deepEqual([...buildSite().assets.keys()], [...assets.keys()]);
 });
 

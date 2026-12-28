@@ -34,6 +34,10 @@ function measure() {
   const land = 1 - ramp(480, 620, state.x) * ramp(-420, -500, state.y);
   const light = ramp(0.08, 0.45, sharedUniforms.daylight.value);
   ambience.birds = 0.3 * light * (1 - 0.9 * weather.rain) * (1 - height) * land;
+  if (state.isIndoors) {
+    ambience.wind *= 0.3;
+    ambience.birds *= 0.2;
+  }
 }
 
 /**

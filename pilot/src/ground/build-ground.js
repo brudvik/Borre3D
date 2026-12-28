@@ -3,6 +3,7 @@
  */
 import { specialBox } from '../core/building-parts.js';
 import { SCENE } from '../core/helpers.js';
+import { churchCellars } from '../church/rooms/church-plan.js';
 import { loadImage } from '../core/load-image.js';
 import { imageTexture } from '../core/materials.js';
 import { insideFar, insideNear, insidePark, isCovered, westTile } from '../core/terrain.js';
@@ -47,7 +48,7 @@ export function buildGround() {
   buildTerrain(SCENE.nearTerrain, texture('ground-near'), {
     mask: texture('road-mask-near'),
     isVillage: true,
-    cellar: [...specialBox('herredshuset').slice(0, 3), 16.65, 7.15],
+    cellars: [[...specialBox('herredshuset').slice(0, 3), 16.65, 7.15], ...churchCellars()],
   });
   buildTerrain(SCENE.parkTerrain, texture('ground-park'), {
     mask: texture('road-mask-park'),

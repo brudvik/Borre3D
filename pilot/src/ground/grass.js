@@ -8,7 +8,8 @@ import { random, randomBetween } from '../core/random.js';
 import { isMobile } from '../core/stage.js';
 import { state } from '../core/state.js';
 import { insideNear, insidePark, westTile } from '../core/terrain.js';
-import { gridArea } from './terrain-mesh.js';
+import { churchCellars } from '../church/rooms/church-plan.js';
+import { cellarGlsl, gridArea } from './terrain-mesh.js';
 
 /** An area with nothing in it. */
 const NOWHERE = new THREE.Vector4(1e6, 1e6, 1, 1);
@@ -190,6 +191,13 @@ function createGrass(isOpen) {
     // long and short patches, and long grass along the walls where the scythe does not reach
     st *= mix(.62, 1.45, smoothstep(.3, .8, texture2D(noiseMap, q * .021).r));
     ${isOpen ? '' : 'float close = 1. - texture2D(contactMap, uv2).r;\n    st *= 1. + .8 * smoothstep(.06, .3, close);'}
+    ${
+      isOpen
+        ? ''
+        : churchCellars()
+            .map((cellar) => `if ${cellarGlsl(cellar, 'q')} st = 0.;`)
+            .join('\n')
+    }
     vec3 b =
       vec3(position.x * cos(v) - position.z * sin(v), position.y, position.x * sin(v) + position.z
       * cos(v)) * vec3(.34, .24, .34) * st;
