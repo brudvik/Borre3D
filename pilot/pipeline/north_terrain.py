@@ -56,6 +56,6 @@ def north_ground():
 
 def north_height(x, y):
     """Heights at any points, with the opening of the bridge."""
-    heights, bridges, *_ = north_ground()
-    ground = sample_raster(heights, np.asarray(x, "f4"), np.asarray(y, "f4"), NORTH)
-    return open_bridges(ground, bridges, x, y)
+    heights, bridges, _, lines = north_ground()
+    x, y = np.asarray(x, "f4"), np.asarray(y, "f4")
+    return open_bridges(sample_raster(heights, x, y, NORTH), bridges, lines["road"], x, y)

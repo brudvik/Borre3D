@@ -35,10 +35,10 @@ def _lattice(config, lines, bridges):
 
 
 def _roads(config):
-    """The paved road, and the gravel at the station."""
+    """The paved road, the roads and tracks that leave it, and the gravel at the station."""
     return [Road("sandeveien", config["road"], config["roadWidth"], ASPHALT),
             Road("station", config["stationRoad"], config["roadWidth"], GRAVEL)] + [
-                Road("yard", line, width, GRAVEL) for line, width in config["yards"]]
+                Road("side", line, width, GRAVEL) for line, width in config["sideRoads"] + config["yards"]]
 
 
 def _write_pictures(config, tile, colours, woods, rng):
@@ -93,6 +93,7 @@ def _plant_groves(config, mosaic, trees, rng):
 
     taken = [(dense(config["road"])[0], 5), (dense(config["railway"])[0], 5.5),
              ([tree[1:3] for tree in trees], 2.5)]
+    taken += [(dense(line)[0], width / 2 + 1.5) for line, width in config["sideRoads"]]
     for pond in config["ponds"]:
         west, south, east, north = [*np.min(pond["outline"], 0), *np.max(pond["outline"], 0)]
         x, y = (values.ravel() for values in np.meshgrid(np.arange(west, east), np.arange(south, north)))
@@ -109,7 +110,8 @@ def _find_trees(config, mosaic, woods, water, rng):
     in_woods = woods[rows, columns]
     keep = _inside(config["tiles"], x, y, 3) & (x < -484)
     for line, distance in [(config["road"], 5.5), (config["stationRoad"], 5.5), (config["railway"], 6),
-                           (config["mainLine"], 6), (config["loopLine"], 6), *config["yards"]]:
+                           (config["mainLine"], 6), (config["loopLine"], 6), *config["yards"],
+                           *((line, width / 2 + 1.5) for line, width in config["sideRoads"])]:
         away, _ = cKDTree(dense(line)[0]).query(np.c_[x, y])
         keep &= away > distance
     for west, south, east, north in config["cleared"]:

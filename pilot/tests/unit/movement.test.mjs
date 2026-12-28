@@ -61,7 +61,7 @@ test('a car stops for people, and drives on when they have gone', () => {
   const car = { route, distance: 200, speed: 9, waited: 0, number: 0 };
   [car.x, car.y] = pointOnRoute(route, 200);
   const person = pointOnRoute(route, 260);
-  for (let t = 0; t < 20; t += 0.02) drive(car, [person], [], 0.02);
+  for (let t = 0; t < 20; t += 0.02) drive(car, [{ x: person[0], y: person[1] }], [], 0.02);
   const gap = Math.hypot(car.x - person[0], car.y - person[1]);
   assert.ok(car.speed < 0.1 && gap > 4 && gap < 10, `stopped ${gap.toFixed(1)} m away at ${car.speed} m/s`);
   for (let t = 0; t < 10; t += 0.02) drive(car, [], [], 0.02);
@@ -89,13 +89,7 @@ test('cars wait in line before closed barriers, and drive on when they open', ()
       for (let t = 0; t < seconds; t += 0.02)
         for (const car of cars) {
           const others = cars.filter((other) => other != car);
-          drive(
-            car,
-            [],
-            others.map(({ x, y }) => [x, y]),
-            0.02,
-            barrier,
-          );
+          drive(car, [], others, 0.02, barrier);
         }
     };
     run(60, line);
@@ -147,4 +141,52 @@ test('five cars never crash, and never wait forever', () => {
     }
   assert.ok(laps > 25, `only ${laps} trips`);
   assert.ok(nearest > 1.9, `two cars were ${nearest.toFixed(1)} m apart`);
+});
+
+/** Drives cars behind a bus that stands still until a moment, and gives the shortest way between any two of them. */
+const queueBehindBus = (route, backs, standing, seconds) => {
+  const at = 620;
+  const place = (distance) => {
+    const [x, y] = pointOnRoute(route, distance);
+    return { route, distance, x, y, speed: 0, waited: 0 };
+  };
+  const bus = { ...place(at), number: 0, nose: 2.9, braking: 1.3 };
+  const cars = backs.map((back, number) => ({ ...place(at - back), number }));
+  const between = [];
+  for (let t = 0; t < seconds; t += 0.04) {
+    if (t > standing) drive(bus, [], cars, 0.04);
+    const [a, b] = [-1, 1].map((step) => pointOnRoute(route, bus.distance + step));
+    const heading = Math.atan2(b[1] - a[1], b[0] - a[0]);
+    const long = [-3.6, 0, 3.6].map((along) => {
+      const [x, y] = [bus.x + Math.cos(heading) * along, bus.y + Math.sin(heading) * along];
+      return { x, y, heading, number: -1 };
+    });
+    for (const car of cars)
+      drive(
+        car,
+        long,
+        cars.filter((other) => other != car),
+        0.04,
+      );
+    const inOrder = [bus, ...cars].map(({ distance }) => distance).sort((a, b) => b - a);
+    between.push(Math.min(...inOrder.slice(1).map((distance, i) => inOrder[i] - distance)));
+  }
+  return { bus, cars, between };
+};
+
+test('cars in a queue behind the bus never drive into each other, however long it stands', () => {
+  for (const route of createRoutes(roads, northRoad)) {
+    const { cars, between } = queueBehindBus(route, [40, 65, 90], 60, 110);
+    assert.ok(Math.min(...between) > 4.8, `${Math.min(...between).toFixed(1)} m between two of them`);
+    assert.ok(
+      cars.every(({ distance }) => distance > 700),
+      'all drive on',
+    );
+  }
+});
+
+test('cars that stand in each other come apart', () => {
+  const [route] = createRoutes(roads, northRoad);
+  const { between } = queueBehindBus(route, [60, 60, 61], 0, 60);
+  assert.ok(between.at(-1) > 4.8, `${between.at(-1).toFixed(1)} m between them`);
 });

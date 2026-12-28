@@ -144,6 +144,9 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
   (https://urn.nb.no/URN:NBN:no-nb_digavis_gjengangeren_null_null_19600525_110_120_1). The way back and the times on the
   way are estimated from the running time. In print and in the model, estimated times are in italics.
 - Extra trains and buses run between the printed ones, so that a visitor never waits for hours. That is a choice.
+- Every road line was measured against the photo of 18 May 1964 (©norgeibilder.no) in December 2026. Streets that the
+  photo does not show were taken out, and streets that it shows were put in. Roads that were new between 1960 and 1964
+  cannot be told apart. At Skoppum the roads west of the main line, and the crossing south of the station, are uncertain.
 - Tracks, roads and houses follow the photo of 18 May 1964 (©norgeibilder.no). Heights are Kartverket's (CC BY 4.0), and
   street lines are from OpenStreetMap (ODbL). Houses close to the bus road were moved up to four metres from it.
 - The pond in the wood south of the underpass at Sandeveien is in the photo of 1964, with the same outline as on

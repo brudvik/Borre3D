@@ -142,19 +142,24 @@ def west_ground():
     return heights, [describe_bridge(bridge, lines) for bridge in config["bridges"]], lines
 
 
-def open_bridges(ground, bridges, x, y):
-    """Dig the ways below the bridges into the ground at these points."""
+def open_bridges(ground, bridges, road, x, y):
+    """Dig the ways below the bridges into the ground at these points, and let the road meet every bridge evenly."""
+    points, _, level = road
     for bridge in bridges:
         dx, dy = x - bridge["at"][0], y - bridge["at"][1]
         along = dx * np.cos(bridge["below"]) + dy * np.sin(bridge["below"])
         beside = np.abs(-dx * np.sin(bridge["below"]) + dy * np.cos(bridge["below"]))
-        if bridge["over"] == "railway":  # the road was dug away by the track: fill in behind the walls
-            on_road = np.abs(-dx * np.sin(bridge["across"]) + dy * np.cos(bridge["across"]))
-            bank = bridge["upper"] - .35 - np.maximum(on_road - 3.4, 0) * SLOPE
-            outside = np.where(np.abs(along) < bridge["reach"], np.inf,
-                               bridge["level"] + np.maximum(beside - RAIL_HALF_WIDTH, 0) * SLOPE)
-            close = np.hypot(dx, dy) < 34
-            ground = np.where(close, np.maximum(ground, np.minimum(bank, outside)), ground)
+        close = np.hypot(dx, dy) < 34
+        if bridge["over"] != "stream" and close.any():
+            away, nearest = cKDTree(points).query(np.c_[x[close], y[close]])
+            rise = np.maximum(away - 3.4, 0) * SLOPE
+            if bridge["over"] == "railway":  # the road was dug away by the track: fill in behind the walls
+                outside = np.where(np.abs(along) < bridge["reach"], np.inf,
+                                   bridge["level"] + np.maximum(beside - RAIL_HALF_WIDTH, 0) * SLOPE)
+                ground[close] = np.maximum(ground[close], np.minimum(level[nearest] - .02 - rise, outside[close]))
+            else:  # the foot of the embankment lay on the road
+                foot = np.where(np.abs(along[close]) < bridge["reach"], np.inf, level[nearest] + 2 * rise)
+                ground[close] = np.minimum(ground[close], foot)
         share = np.clip((beside - bridge["clear"] - WALL + .5) / .5, 0, 1)
         opened = np.minimum(bridge["level"], ground) * (1 - share) + ground * share
         ground = np.where(np.abs(along) < bridge["reach"], opened, ground)
@@ -163,5 +168,6 @@ def open_bridges(ground, bridges, x, y):
 
 def west_height(x, y):
     """Heights at any points, with the openings of the bridges."""
-    heights, bridges, _ = west_ground()
-    return open_bridges(sample_raster(heights, np.asarray(x, "f4"), np.asarray(y, "f4")), bridges, x, y)
+    heights, bridges, lines = west_ground()
+    x, y = np.asarray(x, "f4"), np.asarray(y, "f4")
+    return open_bridges(sample_raster(heights, x, y), bridges, lines["road"], x, y)

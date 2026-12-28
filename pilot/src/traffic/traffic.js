@@ -28,7 +28,7 @@ const FLEET = [
 /** The cars that drive. */
 export const cars = [];
 
-/** Points along long vehicles that others drive. The cars never pass through them. */
+/** Points along long vehicles that others drive: x, y, `heading` and `number`. The cars never pass through them. */
 export const longVehicles = [];
 
 /** The van that was on Sandeveien when the aerial photo was taken. It is only shown with the photo. */
@@ -48,12 +48,13 @@ const pick = (limit) => Math.floor(Math.random() * limit);
 function sendCar(car) {
   const route = routes[pick(routes.length)];
   const [x, y] = pointOnRoute(route, 3);
-  const taken = cars.some((other) => other.active && Math.hypot(other.x - x, other.y - y) < 25);
+  const others = [...cars.filter((other) => other.active), ...longVehicles];
+  const taken = others.some((other) => Math.hypot(other.x - x, other.y - y) < 25);
   if (taken || Math.hypot(state.x - x, state.y - y) < 60) {
     car.pause = 3;
     return;
   }
-  Object.assign(car, { route, distance: 3, speed: 8, waited: 0, active: true, x, y });
+  Object.assign(car, { route, distance: 3, speed: 8, waited: 0, active: true, x, y, leader: null });
 }
 
 /**
@@ -108,7 +109,7 @@ export function updateTraffic(dt) {
   photographedVan.visible = state.photoMode;
   headlights.emissiveIntensity = 1.6 * (1 - sharedUniforms.daylight.value);
   const onFoot = !state.orbiting && !state.photoMode && state.hover < 2.5;
-  const people = onFoot ? [[state.x, state.y]] : [];
+  const people = onFoot ? [{ x: state.x, y: state.y }] : [];
   for (const car of cars) {
     if (!car.active) {
       car.pause -= dt;
@@ -118,7 +119,7 @@ export function updateTraffic(dt) {
     }
     car.group.visible = car.active && !state.photoMode;
     if (!car.active) continue;
-    const others = cars.filter((other) => other != car && other.active).map(({ x, y }) => [x, y]);
+    const others = cars.filter((other) => other != car && other.active);
     drive(
       car,
       [...people, ...longVehicles],

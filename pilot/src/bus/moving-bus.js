@@ -60,7 +60,12 @@ function placeBus() {
   busObstacle.splice(0, 3, x, y, angle);
   longVehicles.splice(0, 3);
   for (const along of [-3.6, 0, 3.6])
-    longVehicles.push([x + Math.cos(angle) * along, y + Math.sin(angle) * along]);
+    longVehicles.push({
+      x: x + Math.cos(angle) * along,
+      y: y + Math.sin(angle) * along,
+      heading: angle,
+      number: -1,
+    });
   if (!busRecord) return;
   busRecord.boxes[0] = [x, y, angle, 2 * BUS.half, 2 * BUS.side, z + 0.3, BUS.roof - 0.3];
   tellBusMoved(busRecord);
@@ -151,8 +156,8 @@ export function updateBus(dt) {
   const stop = vehicle.distance + metresAhead(line.stops[timetable.next]);
   const barrier = line.barriers.find((place) => place > vehicle.distance - 0.5) ?? Infinity;
   const onFoot = !state.orbiting && !state.photoMode && !state.passenger && state.hover < 2.5;
-  const people = onFoot ? [[state.x, state.y]] : [];
-  const others = cars.filter(({ active }) => active).map(({ x, y }) => [x, y]);
+  const people = onFoot ? [{ x: state.x, y: state.y }] : [];
+  const others = cars.filter(({ active }) => active);
   const before = vehicle.distance;
   drive(vehicle, people, others, dt, Math.min(stop, train.barrier > 0.02 ? barrier : Infinity));
   if (line.horns.some((place) => before < place && vehicle.distance >= place)) bus.signal = 'horn';

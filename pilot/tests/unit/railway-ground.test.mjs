@@ -63,8 +63,12 @@ test('the road from Skoppum to Borre is even from edge to edge', () => {
   let checked = 0;
   for (let i = 1; i < road.length - 1; i++) {
     const [x, y] = road[i];
-    if (x > -506 || y > 610 || bridges.some(({ at }) => Math.hypot(at[0] - x, at[1] - y) < 24)) continue;
-    const heights = heightsAcross(road, i, [-2.4, 0, 2.4]);
+    if (x > -506 || bridges.some(({ at }) => Math.hypot(at[0] - x, at[1] - y) < 12)) continue;
+    const [before, after] = [-1, 0].map((k) =>
+      Math.atan2(road[i + k + 1][1] - road[i + k][1], road[i + k + 1][0] - road[i + k][0]),
+    );
+    if (Math.cos(after - before) < 0.8) continue; // a corner has no direction to measure across
+    const heights = heightsAcross(road, i, [-2.4, -1.2, 0, 1.2, 2.4]);
     const uneven = Math.max(...heights) - Math.min(...heights);
     assert.ok(uneven < 0.15, `${uneven.toFixed(2)} m between the edges at ${x}, ${y}`);
     checked++;
