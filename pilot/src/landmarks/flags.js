@@ -1,6 +1,7 @@
 /**
  * @file Flags in the wind.
  */
+import { canvasTexture, standardMaterial } from '../core/materials.js';
 import { addMesh, buildGeometry } from '../core/meshes.js';
 
 /**
@@ -9,19 +10,50 @@ import { addMesh, buildGeometry } from '../core/meshes.js';
  */
 const flags = [];
 
+/** The cloth of the flags, made the first time it is needed. */
+let flagCloth = null;
+
+/**
+ * The length of an everyday flag: a third of the height of its pole, in the sizes the flag makers sell. This gives
+ * the same as the table in the booklet of the Norwegian reserve officers (NROF): 2.5 m for 8 m, and 3.5 m for 10 m.
+ *
+ * @param {number} poleHeight - height of the pole in metres
+ */
+function flagLength(poleHeight) {
+  return Math.round((poleHeight / 3) * 2) / 2;
+}
+
+/** The Norwegian flag, 22 by 16 parts. */
+function flagMaterial() {
+  flagCloth ||= standardMaterial({
+    side: 2,
+    map: canvasTexture(220, 160, (c) => {
+      c.fillStyle = '#a92a30';
+      c.fillRect(0, 0, 220, 160);
+      c.fillStyle = '#f2f0ea';
+      c.fillRect(60, 0, 40, 160);
+      c.fillRect(0, 60, 220, 40);
+      c.fillStyle = '#22355f';
+      c.fillRect(70, 0, 20, 160);
+      c.fillRect(0, 70, 220, 20);
+    }),
+  });
+  return flagCloth;
+}
+
 /**
  * Hoists a flag, and stores how its cloth moves.
  *
  * @param {number} x - metres east of the origin
  * @param {number} y - metres north of the origin
  * @param {number} z - height above sea level in metres
- * @param {THREE.Material} material - material
+ * @param {number} poleHeight - height of the pole in metres
  */
-export function addFlag(x, y, z, material) {
+export function addFlag(x, y, z, poleHeight) {
   const N = 22,
     M = 6,
-    L = 2.35,
-    H = 1.7,
+    L = flagLength(poleHeight),
+    H = (L * 16) / 22,
     n = (N + 1) * (M + 1),
     p = new Float32Array(n * 3),
     uvs = [],
@@ -37,7 +69,7 @@ export function addFlag(x, y, z, material) {
       }
     }
   const g = buildGeometry(p, uvs, indices),
-    o = addMesh(g, material),
+    o = addMesh(g, flagMaterial()),
     at = g.attributes.position;
   o.frustumCulled = false;
   const pose = (t) => {

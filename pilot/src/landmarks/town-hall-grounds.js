@@ -2,7 +2,7 @@
  * @file Paths, flagpoles, flower beds and benches at the town hall.
  */
 import { TAU } from '../core/helpers.js';
-import { canvasTexture, paint, standardMaterial } from '../core/materials.js';
+import { paint } from '../core/materials.js';
 import { addBox, addMesh, obstacles } from '../core/meshes.js';
 import { random, randomBetween } from '../core/random.js';
 import { scene } from '../core/stage.js';
@@ -83,17 +83,6 @@ export function buildTownHallGrounds() {
     dummy.scale.set(1, 1, 1);
   }
   // three flagpoles on the foundations that show up as light spots in 1964
-  const glslFloat = canvasTexture(220, 160, (c) => {
-      c.fillStyle = '#a92a30';
-      c.fillRect(0, 0, 220, 160);
-      c.fillStyle = '#f2f0ea';
-      c.fillRect(60, 0, 40, 160);
-      c.fillRect(0, 60, 220, 40);
-      c.fillStyle = '#22355f';
-      c.fillRect(70, 0, 20, 160);
-      c.fillRect(0, 70, 220, 20);
-    }),
-    fm = standardMaterial({ map: glslFloat, side: 2 });
   for (const [x, y] of [
     [-236.8, -274.4],
     [-226, -268.6],
@@ -107,7 +96,7 @@ export function buildTownHallGrounds() {
     const k = addMesh(new THREE.SphereGeometry(0.1, 8, 6), paint('#c9a94c'));
     k.position.set(x, z + h + 0.05, -y);
     obstacles.push([x, y, 0, 0.35, 0.35]);
-    addFlag(x, y, z + h - 0.2, fm);
+    addFlag(x, y, z + h - 0.1, h);
   }
   // the flower bed by the Start memorial (picture from 1962)
   {

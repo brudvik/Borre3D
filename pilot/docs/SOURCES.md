@@ -63,7 +63,9 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
   left out, since a resident says that no ladder stood there.
 - The rings on the gate are from 2021. That the sign has been there since the park opened, and that there were flagpoles
   by the gate and by the house, is local knowledge. Their places are measured in photos from the 2010s and 2021. The tall
-  one is about 14.5 m. The height of the two by the gate is assumed.
+  one is about 14.5 m. The height of the two by the gate is assumed. That the flags are up is a choice.
+- The flags are 16 by 22 parts, and a third as long as their pole is high. The rule and a table are in "Garden: skikk og
+  bruk, det norske flagg" (https://www.nrof.no/wp-content/uploads/2020/01/Garden-skikk-og-bruk-det-norske-flagg.pdf).
 - The oaks by the house are in the aerial photo from 1954 and in photos from 1987 and later. The birch by the tall flagpole
   was small in 1954 and 1964.
 - The sheep are in the photos of the house. How many there were, and that they went there in 1960, is assumed.

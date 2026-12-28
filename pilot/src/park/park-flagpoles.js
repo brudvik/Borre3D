@@ -7,6 +7,7 @@
 import { createBuilder } from '../core/builder.js';
 import { paint } from '../core/materials.js';
 import { groundHeight } from '../core/terrain.js';
+import { addFlag } from '../landmarks/flags.js';
 
 /** The flagpoles: metres east and north of the origin, height, and the direction of the foot. */
 const PARK_FLAGPOLES = [
@@ -16,7 +17,7 @@ const PARK_FLAGPOLES = [
 ];
 
 /**
- * Sets up the flagpoles, white, with a knob on top and a foot that spreads towards the ground.
+ * Sets up the flagpoles, white, with a flag, a knob on top and a foot that spreads towards the ground.
  */
 export function buildParkFlagpoles() {
   const white = paint('#eeece5'),
@@ -29,6 +30,7 @@ export function buildParkFlagpoles() {
     for (const side of [-1, 1])
       build.box(0.05, 0.75, 0.17, white, side * (thick + 0.045), -0.08, 0, 0, 0, side * 0.09);
     build.finish();
+    addFlag(x, y, groundHeight(x, y) + height, height);
     build.obstruct(0, 0, 0.2, 0.2);
   }
 }
