@@ -1,42 +1,10 @@
 /**
- * @file Timber framing, stained glass and porch details of the church.
+ * @file Stained glass, porch details and chimneys of the church.
  */
 import { linearColour, paint, standardMaterial } from '../core/materials.js';
 import { CHURCH_WINDOWS, paneOutline } from './rooms/church-plan.js';
 import { paneGeometry } from './rooms/church-glass.js';
 import { flatWall } from './rooms/church-shapes.js';
-
-/**
- * Timber framing in the gables.
- *
- * @param {Function} addPart - adds a part to the church
- * @param {THREE.Material} beamMat - material of the beams
- */
-export function addTimberFraming(addPart, beamMat) {
-  const beam = (a0, h0, a1, h1, b, gx) => {
-    const d = Math.hypot(a1 - a0, h1 - h0),
-      o = addPart(new THREE.BoxGeometry(0.12, b, d), beamMat);
-    o.position.set(gx, (h0 + h1) / 2, -(a0 + a1) / 2);
-    o.rotation.x = Math.atan2(h1 - h0, a1 - a0);
-  };
-  for (const [gx, m0, w, eaves, ridge, n, dh] of [
-    [-9.56, 0, 7, 7.2, 13.8, 5, 1.5],
-    [10.26, 0, 7, 7.2, 13.8, 5, 1.5],
-    [20.46, -0.4, 4.6, 5.2, 10.4, 4, 1.4],
-    [27.06, -0.7, 3.3, 2.8, 6.3, 3, 1.2],
-  ]) {
-    for (let h = eaves; h < ridge - 0.9; h += dh) {
-      const q = ((ridge - h) / (ridge - eaves)) * w - 0.1;
-      beam(m0 - q, h, m0 + q, h, 0.22, gx);
-    }
-    for (let i = 1 - n; i < n; i++) {
-      const a = (i / n) * w;
-      beam(m0 + a, eaves, m0 + a + 0.001, eaves + (1 - Math.abs(a) / w) * (ridge - eaves) - 0.1, 0.2, gx);
-    }
-    beam(m0 - w, eaves, m0, ridge, 0.26, gx);
-    beam(m0 + w, eaves, m0, ridge, 0.26, gx);
-  }
-}
 
 /**
  * The three windows face south and hold Sverre Pettersen's stained glass from 1927; the north wall
@@ -98,4 +66,42 @@ export function addPorchDetails(addPart, wallMat, darkMat, block) {
     standardMaterial({ color: linearColour('#dcd9ce'), kind: 5, roughness: 0.95 }),
   );
   o.position.set(-3.1, 0, 6.99);
+}
+
+/**
+ * The two white chimneys: on the ridge of the nave, and on the sacristy. Placed from Widerøe 128832 (1959).
+ *
+ * @param {Function} block - adds a box to the church
+ */
+export function addChurchChimneys(block) {
+  const white = paint('#dedbd1', { kind: 5 }),
+    dark = paint('#1b1d20');
+  for (const [x, low, high, b, size] of [
+    [9.2, 13, 14.65, 0.2, 0.85],
+    [25.6, 5.3, 7.15, -0.9, 0.75],
+  ]) {
+    block(x, (low + high) / 2, b, size, high - low, size, white);
+    block(x, high + 0.04, b, size + 0.12, 0.09, size + 0.12, white);
+    block(x, high + 0.1, b, size - 0.3, 0.04, size - 0.3, dark);
+  }
+}
+
+/**
+ * The rougher plaster low on the west part of the south wall, as in photos from the 1950s.
+ *
+ * @param {Function} addPart - adds a part to the church
+ */
+export function addRoughPlaster(addPart) {
+  const patch = [
+    [-9.45, -1],
+    [-0.6, -1],
+    [-1.3, 1.2],
+    [-3.6, 2.6],
+    [-6.2, 4.6],
+    [-9.45, 6.1],
+  ];
+  addPart(
+    flatWall('l', 7.02, patch),
+    standardMaterial({ color: linearColour('#c9c6bb'), kind: 4, roughness: 1 }),
+  );
 }

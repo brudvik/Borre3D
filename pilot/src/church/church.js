@@ -1,7 +1,8 @@
 /**
  * @file Borre church: walls, roofs, doors and obstacles.
  */
-import { addPorchDetails, addStainedGlass, addTimberFraming } from './church-details.js';
+import { addChurchChimneys, addPorchDetails, addRoughPlaster, addStainedGlass } from './church-details.js';
+import { addPorchFront, addRoofBoards, addTimberFraming } from './church-gables.js';
 import { CHANCEL, CHURCH_WINDOWS, PORCH_ROOM, churchPlace, paneOutline } from './rooms/church-plan.js';
 import { OUTER_DOOR } from './rooms/church-porch.js';
 import { archOutline, flatWall, rectangle } from './rooms/church-shapes.js';
@@ -27,18 +28,25 @@ function churchTextures() {
   });
   plaster.wrapS = plaster.wrapT = 1000;
   plaster.repeat.set(0.15, 0.15);
-  const brick = canvasTexture(256, 256, (x, w) => {
-    x.fillStyle = '#a8573c';
+  const brick = canvasTexture(512, 512, (x, w) => {
+    x.fillStyle = '#86503e';
     x.fillRect(0, 0, w, w);
     for (let j = 0; j < 16; j++)
       for (let i = 0; i < 16; i++) {
-        x.fillStyle = `hsl(${randomBetween(9, 19)},${randomBetween(38, 52)}%,${randomBetween(36, 50)}%)`;
+        x.fillStyle = `hsl(${randomBetween(9, 19)},${randomBetween(26, 38)}%,${randomBetween(32, 43)}%)`;
         x.globalAlpha = 0.35;
-        x.fillRect(i * 16 - 8, j * 16 - 8, 32, 32);
+        x.fillRect(i * 32 - 16, j * 32 - 16, 64, 64);
       }
+    // tiles that have been changed or gone dark lie in patches down the slope, as in the photo from 1959
+    for (let i = 0; i < 260; i++) {
+      const [u, v, shade] = [23.17, 57.31, 91.73].map((k) => Math.abs(Math.sin(i * k + k) * 4375.5) % 1);
+      x.globalAlpha = 0.18 + shade * 0.3;
+      x.fillStyle = shade < 0.75 ? '#4e3a34' : '#a8745f';
+      x.fillRect(Math.floor(u * 40) * 13, Math.floor(v * 32) * 16, 13 * (1 + (i % 3)), 16 * (1 + (i % 5)));
+    }
   });
   brick.wrapS = brick.wrapT = 1000;
-  brick.repeat.set(0.28, 0.28);
+  brick.repeat.set(0.1, 0.1);
   return { plaster, brick };
 }
 
@@ -57,8 +65,7 @@ export function buildChurch(churchGlassMap) {
   scene.add(g);
   const { plaster, brick } = churchTextures();
   const wallMat = standardMaterial({ map: plaster, side: 2, kind: 5 }),
-    tm = standardMaterial({ map: brick, side: 2, kind: 3, roughness: 0.8 }),
-    beamMat = paint('#4b3b31');
+    tm = standardMaterial({ map: brick, side: 2, kind: 3, roughness: 0.8 });
   const addPart = (geometry, mat) => {
     const o = new THREE.Mesh(geometry, mat);
     o.castShadow = o.receiveShadow = true;
@@ -103,6 +110,7 @@ export function buildChurch(churchGlassMap) {
       });
       addPart(buildGeometry(positions, uvs), tm);
     }
+    addRoofBoards(addPart, [x0, x1], [by, w, eaves, ridge, o]);
   };
   // roofs measured in the national surface model; windows, doors and turret from the photo taken from the south in 1950
   const panes = CHURCH_WINDOWS.map((window) => paneOutline(window)),
@@ -119,7 +127,8 @@ export function buildChurch(churchGlassMap) {
     west: [archOutline(Z, half, PORCH_ROOM.floor, spring, top)],
     east: 'none',
   });
-  addTimberFraming(addPart, beamMat);
+  addTimberFraming(addPart);
+  addRoughPlaster(addPart);
   const block = (x, y, b, sx, sy, sz, mat) => {
       const o = addPart(new THREE.BoxGeometry(sx, sy, sz), mat);
       o.position.set(x, y, -b);
@@ -127,9 +136,11 @@ export function buildChurch(churchGlassMap) {
     },
     wood = paint('#3b2b24'),
     mk = paint('#1b1d20');
-  block(24.2, 6.5, -1, 0.6, 1.5, 0.6, paint('#cfcac0'));
-  block(-9.62, 9.4, 1.6, 0.08, 0.9, 0.9, mk);
-  block(27.08, 4.1, -0.5, 0.08, 1.1, 0.8, paint('#77695a'));
+  addChurchChimneys(block);
+  // the hatch in the west gable, between the two middle posts
+  block(-9.6, 8.95, 0, 0.1, 1.25, 1.24, wood);
+  block(-9.64, 8.95, 0, 0.06, 1.05, 1.04, mk);
+  addPorchFront(addPart, block, OUTER_DOOR);
   addStainedGlass(churchGlassMap, addPart, wood, block);
   addPorchDetails(addPart, wallMat, mk, block);
   // doors: chancel and sacristy. The door of the porch belongs to the rooms inside

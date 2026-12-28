@@ -183,10 +183,10 @@ export function buildChurchPorch(house) {
       colour: '#3b2b24',
     },
   );
-  // the round part above the outer door does not move
+  // the round part above the outer door is plastered
   build.add(
     flatWall('g', -15.7, archOutline(Z, half, spring, spring, top)),
-    churchPaint('#3b2b24', { side: 2 }),
+    churchPaint('#dcd9ce', { side: 2 }),
     0,
     0,
     0,

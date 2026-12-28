@@ -38,7 +38,8 @@ export function addRidgeTurret(tx, addPart, block) {
   hu.absarc(0, y0 + rh, br, Math.PI, 0, true);
   hu.lineTo(br, y0);
   wall.holes.push(hu);
-  // every opening has two shutters, hinged at either edge. They stand open to the sides, a little off the wall
+  // every opening has two shutters, hinged at either edge. They are folded in, for no photo
+  // from 1935 to 1963 shows them outside the wall
   const foliageMaterial = new THREE.Shape();
   foliageMaterial.moveTo(0.01, 0);
   foliageMaterial.lineTo(br - 0.01, 0);
@@ -50,22 +51,19 @@ export function addRidgeTurret(tx, addPart, block) {
       e.computeVertexNormals();
       return addPart(e, mat);
     },
-    OPEN_ANGLE = -2.55;
+    OPEN_ANGLE = 1.5;
   for (let k = 0; k < 4; k++) {
     const f = (k * Math.PI) / 2;
     g(wall, 0.1, Mx(f, 0, 0, 1.85), pa);
     for (const sp of [0, 1]) {
       const sx = sp ? br : -br;
-      g(foliageMaterial, 0.035, Mx(f, sx, y0, 1.97, OPEN_ANGLE, sp), shutterMat);
+      g(foliageMaterial, 0.035, Mx(f, sx, y0, 1.84, OPEN_ANGLE, sp), shutterMat);
       for (const h of [0.2, 0.85]) {
         const e = new THREE.BoxGeometry(0.3, 0.05, 0.055);
         e.translate(0.16, h, 0.018);
-        e.applyMatrix4(Mx(f, sx, y0, 1.97, OPEN_ANGLE, sp));
+        e.applyMatrix4(Mx(f, sx, y0, 1.84, OPEN_ANGLE, sp));
         addPart(e, iron);
       }
-      const hook = new THREE.BoxGeometry(0.02, 0.02, 0.26);
-      hook.applyMatrix4(Mx(f, sx + (sp ? 1 : -1) * 0.27, y0 + 0.08, 2.07));
-      addPart(hook, iron);
     }
     const frame = new THREE.BoxGeometry(2 * br + 0.16, 0.07, 0.2);
     frame.applyMatrix4(Mx(f, 0, y0 - 0.035, 1.94));
@@ -158,7 +156,7 @@ export function addSpire(addPart, tx, block) {
           R[j + 1][1],
         );
       }
-    const o = addPart(buildGeometry(positions, uvs), paint('#3a4149', { flatShading: true, side: 2 }));
+    const o = addPart(buildGeometry(positions, uvs), paint('#2c3036', { flatShading: true, side: 2 }));
     o.position.set(tx, 15.85, 0);
   }
   const st = addPart(new THREE.CylinderGeometry(0.04, 0.05, 3.4, 6), paint('#2a2a2a'));

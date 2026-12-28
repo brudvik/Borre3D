@@ -48,9 +48,12 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
 
 - Roof heights are from the surface model of Kartverket. Windows, doors, the turret and the bricked-up door follow
   photos from 1950 and 1952.
+- The timber framing, the hatch and the boarded gable of the porch are measured in photos by Wilse from after 1927, and
+  the east gables and both chimneys in Widerøe 128832 (1959). Colours are checked against a slide from the late 1960s,
+  which has faded towards pink.
 - The stained glass from west to east: the history of Israel, the life of Jesus, and Joseph, Samuel, Moses and Isaiah.
-- The bell in the turret is by Olsen Nauen (1846, 100 kg). Its size and suspension are estimated. The open shutters are
-  a choice. The bell from 1807 (Borger Riise) is not drawn, because nobody knows where it hung.
+- The bell in the turret is by Olsen Nauen (1846, 100 kg). Its size and suspension are estimated. The shutters
+  are folded in, since no photo shows them outside the wall. The bell from 1807 (Borger Riise) is not drawn, because nobody knows where it hung.
 
 ### Inside the church
 
