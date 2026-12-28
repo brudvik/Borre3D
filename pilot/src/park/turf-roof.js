@@ -18,8 +18,12 @@ const GRASS_COLOURS = ['#6f8a3a', '#7f8f45', '#5c7433', '#a39558', '#b7a468'].ma
 /** Random numbers for the turf, so that it does not disturb the rest of the village. */
 const turfRandom = createRandom(1963);
 
-/** The ground between the straws: moss, earth and withered grass in patches. */
-function turfGround() {
+/**
+ * The ground between the straws: moss, earth and withered grass in patches.
+ *
+ * @param {function(): number} [random] - where the random numbers come from
+ */
+export function turfGround(random = turfRandom) {
   const map = canvasTexture(512, 512, (c, W) => {
     c.fillStyle = '#5d5b33';
     c.fillRect(0, 0, W, W);
@@ -39,11 +43,10 @@ function turfGround() {
       'rgba(70,82,36,.18)',
       'rgba(150,134,82,.13)',
     ];
-    for (let i = 0; i < 420; i++)
-      patch(colours[i % 4], turfRandom() * W, turfRandom() * W, 8 + turfRandom() * 34);
+    for (let i = 0; i < 420; i++) patch(colours[i % 4], random() * W, random() * W, 8 + random() * 34);
     for (let i = 0; i < 9000; i++) {
       c.fillStyle = ['rgba(124,138,66,.5)', 'rgba(48,46,26,.5)', 'rgba(158,142,90,.45)'][i % 3];
-      c.fillRect(turfRandom() * W, turfRandom() * W, 1.5, 2 + turfRandom() * 6);
+      c.fillRect(random() * W, random() * W, 1.5, 2 + random() * 6);
     }
   });
   map.wrapS = map.wrapT = THREE.RepeatWrapping;

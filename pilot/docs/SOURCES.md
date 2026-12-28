@@ -166,6 +166,13 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
 - The west side of the school, what the low wing was used for, the classrooms and the wires between the poles are
   assumed. The subway, the playground and the sports ground came later, so `pipeline/config/granly.json` lists where the
   laser heights are replaced by an even slope.
+- The farm at Sandeveien 28: places and sizes, the ramp of the barn, the drive and the trees are from the photo of 18 May 1964. The west sides are from Widerøe 7617 (1936, National Library). The side of the barn towards the yard follows two
+  private photos from about 1990, which **must not be published**. The history is from Borreminne 2003 p. 51. The yellow
+  paint, the avenue, the gates to the right of the ramp and the windows in the masonry are from someone who lived there
+  from 1981. The other windows, and the colours of the storehouse and the summer house, are assumed.
+- Houses outside the detailed areas come from today's map, and are kept if the photo of 1964 shows them. **Houses that
+  have been torn down since are therefore missing**, unless they are listed in `pipeline/config/west.json` or
+  `north.json`.
 - Stations: Borreminne 1994 pp. 71–77 and 2001 pp. 46–53, NSB's register of station buildings from 1990 (pp. 134–137 and
   338–339), and photos of Kjelsås station from about 1950 (Mittet, National Library, public domain). No picture from
   inside Horten, Borre or Skoppum was found. The upper storeys are closed.

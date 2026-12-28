@@ -14,11 +14,14 @@ TREE_LISTS = ("trees", "distantTrees", "parkTrees", "wideTrees", "westTrees")
 
 #: Houses drawn by hand on the page: x, y, angle, length and width. The goods house and the station in Horten,
 #: the storehouse of the vicarage, the toilets in Borreparken with room in front of the doors,
-#: the hut in the field, the shed by the sea, and the three houses of Granly skole.
+#: the hut in the field, the shed by the sea, the three houses of Granly skole, and the farm at
+#: Sandeveien 28 with the ramp of the barn.
 DRAWN_HOUSES = [(1820, 3212, 1.195, 34, 12), (1758, 3188, 1.195, 22, 9.5), (280.6, 106.5, 1.05, 7, 7),
                 (676.5, 254.3, 1.4, 15, 11),
                 (436, 122, -0.455, 22, 20), (727.5, -288, 0.67, 12, 12),
-                (353.6, 1673.4, -0.14, 21.4, 11.9), (346.3, 1713, 1.43, 30, 10.5), (332.2, 1726.3, -0.14, 21.4, 10.6)]
+                (353.6, 1673.4, -0.14, 21.4, 11.9), (346.3, 1713, 1.43, 30, 10.5), (332.2, 1726.3, -0.14, 21.4, 10.6),
+                (-544.2, -30.9, -.03, 14, 11), (-561, -40.3, 1.517, 21, 10), (-553.7, -39.6, 0, 9, 6),
+                (-537.4, -44.3, -.27, 6, 5), (-569.2, -107.4, -.585, 9.5, 7.5)]
 
 #: Side of a square in the index of houses, in metres. No house is longer than two of them.
 SQUARE = 60

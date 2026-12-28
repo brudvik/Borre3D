@@ -159,6 +159,7 @@ def add_west(scene, mosaic, colours, woods, water):
     scene["westTrees"] = _find_trees(config, mosaic, woods, water, rng)
     planted = _plant_groves(config, mosaic, scene["westTrees"], rng)
     scene["westTrees"] += planted["trees"]
+    scene["westTrees"] += config["plantedTrees"]
     scene["bushes"] += planted["bushes"]
     scene["ponds"] = config["ponds"]
     scene["farHouses"] += config["houses"]
