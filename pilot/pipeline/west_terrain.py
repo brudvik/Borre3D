@@ -12,8 +12,9 @@ from scipy.spatial import cKDTree
 from .files import read_config
 from .raster import Canvas, blur, smooth_line
 from .terrain import wide_height
+from .terrain_lattice import dig_ponds
 
-AREA = Canvas(west=-2790, north=1530, scale=1, width=2350, height=1600)
+AREA = Canvas(west=-2790, north=1530, scale=1, width=2350, height=1710)
 RAIL_HALF_WIDTH = 3.2  # metres from the middle of the track to the edge of the embankment
 SLOPE = .62  # of embankments and cuttings
 REACH = 14  # metres outside the edge where the ground may be changed
@@ -135,6 +136,7 @@ def west_ground():
         grade(heights, points, levels_along(heights, points, []), RAIL_HALF_WIDTH)
     grade(heights, lines["road"][0], lines["road"][2], config["roadWidth"] / 2 + 1)
     grade(heights, lines["railway"][0], lines["railway"][2], RAIL_HALF_WIDTH)
+    dig_ponds(heights, AREA, config["ponds"])
     platform = config["platform"]
     heights[AREA.polygon(platform["corners"]) > .5] = platform["level"]
     return heights, [describe_bridge(bridge, lines) for bridge in config["bridges"]], lines

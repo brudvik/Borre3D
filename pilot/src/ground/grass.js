@@ -19,8 +19,9 @@ const NOWHERE = new THREE.Vector4(1e6, 1e6, 1, 1);
  *
  * @param {Object} grid - terrain grid
  * @param {THREE.Texture} picture - picture of the ground
+ * @param {THREE.Texture} roads - the road mask
  */
-export function grassGround(grid, picture) {
+export function grassGround(grid, picture, roads) {
   const heights = new THREE.DataTexture(
     Float32Array.from(grid.H, (v) => v / 100),
     grid.nx,
@@ -29,7 +30,7 @@ export function grassGround(grid, picture) {
     THREE.FloatType,
   );
   heights.needsUpdate = true;
-  return { heights, picture, area: gridArea(grid), size: new THREE.Vector3(grid.nx, grid.ny, grid.d) };
+  return { heights, picture, roads, area: gridArea(grid), size: new THREE.Vector3(grid.nx, grid.ny, grid.d) };
 }
 
 /**
@@ -40,9 +41,10 @@ export function grassGround(grid, picture) {
  * @param {THREE.Vector4} [without] - an area where another carpet lies
  */
 function layCarpet(carpet, ground, without = NOWHERE) {
-  const { heightMap, groundMap, area, size, bare } = carpet.material.userData.u;
+  const { heightMap, groundMap, roadMask, area, size, bare } = carpet.material.userData.u;
   heightMap.value = ground.heights;
   groundMap.value = ground.picture;
+  roadMask.value = ground.roads;
   area.value = ground.area;
   size.value = ground.size;
   bare.value = without;
@@ -162,6 +164,7 @@ function createGrass(isOpen) {
   attribute vec4 seed;
   uniform sampler2D heightMap;
   uniform sampler2D groundMap;
+  uniform sampler2D roadMask;
   uniform sampler2D contactMap;
   uniform sampler2D noiseMap;
   uniform vec3 uCamera;
@@ -185,6 +188,8 @@ function createGrass(isOpen) {
     vec2 away = vec2(q.x - bare.x, q.y + bare.y);
     vec3 k = pow(texture2D(groundMap, uv2).rgb, vec3(2.2));
     float gr = smoothstep(.006, .035, k.g - max(k.r, k.b)) * ${isOpen ? '1.' : 'step(.55,texture2D(contactMap,uv2).r)'};
+    vec2 road = texture2D(roadMask, uv2).rg;
+    gr *= 1. - smoothstep(.36, .46, max(road.r, road.g));
     gr *= step(0., uv2.x) * step(uv2.x, 1.) * step(0., uv2.y) * step(uv2.y, 1.);
     gr *= 1. - step(0., away.x) * step(away.x, bare.z) * step(0., away.y) * step(away.y, bare.w);
     float st = gr * (1. - smoothstep(S0 * .34, S0 * .5, d)) * mix(.5, 1.25, seed.z), v = seed.w * 6.283;
@@ -212,7 +217,7 @@ function createGrass(isOpen) {
       mapCode: 'diffuseColor.rgb=vGrass;',
     },
   );
-  const names = ['heightMap', 'groundMap', 'area', 'size', 'bare'];
+  const names = ['heightMap', 'groundMap', 'roadMask', 'area', 'size', 'bare'];
   m.userData.u = Object.fromEntries(names.map((name) => [name, { value: null }]));
   const o = addMesh(g, m, false);
   o.frustumCulled = false;

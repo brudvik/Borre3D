@@ -19,7 +19,7 @@ SEA_BED = -2.2
 
 @lru_cache(maxsize=1)
 def north_ground():
-    """The whole 1 m raster, the bridges, and where there was sea."""
+    """The whole 1 m raster, the bridges, where there was sea, and the lines of the ways."""
     config = read_config("north")
     heights = wide_height(*NORTH.grid()).astype("f4")
     sea = NORTH.polygon(config["sea"])
@@ -51,11 +51,11 @@ def north_ground():
         points, _ = dense(line)
         grade(heights, points, np.interp(points[:, 1], rail[along, 1], level[along]), RAIL_HALF_WIDTH, NORTH)
     grade(heights, rail, level, RAIL_HALF_WIDTH, NORTH)
-    return heights, [describe_bridge(bridge, lines) for bridge in config["bridges"]], sea > .5
+    return heights, [describe_bridge(bridge, lines) for bridge in config["bridges"]], sea > .5, lines
 
 
 def north_height(x, y):
     """Heights at any points, with the opening of the bridge."""
-    heights, bridges, _ = north_ground()
+    heights, bridges, *_ = north_ground()
     ground = sample_raster(heights, np.asarray(x, "f4"), np.asarray(y, "f4"), NORTH)
     return open_bridges(ground, bridges, x, y)

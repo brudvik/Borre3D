@@ -146,6 +146,10 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
 - Extra trains and buses run between the printed ones, so that a visitor never waits for hours. That is a choice.
 - Tracks, roads and houses follow the photo of 18 May 1964 (©norgeibilder.no). Heights are Kartverket's (CC BY 4.0), and
   street lines are from OpenStreetMap (ODbL). Houses close to the bus road were moved up to four metres from it.
+- The pond in the wood south of the underpass at Sandeveien is in the photo of 1964, with the same outline as on
+  Kartverket's map today (CC BY 4.0). Its level is from the laser heights. The colour of the water is assumed.
+- The grove north-east of the underpass, the row of trees along it and the wood to the south are in the same photo. The
+  main road of today lies where the grove was. Which kinds of trees and bushes grew there, and each place, is assumed.
 - Stations: Borreminne 1994 pp. 71–77 and 2001 pp. 46–53, NSB's register of station buildings from 1990 (pp. 134–137 and
   338–339), and photos of Kjelsås station from about 1950 (Mittet, National Library, public domain). No picture from
   inside Horten, Borre or Skoppum was found. The upper storeys are closed.

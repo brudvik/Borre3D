@@ -13,7 +13,7 @@ from .area import SCALE, X_MIN, Y_MAX
 from .files import read_config
 from .houses import clear_houses
 from .paths import DATA
-from .raster import NEAR, blur
+from .raster import NEAR, Canvas, blur
 from .roads import ASPHALT, GRAVEL, near_roads, squares_mask
 
 # Full colour resolution, since the channels are data and not a picture.
@@ -71,6 +71,23 @@ def road_channels(roads, squares, canvas, cobbles=None, houses=True):
     if cobbles is not None:
         _add_cobbles(details, asphalt, cobbles)
     return np.dstack([details, edge_distance(asphalt, canvas.scale), edge_distance(gravel, canvas.scale)])
+
+
+def _comes_near(road, area, margin=12):
+    """Whether a road may be seen in an area: the rectangle around one of its pieces reaches it."""
+    west, south, east, north = area
+    line = np.array(road.line, float)
+    low, high = np.minimum(line[:-1], line[1:]) - margin, np.maximum(line[:-1], line[1:]) + margin
+    return bool(np.any((low[:, 0] < east) & (high[:, 0] > west) & (low[:, 1] < north) & (high[:, 1] > south)))
+
+
+def tile_road_channels(roads, west, south, east, north, scale=2, finer=3):
+    """The channels of a tile without houses. They are drawn finer than they are saved, so that no steps show."""
+    canvas = Canvas(west, north, scale * finer, (east - west) * scale * finer, (north - south) * scale * finer)
+    here = [road for road in roads if _comes_near(road, (west, south, east, north))]
+    channels = road_channels(here, np.zeros(canvas.shape, "f4"), canvas, houses=False)
+    size = (east - west) * scale, (north - south) * scale
+    return cv2.resize(channels.astype("f4"), size, interpolation=cv2.INTER_AREA)
 
 
 def write_road_mask(path, channels):

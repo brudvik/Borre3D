@@ -9,12 +9,17 @@ import { insideFar, insideNear, insidePark, isCovered, westTile } from '../core/
 /**
  * How far a tile on the way to Skoppum or Horten is lowered at a point.
  *
+ * The points of the small, fine tiles and of the village lie on the same lines as the tiles with 2 metres between the
+ * points, so these can go down right behind the border.
+ *
  * @param {Object} tile - from SCENE.westTiles
  * @param {number} x - metres east of the origin
  * @param {number} y - metres north of the origin
  */
 function lowerTile(tile, x, y) {
-  const isBelow = insideNear(x, y, 2) || insidePark(x, y, 2) || (!tile.fine && westTile(x, y, 2)?.fine);
+  const margin = tile.d == 2 ? 0.1 : 2;
+  const isBelow =
+    insideNear(x, y, margin) || insidePark(x, y, 2) || (!tile.fine && westTile(x, y, 0.1)?.fine);
   return isBelow ? 14 : 0;
 }
 

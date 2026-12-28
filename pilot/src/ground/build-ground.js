@@ -12,7 +12,7 @@ import { readRoadMasks } from '../sound/ground-surface.js';
 import { grassGround, layGrass } from './grass.js';
 import { GROUND_LAYERS } from './ground-layers.js';
 import { buildTerrain, gridArea } from './terrain-mesh.js';
-import { digTrackBeds } from './track-bed.js';
+import { digBelowRoads, digTrackBeds } from './track-bed.js';
 
 /** Pictures and masks by name, once they are loaded. */
 const pictures = {};
@@ -60,6 +60,8 @@ export function buildGround() {
     [RAILWAY, MAIN_LINE, LOOP_LINE, SKOPPUM_SIDING, ...YARD_TRACKS],
     LEVEL_CROSSINGS,
   );
+  const { northRoad, townRoad } = SCENE;
+  digBelowRoads(GROUND_LAYERS, [DATA.roads.raveien, DATA.roads.sandeveien, northRoad, townRoad]);
   for (const { grid, name, lowerBy } of GROUND_LAYERS) {
     const isVillage = grid == SCENE.nearTerrain;
     const whole = WEST.find(({ picture }) => picture == grid.picture);
@@ -82,7 +84,10 @@ export function buildGround() {
  * Lays the grass on all detailed terrain.
  */
 export function growGrass() {
-  const ground = (grid, name) => ({ ...grassGround(grid, pictures[`ground-${name}`].texture), tile: grid });
+  const ground = (grid, name) => {
+    const [picture, roads] = [`ground-${name}`, `road-mask-${name}`].map((key) => pictures[key].texture);
+    return { ...grassGround(grid, picture, roads), tile: grid };
+  };
   layGrass(
     ground(SCENE.nearTerrain, 'near'),
     ground(SCENE.parkTerrain, 'park'),

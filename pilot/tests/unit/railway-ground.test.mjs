@@ -1,5 +1,5 @@
 /**
- * @file Tests that the ground never covers the railway, on any of the terrain meshes.
+ * @file Tests that the ground never covers the railway or the road to Skoppum, on any of the terrain meshes.
  */
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -11,7 +11,7 @@ vm.runInThisContext(read('src/vendor/three.min.js'));
 globalThis.DATA = { scene: JSON.parse(read('data/scene.json')) };
 const railway = await import('../../src/railway/alignment.js');
 const { GROUND_LAYERS } = await import('../../src/ground/ground-layers.js');
-const { bedPoints, digTrackBeds, drawnHeight } = await import('../../src/ground/track-bed.js');
+const { bedPoints, digBelowRoads, digTrackBeds, drawnHeight } = await import('../../src/ground/track-bed.js');
 
 const { LEVEL_CROSSINGS } = await import('../../src/railway/crossings.js');
 
@@ -42,6 +42,47 @@ test('the road meets the planks at every crossing', () => {
       const place = [x - Math.sin(angle) * across, y + Math.cos(angle) * across];
       const below = level + 0.28 - Math.max(...GROUND_LAYERS.map((layer) => drawnHeight(layer, ...place)));
       assert.ok(below > -0.05 && below < 0.15, `${below.toFixed(2)} m below the planks at ${at}`);
+    }
+  }
+});
+
+/** Heights of the drawn ground at points across a road, metres from its middle. */
+const heightsAcross = (road, i, places) => {
+  const [[x0, y0], [x1, y1]] = [road[i - 1], road[i + 1]];
+  const length = Math.hypot(x1 - x0, y1 - y0);
+  return places.map((v) => {
+    const place = [road[i][0] - ((y1 - y0) / length) * v, road[i][1] + ((x1 - x0) / length) * v];
+    return Math.max(...GROUND_LAYERS.map((layer) => drawnHeight(layer, ...place)));
+  });
+};
+
+test('the road from Skoppum to Borre is even from edge to edge', () => {
+  const { bridges } = DATA.scene;
+  const road = JSON.parse(read('data/roads.json')).sandeveien;
+  digBelowRoads(GROUND_LAYERS, [road]);
+  let checked = 0;
+  for (let i = 1; i < road.length - 1; i++) {
+    const [x, y] = road[i];
+    if (x > -506 || y > 610 || bridges.some(({ at }) => Math.hypot(at[0] - x, at[1] - y) < 24)) continue;
+    const heights = heightsAcross(road, i, [-2.4, 0, 2.4]);
+    const uneven = Math.max(...heights) - Math.min(...heights);
+    assert.ok(uneven < 0.15, `${uneven.toFixed(2)} m between the edges at ${x}, ${y}`);
+    checked++;
+  }
+  assert.ok(checked > 70, `${checked} places`);
+});
+
+test('the pond has water between its banks', () => {
+  const ground = (x, y) => Math.max(...GROUND_LAYERS.map((layer) => drawnHeight(layer, x, y)));
+  for (const { outline, level } of DATA.scene.ponds) {
+    const [east, north] = [0, 1].map(
+      (k) => outline.reduce((sum, point) => sum + point[k], 0) / outline.length,
+    );
+    assert.ok(ground(east, north) < level - 0.8);
+    for (const [x, y] of outline) {
+      const share = 1 + 3.5 / Math.hypot(x - east, y - north);
+      const low = level - ground(east + (x - east) * share, north + (y - north) * share);
+      assert.ok(low < 0.05, `the bank is ${low.toFixed(2)} m too low at ${x}, ${y}`);
     }
   }
 });

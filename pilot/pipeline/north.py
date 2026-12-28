@@ -8,15 +8,16 @@ import numpy as np
 from scipy.ndimage import minimum_filter
 from scipy.spatial import cKDTree
 
-from .files import pack_heights, read_config, terrain_grid, unpack_heights, write_jpeg
+from .files import pack_heights, read_config, unpack_heights, write_jpeg
 from .landscape_colour import FIELD_BLUE_YELLOW, FIELD_GREEN_RED, FIELD_LIGHTNESS, FIELD_TONES
 from .north_photo import NORTH, find_north_woods, with_wide_mosaic
 from .north_terrain import north_ground, north_height
 from .paths import DATA
-from .raster import Canvas, blur, noise
-from .road_mask import road_channels, write_road_mask
+from .raster import blur, noise
+from .road_mask import tile_road_channels, write_road_mask
 from .roads import ASPHALT, GRAVEL, Road
 from .terrain import surface_height
+from .terrain_lattice import Lattice
 from .terrain_seams import join_seams
 from .west_terrain import dense
 
@@ -27,10 +28,13 @@ FOREST_FLOOR = 99, 122.5, 141  # Lab, as in Borreparken
 PALE_GROUND = 158  # in the photo, open ground lighter than this is gravel or fill
 
 
-def _grid(west, south, east, north, spacing):
-    """A terrain grid."""
-    xs, ys = np.arange(west, east + .01, spacing), np.arange(north, south - .01, -spacing)
-    return terrain_grid(west, north, len(xs), len(ys), spacing, north_height(*np.meshgrid(xs, ys)))
+def _lattice(config, lines):
+    """The ground of all tiles, with even roads."""
+    areas = np.array([tile["area"] for tile in config["tiles"]])
+    lattice = Lattice([*areas[:, :2].min(0), *areas[:, 2:].max(0)], SPACING, north_height)
+    lattice.even_road(*lines["town"], config["townRoadWidth"])
+    lattice.even_road(*lines["main"], config["roadWidth"])
+    return lattice
 
 
 def _roads(config):
@@ -87,8 +91,7 @@ def _colours(config, image, woods, rng):
 def _write_pictures(config, tile, colours):
     """The road mask and the ground texture of one tile."""
     west, south, east, north = tile["area"]
-    canvas = Canvas(west, north, 2, (east - west) * 2, (north - south) * 2)
-    channels = road_channels(_roads(config), np.zeros(canvas.shape, "f4"), canvas, houses=False)
+    channels = tile_road_channels(_roads(config), *tile["area"])
     write_road_mask(DATA / f"road-mask-{tile['name']}.jpg", (channels * 255).astype(np.uint8))
     lab = colours[NORTH.north - north:NORTH.north - south, west - NORTH.west:east - NORTH.west].copy()
     size = east - west, north - south
@@ -165,14 +168,15 @@ def add_north(scene, mosaic):
     """Add the tiles, the bridge, the tracks, the houses and the trees to the scene, and write the pictures."""
     config = read_config("north")
     rng = np.random.default_rng(64)
-    _, bridges, sea = north_ground()
+    _, bridges, sea, lines = north_ground()
+    lattice = _lattice(config, lines)
     _lower_the_fjord(scene["wideTerrain"], sea)
     image = with_wide_mosaic(mosaic)
     woods = find_north_woods(image) & ~sea
     colours = _colours(config, image, woods, rng)
     tiles = []
     for tile in config["tiles"]:
-        grid = _grid(*tile["area"], SPACING)
+        grid = lattice.tile(*tile["area"])
         join_seams(grid, [scene["wideTerrain"]], keep=[other["area"] for other in config["tiles"] if other is not tile]
                    + [[-480, -480, 350, 230], [200, -700, 950, 340]])
         tiles.append(dict(grid, picture=tile["name"]))
@@ -180,8 +184,7 @@ def add_north(scene, mosaic):
     for bridge in bridges:
         x, y = np.round(bridge["at"])
         parent = next(tile for tile in config["tiles"] if _inside([tile], x, y, FINE_HALF))
-        area = [float(v) for v in (x - FINE_HALF, y - FINE_HALF, x + FINE_HALF, y + FINE_HALF)]
-        tiles.insert(0, dict(_grid(*area, FINE), picture=parent["name"], fine=True))
+        tiles.insert(0, dict(lattice.fine_tile(x, y, FINE_HALF, FINE), picture=parent["name"], fine=True))
     scene["westTiles"] += tiles
     scene["bridges"] += bridges
     scene["railway"] = [point for point in scene["railway"] if point[1] < 280 or point[0] < 0] + config["railway"]

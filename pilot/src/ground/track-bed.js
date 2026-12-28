@@ -119,6 +119,50 @@ function raiseRoad({ grid, lowerBy }, [x, y, level, angle], width) {
 }
 
 /**
+ * Lowers one terrain mesh until it is below all the points, and no more than it takes.
+ *
+ * @param {Object} layer - from GROUND_LAYERS
+ * @param {number[][]} points - metres east and north, and how high the ground may reach there
+ */
+function digBelow(layer, points) {
+  const { grid } = layer;
+  let tooHigh = points;
+  for (let round = 0; round < ROUNDS && tooHigh.length; round++)
+    tooHigh = tooHigh.filter(([x, y, highest]) => {
+      const excess = drawnHeight(layer, x, y) - highest;
+      if (excess <= 0) return false;
+      const corners = triangleAt(grid, x, y);
+      const share = excess / corners.reduce((sum, [, , weight]) => sum + weight * weight, 0);
+      for (const [i, j, weight] of corners) grid.H[j * grid.nx + i] -= Math.ceil(share * weight * 100);
+      return true;
+    });
+}
+
+/**
+ * Keeps the coarse terrain in the distance below the roads. Near the edge of the detailed terrain it would show above.
+ *
+ * @param {Object[]} layers - GROUND_LAYERS
+ * @param {number[][][]} roads - lines of points, metres east and north
+ */
+export function digBelowRoads(layers, roads) {
+  const detailed = layers.filter(({ grid }) => grid.d < 20);
+  const points = [];
+  for (const road of roads)
+    for (let i = 1; i < road.length; i++) {
+      const [[x0, y0], [x1, y1]] = [road[i - 1], road[i]];
+      const length = Math.hypot(x1 - x0, y1 - y0);
+      const [east, north] = [(x1 - x0) / length, (y1 - y0) / length];
+      for (let along = 0; along < length; along += 3)
+        for (const across of [-6, -3, 0, 3, 6]) {
+          const place = [x0 + east * along - north * across, y0 + north * along + east * across];
+          const ground = Math.max(...detailed.map((layer) => drawnHeight(layer, ...place)));
+          if (ground > -Infinity) points.push([...place, ground - 0.15]);
+        }
+    }
+  for (const layer of layers) if (!detailed.includes(layer)) digBelow(layer, points);
+}
+
+/**
  * Lowers the ground below the tracks, and no more than it takes. At the crossings the road reaches the planks.
  *
  * @param {Object[]} layers - GROUND_LAYERS
@@ -130,17 +174,7 @@ export function digTrackBeds(layers, tracks, crossings) {
   const points = tracks.map((track) => bedPoints(track, crossings)).flat();
   const places = crossings.map(({ at }) => tracks[0].at(tracks[0].distanceAt(...at)));
   for (const layer of layers) {
-    const { grid } = layer;
-    if (grid.d < 20) crossings.forEach(({ width }, i) => raiseRoad(layer, places[i], width));
-    let tooHigh = points;
-    for (let round = 0; round < ROUNDS && tooHigh.length; round++)
-      tooHigh = tooHigh.filter(([x, y, highest]) => {
-        const excess = drawnHeight(layer, x, y) - highest;
-        if (excess <= 0) return false;
-        const corners = triangleAt(grid, x, y);
-        const share = excess / corners.reduce((sum, [, , weight]) => sum + weight * weight, 0);
-        for (const [i, j, weight] of corners) grid.H[j * grid.nx + i] -= Math.ceil(share * weight * 100);
-        return true;
-      });
+    if (layer.grid.d < 20) crossings.forEach(({ width }, i) => raiseRoad(layer, places[i], width));
+    digBelow(layer, points);
   }
 }

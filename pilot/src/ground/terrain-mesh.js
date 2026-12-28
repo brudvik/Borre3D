@@ -54,9 +54,7 @@ export function buildTerrain(
     for (let i = 0; i < grid.nx; i++) {
       const x = grid.x0 + i * grid.d,
         y = grid.y0 - j * grid.d;
-      let h = grid.H[j * grid.nx + i] / 100;
-      if (lowerBy) h -= lowerBy(x, y);
-      positions.push(x, h, -y);
+      positions.push(x, grid.H[j * grid.nx + i] / 100, -y);
       uvs.push((x - area.x) / area.z, 1 - (area.y - y) / area.w);
     }
   for (let j = 0; j < grid.ny - 1; j++)
@@ -136,10 +134,10 @@ export function buildTerrain(
         : `
   vec2 vu = vec2(vWorld.x - maskArea.x, maskArea.w - maskArea.y - vWorld.z) / maskArea.zw;
   vec3 vm = texture2D(roadMask, vu).rgb;
-  // nobody paves an embankment
-  vm.rg *= smoothstep(.84, .93, normalize(vWorldNormal).y);
+  // nobody paves an embankment, but a road keeps its edge beside one
+  vm.rg *= smoothstep(.70, .80, normalize(vWorldNormal).y);
   // the mask is the distance to the road edge: .5 is the edge, the whole scale spans 3 m
-  float ka = (a3 - .5) * .10 + (a1 - .5) * .075, gd = vm.r + ka, ad = vm.g + (a3 - .5) * .022
+  float ka = (a3 - .5) * .06 + (a1 - .5) * .05, gd = vm.r + ka, ad = vm.g + (a3 - .5) * .022
     + (a1 - .5) * .012, gr = smoothstep(.478, .522, gd), as = smoothstep(.488, .512, ad);
   bool crossing = ${isPark ? 'false' : 'vWorld.x>-36.&&vWorld.x<25.&&vWorld.z>3.&&vWorld.z<42.'};
   float cobble = crossing ? smoothstep(.485, .515, vm.b + (a1 - .5) * .03) * (1. - as) : 0.,
@@ -226,5 +224,10 @@ export function buildTerrain(
     },
   );
   m.userData.u = { roadMask: { value: mask ?? null }, maskArea: { value: area } };
-  addMesh(buildGeometry(positions, uvs, indices), m, false);
+  const geometry = buildGeometry(positions, uvs, indices);
+  // lowered after the normals are found, so that no shadow shows where the ground goes down below a finer mesh
+  const at = geometry.attributes.position;
+  if (lowerBy) for (let i = 0; i < at.count; i++) at.setY(i, at.getY(i) - lowerBy(at.getX(i), -at.getZ(i)));
+  geometry.computeBoundingSphere();
+  addMesh(geometry, m, false);
 }

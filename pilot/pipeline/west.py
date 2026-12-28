@@ -6,29 +6,32 @@ import cv2
 import numpy as np
 from scipy.spatial import cKDTree
 
-from .files import read_config, terrain_grid, write_jpeg
+from .files import read_config, write_jpeg
 from .landscape_colour import crop_transform
 from .landscape_mosaic import LANDSCAPE, PIXEL
 from .landscape_trees import tree_tops
 from .paths import DATA
 from .raster import Canvas, blur, noise
-from .road_mask import road_channels, write_road_mask
+from .road_mask import tile_road_channels, write_road_mask
 from .roads import ASPHALT, GRAVEL, Road
 from .terrain import surface_height
+from .terrain_lattice import Lattice, plant_groves
 from .terrain_seams import join_seams
 from .west_terrain import dense, west_ground, west_height
 
 SPACING = 2  # metres in the ordinary tiles
 FINE, FINE_HALF = .5, 26  # the small tiles at the bridges
-MAX_TREES = 3400
+MAX_TREES = 3900
 FOREST_FLOOR = 99, 122.5, 141  # Lab, as in Borreparken
 
 
-def _grid(west, south, east, north, spacing):
-    """A terrain grid."""
-    xs, ys = np.arange(west, east + .01, spacing), np.arange(north, south - .01, -spacing)
-    x, y = np.meshgrid(xs, ys)
-    return terrain_grid(west, north, len(xs), len(ys), spacing, west_height(x, y))
+def _lattice(config, lines, bridges):
+    """The ground of all tiles, with an even road."""
+    areas = np.array([tile["area"] for tile in config["tiles"]])
+    lattice = Lattice([*areas[:, :2].min(0), *areas[:, 2:].max(0)], SPACING, west_height)
+    gaps = [(*bridge["at"], 14) for bridge in bridges if bridge["over"] == "railway"]
+    lattice.even_road(*lines["road"], config["roadWidth"], gaps)
+    return lattice
 
 
 def _roads(config):
@@ -41,8 +44,7 @@ def _roads(config):
 def _write_pictures(config, tile, colours, woods, rng):
     """The road mask and the ground texture of one tile."""
     west, south, east, north = tile["area"]
-    canvas = Canvas(west, north, 2, (east - west) * 2, (north - south) * 2)
-    channels = road_channels(_roads(config), np.zeros(canvas.shape, "f4"), canvas, houses=False)
+    channels = tile_road_channels(_roads(config), *tile["area"])
     write_road_mask(DATA / f"road-mask-{tile['name']}.jpg", (channels * 255).astype(np.uint8))
 
     size = east - west, north - south
@@ -77,6 +79,28 @@ def _inside(tiles, x, y, margin=0):
                    for w, s, e, n in (tile["area"] for tile in tiles)], axis=0)
 
 
+def _in_polygon(outline, x, y, margin):
+    """Which points are inside a polygon, or closer to it than ``margin`` metres."""
+    outline = np.array(outline, "f4")
+    return np.array([cv2.pointPolygonTest(outline, (float(a), float(b)), True) > -margin for a, b in zip(x, y)])
+
+
+def _plant_groves(config, mosaic, trees, rng):
+    """The small woods around the underpass and the bushes there, from the photo of 1964."""
+    def photo(x, y):
+        columns, rows = (x - LANDSCAPE.west) / PIXEL, (LANDSCAPE.north - y) / PIXEL
+        return blur(mosaic.image, .8)[rows.astype(int), columns.astype(int)]
+
+    taken = [(dense(config["road"])[0], 5), (dense(config["railway"])[0], 5.5),
+             ([tree[1:3] for tree in trees], 2.5)]
+    for pond in config["ponds"]:
+        west, south, east, north = [*np.min(pond["outline"], 0), *np.max(pond["outline"], 0)]
+        x, y = (values.ravel() for values in np.meshgrid(np.arange(west, east), np.arange(south, north)))
+        wet = _in_polygon(pond["outline"], x, y, 0)
+        taken.append((np.c_[x, y][wet], 1.6))
+    return plant_groves(config["groves"], photo, taken, rng)
+
+
 def _find_trees(config, mosaic, woods, water, rng):
     """Trees that stand in the photo of 1964. Those that are tall today were large trees then, too."""
     rows, columns, darkness = tree_tops(mosaic, woods, water)
@@ -90,6 +114,8 @@ def _find_trees(config, mosaic, woods, water, rng):
         keep &= away > distance
     for west, south, east, north in config["cleared"]:
         keep &= (x < west) | (x > east) | (y < south) | (y > north)
+    for pond in config["ponds"]:
+        keep &= ~_in_polygon(pond["outline"], x, y, 1.5)
     x, y, in_woods, darkness = [values[keep] for values in (x, y, in_woods, darkness)]
     to_road, _ = cKDTree(dense(config["road"] + config["stationRoad"])[0]).query(np.c_[x, y])
     order = np.argsort(to_road + rng.random(len(x)) * 40 - 60 * ~in_woods)[:MAX_TREES]
@@ -113,9 +139,10 @@ def add_west(scene, mosaic, colours, woods, water):
     config = read_config("west")
     rng = np.random.default_rng(21)
     tiles = []
-    _, bridges, _ = west_ground()
+    _, bridges, lines = west_ground()
+    lattice = _lattice(config, lines, bridges)
     for tile in config["tiles"]:
-        grid = _grid(*tile["area"], SPACING)
+        grid = lattice.tile(*tile["area"])
         join_seams(grid, [scene["farTerrain"] if tile["area"][0] > -1140 else scene["wideTerrain"]],
                    keep=[other["area"] for other in config["tiles"] if other is not tile] + [[-480, -480, 350, 220]])
         tiles.append(dict(grid, picture=tile["name"]))
@@ -123,12 +150,15 @@ def add_west(scene, mosaic, colours, woods, water):
     for bridge in bridges:
         x, y = np.round(bridge["at"])
         parent = next(tile for tile in config["tiles"] if _inside([tile], x, y, FINE_HALF))
-        area = [float(v) for v in (x - FINE_HALF, y - FINE_HALF, x + FINE_HALF, y + FINE_HALF)]
-        tiles.insert(0, dict(_grid(*area, FINE), picture=parent["name"], fine=True))
+        tiles.insert(0, dict(lattice.fine_tile(x, y, FINE_HALF, FINE), picture=parent["name"], fine=True))
     scene["westTiles"], scene["bridges"] = tiles, bridges
     scene["railway"] = config["railway"] + [point for point in scene["railway"] if point[0] > -480]
     scene["mainLine"], scene["loopLine"] = config["mainLine"], config["loopLine"]
     scene["westTrees"] = _find_trees(config, mosaic, woods, water, rng)
+    planted = _plant_groves(config, mosaic, scene["westTrees"], rng)
+    scene["westTrees"] += planted["trees"]
+    scene["bushes"] += planted["bushes"]
+    scene["ponds"] = config["ponds"]
     scene["farHouses"] += config["houses"]
     for name in ("distantTrees", "wideTrees"):
         trees = np.array(scene[name], float)
