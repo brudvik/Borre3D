@@ -38,7 +38,24 @@ The last three may be left out.
 | `X`           | hatch or panel in the given colour                     |
 | `O`           | dark opening                                           |
 | `A`, `R`      | balcony with railing, balcony with a boarded front     |
-| `W`           | terrace with steps and an awning                       |
+| `W`           | terrace with steps and a parasol                       |
+
+## house-parts.json
+
+What stands out from the plain box of a house, by house name, read from photos. Lengths are metres. `from` and `to` are
+measured from the middle of the wall, from left to right as seen from outside, on the side in the photo (`back` is the
+opposite side).
+
+- `wings`: parts with a gable of their own, with `eave` and `ridge`, how far `out` they stand, and their own `features` as
+  in `facades.json`, with positions along the wing. `shape` is `gable`, `gambrel` or `hip`. A house without `wings` gets
+  its `dormers` from `buildings.json`.
+- `raised`: parts of the wall that go higher, up to `eave`, with a flatter roof
+- `annexes`: lower parts on the long wall (`face` is `l`) or the gable (`g`): `out`, `high` at the house, `low` in front, and
+  `roof`: `lean`, `gable`, `flat` or `deck` (a terrace with a parapet, and with
+  `steps` in front)
+- `chimneys`: `[to the right, towards the viewer, kind]`, where the kind is `brick`, `white` or `dark`. Without a list the
+  chimneys are assumed.
+- `wallColour`, `gableColour`, `plinth` and `plinthColour` replace the ordinary colours and height
 
 ## surfaces/
 

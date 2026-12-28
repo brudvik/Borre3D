@@ -188,5 +188,20 @@
  "granly_skole": "BORRE-187",
  "tveiten": "BORRE-188",
  "horten_stasjon": "BORRE-189",
- "lindenbrua": "BORRE-190"
+ "lindenbrua": "BORRE-190",
+ "vold_langhus": "BORRE-191",
+ "vold_drift": "BORRE-192",
+ "vold_fjos": "BORRE-193",
+ "vold_tomanns": "BORRE-194",
+ "vold_nord": "BORRE-195",
+ "vold_uthus": "BORRE-196",
+ "vold_bod": "BORRE-197",
+ "vold_sor": "BORRE-198",
+ "vold_sorfloy": "BORRE-199",
+ "vold_sorbod": "BORRE-200",
+ "vold_soruthus": "BORRE-201",
+ "vold_villa": "BORRE-202",
+ "vold_vest": "BORRE-203",
+ "park_do": "BORRE-204",
+ "prest_stabbur": "BORRE-205"
 }

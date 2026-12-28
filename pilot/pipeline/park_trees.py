@@ -8,6 +8,9 @@ from .raster import blur
 # The houses by Steinbrygga: no trees on top of them.
 SHORE_HOUSES = ((424, -509), (442, -525), (458, -544), (485, -568), (339, -567))
 LOG_HOUSE = (577, 31)
+# Around the toilets the winter photo from 1954 shows only slender trees without leaves.
+TOILETS = (674, 256)
+LEAFY_RADIUS = 24
 SMALLEST_DISTANCE_SQUARED = 27
 
 
@@ -63,6 +66,8 @@ def find_park_trees(photo, is_photo, heights, forest, road_depth, pier, mounds, 
         if on_mound and rng.random() < .72 or near_mound and not on_mound and rng.random() < .6:
             continue
         kind = _choose_kind(in_forest, on_mound, spruce, rng)
+        if kind != "broadleaf" and np.hypot(x - TOILETS[0], y - TOILETS[1]) < LEAFY_RADIUS:
+            kind = "birch"
         height = rng.uniform(13, 20) if in_forest else rng.uniform(7, 14)
         height *= 1.1 if kind == "spruce" else 1
         trees.append([kind, round(float(x), 1), round(float(y), 1), round(height, 1)])

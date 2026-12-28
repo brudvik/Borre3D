@@ -172,8 +172,11 @@ export function addFeature(house, face, side, [k, u, Y, W, H, f]) {
     part(W, 0.05, 0.04, trim, 0, Y + 1.6, D - 0.05);
     for (let i = 0; i < 6; i++)
       part(1.3, Y + 1.05 - i * 0.2, 0.32, stoneMat, W / 2 - 1.1, 0, D + 0.16 + i * 0.3);
-    const mk = paint('#a83a35', { side: 2 });
-    part(2.6, 0.05, 1.4, mk, -0.8, 3.55, 0.75);
+    // a red parasol
+    const [X, Z] = wallPoint(house, face, side, u, 1.3),
+      from = side * (-W / 2 + 1.7);
+    build.box(0.05, 2.1, 0.05, trim, X + from, Y + 1.15, Z);
+    build.add(new THREE.ConeGeometry(1.25, 0.45, 12), paint('#a83a35', { side: 2 }), X + from, Y + 3.2, Z);
     build.obstruct(
       ...wallPoint(house, face, side, u, D / 2),
       face == 'l' ? W / 2 : D / 2,

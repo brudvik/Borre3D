@@ -3,6 +3,7 @@
  */
 import { buildNoticeBoard } from '../crossroads/road-furniture.js';
 import { addCottage, buildLogHouse, buildParkFence, buildParkGate } from './park-buildings.js';
+import { buildToilets } from './park-toilets.js';
 import { plantLakeForest, plantParkForest } from './park-forest.js';
 import { buildPier } from './pier.js';
 
@@ -20,6 +21,7 @@ export function buildPark(treeModels, simpleTrees) {
   buildParkGate();
 
   buildLogHouse();
+  buildToilets();
 
   addCottage('sb_hytte1', '#e6e2d4', '#7d5145', 3.6);
   addCottage('sb_hytte2', '#ece9df', '#6b6a66', 2.6);

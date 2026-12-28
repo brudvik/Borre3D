@@ -12,8 +12,10 @@ CLEARANCE = 2.0
 #: Lists of trees in scene.json.
 TREE_LISTS = ("trees", "distantTrees", "parkTrees", "wideTrees", "westTrees")
 
-#: Houses drawn by hand on the page: x, y, angle, length and width. The goods house and the station in Horten.
-DRAWN_HOUSES = [(1820, 3212, 1.195, 34, 12), (1758, 3188, 1.195, 22, 9.5)]
+#: Houses drawn by hand on the page: x, y, angle, length and width. The goods house and the station in Horten,
+#: the storehouse of the vicarage, and the toilets in Borreparken with room in front of the doors.
+DRAWN_HOUSES = [(1820, 3212, 1.195, 34, 12), (1758, 3188, 1.195, 22, 9.5), (280.6, 106.5, 1.05, 7, 7),
+                (674, 256, 1.4, 15, 11)]
 
 #: Side of a square in the index of houses, in metres. No house is longer than two of them.
 SQUARE = 60

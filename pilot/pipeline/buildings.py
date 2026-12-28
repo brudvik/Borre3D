@@ -111,7 +111,9 @@ def run():
         # The sides must be found from the position the house has in the photo.
         sides = visible_sides(before, config["dormers"], crops)
         ordinary.append(dict(_style(after), box=after["box"], **sides))
-    ordinary += [dict(house, photoSide=1, photoGable=1, dormers=[]) for house in map_houses]
+    for house, source in zip(map_houses, config["mapBuildings"]):
+        side, gable = source.get("sides", (1, 1))  # the sides a photo shows, when there is one
+        ordinary.append(dict(house, photoSide=side, photoGable=gable, dormers=[]))
 
     write_json(WORK / "houses.json", moved + map_houses + special)
     write_json(WORK / "special-houses.json", special)

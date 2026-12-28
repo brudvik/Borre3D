@@ -5,7 +5,7 @@ import { smoothstep } from '../core/helpers.js';
 import { createRandom } from '../core/random.js';
 import { scene } from '../core/stage.js';
 import { timeOfDay } from '../hud/time-of-day.js';
-import { chimneys } from '../houses/house.js';
+import { chimneys } from '../houses/annexes.js';
 import { sharedUniforms } from '../shading/uniforms.js';
 
 /** Puffs from each chimney. */

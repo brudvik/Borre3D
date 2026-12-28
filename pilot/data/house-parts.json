@@ -1,0 +1,181 @@
+{
+  "hjorne": {
+    "annexes": [{"face": "l", "from": -2, "to": 1.6, "out": 1.9, "high": 0.4, "roof": "deck", "steps": true, "wall": "#dedbd0", "parapet": "#f0eee5"}],
+    "chimneys": [[2.2, 0, "brick"]]
+  },
+  "bod1": {"wallColour": "#5a3a33"},
+  "bod2": {"wallColour": "#613a34"},
+  "uthus1": {"chimneys": []},
+  "graatt": {"chimneys": []},
+  "toetasjes": {"chimneys": []},
+  "stor1": {"chimneys": [[-3.6, 0, "brick"], [2.4, 0, "brick"]]},
+  "rodtak": {"chimneys": [[0.9, 0, "brick"]]},
+  "rodtak2": {
+    "wings": [
+      {"from": -4.95, "to": 0.9, "eave": 4.5, "ridge": 7.2, "out": 2.2, "features": [["T", 0.5, 1.6], ["T", 0.5, 4.5]]},
+      {"back": true, "from": -0.9, "to": 4.95, "eave": 4.5, "ridge": 7.6, "out": 1.4, "features": [["T", 0.3, 1.6], ["T", 0.7, 1.6]]}
+    ],
+    "chimneys": [[-2, 0, "brick"]]
+  },
+  "villa_valm": {"chimneys": [[0.4, 0, "dark"]]},
+  "hvitgaard": {
+    "wings": [{"from": -3.3, "to": 1.1, "eave": 5.1, "ridge": 6.8, "features": [["T", 0.3, 4], ["T", 0.7, 4]]}],
+    "chimneys": [[1.2, 0, "dark"]]
+  },
+  "vaaning": {"chimneys": [[1.6, 0, "dark"]]},
+  "floy": {"chimneys": []},
+  "sveitser": {
+    "wings": [
+      {"from": -2.75, "to": -1.15, "eave": 5.4, "ridge": 7.4, "features": [["T", 0.5, 4, 0.8, 1.2]]},
+      {"from": 0.4, "to": 4.5, "eave": 5.6, "ridge": 7.55, "features": [["S", 0.48, 4, 1.4, 1.5]]}
+    ],
+    "chimneys": [[0.2, 0, "brick"]]
+  },
+  "dragevilla": {
+    "wallColour": "#4c2a2c",
+    "wings": [
+      {"from": -2.85, "to": -1.1, "eave": 4.95, "ridge": 6.95, "features": [["T", 0.5, 3.85, 0.9, 1.05]]},
+      {"from": 0.3, "to": 4.65, "eave": 4.95, "ridge": 7.55, "features": [["S", 0.5, 3.5, 1.9, 1.55]]}
+    ],
+    "annexes": [{"face": "g", "back": true, "from": -2, "to": 2, "out": 1.8, "high": 3.4, "low": 2.7}],
+    "chimneys": [[0.4, 0, "white"]]
+  },
+  "hvit_ark": {
+    "raised": [{"from": -2.6, "to": 2.6, "eave": 6}],
+    "wings": [{"back": true, "from": -3.2, "to": 1.6, "eave": 5.6, "ridge": 8.2, "features": [["T", 0.3, 4.2], ["T", 0.7, 4.2]]}],
+    "chimneys": [[-0.4, 0, "white"]]
+  },
+  "gul_valm": {"chimneys": [[-0.4, -1.2, "white"], [1.4, -0.8, "white"], [2.8, -1.2, "white"]]},
+  "bungalow": {"chimneys": []},
+  "blodbok": {
+    "wings": [{"from": -3.6, "to": 0.3, "eave": 5.8, "ridge": 7.4, "features": [["T", 0.3, 4.4, 0.8, 1.3], ["T", 0.7, 4.4, 0.8, 1.3]]}],
+    "chimneys": [[1.5, 0, "brick"]]
+  },
+  "gult_uthus": {"gableColour": "#5b4d49", "chimneys": []},
+  "n_uthus95": {"wallColour": "#8d6c42", "chimneys": [[-1.6, 0, "dark"]]},
+  "sor1": {
+    "annexes": [
+      {"face": "l", "from": -6.3, "to": -1.1, "out": 3.4, "high": 0.75, "roof": "deck", "floor": -1.4, "features": [["X", 0.27, -1.35, 2.2, 1.85, "#8fa6bd"], ["X", 0.74, -1.35, 2.2, 1.85, "#8fa6bd"]]},
+      {"face": "g", "from": -3.6, "to": 0.4, "out": 1.9, "high": 3.5, "low": 2.6}
+    ],
+    "chimneys": [[0.1, 0, "brick"]]
+  },
+  "sor2": {"chimneys": [[0.5, 0, "brick"]]},
+  "sor3": {"chimneys": [[1.6, 0, "white"]]},
+  "vei1": {"raised": [{"from": -4.27, "to": 4.27, "eave": 6.45}], "chimneys": [[-2.4, 0, "dark"], [2.4, 0, "dark"]]},
+  "vei2": {
+    "wallColour": "#e4dabb",
+    "plinth": 1.05,
+    "wings": [{"from": -1.3, "to": 1.9, "eave": 5.9, "ridge": 7.8, "features": [["T", 0.5, 5, 1, 1.25]]}],
+    "chimneys": [[-0.3, 0, "brick"]]
+  },
+  "garasje": {"chimneys": []},
+  "stikk1": {
+    "raised": [{"from": -3.5, "to": 3.9, "eave": 5.5}],
+    "annexes": [{"face": "g", "from": -3.4, "to": -0.2, "out": 2.3, "high": 4, "low": 3, "features": [["G", 0.5, 1.5, 2.2, 1.2]]}],
+    "chimneys": [[0.3, 0, "brick"]]
+  },
+  "anneks": {
+    "annexes": [{"face": "g", "from": -2, "to": 2.2, "out": 6.2, "high": 2.35, "roof": "flat", "roofColour": "#8d8a84", "sheet": true}]
+  },
+  "v_gulvilla": {
+    "wallColour": "#e9e0c2",
+    "wings": [{"from": -4.35, "to": -0.1, "eave": 5.35, "ridge": 6.9, "features": [["S", 0.56, 3, 1.6, 1.6]]}],
+    "chimneys": [[0.6, 0, "white"]]
+  },
+  "v_gulfloy": {
+    "wings": [{"from": 0.4, "to": 2.3, "eave": 2.6, "ridge": 3.4, "features": [["D", 0.5, 0.1]]}],
+    "chimneys": [[-0.4, 0, "brick"]]
+  },
+  "v_langhvit": {"chimneys": [[0.6, 0, "brick"]]},
+  "v_rodgavl": {"wallColour": "#642f34", "raised": [{"from": 1, "to": 4.5, "eave": 4.7}]},
+  "v_rodlite": {"wallColour": "#6b3138"},
+  "v_rodtopp": {"wallColour": "#96897b", "plinth": 0.9, "plinthColour": "#d9d5c9", "chimneys": [[0.4, 0, "brick"]]},
+  "v_gulvest": {"plinth": 0.85, "plinthColour": "#dedacd", "raised": [{"from": -3.4, "to": 0.8, "eave": 5.7}], "chimneys": [[-0.4, 0, "white"]]},
+  "v_villa": {"chimneys": [[-1.4, 0, "brick"], [1.6, 0, "brick"]]},
+  "v_verksted": {"chimneys": []},
+  "v_liten": {"wallColour": "#e6d9b4", "chimneys": [[0.4, 0, "brick"]]},
+  "v_ark": {
+    "wings": [
+      {"from": -2.05, "to": 1.95, "eave": 5.2, "ridge": 7, "out": 1.2, "features": [["T", 0.5, 3.8, 1, 1.3], ["G", 0.5, 0.75, 3.1, 1.3]]},
+      {"back": true, "from": -2, "to": 2.6, "eave": 4.2, "ridge": 7.2, "out": 4.6, "features": [["T", 0.3, 1], ["T", 0.7, 1]]}
+    ],
+    "chimneys": [[-1.3, 0, "brick"]]
+  },
+  "n_a122": {"chimneys": []},
+  "n_a122b": {"chimneys": []},
+  "v_lyshus": {"wallColour": "#e6dab6", "plinth": 0.8, "chimneys": [[0.9, 0, "white"]]},
+  "v_langskjul": {"wallColour": "#8f7d62"},
+  "v_gult": {
+    "raised": [{"from": -3.15, "to": 2.3, "eave": 5.75}],
+    "annexes": [{"face": "g", "from": -1.2, "to": 3.6, "out": 2.9, "high": 1.1, "roof": "deck", "features": [["X", 0.3, 0, 1.6, 1, "#7f90a4"], ["X", 0.72, 0, 1.6, 1, "#7f90a4"]]}],
+    "chimneys": [[1.1, 0, "brick"]]
+  },
+  "v_mansard": {
+    "wallColour": "#dfd3ae",
+    "wings": [{"from": -0.4, "to": 3.35, "eave": 4.2, "ridge": 7.55, "shape": "gambrel", "features": [["S", 0.45, 4.35, 1.4, 1.4]]}],
+    "annexes": [{"face": "l", "from": 0.4, "to": 3.75, "out": 1.35, "high": 3.85, "low": 2.7, "boards": "#4b302c", "features": [["S", 0.5, 0.85, 1.5, 1.45]]}],
+    "chimneys": [[-1, 0, "dark"]]
+  },
+  "v_mansbod": {"wallColour": "#dfd3ae"},
+  "v_gulskjul": {
+    "annexes": [{"face": "g", "from": -1.1, "to": 1.1, "out": 1.5, "high": 2.3, "low": 2.1, "wall": "#b98a35", "roofColour": "#a9874a", "sheet": true}]
+  },
+  "v_sorgar": {
+    "annexes": [{"face": "g", "back": true, "from": -1.5, "to": 1.5, "out": 3.2, "high": 2.5, "low": 2.1, "wall": "#8f9296", "roofColour": "#8d949b", "sheet": true}]
+  },
+  "v_rodskjul": {
+    "wallColour": "#652d35",
+    "annexes": [{"face": "g", "back": true, "from": -1.6, "to": 1.6, "out": 2.7, "high": 2.5, "low": 2.1, "roofColour": "#8d989b", "sheet": true}]
+  },
+  "skur": {"wallColour": "#742d38"},
+  "v_bunga": {
+    "wings": [{"from": 2.3, "to": 6.4, "eave": 4.5, "ridge": 6.2, "out": 2.4, "shape": "hip", "features": [["F", 0.55, 2.55, 1.25, 1.05], ["K", 0.5, 0.9]]}],
+    "chimneys": [[-2.6, 0, "brick"]]
+  },
+  "laave_ost": {
+    "annexes": [{"face": "l", "from": -4.9, "to": 1.8, "out": 3.2, "high": 3.5, "low": 2.4, "roofColour": "#90999a", "sheet": true}]
+  },
+  "vold": {
+    "plinth": 0.9,
+    "wings": [{"from": -1.5, "to": 2.1, "eave": 4.1, "ridge": 6, "out": 1.7, "features": [["G", 0.5, 3, 1.9, 1.1], ["D", 0.5, 0.9]]}],
+    "chimneys": [[1.8, 0, "brick"]]
+  },
+  "vold_langhus": {"chimneys": [[-3.6, 0, "brick"], [2, 0, "brick"]]},
+  "vold_drift": {
+    "wallColour": "#74403a",
+    "gableColour": "#7d7973",
+    "annexes": [
+      {"face": "g", "from": -5.5, "to": 5.5, "out": 7.4, "high": 4.4, "low": 2.6, "wall": "#7d7973", "features": [["O", 0.3, 0.05, 2.8, 2], ["O", 0.72, 0.05, 2.6, 2]]},
+      {"face": "l", "from": -1.9, "to": 1.4, "out": 2.4, "high": 4.4, "low": 3.2, "roof": "gable", "wall": "#6d2c29", "features": [["F", 0.35, 1.3, 0.9, 1.1], ["D", 0.75, 0.1]]}
+    ]
+  },
+  "vold_fjos": {
+    "wallColour": "#7b776f",
+    "annexes": [
+      {"face": "l", "from": -9.8, "to": -6.6, "out": 2.6, "high": 3, "low": 2.3, "features": [["F", 0.5, 0.9, 0.9, 0.9]]},
+      {"face": "l", "from": -5, "to": 8.5, "out": 4, "high": 3.1, "low": 2.1}
+    ]
+  },
+  "vold_tomanns": {"chimneys": [[0.5, 0, "brick"]]},
+  "vold_nord": {"chimneys": [[2.6, 0, "brick"]]},
+  "vold_sor": {
+    "wings": [{"back": true, "from": -7, "to": -1.2, "eave": 4.6, "ridge": 7.6, "out": 3.6, "features": [["T", 0.3, 1.1], ["T", 0.7, 1.1], ["T", 0.5, 4.3]]}],
+    "chimneys": [[2.4, 0, "dark"]]
+  },
+  "vold_sorfloy": {
+    "annexes": [{"face": "g", "from": -3, "to": 3.2, "out": 2.4, "high": 3.1, "low": 2.5}],
+    "chimneys": [[-7.4, 0, "dark"], [-2, 0, "dark"]]
+  },
+  "vold_soruthus": {"wallColour": "#7a4a2e", "chimneys": []},
+  "vold_villa": {
+    "plinth": 0.6,
+    "raised": [{"from": -5.2, "to": -1.5, "eave": 5.8}],
+    "chimneys": [[-1.6, 0, "dark"], [0.8, 0, "dark"]]
+  },
+  "vold_vest": {
+    "wings": [{"from": -3.5, "to": 2, "eave": 5, "ridge": 7.8, "out": 1, "shape": "hip", "features": [["T", 0.3, 1], ["T", 0.7, 1], ["T", 0.5, 3.7, 1, 1.2]]}],
+    "annexes": [{"face": "g", "from": -3.6, "to": 1.2, "out": 1.7, "high": 3.5, "low": 2.8, "features": [["G", 0.27, 0.9, 1.9, 1.5], ["G", 0.73, 0.9, 1.9, 1.5]]}],
+    "chimneys": [[1, 0, "brick"]]
+  }
+}

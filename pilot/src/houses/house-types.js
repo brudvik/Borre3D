@@ -54,15 +54,15 @@ export const OLD_HOUSE = new RegExp(
     'rodtak\\d?|villa_valm|hvitgaard|vaaning|floy|dragevilla|sveitser|hvit_ark|lite_hvitt|hvit_vest',
     'blodbok|hvit_nv2?|vei[12]|hjorne|stor[12]|langhus|sor[1-4]|v_gulvilla|v_gulfloy|v_rodgavl',
     'v_villa|v_hvitlite|v_langhvit|n_ved_kirken|n_sande1|n_k_uthus|graatt|n_hallgaard|n_hallhvit',
-    'n_hall19',
+    'n_hall19|vold|vold_(langhus|tomanns|nord|sor|sorfloy|villa|vest)',
   ].join('|')})$`,
 );
 
 /** Names of outbuildings: no plinth, and few windows. */
 export const OUTBUILDING = new RegExp(
   [
-    'uthus|bod|skur|skjul|garasje|laave|rodlite|gods|stabbur|n_g_|anneks|bungalow|sorgar|stikk_gar',
-    'ved_kirken_b|hvit349|n_a122b|v_langtak|verksted|sor4[03]6|sande1b',
+    'uthus|bod|skur|skjul|garasje|laave|rodlite|gods|stabbur|n_g_|anneks|sorgar|stikk_gar|fjos|drift|n_a122b',
+    'ved_kirken_b|hvit349|v_langtak|verksted|sor4[03]6|sande1b',
   ].join('|'),
 );
 
@@ -70,7 +70,7 @@ export const OUTBUILDING = new RegExp(
 export const WALL_COLOURS = {
   white: ['#e6e3d8', '#e2dfd2', '#e8e6de'],
   yellow: ['#e2cf9c', '#ddc88f', '#e6d6ab'],
-  red: ['#87403a', '#7f3a35'],
+  red: ['#74353a', '#6d3132'],
   ochre: ['#a87f49'],
   brown: ['#4a3427'],
   untreated: ['#8b867c'],
@@ -80,11 +80,11 @@ export const WALL_COLOURS = {
 
 /** Colour of each kind of roof. */
 export const ROOF_COLOURS = {
-  redBrown: '#855f55',
-  red: '#a9654f',
-  grey: '#75736f',
-  greyBrown: '#776a60',
-  lightGrey: '#a9a69c',
+  redBrown: '#6c4c45',
+  red: '#855449',
+  grey: '#696765',
+  greyBrown: '#65574f',
+  lightGrey: '#86837b',
   darkGrey: '#55504f',
   green: '#7d8c78',
 };

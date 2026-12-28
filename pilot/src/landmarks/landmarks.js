@@ -15,6 +15,8 @@ import { buildStation } from './station.js';
 import { buildTownHall } from './town-hall.js';
 import { buildVadlatun } from './vadlatun.js';
 import { addBarn, buildVassbann } from './vassbann.js';
+import { buildVicarageBarn } from './vicarage-barn.js';
+import { buildStorehouse } from './vicarage-storehouse.js';
 import { buildVicarage, buildVicarageWing } from './vicarage.js';
 
 /**
@@ -57,34 +59,11 @@ export async function buildLandmarks() {
       build.obstruct(l - 2.5, w + 1.5, 2.8, 1.8);
     },
   });
-  addBarn('prest_laave', {
-    wall: '#7d3831',
-    roof: '#8d5140',
-    extras(build, hatch, l, w, eaves, ridge, whiteMat) {
-      const pu = paint('#a9a294', { kind: 4 }),
-        greyWall = paint('#8b7f70', { kind: 1, side: 2 });
-      build.box(0.08, 2.7, 2 * w + 0.1, pu, l + 0.03, -0.3, 0);
-      build.box(0.07, eaves - 2.4, 2 * w + 0.06, greyWall, l + 0.03, 2.4, 0);
-      for (const Z of [-5.4, -2.2, 1.2, 4.8])
-        build.window('g', Z, 0.95, 1.95, 1, l + 0.08, { columns: 2, crossBars: 1 });
-      for (const Z of [-5.6, 0, 5.6]) hatch('g', Z, eaves - 1.1, 1.1, 0.75, l + 0.06);
-      build.window('g', 0, eaves + 1.8, eaves + 2.7, 3.6, l + 0.05, { columns: 4, crossBars: 1 });
-      for (let i = 0; i < 6; i++) hatch('l', -15.5 + i * 6.2, eaves - 0.95, 1.1, 0.7, -w);
-      build.box(17, 2.6, 0.1, pu, -9, -0.3, -w - 0.02);
-      for (const X of [-15, -9.5, -4])
-        build.window('l', X, 0.95, 1.75, 1.7, -w - 0.06, { columns: 3, crossBars: 0 });
-      for (const X of [-12.3, 2, 13.5]) build.box(1.6, 2.3, 0.1, paint('#3a2a26'), X, -0.1, -w - 0.06);
-      build.box(3.6, 3.6, 0.12, whiteMat, -4, 0.0, w + 0.05);
-      build.box(0.08, 3.6, 0.05, paint('#7d3831'), -4, 0, w + 0.13);
-      for (const X of [-14, 5, 13]) hatch('l', X, eaves - 1, 1.1, 0.7, w);
-      hatch('g', -3, eaves - 1, 1, 0.7, -l);
-      hatch('g', 3, eaves - 1, 1, 0.7, -l);
-      build.window('g', 0, eaves + 1.8, eaves + 2.6, 2.8, -l, { columns: 4, crossBars: 0 });
-    },
-  });
+  buildVicarageBarn();
   buildVadlatun();
   buildVicarage();
   buildVicarageWing();
+  buildStorehouse();
   buildKiosk();
   buildSkoppumStation();
   buildHortenStation();

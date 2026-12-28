@@ -34,7 +34,8 @@ export function heightAt(house, across) {
  * @param {number} out - distance out from the wall in metres
  */
 export function place(house, face, side, along, w, h, depth, material, Y, out) {
-  const { length, width, build, halfWidth } = house;
+  const { length, width, build, halfWidth, outset = 0 } = house;
+  out += outset;
   return face == 'l'
     ? build.box(w, h, depth, material, side * (along - 0.5) * length, Y, side * (halfWidth + out))
     : build.box(depth, h, w, material, side * (length / 2 + out), Y, -side * (along - 0.5) * width);
@@ -62,7 +63,8 @@ export const WINDOW_SIZES = {
  * @param {number} out - distance out from the wall in metres
  */
 export function wallPoint(house, face, side, along, out) {
-  const { length, width, halfWidth } = house;
+  const { length, width, halfWidth, outset = 0 } = house;
+  out += outset;
   return face == 'l'
     ? [side * (along - 0.5) * length, side * (halfWidth + out)]
     : [side * (length / 2 + out), -side * (along - 0.5) * width];

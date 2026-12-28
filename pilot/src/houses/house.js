@@ -1,163 +1,131 @@
 /**
- * @file One ordinary house: walls, trim, chimneys, and calls for roof, windows and dormers.
+ * @file One ordinary house: walls, trim, and calls for roof, windows, wings, annexes and chimneys.
  */
 import { createBuilder } from '../core/builder.js';
 import { paint } from '../core/materials.js';
+import { addAnnex, addChimneys } from './annexes.js';
 import { assumedFeatures } from './assumed-features.js';
 import { FACADES, OLD_HOUSE, OUTBUILDING, ROOF_COLOURS, WALL_COLOURS, sharedTile } from './house-types.js';
-import { addDormers, addGabledRoof, addHippedRoof } from './roofs.js';
+import { addGabledRoof, addHippedRoof } from './roofs.js';
 import { addFeature } from './wall-features.js';
 import { heightAt } from './wall-geometry.js';
+import { addRaisedPart, addWing, openingsInEaves } from './wings.js';
 
-/** The tops of all chimneys: metres east, north and above the sea. */
-export const chimneys = [];
+/** Wings, annexes, chimneys and colours read from photos, by house name. */
+const PARTS = DATA['house-parts'];
+
+/** Sides already drawn from close-ups: the crossroads, Wivestad's shop and Raveien 10. */
+const DRAWN_ELSEWHERE = {
+  stor1: ['l1', 'g1'],
+  stor2: ['l1', 'g1'],
+  langhus: ['l1'],
+  hjorne: ['l1'],
+  graatt: ['l-1', 'g1'],
+  toetasjes: ['l-1', 'g1', 'g-1'],
+};
 
 /**
- * Builds one house from its record in buildings.json.
+ * Measurements, colours and materials of a house, which all its parts need.
  *
- * @param {?Object} record - record from the data files
+ * @param {Object} record - record from the data files
+ * @param {Object} parts - from house-parts.json
+ * @param {Object} drawn - from facades.json
  */
-export function buildHouse(record) {
+function describe(record, parts, drawn) {
   const [x, y, angle, length, width, base, eaves, ridge] = record.box,
     name = record.name,
-    build = createBuilder(x, y, base, angle, sharedTile(x, y)),
     isOutbuilding = OUTBUILDING.test(name),
     isOld = OLD_HOUSE.test(name),
-    isHipped = record.shape == 'hip',
-    mansard = name == 'v_mansard',
-    drawn = FACADES[name] || {},
     hash = [...name].reduce((a, c) => (a * 31 + c.charCodeAt(0)) | 0, 7) >>> 0,
     halfWidth = width / 2,
-    slope = (ridge - eaves) / halfWidth,
-    overhang = isOutbuilding ? 0.35 : 0.5;
-  const clad =
-      /^(red|darkRed|ochre|brown|untreated)$/.test(record.wall) ||
-      (!isOld && !isOutbuilding && hash % 3 == 0),
+    clad =
+      parts.boarded ??
+      (/^(red|darkRed|ochre|brown|untreated)$/.test(record.wall) ||
+        (!isOld && !isOutbuilding && hash % 3 == 0)),
     palette = WALL_COLOURS[record.wall],
-    wallMat = paint(palette[hash % palette.length], { kind: clad ? 1 : 2, side: 2 }),
-    roofMat = paint(ROOF_COLOURS[record.roof], { kind: 3, side: 2 }),
-    whiteMat = '#f0eee5',
-    trim = paint(record.wall == 'darkRed' ? '#d9cfbd' : whiteMat),
-    frameMat = paint(drawn.trim || whiteMat),
-    plinthMat = paint(isOld ? '#8b8880' : '#a3a098', { kind: 4 }),
-    darkMat = paint('#24262a'),
-    stoneMat = paint('#98958c', { kind: 4 }),
-    doorColours = ['#6b3a2c', '#4a5a4c', '#7a5232', '#3f5468', '#8a6a3c'];
+    white = '#f0eee5',
+    trim = paint(drawn.boards || (record.wall == 'darkRed' ? '#d9cfbd' : white)),
+    frameMat = paint(drawn.trim || white);
   for (const m of [trim, frameMat]) m.userData.noShadow = 1;
-  const photoSide = -record.photoSide,
-    gableSide = record.photoGable,
-    plinth = isOutbuilding ? 0.08 : isOld ? 0.25 : 0.38;
-  // cross section of the gable: [z, height]
-  const profile = mansard
-      ? [
-          [halfWidth, eaves - 0.6],
-          [halfWidth * 0.7, eaves + (ridge - eaves) * 0.62],
-          [0, ridge],
-          [-halfWidth * 0.7, eaves + (ridge - eaves) * 0.62],
-          [-halfWidth, eaves - 0.6],
-        ]
-      : [
-          [halfWidth, eaves],
-          [0, ridge],
-          [-halfWidth, eaves],
-        ],
-    wallTop = mansard ? eaves - 0.6 : eaves;
+  return {
+    name,
+    box: record.box,
+    build: createBuilder(x, y, base, angle, sharedTile(x, y)),
+    length,
+    width,
+    halfWidth,
+    eaves,
+    ridge,
+    slope: (ridge - eaves) / halfWidth,
+    overhang: isOutbuilding ? 0.35 : 0.5,
+    plinth: parts.plinth ?? (isOutbuilding ? 0.08 : isOld ? 0.25 : 0.38),
+    isHipped: record.shape == 'hip',
+    isOutbuilding,
+    isOld,
+    hash,
+    photoSide: -record.photoSide,
+    gableSide: record.photoGable,
+    // cross section of the gable: [distance from the middle, height]
+    profile: [
+      [halfWidth, eaves],
+      [0, ridge],
+      [-halfWidth, eaves],
+    ],
+    wallMat: paint(parts.wallColour ?? palette[hash % palette.length], { kind: clad ? 1 : 2, side: 2 }),
+    roofMat: paint(ROOF_COLOURS[record.roof], { kind: 3, side: 2 }),
+    plinthMat: paint(parts.plinthColour ?? (isOld ? '#8b8880' : '#a3a098'), { kind: 4 }),
+    stoneMat: paint('#98958c', { kind: 4 }),
+    darkMat: paint('#24262a'),
+    gutterMat: paint('#5b534b'),
+    trim,
+    boards: trim,
+    frameMat,
+    doorColours: ['#6b3a2c', '#4a5a4c', '#7a5232', '#3f5468', '#8a6a3c'],
+  };
+}
 
+/**
+ * Builds the walls and the foundation.
+ *
+ * @param {Object} house - measurements and materials of the house
+ * @param {string} [gableColour] - colour of the gable in the photo, when it is not like the other walls
+ */
+function buildHouseWalls({ build, length, width, eaves, ridge, isHipped, ...house }, gableColour) {
+  const { halfWidth, profile, wallMat, plinthMat, plinth, isOutbuilding, trim, gableSide } = house;
   for (const s of [-1, 1])
     build.face(
       wallMat,
       [-length / 2, 0, s * halfWidth],
       [length / 2, 0, s * halfWidth],
-      [length / 2, wallTop, s * halfWidth],
-      [-length / 2, wallTop, s * halfWidth],
+      [length / 2, eaves, s * halfWidth],
+      [-length / 2, eaves, s * halfWidth],
     );
-  for (const s of [-1, 1])
-    isHipped
-      ? build.face(
-          wallMat,
-          [(s * length) / 2, 0, -halfWidth],
-          [(s * length) / 2, 0, halfWidth],
-          [(s * length) / 2, eaves, halfWidth],
-          [(s * length) / 2, eaves, -halfWidth],
-        )
-      : build.face(
-          wallMat,
-          [(s * length) / 2, 0, -halfWidth],
-          [(s * length) / 2, 0, halfWidth],
-          ...profile.map(([z, Y]) => [(s * length) / 2, Y, z]),
-        );
+  const top = isHipped ? [profile[0], profile[2]] : profile;
+  for (const s of [-1, 1]) {
+    const X = (s * length) / 2;
+    build.face(
+      s == gableSide && gableColour ? paint(gableColour, { kind: 1, side: 2 }) : wallMat,
+      [X, 0, -halfWidth],
+      [X, 0, halfWidth],
+      ...top.map(([z, Y]) => [X, Y, z]),
+    );
+  }
   build.box(length + 0.1, 1.4 + plinth, width + 0.1, plinthMat, 0, -1.4, 0);
   if (!isOutbuilding) build.box(length + 0.14, 0.05, width + 0.14, trim, 0, plinth, 0);
-  // roof with thickness, gutters, bargeboards and ridge
-  const gutterMat = paint('#5b534b');
-  if (isHipped) {
-    addHippedRoof({
-      length,
-      width,
-      overhang,
-      halfWidth,
-      eaves,
-      slope,
-      build,
-      roofMat,
-      ridge,
-      trim,
-      gutterMat,
-    });
-  } else {
-    addGabledRoof({
-      profile,
-      halfWidth,
-      overhang,
-      name,
-      length,
-      photoSide,
-      roofMat,
-      gutterMat,
-      build,
-      trim,
-      ridge,
-      wallMat,
-      eaves,
-      isOutbuilding,
-    });
-  }
-  // corner boards, cornice bands and trim
-  const house = {
-    eaves,
-    isHipped,
-    profile,
-    length,
-    width,
-    build,
-    halfWidth,
-    isOutbuilding,
-    hash,
-    wallMat,
-    trim,
-    frameMat,
-    darkMat,
-    stoneMat,
-    doorColours,
-    roofMat,
-    ridge,
-    name,
-    isOld,
-    photoSide,
-    plinth,
-  };
+}
+
+/**
+ * Corner boards, cornice bands and the decorated gables of old houses.
+ *
+ * @param {Object} house - measurements and materials of the house
+ */
+function addTrim(house) {
+  const { build, name, length, width, halfWidth, eaves, ridge, slope, plinth, overhang } = house,
+    { isOutbuilding, isOld, isHipped, hash, trim } = house;
   if ((!isOutbuilding && (isOld || hash % 2)) || /laave|n_g_/.test(name))
     for (const e of [-1, 1])
       for (const f of [-1, 1]) {
-        build.box(
-          0.16,
-          wallTop - plinth,
-          0.05,
-          trim,
-          e * (length / 2 - 0.05),
-          plinth,
-          f * (halfWidth + 0.02),
-        );
+        build.box(0.16, eaves - plinth, 0.05, trim, e * (length / 2 - 0.05), plinth, f * (halfWidth + 0.02));
         build.box(
           0.05,
           isHipped ? eaves - plinth : heightAt(house, halfWidth - 0.1) - plinth,
@@ -182,44 +150,69 @@ export function buildHouse(record) {
       build.box(0.06, 1, 0.1, trim, X, Y, 0);
       for (const f of [-1, 1]) build.box(0.05, 0.08, 1.05, trim, X, Y + 0.32, f * 0.42, f * 0.62);
     }
+}
 
-  // sides already drawn from close-ups: the crossroads, Wivestad's shop and Raveien 10
-  const handDrawn =
-    {
-      stor1: ['l1', 'g1'],
-      stor2: ['l1', 'g1'],
-      langhus: ['l1'],
-      hjorne: ['l1'],
-      graatt: ['l-1', 'g1'],
-      toetasjes: ['l-1', 'g1', 'g-1'],
-    }[name] || [];
+/**
+ * Is this place on a wall behind an annex or a wing?
+ *
+ * @param {Object} house - measurements and materials of the house
+ * @param {Object} parts - from house-parts.json
+ * @param {string} face - 'l' for the long wall, 'g' for the gable
+ * @param {number} side - side of the house, -1 or 1
+ * @param {number} along - position along the wall, 0..1
+ */
+function isBehindPart(house, { wings = [], annexes = [] }, face, side, along) {
+  const front = face == 'l' ? house.photoSide : house.gableSide,
+    a = (along - 0.5) * (face == 'l' ? house.length : house.width),
+    built = [...wings.filter((wing) => wing.out > 0.1).map((wing) => ({ face: 'l', ...wing })), ...annexes];
+  return built.some(
+    (part) =>
+      part.face == face && side == (part.back ? -front : front) && a > part.from - 0.7 && a < part.to + 0.7,
+  );
+}
+
+/**
+ * Builds one house from its record in buildings.json.
+ *
+ * @param {Object} record - record from the data files
+ */
+export function buildHouse(record) {
+  if (record.shape == 'plot') return; // not built yet in 1960
+  const { name } = record,
+    drawn = FACADES[name] || {},
+    parts = PARTS[name] || {},
+    house = describe(record, parts, drawn),
+    { build, length, ridge, halfWidth, eaves, photoSide, gableSide, isHipped, wallMat, roofMat } = house;
+  const wings = parts.wings ?? (record.dormers || []),
+    openings = (side) => openingsInEaves(house, { ...parts, wings }, side);
+  buildHouseWalls(house, parts.gableColour);
+  if (isHipped) addHippedRoof(house);
+  else addGabledRoof(house, openings);
+  addTrim(house);
+  for (const wing of wings) addWing(house, wing);
+  for (const part of parts.raised || []) addRaisedPart(house, part);
+  for (const annex of parts.annexes || []) addAnnex(house, annex);
+
   if (name == 'toetasjes')
     build.face(
       paint('#7d2f31', { kind: 1, side: 2 }),
       ...[
         [-length / 2 - 0.1, 3.3],
         [length / 2 + 0.1, 3.3],
-        [length / 2 + 0.1, wallTop],
-        [-length / 2 - 0.1, wallTop],
+        [length / 2 + 0.1, eaves],
+        [-length / 2 - 0.1, eaves],
       ].map(([X, Y]) => [X, Y, photoSide * (halfWidth + 0.012)]),
     );
-  for (const d of ['l', 'g'])
-    for (const s of [-1, 1]) {
-      if (handDrawn.includes(d + s)) continue;
-      const known = drawn[d] && s == (d == 'l' ? photoSide : gableSide);
-      for (const q of known ? drawn[d] : assumedFeatures(house, d, s)) addFeature(house, d, s, q);
+  for (const face of ['l', 'g'])
+    for (const side of [-1, 1]) {
+      if (DRAWN_ELSEWHERE[name]?.includes(face + side)) continue;
+      const known = drawn[face] && side == (face == 'l' ? photoSide : gableSide);
+      const features = known ? drawn[face] : assumedFeatures(house, face, side);
+      for (const feature of features)
+        if (known || !isBehindPart(house, parts, face, side, feature[1]))
+          addFeature(house, face, side, feature);
     }
-  // chimneys
-  if ((!isOutbuilding && length > 6.5 && ridge > 4.5) || name == 'v_verksted') {
-    const wallMat = paint(hash % 3 ? '#8b5243' : '#b3aea2', { kind: hash % 3 ? 6 : 5 });
-    for (const u of length > 11.5 ? [-0.2, 0.22] : [0.12]) {
-      build.box(0.62, 1.55, 0.62, wallMat, u * length, ridge - 0.55, 0);
-      build.box(0.76, 0.12, 0.76, stoneMat, u * length, ridge + 0.95, 0);
-      build.box(0.4, 0.12, 0.4, darkMat, u * length, ridge + 1.03, 0);
-      const along = u * length;
-      chimneys.push([x + Math.cos(angle) * along, y + Math.sin(angle) * along, base + ridge + 1.15]);
-    }
-  }
+  addChimneys(house, parts.chimneys);
   // ventilation cowls on the large barns
   if (/laave/.test(name) && length > 11)
     for (const u of length > 30 ? [-0.3, 0, 0.3] : [0]) {
@@ -236,5 +229,4 @@ export function buildHouse(record) {
         0.18,
       );
     }
-  addDormers({ record, photoSide, halfWidth, eaves, slope, name, build, wallMat, roofMat, trim, frameMat });
 }
