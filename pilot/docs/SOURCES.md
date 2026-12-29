@@ -136,6 +136,9 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
   wide terrain east of the farms and south of the photo of 1964, the woods and fields of the photo of 1960 replace
   the drawn ones.
 - The breakwater follows the photo of 1964. That it was there in 1960 is local knowledge.
+- Steinbrygga: both arms, the quay, the old pier south of them, the boats and the road along the shore are measured in
+  the photo of 18 May 1964 at 0.17 m per pixel. Widerøe 32476 (20 June 1951) shows the southern arm with rowing boats,
+  and the old pier as a row of stones. In 1964 the old pier has a smooth, light top, which is drawn as concrete.
 - The cutting of today's road at the level crossing has been filled in.
 - The saloon of the coaches follows photos of wooden local coaches at DigitaltMuseum (Norsk Jernbanemuseum): litra Co4c
   in 1951 (JMF017308) and 1954 (JMF017303). The photos are only looked at, not used. They are black and white, so the

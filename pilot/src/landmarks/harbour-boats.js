@@ -148,7 +148,7 @@ function addRig(build, long) {
  * @param {number} height - height of the keel above the sea
  * @param {Map} parts - the parts by material
  */
-function buildBoat([x, y, degrees, long, colour, kind], height, parts) {
+export function buildBoat([x, y, degrees, long, colour, kind], height, parts) {
   const build = createBuilder(x, y, height, (degrees * Math.PI) / 180, parts);
   const [sections, hull] = [10, HULLS[colour]];
   const at = (i) => hullSection((i / sections) * 2 - 1, long, !!kind);
@@ -159,9 +159,14 @@ function buildBoat([x, y, degrees, long, colour, kind], height, parts) {
   build.face(hull, ...at(0));
   const [, high] = at(sections / 2)[0];
   if (!kind) {
-    build.box(long * 0.7, 0.03, long * 0.22, BOAT_WOOD, -long * 0.03, 0.2, 0);
-    for (const u of [-0.32, -0.06, 0.2])
-      build.box(0.22, 0.04, long * 0.31, BOAT_WOOD, long * u, high * 0.72, 0);
+    build.box(long * 0.55, 0.03, long * 0.2, BOAT_WOOD, -long * 0.05, 0.2, 0);
+    for (const u of [-0.32, -0.06, 0.2]) {
+      // the thwarts end at the planks, a little below the gunwale
+      const [[, top, side], [, bilge, low]] = hullSection(u * 2 + 0.05, long, false);
+      const share = Math.max(0, (high * 0.72 - bilge) / (top - bilge));
+      const reach = Math.abs(low) + (Math.abs(side) - Math.abs(low)) * share;
+      build.box(0.22, 0.04, reach * 2 - 0.03, BOAT_WOOD, long * u, high * 0.72, 0);
+    }
     return;
   }
   for (let i = 0; i < sections; i++) {

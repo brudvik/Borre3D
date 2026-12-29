@@ -49,6 +49,8 @@ def _make_park(config, rng):
     trees = find_park_trees(photo_1954, real_1954 > 200, heights, forest, road_depth, taken,
                             config["mounds"], rng)
     trees = place_known_trees(trees, config["knownTrees"])
+    trees = [tree for tree in trees
+             if not any(x1 < tree[1] < x2 and y1 < tree[2] < y2 for x1, y1, x2, y2 in config["openGround"])]
     hollows = mound_hollows(heights, config["mounds"])
     make_park_ground((photo_1954, photo_1964), heights, forest, road_depth, pier, trees, hollows, rng)
     return _park_grid(heights), trees
@@ -87,6 +89,7 @@ def run():
     scene["water"] = dict(level=round(level, 2), lake=lake_outline)
     scene["pier"] = even_points(config["pier"])
     scene["breakwater"] = even_points(config["breakwater"])
+    scene["oldPier"] = even_points(config["oldPier"])
     scene["mounds"] = config["mounds"]
     scene["wideTrees"] = _lake_trees(density, lake, rng)
     scene["parkWalls"] = config["walls"]

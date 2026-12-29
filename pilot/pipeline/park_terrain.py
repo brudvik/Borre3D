@@ -13,8 +13,10 @@ from .terrain import wide_height
 from .west_terrain import dense, grade, levels_along
 
 PARK = Canvas(west=200, north=330, scale=2, width=1500, height=2060)
-PIER_WIDTH = 7.5
+PIER_WIDTH = 6.5
 PIER_HEIGHT = 1.55
+DECK_WIDTH = 2.4  # under the deck of concrete on the old pier, which is drawn by the web page
+DECK_HEIGHT = .8
 EVEN_ROADS = ("parkRoad", "railwayTrack")  # these go across the filled cutting of the new main road
 HOLLOW_REACH = 27  # metres outside a burial mound where earth was dug for it
 
@@ -28,8 +30,8 @@ def park_roads(config):
 
 
 def pier_mask(config):
-    """A mask of the pier and the breakwater."""
-    return np.maximum(PARK.stroke(config["pier"], PIER_WIDTH), PARK.stroke(config["breakwater"], PIER_WIDTH))
+    """A mask of the pier with the filling outside its corner, and the breakwater."""
+    return np.maximum.reduce([PARK.stroke(config[name], PIER_WIDTH) for name in ("pier", "pierCorner", "breakwater")])
 
 
 def even_points(line, spacing=4.):
@@ -70,6 +72,7 @@ def park_heights(config, pier):
         if road.name in EVEN_ROADS:
             points, _ = dense(road.line)
             grade(heights, points, levels_along(heights, points, [], PARK), road.width / 2 + .7, PARK)
+    heights = np.where(PARK.stroke(config["oldPier"], DECK_WIDTH) > .5, DECK_HEIGHT, heights)
     return np.where(pier > .5, PIER_HEIGHT, heights)
 
 

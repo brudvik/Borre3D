@@ -1035,18 +1035,22 @@
     },
     {
       "name": "steinbrygga",
-      "title": "Steinbrygga",
+      "title": "Steinbrygga båthavn",
       "facts": [
         "Bygd av store steiner fra tyskernes tanksperring. Kommunen kjøpte dem tilbake i mai 1948, etter underskriftskampanjen til Erik Hesselberg.",
-        "Brygga er med i kartet fra 1954. Den ytre moloen er tegnet etter flyfotoet fra 18. mai 1964. Den er ikke med i 1954. At den sto der i 1960, er lokalkunnskap."
+        "Sommeren 1951 lå robåtene på innsiden av den søndre armen. Moloen i nord er ikke med i kartet fra 1954. At den sto der i 1960, er lokalkunnskap.",
+        "Armene, kaia og båtene er målt i flyfotoet fra 18. mai 1964. Fargene på båtene er antatt."
       ],
-      "sources": ["Borreminne 2006, s. 26–27", "Borreminne 2016, s. 109–115", "Kart fra 1954 og 1964"],
-      "missing": ["Når den ytre moloen ble bygd", "Bilder av brygga rundt 1960"],
+      "sources": [
+        "Borreminne 2006, s. 26–27", "Borreminne 2016, s. 109–115", "Widerøe 32476 (20. juni 1951)",
+        "Flyfoto 18. mai 1964, Norge i bilder"
+      ],
+      "missing": ["Når moloen i nord ble bygd", "Bilder fra bakken rundt 1960"],
       "basis": "drawn",
       "segments": {
         "lines": [
-          [[531, -522], [560, -542], [600, -573], [645, -612], [703, -576]],
-          [[682, -428], [700, -462], [722, -497], [744, -532], [728, -560]]
+          [[532, -520], [560, -546], [600, -578], [630, -602.5], [648, -612.5], [680, -593.2], [705.5, -577.2]],
+          [[682, -428], [700, -462], [722, -497], [744, -532], [746, -542], [728, -560]]
         ],
         "width": 8,
         "ground": 0,
@@ -1618,6 +1622,21 @@
         {"box": [-1207.9, -122.8, -1.45, 13.4, 6.6, null, 6.2]},
         {"box": [-1212.4, -112.9, 0.13, 9.6, 4.4, null, 3.7]}
       ]
+    },
+    {
+      "name": "steinbrygga_gamle",
+      "title": "Den gamle Steinbrygga",
+      "facts": [
+        "Stenbryggen var et stort ladested alt i 1561. Hollandske skip lastet tømmer her og kom og gikk på høyvann. I 1801 bodde det folk på sju plasser under prestegården.",
+        "I 1951 var brygga bare en rad med steiner. I 1964 var den glatt og lys på toppen, trolig av betong. Slik er den tegnet."
+      ],
+      "sources": [
+        "Borreminne 2016, s. 38–45", "Borreminne 1994, s. 78–81", "Widerøe 32476 (20. juni 1951)",
+        "Flyfoto 18. mai 1964, Norge i bilder"
+      ],
+      "missing": ["Når brygga fikk ny topp", "Bilder av den fra bakken"],
+      "basis": "drawn",
+      "segments": {"lines": [[[509, -568.3], [535, -583.1], [562, -598.4]]], "width": 5, "ground": 0, "height": 1.3}
     }
   ]
 }

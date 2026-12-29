@@ -27,7 +27,8 @@ export default async function ({ pilot, wait, check }) {
   await run('to the vicarage', [262, 120, 122, 3], [275, 290, 103, 115]);
   await run('the town hall stops', [-240, -258, 240, 3], [-256, -240, -270, -258]);
   await run('along Raveien to the south', [-104, -182, 212, 5], [-140, -110, -225, -190]);
-  await run('out on the pier', [519, -515, 125, 8], [530, 600, -560, -520]);
+  await run('out on the pier', [526, -514.5, 133, 8], [535, 600, -580, -523]);
+  await run('out on the old pier', [505, -566, 120, 6], [511, 562, -600, -569]);
   await run('the sea stops', [575, -480, 90, 5], [575, 612, -490, -470]);
   await run('through the park gate', [622, 181, 106, 4], [642, 654, 165, 182]);
   await run('through the narrow opening beside it', [627.2, 175.5, 192, 4], [620, 628, 160, 167.5]);

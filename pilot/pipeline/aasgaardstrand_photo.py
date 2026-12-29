@@ -47,7 +47,6 @@ def _pictures(kind):
 @lru_cache(maxsize=1)
 def route_photo():
     """The grey photo, two pixels for each metre, and where it is known (0 to 1)."""
-    size = ROUTE.width, ROUTE.height
     image = np.full(ROUTE.shape, 105, "f4")
     known = np.zeros(ROUTE.shape, "f4")
     for kind in KINDS:
@@ -56,13 +55,20 @@ def route_photo():
             colour = read_image(path)
             picture = cv2.cvtColor(colour, cv2.COLOR_BGR2GRAY).astype("f4")
             rows, columns = picture.shape
-            transform = np.array([[(east - west) / columns * ROUTE.scale, 0,
-                                   (west - ORIGIN_EAST - ROUTE.west) * ROUTE.scale],
-                                  [0, (north - south) / rows * ROUTE.scale,
-                                   (ROUTE.north - (north - ORIGIN_NORTH)) * ROUTE.scale]], "f4")
+            across, down = (east - west) / columns * ROUTE.scale, (north - south) / rows * ROUTE.scale
+            left = (west - ORIGIN_EAST - ROUTE.west) * ROUTE.scale
+            top = (ROUTE.north - (north - ORIGIN_NORTH)) * ROUTE.scale
+            # Only the part of the canvas that the picture covers is drawn, which is much faster.
+            x1, y1 = max(int(left) - 4, 0), max(int(top) - 4, 0)
+            x2 = min(int(left + columns * across) + 5, ROUTE.width)
+            y2 = min(int(top + rows * down) + 5, ROUTE.height)
+            if x1 >= x2 or y1 >= y2:
+                continue
+            transform, size = np.array([[across, 0, left - x1], [0, down, top - y1]]), (x2 - x1, y2 - y1)
             weight = cv2.warpAffine(_usable(colour), transform, size)
-            total += cv2.warpAffine(picture, transform, size, flags=cv2.INTER_CUBIC) * weight
-            weights += weight
+            here = np.s_[y1:y2, x1:x2]
+            total[here] += cv2.warpAffine(picture, transform, size, flags=cv2.INTER_CUBIC) * weight
+            weights[here] += weight
         share = np.clip(weights * 4, 0, 1)
         image = image * (1 - share) + total / np.maximum(weights, 1e-3) * share
         known = np.maximum(known, share)

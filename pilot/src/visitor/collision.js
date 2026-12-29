@@ -5,7 +5,7 @@ import { obstacles } from '../core/meshes.js';
 import { groundHeight, insideDetailed } from '../core/terrain.js';
 
 /** In the register, but open below or between the parts, so that the visitor can fly there. */
-const OPEN_BELOW = ['steinbrygga', 'undergangen', 'plankebrua', 'lindenbrua'];
+const OPEN_BELOW = ['steinbrygga', 'steinbrygga_gamle', 'undergangen', 'plankebrua', 'lindenbrua'];
 
 /**
  * Is a point in the air inside a house?
