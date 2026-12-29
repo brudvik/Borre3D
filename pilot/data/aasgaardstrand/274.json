@@ -1,0 +1,49 @@
+{
+  "id": "AASGAARDSTRAND-274",
+  "title": "Liten utkikkshytte på hvit mur",
+  "facts": [
+    "Smal, mørk hytte på høy hvit mur, med vindusrekke i gavlen mot fjorden",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115466, 115446)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Mørkebrun over hvit mur, lyst tak",
+  "address": "Hans Heyerdahls vei 40",
+  "property": "2/879",
+  "buildings": [
+    {
+      "box": [108.4, -3209.4, 0.1, 8.8, 5, 2.4, 4],
+      "shape": "gable",
+      "wall": "#4a2a28",
+      "roof": "#c6c8c4",
+      "parts": { "plinth": 2, "plinthColour": "#ece8dd", "chimneys": [] },
+      "walls": {
+        "g1": [
+          ["F", 0.25, 1.1, 1, 1.1],
+          ["F", 0.5, 1.1, 1, 1.1],
+          ["F", 0.75, 1.1, 1, 1.1],
+          ["K", 0.5, -1.1, 0.8, 0.6]
+        ],
+        "l1": [["F", 0.3, 1, 1.1, 1.1], ["F", 0.7, 1, 1.1, 1.1]],
+        "l-1": [["F", 0.5, 1, 1.1, 1.1]],
+        "g-1": [["D", 0.5, 0.1]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 102, -3215, 7],
+      ["broadleaf", 101, -3206, 7],
+      ["broadleaf", 115, -3202, 6],
+      ["broadleaf", 118, -3212, 6],
+      ["broadleaf", 110, -3218, 7],
+      ["birch", 121, -3205, 9]
+    ]
+  }
+}
