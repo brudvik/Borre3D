@@ -3,6 +3,7 @@
  */
 import { paint } from '../core/materials.js';
 import { addFeature } from './wall-features.js';
+import { roofInset } from './wall-geometry.js';
 import { addWingSlope } from './wings.js';
 
 /** How far the flat or leaning roof of a dormer reaches outside its walls, in metres. */
@@ -18,7 +19,7 @@ const DORMER_OVERHANG = 0.2;
  *   `back` for the side without the photo
  */
 export function addDormer(house, dormer) {
-  const { build, length, halfWidth, eaves, slope, wallMat, boards } = house,
+  const { build, length, halfWidth, wallMat, boards } = house,
     { at: middle, width, sill, eave, ridge, shape = 'gable', face = 'l' } = dormer,
     isEnd = face == 'g',
     roofMat = dormer.roofColour ? paint(dormer.roofColour, { side: 2 }) : house.roofMat,
@@ -26,7 +27,7 @@ export function addDormer(house, dormer) {
     side = dormer.back ? -seen : seen,
     half = width / 2,
     // the distance from the wall of the house in to where the roof has reached a height
-    behind = (Y) => -Math.min(halfWidth, Math.max(0, (Y - eaves) / slope)),
+    behind = (Y) => -roofInset(house, Y),
     out = behind(sill),
     // a point of the dormer: to the right of its middle, up, and in front of the wall of the house
     at = (a, Y, o) =>

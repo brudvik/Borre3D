@@ -4,6 +4,7 @@
   "facts": ["Hvit villa med blågrått, brutt skifertak, fire arker og åpen veranda mot sør"],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002630, 002656)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115460, 115473)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115474)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
@@ -15,10 +16,10 @@
   "property": "112/54",
   "buildings": [
     {
-      "box": [443.6, -3902, -1.32, 10.6, 10, 2.9, 7.6],
+      "box": [443.6, -3902, -1.32, 10.6, 10, 2.9, 8],
       "shape": "hip",
       "wall": "white",
-      "roof": "#5c6265",
+      "roof": "#676d70",
       "isOld": true,
       "parts": {
         "plinth": 1.3,
@@ -27,43 +28,53 @@
         "dormers": [
           {
             "at": -2.4,
-            "width": 1.9,
+            "width": 1.6,
             "sill": 3.6,
-            "eave": 5.1,
-            "ridge": 6.1,
-            "shape": "gable",
+            "eave": 5,
+            "ridge": 5.35,
+            "shape": "lean",
             "back": true,
-            "features": [["F", 0.5, 3.8, 1.1, 1.2]]
-          },
-          {
-            "at": 2.4,
-            "width": 1.9,
-            "sill": 3.6,
-            "eave": 5.1,
-            "ridge": 6.1,
-            "shape": "gable",
-            "back": true,
-            "features": [["F", 0.5, 3.8, 1.1, 1.2]]
+            "features": [["F", 0.5, 3.7, 1.1, 1.2, "#d9a596"]]
           },
           {
             "at": -2.4,
-            "width": 1.9,
+            "width": 1.6,
             "sill": 3.6,
-            "eave": 5.1,
-            "ridge": 6.1,
-            "shape": "gable",
+            "eave": 5,
+            "ridge": 5.35,
+            "shape": "lean",
             "back": false,
-            "features": [["F", 0.5, 3.8, 1.1, 1.2]]
+            "features": [["F", 0.5, 3.7, 1.1, 1.2, "#d9a596"]]
           },
           {
             "at": 2.4,
-            "width": 1.9,
+            "width": 1.6,
             "sill": 3.6,
-            "eave": 5.1,
-            "ridge": 6.1,
-            "shape": "gable",
+            "eave": 5,
+            "ridge": 5.35,
+            "shape": "lean",
+            "back": true,
+            "features": [["F", 0.5, 3.7, 1.1, 1.2, "#d9a596"]]
+          },
+          {
+            "at": 2.4,
+            "width": 1.6,
+            "sill": 3.6,
+            "eave": 5,
+            "ridge": 5.35,
+            "shape": "lean",
             "back": false,
-            "features": [["F", 0.5, 3.8, 1.1, 1.2]]
+            "features": [["F", 0.5, 3.7, 1.1, 1.2, "#d9a596"]]
+          },
+          {
+            "at": 0,
+            "width": 4.8,
+            "sill": 3.1,
+            "eave": 5.05,
+            "ridge": 5.38,
+            "shape": "lean",
+            "face": "g",
+            "features": [["F", 0.5, 3.15, 0.95, 1.85, "#b0563f"]]
           }
         ],
         "annexes": [
@@ -76,26 +87,35 @@
             "low": 2.4,
             "roof": "lean",
             "wall": "white",
-            "features": [["O", 0.5, 0.3, 3.6, 1.9]]
+            "features": [["O", 0.5, 0.3, 3.6, 1.9]],
+            "roofColour": "#676d70"
           }
-        ]
+        ],
+        "knee": [1.15, 5.4]
       },
       "walls": {
-        "l-1": [["F", 0.3, 1, 1.2, 1.4], ["F", 0.68, 1, 1.2, 1.4]],
-        "l1": [["T", 0.25, 1, 1.1, 1.4], ["T", 0.75, 1, 1.1, 1.4], ["D", 0.5, 0.2]],
-        "g-1": [["T", 0.3, 1, 1.1, 1.4], ["T", 0.7, 1, 1.1, 1.4]]
+        "l-1": [["F", 0.3, 1, 1.2, 1.4, "#b0563f"], ["F", 0.68, 1, 1.2, 1.4, "#b0563f"]],
+        "l1": [["T", 0.25, 1, 1.1, 1.4, "#b0563f"], ["T", 0.75, 1, 1.1, 1.4, "#b0563f"], ["D", 0.5, 0.2]],
+        "g-1": [["T", 0.3, 1, 1.1, 1.4, "#b0563f"], ["T", 0.7, 1, 1.1, 1.4, "#b0563f"]]
       }
     }
   ],
   "garden": {
-    "flagpoles": [[437, -3911, 10]],
+    "flagpoles": [[455, -3911.5, 12]],
     "trees": [
       ["fruit", 434, -3904, 4],
-      ["fruit", 452, -3909, 4],
-      ["fruit", 453, -3897, 4],
-      ["fruit", 440, -3913, 4],
       ["broadleaf", 436, -3893, 5],
-      ["fruit", 430, -3910, 4]
+      ["fruit", 430, -3910, 4],
+      ["broadleaf", 441, -3913.5, 3.6],
+      ["broadleaf", 459, -3899, 2.6],
+      ["broadleaf", 457, -3906, 2.6]
+    ],
+    "clear": [[[440, -3914], [456, -3916], [462, -3900], [455, -3892], [449, -3893]]],
+    "bushes": [
+      ["bush", 452.4, -3908.4, 2.4],
+      ["bush", 453.6, -3903, 1.6],
+      ["bush", 455, -3899.5, 1.5],
+      ["bush", 453.4, -3896, 1.4]
     ]
   }
 }

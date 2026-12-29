@@ -21,6 +21,20 @@ export function heightAt(house, across) {
 }
 
 /**
+ * How far in from the wall the roof has reached a height.
+ *
+ * @param {Object} house - measurements and materials of the house
+ * @param {number} height - above the ground floor
+ */
+export function roofInset({ halfWidth, eaves, slope, knee }, height) {
+  const up = Math.max(0, height - eaves);
+  if (!knee) return Math.min(halfWidth, up / slope);
+  const [inset, top] = knee;
+  if (height <= top) return (up * inset) / (top - eaves);
+  return Math.min(halfWidth, inset + (height - top) / slope);
+}
+
+/**
  * Puts a box on a wall of the house.
  *
  * @param {Object} house - measurements and materials of the house

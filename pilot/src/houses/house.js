@@ -5,6 +5,7 @@ import { createBuilder } from '../core/builder.js';
 import { linearColour, paint } from '../core/materials.js';
 import { addAnnex, addChimneys } from './annexes.js';
 import { addGableHood, addRidgeBelfry } from './belfries.js';
+import { addBrokenRoof, brokenProfile } from './broken-roofs.js';
 import { addDormer } from './dormers.js';
 import { assumedFeatures } from './assumed-features.js';
 import { cutProfile } from './half-hips.js';
@@ -67,7 +68,11 @@ function describe(record, parts, drawn) {
     halfWidth,
     eaves,
     ridge,
-    slope: (ridge - eaves) / (isLean ? width : halfWidth),
+    // of a broken roof, the slope above the knee
+    slope: parts.knee
+      ? (ridge - parts.knee[1]) / (halfWidth - parts.knee[0])
+      : (ridge - eaves) / (isLean ? width : halfWidth),
+    knee: parts.knee,
     overhang: isOutbuilding ? 0.35 : 0.5,
     deep: parts.deep ?? 1.4,
     plinth: parts.plinth ?? (isOutbuilding ? 0.08 : isOld ? 0.25 : 0.38),
@@ -82,7 +87,9 @@ function describe(record, parts, drawn) {
     photoSide: -record.photoSide,
     gableSide: record.photoGable,
     // cross section of the gable: [distance from the middle, height]
-    profile: [[halfWidth, isLean ? ridge : eaves], ...(isLean ? [] : [[0, ridge]]), [-halfWidth, eaves]],
+    profile: parts.knee
+      ? brokenProfile(parts.knee, halfWidth, eaves, ridge)
+      : [[halfWidth, isLean ? ridge : eaves], ...(isLean ? [] : [[0, ridge]]), [-halfWidth, eaves]],
     wallMat,
     roofMat: paint(ROOF_COLOURS[record.roof] ?? record.roof, { kind: 3, side: 2 }),
     // on a slope, the boards of a shed go down to the ground
@@ -131,7 +138,7 @@ function buildHouseWalls(house, gableColour) {
       [-length / 2, heightAt(house, s * halfWidth), s * halfWidth],
     );
   const top = isHipped
-    ? [profile[0], profile[2]]
+    ? [profile[0], profile.at(-1)]
     : house.halfHip
       ? cutProfile(house.halfHip, profile, house.overhang)
       : profile;
@@ -189,6 +196,7 @@ function addTrim(house) {
     !isHipped &&
     !house.isLean &&
     !house.halfHip &&
+    !house.knee &&
     ridge - eaves > 2.3 &&
     !/stor|langhus|hjorne|graatt/.test(name)
   )
@@ -235,7 +243,8 @@ export function buildHouse(record, parts = PARTS[record.name] || {}, drawn = FAC
   const wings = parts.wings ?? (record.dormers || []),
     openings = (side) => openingsInEaves(house, { ...parts, wings }, side);
   buildHouseWalls(house, parts.gableColour);
-  if (isHipped) addHippedRoof(house);
+  if (house.knee) addBrokenRoof(house, openings);
+  else if (isHipped) addHippedRoof(house);
   else if (house.isLean) addLeanRoof(house);
   else addGabledRoof(house, openings);
   addTrim(house);

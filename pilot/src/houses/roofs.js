@@ -49,7 +49,7 @@ export function addHippedRoof({
  * @param {number} end - half the length of the line
  * @param {Array<{from: number, to: number}>} openings - gaps in the line
  */
-function spansBetween(end, openings) {
+export function spansBetween(end, openings) {
   const spans = [];
   let start = -end;
   for (const { from, to } of [...openings].sort((a, b) => a.from - b.from)) {

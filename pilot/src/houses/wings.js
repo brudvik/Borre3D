@@ -3,6 +3,7 @@
  */
 import { addHalfHip, cutProfile, halfHipCut } from './half-hips.js';
 import { addFeature } from './wall-features.js';
+import { roofInset } from './wall-geometry.js';
 
 /** How far the roof of a wing reaches outside its walls, to the sides and in front, in metres. */
 const SIDE_OVERHANG = 0.35,
@@ -61,7 +62,7 @@ export function openingsInEaves(house, { wings = [], raised = [] }, side) {
  * @param {Object} wing - from house-parts.json
  */
 export function addWing(house, wing) {
-  const { build, halfWidth, eaves, slope, wallMat, roofMat, boards, plinth, plinthMat } = house,
+  const { build, halfWidth, eaves, wallMat, roofMat, boards, plinth, plinthMat } = house,
     side = sideOf(house, wing),
     out = wing.out ?? 0.015,
     half = (wing.to - wing.from) / 2,
@@ -70,7 +71,7 @@ export function addWing(house, wing) {
     // a point of the wing: to the right of its middle, up, and in front of the wall of the house
     at = (a, Y, o) => [side * (middle + a), Y, side * (halfWidth + o)],
     // where the roof of the house has reached this height, behind its wall
-    behind = (Y) => -Math.min(halfWidth, Math.max(0, (Y - eaves) / slope) + (Y > eaves ? 0.1 : 0)),
+    behind = (Y) => -Math.min(halfWidth, roofInset(house, Y) + (Y > eaves ? 0.1 : 0)),
     outline = slopeOf(wing, half);
   const front = isHip
     ? [at(-half, wing.eave, out), at(half, wing.eave, out)]
