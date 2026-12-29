@@ -114,7 +114,7 @@ function buildLiftingFrame(parts) {
  */
 function buildScrapHeap(parts) {
   const random = createRandom(196307);
-  const heap = createBuilder(421.8, -3600.6, groundHeight(421.8, -3600.6), 0.3, parts);
+  const heap = createBuilder(425.2, -3600.2, groundHeight(425.2, -3600.2), 0.3, parts);
   for (let i = 0; i < 34; i++) {
     const [X, Z] = [(random() - 0.5) * 3.4, (random() - 0.5) * 2.8];
     const up = 0.42 * random() * (1 - Math.abs(X) / 2.4);
@@ -122,7 +122,7 @@ function buildScrapHeap(parts) {
     const turn = (random() < 0.7 ? 0 : 1.4) + (random() - 0.5) * 0.7;
     heap.box(...size, SCRAP[i % SCRAP.length], X, up, Z, 0, turn, (random() - 0.5) * 0.2);
   }
-  heap.obstruct(0, 0, 2.3, 1.7);
+  heap.obstruct(0, 0, 2.1, 1.5);
   for (const [x, y, long, turn] of [
     [437, -3608.7, 3.4, 0.45],
     [435.2, -3604.6, 3.2, 0.2],
