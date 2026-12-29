@@ -1,15 +1,19 @@
 {
   "id": "AASGAARDSTRAND-202",
-  "title": "Lysegult nytt hus med takopplett",
-  "facts": ["Nybygd lysegult hus i 1960, med jordhauger og plankestabler rundt"],
+  "title": "Lysegult hus med takopplett og uthus i to høyder",
+  "facts": [
+    "Lysegult hus med takopplett mot øst, bygd like før 1960",
+    "I 1963 var det kommet et uthus i to høyder på nordsiden, gult over og hvitt under"
+  ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002669, 002658)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115474, 115461, 115462)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
   ],
-  "missing": ["Veggene mot vest og nord"],
+  "missing": ["Veggene mot vest og nord", "Uthusets vegger mot nord og vest"],
   "basis": "photo",
-  "colours": "Lysegult med lyst tak",
+  "colours": "Lysegult med lyst tak. Uthuset har blågrått tak",
   "address": "Bakkeåsveien 4",
   "property": "119/87",
   "buildings": [
@@ -27,8 +31,8 @@
       "walls": {
         "l1": [
           ["F", 0.26, 4, 1.3, 1.2],
-          ["F", 0.26, 1.1, 1.8, 1.3],
-          ["F", 0.72, 1.1, 1.6, 1.3],
+          ["Y", 0.26, 1.1, 1.1, 1.2, "#d5d6c6"],
+          ["F", 0.72, 1.1, 1.1, 1.3],
           ["K", 0.28, -0.4, 0.6, 0.3],
           ["K", 0.72, -0.4, 0.6, 0.3]
         ],
@@ -36,8 +40,26 @@
         "g-1": [["F", 0.3, 1.1, 1.1, 1.1], ["F", 0.7, 1.1, 1.1, 1.1], ["F", 0.5, 4.1, 1.1, 1.1]],
         "l-1": [["D", 0.5, 0.2], ["F", 0.2, 1.1, 1.1, 1.1], ["F", 0.8, 1.1, 1.1, 1.1]]
       }
+    },
+    {
+      "box": [207, -3951.8, 1.55, 4.8, 6, 2.5, 4],
+      "shape": "gable",
+      "wall": "#ece3b4",
+      "roof": "#8f9ca4",
+      "isOutbuilding": true,
+      "from": "1963-07-20",
+      "parts": { "plinth": 2.3, "plinthColour": "#ece9e0" },
+      "walls": {
+        "l1": [["K", 0.5, -1.1, 1.3, 0.4], ["k", 0.42, 1.5, 0.35, 0.35], ["k", 0.55, 1.5, 0.35, 0.35]],
+        "g1": [],
+        "g-1": [["D", 0.3, 0.05]]
+      }
     }
   ],
-  "garden": { "hedges": [[[[222, -3944], [221.6, -3966], [220.8, -3984]], 1.8, 1]] },
+  "garden": {
+    "hedges": [[[[222, -3944], [221.6, -3966], [220.8, -3984]], 1.8, 1]],
+    "clear": [[[196, -3979], [234, -3982], [234, -3950], [221, -3941], [199, -3943]]],
+    "trees": [["broadleaf", 203, -3978, 3.6], ["fruit", 216, -3975, 3.2]]
+  },
   "replaces": [[204.8, -3951.4]]
 }
