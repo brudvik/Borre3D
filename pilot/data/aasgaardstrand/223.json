@@ -1,16 +1,20 @@
 {
   "id": "AASGAARDSTRAND-223",
   "title": "Lavt hvitt hus tett inntil Stangs gate",
-  "facts": ["Gammelt, lavt hus med hvitt gjerde mot gata og frukthage bak", "I 1963 har det fått blåsvart tak"],
+  "facts": [
+    "Gammelt, lavt hus med hvitt gjerde mot gata og frukthage bak",
+    "Taket er blåsvart i 1963. I 1960 var det rødbrunt",
+    "Et lite, rødt hus med hvit pipe står i hagen"
+  ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002658)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115475)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
   ],
-  "missing": ["Veggene mot vest og nord"],
+  "missing": ["Veggene mot vest og nord", "Bare taket på det røde huset er synlig fra lufta"],
   "basis": "photo",
-  "colours": "Hvitt med rødbrunt tegltak (blåsvart fra 1963)",
+  "colours": "Hvitt med blåsvart tak. Rødt hus i hagen",
   "address": "Stangs gate 17",
   "property": "119/92",
   "buildings": [
@@ -18,19 +22,29 @@
       "box": [427.2, -4031.8, -1.5, 12, 7, 2.6, 4.7],
       "shape": "gable",
       "wall": "white",
-      "roof": "#62453b",
+      "roof": "#33333c",
       "isOld": true,
-      "parts": { "plinth": 0.4, "chimneys": [[-0.6, 0, "white"]] },
+      "parts": { "plinth": 0.4, "chimneys": [] },
       "walls": {
-        "l-1": [["T", 0.16, 1, 1, 1.2], ["T", 0.42, 1, 1, 1.2], ["T", 0.7, 1, 1, 1.2], ["D", 0.88, 0.1]],
+        "l-1": [["T", 0.2, 1, 1, 1.2], ["T", 0.54, 1, 1, 1.2], ["T", 0.86, 1, 1, 1.2]],
         "g1": [["T", 0.5, 1, 1, 1.2]],
         "g-1": [["T", 0.5, 1, 1, 1.2]],
         "l1": [["T", 0.3, 1, 1, 1.2], ["T", 0.7, 1, 1, 1.2]]
       }
+    },
+    {
+      "box": [416, -4027.6, 0, 7, 5.6, 2.4, 4.6],
+      "shape": "gable",
+      "wall": "#8c4238",
+      "roof": "#3a3540",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.2, "trim": "#e6e2d8", "chimneys": [[2, -0.8, "white"]] },
+      "walls": { "l-1": [["D", 0.4, 0.05], ["F", 0.72, 1, 1, 1]], "g1": [["F", 0.5, 1, 1, 1]] }
     }
   ],
   "garden": {
-    "fences": [[[[424, -4040.4], [424.6, -4048]], "boards", 1]],
+    "fences": [[[[432, -4026], [432.5, -4038], [430.4, -4046.6], [424.6, -4048.2]], "boards", 1]],
     "trees": [
       ["broadleaf", 417, -4041, 6],
       ["broadleaf", 410, -4037, 7],
