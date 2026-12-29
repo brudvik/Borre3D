@@ -12,7 +12,9 @@ export const QUAY_HEIGHT = 1.95;
 
 /**
  * The berths. `tip` is where the ship meets the ramp, and `out` the direction from the ramp out over the water in
- * radians. The ferry never turned: the end with the bridge was at the ramp in Horten, and the other end in Moss.
+ * radians. The end with the bridge is at the ramp in Horten, as in a photo from 1964, and the other end in Moss, as in
+ * a postcard from the 1950s. So the ferry did not turn on the way. A film from Moss seems to show her the other way
+ * round, so now and then she may have.
  */
 export const BERTHS = [
   { name: 'Horten', tip: [1893, 3300.6], out: -0.454 },

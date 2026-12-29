@@ -1152,15 +1152,18 @@
       "title": "Bastøferga (MF Bastø I)",
       "facts": [
         "A/S Alpha drev ferga mellom Horten og Moss. Våren 1960 var det tolv avganger fra hver side om dagen, den første fra Moss klokka 6.50 og den siste klokka 21.10.",
-        "Bastø I var ny i 1956, 64,2 meter lang og 13,3 meter bred. Skrog, skorsteiner og master er målt i bilder fra 1964 og 1965. Bilene kjørte om bord i den ene enden og i land i den andre, så ferga snudde aldri.",
+        "Bastø I var ny i 1956, 64,2 meter lang og 13,3 meter bred. Skrog, skorsteiner og master er målt i bilder fra 1964 og 1965. Bilene kjørte om bord i den ene enden og i land i den andre. Brua ligger mot land i Horten og mot sjøen i Moss, som på bilder fra tida. I en film fra Moss ser det ut til at ferga ligger den andre veien, så det kan hende at hun ble snudd av og til.",
+        "I Moss gikk passasjerene i land over en plattform med to trapper, foran et brunt ventehus. Tårnene ved rampa var hvite øverst og svarte nederst. Teksten på dem er gjettet.",
         "Den mindre Bastø II seiler også her. Overfarten tar 28 minutter i modellen. Om natta går det ekstraturer som ikke sto i rutetabellen, så du slipper å vente til morgenen."
       ],
       "sources": [
         "Annonse fra A/S Alpha i Moss Avis 19. april 1960, s. 6",
         "Foto: Normann, Nasjonalbiblioteket (1950, 1964, 1965)",
+        "Postkort «79 B 27. Moss» (Harstad, 1950-årene), Nasjonalbiblioteket",
+        "Filmen «Med Mossekråka på Mossebesøk» (1950-årene), Østfoldmuseene. Brukt bare til å se på",
         "Flyfoto av Horten havn 1954 og Moss havn 1960: ©norgeibilder.no"
       ],
-      "missing": ["Bilder fra salongene og bildekket", "Hvilken ferge som tok hvilken avgang", "Når bilfilene i Horten ble malt opp"],
+      "missing": ["Hva som sto på tårnene ved rampa i Moss", "Bilder fra salongene og bildekket", "Hvilken ferge som tok hvilken avgang", "Når bilfilene i Horten ble malt opp"],
       "basis": "drawn",
       "boxes": [{"box": [1922, 3286.5, -0.454, 64.2, 13.3, null, 11.4]}]
     },

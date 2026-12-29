@@ -78,6 +78,22 @@ export default async function ({ pilot, wait, check }) {
   await holdUntil('w', () => state.y > 4722, 9);
   check('and into the town', state.y > 4720 && Math.abs(state.eyeHeight - 3.65) < 0.6, where());
 
+  // down the stairs beside the waiting house, over the platform
+  ferry.stand(0, -2.2, -5.7, 8.2);
+  state.yaw = ship.group.rotation.y;
+  await until(() => state.eyeHeight > 10, 5);
+  check(
+    'one steps out on the platform',
+    await holdUntil('w', () => !state.passenger && state.x > 11434.1, 6),
+    where(),
+  );
+  face(1);
+  await holdUntil('w', () => state.y < 4673, 6);
+  check('which is high above the quay', Math.abs(state.eyeHeight - 10.25) < 0.4, where());
+  state.yaw = Math.atan2(-6.4, 4.5) - Math.PI / 2;
+  await holdUntil('w', () => state.y < 4664.5, 9);
+  check('and walks down to the quay', state.y < 4665 && Math.abs(state.eyeHeight - 3.65) < 0.3, where());
+
   // she lies in Moss now, and is brought to Horten for those who look her up
   pilot.goToHouse(pilot.houses.find(({ name }) => name == 'ferga'));
   await wait(300);

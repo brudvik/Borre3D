@@ -1,8 +1,8 @@
 /**
  * @file What stands around the ramp: guide towers with a lamp, dolphins, and the stairs up to the passenger deck.
  *
- * The parts follow a photo of the berth in Horten in 1950 (Normann, National Library) and the aerial photos of
- * Horten in 1954 and Moss in 1960. That both places had the same ramp is assumed.
+ * The parts follow a photo of the berth in Horten in 1950 (Normann, National Library) and the aerial photo of 1954.
+ * Moss has its own towers and stairs in moss-berth.js. That both places had the same ramp is assumed.
  */
 import { createBuilder } from '../core/builder.js';
 import { signTexture } from '../core/building-parts.js';
@@ -30,22 +30,23 @@ export const GANGWAY = { out: 29.9, side: 9.3, half: 0.85, long: 9.6 };
 export const BERTH_LAMPS = 'fergekai';
 
 /** White paint of railings and stairs. */
-const STAIR_WHITE = paint('#dcdad0', { roughness: 0.7 });
+export const STAIR_WHITE = paint('#dcdad0', { roughness: 0.7 });
 
 /**
- * Builds a railing of two pipes along X.
+ * Builds a railing of pipes along X.
  *
  * @param {Object} build - from createBuilder
  * @param {number[]} from - X, Y and Z of the foot at one end
  * @param {number[]} to - the other end
  * @param {THREE.Material} [material] - paint
+ * @param {number[]} [rows] - heights of the pipes above the floor
  */
-export function addPipeRailing(build, from, to, material = PIPE_RAIL) {
+export function addPipeRailing(build, from, to, material = PIPE_RAIL, rows = [0.52, 1]) {
   const [dx, dy, dz] = [0, 1, 2].map((i) => to[i] - from[i]);
   const flat = Math.hypot(dx, dz);
   const turn = Math.atan2(-dz, dx);
   const [long, rise] = [Math.hypot(flat, dy), Math.atan2(dy, flat)];
-  for (const up of [0.52, 1])
+  for (const up of rows)
     build.box(
       long,
       0.05,
@@ -61,7 +62,15 @@ export function addPipeRailing(build, from, to, material = PIPE_RAIL) {
   const posts = Math.max(1, Math.round(flat / 1.9));
   for (let i = 0; i <= posts; i++) {
     const u = i / posts;
-    build.box(0.055, 1.02, 0.055, material, from[0] + dx * u, from[1] + dy * u, from[2] + dz * u);
+    build.box(
+      0.055,
+      rows[rows.length - 1] + 0.02,
+      0.055,
+      material,
+      from[0] + dx * u,
+      from[1] + dy * u,
+      from[2] + dz * u,
+    );
   }
 }
 
@@ -189,15 +198,20 @@ function buildGangway(build, berth, quay) {
  *
  * @param {Object} berth - from BERTHS
  * @param {Map} parts - materials and geometries of the harbour
- * @param {string} text - on the sign on the guide tower
- * @param {number[][]} [beyond] - where the railing by the water goes on: metres out from the ship, and to the side
+ * @param {Object} looks - the `text` on the guide tower, where the railing by the water goes on `beyond` the ramp in
+ *   metres out from the ship and to the side, and `raiseTowers` and `raiseStairs` when the berth has its own
  */
-export function buildBerth(berth, parts, text, beyond) {
+export function buildBerth(berth, parts, { text, beyond, raiseTowers, raiseStairs }) {
   const { tip, out: angle, name } = berth;
   const quay = name == 'Horten' ? 1 : -1;
   const build = createBuilder(...tip, 0, angle, parts);
   buildRamp(build, berth, quay, beyond);
-  buildGuideTowers(build, text);
+  if (raiseTowers) raiseTowers(build);
+  else buildGuideTowers(build, text);
+  if (raiseStairs) {
+    raiseStairs(build, berth, parts);
+    return;
+  }
   buildGangway(build, berth, quay);
   for (const [out, side] of [
     [6.5, 7.6],

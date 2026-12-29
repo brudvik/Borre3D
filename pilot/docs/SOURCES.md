@@ -274,18 +274,19 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
 
 ## Ferry, and the harbours of Horten and Moss
 
-- Departures: advertisement of A/S Alpha, Moss Avis, 19 April 1960, p. 6. Which ship took which departure is worked out
-  from them. The crossings at night and the crossing time of 28 minutes are assumed.
+- Departures: advertisement of A/S Alpha, Moss Avis, 19 April 1960, p. 6. Assumed: which ship took which, the crossings
+  at night, and the crossing time of 28 minutes.
 - Bastø I: length and width from the register of ships, the rest measured in photos from 1964 and 1965 (Normann, National
-  Library of Norway). The rooms inside, their furniture and what hangs on the walls are assumed.
-- The ramp and the waiting room in Horten follow photos from 1950 and 1966, and the promenade a postcard from 1965
-  (Normann). Quays, piers and sheds were measured in the aerial photo of 14 June 1954 (©norgeibilder.no). The colours of
-  most sheds are assumed, and so is that the lanes were painted in 1960.
-- Moss: the quay, the pier, the breakwater and the houses beside them were measured in the aerial photo of 1960
-  (©norgeibilder.no). The ramp is assumed to be like the one in Horten. The canopy, the crane and all colours are assumed.
-- The rest of Moss, and Jeløya: houses on today's map (©OpenStreetMap contributors, ODbL) that can be seen in the aerial
-  photos of 1960, or of 1955 west on Jeløya. Heights and colours are assumed. Houses that are gone are missing. The
-  terrain is Kartverket's 20 m model (CC BY 4.0).
+  Library). Everything inside is assumed.
+- Horten: ramp and waiting room as in photos from 1950 and 1966, the promenade as in a postcard from 1965 (Normann), and
+  the rest from the aerial photo of 14 June 1954 (©norgeibilder.no). Most colours and the painted lanes are assumed.
+- Moss: measured in the aerial photo of 1960 (©norgeibilder.no). Stairs, towers, waiting house and posts look as in the
+  film "Med Mossekråka på Mossebesøk" (1950s, Østfoldmuseene, youtube.com/watch?v=tc4Tf0eCnJw, 8:07), used only to look
+  at. The pavilion follows a photo from the 1940s (National Library, NB_HS_47_01566), and the warehouse, the breakwater
+  light and which way Bastø I lay the postcard "79 B 27. Moss" (Harstad, 1950s). Assumed: ramp, crane, kiosk, the
+  words on the towers, and the colours of pavilion and warehouse.
+- The rest of Moss, and Jeløya: houses on today's map (©OpenStreetMap contributors, ODbL) seen in aerial photos of 1955
+  and 1960, with assumed heights and colours. Those that are gone are missing. Terrain: Kartverket, 20 m (CC BY 4.0).
 
 ## Assumed life and wear
 

@@ -122,6 +122,7 @@ export function createBuilder(x, y, z, angle, shared) {
   };
   const cos = Math.cos(angle),
     sin = Math.sin(angle),
-    obstruct = (X, Z, l, b) => obstacles.push([x + cos * X + sin * Z, y + sin * X - cos * Z, angle, l, b]);
+    obstruct = (X, Z, l, b, ...heights) =>
+      obstacles.push([x + cos * X + sin * Z, y + sin * X - cos * Z, angle, l, b, ...heights]);
   return { add, box, face, window: windowPane, gableRoof, bargeboards, finish, obstruct };
 }

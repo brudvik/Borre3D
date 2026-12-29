@@ -1,17 +1,27 @@
 /**
- * @file The ferry quay in Moss, beside the canal: quay fronts, the ramp, the ticket house, a pavilion with a canopy,
- * the long pier with a crane, the breakwater, and parked cars.
+ * @file The ferry quay in Moss, beside the canal: quay fronts, the ramp, the long pier with a crane, the breakwater,
+ * and parked cars.
  *
- * Places and sizes from the aerial photo of 1960. The canopy, the crane and all colours are assumed.
+ * Places and sizes from the aerial photo of 1960, and the light on the breakwater from a postcard of the harbour. The
+ * crane is assumed.
  */
 import { createBuilder } from '../core/builder.js';
-import { foundationStone, gables, signTexture, wallBox, whitePaint } from '../core/building-parts.js';
 import { lampGlobe } from '../core/indoor-light.js';
-import { paint, standardMaterial } from '../core/materials.js';
+import { paint } from '../core/materials.js';
 import { obstacles } from '../core/meshes.js';
+import { addFloor } from '../core/storeys.js';
 import { BERTHS, QUAY_HEIGHT } from './berths.js';
 import { VEHICLE_SIZE } from './lorry-model.js';
-import { QUAY_SIDE, QUAY_TOP, buildQuayEdge, buildTimberPier, placeBollard } from './quay-parts.js';
+import { FERRY_FRONT, buildFerryFront, buildMossStairs, buildMossTowers } from './moss-berth.js';
+import { buildMossHouses } from './moss-houses.js';
+import {
+  GREY_TIMBER,
+  QUAY_SIDE,
+  QUAY_TOP,
+  buildQuayEdge,
+  buildTimberPier,
+  placeBollard,
+} from './quay-parts.js';
 import { BERTH_LAMPS, buildBerth } from './ramp.js';
 
 /** The fronts of the quays, with the water on the left of each line. */
@@ -21,12 +31,11 @@ const MOSS_FRONTS = [
     [11420.8, 4719.5],
     [11420.6, 4829],
   ],
-  // from the end of the pier, north along the west side, and past the ferry to the ramp
+  // from the end of the pier to the ferry
   [
     [11479.5, 4587],
     [11448, 4602.5],
     [11433.2, 4610.6],
-    [11433, 4703],
   ],
   [
     [11496.5, 4384],
@@ -57,6 +66,26 @@ const MOSS_BOLLARDS = [
   [11502, 4440],
 ];
 
+/** The concrete arm west of the ramp, corner by corner. */
+const GUIDE_ARM = [
+  [11420.2, 4709],
+  [11419.2, 4706.8],
+  [11418.9, 4702.4],
+  [11420.4, 4702.3],
+  [11422.2, 4705.4],
+  [11422.2, 4709],
+];
+
+/** The concrete between the ramp and the pavilion. */
+const PAVED_CORNER = [
+  [11428.9, 4716.5],
+  [11428.9, 4708.3],
+  [11431.4, 4706.2],
+  [11433.1, 4702.9],
+  [11434.8, 4702.9],
+  [11434.8, 4716.5],
+];
+
 /** Cars that stand on the open quay, in the places where cars stood when the aerial photo was taken. */
 export const PARKED_IN_MOSS = [
   [11479.6, 4623, 1.5, 'car', '#2f3b45'],
@@ -66,107 +95,12 @@ export const PARKED_IN_MOSS = [
   [11467.4, 4687.6, 1.55, 'car', '#1f2326'],
   [11426.6, 4756, 1.57, 'boot', '#53636a'],
   [11426.4, 4764, 1.57, 'car', '#c9c3ae'],
-  [11486.6, 4688.4, 1.5, 'van', '#7d8a7a'],
+  [11486.6, 4687.2, 1.5, 'van', '#7d8a7a'],
 ].map(([x, y, angle, type, colour]) => ({
   type,
   colour,
   pose: { x, y, z: QUAY_HEIGHT - 0.06, angle, tilt: 0 },
 }));
-
-/**
- * A house of boards with a gable roof.
- *
- * @param {Object} build - from createBuilder, with X along the house
- * @param {number[]} half - half length and width
- * @param {number[]} heights - eaves and ridge
- * @param {THREE.Material} wall - paint
- */
-function raiseHouse(build, [a, b], [eaves, ridge], wall) {
-  build.box(2 * a + 0.16, 0.5, 2 * b + 0.16, foundationStone, 0, -0.3, 0);
-  wallBox(build, wall, -a, a, -b, b, eaves);
-  gables(build, wall, -a, a, b, eaves, ridge);
-  build.gableRoof(paint('#5f5c58', { kind: 3, side: 2 }), -a, a, 0, b, eaves, ridge, 0.4, 0.4);
-  for (const X of [-a - 0.37, a + 0.37]) build.bargeboards(whitePaint, X, 0, b, eaves, ridge, 0.4);
-  build.obstruct(0, 0, a + 0.3, b + 0.3);
-}
-
-/**
- * The house where tickets were sold, beside the stairs to the ship, with a low wing.
- *
- * @param {Map} parts - materials and geometries of the harbour
- */
-function buildTicketHouse(parts) {
-  const build = createBuilder(11438.4, 4679, QUAY_HEIGHT, 1.555, parts);
-  const [a, b] = [5.9, 3.4];
-  const wall = paint('#d8d2bd', { kind: 2, side: 2 });
-  raiseHouse(build, [a, b], [2.9, 4.5], wall);
-  for (const at of [-4, -1.6, 3.6]) build.window('l', at, 1, 2.2, 1.2, b, { columns: 2 });
-  for (const at of [-4, 0.2, 3.6]) build.window('l', at, 1, 2.2, 1.2, -b, { columns: 2 });
-  build.window('g', 0, 1, 2.2, 1.2, -a, { columns: 2 });
-  build.box(1, 2.05, 0.08, paint('#5b3a28', { kind: 1 }), 1.2, 0.2, b + 0.02);
-  const sign = standardMaterial({
-    map: signTexture(
-      'FERGEN MOSS – HORTEN',
-      '#1f3d63',
-      '#f2eee0',
-      1024,
-      128,
-      '600 76px Arial,sans-serif',
-      '#f2eee0',
-    ),
-  });
-  sign.userData.isGlass = 1;
-  build.box(4.6, 0.6, 0.06, whitePaint, -1.4, 2.32, b + 0.03);
-  build.add(new THREE.PlaneGeometry(4.5, 0.5), sign, -1.4, 2.62, b + 0.075);
-  const wing = createBuilder(11445, 4678.6, QUAY_HEIGHT, 1.555, parts);
-  wallBox(wing, wall, -2.4, 2.4, -3.1, 3.1, 2.5);
-  wing.box(5.2, 0.16, 6.6, paint('#4d4a47', { kind: 5 }), 0, 2.5, 0, 0.04);
-  wing.window('g', 0, 1, 2, 1.2, 2.4, { columns: 2 });
-  wing.window('g', 0, 1, 2, 1.2, -2.4, { columns: 2 });
-  wing.obstruct(0, 0, 2.6, 3.3);
-}
-
-/**
- * The pavilion beside the ramp: a flat roof with round ends on posts, over a small kiosk.
- *
- * @param {Map} parts - materials and geometries of the harbour
- */
-function buildPavilion(parts) {
-  const build = createBuilder(11438.2, 4710.5, QUAY_HEIGHT, 1.555, parts);
-  const [half, round] = [4.6, 3.3];
-  const outline = (grow) => {
-    const shape = new THREE.Shape();
-    shape.absarc(half, 0, round + grow, -Math.PI / 2, Math.PI / 2, false);
-    shape.absarc(-half, 0, round + grow, Math.PI / 2, (3 * Math.PI) / 2, false);
-    return shape;
-  };
-  const slab = (grow, thick, material, Y) =>
-    build.add(
-      new THREE.ExtrudeGeometry(outline(grow), { depth: thick, bevelEnabled: false, curveSegments: 14 }),
-      material,
-      0,
-      Y,
-      0,
-      -Math.PI / 2,
-    );
-  slab(0.2, 0.18, QUAY_TOP, -0.03);
-  slab(0, 0.1, paint('#6d6a65', { kind: 5 }), 3.24);
-  slab(0.12, 0.26, whitePaint, 3);
-  for (const X of [-half, 0, half])
-    for (const Z of [-2.3, 2.3])
-      build.add(
-        new THREE.CylinderGeometry(0.09, 0.09, 2.9, 12),
-        paint('#8a9490', { roughness: 0.5 }),
-        X,
-        1.57,
-        Z,
-      );
-  build.box(4.4, 2.8, 2.6, paint('#c8ad78', { kind: 5 }), 0, 0.14, 0);
-  for (const Z of [-1.31, 1.31]) build.box(3.4, 1.2, 0.05, paint('#3a4a52', { roughness: 0.2 }), 0, 1.2, Z);
-  for (const X of [-3.4, 3.4])
-    build.add(new THREE.SphereGeometry(0.13, 12, 9), lampGlobe(BERTH_LAMPS), X, 2.86, 0);
-  build.obstruct(0, 0, 2.4, 1.5);
-}
 
 /**
  * A harbour crane that turns on a portal of steel.
@@ -229,17 +163,48 @@ function buildBreakwaters(parts) {
   wall.box(4, 0.16, 3.1, paint('#4d4a47'), -81, QUAY_HEIGHT + 2.3, -2.6, 0.08);
   buildTimberPier({ at: [11455.6, 4353], angle: 1.476, half: [35, 2.3] }, parts);
   buildTimberPier({ at: [11457.6, 4319.6], angle: 0.02, half: [7.6, 2.6] }, parts);
-  const white = paint('#e6e2d6', { roughness: 0.6 });
-  for (const [x, y, colour] of [
-    [11374.4, 4553.5, '#2f6b45'],
-    [11453.6, 4319.6, '#9a2f28'],
+  const white = paint('#e6e2d6', { kind: 1 });
+  // a small white tower with a pointed roof, and a round one
+  const tower = createBuilder(11374.4, 4553.5, QUAY_HEIGHT, 1.559, parts);
+  tower.box(2.1, 3.3, 2.1, white, 0, 0, 0);
+  tower.box(2.5, 0.12, 2.5, white, 0, 3.3, 0);
+  tower.add(new THREE.ConeGeometry(1.75, 1.15, 4), paint('#b9b7ae', { kind: 3 }), 0, 3.98, 0, 0, Math.PI / 4);
+  tower.box(0.07, 1.3, 0.07, white, 0, 4.4, 0);
+  tower.box(0.05, 0.75, 0.75, paint('#2f363b', { roughness: 0.2 }), -1.06, 2.1, 0);
+  tower.add(new THREE.SphereGeometry(0.2, 12, 10), lampGlobe(BERTH_LAMPS), -1.15, 2.48, 0);
+  tower.obstruct(0, 0, 1.35, 1.35);
+  const light = createBuilder(11453.6, 4319.6, QUAY_HEIGHT, 0, parts);
+  light.add(new THREE.CylinderGeometry(0.5, 0.75, 3.6, 16), white, 0, 1.8, 0);
+  light.add(new THREE.CylinderGeometry(0.68, 0.68, 0.12, 16), white, 0, 3.66, 0);
+  light.add(new THREE.CylinderGeometry(0.36, 0.36, 0.7, 14), lampGlobe(BERTH_LAMPS), 0, 4.05, 0);
+  light.add(new THREE.ConeGeometry(0.5, 0.4, 16), paint('#9a2f28'), 0, 4.6, 0);
+  light.obstruct(0, 0, 0.8, 0.8);
+}
+
+/**
+ * The concrete arm west of the ramp that leads the ship in, the paved corner east of it, and the two piles in the water
+ * west of the ship.
+ *
+ * @param {Map} parts - materials and geometries of the harbour
+ */
+function buildGuideArm(parts) {
+  const [x, y] = [11421, 4705];
+  const build = createBuilder(x, y, 0, 0, parts);
+  const cast = (outline, depth, top) => {
+    const shape = new THREE.Shape(outline.map((point) => new THREE.Vector2(point[0] - x, point[1] - y)));
+    const solid = new THREE.ExtrudeGeometry(shape, { depth, bevelEnabled: false });
+    build.add(solid, QUAY_TOP, 0, top - depth, 0, -Math.PI / 2);
+  };
+  cast(GUIDE_ARM, QUAY_HEIGHT + 2.6, QUAY_HEIGHT);
+  cast(PAVED_CORNER, 0.3, QUAY_HEIGHT + 0.015);
+  const middle = [11431.9, 4710];
+  addFloor({ at: middle, angle: 0, half: [2.9, 6.5], heights: [QUAY_HEIGHT, QUAY_HEIGHT], along: 'x' });
+  for (const [dx, high] of [
+    [0, 3.9],
+    [1.2, 4.5],
   ]) {
-    const light = createBuilder(x, y, QUAY_HEIGHT, 0, parts);
-    light.add(new THREE.CylinderGeometry(0.5, 0.75, 3.6, 16), white, 0, 1.8, 0);
-    light.add(new THREE.CylinderGeometry(0.68, 0.68, 0.12, 16), white, 0, 3.66, 0);
-    light.add(new THREE.CylinderGeometry(0.36, 0.36, 0.7, 14), lampGlobe(BERTH_LAMPS), 0, 4.05, 0);
-    light.add(new THREE.ConeGeometry(0.5, 0.4, 16), paint(colour), 0, 4.6, 0);
-    obstacles.push([x, y, 0, 0.8, 0.8]);
+    const pile = createBuilder(11412.2 + dx, 4671.6, 0, 0, parts);
+    pile.add(new THREE.CylinderGeometry(0.2, 0.24, high + 2.6, 10), GREY_TIMBER, 0, (high - 2.6) / 2, 0);
   }
 }
 
@@ -252,9 +217,11 @@ export function buildMossQuay(parts) {
   for (const line of MOSS_FRONTS)
     buildQuayEdge(line, parts, { hasBeam: line != MOSS_FRONTS[0], hasPosts: line == MOSS_FRONTS[1] });
   for (const at of MOSS_BOLLARDS) placeBollard(at, parts);
-  buildBerth(BERTHS[1], parts, 'MOSS – HORTEN');
-  buildTicketHouse(parts);
-  buildPavilion(parts);
+  buildQuayEdge(FERRY_FRONT, parts, { hasBeam: false, hasPosts: false });
+  buildFerryFront(parts);
+  buildGuideArm(parts);
+  buildBerth(BERTHS[1], parts, { raiseTowers: buildMossTowers, raiseStairs: buildMossStairs });
+  buildMossHouses(parts);
   buildHarbourCrane(parts);
   buildBreakwaters(parts);
   for (const { pose, type } of PARKED_IN_MOSS) {

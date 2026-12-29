@@ -187,7 +187,7 @@ export function buildHortenQuays(parts) {
   for (const at of BOLLARDS) placeBollard(at, parts);
   placeRubble();
   fenceStation(parts);
-  buildBerth(BERTHS[0], parts, 'HORTEN – MOSS', RAIL_ON_LAND);
+  buildBerth(BERTHS[0], parts, { text: 'HORTEN – MOSS', beyond: RAIL_ON_LAND });
   // the small shed at the end of the north pier
   const shed = createBuilder(2043.4, 3329, 1.95, -0.664, parts);
   shed.box(4.6, 2.3, 3, paint('#8a3a2e', { kind: 1 }), 0, 0, -2.6);
