@@ -75,17 +75,18 @@
       "title": "Våningshuset på Vold",
       "facts": [
         "Gården på Vold ligger ved Borreveien nord for jernbanen. Borreminne 2015 forteller om oppveksten på Vold i 1960-årene.",
-        "Formen er tegnet etter skråbilder fra 1960 og 1963, og plassen er målt i flyfotoet fra 1964. Sider som ikke synes, er antatt."
+        "Formen er tegnet etter skråbilder fra 1960 og 1963, og plassen er målt i flyfotoet fra 1964. Sider som ikke synes, er antatt.",
+        "Adresseboka fra 1960/61 har gårdbrukerne Jacob og Mathias Wold i Borre. I utgaven fra 1962/63 har også kirketjener Sverre Olsen, gartner Kjell Reier og fullmektig Ole Bakke adressen Vold. Vi vet ikke hvem som bodde i hvilket hus."
       ],
       "sources": [
         "Borreminne 2015, s. 54–58",
         "Widerøes fargebilde nr. 2607 fra 19. juli 1960",
         "Widerøes skråfoto nr. 115424 og 115425 fra 1963",
-        "Flyfoto 18. mai 1964, Norge i bilder"
+        "Flyfoto 18. mai 1964, Norge i bilder",
+        "Adressebok for Vestfold fylke og Drammen 1960/61, s. 553, 554, 559, Nasjonalbiblioteket",
+        "Adressebok for Vestfold fylke og Drammen 1962/63, s. 520, 538, 540, Nasjonalbiblioteket"
       ],
-      "missing": [
-        "Nærbilder av husene rundt 1960"
-      ]
+      "missing": ["Nærbilder av husene rundt 1960", "Hvem som bodde i de ulike husene på Vold"]
     },
     "vold_langhus": {
       "title": "Langhuset på Vold",
@@ -323,9 +324,14 @@
       "title": "Amundsens landhandel",
       "facts": [
         "Landhandelen i krysset. Vestgavlen med inngangspartiet er tegnet etter bildet av Ludvig Amundsen ved Esso-pumpa og postkortet «Landhandleriet og Kirken».",
-        "Sidebygget mot nord er like bredt som på bildet. Lengden er antatt."
+        "Sidebygget mot nord er like bredt som på bildet. Lengden er antatt.",
+        "Ludvig Amundsen står som landhandler i adresseboka fra 1960/61. Etter nybygget i 1960 kunne kundene plukke varene selv."
       ],
-      "sources": ["Borreminne 2020", "Widerøes fargebilde nr. 2594 fra 1960"],
+      "sources": [
+        "Widerøes fargebilde nr. 2594 fra 1960",
+        "Adressebok for Vestfold fylke og Drammen 1960/61, s. 535, Nasjonalbiblioteket",
+        "Borreminne 2020, s. 149–162"
+      ],
       "missing": [
         "Hvordan bensinpumpa så ut, og hvor den sto rundt 1960",
         "Bilder av baksiden og av butikken innvendig"
@@ -339,21 +345,33 @@
     "graatt": {
       "title": "Harald Wivestads forretning",
       "facts": [
-        "Butikken er tegnet etter et svart-hvitt bilde uten årstall. Fargene på skilt og dører er antatt."
+        "Butikken er tegnet etter et svart-hvitt bilde uten årstall. Fargene på skilt og dører er antatt.",
+        "Adresseboka fra 1960/61 har Harald Wivestad som landhandler i Borre. Her ble kundene fortsatt ekspedert over disk, mens Amundsen rett over veien hadde gått over til selvbetjening.",
+        "Telefonnummeret var Horten 7222."
       ],
-      "sources": ["Facebook-gruppen «Du vet du kommer fra Borre»"],
-      "missing": ["Om butikken var i drift i 1960", "Fargene på skilt og dører"]
+      "sources": [
+        "Facebook-gruppen «Du vet du kommer fra Borre»",
+        "Adressebok for Vestfold fylke og Drammen 1958/59, s. 572, Nasjonalbiblioteket",
+        "Adressebok for Vestfold fylke og Drammen 1960/61, s. 559, Nasjonalbiblioteket",
+        "Borreminne 2020, s. 155"
+      ],
+      "missing": ["Fargene på skilt og dører"]
     },
     "hjorne": {
       "title": "Huset der løytnant Dons bodde",
       "facts": [
         "Hans Fleischer Dons bodde her. Han tok av fra Gannestadjordet med «Start» 1. juni 1912 og fløy til Øra ved Fredrikstad. At han bodde i dette huset, er lokalkunnskap.",
-        "Fasaden mot krysset er tegnet opp slik flyfotoet viser den."
+        "Fasaden mot krysset er tegnet opp slik flyfotoet viser den.",
+        "Dons døde i 1940. Enken, Hilda Marie Dons, ble boende på Kirkebakken til hun døde i 1979, og hun står i adresseboka fra 1960/61. Hun var med og stiftet Kirkebakkens Vel i 1948."
       ],
       "sources": [
         "Lokalkunnskap",
         "Widerøes fargebilde nr. 2594 fra 1960",
-        "Innskriften på Start-støtten"
+        "Innskriften på Start-støtten",
+        "Borreminne 2006, s. 24",
+        "Borreminne 2008, s. 31–32",
+        "Borreminne 2016, s. 110",
+        "Adressebok for Vestfold fylke og Drammen 1960/61, s. 539, Nasjonalbiblioteket"
       ],
       "missing": ["Når Dons bodde her", "Når huset ble bygd", "Bilder fra bakken eller tegninger"]
     },
@@ -367,13 +385,19 @@
       "facts": [
         "Forretningsgård i to etasjer, bygd 1939–1940 av Christen og Borgny Hegg. Arkitekt var Harald Sverstad. Borre Elektriske ved Arne Malm holdt til her fra 1958.",
         "Under krigen leide tømmermann Kolbjørn Skjæveland rom her. Han satte bakkerekord i Holmenkollen i 1940 med 68,5 meter. 16. mars 1944 ble han arrestert her sammen med andre fra Milorg, og han satt på Grini til mars 1945. Senere bygde han og kona Liv hus nederst i Julie Ihlens vei.",
-        "Fasaden mot veien er tegnet etter et bilde fra rundt 1958."
+        "Fasaden mot veien er tegnet etter et bilde fra rundt 1958.",
+        "Adresseboka fra 1960/61 har Christen Hegg som vaktmester og Arne Malm som elektriker. Aase Svensen var disponent i Borre Elektriske. Telefonnummeret til forretningen var 7277.",
+        "I adresseboka fra 1962/63 bor Liv og Kolbjørn Skjæveland på «Bjørnebo» i Borre. Han var snekker, og hun var telefondame."
       ],
       "sources": [
         "Facebook-bilde fb_borre_002 (ca. 1958)",
         "Borreminne 2006, s. 9–25",
         "Borreminne 2018, s. 173–180",
-        "Innsendt opplysning, desember 2026"
+        "Innsendt opplysning, desember 2026",
+        "Adressebok for Vestfold fylke og Drammen 1960/61, s. 538, 544, 550, Nasjonalbiblioteket",
+        "Adressebok for Vestfold fylke og Drammen 1962/63, s. 541, Nasjonalbiblioteket",
+        "Adressebok for Vestfold fylke og Drammen 1964/65, s. 662, Nasjonalbiblioteket",
+        "Annonser i Gjengangeren 5. og 11. desember 1959"
       ],
       "missing": ["Hvilke butikker som holdt til her i 1960", "Skiltene og fargene på dem"]
     },
@@ -384,28 +408,36 @@
         "Kassereren og ligningskontoret flyttet inn 12. oktober 1959, og biblioteket i kjelleren åpnet 17. november. Kommunestyret møttes i den nye salen første gang 29. mars 1960, i hestesko foran ordføreren.",
         "Rommene i alle tre etasjene følger tegningene, og du kan gå inn. Møblene er antatt, for ingen bilder fra innsiden er funnet. Hvilket rom som var kommunestyresal, er en slutning fra 1970. Lysene er slukket om kvelden.",
         "Høydene i tegningene stemmer med laserterrenget innen noen desimeter.",
-        "Hellegangen, trinnhellene, parkeringsplassen og de tre flaggstengene står der flyfotoet fra 18. mai 1964 viser dem. At de tre lyse feltene er fundament for flaggstenger, er tolket ut fra bildet fra 1962."
+        "Hellegangen, trinnhellene, parkeringsplassen og de tre flaggstengene står der flyfotoet fra 18. mai 1964 viser dem. At de tre lyse feltene er fundament for flaggstenger, er tolket ut fra bildet fra 1962.",
+        "Adresseboka fra 1960/61 har Karl Demberg som kontorsjef i kommunen, Rolf Wold som kommunekasserer og Johan Nordås som kommuneingeniør."
       ],
       "sources": [
         "Arbeidstegninger fra 1958",
         "Gjengangeren 10. oktober 1959 og Tønsbergs Blad 30. mars 1960",
         "Fargebilde fra 1. juni 1962 (fb_borre_099)",
-        "Flyfoto 18. mai 1964, Norge i bilder"
+        "Flyfoto 18. mai 1964, Norge i bilder",
+        "Adressebok for Vestfold fylke og Drammen 1960/61, s. 539, 552, 559, Nasjonalbiblioteket"
       ],
-      "missing": ["Bilder fra kontorene og kommunestyresalen", "Bilder av hagen og bedene rundt 1960", "Fargene på dører og vinduer i 1960"]
+      "missing": [
+        "Bilder fra kontorene og kommunestyresalen",
+        "Bilder av hagen og bedene rundt 1960",
+        "Fargene på dører og vinduer i 1960"
+      ]
     },
     "solbakken": {
       "title": "Solbakken (Ihlen-huset)",
       "facts": [
         "Her bodde Erik Bryn Hesselberg, maler og med på Kon-Tiki. Han ble den første formannen i Kirkebakkens Vel, stiftet 8. juni 1948.",
-        "Huset er tegnet etter to gamle bilder og slik det står i dag."
+        "Huset er tegnet etter to gamle bilder og slik det står i dag.",
+        "Adresseboka fra 1958/59 har Erik Hesselberg som forfatter og kunstmaler i Borre."
       ],
       "sources": [
         "Borreminne 2006, s. 26–27",
         "Borreminne 2016, s. 109–115",
-        "Facebook-bildene fb_borre_263 og fb_borre_022"
+        "Facebook-bildene fb_borre_263 og fb_borre_022",
+        "Adressebok for Vestfold fylke og Drammen 1958/59, s. 560, Nasjonalbiblioteket"
       ],
-      "missing": ["Bilder fra hagesiden rundt 1960"]
+      "missing": ["Bilder fra hagesiden rundt 1960", "Om Hesselberg fortsatt bodde her i 1960"]
     },
     "solbakken_b": {
       "title": "Solbakken, sidebygget",
@@ -447,9 +479,15 @@
       "title": "Borre prestegård, hovedhuset",
       "facts": [
         "Tegnet etter flyfoto fra 24. juni 1959 og fargebildet fra 19. juli 1960. Taket var rødt, og pipene var lyse.",
-        "Verandaen mot hagen sto på hvitt sprinkelverk, med trapp ned i hagen."
+        "Verandaen mot hagen sto på hvitt sprinkelverk, med trapp ned i hagen.",
+        "Leif Dahle var sogneprest i 1960. Ivar Auensen forpaktet jorda på prestegården."
       ],
-      "sources": ["Widerøe 128831 (1959)", "Widerøe 2608 (1960)"],
+      "sources": [
+        "Widerøe 128831 (1959)",
+        "Widerøe 2608 (1960)",
+        "Adressebok for Vestfold fylke og Drammen 1960/61, s. 537, 539, Nasjonalbiblioteket",
+        "Adressebok for Vestfold fylke og Drammen 1962/63, s. 519, Nasjonalbiblioteket"
+      ],
       "missing": ["Bilder av hagen og inngangen"]
     },
     "prest_lang": {
@@ -478,16 +516,23 @@
       "facts": [
         "Stasjonsbygningen er tegnet etter postkort. Den var gul med hvite vinduer i 1960, og ble malt om senere. Fargebilder fra 1967, 1969 og 1977 viser også den gulfargen. Flyfotoet fra juli 1960 viser rødbrunt tak på stasjonen og grått på godsdelen.",
         "Arnt Ødegaard var stasjonsmester da Kirkebakkens Vel ble stiftet i 1948.",
-        "Velforeningen fikk satt opp en telefonkiosk ved stasjonen. Den er ikke tegnet inn ennå."
+        "Velforeningen fikk satt opp en telefonkiosk ved stasjonen. Den er ikke tegnet inn ennå.",
+        "Adressebøkene har Frithjof Christensen som stasjonsmester i Borre i 1958/59 og Erling Paulsen i 1962/63."
       ],
       "sources": [
         "Küenholdts postkort (fb_borre_268)",
         "Facebook-bilde fb_borre_270",
         "Norsk Jernbanemuseum, foto Ulf Arne Berntsen 1967–1977",
         "Widerøe 2608 (1960)",
-        "Borreminne 2016, s. 109–115"
+        "Borreminne 2016, s. 109–115",
+        "Adressebok for Vestfold fylke og Drammen 1958/59, s. 555, Nasjonalbiblioteket",
+        "Adressebok for Vestfold fylke og Drammen 1962/63, s. 539, Nasjonalbiblioteket"
       ],
-      "missing": ["Når stasjonen ble malt rød", "Hvor telefonkiosken sto"]
+      "missing": [
+        "Når stasjonen ble malt rød",
+        "Hvor telefonkiosken sto",
+        "Hvem som var stasjonsmester i 1960"
+      ]
     },
     "stasjon_b": {
       "title": "Borre stasjon, godsdelen",
@@ -504,9 +549,17 @@
     },
     "n_pleiehjem": {
       "title": "Den store hvite bygningen ved Gannestad",
-      "facts": ["Plass og grunnflate er fra kartet fra 1964."],
-      "sources": ["Kart fra 1964"],
-      "missing": ["Hva bygningen ble brukt til i 1960"]
+      "facts": [
+        "Plass og grunnflate er fra kartet fra 1964.",
+        "Bygningen er trolig pleiehjemmet. Kommunen kjøpte Gannestad i 1913, og i 1927 ble gården bygd om og på. Det nye syke- og aldershjemmet åpnet i mai 1964, og de gamle husene ble revet i 1982.",
+        "Hanna Sundby var bestyrer i adresseboka fra 1960/61. Før henne drev Alfred og Olise Øverland hjemmet, fra 1923."
+      ],
+      "sources": [
+        "Kart fra 1964",
+        "Borreminne 2003, s. 40–41",
+        "Adressebok for Vestfold fylke og Drammen 1960/61, s. 541, Nasjonalbiblioteket"
+      ],
+      "missing": ["Bekreftelse på at dette var pleiehjemmet", "Bilder av bygningen"]
     },
     "n_g_floy": {
       "title": "Gannestad, fløyen",
@@ -892,9 +945,16 @@
     {
       "name": "drivhus1",
       "title": "Drivhusene",
-      "facts": ["Plassert etter flyfotoet fra 1960."],
-      "sources": ["Widerøes fargebilde nr. 2594 fra 1960"],
-      "missing": ["Hvem som drev gartneriet, og hva som ble dyrket"],
+      "facts": [
+        "Plassert etter flyfotoet fra 1960.",
+        "Gartneriet var trolig det Ludvig og Nina Amundsen anla bak landhandelen. Sønnen Nils Amund hadde hovedansvaret fra 1950, og han står med gartneri i adresseboka fra 1960/61."
+      ],
+      "sources": [
+        "Widerøes fargebilde nr. 2594 fra 1960",
+        "Borreminne 2020, s. 153 og 159",
+        "Adressebok for Vestfold fylke og Drammen 1960/61, s. 535, Nasjonalbiblioteket"
+      ],
+      "missing": ["Hva som ble dyrket"],
       "basis": "drawn",
       "boxes": [
         {"box": [-38.9, 95, 1.62, 21.5, 5, null, 3.2]},
@@ -1048,14 +1108,17 @@
       "title": "Skoppum stasjon",
       "facts": [
         "Stasjonen ble åpnet i 1881 og er tegnet av Balthazar Lange. Den ligger mellom Vestfoldbanen og Hortenlinjen, så reisende kunne bytte tog over plattformen.",
-        "Plass, grunnflate og høyder er målt i Kartverkets overflatemodell. Fasadene er tegnet etter nyere bilder og et skråfoto fra 1951. Gulfargen er slik huset er i dag, og er antatt for 1960."
+        "Plass, grunnflate og høyder er målt i Kartverkets overflatemodell. Fasadene er tegnet etter nyere bilder og et skråfoto fra 1951. Gulfargen er slik huset er i dag, og er antatt for 1960.",
+        "Erling Guttormsen var stasjonsmester i adresseboka fra 1958/59. Svanhild Johnsen var bestyrer for jernbanerestauranten i 1960/61."
       ],
       "sources": [
         "Kartverkets overflatemodell (CC BY 4.0)",
         "Foto Peter Fiskerstrand (CC BY-SA 4.0)",
         "Widerøe 32471 (1951)",
         "Flyfoto 18. mai 1964, Norge i bilder",
-        "Borreminne 2001, s. 46–53"
+        "Borreminne 2001, s. 46–53",
+        "Adressebok for Vestfold fylke og Drammen 1958/59, s. 558, Nasjonalbiblioteket",
+        "Adressebok for Vestfold fylke og Drammen 1960/61, s. 556, Nasjonalbiblioteket"
       ],
       "missing": ["Fargen rundt 1960", "Bilder fra plattformen før 1967", "Hvor klokka og rutetavla hang"],
       "basis": "drawn",
@@ -1153,14 +1216,16 @@
         "Skolen åpnet 24. august 1897 som Tveiten skole, med tre klasserom i første etasje og boliger for lærer, lærerinne og vaktmester i andre. Den ble modernisert i 1950, og nybygget med klasserom i to etasjer sto ferdig i 1954.",
         "Husene er målt i to fargebilder som Widerøe tok i 1960. Vinduene mot veien, takene, skolegården, det turkise gjerdet, flaggstangen og sykkelrekka er tegnet etter dem. Uværsskuret bandt de to husene sammen.",
         "Gamleskolen ble revet i 1985 og nybygget i 2015. Gangtunnelen under Borreveien fantes ikke i 1960, så gropa etter den er fylt igjen i modellen.",
-        "Klasserommene bak vinduene er innredet slik det var vanlig på den tiden. Ingen bilder viser baksiden mot vest, så vinduene der er antatt."
+        "Klasserommene bak vinduene er innredet slik det var vanlig på den tiden. Ingen bilder viser baksiden mot vest, så vinduene der er antatt.",
+        "Otto Sjøblom drev Granly gartneri. Telefonnummeret var 7331."
       ],
       "sources": [
         "Widerøe 002589 og 002603 (1960) og BK 4026 (1956), Nasjonalbiblioteket",
         "Bilder i Facebook-gruppa «Du vet du kommer fra Borre»",
         "Postkort 3534, J.H. Küenholdt",
         "Borreminne 1997, s. 89–104, 2017, s. 92–98, 2018, s. 220, og 2019, s. 137–138",
-        "Flyfoto 18. mai 1964, Norge i bilder"
+        "Flyfoto 18. mai 1964, Norge i bilder",
+        "Annonser i Gjengangeren 30. juni og 9. desember 1959"
       ],
       "missing": [
         "Bilder av skolen fra vest, og fra klasserommene",
@@ -1308,19 +1373,18 @@
       "title": "Fagerlund",
       "facts": [
         "Hovedhuset på gården Fagerlund, som hørte til familien Hannevig. I dag ligger universitetet her.",
-        "Plass og størrelse er målt i flyfotoet fra 1960. Vinduene mot veien og hagen, pipene og taket er tegnet etter et skråfoto fra 1950. Siden mot tunet er antatt."
+        "Plass og størrelse er målt i flyfotoet fra 1960. Vinduene mot veien og hagen, pipene og taket er tegnet etter et skråfoto fra 1950. Siden mot tunet er antatt.",
+        "Edvard Hannevig står i adresseboka fra 1960/61 med adresse Borre. I utgaven fra 1962/63 er adressen Fagerlund."
       ],
       "sources": [
         "Flyfoto «Nøtterøy – Tjøme 1960», Norge i bilder",
         "Widerøes skråfoto nr. 22258 fra mai 1950, Nasjonalbiblioteket",
         "Borreminne 2006, s. 23",
-        "Borreminne 2007, s. 25"
+        "Borreminne 2007, s. 25",
+        "Adressebok for Vestfold fylke og Drammen 1960/61, s. 543, Nasjonalbiblioteket",
+        "Adressebok for Vestfold fylke og Drammen 1962/63, s. 527, Nasjonalbiblioteket"
       ],
-      "missing": [
-        "Når huset ble bygd og revet",
-        "Bilder fra tunet",
-        "Hvem som bodde her i 1960"
-      ],
+      "missing": ["Når huset ble bygd og revet", "Bilder fra tunet"],
       "basis": "photo",
       "boxes": [
         {"box": [-935.5, -1279.5, -1.37, 17.5, 8.8, null, 7.8]},
@@ -1374,16 +1438,16 @@
       "title": "Vestmannrød",
       "facts": [
         "Hovedhuset er fra 1820- eller 1830-årene. Skipsreder Christoffer Hannevig kjøpte gården i 1898 og bygde huset om til to fulle etasjer med veranda. Elfi Hannevig Fretheim overtok i 1916.",
-        "Huset brant ned 3. oktober 2014. Plass og størrelse er målt i flyfotoet fra 1960. Veggene er tegnet etter senere bilder, og vinduene mot øst og nord er antatt."
+        "Huset brant ned 3. oktober 2014. Plass og størrelse er målt i flyfotoet fra 1960. Veggene er tegnet etter senere bilder, og vinduene mot øst og nord er antatt.",
+        "I 1960 bodde Elfi og Håkon Fretheim her. Adresseboka har henne som gårdbruker og ham som lege."
       ],
       "sources": [
         "Flyfoto «Nøtterøy – Tjøme 1960», Norge i bilder",
-        "Borreminne 2016, s. 93–101 (Eli Kari Høihilder og Cathrine Holt)"
+        "Borreminne 2016, s. 93–101 (Eli Kari Høihilder og Cathrine Holt)",
+        "Adressebok for Vestfold fylke og Drammen 1960/61, s. 541, Nasjonalbiblioteket",
+        "Adressebok for Vestfold fylke og Drammen 1962/63, s. 524, Nasjonalbiblioteket"
       ],
-      "missing": [
-        "Bilder fra rundt 1960",
-        "Bilder fra hagen"
-      ],
+      "missing": ["Bilder fra rundt 1960", "Bilder fra hagen"],
       "basis": "photo",
       "boxes": [
         {"box": [-831, -1602, -1.49, 24, 10, null, 9.4]},
@@ -1395,15 +1459,15 @@
       "title": "Låven på Vestmannrød",
       "facts": [
         "Den lange, røde låven har fjøs av hvitkalket stein. Christoffer Hannevig begynte på steinfjøset i 1899. Bjørn Jørgensen var gårdsbestyrer fra 1959.",
-        "Plass og størrelse er målt i flyfotoet fra 1960, og fargene følger et senere fargebilde fra luften. Dører og luker er delvis antatt."
+        "Plass og størrelse er målt i flyfotoet fra 1960, og fargene følger et senere fargebilde fra luften. Dører og luker er delvis antatt.",
+        "Adresseboka fra 1962/63 har Olav Løchen som forpakter på Vestmannrød."
       ],
       "sources": [
         "Flyfoto «Nøtterøy – Tjøme 1960», Norge i bilder",
-        "Borreminne 2016, s. 93–101 (Eli Kari Høihilder og Cathrine Holt)"
+        "Borreminne 2016, s. 93–101 (Eli Kari Høihilder og Cathrine Holt)",
+        "Adressebok for Vestfold fylke og Drammen 1962/63, s. 535, Nasjonalbiblioteket"
       ],
-      "missing": [
-        "Bilder fra tunet rundt 1960"
-      ],
+      "missing": ["Bilder fra tunet rundt 1960", "Hvordan arbeidet var delt mellom bestyreren og forpakteren"],
       "basis": "photo",
       "boxes": [
         {"box": [-845.5, -1547.8, 0.138, 50.6, 14.4, null, 10.6]}
@@ -1434,17 +1498,16 @@
       "title": "Fjugstad",
       "facts": [
         "Thorvald Meyer eide Fjugstad fra 1856. Senere kom gården til Wedel Jarlsberg og Egeberg, og Lucy og Leif Høegh overtok i 1936. I 1956 ble huset pusset opp etter tegninger av arkitekt Hans Gabriel Finne.",
-        "Inngangen mot fjorden og sørgavlen er tegnet etter et skråfoto fra 1950. Flyfotoet fra 1960 viser et hus som er omtrent åtte meter lengre mot nord, med lave fløyer. Vinduene i den nye delen og mot vest er antatt."
+        "Inngangen mot fjorden og sørgavlen er tegnet etter et skråfoto fra 1950. Flyfotoet fra 1960 viser et hus som er omtrent åtte meter lengre mot nord, med lave fløyer. Vinduene i den nye delen og mot vest er antatt.",
+        "Leif og Lucy Høegh står i adresseboka fra 1960/61, han som skipsreder."
       ],
       "sources": [
         "Flyfoto «Nøtterøy – Tjøme 1960», Norge i bilder",
         "Widerøes skråfoto nr. 22250 og 22255 fra mai 1950, Nasjonalbiblioteket",
-        "Borreminne 2020, s. 49–52 (Sverre Fiskaa)"
+        "Borreminne 2020, s. 49–52 (Sverre Fiskaa)",
+        "Adressebok for Vestfold fylke og Drammen 1960/61, s. 545, Nasjonalbiblioteket"
       ],
-      "missing": [
-        "Bilder etter ombyggingen i 1956",
-        "Bilder fra vest og nord"
-      ],
+      "missing": ["Bilder etter ombyggingen i 1956", "Bilder fra vest og nord"],
       "basis": "photo",
       "boxes": [
         {"box": [-812.7, -1972.2, -1.58, 31.6, 15, null, 12]},
@@ -1457,16 +1520,16 @@
       "title": "Låven på Fjugstad",
       "facts": [
         "Låven er 56 meter lang, med grunnmur av stein, et hvitt bånd med fjøsvinduer og bord over. Tegnet etter skråfoto fra 1950 og målt i flyfotoet fra 1960.",
-        "Bordene er mye lysere på fotoene enn de røde låvene i nærheten. Okerfargen er antatt."
+        "Bordene er mye lysere på fotoene enn de røde låvene i nærheten. Okerfargen er antatt.",
+        "Asbjørn Olsen var gårdsbestyrer. Han står i adresseboka fra 1960/61, og i utgaven fra 1962/63 er adressen Fjugstad."
       ],
       "sources": [
         "Flyfoto «Nøtterøy – Tjøme 1960», Norge i bilder",
-        "Widerøes skråfoto nr. 22250 og 22255 fra mai 1950, Nasjonalbiblioteket"
+        "Widerøes skråfoto nr. 22250 og 22255 fra mai 1950, Nasjonalbiblioteket",
+        "Adressebok for Vestfold fylke og Drammen 1960/61, s. 552, Nasjonalbiblioteket",
+        "Adressebok for Vestfold fylke og Drammen 1962/63, s. 538, Nasjonalbiblioteket"
       ],
-      "missing": [
-        "Fargen på låven",
-        "Bilder fra tunet"
-      ],
+      "missing": ["Fargen på låven", "Bilder fra tunet"],
       "basis": "photo",
       "boxes": [
         {"box": [-797.2, -2064, -1.624, 56, 13.4, null, 10.8]}
