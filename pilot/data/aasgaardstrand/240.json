@@ -1,0 +1,81 @@
+{
+  "id": "AASGAARDSTRAND-240",
+  "title": "Lite hvitt hus med rødt tak og lekestue",
+  "facts": ["Lite hvitt hus med rødt tak og inngangsfløy, og en liten hvit hytte ute på enga"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002670, 002671)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115477)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord", "Hva den vesle hytta ble brukt til"],
+  "basis": "photo",
+  "colours": "Hvitt med rødt tegltak",
+  "address": "Flarenveien 10",
+  "property": "119/44",
+  "buildings": [
+    {
+      "box": [297.6, -4073.6, -1.57, 8.6, 7.6, 2.7, 4.5],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#b04a43",
+      "parts": {
+        "plinth": 0.7,
+        "chimneys": [[1.6, 0.3, "white"]],
+        "wings": [
+          {
+            "from": -3.6,
+            "to": 0.2,
+            "out": 1.6,
+            "eave": 2.6,
+            "ridge": 4,
+            "features": [["D", 0.35, 0.1], ["F", 0.75, 1, 0.9, 1]],
+            "back": true
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [["G", 0.78, 1, 1.7, 1.3]],
+        "g1": [["F", 0.4, 1, 1.4, 1.2]],
+        "g-1": [["F", 0.5, 1, 1.1, 1.1]],
+        "l1": [["F", 0.3, 1, 1.1, 1.1], ["F", 0.7, 1, 1.1, 1.1]]
+      }
+    },
+    {
+      "box": [292.4, -4088, -1.57, 4.4, 4, 2.1, 3.3],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#d4d2ca",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.3,
+        "wings": [
+          {
+            "from": -1.2,
+            "to": 1.2,
+            "out": 2,
+            "eave": 2,
+            "ridge": 3,
+            "features": [["k", 0.5, 1, 0.7, 0.7]],
+            "back": true
+          }
+        ]
+      },
+      "walls": { "l-1": [], "g1": [["D", 0.5, 0.05]] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 302, -4089, 7],
+      ["broadleaf", 306, -4086, 7],
+      ["broadleaf", 317, -4092, 7],
+      ["broadleaf", 322, -4099, 8],
+      ["broadleaf", 326, -4094, 8],
+      ["broadleaf", 334, -4088, 8],
+      ["broadleaf", 339, -4094, 8],
+      ["broadleaf", 331, -4100, 7],
+      ["broadleaf", 344, -4090, 6],
+      ["broadleaf", 337, -4104, 6]
+    ]
+  }
+}
