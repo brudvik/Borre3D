@@ -1,0 +1,64 @@
+{
+  "id": "AASGAARDSTRAND-017",
+  "title": "Hvitt hus med skifertak",
+  "facts": ["Hvitt hus med mørkt skifertak, takvindu og lys glassveranda. Foran lå det nyplanert jord sommeren 1960"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002628, 002655)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115473)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggen mot gata"],
+  "basis": "photo",
+  "address": "Bakkegata 10",
+  "property": "112/17",
+  "buildings": [
+    {
+      "box": [407.3, -3815.4, -1.42, 12.6, 8.4, 2.9, 6.1],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#4d5260",
+      "isOld": true,
+      "base": 14,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[1.5, 0.9, "white"], [-2.6, 0.9, "white"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": 2.2,
+            "to": 6.2,
+            "out": 2.4,
+            "high": 2.9,
+            "low": 2.6,
+            "back": true,
+            "features": [["G", 0.27, 0.9, 1.7, 1.4], ["G", 0.75, 0.9, 1.7, 1.4]]
+          }
+        ],
+        "dormers": [
+          {
+            "at": 1.1,
+            "width": 1.9,
+            "sill": 3.7,
+            "eave": 5.1,
+            "ridge": 5.6,
+            "shape": "lean",
+            "back": true,
+            "features": [["G", 0.5, 3.95, 1.5, 0.95]]
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [["T", 0.44, 1.2, 1, 1.3], ["T", 0.6, 1.2, 1, 1.3], ["T", 0.79, 1.2, 1, 1.3]],
+        "l1": [["T", 0.2, 1.2, 1, 1.3], ["T", 0.5, 1.2, 1, 1.3], ["T", 0.8, 1.2, 1, 1.3], ["D", 0.35, 0.4]],
+        "g1": [["T", 0.3, 1.2, 1, 1.3], ["T", 0.7, 1.2, 1, 1.3], ["T", 0.5, 3.7, 1, 1.1]]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [[[410, -3807.2], [420, -3804.6], [424.6, -3803.4], [424.6, -3823], [422, -3832]], "boards", 0.9],
+      [[[422, -3832], [409.5, -3833.2]], "stone", 0.8]
+    ]
+  }
+}
