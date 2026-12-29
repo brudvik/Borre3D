@@ -1,0 +1,29 @@
+{
+  "id": "BORRE-168",
+  "title": "Skur med flatt tak på Hallingstad",
+  "facts": ["Langt, lavt skur av mørke bord med lyst, flatt tak"],
+  "sources": [
+    "Widerøes skråfoto nr. 128834 fra 24. juni 1959 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hvem som bodde her", "Når det ble bygd", "Farger: begge bildene er svart-hvite"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [61.2, -321.8, 0.96, 5.8, 3.2, 2.2, 2.35],
+      "shape": "flat",
+      "wall": "#5d4d3f",
+      "roof": "#b3afa4",
+      "isOutbuilding": true,
+      "parts": {
+        "boarded": true
+      },
+      "walls": {
+        "l1": [["G2", 0.25, 0.05, 1.4, 1.9]],
+        "l-1": [["L", 0.5, 0.05, 2.3, 1.95]],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ]
+}
