@@ -1,0 +1,77 @@
+{
+  "id": "AASGAARDSTRAND-257",
+  "title": "Hus med tegltak og rød veranda i lia",
+  "facts": ["Eldre hus med høy steinmur, rød glassveranda og lang trapp ned gjennom lia"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002696, 002695)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115477)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Kremgult med mørkerøde lister og veranda",
+  "address": "Bakkeåsveien 11",
+  "property": "119/19",
+  "buildings": [
+    {
+      "box": [157.6, -3974, -1.34, 10.6, 9.6, 3.2, 7],
+      "shape": "gable",
+      "wall": "#e6ddc4",
+      "roof": "#8f6a5a",
+      "isOld": true,
+      "parts": {
+        "plinth": 1.8,
+        "plinthColour": "#6e2028",
+        "trim": "#6e2028",
+        "chimneys": [[-0.6, -0.3, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": 0.4,
+            "to": 5.3,
+            "out": 2,
+            "high": 3.4,
+            "low": 2.7,
+            "roof": "lean",
+            "wall": "#6e2028",
+            "roofColour": "#8f6a5a",
+            "features": [
+              ["G", 0.13, 1, 1.2, 1.2],
+              ["G", 0.38, 1, 1.2, 1.2],
+              ["G", 0.63, 1, 1.2, 1.2],
+              ["G", 0.87, 1, 1.2, 1.2]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [["T", 0.25, 1, 1, 1.4]],
+        "g1": [["T", 0.3, 1, 1, 1.4], ["T", 0.7, 1, 1, 1.4], ["T", 0.5, 4.2, 1, 1.3]],
+        "g-1": [["T", 0.5, 1, 1, 1.4], ["T", 0.5, 4.2, 1, 1.3]],
+        "l1": [["D", 0.5, 0.2]]
+      }
+    },
+    {
+      "box": [165.6, -3985.8, -1.3, 3.6, 3.2, 2.2, 2.6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#d5d3ca",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.2 },
+      "walls": { "g-1": [["F", 0.5, 0.9, 0.9, 0.9]] }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[167.6, -3982, 9]],
+    "trees": [
+      ["birch", 166, -3969, 9],
+      ["broadleaf", 171, -3976, 6],
+      ["broadleaf", 173, -3969, 6],
+      ["broadleaf", 172, -3985, 6],
+      ["spruce", 159, -3985, 10],
+      ["broadleaf", 177, -3981, 6]
+    ]
+  }
+}
