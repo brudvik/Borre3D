@@ -18,7 +18,7 @@
       "box": [551.6, -4189.4, -1.16, 13.4, 8, 2.7, 4.7],
       "shape": "gable",
       "wall": "#d08a2c",
-      "roof": "#83878c",
+      "roof": "#5f6266",
       "parts": {
         "plinth": 0.4,
         "chimneys": [[1, 0, "brick"]],
@@ -33,7 +33,7 @@
             "back": true,
             "roof": "lean",
             "wall": "#d08a2c",
-            "roofColour": "#83878c"
+            "roofColour": "#5f6266"
           }
         ]
       },

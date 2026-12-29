@@ -21,7 +21,7 @@
       "box": [193.2, -3253.8, -1.5, 9.6, 6.4, 2.8, 4.9],
       "shape": "gable",
       "wall": "#6e2830",
-      "roof": "#7f6e68",
+      "roof": "#5b4e4a",
       "parts": {
         "plinth": 0.9,
         "trim": "#6e2830",
@@ -49,7 +49,7 @@
       "box": [193.6, -3239.4, 0.1, 6.4, 5, 2.4, 4.2],
       "shape": "gable",
       "wall": "#4f2429",
-      "roof": "#7f6e68",
+      "roof": "#5b4e4a",
       "isOutbuilding": true,
       "parts": { "plinth": 0.4, "trim": "#4f2429" },
       "walls": { "g1": [["F", 0.5, 0.9, 1, 1.2]] }

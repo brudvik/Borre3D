@@ -21,7 +21,7 @@
       "box": [-209.5, -2824.4, 0.3, 9.6, 8.6, 3.2, 5.8],
       "shape": "gable",
       "wall": "white",
-      "roof": "#d8d6cc",
+      "roof": "#b8b7ae",
       "parts": { "plinth": 0.7, "chimneys": [[-1.5, 0, "brick"]] },
       "walls": {
         "l1": [["F", 0.2, 1, 1, 1.2], ["F", 0.5, 1, 1, 1.2], ["F", 0.8, 1, 1, 1.2]],
@@ -34,7 +34,7 @@
       "box": [-229.6, -2826.6, 0.25, 12.4, 8.4, 3, 5.2],
       "shape": "gable",
       "wall": "#8f3035",
-      "roof": "#d8d6cc",
+      "roof": "#b8b7ae",
       "isOutbuilding": true,
       "isOld": true,
       "parts": { "plinth": 0.4 },
@@ -44,7 +44,7 @@
       "box": [-237, -2817.6, 0.32, 6.6, 6, 2.2, 3.6],
       "shape": "gable",
       "wall": "#8f3035",
-      "roof": "#a59f94",
+      "roof": "#7c776f",
       "isOutbuilding": true,
       "parts": { "plinth": 0.2 },
       "walls": { "l1": [["D", 0.5, 0.05]] }
@@ -53,7 +53,7 @@
       "box": [-240.2, -2800.6, -1.08, 9.2, 5, 2.2, 3.4],
       "shape": "gable",
       "wall": "#8d8378",
-      "roof": "#d8d6cc",
+      "roof": "#b8b7ae",
       "isOutbuilding": true,
       "parts": { "plinth": 0.2 },
       "walls": { "l1": [["D", 0.5, 0.05]] }

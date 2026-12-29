@@ -15,7 +15,7 @@
       "box": [249.6, -4061.2, -1.57, 7.6, 5.4, 3, 4],
       "shape": "gable",
       "wall": "#aeb9c4",
-      "roof": "#50586a",
+      "roof": "#393e4b",
       "isOutbuilding": true,
       "parts": { "plinth": 0.3, "trim": "#aeb9c4" },
       "walls": { "l-1": [["D", 0.7, 0.05]] }
@@ -23,7 +23,6 @@
   ],
   "garden": {
     "trees": [
-      
       ["broadleaf", 243, -4070, 7],
       ["broadleaf", 238, -4066, 7],
       ["fruit", 232, -4060, 4.5],

@@ -20,7 +20,7 @@
       "box": [305.4, -3445.8, -1.27, 12.8, 9.6, 4.7, 8.6],
       "shape": "gable",
       "wall": "white",
-      "roof": "#71564f",
+      "roof": "#503d38",
       "isOld": true,
       "base": 16.8,
       "parts": {
@@ -59,7 +59,7 @@
       "box": [302.8, -3452.2, -1.27, 2.4, 2.4, 6.8, 9.6],
       "shape": "hip",
       "wall": "white",
-      "roof": "#a5524a",
+      "roof": "#743a34",
       "isOld": true,
       "base": 16.8,
       "parts": { "plinth": 0.3, "chimneys": [] },

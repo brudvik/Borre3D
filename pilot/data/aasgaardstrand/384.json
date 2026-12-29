@@ -1,0 +1,42 @@
+{
+  "id": "AASGAARDSTRAND-384",
+  "title": "Gult skur ved parkeringsplassen",
+  "facts": [
+    "Langt, gulmalt skur av stående bord med svart tak, bygd mellom 1960 og 1963",
+    "I 1960 sto det et gammelt, mørkt uthus her, og en hvit stolpe midt på plassen",
+    "Parkeringsplassen foran hadde fått asfalt, og fem biler sto oppstilt der den dagen bildet ble tatt"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115472, 115473, 115459B)",
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002668, 002656), der skuret ikke fins"
+  ],
+  "missing": [
+    "Når skuret ble bygget. Det vises fra dagen det første gang er med på et bilde",
+    "Bilene er fra bildet i 1963. Hvilke biler som sto der i mai 1964, vet vi ikke",
+    "Portene, som ikke er synlige på bildene"
+  ],
+  "basis": "photo",
+  "colours": "Gule bord og svart tak",
+  "from": "1963-07-20",
+  "buildings": [
+    {
+      "box": [352, -3786.9, 1.75, 12, 4.8, 2.3, 3.6],
+      "shape": "gable",
+      "wall": "#b98d4a",
+      "roof": "#3a3340",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.08, "boarded": true },
+      "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] }
+    }
+  ],
+  "garden": {
+    "cars": [
+      [360.1, -3793.6, "car", "#b8283a", -15],
+      [359.3, -3788.6, "car", "#9fb0ae", -10],
+      [359.9, -3786.3, "car", "#6fa3b8", -10],
+      [359, -3784, "car", "#5a2530", -10],
+      [359.6, -3781.8, "car", "#33506e", -10]
+    ],
+    "fences": [[[[339.3, -3798.6], [344.6, -3796.9], [349.8, -3793.4]], "grey", 1.3]]
+  }
+}

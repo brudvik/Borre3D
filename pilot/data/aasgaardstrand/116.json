@@ -20,7 +20,7 @@
       "box": [374.7, -3631, 0.4, 10.4, 5.8, 4.5, 7],
       "shape": "gable",
       "wall": "white",
-      "roof": "#d3cfc5",
+      "roof": "#b2aea6",
       "isOld": true,
       "base": 11.4,
       "parts": {
@@ -60,7 +60,7 @@
       "box": [372.7, -3623.8, 0.38, 8.6, 5.4, 3.1, 5.4],
       "shape": "gable",
       "wall": "white",
-      "roof": "#a8674e",
+      "roof": "#784a38",
       "isOld": true,
       "base": 12.2,
       "parts": {
@@ -76,7 +76,7 @@
             "low": 2.2,
             "roof": "lean",
             "wall": "white",
-            "roofColour": "#d3cfc5",
+            "roofColour": "#b2aea6",
             "features": [["k", 0.5, 1, 0.6, 0.6]]
           }
         ]

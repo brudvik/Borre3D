@@ -21,7 +21,7 @@
       "box": [444.4, -4211.6, 0.39, 13, 12.4, 5.6, 8.8],
       "shape": "hip",
       "wall": "#efe6cf",
-      "roof": "#33354a",
+      "roof": "#252736",
       "parts": {
         "plinth": 0.8,
         "chimneys": [[0, 0, "dark"]],
@@ -69,7 +69,7 @@
       "box": [438.4, -4197.6, 0.39, 5.6, 3.6, 2.2, 2.5],
       "shape": "gable",
       "wall": "#efe6cf",
-      "roof": "#9a968d",
+      "roof": "#726f68",
       "isOutbuilding": true,
       "parts": { "plinth": 0.1 },
       "walls": { "l1": [["D", 0.5, 0.05]] }

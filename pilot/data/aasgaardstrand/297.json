@@ -21,7 +21,7 @@
       "box": [-63.9, -3298.2, -1.12, 9.8, 8.6, 3.6, 6.8],
       "shape": "gable",
       "wall": "white",
-      "roof": "#b5696c",
+      "roof": "#834c4e",
       "parts": {
         "plinth": 0.8,
         "chimneys": [[0, 0, "white"]],

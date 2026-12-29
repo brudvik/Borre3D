@@ -21,7 +21,7 @@
       "box": [67.6, -3273.6, 0.05, 11.8, 9.6, 3, 5.2],
       "shape": "hip",
       "wall": "#5a2f2b",
-      "roof": "#a06158",
+      "roof": "#72453f",
       "parts": { "plinth": 1.2, "plinthColour": "#d8d4c8", "chimneys": [[1, 0, "white"]] },
       "walls": {
         "g1": [

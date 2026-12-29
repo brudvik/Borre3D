@@ -1,7 +1,10 @@
 {
   "id": "AASGAARDSTRAND-016",
   "title": "Hvitt hus med glassveranda",
-  "facts": ["Hvitt hus med gavl mot fjorden og en liten glassveranda ut mot hagen"],
+  "facts": [
+    "Hvitt hus med gavl mot fjorden og en liten glassveranda ut mot hagen",
+    "Verandaen hadde flatt, mørkt tak i 1963, og hagen var omgitt av en lav, hvit mur mot Smalgangen"
+  ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002628, 002655)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115473)",
@@ -17,7 +20,7 @@
       "box": [403.7, -3796.5, 0.26, 9.2, 9.2, 3.4, 6.9],
       "shape": "gable",
       "wall": "white",
-      "roof": "#7a5145",
+      "roof": "#563931",
       "isOld": true,
       "base": 15,
       "parts": {
@@ -32,7 +35,9 @@
             "high": 3.2,
             "low": 2.7,
             "features": [["G", 0.5, 1.1, 2.4, 1.3]],
-            "floor": 0
+            "floor": 0,
+            "roofColour": "#4c474e",
+            "sheet": true
           }
         ]
       },
@@ -51,9 +56,13 @@
       "box": [400, -3784.6, 0.3, 8, 5.5, 2.6, 4.7],
       "shape": "gable",
       "wall": "#d5d2c8",
-      "roof": "#7c4a3f",
+      "roof": "#58342d",
       "isOutbuilding": true,
       "base": 15.3
     }
-  ]
+  ],
+  "garden": {
+    "fences": [[[[403.1, -3804.1], [410.6, -3803.2], [415, -3799.9], [414.6, -3793.6]], "masonry", 0.8]],
+    "flagpoles": [[410.3, -3799.4, 9]]
+  }
 }

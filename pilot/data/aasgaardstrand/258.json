@@ -18,7 +18,7 @@
       "box": [161, -4002.4, -1.35, 6.8, 6.4, 2.5, 3.8],
       "shape": "gable",
       "wall": "#4a2522",
-      "roof": "#d2d2cb",
+      "roof": "#b2b2ac",
       "parts": { "plinth": 2, "plinthColour": "#dcd9cf", "trim": "#e6e2d6", "chimneys": [] },
       "walls": {
         "l-1": [

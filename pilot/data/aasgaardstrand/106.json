@@ -18,7 +18,7 @@
       "box": [244.6, -3616.4, 1.42, 8.4, 7.4, 4, 7.6],
       "shape": "gable",
       "wall": "white",
-      "roof": "#cdcac1",
+      "roof": "#aba8a1",
       "base": 29.4,
       "parts": {
         "plinth": 0.7,
@@ -34,7 +34,7 @@
             "low": 3.1,
             "roof": "lean",
             "wall": "white",
-            "roofColour": "#cdcac1",
+            "roofColour": "#aba8a1",
             "features": [["D", 0.35, 0.7], ["F", 0.75, 1.7, 1, 1.1]]
           },
           {
@@ -47,7 +47,7 @@
             "low": 3,
             "roof": "lean",
             "wall": "white",
-            "roofColour": "#cdcac1",
+            "roofColour": "#aba8a1",
             "features": [["F", 0.5, 1.6, 1.2, 1.1]]
           }
         ]
@@ -62,7 +62,7 @@
       "box": [230.8, -3625.3, -0.15, 5.4, 3.2, 2.2, 3.7],
       "shape": "gable",
       "wall": "white",
-      "roof": "#a9aba9",
+      "roof": "#828382",
       "isOutbuilding": true,
       "parts": { "plinth": 0.1 },
       "walls": { "g1": [["L", 0.5, 0.05, 2.2, 1.9, "#8d9698"]] }

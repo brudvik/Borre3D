@@ -20,7 +20,7 @@
       "box": [284.4, -2912, 0.01, 11.2, 8.8, 3.2, 5.8],
       "shape": "gable",
       "wall": "white",
-      "roof": "#a59f94",
+      "roof": "#7c776f",
       "parts": { "plinth": 0.7, "chimneys": [[0, 0, "brick"]] },
       "walls": {
         "l1": [["F", 0.2, 1, 1, 1.2], ["F", 0.5, 1, 1, 1.2], ["F", 0.8, 1, 1, 1.2]],
@@ -33,7 +33,7 @@
       "box": [273.6, -2910, -0.02, 8, 4.4, 2.2, 3.3],
       "shape": "gable",
       "wall": "#ece8dd",
-      "roof": "#d8d6cc",
+      "roof": "#b8b7ae",
       "isOutbuilding": true,
       "parts": { "plinth": 0.2 },
       "walls": { "l1": [["L", 0.5, 0.05, 2.2, 1.9, "#ece8dd"]] }

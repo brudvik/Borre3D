@@ -21,7 +21,7 @@
       "box": [158.8, -3078.4, -1.48, 10.6, 8.4, 3.3, 6.2],
       "shape": "gable",
       "wall": "#efe9d4",
-      "roof": "#c3c6c4",
+      "roof": "#a1a3a1",
       "parts": {
         "plinth": 0.9,
         "chimneys": [[1, 0, "white"]],
@@ -48,7 +48,7 @@
       "box": [150.6, -3068.4, -1.5, 4.6, 3.2, 2.2, 2.5],
       "shape": "gable",
       "wall": "#c79a3e",
-      "roof": "#a4504a",
+      "roof": "#743834",
       "isOutbuilding": true,
       "parts": { "plinth": 0.1 }
     }
@@ -57,7 +57,6 @@
     "trees": [
       ["spruce", 149, -3089, 9],
       ["spruce", 153, -3092, 8],
-      
       ["broadleaf", 176, -3091, 5],
       ["broadleaf", 143, -3078, 6]
     ]

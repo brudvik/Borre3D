@@ -44,8 +44,9 @@ for (const { garden } of TOWN) {
  * @param {string} kind - `boards`, `pickets`, `rail`, `grey`, `dark`, `masonry`, `stone` or `capped`, pickets on a wall
  * @param {number} long - metres
  * @param {number} high - metres
+ * @param {string} [colour] - of the paint, when it is not white
  */
-function addFenceLength(build, kind, long, high) {
+function addFenceLength(build, kind, long, high, colour) {
   if (kind == 'masonry') {
     build.box(long + 0.04, high + 0.5, 0.24, STREET_WALL, 0, -0.5, 0);
     return build.box(long + 0.04, 0.07, 0.34, whitePaint, 0, high, 0);
@@ -55,7 +56,7 @@ function addFenceLength(build, kind, long, high) {
     build.box(long + 0.04, 0.06, 0.36, RETAINING_WALL, 0, 0.04, 0);
   }
   if (kind == 'stone') return build.box(long + 0.04, high + 0.5, 0.45, foundationStone, 0, -0.5, 0);
-  const wood = kind == 'grey' ? GREY_BOARDS : whitePaint;
+  const wood = colour ? paint(colour, { kind: 1 }) : kind == 'grey' ? GREY_BOARDS : whitePaint;
   build.box(0.11, high + 0.45, 0.11, wood, -long / 2, -0.4, 0);
   if (kind == 'rail') {
     for (const at of [0.42, 0.95]) build.box(long, 0.13, 0.04, wood, 0, high * at - 0.1, 0.06);
@@ -68,7 +69,7 @@ function addFenceLength(build, kind, long, high) {
       build.box(0.09, high, 0.025, wood, ((i + 0.5) / count - 0.5) * long, 0.06, 0.075);
     return null;
   }
-  const boards = { grey: GREY_BOARDS, dark: DARK_BOARDS }[kind] ?? FENCE_BOARDS;
+  const boards = { grey: GREY_BOARDS, dark: DARK_BOARDS }[kind] ?? (colour ? wood : FENCE_BOARDS);
   build.box(long, high - 0.06, 0.05, boards, 0, 0.04, 0.05);
   if (kind == 'dark') return build.box(long + 0.03, 0.05, 0.12, DARK_BOARDS, 0, high, 0.03);
   return build.box(long + 0.03, 0.05, 0.15, wood, 0, high, 0.03);
@@ -77,14 +78,15 @@ function addFenceLength(build, kind, long, high) {
 /**
  * Builds a fence or a wall along a line. It follows the ground in steps, as such fences do.
  *
- * @param {Array} fence - the line in metres, the kind, the height, and for `capped` the top of the wall above the sea
+ * @param {Array} fence - the line in metres, the kind, the height, for `capped` the top of the wall above the sea or
+ *   null, and the colour if it is not white
  */
-function buildTownFence([line, kind, high, top]) {
+function buildTownFence([line, kind, high, top, colour]) {
   walkAlong(
     line,
     (x, y, long, angle) => {
       const build = createBuilder(x, y, top ?? groundHeight(x, y), angle, sharedTile(x, y));
-      addFenceLength(build, kind, long, high);
+      addFenceLength(build, kind, long, high, colour);
       obstacles.push([x, y, angle, long / 2 + 0.1, 0.35]);
     },
     kind == 'masonry' || kind == 'stone' ? 1.6 : 2.2,
