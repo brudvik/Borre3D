@@ -1,0 +1,34 @@
+{
+  "id": "BORRE-232",
+  "title": "Låven på Køltzow gartneri",
+  "facts": ["Uthus med saltak ved jordet vest for driftsbygningen på gartneriet"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Kart fra 1954 og 1964"
+  ],
+  "missing": ["Farge, porter og vinduer"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [233.7, -704, 1.02, 12.8, 6.8, 3.2, 6],
+      "shape": "gable",
+      "wall": "#6d3132",
+      "roof": "#8f8b82",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.2,
+        "boarded": true
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.05, 2.8, 2.6],
+          ["F", 0.65, 1.2, 0.9, 0.8]
+        ],
+        "l-1": [["F", 0.5, 1.2, 0.9, 0.8]],
+        "g1": [["O", 0.5, 3.6, 0.9, 1.1]],
+        "g-1": [["G2", 0.5, 0.1, 1.4, 2]]
+      }
+    }
+  ]
+}
