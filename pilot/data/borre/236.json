@@ -1,0 +1,81 @@
+{
+  "id": "BORRE-236",
+  "title": "Det hvite huset på Glenne",
+  "facts": [
+    "Hvitt hus med rødbrunt teglsteinstak, to piper og en tverrgavl mot nord",
+    "Et stort hestekastanjetre og frukttrær sto rundt huset. I mai 1950 blomstret de",
+    "Huset hørte til den gamle gården Glenne, sammen med det lange uthuset bak"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 22277 fra 9. mai 1950 (Nasjonalbiblioteket)",
+    "Widerøes skråfoto nr. 103125 fra 3. september 1956 (Nasjonalbiblioteket)",
+    "Widerøes skråfoto nr. 128831 fra 24. juni 1959 (Nasjonalbiblioteket)",
+    "Widerøes fargefoto nr. 115413 fra 20. juli 1963 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hvem som bodde her", "Når det ble bygd", "Hvordan sørsiden så ut"],
+  "basis": "drawn",
+  "address": "Inger Alver Gløersens vei 9",
+  "property": "12/1",
+  "buildings": [
+    {
+      "box": [-834.4, -265.7, 0, 13.2, 7.4, 3.8, 7],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "redBrown",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.4,
+        "chimneys": [
+          [1.5, -0.3, "brick"],
+          [-1.6, -0.3, "brick"]
+        ],
+        "wings": [
+          {
+            "from": -3,
+            "to": 0.5,
+            "out": 0.12,
+            "eave": 4.7,
+            "ridge": 6.75,
+            "back": true,
+            "features": [["T", 0.5, 4.1, 0.95, 1.35]]
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [
+          ["T", 0.12, 1.1, 1, 1.4],
+          ["T", 0.5, 1.1, 1, 1.4],
+          ["T", 0.82, 1.1, 1, 1.4]
+        ],
+        "g1": [
+          ["T", 0.28, 1.1, 1, 1.4],
+          ["T", 0.72, 1.1, 1, 1.4],
+          ["T", 0.5, 4.1, 0.95, 1.2]
+        ],
+        "l1": [
+          ["T", 0.14, 1.1, 1, 1.4],
+          ["D", 0.42, 0.2],
+          ["T", 0.62, 1.1, 1, 1.4],
+          ["T", 0.86, 1.1, 1, 1.4]
+        ],
+        "g-1": [
+          ["T", 0.3, 1.1, 1, 1.4],
+          ["T", 0.7, 1.1, 1, 1.4],
+          ["T", 0.5, 4.1, 0.95, 1.2]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", -820.5, -272.5, 13],
+      ["fruit", -820, -263, 5]
+    ],
+    "bushes": [
+      ["bush", -815, -256, 2.6],
+      ["bush", -819, -268.5, 1.7],
+      ["fruit", -845, -271, 4]
+    ]
+  }
+}
