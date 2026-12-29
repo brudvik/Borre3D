@@ -4,6 +4,7 @@
   "facts": ["Toetasjes hvitt hus med lyst tak og hage med frukttrær ned mot veien"],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002658, 002669)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115474, 115475)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
   ],
@@ -16,23 +17,26 @@
     {
       "box": [242.6, -3994.4, 1.5, 11, 9.2, 5.6, 7.9],
       "shape": "gable",
-      "wall": "white",
-      "roof": "#9b9685",
+      "wall": "#efeadb",
+      "roof": "#a39d8e",
       "parts": {
-        "plinth": 0.6,
+        "plinth": 0.15,
         "chimneys": [[1, -0.3, "brick"]],
         "annexes": [
           {
             "face": "g",
-            "from": -3,
-            "to": 1.5,
-            "out": 2,
-            "high": 2.8,
-            "low": 2.4,
-            "roof": "lean",
-            "wall": "white"
+            "back": true,
+            "from": -1.2,
+            "to": 4.4,
+            "out": 2.2,
+            "high": 3.4,
+            "low": 3.3,
+            "roof": "flat",
+            "wall": "#efeadb",
+            "roofColour": "#b0694a"
           }
-        ]
+        ],
+        "plinthColour": "#e6e1d2"
       },
       "walls": {
         "l1": [
@@ -68,6 +72,15 @@
       ["fruit", 262, -3999.5, 3.4],
       ["fruit", 268, -3999, 3.4],
       ["spruce", 233, -4005, 9]
+    ],
+    "bushes": [
+      ["bush", 250.4, -4001.0, 2.2],
+      ["bush", 250.9, -3999.3, 2.6],
+      ["bush", 250.4, -3997.6, 3.0],
+      ["bush", 250.9, -3995.9, 2.2],
+      ["bush", 250.4, -3994.2, 2.6],
+      ["bush", 250.9, -3992.5, 3.0],
+      ["bush", 250.4, -3990.8, 2.2]
     ]
   },
   "replaces": [[265, -3990.3]]
