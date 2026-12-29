@@ -1,0 +1,65 @@
+{
+  "id": "AASGAARDSTRAND-176",
+  "title": "Hvitt hus i kurven ved Kayes gate",
+  "facts": ["To sammenbygde hvite hus med hver sin takfarge på hjørnet der Kayes gate tar av"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002657, 002630)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115474)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggen mot vest"],
+  "basis": "photo",
+  "colours": "Hvitt. Lyst tak på den ene delen, brunt på den andre",
+  "address": "Stangs gate 6",
+  "property": "112/31",
+  "buildings": [
+    {
+      "box": [426.2, -3942, 0.33, 11.6, 7.2, 4.6, 7.4],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#6d5a54",
+      "isOld": true,
+      "parts": { "plinth": 0.5, "chimneys": [] },
+      "walls": {
+        "g1": [["T", 0.38, 4.2, 1, 1.2], ["T", 0.62, 4.2, 1, 1.2], ["T", 0.5, 1.1, 1, 1.4]],
+        "l-1": [
+          ["T", 0.2, 1.1, 1, 1.4],
+          ["T", 0.5, 1.1, 1, 1.4],
+          ["T", 0.8, 1.1, 1, 1.4],
+          ["T", 0.3, 3.1, 1, 1.2],
+          ["T", 0.7, 3.1, 1, 1.2]
+        ],
+        "l1": [["T", 0.8, 1.1, 1, 1.3]],
+        "g-1": [["T", 0.5, 1.1, 1, 1.4]]
+      }
+    },
+    {
+      "box": [426.7, -3950, -1.22, 9.6, 8.8, 3.6, 6.6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#cdc9bd",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [[2, 0, "dark"], [-1.8, 0, "dark"]],
+        "wings": [
+          {
+            "from": -2.2,
+            "to": 2.6,
+            "out": 1.4,
+            "eave": 3.5,
+            "ridge": 5.8,
+            "features": [["S", 0.28, 1.2, 1.4, 1.5], ["S", 0.7, 1.2, 1.4, 1.5]],
+            "back": true
+          }
+        ]
+      },
+      "walls": {
+        "g1": [["T", 0.3, 1.1, 1, 1.4], ["T", 0.7, 1.1, 1, 1.4], ["T", 0.36, 4, 0.8, 1.2], ["T", 0.64, 4, 0.8, 1.2]],
+        "l1": [["T", 0.2, 1.1, 1, 1.4], ["T", 0.5, 1.1, 1, 1.4], ["T", 0.8, 1.1, 1, 1.4]],
+        "l-1": [["T", 0.12, 1.1, 1, 1.4], ["T", 0.92, 1.1, 1, 1.4]]
+      }
+    }
+  ]
+}
