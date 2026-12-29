@@ -1,0 +1,43 @@
+{
+  "id": "BORRE-240",
+  "title": "Låven på Glenne",
+  "facts": [
+    "Låve av stående, værgrå bord med rødlig skjær, lyst bølgeblikktak og grunnmur med kjellerdør mot nordøst",
+    "Den kom mellom 1950 og 1956, der det sto en eldre, mørk låve"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 22277 fra 9. mai 1950 (Nasjonalbiblioteket)",
+    "Widerøes skråfoto nr. 103125 fra 3. september 1956 (Nasjonalbiblioteket)",
+    "Widerøes skråfoto nr. 128831 fra 24. juni 1959 (Nasjonalbiblioteket)",
+    "Widerøes fargefoto nr. 115413 fra 20. juli 1963 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hva slags dyr og avling den ble brukt til", "Når den ble revet"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [-811.3, -326, -1.365, 17.2, 8.7, 5, 7.8],
+      "shape": "gable",
+      "wall": "#8f7f76",
+      "roof": "#b9c1b5",
+      "isOutbuilding": true,
+      "parts": {
+        "boarded": true,
+        "plinth": 0.7
+      },
+      "walls": {
+        "l-1": [
+          ["F", 0.39, 2.6, 1, 0.85],
+          ["O", 0.6, 1.75, 0.55, 0.5],
+          ["X", 0.84, -0.75, 1.7, 1.7, "#665c53"]
+        ],
+        "l1": [
+          ["L", 0.35, 0.4, 3.2, 3],
+          ["G2", 0.75, 0.4, 1.1, 2]
+        ],
+        "g1": [["O", 0.5, 5.3, 0.8, 0.9]],
+        "g-1": [["L", 0.5, 0.4, 2.8, 2.8]]
+      }
+    }
+  ]
+}
