@@ -1,0 +1,43 @@
+{
+  "id": "AASGAARDSTRAND-322",
+  "title": "Hytte i granskogen",
+  "facts": ["Liten hytte som ligger skjult mellom høye graner"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002699, norgeibilder 1960)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Farger, vinduer og høyder er antatt"],
+  "basis": "assumed",
+  "colours": "Antatt mørkerød",
+  "address": "Lønneveien 48",
+  "property": "2/93",
+  "buildings": [
+    {
+      "box": [-249.3, -3929.3, 0.02, 8, 6, 2.4, 4],
+      "shape": "gable",
+      "wall": "#6e3a38",
+      "roof": "#8a5f5a",
+      "parts": { "plinth": 0.4, "chimneys": [] },
+      "walls": {
+        "g1": [["F", 0.5, 1, 1.1, 1.2]],
+        "l1": [["F", 0.3, 1, 1.1, 1.2], ["D", 0.7, 0.1]],
+        "l-1": [["F", 0.5, 1, 1.1, 1.2]],
+        "g-1": [["F", 0.5, 1, 1.1, 1.2]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["spruce", -256, -3938, 14],
+      ["spruce", -250, -3941, 15],
+      ["spruce", -262, -3935, 14],
+      ["spruce", -268, -3941, 14],
+      ["spruce", -275, -3936, 15],
+      ["spruce", -280, -3941, 14],
+      ["spruce", -243, -3938, 14],
+      ["spruce", -235, -3940, 15],
+      ["spruce", -229, -3943, 14]
+    ]
+  }
+}
