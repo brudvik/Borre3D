@@ -4,21 +4,21 @@
   "facts": ["Etterkrigshus med bratt, grått tak som går lenger ned over stua enn over resten av huset"],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002675, 002693)",
-    "Fargefoto fra fly av Widerøe 20. juli 1963 (115597)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115597, 115603, 115472, HTK-115458A)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
   ],
   "missing": ["Veggen mot vest"],
   "basis": "photo",
-  "colours": "Kremhvitt med grått tak",
+  "colours": "Hvitt med gråbrunt tak",
   "address": "Grev Wedels gate 26",
   "property": "1/9",
   "buildings": [
     {
-      "box": [-11, -3702.5, -1.81, 8, 7.4, 3.7, 7.3],
+      "box": [-11.8, -3702.2, -1.81, 8, 7.4, 3.7, 7.3],
       "shape": "gable",
-      "wall": "#e6e1d2",
-      "roof": "#55514d",
+      "wall": "#dfe1df",
+      "roof": "#6f6963",
       "base": 45.9,
       "parts": {
         "plinth": 0.6,
@@ -33,8 +33,8 @@
             "high": 3.7,
             "low": 2.66,
             "roof": "lean",
-            "wall": "#e6e1d2",
-            "roofColour": "#55514d",
+            "wall": "#dfe1df",
+            "roofColour": "#6f6963",
             "features": [["G", 0.5, 0.9, 1.5, 1.4]]
           }
         ]
@@ -50,11 +50,48 @@
       "box": [-20.4, -3694.6, -1.81, 3.6, 3, 2.2, 3.7],
       "shape": "gable",
       "wall": "white",
-      "roof": "#55514d",
+      "roof": "#6f6963",
       "isOutbuilding": true,
       "parts": { "plinth": 0.1 },
       "walls": { "l-1": [["k", 0.5, 1, 0.6, 0.7]], "l1": [["D", 0.5, 0.05]] }
     }
   ],
-  "garden": { "trees": [["fruit", 2, -3700, 3.5], ["fruit", 8, -3706, 3.5], ["broadleaf", -24, -3708, 5]] }
+  "garden": {
+    "trees": [
+      ["broadleaf", -24, -3708, 5],
+      ["fruit", 9.5, -3702.5, 3],
+      ["fruit", 9.8, -3710, 3],
+      ["fruit", 1, -3713.5, 4],
+      ["broadleaf", 8, -3714.5, 4],
+      ["fruit", -3, -3716.5, 3.5],
+      ["fruit", 5, -3708.8, 3],
+      ["broadleaf", -21, -3706.5, 4]
+    ],
+    "bushes": [
+      ["broadleaf", -13.0, -3693.0, 1.3],
+      ["broadleaf", -11.8, -3693.1, 1.3],
+      ["broadleaf", -9.2, -3693.7, 1.3],
+      ["broadleaf", -6.9, -3693.7, 1.7],
+      ["broadleaf", -5.7, -3694.3, 1.7],
+      ["broadleaf", -3.8, -3694.4, 1.4],
+      ["broadleaf", -1.4, -3694.8, 1.4],
+      ["broadleaf", 1.3, -3695.4, 1.2],
+      ["broadleaf", 3.3, -3695.4, 1.4],
+      ["broadleaf", 4.8, -3696.0, 1.7],
+      ["broadleaf", 6.7, -3696.0, 1.4],
+      ["broadleaf", 8.4, -3696.1, 1.3],
+      ["broadleaf", 9.8, -3697.0, 1.6],
+      ["broadleaf", 11.2, -3697.9, 1.7],
+      ["broadleaf", 11.7, -3699.2, 1.2],
+      ["broadleaf", 11.8, -3702.1, 1.4],
+      ["broadleaf", 12.0, -3703.3, 1.4],
+      ["broadleaf", 12.1, -3705.5, 1.0],
+      ["broadleaf", 12.0, -3706.8, 1.0],
+      ["broadleaf", 12.2, -3708.3, 1.9],
+      ["broadleaf", 12.2, -3709.8, 1.4],
+      ["broadleaf", 12.1, -3711.8, 1.2],
+      ["broadleaf", 12.1, -3714.8, 1.7],
+      ["broadleaf", 12.7, -3716.4, 1.6]
+    ]
+  }
 }

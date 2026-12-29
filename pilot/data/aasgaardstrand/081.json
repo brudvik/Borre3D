@@ -1,60 +1,102 @@
 {
   "id": "AASGAARDSTRAND-081",
   "title": "Hvitt hus med bratt tak",
-  "facts": ["Etterkrigshus med bratt, grått tak som går lenger ned over stua enn over resten av huset"],
+  "facts": [
+    "Etterkrigshus med bratt, grått tak som går lenger ned over stua enn over resten av huset",
+    "Uthuset står i vinkel like ved huset, og hagen var i 1963 full av trær og busker"
+  ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002675, H-007)",
-    "Fargefoto fra fly av Widerøe 20. juli 1963 (115597, 115603)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115597, 115603, 115472, HTK-115458A)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
   ],
   "missing": ["Veggen mot vest"],
   "basis": "photo",
-  "colours": "Kremhvitt med grått tak",
+  "colours": "Kremhvitt med gråbrunt tak",
   "address": "Grev Wedels gate 12C",
   "property": "1/10",
   "buildings": [
     {
-      "box": [30.3, -3731, -1.65, 8.3, 7.4, 3.7, 7.4],
+      "box": [30.8, -3730.9, -1.65, 8.3, 7.4, 3.7, 7.4],
       "shape": "gable",
-      "wall": "#e6e1d2",
-      "roof": "#55514d",
+      "wall": "#dbd2b6",
+      "roof": "#6f6963",
       "base": 43.8,
       "parts": {
         "plinth": 0.6,
-        "chimneys": [[-1, 0, "brick"]],
+        "chimneys": [[-0.6, 0, "brick"]],
         "annexes": [
           {
             "face": "l",
             "back": true,
             "from": -4.15,
-            "to": 0,
-            "out": 1.1,
+            "to": 0.7,
+            "out": 1.7,
             "high": 3.7,
-            "low": 2.66,
+            "low": 2.4,
             "roof": "lean",
-            "wall": "#e6e1d2",
-            "roofColour": "#55514d",
-            "features": [["G", 0.5, 0.9, 1.6, 1.4]]
+            "wall": "#dbd2b6",
+            "roofColour": "#6f6963",
+            "features": [["F", 0.6, 0.9, 1.3, 1.3]]
           }
         ]
       },
       "walls": {
-        "l-1": [["G", 0.76, 1.6, 1.5, 1.3]],
+        "l-1": [["F", 0.8, 1.2, 1.2, 1.3]],
         "l1": [["D", 0.45, 0.5], ["F", 0.2, 1.3, 1.1, 1.2], ["F", 0.8, 1.3, 1.1, 1.2]],
         "g-1": [["F", 0.3, 1.3, 1.1, 1.2], ["F", 0.7, 1.3, 1.1, 1.2], ["F", 0.5, 4.2, 1.2, 1.1]],
-        "g1": [["F", 0.3, 1.3, 1.1, 1.2], ["F", 0.38, 4.2, 1.1, 1.1], ["k", 0.62, 4.3, 0.5, 0.8]]
+        "g1": [["F", 0.42, 1.3, 1.4, 1.2], ["k", 0.82, 1.1, 0.5, 1.1], ["F", 0.5, 4.2, 1.1, 1.1]]
       }
     },
     {
-      "box": [24, -3722.8, -1.65, 4.4, 3.4, 2.3, 3.9],
+      "box": [21.3, -3724.9, -0.05, 5, 3.6, 2.3, 3.9],
       "shape": "gable",
-      "wall": "white",
-      "roof": "#55514d",
+      "wall": "#dbd2b6",
+      "roof": "#6f6963",
       "isOutbuilding": true,
       "parts": { "plinth": 0.1 },
       "walls": { "l1": [["D", 0.4, 0.05]], "l-1": [["k", 0.5, 1, 0.8, 0.9]] }
     }
   ],
-  "garden": { "trees": [["broadleaf", 43, -3726, 6], ["fruit", 40, -3737, 3.5], ["fruit", 44, -3732, 3.5]] }
+  "garden": {
+    "trees": [
+      ["broadleaf", 36.5, -3738.5, 5.5],
+      ["broadleaf", 42, -3726, 5],
+      ["broadleaf", 40.5, -3733.5, 4.5],
+      ["fruit", 25, -3738.5, 4],
+      ["broadleaf", 22, -3735, 5],
+      ["broadleaf", 18.5, -3731, 5.5],
+      ["fruit", 28, -3738.8, 3.5],
+      ["fruit", 19, -3738, 3.5]
+    ],
+    "bushes": [
+      ["broadleaf", 14.1, -3717.8, 1.3],
+      ["broadleaf", 16.0, -3719.2, 1.7],
+      ["broadleaf", 18.2, -3719.8, 1.3],
+      ["broadleaf", 19.3, -3720.1, 1.4],
+      ["broadleaf", 21.8, -3719.5, 1.9],
+      ["broadleaf", 24.5, -3720.1, 1.7],
+      ["broadleaf", 26.3, -3720.3, 1.4],
+      ["broadleaf", 29.0, -3720.0, 1.7],
+      ["broadleaf", 30.4, -3720.0, 1.6],
+      ["broadleaf", 32.7, -3720.8, 1.4],
+      ["broadleaf", 34.2, -3720.3, 1.9],
+      ["broadleaf", 36.0, -3720.9, 1.2],
+      ["broadleaf", 38.9, -3720.4, 1.0],
+      ["broadleaf", 40.5, -3720.6, 1.3],
+      ["broadleaf", 42.4, -3720.7, 1.0],
+      ["broadleaf", 44.6, -3721.2, 1.2],
+      ["broadleaf", 37.5, -3740.5, 1.6],
+      ["broadleaf", 40.9, -3740.2, 2.2],
+      ["broadleaf", 41.3, -3739.7, 1.9],
+      ["broadleaf", 43.5, -3738.8, 1.3],
+      ["broadleaf", 45.7, -3739.0, 1.6],
+      ["broadleaf", 47.6, -3738.0, 2.0],
+      ["broadleaf", 50.5, -3738.1, 1.7],
+      ["broadleaf", 53.8, -3738.0, 1.7],
+      ["broadleaf", 55.2, -3737.1, 1.7],
+      ["broadleaf", 58.2, -3737.3, 1.2]
+    ]
+  }
 }
