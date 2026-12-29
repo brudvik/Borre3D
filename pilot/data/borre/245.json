@@ -1,0 +1,88 @@
+{
+  "id": "BORRE-245",
+  "title": "Hytta mellom bjørkene på Glenne",
+  "facts": [
+    "Bygning av mørkt tømmer eller mørke bord med lyst tak, to piper og en fløy mot sør, godt gjemt blant bjørk og gran"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 128831 fra 24. juni 1959 (Nasjonalbiblioteket)",
+    "Widerøes fargefoto nr. 115413 fra 20. juli 1963 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hvem som bodde her", "Når det ble bygd", "Bilder fra sør og vest"],
+  "basis": "photo",
+  "address": "Inger Alver Gløersens vei 15",
+  "property": "12/44",
+  "buildings": [
+    {
+      "box": [-918, -383.3, 0.18, 14.5, 8.3, 2.9, 5.3],
+      "shape": "gable",
+      "wall": "#5d4a3c",
+      "roof": "#a8a59c",
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": [
+          [1.5, -0.2, "brick"],
+          [-2.5, -0.2, "white"]
+        ]
+      },
+      "walls": {
+        "l-1": [
+          ["F", 0.2, 1.1, 1.2, 1.2],
+          ["F", 0.4, 1.1, 1.2, 1.2],
+          ["D", 0.6, 0.3],
+          ["F", 0.82, 1.1, 1.2, 1.2]
+        ],
+        "g1": [
+          ["F", 0.3, 1.1, 1.2, 1.2],
+          ["F", 0.7, 1.1, 1.2, 1.2]
+        ],
+        "l1": [
+          ["F", 0.2, 1.1, 1.2, 1.2],
+          ["F", 0.45, 1.1, 1.2, 1.2]
+        ],
+        "g-1": [["F", 0.5, 1.1, 1.2, 1.2]]
+      }
+    },
+    {
+      "box": [-914.6, -393.8, -1.389, 11.5, 7, 2.9, 5],
+      "shape": "gable",
+      "wall": "#5d4a3c",
+      "roof": "#a8a59c",
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true
+      },
+      "walls": {
+        "l-1": [
+          ["F", 0.25, 1.1, 1.2, 1.2],
+          ["F", 0.5, 1.1, 1.2, 1.2],
+          ["F", 0.75, 1.1, 1.2, 1.2]
+        ],
+        "l1": [
+          ["F", 0.3, 1.1, 1.2, 1.2],
+          ["F", 0.7, 1.1, 1.2, 1.2]
+        ],
+        "g1": [["F", 0.5, 1.1, 1.6, 1.2]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-927.7, -374.6, 0.2, 4.4, 3.6, 2, 2.9],
+      "shape": "gable",
+      "wall": "#5d4a3c",
+      "roof": "#a8a59c",
+      "isOutbuilding": true,
+      "parts": {
+        "boarded": true
+      },
+      "walls": {
+        "l1": [["G2", 0.5, 0.05, 0.85, 1.8]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ]
+}
