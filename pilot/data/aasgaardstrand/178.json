@@ -1,0 +1,65 @@
+{
+  "id": "AASGAARDSTRAND-178",
+  "title": "Mørke hus med skifertak nederst i Stangs gate",
+  "facts": ["Lave hus med mørke skifertak, brun kledning og hvite dører, i en tett hage"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002657, 002630)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115474)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Brunt og hvitt med mørke tak",
+  "address": "Stangs gate 10",
+  "property": "112/35",
+  "buildings": [
+    {
+      "box": [449, -3976.8, 0.22, 10.2, 7.6, 2.9, 5.1],
+      "shape": "gable",
+      "wall": "#7a675b",
+      "roof": "#454a57",
+      "isOld": true,
+      "parts": { "plinth": 0.5, "trim": "#ddd8cc", "chimneys": [[0, 0, "brick"]] },
+      "walls": {
+        "g1": [["D", 0.35, 0.2], ["F", 0.7, 1, 1.2, 1.2]],
+        "l1": [["F", 0.25, 1, 1.1, 1.1], ["F", 0.7, 1, 1.1, 1.1]],
+        "l-1": [["F", 0.3, 1, 1.1, 1.1], ["F", 0.7, 1, 1.1, 1.1]],
+        "g-1": [["F", 0.5, 1, 1.1, 1.1]]
+      }
+    },
+    {
+      "box": [440.4, -3984.8, -1.45, 8.8, 7.6, 2.7, 4.9],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#a8694e",
+      "isOld": true,
+      "parts": { "plinth": 0.5, "chimneys": [[1, 0, "brick"]] },
+      "walls": {
+        "l-1": [["T", 0.3, 1, 1, 1.2], ["T", 0.7, 1, 1, 1.2]],
+        "g1": [["T", 0.5, 1, 1, 1.2]],
+        "l1": [["D", 0.5, 0.2], ["T", 0.2, 1, 1, 1.2], ["T", 0.8, 1, 1, 1.2]]
+      }
+    },
+    {
+      "box": [445, -3992.8, -1.45, 5.6, 4.8, 2.2, 2.7],
+      "shape": "gable",
+      "wall": "grey",
+      "roof": "#b9c2c6",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "l-1": [["D", 0.5, 0.05]] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 456, -3984, 4],
+      ["fruit", 452, -3990, 4],
+      ["broadleaf", 459, -3992, 5],
+      ["fruit", 449, -3998, 4],
+      ["broadleaf", 436, -3972.5, 5],
+      ["broadleaf", 457, -3977, 4]
+    ]
+  },
+  "replaces": [[451, -3980.9], [469.4, -3955.1], [451.3, -3936]]
+}
