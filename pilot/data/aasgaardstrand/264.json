@@ -1,0 +1,78 @@
+{
+  "id": "AASGAARDSTRAND-264",
+  "title": "Hvitt vinkelhus øverst i Karminveien",
+  "facts": [
+    "Hvitt hus med lyst tak helt i kanten av storskogen, med okergult uthus bak",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115445, 115446)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Hvitt med gule lister og lysegrått tak",
+  "address": "Karminveien 3",
+  "property": "2/172",
+  "buildings": [
+    {
+      "box": [158.8, -3078.4, -1.48, 10.6, 8.4, 3.3, 6.2],
+      "shape": "gable",
+      "wall": "#efe9d4",
+      "roof": "#c3c6c4",
+      "parts": {
+        "plinth": 0.9,
+        "chimneys": [[1, 0, "white"]],
+        "wings": [
+          {
+            "from": -5.2,
+            "to": -0.6,
+            "out": 2.4,
+            "eave": 3.6,
+            "ridge": 6.4,
+            "features": [["F", 0.5, 4, 1.2, 1.2], ["F", 0.5, 1.1, 1.6, 1.4]],
+            "back": true
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [["F", 0.62, 1.1, 1.4, 1.2], ["F", 0.84, 1.1, 1.4, 1.2]],
+        "g1": [["F", 0.5, 1.1, 1.1, 1.1]],
+        "g-1": [["F", 0.3, 1.1, 1.1, 1.1], ["F", 0.7, 1.1, 1.1, 1.1]],
+        "l1": [["F", 0.5, 1.1, 1.1, 1.1], ["D", 0.8, 0.2]]
+      }
+    },
+    {
+      "box": [150.6, -3068.4, -1.5, 4.6, 3.2, 2.2, 2.5],
+      "shape": "gable",
+      "wall": "#c79a3e",
+      "roof": "#a4504a",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.1 }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["spruce", 149, -3089, 9],
+      ["spruce", 153, -3092, 8],
+      ["spruce", 170, -3086, 6],
+      ["broadleaf", 176, -3091, 5],
+      ["broadleaf", 143, -3078, 6]
+    ]
+  },
+  "replaces": [
+    [184.0, -3006.0],
+    [125.0, -3003.0],
+    [129.0, -3019.0],
+    [168.0, -3090.0],
+    [112.0, -3054.0],
+    [84.0, -3024.0],
+    [81.0, -3006.0],
+    [15.0, -3016.0],
+    [26.0, -3041.0],
+    [42.0, -3076.0],
+    [-15.0, -3053.0]
+  ]
+}
