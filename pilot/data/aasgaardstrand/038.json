@@ -1,9 +1,13 @@
 {
   "id": "AASGAARDSTRAND-038",
   "title": "Hvitt hus med utbygg mot hagen",
-  "facts": ["Hvitt hus med framskutt gavl mot hagen og fjorden"],
+  "facts": [
+    "Hvitt hus med framskutt gavl mot hagen og fjorden",
+    "På nordsiden sto et lite uthus med rødt tak og et hvitt skur med flatt tak, og foran huset en liten terrasse med hvitt gjerde"
+  ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002627, 002667)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115470)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115471)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
@@ -40,15 +44,44 @@
         "g1": [["T", 0.3, 2.2, 1, 1.3], ["T", 0.7, 2.2, 1, 1.3], ["T", 0.5, 4.9, 0.9, 1.1]],
         "l1": [["T", 0.2, 2.2, 1, 1.3], ["T", 0.5, 2.2, 1, 1.3], ["T", 0.8, 2.2, 1, 1.3]]
       }
+    },
+    {
+      "box": [336.2, -3650.2, 0.2, 5.2, 3.8, 2.3, 3.8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#7d5340",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "g1": [["k", 0.5, 1.2, 0.8, 0.8]], "l1": [["D", 0.4, 0.1]], "l-1": [], "g-1": [] }
+    },
+    {
+      "box": [343.4, -3648.5, 0.2, 5, 3.8, 2.2, 2.3],
+      "shape": "flat",
+      "wall": "white",
+      "roof": "#8f7a70",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "g1": [["F", 0.5, 1.3, 1.4, 0.35]], "l1": [], "l-1": [], "g-1": [] }
     }
   ],
   "garden": {
     "trees": [
-      ["broadleaf", 349, -3652, 5],
+      ["broadleaf", 330.5, -3667.5, 4.5],
       ["fruit", 355, -3657, 4],
-      ["fruit", 362, -3655, 4],
-      ["fruit", 352, -3664, 4]
+      ["broadleaf", 339, -3671.5, 6],
+      ["fruit", 352, -3664, 3.5]
     ],
-    "hedges": [[[[340, -3646.5], [360, -3643.5]], 1.2, 1]]
+    "bushes": [
+      ["bush", 348.5, -3650, 1.6],
+      ["bush", 352, -3654, 1.4],
+      ["bush", 346, -3664, 1.6],
+      ["bush", 357.5, -3649.5, 1.5]
+    ],
+    "fences": [
+      [[[346.4, -3646], [353.7, -3644.6], [361, -3642.8]], "boards", 1.4],
+      [[[343, -3656.4], [345.4, -3657], [346.8, -3662.6], [342.8, -3664.6]], "boards", 0.9],
+      [[[332.6, -3667.2], [340.6, -3664.6]], "boards", 1.1]
+    ]
   }
 }

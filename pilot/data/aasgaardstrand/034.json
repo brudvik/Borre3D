@@ -4,6 +4,7 @@
   "facts": ["Lavt hvitt hus nesten gjemt bak store trær"],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002626)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115457)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115472)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
@@ -17,7 +18,7 @@
       "box": [344.6, -3698.3, -1.4, 12.4, 8.5, 2.7, 5.9],
       "shape": "gable",
       "wall": "white",
-      "roof": "#5e382c",
+      "roof": "#59403a",
       "isOld": true,
       "base": 19,
       "parts": {
