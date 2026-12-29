@@ -1,0 +1,83 @@
+{
+  "id": "AASGAARDSTRAND-279",
+  "title": "Rød hytte med tårnrom",
+  "facts": [
+    "Rød hytte med et lite tårnrom midt på taket og glassveranda i hele bredden",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115466, 115481, 115446)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Rød med hvite vinduer og grått tak",
+  "address": "Karminveien 18",
+  "property": "2/199",
+  "buildings": [
+    {
+      "box": [170.4, -3233, -1.52, 7.8, 7.6, 2.7, 4],
+      "shape": "hip",
+      "wall": "#9a2a34",
+      "roof": "#aba9a4",
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [],
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": -4.6,
+            "to": 4.6,
+            "out": 1.8,
+            "high": 2.6,
+            "low": 2.2,
+            "roof": "lean",
+            "wall": "#9a2a34",
+            "roofColour": "#aba9a4",
+            "features": [
+              ["G", 0.12, 0.9, 1.6, 1.3],
+              ["G", 0.32, 0.9, 1.6, 1.3],
+              ["G", 0.68, 0.9, 1.6, 1.3],
+              ["G", 0.88, 0.9, 1.6, 1.3],
+              ["L", 0.5, 0.1, 1.2, 2, "#ece8dd"]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [],
+        "g1": [["F", 0.5, 1, 1.1, 1.1]],
+        "g-1": [["F", 0.5, 1, 1.1, 1.1]],
+        "l1": [["F", 0.5, 1, 1.1, 1.1]]
+      }
+    },
+    {
+      "box": [170.2, -3233, -1.52, 3.8, 3.8, 5.6, 6.8],
+      "shape": "gable",
+      "wall": "#9a2a34",
+      "roof": "#aba9a4",
+      "parts": { "plinth": 0.2, "chimneys": [] },
+      "walls": {
+        "l-1": [["F", 0.3, 4.2, 0.9, 1.2], ["F", 0.7, 4.2, 0.9, 1.2]],
+        "g1": [["F", 0.5, 4.3, 0.9, 1]],
+        "g-1": [["F", 0.5, 4.3, 0.9, 1]],
+        "l1": []
+      }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[178, -3221.6, 8]],
+    "trees": [
+      ["spruce", 156, -3240, 15],
+      ["spruce", 160, -3246, 16],
+      ["spruce", 164, -3249, 15],
+      ["spruce", 158, -3253, 15],
+      ["spruce", 168, -3252, 14],
+      ["broadleaf", 180, -3229, 6],
+      ["broadleaf", 163, -3228, 5]
+    ]
+  }
+}
