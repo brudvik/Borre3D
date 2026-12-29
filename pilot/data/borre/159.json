@@ -1,0 +1,49 @@
+{
+  "id": "BORRE-159",
+  "title": "Bolighus fra omkring 1960 på Hallingstad",
+  "facts": [
+    "Huset er med i flyfotoet fra 18. mai 1964. I skråfotoet fra 24. juni 1959 er det bare hage og åker her. Vi vet derfor ikke om det sto her i 1960",
+    "Høyde, farge og vinduer er antatt"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 128834 fra 24. juni 1959 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Når huset ble bygd", "Hvem som bodde her"],
+  "basis": "assumed",
+  "address": "Hallingstad 6",
+  "property": "15/53",
+  "buildings": [
+    {
+      "box": [91.2, -349.8, -0.65, 12.4, 10, 3.4, 5.8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#a19e95",
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [[-1.2, 0.7, "brick"]]
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.18, 1.3, 2.2, 1.3],
+          ["F", 0.45, 1.3, 1.3, 1.2],
+          ["D", 0.62, 0.35],
+          ["F", 0.85, 1.3, 1.3, 1.2]
+        ],
+        "l-1": [
+          ["F", 0.15, 1.3, 1.2, 1.2],
+          ["F", 0.5, 1.3, 1.2, 1.2],
+          ["F", 0.85, 1.3, 1.2, 1.2]
+        ],
+        "g1": [
+          ["G", 0.3, 1.3, 2, 1.3],
+          ["F", 0.75, 1.3, 1.2, 1.2]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.3, 1.2, 1.2],
+          ["F", 0.7, 1.3, 1.2, 1.2]
+        ]
+      }
+    }
+  ]
+}
