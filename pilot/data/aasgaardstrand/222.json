@@ -3,7 +3,7 @@
   "title": "Hvitt hus med balkongark og stor hage",
   "facts": [
     "Hvitt trehus med ark og balkong mot fjorden, og et lite uthus ved gårdsplassen",
-    "I 1963 har taket fått nytt, oransje tegl"
+    "Taket har fått nytt, oransje tegl i 1963. I 1960 var det grått"
   ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002658)",
@@ -13,7 +13,7 @@
   ],
   "missing": ["Veggene mot vest og nord"],
   "basis": "photo",
-  "colours": "Hvitt med grått tegltak (oransje fra 1963)",
+  "colours": "Hvitt med oransje tegltak",
   "address": "Stangs gate 12",
   "property": "112/36",
   "buildings": [
@@ -21,11 +21,11 @@
       "box": [447.4, -4024.6, -1.5, 13.8, 10, 3.8, 7.2],
       "shape": "gable",
       "wall": "white",
-      "roof": "#6e655d",
+      "roof": "#b06a45",
       "isOld": true,
       "parts": {
         "plinth": 0.8,
-        "chimneys": [[0.6, 0, "brick"]],
+        "chimneys": [[2.4, 0, "brick"], [-2.6, 0, "brick"]],
         "wings": [
           {
             "from": -2.6,
@@ -75,9 +75,24 @@
       "box": [464.6, -4020.4, 0.14, 6.6, 5, 2.4, 4.4],
       "shape": "gable",
       "wall": "white",
-      "roof": "#5d3e35",
+      "roof": "#75625a",
       "isOutbuilding": true,
-      "parts": { "plinth": 0.2 },
+      "parts": {
+        "plinth": 0.2,
+        "annexes": [
+          {
+            "face": "g",
+            "from": -1.6,
+            "to": 1.8,
+            "out": 1.6,
+            "high": 2.2,
+            "low": 1.9,
+            "roof": "lean",
+            "wall": "white",
+            "roofColour": "#8d8a84"
+          }
+        ]
+      },
       "walls": { "g1": [["D", 0.35, 0.05]] }
     }
   ],
