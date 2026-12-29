@@ -1,0 +1,70 @@
+{
+  "id": "AASGAARDSTRAND-136",
+  "title": "Hvitt hus med stort lyst tak i Damgata",
+  "facts": ["Hvitt hus med stort, lyst tak og gul inngangsdør mot Damgata, i en tett frukthage"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002675, 002693, H-007)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115597)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Lyst med nesten hvitt tak",
+  "address": "Damgata 4",
+  "property": "2/880",
+  "buildings": [
+    {
+      "box": [-19.7, -3569.4, 1.54, 10.8, 9.4, 3.6, 7.1],
+      "shape": "gable",
+      "wall": "#ece6d8",
+      "roof": "#dcd9ce",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[-1, -0.5, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -4,
+            "to": -0.4,
+            "out": 1.8,
+            "high": 3.3,
+            "low": 2.7,
+            "roof": "lean",
+            "wall": "#eee3b8",
+            "roofColour": "#dcd9ce",
+            "features": [["D", 0.4, 0.3]]
+          }
+        ]
+      },
+      "walls": {
+        "g-1": [["F", 0.25, 1.4, 1.3, 1.3], ["F", 0.7, 1.4, 1.3, 1.3], ["G", 0.5, 4.3, 1.7, 1.2]],
+        "l1": [["F", 0.62, 1.4, 1.2, 1.2], ["F", 0.86, 1.4, 1.2, 1.2]],
+        "g1": [["F", 0.3, 1.4, 1.2, 1.2], ["F", 0.7, 1.4, 1.2, 1.2], ["F", 0.5, 4.3, 1.2, 1.2]],
+        "l-1": [["F", 0.2, 1.4, 1.2, 1.2], ["F", 0.5, 1.4, 1.2, 1.2], ["F", 0.8, 1.4, 1.2, 1.2]]
+      }
+    },
+    {
+      "box": [-37.8, -3572, -0.1, 4.6, 3.4, 2.1, 2.6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#dcd9ce",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "l1": [["D", 0.5, 0.05]] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", -12.5, -3580.5, 9],
+      ["broadleaf", -13.2, -3560, 9],
+      ["fruit", -25, -3582, 4],
+      ["fruit", -31, -3580, 4],
+      ["fruit", -26, -3588, 4],
+      ["fruit", -33, -3559, 4],
+      ["fruit", -26, -3556, 4],
+      ["broadleaf", -35, -3565, 5]
+    ]
+  }
+}
