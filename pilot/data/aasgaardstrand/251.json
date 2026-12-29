@@ -3,7 +3,7 @@
   "title": "Gården sør for Åsgårdstrand",
   "facts": [
     "Gårdsbruket like sør for byen, med stor rød låve, flere røde uthus og hvit hovedbygning",
-    "På bildet fra 1963 bygges hovedhuset om, med reisverk foran fasaden. Her vises det slik det må ha vært før",
+    "Hovedhuset bygges om: på bildet fra 1963 står reisverket til et nytt tilbygg foran gavlen, og kledningen er tatt av gavlveggen",
     "Rundt gården ligger åkrene som fortsatt skiller Åsgårdstrand fra skogen i sør"
   ],
   "sources": [
@@ -12,7 +12,11 @@
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
   ],
-  "missing": ["Hovedbygningens fasade før ombyggingen", "Hvem som drev gården i 1960"],
+  "missing": [
+    "Hovedbygningens fasade før ombyggingen",
+    "Hvem som drev gården i 1960",
+    "Når ombyggingen ble ferdig: det siste bildet er fra 20. juli 1963"
+  ],
   "basis": "photo",
   "colours": "Rød låve og røde uthus, hvit hovedbygning",
   "address": "Stangs gate 29",
@@ -22,7 +26,7 @@
       "box": [310.6, -4239.8, -0.29, 15.6, 9.4, 3.6, 6.8],
       "shape": "gable",
       "wall": "white",
-      "roof": "#483c38",
+      "roof": "#4c3f40",
       "isOld": true,
       "parts": {
         "plinth": 0.8,
@@ -36,11 +40,49 @@
             "ridge": 6.6,
             "features": [["T", 0.3, 1, 1.1, 1.6], ["T", 0.7, 1, 1.1, 1.6], ["T", 0.5, 4, 1.2, 1.4]]
           }
+        ],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -8,
+            "to": 4.5,
+            "out": 4.6,
+            "high": 3.2,
+            "low": 3,
+            "roof": "flat",
+            "wall": "#43372d",
+            "roofColour": "#a3937a",
+            "sheet": true,
+            "features": [
+              ["X", 0.03571428571428571, 0.3, 0.16, 2.5, "#c39d66"],
+              ["X", 0.10714285714285714, 0.3, 0.16, 2.5, "#c39d66"],
+              ["X", 0.17857142857142858, 0.3, 0.16, 2.5, "#c39d66"],
+              ["X", 0.25, 0.3, 0.16, 2.5, "#c39d66"],
+              ["X", 0.32142857142857145, 0.3, 0.16, 2.5, "#c39d66"],
+              ["X", 0.39285714285714285, 0.3, 0.16, 2.5, "#c39d66"],
+              ["X", 0.4642857142857143, 0.3, 0.16, 2.5, "#c39d66"],
+              ["X", 0.5357142857142857, 0.3, 0.16, 2.5, "#c39d66"],
+              ["X", 0.6071428571428571, 0.3, 0.16, 2.5, "#c39d66"],
+              ["X", 0.6785714285714286, 0.3, 0.16, 2.5, "#c39d66"],
+              ["X", 0.75, 0.3, 0.16, 2.5, "#c39d66"],
+              ["X", 0.8214285714285714, 0.3, 0.16, 2.5, "#c39d66"],
+              ["X", 0.8928571428571429, 0.3, 0.16, 2.5, "#c39d66"],
+              ["X", 0.9642857142857143, 0.3, 0.16, 2.5, "#c39d66"],
+              ["X", 0.5, 2.75, 12.2, 0.22, "#c39d66"],
+              ["X", 0.5, 0.1, 12.2, 0.2, "#c39d66"],
+              ["X", 0.12, 1.4, 1.6, 0.16, "#c39d66"],
+              ["X", 0.6, 1.5, 1.7, 0.16, "#c39d66"]
+            ]
+          }
         ]
       },
       "walls": {
         "l1": [["T", 0.5, 1, 1.1, 1.6], ["T", 0.68, 1, 1.1, 1.6], ["T", 0.88, 1, 1.1, 1.6]],
-        "g1": [["T", 0.3, 1, 1.1, 1.6], ["T", 0.7, 1, 1.1, 1.6], ["T", 0.5, 4, 1, 1.3]],
+        "g1": [
+          ["X", 0.5, 3.25, 6, 1.3, "#c49a72"],
+          ["X", 0.5, 4.55, 3.2, 0.7, "#c49a72"],
+          ["F", 0.52, 3.8, 1, 1.5, "#6d9a86"]
+        ],
         "l-1": [
           ["D", 0.5, 0.2],
           ["T", 0.15, 1, 1.1, 1.6],
@@ -104,7 +146,7 @@
     }
   ],
   "garden": {
-    "flagpoles": [[327, -4243, 12]],
+    "flagpoles": [[329, -4251, 12]],
     "trees": [
       ["broadleaf", 292, -4214, 14],
       ["broadleaf", 302, -4212, 13],
@@ -127,12 +169,12 @@
       ["broadleaf", 355, -4262, 9],
       ["broadleaf", 362, -4268, 9],
       ["broadleaf", 368, -4258, 9],
-      ["broadleaf", 350, -4252, 8],
       ["broadleaf", 231, -4193, 13],
       ["broadleaf", 236, -4196, 13],
       ["broadleaf", 227, -4197, 12],
       ["broadleaf", 285, -4249, 9]
-    ]
+    ],
+    "clear": [[[317, -4256], [319, -4232], [333, -4224], [350, -4236], [350, -4262], [335, -4262]]]
   },
   "replaces": [[310, -4272]]
 }
