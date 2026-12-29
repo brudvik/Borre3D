@@ -1,0 +1,52 @@
+{
+  "id": "AASGAARDSTRAND-354",
+  "title": "Hus under trærne ved svingen",
+  "facts": [
+    "Høye trær står tett på tre sider av huset",
+    "Loddbildet fra 1960 viser takets form, retning og plass. Ingen av skråbildene rekker så langt nord"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Farger, vinduer og høyder er antatt"],
+  "basis": "map",
+  "colours": "Antatt hvitt. Taket har fått lys- eller mørkhet fra flybildet",
+  "address": "Edvard Munchs gate 70",
+  "property": "2/134",
+  "buildings": [
+    {
+      "box": [229, -2696.4, -1.5, 11, 8, 3.2, 5.6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#d8d6cc",
+      "parts": { "plinth": 0.7, "chimneys": [[0, 0, "brick"]] },
+      "walls": {
+        "l1": [["D", 0.5, 0.2], ["F", 0.2, 1, 1.1, 1.2], ["F", 0.8, 1, 1.1, 1.2]],
+        "l-1": [["F", 0.2, 1, 1, 1.2], ["F", 0.5, 1, 1, 1.2], ["F", 0.8, 1, 1, 1.2]],
+        "g1": [["F", 0.3, 1, 1.1, 1.2], ["F", 0.7, 1, 1.1, 1.2]],
+        "g-1": [["F", 0.5, 1, 1.1, 1.2]]
+      }
+    },
+    {
+      "box": [201.7, -2702.6, 0.05, 4.2, 4.6, 2.2, 3.3],
+      "shape": "gable",
+      "wall": "#8d8378",
+      "roof": "#d8d6cc",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.2 },
+      "walls": { "l1": [["D", 0.5, 0.05]] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 243, -2694, 10],
+      ["broadleaf", 246, -2702, 11],
+      ["broadleaf", 240, -2705, 10],
+      ["broadleaf", 236, -2709, 9],
+      ["broadleaf", 221, -2690, 9]
+    ]
+  },
+  "replaces": [[197.1, -2686.4], [14.2, -2748.6], [70.7, -2744.4], [62.5, -2719.1], [106.6, -2723.9], [146.9, -2751.8]]
+}
