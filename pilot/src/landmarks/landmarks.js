@@ -21,6 +21,7 @@ import { buildSandeveienFarm } from './sandeveien-farm.js';
 import { buildSandeveienOffices } from './sandeveien-offices.js';
 import { buildSkoppumStation } from './skoppum-station.js';
 import { buildStation } from './station.js';
+import { buildStationYard } from './station-yard.js';
 import { buildTemplarheimen } from './templarheimen.js';
 import { buildTonsaasen } from './tonsaasen.js';
 import { buildTownHall } from './town-hall.js';
@@ -92,6 +93,7 @@ export async function buildLandmarks() {
   buildTveten();
   buildSandeveienOffices();
   buildTemplarheimen();
+  buildStationYard();
   buildPlayground();
   buildFerryHarbours();
 }

@@ -110,6 +110,7 @@ export function plantFlowers() {
     }
     for (const [line, kind] of garden?.fences ?? [])
       if (kind != 'capped') plantAlongFence(line, random, plants);
+    plants.push(...(garden?.flowers ?? []));
   }
   const [map, alphaMap] = drawPlants();
   const shape = new THREE.BufferGeometry();

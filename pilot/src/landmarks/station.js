@@ -31,7 +31,6 @@ function addGoodsShed({ X0, build, wallMat, roofMat, trim, darkMat, x, y, base, 
   const dx = cx - 1.6;
   build.box(1.9, 2.6, 0.08, darkMat, dx, 0.02, -w2 - 0.03);
   for (const e of [-1.02, 1.02]) build.box(0.13, 2.75, 0.1, trim, dx + e, 0, -w2 - 0.05);
-  build.box(1.5, 0.42, 0.55, darkMat, cx + 3.4, 0, -w2 - 0.6);
   build.box(0.3, 0.42, 0.16, paint('#2f5b8c'), cx - 3.1, 1.05, -w2 - 0.12);
   for (const [u, f] of [
     [1.6, '#d8d2bf'],

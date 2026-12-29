@@ -1,0 +1,49 @@
+{
+  "id": "BORRE-287",
+  "title": "Det lille huset ved Borre stasjon, «Kvinder» og «Mænd»",
+  "facts": [
+    "Stasjonens utedo lå bak en poppelhekk øst for stasjonen. I september 1959 hang det en plakat om at nøkkelen kunne lånes gratis, men måtte leveres tilbake",
+    "Avisen beskrev stasjonstomta samme dag: en grønnmalt benk mellom røde roser, en gammel, rusten vippetralle og en haug med singel. Stasjonen hadde fått diplomer og medaljer for velstelt tomt",
+    "Flyfotoet fra 1964 viser stien fra perrongen til huset. Den høye, hvite flaggstanga ved stasjonen står i et fargefoto fra juli 1960. Hvordan huset så ut, er antatt"
+  ],
+  "sources": [
+    "Gjengangeren 9. september 1959, s. 3",
+    "Widerøe 2608 (juli 1960), Nasjonalbiblioteket",
+    "Flyfoto 18. mai 1964, Norge i bilder"
+  ],
+  "missing": ["Bilder av huset", "Når det ble revet"],
+  "basis": "assumed",
+  "buildings": [
+    {
+      "box": [238.3, 176.9, 0.147, 3.4, 2.2, 2.25, 3],
+      "shape": "gable",
+      "wall": "yellow",
+      "roof": "#5f5d5e",
+      "isOutbuilding": true,
+      "drawn": true
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [234.4, 180.4],
+          [240.9, 181.3]
+        ],
+        2.3,
+        0.8
+      ]
+    ],
+    "flagpoles": [[231, 187.8, 12.5]],
+    "flowers": [
+      ["rose", 210.54, 183.18, 1.25],
+      ["rose", 210.87, 183.35, 1.1],
+      ["rose", 211.18, 183.28, 1.3],
+      ["rose", 211.46, 183.44, 1.05],
+      ["rose", 213.56, 183.63, 1.25],
+      ["rose", 213.84, 183.79, 1.1],
+      ["rose", 214.15, 183.72, 1.3],
+      ["rose", 214.48, 183.89, 1.05]
+    ]
+  }
+}
