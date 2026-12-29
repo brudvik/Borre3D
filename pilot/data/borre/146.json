@@ -1,0 +1,39 @@
+{
+  "id": "BORRE-146",
+  "title": "Vognskjulet på Gannestad",
+  "facts": [
+    "Fløy ut fra låven mot sør, med åpen gavl og hvite vindskier. Den var trolig vognskjul",
+    "Fløyen sto her i 1950, 1954 og 1956. I mai 1964 var den borte, og en ny fløy sto på nordvestsiden av låven"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 22265 «Gannestad pleiehjem» fra 19. mai 1950 (Facebook-bildet fb_borre_086)",
+    "Widerøes skråfoto nr. 103135 fra 3. september 1956 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto fra 1954 (norgeibilder.no)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Når den ble revet", "Bilder fra bakken"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [-415.1, -122, 1.2566, 11.5, 8.6, 3.2, 6.6],
+      "shape": "gable",
+      "wall": "red",
+      "roof": "lightGrey",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.3,
+        "boarded": true
+      },
+      "walls": {
+        "l1": [["K", 0.4, 1.4, 0.8, 0.7]],
+        "l-1": [["K", 0.4, 1.4, 0.8, 0.7]],
+        "g1": [],
+        "g-1": [
+          ["O", 0.27, 0.05, 3.3, 2.8],
+          ["O", 0.73, 0.05, 3.3, 2.8],
+          ["K", 0.5, 4.3, 0.6, 0.7]
+        ]
+      }
+    }
+  ]
+}
