@@ -1,0 +1,49 @@
+{
+  "id": "BORRE-023",
+  "title": "Hytte nærmest Steinbrygga",
+  "facts": [
+    "Liten hytte med lyst tak på en tomt med mye kratt, der veien går ned til den gamle brygga. Den er med på flyfotoet fra 1964."
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Kart fra 1954 og 1964"
+  ],
+  "missing": ["Farge og vinduer", "Hvem som eide den"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [483.8, -568.6, 0.89, 5.6, 4.6, 2.3, 3.2],
+      "shape": "gable",
+      "wall": "#7b3b2e",
+      "roof": "#a8a49a",
+      "parts": {
+        "plinth": 0.35,
+        "boarded": true
+      },
+      "walls": {
+        "g1": [["F", 0.5, 0.85, 1.1, 1]],
+        "g-1": [["F", 0.5, 0.85, 1.1, 1]],
+        "l1": [
+          ["G", 0.32, 0.8, 1.6, 1.1],
+          ["D", 0.78, 0.12]
+        ],
+        "l-1": [["F", 0.5, 0.9, 1, 0.9]]
+      }
+    },
+    {
+      "box": [486, -570.7, 0.89, 1.9, 1.3, 1.9, 2.2],
+      "shape": "flat",
+      "wall": "#7b3b2e",
+      "roof": "#8d8a82",
+      "isOutbuilding": true
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 491, -566.5, 2.8],
+      ["fruit", 490, -573.5, 3],
+      ["fruit", 494.5, -570, 2.6],
+      ["fruit", 479, -575, 2.8]
+    ]
+  }
+}
