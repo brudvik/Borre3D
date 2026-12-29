@@ -1,26 +1,34 @@
 {
   "id": "AASGAARDSTRAND-085",
   "title": "Røde uthus på jordet",
-  "facts": ["To små uthus mellom kjøkkenhagene"],
+  "facts": [
+    "Et lite, rødt uthus og et lavt vedskjul med tak av blikk mellom kjøkkenhagene, slik de sto i juli 1963",
+    "I 1960 sto det et brunt uthus litt lenger nord. Det var borte i 1963"
+  ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002675, H-007)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115596)",
     "Loddrett flyfoto 1960 (norgeibilder.no)"
   ],
-  "missing": ["Hva de ble brukt til"],
+  "missing": ["Hva de ble brukt til", "Når det brune uthuset ble revet, og når vedskjulet ble bygd"],
   "basis": "photo",
   "colours": "Mørkerødt og brunt med grått tak",
   "address": "Grev Wedels gate 10B",
   "property": "1/6",
   "buildings": [
     {
-      "box": [79.2, -3713, 1.32, 4, 3.4, 2.1, 3.1],
+      "box": [79.3, -3714.4, -0.25, 5, 3.4, 1.9, 2.6],
       "shape": "gable",
-      "wall": "#7a2733",
-      "roof": "#65615b",
+      "wall": "#8a2b36",
+      "roof": "#8b9196",
       "isOutbuilding": true,
       "parts": { "plinth": 0.1 },
-      "walls": { "g1": [["F", 0.5, 0.9, 0.9, 0.8]], "l1": [["D", 0.4, 0.05]] }
+      "walls": {
+        "g1": [["F", 0.55, 0.7, 1, 0.85]],
+        "l1": [["X", 0.2, 0.05, 0.8, 1.55, "#5f2029"]],
+        "l-1": [],
+        "g-1": []
+      }
     },
     {
       "box": [70, -3702.6, -0.2, 6.4, 3.8, 2.1, 2.9],
@@ -29,7 +37,26 @@
       "roof": "#65615b",
       "isOutbuilding": true,
       "parts": { "plinth": 0.1 },
-      "walls": { "l1": [["D", 0.5, 0.05]] }
+      "walls": { "l1": [["D", 0.5, 0.05]] },
+      "to": "1963-07-20"
+    },
+    {
+      "box": [72.4, -3716.6, -0.25, 6.4, 2.8, 1.6, 2],
+      "shape": "gable",
+      "wall": "#7d6047",
+      "roof": "#8f9499",
+      "isOutbuilding": true,
+      "from": "1963-07-20",
+      "parts": { "boarded": true },
+      "walls": { "l1": [["O", 0.7, 0, 2.2, 1.2]], "g1": [["X", 0.5, 0.05, 1.5, 1.2, "#8a2b36"]], "l-1": [], "g-1": [] }
     }
-  ]
+  ],
+  "garden": {
+    "bushes": [
+      ["bush", 77.6, -3718, 2],
+      ["bush", 74.5, -3711.5, 2.4],
+      ["bush", 78.5, -3710.5, 2.2],
+      ["bush", 83.8, -3713.2, 1.8]
+    ]
+  }
 }
