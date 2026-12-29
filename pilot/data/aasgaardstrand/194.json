@@ -1,0 +1,31 @@
+{
+  "id": "AASGAARDSTRAND-194",
+  "title": "Lite hvitt hus ved den inngjerdede plassen",
+  "facts": ["Lite hvitt hus med åpen inngang, i hjørnet av en gruslagt og inngjerdet plass"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002676)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Hva huset og plassen ble brukt til"],
+  "basis": "photo",
+  "colours": "Hvitt med rødt tak",
+  "address": "Riddervolds vei 2",
+  "property": "119/90",
+  "buildings": [
+    {
+      "box": [290.4, -3911.4, 1.55, 8.8, 6.8, 2.6, 4.2],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#ab7058",
+      "parts": { "plinth": 0.3, "chimneys": [] },
+      "walls": {
+        "l1": [["O", 0.62, 0.1, 2, 2.1], ["F", 0.25, 1, 0.9, 1]],
+        "g-1": [],
+        "g1": [],
+        "l-1": [["F", 0.5, 1.2, 0.9, 0.6]]
+      }
+    }
+  ],
+  "garden": { "fences": [[[[281.8, -3904], [283.2, -3946.4], [300, -3948]], "rail", 1]] }
+}
