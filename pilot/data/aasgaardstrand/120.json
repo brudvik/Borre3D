@@ -1,0 +1,98 @@
+{
+  "id": "AASGAARDSTRAND-120",
+  "title": "Villa med toetasjes glassveranda",
+  "facts": ["Hvit villa med glassveranda i to etasjer og brutt gavl, med utsikt over hele byen"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002667, 002679)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115455, 115595)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggen mot veien"],
+  "basis": "photo",
+  "colours": "Hvit med grått skifertak",
+  "address": "Ola Abrahamssons vei 5",
+  "property": "114/48",
+  "buildings": [
+    {
+      "box": [183, -3591, 1.41, 9.6, 9.4, 5.6, 8.4],
+      "shape": "hip",
+      "wall": "white",
+      "roof": "#8d8c89",
+      "isOld": true,
+      "base": 33,
+      "parts": {
+        "plinth": 0.7,
+        "chimneys": [[1, -0.8, "brick"]],
+        "wings": [
+          {
+            "from": 0.2,
+            "to": 4.6,
+            "out": 0.5,
+            "eave": 5.4,
+            "ridge": 7.5,
+            "shape": "gambrel",
+            "features": [["T", 0.5, 1.6, 1.4, 1.4], ["T", 0.5, 4.3, 1.4, 1.4]]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -4.5,
+            "to": -0.1,
+            "out": 2.2,
+            "high": 6.2,
+            "low": 5.5,
+            "roof": "lean",
+            "wall": "white",
+            "roofColour": "#8d8c89",
+            "features": [
+              ["G", 0.18, 1.5, 1.2, 1.3],
+              ["G", 0.18, 3.9, 1.2, 1.3],
+              ["G", 0.5, 1.5, 1.2, 1.3],
+              ["G", 0.5, 3.9, 1.2, 1.3],
+              ["G", 0.82, 1.5, 1.2, 1.3],
+              ["G", 0.82, 3.9, 1.2, 1.3]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "g-1": [
+          ["T", 0.3, 1.6, 1.1, 1.5],
+          ["T", 0.7, 1.6, 1.1, 1.5],
+          ["T", 0.3, 4, 1.1, 1.3],
+          ["T", 0.7, 4, 1.1, 1.3]
+        ],
+        "g1": [
+          ["T", 0.3, 1.6, 1.1, 1.5],
+          ["T", 0.7, 1.6, 1.1, 1.5],
+          ["T", 0.3, 4, 1.1, 1.3],
+          ["T", 0.7, 4, 1.1, 1.3]
+        ],
+        "l-1": [
+          ["D", 0.5, 0.8],
+          ["T", 0.2, 1.6, 1.1, 1.4],
+          ["T", 0.8, 1.6, 1.1, 1.4],
+          ["T", 0.2, 4, 1.1, 1.3],
+          ["T", 0.5, 4, 1.1, 1.3],
+          ["T", 0.8, 4, 1.1, 1.3]
+        ]
+      }
+    },
+    {
+      "box": [181.2, -3580.2, -0.16, 7, 4.6, 2.8, 4.6],
+      "shape": "hip",
+      "wall": "white",
+      "roof": "#8d8c89",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.2 },
+      "walls": { "g1": [["k", 0.33, 1.4, 0.6, 0.6], ["k", 0.66, 1.4, 0.6, 0.6]], "l1": [["D", 0.5, 0.05]] }
+    }
+  ],
+  "garden": {
+    "fences": [[[[172.5, -3600.3], [171.3, -3587], [171.8, -3575]], "pickets", 1.1]],
+    "trees": [["broadleaf", 175.8, -3601, 4], ["fruit", 198, -3594, 3], ["fruit", 203, -3587, 3]]
+  }
+}
