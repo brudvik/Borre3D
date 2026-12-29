@@ -3,7 +3,17 @@
  */
 import { paint, standardMaterial, canvasTexture } from '../core/materials.js';
 import { buildGeometry } from '../core/meshes.js';
-import { BULWARK, CASING, DECKS, HULL_HALF, PORT, STAIRS, halfBeamAt, whiteEdge } from './ship-plan.js';
+import {
+  BULWARK,
+  CASING,
+  DECKS,
+  HULL_HALF,
+  PORT,
+  SHIP_GATES,
+  STAIRS,
+  halfBeamAt,
+  whiteEdge,
+} from './ship-plan.js';
 
 /** Paint of the hull, worn and a little shiny. */
 export const HULL_PAINT = {
@@ -31,10 +41,12 @@ const RIBS = Array.from({ length: RIB_COUNT + 1 }, (_, i) => HULL_HALF.length * 
  * @param {function(number): number} low - height of the lower edge at a place along the ship
  * @param {function(number): number} high - height of the upper edge
  * @param {number} inset - metres in from the outside of the hull; what is inside ends behind the frame of the port
+ * @param {number[][]} [gaps] - openings on the left side, from and to along the ship
  */
-function addHullBand(build, material, low, high, inset = 0) {
+function addHullBand(build, material, low, high, inset = 0, gaps = []) {
   const rows = 4;
-  const ribs = inset > 0 ? RIBS.filter((X) => Math.abs(X) < HULL_HALF.length - 0.3) : RIBS;
+  const places = [...RIBS, ...gaps.flat()].sort((a, b) => a - b);
+  const ribs = inset > 0 ? places.filter((X) => Math.abs(X) < HULL_HALF.length - 0.3) : places;
   for (const side of [-1, 1]) {
     const [positions, uvs, indices] = [[], [], []];
     for (const X of ribs)
@@ -43,13 +55,16 @@ function addHullBand(build, material, low, high, inset = 0) {
         positions.push(X, Y, side * Math.max(0.02, halfBeamAt(X, Y) - inset));
         uvs.push(X, Y);
       }
-    for (let i = 0; i < ribs.length - 1; i++)
+    for (let i = 0; i < ribs.length - 1; i++) {
+      const middle = (ribs[i] + ribs[i + 1]) / 2;
+      if (side < 0 && gaps.some(([from, to]) => middle > from && middle < to)) continue;
       for (let j = 0; j < rows; j++) {
         const a = i * (rows + 1) + j;
         const [b, c, d] = [a + 1, a + rows + 1, a + rows + 2];
         // the outside is the front, so that the light falls on the right side
         indices.push(...(side * (inset ? -1 : 1) > 0 ? [a, c, b, b, c, d] : [a, b, c, b, d, c]));
       }
+    }
     build.add(buildGeometry(positions, uvs, indices), material, 0, 0, 0);
   }
 }
@@ -213,10 +228,15 @@ export function buildHull(build, inside, { lamp }) {
   addHullBand(build, black, level(0.3), level(2.28));
   addHullBand(build, white, level(2.28), level(2.46), -0.03);
   addHullBand(build, black, level(2.46), whiteEdge);
-  addHullBand(build, white, whiteEdge, level(BULWARK + 0.001));
+  // the bulwark has gates in it
+  const foot = (X) => Math.max(whiteEdge(X), DECKS.passengers);
+  addHullBand(build, white, whiteEdge, foot);
+  addHullBand(build, white, foot, level(BULWARK + 0.001), 0, SHIP_GATES);
   // inside the hull: the walls of the car deck, and the inside of the bulwark
   addHullBand(build, ceiling, level(DECKS.car), level(DECKS.passengers - 0.3), 0.3);
-  addHullBand(build, white, level(DECKS.passengers), level(BULWARK), 0.12);
+  addHullBand(build, white, level(DECKS.passengers), level(BULWARK), 0.12, SHIP_GATES);
+  for (const X of SHIP_GATES.flat())
+    build.box(0.05, BULWARK - DECKS.passengers, 0.13, white, X, DECKS.passengers, 0.065 - HULL_HALF.beam);
   addShipDeck(build, deck, DECKS.car, 0.28);
   const [stair] = STAIRS;
   const hole = [stair.from, stair.to, CASING.inner, CASING.outer];

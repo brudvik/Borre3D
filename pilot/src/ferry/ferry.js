@@ -17,6 +17,7 @@ import { nextDeparture, shipAt } from './ferry-timetable.js';
 import { VEHICLE_SIZE } from './lorry-model.js';
 import { PARKED_IN_MOSS } from './moss-quay.js';
 import { deckPlace, poseOnWay, vehicleWay } from './quay-traffic.js';
+import { GANGWAY } from './ramp.js';
 import { buildShip } from './ship-model.js';
 import { DECKS, HULL_HALF, SHIPS } from './ship-plan.js';
 import { SHIP_LAMPS } from './ship-rooms.js';
@@ -109,7 +110,9 @@ function placeShip(ship, status) {
   ship.group.visible = away < IN_SIGHT.ship && !state.photoMode;
   ship.inside.visible = away < IN_SIGHT.inside;
   ship.plank.visible = !status.isSailing && ship.scale[0] < 1;
-  ship.plank.position.x = ((reach - 29.9) * (status.berth ? -1 : 1)) / ship.scale[0];
+  const stairs = (reach - GANGWAY.out) * (status.berth ? -1 : 1);
+  ship.plank.position.x = stairs / ship.scale[0];
+  ship.gates.forEach((gate, i) => (gate.visible = status.isSailing || i != (stairs > 0 ? 1 : 0)));
   const { mesh, strength } = ship.wake;
   mesh.visible = ship.group.visible && pace > 0.02;
   strength.value = Math.min(1, pace * 1.3);

@@ -48,6 +48,12 @@ export const PORT = { half: 2.75, high: 4.9 };
 /** The closed parts of the passenger deck, and the part in the middle that is open to the sides. */
 export const SHIP_ROOMS = { aft: [-20.5, -4], hall: [-4, 4], fore: [4, 20.5] };
 
+/** The gates in the bulwark on the left side of the hall, where people go on land: from and to along the ship. */
+export const SHIP_GATES = [
+  [-3.86, -1.2],
+  [1.2, 3.86],
+];
+
 /** The walls around the stairs from the car deck. */
 export const CASING = { from: -12.4, to: -3.2, inner: 4.6, outer: 6.2 };
 

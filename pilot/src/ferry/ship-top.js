@@ -11,6 +11,7 @@ import {
   DECKS,
   HULL_HALF,
   SALOON_PANE,
+  SHIP_GATES,
   SHIP_ROOMS,
   STAIRS,
   windowWallParts,
@@ -63,8 +64,10 @@ function addSaloonWalls(build) {
   const [from, to] = SHIP_ROOMS.hall;
   for (const side of [-1, 1]) {
     build.box(to - from, 0.5, 0.1, white, (from + to) / 2, high - 0.5, side * Z);
-    for (const X of [from + 1.3, 0, to - 1.3]) build.box(0.35, high - low, 0.1, white, X, low, side * Z);
-    build.box(to - from, 0.07, 0.16, VARNISHED, (from + to) / 2, BULWARK, side * Z);
+    for (const X of [-1, 1]) build.box(0.38, high - low, 0.1, white, X, low, side * Z);
+    // the gates on the left side have their own rail
+    const half = side < 0 ? SHIP_GATES[1][0] : to;
+    build.box(2 * half, 0.07, 0.16, VARNISHED, 0, BULWARK, side * Z);
   }
   for (const [X, half] of [
     [SHIP_ROOMS.aft[0], 0.75],
