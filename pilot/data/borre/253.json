@@ -1,0 +1,45 @@
+{
+  "id": "BORRE-253",
+  "title": "Bygning på hogstflata bak Tonsåsen",
+  "facts": [
+    "Lang bygning med lyst tak og et lavere tilbygg mot vest, alene i skogen",
+    "Plass, størrelse og tak er målt i flyfotoet fra 1964. Vegger, farge og vinduer er antatt"
+  ],
+  "sources": ["Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"],
+  "missing": ["Hva den ble brukt til", "Når det ble bygd", "Når den ble revet"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-1325, -99.6, 1.53, 12, 7, 3, 5.2],
+      "shape": "gable",
+      "wall": "untreated",
+      "roof": "#b3b0a6",
+      "isOutbuilding": true,
+      "parts": {
+        "boarded": true,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -5.6,
+            "to": 5.6,
+            "out": 3.4,
+            "back": true,
+            "high": 3,
+            "low": 2.2,
+            "roof": "lean"
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["G2", 0.3, 0.05, 1.1, 2],
+          ["F", 0.6, 1.1, 1, 0.9],
+          ["F", 0.82, 1.1, 1, 0.9]
+        ],
+        "l-1": [],
+        "g1": [["L", 0.5, 0.05, 2.4, 2.3]],
+        "g-1": []
+      }
+    }
+  ]
+}
