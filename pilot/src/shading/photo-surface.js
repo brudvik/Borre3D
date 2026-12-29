@@ -83,11 +83,11 @@ export const PHOTO_GLSL = `
       // the paint comes off low on the walls of the houses that were painted long ago
       float age = smoothstep(.15, .85, texture2D(noiseMap, P.xz * .0083).r);
       float place = texture2D(noiseMap, q * .23).r * .55 + age * .38 - smoothstep(.2, 3.2, h) * .28;
-      float bare = smoothstep(.62, .8, flakes.r) * smoothstep(.45, .7, place);
+      float bare = smoothstep(.62, .8, flakes.r) * smoothstep(.56, .8, place);
       c = mix(c, vec3(.235, .212, .180) * (.4 + 1.2 * grain.r), bare * .85);
       rough = mix(rough, 1., bare);
       return (across * (grain.g - .5) + along * (grain.b - .5)) * .9
-        + (along * (flakes.g - .5) + across * (flakes.b - .5)) * .8 * smoothstep(.4, .7, place);
+        + (along * (flakes.g - .5) + across * (flakes.b - .5)) * .55 * smoothstep(.52, .8, place);
     }
     float layer = k < 3.5 ? 2. : k < 4.5 ? 4. : k < 5.5 ? 5. : 3.;
     float size = k < 3.5 ? 3.9 : k < 4.5 ? 1.6 : k < 5.5 ? 1.7 : 1.;

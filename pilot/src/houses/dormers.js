@@ -1,6 +1,7 @@
 /**
  * @file Dormers: small houses with a window that stand on the roof, behind the eaves.
  */
+import { paint } from '../core/materials.js';
 import { addFeature } from './wall-features.js';
 import { addWingSlope } from './wings.js';
 
@@ -13,21 +14,35 @@ const DORMER_OVERHANG = 0.2;
  * @param {Object} house - measurements and materials of the house
  * @param {Object} dormer - `at` is metres to the right of the middle of the wall seen from outside, `width` the
  *   width, `sill` the height where its front meets the roof, `eave` and `ridge` heights above the ground floor,
- *   `shape` gable, or lean for a roof that falls towards the front, `back` for the side without the photo
+ *   `face` the wall, `g` for the end of a hipped roof, `shape` gable, or lean for a roof that falls towards the front,
+ *   `back` for the side without the photo
  */
 export function addDormer(house, dormer) {
-  const { build, halfWidth, eaves, slope, wallMat, roofMat, boards, photoSide } = house,
-    { at: middle, width, sill, eave, ridge, shape = 'gable' } = dormer,
-    side = dormer.back ? -photoSide : photoSide,
+  const { build, length, halfWidth, eaves, slope, wallMat, boards } = house,
+    { at: middle, width, sill, eave, ridge, shape = 'gable', face = 'l' } = dormer,
+    isEnd = face == 'g',
+    roofMat = dormer.roofColour ? paint(dormer.roofColour, { side: 2 }) : house.roofMat,
+    seen = isEnd ? house.gableSide : house.photoSide,
+    side = dormer.back ? -seen : seen,
     half = width / 2,
     // the distance from the wall of the house in to where the roof has reached a height
     behind = (Y) => -Math.min(halfWidth, Math.max(0, (Y - eaves) / slope)),
     out = behind(sill),
     // a point of the dormer: to the right of its middle, up, and in front of the wall of the house
-    at = (a, Y, o) => [side * (middle + a), Y, side * (halfWidth + o)],
+    at = (a, Y, o) =>
+      isEnd
+        ? [side * (length / 2 + o), Y, -side * (middle + a)]
+        : [side * (middle + a), Y, side * (halfWidth + o)],
     isLean = shape == 'lean',
     top = isLean ? [] : [at(0, ridge, out)];
-  build.face(wallMat, at(-half, sill, out), at(half, sill, out), at(half, eave, out), ...top, at(-half, eave, out));
+  build.face(
+    wallMat,
+    at(-half, sill, out),
+    at(half, sill, out),
+    at(half, eave, out),
+    ...top,
+    at(-half, eave, out),
+  );
   for (const e of [-1, 1]) {
     const back = behind(isLean ? ridge : eave);
     build.face(
@@ -56,12 +71,13 @@ export function addDormer(house, dormer) {
       at(-reach, ridge + 0.1, behind(ridge)),
     );
     const [X, , Z] = at(0, 0, out + DORMER_OVERHANG);
-    build.box(2 * reach, 0.16, 0.05, boards, X, eave - 0.08, Z);
+    if (isEnd) build.box(0.05, 0.16, 2 * reach, boards, X, eave - 0.08, Z);
+    else build.box(2 * reach, 0.16, 0.05, boards, X, eave - 0.08, Z);
   }
   for (const [code, u, ...rest] of dormer.features || [])
-    addFeature({ ...house, outset: out, isOutbuilding: true }, 'l', side, [
+    addFeature({ ...house, outset: out, isOutbuilding: true }, face, side, [
       code,
-      0.5 + (middle + (u - 0.5) * width) / house.length,
+      0.5 + (middle + (u - 0.5) * width) / (isEnd ? house.width : length),
       ...rest,
     ]);
 }

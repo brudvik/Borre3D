@@ -1,6 +1,7 @@
 /**
- * @file Roofs of ordinary houses: hipped and gabled.
+ * @file Roofs of ordinary houses: hipped, gabled and half-hipped.
  */
+import { addHalfHip, halfHipCut } from './half-hips.js';
 
 /**
  * Hipped roof with eaves and gutters.
@@ -70,7 +71,8 @@ export function addGabledRoof(house, openingsOn) {
   const { length, halfWidth, overhang, eaves, ridge, slope, build, roofMat, gutterMat, boards } = house,
     X = length / 2 + overhang,
     Z = halfWidth + overhang,
-    low = eaves - overhang * slope;
+    low = eaves - overhang * slope,
+    cut = house.halfHip ? halfHipCut(house.halfHip, Z, low, ridge) : [0, ridge];
   for (const e of [-1, 1]) {
     const openings = openingsOn(e),
       spans = spansBetween(X, openings);
@@ -83,8 +85,10 @@ export function addGabledRoof(house, openingsOn) {
           mat,
           [from, y + lift, e * z],
           [to, y + lift, e * z],
-          [to, ridge + lift, 0],
-          [from, ridge + lift, 0],
+          ...(to > X - 0.01 && cut[0] ? [[to, cut[1] + lift, e * cut[0]]] : []),
+          [Math.min(to, X - cut[0]), ridge + lift, 0],
+          [Math.max(from, cut[0] - X), ridge + lift, 0],
+          ...(from < 0.01 - X && cut[0] ? [[from, cut[1] + lift, e * cut[0]]] : []),
         );
     };
     for (const [from, to] of spans) {
@@ -99,16 +103,19 @@ export function addGabledRoof(house, openingsOn) {
       build.box(
         0.05,
         0.2,
-        Math.hypot(Z, ridge - low) + 0.06,
+        Math.hypot(Z - cut[0], cut[1] - low) + 0.06,
         boards,
         f * X,
-        (low + ridge) / 2 - 0.05,
-        (e * Z) / 2,
+        (low + cut[1]) / 2 - 0.05,
+        (e * (Z + cut[0])) / 2,
         e * Math.atan2(ridge - low, Z),
       );
       if (!house.isOutbuilding)
         build.box(0.07, low - 0.1, 0.07, gutterMat, f * (length / 2 - 0.05), 0.1, e * (halfWidth + 0.05));
     }
   }
-  build.box(length + 2 * overhang, 0.09, 0.24, roofMat, 0, ridge + 0.08, 0);
+  if (cut[0])
+    for (const f of [-1, 1])
+      addHalfHip(build, (a, Y, o) => [f * (X + o), Y + 0.13, f * a], cut, ridge, { roofMat, boards });
+  build.box(2 * (X - cut[0]), 0.09, 0.24, roofMat, 0, ridge + 0.08, 0);
 }

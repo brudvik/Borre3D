@@ -6,6 +6,7 @@ import { paint } from '../core/materials.js';
 import { addAnnex, addChimneys } from './annexes.js';
 import { addDormer } from './dormers.js';
 import { assumedFeatures } from './assumed-features.js';
+import { cutProfile } from './half-hips.js';
 import { FACADES, OLD_HOUSE, OUTBUILDING, ROOF_COLOURS, WALL_COLOURS, sharedTile } from './house-types.js';
 import { addGabledRoof, addHippedRoof } from './roofs.js';
 import { addFeature } from './wall-features.js';
@@ -62,6 +63,7 @@ function describe(record, parts, drawn) {
     deep: parts.deep ?? 1.4,
     plinth: parts.plinth ?? (isOutbuilding ? 0.08 : isOld ? 0.25 : 0.38),
     isHipped: record.shape == 'hip',
+    halfHip: parts.halfHip,
     isOutbuilding,
     // nobody has curtains and potted plants in a barn
     isBare: isOutbuilding,
@@ -104,7 +106,11 @@ function buildHouseWalls({ build, length, width, eaves, ridge, isHipped, ...hous
       [length / 2, eaves, s * halfWidth],
       [-length / 2, eaves, s * halfWidth],
     );
-  const top = isHipped ? [profile[0], profile[2]] : profile;
+  const top = isHipped
+    ? [profile[0], profile[2]]
+    : house.halfHip
+      ? cutProfile(house.halfHip, profile, house.overhang)
+      : profile;
   for (const s of [-1, 1]) {
     const X = (s * length) / 2;
     build.face(
@@ -146,7 +152,7 @@ function addTrim(house) {
       build.box(0.05, 0.16, width, trim, e * (length / 2 + 0.02), 3.05, 0);
     }
   }
-  if (isOld && !isHipped && ridge - eaves > 2.3 && !/stor|langhus|hjorne|graatt/.test(name))
+  if (isOld && !isHipped && !house.halfHip && ridge - eaves > 2.3 && !/stor|langhus|hjorne|graatt/.test(name))
     for (const e of [-1, 1]) {
       const X = e * (length / 2 + overhang - 0.04),
         Y = ridge - 1;

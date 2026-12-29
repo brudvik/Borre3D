@@ -1,6 +1,7 @@
 /**
  * @file Parts that break through the eaves of a house: wings with a gable of their own, and raised parts.
  */
+import { addHalfHip, cutProfile, halfHipCut } from './half-hips.js';
 import { addFeature } from './wall-features.js';
 
 /** How far the roof of a wing reaches outside its walls, to the sides and in front, in metres. */
@@ -73,13 +74,15 @@ export function addWing(house, wing) {
     outline = slopeOf(wing, half);
   const front = isHip
     ? [at(-half, wing.eave, out), at(half, wing.eave, out)]
-    : [
-        ...outline.map(([a, Y]) => at(-a, Y, out)),
-        ...outline
-          .slice(0, -1)
-          .reverse()
-          .map(([a, Y]) => at(a, Y, out)),
-      ];
+    : wing.halfHip
+      ? cutProfile(wing.halfHip, outline, FRONT_OVERHANG).map(([a, Y]) => at(-a, Y, out))
+      : [
+          ...outline.map(([a, Y]) => at(-a, Y, out)),
+          ...outline
+            .slice(0, -1)
+            .reverse()
+            .map(([a, Y]) => at(a, Y, out)),
+        ];
   build.face(wallMat, at(half, 0, out), at(-half, 0, out), ...front);
   for (const e of [-1, 1]) {
     const a = e * half;
@@ -99,8 +102,16 @@ export function addWing(house, wing) {
         at(a, Math.min(eaves, wing.eave), out),
         at(a, Math.min(eaves, wing.eave), 0),
       );
-    addWingSlope(build, { e, at, outline, out, isHip, half, behind, roofMat, boards });
+    addWingSlope(build, { e, at, outline, out, isHip, half, behind, roofMat, boards, halfHip: wing.halfHip });
   }
+  if (wing.halfHip)
+    addHalfHip(
+      build,
+      (a, Y, o) => at(a, Y + 0.12, out + FRONT_OVERHANG + o),
+      wingCut(wing.halfHip, outline),
+      wing.ridge,
+      { roofMat, boards },
+    );
   if (isHip) {
     const drop = (SIDE_OVERHANG * (wing.ridge - wing.eave)) / half;
     build.face(
@@ -126,39 +137,54 @@ export function addWing(house, wing) {
 }
 
 /**
+ * Where a half hip cuts through the front edge of the roof of a wing.
+ *
+ * @param {number} share - share of the gable that is cut off
+ * @param {number[][]} outline - the eaves and the ridge, from slopeOf
+ */
+function wingCut(share, [[half, eave], [, ridge]]) {
+  const reach = half + SIDE_OVERHANG;
+  return halfHipCut(share, reach, ridge - ((ridge - eave) * reach) / half, ridge);
+}
+
+/**
  * One side of the roof of a wing, with its bargeboards.
  *
  * @param {Object} build - builder of the house
  * @param {Object} wing - `e` is the side of the wing; the rest is worked out in addWing
  */
-export function addWingSlope(build, { e, at, outline, out, isHip, half, behind, roofMat, boards }) {
+export function addWingSlope(build, { e, at, outline, out, isHip, half, behind, roofMat, boards, halfHip }) {
   const [[a0, y0], [a1, y1]] = outline,
     reach = isHip ? SIDE_OVERHANG : FRONT_OVERHANG,
     low = y0 - (SIDE_OVERHANG * (y1 - y0)) / (a0 - a1),
     line = [[a0 + SIDE_OVERHANG, low], ...outline.slice(1)];
+  const cut = halfHip ? wingCut(halfHip, outline) : [0, y1];
   for (let i = 0; i < line.length - 1; i++) {
     const [[a, Y], [b, H]] = [line[i], line[i + 1]];
     build.face(
       roofMat,
       at(e * a, Y + 0.12, out + reach),
-      at(e * b, H + 0.12, isHip ? out - half : out + reach),
+      ...(halfHip ? [at(e * cut[0], cut[1] + 0.12, out + reach)] : []),
+      at(e * b, H + 0.12, isHip ? out - half : out + reach - cut[0]),
       at(e * b, H + 0.12, behind(H)),
       at(e * a, Y + 0.12, behind(Y)),
     );
     if (isHip) continue;
-    const [X0, , Z] = at(e * a, 0, out + reach + 0.02),
-      [X1] = at(e * b, 0, 0);
+    // with a half hip, the bargeboard stops at the small roof
+    const [end, top] = halfHip ? cut : [b, H],
+      [X0, , Z] = at(e * a, 0, out + reach + 0.02),
+      [X1] = at(e * end, 0, 0);
     build.box(
-      Math.hypot(a - b, H - Y) + 0.06,
+      Math.hypot(a - end, top - Y) + 0.06,
       0.18,
       0.05,
       boards,
       (X0 + X1) / 2,
-      (Y + H) / 2 - 0.05,
+      (Y + top) / 2 - 0.05,
       Z,
       0,
       0,
-      Math.atan2(H - Y, X1 - X0) + (X1 < X0 ? Math.PI : 0),
+      Math.atan2(top - Y, X1 - X0) + (X1 < X0 ? Math.PI : 0),
     );
   }
 }

@@ -2,6 +2,7 @@
  * @file Lower parts built on to a house, such as sheds, garages and terraces, and the chimneys.
  */
 import { paint } from '../core/materials.js';
+import { addDoubleStairs } from './double-stairs.js';
 import { addFeature } from './wall-features.js';
 import { wallPoint } from './wall-geometry.js';
 
@@ -15,7 +16,8 @@ const CHIMNEYS = { brick: ['#84503f', 6], white: ['#d8d4c8', 5], dark: ['#3d3735
  * Adds an annex on a long wall or a gable.
  *
  * `roof` is `lean` (falls from the house), `gable` (ridge out from the house), `flat`, or `deck`: a terrace
- * with a parapet. `open` leaves the front out, as in a shed for carts.
+ * with a parapet, where `steps` go down in front, or `sideSteps` along the house to both sides. `open` leaves the front
+ * out, as in a shed for carts.
  *
  * @param {Object} house - measurements and materials of the house
  * @param {Object} annex - from house-parts.json
@@ -80,10 +82,11 @@ export function addAnnex(house, annex) {
     box(to - from, 0.12, out, paint('#a09c92'), middle, high - 0.05, out / 2);
     const parapet = annex.parapet ? paint(annex.parapet, { kind: 2 }) : wall;
     // with steps, there is an opening in the middle of the parapet
-    const gap = annex.steps ? 1.3 : 0,
+    const gap = annex.steps ? 1.3 : annex.sideSteps ? annex.sideSteps * 2 : 0,
       piece = (to - from - gap) / 2;
     for (const a of [from + piece / 2, to - piece / 2]) box(piece, 0.85, 0.09, parapet, a, high, out - 0.045);
-    if (gap)
+    if (annex.sideSteps) addDoubleStairs(house, box, { middle, out, high, landing: annex.sideSteps });
+    if (annex.steps)
       for (let i = 1; i < 4; i++)
         box(gap + 0.2, high * (1 - i / 4) + 0.3, 0.3, plinthMat, middle, -0.3, out + i * 0.3 - 0.15);
     for (const a of [from + 0.045, to - 0.045]) box(0.09, 0.85, out, parapet, a, high, out / 2);

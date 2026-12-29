@@ -53,7 +53,9 @@ opposite side).
 - `raised`: parts of the wall that go higher, up to `eave`, with a flatter roof
 - `annexes`: lower parts on the long wall (`face` is `l`) or the gable (`g`): `out`, `high` at the house, `low` in front, and
   `roof`: `lean`, `gable`, `flat` or `deck` (a terrace with a parapet, and `steps` in
-  front)
+  front, or `sideSteps` to both sides: half the length of the landing between them)
+- `halfHip`: the share of the gable, from the ridge downwards, that a half-hipped roof cuts off, on a house or a wing
+- `dormers`: small houses on the roof; `face` is `g` for the end of a hipped roof
 - `chimneys`: `[to the right, towards the viewer, kind]`, where the kind is `brick`, `white` or `dark`. Without a list the
   chimneys are assumed.
 - `wallColour`, `gableColour`, `plinth` and `plinthColour` replace the ordinary colours and height
