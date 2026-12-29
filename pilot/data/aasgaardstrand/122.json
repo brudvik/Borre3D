@@ -1,0 +1,79 @@
+{
+  "id": "AASGAARDSTRAND-122",
+  "title": "Hvitt hus med valkete tegltak",
+  "facts": ["Hvitt trehus med glassveranda under det nedtrukne taket", "Mørkerød hytte med pipe nede i hellingen"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002653, 002674)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115469)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggen mot veien"],
+  "basis": "photo",
+  "colours": "Hvitt med rødt tegltak. Mørkerødt uthus",
+  "address": "Ola Abrahamssons vei 9",
+  "property": "2/31",
+  "buildings": [
+    {
+      "box": [183.4, -3545.3, 1.53, 11, 7.6, 3.4, 6.5],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#a96650",
+      "isOld": true,
+      "base": 33.8,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-1.6, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -5.4,
+            "to": -1.2,
+            "out": 1.6,
+            "high": 3.4,
+            "low": 2.2,
+            "roof": "lean",
+            "wall": "white",
+            "roofColour": "#a96650",
+            "features": [["G", 0.18, 0.7, 1.2, 1.2], ["G", 0.5, 0.7, 1.2, 1.2], ["G", 0.82, 0.7, 1.2, 1.2]]
+          },
+          {
+            "face": "g",
+            "from": -3.2,
+            "to": 3.2,
+            "out": 2.2,
+            "high": 3.2,
+            "low": 2.3,
+            "roof": "lean",
+            "wall": "white",
+            "features": [["F", 0.5, 1, 0.9, 1]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["T", 0.59, 1.2, 1.3, 1.4], ["T", 0.84, 1.2, 1, 1.4]],
+        "g-1": [["T", 0.3, 1.2, 1.1, 1.3], ["T", 0.7, 1.2, 1.1, 1.3], ["T", 0.5, 4, 1, 1.1]],
+        "l-1": [["D", 0.5, 0.3], ["T", 0.2, 1.2, 1, 1.3], ["T", 0.8, 1.2, 1, 1.3]]
+      }
+    },
+    {
+      "box": [201, -3550.2, 1.5, 7.2, 4.3, 2.2, 4.2],
+      "shape": "gable",
+      "wall": "#5e2832",
+      "roof": "#8b7a76",
+      "isOutbuilding": true,
+      "isOld": true,
+      "base": 31,
+      "parts": { "plinth": 0.2, "trim": "#d9d4c8", "chimneys": [[-0.8, 0, "brick"]] },
+      "walls": { "l1": [["T", 0.2, 0.7, 1, 1.1], ["T", 0.65, 0.7, 1, 1.1]] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 182.5, -3532.8, 9],
+      ["broadleaf", 191, -3536, 7],
+      ["broadleaf", 194, -3554, 5],
+      ["broadleaf", 207, -3543, 6]
+    ]
+  }
+}
