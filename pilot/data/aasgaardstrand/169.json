@@ -1,0 +1,53 @@
+{
+  "id": "AASGAARDSTRAND-169",
+  "title": "Hvitt hus på hjørnet av Thaulows plass",
+  "facts": ["Lavt hvitt trehus med lyst tegltak på hjørnet mellom Kirkeveien og Stangs gate"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002630, 002669)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115472, 115474)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggen mot vest"],
+  "basis": "photo",
+  "colours": "Hvitt med lyst gråbeige tegltak",
+  "address": "Stangs gate 1",
+  "property": "112/22",
+  "buildings": [
+    {
+      "box": [373.8, -3868.3, -1.38, 10.2, 7.4, 3.5, 6.3],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#bab3a3",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.4,
+        "chimneys": [[-0.6, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": 0.4,
+            "to": 4.6,
+            "out": 2.6,
+            "high": 2.8,
+            "low": 2.2,
+            "roof": "lean",
+            "wall": "white",
+            "roofColour": "#bab3a3"
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [
+          ["T", 0.15, 1.1, 1, 1.4],
+          ["T", 0.38, 1.1, 1, 1.4],
+          ["T", 0.62, 1.1, 1, 1.4],
+          ["T", 0.85, 1.1, 1, 1.4]
+        ],
+        "g-1": [["T", 0.3, 1.1, 1, 1.4], ["T", 0.7, 1.1, 1, 1.4], ["T", 0.5, 4, 0.9, 1.2]],
+        "g1": [["T", 0.5, 4, 0.9, 1.1]],
+        "l1": [["D", 0.25, 0.2]]
+      }
+    }
+  ]
+}
