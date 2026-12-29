@@ -1,0 +1,55 @@
+{
+  "id": "BORRE-130",
+  "title": "Lang, lav rød bygning med svart tak",
+  "facts": [
+    "Lav, rød bygning, 20 meter lang, med nesten svart tak og en rekke små vinduer",
+    "Plassen er målt i flyfotoet fra 1964, og utseendet er tegnet etter Widerøes bilde fra 1960"
+  ],
+  "sources": [
+    "Widerøes fargebilde nr. 2595 fra 19. juli 1960 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Hvem som bodde her",
+    "Hva bygningen ble brukt til",
+    "Når den ble bygd",
+    "Bilder fra bakken eller tegninger"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-334, 49, -0.113, 20, 7.6, 2.5, 4.3],
+      "shape": "gable",
+      "wall": "red",
+      "roof": "#3b3a3e",
+      "parts": {
+        "plinth": 0.35,
+        "chimneys": [[3.5, 0, "brick"]]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.08, 1, 1, 0.95],
+          ["F", 0.2, 1, 1, 0.95],
+          ["F", 0.45, 1, 1, 0.95],
+          ["F", 0.57, 1, 1, 0.95],
+          ["F", 0.8, 1, 1, 0.95],
+          ["F", 0.92, 1, 1, 0.95],
+          ["D", 0.33, 0.15],
+          ["D", 0.69, 0.15]
+        ],
+        "l-1": [
+          ["F", 0.12, 1, 1, 0.95],
+          ["F", 0.3, 1, 1, 0.95],
+          ["F", 0.7, 1, 1, 0.95],
+          ["F", 0.88, 1, 1, 0.95],
+          ["D", 0.5, 0.15]
+        ],
+        "g1": [["L", 0.5, 0.1, 2.2, 2.1]],
+        "g-1": [
+          ["F", 0.3, 1, 1.2, 1.2],
+          ["F", 0.7, 1, 1.2, 1.2]
+        ]
+      }
+    }
+  ]
+}
