@@ -1,0 +1,106 @@
+{
+  "id": "BORRE-109",
+  "title": "Hvitt hus med to lave tilbygg i Nøttestien",
+  "facts": [
+    "Lyst hus i to etasjer med rødt tak og bred balkong midt på langveggen. På nordsiden lå et lavt tilbygg med rødbrunt tak, og på vestsiden en garasje med flatt tak",
+    "Plass og størrelse er målt i flyfotoene fra 1960 og 1964"
+  ],
+  "sources": [
+    "Widerøes fargebilde nr. 2595 fra 19. juli 1960 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hvem som bodde her", "Når det ble bygd", "Bilder fra bakken eller tegninger"],
+  "basis": "photo",
+  "address": "Nøttestien 2",
+  "property": "13/48",
+  "buildings": [
+    {
+      "box": [-244.5, -44, 1.482, 10.754, 10.829, 6.067, 8.561],
+      "shape": "gable",
+      "wall": "#dfe1d6",
+      "roof": "#905950",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0.6, 0.6, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -3.2,
+            "to": 1.9,
+            "out": 1.5,
+            "high": 3.05,
+            "low": 3.05,
+            "roof": "deck",
+            "open": true,
+            "parapet": "#e7e6dd"
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [
+          ["F", 0.12, 3.9, 1.2, 1.2],
+          ["G", 0.36, 3.4, 1.7, 1.9],
+          ["D", 0.56, 3.2],
+          ["F", 0.88, 3.9, 1.2, 1.2],
+          ["F", 0.12, 1.2, 1.2, 1.2],
+          ["D", 0.36, 0.2],
+          ["G", 0.6, 1, 1.7, 1.4],
+          ["F", 0.88, 1.2, 1.2, 1.2]
+        ],
+        "l1": [
+          ["F", 0.2, 3.9, 1.2, 1.2],
+          ["F", 0.5, 3.9, 1.2, 1.2],
+          ["F", 0.8, 3.9, 1.2, 1.2],
+          ["F", 0.8, 1.2, 1.2, 1.2]
+        ],
+        "g-1": [
+          ["K", 0.42, 4.3, 0.6, 0.6],
+          ["K", 0.58, 4.3, 0.6, 0.6],
+          ["F", 0.7, 1.2, 1.2, 1.2]
+        ],
+        "g1": [["K", 0.5, 6.6, 0.6, 0.6]]
+      }
+    },
+    {
+      "box": [-243.6, -33.6, 1.482, 9.4, 9.6, 2.9, 4.5],
+      "shape": "gable",
+      "wall": "#dfe1d6",
+      "roof": "redBrown",
+      "parts": {
+        "plinth": 0.4,
+        "chimneys": [[-3.4, 0.6, "dark"]]
+      },
+      "walls": {
+        "l-1": [
+          ["F", 0.25, 1, 1.2, 1.2],
+          ["L", 0.65, 0.1, 2.6, 2.1]
+        ],
+        "l1": [
+          ["F", 0.3, 1, 1.2, 1.2],
+          ["D", 0.7, 0.15]
+        ],
+        "g1": [
+          ["F", 0.3, 1, 1.2, 1.2],
+          ["F", 0.7, 1, 1.2, 1.2]
+        ],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-255.0, -44.4, 1.45, 8.2, 5.8, 3, 3.1],
+      "shape": "flat",
+      "wall": "#dfe1d6",
+      "roof": "#77766f",
+      "parts": {
+        "plinth": 0.3,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g-1": [["X", 0.5, 0.1, 2.5, 2.2, "#8a8f86"]],
+        "g1": []
+      }
+    }
+  ]
+}
