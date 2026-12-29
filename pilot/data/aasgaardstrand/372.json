@@ -1,0 +1,34 @@
+{
+  "id": "AASGAARDSTRAND-372",
+  "title": "Hytte med planert tomt",
+  "facts": [
+    "Den lyse, planerte flata like nord for hytta kan være tomta til et nytt hus",
+    "Loddbildet fra 1960 viser takets form, retning og plass. Ingen av skråbildene rekker så langt nord"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Farger, vinduer og høyder er antatt"],
+  "basis": "map",
+  "colours": "Antatt hvit",
+  "address": "Asurveien 8",
+  "property": "2/222",
+  "buildings": [
+    {
+      "box": [199, -2942.4, -1.5, 5.8, 5.4, 2.4, 3.9],
+      "shape": "gable",
+      "wall": "#ece8dd",
+      "roof": "#d8d6cc",
+      "parts": { "plinth": 0.4, "chimneys": [] },
+      "walls": {
+        "l1": [["F", 0.3, 1, 0.9, 1], ["D", 0.7, 0.1]],
+        "l-1": [["F", 0.5, 1, 1.2, 1]],
+        "g1": [["F", 0.5, 1, 0.9, 1]],
+        "g-1": []
+      }
+    }
+  ],
+  "replaces": [[191.3, -2930.1], [199.5, -2954.1]]
+}
