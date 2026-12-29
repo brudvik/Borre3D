@@ -1,0 +1,65 @@
+{
+  "id": "AASGAARDSTRAND-161",
+  "title": "Lang, lav hytte på svaberget",
+  "facts": [
+    "Lang, lav hytte i blågrått med gule dører og lemmer, på kanten av svaberget",
+    "Liten rød hytte med lyst tak ovenfor"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115446, 115466)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Bildene er fra 1963. Loddfotoet viser de samme takene i 1960", "Veggen mot vest"],
+  "basis": "photo",
+  "colours": "Blågrå med gult. Rød hytte",
+  "address": "Edvard Munchs gate 34B",
+  "property": "2/159",
+  "buildings": [
+    {
+      "box": [222.5, -3199.2, 1.42, 13.2, 5.8, 2.4, 3.5],
+      "shape": "gable",
+      "wall": "#5f6878",
+      "roof": "#93a09a",
+      "parts": { "plinth": 0.5, "plinthColour": "#9a948a", "chimneys": [[1.6, 0, "white"]] },
+      "walls": {
+        "l1": [
+          ["O", 0.2, 0.15, 3.4, 1.9],
+          ["F", 0.2, 0.9, 2.4, 1],
+          ["X", 0.43, 0.4, 2, 0.5, "#d9b93c"],
+          ["X", 0.63, 0.1, 0.9, 2, "#d9b93c"],
+          ["Y", 0.83, 1, 1.2, 1, "#d9b93c"]
+        ],
+        "g1": [["F", 0.5, 1, 1.1, 1.1]],
+        "g-1": [["F", 0.5, 1, 1.1, 1.1]],
+        "l-1": [["D", 0.6, 0.1], ["F", 0.2, 1, 1.1, 1.1], ["F", 0.85, 1, 1.1, 1.1]]
+      }
+    },
+    {
+      "box": [213.6, -3180.4, 1.5, 6.6, 4.6, 2.4, 4.2],
+      "shape": "gable",
+      "wall": "#8f2630",
+      "roof": "#9aa6a2",
+      "parts": { "plinth": 0.4, "trim": "#8f2630", "chimneys": [] },
+      "walls": { "l1": [["F", 0.3, 1, 1.2, 1], ["F", 0.7, 1, 1.2, 1]], "g-1": [["F", 0.5, 1, 1.1, 1.1]] }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[222, -3208.5, 8], [219.5, -3180.5, 11]],
+    "trees": [
+      ["birch", 203, -3208, 13],
+      ["birch", 197, -3203, 14],
+      ["birch", 194, -3195, 14],
+      ["broadleaf", 206, -3216, 9],
+      ["broadleaf", 233, -3206, 6],
+      ["spruce", 231, -3195, 6],
+      ["broadleaf", 238, -3199, 6],
+      ["spruce", 207, -3188, 11],
+      ["spruce", 206, -3175, 13],
+      ["spruce", 201, -3181, 13],
+      ["birch", 201, -3190, 13],
+      ["spruce", 240, -3215, 7]
+    ]
+  },
+  "replaces": [[208, -3155]]
+}

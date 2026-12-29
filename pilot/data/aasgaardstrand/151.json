@@ -1,0 +1,30 @@
+{
+  "id": "AASGAARDSTRAND-151",
+  "title": "Mørkerødt hus rett ved veien",
+  "facts": ["Høyt, mørkerødt hus med bratt tegltak, tett innpå veien nordover langs fjorden"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115467, HTK-115458B)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)"
+  ],
+  "missing": ["Eldre adresse og bruk", "Bildene er fra 1963. Loddfotoet viser taket også i 1960"],
+  "basis": "photo",
+  "colours": "Mørkerødt med hvite vinduer",
+  "buildings": [
+    {
+      "box": [261.7, -3314.4, 1.55, 13.4, 7, 3.8, 7],
+      "shape": "gable",
+      "wall": "#7a3435",
+      "roof": "#86665a",
+      "isOld": true,
+      "parts": { "plinth": 0.5, "trim": "#e3dfd3", "chimneys": [[2.8, 0, "brick"]] },
+      "walls": {
+        "g-1": [["T", 0.36, 1.1, 0.9, 1.6], ["T", 0.62, 1.1, 0.9, 1.6], ["k", 0.5, 4.7, 0.6, 1]],
+        "l1": [["F", 0.3, 1.2, 1.4, 1.2], ["F", 0.7, 1.2, 1.4, 1.2]],
+        "g1": [["T", 0.5, 1.1, 1, 1.4]],
+        "l-1": [["D", 0.4, 0.2], ["F", 0.75, 1.2, 1.2, 1.2]]
+      }
+    }
+  ],
+  "garden": { "trees": [["fruit", 258, -3308, 4], ["broadleaf", 256, -3300, 6]] },
+  "replaces": [[281.5, -3299.2], [205.6, -3384.2], [157.8, -3318.8], [138.4, -3335.8]]
+}

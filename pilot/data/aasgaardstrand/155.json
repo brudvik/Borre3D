@@ -1,0 +1,84 @@
+{
+  "id": "AASGAARDSTRAND-155",
+  "title": "Mørkerødt hus med glassveranda",
+  "facts": ["Mørkerødt trehus med hvite vinduer og lang glassveranda, nesten skjult i hagen ovenfor veien"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115446, 115466, HTK-115458B)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Bildene er fra 1963. Loddfotoet viser de samme takene i 1960", "Veggen mot vest"],
+  "basis": "photo",
+  "colours": "Mørkerødt med hvite lister",
+  "address": "Edvard Munchs gate 32",
+  "property": "2/167",
+  "buildings": [
+    {
+      "box": [251, -3253, 1.55, 11.2, 8, 3.2, 6.2],
+      "shape": "gable",
+      "wall": "#7a2f32",
+      "roof": "#83605a",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.6,
+        "trim": "#ece8dc",
+        "chimneys": [[0, 0, "white"]],
+        "dormers": [
+          {
+            "at": 0.8,
+            "width": 2,
+            "sill": 4.2,
+            "eave": 5.2,
+            "ridge": 5.9,
+            "shape": "gable",
+            "features": [["F", 0.5, 4.3, 1.2, 0.8]]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -1.6,
+            "to": 5,
+            "out": 1.8,
+            "high": 2.9,
+            "low": 2.4,
+            "roof": "lean",
+            "wall": "#7a2f32",
+            "features": [
+              ["G", 0.18, 0.8, 1.4, 1.3],
+              ["D", 0.42, 0.1],
+              ["G", 0.65, 0.8, 1.4, 1.3],
+              ["G", 0.88, 0.8, 1.1, 1.3]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "g-1": [["T", 0.3, 1, 1.1, 1.3], ["T", 0.7, 1, 1.1, 1.3], ["T", 0.5, 3.8, 0.9, 1.1]],
+        "l1": [["T", 0.15, 1, 1.1, 1.3]],
+        "g1": [["T", 0.5, 1, 1.1, 1.3]],
+        "l-1": [["D", 0.5, 0.2], ["T", 0.2, 1, 1, 1.2], ["T", 0.8, 1, 1, 1.2]]
+      }
+    },
+    {
+      "box": [243.8, -3242.8, 1.5, 7.4, 4.8, 2.2, 3.8],
+      "shape": "gable",
+      "wall": "#7a2f32",
+      "roof": "#8d7b72",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "l1": [["D", 0.5, 0.05]] }
+    }
+  ],
+  "garden": {
+    "fences": [[[[260.4, -3239], [261.8, -3271]], "boards", 1]],
+    "trees": [
+      ["broadleaf", 258, -3247, 8],
+      ["broadleaf", 249, -3231, 8],
+      ["broadleaf", 241, -3255, 7],
+      ["broadleaf", 254, -3264, 8],
+      ["broadleaf", 246, -3264, 6]
+    ]
+  }
+}

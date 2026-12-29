@@ -1,0 +1,123 @@
+{
+  "id": "AASGAARDSTRAND-149",
+  "title": "Hvit villa med verandaer mot fjorden",
+  "facts": ["Stor hvit villa med verandaer i to etasjer mot fjorden, lavere sidehus og grånet sjøbod i strandkanten"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (HTK-115458B)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Bildet av veggene er fra 1963. Loddfotoet viser de samme takene i 1960"],
+  "basis": "photo",
+  "colours": "Hvit med rødt tegltak. Umalt sjøbod",
+  "address": "Edvard Munchs gate 27",
+  "property": "2/570",
+  "buildings": [
+    {
+      "box": [309.6, -3345.2, 1.5, 12, 7.4, 4.6, 7.6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#9a6350",
+      "isOld": true,
+      "parts": {
+        "plinth": 1.1,
+        "chimneys": [[-1.6, 0, "white"], [0.8, 0, "white"]],
+        "wings": [
+          {
+            "from": -1.4,
+            "to": 3,
+            "out": 2.6,
+            "eave": 4.8,
+            "ridge": 7.2,
+            "features": [
+              ["G", 0.3, 4, 1.4, 1.3],
+              ["G", 0.68, 4, 1.4, 1.3],
+              ["S", 0.2, 1, 1.1, 1.6],
+              ["S", 0.5, 1, 1.1, 1.6],
+              ["S", 0.8, 1, 1.1, 1.6]
+            ]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -4,
+            "to": -1.4,
+            "out": 2,
+            "high": 3.4,
+            "low": 2.6,
+            "roof": "lean",
+            "wall": "white",
+            "roofColour": "#c07a58",
+            "features": [["S", 0.5, 1, 1.2, 1.5]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["T", 0.1, 1.1, 1, 1.5], ["T", 0.88, 1.1, 1, 1.5]],
+        "g-1": [
+          ["T", 0.3, 1.1, 1, 1.6],
+          ["T", 0.7, 1.1, 1, 1.6],
+          ["T", 0.35, 4.4, 0.9, 1.4],
+          ["T", 0.65, 4.4, 0.9, 1.4]
+        ],
+        "l-1": [["D", 0.5, 0.3], ["T", 0.2, 1.1, 1, 1.4], ["T", 0.8, 1.1, 1, 1.4]],
+        "g1": [["T", 0.5, 4.4, 0.9, 1.3]]
+      }
+    },
+    {
+      "box": [307.8, -3332.6, 1.5, 9, 7, 2.9, 5.2],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#8f5f50",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [],
+        "annexes": [
+          {
+            "face": "l",
+            "from": 1.6,
+            "to": 4.5,
+            "out": 1.6,
+            "high": 2.8,
+            "low": 2.2,
+            "roof": "lean",
+            "wall": "white"
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["T", 0.2, 1, 0.9, 1.2], ["T", 0.42, 1, 0.9, 1.2]],
+        "g-1": [["D", 0.3, 0.1]],
+        "g1": [["T", 0.5, 1, 0.9, 1.2]],
+        "l-1": [["T", 0.3, 1, 0.9, 1.1], ["T", 0.7, 1, 0.9, 1.1]]
+      }
+    },
+    {
+      "box": [329.4, -3326.8, 0.26, 6.2, 4.6, 2.2, 4],
+      "shape": "gable",
+      "wall": "#8d7f74",
+      "roof": "#86594b",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "l1": [["k", 0.3, 1.1, 0.7, 0.7], ["D", 0.65, 0.05]] }
+    }
+  ],
+  "garden": {
+    "fences": [[[[318, -3352], [326, -3344], [329, -3333]], "stone", 0.8]],
+    "trees": [
+      ["broadleaf", 300, -3357, 9],
+      ["broadleaf", 294, -3362, 9],
+      ["broadleaf", 303, -3364, 10],
+      ["broadleaf", 311, -3360, 10],
+      ["fruit", 320, -3341, 4],
+      ["fruit", 318, -3333, 4],
+      ["fruit", 324, -3337, 4],
+      ["fruit", 298, -3346, 4],
+      ["fruit", 292, -3350, 4],
+      ["fruit", 298, -3338, 4]
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "AASGAARDSTRAND-145",
+  "title": "Rødt hus med to hvite piper",
+  "facts": ["Rødt hus på jordet innunder skogen, med hvitt stakittgjerde og hellegang fram til veien"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002666)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115468, HTK-115459A)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggen mot vest"],
+  "basis": "photo",
+  "colours": "Rødt med lyse vinduer, rødt tegltak og hvite piper",
+  "address": "Ola Abrahamssons vei 18",
+  "property": "2/59",
+  "buildings": [
+    {
+      "box": [139.6, -3423, 1.5, 14.4, 8.4, 2.5, 5],
+      "shape": "gable",
+      "wall": "#8c3032",
+      "roof": "#b0644f",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.8,
+        "plinthColour": "#d8d2c6",
+        "chimneys": [[-3.6, 0, "white"], [3.8, 0, "white"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -7.2,
+            "to": -1.4,
+            "out": 1.8,
+            "high": 1,
+            "low": 0.95,
+            "roof": "deck",
+            "wall": "#8c3032"
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["G", 0.16, 1, 1.8, 1.2], ["D", 0.33, 0.2], ["F", 0.6, 1, 1.7, 1.4], ["F", 0.82, 1, 1.7, 1.4]],
+        "g-1": [["F", 0.5, 1, 1.3, 1.2]],
+        "g1": [["F", 0.5, 1, 1.3, 1.2]],
+        "l-1": [["F", 0.2, 1, 1.1, 1.1], ["D", 0.5, 0.2], ["F", 0.8, 1, 1.1, 1.1]]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [[[[137.5, -3432.5], [170, -3437]], "pickets", 1]],
+    "trees": [
+      ["broadleaf", 126, -3412, 10],
+      ["broadleaf", 122, -3424, 11],
+      ["broadleaf", 125, -3436, 10],
+      ["broadleaf", 133, -3404, 10],
+      ["broadleaf", 145, -3401, 8]
+    ]
+  }
+}

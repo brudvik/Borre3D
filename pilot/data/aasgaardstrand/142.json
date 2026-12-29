@@ -1,0 +1,99 @@
+{
+  "id": "AASGAARDSTRAND-142",
+  "title": "Hvit villa med mørke skodder og terrasse",
+  "facts": [
+    "Hvit villa med mørke skodder og stor, hellelagt terrasse over en trinnvis hage med hvite murer",
+    "Et langt rødt uthus og ei lita rød hagestue ligger lenger nede i skråningen"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002652, 002653, 002625)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115469, 115470)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggen mot gata"],
+  "basis": "photo",
+  "colours": "Hvit med rødt og brunt tegltak. Røde uthus",
+  "address": "Edvard Munchs gate 17",
+  "property": "114/9",
+  "buildings": [
+    {
+      "box": [312.4, -3505.6, -1.48, 11, 6.4, 3, 6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#a46a52",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.7,
+        "chimneys": [[1.5, 0, "brick"]],
+        "wings": [
+          {
+            "from": -2.6,
+            "to": 5.4,
+            "out": 4.6,
+            "eave": 3,
+            "ridge": 5.9,
+            "roof": "#7d6257",
+            "features": [
+              ["Y", 0.26, 1, 0.1, 1.2, "#2b3a35"],
+              ["G", 0.36, 1, 2.2, 1.3],
+              ["Y", 0.76, 1, 1.1, 1.2, "#2b3a35"],
+              ["k", 0.5, 3.9, 0.8, 0.8],
+              ["K", 0.7, -0.7, 1, 0.5]
+            ],
+            "back": true
+          }
+        ]
+      },
+      "walls": {
+        "g1": [["T", 0.5, 1, 1, 1.2], ["T", 0.5, 3.8, 0.9, 1.1]],
+        "g-1": [["T", 0.5, 1, 1, 1.2]],
+        "l1": [["T", 0.2, 1, 1, 1.2], ["T", 0.8, 1, 1, 1.2], ["D", 0.5, 0.2]],
+        "l-1": []
+      }
+    },
+    {
+      "box": [326, -3492.3, 0.18, 11.2, 3.8, 2.2, 3.5],
+      "shape": "gable",
+      "wall": "#6b2a2c",
+      "roof": "#7c4a40",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "l1": [["D", 0.3, 0.05], ["k", 0.7, 1.1, 0.8, 0.6]] }
+    },
+    {
+      "box": [330.6, -3502.6, -1.4, 3.2, 2.6, 2.3, 2.4],
+      "shape": "flat",
+      "wall": "white",
+      "roof": "#75716f",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "l-1": [["D", 0.5, 0.05]] }
+    },
+    {
+      "box": [343.2, -3488.6, -1.3, 3, 2.4, 2, 2.8],
+      "shape": "gable",
+      "wall": "#9a3234",
+      "roof": "#c9c4ba",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.05 },
+      "walls": { "l-1": [["k", 0.3, 1, 0.6, 0.6], ["D", 0.7, 0.05]] }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[318, -3515, 9]],
+    "fences": [
+      [[[318.5, -3500], [323.2, -3507.5]], "boards", 1],
+      [[[321, -3517.5], [327.5, -3507.5], [333, -3505]], "boards", 0.6]
+    ],
+    "hedges": [[[[315, -3516.6], [322.2, -3511.5]], 1, 0.8]],
+    "trees": [
+      ["broadleaf", 333.5, -3497, 10],
+      ["broadleaf", 339, -3500, 6],
+      ["broadleaf", 338.5, -3483, 8],
+      ["broadleaf", 345, -3496, 7]
+    ]
+  },
+  "replaces": [[333.5, -3496.2], [318.8, -3504.7]]
+}

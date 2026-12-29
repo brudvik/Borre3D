@@ -1,0 +1,63 @@
+{
+  "id": "AASGAARDSTRAND-163",
+  "title": "Rød villa med hvite verandavinduer",
+  "facts": ["Rød villa med hvitt vindusbånd mot fjorden og espalier langs den lyse sokkelen"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115444, 115445)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Bildene er fra 1963. Loddfotoet viser de samme takene i 1960", "Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Rød med hvite vinduer og grått tak",
+  "address": "Edvard Munchs gate 42",
+  "property": "2/620",
+  "buildings": [
+    {
+      "box": [228.2, -3103.6, 1.53, 10.4, 9.4, 3.6, 6.6],
+      "shape": "gable",
+      "wall": "#a8242e",
+      "roof": "#8f99a0",
+      "parts": {
+        "plinth": 1.4,
+        "plinthColour": "#b5bdb4",
+        "chimneys": [[-1, 0, "brick"]],
+        "wings": [
+          {
+            "from": 1.6,
+            "to": 5.2,
+            "out": 1.2,
+            "eave": 3.6,
+            "ridge": 6,
+            "features": [["F", 0.3, 1.2, 1.1, 1.1], ["F", 0.7, 1.2, 1.1, 1.1]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["G", 0.14, 1.2, 1.7, 1.2], ["G", 0.36, 1.2, 1.7, 1.2], ["G", 0.56, 1.2, 1.5, 1.2]],
+        "g-1": [["F", 0.3, 1.2, 1.1, 1.1], ["F", 0.7, 1.2, 1.1, 1.1]],
+        "g1": [["F", 0.3, 1.2, 1.1, 1.1], ["F", 0.7, 1.2, 1.1, 1.1], ["F", 0.5, 4, 1.1, 1.1]],
+        "l-1": [["D", 0.5, 0.2], ["F", 0.2, 1.2, 1.1, 1.1], ["F", 0.8, 1.2, 1.1, 1.1]]
+      }
+    },
+    {
+      "box": [216.8, -3097.2, 1.5, 4.6, 3.2, 2.1, 2.5],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#dcdad2",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "l1": [["D", 0.5, 0.05]] }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[236, -3112, 10]],
+    "trees": [
+      ["spruce", 241, -3099, 5],
+      ["spruce", 241, -3105, 5],
+      ["spruce", 248, -3110, 4],
+      ["spruce", 249.5, -3116, 4],
+      ["spruce", 220, -3112, 7]
+    ]
+  }
+}

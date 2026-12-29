@@ -20,7 +20,8 @@
       "wall": "#bdb8ab",
       "roof": "#a8967d",
       "isOutbuilding": true,
-      "parts": { "plinth": 0.1, "chimneys": [], "trim": "#bdb8ab" }
+      "parts": { "plinth": 0.1, "chimneys": [], "trim": "#bdb8ab" },
+      "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] }
     }
   ]
 }

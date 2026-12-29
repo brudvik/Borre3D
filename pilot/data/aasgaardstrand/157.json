@@ -1,0 +1,35 @@
+{
+  "id": "AASGAARDSTRAND-157",
+  "title": "Lyst hus med flaggterrasse",
+  "facts": ["Lite, lyst hus med mørkt tak og flaggstang på en inngjerdet terrasse, med port ned mot stien"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115467, HTK-115458B)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Bildene er fra 1963. Loddfotoet viser de samme takene i 1960", "Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Kremgult med mørkt tak",
+  "address": "Edvard Munchs gate 32B",
+  "property": "2/882",
+  "buildings": [
+    {
+      "box": [227.8, -3276, 0.03, 8.6, 7.6, 2.8, 4.4],
+      "shape": "gable",
+      "wall": "#efead6",
+      "roof": "#4c4a52",
+      "parts": { "plinth": 0.7, "chimneys": [[1, 0, "brick"]] },
+      "walls": {
+        "l1": [["F", 0.4, 1, 1.4, 1.1], ["F", 0.8, 1, 1, 1.1]],
+        "g1": [["F", 0.5, 1, 1.3, 1.1]],
+        "g-1": [["D", 0.5, 0.2]],
+        "l-1": [["F", 0.5, 1, 1.1, 1.1]]
+      }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[239.5, -3270, 12]],
+    "fences": [[[[233, -3281], [241.5, -3280.5], [242, -3270]], "pickets", 0.9]],
+    "trees": [["spruce", 216, -3270, 11], ["spruce", 219, -3277, 9], ["broadleaf", 222, -3262, 7]]
+  }
+}

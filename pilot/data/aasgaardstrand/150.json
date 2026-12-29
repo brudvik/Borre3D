@@ -1,0 +1,67 @@
+{
+  "id": "AASGAARDSTRAND-150",
+  "title": "Hvitt hus med gavlinngang i skråningen",
+  "facts": ["Hvitt hus med åpen inngang under en liten gavl, omgitt av frukthage"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115467, HTK-115458B)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Bildene er fra 1963. Loddfotoet viser de samme takene i 1960", "Veggen mot vest"],
+  "basis": "photo",
+  "colours": "Hvitt med rødbrunt tegltak. Rødt uthus",
+  "address": "Edvard Munchs gate 28A",
+  "property": "2/815",
+  "buildings": [
+    {
+      "box": [250, -3337.8, 1.5, 12, 8.2, 3.1, 6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#83594d",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.7,
+        "chimneys": [[-0.8, 0, "white"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -1.6,
+            "to": 1.4,
+            "out": 1.4,
+            "high": 3.2,
+            "low": 2.6,
+            "roof": "gable",
+            "wall": "white",
+            "features": [["O", 0.5, 0.3, 1.4, 1.9]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["T", 0.13, 1.2, 0.9, 1.3], ["T", 0.27, 1.2, 0.9, 1.3], ["T", 0.8, 1.2, 0.9, 1.3]],
+        "g-1": [["T", 0.3, 1.2, 1, 1.3], ["T", 0.7, 1.2, 1, 1.3], ["T", 0.5, 3.8, 0.9, 1.1]],
+        "l-1": [["T", 0.2, 1.2, 1, 1.2], ["T", 0.5, 1.2, 1, 1.2], ["T", 0.8, 1.2, 1, 1.2]],
+        "g1": [["T", 0.3, 1.2, 1, 1.3], ["T", 0.7, 1.2, 1, 1.3]]
+      }
+    },
+    {
+      "box": [242.9, -3348.6, 1.4, 9, 4.4, 2.3, 4],
+      "shape": "gable",
+      "wall": "#8a2f33",
+      "roof": "#86594b",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "l1": [["D", 0.4, 0.05]] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 258, -3344, 4],
+      ["fruit", 260, -3352, 4],
+      ["fruit", 255, -3354, 4],
+      ["fruit", 250, -3360, 4],
+      ["broadleaf", 240, -3334, 6],
+      ["broadleaf", 236, -3356, 7]
+    ]
+  }
+}
