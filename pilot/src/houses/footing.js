@@ -225,7 +225,7 @@ export function stepsBegin(house, { annexes = [] }, features, { face, side, alon
     (one) => one.face == face && side == (one.back ? -front : front) && at > one.from && at < one.to,
   );
   if (!annex) return 0;
-  return annex.open == 'posts' ? annex.out : null;
+  return annex.open ? annex.out : null;
 }
 
 /**
