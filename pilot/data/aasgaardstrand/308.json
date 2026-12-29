@@ -2,8 +2,8 @@
   "id": "AASGAARDSTRAND-308",
   "title": "Hvitt hus med rødt tak og glassveranda",
   "facts": [
-    "Langt, hvitt hus med rødt tegltak, ark og glassveranda mot hagen",
-    "Rekkehuset ved siden av kom etter 1960 og er ikke med",
+    "Hvitt hus i vinkel med rødt tegltak, hvite piper og glassveranda med mørkt tak i kroken mot øst",
+    "Den lange, lysegrønne blokka mot øst kom etter 1960",
     "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
   ],
   "sources": [
@@ -19,45 +19,52 @@
   "property": "2/143",
   "buildings": [
     {
-      "box": [-280.7, -3612, -0.05, 13.4, 6.8, 3.2, 5.8],
+      "box": [-282.9, -3613, -0.03, 12.4, 5.6, 3.1, 5.5],
       "shape": "gable",
       "wall": "white",
-      "roof": "#813b38",
+      "roof": "#8f5049",
       "isOld": true,
       "parts": {
-        "plinth": 0.6,
-        "chimneys": [[-3.4, 0, "brick"], [4, 0, "brick"]],
-        "annexes": [
+        "plinth": 0.3,
+        "trim": "#e9ebea",
+        "chimneys": [[-2.6, 0, "white"], [3.6, -1.5, "white"]],
+        "wings": [
           {
-            "face": "l",
-            "from": 1.4,
-            "to": 6.4,
-            "out": 2.2,
-            "high": 2.9,
-            "low": 2.5,
-            "roof": "lean",
-            "wall": "white",
-            "roofColour": "#4b3439",
-            "features": [["G", 0.25, 0.8, 1.5, 1.5], ["G", 0.62, 0.8, 1.5, 1.5]]
+            "from": -6.2,
+            "to": -0.9,
+            "out": 4,
+            "eave": 3.1,
+            "ridge": 5.5,
+            "back": true,
+            "features": [["F", 0.5, 1, 1.1, 1.3]]
           }
         ],
-        "dormers": [
+        "annexes": [
           {
-            "at": 2,
-            "width": 2.4,
-            "sill": 3.4,
-            "eave": 4.8,
-            "ridge": 5.5,
-            "shape": "gable",
-            "features": [["F", 0.5, 3.7, 1.2, 0.9]]
+            "face": "g",
+            "from": -1.6,
+            "to": 5.4,
+            "out": 2,
+            "high": 3,
+            "low": 2.4,
+            "roof": "lean",
+            "wall": "white",
+            "roofColour": "#5a3c42",
+            "features": [
+              ["G", 0.14, 0.9, 1.3, 1.1],
+              ["G", 0.38, 0.9, 1.3, 1.1],
+              ["D", 0.56, 0.05],
+              ["G", 0.8, 0.9, 1.8, 1.1]
+            ]
           }
-        ]
+        ],
+        "plinthColour": "#dcdcd6"
       },
       "walls": {
-        "l1": [["T", 0.12, 1, 1.1, 1.4], ["T", 0.34, 1, 1.1, 1.4], ["D", 0.48, 0.2]],
-        "g1": [["T", 0.5, 1, 1.0, 1.4]],
-        "g-1": [["T", 0.5, 1, 1.0, 1.4]],
-        "l-1": [["T", 0.2, 1, 1.0, 1.4], ["T", 0.5, 1, 1.0, 1.4], ["T", 0.8, 1, 1.0, 1.4]]
+        "l1": [["F", 0.14, 1, 1, 1.3], ["F", 0.42, 1, 1, 1.3], ["F", 0.7, 1, 1, 1.3]],
+        "g1": [["F", 0.5, 3.5, 1.3, 1.2]],
+        "g-1": [["F", 0.5, 1, 1, 1.3], ["F", 0.5, 3.5, 0.9, 1]],
+        "l-1": [["F", 0.2, 1, 1, 1.3], ["D", 0.4, 0.1]]
       }
     }
   ],
@@ -65,11 +72,19 @@
     "trees": [
       ["broadleaf", -294, -3611, 7],
       ["broadleaf", -292, -3618, 8],
-      ["broadleaf", -271, -3622, 7],
       ["broadleaf", -276, -3626, 7],
-      ["broadleaf", -268, -3612, 6],
-      ["broadleaf", -286, -3624, 7]
+      ["broadleaf", -286, -3624, 7],
+      ["broadleaf", -270, -3603, 6],
+      ["broadleaf", -266, -3607, 5],
+      ["broadleaf", -272, -3625, 6]
+    ],
+    "bushes": [
+      ["bush", -271, -3611, 2],
+      ["bush", -273, -3618, 2.4],
+      ["bush", -279, -3619, 2.2],
+      ["bush", -285, -3619.5, 2],
+      ["bush", -266, -3614, 1.6]
     ]
   },
-  "replaces": [[-280.3, -3621.3]]
+  "replaces": [[-284.0, -3596.6]]
 }
