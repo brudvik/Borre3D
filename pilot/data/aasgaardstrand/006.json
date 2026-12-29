@@ -3,18 +3,26 @@
   "title": "Rådhuset i Åsgårdstrand (Skovdahls hus)",
   "facts": [
     "Eiendommen het N.C. Nielsens gård og senere Skovdahls hus",
-    "Den ble kommunens rådhus kort etter krigen, og var det i 1960",
-    "Huset er en av de tre «søstergårdene» i Åsgårdstrand, sammen med Kiøsterudgården og gamle Grand Hotell",
-    "De lange sidebygningene bak lager et lukket gårdsrom, og den ene har et lite klokketårn på gavlen"
+    "Huset er en av de tre «søstergårdene» i Åsgårdstrand, bygd i 1798 av Adolph Riddervold, sammen med Kiøsterudgården og gamle Grand Hotell",
+    "N.C. Nielsen eide gården 1854–1896, og fra omkring 1915 drev Wilhelm og Lagertha Skovdahl butikk her",
+    "Kommunen kjøpte huset i 1946, og det første møtet i kommunestyret ble holdt her i 1947",
+    "De lange sidebygningene bak lager et lukket gårdsrom. Mot Havnegata står den ene på en grå, pusset underetasje med butikkvindu og lasteluke",
+    "På mønet av den bygningen står en liten klokkestøpul: fire hvite stolper under et buet tak med værfløy, og gavlen foran har utskåret topp"
   ],
   "sources": [
-    "Fargefoto fra fly av Widerøe 19. juli 1960 (002627, 002628, 002655)",
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002627, 002628, 002655). Klokketårnet og sidebygningen er målt i to av dem",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115472, 115473)",
     "Horten kommune, områderegulering for Åsgårdstrand",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
-    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står",
+    "Lokalhistorisk senter i Horten, «Rådhuset i Åsgårdstrand»",
+    "DIVE-analyse for Åsgårdstrand, 2016"
   ],
-  "missing": ["Veggene mot gårdsrommet og mot nord", "Klokketårnet på sidebygningen er ikke tegnet"],
+  "missing": [
+    "Veggene mot gårdsrommet og mot nord",
+    "Klokka er bare en mørk flekk i bildene, så størrelsen er antatt",
+    "Hva klokka ble brukt til"
+  ],
   "basis": "photo",
   "colours": "Hvitmalt, med mørkt skifer- eller tegltak. Sidebygningene er lyse med rødt tegltak",
   "address": "N C Nielsens gate 3",
@@ -27,7 +35,13 @@
       "roof": "#4b4349",
       "isOld": true,
       "base": 9.4,
-      "parts": { "plinth": 0.55, "chimneys": [[1.6, 0, "dark"], [-2, 0, "dark"]] },
+      "parts": {
+        "plinth": 0.55,
+        "chimneys": [
+          [1.6, 0, "dark"],
+          [-2, 0, "dark"]
+        ]
+      },
       "walls": {
         "l-1": [
           ["T", 0.124, 1.95, 1.1, 1.45],
@@ -53,7 +67,11 @@
           ["T", 0.88, 4.85, 1.05, 1.6],
           ["D", 0.5, 0.5]
         ],
-        "g1": [["T", 0.23, 1.95, 1, 1.4], ["T", 0.23, 4.85, 1, 1.5], ["T", 0.566, 4.85, 1, 1.5]],
+        "g1": [
+          ["T", 0.23, 1.95, 1, 1.4],
+          ["T", 0.23, 4.85, 1, 1.5],
+          ["T", 0.566, 4.85, 1, 1.5]
+        ],
         "g-1": [
           ["T", 0.25, 1.95, 1, 1.4],
           ["T", 0.75, 1.95, 1, 1.4],
@@ -63,38 +81,90 @@
       }
     },
     {
-      "box": [406.3, -3777, -1.33, 23.5, 7.5, 4.3, 7.2],
+      "box": [406.1, -3776.3, -1.33, 25, 7.5, 4.3, 7.4],
       "shape": "gable",
       "wall": "#d9d6cc",
       "roof": "#96593f",
       "isOld": true,
       "base": 11.4,
-      "parts": { "plinth": 0.2, "chimneys": [[9, 1.6, "brick"], [-7.5, 1, "brick"]] },
+      "parts": {
+        "plinth": 0.2,
+        "chimneys": [
+          [9.73, 1.6, "brick"],
+          [-6.77, 1, "brick"]
+        ]
+      },
       "walls": {
         "l-1": [
-          ["F", 0.22, 2.4, 1.1, 0.6],
-          ["T", 0.32, 1.6, 1, 1.6],
-          ["T", 0.445, 2.4, 1.1, 1.4],
-          ["D", 0.47, 0.2],
-          ["T", 0.62, 1.6, 1, 1.4]
+          ["F", 0.208, 2.4, 1.1, 0.6],
+          ["T", 0.302, 1.6, 1, 1.6],
+          ["T", 0.419, 2.4, 1.1, 1.4],
+          ["D", 0.443, 0.2],
+          ["T", 0.584, 1.6, 1, 1.4]
         ]
       }
     },
     {
-      "box": [411.6, -3765.3, 0.27, 17, 8, 4.2, 7.2],
+      "box": [410, -3762.1, 0.25, 15, 9.2, 2.6, 5.6],
       "shape": "gable",
-      "wall": "#d9d6cc",
-      "roof": "#8d5140",
+      "wall": "#dedcd2",
+      "roof": "#9a5c42",
       "isOld": true,
-      "base": 12,
-      "parts": { "plinth": 0.2, "chimneys": [[-1, 1.4, "brick"], [2.5, -1.4, "brick"]] },
+      "base": 13.3,
+      "parts": {
+        "plinth": 0.05,
+        "deep": 4.4,
+        "plinthColour": "#93948d",
+        "belfry": 6.9,
+        "hood": {
+          "side": 1,
+          "half": 1.35,
+          "out": 0.35
+        },
+        "chimneys": [
+          [-0.6, -1.2, "brick"],
+          [3.6, -1.2, "brick"]
+        ]
+      },
       "walls": {
-        "g1": [["X", 0.5, 2.4, 0.9, 0.9, "#c4c1b7"], ["X", 0.5, 3.8, 0.9, 0.9, "#c4c1b7"], ["k", 0.5, 1, 0.9, 0.9]]
+        "g1": [
+          ["X", 0.52, 1.35, 1.1, 0.9, "#d3d1c7"],
+          ["X", 0.52, 0.15, 1.3, 1.1, "#d3d1c7"],
+          ["O", 0.76, -2.8, 1.75, 1.35]
+        ]
+      }
+    },
+    {
+      "box": [414, -3754.4, 0.25, 4, 3.5, 2.9, 3],
+      "shape": "flat",
+      "wall": "#93948d",
+      "roof": "#c9c5b8",
+      "base": 10.2,
+      "parts": {
+        "plinth": 0.05,
+        "boarded": false,
+        "chimneys": []
+      },
+      "walls": {
+        "g1": [["K", 0.68, 0.75, 1.8, 1.4]],
+        "l1": [],
+        "l-1": [],
+        "g-1": []
       }
     }
   ],
   "garden": {
-    "clear": [[[437, -3757], [447, -3757], [459, -3762], [463, -3772], [461, -3779], [452, -3789], [437, -3789]]],
+    "clear": [
+      [
+        [437, -3757],
+        [447, -3757],
+        [459, -3762],
+        [463, -3772],
+        [461, -3779],
+        [452, -3789],
+        [437, -3789]
+      ]
+    ],
     "flagpoles": [[441, -3783, 12]],
     "trees": [
       ["spruce", 445, -3785, 6.5],
@@ -105,6 +175,19 @@
       ["broadleaf", 459, -3776, 4.5],
       ["broadleaf", 437, -3758.5, 6]
     ],
-    "hedges": [[[[441.5, -3761], [449, -3761.5], [456.5, -3764.5], [461, -3771], [461, -3777], [457, -3781]], 1, 1]]
+    "hedges": [
+      [
+        [
+          [441.5, -3761],
+          [449, -3761.5],
+          [456.5, -3764.5],
+          [461, -3771],
+          [461, -3777],
+          [457, -3781]
+        ],
+        1,
+        1
+      ]
+    ]
   }
 }
