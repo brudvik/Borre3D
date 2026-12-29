@@ -1,0 +1,72 @@
+{
+  "id": "AASGAARDSTRAND-022",
+  "title": "Hvit forretningsgård med karnapp",
+  "facts": [
+    "Hvitt hus i to og en halv etasje med karnapp på gavlen og butikklokale nederst",
+    "Husene langs Bakkegata ble bygd i nedre del av bakken opp fra havna"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002629, 002655)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115462, 115473)",
+    "Horten kommune, områderegulering for Åsgårdstrand",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Hvilken forretning som holdt til her i 1960", "Vinduene mot gata er delvis anslått"],
+  "basis": "photo",
+  "address": "Bakkegata 8",
+  "property": "112/16",
+  "buildings": [
+    {
+      "box": [384.6, -3829.2, 0.01, 16.4, 10.4, 7.3, 10.5],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#6c5750",
+      "isOld": true,
+      "base": 16,
+      "parts": {
+        "plinth": 0.3,
+        "chimneys": [[1, 0.2, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -1.8,
+            "to": 1.9,
+            "out": 1.1,
+            "high": 9.6,
+            "low": 8.4,
+            "roof": "gable",
+            "features": [["G", 0.5, 6.4, 2.3, 1.2], ["G", 0.5, 3.6, 2.4, 1.1], ["O", 0.5, 0.1, 2.6, 2]]
+          }
+        ],
+        "wings": [
+          {
+            "from": -3.4,
+            "to": 0.4,
+            "out": 0.02,
+            "eave": 8,
+            "ridge": 10,
+            "features": [["T", 0.5, 7.3, 1.1, 1.2]]
+          }
+        ]
+      },
+      "walls": {
+        "g1": [
+          ["F", 0.21, 7.2, 0.6, 0.95],
+          ["F", 0.79, 7.2, 0.6, 0.95],
+          ["T", 0.73, 4.1, 0.85, 1.6],
+          ["F", 0.29, 1.9, 0.6, 1.2],
+          ["F", 0.72, 1.9, 0.6, 1.2]
+        ],
+        "l1": [
+          ["T", 0.12, 4.2, 1.1, 1.3],
+          ["T", 0.62, 4.2, 1.1, 1.3],
+          ["T", 0.85, 4.2, 1.1, 1.3],
+          ["G", 0.2, 1.0, 2, 1.5],
+          ["D", 0.45, 0.2],
+          ["G", 0.75, 1.0, 2, 1.5]
+        ]
+      }
+    }
+  ]
+}
