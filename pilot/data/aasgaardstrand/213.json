@@ -1,7 +1,7 @@
 {
   "id": "AASGAARDSTRAND-213",
   "title": "Leskur med benk på badestranda",
-  "facts": ["Lysegrønt skur med en lang, overbygd benk for badegjestene"],
+  "facts": ["Lysegrønt skur med en lang, overbygd benk i fire felt for badegjestene, åpen mot sjøen"],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002631)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115491)",
@@ -15,30 +15,33 @@
       "box": [629.4, -4084.6, -0.95, 3.6, 3.2, 2.1, 3],
       "shape": "gable",
       "wall": "#b9c9b4",
-      "roof": "#838b82",
+      "roof": "#5c5f68",
       "isOutbuilding": true,
       "parts": { "plinth": 0.1, "trim": "#b9c9b4" },
-      "walls": { "l-1": [["D", 0.5, 0.05]], "g1": [], "l1": [], "g-1": [] }
+      "walls": { "l-1": [["O", 0.72, 0.05, 0.9, 1.9]], "g1": [], "l1": [], "g-1": [] }
     },
     {
       "box": [623.6, -4076.6, -0.95, 12, 2.2, 2.1, 2.2],
       "shape": "flat",
       "wall": "#b9c9b4",
-      "roof": "#838b82",
+      "roof": "#cfcdbf",
       "isOutbuilding": true,
       "parts": { "plinth": 0.1, "trim": "#b9c9b4" },
       "walls": {
         "l-1": [
-          ["O", 0.1, 0.5, 2.1, 1.5],
-          ["O", 0.3, 0.5, 2.1, 1.5],
-          ["O", 0.5, 0.5, 2.1, 1.5],
-          ["O", 0.7, 0.5, 2.1, 1.5],
-          ["O", 0.9, 0.5, 2.1, 1.5]
+          ["X", 0.125, 0.45, 2.7, 1.55, "#7b8a92"],
+          ["X", 0.375, 0.45, 2.7, 1.55, "#7b8a92"],
+          ["X", 0.625, 0.45, 2.7, 1.55, "#7b8a92"],
+          ["X", 0.875, 0.45, 2.7, 1.55, "#7b8a92"]
         ],
         "l1": [],
         "g1": [],
         "g-1": []
       }
     }
-  ]
+  ],
+  "garden": {
+    "bushes": [["bush", 632.4, -4084.4, 1.9], ["bush", 636.5, -4092, 0.7], ["bush", 638, -4090.6, 0.6]],
+    "rocks": [[638.5, -4095, 1.1, 0.8, 0.6, 0.4]]
+  }
 }
