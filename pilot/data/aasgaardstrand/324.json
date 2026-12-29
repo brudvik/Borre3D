@@ -1,0 +1,71 @@
+{
+  "id": "AASGAARDSTRAND-324",
+  "title": "Hvitt hus og mørkerødt uthus i skogkanten",
+  "facts": [
+    "Langt, hvitt hus med glassveranda og et mørkerødt uthus, helt inntil granskogen",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002699, norgeibilder 1960)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Hvitt hus og mørkerødt uthus med mørke tegltak",
+  "address": "Lønneveien 33A",
+  "property": "2/19",
+  "buildings": [
+    {
+      "box": [-298.4, -3996.4, -1.4, 11.4, 6.8, 3, 5.4],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#73595c",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": -1,
+            "to": 3.4,
+            "out": 1.4,
+            "high": 2.7,
+            "low": 2.4,
+            "roof": "lean",
+            "wall": "white",
+            "roofColour": "#73595c",
+            "features": [["G", 0.3, 0.8, 1.6, 1.4], ["G", 0.72, 0.8, 1.6, 1.4]]
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [["T", 0.15, 1, 1.0, 1.4], ["T", 0.28, 1, 1.0, 1.4]],
+        "g1": [["T", 0.5, 1, 1.0, 1.4]],
+        "g-1": [["T", 0.5, 1, 1.0, 1.4]],
+        "l1": [["D", 0.5, 0.2]]
+      }
+    },
+    {
+      "box": [-300, -3982.1, -1.48, 10.4, 7.2, 3, 5.4],
+      "shape": "gable",
+      "wall": "#6e2a32",
+      "roof": "#7a5a5c",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.3 },
+      "walls": { "l-1": [["X", 0.6, 0.1, 2.6, 2.4, "#4c1d23"], ["D", 0.2, 0.05]] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", -287, -3985, 6],
+      ["broadleaf", -284, -3992, 6],
+      ["broadleaf", -285, -4003, 6],
+      ["broadleaf", -288, -3975, 5]
+    ]
+  },
+  "replaces": [[-305.9, -3966.8], [-304.8, -3999], [-280.6, -3992.2], [-313, -3893]]
+}
