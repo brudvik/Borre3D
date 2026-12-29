@@ -1,0 +1,63 @@
+{
+  "id": "AASGAARDSTRAND-299",
+  "title": "Lang rød hytte i skogen",
+  "facts": [
+    "Lang, lav rød hytte med dyp, overbygd terrasse, helt omgitt av løvskog og graner",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115468, HTK-115459A)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Rød med mørkt tak",
+  "address": "Ola Abrahamssons vei 26",
+  "property": "2/863",
+  "buildings": [
+    {
+      "box": [160.1, -3346.8, 1.35, 14, 5.8, 2.5, 3.9],
+      "shape": "gable",
+      "wall": "#8a2f39",
+      "roof": "#6d5a5c",
+      "parts": { "plinth": 0.6, "chimneys": [[2.6, 0, "white"], [-5, 0, "white"]] },
+      "walls": {
+        "l1": [["G", 0.14, 1, 1.8, 1.2], ["O", 0.45, 0.3, 3.6, 1.9], ["F", 0.72, 1, 1, 1.2], ["F", 0.88, 1, 1, 1.2]],
+        "g1": [["F", 0.5, 1, 1.1, 1.1]],
+        "g-1": [["F", 0.5, 1, 1.1, 1.1]],
+        "l-1": [["D", 0.5, 0.1]]
+      }
+    },
+    {
+      "box": [155.6, -3365.6, 1.35, 5.4, 3.8, 2.2, 3.2],
+      "shape": "gable",
+      "wall": "#8a2f39",
+      "roof": "#6d6d72",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.2 },
+      "walls": { "l1": [["F", 0.7, 1, 0.9, 0.9]] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 150, -3338, 8],
+      ["broadleaf", 149, -3345, 8],
+      ["broadleaf", 151, -3352, 8],
+      ["broadleaf", 172, -3336, 8],
+      ["broadleaf", 176, -3342, 8],
+      ["broadleaf", 168, -3331, 8],
+      ["broadleaf", 164, -3358, 8],
+      ["broadleaf", 170, -3362, 7],
+      ["broadleaf", 146, -3358, 7],
+      ["broadleaf", 147, -3331, 8],
+      ["broadleaf", 178, -3350, 7],
+      ["broadleaf", 174, -3357, 7],
+      ["spruce", 157, -3327, 14],
+      ["spruce", 151, -3325, 14],
+      ["spruce", 162, -3322, 15],
+      ["spruce", 144, -3339, 13]
+    ]
+  }
+}
