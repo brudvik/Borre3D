@@ -1,0 +1,169 @@
+{
+  "id": "AASGAARDSTRAND-068",
+  "title": "Ra skole",
+  "facts": [
+    "Grendeskolen ved Kjærkrysset, i sveitserstil, trolig fra 1895–1900",
+    "To etasjer med klasserom i begge, og vaktmesterbolig i første etasje. Skolen hadde ingen gymsal",
+    "Mellom 1951 og 1960 ble loftet hevet mot veien, og inngangen der fikk bislag"
+  ],
+  "sources": [
+    "Flyfoto av Widerøe 20. juni 1951, merket «Rå skole» (032480, 032481, BK-4047)",
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002690)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Borreminne 2003 (borreminne.com)"
+  ],
+  "missing": ["Når skolen ble lagt ned og revet", "Vinduene i første etasje mot veien står bak trær på bildet fra 1960"],
+  "basis": "photo",
+  "colours": "Lys gul med hvite karmer. Rødbrun tegl, nyere og mer oransje mot veien",
+  "address": "Raveien 347",
+  "property": "4/8",
+  "buildings": [
+    {
+      "box": [-1395.5, -3153.5, 1.6, 16.8, 11.6, 4.9, 9.7],
+      "shape": "gable",
+      "wall": "#e6dcb4",
+      "roof": "#7d4f42",
+      "isOld": true,
+      "base": 83.5,
+      "parts": {
+        "plinth": 0.8,
+        "plinthColour": "#8f8a80",
+        "trim": "#efe9d6",
+        "raised": [{"from": -7.6, "to": 8.4, "eave": 6.7}],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -0.2,
+            "to": 3.6,
+            "out": 2.4,
+            "high": 3.7,
+            "low": 2.6,
+            "roof": "gable",
+            "wall": "#e6dcb4",
+            "features": [["D", 0.5, 0.1]]
+          }
+        ],
+        "wings": [
+          {
+            "from": -3.9,
+            "to": 0.9,
+            "out": 0.5,
+            "eave": 6.6,
+            "ridge": 8.9,
+            "back": true,
+            "features": [["T", 0.45, 4.4, 1.3, 1.6], ["G", 0.4, 1.9, 1.4, 1.1]]
+          }
+        ],
+        "dormers": [
+          {
+            "at": -5.6,
+            "width": 1.7,
+            "sill": 4.6,
+            "eave": 6,
+            "ridge": 6.9,
+            "shape": "gable",
+            "back": true,
+            "features": [["F", 0.5, 0.1, 1, 1.1]]
+          }
+        ],
+        "chimneys": [[1.9, 0, "brick"], [-0.9, 0, "brick"]]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1.6, 1.1, 1.8],
+          ["T", 0.3, 1.6, 1.1, 1.8],
+          ["T", 0.18, 4.6, 1, 1.5],
+          ["T", 0.36, 4.6, 1, 1.5],
+          ["T", 0.62, 4.6, 1, 1.5],
+          ["T", 0.86, 4.6, 1, 1.5]
+        ],
+        "l-1": [["G", 0.13, 1.2, 1.7, 1.9], ["T", 0.69, 1.7, 1.4, 1.8], ["T", 0.9, 1.7, 1.4, 1.8], ["D", 0.6, 0.5]],
+        "g-1": [
+          ["S", 0.27, 1.7, 2.1, 2],
+          ["S", 0.6, 1.7, 2.1, 2],
+          ["S", 0.36, 5, 1.7, 2.2],
+          ["S", 0.59, 5, 1.7, 2.2],
+          ["k", 0.19, 5, 0.5, 1.1],
+          ["k", 0.82, 5, 0.8, 1.3]
+        ],
+        "g1": [
+          ["T", 0.42, 4.4, 1.3, 2],
+          ["T", 0.8, 3.9, 0.9, 1.4],
+          ["F", 0.33, 1.8, 1, 1],
+          ["k", 0.42, 7.4, 0.5, 1.1]
+        ]
+      }
+    },
+    {
+      "box": [-1412, -3128.3, 1.6, 20.5, 6.8, 3.1, 5.9],
+      "shape": "gable",
+      "wall": "#e6dcb4",
+      "roof": "#7d4f42",
+      "isOutbuilding": true,
+      "isOld": true,
+      "base": 83.1,
+      "parts": {
+        "plinth": 0.3,
+        "chimneys": [[-3.5, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -10.2,
+            "to": 10.2,
+            "out": 4.2,
+            "high": 3.1,
+            "low": 2.4,
+            "roof": "lean",
+            "wall": "#e6dcb4",
+            "features": [
+              ["T", 0.12, 0.9, 1.1, 1.1],
+              ["T", 0.3, 0.9, 1.1, 1.1],
+              ["D", 0.45, 0.1],
+              ["D", 0.62, 0.1],
+              ["T", 0.8, 0.9, 1.1, 1.1]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [
+          ["T", 0.05, 1, 0.9, 1.5],
+          ["T", 0.36, 1, 0.9, 1.5],
+          ["T", 0.62, 1, 0.9, 1.5],
+          ["T", 0.76, 1, 0.9, 1.5],
+          ["T", 0.92, 1, 0.9, 1.5],
+          ["k", 0.11, 1.7, 0.3, 0.3],
+          ["k", 0.16, 1.7, 0.3, 0.3],
+          ["k", 0.21, 1.7, 0.3, 0.3],
+          ["k", 0.26, 1.7, 0.3, 0.3],
+          ["k", 0.31, 1.7, 0.3, 0.3]
+        ],
+        "g-1": [["T", 0.5, 3.6, 0.8, 1.1]],
+        "g1": [
+          ["T", 0.5, 3.6, 0.8, 1.1],
+          ["k", 0.2, 1.6, 0.3, 0.3],
+          ["k", 0.35, 1.6, 0.3, 0.3],
+          ["k", 0.5, 1.6, 0.3, 0.3],
+          ["k", 0.65, 1.6, 0.3, 0.3],
+          ["k", 0.8, 1.6, 0.3, 0.3]
+        ]
+      }
+    },
+    {
+      "box": [-1415.2, -3148.6, 0.05, 6.4, 3, 2, 2.6],
+      "shape": "gable",
+      "wall": "#cfc8b4",
+      "roof": "#a9a8a2",
+      "isOutbuilding": true,
+      "base": 83.1,
+      "parts": { "plinth": 0.1 },
+      "walls": { "l1": [["D", 0.3, 0.05]] }
+    }
+  ],
+  "garden": {
+    "fences": [[[[-1389, -3118], [-1389.3, -3131]], "rail", 1]],
+    "hedges": [[[[-1386.2, -3164.5], [-1402, -3165.5], [-1415, -3164]], 1.6, 1.4]],
+    "flagpoles": [[-1396.7, -3130.8, 10]],
+    "trees": [["broadleaf", -1388.8, -3141.5, 10], ["broadleaf", -1417, -3155.5, 7], ["broadleaf", -1409, -3160.5, 6]]
+  }
+}
