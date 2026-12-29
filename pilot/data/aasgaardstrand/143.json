@@ -1,0 +1,42 @@
+{
+  "id": "AASGAARDSTRAND-143",
+  "title": "Hvitt hus med mørkt tak ovenfor Falkestien",
+  "facts": ["Hvitt hus med mørkt tak høyt oppe under åsen, omgitt av en hvit, buet mur og store trær"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002625, 002653, 002666)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115595)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Hvitt med mørkegrått tak",
+  "address": "Falkestien 13A",
+  "property": "114/41",
+  "buildings": [
+    {
+      "box": [257.4, -3494, -0.15, 12.6, 9.2, 3.2, 6.6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#575150",
+      "isOld": true,
+      "parts": { "plinth": 0.5, "chimneys": [[3.5, -1.5, "brick"]] },
+      "walls": {
+        "g1": [["G", 0.55, 1, 2, 1.2], ["F", 0.5, 4, 1.1, 1.1]],
+        "l1": [["F", 0.2, 1, 1.3, 1.2], ["F", 0.5, 1, 1.3, 1.2], ["F", 0.8, 1, 1.3, 1.2]],
+        "g-1": [["F", 0.5, 4, 1.1, 1.1], ["F", 0.3, 1, 1.1, 1.2]],
+        "l-1": [["D", 0.5, 0.2], ["F", 0.2, 1, 1.1, 1.1], ["F", 0.8, 1, 1.1, 1.1]]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [[[[270, -3483], [275, -3486.5], [276.5, -3491], [274, -3496.5], [267, -3501]], "boards", 1.1]],
+    "trees": [
+      ["broadleaf", 250, -3480, 10],
+      ["broadleaf", 262, -3481, 9],
+      ["broadleaf", 242, -3488, 10],
+      ["broadleaf", 243, -3500, 8],
+      ["birch", 268, -3476, 10]
+    ]
+  }
+}
