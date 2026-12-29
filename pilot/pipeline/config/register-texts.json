@@ -70,7 +70,9 @@
       "lightGrey": "lysegrått",
       "darkGrey": "mørkegrått",
       "greyBrown": "gråbrunt",
-      "green": "grønt"
+      "green": "grønt",
+      "#504f54": "mørkt skifergrått",
+      "#574845": "mørkebrunt"
     }
   },
   "mounds": {

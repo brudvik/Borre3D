@@ -32,6 +32,8 @@ export const WEATHERING_GLSL = `
       float moss = smoothstep(.56, .86, a * .5 + b * .3 + fine * .12 + north * .22 + age * .14 - .1);
       // glazed tiles and slate, which are bluish, stay clean
       moss *= 1. - smoothstep(.002, .008, c.b - c.r);
+      // the light sheets of fibre cement were new in 1960
+      moss *= 1. - .85 * smoothstep(.2, .28, dot(c, vec3(.3, .6, .1)));
       c = mix(c, vec3(.088, .098, .040) * (.65 + .7 * fine), moss * .72);
       float lichen = smoothstep(.9, .97, texture2D(noiseMap, P.xz * 1.9 + .4).g) * (1. - smoothstep(15., 50., d));
       c = mix(c, c * 1.35 + .02, lichen * .6);

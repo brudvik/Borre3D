@@ -401,8 +401,8 @@
     },
     {
       "name": "memorialParkRoad",
-      "surface": "gravel",
-      "width": 2.4,
+      "surface": "footpath",
+      "width": 1.2,
       "line": [
         [-14.5, -167.5],
         [-8.5, -159],
@@ -771,17 +771,18 @@
     {
       "name": "bungalowDrive",
       "surface": "gravel",
-      "width": 3,
+      "width": 2.4,
       "line": [
         {
           "photo": 2,
           "pixels": [
             [5030, 4610],
-            [5400, 4570],
-            [5650, 4660],
-            [6100, 4590]
+            [5400, 4570]
           ]
-        }
+        },
+        [40, -183.5],
+        [44, -181.5],
+        [49.5, -172.9]
       ]
     },
     {

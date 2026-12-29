@@ -178,13 +178,14 @@ export function addFeature(house, face, side, [k, u, Y, W, H, f]) {
     for (const q of [-1, 1]) part(0.13, 0.06, H, trim, q * (W / 2 - 0.035), Y + 0.95, H / 2);
   } else if (k == 'W') {
     const D = 2.4;
-    part(W, Y + 1.15, D, stoneMat, 0, 0, D / 2);
+    part(W, Y + 2.55, D, stoneMat, 0, -1.4, D / 2); // down into the slope
+    if (f) part(W, 0.45, 0.05, paint(f), 0, Y + 1.15, D - 0.05);
     for (let i = 0; i <= Math.round(W / 0.9); i++)
       part(0.05, 0.9, 0.05, trim, -W / 2 + (i * W) / Math.round(W / 0.9), Y + 1.15, D - 0.05);
     part(W, 0.07, 0.07, trim, 0, Y + 2, D - 0.05);
     part(W, 0.05, 0.04, trim, 0, Y + 1.6, D - 0.05);
-    for (let i = 0; i < 6; i++)
-      part(1.3, Y + 1.05 - i * 0.2, 0.32, stoneMat, W / 2 - 1.1, 0, D + 0.16 + i * 0.3);
+    for (let i = 0; i < 8; i++)
+      part(1.3, Y + 2.05 - i * 0.2, 0.32, stoneMat, W / 2 - 1.1, -1, D + 0.16 + i * 0.3);
     // a red parasol
     const [X, Z] = wallPoint(house, face, side, u, 1.3),
       from = side * (-W / 2 + 1.7);

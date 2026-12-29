@@ -92,11 +92,11 @@ export const WALL_COLOURS = {
 
 /** Colour of each kind of roof. */
 export const ROOF_COLOURS = {
-  redBrown: '#6c4c45',
-  red: '#855449',
+  redBrown: '#614741',
+  red: '#784f47',
   grey: '#696765',
-  greyBrown: '#65574f',
-  lightGrey: '#86837b',
+  greyBrown: '#5c514b',
+  lightGrey: '#8b897f',
   darkGrey: '#55504f',
   green: '#7d8c78',
 };

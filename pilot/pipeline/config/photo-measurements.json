@@ -977,7 +977,7 @@
       "length": 17,
       "width": 7,
       "wall": "redWhite",
-      "roof": "greyBrown",
+      "roof": "#574845",
       "marks": {
         "R-": [487, 690],
         "R+": [897, 635],
@@ -1068,7 +1068,7 @@
       "length": 11,
       "width": 8,
       "wall": "white",
-      "roof": "greyBrown",
+      "roof": "#504f54",
       "marks": {"R-": [1030, 88], "R+": [1370, 30], "E+-": [1430, 178], "G+-": [1412, 322]}
     },
     {

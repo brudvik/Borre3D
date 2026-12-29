@@ -28,6 +28,9 @@ OPEN_NORTH = [(-340, 122), (-300, 122), (-220, 146), (-120, 160), (-86, 166), (-
               (20, 200), (-340, 200)]
 # Trees in those fields: x, y, radius.
 FIELD_TREES = [(-269, 176, 24), (-84, 184, 18)]
+BARE_EARTH = np.array([129, 137], "f4")  # a and b in Lab
+FADED = 2.5  # in the a value
+GRASS_LIMIT = 129  # the a value in Lab that parts grass from earth in the faded photos
 MEMORIAL = (34, -72)
 WOOD_FLOOR = np.array([94, 122, 142], "f4")  # Lab, as in the woods that go on in the south
 
@@ -88,10 +91,16 @@ def _combine(aerial, colour, photo_lightness, photo_weight):
     lightness = np.clip((aerial - 88) * 1.05 + 98, 45, 205)
     colour = colour.copy()
     # Light areas in the aerial photo are roads and yards; they get the colour of gravel.
-    bare = blur(np.clip((aerial - 128) / 22, 0, 1).astype("f8"), 1.5)[..., None]
-    colour[..., 1:] = colour[..., 1:] * (1 - bare * .75) + np.array([128, 133], "f4") * bare * .75
-    lightness = (lightness * (1 - .45 * photo_weight)
-                 + np.clip(photo_lightness, 70, 165) * .45 * photo_weight)
+    bare = blur(np.clip((aerial - 128) / 22, 0, 1).astype("f8"), 1.5)
+    # Dry grass was as light in 1964. The colour photos show which places were green.
+    green = blur(np.clip((GRASS_LIMIT - colour[..., 1]) / 2.4, 0, 1), 4) * photo_weight
+    colour[..., 1] -= FADED * green  # the greens have faded more than the other colours
+    bare = (bare * (1 - green))[..., None]
+    colour[..., 1:] = colour[..., 1:] * (1 - bare * .75) + BARE_EARTH * bare * .75
+    share = photo_weight * (.45 + .25 * green)
+    lightness = lightness * (1 - share) + np.clip(photo_lightness, 70, 165) * share
+    # In the colour photos even the bare soil of the gardens is darker than the roads, which are painted on later.
+    lightness = np.minimum(lightness, 205 - 82 * photo_weight)
     return np.dstack([lightness, colour[..., 1:]])
 
 
@@ -119,7 +128,7 @@ def _grade(lab):
     lab[..., 1:] = 128 + (lab[..., 1:] - 128) * 1.35
     greenness = np.clip((132.6 - blur(lab[..., 1], 4)) / 11, 0, 1.15)
     lab[..., 1] = 131 - 12 * greenness
-    lab[..., 2] = 137 + 3.5 * greenness + np.clip(blur(lab[..., 2], 4) - 140, -3, 5)
+    lab[..., 2] = 141 + np.clip(blur(lab[..., 2], 4) - 140, -3, 5)
     return lab
 
 

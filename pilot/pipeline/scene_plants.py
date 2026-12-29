@@ -7,6 +7,7 @@ import numpy as np
 
 from .files import read_config, read_json
 from .paths import INPUTS, WORK
+from .points import resolve_line
 
 TREE_KINDS = ("birch", "spruce", "conifer", "lightBroadleaf")
 # The footpath from the crossroads to the church gate, which must be clear.
@@ -72,6 +73,15 @@ def _plant_woods():
     return trees
 
 
+def _plant_gardens(garden, bushes):
+    """The bushes read off a photo one by one take the place of those found by the computer close to them."""
+    places = resolve_line([{"photo": garden["photo"], "pixels": [plant[1:3] for plant in garden["plants"]]}],
+                          decimals=1)
+    for x, y in places:
+        bushes = _away_from(bushes, (x, y), 2)
+    return bushes + [[plant[0], x, y, plant[3]] for plant, (x, y) in zip(garden["plants"], places)]
+
+
 def collect_plants(config):
     """Return the trees and the bushes of the near area."""
     from_photos = read_json(INPUTS / "vegetation-1960.json")
@@ -96,5 +106,6 @@ def collect_plants(config):
     trees = _away_from(trees + config["vassbaannLindens"], EYDE_MAUSOLEUM, 7.5)
     bushes = _away_from(bushes, EYDE_MAUSOLEUM, 5.5)
     trees += config["treesFrom1959"] + _plant_woods()
+    bushes = _plant_gardens(config["gardenPlants"], bushes)
     bushes += [["bush", x, y, round(radius * 1.05, 1)] for x, y, radius in config["memorialBushes"]]
     return trees, bushes
