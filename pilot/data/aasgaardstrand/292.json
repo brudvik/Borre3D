@@ -1,0 +1,82 @@
+{
+  "id": "AASGAARDSTRAND-292",
+  "title": "Brun villa med rødt mansardtak",
+  "facts": [
+    "Brunsvart villa med rødt tegltak, hvite hjørner og glassveranda",
+    "Høy flaggstang ved siden av huset",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115466, 115481, 115468)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Brunsvart med hvite lister og rødt tegltak",
+  "address": "Damgata 31A",
+  "property": "2/265",
+  "buildings": [
+    {
+      "box": [-61, -3196.4, 0.5, 10, 9, 4.6, 7.6],
+      "shape": "hip",
+      "wall": "#5c3530",
+      "roof": "#a85a4b",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.9,
+        "trim": "#ece8dd",
+        "chimneys": [[-1, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -4,
+            "to": 4,
+            "out": 1.8,
+            "high": 3,
+            "low": 2.6,
+            "roof": "lean",
+            "wall": "#5c3530",
+            "roofColour": "#a85a4b",
+            "features": [
+              ["G", 0.14, 0.8, 1.5, 1.5],
+              ["G", 0.38, 0.8, 1.5, 1.5],
+              ["G", 0.62, 0.8, 1.5, 1.5],
+              ["G", 0.86, 0.8, 1.5, 1.5]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["T", 0.3, 3.4, 1, 1.1], ["T", 0.7, 3.4, 1, 1.1]],
+        "g1": [
+          ["T", 0.25, 3.4, 0.9, 1.1],
+          ["T", 0.5, 3.4, 0.9, 1.1],
+          ["T", 0.75, 3.4, 0.9, 1.1],
+          ["T", 0.3, 1, 1, 1.4],
+          ["T", 0.7, 1, 1, 1.4]
+        ],
+        "l-1": [["T", 0.3, 3.4, 1, 1.1], ["T", 0.7, 3.4, 1, 1.1], ["D", 0.5, 0.2]],
+        "g-1": [["T", 0.3, 3.4, 1, 1.1], ["T", 0.7, 3.4, 1, 1.1], ["T", 0.5, 1, 1, 1.4]]
+      }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[-68, -3207, 15]],
+    "trees": [
+      ["birch", -38, -3187, 14],
+      ["birch", -34, -3192, 14],
+      ["birch", -41, -3180, 14],
+      ["birch", -30, -3184, 13],
+      ["birch", -36, -3176, 13],
+      ["birch", -27, -3193, 13],
+      ["broadleaf", -52, -3207, 6],
+      ["broadleaf", -46, -3203, 7],
+      ["broadleaf", -70, -3186, 6],
+      ["broadleaf", -49, -3186, 7],
+      ["broadleaf", -55, -3182, 7]
+    ]
+  },
+  "replaces": [[-34.0, -3138.0], [-30.0, -3167.0], [9.0, -3117.0], [-99.0, -3089.0], [-65, -3184]]
+}
