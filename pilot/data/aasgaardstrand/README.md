@@ -29,7 +29,7 @@ is never used again for another house.
 | `garden.tents`, `garden.washing` | `[x, y, angle, width, height]` and `[x, y, angle]` |
 | `garden.chalk` | Lines on a football pitch: `[line, width]` |
 | `garden.trees` | `[species, x, y, height]` |
-| `garden.level` | `[height, edge]`: ground that was levelled, and its height above the sea |
+| `garden.level` | `[height, edge]`: ground that was levelled, and its height above the sea. A slope has three places `[x, y, height]` instead of the height |
 | `garden.clear` | Edges `[[x, y], …]` where trees from the measurements of our time are left out |
 | `replaces` | Places `[x, y]` of simple houses from today's map that were not there in 1960 |
 
