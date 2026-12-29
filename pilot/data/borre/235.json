@@ -1,0 +1,35 @@
+{
+  "id": "BORRE-235",
+  "title": "Lite hus ved dammen på Hallingstad",
+  "facts": [
+    "Lite hus med lyst tak ved en dam eller et vannhull, omgitt av trær",
+    "Det ligger utenfor skråfotoet fra 1959, så vi vet ikke om det sto her i 1960",
+    "Høyden er anslått av skyggen. Vinduer og farger er antatt"
+  ],
+  "sources": ["Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"],
+  "missing": ["Hvem som bodde her", "Når det ble bygd", "Farger: begge bildene er svart-hvite"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [203.4, -428, 0.9, 6.6, 4.8, 2.7, 4.4],
+      "shape": "gable",
+      "wall": "brown",
+      "roof": "#a19e95",
+      "parts": {
+        "plinth": 0.3,
+        "boarded": true,
+        "chimneys": [[1.2, 0.2, "brick"]]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.25, 1.1, 1.2, 1.1],
+          ["D", 0.52, 0.2],
+          ["F", 0.8, 1.1, 1.2, 1.1]
+        ],
+        "l-1": [["F", 0.5, 1.1, 1, 1]],
+        "g1": [["F", 0.5, 1.1, 1.1, 1.1]],
+        "g-1": [["F", 0.5, 1.1, 1.1, 1.1]]
+      }
+    }
+  ]
+}
