@@ -19,6 +19,7 @@ import { buildWater } from './ground/water.js';
 import { buildDistantHouses } from './houses/distant-houses.js';
 import { flushSharedTiles } from './houses/house-types.js';
 import { buildHouse } from './houses/house.js';
+import { buildTown } from './houses/town-houses.js';
 import { buildLandmarks } from './landmarks/landmarks.js';
 import { buildTownHallGrounds } from './landmarks/town-hall-grounds.js';
 import { parkCars } from './outdoors/cars.js';
@@ -107,6 +108,7 @@ export async function buildWorld() {
   buildRailway();
   buildTownHallGrounds();
   buildDistantHouses();
+  buildTown();
   buildGreenhouses(whitePaint, hedgeMat);
   buildGranlyGrounds(whitePaint, hedgeMat);
   buildSouthGrounds(whitePaint, hedgeMat);

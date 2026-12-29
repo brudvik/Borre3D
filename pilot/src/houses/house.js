@@ -34,15 +34,15 @@ const DRAWN_ELSEWHERE = {
 function describe(record, parts, drawn) {
   const [x, y, angle, length, width, base, eaves, ridge] = record.box,
     name = record.name,
-    isOutbuilding = OUTBUILDING.test(name),
-    isOld = OLD_HOUSE.test(name),
+    isOutbuilding = record.isOutbuilding ?? OUTBUILDING.test(name),
+    isOld = record.isOld ?? OLD_HOUSE.test(name),
     hash = [...name].reduce((a, c) => (a * 31 + c.charCodeAt(0)) | 0, 7) >>> 0,
     halfWidth = width / 2,
     clad =
       parts.boarded ??
       (/^(red|darkRed|ochre|brown|untreated)$/.test(record.wall) ||
         (!isOld && !isOutbuilding && hash % 3 == 0)),
-    palette = WALL_COLOURS[record.wall],
+    palette = WALL_COLOURS[record.wall] ?? [record.wall],
     white = '#f0eee5',
     trim = paint(drawn.boards || (record.wall == 'darkRed' ? '#d9cfbd' : white)),
     frameMat = paint(drawn.trim || white);
@@ -58,6 +58,7 @@ function describe(record, parts, drawn) {
     ridge,
     slope: (ridge - eaves) / halfWidth,
     overhang: isOutbuilding ? 0.35 : 0.5,
+    deep: parts.deep ?? 1.4,
     plinth: parts.plinth ?? (isOutbuilding ? 0.08 : isOld ? 0.25 : 0.38),
     isHipped: record.shape == 'hip',
     isOutbuilding,
@@ -72,7 +73,7 @@ function describe(record, parts, drawn) {
       [-halfWidth, eaves],
     ],
     wallMat: paint(parts.wallColour ?? palette[hash % palette.length], { kind: clad ? 1 : 2, side: 2 }),
-    roofMat: paint(ROOF_COLOURS[record.roof], { kind: 3, side: 2 }),
+    roofMat: paint(ROOF_COLOURS[record.roof] ?? record.roof, { kind: 3, side: 2 }),
     plinthMat: paint(parts.plinthColour ?? (isOld ? '#8b8880' : '#a3a098'), { kind: 4 }),
     stoneMat: paint('#98958c', { kind: 4 }),
     darkMat: paint('#24262a'),
@@ -110,7 +111,7 @@ function buildHouseWalls({ build, length, width, eaves, ridge, isHipped, ...hous
       ...top.map(([z, Y]) => [X, Y, z]),
     );
   }
-  build.box(length + 0.1, 1.4 + plinth, width + 0.1, plinthMat, 0, -1.4, 0);
+  build.box(length + 0.1, house.deep + plinth, width + 0.1, plinthMat, 0, -house.deep, 0);
   if (!isOutbuilding) build.box(length + 0.14, 0.05, width + 0.14, trim, 0, plinth, 0);
 }
 
@@ -175,12 +176,12 @@ function isBehindPart(house, { wings = [], annexes = [] }, face, side, along) {
  * Builds one house from its record in buildings.json.
  *
  * @param {Object} record - record from the data files
+ * @param {Object} [parts] - as in house-parts.json
+ * @param {Object} [drawn] - as in facades.json; `l1`, `l-1`, `g1` and `g-1` are the four walls by their side
  */
-export function buildHouse(record) {
+export function buildHouse(record, parts = PARTS[record.name] || {}, drawn = FACADES[record.name] || {}) {
   if (record.shape == 'plot') return; // not built yet in 1960
   const { name } = record,
-    drawn = FACADES[name] || {},
-    parts = PARTS[name] || {},
     house = describe(record, parts, drawn),
     { build, length, ridge, halfWidth, eaves, photoSide, gableSide, isHipped, wallMat, roofMat } = house;
   const wings = parts.wings ?? (record.dormers || []),
@@ -206,8 +207,9 @@ export function buildHouse(record) {
   for (const face of ['l', 'g'])
     for (const side of [-1, 1]) {
       if (DRAWN_ELSEWHERE[name]?.includes(face + side)) continue;
-      const known = drawn[face] && side == (face == 'l' ? photoSide : gableSide);
-      const features = known ? drawn[face] : assumedFeatures(house, face, side);
+      const seen = side == (face == 'l' ? photoSide : gableSide) ? drawn[face] : null;
+      const known = drawn[face + side] ?? seen;
+      const features = known ?? assumedFeatures(house, face, side);
       for (const feature of features)
         if (known || !isBehindPart(house, parts, face, side, feature[1]))
           addFeature(house, face, side, feature);

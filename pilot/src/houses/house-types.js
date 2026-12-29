@@ -7,22 +7,33 @@ import { addMesh } from '../core/meshes.js';
 const sharedTiles = new Map();
 
 /**
+ * Name of the 260 m tile that a point is in.
+ *
+ * @param {number} x - metres east of the origin
+ * @param {number} y - metres north of the origin
+ */
+export const sharedTileKey = (x, y) => Math.floor(x / 260) + ',' + Math.floor(y / 260);
+
+/**
  * Material map shared by all houses in the same 260 m tile.
  *
  * @param {number} x - metres east of the origin
  * @param {number} y - metres north of the origin
  */
 export function sharedTile(x, y) {
-  const k = Math.floor(x / 260) + ',' + Math.floor(y / 260);
+  const k = sharedTileKey(x, y);
   if (!sharedTiles.has(k)) sharedTiles.set(k, new Map());
   return sharedTiles.get(k);
 }
 
 /**
  * Turns the collected parts of all houses into meshes.
+ *
+ * @returns {Map<string, THREE.Mesh[]>} the meshes of each tile
  */
 export function flushSharedTiles() {
-  for (const K of sharedTiles.values())
+  const meshes = new Map([...sharedTiles.keys()].map((tile) => [tile, []]));
+  for (const [tile, K] of sharedTiles)
     for (const [mat, l] of K) {
       let n = 0;
       for (const g of l) n += g.attributes.position.count;
@@ -40,9 +51,10 @@ export function flushSharedTiles() {
       g.setAttribute('position', new THREE.BufferAttribute(p, 3));
       g.setAttribute('normal', new THREE.BufferAttribute(q, 3));
       g.setAttribute('uv', new THREE.BufferAttribute(u, 2));
-      addMesh(g, mat, !mat.userData.noShadow && !mat.userData.isGlass);
+      meshes.get(tile).push(addMesh(g, mat, !mat.userData.noShadow && !mat.userData.isGlass));
     }
   sharedTiles.clear();
+  return meshes;
 }
 
 /** Windows and doors read from photos, by house name. */

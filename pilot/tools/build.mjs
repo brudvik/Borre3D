@@ -8,7 +8,7 @@
  * Usage: node pilot/tools/build.mjs
  */
 import { createHash } from 'node:crypto';
-import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { bundle } from './bundle.mjs';
@@ -21,6 +21,9 @@ const STYLES = ['base', 'hud', 'controls', 'panels', 'contribute', 'touch', 'res
 
 /** Data files, by the name they have in the `DATA` object. */
 const DATA_FILES = ['buildings', 'register', 'facades', 'house-parts', 'places', 'roads', 'town-hall'];
+
+/** The houses of Åsgårdstrand, one file for each, so that people who work on different houses never collide. */
+const TOWN_FOLDER = 'data/aasgaardstrand';
 
 /** Pictures, by the name they have in `DATA.images`. */
 const IMAGES = {
@@ -143,6 +146,17 @@ const embed = (name, content) =>
   `data:${MEDIA_TYPES[path.extname(name)]};base64,${content.toString('base64')}`;
 
 /**
+ * Reads the houses of Åsgårdstrand in the order of their numbers.
+ *
+ * @returns {Object[]} the records, as described in docs/DATA.md
+ */
+export const readTown = () =>
+  readdirSync(path.join(ROOT, TOWN_FOLDER))
+    .filter((file) => /^\d{3}\.json$/.test(file))
+    .sort()
+    .map((file) => JSON.parse(text(`${TOWN_FOLDER}/${file}`)));
+
+/**
  * Collects all data. Pictures and sounds become addresses.
  *
  * @param {function(string, Buffer): string} place - gives a file an address
@@ -151,6 +165,7 @@ const embed = (name, content) =>
 function readData(place) {
   const media = (file) => place(path.basename(file), readFileSync(path.join(ROOT, 'data', file)));
   const data = Object.fromEntries(DATA_FILES.map((name) => [name, JSON.parse(text(`data/${name}.json`))]));
+  data.town = readTown();
   data.images = Object.fromEntries(Object.entries(IMAGES).map(([name, file]) => [name, media(file)]));
   for (const name of GROUND) data.images[`ground-${name}`] = media(`ground-${name}.jpg`);
   for (const name of ROAD_MASKS) data.images[`road-mask-${name}`] = media(`road-mask-${name}.jpg`);
