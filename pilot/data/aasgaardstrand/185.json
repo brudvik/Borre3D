@@ -1,0 +1,32 @@
+{
+  "id": "AASGAARDSTRAND-185",
+  "title": "Hvit bungalow med valmtak i Dahls vei",
+  "facts": ["Lav hvit bungalow med lyst valmtak og to piper"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002630)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115474)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Hvit med lyst tegltak",
+  "address": "Dahls vei 4",
+  "property": "112/55",
+  "buildings": [
+    {
+      "box": [506.8, -3974.8, -1.27, 12.6, 10, 2.9, 5.8],
+      "shape": "hip",
+      "wall": "white",
+      "roof": "#c8c1ae",
+      "parts": { "plinth": 0.6, "chimneys": [[2.6, 0, "white"], [-1.6, 0, "white"]] },
+      "walls": {
+        "l-1": [["F", 0.2, 1, 1.7, 1.2], ["F", 0.5, 1, 1.4, 1.2], ["F", 0.8, 1, 1.7, 1.2]],
+        "g1": [["F", 0.3, 1, 1.4, 1.2], ["F", 0.7, 1, 1.4, 1.2]],
+        "l1": [["D", 0.5, 0.2], ["F", 0.2, 1, 1.1, 1.1], ["F", 0.8, 1, 1.1, 1.1]],
+        "g-1": [["F", 0.3, 1, 1.1, 1.1], ["F", 0.7, 1, 1.1, 1.1]]
+      }
+    }
+  ],
+  "garden": { "trees": [["fruit", 513, -3985, 4], ["fruit", 505, -3988, 3.5], ["fruit", 517, -3978, 4]] }
+}
