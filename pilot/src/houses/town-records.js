@@ -49,6 +49,21 @@ function glasshouseBox(a, b, width) {
   return [x, y, Math.atan2(dy, dx), Math.hypot(dx, dy), width, groundHeight(x, y), 3];
 }
 
+/**
+ * Lets the building from a file take the place of the one in `buildings.json`. The record stays in the list, for the
+ * shadow on the ground and the things in the garden, but it is not built.
+ *
+ * @param {string} name - in buildings.json
+ * @param {Object} building - from the file of the house
+ */
+function replaceBuilding(name, { box, base }) {
+  const record = DATA.buildings.find((building) => building.name == name);
+  if (!record) return;
+  const [x, y, angle, length, width, eaves, ridge] = box;
+  record.box = [x, y, angle, length, width, base, eaves, ridge];
+  record.hasOwnFile = true;
+}
+
 /** The records from the files, with their buildings on the ground. */
 export const TOWN = DATA.town;
 
@@ -64,7 +79,10 @@ for (const house of TOWN) {
   house.name = house.id;
   const older = DATA.register.findIndex(({ id }) => id == house.id);
   if (older < 0) DATA.register.push(house);
-  else DATA.register[older] = house;
+  else {
+    replaceBuilding(DATA.register[older].name, house.buildings[0]);
+    DATA.register[older] = house;
+  }
 }
 
 /**
@@ -107,9 +125,7 @@ SCENE.farHouses = SCENE.farHouses.filter(
       }),
     ),
 );
-SCENE.westTrees = SCENE.westTrees.filter(
-  ([, x, y]) => !isBuilt(x, y, 1.5) && !CLEARED.some((line) => isWithin(line, x, y)),
-);
-SCENE.parkTrees = SCENE.parkTrees.filter(
-  ([, x, y]) => !isBuilt(x, y, 1.5) && !CLEARED.some((line) => isWithin(line, x, y)),
-);
+for (const list of ['westTrees', 'parkTrees', 'trees', 'bushes'])
+  SCENE[list] = SCENE[list].filter(
+    ([, x, y]) => !isBuilt(x, y, 1.5) && !CLEARED.some((line) => isWithin(line, x, y)),
+  );

@@ -22,7 +22,10 @@ const STREET_WALL = paint('#dcdad0', { kind: 5 });
 const GREY_BOARDS = paint('#8d877b', { kind: 1 });
 
 /** Trees in the gardens, planted together with the forest. */
-for (const { garden } of TOWN) SCENE.westTrees.push(...(garden?.trees ?? []));
+for (const { garden } of TOWN) {
+  SCENE.westTrees.push(...(garden?.trees ?? []));
+  SCENE.bushes.push(...(garden?.bushes ?? []));
+}
 
 /**
  * One length of a fence.
