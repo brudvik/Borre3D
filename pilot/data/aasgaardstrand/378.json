@@ -1,0 +1,53 @@
+{
+  "id": "AASGAARDSTRAND-378",
+  "title": "Hus med hvitt verandatak ved jordet",
+  "facts": [
+    "Et svært lyst tak på sørsiden dekker trolig en veranda",
+    "Utsikten går rett over jordet mot vest",
+    "Loddbildet fra 1960 viser takets form, retning og plass. Ingen av skråbildene rekker så langt nord"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Farger, vinduer og høyder er antatt"],
+  "basis": "map",
+  "colours": "Antatt hvitt. Taket har fått lys- eller mørkhet fra flybildet",
+  "address": "Damgata 50",
+  "property": "2/85",
+  "buildings": [
+    {
+      "box": [-188.6, -2929, 0.2, 11, 9.6, 3.2, 6.1],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#a59f94",
+      "parts": {
+        "plinth": 0.7,
+        "chimneys": [[0.8, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -3.4,
+            "to": 3,
+            "out": 2,
+            "high": 2.7,
+            "low": 2.3,
+            "roof": "lean",
+            "wall": "white",
+            "roofColour": "#efede6",
+            "features": [["G", 0.25, 0.9, 1.8, 1.4], ["G", 0.75, 0.9, 1.8, 1.4]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["F", 0.2, 1, 1.2, 1.3], ["F", 0.8, 1, 1.2, 1.3], ["L", 0.5, 0.2, 1.5, 2, "#ece8dd"]],
+        "l-1": [["D", 0.5, 0.2], ["F", 0.2, 1, 1.1, 1.2], ["F", 0.8, 1, 1.1, 1.2]],
+        "g1": [["F", 0.3, 1, 1.1, 1.2], ["F", 0.7, 1, 1.1, 1.2]],
+        "g-1": [["F", 0.5, 1, 1.1, 1.2]]
+      }
+    }
+  ],
+  "garden": { "trees": [["broadleaf", -203, -2924, 6], ["broadleaf", -200, -2931, 5]] },
+  "replaces": [[-154.4, -2910.5], [-141.2, -2902.9], [-89.8, -2862.7]]
+}
