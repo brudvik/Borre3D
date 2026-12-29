@@ -1,0 +1,77 @@
+{
+  "id": "AASGAARDSTRAND-130",
+  "title": "Hvitt hus bak den hvite muren",
+  "facts": ["Hvitt trehus tilbaketrukket fra landeveien, bak en lang hvit mur og en tett hage"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002675, H-007)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115596, 115597)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Sidene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Hvitt med rødbrunt tegltak",
+  "address": "Grev Wedels gate 11",
+  "property": "2/39",
+  "buildings": [
+    {
+      "box": [27.6, -3616.4, -0.32, 11.6, 7, 2.9, 5.6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#7d5b50",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.4,
+        "chimneys": [[-0.5, 0, "brick"]],
+        "wings": [
+          {
+            "from": -5.4,
+            "to": -1.6,
+            "out": 1.2,
+            "eave": 2.8,
+            "ridge": 4.8,
+            "features": [["T", 0.5, 1, 1.1, 1.2]],
+            "back": true
+          }
+        ]
+      },
+      "walls": {
+        "g1": [["T", 0.3, 1, 1, 1.3], ["T", 0.7, 1, 1, 1.3], ["T", 0.5, 3.4, 0.9, 1]],
+        "l1": [["T", 0.15, 1, 1, 1.3], ["T", 0.38, 1, 1, 1.3], ["T", 0.85, 1, 1, 1.3], ["D", 0.62, 0.2]],
+        "g-1": [["T", 0.5, 1, 1, 1.2]],
+        "l-1": [["T", 0.3, 1, 1, 1.2], ["T", 0.6, 1, 1, 1.2]]
+      }
+    },
+    {
+      "box": [16.2, -3607.2, 1.18, 6.2, 4.2, 2.2, 2.7],
+      "shape": "gable",
+      "wall": "grey",
+      "roof": "#a9aeb0",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "l1": [["D", 0.5, 0.05]] }
+    },
+    {
+      "box": [40.4, -3617, -0.2, 6.4, 4, 2.3, 4],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#8a6358",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.15 },
+      "walls": { "g1": [["D", 0.5, 0.05]] }
+    }
+  ],
+  "garden": {
+    "fences": [[[[7, -3625.5], [27, -3632], [46, -3638.5]], "boards", 1.2]],
+    "trees": [
+      ["broadleaf", 14, -3616, 6],
+      ["broadleaf", 20, -3623, 5],
+      ["fruit", 31, -3626, 4],
+      ["broadleaf", 38, -3627, 6],
+      ["broadleaf", 47, -3627, 8],
+      ["broadleaf", 35, -3608, 7],
+      ["broadleaf", 24, -3604, 7]
+    ]
+  }
+}
