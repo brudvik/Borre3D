@@ -1,0 +1,55 @@
+{
+  "id": "BORRE-263",
+  "title": "Hvitt uthus bak Fogdeveien",
+  "facts": [
+    "Smalt, hvitt uthus med lyst tak mellom de røde uthusene. I den nordre enden lå et litt bredere rom på tvers",
+    "Plass og størrelse er målt i flyfotoet fra 1964. Den lave åpningen og sprossene i veggen er tegnet etter fargebildet fra 1960, der huset er delvis skjult"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes fargebilde nr. 2594 fra 19. juli 1960 (Nasjonalbiblioteket)"
+  ],
+  "missing": ["Hva bygningen ble brukt til", "Bilder fra bakken eller tegninger"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-210.3, 13.7, 1.2, 5, 2.3, 2.1, 2.7],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#b4b2ab",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.2,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["O", 0.5, 1.35, 3.6, 0.4],
+          ["D", 0.9, 0.05, 0.75, 1.8]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": [["k", 0.5, 1.1, 0.6, 0.6]]
+      }
+    },
+    {
+      "box": [-209.4, 17.2, -0.42, 3.6, 2, 2.2, 2.8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#b4b2ab",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.2,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["k", 0.75, 1.1, 0.6, 0.6]],
+        "l-1": [],
+        "g1": [["D", 0.5, 0.05, 0.75, 1.8]],
+        "g-1": []
+      }
+    }
+  ]
+}

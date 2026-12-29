@@ -7,7 +7,7 @@
     "bungalow": {"at": [-254.5, 25]},
     "gul_valm": {"at": [-240.5, 28]},
     "hvit_vest": {"at": [-218, 26.5]},
-    "rodt_uthus2": {"at": [-209.5, 15]},
+    "rodt_uthus2": {"at": [-203.9, 15.1], "size": [6.2, 3.2], "heading": 1.135},
     "rodtak3": {"at": [-190, 14.5]},
     "rodt_uthus": {"at": [-201.5, 3.5]},
     "v_gulvilla": {"at": [-250, 0]},

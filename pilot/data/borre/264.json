@@ -1,0 +1,34 @@
+{
+  "id": "BORRE-264",
+  "title": "Liten bu bak det røde uthuset",
+  "facts": [
+    "Liten bu på omtrent to ganger to meter med lyst tak",
+    "Plass og størrelse er målt i flyfotoet fra 1964. På fargebildet fra 1960 er den skjult bak det røde uthuset, så veggene og døra er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes fargebilde nr. 2594 fra 19. juli 1960 (Nasjonalbiblioteket)"
+  ],
+  "missing": ["Hva bua ble brukt til", "Om den sto her i 1960", "Bilder fra bakken"],
+  "basis": "map",
+  "buildings": [
+    {
+      "box": [-208.9, 4.3, 1.14, 2.1, 1.8, 1.9, 2.4],
+      "shape": "gable",
+      "wall": "red",
+      "roof": "#b4b2ab",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.12,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [["D", 0.5, 0.05, 0.75, 1.7]]
+      }
+    }
+  ]
+}
