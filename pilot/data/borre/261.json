@@ -1,0 +1,63 @@
+{
+  "id": "BORRE-261",
+  "title": "Lang bygning ved Ynglingeveien",
+  "facts": [
+    "Lang bygning med saltak og lys gavl mot veien, ved innkjørselen til gårdene. En lav hekk eller et gjerde gikk langs nordsiden",
+    "Plass, størrelse og tak er målt i flyfotoet fra 1964. Vegger, farge og vinduer er antatt"
+  ],
+  "sources": ["Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"],
+  "missing": ["Hva den ble brukt til", "Hvem som bodde her", "Når det ble bygd"],
+  "basis": "photo",
+  "address": "Ynglingeveien 44",
+  "property": "13/156",
+  "buildings": [
+    {
+      "box": [-515.2, -83.4, 0.14, 22.6, 10.8, 3.2, 6.4],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#a39f96",
+      "parts": {
+        "plinth": 0.4,
+        "chimneys": [[-1.5, 0.8, "brick"]]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.08, 1.2, 1.2, 1.2],
+          ["F", 0.22, 1.2, 1.2, 1.2],
+          ["L", 0.4, 0.1, 2.6, 2.3],
+          ["F", 0.58, 1.2, 1.2, 1.2],
+          ["D", 0.72, 0.3],
+          ["F", 0.9, 1.2, 1.2, 1.2]
+        ],
+        "l-1": [
+          ["F", 0.1, 1.2, 1.2, 1.2],
+          ["F", 0.3, 1.2, 1.2, 1.2],
+          ["F", 0.5, 1.2, 1.2, 1.2],
+          ["F", 0.7, 1.2, 1.2, 1.2],
+          ["F", 0.9, 1.2, 1.2, 1.2]
+        ],
+        "g1": [
+          ["F", 0.25, 1.2, 1.2, 1.2],
+          ["F", 0.75, 1.2, 1.2, 1.2],
+          ["F", 0.5, 3.9, 1.2, 1]
+        ],
+        "g-1": [
+          ["F", 0.5, 1.2, 1.2, 1.2],
+          ["F", 0.5, 3.9, 1.2, 1]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [-527, -75.5],
+          [-494, -70.7]
+        ],
+        1.3,
+        0.9
+      ]
+    ]
+  }
+}
