@@ -1,0 +1,56 @@
+{
+  "id": "AASGAARDSTRAND-303",
+  "title": "Langt, rødt verkstedbygg",
+  "facts": [
+    "Lav, lang bygning med sterkt røde vegger, hvite felt og grått tak. Trolig verksted eller uthus",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115563, 115603)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord", "Hva bygningen ble brukt til"],
+  "basis": "photo",
+  "colours": "Rødt og hvitt med grått tak",
+  "address": "Lønneveien 1B",
+  "property": "2/812",
+  "buildings": [
+    {
+      "box": [-361.7, -3585.3, -1.56, 15.7, 7, 2.5, 3.8],
+      "shape": "gable",
+      "wall": "#a82a33",
+      "roof": "#9fa3a4",
+      "parts": { "plinth": 0.3, "chimneys": [] },
+      "walls": {
+        "l-1": [
+          ["X", 0.08, 0.3, 1.6, 2, "#ece8dd"],
+          ["L", 0.3, 0.05, 2.2, 2.1, "#c22a34"],
+          ["X", 0.5, 0.3, 2.6, 2, "#ece8dd"],
+          ["L", 0.7, 0.05, 2.2, 2.1, "#c22a34"],
+          ["X", 0.9, 0.3, 1.6, 2, "#ece8dd"]
+        ]
+      }
+    },
+    {
+      "box": [-349.7, -3608.5, -0.6, 6, 5, 2.2, 3.2],
+      "shape": "gable",
+      "wall": "#8d8378",
+      "roof": "#a7a49c",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.2 },
+      "walls": { "l1": [["D", 0.5, 0.05]] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", -352, -3580, 7],
+      ["broadleaf", -354, -3592, 6],
+      ["broadleaf", -368, -3595, 8],
+      ["broadleaf", -347, -3589, 5]
+    ]
+  },
+  "replaces": [[-363.2, -3612.7]]
+}
