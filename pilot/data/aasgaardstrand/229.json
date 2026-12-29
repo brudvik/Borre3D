@@ -1,0 +1,64 @@
+{
+  "id": "AASGAARDSTRAND-229",
+  "title": "Hvitt hus på høy grunnmur",
+  "facts": ["Hvitt hus med lavt tegltak, gruslagt tun og klipt hekk mot naboens eplehage"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002671, 002672)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115477, 115476)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Hvitt med rødbrunt tegltak og rødlig grunnmur",
+  "address": "Stangs gate 18A",
+  "property": "112/39",
+  "buildings": [
+    {
+      "box": [433.6, -4146.2, -1.53, 12, 9.4, 3, 5.9],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#94695b",
+      "isOld": true,
+      "parts": {
+        "plinth": 1,
+        "plinthColour": "#b06f5c",
+        "chimneys": [[0, 0, "brick"]],
+        "raised": [],
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": -1.8,
+            "to": 4.4,
+            "out": 1.4,
+            "high": 3.6,
+            "low": 2.8,
+            "roof": "lean",
+            "wall": "white",
+            "roofColour": "#94695b",
+            "features": [["G", 0.5, 1, 2, 1.4]]
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [["T", 0.85, 1, 1, 1.4]],
+        "g1": [["T", 0.3, 1, 1, 1.4], ["T", 0.7, 1, 1, 1.4], ["T", 0.5, 3.6, 0.9, 1.1]],
+        "g-1": [["T", 0.3, 1, 1, 1.4], ["T", 0.7, 1, 1, 1.4], ["k", 0.5, 3.6, 0.6, 0.7]],
+        "l1": [["D", 0.5, 0.2], ["T", 0.2, 1, 1, 1.4], ["T", 0.8, 1, 1, 1.4]]
+      }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[441.4, -4154.6, 13]],
+    "hedges": [[[[454, -4139], [456, -4147], [458, -4156.6]], 1.1, 0.9]],
+    "trees": [
+      ["broadleaf", 444.4, -4149, 4],
+      ["fruit", 448, -4156, 5],
+      ["fruit", 440, -4159, 5],
+      ["fruit", 433, -4158, 5],
+      ["fruit", 452, -4160, 5],
+      ["fruit", 427, -4157, 4.5]
+    ]
+  }
+}
