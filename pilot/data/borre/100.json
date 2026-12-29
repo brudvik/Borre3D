@@ -1,0 +1,58 @@
+{
+  "id": "BORRE-100",
+  "title": "Grunnmur i Anker Knutsens vei",
+  "facts": [
+    "Her sto det en grunnmur, både i september 1956 og i juni 1959. Huset over den kom senere, og sto ferdig i mai 1964",
+    "Muren og materialene rundt den er tegnet etter bildene fra 1956 og 1959"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 103135 fra 3. september 1956 (Nasjonalbiblioteket)",
+    "Widerøes skråfoto nr. 128833 fra 24. juni 1959 (Nasjonalbiblioteket)",
+    "Widerøes fargefoto fra 1960-tallet (Facebook-bildet fb_borre_085)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Når huset ble ferdig", "Hvem som bygde"],
+  "basis": "photo",
+  "address": "Anker Knutsens vei 4",
+  "property": "13/57",
+  "buildings": [
+    {
+      "box": [-202, -165.4, 0.9948, 11.5, 7.8, 0.8, 0.8],
+      "shape": "flat",
+      "wall": "grey",
+      "roof": "grey",
+      "drawn": true
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [-208.4, -168.1],
+          [-202.1, -158.5],
+          [-195.6, -162.7],
+          [-201.9, -172.4],
+          [-208.4, -168.1]
+        ],
+        "stone",
+        0.7
+      ],
+      [
+        [
+          [-205.2, -170.2],
+          [-198.8, -160.6]
+        ],
+        "stone",
+        0.6
+      ],
+      [
+        [
+          [-205.2, -163.3],
+          [-198.8, -167.6]
+        ],
+        "stone",
+        0.6
+      ]
+    ]
+  }
+}
