@@ -1,0 +1,29 @@
+{
+  "id": "AASGAARDSTRAND-301",
+  "title": "Rød løe på jordet",
+  "facts": [
+    "Liten, rød løe som ligger alene midt ute på jordet nord for Kjærveien",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115563, 115598)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Hvem som eide løa"],
+  "basis": "photo",
+  "colours": "Rød med hvite vindskier og mørkt tak",
+  "buildings": [
+    {
+      "box": [-351.7, -3478, -0.2, 8.4, 6.2, 3, 5],
+      "shape": "gable",
+      "wall": "#8a3336",
+      "roof": "#6a5a5c",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.7, "plinthColour": "#a49d90" },
+      "walls": { "l1": [["X", 0.5, 0.1, 2.4, 2.4, "#6d2429"]] }
+    }
+  ]
+}

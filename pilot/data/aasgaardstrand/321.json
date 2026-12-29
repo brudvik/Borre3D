@@ -1,0 +1,69 @@
+{
+  "id": "AASGAARDSTRAND-321",
+  "title": "Brunsvart hytte med glassveranda",
+  "facts": [
+    "Mørk hytte med hvite vinduer i verandaen mot jordet, og to små hytter i krattet omkring",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002699, norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115475, 115462)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Brunsvart med hvite vinduer",
+  "address": "Spettåsveien 9A",
+  "property": "2/92",
+  "buildings": [
+    {
+      "box": [-220, -3860.6, -0.08, 8, 6.2, 2.9, 5.6],
+      "shape": "gable",
+      "wall": "#4e2c2e",
+      "roof": "#5d5257",
+      "parts": {
+        "plinth": 1.1,
+        "chimneys": [],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -2.8,
+            "to": 2.8,
+            "out": 1.4,
+            "high": 2.6,
+            "low": 2.3,
+            "roof": "lean",
+            "wall": "#4e2c2e",
+            "roofColour": "#5d5257",
+            "features": [["F", 0.2, 0.9, 1.2, 1.4], ["F", 0.5, 0.9, 1.2, 1.4], ["F", 0.8, 0.9, 1.2, 1.4]]
+          }
+        ]
+      },
+      "walls": {
+        "g1": [["F", 0.5, 3.7, 0.9, 1]],
+        "l1": [["F", 0.3, 1, 1.1, 1.2], ["D", 0.7, 0.2]],
+        "l-1": [["F", 0.5, 1, 1.1, 1.2]],
+        "g-1": [["F", 0.5, 1, 1.1, 1.2]]
+      }
+    },
+    {
+      "box": [-215, -3848.3, 0, 4.2, 4, 2.1, 2.9],
+      "shape": "gable",
+      "wall": "#6d4a3c",
+      "roof": "#8f867c",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.2 },
+      "walls": { "g1": [["D", 0.5, 0.05]] }
+    },
+    {
+      "box": [-237.1, -3876.4, -1.55, 6.6, 4.6, 2.3, 3.4],
+      "shape": "gable",
+      "wall": "#8a7a6a",
+      "roof": "#8f867c",
+      "parts": { "plinth": 0.3, "chimneys": [] },
+      "walls": { "l-1": [["F", 0.3, 1, 1.1, 1.2], ["D", 0.7, 0.1]] }
+    }
+  ],
+  "replaces": [[-286, -3879.5], [-262.1, -3904.3], [-305.1, -3847.3], [-182.8, -3904.3], [-200.5, -3929], [-189, -3926.6]]
+}

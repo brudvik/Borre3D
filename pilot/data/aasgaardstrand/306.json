@@ -1,0 +1,65 @@
+{
+  "id": "AASGAARDSTRAND-306",
+  "title": "Gult og rødt hus med balkong",
+  "facts": [
+    "Hus med okergule vegger, rødmalt gavl og hvit balkong, med lang fløy bakover",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115563)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Okergult med rød gavl, hvite vinduer og mørkt tak",
+  "address": "Lønneveien 2D",
+  "property": "2/839",
+  "buildings": [
+    {
+      "box": [-267.5, -3574.8, -0.12, 10.6, 6.8, 3.2, 6.4],
+      "shape": "gable",
+      "wall": "#dcae55",
+      "roof": "#5c4a48",
+      "parts": { "plinth": 0.6, "gableColour": "#b2453f", "chimneys": [[1, 0, "brick"]] },
+      "walls": {
+        "g1": [
+          ["F", 0.28, 1, 1.3, 1.3],
+          ["F", 0.72, 1, 1.3, 1.3],
+          ["A", 0.5, 3.3, 2.6, 1, "#ece8dd"],
+          ["L", 0.5, 3.4, 2, 2, "#ece8dd"]
+        ],
+        "l1": [["F", 0.25, 1, 1.1, 1.2], ["F", 0.75, 1, 1.1, 1.2], ["D", 0.5, 0.2]],
+        "l-1": [["F", 0.3, 1, 1.1, 1.2], ["F", 0.7, 1, 1.1, 1.2]],
+        "g-1": [["F", 0.5, 1, 1.1, 1.2]]
+      }
+    },
+    {
+      "box": [-275.8, -3584.6, 1.45, 14.5, 6.4, 2.8, 4.9],
+      "shape": "gable",
+      "wall": "#dcae55",
+      "roof": "#5c4a48",
+      "parts": { "plinth": 0.4, "chimneys": [[-1, 0, "brick"]] },
+      "walls": { "l1": [["F", 0.2, 1, 1.1, 1.2], ["F", 0.5, 1, 1.1, 1.2], ["D", 0.75, 0.1]] }
+    },
+    {
+      "box": [-283.6, -3603.4, 0.1, 4, 3, 2.1, 2.4],
+      "shape": "flat",
+      "wall": "#a5433a",
+      "roof": "#8a7f78",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "l1": [["D", 0.5, 0.05]] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", -268, -3585, 7],
+      ["broadleaf", -264, -3590, 7],
+      ["broadleaf", -270, -3593, 6],
+      ["broadleaf", -258, -3581, 6],
+      ["broadleaf", -255, -3576, 5]
+    ]
+  }
+}

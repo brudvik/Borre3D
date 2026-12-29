@@ -1,0 +1,64 @@
+{
+  "id": "AASGAARDSTRAND-318",
+  "title": "Hus med lyst tak på småbruket",
+  "facts": [
+    "Småbruk på en lysning i skogen, med åkerteiger på begge sider. Bare taket og et rødt uthus synes mellom trærne",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115475, 115462)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord", "Fargen på hovedhuset er antatt"],
+  "basis": "photo",
+  "colours": "Antatt lyst hovedhus, rødt uthus",
+  "address": "Lønneveien 13A",
+  "property": "2/2",
+  "buildings": [
+    {
+      "box": [-367.2, -3772.5, -1.55, 12.6, 9.4, 3.4, 6.4],
+      "shape": "gable",
+      "wall": "#e6dfc8",
+      "roof": "#c5c2b8",
+      "isOld": true,
+      "parts": { "plinth": 0.6, "chimneys": [[1, 0, "white"]] },
+      "walls": {
+        "l-1": [["T", 0.2, 1, 1.1, 1.4], ["T", 0.5, 1, 1.1, 1.4], ["T", 0.8, 1, 1.1, 1.4]],
+        "g1": [["T", 0.3, 1, 1.0, 1.4], ["T", 0.7, 1, 1.0, 1.4]],
+        "g-1": [["T", 0.3, 1, 1.0, 1.4], ["T", 0.7, 1, 1.0, 1.4]],
+        "l1": [["D", 0.5, 0.2]]
+      }
+    },
+    {
+      "box": [-351, -3788, 0.1, 9, 5, 2.4, 3.6],
+      "shape": "gable",
+      "wall": "#9a4a48",
+      "roof": "#d0cec6",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.2 },
+      "walls": { "l1": [["L", 0.5, 0.05, 2.4, 2, "#7d3937"]] }
+    },
+    {
+      "box": [-373.7, -3825, 0, 7, 5, 2.2, 3.3],
+      "shape": "gable",
+      "wall": "#8d8378",
+      "roof": "#a7a49c",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.2 },
+      "walls": { "l1": [["D", 0.5, 0.05]] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", -357, -3768, 8],
+      ["broadleaf", -356, -3777, 8],
+      ["broadleaf", -360, -3786, 7],
+      ["broadleaf", -341, -3782, 8],
+      ["broadleaf", -377, -3764, 8]
+    ]
+  }
+}

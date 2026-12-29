@@ -1,0 +1,52 @@
+{
+  "id": "AASGAARDSTRAND-325",
+  "title": "Toetasjes hvitt hus ved skogsveien",
+  "facts": [
+    "Høyt, hvitt hus med lyst tak, der veien fra Åsgårdstrand kommer inn i skogen",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002699, 002657, norgeibilder 1960)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Hvitt med lyst tak",
+  "address": "Spettåsveien 23",
+  "property": "117/3",
+  "buildings": [
+    {
+      "box": [-232.8, -4013.4, 0.99, 11.4, 7.2, 4.9, 7.4],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#c9c6bc",
+      "parts": { "plinth": 0.6, "chimneys": [] },
+      "walls": {
+        "l1": [["F", 0.25, 1, 1.1, 1.2], ["F", 0.75, 1, 1.1, 1.2], ["F", 0.5, 3.6, 1, 1.1], ["D", 0.5, 0.2]],
+        "g1": [["F", 0.5, 1, 1.1, 1.2], ["F", 0.5, 3.7, 1.1, 1.2]],
+        "g-1": [["F", 0.5, 1, 1.1, 1.2], ["F", 0.5, 3.7, 1.1, 1.2]],
+        "l-1": [["F", 0.3, 1, 1.1, 1.2], ["F", 0.7, 1, 1.1, 1.2]]
+      }
+    },
+    {
+      "box": [-248.5, -4005.3, -0.16, 7.2, 5.8, 2.4, 4.1],
+      "shape": "gable",
+      "wall": "#e2dccb",
+      "roof": "#a7a49c",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.2 },
+      "walls": { "g1": [["D", 0.5, 0.05]] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", -222, -4018, 5],
+      ["broadleaf", -218, -4012, 5],
+      ["broadleaf", -224, -4023, 5],
+      ["broadleaf", -243, -4018, 5],
+      ["broadleaf", -212, -4006, 6],
+      ["broadleaf", -207, -4008, 6]
+    ]
+  }
+}

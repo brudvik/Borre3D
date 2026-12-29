@@ -1,0 +1,72 @@
+{
+  "id": "AASGAARDSTRAND-302",
+  "title": "Hvitt hus på hjørnet av Kjærveien og Lønneveien",
+  "facts": [
+    "Eldre hvitt hus med rødbrunt tegltak, med uthus i hagen",
+    "Et stort løvtre står mellom huset og Kjærveien",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115563, 115603)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Hvitt med rødbrunt tegltak",
+  "address": "Lønneveien 1A",
+  "property": "2/258",
+  "buildings": [
+    {
+      "box": [-352, -3556, -0.1, 11, 7.6, 3.8, 7],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#7d4f4b",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[0, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": -5,
+            "to": -1.6,
+            "out": 2.6,
+            "high": 3.2,
+            "low": 2.6,
+            "roof": "lean",
+            "wall": "white",
+            "roofColour": "#c9c4ba",
+            "features": [["T", 0.5, 1, 1, 1.3]]
+          }
+        ]
+      },
+      "walls": {
+        "g1": [["T", 0.3, 1, 1, 1.5], ["T", 0.7, 1, 1, 1.5], ["T", 0.5, 4.4, 1, 1.2]],
+        "l1": [["T", 0.2, 1, 1, 1.5], ["T", 0.8, 1, 1, 1.5], ["D", 0.5, 0.2]],
+        "l-1": [["T", 0.75, 1, 1, 1.5]],
+        "g-1": [["T", 0.3, 1, 1, 1.5], ["T", 0.7, 1, 1, 1.5]]
+      }
+    },
+    {
+      "box": [-349.5, -3568.6, -0.09, 8.4, 4.8, 2.3, 3.8],
+      "shape": "gable",
+      "wall": "#7c4a42",
+      "roof": "#93605a",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.2 },
+      "walls": { "l1": [["L", 0.5, 0.05, 2.2, 1.9, "#6a3d37"]] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", -343.5, -3551, 3],
+      ["broadleaf", -357, -3548, 9],
+      ["broadleaf", -360, -3563, 5],
+      ["broadleaf", -356, -3575, 4]
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "AASGAARDSTRAND-309",
+  "title": "Hvit villa på Lønneveiens vestside",
+  "facts": [
+    "Hvitt hus med grått tak innerst på en stor tomt mot skogen, med garasje",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115563, 115603)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Hvitt med grått tak",
+  "address": "Lønneveien 1F",
+  "property": "2/826",
+  "buildings": [
+    {
+      "box": [-367.4, -3651.4, -1.28, 13, 8, 3.6, 6.6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#a7a49c",
+      "parts": { "plinth": 0.8, "chimneys": [[1, 0, "brick"]] },
+      "walls": {
+        "l-1": [["F", 0.2, 1, 1.2, 1.3], ["F", 0.45, 1, 1.2, 1.3], ["F", 0.8, 1, 1.2, 1.3]],
+        "g1": [["F", 0.3, 1, 1.1, 1.2], ["F", 0.7, 1, 1.1, 1.2], ["F", 0.5, 4.1, 1.1, 1.2]],
+        "g-1": [["F", 0.5, 1, 1.1, 1.2], ["F", 0.5, 4.1, 1.1, 1.2]],
+        "l1": [["D", 0.5, 0.2]]
+      }
+    },
+    {
+      "box": [-343.5, -3665.4, 0.13, 7.5, 4.2, 2.2, 2.6],
+      "shape": "gable",
+      "wall": "#d8d2c2",
+      "roof": "#dcdad2",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "l1": [["L", 0.5, 0.05, 2.2, 1.9, "#ece8dd"]] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["spruce", -378, -3642, 14],
+      ["spruce", -380, -3655, 14],
+      ["spruce", -377, -3664, 13],
+      ["broadleaf", -372, -3668, 8],
+      ["broadleaf", -350, -3657, 5]
+    ]
+  },
+  "replaces": [[-389.3, -3661.5], [-337.4, -3691]]
+}

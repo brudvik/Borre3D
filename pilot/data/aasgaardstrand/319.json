@@ -1,0 +1,33 @@
+{
+  "id": "AASGAARDSTRAND-319",
+  "title": "Gult hus med rosa tak på lysningen",
+  "facts": [
+    "Lysegult hus med rosa tegltak på en lysning helt inntil storskogen, med åker foran",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002699, norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115475)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord", "Adresse og eier"],
+  "basis": "photo",
+  "colours": "Lysegult med rosa tegltak",
+  "buildings": [
+    {
+      "box": [-371, -3863, -1.52, 10.6, 8.6, 3.5, 6.6],
+      "shape": "gable",
+      "wall": "#e9dcae",
+      "roof": "#b98a80",
+      "parts": { "plinth": 0.7, "chimneys": [[1.4, 0, "brick"]] },
+      "walls": {
+        "l-1": [["F", 0.25, 1, 1.1, 1.2], ["F", 0.75, 1, 1.1, 1.2]],
+        "g1": [["F", 0.3, 1, 1.1, 1.2], ["F", 0.7, 1, 1.1, 1.2], ["F", 0.5, 4.1, 1.1, 1.2]],
+        "g-1": [["F", 0.5, 1, 1.1, 1.2], ["F", 0.5, 4.1, 1.1, 1.2]],
+        "l1": [["D", 0.5, 0.2]]
+      }
+    }
+  ],
+  "garden": { "trees": [["broadleaf", -361, -3856, 7], ["broadleaf", -360, -3869, 7], ["broadleaf", -364, -3876, 8]] }
+}

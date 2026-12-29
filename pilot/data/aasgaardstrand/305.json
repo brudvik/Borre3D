@@ -1,0 +1,72 @@
+{
+  "id": "AASGAARDSTRAND-305",
+  "title": "Lysegult hus med vinkel ved Kjærveien",
+  "facts": [
+    "Lysegult hus med fløyer mot begge sider, hvitt portgjerde mot Kjærveien og høy flaggstang",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115563)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Lysegult med rødbrunt tegltak. Uthuset har blågrått tak",
+  "address": "Lønneveien 2C",
+  "property": "2/5",
+  "buildings": [
+    {
+      "box": [-304.6, -3568, -0.2, 11, 8, 3.6, 6.4],
+      "shape": "gable",
+      "wall": "#ebe2b8",
+      "roof": "#93605a",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.7,
+        "chimneys": [[-2, 0, "brick"]],
+        "wings": [
+          { "from": -5.4, "to": -1.2, "out": 3.4, "eave": 3.4, "ridge": 5.8, "features": [["D", 0.5, 0.2]] },
+          {
+            "from": 0.8,
+            "to": 5,
+            "out": 3,
+            "eave": 3.4,
+            "ridge": 5.8,
+            "features": [["T", 0.5, 1, 1.0, 1.4]],
+            "back": true
+          }
+        ]
+      },
+      "walls": {
+        "g1": [["T", 0.45, 1, 1.4, 1.5], ["T", 0.45, 4.1, 1, 1.2]],
+        "l1": [["T", 0.7, 1, 1, 1.5]],
+        "l-1": [["T", 0.25, 1, 1, 1.5]],
+        "g-1": [["T", 0.3, 1, 1, 1.5], ["T", 0.7, 1, 1, 1.5]]
+      }
+    },
+    {
+      "box": [-307, -3582.8, 1.53, 11.5, 5.2, 2.8, 4.4],
+      "shape": "gable",
+      "wall": "#ebe2b8",
+      "roof": "#9fb0b8",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.3 },
+      "walls": { "l1": [["D", 0.3, 0.05], ["X", 0.7, 0.05, 2.2, 2, "#ddd3a6"]] }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[-297, -3578.5, 12]],
+    "trees": [
+      ["broadleaf", -292, -3566, 10],
+      ["broadleaf", -297, -3585, 6],
+      ["broadleaf", -300, -3590, 5],
+      ["fruit", -291, -3573, 3.6],
+      ["fruit", -287, -3576, 3.6],
+      ["fruit", -291, -3581, 3.6],
+      ["fruit", -296, -3591, 3.6]
+    ]
+  }
+}

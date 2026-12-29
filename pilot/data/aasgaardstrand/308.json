@@ -1,0 +1,75 @@
+{
+  "id": "AASGAARDSTRAND-308",
+  "title": "Hvitt hus med rødt tak og glassveranda",
+  "facts": [
+    "Langt, hvitt hus med rødt tegltak, ark og glassveranda mot hagen",
+    "Rekkehuset ved siden av kom etter 1960 og er ikke med",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115563, 115603)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Hvitt med rødt tegltak",
+  "address": "Lønneveien 4B",
+  "property": "2/143",
+  "buildings": [
+    {
+      "box": [-280.7, -3612, -0.05, 13.4, 6.8, 3.2, 5.8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#b5534f",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[-3.4, 0, "brick"], [4, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": 1.4,
+            "to": 6.4,
+            "out": 2.2,
+            "high": 2.9,
+            "low": 2.5,
+            "roof": "lean",
+            "wall": "white",
+            "roofColour": "#6a4a50",
+            "features": [["G", 0.25, 0.8, 1.5, 1.5], ["G", 0.62, 0.8, 1.5, 1.5]]
+          }
+        ],
+        "dormers": [
+          {
+            "at": 2,
+            "width": 2.4,
+            "sill": 3.4,
+            "eave": 4.8,
+            "ridge": 5.5,
+            "shape": "gable",
+            "features": [["F", 0.5, 3.7, 1.2, 0.9]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["T", 0.12, 1, 1.1, 1.4], ["T", 0.34, 1, 1.1, 1.4], ["D", 0.48, 0.2]],
+        "g1": [["T", 0.5, 1, 1.0, 1.4]],
+        "g-1": [["T", 0.5, 1, 1.0, 1.4]],
+        "l-1": [["T", 0.2, 1, 1.0, 1.4], ["T", 0.5, 1, 1.0, 1.4], ["T", 0.8, 1, 1.0, 1.4]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", -294, -3611, 7],
+      ["broadleaf", -292, -3618, 8],
+      ["broadleaf", -271, -3622, 7],
+      ["broadleaf", -276, -3626, 7],
+      ["broadleaf", -268, -3612, 6],
+      ["broadleaf", -286, -3624, 7]
+    ]
+  },
+  "replaces": [[-280.3, -3621.3]]
+}

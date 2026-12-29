@@ -12,6 +12,7 @@ from .aasgaardstrand_photo import route_photo
 from .files import read_config
 from .raster import blur
 from .terrain import wide_height
+from .terrain_lattice import dig_ponds
 from .west_terrain import dense, grade, levels_along, sample_raster
 
 SEA_BED = -2.2
@@ -35,14 +36,26 @@ def main_roads(config):
     return {name: (config[name], config[f"{name}Width"]) for name in ("raveien", "kjaerveien", "coastRoad")}
 
 
+def _raise_rocks(heights, rocks):
+    """Skerries that the photo shows above the water, and the laser heights do not. Rounded: x, y, radius, top."""
+    x, y = ROUTE_GROUND.grid()
+    for east, north, radius, top in rocks:
+        share = np.hypot(x - east, y - north) / radius
+        near = share < 1.5
+        heights[near] = np.maximum(heights[near], top - (top - SEA_BED) * share[near] ** 2 * .6)
+
+
 @lru_cache(maxsize=1)
 def route_ground():
     """The 1 m raster, where the sea is, and the lines of the main roads with their levels."""
     config = read_config("aasgaardstrand")
     heights = wide_height(*ROUTE_GROUND.grid()).astype("f4")
     sea = (heights < SHORE) | (heights < LOW_FILL) & _water_in_1960()
+    sea |= ROUTE_GROUND.draw_polygons(config["seaIn1960"]) > 127  # piers and breakwaters of later years
     depth = np.clip(blur(sea.astype("f4"), 2.5) * 2 - 1, 0, 1)
     heights = np.where(sea, SEA_BED * depth - .15, heights)
+    _raise_rocks(heights, config["rocks"])
+    dig_ponds(heights, ROUTE_GROUND, config["ponds"])
     lines = {}
     for name, (line, width) in main_roads(config).items():
         points, angles = dense(line)

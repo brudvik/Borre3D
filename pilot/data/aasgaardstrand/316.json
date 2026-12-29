@@ -1,0 +1,48 @@
+{
+  "id": "AASGAARDSTRAND-316",
+  "title": "Rødt uthus med lyst tak",
+  "facts": [
+    "Rødt uthus med lyst tak, og en liten hvit bu ved avkjørselen",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002693, norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115473)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord", "Hva bygningene ble brukt til"],
+  "basis": "photo",
+  "colours": "Rødt og hvitt",
+  "address": "Lønneveien 16",
+  "property": "2/90",
+  "buildings": [
+    {
+      "box": [-265.6, -3762, -1.49, 8, 4.6, 2.4, 3.4],
+      "shape": "gable",
+      "wall": "#96333a",
+      "roof": "#c5c7c4",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.2 },
+      "walls": { "l-1": [["L", 0.35, 0.05, 2.2, 1.9, "#96333a"], ["D", 0.75, 0.05]] }
+    },
+    {
+      "box": [-286, -3755.4, -0.1, 4.4, 3.8, 2.2, 3.3],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#b5504c",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.2 },
+      "walls": { "g1": [["D", 0.5, 0.05]] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", -277, -3770, 5],
+      ["broadleaf", -279, -3778, 6],
+      ["broadleaf", -274, -3786, 6],
+      ["broadleaf", -282, -3765, 5]
+    ]
+  }
+}

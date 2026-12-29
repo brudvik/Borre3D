@@ -1,0 +1,54 @@
+{
+  "id": "AASGAARDSTRAND-313",
+  "title": "Hvitt hus ved Thor O Hannevigs vei",
+  "facts": [
+    "Hvitt hus med mørkerødt tegltak, med en gammel bu nedenfor",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002693, norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115473, 115462)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Hvitt med mørkerødt tak",
+  "address": "Thor O Hannevigs vei 4",
+  "property": "2/290",
+  "buildings": [
+    {
+      "box": [-274.4, -3711, -1.35, 9, 7.2, 3.2, 6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#6a4a50",
+      "parts": { "plinth": 0.6, "chimneys": [[0, 0, "brick"]] },
+      "walls": {
+        "l-1": [["F", 0.25, 1, 1.1, 1.2], ["F", 0.75, 1, 1.1, 1.2]],
+        "g1": [["F", 0.5, 1, 1.1, 1.2], ["F", 0.5, 4, 1.1, 1.2]],
+        "g-1": [["F", 0.5, 1, 1.1, 1.2], ["F", 0.5, 4, 1.1, 1.2]],
+        "l1": [["D", 0.5, 0.2]]
+      }
+    },
+    {
+      "box": [-250.9, -3723.6, -1.5, 8, 5.4, 2.3, 3.7],
+      "shape": "gable",
+      "wall": "#7f7266",
+      "roof": "#8f867c",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.2 },
+      "walls": { "l-1": [["L", 0.5, 0.05, 2, 1.9, "#6f6358"]] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", -262, -3712, 7],
+      ["broadleaf", -258, -3718, 8],
+      ["broadleaf", -256, -3710, 8],
+      ["broadleaf", -265, -3705, 7],
+      ["broadleaf", -246, -3732, 7],
+      ["broadleaf", -243, -3716, 7]
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "id": "BORRE-096",
+  "title": "Låven i bakken mot jernbanen",
+  "facts": [
+    "Rød låve med hvite, utskårne vindskier og spir på gavlen mot veien. En kjørebru gikk opp til den hvite, doble døra i gavlen",
+    "Bak låven sto et lavere tilbygg, og ved kjørebrua en liten bod med skråtak",
+    "Plass og størrelse er målt i Widerøes bilde fra 1960 og i flyfotoet fra 1964"
+  ],
+  "sources": [
+    "Widerøes fargebilde nr. 2594 fra 19. juli 1960 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hvem som eide låven", "Bilder fra bakken eller tegninger"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-189.4, 90.6, -0.106, 17.4, 8.2, 4.3, 7.2],
+      "shape": "gable",
+      "wall": "red",
+      "roof": "greyBrown",
+      "isOld": true,
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "annexes": [
+          {
+            "face": "g",
+            "from": -1.7,
+            "to": 2.1,
+            "out": 7.5,
+            "high": 1.75,
+            "low": 0.15,
+            "wall": "#8c8780",
+            "roofColour": "#8d8573",
+            "sheet": true
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.55, 0.1, 1.7, 2.2],
+          ["L", 0.93, 0.1, 1.2, 2.1],
+          ["X", 0.12, 3.2, 0.45, 0.55, "#dfddd2"],
+          ["X", 0.27, 3.2, 0.45, 0.55, "#dfddd2"],
+          ["X", 0.42, 3.2, 0.45, 0.55, "#dfddd2"],
+          ["X", 0.7, 3.2, 0.45, 0.55, "#dfddd2"],
+          ["X", 0.83, 3.2, 0.45, 0.55, "#dfddd2"]
+        ],
+        "l-1": [
+          ["L", 0.3, 0.1, 2.4, 2.4],
+          ["X", 0.5, 3.2, 0.45, 0.55, "#dfddd2"],
+          ["X", 0.65, 3.2, 0.45, 0.55, "#dfddd2"],
+          ["X", 0.8, 3.2, 0.45, 0.55, "#dfddd2"]
+        ],
+        "g1": [
+          ["L", 0.5, 1.8, 2.4, 2.7],
+          ["X", 0.5, 5.1, 0.6, 0.8, "#dfddd2"],
+          ["X", 0.78, 3.1, 0.65, 0.8, "#dfddd2"]
+        ],
+        "g-1": [
+          ["X", 0.5, 4.9, 0.6, 0.8, "#dfddd2"],
+          ["X", 0.25, 2.6, 0.6, 0.7, "#dfddd2"],
+          ["X", 0.75, 2.6, 0.6, 0.7, "#dfddd2"]
+        ]
+      }
+    },
+    {
+      "box": [-184.6, 97.6, 1.465, 7.4, 6.6, 2.9, 5],
+      "shape": "gable",
+      "wall": "red",
+      "roof": "greyBrown",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.4,
+        "boarded": true
+      },
+      "walls": {
+        "l1": [["L", 0.35, 0.1, 2, 2.1]],
+        "l-1": [["X", 0.5, 1.5, 0.7, 0.6, "#dfddd2"]],
+        "g1": [["X", 0.5, 1.5, 0.7, 0.6, "#dfddd2"]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-179, 86.1, -0.106, 3.4, 2.4, 1.9, 2.4],
+      "shape": "gable",
+      "wall": "red",
+      "roof": "greyBrown",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.2,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.25, 0.05],
+          ["K", 0.7, 1, 0.8, 0.7]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ]
+}

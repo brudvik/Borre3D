@@ -1,0 +1,41 @@
+{
+  "id": "AASGAARDSTRAND-323",
+  "title": "Hvitt hus med rødt tak på påler",
+  "facts": [
+    "Høyt, hvitt hus med bratt, rødt tegltak på en åpen slette, med gjerde rundt",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002699, 002657, norgeibilder 1960)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Hvitt med rødt tegltak",
+  "address": "Lønneveien 39",
+  "property": "2/82",
+  "buildings": [
+    {
+      "box": [-229.7, -3958, -1.57, 9, 8, 3.8, 7.2],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#b8605c",
+      "parts": { "plinth": 1, "plinthColour": "#6d665c", "chimneys": [[1, 0, "brick"]] },
+      "walls": {
+        "l-1": [["F", 0.35, 1, 1.1, 1.2], ["F", 0.78, 1, 1.1, 1.2]],
+        "g1": [["D", 0.72, 0.2], ["F", 0.3, 1, 1.1, 1.2], ["F", 0.5, 4.4, 1.1, 1.2]],
+        "g-1": [["F", 0.5, 1, 1.1, 1.2], ["F", 0.5, 4.4, 1.1, 1.2]],
+        "l1": [["F", 0.3, 1, 1.1, 1.2], ["F", 0.7, 1, 1.1, 1.2]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", -219, -3985, 6],
+      ["broadleaf", -214, -3968, 5],
+      ["broadleaf", -248, -3966, 6],
+      ["spruce", -240, -3945, 12]
+    ]
+  }
+}
