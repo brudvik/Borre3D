@@ -1,0 +1,34 @@
+{
+  "id": "AASGAARDSTRAND-242",
+  "title": "Grått skur ved Flarenveien",
+  "facts": ["Høyt, blågrått skur like ved Flarenveien"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002670, 002671)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115477)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)"
+  ],
+  "missing": ["Hva skuret ble brukt til"],
+  "basis": "photo",
+  "colours": "Blågrått med mørkt tak",
+  "buildings": [
+    {
+      "box": [249.6, -4061.2, -1.57, 7.6, 5.4, 3, 4],
+      "shape": "gable",
+      "wall": "#aeb9c4",
+      "roof": "#50586a",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.3, "trim": "#aeb9c4" },
+      "walls": { "l-1": [["D", 0.7, 0.05]] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 256, -4070, 6],
+      ["broadleaf", 243, -4070, 7],
+      ["broadleaf", 238, -4066, 7],
+      ["fruit", 232, -4060, 4.5],
+      ["fruit", 228, -4066, 4.5],
+      ["fruit", 235, -4073, 4.5]
+    ]
+  }
+}
