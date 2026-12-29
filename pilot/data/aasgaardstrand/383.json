@@ -3,16 +3,21 @@
   "title": "Klubbhuset og fotballbanen",
   "facts": [
     "Lavt, hvitt klubbhus med rader av små vinduer høyt på veggen, ved nordenden av fotballbanen",
-    "Banen har hvite mål. Kritstrekene er synlige på flybildene, og gresset er slitt bort foran målene",
-    "Skråbildet fra 1960 og loddbildet fra 1960 viser hus og bane"
+    "Åsgårdstrand Idrettsforening ble stiftet i 1930-årene",
+    "Banen var omkring 58 × 100 meter. Krittstrekene er tegnet etter flybildene, også der de er litt skjeve",
+    "Midtsirkelen var bare 8,3 meter i radius, mot 9,15 etter reglene, og gresset var slitt bort foran målene"
   ],
   "sources": [
-    "Fargefoto fra fly av Widerøe 19. juli 1960 (002696, 002699, norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002695, 002696, 002697, 002699)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115462, 115475)",
-    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Loddrett flyfoto 1960 (norgeibilder.no), der krittstrekene er målt",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
   ],
-  "missing": ["Når klubbhuset ble bygd", "Veggen mot vest"],
+  "missing": [
+    "Når klubbhuset ble bygd",
+    "Veggen mot vest",
+    "Streker som var for utydelige i bildene, som straffemerkene"
+  ],
   "basis": "photo",
   "colours": "Hvitt med lyst grått tak",
   "buildings": [
@@ -21,7 +26,10 @@
       "shape": "gable",
       "wall": "#e9eaea",
       "roof": "#d8d8d4",
-      "parts": { "plinth": 0.5, "chimneys": [[3.4, 0.3, "white"]] },
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[3.4, 0.3, "white"]]
+      },
       "walls": {
         "l1": [
           ["k", 0.2, 1.7, 0.55, 0.55],
@@ -35,11 +43,141 @@
           ["k", 0.86, 1.7, 0.55, 0.55],
           ["k", 0.92, 1.7, 0.55, 0.55]
         ],
-        "l-1": [["D", 0.3, 0.1], ["D", 0.7, 0.1], ["F", 0.5, 1.1, 1.2, 1]],
+        "l-1": [
+          ["D", 0.3, 0.1],
+          ["D", 0.7, 0.1],
+          ["F", 0.5, 1.1, 1.2, 1]
+        ],
         "g1": [["D", 0.5, 0.1]],
         "g-1": [["F", 0.5, 1.1, 1.2, 1]]
       }
     }
   ],
-  "garden": { "goals": [[-25.2, -3996.4, 3.09], [-28.4, -4095.8, -0.05]] }
+  "garden": {
+    "goals": [
+      [-25.2, -3996.4, 3.09],
+      [-28.4, -4095.8, -0.05]
+    ],
+    "chalk": [
+      [
+        [
+          [-53.5, -3995],
+          [-55.2, -4044.5],
+          [-57, -4094.5]
+        ],
+        0.2
+      ],
+      [
+        [
+          [4, -3998],
+          [2.6, -4046.7],
+          [2, -4066],
+          [1, -4097.2]
+        ],
+        0.2
+      ],
+      [
+        [
+          [-53.5, -3995],
+          [4, -3998]
+        ],
+        0.2
+      ],
+      [
+        [
+          [-57, -4094.5],
+          [1, -4097.2]
+        ],
+        0.2
+      ],
+      [
+        [
+          [-55.2, -4044.5],
+          [2.6, -4046.7]
+        ],
+        0.2
+      ],
+      [
+        [
+          [-45.5, -3995.5],
+          [-45.7, -4011.5],
+          [-5.5, -4013],
+          [-5, -3997.6]
+        ],
+        0.2
+      ],
+      [
+        [
+          [-49, -4094.9],
+          [-48.4, -4078.5],
+          [-7, -4080],
+          [-8, -4096.8]
+        ],
+        0.2
+      ],
+      [
+        [
+          [-34.4, -3996.1],
+          [-34.6, -4001.2],
+          [-16.4, -4002.2],
+          [-16.1, -3997]
+        ],
+        0.2
+      ],
+      [
+        [
+          [-37.5, -4095.4],
+          [-37.3, -4090],
+          [-19.4, -4090.7],
+          [-19.3, -4096.3]
+        ],
+        0.2
+      ],
+      [
+        [
+          [-17.7, -4045.7],
+          [-17.9, -4044.1],
+          [-18.3, -4042.5],
+          [-19.1, -4041.1],
+          [-20.1, -4039.8],
+          [-21.4, -4038.8],
+          [-22.8, -4038.0],
+          [-24.4, -4037.6],
+          [-26.0, -4037.4],
+          [-27.6, -4037.6],
+          [-29.2, -4038.0],
+          [-30.6, -4038.8],
+          [-31.9, -4039.8],
+          [-32.9, -4041.1],
+          [-33.7, -4042.5],
+          [-34.1, -4044.1],
+          [-34.3, -4045.7],
+          [-34.1, -4047.3],
+          [-33.7, -4048.9],
+          [-32.9, -4050.3],
+          [-31.9, -4051.6],
+          [-30.6, -4052.6],
+          [-29.2, -4053.4],
+          [-27.6, -4053.8],
+          [-26.0, -4054.0],
+          [-24.4, -4053.8],
+          [-22.8, -4053.4],
+          [-21.4, -4052.6],
+          [-20.1, -4051.6],
+          [-19.1, -4050.3],
+          [-18.3, -4048.9],
+          [-17.9, -4047.3],
+          [-17.7, -4045.7]
+        ],
+        0.2
+      ],
+      [
+        [
+          [-26.12, -4045.7],
+          [-25.88, -4045.7]
+        ],
+        0.35
+      ]
+    ]
+  }
 }
