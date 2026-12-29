@@ -1,0 +1,96 @@
+{
+  "id": "AASGAARDSTRAND-317",
+  "title": "Stort, hvitt hus med lyst tak",
+  "facts": [
+    "Stort, hvitt hus med nesten hvitt tak, frukthage og to røde uthus, med steingjerde mot jordet",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002693, norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115475, 115473, 115462)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Hvitt med lyst tak. Uthusene er røde",
+  "address": "Lønneveien 14A",
+  "property": "1/20",
+  "buildings": [
+    {
+      "box": [-247.3, -3777.2, -1.46, 13.5, 9, 3.2, 5],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#d8d6cc",
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [[1, 0, "white"]],
+        "dormers": [
+          {
+            "at": 0,
+            "width": 1.8,
+            "sill": 3.4,
+            "eave": 4.5,
+            "ridge": 4.8,
+            "shape": "lean",
+            "back": true,
+            "features": [["F", 0.5, 3.5, 1.1, 0.8]]
+          },
+          {
+            "at": 3.6,
+            "width": 1.8,
+            "sill": 3.4,
+            "eave": 4.5,
+            "ridge": 4.8,
+            "shape": "lean",
+            "back": true,
+            "features": [["F", 0.5, 3.5, 1.1, 0.8]]
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [
+          ["F", 0.12, 1, 1.1, 1.2],
+          ["F", 0.32, 1, 1.1, 1.2],
+          ["D", 0.5, 0.2],
+          ["F", 0.68, 1, 1.1, 1.2],
+          ["F", 0.88, 1, 1.1, 1.2]
+        ],
+        "g1": [["F", 0.3, 1, 1.1, 1.2], ["F", 0.7, 1, 1.1, 1.2]],
+        "g-1": [["F", 0.3, 1, 1.1, 1.2], ["F", 0.7, 1, 1.1, 1.2]],
+        "l1": [["F", 0.5, 1, 1.1, 1.2]]
+      }
+    },
+    {
+      "box": [-248.7, -3790.7, 0.1, 8.4, 5.6, 2.4, 4.3],
+      "shape": "gable",
+      "wall": "#96333a",
+      "roof": "#8d8a84",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.4, "chimneys": [[0, 0, "brick"]] },
+      "walls": { "g1": [["F", 0.5, 1, 1.3, 1.2]], "l1": [["D", 0.5, 0.05]] }
+    },
+    {
+      "box": [-250.8, -3757.2, 0.1, 4, 3.4, 2.1, 3.3],
+      "shape": "gable",
+      "wall": "#96333a",
+      "roof": "#8f5a55",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.2 },
+      "walls": { "g1": [["k", 0.5, 1.1, 0.7, 0.7]] }
+    }
+  ],
+  "garden": {
+    "fences": [[[[-233, -3738], [-231.5, -3765], [-229.5, -3796]], "stone", 0.8]],
+    "trees": [
+      ["fruit", -237, -3772, 4],
+      ["fruit", -236, -3779, 4],
+      ["fruit", -238, -3786, 4],
+      ["fruit", -235, -3766, 4],
+      ["fruit", -237, -3792, 4],
+      ["broadleaf", -236, -3757, 6],
+      ["broadleaf", -259, -3790, 6]
+    ]
+  },
+  "replaces": [[-266.3, -3816.1]]
+}
