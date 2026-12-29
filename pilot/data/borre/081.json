@@ -1,0 +1,26 @@
+{
+  "id": "BORRE-081",
+  "title": "Åpent skur med blikktak",
+  "facts": [
+    "Skur i enden av det røde uthuset, med rødmalte stolper, åpen side mot sørøst og tak av bølgeblikk",
+    "I 1960 sto det ting lagret under taket. De er ikke tegnet"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes fargebilder nr. 2594 og 2595 fra 19. juli 1960"
+  ],
+  "missing": ["Når det ble bygd", "Hvem som eide det"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-129.9, -135.7, 4.118, 5.2, 5, 2.1, 2.9],
+      "shape": "lean",
+      "wall": "#7d3a31",
+      "roof": "#9da2a3",
+      "walls": { "l-1": [["O", 0.27, 0.02, 2.2, 1.9], ["O", 0.74, 0.02, 2.2, 1.9]], "l1": [], "g1": [], "g-1": [] },
+      "isOutbuilding": true
+    }
+  ],
+  "address": "Raveien 7B",
+  "property": "13/54"
+}

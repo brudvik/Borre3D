@@ -1,0 +1,30 @@
+{
+  "id": "BORRE-080",
+  "title": "Hvitt uthus med rødt tak",
+  "facts": [
+    "Langt, lavt uthus med hvit gavl og mørkerødt tak. Det er målt i flyfotoet fra 18. mai 1964",
+    "I juli 1960 hadde den vestre delen lysere takstein. Portene er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes fargebilder nr. 2594 og 2595 fra 19. juli 1960",
+    "Widerøes fargefoto nr. 136524 fra 14. juli 1964 (Nasjonalbiblioteket)"
+  ],
+  "missing": ["Når det ble bygd", "Hva det ble brukt til"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-122.3, -148.5, 1.1, 9.6, 6.4, 2.5, 4.6],
+      "shape": "gable",
+      "wall": "#e4e2da",
+      "roof": "#6d4644",
+      "walls": {
+        "l1": [["k", 0.3, 1.3, 0.7, 0.7], ["D", 0.6, 0.05]],
+        "l-1": [["L", 0.3, 0.05, 2.4, 2]],
+        "g1": [],
+        "g-1": []
+      },
+      "isOutbuilding": true
+    }
+  ]
+}

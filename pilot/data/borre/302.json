@@ -1,0 +1,19 @@
+{
+  "id": "BORRE-302",
+  "title": "Lite skur bak det røde uthuset",
+  "from": "1964-05-18",
+  "facts": ["Lite skur med lyst tak. Bare taket kan ses på flyfotoet, så farge, høyde og dør er antatt"],
+  "sources": ["Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"],
+  "missing": ["Når det ble bygd", "Hva det ble brukt til"],
+  "basis": "map",
+  "buildings": [
+    {
+      "box": [-144, -143.7, 1.03, 4.6, 3.1, 2.1, 2.7],
+      "shape": "gable",
+      "wall": "#8b867c",
+      "roof": "#a9a59b",
+      "walls": { "g-1": [["D", 0.5, 0.1]], "g1": [], "l1": [], "l-1": [] },
+      "isOutbuilding": true
+    }
+  ]
+}
