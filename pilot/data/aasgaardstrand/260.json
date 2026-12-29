@@ -1,9 +1,9 @@
 {
   "id": "AASGAARDSTRAND-260",
-  "title": "Gulgrønt hus med valmtak og tårnhytte",
+  "title": "Lyseblått hus med valmtak og tårnhytte",
   "facts": [
-    "Gulgrønt hus over hvit garasje- og kjelleretasje, med et smalt lite tårnhus i samme farge bak",
-    "I 1963 er det malt lyseblått"
+    "Lyseblått hus med hvite vinduer over en hvit garasje- og kjelleretasje, med et smalt lite tårnhus i samme farge bak",
+    "På bildene fra 1960 er det gulgrønt, og det står en åpen bod sør for huset. I 1963 er boden borte, og en bil står der"
   ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002696, 002697, 002698)",
@@ -13,24 +13,45 @@
   ],
   "missing": ["Veggene mot vest og nord"],
   "basis": "photo",
-  "colours": "Gulgrønt over hvit mur (lyseblått fra 1963)",
+  "colours": "Lyseblått over hvit mur, med hvite vinduer",
   "address": "Bakkeåsveien 17",
   "property": "119/23",
   "buildings": [
     {
-      "box": [150, -4054.6, -1.36, 12, 10.6, 3.2, 5],
+      "box": [148.4, -4055.6, -1.78, 11.6, 9.6, 3.2, 5],
       "shape": "hip",
-      "wall": "#d3c58a",
-      "roof": "#7d7972",
-      "parts": { "plinth": 2.4, "plinthColour": "#e6e2d6", "trim": "#e9e3cc", "chimneys": [[0, 0, "brick"]] },
+      "wall": "#8da2b2",
+      "roof": "#837d7c",
+      "parts": {
+        "plinth": 0.35,
+        "plinthColour": "#efede4",
+        "trim": "#efede6",
+        "chimneys": [[0, 0, "brick"]],
+        "wings": [
+          {
+            "back": true,
+            "shape": "hip",
+            "from": 0.6,
+            "to": 5.8,
+            "out": 1.6,
+            "eave": 3.2,
+            "ridge": 4.7,
+            "features": [
+              ["F", 0.2, 1.1, 1.1, 1.3],
+              ["F", 0.5, 1.1, 1.1, 1.3],
+              ["F", 0.8, 1.1, 1.1, 1.3],
+              ["X", 0.27, -2.3, 1.9, 1.9, "#7d93a3"],
+              ["X", 0.72, -2.3, 1.9, 1.9, "#7d93a3"]
+            ]
+          }
+        ]
+      },
       "walls": {
         "l-1": [
-          ["F", 0.28, 1.1, 1.4, 1.2],
-          ["F", 0.6, 1.1, 1, 1.2],
-          ["F", 0.74, 1.1, 1, 1.2],
-          ["F", 0.88, 1.1, 1, 1.2],
-          ["L", 0.72, -2.2, 2, 1.9, "#e6e2d6"],
-          ["K", 0.28, -1.2, 0.9, 0.5]
+          ["X", 0.15, 0.9, 2.3, 1.6, "#e4e2d4"],
+          ["F", 0.44, 0.9, 1.9, 1.6],
+          ["k", 0.2, -0.9, 0.8, 0.5],
+          ["k", 0.42, -0.9, 0.8, 0.5]
         ],
         "g1": [["F", 0.3, 1.1, 1.1, 1.1], ["F", 0.7, 1.1, 1.1, 1.1]],
         "g-1": [["F", 0.3, 1.1, 1.1, 1.1], ["F", 0.7, 1.1, 1.1, 1.1]],
@@ -38,27 +59,28 @@
       }
     },
     {
-      "box": [150.4, -4067.4, -1.36, 6.6, 4.8, 2.3, 3],
+      "box": [150.4, -4067.4, -1.78, 6.6, 4.8, 2.3, 3],
       "shape": "gable",
       "wall": "#8b857c",
       "roof": "#68645f",
       "isOutbuilding": true,
       "parts": { "plinth": 0.2 },
-      "walls": { "l-1": [["O", 0.5, 0.1, 2.6, 1.9]] }
+      "walls": { "l-1": [["O", 0.5, 0.1, 2.6, 1.9]] },
+      "to": "1963-07-20"
     },
     {
-      "box": [134.6, -4062.2, -1.36, 2.6, 2.6, 3, 4.2],
+      "box": [134.6, -4062.2, -1.78, 2.6, 2.6, 3, 4.2],
       "shape": "gable",
-      "wall": "#d3c58a",
-      "roof": "#7d7972",
+      "wall": "#8da2b2",
+      "roof": "#8b8580",
       "isOutbuilding": true,
-      "parts": { "plinth": 0.3 },
-      "walls": { "l-1": [["D", 0.5, 0.1]] }
+      "parts": { "plinth": 0.4, "plinthColour": "#efede4", "trim": "#efede6" },
+      "walls": { "l-1": [["F", 0.5, 1.8, 0.6, 0.7]], "g1": [["D", 0.5, 0.1]] }
     },
     {
-      "box": [122.4, -4051.2, -1.4, 3.4, 2.8, 2.2, 2.8],
+      "box": [122.4, -4051.2, -1.9, 3.4, 2.8, 2.2, 2.8],
       "shape": "gable",
-      "wall": "#e2dccb",
+      "wall": "#dfe2e4",
       "roof": "#93948f",
       "isOutbuilding": true,
       "parts": { "plinth": 0.2 },
@@ -67,14 +89,17 @@
   ],
   "garden": {
     "trees": [
-      ["broadleaf", 162, -4054, 8],
-      ["broadleaf", 165, -4060, 8],
-      ["broadleaf", 160, -4064, 8],
-      ["broadleaf", 157, -4070, 8],
-      ["broadleaf", 152, -4074, 8],
-      ["broadleaf", 160.6, -4071, 8],
-      ["broadleaf", 163.6, -4049, 8],
-      ["broadleaf", 146, -4076, 7]
-    ]
+      ["broadleaf", 162, -4054, 4],
+      ["broadleaf", 165, -4060, 4],
+      ["broadleaf", 160, -4064, 3.6],
+      ["broadleaf", 158, -4070, 3.6],
+      ["broadleaf", 152, -4074, 5],
+      ["broadleaf", 163, -4071, 4.6],
+      ["broadleaf", 163.6, -4048, 8],
+      ["broadleaf", 162, -4043, 8],
+      ["broadleaf", 146, -4076, 6]
+    ],
+    "cars": [[150.6, -4066.4, "car", "#bfa468", 10]],
+    "clear": [[[154, -4079], [156, -4051], [168, -4050], [171, -4064], [172, -4076]]]
   }
 }
