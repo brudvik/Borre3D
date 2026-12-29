@@ -16,9 +16,9 @@
 export const CONDITIONS = {
   clear: { cover: -0.2, grey: 0, sun: 1.05, sky: 1, sight: 9000, mist: 0, rain: 0, wind: 6 },
   scattered: { cover: 0, grey: 0, sun: 1, sky: 1, sight: 9000, mist: 0, rain: 0, wind: 9 },
-  overcast: { cover: 0.4, grey: 0.85, sun: 0.24, sky: 1.3, sight: 3200, mist: 0, rain: 0, wind: 12 },
-  rain: { cover: 0.5, grey: 1, sun: 0.1, sky: 1.18, sight: 900, mist: 0.25, rain: 1, wind: 16 },
-  fog: { cover: 0.4, grey: 0.9, sun: 0.16, sky: 1.35, sight: 105, mist: 1, rain: 0, wind: 3 },
+  overcast: { cover: 0.52, grey: 0.85, sun: 0.24, sky: 1.3, sight: 3200, mist: 0, rain: 0, wind: 12 },
+  rain: { cover: 0.6, grey: 1, sun: 0.1, sky: 1.18, sight: 900, mist: 0.25, rain: 1, wind: 16 },
+  fog: { cover: 0.52, grey: 0.9, sun: 0.16, sky: 1.35, sight: 105, mist: 1, rain: 0, wind: 3 },
 };
 
 /** The order when the weather changes by itself, with minutes in each. */

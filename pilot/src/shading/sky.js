@@ -2,9 +2,10 @@
  * @file The sky dome with sun, moon, stars and clouds, and the environment map made from it.
  */
 import './noise.js';
-import { HORIZON, sharedUniforms, skyUniforms } from './uniforms.js';
+import { CLOUD_LOOKUP_GLSL } from './clouds.js';
+import { HORIZON, cloudUniforms, sharedUniforms, skyUniforms } from './uniforms.js';
 
-/** Sky: gradient, sun and clouds ray marched through a 350 m thick layer. */
+/** Sky: gradient, sun, moon and stars, with the clouds from their own map. */
 export const skyDome = new THREE.Mesh(
   new THREE.SphereGeometry(2600, 48, 32),
   new THREE.ShaderMaterial({
@@ -12,7 +13,7 @@ export const skyDome = new THREE.Mesh(
     depthWrite: false,
     fog: false,
     toneMapped: false,
-    uniforms: { ...sharedUniforms, ...skyUniforms, horizon: { value: HORIZON } },
+    uniforms: { ...sharedUniforms, ...skyUniforms, ...cloudUniforms, horizon: { value: HORIZON } },
     vertexShader: `
   varying vec3 vD;
   void main() {
@@ -23,21 +24,18 @@ export const skyDome = new THREE.Mesh(
     fragmentShader: `
   varying vec3 vD;
   uniform float uTime;
-  uniform float uCloudSteps;
   uniform sampler2D noiseMap;
   uniform vec3 sunDir;
   uniform vec3 horizon;
-  uniform vec3 uCamera;
   uniform vec3 moonDir;
   uniform float daylight;
   uniform float goldenHour;
   uniform float redness;
   uniform float envScale;
-  uniform vec2 uCloudDrift;
-  uniform float uCloudCover;
   uniform float uGrey;
   uniform float uMist;
   uniform vec3 uHaze;
+  ${CLOUD_LOOKUP_GLSL}
   float hs(vec3 p) {
     p = fract(p * .3183099 + .1);
     p *= 17.;
@@ -45,10 +43,6 @@ export const skyDome = new THREE.Mesh(
   }
   float s1(vec2 p) {
     return texture2DLodEXT(noiseMap, p, 0.).r;
-  }
-  float cloudCover(vec2 p) {
-    p = p * .00062 + uCloudDrift;
-    return uCloudCover + s1(p) * .55 + s1(p * 2.3 + .37) * .27 + s1(p * 5.1 + .71) * .18;
   }
   void main() {
     vec3 d = normalize(vD);
@@ -64,7 +58,7 @@ export const skyDome = new THREE.Mesh(
       mix(haze, mix(vec3(.36, .54, .74), vec3(.24, .42, .66), smoothstep(.2, .9, y)),
       pow(smoothstep(0., .75, y), .62));
     c += mix(vec3(1., .80, .50), vec3(1., .52, .24), redness)
-      * (pow(sd, 1400.) * 2.2 + pow(sd, 60.) * .18 + pow(sd, 9.) * .07)
+      * (pow(sd, 16000.) * 3. + pow(sd, 1100.) * .42 + pow(sd, 60.) * .18 + pow(sd, 9.) * .07)
       * smoothstep(-.14, .01, sunDir.y) * (1. - uGrey);
     // night: dark sky, stars and moon
     if (daylight < 1.) {
@@ -78,46 +72,11 @@ export const skyDome = new THREE.Mesh(
         + vec3(.24, .28, .38) * (pow(max(md, 0.), 700.) * .5 + pow(max(md, 0.), 24.) * .16);
       c = mix(night, c, daylight);
     }
-    if (d.y > .02) {
-      float t0 = 900. / d.y, t1 = t0 + min(85. / d.y, 420.), T = 1.;
-      vec3 L = vec3(0.);
-      float j = fract(52.9829189 * fract(dot(gl_FragCoord.xy, vec2(.06711056, .00583715))));
-      vec3 lit =
-        mix(vec3(1., .95, .88), vec3(1., .86, .66), smoothstep(.4, 1., sv) * (1. - y * .6)),
-        shaded = mix(vec3(.56, .60, .70), vec3(.62, .56, .60), smoothstep(.3, 1., sv) * (1. - y));
-      lit = mix(lit, vec3(.99, .99, .98), (1. - goldenHour) * .7);
-      shaded = mix(shaded, vec3(.66, .70, .77), (1. - goldenHour) * .7);
-      lit = mix(lit, vec3(1., .62, .42), redness * .8);
-      shaded = mix(shaded, vec3(.42, .36, .46), redness * .8);
-      // under a grey sky the light comes from everywhere, and the clouds differ only a little from each other
-      float lump = s1(uCamera.xz * .00031 + d.xz / d.y * .29 + uCloudDrift * .5) * .6
-        + s1(d.xz / d.y * .83 + uCloudDrift * 1.3) * .4;
-      vec3 grey = mix(vec3(.47, .51, .57), vec3(.74, .77, .80), lump);
-      lit = mix(lit, grey * 1.05, uGrey);
-      shaded = mix(shaded, grey * .92, uGrey);
-      lit = mix(vec3(.13, .155, .22), lit, daylight);
-      shaded = mix(vec3(.040, .052, .088), shaded, daylight);
-      for (int i = 0; i < 18; i++) {
-        if (float(i) >= uCloudSteps || T < .03) break;
-        float h = (float(i) + j) / uCloudSteps;
-        vec2 p = uCamera.xz + d.xz * mix(t0, t1, h);
-        float tr = .60 + .20 * h * h;
-        vec2 s0 = vec2(h * .31, h * .17);
-        float n = cloudCover(p) - (abs(s1(p * .0021 + s0 * .4) - .5) * 2. - .5) * .10
-          - (s1(p * .0052 - s0 * .6) - .5) * .055 - (s1(p * .013 + s0) - .5) * .022;
-        float e = smoothstep(0., .17, n - tr);
-        if (e > 0.) {
-          float sk = exp(-max(0., cloudCover(p + sunDir.xz * 130.) - tr + .04) * 7.);
-          vec3 k = mix(shaded, lit, clamp(sk * .8 + h * .4, 0., 1.));
-          k += vec3(.34, .22, .10) * pow(sd, 7.) * sk * daylight;
-          float a = 1. - exp(-e * 17. / uCloudSteps);
-          L += T * a * k;
-          T *= 1. - a;
-        }
-      }
-      float fj = exp(-t0 / 5200.) * smoothstep(.03, .13, d.y);
-      c = mix(c, L + c * T, fj);
-    }
+    // the glow that stays where the sun went down
+    float glow = redness * smoothstep(-.17, -.02, sunDir.y) * (1. - smoothstep(.02, .16, sunDir.y));
+    c += vec3(.62, .25, .06) * glow * pow(sv, 5.) * exp(-y * 8.);
+    vec4 clouds = cloudsAt(d);
+    c = c * clouds.a + clouds.rgb;
     // thin veils high up
     if (d.y > .04) {
       vec2 p = d.xz / d.y;

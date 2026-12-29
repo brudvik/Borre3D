@@ -22,7 +22,6 @@ export const sharedUniforms = {
   /** Photographed surfaces in layers. */
   surfaceMap: { value: null },
   uCloudShadow: { value: 1 },
-  uCloudSteps: { value: 14 },
   noiseMap: { value: null },
   contactMap: { value: null },
   sunDir: { value: sunDirection },
@@ -41,4 +40,13 @@ export const skyUniforms = {
   uGrey: { value: 0 },
   /** How much the fog hides the sky, 0..1. */
   uMist: { value: 0 },
+};
+
+/** The two maps of the clouds that are shown, how far they have moved, and how much of the second one is seen. */
+export const cloudUniforms = {
+  cloudsBefore: { value: null },
+  cloudsNow: { value: null },
+  cloudShiftBefore: { value: new THREE.Vector2() },
+  cloudShiftNow: { value: new THREE.Vector2() },
+  cloudBlend: { value: 1 },
 };

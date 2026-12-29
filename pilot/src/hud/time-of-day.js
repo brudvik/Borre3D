@@ -3,9 +3,10 @@
  */
 import { byId, smoothstep } from '../core/helpers.js';
 import { srgb } from '../core/materials.js';
-import { renderer, scene, skyLight, sunLight } from '../core/stage.js';
+import { isMobile, renderer, scene, skyLight, sunLight } from '../core/stage.js';
 import { state } from '../core/state.js';
 import { windowMaterials } from '../core/window-glass.js';
+import { drawAllClouds } from '../shading/clouds.js';
 import { renderEnvironment, skyDome } from '../shading/sky.js';
 import { weather } from '../weather/conditions.js';
 import { sharedUniforms, skyUniforms, sunDirection } from '../shading/uniforms.js';
@@ -94,6 +95,7 @@ const GREY_NIGHT = new THREE.Color(0.05, 0.06, 0.085);
  * @param {boolean} immediate - skip the gradual change
  */
 export function setTimeOfDay(hours, immediate) {
+  const isLeap = immediate && Math.abs(hours - timeOfDay) > 0.5;
   timeOfDay = ((hours % 24) + 24) % 24;
   const H = ((timeOfDay - 12.35) * Math.PI) / 12,
     s = celestialDirection(H, 12.4, skyUniforms.sunDir.value),
@@ -156,6 +158,7 @@ export function setTimeOfDay(hours, immediate) {
       b *
       (e > 24 ? 1 - 0.7 * smoothstep(24, 46, e) * colourful : 0.72 + 0.28 * daylight) *
       (lateNight && i >= 0 && i != 3 ? 0.03 : 1);
+  if (isLeap) drawAllClouds(renderer, isMobile);
   const na = performance.now();
   if (immediate || (Math.abs(timeOfDay - environmentTime) > 0.2 && na - environmentUpdated > 200)) {
     environmentTime = timeOfDay;

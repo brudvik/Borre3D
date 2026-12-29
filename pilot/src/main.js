@@ -8,7 +8,7 @@ import { byId } from './core/helpers.js';
 import { endLoading } from './core/loading-screen.js';
 import { obstacles } from './core/meshes.js';
 import { prepareGraphics } from './core/prepare-graphics.js';
-import { isMobile, renderer, scene, view } from './core/stage.js';
+import { renderer, scene, view } from './core/stage.js';
 import { state } from './core/state.js';
 import { groundHeight } from './core/terrain.js';
 import { goToHouse, initHousePicking, selectHouse } from './hud/house-card.js';
@@ -21,7 +21,6 @@ import { initKeyboard } from './input/keyboard.js';
 import { initPointerInput } from './input/pointer.js';
 import { train } from './railway/moving-train.js';
 import { renderFrame } from './render-loop.js';
-import { sharedUniforms } from './shading/uniforms.js';
 import { ambience } from './sound/ambience.js';
 import { strokesLeft } from './sound/church-bell.js';
 import { surfaceAt } from './sound/ground-surface.js';
@@ -119,7 +118,6 @@ function watchGraphicsMemory() {
  * Opens the model at the right place and time, once the world is built.
  */
 async function openModel() {
-  if (isMobile) sharedUniforms.uCloudSteps.value = 7;
   openAddress(location.hash.slice(1));
   openTime();
   initWeather();

@@ -17,6 +17,7 @@ import { waveFlags } from './landmarks/flags.js';
 import { updateParkForest } from './park/park-forest.js';
 import { createBloom } from './shading/bloom.js';
 import { createCornerShade } from './shading/corner-shade.js';
+import { updateClouds } from './shading/clouds.js';
 import { skyDome } from './shading/sky.js';
 import { sharedUniforms, sunDirection } from './shading/uniforms.js';
 import { churchShadowView, updateChurchLight } from './church/rooms/church-rooms.js';
@@ -145,6 +146,7 @@ export function renderFrame(now) {
   updateAmbience(dt);
   drawCompass();
   renderer.info.reset();
+  updateClouds(renderer, isMobile);
   const isPlain = state.photoMode || simpleGraphics;
   if (isPlain || !renderShaded) {
     renderer.setRenderTarget(null);

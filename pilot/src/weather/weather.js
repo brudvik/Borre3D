@@ -2,10 +2,11 @@
  * @file The weather: changes softly, by hand or by itself, and has a menu in the top bar.
  */
 import { byId } from '../core/helpers.js';
-import { reducedMotion, scene, view } from '../core/stage.js';
+import { isMobile, reducedMotion, renderer, scene, view } from '../core/stage.js';
 import { state } from '../core/state.js';
 import { setTimeOfDay, timeOfDay } from '../hud/time-of-day.js';
-import { sharedUniforms } from '../shading/uniforms.js';
+import { drawAllClouds } from '../shading/clouds.js';
+import { sharedUniforms, skyUniforms } from '../shading/uniforms.js';
 import { CONDITIONS, approach, changingWeather, soak, weather } from './conditions.js';
 import { updateRain } from './rain.js';
 
@@ -61,6 +62,9 @@ export function setWeather(name, immediate = false) {
   approach(weather, target, 1);
   weather.wet = target.rain;
   isChanging = false;
+  sharedUniforms.uCloudCover.value = weather.cover;
+  skyUniforms.uGrey.value = weather.grey;
+  drawAllClouds(renderer, isMobile);
   setTimeOfDay(timeOfDay, true);
 }
 

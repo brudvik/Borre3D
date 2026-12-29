@@ -13,11 +13,11 @@ export const CLOUD_GLSL = `
   uniform float daylight;
   float cloudCover(vec2 p) {
     p = p * .00062 + uCloudDrift;
-    return uCloudCover + texture2D(noiseMap, p).r * .55 + texture2D(noiseMap, p * 2.3 + .37).r * .27
-      + texture2D(noiseMap, p * 5.1 + .71).r * .18;
+    return uCloudCover + texture2D(noiseMap, p * .43).r * .50 + texture2D(noiseMap, p * 1.27 + .37).r * .34
+      + texture2D(noiseMap, p * 3.1 + .71).r * .16;
   }
   float cloudShade(vec2 p) {
-    return smoothstep(.55, .74, cloudCover(p + sunDir.xz / max(sunDir.y, .18) * 820.)) * uCloudShadow;
+    return smoothstep(.60, .74, cloudCover(p + sunDir.xz / max(sunDir.y, .18) * 820.)) * uCloudShadow;
   }
 `;
 
