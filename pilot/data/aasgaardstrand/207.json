@@ -1,0 +1,84 @@
+{
+  "id": "AASGAARDSTRAND-207",
+  "title": "Gulhvit villa med hageport mot stranda",
+  "facts": ["Gulhvit toetasjes villa på høy grunnmur, med klatreplanter og grått valmtak"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002658)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115483, 115485)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Gulhvit med grått tak",
+  "address": "N C Nielsens gate 15",
+  "property": "112/67",
+  "buildings": [
+    {
+      "box": [569.8, -4009, -1.2, 13.6, 9.8, 5.4, 7.6],
+      "shape": "hip",
+      "wall": "#ece4cc",
+      "roof": "#8c948f",
+      "parts": {
+        "plinth": 1.5,
+        "plinthColour": "#e6dfcb",
+        "chimneys": [[-3.4, 0.2, "white"]],
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": -6.4,
+            "to": -3.8,
+            "out": 1.4,
+            "high": 3.1,
+            "low": 3.0,
+            "roof": "deck",
+            "wall": "#ece4cc",
+            "features": [["D", 0.5, 0.1, 1, 2]]
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [
+          ["F", 0.3, 3.7, 1.4, 1.1],
+          ["F", 0.64, 3.7, 1.4, 1.1],
+          ["D", 0.12, 3.2, 0.9, 2],
+          ["F", 0.3, 1, 1.5, 1.2],
+          ["F", 0.64, 1, 1.5, 1.2]
+        ],
+        "g1": [
+          ["F", 0.25, 3.7, 1.1, 1.1],
+          ["F", 0.7, 3.7, 1.1, 1.1],
+          ["F", 0.25, 1, 1.1, 1.1],
+          ["F", 0.7, 1, 1.1, 1.1]
+        ],
+        "l1": [
+          ["D", 0.5, 0.2],
+          ["F", 0.2, 1, 1.1, 1.1],
+          ["F", 0.8, 1, 1.1, 1.1],
+          ["F", 0.2, 3.7, 1.1, 1.1],
+          ["F", 0.5, 3.7, 1.1, 1.1],
+          ["F", 0.8, 3.7, 1.1, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.3, 3.7, 1.1, 1.1],
+          ["F", 0.7, 3.7, 1.1, 1.1],
+          ["F", 0.3, 1, 1.1, 1.1],
+          ["F", 0.7, 1, 1.1, 1.1]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 577, -4022, 9],
+      ["broadleaf", 572, -4024, 9],
+      ["broadleaf", 581, -4029, 8],
+      ["broadleaf", 560, -4014, 5],
+      ["fruit", 552, -4015, 4.5],
+      ["fruit", 545, -4012, 4.5],
+      ["fruit", 556, -4022, 4.5],
+      ["fruit", 538, -4006, 4]
+    ]
+  }
+}
