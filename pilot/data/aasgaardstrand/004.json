@@ -19,14 +19,14 @@
       "box": [416.3, -3554.2, 0.3, 6.6, 6, 2.9, 3.1],
       "shape": "flat",
       "wall": "white",
-      "roof": "#a9a89f",
+      "roof": "#918f7f",
       "drawn": true
     },
     {
       "box": [416.1, -3554.2, 0.3, 4.2, 3.6, 5.5, 5.7],
       "shape": "flat",
       "wall": "white",
-      "roof": "#a9a89f",
+      "roof": "#918f7f",
       "drawn": true
     }
   ],

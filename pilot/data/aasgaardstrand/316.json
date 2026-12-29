@@ -21,7 +21,7 @@
       "box": [-265.6, -3762, -1.49, 8, 4.6, 2.4, 3.4],
       "shape": "gable",
       "wall": "#96333a",
-      "roof": "#a3a4a2",
+      "roof": "#8c8b82",
       "isOutbuilding": true,
       "isOld": true,
       "parts": { "plinth": 0.2 },

@@ -77,7 +77,7 @@
       "box": [687, -4262.6, 0.9, 5.4, 4.8, 2.3, 3.4],
       "shape": "gable",
       "wall": "white",
-      "roof": "#aeaca4",
+      "roof": "#969283",
       "isOutbuilding": true,
       "parts": { "plinth": 0.2 },
       "walls": { "l1": [["D", 0.5, 0.05]] }

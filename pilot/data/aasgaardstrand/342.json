@@ -21,7 +21,7 @@
       "box": [656.3, -4261, -0.9, 12.6, 6.4, 2.9, 3.1],
       "shape": "flat",
       "wall": "white",
-      "roof": "#bdbcb5",
+      "roof": "#a3a091",
       "parts": {
         "plinth": 0.5,
         "trim": "#ece8dd",

@@ -125,7 +125,7 @@
       "box": [-212, -3485.6, -0.2, 15.7, 6, 2.5, 2.8],
       "shape": "flat",
       "wall": "#8f3035",
-      "roof": "#c7c5be",
+      "roof": "#aba798",
       "isOutbuilding": true,
       "parts": { "plinth": 0.3 },
       "walls": {

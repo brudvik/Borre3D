@@ -63,7 +63,7 @@
       "box": [506, -4144, -1.27, 6, 4, 2.3, 2.5],
       "shape": "flat",
       "wall": "white",
-      "roof": "#adaba2",
+      "roof": "#959182",
       "isOutbuilding": true,
       "parts": { "plinth": 0.1 },
       "walls": { "g1": [["L", 0.5, 0.05, 2.2, 1.9, "#e8e4d8"]] }

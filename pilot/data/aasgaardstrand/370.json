@@ -33,7 +33,7 @@
       "box": [186.6, -2856.6, 0.1, 4.8, 4.4, 2.4, 3.6],
       "shape": "gable",
       "wall": "#ece8dd",
-      "roof": "#b8b7ae",
+      "roof": "#9e9c8b",
       "parts": { "plinth": 0.4, "chimneys": [] },
       "walls": {
         "l1": [["F", 0.3, 1, 0.9, 1], ["D", 0.7, 0.1]],

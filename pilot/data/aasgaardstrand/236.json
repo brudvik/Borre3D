@@ -35,7 +35,7 @@
             "low": 2.2,
             "roof": "lean",
             "wall": "#c08a3c",
-            "roofColour": "#cbc8bd",
+            "roofColour": "#afaa97",
             "features": [["O", 0.5, 0.4, 3.4, 1.7]]
           }
         ]
@@ -51,7 +51,7 @@
       "box": [316.4, -4020.6, 0, 8.4, 6, 2.5, 4],
       "shape": "gable",
       "wall": "#c08a3c",
-      "roof": "#b6b3aa",
+      "roof": "#9d9888",
       "isOutbuilding": true,
       "parts": { "plinth": 0.2 },
       "walls": { "g1": [["L", 0.5, 0.05, 2.4, 2, "#a5702f"]] }

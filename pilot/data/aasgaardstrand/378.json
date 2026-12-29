@@ -35,7 +35,7 @@
             "low": 2.3,
             "roof": "lean",
             "wall": "white",
-            "roofColour": "#d5d3cd",
+            "roofColour": "#b7b3a4",
             "features": [["G", 0.25, 0.9, 1.8, 1.4], ["G", 0.75, 0.9, 1.8, 1.4]]
           }
         ]
