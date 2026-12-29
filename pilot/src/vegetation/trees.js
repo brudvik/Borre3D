@@ -34,7 +34,7 @@ export function plantMeasuredTrees(treeModels) {
       [lt, mat] = foliageTextures(T),
       lm = foliageMaterial(
         { map: lt, alphaMap: mat, alphaTest: 0.32, alphaToCoverage: true, side: 2, vertexColors: true },
-        { sway: 2, translucent: 1 },
+        { sway: 2, translucent: 1, cards: 1 },
       ),
       barrierMat = patchMaterial(
         new THREE.MeshStandardMaterial({

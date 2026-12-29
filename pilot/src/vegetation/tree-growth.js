@@ -18,7 +18,7 @@ import { state } from '../core/state.js';
 export function crownLight(x, y, z) {
   const out = Math.min(1, Math.max(0, (Math.hypot(x, y, z) - 0.2) / 0.75));
   const own = Math.abs(Math.sin(x * 127.1 + y * 311.7 + z * 74.7) * 4375.85) % 1;
-  const light = (0.42 + 0.62 * out * out) * (0.9 + 0.16 * Math.max(-1, Math.min(1, y))) * (0.86 + 0.28 * own);
+  const light = (0.3 + 0.76 * out * out) * (0.9 + 0.16 * Math.max(-1, Math.min(1, y))) * (0.86 + 0.28 * own);
   // the tips are yellower than the leaves inside
   return [light * (0.92 + 0.12 * out), light, light * (1.04 - 0.14 * out)];
 }
@@ -116,6 +116,8 @@ export function growTree(species, seed) {
     const a = sk(a0),
       b = sk(b0),
       d = b.clone().sub(a).normalize(),
+      // each piece reaches back into the one below, so that no gap opens where the branch bends
+      foot = a.clone().addScaledVector(d, -0.6 * r0),
       o = Math.abs(d.y) > 0.9 ? vec3(1, 0, 0) : vec3(0, 1, 0),
       e = o.cross(d).normalize(),
       f = d.clone().cross(e),
@@ -125,7 +127,7 @@ export function growTree(species, seed) {
       const cos = Math.cos((i / S0) * TAU),
         sin = Math.sin((i / S0) * TAU);
       for (const [q, r] of [
-        [a, r0],
+        [foot, r0],
         [b, r1],
       ]) {
         const m = e.clone().multiplyScalar(cos).addScaledVector(f, sin);

@@ -195,6 +195,24 @@ export const TREE_TYPES = {
     clearStem: 0.2,
     isVariety: 1,
   },
+  // half in flower and half in leaf, as in the middle of May
+  appleInBloom: {
+    seed: 17,
+    leafColours: ['#7f9a58', '#ead9d6', '#f5eeea', '#66824a'],
+    leafCount: 14,
+    leafRadius: 7,
+    leafFlatness: 0.7,
+    crownWidth: 1.08,
+    barkColour: '#5f564b',
+    levels: 2,
+    children: 4,
+    spread: 1.1,
+    lift: 0.04,
+    crookedness: 0.27,
+    clusterSize: 0.21,
+    clearStem: 0.2,
+    isVariety: 1,
+  },
 
   bush: {
     seed: 4,
@@ -247,14 +265,15 @@ const VARIETIES = {
 const LOW_TREE = 6.5;
 
 /**
- * The kind of a tree. The photos only tell broadleaves from conifers, so the kind of a broadleaf is assumed.
+ * The kind of a tree. The photos only tell broadleaves from conifers, so the kind of a broadleaf is assumed, and so is
+ * which of the fruit trees that are in flower in May.
  *
  * @param {Array} tree - species in the data, metres east and north, and height
  * @returns {string} a key in TREE_TYPES
  */
 export function treeVariety([kind, x, y, height]) {
-  if (kind == 'fruit') return 'apple';
-  if (kind != 'broadleaf') return kind;
   const chance = Math.abs(Math.sin(x * 12.9898 + y * 78.233) * 43758.5453) % 1;
+  if (kind == 'fruit') return chance < 0.5 ? 'appleInBloom' : 'apple';
+  if (kind != 'broadleaf') return kind;
   return VARIETIES[height < LOW_TREE ? 'low' : 'high'].find(([share]) => chance < share)[1];
 }

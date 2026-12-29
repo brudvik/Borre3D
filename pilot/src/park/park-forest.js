@@ -60,7 +60,18 @@ export function plantParkForest(treeModels, simpleTrees) {
       scene.add(o);
       return o;
     };
-  for (const n of ['broadleaf', 'linden', 'ash', 'oak', 'rowan', 'apple', 'spruce', 'birch', 'conifer'])
+  for (const n of [
+    'broadleaf',
+    'linden',
+    'ash',
+    'oak',
+    'rowan',
+    'apple',
+    'appleInBloom',
+    'spruce',
+    'birch',
+    'conifer',
+  ])
     for (const v of [0, 1]) {
       const b = treeModels[n] && (treeModels[n][v] || treeModels[n][0]);
       if (!b) continue;

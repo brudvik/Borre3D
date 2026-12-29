@@ -42,12 +42,18 @@ function drawLeaf(x, length, width, asMask) {
   x.restore();
 }
 
+/** The twigs carry this many times more leaves than `leafCount`, and each is this much smaller than `leafRadius`. */
+const [MORE_LEAVES, SMALLER_LEAVES] = [2.3, 0.72];
+
 /**
  * Draws twigs with leaves: one colour texture and one mask.
  *
  * @param {Object} species - species from TREE_TYPES
  */
 export function foliageTextures(species) {
+  const isLeafy = !species.bare && species.leafFlatness > 0.3,
+    leafCount = species.leafCount * (isLeafy ? MORE_LEAVES : 1),
+    leafRadius = species.leafRadius * (isLeafy ? SMALLER_LEAVES : 1);
   const roofColour = (asMask) =>
     canvasTexture(512, 512, (x) => {
       // drawn as if it were 256 wide
@@ -77,10 +83,10 @@ export function foliageTextures(species) {
         x.lineTo(X1, Y1);
         x.stroke();
         if (!species.bare || d == 0)
-          for (let i = 0; i < species.leafCount; i++) {
+          for (let i = 0; i < leafCount; i++) {
             const u = random(),
               b = a + randomBetween(-1.3, 1.3),
-              q = species.leafRadius * randomBetween(0.7, 1.3),
+              q = leafRadius * randomBetween(0.7, 1.3),
               cx = X + (X1 - X) * u + Math.cos(b) * q,
               cy = Y + (Y1 - Y) * u + Math.sin(b) * q,
               leafColour = species.leafColours[Math.floor(random() * species.leafColours.length)],
@@ -96,6 +102,11 @@ export function foliageTextures(species) {
               x.fillStyle = g;
             }
             drawLeaf(x, q, q * species.leafFlatness, asMask);
+            if (!asMask && isLeafy) {
+              // some leaves lie in the shadow of others
+              x.fillStyle = `rgba(10,22,6,${0.5 * ((ly * 7.3) % 1) ** 1.5})`;
+              drawLeaf(x, q, q * species.leafFlatness, true);
+            }
             x.restore();
           }
         if (d > 0)

@@ -123,6 +123,20 @@ export function patchMaterial(material, options = {}) {
 #include <tonemapping_fragment>
 `,
       );
+    // a card of leaves that is seen from its edge would be a streak
+    if (options.cards)
+      f = f.replace(
+        '#include <map_fragment>',
+        `#include <map_fragment>
+  {
+    // near by, a pixel is too small to find the slope of the card
+    float away = distance(vWorld, uCamera);
+    vec3 across = normalize(cross(dFdx(vWorld), dFdy(vWorld)));
+    float edge = smoothstep(.06, .34, abs(dot(across, (vWorld - uCamera) / away)));
+    diffuseColor.a *= mix(1., edge, smoothstep(3., 7., away));
+  }
+`,
+      );
     if (options.lightCode)
       f = f.replace('#include <aomap_fragment>', '#include <aomap_fragment>\n' + options.lightCode);
     if (options.mapCode)
@@ -196,8 +210,9 @@ export function patchMaterial(material, options = {}) {
     // three.js does not set cameraPosition for this kind of material
     vec3 vv = normalize(vWorld - uCamera);
     // some branches are yellower and some are darker
-    float tone = texture2D(noiseMap, vWorld.xz * .19 + vWorld.y * .07).g;
-    outgoingLight *= mix(vec3(.74, .80, .84), vec3(1.24, 1.17, .98), tone);
+    float tone = texture2D(noiseMap, vWorld.xz * .19 + vWorld.y * .07).g * .55
+      + texture2D(noiseMap, vWorld.xz * .71 + vWorld.y * .43).g * .45;
+    outgoingLight *= mix(vec3(.60, .67, .74), vec3(1.26, 1.18, .94), tone);
     outgoingLight += diffuseColor.rgb * vec3(1., .86, .46) * pow(max(dot(vv, sunDir), 0.), 3.) * .55
       * daylight;
     // the eye sees less colour in the moonlight

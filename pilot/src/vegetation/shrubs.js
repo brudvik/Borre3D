@@ -4,7 +4,7 @@
 import { SCENE, TAU, vec3 } from '../core/helpers.js';
 import { foliageMaterial, linearColour, standardMaterial } from '../core/materials.js';
 import { buildGeometry, obstacles, sharedDummy } from '../core/meshes.js';
-import { randomBetween } from '../core/random.js';
+import { createRandom, randomBetween } from '../core/random.js';
 import { isMobile, scene } from '../core/stage.js';
 import { state } from '../core/state.js';
 import { groundHeight } from '../core/terrain.js';
@@ -24,7 +24,7 @@ export function plantShrubs() {
       hasTrunk = !/bush/i.test(n),
       lm = foliageMaterial(
         { map: lt, alphaMap: mat, alphaTest: 0.3, alphaToCoverage: true, side: 2, vertexColors: true },
-        { sway: 2, translucent: 1 },
+        { sway: 2, translucent: 1, cards: 1 },
       ),
       depthMat = new THREE.MeshDepthMaterial({
         depthPacking: THREE.RGBADepthPacking,
@@ -45,27 +45,29 @@ export function plantShrubs() {
         colours = [],
         box = T.crownWidth * 0.5,
         b0 = hasTrunk ? 0.24 : 0.03,
-        K = isMobile ? 22 : n == 'fruit' ? 34 : 42;
-      for (let i = 0; i < K; i++) {
-        const h = (i + 0.5) / K,
-          a = i * 2.4 + randomBetween(-0.4, 0.4),
+        K = isMobile ? 22 : n == 'fruit' ? 34 : 42,
+        more = isMobile || n == 'fruit' ? 0 : 70,
+        own = createRandom(4100 + v * 57 + T.seed);
+      for (let i = 0; i < K + more; i++) {
+        // the extra tufts have numbers of their own, so that everything planted later stays where it is
+        const between = i < K ? randomBetween : (low, high) => low + (high - low) * own(),
+          h = i < K ? (i + 0.5) / K : (i - K + 0.5) / more,
+          a = i * 2.4 + between(-0.4, 0.4),
           ra =
             Math.sin(Math.acos(Math.max(-1, Math.min(1, 2 * h - 1)))) *
-            randomBetween(0.45, 0.88) *
+            between(0.45, i < K ? 0.88 : 0.97) *
             (1 + 0.16 * Math.sin(a * 2 + v)),
           q = vec3(
             Math.cos(a) * ra * box,
             b0 + (0.93 - b0) * (hasTrunk ? h : h * 0.94),
             Math.sin(a) * ra * box,
           ),
-          g = (hasTrunk ? 0.33 : 0.42) * randomBetween(0.8, 1.2),
+          g = (hasTrunk ? 0.33 : 0.42) * (more ? 0.72 : 1) * between(0.8, 1.2),
           o = vec3(q.x * 2, q.y - 0.4, q.z * 2).normalize(),
-          e = vec3(randomBetween(-1, 1), randomBetween(0, 1.2), randomBetween(-1, 1))
-            .addScaledVector(o, 0.5)
-            .normalize(),
+          e = vec3(between(-1, 1), between(0, 1.2), between(-1, 1)).addScaledVector(o, 0.5).normalize(),
           s = e
             .clone()
-            .cross(vec3(randomBetween(-1, 1), randomBetween(-1, 1), randomBetween(-1, 1)))
+            .cross(vec3(between(-1, 1), between(-1, 1), between(-1, 1)))
             .normalize(),
           middle = (0.93 + b0) / 2,
           light = crownLight(q.x / box, (q.y - middle) / (0.93 - middle), q.z / box);
