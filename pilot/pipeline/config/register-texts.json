@@ -495,7 +495,8 @@
       "title": "Borre prestegård, hovedhuset",
       "facts": [
         "Tegnet etter flyfoto fra 24. juni 1959 og fargebildet fra 19. juli 1960. Taket var rødt, og pipene var lyse.",
-        "Verandaen mot hagen sto på hvitt sprinkelverk, med trapp ned i hagen.",
+        "Verandaen mot hagen sto på hvitt sprinkelverk, med trapp ned i hagen. I nordenden var det et smalt tilbygg i to etasjer og en takterrasse inn mot langhuset.",
+        "Plassen er målt i flyfotoet fra 1964 og stemmer med dagens kart.",
         "Leif Dahle var sogneprest i 1960. Ivar Auensen forpaktet jorda på prestegården."
       ],
       "sources": [
@@ -508,8 +509,10 @@
     },
     "prest_lang": {
       "title": "Borre prestegård, langhuset",
-      "facts": ["Tegnet etter flyfoto fra 24. juni 1959."],
-      "sources": ["Widerøe 128831 (1959)"]
+      "facts": [
+        "Tegnet etter flyfoto fra 24. juni 1959. Plassen er målt i flyfotoet fra 1964 og stemmer med dagens kart."
+      ],
+      "sources": ["Widerøe 128831 (1959)", "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"]
     },
     "prest_laave": {
       "title": "Borre prestegård, låven",
