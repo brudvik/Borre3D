@@ -1,0 +1,35 @@
+{
+  "id": "BORRE-258",
+  "title": "Uthuset ved frukthagen",
+  "facts": [
+    "Uthus med lavt, lyst tak ved siden av bolighuset, mot jernbanen",
+    "Plass, størrelse og tak er målt i flyfotoet fra 1964. Vegger, farge og vinduer er antatt"
+  ],
+  "sources": ["Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"],
+  "missing": ["Hva det ble brukt til", "Når det ble bygd"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-1284.2, 287.6, -0.73, 9.8, 7.2, 2.7, 3.9],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#b9b6ac",
+      "isOutbuilding": true,
+      "parts": {
+        "boarded": true
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.05, 2.6, 2.2],
+          ["G2", 0.7, 0.05, 1, 2]
+        ],
+        "l-1": [
+          ["F", 0.3, 1.1, 0.9, 0.8],
+          ["F", 0.7, 1.1, 0.9, 0.8]
+        ],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ]
+}
