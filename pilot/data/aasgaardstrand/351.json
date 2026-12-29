@@ -1,0 +1,49 @@
+{
+  "id": "AASGAARDSTRAND-351",
+  "title": "Hus med hvit terrasse ved stien",
+  "facts": [
+    "En lys terrasse går rundt hushjørnet mot sørøst",
+    "Loddbildet fra 1960 viser takets form, retning og plass. Ingen av skråbildene rekker så langt nord"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Farger, vinduer og høyder er antatt"],
+  "basis": "map",
+  "colours": "Antatt hvitt. Taket har fått lys- eller mørkhet fra flybildet",
+  "address": "Hans Heyerdahls vei 2",
+  "property": "2/145",
+  "buildings": [
+    {
+      "box": [213, -2640.6, -1.5, 10, 9, 3.2, 5.9],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#a59f94",
+      "parts": {
+        "plinth": 0.7,
+        "chimneys": [[0, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -4.4,
+            "to": 2,
+            "out": 2,
+            "high": 0.3,
+            "low": 0.2,
+            "roof": "deck",
+            "wall": "#ece8dd",
+            "back": true
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["D", 0.5, 0.2], ["F", 0.2, 1, 1.1, 1.2], ["F", 0.8, 1, 1.1, 1.2]],
+        "l-1": [["F", 0.2, 1, 1.2, 1.3], ["F", 0.8, 1, 1.2, 1.3], ["L", 0.5, 0.2, 1.5, 2, "#ece8dd"]],
+        "g1": [["F", 0.3, 1, 1.1, 1.2], ["F", 0.7, 1, 1.1, 1.2]],
+        "g-1": [["F", 0.5, 1, 1.1, 1.2]]
+      }
+    }
+  ]
+}
