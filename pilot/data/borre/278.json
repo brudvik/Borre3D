@@ -1,0 +1,113 @@
+{
+  "id": "BORRE-278",
+  "title": "Butikken i Borreveien ved Tveten",
+  "facts": [
+    "Hvit bygård i to etasjer med butikk i første etasje. To trapper førte opp til hver sin dør, og det var utstillingsvindu ved siden av begge",
+    "Over det ene vinduet hang et skilt med røde bokstaver. Bildet er for uskarpt til at navnet kan leses, så skiltet er uten navn i modellen",
+    "Bak huset lå en fløy i to etasjer med flatt tak, og et langt, lavt uthus"
+  ],
+  "sources": [
+    "Widerøes fargefoto nr. 002602 fra 1960, «Tveten, Horten» (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hva butikken het, og hva den solgte", "Hvem som drev den", "Baksidene er antatt"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [522.9, 2066.5, 0.61, 9.9, 9, 5.8, 9.4],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#70493f",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.55,
+        "chimneys": [
+          [2.2, -0.5, "dark"],
+          [3.9, -0.8, "white"]
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.27, 4.0, 1.3, 1.35],
+          ["T", 0.74, 4.0, 1.3, 1.35],
+          ["D", 0.17, 0.7, 1.0, 2.15, "#47282b"],
+          ["K", 0.38, 1.0, 1.75, 1.85],
+          ["D", 0.64, 0.7, 1.0, 2.15, "#6a2c2c"],
+          ["K", 0.84, 1.0, 1.8, 1.85],
+          ["X", 0.79, 3.12, 3.0, 0.34, "#e9e5da"],
+          ["X", 0.79, 3.2, 2.3, 0.17, "#c98f88"],
+          ["X", 0.88, 2.42, 0.8, 0.2, "#c33a34"],
+          ["X", 0.33, 1.0, 0.5, 0.8, "#e3cf86"]
+        ],
+        "l-1": [
+          ["T", 0.3, 4.0, 1.0, 1.4],
+          ["T", 0.7, 4.0, 1.0, 1.4],
+          ["T", 0.3, 1.3, 1.0, 1.4]
+        ],
+        "g1": [
+          ["T", 0.3, 4.0, 1.0, 1.4],
+          ["T", 0.7, 4.0, 1.0, 1.4],
+          ["T", 0.5, 6.8, 1.0, 1.1]
+        ],
+        "g-1": [
+          ["T", 0.3, 4.0, 1.0, 1.4],
+          ["T", 0.5, 6.8, 1.0, 1.1]
+        ]
+      }
+    },
+    {
+      "box": [508.2, 2073.4, 0.61, 7, 6.4, 5.5, 5.9],
+      "shape": "flat",
+      "wall": "white",
+      "roof": "#8b98a1",
+      "parts": {
+        "plinth": 0.2,
+        "chimneys": [[2.6, -1.6, "white"]]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.3, 3.8, 1.5, 1.2],
+          ["F", 0.68, 3.8, 1.5, 1.2],
+          ["F", 0.3, 1.1, 1.5, 1.0],
+          ["F", 0.68, 1.1, 1.5, 1.0]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": [
+          ["F", 0.5, 3.8, 1.5, 1.2],
+          ["F", 0.5, 1.1, 1.5, 1.0]
+        ]
+      }
+    },
+    {
+      "box": [526.2, 2076.9, 0.67, 6.4, 4.4, 2.5, 2.8],
+      "shape": "flat",
+      "wall": "white",
+      "roof": "#7d8790",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["G2", 0.2, 0.1, 1.2, 1.9]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [["broadleaf", 530, 2083, 8]],
+    "bushes": [["bush", 527.5, 2069.2, 2]],
+    "clear": [
+      [
+        [500, 2068],
+        [517, 2051],
+        [533, 2063],
+        [534, 2090],
+        [516, 2090]
+      ]
+    ]
+  }
+}

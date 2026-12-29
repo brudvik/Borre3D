@@ -1,0 +1,114 @@
+{
+  "id": "BORRE-281",
+  "title": "Det hvite huset med verandaen i Borreveien",
+  "facts": [
+    "Lite, hvitt hus med gråbrunt tak, mørk pipe og en overbygd veranda med blågrått tak og okergul dør i enden. Mot hagen var taket trukket lenger ned over et lite tilbygg",
+    "I hagen stod frukttrærne tett, og ved siden av lå et langt, hvitt uthus"
+  ],
+  "sources": [
+    "Widerøes fargefoto nr. 002602 fra 1960, «Tveten, Horten» (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hvem som bodde her i 1960", "Når huset ble bygd", "Siden mot veien er antatt"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [505.4, 2009.1, 0.85, 8.8, 7.4, 3.2, 6.0],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#5f5654",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.45,
+        "chimneys": [[0.2, -0.3, "dark"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": 0.2,
+            "to": 3.5,
+            "out": 3.5,
+            "high": 2.9,
+            "low": 2.3,
+            "roof": "lean",
+            "features": [
+              ["O", 0.25, 1.0, 1.0, 1.0],
+              ["O", 0.65, 0.9, 1.4, 1.1]
+            ],
+            "roofColour": "#737c86",
+            "back": true
+          },
+          {
+            "face": "l",
+            "from": 1.7,
+            "to": 4.4,
+            "out": 1.3,
+            "high": 3.2,
+            "low": 2.6,
+            "roof": "lean",
+            "features": []
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["S", 0.38, 1.0, 1.1, 1.5],
+          ["S", 0.62, 1.0, 1.1, 1.5]
+        ],
+        "l-1": [
+          ["T", 0.2, 1.1, 1.0, 1.4],
+          ["D", 0.5, 0.4],
+          ["T", 0.8, 1.1, 1.0, 1.4]
+        ],
+        "g1": [
+          ["T", 0.5, 3.6, 0.9, 1.0],
+          ["T", 0.5, 1.1, 1.0, 1.4]
+        ],
+        "g-1": [["T", 0.5, 3.6, 0.9, 1.0]]
+      }
+    },
+    {
+      "box": [519.0, 2005.7, -0.6, 9.2, 4.2, 2.6, 4.3],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#5e5250",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.2,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["G2", 0.4, 0.1, 1.2, 1.9],
+          ["F", 0.75, 1.1, 0.8, 0.8]
+        ],
+        "l-1": [],
+        "g1": [["F", 0.5, 1.1, 0.9, 0.9]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "bushes": [
+      ["blossom", 496.6, 2001.5, 5],
+      ["blossom", 500.5, 2014.5, 5.2],
+      ["blossom", 506.5, 1997.5, 4.2],
+      ["blossom", 510.5, 2000.5, 4],
+      ["fruit", 503.5, 1994.5, 4],
+      ["fruit", 513.5, 1996.5, 4],
+      ["fruit", 515, 2000.5, 3.6],
+      ["bush", 525, 2000.2, 3.2],
+      ["bush", 528, 1998, 3]
+    ],
+    "clear": [
+      [
+        [492, 1998],
+        [512, 1990],
+        [552, 2014],
+        [552, 2024],
+        [536, 2036],
+        [522, 2030],
+        [503, 2016]
+      ]
+    ]
+  }
+}

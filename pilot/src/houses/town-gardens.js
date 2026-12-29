@@ -27,6 +27,9 @@ const RETAINING_WALL = paint('#b3afa3', { kind: 5 });
 /** Weathered boards and poles. */
 const GREY_BOARDS = paint('#8d877b', { kind: 1 });
 
+/** Dark stained boards between white posts. */
+const DARK_BOARDS = paint('#3d3533', { kind: 1 });
+
 /** Trees in the gardens, planted together with the forest. */
 for (const { garden } of TOWN) {
   SCENE.westTrees.push(...(garden?.trees ?? []));
@@ -37,7 +40,7 @@ for (const { garden } of TOWN) {
  * One length of a fence.
  *
  * @param {Object} build - builder that stands on the ground in the middle of the length
- * @param {string} kind - `boards`, `pickets`, `rail`, `grey`, `masonry`, `stone` or `capped`, pickets on a wall
+ * @param {string} kind - `boards`, `pickets`, `rail`, `grey`, `dark`, `masonry`, `stone` or `capped`, pickets on a wall
  * @param {number} long - metres
  * @param {number} high - metres
  */
@@ -64,7 +67,9 @@ function addFenceLength(build, kind, long, high) {
       build.box(0.09, high, 0.025, wood, ((i + 0.5) / count - 0.5) * long, 0.06, 0.075);
     return null;
   }
-  build.box(long, high - 0.06, 0.05, kind == 'grey' ? GREY_BOARDS : FENCE_BOARDS, 0, 0.04, 0.05);
+  const boards = { grey: GREY_BOARDS, dark: DARK_BOARDS }[kind] ?? FENCE_BOARDS;
+  build.box(long, high - 0.06, 0.05, boards, 0, 0.04, 0.05);
+  if (kind == 'dark') return build.box(long + 0.03, 0.05, 0.12, DARK_BOARDS, 0, high, 0.03);
   return build.box(long + 0.03, 0.05, 0.15, wood, 0, high, 0.03);
 }
 

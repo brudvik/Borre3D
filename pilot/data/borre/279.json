@@ -1,0 +1,103 @@
+{
+  "id": "BORRE-279",
+  "title": "Det mørke huset i Borreveien ved Tveten",
+  "facts": [
+    "Mørkt, nesten svart trehus i to etasjer med valmet skifertak, brede hvite vinduer og lys pipe midt på taket. Inngangen lå i gavlen mot nordøst, med steintrapp og et lite overbygg",
+    "Mørkt bordgjerde med hvite stolper langs veien, og port til gårdsplassen"
+  ],
+  "sources": [
+    "Widerøes fargefoto nr. 002602 fra 1960, «Tveten, Horten» (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hvem som bodde her i 1960", "Når huset ble bygd", "Vinduene på baksiden er antatt"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [538.7, 2077, 0.65, 11.2, 9.2, 5.5, 8.4],
+      "shape": "hip",
+      "wall": "#34313a",
+      "roof": "#777069",
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[0, -0.6, "white"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -3.4,
+            "to": 0.2,
+            "out": 1.7,
+            "high": 4.6,
+            "low": 4.2,
+            "roof": "lean",
+            "features": [
+              ["D", 0.4, 0.6],
+              ["F", 0.5, 3.0, 1.0, 0.8]
+            ],
+            "roofColour": "#8fa3ad",
+            "sheet": true
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.235, 3.7, 2.2, 1.25],
+          ["G", 0.735, 3.7, 2.2, 1.25],
+          ["G", 0.235, 1.1, 2.2, 1.3],
+          ["G", 0.735, 1.1, 2.2, 1.3]
+        ],
+        "l-1": [
+          ["G", 0.25, 3.7, 1.8, 1.2],
+          ["G", 0.75, 3.7, 1.8, 1.2],
+          ["F", 0.25, 1.1, 1.4, 1.2],
+          ["F", 0.75, 1.1, 1.4, 1.2]
+        ],
+        "g1": [["F", 0.75, 3.7, 1.4, 1.2]],
+        "g-1": [
+          ["F", 0.3, 3.7, 1.4, 1.2],
+          ["F", 0.7, 3.7, 1.4, 1.2],
+          ["F", 0.5, 1.1, 1.4, 1.2]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [531, 2065.4],
+          [534.2, 2063.4],
+          [547.2, 2073.4]
+        ],
+        "dark",
+        1.0
+      ],
+      [
+        [
+          [550.6, 2075.9],
+          [552.9, 2077.7]
+        ],
+        "dark",
+        1.0
+      ]
+    ],
+    "bushes": [
+      ["whiteBush", 533.6, 2065.6, 1.4],
+      ["bush", 534.6, 2069.4, 2.4],
+      ["blossom", 545, 2085.5, 4.2],
+      ["blossom", 547.6, 2083, 4],
+      ["bush", 547.2, 2086.4, 3.4],
+      ["bush", 550, 2084, 3.2],
+      ["bush", 547.8, 2074.4, 1.2]
+    ],
+    "clear": [
+      [
+        [533, 2063],
+        [553, 2078],
+        [566, 2090],
+        [552, 2112],
+        [534, 2098],
+        [531, 2082]
+      ]
+    ]
+  }
+}

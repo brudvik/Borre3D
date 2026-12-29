@@ -1,0 +1,86 @@
+{
+  "id": "BORRE-280",
+  "title": "Det røde huset ved jordet i Borreveien",
+  "facts": [
+    "Rødt trehus med bratt, halvvalmet teglsteinstak, hvite og okergule lister og en bred takark med vindu mot veien",
+    "Det lå tilbaketrukket fra veien, bak store frukttrær i blomst"
+  ],
+  "sources": [
+    "Widerøes fargefoto nr. 002602 fra 1960, «Tveten, Horten» (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Hvem som bodde her i 1960",
+    "Når huset ble bygd",
+    "Første etasje er delvis skjult bak trærne, så dør og vinduer der er antatt"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [541.5, 2098.5, 0.68, 9.3, 8.8, 3.6, 8.4],
+      "shape": "gable",
+      "wall": "red",
+      "roof": "#8f5743",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.6,
+        "halfHip": 0.4,
+        "chimneys": [[1.2, -0.4, "dark"]],
+        "dormers": [
+          {
+            "at": 0,
+            "width": 3.6,
+            "sill": 4.4,
+            "eave": 5.7,
+            "ridge": 7.3,
+            "shape": "lean",
+            "features": [["S", 0.5, 4.6, 1.5, 1.0]]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -3.6,
+            "to": 0.4,
+            "out": 2.0,
+            "high": 3.2,
+            "low": 2.3,
+            "roof": "lean",
+            "features": [],
+            "roofColour": "#93604c",
+            "back": true
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.27, 1.1, 1.8, 1.3],
+          ["G", 0.73, 1.1, 1.8, 1.3]
+        ],
+        "l-1": [
+          ["T", 0.25, 1.1, 1.0, 1.4],
+          ["D", 0.5, 0.4],
+          ["T", 0.75, 1.1, 1.0, 1.4]
+        ],
+        "g1": [
+          ["T", 0.5, 4.4, 1.1, 1.2],
+          ["T", 0.3, 1.1, 1.0, 1.4],
+          ["T", 0.7, 1.1, 1.0, 1.4]
+        ],
+        "g-1": [["T", 0.5, 4.4, 1.1, 1.2]]
+      }
+    }
+  ],
+  "garden": {
+    "bushes": [
+      ["blossom", 547.4, 2088.4, 4.6],
+      ["blossom", 551.4, 2091.6, 4.8],
+      ["blossom", 549.6, 2085.8, 4.4],
+      ["blossom", 554.4, 2093.4, 4.6],
+      ["fruit", 556.4, 2097.8, 3.8],
+      ["fruit", 559, 2094, 3.6],
+      ["bush", 555.5, 2088.5, 1.8],
+      ["bush", 561.5, 2091.5, 2]
+    ]
+  }
+}

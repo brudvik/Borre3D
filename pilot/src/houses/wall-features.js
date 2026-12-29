@@ -76,7 +76,7 @@ export function addFeature(house, face, side, [k, u, Y, W, H, f]) {
   } else if (k == 'D') {
     W = W || 0.95;
     H = H || 2.05;
-    const c = paint(doorColours[hash % 5]);
+    const c = paint(f ?? doorColours[hash % 5]);
     part(W + 0.24, H + 0.12, 0.06, frameMat, 0, Y, 0.03);
     part(W, H, 0.05, c, 0, Y, 0.05);
     if (!isOutbuilding) {

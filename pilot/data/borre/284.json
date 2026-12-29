@@ -1,0 +1,76 @@
+{
+  "id": "BORRE-284",
+  "title": "Den hvite villaen med inngangstrappa i Borreveien",
+  "facts": [
+    "Hvit villa i to etasjer med valmet, grått tak og lys pipe. Inngangen lå mot hagen, med et lite overbygg på stolper og en bred steintrapp",
+    "Oppkjørselen ved siden av huset hadde lys grus"
+  ],
+  "sources": [
+    "Widerøes fargefoto nr. 002602 fra 1960, «Tveten, Horten» (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hvem som bodde her i 1960", "Når huset ble bygd", "Sidene mot veien og naboene er antatt"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [571.7, 2061.9, 0.72, 9.7, 8.7, 5.4, 7.8],
+      "shape": "hip",
+      "wall": "white",
+      "roof": "#77716b",
+      "parts": {
+        "plinth": 0.7,
+        "chimneys": [[0, -0.6, "white"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": 1.7,
+            "to": 4.3,
+            "out": 2.0,
+            "high": 4.1,
+            "low": 3.1,
+            "roof": "gable",
+            "features": [["D", 0.5, 0.6]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.2, 3.7, 1.5, 1.2],
+          ["F", 0.53, 3.7, 1.5, 1.2],
+          ["F", 0.2, 1.2, 1.5, 1.2],
+          ["F", 0.53, 1.2, 1.6, 1.3],
+          ["K", 0.25, 0.12, 0.7, 0.35]
+        ],
+        "l-1": [
+          ["F", 0.2, 3.7, 1.4, 1.2],
+          ["F", 0.5, 3.7, 1.0, 1.2],
+          ["F", 0.8, 3.7, 1.4, 1.2],
+          ["F", 0.2, 1.2, 1.4, 1.2],
+          ["F", 0.8, 1.2, 1.4, 1.2]
+        ],
+        "g1": [
+          ["F", 0.3, 3.7, 1.3, 1.2],
+          ["F", 0.7, 3.7, 1.3, 1.2],
+          ["F", 0.3, 1.2, 1.3, 1.2]
+        ],
+        "g-1": [
+          ["F", 0.3, 3.7, 1.3, 1.2],
+          ["F", 0.7, 3.7, 1.3, 1.2],
+          ["F", 0.5, 1.2, 1.3, 1.2]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "bushes": [
+      ["bush", 566.5, 2055, 1.6],
+      ["bush", 564.4, 2059, 1.6],
+      ["bush", 567.4, 2051.4, 2.2],
+      ["fruit", 576.6, 2050.8, 3.4],
+      ["fruit", 582.4, 2059.5, 3.4],
+      ["bush", 580.5, 2052.4, 2],
+      ["blossom", 584.6, 2068.6, 4.2]
+    ]
+  },
+  "replaces": [[571.5, 2062.4]]
+}
