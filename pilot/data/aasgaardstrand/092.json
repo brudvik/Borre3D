@@ -35,7 +35,7 @@
             "ridge": 7.5,
             "shape": "lean",
             "back": true,
-            "features": [["G", 0.4, 0.2, 1.4, 0.9]]
+            "features": [["G", 0.4, 5.2, 1.4, 0.9]]
           }
         ],
         "annexes": [
