@@ -1,23 +1,27 @@
 {
   "id": "AASGAARDSTRAND-094",
-  "title": "Lyst hus med tegltak",
-  "facts": ["Lyst trehus rett ved gata, med tre uthus i den bratte hagen ned mot havna"],
+  "title": "Kremgult hus med tegltak",
+  "facts": [
+    "Trehus rett ved gata, med uthus i den bratte hagen ned mot havna",
+    "Det nærmeste uthuset var lyst i 1960 og rødmalt med hvite dører i 1963. Foran inngangen sto en blågrønn gran"
+  ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002653, 002654)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115469)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115595)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
   ],
   "missing": ["Veggen mot gata"],
   "basis": "photo",
-  "colours": "Lyst grått med rødbrunt tegltak",
+  "colours": "Kremgult med rødbrunt tegltak. Rødt uthus i 1963",
   "address": "Edvard Munchs gate 15",
   "property": "114/10",
   "buildings": [
     {
       "box": [309.5, -3529.7, -1.56, 11.6, 9.2, 2.9, 7.1],
       "shape": "gable",
-      "wall": "#ddd6c8",
+      "wall": "#ddd3b6",
       "roof": "#6e493d",
       "isOld": true,
       "base": 21.5,
@@ -34,8 +38,8 @@
             "high": 2.9,
             "low": 2.4,
             "roof": "lean",
-            "wall": "#ddd6c8",
-            "roofColour": "#7a594e",
+            "wall": "#ddd3b6",
+            "roofColour": "#7d4038",
             "features": [["L", 0.65, 0.6, 1, 1.7], ["G", 0.25, 1, 1.3, 1]]
           }
         ]
@@ -50,22 +54,27 @@
     {
       "box": [322.5, -3524.4, -0.02, 9.8, 3.6, 2.4, 4],
       "shape": "gable",
-      "wall": "#d8d0c0",
-      "roof": "#6b4b41",
+      "wall": "#8a2f36",
+      "roof": "#6b4038",
       "isOutbuilding": true,
       "isOld": true,
       "parts": { "plinth": 0.2 },
-      "walls": { "l1": [["D", 0.4, 0.05], ["k", 0.75, 1.2, 0.6, 0.6]], "g1": [["k", 0.5, 1.2, 0.8, 0.8]] }
+      "walls": {
+        "l1": [["X", 0.25, 0.1, 0.8, 1.8, "#dcd7ca"], ["X", 0.62, 0.1, 0.8, 1.8, "#dcd7ca"]],
+        "g1": [["k", 0.5, 1.2, 0.8, 0.8]],
+        "l-1": [],
+        "g-1": []
+      }
     },
     {
-      "box": [333.6, -3539.2, -1.42, 6.4, 4.2, 3.4, 4.9],
+      "box": [333.6, -3539.2, -1.42, 6.4, 4.2, 2.4, 3.7],
       "shape": "gable",
-      "wall": "#dcd7ca",
-      "roof": "#77554d",
+      "wall": "white",
+      "roof": "#87615a",
       "isOutbuilding": true,
       "isOld": true,
       "parts": { "plinth": 0.2 },
-      "walls": { "l-1": [["O", 0.5, 0.1, 2, 2]], "g-1": [["k", 0.5, 1.6, 0.6, 0.6]] }
+      "walls": { "l-1": [["k", 0.5, 1.6, 0.6, 0.6]], "g-1": [] }
     },
     {
       "box": [333.2, -3519, -1.5, 4.4, 3.2, 2.2, 2.6],
@@ -79,8 +88,8 @@
   ],
   "garden": {
     "trees": [
-      ["fruit", 319, -3533, 4],
-      ["fruit", 316, -3539, 4],
+      ["fruit", 318.6, -3538, 4],
+      ["spruce", 316.4, -3532.4, 6.5],
       ["broadleaf", 341, -3531, 7],
       ["broadleaf", 344, -3525, 7]
     ]
