@@ -1,0 +1,69 @@
+{
+  "id": "AASGAARDSTRAND-007",
+  "title": "Hvitt hus ved Smalgangen",
+  "facts": ["Hvitt toetasjes hus med gavlen mot rådhusplassen og hage mot Smalgangen"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002628, 002655)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115472)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Hvem som bodde her", "Veggene mot nord og vest"],
+  "basis": "photo",
+  "address": "N C Nielsens gate 3B",
+  "property": "113/19",
+  "buildings": [
+    {
+      "box": [420.8, -3788.4, 0.26, 12.9, 9.7, 5.4, 9.7],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#a1624a",
+      "isOld": true,
+      "base": 10.2,
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[-1, 0.3, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": 2.6,
+            "to": 4.9,
+            "out": 1.2,
+            "high": 3.6,
+            "low": 3.1,
+            "roof": "lean",
+            "open": true
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.14, 1.9, 1.05, 1.4],
+          ["T", 0.43, 1.9, 1.05, 1.4],
+          ["T", 0.14, 4.0, 1.05, 1.2],
+          ["T", 0.43, 4.0, 1.05, 1.2],
+          ["T", 0.76, 4.0, 1.05, 1.2],
+          ["D", 0.76, 0.6]
+        ],
+        "l-1": [
+          ["T", 0.2, 1.9, 1.05, 1.4],
+          ["T", 0.5, 1.9, 1.05, 1.4],
+          ["T", 0.8, 1.9, 1.05, 1.4],
+          ["T", 0.2, 4, 1.05, 1.2],
+          ["T", 0.5, 4, 1.05, 1.2],
+          ["T", 0.8, 4, 1.05, 1.2]
+        ],
+        "g1": [
+          ["T", 0.17, 1.9, 1.1, 1.6],
+          ["T", 0.49, 1.9, 1.1, 1.6],
+          ["T", 0.76, 1.9, 1.1, 1.6],
+          ["T", 0.17, 4.5, 1.1, 1.15],
+          ["T", 0.49, 4.5, 1.1, 1.15],
+          ["T", 0.76, 4.5, 1.1, 1.15],
+          ["F", 0.5, 6.8, 0.6, 1.1]
+        ]
+      }
+    }
+  ],
+  "garden": { "fences": [[[[405, -3798.6], [414, -3796.4], [427, -3793.9]], "boards", 1.2]] }
+}
