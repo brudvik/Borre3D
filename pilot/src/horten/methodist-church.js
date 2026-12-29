@@ -7,6 +7,7 @@ import { wallBox, whitePaint } from '../core/building-parts.js';
 import { paint } from '../core/materials.js';
 import { drawTownWindow, drawingBoard } from '../houses/front-board.js';
 import { startHouse } from './drawn-house.js';
+import { STONE } from '../shading/masonry.js';
 
 /** Red brick. */
 const CHURCH_BRICK = paint('#8c4636', { kind: 6, side: 2 });
@@ -24,7 +25,7 @@ export function buildMethodistChurch() {
   const board = drawingBoard(house, 'g1');
   const { box } = board;
   wallBox(build, CHURCH_BRICK, -a, a, -b, b, eaves);
-  build.box(length + 0.1, deep + 0.4, width + 0.1, paint('#8b8880', { kind: 4 }), 0, -deep, 0);
+  build.box(length + 0.1, deep + 0.4, width + 0.1, paint('#8b8880', { kind: STONE.hewn }), 0, -deep, 0);
   build.gableRoof(roofMat, -a, a - 0.5, 0, b, eaves, ridge, 0.25, 0);
   build.face(CHURCH_BRICK, [-a, eaves, -b], [-a, eaves, b], [-a, ridge, 0]);
   // the stepped gable towards the street
@@ -48,7 +49,15 @@ export function buildMethodistChurch() {
   for (const s of [-1, 1]) box(b + s * b - 0.3, b + s * b + 0.3, 0.2, eaves - 0.3, 0.3, whitePaint, 0.02);
   // door with a hood, and the windows
   for (let i = 0; i < 2; i++)
-    box(b - 1.3, b + 1.3, -0.4, 0.3 - i * 0.18, 0.5, paint('#8f8c86', { kind: 4 }), 0.25 + i * 0.4);
+    box(
+      b - 1.3,
+      b + 1.3,
+      -0.4,
+      0.3 - i * 0.18,
+      0.5,
+      paint('#8f8c86', { kind: STONE.granite }),
+      0.25 + i * 0.4,
+    );
   box(b - 0.95, b + 0.95, 0.3, 3.2, 0.14, whitePaint, 0.05);
   box(b - 0.72, b + 0.72, 0.3, 2.8, 0.1, paint('#a5652f', { kind: 1 }), 0.1);
   build.face(

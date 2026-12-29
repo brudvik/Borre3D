@@ -13,6 +13,7 @@ import { groundHeight } from '../core/terrain.js';
 import { sharedTile } from '../houses/house-types.js';
 import { isBuilt } from '../houses/town-records.js';
 import { headlights } from '../outdoors/car-model.js';
+import { STONE } from '../shading/masonry.js';
 
 /** How high the pavement is above the street, in metres. */
 const KERB = 0.11;
@@ -24,7 +25,7 @@ const WIDEST = 6.5;
 const PAVEMENT_SLABS = [paint('#8d8981', { kind: 5 }), paint('#86827a', { kind: 5 })];
 
 /** Granite along the edge. */
-const KERB_STONE = paint('#a19e96', { kind: 4 });
+const KERB_STONE = paint('#a19e96', { kind: STONE.granite });
 
 /** The crossing: where it is, and the direction of the street in radians. */
 const ZEBRA = { at: [1649.5, 3735.4], angle: 0.849, stripes: 8 };

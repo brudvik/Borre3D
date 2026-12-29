@@ -6,6 +6,7 @@ import { paint, standardMaterial } from '../core/materials.js';
 import { createRandom } from '../core/random.js';
 import { scene } from '../core/stage.js';
 import { parkDummy, parkTint } from './park-helpers.js';
+import { STONE } from '../shading/masonry.js';
 
 /** Metres between the middles of the groups that are drawn, or left out, together. */
 const STONE_GROUP = 50;
@@ -70,7 +71,7 @@ function tintStone() {
  */
 export function layStones(stones, kind) {
   const shape = stoneShape(kind),
-    material = standardMaterial({ color: '#ffffff', kind: 4 }),
+    material = standardMaterial({ color: '#ffffff', kind: STONE.granite }),
     groups = new Map();
   for (const stone of stones) {
     const key = Math.round(stone[0] / STONE_GROUP) + ',' + Math.round(stone[1] / STONE_GROUP);

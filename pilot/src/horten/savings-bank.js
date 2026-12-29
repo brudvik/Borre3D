@@ -8,6 +8,7 @@ import { addHippedRoof } from '../houses/roofs.js';
 import { addStreetFront } from '../houses/street-front.js';
 import { DOOR_GLASS, hangShopSign } from '../houses/street-shops.js';
 import { startHouse } from './drawn-house.js';
+import { STONE } from '../shading/masonry.js';
 
 /** How much of the corner is cut, in metres along both walls. */
 const CUT = 3;
@@ -19,7 +20,7 @@ export function buildSavingsBank() {
   const house = startHouse('HORTEN-049');
   const { build, length, width, eaves, ridge, wallMat, deep } = house;
   const [a, b] = [length / 2, width / 2];
-  const stone = paint('#8f8c86', { kind: 4 });
+  const stone = paint('#8f8c86', { kind: STONE.hewn });
   const outline = [
     [-a + CUT, -b],
     [a, -b],

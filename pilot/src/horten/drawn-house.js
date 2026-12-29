@@ -6,6 +6,7 @@ import { wallBox, whitePaint } from '../core/building-parts.js';
 import { paint } from '../core/materials.js';
 import { sharedTile } from '../houses/house-types.js';
 import { TOWN } from '../houses/town-records.js';
+import { STONE } from '../shading/masonry.js';
 
 /**
  * Starts a hand-drawn house: the builder and the measures from its file, in the form that the street fronts use.
@@ -39,7 +40,7 @@ export function startHouse(id, index = 0) {
 export function boxHouse({ build, length, width, eaves, deep, wallMat, roofMat }, coping) {
   const [a, b] = [length / 2, width / 2];
   wallBox(build, wallMat, -a, a, -b, b, eaves);
-  build.box(length + 0.08, deep + 0.12, width + 0.08, paint('#8b8880', { kind: 4 }), 0, -deep, 0);
+  build.box(length + 0.08, deep + 0.12, width + 0.08, paint('#8b8880', { kind: STONE.hewn }), 0, -deep, 0);
   build.box(length - 0.1, 0.1, width - 0.1, roofMat, 0, eaves - 0.35, 0);
   for (const s of [-1, 1]) {
     build.box(length + 0.2, 0.12, 0.35, coping, 0, eaves, s * (b - 0.08));

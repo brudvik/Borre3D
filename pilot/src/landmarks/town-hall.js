@@ -10,6 +10,7 @@ import { clearGlass } from '../core/clear-glass.js';
 import { GLASS_OPTIONS } from '../shading/glass.js';
 import { openTownHall } from '../indoors/town-hall-rooms.js';
 import { buildStartMemorial } from './start-memorial.js';
+import { STONE } from '../shading/masonry.js';
 
 /** Half the length and half the width of the house. */
 const HALF = [16.75, 7.25];
@@ -146,7 +147,7 @@ export function buildTownHall() {
     br = paint('#3d2f28'),
     basementMat = paint('#5d5c59', { kind: 4 }),
     roofMat = paint('#3d434b', { kind: 3, side: 2 }),
-    concrete = paint('#a5a39b', { kind: 4 }),
+    concrete = paint('#a5a39b', { kind: STONE.concrete }),
     whiteMat = paint('#e9e7df');
   const pl = canvasTexture(256, 256, (c, w) => {
     c.fillStyle = '#e6e3d8';

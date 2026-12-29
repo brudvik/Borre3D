@@ -13,12 +13,13 @@ import { addFloor } from '../core/storeys.js';
 import { groundHeight } from '../core/terrain.js';
 import { layWalkway, moorSteinbryggaBoats } from './pier-boats.js';
 import { scatterStones } from './park-helpers.js';
+import { STONE } from '../shading/masonry.js';
 
 /** Concrete on the outer arm, the quay and the old pier, worn by the sea. */
-const MOLE_TOP = paint('#8f897b', { kind: 5 });
+const MOLE_TOP = paint('#8f897b', { kind: STONE.concrete });
 
 /** Its sides, darker because they are wet. */
-const MOLE_SIDE = paint('#6f6a60', { kind: 5 });
+const MOLE_SIDE = paint('#6f6a60', { kind: STONE.concrete });
 
 /** Bottom of everything that stands in the sea. */
 const MOLE_FOOT = -2;

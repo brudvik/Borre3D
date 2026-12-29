@@ -8,6 +8,7 @@ import { addBox, addMesh, obstacles } from '../core/meshes.js';
 import { random, randomBetween } from '../core/random.js';
 import { scene } from '../core/stage.js';
 import { groundHeight } from '../core/terrain.js';
+import { STONE } from '../shading/masonry.js';
 
 /**
  * Sam Eyde's mausoleum: shape from Widerøe 32479 (1951) and 128832 (1959), stone, door and dome
@@ -28,9 +29,9 @@ export function buildMausoleum() {
     H = 3.45,
     iron = paint('#1d2020'),
     copper = paint('#6f7f78', { side: 2 }),
-    ledge = paint('#c4c4bf', { kind: 4 }),
+    ledge = paint('#c4c4bf', { kind: STONE.granite }),
     darkMat = paint('#15171a'),
-    frameStone = paint('#a9aaa7', { kind: 4 });
+    frameStone = paint('#a9aaa7', { kind: STONE.granite });
   const mat = canvasTexture(512, 512, (c, w) => {
     c.fillStyle = '#949798';
     c.fillRect(0, 0, w, w);

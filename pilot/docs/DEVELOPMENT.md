@@ -83,6 +83,7 @@ When a rule is broken, split or document the code. Do not raise the limits.
 - **Water** gets its waves and its surf from `shading/waves.js`, meets the land in `shading/shore-ground.js`, and mirrors what is in the frame with `shading/mirror.js`.
 - **Weather** is a set of numbers in `weather/conditions.js` that light, sky, fog, clouds and wet ground read.
 - **Photographed surfaces** are layers of one texture (`shading/photo-surface.js`), and tint the colours of the houses.
+- **Stone and concrete** get stones, joints, moss, lichen and weed from `shading/masonry.js`. Choose a `kind` from `STONE`.
 - **Houses with rooms** (the stations and the town hall) are drawn by `indoors/`. `core/storeys.js` knows the floors, and
   `visitor/passenger.js` carries those who ride the train or the bus.
 - **Windows** show an imagined room that the shader works out (`shading/glass.js`). It has no geometry.

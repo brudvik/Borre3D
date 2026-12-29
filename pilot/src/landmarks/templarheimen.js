@@ -18,6 +18,7 @@ import { createRandom } from '../core/random.js';
 import { groundHeight } from '../core/terrain.js';
 import { layTurf } from '../park/turf-roof.js';
 import { addFarmDoor } from './farm-parts.js';
+import { STONE } from '../shading/masonry.js';
 
 /** Middle of the house in metres, and its direction. X runs east-north-east in the house, and Z south. */
 const LODGE = [-477.05, -9.95, 0.206];
@@ -41,7 +42,9 @@ const TARRED_BOARDS = paint('#30261f', { kind: 1, side: 2 });
 const LODGE_WHITE = paint('#eeece4');
 
 /** Stones in the foundation. */
-const FIELD_STONES = ['#8d8a83', '#7b7973', '#9c9588'].map((colour) => paint(colour, { kind: 4 }));
+const FIELD_STONES = ['#8d8a83', '#7b7973', '#9c9588'].map((colour) =>
+  paint(colour, { kind: STONE.granite }),
+);
 
 /** Mortar of the foundation and the chimney. */
 const LODGE_MORTAR = paint('#7f7a70', { kind: 5 });

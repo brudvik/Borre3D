@@ -63,7 +63,8 @@ const LOOKUP_GLSL = HAS_LAYERS
 
 /**
  * `photoSurface` gives the tilt of a wall or a roof, and changes its colour and roughness. The kinds are boards (1),
- * cladding (2), roof tiles (3), stone (4), plaster (5) and brick (6). `barkSurface` does the same for stems.
+ * cladding (2), roof tiles (3), stone (4), plaster (5) and brick (6). From 7 on they are in `masonry.js`.
+ * `barkSurface` does the same for stems.
  */
 export const PHOTO_GLSL = `
   ${LOOKUP_GLSL}
@@ -89,13 +90,13 @@ export const PHOTO_GLSL = `
       return (across * (grain.g - .5) + along * (grain.b - .5)) * .9
         + (along * (flakes.g - .5) + across * (flakes.b - .5)) * .55 * smoothstep(.52, .8, place);
     }
-    float layer = k < 3.5 ? 2. : k < 4.5 ? 4. : k < 5.5 ? 5. : 3.;
-    float size = k < 3.5 ? 3.9 : k < 4.5 ? 1.6 : k < 5.5 ? 1.7 : 1.;
-    float contrast = k < 3.5 ? .9 : k < 4.5 ? .8 : k < 5.5 ? .45 : 1.;
+    float layer = k < 3.5 ? 2. : k < 4.5 ? 4. : k < 5.5 ? 5. : k < 6.5 ? 3. : 4.;
+    float size = k < 3.5 ? 3.9 : k < 4.5 ? 1.6 : k < 5.5 ? 1.7 : k < 6.5 ? 1. : 1.6;
+    float contrast = k < 3.5 ? .9 : k < 4.5 ? .8 : k < 5.5 ? .45 : k < 6.5 ? 1. : .7;
     vec3 s = photo(layer, q / size);
     c *= 1. + (2. * s.r - 1.) * contrast;
     // light mortar between the bricks
-    if (k > 5.5) c = mix(c, vec3(.30, .28, .25), smoothstep(.72, .95, s.r) * .6);
+    if (k > 5.5 && k < 6.5) c = mix(c, vec3(.30, .28, .25), smoothstep(.72, .95, s.r) * .6);
     rough *= mix(1.06, .9, s.r);
     return (T * (s.g - .5) + B * (s.b - .5)) * (k < 3.5 ? 2.1 : 1.6);
   }

@@ -5,8 +5,7 @@
  * All of it follows Widerøe 002601 (1960, in colour) and 104620 and 104630 (17 September 1956). Places were measured in
  * the photos and in the aerial photo of 18 May 1964. The masts are drawn after Widerøe 012538 and 012543
  * (10 July 1948), and such masts are also in the film of the scout camp that summer.
- * The houses themselves are in data/borre, BORRE-188 and BORRE-266 to BORRE-270, and the market garden is BORRE-271 to
- * BORRE-275.
+ * The houses are in data/borre, BORRE-188 and BORRE-266 to BORRE-270, and the market garden is BORRE-271 to BORRE-275.
  */
 import { createBuilder } from '../core/builder.js';
 import { foundationStone, whitePaint } from '../core/building-parts.js';
@@ -17,6 +16,7 @@ import { scene } from '../core/stage.js';
 import { groundHeight } from '../core/terrain.js';
 import { TOWN } from '../houses/town-records.js';
 import { farmBuilder } from './farm-parts.js';
+import { STONE } from '../shading/masonry.js';
 
 /** The pillars of the gate, from south to north. The avenue goes between the two in the middle. */
 const GATE_PILLARS = [
@@ -70,7 +70,7 @@ const INSULATOR = paint('#4a3a33');
 const TVETEN_DOOR = paint('#5a3426', { kind: 1 });
 
 /** Light, rough stone in the pillars of the gate. */
-const PILLAR_STONE = paint('#b5ada0', { kind: 4 });
+const PILLAR_STONE = paint('#b5ada0', { kind: STONE.granite });
 
 /**
  * A fence of iron bars between two points, on the wall or the ground below it.

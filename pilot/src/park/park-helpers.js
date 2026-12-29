@@ -5,6 +5,7 @@ import { TAU } from '../core/helpers.js';
 import { linearColour, standardMaterial } from '../core/materials.js';
 import { random, randomBetween } from '../core/random.js';
 import { scene } from '../core/stage.js';
+import { STONE } from '../shading/masonry.js';
 
 /** Helper object for instance matrices. */
 export const parkDummy = new THREE.Object3D();
@@ -22,7 +23,7 @@ export const parkTint = new THREE.Color();
 export function scatterStones(stones, colour, flatShading = true) {
   const instances = new THREE.InstancedMesh(
     new THREE.DodecahedronGeometry(0.5, 0),
-    standardMaterial({ color: linearColour(colour), flatShading: flatShading, kind: 4 }),
+    standardMaterial({ color: linearColour(colour), flatShading: flatShading, kind: STONE.granite }),
     stones.length,
   );
   stones.forEach(([x, y, z, a, b, c, r], i) => {

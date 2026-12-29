@@ -4,6 +4,7 @@
 import { SCENE } from './helpers.js';
 import { canvasTexture, paint } from './materials.js';
 import { addMesh } from './meshes.js';
+import { STONE } from '../shading/masonry.js';
 
 /**
  * Texture of a sign with one line of text.
@@ -69,7 +70,7 @@ export function specialBox(name) {
 export const whitePaint = paint('#f1efe6');
 
 /** Grey stone for foundations. */
-export const foundationStone = paint('#8b8880', { kind: 4 });
+export const foundationStone = paint('#8b8880', { kind: STONE.hewn });
 
 /** Brick for chimneys. */
 export const chimneyBrick = paint('#86503f', { kind: 6 });
@@ -123,7 +124,7 @@ export function chimney(build, X, Z, y, height, size = 0.6, material = chimneyBr
 }
 
 /** Grey stone for plinths in the park. */
-export const plinthStone = paint('#8b8880', { kind: 4 });
+export const plinthStone = paint('#8b8880', { kind: STONE.hewn });
 
 /**
  * First box of a house in the register.

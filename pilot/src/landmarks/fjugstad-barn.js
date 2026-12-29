@@ -17,6 +17,7 @@ import {
   farmBuilder,
   outhousePanes,
 } from './farm-parts.js';
+import { STONE } from '../shading/masonry.js';
 
 /** Middle of each building in metres, and its direction in radians. In the barn X runs south and Z west. */
 const FJUGSTAD_YARD = { barn: [-797.2, -2064, -1.624], storehouse: [-857.5, -2054.5, -0.08] };
@@ -82,7 +83,7 @@ function addBarnBridge(build, wall) {
   );
   for (const e of [-1, 1]) {
     const X = at + e * half;
-    const stone = paint('#8b8880', { kind: 4, side: 2 });
+    const stone = paint('#8b8880', { kind: STONE.rubble, side: 2 });
     build.face(stone, [X, -1.5, near], [X, -1.5, foot], [X, 0, foot], [X, floor, near]);
     for (const b of [wall + 0.4, near]) build.box(0.09, 1, 0.09, whitePaint, X, floor, b);
     build.box(0.08, 0.09, 3, whitePaint, X, floor + 0.95, wall + 1.6);

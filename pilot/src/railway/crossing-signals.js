@@ -11,6 +11,7 @@ import { linearColour, paint, standardMaterial } from '../core/materials.js';
 import { obstacles } from '../core/meshes.js';
 import { groundHeight } from '../core/terrain.js';
 import { lampIsLit } from './crossing-lamps.js';
+import { STONE } from '../shading/masonry.js';
 
 /** How strongly a lit lamp shines. */
 const LAMP_STRENGTH = 2.2;
@@ -33,7 +34,7 @@ export function buildCrossingSignals(places) {
   const steel = paint('#8f908c', { metalness: 0.6, roughness: 0.35 });
   for (const [x, y, angle] of places) {
     const build = createBuilder(x, y, groundHeight(x, y), angle);
-    build.box(0.5, 0.3, 0.5, paint('#9c9a92', { kind: 4 }), 0, -0.2, 0);
+    build.box(0.5, 0.3, 0.5, paint('#9c9a92', { kind: STONE.concrete }), 0, -0.2, 0);
     build.box(0.1, 3.3, 0.1, post, 0, 0, 0);
     build.box(0.5, 0.95, 0.03, edge, 0, 1.75, 0.07);
     build.box(0.42, 0.87, 0.05, dark, 0, 1.79, 0.08);

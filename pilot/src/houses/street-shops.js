@@ -5,9 +5,10 @@ import { signTexture } from '../core/building-parts.js';
 import { paint, standardMaterial } from '../core/materials.js';
 import { drawTownWindow } from './front-board.js';
 import { shopGlass } from './shop-display.js';
+import { STONE } from '../shading/masonry.js';
 
 /** Granite in the steps and the lowest course. */
-export const STEP_STONE = paint('#8f8c86', { kind: 4 });
+export const STEP_STONE = paint('#8f8c86', { kind: STONE.granite });
 
 /** Dark varnished doors. */
 const SHOP_DOOR = paint('#3c2a20', { kind: 1 });

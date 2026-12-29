@@ -7,6 +7,7 @@ import { addBox, obstacles, sharedDummy, walkAlong } from '../core/meshes.js';
 import { random, randomBetween } from '../core/random.js';
 import { scene } from '../core/stage.js';
 import { groundHeight } from '../core/terrain.js';
+import { STONE } from '../shading/masonry.js';
 
 /** Paint on picket fences. The turquoise one stood around Granly skole. */
 const PICKETS = { yellow: '#c39a5c', white: '#e8e6de', turquoise: '#6fa3ae' };
@@ -74,7 +75,7 @@ export function buildStoneWalls() {
   );
   const instances = new THREE.InstancedMesh(
       new THREE.DodecahedronGeometry(0.25, 0),
-      standardMaterial({ color: linearColour('#8f8e87'), flatShading: true, kind: 4 }),
+      standardMaterial({ color: linearColour('#8f8e87'), flatShading: true, kind: STONE.granite }),
       st.length,
     ),
     tint = new THREE.Color();

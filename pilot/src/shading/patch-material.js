@@ -9,6 +9,7 @@ import {
   GLASS_LIGHT_GLSL,
   GLASS_NORMAL_GLSL,
 } from './glass.js';
+import { MASONRY_GLSL } from './masonry.js';
 import { PHOTO_GLSL } from './photo-surface.js';
 import { sharedUniforms } from './uniforms.js';
 import { SURF_GLSL, WATER_GLSL, WAVE_GLSL } from './waves.js';
@@ -106,7 +107,7 @@ export function patchMaterial(material, options = {}) {
   ${WET_GLSL}
   ${RELIEF_GLSL}
   ${hasPhoto ? PHOTO_GLSL : ''}
-  ${options.kind || options.baked ? WEATHERING_GLSL : ''}
+  ${options.kind || options.baked ? WEATHERING_GLSL + MASONRY_GLSL : ''}
   ${options.detailed ? PEBBLE_GLSL : ''}
   ${options.translucent ? 'uniform vec3 uCamera;' : ''}
   ${options.water ? WAVE_GLSL + SURF_GLSL : ''}
@@ -161,7 +162,9 @@ export function patchMaterial(material, options = {}) {
   float kindOf = ${options.baked ? 'vBaked.x' : options.kind.toFixed(1)};
   vec3 ti = relief(kindOf, vWorld, nw, kd2, mk);
   ti = ti * 1.3 + 1.45 * photoSurface(kindOf, diffuseColor.rgb, roughnessFactor, vWorld, nw, vHeight, kd2);
+  ti += masonry(kindOf, diffuseColor.rgb, roughnessFactor, vWorld, nw, kd2);
   diffuseColor.rgb = weather(kindOf, diffuseColor.rgb, vWorld, nw, vHeight, kd2);
+  shoreline(kindOf, diffuseColor.rgb, roughnessFactor, vWorld, nw, kd2);
   wetWall(diffuseColor.rgb, roughnessFactor, nw);
 `
     }

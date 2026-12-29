@@ -6,6 +6,7 @@
 import { createBuilder } from '../core/builder.js';
 import { foundationStone, gables, specialBox, wallBox } from '../core/building-parts.js';
 import { paint } from '../core/materials.js';
+import { STONE } from '../shading/masonry.js';
 
 /** Height of the brick ground floor, in metres. */
 const BRICK_TOP = 2.75;
@@ -196,7 +197,7 @@ function raiseRoof({ build, Z, eaves, ridge, red, roofMat, white }, [from, to, t
 function addRamp({ build, Z, white, green, dark }) {
   const { X, half, top, length } = RAMP,
     deck = paint('#857c6c', { kind: 1, side: 2 }),
-    stone = paint('#908b81', { kind: 4, side: 2 }),
+    stone = paint('#908b81', { kind: STONE.rubble, side: 2 }),
     far = Z + length;
   build.box(3.6, 4.1, 0.08, dark, X, top, Z + 0.05);
   for (const e of [-1, 1]) {

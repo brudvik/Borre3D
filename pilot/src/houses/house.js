@@ -2,7 +2,7 @@
  * @file One ordinary house: walls, trim, and calls for roof, windows, wings, annexes and chimneys.
  */
 import { createBuilder } from '../core/builder.js';
-import { paint } from '../core/materials.js';
+import { linearColour, paint } from '../core/materials.js';
 import { addAnnex, addChimneys } from './annexes.js';
 import { addGableHood, addRidgeBelfry } from './belfries.js';
 import { addDormer } from './dormers.js';
@@ -15,6 +15,7 @@ import { addStreetFront } from './street-front.js';
 import { addFeature } from './wall-features.js';
 import { heightAt } from './wall-geometry.js';
 import { addRaisedPart, addWing, openingsInEaves } from './wings.js';
+import { STONE } from '../shading/masonry.js';
 
 /** Wings, annexes, chimneys and colours read from photos, by house name. */
 const PARTS = DATA['house-parts'];
@@ -88,8 +89,8 @@ function describe(record, parts, drawn) {
     plinthMat:
       isOutbuilding && parts.deep && !parts.plinthColour
         ? wallMat
-        : paint(parts.plinthColour ?? (isOld ? '#8b8880' : '#a3a098'), { kind: 4 }),
-    stoneMat: paint('#98958c', { kind: 4 }),
+        : paint(parts.plinthColour ?? (isOld ? '#8b8880' : '#a3a098'), { kind: plinthKind(parts, isOld) }),
+    stoneMat: paint('#98958c', { kind: STONE.granite }),
     darkMat: paint('#24262a'),
     gutterMat: paint('#5b534b'),
     trim,
@@ -97,6 +98,19 @@ function describe(record, parts, drawn) {
     frameMat,
     doorColours: ['#6b3a2c', '#4a5a4c', '#7a5232', '#3f5468', '#8a6a3c'],
   };
+}
+
+/**
+ * What a foundation is made of: old houses stand on hewn stone and newer ones on concrete. Light and painted ones are
+ * plastered.
+ *
+ * @param {Object} parts - from the file of the house
+ * @param {boolean} isOld - built before the war
+ */
+function plinthKind({ plinthColour }, isOld) {
+  const { r, g, b } = linearColour(plinthColour ?? '#8b8880');
+  if (g > 0.45 || Math.abs(r - b) > 0.15) return 5;
+  return isOld ? STONE.hewn : STONE.concrete;
 }
 
 /**

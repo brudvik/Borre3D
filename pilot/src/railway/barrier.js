@@ -8,6 +8,7 @@ import { canvasTexture, linearColour, paint, standardMaterial } from '../core/ma
 import { obstacles } from '../core/meshes.js';
 import { scene } from '../core/stage.js';
 import { groundHeight } from '../core/terrain.js';
+import { STONE } from '../shading/masonry.js';
 
 /** Angle of an open barrier in radians. */
 const OPEN_ANGLE = 1.4;
@@ -67,7 +68,7 @@ export function buildBarrier(foot, tip) {
   const dark = paint('#3b3d3e', { metalness: 0.4, roughness: 0.5 });
 
   const build = createBuilder(x, y, z, angle);
-  build.box(0.62, 0.42, 0.62, paint('#9c9a92', { kind: 4 }), 0, -0.3, 0);
+  build.box(0.62, 0.42, 0.62, paint('#9c9a92', { kind: STONE.concrete }), 0, -0.3, 0);
   build.box(0.32, pivot - z - 0.02, 0.26, white, 0, 0.1, 0);
   build.box(0.38, 0.04, 0.32, dark, 0, pivot - z + 0.08, 0);
   build.box(0.012, 0.5, 0.18, dark, -0.165, 0.42, 0);

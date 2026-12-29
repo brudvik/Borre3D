@@ -27,15 +27,16 @@ import {
   TARRED_POST,
   UPRIGHT,
 } from './harbour-quay.js';
+import { STONE } from '../shading/masonry.js';
 
 /** Concrete on top of the piers. */
-const PIER_TOP = paint('#928b7d', { kind: 5 });
+const PIER_TOP = paint('#928b7d', { kind: STONE.concrete });
 
 /** The sides of the piers, stained by the sea. */
-const PIER_SIDE = paint('#8f897d', { kind: 5 });
+const PIER_SIDE = paint('#8f897d', { kind: STONE.concrete });
 
 /** Blocks of granite in the sides. */
-const PIER_BLOCKS = paint('#a39a89', { kind: 4 });
+const PIER_BLOCKS = paint('#a39a89', { kind: STONE.granite });
 
 /** The northern pier: middle line, width and height in metres. */
 const NORTH_PIER = {

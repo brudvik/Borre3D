@@ -12,6 +12,7 @@ import { walkAlong } from '../core/meshes.js';
 import { createRandom } from '../core/random.js';
 import { addFloor } from '../core/storeys.js';
 import { timber } from './timber.js';
+import { STONE } from '../shading/masonry.js';
 
 /** Bottom of everything that stands in the sea. */
 export const SEABED = -2.5;
@@ -38,7 +39,7 @@ export const TARRED_POST = timber('#3d332d', true);
 const PALE_WOOD = timber('#a59a88', true);
 
 /** Slabs of granite along the edge. */
-const QUAY_SLABS = ['#958d80', '#887f74', '#a0978a'].map((colour) => paint(colour, { kind: 4 }));
+const QUAY_SLABS = ['#958d80', '#887f74', '#a0978a'].map((colour) => paint(colour, { kind: STONE.granite }));
 
 /** Gravel on the quay. */
 const QUAY_GRAVEL = paint('#a0957f', { kind: 4 });

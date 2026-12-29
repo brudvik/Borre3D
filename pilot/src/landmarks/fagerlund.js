@@ -20,6 +20,7 @@ import {
   farmBuilder,
   outhousePanes,
 } from './farm-parts.js';
+import { STONE } from '../shading/masonry.js';
 
 /** Middle of each building in metres, and its direction in radians. X runs south, and Z west; along the wing, X
  * runs east and Z south. */
@@ -60,7 +61,7 @@ const BARN_TILES = paint('#7c5548', { kind: 3, side: 2 });
 const PALE_CHIMNEY = paint('#b5aea2', { kind: 5 });
 
 /** Granite of the gate posts. */
-const GATE_GRANITE = paint('#a09c93', { kind: 4 });
+const GATE_GRANITE = paint('#a09c93', { kind: STONE.granite });
 
 /** Windows with dark frames, as on both houses. */
 const DARK_FRAMES = { trim: paint('#43352c'), bars: paint('#d8d3c6'), crossBars: 1 };

@@ -6,6 +6,7 @@ import { addMesh, obstacles } from '../core/meshes.js';
 import { random, randomBetween } from '../core/random.js';
 import { scene } from '../core/stage.js';
 import { groundHeight } from '../core/terrain.js';
+import { STONE } from '../shading/masonry.js';
 
 /**
  * The memorial to the fallen (unveiled 17 May 1948): outline and motif from a photo of 2015, height
@@ -109,7 +110,7 @@ export function buildWarMemorial() {
     c.fillText('1940 · 1945', ...u(738, 733), 240);
   });
   const front = standardMaterial({ map: map }),
-    side = paint('#96907f', { kind: 4 }),
+    side = paint('#96907f', { kind: STONE.granite }),
     geometry = new THREE.ExtrudeGeometry(sh, {
       depth: 0.3,
       bevelEnabled: true,

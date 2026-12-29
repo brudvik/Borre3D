@@ -10,12 +10,13 @@ import { addFloor } from '../core/storeys.js';
 import { QUAY_HEIGHT, besideBerth } from './berths.js';
 import { QUAY_SIDE, bendPipe } from './quay-parts.js';
 import { CAR_RAMP, rampHeight } from './ramp-shape.js';
+import { STONE } from '../shading/masonry.js';
 
 /** The slab, worn smooth by wheels. */
-const APRON = paint('#7a756c', { kind: 5 });
+const APRON = paint('#7a756c', { kind: STONE.concrete });
 
 /** Newer and lighter concrete in the kerb, the steps and the walls beside them. */
-const CAST_WHITE = paint('#98928a', { kind: 5 });
+const CAST_WHITE = paint('#98928a', { kind: STONE.concrete });
 
 /** Dark joints between the cast fields. */
 const CAST_JOINT = paint('#4c4842', { roughness: 1 });

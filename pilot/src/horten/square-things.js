@@ -10,9 +10,10 @@ import { createRandom } from '../core/random.js';
 import { addHippedRoof } from '../houses/roofs.js';
 import { shopGlass } from '../houses/shop-display.js';
 import { startHouse } from './drawn-house.js';
+import { STONE } from '../shading/masonry.js';
 
 /** Granite. */
-const GRANITE = paint('#8f8c86', { kind: 4 });
+const GRANITE = paint('#8f8c86', { kind: STONE.granite });
 
 /** Bronze that has darkened. */
 const BRONZE = paint('#3f4438', { metalness: 0.45, roughness: 0.55 });

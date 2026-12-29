@@ -6,12 +6,13 @@ import { paint } from '../core/materials.js';
 import { obstacles, walkAlong } from '../core/meshes.js';
 import { addFloor } from '../core/storeys.js';
 import { QUAY_HEIGHT } from './berths.js';
+import { STONE } from '../shading/masonry.js';
 
 /** Concrete, worn on top and stained by the sea on the sides. */
-export const QUAY_TOP = paint('#7f7a71', { kind: 5 });
+export const QUAY_TOP = paint('#7f7a71', { kind: STONE.concrete });
 
 /** The sides of the quays. */
-export const QUAY_SIDE = paint('#857f74', { kind: 5 });
+export const QUAY_SIDE = paint('#857f74', { kind: STONE.concrete });
 
 /** Timber dark with tar. */
 export const TARRED_TIMBER = paint('#3a312b', { kind: 1 });
