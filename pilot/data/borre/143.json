@@ -1,0 +1,33 @@
+{
+  "id": "BORRE-143",
+  "title": "Stabburet på Gannestad",
+  "facts": [
+    "Lite stabbur med spisst tak og hvite vindskier, midt i tunet mellom låven og den lange røde bygningen"
+  ],
+  "sources": [
+    "Widerøes skråfoto sett fra nordvest (Facebook-bildet fb_borre_084)",
+    "Loddrett flyfoto fra 1954 (norgeibilder.no)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Bilder fra bakken", "Når det ble bygd"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [-387.4, -101.4, -0.3142, 6.2, 5.4, 3.2, 6.2],
+      "shape": "gable",
+      "wall": "ochre",
+      "roof": "grey",
+      "isOutbuilding": true,
+      "parts": {
+        "boarded": true,
+        "plinth": 0.3
+      },
+      "walls": {
+        "l1": [["D", 0.5, 0.3]],
+        "l-1": [],
+        "g1": [["K", 0.5, 3.9, 0.6, 0.6]],
+        "g-1": [["K", 0.5, 3.9, 0.6, 0.6]]
+      }
+    }
+  ]
+}
