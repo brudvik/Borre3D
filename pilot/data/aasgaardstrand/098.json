@@ -4,6 +4,7 @@
   "facts": ["Lite, hvitt hus på høy grunnmur mellom Edvard Munchs gate og Bugges gate"],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002667)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115456)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115471, 115595)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
@@ -22,7 +23,7 @@
       "parts": {
         "plinth": 1.1,
         "plinthColour": "#8d8a84",
-        "chimneys": [[0, 0, "brick"]],
+        "chimneys": [[0, 0, "zinc"]],
         "annexes": [
           {
             "face": "l",
@@ -56,13 +57,13 @@
       "walls": { "l-1": [["D", 0.3, 0.05]] }
     },
     {
-      "box": [360, -3618, -1.35, 5.2, 4, 2.2, 3],
-      "shape": "gable",
+      "box": [356.6, -3618.8, -1.4, 5.4, 3.4, 2.2, 2.4],
+      "shape": "flat",
       "wall": "white",
-      "roof": "#7e736d",
+      "roof": "#8d7069",
       "isOutbuilding": true,
       "parts": { "plinth": 0.1 },
-      "walls": { "l-1": [["F", 0.5, 1, 0.9, 0.7]] }
+      "walls": { "l-1": [["F", 0.6, 1, 0.9, 0.7]], "l1": [], "g1": [], "g-1": [] }
     }
   ],
   "garden": { "trees": [["fruit", 352, -3625, 3.5], ["fruit", 347, -3614, 3.5], ["broadleaf", 354.5, -3616, 5]] }

@@ -1,9 +1,13 @@
 {
   "id": "AASGAARDSTRAND-097",
   "title": "Rødt hus med glassveranda",
-  "facts": ["Rødt trehus med hvite lister og glassveranda mot fjorden, øverst i Bugges gate"],
+  "facts": [
+    "Rødt trehus med hvite lister og glassveranda mot fjorden, øverst i Bugges gate",
+    "I 1963 hadde både huset og det lille uthuset i hagen fått oransje tegltak"
+  ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002667, 002627)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115455, 115456)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115595)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
@@ -18,7 +22,7 @@
       "box": [339.3, -3594.8, -1.3, 9.8, 8.4, 3.6, 7.2],
       "shape": "gable",
       "wall": "#7a2230",
-      "roof": "#764b35",
+      "roof": "#955a32",
       "isOld": true,
       "base": 18.4,
       "parts": {
@@ -29,33 +33,44 @@
           {
             "face": "l",
             "back": true,
-            "from": -0.3,
-            "to": 3.6,
+            "from": -1.6,
+            "to": 3.1,
             "out": 1.9,
             "high": 3.5,
             "low": 2.7,
             "roof": "lean",
             "wall": "#7a2230",
-            "features": [["G", 0.2, 1.3, 1.1, 1.1], ["G", 0.5, 1.3, 1.1, 1.1], ["G", 0.8, 1.3, 1.1, 1.1]]
+            "features": [["G", 0.2, 1.3, 1.1, 1.1], ["G", 0.5, 1.3, 1.1, 1.1], ["G", 0.8, 1.3, 1.1, 1.1]],
+            "roofColour": "#a9adab"
           }
         ]
       },
       "walls": {
-        "l-1": [["T", 0.3, 1.3, 1.1, 1.4]],
+        "l-1": [["T", 0.15, 1.3, 1.1, 1.4]],
         "g-1": [["T", 0.22, 1.3, 1.2, 1.5], ["T", 0.6, 1.3, 1.2, 1.5], ["T", 0.45, 4.4, 1.1, 1.3]],
         "g1": [["T", 0.35, 1.3, 1.1, 1.4], ["T", 0.7, 1.3, 1.1, 1.4]],
         "l1": [["D", 0.5, 0.3], ["T", 0.2, 1.3, 1, 1.3], ["T", 0.8, 1.3, 1, 1.3]]
       }
     },
     {
-      "box": [345.6, -3609.3, -1.3, 6.2, 3.4, 2.1, 3.6],
+      "box": [335.6, -3607.4, -1.3, 5.8, 3.4, 2.1, 3.5],
       "shape": "gable",
       "wall": "#7a2a30",
-      "roof": "#6b4b41",
+      "roof": "#955a32",
       "isOutbuilding": true,
       "isOld": true,
       "parts": { "plinth": 0.1 },
-      "walls": { "g-1": [["D", 0.5, 0.05]], "l-1": [["k", 0.5, 1, 0.6, 0.6]] }
+      "walls": { "g-1": [["D", 0.5, 0.05]], "l-1": [["k", 0.5, 1, 0.6, 0.6]], "l1": [], "g1": [] }
+    },
+    {
+      "box": [335.6, -3588.8, -1.3, 2.2, 3, 2.2, 3],
+      "shape": "gable",
+      "wall": "#7a2230",
+      "roof": "#5d4a48",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] }
     }
   ],
   "garden": { "flagpoles": [[346.6, -3597.5, 11]] }
