@@ -11,6 +11,7 @@ from .files import read_config, read_image
 from .landscape_mosaic import LANDSCAPE, PIXEL
 from .paths import WORK
 from .raster import blur
+from .vicarage_ground import paint_vicarage_fields
 
 # How the lightness of a field compared to its surroundings (first row) is turned into a colour.
 FIELD_TONES = [.62, .78, .9, 1., 1.1, 1.24, 1.4]
@@ -158,4 +159,5 @@ def colour_landscape(image, woods):
     fields, details, roads = _field_colours(image, woods, rng)
     colours = fields * (1 - wood_weight) + _wood_colours(image, rng) * wood_weight
     _match_near_ground(colours, woods, wood_weight)
-    return _lay_lawns(_apply_1960_fields(colours, details, wood_weight, rng)), roads
+    colours = _lay_lawns(_apply_1960_fields(colours, details, wood_weight, rng)).astype("f4")
+    return paint_vicarage_fields(colours, LANDSCAPE, wood_weight[..., 0]), roads

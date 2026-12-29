@@ -8,6 +8,7 @@ import numpy as np
 from .files import read_config, read_json
 from .paths import INPUTS, WORK
 from .points import resolve_line
+from .vicarage_ground import outside_open_fields
 
 TREE_KINDS = ("birch", "spruce", "conifer", "lightBroadleaf")
 # The footpath from the crossroads to the church gate, which must be clear.
@@ -73,13 +74,24 @@ def _plant_woods():
     return trees
 
 
-def _plant_gardens(garden, bushes):
-    """The bushes read off a photo one by one take the place of those found by the computer close to them."""
-    places = resolve_line([{"photo": garden["photo"], "pixels": [plant[1:3] for plant in garden["plants"]]}],
-                          decimals=1)
-    for x, y in places:
-        bushes = _away_from(bushes, (x, y), 2)
-    return bushes + [[plant[0], x, y, plant[3]] for plant, (x, y) in zip(garden["plants"], places)]
+def _plant_garden(garden, trees, bushes):
+    """The plants read off a photo one by one take the place of those found by the computer close to them."""
+    pixels = dict(garden, pixels=[plant[1:3] for plant in garden["plants"]])
+    planted = [[kind, x, y, height]
+               for (kind, *_, height), (x, y) in zip(garden["plants"], resolve_line([pixels], decimals=1))]
+    new_trees = [plant for plant in planted if plant[3] > 5.4 or plant[0] in TREE_KINDS]
+    for plant in planted:
+        trees = _away_from(trees, plant[1:3], 5 if plant in new_trees else 1.5)
+        bushes = _away_from(bushes, plant[1:3], 2)
+    return trees + new_trees, bushes + [plant for plant in planted if plant not in new_trees]
+
+
+def _clear(plants, outlines):
+    """The plants that are outside all the outlines."""
+    outlines = [np.array(outline, "f4") for outline in outlines]
+    return [plant for plant in plants
+            if all(cv2.pointPolygonTest(outline, (float(plant[1]), float(plant[2])), False) < 0
+                   for outline in outlines)]
 
 
 def collect_plants(config):
@@ -106,6 +118,8 @@ def collect_plants(config):
     trees = _away_from(trees + config["vassbaannLindens"], EYDE_MAUSOLEUM, 7.5)
     bushes = _away_from(bushes, EYDE_MAUSOLEUM, 5.5)
     trees += config["treesFrom1959"] + _plant_woods()
-    bushes = _plant_gardens(config["gardenPlants"], bushes)
+    trees, bushes = [outside_open_fields(_clear(plants, config["clearedGardens"]), 1) for plants in (trees, bushes)]
+    for garden in config["gardenPlants"]:
+        trees, bushes = _plant_garden(garden, trees, bushes)
     bushes += [["bush", x, y, round(radius * 1.05, 1)] for x, y, radius in config["memorialBushes"]]
     return trees, bushes

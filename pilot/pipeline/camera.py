@@ -10,13 +10,13 @@ import numpy as np
 from .paths import INPUTS
 from .terrain import ground_height
 
-# Photo 1 and 2 are Widerøe 2594 and 2595 from 19 July 1960.
-PHOTO_NUMBERS = {1: "2594", 2: "2595"}
+# Widerøe 2594, 2595 and 2608 from 19 July 1960. The third shows the vicarage, and is only used to read off points.
+PHOTO_NUMBERS = {1: "2594", 2: "2595", 3: "2608"}
 
 
 @lru_cache(maxsize=None)
 def load_camera(photo):
-    """The calibrated camera of photo 1 or 2 (see ``calibration/camera_1960.py``)."""
+    """The calibrated camera of one of the photos (see ``calibration/camera_1960.py``)."""
     return np.load(INPUTS / f"camera-{PHOTO_NUMBERS[photo]}.npy")
 
 

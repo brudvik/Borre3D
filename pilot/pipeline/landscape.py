@@ -20,6 +20,7 @@ from .south import add_south
 from .terrain_seams import fill_level_crossing, join_seams, raise_woods
 from .tree_clearance import clear_houses
 from .west import add_west
+from .vicarage_ground import outside_open_fields
 
 
 def _herredshuset_cars():
@@ -39,6 +40,7 @@ def run():
 
     rng = np.random.default_rng(9)  # shared by the trees and the terrain, in this order
     scene["distantTrees"], scene["wideTrees"] = find_landscape_trees(mosaic, woods, water, roads, rng)
+    scene["distantTrees"] = outside_open_fields(scene["distantTrees"], 0)
     raise_woods(scene["wideTerrain"], woods, mosaic.weight, rng)
     scene["farHouses"] = find_landscape_houses(mosaic)
     scene["cars"] += _herredshuset_cars()

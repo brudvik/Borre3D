@@ -6,6 +6,7 @@ Files the pipeline needs but cannot make itself. They are committed. The large s
 | File | What it is | Source and licence |
 |---|---|---|
 | `camera-2594.npy`, `camera-2595.npy` | Calibrated cameras of the two 1960 colour photos. Made by `calibration/camera_1960.py`. | Own work |
+| `camera-2608.npy` | Calibrated camera of the 1960 colour photo of the vicarage, from the roofs of the vicarage and Borre station as they stand in the 1964 aerial photo. | Own work |
 | `camera-2594-initial.npy` | First estimate of the first camera, from the same tool. Kept for reference. | Own work |
 | `photo-houses.json` | Houses measured in those photos. Made by `calibration/fit_houses.py`. | Own work |
 | `vegetation-1960.json` | Trees and bushes seen in the photos. Made by `calibration/vegetation_1960.py`; see the note below. | Own work |

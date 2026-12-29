@@ -7,7 +7,7 @@ from .files import read_image
 from .paths import INPUTS, OBLIQUE_PHOTOS
 from .terrain import ground_height
 
-PHOTO_SIZES = {1: (7835, 5435), 2: (7626, 5663)}
+PHOTO_SIZES = {1: (7835, 5435), 2: (7626, 5663), 3: (7816, 5986)}
 
 # The mosaic of the 1964 aerial photo: pixels per metre and its north-west corner.
 ORTHO_SCALE = 5

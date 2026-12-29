@@ -24,7 +24,7 @@ HOLLOW_REACH = 27  # metres outside a burial mound where earth was dug for it
 def park_roads(config):
     """The roads and paths of the park area."""
     shared = dict(shared_lines(), pier=config["pier"], breakwater=config["breakwater"])
-    known = {name: road_line(name) for name in ("southEast", "parkRoad")}
+    known = {name: road_line(name) for name in ("southEast", "parkRoad", "vicarageLane")}
     return [Road(road["name"], resolve_line(road["line"], shared=shared, roads=known), road["width"],
                  road["surface"]) for road in config["roads"]]
 
@@ -43,9 +43,8 @@ def even_points(line, spacing=4.):
             for value in wanted]
 
 
-def _remove_modern_road(heights, config):
-    """Level out the new main road by letting the terrain around it flow into the gap."""
-    road = PARK.polygon(config["modernRoadArea"])
+def _level_out(heights, road):
+    """Remove something newer than 1960, where the mask is 1, by letting the terrain around it flow into the gap."""
     small = cv2.resize(heights, None, fx=.25, fy=.25, interpolation=cv2.INTER_AREA)
     gap = cv2.resize(road, (small.shape[1], small.shape[0])) > .05
     gap = cv2.dilate(gap.astype(np.uint8), np.ones((5, 5))) > 0
@@ -61,9 +60,15 @@ def _remove_modern_road(heights, config):
     return heights * (1 - weight) + filled * weight
 
 
+def _remove_modern_earthworks(heights, config):
+    """Level out the new main road, and the bank against its noise around the garden of the vicarage."""
+    heights = _level_out(heights, PARK.polygon(config["modernRoadArea"]))
+    return _level_out(heights, PARK.stroke(config["modernBank"], 9))
+
+
 def park_heights(config, pier):
     """Heights of every pixel on the park canvas."""
-    heights = _remove_modern_road(wide_height(*PARK.grid()), config)
+    heights = _remove_modern_earthworks(wide_height(*PARK.grid()), config)
     # Everything outside the shoreline of 1954 is sea; the marina came later.
     sea = PARK.polygon(config["seaSince1954"])
     heights = np.where((sea > .5) & (heights > -.6), -1.6, heights)

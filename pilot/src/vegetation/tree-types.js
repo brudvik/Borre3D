@@ -6,7 +6,7 @@
 export const TREE_TYPES = {
   lightBroadleaf: {
     seed: 3,
-    leafColours: ['#6c8a38', '#7f9d47', '#91ac58', '#5c7830'],
+    leafColours: ['#5e7a3a', '#6e8b46', '#7f9a53', '#4f6a32'],
     leafCount: 9,
     leafRadius: 11,
     leafFlatness: 0.62,

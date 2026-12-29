@@ -6,6 +6,7 @@ from .files import write_jpeg
 from .park_terrain import PARK
 from .paths import WORK
 from .raster import blur, noise
+from .vicarage_ground import paint_vicarage_fields
 
 
 def _blend(lab, mask, lightness, green_red, blue_yellow):
@@ -68,6 +69,7 @@ def make_park_ground(photos, heights, forest, road_depth, pier, trees, hollows, 
     patches = noise(rng, PARK.shape, 12, 90)
     lab = open_land(photo_1954, photo_1964, forest)
     _add_forest_floor(lab, photo_1954, forest, grain, patches)
+    paint_vicarage_fields(lab, PARK, blur(forest.astype("f4"), 2))
     add_beach(lab, PARK, heights, pier, grain, patches)
     _add_roads(lab, road_depth, pier, grain)
     image = cv2.cvtColor(np.clip(lab, 0, 255).astype(np.uint8), cv2.COLOR_LAB2BGR).astype("f4")
