@@ -1,0 +1,48 @@
+{
+  "id": "AASGAARDSTRAND-195",
+  "title": "Røde uthus ved Kirkeveien",
+  "facts": ["To små, mørkerøde uthus under høye trær rett overfor skolen"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002630)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115473, 115474)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)"
+  ],
+  "missing": ["Hva uthusene ble brukt til"],
+  "basis": "photo",
+  "colours": "Mørkerøde med brune tak",
+  "address": "Kirkeveien 8",
+  "property": "119/45",
+  "buildings": [
+    {
+      "box": [296.4, -3870.2, 1.4, 5.6, 4.4, 2.4, 4.2],
+      "shape": "gable",
+      "wall": "#7d2d30",
+      "roof": "#7b5a50",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "l1": [["D", 0.5, 0.05]] }
+    },
+    {
+      "box": [303.2, -3875.4, -0.25, 7.4, 5, 2.5, 4.4],
+      "shape": "gable",
+      "wall": "#7d2d30",
+      "roof": "#8a6055",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "g1": [["O", 0.5, 0.1, 1.6, 1.9]] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 309, -3869, 9],
+      ["broadleaf", 311, -3880, 9],
+      ["broadleaf", 288, -3868.5, 6],
+      ["broadleaf", 286, -3884, 6],
+      ["broadleaf", 296, -3886, 5],
+      ["fruit", 322, -3873, 4.5],
+      ["fruit", 326, -3880, 4.5]
+    ]
+  }
+}
