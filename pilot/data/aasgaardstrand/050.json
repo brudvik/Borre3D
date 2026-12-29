@@ -1,0 +1,35 @@
+{
+  "id": "AASGAARDSTRAND-050",
+  "title": "Nytt hus med rosa tak",
+  "facts": ["Splitter nytt i 1960: tomta rundt er fortsatt bar jord og stein på flyfotoet"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002675, 002694)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115471, 115596)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggen mot gata"],
+  "basis": "photo",
+  "address": "Grev Wedels gate 8A",
+  "property": "114/61",
+  "buildings": [
+    {
+      "box": [182, -3712.7, -0.26, 12.6, 11, 3.6, 6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#c88f8c",
+      "base": 32.7,
+      "parts": { "plinth": 0.8, "trim": "#d9a94a", "chimneys": [[1, 0.3, "brick"]] },
+      "walls": {
+        "g1": [
+          ["G", 0.38, 1.6, 1.8, 1.5],
+          ["F", 0.8, 1.8, 1, 1],
+          ["k", 0.5, 4.6, 0.5, 0.5],
+          ["K", 0.38, 0.2, 1.8, 0.3]
+        ],
+        "l1": [["T", 0.2, 1.7, 1.4, 1.2], ["T", 0.75, 1.7, 1.4, 1.2], ["L", 0.5, 0.8, 1.4, 2.1]],
+        "l-1": [["T", 0.3, 1.7, 1.1, 1.1], ["T", 0.7, 1.7, 1.1, 1.1], ["D", 0.5, 0.8]]
+      }
+    }
+  ]
+}
