@@ -1,7 +1,7 @@
 /**
  * @file Terrain heights: grids of different resolution, looked up from the finest to the coarsest.
  */
-import { levelGardens, levelHarbour } from './harbour-ground.js';
+import { levelGardens, levelHarbour, MOLE_BASIN } from './harbour-ground.js';
 import { SCENE } from './helpers.js';
 import { STANDING_HOUSES } from './period.js';
 
@@ -36,7 +36,7 @@ for (const g of [
 ]) {
   g.H = decodeHeights(g.h);
   levelHarbour(g);
-  levelGardens(g, LEVELLED);
+  levelGardens(g, [MOLE_BASIN, ...LEVELLED]);
 }
 
 /** West edge of the detailed terrain. */

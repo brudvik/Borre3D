@@ -38,6 +38,24 @@ export const SLIPWAY = [
   [443.5, -3595.2],
 ];
 
+/** Front of the quay at Steinbrygga, along the inside of the southern arm. */
+export const MOLE_QUAY = [
+  [588, -565.6],
+  [603, -577.6],
+  [620, -592],
+  [634, -603.6],
+  [641, -607.6],
+];
+
+/** Deep water in front of that quay, as for `levelGardens`. The heights from our time slope down there. */
+export const MOLE_BASIN = [
+  -2.2,
+  [
+    ...MOLE_QUAY.map(([x, y]) => [x - 0.4, y - 0.5]),
+    ...MOLE_QUAY.map(([x, y]) => [x + 2.8, y + 3.5]).reverse(),
+  ],
+];
+
 /** Edges of areas, and the height inside in metres. The last that covers a point counts. */
 const AREAS = [
   // the sea around the harbour and in it

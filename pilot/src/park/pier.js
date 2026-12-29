@@ -4,6 +4,7 @@
  * Lines and widths were measured in the aerial photo of 18 May 1964. The stones come from the tank barrier of the war.
  */
 import { createBuilder } from '../core/builder.js';
+import { MOLE_QUAY } from '../core/harbour-ground.js';
 import { SCENE } from '../core/helpers.js';
 import { paint } from '../core/materials.js';
 import { obstacles, walkAlong } from '../core/meshes.js';
@@ -12,6 +13,7 @@ import { isMobile } from '../core/stage.js';
 import { addFloor } from '../core/storeys.js';
 import { groundHeight } from '../core/terrain.js';
 import { layWalkway, moorSteinbryggaBoats } from './pier-boats.js';
+import { hangRing } from '../landmarks/quay-iron.js';
 import { scatterStones } from '../outdoors/stones.js';
 import { STONE } from '../shading/masonry.js';
 
@@ -20,6 +22,9 @@ const MOLE_TOP = paint('#8f897b', { kind: STONE.concrete });
 
 /** Its sides, darker because they are wet. */
 const MOLE_SIDE = paint('#6f6a60', { kind: STONE.concrete });
+
+/** Gravel on the arm. */
+const MOLE_GRAVEL = paint('#a59c8a', { kind: 4 });
 
 /** Bottom of everything that stands in the sea. */
 const MOLE_FOOT = -2;
@@ -32,15 +37,6 @@ const OUTER_ARM = [
   [654, -609.3],
   [680, -593.2],
   [705.5, -577.2],
-];
-
-/** Front of the quay along the inside of the southern arm. */
-const MOLE_QUAY = [
-  [588, -565.6],
-  [603, -577.6],
-  [620, -592],
-  [634, -603.6],
-  [641, -607.6],
 ];
 
 /** Parts by material, so that the harbour is drawn as few meshes. */
@@ -130,6 +126,17 @@ function buildMoleQuay() {
       const build = createBuilder(x, y, 0, angle, MOLE_PARTS);
       build.box(long + 0.1, MOLE_HEIGHT + 0.12 - MOLE_FOOT, 1, MOLE_SIDE, 0, MOLE_FOOT, 0);
       build.box(long + 0.1, 0.05, 1.04, MOLE_TOP, 0, MOLE_HEIGHT + 0.12, 0);
+      // the ground slopes away behind the wall, and is covered here
+      build.box(long + 0.1, 1.2, 2.6, MOLE_GRAVEL, 0, MOLE_HEIGHT - 1.2, 1.75);
+      const [a, b] = [x + Math.sin(angle) * 1.75, y - Math.cos(angle) * 1.75];
+      addFloor({
+        at: [a, b],
+        angle,
+        half: [long / 2 + 0.05, 1.3],
+        heights: [MOLE_HEIGHT, MOLE_HEIGHT],
+        along: 'x',
+      });
+      hangRing(build, 0, MOLE_HEIGHT - 0.1, -0.5, -1);
       obstacles.push([x - Math.sin(angle) * 0.6, y + Math.cos(angle) * 0.6, angle, long / 2, 0.3]);
     },
     4,
