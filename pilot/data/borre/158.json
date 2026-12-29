@@ -1,0 +1,50 @@
+{
+  "id": "BORRE-158",
+  "title": "Lite hus med overbygd inngang på Hallingstad",
+  "facts": [
+    "Lite trehus med lyst eternittak, hvite hjørner og et ruteinndelt vindu i gavlen",
+    "Taket går ut over en åpen inngang på den ene siden",
+    "I 1959 sto det alene på en tom tomt med en sandhaug. Bolighuset ved siden av kom senere"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 128834 fra 24. juni 1959 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hvem som bodde her", "Når det ble bygd", "Farger: begge bildene er svart-hvite"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [147.1, -424.2, -0.61, 8, 4.9, 2.8, 4.5],
+      "shape": "gable",
+      "wall": "#8d6d4c",
+      "roof": "#b3b0a6",
+      "parts": {
+        "plinth": 0.25,
+        "annexes": [
+          {
+            "face": "l",
+            "from": 0.4,
+            "to": 4,
+            "out": 2.2,
+            "high": 2.75,
+            "low": 2.0,
+            "roof": "lean",
+            "open": true
+          }
+        ]
+      },
+      "walls": {
+        "g1": [["S", 0.48, 1.05, 1.5, 1.05]],
+        "l1": [
+          ["T", 0.13, 1, 0.9, 1.1],
+          ["D", 0.35, 0.15]
+        ],
+        "l-1": [
+          ["F", 0.3, 1.1, 1, 0.9],
+          ["F", 0.7, 1.1, 1, 0.9]
+        ],
+        "g-1": [["F", 0.5, 1.1, 1.1, 1]]
+      }
+    }
+  ]
+}
