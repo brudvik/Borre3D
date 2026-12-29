@@ -1,0 +1,57 @@
+{
+  "id": "BORRE-274",
+  "title": "Drivhusene på gartneriet ved Tveten",
+  "facts": [
+    "Hører til gartneriet på sørsiden av alleen til Tveten. Widerøe kalte det «Gartner Strøm» på et bilde fra 1948",
+    "Et langt drivhus med benker under glass foran, og tre drivhus side om side bak låven. Fyrhuset med høy pipe stod mellom dem",
+    "Drivhusene er satt etter bildene fra 1956. I 1964 var det lengste blitt nesten dobbelt så langt"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 104620 og 104630 fra 17. september 1956 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Når det ble bygd",
+    "Om navnet Strøm hører til akkurat dette gartneriet",
+    "Når det lange drivhuset ble bygd ut"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [366, 1908.2, -0.29, 9.5, 5, 2.6, 4.0],
+      "shape": "gable",
+      "wall": "#dedbd0",
+      "roof": "#7b706a",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.3,
+        "chimneys": [[0.6, 0.3, "white"]]
+      },
+      "walls": {
+        "g1": [
+          ["G2", 0.4, 0.1, 1.2, 2.0],
+          ["F", 0.75, 1.1, 0.8, 0.8]
+        ],
+        "l1": [
+          ["F", 0.3, 1.1, 0.9, 0.8],
+          ["F", 0.7, 1.1, 0.9, 0.8]
+        ],
+        "l-1": [["F", 0.5, 1.1, 0.9, 0.8]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "glasshouses": [
+      [[379.6, 1911], [372, 1885.2], 7, 0.15],
+      [[373.6, 1929], [368.9, 1913.6], 5, 0.1],
+      [[368.4, 1930.6], [363.7, 1915.2], 5, 0.1],
+      [[363.2, 1932.2], [358.5, 1916.8], 5, 0.1]
+    ],
+    "hotbeds": [[381.3, 1896.6, 1.285, 19, [-0.9, 0.9]]]
+  },
+  "replaces": [
+    [378.7, 1909.1],
+    [371.9, 1887.9]
+  ]
+}

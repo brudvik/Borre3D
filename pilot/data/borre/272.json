@@ -1,0 +1,67 @@
+{
+  "id": "BORRE-272",
+  "title": "Låven på gartneriet ved Tveten",
+  "facts": [
+    "Hører til gartneriet på sørsiden av alleen til Tveten. Widerøe kalte det «Gartner Strøm» på et bilde fra 1948",
+    "Bordkledd låve med en fløy mot tunet. Fløyen var murt nederst, med port, og hadde pipe på taket"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 104620 og 104630 fra 17. september 1956 (Nasjonalbiblioteket)",
+    "Widerøes skråfoto nr. 012538 og 012543 av speiderleiren, 10. juli 1948 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Når det ble bygd",
+    "Om navnet Strøm hører til akkurat dette gartneriet",
+    "Fargen på veggene er antatt"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [385, 1939, 1.283, 22.5, 11, 4.8, 8.2],
+      "shape": "gable",
+      "wall": "untreated",
+      "roof": "#a19a90",
+      "isOutbuilding": true,
+      "parts": {
+        "boarded": true,
+        "plinth": 0.6,
+        "wings": [
+          {
+            "from": -0.6,
+            "to": 5.2,
+            "out": 5.6,
+            "eave": 4.7,
+            "ridge": 7.0,
+            "features": [
+              ["O", 0.5, 4.1, 1.3, 0.5],
+              ["O", 0.62, 0.1, 2.3, 2.4]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.2, 0.1, 2.8, 2.8],
+          ["G2", 0.82, 0.1, 1.2, 2.0],
+          ["F", 0.92, 1.3, 0.8, 0.8]
+        ],
+        "l-1": [
+          ["L", 0.5, 0.1, 3.2, 3.2],
+          ["F", 0.2, 1.4, 0.8, 0.8],
+          ["F", 0.8, 1.4, 0.8, 0.8]
+        ],
+        "g1": [
+          ["O", 0.5, 5.6, 0.8, 0.9],
+          ["F", 0.3, 1.3, 0.8, 0.8],
+          ["F", 0.7, 1.3, 0.8, 0.8]
+        ],
+        "g-1": [["O", 0.5, 5.6, 0.8, 0.9]]
+      }
+    }
+  ],
+  "replaces": [
+    [377, 1935],
+    [388, 1938]
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "BORRE-275",
+  "title": "Skuret i hagen på gartneriet ved Tveten",
+  "facts": [
+    "Hører til gartneriet på sørsiden av alleen til Tveten. Widerøe kalte det «Gartner Strøm» på et bilde fra 1948",
+    "Lavt, mørkt skur mellom frukttrærne mot veien"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 104620 og 104630 fra 17. september 1956 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Når det ble bygd",
+    "Om navnet Strøm hører til akkurat dette gartneriet",
+    "Hva det ble brukt til",
+    "Vegger og dører er antatt"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [412.9, 1920.2, -0.44, 10, 4.6, 2.3, 3.6],
+      "shape": "gable",
+      "wall": "untreated",
+      "roof": "#6f665f",
+      "isOutbuilding": true,
+      "parts": {
+        "boarded": true,
+        "plinth": 0.15
+      },
+      "walls": {
+        "l1": [
+          ["G2", 0.3, 0.1, 1.4, 1.9],
+          ["F", 0.7, 1.1, 0.8, 0.7]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ]
+}

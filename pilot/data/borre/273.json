@@ -1,0 +1,67 @@
+{
+  "id": "BORRE-273",
+  "title": "Det lange hvite huset ved alleen til Tveten",
+  "facts": [
+    "Hører til gartneriet på sørsiden av alleen til Tveten. Widerøe kalte det «Gartner Strøm» på et bilde fra 1948",
+    "Langt, hvitt hus med to piper og et lite inngangsparti med egen gavl, like ved alleen. Flere dører og vinduer tyder på at det bodde folk her"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 104620 og 104630 fra 17. september 1956 (Nasjonalbiblioteket)",
+    "Widerøes fargefoto nr. 002601 fra 1960, «Tveten gård, Horten» (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Når det ble bygd",
+    "Om navnet Strøm hører til akkurat dette gartneriet",
+    "Hvem som bodde her",
+    "Siden mot alleen er antatt"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [413, 1967.7, -0.207, 16.6, 6.4, 3.1, 5.7],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#8a7b72",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.55,
+        "chimneys": [
+          [-4.3, 0, "white"],
+          [3.7, 0, "white"]
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": 1.8,
+            "to": 3.9,
+            "out": 1.3,
+            "high": 3.0,
+            "low": 2.5,
+            "roof": "gable",
+            "features": [["D", 0.5, 0.4]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.06, 0.4],
+          ["G", 0.16, 1.15, 1.4, 1.2],
+          ["T", 0.31, 1.15, 1.0, 1.2],
+          ["T", 0.52, 1.15, 1.0, 1.2],
+          ["T", 0.86, 1.15, 1.0, 1.2]
+        ],
+        "l-1": [
+          ["T", 0.2, 1.15, 1.0, 1.2],
+          ["T", 0.5, 1.15, 1.0, 1.2],
+          ["T", 0.8, 1.15, 1.0, 1.2]
+        ],
+        "g1": [
+          ["k", 0.5, 3.7, 0.6, 0.7],
+          ["T", 0.5, 1.15, 1.0, 1.2]
+        ],
+        "g-1": [["k", 0.5, 3.7, 0.6, 0.7]]
+      }
+    }
+  ]
+}
