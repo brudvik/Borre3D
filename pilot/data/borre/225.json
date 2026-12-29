@@ -1,0 +1,45 @@
+{
+  "id": "BORRE-225",
+  "title": "Uthus på gartneriet til Per Jensen",
+  "facts": ["Langt og smalt uthus ved jordene bak tørkehuset"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Kart fra 1954 og 1964"
+  ],
+  "missing": ["Farge, porter og vinduer", "Hva det ble brukt til"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [268, -571.8, 1.025, 16.2, 6, 2.8, 5.2],
+      "shape": "gable",
+      "wall": "#6d3132",
+      "roof": "#8b7d72",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.2,
+        "boarded": true
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.2, 0.05, 2.5, 2.2],
+          ["F", 0.45, 1.1, 0.9, 0.8],
+          ["L", 0.7, 0.05, 2.5, 2.2]
+        ],
+        "l-1": [
+          ["F", 0.3, 1.2, 0.9, 0.8],
+          ["F", 0.7, 1.2, 0.9, 0.8]
+        ],
+        "g1": [["O", 0.5, 3, 0.8, 1]],
+        "g-1": [["G2", 0.5, 0.1, 1.6, 2]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 277.5, -561, 3],
+      ["fruit", 272, -586, 4.5],
+      ["fruit", 269.5, -588, 4]
+    ]
+  }
+}
