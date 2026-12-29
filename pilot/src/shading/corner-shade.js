@@ -68,7 +68,7 @@ const SHADE_GLSL = `
   }
 `;
 
-/** Smooths along one direction, but not between things at different distances. */
+/** Smooths along one direction and follows the slope of the surface, but not between things at different distances. */
 const SMOOTH_GLSL = `
   ${DISTANCE_GLSL}
   uniform sampler2D shadeMap;
@@ -76,10 +76,12 @@ const SMOOTH_GLSL = `
   void main() {
     vec4 c = texture2D(shadeMap, v);
     float d = unpack(c.gb), sum = c.r, all = 1.;
+    float before = d - unpack(texture2D(shadeMap, v - along).gb), after = unpack(texture2D(shadeMap, v + along).gb) - d;
+    float slope = abs(before) < abs(after) ? before : after;
     for (int i = -4; i <= 4; i++) {
       if (i == 0) continue;
       vec4 s = texture2D(shadeMap, v + along * float(i));
-      float k = exp(-float(i * i) * .11) * max(0., 1. - abs(unpack(s.gb) - d) / (.02 * d + .06));
+      float k = exp(-float(i * i) * .11) * max(0., 1. - abs(unpack(s.gb) - d - slope * float(i)) / (.02 * d + .06));
       sum += s.r * k;
       all += k;
     }
