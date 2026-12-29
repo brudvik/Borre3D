@@ -1,9 +1,9 @@
 {
   "id": "AASGAARDSTRAND-190",
-  "title": "Hvit villa med valmtak og ark i Bakkegata",
+  "title": "Hvit villa med valmet gavl og ark i Bakkegata",
   "facts": [
     "Hvit villa med flekkete, gammelt tegltak, ark over inngangen og steintrapp mot Bakkegata",
-    "To flaggstenger i hagen og hvit mur langs gata"
+    "To flaggstenger i hagen, hvit mur langs gata og steintrapp ned til porten"
   ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002655)",
@@ -18,25 +18,25 @@
   "property": "112/15",
   "buildings": [
     {
-      "box": [307.4, -3819, -0.73, 13, 9.8, 4.7, 8.4],
-      "shape": "hip",
+      "box": [308, -3818.3, -0.73, 13, 8, 3.5, 8.2],
+      "shape": "gable",
       "wall": "white",
-      "roof": "#593e35",
+      "roof": "#6b4036",
       "isOld": true,
       "parts": {
         "plinth": 0.9,
-        "plinthColour": "#8b8780",
-        "chimneys": [[0, 0.4, "brick"]],
+        "plinthColour": "#a5a199",
+        "chimneys": [[0, 0.3, "brick"]],
         "dormers": [
           {
             "at": -1,
             "width": 2.6,
-            "sill": 4.9,
-            "eave": 6.2,
-            "ridge": 7.2,
+            "sill": 3.9,
+            "eave": 5.7,
+            "ridge": 6.8,
             "shape": "gable",
             "back": true,
-            "features": [["F", 0.5, 5.05, 1.4, 1.2]]
+            "features": [["F", 0.5, 4.1, 1.1, 1.5]]
           }
         ],
         "annexes": [
@@ -51,19 +51,34 @@
             "roof": "deck",
             "wall": "white",
             "features": [["D", 0.35, 0.1], ["F", 0.75, 1.1, 0.9, 1.6]]
+          },
+          {
+            "face": "l",
+            "from": -6.4,
+            "to": 6.4,
+            "out": 2.4,
+            "high": 6,
+            "low": 5.4,
+            "roof": "lean",
+            "wall": "white",
+            "roofColour": "#a98a87",
+            "features": [["T", 0.3, 1.1, 1, 1.3], ["T", 0.7, 1.1, 1, 1.3]]
           }
-        ]
+        ],
+        "halfHip": 0.5
       },
       "walls": {
-        "l-1": [["T", 0.12, 1.1, 1.1, 1.6], ["T", 0.26, 1.1, 1.1, 1.6], ["F", 0.86, 1.1, 1.6, 1.5]],
+        "l-1": [["T", 0.14, 1.1, 1.1, 1.6], ["T", 0.29, 1.1, 1.1, 1.6], ["T", 0.86, 1.1, 1.1, 1.5]],
         "g1": [
-          ["T", 0.2, 3.25, 1, 1.2],
-          ["T", 0.55, 3.25, 1, 1.2],
-          ["T", 0.82, 3.25, 1, 1.2],
-          ["T", 0.25, 1.1, 1, 1.4],
-          ["T", 0.75, 1.1, 1, 1.4]
+          ["T", 0.2, 3.9, 0.9, 1.3],
+          ["F", 0.48, 3.9, 1.2, 1.4],
+          ["t", 0.74, 3.9, 0.7, 1],
+          ["T", 0.24, 1.1, 1, 1.4],
+          ["T", 0.7, 1.1, 1, 1.4],
+          ["k", 0.3, -0.6, 0.5, 0.4],
+          ["k", 0.66, -0.6, 0.5, 0.4]
         ],
-        "l1": [["T", 0.2, 1.1, 1, 1.4], ["T", 0.5, 1.1, 1, 1.4], ["T", 0.8, 1.1, 1, 1.4]],
+        "l1": [],
         "g-1": [["D", 0.5, 0.2], ["T", 0.2, 1.1, 1, 1.4], ["T", 0.8, 1.1, 1, 1.4]]
       }
     },
@@ -71,7 +86,7 @@
       "box": [295.4, -3816.8, 1.08, 9.4, 6.6, 3.3, 5.8],
       "shape": "gable",
       "wall": "white",
-      "roof": "#814c37",
+      "roof": "#9a5540",
       "isOld": true,
       "parts": { "plinth": 0.4, "chimneys": [[1, 0, "white"]] },
       "walls": {
@@ -91,7 +106,12 @@
   ],
   "garden": {
     "flagpoles": [[312.6, -3829.4, 11], [322.4, -3833, 11]],
-    "fences": [[[[313, -3813.4], [336.5, -3831]], "masonry", 0.8]],
-    "trees": [["fruit", 318, -3827, 4], ["fruit", 322, -3841, 4], ["fruit", 328, -3833, 4]]
+    "fences": [
+      [[[305.6, -3807.6], [313, -3813.4]], "masonry", 0.8],
+      [[[316, -3815.6], [336.5, -3831], [331.5, -3836.5]], "masonry", 0.8]
+    ],
+    "trees": [["fruit", 322, -3841, 4], ["fruit", 326, -3834, 3.4]],
+    "gateposts": [[313.2, -3813.5, -0.73, 1.3], [315.8, -3815.5, -0.73, 1.3]],
+    "cars": [[298.5, -3829, "car", "#d9cba6", 60]]
   }
 }
