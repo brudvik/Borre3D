@@ -5,6 +5,9 @@ export default async function ({ pilot, check }) {
   // Known obstacles: parked cars, gate posts and signs, and everything on the paved square at the town hall.
   // Cars on the move are where they should be, and do not count.
   const isTraffic = (x, y) => pilot.cars.some((car) => car.active && Math.hypot(car.x - x, car.y - y) < 6);
+  // Cars parked in drives and yards in Åsgårdstrand do not count either.
+  const parked = DATA.town.flatMap(({ garden }) => garden?.cars ?? []);
+  const isParked = (x, y) => parked.some((car) => Math.hypot(car[0] - x, car[1] - y) < 3.5);
   // The station at Skoppum stands on the gravel of the platform. On the way to Horten, houses from the photo of 1964
   // stand at the edge of farmyards and streets, and so do some large houses in the narrow streets of Åsgårdstrand.
   // The yard of Granly skole is gravel all the way to the walls, with bicycles and a car on it.
@@ -61,7 +64,15 @@ export default async function ({ pilot, check }) {
         count++;
         const x = terrain.x0 + ((column + 0.5) / canvas.width) * width;
         const y = terrain.y0 - ((row + 0.5) / canvas.height) * depth;
-        if (y < south || isTraffic(x, y) || isSchoolYard(x, y) || isQuay(x, y) || isYard(x, y)) continue;
+        if (
+          y < south ||
+          isTraffic(x, y) ||
+          isParked(x, y) ||
+          isSchoolYard(x, y) ||
+          isQuay(x, y) ||
+          isYard(x, y)
+        )
+          continue;
         if (!pilot.isFree(x, y) && !blocked.some(([a, b]) => Math.hypot(a - x, b - y) < 3))
           blocked.push([x, y]);
       }
