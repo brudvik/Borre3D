@@ -26,6 +26,7 @@ STEPS = [
     ("scene", "scene", "terrain, plants and objects of the near area"),
     ("park", "park", "Borreparken, Steinbrygga, the lake and data/road-mask-park.jpg"),
     ("landscape", "landscape", "data/scene.json and the finished ground textures"),
+    ("moss", "moss", "data/east.json, the other side of the fjord, where the ferry goes"),
     ("register", "register", "data/register.json and husregister.csv"),
 ]
 

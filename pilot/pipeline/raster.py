@@ -61,6 +61,10 @@ class Canvas:
                            for x, y in points])
         return (pixels * 2 ** SUBPIXEL_BITS).astype(int)
 
+    def fractions(self, x, y):
+        """Columns and rows of points in metres, with decimals, as ``cv2.remap`` wants them."""
+        return (np.asarray(x) - self.west) * self.scale - .5, (self.north - np.asarray(y)) * self.scale - .5
+
     def grid(self):
         """The x and y in metres of every pixel."""
         return np.meshgrid(np.arange(self.width) / self.scale + self.west,

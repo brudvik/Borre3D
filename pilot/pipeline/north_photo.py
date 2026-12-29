@@ -21,7 +21,7 @@ VIEWER_CONTROLS = [np.s_[:76, :446], np.s_[:195, :56], np.s_[:76, 1118:], np.s_[
 MIDDLE = 719, 382.5
 
 
-def _usable(shape):
+def usable_part(shape):
     """Weights from 0 at the controls and the edges to 1 inside the picture."""
     usable = np.ones(shape, np.uint8)
     for region in VIEWER_CONTROLS:
@@ -51,7 +51,7 @@ def compose_photo(canvas, config, prefix, kinds):
                 continue
             picture = read_image(AERIAL_SCREENSHOTS / f"{prefix}_{name}.jpg", cv2.IMREAD_GRAYSCALE)
             transform = _to_canvas(canvas, x - MIDDLE[0] * pixel, y + MIDDLE[1] * pixel, pixel)
-            weight = cv2.warpAffine(_usable(picture.shape), transform, size)
+            weight = cv2.warpAffine(usable_part(picture.shape), transform, size)
             total += cv2.warpAffine(picture.astype("f4"), transform, size, flags=cv2.INTER_AREA) * weight
             weights += weight
         share = np.clip(weights * 3, 0, 1)

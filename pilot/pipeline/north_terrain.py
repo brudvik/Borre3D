@@ -5,6 +5,7 @@ in the fjord later become sea.
 """
 from functools import lru_cache
 
+import cv2
 import numpy as np
 
 from .files import read_config
@@ -17,6 +18,18 @@ from .west_terrain import (RAIL_HALF_WIDTH, crossing_point, dense, describe_brid
 
 SEA_BED = -2.2
 
+# The ground is level this far behind the front of a quay, and as it was measured this much further in, in metres.
+QUAY_DEPTH, QUAY_SLOPE = 7, 14
+
+
+def _level_quays(heights, sea, config):
+    """The quays had one level along the water. The front itself is built in the web page, a little higher."""
+    from_water = cv2.distanceTransform((sea <= .5).astype(np.uint8), cv2.DIST_L2, 5)
+    share = np.clip((QUAY_DEPTH + QUAY_SLOPE - from_water) / QUAY_SLOPE, 0, 1)
+    share *= np.max([NORTH.polygon(quay) for quay in config["quays"]], axis=0) * (sea <= .5)
+    level = config["quayLevel"] - .08
+    return heights * (1 - share) + level * share
+
 
 @lru_cache(maxsize=1)
 def north_ground():
@@ -27,6 +40,7 @@ def north_ground():
     sea = NORTH.polygon(config["sea"])
     depth = np.clip(blur(sea, 2.5) * 2 - 1, 0, 1)
     heights = np.where(sea > .5, SEA_BED * depth - .15, np.maximum(heights, .5))
+    heights = _level_quays(heights, sea, config)
 
     lines = {}
     for name, line, unknown in (("railway", config["railway"], config["unknownRailLevels"]),

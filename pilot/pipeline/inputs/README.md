@@ -19,6 +19,8 @@ Files the pipeline needs but cannot make itself. They are committed. The large s
 | `terrain-10m-south.tif` | Heights every 10 m south of Borre, past Åsgårdstrand (UTM32 578000–587000 E, 6576500–6582000 N), from Kartverket's WCS. | ©Kartverket, CC BY 4.0 |
 | `addresses.json` | Today's addresses: address, x, y, property number, extra name. | ©Kartverket (address register), CC BY 4.0 |
 | `lakes-osm.json` | Outlines of Borrevannet and Adalstjern. | ©OpenStreetMap contributors, ODbL |
+| `terrain-20m-east.tif`, `surface-20m-east.tif` | Heights of the ground, and of houses and trees, every 20 m on Jeløya and around Moss, from Kartverket's WCS. | ©Kartverket, CC BY 4.0 |
+| `houses-moss-osm.json` | Kind and outline of the buildings in Moss and on Jeløya today, without garages and sheds. | ©OpenStreetMap contributors, ODbL |
 | `church-glass.jpg` | The church windows, prepared by hand from photos in a paper by Kristine Aas Frøysa. | Used with permission, with credit. The heirs of the artist, Sverre Pettersen, allow use in local history, with credit to him. |
 
 A new run of `calibration/vegetation_1960.py` gives 1674 plants and not the 1678 in the file, because roads

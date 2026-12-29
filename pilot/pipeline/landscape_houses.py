@@ -18,7 +18,7 @@ def _has_own_model(x, y):
     return -490 < x < 355 and -485 < y < 228 or 198 < x < 952 and -702 < y < 332
 
 
-def _fitted_box(outline):
+def fitted_box(outline):
     """Middle, heading, length and width of the smallest rectangle around a building."""
     (x, y), (length, width), angle = cv2.minAreaRect(outline.astype("f4"))
     heading = np.radians(angle)
@@ -56,7 +56,7 @@ def find_landscape_houses(mosaic):
         inside = LANDSCAPE.west + 60 < x < east - 60 and south + 60 < y < LANDSCAPE.north - 60
         if _has_own_model(x, y) or not inside:
             continue
-        box = _fitted_box(outline)
+        box = fitted_box(outline)
         x, y, heading, length, width = box
         if length * width < 38 or length > 70 or width < 4:
             continue

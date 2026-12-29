@@ -96,6 +96,11 @@ from the sea, and `ponds` that are dug. The trees of the town come from `pipelin
 keeps them away from streets and houses. After a change in a house file that adds, moves or removes a building or uses
 `replaces`, the step `landscape` must run again, or trees and old footprints may stand inside the new house.
 
+## east.json
+
+The other side of the fjord, from the step `moss` and `pipeline/config/moss.json`: the grids `shore` (60 m), `town` (20 m)
+and `harbour` (2.5 m, the only one where people walk), and `houses` and `trees` as `[x, y, …]` in metres.
+
 ## town-hall.json
 
 The rooms of the town hall, measured on the drawings from 1958: for each of the three storeys the walls (`side`, `at`,
