@@ -114,6 +114,18 @@ function hullSection(u, long, hasDeck) {
 }
 
 /**
+ * Half the width inside a hull at some height above the lowest point of the keel.
+ *
+ * @param {number[][]} section - from hullSection
+ * @param {number} height - metres
+ */
+function widthInHull([[, top, side], [, bilge, low], [, keel]], height) {
+  const share = (from, to) => Math.min(1, Math.max(0, (height - from) / (to - from)));
+  const inner = Math.abs(low);
+  return height < bilge ? inner * share(keel, bilge) : inner + (Math.abs(side) - inner) * share(bilge, top);
+}
+
+/**
  * Builds the mast, the boom and the rigging of a sailing boat.
  *
  * @param {Object} build - builder of the boat
@@ -123,13 +135,14 @@ function addRig(build, long) {
   const high = long * 1.15;
   build.add(new THREE.CylinderGeometry(0.035, 0.055, high, 6), BOAT_WOOD, long * 0.12, high / 2 + 0.4, 0);
   build.box(long * 0.42, 0.22, 0.2, DECK_WHITE, -long * 0.1, 1.35, 0);
-  for (const [X, Z] of [
-    [long / 2, 0],
-    [-long / 2, 0],
-    [long * 0.08, long * 0.15],
-    [long * 0.08, -long * 0.15],
+  // the ends are at the gunwale, which is higher at the bow and the stern
+  for (const [X, Z, end] of [
+    [long / 2, 0, long * 0.2],
+    [-long / 2, 0, long * 0.2],
+    [long * 0.08, long * 0.16, long * 0.14],
+    [long * 0.08, -long * 0.16, long * 0.14],
   ]) {
-    const [dx, dy] = [X - long * 0.12, 0.55 - (high + 0.3)];
+    const [dx, dy] = [X - long * 0.12, end - (high + 0.3)];
     const reach = Math.hypot(dx, dy, Z);
     const stay = new THREE.CylinderGeometry(0.008, 0.008, reach, 3);
     const turn = new THREE.Quaternion().setFromUnitVectors(
@@ -137,7 +150,7 @@ function addRig(build, long) {
       new THREE.Vector3(dx, dy, Z).normalize(),
     );
     stay.applyMatrix4(new THREE.Matrix4().makeRotationFromQuaternion(turn));
-    build.add(stay, RIGGING, long * 0.12 + dx / 2, (0.55 + high + 0.3) / 2, Z / 2);
+    build.add(stay, RIGGING, long * 0.12 + dx / 2, (end + high + 0.3) / 2, Z / 2);
   }
 }
 
@@ -159,12 +172,14 @@ export function buildBoat([x, y, degrees, long, colour, kind], height, parts) {
   build.face(hull, ...at(0));
   const [, high] = at(sections / 2)[0];
   if (!kind) {
-    build.box(long * 0.55, 0.03, long * 0.2, BOAT_WOOD, -long * 0.05, 0.2, 0);
+    // the floor fills the hull, so that no water shows inside a boat that lies in the sea
+    for (let i = 0; i < sections; i++) {
+      const [[X0, Z0], [X1, Z1]] = [at(i), at(i + 1)].map((s) => [s[0][0], widthInHull(s, 0.21)]);
+      build.face(BOAT_WOOD, [X0, 0.21, -Z0], [X1, 0.21, -Z1], [X1, 0.21, Z1], [X0, 0.21, Z0]);
+    }
     for (const u of [-0.32, -0.06, 0.2]) {
       // the thwarts end at the planks, a little below the gunwale
-      const [[, top, side], [, bilge, low]] = hullSection(u * 2 + 0.05, long, false);
-      const share = Math.max(0, (high * 0.72 - bilge) / (top - bilge));
-      const reach = Math.abs(low) + (Math.abs(side) - Math.abs(low)) * share;
+      const reach = widthInHull(hullSection(u * 2 + 0.05, long, false), high * 0.72);
       build.box(0.22, 0.04, reach * 2 - 0.03, BOAT_WOOD, long * u, high * 0.72, 0);
     }
     return;
@@ -172,7 +187,12 @@ export function buildBoat([x, y, degrees, long, colour, kind], height, parts) {
   for (let i = 0; i < sections; i++) {
     const [a, b] = [at(i), at(i + 1)];
     const isWell = i > 1 && i < 4;
-    const deck = [a[0], b[0], b[4], a[4]].map(([X, Y, Z]) => [X, Y - (isWell ? 0.4 : 0.05), Z]);
+    const down = isWell ? 0.4 : 0.05;
+    const [left, right] = [a, b].map((section) => {
+      const [X, top] = section[0];
+      return [X, top - down, widthInHull(section, top - down) - 0.01];
+    });
+    const deck = [left, right, right, left].map(([X, Y, Z], corner) => [X, Y, corner < 2 ? -Z : Z]);
     build.face(isWell ? BOAT_WOOD : DECK_WHITE, ...deck);
   }
   if (kind == 'mast') {
