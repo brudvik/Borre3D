@@ -567,6 +567,520 @@
       ]
     },
     {
+      "name": "drive090",
+      "surface": "gravel",
+      "width": 2.8,
+      "drive": true,
+      "line": [
+        [-198, -39],
+        [-190, -49.5],
+        [-180, -58],
+        [-170, -64],
+        [-160, -68.5],
+        [-150, -74],
+        [-144, -78],
+        [-133, -84],
+        [-123, -88.5]
+      ]
+    },
+    {
+      "name": "drive095",
+      "surface": "gravel",
+      "width": 2.8,
+      "drive": true,
+      "line": [
+        [-208.5, -146],
+        [-205.5, -141],
+        [-194.5, -125],
+        [-189, -121.5]
+      ]
+    },
+    {
+      "name": "path095",
+      "surface": "footpath",
+      "width": 1.1,
+      "drive": true,
+      "line": [
+        [-195, -126],
+        [-190, -127.5],
+        [-186, -131]
+      ]
+    },
+    {
+      "name": "drive101",
+      "surface": "gravel",
+      "width": 2.2,
+      "drive": true,
+      "line": [
+        [-221, -91.5],
+        [-213, -94],
+        [-208, -92]
+      ]
+    },
+    {
+      "name": "drive092",
+      "surface": "gravel",
+      "width": 2.4,
+      "drive": true,
+      "line": [
+        [-183.5, -160],
+        [-181.5, -156.5],
+        [-175.5, -144],
+        [-173, -140]
+      ]
+    },
+    {
+      "name": "path092",
+      "surface": "footpath",
+      "width": 1.1,
+      "drive": true,
+      "line": [
+        [-177, -147],
+        [-170, -147.5],
+        [-163, -150]
+      ]
+    },
+    {
+      "name": "drive112",
+      "surface": "gravel",
+      "width": 3,
+      "drive": true,
+      "line": [
+        [-241, -135],
+        [-256, -129],
+        [-271, -123.5]
+      ]
+    },
+    {
+      "name": "drive118",
+      "surface": "gravel",
+      "width": 3.6,
+      "drive": true,
+      "line": [
+        [-250.5, -163],
+        [-263, -157.5],
+        [-278, -149]
+      ]
+    },
+    {
+      "name": "path108",
+      "surface": "footpath",
+      "width": 1.4,
+      "drive": true,
+      "line": [
+        [-227, -84],
+        [-233, -82.5],
+        [-241, -81]
+      ]
+    },
+    {
+      "name": "path111",
+      "surface": "footpath",
+      "width": 1.5,
+      "drive": true,
+      "line": [
+        [-246, -60],
+        [-235, -63],
+        [-222.5, -66],
+        [-213, -69]
+      ]
+    },
+    {
+      "name": "drive110",
+      "surface": "gravel",
+      "width": 2,
+      "drive": true,
+      "line": [
+        [-250, -21],
+        [-250, -12],
+        [-250, -5]
+      ]
+    },
+    {
+      "name": "path120",
+      "surface": "footpath",
+      "width": 1.2,
+      "drive": true,
+      "line": [
+        [-276.8, -22],
+        [-277, -28],
+        [-278, -38]
+      ]
+    },
+    {
+      "name": "drive113",
+      "surface": "gravel",
+      "width": 2.6,
+      "drive": true,
+      "line": [
+        [-260.5, 50],
+        [-260.5, 40],
+        [-260.5, 31]
+      ]
+    },
+    {
+      "name": "path106",
+      "surface": "footpath",
+      "width": 2.4,
+      "drive": true,
+      "line": [
+        [-243, 50],
+        [-243, 35]
+      ]
+    },
+    {
+      "name": "drive104",
+      "surface": "gravel",
+      "width": 2,
+      "drive": true,
+      "line": [
+        [-205.5, 49],
+        [-206.3, 42],
+        [-207.5, 31],
+        [-210, 23],
+        [-212, 19]
+      ]
+    },
+    {
+      "name": "path087",
+      "surface": "gravel",
+      "width": 1.8,
+      "drive": true,
+      "line": [
+        [-107.5, 16],
+        [-109, 6],
+        [-111, 0],
+        [-113, -8],
+        [-110, -18],
+        [-108, -27],
+        [-118, -29],
+        [-131, -32]
+      ]
+    },
+    {
+      "name": "path070",
+      "surface": "footpath",
+      "width": 2.4,
+      "drive": true,
+      "line": [
+        [-84, 6],
+        [-85.5, 1],
+        [-86, -2.5]
+      ]
+    },
+    {
+      "name": "yard067",
+      "surface": "gravel",
+      "width": 4,
+      "drive": true,
+      "line": [
+        [-49, -9],
+        [-51, -17],
+        [-56, -25],
+        [-62, -30]
+      ]
+    },
+    {
+      "name": "drive055",
+      "surface": "gravel",
+      "width": 3.6,
+      "drive": true,
+      "line": [
+        [-29, -10],
+        [-33, -19],
+        [-37, -30],
+        [-41, -39]
+      ]
+    },
+    {
+      "name": "path063",
+      "surface": "footpath",
+      "width": 1.4,
+      "drive": true,
+      "line": [
+        [-46.5, -1],
+        [-49.5, 6],
+        [-52, 9]
+      ]
+    },
+    {
+      "name": "path047",
+      "surface": "footpath",
+      "width": 1.6,
+      "drive": true,
+      "line": [
+        [4.5, -3],
+        [5, 7],
+        [5, 17]
+      ]
+    },
+    {
+      "name": "drive054",
+      "surface": "gravel",
+      "width": 2,
+      "drive": true,
+      "line": [
+        [-19, -77],
+        [-17, -82],
+        [-16.5, -89]
+      ]
+    },
+    {
+      "name": "drive048",
+      "surface": "gravel",
+      "width": 2.2,
+      "drive": true,
+      "line": [
+        [-29, -70.5],
+        [-24, -73.5],
+        [-14, -80],
+        [0, -89.5],
+        [5, -95],
+        [7, -99]
+      ]
+    },
+    {
+      "name": "drive073",
+      "surface": "gravel",
+      "width": 2.6,
+      "drive": true,
+      "line": [
+        [-59, -99],
+        [-72, -90.5],
+        [-82, -85.5],
+        [-90, -82],
+        [-96, -82]
+      ]
+    },
+    {
+      "name": "drive062",
+      "surface": "gravel",
+      "width": 2.4,
+      "drive": true,
+      "line": [
+        [-19, -168],
+        [-24, -176],
+        [-30, -185],
+        [-34, -192]
+      ]
+    },
+    {
+      "name": "drive107",
+      "surface": "gravel",
+      "width": 2.4,
+      "drive": true,
+      "line": [
+        [-249, 52],
+        [-250, 60],
+        [-251.5, 70],
+        [-253, 76]
+      ]
+    },
+    {
+      "name": "path098",
+      "surface": "footpath",
+      "width": 1.5,
+      "drive": true,
+      "line": [
+        [-170, 46],
+        [-172, 51],
+        [-180, 52],
+        [-186, 57]
+      ]
+    },
+    {
+      "name": "path098west",
+      "surface": "footpath",
+      "width": 1.5,
+      "drive": true,
+      "line": [
+        [-195.5, 47.5],
+        [-197, 53],
+        [-200, 58.5]
+      ]
+    },
+    {
+      "name": "drive096",
+      "surface": "gravel",
+      "width": 3,
+      "drive": true,
+      "line": [
+        [-170, 80],
+        [-180, 82]
+      ]
+    },
+    {
+      "name": "path089",
+      "surface": "footpath",
+      "width": 1.8,
+      "drive": true,
+      "line": [
+        [-174, 1.5],
+        [-166, -2.5],
+        [-158, -6.5]
+      ]
+    },
+    {
+      "name": "drive142",
+      "surface": "gravel",
+      "width": 2.8,
+      "drive": true,
+      "line": [
+        [-374, 60],
+        [-375, 70],
+        [-375.5, 84]
+      ]
+    },
+    {
+      "name": "path132",
+      "surface": "footpath",
+      "width": 1.6,
+      "drive": true,
+      "line": [
+        [-318, 57],
+        [-319.5, 63]
+      ]
+    },
+    {
+      "name": "path123",
+      "surface": "footpath",
+      "width": 1.4,
+      "drive": true,
+      "line": [
+        [-305, -16],
+        [-305, -25]
+      ]
+    },
+    {
+      "name": "drive148",
+      "surface": "gravel",
+      "width": 3,
+      "drive": true,
+      "line": [
+        [-452, -4],
+        [-447, -5],
+        [-444, -13],
+        [-440, -17]
+      ]
+    },
+    {
+      "name": "drive145",
+      "surface": "gravel",
+      "width": 2.6,
+      "drive": true,
+      "line": [
+        [-401, 4],
+        [-403, -3],
+        [-404, -9]
+      ]
+    },
+    {
+      "name": "drive137",
+      "surface": "gravel",
+      "width": 2.4,
+      "drive": true,
+      "line": [
+        [-370, 23],
+        [-371, 12],
+        [-371, 5]
+      ]
+    },
+    {
+      "name": "drive134",
+      "surface": "gravel",
+      "width": 4.4,
+      "drive": true,
+      "line": [
+        [-371, -153],
+        [-366, -142],
+        [-362, -131],
+        [-361, -121],
+        [-366, -108],
+        [-372, -100]
+      ]
+    },
+    {
+      "name": "newRoad",
+      "surface": "gravel",
+      "width": 5,
+      "drive": true,
+      "line": [
+        [-265, -194],
+        [-281, -211],
+        [-298, -229],
+        [-317, -255],
+        [-334.5, -279],
+        [-350, -293],
+        [-366, -306],
+        [-389, -334],
+        [-405, -359],
+        [-428, -388]
+      ]
+    },
+    {
+      "name": "gannestadSouth",
+      "surface": "gravel",
+      "width": 4,
+      "drive": true,
+      "line": [
+        [-401, -198],
+        [-416, -227],
+        [-432, -249],
+        [-446, -268],
+        [-457, -288],
+        [-463, -305]
+      ]
+    },
+    {
+      "name": "whiteHouseLane",
+      "surface": "gravel",
+      "width": 2.6,
+      "drive": true,
+      "line": [
+        [63, 35],
+        [60.5, 52],
+        [57.5, 70],
+        [54.5, 80],
+        [47, 79.5],
+        [33, 75],
+        [20, 73]
+      ]
+    },
+    {
+      "name": "path005",
+      "surface": "footpath",
+      "width": 1.6,
+      "drive": true,
+      "line": [
+        [28.5, 8],
+        [31, 16],
+        [33.5, 25]
+      ]
+    },
+    {
+      "name": "drive035",
+      "surface": "gravel",
+      "width": 4,
+      "drive": true,
+      "line": [
+        [109, 62],
+        [118, 58],
+        [126, 52],
+        [133, 45.5],
+        [137, 38]
+      ]
+    },
+    {
+      "name": "path043",
+      "surface": "footpath",
+      "width": 1.8,
+      "drive": true,
+      "line": [
+        [23, -186],
+        [20.5, -192]
+      ]
+    },
+    {
       "name": "churchFootpath0",
       "surface": "footpath",
       "width": 1.9,
@@ -1149,6 +1663,23 @@
       [270.4, 99.5],
       [258.7, 104],
       [240, 113]
+    ],
+    "fogdeveienSquare": [
+      [-223, -80],
+      [-219, -96],
+      [-220.5, -101],
+      [-219.5, -134],
+      [-211, -141],
+      [-222, -140],
+      [-233, -134],
+      [-229, -118],
+      [-224, -98]
+    ],
+    "bankForecourt": [
+      [-237.3, -26],
+      [-230, -27],
+      [-231, -49],
+      [-237.5, -49]
     ]
   }
 }

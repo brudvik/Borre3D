@@ -1,10 +1,15 @@
 """Nothing may stand in the road: moves plants, poles, hedges and fences out to the nearest road edge."""
 import numpy as np
+from scipy.spatial import cKDTree
 
 from .area import SCALE, X_MIN, Y_MAX
 from .raster import blur
 from .road_mask import signed_distance
-from .roads import roads_mask
+from .roads import near_drives, roads_mask
+
+
+#: Metres from the edge of a drive to the nearest post.
+GATE = .3
 
 
 def _points_along(line):
@@ -14,6 +19,25 @@ def _points_along(line):
         count = max(2, int(np.hypot(x2 - x1, y2 - y1) / .7))
         points += [(x1 + (x2 - x1) * part, y1 + (y2 - y1) * part) for part in np.linspace(0, 1, count)]
     return points
+
+
+def open_gates(items):
+    """Cut openings for the drives in fences and hedges. Each item is a line and what it is made of."""
+    opened = []
+    for line, *made in items:
+        points = np.array(_points_along(line))
+        free = np.ones(len(points), bool)
+        for drive in near_drives():
+            to_drive = cKDTree(np.array(_points_along(drive.line)))
+            free &= to_drive.query(points)[0] > drive.width / 2 + GATE
+        if free.all():
+            opened.append([line, *made])
+            continue
+        for part in np.split(np.arange(len(points)), np.nonzero(np.diff(free.astype(int)))[0] + 1):
+            if free[part[0]] and len(part) > 2:
+                corners = [i for i in part[1:-1] if any(np.allclose(points[i], corner, atol=.01) for corner in line)]
+                opened.append([np.round(points[[part[0], *corners, part[-1]]], 2).tolist(), *made])
+    return opened
 
 
 class RoadClearance:

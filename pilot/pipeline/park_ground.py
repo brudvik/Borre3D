@@ -45,14 +45,18 @@ def add_beach(lab, canvas, heights, pier, grain, patches):
     beach = np.clip(1 - np.abs(heights - .9) / .75, 0, 1) * ((x > 480) | (y < -600) & (x > 340)) * (y < -190)
     beach = blur(np.maximum(beach, (heights < .3) * 1.), 1.5) * (pier < .5)
     wetness = np.clip((.9 - heights) / .7, 0, 1)
-    _blend(lab, beach * .92, 150 + grain * 1.6 + patches * .4 - 28 * wetness, 129, 137)
+    _blend(lab, beach * .92, 150 + grain * 1.6 + patches * .4 - 28 * wetness, 130.5, 141)
 
 
-def _add_roads(lab, road_depth, pier, grain):
-    """Roads with a dark verge, and the stone of the pier."""
+def _add_roads(lab, road_depth, paths, pier, grain):
+    """Roads with a dark verge, paths of trodden earth, and the stone of the pier.
+
+    The page draws gravel on the roads, but trodden earth where this picture is brown.
+    """
     verge = np.clip((road_depth + .55) / .5, 0, 1)
     _blend(lab, blur(verge, 1.2) * .8, 92 + grain, 131, 138)
     _blend(lab, np.clip(road_depth / .5, 0, 1), 146 + grain, 130, 136)
+    _blend(lab, blur(paths, 1), 92 + grain, 134, 148)
     _blend(lab, pier, 150 + grain * 1.5, 128.5, 131)
 
 
@@ -62,7 +66,7 @@ def _darken_hollows(image, hollows, road_depth):
     image *= 1 - blur(dark, 1.5)[..., None] * np.array([.40, .32, .38], "f4")  # blue, green and red
 
 
-def make_park_ground(photos, heights, forest, road_depth, pier, trees, hollows, rng):
+def make_park_ground(photos, heights, forest, road_depth, paths, pier, trees, hollows, rng):
     """Write work/ground-park-clean.jpg. The ``landscape`` step blends its edges."""
     photo_1954, photo_1964 = photos
     grain = noise(rng, PARK.shape, 1, 9)
@@ -71,7 +75,7 @@ def make_park_ground(photos, heights, forest, road_depth, pier, trees, hollows, 
     _add_forest_floor(lab, photo_1954, forest, grain, patches)
     paint_vicarage_fields(lab, PARK, blur(forest.astype("f4"), 2))
     add_beach(lab, PARK, heights, pier, grain, patches)
-    _add_roads(lab, road_depth, pier, grain)
+    _add_roads(lab, road_depth, paths, pier, grain)
     image = cv2.cvtColor(np.clip(lab, 0, 255).astype(np.uint8), cv2.COLOR_LAB2BGR).astype("f4")
     # A soft shadow under every tree.
     shadow = np.zeros(PARK.shape, "f4")

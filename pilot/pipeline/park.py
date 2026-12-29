@@ -6,6 +6,7 @@ import numpy as np
 from scipy.ndimage import map_coordinates
 
 from .aerial import overview
+from .even_roads import even_grid
 from .files import read_config, read_json, terrain_grid, write_json
 from .park_ground import make_park_ground
 from .park_terrain import PARK, even_points, mound_hollows, park_heights, park_roads, pier_mask
@@ -13,15 +14,16 @@ from .park_trees import find_park_trees, place_known_trees
 from .paths import DATA, WORK
 from .raster import blur
 from .road_mask import road_channels, write_road_mask
+from .roads import ASPHALT, FOOTPATH
 from .shore_photo import with_sharp_photo
 from .wide_ground import forest_density, make_wide_ground
 from .wide_terrain import FAR_AWAY, NORTH, SPACING, WEST, XS, YS, wide_landscape
 
-
 LAKE_TREES = 4200
+PATH_EDGE = 1.6  # metres of trodden earth that a path has outside its width, both sides together
 
 
-def _park_grid(heights):
+def _park_grid(heights, roads):
     """The terrain of the park, every 2 m, so that the hollows around the burial mounds are there."""
     south = PARK.north - PARK.height / PARK.scale
     east = PARK.west + PARK.width / PARK.scale
@@ -30,7 +32,8 @@ def _park_grid(heights):
     x, y = np.meshgrid(xs, ys)
     cells = [(PARK.north - y) * PARK.scale, (x - PARK.west) * PARK.scale]
     sampled = map_coordinates(blur(heights, 1.2), cells, order=1, mode="nearest")
-    return terrain_grid(PARK.west, PARK.north, len(xs), len(ys), 2, sampled)
+    grid = terrain_grid(PARK.west, PARK.north, len(xs), len(ys), 2, sampled)
+    return even_grid(grid, sorted(roads, key=lambda road: (road.surface != ASPHALT, -road.width)))
 
 
 def _make_park(config, rng):
@@ -54,8 +57,14 @@ def _make_park(config, rng):
              if not any(x1 < tree[1] < x2 and y1 < tree[2] < y2 for x1, y1, x2, y2 in config["openGround"])]
     hollows = mound_hollows(heights, config["mounds"])
     photos = with_sharp_photo((photo_1954, photo_1964), PARK)
-    make_park_ground(photos, heights, forest, road_depth, pier, trees, hollows, rng)
-    return _park_grid(heights), trees
+    paths = np.maximum.reduce([PARK.stroke(road.line, road.width + PATH_EDGE)
+                               for road in park_roads(config) if road.surface == FOOTPATH])
+    # a path ends where it meets a road
+    paths *= 1 - np.maximum.reduce([PARK.stroke(road.line, road.width) for road in park_roads(config)
+                                    if road.surface != FOOTPATH])
+    make_park_ground(photos, heights, forest, road_depth, paths, pier, trees, hollows, rng)
+    on_land = [road for road in park_roads(config) if road.name not in ("pier", "breakwater")]
+    return _park_grid(heights, on_land), trees
 
 
 def _lake_trees(density, lake, rng):

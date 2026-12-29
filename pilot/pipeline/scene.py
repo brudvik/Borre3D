@@ -6,11 +6,13 @@ the rest.
 import numpy as np
 
 from . import area
+from .even_roads import even_grid
 from .files import read_config, read_json, terrain_grid, write_json
 from .ground_far import make_far_ground
 from .paths import WORK
 from .pictures import comparison_camera
-from .road_clearance import RoadClearance
+from .road_clearance import RoadClearance, open_gates
+from .roads import ASPHALT, near_roads
 from .scene_objects import place_objects
 from .scene_plants import collect_plants
 from .terrain import ground_height, wide_height
@@ -22,7 +24,8 @@ def _near_terrain():
     ys = np.arange(area.Y_MAX, area.Y_MIN - 1, -2.)
     x, y = np.meshgrid(xs, ys)
     heights = ground_height(x.ravel(), y.ravel())
-    return terrain_grid(area.X_MIN, area.Y_MAX, len(xs), len(ys), 2, heights)
+    roads = sorted(near_roads(), key=lambda road: (road.surface != ASPHALT, -road.width))
+    return even_grid(terrain_grid(area.X_MIN, area.Y_MAX, len(xs), len(ys), 2, heights), roads)
 
 
 def _far_terrain():
@@ -38,6 +41,8 @@ def _clear_roads(trees, bushes, objects):
     moved = clearance.clear_plants(trees, lambda tree: .9)
     moved += clearance.clear_plants(bushes, lambda bush: .3 + .42 * bush[3])
     moved += clearance.clear_poles(objects["poles"])
+    for name in ("hedges", "fences"):
+        objects[name] = open_gates(objects[name])
     for hedge in objects["hedges"]:
         clearance.clear_line(hedge, hedge[2] / 2 + .25)
     for fence in objects["fences"]:

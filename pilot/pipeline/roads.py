@@ -39,6 +39,13 @@ def near_roads():
                  road["surface"]) for road in read_config("roads")["roads"]]
 
 
+@lru_cache(maxsize=1)
+def near_drives():
+    """The roads and paths that lead from the road to one house. Fences and hedges open for them."""
+    drives = {road["name"] for road in read_config("roads")["roads"] if road.get("drive")}
+    return [road for road in near_roads() if road.name in drives]
+
+
 def road_line(name):
     """The centre line of one road."""
     return next(road.line for road in near_roads() if road.name == name)

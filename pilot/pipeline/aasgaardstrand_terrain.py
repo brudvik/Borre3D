@@ -11,6 +11,7 @@ from .aasgaardstrand_photo import ROUTE_METRE as ROUTE_GROUND
 from .aasgaardstrand_photo import route_photo
 from .files import read_config
 from .raster import blur
+from .seabed import shelving_bed
 from .terrain import wide_height
 from .terrain_lattice import dig_ponds
 from .west_terrain import dense, grade, levels_along, sample_raster
@@ -62,7 +63,7 @@ def route_ground():
     sea = (heights < SHORE) | (heights < LOW_FILL) & _water_in_1960()
     sea |= ROUTE_GROUND.draw_polygons(config["seaIn1960"]) > 127  # piers and breakwaters of later years
     depth = np.clip(blur(sea.astype("f4"), 2.5) * 2 - 1, 0, 1)
-    heights = np.where(sea, SEA_BED * depth - .15, heights)
+    heights = shelving_bed(np.where(sea, SEA_BED * depth - .15, heights), sea, ROUTE_GROUND.scale)
     _raise_rocks(heights, config["rocks"])
     dig_ponds(heights, ROUTE_GROUND, config["ponds"])
     lines = {}

@@ -9,6 +9,7 @@ import numpy as np
 from .points import resolve_line
 from .raster import Canvas, blur, smooth_line
 from .roads import Road, road_line, shared_lines
+from .seabed import shelving_bed
 from .terrain import wide_height
 from .west_terrain import dense, grade, levels_along
 
@@ -72,7 +73,8 @@ def park_heights(config, pier):
     # Everything outside the shoreline of 1954 is sea; the marina came later.
     sea = PARK.polygon(config["seaSince1954"])
     heights = np.where((sea > .5) & (heights > -.6), -1.6, heights)
-    heights = np.where(heights < .3, np.minimum(heights, -.2) - 1.2, heights).astype("f4")
+    water = heights < .3
+    heights = shelving_bed(np.where(water, np.minimum(heights, -.2) - 1.2, heights), water, PARK.scale)
     for road in park_roads(config):
         if road.name in EVEN_ROADS:
             points, _ = dense(road.line)
