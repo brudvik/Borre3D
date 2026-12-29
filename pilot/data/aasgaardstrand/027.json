@@ -1,0 +1,75 @@
+{
+  "id": "AASGAARDSTRAND-027",
+  "title": "Åsgårdstrand sjømannsforening",
+  "facts": [
+    "Bygd i to etapper i første halvdel av 1700-tallet",
+    "Huset har vært kro og gjestgiveri, kommunelokale, valglokale og bibliotek, og her var den første telefonstasjonen",
+    "Sjømannsforeningen møttes her fra 1949 og kjøpte huset 9. mars 1960",
+    "Over inngangen mot Havnegata hang et langt, mørkt skilt"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002626)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115472)",
+    "Åsgårdstrand sjømannsforening (asgardstrand.no)",
+    "Borreminne 1989 s. 30 og 37, og 2020 s. 39 og 46",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Teksten på skiltet", "Veggene mot vest og nord"],
+  "basis": "photo",
+  "address": "Havnegata 4",
+  "property": "113/9",
+  "buildings": [
+    {
+      "box": [364.6, -3697, -1.4, 17.2, 8, 4.85, 7.8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#7d4f43",
+      "isOld": true,
+      "base": 14.5,
+      "parts": { "plinth": 0.3, "chimneys": [[3.3, -0.1, "white"], [-4.9, -0.1, "white"]] },
+      "walls": {
+        "l-1": [
+          ["T", 0.12, 3.35, 1.1, 1.25],
+          ["T", 0.39, 3.35, 1.1, 1.25],
+          ["T", 0.69, 3.35, 1.1, 1.25],
+          ["T", 0.88, 3.35, 1.1, 1.25],
+          ["T", 0.55, 3.5, 0.9, 0.95],
+          ["T", 0.12, 0.9, 1.05, 1.35],
+          ["T", 0.28, 0.9, 1.05, 1.35],
+          ["T", 0.39, 0.9, 1.05, 1.35],
+          ["T", 0.72, 0.9, 1.05, 1.35],
+          ["T", 0.88, 0.9, 1.05, 1.35],
+          ["D", 0.55, 0.2],
+          ["X", 0.55, 2.75, 2.7, 0.28, "#3a3230"]
+        ],
+        "l1": [
+          ["T", 0.15, 0.9, 1.05, 1.35],
+          ["T", 0.4, 0.9, 1.05, 1.35],
+          ["T", 0.65, 0.9, 1.05, 1.35],
+          ["T", 0.88, 0.9, 1.05, 1.35],
+          ["T", 0.15, 3.35, 1, 1.2],
+          ["T", 0.4, 3.35, 1, 1.2],
+          ["T", 0.65, 3.35, 1, 1.2],
+          ["T", 0.88, 3.35, 1, 1.2]
+        ],
+        "g1": [
+          ["T", 0.25, 0.9, 1.05, 1.35],
+          ["T", 0.7, 0.9, 1.05, 1.35],
+          ["T", 0.25, 3.35, 1, 1.2],
+          ["T", 0.7, 3.35, 1, 1.2]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "clear": [[[355, -3687], [383, -3687], [383, -3714], [352, -3714]]],
+    "trees": [
+      ["broadleaf", 374.5, -3709.5, 12],
+      ["broadleaf", 372.5, -3700, 8],
+      ["broadleaf", 375, -3680, 9],
+      ["broadleaf", 378, -3687, 8]
+    ],
+    "fences": [[[[371.5, -3703.2], [376, -3701], [378.5, -3696.5]], "boards", 1.1]]
+  }
+}
