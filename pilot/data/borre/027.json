@@ -1,0 +1,92 @@
+{
+  "id": "BORRE-027",
+  "title": "Mørkt hus med kvistgavl ved Steinbryggeveien",
+  "facts": [
+    "Halvannen etasje med mørke vegger, lyst tak og en gavl midt på langveggen mot nord. Slik ser huset ut på et skråfoto fra 1951.",
+    "I 1964 hadde det fått et tilbygg mot sjøen"
+  ],
+  "sources": [
+    "Skråfoto av Widerøe 20. juni 1951 (32476, Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Kart fra 1954 og 1964"
+  ],
+  "missing": ["Fargen; bildene er i svart-hvitt", "Hvem som eide det", "Sidene mot sør og vest"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [423.6, -510, 0.857, 13.1, 7.2, 3, 6.2],
+      "shape": "gable",
+      "wall": "#5e3429",
+      "roof": "#8d8a82",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.45,
+        "boarded": true,
+        "chimneys": [[1.5, -0.3, "brick"]],
+        "wings": [
+          {
+            "from": 0.3,
+            "to": 3.1,
+            "out": 0.7,
+            "eave": 3.5,
+            "ridge": 5.2,
+            "back": true,
+            "features": [["G", 0.5, 0.9, 1.7, 1.5]]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": 1.4,
+            "to": 6.3,
+            "out": 2.6,
+            "high": 3,
+            "low": 2.4,
+            "roof": "lean",
+            "features": [
+              ["F", 0.3, 0.9, 1, 1],
+              ["D", 0.75, 0.2]
+            ]
+          },
+          {
+            "face": "l",
+            "from": -5.6,
+            "to": -4,
+            "out": 1.1,
+            "high": 2.3,
+            "low": 2.1,
+            "roof": "lean"
+          }
+        ]
+      },
+      "walls": {
+        "g1": [
+          ["T", 0.25, 0.9, 1.0, 1.2],
+          ["T", 0.75, 0.9, 1.0, 1.2],
+          ["T", 0.5, 3.4, 1, 1.1]
+        ],
+        "g-1": [
+          ["T", 0.27, 0.9, 1.0, 1.2],
+          ["T", 0.73, 0.9, 1.0, 1.2],
+          ["T", 0.5, 3.4, 1, 1.1]
+        ],
+        "l-1": [
+          ["T", 0.14, 0.9, 1.0, 1.2],
+          ["T", 0.32, 0.9, 1.0, 1.2],
+          ["T", 0.86, 0.9, 1.0, 1.2]
+        ],
+        "l1": [
+          ["T", 0.3, 0.9, 1.0, 1.2],
+          ["T", 0.45, 0.9, 1.0, 1.2]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 413.5, -503.5, 6],
+      ["broadleaf", 434.5, -513.5, 4],
+      ["fruit", 429, -521, 3.5]
+    ]
+  }
+}
