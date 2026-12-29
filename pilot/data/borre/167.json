@@ -1,0 +1,27 @@
+{
+  "id": "BORRE-167",
+  "title": "Hvitt uthus på Hallingstad",
+  "facts": ["Lite, hvitt uthus med saltak ved siden av bolighuset, helt ut mot jordet"],
+  "sources": [
+    "Widerøes skråfoto nr. 128834 fra 24. juni 1959 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hvem som bodde her", "Når det ble bygd", "Farger: begge bildene er svart-hvite"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [19.4, -350.1, -0.61, 5.4, 4.5, 2.3, 3.7],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "greyBrown",
+      "isOutbuilding": true,
+      "parts": {},
+      "walls": {
+        "g-1": [["L", 0.5, 0.05, 2.4, 1.95]],
+        "g1": [["F", 0.6, 1, 0.8, 0.8]],
+        "l1": [],
+        "l-1": [["D", 0.6, 0.1]]
+      }
+    }
+  ]
+}
