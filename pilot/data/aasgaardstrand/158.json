@@ -1,0 +1,93 @@
+{
+  "id": "AASGAARDSTRAND-158",
+  "title": "To hvite hus med glassgang imellom",
+  "facts": ["To hvite trehus i rad langs veien, bundet sammen med en glassgang, med garasje under verandaen"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115445, 115466)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Bildene er fra 1963. Loddfotoet viser de samme takene i 1960", "Veggen mot veien"],
+  "basis": "photo",
+  "colours": "Hvitt med rødbrune og oransje tegltak",
+  "address": "Edvard Munchs gate 37",
+  "property": "2/158",
+  "buildings": [
+    {
+      "box": [276, -3191.8, 1.55, 13.4, 7.6, 4.2, 7.2],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#8a5f55",
+      "isOld": true,
+      "parts": {
+        "plinth": 1.2,
+        "plinthColour": "#e8e4da",
+        "chimneys": [[-0.6, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -0.8,
+            "to": 4,
+            "out": 2.6,
+            "high": 4.2,
+            "low": 3.2,
+            "roof": "lean",
+            "wall": "white",
+            "roofColour": "#8a5f55",
+            "features": [["S", 0.16, 1, 1, 1.2], ["S", 0.39, 1, 1, 1.2], ["S", 0.61, 1, 1, 1.2], ["S", 0.84, 1, 1, 1.2]]
+          },
+          {
+            "face": "l",
+            "from": 4.6,
+            "to": 6.7,
+            "out": 1.2,
+            "high": 3.4,
+            "low": 2.8,
+            "roof": "lean",
+            "wall": "white",
+            "features": [["G", 0.5, 1, 1.6, 1.1]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["T", 0.12, 1.1, 1, 1.3], ["k", 0.1, 3.4, 1.2, 0.5]],
+        "g-1": [["T", 0.5, 1.1, 1, 1.3], ["T", 0.5, 4.3, 1, 1.3]],
+        "l-1": [["D", 0.5, 0.2], ["T", 0.2, 1.1, 1, 1.3], ["T", 0.8, 1.1, 1, 1.3]]
+      }
+    },
+    {
+      "box": [276.4, -3178.6, 1.55, 10.6, 7.2, 4, 6.8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#a3674c",
+      "isOld": true,
+      "parts": { "plinth": 1, "plinthColour": "#e8e4da", "chimneys": [] },
+      "walls": {
+        "l1": [["T", 0.28, 1.4, 1, 1.3], ["T", 0.62, 1.4, 1, 1.3], ["k", 0.18, -0.4, 0.8, 0.5]],
+        "g-1": [["T", 0.5, 4.2, 0.9, 1.2]],
+        "g1": [["T", 0.5, 4.2, 0.9, 1.2]],
+        "l-1": [["D", 0.4, 0.2], ["T", 0.8, 1.4, 1, 1.3]]
+      }
+    },
+    {
+      "box": [274.2, -3171.2, 0.08, 13, 3.8, 2.4, 4],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#86594b",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.3 },
+      "walls": { "g1": [["F", 0.4, 1, 1.2, 0.8]], "l1": [["D", 0.7, 0.05]] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 284, -3202, 7],
+      ["broadleaf", 270, -3206, 8],
+      ["broadleaf", 276, -3208, 8],
+      ["fruit", 287, -3186, 4],
+      ["broadleaf", 288, -3193, 6],
+      ["fruit", 290, -3178, 4]
+    ]
+  }
+}
