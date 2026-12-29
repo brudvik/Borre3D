@@ -1,0 +1,85 @@
+{
+  "id": "AASGAARDSTRAND-072",
+  "title": "Sveitservilla ved skoleveien",
+  "facts": ["Villa i sveitserstil med ark, glassveranda og utskårne bord i gavlen mot sør"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002694)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115475)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)"
+  ],
+  "missing": ["Veggene mot veien og mot nord"],
+  "basis": "photo",
+  "colours": "Hvit med brunrødt tegltak",
+  "address": "Bakkeåsveien 2",
+  "property": "119/91",
+  "buildings": [
+    {
+      "box": [172.8, -3800.4, -1.57, 9.6, 7.4, 4.6, 8.6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#7b5a50",
+      "isOld": true,
+      "base": 24,
+      "parts": {
+        "plinth": 0.8,
+        "plinthColour": "#8f8a80",
+        "chimneys": [[0.4, 0, "brick"]],
+        "wings": [
+          {
+            "from": 0.6,
+            "to": 4.7,
+            "out": 1.2,
+            "eave": 6,
+            "ridge": 8.3,
+            "back": true,
+            "features": [["T", 0.55, 1.4, 1, 1.5], ["T", 0.55, 4.1, 1, 1.5]]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": -4.6,
+            "to": -0.4,
+            "out": 2.4,
+            "high": 4,
+            "low": 2.9,
+            "roof": "lean",
+            "wall": "white",
+            "features": [
+              ["T", 0.14, 0.9, 0.9, 1.6],
+              ["T", 0.38, 0.9, 0.9, 1.6],
+              ["T", 0.62, 0.9, 0.9, 1.6],
+              ["T", 0.86, 0.9, 0.9, 1.6]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["T", 0.15, 1.4, 1, 1.5], ["T", 0.5, 1.4, 1, 1.5], ["T", 0.85, 1.4, 1, 1.5]],
+        "g-1": [["T", 0.3, 1.4, 1, 1.5], ["T", 0.7, 1.4, 1, 1.5], ["T", 0.5, 4.4, 1, 1.5]],
+        "g1": [["T", 0.3, 1.4, 1, 1.5], ["T", 0.7, 1.4, 1, 1.5], ["T", 0.5, 4.4, 1, 1.5]]
+      }
+    },
+    {
+      "box": [172.6, -3791.7, 0, 8.8, 5.4, 2.7, 4.9],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#59433f",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.3 },
+      "walls": { "g1": [["T", 0.5, 1, 0.9, 1.1]], "l1": [["D", 0.6, 0.1]] }
+    }
+  ],
+  "garden": {
+    "fences": [[[[167, -3787], [167.6, -3797], [168.2, -3806]], "pickets", 1.1]],
+    "flagpoles": [[178, -3812, 11]],
+    "trees": [
+      ["broadleaf", 185, -3797, 6],
+      ["fruit", 182, -3805, 3.5],
+      ["fruit", 187, -3809, 3.5],
+      ["broadleaf", 176, -3816, 5]
+    ]
+  }
+}
