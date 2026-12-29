@@ -1,0 +1,62 @@
+{
+  "id": "BORRE-170",
+  "title": "Hvitt uthus med flatt tak på Hallingstad",
+  "facts": ["Lite, murt eller pusset uthus med flatt, mørkt tak og hvit takkant"],
+  "sources": [
+    "Widerøes skråfoto nr. 128834 fra 24. juni 1959 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hvem som bodde her", "Når det ble bygd", "Farger: begge bildene er svart-hvite"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [169.5, -400, -0.61, 4.4, 3.6, 2.7, 2.85],
+      "shape": "flat",
+      "wall": "white",
+      "roof": "#5b5751",
+      "isOutbuilding": true,
+      "parts": {},
+      "walls": {
+        "l1": [
+          ["F", 0.74, 1.1, 1.1, 0.85],
+          ["k", 0.25, 1.8, 0.9, 0.35]
+        ],
+        "l-1": [["D", 0.5, 0.1]],
+        "g1": [],
+        "g-1": [["G2", 0.5, 0.05, 1.2, 2]]
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [160, -399],
+        [168, -401],
+        [177, -411],
+        [173, -416],
+        [163, -406]
+      ]
+    ],
+    "fences": [
+      [
+        [
+          [136, -411],
+          [151.5, -422.2],
+          [163.9, -431]
+        ],
+        "grey",
+        0.9
+      ]
+    ],
+    "bushes": [
+      ["fruit", 151.3, -413.4, 4],
+      ["fruit", 156.5, -410, 4.2],
+      ["fruit", 161.3, -414, 4],
+      ["fruit", 166, -419, 4.2],
+      ["fruit", 160, -406, 4],
+      ["fruit", 164, -424, 3.6],
+      ["fruit", 174, -414.5, 3.6],
+      ["fruit", 141, -400.5, 3.4]
+    ]
+  }
+}
