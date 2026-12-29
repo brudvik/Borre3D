@@ -83,6 +83,7 @@ export function buildGround() {
       area: gridArea(whole ?? grid),
       isVillage,
       hasSetts: name == SETTS_TILE,
+      hasYards: /^aasgaardstrand\d/.test(name),
       cellars: isVillage ? villageCellars() : [],
       lowerBy,
     });

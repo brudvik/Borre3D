@@ -3,7 +3,7 @@
  */
 import { addMesh, buildGeometry } from '../core/meshes.js';
 import { patchMaterial } from '../shading/patch-material.js';
-import { ROAD_HEAD_GLSL, roadGlsl } from '../shading/road-surface.js';
+import { FIND_YARD_GLSL, ROAD_HEAD_GLSL, YARD_GLSL, roadGlsl } from '../shading/road-surface.js';
 import { shoreGlsl } from '../shading/shore-ground.js';
 
 /** GLSL for the paved area between Raveien and Sandeveien. */
@@ -47,6 +47,7 @@ export function cellarGlsl([x, y, angle, halfLength, halfWidth], point) {
  * @param {THREE.Texture} [options.mask] - the road mask, or nothing for the coarse outer grids
  * @param {boolean} [options.isVillage] - true for the village, which has setts and contact shadows
  * @param {boolean} [options.hasSetts] - true where the blue channel of the mask is setts everywhere, as in Horten
+ * @param {boolean} [options.hasYards] - true where light places in the picture are gravel, and not fields
  * @param {Function} [options.lowerBy] - how far to lower the ground at a point
  * @param {number[][]} [options.cellars] - houses with rooms below the ground: middle, angle, half length and half width
  * @param {THREE.Vector4} [options.area] - what the pictures cover, when it is more than the grid
@@ -54,7 +55,15 @@ export function cellarGlsl([x, y, angle, halfLength, halfWidth], point) {
 export function buildTerrain(
   grid,
   texture,
-  { mask, isVillage = false, hasSetts = false, lowerBy, cellars = [], area = gridArea(grid) } = {},
+  {
+    mask,
+    isVillage = false,
+    hasSetts = false,
+    hasYards = false,
+    lowerBy,
+    cellars = [],
+    area = gridArea(grid),
+  } = {},
 ) {
   const isOuter = !mask;
   const positions = [],
@@ -78,6 +87,7 @@ export function buildTerrain(
       ground: 1,
       detailed: !isOuter,
       village: isVillage,
+      yards: hasYards,
       extraUniforms: 1,
       fragmentHead: `
   uniform sampler2D roadMask;
@@ -103,10 +113,11 @@ export function buildTerrain(
   vec3 turfNormal = vec3(0.);
   {
     vec3 k0 = diffuseColor.rgb;
-    greenness = smoothstep(.004, .04, k0.g - max(k0.r, k0.b));
     float kd = distance(vWorld, cameraPosition), a1 = texture2D(noiseMap, vWorld.xz * 1.3).g,
       a2 = texture2D(noiseMap, vWorld.xz * .045).r, a3 = texture2D(noiseMap, vWorld.xz * .31).g,
       a4 = texture2D(noiseMap, vWorld.xz * .012).r;
+    ${hasYards ? FIND_YARD_GLSL : ''}
+    greenness = smoothstep(.004, .04, k0.g - max(k0.r, k0.b))${hasYards ? ' * (1. - yard)' : ''};
     diffuseColor.rgb *= 1. + ((a1 - .5) * mix(.5, .7, 1. - greenness) + (a3 - .5) * .35)
       * (1. - smoothstep(5., 90., kd)) + (a2 - .5) * .22;
     diffuseColor.rgb *= mix(.80, .88, greenness);
@@ -139,12 +150,13 @@ export function buildTerrain(
           * greenness * (1. - smoothstep(22., 40., kd)));
       }
     }
+    ${hasYards ? YARD_GLSL : ''}
     ${shoreGlsl(!isOuter)}
     ${
       isOuter
         ? ''
         : `
-  ${roadGlsl({ isVillage, settsArea: hasSetts ? 'true' : isVillage ? VILLAGE_SETTS : 'false' })}
+  ${roadGlsl({ isVillage, hasYards, settsArea: hasSetts ? 'true' : isVillage ? VILLAGE_SETTS : 'false' })}
   ${isVillage ? 'diffuseColor.rgb*=mix(.42,1.,texture2D(contactMap,vu).r);' : ''}
 `
     }

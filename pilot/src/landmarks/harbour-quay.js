@@ -44,7 +44,7 @@ const PALE_WOOD = timber('#a59a88', true);
 const QUAY_SLABS = ['#958d80', '#887f74', '#a0978a'].map((colour) => paint(colour, { kind: STONE.granite }));
 
 /** Gravel on the quay. */
-const QUAY_GRAVEL = paint('#a0957f', { kind: 4 });
+const QUAY_GRAVEL = paint('#827b71', { kind: 4 });
 
 /** Wear that does not disturb the rest of the village. */
 const wear = createRandom(1960);

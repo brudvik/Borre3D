@@ -52,22 +52,37 @@ export const ROAD_HEAD_GLSL = `
     return mix(c, vec3(.215, .188, .150) * (.75 + .5 * tar.r), grit);
   }
 
-  // gravel: hard and pale where the wheels run, loose and coarse between them, with holes that hold damp sand
+  // gravel: hard and smooth where the wheels run, loose and coarse between them, with holes that hold damp sand
   vec3 gravelColour(vec2 p, float inside, float tracks, float fine, float middle, float wide, float d, out vec3 tilt) {
     float blotch = texture2D(noiseMap, p * .11).g;
-    vec3 c = mix(vec3(.292, .262, .216), vec3(.196, .170, .134), smoothstep(.25, .8, wide * .45 + blotch * .55));
-    c *= mix(.86, 1.10, tracks);
-    float loose = 1. - .75 * tracks;
+    // about a quarter as light as a white wall, like the gravel in the colour photos of 1963
+    vec3 c = mix(vec3(.222, .203, .181), vec3(.158, .142, .124), smoothstep(.25, .8, wide * .45 + blotch * .55));
+    // wheels keep a metre from the edge, and the stones they throw lie in a ridge outside them
+    float away = (inside - .5) * 3. + (middle - .5) * .5;
+    float rut = exp(-pow((away - .95) / .24, 2.)), ridge = exp(-pow((away - .38) / .16, 2.));
+    tracks = max(tracks, rut * smoothstep(.25, .6, blotch));
+    c *= mix(.90, 1.16, tracks);
+    float loose = 1. - .7 * tracks;
     tilt = vec3(0.);
-    float n1 = 1. - smoothstep(6., 26., d), n2 = 1. - smoothstep(16., 60., d);
-    if (d < 60.) {
-      vec3 stones = photo(7., p / 2.2);
-      c *= mix(1., .35 + 1.3 * stones.r, n1 * (.35 + .65 * loose));
-      tilt += vec3(stones.g - .5, 0., stones.b - .5) * 1.5 * loose * n1;
-      vec2 s = pebble(p * 13. + (middle - .5) * 4.);
-      float large = step(.80 + .15 * tracks, s.y) * smoothstep(.05, .16, s.x);
-      vec3 stone = mix(vec3(.36, .345, .32), vec3(.20, .175, .155), fract(s.y * 9.)) * mix(.75, 1.15, fract(s.y * 23.));
-      c = mix(c, stone * mix(.55, 1., smoothstep(.05, .3, s.x)), large * n2 * .8);
+    float n1 = 1. - smoothstep(8., 40., d), n2 = 1. - smoothstep(14., 48., d), n3 = 1. - smoothstep(3., 11., d);
+    // seen from afar, large patches of coarse and of fine gravel
+    vec3 rough = photo(7., mat2(.8, .6, -.6, .8) * p / 9.);
+    c *= mix(1., .55 + .9 * rough.r, .75);
+    if (d < 48.) {
+      vec3 stones = photo(7., p / 1.7);
+      c *= mix(1., .22 + 1.56 * stones.r, n1 * (.45 + .55 * loose));
+      tilt += vec3(stones.g - .5, 0., stones.b - .5) * 2.1 * loose * n1;
+      // single stones, lighter or darker than the sand they lie in, each with a shadow at its foot
+      vec2 s = pebble(p * 11. + (middle - .5) * 4.);
+      float large = step(.86 - .22 * ridge + .10 * tracks, s.y) * smoothstep(.05, .13, s.x);
+      vec3 stone = mix(vec3(.262, .250, .235), vec3(.135, .120, .109), fract(s.y * 9.));
+      stone = mix(stone, vec3(.170, .118, .098), step(.82, fract(s.y * 31.)));
+      c *= 1. - .5 * n2 * step(.86 - .22 * ridge, s.y) * (1. - smoothstep(.0, .09, s.x));
+      c = mix(c, stone * mix(.6, 1.12, smoothstep(.05, .32, s.x)), large * n2 * .8);
+      if (n3 > 0.) {
+        vec2 grit = pebble(p * 37.);
+        c *= mix(1., mix(.62, 1.42, grit.y) * mix(.55, 1.08, smoothstep(.02, .22, grit.x)), n3 * (1. - large));
+      }
     }
     // holes: one square in five has one
     vec2 q = mat2(.62, .78, -.78, .62) * p / 3.4;
@@ -76,13 +91,13 @@ export const ROAD_HEAD_GLSL = `
       vec2 e = (fract(q) - (.3 + .4 * r.yz)) * 3.4 / (.16 + .26 * r.w);
       float away = length(e * vec2(1., 1.3)) + (fine - .5) * .3 + (middle - .5) * .4;
       float deep = 1. - smoothstep(.45, 1., away);
-      c = mix(c, vec3(.118, .100, .078), deep * .72);
+      c = mix(c, vec3(.066, .056, .045), deep * .72);
       c *= 1. + .16 * smoothstep(.85, 1.05, away) * (1. - smoothstep(1.1, 1.6, away));
       tilt -= vec3(e.x, 0., e.y) * deep * (1. - deep) * 1.3;
     }
-    c *= (1. + (middle - .5) * .30 + (fine - .5) * .22);
+    c *= 1. + (middle - .5) * .22 + (fine - .5) * .12;
     // damp earth next to the grass
-    return mix(c, c * vec3(.60, .55, .50), (1. - smoothstep(.5, .68, inside + (fine - .5) * .10)) * .8);
+    return mix(c, c * vec3(.70, .64, .57), (1. - smoothstep(.5, .62, inside + (fine - .5) * .10)) * .7);
   }
 
   // a path that feet have made: packed soil, dry leaves, needles, and roots that cross it
@@ -116,13 +131,42 @@ export const ROAD_HEAD_GLSL = `
 `;
 
 /**
+ * GLSL that finds the yards and quays outside the road mask, where the ground picture is light and not green. That is
+ * only so in Åsgårdstrand. In Borre, the light places are fields.
+ *
+ * The picture has one pixel for each metre in some places, so its edges are soft. Here each point is either gravel or
+ * grass, with a ragged edge between them. `yard` is 1 on gravel, and `k0` gets the colour of grass on the other side.
+ */
+export const FIND_YARD_GLSL = `
+    float pale = smoothstep(.17, .25, k0.r) * smoothstep(.54, .62, k0.b / max(k0.r, .01));
+    float yard = pale * smoothstep(-.004, .008, k0.r - k0.g + (a1 - .5) * .030 + (a3 - .5) * .045);
+    k0 = mix(k0, vec3(.118, .148, .062) * (.8 + .4 * a3), smoothstep(.13, .21, k0.r) * (1. - yard)
+      * smoothstep(.040, .0, k0.r - k0.g) * smoothstep(.50, .58, k0.b / max(k0.r, .01)));
+    diffuseColor.rgb = k0;
+`;
+
+/** GLSL that paints the yards found by `FIND_YARD_GLSL` with gravel. */
+export const YARD_GLSL = `
+    if (yard > .01) {
+      vec3 tilt;
+      vec3 stones = gravelColour(vWorld.xz, 1.1, .35 * a2, a1, a3, a2, kd, tilt);
+      stones *= clamp(.62 + dot(k0, vec3(.3, .6, .1)) * 1.1, .7, 1.15);
+      // weeds grow where nobody walks
+      float weeds = smoothstep(.60, .74, a1 * .35 + a3 * .4 + a2 * .25) * .7;
+      diffuseColor.rgb = mix(diffuseColor.rgb, mix(stones, vec3(.075, .098, .038) * (.6 + .8 * a1), weeds), yard);
+      gravelNormal += tilt * yard * (1. - weeds);
+    }
+`;
+
+/**
  * GLSL that paints the roads over the ground, in the shader of the terrain.
  *
  * @param {Object} options - how the roads are drawn
  * @param {boolean} options.isVillage - true for the village, with grey gravel at the crossroads
+ * @param {boolean} options.hasYards - true where `FIND_YARD_GLSL` has found the yards
  * @param {string} options.settsArea - GLSL that is true where the blue channel of the mask is setts
  */
-export const roadGlsl = ({ isVillage, settsArea }) => `
+export const roadGlsl = ({ isVillage, hasYards, settsArea }) => `
   vec2 vu = vec2(vWorld.x - maskArea.x, maskArea.w - maskArea.y - vWorld.z) / maskArea.zw;
   vec3 vm = texture2D(roadMask, vu).rgb;
   // nobody paves an embankment, but a road keeps its edge beside one
@@ -140,11 +184,14 @@ export const roadGlsl = ({ isVillage, settsArea }) => `
     - smoothstep(.06, .2, vm.b);
   // bare soil outside the edge: darkest close to the road, thinning out into the grass
   {
-    float bareSoil = smoothstep(.30, .47, gd + (a1 - .5) * .16 + (a5 - .5) * .14) * (1. - gr) * (1. - as);
+    // straw hangs over the soil, so the edge is ragged
+    float straw = mix(.5, photo(10., vWorld.xz / 1.5).r, 1. - smoothstep(20., 60., kd));
+    float bareSoil = smoothstep(.36, .45, gd + (straw - .5) * .22 + (a1 - .5) * .12 + (a5 - .5) * .16);
+    bareSoil *= (1. - gr) * (1. - as)${hasYards ? ' * (1. - yard)' : ''};
     diffuseColor.rgb =
       mix(diffuseColor.rgb, mix(vec3(.092, .066, .042), vec3(.140, .103, .066), a1)
-      * mix(.8, 1.15, a3), bareSoil * mix(.80, .45, trodden));
-    greenness *= 1. - bareSoil * mix(.85, .5, trodden);
+      * mix(.8, 1.15, a3), bareSoil * mix(.62, .45, trodden));
+    greenness *= 1. - bareSoil * mix(.70, .5, trodden);
   }
   // the road is round, its edge is a small step, and the ground beside it falls to a ditch and rises again
   if (kd < 90. && vm.r > .02 && vm.r < .995) {
@@ -171,7 +218,7 @@ export const roadGlsl = ({ isVillage, settsArea }) => `
       }
       // fine, grey gravel in a yard, where the ground picture is bluer than it is red
       float greyness = smoothstep(1.18, 1.34, k0.b / max(k0.r, .01));
-      gk = mix(gk, mix(vec3(.235, .228, .216), vec3(.180, .176, .168), a2 * .6 + a3 * .4), greyness * .9);
+      gk = mix(gk, mix(vec3(.205, .200, .192), vec3(.155, .151, .145), a2 * .6 + a3 * .4), greyness * .9);
       gk *= mix(1., .66, smoothstep(.44, .495, ad) * (1. - as));
       gk *= clamp(.72 + dot(k0, vec3(.3, .6, .1)) * .85, .7, 1.2);
       // redder or browner gravel, where the ground picture is that
