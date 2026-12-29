@@ -1,0 +1,29 @@
+{
+  "id": "BORRE-260",
+  "title": "Lite uthus ved Sandeveien",
+  "facts": [
+    "Lite uthus med lyst tak på et jorde inntil hovedveien",
+    "Plass, størrelse og tak er målt i flyfotoet fra 1964. Vegger, farge og vinduer er antatt"
+  ],
+  "sources": ["Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"],
+  "missing": ["Hva det ble brukt til", "Når det ble revet"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-1102.6, 168.6, 0.92, 6.2, 3.7, 2.1, 3.2],
+      "shape": "gable",
+      "wall": "untreated",
+      "roof": "#b3b0a6",
+      "isOutbuilding": true,
+      "parts": {
+        "boarded": true
+      },
+      "walls": {
+        "l1": [["G2", 0.4, 0.05, 1, 1.85]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ]
+}
