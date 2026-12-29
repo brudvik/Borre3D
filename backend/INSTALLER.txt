@@ -1,5 +1,5 @@
-﻿Borre 1960 - installasjon på IIS
-================================
+﻿Borre på 60-tallet - installasjon på IIS
+========================================
 
 Pakken inneholder alt: modellen (/), admin (/admin) og API-et (/api).
 

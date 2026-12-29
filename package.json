@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "license": "MIT",
-  "description": "A walkable 3D model of Kirkebakken in Borre around 1960",
+  "description": "A walkable 3D model of Borre in the 1960s",
   "type": "module",
   "scripts": {
     "build": "node pilot/tools/build.mjs",

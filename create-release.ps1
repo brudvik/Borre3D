@@ -1,6 +1,6 @@
 <#
 .SYNOPSIS
-    Makes a release of Borre 1960 for IIS: the model, the admin and the API in one ZIP file.
+    Makes a release of the model of Borre in the 1960s for IIS: the model, the admin and the API in one ZIP file.
 
 .DESCRIPTION
     Runs the quick tests, builds everything into an empty folder, makes
@@ -121,7 +121,7 @@ try {
     Invoke-Program 'node' @('pilot/tools/site.mjs')
     Get-ChildItem -LiteralPath $site -File -Filter 'Borre3D.*.xml' | Remove-Item
     Copy-Item 'backend\INSTALLER.txt' $site
-    [System.IO.File]::WriteAllText((Join-Path $site 'VERSION.txt'), "Borre 1960 $Version, $date, $commit`r`n")
+    [System.IO.File]::WriteAllText((Join-Path $site 'VERSION.txt'), "Borre p$([char]0xE5) 60-tallet $Version, $date, $commit`r`n")
     if (Test-Path (Join-Path $site 'App_Data')) { throw 'App_Data must never be in a release.' }
 
     Write-Step 'Packing'

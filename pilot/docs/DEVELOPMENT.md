@@ -1,6 +1,6 @@
 # Development
 
-How to build, test and change Borre 1960. The formats of the data are in [DATA.md](DATA.md), and where everything comes
+How to build, test and change Borre på 60-tallet. The formats of the data are in [DATA.md](DATA.md), and where everything comes
 from is in [SOURCES.md](SOURCES.md).
 
 `npm run build` makes the model in two shapes. Both are generated, and not in git:
@@ -34,19 +34,19 @@ tests of the API and the site need Docker, and Node 22.
 
 ## Folders
 
-| Folder           | Content                                                                              |
-| ---------------- | ------------------------------------------------------------------------------------ |
-| `pilot/src`      | the model, as ES modules; `main.js` starts it and `world.js` builds the village      |
-| `pilot/src/page` | HTML, style sheets and the text of the panel "Hva er ekte?"                          |
-| `pilot/data`     | what the model shows: terrain, houses, trees, the house register and ground pictures |
-| `pilot/docs`     | [data formats](DATA.md) and [sources and decisions](SOURCES.md)                      |
-| `pilot/tools`    | the build script, a small bundler and a small web server                             |
-| `pilot/pipeline` | Python scripts that measure the photos and maps, and write `pilot/data`              |
-| `pilot/tests`    | unit tests and browser tests                                                         |
-| `backend`        | [the API](../../backend/README.md): .NET 10, MySQL and CQRS                          |
-| `admin`          | the admin: Angular                                                                   |
-| `docs/images`    | the pictures in the README                                                           |
-| `research`       | catalogues of the collected material; the pictures themselves are not in git         |
+| Folder           | Content                                                                                  |
+| ---------------- | ---------------------------------------------------------------------------------------- |
+| `pilot/src`      | the model, as ES modules; `main.js` starts it and `world.js` builds the village          |
+| `pilot/src/page` | HTML, style sheets and the text of the panel "Hva er ekte?"                              |
+| `pilot/data`     | what the model shows: terrain, houses, trees, the house register and ground pictures     |
+| `pilot/docs`     | [data formats](DATA.md) [the period](PERIOD.md), and [sources and decisions](SOURCES.md) |
+| `pilot/tools`    | the build script, a small bundler and a small web server                                 |
+| `pilot/pipeline` | Python scripts that measure the photos and maps, and write `pilot/data`                  |
+| `pilot/tests`    | unit tests and browser tests                                                             |
+| `backend`        | [the API](../../backend/README.md): .NET 10, MySQL and CQRS                              |
+| `admin`          | the admin: Angular                                                                       |
+| `docs/images`    | the pictures in the README                                                               |
+| `research`       | catalogues of the collected material; the pictures themselves are not in git             |
 
 ## Code rules
 

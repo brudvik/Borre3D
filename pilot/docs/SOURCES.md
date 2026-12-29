@@ -1,7 +1,7 @@
 # Sources and decisions
 
 What is measured, what is assumed, and all sources are listed for visitors in the panel "Hva er ekte?"
-(`pilot/src/page/about.html`). This page holds the notes a developer needs.
+(`pilot/src/page/about.html`). This page holds the notes a developer needs. Which year it shows: [PERIOD.md](PERIOD.md).
 
 ## Rights
 

@@ -1,6 +1,6 @@
-<h1 align="center">Borre 1960</h1>
+<h1 align="center">Borre på 60-tallet</h1>
 
-<p align="center"><strong>Walk through a Norwegian village as it looked around 1960, in your browser.</strong></p>
+<p align="center"><strong>Walk through a Norwegian village as it looked in the early 1960s, in your browser.</strong></p>
 
 <p align="center">
   <a href="LICENSE"><img alt="Code: MIT License" src="https://img.shields.io/badge/code-MIT-2EA043"></a>
@@ -17,15 +17,18 @@
 <p align="center"><a href="https://www.brudvik.org/prosjekter/borre-1960?utm_source=github.com">Project page on brudvik.org</a> · <a href="https://www.brudvik.org/artikler/borre-1960-ga-en-tur-i-fortiden?utm_source=github.com">Article (in Norwegian): how the model was made</a></p>
 
 <p align="center">
-  <a href="https://map.brudvik.org/#kirken"><img src="docs/images/church.jpg" alt="Borre church with its churchyard, on a summer day around 1960" width="900"></a>
+  <a href="https://map.brudvik.org/#kirken"><img src="docs/images/church.jpg" alt="Borre church with its churchyard, on a summer day in the 1960s" width="900"></a>
 </p>
 
 ---
 
-**Borre 1960** is a walkable 3D model of Borre in Vestfold, Norway: Kirkebakken with the medieval church, the Viking
+**Borre på 60-tallet** (_Borre in the 1960s_) is a walkable 3D model of Borre in Vestfold, Norway: Kirkebakken with the medieval church, the Viking
 Age burial mounds in Borreparken, and the road and the railway to Skoppum and Horten. It is built from old aerial
 photos, maps, lidar data, drawings and local knowledge. Click a house to see what is known about it, where that comes
 from, and what is still missing.
+
+The model covers the years from 1954 to 1964. Where something changed in that time, it shows the newest state that the
+sources tell of, up to the aerial photo of 18 May 1964. [More about the period](pilot/docs/PERIOD.md).
 
 - **Nothing to install.** It runs in the browser, on computers and telephones.
 - **Honest about what is real.** The panel _Hva er ekte?_ tells measured, drawn from pictures and assumed apart.
@@ -38,7 +41,7 @@ The text in the model is Norwegian. The code and the documentation are in Englis
 ### The village
 
 More than two hundred entries in a register of houses, each with a permanent number, facts and sources. The roads and
-the houses follow the aerial photo of 18 May 1964 and oblique photos from the years around 1960. Walk, or press **F** to
+the houses follow the aerial photo of 18 May 1964 and oblique photos from the years before it. Walk, or press **F** to
 fly, and lay the aerial photo on top of the model to compare.
 
 <p>
@@ -122,6 +125,6 @@ Library of Norway, ©norgeibilder.no, ©Kartverket (CC BY 4.0), ©OpenStreetMap 
 and the heirs of Sverre Pettersen. The full list is in the model and in the sources.
 
 Made by **Kjell Arne Brudvik**: [brudvik.org](https://www.brudvik.org/?utm_source=github.com) ·
-[github.com/brudvik](https://github.com/brudvik). Do you know something about Borre around 1960, or have you found a
+[github.com/brudvik](https://github.com/brudvik). Do you know something about Borre in the 1950s and 1960s, or have you found a
 mistake? Send it in from [the model](https://map.brudvik.org/), or write an
 [issue](https://github.com/brudvik/Borre3D/issues).
