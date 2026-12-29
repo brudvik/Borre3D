@@ -1,0 +1,60 @@
+{
+  "id": "AASGAARDSTRAND-373",
+  "title": "Små hytter i trærne langs gata",
+  "facts": [
+    "Små hytter under høye løvtrær ovenfor gata",
+    "Loddbildet fra 1960 viser takets form, retning og plass. Ingen av skråbildene rekker så langt nord"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Farger, vinduer og høyder er antatt"],
+  "basis": "map",
+  "colours": "Antatt rød og hvit",
+  "address": "Edvard Munchs gate 54",
+  "property": "2/132",
+  "buildings": [
+    {
+      "box": [238.2, -2953.8, -1.5, 8, 5.4, 2.4, 3.9],
+      "shape": "gable",
+      "wall": "#8c3338",
+      "roof": "#d8d6cc",
+      "parts": { "plinth": 0.4, "chimneys": [] },
+      "walls": {
+        "l1": [["F", 0.3, 1, 0.9, 1], ["D", 0.7, 0.1]],
+        "l-1": [["F", 0.5, 1, 1.2, 1]],
+        "g1": [["F", 0.5, 1, 0.9, 1]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [240.7, -2884.6, -1.5, 4.4, 3.6, 2.4, 3.4],
+      "shape": "gable",
+      "wall": "#ece8dd",
+      "roof": "#d8d6cc",
+      "parts": { "plinth": 0.4, "chimneys": [] },
+      "walls": {
+        "l1": [["F", 0.3, 1, 0.9, 1], ["D", 0.7, 0.1]],
+        "l-1": [["F", 0.5, 1, 1.2, 1]],
+        "g1": [["F", 0.5, 1, 0.9, 1]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 256, -2896, 10],
+      ["broadleaf", 252, -2890, 9],
+      ["broadleaf", 258, -2902, 10],
+      ["broadleaf", 236, -2890, 8],
+      ["broadleaf", 245, -2895, 9],
+      ["broadleaf", 246, -2922, 10],
+      ["broadleaf", 252, -2931, 10],
+      ["broadleaf", 247, -2938, 9],
+      ["broadleaf", 240, -2935, 9]
+    ]
+  },
+  "replaces": [[222.2, -2914.6]]
+}
