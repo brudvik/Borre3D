@@ -26,6 +26,7 @@ from .west_terrain import dense
 SPACING = 2.5  # metres in the ordinary tiles
 FINE, FINE_HALF = .5, 26  # the small tile at the bridge
 MAX_TREES = 3600
+AVENUE_END = 409  # metres east: the avenue at Tveten had no trees of its own in front of the garden
 FOREST_FLOOR = 99, 122.5, 141  # Lab, as in Borreparken
 PALE_GROUND = 158  # in the photo, open ground lighter than this is gravel or fill
 
@@ -146,11 +147,13 @@ def _find_trees(config, image, woods, sea, rng):
         spruce = in_woods[i] and (darkness[i] < 76 or rng.random() < .35)
         kind = "spruce" if spruce else "birch" if rng.random() < .2 else "broadleaf"
         trees.append([kind, round(float(x[i]), 1), round(float(y[i]), 1), round(float(height), 1)])
-    # the avenue to Tveiten, one tree every eight metres on both sides (Widerøe 002601, 1960)
-    avenue, angles = dense(config["avenue"], 8)
+    # the avenue to Tveten: young trees on both sides, from the garden and west to the wood (Widerøe 002601, 1960)
+    avenue, angles = dense(config["avenue"], 6.5)
     for (px, py), angle in zip(avenue, angles):
+        if px > AVENUE_END:
+            continue
         for side in (-3.4, 3.4):
-            trees.append(["broadleaf", round(px - np.sin(angle) * side, 1), round(py + np.cos(angle) * side, 1), 6.5])
+            trees.append(["broadleaf", round(px - np.sin(angle) * side, 1), round(py + np.cos(angle) * side, 1), 5])
     return trees
 
 

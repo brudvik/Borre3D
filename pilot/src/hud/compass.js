@@ -17,7 +17,7 @@ const COMPASS_PLACES = [
   ['gann', 'Gannestad', -345, -117],
   ['kryss', 'Krysset', -8, -22],
   ['skoppum', 'Skoppum', -2607, 1160],
-  ['tveiten', 'Tveiten', 377, 1935],
+  ['tveiten', 'Tveten', 441, 2015],
   ['horten', 'Horten stasjon', 1758, 3188],
   ['aasg', 'Åsgårdstrand', 330, -3700],
 ];

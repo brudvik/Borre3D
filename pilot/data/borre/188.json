@@ -1,0 +1,192 @@
+{
+  "id": "BORRE-188",
+  "title": "Tveten gård",
+  "facts": [
+    "Hvitt våningshus med svart tak, ark mot veien og veranda med balkong over. Mot nord var det et lavt tilbygg med hvit pipe, og mot sør et lite inngangsparti med brun dør",
+    "Sommeren 1948 hadde Norsk Speiderpikeforbund landsleir på jordene rundt gården. «Tilfeldig stanset vi opp foran Tveten gård», står det i filmen fra leiren, og gårdbruker Blix spør: «Hvorfor ikke her?»",
+    "Alleen fra Borreveien hadde murte portstolper og smijernsgjerde. Trærne var unge og slanke i 1960",
+    "Høyspentlinja på stålmaster gikk over jordet bak gården, og slike master er også med i filmen fra 1948"
+  ],
+  "sources": [
+    "Widerøes fargefoto nr. 002601 fra 1960, «Tveten gård, Horten» (Nasjonalbiblioteket)",
+    "Widerøes skråfoto nr. 104620 og 104630 fra 17. september 1956 (Nasjonalbiblioteket)",
+    "Widerøes skråfoto nr. 012538 og 012543 av speiderleiren, 10. juli 1948 (Nasjonalbiblioteket)",
+    "«Landsleirfilm NSPF Borre 1948» (Speidermuseet, youtube.com/watch?v=t3uBjcMWe_s), bare brukt til å se på",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Når huset ble bygd", "Hvordan det så ut inne", "Baksiden mot vest er antatt"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [441.4, 2015.2, 1.2, 13.5, 8.8, 3.8, 7.0],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#34353f",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.55,
+        "chimneys": [
+          [-2.8, 0, "brick"],
+          [1.8, -1.4, "brick"]
+        ],
+        "wings": [
+          {
+            "from": -2.25,
+            "to": 2.6,
+            "out": 0.05,
+            "eave": 5.55,
+            "ridge": 6.75,
+            "features": [
+              ["T", 0.24, 4.05, 0.75, 1.25],
+              ["T", 0.5, 4.05, 0.75, 1.25],
+              ["T", 0.76, 4.05, 0.75, 1.25]
+            ]
+          },
+          {
+            "from": -0.3,
+            "to": 4.6,
+            "out": 2.0,
+            "back": true,
+            "eave": 3.6,
+            "ridge": 5.9,
+            "features": [["T", 0.5, 1.1, 1.0, 1.25]]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "g",
+            "back": true,
+            "from": 1.0,
+            "to": 4.1,
+            "out": 1.5,
+            "high": 3.1,
+            "low": 2.5,
+            "roof": "lean",
+            "features": [["k", 0.5, 1.3, 0.6, 0.7]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["S", 0.17, 1.05, 1.9, 1.25],
+          ["S", 0.385, 1.05, 1.0, 1.25],
+          ["S", 0.645, 1.05, 1.0, 1.25],
+          ["S", 0.865, 1.05, 1.9, 1.25]
+        ],
+        "l-1": [
+          ["T", 0.14, 1.1, 1.0, 1.25],
+          ["T", 0.86, 1.1, 1.0, 1.25]
+        ],
+        "g1": [
+          ["T", 0.42, 4.1, 1.1, 1.2],
+          ["k", 0.22, 4.1, 0.5, 0.6]
+        ],
+        "g-1": [
+          ["T", 0.5, 4.2, 1.3, 1.1],
+          ["k", 0.25, 4.1, 0.5, 0.6],
+          ["T", 0.3, 1.1, 1.1, 1.3]
+        ]
+      }
+    },
+    {
+      "box": [442.45, 2024.8, 1.2, 5.2, 4.4, 2.7, 2.9],
+      "shape": "flat",
+      "wall": "white",
+      "roof": "#6d6e74",
+      "parts": {
+        "plinth": 0.4,
+        "chimneys": [[1.6, -1.0, "white"]]
+      },
+      "walls": {
+        "l1": [["G", 0.42, 1.05, 1.6, 1.05]],
+        "l-1": [["T", 0.5, 1.1, 0.9, 1.1]],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [446.6, 2006.6],
+          [454, 2003.4],
+          [461.4, 2000.2]
+        ],
+        1.0,
+        0.8
+      ],
+      [
+        [
+          [434, 2000],
+          [446, 1998.3],
+          [456.6, 1996]
+        ],
+        1.0,
+        0.8
+      ]
+    ],
+    "fences": [
+      [
+        [
+          [474.6, 2014.9],
+          [482.6, 2023.6],
+          [494, 2034.8]
+        ],
+        "masonry",
+        0.45
+      ]
+    ],
+    "trees": [
+      ["broadleaf", 419.5, 2015.7, 9],
+      ["broadleaf", 422, 2019.5, 9.5],
+      ["birch", 428, 2024, 10.5],
+      ["spruce", 462.6, 2018.4, 9],
+      ["spruce", 458.8, 2020.8, 10.5],
+      ["spruce", 470.4, 2014.8, 8],
+      ["broadleaf", 459, 2066.5, 9],
+      ["broadleaf", 421.8, 1996.6, 5.5]
+    ],
+    "bushes": [
+      ["fruit", 460.8, 2025.2, 4.6],
+      ["fruit", 471.4, 2019.2, 3.6],
+      ["fruit", 445.4, 2040, 4],
+      ["fruit", 462.7, 2051.6, 3.4],
+      ["fruit", 475, 2046.8, 3.8],
+      ["fruit", 490.4, 2040.6, 3.6],
+      ["fruit", 468, 2048.8, 4],
+      ["fruit", 482, 2043.6, 3.8],
+      ["bush", 433.6, 2044, 3.2],
+      ["bush", 436, 2046, 2.8],
+      ["bush", 444.5, 2003.6, 2],
+      ["bush", 449, 2009.4, 1.2],
+      ["bush", 449.8, 2018.2, 1.4],
+      ["bush", 456.5, 2055, 2.2],
+      ["bush", 466, 2046, 2.4],
+      ["bush", 474, 2042, 2.4]
+    ],
+    "clear": [
+      [
+        [408.5, 1988],
+        [447, 1988.4],
+        [459, 1996],
+        [473.4, 2012],
+        [494, 2034],
+        [497, 2039],
+        [466, 2058.4],
+        [461, 2071],
+        [415, 2075],
+        [394, 2040],
+        [394, 2006]
+      ],
+      [
+        [215, 1980.5],
+        [300, 1982.5],
+        [380, 1986.5],
+        [405, 1987.5],
+        [405, 2006],
+        [215, 2000]
+      ]
+    ]
+  }
+}

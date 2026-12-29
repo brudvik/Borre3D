@@ -1229,10 +1229,10 @@
     },
     {
       "name": "tveiten",
-      "title": "Tveiten",
+      "title": "Tveten gård",
       "facts": [
-        "Gården Tveiten med alleen fra Borreveien. Trærne i alleen er plantet etter et skråfoto fra 1960.",
-        "Husene følger flyfotoet fra 1964. Fargene er antatt."
+        "Gården Tveten med alleen fra Borreveien. Trærne i alleen er plantet etter et skråfoto fra 1960.",
+        "Huset er tegnet i data/borre/188.json, som gjelder foran denne teksten."
       ],
       "sources": [
         "Widerøe 002601 (1960)",
@@ -1243,8 +1243,7 @@
       ],
       "basis": "map",
       "boxes": [
-        {"box": [377, 1935, 1.25, 27, 16, null, 8]},
-        {"box": [388, 1938, -0.3, 13, 8, null, 6.5]}
+        {"box": [441.4, 2015.2, 1.2, 13.5, 8.8, null, 7]}
       ]
     },
     {

@@ -274,7 +274,7 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
 
 ## Ferry, and the harbours of Horten and Moss
 
-- Storgata and Torget in Horten have [a page of their own](SOURCES-HORTEN.md).
+- Storgata and Torget in Horten have [their own page](SOURCES-HORTEN.md), and so has [Tveten](SOURCES-TVETEN.md).
 - Departures: advertisement of A/S Alpha, Moss Avis, 19 April 1960, p. 6. Assumed: which ship took which, the crossings
   at night, and the crossing time of 28 minutes.
 - Bastø I: length and width from the register of ships, the rest measured in photos from 1964 and 1965 (Normann, National

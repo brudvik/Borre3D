@@ -1,0 +1,36 @@
+{
+  "id": "BORRE-269",
+  "title": "Det lille gule uthuset på Tveten",
+  "facts": [
+    "Lite, gult uthus sør for våningshuset, med et halvrundt vindu øverst i gavlen mot veien og rødbrunt teglsteinstak"
+  ],
+  "sources": [
+    "Widerøes fargefoto nr. 002601 fra 1960, «Tveten gård, Horten» (Nasjonalbiblioteket)",
+    "Widerøes skråfoto nr. 104620 og 104630 fra 17. september 1956 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hva det ble brukt til", "Dørene er antatt"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [428.5, 2003.4, -0.4, 5.9, 5.0, 2.7, 4.5],
+      "shape": "gable",
+      "wall": "#dcc680",
+      "roof": "#8d6f62",
+      "isOutbuilding": true,
+      "parts": {
+        "boarded": true,
+        "plinth": 0.25
+      },
+      "walls": {
+        "g1": [["G2", 0.5, 0.1, 1.7, 2.0]],
+        "l-1": [
+          ["F", 0.35, 1.1, 0.7, 0.9],
+          ["F", 0.65, 1.1, 0.7, 0.9]
+        ],
+        "l1": [],
+        "g-1": []
+      }
+    }
+  ]
+}

@@ -22,6 +22,7 @@ import { buildSkoppumStation } from './skoppum-station.js';
 import { buildStation } from './station.js';
 import { buildTonsaasen } from './tonsaasen.js';
 import { buildTownHall } from './town-hall.js';
+import { buildTveten } from './tveten.js';
 import { buildVadlatun } from './vadlatun.js';
 import { addBarn, buildVassbann } from './vassbann.js';
 import { buildVestmannrod } from './vestmannrod.js';
@@ -86,6 +87,7 @@ export async function buildLandmarks() {
   buildFjugstadBarn();
   buildAdalstjernet();
   buildTonsaasen();
+  buildTveten();
   buildPlayground();
   buildFerryHarbours();
 }
