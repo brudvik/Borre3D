@@ -1,6 +1,6 @@
 /**
  * @file What stood and lay about in the harbour of Åsgårdstrand: the shed on the steamship quay, the frame beside the
- * slipway, covered floats, lamp posts, mooring poles with ropes, and fishing gear.
+ * slipway, a heap of planks and iron, lamp posts, mooring poles with ropes, and fishing gear.
  *
  * All but the fishing gear is on photos from 1958 to 1963. Crates, barrels, nets and coils of rope are imagined.
  */
@@ -8,6 +8,7 @@ import { createBuilder } from '../core/builder.js';
 import { whitePaint } from '../core/building-parts.js';
 import { QUAY } from '../core/harbour-ground.js';
 import { paint } from '../core/materials.js';
+import { createRandom } from '../core/random.js';
 import { groundHeight } from '../core/terrain.js';
 import { SEA_LEVEL } from '../ferry/berths.js';
 import { addBarrel, addCoil, addCrate, addNetHeap, addNetRack, HEMP, HOOP } from './fishing-gear.js';
@@ -20,8 +21,8 @@ const SHED_WALLS = paint('#dfddd2', { kind: 1 });
 /** Corrugated iron on its roof, with some rust. */
 const [SHED_ROOF, SHED_RUST] = ['#9aa09f', '#8a5a40'].map((colour) => paint(colour, { kind: 1, side: 2 }));
 
-/** The covered floats: brown sides, and canvas on top. */
-const [FLOAT_SIDES, FLOAT_COVER] = [paint('#6d3a33', { kind: 2 }), paint('#dcd8cb', { side: 2 })];
+/** Old planks and rusty iron beside the slipway. */
+const SCRAP = ['#6b4a3b', '#7d5a45', '#5d4a40', '#8a7a68'].map((colour) => paint(colour, { kind: 1 }));
 
 /** The poles in the harbour, with a rope between them from the quay to the pier: metres east and north. */
 const POLES = [
@@ -106,23 +107,22 @@ function buildLiftingFrame(parts) {
 }
 
 /**
- * Two floats for bathers with canvas over them, loose planks, and what the boat owners left.
+ * The heap of planks and rusty iron by the road in 1963, loose planks, and what the boat owners left. Two covered
+ * floats for bathers lay here in 1960.
  *
  * @param {Map} parts - parts of the harbour by material
  */
-function buildFloats(parts) {
-  for (const [x, y] of [
-    [428.4, -3604.8],
-    [429.5, -3607.8],
-  ]) {
-    const build = createBuilder(x, y, groundHeight(x, y), 0.36, parts);
-    const [a, b] = [2.3, 1.32];
-    build.box(a * 2, 0.5, b * 2, FLOAT_SIDES, 0, 0.12, 0);
-    for (const X of [-1.5, 1.5]) build.box(0.2, 0.2, b * 2 + 0.3, DRIFTWOOD, X, -0.06, 0);
-    build.box(a * 2 + 0.06, 0.2, b * 2 + 0.06, FLOAT_COVER, 0, 0.6, 0);
-    build.gableRoof(FLOAT_COVER, -a, a, 0, b, 0.7, 0.98, 0.03, 0.03);
-    build.obstruct(0, 0, a + 0.1, b + 0.1);
+function buildScrapHeap(parts) {
+  const random = createRandom(196307);
+  const heap = createBuilder(421.8, -3600.6, groundHeight(421.8, -3600.6), 0.3, parts);
+  for (let i = 0; i < 34; i++) {
+    const [X, Z] = [(random() - 0.5) * 3.4, (random() - 0.5) * 2.8];
+    const up = 0.42 * random() * (1 - Math.abs(X) / 2.4);
+    const size = [1.4 + random() * 2.2, 0.05 + random() * 0.1, 0.08 + random() * 0.2];
+    const turn = (random() < 0.7 ? 0 : 1.4) + (random() - 0.5) * 0.7;
+    heap.box(...size, SCRAP[i % SCRAP.length], X, up, Z, 0, turn, (random() - 0.5) * 0.2);
   }
+  heap.obstruct(0, 0, 2.3, 1.7);
   for (const [x, y, long, turn] of [
     [437, -3608.7, 3.4, 0.45],
     [435.2, -3604.6, 3.2, 0.2],
@@ -191,6 +191,6 @@ export function buildMooringPoles(parts) {
  */
 export function furnishQuay(parts) {
   buildLiftingFrame(parts);
-  buildFloats(parts);
+  buildScrapHeap(parts);
   placeHarbourLamps(parts);
 }
