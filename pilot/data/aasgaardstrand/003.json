@@ -1,0 +1,72 @@
+{
+  "id": "AASGAARDSTRAND-003",
+  "title": "Munchs hus",
+  "facts": [
+    "Fiskerstue som er dokumentert tilbake til 1830. Edvard Munch kjøpte huset i 1898 og kom hit nesten hver sommer i over tjue år",
+    "Munch bygde bislag mot gata i 1902, og ny inngangsdør og veranda mot fjorden",
+    "Åsgårdstrand kommune kjøpte huset etter Munchs død i 1944, og det åpnet som museum 1. juni 1947",
+    "Atelieret ble revet i 1946–47 og gjenreist først i 1969. Derfor står det ikke her i 1960",
+    "Hagen ble slått sammen med to nabotomter til en park med steinmur, trapper og stier ned mot stranden"
+  ],
+  "sources": [
+    "Riksantikvaren, vedtak om fredning av 23. oktober 2013, med kart og foto (riksantikvaren.no)",
+    "Borreminne 2008 og 2017 s. 84–87 (borreminne.com)",
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002652)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Veggen mot gata, og om bislaget fra 1902 fortsatt sto",
+    "Trappa fra verandaen kom i 1969. Den er ikke tegnet",
+    "Taket var svaiet i 1960-årene. Det er tegnet rett"
+  ],
+  "basis": "photo",
+  "colours": "Sennepsgult med hvite vinduer og rødt tegltak",
+  "address": "Edvard Munchs gate 25",
+  "property": "114/5",
+  "buildings": [
+    {
+      "box": [279.6, -3395, -1.19, 9.9, 6, 2.45, 4.95],
+      "shape": "gable",
+      "wall": "#b8985a",
+      "roof": "#87493c",
+      "isOld": true,
+      "base": 15.4,
+      "parts": { "plinth": 0.45, "plinthColour": "#8d8a84", "chimneys": [[-0.2, 0, "brick"]] },
+      "walls": {
+        "l-1": [
+          ["S", 0.13, 0.85, 1.05, 1.25],
+          ["S", 0.85, 0.85, 1.05, 1.25],
+          ["L", 0.47, 0.45, 0.95, 1.95, "#e4dfcf"],
+          ["F", 0.47, 1.55, 0.6, 0.55],
+          ["A", 0.47, 0.42, 2.3, 0.9]
+        ],
+        "l1": [["S", 0.15, 0.85, 1.05, 1.25], ["S", 0.8, 0.85, 1.05, 1.25], ["D", 0.5, 0.04]],
+        "g1": [["S", 0.56, 0.85, 1.05, 1.25], ["k", 0.5, 3.05, 0.6, 0.55]],
+        "g-1": [["S", 0.5, 0.85, 0.9, 1.1], ["k", 0.5, 3.05, 0.6, 0.55]]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [[[275.4, -3389.4], [290, -3383.6], [306, -3376], [321, -3368.6]], "stone", 1.1],
+      [[[283.5, -3405.5], [288, -3414.5], [293.5, -3423.5], [303, -3423]], "stone", 0.7]
+    ],
+    "trees": [
+      ["broadleaf", 289, -3391, 12],
+      ["broadleaf", 296, -3386, 11],
+      ["broadleaf", 305, -3383, 12],
+      ["broadleaf", 287, -3403, 11],
+      ["broadleaf", 294, -3398, 13],
+      ["broadleaf", 303, -3398, 10],
+      ["broadleaf", 296, -3409, 12],
+      ["broadleaf", 306, -3411, 12],
+      ["broadleaf", 316, -3387, 10],
+      ["broadleaf", 322, -3397, 9],
+      ["broadleaf", 318, -3407, 9],
+      ["broadleaf", 300, -3418, 8],
+      ["broadleaf", 310, -3376.5, 8],
+      ["fruit", 288, -3398, 3]
+    ],
+    "flagpoles": [[299, -3403, 12]]
+  }
+}
