@@ -4,7 +4,9 @@
  * The south gable, the veranda, the dormers, the chimneys and the flagpole follow a private photo from the 1960s, taken
  * from just outside the fence in the south. The east side is in Widerøe 103125 (1956). It shows a shorter house, so the
  * southern part seems to have been made longer before 1963. Places and sizes were measured in the aerial photo of
- * 18 May 1964. The photos are grey, so the colours are assumed, and so are the north and the west side.
+ * 18 May 1964. The colours of the walls and the roofs, the open lawn towards the flagpole and the row of small fruit
+ * trees behind it are in Widerøe 115412 (20 July 1963, in colour). The colour round the windows, the north side and the
+ * west side are assumed.
  */
 import { chimney, foundationStone, gables, wallBox, whitePaint } from '../core/building-parts.js';
 import { paint } from '../core/materials.js';
@@ -50,11 +52,11 @@ const HOUSE_BOARDS = paint('#e9e7df', { kind: 1, side: 2 });
 /** The darker paint round the windows. */
 const WINDOW_TRIM = paint('#6d776f');
 
-/** Dark shingles on the gabled roof. */
-const HOUSE_SHINGLES = paint('#57524d', { kind: 3, side: 2 });
+/** Reddish brown roof on the gabled house. */
+const HOUSE_SHINGLES = paint('#69504c', { kind: 3, side: 2 });
 
-/** Lighter felt on the nearly flat roof of the dormers. */
-const ROOF_FELT = paint('#85817a', { side: 2 });
+/** Bluish grey roof of the dormers. */
+const ROOF_FELT = paint('#78808a', { side: 2 });
 
 /** Barbed wire. */
 const BARBED_WIRE = paint('#5f5b55');
