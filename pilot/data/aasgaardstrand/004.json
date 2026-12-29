@@ -4,14 +4,15 @@
   "facts": [
     "Hvitt, firkantet hus med flatt tak og et mindre tårnrom på toppen, ved roten av den nordre moloen",
     "Taket hadde hvitt rekkverk hele veien rundt og en høy flaggstang",
-    "Huset sto ikke her i 1947. Da gikk vannet helt inn mot veien bak kaia, og plassen ble fylt ut etterpå"
+    "Huset sto ikke her i 1947. Da gikk vannet helt inn mot veien bak kaia, og plassen ble fylt ut etterpå",
+    "Bilene ved huset sto her på fargebildet fra juli 1963"
   ],
   "sources": [
     "Fargefoto av Widerøe 19. juli 1960 (002625) og 20. juli 1963 (115455)",
     "Flyfoto av Widerøe 1947 (BK-4541)",
     "Loddrett flyfoto 1960 (norgeibilder.no)"
   ],
-  "missing": ["Hva huset ble brukt til, og når det ble bygget", "Veggen mot nord"],
+  "missing": ["Hva huset ble brukt til, og når det ble bygget", "Veggen mot nord", "Hvilke bilmerker som sto her"],
   "basis": "photo",
   "colours": "Hvitt, med grå dør og flatt, lyst tak",
   "buildings": [
@@ -42,6 +43,14 @@
         [452, -3668],
         [420, -3600]
       ]
+    ],
+    "cars": [
+      [414.6, -3560.9, "car", "#c9c0a8", 106],
+      [411.2, -3567.2, "van", "#27304f", 106],
+      [416.2, -3566, "car", "#2c3a66", 104],
+      [413.4, -3573.8, "van", "#cfd2cf", 107],
+      [411.6, -3579.6, "car", "#8d979b", 106],
+      [443, -3658.6, "car", "#1f2126", 112]
     ]
   }
 }
