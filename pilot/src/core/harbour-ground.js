@@ -124,3 +124,21 @@ export function levelHarbour(grid) {
       for (const { height, line } of AREAS)
         if (isWithin(line, x0 + i * d, y0 - j * d)) H[j * nx + i] = Math.round(height * 100);
 }
+
+/**
+ * Sets the heights in a grid where a garden was levelled or filled.
+ *
+ * @param {Object} grid - terrain grid with its heights in centimetres
+ * @param {Array[]} gardens - the height in metres, and the edge of the area
+ */
+export function levelGardens({ x0, y0, d, nx, ny, H }, gardens) {
+  if (d > 5) return;
+  for (const [height, line] of gardens) {
+    const [xs, ys] = [line.map(([x]) => x), line.map(([, y]) => y)];
+    const [left, right] = [Math.min(...xs), Math.max(...xs)].map((x) => (x - x0) / d);
+    const [top, bottom] = [Math.max(...ys), Math.min(...ys)].map((y) => (y0 - y) / d);
+    for (let j = Math.max(0, Math.ceil(top)); j <= Math.min(ny - 1, bottom); j++)
+      for (let i = Math.max(0, Math.ceil(left)); i <= Math.min(nx - 1, right); i++)
+        if (isWithin(line, x0 + i * d, y0 - j * d)) H[j * nx + i] = Math.round(height * 100);
+  }
+}

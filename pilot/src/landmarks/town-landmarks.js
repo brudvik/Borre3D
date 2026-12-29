@@ -1,6 +1,7 @@
 /**
  * @file Builds what is drawn by hand in Åsgårdstrand.
  */
+import { buildGrandHotel } from './grand-hotel.js';
 import { buildHarbourHouse } from './harbour-house.js';
 import { buildHarbour } from './harbour.js';
 
@@ -10,4 +11,5 @@ import { buildHarbour } from './harbour.js';
 export function buildTownLandmarks() {
   buildHarbour();
   buildHarbourHouse();
+  buildGrandHotel();
 }

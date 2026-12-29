@@ -30,6 +30,8 @@ export const WEATHERING_GLSL = `
       // moss grows where the sun does not dry the tiles, and lichen makes light spots
       float a = texture2D(noiseMap, P.xz * .21).g, b = texture2D(noiseMap, P.xz * .06).r;
       float moss = smoothstep(.56, .86, a * .5 + b * .3 + fine * .12 + north * .22 + age * .14 - .1);
+      // glazed tiles and slate, which are bluish, stay clean
+      moss *= 1. - smoothstep(.002, .008, c.b - c.r);
       c = mix(c, vec3(.088, .098, .040) * (.65 + .7 * fine), moss * .72);
       float lichen = smoothstep(.9, .97, texture2D(noiseMap, P.xz * 1.9 + .4).g) * (1. - smoothstep(15., 50., d));
       c = mix(c, c * 1.35 + .02, lichen * .6);
