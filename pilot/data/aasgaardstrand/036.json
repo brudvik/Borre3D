@@ -1,0 +1,33 @@
+{
+  "id": "AASGAARDSTRAND-036",
+  "title": "Grått uthus i hagen",
+  "facts": ["Umalt, grått hus midt i en hage med frukttrær, bak Grand Hotell"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002626, 002627)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115471)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Hva huset ble brukt til"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [361.8, -3668.5, 0.28, 10.8, 7, 2.4, 4.7],
+      "shape": "gable",
+      "wall": "#a7a49c",
+      "roof": "#77736d",
+      "isOld": true,
+      "base": 16.7,
+      "parts": { "plinth": 0.2 },
+      "walls": { "g1": [["T", 0.52, 1, 1, 1]], "l1": [["D", 0.4, 0.2]] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 359, -3676, 4],
+      ["fruit", 366, -3675, 4.5],
+      ["fruit", 354, -3672, 4],
+      ["fruit", 371, -3667, 3.5]
+    ]
+  }
+}
