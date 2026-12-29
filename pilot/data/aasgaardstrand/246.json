@@ -1,0 +1,69 @@
+{
+  "id": "AASGAARDSTRAND-246",
+  "title": "Hvitt hus med rødt tak ved kornåkeren",
+  "facts": ["Hvitt hus med rødt tak på en stor plen inne på åkerkanten, med klipt hekk rundt"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002670, 002672, 002700)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115477, 115476)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Hvitt med rødt tegltak",
+  "address": "Stangs gate 23B",
+  "property": "119/35",
+  "buildings": [
+    {
+      "box": [351.4, -4127.4, -1.5, 12.8, 7.6, 3, 5.8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#b8604a",
+      "isOld": true,
+      "parts": { "plinth": 0.6, "chimneys": [[0.6, 0, "white"]] },
+      "walls": {
+        "l-1": [["T", 0.18, 1, 1.2, 1.4], ["T", 0.5, 1, 1, 1.4], ["D", 0.66, 0.1], ["T", 0.86, 1, 1, 1.4]],
+        "g1": [["T", 0.5, 1, 1, 1.4], ["T", 0.5, 3.6, 0.8, 1]],
+        "g-1": [["T", 0.5, 1, 1, 1.4], ["T", 0.5, 3.6, 0.8, 1]],
+        "l1": [["T", 0.2, 1, 1, 1.4], ["T", 0.5, 1, 1, 1.4], ["T", 0.8, 1, 1, 1.4]]
+      }
+    },
+    {
+      "box": [344.6, -4108.4, -1.5, 9.4, 5, 2.3, 2.8],
+      "shape": "gable",
+      "wall": "#8a5a45",
+      "roof": "#c4bdae",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.2 },
+      "walls": { "l-1": [["F", 0.3, 1, 0.9, 0.7], ["D", 0.75, 0.05]] }
+    },
+    {
+      "box": [364.8, -4154.2, -0.05, 8, 4.8, 2.2, 3.6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#b0654f",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.2 },
+      "walls": { "g1": [["D", 0.5, 0.05]] }
+    }
+  ],
+  "garden": {
+    "hedges": [[[[377, -4119], [377, -4152], [352, -4152]], 1.1, 0.9]],
+    "trees": [
+      ["broadleaf", 340, -4123, 6],
+      ["broadleaf", 339, -4133, 5],
+      ["broadleaf", 342, -4142, 6],
+      ["broadleaf", 341, -4149, 6],
+      ["broadleaf", 351, -4107, 7],
+      ["broadleaf", 356, -4112, 7],
+      ["broadleaf", 361, -4106, 7],
+      ["broadleaf", 367, -4110, 6],
+      ["fruit", 360, -4141, 4],
+      ["fruit", 366, -4136, 4],
+      ["broadleaf", 356, -4157, 6],
+      ["broadleaf", 360, -4164, 5],
+      ["fruit", 371, -4163, 5]
+    ]
+  }
+}
