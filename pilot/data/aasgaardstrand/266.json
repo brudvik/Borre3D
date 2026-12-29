@@ -1,0 +1,43 @@
+{
+  "id": "AASGAARDSTRAND-266",
+  "title": "Kremgult hus med stort vindu mot fjorden",
+  "facts": [
+    "Kremgult hus med lysegrønt tak, murt pipe og et uvanlig stort vindu, ved hogstfeltet",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115445, 115446)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Kremgult med lysegrønt tak",
+  "address": "Karminveien 7",
+  "property": "2/96",
+  "buildings": [
+    {
+      "box": [155.7, -3131.4, -1.55, 11, 8.4, 2.8, 4.5],
+      "shape": "gable",
+      "wall": "#e5d2ad",
+      "roof": "#cfdcd5",
+      "parts": { "plinth": 1.1, "trim": "#c98672", "chimneys": [[4, -0.4, "brick"]] },
+      "walls": {
+        "l-1": [["G", 0.24, 0.6, 2.6, 1.9], ["F", 0.62, 1, 1.2, 1.2], ["F", 0.85, 1, 1.2, 1.2]],
+        "g1": [["F", 0.5, 1, 1.1, 1.1]],
+        "g-1": [["F", 0.5, 1, 1.1, 1.1]],
+        "l1": [["F", 0.3, 1, 1.1, 1.1], ["F", 0.7, 1, 1.1, 1.1]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["spruce", 163, -3140, 8],
+      ["spruce", 166, -3134, 7],
+      ["spruce", 149, -3143, 9],
+      ["spruce", 156, -3145, 9],
+      ["broadleaf", 168, -3142, 6]
+    ]
+  }
+}
