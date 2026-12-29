@@ -45,9 +45,9 @@ function addNameBoard(name, s, side) {
   const text = signTexture(name, '#efece1', '#1d1c1a', 512, 96, '600 66px Arial,sans-serif', '#1d1c1a');
   const board = standardMaterial({ map: text });
   board.userData.isGlass = 1;
-  build.box(2.3, 0.46, 0.05, wood, 0, 1.95, 0);
+  build.box(2.3, 0.46, 0.13, wood, 0, 1.95, 0); // in front of the posts, so that they do not cover the name
   for (const q of [-1, 1])
-    build.add(new THREE.PlaneGeometry(2.2, 0.41), board, 0, 2.18, q * 0.03, 0, q > 0 ? 0 : Math.PI);
+    build.add(new THREE.PlaneGeometry(2.2, 0.41), board, 0, 2.18, q * 0.068, 0, q > 0 ? 0 : Math.PI);
   const seat = paint('#7a5a3c', { kind: 1 });
   build.box(1.8, 0.05, 0.36, seat, 4, 0.72, 0);
   for (const X of [3.3, 4.7]) build.box(0.08, 0.72, 0.32, wood, X, 0, 0);
@@ -79,7 +79,8 @@ function buildGatedCrossing(s, number) {
     const [u, v] = besideTrack(s + side * 3.4, side * 3.4);
     const sign = createBuilder(u, v, groundHeight(u, v), r);
     sign.box(0.09, 2.7, 0.09, rust, 0, 0, 0);
-    for (const tilt of [-0.55, 0.55]) sign.box(1.25, 0.17, 0.03, white, 0, 2.4, side * 0.06, 0, 0, tilt);
+    for (const tilt of [-0.55, 0.55])
+      sign.box(1.25, 0.17, 0.03, white, 0, 2.4, side * 0.06 + tilt * 0.03, 0, 0, tilt);
     sign.finish();
     obstacles.push([u, v, 0, 0.15, 0.15]);
   }

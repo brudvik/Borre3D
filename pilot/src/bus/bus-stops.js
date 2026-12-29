@@ -15,8 +15,11 @@ const POLE = { along: 3.1, across: 2.15 };
 /** At the stations, the pole stands further from the bus, so that people have room. */
 const STATION_POLE = 2.7;
 
+/** Metres from the middle of the pole to the face of the sign, clear of the pole. */
+const PLATE = 0.048;
+
 /**
- * The round sign on top of the pole.
+ * The sign on top of the pole.
  */
 function stopSign() {
   const map = canvasTexture(256, 256, (c) => {
@@ -104,11 +107,16 @@ export function buildBusStops({ route, stops }) {
     // the signs face those who come walking along the road
     const build = createBuilder(x, y, groundHeight(x, y), angle);
     build.add(new THREE.CylinderGeometry(0.03, 0.035, 2.7, 10), post, 0, 1.3, 0);
-    build.box(0.03, 0.46, 0.46, post, 0, 2.2, 0);
-    build.box(0.03, 0.72, 0.55, wood, 0, 1.16, 0);
+    build.add(new THREE.SphereGeometry(0.035, 10, 6), post, 0, 2.66, 0);
+    // a case of wood around the pole, with a little roof, holds the times
+    build.box(0.1, 0.74, 0.57, wood, 0, 1.15, 0);
+    build.box(0.2, 0.025, 0.65, wood, 0, 1.89, 0);
+    for (const y0 of [2.24, 2.53]) build.box(0.07, 0.03, 0.09, post, 0, y0, 0);
     for (const side of [-1, 1]) {
-      build.add(new THREE.PlaneGeometry(0.44, 0.44), sign, side * 0.017, 2.43, 0, 0, (side * Math.PI) / 2);
-      build.add(new THREE.PlaneGeometry(0.5, 0.667), sheet, side * 0.017, 1.52, 0, 0, (side * Math.PI) / 2);
+      // one plate on each side of the pole, held together by two clamps
+      build.box(0.012, 0.47, 0.47, post, side * (PLATE - 0.007), 2.165, 0);
+      build.add(new THREE.PlaneGeometry(0.45, 0.45), sign, side * PLATE, 2.4, 0, 0, (side * Math.PI) / 2);
+      build.add(new THREE.PlaneGeometry(0.5, 0.667), sheet, side * 0.052, 1.52, 0, 0, (side * Math.PI) / 2);
     }
     build.finish();
     obstacles.push([x, y, angle, 0.15, 0.3]);
