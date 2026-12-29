@@ -1,7 +1,10 @@
 {
   "id": "AASGAARDSTRAND-050",
-  "title": "Nytt hus med rosa tak",
-  "facts": ["Splitter nytt i 1960: tomta rundt er fortsatt bar jord og stein på flyfotoet"],
+  "title": "Hvitt hus med rosa tak",
+  "facts": [
+    "Hvitt murhus med rosa tak, bygd like før 1960",
+    "Sommeren 1960 var tomta bar jord og stein. Tre år senere var den plen, med lave gjerder på hvite stolper og en steinmur mot brannstasjonen"
+  ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002675, 002694)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115471, 115596)",
@@ -14,12 +17,12 @@
   "property": "114/61",
   "buildings": [
     {
-      "box": [182, -3712.7, -0.26, 12.6, 11, 3.6, 6],
+      "box": [182, -3712.7, -0.26, 12.6, 10.4, 3.3, 5.6],
       "shape": "gable",
       "wall": "white",
-      "roof": "#966b69",
+      "roof": "#a4694f",
       "base": 32.7,
-      "parts": { "plinth": 0.8, "trim": "#d9a94a", "chimneys": [[1, 0.3, "brick"]] },
+      "parts": { "plinth": 0.7, "trim": "#d9a94a", "chimneys": [[1, 0.3, "brick"]] },
       "walls": {
         "g1": [
           ["G", 0.38, 1.6, 1.8, 1.5],
@@ -27,9 +30,40 @@
           ["k", 0.5, 4.6, 0.5, 0.5],
           ["K", 0.38, 0.2, 1.8, 0.3]
         ],
-        "l1": [["T", 0.2, 1.7, 1.4, 1.2], ["T", 0.75, 1.7, 1.4, 1.2], ["L", 0.5, 0.8, 1.4, 2.1]],
-        "l-1": [["T", 0.3, 1.7, 1.1, 1.1], ["T", 0.7, 1.7, 1.1, 1.1], ["D", 0.5, 0.8]]
+        "l1": [
+          ["T", 0.2, 1.6, 1.4, 1.2],
+          ["T", 0.78, 1.6, 1.4, 1.2],
+          ["X", 0.5, 0.8, 2.4, 2.3, "#6b4a3a"],
+          ["D", 0.47, 0.8, 0.95, 2.05, "#a8683a"],
+          ["T", 0.57, 1.6, 0.7, 1.1]
+        ],
+        "l-1": [
+          ["X", 0.3, 0.8, 5.6, 2.3, "#6b4a3a"],
+          ["T", 0.15, 1.6, 1.1, 1.1],
+          ["T", 0.42, 1.6, 1.1, 1.1],
+          ["D", 0.6, 0.8],
+          ["T", 0.82, 1.6, 1.1, 1.1]
+        ]
       }
+    },
+    {
+      "box": [192.2, -3709.6, -0.26, 3, 2.2, 1.9, 2.2],
+      "shape": "lean",
+      "wall": "#8b98a2",
+      "roof": "#c79a45",
+      "isOutbuilding": true,
+      "from": "1963-07-20",
+      "parts": { "plinth": 0.05, "boarded": true },
+      "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] }
     }
-  ]
+  ],
+  "garden": {
+    "fences": [
+      [[[197.6, -3707.6], [183, -3704.2], [169, -3700.9]], "rail", 0.9, null, "#e9e2cf"],
+      [[[169, -3700.9], [165.8, -3718.4]], "rail", 0.9, null, "#e9e2cf"],
+      [[[165.8, -3718.8], [183, -3722.4], [189.6, -3723.6]], "rail", 0.9, null, "#e9e2cf"],
+      [[[197.6, -3707.6], [195, -3716.8], [190.5, -3718.4]], "stone", 0.6]
+    ],
+    "bushes": [["bush", 194, -3713, 0.6], ["bush", 192.5, -3715, 0.5], ["bush", 174, -3721, 0.7]]
+  }
 }
