@@ -1,0 +1,88 @@
+{
+  "id": "AASGAARDSTRAND-382",
+  "title": "Bensinkiosken og boden på havneplassen",
+  "facts": [
+    "Havneplassen midt mellom Grand Hotell og brygga: hvit bensinkiosk med gult rundt skilt på taket og to pumper, og bak den en lang, lav bygning med tegltak",
+    "Den lille, gule kiosken har grønt tak med spir. Den hvite boden mot sjøen har tre grønne dører",
+    "Et svært piletre skjulte nesten halve lagerbygningen",
+    "Skråbildene fra 1960 og 1963 og loddbildet fra 1960 viser alle husene"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002628, norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115458A, 115459B)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Hvem som drev kioskene, og når de ble revet", "Veggene mot vest"],
+  "basis": "photo",
+  "colours": "Hvitt, gult med grønt tak og grønne dører, fra skråbildene",
+  "buildings": [
+    {
+      "box": [483.3, -3758.6, 0.38, 5.8, 5.4, 2.9, 4.2],
+      "shape": "hip",
+      "wall": "white",
+      "roof": "#4b4c55",
+      "parts": { "plinth": 0.3, "chimneys": [] },
+      "walls": {
+        "g-1": [["G", 0.5, 0.9, 3, 1.5]],
+        "l1": [["G", 0.25, 0.9, 1.8, 1.5], ["D", 0.75, 0.1]],
+        "l-1": [["F", 0.5, 1.2, 1, 1]]
+      }
+    },
+    {
+      "box": [496.6, -3769.5, 0.38, 20.4, 8, 2.6, 4.6],
+      "shape": "hip",
+      "wall": "white",
+      "roof": "#a08272",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.3, "chimneys": [] },
+      "walls": {
+        "l1": [["F", 0.15, 1.1, 1, 0.9], ["F", 0.4, 1.1, 1, 0.9], ["D", 0.6, 0.05], ["F", 0.85, 1.1, 1, 0.9]],
+        "g1": [["D", 0.4, 0.05]]
+      }
+    },
+    {
+      "box": [500.8, -3782, 0.38, 3.6, 3.6, 2.5, 3.9],
+      "shape": "hip",
+      "wall": "#e8d489",
+      "roof": "#6f9a7c",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.3, "trim": "#4d6b55" },
+      "walls": { "g-1": [["O", 0.5, 1, 1.8, 1.1]], "l1": [["D", 0.5, 0.05]] }
+    },
+    {
+      "box": [524.4, -3785.7, -1.2, 10.6, 5, 2.4, 4],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#9c6350",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.2, "trim": "#4d6b55" },
+      "walls": {
+        "l-1": [["X", 0.2, 0.1, 1, 2, "#4d6b55"], ["X", 0.5, 0.1, 1, 2, "#4d6b55"], ["X", 0.8, 0.1, 1, 2, "#4d6b55"]]
+      }
+    },
+    {
+      "box": [519.6, -3762.8, 0.5, 4.4, 3.8, 2.3, 3.6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#9c6350",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.2 },
+      "walls": { "g1": [["X", 0.5, 0.1, 0.9, 1.8, "#a9a79c"]] }
+    }
+  ],
+  "garden": {
+    "pumps": [[483.7, -3763.6, 0.375], [485, -3763.1, 0.375]],
+    "trees": [
+      ["broadleaf", 513, -3764.5, 11],
+      ["broadleaf", 515.5, -3769, 10],
+      ["broadleaf", 494, -3777.8, 2.6],
+      ["broadleaf", 497, -3776.6, 2.6],
+      ["broadleaf", 500, -3775.4, 2.4]
+    ],
+    "fences": [[[[503, -3714], [513, -3711], [524, -3706.6], [538, -3703]], "stone", 0.5]]
+  }
+}
