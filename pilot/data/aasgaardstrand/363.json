@@ -1,0 +1,35 @@
+{
+  "id": "AASGAARDSTRAND-363",
+  "title": "Hus med stor gårdsplass i skogen",
+  "facts": [
+    "En stor, lys plass ligger øst for huset. Trolig var det grus eller nyplanert jord",
+    "Loddbildet fra 1960 viser takets form, retning og plass. Ingen av skråbildene rekker så langt nord"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Farger, vinduer og høyder er antatt"],
+  "basis": "map",
+  "colours": "Antatt hvitt. Taket har fått lys- eller mørkhet fra flybildet",
+  "address": "Asurveien 18",
+  "property": "2/149",
+  "buildings": [
+    {
+      "box": [210.8, -2803.4, -1.5, 8.4, 7.8, 3.2, 5.5],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#a59f94",
+      "parts": { "plinth": 0.7, "chimneys": [[0.8, 0, "brick"]] },
+      "walls": {
+        "l1": [["D", 0.5, 0.2], ["F", 0.2, 1, 1.1, 1.2], ["F", 0.8, 1, 1.1, 1.2]],
+        "l-1": [["F", 0.2, 1, 1, 1.2], ["F", 0.5, 1, 1, 1.2], ["F", 0.8, 1, 1, 1.2]],
+        "g1": [["F", 0.3, 1, 1.1, 1.2], ["F", 0.7, 1, 1.1, 1.2]],
+        "g-1": [["F", 0.5, 1, 1.1, 1.2]]
+      }
+    }
+  ],
+  "garden": { "trees": [["spruce", 203, -2795, 12], ["spruce", 200, -2805, 12], ["spruce", 207, -2790, 12]] },
+  "replaces": [[186.4, -2788.4], [210.8, -2773.5]]
+}
