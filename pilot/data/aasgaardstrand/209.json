@@ -1,0 +1,92 @@
+{
+  "id": "AASGAARDSTRAND-209",
+  "title": "Hvitt hus med svunget tak og glassveranda",
+  "facts": [
+    "Hvitt hus med høyt, svunget rødbrunt tak og veranda med vinduer i hele bredden",
+    "Stor plen helt ned til strandveien"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002658)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115485)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Hvitt med rødbrunt tegltak",
+  "address": "Dahls vei 8",
+  "property": "112/60",
+  "buildings": [
+    {
+      "box": [542.2, -4036.4, -1.3, 11, 10.6, 3, 8.2],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#8d5b4c",
+      "parts": {
+        "plinth": 1,
+        "chimneys": [[-0.4, -0.4, "white"]],
+        "wings": [{"from": -2, "to": 2.6, "out": 5.4, "eave": 2.7, "ridge": 4.8, "features": [["D", 0.5, 0.1]]}],
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": -5.4,
+            "to": 3.2,
+            "out": 2,
+            "high": 3.1,
+            "low": 2.6,
+            "roof": "lean",
+            "wall": "white",
+            "roofColour": "#8d5b4c",
+            "features": [
+              ["G", 0.12, 0.9, 1.5, 1.4],
+              ["G", 0.31, 0.9, 1.5, 1.4],
+              ["G", 0.5, 0.9, 1.5, 1.4],
+              ["G", 0.69, 0.9, 1.5, 1.4],
+              ["G", 0.88, 0.9, 1.5, 1.4]
+            ]
+          },
+          {
+            "face": "l",
+            "back": true,
+            "from": 3.2,
+            "to": 5.5,
+            "out": 2.6,
+            "high": 0.2,
+            "low": 0.1,
+            "roof": "deck",
+            "wall": "white"
+          },
+          {
+            "face": "g",
+            "from": -5,
+            "to": -1,
+            "out": 2,
+            "high": 0.2,
+            "low": 0.1,
+            "roof": "deck",
+            "wall": "white"
+          }
+        ]
+      },
+      "walls": {
+        "g1": [["T", 0.3, 1, 0.9, 1.4], ["T", 0.7, 1, 0.9, 1.4], ["T", 0.5, 4.2, 1.3, 1.3]],
+        "g-1": [["T", 0.3, 1, 0.9, 1.4], ["T", 0.7, 1, 0.9, 1.4], ["T", 0.5, 4.2, 1.3, 1.3]],
+        "l1": [["F", 0.15, 1, 1.1, 1.1], ["F", 0.85, 1, 1.1, 1.1]]
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [[[[541, -4061.6], [580, -4053.4]], 1, 0.7]],
+    "trees": [
+      ["broadleaf", 551, -4026, 6],
+      ["broadleaf", 556, -4029, 6],
+      ["broadleaf", 527, -4050, 5],
+      ["broadleaf", 530, -4055, 5],
+      ["broadleaf", 534, -4060, 5],
+      ["broadleaf", 583, -4046, 8],
+      ["broadleaf", 588, -4052, 8]
+    ]
+  },
+  "replaces": [[538, -4059]]
+}
