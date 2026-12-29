@@ -37,6 +37,7 @@ import { updateAmbience } from './sound/ambience.js';
 import { updateChurchBell } from './sound/church-bell.js';
 import { updateBusSound } from './sound/bus-sound.js';
 import { updateCrossingBells } from './sound/crossing-bell.js';
+import { updateHarbourSound } from './sound/harbour-sound.js';
 import { updateTrainSound } from './sound/train-sound.js';
 import { weather } from './weather/conditions.js';
 import { updateWeather } from './weather/weather.js';
@@ -150,6 +151,7 @@ export function renderFrame(now) {
   updateCrossingBells(dt);
   updateBusSound(dt);
   updateAmbience(dt);
+  updateHarbourSound(dt);
   drawCompass();
   renderer.info.reset();
   updateClouds(renderer, isMobile);

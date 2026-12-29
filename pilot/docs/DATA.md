@@ -23,23 +23,23 @@ get assumed windows. `trim` is the colour of the trim. Each feature is a list:
 
 The last three may be left out.
 
-| Code          | Feature                                                |
-| ------------- | ------------------------------------------------------ |
-| `T`, `t`      | window with a mullion and a transom, large and small. All windows but `Y` take a colour for the frame   |
-| `S`           | window with small panes at the top                     |
-| `F`           | plain window with two panes                            |
-| `G`           | wide window with three panes                           |
-| `Y`           | window with shutters, in the colour given              |
-| `N`           | tall window with a pointed arch                        |
-| `K`, `k`      | cellar window, small window                            |
-| `D`           | door, with steps and a canopy if it is low on the wall |
-| `B`, `P`, `V` | closed porch, open porch, glazed porch                 |
-| `L`           | light double doors, as on a barn or a garage           |
-| `G2`          | double doors in the door colour                        |
-| `X`           | hatch or panel in the given colour                     |
-| `O`           | dark opening                                           |
-| `A`, `R`      | balcony with railing, balcony with a boarded front     |
-| `W`           | terrace with steps and a parasol                       |
+| Code          | Feature                                                                                               |
+| ------------- | ----------------------------------------------------------------------------------------------------- |
+| `T`, `t`      | window with a mullion and a transom, large and small. All windows but `Y` take a colour for the frame |
+| `S`           | window with small panes at the top                                                                    |
+| `F`           | plain window with two panes                                                                           |
+| `G`           | wide window with three panes                                                                          |
+| `Y`           | window with shutters, in the colour given                                                             |
+| `N`           | tall window with a pointed arch                                                                       |
+| `K`, `k`      | cellar window, small window                                                                           |
+| `D`           | door, with steps and a canopy if it is low on the wall                                                |
+| `B`, `P`, `V` | closed porch, open porch, glazed porch                                                                |
+| `L`           | light double doors, as on a barn or a garage                                                          |
+| `G2`          | double doors in the door colour                                                                       |
+| `X`           | hatch or panel in the given colour                                                                    |
+| `O`           | dark opening                                                                                          |
+| `A`, `R`      | balcony with railing, balcony with a boarded front                                                    |
+| `W`           | terrace with steps and a parasol                                                                      |
 
 ## house-parts.json
 
@@ -79,9 +79,12 @@ of the layers is given in `tools/build.mjs`, and used in `shading/photo-surface.
 
 ## sounds/
 
-The whistle and the rolling train come from `python -m pipeline train-sound`, and the rest from `nature-sound`.
-`train-rolling`, `wind`, `birds`, `bus-idle` and `bus-drive` are loops. `bus-idle`, `bus-start` and `bus-drive` are made by the step `bus-sound`; the door and the horn of the bus were cut by hand. The `steps-` files hold several steps, one in each half second. The
-sources and the credit are in `SOURCES.md`.
+The whistle and the rolling train come from `python -m pipeline train-sound`, the sea, the gulls and the ropes from
+`harbour-sound`, and the rest from `nature-sound`. `train-rolling`, `wind`, `birds`, `waves`, `lapping`, `bus-idle`
+and `bus-drive` are loops. `bus-idle`, `bus-start` and `bus-drive` are made by the step `bus-sound`; the door and the
+horn of the bus were cut by hand. The `steps-` files hold several steps, one in each half second, and `gulls`,
+`ropes-boat` and `ropes-ship` hold four cries or creaks, one in each five seconds. The sources and the credit are in
+`SOURCES.md`.
 
 ## scene.json
 

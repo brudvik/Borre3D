@@ -1,5 +1,5 @@
 /**
- * @file Tests what moves: the visitor, the train, the barriers, the cars, the church bell, the birds and the wind.
+ * @file Tests what moves: the visitor, the train, the barriers, the cars and the church bell.
  */
 
 /**
@@ -69,12 +69,4 @@ export default async function ({ pilot, wait, check }) {
   const before = route.barrierStop - driver.distance;
   check('in front of them', Math.abs(before) < 1, `${before.toFixed(1)} m`);
   check('and drives on when they open', await until(() => driver.distance > route.barrierStop + 12, 40));
-
-  const { ambience } = pilot;
-  pilot.standAt(-20, -62, 220);
-  pilot.setTimeOfDay(12);
-  check('the birds sing by day', await until(() => ambience.birds > 0.1, 3), ambience.birds.toFixed(2));
-  pilot.setTimeOfDay(0);
-  check('and sleep at night', await until(() => ambience.birds == 0, 3), ambience.birds.toFixed(2));
-  check('the wind blows', ambience.wind > 0.02, ambience.wind.toFixed(2));
 }

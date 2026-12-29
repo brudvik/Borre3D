@@ -8,33 +8,16 @@ import { groundHeight } from '../core/terrain.js';
 import { patchMaterial } from '../shading/patch-material.js';
 import { sharedUniforms } from '../shading/uniforms.js';
 
+/** What all gulls have in common. */
+const GULL = { isGull: true, speed: 8, span: 1.25, beats: 2.6, glide: 0.6, colour: '#e9e9e6' };
+
 /**
  * The flocks: middle in metres east and north, height above the ground, radius, speed in metres per second,
  * wing span in metres, wing beats per second, and how much of the time they glide.
  */
 const FLOCKS = [
-  {
-    count: 9,
-    at: [575, -530],
-    height: 17,
-    radius: 42,
-    speed: 8,
-    span: 1.25,
-    beats: 2.6,
-    glide: 0.6,
-    colour: '#e9e9e6',
-  },
-  {
-    count: 5,
-    at: [-30, -235],
-    height: 19,
-    radius: 48,
-    speed: 8,
-    span: 1.25,
-    beats: 2.6,
-    glide: 0.6,
-    colour: '#e9e9e6',
-  },
+  { ...GULL, count: 9, at: [575, -530], height: 17, radius: 42 },
+  { ...GULL, count: 5, at: [-30, -235], height: 19, radius: 48 },
   {
     count: 8,
     at: [78, -8],
@@ -57,7 +40,14 @@ const FLOCKS = [
     glide: 0.45,
     colour: '#1a2130',
   },
+  // the harbour in Åsgårdstrand
+  { ...GULL, count: 8, at: [492, -3592], height: 15, radius: 46 },
+  // the ferry quay in Horten
+  { ...GULL, count: 7, at: [1925, 3286], height: 18, radius: 44 },
 ];
+
+/** Where the gulls are now: metres east, north and up. Empty while they sleep. */
+export const gulls = [];
 
 /** The meshes with what is needed to move them. */
 const flocks = [];
@@ -150,12 +140,14 @@ function birdAt(flock, path, time) {
  */
 export function updateBirds(time, visible) {
   const awake = visible && sharedUniforms.daylight.value > 0.45;
+  gulls.length = 0;
   for (const flock of flocks) {
     flock.mesh.visible = awake;
     if (!awake) continue;
     flock.paths.forEach((path, i) => {
       const [x, y, z] = birdAt(flock, path, time);
       const [x2, y2, z2] = birdAt(flock, path, time + 0.2);
+      if (flock.isGull) gulls.push([x, y, z]);
       bird.position.set(x, z, -y);
       bird.rotation.y = Math.atan2(y2 - y, x2 - x);
       bird.rotation.z = Math.atan2(z2 - z, Math.hypot(x2 - x, y2 - y));

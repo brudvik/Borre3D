@@ -23,6 +23,7 @@ import { crossingBells } from './sound/crossing-bell.js';
 import { train } from './railway/moving-train.js';
 import { renderFrame } from './render-loop.js';
 import { ambience } from './sound/ambience.js';
+import { harbourSounds } from './sound/harbour-sound.js';
 import { strokesLeft } from './sound/church-bell.js';
 import { surfaceAt } from './sound/ground-surface.js';
 import { initSound } from './sound/sound-engine.js';
@@ -157,6 +158,7 @@ const testApi = {
   ferry,
   strokesLeft,
   ambience,
+  harbourSounds,
   surfaceAt,
   weather,
   setWeather,

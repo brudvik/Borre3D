@@ -1,5 +1,5 @@
 /**
- * @file Tests what moves by itself: the cars, the clocks, and when the church bell strikes.
+ * @file Tests what moves by itself: the cars, the clocks, and when the church bell strikes, and where the sea is heard.
  */
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -7,6 +7,7 @@ import { test } from 'node:test';
 import { norwegianTime } from '../../src/core/norwegian-time.js';
 import { secondsBetween } from '../../src/railway/timetable.js';
 import { strokesBetween } from '../../src/sound/bell-hours.js';
+import { distanceToSea, harbourShare } from '../../src/sound/sea-nearness.js';
 import { drive } from '../../src/traffic/driver.js';
 import { barrierStop, createRoutes, pointOnRoute } from '../../src/traffic/routes.js';
 
@@ -33,6 +34,16 @@ test('the bell strikes when the clock passes an hour, and only forwards', () => 
     [18, 12],
   ])
     assert.equal(strokesBetween(a, b), null);
+});
+
+test('the sea is heard near the shore, and laps in the harbours', () => {
+  // the land rises towards the west, and the sea begins at x = 100
+  const beach = (x) => (100 - x) / 20;
+  assert.equal(distanceToSea(120, 0, beach), 0);
+  assert.ok(distanceToSea(80, 0, beach) > 14 && distanceToSea(80, 0, beach) < 40);
+  assert.equal(distanceToSea(-500, 0, beach), Infinity);
+  assert.equal(harbourShare(470, -3600), 1);
+  assert.equal(harbourShare(200, -1500), 0);
 });
 
 test('the lanes are smooth, and cars that meet have room', () => {

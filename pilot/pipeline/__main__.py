@@ -22,6 +22,7 @@ STEPS = [
     ("surfaces", "surfaces", "data/surfaces, photographed wood, tiles, stone and bark"),
     ("train-sound", "train_sound", "data/sounds, the whistle and the rolling train"),
     ("nature-sound", "nature_sound", "data/sounds, the bell, wind, birds and footsteps"),
+    ("harbour-sound", "harbour_sound", "data/sounds, the sea, the gulls and the ropes"),
     ("bus-sound", "bus_sound", "data/sounds, the engine of the bus"),
     ("scene", "scene", "terrain, plants and objects of the near area"),
     ("park", "park", "Borreparken, Steinbrygga, the lake and data/road-mask-park.jpg"),
