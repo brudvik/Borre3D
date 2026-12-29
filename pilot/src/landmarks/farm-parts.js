@@ -91,14 +91,15 @@ export function addLeanTo(build, [from, to], [wall, outer], [high, low], { walls
  * @param {number} wall - where the wall is, with the sign of its side
  * @param {number[]} size - width and height
  * @param {THREE.Material} leaf - the door
+ * @param {THREE.Material} [frame] - the boards around it
  */
-export function addFarmDoor(build, side, at, wall, [wide, high], leaf) {
+export function addFarmDoor(build, side, at, wall, [wide, high], leaf, frame = whitePaint) {
   const out = Math.sign(wall);
   const slab = (w, h, d, material, Y, away) =>
     side == 'l'
       ? build.box(w, h, d, material, at, Y, wall + out * away)
       : build.box(d, h, w, material, wall + out * away, Y, at);
-  slab(wide + 0.22, high + 0.12, 0.06, whitePaint, 0.1, 0.02);
+  slab(wide + 0.22, high + 0.12, 0.06, frame, 0.1, 0.02);
   slab(wide, high, 0.08, leaf, 0.1, 0.04);
   slab(wide + 0.5, 1.2, 0.7, foundationStone, -1.1, 0.35);
 }

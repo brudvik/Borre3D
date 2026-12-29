@@ -5,8 +5,10 @@
  * Hortens Arbeiderblad of 2 January 1931 gives the size, the logs, the turf and the fireplace. Place, direction and
  * height are from today's map and laser heights, without the wing from 1978. The west gable, the foundation and the
  * chimney follow a photo in Gjengangeren of 10 January 1995. Until 1978 the logs had no boards outside them, as
- * Tønsbergs Blad wrote on 23 March 1979. The way in was in front, towards the street, as remembered in Borre. The door
- * stands where the photo has a small window from 1978. The windows in the other walls are assumed.
+ * Tønsbergs Blad wrote on 23 March 1979. The way in was in front, towards the street, as remembered in Borre. A photo
+ * from 2012 gives the dark brown, the white windows with dark frames and the white door. That door is in the porch
+ * from 1978, by the south-west corner. Here it stands in the gable, as close to that corner as the house allowed. The
+ * windows in the other walls are assumed.
  */
 import { createBuilder } from '../core/builder.js';
 import { gables, wallBox } from '../core/building-parts.js';
@@ -15,7 +17,7 @@ import { addMesh } from '../core/meshes.js';
 import { createRandom } from '../core/random.js';
 import { groundHeight } from '../core/terrain.js';
 import { layTurf } from '../park/turf-roof.js';
-import { addFarmDoor, FARM_PLANKS } from './farm-parts.js';
+import { addFarmDoor } from './farm-parts.js';
 
 /** Middle of the house in metres, and its direction. X runs east-north-east in the house, and Z south. */
 const LODGE = [-477.05, -9.95, 0.206];
@@ -34,6 +36,9 @@ const TARRED_LOGS = ['#43342a', '#3b2e26', '#4a392d'].map((colour) => paint(colo
 
 /** The dark between the logs, and the boards along the edge of the roof. */
 const TARRED_BOARDS = paint('#30261f', { kind: 1, side: 2 });
+
+/** The door, and the bars of the windows. */
+const LODGE_WHITE = paint('#eeece4');
 
 /** Stones in the foundation. */
 const FIELD_STONES = ['#8d8a83', '#7b7973', '#9c9588'].map((colour) => paint(colour, { kind: 4 }));
@@ -134,14 +139,14 @@ function layLodgeRoof(build, floor) {
 function openLodgeWalls(build) {
   const { X, Z } = LODGE_SIZE;
   const [long, gable] = [Z + LOG.radius, X + LOG.radius];
-  const panes = (columns, crossBars) => ({ columns, crossBars });
+  const panes = (columns, crossBars) => ({ columns, crossBars, trim: TARRED_BOARDS, bars: LODGE_WHITE });
   // the west gable, as in the photo, but with the door
   build.window('g', -2.05, 0.9, 1.95, 0.9, -gable, panes(4, 3));
   build.window('g', 0, 2.95, 3.6, 0.55, -gable, panes(3, 2));
   for (const z of [-1.5, 1.5]) build.window('g', z, 0.9, 1.95, 0.9, gable, panes(4, 3));
   for (const x of [-3.2, 0.2, 3.2]) build.window('l', x, 0.9, 1.95, 0.9, -long, panes(4, 3));
   for (const x of [-3.2, 0, 3.2]) build.window('l', x, 0.9, 1.95, 0.9, long, panes(4, 3));
-  addFarmDoor(build, 'g', 0.75, -gable, [0.95, 1.95], FARM_PLANKS);
+  addFarmDoor(build, 'g', 1.75, -gable, [0.95, 1.95], LODGE_WHITE, TARRED_BOARDS);
   for (const step of [0, 1, 2, 3])
     build.box(
       0.42,
@@ -150,7 +155,7 @@ function openLodgeWalls(build) {
       FIELD_STONES[0],
       -gable - 0.2 - step * 0.36,
       -0.98 - step * 0.19,
-      0.75,
+      1.75,
     );
 }
 
