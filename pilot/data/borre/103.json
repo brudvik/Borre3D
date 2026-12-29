@@ -1,0 +1,26 @@
+{
+  "id": "BORRE-103",
+  "title": "Garasje i Anker Knutsens vei",
+  "from": "1964-05-18",
+  "facts": [
+    "Lav, gul garasje med nesten flatt, lyst tak ved det gule huset",
+    "I juni 1959 var det jorde her. Garasjen sto ferdig 18. mai 1964"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 128831 og 128833 fra 24. juni 1959 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes fargefoto nr. 185173 fra 14. juli 1968 (Nasjonalbiblioteket)"
+  ],
+  "missing": ["Når garasjen ble bygd"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-211.0, -158.0, 0.9948, 7.0, 4.8, 2.4, 2.7],
+      "shape": "flat",
+      "wall": "#d9c489",
+      "roof": "#a5a39a",
+      "walls": { "g1": [["L", 0.5, 0.1, 2.4, 2]], "l1": [["k", 0.6, 1.2, 0.7, 0.5]] },
+      "isOutbuilding": true
+    }
+  ]
+}

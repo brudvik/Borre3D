@@ -1,0 +1,57 @@
+{
+  "id": "BORRE-105",
+  "title": "Lyst hus med rødt tak i Anker Knutsens vei",
+  "from": "1964-05-18",
+  "facts": [
+    "Lyst hus med rødt tegltak og et bredt takark mot sørøst",
+    "I juni 1959 var det jorde her. Huset sto ferdig 18. mai 1964"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 128831 og 128833 fra 24. juni 1959 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes fargefoto nr. 185173 fra 14. juli 1968 (Nasjonalbiblioteket)"
+  ],
+  "missing": [
+    "Når huset ble bygd, mellom 1959 og 1964",
+    "Hvem som bygde",
+    "Bilder fra bakken",
+    "Hvordan sidene mot nordvest og sørvest så ut"
+  ],
+  "basis": "photo",
+  "address": "Anker Knutsens vei 6",
+  "property": "13/56",
+  "buildings": [
+    {
+      "box": [-229.0, -153.0, 0.9948, 11.0, 8.6, 4.4, 7.8],
+      "shape": "gable",
+      "wall": "#d5dde0",
+      "roof": "#8f5446",
+      "parts": {
+        "plinth": 0.9,
+        "chimneys": [[-0.3, 0.1, "brick"]],
+        "dormers": [
+          {
+            "at": 0.2,
+            "width": 4.4,
+            "sill": 4.5,
+            "eave": 6.0,
+            "ridge": 7.2,
+            "shape": "lean",
+            "features": [["G", 0.5, 4.75, 1.9, 1]]
+          }
+        ]
+      },
+      "walls": {
+        "g1": [["F", 0.5, 4.6, 1.2, 1.2], ["F", 0.3, 1.7, 1.2, 1.2], ["F", 0.7, 1.7, 1.2, 1.2]],
+        "g-1": [
+          ["F", 0.3, 4.4, 1.2, 1.2],
+          ["F", 0.7, 4.4, 1.2, 1.2],
+          ["F", 0.3, 1.7, 1.2, 1.2],
+          ["F", 0.7, 1.7, 1.2, 1.2]
+        ],
+        "l1": [["G", 0.25, 1.7, 1.8, 1.3], ["F", 0.75, 1.7, 1.2, 1.2]],
+        "l-1": [["F", 0.2, 1.7, 1.2, 1.2], ["D", 0.5, 1], ["F", 0.8, 1.7, 1.2, 1.2]]
+      }
+    }
+  ]
+}

@@ -1,17 +1,19 @@
 {
   "id": "BORRE-100",
-  "title": "Grunnmur i Anker Knutsens vei",
+  "title": "Gult hus i Anker Knutsens vei",
   "facts": [
-    "Her sto det en grunnmur, både i september 1956 og i juni 1959. Huset over den kom senere, og sto ferdig i mai 1964",
-    "Muren og materialene rundt den er tegnet etter bildene fra 1956 og 1959"
+    "Lysegult hus med lysegrått tak, takark med balkong og en terrasse med hvit brystning mot sørøst",
+    "Her sto det bare en grunnmur, både i september 1956 og i juni 1959. Huset over den sto ferdig 18. mai 1964"
   ],
   "sources": [
     "Widerøes skråfoto nr. 103135 fra 3. september 1956 (Nasjonalbiblioteket)",
     "Widerøes skråfoto nr. 128833 fra 24. juni 1959 (Nasjonalbiblioteket)",
     "Widerøes fargefoto fra 1960-tallet (Facebook-bildet fb_borre_085)",
-    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes fargefoto nr. 136524 fra 14. juli 1964 (Nasjonalbiblioteket)",
+    "Widerøes fargefoto nr. 185173 fra 14. juli 1968 (Nasjonalbiblioteket)"
   ],
-  "missing": ["Når huset ble ferdig", "Hvem som bygde"],
+  "missing": ["Når huset ble ferdig", "Hvem som bygde", "Hvordan siden mot nordvest så ut"],
   "basis": "photo",
   "address": "Anker Knutsens vei 4",
   "property": "13/57",
@@ -21,38 +23,53 @@
       "shape": "flat",
       "wall": "grey",
       "roof": "grey",
-      "drawn": true
+      "to": "1964-05-18"
+    },
+    {
+      "box": [-202, -165.4, 0.9948, 11.5, 8.6, 4.4, 7.8],
+      "shape": "gable",
+      "wall": "#e0cf94",
+      "roof": "#9b988d",
+      "parts": {
+        "plinth": 1,
+        "chimneys": [[-0.2, 0.1, "white"]],
+        "dormers": [
+          {
+            "at": -0.3,
+            "width": 5,
+            "sill": 4.5,
+            "eave": 6.1,
+            "ridge": 7.2,
+            "shape": "lean",
+            "features": [["F", 0.72, 4.75, 1.3, 1], ["A", 0.35, 4.5, 2.6, 1]]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -5.4,
+            "to": -1.0,
+            "out": 2.6,
+            "high": 1.0,
+            "low": 1.0,
+            "roof": "deck",
+            "wall": "#e6e4dc"
+          }
+        ]
+      },
+      "walls": {
+        "g-1": [
+          ["F", 0.27, 4.4, 1.2, 1.2],
+          ["F", 0.72, 4.4, 1.2, 1.2],
+          ["F", 0.27, 1.7, 1.2, 1.2],
+          ["F", 0.72, 1.7, 1.2, 1.2],
+          ["K", 0.6, 0.3, 0.9, 0.45]
+        ],
+        "l1": [["G", 0.7, 1.7, 1.7, 1.3], ["D", 0.3, 1], ["K", 0.8, 0.25, 0.8, 0.4]],
+        "l-1": [["F", 0.2, 1.7, 1.2, 1.2], ["D", 0.5, 1], ["F", 0.8, 1.7, 1.2, 1.2]],
+        "g1": [["F", 0.3, 4.4, 1.2, 1.2], ["F", 0.7, 4.4, 1.2, 1.2], ["G", 0.4, 1.7, 1.7, 1.3]]
+      },
+      "from": "1964-05-18"
     }
-  ],
-  "garden": {
-    "fences": [
-      [
-        [
-          [-208.4, -168.1],
-          [-202.1, -158.5],
-          [-195.6, -162.7],
-          [-201.9, -172.4],
-          [-208.4, -168.1]
-        ],
-        "footing",
-        0.7
-      ],
-      [
-        [
-          [-205.2, -170.2],
-          [-198.8, -160.6]
-        ],
-        "footing",
-        0.6
-      ],
-      [
-        [
-          [-205.2, -163.3],
-          [-198.8, -167.6]
-        ],
-        "footing",
-        0.6
-      ]
-    ]
-  }
+  ]
 }

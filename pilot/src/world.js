@@ -74,7 +74,7 @@ export async function buildWorld() {
   const whitePaint = paint('#e4e3da');
 
   for (const h of DATA.buildings) {
-    // a plot was not built on yet, and some houses are built from files of their own
+    // nothing stands on a plot, and some houses are built from files of their own
     if (h.shape == 'plot' || h.hasOwnFile) continue;
     const [x, y, angle, length, width] = h.box;
     obstacles.push([x, y, angle, length / 2 + 0.35, width / 2 + 0.35]);
