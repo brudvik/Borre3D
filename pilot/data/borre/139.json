@@ -1,0 +1,65 @@
+{
+  "id": "BORRE-139",
+  "title": "Arbeiderboligen på Gannestad",
+  "facts": [
+    "Lang, rød bygning på nordsiden av tunet, med to piper, en rekke hvitmalte vinduer mot tunet og stor dør i vestgavlen",
+    "Vinduene og pipene tyder på at folk bodde her, men hva bygningen ble brukt til i 1960, er ikke kjent"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 22265 «Gannestad pleiehjem» fra 19. mai 1950 (Facebook-bildet fb_borre_086)",
+    "Widerøes skråfoto sett fra nordvest (Facebook-bildet fb_borre_084)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hva bygningen ble brukt til", "Bilder fra bakken"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [-373.7, -85.8, -0.2967, 23.5, 10.5, 3.7, 8],
+      "shape": "gable",
+      "wall": "red",
+      "roof": "lightGrey",
+      "isOld": true,
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.4,
+        "boarded": true,
+        "chimneys": [
+          [-2.8, 0.2, "brick"],
+          [6.8, 0.2, "brick"]
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["O", 0.07, 0.1, 2.2, 2.3],
+          ["T", 0.2, 1.1, 1, 1.3],
+          ["T", 0.29, 1.1, 1, 1.3],
+          ["T", 0.38, 1.1, 1, 1.3],
+          ["T", 0.56, 1.1, 1, 1.3],
+          ["T", 0.65, 1.1, 1, 1.3],
+          ["T", 0.8, 1.1, 1, 1.3],
+          ["T", 0.92, 1.1, 1, 1.3],
+          ["D", 0.47, 0.2],
+          ["D", 0.73, 0.2]
+        ],
+        "l-1": [
+          ["T", 0.1, 1.1, 1, 1.3],
+          ["T", 0.25, 1.1, 1, 1.3],
+          ["T", 0.45, 1.1, 1, 1.3],
+          ["T", 0.7, 1.1, 1, 1.3],
+          ["T", 0.88, 1.1, 1, 1.3],
+          ["D", 0.57, 0.2]
+        ],
+        "g1": [
+          ["T", 0.25, 1.1, 1.0, 1.2],
+          ["T", 0.75, 1.1, 1.0, 1.2],
+          ["T", 0.38, 4.5, 1.0, 1.2],
+          ["T", 0.62, 4.5, 1.0, 1.2]
+        ],
+        "g-1": [
+          ["X", 0.35, 0.1, 2.4, 2.5, "#e6e3da"],
+          ["T", 0.55, 4.5, 1.0, 1.2]
+        ]
+      }
+    }
+  ]
+}
