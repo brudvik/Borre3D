@@ -1,0 +1,51 @@
+{
+  "id": "AASGAARDSTRAND-053",
+  "title": "Verksted med arker i taket",
+  "facts": ["Stort verkstedbygg med lyst platetak, stablet trelast rundt veggene og flere brede porter mot Toldergata"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002694, H-007)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115596, 115603)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Hvilken bedrift som holdt til her"],
+  "basis": "photo",
+  "address": "Toldergata 8",
+  "property": "112/4",
+  "buildings": [
+    {
+      "box": [137.2, -3749.3, -0.06, 18.4, 9.6, 3.4, 6.9],
+      "shape": "gable",
+      "wall": "#d2cfc5",
+      "roof": "#cfcfcb",
+      "base": 36.1,
+      "parts": {
+        "plinth": 0.2,
+        "gableColour": "#e8e6df",
+        "dormers": [
+          {
+            "at": -2.5,
+            "width": 5.4,
+            "sill": 3.9,
+            "eave": 5.1,
+            "ridge": 6.1,
+            "shape": "lean",
+            "features": [["T", 0.15, 4.05, 1, 0.85], ["T", 0.75, 4.05, 1, 0.85]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.1, 0.1, 2.6, 2.3, "#c2ab7c"],
+          ["L", 0.3, 0.1, 2.6, 2.3, "#c2ab7c"],
+          ["G", 0.5, 1, 2.4, 1.3],
+          ["L", 0.74, 0.1, 2.8, 2.4, "#c2ab7c"]
+        ],
+        "g1": [["T", 0.5, 4.5, 1.3, 1.1]],
+        "g-1": [["T", 0.5, 4.5, 1.3, 1.1]],
+        "l-1": [["T", 0.2, 1.4, 1.4, 1], ["T", 0.5, 1.4, 1.4, 1], ["T", 0.8, 1.4, 1.4, 1]]
+      }
+    }
+  ],
+  "garden": { "fences": [[[[112.4, -3742], [131, -3742.8]], "boards", 1.2]] }
+}
