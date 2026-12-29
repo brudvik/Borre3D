@@ -1,0 +1,54 @@
+{
+  "id": "AASGAARDSTRAND-038",
+  "title": "Hvitt hus med utbygg mot hagen",
+  "facts": ["Hvitt hus med framskutt gavl mot hagen og fjorden"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002627, 002667)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115471)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggen mot Edvard Munchs gate"],
+  "basis": "photo",
+  "address": "Edvard Munchs gate 5",
+  "property": "114/26",
+  "buildings": [
+    {
+      "box": [337.6, -3658.9, -1.31, 9.8, 7.4, 4.1, 7.2],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#905c49",
+      "isOld": true,
+      "base": 20.5,
+      "parts": {
+        "plinth": 1.4,
+        "chimneys": [[1, 0.2, "brick"], [-2.2, 0.2, "brick"]],
+        "wings": [
+          {
+            "from": -4.6,
+            "to": -0.4,
+            "out": 3.6,
+            "eave": 4.6,
+            "ridge": 6.8,
+            "back": true,
+            "features": [["T", 0.5, 5, 0.9, 1], ["T", 0.5, 2.6, 1.3, 1.05]]
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [["T", 0.75, 2.4, 1.1, 1.2]],
+        "g1": [["T", 0.3, 2.2, 1, 1.3], ["T", 0.7, 2.2, 1, 1.3], ["T", 0.5, 4.9, 0.9, 1.1]],
+        "l1": [["T", 0.2, 2.2, 1, 1.3], ["T", 0.5, 2.2, 1, 1.3], ["T", 0.8, 2.2, 1, 1.3]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 349, -3652, 5],
+      ["fruit", 355, -3657, 4],
+      ["fruit", 362, -3655, 4],
+      ["fruit", 352, -3664, 4]
+    ],
+    "hedges": [[[[340, -3646.5], [360, -3643.5]], 1.2, 1]]
+  }
+}
