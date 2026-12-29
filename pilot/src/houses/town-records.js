@@ -2,6 +2,7 @@
  * @file The houses of Åsgårdstrand, one file for each in `data/aasgaardstrand`: puts them on the ground, and adds them
  * to the register of houses.
  */
+import { isWithin } from '../core/harbour-ground.js';
 import { SCENE } from '../core/helpers.js';
 import { groundHeight } from '../core/terrain.js';
 
@@ -71,6 +72,9 @@ function isBuilt(x, y, margin) {
 /** Places of simple houses that a file says were not there. */
 const REPLACED = TOWN.flatMap(({ replaces = [] }) => replaces);
 
+/** Edges of gardens where the files list the trees themselves. */
+const CLEARED = TOWN.flatMap(({ garden }) => garden?.clear ?? []);
+
 /** Metres between a simple house and the place in a file that means it. */
 const SAME_PLACE = 1.5;
 
@@ -86,4 +90,6 @@ SCENE.farHouses = SCENE.farHouses.filter(
       }),
     ),
 );
-SCENE.westTrees = SCENE.westTrees.filter(([, x, y]) => !isBuilt(x, y, 1.5));
+SCENE.westTrees = SCENE.westTrees.filter(
+  ([, x, y]) => !isBuilt(x, y, 1.5) && !CLEARED.some((line) => isWithin(line, x, y)),
+);

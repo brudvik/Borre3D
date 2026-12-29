@@ -20,6 +20,7 @@ is never used again for another house.
 | `garden.hedges` | `[line, height, width]` |
 | `garden.flagpoles` | `[x, y, height]` |
 | `garden.trees` | `[species, x, y, height]` |
+| `garden.clear` | Edges `[[x, y], …]` where trees from the measurements of our time are left out |
 | `replaces` | Places `[x, y]` of simple houses from today's map that were not there in 1960 |
 
 Side `l1` is to the right when you look along the angle, and `g1` is the gable the angle points to.

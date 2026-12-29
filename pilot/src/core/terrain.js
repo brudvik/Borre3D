@@ -1,6 +1,7 @@
 /**
  * @file Terrain heights: grids of different resolution, looked up from the finest to the coarsest.
  */
+import { levelHarbour } from './harbour-ground.js';
 import { SCENE } from './helpers.js';
 
 /**
@@ -22,8 +23,10 @@ for (const g of [
   SCENE.wideTerrain,
   SCENE.aasgaardstrandTerrain,
   ...SCENE.westTiles,
-])
+]) {
   g.H = decodeHeights(g.h);
+  levelHarbour(g);
+}
 
 /** West edge of the detailed terrain. */
 export const NEAR_X = SCENE.nearTerrain.x0;
