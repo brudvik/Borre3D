@@ -5,7 +5,6 @@
  */
 import { state } from '../core/state.js';
 import { indoorPaint } from '../core/indoor-light.js';
-import { darkGlass } from '../core/window-glass.js';
 import { layFloorAndCeiling } from './furniture.js';
 import { createOpenHouse } from './open-house.js';
 import { furnishTownHall } from './town-hall-furniture.js';
@@ -149,15 +148,13 @@ function buildPorch(house) {
  *
  * @param {Object} house - the storey
  */
-function isStoreyShown({ look, toGround, inside, angle }) {
+function isStoreyShown({ look, inside, angle }) {
   const feet = state.eyeHeight - 1.7;
   const [dx, dy] = [state.x - inside.position.x, state.y + inside.position.z];
   const [cos, sin] = [Math.cos(angle), Math.sin(angle)];
   const [X, Z] = [dx * cos + dy * sin, dx * sin - dy * cos];
-  if (Math.abs(X) > END || Math.abs(Z) > SIDE) {
-    const door = look.number == 0 ? toGround(16.6, -5.45) : toGround(4.25, -SIDE);
-    return look.number < 2 && Math.hypot(state.x - door[0], state.y - door[1]) < 9;
-  }
+  // from outside one sees all three storeys through the windows
+  if (Math.abs(X) > END || Math.abs(Z) > SIDE) return true;
   const isByStairs = Math.abs(X - 4.25) < 3.5 && Z > -4;
   return Math.abs(feet - look.floor) < (isByStairs ? SEES_STOREY.stairs : SEES_STOREY.rooms);
 }
@@ -166,12 +163,12 @@ function isStoreyShown({ look, toGround, inside, angle }) {
  * Builds the rooms of the town hall. The visitor can always come in, but the lamps are never lit.
  *
  * @param {number[]} place - of the house, for createOpenHouse
- * @param {{wall: THREE.Material, frame: THREE.Material}} materials - of the outside
+ * @param {{wall: THREE.Material, frame: THREE.Material, clear: Object}} materials - of the outside, and the glass
  */
 export function openTownHall(place, materials) {
   const plan = DATA['town-hall'].storeys;
   const storeys = plan.map(({ floor, ceiling, walls }, number) => {
-    const look = { ...TOWN_HALL_LOOK, ...materials, floor, height: ceiling, number, glass: darkGlass() };
+    const look = { ...TOWN_HALL_LOOK, ...materials, floor, height: ceiling, number };
     const house = createOpenHouse('town-hall', place, look, () => true);
     house.isShown = () => isStoreyShown(house);
     house.lampsAreLit = () => false;

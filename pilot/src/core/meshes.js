@@ -44,12 +44,7 @@ export function buildGeometry(positions, uvs, indices) {
 export function mergeGeometries(parts, extra = []) {
   const count = parts.reduce((sum, part) => sum + part.attributes.position.count, 0);
   const merged = new THREE.BufferGeometry();
-  for (const [name, size] of [
-    ['position', 3],
-    ['normal', 3],
-    ['uv', 2],
-    ...extra,
-  ]) {
+  for (const [name, size] of [['position', 3], ['normal', 3], ['uv', 2], ...extra]) {
     const values = new Float32Array(count * size);
     let at = 0;
     for (const part of parts) {

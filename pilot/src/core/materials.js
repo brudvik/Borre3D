@@ -6,12 +6,13 @@ import { patchMaterial } from '../shading/patch-material.js';
 /**
  * Standard material with the patched shader; `kind` picks the surface relief.
  *
- * @param {Object} parts - measurements and materials of the building this belongs to
+ * @param {Object} settings - for MeshStandardMaterial, with `kind`, and `glows` for things in lamplight, which the
+ *   shadows of the clouds do not reach at night
  */
-export function standardMaterial({ kind, ...options }) {
+export function standardMaterial({ kind, glows, ...options }) {
   return patchMaterial(
     new THREE.MeshStandardMaterial({ roughness: 0.93, metalness: 0, envMapIntensity: 0.35, ...options }),
-    kind ? { kind } : {},
+    { ...(kind && { kind }), ...(glows && { glows }) },
   );
 }
 

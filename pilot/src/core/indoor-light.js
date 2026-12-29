@@ -7,7 +7,7 @@ import { linearColour, standardMaterial } from './materials.js';
 const DAY_GLOW = 0.1;
 
 /** How much the lamps give at night. */
-const LAMP_GLOW = 0.42;
+const LAMP_GLOW = 0.52;
 
 /** A group of rooms with lamps that are lit together: its materials, its globes, and whether the lamps are lit. */
 const rooms = new Map();
@@ -32,7 +32,8 @@ function roomMaterials(name) {
 export function indoorPaint(name, colour, options = {}) {
   const { cache } = roomMaterials(name);
   const key = colour + JSON.stringify(options);
-  if (!cache.has(key)) cache.set(key, lampLit(standardMaterial({ color: linearColour(colour), ...options })));
+  if (!cache.has(key))
+    cache.set(key, lampLit(standardMaterial({ color: linearColour(colour), glows: 1, ...options })));
   return cache.get(key);
 }
 
@@ -44,6 +45,8 @@ export function indoorPaint(name, colour, options = {}) {
 function lampLit(material) {
   material.emissive.copy(material.color).multiply(new THREE.Color(1, 0.84, 0.62));
   material.emissiveIntensity = DAY_GLOW;
+  // time-of-day.js leaves it alone
+  material.userData.followsRoom = true;
   return material;
 }
 
@@ -54,7 +57,7 @@ function lampLit(material) {
  * @param {THREE.Texture} map - the picture
  */
 export function indoorPicture(name, map) {
-  const material = lampLit(standardMaterial({ map, emissiveMap: map, roughness: 0.8 }));
+  const material = lampLit(standardMaterial({ map, emissiveMap: map, roughness: 0.8, glows: 1 }));
   roomMaterials(name).cache.set(material, material);
   return material;
 }
@@ -66,8 +69,12 @@ export function indoorPicture(name, map) {
  */
 export function lampGlobe(name) {
   const { globes } = roomMaterials(name);
-  if (!globes.length)
-    globes.push(standardMaterial({ color: linearColour('#f4efe0'), emissive: linearColour('#ffdfa8') }));
+  if (!globes.length) {
+    globes.push(
+      standardMaterial({ color: linearColour('#f4efe0'), emissive: linearColour('#ffdfa8'), glows: 1 }),
+    );
+    globes[0].userData.followsRoom = true;
+  }
   return globes[0];
 }
 

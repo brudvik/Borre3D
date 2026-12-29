@@ -124,3 +124,22 @@ export const GLASS_NORMAL_GLSL = `
 export const GLASS_LIGHT_GLSL = `
   totalEmissiveRadiance = roomBehind(normalize(vWorld - cameraPosition), totalEmissiveRadiance.r);
 `;
+
+/**
+ * More options for glass with a real room behind it. With `uVeil` at 1 the glass shows the imagined room, and at 0 it
+ * is clear, and only mirrors what is outside.
+ */
+export const CLEAR_GLASS_OPTIONS = { isClear: 1, extraUniforms: 1 };
+
+/** Declares the uniforms of clear glass. */
+export const CLEAR_GLASS_HEAD_GLSL = 'uniform float uVeil;uniform float uLit;';
+
+/** The same for clear glass: it hides more of the room when one looks along it. */
+export const CLEAR_GLASS_LIGHT_GLSL = `
+  {
+    vec3 eye = normalize(vWorld - cameraPosition);
+    float along = 1. - abs(dot(eye, normalize(vWorldNormal)));
+    totalEmissiveRadiance = uVeil < .004 ? vec3(0.) : uVeil * roomBehind(eye, totalEmissiveRadiance.r * uLit);
+    diffuseColor.a = mix(mix(.03, .16, daylight) + .8 * pow(along, 5.), 1., uVeil);
+  }
+`;

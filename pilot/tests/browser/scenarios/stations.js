@@ -36,7 +36,22 @@ export default async function ({ pilot, wait, check }) {
     await wait(700);
     return Math.abs((state.x - x) * sin - (state.y - y) * cos);
   };
+  /** How clear the clearest glass with a real room behind it is: 0 when one sees the room, and 1 when it is hidden. */
+  const veil = () => {
+    let least = 1;
+    pilot.scene.traverse(({ material }) => {
+      const { uVeil } = material?.userData?.u ?? {};
+      if (uVeil) least = Math.min(least, uVeil.value);
+    });
+    return least;
+  };
   try {
+    pilot.standAt(600, -700, 0);
+    await wait(1800);
+    check('far away, the windows show imagined rooms', veil() == 1, veil().toFixed(2));
+    pilot.standAt(221, 191, 171);
+    await wait(1800);
+    check('near by, one sees the real room through the windows', veil() == 0, veil().toFixed(2));
     for (const [name, place, from, side, floor] of STATIONS) {
       setHour(12);
       const reached = await walkIn(place, from, side);

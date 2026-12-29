@@ -33,6 +33,9 @@ const BORRE_WALLS = { office: -4.05, home: 2.4, rear: -0.35 };
 /** A window of the ground floor. */
 const borreWindow = (at) => ({ at, width: 1, y0: 1, y1: 2.95, kind: 'window' });
 
+/** A window of the home of the station master, which is closed. */
+const homeWindow = (at) => ({ ...borreWindow(at), isClosed: true });
+
 /** A door towards the outside. */
 const borreDoor = (at, kind) => ({
   at,
@@ -70,17 +73,17 @@ export function openBorreRooms(place, [halfLength, halfWidth], materials) {
         borreWindow(-1.7),
         borreWindow(1.7),
         borreDoor(3.4, 'shut'),
-        borreWindow(5.1),
+        homeWindow(5.1),
       ],
     },
     {
       ...along,
       at: Z,
       out: 1,
-      openings: [...[-4.6, -1.3, 4.6].map(borreWindow), borreDoor(1.8, 'shut')],
+      openings: [...[-4.6, -1.3, 4.6].map(homeWindow), borreDoor(1.8, 'shut')],
     },
     { ...across, at: -X, out: -1, openings: [] },
-    { ...across, at: X, out: 1, openings: [-3.05, 2.6].map(borreWindow) },
+    { ...across, at: X, out: 1, openings: [-3.05, 2.6].map(homeWindow) },
     {
       side: 'g',
       at: office,

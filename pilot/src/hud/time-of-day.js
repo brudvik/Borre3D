@@ -142,7 +142,12 @@ export function setTimeOfDay(hours, immediate) {
       }
       if (o.material)
         for (const q of [].concat(o.material))
-          if (q.emissiveIntensity > 0 && q.emissive && q.emissive.r + q.emissive.g + q.emissive.b > 0)
+          if (
+            !q.userData.followsRoom &&
+            q.emissiveIntensity > 0 &&
+            q.emissive &&
+            q.emissive.r + q.emissive.g + q.emissive.b > 0
+          )
             u.add(q);
     });
     lampMaterials = [...u].map((q, i) => [

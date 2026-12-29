@@ -1,13 +1,14 @@
 /**
  * @file The visitor in the train: getting on and off when the doors are open, and walking through the coaches.
  */
+import { CLEAR_WITHIN } from '../core/clear-glass.js';
 import { switchLamps } from '../core/indoor-light.js';
 import { state } from '../core/state.js';
 import { announce } from '../hud/announce.js';
 import { stepInside, walkInside } from '../visitor/cabin-walk.js';
 import { boardVehicle, leaveVehicle } from '../visitor/passenger.js';
 import { BENCHES, benchPlaces } from './coach-seats.js';
-import { COACH_ENDS, COACH_FLOOR, COACH_LAMPS } from './coach.js';
+import { COACH_ENDS, COACH_FLOOR, COACH_LAMPS, vestibuleGlass } from './coach.js';
 import { train } from './moving-train.js';
 import { STATIONS } from './stations.js';
 import { doorsAreOpen, nextStop } from './timetable.js';
@@ -191,8 +192,11 @@ export function updateDoors(dt) {
   const isAboard = coaches().includes(state.passenger?.vehicle);
   const away = Math.hypot(train.places[2].x - state.x, train.places[2].z + state.y);
   const isNear = isAboard || (away < 70 && state.hover < 30);
-  for (const { doors, inside } of coaches()) {
+  const isInSight = isNear && away < CLEAR_WITHIN + 10;
+  vestibuleGlass.look(isInSight);
+  for (const { doors, inside, glass } of coaches()) {
     inside.visible = isNear;
+    glass.look(isInSight);
     for (const { leaf, side, swing } of doors)
       leaf.rotation.y = side == platformSide ? swing * openness * openness * (3 - 2 * openness) * 1.45 : 0;
   }

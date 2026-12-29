@@ -3,7 +3,12 @@
  */
 import { WEATHERING_GLSL } from './weathering.js';
 import { CLOUD_GLSL, PEBBLE_GLSL, RELIEF_GLSL, WET_GLSL } from './shader-chunks.js';
-import { GLASS_LIGHT_GLSL, GLASS_NORMAL_GLSL } from './glass.js';
+import {
+  CLEAR_GLASS_HEAD_GLSL,
+  CLEAR_GLASS_LIGHT_GLSL,
+  GLASS_LIGHT_GLSL,
+  GLASS_NORMAL_GLSL,
+} from './glass.js';
 import { PHOTO_GLSL } from './photo-surface.js';
 import { sharedUniforms } from './uniforms.js';
 import { WATER_GLSL, WAVE_GLSL } from './waves.js';
@@ -16,6 +21,8 @@ import { WATER_GLSL, WAVE_GLSL } from './waves.js';
  */
 export function patchMaterial(material, options = {}) {
   const hasPhoto = options.kind || options.baked || options.ground || options.bark;
+  // what shines at night is not darkened by the clouds
+  const isLit = options.glows || options.glass ? ' * daylight' : '';
   const n = JSON.stringify(options);
   material.customProgramCacheKey = () => n + material.type;
   material.onBeforeCompile = (s) => {
@@ -103,6 +110,7 @@ export function patchMaterial(material, options = {}) {
   ${options.detailed ? PEBBLE_GLSL : ''}
   ${options.translucent ? 'uniform vec3 uCamera;' : ''}
   ${options.water ? `uniform sampler2D coastMap;uniform vec4 coastArea;${WAVE_GLSL}` : ''}
+  ${options.isClear ? CLEAR_GLASS_HEAD_GLSL : ''}
   ${options.fragmentHead || ''}
 `,
       )
@@ -110,7 +118,7 @@ export function patchMaterial(material, options = {}) {
         '#include <tonemapping_fragment>',
         `
   ${options.ground ? 'gl_FragColor.rgb = mirrorSky(gl_FragColor.rgb, vWorld);' : ''}
-  ${options.isIndoors ? '' : 'gl_FragColor.rgb *= mix(vec3(1.), vec3(.50, .56, .67), cloudShade(vWorld.xz));'}
+  ${options.isIndoors ? '' : `gl_FragColor.rgb *= mix(vec3(1.), vec3(.50, .56, .67), cloudShade(vWorld.xz)${isLit});`}
 #include <tonemapping_fragment>
 `,
       );
@@ -171,7 +179,11 @@ export function patchMaterial(material, options = {}) {
 `,
       );
 
-    if (options.glass) f = f.replace('#include <emissivemap_fragment>', GLASS_LIGHT_GLSL);
+    if (options.glass)
+      f = f.replace(
+        '#include <emissivemap_fragment>',
+        options.isClear ? CLEAR_GLASS_LIGHT_GLSL : GLASS_LIGHT_GLSL,
+      );
     if (options.translucent)
       f = f.replace(
         '#include <envmap_fragment>',

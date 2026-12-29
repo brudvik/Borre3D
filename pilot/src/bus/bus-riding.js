@@ -1,6 +1,7 @@
 /**
  * @file The visitor on the bus: getting on and off through the door, walking in the aisle, and sitting down.
  */
+import { CLEAR_WITHIN } from '../core/clear-glass.js';
 import { switchLamps } from '../core/indoor-light.js';
 import { state } from '../core/state.js';
 import { announce } from '../hud/announce.js';
@@ -111,7 +112,9 @@ export function updateBusDoor(dt) {
   model.openDoor(doorOpenness);
   const isAboard = state.passenger?.vehicle == model;
   const { position } = model.group;
-  model.inside.visible = isAboard || Math.hypot(position.x - state.x, position.z + state.y) < 60;
+  const away = Math.hypot(position.x - state.x, position.z + state.y);
+  model.inside.visible = isAboard || away < 65;
+  for (const glass of model.glass) glass.look(isAboard || away < CLEAR_WITHIN);
   switchLamps(BUS_LAMPS, true);
   if (!isAboard) return;
   if (timetable.next !== null) say(`Neste stopp: ${BUS_STOPS[timetable.next].name}.`);

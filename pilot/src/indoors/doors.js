@@ -45,17 +45,13 @@ function buildLeaf(leaf, width, height, { isGlazed, out, glass }, material) {
   for (const y of [0, glassFrom - rail, height - rail]) build.box(inner, rail, 0.045, material, middle, y, 0);
   build.box(inner, glassFrom - 2 * rail, 0.02, material, middle, rail, 0);
   if (!isGlazed) build.box(inner, height - glassFrom - rail, 0.02, material, middle, glassFrom, 0);
+  if (isGlazed && out)
+    oneWayPane(build, 'l', middle, glassFrom, [inner, height - glassFrom - rail], 0, out, glass);
   const brass = paint('#a98f56', { metalness: 0.6, roughness: 0.4 });
   const handle = width - Math.sign(width) * 0.07;
   for (const e of [-1, 1])
     build.box(0.11, 0.025, 0.03, brass, handle - Math.sign(width) * 0.03, 1.02, e * 0.055);
   build.finish(leaf);
-  if (!isGlazed || !out) return;
-  const glazing = createBuilder(0, 0, 0, 0);
-  oneWayPane(glazing, 'l', middle, glassFrom, [inner, height - glassFrom - rail], 0, out, glass);
-  leaf.userData.glass = new THREE.Group();
-  glazing.finish(leaf.userData.glass);
-  leaf.add(leaf.userData.glass);
 }
 
 /**
@@ -132,8 +128,6 @@ export function moveDoors(house, isUnlocked, dt) {
     const angle = 1.5 * door.openness * door.openness * (3 - 2 * door.openness);
     for (const { leaf, hinge } of door.leaves) {
       leaf.rotation.y = angle * hinge * door.swing;
-      // the glass shows an imagined room, which does not fit an open door
-      if (leaf.userData.glass) leaf.userData.glass.visible = door.openness == 0;
     }
     door.obstacle[0] = door.openness > 0.45 ? 1e6 : door.ground[0];
   }

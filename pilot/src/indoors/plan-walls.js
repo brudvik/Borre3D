@@ -13,18 +13,29 @@ const THICKNESS = { outer: 0.22, inner: 0.14 };
 const WALL_CLEARANCE = { wall: 0.24, door: 0.1 };
 
 /**
- * Frames of wood around a door or a hatch, on both sides of the wall.
+ * Frames of wood around a door or a hatch, on both sides of the wall. Outside, the lamps of the room do not reach it.
  *
  * @param {Object} house - from createOpenHouse
  * @param {Object} wall - the wall
  * @param {Object} opening - the door or the hatch
  * @param {number} thickness - of the wall
- * @param {THREE.Material} material - of the frame
  */
-function frameOpening({ inner }, { side, at }, { at: middle, width, y0, y1 }, thickness, material) {
+function frameOpening({ name, look, inner, outer }, { side, at, out = 0 }, opening, thickness) {
+  const { at: middle, width, y0, y1 } = opening;
   const depth = thickness + 0.05;
-  const box = (w, h, u, y) =>
-    side == 'l' ? inner.box(w, h, depth, material, u, y, at) : inner.box(depth, h, w, material, at, y, u);
+  const parts = out
+    ? [
+        [inner, indoorPaint(name, look.trim), -out],
+        [outer, paint(look.trim), out],
+      ]
+    : [[inner, indoorPaint(name, look.trim), 0]];
+  const box = (w, h, u, y) => {
+    for (const [build, material, to] of parts) {
+      const [d, place] = to ? [depth / 2, at + (to * depth) / 4] : [depth, at];
+      if (side == 'l') build.box(w, h, d, material, u, y, place);
+      else build.box(d, h, w, material, place, y, u);
+    }
+  };
   for (const e of [-1, 1]) box(0.1, y1 - y0 + 0.1, middle + e * (width / 2 + 0.04), y0);
   box(width + 0.18, 0.12, middle, y1 - 0.02);
 }
@@ -159,9 +170,17 @@ export function buildWall(house, wall) {
   openings.forEach((opening, i) => {
     const { kind } = opening;
     if (kind == 'window') {
-      const settings = { trim: look.frame, columns: 2, crossBars: 2, depth: thickness, ...opening.look };
+      const glass = opening.isClosed ? undefined : look.glass;
+      const settings = {
+        glass,
+        trim: look.frame,
+        columns: 2,
+        crossBars: 2,
+        depth: thickness,
+        ...opening.look,
+      };
       openWindow(outer, side, holes[i], at + (out * thickness) / 2, out, settings);
-    } else if (kind != 'gap' && kind != 'pane') frameOpening(house, wall, opening, thickness, trim);
+    } else if (kind != 'gap' && kind != 'pane') frameOpening(house, wall, opening, thickness);
     if (kind == 'door' || kind == 'shut') hangDoor(house, { ...wall, bottom }, opening);
   });
   blockWall(house, line, thickness, openings, [bottom, top]);

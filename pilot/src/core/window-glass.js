@@ -1,7 +1,7 @@
 /**
  * @file Window glass: in some rooms the lamp is on, in some it is dim, and the rest are dark.
  */
-import { BARE_GLASS_OPTIONS, coachGlassOptions } from '../shading/coach-interior.js';
+import { BARE_GLASS_OPTIONS } from '../shading/coach-interior.js';
 import { classroomGlassOptions } from '../shading/classroom.js';
 import { GLASS_OPTIONS } from '../shading/glass.js';
 import { patchMaterial } from '../shading/patch-material.js';
@@ -13,7 +13,7 @@ import { linearColour } from './materials.js';
  * @param {number} lamp - strength of the lamp in the room
  * @param {Object} [options] - what is behind the glass, for patchMaterial
  */
-function makeGlass(lamp, options = GLASS_OPTIONS) {
+export function makeGlass(lamp, options = GLASS_OPTIONS) {
   const material = patchMaterial(
     new THREE.MeshStandardMaterial({
       color: linearColour('#101417'),
@@ -57,23 +57,6 @@ export function windowMaterial(alwaysLit) {
   }
   return windowMaterials[alwaysLit ? 1 : (windowCount++ * 5 + (windowCount >> 3)) % 8];
 }
-
-/**
- * Glass of a room where the lamps are off, also at night.
- */
-export function darkGlass() {
-  windowMaterial(true);
-  return windowMaterials[2];
-}
-
-/**
- * Glass in the side of a coach, with the benches of the saloon behind it.
- *
- * @param {number} pitch - metres from one pair of windows to the next
- * @param {number} end - metres from the middle of the coach to the end wall of the saloon
- * @param {number} sill - height of the lower edge of the windows
- */
-export const coachGlass = (pitch, end, sill) => makeGlass(1.1, coachGlassOptions(pitch, end, sill));
 
 /** Glass of barns, sheds and garages, made on first use. */
 let outhousePane = null;

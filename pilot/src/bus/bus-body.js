@@ -8,7 +8,8 @@ import { createBuilder } from '../core/builder.js';
 import { indoorPaint } from '../core/indoor-light.js';
 import { canvasTexture, paint, standardMaterial } from '../core/materials.js';
 import { oneWayPane } from '../core/open-walls.js';
-import { bareGlass, coachGlass } from '../core/window-glass.js';
+import { clearGlass } from '../core/clear-glass.js';
+import { coachGlassOptions } from '../shading/coach-interior.js';
 import { headlights } from '../outdoors/car-model.js';
 import { BUS, addVault, bendPanel, endCurve, sidePanel } from './bus-shapes.js';
 
@@ -244,14 +245,16 @@ function addDestination(group, place) {
  * Builds the body without the wheels and the door.
  *
  * @param {THREE.Group} group - the bus
- * @returns {THREE.Mesh[]} the signs for Horten and for Skoppum
+ * @param {Object} bare - glass from clearGlass, for the front and the back
+ * @returns {{signs: THREE.Mesh[], saloon: Object}} the signs for Horten and for Skoppum, and the glass of the sides
  */
-export function buildBusBody(group) {
+export function buildBusBody(group, bare) {
   const build = createBuilder(0, 0, 0, 0);
   const paints = bodyPaints();
   const { blue, grey, black, metal } = paints;
   const { skirt, belt, eaves, half } = BUS;
-  const glass = { saloon: coachGlass(PITCH, 4.6, BUS.window.sill), bare: bareGlass() };
+  const saloon = clearGlass(1.1, coachGlassOptions(PITCH, 4.6, BUS.window.sill));
+  const glass = { saloon: saloon.material, bare: bare.material };
   for (const side of [-1, 1]) addSide(build, side, paints, glass);
   for (const end of [-1, 1]) {
     bendPanel(build, endCurve(end), skirt, belt, blue);
@@ -286,5 +289,5 @@ export function buildBusBody(group) {
     );
   build.box(0.05, 0.05, 1.3, metal, -half - 0.03, 0.62, 0);
   build.finish(group);
-  return [addDestination(group, 'HORTEN'), addDestination(group, 'SKOPPUM')];
+  return { signs: [addDestination(group, 'HORTEN'), addDestination(group, 'SKOPPUM')], saloon };
 }

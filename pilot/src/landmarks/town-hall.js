@@ -6,7 +6,8 @@ import { chimneyBrick, specialBox } from '../core/building-parts.js';
 import { canvasTexture, paint, standardMaterial } from '../core/materials.js';
 import { openWall, openWindow } from '../core/open-walls.js';
 import { random, randomBetween } from '../core/random.js';
-import { darkGlass } from '../core/window-glass.js';
+import { clearGlass } from '../core/clear-glass.js';
+import { GLASS_OPTIONS } from '../shading/glass.js';
 import { openTownHall } from '../indoors/town-hall-rooms.js';
 import { buildStartMemorial } from './start-memorial.js';
 
@@ -67,8 +68,9 @@ function addTownHallBalcony({ build, concrete, br, whiteMat }) {
  * @param {Object} build - builder from createBuilder
  * @param {THREE.Material[]} materials - of the plinth and of the plaster
  * @param {THREE.Material} trim - of the frames
+ * @param {THREE.Material} glass - of the windows
  */
-function buildFronts(build, [plinth, plaster], trim) {
+function buildFronts(build, [plinth, plaster], trim, glass) {
   const openings = DATA['town-hall'].storeys.flatMap(({ walls }) => walls.filter(({ out }) => out));
   for (const [side, out] of [
     ['l', -1],
@@ -103,7 +105,7 @@ function buildFronts(build, [plinth, plaster], trim) {
         [{ material, thickness: 0.1, offset: 0 }],
       );
     }
-    const look = { trim, sill: false, glass: darkGlass(), depth: 0.3 };
+    const look = { trim, sill: false, glass, depth: 0.3 };
     for (const [a, b, y0, y1] of joinHoles(
       all.filter(({ kind }) => kind == 'pane').map(({ span, y0, y1 }) => [...span, y0, y1]),
     )) {
@@ -164,7 +166,8 @@ export function buildTownHall() {
   pl.repeat.set(1 / 1.7, 1 / 1.05);
   pl.offset.set(0.5, 0);
   const wallMat = standardMaterial({ map: pl });
-  buildFronts(build, [basementMat, wallMat], br);
+  const clear = clearGlass(0.02, GLASS_OPTIONS);
+  buildFronts(build, [basementMat, wallMat], br, clear.material);
   const e = 0.5,
     roofX = L / 2 + e,
     roofZ = B / 2 + e,
@@ -185,6 +188,6 @@ export function buildTownHall() {
   for (const X of [-L / 2 + 0.25, -3, 8.2, L / 2 - 0.25])
     for (const q of [-1, 1]) build.box(0.1, 6.9, 0.1, br, X, 33.5, q * (B / 2 + 0.08));
   build.finish();
-  openTownHall([x, y, 0, t], { wall: wallMat, frame: br });
+  openTownHall([x, y, 0, t], { wall: wallMat, frame: br, clear });
   buildStartMemorial();
 }

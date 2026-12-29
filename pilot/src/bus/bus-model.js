@@ -5,7 +5,7 @@ import { createBuilder } from '../core/builder.js';
 import { indoorPaint } from '../core/indoor-light.js';
 import { paint } from '../core/materials.js';
 import { oneWayPane, openWall } from '../core/open-walls.js';
-import { bareGlass } from '../core/window-glass.js';
+import { clearGlass } from '../core/clear-glass.js';
 import { BUS_LAMPS, buildBusBody } from './bus-body.js';
 import { buildBusInterior } from './bus-interior.js';
 import { BUS } from './bus-shapes.js';
@@ -78,21 +78,23 @@ function addDoorLeaf(group, end, glass) {
 /**
  * Builds the bus.
  *
- * @returns {{group: THREE.Group, inside: THREE.Group, turnWheels: function(number): void,
+ * @returns {{group: THREE.Group, inside: THREE.Group, glass: Object[], turnWheels: function(number): void,
  *   openDoor: function(number): void, showDestination: function(boolean): void}}
  */
 export function buildBus() {
   const group = new THREE.Group();
-  const [toHorten, toSkoppum] = buildBusBody(group);
+  const bare = clearGlass(0.5);
+  const { signs, saloon } = buildBusBody(group, bare);
+  const [toHorten, toSkoppum] = signs;
   const inside = new THREE.Group();
   buildBusInterior(inside);
   group.add(inside);
   const wheels = [addWheels(group, BUS.axles.front, 0.24), addWheels(group, BUS.axles.back, 0.46)];
-  const glass = bareGlass();
-  const leaves = [-1, 1].map((end) => addDoorLeaf(group, end, glass));
+  const leaves = [-1, 1].map((end) => addDoorLeaf(group, end, bare.material));
   return {
     group,
     inside,
+    glass: [bare, saloon],
     turnWheels: (metres) => {
       for (const axle of wheels) axle.rotation.z = -metres / BUS.wheel;
     },

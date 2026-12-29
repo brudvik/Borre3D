@@ -7,9 +7,11 @@
  * is where its middle is across that, `out` is 1 or -1 for the outside of an outer wall and 0 for an inner wall. An
  * opening is `{ at, width, y0, y1, kind }`, where kind is `window`, `door`, `shut` (a door that never opens),
  * `hatch`, `gap`, or
- * `pane` (a hole for a window that is made elsewhere).
+ * `pane` (a hole for a window that is made elsewhere). A window with `isClosed` belongs to a room that is not built, so
+ * one cannot see into it.
  */
 import { createBuilder } from '../core/builder.js';
+import { CLEAR_WITHIN, clearGlass } from '../core/clear-glass.js';
 import { indoorPaint, switchLamps } from '../core/indoor-light.js';
 import { obstacles } from '../core/meshes.js';
 import { scene } from '../core/stage.js';
@@ -29,11 +31,13 @@ const openHouses = [];
  *
  * @param {string} name - name of the house, which its lamps share
  * @param {number[]} place - metres east and north, height of the floor, and direction in radians
- * @param {Object} look - materials `wall` and `frame` outside, colours `panel`, `paint`, `trim` and `door` inside, and
- *   the heights `dado` and `height`
+ * @param {Object} settings - materials `wall` and `frame` outside, colours `panel`, `paint`, `trim` and `door`
+ *   inside, and the heights `dado` and `height`. Several houses can share the glass `clear`, from clearGlass
  * @param {function(): boolean} isOpen - are the doors unlocked now?
  */
-export function createOpenHouse(name, [x, y, z, angle], look, isOpen) {
+export function createOpenHouse(name, [x, y, z, angle], settings, isOpen) {
+  const clear = settings.clear ?? clearGlass(0.5);
+  const look = { ...settings, clear, glass: clear.material };
   const [cos, sin] = [Math.cos(angle), Math.sin(angle)];
   const toGround = (X, Z) => [x + cos * X + sin * Z, y + sin * X - cos * Z];
   const inside = new THREE.Group();
@@ -102,9 +106,11 @@ export function updateOpenHouses(dt) {
     const away = Math.hypot(state.x - house.inside.position.x, state.y + house.inside.position.z);
     const isShown = !house.isShown || house.isShown();
     house.inside.visible = isShown && away < DRAWN_WITHIN && !state.orbiting;
-    if (!house.inside.visible) continue;
     const isOpen = house.isOpen();
-    switchLamps(house.name, house.lampsAreLit ? house.lampsAreLit() : isOpen);
+    const isLit = house.lampsAreLit ? house.lampsAreLit() : isOpen;
+    house.look.clear.look(house.inside.visible && away < CLEAR_WITHIN, isLit);
+    if (!house.inside.visible) continue;
+    switchLamps(house.name, isLit);
     const isInside = !state.flying && isVisitorInside(house);
     state.isIndoors ||= isInside;
     moveDoors(house, isOpen || isInside, dt);

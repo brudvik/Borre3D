@@ -8,7 +8,8 @@ import { createBuilder } from '../core/builder.js';
 import { indoorPaint } from '../core/indoor-light.js';
 import { paint } from '../core/materials.js';
 import { openWall, oneWayPane } from '../core/open-walls.js';
-import { bareGlass, coachGlass } from '../core/window-glass.js';
+import { clearGlass } from '../core/clear-glass.js';
+import { coachGlassOptions } from '../shading/coach-interior.js';
 import { buildCoachInterior } from './coach-seats.js';
 import { arch, extrudeProfile } from './vehicle-parts.js';
 
@@ -122,7 +123,7 @@ function addEndWalls(build, end, { length, boards, trim }, isOpen) {
   if (!isOpen) {
     build.box(0.05, 1.98, 0.72, boards, at, SIDE_DOOR.sill, 0);
     build.box(0.03, 1.98, 0.72, brown, at - end * 0.04, SIDE_DOOR.sill, 0);
-    build.box(0.04, 0.8, 0.5, END_GLASS, at + end * 0.03, 2.25, 0);
+    build.box(0.04, 0.8, 0.5, vestibuleGlass.material, at + end * 0.03, 2.25, 0);
   }
   for (const Z of [-0.4, 0.4]) build.box(0.09, 2.05, 0.08, trim, at + end * 0.03, 1.24, Z);
   build.box(0.5, 0.06, 1.1, paint('#23221f'), at + end * 0.25, 1.14, 0);
@@ -147,7 +148,7 @@ function addEndWalls(build, end, { length, boards, trim }, isOpen) {
 }
 
 /** Glass in the doors: nothing behind it but the vestibule. */
-const END_GLASS = bareGlass();
+export const vestibuleGlass = clearGlass(0.5);
 
 /**
  * One door in the side of a coach, which turns on its hinges.
@@ -171,7 +172,7 @@ function addSideDoor(group, X, side, boards) {
     { material: boards, thickness: 0.03, offset: side * 0.01 },
     { material: indoorPaint(COACH_LAMPS, '#6b4022'), thickness: 0.02, offset: -side * 0.015 },
   ]);
-  oneWayPane(build, 'l', middle, 0.95, [0.48, 0.85], side * 0.01, side, END_GLASS);
+  oneWayPane(build, 'l', middle, 0.95, [0.48, 0.85], side * 0.01, side, vestibuleGlass.material);
   const brass = paint('#a98f56', { metalness: 0.6, roughness: 0.4 });
   build.box(0.12, 0.03, 0.05, brass, end > 0 ? from + 0.1 : to - 0.1, 0.85, side * 0.05);
   build.box(0.12, 0.03, 0.05, brass, end > 0 ? from + 0.1 : to - 0.1, 0.85, -side * 0.05);
@@ -245,7 +246,7 @@ function addPassage(build, length, end) {
  * @param {{length: number, pairs: number, passage: number}} type - length, pairs of windows, and the end where one can
  *   walk on to the next coach
  * @param {Object} materials - boards, trim, roof, blackMat and metalMat
- * @returns {{doors: Object[], inside: THREE.Group}}
+ * @returns {{doors: Object[], inside: THREE.Group, glass: Object}} with the glass from clearGlass
  */
 export function buildCoach(group, { length, pairs, passage }, materials) {
   const build = createBuilder(0, 0, 0, 0);
@@ -253,8 +254,8 @@ export function buildCoach(group, { length, pairs, passage }, materials) {
   const saloon = length - 2 * COACH_ENDS.saloon;
   const coach = { length, windows, boards: materials.boards, trim: materials.trim };
   addOutside(build, length, materials);
-  const glass = coachGlass(saloon / pairs, saloon / 2, WINDOW.sill);
-  for (const side of [-1, 1]) addSideWall(build, side, coach, glass);
+  const glass = clearGlass(1.1, coachGlassOptions(saloon / pairs, saloon / 2, WINDOW.sill));
+  for (const side of [-1, 1]) addSideWall(build, side, coach, glass.material);
   for (const end of [-1, 1]) addEndWalls(build, end, coach, end == passage);
   if (passage < 0) addPassage(build, length, passage);
   const outer = arch(COACH_HALF_WIDTH + 0.08, WALL.top, 3.98);
@@ -275,5 +276,5 @@ export function buildCoach(group, { length, pairs, passage }, materials) {
   for (const side of [-1, 1])
     for (const end of [-1, 1])
       doors.push(addSideDoor(group, end * (length / 2 - COACH_ENDS.door), side, materials.boards));
-  return { doors, inside };
+  return { doors, inside, glass };
 }

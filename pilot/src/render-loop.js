@@ -21,6 +21,7 @@ import { updateClouds } from './shading/clouds.js';
 import { skyDome } from './shading/sky.js';
 import { sharedUniforms, sunDirection } from './shading/uniforms.js';
 import { churchShadowView, updateChurchLight } from './church/rooms/church-rooms.js';
+import { updateClearGlass } from './core/clear-glass.js';
 import { updateOpenHouses } from './indoors/open-house.js';
 import { updateLife } from './life/life.js';
 import { updateClocks } from './railway/station-clock.js';
@@ -118,6 +119,7 @@ export function renderFrame(now) {
   updateFerryRide();
   showEastShore();
   updateOpenHouses(dt);
+  updateClearGlass(dt);
   updateIndoorLight(sharedUniforms.daylight.value);
   updateChurchLight();
   updateClocks();
