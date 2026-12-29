@@ -76,7 +76,7 @@ export function addPost(build, X, Z, top, wood, thick = 0.115) {
  * @param {number} wide - metres
  * @returns {number} height of the post
  */
-function layWalkway(build, long, outer, wide) {
+function layPlanking(build, long, outer, wide) {
   const boards = Math.round(wide / 0.21);
   const board = wide / boards;
   for (let i = 0; i < boards; i++) {
@@ -156,7 +156,7 @@ export function buildTownQuay(parts) {
       front,
       (x, y, long, angle) => {
         const build = createBuilder(x, y, 0, angle, parts);
-        const top = layWalkway(build, long, 0, 1.6);
+        const top = layPlanking(build, long, 0, 1.6);
         rememberPost(x, y, angle, -long / 2 + 0.2, -0.03, top - 0.12);
         build.box(long + 0.05, QUAY - 0.2 - SEABED, 0.6, foundationStone, 0, SEABED, 1.92);
         // slabs of different lengths
@@ -198,7 +198,7 @@ export function buildPierWalkway(line, half, parts) {
     line,
     (x, y, long, angle) => {
       const build = createBuilder(x, y, 0, angle, parts);
-      const top = layWalkway(build, long + 0.03, -half - wide, wide);
+      const top = layPlanking(build, long + 0.03, -half - wide, wide);
       rememberPost(x, y, angle, -long / 2 + 0.2, -half - wide - 0.03, top - 0.12);
       layFloor(x, y, angle, long, [-half - wide - 0.05, -half], WALKWAY);
     },
