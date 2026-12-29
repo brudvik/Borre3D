@@ -1,0 +1,57 @@
+{
+  "id": "BORRE-172",
+  "title": "Hus med to tak innerst i hagen på Hallingstad",
+  "facts": [
+    "Lyst hus i to deler med hvert sitt tak av lys eternitt, og pipe på den innerste delen",
+    "Bare den ene enden er med i skråfotoet fra 1959"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 128834 fra 24. juni 1959 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hvem som bodde her", "Når det ble bygd", "Farger: begge bildene er svart-hvite"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [178.6, -405.6, -0.61, 9.4, 5.8, 3, 5],
+      "shape": "gable",
+      "wall": "#b9ad92",
+      "roof": "#b3b0a6",
+      "parts": {
+        "plinth": 0.3
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.18, 1.1, 1.1, 1.2],
+          ["F", 0.5, 1.1, 1.1, 1.2],
+          ["F", 0.86, 1.1, 1.1, 1.2]
+        ],
+        "l-1": [
+          ["F", 0.3, 1.1, 1, 1],
+          ["F", 0.7, 1.1, 1, 1]
+        ],
+        "g-1": [["F", 0.5, 1.1, 1.2, 1.1]],
+        "g1": []
+      }
+    },
+    {
+      "box": [185.7, -411.7, -0.61, 6, 5.2, 3.2, 5.4],
+      "shape": "gable",
+      "wall": "#b9ad92",
+      "roof": "#b3b0a6",
+      "parts": {
+        "plinth": 0.3,
+        "chimneys": [[0.8, -0.5, "dark"]]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.3, 1.1, 1.1, 1.2],
+          ["D", 0.7, 0.2]
+        ],
+        "l-1": [["F", 0.5, 1.1, 1, 1]],
+        "g1": [["F", 0.5, 1.1, 1.2, 1.2]],
+        "g-1": []
+      }
+    }
+  ]
+}
