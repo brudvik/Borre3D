@@ -43,6 +43,31 @@ function layTrack(line) {
 }
 
 /**
+ * Position and direction on the smooth curve between two points of a track.
+ *
+ * @param {number[][]} all - from layTrack
+ * @param {number} i - the point before
+ * @param {number} u - the part of the way to the next point
+ * @returns {number[]} east, north and direction
+ */
+function curveBetween(all, i, u) {
+  const [a, b] = [all[i], all[i + 1]];
+  const [before, after] = [all[i - 1] ?? a, all[i + 2] ?? b];
+  const length = b[3] - a[3];
+  const value = [];
+  const slope = [];
+  for (const k of [0, 1]) {
+    const leaving = ((b[k] - before[k]) / (b[3] - before[3])) * length;
+    const arriving = ((after[k] - a[k]) / (after[3] - a[3])) * length;
+    const way = b[k] - a[k];
+    const [square, cube] = [3 * way - 2 * leaving - arriving, leaving + arriving - 2 * way];
+    value.push(a[k] + u * (leaving + u * (square + u * cube)));
+    slope.push(leaving + u * (2 * square + u * 3 * cube));
+  }
+  return [...value, Math.atan2(slope[1], slope[0])];
+}
+
+/**
  * A track: where it is at any distance from its start.
  *
  * @param {number[][]|function(): number[][]} line - points to pass through
@@ -66,12 +91,8 @@ export function createTrack(line) {
     const A = all[a],
       B = all[b],
       u = (s - A[3]) / (B[3] - A[3]);
-    return [
-      A[0] + (B[0] - A[0]) * u,
-      A[1] + (B[1] - A[1]) * u,
-      A[2] + (B[2] - A[2]) * u,
-      Math.atan2(B[1] - A[1], B[0] - A[0]),
-    ];
+    const [east, north, angle] = curveBetween(all, a, u);
+    return [east, north, A[2] + (B[2] - A[2]) * u, angle];
   };
   return {
     /** East, north, height and direction at a distance from the start. */

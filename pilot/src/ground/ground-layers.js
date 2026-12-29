@@ -4,7 +4,16 @@
  * Coarse terrain is lowered where there is finer terrain above it.
  */
 import { SCENE } from '../core/helpers.js';
-import { EAST, insideFar, insideNear, insidePark, insideWide, isCovered, westTile } from '../core/terrain.js';
+import {
+  EAST,
+  insideCrossing,
+  insideFar,
+  insideNear,
+  insidePark,
+  insideWide,
+  isCovered,
+  westTile,
+} from '../core/terrain.js';
 
 /**
  * How far a tile on the way to Skoppum or Horten is lowered at a point.
@@ -39,8 +48,13 @@ function isInMoss(x, y) {
 
 /** Every terrain mesh: the grid, the name of its picture, and how far it is lowered at a point. */
 export const GROUND_LAYERS = [
-  { grid: SCENE.nearTerrain, name: 'near', lowerBy: () => 0 },
-  { grid: SCENE.parkTerrain, name: 'park', lowerBy: (x, y) => (insideNear(x, y, 4) ? 5 : 0) },
+  { grid: SCENE.crossingTerrain, name: 'crossing', lowerBy: () => 0 },
+  { grid: SCENE.nearTerrain, name: 'near', lowerBy: (x, y) => (insideCrossing(x, y, 0.1) ? 14 : 0) },
+  {
+    grid: SCENE.parkTerrain,
+    name: 'park',
+    lowerBy: (x, y) => (insideCrossing(x, y, 0.1) ? 14 : insideNear(x, y, 4) ? 5 : 0),
+  },
   ...SCENE.westTiles.map((tile) => ({
     grid: tile,
     name: tile.picture,

@@ -19,6 +19,7 @@ import { initHud, initPlayButton, initToolbar } from './hud/toolbar.js';
 import { initJoystick } from './input/joystick.js';
 import { initKeyboard } from './input/keyboard.js';
 import { initPointerInput } from './input/pointer.js';
+import { crossingBells } from './sound/crossing-bell.js';
 import { train } from './railway/moving-train.js';
 import { renderFrame } from './render-loop.js';
 import { ambience } from './sound/ambience.js';
@@ -150,6 +151,7 @@ const testApi = {
   timeOfDay: () => timeOfDay,
   gait,
   train,
+  crossingBells,
   cars,
   bus,
   ferry,

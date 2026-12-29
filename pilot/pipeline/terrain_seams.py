@@ -10,7 +10,7 @@ from .raster import blur
 from .wide_terrain import FAR_AWAY
 
 SEAM_WIDTH = 12  # metres
-LEVEL_CROSSING = (334, 219)
+LEVEL_CROSSING = (341.5, 223.1)
 
 
 def _heights(grid):

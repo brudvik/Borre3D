@@ -1,6 +1,7 @@
 /**
  * @file Where the cars drive: the right-hand lane of Raveien and Sandeveien, in both directions.
  */
+import { RAVEIEN_CROSSING } from '../railway/crossings.js';
 
 /** From the middle of the road to the middle of the lane, in metres. */
 const LANE = 1.5;
@@ -140,10 +141,10 @@ export function pointOnRoute(route, distance) {
 }
 
 /** The level crossing on Raveien: metres east and north. */
-export const CROSSING = [334, 219.3];
+export const CROSSING = RAVEIEN_CROSSING.at;
 
-/** Metres from the middle of the crossing to the middle of a car that waits. The barrier is 5.4 metres out. */
-const WAIT_BEFORE_CROSSING = 9;
+/** Metres from the middle of the crossing to the middle of a car that waits. The barrier is 6 metres out. */
+const WAIT_BEFORE_CROSSING = 10.5;
 
 /**
  * Where on a route a car must wait when the barriers are down.

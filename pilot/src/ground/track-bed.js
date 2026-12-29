@@ -5,6 +5,7 @@
  * point beside the track would cover the ballast.
  */
 import { smoothstep } from '../core/helpers.js';
+import { ASPHALT_TOP, besideCrossingRoad } from '../railway/crossings.js';
 
 /** Metres from the middle of the track to the edge of the bed. The top of the ballast ends at 1.65 metres. */
 const BED_HALF_WIDTH = 1.8;
@@ -23,6 +24,18 @@ const [ROAD_LEVEL, ROAD_DOWN] = [3.2, 8];
 
 /** Metres along the track from the edge of the road to where the ballast is bare. */
 const ROAD_EDGE = 2.5;
+
+/** The same where the road has asphalt between the rails. */
+const PAVED_EDGE = 1;
+
+/** Metres from the middle of the track where paved road is level with the rails, and where it is as it was. */
+const [PAVED_LEVEL, PAVED_DOWN] = [2.1, 11];
+
+/** Metres from the middle of the track where the ground beside a paved road falls towards it, and how steeply. */
+const [VERGE, VERGE_SLOPE] = [7, 0.12];
+
+/** Metres beside paved road where the ground goes over into how it was. */
+const PAVED_SIDE = 3;
 
 /** Digging in one place lowers the ground beside it too, so a few rounds are enough. */
 const ROUNDS = 12;
@@ -75,6 +88,22 @@ export function drawnHeight({ grid, lowerBy }, x, y) {
 }
 
 /**
+ * How far the ground may reach above the level of the track at a point in its bed.
+ *
+ * @param {Object[]} crossings - LEVEL_CROSSINGS
+ * @param {number} x - metres east of the origin
+ * @param {number} y - metres north of the origin
+ */
+function highestAt(crossings, x, y) {
+  return crossings.reduce((highest, crossing) => {
+    const isPaved = crossing.heading !== undefined;
+    const [road, edge] = isPaved ? [ASPHALT_TOP + 0.01, PAVED_EDGE] : [ROAD_AT_PLANKS, ROAD_EDGE];
+    const outside = smoothstep(0, edge, besideCrossingRoad(crossing, x, y));
+    return Math.max(highest, road + (HIGHEST - road) * outside);
+  }, HIGHEST);
+}
+
+/**
  * Points across and along the bed of a track: metres east and north, and how high the ground may reach there.
  *
  * @param {Object} track - from createTrack
@@ -84,13 +113,10 @@ export function bedPoints(track, crossings) {
   const points = [];
   for (let s = 0; s <= track.length; s += 0.5) {
     const [x, y, level, angle] = track.at(s);
-    const outside = Math.min(
-      ...crossings.map(({ at, width }) => Math.hypot(at[0] - x, at[1] - y) - width / 2),
-    );
-    const highest = level + ROAD_AT_PLANKS + (HIGHEST - ROAD_AT_PLANKS) * smoothstep(0, ROAD_EDGE, outside);
     for (let line = 0; line < LINES; line++) {
       const across = BED_HALF_WIDTH * ((2 * line) / (LINES - 1) - 1);
-      points.push([x - Math.sin(angle) * across, y + Math.cos(angle) * across, highest]);
+      const place = [x - Math.sin(angle) * across, y + Math.cos(angle) * across];
+      points.push([...place, level + highestAt(crossings, ...place)]);
     }
   }
   return points;
@@ -115,6 +141,36 @@ function raiseRoad({ grid, lowerBy }, [x, y, level, angle], width) {
       const height = grid.H[j * grid.nx + i] / 100;
       const rise = Math.max(0, level + ROAD_AT_PLANKS - height) * share;
       grid.H[j * grid.nx + i] += Math.round(rise * 100);
+    }
+}
+
+/**
+ * Lets a paved road run smoothly up to the rails and over them, all the way across, however sharp the angle is.
+ *
+ * @param {Object} layer - from GROUND_LAYERS
+ * @param {Object} track - from createTrack
+ * @param {Object} crossing - from LEVEL_CROSSINGS, with a heading
+ */
+function paveRoad({ grid }, track, crossing) {
+  const middle = track.distanceAt(...crossing.at);
+  const rails = Array.from({ length: 121 }, (_, i) => track.at(middle - 30 + i / 2));
+  for (let j = 0; j < grid.ny; j++)
+    for (let i = 0; i < grid.nx; i++) {
+      const [x, y] = [grid.x0 + i * grid.d, grid.y0 - j * grid.d];
+      const beside = besideCrossingRoad(crossing, x, y);
+      if (Math.hypot(x - crossing.at[0], y - crossing.at[1]) > 34) continue;
+      const nearest = rails.reduce((best, rail) =>
+        Math.hypot(rail[0] - x, rail[1] - y) < Math.hypot(best[0] - x, best[1] - y) ? rail : best,
+      );
+      const away = Math.hypot(nearest[0] - x, nearest[1] - y);
+      const share = (1 - smoothstep(PAVED_LEVEL, PAVED_DOWN, away)) * (1 - smoothstep(0, PAVED_SIDE, beside));
+      const before = grid.H[j * grid.nx + i];
+      const road = before + ((nearest[2] + ASPHALT_TOP) * 100 - before) * share;
+      // beside the road the ground falls gently towards the ballast, so that no pit shows at the edge of the asphalt
+      const verge = nearest[2] + HIGHEST + Math.max(0, away - BED_HALF_WIDTH) * VERGE_SLOPE;
+      const highest = nearest[2] + ASPHALT_TOP;
+      const limit = verge + Math.max(0, highest - verge) * (1 - smoothstep(0, PAVED_SIDE / 2, beside));
+      grid.H[j * grid.nx + i] = Math.round(away < VERGE && beside > 0 ? Math.min(road, limit * 100) : road);
     }
 }
 
@@ -172,9 +228,14 @@ export function digBelowRoads(layers, roads) {
 export function digTrackBeds(layers, tracks, crossings) {
   // every track is laid before the first spade goes in, because it follows the ground
   const points = tracks.map((track) => bedPoints(track, crossings)).flat();
-  const places = crossings.map(({ at }) => tracks[0].at(tracks[0].distanceAt(...at)));
+  const open = crossings.filter(({ heading }) => heading === undefined);
+  const paved = crossings.filter((crossing) => !open.includes(crossing));
+  const places = open.map(({ at }) => tracks[0].at(tracks[0].distanceAt(...at)));
   for (const layer of layers) {
-    if (layer.grid.d < 20) crossings.forEach(({ width }, i) => raiseRoad(layer, places[i], width));
+    if (layer.grid.d < 20) {
+      open.forEach(({ width }, i) => raiseRoad(layer, places[i], width));
+      for (const crossing of paved) paveRoad(layer, tracks[0], crossing);
+    }
     digBelow(layer, points);
   }
 }

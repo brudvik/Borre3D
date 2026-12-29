@@ -5,6 +5,7 @@ Writes the finished scene.json and the ground textures.
 import numpy as np
 
 from .aasgaardstrand import add_aasgaardstrand
+from .crossing_ground import add_crossing
 from .files import read_config, read_json, write_json
 from .granly import add_granly
 from .horten_town import add_horten_town
@@ -52,6 +53,9 @@ def run():
     join_seams(park, [far])
     add_west(scene, mosaic, colours, woods, water)
     add_north(scene, mosaic)
+    for grid in scene["westTiles"]:
+        if grid["picture"] == "north1":
+            fill_level_crossing(grid)
     add_granly(scene)
     add_houses_1964(scene)
     add_south(scene)
@@ -60,6 +64,7 @@ def run():
     add_horten_town(scene)
     join_seams(park, [tile for tile in scene["westTiles"] if tile["picture"] in ("north1", "shore1")])
     join_seams(near, [far, park, *scene["westTiles"]])
+    add_crossing(scene)
     moved = clear_houses(scene)
     write_json(DATA / "scene.json", scene)
     print(f"{len(scene['distantTrees'])} + {len(scene['wideTrees'])} trees, {len(scene['farHouses'])} houses")

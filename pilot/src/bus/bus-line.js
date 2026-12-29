@@ -50,7 +50,7 @@ export const BUS_STOPS = [
 export const VILLAGE_STOP = 3;
 
 /** Metres from the middle of the crossing to the middle of a bus that waits. */
-const WAIT_BEFORE = 12;
+const WAIT_BEFORE = 13.5;
 
 /** Where the road is narrow: the driver keeps to the middle and goes slowly. The horn is for the one without a view. */
 const NARROW = [

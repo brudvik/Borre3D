@@ -25,6 +25,7 @@ const WEST = SCENE.westTiles.filter((tile) => !tile.fine);
  */
 export async function loadGround() {
   const names = [
+    'ground-crossing',
     'ground-near',
     'ground-park',
     'ground-far',
@@ -32,6 +33,7 @@ export async function loadGround() {
     'ground-aasgaardstrand-wide',
     'ground-moss-town',
     'ground-east',
+    'road-mask-crossing',
     'road-mask-near',
     'road-mask-park',
   ];
@@ -85,6 +87,7 @@ export function buildGround() {
     });
   }
   readRoadMasks([
+    [pictures['road-mask-crossing'].image, gridArea(SCENE.crossingTerrain)],
     [pictures['road-mask-near'].image, gridArea(SCENE.nearTerrain)],
     [pictures['road-mask-park'].image, gridArea(SCENE.parkTerrain)],
     ...WEST.map((tile) => [

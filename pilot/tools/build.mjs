@@ -61,6 +61,7 @@ const CHURCH_PICTURES = [
 
 /** Areas with a picture of the ground, named `ground-near` and so on in `DATA.images`. */
 const GROUND = [
+  'crossing',
   'near',
   'far',
   'park',

@@ -24,6 +24,7 @@ export const EAST = DATA.east;
 const LEVELLED = STANDING_HOUSES.flatMap(({ garden }) => garden?.level ?? []);
 
 for (const g of [
+  SCENE.crossingTerrain,
   SCENE.nearTerrain,
   SCENE.farTerrain,
   SCENE.parkTerrain,
@@ -85,6 +86,20 @@ export function insideNear(x, y, margin = 0) {
     x < NEAR_X + NEAR_WIDTH - margin &&
     y > NEAR_Y - NEAR_DEPTH + margin &&
     y < NEAR_Y - margin
+  );
+}
+
+/**
+ * Is the point inside the fine terrain around the level crossing on Raveien?
+ *
+ * @param {number} x - metres east of the origin
+ * @param {number} y - metres north of the origin
+ * @param {number} [margin] - margin in metres; negative widens the area
+ */
+export function insideCrossing(x, y, margin = 0) {
+  const { x0, y0, nx, ny, d } = SCENE.crossingTerrain;
+  return (
+    x > x0 + margin && x < x0 + (nx - 1) * d - margin && y < y0 - margin && y > y0 - (ny - 1) * d + margin
   );
 }
 
@@ -203,6 +218,7 @@ function eastGrid(x, y) {
  * @param {number} y - metres north of the origin
  */
 export function groundHeight(x, y) {
+  if (insideCrossing(x, y)) return sampleGrid(SCENE.crossingTerrain, x, y);
   if (insideNear(x, y)) return sampleGrid(SCENE.nearTerrain, x, y);
   if (insidePark(x, y)) return sampleGrid(SCENE.parkTerrain, x, y);
   if (x > EAST.shore.x0) return sampleGrid(westTile(x, y) ?? eastGrid(x, y), x, y);

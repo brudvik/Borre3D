@@ -1,16 +1,27 @@
 /**
- * @file The level crossing on Raveien, with asphalt, guard rails, road signals and barriers.
+ * @file The level crossing on Raveien: guard rails in the asphalt, road signals, barriers, and planks for other roads.
+ *
+ * The asphalt itself is the ground: `ground/track-bed.js` lets the road run up to the rails and over them.
  */
-import { createBuilder } from '../core/builder.js';
-import { canvasTexture, paint, standardMaterial } from '../core/materials.js';
-import { addBox, obstacles } from '../core/meshes.js';
-import { scene } from '../core/stage.js';
-import { groundHeight } from '../core/terrain.js';
+import { paint } from '../core/materials.js';
+import { addBox } from '../core/meshes.js';
 import { RAILWAY } from './alignment.js';
+import { buildBarrier } from './barrier.js';
 import { buildCrossingSignals } from './crossing-signals.js';
+import { ASPHALT_TOP, RAVEIEN_CROSSING, besideCrossingRoad } from './crossings.js';
+import { sweepAlongTrack } from './sweep.js';
 
-/** Angle of an open barrier in radians. */
-const OPEN_ANGLE = 1.33;
+/** Metres from the middle of the track to the barriers, clear of the masts of the overhead line. */
+const BARRIER_FROM_TRACK = 3.5;
+
+/** Metres from the middle of the road to the post of a barrier, and to the tip of its arm. */
+const [POST_FROM_MIDDLE, TIP_FROM_MIDDLE] = [4.25, 0.15];
+
+/** Where a signal stands: metres to the right of the middle of the road, and back from the middle of the crossing. */
+const SIGNAL = { right: 5, back: 0.4 };
+
+/** Metres to each side of the crossing where a point beside the road is looked for. */
+const SEARCH = 25;
 
 /**
  * Lays planks between and beside the rails, where a road crosses.
@@ -28,79 +39,83 @@ export function layPlanks(s, width) {
 }
 
 /**
- * Lays asphalt between and beside the rails, with a guard rail inside each of them. This was done in August 1959
- * (Gjengangeren, 15 and 26 August 1959).
+ * Lays a guard rail inside each rail, with a groove for the wheels, as far as the asphalt goes. The guard rails and the
+ * asphalt came in August 1959 (Gjengangeren, 15 and 26 August 1959).
  *
- * @param {number} s - distance along the line in metres
- * @param {number} width - width of the road in metres
+ * @param {number} middle - distance along the line in metres
  */
-function paveCrossing(s, width) {
-  const [x, y, z, r] = RAILWAY.at(s);
-  const asphalt = paint('#6d6c69', { kind: 4 });
-  const steel = paint('#7d6a5c', { metalness: 0.5, roughness: 0.5 });
-  const lay = (v, wide, long, material, top) =>
-    addBox(x - Math.sin(r) * v, y + Math.cos(r) * v, z + top - 0.17, long, 0.17, wide, r, material, false);
+function layGuardRails(middle) {
+  const steel = paint('#7d6a5c', { metalness: 0.5, roughness: 0.5, side: 2 });
+  const groove = paint('#17140f', { side: 2 });
+  const grooveTop = ASPHALT_TOP + 0.008;
   for (const side of [-1, 1]) {
-    lay(side * 1.24, 0.88, width, asphalt, 0.362);
-    lay(side * 0.645, 0.06, width + 1.2, steel, 0.37);
+    let [from, to] = [Infinity, -Infinity];
+    for (let s = middle - SEARCH; s <= middle + SEARCH; s += 0.25) {
+      const [x, y, , r] = RAILWAY.at(s);
+      const place = [x - Math.sin(r) * side * 0.68, y + Math.cos(r) * side * 0.68];
+      if (besideCrossingRoad(RAVEIEN_CROSSING, ...place) < -0.3)
+        [from, to] = [Math.min(from, s), Math.max(to, s)];
+    }
+    const lay = (inner, outer, top, material, more) =>
+      sweepAlongTrack(
+        (side > 0 ? [outer, inner] : [-inner, -outer]).map((v) => [v, top]),
+        from - more,
+        to + more,
+        1,
+        material,
+        false,
+      );
+    lay(0.664, 0.717, grooveTop, groove, 0);
+    lay(0.604, 0.664, ASPHALT_TOP + 0.014, steel, 0.5);
   }
-  lay(0, 1.22, width, asphalt, 0.362);
+}
+
+/**
+ * The point at a distance from the track that is a number of metres to the right of the middle of the road.
+ *
+ * @param {number} fromTrack - metres to the left of the track, seen towards Horten
+ * @param {number} right - metres to the right, seen towards the north
+ */
+function pointBesideTrack(fromTrack, right) {
+  const { at, heading } = RAVEIEN_CROSSING;
+  const middle = RAILWAY.distanceAt(...at);
+  let best = null;
+  for (let s = middle - SEARCH; s <= middle + SEARCH; s += 0.02) {
+    const [x, y, , r] = RAILWAY.at(s);
+    const place = [x - Math.sin(r) * fromTrack, y + Math.cos(r) * fromTrack];
+    const off = (place[0] - at[0]) * Math.sin(heading) - (place[1] - at[1]) * Math.cos(heading);
+    if (!best || Math.abs(off - right) < best.error) best = { place, error: Math.abs(off - right) };
+  }
+  return best.place;
 }
 
 /**
  * The level crossing on Raveien. The barriers became automatic on 2 September 1960, together with the road signals
- * (Gjengangeren, 1 September 1960). Cathrine Holt recalls them in Borreminne 2018. Their design is assumed.
+ * (Gjengangeren, 1 September 1960). Cathrine Holt recalls them in Borreminne 2018. Each barrier stands to the right of
+ * those who come, runs along the track, and closes their half of the road. That, and the design, is assumed.
  *
- * @param {number} roadX - east position of the road
- * @param {number} roadAngle - direction of the road in radians
- * @param {number} roadY - north position of the road
  * @returns {{moveBarriers: function(number): void, lightSignals: function(boolean, number): void}} moves the barriers,
  *   where 0 is open and 1 is closed, and lights the signals: is the road closed, and the time in seconds
  */
-export function buildLevelCrossing(roadX, roadAngle, roadY) {
-  paveCrossing(RAILWAY.distanceAtX(roadX), 7.6);
-  const stripes = canvasTexture(512, 32, (c, w, h) => {
-      for (let i = 0; i < 10; i++) {
-        c.fillStyle = i % 2 ? '#e9e6dc' : '#a5372c';
-        c.fillRect((i * w) / 10, 0, w / 10, h);
-      }
-    }),
-    barrierMat = standardMaterial({ map: stripes }),
-    whiteMat = paint('#e8e5da');
-  barrierMat.userData.isGlass = 1;
+export function buildLevelCrossing() {
+  const { at, heading } = RAVEIEN_CROSSING;
+  layGuardRails(RAILWAY.distanceAt(...at));
+  const [cos, sin] = [Math.cos(heading), Math.sin(heading)];
   const arms = [];
-  for (const e of [-1, 1]) {
-    const box = roadX + Math.cos(roadAngle) * e * 5.4 + Math.sin(roadAngle) * e * 4.3,
-      by = roadY + Math.sin(roadAngle) * e * 5.4 - Math.cos(roadAngle) * e * 4.3,
-      z = groundHeight(box, by),
-      build = createBuilder(box, by, z, roadAngle + (e > 0 ? Math.PI / 2 : -Math.PI / 2));
-    build.box(0.34, 1.15, 0.34, whiteMat, 0, 0, 0);
-    build.box(0.5, 0.4, 0.3, paint('#3b3d3e'), -0.22, 0.35, 0.22);
-    build.finish();
-    const arm = new THREE.Group();
-    const board = createBuilder(0, 0, 0, 0);
-    board.box(6.6, 0.11, 0.07, barrierMat, 2.9, -0.055, 0);
-    board.finish(arm);
-    // the arm turns around the top of the post, on the side towards the road
-    const post = new THREE.Group();
-    post.position.set(box, z + 1.05, -by);
-    post.rotation.y = roadAngle + (e > 0 ? Math.PI / 2 : -Math.PI / 2);
-    arm.position.z = 0.22;
-    post.add(arm);
-    scene.add(post);
-    arms.push(arm);
-    obstacles.push([box, by, 0, 0.4, 0.4]);
+  const signals = [];
+  // 1 is for those who drive towards Horten, and -1 for those who come from there
+  for (const way of [1, -1]) {
+    const place = (right) => pointBesideTrack(-way * BARRIER_FROM_TRACK, way * right);
+    arms.push(buildBarrier(place(POST_FROM_MIDDLE), place(TIP_FROM_MIDDLE)));
+    signals.push([
+      at[0] + way * (sin * SIGNAL.right - cos * SIGNAL.back),
+      at[1] - way * (cos * SIGNAL.right + sin * SIGNAL.back),
+      heading - (way * Math.PI) / 2,
+    ]);
   }
-  // to the right of those who come towards the crossing
-  const [cos, sin] = [Math.cos(roadAngle), Math.sin(roadAngle)];
-  const signals = [-1, 1].map((e) => [
-    roadX + e * (cos * 7.4 - sin * 4.7),
-    roadY + e * (sin * 7.4 + cos * 4.7),
-    roadAngle + (e * Math.PI) / 2,
-  ]);
   return {
     moveBarriers: (closed) => {
-      for (const arm of arms) arm.rotation.z = OPEN_ANGLE * (1 - closed);
+      for (const move of arms) move(closed);
     },
     lightSignals: buildCrossingSignals(signals),
   };

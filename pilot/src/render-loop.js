@@ -34,6 +34,7 @@ import { updateDoors } from './railway/riding.js';
 import { updateAmbience } from './sound/ambience.js';
 import { updateChurchBell } from './sound/church-bell.js';
 import { updateBusSound } from './sound/bus-sound.js';
+import { updateCrossingBells } from './sound/crossing-bell.js';
 import { updateTrainSound } from './sound/train-sound.js';
 import { weather } from './weather/conditions.js';
 import { updateWeather } from './weather/weather.js';
@@ -142,6 +143,7 @@ export function renderFrame(now) {
   }
   updateChurchBell(dt);
   updateTrainSound(dt);
+  updateCrossingBells(dt);
   updateBusSound(dt);
   updateAmbience(dt);
   drawCompass();

@@ -3,6 +3,7 @@
  */
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
+import { bellStroke } from '../../src/sound/bell-tone.js';
 import { lampIsLit } from '../../src/railway/crossing-lamps.js';
 import { runsOn } from '../../src/railway/departures.js';
 import { createTimetable, crossingIsClosed, doorsAreOpen, stepTrain } from '../../src/railway/timetable.js';
@@ -96,6 +97,14 @@ test('the road signal flashes slowly in white, and fast in red when the road is 
   };
   assert.ok(flashes('red', true) > 1.5 * flashes('white', false));
   assert.equal(flashes('white', true) + flashes('red', false), 0);
+});
+
+test('the bell at the crossing starts loud and dies away', () => {
+  const stroke = bellStroke(8000, 610);
+  const loudest = (from, to) =>
+    stroke.slice(from * 8000, to * 8000).reduce((most, value) => Math.max(most, Math.abs(value)), 0);
+  assert.equal(loudest(0, 0.1), 1);
+  assert.ok(loudest(0.3, 0.4) < 0.3 && loudest(1, 1.1) < 0.01);
 });
 
 test('the whistle sounds before crossings and stops, and when the train leaves', () => {

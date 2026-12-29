@@ -16,7 +16,8 @@ const railway = await import('../../src/railway/alignment.js');
 const { GROUND_LAYERS } = await import('../../src/ground/ground-layers.js');
 const { bedPoints, digBelowRoads, digTrackBeds, drawnHeight } = await import('../../src/ground/track-bed.js');
 
-const { LEVEL_CROSSINGS } = await import('../../src/railway/crossings.js');
+const { LEVEL_CROSSINGS, RAVEIEN_CROSSING, besideCrossingRoad } =
+  await import('../../src/railway/crossings.js');
 
 const { RAILWAY, MAIN_LINE, LOOP_LINE, SKOPPUM_SIDING, YARD_TRACKS } = railway;
 const tracks = [RAILWAY, MAIN_LINE, LOOP_LINE, SKOPPUM_SIDING, ...YARD_TRACKS];
@@ -39,12 +40,45 @@ test('the ground lies below the top of the ballast everywhere', () => {
 });
 
 test('the road meets the planks at every crossing', () => {
-  for (const { at } of LEVEL_CROSSINGS) {
+  for (const { at, heading } of LEVEL_CROSSINGS) {
+    if (heading !== undefined) continue;
     const [x, y, level, angle] = RAILWAY.at(RAILWAY.distanceAt(...at));
     for (const across of [-1.7, 1.7]) {
       const place = [x - Math.sin(angle) * across, y + Math.cos(angle) * across];
       const below = level + 0.28 - Math.max(...GROUND_LAYERS.map((layer) => drawnHeight(layer, ...place)));
       assert.ok(below > -0.05 && below < 0.15, `${below.toFixed(2)} m below the planks at ${at}`);
+    }
+  }
+});
+
+test('the asphalt on Raveien is as high as the rails all the way across, and even up to them', () => {
+  const { at, heading } = RAVEIEN_CROSSING;
+  const drawn = (x, y) => Math.max(...GROUND_LAYERS.map((layer) => drawnHeight(layer, x, y)));
+  const middle = RAILWAY.distanceAt(...at);
+  let checked = 0;
+  for (let s = middle - 9; s <= middle + 9; s += 0.25) {
+    const [x, y, level, angle] = RAILWAY.at(s);
+    for (const across of [-1.6, -0.8, -0.6, 0, 0.6, 0.8, 1.6]) {
+      const place = [x - Math.sin(angle) * across, y + Math.cos(angle) * across];
+      if (besideCrossingRoad(RAVEIEN_CROSSING, ...place) > -0.6) continue;
+      const below = level + 0.375 - drawn(...place);
+      assert.ok(below > 0.004 && below < 0.035, `${below.toFixed(3)} m below the rails at ${place}`);
+      checked++;
+    }
+  }
+  assert.ok(checked > 200, `${checked} places`);
+  // nothing for the cars to bump into: the slope changes little from metre to metre in both lanes
+  for (const lane of [-2.4, -1.5, 0, 1.5, 2.4]) {
+    const heights = Array.from({ length: 61 }, (_, i) => {
+      const along = i - 30;
+      return drawn(
+        at[0] + Math.cos(heading) * along - Math.sin(heading) * lane,
+        at[1] + Math.sin(heading) * along + Math.cos(heading) * lane,
+      );
+    });
+    for (let i = 1; i < 60; i++) {
+      const bump = Math.abs(heights[i + 1] - 2 * heights[i] + heights[i - 1]);
+      assert.ok(bump < 0.035, `${bump.toFixed(3)} m at ${i - 30} m, ${lane} m from the middle`);
     }
   }
 });

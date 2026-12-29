@@ -7,6 +7,7 @@ import { addBox } from '../core/meshes.js';
 import { random, randomBetween } from '../core/random.js';
 import { scene } from '../core/stage.js';
 import { RAILWAY } from './alignment.js';
+import { RAVEIEN_CROSSING } from './crossings.js';
 import { sweepAlongTrack } from './sweep.js';
 import { layPlatformFloor } from './platform-floor.js';
 
@@ -33,66 +34,59 @@ export function layRails(tracks) {
   const ballastMat = standardMaterial({ map: pk, side: 2, kind: 4 });
   const rustMat = paint('#6e4a35', { side: 2 }),
     railHeadMat = paint('#a9a7a3', { metalness: 0.7, roughness: 0.32, envMapIntensity: 1, side: 2 });
-  for (const track of tracks) {
-    sweepAlongTrack(
-      [
-        [2.7, -0.55],
-        [1.65, 0.13],
-        [-1.65, 0.13],
-        [-2.7, -0.55],
-      ],
-      0,
-      track.length,
-      6,
-      ballastMat,
-      false,
-      track,
-    );
-    for (const e of [-0.752, 0.752]) {
-      sweepAlongTrack(
+  for (const track of tracks)
+    for (const [from, to, step] of railPieces(track)) {
+      const sweep = (profile, material) => sweepAlongTrack(profile, from, to, step, material, false, track);
+      sweep(
         [
-          [e + 0.07, 0.2],
-          [e + 0.012, 0.24],
-          [e + 0.012, 0.33],
-          [e + 0.036, 0.345],
-          [e + 0.036, 0.375],
+          [2.7, -0.55],
+          [1.65, 0.13],
+          [-1.65, 0.13],
+          [-2.7, -0.55],
         ],
-        0,
-        track.length,
-        6,
-        rustMat,
-        false,
-        track,
+        ballastMat,
       );
-      sweepAlongTrack(
-        [
-          [e - 0.036, 0.375],
-          [e - 0.036, 0.345],
-          [e - 0.012, 0.33],
-          [e - 0.012, 0.24],
-          [e - 0.07, 0.2],
-        ],
-        0,
-        track.length,
-        6,
-        rustMat,
-        false,
-        track,
-      );
-      sweepAlongTrack(
-        [
-          [e + 0.036, 0.375],
-          [e - 0.036, 0.375],
-        ],
-        0,
-        track.length,
-        6,
-        railHeadMat,
-        false,
-        track,
-      );
+      for (const e of [-0.752, 0.752]) {
+        const side = [
+          [0.07, 0.2],
+          [0.012, 0.24],
+          [0.012, 0.33],
+          [0.036, 0.345],
+          [0.036, 0.375],
+        ];
+        sweep(
+          side.map(([v, h]) => [e + v, h]),
+          rustMat,
+        );
+        sweep(side.map(([v, h]) => [e - v, h]).reverse(), rustMat);
+        sweep(
+          [
+            [e + 0.036, 0.375],
+            [e - 0.036, 0.375],
+          ],
+          railHeadMat,
+        );
+      }
     }
-  }
+}
+
+/** Metres of rails on each side of the crossing on Raveien that are drawn in short steps, close to the asphalt. */
+const NEAR_CROSSING = 60;
+
+/**
+ * The pieces that the rails of a track are drawn in: from, to and the length of a step, in metres.
+ *
+ * @param {Object} track - from createTrack
+ */
+function railPieces(track) {
+  if (track != RAILWAY) return [[0, track.length, 6]];
+  const crossing = track.distanceAt(...RAVEIEN_CROSSING.at);
+  const [from, to] = [crossing - NEAR_CROSSING, crossing + NEAR_CROSSING];
+  return [
+    [0, from, 6],
+    [from, to, 1],
+    [to, track.length, 6],
+  ];
 }
 
 /**

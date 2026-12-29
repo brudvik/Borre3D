@@ -8,7 +8,7 @@ import { RAILWAY } from './alignment.js';
 import { runsOn } from './departures.js';
 import { whistleSignal } from './whistle-signals.js';
 import { pointOfMove, planRounds } from './run-round.js';
-import { OPEN_CROSSINGS } from './crossings.js';
+import { OPEN_CROSSINGS, RAVEIEN_CROSSING } from './crossings.js';
 import { STATIONS, stationDistances } from './stations.js';
 import { createTimetable, crossingIsClosed, middleOfCoaches, stepTrain } from './timetable.js';
 
@@ -127,10 +127,9 @@ function clearTrack() {
  * Starts the timetable with the train at the platform.
  *
  * @param {Object} built - from buildTrain
- * @param {number} crossingX - east position of the level crossing
  * @param {Object} levelCrossing - from buildLevelCrossing
  */
-export function runTrain(built, crossingX, levelCrossing) {
+export function runTrain(built, levelCrossing) {
   train.vehicles = built.vehicles;
   train.places = built.vehicles.map(({ group }) => group.position);
   rolled = built.vehicles.map(() => 0);
@@ -138,7 +137,7 @@ export function runTrain(built, crossingX, levelCrossing) {
   for (const vehicle of built.vehicles) movingObstacles.push([0, 0, 0, vehicle.length / 2 + 0.4, 1.75]);
   const { half, reach } = built;
   const stops = stationDistances();
-  const crossing = RAILWAY.distanceAtX(crossingX);
+  const crossing = RAILWAY.distanceAt(...RAVEIEN_CROSSING.at);
   rounds = planRounds(stops, reach);
   const line = {
     stops,

@@ -172,7 +172,7 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
 - The houses at Steinbrygga (`data/borre`) are measured in the same photo. The dark house with the cross gable is also in
   Widerøe 32476. The market gardens of Per Jensen and Køltzow are described in Borreminne 2009, pp. 104–107. Which
   buildings were theirs follows from the drying house and the greenhouses, and from today's property numbers.
-- The cutting of today's road at the level crossing has been filled in.
+- The cutting of today's road at the level crossing has been filled in. Raveien runs there as in the aerial photo of 1964.
 - The saloon of the coaches follows photos of wooden local coaches at DigitaltMuseum (Norsk Jernbanemuseum): litra Co4c
   in 1951 (JMF017308) and 1954 (JMF017303). The photos are only looked at, not used. They are black and white, so the
   colours are assumed, and so is that such coaches ran on the Horten line.

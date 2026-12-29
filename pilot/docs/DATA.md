@@ -89,6 +89,7 @@ north-west corner `x0`, `y0`, the size `nx`, `ny`, the spacing `d`, and `h`: 16-
 bushes, hedges, fences, stone walls, poles, cars, water and farm houses. `camera` is the camera of the 1960 photo.
 
 `westTiles` are the terrain tiles towards Skoppum, Horten, Fjugstad and Åsgårdstrand, each with a `picture`.
+`crossingTerrain` is the fine tile around the level crossing on Raveien, on top of the grids that meet there.
 `aasgaardstrandTerrain` takes the place of `wideTerrain` south of its own north edge, where the wide one ends, and
 `aasgaardstrandRoads` are Raveien from Fjugstad, Kjærveien, the coast road and the streets of Åsgårdstrand. `northRoad` and
 `townRoad` are the main road from the railway to Horten station, and `stationBlock` is the way the bus turns there. `wires` are pairs of

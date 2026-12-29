@@ -2,6 +2,9 @@
  * @file The places where roads cross the Horten line on the level.
  */
 
+/** How high asphalt between the rails lies above the level of the track. The top of the rails is at 0.375 metres. */
+export const ASPHALT_TOP = 0.355;
+
 /** Roads across the line without barriers, metres east and north: farm tracks and streets. */
 export const OPEN_CROSSINGS = [
   [-1097.5, 129],
@@ -14,8 +17,26 @@ export const OPEN_CROSSINGS = [
   [1608.2, 2782.3],
 ];
 
-/** Every level crossing, with the width of the road in metres. The first one is Raveien. */
-export const LEVEL_CROSSINGS = [
-  { at: [334, 219.3], width: 8 },
-  ...OPEN_CROSSINGS.map((at) => ({ at, width: 5.2 })),
-];
+/**
+ * The crossing on Raveien. The road is straight here, and crosses the track at a sharp angle (aerial photo of 1964).
+ * `width` is the asphalt with its shoulders, in metres, and `heading` is the direction of the road.
+ */
+export const RAVEIEN_CROSSING = { at: [341.5, 223.1], width: 7.5, heading: 0.982 };
+
+/**
+ * Metres from the edge of the road at a crossing, negative on the road itself.
+ *
+ * @param {Object} crossing - from LEVEL_CROSSINGS
+ * @param {number} x - metres east of the origin
+ * @param {number} y - metres north of the origin
+ */
+export function besideCrossingRoad({ at, width, heading }, x, y) {
+  const [dx, dy] = [x - at[0], y - at[1]];
+  const away = Math.hypot(dx, dy);
+  // far along the road it is no longer straight, and there is no track there
+  if (heading === undefined || away > 40) return away - width / 2;
+  return Math.abs(dy * Math.cos(heading) - dx * Math.sin(heading)) - width / 2;
+}
+
+/** Every level crossing, with the width of the road in metres. */
+export const LEVEL_CROSSINGS = [RAVEIEN_CROSSING, ...OPEN_CROSSINGS.map((at) => ({ at, width: 5.2 }))];

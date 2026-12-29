@@ -49,10 +49,7 @@ const LAMP_POSTS = [
  * Builds track, wires, platforms, bridges, crossing and train.
  */
 export function buildRailway() {
-  const dummy = new THREE.Object3D(),
-    roadX = 334,
-    roadY = 219.3,
-    roadAngle = (67 * Math.PI) / 180;
+  const dummy = new THREE.Object3D();
 
   const tracks = [RAILWAY, MAIN_LINE, LOOP_LINE, SKOPPUM_SIDING, ...YARD_TRACKS];
   layRails(tracks);
@@ -73,9 +70,9 @@ export function buildRailway() {
     buildPlatform(true, track, ...ends.map((end) => track.distanceAt(...end)));
   buildBridges();
   buildHalts();
-  const crossing = buildLevelCrossing(roadX, roadAngle, roadY);
+  const crossing = buildLevelCrossing();
   finishOverheadLine();
-  runTrain(buildTrain(lineMaterials.insulator), roadX, crossing);
+  runTrain(buildTrain(lineMaterials.insulator), crossing);
   buildDepartureBoards();
   buildClocks();
 }

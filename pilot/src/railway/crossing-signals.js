@@ -2,7 +2,7 @@
  * @file The road signals at the level crossing by Borre station.
  *
  * NSB announced them in Gjengangeren on 1 September 1960: from 2 September a white light flashed slowly when the road
- * was clear, and a red one flashed fast when it was closed. The barriers came down some seconds after the red light.
+ * was clear, and a red one flashed fast when it was closed. Bells rang, and the barriers came down some seconds later.
  * No photo of them has been found, so the shape is that of common signals of the time: a dark shield with one lamp
  * above the other, on a post with a warning cross.
  */
@@ -30,6 +30,7 @@ export function buildCrossingSignals(places) {
   const dark = paint('#1d1f20');
   const edge = paint('#e6e3d8');
   const crossRed = paint('#a5372c');
+  const steel = paint('#8f908c', { metalness: 0.6, roughness: 0.35 });
   for (const [x, y, angle] of places) {
     const build = createBuilder(x, y, groundHeight(x, y), angle);
     build.box(0.5, 0.3, 0.5, paint('#9c9a92', { kind: 4 }), 0, -0.2, 0);
@@ -41,7 +42,7 @@ export function buildCrossingSignals(places) {
       ['white', 2.0],
     ]) {
       build.add(
-        new THREE.CylinderGeometry(0.09, 0.09, 0.04, 20),
+        new THREE.CylinderGeometry(0.105, 0.105, 0.04, 24),
         lamps[colour],
         0,
         height,
@@ -54,6 +55,10 @@ export function buildCrossingSignals(places) {
       build.box(1.1, 0.15, 0.025, crossRed, 0, 3.0, 0.07 + turn * 0.02, 0, 0, turn);
       build.box(1.02, 0.08, 0.03, edge, 0, 3.035, 0.075 + turn * 0.02, 0, 0, turn);
     }
+    // the bell on top, a bowl of steel with its hammer
+    build.box(0.05, 0.16, 0.05, dark, 0, 3.3, 0);
+    build.add(new THREE.SphereGeometry(0.12, 18, 9, 0, 2 * Math.PI, 0, Math.PI / 2), steel, 0, 3.42, 0);
+    build.box(0.03, 0.08, 0.03, dark, 0.13, 3.38, 0);
     build.finish();
     obstacles.push([x, y, 0, 0.25, 0.25]);
   }

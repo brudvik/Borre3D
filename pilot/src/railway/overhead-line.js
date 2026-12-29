@@ -6,6 +6,7 @@ import { linearColour, paint } from '../core/materials.js';
 import { addMesh, mergeGeometries, obstacles } from '../core/meshes.js';
 import { scene } from '../core/stage.js';
 import { groundHeight, insideDetailed } from '../core/terrain.js';
+import { LEVEL_CROSSINGS, besideCrossingRoad } from './crossings.js';
 
 /** Height of the contact wire above the rails in metres. */
 export const WIRE_HEIGHT = 5.6;
@@ -18,6 +19,9 @@ const UNDER_BRIDGE = [4.95, 5.2];
 
 /** From the middle of the track to the masts, in metres. */
 const MAST_DISTANCE = 2.75;
+
+/** From the edge of a road to the nearest mast, in metres. */
+const ROOM_BESIDE_ROAD = 1.6;
 
 /** Metres between the masts on the longest stretches. */
 const LONGEST_SPAN = 57;
@@ -95,6 +99,23 @@ export function hangWires([a, A], [b, B]) {
 }
 
 /**
+ * Where a mast stands when it should not be in a road that crosses the track: as near as possible.
+ *
+ * @param {Object} track - from createTrack
+ * @param {number} s - distance along the track in metres
+ */
+function besideRoads(track, s) {
+  const isClear = (at) => {
+    const [x, y, , r] = track.at(at);
+    const place = [x - Math.sin(r) * MAST_DISTANCE, y + Math.cos(r) * MAST_DISTANCE];
+    return LEVEL_CROSSINGS.every((crossing) => besideCrossingRoad(crossing, ...place) > ROOM_BESIDE_ROAD);
+  };
+  for (let step = 0; step < 20; step += 0.5)
+    for (const at of [s + step, s - step]) if (isClear(at)) return at;
+  return s;
+}
+
+/**
  * Overhead line: wooden masts to the left of the track with a bracket, catenary and contact wire above
  * the track (photos 1967–1977).
  *
@@ -113,7 +134,7 @@ export function buildOverheadLine(track, first, spacing, end = track.length) {
   const lowered = bridges.map(({ at }) => track.distanceAt(...at));
   const places = lowered.map((s) => ({ s, isBridge: true }));
   for (let s = first - Math.floor(first / spacing) * spacing; s < end; s += spacing)
-    if (lowered.every((bridge) => Math.abs(bridge - s) > 14)) places.push({ s });
+    if (lowered.every((bridge) => Math.abs(bridge - s) > 14)) places.push({ s: besideRoads(track, s) });
   places.sort((a, b) => a.s - b.s);
   const supports = places.map(({ s, isBridge }, i) => {
     const [x, y, z, r] = track.at(s),

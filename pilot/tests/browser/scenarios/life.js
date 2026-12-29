@@ -38,6 +38,7 @@ export default async function ({ pilot, wait, check }) {
   check('the train leaves', await until(() => record.boxes[0][0] > startX + 3, 12));
   check('and whistles as it starts', train.lastSignal == 'long', train.lastSignal);
   check('the signals at the crossing are red', train.red > 0, train.red.toFixed(1));
+  check('the bells ring', pilot.crossingBells.strokes > 0, pilot.crossingBells.strokes);
   check('the barriers close', await until(() => train.barrier > 0.3, 8), train.barrier.toFixed(2));
   pilot.goToPlace('toget');
   check('the menu brings the train back', Math.abs(record.boxes[0][0] - startX) < 0.1);
