@@ -1,0 +1,55 @@
+{
+  "id": "AASGAARDSTRAND-060",
+  "title": "Bedehuset i Bedehusbakken",
+  "facts": ["Langt hvitt forsamlingshus med spissbuede vinduer, trolig bedehuset som bakken er oppkalt etter"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002675, 002693, H-007)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115457, 115596)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Bekreftelse på at dette var bedehuset i 1960", "Når det ble bygd"],
+  "basis": "photo",
+  "address": "Grev Wedels gate 5",
+  "property": "114/36",
+  "buildings": [
+    {
+      "box": [125.7, -3662.4, 1.28, 16.6, 8.8, 3.8, 7.8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#7a5b55",
+      "isOld": true,
+      "base": 39.3,
+      "parts": {
+        "plinth": 0.2,
+        "chimneys": [[1, -0.3, "brick"], [7, -0.3, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -1.9,
+            "to": 1.9,
+            "out": 2.2,
+            "high": 3.9,
+            "low": 2.7,
+            "roof": "gable",
+            "back": true
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["N", 0.2, 1.0, 1, 2.1], ["N", 0.4, 1.0, 1, 2.1], ["N", 0.6, 1.0, 1, 2.1], ["N", 0.8, 1.0, 1, 2.1]],
+        "l-1": [["N", 0.2, 1.0, 1, 2.1], ["N", 0.4, 1.0, 1, 2.1], ["N", 0.6, 1.0, 1, 2.1], ["N", 0.8, 1.0, 1, 2.1]],
+        "g-1": [],
+        "g1": [["D", 0.5, 0.2]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 113.5, -3671, 6],
+      ["broadleaf", 119, -3686, 7],
+      ["broadleaf", 137, -3677, 5],
+      ["broadleaf", 123.5, -3701, 11]
+    ]
+  }
+}
