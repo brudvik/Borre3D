@@ -1,0 +1,29 @@
+{
+  "id": "BORRE-299",
+  "title": "Grunnmur",
+  "from": "1964-05-18",
+  "facts": ["Grunnmur på flyfotoet fra 18. mai 1964, med lyse gulv støpt inni. Huset over den kom senere"],
+  "sources": ["Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"],
+  "missing": ["Når huset ble ferdig", "Hvem som bygde"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-339, -307.5, 0.82, 13, 9, 0.8, 0.8],
+      "shape": "flat",
+      "wall": "grey",
+      "roof": "grey",
+      "drawn": true
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [[-340.2, -314.9], [-331.7, -305.8], [-337.8, -300.1], [-346.3, -309.2], [-340.2, -314.9]],
+        "footing",
+        0.7
+      ],
+      [[[-335.7, -309.9], [-341.6, -304.4]], "footing", 0.6],
+      [[[-338.7, -307.1], [-334.9, -303.1]], "footing", 0.6]
+    ]
+  }
+}

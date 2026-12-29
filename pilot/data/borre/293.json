@@ -1,0 +1,21 @@
+{
+  "id": "BORRE-293",
+  "title": "Lite hus ved Nøttestien",
+  "from": "1964-05-18",
+  "facts": ["Lite hus med lyst tak. Bare taket kan ses på bildene, så farge, høyde og vinduer er antatt"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes fargefoto nr. 185173 fra 14. juli 1968 (Nasjonalbiblioteket)"
+  ],
+  "missing": ["Når huset ble bygd", "Hvem som bygde", "Bilder fra bakken"],
+  "basis": "map",
+  "buildings": [
+    {
+      "box": [-300.5, 0, -0.05, 6.5, 8.6, 3, 5.4],
+      "shape": "gable",
+      "wall": "#e2dfd4",
+      "roof": "#96938a",
+      "parts": { "plinth": 0.5 }
+    }
+  ]
+}

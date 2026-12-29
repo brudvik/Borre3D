@@ -1,0 +1,24 @@
+{
+  "id": "BORRE-296",
+  "title": "Hus under oppføring ved Fogdeveien",
+  "from": "1964-05-18",
+  "facts": [
+    "Hus med mørkt tak på flyfotoet fra 18. mai 1964, med nygravd jord rundt. Et stort hull i taket tyder på at huset ikke var ferdig. Hullet er ikke tegnet",
+    "I juni 1959 var det jorde her. Høyden, fargen og vinduene er antatt"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 128831 og 128833 fra 24. juni 1959 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Når huset ble bygd", "Hvem som bygde", "Bilder fra bakken"],
+  "basis": "map",
+  "buildings": [
+    {
+      "box": [-375.5, -285, 0.82, 14.2, 10.2, 3.4, 6.0],
+      "shape": "gable",
+      "wall": "#8f8a7d",
+      "roof": "#514e4c",
+      "parts": { "plinth": 0.7 }
+    }
+  ]
+}

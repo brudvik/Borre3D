@@ -1,0 +1,19 @@
+{
+  "id": "BORRE-292",
+  "title": "Lang garasje ved Sandeveien",
+  "from": "1964-05-18",
+  "facts": ["Langt, smalt uthus med lyst tak. Farge, høyde og porter er antatt"],
+  "sources": ["Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"],
+  "missing": ["Når det ble bygd", "Hva det ble brukt til"],
+  "basis": "map",
+  "buildings": [
+    {
+      "box": [-147, -15.5, 1.1, 11, 3.8, 2.2, 3.2],
+      "shape": "gable",
+      "wall": "#8b867c",
+      "roof": "#a09c92",
+      "walls": { "l1": [["L", 0.25, 0.1, 2.2, 1.9], ["L", 0.7, 0.1, 2.2, 1.9]] },
+      "isOutbuilding": true
+    }
+  ]
+}

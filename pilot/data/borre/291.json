@@ -1,0 +1,24 @@
+{
+  "id": "BORRE-291",
+  "title": "Hvitt hus bak gartneriet",
+  "from": "1964-05-18",
+  "facts": [
+    "Hvitt hus med stort, flatt skrånende tak og grusplass på østsiden",
+    "Huset sto ferdig 18. mai 1964. Bare taket og litt av veggen synes på bildet fra juli 1964, så vinduene er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes fargefoto nr. 136524 fra 14. juli 1964 (Nasjonalbiblioteket)"
+  ],
+  "missing": ["Når huset ble bygd", "Hvem som bygde", "Bilder fra bakken", "Hva bygningen ble brukt til"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [6, 75.5, 0.27, 11, 11.5, 3.2, 5.2],
+      "shape": "gable",
+      "wall": "#e4e3db",
+      "roof": "#9d9a92",
+      "parts": { "plinth": 0.6 }
+    }
+  ]
+}

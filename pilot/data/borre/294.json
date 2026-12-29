@@ -1,0 +1,24 @@
+{
+  "id": "BORRE-294",
+  "title": "Nytt hus ved Fogdeveien",
+  "from": "1964-05-18",
+  "facts": [
+    "Hus med lyst tak på flyfotoet fra 18. mai 1964, med nygravd jord rundt",
+    "I juni 1959 var det jorde her. Høyden, fargen og vinduene er antatt"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 128831 og 128833 fra 24. juni 1959 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Når huset ble bygd", "Hvem som bygde", "Bilder fra bakken"],
+  "basis": "map",
+  "buildings": [
+    {
+      "box": [-405.5, -234, 1.01, 12.6, 9.2, 3.4, 6.0],
+      "shape": "gable",
+      "wall": "#e3e1d8",
+      "roof": "#a5a299",
+      "parts": { "plinth": 0.7 }
+    }
+  ]
+}
