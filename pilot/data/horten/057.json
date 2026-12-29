@@ -1,0 +1,34 @@
+{
+  "id": "HORTEN-057",
+  "title": "Musikkpaviljongen i Lystlunden",
+  "facts": [
+    "Åttekantet paviljong på plenen i Lystlunden",
+    "Ved Lystlunden",
+    "Plass og størrelse er målt i flyfotoet fra 1954"
+  ],
+  "sources": [
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Når paviljongen ble bygd og revet",
+    "Farge og utseende"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [
+        1890.9,
+        3840.3,
+        0.0,
+        10,
+        10,
+        4,
+        6
+      ],
+      "shape": "hip",
+      "wall": "#e8e5da",
+      "roof": "#8b8983",
+      "drawn": "near"
+    }
+  ]
+}

@@ -9,6 +9,7 @@ import { assumedFeatures } from './assumed-features.js';
 import { cutProfile } from './half-hips.js';
 import { FACADES, OLD_HOUSE, OUTBUILDING, ROOF_COLOURS, WALL_COLOURS, sharedTile } from './house-types.js';
 import { addGabledRoof, addHippedRoof } from './roofs.js';
+import { addStreetFront } from './street-front.js';
 import { addFeature } from './wall-features.js';
 import { heightAt } from './wall-geometry.js';
 import { addRaisedPart, addWing, openingsInEaves } from './wings.js';
@@ -77,7 +78,10 @@ function describe(record, parts, drawn) {
       [0, ridge],
       [-halfWidth, eaves],
     ],
-    wallMat: paint(parts.wallColour ?? palette[hash % palette.length], { kind: clad ? 1 : 2, side: 2 }),
+    wallMat: paint(parts.wallColour ?? palette[hash % palette.length], {
+      kind: parts.wallKind ?? (clad ? 1 : 2),
+      side: 2,
+    }),
     roofMat: paint(ROOF_COLOURS[record.roof] ?? record.roof, { kind: 3, side: 2 }),
     plinthMat: paint(parts.plinthColour ?? (isOld ? '#8b8880' : '#a3a098'), { kind: 4 }),
     stoneMat: paint('#98958c', { kind: 4 }),
@@ -217,6 +221,11 @@ export function buildHouse(record, parts = PARTS[record.name] || {}, drawn = FAC
   for (const face of ['l', 'g'])
     for (const side of [-1, 1]) {
       if (DRAWN_ELSEWHERE[name]?.includes(face + side)) continue;
+      const front = parts.fronts?.[face + side];
+      if (front) {
+        addStreetFront(house, face + side, front);
+        continue;
+      }
       const seen = side == (face == 'l' ? photoSide : gableSide) ? drawn[face] : null;
       const known = drawn[face + side] ?? seen;
       const features = known ?? assumedFeatures(house, face, side);

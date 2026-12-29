@@ -1,0 +1,51 @@
+{
+  "id": "HORTEN-054",
+  "title": "Horten kino",
+  "facts": [
+    "Kinoen ved Torget åpnet 2. juledag 1936. Arkitekten var Kristofer Lange, og huset er tegnet etter forslaget hans fra 1935",
+    "Adresse i dag: Torggata 2",
+    "I den fargede filmen fra 1960-årene går tre kadetter forbi plakatene ved inngangen",
+    "Plass og størrelse er målt i flyfotoet fra 1954"
+  ],
+  "sources": [
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
+    "Hortenleksikon: «Horten kino», arkitektens tegning, falt i det fri (https://hortenleksikon.min-sky.org/artikkel/horten-kino)",
+    "Filmen «Sjømilitære korps» (1960-årene, Forsvarets historiske filmarkiv, YouTube)"
+  ],
+  "missing": [
+    "Hvor mye som ble endret fra tegningen til det ferdige huset"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1763.3,
+        3751.6,
+        -0.724,
+        17.3,
+        26.4,
+        10.4,
+        11.4
+      ],
+      "shape": "flat",
+      "wall": "#8a5240",
+      "roof": "#5a5753",
+      "drawn": "near"
+    },
+    {
+      "box": [
+        1751.4,
+        3740,
+        -0.803,
+        21.5,
+        9.4,
+        7.2,
+        7.6
+      ],
+      "shape": "flat",
+      "wall": "#8a5240",
+      "roof": "#5a5753",
+      "drawn": "near"
+    }
+  ]
+}

@@ -9,6 +9,9 @@ import { groundHeight } from '../core/terrain.js';
 /** How far the ground floor is above the ground at the highest corner, in metres. */
 const STEP_UP = 0.1;
 
+/** How far the floor of a shop is above the street, with the pavement between them, in metres. */
+const PAVEMENT_UP = 0.24;
+
 /**
  * Height of the ground at the highest and the lowest corner of a building.
  *
@@ -26,13 +29,32 @@ export function cornerHeights([x, y, angle, length, width]) {
 }
 
 /**
+ * Height of the floor of a shop: a step above the highest point of the pavement in front of it. In a street on a slope
+ * the ground may be higher behind the house.
+ *
+ * @param {Object} building - from the file of the house, with `street`: `l1`, `l-1`, `g1` or `g-1`
+ */
+function shopFloor({ box: [x, y, angle, length, width], street }) {
+  const side = Number(street.slice(1));
+  const heights = [-0.5, -0.25, 0, 0.25, 0.5].map((u) => {
+    const [X, Z] =
+      street[0] == 'l' ? [u * length, side * (width / 2 + 0.8)] : [side * (length / 2 + 0.8), u * width];
+    return groundHeight(
+      x + Math.cos(angle) * X + Math.sin(angle) * Z,
+      y + Math.sin(angle) * X - Math.cos(angle) * Z,
+    );
+  });
+  return Math.max(...heights) + PAVEMENT_UP;
+}
+
+/**
  * Finds the height of the ground floor, and how deep the foundation must go on a slope.
  *
  * @param {Object} building - from the file of the house
  */
 function settle(building) {
   const { highest, lowest } = cornerHeights(building.box);
-  building.base ??= highest + STEP_UP;
+  building.base ??= building.street ? shopFloor(building) : highest + STEP_UP;
   building.deep = Math.max(1.4, building.base - lowest + 0.6);
 }
 
@@ -92,7 +114,7 @@ for (const house of TOWN) {
  * @param {number} y - metres north of the origin
  * @param {number} margin - metres outside the walls
  */
-function isBuilt(x, y, margin) {
+export function isBuilt(x, y, margin) {
   return TOWN.some(({ boxes }) =>
     boxes.some(([a, b, angle, length, width]) => {
       const [cos, sin, dx, dy] = [Math.cos(angle), Math.sin(angle), x - a, y - b];

@@ -5,6 +5,12 @@ import { addMesh, buildGeometry } from '../core/meshes.js';
 import { patchMaterial } from '../shading/patch-material.js';
 import { WORN_ASPHALT_GLSL } from '../shading/weathering.js';
 
+/** Setts laid in arcs across the street, as in the film from Horten in 1958. */
+const SETTS_IN_ARCS = `
+    float arc = fract(p.x / 1.5) * 2. - 1.;
+    p.y -= .5 * (1. - arc * arc);
+`;
+
 /**
  * West and north edge, width and depth of a terrain grid in metres.
  *
@@ -36,6 +42,7 @@ export function cellarGlsl([x, y, angle, halfLength, halfWidth], point) {
  * @param {Object} [options] - how it is drawn
  * @param {THREE.Texture} [options.mask] - the road mask, or nothing for the coarse outer grids
  * @param {boolean} [options.isVillage] - true for the village, which has setts and contact shadows
+ * @param {boolean} [options.hasSetts] - true where the blue channel of the mask is setts everywhere, as in Horten
  * @param {Function} [options.lowerBy] - how far to lower the ground at a point
  * @param {number[][]} [options.cellars] - houses with rooms below the ground: middle, angle, half length and half width
  * @param {THREE.Vector4} [options.area] - what the pictures cover, when it is more than the grid
@@ -43,7 +50,7 @@ export function cellarGlsl([x, y, angle, halfLength, halfWidth], point) {
 export function buildTerrain(
   grid,
   texture,
-  { mask, isVillage = false, lowerBy, cellars = [], area = gridArea(grid) } = {},
+  { mask, isVillage = false, hasSetts = false, lowerBy, cellars = [], area = gridArea(grid) } = {},
 ) {
   const isOuter = !mask,
     isPark = !isVillage;
@@ -76,6 +83,7 @@ export function buildTerrain(
   uniform sampler2D contactMap;
   vec3 cobbles(vec2 p) {
     p = mat2(.719, .695, -.695, .719) * p;
+    ${hasSetts ? SETTS_IN_ARCS : ''}
     p /= vec2(.21, .145);
     float r = floor(p.y);
     p.x += mod(r, 2.) * .5 + sin(r * 12.9) * .12;
@@ -139,7 +147,7 @@ export function buildTerrain(
   // the mask is the distance to the road edge: .5 is the edge, the whole scale spans 3 m
   float ka = (a3 - .5) * .06 + (a1 - .5) * .05, gd = vm.r + ka, ad = vm.g + (a3 - .5) * .022
     + (a1 - .5) * .012, gr = smoothstep(.478, .522, gd), as = smoothstep(.488, .512, ad);
-  bool crossing = ${isPark ? 'false' : 'vWorld.x>-36.&&vWorld.x<25.&&vWorld.z>3.&&vWorld.z<42.'};
+  bool crossing = ${hasSetts ? 'true' : isPark ? 'false' : 'vWorld.x>-36.&&vWorld.x<25.&&vWorld.z>3.&&vWorld.z<42.'};
   float cobble = crossing ? smoothstep(.485, .515, vm.b + (a1 - .5) * .03) * (1. - as) : 0.,
     sp = crossing ? 0. : smoothstep(.45, .95, vm.b), median = crossing ? 0. : 1.
     - smoothstep(.06, .2, vm.b);

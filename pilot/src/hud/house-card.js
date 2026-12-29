@@ -4,6 +4,7 @@
 import { canContribute, openContribute } from '../contribute/contribute.js';
 import { TAU, byId, escapeHtml } from '../core/helpers.js';
 import { view } from '../core/stage.js';
+import { floorAt } from '../core/storeys.js';
 import { state } from '../core/state.js';
 import { groundHeight, insideDetailed } from '../core/terrain.js';
 import { outlineHouse, pickHouse, selectionFrame } from './house-picking.js';
@@ -115,6 +116,18 @@ export function selectHouse(record) {
 }
 
 /**
+ * Height of what one stands on outdoors: the ground, or a quay where there is water below.
+ *
+ * @param {number} x - metres east of the origin
+ * @param {number} y - metres north of the origin
+ * @param {number} from - height of the house, which stands on the same quay
+ */
+function quayHeight(x, y, from) {
+  const ground = groundHeight(x, y);
+  return ground < 0.6 ? Math.max(ground, floorAt(x, y, from) ?? ground) : ground;
+}
+
+/**
  * Places the visitor in front of a house, where the view is clear, and shows its card.
  *
  * @param {?Object} record - record from the data files
@@ -131,8 +144,8 @@ export function goToHouse(record) {
         R = Math.max(length, width) / 2 + m,
         p = x0 + Math.cos(a) * R,
         q = y0 + Math.sin(a) * R;
-      if (!insideDetailed(p, q, 6) || groundHeight(p, q) < 0.6 || !isFree(p, q)) continue;
-      const eye = groundHeight(p, q) + 1.7;
+      if (!insideDetailed(p, q, 6) || quayHeight(p, q, base) < 0.6 || !isFree(p, q)) continue;
+      const eye = quayHeight(p, q, base) + 1.7;
       let sp = 0;
       for (let k = 0; k < 8; k++)
         if (!isFree(p + Math.cos(k * 0.785) * 2.2, q + Math.sin(k * 0.785) * 2.2)) sp += 2;
@@ -142,7 +155,7 @@ export function goToHouse(record) {
         const X = p + (x0 - p) * u,
           Y = q + (y0 - q) * u;
         if (Math.hypot(X - x0, Y - y0) < Math.max(length, width) / 2 + 1) break;
-        if (groundHeight(X, Y) > eye + (base + height * 0.5 - eye) * u - 0.2) sp += 1; // a bank hides the house
+        if (quayHeight(X, Y, base) > eye + (base + height * 0.5 - eye) * u - 0.2) sp += 1; // a bank hides the house
         for (const e of [-1.1, -0.4, 0.4, 1.1]) if (!isFree(X + vx * e, Y + vy * e)) sp += 0.5;
       }
       const v = sp * 10 + m * 0.35 + Math.abs(R - Math.max(12, height * 2.1)) * 0.3;
@@ -161,7 +174,7 @@ export function goToHouse(record) {
       Math.min(
         0.3,
         Math.atan2(
-          base + height * 0.5 - groundHeight(state.x, state.y) - 1.7,
+          base + height * 0.5 - quayHeight(state.x, state.y, base) - 1.7,
           Math.hypot(x0 - state.x, y0 - state.y),
         ),
       ),

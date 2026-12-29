@@ -1,0 +1,179 @@
+"""Storgata and Torget in Horten: the ground, the streets and the simple houses behind them.
+
+Part of the step ``landscape``. Everything was read in the aerial photo of 1954. The houses along Storgata and around
+Torget have files of their own in data/horten.
+"""
+import cv2
+import numpy as np
+from scipy.spatial import cKDTree
+
+from .files import read_json, write_jpeg
+from .horten_streets import SETTS, town_config, town_streets
+from .landscape_colour import FIELD_BLUE_YELLOW, FIELD_GREEN_RED, FIELD_LIGHTNESS, FIELD_TONES
+from .north_photo import compose_photo
+from .paths import DATA
+from .raster import Canvas, blur, noise
+from .road_mask import edge_distance, tile_road_channels, write_road_mask
+from .terrain import wide_height
+from .terrain_lattice import Lattice
+from .terrain_seams import join_seams
+from .west_terrain import dense, grade, levels_along, sample_raster
+
+NAME = "horten1"
+SPACING = 2.5  # metres between the points of the terrain
+MARGIN = 14  # metres of raster outside the tile
+SCALE = 2  # pixels for each metre of the pictures
+TO_WALL = 1.4  # metres behind the pavement that are level with it, up to the houses
+SHADOW = -.45, .6  # metres of shadow to the east and north for each metre of height
+PALE_GROUND = 128  # in the photo, open ground lighter than this is gravel
+LIVING_TREE = 86  # and darker than this is the top of a tree
+MAX_TREES = 620
+
+
+def _boxes(config):
+    """All houses in the town as middle, angle, length, width and height."""
+    boxes = [(*house[:5], house[6]) for house in config["houses"]]
+    for file in sorted((DATA / "horten").glob("*.json")):
+        boxes += [(*building["box"][:5], building["box"][6]) for building in read_json(file)["buildings"]]
+    return boxes
+
+
+def _outlines(boxes, margin, has_shadow):
+    """The corners of the houses, with or without the ground in their shadows."""
+    outlines = []
+    for x, y, angle, length, width, high in boxes:
+        cos, sin = np.cos(angle), np.sin(angle)
+        corners = [(x + cos * u - sin * v, y + sin * u + cos * v)
+                   for u in (-length / 2 - margin, length / 2 + margin)
+                   for v in (-width / 2 - margin, width / 2 + margin)]
+        reach = high if has_shadow else 0
+        moved = [(a + SHADOW[0] * reach, b + SHADOW[1] * reach) for a, b in corners]
+        outlines.append(cv2.convexHull(np.array(corners + moved, "f4"))[:, 0])
+    return outlines
+
+
+def _level_square(heights, square, raster):
+    """Make Torget an even surface that leans the way the ground does, and let it run out over five metres."""
+    inside = raster.polygon(square)
+    x, y = raster.grid()
+    terms = np.stack([np.ones_like(x), x - 1710, y - 3725, (x - 1710) * (y - 3725) / 50], -1)
+    where = inside > .5
+    even = terms @ np.linalg.lstsq(terms[where], heights[where], rcond=None)[0]
+    share = np.clip(blur(cv2.dilate(where.astype("f4"), np.ones((9, 9))), 2.5), 0, 1)
+    heights += (even - heights) * share
+
+
+def _terrain(config):
+    """The heights as a lattice, where every street is level from side to side."""
+    west, south, east, north = config["area"]
+    raster = Canvas(west - MARGIN, north + MARGIN, 1, east - west + 2 * MARGIN, north - south + 2 * MARGIN)
+    heights = np.array(wide_height(*raster.grid()), "f4")
+    _level_square(heights, config["square"], raster)
+    ways = []
+    # Storgata last, since the other streets come up to it
+    for name, line, width, _, pavement in sorted(config["streets"], key=lambda street: street[0] == "Storgata"):
+        points, angles = dense(line)
+        level = levels_along(heights, points, [], raster)
+        grade(heights, points, level, width / 2 + pavement + TO_WALL, raster)
+        ways.append((points, angles, width + 2 * (pavement + TO_WALL)))
+    lattice = Lattice(config["area"], SPACING, lambda x, y: sample_raster(heights, x, y, raster))
+    for points, angles, width in ways:
+        lattice.even_road(points, angles, sample_raster(heights, *points.T, raster), width)
+    return lattice
+
+
+def _write_mask(config):
+    """The road mask, where the blue channel is the distance to the edge of the setts, and what is paved."""
+    west, south, east, north = config["area"]
+    channels = tile_road_channels(town_streets(), west, south, east, north, SCALE)
+    canvas = Canvas(west, north, SCALE, (east - west) * SCALE, (north - south) * SCALE)
+    square = edge_distance(canvas.polygon(config["square"]), SCALE)
+    channels[..., 1:] = np.maximum(channels[..., 1:], square[..., None])
+    setts = np.zeros(canvas.shape, "f4")
+    for _, line, width, surface, pavement in config["streets"]:
+        if surface == SETTS:
+            setts = np.maximum(setts, canvas.stroke(line, width + 2 * pavement))
+    channels[..., 0] = edge_distance(setts, SCALE)
+    channels[..., 1] *= channels[..., 0] < .5
+    write_road_mask(DATA / f"road-mask-{NAME}.jpg", (channels * 255).astype(np.uint8))
+    return canvas, channels[..., 1:].max(-1)
+
+
+def _write_ground(photo, hidden, paved, rng):
+    """The ground texture: gardens in the colours of the fields around the town, and gravel in the yards."""
+    visible = (~hidden & (photo > LIVING_TREE)).astype("f4")
+    typical = (blur(photo * visible, 9) + .02 * blur(photo * visible, 50)) / (
+        blur(visible, 9) + .02 * blur(visible, 50) + 1e-6)
+    surroundings = blur(photo * visible, 90) / (blur(visible, 90) + 1e-6)
+    seen = np.where(visible > 0, photo, typical)
+    tone = np.clip(blur(seen, 1.2) / np.maximum(surroundings, 60), .66, 1.2)
+    lab = np.dstack([np.interp(tone, FIELD_TONES, values)
+                     for values in (FIELD_LIGHTNESS, FIELD_GREEN_RED, FIELD_BLUE_YELLOW)]).astype("f4")
+    lab[..., 0] = lab[..., 0] * .8 + 23
+    pale = np.clip((blur(typical * (1 - visible) + photo * visible, 3) - PALE_GROUND) / 12, 0, 1)
+    pale = np.maximum(pale, np.clip((paved - .44) / .04, 0, 1))[..., None]
+    gravel = np.dstack([112 + (np.clip(seen, 90, 190) - 140) * .3, np.full(seen.shape, 129.5),
+                        np.full(seen.shape, 136.5)])
+    lab = lab * (1 - pale) + gravel * pale
+    lab[..., 0] += noise(rng, seen.shape, .8, 7)
+    image = cv2.cvtColor(np.clip(lab, 0, 255).astype(np.uint8), cv2.COLOR_LAB2BGR)
+    write_jpeg(DATA / f"ground-{NAME}.jpg", image, 80)
+    return pale[..., 0] > .5
+
+
+def _find_trees(canvas, photo, known, hidden, rng):
+    """Dark spots in the gardens and in Lystlunden, one for each crown."""
+    dark = blur(photo, 2.6)
+    size = 9
+    lowest = cv2.erode(dark, np.ones((size, size), np.uint8))
+    tops = (dark == lowest) & (dark < LIVING_TREE) & (known > .9) & ~hidden
+    rows, columns = np.nonzero(tops)
+    order = rng.permutation(len(rows))
+    x, y = canvas.west + columns[order] / SCALE, canvas.north - rows[order] / SCALE
+    streets = np.vstack([dense(road.line)[0] for road in town_streets()])
+    reach = np.concatenate([np.full(len(dense(road.line)[0]), road.width / 2 + 1.2) for road in town_streets()])
+    away, nearest = cKDTree(streets).query(np.c_[x, y])
+    square = np.array(town_config()["square"], "f4")
+    trees = [["broadleaf", x_tree, y_tree, height] for x_tree, y_tree, height in town_config()["squareTrees"]]
+    for i in np.nonzero(away > reach[nearest])[0]:
+        if cv2.pointPolygonTest(square, (float(x[i]), float(y[i])), True) > -2:
+            continue  # the trees at Torget are in the settings, with their heights
+        if any(np.hypot(x[i] - tree[1], y[i] - tree[2]) < 4.2 for tree in trees):
+            continue
+        in_park = x[i] > 1775 and y[i] > 3780
+        height = rng.uniform(11, 17) if in_park else rng.uniform(4, 8)
+        kind = "birch" if rng.random() < .15 else "broadleaf"
+        trees.append([kind, round(float(x[i]), 1), round(float(y[i]), 1), round(float(height), 1)])
+        if len(trees) == MAX_TREES:
+            break
+    return trees
+
+
+def add_horten_town(scene):
+    """Add the tile, its houses and its trees to the scene, and write its pictures."""
+    config = town_config()
+    west, south, east, north = config["area"]
+    rng = np.random.default_rng(1958)
+    grid = _terrain(config).tile(west, south, east, north)
+    neighbours = [tile for tile in scene["westTiles"] if tile["picture"] == "north6" and not tile.get("fine")]
+    join_seams(grid, [scene["wideTerrain"], *neighbours])
+    scene["westTiles"].append(dict(grid, picture=NAME))
+
+    canvas, paved = _write_mask(config)
+    photo, known = compose_photo(canvas, config["photos"], "1954_horten-havn/nib1954_horten", ("",))
+    boxes = _boxes(config)
+    hidden = canvas.draw_polygons(_outlines(boxes, 1.2, True)) > 127
+    _write_ground(photo, hidden | (known < .5), paved, rng)
+    trees = _find_trees(canvas, photo, known, canvas.draw_polygons(_outlines(boxes, 2.2, True)) > 127, rng)
+
+    def is_outside(x, y):
+        return not (west < x < east and south < y < north)
+
+    for name in ("distantTrees", "wideTrees", "westTrees"):
+        first = 1 if name == "westTrees" else 0  # these begin with their kind
+        scene[name] = [tree for tree in scene[name] if is_outside(*tree[first:first + 2])]
+    scene["westTrees"] += trees
+    scene["farHouses"] = [house for house in scene["farHouses"] if is_outside(*house[:2])] + config["houses"]
+    scene["hortenStreets"] = config["streets"]
+    scene["hortenSquare"] = config["square"]
+    print(f"{len(config['houses'])} houses and {len(trees)} trees around Torget in Horten")

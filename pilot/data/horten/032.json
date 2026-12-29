@@ -1,0 +1,34 @@
+{
+  "id": "HORTEN-032",
+  "title": "Minnesmerket for de falne",
+  "facts": [
+    "Skulpturen «Appell» av Odd Hilt: en kvinne i bronse på en sokkel av granitt med ordene «Alt for Norge», og to plater med navn",
+    "Ved Torggata",
+    "Den ble avduket 10. september 1950 i det lille parkanlegget ved kinoen"
+  ],
+  "sources": [
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
+    "Hortenleksikon: «Appell – minnebauta for de falne» (https://hortenleksikon.min-sky.org/artikkel/appell-minne-bauta-for-de-falne)"
+  ],
+  "missing": [
+    "Hvor i parken den sto. Plassen og formen i modellen er omtrentlige"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1780.5,
+        3744.5,
+        -0.733,
+        2,
+        1.6,
+        3.4,
+        3.6
+      ],
+      "shape": "flat",
+      "wall": "#8f8c86",
+      "roof": "#8f8c86",
+      "drawn": "near"
+    }
+  ]
+}

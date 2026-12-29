@@ -53,16 +53,26 @@ function shadeUnderCars(places) {
 }
 
 /**
+ * Puts cars that never move on the ground.
+ *
+ * @param {Array[]} cars - metres east and north, `van` or `car`, CSS colour, and direction in degrees
+ * @param {Map} parts - materials and geometries that they share
+ */
+export function standCars(cars, parts) {
+  const places = cars.map(([x, y, , , degrees]) => [x, y, (degrees * Math.PI) / 180]);
+  for (const [i, [x, y, type, colour]] of cars.entries()) {
+    const angle = places[i][2];
+    buildCar(type, colour, null, createBuilder(x, y, groundHeight(x, y) - 0.03, angle, parts));
+    obstacles.push([x, y, angle, 2.4, 1.1]);
+  }
+  shadeUnderCars(places);
+}
+
+/**
  * Parks the cars. The first one in the list was driving when the photo was taken; see traffic.js.
  */
 export function parkCars() {
   const shared = new Map();
-  const places = SCENE.cars.slice(1).map(([x, y, , , degrees]) => [x, y, (degrees * Math.PI) / 180]);
-  SCENE.cars.slice(1).forEach(([x, y, type, colour], i) => {
-    const angle = places[i][2];
-    buildCar(type, colour, null, createBuilder(x, y, groundHeight(x, y) - 0.03, angle, shared));
-    obstacles.push([x, y, angle, 2.4, 1.1]);
-  });
+  standCars(SCENE.cars.slice(1), shared);
   createBuilder(0, 0, 0, 0, shared).finish();
-  shadeUnderCars(places);
 }

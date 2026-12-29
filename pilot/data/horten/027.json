@@ -1,0 +1,96 @@
+{
+  "id": "HORTEN-027",
+  "title": "Langt trehus ved Torget",
+  "facts": [
+    "Plass og størrelse er målt i flyfotoet fra 1954",
+    "Ved Apotekergata",
+    "Utseendet er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Hvem som eide huset i 1960, og hvilke butikker som var der",
+    "Farge, dører og vinduer"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [
+        1660.6,
+        3701.4,
+        2.339,
+        20,
+        10,
+        6.2,
+        9.6
+      ],
+      "shape": "gable",
+      "wall": "#cdb88a",
+      "roof": "#74544a",
+      "street": "l1",
+      "parts": {
+        "boarded": true,
+        "fronts": {
+          "l1": {
+            "bands": [
+              3.35
+            ],
+            "floors": [
+              [
+                3.9,
+                1.6,
+                1.05,
+                8,
+                "hood"
+              ]
+            ],
+            "shop": {
+              "high": 2.9,
+              "openings": [
+                [
+                  "W",
+                  0.5,
+                  4.43
+                ],
+                [
+                  "D",
+                  4.88,
+                  6.03
+                ],
+                [
+                  "W",
+                  6.48,
+                  10.42
+                ],
+                [
+                  "w",
+                  10.87,
+                  11.97
+                ],
+                [
+                  "w",
+                  12.42,
+                  13.52
+                ],
+                [
+                  "D",
+                  13.97,
+                  15.12
+                ],
+                [
+                  "W",
+                  15.57,
+                  19.5
+                ]
+              ],
+              "wood": "#4a3a2e",
+              "goods": "books"
+            }
+          }
+        },
+        "plinth": 0.12
+      }
+    }
+  ]
+}

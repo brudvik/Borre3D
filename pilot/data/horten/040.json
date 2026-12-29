@@ -1,0 +1,220 @@
+{
+  "id": "HORTEN-040",
+  "title": "Trehuset på hjørnet mot Lystlundveien",
+  "facts": [
+    "Lyst trehus i to etasjer med pyntebånd og valmet tak",
+    "Adresse i dag: Storgata 7",
+    "Plass og størrelse er målt i flyfotoet fra 1954"
+  ],
+  "sources": [
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
+    "Huset slik det står i dag, sett fra gata"
+  ],
+  "missing": [
+    "Hvem som eide huset i 1960, og hvilke butikker som var der"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1715,
+        3843.6,
+        -0.471,
+        23.6,
+        14.6,
+        6.6,
+        10.4
+      ],
+      "shape": "hip",
+      "wall": "#d2cdb9",
+      "roof": "#74544a",
+      "street": "g1",
+      "parts": {
+        "boarded": true,
+        "fronts": {
+          "g1": {
+            "bands": [
+              3.35
+            ],
+            "floors": [
+              [
+                3.95,
+                1.7,
+                1.05,
+                5,
+                "hood"
+              ]
+            ],
+            "shop": {
+              "high": 2.9,
+              "openings": [
+                [
+                  "W",
+                  0.5,
+                  4.2
+                ],
+                [
+                  "D",
+                  4.65,
+                  5.8
+                ],
+                [
+                  "W",
+                  6.25,
+                  9.95
+                ],
+                [
+                  "W",
+                  10.4,
+                  14.1
+                ]
+              ],
+              "wood": "#5a4436",
+              "goods": "food"
+            }
+          },
+          "l-1": {
+            "bands": [
+              3.35
+            ],
+            "floors": [
+              [
+                3.95,
+                1.7,
+                1.05,
+                8,
+                "hood"
+              ],
+              [
+                0.95,
+                1.6,
+                1.05,
+                [
+                  10,
+                  13,
+                  16,
+                  19,
+                  22
+                ],
+                "plain"
+              ]
+            ],
+            "shop": {
+              "high": 2.9,
+              "openings": [
+                [
+                  "W",
+                  0.8,
+                  3.8
+                ],
+                [
+                  "D",
+                  5,
+                  6.2
+                ]
+              ],
+              "wood": "#5a4436"
+            }
+          }
+        },
+        "plinth": 0.12
+      },
+      "walls": {
+        "l1": [
+          [
+            "T",
+            0.083,
+            0.95
+          ],
+          [
+            "T",
+            0.25,
+            0.95
+          ],
+          [
+            "T",
+            0.417,
+            0.95
+          ],
+          [
+            "T",
+            0.583,
+            0.95
+          ],
+          [
+            "T",
+            0.75,
+            0.95
+          ],
+          [
+            "T",
+            0.917,
+            0.95
+          ],
+          [
+            "T",
+            0.083,
+            3.95
+          ],
+          [
+            "T",
+            0.25,
+            3.95
+          ],
+          [
+            "T",
+            0.417,
+            3.95
+          ],
+          [
+            "T",
+            0.583,
+            3.95
+          ],
+          [
+            "T",
+            0.75,
+            3.95
+          ],
+          [
+            "T",
+            0.917,
+            3.95
+          ]
+        ],
+        "g-1": [
+          [
+            "T",
+            0.167,
+            0.95
+          ],
+          [
+            "T",
+            0.5,
+            0.95
+          ],
+          [
+            "T",
+            0.833,
+            0.95
+          ],
+          [
+            "T",
+            0.167,
+            3.95
+          ],
+          [
+            "T",
+            0.5,
+            3.95
+          ],
+          [
+            "T",
+            0.833,
+            3.95
+          ]
+        ]
+      }
+    }
+  ]
+}

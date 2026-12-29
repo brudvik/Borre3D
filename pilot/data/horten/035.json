@@ -1,0 +1,251 @@
+{
+  "id": "HORTEN-035",
+  "title": "Eldre bygård ved Torget",
+  "facts": [
+    "Bygård i tre etasjer som sto her før dagens blokk ble bygd. I filmen fra 1958 ser vi den mellom J. K. Johansen og hjørnet mot Torggata",
+    "Adresse i dag: Storgata 15",
+    "Plass og størrelse er målt i flyfotoet fra 1954"
+  ],
+  "sources": [
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
+    "Filmen «Flåteparaden for HM Kongen, Horten 1958» (Forsvarets historiske filmarkiv, YouTube)"
+  ],
+  "missing": [
+    "Hvem som eide huset i 1960, og hvilke butikker som var der",
+    "Når den ble revet"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1659.5,
+        3766.5,
+        0.812,
+        14.8,
+        13,
+        9.8,
+        13.6
+      ],
+      "shape": "gable",
+      "wall": "#d5d0c0",
+      "roof": "#74544a",
+      "street": "l1",
+      "parts": {
+        "dormers": [
+          {
+            "at": -4,
+            "width": 1.6,
+            "sill": 10.5,
+            "eave": 11.9,
+            "ridge": 12.9,
+            "shape": "gable",
+            "features": [
+              [
+                "T",
+                0.5,
+                10.8,
+                0.9,
+                1
+              ]
+            ]
+          },
+          {
+            "at": 4,
+            "width": 1.6,
+            "sill": 10.5,
+            "eave": 11.9,
+            "ridge": 12.9,
+            "shape": "gable",
+            "features": [
+              [
+                "T",
+                0.5,
+                10.8,
+                0.9,
+                1
+              ]
+            ]
+          }
+        ],
+        "fronts": {
+          "l1": {
+            "cornice": true,
+            "bands": [
+              3.5
+            ],
+            "frame": "#eeeade",
+            "floors": [
+              [
+                4.2,
+                1.8,
+                1.1,
+                6,
+                "hood"
+              ],
+              [
+                7.2,
+                1.6,
+                1.1,
+                6,
+                "plain"
+              ]
+            ],
+            "shop": {
+              "high": 3,
+              "openings": [
+                [
+                  "W",
+                  0.5,
+                  2.81
+                ],
+                [
+                  "D",
+                  3.26,
+                  4.41
+                ],
+                [
+                  "W",
+                  4.86,
+                  7.17
+                ],
+                [
+                  "W",
+                  7.62,
+                  9.94
+                ],
+                [
+                  "D",
+                  10.39,
+                  11.54
+                ],
+                [
+                  "W",
+                  11.99,
+                  14.3
+                ]
+              ],
+              "wood": "#5a3a2a",
+              "goods": "books"
+            },
+            "awnings": [
+              [
+                0.6,
+                5.6,
+                3.05,
+                "#e2dcc8",
+                "#8a3b30"
+              ],
+              [
+                9.2,
+                14.2,
+                3.05,
+                "#e2dcc8"
+              ]
+            ]
+          }
+        },
+        "plinth": 0.12,
+        "wallKind": 5
+      },
+      "walls": {
+        "l-1": [
+          [
+            "T",
+            0.1,
+            1
+          ],
+          [
+            "T",
+            0.3,
+            1
+          ],
+          [
+            "T",
+            0.5,
+            1
+          ],
+          [
+            "T",
+            0.7,
+            1
+          ],
+          [
+            "T",
+            0.9,
+            1
+          ],
+          [
+            "T",
+            0.1,
+            4.2
+          ],
+          [
+            "T",
+            0.3,
+            4.2
+          ],
+          [
+            "T",
+            0.5,
+            4.2
+          ],
+          [
+            "T",
+            0.7,
+            4.2
+          ],
+          [
+            "T",
+            0.9,
+            4.2
+          ],
+          [
+            "T",
+            0.1,
+            7.2
+          ],
+          [
+            "T",
+            0.3,
+            7.2
+          ],
+          [
+            "T",
+            0.5,
+            7.2
+          ],
+          [
+            "T",
+            0.7,
+            7.2
+          ],
+          [
+            "T",
+            0.9,
+            7.2
+          ]
+        ],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [
+        1645,
+        3778,
+        -0.733,
+        24,
+        6.5,
+        6,
+        8.6
+      ],
+      "shape": "gable",
+      "wall": "#c7c2b4",
+      "roof": "#74544a",
+      "isOutbuilding": true,
+      "parts": {
+        "wallKind": 5
+      }
+    }
+  ]
+}

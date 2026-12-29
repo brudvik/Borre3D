@@ -1,0 +1,34 @@
+{
+  "id": "HORTEN-055",
+  "title": "Badet i Skippergata",
+  "facts": [
+    "På situasjonsplanen til kinoen fra 1935 er dette huset merket «Bad»",
+    "Ved Skippergata",
+    "Plass og størrelse er målt i flyfotoet fra 1954",
+    "Utseendet er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
+    "Hortenleksikon: «Horten kino», arkitektens tegning"
+  ],
+  "missing": [
+    "Når badet ble bygd og revet"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [
+        1785.4,
+        3764.3,
+        -0.873,
+        14,
+        10,
+        6,
+        8.8
+      ],
+      "shape": "hip",
+      "wall": "#d2cdbd",
+      "roof": "#55504d"
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "id": "HORTEN-033",
+  "title": "Trehuset på hjørnet mot Torget",
+  "facts": [
+    "Hjørnehus i to etasjer med valmet tak og butikker mot Storgata, rett overfor Torget",
+    "Adresse i dag: Storgata 17",
+    "Plass og størrelse er målt i flyfotoet fra 1954"
+  ],
+  "sources": [
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
+    "Huset slik det står i dag, sett fra gata"
+  ],
+  "missing": [
+    "Hvem som eide huset i 1960, og hvilke butikker som var der",
+    "Hvordan butikkene så ut"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1637.9,
+        3741.2,
+        0.855,
+        16.2,
+        12,
+        6.6,
+        10
+      ],
+      "shape": "hip",
+      "wall": "#c3c3bb",
+      "roof": "#55504d",
+      "street": "l1",
+      "parts": {
+        "boarded": true,
+        "fronts": {
+          "l1": {
+            "floors": [
+              [
+                3.9,
+                1.7,
+                1.05,
+                [
+                  1.4,
+                  2.9,
+                  6.2,
+                  7.7,
+                  11,
+                  12.5
+                ],
+                "hood"
+              ]
+            ],
+            "bands": [
+              3.35
+            ],
+            "shop": {
+              "high": 2.95,
+              "openings": [
+                [
+                  "W",
+                  0.5,
+                  3.16
+                ],
+                [
+                  "D",
+                  3.61,
+                  4.76
+                ],
+                [
+                  "W",
+                  5.21,
+                  7.88
+                ],
+                [
+                  "W",
+                  8.33,
+                  10.99
+                ],
+                [
+                  "D",
+                  11.44,
+                  12.59
+                ],
+                [
+                  "W",
+                  13.04,
+                  15.7
+                ]
+              ],
+              "wood": "#33454a",
+              "goods": "clothes"
+            },
+            "awnings": [
+              [
+                0.5,
+                5.2,
+                3.05,
+                "#e4e0d2",
+                "#466a86"
+              ],
+              [
+                9,
+                14.6,
+                3.05,
+                "#e4e0d2",
+                "#466a86"
+              ]
+            ]
+          },
+          "g-1": {
+            "floors": [
+              [
+                3.9,
+                1.7,
+                1.05,
+                4,
+                "hood"
+              ]
+            ],
+            "bands": [
+              3.35
+            ],
+            "shop": {
+              "high": 2.95,
+              "openings": [
+                [
+                  "W",
+                  0.5,
+                  4.66
+                ],
+                [
+                  "D",
+                  5.82,
+                  6.97
+                ],
+                [
+                  "w",
+                  8.14,
+                  9.24
+                ],
+                [
+                  "w",
+                  10.4,
+                  11.5
+                ]
+              ],
+              "wood": "#33454a"
+            }
+          }
+        },
+        "plinth": 0.12
+      },
+      "walls": {
+        "l-1": [
+          [
+            "T",
+            0.125,
+            0.95
+          ],
+          [
+            "T",
+            0.375,
+            0.95
+          ],
+          [
+            "T",
+            0.625,
+            0.95
+          ],
+          [
+            "T",
+            0.875,
+            0.95
+          ],
+          [
+            "T",
+            0.125,
+            3.9
+          ],
+          [
+            "T",
+            0.375,
+            3.9
+          ],
+          [
+            "T",
+            0.625,
+            3.9
+          ],
+          [
+            "T",
+            0.875,
+            3.9
+          ]
+        ],
+        "g1": []
+      }
+    }
+  ]
+}

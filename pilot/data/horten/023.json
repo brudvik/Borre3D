@@ -1,0 +1,163 @@
+{
+  "id": "HORTEN-023",
+  "title": "Murhuset ved Metodistkirken",
+  "facts": [
+    "Hus i gul teglstein med hvite rammer og to arker med runde topper",
+    "Ved Storgata",
+    "Plass og størrelse er målt i flyfotoet fra 1954"
+  ],
+  "sources": [
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
+    "Huset slik det står i dag, sett fra gata"
+  ],
+  "missing": [
+    "Hvem som eide huset i 1960, og hvilke butikker som var der"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1619.9,
+        3663.6,
+        -1.955,
+        15.4,
+        10,
+        6.6,
+        10.2
+      ],
+      "shape": "gable",
+      "wall": "#b58f52",
+      "roof": "#55504d",
+      "street": "l1",
+      "parts": {
+        "wallKind": 6,
+        "fronts": {
+          "l1": {
+            "cornice": true,
+            "bands": [
+              3.5
+            ],
+            "frame": "#ddd8ca",
+            "floors": [
+              [
+                4.1,
+                1.65,
+                0.9,
+                [
+                  1.6
+                ]
+              ],
+              [
+                4.1,
+                1.65,
+                1.5,
+                [
+                  4.7,
+                  9.2,
+                  13.4
+                ]
+              ]
+            ],
+            "roundDormers": [
+              [
+                4.7,
+                2,
+                7.4,
+                8.6
+              ],
+              [
+                9.2,
+                2.6,
+                7.4,
+                8.7
+              ]
+            ],
+            "shop": {
+              "high": 3,
+              "openings": [
+                [
+                  "W",
+                  0.6,
+                  3.6
+                ],
+                [
+                  "D",
+                  4,
+                  5.4
+                ],
+                [
+                  "W",
+                  6,
+                  13
+                ]
+              ],
+              "wood": "#3a2620",
+              "goods": "books"
+            },
+            "awnings": [
+              [
+                0.4,
+                3.7,
+                3.1,
+                "#3f5878"
+              ],
+              [
+                5.9,
+                13.2,
+                3.1,
+                "#3f5878"
+              ]
+            ]
+          }
+        },
+        "plinth": 0.12
+      },
+      "walls": {
+        "l-1": [
+          [
+            "T",
+            0.125,
+            1
+          ],
+          [
+            "T",
+            0.375,
+            1
+          ],
+          [
+            "T",
+            0.625,
+            1
+          ],
+          [
+            "T",
+            0.875,
+            1
+          ],
+          [
+            "T",
+            0.125,
+            4.1
+          ],
+          [
+            "T",
+            0.375,
+            4.1
+          ],
+          [
+            "T",
+            0.625,
+            4.1
+          ],
+          [
+            "T",
+            0.875,
+            4.1
+          ]
+        ],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ]
+}

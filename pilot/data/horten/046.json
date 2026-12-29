@@ -1,0 +1,31 @@
+{
+  "id": "HORTEN-046",
+  "title": "Lavt trehus i Storgata mot Lystlunden",
+  "facts": [
+    "Plass og størrelse er målt i flyfotoet fra 1954",
+    "Utseendet er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Farge, dører og vinduer"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [
+        1763.6,
+        3899.8,
+        -1.71,
+        10.4,
+        9.6,
+        3.4,
+        7.2
+      ],
+      "shape": "gable",
+      "wall": "#b79a5a",
+      "roof": "#74544a"
+    }
+  ]
+}

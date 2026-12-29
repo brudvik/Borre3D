@@ -1,0 +1,90 @@
+{
+  "id": "HORTEN-025",
+  "title": "Hvit murgård med butikk",
+  "facts": [
+    "Hvitpusset hus i to etasjer",
+    "Ved Storgata",
+    "Plass og størrelse er målt i flyfotoet fra 1954"
+  ],
+  "sources": [
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
+    "Huset slik det står i dag, sett fra gata"
+  ],
+  "missing": [
+    "Hvem som eide huset i 1960, og hvilke butikker som var der"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1634.1,
+        3693.3,
+        -1.99,
+        13.2,
+        14,
+        6.6,
+        8.8
+      ],
+      "shape": "hip",
+      "wall": "#dedacd",
+      "roof": "#8b8983",
+      "street": "l1",
+      "parts": {
+        "fronts": {
+          "l1": {
+            "bands": [
+              3.5
+            ],
+            "floors": [
+              [
+                4.1,
+                1.6,
+                1.3,
+                5,
+                "plain"
+              ]
+            ],
+            "shop": {
+              "high": 3,
+              "openings": [
+                [
+                  "W",
+                  0.5,
+                  3.73
+                ],
+                [
+                  "D",
+                  4.18,
+                  5.33
+                ],
+                [
+                  "W",
+                  5.78,
+                  9.02
+                ],
+                [
+                  "W",
+                  9.47,
+                  12.7
+                ]
+              ],
+              "wood": "#3a3f44",
+              "goods": "clothes"
+            },
+            "awnings": [
+              [
+                0.5,
+                12.6,
+                3.1,
+                "#dcd6c4",
+                "#6d7f6a"
+              ]
+            ]
+          }
+        },
+        "plinth": 0.12,
+        "wallKind": 5
+      }
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "id": "HORTEN-031",
+  "title": "Hjørnegården Storgata og Torggata",
+  "facts": [
+    "Murgård i tre etasjer med profilerte vindusrammer og gesims. Den står ennå, og er det første huset til høyre når kongens følge kjører forbi Torget i filmen fra 1958",
+    "Ved Storgata / Torggata",
+    "Plass og størrelse er målt i flyfotoet fra 1954"
+  ],
+  "sources": [
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
+    "Filmen «Flåteparaden for HM Kongen, Horten 1958» (Forsvarets historiske filmarkiv, YouTube)",
+    "Huset slik det står i dag, sett fra gata"
+  ],
+  "missing": [
+    "Hvem som eide huset i 1960, og hvilke butikker som var der",
+    "Når gården ble bygd"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1663.3,
+        3786.5,
+        -0.724,
+        30,
+        13.2,
+        10.9,
+        14
+      ],
+      "shape": "hip",
+      "wall": "#b7ae98",
+      "roof": "#55504d",
+      "street": "g1",
+      "parts": {
+        "fronts": {
+          "g1": {
+            "cornice": true,
+            "quoins": true,
+            "bands": [
+              3.6
+            ],
+            "frame": "#dcd7c8",
+            "floors": [
+              [
+                4.4,
+                1.9,
+                1.15,
+                4,
+                "pediment"
+              ],
+              [
+                7.8,
+                1.6,
+                1.15,
+                4,
+                "hood"
+              ]
+            ],
+            "shop": {
+              "high": 3.2,
+              "openings": [
+                [
+                  "W",
+                  0.5,
+                  4.66
+                ],
+                [
+                  "D",
+                  6.02,
+                  7.17
+                ],
+                [
+                  "W",
+                  8.54,
+                  12.7
+                ]
+              ],
+              "wood": "#2f3431",
+              "goods": "clothes"
+            },
+            "awnings": [
+              [
+                0.5,
+                5.4,
+                3.25,
+                "#ddd7c4",
+                "#58665c"
+              ],
+              [
+                7.8,
+                12.7,
+                3.25,
+                "#ddd7c4",
+                "#58665c"
+              ]
+            ]
+          },
+          "l-1": {
+            "cornice": true,
+            "quoins": true,
+            "bands": [
+              3.6
+            ],
+            "frame": "#dcd7c8",
+            "floors": [
+              [
+                4.4,
+                1.9,
+                1.15,
+                10,
+                "pediment"
+              ],
+              [
+                7.8,
+                1.6,
+                1.15,
+                10,
+                "hood"
+              ],
+              [
+                1,
+                1.7,
+                1.15,
+                [
+                  13.5,
+                  16.5,
+                  19.5,
+                  22.5
+                ],
+                "plain"
+              ]
+            ],
+            "shop": {
+              "high": 3.2,
+              "openings": [
+                [
+                  "W",
+                  0.6,
+                  4.2
+                ],
+                [
+                  "D",
+                  4.8,
+                  6
+                ],
+                [
+                  "W",
+                  6.6,
+                  11.6
+                ],
+                [
+                  "D",
+                  25,
+                  26.2
+                ]
+              ],
+              "wood": "#2f3431",
+              "goods": "books"
+            }
+          }
+        },
+        "plinth": 0.12,
+        "wallKind": 5
+      },
+      "walls": {
+        "l1": [
+          [
+            "T",
+            0.056,
+            1
+          ],
+          [
+            "T",
+            0.167,
+            1
+          ],
+          [
+            "T",
+            0.278,
+            1
+          ],
+          [
+            "T",
+            0.389,
+            1
+          ],
+          [
+            "T",
+            0.5,
+            1
+          ],
+          [
+            "T",
+            0.611,
+            1
+          ],
+          [
+            "T",
+            0.722,
+            1
+          ],
+          [
+            "T",
+            0.833,
+            1
+          ],
+          [
+            "T",
+            0.944,
+            1
+          ],
+          [
+            "T",
+            0.056,
+            4.4
+          ],
+          [
+            "T",
+            0.167,
+            4.4
+          ],
+          [
+            "T",
+            0.278,
+            4.4
+          ],
+          [
+            "T",
+            0.389,
+            4.4
+          ],
+          [
+            "T",
+            0.5,
+            4.4
+          ],
+          [
+            "T",
+            0.611,
+            4.4
+          ],
+          [
+            "T",
+            0.722,
+            4.4
+          ],
+          [
+            "T",
+            0.833,
+            4.4
+          ],
+          [
+            "T",
+            0.944,
+            4.4
+          ],
+          [
+            "T",
+            0.056,
+            7.8
+          ],
+          [
+            "T",
+            0.167,
+            7.8
+          ],
+          [
+            "T",
+            0.278,
+            7.8
+          ],
+          [
+            "T",
+            0.389,
+            7.8
+          ],
+          [
+            "T",
+            0.5,
+            7.8
+          ],
+          [
+            "T",
+            0.611,
+            7.8
+          ],
+          [
+            "T",
+            0.722,
+            7.8
+          ],
+          [
+            "T",
+            0.833,
+            7.8
+          ],
+          [
+            "T",
+            0.944,
+            7.8
+          ]
+        ],
+        "g-1": [
+          [
+            "T",
+            0.167,
+            4.4
+          ],
+          [
+            "T",
+            0.5,
+            4.4
+          ],
+          [
+            "T",
+            0.833,
+            4.4
+          ],
+          [
+            "T",
+            0.167,
+            7.8
+          ],
+          [
+            "T",
+            0.5,
+            7.8
+          ],
+          [
+            "T",
+            0.833,
+            7.8
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "HORTEN-056",
+  "title": "Kiosken på Torget",
+  "facts": [
+    "Liten kiosk med valmet tak sør på Torget",
+    "Ved Torget",
+    "Plass og størrelse er målt i flyfotoet fra 1954"
+  ],
+  "sources": [
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Hvem som drev kiosken, og hvordan den så ut"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [
+        1690,
+        3701.6,
+        -0.768,
+        6.6,
+        4.4,
+        2.8,
+        4.2
+      ],
+      "shape": "hip",
+      "wall": "#d8cfae",
+      "roof": "#55504d",
+      "drawn": "near"
+    }
+  ]
+}

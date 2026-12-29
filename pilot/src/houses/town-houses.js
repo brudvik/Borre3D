@@ -1,9 +1,10 @@
 /**
- * @file Builds the houses of Åsgårdstrand from their files. Close by they have all their details, and from far away
+ * @file Builds the houses that have files of their own. Close by they have all their details, and from far away
  * they are simple houses in the same colours, so that the town costs little when it is not near.
  */
 import { obstacles } from '../core/meshes.js';
 import { state } from '../core/state.js';
+import { buildHortenTown } from '../horten/horten-town.js';
 import { buildTownLandmarks } from '../landmarks/town-landmarks.js';
 import { buildSimpleHouses } from './distant-houses.js';
 import { ROOF_COLOURS, WALL_COLOURS, flushSharedTiles, sharedTileKey } from './house-types.js';
@@ -36,7 +37,8 @@ function simplify({ box, wall, roof, shape, isOutbuilding, parts = {} }) {
 }
 
 /**
- * Builds the houses. Those that are drawn by hand in `landmarks/` have `drawn` in their file.
+ * Builds the houses. Those that are drawn by hand in `landmarks/` and `horten/` have `drawn` in their file. With
+ * `near`, they are drawn into the shared tiles and need a simple house for far away, like the others.
  */
 export function buildTown() {
   // what is built after this must look the same as before
@@ -44,7 +46,7 @@ export function buildTown() {
   const simple = new Map();
   for (const house of TOWN)
     for (const [i, building] of house.buildings.entries()) {
-      if (building.drawn) continue;
+      if (building.drawn && building.drawn != 'near') continue;
       const [x, y, angle, length, width, eaves, ridge] = building.box;
       const key = sharedTileKey(x, y);
       if (!simple.has(key)) simple.set(key, { x: 0, y: 0, houses: [] });
@@ -52,6 +54,7 @@ export function buildTown() {
       tile.houses.push(simplify(building));
       tile.x += x;
       tile.y += y;
+      if (building.drawn) continue;
       obstacles.push([x, y, angle, length / 2 + 0.35, width / 2 + 0.35]);
       buildHouse(
         {
@@ -69,6 +72,7 @@ export function buildTown() {
     }
   buildTownGardens();
   buildTownLandmarks();
+  buildHortenTown();
   const detailed = flushSharedTiles();
   for (const [key, { x, y, houses }] of simple)
     townTiles.push({

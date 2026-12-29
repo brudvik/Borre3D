@@ -65,6 +65,11 @@ opposite side).
 Houses with one file for each, described in the README of each folder. New houses are added here, because people who
 work on different houses then never change the same file.
 
+In Horten, `parts.fronts` draws whole street fronts (`src/houses/street-front.js`), with `street` for the wall whose
+pavement decides the height of the shop floor. `drawn: "near"` is a house drawn by hand in `src/horten/`, which has a
+simple house in its place far away. Streets, Torget and the houses behind are in `pipeline/config/horten-town.json`;
+the step `landscape` makes them into the tile `horten1`, and `hortenStreets` and `hortenSquare` in `scene.json`.
+
 ## surfaces/
 
 Photographed surfaces from Poly Haven, packed by `python -m pipeline surfaces`. Red is the brightness (0.5 is the mean;

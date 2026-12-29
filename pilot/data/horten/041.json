@@ -1,0 +1,175 @@
+{
+  "id": "HORTEN-041",
+  "title": "Det lyse hjørnehuset i enden av Storgata",
+  "facts": [
+    "Det hvite huset med mørkt valmtak som står midt i gata når kongens følge kjører nordover i filmen fra 1958: fem vinduer i andre etasje og et skilt over døra",
+    "Adresse i dag: Storgata 5",
+    "Plass og størrelse er målt i flyfotoet fra 1954"
+  ],
+  "sources": [
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
+    "Filmen «Flåteparaden for HM Kongen, Horten 1958» (Forsvarets historiske filmarkiv, YouTube)",
+    "Huset slik det står i dag, sett fra gata"
+  ],
+  "missing": [
+    "Hvem som eide huset i 1960, og hvilke butikker som var der",
+    "Hva skiltet over døra sa"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1729,
+        3866.8,
+        -0.209,
+        17,
+        12.4,
+        7.6,
+        11.6
+      ],
+      "shape": "hip",
+      "wall": "#ddd8c9",
+      "roof": "#55504d",
+      "street": "l1",
+      "parts": {
+        "fronts": {
+          "l1": {
+            "bands": [
+              3.6
+            ],
+            "frame": "#efebe0",
+            "floors": [
+              [
+                4.4,
+                1.8,
+                1.1,
+                5,
+                "hood"
+              ]
+            ],
+            "shop": {
+              "high": 3.1,
+              "openings": [
+                [
+                  "W",
+                  0.5,
+                  3.76
+                ],
+                [
+                  "W",
+                  4.21,
+                  7.47
+                ],
+                [
+                  "D",
+                  7.93,
+                  9.08
+                ],
+                [
+                  "W",
+                  9.53,
+                  12.79
+                ],
+                [
+                  "W",
+                  13.24,
+                  16.5
+                ]
+              ],
+              "wood": "#3a3431",
+              "goods": "clothes"
+            },
+            "awnings": [
+              [
+                0.6,
+                7,
+                3.2,
+                "#e8e3d3"
+              ],
+              [
+                10,
+                16.4,
+                3.2,
+                "#e8e3d3"
+              ]
+            ]
+          },
+          "g1": {
+            "bands": [
+              3.6
+            ],
+            "frame": "#efebe0",
+            "floors": [
+              [
+                4.4,
+                1.8,
+                1.1,
+                4,
+                "hood"
+              ]
+            ],
+            "shop": {
+              "high": 3.1,
+              "openings": [
+                [
+                  "W",
+                  0.5,
+                  4.66
+                ],
+                [
+                  "D",
+                  5.62,
+                  6.78
+                ],
+                [
+                  "W",
+                  7.74,
+                  11.9
+                ]
+              ],
+              "wood": "#3a3431",
+              "goods": "clothes"
+            }
+          }
+        },
+        "plinth": 0.12,
+        "wallKind": 5
+      },
+      "walls": {
+        "l-1": [],
+        "g-1": [
+          [
+            "T",
+            0.167,
+            1
+          ],
+          [
+            "T",
+            0.5,
+            1
+          ],
+          [
+            "T",
+            0.833,
+            1
+          ],
+          [
+            "T",
+            0.167,
+            4.4
+          ],
+          [
+            "T",
+            0.5,
+            4.4
+          ],
+          [
+            "T",
+            0.833,
+            4.4
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -16,6 +16,8 @@ export default async function ({ wait, check }) {
     'havna',
     'havneplassen',
     'fotballbanen',
+    'torget',
+    'storgata',
   ]) {
     document.querySelector(`[data-place=${place}]`).click();
     await wait(300);

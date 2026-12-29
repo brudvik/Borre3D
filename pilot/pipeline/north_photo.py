@@ -32,11 +32,11 @@ def usable_part(shape):
 
 def _to_canvas(canvas, west, north, pixel):
     """The transform to a canvas from a picture with this north-west corner."""
-    return np.array([[pixel, 0, west - canvas.west], [0, pixel, canvas.north - north]], "f4")
+    return np.array([[pixel, 0, west - canvas.west], [0, pixel, canvas.north - north]], "f4") * canvas.scale
 
 
 def compose_photo(canvas, config, prefix, kinds):
-    """One grey picture of many from the map viewer, one pixel for each metre, and how well each pixel is known.
+    """One grey picture of many from the map viewer, and how well each pixel is known.
 
     ``config`` has the name of every picture with its middle in metres and its metres per pixel. The names begin
     with ``prefix`` in the archive, and the ``kinds`` go from the coarsest to the sharpest.

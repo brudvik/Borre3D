@@ -1,0 +1,185 @@
+{
+  "id": "HORTEN-017",
+  "title": "Hvitt trehus i Storgata",
+  "facts": [
+    "Plass og størrelse er målt i flyfotoet fra 1954",
+    "Ved Storgata",
+    "Utseendet er tegnet etter huset slik det står i dag"
+  ],
+  "sources": [
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
+    "Huset slik det står i dag, sett fra gata"
+  ],
+  "missing": [
+    "Hvem som eide huset i 1960, og hvilke butikker som var der"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1582.4,
+        3625.8,
+        1.326,
+        13.6,
+        10.6,
+        6,
+        9.4
+      ],
+      "shape": "gable",
+      "wall": "#e2dfd4",
+      "roof": "#74544a",
+      "street": "l1",
+      "parts": {
+        "boarded": true,
+        "fronts": {
+          "l1": {
+            "floors": [
+              [
+                0.95,
+                1.6,
+                1.1,
+                [
+                  1.4,
+                  3.6,
+                  10,
+                  12.2
+                ],
+                "hood"
+              ],
+              [
+                3.75,
+                1.6,
+                1.1,
+                5,
+                "hood"
+              ]
+            ],
+            "shop": {
+              "high": 2.9,
+              "openings": [
+                [
+                  "D",
+                  6.2,
+                  7.4
+                ]
+              ],
+              "wood": "#5a4030"
+            },
+            "bands": [
+              3
+            ]
+          }
+        },
+        "plinth": 0.12
+      },
+      "walls": {
+        "l-1": [
+          [
+            "T",
+            0.125,
+            0.95
+          ],
+          [
+            "T",
+            0.375,
+            0.95
+          ],
+          [
+            "T",
+            0.625,
+            0.95
+          ],
+          [
+            "T",
+            0.875,
+            0.95
+          ],
+          [
+            "T",
+            0.125,
+            3.75
+          ],
+          [
+            "T",
+            0.375,
+            3.75
+          ],
+          [
+            "T",
+            0.625,
+            3.75
+          ],
+          [
+            "T",
+            0.875,
+            3.75
+          ]
+        ],
+        "g1": [
+          [
+            "T",
+            0.167,
+            0.95
+          ],
+          [
+            "T",
+            0.5,
+            0.95
+          ],
+          [
+            "T",
+            0.833,
+            0.95
+          ],
+          [
+            "T",
+            0.167,
+            3.75
+          ],
+          [
+            "T",
+            0.5,
+            3.75
+          ],
+          [
+            "T",
+            0.833,
+            3.75
+          ]
+        ],
+        "g-1": [
+          [
+            "T",
+            0.167,
+            0.95
+          ],
+          [
+            "T",
+            0.5,
+            0.95
+          ],
+          [
+            "T",
+            0.833,
+            0.95
+          ],
+          [
+            "T",
+            0.167,
+            3.75
+          ],
+          [
+            "T",
+            0.5,
+            3.75
+          ],
+          [
+            "T",
+            0.833,
+            3.75
+          ]
+        ]
+      }
+    }
+  ]
+}

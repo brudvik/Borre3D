@@ -1,0 +1,164 @@
+{
+  "id": "HORTEN-038",
+  "title": "Storgata 11",
+  "facts": [
+    "Grå murgård i tre etasjer",
+    "Plass og størrelse er målt i flyfotoet fra 1954"
+  ],
+  "sources": [
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
+    "Huset slik det står i dag, sett fra gata"
+  ],
+  "missing": [
+    "Hvem som eide huset i 1960, og hvilke butikker som var der"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1704.5,
+        3818.4,
+        0.881,
+        12,
+        13.4,
+        9.8,
+        12.4
+      ],
+      "shape": "gable",
+      "wall": "#a5a298",
+      "roof": "#55504d",
+      "street": "l1",
+      "parts": {
+        "fronts": {
+          "l1": {
+            "cornice": true,
+            "bands": [
+              3.5
+            ],
+            "frame": "#c9c5b8",
+            "floors": [
+              [
+                4.2,
+                1.8,
+                1.15,
+                4,
+                "plain"
+              ],
+              [
+                7.3,
+                1.6,
+                1.15,
+                4,
+                "plain"
+              ]
+            ],
+            "shop": {
+              "high": 3,
+              "openings": [
+                [
+                  "W",
+                  0.5,
+                  3.33
+                ],
+                [
+                  "D",
+                  3.78,
+                  4.93
+                ],
+                [
+                  "W",
+                  5.38,
+                  8.22
+                ],
+                [
+                  "W",
+                  8.67,
+                  11.5
+                ]
+              ],
+              "wood": "#4b3a2e",
+              "goods": "food"
+            },
+            "awnings": [
+              [
+                4.6,
+                11.4,
+                3.1,
+                "#d8d2bf",
+                "#47685a"
+              ]
+            ]
+          }
+        },
+        "plinth": 0.12,
+        "wallKind": 5
+      },
+      "walls": {
+        "l-1": [
+          [
+            "T",
+            0.125,
+            1
+          ],
+          [
+            "T",
+            0.375,
+            1
+          ],
+          [
+            "T",
+            0.625,
+            1
+          ],
+          [
+            "T",
+            0.875,
+            1
+          ],
+          [
+            "T",
+            0.125,
+            4.2
+          ],
+          [
+            "T",
+            0.375,
+            4.2
+          ],
+          [
+            "T",
+            0.625,
+            4.2
+          ],
+          [
+            "T",
+            0.875,
+            4.2
+          ],
+          [
+            "T",
+            0.125,
+            7.3
+          ],
+          [
+            "T",
+            0.375,
+            7.3
+          ],
+          [
+            "T",
+            0.625,
+            7.3
+          ],
+          [
+            "T",
+            0.875,
+            7.3
+          ]
+        ],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ]
+}

@@ -9,10 +9,11 @@ export default async function ({ pilot, check, share, shares }) {
       const ground = [0, 1, 2, 3].map((k) => {
         const a = ((k & 1 ? 1 : -1) * length) / 2,
           b = ((k & 2 ? 1 : -1) * width) / 2;
-        return pilot.groundHeight(
+        const height = pilot.groundHeight(
           x + Math.cos(angle) * a - Math.sin(angle) * b,
           y + Math.sin(angle) * a + Math.cos(angle) * b,
         );
+        return Math.max(height, 0); // a house over the water stands on a quay
       });
       if (base < Math.min(...ground) - 3 || base > Math.max(...ground) + 3) astray.push(house.id);
     }

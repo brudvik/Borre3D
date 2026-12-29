@@ -1,0 +1,81 @@
+{
+  "id": "HORTEN-048",
+  "title": "Murhuset nord for banken",
+  "facts": [
+    "Plass og størrelse er målt i flyfotoet fra 1954",
+    "Ved Storgata",
+    "Utseendet er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Hvem som eide huset i 1960, og hvilke butikker som var der",
+    "Farge, dører og vinduer"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [
+        1760.7,
+        3874.8,
+        -1.798,
+        13,
+        10,
+        6.6,
+        10
+      ],
+      "shape": "gable",
+      "wall": "#c7b48c",
+      "roof": "#74544a",
+      "street": "l1",
+      "parts": {
+        "fronts": {
+          "l1": {
+            "bands": [
+              3.4
+            ],
+            "floors": [
+              [
+                4,
+                1.6,
+                1.1,
+                5,
+                "plain"
+              ]
+            ],
+            "shop": {
+              "high": 2.9,
+              "openings": [
+                [
+                  "W",
+                  0.5,
+                  3.67
+                ],
+                [
+                  "D",
+                  4.12,
+                  5.27
+                ],
+                [
+                  "W",
+                  5.72,
+                  8.88
+                ],
+                [
+                  "W",
+                  9.33,
+                  12.5
+                ]
+              ],
+              "wood": "#4c3b30",
+              "goods": "food"
+            }
+          }
+        },
+        "plinth": 0.12,
+        "wallKind": 5
+      }
+    }
+  ]
+}

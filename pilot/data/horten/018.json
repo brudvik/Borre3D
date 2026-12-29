@@ -1,0 +1,102 @@
+{
+  "id": "HORTEN-018",
+  "title": "Rødt trehus på hjørnet mot Anders Jørgensens gate",
+  "facts": [
+    "Plass og størrelse er målt i flyfotoet fra 1954",
+    "Ved Storgata",
+    "Huset står ennå, og utseendet er tegnet etter det"
+  ],
+  "sources": [
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
+    "Huset slik det står i dag, sett fra gata"
+  ],
+  "missing": [
+    "Hvem som eide huset i 1960, og hvilke butikker som var der"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1608.6,
+        3619.8,
+        -1.885,
+        12.4,
+        13,
+        6,
+        9.6
+      ],
+      "shape": "hip",
+      "wall": "#8a3b30",
+      "roof": "#74544a",
+      "street": "l1",
+      "parts": {
+        "boarded": true,
+        "fronts": {
+          "l1": {
+            "bands": [
+              3.3
+            ],
+            "floors": [
+              [
+                3.85,
+                1.6,
+                1.05,
+                5,
+                "hood"
+              ]
+            ],
+            "shop": {
+              "high": 2.85,
+              "openings": [
+                [
+                  "W",
+                  0.5,
+                  4.66
+                ],
+                [
+                  "D",
+                  5.62,
+                  6.78
+                ],
+                [
+                  "W",
+                  7.74,
+                  11.9
+                ]
+              ],
+              "wood": "#e8e3d4",
+              "goods": "food"
+            }
+          },
+          "g-1": {
+            "bands": [
+              3.3
+            ],
+            "floors": [
+              [
+                3.85,
+                1.6,
+                1.05,
+                5,
+                "hood"
+              ],
+              [
+                0.95,
+                1.55,
+                1.05,
+                [
+                  2,
+                  5,
+                  8,
+                  11
+                ],
+                "plain"
+              ]
+            ]
+          }
+        },
+        "plinth": 0.12
+      }
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "HORTEN-021",
+  "title": "Murhuset med gårdsrom",
+  "facts": [
+    "Plass og størrelse er målt i flyfotoet fra 1954",
+    "Ved Storgata",
+    "Huset ligger rundt et lite gårdsrom. Utseendet er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Når huset ble bygd",
+    "Farge, dører og vinduer"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [
+        1601.5,
+        3577,
+        -1.815,
+        15.6,
+        15.4,
+        6.4,
+        8.6
+      ],
+      "shape": "hip",
+      "wall": "#cdc7b6",
+      "roof": "#8b8983",
+      "street": "l1",
+      "parts": {
+        "fronts": {
+          "l1": {
+            "bands": [
+              3.4
+            ],
+            "floors": [
+              [
+                3.9,
+                1.6,
+                1.1,
+                5,
+                "plain"
+              ]
+            ],
+            "shop": {
+              "high": 2.9,
+              "openings": [
+                [
+                  "W",
+                  0.5,
+                  4.53
+                ],
+                [
+                  "D",
+                  4.98,
+                  6.13
+                ],
+                [
+                  "W",
+                  6.58,
+                  10.62
+                ],
+                [
+                  "W",
+                  11.07,
+                  15.1
+                ]
+              ],
+              "wood": "#4a4038",
+              "goods": "food"
+            }
+          }
+        },
+        "plinth": 0.12,
+        "wallKind": 5
+      }
+    }
+  ]
+}

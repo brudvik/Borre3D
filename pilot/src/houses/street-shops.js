@@ -1,0 +1,128 @@
+/**
+ * @file Shops in the street fronts: shop windows, doors with steps, awnings and signs.
+ */
+import { signTexture } from '../core/building-parts.js';
+import { paint, standardMaterial } from '../core/materials.js';
+import { drawTownWindow } from './front-board.js';
+import { shopGlass } from './shop-display.js';
+
+/** Granite in the steps and the lowest course. */
+export const STEP_STONE = paint('#8f8c86', { kind: 4 });
+
+/** Dark varnished doors. */
+const SHOP_DOOR = paint('#3c2a20', { kind: 1 });
+
+/** Glass in the doors: one sees no curtains in a shop. */
+export const DOOR_GLASS = paint('#2f3a3e', { roughness: 0.12, envMapIntensity: 0.9 });
+
+/** The dark inside of a gateway. */
+const GATEWAY = paint('#1c1a19');
+
+/** Metres from the wall to the front edge of an awning, and how far it falls. */
+const AWNING = { out: 1.35, fall: 0.75 };
+
+/** Signs by text and colours, so that two sides of a house share one. */
+const signs = new Map();
+
+/**
+ * Steps from the pavement up to a door.
+ *
+ * @param {Object} board - from drawingBoard
+ * @param {number} from - metres from the left corner
+ * @param {number} to - metres from the left corner
+ */
+function drawSteps({ box, pavement }, from, to) {
+  const low = pavement((from + to) / 2);
+  const count = Math.min(5, Math.round((0.12 - low) / 0.17));
+  for (let i = 0; i < count; i++) {
+    const top = 0.12 - i * 0.17;
+    box(from - 0.1, to + 0.1, low - 0.4, top, 0.3, STEP_STONE, 0.15 + i * 0.28);
+  }
+}
+
+/**
+ * The openings of a shop: `W` a shop window, `D` a door with glass, `G` a gateway, and `w` an ordinary window.
+ *
+ * @param {Object} board - from drawingBoard
+ * @param {Object} shop - from the file
+ */
+export function drawShop(board, { high = 3, openings, wood = '#3f4a3f', wall, goods = 'food' }) {
+  const { house, box, long } = board;
+  const timber = paint(wood, { kind: 1 });
+  if (wall) box(0.02, long - 0.02, 0.05, high + 0.3, 0.05, paint(wall, { kind: 2 }), 0.015);
+  for (const [kind, from, to, sill = 0.55] of openings) {
+    if (kind == 'w') {
+      drawTownWindow(board, [(from + to) / 2, 0.95, to - from, 1.6], 'plain', house.frameMat);
+      continue;
+    }
+    if (kind == 'G') {
+      box(from - 0.18, to + 0.18, -0.3, high + 0.1, 0.08, house.trim, 0.04);
+      box(from, to, -0.6, high - 0.1, 0.06, GATEWAY, 0.07);
+      continue;
+    }
+    box(from - 0.12, to + 0.12, kind == 'D' ? 0 : sill - 0.3, high, 0.08, timber, 0.04);
+    if (kind == 'W') {
+      box(from, to, sill, high - 0.12, 0.05, shopGlass(goods), 0.07);
+      box(from, to, high - 0.75, high - 0.69, 0.05, timber, 0.09);
+      if (to - from > 2.4)
+        box((from + to) / 2 - 0.04, (from + to) / 2 + 0.04, sill, high - 0.12, 0.05, timber, 0.09);
+      box(from - 0.15, to + 0.15, sill - 0.36, sill - 0.26, 0.2, STEP_STONE, 0.1);
+    } else {
+      box(from, to, 0.1, high - 0.7, 0.05, SHOP_DOOR, 0.07);
+      box(from + 0.16, to - 0.16, 0.85, high - 0.85, 0.04, DOOR_GLASS, 0.09);
+      box(from, to, high - 0.6, high - 0.12, 0.05, DOOR_GLASS, 0.07);
+      drawSteps(board, from, to);
+    }
+  }
+}
+
+/**
+ * An awning of canvas in broad stripes, or in one colour.
+ *
+ * @param {Object} board - from drawingBoard
+ * @param {Array} awning - from, to, height, and one or two colours
+ */
+export function drawAwning({ house, point }, [from, to, high, ...colours]) {
+  const count = Math.max(1, Math.round((to - from) / 0.42));
+  for (let i = 0; i < count; i++) {
+    const cloth = paint(colours[i % colours.length], { side: 2 });
+    const [a, b] = [i, i + 1].map((k) => from + ((to - from) * k) / count);
+    const low = high - AWNING.fall;
+    house.build.face(
+      cloth,
+      point(a, low, AWNING.out),
+      point(b, low, AWNING.out),
+      point(b, high, 0.1),
+      point(a, high, 0.1),
+    );
+    house.build.face(
+      cloth,
+      point(a, low - 0.22, AWNING.out),
+      point(b, low - 0.22, AWNING.out),
+      point(b, low, AWNING.out),
+      point(a, low, AWNING.out),
+    );
+  }
+}
+
+/**
+ * A board with a painted name above the shop.
+ *
+ * @param {Object} board - from drawingBoard
+ * @param {Array} sign - text, from, to, the height of its lower edge, how high it is, and the two colours
+ */
+export function hangShopSign({ house, box, point, turn }, [text, from, to, low, high, background, letters]) {
+  const key = [text, background, letters].join('|');
+  if (!signs.has(key)) {
+    const wide = Math.min(1024, Math.round(((to - from) / high) * 96));
+    signs.set(
+      key,
+      standardMaterial({
+        map: signTexture(text, background, letters, wide, 96, '600 62px Georgia,serif', letters),
+      }),
+    );
+  }
+  box(from, to, low, low + high, 0.08, paint(background), 0.12);
+  const [X, Y, Z] = point((from + to) / 2, low + high / 2, 0.165);
+  house.build.add(new THREE.PlaneGeometry(to - from, high), signs.get(key), X, Y, Z, 0, turn, 0);
+}

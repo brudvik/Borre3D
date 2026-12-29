@@ -1,0 +1,137 @@
+{
+  "id": "HORTEN-039",
+  "title": "Storgata 9",
+  "facts": [
+    "Murgård i to og en halv etasje med port inn til gården",
+    "Folkebiblioteket flyttet hit i 1915",
+    "Plass og størrelse er målt i flyfotoet fra 1954"
+  ],
+  "sources": [
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
+    "Huset slik det står i dag, sett fra gata",
+    "Hortenleksikon: «Folkebiblioteket» (https://hortenleksikon.min-sky.org/artikkel/folkebiblioteket)"
+  ],
+  "missing": [
+    "Hvem som eide huset i 1960, og hvilke butikker som var der",
+    "Hvor lenge biblioteket var her"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1713.5,
+        3827.5,
+        0.899,
+        13.2,
+        11,
+        7.6,
+        10.8
+      ],
+      "shape": "gable",
+      "wall": "#cfae8a",
+      "roof": "#55504d",
+      "street": "l1",
+      "parts": {
+        "fronts": {
+          "l1": {
+            "bands": [
+              3.4
+            ],
+            "frame": "#e6dfcf",
+            "floors": [
+              [
+                4.1,
+                1.7,
+                1.1,
+                5,
+                "hood"
+              ],
+              [
+                6.65,
+                0.6,
+                0.95,
+                5,
+                "plain"
+              ]
+            ],
+            "shop": {
+              "high": 2.9,
+              "openings": [
+                [
+                  "G",
+                  0.5,
+                  2.9
+                ],
+                [
+                  "W",
+                  3.35,
+                  7.0
+                ],
+                [
+                  "D",
+                  7.45,
+                  8.6
+                ],
+                [
+                  "W",
+                  9.05,
+                  12.7
+                ]
+              ],
+              "wood": "#4b3a2e",
+              "goods": "books"
+            }
+          }
+        },
+        "plinth": 0.12,
+        "wallKind": 5
+      },
+      "walls": {
+        "l-1": [
+          [
+            "T",
+            0.125,
+            1
+          ],
+          [
+            "T",
+            0.375,
+            1
+          ],
+          [
+            "T",
+            0.625,
+            1
+          ],
+          [
+            "T",
+            0.875,
+            1
+          ],
+          [
+            "T",
+            0.125,
+            4.1
+          ],
+          [
+            "T",
+            0.375,
+            4.1
+          ],
+          [
+            "T",
+            0.625,
+            4.1
+          ],
+          [
+            "T",
+            0.875,
+            4.1
+          ]
+        ],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ]
+}

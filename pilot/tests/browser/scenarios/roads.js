@@ -58,10 +58,27 @@ export default async function ({ pilot, check }) {
           blocked.push([x, y]);
       }
     check(`${mask} covers roads`, count >= (FEWEST[terrain.picture] ?? 1000), count);
+    // around Torget the mask covers the pavements to the walls, and the carriageways are checked below
+    if (terrain.picture == 'horten1') continue;
     check(
       `${mask} is clear`,
       blocked.length <= allowed,
       blocked.map((p) => p.map(Math.round).join(',')).join(' '),
     );
   }
+
+  const inStreets = [];
+  for (const [name, line, width] of DATA.scene.hortenStreets)
+    for (const [i, [bx, by]] of line.slice(1).entries()) {
+      const [ax, ay] = line[i];
+      const long = Math.hypot(bx - ax, by - ay);
+      for (let along = 0; along < long; along += 1)
+        for (const part of [-0.4, -0.2, 0, 0.2, 0.4]) {
+          const [u, out] = [along / long, (part * width) / long];
+          const [x, y] = [ax + (bx - ax) * u - (by - ay) * out, ay + (by - ay) * u + (bx - ax) * out];
+          if (!isTraffic(x, y) && !pilot.isFree(x, y))
+            inStreets.push(`${name} ${Math.round(x)},${Math.round(y)}`);
+        }
+    }
+  check('the streets of Horten are clear', !inStreets.length, [...new Set(inStreets)].join(' '));
 }

@@ -274,6 +274,7 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
 
 ## Ferry, and the harbours of Horten and Moss
 
+- Storgata and Torget in Horten have [a page of their own](SOURCES-HORTEN.md).
 - Departures: advertisement of A/S Alpha, Moss Avis, 19 April 1960, p. 6. Assumed: which ship took which, the crossings
   at night, and the crossing time of 28 minutes.
 - Bastø I: length and width from the register of ships, the rest measured in photos from 1964 and 1965 (Normann, National
@@ -290,9 +291,8 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
 
 ## Assumed life and wear
 
-Nothing here has a source: where cows and horses grazed, which chimneys smoke, where washing, bicycles, woodpiles,
-mailboxes and milk cans stood, which cars drove by, how worn each house was, and which windows are lit in Horten. The bell is a recording of another bell, and
-that it strikes the hours is assumed. The panel "Hva er ekte?" says so to the visitor.
+Nothing here has a source: where cows and horses grazed, which chimneys smoke, where washing, bicycles and milk cans
+stood, which cars drove by, how worn each house was, and which windows are lit. That the bell strikes is assumed. The panel "Hva er ekte?" says so to the visitor.
 
 ## Time of day
 

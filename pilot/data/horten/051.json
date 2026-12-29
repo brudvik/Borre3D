@@ -1,0 +1,98 @@
+{
+  "id": "HORTEN-051",
+  "title": "Rødt trehus på hjørnet mot Skippergata",
+  "facts": [
+    "Plass og størrelse er målt i flyfotoet fra 1954",
+    "Ved Storgata",
+    "Huset står ennå, og utseendet er tegnet etter det"
+  ],
+  "sources": [
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
+    "Huset slik det står i dag, sett fra gata"
+  ],
+  "missing": [
+    "Hvem som eide huset i 1960, og hvilke butikker som var der"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1718.7,
+        3795.2,
+        -2.269,
+        11,
+        12,
+        5.8,
+        9.4
+      ],
+      "shape": "gable",
+      "wall": "#8a3b30",
+      "roof": "#74544a",
+      "street": "l1",
+      "parts": {
+        "boarded": true,
+        "fronts": {
+          "l1": {
+            "floors": [
+              [
+                3.7,
+                1.5,
+                1.05,
+                4,
+                "plain"
+              ]
+            ],
+            "shop": {
+              "high": 2.8,
+              "openings": [
+                [
+                  "W",
+                  0.5,
+                  4.47
+                ],
+                [
+                  "D",
+                  4.93,
+                  6.08
+                ],
+                [
+                  "W",
+                  6.53,
+                  10.5
+                ]
+              ],
+              "wood": "#e8e3d4",
+              "goods": "food"
+            }
+          },
+          "g-1": {
+            "floors": [
+              [
+                3.7,
+                1.5,
+                1.05,
+                4,
+                "plain"
+              ],
+              [
+                0.95,
+                1.5,
+                1.05,
+                4,
+                "plain"
+              ],
+              [
+                6.5,
+                1.1,
+                0.9,
+                1,
+                "plain"
+              ]
+            ]
+          }
+        },
+        "plinth": 0.12
+      }
+    }
+  ]
+}

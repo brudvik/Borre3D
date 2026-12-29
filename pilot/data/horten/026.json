@@ -1,0 +1,142 @@
+{
+  "id": "HORTEN-026",
+  "title": "Trehuset på hjørnet mot Torget",
+  "facts": [
+    "Trehus i to etasjer med seks vinduer mot Torget",
+    "Ved Storgata",
+    "Plass og størrelse er målt i flyfotoet fra 1954"
+  ],
+  "sources": [
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
+    "Huset slik det står i dag, sett fra gata"
+  ],
+  "missing": [
+    "Hvem som eide huset i 1960, og hvilke butikker som var der",
+    "Fargen i 1960. Huset er rødt i dag"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1642.4,
+        3709.5,
+        -2.251,
+        16.6,
+        12,
+        6,
+        9.6
+      ],
+      "shape": "hip",
+      "wall": "#8a3b30",
+      "roof": "#74544a",
+      "street": "l1",
+      "parts": {
+        "boarded": true,
+        "fronts": {
+          "l1": {
+            "bands": [
+              3.3
+            ],
+            "floors": [
+              [
+                3.85,
+                1.6,
+                1.05,
+                6,
+                "hood"
+              ]
+            ],
+            "shop": {
+              "high": 2.85,
+              "openings": [
+                [
+                  "W",
+                  0.5,
+                  3.26
+                ],
+                [
+                  "D",
+                  3.71,
+                  4.86
+                ],
+                [
+                  "W",
+                  5.31,
+                  8.07
+                ],
+                [
+                  "W",
+                  8.53,
+                  11.29
+                ],
+                [
+                  "D",
+                  11.74,
+                  12.89
+                ],
+                [
+                  "W",
+                  13.34,
+                  16.1
+                ]
+              ],
+              "wood": "#e8e3d4",
+              "goods": "food"
+            },
+            "awnings": [
+              [
+                0.5,
+                5.6,
+                2.95,
+                "#e8e2d0",
+                "#8a3b30"
+              ]
+            ]
+          },
+          "g-1": {
+            "bands": [
+              3.3
+            ],
+            "floors": [
+              [
+                3.85,
+                1.6,
+                1.05,
+                4,
+                "hood"
+              ],
+              [
+                0.95,
+                1.55,
+                1.05,
+                4,
+                "plain"
+              ]
+            ]
+          }
+        },
+        "plinth": 0.12
+      },
+      "walls": {
+        "l-1": [
+          [
+            "T",
+            0.167,
+            3.85
+          ],
+          [
+            "T",
+            0.5,
+            3.85
+          ],
+          [
+            "T",
+            0.833,
+            3.85
+          ]
+        ],
+        "g1": []
+      }
+    }
+  ]
+}

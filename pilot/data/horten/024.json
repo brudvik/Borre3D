@@ -1,0 +1,36 @@
+{
+  "id": "HORTEN-024",
+  "title": "Metodistkirken i Horten",
+  "facts": [
+    "Teglkirke fra 1875 med trappegavl, rundbuede vinduer og et lite spir, klemt inn mellom to hus",
+    "Ved Storgata",
+    "Plass og størrelse er målt i flyfotoet fra 1954"
+  ],
+  "sources": [
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
+    "Huset slik det står i dag, sett fra gata",
+    "Annonse for en bok om Metodistkirken i Horten (finn.no)"
+  ],
+  "missing": [
+    "Hvordan den så ut innvendig i 1960"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1629.8,
+        3674.9,
+        2.733,
+        20.6,
+        11.2,
+        7.4,
+        11.6
+      ],
+      "shape": "gable",
+      "wall": "#7f3f30",
+      "roof": "#55504d",
+      "drawn": "near",
+      "street": "g1"
+    }
+  ]
+}

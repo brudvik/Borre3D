@@ -81,6 +81,7 @@ const GROUND = [
   'moss-town',
   'east',
   'north7',
+  'horten1',
   'south1',
   'south2',
   'south3',

@@ -7,6 +7,7 @@ import numpy as np
 from .aasgaardstrand import add_aasgaardstrand
 from .files import read_config, read_json, write_json
 from .granly import add_granly
+from .horten_town import add_horten_town
 from .houses_1964 import add_houses_1964
 from .landscape_colour import colour_landscape
 from .landscape_houses import find_landscape_houses
@@ -56,6 +57,7 @@ def run():
     add_south(scene)
     add_aasgaardstrand(scene, mosaic)
     add_shore(scene)
+    add_horten_town(scene)
     join_seams(park, [tile for tile in scene["westTiles"] if tile["picture"] in ("north1", "shore1")])
     join_seams(near, [far, park, *scene["westTiles"]])
     moved = clear_houses(scene)

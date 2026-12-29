@@ -1,0 +1,326 @@
+{
+  "id": "HORTEN-029",
+  "title": "Den hvite murgården ved Torget",
+  "facts": [
+    "Hvitpusset gård i tre etasjer med valmet tak på hjørnet mot Vognmannsgata. Den står ennå",
+    "Adresse i dag: Torget 1",
+    "Plass og størrelse er målt i flyfotoet fra 1954"
+  ],
+  "sources": [
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
+    "Huset slik det står i dag, sett fra gata"
+  ],
+  "missing": [
+    "Hvem som eide huset i 1960, og hvilke butikker som var der"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1696.6,
+        3667.6,
+        2.391,
+        17.6,
+        11,
+        10.4,
+        13.6
+      ],
+      "shape": "hip",
+      "wall": "#dfdccf",
+      "roof": "#74544a",
+      "street": "l1",
+      "parts": {
+        "fronts": {
+          "l1": {
+            "cornice": true,
+            "bands": [
+              3.6
+            ],
+            "frame": "#efece2",
+            "floors": [
+              [
+                4.4,
+                1.8,
+                1.3,
+                5,
+                "plain"
+              ],
+              [
+                7.6,
+                1.6,
+                1.3,
+                5,
+                "plain"
+              ]
+            ],
+            "shop": {
+              "high": 3.1,
+              "openings": [
+                [
+                  "W",
+                  0.5,
+                  3.91
+                ],
+                [
+                  "W",
+                  4.36,
+                  7.78
+                ],
+                [
+                  "D",
+                  8.23,
+                  9.38
+                ],
+                [
+                  "W",
+                  9.83,
+                  13.24
+                ],
+                [
+                  "W",
+                  13.69,
+                  17.1
+                ]
+              ],
+              "wood": "#2f3236",
+              "goods": "clothes"
+            }
+          },
+          "g-1": {
+            "cornice": true,
+            "bands": [
+              3.6
+            ],
+            "frame": "#efece2",
+            "floors": [
+              [
+                4.4,
+                1.8,
+                1.3,
+                3,
+                "plain"
+              ],
+              [
+                7.6,
+                1.6,
+                1.3,
+                3,
+                "plain"
+              ]
+            ]
+          }
+        },
+        "plinth": 0.12,
+        "wallKind": 5
+      },
+      "walls": {
+        "l-1": [
+          [
+            "T",
+            0.125,
+            4.4
+          ],
+          [
+            "T",
+            0.375,
+            4.4
+          ],
+          [
+            "T",
+            0.625,
+            4.4
+          ],
+          [
+            "T",
+            0.875,
+            4.4
+          ],
+          [
+            "T",
+            0.125,
+            7.6
+          ],
+          [
+            "T",
+            0.375,
+            7.6
+          ],
+          [
+            "T",
+            0.625,
+            7.6
+          ],
+          [
+            "T",
+            0.875,
+            7.6
+          ]
+        ],
+        "g1": []
+      }
+    },
+    {
+      "box": [
+        1698.4,
+        3657.4,
+        1.082,
+        17,
+        9.4,
+        10.4,
+        13.2
+      ],
+      "shape": "hip",
+      "wall": "#dfdccf",
+      "roof": "#74544a",
+      "street": "l1",
+      "parts": {
+        "fronts": {
+          "l1": {
+            "cornice": true,
+            "bands": [
+              3.6
+            ],
+            "frame": "#efece2",
+            "floors": [
+              [
+                1,
+                1.8,
+                1.3,
+                5,
+                "plain"
+              ],
+              [
+                4.4,
+                1.8,
+                1.3,
+                5,
+                "plain"
+              ],
+              [
+                7.6,
+                1.6,
+                1.3,
+                5,
+                "plain"
+              ]
+            ]
+          }
+        },
+        "plinth": 0.12,
+        "wallKind": 5
+      },
+      "walls": {
+        "l-1": [
+          [
+            "T",
+            0.125,
+            1
+          ],
+          [
+            "T",
+            0.375,
+            1
+          ],
+          [
+            "T",
+            0.625,
+            1
+          ],
+          [
+            "T",
+            0.875,
+            1
+          ],
+          [
+            "T",
+            0.125,
+            4.4
+          ],
+          [
+            "T",
+            0.375,
+            4.4
+          ],
+          [
+            "T",
+            0.625,
+            4.4
+          ],
+          [
+            "T",
+            0.875,
+            4.4
+          ],
+          [
+            "T",
+            0.125,
+            7.6
+          ],
+          [
+            "T",
+            0.375,
+            7.6
+          ],
+          [
+            "T",
+            0.625,
+            7.6
+          ],
+          [
+            "T",
+            0.875,
+            7.6
+          ]
+        ],
+        "g-1": [
+          [
+            "T",
+            0.167,
+            1
+          ],
+          [
+            "T",
+            0.5,
+            1
+          ],
+          [
+            "T",
+            0.833,
+            1
+          ],
+          [
+            "T",
+            0.167,
+            4.4
+          ],
+          [
+            "T",
+            0.5,
+            4.4
+          ],
+          [
+            "T",
+            0.833,
+            4.4
+          ],
+          [
+            "T",
+            0.167,
+            7.6
+          ],
+          [
+            "T",
+            0.5,
+            7.6
+          ],
+          [
+            "T",
+            0.833,
+            7.6
+          ]
+        ],
+        "g1": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "HORTEN-049",
+  "title": "Hortens Sparebank",
+  "facts": [
+    "Banken holdt til på hjørnet av Storgata og Lystlundveien. Inngangen med to søyler var i det skrå hjørnet, med skiltet «BANK» øverst",
+    "Adresse i dag: Storgata 4",
+    "I filmen fra 1958 ser vi så vidt slutten av et bankskilt lenger sør i gata",
+    "Huset står ennå"
+  ],
+  "sources": [
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
+    "Huset slik det står i dag, sett fra gata",
+    "Hortenleksikon: «Hortens Sparebank», bilde fra 1935, ukjent fotograf, falt i det fri (https://hortenleksikon.min-sky.org/bilde/fa793ba7-5e51-499b-8556-6b489c5fdb24)"
+  ],
+  "missing": [
+    "Om banken fortsatt var her i 1960",
+    "Fargen: huset er hvitt eller lyst på bildet fra 1935"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1757,
+        3857.4,
+        1.337,
+        21.4,
+        10.2,
+        7.6,
+        11.6
+      ],
+      "shape": "hip",
+      "wall": "#e2ded1",
+      "roof": "#55504d",
+      "drawn": "near",
+      "street": "l-1"
+    }
+  ]
+}

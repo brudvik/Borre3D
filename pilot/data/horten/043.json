@@ -1,0 +1,32 @@
+{
+  "id": "HORTEN-043",
+  "title": "Lite hvitt trehus i Løkkegata",
+  "facts": [
+    "Plass og størrelse er målt i flyfotoet fra 1954",
+    "Utseendet er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Når huset ble revet",
+    "Farge, dører og vinduer"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [
+        1719,
+        3911,
+        -0.07,
+        11,
+        8.6,
+        3.4,
+        7.2
+      ],
+      "shape": "gable",
+      "wall": "#dcd9ce",
+      "roof": "#74544a"
+    }
+  ]
+}

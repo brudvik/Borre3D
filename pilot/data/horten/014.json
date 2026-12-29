@@ -1,0 +1,38 @@
+{
+  "id": "HORTEN-014",
+  "title": "Storgata 19",
+  "facts": [
+    "Funksjonalistisk murgård med flatt tak, tårn med tallet 19 og et høyt felt av glassbyggerstein",
+    "Taket ble lagt da flyfotoet ble tatt i juni 1954. Filmen fra 1958 viser gården ferdig, med et skilt for Blue Master over butikken",
+    "Landhandler C. F. W. Larsen begynte i et eldre hus på tomta i 1855"
+  ],
+  "sources": [
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
+    "Filmen «Flåteparaden for HM Kongen, Horten 1958» (Forsvarets historiske filmarkiv, YouTube)",
+    "Huset slik det står i dag, sett fra gata",
+    "Hortenleksikon: «Larsen, C.F.W» (https://hortenleksikon.min-sky.org/artikkel/larsen-c-f-w)"
+  ],
+  "missing": [
+    "Arkitekten, og hvem som leide butikkene i 1960",
+    "Fargen: pussen er grå i dag"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1609.4,
+        3717.7,
+        1.019,
+        29.4,
+        17,
+        10.2,
+        13
+      ],
+      "shape": "flat",
+      "wall": "#c5c1b4",
+      "roof": "#5a5753",
+      "drawn": "near",
+      "street": "l1"
+    }
+  ]
+}

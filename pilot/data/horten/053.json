@@ -1,0 +1,81 @@
+{
+  "id": "HORTEN-053",
+  "title": "Gult hus ved Torget",
+  "facts": [
+    "Plass og størrelse er målt i flyfotoet fra 1954",
+    "Adresse i dag: Torggata 4",
+    "Utseendet er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Hvem som eide huset i 1960, og hvilke butikker som var der",
+    "Farge, dører og vinduer"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [
+        1736.4,
+        3760,
+        -0.716,
+        14,
+        12,
+        6.6,
+        10.2
+      ],
+      "shape": "hip",
+      "wall": "#cfa95a",
+      "roof": "#74544a",
+      "street": "l1",
+      "parts": {
+        "fronts": {
+          "l1": {
+            "bands": [
+              3.4
+            ],
+            "floors": [
+              [
+                4,
+                1.6,
+                1.1,
+                5,
+                "hood"
+              ]
+            ],
+            "shop": {
+              "high": 2.9,
+              "openings": [
+                [
+                  "W",
+                  0.5,
+                  4.0
+                ],
+                [
+                  "D",
+                  4.45,
+                  5.6
+                ],
+                [
+                  "W",
+                  6.05,
+                  9.55
+                ],
+                [
+                  "W",
+                  10.0,
+                  13.5
+                ]
+              ],
+              "wood": "#5a4030",
+              "goods": "food"
+            }
+          }
+        },
+        "plinth": 0.12,
+        "wallKind": 5
+      }
+    }
+  ]
+}

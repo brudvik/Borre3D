@@ -1,0 +1,171 @@
+{
+  "id": "HORTEN-028",
+  "title": "Bygård på sørsiden av Torget",
+  "facts": [
+    "Skyggen i flyfotoet viser at gården var høy",
+    "Ved Apotekergata",
+    "Plass og størrelse er målt i flyfotoet fra 1954",
+    "Utseendet er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Hvem som eide huset i 1960, og hvilke butikker som var der",
+    "Farge, dører og vinduer"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [
+        1679.6,
+        3683.7,
+        2.435,
+        26,
+        10,
+        7.6,
+        11
+      ],
+      "shape": "gable",
+      "wall": "#d3cdbc",
+      "roof": "#55504d",
+      "street": "l1",
+      "parts": {
+        "dormers": [
+          {
+            "at": -7.5,
+            "width": 1.7,
+            "sill": 8.4,
+            "eave": 9.9,
+            "ridge": 10.7,
+            "shape": "gable",
+            "features": [
+              [
+                "T",
+                0.5,
+                8.7,
+                0.95,
+                1.1
+              ]
+            ]
+          },
+          {
+            "at": 0,
+            "width": 1.7,
+            "sill": 8.4,
+            "eave": 9.9,
+            "ridge": 10.7,
+            "shape": "gable",
+            "features": [
+              [
+                "T",
+                0.5,
+                8.7,
+                0.95,
+                1.1
+              ]
+            ]
+          },
+          {
+            "at": 7.5,
+            "width": 1.7,
+            "sill": 8.4,
+            "eave": 9.9,
+            "ridge": 10.7,
+            "shape": "gable",
+            "features": [
+              [
+                "T",
+                0.5,
+                8.7,
+                0.95,
+                1.1
+              ]
+            ]
+          }
+        ],
+        "fronts": {
+          "l1": {
+            "cornice": true,
+            "bands": [
+              3.5
+            ],
+            "frame": "#ebe7da",
+            "floors": [
+              [
+                4.2,
+                1.8,
+                1.1,
+                9,
+                "hood"
+              ]
+            ],
+            "shop": {
+              "high": 3,
+              "openings": [
+                [
+                  "W",
+                  0.5,
+                  3.28
+                ],
+                [
+                  "D",
+                  3.73,
+                  4.88
+                ],
+                [
+                  "W",
+                  5.33,
+                  8.12
+                ],
+                [
+                  "W",
+                  8.57,
+                  11.35
+                ],
+                [
+                  "G",
+                  11.8,
+                  14.2
+                ],
+                [
+                  "W",
+                  14.65,
+                  17.43
+                ],
+                [
+                  "D",
+                  17.88,
+                  19.03
+                ],
+                [
+                  "W",
+                  19.48,
+                  22.27
+                ],
+                [
+                  "W",
+                  22.72,
+                  25.5
+                ]
+              ],
+              "wood": "#463a33",
+              "goods": "clothes"
+            },
+            "awnings": [
+              [
+                0.6,
+                8,
+                3.1,
+                "#e2dcc9",
+                "#7a6a4c"
+              ]
+            ]
+          }
+        },
+        "plinth": 0.12,
+        "wallKind": 5
+      }
+    }
+  ]
+}

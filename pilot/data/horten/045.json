@@ -1,0 +1,155 @@
+{
+  "id": "HORTEN-045",
+  "title": "Teglhuset ved Lystlunden",
+  "facts": [
+    "Lite teglhus i to etasjer med buede vinduer. Det står ennå",
+    "Adresse i dag: Storgata 2",
+    "Plass og størrelse er målt i flyfotoet fra 1954"
+  ],
+  "sources": [
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
+    "Huset slik det står i dag, sett fra gata"
+  ],
+  "missing": [
+    "Hvem som eide huset i 1960, og hvilke butikker som var der"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1763.8,
+        3910.8,
+        -1.71,
+        9,
+        6.8,
+        6.2,
+        8.4
+      ],
+      "shape": "hip",
+      "wall": "#8f5643",
+      "roof": "#55504d",
+      "street": "l1",
+      "parts": {
+        "wallKind": 6,
+        "fronts": {
+          "l1": {
+            "cornice": true,
+            "bands": [
+              3.4
+            ],
+            "frame": "#d8d1c0",
+            "floors": [
+              [
+                4,
+                1.5,
+                1,
+                3,
+                "arch"
+              ],
+              [
+                1,
+                1.5,
+                1,
+                [
+                  1.5,
+                  7.5
+                ],
+                "arch"
+              ]
+            ],
+            "shop": {
+              "high": 2.8,
+              "openings": [
+                [
+                  "D",
+                  3.9,
+                  5.1
+                ]
+              ],
+              "wood": "#4a3024"
+            }
+          }
+        },
+        "plinth": 0.12
+      },
+      "walls": {
+        "l-1": [
+          [
+            "T",
+            0.167,
+            1
+          ],
+          [
+            "T",
+            0.5,
+            1
+          ],
+          [
+            "T",
+            0.833,
+            1
+          ],
+          [
+            "T",
+            0.167,
+            4
+          ],
+          [
+            "T",
+            0.5,
+            4
+          ],
+          [
+            "T",
+            0.833,
+            4
+          ]
+        ],
+        "g1": [
+          [
+            "T",
+            0.25,
+            1
+          ],
+          [
+            "T",
+            0.75,
+            1
+          ],
+          [
+            "T",
+            0.25,
+            4
+          ],
+          [
+            "T",
+            0.75,
+            4
+          ]
+        ],
+        "g-1": [
+          [
+            "T",
+            0.25,
+            1
+          ],
+          [
+            "T",
+            0.75,
+            1
+          ],
+          [
+            "T",
+            0.25,
+            4
+          ],
+          [
+            "T",
+            0.75,
+            4
+          ]
+        ]
+      }
+    }
+  ]
+}

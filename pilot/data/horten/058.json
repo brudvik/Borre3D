@@ -1,0 +1,32 @@
+{
+  "id": "HORTEN-058",
+  "title": "Bysten på Torget",
+  "facts": [
+    "I en fargefilm fra 1960-årene ser vi en mørk byste på en steinsokkel, med en lav mur og et bed med røde, hvite og rosa blomster foran",
+    "Plassen på Torget er antatt"
+  ],
+  "sources": [
+    "Filmen «Sjømilitære korps» (1960-årene, Forsvarets historiske filmarkiv, YouTube)"
+  ],
+  "missing": [
+    "Hvem bysten forestiller, og nøyaktig hvor den sto"
+  ],
+  "basis": "assumed",
+  "buildings": [
+    {
+      "box": [
+        1701.5,
+        3690.5,
+        2.391,
+        3.4,
+        2.4,
+        2.4,
+        2.6
+      ],
+      "shape": "flat",
+      "wall": "#8f8c86",
+      "roof": "#8f8c86",
+      "drawn": "near"
+    }
+  ]
+}
