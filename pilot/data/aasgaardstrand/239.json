@@ -1,0 +1,57 @@
+{
+  "id": "AASGAARDSTRAND-239",
+  "title": "Hvit bungalow i Flarenveien",
+  "facts": ["Lav hvit bungalow med lyserødt tak og nyanlagt plen"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002670, 002671)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115477)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Hvit med rosabrunt tegltak",
+  "address": "Flarenveien 12A",
+  "property": "119/32",
+  "buildings": [
+    {
+      "box": [282.6, -4061, -1.57, 13, 8, 2.8, 4.4],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#a4756a",
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [[1.4, 0.2, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -2.6,
+            "to": 1.6,
+            "out": 1.8,
+            "high": 0.8,
+            "low": 0.7,
+            "roof": "deck",
+            "wall": "#bdb8ad"
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [["X", 0.22, 1, 1.6, 1.3, "#d8cf95"], ["F", 0.55, 1, 1.4, 1.2], ["K", 0.8, -0.6, 0.8, 0.4]],
+        "g1": [["D", 0.6, 0.2], ["F", 0.3, 1, 1.4, 1.2]],
+        "g-1": [["F", 0.3, 1, 1.1, 1.1], ["F", 0.7, 1, 1.1, 1.1]],
+        "l1": [["F", 0.2, 1, 1.1, 1.1], ["F", 0.5, 1, 1.1, 1.1], ["F", 0.8, 1, 1.1, 1.1]]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [[[[262, -4050.6], [296, -4053]], "pickets", 1]],
+    "trees": [
+      ["spruce", 238, -4053.6, 4.5],
+      ["spruce", 243.4, -4053.6, 4.5],
+      ["spruce", 257.6, -4053.6, 4.5],
+      ["broadleaf", 272, -4070, 4.5],
+      ["spruce", 276, -4080, 4]
+    ]
+  },
+  "replaces": [[238.6, -4057.4]]
+}
