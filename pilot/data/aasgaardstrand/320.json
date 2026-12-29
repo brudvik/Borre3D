@@ -1,0 +1,55 @@
+{
+  "id": "AASGAARDSTRAND-320",
+  "title": "Rød hytte med hvitt tak",
+  "facts": [
+    "Sterkt rød hytte med hvitt tak mellom trærne, og en brun hytte like ved",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115475, 115462)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord", "Fargen på den minste hytta er antatt"],
+  "basis": "photo",
+  "colours": "Rød med hvitt tak",
+  "address": "Lønneveien 18A",
+  "property": "2/56",
+  "buildings": [
+    {
+      "box": [-251.6, -3827.4, -1.4, 11.4, 6.6, 2.8, 4.6],
+      "shape": "gable",
+      "wall": "#a5433a",
+      "roof": "#dcdad2",
+      "parts": { "plinth": 0.6, "chimneys": [[-1, 0, "brick"]] },
+      "walls": {
+        "l-1": [["F", 0.2, 1, 1.1, 1.2], ["F", 0.5, 1, 1.1, 1.2], ["F", 0.85, 1, 1.1, 1.2], ["D", 0.67, 0.2]],
+        "g1": [["F", 0.5, 1, 1.1, 1.2]],
+        "g-1": [["F", 0.5, 1, 1.1, 1.2]],
+        "l1": [["F", 0.5, 1, 1.1, 1.2]]
+      }
+    },
+    {
+      "box": [-230.9, -3809.8, -1.27, 8, 6, 2.5, 4.2],
+      "shape": "gable",
+      "wall": "#6d4a3c",
+      "roof": "#a7a49c",
+      "parts": { "plinth": 0.4, "chimneys": [] },
+      "walls": { "l-1": [["F", 0.3, 1, 1.1, 1.2], ["F", 0.7, 1, 1.1, 1.2]], "l1": [["D", 0.5, 0.1]] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", -242, -3818, 8],
+      ["broadleaf", -240, -3825, 8],
+      ["broadleaf", -243, -3834, 8],
+      ["broadleaf", -261, -3820, 9],
+      ["broadleaf", -260, -3832, 9],
+      ["broadleaf", -222, -3806, 8],
+      ["broadleaf", -224, -3815, 8],
+      ["broadleaf", -238, -3802, 8]
+    ]
+  },
+  "replaces": [[-218, -3834.2]]
+}
