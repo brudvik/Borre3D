@@ -17,7 +17,7 @@ public sealed partial class Contribution
     /// <summary>What was sent in.</summary>
     public ContributionKind Kind { get; private set; }
 
-    /// <summary>The house it is about, such as <c>BORRE-009</c>. The numbers are permanent.</summary>
+    /// <summary>The house it is about, such as <c>BORRE-009</c> or <c>AASGAARDSTRAND-001</c>. The numbers are permanent.</summary>
     public string? HouseId { get; private set; }
 
     /// <summary>Free text about the place.</summary>
@@ -98,7 +98,7 @@ public sealed partial class Contribution
         ChangedAtUtc = nowUtc;
     }
 
-    [GeneratedRegex(@"^BORRE-\d{3}\z")]
+    [GeneratedRegex(@"^(BORRE|AASGAARDSTRAND)-\d{3}\z")]
     private static partial Regex HouseNumber();
 
     private static string? CheckHouse(string? houseId)

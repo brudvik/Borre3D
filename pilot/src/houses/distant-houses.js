@@ -6,9 +6,10 @@
  */
 import { SCENE } from '../core/helpers.js';
 import { addMesh, buildGeometry, obstacles } from '../core/meshes.js';
-import { groundHeight, westTile } from '../core/terrain.js';
+import { westTile } from '../core/terrain.js';
 import { patchMaterial } from '../shading/patch-material.js';
 import { drawHouse } from './simple-house.js';
+import { cornerHeights } from './town-records.js';
 
 /** The houses are drawn in squares of this many metres, so that only those in view cost time. */
 const SQUARE = 400;
@@ -18,26 +19,18 @@ const LAMPS_GLSL = `
   if (vBaked.z > 1.5) totalEmissiveRadiance += vec3(.95, .52, .2) * (1. - smoothstep(.12, .5, daylight));
 `;
 
-/**
- * Height of the ground at the highest and the lowest corner of a house.
- *
- * @param {Array} house - from SCENE.farHouses
- */
-function cornerHeights([x, y, angle, length, width]) {
-  const [cos, sin] = [Math.cos(angle) / 2, Math.sin(angle) / 2];
-  const heights = [-1, 1].flatMap((a) =>
-    [-1, 1].map((b) =>
-      groundHeight(x + cos * a * length - sin * b * width, y + sin * a * length + cos * b * width),
-    ),
-  );
-  return { highest: Math.max(...heights), lowest: Math.min(...heights) };
-}
+/** Colours that are used many times, ready for the graphics card. */
+const wallTints = new Map();
 
-/**
- * Builds all houses. Those where people can walk are in the way.
- */
-export function buildDistantHouses() {
-  const material = patchMaterial(
+/** Helper for reading colours. */
+const wallTint = new THREE.Color();
+
+/** The material of all simple houses, made when the first is built. */
+let simpleHouseMaterial = null;
+
+/** Makes the material, with lamps behind some of the windows. */
+function simpleMaterial() {
+  simpleHouseMaterial ??= patchMaterial(
     new THREE.MeshStandardMaterial({
       vertexColors: true,
       side: THREE.DoubleSide,
@@ -46,45 +39,55 @@ export function buildDistantHouses() {
     }),
     { baked: 1, lightCode: LAMPS_GLSL },
   );
+  return simpleHouseMaterial;
+}
+
+/**
+ * Builds simple houses as one mesh.
+ *
+ * @param {Array[]} houses - as in SCENE.farHouses
+ * @param {function(Array): boolean} isNear - whether people can come close to a house, so that it needs details
+ * @returns {THREE.Mesh}
+ */
+export function buildSimpleHouses(houses, isNear) {
+  const positions = [],
+    colours = [],
+    surfaces = [];
+  let ground = 0;
+  const polygon = (cover, ...points) => {
+    const { colour, kind, lamp } = cover.colour ? cover : { colour: cover, kind: 0 };
+    if (!wallTints.has(colour)) wallTints.set(colour, wallTint.set(colour).convertSRGBToLinear().toArray());
+    for (let i = 1; i < points.length - 1; i++)
+      for (const k of [0, i, i + 1]) {
+        positions.push(...points[k]);
+        colours.push(...wallTints.get(colour));
+        surfaces.push(kind, points[k][1] - ground, lamp ? 2 : 1);
+      }
+  };
+  for (const house of houses) {
+    const { highest, lowest } = cornerHeights(house);
+    const near = isNear(house);
+    ground = highest + (near ? 0.1 : 0.25);
+    drawHouse(house, ground, polygon, near, Math.min(-1.6, lowest - ground - 0.6));
+  }
+  const geometry = buildGeometry(positions, new Array((positions.length / 3) * 2).fill(0));
+  geometry.setAttribute('color', new THREE.Float32BufferAttribute(colours, 3));
+  geometry.setAttribute('baked', new THREE.Float32BufferAttribute(surfaces, 3));
+  return addMesh(geometry, simpleMaterial(), houses.some(isNear), false);
+}
+
+/**
+ * Builds all houses. Those where people can walk are in the way.
+ */
+export function buildDistantHouses() {
   const squares = new Map();
   for (const house of SCENE.farHouses) {
     const key = `${Math.floor(house[0] / SQUARE)},${Math.floor(house[1] / SQUARE)}`;
     if (!squares.has(key)) squares.set(key, []);
     squares.get(key).push(house);
   }
-  const tint = new THREE.Color();
-  const tints = new Map();
-  for (const houses of squares.values()) {
-    const positions = [],
-      colours = [],
-      surfaces = [];
-    let ground = 0;
-    const polygon = (cover, ...points) => {
-      const { colour, kind, lamp } = cover.colour ? cover : { colour: cover, kind: 0 };
-      if (!tints.has(colour)) tints.set(colour, tint.set(colour).convertSRGBToLinear().toArray());
-      for (let i = 1; i < points.length - 1; i++)
-        for (const k of [0, i, i + 1]) {
-          positions.push(...points[k]);
-          colours.push(...tints.get(colour));
-          surfaces.push(kind, points[k][1] - ground, lamp ? 2 : 1);
-        }
-    };
-    for (const house of houses) {
-      const [x, y, angle, length, width] = house;
-      const isNear = !!westTile(x, y);
-      const { highest, lowest } = cornerHeights(house);
-      ground = highest + (isNear ? 0.1 : 0.25);
-      drawHouse(house, ground, polygon, isNear, Math.min(-1.6, lowest - ground - 0.6));
-      if (isNear) obstacles.push([x, y, angle, length / 2 + 0.35, width / 2 + 0.35]);
-    }
-    const geometry = buildGeometry(positions, new Array((positions.length / 3) * 2).fill(0));
-    geometry.setAttribute('color', new THREE.Float32BufferAttribute(colours, 3));
-    geometry.setAttribute('baked', new THREE.Float32BufferAttribute(surfaces, 3));
-    addMesh(
-      geometry,
-      material,
-      houses.some(([x, y]) => westTile(x, y)),
-      false,
-    );
-  }
+  const isNear = ([x, y]) => !!westTile(x, y);
+  for (const houses of squares.values()) buildSimpleHouses(houses, isNear);
+  for (const [x, y, angle, length, width] of SCENE.farHouses.filter(isNear))
+    obstacles.push([x, y, angle, length / 2 + 0.35, width / 2 + 0.35]);
 }

@@ -1,0 +1,41 @@
+{
+  "id": "AASGAARDSTRAND-001",
+  "title": "Grand Hotell",
+  "facts": [
+    "Gården på tomten ble bygd i 1789 av skipsreder Christen Endresen",
+    "Truls Krog eide den fra 1864, og datteren Carstence startet «Frk. Krogs Privathotel» her",
+    "Navnet Grand Hotel står på bykartet fra 1928",
+    "I 1960 hadde hotellet en stor glassveranda mot gata og fjorden, over en åpen buegang"
+  ],
+  "sources": [
+    "Flyfoto av Widerøe 1959 (128887), 19. juli 1960 (002626, 002627) og 20. juli 1963 (115457, 115471)",
+    "Flyfoto av Widerøe 1947 (BK-4541), som viser veggen mot gårdsplassen",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Borreminne 1989 s. 31 og 1991 om ballastplassene (borreminne.com)",
+    "lokalhistoriewiki.no, Åsgårdstrand Eiendomsregister"
+  ],
+  "missing": [
+    "Når huset fikk den formen det hadde i 1960",
+    "Gavlen mot nord",
+    "Trappen fra verandaen til hagen, som er skjult bak bjørka på bildene"
+  ],
+  "basis": "photo",
+  "colours": "Hvite vegger, grå puss i kjelleren og mørkt, glasert tegltak",
+  "address": "Havnegata 6",
+  "property": "113/23",
+  "buildings": [
+    { "box": [417.5, -3666.9, 1.92, 27, 9, 8.8, 11.4], "base": 4.9, "shape": "hip", "wall": "white", "roof": "#30323a", "drawn": true },
+    { "box": [425.4, -3667, 1.92, 29.2, 4.1, 6, 6.2], "base": 4.9, "shape": "flat", "wall": "white", "roof": "#7d7a72", "drawn": true }
+  ],
+  "garden": {
+    "clear": [[[404, -3645], [430, -3637], [450, -3671], [416, -3686], [404, -3656]]],
+    "level": [[4.85, [[414, -3686], [429, -3680], [436, -3676], [425.5, -3646], [417, -3649]]]],
+    "fences": [
+      [[[431.5, -3678.9], [448.2, -3672.4]], "masonry", 1],
+      [[[446.6, -3670.6], [437.9, -3654.2], [429.6, -3639.4]], "pickets", 1],
+      [[[398.3, -3631], [404.7, -3644], [406.6, -3650.5]], "masonry", 1.1]
+    ],
+    "hedges": [[[[430.6, -3646.5], [436.5, -3662.5]], 1.1, 1.3]],
+    "trees": [["birch", 439.2, -3664.5, 12.5]]
+  }
+}

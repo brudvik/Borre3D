@@ -1,0 +1,98 @@
+/**
+ * @file The gardens of Åsgårdstrand: fences, walls, hedges, trees and flagpoles, from the files of the houses.
+ */
+import { createBuilder } from '../core/builder.js';
+import { foundationStone, whitePaint } from '../core/building-parts.js';
+import { SCENE } from '../core/helpers.js';
+import { paint } from '../core/materials.js';
+import { obstacles, walkAlong } from '../core/meshes.js';
+import { groundHeight } from '../core/terrain.js';
+import { buildHedges, createHedgeMaterial } from '../vegetation/hedges.js';
+import { sharedTile } from './house-types.js';
+import { TOWN } from './town-records.js';
+
+/** White boards of a fence, standing close together. */
+const FENCE_BOARDS = paint('#e6e4da', { kind: 1 });
+
+/** Whitewashed walls along the streets. */
+const STREET_WALL = paint('#dcdad0', { kind: 5 });
+
+/** Weathered boards and poles. */
+const GREY_BOARDS = paint('#8d877b', { kind: 1 });
+
+/** Trees in the gardens, planted together with the forest. */
+for (const { garden } of TOWN) SCENE.westTrees.push(...(garden?.trees ?? []));
+
+/**
+ * One length of a fence.
+ *
+ * @param {Object} build - builder that stands on the ground in the middle of the length
+ * @param {string} kind - `boards`, `pickets`, `rail`, `grey`, `masonry` or `stone`
+ * @param {number} long - metres
+ * @param {number} high - metres
+ */
+function addFenceLength(build, kind, long, high) {
+  if (kind == 'masonry') {
+    build.box(long + 0.04, high + 0.5, 0.24, STREET_WALL, 0, -0.5, 0);
+    return build.box(long + 0.04, 0.07, 0.34, whitePaint, 0, high, 0);
+  }
+  if (kind == 'stone') return build.box(long + 0.04, high + 0.5, 0.45, foundationStone, 0, -0.5, 0);
+  const wood = kind == 'grey' ? GREY_BOARDS : whitePaint;
+  build.box(0.11, high + 0.45, 0.11, wood, -long / 2, -0.4, 0);
+  if (kind == 'rail') {
+    for (const at of [0.42, 0.95]) build.box(long, 0.13, 0.04, wood, 0, high * at - 0.1, 0.06);
+    return null;
+  }
+  if (kind == 'pickets') {
+    for (const at of [0.25, high - 0.25]) build.box(long, 0.08, 0.04, wood, 0, at, 0.04);
+    const count = Math.round(long / 0.17);
+    for (let i = 0; i < count; i++)
+      build.box(0.09, high, 0.025, wood, ((i + 0.5) / count - 0.5) * long, 0.06, 0.075);
+    return null;
+  }
+  build.box(long, high - 0.06, 0.05, kind == 'grey' ? GREY_BOARDS : FENCE_BOARDS, 0, 0.04, 0.05);
+  return build.box(long + 0.03, 0.05, 0.15, wood, 0, high, 0.03);
+}
+
+/**
+ * Builds a fence or a wall along a line. It follows the ground in steps, as such fences do.
+ *
+ * @param {Array} fence - the line in metres, the kind, and the height
+ */
+function buildTownFence([line, kind, high]) {
+  walkAlong(
+    line,
+    (x, y, long, angle) => {
+      const build = createBuilder(x, y, groundHeight(x, y), angle, sharedTile(x, y));
+      addFenceLength(build, kind, long, high);
+      obstacles.push([x, y, angle, long / 2 + 0.1, 0.35]);
+    },
+    kind == 'masonry' || kind == 'stone' ? 1.6 : 2.2,
+  );
+}
+
+/**
+ * Raises a white flagpole.
+ *
+ * @param {number[]} pole - metres east and north, and the height
+ */
+function raiseFlagpole([x, y, high]) {
+  const build = createBuilder(x, y, groundHeight(x, y), 0, sharedTile(x, y));
+  build.add(new THREE.CylinderGeometry(0.035, 0.085, high, 8), whitePaint, 0, high / 2, 0);
+  build.add(new THREE.SphereGeometry(0.11, 8, 6), paint('#b79b4a'), 0, high, 0);
+  build.box(0.5, 0.35, 0.5, foundationStone, 0, -0.2, 0);
+  obstacles.push([x, y, 0, 0.3, 0.3]);
+}
+
+/**
+ * Builds everything in the gardens but the trees.
+ */
+export function buildTownGardens() {
+  const hedges = [];
+  for (const { garden = {} } of TOWN) {
+    garden.fences?.forEach(buildTownFence);
+    garden.flagpoles?.forEach(raiseFlagpole);
+    hedges.push(...(garden.hedges ?? []));
+  }
+  if (hedges.length) buildHedges(createHedgeMaterial(), hedges);
+}

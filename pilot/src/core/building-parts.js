@@ -115,10 +115,11 @@ export function gables(build, wallMat, x0, x1, halfWidth, eaves, ridge) {
  * @param {number} y - metres north of the origin
  * @param {number} height - height
  * @param {number} [size] - width of the chimney in metres
+ * @param {THREE.Material} [material] - bricks, or plaster
  */
-export function chimney(build, X, Z, y, height, size = 0.6) {
-  build.box(size, height, size, chimneyBrick, X, y, Z);
-  build.box(size + 0.14, 0.14, size + 0.14, chimneyBrick, X, y + height, Z);
+export function chimney(build, X, Z, y, height, size = 0.6, material = chimneyBrick) {
+  build.box(size, height, size, material, X, y, Z);
+  build.box(size + 0.14, 0.14, size + 0.14, material, X, y + height, Z);
 }
 
 /** Grey stone for plinths in the park. */

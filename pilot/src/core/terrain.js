@@ -1,6 +1,7 @@
 /**
  * @file Terrain heights: grids of different resolution, looked up from the finest to the coarsest.
  */
+import { levelGardens, levelHarbour } from './harbour-ground.js';
 import { SCENE } from './helpers.js';
 
 /**
@@ -15,6 +16,9 @@ function decodeHeights(base64) {
   return new Int16Array(u.buffer);
 }
 
+/** Levelled gardens in Åsgårdstrand, from the files of the houses. */
+const LEVELLED = (DATA.town ?? []).flatMap(({ garden }) => garden?.level ?? []);
+
 for (const g of [
   SCENE.nearTerrain,
   SCENE.farTerrain,
@@ -22,8 +26,11 @@ for (const g of [
   SCENE.wideTerrain,
   SCENE.aasgaardstrandTerrain,
   ...SCENE.westTiles,
-])
+]) {
   g.H = decodeHeights(g.h);
+  levelHarbour(g);
+  levelGardens(g, LEVELLED);
+}
 
 /** West edge of the detailed terrain. */
 export const NEAR_X = SCENE.nearTerrain.x0;

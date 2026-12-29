@@ -1,0 +1,95 @@
+/**
+ * @file The houses of Åsgårdstrand, one file for each in `data/aasgaardstrand`: puts them on the ground, and adds them
+ * to the register of houses.
+ */
+import { isWithin } from '../core/harbour-ground.js';
+import { SCENE } from '../core/helpers.js';
+import { groundHeight } from '../core/terrain.js';
+
+/** How far the ground floor is above the ground at the highest corner, in metres. */
+const STEP_UP = 0.1;
+
+/**
+ * Height of the ground at the highest and the lowest corner of a building.
+ *
+ * @param {number[]} box - x, y, angle, length and width
+ * @returns {{highest: number, lowest: number}} metres above sea level
+ */
+export function cornerHeights([x, y, angle, length, width]) {
+  const [cos, sin] = [Math.cos(angle) / 2, Math.sin(angle) / 2];
+  const heights = [-1, 1].flatMap((a) =>
+    [-1, 1].map((b) =>
+      groundHeight(x + cos * a * length - sin * b * width, y + sin * a * length + cos * b * width),
+    ),
+  );
+  return { highest: Math.max(...heights), lowest: Math.min(...heights) };
+}
+
+/**
+ * Finds the height of the ground floor, and how deep the foundation must go on a slope.
+ *
+ * @param {Object} building - from the file of the house
+ */
+function settle(building) {
+  const { highest, lowest } = cornerHeights(building.box);
+  building.base ??= highest + STEP_UP;
+  building.deep = Math.max(1.4, building.base - lowest + 0.6);
+}
+
+/** The records from the files, with their buildings on the ground. */
+export const TOWN = DATA.town;
+
+for (const house of TOWN) {
+  house.buildings.forEach(settle);
+  house.boxes = house.buildings.map(({ box: [x, y, angle, length, width, , ridge], base }) => [
+    ...[x, y, angle, length, width],
+    base,
+    ridge,
+  ]);
+  house.name = house.id;
+  DATA.register.push(house);
+}
+
+/**
+ * Is a point in or close to one of the buildings in the files?
+ *
+ * @param {number} x - metres east of the origin
+ * @param {number} y - metres north of the origin
+ * @param {number} margin - metres outside the walls
+ */
+function isBuilt(x, y, margin) {
+  return TOWN.some(({ boxes }) =>
+    boxes.some(([a, b, angle, length, width]) => {
+      const [cos, sin, dx, dy] = [Math.cos(angle), Math.sin(angle), x - a, y - b];
+      return (
+        Math.abs(dx * cos + dy * sin) < length / 2 + margin &&
+        Math.abs(dy * cos - dx * sin) < width / 2 + margin
+      );
+    }),
+  );
+}
+
+/** Places of simple houses that a file says were not there. */
+const REPLACED = TOWN.flatMap(({ replaces = [] }) => replaces);
+
+/** Edges of gardens where the files list the trees themselves. */
+const CLEARED = TOWN.flatMap(({ garden }) => garden?.clear ?? []);
+
+/** Metres between a simple house and the place in a file that means it. */
+const SAME_PLACE = 1.5;
+
+// a house with a file of its own takes the place of the simple one, and trees do not grow through its walls
+SCENE.farHouses = SCENE.farHouses.filter(
+  ([x, y, angle, length, width]) =>
+    !isBuilt(x, y, 1) &&
+    !REPLACED.some(([a, b]) => Math.hypot(x - a, y - b) < SAME_PLACE) &&
+    !TOWN.some(({ boxes }) =>
+      boxes.some(([a, b]) => {
+        const [cos, sin, dx, dy] = [Math.cos(angle), Math.sin(angle), a - x, b - y];
+        return Math.abs(dx * cos + dy * sin) < length / 2 && Math.abs(dy * cos - dx * sin) < width / 2;
+      }),
+    ),
+);
+SCENE.westTrees = SCENE.westTrees.filter(
+  ([, x, y]) => !isBuilt(x, y, 1.5) && !CLEARED.some((line) => isWithin(line, x, y)),
+);
