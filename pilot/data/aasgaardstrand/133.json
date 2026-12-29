@@ -1,0 +1,46 @@
+{
+  "id": "AASGAARDSTRAND-133",
+  "title": "Hvitt hus med gavldør",
+  "facts": ["Lavt hvitt trehus langs landeveien, med inngangen under et lite tak i gavlen"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002675, H-007)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115597)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggen mot nord"],
+  "basis": "photo",
+  "colours": "Hvitt med rødt tegltak",
+  "address": "Grev Wedels gate 13",
+  "property": "2/112",
+  "buildings": [
+    {
+      "box": [-32.8, -3607, -0.18, 11.6, 8, 2.8, 6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#96614f",
+      "isOld": true,
+      "parts": { "plinth": 0.4, "chimneys": [[1.6, -0.2, "brick"]] },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1, 1, 1.3],
+          ["T", 0.32, 1, 1, 1.3],
+          ["T", 0.52, 1, 1, 1.3],
+          ["T", 0.72, 1, 1, 1.3],
+          ["T", 0.9, 1, 1, 1.3]
+        ],
+        "g1": [["D", 0.72, 0.2], ["T", 0.3, 1, 1, 1.3], ["T", 0.5, 3.5, 0.9, 1.1]],
+        "g-1": [["T", 0.3, 1, 1, 1.3], ["T", 0.7, 1, 1, 1.3], ["T", 0.5, 3.5, 0.9, 1]],
+        "l-1": [["T", 0.2, 1, 1, 1.2], ["T", 0.5, 1, 1, 1.2], ["T", 0.8, 1, 1, 1.2]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", -31.5, -3616, 7],
+      ["broadleaf", -37.5, -3595, 6],
+      ["broadleaf", -44, -3590, 7],
+      ["broadleaf", -29, -3590, 6]
+    ]
+  }
+}
