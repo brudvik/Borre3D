@@ -1,0 +1,47 @@
+{
+  "id": "AASGAARDSTRAND-220",
+  "title": "Okergul bungalow med terrasse",
+  "facts": ["Nybygd, okergult hus maken til naboen, med lavt plankegjerde rundt hagen"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002672, 002634)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115510)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Okergult med grått tak",
+  "address": "Johan Wesmanns vei 11",
+  "property": "120/27",
+  "buildings": [
+    {
+      "box": [528, -4208.6, -1.16, 15.4, 8.4, 2.7, 4.8],
+      "shape": "gable",
+      "wall": "#d08a2c",
+      "roof": "#83878c",
+      "parts": {
+        "plinth": 0.4,
+        "chimneys": [[-1, 0, "brick"], [3, 0.4, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": -1.6,
+            "to": 4.8,
+            "out": 2,
+            "high": 0.3,
+            "low": 0.2,
+            "roof": "deck",
+            "wall": "#cfc6b8"
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [["F", 0.16, 1, 1.4, 1.2], ["O", 0.5, 0.3, 2.6, 2], ["F", 0.84, 1, 1.2, 1.2]],
+        "g1": [["F", 0.35, 1, 1.3, 1.2], ["F", 0.7, 1, 1, 1.2]],
+        "l1": [["F", 0.2, 1, 1.1, 1.1], ["F", 0.5, 1, 1.1, 1.1], ["F", 0.8, 1, 1.1, 1.1]]
+      }
+    }
+  ],
+  "garden": { "fences": [[[[553, -4207.6], [539, -4223], [516, -4212]], "rail", 0.6]] }
+}

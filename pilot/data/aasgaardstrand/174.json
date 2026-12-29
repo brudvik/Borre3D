@@ -1,0 +1,101 @@
+{
+  "id": "AASGAARDSTRAND-174",
+  "title": "Villa med mansardtak og røde vindusruter",
+  "facts": ["Hvit villa med blågrått, brutt skifertak, fire arker og åpen veranda mot sør"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002630, 002656)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115474)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggen mot nord", "Det brutte taket er forenklet til valmtak med arker"],
+  "basis": "photo",
+  "colours": "Hvit med blågrått skifertak",
+  "address": "Kayes gate 2B",
+  "property": "112/54",
+  "buildings": [
+    {
+      "box": [443.6, -3902, -1.32, 10.6, 10, 2.9, 7.6],
+      "shape": "hip",
+      "wall": "white",
+      "roof": "#7f878b",
+      "isOld": true,
+      "parts": {
+        "plinth": 1.3,
+        "plinthColour": "#a19c94",
+        "chimneys": [[1.4, 0, "brick"], [-1.4, 0, "brick"]],
+        "dormers": [
+          {
+            "at": -2.4,
+            "width": 1.9,
+            "sill": 3.6,
+            "eave": 5.1,
+            "ridge": 6.1,
+            "shape": "gable",
+            "back": true,
+            "features": [["F", 0.5, 3.8, 1.1, 1.2]]
+          },
+          {
+            "at": 2.4,
+            "width": 1.9,
+            "sill": 3.6,
+            "eave": 5.1,
+            "ridge": 6.1,
+            "shape": "gable",
+            "back": true,
+            "features": [["F", 0.5, 3.8, 1.1, 1.2]]
+          },
+          {
+            "at": -2.4,
+            "width": 1.9,
+            "sill": 3.6,
+            "eave": 5.1,
+            "ridge": 6.1,
+            "shape": "gable",
+            "back": false,
+            "features": [["F", 0.5, 3.8, 1.1, 1.2]]
+          },
+          {
+            "at": 2.4,
+            "width": 1.9,
+            "sill": 3.6,
+            "eave": 5.1,
+            "ridge": 6.1,
+            "shape": "gable",
+            "back": false,
+            "features": [["F", 0.5, 3.8, 1.1, 1.2]]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -2.6,
+            "to": 2.6,
+            "out": 2,
+            "high": 2.9,
+            "low": 2.4,
+            "roof": "lean",
+            "wall": "white",
+            "features": [["O", 0.5, 0.3, 3.6, 1.9]]
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [["F", 0.3, 1, 1.2, 1.4], ["F", 0.68, 1, 1.2, 1.4]],
+        "l1": [["T", 0.25, 1, 1.1, 1.4], ["T", 0.75, 1, 1.1, 1.4], ["D", 0.5, 0.2]],
+        "g-1": [["T", 0.3, 1, 1.1, 1.4], ["T", 0.7, 1, 1.1, 1.4]]
+      }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[437, -3911, 10]],
+    "trees": [
+      ["fruit", 434, -3904, 4],
+      ["fruit", 452, -3909, 4],
+      ["fruit", 453, -3897, 4],
+      ["fruit", 440, -3913, 4],
+      ["broadleaf", 436, -3893, 5],
+      ["fruit", 430, -3910, 4]
+    ]
+  }
+}

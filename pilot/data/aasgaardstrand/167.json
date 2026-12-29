@@ -1,0 +1,102 @@
+{
+  "id": "AASGAARDSTRAND-167",
+  "title": "Hvitt hus med glassveranda og uthus i Stangs gate",
+  "facts": [
+    "Hvitt trehus med glassveranda mot hagen og et lyst uthus i vinkel",
+    "Ferskenrødt tak i 1963, brunrødt i 1960"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002630, 002669)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115473, 115474)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggen mot gata"],
+  "basis": "photo",
+  "colours": "Hvitt med brunrødt tegltak. Lyst uthus",
+  "address": "Stangs gate 4",
+  "property": "112/32",
+  "buildings": [
+    {
+      "box": [409.2, -3913, -1.05, 13.4, 7.6, 3.4, 6.4],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#a5695a",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.9,
+        "plinthColour": "#98928a",
+        "chimneys": [[2.6, 0.2, "white"], [-0.4, 0.2, "white"]],
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": -3.6,
+            "to": -0.4,
+            "out": 2,
+            "high": 2.9,
+            "low": 2.4,
+            "roof": "gable",
+            "wall": "white",
+            "roofColour": "#a5695a",
+            "features": [["S", 0.3, 0.9, 1.1, 1.3], ["S", 0.72, 0.9, 1.1, 1.3]]
+          },
+          {
+            "face": "l",
+            "back": true,
+            "from": 1.8,
+            "to": 3.6,
+            "out": 1.3,
+            "high": 2.9,
+            "low": 2.5,
+            "roof": "lean",
+            "wall": "white",
+            "roofColour": "#a5695a"
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [["T", 0.12, 1.2, 1, 1.3], ["T", 0.55, 1.2, 1, 1.3], ["T", 0.9, 1.2, 1, 1.3]],
+        "g1": [["T", 0.3, 1.2, 1, 1.4], ["T", 0.7, 1.2, 1, 1.4], ["T", 0.38, 4, 0.8, 1.2], ["T", 0.62, 4, 0.8, 1.2]],
+        "l1": [
+          ["T", 0.15, 1.2, 1, 1.4],
+          ["T", 0.4, 1.2, 1, 1.4],
+          ["T", 0.65, 1.2, 1, 1.4],
+          ["T", 0.88, 1.2, 1, 1.4]
+        ],
+        "g-1": [["T", 0.5, 1.2, 1, 1.3]]
+      }
+    },
+    {
+      "box": [406.2, -3902.7, 0.24, 12, 6.2, 2.9, 5],
+      "shape": "gable",
+      "wall": "#e9dfc4",
+      "roof": "#a06a50",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.5 },
+      "walls": {
+        "l1": [["L", 0.3, 0.1, 2.2, 2, "#e4d9bd"], ["L", 0.7, 0.1, 2.2, 2, "#e4d9bd"]],
+        "g1": [["F", 0.5, 1, 0.9, 0.9]]
+      }
+    },
+    {
+      "box": [423.4, -3888.4, -1.34, 9.6, 5.4, 2.2, 4],
+      "shape": "gable",
+      "wall": "#8c8278",
+      "roof": "#9b5c4a",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.1, "chimneys": [[3.6, 0, "brick"]] },
+      "walls": { "l-1": [["D", 0.5, 0.05]] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 410, -3925, 7],
+      ["fruit", 418, -3908, 4],
+      ["fruit", 422, -3902, 4.5],
+      ["fruit", 417, -3918, 4]
+    ]
+  }
+}

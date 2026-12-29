@@ -1,0 +1,96 @@
+{
+  "id": "AASGAARDSTRAND-180",
+  "title": "Hvit villa med rødt tak og verandaer",
+  "facts": [
+    "Stor hvit villa med rødt tak, ark, glassveranda og to trapper ned i hagen",
+    "Hvitt gjerde rundt hele hjørnetomta"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002657, 002630)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115474)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggen mot Kayes gate"],
+  "basis": "photo",
+  "colours": "Hvit med rødt tegltak",
+  "address": "Kayes gate 1",
+  "property": "112/51",
+  "buildings": [
+    {
+      "box": [465, -3946, 0.3, 14, 8.4, 4.1, 7.7],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#a35346",
+      "isOld": true,
+      "parts": {
+        "plinth": 1.3,
+        "plinthColour": "#9a958d",
+        "chimneys": [[1.6, -0.4, "brick"]],
+        "dormers": [
+          {
+            "at": -0.6,
+            "width": 1.6,
+            "sill": 4.7,
+            "eave": 5.8,
+            "ridge": 6.7,
+            "shape": "gable",
+            "features": [["F", 0.5, 4.85, 0.9, 0.9]]
+          }
+        ],
+        "wings": [{"from": 2, "to": 6.4, "out": 1.5, "eave": 4.1, "ridge": 7.1, "features": [["G", 0.5, 4, 2, 1.3]]}],
+        "annexes": [
+          {
+            "face": "l",
+            "from": 2,
+            "to": 6.4,
+            "out": 3,
+            "high": 3.3,
+            "low": 2.7,
+            "roof": "lean",
+            "wall": "white",
+            "roofColour": "#a35346",
+            "features": [["G", 0.25, 0.9, 1.5, 1.5], ["G", 0.7, 0.9, 1.5, 1.5]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["T", 0.14, 1.1, 1.1, 1.6], ["T", 0.42, 1.1, 1.1, 1.6], ["D", 0.58, 0.1]],
+        "g-1": [
+          ["T", 0.3, 1.1, 1, 1.6],
+          ["T", 0.7, 1.1, 1, 1.6],
+          ["T", 0.36, 4.2, 0.8, 1.2],
+          ["T", 0.62, 4.2, 0.8, 1.2]
+        ],
+        "g1": [["T", 0.3, 1.1, 1, 1.6], ["T", 0.7, 1.1, 1, 1.6], ["T", 0.5, 4.2, 1, 1.3]],
+        "l-1": [["T", 0.2, 1.1, 1, 1.5], ["T", 0.5, 1.1, 1, 1.5], ["T", 0.8, 1.1, 1, 1.5]]
+      }
+    },
+    {
+      "box": [455.6, -3948, 0.3, 6.6, 8.6, 3.7, 7],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#a35346",
+      "isOld": true,
+      "parts": { "plinth": 0.9, "plinthColour": "#9a958d", "chimneys": [[1, 0, "brick"]] },
+      "walls": {
+        "l1": [["T", 0.3, 1.1, 1, 1.5], ["D", 0.8, 0.1]],
+        "g-1": [["T", 0.3, 1.1, 1, 1.5], ["T", 0.7, 1.1, 1, 1.5], ["T", 0.5, 4.2, 0.9, 1.2]],
+        "l-1": [["T", 0.5, 1.1, 1, 1.5]]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [[[442.5, -3935.6], [456, -3929.7], [468, -3925.6], [471.5, -3927.6]], "boards", 1.1],
+      [[[474, -3933], [480.5, -3950]], "boards", 1.1]
+    ],
+    "flagpoles": [[474, -3938.5, 11]],
+    "trees": [
+      ["fruit", 470, -3934, 4],
+      ["broadleaf", 474.5, -3946, 5],
+      ["fruit", 452, -3937, 4],
+      ["fruit", 448.5, -3940, 4]
+    ]
+  }
+}

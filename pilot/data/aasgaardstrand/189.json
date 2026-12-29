@@ -1,0 +1,29 @@
+{
+  "id": "AASGAARDSTRAND-189",
+  "title": "Hvitt hus med nytt tak på hjørnet",
+  "facts": [
+    "Lite hvitt hus i spissen mellom Bakkegata og Toldergata, med nylagt og ennå utekket tak sommeren 1960",
+    "I 1963 har det fått rødt tegl"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002655)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115472, 115460)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Hva huset ble brukt til"],
+  "basis": "photo",
+  "colours": "Hvitt med tregult tak",
+  "address": "Bakkegata 5",
+  "property": "112/14",
+  "buildings": [
+    {
+      "box": [299.6, -3809.8, 0.95, 7.6, 7, 3.1, 4.2],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#b7a27e",
+      "parts": { "plinth": 0.8, "plinthColour": "#8b8780", "chimneys": [] },
+      "walls": { "g1": [["F", 0.5, 1.2, 1.1, 1]], "l-1": [["D", 0.5, 0.2]], "l1": [["F", 0.5, 1.2, 1.1, 1.1]] }
+    }
+  ]
+}

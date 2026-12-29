@@ -1,0 +1,85 @@
+{
+  "id": "AASGAARDSTRAND-172",
+  "title": "Røde hus sør for bakergården",
+  "facts": ["Klynge av røde hus rundt et lite tun, med hvit glassveranda mot gata"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002630, 002669)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115473, 115474)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Hva de enkelte bakhusene ble brukt til"],
+  "basis": "photo",
+  "colours": "Rødt med brune og røde tegltak",
+  "address": "Stangs gate 7B",
+  "property": "112/26",
+  "buildings": [
+    {
+      "box": [380.4, -3911.4, -1.4, 10.4, 7.8, 2.9, 5.8],
+      "shape": "gable",
+      "wall": "#8e2f33",
+      "roof": "#5f4c48",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.4,
+        "chimneys": [[-1, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": 0.6,
+            "to": 3,
+            "out": 1.5,
+            "high": 2.8,
+            "low": 2.3,
+            "roof": "gable",
+            "wall": "white",
+            "features": [["S", 0.5, 0.9, 1.4, 1.2]]
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [["T", 0.18, 1, 1.1, 1.3], ["T", 0.42, 1, 1.1, 1.3], ["T", 0.92, 1, 0.9, 1.3]],
+        "g1": [["T", 0.5, 1, 1, 1.3], ["T", 0.5, 3.6, 0.9, 1]],
+        "l1": [["D", 0.5, 0.2]],
+        "g-1": [["T", 0.5, 1, 1, 1.2]]
+      }
+    },
+    {
+      "box": [364, -3904.2, 0.24, 12.4, 7.2, 2.9, 5.6],
+      "shape": "gable",
+      "wall": "#8e2f33",
+      "roof": "#9d5f4d",
+      "isOld": true,
+      "parts": { "plinth": 0.3, "chimneys": [[2, 0, "brick"]] },
+      "walls": {
+        "l1": [["T", 0.2, 1, 1, 1.2], ["T", 0.5, 1, 1, 1.2], ["T", 0.8, 1, 1, 1.2]],
+        "g1": [["T", 0.5, 1, 1, 1.2], ["T", 0.5, 3.4, 0.8, 0.9]]
+      }
+    },
+    {
+      "box": [369.2, -3911, 0.24, 7.4, 5.2, 2.4, 4.2],
+      "shape": "gable",
+      "wall": "#8e2f33",
+      "roof": "#80594c",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.2 },
+      "walls": { "l1": [["D", 0.5, 0.05]] }
+    },
+    {
+      "box": [361, -3913.4, -1.35, 8.2, 5, 2.3, 3.9],
+      "shape": "gable",
+      "wall": "#8e2f33",
+      "roof": "#a3654f",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "l1": [["D", 0.5, 0.05]] }
+    }
+  ],
+  "garden": {
+    "fences": [[[[387, -3904.5], [389.5, -3914], [393.5, -3922]], "boards", 1]],
+    "trees": [["broadleaf", 373, -3903.5, 6], ["broadleaf", 376, -3921, 6], ["broadleaf", 387, -3917, 5]]
+  }
+}

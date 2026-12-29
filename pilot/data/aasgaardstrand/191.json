@@ -1,0 +1,30 @@
+{
+  "id": "AASGAARDSTRAND-191",
+  "title": "Langt hvitt hus med oransje tak",
+  "facts": ["Langt, enkelt hvitt hus med lyst oransje tegltak på tomta bak banken"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002655, 002630)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115472)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)"
+  ],
+  "missing": ["Eldre adresse og bruk", "Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Hvitt med oransje tegltak",
+  "buildings": [
+    {
+      "box": [307, -3840.3, 0.9, 16.8, 9.2, 3.3, 6.2],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#c67d46",
+      "parts": { "plinth": 0.6, "plinthColour": "#a39e95", "chimneys": [[4.4, 0.5, "brick"]] },
+      "walls": {
+        "l1": [["F", 0.16, 1.1, 1, 1], ["F", 0.4, 1.1, 1, 1], ["F", 0.64, 1.1, 1, 1], ["F", 0.88, 1.1, 1, 1]],
+        "g1": [["F", 0.55, 4, 1.1, 1.1]],
+        "g-1": [["F", 0.5, 4, 1.1, 1.1]],
+        "l-1": [["L", 0.3, 0.05, 2.4, 2.1, "#e8e4d8"], ["D", 0.6, 0.2], ["F", 0.85, 1.1, 1, 1]]
+      }
+    }
+  ],
+  "garden": { "trees": [["fruit", 314, -3847, 4], ["fruit", 300, -3850, 4]] },
+  "replaces": [[291.2, -3836.3], [289, -3843.4], [310.8, -3851.4]]
+}

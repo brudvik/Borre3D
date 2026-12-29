@@ -1,0 +1,91 @@
+{
+  "id": "AASGAARDSTRAND-206",
+  "title": "Gulhvit funkisvilla ved strandveien",
+  "facts": ["Gulhvit toetasjes villa med brune vinduslister, rød sokkel og hagetrapp"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002630)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115483, 115485)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Gulhvit med brune lister, rød sokkel og svart tak",
+  "address": "N C Nielsens gate 13",
+  "property": "112/68",
+  "buildings": [
+    {
+      "box": [549.2, -3990.6, -1.2, 14, 10.6, 5.5, 7.7],
+      "shape": "hip",
+      "wall": "#ece4cc",
+      "roof": "#33323f",
+      "parts": {
+        "plinth": 0.6,
+        "plinthColour": "#8d5348",
+        "trim": "#5a3d33",
+        "chimneys": [[-0.6, 0.6, "dark"]],
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": 2.6,
+            "to": 7,
+            "out": 1.6,
+            "high": 3.2,
+            "low": 3.1,
+            "roof": "deck",
+            "wall": "#ece4cc",
+            "features": [["F", 0.5, 1, 2.2, 1.4]]
+          },
+          {
+            "face": "l",
+            "back": true,
+            "from": -2.4,
+            "to": 1.6,
+            "out": 2.2,
+            "high": 0.5,
+            "low": 0.4,
+            "roof": "deck",
+            "wall": "#ece4cc"
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [
+          ["F", 0.14, 3.8, 1.5, 1.4],
+          ["D", 0.32, 3.2, 1, 2],
+          ["F", 0.58, 3.8, 2, 1.4],
+          ["F", 0.87, 3.8, 1.8, 1.4],
+          ["F", 0.58, 1, 2, 1.4],
+          ["F", 0.87, 1, 1.8, 1.4]
+        ],
+        "g1": [["F", 0.3, 3.8, 1.1, 1.1], ["F", 0.7, 3.8, 1.1, 1.1], ["F", 0.3, 1, 1.1, 1.1]],
+        "l1": [
+          ["F", 0.2, 3.8, 1.1, 1.1],
+          ["F", 0.5, 3.8, 1.1, 1.1],
+          ["F", 0.8, 3.8, 1.1, 1.1],
+          ["D", 0.5, 0.2],
+          ["F", 0.2, 1, 1.1, 1.1],
+          ["F", 0.8, 1, 1.1, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.3, 3.8, 1.1, 1.1],
+          ["F", 0.7, 3.8, 1.1, 1.1],
+          ["F", 0.3, 1, 1.1, 1.1],
+          ["F", 0.7, 1, 1.1, 1.1]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["birch", 563, -3982, 12],
+      ["spruce", 566.4, -3989, 5],
+      ["broadleaf", 560, -3999, 6],
+      ["broadleaf", 541, -4001, 6],
+      ["broadleaf", 554, -4003, 5],
+      ["broadleaf", 536, -3989, 5]
+    ]
+  },
+  "replaces": [[561, -3989]]
+}

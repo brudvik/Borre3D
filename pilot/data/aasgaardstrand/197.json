@@ -1,0 +1,63 @@
+{
+  "id": "AASGAARDSTRAND-197",
+  "title": "Hvitt hus med brutt gavl og oransje markise",
+  "facts": ["Hvitt hus med høyt, mørkt tak og oransje markise i en stor frukthage"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002669, 002676, 002658)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord", "Gavlene er brutt øverst på bildet, men er vist rette"],
+  "basis": "photo",
+  "colours": "Hvitt med mørkt tegltak, oransje markise",
+  "address": "Riddervolds vei 4B",
+  "property": "119/98",
+  "buildings": [
+    {
+      "box": [311, -3968, 1.45, 10.4, 9.2, 4, 7.8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#665450",
+      "isOld": true,
+      "parts": {
+        "plinth": 1,
+        "plinthColour": "#a39e95",
+        "trim": "#e9e5d9",
+        "chimneys": [[0, -0.3, "white"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -5,
+            "to": -1.2,
+            "out": 1.4,
+            "high": 3.9,
+            "low": 3.2,
+            "roof": "lean",
+            "wall": "white",
+            "roofColour": "#665450",
+            "features": [["X", 0.5, 1.9, 3.4, 0.9, "#e0982c"], ["F", 0.5, 0.8, 2.6, 1]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["F", 0.72, 1.1, 1.5, 1.5], ["K", 0.72, -0.7, 0.9, 0.5]],
+        "g1": [["T", 0.3, 1.1, 1, 1.4], ["T", 0.7, 1.1, 1, 1.4], ["T", 0.5, 4.2, 1.1, 1.4]],
+        "g-1": [["T", 0.3, 1.1, 1, 1.4], ["T", 0.7, 1.1, 1, 1.4], ["T", 0.5, 4.2, 1.1, 1.4]],
+        "l-1": [["D", 0.5, 0.2], ["T", 0.2, 1.1, 1, 1.4], ["T", 0.8, 1.1, 1, 1.4]]
+      }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[318, -3974, 11]],
+    "hedges": [[[[334.6, -3988], [337, -3966]], 1.2, 0.8]],
+    "trees": [
+      ["fruit", 320, -3981, 4],
+      ["fruit", 326, -3976, 4],
+      ["fruit", 330, -3969, 4.5],
+      ["fruit", 326, -3963, 4.5],
+      ["fruit", 302, -3981, 4],
+      ["fruit", 313, -3982, 4],
+      ["fruit", 320, -3958, 4]
+    ]
+  }
+}

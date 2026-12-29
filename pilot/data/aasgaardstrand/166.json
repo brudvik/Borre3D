@@ -1,0 +1,33 @@
+{
+  "id": "AASGAARDSTRAND-166",
+  "title": "Hvitt hus med trapp mot bakgården",
+  "facts": ["Hvitt hus ved siden av hotellet, med bratt trapp og vedstabler på baksiden"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002630, 002669)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115473, 115474)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggen mot gata"],
+  "basis": "photo",
+  "colours": "Hvitt med mørkebrunt tegltak",
+  "address": "Stangs gate 2B",
+  "property": "112/87",
+  "buildings": [
+    {
+      "box": [400.4, -3892.4, -1.44, 13, 8.2, 3.3, 6.3],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#755349",
+      "isOld": true,
+      "parts": { "plinth": 1.3, "plinthColour": "#98928a", "chimneys": [[2, 0, "brick"]] },
+      "walls": {
+        "l-1": [["F", 0.22, 1.1, 1.2, 1.3], ["D", 0.45, 0.1], ["F", 0.68, 1.1, 2, 1.3], ["F", 0.9, 1.1, 1, 1.3]],
+        "l1": [["T", 0.15, 1.1, 1, 1.4], ["T", 0.4, 1.1, 1, 1.4], ["T", 0.85, 1.1, 1, 1.4], ["D", 0.62, 0.2]],
+        "g1": [["T", 0.3, 1.1, 1, 1.4], ["T", 0.7, 1.1, 1, 1.4], ["T", 0.5, 4, 0.9, 1.1]],
+        "g-1": [["T", 0.5, 4, 0.9, 1.1]]
+      }
+    }
+  ],
+  "garden": { "trees": [["fruit", 413, -3892, 4], ["fruit", 416, -3898, 4]] }
+}
