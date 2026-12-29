@@ -1,0 +1,87 @@
+{
+  "id": "BORRE-224",
+  "title": "Tørkehuset på gartneriet til Per Jensen",
+  "facts": [
+    "Per Jensen dyrket grønnsaker, jordbær og blomster til tørking, og hadde et eget, stort tørkehus",
+    "Bygningen er nesten 29 meter lang, med to luftepiper på mønet",
+    "En del av eiendommen ble senere familiecamping"
+  ],
+  "sources": [
+    "Borreminne 2009, s. 104–107, om gartneriene i Borre",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Adressebok for Vestfold fylke og Drammen 1960/61",
+    "Kart fra 1954 og 1964"
+  ],
+  "missing": ["Bilder av bygningen", "Farge, porter og vinduer", "Om det var her blomstene ble tørket"],
+  "basis": "photo",
+  "address": "Steinbrygga 37A",
+  "property": "15/7",
+  "buildings": [
+    {
+      "box": [294.4, -584.7, -0.576, 28.6, 10.6, 4.4, 8.2],
+      "shape": "gable",
+      "wall": "#7a3431",
+      "roof": "#8f8b82",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.4,
+        "boarded": true,
+        "chimneys": [
+          [-6.4, 0, "white"],
+          [6.6, 0, "white"]
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": -13,
+            "to": -9.4,
+            "out": 2.9,
+            "high": 3,
+            "low": 2.5,
+            "roof": "lean"
+          },
+          {
+            "face": "g",
+            "from": -2.6,
+            "to": -0.6,
+            "out": 1.3,
+            "high": 2.6,
+            "low": 2.3,
+            "roof": "lean"
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.08, 1.2, 1.1, 1],
+          ["F", 0.2, 1.2, 1.1, 1],
+          ["L", 0.36, 0.1, 2.8, 2.8],
+          ["F", 0.5, 1.2, 1.1, 1],
+          ["F", 0.62, 1.2, 1.1, 1],
+          ["F", 0.74, 1.2, 1.1, 1],
+          ["F", 0.88, 1.2, 1.1, 1]
+        ],
+        "l-1": [
+          ["F", 0.12, 1.2, 1.1, 1],
+          ["L", 0.32, 0.1, 2.8, 2.8],
+          ["F", 0.5, 1.2, 1.1, 1],
+          ["F", 0.68, 1.2, 1.1, 1]
+        ],
+        "g1": [
+          ["F", 0.2, 1.2, 1.1, 1],
+          ["O", 0.5, 5, 1, 1.3]
+        ],
+        "g-1": [
+          ["L", 0.5, 0.1, 2.8, 2.8],
+          ["O", 0.5, 5, 1, 1.3]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "hotbeds": [[280.8, -595.6, -0.576, 21, [-3.9, -1.9, 0.1, 2.1, 4.1]]]
+  },
+  "replaces": [[281, -595]]
+}
