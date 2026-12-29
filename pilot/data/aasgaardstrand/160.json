@@ -1,0 +1,86 @@
+{
+  "id": "AASGAARDSTRAND-160",
+  "title": "Brunt hus med tun og flagg",
+  "facts": [
+    "Brunmalt hus med rød sokkel, rad av vinduer mot fjorden og et lunt tun mellom rødmalte sidebygg",
+    "Lite båthus nede ved stranden"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115444, 115445)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Bildene er fra 1963. Loddfotoet viser de samme takene i 1960", "Veggen mot veien"],
+  "basis": "photo",
+  "colours": "Olivenbrunt og rødt med hvite vinduer",
+  "address": "Edvard Munchs gate 41",
+  "property": "2/54",
+  "buildings": [
+    {
+      "box": [275.4, -3122.6, 1.53, 10.8, 10.6, 3, 7.4],
+      "shape": "gable",
+      "wall": "#594a2c",
+      "roof": "#a45f50",
+      "isOld": true,
+      "parts": { "plinth": 0.8, "plinthColour": "#8f2f38", "trim": "#ece8dc", "chimneys": [[0.5, 0.3, "dark"]] },
+      "walls": {
+        "l1": [
+          ["F", 0.12, 0.9, 1.9, 1.4],
+          ["F", 0.31, 0.9, 1.9, 1.4],
+          ["F", 0.5, 0.9, 1.9, 1.4],
+          ["F", 0.69, 0.9, 1.9, 1.4],
+          ["F", 0.88, 0.9, 1.9, 1.4]
+        ],
+        "g-1": [["L", 0.72, 0.1, 1.4, 2, "#ece8dc"], ["F", 0.5, 4.3, 1, 1.3]],
+        "g1": [["F", 0.3, 1, 1.1, 1.1], ["F", 0.7, 1, 1.1, 1.1], ["F", 0.5, 4.3, 1, 1.2]],
+        "l-1": [["D", 0.5, 0.2], ["F", 0.2, 1, 1.1, 1.1], ["F", 0.8, 1, 1.1, 1.1]]
+      }
+    },
+    {
+      "box": [273.6, -3139.8, 0.02, 15.8, 4.8, 2.5, 3.7],
+      "shape": "gable",
+      "wall": "#8a3a44",
+      "roof": "#9b9da2",
+      "base": 9.2,
+      "parts": { "plinth": 0.5, "chimneys": [] },
+      "walls": {
+        "g1": [["Y", 0.5, 1, 1.3, 1.1, "#ece8dc"]],
+        "l1": [["F", 0.3, 1, 1, 0.9], ["F", 0.7, 1, 1, 0.9]],
+        "l-1": [["D", 0.6, 0.1]]
+      }
+    },
+    {
+      "box": [271.8, -3132.6, 1.55, 9.4, 3, 2.4, 2.6],
+      "shape": "flat",
+      "wall": "#8a3a44",
+      "roof": "#8e9094",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "l1": [["O", 0.2, 0.1, 2, 2], ["O", 0.5, 0.1, 2, 2], ["O", 0.8, 0.1, 2, 2]] }
+    },
+    {
+      "box": [301, -3116.4, 0.05, 6.8, 3, 2.1, 2.9],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#dcdad2",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "g1": [["L", 0.5, 0.05, 1.8, 1.8, "#ece8dc"]] }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[283.5, -3129.6, 12]],
+    "fences": [[[[282.6, -3142], [282.8, -3129], [281.4, -3128.2]], "boards", 1.1]],
+    "trees": [
+      ["broadleaf", 290, -3122, 7],
+      ["broadleaf", 292, -3131, 7],
+      ["broadleaf", 298, -3130, 7],
+      ["broadleaf", 298, -3140, 7],
+      ["broadleaf", 289, -3142, 5],
+      ["broadleaf", 284, -3112, 7],
+      ["spruce", 264.5, -3128, 5],
+      ["broadleaf", 283, -3150, 6],
+      ["broadleaf", 292, -3104, 8]
+    ]
+  }
+}
