@@ -1,0 +1,66 @@
+{
+  "id": "AASGAARDSTRAND-346",
+  "title": "Villa med hvitt korsformet tak",
+  "facts": [
+    "Hus med svært lyst tak som danner et kors, på en kolle i furuskogen",
+    "Loddbildet fra 1960 viser takets form og plass."
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Farger, vinduer og høyder er antatt"],
+  "basis": "map",
+  "colours": "Antatt hvitt. Taket er nesten hvitt på flybildet",
+  "address": "Åsgårdstrandsveien 620",
+  "property": "120/6",
+  "buildings": [
+    {
+      "box": [795.6, -4309.4, 0.25, 13, 8, 3.4, 6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#e4e2da",
+      "parts": {
+        "plinth": 0.9,
+        "chimneys": [[0, 0, "white"]],
+        "wings": [
+          {
+            "from": -5.6,
+            "to": -0.4,
+            "out": 5,
+            "eave": 3.4,
+            "ridge": 5.8,
+            "features": [["G", 0.5, 0.9, 2.2, 1.4]]
+          },
+          {
+            "from": -3,
+            "to": 2,
+            "out": 3,
+            "eave": 3.4,
+            "ridge": 5.8,
+            "features": [["F", 0.5, 1, 1.1, 1.2]],
+            "back": true
+          }
+        ]
+      },
+      "walls": {
+        "g1": [["F", 0.3, 1, 1.1, 1.2], ["F", 0.7, 1, 1.1, 1.2]],
+        "l1": [["L", 0.75, 0.2, 1.6, 2, "#ece8dd"]],
+        "l-1": [["F", 0.85, 1, 1.1, 1.2], ["D", 0.12, 0.2]],
+        "g-1": [["F", 0.5, 1, 1.1, 1.2]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["spruce", 783, -4303, 14],
+      ["spruce", 786, -4297, 14],
+      ["spruce", 781, -4313, 13],
+      ["spruce", 806, -4298, 13],
+      ["spruce", 812, -4306, 13],
+      ["spruce", 790, -4322, 13],
+      ["spruce", 803, -4323, 12]
+    ]
+  }
+}
