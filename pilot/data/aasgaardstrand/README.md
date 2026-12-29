@@ -66,12 +66,13 @@ have been asphalt.
 vertical photo.
 
 - 002625 and 002626 (19 July 1960, colour): the tarred walkway below the edge of the quay, its posts, the slipway with
-  the jetty and the ladder, the lifting frame, two covered floats, lamp posts, and the shapes and colours of the boats.
+  the jetty and the ladder, the lifting frame, lamp posts, and the shapes of the boats. The two covered floats were gone in 1963.
 - 118369 (3 July 1958), 139222 (30 July 1961) and 141598 (23 August 1963): the shed on the steamship quay, which must
   have been there in 1960 too, the row of poles with a rope inside the southern pier, and the walkways along both piers.
-- 115456, 115457 and 115482 (20 July 1963, colour): the masonry of the piers and the timber of the steamship quay.
+- 115456, 115457 and 115482 (20 July 1963, colour): the boats, the heap of planks and scrap by the slipway, the parked
+  cars, the masonry of the piers and the timber of the steamship quay.
   With 141598 (23 August 1963) they show the outer side of the southern pier: blocks 2 metres long with openings between
   them, a belt, and a row of blocks 1 metre long in the water. Broken stone covers the bend of the northern pier.
-- The two fishing boats lay in the harbour in 1958, but not in the photo of 1960. Their places are chosen.
-- Crates, barrels, nets, coils of rope, oars and covers are assumed, and so are the colours of boats that are only in the
-  vertical photo. A dark heap lay on the steamship quay in 1960, and is drawn as nets.
+- Some boats by the northern pier are assumed. The photos show that boats lay there, but not each one.
+- Crates, barrels, nets, coils of rope, oars and covers are assumed, and so are the colours of boats that are unclear in
+  the photos. A dark heap lay on the steamship quay in 1960, and is drawn as nets.

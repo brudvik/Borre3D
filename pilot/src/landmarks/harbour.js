@@ -1,6 +1,6 @@
 /**
- * @file The harbour of Åsgårdstrand in 1960: the quay of timber, the slipway, the two piers with the steamship quay at
- * the end of the southern one, and the sea wall.
+ * @file The harbour of Åsgårdstrand, with the boats of July 1963: the quay of timber, the slipway, the two
+ * piers with the steamship quay at the end of the southern one, and the sea wall.
  *
  * Places were measured in the aerial photo of 1960. Materials follow colour photos taken from the air in 1960 and 1963.
  */
