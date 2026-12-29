@@ -1,0 +1,45 @@
+{
+  "id": "AASGAARDSTRAND-278",
+  "title": "Brun hytte i lia",
+  "facts": [
+    "Brun hytte med lyst tak, nesten gjemt bak bjørkene, med grusgang ned til veien",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115466)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Brun med lysegrått tak",
+  "address": "Karminveien 16",
+  "property": "2/135",
+  "buildings": [
+    {
+      "box": [164.4, -3212.6, -1.56, 8.4, 7.2, 2.7, 4.4],
+      "shape": "gable",
+      "wall": "#6d4a3c",
+      "roof": "#c4c5c1",
+      "parts": { "plinth": 1.2, "plinthColour": "#cfcabd", "chimneys": [[-2, 0, "brick"]] },
+      "walls": {
+        "l-1": [["F", 0.5, 1, 1.4, 1.4]],
+        "g1": [["F", 0.5, 1, 1.1, 1.1]],
+        "g-1": [["F", 0.5, 1, 1.1, 1.1]],
+        "l1": [["D", 0.5, 0.2]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["birch", 172, -3218, 13],
+      ["birch", 176, -3212, 13],
+      ["birch", 158, -3221, 12],
+      ["birch", 162, -3223, 12],
+      ["broadleaf", 155, -3208, 6],
+      ["broadleaf", 156, -3215, 6],
+      ["broadleaf", 173, -3222, 7]
+    ]
+  }
+}
