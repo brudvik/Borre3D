@@ -15,14 +15,14 @@ import { cowShape, horseShape, sheepShape } from './animal-shapes.js';
  * `open` leaves out the fence, and `size` is half the length and width that stop the visitor. */
 const PASTURES = [
   {
+    // north of the railway, where three cows graze in Widerøe's photo 136524 of 14 July 1964
     shape: cowShape,
     count: 9,
     corners: [
-      [-78, -207],
-      [-22, -211],
-      [6, -228],
-      [-4, -262],
-      [-66, -240],
+      [-20, 268],
+      [28, 270],
+      [20, 314],
+      [-28, 310],
     ],
   },
   {
@@ -39,10 +39,10 @@ const PASTURES = [
     shape: horseShape,
     count: 3,
     corners: [
-      [-332, -174],
-      [-285, -188],
-      [-302, -216],
-      [-352, -196],
+      [48, 126],
+      [42, 95],
+      [-8, 100],
+      [-13, 124],
     ],
   },
   {
