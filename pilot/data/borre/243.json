@@ -1,0 +1,37 @@
+{
+  "id": "BORRE-243",
+  "title": "Uthuset bak det hvite huset på Glenne",
+  "facts": ["Uthus med rødbrunt teglsteinstak og pipe, i skogkanten bak bolighuset"],
+  "sources": [
+    "Widerøes skråfoto nr. 22277 fra 9. mai 1950 (Nasjonalbiblioteket)",
+    "Widerøes skråfoto nr. 103125 fra 3. september 1956 (Nasjonalbiblioteket)",
+    "Widerøes skråfoto nr. 128831 fra 24. juni 1959 (Nasjonalbiblioteket)",
+    "Widerøes fargefoto nr. 115413 fra 20. juli 1963 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hva det ble brukt til", "Når det ble bygd"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [-953.2, -352.1, -1.186, 10.8, 5.8, 2.6, 5],
+      "shape": "gable",
+      "wall": "brown",
+      "roof": "redBrown",
+      "isOutbuilding": true,
+      "parts": {
+        "boarded": true,
+        "chimneys": [[-1.5, -0.2, "brick"]]
+      },
+      "walls": {
+        "l-1": [
+          ["G2", 0.25, 0.05, 1.1, 2],
+          ["F", 0.55, 1, 0.9, 0.9],
+          ["L", 0.82, 0.05, 2, 2.1]
+        ],
+        "l1": [],
+        "g1": [["F", 0.5, 1, 0.9, 0.9]],
+        "g-1": [["G2", 0.5, 0.05, 1.1, 2]]
+      }
+    }
+  ]
+}
