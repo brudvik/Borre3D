@@ -1,0 +1,48 @@
+{
+  "id": "BORRE-255",
+  "title": "Hus mellom jernbanen og Sandeveien",
+  "facts": [
+    "Hus med saltak på en smal tomt mellom jernbanen og hovedveien. Innkjørselen kom rett fra veien",
+    "Plass, størrelse og tak er målt i flyfotoet fra 1964. Vegger, farge og vinduer er antatt"
+  ],
+  "sources": ["Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"],
+  "missing": ["Hvem som bodde her", "Når det ble bygd", "Skråfotoer av huset"],
+  "basis": "photo",
+  "address": "Sandeveien 74",
+  "property": "42/50",
+  "buildings": [
+    {
+      "box": [-1191.6, 214.2, 0.66, 9.8, 7.6, 3.4, 6.6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#a39f96",
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[0, -0.2, "brick"]]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.16, 1.2, 1.2, 1.2],
+          ["D", 0.42, 0.35],
+          ["F", 0.64, 1.2, 1.2, 1.2],
+          ["F", 0.87, 1.2, 1.2, 1.2]
+        ],
+        "l-1": [
+          ["F", 0.15, 1.2, 1.2, 1.2],
+          ["F", 0.5, 1.2, 1.2, 1.2],
+          ["F", 0.85, 1.2, 1.2, 1.2]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.2, 1.2],
+          ["F", 0.7, 1.2, 1.2, 1.2],
+          ["F", 0.5, 3.95, 1.1, 1]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.2, 1.2, 1.2],
+          ["F", 0.7, 1.2, 1.2, 1.2],
+          ["F", 0.5, 3.95, 1.1, 1]
+        ]
+      }
+    }
+  ]
+}
