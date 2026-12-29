@@ -1,0 +1,28 @@
+{
+  "id": "AASGAARDSTRAND-013",
+  "title": "Uthus ved Havnegata",
+  "facts": ["Stort uthus i upanelt, gråhvitt tre, som danner nordsiden av rådhusgårdens tun"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002627, 002628)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115472)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggen mot nord"],
+  "basis": "photo",
+  "address": "Smalgangen 2B",
+  "property": "113/30",
+  "buildings": [
+    {
+      "box": [404, -3754.8, 0.26, 15, 6.6, 3.1, 5.9],
+      "shape": "gable",
+      "wall": "#cfcbc0",
+      "roof": "#7f463c",
+      "isOutbuilding": true,
+      "isOld": true,
+      "base": 13,
+      "parts": { "boarded": true },
+      "walls": { "g1": [["O", 0.5, 1.1, 0.9, 0.9]], "l-1": [["L", 0.5, 0.1, 2.4, 2.4]] }
+    }
+  ]
+}
