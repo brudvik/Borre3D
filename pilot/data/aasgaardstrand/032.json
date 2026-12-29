@@ -1,0 +1,31 @@
+{
+  "id": "AASGAARDSTRAND-032",
+  "title": "Lite hvitt hus i N C Nielsens gate",
+  "facts": ["Lite hvitt hus trappet nedover bakken fra Torvet"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002628, 002668)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115473)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggen mot gata"],
+  "basis": "photo",
+  "address": "N C Nielsens gate 2",
+  "property": "113/7",
+  "buildings": [
+    {
+      "box": [317.1, -3735.2, 0.02, 8.6, 5.8, 2.9, 4.9],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#8a5647",
+      "isOld": true,
+      "base": 21.9,
+      "parts": { "plinth": 0.3 },
+      "walls": { "g1": [["F", 0.5, 2.1, 1.2, 0.65]], "l1": [["F", 0.3, 1.2, 0.8, 0.8], ["D", 0.6, 0.2]] }
+    }
+  ],
+  "garden": {
+    "fences": [[[[321.7, -3738], [332.3, -3737.8]], "boards", 1.5]],
+    "trees": [["broadleaf", 317.5, -3727, 3.5]]
+  }
+}
