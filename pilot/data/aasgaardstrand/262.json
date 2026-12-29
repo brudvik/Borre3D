@@ -1,7 +1,10 @@
 {
   "id": "AASGAARDSTRAND-262",
-  "title": "Hvit villa med brutte gavler på høyden",
-  "facts": ["Hvit villa med høyt, rødt tegltak og glassveranda, alene på en åpen slette med gran- og løvskog bak"],
+  "title": "Gul villa med brutte gavler på høyden",
+  "facts": [
+    "Gul villa med høyt, rødbrunt tak med avskårne gavler, og åpen veranda over en glassvegg",
+    "På bildene fra 1960 er villaen hvit og verandaen har glass"
+  ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002696, 002698)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115477)",
@@ -10,37 +13,44 @@
   ],
   "missing": ["Veggene mot vest og nord", "Gavlene er skrådd av øverst på bildet, men er vist rette"],
   "basis": "photo",
-  "colours": "Hvit med rødbrunt tegltak",
+  "colours": "Gul med hvite vinduer og rødbrunt tegltak",
   "address": "Bakkeåsveien 25",
   "property": "119/13",
   "buildings": [
     {
-      "box": [122.6, -4082.4, -1.36, 10.8, 9.6, 4, 8.2],
+      "box": [122.4, -4082.9, -1.79, 10.8, 9.6, 4, 8.2],
       "shape": "gable",
-      "wall": "#ebe4d2",
-      "roof": "#65433a",
+      "wall": "#cba95e",
+      "roof": "#56403e",
       "parts": {
-        "plinth": 0.9,
+        "plinth": 0.3,
         "chimneys": [[0, -0.3, "brick"]],
         "raised": [{"back": true, "from": -2.4, "to": 2.4, "eave": 5.9}],
         "annexes": [
           {
             "face": "l",
             "back": true,
-            "from": -2.6,
-            "to": 2.6,
-            "out": 1.8,
+            "from": -2.8,
+            "to": 2.8,
+            "out": 1.9,
             "high": 3.3,
             "low": 2.8,
             "roof": "lean",
-            "wall": "white",
-            "roofColour": "#65433a",
-            "features": [["X", 0.5, 0.9, 4.4, 1.6, "#c49a76"], ["G", 0.25, 1, 2, 1.4], ["G", 0.75, 1, 2, 1.4]]
+            "wall": "#cba95e",
+            "roofColour": "#5f4744",
+            "features": [
+              ["O", 0.19, 1.05, 1.45, 1.35],
+              ["O", 0.5, 1.05, 1.45, 1.35],
+              ["O", 0.81, 1.05, 1.45, 1.35],
+              ["X", 0.5, -1.2, 4.8, 1.1, "#93a3ab"]
+            ]
           }
-        ]
+        ],
+        "halfHip": 0.45,
+        "trim": "#efece2"
       },
       "walls": {
-        "l-1": [["F", 0.13, 1.1, 1.5, 1.5], ["F", 0.87, 1.1, 1.5, 1.5], ["F", 0.5, 4.4, 1.4, 1]],
+        "l-1": [["F", 0.12, 1.1, 1.5, 1.5], ["F", 0.88, 1.1, 1.5, 1.5], ["Y", 0.5, 4.2, 1, 1.4, "#efece2"]],
         "g1": [["F", 0.3, 1.1, 1, 1.4], ["F", 0.7, 1.1, 1, 1.4], ["F", 0.5, 4.6, 1.1, 1.1]],
         "g-1": [["F", 0.3, 1.1, 1, 1.4], ["F", 0.7, 1.1, 1, 1.4], ["F", 0.5, 4.6, 1.1, 1.1]],
         "l1": [["D", 0.5, 0.2], ["F", 0.2, 1.1, 1.1, 1.1], ["F", 0.8, 1.1, 1.1, 1.1]]
@@ -56,9 +66,11 @@
       ["broadleaf", 103, -4100, 9],
       ["broadleaf", 98, -4094, 9],
       ["spruce", 106, -4070, 12],
-      ["fruit", 137, -4090, 4],
-      ["fruit", 140, -4084, 4],
-      ["broadleaf", 145, -4094, 5]
+      ["broadleaf", 145, -4094, 5],
+      ["broadleaf", 133, -4091, 4],
+      ["broadleaf", 137, -4084, 2.6],
+      ["broadleaf", 140, -4080, 3],
+      ["broadleaf", 138, -4072, 4]
     ]
   }
 }
