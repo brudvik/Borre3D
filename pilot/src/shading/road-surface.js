@@ -46,7 +46,7 @@ export const ROAD_HEAD_GLSL = `
       float tired = smoothstep(.50, .66, texture2D(noiseMap, p * .043 + .3).r) * (1. - smoothstep(.72, .95, inside));
       crack = max(crack, (1. - smoothstep(.015, .055, pebble(p * 3.1 + (fine - .5) * .35).x)) * tired * near);
     }
-    c *= 1. - .62 * crack;
+    c *= 1. - .4 * crack;
     // sand and grit along the edge
     float grit = (1. - smoothstep(.5, .74, inside + (middle - .5) * .30 + (fine - .5) * .10)) * .75;
     return mix(c, vec3(.215, .188, .150) * (.75 + .5 * tar.r), grit);
@@ -211,7 +211,7 @@ export const roadGlsl = ({ isVillage, hasYards, settsArea }) => `
         isVillage
           ? `
   gk =
-    mix(gk, gk * vec3(.96, 1.02, 1.12),
+    mix(gk, gk * vec3(.96, 1.0, 1.01),
     (1. - smoothstep(34., 52., distance(vWorld.xz, vec2(16., 18.)))) * .85);
 `
           : ''

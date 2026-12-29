@@ -198,7 +198,7 @@ export const TREE_TYPES = {
   // half in flower and half in leaf, as in the middle of May
   appleInBloom: {
     seed: 17,
-    leafColours: ['#7f9a58', '#ead9d6', '#f5eeea', '#66824a'],
+    leafColours: ['#9db676', '#f7efec', '#ffffff', '#f3dfdc'],
     leafCount: 14,
     leafRadius: 7,
     leafFlatness: 0.7,
