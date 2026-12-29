@@ -24,14 +24,16 @@ function committedIds() {
 
 test('house numbers are never changed or reused', () => {
   const before = committedIds();
-  if (before) for (const [name, id] of Object.entries(before)) assert.equal(ids[name], id, name);
+  const former = Object.fromEntries(register.map(({ name, formerId }) => [name, formerId]));
+  for (const [name, id] of Object.entries(before ?? {})) if (former[name] != id) assert.equal(ids[name], id, name);
   const numbers = Object.values(ids);
+  numbers.push(...Object.values(former).filter(Boolean));
   assert.equal(new Set(numbers).size, numbers.length);
 });
 
 test('every house in the register has its permanent number', () => {
   for (const { id, name } of register) {
-    assert.match(id, /^BORRE-\d{3}$/);
+    assert.match(id, /^(BORRE|HORTEN)-\d{3}$/);
     assert.equal(ids[name], id, name);
   }
 });

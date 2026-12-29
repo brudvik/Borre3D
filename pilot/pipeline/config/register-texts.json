@@ -1249,6 +1249,7 @@
     },
     {
       "name": "horten_stasjon",
+      "formerId": "BORRE-189",
       "title": "Horten stasjon",
       "facts": [
         "Endestasjonen på Hortenlinjen, som åpnet i 1881. Lokomotivet kjørte rundt vognene her før turen tilbake.",
@@ -1272,6 +1273,7 @@
     },
     {
       "name": "lindenbrua",
+      "formerId": "BORRE-190",
       "title": "Lindenbrua",
       "facts": [
         "Veien over jernbanen sør for Horten stasjon. Brua står der flyfotoet fra 1964 viser den.",

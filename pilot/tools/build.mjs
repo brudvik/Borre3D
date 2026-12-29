@@ -32,7 +32,7 @@ const DATA_FILES = [
 ];
 
 /** Houses with one file for each, so that people who work on different houses never collide. */
-const HOUSE_FOLDERS = ['data/aasgaardstrand', 'data/borre'];
+const HOUSE_FOLDERS = ['data/aasgaardstrand', 'data/borre', 'data/horten', 'data/moss'];
 
 /** Pictures, by the name they have in `DATA.images`. */
 const IMAGES = {

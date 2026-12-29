@@ -85,7 +85,8 @@ def landmark_entry(landmark):
     """The entry of something that is not an ordinary house, such as the church or a memorial."""
     return dict(name=landmark["name"], outbuilding=True, title=landmark["title"], facts=landmark["facts"],
                 sources=landmark["sources"], missing=landmark["missing"], basis=landmark["basis"],
-                boxes=_landmark_boxes(landmark))
+                boxes=_landmark_boxes(landmark),
+                **{key: landmark[key] for key in ("formerId",) if key in landmark})
 
 
 def mound_entry(number, mound, texts):

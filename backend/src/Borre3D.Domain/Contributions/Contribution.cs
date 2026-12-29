@@ -98,7 +98,7 @@ public sealed partial class Contribution
         ChangedAtUtc = nowUtc;
     }
 
-    [GeneratedRegex(@"^(BORRE|AASGAARDSTRAND)-\d{3}\z")]
+    [GeneratedRegex(@"^(BORRE|AASGAARDSTRAND|HORTEN|MOSS)-\d{3}\z")]
     private static partial Regex HouseNumber();
 
     private static string? CheckHouse(string? houseId)

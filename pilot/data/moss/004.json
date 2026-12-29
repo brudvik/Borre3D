@@ -1,0 +1,35 @@
+{
+  "id": "MOSS-004",
+  "title": "Lageret på fergekaia i Moss",
+  "facts": [
+    "Mørkt trehus med lyst tak på den åpne plassen",
+    "Plass og størrelse er målt i flyfotoet fra 1960, og veggene er tegnet etter et postkort"
+  ],
+  "sources": [
+    "Loddrett flyfoto av Moss havn 1960 (norgeibilder.no)",
+    "Postkortet «79 B 27. Moss» (Harstad, 1950-årene)"
+  ],
+  "missing": [
+    "Hvem som brukte lageret",
+    "Når det ble revet"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [
+        11480.7,
+        4698.4,
+        -0.095,
+        15.2,
+        14.2,
+        3.5,
+        7.3
+      ],
+      "base": 1.95,
+      "shape": "gable",
+      "wall": "#50362c",
+      "roof": "#b4b3ad",
+      "drawn": true
+    }
+  ]
+}

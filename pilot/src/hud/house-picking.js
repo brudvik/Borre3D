@@ -9,12 +9,13 @@ import { groundHeight } from '../core/terrain.js';
 import { HOUSES } from '../visitor/collision.js';
 
 /**
- * Finds a house by its number.
+ * Finds a house by its number, or by the number it had before Horten got numbers of its own.
  *
  * @param {string} id - id
  */
 export function findHouse(id) {
-  return HOUSES.find((q) => q.id == String(id).toUpperCase());
+  const number = String(id).toUpperCase();
+  return HOUSES.find((house) => house.id == number || house.formerId == number);
 }
 
 /**

@@ -1,5 +1,6 @@
 /**
- * @file Tests the houses that have one file each, in `data/aasgaardstrand` and `data/borre`.
+ * @file Tests the houses that have one file each, in `data/aasgaardstrand`, `data/borre`, `data/horten` and
+ * `data/moss`.
  */
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
@@ -12,6 +13,8 @@ import { REPOSITORY, readJson } from './files.mjs';
 const FOLDERS = {
   'pilot/data/aasgaardstrand': ['AASGAARDSTRAND', [-1700, -4520, 1100, -2500]],
   'pilot/data/borre': ['BORRE', [-3000, -2500, 2000, 3500]],
+  'pilot/data/horten': ['HORTEN', [900, 2500, 2500, 5200]],
+  'pilot/data/moss': ['MOSS', [11000, 4000, 12500, 5500]],
 };
 
 const town = Object.entries(FOLDERS).flatMap(([folder, [prefix, area]]) =>
@@ -49,7 +52,7 @@ test('no number is taken away, and every file has the number of its house', () =
 
 test('every house with a file has a title, evidence and sources', () => {
   for (const [file, house] of town) {
-    assert.match(house.id, /^(AASGAARDSTRAND|BORRE)-\d{3}$/);
+    assert.match(house.id, /^(AASGAARDSTRAND|BORRE|HORTEN|MOSS)-\d{3}$/);
     assert.ok(house.title, file);
     assert.ok(['drawn', 'photo', 'map', 'lidar', 'assumed'].includes(house.basis), `${file}: ${house.basis}`);
     for (const list of ['facts', 'sources', 'missing'])

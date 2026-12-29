@@ -1,0 +1,33 @@
+{
+  "id": "MOSS-002",
+  "title": "Kiosken på fergekaia i Moss",
+  "facts": [
+    "Liten kiosk ved siden av ventehuset. Folk sto i kø foran den da flyfotoet ble tatt i 1960",
+    "Farge og luke er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto av Moss havn 1960 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Hva som ble solgt her"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [
+        11444,
+        4678,
+        -0.016,
+        5.1,
+        2.2,
+        2.25,
+        2.75
+      ],
+      "base": 1.95,
+      "shape": "gable",
+      "wall": "#d9cfb4",
+      "roof": "#a9a69e",
+      "drawn": true
+    }
+  ]
+}

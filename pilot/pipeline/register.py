@@ -17,9 +17,10 @@ from .register_entries import build_entries
 IDS_FILE = DATA / "register-ids.json"
 PREFIX = "BORRE-"
 HOUSE_FILES = DATA / "borre"  # houses with a file of their own, numbered by the name of the file
+TOWN_FILES = [DATA / "horten", DATA / "moss"]  # the same, with numbers of their own
 MAX_ADDRESS_DISTANCE = 4  # metres from the address point to the wall
 KEY_ORDER = ("name", "title", "facts", "sources", "missing", "boxes", "colours", "address", "property", "id",
-             "basis")
+             "formerId", "basis")
 CSV_COLUMNS = ("id", "navn", "adresse i dag", "gnr/bnr", "øst (UTM33)", "nord (UTM33)", "grunnlag",
                "det vi vet", "kilder", "det vi mangler")
 BASIS_IN_NORWEGIAN = dict(drawn="tegnet", lidar="laser", map="kart", assumed="antatt", photo="foto")
@@ -30,7 +31,7 @@ def assign_ids(entries):
     # Without the list, all buildings would silently get new numbers, so a missing file is an error.
     ids = read_json(IDS_FILE)
     new_names = [entry["name"] for entry in entries if entry["name"] not in ids]
-    numbers = [int(number.removeprefix(PREFIX)) for number in ids.values()]
+    numbers = [int(number.removeprefix(PREFIX)) for number in ids.values() if number.startswith(PREFIX)]
     next_number = max(numbers + [int(file.stem) for file in HOUSE_FILES.glob("*.json")]) + 1
     for number, name in enumerate(new_names, next_number):
         ids[name] = f"{PREFIX}{number:03d}"
@@ -65,7 +66,7 @@ def add_addresses(entries):
 
 def _with_own_files(entries):
     """The register together with the houses that have files of their own, which take the place of older entries."""
-    houses = [read_json(file) for file in sorted(HOUSE_FILES.glob("*.json"))]
+    houses = [read_json(file) for folder in [HOUSE_FILES, *TOWN_FILES] for file in sorted(folder.glob("*.json"))]
     numbers = {house["id"] for house in houses}
     for house in houses:
         house["boxes"] = [house["buildings"][0]["box"]]

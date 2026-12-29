@@ -1,0 +1,35 @@
+{
+  "id": "HORTEN-005",
+  "title": "Det store lageret på kaia i Horten",
+  "facts": [
+    "Plass, størrelse og tak er målt i flyfotoet fra 1954",
+    "Veggene er tegnet etter et postkort fra 1965"
+  ],
+  "sources": [
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
+    "Postkort fra Horten havn 1965 (Normann)"
+  ],
+  "missing": [
+    "Hvem som brukte lageret",
+    "Når det ble revet"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [
+        1966,
+        3231,
+        -0.3,
+        18,
+        20.8,
+        4.4,
+        8.2
+      ],
+      "base": 1.95,
+      "shape": "gable",
+      "wall": "#d6c79a",
+      "roof": "#8b8982",
+      "drawn": true
+    }
+  ]
+}

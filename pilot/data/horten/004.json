@@ -1,0 +1,33 @@
+{
+  "id": "HORTEN-004",
+  "title": "Godshuset i Horten",
+  "facts": [
+    "Godset ble lastet om mellom jernbanevogner og biler her",
+    "Plass og størrelse er målt i flyfotoet fra 1964, og utseendet er tegnet etter flyfoto fra 1960-årene"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Flyfoto av Widerøe fra 1960-årene"
+  ],
+  "missing": [
+    "Når huset ble bygd og revet"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [
+        1820,
+        3212,
+        1.195,
+        28,
+        10,
+        4.5,
+        6.6
+      ],
+      "shape": "gable",
+      "wall": "#dedbd0",
+      "roof": "#4b4844",
+      "drawn": true
+    }
+  ]
+}

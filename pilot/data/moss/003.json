@@ -1,0 +1,36 @@
+{
+  "id": "MOSS-003",
+  "title": "Paviljongen på fergekaia i Moss",
+  "facts": [
+    "Hvit paviljong med åtte kanter, butikkvinduer og flatt tak",
+    "Størrelsen er målt i flyfotoet fra 1960, og vinduene er tegnet etter et bilde fra 1940-årene"
+  ],
+  "sources": [
+    "Loddrett flyfoto av Moss havn 1960 (norgeibilder.no)",
+    "Filmen «Med Mossekråka på Mossebesøk» (1950-årene, Østfoldmuseene, YouTube)",
+    "Bilde av fergekaia i Moss fra 1940-årene"
+  ],
+  "missing": [
+    "Hva som sto på skiltet i 1960",
+    "Når paviljongen ble revet"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [
+        11437.6,
+        4707.7,
+        1.555,
+        17.6,
+        7.6,
+        3.2,
+        3.5
+      ],
+      "base": 1.95,
+      "shape": "flat",
+      "wall": "#e2dccb",
+      "roof": "#5f5b57",
+      "drawn": true
+    }
+  ]
+}

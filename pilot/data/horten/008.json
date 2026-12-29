@@ -1,0 +1,34 @@
+{
+  "id": "HORTEN-008",
+  "title": "Lager på nordre kai i Horten",
+  "facts": [
+    "Plass, størrelse og tak er målt i flyfotoet fra 1954",
+    "Fargen er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Hvem som brukte lageret",
+    "Farge og vinduer"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [
+        2001.6,
+        3379.4,
+        -0.646,
+        25.2,
+        13.2,
+        4.4,
+        7.4
+      ],
+      "base": 1.95,
+      "shape": "gable",
+      "wall": "#8a4034",
+      "roof": "#4d4a47",
+      "drawn": true
+    }
+  ]
+}

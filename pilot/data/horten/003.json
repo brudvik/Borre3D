@@ -1,0 +1,35 @@
+{
+  "id": "HORTEN-003",
+  "title": "Ventesalen for ferga i Horten",
+  "facts": [
+    "Her ventet folk på ferga til Moss og kjøpte billetter",
+    "Lysegult hus i én etasje. Det lave taket går langt ut, så det var tak over dem som sto ute"
+  ],
+  "sources": [
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
+    "Bilder av fergekaia fra 1950 og 1966"
+  ],
+  "missing": [
+    "Hvordan det så ut innvendig",
+    "Når huset ble revet"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [
+        1911.5,
+        3268.3,
+        -0.43,
+        26.4,
+        6.6,
+        2.75,
+        4
+      ],
+      "base": 1.95,
+      "shape": "gable",
+      "wall": "#e6dcb6",
+      "roof": "#4d4a47",
+      "drawn": true
+    }
+  ]
+}

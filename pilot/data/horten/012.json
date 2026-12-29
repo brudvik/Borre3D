@@ -1,0 +1,33 @@
+{
+  "id": "HORTEN-012",
+  "title": "Skuret ytterst på nordre kai i Horten",
+  "facts": [
+    "Plass, størrelse og tak er målt i flyfotoet fra 1954",
+    "Fargen er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Hva skuret ble brukt til"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [
+        2045,
+        3331.05,
+        -0.664,
+        4.6,
+        3,
+        2.3,
+        2.4
+      ],
+      "base": 1.95,
+      "shape": "flat",
+      "wall": "#8a3a2e",
+      "roof": "#3b3530",
+      "drawn": true
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "MOSS-005",
+  "title": "Fergeleiet i Moss",
+  "facts": [
+    "Hvite og sorte tårn løftet rampa. Gående kom om bord fra en plattform med to trapper",
+    "Tårnene og trappene er tegnet etter en film fra 1950-årene"
+  ],
+  "sources": [
+    "Loddrett flyfoto av Moss havn 1960 (norgeibilder.no)",
+    "Filmen «Med Mossekråka på Mossebesøk» (1950-årene, Østfoldmuseene, YouTube)",
+    "Postkortet «79 B 27. Moss» (Harstad, 1950-årene)"
+  ],
+  "missing": [
+    "Hva som sto på tårnene ved rampa"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [
+        11425.3,
+        4712.7,
+        -1.553,
+        14,
+        11,
+        6,
+        6
+      ],
+      "base": 1.95,
+      "shape": "flat",
+      "wall": "#8b8982",
+      "roof": "#8b8982",
+      "drawn": true
+    }
+  ]
+}

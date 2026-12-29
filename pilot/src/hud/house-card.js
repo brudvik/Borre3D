@@ -22,7 +22,7 @@ let selected = null;
 /** What each kind of evidence is called on the card. */
 const BASIS_TEXT = {
   drawn: 'Tegnet etter bilder og kart',
-  photo: 'Målt i flyfotoet fra 1960',
+  photo: 'Målt i flyfoto',
   map: 'Etter kart, med antatte detaljer',
   lidar: 'Målt med laser',
   assumed: 'Formen er antatt',

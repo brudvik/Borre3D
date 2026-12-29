@@ -1,0 +1,34 @@
+{
+  "id": "HORTEN-007",
+  "title": "Lite skur på kaia i Horten",
+  "facts": [
+    "Plass, størrelse og tak er målt i flyfotoet fra 1954",
+    "Fargen er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Hva skuret ble brukt til",
+    "Farge og vinduer"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [
+        1945.6,
+        3233.6,
+        -0.3,
+        8.8,
+        7.2,
+        2.8,
+        4.2
+      ],
+      "base": 1.95,
+      "shape": "gable",
+      "wall": "#cfcabb",
+      "roof": "#8b8982",
+      "drawn": true
+    }
+  ]
+}

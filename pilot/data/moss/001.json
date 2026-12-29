@@ -1,0 +1,35 @@
+{
+  "id": "MOSS-001",
+  "title": "Ventehuset på fergekaia i Moss",
+  "facts": [
+    "Mørkebrunt trehus ved trappene opp til ferga, med gule luker",
+    "Plass og størrelse er målt i flyfotoet fra 1960, og fargene er sett i en film fra 1950-årene"
+  ],
+  "sources": [
+    "Loddrett flyfoto av Moss havn 1960 (norgeibilder.no)",
+    "Filmen «Med Mossekråka på Mossebesøk» (1950-årene, Østfoldmuseene, YouTube)"
+  ],
+  "missing": [
+    "Hvordan det så ut innvendig",
+    "Når huset ble bygd og revet"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [
+        11438.3,
+        4678,
+        1.555,
+        10.3,
+        5,
+        2.7,
+        3.2
+      ],
+      "base": 1.95,
+      "shape": "gable",
+      "wall": "#4b2f26",
+      "roof": "#5f5b57",
+      "drawn": true
+    }
+  ]
+}

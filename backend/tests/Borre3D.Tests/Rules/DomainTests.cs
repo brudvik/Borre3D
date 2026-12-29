@@ -33,7 +33,9 @@ public sealed class DomainTests
     [InlineData("borre-009", true)]
     [InlineData("aasgaardstrand-001", true)]
     [InlineData("", true)]
-    [InlineData("HORTEN-001", false)]
+    [InlineData("horten-001", true)]
+    [InlineData("MOSS-001", true)]
+    [InlineData("OSLO-001", false)]
     [InlineData("BORRE-9", false)]
     [InlineData("BORRE-009\n<b>", false)]
     public void House_numbers_are_checked(string id, bool allowed)

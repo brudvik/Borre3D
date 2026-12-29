@@ -60,7 +60,7 @@ opposite side).
   chimneys are assumed.
 - `wallColour`, `gableColour`, `plinth` and `plinthColour` replace the ordinary colours and height
 
-## borre/ and aasgaardstrand/
+## borre/, horten/, moss/ and aasgaardstrand/
 
 Houses with one file for each, described in the README of each folder. New houses are added here, because people who
 work on different houses then never change the same file.
@@ -114,7 +114,8 @@ shown on the cards. `boxes` is what the visitor can click: `[x, y, angle, length
 
 `basis` says what the shape rests on: `drawn`, `photo`, `map`, `lidar` or `assumed`.
 
-`register-ids.json` gives each name its permanent number. **Never delete or change a line.** `pilot/husregister.csv` is
+`register-ids.json` gives each name its permanent number. **Never delete or change a line.** `formerId` is a
+number a house had before its town got a series of its own, and it still leads to the house. `pilot/husregister.csv` is
 the same register for Excel.
 
 ## Pictures
