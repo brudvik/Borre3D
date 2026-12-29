@@ -76,7 +76,13 @@ export const PHOTO_GLSL = `
       // each board is cut from another place in the wood, and the grain runs along it
       bool upright = k < 1.5;
       vec2 a = upright ? q : q.yx, dx = dFdx(a), dy = dFdy(a);
-      vec2 cut = fract(sin(floor(a.x / (upright ? .17 : .145)) * vec2(12.9898, 78.233)) * 43758.5);
+      float board = floor(a.x / (upright ? .17 : .145));
+      vec2 cut = fract(sin(board * vec2(12.9898, 78.233)) * 43758.5);
+      // cladding is laid in lengths of some four metres, and no two boards took the paint alike
+      float piece = a.y / 4.3 + cut.y, joint = abs(fract(piece) - .5) * 4.3, wide = max(fwidth(a.y), .004);
+      float own = fract(sin(dot(vec2(board, floor(piece + .5)), vec2(39.35, 11.13))) * 43758.5);
+      c *= mix(1., .90 + .17 * own, 1. - smoothstep(25., 90., d));
+      if (!upright) c *= 1. - .5 * (.004 / wide) * (1. - smoothstep(wide * .5, wide, joint));
       vec3 grain = photoGrad(0., a / .6 + cut, dx / .6, dy / .6);
       vec3 flakes = photoGrad(1., a.yx / .9 + cut.yx, dx.yx / .9, dy.yx / .9);
       vec3 along = upright ? B : T, across = upright ? T : B;
