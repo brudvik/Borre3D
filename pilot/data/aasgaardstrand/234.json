@@ -1,7 +1,11 @@
 {
   "id": "AASGAARDSTRAND-234",
   "title": "Lavt hvitt hus med grønne skodder",
-  "facts": ["Lite, moderne hus med mørkt papptak, en rekke vinduer og grønne skodder"],
+  "facts": [
+    "Lite, moderne hus med grått papptak, en rekke vinduer og grågrønne skodder",
+    "Pipa står utenpå gavlen, ved en mur av grå stein",
+    "I 1960 sto det en liten hvit bod rett ved gavlen. I 1963 er den borte"
+  ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002670, 002671)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115477)",
@@ -10,7 +14,7 @@
   ],
   "missing": ["Veggene mot vest og nord"],
   "basis": "photo",
-  "colours": "Hvitt med grønne skodder og mørkt tak",
+  "colours": "Hvitt med grågrønne skodder og grått tak",
   "address": "Flarenveien 4D",
   "property": "119/29",
   "buildings": [
@@ -18,14 +22,47 @@
       "box": [350.4, -4065.4, -1.57, 10.4, 7, 2.6, 3.6],
       "shape": "gable",
       "wall": "white",
-      "roof": "#2f3037",
-      "parts": { "plinth": 0.6, "chimneys": [[4, 0.4, "white"]] },
+      "roof": "#5d6a6e",
+      "parts": { "plinth": 0.6, "chimneys": [], "plinthColour": "#c9c5ba" },
       "walls": {
-        "l-1": [["Y", 0.3, 1, 2.2, 1.2, "#7fa08a"], ["F", 0.5, 1, 1, 1.2], ["Y", 0.78, 1, 2.2, 1.2, "#7fa08a"]],
+        "l-1": [
+          ["F", 0.27, 1, 1.1, 1.1],
+          ["F", 0.43, 1, 1.1, 1.1],
+          ["X", 0.17, 1, 0.6, 1.1, "#a9b7a4"],
+          ["X", 0.54, 1, 0.6, 1.1, "#a9b7a4"],
+          ["X", 0.65, 1, 0.6, 1.1, "#a9b7a4"],
+          ["F", 0.78, 1.2, 1, 0.9],
+          ["X", 0.91, 1, 0.6, 1.1, "#a9b7a4"]
+        ],
         "g1": [["F", 0.5, 1, 1.1, 1.1]],
         "g-1": [["D", 0.5, 0.1]],
         "l1": [["F", 0.3, 1, 1.1, 1.1], ["F", 0.7, 1, 1.1, 1.1]]
       }
+    },
+    {
+      "box": [350.2, -4071.1, -1.57, 0.9, 0.9, 3.1, 3.25],
+      "shape": "gable",
+      "wall": "#d6d2c8",
+      "roof": "#d6d2c8",
+      "from": "1960",
+      "parts": {
+        "plinth": 0.1,
+        "chimneys": [[0, 0, "white"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -1.2,
+            "to": 2.6,
+            "out": 1.4,
+            "high": 1.5,
+            "low": 1.5,
+            "roof": "flat",
+            "wall": "#aaa69c",
+            "roofColour": "#9a968c"
+          }
+        ]
+      },
+      "walls": { "l-1": [], "l1": [], "g1": [], "g-1": [] }
     },
     {
       "box": [349.6, -4072.6, -1.57, 3.8, 5.6, 2.2, 3.2],
@@ -34,8 +71,9 @@
       "roof": "#828075",
       "isOutbuilding": true,
       "parts": { "plinth": 0.5 },
-      "walls": { "l-1": [] }
+      "walls": { "l-1": [] },
+      "to": "1963-07-20"
     }
   ],
-  "garden": { "trees": [["fruit", 361, -4081, 4.5], ["fruit", 353, -4083, 4.5], ["fruit", 364, -4073, 4]] }
+  "garden": { "trees": [["fruit", 366, -4084, 3.6], ["broadleaf", 361, -4086, 3.4]] }
 }
