@@ -104,7 +104,9 @@ The ground at Åsgårdstrand is made from `pipeline/config/aasgaardstrand.json`:
 has polygons that were sea in 1960 (`seaIn1960`), polygons where no trees are planted (`treeless`), `rocks` that are
 raised from the sea, and `ponds` that are dug. `scrub` has outlines of overgrown slopes, with the metres between the
 plants and the lowest and highest of them: the step `scrub` plants them in `scrub.json`, as `trees` and `bushes`. The
-extent is from the photos of 1963, for the vertical photo was taken before the leaves came out. The places are assumed. The trees of the town come from `pipeline/aasgaardstrand_town_trees.py`,
+extent is from the photos of 1963, for the vertical photo was taken before the leaves came out. The places are assumed,
+but with `darker` plants only grow where the vertical photo is that much darker than the ground around. `heaths` are
+outlines of open knolls, painted brown with heather. The trees of the town come from `pipeline/aasgaardstrand_town_trees.py`,
 which keeps them away from streets and houses. `yards` are outlines of `gravel`, `greyGravel` or `asphalt`, `drives`
 are gravel tracks for two wheels, and `lawns` and `mown` are outlines where the grass is short; lawns are also painted
 green. They go into the road masks and the ground pictures, and not into scene.json: a mown place is .2 in the blue

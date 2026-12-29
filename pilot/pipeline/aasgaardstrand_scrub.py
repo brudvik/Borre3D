@@ -22,10 +22,14 @@ BIRCHES = .16
 
 
 def _known(files, scene):
-    """The trees that are already in the model, with room for their crowns."""
+    """The trees that the model shows already. Those of our time are left out where a house file clears them."""
     planted = [tree[1:4] for file in files for name in ("trees", "bushes")
                for tree in (file.get("garden") or {}).get(name, [])]
-    found = [tree[1:4] for tree in scene["westTrees"]]
+    outlines = [line for file in files for line in (file.get("garden") or {}).get("clear", [])]
+    cleared = ROUTE.draw_polygons(outlines) > 127
+    found = [tree[1:4] for tree in scene["westTrees"]
+             if not cleared[int((ROUTE.north - tree[2]) * ROUTE.scale) % len(cleared),
+                            int((tree[1] - ROUTE.west) * ROUTE.scale) % cleared.shape[1]]]
     return np.array(planted + found, float)
 
 
@@ -37,7 +41,11 @@ def _taken(config, files):
 
 
 def _fill(place, darkness, known, rng):
-    """New trees in one outline: ``spacing`` metres apart, with heights between ``low`` and ``high``."""
+    """New trees in one outline: ``spacing`` metres apart, with heights between ``low`` and ``high``.
+
+    With ``darker``, plants only grow where the photo is that much darker than the ground around: then the bushes stand
+    where they stood, close together or far apart. The darkest places get the highest bushes.
+    """
     points = np.array(place["outline"], float)
     (west, south), (east, north) = points.min(0), points.max(0)
     x, y = (values.ravel() for values in np.meshgrid(np.arange(west, east, STEP), np.arange(south, north, STEP)))
@@ -45,14 +53,17 @@ def _fill(place, darkness, known, rng):
     rows, columns = ((ROUTE.north - y) * ROUTE.scale).astype(int), ((x - ROUTE.west) * ROUTE.scale).astype(int)
     inside = (ROUTE.draw_polygons([place["outline"]]) > 127)[rows, columns] & ~np.isnan(darkness[rows, columns])
     x, y, dark = x[inside], y[inside], darkness[rows, columns][inside]
-    placed, trees = known[:, :2].tolist(), []
+    placed, trees, least = known[:, :2].tolist(), [], place.get("darker", -np.inf)
     old = cKDTree(known[:, :2])
     gap, nearest = place["spacing"], old.query(np.c_[x, y])[0]
     for i in np.argsort(-dark - rng.random(len(x)) * 25):
+        if dark[i] < least:
+            continue
         room = gap * rng.uniform(.8, 1.25)
         if nearest[i] < room or trees and min(np.hypot(x[i] - t[1], y[i] - t[2]) for t in trees) < room:
             continue
-        high = rng.uniform(place["low"], place["high"])
+        share = np.clip(dark[i] / least / 4, .1, 1) if least > 0 else 1
+        high = place["low"] + (place["high"] - place["low"]) * share * rng.uniform(.4 if least > 0 else 0, 1)
         kind = "bush" if high < SMALL else "birch" if rng.random() < BIRCHES else "broadleaf"
         trees.append([kind, round(float(x[i]), 1), round(float(y[i]), 1), round(float(high), 1)])
     return trees, np.array(placed + [t[1:3] for t in trees], float)

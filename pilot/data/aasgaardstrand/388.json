@@ -1,0 +1,58 @@
+{
+  "id": "AASGAARDSTRAND-388",
+  "title": "Lang hall ved veien",
+  "facts": [
+    "Lang, lys hall med rødt tegltak og en rad store, småruta vinduer mot veien. Trolig verksted eller lager",
+    "I 1960 sto det et lite, hvitt skur inntil gavlen i nord. Det var borte i juli 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002695, 002669)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115474, 115477, 115603, 115460, 115462)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)"
+  ],
+  "missing": ["Hva hallen ble brukt til", "Når den ble revet", "Veggene mot vest og sør er antatt"],
+  "basis": "photo",
+  "colours": "Lys grå mur med hvite vinduer og rødt tak",
+  "buildings": [
+    {
+      "box": [38.8, -3871.6, 1.435, 19.2, 9.2, 4.7, 8.5],
+      "shape": "gable",
+      "wall": "#c3bfb1",
+      "roof": "#73403a",
+      "isOld": true,
+      "base": 47.45,
+      "parts": { "plinth": 0.6, "chimneys": [] },
+      "walls": {
+        "l-1": [
+          ["G", 0.15, 1.2, 1.4, 1.7],
+          ["G", 0.32, 1.2, 1.4, 1.7],
+          ["G", 0.68, 1.2, 1.4, 1.7],
+          ["G", 0.85, 1.2, 1.4, 1.7],
+          ["L", 0.5, 0.1]
+        ],
+        "g1": [["F", 0.3, 1.2, 1.1, 1.6], ["L", 0.62, 0.1]],
+        "l1": [
+          ["G", 0.127, 1.2, 1.4, 1.7],
+          ["G", 0.296, 1.2, 1.4, 1.7],
+          ["G", 0.479, 1.2, 1.4, 1.7],
+          ["G", 0.66, 1.2, 1.4, 1.7],
+          ["G", 0.848, 1.2, 1.4, 1.7]
+        ],
+        "g-1": [["F", 0.3, 1.2, 1.1, 1.6], ["F", 0.7, 1.2, 1.1, 1.6]]
+      }
+    },
+    {
+      "box": [38.6, -3860.1, 1.435, 2.8, 3.2, 2.3, 2.7],
+      "shape": "lean",
+      "wall": "#e2e1da",
+      "roof": "#7e7f7c",
+      "isOutbuilding": true,
+      "to": "1963-07-20",
+      "walls": { "g1": [["D", 0.5, 0.05]] }
+    }
+  ],
+  "garden": {
+    "poles": [[44.9, -3877.5, 8], [41.5, -3898.8, 7], [38.8, -3895.1, 6.5], [54.6, -3856.4, 7]],
+    "clear": [[[-95, -3838], [26, -3820], [28, -3945], [-95, -3992]]]
+  }
+}

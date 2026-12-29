@@ -10,6 +10,7 @@ import { obstacles, walkAlong } from '../core/meshes.js';
 import { createRandom } from '../core/random.js';
 import { groundHeight } from '../core/terrain.js';
 import { hangWashing } from '../outdoors/washing.js';
+import { layBareRock, raiseLatticeMast, raiseLightPost } from './hill-details.js';
 import { sharedTile } from './house-types.js';
 import { TOWN } from './town-records.js';
 
@@ -233,6 +234,9 @@ export function buildGardenDetails(garden) {
   garden.benches?.forEach(placeGardenBench);
   garden.gateposts?.forEach(raiseGatepost);
   garden.poles?.forEach(raiseTelephonePole);
+  garden.masts?.forEach(raiseLatticeMast);
+  garden.lightPosts?.forEach(raiseLightPost);
+  if (garden.rocks) layBareRock(garden.rocks);
   garden.tents?.forEach(pitchTent);
   garden.swings?.forEach(hangSwing);
   garden.chalk?.forEach(drawChalk);

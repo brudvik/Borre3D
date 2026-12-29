@@ -14,7 +14,7 @@ from .aasgaardstrand_photo import ROUTE_METRE, find_route_woods, route_picture
 from .aasgaardstrand_terrain import main_roads, route_ground, route_height
 from .aasgaardstrand_town_trees import find_town_trees, in_town, is_replaced
 from .aasgaardstrand_wide import paint_wide_ground, route_wide_grid, settle_wide_terrain
-from .aasgaardstrand_yards import add_yards, green_lawns, paint_grey_yards
+from .aasgaardstrand_yards import add_yards, brown_heaths, green_lawns, paint_grey_yards
 from .files import read_config, write_jpeg
 from .landscape_colour import FIELD_BLUE_YELLOW, FIELD_GREEN_RED, FIELD_LIGHTNESS, FIELD_TONES
 from .paths import DATA
@@ -203,7 +203,7 @@ def add_aasgaardstrand(scene, mosaic):
     paint_wide_ground(scene["wideTerrain"], colours, image, woods)
     farms = [tile for tile in scene["westTiles"] if tile["picture"].startswith("south")]
     beach = _find_beach(image, heights, sea)
-    colours = green_lawns(colours, config["lawns"])
+    colours = brown_heaths(green_lawns(colours, config["lawns"]), config["heaths"])
     beside = areas_beside(read_config("south")["tiles"])
     tiles = []
     for tile in config["tiles"]:

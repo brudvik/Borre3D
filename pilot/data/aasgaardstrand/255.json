@@ -1,7 +1,10 @@
 {
   "id": "AASGAARDSTRAND-255",
   "title": "Mørkerødt hus på mur i lia",
-  "facts": ["Mørkerødt hus med svai i taket, natursteinsmur, veranda med hvitt forheng og utsikt over hele byen"],
+  "facts": [
+    "Mørkerødt hus med svai i taket, natursteinsmur, veranda med hvitt forheng og utsikt over hele byen",
+    "En tett, mørk granlund skilte huset fra skolen"
+  ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002696, 002695)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115477)",
@@ -69,7 +72,20 @@
       ["broadleaf", 171, -3950, 6],
       ["spruce", 182, -3936, 8],
       ["broadleaf", 168, -3956, 6],
-      ["spruce", 163, -3953, 7]
+      ["spruce", 163, -3953, 7],
+      ["spruce", 170, -3906.5, 11],
+      ["spruce", 175.5, -3909.5, 12],
+      ["spruce", 180, -3913, 11.5],
+      ["spruce", 165.5, -3909, 9],
+      ["spruce", 166, -3919, 10],
+      ["spruce", 161, -3921.5, 8.5],
+      ["spruce", 172, -3916, 10],
+      ["spruce", 183, -3920, 11],
+      ["spruce", 186, -3924, 10],
+      ["spruce", 178.5, -3918.5, 12],
+      ["spruce", 168, -3913, 10.5],
+      ["spruce", 186.5, -3935.5, 9],
+      ["spruce", 159, -3917, 7]
     ]
   }
 }

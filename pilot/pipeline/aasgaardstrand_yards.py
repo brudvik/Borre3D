@@ -6,6 +6,7 @@ from oblique colour photos of the same summer:
 * ``yards``: the outline, the surface (``gravel`` or ``greyGravel``) and a name
 * ``drives``: the line of a gravel drive with two wheel tracks, its width and a name
 * ``lawns``: the outline and a name. Dry lawns are so bright in the photo that they would be painted as sand
+* ``heaths``: the outline and a name of open ground with heather, dry grass and bare rock
 * ``mown``: the same for ground with short grass that keeps the colour of the photo. Lawns are mown, too
 """
 import cv2
@@ -20,6 +21,8 @@ from .roads import GRAVEL, Road
 SCALE, FINER = 2, 3  # pixels for each metre in the mask, and how much finer the yards are drawn
 MOWN = .2  # in the blue channel, where the page draws short grass
 GREY = np.array([138, 127, 120], "f4")  # Lab. The page paints gravel grey where the ground is bluer than it is red
+HEATH = np.array([-17, 6, 0], "f4")  # Lab: darker, redder and less yellow than the grass around
+HEATH_PATCHES = np.array([7, 4, -5], "f4")  # how much that changes from patch to patch
 LAWN_TONE, LAWN_SHARE = .97, .8  # how light a lawn is compared to the land around, and how much of that is used
 
 
@@ -52,6 +55,14 @@ def green_lawns(colours, lawns):
     grass[0] = grass[0] * .8 + 23
     share = blur(ROUTE_METRE.draw_polygons([outline for outline, _ in lawns]) / 255., .6)[..., None] * LAWN_SHARE
     return (colours * (1 - share) + grass * share).astype("f4")
+
+
+def brown_heaths(colours, heaths):
+    """Give the open knolls the brown and lilac colours of heather, in patches."""
+    share = blur(ROUTE_METRE.draw_polygons([outline for outline, _ in heaths]) / 255., 2.5)[..., None]
+    noise = np.random.default_rng(1905).normal(size=share.shape[:2]).astype("f4")
+    patches = blur(noise, 3) * 6 + blur(noise, 1) * 1.2
+    return (colours + (HEATH + np.clip(patches, -1, 1)[..., None] * HEATH_PATCHES) * share).astype("f4")
 
 
 def paint_grey_yards(lab, yards, rows, columns):

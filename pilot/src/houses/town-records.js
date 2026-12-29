@@ -160,9 +160,6 @@ SCENE.farHouses = SCENE.farHouses.filter(
       }),
     ),
 );
-// the overgrown slopes of Åsgårdstrand come in a file of their own
-SCENE.westTrees.push(...DATA.scrub.trees);
-SCENE.bushes.push(...DATA.scrub.bushes);
 for (const list of ['westTrees', 'parkTrees', 'trees', 'bushes'])
   SCENE[list] = SCENE[list].filter(
     ([, x, y]) =>
@@ -170,3 +167,9 @@ for (const list of ['westTrees', 'parkTrees', 'trees', 'bushes'])
       !CLEARED.some((line) => isWithin(line, x, y)) &&
       !GONE_TREES.some(([a, b]) => Math.hypot(x - a, y - b) < 0.5),
   );
+// the overgrown slopes of Åsgårdstrand come in a file of their own, and grow where trees of our time are left out
+for (const [list, plants] of [
+  [SCENE.westTrees, DATA.scrub.trees],
+  [SCENE.bushes, DATA.scrub.bushes],
+])
+  list.push(...plants.filter(([, x, y]) => !isBuilt(x, y, 1.5)));
