@@ -1,0 +1,37 @@
+{
+  "id": "AASGAARDSTRAND-019",
+  "title": "Lave hus i Smalgangen",
+  "facts": ["To lave, sammenbygde hus med vinduene like over gata"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002629, 002655)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115473)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Hvilken adresse husene hadde", "Det bakre huset er skjult av hustakene foran"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [393, -3807.3, -1.25, 7.4, 6.4, 2.3, 4.8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#6f6c68",
+      "isOld": true,
+      "base": 16.2,
+      "parts": { "plinth": 0.2, "chimneys": [[0, 0.2, "brick"]] },
+      "walls": {
+        "l-1": [["T", 0.45, 0.9, 1.3, 1.15], ["T", 0.75, 0.9, 1.3, 1.15]],
+        "l1": [["T", 0.3, 0.9, 1, 1.1], ["D", 0.65, 0.2]]
+      }
+    },
+    {
+      "box": [385, -3810.3, 0.32, 9.4, 7, 2.3, 4.6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#95624c",
+      "isOld": true,
+      "base": 16.4,
+      "parts": { "plinth": 0.2, "chimneys": [[0, 0.2, "brick"]] }
+    }
+  ]
+}
