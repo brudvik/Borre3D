@@ -3,17 +3,17 @@
   "title": "Stort lager med valmtak",
   "facts": [
     "Stort, grått trebygg i to etasjer med lasteporter i begge etasjer, trolig lager eller verksted",
-    "Gule brakkevogner på hjul sto oppstilt rundt bygget"
+    "To enkle boder sto på gresset i sør. I 1960 var de lyse på taket, i 1963 hadde den ene blått tak og den andre rødt. En gul brakkevogn ved veggen var borte i 1963"
   ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002694)",
-    "Fargefoto fra fly av Widerøe 20. juli 1963 (115603)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115603, 115460)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
   ],
   "missing": ["Hva bygget ble brukt til i 1960", "Veggen mot sør er antatt"],
   "basis": "photo",
-  "colours": "Lys grått med hvite porter og grått tak. Vognene er gule",
+  "colours": "Lys grått med hvite porter og grått tak. Bodene er gulbrune og brune",
   "address": "Toldergata 14",
   "property": "119/123",
   "buildings": [
@@ -54,30 +54,45 @@
       }
     },
     {
-      "box": [59.5, -3810.6, -0.23, 6.8, 2.6, 2.5, 2.9],
+      "box": [53.2, -3809.4, -0.23, 6.8, 2.6, 2.5, 2.9],
       "shape": "gable",
       "wall": "#cf9a35",
       "roof": "#9b9683",
       "isOutbuilding": true,
       "base": 44.2,
-      "walls": { "g1": [["k", 0.5, 1.2, 0.7, 1]], "l1": [["k", 0.3, 1.2, 0.8, 0.7], ["k", 0.7, 1.2, 0.8, 0.7]] }
+      "walls": { "g1": [["k", 0.5, 1.2, 0.7, 1]], "l1": [["k", 0.3, 1.2, 0.8, 0.7], ["k", 0.7, 1.2, 0.8, 0.7]] },
+      "to": "1963-07-20"
     },
     {
       "box": [39, -3814, -0.1, 7, 2.6, 2.5, 2.9],
       "shape": "gable",
-      "wall": "#cf9a35",
-      "roof": "#9b9683",
+      "wall": "#a87c3f",
+      "roof": "#5f7d96",
       "isOutbuilding": true,
-      "walls": { "g1": [["k", 0.5, 1.2, 0.7, 1]], "l1": [["k", 0.3, 1.2, 0.8, 0.7], ["k", 0.7, 1.2, 0.8, 0.7]] }
+      "walls": { "g1": [["X", 0.5, 0.35, 0.9, 1.7, "#4c4a45"]] }
     },
     {
       "box": [39, -3818.4, -0.1, 5, 2.6, 2.3, 3.1],
       "shape": "gable",
-      "wall": "white",
-      "roof": "#9b9683",
+      "wall": "#7d5a3a",
+      "roof": "#7a3b3d",
       "isOutbuilding": true,
-      "walls": { "g1": [["D", 0.5, 0.05]] }
+      "walls": { "g1": [["X", 0.6, 0.1, 0.9, 1.9, "#e8e4d8"]] }
     }
   ],
-  "garden": { "trees": [["broadleaf", 68.4, -3796.3, 10], ["fruit", 47, -3796, 3]] }
+  "garden": {
+    "trees": [
+      ["broadleaf", 68.4, -3796.3, 10],
+      ["fruit", 47, -3796, 3],
+      ["broadleaf", 59.5, -3811.5, 5],
+      ["broadleaf", 70, -3814, 5],
+      ["broadleaf", 77.5, -3817, 7],
+      ["broadleaf", 83.5, -3813, 6.5],
+      ["broadleaf", 100, -3815, 8.5],
+      ["broadleaf", 91, -3811, 6]
+    ],
+    "benches": [[44.6, -3815.6, 1.5, 1.5]],
+    "flagpoles": [[90.4, -3818, 9]],
+    "poles": [[73, -3796.8, 8], [116, -3833, 7]]
+  }
 }
