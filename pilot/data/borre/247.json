@@ -1,0 +1,29 @@
+{
+  "id": "BORRE-247",
+  "title": "Uthuset ved dammen",
+  "facts": ["Lite uthus med lyst tak bak det hvite huset, mot dammen"],
+  "sources": ["Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"],
+  "missing": ["Farge og vinduer er antatt", "Hva det ble brukt til"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-831.4, -42.5, -0.02, 6.6, 4.6, 2.5, 4.2],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#a8a59c",
+      "isOutbuilding": true,
+      "parts": {
+        "boarded": true
+      },
+      "walls": {
+        "l1": [
+          ["G2", 0.3, 0.05, 1, 1.95],
+          ["F", 0.7, 1, 0.9, 0.8]
+        ],
+        "l-1": [],
+        "g1": [["F", 0.5, 1, 0.8, 0.8]],
+        "g-1": []
+      }
+    }
+  ]
+}
