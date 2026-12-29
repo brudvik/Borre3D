@@ -1,0 +1,78 @@
+{
+  "id": "AASGAARDSTRAND-069",
+  "title": "Hvitt hus ved Ra skole",
+  "facts": ["Lite hvitt hus ved siden av skolegården, med ark mot veien"],
+  "sources": [
+    "Flyfoto av Widerøe 20. juni 1951, merket «Rå skole» (032480, 032481, BK-4047)",
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002690)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)"
+  ],
+  "missing": ["Om huset hørte til skolen", "Veggen mot nord"],
+  "basis": "photo",
+  "colours": "Hvitt med mørkerødt tak",
+  "address": "Raveien 345",
+  "property": "4/9",
+  "buildings": [
+    {
+      "box": [-1398.6, -3105.5, 1.6, 10.4, 7.4, 3.5, 6.9],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#6f403c",
+      "base": 83.4,
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[-1.4, -0.4, "brick"]],
+        "raised": [{"from": -2.3, "to": 3, "eave": 5}],
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": -3.8,
+            "to": -1.4,
+            "out": 1.6,
+            "high": 3,
+            "low": 2.5,
+            "roof": "lean",
+            "wall": "white",
+            "open": true,
+            "floor": 0.6
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.2, 1.4, 1, 1.3],
+          ["T", 0.5, 1.4, 1, 1.3],
+          ["T", 0.8, 1.4, 1, 1.3],
+          ["T", 0.45, 3.7, 1.1, 1.1]
+        ],
+        "l-1": [["D", 0.25, 0.6], ["T", 0.55, 1.4, 1.1, 1.3], ["T", 0.85, 1.4, 1.1, 1.3]],
+        "g-1": [["G", 0.66, 1.4, 1.5, 1.2], ["G", 0.5, 4, 1.3, 1.2]],
+        "g1": [["T", 0.3, 1.4, 1, 1.3], ["T", 0.5, 4, 1, 1.2]]
+      }
+    },
+    {
+      "box": [-1414.6, -3107.8, 0.05, 3.2, 2.4, 2, 2.7],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#8d8a84",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "l1": [["D", 0.6, 0.05]] }
+    },
+    {
+      "box": [-1414.2, -3112, 0.05, 2.2, 2.2, 2.2, 2.8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#8d8a84",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "l1": [["D", 0.5, 0.05]] }
+    }
+  ],
+  "garden": {
+    "fences": [[[[-1389, -3113.5], [-1400, -3114.3], [-1417, -3114.8]], "rail", 1]],
+    "hedges": [[[[-1390, -3097], [-1389.6, -3111]], 1.3, 1]],
+    "trees": [["fruit", -1407, -3099, 3.5], ["fruit", -1410, -3103, 3.5]]
+  }
+}
