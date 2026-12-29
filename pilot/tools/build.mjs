@@ -57,6 +57,8 @@ const GROUND = [
   'west3',
   'west4',
   'west5',
+  'west6',
+  'west7',
   'north1',
   'north2',
   'north3',

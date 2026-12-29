@@ -1591,6 +1591,33 @@
       "boxes": [
         {"box": [-1237, -1531.5, 1.45, 6.4, 4.4, null, 3.1]}
       ]
+    },
+    {
+      "name": "tonsaasen",
+      "title": "Tonsåsen",
+      "facts": [
+        "Her bodde Solveig og Einar Hansen i 1960. I adresseboka fra 1962/63 står han som kvartermester på Tonsåsen. I 1963 solgte de huset til en familie som flyttet inn samme år. I dag er adressen Sandeveien 58.",
+        "Gavlen mot sør, verandaen, arkene, pipene og flaggstanga er tegnet etter et privat bilde fra 1960-årene. Plass og størrelse er målt i flyfotoet fra 1964. Bildene er i gråtoner, så fargene er antatt.",
+        "Et skråfoto fra 1956 viser huset fra øst, med arken midt på. Huset var kortere da, så delen mot sør ser ut til å være bygd på senere."
+      ],
+      "sources": [
+        "Innsendt bilde og opplysninger, desember 2026",
+        "Adressebok for Vestfold fylke og Drammen 1960/61, s. 543, Nasjonalbiblioteket",
+        "Adressebok for Vestfold fylke og Drammen 1962/63, s. 527, Nasjonalbiblioteket",
+        "Widerøe 103125 (3. september 1956), Nasjonalbiblioteket",
+        "Flyfoto 18. mai 1964, Norge i bilder"
+      ],
+      "missing": [
+        "Fargene på veggene, taket og rundt vinduene",
+        "Når huset ble bygd, og når det ble bygd på mot sør",
+        "Bilder fra nord og vest",
+        "Hva uthuset ble brukt til"
+      ],
+      "basis": "drawn",
+      "boxes": [
+        {"box": [-1207.9, -122.8, -1.45, 13.4, 6.6, null, 6.2]},
+        {"box": [-1212.4, -112.9, 0.13, 9.6, 4.4, null, 3.7]}
+      ]
     }
   ]
 }

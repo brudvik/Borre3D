@@ -18,6 +18,7 @@ import { buildHortenStation } from './horten-station.js';
 import { buildSandeveienFarm } from './sandeveien-farm.js';
 import { buildSkoppumStation } from './skoppum-station.js';
 import { buildStation } from './station.js';
+import { buildTonsaasen } from './tonsaasen.js';
 import { buildTownHall } from './town-hall.js';
 import { buildVadlatun } from './vadlatun.js';
 import { addBarn, buildVassbann } from './vassbann.js';
@@ -82,4 +83,5 @@ export async function buildLandmarks() {
   buildFjugstad();
   buildFjugstadBarn();
   buildAdalstjernet();
+  buildTonsaasen();
 }

@@ -196,10 +196,19 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
   who lived there from 1981. So are the red storehouse, the white summer house, the wing with the stairs, the cellar
   way with two hatches, and the level yard with room for a car between the ramp and the main house. The other windows
   are assumed.
+- Tonsåsen (Sandeveien 58 today): the south gable, the veranda and the flagpole follow a private photo sent in in
+  December 2026, which **must not be published** without a yes. The east side follows Widerøe 103125 (3 September 1956,
+  National Library). The house was shorter then, so its southern part seems to be from between 1956 and 1963. Places and
+  sizes are measured in the photo of 18 May 1964 at 0.17 m per pixel. The owners are from the sender and the address
+  book of 1962/63, p. 527. Colours are assumed.
+- The ground at Glenne and Tonsåsen: roads, gardens and fields are traced in the same photo of 1964. Glenne skole was
+  being built then. Widerøe 103125 shows woods there in 1956, so the trees are put back and the level ground is taken
+  away (`woods1960` in `config/landscape.json` and `modernGround` in `config/west.json`). The path from Tonsåsen down to
+  the avenue is assumed.
 - Houses outside the detailed areas come from today's map, and are kept if the photo of 1964 shows them. In December
   2026 the photo was also read square by square for houses that were missing. The extract of today's map ends 1.7 km
   west of the church, so nearly all houses at Skoppum were missing, and so were houses that have been torn down since.
-  487 houses and sheds were put in, and 61 were taken out: some stood in the woods of 1964, and some had a wrong
+  484 houses and sheds were put in, and 61 were taken out: some stood in the woods of 1964, and some had a wrong
   outline. Both lists are in `pipeline/config/houses-1964.json`. Outlines are measured in the photo or taken from
   OpenStreetMap (ODbL). Fourteen were moved up to four metres, because the roads of the model do not lie exactly as in
   the photo. Heights, windows and colours are assumed. Houses built between 1960 and 1964 cannot be told apart, except

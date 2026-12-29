@@ -6,13 +6,15 @@ Each channel holds its own information:
 * green: asphalt, as the distance to the edge
 * blue: 1 in wheel tracks, 0 in the strip between them, otherwise .3; at the crossroads it is the cobbles
 """
+import hashlib
+
 import cv2
 import numpy as np
 
 from .area import SCALE, X_MIN, Y_MAX
 from .files import read_config
 from .houses import clear_houses
-from .paths import DATA
+from .paths import DATA, WORK
 from .raster import NEAR, Canvas, blur
 from .roads import ASPHALT, GRAVEL, near_roads, squares_mask
 
@@ -83,11 +85,23 @@ def _comes_near(road, area, margin=12):
 
 def tile_road_channels(roads, west, south, east, north, scale=2, finer=3):
     """The channels of a tile without houses. They are drawn finer than they are saved, so that no steps show."""
-    canvas = Canvas(west, north, scale * finer, (east - west) * scale * finer, (north - south) * scale * finer)
     here = [road for road in roads if _comes_near(road, (west, south, east, north))]
+    # Drawing takes seconds for each tile, and most tiles are the same as last time. This number stands for the drawing
+    # code: raise it when road_channels, or what it calls, is changed.
+    version = 1
+    key = hashlib.sha256(repr((version, here, west, south, east, north, scale, finer)).encode()).hexdigest()[:20]
+    kept = WORK / "road-tiles" / f"{west:g}_{south:g}_{east:g}_{north:g}.npz"
+    if kept.exists():
+        with np.load(kept) as saved:
+            if str(saved["key"]) == key:
+                return saved["channels"]
+    canvas = Canvas(west, north, scale * finer, (east - west) * scale * finer, (north - south) * scale * finer)
     channels = road_channels(here, np.zeros(canvas.shape, "f4"), canvas, houses=False)
     size = (east - west) * scale, (north - south) * scale
-    return cv2.resize(channels.astype("f4"), size, interpolation=cv2.INTER_AREA)
+    channels = cv2.resize(channels.astype("f4"), size, interpolation=cv2.INTER_AREA)
+    kept.parent.mkdir(exist_ok=True)
+    np.savez_compressed(kept, key=key, channels=channels)
+    return channels
 
 
 def write_road_mask(path, channels):

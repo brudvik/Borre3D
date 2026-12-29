@@ -1,4 +1,6 @@
-"""The road and the railway from Kirkebakken to Skoppum station: terrain, ground, road edges and trees.
+"""The road and the railway from Kirkebakken to Skoppum station, and the farms at Glenne and Tonsåsen.
+
+Terrain, ground, road edges and trees.
 
 Part of the step ``landscape``. The lines in config/west.json were traced in the aerial photo of 1964.
 """
@@ -21,7 +23,7 @@ from .west_terrain import dense, west_ground, west_height
 
 SPACING = 2  # metres in the ordinary tiles
 FINE, FINE_HALF = .5, 26  # the small tiles at the bridges
-MAX_TREES = 3900
+MAX_TREES = 6600
 FOREST_FLOOR = 99, 122.5, 141  # Lab, as in Borreparken
 
 
@@ -119,7 +121,8 @@ def _find_trees(config, mosaic, woods, water, rng):
     for pond in config["ponds"]:
         keep &= ~_in_polygon(pond["outline"], x, y, 1.5)
     x, y, in_woods, darkness = [values[keep] for values in (x, y, in_woods, darkness)]
-    to_road, _ = cKDTree(dense(config["road"] + config["stationRoad"])[0]).query(np.c_[x, y])
+    ways = [config["road"] + config["stationRoad"], *(line for line, _ in config["sideRoads"])]
+    to_road, _ = cKDTree(np.vstack([dense(line)[0] for line in ways])).query(np.c_[x, y])
     order = np.argsort(to_road + rng.random(len(x)) * 40 - 60 * ~in_woods)[:MAX_TREES]
     today = np.max([surface_height(x + dx, y + dy) for dx in (-3, 0, 3) for dy in (-3, 0, 3)], axis=0)
     today -= west_height(x, y)

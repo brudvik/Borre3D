@@ -1,7 +1,7 @@
 """The ground from Kirkebakken to Skoppum around 1960: today's laser heights, put back to how they were.
 
-The new main road, its noise barrier and its cutting are taken away. The old road and the railway get even
-levels again, and the three bridges get their openings.
+The new main road, its noise barrier and its cutting are taken away, and so is the level ground of
+Glenne skole. The old road and the railway get even levels again, and the three bridges get their openings.
 """
 from functools import lru_cache
 
@@ -14,7 +14,7 @@ from .raster import Canvas, blur, smooth_line
 from .terrain import wide_height
 from .terrain_lattice import dig_ponds
 
-AREA = Canvas(west=-2790, north=1530, scale=1, width=2350, height=1710)
+AREA = Canvas(west=-2790, north=1530, scale=1, width=2350, height=2160)
 RAIL_HALF_WIDTH = 3.2  # metres from the middle of the track to the edge of the embankment
 SLOPE = .62  # of embankments and cuttings
 REACH = 14  # metres outside the edge where the ground may be changed

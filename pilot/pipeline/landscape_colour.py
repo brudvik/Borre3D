@@ -7,7 +7,7 @@ import numpy as np
 
 from . import north_fields
 from .area import X_MIN, Y_MAX
-from .files import read_image
+from .files import read_config, read_image
 from .landscape_mosaic import LANDSCAPE, PIXEL
 from .paths import WORK
 from .raster import blur
@@ -142,6 +142,15 @@ def crop_transform(west, north, metres_per_pixel):
                      [0, scale, (north - LANDSCAPE.north) / metres_per_pixel]], "f4")
 
 
+def _lay_lawns(colours):
+    """Grass in the gardens where a photo from the ground shows a lawn, but the grey aerial photo looks bare."""
+    for outline in read_config("landscape")["lawns"]:
+        weight = blur(LANDSCAPE.polygon(outline), .7)[..., None]
+        lawn = np.array([118, 116.5, 146], "f4") + (colours - 118) * np.array([.3, 0, 0], "f4")
+        colours = colours * (1 - weight) + lawn * weight
+    return colours
+
+
 def colour_landscape(image, woods):
     """Return the coloured landscape (Lab, float) and the roads that were found."""
     rng = np.random.default_rng(3)
@@ -149,4 +158,4 @@ def colour_landscape(image, woods):
     fields, details, roads = _field_colours(image, woods, rng)
     colours = fields * (1 - wood_weight) + _wood_colours(image, rng) * wood_weight
     _match_near_ground(colours, woods, wood_weight)
-    return _apply_1960_fields(colours, details, wood_weight, rng), roads
+    return _lay_lawns(_apply_1960_fields(colours, details, wood_weight, rng)), roads

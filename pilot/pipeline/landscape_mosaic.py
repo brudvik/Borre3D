@@ -80,4 +80,7 @@ def find_woods(image, lake):
     cv2.fillPoly(water, [outline.astype(int)], 1)
     _, labels, stats, _ = cv2.connectedComponentsWithStats((density > .5).astype(np.uint8))
     large = np.nonzero(stats[:, 4] > 1400)[0][1:]  # the first label is the background
-    return np.isin(labels, large) & ~(water > 0), water > 0
+    woods = np.isin(labels, large)
+    for outline in read_config("landscape")["woods1960"]:  # felled for Glenne skole before the photo was taken
+        woods |= LANDSCAPE.polygon(outline) > .5
+    return woods & ~(water > 0), water > 0
