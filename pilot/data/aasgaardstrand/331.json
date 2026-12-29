@@ -1,0 +1,111 @@
+{
+  "id": "AASGAARDSTRAND-331",
+  "title": "Gården ved Damgata",
+  "facts": [
+    "Gård med hovedhus med glassveranda, rød låve og flere uthus rundt tunet",
+    "Damgata gjør en egen sving inn til gården",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963. Fra 1963 ser vi bare låvegavlen over trærne"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115465, 115452)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord", "Fargen på hovedhuset er antatt"],
+  "basis": "photo",
+  "colours": "Antatt hvitt hovedhus. Rød låve med mørkt tegltak",
+  "address": "Damgata 30B",
+  "property": "2/837",
+  "buildings": [
+    {
+      "box": [-178.2, -3154.8, 0.57, 13, 9.4, 3.6, 6.8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#7d5a52",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [[-2, 0, "brick"], [2.4, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -3,
+            "to": 3,
+            "out": 1.8,
+            "high": 2.9,
+            "low": 2.5,
+            "roof": "lean",
+            "wall": "white",
+            "roofColour": "#d9d6cc",
+            "features": [["T", 0.2, 0.9, 1.1, 1.4], ["T", 0.8, 0.9, 1.1, 1.4], ["D", 0.5, 0.1]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["T", 0.1, 1, 1.1, 1.5], ["T", 0.9, 1, 1.1, 1.5]],
+        "g1": [["T", 0.3, 1, 1.1, 1.5], ["T", 0.7, 1, 1.1, 1.5], ["T", 0.5, 4.2, 1.1, 1.3]],
+        "g-1": [["T", 0.3, 1, 1.1, 1.5], ["T", 0.7, 1, 1.1, 1.5], ["T", 0.5, 4.2, 1.1, 1.3]],
+        "l-1": [["T", 0.2, 1, 1.1, 1.5], ["T", 0.5, 1, 1.1, 1.5], ["T", 0.8, 1, 1.1, 1.5]]
+      }
+    },
+    {
+      "box": [-189.3, -3131.6, 0.6, 18, 13, 4.8, 9.4],
+      "shape": "gable",
+      "wall": "#8f3035",
+      "roof": "#8a6a5c",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.8, "chimneys": [] },
+      "walls": {
+        "g1": [["X", 0.5, 4.8, 1.6, 1.8, "#6d2429"], ["F", 0.25, 1.2, 1, 1], ["F", 0.75, 1.2, 1, 1]],
+        "l1": [["X", 0.3, 0.1, 3.2, 3, "#6d2429"], ["D", 0.6, 0.1], ["F", 0.8, 1.2, 1, 1]],
+        "l-1": [["X", 0.5, 0.1, 3.2, 3.2, "#6d2429"]]
+      }
+    },
+    {
+      "box": [-160, -3123.8, 0.62, 9.6, 5.6, 2.6, 4.2],
+      "shape": "gable",
+      "wall": "#8f3035",
+      "roof": "#b9b7b0",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.3 },
+      "walls": { "l1": [["L", 0.3, 0.05, 2.2, 2, "#6d2429"], ["D", 0.7, 0.05]] }
+    },
+    {
+      "box": [-167.8, -3133.6, 0.62, 6.2, 5.8, 2.6, 4.4],
+      "shape": "gable",
+      "wall": "#8f3035",
+      "roof": "#b9b7b0",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.3 },
+      "walls": { "l1": [["D", 0.5, 0.05]] }
+    },
+    {
+      "box": [-212.2, -3143, -0.5, 4.6, 3.6, 2.1, 3],
+      "shape": "gable",
+      "wall": "#8d8378",
+      "roof": "#b9b7b0",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.2 }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", -163, -3108, 10],
+      ["broadleaf", -157, -3103, 11],
+      ["broadleaf", -155, -3112, 10],
+      ["broadleaf", -155, -3133, 9],
+      ["broadleaf", -150, -3138, 8],
+      ["broadleaf", -198, -3148, 8],
+      ["broadleaf", -205, -3140, 8],
+      ["broadleaf", -190, -3168, 6],
+      ["birch", -166, -3143, 12],
+      ["birch", -161, -3141, 12]
+    ]
+  },
+  "replaces": [[-201.3, -3123.4], [-187.5, -3145.8], [-173.6, -3164.4]]
+}
