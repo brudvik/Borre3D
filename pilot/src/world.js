@@ -12,6 +12,7 @@ import { obstacles, sharedDummy } from './core/meshes.js';
 import { state } from './core/state.js';
 import { buildCrossroadsFacades } from './crossroads/crossroads.js';
 import { buildGeneralStore } from './crossroads/general-store.js';
+import { buildSelfServiceShop } from './crossroads/self-service-shop.js';
 import { buildBenchesAndSign } from './crossroads/road-furniture.js';
 import { bakeContactShadows } from './ground/contact-shadows.js';
 import { buildGround, growGrass, loadGround } from './ground/build-ground.js';
@@ -81,6 +82,7 @@ export async function buildWorld() {
 
   flushSharedTiles();
   buildGeneralStore();
+  buildSelfServiceShop();
   buildCrossroadsFacades();
   await announceStep('Bygger kirken …', 0.07);
   buildChurch(churchGlassMap);

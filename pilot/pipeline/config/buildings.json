@@ -1,5 +1,6 @@
 {
   "duplicates": ["brunt", "hvitgaard_b"],
+  "demolished": ["bod1", "bod2"],
   "moved": {
     "blodbok": {"at": [-273, 66]},
     "gult_uthus": {"at": [-242.5, 65]},

@@ -4,8 +4,6 @@
     "plinth": 0.55,
     "chimneys": [[-4.7, 0, "dark"], [2.2, 0, "dark"]]
   },
-  "bod1": {"wallColour": "#5a3a33"},
-  "bod2": {"wallColour": "#613a34"},
   "uthus1": {"chimneys": []},
   "graatt": {"chimneys": []},
   "toetasjes": {"chimneys": []},

@@ -1,6 +1,6 @@
 # Sources in Gjengangeren, 1959 to 1961
 
-What the local newspaper Gjengangeren says about Borre around 1960. The newspaper is in the National Library of Norway
+What the local newspaper Gjengangeren says about Borre in these years. The newspaper is in the National Library of Norway
 (nb.no) and open to all, but under the licence CC BY-NC-ND. The facts are used here. The pictures were only looked at,
 and none of them is in the project.
 
@@ -22,13 +22,16 @@ and none of them is in the project.
 
 ## Later than the model
 
-These things came after 1960, and are left out on purpose:
+These things came after May 1964, and are left out on purpose ([the period](PERIOD.md)):
 
-- The new shop of the merchant Amundsen, 162 square metres. The building committee approved it in May 1961 (Tønsbergs
-  Blad, 6 May 1961, p. 5). It is not in the colour photo from 1960, but it is in the aerial photo of 18 May 1964.
-  Borreminne 2020 gives the year 1960.
-- The lawns and the path of flagstones by the road at the town hall (4 March 1961, p. 3).
 - The wing, the outer boards and the new windows of Templarheimen, from 1977 to 1979 (Tønsbergs Blad, 23 March 1979).
 - The petrol station and the café at Kirkebakken, from 1970.
+
+## The new shop of the merchant Amundsen
+
+The building committee approved 162 square metres in May 1961 (Tønsbergs Blad, 6 May 1961, p. 5). The shop is not in the
+colour photo from 1960, but it is in the aerial photo of 18 May 1964, where the roof measures 9 × 18 metres. Borreminne
+2020 gives the year 1960. The front is drawn after the picture in Tønsbergs Blad of 2 March 1992, when the
+shop had closed.
 
 The petrol pump in front of Amundsen's shop is known from two older photos. It is gone in the colour photo from 1960.

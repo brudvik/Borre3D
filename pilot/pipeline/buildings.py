@@ -99,9 +99,10 @@ def run():
     """Write work/houses.json (all houses), work/special-houses.json and data/buildings.json."""
     config = read_config("buildings")
     crops = read_config("photo-measurements")["crops"]
-    moves, duplicates = config["moved"], config["duplicates"]
+    # Houses in the photos from 1960 that were gone by May 1964 are left out, too. They keep their numbers.
+    moves, left_out = config["moved"], config["duplicates"] + config["demolished"]
     photo_houses = [house for house in read_json(INPUTS / "photo-houses.json")
-                    if house["name"] not in duplicates]
+                    if house["name"] not in left_out]
     map_houses = [map_house(house) for house in config["mapBuildings"]]
     special = [special_house(house) for house in config["specialBuildings"]]
     moved = [move_house(house, moves) for house in photo_houses]

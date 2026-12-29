@@ -109,41 +109,27 @@ export function buildGeneralStore() {
   }
   box(0.08, 0.12, 2.1, trim, X - dy + 0.05, 2.68, centreZ);
   const lp = addPart(new THREE.SphereGeometry(0.14, 12, 8), paint('#f7f5ea'), X - dy + 0.1, 2.5, centreZ);
-  // the extension to the north: width from the picture, length assumed
+  // what the new shop left of the extension to the north: width from the picture, length from the photo of 1964
   const w = 2.35,
-    l = 5.5,
+    l = 5.3,
+    start = -4.45,
     z1 = -width / 2 - w,
     h1 = 2.75,
     h0 = eaves - 0.12;
-  face(X, [
-    [z1, 0],
-    [-width / 2, 0],
-    [-width / 2, h0],
-    [z1, h1],
-  ]);
-  box(l, h1, 0.08, wallMat, X + l / 2, 0, z1);
-  box(0.08, h1, w, wallMat, X + l, 0, -width / 2 - w / 2);
+  box(l, h1, 0.08, wallMat, start + l / 2, 0, z1);
+  box(0.08, h1, w, wallMat, start + l, 0, -width / 2 - w / 2);
   const sk = Math.atan2(h0 - h1, w),
     roofMat = addPart(
-      new THREE.BoxGeometry(l + 0.5, 0.1, Math.hypot(w, h0 - h1) + 0.45),
+      new THREE.BoxGeometry(l + 0.25, 0.1, Math.hypot(w, h0 - h1) + 0.45),
       paint('#9c5f4c', { kind: 3 }),
-      X + l / 2 - 0.1,
+      start + l / 2 + 0.12,
       (h0 + h1) / 2 + 0.02,
       -width / 2 - w / 2 - 0.15,
     );
   roofMat.rotation.x = -sk;
-  const vs = addPart(
-    new THREE.BoxGeometry(0.05, 0.2, Math.hypot(w, h0 - h1) + 0.45),
-    trim,
-    X - 0.37,
-    (h0 + h1) / 2,
-    -width / 2 - w / 2 - 0.15,
-  );
-  vs.rotation.x = -sk;
-  addWindow(z1 + 0.6, z1 + 1.5, 1.25, 2.35);
   const cos = Math.cos(angle),
     sin = Math.sin(angle),
     H = (a, b, p, q) => obstacles.push([x + cos * a - sin * b, y + sin * a + cos * b, angle, p, q]);
   H(X - dy / 2, -centreZ, dy / 2 + 0.25, 1.3);
-  H(X + l / 2, width / 2 + w / 2, l / 2 + 0.3, w / 2 + 0.3);
+  H(start + l / 2, width / 2 + w / 2, l / 2 + 0.3, w / 2 + 0.3);
 }
