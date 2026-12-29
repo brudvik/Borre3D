@@ -1,7 +1,10 @@
 {
   "id": "AASGAARDSTRAND-263",
-  "title": "Tømmerhytta på Bakkeåsen",
-  "facts": ["Mørkebrun hytte alene på toppen av åsen, omgitt av einer, kratt og småtrær", "I 1963 er den malt lysegul"],
+  "title": "Hytta på Bakkeåsen",
+  "facts": [
+    "Lysegul hytte alene på toppen av åsen, med tak som svinger ut over langveggene, omgitt av einer og kratt",
+    "På bildene fra 1960 er den mørkebrun"
+  ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002696, 002698)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115477)",
@@ -10,48 +13,60 @@
   ],
   "missing": ["Veggene mot vest og nord"],
   "basis": "photo",
-  "colours": "Mørkebrun (lysegul fra 1963)",
+  "colours": "Lysegul med hvite lister og rosabrunt tak",
   "address": "Toldergata 25",
   "property": "119/118",
   "buildings": [
     {
-      "box": [113, -4019.6, -0.1, 9, 7, 2.7, 4.6],
+      "box": [113, -4019.6, -0.1, 9, 5.2, 2.9, 4.8],
       "shape": "gable",
-      "wall": "#3f2621",
-      "roof": "#6f544b",
+      "wall": "#d2c288",
+      "roof": "#87655f",
       "parts": {
         "plinth": 0.9,
-        "plinthColour": "#6d6963",
-        "trim": "#3f2621",
-        "chimneys": [[-2, 0, "dark"]],
+        "plinthColour": "#c9ba84",
+        "trim": "#f0ede2",
+        "chimneys": [[-2, 0, "brick"]],
         "annexes": [
           {
-            "face": "g",
-            "from": -2.4,
-            "to": 2.4,
+            "face": "l",
+            "from": -4.5,
+            "to": 4.5,
             "out": 1.4,
-            "high": 0.3,
-            "low": 0.2,
-            "roof": "deck",
-            "wall": "#3f2621"
+            "high": 2.85,
+            "low": 2.5,
+            "roof": "lean",
+            "wall": "#d2c288",
+            "roofColour": "#87655f",
+            "back": true,
+            "features": [["F", 0.3, 1, 1, 0.9], ["F", 0.7, 1, 1, 0.9]]
+          },
+          {
+            "face": "l",
+            "from": -4.5,
+            "to": 4.5,
+            "out": 1.4,
+            "high": 2.85,
+            "low": 2.5,
+            "roof": "lean",
+            "wall": "#d2c288",
+            "roofColour": "#87655f",
+            "back": false,
+            "features": [["F", 0.3, 1, 1, 0.9], ["F", 0.7, 1, 1, 0.9]]
           }
         ]
       },
-      "walls": {
-        "g1": [["F", 0.4, 1, 1.2, 1], ["D", 0.75, 0.3]],
-        "l1": [["F", 0.3, 1, 1, 0.9], ["F", 0.7, 1, 1, 0.9]],
-        "l-1": [["F", 0.5, 1, 1, 0.9]],
-        "g-1": []
-      }
+      "walls": { "g1": [["F", 0.4, 1, 1.7, 1], ["F", 0.86, 1, 0.9, 0.7]], "l1": [], "l-1": [], "g-1": [["D", 0.5, 0.1]] }
     }
   ],
   "garden": {
     "trees": [
-      ["broadleaf", 121, -4013, 6],
-      ["broadleaf", 124, -4024, 5],
+      ["broadleaf", 121, -4013, 3],
+      ["broadleaf", 125, -4025, 3],
       ["spruce", 106, -4012, 7],
       ["spruce", 103, -4028, 8],
-      ["broadleaf", 109, -4031, 5]
+      ["broadleaf", 109, -4031, 4],
+      ["broadleaf", 122, -4020, 1.8]
     ]
   },
   "replaces": [
