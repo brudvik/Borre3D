@@ -1,0 +1,31 @@
+{
+  "id": "AASGAARDSTRAND-332",
+  "title": "Hus med lyst tak ved fjorden",
+  "facts": ["Loddbildet fra 1960 viser takets form og plass. Tomta går helt ned til steinstranda"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Farger, vinduer og høyder er antatt"],
+  "basis": "map",
+  "colours": "Antatt hvitt. Taket er lyst på flybildet",
+  "address": "Edvard Munchs gate 47",
+  "property": "2/461",
+  "buildings": [
+    {
+      "box": [269.1, -2993.2, -1.52, 11, 9.6, 3.2, 6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#b5aca0",
+      "parts": { "plinth": 0.8, "chimneys": [[0, 0, "brick"]] },
+      "walls": {
+        "l-1": [["G", 0.3, 0.9, 2, 1.4], ["F", 0.7, 1, 1.1, 1.2]],
+        "g1": [["F", 0.3, 1, 1.1, 1.2], ["F", 0.7, 1, 1.1, 1.2], ["F", 0.5, 4, 1.1, 1.2]],
+        "g-1": [["F", 0.3, 1, 1.1, 1.2], ["F", 0.7, 1, 1.1, 1.2]],
+        "l1": [["D", 0.5, 0.2], ["F", 0.2, 1, 1.1, 1.2], ["F", 0.8, 1, 1.1, 1.2]]
+      }
+    }
+  ],
+  "garden": { "trees": [["broadleaf", 280, -2982, 6], ["broadleaf", 282, -3000, 5], ["broadleaf", 276, -3006, 5]] }
+}
