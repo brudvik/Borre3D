@@ -1,0 +1,31 @@
+{
+  "id": "AASGAARDSTRAND-059",
+  "title": "Hvitt hus ved krysset",
+  "facts": ["Hvitt hus med mørkt tegltak og gavl mot krysset"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002655, 002668)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115474)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggen mot gata"],
+  "basis": "photo",
+  "address": "Toldergata 3",
+  "property": "112/9",
+  "buildings": [
+    {
+      "box": [244.3, -3779.7, -0.28, 10.4, 8.2, 3, 6.2],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#5d4e4d",
+      "isOld": true,
+      "base": 26.2,
+      "parts": { "plinth": 0.4, "chimneys": [[1.5, 0.2, "brick"]] },
+      "walls": {
+        "g1": [["T", 0.5, 3.5, 0.9, 0.9], ["T", 0.3, 1.1, 1, 1.3], ["T", 0.7, 1.1, 1, 1.3]],
+        "l1": [["T", 0.25, 1.1, 1, 1.3], ["T", 0.7, 1.1, 1, 1.3]],
+        "l-1": [["T", 0.2, 1.1, 1, 1.3], ["T", 0.8, 1.1, 1, 1.3], ["D", 0.5, 0.4]]
+      }
+    }
+  ]
+}

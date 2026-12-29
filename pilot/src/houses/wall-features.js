@@ -50,7 +50,7 @@ export function addFeature(house, face, side, [k, u, Y, W, H, f]) {
     else if (k == 'Y') {
       p(0, Y + H * 0.62, W, 0.05);
       for (const q of [-1, 1]) {
-        const m = paint('#8e9990');
+        const m = paint(f ?? '#8e9990');
         part(0.4, H + 0.1, 0.05, m, q * (W / 2 + 0.36), Y - 0.05, 0.04);
         for (let i = 1; i < 7; i++)
           part(0.32, 0.025, 0.02, frameMat, q * (W / 2 + 0.36), Y + (i * H) / 7, 0.07);
@@ -60,6 +60,19 @@ export function addFeature(house, face, side, [k, u, Y, W, H, f]) {
       p(W / 6 + 0.04, Y, 0.08, H);
     } else if (k == 'k') p(0, Y, 0.05, H);
     if (k != 'K') part(W + 0.34, 0.05, 0.17, frameMat, 0, Y - br - 0.03, 0.08);
+  } else if (k == 'N') {
+    // a window with a pointed arch: the arch is built of strips that get narrower
+    const spring = Y + H - 0.866 * W,
+      strip = 0.0866 * W;
+    part(W + 0.2, spring - Y + 0.1, 0.05, frameMat, 0, Y - 0.1, 0.03);
+    part(W, spring - Y, 0.05, windowMaterial(), 0, Y, 0.05);
+    for (let i = 0; i < 10; i++) {
+      const narrow = 2 * Math.sqrt(W * W - (i * strip) ** 2) - W;
+      part(narrow + 0.2, strip + 0.1, 0.05, frameMat, 0, spring + i * strip, 0.03);
+      part(narrow - 0.06, strip, 0.05, windowMaterial(), 0, spring + i * strip, 0.05);
+    }
+    part(0.07, H - 0.1, 0.05, frameMat, 0, Y, 0.062);
+    for (const at of [0.3, 0.6]) part(W, 0.05, 0.05, frameMat, 0, Y + H * at, 0.062);
   } else if (k == 'D') {
     W = W || 0.95;
     H = H || 2.05;
@@ -131,7 +144,7 @@ export function addFeature(house, face, side, [k, u, Y, W, H, f]) {
   } else if (k == 'L' || k == 'G2') {
     W = W || 2.2;
     H = H || 2.4;
-    const c = k == 'L' ? paint('#e9e6db', { kind: 1 }) : paint(doorColours[hash % 5], { kind: 1 });
+    const c = k == 'L' ? paint(f ?? '#e9e6db', { kind: 1 }) : paint(doorColours[hash % 5], { kind: 1 });
     part(W + 0.2, H + 0.1, 0.05, trim, 0, Y, 0.025);
     part(W, H, 0.05, c, 0, Y, 0.05);
     if (W > 1.3) part(0.04, H, 0.03, darkMat, 0, Y, 0.07);

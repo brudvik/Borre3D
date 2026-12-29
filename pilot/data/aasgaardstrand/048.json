@@ -1,0 +1,64 @@
+{
+  "id": "AASGAARDSTRAND-048",
+  "title": "Hvitt hus med lyst tak",
+  "facts": ["Hvitt sveitserhus med lyst tak og et sidebygg mot brannstasjonen"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (H-007, 002668)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115595)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggen mot gata"],
+  "basis": "photo",
+  "address": "Grev Wedels gate 4",
+  "property": "114/34",
+  "buildings": [
+    {
+      "box": [231, -3719.5, -0.25, 14, 8.2, 3.2, 7],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#b4b2a8",
+      "isOld": true,
+      "base": 28,
+      "parts": {
+        "plinth": 0.4,
+        "chimneys": [[1.5, 0.2, "brick"]],
+        "wings": [
+          {
+            "from": -2.4,
+            "to": 2.2,
+            "out": 0.8,
+            "eave": 4,
+            "ridge": 6.4,
+            "features": [["T", 0.5, 3.9, 1.1, 1.1], ["T", 0.25, 1.1, 0.9, 1.2], ["T", 0.75, 1.1, 0.9, 1.2]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["T", 0.12, 1.1, 0.9, 1.3], ["T", 0.88, 1.1, 0.9, 1.3]],
+        "g1": [["T", 0.3, 1.1, 0.9, 1.3], ["T", 0.7, 1.1, 0.9, 1.3], ["T", 0.5, 3.9, 0.9, 1.1]],
+        "l-1": [["T", 0.2, 1.1, 0.9, 1.3], ["T", 0.8, 1.1, 0.9, 1.3], ["D", 0.5, 0.4]]
+      }
+    },
+    {
+      "box": [219.5, -3718.5, -0.27, 8.5, 6.8, 2.6, 4.7],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#64504a",
+      "isOutbuilding": true,
+      "isOld": true,
+      "base": 28.4,
+      "walls": { "g1": [["F", 0.5, 2.6, 0.6, 0.7]] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["spruce", 240, -3727, 9],
+      ["broadleaf", 224, -3731, 6],
+      ["broadleaf", 214, -3735, 6],
+      ["fruit", 231, -3734, 4],
+      ["fruit", 220, -3742, 4],
+      ["fruit", 207, -3742, 4]
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "AASGAARDSTRAND-040",
+  "title": "Uthusene bak Torvet",
+  "facts": ["En klynge uthus med røde tegltak rundt en liten gårdsplass bak forretningsgården på Torvet"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002626, 002667, 002668)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115595)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Hva hvert av uthusene ble brukt til"],
+  "basis": "photo",
+  "address": "Torvet 1A",
+  "property": "113/5",
+  "buildings": [
+    {
+      "box": [280, -3691.3, 1.55, 15.5, 7, 2.6, 5],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#a5674f",
+      "isOutbuilding": true,
+      "isOld": true,
+      "base": 26.2,
+      "parts": { "plinth": 0.2 },
+      "walls": { "l1": [["L", 0.3, 0.1, 2.4, 2.2], ["k", 0.6, 1.3, 0.7, 0.6]] }
+    },
+    {
+      "box": [288.7, -3694.2, 0.27, 11, 6, 2.8, 5.7],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#b07650",
+      "isOutbuilding": true,
+      "isOld": true,
+      "base": 26,
+      "parts": { "plinth": 0.2 },
+      "walls": { "l1": [["L", 0.7, 0.1, 2.4, 2.3]] }
+    },
+    {
+      "box": [291, -3687.6, -1.3, 8, 7, 2.3, 4.9],
+      "shape": "gable",
+      "wall": "#5f534b",
+      "roof": "#a5674f",
+      "isOutbuilding": true,
+      "isOld": true,
+      "base": 26,
+      "parts": { "boarded": true }
+    },
+    {
+      "box": [301.4, -3689.9, 0.27, 10.1, 4.7, 2.2, 4],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#96594a",
+      "isOutbuilding": true,
+      "isOld": true,
+      "base": 24.8,
+      "parts": { "plinth": 0.2, "chimneys": [[1, 0, "white"]] },
+      "walls": { "l1": [["D", 0.6, 0.1], ["k", 0.3, 1, 0.7, 0.7]] }
+    }
+  ],
+  "garden": {
+    "fences": [[[[284.8, -3648.5], [282.3, -3666.5], [275.3, -3681]], "boards", 1.6]],
+    "trees": [
+      ["broadleaf", 285, -3676, 4],
+      ["fruit", 292, -3673, 4],
+      ["fruit", 299, -3668, 4],
+      ["fruit", 302, -3677, 4.5]
+    ]
+  }
+}

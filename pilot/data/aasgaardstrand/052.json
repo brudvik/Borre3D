@@ -1,0 +1,70 @@
+{
+  "id": "AASGAARDSTRAND-052",
+  "title": "Høy hvit villa i Toldergata",
+  "facts": ["Høy hvit villa med gavl mot øst, og et lite hvitt uthus i hagen"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002694, H-007)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115458A, 115474)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggen mot nord"],
+  "basis": "photo",
+  "address": "Toldergata 6",
+  "property": "112/6",
+  "buildings": [
+    {
+      "box": [165.9, -3754.3, -0.05, 10.6, 8.4, 6, 8.7],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#7b4d43",
+      "isOld": true,
+      "base": 33,
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [[-1, 0.2, "brick"]],
+        "wings": [
+          {
+            "from": -4.8,
+            "to": -0.2,
+            "out": 1.7,
+            "eave": 6,
+            "ridge": 8.1,
+            "features": [["T", 0.5, 4.3, 1.2, 1], ["T", 0.5, 1.8, 1.2, 1.1]]
+          }
+        ]
+      },
+      "walls": {
+        "g1": [
+          ["T", 0.18, 4.3, 1.2, 1],
+          ["T", 0.75, 4.3, 1.2, 1],
+          ["k", 0.58, 4.4, 0.5, 0.8],
+          ["k", 0.5, 7, 0.4, 0.5],
+          ["T", 0.18, 1.8, 1.2, 1.1],
+          ["T", 0.75, 1.8, 1.2, 1.1]
+        ],
+        "l-1": [
+          ["T", 0.25, 1.8, 1.1, 1.2],
+          ["T", 0.7, 1.8, 1.1, 1.2],
+          ["T", 0.25, 4.3, 1.1, 1],
+          ["T", 0.7, 4.3, 1.1, 1]
+        ],
+        "l1": [["T", 0.75, 1.8, 1.1, 1.1], ["T", 0.75, 4.3, 1.1, 1]]
+      }
+    },
+    {
+      "box": [181, -3747, 0.1, 7, 4.6, 2.8, 5],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#8a4c46",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.4 },
+      "walls": { "g1": [["k", 0.42, 2.4, 0.4, 0.5], ["k", 0.58, 2.4, 0.4, 0.5]] }
+    }
+  ],
+  "garden": {
+    "fences": [[[[155.5, -3765.3], [193.5, -3765.5]], "boards", 1.1]],
+    "flagpoles": [[173.5, -3761.5, 10]],
+    "trees": [["fruit", 172, -3764, 4], ["fruit", 178, -3757, 4], ["fruit", 186, -3755, 4]]
+  }
+}

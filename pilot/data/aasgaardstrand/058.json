@@ -1,0 +1,70 @@
+{
+  "id": "AASGAARDSTRAND-058",
+  "title": "Gulhvitt sveitserhus",
+  "facts": ["Lyst gult hus med sveitserdetaljer i gavlen og en låve i brungult tre"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002694, 002655, H-007)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115474)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggen mot gata"],
+  "basis": "photo",
+  "address": "Toldergata 5",
+  "property": "112/7",
+  "buildings": [
+    {
+      "box": [213.8, -3779, 0.03, 13, 8.9, 3.7, 6.9],
+      "shape": "gable",
+      "wall": "#e6dfb4",
+      "roof": "#665250",
+      "isOld": true,
+      "base": 29.4,
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[-2.5, 0.3, "brick"], [2, 0.3, "brick"]],
+        "annexes": [{"face": "l", "from": -2.2, "to": 0.8, "out": 2, "high": 3, "low": 2.3, "roof": "gable"}]
+      },
+      "walls": {
+        "g1": [
+          ["T", 0.23, 1.3, 1, 1.6],
+          ["T", 0.74, 1.3, 1, 1.6],
+          ["T", 0.48, 4.05, 0.9, 1.4],
+          ["F", 0.23, 4.1, 0.5, 0.9],
+          ["F", 0.74, 4.1, 0.5, 0.9]
+        ],
+        "l1": [["T", 0.16, 1.3, 1, 1.5], ["T", 0.75, 1.3, 1, 1.5], ["T", 0.92, 1.3, 1, 1.5]],
+        "l-1": [["T", 0.2, 1.3, 1, 1.4], ["T", 0.8, 1.3, 1, 1.4], ["D", 0.5, 0.5]],
+        "g-1": [["T", 0.3, 1.3, 1, 1.4], ["T", 0.7, 1.3, 1, 1.4], ["T", 0.5, 4, 0.9, 1.3]]
+      }
+    },
+    {
+      "box": [198.8, -3779, 0, 7.8, 11, 2.8, 5.6],
+      "shape": "gable",
+      "wall": "#a9803f",
+      "roof": "#6f5a57",
+      "isOutbuilding": true,
+      "isOld": true,
+      "base": 30,
+      "parts": { "boarded": true },
+      "walls": { "l-1": [["L", 0.4, 0.1, 2.3, 2.2]] }
+    },
+    {
+      "box": [189.5, -3784, 0, 5, 4, 2.2, 3.3],
+      "shape": "gable",
+      "wall": "#a9803f",
+      "roof": "#6f5a57",
+      "isOutbuilding": true
+    }
+  ],
+  "garden": {
+    "fences": [[[[172.5, -3773.7], [191, -3773.4], [194, -3773.3]], "boards", 1.1]],
+    "flagpoles": [[226, -3784, 10]],
+    "trees": [
+      ["broadleaf", 228, -3779, 6],
+      ["fruit", 180, -3782, 4],
+      ["fruit", 232, -3786, 4],
+      ["fruit", 222, -3792, 4]
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "AASGAARDSTRAND-034",
+  "title": "Havnegata 2",
+  "facts": ["Lavt hvitt hus nesten gjemt bak store trær"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002626)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115472)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og sør"],
+  "basis": "photo",
+  "address": "Havnegata 2",
+  "property": "113/3",
+  "buildings": [
+    {
+      "box": [344.6, -3698.3, -1.4, 12.4, 8.5, 2.7, 5.9],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#85503f",
+      "isOld": true,
+      "base": 19,
+      "parts": {
+        "plinth": 0.3,
+        "chimneys": [[1, 0.3, "brick"]],
+        "annexes": [{"face": "l", "from": 2.5, "to": 5.8, "out": 1.6, "high": 2.6, "low": 2.1, "back": true}]
+      },
+      "walls": {
+        "l-1": [["T", 0.2, 1.15, 1.3, 1.3], ["T", 0.6, 1.15, 1.3, 1.3], ["D", 0.4, 0.3]],
+        "l1": [["T", 0.2, 1.1, 1, 1.2], ["T", 0.5, 1.1, 1, 1.2], ["T", 0.8, 1.1, 1, 1.2]],
+        "g1": [["T", 0.3, 1.1, 1, 1.2], ["T", 0.7, 1.1, 1, 1.2], ["T", 0.5, 3.7, 0.9, 1.1]]
+      }
+    }
+  ],
+  "garden": { "trees": [["broadleaf", 354, -3704.5, 9.5], ["broadleaf", 354, -3694, 6]] }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "AASGAARDSTRAND-028",
+  "title": "Stor hvit gård i Havnegata 3",
+  "facts": [
+    "Hvit toetasjes gård med høy kjeller og en lavere fløy mot nord",
+    "Hagen gikk ned mot Havnegata, med hvitt gjerde rundt og høy flaggstang"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002668, 002627)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115472)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Hvem som eide gården i 1960", "Veggene mot vest"],
+  "basis": "photo",
+  "address": "Havnegata 3",
+  "property": "113/7",
+  "buildings": [
+    {
+      "box": [338.5, -3731.4, -1.55, 12.8, 11.2, 6.7, 10.3],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#80493d",
+      "isOld": true,
+      "base": 19.4,
+      "parts": { "plinth": 1.4, "chimneys": [[2.2, 0.3, "brick"], [-2.6, 0.3, "brick"]] },
+      "walls": {
+        "l-1": [
+          ["T", 0.06, 5.0, 1.1, 1.5],
+          ["T", 0.19, 5.0, 1.1, 1.5],
+          ["T", 0.46, 5.0, 1.1, 1.5],
+          ["T", 0.625, 5.0, 1.1, 1.5],
+          ["T", 0.87, 5.0, 1.1, 1.5],
+          ["T", 0.06, 2.2, 1.1, 1.55],
+          ["T", 0.19, 2.2, 1.1, 1.55],
+          ["T", 0.46, 2.2, 1.1, 1.55],
+          ["T", 0.625, 2.2, 1.1, 1.55],
+          ["O", 0.42, 0.1, 0.9, 1.3],
+          ["W", 0.86, 1.5, 3.6, 2],
+          ["D", 0.87, 1.5]
+        ],
+        "g1": [
+          ["T", 0.2, 2.2, 1.05, 1.5],
+          ["T", 0.5, 2.2, 1.05, 1.5],
+          ["T", 0.8, 2.2, 1.05, 1.5],
+          ["T", 0.2, 5, 1.05, 1.4],
+          ["T", 0.5, 5, 1.05, 1.4],
+          ["T", 0.8, 5, 1.05, 1.4],
+          ["T", 0.5, 7.8, 1, 1]
+        ],
+        "l1": [
+          ["T", 0.15, 2.2, 1.05, 1.5],
+          ["T", 0.4, 2.2, 1.05, 1.5],
+          ["T", 0.65, 2.2, 1.05, 1.5],
+          ["T", 0.88, 2.2, 1.05, 1.5],
+          ["T", 0.15, 5, 1.05, 1.4],
+          ["T", 0.4, 5, 1.05, 1.4],
+          ["T", 0.65, 5, 1.05, 1.4],
+          ["T", 0.88, 5, 1.05, 1.4]
+        ]
+      }
+    },
+    {
+      "box": [339.4, -3719.6, -1.55, 10.2, 8.6, 3.1, 5.9],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#80493d",
+      "isOld": true,
+      "base": 19.6,
+      "parts": { "plinth": 0.3, "chimneys": [[-2, 0.3, "brick"]] },
+      "walls": { "l-1": [["T", 0.3, 0.95, 1.2, 1.2], ["T", 0.55, 0.95, 1.2, 1.2], ["D", 0.8, 0.2]] }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[353, -3725, 12]],
+    "fences": [
+      [
+        [[347, -3711.8], [366, -3711.8], [370, -3717], [370.3, -3729.5], [367.5, -3732.8], [345.5, -3735]],
+        "boards",
+        1.1
+      ]
+    ],
+    "trees": [["broadleaf", 360, -3718, 4], ["fruit", 352, -3716, 3.5], ["fruit", 363, -3727, 3.5]]
+  }
+}

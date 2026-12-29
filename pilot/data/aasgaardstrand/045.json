@@ -1,0 +1,66 @@
+{
+  "id": "AASGAARDSTRAND-045",
+  "title": "Hvit villa på hjørnet av Torvet",
+  "facts": ["Hvit villa med framskutt gavl mot Torvet, i en stor hage med hvit mur rundt"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002668)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115457, 115595)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot nord og vest"],
+  "basis": "photo",
+  "address": "Grev Wedels gate 1A",
+  "property": "114/35",
+  "buildings": [
+    {
+      "box": [252.3, -3704.2, 1.37, 12.2, 8.6, 4.4, 7.7],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#8c5547",
+      "isOld": true,
+      "base": 26.9,
+      "parts": {
+        "plinth": 0.7,
+        "chimneys": [[0, 0.2, "brick"]],
+        "wings": [
+          {
+            "from": -3.6,
+            "to": 3.6,
+            "out": 3.8,
+            "eave": 3.7,
+            "ridge": 6.9,
+            "features": [["T", 0.26, 1.7, 1, 1.4], ["T", 0.72, 1.7, 1, 1.4], ["T", 0.5, 4.2, 0.8, 1.2]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["T", 0.08, 3.8000000000000003, 0.8, 0.6], ["T", 0.92, 3.8000000000000003, 0.8, 0.6]],
+        "g1": [["T", 0.3, 1.7, 1, 1.4], ["T", 0.7, 1.7, 1, 1.4], ["T", 0.5, 4.6, 0.9, 1.2]],
+        "g-1": [["T", 0.3, 1.7, 1, 1.4], ["T", 0.7, 1.7, 1, 1.4], ["T", 0.5, 4.6, 0.9, 1.2]],
+        "l-1": [["T", 0.2, 1.7, 1, 1.4], ["T", 0.5, 1.7, 1, 1.4], ["T", 0.8, 1.7, 1, 1.4]]
+      }
+    },
+    {
+      "box": [255.4, -3693.2, -0.2, 9, 5.4, 2.9, 5.2],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#7e5148",
+      "isOutbuilding": true,
+      "isOld": true,
+      "base": 27.1,
+      "parts": { "plinth": 0.3 },
+      "walls": { "l1": [["L", 0.4, 0.1, 2.2, 2.2]], "g1": [["F", 0.5, 1.2, 0.8, 0.9]] }
+    }
+  ],
+  "garden": {
+    "fences": [[[[263.6, -3678.5], [267.8, -3709.2], [264.8, -3712.4], [226, -3702]], "boards", 1.1]],
+    "trees": [
+      ["broadleaf", 260.5, -3712, 3.5],
+      ["broadleaf", 263, -3699, 6],
+      ["spruce", 246, -3696, 8],
+      ["fruit", 236, -3697, 4],
+      ["fruit", 238, -3688, 4]
+    ]
+  }
+}
