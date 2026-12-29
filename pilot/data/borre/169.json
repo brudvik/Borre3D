@@ -1,0 +1,42 @@
+{
+  "id": "BORRE-169",
+  "title": "Plankeskur på Hallingstad",
+  "facts": [
+    "Skur av grå bord bak huset, med en liten kasse inntil. Det kan være satt opp mens huset ble bygd"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 128834 fra 24. juni 1959 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hvem som bodde her", "Når det ble bygd", "Farger: begge bildene er svart-hvite"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [86.8, -397, 0.96, 3.6, 2.4, 2, 2.3],
+      "shape": "flat",
+      "wall": "untreated",
+      "roof": "darkGrey",
+      "isOutbuilding": true,
+      "parts": {
+        "boarded": true,
+        "annexes": [
+          {
+            "face": "g",
+            "back": true,
+            "from": -0.6,
+            "to": 1.1,
+            "out": 1.2,
+            "high": 1.4,
+            "roof": "flat"
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["G2", 0.3, 0.05, 0.9, 1.75]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ]
+}
