@@ -1,0 +1,82 @@
+{
+  "id": "AASGAARDSTRAND-376",
+  "title": "Småbruket i skogen i Damgata",
+  "facts": [
+    "Lite bruk på begge sider av veien, der Damgata går inn i storskogen",
+    "Jordet på vestsiden går helt inn til tunet",
+    "Loddbildet fra 1960 viser takets form, retning og plass. Ingen av skråbildene rekker så langt nord"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Farger, vinduer og høyder er antatt"],
+  "basis": "map",
+  "colours": "Antatt hvitt hus og røde uthus",
+  "address": "Damgata 58A",
+  "property": "2/547",
+  "buildings": [
+    {
+      "box": [-209.5, -2824.4, 0.3, 9.6, 8.6, 3.2, 5.8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#d8d6cc",
+      "parts": { "plinth": 0.7, "chimneys": [[-1.5, 0, "brick"]] },
+      "walls": {
+        "l1": [["F", 0.2, 1, 1, 1.2], ["F", 0.5, 1, 1, 1.2], ["F", 0.8, 1, 1, 1.2]],
+        "l-1": [["D", 0.5, 0.2], ["F", 0.2, 1, 1.1, 1.2], ["F", 0.8, 1, 1.1, 1.2]],
+        "g1": [["F", 0.3, 1, 1.1, 1.2], ["F", 0.7, 1, 1.1, 1.2]],
+        "g-1": [["F", 0.5, 1, 1.1, 1.2]]
+      }
+    },
+    {
+      "box": [-229.6, -2826.6, 0.25, 12.4, 8.4, 3, 5.2],
+      "shape": "gable",
+      "wall": "#8f3035",
+      "roof": "#d8d6cc",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.4 },
+      "walls": { "l1": [["X", 0.35, 0.1, 2.6, 2.4, "#6d2429"], ["D", 0.7, 0.05]] }
+    },
+    {
+      "box": [-237, -2817.6, 0.32, 6.6, 6, 2.2, 3.6],
+      "shape": "gable",
+      "wall": "#8f3035",
+      "roof": "#a59f94",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.2 },
+      "walls": { "l1": [["D", 0.5, 0.05]] }
+    },
+    {
+      "box": [-240.2, -2800.6, -1.08, 9.2, 5, 2.2, 3.4],
+      "shape": "gable",
+      "wall": "#8d8378",
+      "roof": "#d8d6cc",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.2 },
+      "walls": { "l1": [["D", 0.5, 0.05]] }
+    }
+  ],
+  "replaces": [
+    [-161.3, -2707.3],
+    [-132.0, -2677.2],
+    [-74.2, -2678.9],
+    [-72.0, -2702.4],
+    [-28.5, -2703.8],
+    [-257.2, -2713.0],
+    [-197.1, -2709.2],
+    [-159.8, -2739.4],
+    [-133.0, -2811.1],
+    [-131.6, -2848.0],
+    [-113.5, -2767.5],
+    [-105.6, -2792.3],
+    [-102.7, -2815.5],
+    [-99.0, -2838.5],
+    [-50.8, -2787.3],
+    [-19.9, -2747.2],
+    [-19.0, -2785.0],
+    [-270.0, -2732.3]
+  ]
+}
