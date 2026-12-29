@@ -99,9 +99,9 @@ export const SURF_GLSL = `
       float trail = smoothstep(0., .02, behind) * (1. - smoothstep(.05, .34, behind))
         * smoothstep(.45 + .35 * c, .95, lace);
       float life = smoothstep(.12, .42, c) * (1. - smoothstep(.72, 1., c));
-      foam = max(foam, (crest * smoothstep(.15, .6, lace) + trail * .7) * life * strength);
+      foam = max(foam, (crest * smoothstep(.12, .95, lace) + trail * .55) * life * strength);
     }
-    return clamp(foam * calm * mix(.55, 1.25, clamp(uWind / 16., 0., 1.)), 0., .9);
+    return clamp(foam * calm * mix(.5, 1.05, clamp(uWind / 16., 0., 1.)), 0., .85);
   }
 `;
 
