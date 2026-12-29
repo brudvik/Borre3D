@@ -1,0 +1,90 @@
+{
+  "id": "AASGAARDSTRAND-171",
+  "title": "Den store hvite gården i Stangs gate",
+  "facts": [
+    "Stor toetasjes trebygning med karnapp i to høyder og butikkdører rett ut mot gata",
+    "Her holdt bakeren til senere, med uthus i bakgården"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002630, 002669)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115473, 115474)",
+    "Lokalhistorie: Borreminne 1985 s. 11",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Om bakeriet var i drift i 1960", "Baksiden"],
+  "basis": "photo",
+  "colours": "Hvit med mørkt tegltak",
+  "address": "Stangs gate 5",
+  "property": "112/25",
+  "buildings": [
+    {
+      "box": [379, -3895, -1.4, 15, 9.4, 6, 9.2],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#6b5953",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[3.6, 0, "white"], [-1.6, 0, "white"]],
+        "wings": [
+          {
+            "from": -2.4,
+            "to": 2.4,
+            "out": 1.5,
+            "eave": 5.9,
+            "ridge": 7,
+            "features": [
+              ["G", 0.5, 3.7, 2.6, 1.2],
+              ["T", 0.2, 0.9, 1, 1.5],
+              ["T", 0.5, 0.9, 1, 1.5],
+              ["T", 0.8, 0.9, 1, 1.5]
+            ],
+            "back": true
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [
+          ["T", 0.1, 3.7, 1, 1.6],
+          ["T", 0.24, 3.7, 1, 1.6],
+          ["T", 0.76, 3.7, 1, 1.6],
+          ["T", 0.9, 3.7, 1, 1.6],
+          ["F", 0.09, 0.7, 1.3, 1.8],
+          ["D", 0.24, 0.2, 1.1, 2.3],
+          ["D", 0.75, 0.2, 1.2, 2.3],
+          ["O", 0.9, 0.1, 1.4, 2.4]
+        ],
+        "g1": [
+          ["T", 0.3, 3.7, 1, 1.5],
+          ["T", 0.7, 3.7, 1, 1.5],
+          ["T", 0.3, 1, 1, 1.5],
+          ["T", 0.7, 1, 1, 1.5],
+          ["T", 0.5, 6.5, 0.9, 1]
+        ],
+        "g-1": [["T", 0.5, 6.5, 0.9, 1]],
+        "l1": [
+          ["T", 0.15, 3.7, 1, 1.5],
+          ["T", 0.38, 3.7, 1, 1.5],
+          ["T", 0.62, 3.7, 1, 1.5],
+          ["T", 0.85, 3.7, 1, 1.5],
+          ["T", 0.15, 1, 1, 1.5],
+          ["T", 0.62, 1, 1, 1.5],
+          ["T", 0.85, 1, 1, 1.5],
+          ["D", 0.4, 0.2]
+        ]
+      }
+    },
+    {
+      "box": [365.2, -3889.6, 0.1, 10.6, 5.8, 2.9, 5],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#a0634f",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.3 },
+      "walls": { "l1": [["D", 0.4, 0.05], ["k", 0.7, 1, 0.8, 0.8]] }
+    }
+  ],
+  "garden": { "trees": [["birch", 384.5, -3904, 10]] }
+}
