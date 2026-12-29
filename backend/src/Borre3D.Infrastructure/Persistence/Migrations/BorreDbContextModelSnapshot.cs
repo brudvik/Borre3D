@@ -41,8 +41,8 @@ namespace Borre3D.Infrastructure.Persistence.Migrations
                         .HasColumnType("varchar(160)");
 
                     b.Property<string>("HouseId")
-                        .HasMaxLength(12)
-                        .HasColumnType("varchar(12)");
+                        .HasMaxLength(24)
+                        .HasColumnType("varchar(24)");
 
                     b.Property<string>("Kind")
                         .IsRequired()

@@ -49,7 +49,7 @@ public sealed class BorreDbContext(DbContextOptions<BorreDbContext> options) : D
             // names instead of numbers, so that the table can be read without the code
             e.Property(c => c.Kind).HasConversion<string>().HasMaxLength(20);
             e.Property(c => c.Status).HasConversion<string>().HasMaxLength(20);
-            e.Property(c => c.HouseId).HasMaxLength(12);
+            e.Property(c => c.HouseId).HasMaxLength(24);
             e.Property(c => c.Place).HasMaxLength(ContributionLimits.ShortText);
             e.Property(c => c.Name).HasMaxLength(ContributionLimits.ShortText);
             e.Property(c => c.Contact).HasMaxLength(ContributionLimits.ShortText);

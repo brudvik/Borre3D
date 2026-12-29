@@ -42,7 +42,7 @@ const ERRORS: Record<string, string> = {
   'passkey.needs_https':
     'Passnøkler virker bare over https, eller på localhost. Åpne siden på den adressen den skal ha.',
   'contribution.not_found': 'Denne innsendingen finnes ikke lenger.',
-  'contribution.house_invalid': 'Husnummeret må se slik ut: BORRE-009.',
+  'contribution.house_invalid': 'Husnummeret må se slik ut: BORRE-009 eller AASGAARDSTRAND-001.',
   'contribution.too_long': 'Teksten er for lang.',
   'file.none': 'Velg minst én fil.',
   'file.too_many': 'Det er for mange filer på en gang.',
