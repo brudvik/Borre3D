@@ -1,0 +1,30 @@
+{
+  "id": "AASGAARDSTRAND-030",
+  "title": "Torvet 3",
+  "facts": ["Lang hvit bygning ut mot Torvet, trolig uthus til gården i Havnegata 3"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002668)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115473)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggen mot Torvet"],
+  "basis": "photo",
+  "address": "Torvet 3",
+  "property": "113/7",
+  "buildings": [
+    {
+      "box": [308.3, -3723, -1.55, 14.5, 7.4, 2.9, 5.7],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#8f5f49",
+      "isOld": true,
+      "base": 24.4,
+      "parts": { "plinth": 0.2 },
+      "walls": {
+        "l-1": [["F", 0.13, 1.2, 0.55, 1.4], ["X", 0.33, 0.1, 1, 2, "#d9d8d2"], ["X", 0.86, 0.3, 1.1, 2, "#cfd2cf"]],
+        "l1": [["L", 0.5, 0.1, 2.6, 2.4]]
+      }
+    }
+  ]
+}
