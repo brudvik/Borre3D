@@ -1,14 +1,26 @@
 {
   "id": "AASGAARDSTRAND-060",
   "title": "Bedehuset i Bedehusbakken",
-  "facts": ["Langt hvitt forsamlingshus med spissbuede vinduer, trolig bedehuset som bakken er oppkalt etter"],
+  "facts": [
+    "Langt hvitt forsamlingshus med spissbuede vinduer. Bedehuset ga navn til bakken",
+    "Skjøtet på tomta er fra 25. januar 1888, og historien går tilbake til 1867",
+    "Huset ble eid av menighetsrådet, og salen har tømrede vegger",
+    "Ved nordgavlen står en frittstående klokkestøpul: fire hvite stolper med skråstag under et bratt tak",
+    "Det ble pusset opp og utvidet i 1976"
+  ],
   "sources": [
-    "Fargefoto fra fly av Widerøe 19. juli 1960 (002675, 002693, H-007)",
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002654, 002667, 002675, 002693, H-007). Klokkestøpulen og uthuset er målt i tre av dem",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115457, 115596)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
-    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står",
+    "Åsgårdstrand menighetshus, foreningens egne sider på asgardstrand.no (arkivert)"
   ],
-  "missing": ["Bekreftelse på at dette var bedehuset i 1960", "Når det ble bygd"],
+  "missing": [
+    "Når huset sto ferdig",
+    "Bordene og stagene nederst på klokkestøpulen er utydelige i bildene",
+    "Klokka er bare en mørk flekk, så størrelsen er antatt",
+    "Når klokkestøpulen ble fjernet"
+  ],
   "basis": "photo",
   "address": "Grev Wedels gate 5",
   "property": "114/36",
@@ -22,7 +34,10 @@
       "base": 39.3,
       "parts": {
         "plinth": 0.2,
-        "chimneys": [[1, -0.3, "brick"], [7, -0.3, "brick"]],
+        "chimneys": [
+          [1, -0.3, "brick"],
+          [7, -0.3, "brick"]
+        ],
         "annexes": [
           {
             "face": "g",
@@ -37,10 +52,34 @@
         ]
       },
       "walls": {
-        "l1": [["N", 0.2, 1.0, 1, 2.1], ["N", 0.4, 1.0, 1, 2.1], ["N", 0.6, 1.0, 1, 2.1], ["N", 0.8, 1.0, 1, 2.1]],
-        "l-1": [["N", 0.2, 1.0, 1, 2.1], ["N", 0.4, 1.0, 1, 2.1], ["N", 0.6, 1.0, 1, 2.1], ["N", 0.8, 1.0, 1, 2.1]],
+        "l1": [
+          ["N", 0.2, 1.0, 1, 2.1],
+          ["N", 0.4, 1.0, 1, 2.1],
+          ["N", 0.6, 1.0, 1, 2.1],
+          ["N", 0.8, 1.0, 1, 2.1]
+        ],
+        "l-1": [
+          ["N", 0.2, 1.0, 1, 2.1],
+          ["N", 0.4, 1.0, 1, 2.1],
+          ["N", 0.6, 1.0, 1, 2.1],
+          ["N", 0.8, 1.0, 1, 2.1]
+        ],
         "g-1": [],
         "g1": [["D", 0.5, 0.2]]
+      }
+    },
+    {
+      "box": [132.3, -3648.5, -0.3, 3.6, 3.9, 1.75, 3.1],
+      "shape": "gable",
+      "wall": "#5e4038",
+      "roof": "#7b6f68",
+      "isOutbuilding": true,
+      "base": 38.05,
+      "parts": {
+        "boarded": true
+      },
+      "walls": {
+        "g1": [["O", 0.4, 0, 1.7, 1.5]]
       }
     }
   ],
@@ -50,6 +89,7 @@
       ["broadleaf", 119, -3686, 7],
       ["broadleaf", 137, -3677, 5],
       ["broadleaf", 123.5, -3701, 11]
-    ]
+    ],
+    "bellFrames": [[124.8, -3647.4, -0.273]]
   }
 }
