@@ -1,0 +1,94 @@
+{
+  "id": "AASGAARDSTRAND-210",
+  "title": "Hvit villa med karnapp og blodbøk",
+  "facts": [
+    "Hvit toetasjes villa med karnapp og balkong i hjørnet, lave hekker og hvit mur mot veien",
+    "Mørkerøde bøker i hagen"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002658)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115485)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Hvit med grått valmtak",
+  "address": "Dahls vei 5",
+  "property": "112/56",
+  "buildings": [
+    {
+      "box": [488.4, -4027.2, -1.3, 11.6, 10.6, 5.5, 7.5],
+      "shape": "hip",
+      "wall": "white",
+      "roof": "#8c948f",
+      "parts": {
+        "plinth": 0.9,
+        "plinthColour": "#d8d3c5",
+        "chimneys": [[0, 0.4, "white"]],
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": 1.6,
+            "to": 5.4,
+            "out": 1.5,
+            "high": 3.1,
+            "low": 3.0,
+            "roof": "deck",
+            "wall": "white",
+            "features": [["G", 0.5, 1, 2.4, 1.5]]
+          },
+          {
+            "face": "l",
+            "back": true,
+            "from": -5.2,
+            "to": 1.4,
+            "out": 2.4,
+            "high": 0.2,
+            "low": 0.1,
+            "roof": "deck",
+            "wall": "#d8d3c5"
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [
+          ["T", 0.15, 3.7, 1, 1.4],
+          ["T", 0.45, 3.7, 1, 1.4],
+          ["D", 0.8, 3.2, 1, 2],
+          ["G", 0.15, 1, 1.6, 1.4],
+          ["D", 0.42, 0.2, 1, 2.1]
+        ],
+        "g1": [["T", 0.3, 3.7, 1, 1.4], ["T", 0.75, 3.7, 1, 1.4], ["T", 0.3, 1, 1, 1.4], ["T", 0.75, 1, 1, 1.4]],
+        "l1": [
+          ["F", 0.2, 3.7, 1.1, 1.1],
+          ["F", 0.5, 3.7, 1.1, 1.1],
+          ["F", 0.8, 3.7, 1.1, 1.1],
+          ["F", 0.2, 1, 1.1, 1.1],
+          ["F", 0.8, 1, 1.1, 1.1],
+          ["D", 0.5, 0.2]
+        ],
+        "g-1": [
+          ["F", 0.3, 3.7, 1.1, 1.1],
+          ["F", 0.7, 3.7, 1.1, 1.1],
+          ["F", 0.3, 1, 1.1, 1.1],
+          ["F", 0.7, 1, 1.1, 1.1]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[504, -4027.5, 12]],
+    "hedges": [[[[499.6, -4015], [502, -4025], [502.6, -4031]], 0.9, 0.8]],
+    "fences": [[[[511, -4027.4], [485, -4035.2]], "masonry", 0.8]],
+    "trees": [
+      ["broadleaf", 478.5, -4034, 8],
+      ["broadleaf", 480, -4012, 6],
+      ["broadleaf", 487, -4011, 6],
+      ["broadleaf", 496, -4012, 5],
+      ["broadleaf", 507, -4020, 4.5],
+      ["fruit", 494, -4006, 4]
+    ]
+  }
+}
