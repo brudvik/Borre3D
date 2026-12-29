@@ -1,0 +1,60 @@
+{
+  "id": "AASGAARDSTRAND-046",
+  "title": "Hvitt hus ved Torvet",
+  "facts": ["Hvitt hus med bred gavl mot Torvet, nesten skjult av store hagetrær"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002668)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115595)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot nord og vest"],
+  "basis": "photo",
+  "address": "Grev Wedels gate 2",
+  "property": "113/4",
+  "buildings": [
+    {
+      "box": [260, -3727.7, -0.25, 11.6, 10, 3.6, 7.5],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#a96f5d",
+      "isOld": true,
+      "base": 26,
+      "parts": { "plinth": 0.6, "chimneys": [[1.5, 0.2, "brick"], [-1.8, 0.2, "brick"]] },
+      "walls": {
+        "g1": [
+          ["T", 0.5, 3.9, 0.8, 1.1],
+          ["k", 0.35, 3.7, 0.5, 0.7],
+          ["k", 0.66, 3.7, 0.5, 0.7],
+          ["T", 0.32, 1.0, 0.85, 1.35],
+          ["T", 0.55, 1.0, 0.85, 1.35],
+          ["T", 0.7, 1.0, 0.85, 1.35],
+          ["T", 0.86, 1.0, 0.85, 1.35]
+        ],
+        "l1": [["T", 0.2, 1.0, 1, 1.35], ["T", 0.5, 1.0, 1, 1.35], ["T", 0.8, 1.0, 1, 1.35]],
+        "l-1": [["T", 0.2, 1.0, 1, 1.35], ["T", 0.8, 1.0, 1, 1.35], ["D", 0.5, 0.5]]
+      }
+    },
+    {
+      "box": [259.4, -3737.4, -0.21, 8.7, 5.6, 2.6, 4.8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#9a6a5c",
+      "isOutbuilding": true,
+      "isOld": true,
+      "base": 25.6,
+      "walls": { "g1": [] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 271.5, -3727.5, 7],
+      ["broadleaf", 269, -3735, 7],
+      ["broadleaf", 275, -3737, 6],
+      ["broadleaf", 250, -3720.5, 8],
+      ["spruce", 248.5, -3731, 9],
+      ["fruit", 268, -3743, 4]
+    ]
+  },
+  "replaces": [[273.9, -3740.2], [254.4, -3748.1]]
+}
