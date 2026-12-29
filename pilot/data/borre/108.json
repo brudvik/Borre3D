@@ -1,0 +1,74 @@
+{
+  "id": "BORRE-108",
+  "title": "Høyt lyst hus øverst i Fogdeveien",
+  "facts": [
+    "Lyst hus i to etasjer med kjeller, lyst tak og en liten terrasse ved gavlen mot sør",
+    "Huset sto ikke her i 1954, men var ferdig i september 1956"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 103135 fra 3. september 1956 (Nasjonalbiblioteket)",
+    "Widerøes skråfoto nr. 128833 fra 24. juni 1959 (Nasjonalbiblioteket)",
+    "Widerøes fargefoto fra 1960-tallet (Facebook-bildet fb_borre_085)",
+    "Loddrett flyfoto fra 1954 (norgeibilder.no)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hvem som bodde her", "Bilder fra bakken"],
+  "basis": "photo",
+  "address": "Fogdeveien 7",
+  "property": "13/53",
+  "buildings": [
+    {
+      "box": [-244.8, -92, 1.0821, 11.6, 8.6, 6.1, 8.9],
+      "shape": "gable",
+      "wall": "#dfe2df",
+      "roof": "#b8b3a7",
+      "parts": {
+        "plinth": 0.9,
+        "chimneys": [[-0.3, 0.2, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -3.6,
+            "to": 1.6,
+            "out": 1.7,
+            "back": true,
+            "high": 1.3,
+            "low": 1.3,
+            "roof": "deck",
+            "wall": "#e6e4dc"
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.3, 4.1, 1.7, 1.25],
+          ["F", 0.74, 4.1, 1.5, 1.25],
+          ["G", 0.3, 1.6, 1.7, 1.25],
+          ["F", 0.74, 1.6, 1.5, 1.25],
+          ["K", 0.3, 0.2, 0.8, 0.45],
+          ["K", 0.74, 0.2, 0.8, 0.45]
+        ],
+        "l-1": [
+          ["F", 0.2, 4.1, 1.2, 1.2],
+          ["K", 0.5, 3.4, 0.8, 1],
+          ["F", 0.8, 4.1, 1.2, 1.2],
+          ["F", 0.2, 1.6, 1.2, 1.2],
+          ["D", 0.5, 0.5],
+          ["F", 0.8, 1.6, 1.2, 1.2]
+        ],
+        "g-1": [
+          ["F", 0.28, 4.1, 1.2, 1.2],
+          ["F", 0.72, 4.1, 1.2, 1.2],
+          ["D", 0.4, 1.35],
+          ["F", 0.75, 1.6, 1.2, 1.2]
+        ],
+        "g1": [
+          ["F", 0.3, 4.1, 1.2, 1.2],
+          ["F", 0.7, 4.1, 1.2, 1.2],
+          ["F", 0.3, 1.6, 1.2, 1.2],
+          ["F", 0.7, 1.6, 1.2, 1.2]
+        ]
+      }
+    }
+  ]
+}
