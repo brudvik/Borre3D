@@ -4,7 +4,7 @@
  * Coarse terrain is lowered where there is finer terrain above it.
  */
 import { SCENE } from '../core/helpers.js';
-import { insideFar, insideNear, insidePark, insideWide, isCovered, westTile } from '../core/terrain.js';
+import { EAST, insideFar, insideNear, insidePark, insideWide, isCovered, westTile } from '../core/terrain.js';
 
 /**
  * How far a tile on the way to Skoppum or Horten is lowered at a point.
@@ -21,6 +21,20 @@ function lowerTile(tile, x, y) {
   const isBelow =
     insideNear(x, y, margin) || insidePark(x, y, 2) || (!tile.fine && westTile(x, y, 0.1)?.fine);
   return isBelow ? 14 : 0;
+}
+
+/**
+ * Is there finer terrain than that of the shore, well inside its border?
+ *
+ * @param {number} x - metres east of the origin
+ * @param {number} y - metres north of the origin
+ */
+function isInMoss(x, y) {
+  const { x0, y0, nx, ny, d } = EAST.town;
+  const margin = EAST.shore.d + 5;
+  return (
+    x > x0 + margin && x < x0 + (nx - 1) * d - margin && y < y0 - margin && y > y0 - (ny - 1) * d + margin
+  );
 }
 
 /** Every terrain mesh: the grid, the name of its picture, and how far it is lowered at a point. */
@@ -43,4 +57,6 @@ export const GROUND_LAYERS = [
     name: 'aasgaardstrand-wide',
     lowerBy: (x, y) => (isCovered(x, y, 35) ? 16 : 0),
   },
+  { grid: EAST.town, name: 'moss-town', lowerBy: (x, y) => (isCovered(x, y, 21) ? 14 : 0) },
+  { grid: EAST.shore, name: 'east', lowerBy: (x, y) => (isInMoss(x, y) ? 20 : 0) },
 ];

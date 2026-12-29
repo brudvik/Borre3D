@@ -31,6 +31,8 @@ import { placePoles, stringPowerLines } from './outdoors/poles.js';
 import { buildSouthGrounds } from './outdoors/south-grounds.js';
 import { buildPark } from './park/park.js';
 import { startBus } from './bus/moving-bus.js';
+import { plantEastTrees } from './ferry/east-shore.js';
+import { startFerry } from './ferry/ferry.js';
 import { startTraffic } from './traffic/traffic.js';
 import { buildRain } from './weather/rain.js';
 import { buildLife } from './life/life.js';
@@ -104,6 +106,7 @@ export async function buildWorld() {
   await buildLandmarks();
   await announceStep('Går gjennom Borreparken …', 0.21);
   await buildPark(treeModels, simpleTrees);
+  plantEastTrees(simpleTrees);
   placePoles(whitePaint);
   stringPowerLines();
   await announceStep('Legger jernbanen …', 0.22);
@@ -121,5 +124,6 @@ export async function buildWorld() {
   buildRain();
   startTraffic();
   startBus();
+  startFerry();
   mergeBoxes();
 }

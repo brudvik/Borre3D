@@ -21,6 +21,9 @@ import { churchShadowView, updateChurchLight } from './church/rooms/church-rooms
 import { updateOpenHouses } from './indoors/open-house.js';
 import { updateLife } from './life/life.js';
 import { updateClocks } from './railway/station-clock.js';
+import { updateFerry } from './ferry/ferry.js';
+import { showEastShore } from './ferry/east-shore.js';
+import { updateFerryRide } from './ferry/ferry-riding.js';
 import { updateBus } from './bus/moving-bus.js';
 import { updateBusDoor } from './bus/bus-riding.js';
 import { updateTrain } from './railway/moving-train.js';
@@ -72,6 +75,7 @@ export function renderFrame(now) {
   // the train and the bus move first, so that those who ride along keep their place in them
   updateTrain(dt);
   updateBus(dt);
+  updateFerry(dt);
   if (state.photoMode) {
     camera.position.set(K.p[0], K.p[2], -K.p[1]);
     camera.rotation.set(K.pitch, -K.yaw, K.roll);
@@ -81,13 +85,13 @@ export function renderFrame(now) {
     moveOrbiting(dt);
   } else {
     scene.fog.near = 140 + Math.min(360, state.hover * 6);
-    scene.fog.far = 3600 + Math.min(3900, state.hover * 50);
+    scene.fog.far = 3600 + Math.min(3900, state.hover * 50) + seaView() * 7000;
     let f = (keys.w || 0) - (keys.s || 0) - stick.y,
       s = (keys.d || 0) - (keys.a || 0) + stick.x;
     if ((f || s) && !state.flying) byId('hint').style.opacity = 0;
     state.yaw += ((keys.q || 0) - (keys.e || 0)) * 1.7 * dt;
     const n = Math.hypot(f, s);
-    if (!carryPassenger({ forward: f, sideways: s }, dt)) {
+    if (!carryPassenger({ forward: f, sideways: s, isFast: !!keys.shift }, dt)) {
       if (state.flying) moveFlying(n, f, s, dt);
       else moveWalking(dt, n, f, s);
       if (!state.passenger) placeEyes(dt);
@@ -103,6 +107,8 @@ export function renderFrame(now) {
   updateWeather(dt);
   updateDoors(dt);
   updateBusDoor(dt);
+  updateFerryRide();
+  showEastShore();
   updateOpenHouses(dt);
   updateIndoorLight(sharedUniforms.daylight.value);
   updateChurchLight();
@@ -133,6 +139,13 @@ export function renderFrame(now) {
   renderer.info.reset();
   renderer.render(scene, camera);
   if (!state.photoMode && !simpleGraphics) renderBloom();
+}
+
+/**
+ * How far out towards the open fjord the visitor is, from 0 to 1. The air is clear there, and one sees the other side.
+ */
+function seaView() {
+  return Math.max(0, Math.min(1, (state.x - 1500) / 380));
 }
 
 /** Where the visitor was in the last frame. */

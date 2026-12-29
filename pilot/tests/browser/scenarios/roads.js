@@ -9,6 +9,8 @@ export default async function ({ pilot, check }) {
   // stand at the edge of farmyards and streets, and so do some large houses in the narrow streets of Åsgårdstrand.
   // The yard of Granly skole is gravel all the way to the walls, with bicycles and a car on it.
   const isSchoolYard = (x, y) => x > 328 && x < 367 && y > 1676 && y < 1745;
+  // The quays are paved all the way to the sheds and the ferry, and cars wait there.
+  const isQuay = (x, y) => (x > 1790 && x < 2010 && y > 3205 && y < 3400) || x > 11400;
   const ALLOWED = {
     west5: 45,
     north1: 12,
@@ -51,7 +53,7 @@ export default async function ({ pilot, check }) {
         count++;
         const x = terrain.x0 + ((column + 0.5) / canvas.width) * width;
         const y = terrain.y0 - ((row + 0.5) / canvas.height) * depth;
-        if (y < south || isTraffic(x, y) || isSchoolYard(x, y)) continue;
+        if (y < south || isTraffic(x, y) || isSchoolYard(x, y) || isQuay(x, y)) continue;
         if (!pilot.isFree(x, y) && !blocked.some(([a, b]) => Math.hypot(a - x, b - y) < 3))
           blocked.push([x, y]);
       }

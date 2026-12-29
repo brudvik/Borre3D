@@ -30,6 +30,8 @@ export async function loadGround() {
     'ground-far',
     'ground-wide',
     'ground-aasgaardstrand-wide',
+    'ground-moss-town',
+    'ground-east',
     'road-mask-near',
     'road-mask-park',
   ];
@@ -62,7 +64,13 @@ export function buildGround() {
     LEVEL_CROSSINGS,
   );
   const { northRoad, townRoad, aasgaardstrandRoads } = SCENE;
-  const roads = [DATA.roads.raveien, DATA.roads.sandeveien, northRoad, townRoad, ...Object.values(aasgaardstrandRoads)];
+  const roads = [
+    DATA.roads.raveien,
+    DATA.roads.sandeveien,
+    northRoad,
+    townRoad,
+    ...Object.values(aasgaardstrandRoads),
+  ];
   digBelowRoads(GROUND_LAYERS, roads);
   for (const { grid, name, lowerBy } of GROUND_LAYERS) {
     const isVillage = grid == SCENE.nearTerrain;

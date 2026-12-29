@@ -11,6 +11,7 @@ import { isFree } from '../visitor/collision.js';
 import { setFlying } from '../visitor/flight.js';
 import { markPlaceButton } from '../visitor/place-buttons.js';
 import { bringBus, onBusMoved } from '../bus/moving-bus.js';
+import { bringFerry, onFerryMoved } from '../ferry/ferry.js';
 import { bringTrain, onTrainMoved } from '../railway/moving-train.js';
 import { showPhoto } from '../visitor/view.js';
 
@@ -120,6 +121,7 @@ export function selectHouse(record) {
 export function goToHouse(record) {
   if (record.name == 'toget') bringTrain();
   if (record.name == 'bussen') bringBus();
+  if (record.name == 'ferga') bringFerry();
   const [x0, y0, , length, width, base, height] = record.boxes[0];
   let b = null;
   for (const m of [9, 14, 20, 28])
@@ -172,7 +174,7 @@ export function goToHouse(record) {
  * Connects clicking and pointing at houses.
  */
 export function initHousePicking() {
-  for (const listen of [onTrainMoved, onBusMoved])
+  for (const listen of [onTrainMoved, onBusMoved, onFerryMoved])
     listen((record) => selected == record && outlineHouse(record));
   view.addEventListener('pointerup', (e) => {
     if (!state.pressed || state.photoMode) return;

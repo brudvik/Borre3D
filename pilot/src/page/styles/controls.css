@@ -48,3 +48,12 @@ button[aria-pressed="true"] {
   accent-color: #ffd23f;
   min-width: 0;
 }
+#ferry-hurry {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  transform: translateX(-50%);
+}
+#ferry-hurry[hidden] {
+  display: none;
+}

@@ -20,7 +20,16 @@ export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '
 const STYLES = ['base', 'hud', 'controls', 'panels', 'contribute', 'touch', 'responsive', 'phone'];
 
 /** Data files, by the name they have in the `DATA` object. */
-const DATA_FILES = ['buildings', 'register', 'facades', 'house-parts', 'places', 'roads', 'town-hall'];
+const DATA_FILES = [
+  'buildings',
+  'register',
+  'facades',
+  'house-parts',
+  'places',
+  'roads',
+  'town-hall',
+  'east',
+];
 
 /** Houses with one file for each, so that people who work on different houses never collide. */
 const HOUSE_FOLDERS = ['data/aasgaardstrand', 'data/borre'];
@@ -68,6 +77,9 @@ const GROUND = [
   'north4',
   'north5',
   'north6',
+  'moss',
+  'moss-town',
+  'east',
   'north7',
   'south1',
   'south2',
@@ -88,7 +100,7 @@ const GROUND = [
 ];
 
 /** Areas with a road mask, named `road-mask-near` and so on. */
-const ROAD_MASKS = GROUND.filter((name) => !['far', 'wide', 'aasgaardstrand-wide'].includes(name));
+const ROAD_MASKS = GROUND.filter((name) => !['far', 'wide', 'aasgaardstrand-wide', 'moss-town', 'east'].includes(name));
 
 /** Photographed surfaces, in the order of the layers in `shading/photo-surface.js`. */
 const SURFACES = [

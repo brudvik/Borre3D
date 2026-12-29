@@ -272,6 +272,21 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
   inside one from 1957 (T. Lunde, Vest-Agder-museet, CC BY 2.0). Which bus ran here is unknown.
 - History: Ø. S. Kjeldsen, Borreminne 2007, pp. 79–90.
 
+## Ferry, and the harbours of Horten and Moss
+
+- Departures: advertisement of A/S Alpha, Moss Avis, 19 April 1960, p. 6. Which ship took which departure is worked out
+  from them. The crossings at night and the crossing time of 28 minutes are assumed.
+- Bastø I: length and width from the register of ships, the rest measured in photos from 1964 and 1965 (Normann, National
+  Library of Norway). The rooms inside, their furniture and what hangs on the walls are assumed.
+- The ramp and the waiting room in Horten follow photos from 1950 and 1966, and the promenade a postcard from 1965
+  (Normann). Quays, piers and sheds were measured in the aerial photo of 14 June 1954 (©norgeibilder.no). The colours of
+  most sheds are assumed, and so is that the lanes were painted in 1960.
+- Moss: the quay, the pier, the breakwater and the houses beside them were measured in the aerial photo of 1960
+  (©norgeibilder.no). The ramp is assumed to be like the one in Horten. The canopy, the crane and all colours are assumed.
+- The rest of Moss, and Jeløya: houses on today's map (©OpenStreetMap contributors, ODbL) that can be seen in the aerial
+  photos of 1960, or of 1955 west on Jeløya. Heights and colours are assumed. Houses that are gone are missing. The
+  terrain is Kartverket's 20 m model (CC BY 4.0).
+
 ## Assumed life and wear
 
 Nothing here has a source: where cows and horses grazed, which chimneys smoke, where washing, bicycles, woodpiles,

@@ -3,6 +3,7 @@
  */
 import { state } from '../core/state.js';
 import { bringBus } from '../bus/moving-bus.js';
+import { bringFerry } from '../ferry/ferry.js';
 import { bringTrain } from '../railway/moving-train.js';
 import { groundHeight } from '../core/terrain.js';
 import { setFlying } from './flight.js';
@@ -24,6 +25,7 @@ export function goToPlace(name) {
   if (state.photoMode) showPhoto(false);
   if (name == 'toget') bringTrain();
   if (name == 'bussen') bringBus();
+  if (name == 'ferga') bringFerry();
   state.orbiting = name == 'luft';
   if (state.orbiting) {
     const l = Math.hypot(state.x + 30, state.y + 10) > 330;

@@ -50,7 +50,7 @@ export function buildWater() {
     surface(outline, level, pondMat);
     keepOutOfPond(outline);
   }
-  const sea = addMesh(new THREE.PlaneGeometry(14000, 14000), waterMat, false, false);
+  const sea = addMesh(new THREE.PlaneGeometry(26000, 26000), waterMat, false, false);
   sea.rotation.x = -Math.PI / 2;
-  sea.position.set(4000, 0.35, 0);
+  sea.position.set(8000, 0.35, 1500);
 }

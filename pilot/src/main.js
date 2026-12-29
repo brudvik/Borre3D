@@ -26,6 +26,8 @@ import { ambience } from './sound/ambience.js';
 import { strokesLeft } from './sound/church-bell.js';
 import { surfaceAt } from './sound/ground-surface.js';
 import { initSound } from './sound/sound-engine.js';
+import { ferry } from './ferry/ferry.js';
+import { initFerryRide } from './ferry/ferry-riding.js';
 import { bus } from './bus/moving-bus.js';
 import { cars } from './traffic/traffic.js';
 import { gait } from './visitor/gait.js';
@@ -152,6 +154,7 @@ const testApi = {
   train,
   cars,
   bus,
+  ferry,
   strokesLeft,
   ambience,
   surfaceAt,
@@ -167,6 +170,7 @@ initJoystick();
 initToolbar();
 initPlayButton();
 initSound();
+initFerryRide();
 initHud();
 initGraphicsSwitch();
 initHousePicking();

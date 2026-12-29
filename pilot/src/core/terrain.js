@@ -16,6 +16,9 @@ function decodeHeights(base64) {
   return new Int16Array(u.buffer);
 }
 
+/** The other side of the fjord, from east.json: the grids `town` and `shore`, and houses. */
+export const EAST = DATA.east;
+
 /** Levelled gardens in Åsgårdstrand, from the files of the houses. */
 const LEVELLED = (DATA.town ?? []).flatMap(({ garden }) => garden?.level ?? []);
 
@@ -26,6 +29,8 @@ for (const g of [
   SCENE.wideTerrain,
   SCENE.aasgaardstrandTerrain,
   ...SCENE.westTiles,
+  EAST.town,
+  EAST.shore,
 ]) {
   g.H = decodeHeights(g.h);
   levelHarbour(g);
@@ -179,6 +184,18 @@ export function insideWide(x, y, margin = 0) {
 }
 
 /**
+ * The terrain on the other side of the fjord at a point.
+ *
+ * @param {number} x - metres east of the origin
+ * @param {number} y - metres north of the origin
+ */
+function eastGrid(x, y) {
+  const { x0, y0, nx, ny, d } = EAST.town;
+  const isInTown = x > x0 && x < x0 + (nx - 1) * d && y < y0 && y > y0 - (ny - 1) * d;
+  return isInTown ? EAST.town : EAST.shore;
+}
+
+/**
  * Height of the ground in metres at a point, from the finest grid that covers it.
  *
  * @param {number} x - metres east of the origin
@@ -187,6 +204,7 @@ export function insideWide(x, y, margin = 0) {
 export function groundHeight(x, y) {
   if (insideNear(x, y)) return sampleGrid(SCENE.nearTerrain, x, y);
   if (insidePark(x, y)) return sampleGrid(SCENE.parkTerrain, x, y);
+  if (x > EAST.shore.x0) return sampleGrid(westTile(x, y) ?? eastGrid(x, y), x, y);
   const wide = insideWide(x, y) ? SCENE.wideTerrain : SCENE.aasgaardstrandTerrain;
   return sampleGrid(westTile(x, y) ?? (insideFar(x, y) ? SCENE.farTerrain : wide), x, y);
 }

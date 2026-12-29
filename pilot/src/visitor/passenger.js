@@ -84,7 +84,9 @@ export function carryPassenger(input, dt) {
     before[2] == place.vehicle ? Math.hypot(place.along - before[0], place.across - before[1]) : 0;
   [state.x, state.y] = [place.east, place.north] = placeOnGround(place);
   const target = position.y + height + Math.sin(rotation.z) * place.along;
-  if (place.target !== height) Object.assign(place, { target: height, blend: 1, from: place.eyes });
+  // a step up or down is softened, but not the slow rise of a stair
+  if (Math.abs(height - (place.target ?? -99)) > 0.3) Object.assign(place, { blend: 1, from: place.eyes });
+  place.target = height;
   place.blend = Math.max(0, place.blend - dt / STEP_TIME);
   const u = place.blend * place.blend * (3 - 2 * place.blend);
   place.eyes = target + (place.from - target) * u;

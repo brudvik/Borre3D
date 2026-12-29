@@ -4,8 +4,10 @@
 import { isTooSteep } from '../core/bridges.js';
 import { camera, reducedMotion, scene } from '../core/stage.js';
 import { state } from '../core/state.js';
+import { floorAt } from '../core/storeys.js';
 import { groundHeight, insideDetailed } from '../core/terrain.js';
 import { boardBus } from '../bus/bus-riding.js';
+import { boardFerry } from '../ferry/ferry-riding.js';
 import { boardTrain } from '../railway/riding.js';
 import { insideHouse, isFree } from './collision.js';
 
@@ -57,7 +59,7 @@ export function moveFlying(strength, forward, sideways, dt) {
     ],
     e = 1 - Math.exp(-dt * (reducedMotion ? 30 : 5));
   for (let i = 0; i < 3; i++) state.velocity[i] += (m[i] - state.velocity[i]) * e;
-  let X = Math.max(-4250, Math.min(2850, state.x + state.velocity[0] * dt)),
+  let X = Math.max(-4250, Math.min(13000, state.x + state.velocity[0] * dt)),
     Y = Math.max(-5750, Math.min(5550, state.y + state.velocity[1] * dt));
   state.flightTarget += state.velocity[2] * dt;
   const floor = (p, q) => Math.max(groundHeight(p, q), 0.35) + 1.6;
@@ -104,12 +106,12 @@ export function moveWalking(dt, strength, forward, sideways) {
   }
   const X = state.x + velocity[0] * dt,
     Y = state.y + velocity[1] * dt,
-    isDry = (p, q) => insideDetailed(p, q, 5) && groundHeight(p, q) > 0.42,
     feet = state.eyeHeight - 1.7 - state.hover,
+    isDry = (p, q) => (insideDetailed(p, q, 5) && groundHeight(p, q) > 0.42) || floorAt(p, q, feet) !== null,
     stuck = !isFree(state.x, state.y, feet),
     ok = (p, q) =>
       isDry(p, q) && (stuck || isFree(p, q, feet)) && !isTooSteep([state.x, state.y], [p, q], feet);
-  if (boardTrain(X, Y) || boardBus(X, Y)) return;
+  if (boardTrain(X, Y) || boardBus(X, Y) || boardFerry(X, Y, feet)) return;
   if (ok(X, Y)) {
     state.x = X;
     state.y = Y;

@@ -25,6 +25,9 @@ export function vec3(x, y, z) {
 /** Terrain and everything measured outdoors, from scene.json. */
 export const SCENE = DATA.scene;
 
+/** The ferry quay in Moss is one more tile where people can walk. */
+SCENE.westTiles.push(DATA.east.harbour);
+
 /** A full turn in radians. */
 export const TAU = Math.PI * 2;
 

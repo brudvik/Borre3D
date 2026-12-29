@@ -8,7 +8,10 @@ import vm from 'node:vm';
 
 const read = (name) => readFileSync(new URL(`../../${name}`, import.meta.url), 'utf8');
 vm.runInThisContext(read('src/vendor/three.min.js'));
-globalThis.DATA = { scene: JSON.parse(read('data/scene.json')) };
+globalThis.DATA = {
+  scene: JSON.parse(read('data/scene.json')),
+  east: JSON.parse(read('data/east.json')),
+};
 const railway = await import('../../src/railway/alignment.js');
 const { GROUND_LAYERS } = await import('../../src/ground/ground-layers.js');
 const { bedPoints, digBelowRoads, digTrackBeds, drawnHeight } = await import('../../src/ground/track-bed.js');

@@ -7,6 +7,7 @@ import { buildMausoleum } from '../church/mausoleum.js';
 import { buildWarMemorial } from '../church/war-memorial.js';
 import { paint } from '../core/materials.js';
 import { buildKiosk, buildRoadTriangle } from '../crossroads/road-furniture.js';
+import { buildFerryHarbours } from '../ferry/ferry-harbours.js';
 import { buildPlayground } from '../outdoors/playground.js';
 import { buildAdalstjernet } from './adalstjernet.js';
 import { buildFagerlund } from './fagerlund.js';
@@ -86,4 +87,5 @@ export async function buildLandmarks() {
   buildAdalstjernet();
   buildTonsaasen();
   buildPlayground();
+  buildFerryHarbours();
 }

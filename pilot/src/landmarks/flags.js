@@ -23,7 +23,7 @@ function flagLength(poleHeight) {
 }
 
 /** The Norwegian flag, 22 by 16 parts. */
-function flagMaterial() {
+export function flagMaterial() {
   flagCloth ||= standardMaterial({
     side: 2,
     map: canvasTexture(220, 160, (c) => {

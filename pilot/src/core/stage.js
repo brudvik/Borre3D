@@ -38,7 +38,7 @@ scene.environment = state.environmentTarget.texture;
 scene.add(skyDome);
 
 /** The visitor's eyes. */
-export const camera = new THREE.PerspectiveCamera(65, 1, 0.1, 9000);
+export const camera = new THREE.PerspectiveCamera(65, 1, 0.1, 14000);
 
 camera.rotation.order = 'YXZ';
 
