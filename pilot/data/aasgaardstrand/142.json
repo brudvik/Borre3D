@@ -3,10 +3,12 @@
   "title": "Hvit villa med mørke skodder og terrasse",
   "facts": [
     "Hvit villa med mørke skodder og stor, hellelagt terrasse over en trinnvis hage med hvite murer",
-    "Et langt rødt uthus og ei lita rød hagestue ligger lenger nede i skråningen"
+    "Et langt rødt uthus og ei lita rød hagestue ligger lenger nede i skråningen",
+    "I 1963 var verandaen med det store vinduet malt hvit, og et stort, hengende tre skjulte det røde uthuset"
   ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002652, 002653, 002625)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (HTK-115459A)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115469, 115470)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
@@ -21,7 +23,7 @@
       "box": [312.4, -3505.6, -1.48, 11, 6.4, 3, 6],
       "shape": "gable",
       "wall": "white",
-      "roof": "#764c3b",
+      "roof": "#6e4538",
       "isOld": true,
       "parts": {
         "plinth": 0.7,
@@ -33,17 +35,18 @@
             "out": 4.6,
             "eave": 3,
             "ridge": 5.9,
-            "roof": "#7d6257",
+            "roof": "#645550",
             "features": [
-              ["Y", 0.26, 1, 0.1, 1.2, "#2b3a35"],
-              ["G", 0.36, 1, 2.2, 1.3],
-              ["Y", 0.76, 1, 1.1, 1.2, "#2b3a35"],
-              ["k", 0.5, 3.9, 0.8, 0.8],
-              ["K", 0.7, -0.7, 1, 0.5]
+              ["G", 0.27, 1, 3.3, 1.4],
+              ["X", 0.53, 1, 0.5, 1.4, "#2b3a35"],
+              ["Y", 0.8, 1, 1.1, 1.3, "#2b3a35"],
+              ["k", 0.45, 3.9, 0.9, 0.9],
+              ["K", 0.8, -0.8, 1.1, 0.6]
             ],
             "back": true
           }
-        ]
+        ],
+        "plinthColour": "#e6e3da"
       },
       "walls": {
         "g1": [["T", 0.5, 1, 1, 1.2], ["T", 0.5, 3.8, 0.9, 1.1]],
@@ -59,7 +62,7 @@
       "roof": "#58342d",
       "isOutbuilding": true,
       "isOld": true,
-      "parts": { "plinth": 0.1 },
+      "parts": { "plinth": 0.1, "plinthColour": "#6b2a2c" },
       "walls": { "l1": [["D", 0.3, 0.05], ["k", 0.7, 1.1, 0.8, 0.6]] }
     },
     {
@@ -75,7 +78,7 @@
       "box": [343.2, -3488.6, -1.3, 3, 2.4, 2, 2.8],
       "shape": "gable",
       "wall": "#9a3234",
-      "roof": "#a5a199",
+      "roof": "#8e897a",
       "isOutbuilding": true,
       "parts": { "plinth": 0.05 },
       "walls": { "l-1": [["k", 0.3, 1, 0.6, 0.6], ["D", 0.7, 0.05]] }

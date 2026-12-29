@@ -24,7 +24,7 @@
       "isOutbuilding": true,
       "isOld": true,
       "base": 5.2,
-      "parts": { "plinth": 0.2 },
+      "parts": { "plinth": 0.2, "plinthColour": "#e2dfd6" },
       "walls": { "g1": [["L", 0.5, 0.05, 3, 2, "#e8e4d8"]], "l1": [["D", 0.2, 0.05]] }
     }
   ],

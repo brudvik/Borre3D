@@ -2,10 +2,12 @@
   "id": "AASGAARDSTRAND-062",
   "title": "Sveitservilla med tårn",
   "facts": [
-    "Hvit sveitservilla med et lite tårn med spisst, rødt tak, og en framskutt gavl med fire høye vinduer i hver etasje mot fjorden"
+    "Hvit sveitservilla med et lite tårn med spisst, rødt tak, og en framskutt gavl med fire høye vinduer i hver etasje mot fjorden",
+    "Klatreplanter vokste opp langs hjørnet av karnappet, og kjelleren hadde rød luke"
   ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002652, 002653)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (HTK-115459A)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115468, 115469)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
@@ -20,13 +22,13 @@
       "box": [305.4, -3445.8, -1.27, 12.8, 9.6, 4.7, 8.6],
       "shape": "gable",
       "wall": "white",
-      "roof": "#503d38",
+      "roof": "#54403b",
       "isOld": true,
       "base": 16.8,
       "parts": {
         "plinth": 0.3,
         "plinthColour": "#8b8782",
-        "chimneys": [[-1.6, 0.2, "dark"], [1.4, 0.2, "dark"]],
+        "chimneys": [[-0.6, 0.2, "zinc"], [1.6, 0.2, "zinc"]],
         "wings": [
           {
             "from": -5.6,
@@ -40,26 +42,31 @@
               ["T", 0.385, 3.1, 0.95, 1.5],
               ["T", 0.615, 3.1, 0.95, 1.5],
               ["T", 0.84, 3.1, 0.95, 1.5],
-              ["T", 0.16, 0.25, 0.95, 1.7],
-              ["T", 0.385, 0.25, 0.95, 1.7],
-              ["T", 0.615, 0.25, 0.95, 1.7],
-              ["T", 0.84, 0.25, 0.95, 1.7]
+              ["F", 0.19, 0.6, 1.25, 1.7],
+              ["F", 0.5, 0.6, 1.25, 1.7],
+              ["F", 0.81, 0.6, 1.25, 1.7]
             ]
           }
         ]
       },
       "walls": {
-        "l-1": [["T", 0.55, 1.1, 0.9, 1.6], ["T", 0.78, 1.1, 0.9, 1.6]],
+        "l-1": [["T", 0.55, 1.1, 0.9, 1.6], ["T", 0.9, 1.1, 0.9, 1.6]],
         "g1": [["T", 0.3, 1.1, 0.9, 1.6], ["T", 0.7, 1.1, 0.9, 1.6], ["T", 0.5, 4.6, 0.9, 1.3]],
         "l1": [["T", 0.2, 1.1, 0.9, 1.6], ["T", 0.8, 1.1, 0.9, 1.6], ["D", 0.5, 0.4]],
-        "g-1": [["T", 0.3, 1.1, 0.9, 1.6], ["T", 0.7, 1.1, 0.9, 1.6], ["T", 0.5, 4.6, 0.9, 1.3]]
+        "g-1": [
+          ["T", 0.3, 1.1, 0.9, 1.6],
+          ["T", 0.7, 1.1, 0.9, 1.6],
+          ["T", 0.5, 4.6, 0.9, 1.3],
+          ["X", 0.62, -1, 0.9, 1.3, "#96302b"],
+          ["K", 0.3, -0.8, 0.9, 0.6]
+        ]
       }
     },
     {
       "box": [302.8, -3452.2, -1.27, 2.4, 2.4, 6.8, 9.6],
       "shape": "hip",
       "wall": "white",
-      "roof": "#743a34",
+      "roof": "#83393c",
       "isOld": true,
       "base": 16.8,
       "parts": { "plinth": 0.3, "chimneys": [] },

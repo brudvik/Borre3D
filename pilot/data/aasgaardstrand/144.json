@@ -20,13 +20,13 @@
     {
       "box": [184, -3455, 1.56, 19.6, 6, 2.6, 4],
       "shape": "gable",
-      "wall": "#4c2a24",
-      "roof": "#645d58",
+      "wall": "#5d372b",
+      "roof": "#5a5054",
       "isOld": true,
       "base": 33.1,
       "parts": {
         "plinth": 1.9,
-        "plinthColour": "#8f8981",
+        "plinthColour": "#97908a",
         "trim": "#5f7f60",
         "chimneys": [[-0.8, 0.4, "white"]],
         "wings": [
@@ -88,7 +88,9 @@
       ["broadleaf", 188, -3478, 7],
       ["broadleaf", 204, -3440, 7],
       ["broadleaf", 210, -3466, 9],
-      ["broadleaf", 206, -3484, 9]
-    ]
+      ["broadleaf", 206, -3484, 9],
+      ["broadleaf", 195.5, -3437.5, 5.5]
+    ],
+    "clear": [[[186, -3466], [206, -3466], [207, -3444], [203, -3428], [186, -3428]]]
   }
 }

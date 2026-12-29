@@ -1,9 +1,13 @@
 {
   "id": "AASGAARDSTRAND-063",
-  "title": "Lite hvitt hus med lyst tak",
-  "facts": ["Lite hvitt hus med lyst platetak, i hagen nedenfor nr. 21"],
+  "title": "Lite kremgult hus med lyst tak",
+  "facts": [
+    "Lite hvitt hus med lyst platetak, i hagen nedenfor nr. 21",
+    "Huset var hvitt i 1960 og kremgult i 1963, med en liten terrasse og flaggstang i hagen"
+  ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002652, 002653)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (HTK-115459A)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115469)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
@@ -16,15 +20,17 @@
     {
       "box": [321.4, -3461.5, 0.39, 9, 7, 2.3, 4.6],
       "shape": "gable",
-      "wall": "white",
-      "roof": "#b1b0a9",
+      "wall": "#ddd3ae",
+      "roof": "#918f84",
       "base": 13.6,
-      "parts": { "plinth": 0.4 },
+      "parts": { "plinth": 0.4, "chimneys": [[1.2, 0.3, "zinc"]], "plinthColour": "#d6d0b8" },
       "walls": {
-        "g1": [["G", 0.45, 0.9, 1.6, 1]],
-        "l1": [["T", 0.6, 0.9, 1.1, 1], ["D", 0.3, 0.2]],
+        "g1": [["F", 0.55, 0.9, 1.8, 1.2]],
+        "l1": [["F", 0.7, 0.9, 0.9, 1.2], ["D", 0.25, 0.2]],
         "l-1": [["T", 0.3, 0.9, 1, 1], ["T", 0.7, 0.9, 1, 1]]
       }
     }
-  ]
+  ],
+  "colours": "Kremgult med lysegrått tak i 1963. Hvitt i 1960",
+  "garden": { "fences": [[[[316.4, -3462.4], [327, -3466.4], [329.6, -3460.4]], "masonry", 0.5]] }
 }

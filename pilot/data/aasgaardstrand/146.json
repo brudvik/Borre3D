@@ -24,7 +24,7 @@
       "isOld": true,
       "parts": {
         "plinth": 1.5,
-        "plinthColour": "#a39c90",
+        "plinthColour": "#e2dfd6",
         "chimneys": [[1.8, 0, "white"], [-3.6, 0, "white"]],
         "annexes": [
           {
@@ -76,7 +76,8 @@
             "roof": "lean",
             "wall": "#8a4a44"
           }
-        ]
+        ],
+        "plinthColour": "#7a2a2c"
       },
       "walls": { "l1": [["T", 0.35, 1.2, 1, 1.4], ["D", 0.65, 0.1]], "g1": [["k", 0.45, 3.6, 0.7, 1.1]] }
     },
@@ -98,7 +99,8 @@
       ["broadleaf", 351, -3471, 8],
       ["broadleaf", 346, -3448, 8],
       ["fruit", 371, -3487, 4]
-    ]
+    ],
+    "benches": [[300.8, -3410.5, -1.2, 1.8, "white"], [295, -3412.8, -1.2, 1.8, "white"]]
   },
   "replaces": [[343.6, -3456.2]]
 }
