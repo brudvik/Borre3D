@@ -1,0 +1,97 @@
+{
+  "id": "BORRE-239",
+  "title": "Gløersenhuset på Glenne",
+  "facts": [
+    "Her bodde forfatteren Inger Alver Gløersen",
+    "Brunt trehus med hvite vinduer, lyst tak, to piper og et inngangsparti med eget lite tak mot sør",
+    "Huset lå skjult bak store trær, busker og en steinmur. Huset står fortsatt, og både huset og veien er oppkalt etter henne"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 22277 fra 9. mai 1950 (Nasjonalbiblioteket)",
+    "Widerøes skråfoto nr. 103125 fra 3. september 1956 (Nasjonalbiblioteket)",
+    "Widerøes skråfoto nr. 128831 fra 24. juni 1959 (Nasjonalbiblioteket)",
+    "Widerøes fargefoto nr. 115413 fra 20. juli 1963 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Stedsnavnet Gløersenhuset i matrikkelen (Kartverket)"
+  ],
+  "missing": ["Når det ble bygd", "Bilder av huset på nært hold"],
+  "basis": "drawn",
+  "address": "Gløersenhuset, Gløersentunet 7",
+  "property": "12/47",
+  "buildings": [
+    {
+      "box": [-833.8, -295.8, 0, 13.5, 10.2, 3.1, 6.6],
+      "shape": "gable",
+      "wall": "brown",
+      "roof": "#a5a198",
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": [
+          [2.3, -0.3, "brick"],
+          [-1, -0.3, "brick"]
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -2.6,
+            "to": -0.4,
+            "out": 1.7,
+            "high": 3.05,
+            "low": 2.4,
+            "roof": "gable",
+            "features": [["D", 0.5, 0.3]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["S", 0.13, 1.1, 1.3, 1.4],
+          ["S", 0.58, 1.1, 1.3, 1.4],
+          ["S", 0.85, 1.1, 1.3, 1.4]
+        ],
+        "g1": [
+          ["S", 0.2, 1.1, 1.2, 1.4],
+          ["S", 0.78, 1.1, 1.2, 1.4],
+          ["T", 0.5, 3.9, 1.3, 1.4],
+          ["k", 0.32, 3.9, 0.45, 0.6],
+          ["k", 0.68, 3.9, 0.45, 0.6]
+        ],
+        "l-1": [
+          ["S", 0.15, 1.1, 1.1, 1.3],
+          ["S", 0.5, 1.1, 1.1, 1.3],
+          ["S", 0.83, 1.1, 1.1, 1.3]
+        ],
+        "g-1": [
+          ["S", 0.25, 1.1, 1.2, 1.4],
+          ["S", 0.75, 1.1, 1.2, 1.4],
+          ["T", 0.5, 3.9, 1.2, 1.3]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [-815.6, -305.5],
+          [-814.8, -289],
+          [-818.5, -284.8]
+        ],
+        "stone",
+        0.8
+      ]
+    ],
+    "trees": [["broadleaf", -814, -281, 12.5]],
+    "bushes": [
+      ["bush", -817.5, -306, 2.8],
+      ["bush", -818, -302, 3.2],
+      ["fruit", -818, -297, 4],
+      ["bush", -817.5, -292, 3],
+      ["bush", -824, -306, 3],
+      ["fruit", -828, -311, 4],
+      ["fruit", -835, -308, 4],
+      ["bush", -820.5, -288.5, 2.6]
+    ]
+  }
+}
