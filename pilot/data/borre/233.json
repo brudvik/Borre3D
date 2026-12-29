@@ -1,0 +1,40 @@
+{
+  "id": "BORRE-233",
+  "title": "Skur ved den inngjerdede plassen",
+  "facts": ["Lite skur ved en lys, firkantet plass på omtrent 20 × 20 meter mellom veien og sjøen"],
+  "sources": ["Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"],
+  "missing": ["Hva plassen og skuret ble brukt til", "Farge"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [327.4, -701.3, 1.17, 4.6, 3.8, 2.3, 3.5],
+      "shape": "gable",
+      "wall": "#7d776b",
+      "roof": "#a39f95",
+      "isOutbuilding": true,
+      "parts": {
+        "boarded": true
+      },
+      "walls": {
+        "l1": [["G2", 0.5, 0.05, 1.4, 1.9]],
+        "g1": [],
+        "g-1": [["k", 0.5, 1.2]],
+        "l-1": []
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [333, -695],
+          [351.8, -705.5],
+          [342.6, -723],
+          [326.3, -712]
+        ],
+        "grey",
+        1
+      ]
+    ]
+  }
+}
