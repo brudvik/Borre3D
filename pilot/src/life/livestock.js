@@ -1,6 +1,6 @@
 /**
  * @file Cows and horses at pasture, and the sheep in Borreparken. Which fields were pastures, and how many animals
- * there were, is assumed. The sheep are in Dagbladet's photos from the early 1960s.
+ * there were, is assumed in Borre. The sheep are in Dagbladet's photos from the early 1960s.
  */
 import { SCENE, TAU } from '../core/helpers.js';
 import { paint, standardMaterial } from '../core/materials.js';
@@ -56,6 +56,18 @@ const PASTURES = [
       [612, 40],
       [604, 4],
       [578, 8],
+    ],
+  },
+  {
+    // west of Damgata in Åsgårdstrand, in Widerøe's photo 115467 of 1963
+    shape: cowShape,
+    count: 6,
+    open: true,
+    corners: [
+      [-198, -3264],
+      [-146, -3264],
+      [-146, -3306],
+      [-202, -3306],
     ],
   },
 ];

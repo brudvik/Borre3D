@@ -1,0 +1,73 @@
+{
+  "id": "AASGAARDSTRAND-386",
+  "title": "Hvitt hus med skrå takside ved Damgata",
+  "facts": [
+    "Hvitt trehus over krattet på Bakkeåsen, på østsiden av Damgata",
+    "Taket gikk nesten ned til bakken på den ene halvdelen mot øst. Ved den andre sto en grønn dør",
+    "Nord for huset sto en lav, hvit bod med flatt tak i 1963. Loddfotoet fra 1960 viser den ikke"
+  ],
+  "sources": ["Fargefoto fra fly av Widerøe 20. juli 1963 (115468, 115596)", "Loddfoto fra 1960 (Norge i bilder)"],
+  "missing": ["Vinduene mot vest og nord er antatt", "Når huset ble bygd, er ikke kjent"],
+  "basis": "photo",
+  "colours": "Hvitt med mørkt, brunlilla tegltak",
+  "address": "Damgata 17",
+  "buildings": [
+    {
+      "box": [10.6, -3415.9, 1.56, 8.8, 6, 3.3, 6.3],
+      "wall": "white",
+      "roof": "#4a383a",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.3,
+        "plinthColour": "#d9d5ca",
+        "chimneys": [[-0.6, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -4.4,
+            "to": 1.2,
+            "out": 1.9,
+            "high": 3.2,
+            "low": 2.1,
+            "roof": "lean",
+            "wall": "white",
+            "roofColour": "#4a383a",
+            "features": [["k", 0.55, 0.5, 0.7, 1.5]]
+          },
+          {
+            "face": "g",
+            "from": -1.6,
+            "to": 1.2,
+            "out": 1.4,
+            "high": 2.8,
+            "low": 2.5,
+            "roof": "lean",
+            "wall": "white",
+            "roofColour": "#d9d8d0",
+            "sheet": true
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["X", 0.68, 0.3, 0.9, 1.9, "#1d7a4c"], ["F", 0.8, 1, 0.8, 1.3]],
+        "g-1": [["T", 0.35, 1.1, 1, 1.3], ["T", 0.7, 1.1, 1, 1.3], ["T", 0.5, 3.8, 0.9, 1.1]],
+        "l-1": [["T", 0.25, 1.1, 1, 1.3], ["T", 0.7, 1.1, 1, 1.3]],
+        "g1": [["T", 0.5, 3.8, 0.9, 1.1]]
+      }
+    },
+    {
+      "box": [11, -3405.2, 1.5, 4, 2.8, 2.1, 2.2],
+      "shape": "flat",
+      "wall": "white",
+      "roof": "#dcdad2",
+      "isOutbuilding": true,
+      "from": "1963-07-20",
+      "parts": { "plinth": 0.1 },
+      "walls": { "l1": [["D", 0.3, 0.05], ["k", 0.7, 1, 0.6, 0.6]] }
+    }
+  ],
+  "garden": {
+    "clear": [[[5, -3426], [17, -3426], [27, -3424], [35, -3414], [35, -3376], [5, -3376]]],
+    "bushes": [["bush", 8, -3421.6, 2], ["bush", 16, -3422.5, 1.8], ["broadleaf", 14.6, -3401.5, 2.6]]
+  }
+}

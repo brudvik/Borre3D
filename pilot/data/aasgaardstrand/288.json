@@ -13,15 +13,15 @@
   ],
   "missing": ["Veggene mot vest og nord"],
   "basis": "photo",
-  "colours": "Oransjebrunt med lyst oransje tak",
+  "colours": "Oransjebrunt med oransje tegltak",
   "address": "Damgata 25",
   "property": "2/147",
   "buildings": [
     {
       "box": [-13.6, -3288.2, -1.25, 10, 8, 3.4, 6.4],
       "shape": "gable",
-      "wall": "#c9793f",
-      "roof": "#a87f5e",
+      "wall": "#a8682c",
+      "roof": "#a5634a",
       "parts": { "plinth": 0.6, "chimneys": [[-2, 0.3, "brick"]] },
       "walls": {
         "l-1": [["F", 0.25, 1, 1.1, 1.1], ["F", 0.75, 1, 1.1, 1.1]],
@@ -31,12 +31,5 @@
       }
     }
   ],
-  "garden": {
-    "trees": [
-      ["broadleaf", -5, -3295, 9],
-      ["broadleaf", -3, -3288, 8],
-      ["broadleaf", -20, -3298, 6],
-      ["broadleaf", -7, -3279, 7]
-    ]
-  }
+  "garden": { "trees": [["broadleaf", -3, -3288, 8], ["broadleaf", -20, -3298, 6], ["broadleaf", -7, -3279, 7]] }
 }

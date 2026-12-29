@@ -3,10 +3,12 @@
   "title": "Lysegult hus med rosa tak og ark",
   "facts": [
     "Høyt, lysegult hus med bredt ark mot fjorden og store løvtrær omkring",
-    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963",
+    "Ei lita, blå bu sto i hagen mot sør i 1963"
   ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115467, 115470)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115468, 115595, HTK-115459A)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
@@ -20,15 +22,39 @@
     {
       "box": [26.9, -3300.4, -1.53, 10, 8.2, 4.4, 7.6],
       "shape": "gable",
-      "wall": "#e6dfc0",
-      "roof": "#7f514d",
-      "parts": { "plinth": 0.8, "chimneys": [], "raised": [{ "back": true, "from": -3.4, "to": 2.4, "eave": 6 }] },
+      "wall": "#d3cbab",
+      "roof": "#734643",
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [[-0.5, -0.3, "brick"]],
+        "dormers": [
+          {
+            "at": 0.4,
+            "width": 4.4,
+            "sill": 4.9,
+            "eave": 6.3,
+            "ridge": 7.2,
+            "shape": "lean",
+            "back": true,
+            "features": [["F", 0.5, 5, 1.2, 1.2]]
+          }
+        ]
+      },
       "walls": {
-        "l-1": [["G", 0.5, 4.5, 2.2, 0.9], ["F", 0.22, 1.2, 1.1, 1.1], ["F", 0.75, 1.2, 1.1, 1.1]],
+        "l-1": [["F", 0.45, 1.2, 1.2, 1.2], ["F", 0.85, 1.2, 1.1, 1.1]],
         "g1": [["F", 0.3, 1.2, 1.1, 1.1], ["F", 0.7, 1.2, 1.1, 1.1], ["F", 0.5, 4.6, 1.1, 1.2]],
         "g-1": [["F", 0.3, 1.2, 1.1, 1.1], ["F", 0.7, 1.2, 1.1, 1.1], ["F", 0.5, 4.6, 1.1, 1.1]],
         "l1": [["D", 0.5, 0.2], ["F", 0.2, 1.2, 1.1, 1.1], ["F", 0.8, 1.2, 1.1, 1.1]]
       }
+    },
+    {
+      "box": [25.4, -3314.5, -1.53, 2.6, 2.2, 2.2, 2.4],
+      "shape": "flat",
+      "wall": "#3c5a86",
+      "roof": "#4a5c78",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.05 },
+      "walls": { "l-1": [["D", 0.5, 0.05]] }
     }
   ],
   "garden": {
