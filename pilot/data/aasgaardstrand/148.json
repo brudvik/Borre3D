@@ -1,0 +1,43 @@
+{
+  "id": "AASGAARDSTRAND-148",
+  "title": "Badehuset på stranda under Munchs hus",
+  "facts": [
+    "Lite hvitt badehus med åpne, buede dører og flatt tak, der en kort brygge gikk ut i fjorden",
+    "Trapp og murt terrasse førte opp i parken ovenfor"
+  ],
+  "sources": ["Fargefoto fra fly av Widerøe 20. juli 1963 (HTK-115459A)", "Loddrett flyfoto 1960 (norgeibilder.no)"],
+  "missing": ["Hvem som eide badehuset", "Bildet er fra 1963. Loddfotoet fra 1960 viser brygga og taket"],
+  "basis": "photo",
+  "colours": "Hvitt med grått tak",
+  "buildings": [
+    {
+      "box": [350.6, -3389.6, 0.25, 11.6, 3.4, 2.3, 2.6],
+      "shape": "flat",
+      "wall": "white",
+      "roof": "#8d8c88",
+      "isOutbuilding": true,
+      "base": 1.6,
+      "parts": { "plinth": 0.4, "plinthColour": "#bdb8ab" },
+      "walls": { "l1": [["O", 0.2, 0.1, 0.9, 1.8], ["O", 0.55, 0.1, 0.9, 1.8], ["O", 0.75, 0.1, 0.9, 1.8]] }
+    },
+    {
+      "box": [360.8, -3387, 0.25, 8.6, 1.8, 0.6, 0.65],
+      "shape": "flat",
+      "wall": "#8a7f72",
+      "roof": "#9a9082",
+      "isOutbuilding": true,
+      "base": 0.6,
+      "parts": { "plinth": 0.1, "trim": "#8a7f72" },
+      "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 340.5, -3380, 10],
+      ["broadleaf", 334, -3376, 10],
+      ["broadleaf", 326, -3372, 9],
+      ["broadleaf", 318, -3381, 8],
+      ["broadleaf", 314, -3391, 8]
+    ]
+  }
+}
