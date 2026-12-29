@@ -2,40 +2,339 @@
   "id": "AASGAARDSTRAND-001",
   "title": "Grand Hotell",
   "facts": [
-    "Gården på tomten ble bygd i 1789 av skipsreder Christen Endresen",
-    "Truls Krog eide den fra 1864, og datteren Carstence startet «Frk. Krogs Privathotel» her",
-    "Navnet Grand Hotel står på bykartet fra 1928",
-    "I 1960 hadde hotellet en stor glassveranda mot gata og fjorden, over en åpen buegang"
+    "Gården på tomten ble bygd i 1798 av skipsreder Christen Endresen, som en av byens tre «søstergårder»",
+    "Truls Krogh overtok den omkring 1860, og datteren Carstense drev hotell her fra 1880-årene",
+    "Bernhard Johansen kjøpte stedet i 1905 og ga det navnet Grand Hotel",
+    "Trehuset brant i mai 1930, og hotellet ble bygd opp igjen i betong",
+    "Hotellfagskolen holdt til her fra 1946 til 1965",
+    "I 1960 hadde hotellet en stor glassveranda mot gata og fjorden, over en åpen buegang",
+    "Foran buegangen lå en gruset terrasse med en lav hekk, og plenen gikk ut til en mur med hvitt stakittgjerde mot kaia. Nord for hotellet var det nyplantet frukthage",
+    "Den lange sidebygningen bak hotellet brant i 1962"
   ],
   "sources": [
-    "Flyfoto av Widerøe 1959 (128887), 19. juli 1960 (002626, 002627) og 20. juli 1963 (115457, 115471)",
+    "Flyfoto av Widerøe 24. juni 1959 (128887), 19. juli 1960 (002626, 002627) og 20. juli 1963 (115457, 115471, 115482). Hagen, trærne på kaia og sidebygningen er målt i dem",
     "Flyfoto av Widerøe 1947 (BK-4541), som viser veggen mot gårdsplassen",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Borreminne 1989 s. 31 og 1991 om ballastplassene (borreminne.com)",
-    "lokalhistoriewiki.no, Åsgårdstrand Eiendomsregister"
+    "lokalhistoriewiki.no, Åsgårdstrand Eiendomsregister",
+    "Lokalhistorisk senter i Horten, «Havnegaten med Grand Hotel»",
+    "DIVE-analyse for Åsgårdstrand, 2016, om brannen i 1962 og hotellfagskolen"
   ],
   "missing": [
-    "Når huset fikk den formen det hadde i 1960",
     "Gavlen mot nord",
-    "Trappen fra verandaen til hagen, som er skjult bak bjørka på bildene"
+    "Trappen fra verandaen til hagen, som er skjult bak bjørka på bildene",
+    "Nordsiden av sidebygningen",
+    "Hva slags busker som sto i hekken, og hvilke frukttrær det var"
   ],
   "basis": "photo",
   "colours": "Hvite vegger, grå puss i kjelleren og mørkt, glasert tegltak",
   "address": "Havnegata 6",
   "property": "113/23",
   "buildings": [
-    { "box": [417.5, -3666.9, 1.92, 27, 9, 8.8, 11.4], "base": 4.9, "shape": "hip", "wall": "white", "roof": "#30323a", "drawn": true },
-    { "box": [425.4, -3667, 1.92, 29.2, 4.1, 6, 6.2], "base": 4.9, "shape": "flat", "wall": "white", "roof": "#7d7a72", "drawn": true }
+    {
+      "box": [417.5, -3666.9, 1.92, 27, 9, 8.8, 11.4],
+      "base": 4.9,
+      "shape": "hip",
+      "wall": "white",
+      "roof": "#30323a",
+      "drawn": true
+    },
+    {
+      "box": [425.4, -3667, 1.92, 29.2, 4.1, 6, 6.2],
+      "base": 4.9,
+      "shape": "flat",
+      "wall": "white",
+      "roof": "#7d7a72",
+      "drawn": true
+    },
+    {
+      "box": [395, -3675, 0.47, 20, 7.05, 5.16, 7.36],
+      "base": 9.67,
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#8d5140",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.1,
+        "deep": 3,
+        "chimneys": [
+          [1, -1, "brick"],
+          [9.2, -2.6, "brick"]
+        ],
+        "boarded": false
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.17, 0.2],
+          ["T", 0.3, 0.9, 1, 1.3],
+          ["T", 0.4, 0.9, 1, 1.3],
+          ["T", 0.62, 0.9, 1, 1.3],
+          ["T", 0.8, 0.9, 1, 1.3],
+          ["T", 0.08, 3.3, 0.95, 1.35],
+          ["T", 0.2, 3.3, 0.95, 1.35],
+          ["T", 0.32, 3.3, 0.95, 1.35],
+          ["D", 0.5, 2.95],
+          ["A", 0.5, 2.95, 2, 1],
+          ["T", 0.64, 3.3, 0.95, 1.35],
+          ["T", 0.78, 3.3, 0.95, 1.35],
+          ["T", 0.91, 3.3, 0.95, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.15, 3.3, 0.95, 1.35],
+          ["T", 0.4, 3.3, 0.95, 1.35],
+          ["T", 0.62, 3.3, 0.95, 1.35],
+          ["T", 0.85, 3.3, 0.95, 1.35]
+        ],
+        "g1": [
+          ["t", 0.5, 5.5, 0.6, 0.8],
+          ["T", 0.28, 3.3, 0.95, 1.35],
+          ["T", 0.72, 3.3, 0.95, 1.35],
+          ["D", 0.5, 0.2]
+        ],
+        "g-1": [
+          ["T", 0.3, 3.3, 0.95, 1.35],
+          ["T", 0.7, 3.3, 0.95, 1.35]
+        ]
+      }
+    }
   ],
   "garden": {
-    "clear": [[[404, -3645], [430, -3637], [450, -3671], [416, -3686], [404, -3656]]],
-    "level": [[4.85, [[414, -3686], [429, -3680], [436, -3676], [425.5, -3646], [417, -3649]]]],
-    "fences": [
-      [[[431.5, -3678.9], [448.2, -3672.4]], "masonry", 1],
-      [[[446.6, -3670.6], [437.9, -3654.2], [429.6, -3639.4]], "pickets", 1],
-      [[[398.3, -3631], [404.7, -3644], [406.6, -3650.5]], "masonry", 1.1]
+    "clear": [
+      [
+        [404, -3645],
+        [430, -3637],
+        [450, -3671],
+        [416, -3686],
+        [404, -3656]
+      ],
+      [
+        [396.5, -3634],
+        [396.5, -3617],
+        [418, -3610],
+        [432, -3638],
+        [408, -3648]
+      ],
+      [
+        [384, -3690],
+        [384, -3668],
+        [408, -3658],
+        [414, -3680]
+      ]
     ],
-    "hedges": [[[[430.6, -3646.5], [436.5, -3662.5]], 1.1, 1.3]],
-    "trees": [["birch", 439.2, -3664.5, 12.5]]
+    "level": [
+      [
+        2.95,
+        [
+          [430.8, -3640.7],
+          [435.3, -3650.2],
+          [440.2, -3660.5],
+          [437.7, -3659.4],
+          [432.8, -3649.1],
+          [428.3, -3639.6]
+        ]
+      ],
+      [
+        3.6,
+        [
+          [428.3, -3639.6],
+          [432.8, -3649.1],
+          [437.7, -3659.4],
+          [435.4, -3658.3],
+          [430.5, -3648.0],
+          [426.0, -3638.5]
+        ]
+      ],
+      [
+        4.3,
+        [
+          [426.6, -3644.6],
+          [430.8, -3653.8],
+          [435.8, -3664.4],
+          [433.5, -3665.4],
+          [425, -3654.5],
+          [417.5, -3652],
+          [417, -3648.6]
+        ]
+      ],
+      [
+        4.6,
+        [
+          [417.5, -3652],
+          [425, -3654.5],
+          [429.8, -3653.8],
+          [433.5, -3662],
+          [424, -3662],
+          [417, -3655]
+        ]
+      ],
+      [
+        4.85,
+        [
+          [414, -3686],
+          [429, -3680],
+          [436, -3676],
+          [432.6, -3660],
+          [422, -3658]
+        ]
+      ]
+    ],
+    "fences": [
+      [
+        [
+          [430.5, -3679],
+          [438.5, -3676.3],
+          [441.6, -3674]
+        ],
+        "masonry",
+        1
+      ],
+      [
+        [
+          [446.1, -3670.8],
+          [441.6, -3661.2],
+          [436.7, -3650.9],
+          [432.2, -3641.4]
+        ],
+        "capped",
+        0.5,
+        2.95
+      ],
+      [
+        [
+          [430.7, -3638],
+          [420.3, -3614],
+          [418.6, -3610.6]
+        ],
+        "capped",
+        0.5,
+        2.55
+      ],
+      [
+        [
+          [398.3, -3631],
+          [404.7, -3644],
+          [406.6, -3650.5]
+        ],
+        "masonry",
+        1.1
+      ],
+      [
+        [
+          [424.5, -3639.7],
+          [429.9, -3637.9]
+        ],
+        "masonry",
+        0.12
+      ],
+      [
+        [
+          [441.6, -3674],
+          [442.6, -3673.2]
+        ],
+        "pickets",
+        1
+      ],
+      [
+        [
+          [445.1, -3671.5],
+          [446.1, -3670.8]
+        ],
+        "pickets",
+        1
+      ]
+    ],
+    "hedges": [
+      [
+        [
+          [427, -3646.6],
+          [429.8, -3654],
+          [433.4, -3662.4]
+        ],
+        0.9,
+        1.4
+      ],
+      [
+        [
+          [397, -3619.6],
+          [406, -3616.2],
+          [416.5, -3612.6]
+        ],
+        1.7,
+        1.4
+      ],
+      [
+        [
+          [385.5, -3636],
+          [385, -3622]
+        ],
+        1.6,
+        1.6
+      ]
+    ],
+    "trees": [
+      ["birch", 439.2, -3664.5, 12.5],
+      ["broadleaf", 457, -3668.3, 4.9],
+      ["broadleaf", 454.9, -3663.7, 4.6],
+      ["broadleaf", 452.8, -3659.1, 5.1],
+      ["broadleaf", 450.5, -3654.7, 4.7],
+      ["broadleaf", 448.3, -3650.1, 4.9],
+      ["broadleaf", 446.1, -3645.5, 4.6],
+      ["broadleaf", 444.1, -3640.9, 5.1],
+      ["broadleaf", 442, -3636.3, 4.7],
+      ["broadleaf", 439.9, -3631.7, 4.9],
+      ["broadleaf", 437.8, -3627.1, 4.6],
+      ["broadleaf", 435.6, -3622.5, 5.1],
+      ["broadleaf", 433.5, -3617.9, 4.7]
+    ],
+    "bushes": [
+      ["broadleaf", 407.4, -3639, 1.8],
+      ["broadleaf", 405.9, -3635.5, 1.5],
+      ["broadleaf", 403.8, -3631.6, 2.0],
+      ["broadleaf", 401.3, -3627.8, 1.7],
+      ["broadleaf", 409, -3632.9, 1.6],
+      ["broadleaf", 407.8, -3630.3, 1.9],
+      ["broadleaf", 410.6, -3636.5, 1.4],
+      ["broadleaf", 413.2, -3633.2, 1.8],
+      ["broadleaf", 411.3, -3628.6, 1.8],
+      ["broadleaf", 409.3, -3624.9, 1.5],
+      ["broadleaf", 405.1, -3625.9, 2.0],
+      ["broadleaf", 413.2, -3623.4, 1.7],
+      ["broadleaf", 405.8, -3620.9, 1.6],
+      ["broadleaf", 411.8, -3619.4, 1.9],
+      ["broadleaf", 417.8, -3631.5, 1.4],
+      ["broadleaf", 419.3, -3635.2, 1.8],
+      ["broadleaf", 418, -3622, 1.8],
+      ["broadleaf", 419.9, -3625.8, 1.5],
+      ["broadleaf", 421.7, -3630.5, 2.0],
+      ["broadleaf", 415.6, -3627.9, 1.7]
+    ],
+    "benches": [
+      [434.2, -3643.4, -1.13, 3.2],
+      [438.7, -3652.8, -1.13, 3.6],
+      [442.7, -3661.3, -1.13, 3.4],
+      [468.7, -3656.7, -1.35, 3.4, "white", 1.85],
+      [464.5, -3649.8, -1.35, 3.6, "white", 1.85],
+      [451.9, -3623.7, -1.25, 3.1, "white", 1.85],
+      [460.6, -3639, -1.2, 3.2, "white", 1.85]
+    ],
+    "gateposts": [
+      [442.8, -3673, 0.6, 1.5],
+      [444.9, -3671.6, 0.6, 1.5]
+    ],
+    "poles": [
+      [435.1, -3646.3, 7],
+      [458.6, -3634.5, 7]
+    ],
+    "washing": [[404.6, -3643.6, 2.2]],
+    "tents": [[390, -3640.2, 0.5, 2.9, 2.3]],
+    "beds": [
+      [
+        [
+          [434, -3676.4],
+          [438.6, -3674.6]
+        ],
+        1
+      ]
+    ]
   }
 }
