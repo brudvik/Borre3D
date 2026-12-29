@@ -1,0 +1,82 @@
+{
+  "id": "BORRE-229",
+  "title": "Bolighuset på Køltzow gartneri",
+  "facts": [
+    "Hører til Køltzow gartneri, som startet i 1929. Sven Zettergren var bestyrer. Senere drev Isak Dahl og sønnen Odd gartneriet, og solgte grønnsaker og blomster på Torvet i Horten.",
+    "Lyst hus med en tverrstilt del mot øst, vendt mot drivhusene"
+  ],
+  "sources": [
+    "Borreminne 2009, s. 104–107, om gartneriene i Borre",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Adressebok for Vestfold fylke og Drammen 1960/61",
+    "Kart fra 1954 og 1964"
+  ],
+  "missing": ["Bilder av gartneriet", "Farge og vinduer"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [278.4, -719.2, -0.58, 11.8, 7.4, 3.6, 6.6],
+      "shape": "gable",
+      "wall": "#e6d6ab",
+      "roof": "#8f8076",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[-1, 0.2, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -3.6,
+            "to": 2,
+            "out": 3,
+            "high": 4.4,
+            "low": 3,
+            "roof": "gable",
+            "features": [["G", 0.5, 1.1, 1.8, 1.3]]
+          },
+          {
+            "face": "l",
+            "back": true,
+            "from": -3.6,
+            "to": -1.4,
+            "out": 1.4,
+            "high": 2.9,
+            "low": 2.6,
+            "roof": "lean",
+            "features": [["D", 0.5, 0.35]]
+          }
+        ]
+      },
+      "walls": {
+        "g1": [["T", 0.5, 3.9, 1.0, 1.2]],
+        "g-1": [
+          ["T", 0.28, 1.2, 1.0, 1.2],
+          ["T", 0.72, 1.2, 1.0, 1.2],
+          ["T", 0.5, 3.9, 1.0, 1.2]
+        ],
+        "l1": [
+          ["T", 0.14, 1.2, 1.0, 1.2],
+          ["T", 0.38, 1.2, 1.0, 1.2],
+          ["T", 0.62, 1.2, 1.0, 1.2],
+          ["T", 0.86, 1.2, 1.0, 1.2]
+        ],
+        "l-1": [
+          ["T", 0.14, 1.2, 1.0, 1.2],
+          ["T", 0.4, 1.2, 1.0, 1.2]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 272.5, -699, 6],
+      ["broadleaf", 277, -704.5, 7],
+      ["broadleaf", 282.5, -705.5, 7],
+      ["broadleaf", 288, -704.5, 7],
+      ["broadleaf", 292.5, -703.5, 6],
+      ["fruit", 288, -713, 3.6],
+      ["fruit", 283, -731, 3.8],
+      ["fruit", 289.5, -720, 3.4]
+    ]
+  }
+}
