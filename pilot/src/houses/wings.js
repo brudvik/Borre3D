@@ -131,7 +131,7 @@ export function addWing(house, wing) {
  * @param {Object} build - builder of the house
  * @param {Object} wing - `e` is the side of the wing; the rest is worked out in addWing
  */
-function addWingSlope(build, { e, at, outline, out, isHip, half, behind, roofMat, boards }) {
+export function addWingSlope(build, { e, at, outline, out, isHip, half, behind, roofMat, boards }) {
   const [[a0, y0], [a1, y1]] = outline,
     reach = isHip ? SIDE_OVERHANG : FRONT_OVERHANG,
     low = y0 - (SIDE_OVERHANG * (y1 - y0)) / (a0 - a1),

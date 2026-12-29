@@ -4,6 +4,7 @@
 import { createBuilder } from '../core/builder.js';
 import { paint } from '../core/materials.js';
 import { addAnnex, addChimneys } from './annexes.js';
+import { addDormer } from './dormers.js';
 import { assumedFeatures } from './assumed-features.js';
 import { FACADES, OLD_HOUSE, OUTBUILDING, ROOF_COLOURS, WALL_COLOURS, sharedTile } from './house-types.js';
 import { addGabledRoof, addHippedRoof } from './roofs.js';
@@ -192,6 +193,7 @@ export function buildHouse(record, parts = PARTS[record.name] || {}, drawn = FAC
   addTrim(house);
   for (const wing of wings) addWing(house, wing);
   for (const part of parts.raised || []) addRaisedPart(house, part);
+  for (const dormer of parts.dormers || []) addDormer(house, dormer);
   for (const annex of parts.annexes || []) addAnnex(house, annex);
 
   if (name == 'toetasjes')

@@ -14,7 +14,7 @@ is never used again for another house.
 | `buildings[].isOutbuilding`, `isOld` | Sheds and garages, and houses with small-paned windows |
 | `buildings[].drawn` | True when the building is drawn by hand in `src/landmarks/` |
 | `buildings[].base` | Height of the ground floor above the sea. Without it, the house stands on the highest corner of the ground |
-| `buildings[].parts` | As in `house-parts.json` |
+| `buildings[].parts` | As in `house-parts.json`. `dormers` stand on the roof: `at`, `width`, `sill`, `eave`, `ridge`, `shape` (`gable` or `lean`), `back`, `features` |
 | `buildings[].walls` | Windows and doors on `l1`, `l-1`, `g1` and `g-1`, as in `facades.json` |
 | `garden.fences` | `[line, kind, height]`, where the kind is `boards`, `pickets`, `rail`, `grey`, `masonry` or `stone` |
 | `garden.hedges` | `[line, height, width]` |
