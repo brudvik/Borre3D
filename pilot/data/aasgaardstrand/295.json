@@ -1,0 +1,42 @@
+{
+  "id": "AASGAARDSTRAND-295",
+  "title": "Rødt, lavt hus ved jordet",
+  "facts": [
+    "Lavt, rødt hus med lysegrønt tak på kanten av det store jordet",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115466, 115595)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Rødt med hvite vinduer og lysegrønt tak",
+  "address": "Damgata 26A",
+  "property": "2/152",
+  "buildings": [
+    {
+      "box": [-108.7, -3227.8, -1.15, 13.6, 10, 2.8, 4.4],
+      "shape": "gable",
+      "wall": "#9a3b38",
+      "roof": "#a9c3b6",
+      "parts": { "plinth": 0.5, "chimneys": [[0.4, 0, "brick"]] },
+      "walls": {
+        "l-1": [["F", 0.15, 1, 1, 1.2], ["F", 0.4, 1, 1, 1.2], ["F", 0.65, 1, 1, 1.2], ["F", 0.88, 1, 1, 1.2]],
+        "g1": [["F", 0.3, 1, 1.1, 1.1], ["F", 0.7, 1, 1.1, 1.1]],
+        "g-1": [["F", 0.3, 1, 1.1, 1.1], ["F", 0.7, 1, 1.1, 1.1]],
+        "l1": [["D", 0.5, 0.1], ["F", 0.2, 1, 1.1, 1.1], ["F", 0.8, 1, 1.1, 1.1]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", -96, -3222, 9],
+      ["broadleaf", -94, -3229, 8],
+      ["broadleaf", -114, -3212, 6],
+      ["broadleaf", -99, -3240, 6]
+    ]
+  }
+}
