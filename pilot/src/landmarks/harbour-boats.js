@@ -1,59 +1,44 @@
 /**
- * @file The boats in the harbour of Åsgårdstrand: rowing boats and small motor boats along the quay and the piers, two
- * sailing boats, and boats drawn up on land.
+ * @file The boats in the harbour of Åsgårdstrand: rowing boats and small motor boats along the quay and the piers,
+ * sailing boats, two fishing boats, and boats drawn up on land.
  *
- * Places follow the aerial photo of 1960, and colours those of 1960 and 1963.
+ * Places follow the aerial photo of 1960, and colours those of 1960 and 1963. The fishing boats are from 1958.
  */
 import { createBuilder } from '../core/builder.js';
 import { paint } from '../core/materials.js';
 import { obstacles } from '../core/meshes.js';
 import { groundHeight } from '../core/terrain.js';
+import { SEA_LEVEL } from '../ferry/berths.js';
+import { hullPoint } from './boat-hull.js';
+import { boatShape, buildBoat, draught } from './boat-model.js';
+import { createFleet, tone } from './fleet.js';
 
-/** Varnished planks, as most small boats had. */
-const VARNISH = paint('#a8733a', { side: 2 });
+/** Trestles under the boats on land. */
+const TRESTLE = paint('#8a7354', { kind: 1 });
 
-/** Colours of the hulls. */
-const HULLS = [
-  paint('#e6e3d9', { side: 2 }),
-  VARNISH,
-  paint('#8f5a2c', { side: 2 }),
-  paint('#cfc9b8', { side: 2 }),
-  paint('#6f2f27', { side: 2 }),
-  paint('#7e9a8c', { side: 2 }),
-];
+/** Colours of the buoys. */
+const BUOYS = ['#e4e0d2', '#e4e0d2', '#c9622c', '#b3322c'];
 
-/** Thwarts, floors and masts. */
-const BOAT_WOOD = paint('#b98d58', { side: 2 });
-
-/** White decks and cabins. */
-const DECK_WHITE = paint('#ece9df', { side: 2 });
-
-/** Dark windows of the cabins. */
-const CABIN_GLASS = paint('#2b3338');
-
-/** Ropes and rigging. */
-const RIGGING = paint('#6b6458');
-
-/** Boats on the water: x, y, direction in degrees, length, colour, and `cabin` or `mast`. */
+/** Boats on the water, as for buildBoat. The first fifteen lie along the quay, with the stem towards it. */
 const AFLOAT = [
-  [430.5, -3557.5, 25, 4.4, 0],
-  [431.8, -3561, 25, 4.2, 1],
-  [433.8, -3566, 28, 4.6, 0],
-  [436.6, -3567.6, 25, 4.2, 5],
-  [437.2, -3572, 25, 4.4, 0],
-  [440.5, -3579, 30, 4.6, 1],
-  [443.2, -3591.6, 20, 3.6, 0],
-  [447.2, -3601.5, -80, 5, 1],
-  [452.8, -3607.6, 25, 5.6, 0, 'mast'],
-  [458.8, -3621.4, 28, 5, 0],
-  [465.6, -3631, 3, 9.2, 0, 'cabin'],
-  [467.3, -3636.8, 60, 5.6, 2],
-  [468.6, -3643, 25, 5, 0],
-  [469.8, -3646.6, -45, 5, 1],
-  [471.6, -3651, 25, 4.4, 3],
+  [430.5, -3557.5, 205, 4.4, 0],
+  [431.8, -3561, 205, 4.2, 1],
+  [433.8, -3566, 208, 4.6, 0],
+  [436.6, -3567.6, 205, 4.2, 5],
+  [437.2, -3572, 205, 4.4, 0],
+  [440.5, -3579, 210, 5.4, 0],
+  [443.2, -3591.6, 200, 3.6, 0],
+  [447.2, -3601.5, 100, 5, 1],
+  [452.8, -3607.6, 205, 5.6, 1, 'mast'],
+  [458.8, -3621.4, 208, 5, 0],
+  [465.6, -3631, 183, 9.2, 0, 'cabin'],
+  [467.3, -3636.8, 240, 5.6, 2],
+  [468.6, -3643, 205, 5, 0],
+  [469.8, -3646.6, 135, 5, 1],
+  [471.6, -3651, 205, 4.4, 3],
   [478.7, -3656.8, 70, 4.6, 0],
   [482.6, -3653.9, 100, 5, 1],
-  [484.8, -3653.4, 100, 4.6, 0],
+  [484.8, -3653.4, 100, 4.6, 6],
   [488, -3651.6, 95, 5.4, 2],
   [491.2, -3649.8, 95, 4.8, 1],
   [494.2, -3648.4, 100, 5.4, 0, 'cabin'],
@@ -66,7 +51,7 @@ const AFLOAT = [
   [516.6, -3639, 95, 5.2, 0],
   [519.4, -3637, 100, 6.8, 0, 'cabin'],
   [521.6, -3636.2, 95, 6, 1],
-  [525, -3634.6, 95, 5, 2],
+  [525, -3634.6, 95, 5, 7],
   [529.5, -3607.9, 178, 7, 0, 'cabin'],
   [458.3, -3537.4, 100, 5.4, 0],
   [460.4, -3537, 95, 5.2, 1],
@@ -75,6 +60,9 @@ const AFLOAT = [
   [475.6, -3533.4, 95, 7, 0, 'mast'],
   [478.6, -3533, 95, 6, 0],
   [483.8, -3529.8, 90, 5, 1],
+  // fishing boats, which lay in the harbour in 1958
+  [531.2, -3577.3, 113, 11.2, 0, 'cutter'],
+  [497.5, -3588.5, 32, 10.4, 2, 'cutter'],
 ];
 
 /** Boats on land, some of them upside down or under a cover. */
@@ -87,138 +75,115 @@ const ASHORE = [
   [423.4, -3591.4, 25, 6.2, 2],
   [428.4, -3589, 25, 6, 1],
   [433.4, -3593.4, 30, 5.6, 1],
-  [429.9, -3605.8, 8, 5, 0],
-  [430.9, -3608.4, 8, 5.6, 0],
 ];
 
 /**
- * Cross section of a hull.
+ * An end of a boat at the gunwale, in metres east and north and height.
  *
- * @param {number} u - from -1 at the stern to 1 at the stem
- * @param {number} long - length of the boat in metres
- * @param {boolean} hasDeck - a bigger boat with higher sides
+ * @param {Array} boat - as for buildBoat
+ * @param {number} u - 1 at the stem and -1 at the stern
  */
-function hullSection(u, long, hasDeck) {
-  const beam = (hasDeck ? 0.165 : 0.17) * long;
-  const wide = beam * (u > 0 ? (1 - u ** 2.3) ** 0.8 : 1 - 0.45 * Math.abs(u) ** 2.6) + 0.015;
-  const top = (hasDeck ? 0.14 : 0.115) * long * (1 + 0.45 * u ** 2);
-  const keel = 0.01 + 0.24 * Math.abs(u) ** 4;
-  const X = (u * long) / 2;
-  return [
-    [X, top, -wide],
-    [X, keel + top * 0.35, -wide * 0.78],
-    [X, keel, 0],
-    [X, keel + top * 0.35, wide * 0.78],
-    [X, top, wide],
-  ];
+function boatEnd(boat, u) {
+  const [x, y, degrees] = boat;
+  const [X, Y] = hullPoint(boatShape(boat), u, 1);
+  const angle = (degrees * Math.PI) / 180;
+  return [x + Math.cos(angle) * X, y + Math.sin(angle) * X, SEA_LEVEL - draught(boat) + Y];
 }
 
 /**
- * Half the width inside a hull at some height above the lowest point of the keel.
+ * Builds boats that lie on the water, and draws them as one mesh with those on land.
  *
- * @param {number[][]} section - from hullSection
- * @param {number} height - metres
+ * @param {Array[]} afloat - as for buildBoat
+ * @param {Array[]} [ashore] - as for buildBoat
+ * @param {Function} [tieUp] - called with the fleet, each boat afloat and its place
  */
-function widthInHull([[, top, side], [, bilge, low], [, keel]], height) {
-  const share = (from, to) => Math.min(1, Math.max(0, (height - from) / (to - from)));
-  const inner = Math.abs(low);
-  return height < bilge ? inner * share(keel, bilge) : inner + (Math.abs(side) - inner) * share(bilge, top);
-}
-
-/**
- * Builds the mast, the boom and the rigging of a sailing boat.
- *
- * @param {Object} build - builder of the boat
- * @param {number} long - length of the boat in metres
- */
-function addRig(build, long) {
-  const high = long * 1.15;
-  build.add(new THREE.CylinderGeometry(0.035, 0.055, high, 6), BOAT_WOOD, long * 0.12, high / 2 + 0.4, 0);
-  build.box(long * 0.42, 0.22, 0.2, DECK_WHITE, -long * 0.1, 1.35, 0);
-  // the ends are at the gunwale, which is higher at the bow and the stern
-  for (const [X, Z, end] of [
-    [long / 2, 0, long * 0.2],
-    [-long / 2, 0, long * 0.2],
-    [long * 0.08, long * 0.16, long * 0.14],
-    [long * 0.08, -long * 0.16, long * 0.14],
-  ]) {
-    const [dx, dy] = [X - long * 0.12, end - (high + 0.3)];
-    const reach = Math.hypot(dx, dy, Z);
-    const stay = new THREE.CylinderGeometry(0.008, 0.008, reach, 3);
-    const turn = new THREE.Quaternion().setFromUnitVectors(
-      new THREE.Vector3(0, 1, 0),
-      new THREE.Vector3(dx, dy, Z).normalize(),
-    );
-    stay.applyMatrix4(new THREE.Matrix4().makeRotationFromQuaternion(turn));
-    build.add(stay, RIGGING, long * 0.12 + dx / 2, (end + high + 0.3) / 2, Z / 2);
+export function launchBoats(afloat, ashore = [], tieUp) {
+  const fleet = createFleet();
+  for (const boat of afloat) {
+    const [x, y, degrees, , , kind] = boat;
+    const place = [x, y, (degrees * Math.PI) / 180];
+    fleet.add(buildBoat(boat, SEA_LEVEL - draught(boat)), place, kind == 'cutter' ? 0.45 : kind ? 0.75 : 1);
+    if (tieUp) tieUp(fleet, boat, place);
   }
+  for (const boat of ashore) {
+    const [x, y, degrees, long] = boat;
+    const [ground, angle] = [groundHeight(x, y), (degrees * Math.PI) / 180];
+    fleet.add(buildBoat(boat, ground + 0.36), [x, y, angle], 0);
+    obstacles.push([x, y, angle, long / 2, long * 0.17]);
+  }
+  fleet.finish();
 }
 
 /**
- * Builds one boat.
+ * Trestles under boats on land.
  *
- * @param {Array} boat - as in AFLOAT
- * @param {number} height - height of the keel above the sea
- * @param {Map} parts - the parts by material
+ * @param {Array[]} ashore - as for buildBoat
+ * @param {Map} parts - parts by material
  */
-export function buildBoat([x, y, degrees, long, colour, kind], height, parts) {
-  const build = createBuilder(x, y, height, (degrees * Math.PI) / 180, parts);
-  const [sections, hull] = [10, HULLS[colour]];
-  const at = (i) => hullSection((i / sections) * 2 - 1, long, !!kind);
-  for (let i = 0; i < sections; i++) {
-    const [a, b] = [at(i), at(i + 1)];
-    for (let j = 0; j < 4; j++) build.face(hull, a[j], b[j], b[j + 1], a[j + 1]);
-  }
-  build.face(hull, ...at(0));
-  const [, high] = at(sections / 2)[0];
-  if (!kind) {
-    // the floor fills the hull, so that no water shows inside a boat that lies in the sea
-    for (let i = 0; i < sections; i++) {
-      const [[X0, Z0], [X1, Z1]] = [at(i), at(i + 1)].map((s) => [s[0][0], widthInHull(s, 0.21)]);
-      build.face(BOAT_WOOD, [X0, 0.21, -Z0], [X1, 0.21, -Z1], [X1, 0.21, Z1], [X0, 0.21, Z0]);
+export function placeTrestles(ashore, parts) {
+  for (const [x, y, degrees, long] of ashore) {
+    const build = createBuilder(x, y, groundHeight(x, y), (degrees * Math.PI) / 180, parts);
+    for (const X of [-long / 4, long / 4]) {
+      build.box(0.16, 0.14, 1.5, TRESTLE, X, 0.24, 0);
+      for (const e of [-1, 1]) {
+        build.box(0.1, 0.36, 0.1, TRESTLE, X, -0.05, e * 0.6);
+        // props against the sides
+        build.box(0.07, 0.75, 0.07, TRESTLE, X, 0.02, e * long * 0.16, e * 0.35);
+      }
     }
-    for (const u of [-0.32, -0.06, 0.2]) {
-      // the thwarts end at the planks, a little below the gunwale
-      const reach = widthInHull(hullSection(u * 2 + 0.05, long, false), high * 0.72);
-      build.box(0.22, 0.04, reach * 2 - 0.03, BOAT_WOOD, long * u, high * 0.72, 0);
-    }
-    return;
   }
-  for (let i = 0; i < sections; i++) {
-    const [a, b] = [at(i), at(i + 1)];
-    const isWell = i > 1 && i < 4;
-    const down = isWell ? 0.4 : 0.05;
-    const [left, right] = [a, b].map((section) => {
-      const [X, top] = section[0];
-      return [X, top - down, widthInHull(section, top - down) - 0.01];
-    });
-    const deck = [left, right, right, left].map(([X, Y, Z], corner) => [X, Y, corner < 2 ? -Z : Z]);
-    build.face(isWell ? BOAT_WOOD : DECK_WHITE, ...deck);
-  }
-  if (kind == 'mast') {
-    build.box(long * 0.26, 0.35, long * 0.17, DECK_WHITE, long * 0.02, high - 0.05, 0);
-    addRig(build, long);
-    return;
-  }
-  build.box(long * 0.32, 0.75, long * 0.2, colour ? VARNISH : DECK_WHITE, long * 0.1, high - 0.05, 0);
-  build.box(long * 0.26, 0.26, long * 0.206, CABIN_GLASS, long * 0.1, high + 0.35, 0);
-  build.box(long * 0.36, 0.06, long * 0.23, DECK_WHITE, long * 0.09, high + 0.7, 0);
 }
 
 /**
- * Puts all boats in place.
+ * The point in a list that is nearest to another, and how far it is.
+ *
+ * @param {number[][]} points - metres east and north
+ * @param {number[]} place - metres east and north
+ */
+function nearest(points, place) {
+  const [x, y] = place;
+  let [found, least] = [null, Infinity];
+  for (const point of points) {
+    const far = Math.hypot(point[0] - x, point[1] - y);
+    if (far < least) [found, least] = [point, far];
+  }
+  return [found, least];
+}
+
+/**
+ * Puts all boats in place, and ties them to the posts of the quay and to buoys.
  *
  * @param {Map} parts - parts of the harbour by material
+ * @param {number[][]} posts - where ropes can be tied: metres east and north, and height
+ * @param {number[][]} line - points of the rope between the poles in the harbour
  */
-export function moorBoats(parts) {
-  // the surface of the sea is 0.35 metres above zero
-  for (const boat of AFLOAT) buildBoat(boat, boat[5] ? 0.12 : 0.27, parts);
-  for (const boat of ASHORE) {
-    const [x, y, degrees, long] = boat;
-    const ground = groundHeight(x, y);
-    buildBoat(boat, ground + 0.28, parts);
-    const build = createBuilder(x, y, ground, (degrees * Math.PI) / 180, parts);
-    for (const X of [-long / 4, long / 4]) build.box(0.2, 0.3, 1.5, BOAT_WOOD, X, 0, 0);
-    obstacles.push([x, y, (degrees * Math.PI) / 180, long / 2, long * 0.17]);
-  }
+export function moorBoats(parts, posts, line) {
+  launchBoats(AFLOAT, ASHORE, (fleet, boat, place) => {
+    const ends = [boatEnd(boat, 0.99), boatEnd(boat, -0.99)];
+    const near = ends.map((end) => nearest(posts, end));
+    const inner = near[0][1] < near[1][1] ? 0 : 1;
+    const [post, far] = near[inner];
+    if (far < 9) fleet.tie(place, ends[inner], post, 0.05 + far * 0.07);
+    const outer = ends[1 - inner];
+    const [pole, reach] = nearest(line, outer);
+    if (boat[5] == 'cutter' && far < 9) {
+      fleet.tie(place, outer, near[1 - inner][0], 0.3);
+      return;
+    }
+    if (reach < 11) {
+      fleet.tie(place, outer, pole, 0.05 + reach * 0.05);
+      return;
+    }
+    // a buoy with an anchor
+    const [dx, dy] = [outer[0] - place[0], outer[1] - place[1]];
+    const away = 1 + 2.2 / Math.hypot(dx, dy);
+    const buoy = [place[0] + dx * away, place[1] + dy * away, SEA_LEVEL + 0.06];
+    fleet.tie(place, outer, buoy, 0.12);
+    const colour = tone(BUOYS[Math.floor(Math.abs(place[0] * 7 + place[1] * 3)) % BUOYS.length]);
+    const float = new Map([
+      [colour, [new THREE.SphereGeometry(0.16, 10, 8).translate(buoy[0], buoy[2], -buoy[1])]],
+    ]);
+    fleet.add(float, [...buoy.slice(0, 2), place[2]], 0.8);
+  });
+  placeTrestles(ASHORE, parts);
 }

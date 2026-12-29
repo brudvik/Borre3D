@@ -39,14 +39,16 @@ export function buildGeometry(positions, uvs, indices) {
  * One geometry from many without index, so that they are drawn at once.
  *
  * @param {THREE.BufferGeometry[]} parts - geometries, in place
+ * @param {Array[]} [extra] - names and sizes of more attributes to keep
  */
-export function mergeGeometries(parts) {
+export function mergeGeometries(parts, extra = []) {
   const count = parts.reduce((sum, part) => sum + part.attributes.position.count, 0);
   const merged = new THREE.BufferGeometry();
   for (const [name, size] of [
     ['position', 3],
     ['normal', 3],
     ['uv', 2],
+    ...extra,
   ]) {
     const values = new Float32Array(count * size);
     let at = 0;
