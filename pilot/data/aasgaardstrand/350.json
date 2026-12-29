@@ -1,0 +1,52 @@
+{
+  "id": "AASGAARDSTRAND-350",
+  "title": "Gården i nordenden av gata",
+  "facts": [
+    "Lite gårdsbruk alene på jordet, med hage, uthus og sti ned til strandveien",
+    "Loddbildet fra 1960 viser takets form, retning og plass. Ingen av skråbildene rekker så langt nord"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Farger, vinduer og høyder er antatt", "Adresse og eier"],
+  "basis": "map",
+  "colours": "Antatt hvitt hus og rødt uthus",
+  "buildings": [
+    {
+      "box": [214.4, -2591, -1.3, 9.4, 8.4, 3.6, 6.8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#6d6468",
+      "parts": { "plinth": 0.7, "chimneys": [[0.8, 0, "brick"]] },
+      "walls": {
+        "l1": [["D", 0.5, 0.2], ["F", 0.2, 1, 1.1, 1.2], ["F", 0.8, 1, 1.1, 1.2]],
+        "l-1": [["F", 0.2, 1, 1, 1.2], ["F", 0.5, 1, 1, 1.2], ["F", 0.8, 1, 1, 1.2]],
+        "g1": [["F", 0.3, 1, 1.1, 1.2], ["F", 0.7, 1, 1.1, 1.2], ["F", 0.5, 4.3, 1, 1]],
+        "g-1": [["F", 0.5, 1, 1.1, 1.2], ["F", 0.5, 4.3, 1, 1]]
+      }
+    },
+    {
+      "box": [198.7, -2586.7, 0.27, 14.6, 7.4, 3.2, 5.8],
+      "shape": "gable",
+      "wall": "#8f3035",
+      "roof": "#b5aca0",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.4 },
+      "walls": { "l1": [["X", 0.35, 0.1, 2.8, 2.6, "#6d2429"], ["D", 0.7, 0.05]] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 222, -2580, 5],
+      ["broadleaf", 207, -2573, 6],
+      ["broadleaf", 213, -2571, 5],
+      ["broadleaf", 200, -2572, 5],
+      ["broadleaf", 188, -2566, 6],
+      ["broadleaf", 219, -2603, 5]
+    ]
+  },
+  "replaces": [[258.7, -2607.9], [152.2, -2580.9]]
+}
