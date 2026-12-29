@@ -49,6 +49,20 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
 - Shapes, wings, dormers, chimneys and colours of the houses follow Widerøe's oblique photos in Nasjonalbiblioteket: 128831
   and 128832 (1959), 2607 and 2608 (July 1960, in colour), and 115412 to 115427 (July 1963).
 - The vicarage with its barn and storehouse, Vadlatun with its porch, and the roof of the station follow 2608.
+- The place of every building at the vicarage is measured in the aerial photo of 18 May 1964, which agrees with today's
+  outlines on OpenStreetMap. The camera of 2608 was then found from the roofs, and the garden, the hedges, the white wall,
+  the lane, the yard and the fields were read off the photo (`pipeline/config/vicarage.json`). The narrow part and the
+  roof terrace at the north end follow 128831 and a photo from 2011 on Wikimedia Commons (Knut Riksen jr.), only looked at.
+  A bank against the noise of the new main road was taken out of the laser heights.
+- The houses at Hallingstad, Steinbrygga, Gannestad and up towards Glenne have a file each in `data/borre`, with the
+  photos that were used. Besides those above they are Widerøe 7617 (1936), 22258, 22265 and 22277 (May 1950), 32471 to
+  32479 (June 1951), 103125 and 103135 (3 September 1956), 128833 and 128834 (24 June 1959), and 115412 and 115413
+  (20 July 1963, in colour).
+- Houses on today's map that were not there on 24 June 1959 are plots without a house (`"shape": "plot"` in
+  `pipeline/config/buildings.json`). A few of them may have been built during 1960.
+- The woods and fields behind the town hall are from the aerial photo of 14 June 1954 and the photos of 1959
+  (`woods1954` and `builtAfter1959` in `pipeline/config/landscape.json`).
+- The colours of the grass, the soil and the roofs are matched to the colour photos 2594, 2595 and 2608.
 - Google Street View was only used to see how houses that still stand look today. Nothing from it is stored in the model.
 - The toilets in the park: a low wooden house stands at the edge of the wood in Widerøe 66106 and 103105 (March 1954),
   and in the same place in the aerial photo from 1964. That it was brown, with four rooms under one roof, and that

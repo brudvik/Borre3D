@@ -687,15 +687,6 @@
   "cars": [
     {
       "at": {
-        "photo": 2,
-        "pixels": [[2798, 4261]]
-      },
-      "kind": "car",
-      "colour": "#2f4a63",
-      "heading": 150
-    },
-    {
-      "at": {
         "photo": 1,
         "base": 1500,
         "pixels": [[506, 476]]
@@ -703,6 +694,15 @@
       "kind": "van",
       "colour": "#5f98ac",
       "heading": -22
+    },
+    {
+      "at": {
+        "photo": 2,
+        "pixels": [[2798, 4261]]
+      },
+      "kind": "car",
+      "colour": "#2f4a63",
+      "heading": 150
     },
     {
       "at": {
@@ -732,6 +732,16 @@
       "kind": "car",
       "colour": "#2b3a44",
       "heading": 80
+    },
+    {
+      "at": {
+        "photo": 3,
+        "base": 1800,
+        "pixels": [[702, 829]]
+      },
+      "kind": "car",
+      "colour": "#23272c",
+      "heading": -20
     }
   ],
   "railway": [
