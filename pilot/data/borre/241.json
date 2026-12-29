@@ -1,0 +1,31 @@
+{
+  "id": "BORRE-241",
+  "title": "Løa på jordet ved Glenne",
+  "facts": ["Værgrå løe med lyst tak og en rødmalt dobbeltdør i gavlen mot øst, i skogkanten ute på jordet"],
+  "sources": [
+    "Widerøes skråfoto nr. 103125 fra 3. september 1956 (Nasjonalbiblioteket)",
+    "Widerøes skråfoto nr. 128831 fra 24. juni 1959 (Nasjonalbiblioteket)",
+    "Widerøes fargefoto nr. 115412 fra 20. juli 1963 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Når det ble bygd", "Hvem som eide den", "Når den ble revet"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [-922.2, -192, -0.097, 19, 11.2, 3.3, 6.6],
+      "shape": "gable",
+      "wall": "untreated",
+      "roof": "#aeb0ac",
+      "isOutbuilding": true,
+      "parts": {
+        "boarded": true
+      },
+      "walls": {
+        "g1": [["X", 0.58, 0.05, 3.4, 2.8, "#7d5d56"]],
+        "l1": [],
+        "l-1": [],
+        "g-1": [["L", 0.5, 0.05, 3, 2.8]]
+      }
+    }
+  ]
+}
