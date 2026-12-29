@@ -1,0 +1,61 @@
+{
+  "id": "AASGAARDSTRAND-285",
+  "title": "Brun villa med valmtak og flagg",
+  "facts": [
+    "Brunsvart villa med rosa valmtak og hvite vinduskarmer, med høy flaggstang ved hjørnet",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115468, 115481)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Brunsvart med hvite karmer og lyserødt tak",
+  "address": "Sinoberveien 5",
+  "property": "2/208",
+  "buildings": [
+    {
+      "box": [67.6, -3273.6, 0.05, 11.8, 9.6, 3, 5.2],
+      "shape": "hip",
+      "wall": "#5a2f2b",
+      "roof": "#a06158",
+      "parts": { "plinth": 1.2, "plinthColour": "#d8d4c8", "chimneys": [[1, 0, "white"]] },
+      "walls": {
+        "g1": [
+          ["F", 0.2, 1, 1.5, 1.5],
+          ["F", 0.45, 1.6, 0.8, 0.7],
+          ["F", 0.57, 1.6, 0.8, 0.7],
+          ["F", 0.8, 1, 1.6, 1.5]
+        ],
+        "l1": [["F", 0.2, 1, 1.1, 1.1], ["F", 0.5, 1, 1.1, 1.1], ["F", 0.8, 1, 1.1, 1.1]],
+        "l-1": [["F", 0.3, 1, 1.1, 1.1], ["F", 0.7, 1, 1.1, 1.1]],
+        "g-1": [["D", 0.5, 0.2]]
+      }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[80, -3279.6, 13]],
+    "trees": [
+      ["broadleaf", 57, -3263, 7],
+      ["broadleaf", 63, -3260, 7],
+      ["broadleaf", 72, -3261, 7],
+      ["broadleaf", 80, -3263, 7],
+      ["broadleaf", 84, -3269, 7],
+      ["broadleaf", 57, -3284, 6],
+      ["broadleaf", 63, -3288, 6],
+      ["broadleaf", 42, -3263, 9],
+      ["broadleaf", 45, -3267, 9],
+      ["broadleaf", 38, -3267, 8],
+      ["broadleaf", 20, -3270, 10],
+      ["broadleaf", 23, -3277, 10],
+      ["broadleaf", 17, -3275, 10],
+      ["broadleaf", 3, -3266, 10],
+      ["broadleaf", -3, -3270, 10],
+      ["broadleaf", 0, -3275, 10],
+      ["broadleaf", 5, -3272, 10]
+    ]
+  }
+}
