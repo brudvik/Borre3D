@@ -1,10 +1,13 @@
 {
   "id": "AASGAARDSTRAND-057",
-  "title": "Uthusrekke av umalt tre",
-  "facts": ["Lang rekke av låve og uthus i umalt tre, helt ut mot veien"],
+  "title": "Uthus i svingen i Toldergata",
+  "facts": [
+    "To uthus ved siden av hverandre: en gammel løe med brunt tegltak, og et uthus helt ute ved veien",
+    "Uthuset ved veien var gulbrunt i 1960 og malt lyst gråblått i 1963"
+  ],
   "sources": [
-    "Fargefoto fra fly av Widerøe 19. juli 1960 (002694)",
-    "Fargefoto fra fly av Widerøe 20. juli 1963 (115603)",
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002694, H-007)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115596, 115603)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
   ],
@@ -14,14 +17,30 @@
   "property": "112/1",
   "buildings": [
     {
-      "box": [126, -3770, -0.08, 21.5, 6, 2.6, 4.9],
+      "box": [131.8, -3773.4, 0, 11.4, 6.4, 2.5, 4.6],
       "shape": "gable",
-      "wall": "#a88c5c",
-      "roof": "#4e3d36",
+      "wall": "#8f7a56",
+      "roof": "#573f36",
       "isOutbuilding": true,
       "isOld": true,
       "parts": { "boarded": true },
-      "walls": { "l-1": [["L", 0.2, 0.1, 2.2, 2.1], ["L", 0.5, 0.1, 2.2, 2.1], ["k", 0.75, 1.3, 0.6, 0.6]] }
+      "walls": { "l-1": [["L", 0.25, 0.1, 2.2, 2.1], ["L", 0.6, 0.1, 2.2, 2.1]], "g1": [], "l1": [["D", 0.4, 0.1]] }
+    },
+    {
+      "box": [119.9, -3770, -0.1, 9.6, 6, 2.5, 4.6],
+      "shape": "gable",
+      "wall": "#c3cfd3",
+      "roof": "#77756f",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.2 },
+      "walls": {
+        "g1": [["k", 0.5, 2.9, 0.6, 0.8]],
+        "l-1": [["L", 0.3, 0.1, 2.2, 2.1], ["k", 0.7, 1.2, 0.7, 0.8]],
+        "l1": [],
+        "g-1": []
+      }
     }
-  ]
+  ],
+  "colours": "Umalt tre og lyst gråblått i 1963"
 }
