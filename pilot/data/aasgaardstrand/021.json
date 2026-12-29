@@ -1,30 +1,64 @@
 {
   "id": "AASGAARDSTRAND-021",
   "title": "Rødt sidebygg i Bakkegata",
-  "facts": ["Langt, smalt rødt hus med hvite lister og gul garasjeport, bygd inntil bakken"],
+  "facts": [
+    "Langt, rødt hus med hvite lister, bygd inntil bakken bak forretningsgården. Taket har ett eneste fall og går ned mot nord",
+    "Den flate garasjen i hjørnet hadde lyseblå port i 1963. I 1960 var porten gul"
+  ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002629, 002655)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115473)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
   ],
-  "missing": ["Veggen mot nord"],
+  "missing": ["Veggen mot nord", "Hvor langt den øverste delen går mot vest, er målt på taket"],
   "basis": "photo",
   "address": "Bakkegata 8A",
   "property": "112/16",
   "buildings": [
     {
-      "box": [377.6, -3820.3, 0.1, 27.5, 5.2, 3.2, 5],
-      "shape": "gable",
+      "box": [385, -3820.3, 0.05, 9.6, 7.4, 3.9, 7.1],
+      "shape": "lean",
       "wall": "#8c2f2e",
       "roof": "#4c3933",
       "isOld": true,
-      "base": 17.2,
-      "parts": { "plinth": 0.2, "chimneys": [[8, 0.6, "brick"]] },
+      "base": 17,
+      "parts": {
+        "plinth": 0.2,
+        "chimneys": [[-1.4, -2.4, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -3.7,
+            "to": -0.2,
+            "out": 1.6,
+            "high": 2.7,
+            "low": 2.7,
+            "roof": "flat",
+            "wall": "#dedbd2",
+            "roofColour": "#4a4644",
+            "sheet": true,
+            "features": [["X", 0.52, 0.05, 2.6, 2.1, "#86a7c4"]]
+          }
+        ]
+      },
       "walls": {
-        "g1": [["G", 0.45, 0.45, 1.6, 1.6], ["F", 0.5, 2.6, 1.1, 0.7]],
-        "l1": [["X", 0.9, 0.05, 2.7, 2.2, "#c9992e"], ["F", 0.72, 1.9, 0.8, 0.6], ["F", 0.58, 1.9, 0.8, 0.6]]
+        "g1": [["F", 0.8, 0.9, 1.2, 1.4], ["F", 0.8, 3.1, 0.9, 0.7], ["D", 0.16, 2.9]],
+        "l-1": [["F", 0.3, 1.3, 0.9, 1], ["F", 0.7, 1.3, 0.9, 1]],
+        "l1": [],
+        "g-1": []
       }
+    },
+    {
+      "box": [372.2, -3820.6, 0.08, 16, 7.2, 4.6, 7.9],
+      "shape": "lean",
+      "wall": "#8c2f2e",
+      "roof": "#4c3933",
+      "isOld": true,
+      "base": 17,
+      "parts": { "plinth": 0.2 },
+      "walls": { "l1": [["F", 0.2, 1.9, 0.8, 0.7]], "g-1": [["L", 0.4, 1.2, 2, 2]], "g1": [] }
     }
-  ]
+  ],
+  "garden": { "bushes": [["bush", 389.6, -3815.4, 1.4]] }
 }

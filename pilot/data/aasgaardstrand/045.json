@@ -1,12 +1,15 @@
 {
   "id": "AASGAARDSTRAND-045",
   "title": "Hvit villa på hjørnet av Torvet",
-  "facts": ["Hvit villa med framskutt gavl mot Torvet, i en stor hage med hvit mur rundt"],
+  "facts": [
+    "Hvit villa på hjørnet, med en høy hoveddel og en lavere fløy med gavl mot Torvet",
+    "Mot sør er det glassveranda i to etasjer. En mørk hekk går langs begge gatene, og foran huset står en rød busk"
+  ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002668)",
-    "Fargefoto fra fly av Widerøe 20. juli 1963 (115457, 115595)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
-    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115457, 115471, 115473, 115595)"
   ],
   "missing": ["Veggene mot nord og vest"],
   "basis": "photo",
@@ -14,7 +17,7 @@
   "property": "114/35",
   "buildings": [
     {
-      "box": [252.3, -3704.2, 1.37, 12.2, 8.6, 4.4, 7.7],
+      "box": [252.3, -3704.2, 1.37, 12.2, 8.6, 5.7, 8.2],
       "shape": "gable",
       "wall": "white",
       "roof": "#623c32",
@@ -22,23 +25,37 @@
       "base": 26.9,
       "parts": {
         "plinth": 0.7,
-        "chimneys": [[0, 0.2, "brick"]],
+        "chimneys": [[-0.6, 0.3, "dark"]],
         "wings": [
           {
-            "from": -3.6,
-            "to": 3.6,
+            "from": -3.4,
+            "to": 3.9,
             "out": 3.8,
-            "eave": 3.7,
-            "ridge": 6.9,
-            "features": [["T", 0.26, 1.7, 1, 1.4], ["T", 0.72, 1.7, 1, 1.4], ["T", 0.5, 4.2, 0.8, 1.2]]
+            "eave": 3.6,
+            "ridge": 6.8,
+            "features": [
+              ["T", 0.62, 1.5, 0.9, 1.4],
+              ["T", 0.5, 4.3, 0.8, 1.2],
+              ["k", 0.3, 4.2, 0.4, 0.6],
+              ["k", 0.7, 4.2, 0.4, 0.6]
+            ]
           }
         ]
       },
       "walls": {
-        "l1": [["T", 0.08, 3.8000000000000003, 0.8, 0.6], ["T", 0.92, 3.8000000000000003, 0.8, 0.6]],
-        "g1": [["T", 0.3, 1.7, 1, 1.4], ["T", 0.7, 1.7, 1, 1.4], ["T", 0.5, 4.6, 0.9, 1.2]],
-        "g-1": [["T", 0.3, 1.7, 1, 1.4], ["T", 0.7, 1.7, 1, 1.4], ["T", 0.5, 4.6, 0.9, 1.2]],
-        "l-1": [["T", 0.2, 1.7, 1, 1.4], ["T", 0.5, 1.7, 1, 1.4], ["T", 0.8, 1.7, 1, 1.4]]
+        "l1": [["T", 0.1, 4, 0.9, 0.8], ["O", 0.92, 3.6, 1.3, 1.6]],
+        "g-1": [
+          ["T", 0.16, 1, 1.2, 1.7],
+          ["T", 0.39, 1, 1.2, 1.7],
+          ["T", 0.62, 1, 1.2, 1.7],
+          ["T", 0.85, 1, 1.2, 1.7],
+          ["T", 0.16, 3.8, 1.2, 1.6],
+          ["T", 0.39, 3.8, 1.2, 1.6],
+          ["T", 0.62, 3.8, 1.2, 1.6],
+          ["T", 0.85, 3.8, 1.2, 1.6]
+        ],
+        "g1": [["T", 0.3, 1.3, 1, 1.4], ["T", 0.7, 1.3, 1, 1.4], ["T", 0.3, 4, 0.9, 1.3], ["T", 0.7, 4, 0.9, 1.3]],
+        "l-1": [["T", 0.2, 1.3, 1, 1.4], ["T", 0.5, 1.3, 1, 1.4], ["T", 0.8, 1.3, 1, 1.4], ["T", 0.5, 4, 1, 1.3]]
       }
     },
     {
@@ -54,13 +71,24 @@
     }
   ],
   "garden": {
-    "fences": [[[[263.6, -3678.5], [267.8, -3709.2], [264.8, -3712.4], [226, -3702]], "boards", 1.1]],
-    "trees": [
-      ["broadleaf", 260.5, -3712, 3.5],
-      ["broadleaf", 263, -3699, 6],
-      ["spruce", 246, -3696, 8],
-      ["fruit", 236, -3697, 4],
-      ["fruit", 238, -3688, 4]
-    ]
+    "hedges": [
+      [
+        [
+          [226, -3701.6],
+          [246, -3708.4],
+          [254.8, -3711.2],
+          [263, -3710],
+          [266.6, -3706.4],
+          [265.4, -3694],
+          [263.6, -3678.5]
+        ],
+        0.9,
+        0.8
+      ]
+    ],
+    "bushes": [["bush", 257.6, -3707.4, 3], ["bush", 259.6, -3702.2, 1.9]],
+    "trees": [["broadleaf", 262.6, -3697.5, 8.5], ["broadleaf", 260.5, -3690.5, 6], ["fruit", 238, -3688, 4]],
+    "poles": [[244.6, -3710.2, 8]],
+    "gone": [[268.5, -3714.0], [239.6, -3691.4]]
   }
 }

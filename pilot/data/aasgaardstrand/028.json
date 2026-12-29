@@ -23,7 +23,7 @@
       "roof": "#5a342b",
       "isOld": true,
       "base": 19.4,
-      "parts": { "plinth": 1.4, "chimneys": [[2.2, 0.3, "brick"], [-2.6, 0.3, "brick"]] },
+      "parts": { "plinth": 1.4, "chimneys": [[2.2, 0.3, "dark"], [-2.6, 0.3, "dark"]] },
       "walls": {
         "l-1": [
           ["T", 0.06, 5.0, 1.1, 1.5],
@@ -67,7 +67,7 @@
       "roof": "#5a342b",
       "isOld": true,
       "base": 19.6,
-      "parts": { "plinth": 0.3, "chimneys": [[-2, 0.3, "brick"]] },
+      "parts": { "plinth": 0.3, "chimneys": [[-2, 0.3, "dark"]] },
       "walls": { "l-1": [["T", 0.3, 0.95, 1.2, 1.2], ["T", 0.55, 0.95, 1.2, 1.2], ["D", 0.8, 0.2]] }
     }
   ],

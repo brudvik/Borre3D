@@ -1,106 +1,78 @@
 {
   "id": "AASGAARDSTRAND-252",
-  "title": "Hvitt hus med to ark i Rådstugata",
-  "facts": ["Hvitt dobbelthus med to ark og to like, små innganger mot øst"],
+  "title": "Hvitt hus med ark i Rådstugata",
+  "facts": [
+    "Hvitt hus i sveitserstil med grått skifertak og en bred ark mot øst",
+    "Hagen har gangsti av heller, frukttrær og en høy bjørk, og en hvitkalket mur skiller den fra tunet bak"
+  ],
   "sources": [
-    "Fargefoto fra fly av Widerøe 19. juli 1960 (002628)",
-    "Fargefoto fra fly av Widerøe 20. juli 1963 (115461, 115472)",
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002628, 002655, 002668)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115459B, 115461, 115471, 115472)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
   ],
   "missing": ["Veggene mot vest og nord"],
   "basis": "photo",
-  "colours": "Hvitt med rødt tegltak",
+  "colours": "Hvitt med grått skifertak",
   "address": "Rådstugata 1",
   "property": "113/6",
   "buildings": [
     {
-      "box": [315.8, -3775.8, -1.56, 11.6, 9.6, 3.6, 6.8],
+      "box": [314.2, -3775.4, -1.5708, 9, 6.8, 4.3, 7.8],
       "shape": "gable",
       "wall": "white",
-      "roof": "#633a30",
+      "roof": "#5f5d5a",
       "isOld": true,
       "parts": {
         "plinth": 0.4,
-        "chimneys": [[-2, -0.4, "brick"], [2.4, -0.4, "brick"]],
-        "dormers": [
+        "chimneys": [[-1.2, 0.2, "brick"]],
+        "wings": [
           {
-            "at": -2.9,
-            "width": 2.4,
-            "sill": 4.2,
-            "eave": 5.4,
-            "ridge": 6.5,
-            "shape": "gable",
+            "from": -2.6,
+            "to": 2.2,
+            "out": 0.7,
+            "eave": 5,
+            "ridge": 7.5,
             "back": true,
-            "features": [["T", 0.5, 4.3, 1.1, 1.1]]
-          },
-          {
-            "at": 2.9,
-            "width": 2.4,
-            "sill": 4.2,
-            "eave": 5.4,
-            "ridge": 6.5,
-            "shape": "gable",
-            "back": true,
-            "features": [["T", 0.5, 4.3, 1.1, 1.1]]
+            "features": [["T", 0.5, 3.9, 1.2, 1.4], ["k", 0.5, 6.2, 0.35, 0.55]]
           }
         ],
         "annexes": [
           {
             "face": "l",
             "back": true,
-            "from": -3.6,
-            "to": -1.4,
-            "out": 1.6,
-            "high": 2.9,
-            "low": 2.3,
-            "roof": "gable",
-            "wall": "white",
-            "roofColour": "#633a30",
-            "features": [["D", 0.5, 0.1]]
-          },
-          {
-            "face": "l",
-            "back": true,
-            "from": 1.4,
-            "to": 3.6,
-            "out": 1.6,
-            "high": 2.9,
-            "low": 2.3,
-            "roof": "gable",
-            "wall": "white",
-            "roofColour": "#633a30",
-            "features": [["D", 0.5, 0.1]]
-          },
-          {
-            "face": "l",
-            "from": -5,
-            "to": 5,
+            "from": -3.9,
+            "to": 0.8,
             "out": 2.6,
             "high": 3.4,
-            "low": 2.6,
+            "low": 2.7,
             "roof": "lean",
-            "wall": "white",
-            "roofColour": "#8b979e",
-            "features": [["T", 0.2, 1, 1, 1.2], ["T", 0.5, 1, 1, 1.2], ["T", 0.8, 1, 1, 1.2]]
+            "floor": 0.3,
+            "features": [["T", 0.35, 1.1, 0.9, 1.2], ["D", 0.8, 0.35, 0.9, 2, "#b9824a"]]
           }
         ]
       },
       "walls": {
-        "l-1": [["T", 0.09, 1, 1, 1.4], ["T", 0.5, 1, 1, 1.4], ["T", 0.91, 1, 1, 1.4]],
-        "g-1": [["T", 0.3, 1, 1, 1.4], ["T", 0.7, 1, 1, 1.4], ["T", 0.5, 4.2, 1.1, 1.4]],
-        "g1": [["T", 0.5, 4.2, 1, 1.3]],
-        "l1": []
+        "g1": [["T", 0.35, 3.9, 0.8, 1.4], ["T", 0.65, 3.9, 0.8, 1.4], ["T", 0.5, 1.1, 1.1, 1.4]],
+        "g-1": [["T", 0.5, 3.9, 1.1, 1.4], ["T", 0.3, 1.1, 1, 1.4], ["T", 0.7, 1.1, 1, 1.4]],
+        "l1": [["T", 0.2, 1.1, 1, 1.4], ["T", 0.5, 1.1, 1, 1.4], ["T", 0.8, 1.1, 1, 1.4]],
+        "l-1": []
       }
-    },
-    {
-      "box": [316.6, -3784.6, -1.56, 6, 7.6, 3, 5.4],
-      "shape": "gable",
-      "wall": "white",
-      "roof": "#734436",
-      "isOld": true,
-      "parts": { "plinth": 0.4, "chimneys": [[0, 0, "brick"]] },
-      "walls": { "l-1": [["T", 0.5, 1, 1, 1.3]], "g1": [["T", 0.3, 1, 1, 1.3], ["T", 0.7, 1, 1, 1.3]] }
     }
-  ]
+  ],
+  "garden": {
+    "trees": [
+      ["birch", 320.6, -3780.2, 9],
+      ["fruit", 306.8, -3784.4, 5.5],
+      ["broadleaf", 304.4, -3780.5, 5],
+      ["broadleaf", 303.7, -3754, 4.5],
+      ["broadleaf", 303, -3748.5, 4.5]
+    ],
+    "fences": [
+      [[[317.4, -3787], [319, -3784.4], [322.6, -3778.2], [325.4, -3776.8]], "masonry", 1.4],
+      [[[308.8, -3765.6], [315.6, -3766.2], [319.4, -3767.6]], "rail", 1]
+    ],
+    "poles": [[307, -3764.6, 8]],
+    "gone": [[304.4, -3779.7], [303.7, -3769.6]]
+  }
 }

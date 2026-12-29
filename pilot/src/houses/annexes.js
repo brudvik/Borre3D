@@ -22,7 +22,7 @@ const CHIMNEYS = {
  *
  * `roof` is `lean` (falls from the house), `gable` (ridge out from the house), `flat`, or `deck`: a terrace
  * with a parapet, where `steps` go down in front, or `sideSteps` along the house to both sides. `open` leaves the front
- * out, as in a shed for carts.
+ * out, as in a shed for carts, and `"posts"` leaves out the sides too.
  *
  * @param {Object} house - measurements and materials of the house
  * @param {Object} annex - from house-parts.json
@@ -48,7 +48,7 @@ export function addAnnex(house, annex) {
       return face == 'l' ? build.box(w, h, d, mat, X, Y, Z) : build.box(d, h, w, mat, X, Y, Z);
     },
     isGable = roof == 'gable';
-  for (const a of [from, to])
+  for (const a of annex.open == 'posts' ? [] : [from, to])
     build.face(wall, at(a, floor, 0), at(a, floor, out), at(a, low, out), at(a, isGable ? low : high, 0));
   if (!annex.open)
     build.face(
@@ -134,10 +134,11 @@ export function addChimneys(house, known) {
     ]),
     list = known ?? (!isOutbuilding && length > 6.5 && ridge > 4.5 ? assumed : []);
   for (const [a, b, kind] of list) {
+    const fall = (house.isLean ? house.halfWidth - b : Math.abs(b)) * slope;
     const [colour, surface] = CHIMNEYS[kind],
       [X, Z] = [photoSide * a, photoSide * b],
-      top = ridge + 0.95 - Math.abs(b) * slope * 0.5,
-      foot = ridge - 0.55 - Math.abs(b) * slope;
+      top = ridge + 0.95 - fall * (house.isLean ? 1 : 0.5),
+      foot = ridge - 0.55 - fall;
     build.box(0.62, top - foot, 0.62, paint(colour, { kind: surface }), X, foot, Z);
     build.box(0.76, 0.12, 0.76, stoneMat, X, top, Z);
     build.box(0.4, 0.12, 0.4, darkMat, X, top + 0.08, Z);
