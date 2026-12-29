@@ -1,0 +1,30 @@
+{
+  "id": "BORRE-031",
+  "title": "Skjulet på prestegården",
+  "facts": [
+    "Lite, rødt skjul med teglstein på taket og hvite vindskier, mellom veien og stabburet",
+    "Plass, størrelse og farger er lest av Widerøes fargebilde fra 1960. Veggene mot tunet hadde verken dører eller vinduer",
+    "Døren på baksiden er antatt"
+  ],
+  "sources": [
+    "Widerøes fargebilde nr. 2608 fra 19. juli 1960 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hva skjulet ble brukt til", "Når det ble bygd og revet"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [260.9, 112.6, 1.117, 5.4, 3.9, 2.05, 3.5],
+      "shape": "gable",
+      "wall": "red",
+      "roof": "redBrown",
+      "isOutbuilding": true,
+      "walls": {
+        "l1": [],
+        "l-1": [["D", 0.5, 0.1]],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ]
+}

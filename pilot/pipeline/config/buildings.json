@@ -499,12 +499,12 @@
       "name": "n_p_bod",
       "shape": "gable",
       "wall": "red",
-      "roof": "grey",
-      "at": [260, 114.5],
-      "heading": 65,
-      "size": [5.5, 3.8],
-      "eave": 2.2,
-      "ridge": 3.6
+      "roof": "redBrown",
+      "at": [260.9, 112.6],
+      "heading": 64,
+      "size": [5.4, 3.9],
+      "eave": 2,
+      "ridge": 3.5
     },
     {
       "name": "n_v296",
