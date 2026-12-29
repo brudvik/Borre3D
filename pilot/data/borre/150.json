@@ -1,0 +1,44 @@
+{
+  "id": "BORRE-150",
+  "title": "Uthuset i vest på Gannestad",
+  "facts": [
+    "Mørkerødt uthus med lyst tak, stor hvit port i sørgavlen og en luke over porten",
+    "I 1954 lå det en stor stabel med tømmerstokker vest for uthuset"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 22265 «Gannestad pleiehjem» fra 19. mai 1950 (Facebook-bildet fb_borre_086)",
+    "Widerøes skråfoto sett fra nordvest (Facebook-bildet fb_borre_084)",
+    "Loddrett flyfoto fra 1954 (norgeibilder.no)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hva det ble brukt til", "Bilder fra bakken"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [-460, -109.7, 1.4835, 16.2, 8.2, 3.4, 6.4],
+      "shape": "gable",
+      "wall": "#6b2f2b",
+      "roof": "lightGrey",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.3,
+        "boarded": true
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.3, 0.1],
+          ["K", 0.65, 1.4, 0.8, 0.7]
+        ],
+        "l-1": [
+          ["K", 0.35, 1.4, 0.8, 0.7],
+          ["K", 0.7, 1.4, 0.8, 0.7]
+        ],
+        "g1": [["K", 0.5, 1.4, 0.8, 0.7]],
+        "g-1": [
+          ["X", 0.6, 0.05, 2.8, 2.6, "#e6e3da"],
+          ["X", 0.5, 3.7, 1, 1.1, "#e6e3da"]
+        ]
+      }
+    }
+  ]
+}
