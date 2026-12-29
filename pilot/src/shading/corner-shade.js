@@ -7,6 +7,8 @@
  * of the screen, smoothed without crossing edges, and laid over the picture.
  */
 
+import { MIRROR_GLSL, aimMirror, mirrorUniforms } from './mirror.js';
+
 /** Points that are looked up around each point. */
 const LOOKUPS = { desktop: 18, mobile: 9 };
 
@@ -38,19 +40,24 @@ const SHADE_GLSL = `
   vec3 place(vec2 p, float d) {
     return vec3((p * 2. - 1.) * lens.xy * d, -d);
   }
+  // the middle of a pixel in the picture. A point between two pixels would get the depth of either of them
+  vec2 middle(vec2 p) {
+    return (floor(p / pixel) + .5) * pixel;
+  }
   void main() {
-    float d = distanceAt(v);
+    vec2 c = middle(v);
+    float d = distanceAt(c);
     float fade = 1. - smoothstep(110., 320., d);
     if (fade <= 0.) {
       gl_FragColor = vec4(1., pack(d), 1.);
       return;
     }
-    vec3 P = place(v, d);
+    vec3 P = place(c, d);
     // the surface is found from the neighbour that is nearest in depth, so that edges stay sharp
     vec2 px = vec2(pixel.x, 0.), py = vec2(0., pixel.y);
-    float l = distanceAt(v - px), r = distanceAt(v + px), b = distanceAt(v - py), t = distanceAt(v + py);
-    vec3 X = abs(l - d) < abs(r - d) ? P - place(v - px, l) : place(v + px, r) - P;
-    vec3 Y = abs(b - d) < abs(t - d) ? P - place(v - py, b) : place(v + py, t) - P;
+    float l = distanceAt(c - px), r = distanceAt(c + px), b = distanceAt(c - py), t = distanceAt(c + py);
+    vec3 X = abs(l - d) < abs(r - d) ? P - place(c - px, l) : place(c + px, r) - P;
+    vec3 Y = abs(b - d) < abs(t - d) ? P - place(c - py, b) : place(c + py, t) - P;
     vec3 N = normalize(cross(X, Y));
     float turn = fract(52.9829189 * fract(dot(gl_FragCoord.xy, vec2(.06711056, .00583715)))) * 6.2832;
     float lost = 0., bias = .008 + .0013 * d;
@@ -58,7 +65,7 @@ const SHADE_GLSL = `
       float k = (float(i) + .5) / float(LOOKUPS), a = float(i) * 2.39996 + turn;
       float turnOf = mod(float(i), 3.), reach = turnOf < .5 ? .45 : turnOf < 1.5 ? 1.7 : 5.5;
       float wide = min(reach / (2. * lens.y * d), .3) * sqrt(k);
-      vec2 q = v + vec2(cos(a) * lens.y / lens.x, sin(a)) * wide;
+      vec2 q = middle(c + vec2(cos(a) * lens.y / lens.x, sin(a)) * wide);
       if (q.x < 0. || q.x > 1. || q.y < 0. || q.y > 1.) continue;
       vec3 w = place(q, distanceAt(q)) - P;
       float vv = dot(w, w), near = max(0., 1. - vv / (reach * reach));
@@ -96,6 +103,7 @@ const LAY_GLSL = `
   uniform sampler2D picture;
   uniform vec2 halfSize;
   uniform vec2 haze;
+  ${MIRROR_GLSL}
   void main() {
     float d = distanceAt(v), sum = 0., all = 0.;
     vec2 p = v * halfSize - .5, i = floor(p), f = p - i;
@@ -112,7 +120,8 @@ const LAY_GLSL = `
     shade = mix(shade, 1., smoothstep(.7, 1., max(c.r, c.g)) * .25);
     // light comes through leaves and grass
     shade = mix(shade, 1., smoothstep(1.04, 1.3, (c.g + .02) / (max(c.r, c.b) + .02)) * .62);
-    gl_FragColor = vec4(c * mix(vec3(shade), vec3(1.), vec3(0., .02, .07) * (1. - shade)), 1.);
+    c *= mix(vec3(shade), vec3(1.), vec3(0., .02, .07) * (1. - shade));
+    gl_FragColor = vec4(mirrored(c, d), 1.);
   }
 `;
 
@@ -147,6 +156,7 @@ export function createCornerShade(webgl, isLight) {
     along: { value: new THREE.Vector2() },
   });
   const layPass = flatPass(LAY_GLSL, {
+    ...mirrorUniforms,
     shadeMap: { value: null },
     picture: { value: null },
     halfSize: { value: new THREE.Vector2() },
@@ -202,6 +212,7 @@ export function createCornerShade(webgl, isLight) {
     uniforms.picture.value = frame.texture;
     uniforms.halfSize.value.set(width, height);
     uniforms.haze.value.set(scene.fog.near, scene.fog.far);
+    aimMirror(camera);
     draw(null, layPass);
   };
 }

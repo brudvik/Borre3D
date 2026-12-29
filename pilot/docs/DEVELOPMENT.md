@@ -77,6 +77,8 @@ When a rule is broken, split or document the code. Do not raise the limits.
   (`railway/timetable.js`), the bus (`bus/`), the cars (`traffic/`), and animals, birds and smoke (`life/`). Moving things stop the visitor
   through `movingObstacles` in `visitor/collision.js`.
 - **Sound** comes from recordings in `data/sounds`, and `sound/` decides when and how strong. It starts after the first click or key.
+- **Clouds** are drawn tile by tile to a map of the sky in `shading/clouds.js`, and the sky moves it with the wind.
+- **Water** gets its waves from `shading/waves.js`, and mirrors what is in the frame with `shading/mirror.js`.
 - **Weather** is a set of numbers in `weather/conditions.js` that light, sky, fog, clouds and wet ground read.
 - **Photographed surfaces** are layers of one texture (`shading/photo-surface.js`), and tint the colours of the houses.
 - **Houses with rooms** (the stations and the town hall) are drawn by `indoors/`. `core/storeys.js` knows the floors, and

@@ -4,7 +4,10 @@
 import { SCENE } from '../core/helpers.js';
 import { linearColour } from '../core/materials.js';
 import { addMesh, obstacles } from '../core/meshes.js';
+import { groundHeight } from '../core/terrain.js';
 import { patchMaterial } from '../shading/patch-material.js';
+import { SEA_LEVEL } from '../ferry/berths.js';
+import { drawCoast } from '../shading/waves.js';
 
 /** Metres between the strips that stop the visitor at the bank of a pond. */
 const POND_STRIP = 3;
@@ -31,26 +34,28 @@ function keepOutOfPond(outline) {
  * Builds the lake, the ponds and the sea.
  */
 export function buildWater() {
-  const paintWater = (colour, envMapIntensity) =>
-    patchMaterial(
-      new THREE.MeshStandardMaterial({ color: linearColour(colour), roughness: 0.13, envMapIntensity }),
-      { water: 1 },
-    );
-  const waterMat = paintWater('#35555f', 0.42);
+  drawCoast(groundHeight);
+  const paintWater = (colour, envMapIntensity, water, isSea = false) =>
+    patchMaterial(new THREE.MeshStandardMaterial({ color: linearColour(colour), envMapIntensity }), {
+      water,
+      isSea,
+    });
+  const seaMat = paintWater('#1f3f4a', 0.8, 1, true);
+  const lakeMat = paintWater('#2a4648', 0.8, 0.45);
   // brown from the leaves, and dark between the trees
-  const pondMat = paintWater('#313e34', 0.36);
+  const pondMat = paintWater('#262f28', 0.6, 0.12);
   const surface = (outline, level, material) => {
     const shape = new THREE.Shape(outline.map((q) => new THREE.Vector2(...q))),
       water = addMesh(new THREE.ShapeGeometry(shape), material, false, false);
     water.rotation.x = -Math.PI / 2;
     water.position.y = level;
   };
-  surface(SCENE.water.lake, SCENE.water.level, waterMat);
+  surface(SCENE.water.lake, SCENE.water.level, lakeMat);
   for (const { outline, level } of SCENE.ponds) {
     surface(outline, level, pondMat);
     keepOutOfPond(outline);
   }
-  const sea = addMesh(new THREE.PlaneGeometry(26000, 26000), waterMat, false, false);
+  const sea = addMesh(new THREE.PlaneGeometry(26000, 26000), seaMat, false, false);
   sea.rotation.x = -Math.PI / 2;
-  sea.position.set(8000, 0.35, 1500);
+  sea.position.set(8000, SEA_LEVEL, 1500);
 }

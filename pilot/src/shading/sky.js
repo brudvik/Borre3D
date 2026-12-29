@@ -74,7 +74,7 @@ export const skyDome = new THREE.Mesh(
     }
     // the glow that stays where the sun went down
     float glow = redness * smoothstep(-.17, -.02, sunDir.y) * (1. - smoothstep(.02, .16, sunDir.y));
-    c += vec3(.62, .25, .06) * glow * pow(sv, 5.) * exp(-y * 8.);
+    c += vec3(.40, .15, .04) * glow * pow(sv, 5.) * exp(-y * 8.);
     vec4 clouds = cloudsAt(d);
     c = c * clouds.a + clouds.rgb;
     // thin veils high up

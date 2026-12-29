@@ -6,6 +6,7 @@ import { CLOUD_GLSL, PEBBLE_GLSL, RELIEF_GLSL, WET_GLSL } from './shader-chunks.
 import { GLASS_LIGHT_GLSL, GLASS_NORMAL_GLSL } from './glass.js';
 import { PHOTO_GLSL } from './photo-surface.js';
 import { sharedUniforms } from './uniforms.js';
+import { WATER_GLSL, WAVE_GLSL } from './waves.js';
 
 /**
  * Hooks extra GLSL into a material. The options decide which parts are added.
@@ -89,6 +90,7 @@ export function patchMaterial(material, options = {}) {
   ${hasPhoto ? PHOTO_GLSL : ''}
   ${options.kind || options.baked ? WEATHERING_GLSL : ''}
   ${options.detailed ? PEBBLE_GLSL : ''}
+  ${options.water ? `uniform sampler2D coastMap;uniform vec4 coastArea;${WAVE_GLSL}` : ''}
   ${options.fragmentHead || ''}
 `,
       )
@@ -113,18 +115,7 @@ export function patchMaterial(material, options = {}) {
     vec3 nw = normalize(vWorldNormal);
     ${
       options.water
-        ? `
-  vec2 q = vWorld.xz;
-  float ff = 1. - smoothstep(120., 900., kd2);
-  vec2 a = q * .021 + uTime * vec2(.006, .004), b = q * .0083 - uTime * vec2(.003, .0035), e =
-    vec2(.006, 0.);
-  float h0 = texture2D(noiseMap, a).g + texture2D(noiseMap, b).r;
-  vec3 ti =
-    vec3(h0 - texture2D(noiseMap, a + e.xy).g - texture2D(noiseMap, b + e.xy).r, 0., h0
-    - texture2D(noiseMap, a + e.yx).g - texture2D(noiseMap, b + e.yx).r) * (.10 + .32 * ff);
-  float n9 = texture2D(noiseMap, q * .0011 + uTime * .0004).r;
-  diffuseColor.rgb *= .82 + .36 * smoothstep(.35, .7, n9);
-`
+        ? WATER_GLSL(options.water, options.isSea)
         : options.ground
           ? `
   float gs = 1. - greenness;

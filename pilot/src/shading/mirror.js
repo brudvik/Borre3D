@@ -1,0 +1,92 @@
+/**
+ * @file Boats, quays, houses and trees mirrored in the water. The mirror image is found in the frame that was just
+ * drawn: from each point on the water, the way of the light is followed until it meets something in the picture.
+ */
+import { SCENE } from '../core/helpers.js';
+import { SEA_LEVEL } from '../ferry/berths.js';
+import { sharedUniforms } from './uniforms.js';
+import { WAVE_GLSL } from './waves.js';
+
+/** Heights of the sea, the lake and the two ponds. */
+const LEVELS = [SEA_LEVEL, SCENE.water.level, ...SCENE.ponds.map(({ level }) => level)];
+
+/** Uniforms of the mirror: the eye, how the camera is turned, and the heights of all water. */
+export const mirrorUniforms = {
+  eye: { value: new THREE.Vector3() },
+  cameraTurn: { value: new THREE.Matrix3() },
+  waterLevels: { value: LEVELS },
+  noiseMap: sharedUniforms.noiseMap,
+  uTime: sharedUniforms.uTime,
+  uWind: sharedUniforms.uWind,
+  daylight: sharedUniforms.daylight,
+};
+
+/** Lays the mirror image over the water. Needs `distanceAt`, `lens` and `picture`. */
+export const MIRROR_GLSL = `
+  uniform vec3 eye;
+  uniform mat3 cameraTurn;
+  uniform float waterLevels[${LEVELS.length}];
+  uniform sampler2D noiseMap;
+  uniform float uTime;
+  ${WAVE_GLSL}
+  vec2 onScreen(vec3 p) {
+    return p.xy / (-p.z * lens.xy) * .5 + .5;
+  }
+  vec3 mirrored(vec3 colour, float d) {
+    vec3 seen = vec3((v * 2. - 1.) * lens.xy, -1.) * d, P = eye + cameraTurn * seen;
+    float reach = .015 + d * .0006;
+    int water = -1;
+    for (int i = 0; i < ${LEVELS.length}; i++)
+      if (abs(P.y - waterLevels[i]) < reach && eye.y > waterLevels[i]) water = i;
+    if (d > 900. || water < 0) return colour;
+    vec3 D = normalize(P - eye);
+    float pixel = d * lens.y * .002 / max(-D.y, .02);
+    vec3 wave = waveSlope(P.xz, pixel, uTime, water == 0 ? shelter(P.xz) : water == 1 ? .45 : .12);
+    // far away many waves share a pixel, and only the long reflection of all of them is seen
+    float ripple = mix(.6, .12, smoothstep(8., 90., d));
+    vec3 N = normalize(vec3(-wave.x, 1., -wave.y) * vec3(ripple, 1., ripple)), R = reflect(D, N);
+    R.y = abs(R.y) + .004;
+    vec3 way = R * cameraTurn;
+    float along = .15, step = .22, turn = fract(52.9829189 * fract(dot(gl_FragCoord.xy, vec2(.06711056, .00583715))));
+    float before = 0.;
+    along += step * turn;
+    for (int i = 0; i < 30; i++) {
+      vec3 p = seen + way * along;
+      vec2 q = onScreen(p);
+      if (p.z > -.1 || q.x < 0. || q.x > 1. || q.y > 1. || q.y < 0.) break;
+      float behind = -p.z - distanceAt(q);
+      if (behind > 0. && behind < step * 1.6 + .25) {
+        float from = before, to = along;
+        for (int k = 0; k < 5; k++) {
+          float middle = (from + to) * .5;
+          vec3 m = seen + way * middle;
+          if (-m.z - distanceAt(onScreen(m)) > 0.) to = middle;
+          else from = middle;
+        }
+        q = onScreen(seen + way * to);
+        vec3 hit = eye + cameraTurn * (vec3((q * 2. - 1.) * lens.xy, -1.) * distanceAt(q));
+        // nothing of the water itself is mirrored
+        if (hit.y > P.y + .05) {
+          float low = 1. - max(dot(-D, N), 0.), share = .03 + 1.47 * low * low * low * low * low;
+          vec2 rim = smoothstep(vec2(0.), vec2(.06), q) * smoothstep(vec2(0.), vec2(.06), 1. - q);
+          share = min(share, mix(.92, .6, smoothstep(30., 220., d))) * rim.x * rim.y;
+          return mix(colour, texture2D(picture, q).rgb * .94, share * (1. - smoothstep(500., 900., d)));
+        }
+      }
+      before = along;
+      along += step;
+      step *= 1.24;
+    }
+    return colour;
+  }
+`;
+
+/**
+ * Follows the camera.
+ *
+ * @param {THREE.Camera} camera - the visitor's eyes
+ */
+export function aimMirror(camera) {
+  mirrorUniforms.eye.value.setFromMatrixPosition(camera.matrixWorld);
+  mirrorUniforms.cameraTurn.value.setFromMatrix4(camera.matrixWorld);
+}

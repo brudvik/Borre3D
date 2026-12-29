@@ -15,6 +15,8 @@ export const sharedUniforms = {
   uCloudDrift: { value: new THREE.Vector2() },
   /** More or less cloud than on a day with scattered clouds. */
   uCloudCover: { value: 0 },
+  /** Metres per second. */
+  uWind: { value: 9 },
   /** How wet the ground is, 0..1. */
   uWet: { value: 0 },
   /** Colour of the haze, as shown on the screen. */

@@ -98,6 +98,7 @@ export function updateWeather(dt) {
     uCloudDrift.value.y += weather.wind * 0.41 * dt * 0.00062;
   }
   uCloudCover.value = weather.cover;
+  sharedUniforms.uWind.value = weather.wind;
   uWet.value = state.photoMode ? 0 : weather.wet;
   if (!state.photoMode) {
     // from the air one looks through less of the fog

@@ -19,7 +19,7 @@ const CLOUD_MAP = {
 /** The scale of the noise that forms the clouds: how many times it is repeated for each metre. */
 const NOISE_SCALE = 0.00062;
 
-/** Metres the visitor can move before the whole map is drawn again at once. */
+/** Metres in one frame that are a leap to another place. The clouds come along, until the next map is drawn. */
 const CLOUD_JUMP = 400;
 
 /** Tiles for each frame while the light or the weather changes. */
@@ -264,8 +264,9 @@ export function drawAllClouds(webgl, isLight) {
  * @param {boolean} isLight - a coarser map, for phones and tablets
  */
 export function updateClouds(webgl, isLight) {
-  if (!maps || maps[1].place.distanceTo(sharedUniforms.uCamera.value) > CLOUD_JUMP)
-    return drawAllClouds(webgl, isLight);
+  if (!maps) return drawAllClouds(webgl, isLight);
+  const here = sharedUniforms.uCamera.value;
+  if (maps[1].place.distanceTo(here) > CLOUD_JUMP) for (const { place } of maps) place.copy(here);
   const { size, tiles, uniforms } = cloudPass;
   const side = size / tiles;
   // the clouds hurry when the light or the weather changes
