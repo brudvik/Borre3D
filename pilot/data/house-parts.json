@@ -93,7 +93,12 @@
   "v_rodlite": {"wallColour": "#6b3138"},
   "v_rodtopp": {"wallColour": "#96897b", "plinth": 0.9, "plinthColour": "#d9d5c9", "chimneys": [[0.4, 0, "brick"]]},
   "v_gulvest": {"plinth": 0.85, "plinthColour": "#dedacd", "raised": [{"from": -3.4, "to": 0.8, "eave": 5.7}], "chimneys": [[-0.4, 0, "white"]]},
-  "v_villa": {"chimneys": [[-1.4, 0, "brick"], [1.6, 0, "brick"]]},
+  "v_villa": {
+    "plinth": 0.75,
+    "annexes": [{"face": "l", "from": -6, "to": -2.5, "out": 1.6, "floor": 0.55, "high": 4.1, "low": 3.1, "roof": "gable", "wall": "#b5aea6", "roofColour": "#a9a39c", "sheet": true, "features": [["X", 0.55, 0.65, 2, 0.75, "#8f8a80"], ["G", 0.55, 1.45, 1.95, 1.35]]}],
+    "dormers": [{"face": "g", "at": 0.5, "width": 2, "sill": 7.7, "eave": 8.7, "ridge": 9.3, "shape": "lean", "roofColour": "#b9bcc0", "features": [["F", 0.5, 7.85, 1.1, 0.75]]}],
+    "chimneys": [[-1.4, 0, "brick"], [1.6, 0, "brick"]]
+  },
   "v_verksted": {"chimneys": []},
   "v_liten": {"wallColour": "#e6d9b4", "chimneys": [[0.4, 0, "brick"]]},
   "v_ark": {
