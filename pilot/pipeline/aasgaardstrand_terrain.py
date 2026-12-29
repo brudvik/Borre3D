@@ -45,9 +45,18 @@ def _raise_rocks(heights, rocks):
         heights[near] = np.maximum(heights[near], top - (top - SEA_BED) * share[near] ** 2 * .6)
 
 
+def _above_ponds(level, points, ponds):
+    """Lift a street that passes a pond, so that its water does not run out over it."""
+    for pond in ponds:
+        outline = np.array(pond["outline"], "f4")
+        beside = np.array([cv2.pointPolygonTest(outline, (float(x), float(y)), True) for x, y in points])
+        level = np.maximum(level, pond["level"] + .3 - np.maximum(-beside - 6, 0) * .2)
+    return level
+
+
 @lru_cache(maxsize=1)
 def route_ground():
-    """The 1 m raster, where the sea is, and the lines of the main roads with their levels."""
+    """The 1 m raster, where the sea is, and every road as points, angles, levels and width."""
     config = read_config("aasgaardstrand")
     heights = wide_height(*ROUTE_GROUND.grid()).astype("f4")
     sea = (heights < SHORE) | (heights < LOW_FILL) & _water_in_1960()
@@ -60,13 +69,15 @@ def route_ground():
     for name, (line, width) in main_roads(config).items():
         points, angles = dense(line)
         level = levels_along(heights, points, [], ROUTE_GROUND)
-        lines[name] = points, angles, level
+        lines[name] = points, angles, level, width
         grade(heights, points, level, width / 2 + 1, ROUTE_GROUND)
-    for line, width, _, _ in config["streets"]:
-        points, _ = dense(line)
+    for i, (line, width, _, _) in enumerate(config["streets"]):
+        points, angles = dense(line)
         if len(points) > 4:
             level = np.maximum(levels_along(heights, points, [], ROUTE_GROUND), .6)  # streets out on a pier
+            level = _above_ponds(level, points, config["ponds"])
             grade(heights, points, level, width / 2 + .5, ROUTE_GROUND)
+            lines[f"street {i}"] = points, angles, level, width
     return heights, sea, lines
 
 

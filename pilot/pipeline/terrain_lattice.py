@@ -11,6 +11,7 @@ from .files import terrain_grid
 
 SHOULDER = 1.  # metres outside the edge of the road that are as even as the road
 ROUNDS = 80
+SPIKE = .25  # metres that a point of the ground may be above or below the road beside it
 STITCH = 5  # metres from the border of a fine tile where it meets the coarse one
 
 
@@ -49,10 +50,24 @@ class Lattice:
 
         ``gaps`` are places where the road is on a bridge: x, y and metres around it.
         """
-        across = np.linspace(-1, 1, 9)[:, None] * (width / 2 + SHOULDER)
-        x = (points[:, 0] - np.sin(angles) * across).ravel()
-        y = (points[:, 1] + np.cos(angles) * across).ravel()
-        wanted = np.broadcast_to(level, (9, len(points))).ravel()
+        self.even_roads([(points, angles, level, width)], gaps)
+
+    def even_roads(self, roads, gaps=()):
+        """The same for many roads: points, angles, level and width of each, the most important first.
+
+        Where two of them meet, the ground follows the first one.
+        """
+        surfaces, lines = [], []
+        for points, angles, level, width in roads:
+            across = np.linspace(-1, 1, 9)[:, None] * (width / 2 + SHOULDER)
+            x = (points[:, 0] - np.sin(angles) * across).ravel()
+            y = (points[:, 1] + np.cos(angles) * across).ravel()
+            free = np.ones(len(x), bool)
+            for line, reach in lines:
+                free &= line.query(np.c_[x, y], distance_upper_bound=reach)[0] >= reach
+            surfaces.append(np.stack([x, y, np.broadcast_to(level, (9, len(points))).ravel()])[:, free])
+            lines.append((cKDTree(points), width / 2 + SHOULDER))
+        x, y, wanted = np.hstack(surfaces)
         keep = (x > self.west) & (x < self.east - .01) & (y < self.north) & (y > self.south + .01)
         for gap_x, gap_y, reach in gaps:
             keep &= np.hypot(x - gap_x, y - gap_y) > reach
@@ -62,9 +77,15 @@ class Lattice:
         size = self.heights.size
         total = np.maximum(np.bincount(index.ravel(), weights.ravel(), size), 1e-9)
         flat = self.heights.ravel()
+        # a point that a road barely touches is held near the road, or it would end up as a spike
+        lowest, highest, touched = np.full(size, np.inf), np.full(size, -np.inf), np.unique(index)
+        for corner in index:
+            np.minimum.at(lowest, corner, wanted - SPIKE)
+            np.maximum.at(highest, corner, wanted + SPIKE)
         for _ in range(ROUNDS):
             error = wanted - (flat[index] * weights).sum(0)
             flat += np.bincount(index.ravel(), (weights * error).ravel(), size) / total
+            flat[touched] = np.clip(flat[touched], lowest[touched], highest[touched])
         self.heights = flat.reshape(self.heights.shape)
 
     def tile(self, west, south, east, north):

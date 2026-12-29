@@ -86,6 +86,21 @@ def grade(heights, points, level, half_width, area=AREA):
     heights[rows[inside], columns[inside]] = graded[inside]
 
 
+def grade_side_roads(heights, roads, area):
+    """Give narrow roads even levels, one after the other: points, angles, level and width of each.
+
+    ``roads`` lists line and width. A line shorter than five metres is left as it is.
+    """
+    graded = []
+    for line, width in roads:
+        points, angles = dense(line)
+        if len(points) > 4:
+            level = levels_along(heights, points, [], area)
+            grade(heights, points, level, width / 2 + .5, area)
+            graded.append((points, angles, level, width))
+    return graded
+
+
 def crossing_point(lines, near):
     """Where the road and the railway cross, close to a point."""
     road, railway = (lines[name][0] for name in ("road", "railway"))

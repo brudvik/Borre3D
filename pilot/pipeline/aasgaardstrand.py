@@ -23,7 +23,7 @@ from .road_mask import tile_road_channels, write_road_mask
 from .roads import ASPHALT, GRAVEL, Road
 from .terrain import surface_height
 from .terrain_lattice import Lattice
-from .terrain_seams import join_seams
+from .terrain_seams import areas_beside, join_seams
 from .west_terrain import dense
 
 SPACING = 2.5  # metres between the points of the tiles
@@ -186,8 +186,7 @@ def add_aasgaardstrand(scene, mosaic):
     heights, sea, lines = route_ground()
     areas = np.array([tile["area"] for tile in config["tiles"]])
     lattice = Lattice([*areas[:, :2].min(0), *areas[:, 2:].max(0)], SPACING, route_height)
-    for name, (_, width) in main_roads(config).items():
-        lattice.even_road(*lines[name], width)
+    lattice.even_roads(lines.values())
     image = route_picture(mosaic)
     woods = find_route_woods(image, sea)
     scene["aasgaardstrandTerrain"] = route_wide_grid(image, woods, rng)
@@ -205,11 +204,13 @@ def add_aasgaardstrand(scene, mosaic):
     farms = [tile for tile in scene["westTiles"] if tile["picture"].startswith("south")]
     beach = _find_beach(image, heights, sea)
     colours = green_lawns(colours, config["lawns"])
+    beside = areas_beside(read_config("south")["tiles"])
     tiles = []
     for tile in config["tiles"]:
         grid = lattice.tile(*tile["area"])
         others = [other["area"] for other in config["tiles"] if other is not tile]
-        join_seams(grid, [scene["wideTerrain"], scene["aasgaardstrandTerrain"], *farms], keep=others + NEAR_AREAS)
+        join_seams(grid, [scene["wideTerrain"], scene["aasgaardstrandTerrain"]], keep=others + beside + NEAR_AREAS)
+        join_seams(grid, farms, keep=others + NEAR_AREAS, margin=-.01)
         tiles.append(dict(grid, picture=tile["name"]))
         _write_pictures(config, roads, tile, colours, sea, beach)
     scene["westTiles"] += tiles

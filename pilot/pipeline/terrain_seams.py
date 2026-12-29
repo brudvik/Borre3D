@@ -59,13 +59,22 @@ def _covers(grid, x, y, margin):
             & (y < grid["y0"] - margin) & (y > grid["y0"] - (grid["ny"] - 1) * grid["d"] + margin))
 
 
-def join_seams(grid, neighbours, keep=()):
-    """Let the outermost 12 m of a grid meet the heights of its neighbours, but not in the areas to keep."""
+def areas_beside(tiles):
+    """The areas of tiles that a grid lies beside, so wide that the seam of the grid is kept as it is."""
+    return [[west - SEAM_WIDTH, south - SEAM_WIDTH, east + SEAM_WIDTH, north + SEAM_WIDTH]
+            for west, south, east, north in (tile["area"] for tile in tiles)]
+
+
+def join_seams(grid, neighbours, keep=(), margin=1.):
+    """Let the outermost 12 m of a grid meet the heights of its neighbours, but not in the areas to keep.
+
+    With a negative ``margin``, the points on the very border of a neighbour meet it too.
+    """
     own = _heights(grid)
     x, y = _positions(grid)
     wanted = own.copy()
     for neighbour in neighbours:
-        wanted = np.where(_covers(neighbour, x, y, 1.), _sample(neighbour, x, y), wanted)
+        wanted = np.where(_covers(neighbour, x, y, margin), _sample(neighbour, x, y), wanted)
     distance = distance_to_border(grid["ny"], grid["nx"]) * grid["d"]
     border = smooth_step(np.clip(1 - distance / SEAM_WIDTH, 0, 1))
     # A large difference is a real edge in the terrain, such as a quay.

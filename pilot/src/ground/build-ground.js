@@ -65,13 +65,14 @@ export function buildGround() {
     [RAILWAY, MAIN_LINE, LOOP_LINE, SKOPPUM_SIDING, ...YARD_TRACKS],
     LEVEL_CROSSINGS,
   );
-  const { northRoad, townRoad, aasgaardstrandRoads } = SCENE;
+  const { northRoad, townRoad, aasgaardstrandRoads, borderRoads } = SCENE;
   const roads = [
     DATA.roads.raveien,
     DATA.roads.sandeveien,
     northRoad,
     townRoad,
     ...Object.values(aasgaardstrandRoads),
+    ...borderRoads,
   ];
   digBelowRoads(GROUND_LAYERS, roads);
   for (const { grid, name, lowerBy } of GROUND_LAYERS) {

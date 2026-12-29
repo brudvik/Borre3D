@@ -17,6 +17,7 @@ from .landscape_textures import write_textures
 from .landscape_trees import find_landscape_trees
 from .north import add_north
 from .paths import DATA, WORK
+from .road_surroundings import clear_main_roads, roads_at_borders
 from .shore import add_shore
 from .south import add_south
 from .terrain_seams import fill_level_crossing, join_seams, raise_woods
@@ -65,7 +66,9 @@ def run():
     join_seams(park, [tile for tile in scene["westTiles"] if tile["picture"] in ("north1", "shore1")])
     join_seams(near, [far, park, *scene["westTiles"]])
     add_crossing(scene)
+    scene["borderRoads"] = roads_at_borders()
+    away = clear_main_roads(scene)
     moved = clear_houses(scene)
     write_json(DATA / "scene.json", scene)
     print(f"{len(scene['distantTrees'])} + {len(scene['wideTrees'])} trees, {len(scene['farHouses'])} houses")
-    print(f"{moved} trees moved out of houses")
+    print(f"{moved} trees moved out of houses, and {away} away from the main roads")

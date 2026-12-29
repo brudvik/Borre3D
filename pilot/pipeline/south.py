@@ -16,7 +16,7 @@ from .roads import ASPHALT, Road
 from .south_ground import PHOTO_1964_ENDS, paint_wide_ground, south_colours, south_ground, south_height
 from .south_photo import SOUTH, dark_woods, south_masks, south_photo
 from .terrain_lattice import Lattice
-from .terrain_seams import join_seams
+from .terrain_seams import areas_beside, join_seams
 from .west_terrain import dense
 
 SPACING = 2.5  # metres between the points of the terrain
@@ -147,11 +147,12 @@ def add_south(scene):
     _settle_wide_terrain(scene["wideTerrain"], config["tiles"])
     areas = np.array([tile["area"] for tile in config["tiles"]])
     lattice = Lattice([*areas[:, :2].min(0), *areas[:, 2:].max(0)], SPACING, south_height)
-    lattice.even_road(*south_ground()[1], config["roadWidth"])
+    lattice.even_roads(south_ground()[1])
+    beyond = areas_beside(read_config("aasgaardstrand")["tiles"])
     for tile in config["tiles"]:
         grid = lattice.tile(*tile["area"])
         join_seams(grid, [scene["wideTerrain"], scene["farTerrain"]],
-                   keep=[other["area"] for other in config["tiles"] if other is not tile] + [VILLAGE])
+                   keep=[other["area"] for other in config["tiles"] if other is not tile] + beyond + [VILLAGE])
         scene["westTiles"].append(dict(grid, picture=tile["name"]))
         _write_pictures(tile, roads)
     paint_wide_ground(scene["wideTerrain"], roads)

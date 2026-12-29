@@ -12,7 +12,7 @@ from .raster import blur, noise
 from .south_photo import SOUTH, dark_woods, south_masks, south_photo
 from .terrain import wide_height
 from .terrain_lattice import dig_ponds
-from .west_terrain import dense, grade, levels_along, sample_raster
+from .west_terrain import dense, grade, grade_side_roads, levels_along, sample_raster
 
 # Lab colours. The bog is yellow with last year's grass, which the model only draws where green is strongest. The peat
 # in the cuttings is darker.
@@ -27,7 +27,7 @@ FADE = 70  # metres at the edge of the photo where the colours meet the drawn la
 
 @lru_cache(maxsize=1)
 def south_ground():
-    """Heights with one point for each metre, and the main road as points, directions and levels.
+    """Heights with one point for each metre, and the roads: points, directions, levels and widths, the main one first.
 
     The university, its car parks and the roundabout are taken away: the ground there is laid evenly between the
     edges. Fagerlund stood where the university is today.
@@ -39,8 +39,10 @@ def south_ground():
     points, angles = dense(config["road"])
     level = levels_along(heights, points, [], SOUTH)
     grade(heights, points, level, config["roadWidth"] / 2 + 1, SOUTH)
+    sides = grade_side_roads(heights, [side[:2] for side in config["sideRoads"]], SOUTH)
+    grade(heights, points, level, config["roadWidth"] / 2 + 1, SOUTH)
     dig_ponds(heights, SOUTH, [config["pond"]])
-    return heights, (points, angles, level)
+    return heights, [(points, angles, level, config["roadWidth"]), *sides]
 
 
 def south_height(x, y):
