@@ -1,0 +1,68 @@
+{
+  "id": "AASGAARDSTRAND-328",
+  "title": "Høyt, kremgult hus i skogbrynet",
+  "facts": [
+    "Høyt, kremgult hus med lysegrønt tak og tilbygg i enden, med storskogen tett inntil",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115465)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Kremgult med hvite lister og lysegrønt tak",
+  "address": "Damgata 37",
+  "property": "2/108",
+  "buildings": [
+    {
+      "box": [-114.3, -3064.2, -1.47, 10.8, 9, 4.6, 7.4],
+      "shape": "gable",
+      "wall": "#ece0b4",
+      "roof": "#c3cbc4",
+      "parts": {
+        "plinth": 0.8,
+        "trim": "#ece8dd",
+        "chimneys": [[1.6, -0.2, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -3.4,
+            "to": 3,
+            "out": 2.6,
+            "high": 3.1,
+            "low": 2.6,
+            "roof": "lean",
+            "wall": "#ece0b4",
+            "roofColour": "#c3cbc4",
+            "features": [["F", 0.5, 1, 1.4, 1.2]]
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [["F", 0.2, 1, 1.2, 1.3], ["F", 0.55, 1, 1.2, 1.3], ["F", 0.85, 1, 1.2, 1.3]],
+        "g1": [
+          ["F", 0.3, 1, 1.1, 1.2],
+          ["F", 0.7, 1, 1.1, 1.2],
+          ["F", 0.3, 3.7, 1.1, 1.2],
+          ["F", 0.7, 3.7, 1.1, 1.2]
+        ],
+        "g-1": [["F", 0.3, 3.7, 1.1, 1.2], ["F", 0.7, 3.7, 1.1, 1.2]],
+        "l1": [["D", 0.5, 0.2], ["F", 0.2, 1, 1.1, 1.2], ["F", 0.8, 1, 1.1, 1.2]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["spruce", -101, -3055, 18],
+      ["spruce", -100, -3064, 18],
+      ["spruce", -103, -3071, 18],
+      ["spruce", -107, -3076, 17],
+      ["spruce", -116, -3078, 16],
+      ["spruce", -123, -3053, 15],
+      ["spruce", -98, -3048, 18]
+    ]
+  }
+}
