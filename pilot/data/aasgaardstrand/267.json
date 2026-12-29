@@ -1,0 +1,72 @@
+{
+  "id": "AASGAARDSTRAND-267",
+  "title": "Brunt hus med rødt sidebygg",
+  "facts": [
+    "Brunt hus med lysegrått tak og et lite rødt gavlhus i enden, omgitt av høye graner",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115445)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Brunt og rødt med lysegrått tak",
+  "address": "Karminveien 6B",
+  "property": "2/274",
+  "buildings": [
+    {
+      "box": [198.2, -3132.6, -1.48, 10.2, 8, 3, 5.4],
+      "shape": "gable",
+      "wall": "#8a5c48",
+      "roof": "#aaa6a0",
+      "parts": {
+        "plinth": 0.9,
+        "plinthColour": "#7f7a72",
+        "chimneys": [[0.4, -0.4, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": -4.8,
+            "to": -0.6,
+            "out": 1.8,
+            "high": 2.7,
+            "low": 2.3,
+            "roof": "lean",
+            "wall": "#8f2430",
+            "roofColour": "#aaa6a0",
+            "features": [["F", 0.5, 1, 1.4, 1.1]]
+          }
+        ]
+      },
+      "walls": {
+        "g1": [["F", 0.3, 1, 1, 1.2], ["F", 0.7, 1, 1, 1.2], ["F", 0.5, 3.4, 0.9, 0.9]],
+        "l-1": [["F", 0.7, 1, 1.1, 1.1], ["F", 0.9, 1, 1.1, 1.1]],
+        "g-1": [["F", 0.7, 1, 1.1, 1.1]]
+      }
+    },
+    {
+      "box": [196, -3123.6, -1.48, 4.4, 4.2, 2.4, 3.9],
+      "shape": "gable",
+      "wall": "#8f2430",
+      "roof": "#8d6a62",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.5 },
+      "walls": { "l-1": [["F", 0.5, 1, 0.9, 0.9]] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["spruce", 207, -3140, 16],
+      ["spruce", 211, -3135, 15],
+      ["spruce", 214, -3142, 15],
+      ["spruce", 205, -3148, 14],
+      ["spruce", 192, -3152, 13],
+      ["spruce", 186, -3146, 12],
+      ["broadleaf", 206, -3122, 8]
+    ]
+  }
+}
