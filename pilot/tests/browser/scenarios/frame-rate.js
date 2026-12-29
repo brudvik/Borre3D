@@ -12,6 +12,10 @@ export default async function ({ wait, check }) {
     'borreparken',
     'steinbrygga',
     'borrevannet',
+    'aasgaardstrand',
+    'havna',
+    'havneplassen',
+    'fotballbanen',
   ]) {
     document.querySelector(`[data-place=${place}]`).click();
     await wait(300);
