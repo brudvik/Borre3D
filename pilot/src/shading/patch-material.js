@@ -11,7 +11,7 @@ import {
 } from './glass.js';
 import { PHOTO_GLSL } from './photo-surface.js';
 import { sharedUniforms } from './uniforms.js';
-import { WATER_GLSL, WAVE_GLSL } from './waves.js';
+import { SURF_GLSL, WATER_GLSL, WAVE_GLSL } from './waves.js';
 
 /**
  * Hooks extra GLSL into a material. The options decide which parts are added.
@@ -109,7 +109,7 @@ export function patchMaterial(material, options = {}) {
   ${options.kind || options.baked ? WEATHERING_GLSL : ''}
   ${options.detailed ? PEBBLE_GLSL : ''}
   ${options.translucent ? 'uniform vec3 uCamera;' : ''}
-  ${options.water ? `uniform sampler2D coastMap;uniform vec4 coastArea;${WAVE_GLSL}` : ''}
+  ${options.water ? WAVE_GLSL + SURF_GLSL : ''}
   ${options.isClear ? CLEAR_GLASS_HEAD_GLSL : ''}
   ${options.fragmentHead || ''}
 `,

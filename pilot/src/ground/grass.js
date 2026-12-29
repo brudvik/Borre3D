@@ -9,6 +9,7 @@ import { isMobile } from '../core/stage.js';
 import { state } from '../core/state.js';
 import { insideNear, insidePark, westTile } from '../core/terrain.js';
 import { churchCellars } from '../church/rooms/church-plan.js';
+import { SHORE_GRASS_GLSL } from '../shading/shore-ground.js';
 import { cellarGlsl, gridArea } from './terrain-mesh.js';
 
 /** An area with nothing in it. */
@@ -177,6 +178,7 @@ function createGrass(isOpen) {
       c = texture2D(heightMap, (i + vec2(.5, 1.5)) / size.xy).r, d = texture2D(heightMap, (i + 1.5) / size.xy).r;
     return mix(mix(a, b, f.x), mix(c, d, f.x), f.y);
   }
+  ${SHORE_GRASS_GLSL}
 `,
       vertexBody: `
   {
@@ -210,7 +212,8 @@ function createGrass(isOpen) {
       * cos(v)) * vec3(.34, .24, .34) * st;
     float vi = sin(uTime * 1.7 + q.x * .35 + q.y * .2) * .5 + sin(uTime * 3.3 + q.x * 1.3) * .25;
     b.x += vi * .07 * position.y * st;
-    transformed = vec3(q.x, heightAt(vec2(q.x - area.x, area.y + q.y) / size.z) - .02, q.y) + b;
+    float ground = heightAt(vec2(q.x - area.x, area.y + q.y) / size.z);
+    transformed = vec3(q.x, ground - .02, q.y) + b * growsAt(ground);
     vGrass = k * vec3(.98, 1.2, .74) * mix(.62, 1.75, position.y) * mix(.85, 1.2, seed.z);
     if (seed.z > .985 && position.y > .5) vGrass = vec3(.75, .55, .05);
   }

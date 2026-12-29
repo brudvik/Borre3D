@@ -44,7 +44,7 @@ export const MIRROR_GLSL = `
     float pixel = d * lens.y * .002 / max(-D.y, .02);
     vec3 wave = waveSlope(P.xz, pixel, uTime, water == 0 ? shelter(P.xz) : water == 1 ? .45 : .12);
     // far away many waves share a pixel, and only the long reflection of all of them is seen
-    float ripple = mix(.6, .12, smoothstep(8., 90., d));
+    float ripple = mix(.5, .03, smoothstep(5., 50., d));
     vec3 N = normalize(vec3(-wave.x, 1., -wave.y) * vec3(ripple, 1., ripple)), R = reflect(D, N);
     R.y = abs(R.y) + .004;
     vec3 way = R * cameraTurn;

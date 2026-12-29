@@ -41,6 +41,7 @@ export function buildWater() {
       isSea,
     });
   const seaMat = paintWater('#1f3f4a', 0.8, 1, true);
+  seaMat.transparent = true;
   const lakeMat = paintWater('#2a4648', 0.8, 0.45);
   // brown from the leaves, and dark between the trees
   const pondMat = paintWater('#262f28', 0.6, 0.12);
@@ -57,5 +58,7 @@ export function buildWater() {
   }
   const sea = addMesh(new THREE.PlaneGeometry(26000, 26000), seaMat, false, false);
   sea.rotation.x = -Math.PI / 2;
+  // before everything else that one can see through, for smoke and glass are nearer than the sea
+  sea.renderOrder = -0.5;
   sea.position.set(8000, SEA_LEVEL, 1500);
 }
