@@ -1,0 +1,78 @@
+{
+  "id": "BORRE-256",
+  "title": "Hus med lavt tak mellom jernbanen og Sandeveien",
+  "facts": [
+    "Bredt hus med lavt, lyst tak og pipe, et lite uthus ved gavlen og benker under glass i hagen",
+    "Plass, størrelse og tak er målt i flyfotoet fra 1964. Vegger, farge og vinduer er antatt"
+  ],
+  "sources": ["Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"],
+  "missing": ["Hvem som bodde her", "Når det ble bygd", "Skråfotoer av huset"],
+  "basis": "photo",
+  "address": "Sandeveien 78",
+  "property": "44/20",
+  "buildings": [
+    {
+      "box": [-1234.2, 248.9, -0.841, 13, 10, 3.2, 5.6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#aeaba1",
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[0, -0.2, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -5.6,
+            "to": -2.6,
+            "out": 1.6,
+            "back": true,
+            "high": 2.6,
+            "low": 2.2,
+            "roof": "lean",
+            "features": [["D", 0.5, 0.3]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.16, 1.2, 1.2, 1.2],
+          ["D", 0.42, 0.35],
+          ["F", 0.64, 1.2, 1.2, 1.2],
+          ["F", 0.87, 1.2, 1.2, 1.2]
+        ],
+        "l-1": [
+          ["F", 0.15, 1.2, 1.2, 1.2],
+          ["F", 0.5, 1.2, 1.2, 1.2],
+          ["F", 0.85, 1.2, 1.2, 1.2]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.2, 1.2],
+          ["F", 0.7, 1.2, 1.2, 1.2]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.2, 1.2, 1.2],
+          ["F", 0.7, 1.2, 1.2, 1.2]
+        ]
+      }
+    },
+    {
+      "box": [-1244.8, 250.2, -0.84, 5.4, 4.4, 2.2, 3.4],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#a8a59c",
+      "isOutbuilding": true,
+      "parts": {
+        "boarded": true
+      },
+      "walls": {
+        "l1": [["G2", 0.4, 0.05, 1, 1.9]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "hotbeds": [[-1216.8, 250.8, 0.86, 7, [0]]]
+  }
+}
