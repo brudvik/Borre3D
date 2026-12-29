@@ -1,0 +1,27 @@
+{
+  "id": "AASGAARDSTRAND-392",
+  "title": "Gul garasje med rødt tak",
+  "facts": [
+    "Ny, gul garasje med rødt tak og rødbrune dører, bygd på tomta til det hvite huset ved siden av",
+    "Sommeren 1960 var det bare gress og byggegrus her"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115474, 115475)",
+    "Fargefoto fra fly av Widerøe 1960 (002677, 002698), der garasjen ikke er bygd"
+  ],
+  "missing": ["Når garasjen ble bygd: det var mellom juli 1960 og juli 1963", "Målene er anslått fra bildene"],
+  "basis": "photo",
+  "colours": "Gul med rødt tak",
+  "from": "1963-07-20",
+  "buildings": [
+    {
+      "box": [331.6, -4012.3, -1.57, 3.6, 6, 2.3, 2.9],
+      "shape": "lean",
+      "wall": "#d3a548",
+      "roof": "#8a4a45",
+      "parts": { "plinth": 0.15, "trim": "#d3a548" },
+      "walls": { "l-1": [], "g1": [["X", 0.5, 0.05, 5.4, 2.1, "#7d4530"]], "g-1": [], "l1": [] }
+    }
+  ],
+  "garden": { "trees": [] }
+}
