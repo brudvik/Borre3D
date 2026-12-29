@@ -126,19 +126,36 @@ export function levelHarbour(grid) {
 }
 
 /**
+ * The height of a level or sloping garden.
+ *
+ * @param {number|number[][]} height - metres above the sea, or three places `[x, y, height]` on the slope
+ * @returns {function(number, number): number} gives the height from metres east and north
+ */
+function gardenSlope(height) {
+  if (typeof height == 'number') return () => height;
+  const [[ax, ay, az], [bx, by, bz], [cx, cy, cz]] = height;
+  const area = (bx - ax) * (cy - ay) - (cx - ax) * (by - ay);
+  const east = ((bz - az) * (cy - ay) - (cz - az) * (by - ay)) / area;
+  const north = ((bx - ax) * (cz - az) - (cx - ax) * (bz - az)) / area;
+  return (x, y) => az + (x - ax) * east + (y - ay) * north;
+}
+
+/**
  * Sets the heights in a grid where a garden was levelled or filled.
  *
  * @param {Object} grid - terrain grid with its heights in centimetres
- * @param {Array[]} gardens - the height in metres, and the edge of the area
+ * @param {Array[]} gardens - the height as for `gardenSlope`, and the edge of the area
  */
 export function levelGardens({ x0, y0, d, nx, ny, H }, gardens) {
   if (d > 5) return;
   for (const [height, line] of gardens) {
+    const slope = gardenSlope(height);
     const [xs, ys] = [line.map(([x]) => x), line.map(([, y]) => y)];
     const [left, right] = [Math.min(...xs), Math.max(...xs)].map((x) => (x - x0) / d);
     const [top, bottom] = [Math.max(...ys), Math.min(...ys)].map((y) => (y0 - y) / d);
     for (let j = Math.max(0, Math.ceil(top)); j <= Math.min(ny - 1, bottom); j++)
       for (let i = Math.max(0, Math.ceil(left)); i <= Math.min(nx - 1, right); i++)
-        if (isWithin(line, x0 + i * d, y0 - j * d)) H[j * nx + i] = Math.round(height * 100);
+        if (isWithin(line, x0 + i * d, y0 - j * d))
+          H[j * nx + i] = Math.round(slope(x0 + i * d, y0 - j * d) * 100);
   }
 }

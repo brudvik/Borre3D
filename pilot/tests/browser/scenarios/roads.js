@@ -9,6 +9,13 @@ export default async function ({ pilot, check }) {
   // stand at the edge of farmyards and streets, and so do some large houses in the narrow streets of Åsgårdstrand.
   // The yard of Granly skole is gravel all the way to the walls, with bicycles and a car on it.
   const isSchoolYard = (x, y) => x > 328 && x < 367 && y > 1676 && y < 1745;
+  // So are the yards of Bakkeåsen skole, Grand Hotell and the town hall in Åsgårdstrand: west, south, east and north.
+  const YARDS = [
+    [214, -3886, 232, -3866],
+    [388, -3684, 436, -3651],
+    [405, -3784, 426, -3750],
+  ];
+  const isYard = (x, y) => YARDS.some(([w, s, e, n]) => x > w && x < e && y > s && y < n);
   // The quays are paved all the way to the sheds and the ferry, and cars wait there.
   const isQuay = (x, y) => (x > 1790 && x < 2010 && y > 3205 && y < 3400) || x > 11400;
   const ALLOWED = {
@@ -18,6 +25,7 @@ export default async function ({ pilot, check }) {
     north5: 2,
     north6: 25,
     north7: 7,
+    aasgaardstrand6: 1, // a bench on the quay
     aasgaardstrand7: 2,
     aasgaardstrand8: 3,
   };
@@ -53,7 +61,7 @@ export default async function ({ pilot, check }) {
         count++;
         const x = terrain.x0 + ((column + 0.5) / canvas.width) * width;
         const y = terrain.y0 - ((row + 0.5) / canvas.height) * depth;
-        if (y < south || isTraffic(x, y) || isSchoolYard(x, y) || isQuay(x, y)) continue;
+        if (y < south || isTraffic(x, y) || isSchoolYard(x, y) || isQuay(x, y) || isYard(x, y)) continue;
         if (!pilot.isFree(x, y) && !blocked.some(([a, b]) => Math.hypot(a - x, b - y) < 3))
           blocked.push([x, y]);
       }

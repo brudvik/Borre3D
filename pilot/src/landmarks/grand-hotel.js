@@ -32,6 +32,9 @@ const ARCH_SHADE = paint('#26231f', { side: 2 });
 /** Doors in the arches towards the street. */
 const ARCH_DOOR = paint('#b9ac98', { kind: 1, side: 2 });
 
+/** Pipes of the railing on the roof of the veranda. */
+const ROOF_RAILING = paint('#c9c7bf');
+
 /** Heights above the floor of the basement in metres. */
 const LEVEL = { floor: 2.9, sill: 3.95, head: 5.65, felt: 6, wall: 8.8, ridge: 11.4 };
 
@@ -170,6 +173,33 @@ function addGardenStairs(build) {
 }
 
 /**
+ * The terrace on the roof of the veranda, in the corner above the street: a railing of thin pipes, and two deck chairs.
+ *
+ * @param {Object} build - builder of the hotel
+ */
+function addRoofTerrace(build) {
+  const { south, east } = VERANDA;
+  const [floor, edge, front] = [LEVEL.felt + 0.2, south + 0.6, east - 0.6];
+  const [back, end] = [-BODY.Z, -8.2];
+  for (const up of [0.36, 0.68, 1]) {
+    build.box(0.035, 0.035, front - back, ROOF_RAILING, edge, floor + up, (front + back) / 2);
+    build.box(end - edge, 0.035, 0.035, ROOF_RAILING, (edge + end) / 2, floor + up, front);
+  }
+  for (let i = 0; i <= 7; i++)
+    build.box(0.04, 1, 0.04, ROOF_RAILING, edge, floor, back + ((front - back) * i) / 7);
+  for (let i = 1; i <= 4; i++)
+    build.box(0.04, 1, 0.04, ROOF_RAILING, edge + ((end - edge) * i) / 4, floor, front);
+  const canvas = paint('#b9a98a', { side: 2 });
+  for (const X of [-12.6, -11.4]) {
+    build.box(0.55, 0.03, 1.25, canvas, X, floor + 0.45, BODY.Z + 1.5, -0.55);
+    for (const s of [-0.3, 0.3]) {
+      build.box(0.04, 0.04, 1.3, ROOF_RAILING, X + s, floor + 0.42, BODY.Z + 1.5, -0.55);
+      build.box(0.04, 0.04, 1.1, ROOF_RAILING, X + s, floor + 0.3, BODY.Z + 1.5, 0.6);
+    }
+  }
+}
+
+/**
  * Builds the hotel.
  */
 export function buildGrandHotel() {
@@ -191,6 +221,7 @@ export function buildGrandHotel() {
   addStreetSide(build);
   addYardEntrance(build);
   addGardenStairs(build);
+  addRoofTerrace(build);
   build.add(new THREE.CylinderGeometry(0.05, 0.09, 8, 8), whitePaint, -0.4, LEVEL.felt + 4, BODY.Z + 0.4);
   for (const [text, wideSign, X, Z, turn] of [
     ['GRAND HOTELL', 6.4, south - 0.03, 4.9, -Math.PI / 2],

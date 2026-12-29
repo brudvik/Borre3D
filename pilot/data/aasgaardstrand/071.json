@@ -1,17 +1,24 @@
 {
   "id": "AASGAARDSTRAND-071",
-  "title": "Åsgårdstrand skole",
+  "title": "Bakkeåsen skole",
   "facts": [
-    "Skolen ved Kirkeveien, med undervisningsrom i to plan, vindfang mot skolegården og et åpent leskur",
-    "Skolegården lå mot øst, med utsikt over byen"
+    "Barneskolen i Åsgårdstrand ble bygd i 1956",
+    "Undervisningsrommene ligger i to plan, med vindfang mot skolegården og et åpent leskur",
+    "Skolegården lå mot øst, med utsikt over byen. Den hadde et jevnt, grått dekke med skarp kant mot plenen, og flaggstang ytterst i hjørnet",
+    "Langs veggene var det bed med steinkant og lave busker"
   ],
   "sources": [
-    "Fargefoto fra fly av Widerøe 19. juli 1960 (002658, 002676, 002695)",
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002656, 002658, 002669, 002676, 002695). Skolegården er målt i dem",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115477)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
-    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står",
+    "DIVE-analyse for Åsgårdstrand, 2016, om byggeåret"
   ],
-  "missing": ["Byggeår og arkitekt", "Vinduene mot veien i vest"],
+  "missing": [
+    "Arkitekt",
+    "Vinduene mot veien i vest",
+    "Dekket i skolegården: bildene viser en jevn, grå flate, men ikke sikkert om det var fin grus eller asfalt"
+  ],
   "basis": "photo",
   "colours": "Hvit med rødt tegltak",
   "address": "Kirkeveien 10",
@@ -25,7 +32,10 @@
       "base": 30.2,
       "parts": {
         "plinth": 0.2,
-        "chimneys": [[1.5, 0, "brick"], [-6, 0, "brick"]],
+        "chimneys": [
+          [1.5, 0, "brick"],
+          [-6, 0, "brick"]
+        ],
         "annexes": [
           {
             "face": "l",
@@ -79,10 +89,19 @@
       "wall": "white",
       "roof": "#a8604a",
       "base": 30.1,
-      "parts": { "plinth": 0.2, "chimneys": [[0.6, 1.6, "white"]] },
+      "parts": {
+        "plinth": 0.2,
+        "chimneys": [[0.6, 1.6, "white"]]
+      },
       "walls": {
-        "l-1": [["T", 0.74, 3, 1.3, 1.4], ["F", 0.74, 0.7, 1.3, 0.95]],
-        "g-1": [["T", 0.17, 3, 1.2, 1.3], ["F", 0.17, 0.7, 1.2, 0.9]]
+        "l-1": [
+          ["T", 0.74, 3, 1.3, 1.4],
+          ["F", 0.74, 0.7, 1.3, 0.95]
+        ],
+        "g-1": [
+          ["T", 0.17, 3, 1.2, 1.3],
+          ["F", 0.17, 0.7, 1.2, 0.9]
+        ]
       }
     },
     {
@@ -92,9 +111,55 @@
       "roof": "#a8604a",
       "isOutbuilding": true,
       "base": 30.1,
-      "parts": { "plinth": 0.05 },
-      "walls": { "l1": [["O", 0.18, 0.05, 2.6, 2], ["O", 0.5, 0.05, 2.6, 2], ["O", 0.82, 0.05, 2.6, 2]] }
+      "parts": {
+        "plinth": 0.05
+      },
+      "walls": {
+        "l1": [
+          ["O", 0.18, 0.05, 2.6, 2],
+          ["O", 0.5, 0.05, 2.6, 2],
+          ["O", 0.82, 0.05, 2.6, 2]
+        ]
+      }
     }
   ],
-  "garden": { "flagpoles": [[223, -3905, 11]] }
+  "garden": {
+    "flagpoles": [[234, -3900.5, 11]],
+    "beds": [
+      [
+        [
+          [214.95, -3899.6],
+          [214.95, -3885.6]
+        ],
+        1.7
+      ],
+      [
+        [
+          [219.15, -3884],
+          [219.15, -3879.4]
+        ],
+        0.9
+      ],
+      [
+        [
+          [221.95, -3878.8],
+          [221.95, -3872.2]
+        ],
+        1
+      ]
+    ],
+    "hedges": [
+      [
+        [
+          [238.9, -3867.4],
+          [239.2, -3864.6],
+          [241, -3863],
+          [245, -3863],
+          [255, -3864.2]
+        ],
+        0.9,
+        0.8
+      ]
+    ]
+  }
 }

@@ -188,13 +188,15 @@ function createGrass(isOpen) {
     vec2 away = vec2(q.x - bare.x, q.y + bare.y);
     vec3 k = pow(texture2D(groundMap, uv2).rgb, vec3(2.2));
     float gr = smoothstep(.006, .035, k.g - max(k.r, k.b)) * ${isOpen ? '1.' : 'step(.55,texture2D(contactMap,uv2).r)'};
-    vec2 road = texture2D(roadMask, uv2).rg;
+    vec3 road = texture2D(roadMask, uv2).rgb;
     gr *= 1. - smoothstep(.36, .46, max(road.r, road.g));
     gr *= step(0., uv2.x) * step(uv2.x, 1.) * step(0., uv2.y) * step(uv2.y, 1.);
     gr *= 1. - step(0., away.x) * step(away.x, bare.z) * step(0., away.y) * step(away.y, bare.w);
     float st = gr * (1. - smoothstep(S0 * .34, S0 * .5, d)) * mix(.5, 1.25, seed.z), v = seed.w * 6.283;
     // long and short patches, and long grass along the walls where the scythe does not reach
     st *= mix(.62, 1.45, smoothstep(.3, .8, texture2D(noiseMap, q * .021).r));
+    // lawns and the football pitch are mown: there the blue channel is .2
+    ${isOpen ? 'st *= 1. - .62 * smoothstep(.13, .17, road.b) * (1. - smoothstep(.23, .27, road.b));' : ''}
     ${isOpen ? '' : 'float close = 1. - texture2D(contactMap, uv2).r;\n    st *= 1. + .8 * smoothstep(.06, .3, close);'}
     ${
       isOpen

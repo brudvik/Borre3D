@@ -172,6 +172,9 @@ export function buildTerrain(
     (1. - smoothstep(34., 52., distance(vWorld.xz, vec2(16., 18.)))) * .85);
 `
     }
+    // fine, grey gravel in a yard, where the ground picture is bluer than it is red
+    float greyness = smoothstep(1.18, 1.34, k0.b / max(k0.r, .01));
+    gk = mix(gk, mix(vec3(.235, .228, .216), vec3(.180, .176, .168), a2 * .6 + a3 * .4), greyness * .9);
     vec3 ak = mix(vec3(.128, .126, .126), vec3(.172, .165, .155), a2 * .6 + a3 * .3);
     ak *= 1. - .13 * sp;
     // darker, wetter gravel next to the grass, and dust and grit along the asphalt edge
