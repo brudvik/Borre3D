@@ -1,0 +1,39 @@
+{
+  "id": "AASGAARDSTRAND-147",
+  "title": "Det lange båthuset på stranden",
+  "facts": [
+    "Langt, hvitmalt båthus med bølgeblikktak innunder berget",
+    "Åpen opplagsplass for båter foran, mot stranden"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (HTK-115459A)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Fargene er fra 1963. Loddfotoet viser bygget også i 1960"],
+  "basis": "photo",
+  "colours": "Hvitt med grått tak",
+  "address": "Havnegata 20",
+  "property": "114/52",
+  "buildings": [
+    {
+      "box": [332.4, -3423.6, 0.54, 28, 6.8, 2.3, 4],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#9a9e9e",
+      "isOutbuilding": true,
+      "isOld": true,
+      "base": 5.2,
+      "parts": { "plinth": 0.2 },
+      "walls": { "g1": [["L", 0.5, 0.05, 3, 2, "#e8e4d8"]], "l1": [["D", 0.2, 0.05]] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 318, -3434, 7],
+      ["broadleaf", 313, -3428, 7],
+      ["broadleaf", 324, -3410, 7],
+      ["broadleaf", 330, -3404, 6]
+    ]
+  }
+}
