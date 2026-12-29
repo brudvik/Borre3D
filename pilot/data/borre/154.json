@@ -1,0 +1,76 @@
+{
+  "id": "BORRE-154",
+  "title": "Hvitt hus i frukthagen på Hallingstad",
+  "facts": [
+    "Bolighus med lavt, lyst tak og pipe på ryggen, midt i en stor frukthage",
+    "Garasje og et lite, mørkt hus sto bak, mot jordet"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 128834 fra 24. juni 1959 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hvem som bodde her", "Når det ble bygd", "Farger: begge bildene er svart-hvite"],
+  "basis": "drawn",
+  "address": "Hallingstad 4B",
+  "property": "15/29",
+  "buildings": [
+    {
+      "box": [58.7, -339.5, -0.61, 12, 10, 3.3, 5.9],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#a19e95",
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [[0, -0.7, "brick"]]
+      },
+      "walls": {
+        "g1": [
+          ["G", 0.22, 1.3, 2.4, 1.3],
+          ["F", 0.72, 1.3, 1.3, 1.2],
+          ["F", 0.51, 3.75, 1.4, 0.95]
+        ],
+        "l1": [
+          ["F", 0.12, 1.3, 1.3, 1.2],
+          ["D", 0.33, 0.35],
+          ["F", 0.55, 1.3, 1.3, 1.2],
+          ["G", 0.82, 1.3, 1.8, 1.2]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.3, 1.2, 1.2],
+          ["F", 0.5, 1.3, 1.2, 1.2],
+          ["F", 0.8, 1.3, 1.2, 1.2]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.3, 1.2, 1.2],
+          ["F", 0.7, 1.3, 1.2, 1.2],
+          ["F", 0.5, 3.75, 1.2, 0.95]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [46, -343.6],
+          [55.5, -350.4]
+        ],
+        1.2,
+        0.9
+      ]
+    ],
+    "bushes": [
+      ["fruit", 52, -349, 3.6],
+      ["fruit", 57.5, -353, 3.4],
+      ["blossom", 70, -349, 3.4],
+      ["fruit", 73, -341, 3.8],
+      ["fruit", 78, -346, 3.6],
+      ["fruit", 71, -333, 3.8],
+      ["fruit", 77, -336, 3.4],
+      ["bush", 50.5, -344.5, 2],
+      ["fruit", 46, -330, 3.6],
+      ["fruit", 42, -324, 3.8],
+      ["fruit", 50, -324, 3.6]
+    ]
+  }
+}
