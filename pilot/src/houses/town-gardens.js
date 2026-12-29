@@ -10,6 +10,7 @@ import { obstacles, walkAlong } from '../core/meshes.js';
 import { groundHeight } from '../core/terrain.js';
 import { buildHedges, createHedgeMaterial } from '../vegetation/hedges.js';
 import { buildBellFrame } from './belfries.js';
+import { buildGardenDetails } from './garden-details.js';
 import { sharedTile } from './house-types.js';
 import { buildHotbeds, buildTownGlasshouse } from './market-gardens.js';
 import { TOWN } from './town-records.js';
@@ -19,6 +20,9 @@ const FENCE_BOARDS = paint('#e6e4da', { kind: 1 });
 
 /** Whitewashed walls along the streets. */
 const STREET_WALL = paint('#dcdad0', { kind: 5 });
+
+/** The plastered wall that holds back a garden above the quay. */
+const RETAINING_WALL = paint('#b3afa3', { kind: 5 });
 
 /** Weathered boards and poles. */
 const GREY_BOARDS = paint('#8d877b', { kind: 1 });
@@ -33,7 +37,7 @@ for (const { garden } of TOWN) {
  * One length of a fence.
  *
  * @param {Object} build - builder that stands on the ground in the middle of the length
- * @param {string} kind - `boards`, `pickets`, `rail`, `grey`, `masonry` or `stone`
+ * @param {string} kind - `boards`, `pickets`, `rail`, `grey`, `masonry`, `stone` or `capped`, pickets on a wall
  * @param {number} long - metres
  * @param {number} high - metres
  */
@@ -42,6 +46,10 @@ function addFenceLength(build, kind, long, high) {
     build.box(long + 0.04, high + 0.5, 0.24, STREET_WALL, 0, -0.5, 0);
     return build.box(long + 0.04, 0.07, 0.34, whitePaint, 0, high, 0);
   }
+  if (kind == 'capped') {
+    build.box(long + 0.04, 1.6, 0.3, RETAINING_WALL, 0, -1.55, 0);
+    build.box(long + 0.04, 0.06, 0.36, RETAINING_WALL, 0, 0.04, 0);
+  }
   if (kind == 'stone') return build.box(long + 0.04, high + 0.5, 0.45, foundationStone, 0, -0.5, 0);
   const wood = kind == 'grey' ? GREY_BOARDS : whitePaint;
   build.box(0.11, high + 0.45, 0.11, wood, -long / 2, -0.4, 0);
@@ -49,7 +57,7 @@ function addFenceLength(build, kind, long, high) {
     for (const at of [0.42, 0.95]) build.box(long, 0.13, 0.04, wood, 0, high * at - 0.1, 0.06);
     return null;
   }
-  if (kind == 'pickets') {
+  if (kind == 'pickets' || kind == 'capped') {
     for (const at of [0.25, high - 0.25]) build.box(long, 0.08, 0.04, wood, 0, at, 0.04);
     const count = Math.round(long / 0.17);
     for (let i = 0; i < count; i++)
@@ -63,13 +71,13 @@ function addFenceLength(build, kind, long, high) {
 /**
  * Builds a fence or a wall along a line. It follows the ground in steps, as such fences do.
  *
- * @param {Array} fence - the line in metres, the kind, and the height
+ * @param {Array} fence - the line in metres, the kind, the height, and for `capped` the top of the wall above the sea
  */
-function buildTownFence([line, kind, high]) {
+function buildTownFence([line, kind, high, top]) {
   walkAlong(
     line,
     (x, y, long, angle) => {
-      const build = createBuilder(x, y, groundHeight(x, y), angle, sharedTile(x, y));
+      const build = createBuilder(x, y, top ?? groundHeight(x, y), angle, sharedTile(x, y));
       addFenceLength(build, kind, long, high);
       obstacles.push([x, y, angle, long / 2 + 0.1, 0.35]);
     },
@@ -131,6 +139,7 @@ export function buildTownGardens() {
     garden.goals?.forEach(raiseGoal);
     garden.pumps?.forEach(setUpPump);
     garden.bellFrames?.forEach(buildBellFrame);
+    buildGardenDetails(garden);
     garden.hotbeds?.forEach(buildHotbeds);
     garden.glasshouses?.forEach(buildTownGlasshouse);
     hedges.push(...(garden.hedges ?? []));
