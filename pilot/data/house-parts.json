@@ -99,6 +99,13 @@
     "dormers": [{"face": "g", "at": 0.5, "width": 2, "sill": 7.7, "eave": 8.7, "ridge": 9.3, "shape": "lean", "roofColour": "#b9bcc0", "features": [["F", 0.5, 7.85, 1.1, 0.75]]}],
     "chimneys": [[-1.4, 0, "brick"], [1.6, 0, "brick"]]
   },
+  "rodtak3": {
+    "wings": [{"back": true, "from": 0.3, "to": 4.8, "eave": 3.5, "ridge": 5.85, "out": 1.8, "features": [["T", 0.5, 1, 1, 1.4]]}],
+    "annexes": [
+      {"face": "g", "from": -1.9, "to": 3.5, "out": 1.7, "high": 3.15, "low": 2.35, "roofColour": "#3a3c44", "features": [["F", 0.55, 0.85, 1.5, 1.2]]},
+      {"face": "g", "back": true, "from": 2.1, "to": 3.6, "out": 1.5, "high": 2.2, "low": 1.8, "roofColour": "#8f9192", "sheet": true, "features": [["D", 0.5, 0.05, 0.8, 1.7]]}
+    ]
+  },
   "v_verksted": {"chimneys": []},
   "v_liten": {"wallColour": "#e6d9b4", "chimneys": [[0.4, 0, "brick"]]},
   "v_ark": {
