@@ -6,29 +6,36 @@
  */
 import { createBuilder } from '../core/builder.js';
 import { foundationStone, whitePaint } from '../core/building-parts.js';
-import { QUAY, QUAY_FRONTS, SEA_WALL, SLIPWAY } from '../core/harbour-ground.js';
+import { QUAY, SEA_WALL, SLIPWAY } from '../core/harbour-ground.js';
 import { paint } from '../core/materials.js';
 import { obstacles, walkAlong } from '../core/meshes.js';
 import { randomBetween } from '../core/random.js';
 import { addFloor } from '../core/storeys.js';
 import { groundHeight } from '../core/terrain.js';
+import { SEA_LEVEL } from '../ferry/berths.js';
 import { scatterStones } from '../park/park-helpers.js';
 import { moorBoats } from './harbour-boats.js';
+import { buildMooringPoles, furnishQuay, furnishSteamshipQuay } from './harbour-gear.js';
+import {
+  buildJetties,
+  buildPierWalkway,
+  buildTownQuay,
+  DRIFTWOOD,
+  MOORING_POSTS,
+  SEABED,
+  TARRED,
+  TARRED_POST,
+  UPRIGHT,
+} from './harbour-quay.js';
 
 /** Concrete on top of the piers. */
-const PIER_TOP = paint('#a39c8f', { kind: 5 });
-
-/** Gravel on the quay. */
-const QUAY_GRAVEL = paint('#a0957f', { kind: 4 });
+const PIER_TOP = paint('#928b7d', { kind: 5 });
 
 /** The sides of the piers, stained by the sea. */
 const PIER_SIDE = paint('#8f897d', { kind: 5 });
 
-/** Tarred planks of the quay. */
-const TARRED = paint('#3b322d', { kind: 1 });
-
-/** Posts and beams, grey from the weather. */
-const DRIFTWOOD = paint('#7b7062', { kind: 1 });
+/** Blocks of granite in the sides. */
+const PIER_BLOCKS = paint('#a39a89', { kind: 4 });
 
 /** The northern pier: middle line, width and height in metres. */
 const NORTH_PIER = {
@@ -82,9 +89,6 @@ const STEAMSHIP_QUAY = { at: [539.3, -3573.6], angle: 1.975, half: [15.1, 6.1], 
 /** Parts of the whole harbour by material, so that it is drawn as few meshes. */
 const HARBOUR_PARTS = new Map();
 
-/** Bottom of everything that stands in the sea. */
-const SEABED = -2.5;
-
 /**
  * Builds a pier of masonry with concrete on top, and lets the visitor walk on it.
  *
@@ -95,8 +99,22 @@ function buildHarbourPier({ line, wide, high }) {
     line,
     (x, y, long, angle) => {
       const build = createBuilder(x, y, 0, angle, HARBOUR_PARTS);
-      build.box(long + 0.5, high - 0.25 - SEABED, wide, PIER_SIDE, 0, SEABED, 0);
+      // rows of blocks, with a stronger one on top
+      build.box(long + 0.5, high - 0.6 - SEABED, wide - 0.1, PIER_SIDE, 0, SEABED, 0);
+      for (const e of [-1, 1]) {
+        for (let i = 0; i < 4; i++) {
+          const block = (long / 4) * (i + 0.5) - long / 2;
+          const out = 0.03 * ((Math.abs(Math.round(x * 7 + i * 5 + e)) % 3) - 1);
+          build.box(long / 4 - 0.03, 0.55, 0.6, PIER_BLOCKS, block, high - 0.82, e * (wide / 2 - 0.27 + out));
+          build.box(long / 4 - 0.03, 0.6, 0.5, PIER_BLOCKS, block + 0.4, 0.1, e * (wide / 2 - 0.22 - out));
+        }
+        // posts that the boats rub against
+        build.box(0.17, 1.7, 0.14, TARRED_POST, 0.3, high - 1.75, e * (wide / 2 + 0.09));
+      }
       build.box(long + 0.5, 0.25, wide + 0.16, PIER_TOP, 0, high - 0.25, 0);
+      // joints between the slabs
+      for (const X of [-long / 4, long / 4])
+        build.box(0.035, 0.02, wide + 0.17, PIER_SIDE, X, high - 0.016, 0);
       addFloor({ at: [x, y], angle, half: [long / 2 + 0.3, wide / 2], heights: [high, high], along: 'x' });
     },
     5,
@@ -116,12 +134,13 @@ function buildSteamshipQuay() {
   build.box(2 * a - 0.6, 0.5, 2 * b - 0.6, TARRED, 0, high - 0.85, 0);
   for (const e of [-1, 1]) {
     build.box(2 * a, 0.28, 0.28, DRIFTWOOD, 0, high, e * (b - 0.14));
+    for (const Y of [0.62, 1.2]) build.box(2 * a + 0.5, 0.2, 0.16, DRIFTWOOD, 0, Y, e * (b + 0.32));
     for (let X = -a + 0.4; X <= a; X += 2.4)
-      build.box(0.3, high - SEABED + 0.1, 0.3, DRIFTWOOD, X, SEABED, e * (b + 0.1));
+      build.box(0.3, high - SEABED + 0.1, 0.3, TARRED_POST, X, SEABED, e * (b + 0.1));
   }
   for (let Z = -b + 0.4; Z <= b; Z += 2.2)
-    for (const e of [-1, 1]) build.box(0.3, high - SEABED + 0.1, 0.3, DRIFTWOOD, e * (a + 0.1), SEABED, Z);
-  // bollards, and the lamp post in the middle
+    for (const e of [-1, 1]) build.box(0.3, high - SEABED + 0.1, 0.3, TARRED_POST, e * (a + 0.1), SEABED, Z);
+  // bollards, and the lamp post at the northern end
   for (const [X, Z] of [
     [-12, b - 0.7],
     [-4, b - 0.7],
@@ -131,47 +150,43 @@ function buildSteamshipQuay() {
     [8, 0.7 - b],
   ])
     build.add(new THREE.CylinderGeometry(0.16, 0.2, 0.55, 10), TARRED, X, high + 0.27, Z);
-  build.add(new THREE.CylinderGeometry(0.07, 0.11, 7, 8), DRIFTWOOD, -4, high + 3.5, -1);
-  build.box(0.5, 0.25, 0.3, whitePaint, -3.8, high + 6.6, -1);
+  build.add(new THREE.CylinderGeometry(0.07, 0.11, 7, 8), UPRIGHT, 12.1, high + 3.5, -0.6);
+  build.box(0.5, 0.25, 0.3, whitePaint, 12.3, high + 6.6, -0.6);
   addFloor({ at: [x, y], angle, half: [a, b], heights: [high, high], along: 'x' });
 }
 
-/** The front of the quay: tarred planks behind posts, with a beam along the water. */
-function buildQuayFront() {
-  for (const front of QUAY_FRONTS)
-    walkAlong(
-      front,
-      (x, y, long, angle) => {
-        const build = createBuilder(x, y, 0, angle, HARBOUR_PARTS);
-        build.box(long + 0.1, QUAY - 0.2 - SEABED, 0.3, TARRED, 0, SEABED, 0.6);
-        build.box(long + 0.1, 0.25, 0.6, DRIFTWOOD, 0, QUAY - 0.12, 0.7);
-        build.box(long + 0.1, 0.2, 0.2, DRIFTWOOD, 0, 0.45, -0.32);
-        // the ground slopes away behind the planks, and is covered here
-        build.box(long + 0.1, 0.12, 4.6, QUAY_GRAVEL, 0, QUAY - 0.13, 3.1);
-        build.box(0.24, 2.9, 0.24, DRIFTWOOD, -long / 2 + 0.2, SEABED + 1, -0.32);
-        build.box(0.18, 0.18, 1, DRIFTWOOD, -long / 2 + 0.2, 0.85, 0.1);
-        addFloor({
-          at: [x - Math.sin(angle) * -2, y + Math.cos(angle) * -2],
-          angle,
-          half: [long / 2 + 0.05, 2],
-          heights: [QUAY, QUAY],
-          along: 'x',
-        });
-      },
-      2.6,
-    );
-}
-
-/** The slipway, where boats are drawn on land. */
+/** The slipway, where boats are drawn on land. It fills the whole opening in the quay. */
 function buildSlipway() {
   const [[a, b], [c, d]] = SLIPWAY;
-  const [long, angle] = [Math.hypot(c - a, d - b), Math.atan2(d - b, c - a)];
-  const build = createBuilder((a + c) / 2, (b + d) / 2, 0, angle, HARBOUR_PARTS);
-  const slope = Math.atan((QUAY + 0.6) / long);
-  build.box(long + 1, 0.25, 4.6, PIER_TOP, 0, (QUAY - 0.6) / 2 - 0.15, 0, 0, 0, -slope);
+  const [x, y, angle] = [(a + c) / 2, (b + d) / 2, Math.atan2(d - b, c - a)];
+  const build = createBuilder(x, y, 0, angle, HARBOUR_PARTS);
+  // X runs down into the water, which it reaches a little inside the front of the quay
+  const [top, water, wide, middle] = [-6.5, 4, 7, -0.25];
+  const [fall, run] = [QUAY - SEA_LEVEL, water - top];
+  const [slope, long] = [Math.atan(fall / run), 15.5];
+  const centre = top + long / 2;
+  const height = QUAY - (fall / run) * (long / 2);
+  build.box(long, 2, wide, PIER_TOP, centre, height - 2, middle, 0, 0, -slope);
   for (const Z of [-1, 1])
-    build.box(long + 1, 0.14, 0.2, DRIFTWOOD, 0, (QUAY - 0.6) / 2 + 0.08, Z * 0.9, 0, 0, -slope);
-  for (const Z of [-1, 1]) build.box(long - 2.4, 4.2, 0.35, PIER_SIDE, -1.2, SEABED + 0.1, Z * 2.45);
+    build.box(long - 1, 0.1, 0.18, DRIFTWOOD, centre, height - 0.02, Z * 0.8, 0, 0, -slope);
+  // walls of granite on both sides
+  for (const [Z, end] of [
+    [middle - wide / 2 - 0.2, 4.9],
+    [middle + wide / 2 + 0.2, 4.9],
+  ])
+    for (let X = end; X > top + 1; X -= 1.4) {
+      build.box(1.38, QUAY - 0.2 - SEABED, 0.6, foundationStone, X - 0.7, SEABED, Z);
+      build.box(1.37, 0.22, 0.75, PIER_BLOCKS, X - 0.7, QUAY - 0.2, Z);
+    }
+  const [cos, sin] = [Math.cos(angle), Math.sin(angle)];
+  const [X, Z] = [(top + water) / 2, middle];
+  addFloor({
+    at: [x + cos * X + sin * Z, y + sin * X - cos * Z],
+    angle,
+    half: [run / 2, wide / 2],
+    heights: [QUAY, SEA_LEVEL],
+    along: 'x',
+  });
 }
 
 /** The sea wall south of the harbour: concrete on slanting timber, with a low white railing. */
@@ -185,7 +200,7 @@ function buildSeaWall() {
       build.box(long + 0.06, 0.14, 0.7, PIER_TOP, 0, 0.1, 0);
       build.box(0.14, 0.62, 0.14, whitePaint, 0, 0.2, 0);
       build.box(long + 0.04, 0.12, 0.1, whitePaint, 0, 0.72, 0);
-      build.box(0.16, 1.7, 0.16, DRIFTWOOD, 0, -1.5, -0.65, 0.42);
+      build.box(0.16, 1.7, 0.16, UPRIGHT, 0, -1.5, -0.65, 0.42);
       obstacles.push([x, y, angle, long / 2, 0.35]);
     },
     2.4,
@@ -234,11 +249,16 @@ function addPierRoots() {
 export function buildHarbour() {
   for (const pier of [NORTH_PIER, NORTH_END, SOUTH_PIER]) buildHarbourPier(pier);
   buildSteamshipQuay();
-  buildQuayFront();
+  furnishSteamshipQuay(STEAMSHIP_QUAY, HARBOUR_PARTS);
+  buildTownQuay(HARBOUR_PARTS);
+  buildPierWalkway(SOUTH_PIER.line.slice(0, 5), SOUTH_PIER.wide / 2, HARBOUR_PARTS);
+  buildPierWalkway(NORTH_PIER.line.slice(1, 5).reverse(), NORTH_PIER.wide / 2, HARBOUR_PARTS);
+  buildJetties(HARBOUR_PARTS);
+  furnishQuay(HARBOUR_PARTS);
   buildSlipway();
   buildSeaWall();
   addPierRoots();
   placeHarbourStones();
-  moorBoats(HARBOUR_PARTS);
+  moorBoats(HARBOUR_PARTS, MOORING_POSTS, buildMooringPoles(HARBOUR_PARTS));
   createBuilder(0, 0, 0, 0, HARBOUR_PARTS).finish();
 }

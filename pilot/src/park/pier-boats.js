@@ -7,13 +7,12 @@
  */
 import { createBuilder } from '../core/builder.js';
 import { paint } from '../core/materials.js';
-import { obstacles, walkAlong } from '../core/meshes.js';
+import { walkAlong } from '../core/meshes.js';
 import { random, randomBetween } from '../core/random.js';
-import { groundHeight } from '../core/terrain.js';
-import { buildBoat } from '../landmarks/harbour-boats.js';
+import { launchBoats, placeTrestles } from '../landmarks/harbour-boats.js';
 import { scatterStones } from './park-helpers.js';
 
-/** Planks of the small landing stages and of the trestles. */
+/** Planks of the small landing stages. */
 const STAGE_PLANKS = paint('#8d8372', { kind: 1 });
 
 /** Boats on the water: x, y, direction in degrees, length, colour (see harbour-boats.js), and `cabin` or `mast`. */
@@ -136,18 +135,11 @@ export function layWalkway(quay, height, parts) {
  * @param {Map} parts - parts of the harbour by material
  */
 export function moorSteinbryggaBoats(parts) {
-  for (const boat of MOORED) buildBoat(boat, boat[5] ? 0.02 : 0.17, parts);
+  launchBoats(MOORED, LAID_UP);
+  placeTrestles(LAID_UP, parts);
   for (const [x, y] of STAGES) {
     const build = createBuilder(x, y, 0, 0.56, parts);
     build.box(1.5, 0.12, 2.2, STAGE_PLANKS, 0, 0.75, -0.2);
     for (const X of [-0.6, 0.6]) build.box(0.14, 2.2, 0.14, STAGE_PLANKS, X, -1.45, -1.15);
-  }
-  for (const boat of LAID_UP) {
-    const [x, y, degrees, long] = boat;
-    const [ground, angle] = [groundHeight(x, y), (degrees * Math.PI) / 180];
-    buildBoat(boat, ground + 0.28, parts);
-    const build = createBuilder(x, y, ground, angle, parts);
-    for (const X of [-long / 4, long / 4]) build.box(0.2, 0.3, 1.5, STAGE_PLANKS, X, 0, 0);
-    obstacles.push([x, y, angle, long / 2, long * 0.17]);
   }
 }
