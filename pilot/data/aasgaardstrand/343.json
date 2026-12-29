@@ -1,0 +1,71 @@
+{
+  "id": "AASGAARDSTRAND-343",
+  "title": "Hvit villa med glassveranda ovenfor strandveien",
+  "facts": [
+    "Høy, hvit villa med mørkt tak, takutstikk og store vinduer mot fjorden, mellom furuer og bjørker",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115510, 115485)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Hvitt med mørkegrått tak",
+  "address": "Åsgårdstrandsveien 624",
+  "property": "120/5",
+  "buildings": [
+    {
+      "box": [753.8, -4261, 0.9, 11.6, 9, 4.4, 7.8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#6d6468",
+      "isOld": true,
+      "parts": {
+        "plinth": 1.2,
+        "chimneys": [[-3.6, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -4,
+            "to": 4,
+            "out": 2,
+            "high": 3.6,
+            "low": 3.2,
+            "roof": "lean",
+            "wall": "white",
+            "roofColour": "#6d6468",
+            "features": [["G", 0.2, 0.8, 1.6, 2.2], ["G", 0.5, 0.8, 1.6, 2.2], ["G", 0.8, 0.8, 1.6, 2.2]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.2, 1, 1.1, 1.6],
+          ["T", 0.5, 1, 1.1, 1.6],
+          ["T", 0.8, 1, 1.1, 1.6],
+          ["T", 0.35, 3.2, 0.9, 1],
+          ["T", 0.65, 3.2, 0.9, 1]
+        ],
+        "g1": [["T", 0.5, 4.9, 1.2, 1.4]],
+        "g-1": [["T", 0.3, 1, 1.1, 1.6], ["T", 0.7, 1, 1.1, 1.6], ["T", 0.5, 4.9, 1.1, 1.3]],
+        "l-1": [["D", 0.5, 0.2], ["T", 0.2, 1, 1.1, 1.6], ["T", 0.8, 1, 1.1, 1.6]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["birch", 763, -4250, 14],
+      ["birch", 767, -4258, 14],
+      ["birch", 760, -4244, 14],
+      ["spruce", 744, -4252, 13],
+      ["spruce", 741, -4262, 14],
+      ["spruce", 747, -4273, 14],
+      ["spruce", 738, -4270, 13],
+      ["spruce", 757, -4276, 13],
+      ["spruce", 766, -4272, 12]
+    ]
+  }
+}
