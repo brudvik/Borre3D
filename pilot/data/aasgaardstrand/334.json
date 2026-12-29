@@ -1,0 +1,38 @@
+{
+  "id": "AASGAARDSTRAND-334",
+  "title": "Lite hus med kjøkkenhage",
+  "facts": ["Loddbildet fra 1960 viser takets form og plass. Mellom huset og Edvard Munchs gate er det kjøkkenhage"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Farger, vinduer og høyder er antatt"],
+  "basis": "map",
+  "colours": "Antatt hvitt. Taket er lyst på flybildet",
+  "address": "Edvard Munchs gate 46B",
+  "property": "2/856",
+  "buildings": [
+    {
+      "box": [228.4, -3040, 1.55, 9.4, 8.4, 3, 5.4],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#c3bfb2",
+      "parts": { "plinth": 0.6, "chimneys": [[0, 0, "brick"]] },
+      "walls": {
+        "l1": [["F", 0.25, 1, 1.1, 1.2], ["F", 0.75, 1, 1.1, 1.2]],
+        "g1": [["F", 0.5, 1, 1.1, 1.2]],
+        "g-1": [["F", 0.3, 1, 1.1, 1.2], ["F", 0.7, 1, 1.1, 1.2]],
+        "l-1": [["D", 0.5, 0.2]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 242, -3036, 3.8],
+      ["fruit", 246, -3043, 3.8],
+      ["fruit", 241, -3048, 3.8],
+      ["fruit", 247, -3052, 3.8]
+    ]
+  }
+}
