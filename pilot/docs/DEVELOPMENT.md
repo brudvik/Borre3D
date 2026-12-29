@@ -80,13 +80,13 @@ When a rule is broken, split or document the code. Do not raise the limits.
   through `movingObstacles` in `visitor/collision.js`.
 - **Sound** comes from recordings in `data/sounds`, and `sound/` decides when and how strong. It starts after the first click or key.
 - **Clouds** are drawn tile by tile to a map of the sky in `shading/clouds.js`, and the sky moves it with the wind.
-- **Water** gets its waves from `shading/waves.js`, and mirrors what is in the frame with `shading/mirror.js`.
+- **Water** gets its waves and its surf from `shading/waves.js`, meets the land in `shading/shore-ground.js`, and mirrors what is in the frame with `shading/mirror.js`.
 - **Weather** is a set of numbers in `weather/conditions.js` that light, sky, fog, clouds and wet ground read.
 - **Photographed surfaces** are layers of one texture (`shading/photo-surface.js`), and tint the colours of the houses.
 - **Houses with rooms** (the stations and the town hall) are drawn by `indoors/`. `core/storeys.js` knows the floors, and
   `visitor/passenger.js` carries those who ride the train or the bus.
 - **Windows** show an imagined room that the shader works out (`shading/glass.js`). It has no geometry.
-- **Wear** on paint, roofs and asphalt is GLSL in `shading/weathering.js`.
+- **Wear** on paint and roofs is GLSL in `shading/weathering.js`. Asphalt, gravel and paths are in `shading/road-surface.js`.
 
 ## Addresses
 

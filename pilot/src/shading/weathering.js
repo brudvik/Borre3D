@@ -1,5 +1,5 @@
 /**
- * @file GLSL that makes surfaces look used: faded paint, splashes, moss on the roofs and patches in the road.
+ * @file GLSL that makes surfaces look used: faded paint, splashes, and moss on the roofs.
  *
  * How worn each house is, is imagined. The pattern only depends on the place, so it is the same every time.
  */
@@ -47,29 +47,5 @@ export const WEATHERING_GLSL = `
     float tide = P.y + (fine - .5) * .22 + (big - .5) * .2;
     c *= mix(vec3(.46, .46, .40), vec3(1.), smoothstep(.5, .95, tide));
     return mix(vec3(.034, .044, .018), c, .3 + .7 * smoothstep(.44, .62, tide));
-  }
-`;
-
-/** Wheel tracks, cracks and mended holes in the asphalt. `tracks` is 1 where the wheels run. */
-export const WORN_ASPHALT_GLSL = `
-  vec3 wornAsphalt(vec3 c, vec2 p, float tracks, float fine, float middle) {
-    // the wheels polish the stones, and oil drips between them
-    c *= mix(1., 1.13, tracks) * mix(vec3(1.), vec3(.86, .86, .87), (1. - tracks) * smoothstep(.55, .9, middle));
-    // one square in four has a patch
-    vec2 q = mat2(.79, .61, -.61, .79) * p / vec2(8.5, 6.);
-    vec2 cell = floor(q), at = fract(q);
-    vec4 r = fract(sin(vec4(dot(cell, vec2(127.1, 311.7)), dot(cell, vec2(269.5, 183.3)),
-      dot(cell, vec2(419.2, 371.9)), dot(cell, vec2(72.7, 97.1)))) * 43758.5);
-    if (r.x < .26) {
-      vec2 size = vec2(.06, .055) + vec2(.11, .10) * r.yz;
-      vec2 e = abs(at - (.3 + .4 * r.zw)) - size + (fine - .5) * .014;
-      float edge = max(e.x, e.y);
-      c = mix(c, vec3(.080, .079, .081) * (.8 + .4 * fine), (1. - smoothstep(-.012, .012, edge)) * .55);
-      c *= 1. - .2 * (1. - smoothstep(.002, .014, abs(edge)));
-    }
-    // thin cracks where two kinds of noise meet
-    float n = texture2D(noiseMap, p * .037).r - texture2D(noiseMap, p * .061 + .5).g * .35 - .32;
-    float crack = (1. - smoothstep(.0, .009, abs(n))) * smoothstep(.45, .7, texture2D(noiseMap, p * .011).r);
-    return c * (1. - .5 * crack * smoothstep(.2, .6, fine));
   }
 `;
