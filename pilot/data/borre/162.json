@@ -1,0 +1,66 @@
+{
+  "id": "BORRE-162",
+  "title": "Våningshuset på det gamle tunet på Hallingstad",
+  "facts": [
+    "Lavt, hvitt hus med lappet teglsteinstak og pyntede vinduer mot hagen, bak store frukttrær og busker",
+    "Sammen med låven og et lite, hvitt hus lå det rundt et tun ved veien"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 128834 fra 24. juni 1959 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hvem som bodde her", "Når det ble bygd", "Farger: begge bildene er svart-hvite"],
+  "basis": "drawn",
+  "address": "Hallingstad 3B",
+  "property": "15/5",
+  "buildings": [
+    {
+      "box": [-41, -361, 0.84, 12.5, 8.5, 3.2, 6.3],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "greyBrown",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[-0.5, 0, "brick"]]
+      },
+      "walls": {
+        "l1": [
+          ["S", 0.1, 1.2, 1.1, 1.4],
+          ["S", 0.34, 1.2, 1.1, 1.4],
+          ["S", 0.66, 1.2, 1.1, 1.4],
+          ["S", 0.91, 1.2, 1.1, 1.4]
+        ],
+        "l-1": [
+          ["S", 0.14, 1.2, 1.1, 1.4],
+          ["D", 0.5, 0.35],
+          ["S", 0.86, 1.2, 1.1, 1.4]
+        ],
+        "g1": [
+          ["S", 0.3, 1.2, 1.1, 1.4],
+          ["S", 0.7, 1.2, 1.1, 1.4],
+          ["T", 0.5, 3.9, 0.9, 1.2]
+        ],
+        "g-1": [
+          ["S", 0.3, 1.2, 1.1, 1.4],
+          ["S", 0.7, 1.2, 1.1, 1.4],
+          ["T", 0.5, 3.9, 0.9, 1.2]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [["birch", -45.5, -343, 11]],
+    "bushes": [
+      ["fruit", -40.5, -368, 4],
+      ["fruit", -46, -372, 4.2],
+      ["fruit", -51, -377, 4.2],
+      ["bush", -36, -369, 2.8],
+      ["fruit", -55, -370, 4],
+      ["fruit", -42, -380, 4],
+      ["fruit", -36, -386, 3.8],
+      ["bush", -30, -364.5, 2.2],
+      ["fruit", -48, -386, 3.8]
+    ]
+  }
+}
