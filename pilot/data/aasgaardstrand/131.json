@@ -1,0 +1,50 @@
+{
+  "id": "AASGAARDSTRAND-131",
+  "title": "Hvitt hus på hjørnet av Damgata",
+  "facts": ["Hvitt trehus med gavlen mot krysset, der Damgata tar av fra landeveien"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002693, H-007)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115597)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggen mot nord"],
+  "basis": "photo",
+  "colours": "Hvitt med mørkebrunt tegltak",
+  "address": "Damgata 1A",
+  "property": "2/241",
+  "buildings": [
+    {
+      "box": [3.9, -3606.4, -1.3, 11.4, 7.2, 3.4, 6.4],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#75534a",
+      "isOld": true,
+      "parts": { "plinth": 0.5, "chimneys": [[-1, 0, "brick"]] },
+      "walls": {
+        "g1": [["T", 0.4, 1.3, 0.9, 1.3], ["T", 0.6, 1.3, 0.9, 1.3], ["T", 0.42, 4, 0.7, 1], ["T", 0.58, 4, 0.7, 1]],
+        "l1": [["T", 0.2, 1.3, 1, 1.3], ["T", 0.5, 1.3, 1, 1.3], ["T", 0.8, 1.3, 1, 1.3]],
+        "l-1": [["D", 0.42, 0.2], ["F", 0.75, 1.3, 1, 1.2], ["F", 0.18, 1.3, 1, 1.2]],
+        "g-1": [["T", 0.5, 1.3, 1, 1.2]]
+      }
+    },
+    {
+      "box": [10.6, -3601.4, -1.3, 4.4, 3.2, 2.2, 3.2],
+      "shape": "gable",
+      "wall": "#8a5a3c",
+      "roof": "#7a4f42",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "g1": [["D", 0.5, 0.05]] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 2.5, -3616.5, 5],
+      ["fruit", 9, -3617, 4],
+      ["broadleaf", 13, -3598, 7],
+      ["broadleaf", 8, -3590, 8]
+    ]
+  }
+}
