@@ -1,0 +1,47 @@
+{
+  "id": "AASGAARDSTRAND-286",
+  "title": "Lav hytte med lyseblått tak",
+  "facts": [
+    "Lav, mørk hytte med lyseblått tak, inne på en gjerdet teig",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115468)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Mørkebrun og rød med lyseblått tak",
+  "address": "Hans Heyerdahls vei 39",
+  "property": "2/253",
+  "buildings": [
+    {
+      "box": [79.6, -3299, -1.52, 9, 6, 2.4, 2.9],
+      "shape": "gable",
+      "wall": "#6b4a40",
+      "roof": "#a9b9c4",
+      "parts": { "plinth": 0.6, "chimneys": [] },
+      "walls": {
+        "l-1": [["F", 0.2, 1, 1.1, 1.1], ["F", 0.45, 1, 1.1, 1.1], ["L", 0.75, 0.1, 1.4, 1.9, "#8c3338"]],
+        "g1": [["F", 0.5, 1, 1.1, 1.1]],
+        "g-1": [["F", 0.5, 1, 1.1, 1.1]],
+        "l1": [["D", 0.5, 0.1]]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [[[[56, -3292], [88, -3290.6]], "rail", 1]],
+    "trees": [
+      ["broadleaf", 68, -3292, 8],
+      ["broadleaf", 71, -3298, 8],
+      ["broadleaf", 66, -3302, 8],
+      ["broadleaf", 63, -3296, 8],
+      ["broadleaf", 88, -3297, 5],
+      ["broadleaf", 72, -3307, 7],
+      ["broadleaf", 84, -3309, 6],
+      ["broadleaf", 90, -3304, 5]
+    ]
+  }
+}

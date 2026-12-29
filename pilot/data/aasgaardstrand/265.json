@@ -1,0 +1,74 @@
+{
+  "id": "AASGAARDSTRAND-265",
+  "title": "Lyseblått hus med rosa tak",
+  "facts": [
+    "Lyseblått hus med hvite lister på en stubbmark der skogen nettopp var hogd",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115445, 115446)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Lyseblått med hvite lister og rosa tak",
+  "address": "Karminveien 5",
+  "property": "2/173",
+  "buildings": [
+    {
+      "box": [168.5, -3109, -1.48, 10.4, 7.4, 2.7, 4.4],
+      "shape": "gable",
+      "wall": "#8fb4cf",
+      "roof": "#a5525c",
+      "parts": {
+        "plinth": 1,
+        "trim": "#eef0ee",
+        "chimneys": [[-3.4, 0, "white"]],
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": -1.6,
+            "to": 1.6,
+            "out": 1.2,
+            "high": 0.3,
+            "low": 0.19999999999999998,
+            "roof": "deck",
+            "wall": "white",
+            "features": []
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [
+          ["F", 0.14, 1, 1, 1.3],
+          ["F", 0.3, 1, 1, 1.3],
+          ["F", 0.7, 1, 1, 1.3],
+          ["F", 0.86, 1, 1, 1.3],
+          ["L", 0.5, 0.2, 1.5, 2, "#eef0ee"]
+        ],
+        "g1": [["F", 0.3, 1, 1.1, 1.1], ["F", 0.7, 1, 1.1, 1.1]],
+        "g-1": [["F", 0.5, 1, 1.1, 1.1]],
+        "l1": [["F", 0.5, 1, 1.1, 1.1]]
+      }
+    },
+    {
+      "box": [159.4, -3113.8, -1.48, 3.8, 3.2, 2.1, 2.3],
+      "shape": "flat",
+      "wall": "#8fb4cf",
+      "roof": "#a9b6ba",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.1, "trim": "#eef0ee" }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["spruce", 176, -3118, 5],
+      ["spruce", 156, -3120, 7],
+      ["broadleaf", 180, -3107, 5],
+      ["broadleaf", 163, -3100, 5]
+    ]
+  }
+}

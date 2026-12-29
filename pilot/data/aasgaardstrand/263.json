@@ -1,0 +1,66 @@
+{
+  "id": "AASGAARDSTRAND-263",
+  "title": "Tømmerhytta på Bakkeåsen",
+  "facts": ["Mørkebrun hytte alene på toppen av åsen, omgitt av einer, kratt og småtrær", "I 1963 er den malt lysegul"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002696, 002698)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115477)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Mørkebrun (lysegul fra 1963)",
+  "address": "Toldergata 25",
+  "property": "119/118",
+  "buildings": [
+    {
+      "box": [113, -4019.6, -0.1, 9, 7, 2.7, 4.6],
+      "shape": "gable",
+      "wall": "#3f2621",
+      "roof": "#9a7468",
+      "parts": {
+        "plinth": 0.9,
+        "plinthColour": "#6d6963",
+        "trim": "#3f2621",
+        "chimneys": [[-2, 0, "dark"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -2.4,
+            "to": 2.4,
+            "out": 1.4,
+            "high": 0.3,
+            "low": 0.2,
+            "roof": "deck",
+            "wall": "#3f2621"
+          }
+        ]
+      },
+      "walls": {
+        "g1": [["F", 0.4, 1, 1.2, 1], ["D", 0.75, 0.3]],
+        "l1": [["F", 0.3, 1, 1, 0.9], ["F", 0.7, 1, 1, 0.9]],
+        "l-1": [["F", 0.5, 1, 1, 0.9]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 121, -4013, 6],
+      ["broadleaf", 124, -4024, 5],
+      ["spruce", 106, -4012, 7],
+      ["spruce", 103, -4028, 8],
+      ["broadleaf", 109, -4031, 5]
+    ]
+  },
+  "replaces": [
+    [44, -3993],
+    [13.3, -3467],
+    [56.5, -3462],
+    [61.3, -3479.4],
+    [101.8, -3461.7],
+    [2.2, -3426.5],
+    [1.9, -3450.5]
+  ]
+}

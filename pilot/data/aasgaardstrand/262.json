@@ -1,0 +1,64 @@
+{
+  "id": "AASGAARDSTRAND-262",
+  "title": "Hvit villa med brutte gavler på høyden",
+  "facts": ["Hvit villa med høyt, rødt tegltak og glassveranda, alene på en åpen slette med gran- og løvskog bak"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002696, 002698)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115477)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord", "Gavlene er skrådd av øverst på bildet, men er vist rette"],
+  "basis": "photo",
+  "colours": "Hvit med rødbrunt tegltak",
+  "address": "Bakkeåsveien 25",
+  "property": "119/13",
+  "buildings": [
+    {
+      "box": [122.6, -4082.4, -1.36, 10.8, 9.6, 4, 8.2],
+      "shape": "gable",
+      "wall": "#ebe4d2",
+      "roof": "#8f5f52",
+      "parts": {
+        "plinth": 0.9,
+        "chimneys": [[0, -0.3, "brick"]],
+        "raised": [{"back": true, "from": -2.4, "to": 2.4, "eave": 5.9}],
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": -2.6,
+            "to": 2.6,
+            "out": 1.8,
+            "high": 3.3,
+            "low": 2.8,
+            "roof": "lean",
+            "wall": "white",
+            "roofColour": "#8f5f52",
+            "features": [["X", 0.5, 0.9, 4.4, 1.6, "#c49a76"], ["G", 0.25, 1, 2, 1.4], ["G", 0.75, 1, 2, 1.4]]
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [["F", 0.13, 1.1, 1.5, 1.5], ["F", 0.87, 1.1, 1.5, 1.5], ["F", 0.5, 4.4, 1.4, 1]],
+        "g1": [["F", 0.3, 1.1, 1, 1.4], ["F", 0.7, 1.1, 1, 1.4], ["F", 0.5, 4.6, 1.1, 1.1]],
+        "g-1": [["F", 0.3, 1.1, 1, 1.4], ["F", 0.7, 1.1, 1, 1.4], ["F", 0.5, 4.6, 1.1, 1.1]],
+        "l1": [["D", 0.5, 0.2], ["F", 0.2, 1.1, 1.1, 1.1], ["F", 0.8, 1.1, 1.1, 1.1]]
+      }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[134, -4075.6, 12]],
+    "trees": [
+      ["spruce", 114, -4067, 11],
+      ["spruce", 109, -4062, 13],
+      ["spruce", 118, -4061, 9],
+      ["broadleaf", 103, -4100, 9],
+      ["broadleaf", 98, -4094, 9],
+      ["spruce", 106, -4070, 12],
+      ["fruit", 137, -4090, 4],
+      ["fruit", 140, -4084, 4],
+      ["broadleaf", 145, -4094, 5]
+    ]
+  }
+}

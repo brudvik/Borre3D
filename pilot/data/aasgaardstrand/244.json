@@ -1,0 +1,39 @@
+{
+  "id": "AASGAARDSTRAND-244",
+  "title": "Rødbrunt lite hus ovenfor åkeren",
+  "facts": ["Lavt rødbrunt hus med bredt vindu, inne mellom trærne"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002670)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115477)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Rødbrunt med lyserødt tak",
+  "address": "Riddervolds vei 9",
+  "property": "119/2",
+  "buildings": [
+    {
+      "box": [209.6, -4090.4, 0.05, 9.8, 6, 2.5, 3.6],
+      "shape": "gable",
+      "wall": "#9a5644",
+      "roof": "#b9837a",
+      "parts": { "plinth": 0.5, "chimneys": [[0, 0, "brick"]] },
+      "walls": {
+        "l1": [["G", 0.25, 0.9, 2.2, 1.2], ["F", 0.75, 1, 1, 1]],
+        "g1": [["F", 0.5, 1, 1.1, 1.1]],
+        "g-1": [["F", 0.5, 1, 1.1, 1.1]],
+        "l-1": [["D", 0.5, 0.1]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 198, -4094, 8],
+      ["broadleaf", 195, -4088, 8],
+      ["broadleaf", 203, -4082, 6],
+      ["broadleaf", 220, -4086, 5]
+    ]
+  }
+}

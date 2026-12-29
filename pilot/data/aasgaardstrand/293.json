@@ -1,0 +1,45 @@
+{
+  "id": "AASGAARDSTRAND-293",
+  "title": "Hvitt hus med rødt tak ved jordet",
+  "facts": [
+    "Eldre hvitt hus med rødt tegltak ved Damgata, der veien svinger mot nord",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115468, 115481)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Hvitt med rødt tegltak",
+  "address": "Damgata 33",
+  "property": "2/28",
+  "buildings": [
+    {
+      "box": [-92.2, -3162, -1.55, 13, 9.2, 3.2, 6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#a05c58",
+      "isOld": true,
+      "parts": { "plinth": 0.6, "chimneys": [[-2, 0.3, "brick"], [1, 0.3, "brick"]] },
+      "walls": {
+        "l-1": [["T", 0.15, 1, 1.1, 1.4], ["T", 0.4, 1, 1.1, 1.4], ["T", 0.6, 1, 1.1, 1.4], ["T", 0.85, 1, 1.1, 1.4]],
+        "g1": [["T", 0.3, 1, 1, 1.4], ["T", 0.7, 1, 1, 1.4], ["T", 0.5, 3.9, 1, 1.1]],
+        "g-1": [["T", 0.3, 1, 1, 1.4], ["T", 0.7, 1, 1, 1.4], ["T", 0.5, 3.9, 1, 1.1]],
+        "l1": [["D", 0.5, 0.2], ["T", 0.2, 1, 1, 1.4], ["T", 0.8, 1, 1, 1.4]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", -80, -3172, 9],
+      ["broadleaf", -77, -3166, 9],
+      ["broadleaf", -83, -3150, 8],
+      ["broadleaf", -78, -3155, 8],
+      ["broadleaf", -72, -3172, 10],
+      ["broadleaf", -66, -3166, 10]
+    ]
+  }
+}

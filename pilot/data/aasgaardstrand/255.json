@@ -1,0 +1,75 @@
+{
+  "id": "AASGAARDSTRAND-255",
+  "title": "Mørkerødt hus på mur i lia",
+  "facts": ["Mørkerødt hus med svai i taket, natursteinsmur, veranda med hvitt forheng og utsikt over hele byen"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002696, 002695)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115477)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Mørkerødt med hvite vinduer og lysegrått tak",
+  "address": "Bakkeåsveien 9",
+  "property": "119/68",
+  "buildings": [
+    {
+      "box": [161.6, -3937.6, -1.5, 9.8, 9, 3, 5],
+      "shape": "gable",
+      "wall": "#6e2028",
+      "roof": "#a9aaa2",
+      "parts": {
+        "plinth": 2.4,
+        "plinthColour": "#8f8d88",
+        "chimneys": [[0, -0.5, "white"]],
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": -0.6,
+            "to": 4.4,
+            "out": 1.8,
+            "high": 0.5,
+            "low": 0.4,
+            "roof": "deck",
+            "wall": "#6e2028"
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [
+          ["F", 0.2, 1, 1.5, 1.5],
+          ["K", 0.2, -1.4, 1, 0.8],
+          ["X", 0.68, 1.2, 2.4, 1.4, "#ece8dd"],
+          ["D", 0.45, 0.4]
+        ],
+        "g1": [["F", 0.7, 1, 1.2, 1.2]],
+        "g-1": [["F", 0.3, 1.2, 0.8, 1.2], ["F", 0.7, 1.2, 0.8, 1.2]],
+        "l1": [["F", 0.5, 1, 1.1, 1.1]]
+      }
+    },
+    {
+      "box": [160, -3947, -1.5, 8.6, 6, 2.6, 2.8],
+      "shape": "flat",
+      "wall": "#6e2028",
+      "roof": "#b9bab4",
+      "parts": { "plinth": 0.8, "plinthColour": "#8f8d88" },
+      "walls": { "l-1": [["F", 0.55, 0.9, 1.6, 1.3]] }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[169.6, -3939, 9]],
+    "trees": [
+      ["spruce", 172, -3932, 8],
+      ["spruce", 175, -3935, 9],
+      ["spruce", 178, -3931, 9],
+      ["spruce", 172, -3943, 6],
+      ["spruce", 175, -3945, 6],
+      ["broadleaf", 171, -3950, 6],
+      ["spruce", 182, -3936, 8],
+      ["broadleaf", 168, -3956, 6],
+      ["spruce", 163, -3953, 7]
+    ]
+  }
+}

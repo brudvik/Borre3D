@@ -1,0 +1,51 @@
+{
+  "id": "AASGAARDSTRAND-268",
+  "title": "Lite hvitt hus blant granene",
+  "facts": [
+    "Lite hvitt hus med overbygd veranda og gavlen mot fjorden",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115445, 115446)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Hvitt med lyserødt tak",
+  "address": "Karminveien 8",
+  "property": "2/760",
+  "buildings": [
+    {
+      "box": [199.4, -3146.4, -0.05, 7.8, 5.6, 2.8, 5],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#c5877a",
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -2,
+            "to": 2,
+            "out": 1.6,
+            "high": 2.6,
+            "low": 2.2,
+            "roof": "lean",
+            "wall": "white",
+            "roofColour": "#c5877a",
+            "features": [["O", 0.5, 0.3, 2.6, 1.8]]
+          }
+        ]
+      },
+      "walls": {
+        "g1": [["X", 0.5, 3.5, 1.4, 0.8, "#b9ad9c"]],
+        "l1": [["F", 0.5, 1, 1.1, 1.1]],
+        "l-1": [["F", 0.5, 1, 1.1, 1.1]]
+      }
+    }
+  ],
+  "garden": { "trees": [["spruce", 190, -3140, 12], ["spruce", 208, -3155, 14], ["spruce", 196, -3157, 13]] }
+}

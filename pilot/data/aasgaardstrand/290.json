@@ -1,0 +1,72 @@
+{
+  "id": "AASGAARDSTRAND-290",
+  "title": "Gult hus med tilbygg under arbeid",
+  "facts": [
+    "Gult hus med lysegrått tak øverst i Damgata",
+    "I 1963 er det forlenget og får nytt tak. Her vises størrelsen fra 1960"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115470, HTK-115459A, 115595)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Gult med lysegrått tak",
+  "address": "Damgata 21",
+  "property": "2/263",
+  "buildings": [
+    {
+      "box": [25.3, -3358.4, -1.52, 9, 8.6, 4.2, 6.6],
+      "shape": "gable",
+      "wall": "#e0b962",
+      "roof": "#bcc6c0",
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[-1, 0.2, "white"]],
+        "dormers": [
+          {
+            "at": 0,
+            "width": 2.8,
+            "sill": 4.4,
+            "eave": 5.5,
+            "ridge": 5.8,
+            "shape": "lean",
+            "back": true,
+            "features": [["F", 0.5, 4.5, 2, 0.9]]
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [["F", 0.25, 1, 1.1, 1.1], ["L", 0.5, 0.1, 1.4, 2, "#5b3b2c"], ["F", 0.8, 1, 1.1, 1.1]],
+        "g1": [["F", 0.3, 1, 1.1, 1.1], ["F", 0.7, 1, 1.1, 1.1], ["F", 0.5, 4.2, 1.1, 1.1]],
+        "g-1": [["F", 0.5, 1, 1.1, 1.1], ["F", 0.5, 4.2, 1.1, 1.1]],
+        "l1": [["F", 0.3, 1, 1.1, 1.1], ["F", 0.7, 1, 1.1, 1.1]]
+      }
+    },
+    {
+      "box": [19.6, -3340, -1.52, 6, 5, 2.4, 3.2],
+      "shape": "gable",
+      "wall": "#c9b48a",
+      "roof": "#cfcfca",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.2 },
+      "walls": { "l-1": [["D", 0.5, 0.05]] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["birch", 37, -3352, 11],
+      ["birch", 39, -3358, 11],
+      ["broadleaf", 33, -3347, 7],
+      ["broadleaf", 15, -3355, 6],
+      ["broadleaf", 17, -3349, 6],
+      ["broadleaf", 36, -3366, 7],
+      ["broadleaf", 30, -3371, 6],
+      ["broadleaf", 50, -3359, 7],
+      ["broadleaf", 48, -3346, 7],
+      ["broadleaf", 55, -3350, 7]
+    ]
+  }
+}

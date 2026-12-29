@@ -1,0 +1,62 @@
+{
+  "id": "AASGAARDSTRAND-282",
+  "title": "Rød og hvit hytte på svaberget",
+  "facts": [
+    "Rød hytte med blåsvart valmtak over hvit mur, og en liten hvit hytte bak",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115468, 115481, HTK-115459A)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Rød med blåsvart tak. Hvitt sidebygg",
+  "address": "Hans Heyerdahls vei 46B",
+  "property": "2/214",
+  "buildings": [
+    {
+      "box": [113.4, -3318, -1.5, 9.6, 6.8, 2.6, 3.8],
+      "shape": "hip",
+      "wall": "#8a3038",
+      "roof": "#42465a",
+      "parts": { "plinth": 1.8, "plinthColour": "#ece8dd", "trim": "#8a3038", "chimneys": [[-1, 0, "brick"]] },
+      "walls": {
+        "l-1": [
+          ["F", 0.3, 1, 0.9, 1.3],
+          ["X", 0.12, 0.9, 1.4, 1.5, "#e8c9a0"],
+          ["F", 0.6, 1, 1, 1.2],
+          ["D", 0.8, -1.7, 0.9, 1.8]
+        ],
+        "g1": [["O", 0.5, 0.8, 3.4, 1.5]],
+        "g-1": [["F", 0.5, 1, 1.1, 1.1]],
+        "l1": [["D", 0.5, 0.2]]
+      }
+    },
+    {
+      "box": [104.2, -3308.2, -1.5, 7, 4.4, 2.3, 3.4],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#cfcfca",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.4 },
+      "walls": { "l-1": [["F", 0.3, 1, 1.1, 1.1], ["F", 0.7, 1, 1.1, 1.1]] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 120, -3310, 7],
+      ["broadleaf", 122, -3316, 6],
+      ["broadleaf", 104, -3318, 7],
+      ["broadleaf", 99, -3324, 7],
+      ["broadleaf", 108, -3328, 7],
+      ["broadleaf", 119, -3329, 8],
+      ["broadleaf", 97, -3315, 6],
+      ["spruce", 128, -3318, 14],
+      ["spruce", 131, -3324, 14],
+      ["spruce", 126, -3330, 13]
+    ]
+  }
+}

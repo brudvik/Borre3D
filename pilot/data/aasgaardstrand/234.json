@@ -1,0 +1,41 @@
+{
+  "id": "AASGAARDSTRAND-234",
+  "title": "Lavt hvitt hus med grønne skodder",
+  "facts": ["Lite, moderne hus med mørkt papptak, en rekke vinduer og grønne skodder"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002670, 002671)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115477)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Hvitt med grønne skodder og mørkt tak",
+  "address": "Flarenveien 4D",
+  "property": "119/29",
+  "buildings": [
+    {
+      "box": [350.4, -4065.4, -1.57, 10.4, 7, 2.6, 3.6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#41424c",
+      "parts": { "plinth": 0.6, "chimneys": [[4, 0.4, "white"]] },
+      "walls": {
+        "l-1": [["Y", 0.3, 1, 2.2, 1.2, "#7fa08a"], ["F", 0.5, 1, 1, 1.2], ["Y", 0.78, 1, 2.2, 1.2, "#7fa08a"]],
+        "g1": [["F", 0.5, 1, 1.1, 1.1]],
+        "g-1": [["D", 0.5, 0.1]],
+        "l1": [["F", 0.3, 1, 1.1, 1.1], ["F", 0.7, 1, 1.1, 1.1]]
+      }
+    },
+    {
+      "box": [349.6, -4072.6, -1.57, 3.8, 5.6, 2.2, 3.2],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#bcbcb6",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.5 },
+      "walls": { "l-1": [] }
+    }
+  ],
+  "garden": { "trees": [["fruit", 361, -4081, 4.5], ["fruit", 353, -4083, 4.5], ["fruit", 364, -4073, 4]] }
+}

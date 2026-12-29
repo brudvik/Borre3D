@@ -1,0 +1,60 @@
+{
+  "id": "AASGAARDSTRAND-294",
+  "title": "Små uthus innerst i Damgata",
+  "facts": ["Tre små hus og skur mellom trærne innerst i Damgata. Loddbildet fra 1960 viser takene"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115468)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Farger, dører og vinduer er antatt", "Hva husene ble brukt til"],
+  "basis": "assumed",
+  "colours": "Antatt rødt og brunt",
+  "address": "Damgata 35",
+  "property": "2/362",
+  "buildings": [
+    {
+      "box": [-77.7, -3134.4, 0.02, 7.4, 5.2, 2.5, 4.4],
+      "shape": "gable",
+      "wall": "#8c4038",
+      "roof": "#c1beb4",
+      "isOld": true,
+      "parts": { "plinth": 0.4 },
+      "walls": { "l1": [["D", 0.4, 0.05], ["F", 0.75, 1, 1.1, 1.1]] }
+    },
+    {
+      "box": [-72.8, -3142.4, -1.5, 8, 6, 2.5, 4.4],
+      "shape": "gable",
+      "wall": "#6c5145",
+      "roof": "#8b7a70",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.3 },
+      "walls": { "l-1": [["L", 0.5, 0.05, 2.4, 2, "#5d463c"]] }
+    },
+    {
+      "box": [-61, -3120.6, 0.1, 5, 3.6, 2.2, 3],
+      "shape": "gable",
+      "wall": "#8d8378",
+      "roof": "#b2aea6",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.1 }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", -62, -3132, 8],
+      ["broadleaf", -66, -3148, 9],
+      ["broadleaf", -86, -3128, 7],
+      ["broadleaf", -59, -3143, 9],
+      ["broadleaf", -54, -3136, 9],
+      ["spruce", -52, -3124, 11],
+      ["spruce", -47, -3130, 11],
+      ["spruce", -55, -3115, 11],
+      ["spruce", -68, -3126, 9]
+    ]
+  },
+  "replaces": [[-71.0, -3029.0], [-35.0, -3008.0], [-42.0, -3018.0], [-85.0, -3019.0], [-81.5, -3115.3], [-70, -3108]]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "AASGAARDSTRAND-269",
+  "title": "Lysegult hus med rødt tak ved bjørkene",
+  "facts": [
+    "Lysegult hus med karnapp og et lavt uthus med blå dører",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115445)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Lysegult med rødt tegltak",
+  "address": "Karminveien 4B",
+  "property": "2/11",
+  "buildings": [
+    {
+      "box": [196.6, -3095.2, -1.48, 9.4, 7.6, 3, 5.1],
+      "shape": "gable",
+      "wall": "#efe3b6",
+      "roof": "#a85a58",
+      "parts": {
+        "plinth": 0.9,
+        "chimneys": [[0, 0, "white"]],
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": -3.6,
+            "to": 1,
+            "out": 1.2,
+            "high": 3,
+            "low": 2.6,
+            "roof": "lean",
+            "wall": "#efe3b6",
+            "roofColour": "#a85a58",
+            "features": [["G", 0.5, 0.9, 2.4, 1.4]]
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [["F", 0.86, 1, 1.1, 1.1]],
+        "g1": [["F", 0.35, 1, 1.1, 1.1], ["F", 0.7, 1, 1.1, 1.1]],
+        "g-1": [["F", 0.5, 1, 1.1, 1.1]],
+        "l1": [["F", 0.3, 1, 1.1, 1.1], ["F", 0.7, 1, 1.1, 1.1]]
+      }
+    },
+    {
+      "box": [188.4, -3100.8, -1.48, 6.2, 3.6, 2.4, 2.6],
+      "shape": "flat",
+      "wall": "#efe3b6",
+      "roof": "#c9c5b8",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "l-1": [["D", 0.2, 0.05], ["F", 0.45, 1, 0.8, 1.1], ["F", 0.65, 1, 0.8, 1.1], ["D", 0.86, 0.05]] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["birch", 205, -3102, 12],
+      ["birch", 206, -3105, 11],
+      ["broadleaf", 209, -3092, 5],
+      ["broadleaf", 190, -3086, 5],
+      ["broadleaf", 202, -3107, 5]
+    ]
+  }
+}

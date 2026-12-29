@@ -1,0 +1,68 @@
+{
+  "id": "AASGAARDSTRAND-276",
+  "title": "Sort hytte med glassrom på hvit mur",
+  "facts": [
+    "Nesten svart hytte på hvit kjellermur, med et lyst glassrom mot fjorden",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115466, 115446, 115481)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Brunsvart med hvit mur og mørkt tak",
+  "address": "Hans Heyerdahls vei 42",
+  "property": "2/223",
+  "buildings": [
+    {
+      "box": [111, -3225.8, -1.5, 8.6, 7.6, 2.6, 4.5],
+      "shape": "gable",
+      "wall": "#4a2a28",
+      "roof": "#43444f",
+      "parts": {
+        "plinth": 1.8,
+        "plinthColour": "#ece8dd",
+        "trim": "#4a2a28",
+        "chimneys": [[-0.4, -1, "white"]],
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": -1.6,
+            "to": 3.6,
+            "out": 1.8,
+            "high": 2.5,
+            "low": 2.1,
+            "roof": "lean",
+            "wall": "#ddd8c8",
+            "roofColour": "#d2d0c6",
+            "features": [["G", 0.3, 0.8, 2, 1.2], ["G", 0.75, 0.8, 2, 1.2]]
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [["F", 0.14, 1, 1.1, 1.1]],
+        "g1": [["F", 0.5, 1, 1.1, 1.1]],
+        "g-1": [["F", 0.5, 1, 1.1, 1.1]],
+        "l1": [["D", 0.5, 0.2]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["spruce", 122, -3232, 13],
+      ["spruce", 127, -3228, 14],
+      ["spruce", 130, -3235, 15],
+      ["spruce", 125, -3240, 14],
+      ["spruce", 134, -3230, 14],
+      ["spruce", 136, -3240, 14],
+      ["spruce", 119, -3240, 12],
+      ["broadleaf", 103, -3219, 6],
+      ["broadleaf", 104, -3231, 7],
+      ["broadleaf", 114, -3215, 6]
+    ]
+  }
+}

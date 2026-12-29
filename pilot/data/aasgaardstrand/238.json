@@ -1,0 +1,78 @@
+{
+  "id": "AASGAARDSTRAND-238",
+  "title": "Gul bungalow med frukthage",
+  "facts": ["Lav gul bungalow med lyserødt tak, i en stor, nyplantet frukthage"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002671, 002696)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115477)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Lysegul med lyserødt tegltak",
+  "address": "Riddervolds vei 5A",
+  "property": "119/31",
+  "buildings": [
+    {
+      "box": [238, -4021, -1.57, 13.4, 7.6, 2.8, 4.6],
+      "shape": "gable",
+      "wall": "#e0cf98",
+      "roof": "#c0958a",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": -1.2,
+            "to": 1.2,
+            "out": 1.2,
+            "high": 2.7,
+            "low": 2.2,
+            "roof": "lean",
+            "wall": "#e0cf98",
+            "roofColour": "#b96a5c",
+            "features": [["D", 0.5, 0.1]]
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [["G", 0.18, 1, 1.8, 1.3], ["F", 0.82, 1, 1.2, 1.2]],
+        "g1": [["F", 0.3, 1, 1.1, 1.1], ["F", 0.7, 1, 1.1, 1.1]],
+        "g-1": [["F", 0.5, 1, 1.1, 1.1]],
+        "l1": [["F", 0.2, 1, 1.1, 1.1], ["F", 0.5, 1, 1.1, 1.1], ["F", 0.8, 1, 1.1, 1.1]]
+      }
+    },
+    {
+      "box": [234.4, -4012.4, 0, 8.6, 6, 2.6, 4.6],
+      "shape": "gable",
+      "wall": "#e0cf98",
+      "roof": "#c08478",
+      "parts": { "plinth": 0.4 },
+      "walls": { "g1": [["F", 0.5, 1, 1.1, 1.1]] }
+    }
+  ],
+  "garden": {
+    "hedges": [[[[262, -4012.6], [262.4, -4034]], 1.2, 0.8], [[[256, -4043.4], [232, -4042.6], [212, -4042]], 1.1, 0.8]],
+    "trees": [
+      ["fruit", 250, -4015, 3.4],
+      ["fruit", 256, -4017, 3.4],
+      ["fruit", 250, -4022, 3.4],
+      ["fruit", 256, -4025, 3.4],
+      ["fruit", 250, -4029, 3.4],
+      ["fruit", 256, -4032, 3.4],
+      ["fruit", 249, -4036, 3.4],
+      ["fruit", 255, -4039, 3.4],
+      ["fruit", 243, -4036, 3.4],
+      ["fruit", 237, -4035, 3.4],
+      ["fruit", 231, -4036, 3.4],
+      ["fruit", 243, -4040, 3.4],
+      ["fruit", 236, -4039.6, 3.4],
+      ["fruit", 229, -4039.4, 3.4],
+      ["spruce", 226, -4014, 8],
+      ["spruce", 224, -4020, 8]
+    ]
+  }
+}

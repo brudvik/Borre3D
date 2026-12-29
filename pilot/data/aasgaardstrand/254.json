@@ -1,0 +1,69 @@
+{
+  "id": "AASGAARDSTRAND-254",
+  "title": "Grå låve under de store trærne i Bakkegata",
+  "facts": [
+    "Værgrå, umalt låve med tregavl og en eldre bolig sammenbygd i samme lengde",
+    "To svære løvtrær skygger over bygningen, og hagen rundt er tett av frukttrær"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002629)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115473)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Hvem som brukte låven"],
+  "basis": "photo",
+  "colours": "Umalt grått treverk, lys bolig, brunt tegltak",
+  "buildings": [
+    {
+      "box": [465.6, -3855.6, -1.34, 14.8, 7.8, 3, 5.6],
+      "shape": "gable",
+      "wall": "#8d8880",
+      "roof": "#74574f",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.3 },
+      "walls": {
+        "l-1": [["L", 0.3, 0.05, 3, 2.4, "#7d7871"], ["L", 0.6, 0.05, 2.6, 2.4, "#7d7871"], ["T", 0.88, 1, 0.9, 1.2]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [463.4, -3843.4, -1.34, 9.6, 7.8, 2.8, 5.2],
+      "shape": "gable",
+      "wall": "#c9c5bb",
+      "roof": "#8a5f52",
+      "isOld": true,
+      "parts": { "plinth": 0.3, "chimneys": [[0, 0, "white"]] },
+      "walls": {
+        "l-1": [["T", 0.25, 1, 0.9, 1.2], ["T", 0.75, 1, 0.9, 1.2], ["D", 0.5, 0.1]],
+        "g-1": [["T", 0.5, 1, 1, 1.2]]
+      }
+    },
+    {
+      "box": [420, -3823.4, 0.1, 4.6, 6.6, 2.3, 3.8],
+      "shape": "gable",
+      "wall": "#8a4a3a",
+      "roof": "#8a5f52",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "l1": [["D", 0.5, 0.05]] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 471.6, -3846, 16],
+      ["broadleaf", 474, -3853.6, 15],
+      ["broadleaf", 459, -3857, 6],
+      ["broadleaf", 457, -3864, 6],
+      ["fruit", 471, -3864, 5],
+      ["fruit", 467, -3869, 5],
+      ["fruit", 452, -3858, 5],
+      ["fruit", 450, -3866, 5],
+      ["fruit", 459, -3872, 5],
+      ["fruit", 447, -3873, 5],
+      ["fruit", 472, -3872, 5]
+    ]
+  }
+}

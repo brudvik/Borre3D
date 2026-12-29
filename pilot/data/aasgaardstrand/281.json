@@ -1,0 +1,48 @@
+{
+  "id": "AASGAARDSTRAND-281",
+  "title": "Rød hytte mellom de store granene",
+  "facts": [
+    "Rød hytte inne mellom løvtrær og store graner",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115468)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Rød med grått tak",
+  "address": "Hans Heyerdahls vei 41A",
+  "property": "2/254",
+  "buildings": [
+    {
+      "box": [69, -3324.4, -1.56, 8.4, 7.6, 2.8, 4.9],
+      "shape": "gable",
+      "wall": "#8c3338",
+      "roof": "#a29d96",
+      "parts": { "plinth": 0.6, "chimneys": [[0, 0, "brick"]] },
+      "walls": {
+        "l-1": [["F", 0.3, 1, 1.1, 1.1], ["F", 0.7, 1, 1.1, 1.1]],
+        "g1": [["F", 0.5, 1, 1.1, 1.1]],
+        "g-1": [["F", 0.5, 1, 1.4, 1.2]],
+        "l1": [["D", 0.5, 0.1]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["spruce", 76, -3318, 13],
+      ["spruce", 79, -3324, 14],
+      ["spruce", 75, -3331, 13],
+      ["spruce", 81, -3330, 13],
+      ["broadleaf", 60, -3322, 7],
+      ["broadleaf", 62, -3331, 7],
+      ["broadleaf", 67, -3335, 6],
+      ["broadleaf", 56, -3330, 7],
+      ["broadleaf", 86, -3322, 6],
+      ["broadleaf", 88, -3330, 6]
+    ]
+  }
+}

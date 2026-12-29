@@ -1,0 +1,44 @@
+{
+  "id": "AASGAARDSTRAND-258",
+  "title": "Mørk hytte med svunget tak",
+  "facts": ["Liten mørkebrun hytte på hvit mur, med lyst tak som svinger opp i mønespissene"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002696, 002698)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115477)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Mørkebrun med lyst tak",
+  "address": "Bakkeåsveien 13",
+  "property": "119/65",
+  "buildings": [
+    {
+      "box": [161, -4002.4, -1.35, 6.8, 6.4, 2.5, 3.8],
+      "shape": "gable",
+      "wall": "#4a2522",
+      "roof": "#d2d2cb",
+      "parts": { "plinth": 2, "plinthColour": "#dcd9cf", "trim": "#e6e2d6", "chimneys": [] },
+      "walls": {
+        "l-1": [
+          ["X", 0.5, 1.1, 4.6, 1.1, "#ece8dd"],
+          ["F", 0.25, 1.2, 1.1, 0.9],
+          ["F", 0.5, 1.2, 1.1, 0.9],
+          ["F", 0.75, 1.2, 1.1, 0.9]
+        ],
+        "g1": [["F", 0.5, 1.1, 1.1, 1.1]],
+        "g-1": [["D", 0.5, 0.1]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 171, -4001, 5],
+      ["spruce", 169, -4007, 5],
+      ["broadleaf", 173, -4010, 6],
+      ["broadleaf", 153, -4008, 6],
+      ["broadleaf", 150, -3998, 6]
+    ]
+  }
+}

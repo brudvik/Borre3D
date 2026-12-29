@@ -1,0 +1,35 @@
+{
+  "id": "AASGAARDSTRAND-256",
+  "title": "Lite funkishus i lia",
+  "facts": ["Lite, kubeformet hus med flatt tak og tett rekkverk rundt takkanten, innklemt mellom to eldre hus"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002696, 002695)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115477)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Adresse", "Om det var bolig eller hytte"],
+  "basis": "photo",
+  "colours": "Lys gul",
+  "buildings": [
+    {
+      "box": [162, -3962.6, -1.35, 6.4, 6, 3, 3.2],
+      "shape": "flat",
+      "wall": "#e9dfb9",
+      "roof": "#c9cbc8",
+      "parts": { "plinth": 2.2, "plinthColour": "#e9dfb9", "trim": "#efe7c9" },
+      "walls": {
+        "l-1": [["D", 0.2, 0.2], ["F", 0.45, 1, 0.9, 1.2], ["F", 0.68, 1, 0.9, 1.2], ["F", 0.86, 1, 0.7, 1.2]],
+        "g-1": [["F", 0.5, 1, 1.1, 1.1]]
+      }
+    },
+    {
+      "box": [151.6, -3957.6, -1.35, 4.4, 3.6, 2.3, 3.4],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#8a8d93",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.3 }
+    }
+  ]
+}

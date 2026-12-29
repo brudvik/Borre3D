@@ -1,0 +1,70 @@
+{
+  "id": "AASGAARDSTRAND-236",
+  "title": "Okergult hus med hvit markise",
+  "facts": ["Okergult trehus med overbygd veranda og hvit markise, og garasje i samme farge"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002670, 002671)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115477)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Okergult med gråbrunt tegltak",
+  "address": "Flarenveien 3B",
+  "property": "119/83",
+  "buildings": [
+    {
+      "box": [319.6, -4037.4, -1.57, 12.4, 8.8, 3.2, 6.3],
+      "shape": "gable",
+      "wall": "#c08a3c",
+      "roof": "#85807b",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.7,
+        "plinthColour": "#a9604a",
+        "chimneys": [[0, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": -2.6,
+            "to": 2,
+            "out": 1.8,
+            "high": 2.9,
+            "low": 2.2,
+            "roof": "lean",
+            "wall": "#c08a3c",
+            "roofColour": "#e8e4d8",
+            "features": [["O", 0.5, 0.4, 3.4, 1.7]]
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [["T", 0.12, 1, 1, 1.5], ["T", 0.24, 1, 1, 1.5], ["T", 0.84, 1, 1, 1.5]],
+        "g1": [["T", 0.3, 1, 1, 1.5], ["T", 0.7, 1, 1, 1.5], ["T", 0.5, 3.9, 1, 1.2]],
+        "g-1": [["T", 0.5, 1, 1, 1.5], ["T", 0.5, 3.9, 1, 1.2]],
+        "l1": [["D", 0.5, 0.2], ["T", 0.2, 1, 1, 1.4], ["T", 0.8, 1, 1, 1.4]]
+      }
+    },
+    {
+      "box": [316.4, -4020.6, 0, 8.4, 6, 2.5, 4],
+      "shape": "gable",
+      "wall": "#c08a3c",
+      "roof": "#d6d3c8",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.2 },
+      "walls": { "g1": [["L", 0.5, 0.05, 2.4, 2, "#a5702f"]] }
+    }
+  ],
+  "garden": {
+    "hedges": [[[[332, -4046], [332.4, -4028]], 1.3, 0.9]],
+    "trees": [
+      ["spruce", 330, -4031, 10],
+      ["broadleaf", 334, -4022, 8],
+      ["broadleaf", 329, -4018, 7],
+      ["broadleaf", 338, -4016, 7],
+      ["fruit", 327, -4044.6, 4]
+    ]
+  }
+}

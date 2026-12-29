@@ -1,0 +1,50 @@
+{
+  "id": "AASGAARDSTRAND-287",
+  "title": "Lysegult hus med rosa tak og ark",
+  "facts": [
+    "Høyt, lysegult hus med bredt ark mot fjorden og store løvtrær omkring",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115468, 115595, HTK-115459A)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Lysegult med rosa tegltak",
+  "address": "Sinoberveien 1",
+  "property": "2/11",
+  "buildings": [
+    {
+      "box": [26.9, -3300.4, -1.53, 10, 8.2, 4.4, 7.6],
+      "shape": "gable",
+      "wall": "#e6dfc0",
+      "roof": "#b0706a",
+      "parts": { "plinth": 0.8, "chimneys": [], "raised": [{ "back": true, "from": -3.4, "to": 2.4, "eave": 6 }] },
+      "walls": {
+        "l-1": [["G", 0.5, 4.5, 2.2, 0.9], ["F", 0.22, 1.2, 1.1, 1.1], ["F", 0.75, 1.2, 1.1, 1.1]],
+        "g1": [["F", 0.3, 1.2, 1.1, 1.1], ["F", 0.7, 1.2, 1.1, 1.1], ["F", 0.5, 4.6, 1.1, 1.2]],
+        "g-1": [["F", 0.3, 1.2, 1.1, 1.1], ["F", 0.7, 1.2, 1.1, 1.1], ["F", 0.5, 4.6, 1.1, 1.1]],
+        "l1": [["D", 0.5, 0.2], ["F", 0.2, 1.2, 1.1, 1.1], ["F", 0.8, 1.2, 1.1, 1.1]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 37, -3294, 8],
+      ["broadleaf", 40, -3301, 8],
+      ["broadleaf", 17, -3295, 8],
+      ["broadleaf", 35, -3310, 7],
+      ["broadleaf", 16, -3305, 7],
+      ["broadleaf", 24, -3313, 7],
+      ["broadleaf", 45, -3310, 7],
+      ["broadleaf", 31, -3289, 6],
+      ["spruce", 48, -3302, 12],
+      ["spruce", 51, -3297, 12],
+      ["spruce", 47, -3315, 11]
+    ]
+  },
+  "replaces": [[27.0, -3212.0], [65.0, -3234.0]]
+}

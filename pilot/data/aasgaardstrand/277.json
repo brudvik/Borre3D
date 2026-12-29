@@ -1,0 +1,41 @@
+{
+  "id": "AASGAARDSTRAND-277",
+  "title": "Hytte skjult i bjørkeskogen",
+  "facts": ["Liten hytte som ligger skjult bak store hengebjørker. Bare taket er kjent, fra loddbildet fra 1960"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115446)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Farger, vinduer og høyder er antatt"],
+  "basis": "assumed",
+  "colours": "Antatt gråbrun",
+  "address": "Karminveien 14",
+  "property": "2/11",
+  "buildings": [
+    {
+      "box": [184.8, -3186, -1.5, 8, 5.2, 2.4, 3.8],
+      "shape": "gable",
+      "wall": "#7c6a58",
+      "roof": "#a9a69c",
+      "parts": { "plinth": 0.6, "chimneys": [] },
+      "walls": { "l-1": [["F", 0.3, 1, 1.1, 1.1], ["F", 0.7, 1, 1.1, 1.1]], "l1": [["D", 0.5, 0.1]] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["birch", 174, -3188, 15],
+      ["birch", 179, -3193, 15],
+      ["birch", 170, -3194, 14],
+      ["birch", 184, -3197, 15],
+      ["birch", 190, -3192, 14],
+      ["birch", 176, -3199, 14],
+      ["birch", 166, -3188, 13],
+      ["birch", 192, -3200, 14],
+      ["birch", 187, -3204, 13],
+      ["birch", 180, -3206, 13],
+      ["birch", 172, -3203, 13]
+    ]
+  }
+}
