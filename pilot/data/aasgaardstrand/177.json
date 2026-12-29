@@ -1,0 +1,126 @@
+{
+  "id": "AASGAARDSTRAND-177",
+  "title": "Gult nybygg i Stangs gate",
+  "facts": [
+    "Helt nytt, okergult hus sommeren 1960, med verktøy og materialer ennå rundt grunnmuren",
+    "På tomta lå posthuset fra 1907 til 1936. Huset ble senere revet",
+    "Grått pakkhus og høy mursteinspipe i bakgården"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002657, 002630)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115474)",
+    "Lokalhistorie: Borreminne 1991, om posthusene",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Hva pakkhuset og pipa hørte til"],
+  "basis": "photo",
+  "colours": "Okergult med rosa tak",
+  "address": "Stangs gate 8",
+  "property": "112/30",
+  "buildings": [
+    {
+      "box": [433.1, -3961.4, -1.44, 13, 10.6, 6.2, 8.1],
+      "shape": "gable",
+      "wall": "#cf9320",
+      "roof": "#c17f7b",
+      "base": 17.4,
+      "parts": {
+        "plinth": 2.3,
+        "plinthColour": "#ece8dd",
+        "trim": "#cf9320",
+        "chimneys": [[-0.3, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": 3.6,
+            "to": 6.5,
+            "out": 3,
+            "high": 3.4,
+            "low": 3.3,
+            "roof": "deck",
+            "wall": "#cf9320",
+            "features": [["F", 0.6, 1.2, 1.1, 0.8]]
+          },
+          {
+            "face": "g",
+            "from": -3.6,
+            "to": 1.8,
+            "out": 2.2,
+            "high": 0.4,
+            "low": 0.3,
+            "roof": "deck",
+            "wall": "#b9705e"
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [
+          ["F", 0.14, 3.9, 1.7, 1.4],
+          ["F", 0.42, 3.9, 1.4, 1.2],
+          ["F", 0.64, 3.9, 1.1, 0.7],
+          ["F", 0.14, 0.9, 1.7, 1.4],
+          ["F", 0.42, 0.9, 1.4, 1.2],
+          ["D", 0.66, 0.1],
+          ["K", 0.2, -1.4, 1, 0.9],
+          ["K", 0.32, -1.4, 1, 0.9],
+          ["K", 0.44, -1.4, 1, 0.9]
+        ],
+        "g1": [
+          ["F", 0.25, 3.9, 1.2, 1.4],
+          ["F", 0.7, 3.9, 1.2, 1.4],
+          ["F", 0.25, 0.9, 1.2, 1.4],
+          ["F", 0.7, 0.9, 1.2, 1.4]
+        ],
+        "l1": [
+          ["F", 0.15, 3.9, 1.2, 1.2],
+          ["F", 0.4, 3.9, 1.2, 1.2],
+          ["F", 0.65, 3.9, 1.2, 1.2],
+          ["F", 0.88, 3.9, 1.2, 1.2],
+          ["F", 0.15, 0.9, 1.2, 1.2],
+          ["F", 0.65, 0.9, 1.2, 1.2],
+          ["F", 0.88, 0.9, 1.2, 1.2],
+          ["D", 0.4, 0.1]
+        ],
+        "g-1": [["F", 0.3, 3.9, 1.1, 1.1], ["F", 0.7, 3.9, 1.1, 1.1], ["F", 0.7, 0.9, 1.1, 1.1]]
+      }
+    },
+    {
+      "box": [444, -3957.6, 0.25, 9.2, 6.8, 2.7, 4.8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#c98a66",
+      "isOld": true,
+      "parts": { "plinth": 0.4, "chimneys": [] },
+      "walls": { "g1": [["F", 0.4, 1, 1, 1]], "l1": [["T", 0.3, 1, 1, 1.1], ["T", 0.7, 1, 1, 1.1]] }
+    },
+    {
+      "box": [442.4, -3945.6, 0.3, 8.4, 7.4, 3.4, 5.7],
+      "shape": "gable",
+      "wall": "#8f8a80",
+      "roof": "#8a5f50",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.2 }
+    },
+    {
+      "box": [436.2, -3948, 0.3, 5.6, 6, 2.8, 4.8],
+      "shape": "gable",
+      "wall": "#7a6a5c",
+      "roof": "#7b5548",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.1 }
+    },
+    {
+      "box": [439.2, -3951, 0.3, 1.3, 1.3, 9.4, 9.5],
+      "shape": "flat",
+      "wall": "#85503f",
+      "roof": "#4a3a34",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.1, "chimneys": [], "trim": "#85503f" },
+      "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] }
+    }
+  ]
+}
