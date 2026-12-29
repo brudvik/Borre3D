@@ -1,0 +1,89 @@
+{
+  "id": "AASGAARDSTRAND-214",
+  "title": "Hvit villa med bratte gavler i stor hage",
+  "facts": [
+    "Hvit villa med høy gavl og lavere fløy i vinkel, mørke skodder og steinlagt terrasse",
+    "Høy, klipt hekk i hele tomtebredden mot nord"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002634, 002672)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115510)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Hvit med mørkt skifertak",
+  "address": "Johan Wesmanns vei 4",
+  "property": "112/61",
+  "buildings": [
+    {
+      "box": [517.8, -4145, 0.3, 12.2, 8.8, 3.2, 8.2],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#4f505c",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-1.6, 0.3, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": -1,
+            "to": 4.6,
+            "out": 3,
+            "high": 2.8,
+            "low": 2.7,
+            "roof": "flat",
+            "wall": "white",
+            "features": [["F", 0.5, 1, 1.1, 1.1]]
+          }
+        ]
+      },
+      "walls": {
+        "g1": [["F", 0.42, 4.2, 1, 1.3], ["Y", 0.3, 1, 1.5, 1.3, "#3b4038"], ["Y", 0.72, 1, 1.5, 1.3, "#3b4038"]],
+        "l1": [["F", 0.8, 1, 1.1, 1.1]],
+        "l-1": [["F", 0.7, 1, 1.1, 1.1]],
+        "g-1": [["T", 0.5, 4.2, 1.0, 1.4], ["F", 0.3, 1, 1.1, 1.1], ["F", 0.7, 1, 1.1, 1.1]]
+      }
+    },
+    {
+      "box": [519.6, -4153.4, -1.27, 9, 7.4, 2.8, 5.8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#4f505c",
+      "parts": { "plinth": 0.5, "chimneys": [] },
+      "walls": {
+        "l-1": [["Y", 0.3, 1, 1.4, 1.3, "#3b4038"], ["F", 0.6, 1, 1, 1.3]],
+        "g1": [["F", 0.35, 1, 0.9, 1.2], ["F", 0.65, 1, 0.9, 1.2], ["k", 0.5, 3.6, 0.5, 0.7]],
+        "l1": [["D", 0.4, 0.1], ["F", 0.75, 1, 1.1, 1.1]]
+      }
+    },
+    {
+      "box": [506, -4144, -1.27, 6, 4, 2.3, 2.5],
+      "shape": "flat",
+      "wall": "white",
+      "roof": "#cfccc2",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "g1": [["L", 0.5, 0.05, 2.2, 1.9, "#e8e4d8"]] }
+    }
+  ],
+  "garden": {
+    "hedges": [[[[506, -4134], [520, -4127.6], [534, -4121.6]], 3.2, 1.8]],
+    "trees": [
+      ["broadleaf", 536, -4131, 9],
+      ["broadleaf", 534, -4137, 8],
+      ["broadleaf", 514.5, -4165, 8],
+      ["broadleaf", 519, -4169, 7],
+      ["broadleaf", 535, -4158, 8],
+      ["broadleaf", 531, -4163, 8],
+      ["broadleaf", 538, -4163, 7],
+      ["broadleaf", 527, -4138, 5],
+      ["broadleaf", 546, -4146, 8],
+      ["broadleaf", 547, -4138, 8],
+      ["fruit", 530, -4149, 4]
+    ]
+  },
+  "replaces": [[506.5, -4143.5]]
+}
