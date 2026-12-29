@@ -4,6 +4,7 @@
   "facts": ["Hvitt hus med gavl mot sør og innebygd inngang mot hagen"],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002667, 002627)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115455)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115595)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
@@ -18,12 +19,12 @@
       "box": [321.9, -3594.4, -1.45, 9.4, 7.8, 3.3, 6.8],
       "shape": "gable",
       "wall": "white",
-      "roof": "#66473c",
+      "roof": "#6b4437",
       "isOld": true,
       "base": 21.6,
       "parts": {
         "plinth": 0.6,
-        "chimneys": [[-0.2, 0, "brick"]],
+        "chimneys": [[-0.2, 0.2, "brick"]],
         "annexes": [
           {
             "face": "l",
@@ -48,5 +49,8 @@
       }
     }
   ],
-  "garden": { "trees": [["broadleaf", 327.5, -3602.5, 10], ["fruit", 330, -3590, 3.5]] }
+  "garden": {
+    "trees": [["broadleaf", 327.5, -3602.5, 11], ["broadleaf", 323.4, -3603.6, 8]],
+    "bushes": [["bush", 328.6, -3591, 1.6], ["bush", 329.4, -3596.8, 2]]
+  }
 }

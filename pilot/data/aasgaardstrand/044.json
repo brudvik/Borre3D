@@ -1,9 +1,12 @@
 {
   "id": "AASGAARDSTRAND-044",
   "title": "Nyere langhus ved Falkestien",
-  "facts": ["Hvitt langhus fra etterkrigstiden med markiser foran stuevinduene, og en gul garasje ved siden av"],
+  "facts": [
+    "Hvitt langhus fra etterkrigstiden med rødt tak, oransje dør og markiser foran stuevinduene, og en åpen garasje ved siden av"
+  ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002667, 002668)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115457)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115595)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
@@ -17,14 +20,16 @@
       "box": [251.6, -3664, 1.45, 15.8, 9, 3.6, 6.6],
       "shape": "gable",
       "wall": "white",
-      "roof": "#854f3b",
+      "roof": "#a2603f",
       "base": 27.2,
       "parts": { "plinth": 0.7, "chimneys": [[-3.2, -0.4, "brick"], [3.4, -0.4, "brick"]] },
       "walls": {
         "l1": [
           ["F", 0.14, 2, 1.5, 1.15],
+          ["X", 0.14, 2.85, 1.8, 0.45, "#d6d3c8"],
           ["F", 0.32, 2, 1.5, 1.15],
-          ["L", 0.49, 0.7, 1.6, 2.1, "#6b2f22"],
+          ["X", 0.32, 2.85, 1.8, 0.45, "#d6d3c8"],
+          ["L", 0.49, 0.7, 1.6, 2.1, "#b06f28"],
           ["T", 0.65, 2, 1.1, 1.2],
           ["T", 0.85, 2, 1.1, 1.2]
         ],

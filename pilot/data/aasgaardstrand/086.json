@@ -1,16 +1,20 @@
 {
   "id": "AASGAARDSTRAND-086",
   "title": "Hvit villa med brutt arkgavl",
-  "facts": ["Hvit villa med ark i brutt form og veranda mot fjorden"],
+  "facts": [
+    "Hvit villa med ark i brutt form og veranda mot fjorden",
+    "Taket var lysere og rosa i 1960, og hadde fått oransjerød tegl i 1963"
+  ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002667, 002627)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115456)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115595)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
   ],
   "missing": ["Veggen mot vest"],
   "basis": "photo",
-  "colours": "Hvit med lys rødt tegltak",
+  "colours": "Hvit med oransjerødt tegltak i 1963",
   "address": "Edvard Munchs gate 6",
   "property": "114/21",
   "buildings": [
@@ -18,7 +22,7 @@
       "box": [308, -3634.3, -1.34, 12, 8.6, 3.9, 8],
       "shape": "gable",
       "wall": "white",
-      "roof": "#866663",
+      "roof": "#a5654a",
       "isOld": true,
       "base": 25,
       "parts": {
