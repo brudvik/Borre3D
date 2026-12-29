@@ -67,29 +67,30 @@ const CLOUD_MARCH_GLSL = `
   uniform vec2 uCloudDrift;
   uniform float uCloudCover;
   uniform float uGrey;
-  float s1(vec2 p) {
-    return texture2DLodEXT(noiseMap, p, 0.).r;
+  // the coarser the level, the fewer small details, which would stand up as pillars through the cloud
+  float s1(vec2 p, float level) {
+    return texture2DLodEXT(noiseMap, p, level).r;
   }
   // how much cloud there is above a place: wide banks, and the heaps in them
   float cloudCover(vec2 p) {
     p = p * .00062 + uCloudDrift;
-    return uCloudCover + s1(p * .43) * .50 + s1(p * 1.27 + .37) * .34 + s1(p * 3.1 + .71) * .16;
+    return uCloudCover + s1(p * .43, 2.5) * .50 + s1(p * 1.27 + .37, 4.) * .36 + s1(p * 3.1 + .71, 5.) * .16;
   }
   // noise that also changes upwards: a blend of two places in the texture
   float s3(vec3 p) {
     float i = floor(p.z), f = p.z - i;
     f = f * f * (3. - 2. * f);
     vec2 o = vec2(.381, .167);
-    return mix(s1(p.xy + i * o), s1(p.xy + (i + 1.) * o), f);
+    return mix(s1(p.xy + i * o, 4.), s1(p.xy + (i + 1.) * o, 4.), f);
   }
   // how thick the cloud is at a place, h = 0 at the flat bottom and 1 at the highest top
   float cloudBody(vec2 p, float h) {
-    float n = cloudCover(p) - .605 - h * h * .17 - .07 * (1. - smoothstep(0., .14, h));
+    float n = cloudCover(p) - .588 - h * h * .17 - .07 * (1. - smoothstep(0., .14, h));
     if (n < -.09) return 0.;
-    // round lumps along the edges
+    // round lumps along the edges, as high as they are wide
     float z = h * CLOUD_THICK;
-    float lumps = abs(s3(vec3(p * .00117, z * .0085)) - .5) * 1.1 + abs(s3(vec3(p * .0031 + .3, z * .013)) - .5) * .62
-      + abs(s3(vec3(p * .0083 + .6, z * .016)) - .5) * .24;
+    float lumps = abs(s3(vec3(p * .0017, z * .0136)) - .5) * 1.2 + abs(s3(vec3(p * .0043 + .3, z * .034)) - .5) * .8
+      + abs(s3(vec3(p * .0105 + .6, z * .084)) - .5) * .42;
     return smoothstep(0., .075, n - (.46 - lumps) * .22);
   }
   void main() {
@@ -112,8 +113,8 @@ const CLOUD_MARCH_GLSL = `
       lit = mix(lit, vec3(1., .62, .42), redness * .8);
       shaded = mix(shaded, vec3(.42, .36, .46), redness * .8);
       // under a grey sky the light comes from everywhere, and the clouds differ only a little from each other
-      float lump = s1(uCamera.xz * .00031 + d.xz / d.y * .29 + uCloudDrift * .5) * .6
-        + s1(d.xz / d.y * .83 + uCloudDrift * 1.3) * .4;
+      float lump = s1(uCamera.xz * .00031 + d.xz / d.y * .29 + uCloudDrift * .5, 0.) * .6
+        + s1(d.xz / d.y * .83 + uCloudDrift * 1.3, 0.) * .4;
       vec3 grey = mix(vec3(.47, .51, .57), vec3(.74, .77, .80), lump);
       lit = mix(lit, grey * 1.05, uGrey);
       shaded = mix(shaded, grey * .92, uGrey);

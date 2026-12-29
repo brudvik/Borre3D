@@ -21,7 +21,7 @@ export const mirrorUniforms = {
   daylight: sharedUniforms.daylight,
 };
 
-/** Lays the mirror image over the water. Needs `distanceAt`, `lens` and `picture`. */
+/** Lays the mirror image over the water. Needs `distanceAt`, `lens`, `halfSize` and `picture`. */
 export const MIRROR_GLSL = `
   uniform vec3 eye;
   uniform mat3 cameraTurn;
@@ -34,7 +34,8 @@ export const MIRROR_GLSL = `
   }
   vec3 mirrored(vec3 colour, float d) {
     vec3 seen = vec3((v * 2. - 1.) * lens.xy, -1.) * d, P = eye + cameraTurn * seen;
-    float reach = .015 + d * .0006;
+    // the depth is taken a little beside the middle of the pixel, so the height is off by up to a pixel
+    float reach = .02 + d * lens.y / halfSize.y;
     int water = -1;
     for (int i = 0; i < ${LEVELS.length}; i++)
       if (abs(P.y - waterLevels[i]) < reach && eye.y > waterLevels[i]) water = i;
@@ -66,7 +67,7 @@ export const MIRROR_GLSL = `
         q = onScreen(seen + way * to);
         vec3 hit = eye + cameraTurn * (vec3((q * 2. - 1.) * lens.xy, -1.) * distanceAt(q));
         // nothing of the water itself is mirrored
-        if (hit.y > P.y + .05) {
+        if (hit.y > P.y + .03 + reach) {
           float low = 1. - max(dot(-D, N), 0.), share = .03 + 1.47 * low * low * low * low * low;
           vec2 rim = smoothstep(vec2(0.), vec2(.06), q) * smoothstep(vec2(0.), vec2(.06), 1. - q);
           share = min(share, mix(.92, .6, smoothstep(30., 220., d))) * rim.x * rim.y;
