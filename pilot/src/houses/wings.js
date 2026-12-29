@@ -1,6 +1,7 @@
 /**
  * @file Parts that break through the eaves of a house: wings with a gable of their own, and raised parts.
  */
+import { lowestGround } from './footing.js';
 import { addHalfHip, cutProfile, halfHipCut } from './half-hips.js';
 import { addFeature } from './wall-features.js';
 import { roofInset } from './wall-geometry.js';
@@ -126,7 +127,8 @@ export function addWing(house, wing) {
   }
   if (out > 0.1) {
     const [X, , Z] = at(0, 0, out / 2);
-    build.box(2 * half + 0.1, 1.4 + plinth, out + 0.1, plinthMat, X, -1.4, Z);
+    const deep = Math.max(1.4, 0.35 - lowestGround(house, [X, Z], half, out / 2));
+    build.box(2 * half + 0.1, deep + plinth, out + 0.1, plinthMat, X, -deep, Z);
     build.obstruct(X, Z, half + 0.3, out / 2 + 0.3);
   }
   for (const [code, u, ...rest] of wing.features || [])

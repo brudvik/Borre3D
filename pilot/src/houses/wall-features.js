@@ -3,6 +3,7 @@
  */
 import { paint } from '../core/materials.js';
 import { outhouseGlass, windowMaterial } from '../core/window-glass.js';
+import { addDoorSteps, barnDoorHeight, standOnGround } from './footing.js';
 import { WINDOW_SIZES, place, wallPoint } from './wall-geometry.js';
 
 /**
@@ -25,10 +26,16 @@ export function addFeature(house, face, side, [k, u, Y, W, H, f]) {
     frameMat,
     darkMat,
     stoneMat,
+    plinthMat,
     doorColours,
   } = house;
   const M_ = face == 'l' ? length : width,
-    part = (W2, H2, D, mat, dx, Y2, o) => place(house, face, side, u + dx / M_, W2, H2, D, mat, Y2, o);
+    part = (W2, H2, D, mat, dx, Y2, o) => place(house, face, side, u + dx / M_, W2, H2, D, mat, Y2, o),
+    wall = { face, side, along: u },
+    // a part that stands on the ground, however far down that is
+    stand = (W2, D, mat, dx, top, o) =>
+      standOnGround(house, { face, side, along: u + dx / M_ }, [W2, D], top, o, mat);
+  if (k == 'D' || k == 'L' || k == 'G2') Y = barnDoorHeight(house, wall, Y);
   if (WINDOW_SIZES[k]) {
     W = W || WINDOW_SIZES[k][0];
     H = H || WINDOW_SIZES[k][1];
@@ -87,8 +94,8 @@ export function addFeature(house, face, side, [k, u, Y, W, H, f]) {
       part(W * 0.62, H * 0.32, 0.02, paint('#2f2a26'), 0, Y + H * 0.14, 0.075);
       if (Y < 2) {
         part(W + 0.9, 0.08, 0.9, trim, 0, Y + H + 0.25, 0.45);
-        for (let i = 0; i < Math.max(1, Math.round(Y / 0.19)); i++)
-          part(W + 0.7, Y - i * 0.19, 0.36, stoneMat, 0, 0, 0.5 + i * 0.32);
+        const out = house.stepsFrom ? house.stepsFrom(wall) : 0;
+        if (out != null) addDoorSteps(house, wall, { width: W + 0.7, top: Y, out });
       }
     }
     part(0.05, 0.05, 0.07, paint('#b7a26a'), W * 0.4, Y + 1, 0.08);
@@ -103,7 +110,8 @@ export function addFeature(house, face, side, [k, u, Y, W, H, f]) {
     part(0.95, 2.05, 0.05, paint(doorColours[hash % 5]), 0, Y, D + 0.075);
     part(0.6, 0.7, 0.04, windowMaterial(), 0, Y + 1.15, D + 0.09);
     porchRoof(house, face, side, u, G / 2 + 0.25, D + 0.35, Y + 2.3, 0.95);
-    part(1.7, Y + 0.02, 0.8, stoneMat, 0, 0, D + 0.4);
+    stand(G + 0.08, D + 0.05, plinthMat, 0, Y + 0.02, D / 2);
+    addDoorSteps(house, wall, { width: 1.7, top: Y, out: D });
     build.obstruct(
       ...wallPoint(house, face, side, u, D / 2),
       face == 'l' ? G / 2 + 0.2 : D / 2 + 0.2,
@@ -122,8 +130,8 @@ export function addFeature(house, face, side, [k, u, Y, W, H, f]) {
     part(0.95, 2.05, 0.05, paint(doorColours[hash % 5]), 0, Y, 0.05);
     part(0.6, 0.7, 0.04, windowMaterial(), 0, Y + 1.15, 0.065);
     porchRoof(house, face, side, u, G / 2 + 0.3, D + 0.35, Y + 2.45, 1);
-    part(G + 0.2, Y + 0.02, D + 0.1, stoneMat, 0, 0, D / 2);
-    part(1.5, Y * 0.5 + 0.01, 0.4, stoneMat, 0, 0, D + 0.25);
+    stand(G + 0.2, D + 0.1, stoneMat, 0, Y + 0.02, D / 2);
+    addDoorSteps(house, wall, { width: 1.5, top: Y - 0.16, out: D + 0.05 });
     build.obstruct(
       ...wallPoint(house, face, side, u, D / 2),
       face == 'l' ? G / 2 + 0.2 : D / 2 + 0.2,
@@ -133,6 +141,7 @@ export function addFeature(house, face, side, [k, u, Y, W, H, f]) {
     const D = 1.3,
       G = 2.7;
     part(G, 1, D, wallMat, 0, Y, D / 2);
+    stand(G + 0.06, D + 0.03, plinthMat, 0, Y + 0.02, D / 2);
     for (const q of [-1, -0.34, 0.34, 1])
       part(0.12, 1.7, 0.12, frameMat, q * (G / 2 - 0.06), Y + 1, D - 0.06);
     part(G - 0.1, 1.6, 0.04, windowMaterial(1), 0, Y + 1.02, D - 0.08);
@@ -170,7 +179,7 @@ export function addFeature(house, face, side, [k, u, Y, W, H, f]) {
     part(W, 0.06, 0.06, trim, 0, Y + 0.9, H - 0.05);
     for (const q of [-1, 1]) {
       part(0.05, 0.06, H, trim, (q * W) / 2, Y + 0.9, H / 2);
-      part(0.1, Y - 0.1, 0.1, trim, q * (W / 2 - 0.1), 0, H - 0.1);
+      stand(0.1, 0.1, trim, q * (W / 2 - 0.1), Y - 0.1, H - 0.1);
     }
   } else if (k == 'R') {
     const m = f ? wallMat : paint('#7d2f31', { kind: 1, side: 2 });
@@ -181,14 +190,13 @@ export function addFeature(house, face, side, [k, u, Y, W, H, f]) {
     for (const q of [-1, 1]) part(0.13, 0.06, H, trim, q * (W / 2 - 0.035), Y + 0.95, H / 2);
   } else if (k == 'W') {
     const D = 2.4;
-    part(W, Y + 2.55, D, stoneMat, 0, -1.4, D / 2); // down into the slope
+    stand(W, D, stoneMat, 0, Y + 1.15, D / 2);
     if (f) part(W, 0.45, 0.05, paint(f), 0, Y + 1.15, D - 0.05);
     for (let i = 0; i <= Math.round(W / 0.9); i++)
       part(0.05, 0.9, 0.05, trim, -W / 2 + (i * W) / Math.round(W / 0.9), Y + 1.15, D - 0.05);
     part(W, 0.07, 0.07, trim, 0, Y + 2, D - 0.05);
     part(W, 0.05, 0.04, trim, 0, Y + 1.6, D - 0.05);
-    for (let i = 0; i < 8; i++)
-      part(1.3, Y + 2.05 - i * 0.2, 0.32, stoneMat, W / 2 - 1.1, -1, D + 0.16 + i * 0.3);
+    addDoorSteps(house, { ...wall, along: u + (W / 2 - 1.1) / M_ }, { width: 1.3, top: Y + 0.97, out: D });
     // a red parasol
     const [X, Z] = wallPoint(house, face, side, u, 1.3),
       from = side * (-W / 2 + 1.7);

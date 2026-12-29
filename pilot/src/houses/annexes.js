@@ -3,6 +3,7 @@
  */
 import { paint } from '../core/materials.js';
 import { addDoubleStairs } from './double-stairs.js';
+import { addDoorSteps, lowestGround, standOnGround } from './footing.js';
 import { addFeature } from './wall-features.js';
 import { wallPoint } from './wall-geometry.js';
 
@@ -60,7 +61,8 @@ export function addAnnex(house, annex) {
       at(from, low, out),
     );
   else for (const a of [from, middle, to]) box(0.14, low - floor, 0.14, wall, a, floor, out - 0.07);
-  box(to - from + 0.08, floor + 1.45, out + 0.04, plinthMat, middle, -1.4, out / 2);
+  const wallSide = { face, side, along: 0.5 + middle / size };
+  standOnGround(house, wallSide, [to - from + 0.08, out + 0.04], floor + 0.05, out / 2, plinthMat);
   const o = 0.3;
   if (isGable) {
     const drop = (o * (high - low)) / (to - middle);
@@ -90,10 +92,13 @@ export function addAnnex(house, annex) {
     const gap = annex.steps ? 1.3 : annex.sideSteps ? annex.sideSteps * 2 : 0,
       piece = (to - from - gap) / 2;
     for (const a of [from + piece / 2, to - piece / 2]) box(piece, 0.85, 0.09, parapet, a, high, out - 0.045);
-    if (annex.sideSteps) addDoubleStairs(house, box, { middle, out, high, landing: annex.sideSteps });
-    if (annex.steps)
-      for (let i = 1; i < 4; i++)
-        box(gap + 0.2, high * (1 - i / 4) + 0.3, 0.3, plinthMat, middle, -0.3, out + i * 0.3 - 0.15);
+    if (annex.sideSteps) {
+      const [X, , Z] = at(middle, 0, out + 0.6);
+      const reach = annex.sideSteps + 1.5;
+      const ground = lowestGround(house, [X, Z], face == 'l' ? reach : 0.6, face == 'l' ? 0.6 : reach);
+      addDoubleStairs(house, box, { middle, out, high, landing: annex.sideSteps, ground });
+    }
+    if (annex.steps) addDoorSteps(house, wallSide, { width: gap + 0.2, top: high - 0.17, out });
     for (const a of [from + 0.045, to - 0.045]) box(0.09, 0.85, out, parapet, a, high, out / 2);
     if (!gap) box(to - from + 0.08, 0.05, 0.16, trim, middle, high + 0.85, out - 0.045);
   } else {

@@ -2,13 +2,14 @@
  * @file One ordinary house: walls, trim, and calls for roof, windows, wings, annexes and chimneys.
  */
 import { createBuilder } from '../core/builder.js';
-import { linearColour, paint } from '../core/materials.js';
+import { paint } from '../core/materials.js';
 import { addAnnex, addChimneys } from './annexes.js';
 import { addGableHood, addRidgeBelfry } from './belfries.js';
 import { addBrokenRoof, brokenProfile } from './broken-roofs.js';
 import { addDormer } from './dormers.js';
 import { assumedFeatures } from './assumed-features.js';
 import { cutProfile } from './half-hips.js';
+import { foundationDepth, plinthKind, stepsBegin } from './footing.js';
 import { FACADES, OLD_HOUSE, OUTBUILDING, ROOF_COLOURS, WALL_COLOURS, sharedTile } from './house-types.js';
 import { addLeanRoof } from './lean-roof.js';
 import { addGabledRoof, addHippedRoof } from './roofs.js';
@@ -74,7 +75,7 @@ function describe(record, parts, drawn) {
       : (ridge - eaves) / (isLean ? width : halfWidth),
     knee: parts.knee,
     overhang: isOutbuilding ? 0.35 : 0.5,
-    deep: parts.deep ?? 1.4,
+    deep: foundationDepth(record.box, parts.deep),
     plinth: parts.plinth ?? (isOutbuilding ? 0.08 : isOld ? 0.25 : 0.38),
     isHipped: record.shape == 'hip',
     isLean, // one slope, highest at the wall l1
@@ -105,19 +106,6 @@ function describe(record, parts, drawn) {
     frameMat,
     doorColours: ['#6b3a2c', '#4a5a4c', '#7a5232', '#3f5468', '#8a6a3c'],
   };
-}
-
-/**
- * What a foundation is made of: old houses stand on hewn stone and newer ones on concrete. Light and painted ones are
- * plastered.
- *
- * @param {Object} parts - from the file of the house
- * @param {boolean} isOld - built before the war
- */
-function plinthKind({ plinthColour }, isOld) {
-  const { r, g, b } = linearColour(plinthColour ?? '#8b8880');
-  if (g > 0.45 || Math.abs(r - b) > 0.15) return 5;
-  return isOld ? STONE.hewn : STONE.concrete;
 }
 
 /**
@@ -276,6 +264,7 @@ export function buildHouse(record, parts = PARTS[record.name] || {}, drawn = FAC
       const seen = side == (face == 'l' ? photoSide : gableSide) ? drawn[face] : null;
       const known = drawn[face + side] ?? seen;
       const features = known ?? assumedFeatures(house, face, side);
+      house.stepsFrom = (wall) => stepsBegin(house, parts, features, wall);
       for (const feature of features)
         if (known || !isBehindPart(house, parts, face, side, feature[1]))
           addFeature(house, face, side, feature);

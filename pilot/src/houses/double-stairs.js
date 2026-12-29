@@ -16,25 +16,25 @@ const STAIR_WIDTH = 1.2;
  * @param {Object} house - measurements and materials of the house
  * @param {function(number, number, number, number, number, number, number): void} box - width along the wall, height,
  *   depth, material, metres along the wall, height of the underside, and metres out from the wall
- * @param {{middle: number, out: number, high: number, landing: number}} stairs - the middle, how far out the terrace
- *   reaches, its height, and half the length of the landing
+ * @param {{middle: number, out: number, high: number, landing: number, ground: number}} stairs - the middle, how far
+ *   out the terrace reaches, its height, half the length of the landing, and the height of the ground
  */
-export function addDoubleStairs({ trim, stoneMat }, box, { middle, out, high, landing }) {
-  const steps = Math.max(1, Math.round((high + 0.35) / RISER)),
+export function addDoubleStairs({ trim, stoneMat }, box, { middle, out, high, landing, ground }) {
+  const steps = Math.max(1, Math.round((high - ground) / RISER)),
     front = out + STAIR_WIDTH - 0.03,
     white = paint('#f0eee5', { kind: 2 });
   box(2 * landing, 0.12, STAIR_WIDTH, stoneMat, middle, high - 0.12, out + STAIR_WIDTH / 2);
-  box(2 * landing, high + 1.3, 0.07, white, middle, -0.4, front);
+  box(2 * landing, high + 1.2 - ground, 0.07, white, middle, ground - 0.3, front);
   box(2 * landing + 0.1, 0.06, 0.13, trim, middle, high + 0.9, front);
   for (const side of [-1, 1]) {
     for (let i = 0; i < steps; i++)
       box(
         TREAD + 0.03,
-        0.4,
+        high - (i + 1) * RISER - ground + 0.3,
         STAIR_WIDTH,
         stoneMat,
         middle + side * (landing + (i + 0.5) * TREAD),
-        high - (i + 1) * RISER - 0.4,
+        ground - 0.3,
         out + STAIR_WIDTH / 2,
       );
     const run = steps * TREAD;
