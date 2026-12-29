@@ -1,0 +1,27 @@
+{
+  "id": "AASGAARDSTRAND-057",
+  "title": "Uthusrekke av umalt tre",
+  "facts": ["Lang rekke av låve og uthus i umalt tre, helt ut mot veien"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002694)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115603)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggen mot hagen"],
+  "basis": "photo",
+  "address": "Toldergata 9A",
+  "property": "112/1",
+  "buildings": [
+    {
+      "box": [126, -3770, -0.08, 21.5, 6, 2.6, 4.9],
+      "shape": "gable",
+      "wall": "#a88c5c",
+      "roof": "#6f564c",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "boarded": true },
+      "walls": { "l-1": [["L", 0.2, 0.1, 2.2, 2.1], ["L", 0.5, 0.1, 2.2, 2.1], ["k", 0.75, 1.3, 0.6, 0.6]] }
+    }
+  ]
+}
