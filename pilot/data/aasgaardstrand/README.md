@@ -19,6 +19,8 @@ is never used again for another house.
 | `garden.fences` | `[line, kind, height]`, where the kind is `boards`, `pickets`, `rail`, `grey`, `masonry` or `stone` |
 | `garden.hedges` | `[line, height, width]` |
 | `garden.flagpoles` | `[x, y, height]` |
+| `garden.goals` | Football goals: `[x, y, angle of the goal line]`. The pitch is on the right of it |
+| `garden.pumps` | Petrol pumps: `[x, y, angle]`. The dial is on the right |
 | `garden.trees` | `[species, x, y, height]` |
 | `garden.level` | `[height, edge]`: ground that was levelled, and its height above the sea |
 | `garden.clear` | Edges `[[x, y], …]` where trees from the measurements of our time are left out |

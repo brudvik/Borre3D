@@ -19,7 +19,7 @@
       "wall": "white",
       "roof": "#4d5260",
       "isOld": true,
-      "base": 14,
+      "base": 15,
       "parts": {
         "plinth": 0.5,
         "chimneys": [[1.5, 0.9, "white"], [-2.6, 0.9, "white"]],

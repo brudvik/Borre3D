@@ -22,6 +22,9 @@ const PARALLEL = 4;
 /** Seconds before a scenario is stopped. */
 const TIMEOUT = 110;
 
+/** Long scenarios that are shared between several browsers: name and number of shares. */
+const SHARES = { houses: 3 };
+
 /** Scenarios that measure speed, and must have the machine to themselves. */
 const ALONE = ['frame-rate'];
 
@@ -43,9 +46,10 @@ const CHROME = [
  * Wraps a scenario in a script that waits for the model, runs the scenario and reports.
  *
  * @param {string} name - name of the scenario
+ * @param {number} share - which share of the work this browser does, from 0
  * @returns {string} a script element
  */
-function scenarioScript(name) {
+function scenarioScript(name, share) {
   const source = readFileSync(path.join(HERE, 'scenarios', `${name}.js`), 'utf8');
   const scenario = source.replace('export default async function', 'async function scenario');
   return `<script>
@@ -59,7 +63,7 @@ const waitForModel = setInterval(async () => {
     console.log('TEST ' + (passed ? 'ok' : 'fail') + ' ' + what + (detail === '' ? '' : ' (' + detail + ')'));
   await wait(2500);
   try {
-    await scenario({ pilot: window.pilot, wait, check });
+    await scenario({ pilot: window.pilot, wait, check, share: ${share}, shares: ${SHARES[name] ?? 1} });
   } catch (error) {
     check('scenario ran to the end', false, error.message);
   }
@@ -72,24 +76,25 @@ const waitForModel = setInterval(async () => {
  * Runs one scenario in its own browser.
  *
  * @param {string} name - name of the scenario
+ * @param {number} share - which share of the work this browser does, from 0
  * @param {string} page - the built page
  * @param {string} folder - temporary folder, which the server serves
  * @param {string} server - address of the server
  * @returns {Promise<{name: string, lines: string[], failed: boolean}>}
  */
-function runScenario(name, page, folder, server) {
-  const file = path.join(folder, `${name}.html`);
+function runScenario(name, share, page, folder, server) {
+  const file = path.join(folder, `${name}-${share}.html`);
   const end = page.lastIndexOf('</body>');
-  writeFileSync(file, page.slice(0, end) + scenarioScript(name) + page.slice(end));
+  writeFileSync(file, page.slice(0, end) + scenarioScript(name, share) + page.slice(end));
   const browser = spawn(CHROME, [
     '--headless=new',
-    `--user-data-dir=${path.join(folder, `profile-${name}`)}`,
+    `--user-data-dir=${path.join(folder, `profile-${name}-${share}`)}`,
     '--use-angle=d3d11',
     `--window-size=${WINDOW[name] ?? '800,450'}`,
     '--remote-debugging-port=0',
     '--enable-logging=stderr',
     '--v=0',
-    WITHOUT_SERVER.includes(name) ? pathToFileURL(file).href : `${server}/${name}.html`,
+    WITHOUT_SERVER.includes(name) ? pathToFileURL(file).href : `${server}/${name}-${share}.html`,
   ]);
   return new Promise((resolve) => {
     let log = '';
@@ -123,9 +128,11 @@ async function runAll(names) {
   const server = await serve(folder, 0);
   let passed = true;
   const work = async (queue) => {
-    for (let name = queue.shift(); name; name = queue.shift()) {
+    for (let next = queue.shift(); next; next = queue.shift()) {
+      const [name, share] = next;
       const result = await runScenario(
         name,
+        share,
         WITHOUT_SERVER.includes(name) ? standalone : page,
         folder,
         server.address,
@@ -135,9 +142,10 @@ async function runAll(names) {
       for (const line of result.lines) console.log(`  ${line.replace('TEST ', '')}`);
     }
   };
-  const together = names.filter((name) => !ALONE.includes(name));
+  const shared = (name) => Array.from({ length: SHARES[name] ?? 1 }, (_, share) => [name, share]);
+  const together = names.filter((name) => !ALONE.includes(name)).flatMap(shared);
   await Promise.all(Array.from({ length: PARALLEL }, () => work(together)));
-  await work(names.filter((name) => ALONE.includes(name)));
+  await work(names.filter((name) => ALONE.includes(name)).flatMap(shared));
   server.close();
   try {
     rmSync(folder, { recursive: true, force: true, maxRetries: 5, retryDelay: 300 });

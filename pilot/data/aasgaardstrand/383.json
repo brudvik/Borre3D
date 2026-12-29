@@ -1,0 +1,45 @@
+{
+  "id": "AASGAARDSTRAND-383",
+  "title": "Klubbhuset og fotballbanen",
+  "facts": [
+    "Lavt, hvitt klubbhus med rader av små vinduer høyt på veggen, ved nordenden av fotballbanen",
+    "Banen har hvite mål. Kritstrekene er synlige på flybildene, og gresset er slitt bort foran målene",
+    "Skråbildet fra 1960 og loddbildet fra 1960 viser hus og bane"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002696, 002699, norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115462, 115475)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Når klubbhuset ble bygd", "Veggen mot vest"],
+  "basis": "photo",
+  "colours": "Hvitt med lyst grått tak",
+  "buildings": [
+    {
+      "box": [15.6, -3981.7, 1.57, 12.8, 7, 2.8, 4.6],
+      "shape": "gable",
+      "wall": "#e9eaea",
+      "roof": "#d8d8d4",
+      "parts": { "plinth": 0.5, "chimneys": [[3.4, 0.3, "white"]] },
+      "walls": {
+        "l1": [
+          ["k", 0.2, 1.7, 0.55, 0.55],
+          ["k", 0.26, 1.7, 0.55, 0.55],
+          ["k", 0.34, 1.7, 0.55, 0.55],
+          ["k", 0.4, 1.7, 0.55, 0.55],
+          ["k", 0.5, 1.7, 0.55, 0.55],
+          ["k", 0.56, 1.7, 0.55, 0.55],
+          ["k", 0.64, 1.7, 0.55, 0.55],
+          ["k", 0.7, 1.7, 0.55, 0.55],
+          ["k", 0.86, 1.7, 0.55, 0.55],
+          ["k", 0.92, 1.7, 0.55, 0.55]
+        ],
+        "l-1": [["D", 0.3, 0.1], ["D", 0.7, 0.1], ["F", 0.5, 1.1, 1.2, 1]],
+        "g1": [["D", 0.5, 0.1]],
+        "g-1": [["F", 0.5, 1.1, 1.2, 1]]
+      }
+    }
+  ],
+  "garden": { "goals": [[-25.2, -3996.4, 3.09], [-28.4, -4095.8, -0.05]] }
+}

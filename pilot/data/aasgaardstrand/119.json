@@ -20,7 +20,7 @@
       "wall": "#e4ddcc",
       "roof": "#6d5650",
       "isOld": true,
-      "base": 5.6,
+      "base": 6.2,
       "parts": { "plinth": 0.4, "chimneys": [[0, 0, "white"]] },
       "walls": {
         "g-1": [["T", 0.62, 1, 1.1, 1.3], ["k", 0.48, 3.6, 0.7, 0.9]],

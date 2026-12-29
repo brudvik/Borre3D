@@ -17,10 +17,11 @@ from .paths import DATA
 from .raster import blur
 from .west_terrain import dense
 
-TOWN_AREA = -430, -4500, 960, -2990  # west, south, east, north
+TOWN_AREA = -430, -4500, 960, -2440  # west, south, east, north
 SHADOW = np.array([-.62, .78])  # where shadows fall in the photo; they are about as long as the object is high
+DEEP = -3000, 25  # north of this, and this many metres inside the wood, only every other tree is planted
 DARKER = 15  # how much darker than the surroundings a bush is
-MAX_TOWN_TREES = 9000
+MAX_TOWN_TREES = 13000
 
 
 @lru_cache(maxsize=1)
@@ -83,7 +84,10 @@ def find_town_trees(woods, bare, streets, far_houses, rng):
     height = np.where(in_woods, rng.uniform(11, 17, len(x)), np.clip(1.6 + 2.5 * wide, 2.4, 13))
     x, y = x - SHADOW[0] * height * .3, y - SHADOW[1] * height * .3  # the dark spot is partly the shadow
     planted = [tree[1:3] for file in files for tree in (file.get("garden") or {}).get("trees", [])]
+    inside = cv2.distanceTransform(woods.astype(np.uint8), cv2.DIST_L2, 5)[rows, columns] / ROUTE.scale
+    thinned = (y > DEEP[0]) & (inside > DEEP[1]) & (rng.random(len(x)) < .5)
     keep = cKDTree(np.array(planted, float)).query(np.c_[x, y])[0] > 3.2
+    keep &= ~thinned
     keep &= ROUTE.draw_polygons([_corners(b["box"]) for f in files for b in f["buildings"]])[
         ((ROUTE.north - y) * ROUTE.scale).astype(int), ((x - ROUTE.west) * ROUTE.scale).astype(int)] < 128
     for line, half in streets:

@@ -1,5 +1,6 @@
 /**
- * @file The gardens of Åsgårdstrand: fences, walls, hedges, trees and flagpoles, from the files of the houses.
+ * @file The gardens of Åsgårdstrand, from the files of the houses: fences, walls, hedges, trees, flagpoles, football
+ * goals and petrol pumps.
  */
 import { createBuilder } from '../core/builder.js';
 import { foundationStone, whitePaint } from '../core/building-parts.js';
@@ -89,6 +90,36 @@ function raiseFlagpole([x, y, high]) {
 }
 
 /**
+ * Puts up a football goal: white woodwork 7.32 by 2.44 metres, with stays behind that held the net.
+ *
+ * @param {number[]} goal - metres east and north, and the angle of the goal line; the pitch is on the right of it
+ */
+function raiseGoal([x, y, angle]) {
+  const build = createBuilder(x, y, groundHeight(x, y), angle, sharedTile(x, y));
+  build.box(7.56, 0.12, 0.12, whitePaint, 0, 2.44, 0);
+  for (const side of [-3.72, 3.72]) {
+    build.box(0.12, 2.94, 0.12, whitePaint, side, -0.5, 0);
+    build.box(0.07, 0.07, 1.5, whitePaint, side, 2.44, -0.75);
+    build.box(0.07, 2.94, 0.07, whitePaint, side, -0.5, -1.5);
+    obstacles.push([x + Math.cos(angle) * side, y + Math.sin(angle) * side, angle, 0.2, 0.2]);
+  }
+}
+
+/**
+ * Sets up a petrol pump: red, with a yellow top and a white dial.
+ *
+ * @param {number[]} pump - metres east and north, and the angle; the dial is on the right of it
+ */
+function setUpPump([x, y, angle]) {
+  const build = createBuilder(x, y, groundHeight(x, y), angle, sharedTile(x, y));
+  build.box(0.9, 0.35, 0.7, foundationStone, 0, -0.2, 0);
+  build.box(0.56, 1.15, 0.42, paint('#c23a2c'), 0, 0.15, 0);
+  build.box(0.6, 0.42, 0.46, paint('#e0b83c'), 0, 1.3, 0);
+  build.box(0.36, 0.26, 0.03, whitePaint, 0, 1.38, 0.24);
+  obstacles.push([x, y, angle, 0.45, 0.35]);
+}
+
+/**
  * Builds everything in the gardens but the trees.
  */
 export function buildTownGardens() {
@@ -96,6 +127,8 @@ export function buildTownGardens() {
   for (const { garden = {} } of TOWN) {
     garden.fences?.forEach(buildTownFence);
     garden.flagpoles?.forEach(raiseFlagpole);
+    garden.goals?.forEach(raiseGoal);
+    garden.pumps?.forEach(setUpPump);
     garden.hotbeds?.forEach(buildHotbeds);
     garden.glasshouses?.forEach(buildTownGlasshouse);
     hedges.push(...(garden.hedges ?? []));

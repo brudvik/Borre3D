@@ -83,10 +83,16 @@ bushes, hedges, fences, stone walls, poles, cars, water and farm houses. `camera
 
 `westTiles` are the terrain tiles towards Skoppum, Horten, Fjugstad and Åsgårdstrand, each with a `picture`.
 `aasgaardstrandTerrain` takes the place of `wideTerrain` south of its own north edge, where the wide one ends, and
-`aasgaardstrandRoads` are Raveien from Fjugstad, Kjærveien and the coast road to Åsgårdstrand. `northRoad` and
+`aasgaardstrandRoads` are Raveien from Fjugstad, Kjærveien, the coast road and the streets of Åsgårdstrand. `northRoad` and
 `townRoad` are the main road from the railway to Horten station, and `stationBlock` is the way the bus turns there. `wires` are pairs of
 `poles` with wires between them, and `granly` holds the greenhouses and the bushes beside Granly skole. `south` holds
 the hedges, the greenhouses and the stacks of planks at the farms in the south, and the narrow track on the bog.
+
+The ground at Åsgårdstrand is made from `pipeline/config/aasgaardstrand.json`: besides the roads and the `streets` it has
+polygons that were sea in 1960 (`seaIn1960`), polygons where no trees are planted (`treeless`), `rocks` that are raised
+from the sea, and `ponds` that are dug. The trees of the town come from `pipeline/aasgaardstrand_town_trees.py`, which
+keeps them away from streets and houses. After a change in a house file that adds, moves or removes a building or uses
+`replaces`, the step `landscape` must run again, or trees and old footprints may stand inside the new house.
 
 ## town-hall.json
 

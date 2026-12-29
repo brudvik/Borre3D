@@ -131,6 +131,22 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
   19 July 1960 (002626, 002627).
 - The houses towards Åsgårdstrand are today's footprints with a sharp edge along their outline in the photo of 1960,
   sharper than the same outline moved 3 m. Houses that are gone are missing, and some sheds in woods are wrongly kept.
+- The houses of Åsgårdstrand (`data/aasgaardstrand`): every roof in the town was measured in "Nøtterøy - Tjøme 1960" at
+  norgeibilder.no, and compared with Widerøe's oblique photos of 1960 and 1963 at Nasjonalbiblioteket (public domain).
+  The camera of each oblique photo was found from known points, so that walls and windows could be placed and heights
+  measured. Each file names its photos. Of 383 properties, 332 rest on oblique photos (`photo`). No oblique photo
+  reaches the 48 with `map`, most of them north of y -2990 and along the coast road in the south, so only the roof is
+  known. Walls that no photo shows, and what the outbuildings were used for, are assumed. Addresses and property numbers
+  are today's, from Kartverket.
+- Houses built between 1960 and 1963 are left out where the vertical photo shows an empty plot.
+- Trees and bushes in the town are dark or rough spots in the same photo. Spruce or broadleaf follows from the shape of
+  the crown and the shadow, and is often a guess. Only every other tree in the northern spruce wood is planted, to keep
+  the model fast.
+- The waterworks ponds, the football pitch with its clubhouse, and the petrol station and the kiosks on the quay are in
+  the photos of 1960. Who ran the kiosks is not known.
+- Drawings of the town hall in Åsgårdstrand, two private photos of Sandeveien from about 1990, and the photos in the
+  decision of Riksantikvaren are only looked at. **They must not be published.** Google Street View was used to check
+  which old houses still stand; nothing from it is stored.
 - Piers and fill lower than 2.5 m today, where the photo of 1960 shows dark, even water, are sea.
 - South of the wide terrain (y -2470), a 30 m grid from Kartverket's 10 m model goes on past Åsgårdstrand. In the
   wide terrain east of the farms and south of the photo of 1964, the woods and fields of the photo of 1960 replace

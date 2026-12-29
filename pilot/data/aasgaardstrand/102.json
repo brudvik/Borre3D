@@ -20,7 +20,6 @@
       "wall": "white",
       "roof": "#99665a",
       "isOld": true,
-      "base": 12.2,
       "parts": {
         "plinth": 0.9,
         "plinthColour": "#c9c6bd",

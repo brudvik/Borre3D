@@ -1,7 +1,23 @@
 /**
- * @file Every house in the register can be reached by its number, and clicking it opens the right card.
+ * @file Every house in the register stands on the ground, can be reached by its number, and clicking it opens the
+ * right card. The clicking is shared between several browsers.
  */
-export default async function ({ pilot, check }) {
+export default async function ({ pilot, check, share, shares }) {
+  const astray = [];
+  for (const house of pilot.houses)
+    for (const [x, y, angle, length, width, base] of house.boxes) {
+      const ground = [0, 1, 2, 3].map((k) => {
+        const a = ((k & 1 ? 1 : -1) * length) / 2,
+          b = ((k & 2 ? 1 : -1) * width) / 2;
+        return pilot.groundHeight(
+          x + Math.cos(angle) * a - Math.sin(angle) * b,
+          y + Math.sin(angle) * a + Math.cos(angle) * b,
+        );
+      });
+      if (base < Math.min(...ground) - 3 || base > Math.max(...ground) + 3) astray.push(house.id);
+    }
+  check('houses stand on the ground', !astray.length, astray.join(', '));
+
   const view = document.querySelector('#view');
   view.setPointerCapture = () => {};
   const frame = () => new Promise((done) => requestAnimationFrame(done));
@@ -19,7 +35,8 @@ export default async function ({ pilot, check }) {
       );
   };
   const wrong = [];
-  for (const house of pilot.houses) {
+  const mine = pilot.houses.filter((_, i) => i % shares == share);
+  for (const house of mine) {
     pilot.goToHouse(house);
     const fromLink = shownId();
     pilot.selectHouse(null);
@@ -30,5 +47,5 @@ export default async function ({ pilot, check }) {
     const fromClick = card.hidden ? 'nothing' : shownId();
     if (fromLink != house.id || fromClick != house.id) wrong.push(`${house.id} gave ${fromClick}`);
   }
-  check(`clicking ${pilot.houses.length} houses`, !wrong.length, wrong.join(', '));
+  check(`clicking ${mine.length} houses`, !wrong.length, wrong.join(', '));
 }
