@@ -1,6 +1,6 @@
 /**
  * @file The small things in the gardens and yards of Åsgårdstrand, from the files of the houses: benches, gateposts,
- * poles, planted beds, drying frames, tents, swings, and chalk lines on the football pitch.
+ * poles, planted beds, drying frames, tents, swings, round signs, and chalk lines on the football pitch.
  */
 import { createBuilder } from '../core/builder.js';
 import { foundationStone, whitePaint } from '../core/building-parts.js';
@@ -164,6 +164,20 @@ function hangSwing([x, y, angle, colour]) {
 }
 
 /**
+ * Raises a round, yellow sign on a short pole, as on the roof of a petrol station.
+ *
+ * @param {number[]} sign - metres east and north, the height of its foot above the sea, and the angle it stands along
+ */
+function raiseRoundSign([x, y, foot, angle]) {
+  const build = createBuilder(x, y, foot, angle, sharedTile(x, y));
+  const disc = (radius, deep) => new THREE.CylinderGeometry(radius, radius, deep, 28).rotateX(Math.PI / 2);
+  build.box(0.08, 0.5, 0.08, whitePaint, 0, 0, 0);
+  build.add(disc(0.62, 0.14), whitePaint, 0, 1.05, 0);
+  build.add(disc(0.56, 0.18), paint('#e3bd3f'), 0, 1.05, 0);
+  build.box(0.66, 0.13, 0.2, paint('#b8402f'), 0, 0.99, 0);
+}
+
+/**
  * The material of the chalk lines: white dust that the boots have worn thin in places.
  */
 function chalkMaterial() {
@@ -239,6 +253,7 @@ export function buildGardenDetails(garden) {
   if (garden.rocks) layBareRock(garden.rocks);
   garden.tents?.forEach(pitchTent);
   garden.swings?.forEach(hangSwing);
+  garden.signs?.forEach(raiseRoundSign);
   garden.chalk?.forEach(drawChalk);
   for (const [x, y, angle] of garden.washing ?? []) {
     const build = createBuilder(x, y, groundHeight(x, y), angle, sharedTile(x, y));

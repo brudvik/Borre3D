@@ -52,15 +52,17 @@ function wallCourses(high) {
  * @param {number} [options.high] - metres
  * @param {number} [options.thick] - metres
  * @param {function(number, number): boolean} [options.isOpen] - whether there is a gap in the wall at a place
+ * @param {number} [options.foot] - metres above the sea, for a wall that is level and holds back a slope
  */
-export function layDryWall(line, { high = 1, thick = 0.62, isOpen = () => false } = {}) {
+export function layDryWall(line, { high = 1, thick = 0.62, isOpen = () => false, foot } = {}) {
+  const footing = (x, y) => foot ?? groundHeight(x, y);
   const [stones, pins, core] = [[], [], createBuilder(0, 0, 0, 0)];
   const { total, at } = followLine(line);
   const pieces = Math.max(1, Math.round(total));
   for (let i = 0; i < pieces; i++) {
     const [x, y, direction] = at(((i + 0.5) * total) / pieces);
     if (isOpen(x, y)) continue;
-    const ground = groundHeight(x, y) - 0.3;
+    const ground = footing(x, y) - 0.3;
     core.box(total / pieces + 0.04, high + 0.22, thick - 0.26, mortar, x, ground, -y, 0, direction);
     obstacles.push([x, y, direction, total / pieces / 2 + 0.15, thick / 2 + 0.17]);
   }
@@ -69,7 +71,7 @@ export function layDryWall(line, { high = 1, thick = 0.62, isOpen = () => false 
     const [x, y, direction] = at(Math.max(0, Math.min(total, along)));
     if (isOpen(x, y)) return;
     const [a, b] = [x - Math.sin(direction) * across, y + Math.cos(direction) * across];
-    list.push([a, b, groundHeight(x, y) + up, long, tall, deep, direction + turn, lean]);
+    list.push([a, b, footing(x, y) + up, long, tall, deep, direction + turn, lean]);
   };
   for (const side of [-1, 1]) {
     let bottom = -0.06;

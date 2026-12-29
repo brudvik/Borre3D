@@ -84,11 +84,16 @@ function addFenceLength(build, kind, long, high, colour) {
 /**
  * Builds a fence or a wall along a line. It follows the ground in steps, as such fences do.
  *
- * @param {Array} fence - the line in metres, the kind, the height, for `capped` the top of the wall above the sea or
- *   null, and the colour if it is not white
+ * @param {Array} fence - the line in metres, the kind, the height, for `capped` and level walls of `stone` the top
+ *   above the sea or null, and the colour if it is not white
  */
 function buildTownFence([line, kind, high, top, colour]) {
-  if (kind == 'stone') return layDryWall(line, { high, thick: Math.max(0.42, high * 0.62) });
+  if (kind == 'stone')
+    return layDryWall(line, {
+      high,
+      thick: Math.min(1.1, Math.max(0.42, high * 0.62)),
+      foot: top == null ? undefined : top - high,
+    });
   walkAlong(
     line,
     (x, y, long, angle) => {
