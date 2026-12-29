@@ -1,0 +1,41 @@
+{
+  "id": "BORRE-231",
+  "title": "Det lange drivhuset på Køltzow gartneri",
+  "facts": [
+    "Hører til Køltzow gartneri, som startet i 1929. Sven Zettergren var bestyrer. Senere drev Isak Dahl og sønnen Odd gartneriet, og solgte grønnsaker og blomster på Torvet i Horten.",
+    "I 1950 fikk gartneriet dampkjel til oppvarmingen",
+    "Drivhuset var over 30 meter langt, med et hus i nordenden"
+  ],
+  "sources": [
+    "Borreminne 2009, s. 104–107, om gartneriene i Borre",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Adressebok for Vestfold fylke og Drammen 1960/61"
+  ],
+  "missing": ["Bilder av gartneriet", "Farge og vinduer", "Om dampkjelen sto i huset i nordenden"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [274.2, -735.1, 0.983, 4.6, 6.6, 2.8, 3.3],
+      "shape": "flat",
+      "wall": "#e2dfd2",
+      "roof": "#97938a",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.3,
+        "chimneys": [[-0.6, 0.5, "brick"]]
+      },
+      "walls": {
+        "g1": [
+          ["G2", 0.35, 0.1, 1.4, 2.1],
+          ["F", 0.75, 1.1, 1, 0.9]
+        ],
+        "l1": [["F", 0.5, 1.1, 1, 0.9]],
+        "l-1": [["F", 0.5, 1.1, 1, 0.9]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "glasshouses": [[[272.7, -737.3], [254.1, -765.3], 6.4]]
+  }
+}
