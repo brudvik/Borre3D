@@ -1,0 +1,40 @@
+{
+  "id": "AASGAARDSTRAND-055",
+  "title": "Hvitt hus med lang takside",
+  "facts": ["Hvitt hus med brukket gavl og balkong mot øst, bak en hvit mur i svingen"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002694, H-007)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115603)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggen mot vest"],
+  "basis": "photo",
+  "address": "Toldergata 7A",
+  "property": "112/2",
+  "buildings": [
+    {
+      "box": [150.4, -3781.6, 0.03, 12, 11.6, 2.9, 7],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#7e5348",
+      "isOld": true,
+      "base": 35,
+      "parts": { "plinth": 0.4, "chimneys": [[1, 0.3, "brick"]] },
+      "walls": {
+        "g1": [
+          ["T", 0.13, 1.0, 1, 1.3],
+          ["T", 0.34, 1.0, 1, 1.3],
+          ["T", 0.6, 1.0, 1, 1.3],
+          ["T", 0.8, 1.0, 1, 1.3],
+          ["T", 0.39, 3.4, 0.7, 1.1],
+          ["T", 0.6, 3.4, 1.2, 1.1],
+          ["A", 0.6, 2.9, 3.6, 0.8]
+        ],
+        "l1": [["T", 0.2, 1, 1, 1.2], ["T", 0.5, 1, 1, 1.2], ["T", 0.8, 1, 1, 1.2]],
+        "l-1": [["T", 0.2, 1, 1, 1.2], ["T", 0.8, 1, 1, 1.2], ["D", 0.5, 0.4]]
+      }
+    }
+  ],
+  "garden": { "fences": [[[[140.5, -3772], [157, -3773], [160, -3776], [160.2, -3796]], "masonry", 1.1]] }
+}
