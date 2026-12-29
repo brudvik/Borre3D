@@ -1,0 +1,22 @@
+{
+  "id": "AASGAARDSTRAND-077",
+  "title": "Hvitt lagerskur på pilarer",
+  "facts": ["Vindusløst hvitt skur satt opp på pilarer, trolig lager for bygget ved siden av"],
+  "sources": ["Fargefoto fra fly av Widerøe 19. juli 1960 (002694)", "Loddrett flyfoto 1960 (norgeibilder.no)"],
+  "missing": ["Hva det ble brukt til"],
+  "basis": "photo",
+  "colours": "Hvitt med lysegrått tak",
+  "address": "Toldergata 10",
+  "property": "119/69",
+  "buildings": [
+    {
+      "box": [69.1, -3784.5, 1.42, 8, 5.4, 3.1, 4.3],
+      "shape": "gable",
+      "wall": "#e6e4dc",
+      "roof": "#c5c2b8",
+      "isOutbuilding": true,
+      "base": 42.6,
+      "parts": { "plinth": 0.5, "plinthColour": "#55524c" }
+    }
+  ]
+}
