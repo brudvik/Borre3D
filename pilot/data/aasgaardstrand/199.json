@@ -1,32 +1,31 @@
 {
   "id": "AASGAARDSTRAND-199",
-  "title": "Murhus under bygging",
-  "facts": ["Grått murhus som ennå ikke var pusset sommeren 1960, med sandhauger og stabler av plank på tomta"],
+  "title": "Lysegult murhus med lyst skifertak",
+  "facts": [
+    "Lysegult, pusset murhus med lyst, blågrått tak",
+    "Sommeren 1960 var det ennå under bygging, med upussede vegger, sandhauger og stabler av plank på tomta"
+  ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002669, 002658)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115474, 115462)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
   ],
   "missing": ["Veggene mot vest og nord"],
   "basis": "photo",
-  "colours": "Upusset grå mur med lyst tak",
+  "colours": "Lysegult med lyst, blågrått tak",
   "address": "Riddervolds vei 6",
   "property": "119/88",
   "buildings": [
     {
       "box": [303.4, -3996, 1.55, 10.4, 9.4, 4.2, 6.4],
       "shape": "gable",
-      "wall": "#a5a29c",
-      "roof": "#8c8a7e",
-      "parts": { "plinth": 0.4, "trim": "#c6c5c0", "chimneys": [[1, -0.3, "brick"]] },
+      "wall": "#e6d29a",
+      "roof": "#a7a8a6",
+      "parts": { "plinth": 0.4, "trim": "#8f8d88", "chimneys": [[1, -0.3, "brick"]], "plinthColour": "#ddd6c4" },
       "walls": {
-        "l1": [
-          ["F", 0.38, 1.8, 1.3, 1.1],
-          ["F", 0.78, 1.8, 1.3, 1.1],
-          ["K", 0.25, 0.1, 1.4, 0.5],
-          ["K", 0.75, 0.1, 1.4, 0.5]
-        ],
-        "g-1": [],
+        "l1": [["F", 0.42, 1.8, 1.2, 1.2], ["F", 0.8, 1.8, 1.2, 1.2]],
+        "g-1": [["F", 0.4, 1.8, 0.9, 1.1], ["t", 0.5, 4.5, 0.7, 0.9], ["D", 0.25, 0.3]],
         "g1": [["F", 0.5, 1.8, 1.2, 1.1]],
         "l-1": [["O", 0.5, 0.4, 1, 2]]
       }
