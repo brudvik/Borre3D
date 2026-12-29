@@ -1,0 +1,61 @@
+{
+  "id": "AASGAARDSTRAND-327",
+  "title": "Hvitt hus under granene i Damgata",
+  "facts": [
+    "Loddbildet fra 1960 viser takets form og plass. Høye graner står tett rundt huset, så skråbildene viser det ikke"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Farger, vinduer og høyder er antatt"],
+  "basis": "map",
+  "colours": "Antatt hvitt. Taket er lyst på flybildet",
+  "address": "Damgata 39B",
+  "property": "2/113",
+  "buildings": [
+    {
+      "box": [-126.9, -3018.7, 0.07, 10.4, 9, 3.2, 5.8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#d6d4ca",
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [[0, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -3.4,
+            "to": 2,
+            "out": 2,
+            "high": 2.7,
+            "low": 2.3,
+            "roof": "lean",
+            "wall": "white",
+            "roofColour": "#d6d4ca",
+            "features": [["F", 0.5, 1, 1.6, 1.3]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["F", 0.2, 1, 1.1, 1.2], ["F", 0.5, 1, 1.1, 1.2], ["F", 0.8, 1, 1.1, 1.2]],
+        "l-1": [["F", 0.3, 1, 1.1, 1.2], ["F", 0.7, 1, 1.1, 1.2]],
+        "g-1": [["D", 0.5, 0.2]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["spruce", -116, -3011, 17],
+      ["spruce", -113, -3022, 17],
+      ["spruce", -139, -3029, 15],
+      ["spruce", -132, -3033, 16],
+      ["spruce", -124, -3030, 16],
+      ["spruce", -117, -3032, 17],
+      ["spruce", -110, -3029, 17],
+      ["spruce", -106, -3036, 17],
+      ["spruce", -105, -3012, 17]
+    ]
+  }
+}
