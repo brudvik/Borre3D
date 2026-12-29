@@ -4,7 +4,7 @@
 
 .DESCRIPTION
     Runs the quick tests, builds everything into an empty folder, makes
-    releases\borre-kartet-1960-<version>-<yyyy-MM-dd>.zip, and starts the site from the ZIP file to see that it answers.
+    releases\borre-kartet-60-tallet-<version>-<yyyy-MM-dd>.zip, and starts the site from the ZIP file to see that it answers.
     Then removes releases older than 30 days, but always keeps the newest one. Written for Windows PowerShell 5.1.
     How to install it is explained in INSTALLER.txt in the ZIP file.
 
@@ -33,7 +33,7 @@ Add-Type -AssemblyName System.IO.Compression.FileSystem
 
 $Root = $PSScriptRoot
 $Releases = Join-Path $Root 'releases'
-$Name = 'borre-kartet-1960'
+$Name = 'borre-kartet-60-tallet'
 
 function Write-Step([string]$Message) { Write-Host "==> $Message" -ForegroundColor Cyan }
 
@@ -72,10 +72,10 @@ function Test-Site([string]$Folder, [string]$Data) {
     }
 }
 
-# Removes old releases, by the date in the name. Other files in the folder are left alone.
+# Removes old releases, by the date in the name. The first ones were called 1960. Other files in the folder are left alone.
 function Remove-OldReleases {
     $limit = (Get-Date).Date.AddDays(-$RetentionDays)
-    $pattern = "^$Name-\d+\.\d+\.\d+-(\d{4}-\d{2}-\d{2})\.zip$"
+    $pattern = "^borre-kartet-(?:1960|60-tallet)-\d+\.\d+\.\d+-(\d{4}-\d{2}-\d{2})\.zip$"
     Get-ChildItem -LiteralPath $Releases -File | Where-Object { $_.Name -match $pattern } | ForEach-Object {
         $null = $_.Name -match $pattern
         $made = [datetime]::ParseExact($Matches[1], 'yyyy-MM-dd', [cultureinfo]::InvariantCulture)
