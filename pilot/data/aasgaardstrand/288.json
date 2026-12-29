@@ -1,0 +1,42 @@
+{
+  "id": "AASGAARDSTRAND-288",
+  "title": "Oransje hus i Damgata",
+  "facts": [
+    "Oransjebrunt hus med lyst oransje tak, tett ved veien",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115468, 115470)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Oransjebrunt med lyst oransje tak",
+  "address": "Damgata 25",
+  "property": "2/147",
+  "buildings": [
+    {
+      "box": [-13.6, -3288.2, -1.25, 10, 8, 3.4, 6.4],
+      "shape": "gable",
+      "wall": "#c9793f",
+      "roof": "#d8a479",
+      "parts": { "plinth": 0.6, "chimneys": [[-2, 0.3, "brick"]] },
+      "walls": {
+        "l-1": [["F", 0.25, 1, 1.1, 1.1], ["F", 0.75, 1, 1.1, 1.1]],
+        "g1": [["F", 0.3, 1, 1.1, 1.1], ["F", 0.7, 1, 1.1, 1.1], ["F", 0.5, 4, 1.1, 1.1]],
+        "g-1": [["F", 0.5, 1, 1.1, 1.1], ["F", 0.5, 4, 1.1, 1.1]],
+        "l1": [["D", 0.5, 0.2], ["F", 0.2, 1, 1.1, 1.1], ["F", 0.8, 1, 1.1, 1.1]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", -5, -3295, 9],
+      ["broadleaf", -3, -3288, 8],
+      ["broadleaf", -20, -3298, 6],
+      ["broadleaf", -7, -3279, 7]
+    ]
+  }
+}
