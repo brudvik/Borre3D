@@ -1,7 +1,8 @@
 {
   "hjorne": {
-    "annexes": [{"face": "l", "from": -2, "to": 1.6, "out": 1.9, "high": 0.4, "roof": "deck", "steps": true, "wall": "#dedbd0", "parapet": "#f0eee5"}],
-    "chimneys": [[2.2, 0, "brick"]]
+    "annexes": [{"face": "l", "from": -2, "to": 1.6, "out": 1.9, "high": 0.8, "roof": "deck", "sideSteps": 0.95, "wall": "#dedbd0", "parapet": "#f0eee5"}],
+    "plinth": 0.55,
+    "chimneys": [[-4.7, 0, "dark"], [2.2, 0, "dark"]]
   },
   "bod1": {"wallColour": "#5a3a33"},
   "bod2": {"wallColour": "#613a34"},

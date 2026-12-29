@@ -53,11 +53,13 @@ export function buildCrossroadsFacades() {
     [12.25, 1.1, 2.1, 1.2, 1],
   ]);
   addFacade('hjorne', 'l', 0, [
-    [1.5, 1.15, 2.5],
-    [3.7, 1.15, 2.5],
-    [7.2, 0.4, 2.5, 0.95, 1, '#5a3226'],
-    [10.4, 1.15, 2.5],
-    [12.9, 1.15, 2.5],
+    [1.5, 1.35, 2.75, 1.05],
+    [3.7, 1.35, 2.75, 1.05],
+    [6.3, 1.5, 2.75, 0.4],
+    [7.2, 0.82, 2.95, 0.95, 1, '#4a2b22'],
+    [8.1, 1.5, 2.75, 0.4],
+    [10.4, 1.35, 2.75, 1.05],
+    [12.9, 1.35, 2.75, 1.05],
   ]);
   // Raveien 10 and Wivestad's shop: the street fronts from pictures in the Facebook group "Du vet du kommer fra Borre"
 
