@@ -49,6 +49,10 @@ function describe(record, parts, drawn) {
       (/^(red|darkRed|ochre|brown|untreated)$/.test(record.wall) ||
         (!isOld && !isOutbuilding && hash % 3 == 0)),
     palette = WALL_COLOURS[record.wall] ?? [record.wall],
+    wallMat = paint(parts.wallColour ?? palette[hash % palette.length], {
+      kind: parts.wallKind ?? (clad ? 1 : 2),
+      side: 2,
+    }),
     white = '#f0eee5',
     trim = paint(drawn.boards || (record.wall == 'darkRed' ? '#d9cfbd' : white)),
     frameMat = paint(drawn.trim || white);
@@ -78,12 +82,13 @@ function describe(record, parts, drawn) {
     gableSide: record.photoGable,
     // cross section of the gable: [distance from the middle, height]
     profile: [[halfWidth, isLean ? ridge : eaves], ...(isLean ? [] : [[0, ridge]]), [-halfWidth, eaves]],
-    wallMat: paint(parts.wallColour ?? palette[hash % palette.length], {
-      kind: parts.wallKind ?? (clad ? 1 : 2),
-      side: 2,
-    }),
+    wallMat,
     roofMat: paint(ROOF_COLOURS[record.roof] ?? record.roof, { kind: 3, side: 2 }),
-    plinthMat: paint(parts.plinthColour ?? (isOld ? '#8b8880' : '#a3a098'), { kind: 4 }),
+    // on a slope, the boards of a shed go down to the ground
+    plinthMat:
+      isOutbuilding && parts.deep && !parts.plinthColour
+        ? wallMat
+        : paint(parts.plinthColour ?? (isOld ? '#8b8880' : '#a3a098'), { kind: 4 }),
     stoneMat: paint('#98958c', { kind: 4 }),
     darkMat: paint('#24262a'),
     gutterMat: paint('#5b534b'),

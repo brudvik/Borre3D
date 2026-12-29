@@ -3,10 +3,12 @@
   "title": "Hvitt hus med hvitt gjerde og flaggstang",
   "facts": [
     "Hvitt trehus med gavl mot Damgata og en lavere fløy bakover",
-    "Hvitt plankegjerde mot gata og høy flaggstang i hagen"
+    "Hvitt plankegjerde mot gata og høy flaggstang i hagen",
+    "Inngangen lå under en liten gavl midt på langveggen, og det blomstret gult langs veggen mot sør"
   ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002674, H-007)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115596)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115597)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
@@ -25,34 +27,13 @@
       "isOld": true,
       "parts": {
         "plinth": 0.5,
-        "chimneys": [[0.8, 0, "brick"]],
-        "wings": [
-          {
-            "from": -6.2,
-            "to": -1.2,
-            "out": 1.4,
-            "eave": 3.2,
-            "ridge": 6,
-            "features": [["T", 0.32, 1, 1.1, 1.5], ["T", 0.68, 1, 1.1, 1.5], ["T", 0.5, 3.8, 0.9, 1.1]]
-          }
-        ],
-        "annexes": [
-          {
-            "face": "l",
-            "from": 0.4,
-            "to": 2.6,
-            "out": 1.4,
-            "high": 3,
-            "low": 2.6,
-            "roof": "gable",
-            "wall": "white",
-            "features": [["D", 0.5, 0.2]]
-          }
-        ]
+        "chimneys": [[0.8, 0, "zinc"]],
+        "wings": [{"from": -1.5, "to": 1.3, "out": 1.4, "eave": 2.8, "ridge": 4.6, "features": [["D", 0.5, 0.2]]}],
+        "annexes": []
       },
       "walls": {
-        "l1": [["T", 0.62, 1, 1, 1.4], ["T", 0.85, 1, 1, 1.4]],
-        "g-1": [["T", 0.3, 1, 1, 1.4], ["T", 0.7, 1, 1, 1.4], ["T", 0.5, 3.8, 0.9, 1.1]],
+        "l1": [["T", 0.1, 1, 1, 1.4], ["T", 0.28, 1, 1, 1.4], ["T", 0.72, 1, 1, 1.4], ["T", 0.9, 1, 1, 1.4]],
+        "g-1": [["T", 0.33, 1, 1.1, 1.5], ["T", 0.67, 1, 1.1, 1.5], ["T", 0.5, 3.9, 0.9, 1.1]],
         "g1": [["T", 0.3, 1, 1, 1.4], ["T", 0.7, 1, 1, 1.4], ["T", 0.5, 3.8, 0.9, 1.1]],
         "l-1": [["T", 0.3, 1, 1, 1.3], ["T", 0.6, 1, 1, 1.3], ["T", 0.85, 1, 1, 1.3]]
       }
@@ -63,11 +44,11 @@
       "wall": "white",
       "roof": "#734b40",
       "isOld": true,
-      "parts": { "plinth": 0.3, "chimneys": [[1, 0, "brick"]] },
+      "parts": { "plinth": 0.3, "chimneys": [[1, 0, "zinc"]] },
       "walls": { "l1": [["D", 0.5, 0.1], ["T", 0.2, 1, 1, 1.2], ["T", 0.8, 1, 1, 1.2]] }
     },
     {
-      "box": [-28.1, -3515.4, -0.15, 6, 4.6, 2.2, 4],
+      "box": [-28.6, -3518, 1.5, 7, 4.4, 2.2, 3.8],
       "shape": "gable",
       "wall": "#7a6a5c",
       "roof": "#5f4b44",
@@ -75,17 +56,30 @@
       "isOld": true,
       "parts": { "plinth": 0.1 },
       "walls": { "l1": [["D", 0.5, 0.05]] }
+    },
+    {
+      "box": [-24.4, -3513.8, 1.5, 3.2, 3, 2.1, 2.3],
+      "shape": "flat",
+      "wall": "#8c8478",
+      "roof": "#a7a59c",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "l1": [["D", 0.5, 0.05]] }
     }
   ],
   "garden": {
     "flagpoles": [[-26, -3542, 12]],
-    "fences": [[[[-11.2, -3547], [-10.8, -3528]], "boards", 1.1]],
+    "fences": [
+      [[[-10.9, -3559], [-11.1, -3536.2]], "boards", 1.1],
+      [[[-11.1, -3533.2], [-10.6, -3516.5]], "boards", 1.1]
+    ],
     "trees": [
       ["broadleaf", -33.5, -3524, 7],
       ["broadleaf", -23, -3521, 7],
       ["broadleaf", -14.5, -3519, 7],
       ["broadleaf", -33, -3539, 6],
       ["fruit", -20, -3549, 4]
-    ]
+    ],
+    "beds": [[[[-20, -3542], [-13.4, -3541.8]], 0.8]]
   }
 }

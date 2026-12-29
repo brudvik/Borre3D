@@ -1,7 +1,10 @@
 {
   "id": "AASGAARDSTRAND-128",
   "title": "Hvitt hus ved Bedehusbakken",
-  "facts": ["Hvitt trehus rett ved landeveien, nabo til bedehuset, med røde uthus i hagen"],
+  "facts": [
+    "Hvitt trehus rett ved landeveien, nabo til bedehuset, med røde uthus i hagen",
+    "I juli 1963 sto det en gul hagehuske på plenen bak huset"
+  ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002675, 002693, H-007)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115596)",
@@ -56,29 +59,48 @@
       "box": [89, -3638.7, -0.5, 6.4, 4.6, 2.3, 4.1],
       "shape": "gable",
       "wall": "#8a2f33",
-      "roof": "#5a4438",
+      "roof": "#55433c",
       "isOutbuilding": true,
       "isOld": true,
-      "parts": { "plinth": 0.1 },
-      "walls": { "g1": [["L", 0.5, 0.1, 2, 1.9, "#8a2f33"]] }
+      "parts": {
+        "plinth": 0.1,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -3.2,
+            "to": -0.9,
+            "out": 1.7,
+            "high": 2.3,
+            "low": 1.75,
+            "roof": "lean",
+            "wall": "#8a2f33",
+            "roofColour": "#5a4438"
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["O", 0.6, 0.05, 1.7, 2]],
+        "g1": [["L", 0.5, 0.1, 2, 1.9, "#a9705c"], ["X", 0.5, 1.5, 1.5, 0.6, "#cdb3a8"]]
+      }
     },
     {
-      "box": [96.5, -3632, -0.5, 2.6, 2, 2, 2.4],
-      "shape": "gable",
+      "box": [88.6, -3631.4, 1.35, 4.2, 2.6, 2.4, 2.55],
+      "shape": "flat",
       "wall": "#8a2f33",
-      "roof": "#5a4438",
+      "roof": "#cfccc2",
       "isOutbuilding": true,
       "parts": { "plinth": 0.05 },
-      "walls": { "l1": [["D", 0.5, 0.05]] }
+      "walls": { "l1": [["F", 0.62, 1.2, 1.2, 0.55]] }
     }
   ],
   "garden": {
-    "fences": [[[[80.2, -3655.9], [95.7, -3663.1], [108.7, -3668.9]], "boards", 1.1]],
+    "fences": [[[[95.6, -3662.6], [103, -3666.6], [112.3, -3669.9]], "boards", 1.1]],
     "trees": [
       ["broadleaf", 76.5, -3648.5, 9],
-      ["fruit", 98, -3645, 3.5],
+      ["fruit", 93.6, -3648.6, 2.8],
       ["broadleaf", 104, -3637, 5],
       ["broadleaf", 109, -3640, 5]
-    ]
+    ],
+    "swings": [[97, -3644.4, 0.9, "#d6b21c"]]
   }
 }

@@ -10,7 +10,7 @@
   ],
   "missing": ["Det meste av veggene er skjult av trær"],
   "basis": "photo",
-  "colours": "Hvitt med lyst platetak. Rødt uthus",
+  "colours": "Hvitt med lyst platetak. Lyst uthus med rødt tegltak",
   "address": "Grev Wedels gate 17",
   "property": "2/11",
   "buildings": [
@@ -18,7 +18,7 @@
       "box": [-76.2, -3602, 1.39, 8.6, 8.6, 3, 6.2],
       "shape": "gable",
       "wall": "white",
-      "roof": "#adaba4",
+      "roof": "#959183",
       "isOld": true,
       "parts": { "plinth": 0.5, "chimneys": [[1, 0, "brick"]] },
       "walls": {
@@ -29,14 +29,14 @@
       }
     },
     {
-      "box": [-69, -3590, 1.37, 8.8, 5.4, 2.4, 4.4],
+      "box": [-68, -3589.6, 1.37, 7, 5, 2.4, 4.3],
       "shape": "gable",
-      "wall": "#7c3a33",
-      "roof": "#7f5141",
+      "wall": "#d9d6cb",
+      "roof": "#8a5140",
       "isOutbuilding": true,
       "isOld": true,
       "parts": { "plinth": 0.1 },
-      "walls": { "l1": [["L", 0.4, 0.05, 1.8, 1.9, "#7c3a33"]] }
+      "walls": { "l1": [["O", 0.3, 0.05, 1.8, 1.9], ["D", 0.75, 0.05]] }
     }
   ],
   "garden": {

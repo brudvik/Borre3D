@@ -1,9 +1,10 @@
 {
   "id": "AASGAARDSTRAND-137",
-  "title": "Lite hus med hvit gavlpipe",
-  "facts": ["Lite hvitt hus med pipa i sørgavlen, nesten gjemt i lia på østsiden av Damgata"],
+  "title": "Lite hus med høy, hvit pipe",
+  "facts": ["Lite hvitt hus, nesten gjemt i lia på østsiden av Damgata", "Ei høy, hvit pipe sto utenpå veggen mot øst"],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002674, 002693, H-007)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115596)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115597)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
@@ -20,7 +21,7 @@
       "wall": "white",
       "roof": "#7b5042",
       "isOld": true,
-      "parts": { "plinth": 0.3, "chimneys": [[-3.7, 0, "white"]] },
+      "parts": { "plinth": 0.3, "chimneys": [[1.1, 3.35, "white"]] },
       "walls": {
         "g-1": [["F", 0.25, 1, 0.9, 1]],
         "l1": [["T", 0.3, 0.9, 1, 1.1], ["T", 0.7, 0.9, 1, 1.1]],

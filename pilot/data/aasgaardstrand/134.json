@@ -22,7 +22,7 @@
       "isOld": true,
       "parts": {
         "plinth": 0.5,
-        "chimneys": [[0.8, 0, "brick"]],
+        "chimneys": [[0.8, 0, "white"]],
         "wings": [
           {
             "from": -5.2,
@@ -43,7 +43,8 @@
     }
   ],
   "garden": {
-    "flagpoles": [[-48, -3611, 11]],
-    "trees": [["broadleaf", -46.5, -3602, 6], ["broadleaf", -60, -3611.5, 6], ["broadleaf", -51, -3590, 8]]
+    "flagpoles": [[-43.9, -3609.4, 11]],
+    "trees": [["broadleaf", -46.5, -3602, 6], ["broadleaf", -60, -3611.5, 6], ["broadleaf", -51, -3590, 8]],
+    "poles": [[-63.9, -3610.6, 8]]
   }
 }

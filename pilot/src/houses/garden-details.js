@@ -1,6 +1,6 @@
 /**
  * @file The small things in the gardens and yards of Åsgårdstrand, from the files of the houses: benches, gateposts,
- * poles, planted beds, drying frames, tents, and chalk lines on the football pitch.
+ * poles, planted beds, drying frames, tents, swings, and chalk lines on the football pitch.
  */
 import { createBuilder } from '../core/builder.js';
 import { foundationStone, whitePaint } from '../core/building-parts.js';
@@ -144,6 +144,25 @@ function pitchTent([x, y, angle, width, high]) {
 }
 
 /**
+ * Sets up a garden swing: a sofa that hangs in a frame of painted pipes, under a narrow canopy.
+ *
+ * @param {Array} swing - metres east and north, the angle, and the colour. The back is on the left of the angle
+ */
+function hangSwing([x, y, angle, colour]) {
+  const build = createBuilder(x, y, groundHeight(x, y), angle, sharedTile(x, y));
+  const cloth = paint(colour, { side: 2 });
+  for (const s of [-1, 1]) {
+    for (const lean of [-1, 1]) build.box(0.05, 1.9, 0.05, cloth, s * 0.95, -0.1, lean * 0.38, lean * 0.36);
+    build.box(0.02, 1.15, 0.02, PLAIN_WOOD, s * 0.8, 0.55, 0);
+  }
+  build.box(1.95, 0.05, 0.05, cloth, 0, 1.68, 0);
+  build.box(2, 0.03, 0.8, cloth, 0, 1.74, 0, 0.12);
+  build.box(1.6, 0.14, 0.5, cloth, 0, 0.42, 0);
+  build.box(1.6, 0.5, 0.1, cloth, 0, 0.55, -0.27, -0.2);
+  obstacles.push([x, y, angle, 1.1, 0.8]);
+}
+
+/**
  * The material of the chalk lines: white dust that the boots have worn thin in places.
  */
 function chalkMaterial() {
@@ -215,6 +234,7 @@ export function buildGardenDetails(garden) {
   garden.gateposts?.forEach(raiseGatepost);
   garden.poles?.forEach(raiseTelephonePole);
   garden.tents?.forEach(pitchTent);
+  garden.swings?.forEach(hangSwing);
   garden.chalk?.forEach(drawChalk);
   for (const [x, y, angle] of garden.washing ?? []) {
     const build = createBuilder(x, y, groundHeight(x, y), angle, sharedTile(x, y));
