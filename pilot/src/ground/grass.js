@@ -9,6 +9,7 @@ import { isMobile } from '../core/stage.js';
 import { state } from '../core/state.js';
 import { insideNear, insidePark, westTile } from '../core/terrain.js';
 import { churchCellars } from '../church/rooms/church-plan.js';
+import { PLOT_GRASS_GLSL } from '../shading/plot-ground.js';
 import { SHORE_GRASS_GLSL } from '../shading/shore-ground.js';
 import { cellarGlsl, gridArea } from './terrain-mesh.js';
 
@@ -189,6 +190,7 @@ function createGrass(isOpen) {
     vec2 uv2 = vec2(q.x - area.x, area.w - area.y - q.y) / area.zw;
     vec2 away = vec2(q.x - bare.x, q.y + bare.y);
     vec3 k = pow(texture2D(groundMap, uv2).rgb, vec3(2.2));
+    ${isOpen ? '' : PLOT_GRASS_GLSL}
     float gr = smoothstep(.006, .035, k.g - max(k.r, k.b)) * ${isOpen ? '1.' : 'step(.55,texture2D(contactMap,uv2).r)'};
     vec3 road = texture2D(roadMask, uv2).rgb;
     // none on a road, but some between the wheel tracks, where the ground picture is green
@@ -199,6 +201,7 @@ function createGrass(isOpen) {
     float st = gr * (1. - smoothstep(S0 * .34, S0 * .5, d)) * mix(.5, 1.25, seed.z), v = seed.w * 6.283;
     // long and short patches, and long grass along the walls where the scythe does not reach
     st *= mix(.62, 1.45, smoothstep(.3, .8, texture2D(noiseMap, q * .021).r));
+    ${isOpen ? '' : 'st *= mown;'}
     // lawns and the football pitch are mown: there the blue channel is .2
     ${isOpen ? 'st *= 1. - .62 * smoothstep(.13, .17, road.b) * (1. - smoothstep(.23, .27, road.b));' : ''}
     // rough places and the sides of old roads are not mown at all: there it is .5. In the village that is setts

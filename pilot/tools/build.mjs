@@ -32,6 +32,7 @@ const DATA_FILES = [
   'town-hall',
   'east',
   'verges',
+  'plots',
 ];
 
 /** Houses with one file for each, so that people who work on different houses never collide. */

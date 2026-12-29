@@ -4,10 +4,11 @@
 import { SCENE } from '../core/helpers.js';
 import { canvasTexture } from '../core/materials.js';
 import { NEAR_DEPTH, NEAR_WIDTH, NEAR_X, NEAR_Y } from '../core/terrain.js';
+import { bakePlots } from './plots.js';
 import { sharedUniforms } from '../shading/uniforms.js';
 
 /**
- * Draws the contact shadows into one texture for the ground.
+ * Draws the contact shadows into one texture for the ground, together with the gardens and fields.
  */
 export function bakeContactShadows() {
   const a = canvasTexture(NEAR_WIDTH * 2, NEAR_DEPTH * 2, (q, w, h) => {
@@ -43,6 +44,6 @@ export function bakeContactShadows() {
         q.fill();
       }
   });
-  a.encoding = THREE.LinearEncoding;
-  sharedUniforms.contactMap.value = a;
+  sharedUniforms.contactMap.value = bakePlots(a.image);
+  a.dispose();
 }

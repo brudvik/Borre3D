@@ -104,6 +104,12 @@ the hedges, the greenhouses and the stacks of planks at the farms in the south, 
 outlines and single `bushes`. It is made by the step `verges` from `pipeline/config/verges.json`, together with
 `road-mask-park.jpg`, where the blue channel is .5 in high grass. The plants are placed when the page starts.
 
+`plots.json` tells people's gardens from the fields around Kirkebakken. It is edited by hand, and read when the page
+starts. `lawns` are outlines with mown grass; what is outside them is meadow. `beds` are dug kitchen gardens, `[outline,
+angle of the rows]`, and `fields` are sown, `[outline, angle, how far the crop has come 0..1]`. `yards` are outlines of
+gravel, and `paths` are `[line, width]`; both are added to the road mask. `hedges` and `fences` are as in the files of
+the houses, and `bushRows` are `[line, metres between the bushes, height]`.
+
 The ground at Åsgårdstrand is made from `pipeline/config/aasgaardstrand.json`: besides the roads and the `streets` it
 has polygons that were sea in 1960 (`seaIn1960`), polygons where no trees are planted (`treeless`), `rocks` that are
 raised from the sea, and `ponds` that are dug. `scrub` has outlines of overgrown slopes, with the metres between the

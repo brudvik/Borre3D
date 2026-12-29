@@ -15,6 +15,15 @@ What the ground of the village is made from, besides what is in [SOURCES.md](SOU
 - How worn each piece of road is, with patches, cracks, holes, loose gravel and wheel tracks, is imagined. That the paths
   in the wood of Borreparken were trodden earth is assumed.
 
+## Gardens and fields around Kirkebakken
+
+- Hedges, fences, kitchen gardens, paths and yards are read off the photo of 18 May 1964 (`data/plots.json`). Striped or
+  light, sharp-edged plots are taken to be dug ground, and thin, straight lines to be fences. Fences and hedges were moved
+  up to 3 m where the roads of the model are wider than those in the photo, and have gaps at the drives.
+- The white wall, the yellow fence and the blue fence in Anker Knutsens vei are in Widerøe 136524 of 14 July 1964. The
+  same photo shows cows north of the railway, corn between Raveien and the lane in the east, and a field of rapeseed
+  behind it, which is taken to be bare soil in May. The other kinds of fence, and what grew in the beds, are assumed.
+
 ## Fields between the church and Steinbrygga
 
 - Which fields were bare, sown or green follows the photo of 18 May 1964. Light, even ground is taken to be newly worked

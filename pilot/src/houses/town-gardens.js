@@ -1,6 +1,6 @@
 /**
- * @file The gardens of Åsgårdstrand, from the files of the houses: fences, walls, hedges, trees, flagpoles, football
- * goals, petrol pumps and parked cars.
+ * @file The gardens of Åsgårdstrand, from the files of the houses, and those around Kirkebakken: fences, walls,
+ * hedges, trees, flagpoles, football goals, petrol pumps and parked cars.
  */
 import { createBuilder } from '../core/builder.js';
 import { foundationStone, whitePaint } from '../core/building-parts.js';
@@ -10,6 +10,7 @@ import { obstacles, walkAlong } from '../core/meshes.js';
 import { groundHeight } from '../core/terrain.js';
 import { standCars } from '../outdoors/cars.js';
 import { layDryWall } from '../outdoors/dry-wall.js';
+import { createRandom } from '../core/random.js';
 import { STONE } from '../shading/masonry.js';
 import { buildHedges, createHedgeMaterial } from '../vegetation/hedges.js';
 import { buildBellFrame } from './belfries.js';
@@ -40,6 +41,16 @@ const DARK_BOARDS = paint('#3d3533', { kind: 1 });
 for (const { garden } of TOWN) {
   SCENE.westTrees.push(...(garden?.trees ?? []));
   SCENE.bushes.push(...(garden?.bushes ?? []));
+}
+
+// berry bushes and other bushes in rows around Kirkebakken
+for (const [i, [line, step, high]] of DATA.plots.bushRows.entries()) {
+  const random = createRandom(6400 + i);
+  walkAlong(
+    line,
+    (x, y) => SCENE.bushes.push(['bush', x + (random() - 0.5) * 0.3, y, high * (0.75 + random() * 0.5)]),
+    step,
+  );
 }
 
 /**
@@ -152,7 +163,8 @@ function setUpPump([x, y, angle]) {
  * Builds everything in the gardens but the trees.
  */
 export function buildTownGardens() {
-  const hedges = [];
+  const hedges = [...DATA.plots.hedges];
+  DATA.plots.fences.forEach(buildTownFence);
   for (const { garden = {} } of TOWN) {
     garden.fences?.forEach(buildTownFence);
     garden.flagpoles?.forEach(raiseFlagpole);

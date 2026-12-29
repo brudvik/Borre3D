@@ -3,6 +3,7 @@
  */
 import { addMesh, buildGeometry } from '../core/meshes.js';
 import { patchMaterial } from '../shading/patch-material.js';
+import { FIND_PLOT_GLSL, PLOT_GLSL, PLOT_HEAD_GLSL } from '../shading/plot-ground.js';
 import { FIND_YARD_GLSL, ROAD_HEAD_GLSL, YARD_GLSL, roadGlsl } from '../shading/road-surface.js';
 import { shoreGlsl } from '../shading/shore-ground.js';
 
@@ -106,6 +107,7 @@ export function buildTerrain(
     return vec3(smoothstep(.04, .24, d + (h.x - .5) * .05), h);
   }
   ${isOuter ? '' : ROAD_HEAD_GLSL}
+  ${isVillage ? PLOT_HEAD_GLSL : ''}
 `,
       mapCode: `
   ${cellars.map((cellar) => `if ${cellarGlsl(cellar, 'vWorld.xz')} discard;`).join('\n')}
@@ -117,6 +119,7 @@ export function buildTerrain(
       a2 = texture2D(noiseMap, vWorld.xz * .045).r, a3 = texture2D(noiseMap, vWorld.xz * .31).g,
       a4 = texture2D(noiseMap, vWorld.xz * .012).r;
     ${hasYards ? FIND_YARD_GLSL : ''}
+    ${isVillage ? FIND_PLOT_GLSL : ''}
     greenness = smoothstep(.004, .04, k0.g - max(k0.r, k0.b))${hasYards ? ' * (1. - yard)' : ''};
     diffuseColor.rgb *= 1. + ((a1 - .5) * mix(.5, .7, 1. - greenness) + (a3 - .5) * .35)
       * (1. - smoothstep(5., 90., kd)) + (a2 - .5) * .22;
@@ -136,6 +139,7 @@ export function buildTerrain(
       turfNormal = vec3(turf.g - .5, 0., turf.b - .5) * 1.5 * greenness;
       // seen from afar, the grass hides its own shadows: darker where it is long
       float longGrass = smoothstep(.35, .75, texture2D(noiseMap, vWorld.xz * .021).r);
+      ${isVillage ? 'longGrass *= 1. - lawn;' : ''}
       diffuseColor.rgb *= mix(1., mix(.92, .70, longGrass), greenness);
       diffuseColor.rgb *= mix(vec3(1.), vec3(.98, .94, .78), greenness);
       // clover and dandelions, one in each little square where they grow
@@ -151,6 +155,7 @@ export function buildTerrain(
       }
     }
     ${hasYards ? YARD_GLSL : ''}
+    ${isVillage ? PLOT_GLSL : ''}
     ${shoreGlsl(!isOuter)}
     ${
       isOuter

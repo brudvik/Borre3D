@@ -11,6 +11,7 @@ import { LEVEL_CROSSINGS } from '../railway/crossings.js';
 import { SETTS_TILE, readRoadMasks } from '../sound/ground-surface.js';
 import { grassGround, layGrass } from './grass.js';
 import { GROUND_LAYERS } from './ground-layers.js';
+import { layGardenPaths } from './plots.js';
 import { buildTerrain, gridArea } from './terrain-mesh.js';
 import { digBelowRoads, digTrackBeds } from './track-bed.js';
 
@@ -40,7 +41,8 @@ export async function loadGround() {
   for (const { picture } of WEST) names.push(`ground-${picture}`, `road-mask-${picture}`);
   await Promise.all(
     names.map(async (name) => {
-      const image = await loadImage(DATA.images[name]);
+      const loaded = await loadImage(DATA.images[name]);
+      const image = name == 'road-mask-near' ? layGardenPaths(loaded) : loaded;
       const texture = imageTexture(image);
       if (name.startsWith('road-mask')) texture.encoding = THREE.LinearEncoding;
       pictures[name] = { image, texture };
