@@ -1,6 +1,6 @@
 {
   "id": "AASGAARDSTRAND-243",
-  "title": "Hvitt hus med rosa tak øverst i Flarenveien",
+  "title": "Hvitt hus med oransje tak øverst i Flarenveien",
   "facts": ["Hvitt hus med lyserødt tegltak og et eldre, lavere hus tett bak"],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002671, 002696, 002670)",
@@ -10,7 +10,7 @@
   ],
   "missing": ["Veggene mot vest og nord"],
   "basis": "photo",
-  "colours": "Hvitt med lyserødt og rødt tegltak",
+  "colours": "Hvitt med oransjerødt tegltak",
   "address": "Flarenveien 16",
   "property": "119/97",
   "buildings": [
@@ -18,9 +18,9 @@
       "box": [215.6, -4057, -1.57, 13.2, 8, 3, 5.8],
       "shape": "gable",
       "wall": "white",
-      "roof": "#966960",
+      "roof": "#b06450",
       "isOld": true,
-      "parts": { "plinth": 0.9, "plinthColour": "#a39e95", "chimneys": [[0, 0, "brick"]] },
+      "parts": { "plinth": 0.9, "plinthColour": "#bdb8ac", "chimneys": [[0, 0, "brick"]] },
       "walls": {
         "l-1": [
           ["T", 0.14, 1.1, 1, 1.4],
@@ -46,10 +46,13 @@
   ],
   "garden": {
     "trees": [
-      ["fruit", 227, -4055, 4.5],
-      ["fruit", 225, -4050, 4],
+      ["fruit", 226.5, -4062, 3.6],
+      ["broadleaf", 227.5, -4049, 4.6],
+      ["broadleaf", 230, -4046, 5],
       ["broadleaf", 208, -4071, 6],
       ["broadleaf", 201, -4068, 6]
-    ]
+    ],
+    "clear": [[[214, -4069], [227, -4069], [229, -4060], [228, -4047], [221, -4046]]],
+    "bushes": [["bush", 230, -4056, 1.4], ["bush", 229, -4065, 1.6]]
   }
 }
