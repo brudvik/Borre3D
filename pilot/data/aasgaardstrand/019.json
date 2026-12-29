@@ -15,7 +15,7 @@
       "box": [393, -3807.3, -1.25, 7.4, 6.4, 2.3, 4.8],
       "shape": "gable",
       "wall": "white",
-      "roof": "#4f4c4a",
+      "roof": "#463733",
       "isOld": true,
       "base": 16.2,
       "parts": { "plinth": 0.2, "chimneys": [[0, 0.2, "brick"]] },
@@ -27,11 +27,11 @@
     {
       "box": [385, -3810.3, 0.32, 9.4, 7, 2.3, 4.6],
       "shape": "gable",
-      "wall": "white",
+      "wall": "#8f7568",
       "roof": "#6a4636",
       "isOld": true,
       "base": 16.4,
-      "parts": { "plinth": 0.2, "chimneys": [[0, 0.2, "brick"]] }
+      "parts": { "plinth": 0.2, "chimneys": [[0, 0.2, "brick"]], "gableColour": "#dad5c9" }
     }
   ]
 }

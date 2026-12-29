@@ -1,10 +1,13 @@
 {
   "id": "AASGAARDSTRAND-015",
   "title": "Hus med lyst tak ved parkeringsplassen",
-  "facts": ["Lavt hus med lyst platetak og garasjeport, med en stor bjørk mot Smalgangen"],
+  "facts": [
+    "Lavt hus med lyst platetak og garasjeport. Foran det lille uthuset er det en lav, hvit mur mot Smalgangen",
+    "I 1960 sto det en stor bjørk her. I 1963 var den borte"
+  ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002628, 002655)",
-    "Fargefoto fra fly av Widerøe 20. juli 1963 (115473)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115461, 115471, 115472, 115473)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
   ],
@@ -19,13 +22,24 @@
       "wall": "white",
       "roof": "#8c8b86",
       "base": 16.5,
-      "parts": { "plinth": 0.3 },
+      "parts": { "plinth": 0.3, "chimneys": [[-3.2, -1, "white"]] },
       "walls": {
         "g1": [["T", 0.3, 1.1, 1.1, 1.1], ["O", 0.75, 0.05, 2.1, 2]],
-        "l-1": [["T", 0.3, 1.1, 1.1, 1.1], ["T", 0.7, 1.1, 1.1, 1.1]],
+        "l-1": [["T", 0.2, 1.1, 1.1, 1.1], ["T", 0.32, 1.1, 1.1, 1.1]],
         "l1": [["D", 0.5, 0.3]]
       }
+    },
+    {
+      "box": [378.9, -3781.7, 0.62, 5.6, 5.6, 2.4, 4.1],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#57342c",
+      "isOutbuilding": true,
+      "isOld": true,
+      "base": 17,
+      "parts": { "plinth": 0.1 },
+      "walls": { "l1": [["D", 0.75, 0.1, 1.2, 1.9, "#b9c6be"]], "g1": [], "l-1": [], "g-1": [] }
     }
   ],
-  "garden": { "trees": [["birch", 388.3, -3788, 8.5]] }
+  "garden": { "trees": [], "fences": [[[[386, -3787.2], [384.6, -3784.9], [379.4, -3776.9]], "masonry", 0.9]] }
 }

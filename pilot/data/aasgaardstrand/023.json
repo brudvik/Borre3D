@@ -1,10 +1,13 @@
 {
   "id": "AASGAARDSTRAND-023",
   "title": "Stort hvitt hus ved Rådstugata",
-  "facts": ["Bredt hvitt hus med tre høye vinduer i gavlen mot Smalgangen"],
+  "facts": [
+    "Bredt hvitt hus med tre høye vinduer i gavlen mot Smalgangen",
+    "På sørsiden, mot parkeringsplassen, er det en inngang med søyler og store ruter under eget tegltak"
+  ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002628, 002655)",
-    "Fargefoto fra fly av Widerøe 20. juli 1963 (115473)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115461, 115471, 115472, 115473)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
   ],
@@ -20,37 +23,38 @@
       "roof": "#58362e",
       "isOld": true,
       "base": 18.8,
-      "parts": {
-        "plinth": 0.4,
-        "chimneys": [[0.5, 2, "brick"], [4.5, 2, "brick"]],
-        "annexes": [
-          {
-            "face": "l",
-            "from": -7.8,
-            "to": -4.3,
-            "out": 1.6,
-            "high": 3,
-            "low": 2.6,
-            "features": [["G", 0.5, 1, 2.6, 1.3]]
-          }
-        ]
-      },
+      "parts": { "plinth": 0.4, "chimneys": [[0.5, 2, "dark"], [4.5, 2, "dark"]], "annexes": [] },
       "walls": {
         "g1": [
-          ["T", 0.25, 0.8, 1, 1.85],
-          ["T", 0.55, 0.8, 1, 1.85],
-          ["T", 0.8, 0.8, 1, 1.85],
+          ["T", 0.33, 0.9, 1.1, 1.6],
+          ["T", 0.62, 0.9, 1.1, 1.6],
+          ["T", 0.86, 0.9, 1.1, 1.6],
           ["G", 0.52, 4.2, 1.25, 1.35],
           ["k", 0.33, 4.3, 0.45, 0.65],
           ["k", 0.69, 4.3, 0.45, 0.65]
         ],
-        "l1": [["T", 0.42, 0.9, 1.1, 1.5], ["T", 0.6, 0.9, 1.1, 1.5], ["T", 0.85, 0.9, 1.1, 1.5], ["D", 0.72, 0.35]],
+        "l1": [["t", 0.72, 1.2, 0.6, 1.3]],
         "l-1": [
           ["T", 0.15, 0.9, 1.1, 1.5],
           ["T", 0.35, 0.9, 1.1, 1.5],
           ["T", 0.65, 0.9, 1.1, 1.5],
           ["T", 0.85, 0.9, 1.1, 1.5]
         ]
+      }
+    },
+    {
+      "box": [362.6, -3779.5, 0, 6, 3.2, 2.7, 3.8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#5f3b33",
+      "isOld": true,
+      "base": 18.8,
+      "parts": { "plinth": 0.3, "chimneys": [] },
+      "walls": {
+        "g1": [["T", 0.3, 0.8, 1.1, 1.6], ["T", 0.68, 0.8, 1.1, 1.6]],
+        "l1": [["D", 0.35, 0.1, 1, 2.1], ["T", 0.65, 0.7, 0.8, 1.7], ["T", 0.88, 0.7, 0.8, 1.7]],
+        "l-1": [],
+        "g-1": []
       }
     }
   ],
@@ -69,6 +73,7 @@
       ["fruit", 351, -3752, 4.5],
       ["fruit", 358, -3747, 4],
       ["fruit", 360, -3755, 4]
-    ]
+    ],
+    "poles": [[379.6, -3775.6, 8]]
   }
 }
