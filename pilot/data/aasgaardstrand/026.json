@@ -1,0 +1,29 @@
+{
+  "id": "AASGAARDSTRAND-026",
+  "title": "Hvitt langhus med rosa tak",
+  "facts": ["Hvitt hus med lyserødt tak ved krysset øverst i Rådstugata"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002668, 002656)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115458, 115471)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot nord og vest"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [280.6, -3774.4, 1.53, 12.2, 8.6, 3.2, 6.3],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#c08a7c",
+      "base": 24.5,
+      "parts": { "plinth": 0.4, "chimneys": [[1.5, -0.3, "brick"]] },
+      "walls": {
+        "l1": [["G", 0.13, 1.4, 1.9, 1.1], ["L", 0.42, 0.4, 1.5, 2, "#c99a3c"], ["T", 0.7, 1.3, 1.2, 1.1]],
+        "l-1": [["T", 0.2, 1.3, 1.2, 1.1], ["T", 0.5, 1.3, 1.2, 1.1], ["T", 0.8, 1.3, 1.2, 1.1]],
+        "g1": [["T", 0.3, 1.3, 1.1, 1.1], ["T", 0.7, 1.3, 1.1, 1.1], ["T", 0.5, 3.9, 1, 1]]
+      }
+    }
+  ],
+  "garden": { "trees": [["broadleaf", 288.5, -3768.5, 5]] }
+}
