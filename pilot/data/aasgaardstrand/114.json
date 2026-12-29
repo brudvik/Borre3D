@@ -1,0 +1,50 @@
+{
+  "id": "AASGAARDSTRAND-114",
+  "title": "Langt rødt hus og hvit stue",
+  "facts": ["Lavt, rødt trehus med hvite vinduer, og en liten hvit stue ved siden av, inne i kvartalet mellom gatene"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002667, 002627)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115455, 115595)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Adressen", "Veggene mot vest"],
+  "basis": "photo",
+  "colours": "Rødt og hvitt med tegltak",
+  "buildings": [
+    {
+      "box": [282.7, -3608.6, -1.51, 11.8, 5.7, 2.6, 4.9],
+      "shape": "gable",
+      "wall": "#7c2a33",
+      "roof": "#a36c5b",
+      "isOld": true,
+      "base": 29.1,
+      "parts": { "plinth": 0.3, "trim": "white", "chimneys": [[0.8, 0, "brick"]] },
+      "walls": {
+        "l-1": [
+          ["D", 0.12, 0.2],
+          ["G", 0.3, 0.9, 1.7, 1.3],
+          ["X", 0.5, 0.2, 1, 1.9, "#e6e1d5"],
+          ["T", 0.75, 1, 1, 1.2]
+        ],
+        "g-1": [["T", 0.5, 1, 1, 1.2]],
+        "g1": [["T", 0.5, 1, 1, 1.2]],
+        "l1": [["T", 0.2, 1, 1, 1.1], ["T", 0.5, 1, 1, 1.1], ["T", 0.8, 1, 1, 1.1]]
+      }
+    },
+    {
+      "box": [284.9, -3599.3, 0.08, 6, 5.3, 2.4, 4.7],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#a36c5b",
+      "isOld": true,
+      "base": 29,
+      "parts": { "plinth": 0.3 },
+      "walls": { "g1": [["T", 0.5, 0.9, 1.1, 1.4]], "l1": [["D", 0.5, 0.2]], "l-1": [["T", 0.5, 1, 1, 1.2]] }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[289.3, -3594, 11]],
+    "trees": [["broadleaf", 289, -3613.5, 6], ["broadleaf", 275.5, -3599, 6]]
+  }
+}
