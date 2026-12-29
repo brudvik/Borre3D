@@ -2,12 +2,12 @@
   "id": "AASGAARDSTRAND-024",
   "title": "Hvitt hus med to gavler mot gården",
   "facts": [
-    "Langt hvitt hus med kvister. På den andre siden av gården lå tre gamle uthus",
-    "Det fremste uthuset, som var mørkt og gammelt, var revet i 1963. Bak det sto det med rødt tak igjen, og det hadde fått gule bord"
+    "Langt hvitt hus med to kvister og to like, åpne innganger mot tunet. På den andre siden av tunet lå tre gamle uthus",
+    "To av uthusene var mørke og gamle, og var revet i 1963. Det med rødt tak sto igjen og hadde fått gule bord"
   ],
   "sources": [
-    "Fargefoto fra fly av Widerøe 19. juli 1960 (002628, 002668, 002656). Uthusene er målt i to av dem",
-    "Fargefoto fra fly av Widerøe 20. juli 1963 (115471, 115473)",
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002628, 002655, 002668)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115459B, 115461, 115471, 115472)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
   ],
@@ -17,52 +17,84 @@
   "property": "113/11",
   "buildings": [
     {
-      "box": [343.9, -3771.4, -0.01, 19.4, 10.2, 3.5, 6.7],
+      "box": [340.9, -3769.8, 0.05, 16.2, 9.4, 3.5, 6.7],
       "shape": "gable",
       "wall": "white",
       "roof": "#58352e",
       "isOld": true,
       "base": 20.2,
       "parts": {
-        "plinth": 0.4,
-        "chimneys": [[-4, 0.3, "brick"], [4, 0.3, "brick"]],
-        "wings": [
+        "plinth": 0.5,
+        "chimneys": [[-5.7, 0, "brick"]],
+        "dormers": [
           {
-            "from": -8.5,
-            "to": -4.5,
-            "out": 0.02,
-            "eave": 5,
+            "at": -4.6,
+            "width": 2.8,
+            "sill": 4.1,
+            "eave": 5.4,
             "ridge": 6.6,
-            "features": [["T", 0.5, 4.1, 1, 1.2]]
+            "shape": "gable",
+            "features": [["T", 0.5, 4.25, 1.1, 1.1]]
           },
-          { "from": 5, "to": 9, "out": 0.02, "eave": 5, "ridge": 6.6, "features": [["T", 0.5, 4.1, 1, 1.2]] },
           {
-            "from": -5.5,
-            "to": 5.5,
-            "out": 0.02,
-            "eave": 5,
-            "ridge": 6.5,
-            "shape": "hip",
+            "at": 5.9,
+            "width": 2.8,
+            "sill": 4.1,
+            "eave": 5.4,
+            "ridge": 6.6,
+            "shape": "gable",
+            "features": [["T", 0.5, 4.25, 1.1, 1.1]]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -5.6,
+            "to": -3,
+            "out": 2.5,
+            "high": 3.3,
+            "low": 2.6,
+            "roof": "gable",
+            "open": "posts",
+            "floor": 0.5
+          },
+          {
+            "face": "l",
+            "from": 3.3,
+            "to": 6.1,
+            "out": 2.5,
+            "high": 3.3,
+            "low": 2.6,
+            "roof": "gable",
+            "open": "posts",
+            "floor": 0.5
+          },
+          {
+            "face": "l",
             "back": true,
-            "features": [["T", 0.2, 4, 1, 1.1], ["T", 0.5, 4, 1, 1.1], ["T", 0.8, 4, 1, 1.1]]
+            "from": -6.4,
+            "to": 1.2,
+            "out": 1.9,
+            "high": 3.7,
+            "low": 2.8,
+            "roof": "lean",
+            "roofColour": "#8d98a0",
+            "sheet": true,
+            "features": [["T", 0.3, 1.1, 0.9, 1.1], ["T", 0.7, 1.1, 0.9, 1.1]]
           }
         ]
       },
       "walls": {
         "l1": [
-          ["T", 0.12, 1.2, 1, 1.3],
-          ["T", 0.35, 1.2, 1, 1.3],
-          ["T", 0.62, 1.2, 1, 1.3],
-          ["T", 0.87, 1.2, 1, 1.3],
-          ["D", 0.5, 0.4]
+          ["D", 0.23, 0.5],
+          ["D", 0.79, 0.5],
+          ["T", 0.08, 1.2, 1, 1.3],
+          ["T", 0.4, 1.2, 1, 1.3],
+          ["T", 0.53, 1.2, 1, 1.3],
+          ["T", 0.65, 1.2, 1, 1.3],
+          ["T", 0.94, 1.2, 0.9, 1.3]
         ],
-        "l-1": [
-          ["T", 0.12, 1.2, 1, 1.3],
-          ["T", 0.3, 1.2, 1, 1.3],
-          ["T", 0.7, 1.2, 1, 1.3],
-          ["T", 0.88, 1.2, 1, 1.3],
-          ["D", 0.5, 0.4]
-        ],
+        "l-1": [["T", 0.85, 1.2, 1, 1.3], ["T", 0.95, 1.2, 0.9, 1.3]],
         "g1": [["T", 0.3, 1.2, 1, 1.3], ["T", 0.7, 1.2, 1, 1.3], ["T", 0.5, 4.1, 1.6, 0.9]]
       }
     },
@@ -85,10 +117,11 @@
       "isOutbuilding": true,
       "isOld": true,
       "base": 20.3,
-      "parts": { "boarded": true }
+      "parts": { "boarded": true },
+      "to": "1963-07-20"
     },
     {
-      "box": [335.2, -3785.4, 1.5708, 6.4, 4.5, 2.4, 3.9],
+      "box": [334.4, -3787.9, 1.5708, 6.4, 4.5, 2.4, 3.9],
       "shape": "gable",
       "wall": "#9a7440",
       "roof": "#56362d",
