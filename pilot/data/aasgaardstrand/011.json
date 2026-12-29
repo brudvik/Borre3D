@@ -1,0 +1,61 @@
+{
+  "id": "AASGAARDSTRAND-011",
+  "title": "Langt hvitt hus mot fjorden",
+  "facts": ["Hvitt langhus med mørkt tegltak og store trær foran mot fjorden"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002628, 002629)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115473)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Midten av fasaden mot sjøen, som er skjult av trær"],
+  "basis": "photo",
+  "address": "Bakkegata 13",
+  "property": "112/21",
+  "buildings": [
+    {
+      "box": [488, -3841, -1.32, 17.9, 9, 4.8, 8.6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#5d4d4b",
+      "isOld": true,
+      "base": 4.6,
+      "parts": { "plinth": 1.2, "chimneys": [[-2.6, 0.2, "brick"], [4.6, 0.2, "brick"]] },
+      "walls": {
+        "l-1": [
+          ["T", 0.08, 1.6, 1, 1.55],
+          ["T", 0.225, 1.6, 1, 1.55],
+          ["T", 0.36, 1.6, 1, 1.55],
+          ["T", 0.5, 1.6, 1, 1.55],
+          ["T", 0.64, 1.6, 1, 1.55],
+          ["T", 0.78, 1.6, 1, 1.55],
+          ["T", 0.92, 1.6, 1, 1.55]
+        ],
+        "l1": [
+          ["T", 0.1, 1.6, 1, 1.5],
+          ["T", 0.25, 1.6, 1, 1.5],
+          ["T", 0.75, 1.6, 1, 1.5],
+          ["T", 0.9, 1.6, 1, 1.5],
+          ["D", 0.5, 1.1]
+        ],
+        "g1": [
+          ["T", 0.28, 1.7, 1, 1.5],
+          ["T", 0.72, 1.7, 1, 1.5],
+          ["T", 0.55, 4.8, 1, 1.35],
+          ["k", 0.24, 5, 0.5, 0.7]
+        ],
+        "g-1": [["T", 0.28, 1.7, 1, 1.5], ["T", 0.72, 1.7, 1, 1.5], ["T", 0.5, 4.8, 1, 1.35]]
+      }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[474.5, -3862, 12]],
+    "trees": [
+      ["broadleaf", 500, -3842, 8.5],
+      ["broadleaf", 503, -3851, 9.5],
+      ["broadleaf", 495.5, -3830, 8],
+      ["broadleaf", 497, -3860, 8],
+      ["broadleaf", 489, -3857, 7]
+    ]
+  }
+}
