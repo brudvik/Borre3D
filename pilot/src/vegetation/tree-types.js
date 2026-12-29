@@ -7,8 +7,8 @@ export const TREE_TYPES = {
   lightBroadleaf: {
     seed: 3,
     leafColours: ['#5e7a3a', '#6e8b46', '#7f9a53', '#4f6a32'],
-    leafCount: 9,
-    leafRadius: 11,
+    leafCount: 15,
+    leafRadius: 8,
     leafFlatness: 0.62,
     crownWidth: 1.02,
     barkColour: '#5d5243',
@@ -23,8 +23,8 @@ export const TREE_TYPES = {
   broadleaf: {
     seed: 3,
     leafColours: ['#435f38', '#506f40', '#5f7f49', '#38512f'],
-    leafCount: 9,
-    leafRadius: 10,
+    leafCount: 15,
+    leafRadius: 7.5,
     leafFlatness: 0.6,
     crownWidth: 0.82,
     barkColour: '#5b5146',
@@ -39,8 +39,8 @@ export const TREE_TYPES = {
   birch: {
     seed: 5,
     leafColours: ['#48683c', '#557747', '#668753', '#3b5733'],
-    leafCount: 13,
-    leafRadius: 7.5,
+    leafCount: 18,
+    leafRadius: 5.5,
     leafFlatness: 0.65,
     crownWidth: 0.56,
     barkColour: '#dcdad2',
@@ -81,8 +81,8 @@ export const TREE_TYPES = {
   copperBeech: {
     seed: 4,
     leafColours: ['#52303c', '#653b47', '#7a4a55', '#402531'],
-    leafCount: 9,
-    leafRadius: 10,
+    leafCount: 15,
+    leafRadius: 7.5,
     leafFlatness: 0.62,
     crownWidth: 0.86,
     barkColour: '#544840',
@@ -110,12 +110,97 @@ export const TREE_TYPES = {
     clusterSize: 0.2,
     clearStem: 0.2,
   },
+  linden: {
+    seed: 7,
+    leafColours: ['#55723a', '#638246', '#74934f', '#465f31'],
+    leafCount: 17,
+    leafRadius: 7,
+    leafFlatness: 0.78,
+    crownWidth: 0.68,
+    barkColour: '#5a5048',
+    levels: 3,
+    children: 3,
+    spread: 0.7,
+    lift: 0.13,
+    crookedness: 0.12,
+    clusterSize: 0.15,
+    clearStem: 0.16,
+    isVariety: 1,
+  },
+  ash: {
+    seed: 9,
+    leafColours: ['#4f7038', '#5d8043', '#6f9150', '#41602f'],
+    leafCount: 15,
+    leafRadius: 7.5,
+    leafFlatness: 0.36,
+    crownWidth: 0.7,
+    barkColour: '#777061',
+    levels: 3,
+    children: 2,
+    spread: 0.78,
+    lift: 0.2,
+    crookedness: 0.13,
+    clusterSize: 0.19,
+    clearStem: 0.3,
+    isVariety: 1,
+  },
+  oak: {
+    seed: 11,
+    leafColours: ['#4c5c31', '#5a6c3b', '#6b7d47', '#3d4b28'],
+    leafCount: 14,
+    leafRadius: 7.5,
+    leafFlatness: 0.55,
+    crownWidth: 1.02,
+    barkColour: '#4f463b',
+    levels: 3,
+    children: 3,
+    spread: 1.05,
+    lift: 0.02,
+    crookedness: 0.3,
+    clusterSize: 0.145,
+    clearStem: 0.18,
+    isVariety: 1,
+  },
+  rowan: {
+    seed: 13,
+    leafColours: ['#5d7b45', '#6b8a50', '#7f9c60', '#4c6838'],
+    leafCount: 17,
+    leafRadius: 6.5,
+    leafFlatness: 0.36,
+    crownWidth: 0.74,
+    barkColour: '#6f685c',
+    levels: 2,
+    children: 4,
+    spread: 0.72,
+    lift: 0.16,
+    crookedness: 0.16,
+    clusterSize: 0.23,
+    clearStem: 0.2,
+    isVariety: 1,
+  },
+  apple: {
+    seed: 15,
+    leafColours: ['#56703a', '#648046', '#789457', '#465e30'],
+    leafCount: 14,
+    leafRadius: 7,
+    leafFlatness: 0.58,
+    crownWidth: 1.08,
+    barkColour: '#5f564b',
+    levels: 2,
+    children: 4,
+    spread: 1.1,
+    lift: 0.04,
+    crookedness: 0.27,
+    clusterSize: 0.21,
+    clearStem: 0.2,
+    isVariety: 1,
+  },
 
   bush: {
     seed: 4,
     leafColours: ['#435e37', '#51703f', '#627f49', '#374f2f'],
-    leafCount: 9,
-    leafRadius: 11,
+    leafCount: 15,
+    leafRadius: 8,
     leafFlatness: 0.6,
     crownWidth: 1.25,
     barkColour: '#4d463b',
@@ -142,3 +227,34 @@ export const TREE_TYPES = {
     simple: 1,
   },
 };
+
+/** Kinds of broadleaved trees, and the share up to each. Low trees are of other kinds than high ones. */
+const VARIETIES = {
+  low: [
+    [0.34, 'rowan'],
+    [0.56, 'linden'],
+    [1, 'broadleaf'],
+  ],
+  high: [
+    [0.22, 'ash'],
+    [0.44, 'linden'],
+    [0.56, 'oak'],
+    [1, 'broadleaf'],
+  ],
+};
+
+/** Metres that part low trees from high ones. */
+const LOW_TREE = 6.5;
+
+/**
+ * The kind of a tree. The photos only tell broadleaves from conifers, so the kind of a broadleaf is assumed.
+ *
+ * @param {Array} tree - species in the data, metres east and north, and height
+ * @returns {string} a key in TREE_TYPES
+ */
+export function treeVariety([kind, x, y, height]) {
+  if (kind == 'fruit') return 'apple';
+  if (kind != 'broadleaf') return kind;
+  const chance = Math.abs(Math.sin(x * 12.9898 + y * 78.233) * 43758.5453) % 1;
+  return VARIETIES[height < LOW_TREE ? 'low' : 'high'].find(([share]) => chance < share)[1];
+}

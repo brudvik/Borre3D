@@ -2,11 +2,26 @@
  * @file The forest in the park, around the lake and on the way to Skoppum. Only the nearest trees get their full shape.
  */
 import { SCENE, TAU } from '../core/helpers.js';
-import { paint } from '../core/materials.js';
+import { linearColour, paint } from '../core/materials.js';
 import { obstacles } from '../core/meshes.js';
 import { isMobile, scene } from '../core/stage.js';
 import { groundHeight, sampleGrid } from '../core/terrain.js';
+import { TREE_TYPES, treeVariety } from '../vegetation/tree-types.js';
+import { DISTANT_STEM } from '../vegetation/trees.js';
 import { parkDummy, parkTint } from './park-helpers.js';
+
+/** The leaves of a kind of tree, in linear light. */
+const leafTone = ({ leafColours }) => linearColour(leafColours[1]);
+
+/** How a simple tree differs from the simple spruce or broadleaf that it is drawn as: the colour and the width. */
+const SIMPLE_LOOKS = Object.fromEntries(
+  Object.entries(TREE_TYPES).map(([name, type]) => {
+    const drawnAs = TREE_TYPES[name == 'spruce' || name == 'conifer' ? 'spruce' : 'broadleaf'];
+    const [own, model] = [leafTone(type), leafTone(drawnAs)];
+    const tone = new THREE.Color(own.r / model.r, own.g / model.g, own.b / model.b);
+    return [name, { tone, wide: type.crownWidth / drawnAs.crownWidth }];
+  }),
+);
 
 /** Trees farther away than this are behind other trees and hills, in metres. */
 const OUT_OF_VIEW = 1300;
@@ -23,8 +38,8 @@ export let updateParkForest = null;
  * @param {Object} simpleTrees - simple tree models
  */
 export function plantParkForest(treeModels, simpleTrees) {
-  const T = [...SCENE.parkTrees, ...SCENE.westTrees].map(([n, x, y, h]) => ({
-    n: treeModels[n] ? n : 'broadleaf',
+  const T = [...SCENE.parkTrees, ...SCENE.westTrees].map(([kind, x, y, h]) => ({
+    n: treeVariety([kind, x, y, h]),
     x,
     y,
     h,
@@ -45,7 +60,7 @@ export function plantParkForest(treeModels, simpleTrees) {
       scene.add(o);
       return o;
     };
-  for (const n of ['broadleaf', 'spruce', 'birch', 'conifer'])
+  for (const n of ['broadleaf', 'linden', 'ash', 'oak', 'rowan', 'apple', 'spruce', 'birch', 'conifer'])
     for (const v of [0, 1]) {
       const b = treeModels[n] && (treeModels[n][v] || treeModels[n][0]);
       if (!b) continue;
@@ -55,12 +70,7 @@ export function plantParkForest(treeModels, simpleTrees) {
       G[n + v] = [q, l];
     }
   const E = [mk(...simpleTrees.spruce, T.length, false), mk(...simpleTrees.broadleaf, T.length, false)],
-    st = mk(
-      new THREE.CylinderGeometry(0.012, 0.024, 0.5, 5).translate(0, 0.25, 0),
-      paint('#4a4037'),
-      T.length,
-      false,
-    );
+    st = mk(DISTANT_STEM, paint('#4a4037'), T.length, false);
   let ax = 1e9,
     ay = 0,
     wasAbove = false;
@@ -89,6 +99,11 @@ export function plantParkForest(treeModels, simpleTrees) {
         k[t.n + t.v] = i + 1;
       } else {
         const b = t.n == 'spruce' || t.n == 'conifer' ? 0 : 1;
+        const { tone, wide } = SIMPLE_LOOKS[t.n];
+        parkTint.multiply(tone);
+        parkDummy.scale.x *= wide;
+        parkDummy.scale.z *= wide;
+        parkDummy.updateMatrix();
         E[b].setMatrixAt(e[b], parkDummy.matrix);
         E[b].setColorAt(e[b]++, parkTint);
         st.setMatrixAt(s++, parkDummy.matrix);

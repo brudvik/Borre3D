@@ -9,6 +9,7 @@ import { isMobile, scene } from '../core/stage.js';
 import { state } from '../core/state.js';
 import { groundHeight } from '../core/terrain.js';
 import { foliageTextures } from './foliage.js';
+import { crownLight } from './tree-growth.js';
 import { TREE_TYPES } from './tree-types.js';
 
 /**
@@ -22,7 +23,7 @@ export function plantShrubs() {
       all = SCENE.bushes.filter((q) => q[0] == n),
       hasTrunk = !/bush/i.test(n),
       lm = foliageMaterial(
-        { map: lt, alphaMap: mat, alphaTest: 0.3, alphaToCoverage: true, side: 2 },
+        { map: lt, alphaMap: mat, alphaTest: 0.3, alphaToCoverage: true, side: 2, vertexColors: true },
         { sway: 2, translucent: 1 },
       ),
       depthMat = new THREE.MeshDepthMaterial({
@@ -41,6 +42,7 @@ export function plantShrubs() {
         N = [],
         positions = [],
         nn = [],
+        colours = [],
         box = T.crownWidth * 0.5,
         b0 = hasTrunk ? 0.24 : 0.03,
         K = isMobile ? 22 : n == 'fruit' ? 34 : 42;
@@ -64,7 +66,9 @@ export function plantShrubs() {
           s = e
             .clone()
             .cross(vec3(randomBetween(-1, 1), randomBetween(-1, 1), randomBetween(-1, 1)))
-            .normalize();
+            .normalize(),
+          middle = (0.93 + b0) / 2,
+          light = crownLight(q.x / box, (q.y - middle) / (0.93 - middle), q.z / box);
         for (const [u, w] of [
           [-0.5, -0.4],
           [0.5, -0.4],
@@ -79,11 +83,13 @@ export function plantShrubs() {
             q.z + (s.z * u + e.z * w) * g,
           );
           uvs.push(u + 0.5, w + 0.4);
+          colours.push(...light);
           N.push(o.x, o.y + 0.25, o.z);
         }
       }
       const lg = buildGeometry(positions2, uvs);
       lg.setAttribute('normal', new THREE.Float32BufferAttribute(N, 3));
+      lg.setAttribute('color', new THREE.Float32BufferAttribute(colours, 3));
       const b = new THREE.InstancedMesh(lg, lm, l.length);
       let a = null;
       if (hasTrunk) {

@@ -3,7 +3,7 @@
  */
 import { SCENE, TAU, vec3 } from '../core/helpers.js';
 import { castFarShadow } from '../core/far-shadows.js';
-import { foliageMaterial } from '../core/materials.js';
+import { foliageMaterial, paint } from '../core/materials.js';
 import { buildGeometry, obstacles, sharedDummy } from '../core/meshes.js';
 import { random, randomBetween } from '../core/random.js';
 import { isMobile, scene } from '../core/stage.js';
@@ -11,11 +11,14 @@ import { state } from '../core/state.js';
 import { groundHeight } from '../core/terrain.js';
 import { patchMaterial } from '../shading/patch-material.js';
 import { barkTexture, foliageTextures } from './foliage.js';
-import { growTree } from './tree-growth.js';
-import { TREE_TYPES } from './tree-types.js';
+import { crownLight, growTree } from './tree-growth.js';
+import { TREE_TYPES, treeVariety } from './tree-types.js';
 
 /** Layer in the photographed surfaces and strength of the furrows, where it is not the bark of a broadleaf. */
 const BARK = { birch: [8, 0.3], spruce: [9, 0.8], conifer: [9, 1], copperBeech: [8, 0.4] };
+
+/** Stem of a tree far away, one unit high like the crown. */
+export const DISTANT_STEM = new THREE.CylinderGeometry(0.012, 0.024, 0.5, 5).translate(0, 0.25, 0);
 
 /**
  * Plants the trees that were measured in the photos.
@@ -23,13 +26,14 @@ const BARK = { birch: [8, 0.3], spruce: [9, 0.8], conifer: [9, 1], copperBeech: 
  * @param {Object} treeModels - geometries and materials per species
  */
 export function plantMeasuredTrees(treeModels) {
+  const measured = SCENE.trees.map((tree) => [treeVariety(tree), ...tree.slice(1)]);
   for (const n in TREE_TYPES) {
     if (TREE_TYPES[n].simple) continue;
     const T = TREE_TYPES[n],
-      all = SCENE.trees.filter((q) => q[0] == n),
+      all = measured.filter((q) => q[0] == n),
       [lt, mat] = foliageTextures(T),
       lm = foliageMaterial(
-        { map: lt, alphaMap: mat, alphaTest: 0.32, alphaToCoverage: true, side: 2 },
+        { map: lt, alphaMap: mat, alphaTest: 0.32, alphaToCoverage: true, side: 2, vertexColors: true },
         { sway: 2, translucent: 1 },
       ),
       barrierMat = patchMaterial(
@@ -48,8 +52,10 @@ export function plantMeasuredTrees(treeModels) {
       tint = new THREE.Color();
     for (let v = 0; v < 2; v++) {
       const l = all.filter((q, i) => i % 2 == v);
-      if (!l.length) continue;
+      if (!l.length && !T.isVariety) continue;
+      const seed = state.randomSeed;
       const [sg, lg] = growTree(T, 1000 + v * 7919 + T.seed * 31);
+      if (T.isVariety) state.randomSeed = seed;
       (treeModels[n] = treeModels[n] || [])[v] = {
         stemGeometry: sg,
         leafGeometry: lg,
@@ -57,6 +63,7 @@ export function plantMeasuredTrees(treeModels) {
         leafMat: lm,
         depthMat,
       };
+      if (!l.length) continue;
       const a = new THREE.InstancedMesh(sg, barrierMat, l.length),
         b = new THREE.InstancedMesh(lg, lm, l.length);
       l.forEach(([, x, y, h], i) => {
@@ -95,7 +102,8 @@ export function plantDistantForest(simpleTrees) {
     state.randomSeed = 55;
     const positions = [],
       uvs = [],
-      N = [];
+      N = [],
+      colours = [];
     for (let i = 0; i < (isMobile ? 34 : 60); i++) {
       const h = random(),
         a = random() * TAU,
@@ -106,7 +114,8 @@ export function plantDistantForest(simpleTrees) {
         g = b ? 0.24 * (1.15 - h) : 0.32,
         nn = vec3(q.x * 2, q.y - 0.45, q.z * 2).normalize(),
         e = vec3(randomBetween(-1, 1), randomBetween(-0.3, 1), randomBetween(-1, 1)).normalize(),
-        s = e.clone().cross(nn).normalize();
+        s = e.clone().cross(nn).normalize(),
+        light = b ? crownLight(q.x * 4, 0.5, q.z * 4) : crownLight(q.x / 0.4, (q.y - 0.6) / 0.35, q.z / 0.4);
       for (const [u, v] of [
         [-0.5, -0.5],
         [0.5, -0.5],
@@ -122,22 +131,29 @@ export function plantDistantForest(simpleTrees) {
         );
         uvs.push(u + 0.5, v + 0.5);
         N.push(nn.x, nn.y + 0.2, nn.z);
+        colours.push(...light);
       }
     }
     const geometry = buildGeometry(positions, uvs);
     geometry.setAttribute('normal', new THREE.Float32BufferAttribute(N, 3));
-    const fm = foliageMaterial({ map: lt, alphaMap: mat, alphaTest: 0.25, side: 2 }, { translucent: 1 });
+    geometry.setAttribute('color', new THREE.Float32BufferAttribute(colours, 3));
+    const fm = foliageMaterial(
+      { map: lt, alphaMap: mat, alphaTest: 0.25, side: 2, vertexColors: true },
+      { translucent: 1 },
+    );
     simpleTrees[b ? 'spruce' : 'broadleaf'] = [geometry, fm];
-    const instances = new THREE.InstancedMesh(geometry, fm, l.length);
+    const instances = new THREE.InstancedMesh(geometry, fm, l.length),
+      stems = new THREE.InstancedMesh(DISTANT_STEM, paint('#4a4037'), l.length);
     l.forEach(([x, y, h], i) => {
       sharedDummy.position.set(x, groundHeight(x, y) - 0.5, -y);
       sharedDummy.rotation.set(0, x, 0);
       sharedDummy.scale.set(h, h * (b ? 1.15 : 0.95), h);
       sharedDummy.updateMatrix();
       instances.setMatrixAt(i, sharedDummy.matrix);
+      stems.setMatrixAt(i, sharedDummy.matrix);
     });
-    instances.frustumCulled = false;
-    scene.add(castFarShadow(instances));
+    instances.frustumCulled = stems.frustumCulled = false;
+    scene.add(castFarShadow(instances), stems);
   }
   sharedDummy.rotation.set(0, 0, 0);
   sharedDummy.scale.set(1, 1, 1);

@@ -8,6 +8,22 @@ import { isMobile } from '../core/stage.js';
 import { state } from '../core/state.js';
 
 /**
+ * How light a tuft of leaves is. Little light reaches the inside of the crown and its underside.
+ *
+ * @param {number} x - east of the stem, as a share of the width of the crown to each side
+ * @param {number} y - above the middle of the crown, as a share of half its height
+ * @param {number} z - south of the stem, like x
+ * @returns {number[]} red, green and blue, about 1 at the outside
+ */
+export function crownLight(x, y, z) {
+  const out = Math.min(1, Math.max(0, (Math.hypot(x, y, z) - 0.2) / 0.75));
+  const own = Math.abs(Math.sin(x * 127.1 + y * 311.7 + z * 74.7) * 4375.85) % 1;
+  const light = (0.42 + 0.62 * out * out) * (0.9 + 0.16 * Math.max(-1, Math.min(1, y))) * (0.86 + 0.28 * own);
+  // the tips are yellower than the leaves inside
+  return [light * (0.92 + 0.12 * out), light, light * (1.04 - 0.14 * out)];
+}
+
+/**
  * Grows a tree one unit high. Returns the geometry of the wood and of the leaves.
  *
  * @param {Object} species - species from TREE_TYPES
@@ -128,10 +144,13 @@ export function growTree(species, seed) {
   const positions = [],
     uvs = [],
     N = [],
+    colours = [],
     my2 = species.straight ? 0.5 : 0.62;
   for (const [q0, s] of bl) {
     if (isMobile && random() < 0.4) continue;
-    const q = sk(q0);
+    const q = sk(q0),
+      wide = species.crownWidth / 2,
+      light = crownLight(q.x / wide, (q.y - my2) / 0.4, q.z / wide);
     for (let i = 0; i < (species.bare ? 1 : 2); i++) {
       const g = species.clusterSize * s * randomBetween(0.8, 1.2) * (isMobile ? 1.25 : 1),
         out = vec3(q.x, (q.y - my2) * 0.8 + 0.05, q.z).normalize(),
@@ -157,11 +176,13 @@ export function growTree(species, seed) {
           q.z + (si.z * a + op.z * b) * g,
         );
         uvs.push(a + 0.5, b + 0.3);
+        colours.push(...light);
         N.push(nn.x + si.x * a * 0.5, nn.y + si.y * a * 0.5, nn.z + si.z * a * 0.5);
       }
     }
   }
   const lg = buildGeometry(positions, uvs);
   lg.setAttribute('normal', new THREE.Float32BufferAttribute(N, 3));
+  lg.setAttribute('color', new THREE.Float32BufferAttribute(colours, 3));
   return [sm, lg];
 }
