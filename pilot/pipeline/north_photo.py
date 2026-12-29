@@ -30,24 +30,27 @@ def _usable(shape):
     return np.clip(cv2.distanceTransform(usable, cv2.DIST_L2, 5) / 30, 0, 1)
 
 
-def _to_canvas(west, north, pixel):
-    """The transform from a picture with this north-west corner."""
-    return np.array([[pixel, 0, west - NORTH.west], [0, pixel, NORTH.north - north]], "f4")
+def _to_canvas(canvas, west, north, pixel):
+    """The transform to a canvas from a picture with this north-west corner."""
+    return np.array([[pixel, 0, west - canvas.west], [0, pixel, canvas.north - north]], "f4")
 
 
-@lru_cache(maxsize=1)
-def north_photo():
-    """The grey picture, one pixel for each metre, and where there is no photo at all."""
-    size = NORTH.width, NORTH.height
-    image = np.full(NORTH.shape, 105, "f4")
-    known = np.zeros(NORTH.shape, "f4")
-    for kind in KINDS:
-        total, weights = np.zeros(NORTH.shape, "f4"), np.zeros(NORTH.shape, "f4")
-        for name, (x, y, pixel) in read_config("horten-photos").items():
+def compose_photo(canvas, config, prefix, kinds):
+    """One grey picture of many from the map viewer, one pixel for each metre, and how well each pixel is known.
+
+    ``config`` has the name of every picture with its middle in metres and its metres per pixel. The names begin
+    with ``prefix`` in the archive, and the ``kinds`` go from the coarsest to the sharpest.
+    """
+    size = canvas.width, canvas.height
+    image = np.full(canvas.shape, 105, "f4")
+    known = np.zeros(canvas.shape, "f4")
+    for kind in kinds:
+        total, weights = np.zeros(canvas.shape, "f4"), np.zeros(canvas.shape, "f4")
+        for name, (x, y, pixel) in config.items():
             if kind not in name:
                 continue
-            picture = read_image(AERIAL_SCREENSHOTS / f"skjermbilde_1964-05-18_{name}.jpg", cv2.IMREAD_GRAYSCALE)
-            transform = _to_canvas(x - MIDDLE[0] * pixel, y + MIDDLE[1] * pixel, pixel)
+            picture = read_image(AERIAL_SCREENSHOTS / f"{prefix}_{name}.jpg", cv2.IMREAD_GRAYSCALE)
+            transform = _to_canvas(canvas, x - MIDDLE[0] * pixel, y + MIDDLE[1] * pixel, pixel)
             weight = cv2.warpAffine(_usable(picture.shape), transform, size)
             total += cv2.warpAffine(picture.astype("f4"), transform, size, flags=cv2.INTER_AREA) * weight
             weights += weight
@@ -57,10 +60,16 @@ def north_photo():
     return image, known
 
 
+@lru_cache(maxsize=1)
+def north_photo():
+    """The grey picture, one pixel for each metre, and where there is no photo at all."""
+    return compose_photo(NORTH, read_config("horten-photos"), "skjermbilde_1964-05-18", KINDS)
+
+
 def with_wide_mosaic(mosaic):
     """The picture, with the wide mosaic where the sharper pictures do not reach."""
     image, known = north_photo()
-    transform = _to_canvas(LANDSCAPE.west, LANDSCAPE.north, WIDE_PIXEL)
+    transform = _to_canvas(NORTH, LANDSCAPE.west, LANDSCAPE.north, WIDE_PIXEL)
     size = NORTH.width, NORTH.height
     wide = cv2.warpAffine(mosaic.image.astype("f4"), transform, size, flags=cv2.INTER_CUBIC)
     covered = cv2.warpAffine(mosaic.valid.astype("f4"), transform, size) * (1 - known)

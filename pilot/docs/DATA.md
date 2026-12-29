@@ -75,9 +75,10 @@ Terrain grids (`nearTerrain`, `farTerrain`, `parkTerrain`, `wideTerrain`) have t
 size `nx`, `ny`, the spacing `d`, and `h`: 16-bit heights in centimetres as base64. Beside them are the lists of trees,
 bushes, hedges, fences, stone walls, poles, cars, water and farm houses. `camera` is the camera of the 1960 photo.
 
-`westTiles` are the terrain tiles towards Skoppum and Horten, each with a `picture`. `northRoad` and `townRoad` are the
+`westTiles` are the terrain tiles towards Skoppum, Horten and Fjugstad, each with a `picture`. `northRoad` and `townRoad` are the
 main road from the railway to Horten station, and `stationBlock` is the way the bus turns there. `wires` are pairs of
-`poles` with wires between them, and `granly` holds the greenhouses and the bushes beside Granly skole.
+`poles` with wires between them, and `granly` holds the greenhouses and the bushes beside Granly skole. `south` holds
+the hedges, the greenhouses and the stacks of planks at the farms in the south, and the narrow track on the bog.
 
 ## town-hall.json
 

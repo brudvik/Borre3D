@@ -7,6 +7,10 @@ import { buildMausoleum } from '../church/mausoleum.js';
 import { buildWarMemorial } from '../church/war-memorial.js';
 import { paint } from '../core/materials.js';
 import { buildKiosk, buildRoadTriangle } from '../crossroads/road-furniture.js';
+import { buildAdalstjernet } from './adalstjernet.js';
+import { buildFagerlund } from './fagerlund.js';
+import { buildFjugstad } from './fjugstad.js';
+import { buildFjugstadBarn } from './fjugstad-barn.js';
 import { buildSolbakken } from './solbakken.js';
 import { buildGranlySchool } from './granly-school.js';
 import { buildHortenGoods } from './horten-goods.js';
@@ -17,6 +21,7 @@ import { buildStation } from './station.js';
 import { buildTownHall } from './town-hall.js';
 import { buildVadlatun } from './vadlatun.js';
 import { addBarn, buildVassbann } from './vassbann.js';
+import { buildVestmannrod } from './vestmannrod.js';
 import { buildVicarageBarn } from './vicarage-barn.js';
 import { buildStorehouse } from './vicarage-storehouse.js';
 import { buildVicarage, buildVicarageWing } from './vicarage.js';
@@ -72,4 +77,9 @@ export async function buildLandmarks() {
   buildHortenGoods();
   buildGranlySchool();
   buildSandeveienFarm();
+  buildFagerlund();
+  buildVestmannrod();
+  buildFjugstad();
+  buildFjugstadBarn();
+  buildAdalstjernet();
 }

@@ -9,7 +9,16 @@ export default async function ({ pilot, check }) {
   // stand at the edge of farmyards and streets.
   // The yard of Granly skole is gravel all the way to the walls, with bicycles and a car on it.
   const isSchoolYard = (x, y) => x > 328 && x < 367 && y > 1676 && y < 1745;
-  const ALLOWED = { west5: 45, north1: 12, north3: 5, north5: 2, north6: 25, north7: 7 };
+  const ALLOWED = {
+    west5: 45,
+    north1: 12,
+    north3: 5,
+    north5: 2,
+    north6: 25,
+    north7: 7,
+  };
+  // Around Adalstjernet there is bog and wood, and only the end of a drive.
+  const FEWEST = { south5: 0, south6: 200 };
   // In the park, the stones of the pier and the breakwater lie south of y = -390.
   for (const [mask, terrain, allowed, south] of [
     ['road-mask-near', DATA.scene.nearTerrain, 30, -Infinity],
@@ -43,7 +52,7 @@ export default async function ({ pilot, check }) {
         if (!pilot.isFree(x, y) && !blocked.some(([a, b]) => Math.hypot(a - x, b - y) < 3))
           blocked.push([x, y]);
       }
-    check(`${mask} covers roads`, count > 1000, count);
+    check(`${mask} covers roads`, count >= (FEWEST[terrain.picture] ?? 1000), count);
     check(
       `${mask} is clear`,
       blocked.length <= allowed,

@@ -1302,6 +1302,232 @@
       "boxes": [
         {"box": [280.6, 106.5, 1.05, 5.8, 5.6, null, 5.7]}
       ]
+    },
+    {
+      "name": "fagerlund",
+      "title": "Fagerlund",
+      "facts": [
+        "Hovedhuset på gården Fagerlund, som hørte til familien Hannevig. I dag ligger universitetet her.",
+        "Plass og størrelse er målt i flyfotoet fra 1960. Vinduene mot veien og hagen, pipene og taket er tegnet etter et skråfoto fra 1950. Siden mot tunet er antatt."
+      ],
+      "sources": [
+        "Flyfoto «Nøtterøy – Tjøme 1960», Norge i bilder",
+        "Widerøes skråfoto nr. 22258 fra mai 1950, Nasjonalbiblioteket",
+        "Borreminne 2006, s. 23",
+        "Borreminne 2007, s. 25"
+      ],
+      "missing": [
+        "Når huset ble bygd og revet",
+        "Bilder fra tunet",
+        "Hvem som bodde her i 1960"
+      ],
+      "basis": "photo",
+      "boxes": [
+        {"box": [-935.5, -1279.5, -1.37, 17.5, 8.8, null, 7.8]},
+        {"box": [-940, -1262.5, -1.37, 8, 5.5, null, 4.4]}
+      ]
+    },
+    {
+      "name": "fagerlund_laave",
+      "title": "Låven på Fagerlund",
+      "facts": [
+        "Låven og den lange, lave fløyen rundt tunet, med stabburet midt på. Fjøset hadde hvitkalkede vegger, og over var det mørke bord. Tegnet etter et skråfoto fra 1950 og målt i flyfotoet fra 1960.",
+        "Fotoene er i gråtoner, så rødfargen er antatt."
+      ],
+      "sources": [
+        "Flyfoto «Nøtterøy – Tjøme 1960», Norge i bilder",
+        "Widerøes skråfoto nr. 22258 fra mai 1950, Nasjonalbiblioteket"
+      ],
+      "missing": [
+        "Fargen på husene",
+        "Når de ble revet",
+        "Hvilke dyr de hadde"
+      ],
+      "basis": "photo",
+      "boxes": [
+        {"box": [-995, -1272.5, -1.37, 22, 12.4, null, 10.6]},
+        {"box": [-968, -1260, 0.229, 46, 9.4, null, 5.8]},
+        {"box": [-964, -1291, -1.37, 5.6, 5, null, 5.7]}
+      ]
+    },
+    {
+      "name": "fagerlund_port",
+      "title": "Portstua på Fagerlund",
+      "facts": [
+        "Et lite, hvitt hus ved innkjørselen, med porter av stein og klipt hekk mot Raveien. Tegnet etter et skråfoto fra 1950 og målt i flyfotoet fra 1960. At det var portstue, er antatt ut fra plassen."
+      ],
+      "sources": [
+        "Flyfoto «Nøtterøy – Tjøme 1960», Norge i bilder",
+        "Widerøes skråfoto nr. 22258 fra mai 1950, Nasjonalbiblioteket"
+      ],
+      "missing": [
+        "Hvem som bodde her",
+        "Når huset ble revet"
+      ],
+      "basis": "photo",
+      "boxes": [
+        {"box": [-911.8, -1400, -1.53, 9.6, 8.6, null, 5.9]}
+      ]
+    },
+    {
+      "name": "vestmannrod",
+      "title": "Vestmannrød",
+      "facts": [
+        "Hovedhuset er fra 1820- eller 1830-årene. Skipsreder Christoffer Hannevig kjøpte gården i 1898 og bygde huset om til to fulle etasjer med veranda. Elfi Hannevig Fretheim overtok i 1916.",
+        "Huset brant ned 3. oktober 2014. Plass og størrelse er målt i flyfotoet fra 1960. Veggene er tegnet etter senere bilder, og vinduene mot øst og nord er antatt."
+      ],
+      "sources": [
+        "Flyfoto «Nøtterøy – Tjøme 1960», Norge i bilder",
+        "Borreminne 2016, s. 93–101 (Eli Kari Høihilder og Cathrine Holt)"
+      ],
+      "missing": [
+        "Bilder fra rundt 1960",
+        "Bilder fra hagen"
+      ],
+      "basis": "photo",
+      "boxes": [
+        {"box": [-831, -1602, -1.49, 24, 10, null, 9.4]},
+        {"box": [-841.5, -1595.3, 0.08, 14, 10.8, null, 9.4]}
+      ]
+    },
+    {
+      "name": "vestmannrod_laave",
+      "title": "Låven på Vestmannrød",
+      "facts": [
+        "Den lange, røde låven har fjøs av hvitkalket stein. Christoffer Hannevig begynte på steinfjøset i 1899. Bjørn Jørgensen var gårdsbestyrer fra 1959.",
+        "Plass og størrelse er målt i flyfotoet fra 1960, og fargene følger et senere fargebilde fra luften. Dører og luker er delvis antatt."
+      ],
+      "sources": [
+        "Flyfoto «Nøtterøy – Tjøme 1960», Norge i bilder",
+        "Borreminne 2016, s. 93–101 (Eli Kari Høihilder og Cathrine Holt)"
+      ],
+      "missing": [
+        "Bilder fra tunet rundt 1960"
+      ],
+      "basis": "photo",
+      "boxes": [
+        {"box": [-845.5, -1547.8, 0.138, 50.6, 14.4, null, 10.6]}
+      ]
+    },
+    {
+      "name": "lille_vestmannrod",
+      "title": "Huset øst for Raveien",
+      "facts": [
+        "Et stort, hvitt hus med to piper, en lav fløy med flatt tak, og en låve lenger øst. Det kan være Lille Vestmannrød, men det er ikke bekreftet.",
+        "Plass og størrelse er målt i flyfotoet fra 1960. Vegger og vinduer er antatt."
+      ],
+      "sources": [
+        "Flyfoto «Nøtterøy – Tjøme 1960», Norge i bilder"
+      ],
+      "missing": [
+        "Navnet på stedet",
+        "Hvem som bodde her",
+        "Bilder av husene"
+      ],
+      "basis": "photo",
+      "boxes": [
+        {"box": [-812.7, -1332, -1.54, 20, 11, null, 8.2]}
+      ]
+    },
+    {
+      "name": "fjugstad",
+      "title": "Fjugstad",
+      "facts": [
+        "Thorvald Meyer eide Fjugstad fra 1856. Senere kom gården til Wedel Jarlsberg og Egeberg, og Lucy og Leif Høegh overtok i 1936. I 1956 ble huset pusset opp etter tegninger av arkitekt Hans Gabriel Finne.",
+        "Inngangen mot fjorden og sørgavlen er tegnet etter et skråfoto fra 1950. Flyfotoet fra 1960 viser et hus som er omtrent åtte meter lengre mot nord, med lave fløyer. Vinduene i den nye delen og mot vest er antatt."
+      ],
+      "sources": [
+        "Flyfoto «Nøtterøy – Tjøme 1960», Norge i bilder",
+        "Widerøes skråfoto nr. 22250 og 22255 fra mai 1950, Nasjonalbiblioteket",
+        "Borreminne 2020, s. 49–52 (Sverre Fiskaa)"
+      ],
+      "missing": [
+        "Bilder etter ombyggingen i 1956",
+        "Bilder fra vest og nord"
+      ],
+      "basis": "photo",
+      "boxes": [
+        {"box": [-812.7, -1972.2, -1.58, 31.6, 15, null, 12]},
+        {"box": [-828, -1961, -0.01, 14, 7.2, null, 3.3]},
+        {"box": [-798.8, -1946.4, -0.01, 5.8, 10.8, null, 3.3]}
+      ]
+    },
+    {
+      "name": "fjugstad_laave",
+      "title": "Låven på Fjugstad",
+      "facts": [
+        "Låven er 56 meter lang, med grunnmur av stein, et hvitt bånd med fjøsvinduer og bord over. Tegnet etter skråfoto fra 1950 og målt i flyfotoet fra 1960.",
+        "Bordene er mye lysere på fotoene enn de røde låvene i nærheten. Okerfargen er antatt."
+      ],
+      "sources": [
+        "Flyfoto «Nøtterøy – Tjøme 1960», Norge i bilder",
+        "Widerøes skråfoto nr. 22250 og 22255 fra mai 1950, Nasjonalbiblioteket"
+      ],
+      "missing": [
+        "Fargen på låven",
+        "Bilder fra tunet"
+      ],
+      "basis": "photo",
+      "boxes": [
+        {"box": [-797.2, -2064, -1.624, 56, 13.4, null, 10.8]}
+      ]
+    },
+    {
+      "name": "fjugstad_stabbur",
+      "title": "Stabburet på Fjugstad",
+      "facts": [
+        "Et hus med hvit underetasje og utskårne vindskier vest i tunet. Plassen er målt i flyfotoet fra 1960, og gavlen er tegnet etter et skråfoto fra 1950. At det var stabbur, og fargene, er antatt."
+      ],
+      "sources": [
+        "Flyfoto «Nøtterøy – Tjøme 1960», Norge i bilder",
+        "Widerøes skråfoto nr. 22250 og 22255 fra mai 1950, Nasjonalbiblioteket"
+      ],
+      "missing": [
+        "Hva huset ble brukt til",
+        "Bilder på nært hold"
+      ],
+      "basis": "photo",
+      "boxes": [
+        {"box": [-857.5, -2054.5, -0.08, 8.6, 8.4, null, 7.8]}
+      ]
+    },
+    {
+      "name": "fjugstad_sag",
+      "title": "Tømmerplassen på Fjugstad",
+      "facts": [
+        "Uthus og stabler med planker vest for tunet, slik de ligger i flyfotoet fra 1960. At plankene ble saget her, er antatt."
+      ],
+      "sources": [
+        "Flyfoto «Nøtterøy – Tjøme 1960», Norge i bilder"
+      ],
+      "missing": [
+        "Om det var sagbruk her, og når det gikk"
+      ],
+      "basis": "photo",
+      "boxes": [
+        {"box": [-857.3, -2111, -1.19, 21.5, 9.5, null, 5.4]},
+        {"box": [-864, -2089.8, -1.18, 16.5, 8, null, 5]}
+      ]
+    },
+    {
+      "name": "adalstjernet",
+      "title": "Torvskuret ved Adalstjernet",
+      "facts": [
+        "På Adalsmyra ble det tatt torv til brensel. Midt på 1950-tallet sto det igjen gamle skur med tak av bølgeblikk og en smal skinnegang som var grodd til, med vogner som lå veltet. Orrfuglen spilte på myra til tidlig på 1960-tallet.",
+        "Skuret og bredden på tjernet er målt i flyfotoet fra 1960. Plassen til skinnene og vognene er antatt. Området ble naturreservat i 2006."
+      ],
+      "sources": [
+        "Flyfoto «Nøtterøy – Tjøme 1960», Norge i bilder",
+        "Borreminne 2007, s. 76–78 (Egil Bexrud)"
+      ],
+      "missing": [
+        "Hvor skinnegangen lå",
+        "Bilder av skurene og torvtakingen"
+      ],
+      "basis": "photo",
+      "boxes": [
+        {"box": [-1237, -1531.5, 1.45, 6.4, 4.4, null, 3.1]}
+      ]
     }
   ]
 }

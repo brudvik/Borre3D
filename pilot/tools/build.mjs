@@ -64,6 +64,12 @@ const GROUND = [
   'north5',
   'north6',
   'north7',
+  'south1',
+  'south2',
+  'south3',
+  'south4',
+  'south5',
+  'south6',
 ];
 
 /** Areas with a road mask, named `road-mask-near` and so on. */
@@ -170,6 +176,7 @@ function readScripts(place) {
 function fillPage(styles, scripts) {
   return text('src/page/index.html')
     .replace('<!-- build:about -->', () => text('src/page/about.html'))
+    .replace('<!-- build:credits -->', () => text('src/page/credits.html'))
     .replace('<!-- build:contribute -->', () => text('src/page/contribute.html'))
     .replace('<!-- build:styles -->', () => styles)
     .replace('<!-- build:scripts -->', () => scripts);

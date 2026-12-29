@@ -24,7 +24,7 @@ def granly_roads(streets):
     return roads + grounds + [Road("granlyShoulder", line, width, GRAVEL) for line, width in config["shoulders"]]
 
 
-def _stretch(heights, area):
+def stretch(heights, area):
     """Lay the ground inside a mask as evenly as a skin that is fastened along the edge."""
     rows, columns = np.nonzero(area)
     number = np.full(area.shape, -1)
@@ -48,7 +48,7 @@ def restore_ground(heights, canvas):
             held = canvas.polygon(change["held"]["area"]) > .5
             heights[held] = change["held"]["level"]
             area &= ~held
-        _stretch(heights, area)
+        stretch(heights, area)
 
 
 def _inside(areas, x, y):

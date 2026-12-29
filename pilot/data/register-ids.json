@@ -206,5 +206,16 @@
  "prest_stabbur": "BORRE-205",
  "jorde_hytte": "BORRE-206",
  "park_redskap": "BORRE-207",
- "sandeveien_28": "BORRE-208"
+ "sandeveien_28": "BORRE-208",
+ "fagerlund": "BORRE-209",
+ "fagerlund_laave": "BORRE-210",
+ "fagerlund_port": "BORRE-211",
+ "vestmannrod": "BORRE-212",
+ "vestmannrod_laave": "BORRE-213",
+ "lille_vestmannrod": "BORRE-214",
+ "fjugstad": "BORRE-215",
+ "fjugstad_laave": "BORRE-216",
+ "fjugstad_stabbur": "BORRE-217",
+ "fjugstad_sag": "BORRE-218",
+ "adalstjernet": "BORRE-219"
 }

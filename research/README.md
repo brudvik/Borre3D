@@ -52,6 +52,11 @@ Samlet 27. desember 2026. Åpne `index.html` for søkbart galleri. `katalog_saml
 - Amtskartets år og blad er ikke fastslått.
 - Skriptene i `_verktoy` kan kjøres på nytt og hopper over det som finnes.
 
+## Tillegg 29.12.2026: gårdene i sør
+
+- `02d…/skjermbilde_1960_sor_*.jpg`: 20 skjermbilder fra ©norgeibilder.no av prosjektet «Nøtterøy – Tjøme 1960», med Fagerlund, Vestmannrød, Fjugstad og Adalstjernet. Midten av bildene og meter per piksel står i `pilot/pipeline/config/south-photos.json`.
+- `kartverket_terreng/dtm1_…_6580600_2400x1000.tif` og `dom1_…`: høydene sør for de andre rutene, hentet fra Kartverket (CC BY 4.0).
+
 ## Tillegg 27.12.2026: utvidelsen av piloten
 
 - `02d…/skjermbilde_1964-05-18_utvidet_1–8.jpg`: nærbilder fra ©norgeibilder.no av Sandeveien, Gannestad, Herredshuset, stasjonen og Prestegården.

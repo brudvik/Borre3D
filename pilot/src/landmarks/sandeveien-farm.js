@@ -5,10 +5,9 @@
  * 7617 from 1936, when it was being raised to two storeys. The colours, the wing with the stairs and the way
  * down to the cellar are from someone who lived here from 1981. The other windows are assumed.
  */
-import { createBuilder } from '../core/builder.js';
 import { chimney, foundationStone, gables, wallBox, whitePaint } from '../core/building-parts.js';
 import { paint } from '../core/materials.js';
-import { groundHeight } from '../core/terrain.js';
+import { farmBuilder } from './farm-parts.js';
 import { buildSandeveienBarn } from './sandeveien-barn.js';
 
 /** Middle of each building in metres, and its direction in radians. X runs along it, and Z to the right of that. */
@@ -38,13 +37,6 @@ const WEATHERED_WOOD = paint('#80705a', { kind: 1, side: 2 });
 
 /** The dark inside an open door. */
 const DARK_OPENING = paint('#241d1b');
-
-/**
- * A builder that stands on the ground in the middle of a building.
- *
- * @param {number[]} place - metres east and north, and direction in radians
- */
-const farmBuilder = ([x, y, angle]) => createBuilder(x, y, groundHeight(x, y), angle);
 
 /**
  * A roof that slopes to all four sides.

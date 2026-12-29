@@ -166,6 +166,17 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
 - The west side of the school, what the low wing was used for, the classrooms and the wires between the poles are
   assumed. The subway, the playground and the sports ground came later, so `pipeline/config/granly.json` lists where the
   laser heights are replaced by an even slope.
+- Fagerlund, Vestmannrød, Fjugstad and Adalstjernet: places and sizes, drives, gardens and woods were read in the aerial
+  photo «Nøtterøy – Tjøme 1960» (norgeibilder.no), and are in `pipeline/config/south.json`. The photo was taken before the
+  leaves came, so the open land was drawn by hand. Fagerlund follows Widerøe 22258, and Fjugstad 22250 and 22255, all from
+  May 1950 (National Library). The main house at Fjugstad is about 8 m longer in 1960 than in 1950. It was rebuilt in 1956
+  (Borreminne 2020, p. 49–52). Vestmannrød follows Borreminne 2016, p. 93–101, and a later colour photo printed there.
+  Assumed: the red of Fagerlund, the ochre of the barn at Fjugstad, walls that no photo shows, what the small houses were
+  used for, and that the house east of the road is Lille Vestmannrød. The ground below the university, its car parks and
+  the roundabout is laid evenly between the edges.
+- The peat shed at Adalstjernet is in the same photo. The narrow track and the trolleys are told about in Borreminne 2007,
+  p. 76–78, and their place is assumed. The pond has the outline of OpenStreetMap, which fits the photo. Pines are drawn as
+  small spruces.
 - The farm at Sandeveien 28: places and sizes, the ramp of the barn, the drive and the trees are from the photo of 18
   May 1964. The west sides are from Widerøe 7617 (1936, National Library). The side of the barn towards the yard
   follows two private photos from about 1990, which **must not be published**. The history is from Borreminne 2003 p. 51. The yellow paint, the avenue, the gates to the right of the ramp and the windows in the masonry are from someone

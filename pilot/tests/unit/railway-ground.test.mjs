@@ -83,9 +83,13 @@ test('the pond has water between its banks', () => {
       (k) => outline.reduce((sum, point) => sum + point[k], 0) / outline.length,
     );
     assert.ok(ground(east, north) < level - 0.8);
-    for (const [x, y] of outline) {
-      const share = 1 + 3.5 / Math.hypot(x - east, y - north);
-      const low = level - ground(east + (x - east) * share, north + (y - north) * share);
+    // measured straight out from the middle of every side, since a pond may have bays
+    const sides = outline.map((a, i) => [a, outline[(i + 1) % outline.length]]);
+    const turn = Math.sign(sides.reduce((sum, [a, b]) => sum + a[0] * b[1] - b[0] * a[1], 0));
+    for (const [[ax, ay], [bx, by]] of sides) {
+      const out = (3.5 * turn) / Math.hypot(bx - ax, by - ay);
+      const [x, y] = [(ax + bx) / 2 + (by - ay) * out, (ay + by) / 2 - (bx - ax) * out];
+      const low = level - ground(x, y);
       assert.ok(low < 0.05, `the bank is ${low.toFixed(2)} m too low at ${x}, ${y}`);
     }
   }

@@ -50,6 +50,13 @@ def _horten_model(kind):
     return np.where((heights > -50) & (heights < 400), heights, 0), 583000.5, 6587699.5
 
 
+@lru_cache(maxsize=2)
+def _south_model(kind):
+    """The 2.4 x 1 km south of the full model, around the farm Fjugstad."""
+    image = read_image(TERRAIN_MODELS / f"{kind}1_utm32_581000_6580600_2400x1000.tif", cv2.IMREAD_UNCHANGED)
+    return image.astype("f4"), 581000.5, 6581599.5
+
+
 def _sample(model, east, north):
     """Heights of a 1 m model at any points in UTM zone 32, and which of them it covers."""
     heights, west, top = model
@@ -59,10 +66,10 @@ def _sample(model, east, north):
 
 
 def surface_height(x, y):
-    """Heights with trees and houses today, for an array of points between Skoppum and Horten."""
+    """Heights with trees and houses today, for an array of points between Skoppum, Horten and Fjugstad."""
     points = local_to_utm32(np.asarray(x, float), np.asarray(y, float))
     heights, covered = _sample(_wide_model("dom"), *points)
-    for other in (_skoppum_model, _horten_model):
+    for other in (_skoppum_model, _horten_model, _south_model):
         more, inside = _sample(other("dom"), *points)
         heights = np.where(inside & ~covered, more, heights)
         covered |= inside
@@ -70,12 +77,12 @@ def surface_height(x, y):
 
 
 def wide_height(x, y):
-    """Heights in the whole 4 x 4 km model, to Skoppum and Horten; one point gives a plain number."""
+    """Heights in the whole 4 x 4 km model, to Skoppum, Horten and Fjugstad; one point gives a plain number."""
     x, y = np.broadcast_arrays(np.asarray(x, float), np.asarray(y, float))
     is_point = x.ndim == 0
     east, north = local_to_utm32(np.atleast_1d(x), np.atleast_1d(y))
     heights, covered = _sample(_wide_model(), east, north)
-    for other in (_skoppum_model, _horten_model):
+    for other in (_skoppum_model, _horten_model, _south_model):
         if not covered.all():
             more, inside = _sample(other("dtm"), east, north)
             heights = np.where(inside & ~covered, more, heights)

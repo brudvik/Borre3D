@@ -34,8 +34,9 @@ export function createHedgeMaterial() {
  * tufts of leaves.
  *
  * @param {THREE.Material} hedgeMat - material of the hedges
+ * @param {Array[]} [hedges] - for each hedge a line in metres, the height and the width
  */
-export function buildHedges(hedgeMat) {
+export function buildHedges(hedgeMat, hedges = SCENE.hedges) {
   const K = [],
     T = TREE_TYPES.bush,
     [lt, mat] = foliageTextures(T),
@@ -44,7 +45,7 @@ export function buildHedges(hedgeMat) {
       Math.sin(x * 1.7 + y * 0.9 + k) * 0.5 +
       Math.sin(x * 0.63 - y * 1.1 + k * 2.1) * 0.6 +
       Math.sin(x * 3.9 + y * 3.1 + k * 0.7) * 0.28;
-  for (const [l, h, b] of SCENE.hedges) {
+  for (const [l, h, b] of hedges) {
     let p = [];
     walkAlong(
       l,

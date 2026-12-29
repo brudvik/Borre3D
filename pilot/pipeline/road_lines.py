@@ -20,5 +20,5 @@ def run():
     """Write data/roads.json."""
     west = read_config("west")
     onward = [point for point in west["road"] + west["stationRoad"][1:] if point[0] < -506]
-    write_json(DATA / "roads.json", {"raveien": _smooth_line("mainRoad"),
+    write_json(DATA / "roads.json", {"raveien": _smooth_line("mainRoad") + read_config("south")["road"][1:],
                                      "sandeveien": onward[::-1] + _smooth_line("westRoad")})

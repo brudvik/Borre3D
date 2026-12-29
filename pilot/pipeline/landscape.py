@@ -14,6 +14,7 @@ from .landscape_textures import write_textures
 from .landscape_trees import find_landscape_trees
 from .north import add_north
 from .paths import DATA, WORK
+from .south import add_south
 from .terrain_seams import fill_level_crossing, join_seams, raise_woods
 from .tree_clearance import clear_houses
 from .west import add_west
@@ -27,7 +28,7 @@ def _herredshuset_cars():
 
 def run():
     """Write data/scene.json, ground-near.jpg, ground-far.jpg, ground-park.jpg, ground-wide.jpg and the
-    pictures of the tiles towards Skoppum and Horten."""
+    pictures of the tiles towards Skoppum, Horten and Fjugstad."""
     scene = read_json(WORK / "scene-park.json")
     mosaic = build_mosaic()
     woods, water = find_woods(mosaic.image, scene["water"]["lake"])
@@ -48,6 +49,7 @@ def run():
     add_north(scene, mosaic)
     add_granly(scene)
     add_houses_1964(scene)
+    add_south(scene)
     join_seams(park, [tile for tile in scene["westTiles"] if tile["picture"] == "north1"])
     join_seams(near, [far, park, *scene["westTiles"]])
     moved = clear_houses(scene)
