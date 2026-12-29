@@ -2,7 +2,7 @@
   "id": "AASGAARDSTRAND-300",
   "title": "Storgården nord for Kjærveien",
   "facts": [
-    "Gård med hvit hovedbygning, sidebygning og en over førti meter lang, rød låve med tegltak",
+    "Gård med hvit hovedbygning med oransje, halvvalmet tak, sidebygning og en over førti meter lang, rød låve med tegltak",
     "Alléen med hekk, flaggstang og hvit port går ned til Kjærveien",
     "I 1963 dyrkes det kål på jordet bak låven"
   ],
@@ -22,7 +22,7 @@
       "box": [-242.8, -3495.1, -0.19, 13.6, 9.6, 3.4, 7.6],
       "shape": "gable",
       "wall": "white",
-      "roof": "#824939",
+      "roof": "#9d6550",
       "isOld": true,
       "parts": {
         "plinth": 0.8,
@@ -37,7 +37,9 @@
             "shape": "gable",
             "features": [["T", 0.5, 4.1, 1.3, 1.4]]
           }
-        ]
+        ],
+        "halfHip": 0.5,
+        "plinthColour": "#d8d4c9"
       },
       "walls": {
         "l1": [
@@ -47,8 +49,20 @@
           ["T", 0.88, 1, 1.1, 1.5],
           ["P", 0.5, 0.5]
         ],
-        "g1": [["T", 0.25, 1, 1.1, 1.5], ["T", 0.72, 1, 1.1, 1.5], ["T", 0.5, 4.2, 1.6, 1.3]],
-        "g-1": [["T", 0.25, 1, 1.1, 1.5], ["T", 0.72, 1, 1.1, 1.5], ["T", 0.5, 4.2, 1.6, 1.3]],
+        "g1": [
+          ["T", 0.25, 1, 1.1, 1.5],
+          ["T", 0.72, 1, 1.1, 1.5],
+          ["T", 0.5, 3.7, 1.5, 1.2],
+          ["k", 0.2, 3.8, 0.6, 0.8],
+          ["k", 0.8, 3.8, 0.6, 0.8]
+        ],
+        "g-1": [
+          ["T", 0.25, 1, 1.1, 1.5],
+          ["T", 0.72, 1, 1.1, 1.5],
+          ["T", 0.5, 3.7, 1.5, 1.2],
+          ["k", 0.2, 3.8, 0.6, 0.8],
+          ["k", 0.8, 3.8, 0.6, 0.8]
+        ],
         "l-1": [["T", 0.2, 1, 1.1, 1.5], ["T", 0.4, 1, 1.1, 1.5], ["T", 0.8, 1, 1.1, 1.5], ["D", 0.6, 0.2]]
       }
     },
@@ -141,15 +155,20 @@
     "trees": [
       ["broadleaf", -262, -3492, 10],
       ["broadleaf", -259, -3498, 9],
-      ["broadleaf", -237, -3506, 5],
-      ["broadleaf", -231, -3508, 5],
-      ["broadleaf", -226, -3503, 5],
-      ["broadleaf", -222, -3508, 4],
       ["broadleaf", -262, -3545, 11],
       ["broadleaf", -268, -3541, 12],
       ["broadleaf", -271, -3536, 11],
       ["broadleaf", -269, -3548, 12],
-      ["broadleaf", -265, -3530, 10]
-    ]
+      ["broadleaf", -265, -3530, 10],
+      ["fruit", -238, -3506, 4.6],
+      ["fruit", -231, -3508, 3],
+      ["broadleaf", -226, -3505, 3.2],
+      ["fruit", -223, -3509, 3]
+    ],
+    "clear": [
+      [[-252, -3516.5], [-214, -3514], [-214, -3500], [-250, -3500]],
+      [[-250, -3531], [-212, -3533], [-212, -3516], [-250, -3517]]
+    ],
+    "bushes": [["bush", -246.6, -3501.4, 1.5], ["bush", -242.8, -3502.4, 1.5], ["bush", -228.6, -3506.6, 2.2]]
   }
 }
