@@ -1,0 +1,41 @@
+{
+  "id": "BORRE-234",
+  "title": "Lavt skur ved jordet på Hallingstad",
+  "facts": ["Lavt skur av grå bord med mørkt, mosegrodd tak, i kanten av jordet bak tunet"],
+  "sources": [
+    "Widerøes skråfoto nr. 128834 fra 24. juni 1959 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hva det ble brukt til", "Når det ble revet", "Farger: begge bildene er svart-hvite"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [-18.7, -372.4, 0.96, 5.8, 2.4, 1.7, 2.3],
+      "shape": "gable",
+      "wall": "untreated",
+      "roof": "#4b463d",
+      "isOutbuilding": true,
+      "parts": {
+        "boarded": true,
+        "annexes": [
+          {
+            "face": "g",
+            "back": true,
+            "from": -0.8,
+            "to": 0.8,
+            "out": 2.2,
+            "high": 0.75,
+            "roof": "flat",
+            "roofColour": "#c9c6bb"
+          }
+        ]
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [["G2", 0.4, 0.05, 0.9, 1.5]],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ]
+}
