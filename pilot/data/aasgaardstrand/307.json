@@ -1,0 +1,31 @@
+{
+  "id": "AASGAARDSTRAND-307",
+  "title": "Lite uthus med rustent tak",
+  "facts": [
+    "Lite uthus med rustrødt blikktak i enden av hageveien",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115563)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord", "Hva uthuset ble brukt til"],
+  "basis": "photo",
+  "colours": "Umalte bord og rustrødt tak",
+  "address": "Lønneveien 6",
+  "property": "2/830",
+  "buildings": [
+    {
+      "box": [-290.7, -3594, 0.04, 7.4, 5, 2.2, 3.3],
+      "shape": "gable",
+      "wall": "#8a7a6a",
+      "roof": "#7d3b33",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.2 },
+      "walls": { "l1": [["D", 0.4, 0.05]] }
+    }
+  ]
+}
