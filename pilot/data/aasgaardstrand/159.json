@@ -1,0 +1,54 @@
+{
+  "id": "AASGAARDSTRAND-159",
+  "title": "Rød hytte mellom granene",
+  "facts": ["Rød hytte med lyst tak og grønne vinduer, skjermet av høye graner"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115445, 115466)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Bildene er fra 1963. Loddfotoet viser de samme takene i 1960", "Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Rød med gråhvitt tak",
+  "address": "Edvard Munchs gate 36",
+  "property": "2/266",
+  "buildings": [
+    {
+      "box": [244.2, -3169.6, 1.5, 9.8, 6.4, 2.7, 4.9],
+      "shape": "gable",
+      "wall": "#8f2f33",
+      "roof": "#9aa19d",
+      "isOld": true,
+      "parts": { "plinth": 0.6, "chimneys": [[-1, 0, "brick"]] },
+      "walls": {
+        "l1": [["F", 0.25, 1, 1.2, 1.1], ["D", 0.55, 0.2], ["F", 0.8, 1, 1.2, 1.1]],
+        "g-1": [["F", 0.5, 1, 1.2, 1.1]],
+        "g1": [["F", 0.5, 1, 1.2, 1.1]],
+        "l-1": [["F", 0.3, 1, 1.1, 1.1], ["F", 0.7, 1, 1.1, 1.1]]
+      }
+    },
+    {
+      "box": [253, -3158.6, 1.5, 5.2, 3.4, 2.1, 2.8],
+      "shape": "gable",
+      "wall": "#94282e",
+      "roof": "#b5464a",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "l1": [["L", 0.5, 0.05, 2, 1.9, "#94282e"]] }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[238, -3178, 12]],
+    "trees": [
+      ["spruce", 239, -3178, 14],
+      ["spruce", 234, -3174, 12],
+      ["spruce", 236, -3164, 13],
+      ["spruce", 243, -3157, 14],
+      ["spruce", 246, -3151, 14],
+      ["spruce", 250, -3164, 12],
+      ["spruce", 249, -3180, 9],
+      ["spruce", 239, -3153, 10],
+      ["spruce", 232, -3160, 12]
+    ]
+  }
+}
