@@ -1,0 +1,68 @@
+{
+  "id": "AASGAARDSTRAND-012",
+  "title": "Hvitt hus med valmet tak og kvist",
+  "facts": ["Huset har to ulike tak: rød tegl på den søndre delen og grå stein på den nordre"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002627)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115472)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "address": "Smalgangen 2A",
+  "property": "113/14",
+  "buildings": [
+    {
+      "box": [380.1, -3754.2, -1.48, 9.4, 9.4, 4, 7.4],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#9a5c48",
+      "isOld": true,
+      "base": 15.2,
+      "parts": {
+        "plinth": 0.4,
+        "chimneys": [[1.2, 0.2, "brick"]],
+        "wings": [
+          {
+            "from": -0.6,
+            "to": 4.4,
+            "out": 1.2,
+            "eave": 6,
+            "ridge": 7.3,
+            "shape": "hip",
+            "back": true,
+            "features": [
+              ["T", 0.3, 4.8, 0.95, 1.2],
+              ["T", 0.75, 4.8, 0.95, 1.2],
+              ["T", 0.3, 1.7, 0.95, 1.4],
+              ["D", 0.75, 0.5]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [["T", 0.18, 1.7, 1, 1.5]],
+        "l1": [["T", 0.25, 1.7, 1, 1.4], ["T", 0.7, 1.7, 1, 1.4]],
+        "g1": [["T", 0.3, 1.7, 1, 1.4], ["T", 0.7, 1.7, 1, 1.4], ["T", 0.5, 4.6, 1, 1.2]]
+      }
+    },
+    {
+      "box": [379.3, -3744.6, -1.48, 9.8, 9, 3.9, 7.3],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#86837d",
+      "isOld": true,
+      "base": 15.2,
+      "parts": { "plinth": 0.4, "chimneys": [[0.8, 0.2, "brick"]] },
+      "walls": {
+        "l-1": [["T", 0.2, 1.7, 1, 1.4], ["T", 0.75, 1.7, 1, 1.4], ["D", 0.5, 0.4]],
+        "l1": [["T", 0.25, 1.7, 1, 1.4], ["T", 0.7, 1.7, 1, 1.4]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [["broadleaf", 392, -3745, 9], ["broadleaf", 388, -3757, 5], ["fruit", 392, -3752, 4]],
+    "fences": [[[[385, -3734.5], [396, -3737.2]], "boards", 1.2]]
+  }
+}
