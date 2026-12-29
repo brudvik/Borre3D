@@ -5,10 +5,12 @@
     "Bygd i to etapper i første halvdel av 1700-tallet",
     "Huset har vært kro og gjestgiveri, kommunelokale, valglokale og bibliotek, og her var den første telefonstasjonen",
     "Sjømannsforeningen møttes her fra 1949 og kjøpte huset 9. mars 1960",
-    "Over inngangen mot Havnegata hang et langt, mørkt skilt"
+    "Over inngangen mot Havnegata hang et langt, mørkt skilt",
+    "Mellom 1960 og 1963 fikk huset nytt, oransje tegltak. Før det var taket mørkt rødbrunt"
   ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002626)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115457)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115472)",
     "Åsgårdstrand sjømannsforening (asgardstrand.no)",
     "Borreminne 1989 s. 30 og 37, og 2020 s. 39 og 46",
@@ -24,10 +26,10 @@
       "box": [364.6, -3697, -1.4, 17.2, 8, 4.85, 7.8],
       "shape": "gable",
       "wall": "white",
-      "roof": "#58382f",
+      "roof": "#9c5c34",
       "isOld": true,
       "base": 14.5,
-      "parts": { "plinth": 0.3, "chimneys": [[3.3, -0.1, "white"], [-4.9, -0.1, "white"]] },
+      "parts": { "plinth": 0.3, "chimneys": [[3.3, -0.1, "zinc"], [-4.9, -0.1, "zinc"]] },
       "walls": {
         "l-1": [
           ["T", 0.12, 3.35, 1.1, 1.25],
@@ -68,7 +70,7 @@
       ["broadleaf", 374.5, -3709.5, 12],
       ["broadleaf", 372.5, -3700, 8],
       ["broadleaf", 375, -3680, 9],
-      ["broadleaf", 378, -3687, 8]
+      ["spruce", 376.4, -3688.4, 9]
     ],
     "fences": [[[[371.5, -3703.2], [376, -3701], [378.5, -3696.5]], "boards", 1.1]]
   }

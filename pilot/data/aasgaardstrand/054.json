@@ -4,7 +4,7 @@
   "facts": ["Hvit villa med balkong over inngangen og utsikt over byen"],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002694, H-007)",
-    "Fargefoto fra fly av Widerøe 20. juli 1963 (115596)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115472, 115596)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
   ],
@@ -47,22 +47,37 @@
         "g-1": [["T", 0.3, 2.3, 1, 1.4], ["T", 0.7, 2.3, 1, 1.4], ["T", 0.5, 5.2, 1, 1.2]],
         "l-1": [["T", 0.2, 2.3, 1, 1.4], ["T", 0.5, 2.3, 1, 1.4], ["T", 0.8, 2.3, 1, 1.4]]
       }
+    },
+    {
+      "box": [130.4, -3730.2, 1.36, 5, 4, 2.2, 3.8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#4a3f3f",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "l1": [["k", 0.5, 1.1, 0.6, 0.7]], "l-1": [], "g1": [], "g-1": [] }
     }
   ],
   "garden": {
     "fences": [
       [[[112.2, -3741], [134.4, -3716.2]], "stone", 1],
+      [[[163.2, -3704.7], [159.6, -3724.4], [156.4, -3738.4], [155.8, -3752]], "stone", 0.7],
       [[[141.8, -3702.8], [146, -3697.6], [150, -3697.2], [163, -3700]], "stone", 1]
     ],
     "trees": [
       ["broadleaf", 146, -3706.5, 12],
       ["broadleaf", 136, -3710, 9],
       ["broadleaf", 152, -3712, 8],
-      ["fruit", 150, -3735, 4],
-      ["fruit", 140, -3737, 4],
-      ["fruit", 128, -3732, 4],
-      ["spruce", 158, -3706, 9]
+      ["broadleaf", 150, -3734.5, 6.5],
+      ["broadleaf", 141.5, -3736.5, 6.5],
+      ["fruit", 128, -3734, 4.5],
+      ["spruce", 158, -3706, 9],
+      ["broadleaf", 146, -3739.4, 6],
+      ["broadleaf", 153.4, -3739.8, 6],
+      ["broadleaf", 155.6, -3729.4, 5.5]
     ],
-    "flagpoles": [[152, -3726, 10]]
+    "flagpoles": [[152, -3726, 10]],
+    "gone": [[155.4, -3728.8], [155.3, -3733.6]]
   }
 }

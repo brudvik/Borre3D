@@ -4,6 +4,7 @@
   "facts": ["Lite hvitt hus midt i krysset mellom Havnegata og Edvard Munchs gate"],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002626, 002668)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115457)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115472)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
@@ -27,5 +28,6 @@
         "l-1": [["T", 0.3, 1, 0.9, 1.1], ["T", 0.7, 1, 0.9, 1.1]]
       }
     }
-  ]
+  ],
+  "garden": { "fences": [[[[323.2, -3698.6], [327.2, -3694.6]], "masonry", 1.1]] }
 }

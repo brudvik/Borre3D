@@ -6,6 +6,7 @@
   ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002654, 002626)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115456)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115470)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
@@ -20,12 +21,12 @@
       "box": [374.7, -3631, 0.4, 10.4, 5.8, 4.5, 7],
       "shape": "gable",
       "wall": "white",
-      "roof": "#b2aea6",
+      "roof": "#9b9086",
       "isOld": true,
       "base": 11.4,
       "parts": {
         "plinth": 0.4,
-        "chimneys": [[1, 0, "brick"]],
+        "chimneys": [],
         "wings": [
           {
             "from": -4.6,
@@ -60,7 +61,7 @@
       "box": [372.7, -3623.8, 0.38, 8.6, 5.4, 3.1, 5.4],
       "shape": "gable",
       "wall": "white",
-      "roof": "#784a38",
+      "roof": "#7d5145",
       "isOld": true,
       "base": 12.2,
       "parts": {

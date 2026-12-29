@@ -1,9 +1,10 @@
 {
   "id": "AASGAARDSTRAND-035",
   "title": "Hvitt hus med høy grunnmur",
-  "facts": ["Hvitt hus over en høy kjeller mot hagen"],
+  "facts": ["Hvitt hus over en høy kjeller mot hagen", "Over den nederste delen av taket mot hagen lå det grå plater"],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002667)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115457)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115472)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
@@ -14,7 +15,7 @@
   "property": "113/1",
   "buildings": [
     {
-      "box": [340.5, -3683.8, -1.54, 9, 8, 4.6, 7.5],
+      "box": [339.8, -3683.8, -1.54, 9, 6.4, 4.6, 7.5],
       "shape": "gable",
       "wall": "white",
       "roof": "#674031",
@@ -23,15 +24,24 @@
       "parts": {
         "plinth": 1.7,
         "chimneys": [[0.7, 0.2, "white"]],
-        "annexes": [{"face": "l", "from": 2.6, "to": 4.4, "out": 2.6, "high": 4, "low": 2.3, "back": true}]
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": -4.5,
+            "to": 4.5,
+            "out": 2,
+            "high": 4.5,
+            "low": 3.7,
+            "roof": "lean",
+            "roofColour": "#a3a6a6",
+            "sheet": true,
+            "features": [["T", 0.2, 2.5, 0.9, 1.1], ["T", 0.53, 2.5, 0.9, 1.1], ["O", 0.55, 0.2, 1.4, 1.4]]
+          }
+        ]
       },
       "walls": {
-        "l-1": [
-          ["T", 0.2, 2.5, 0.9, 1.25],
-          ["T", 0.53, 2.5, 0.9, 1.25],
-          ["k", 0.68, 2.8, 0.6, 0.7],
-          ["O", 0.55, 0.2, 1.4, 1.4]
-        ],
+        "l-1": [],
         "g1": [["T", 0.3, 2.5, 0.9, 1.25], ["T", 0.7, 2.5, 0.9, 1.25], ["T", 0.5, 5.2, 0.9, 1.1]],
         "l1": [["T", 0.2, 2.5, 0.9, 1.25], ["T", 0.5, 2.5, 0.9, 1.25], ["T", 0.8, 2.5, 0.9, 1.25]]
       }

@@ -4,6 +4,7 @@
   "facts": ["Langt, lavt hvitt hus med klatreplanter oppover veggen mot fjorden"],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002667, 002654)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115455, 115456)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115470)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
@@ -23,7 +24,7 @@
       "base": 15.8,
       "parts": {
         "plinth": 0.4,
-        "chimneys": [[-0.4, 0, "brick"]],
+        "chimneys": [[-0.4, 0, "zinc"]],
         "wings": [
           {
             "from": 0.2,
@@ -46,7 +47,7 @@
             "low": 2.2,
             "roof": "lean",
             "wall": "white",
-            "roofColour": "#7f5141",
+            "roofColour": "#8f5236",
             "features": [["G", 0.4, 0.9, 1.8, 1.1], ["D", 0.85, 0.05]]
           }
         ]

@@ -1,10 +1,14 @@
 {
   "id": "AASGAARDSTRAND-052",
   "title": "Høy hvit villa i Toldergata",
-  "facts": ["Høy hvit villa med gavl mot øst, og et lite hvitt uthus i hagen"],
+  "facts": [
+    "Høy hvit villa med gavl mot øst og en bred utbygning mot gata. Over inngangen er det et lite, rødt tak",
+    "I hagen står et hvitt uthus med tilbygg, en flaggstang og gamle frukttrær",
+    "En hvit mur skiller hagen fra Toldergata"
+  ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002694, H-007)",
-    "Fargefoto fra fly av Widerøe 20. juli 1963 (115458A, 115474)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115472, 115473, 115596)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
   ],
@@ -14,34 +18,36 @@
   "property": "112/6",
   "buildings": [
     {
-      "box": [165.9, -3754.3, -0.05, 10.6, 8.4, 6, 8.7],
+      "box": [164.9, -3754.6, -0.05, 9.2, 8.2, 6, 8.7],
       "shape": "gable",
       "wall": "white",
       "roof": "#57362f",
       "isOld": true,
-      "base": 33,
+      "base": 32.7,
       "parts": {
-        "plinth": 0.8,
-        "chimneys": [[-1, 0.2, "brick"]],
+        "plinth": 0.6,
+        "chimneys": [[0.4, 0.3, "white"]],
         "wings": [
           {
-            "from": -4.8,
-            "to": -0.2,
-            "out": 1.7,
+            "from": -4.6,
+            "to": 0.4,
+            "out": 2,
             "eave": 6,
-            "ridge": 8.1,
-            "features": [["T", 0.5, 4.3, 1.2, 1], ["T", 0.5, 1.8, 1.2, 1.1]]
+            "ridge": 8.2,
+            "features": [["T", 0.6, 4.2, 0.9, 1.2], ["D", 0.6, 0.5, 0.95, 2.05, "#9a5b33"], ["k", 0.25, 4.3, 0.4, 0.7]]
           }
-        ]
+        ],
+        "annexes": [{"face": "l", "from": 0.6, "to": 4.4, "out": 1.9, "high": 0.7, "low": 0.7, "roof": "deck"}]
       },
       "walls": {
         "g1": [
-          ["T", 0.18, 4.3, 1.2, 1],
-          ["T", 0.75, 4.3, 1.2, 1],
-          ["k", 0.58, 4.4, 0.5, 0.8],
+          ["T", 0.18, 4.2, 1.2, 1.1],
+          ["A", 0.68, 3.1, 2.6, 0.9],
+          ["D", 0.75, 3.2, 0.8, 2],
+          ["T", 0.6, 4.1, 0.9, 1.2],
           ["k", 0.5, 7, 0.4, 0.5],
-          ["T", 0.18, 1.8, 1.2, 1.1],
-          ["T", 0.75, 1.8, 1.2, 1.1]
+          ["T", 0.18, 1.6, 1.2, 1.1],
+          ["T", 0.75, 1.6, 1.2, 1.1]
         ],
         "l-1": [
           ["T", 0.25, 1.8, 1.1, 1.2],
@@ -49,22 +55,47 @@
           ["T", 0.25, 4.3, 1.1, 1],
           ["T", 0.7, 4.3, 1.1, 1]
         ],
-        "l1": [["T", 0.75, 1.8, 1.1, 1.1], ["T", 0.75, 4.3, 1.1, 1]]
+        "l1": [["T", 0.6, 4.2, 1, 1.1], ["D", 0.62, 0.6, 1.1, 2.1], ["T", 0.85, 1.6, 1, 1.2]]
       }
     },
     {
-      "box": [181, -3747, 0.1, 7, 4.6, 2.8, 5],
+      "box": [178.2, -3746.6, 0.05, 6.6, 4.4, 2.8, 4.9],
       "shape": "gable",
       "wall": "white",
       "roof": "#613531",
       "isOutbuilding": true,
-      "parts": { "plinth": 0.4 },
+      "parts": {
+        "plinth": 0.3,
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": -3.3,
+            "to": 3.3,
+            "out": 2.8,
+            "high": 2.6,
+            "low": 2.2,
+            "roof": "lean",
+            "roofColour": "#7d3a36"
+          }
+        ]
+      },
       "walls": { "g1": [["k", 0.42, 2.4, 0.4, 0.5], ["k", 0.58, 2.4, 0.4, 0.5]] }
     }
   ],
   "garden": {
-    "fences": [[[[155.5, -3765.3], [193.5, -3765.5]], "boards", 1.1]],
-    "flagpoles": [[173.5, -3761.5, 10]],
-    "trees": [["fruit", 172, -3764, 4], ["fruit", 178, -3757, 4], ["fruit", 186, -3755, 4]]
+    "fences": [[[[155.8, -3753.4], [155.7, -3765.5], [175, -3766], [195.8, -3766.3]], "masonry", 1.1]],
+    "flagpoles": [[175.4, -3757.8, 10]],
+    "poles": [[191.2, -3767, 8]],
+    "trees": [
+      ["fruit", 172.4, -3761.2, 5],
+      ["fruit", 178.1, -3752.8, 5.5],
+      ["fruit", 186, -3755, 4.5],
+      ["fruit", 184, -3761.5, 4.5],
+      ["broadleaf", 174, -3746, 6]
+    ],
+    "bushes": [["bush", 160, -3763.4, 1.4], ["bush", 166.5, -3763.6, 1.2], ["bush", 180, -3763.6, 1.5]],
+    "beds": [[[[183.5, -3750.5], [187.5, -3750.2]], 3]],
+    "gone": [[178.5, -3761.9], [175.3, -3762.1], [163.7, -3742.5], [167.2, -3742.0], [186.7, -3744.0]]
   }
 }

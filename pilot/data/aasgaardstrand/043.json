@@ -4,6 +4,7 @@
   "facts": ["Lavt hvitt hus med tegltak langs Edvard Munchs gate, med et uthus i forlengelsen"],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002627, 002667)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115457)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115595)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
@@ -39,5 +40,5 @@
       "base": 24.4
     }
   ],
-  "garden": { "trees": [["broadleaf", 318, -3667, 3.5]] }
+  "garden": { "bushes": [["bush", 318.6, -3667.4, 2.4], ["bush", 320.8, -3672.4, 1.5]] }
 }

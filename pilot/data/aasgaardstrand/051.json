@@ -1,27 +1,27 @@
 {
   "id": "AASGAARDSTRAND-051",
-  "title": "Gult hus med oppløft",
+  "title": "Blått hus med oppløft",
   "facts": [
-    "Nytt gult trehus med rosa taktegl og bredt oppløft mot fjorden",
-    "På et bilde fra 1963 er huset malt blått"
+    "Trehus med rosa taktegl og bredt oppløft mot fjorden, bygd like før 1960",
+    "Sommeren 1960 var huset okergult. Tre år senere var det malt blått og hadde fått balkong og en murt terrasse"
   ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002694, H-007)",
-    "Fargefoto fra fly av Widerøe 20. juli 1963 (115471, 115596)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115471, 115472, 115596)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
   ],
   "missing": ["Veggen mot vest"],
   "basis": "photo",
-  "colours": "Okergult med hvite vinduer i 1960",
+  "colours": "Blått med hvite vinduer i 1963, okergult i 1960",
   "address": "Grev Wedels gate 8B",
   "property": "114/62",
   "buildings": [
     {
       "box": [169.5, -3729, 1.39, 10.4, 8.6, 4.7, 7.8],
       "shape": "gable",
-      "wall": "#cd9632",
-      "roof": "#9b7269",
+      "wall": "#56627c",
+      "roof": "#a4694f",
       "base": 33.6,
       "parts": {
         "plinth": 0.6,
@@ -29,12 +29,24 @@
         "dormers": [
           {
             "at": 0,
-            "width": 4.2,
-            "sill": 4.75,
-            "eave": 5.95,
-            "ridge": 7.2,
+            "width": 4.4,
+            "sill": 4.7,
+            "eave": 6.1,
+            "ridge": 7.6,
             "shape": "lean",
-            "features": [["G", 0.5, 4.9, 1.9, 0.9]]
+            "features": [["G", 0.5, 4.95, 2.2, 0.95]]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -4.6,
+            "to": 0.8,
+            "out": 2.8,
+            "high": 0.75,
+            "low": 0.75,
+            "roof": "deck",
+            "wall": "#dcdad2"
           }
         ]
       },
@@ -49,13 +61,19 @@
         ],
         "g1": [["T", 0.3, 1.9, 1.1, 1.1], ["T", 0.25, 4.7, 1.1, 1.1], ["T", 0.6, 4.7, 1.1, 1.1]],
         "g-1": [
-          ["T", 0.3, 1.8, 1.1, 1.1],
-          ["T", 0.7, 1.8, 1.1, 1.1],
-          ["T", 0.35, 4.7, 1.1, 1.1],
-          ["T", 0.65, 4.7, 1.1, 1.1]
+          ["T", 0.3, 1.6, 1.1, 1.1],
+          ["T", 0.75, 1.6, 1, 0.8],
+          ["A", 0.42, 3.6, 3, 0.9, "#e4e4e0"],
+          ["D", 0.32, 3.7, 0.8, 2],
+          ["T", 0.5, 4.4, 1.1, 1.3],
+          ["T", 0.65, 4.4, 1.1, 1.3]
         ],
         "l-1": [["T", 0.2, 1.8, 1, 1.1], ["T", 0.8, 1.8, 1, 1.1], ["D", 0.5, 0.6]]
       }
     }
-  ]
+  ],
+  "garden": {
+    "fences": [[[[189.6, -3723.6], [186.8, -3737.2], [165, -3738.2]], "rail", 0.8, null, "#d9c48a"]],
+    "bushes": [["bush", 186.4, -3738.6, 1], ["bush", 176.5, -3738.8, 0.8]]
+  }
 }

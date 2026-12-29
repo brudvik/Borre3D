@@ -4,6 +4,7 @@
   "facts": ["Hvitt trehus på høy grunnmur med fire like vinduer mot fjorden og glassveranda i sørenden"],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002654, 002626)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115455)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115470)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
@@ -23,7 +24,7 @@
       "parts": {
         "plinth": 0.9,
         "plinthColour": "#c9c6bd",
-        "chimneys": [[-1.2, 0, "brick"]],
+        "chimneys": [[-1.2, 0, "zinc"]],
         "annexes": [
           {
             "face": "g",

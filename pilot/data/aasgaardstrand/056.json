@@ -1,9 +1,10 @@
 {
   "id": "AASGAARDSTRAND-056",
-  "title": "Lite gråblått hus",
-  "facts": ["Lite, lyst gråblått hus mellom store trær"],
+  "title": "Lite, hvitt hus bak uthusene",
+  "facts": ["Lite, hvitt hus med lyst tak, bygd inntil bakgården mellom store trær", "En høy bjørk sto ved østgavlen"],
   "sources": [
-    "Fargefoto fra fly av Widerøe 19. juli 1960 (002694)",
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002694, H-007)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115596)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
   ],
@@ -13,24 +14,39 @@
   "property": "112/3",
   "buildings": [
     {
-      "box": [133, -3777.4, -0.03, 9, 8, 3.1, 6.2],
+      "box": [133.2, -3784.2, -0.02, 10, 5.3, 2.7, 4.8],
       "shape": "gable",
-      "wall": "#ccd6da",
-      "roof": "#555557",
+      "wall": "#dfe5e4",
+      "roof": "#8b8984",
       "isOld": true,
-      "parts": { "plinth": 0.4, "chimneys": [[-1, 0.2, "brick"]] },
+      "parts": {
+        "plinth": 0.35,
+        "chimneys": [[1.8, -0.3, "dark"]],
+        "dormers": [
+          {
+            "at": 1.6,
+            "width": 1.9,
+            "sill": 2.9,
+            "eave": 3.9,
+            "ridge": 4.6,
+            "shape": "gable",
+            "features": [["T", 0.5, 3, 0.8, 0.8]]
+          }
+        ]
+      },
       "walls": {
-        "l1": [["T", 0.25, 1, 1, 1.2], ["T", 0.75, 1, 1, 1.2], ["D", 0.5, 0.4]],
-        "g1": [["T", 0.3, 1, 1, 1.2], ["T", 0.7, 1, 1, 1.2], ["T", 0.5, 3.7, 0.9, 1.1]]
+        "l1": [["T", 0.2, 1, 1, 1.2], ["D", 0.5, 0.35], ["T", 0.8, 1, 1, 1.2]],
+        "g1": [["T", 0.5, 1, 1.2, 1.2], ["k", 0.5, 3.3, 0.5, 0.6]]
       }
     }
   ],
   "garden": {
     "trees": [
-      ["broadleaf", 126, -3781, 9],
-      ["broadleaf", 133, -3786, 9],
-      ["broadleaf", 141, -3787, 8],
-      ["broadleaf", 138.5, -3770.8, 4]
+      ["broadleaf", 139.6, -3773, 4.5],
+      ["birch", 140.9, -3787.6, 10],
+      ["broadleaf", 124.4, -3784.4, 8],
+      ["broadleaf", 134, -3790, 7],
+      ["broadleaf", 127.6, -3790.5, 7]
     ]
   }
 }

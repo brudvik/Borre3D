@@ -4,6 +4,7 @@
   "facts": ["Langt hvitt hus med teglrødt tak og en bred ark over midten, høyt over veien på en steinmur"],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002667, 002668)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115457)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115595)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
@@ -17,7 +18,7 @@
       "box": [312.7, -3682, -1.27, 13, 7.6, 3.3, 6.5],
       "shape": "gable",
       "wall": "white",
-      "roof": "#68392c",
+      "roof": "#663f36",
       "isOld": true,
       "base": 24,
       "parts": {
@@ -47,5 +48,16 @@
       }
     }
   ],
-  "garden": { "flagpoles": [[319.5, -3684, 10]], "trees": [["fruit", 306, -3690.5, 3.5], ["fruit", 319, -3675, 3.5]] }
+  "garden": {
+    "fences": [
+      [
+        [[324.4, -3659.8], [326.2, -3668], [327.4, -3675], [326.4, -3681.6], [322, -3688], [314.8, -3696.8]],
+        "masonry",
+        0.9
+      ],
+      [[[314.4, -3675.6], [313.6, -3673]], "boards", 1.7]
+    ],
+    "bushes": [["whiteBush", 319.6, -3683, 2.4], ["bush", 318.4, -3676.4, 1.4]],
+    "trees": [["fruit", 306, -3690.5, 3.5]]
+  }
 }

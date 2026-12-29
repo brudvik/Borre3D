@@ -1,9 +1,14 @@
 {
   "id": "AASGAARDSTRAND-111",
   "title": "Hvitt hus bak den store kastanjen",
-  "facts": ["Hvitt hus med mørkt tegltak, nesten skjult bak en stor kastanje ved gata"],
+  "facts": [
+    "Hvitt hus med mørkt tegltak, nesten skjult bak en stor kastanje ved gata",
+    "I 1960 var et skur bak huset under bygging. I 1963 hadde det fått flatt, grått tak",
+    "Et høyt, hvitt bordgjerde fulgte svingen rundt hele tomta"
+  ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002653, 002654)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115469)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115595)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
@@ -18,7 +23,7 @@
       "box": [288, -3514.8, -1.08, 8.6, 7.4, 2.7, 6],
       "shape": "gable",
       "wall": "white",
-      "roof": "#4d3f3d",
+      "roof": "#7a5546",
       "isOld": true,
       "base": 22.7,
       "parts": { "plinth": 0.4, "chimneys": [[0, 0, "brick"]] },
@@ -40,17 +45,20 @@
       "walls": { "l1": [["D", 0.5, 0.1]] }
     },
     {
-      "box": [277.6, -3505.3, 0.42, 7, 4.6, 2.3, 2.7],
-      "shape": "gable",
-      "wall": "#6b2f33",
-      "roof": "#a9a7a1",
+      "box": [277.8, -3504.6, 0.42, 7.4, 5.4, 2.3, 2.5],
+      "shape": "flat",
+      "wall": "#cfccc4",
+      "roof": "#a3a5a4",
       "isOutbuilding": true,
       "parts": { "plinth": 0.1 },
-      "walls": { "l1": [["D", 0.4, 0.05]] }
+      "walls": { "l1": [["O", 0.3, 0.1, 2.2, 2]], "l-1": [], "g1": [], "g-1": [] }
     }
   ],
   "garden": {
     "trees": [["broadleaf", 294, -3512, 11], ["broadleaf", 274, -3520, 7]],
-    "fences": [[[[270.8, -3499.6], [280, -3498.6], [289, -3498.2]], "boards", 1.2]]
+    "fences": [
+      [[[270.8, -3499.6], [280, -3498.6], [289, -3498.2]], "grey", 1.4],
+      [[[289, -3498.2], [293.6, -3503], [295.6, -3509], [295.4, -3519.4], [293.4, -3524.4]], "boards", 1.4]
+    ]
   }
 }

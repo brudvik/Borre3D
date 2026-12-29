@@ -3,60 +3,75 @@
   "title": "Funkisvilla med grønn gesims",
   "facts": [
     "Funksjonalistisk villa i tre etasjer mot fjorden, med flatt tak og takterrasse i sørenden",
-    "Et av få hus i byen med flatt tak"
+    "Et av få hus i byen med flatt tak",
+    "Hvite møbler og et lite steinbed på plenen nedenfor er med på bildet fra 1963"
   ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002653)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115455, 115456)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115470)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
   ],
   "missing": ["Veggene mot vest og nord"],
   "basis": "photo",
-  "colours": "Kremgult øverst og hvitt nederst, med grønn gesims",
+  "colours": "Gulbeige bord øverst, hvit mur nederst og grønn gesims",
   "address": "Bugges gate 2A",
   "property": "114/32",
   "buildings": [
     {
       "box": [350.8, -3551.4, -1.35, 6.4, 8.6, 7.3, 7.5],
       "shape": "flat",
-      "wall": "#ded6b8",
+      "wall": "#e9e6de",
       "roof": "#6a726e",
       "base": 12.6,
       "parts": { "plinth": 0.2, "trim": "#3f6b58", "chimneys": [] },
       "walls": {
         "l-1": [
+          ["X", 0.5, 4.75, 6.36, 2.5, "#d6c396"],
           ["G", 0.5, 5.2, 2.3, 1.3],
           ["F", 0.18, 2.6, 0.7, 1.4],
           ["F", 0.5, 2.6, 1.8, 1.4],
           ["F", 0.82, 2.6, 0.7, 1.4],
           ["D", 0.5, 0.1],
-          ["k", 0.25, 0.8, 0.6, 0.9],
-          ["k", 0.75, 0.8, 0.6, 0.9]
+          ["k", 0.25, 0.8, 0.5, 1, "#c9a84a"],
+          ["k", 0.75, 0.8, 0.5, 1, "#c9a84a"]
         ],
-        "g1": [["F", 0.4, 5.2, 1.1, 1.2]],
-        "g-1": [["F", 0.3, 5.2, 1.1, 1.2], ["F", 0.3, 2.6, 1.1, 1.2]],
-        "l1": [["F", 0.3, 5.2, 1.1, 1.2], ["F", 0.7, 5.2, 1.1, 1.2]]
+        "g1": [["X", 0.5, 4.75, 8.56, 2.5, "#d6c396"], ["F", 0.4, 5.2, 1.1, 1.2]],
+        "g-1": [["X", 0.5, 4.75, 8.56, 2.5, "#d6c396"], ["F", 0.3, 5.2, 1.1, 1.2], ["F", 0.3, 2.6, 1.1, 1.2]],
+        "l1": [["X", 0.5, 4.75, 6.36, 2.5, "#d6c396"], ["F", 0.3, 5.2, 1.1, 1.2], ["F", 0.7, 5.2, 1.1, 1.2]]
       }
     },
     {
       "box": [349, -3555.8, -1.35, 3.2, 6.4, 7.3, 7.5],
       "shape": "flat",
-      "wall": "#ded6b8",
+      "wall": "#e9e6de",
       "roof": "#6a726e",
       "base": 12.6,
       "parts": { "plinth": 0.2, "trim": "#3f6b58", "chimneys": [[0, 0, "brick"]] },
-      "walls": { "l-1": [["F", 0.5, 2.6, 0.9, 0.9]] }
+      "walls": {
+        "l-1": [["X", 0.5, 4.75, 3.16, 2.5, "#d6c396"], ["F", 0.5, 2.6, 0.9, 0.9], ["F", 0.4, 5.1, 0.8, 1.3]],
+        "g1": [["X", 0.5, 4.75, 6.36, 2.5, "#d6c396"]],
+        "l1": [["X", 0.5, 4.75, 3.16, 2.5, "#d6c396"]]
+      }
     },
     {
       "box": [348.2, -3559.3, -1.35, 4.4, 6.4, 5.1, 5.2],
       "shape": "flat",
-      "wall": "#ded6b8",
+      "wall": "#e9e6de",
       "roof": "#918e86",
       "base": 12.6,
       "parts": { "plinth": 0.2, "chimneys": [] },
-      "walls": { "l-1": [["F", 0.5, 2.6, 1.6, 1.4]], "g1": [["F", 0.5, 2.6, 1.4, 1.3]] }
+      "walls": {
+        "l-1": [["X", 0.5, 3.9, 4.36, 1.2, "#d6c396"], ["D", 0.6, 1.4, 1, 2.2, "#8a4438"]],
+        "g1": [["X", 0.5, 3.9, 6.36, 1.2, "#d6c396"], ["F", 0.4, 2.4, 0.8, 1.2]],
+        "l1": [["X", 0.5, 3.9, 4.36, 1.2, "#d6c396"]]
+      }
     }
   ],
-  "garden": { "flagpoles": [[357.5, -3546.5, 10]], "trees": [["broadleaf", 342, -3563, 8], ["broadleaf", 350, -3566, 5]] }
+  "garden": {
+    "flagpoles": [[357.5, -3546.5, 10]],
+    "trees": [["broadleaf", 350, -3566, 5], ["broadleaf", 340, -3567, 6], ["fruit", 357, -3556, 3.5]],
+    "cars": [[343, -3562.6, "van", "#d9d9d2", 200]]
+  }
 }

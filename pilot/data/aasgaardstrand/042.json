@@ -4,6 +4,7 @@
   "facts": ["Hvitt hus med bratt, mørkt tak og en liten glassveranda ut mot veien"],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002627, 002667)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115457, 115470)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115595)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
@@ -49,5 +50,10 @@
       }
     }
   ],
-  "garden": { "trees": [["broadleaf", 324.5, -3657, 5]] }
+  "garden": {
+    "flagpoles": [[320.4, -3657.4, 10]],
+    "trees": [["broadleaf", 316.8, -3657.2, 5.5]],
+    "bushes": [["bush", 322.4, -3655, 1.5]],
+    "fences": [[[[322.8, -3659.8], [314.6, -3661]], "masonry", 0.9]]
+  }
 }

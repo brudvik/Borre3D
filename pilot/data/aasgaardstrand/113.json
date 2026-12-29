@@ -4,6 +4,7 @@
   "facts": ["Hvitt hus med karnapp i to etasjer og rosa tegltak, og et rødt uthus bak"],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002667, 002627)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115455)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115455, 115456, 115595)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
@@ -18,7 +19,7 @@
       "box": [285.8, -3578.6, -1.53, 9.6, 8, 3.9, 7.3],
       "shape": "gable",
       "wall": "white",
-      "roof": "#8f675f",
+      "roof": "#a56a58",
       "isOld": true,
       "base": 25.8,
       "parts": {
@@ -51,8 +52,8 @@
     {
       "box": [278.2, -3567.8, -1.51, 6, 5.2, 2.6, 4.5],
       "shape": "gable",
-      "wall": "#7a2a30",
-      "roof": "#65433b",
+      "wall": "#6f3a34",
+      "roof": "#6a423a",
       "isOutbuilding": true,
       "isOld": true,
       "parts": { "plinth": 0.2, "chimneys": [[0, 0, "brick"]] },
