@@ -34,9 +34,11 @@ export function addFeature(house, face, side, [k, u, Y, W, H, f]) {
     H = H || WINDOW_SIZES[k][1];
     const frames = f && k != 'Y' ? paint(f) : frameMat;
     const br = k == 'K' || k == 'k' ? 0.07 : 0.12;
-    part(W + 2 * br, H + 2 * br, 0.06, frames, 0, Y - br, 0.03);
-    part(W, H, 0.05, house.isBare ? outhouseGlass() : windowMaterial(), 0, Y, 0.05);
-    const p = (a, c, g, j) => part(g, j, 0.05, frames, a, c, 0.062);
+    // the glass lies some centimetres inside the casing
+    for (const q of [-1, 1]) part(br, H + 2 * br, 0.09, frames, (q * (W + br)) / 2, Y - br, 0.053);
+    for (const y of [Y - br, Y + H]) part(W, br, 0.09, frames, 0, y, 0.053);
+    part(W, H, 0.05, house.isBare ? outhouseGlass() : windowMaterial(), 0, Y, 0.037);
+    const p = (a, c, g, j) => part(g, j, 0.04, frames, a, c, 0.062);
     if (k == 'T' || k == 't') {
       p(0, Y, 0.07, H);
       p(0, Y + H * 0.66, W, 0.06);

@@ -4,24 +4,36 @@
 import { addHalfHip, halfHipCut } from './half-hips.js';
 
 /**
+ * A downpipe: from the gutter in to the wall, and down to the ground.
+ *
+ * @param {Object} house - measurements and materials of the house
+ * @param {number} x - place along the house
+ * @param {number} side - side of the house, -1 or 1
+ * @param {number} top - height of the gutter
+ */
+function addDownpipe({ build, halfWidth, overhang, gutterMat, deep = 0 }, x, side, top) {
+  const [out, drop] = [overhang - 0.02, 0.32];
+  build.box(0.07, top - drop + deep, 0.07, gutterMat, x, -deep, side * (halfWidth + 0.1));
+  build.box(
+    0.07,
+    0.07,
+    Math.hypot(out, drop),
+    gutterMat,
+    x,
+    top - drop / 2 - 0.02,
+    side * (halfWidth + 0.09 + out / 2),
+    -side * Math.atan2(drop, out),
+  );
+}
+
+/**
  * Hipped roof with eaves and gutters.
  *
- * @param {Object} parts - measurements and materials of the building this belongs to
+ * @param {Object} house - measurements and materials of the building
  */
-export function addHippedRoof({
-  length,
-  width,
-  overhang,
-  halfWidth,
-  eaves,
-  slope,
-  build,
-  roofMat,
-  ridge,
-  trim,
-  boards = trim,
-  gutterMat,
-}) {
+export function addHippedRoof(house) {
+  const { length, width, overhang, halfWidth, eaves, slope, build, roofMat, ridge, trim, gutterMat } = house;
+  const { boards = trim } = house;
   const r = Math.max(0.4, (length - width) / 2),
     roofX = length / 2 + overhang,
     roofZ = halfWidth + overhang,
@@ -39,6 +51,9 @@ export function addHippedRoof({
     build.box(0.06, 0.16, 2 * roofZ, boards, q * roofX, y0 - 0.17, 0);
     build.box(2 * roofX, 0.09, 0.11, gutterMat, 0, y0 - 0.1, q * (roofZ + 0.07));
   }
+  // the town hall and other buildings that only borrow the roof have pipes of their own
+  if (house.hash != null && !house.isOutbuilding)
+    for (const q of [-1, 1]) addDownpipe(house, (q * length) / 2 - q * 0.05, q, y0 - 0.06);
   build.box(2 * roofX - 0.1, 0.04, 2 * roofZ - 0.1, trim, 0, y0 - 0.16, 0);
   build.box(2 * r + 0.2, 0.1, 0.24, roofMat, 0, ridge + 0.06, 0);
 }
@@ -110,8 +125,9 @@ export function addGabledRoof(house, openingsOn) {
         (e * (Z + cut[0])) / 2,
         e * Math.atan2(ridge - low, Z),
       );
-      if (!house.isOutbuilding)
-        build.box(0.07, low - 0.1, 0.07, gutterMat, f * (length / 2 - 0.05), 0.1, e * (halfWidth + 0.05));
+      const x = f * (length / 2 - 0.05);
+      const isOpen = openings.some(({ from, to }) => x > from - 0.1 && x < to + 0.1);
+      if (!house.isOutbuilding && !isOpen) addDownpipe(house, x, e, low);
     }
   }
   if (cut[0])
