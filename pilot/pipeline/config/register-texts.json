@@ -82,7 +82,12 @@
     "common": "Formen er målt med laser. ",
     "largeFact": "Storhaugene er rundt 40 meter brede og ble bygd mellom siste del av 600-tallet og ca. 900. Rundt foten går en bred grøft, der en del av jorda til haugen ble gravd opp. Det står fortsatt vann i deler av grøftene om vinteren.",
     "smallFact": "Haugen er en av de mindre i gravfeltet.",
-    "namedFact": "Navnet er fra Kartverkets stedsnavn.",
+    "namedFacts": [
+      "Haugen ligger for seg selv, midt i åkeren mellom kirken og Steinbrygga. Kartverket skriver Spillemannshaugen, og i Borreminne heter den Spellemannshaugen.",
+      "Haugen skal ha vært gravd ut uten at det ble funnet noe (Borreminne 2002).",
+      "Trær og høyt gras på haugen og den nyharvede åkeren rundt følger flyfotoet fra 18. mai 1964. Hvor hvert tre sto, og hva slags trær det var, er antatt."
+    ],
+    "namedSources": ["Kartverkets terrengmodell og stedsnavn", "Flyfoto 18. mai 1964, ©norgeibilder.no", "Borreminne 2002, s. 30–31"],
     "sources": ["Kartverkets terrengmodell", "Borreminne 1991, s. 37–47"],
     "missing": ["Haugnummer etter arkeologenes kart", "Bilder fra rundt 1960"]
   },

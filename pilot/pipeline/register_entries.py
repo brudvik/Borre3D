@@ -92,16 +92,17 @@ def landmark_entry(landmark):
 def mound_entry(number, mound, texts):
     """The entry of one burial mound in the park."""
     x, y, radius = mound
+    sources = texts["sources"]
     if radius >= 20:
-        title, fact = texts["large"], texts["largeFact"]
+        title, facts = texts["large"], [texts["largeFact"]]
     elif x < 500:
-        title, fact = texts["named"], texts["namedFact"]
+        title, facts, sources = texts["named"], texts["namedFacts"], texts["namedSources"]
     else:
-        title, fact = texts["small"], texts["smallFact"]
+        title, facts = texts["small"], [texts["smallFact"]]
     foot = _ground(x + radius, y)
     height = max(1.5, round(_ground(x, y) - foot + .4, 1))
-    return dict(name=f"haug_{number}", outbuilding=True, title=title, facts=[texts["common"] + fact],
-                sources=texts["sources"], missing=texts["missing"], basis="lidar",
+    return dict(name=f"haug_{number}", outbuilding=True, title=title, facts=[texts["common"] + facts[0], *facts[1:]],
+                sources=sources, missing=texts["missing"], basis="lidar",
                 boxes=[[x, y, 0, 1.5 * radius, 1.5 * radius, foot - .5, height]])
 
 
