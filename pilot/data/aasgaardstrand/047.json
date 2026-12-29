@@ -3,7 +3,8 @@
   "title": "Villa med søyleveranda",
   "facts": [
     "Stor villa med grått skifertak, halvvalmede gavler og et lite tårn med buede åpninger i begge etasjene, mot krysset",
-    "Hekk mot Toldergata og hvit mur mot Torvet. Tre slanke trær sto innenfor muren i 1963"
+    "Hekk mot Toldergata og hvit mur mot Torvet. Tre slanke trær sto innenfor muren i 1963",
+    "Bak villaen, inne i hagen, lå et langt uthus i to deler med hver sin takfarge, delvis dekket av klatreplanter"
   ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002668)",
@@ -93,11 +94,21 @@
     {
       "box": [242.5, -3746, 0.1, 8, 5, 2.1, 3.9],
       "shape": "gable",
-      "wall": "#6d4a40",
-      "roof": "#683f34",
+      "wall": "white",
+      "roof": "#6d4a40",
       "isOutbuilding": true,
       "isOld": true,
       "base": 27
+    },
+    {
+      "box": [249.6, -3743, 0.24, 8, 5.8, 2.3, 4.5],
+      "shape": "gable",
+      "wall": "#d9d8d0",
+      "roof": "#4f423e",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.2, "chimneys": [[0.6, 0, "dark"]] },
+      "walls": { "g1": [["D", 0.5, 0.1]], "l1": [["k", 0.5, 1, 0.8, 0.8]], "l-1": [], "g-1": [] }
     }
   ],
   "garden": {
@@ -107,7 +118,10 @@
       ["bush", 262, -3761.8, 2.2],
       ["bush", 266.5, -3761.4, 2.6],
       ["bush", 270.5, -3761, 2.4],
-      ["bush", 274, -3759.4, 2]
+      ["bush", 274, -3759.4, 2],
+      ["bush", 246, -3747.6, 2.2],
+      ["bush", 249.6, -3747, 2.4],
+      ["bush", 240, -3750.4, 2.4]
     ],
     "trees": [
       ["birch", 280.6, -3755.2, 6.5],

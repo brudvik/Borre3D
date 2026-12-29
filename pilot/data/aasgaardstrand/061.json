@@ -1,7 +1,10 @@
 {
   "id": "AASGAARDSTRAND-061",
-  "title": "Stor funkisvilla med orange markiser",
-  "facts": ["Stor hvit villa med mørkt valmtak, terrasse av stein og fire orange markiser mot fjorden"],
+  "title": "Stor funkisvilla med oransje markiser",
+  "facts": [
+    "Stor, hvit villa med blåsvart valmtak og fire oransje markiser foran soveromsvinduene i annen etasje",
+    "Stua stikker fram i den ene enden, med takterrasse over. Ved siden av den går en bred steinterrasse med trapp langs huset"
+  ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002675, 002654)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115457, 115595)",
@@ -18,23 +21,60 @@
       "box": [184.6, -3665.6, 1.35, 16, 10.2, 5.7, 8.3],
       "shape": "hip",
       "wall": "white",
-      "roof": "#2b2a33",
+      "roof": "#25242c",
       "base": 33.2,
-      "parts": { "plinth": 0.2, "chimneys": [[-3, 0, "white"], [3, 0, "white"]] },
+      "parts": {
+        "plinth": 0.2,
+        "chimneys": [[-3.4, -0.4, "white"], [3.4, -0.4, "white"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": 2,
+            "to": 7.4,
+            "out": 2.4,
+            "high": 3.3,
+            "low": 3.3,
+            "roof": "deck",
+            "wall": "white",
+            "features": [["G", 0.45, 0.9, 3.4, 1.5], ["k", 0.9, 1.2, 0.4, 1]]
+          },
+          {
+            "face": "l",
+            "from": -7.6,
+            "to": 2,
+            "out": 1.5,
+            "high": 3.15,
+            "low": 3.05,
+            "roof": "flat",
+            "roofColour": "#4a4644",
+            "open": true
+          },
+          {
+            "face": "l",
+            "from": -8,
+            "to": 2,
+            "out": 4.4,
+            "high": 0.35,
+            "low": 0.35,
+            "roof": "flat",
+            "wall": "#8f8780",
+            "roofColour": "#8f8880",
+            "sheet": true
+          }
+        ]
+      },
       "walls": {
         "l1": [
           ["F", 0.13, 3.75, 1.9, 1.1],
           ["F", 0.37, 3.75, 1.9, 1.1],
           ["F", 0.6, 3.75, 1.9, 1.1],
           ["F", 0.83, 3.75, 1.9, 1.1],
-          ["X", 0.13, 4.75, 2.2, 0.75, "#e0713f"],
-          ["X", 0.37, 4.75, 2.2, 0.75, "#e0713f"],
-          ["X", 0.6, 4.75, 2.2, 0.75, "#e0713f"],
-          ["X", 0.83, 4.75, 2.2, 0.75, "#e0713f"],
-          ["R", 0.5, 3, 14.5, 0.7],
-          ["G", 0.18, 0.5, 3.5, 2],
-          ["G", 0.48, 0.5, 3.5, 2],
-          ["G", 0.75, 0.6, 3.2, 1.3]
+          ["X", 0.13, 4.55, 2.3, 0.95, "#c9683f"],
+          ["X", 0.37, 4.55, 2.3, 0.95, "#c9683f"],
+          ["X", 0.6, 4.55, 2.3, 0.95, "#c9683f"],
+          ["X", 0.83, 4.55, 2.3, 0.95, "#c9683f"],
+          ["G", 0.2, 0.6, 3.4, 1.9],
+          ["G", 0.48, 0.6, 3.4, 1.9]
         ],
         "l-1": [
           ["T", 0.2, 1.2, 1.2, 1.2],
@@ -46,37 +86,51 @@
           ["D", 0.35, 0.3]
         ],
         "g1": [["T", 0.3, 3.9, 1.2, 1.1]],
-        "g-1": [
-          ["T", 0.3, 1.2, 1.2, 1.2],
-          ["T", 0.7, 1.2, 1.2, 1.2],
-          ["T", 0.3, 3.9, 1.2, 1.1],
-          ["T", 0.7, 3.9, 1.2, 1.1]
-        ]
+        "g-1": [["T", 0.3, 1.2, 1.1, 1.2], ["F", 0.72, 3.9, 0.9, 1.2], ["F", 0.25, 3.9, 1, 1.2]]
       }
     },
     {
-      "box": [183.6, -3652.6, -0.2, 11, 6.6, 3.1, 4.8],
-      "shape": "gable",
+      "box": [183.8, -3651.4, -0.2, 11.4, 8.4, 3.1, 5.4],
+      "shape": "hip",
       "wall": "white",
-      "roof": "#2b2a33",
+      "roof": "#25242c",
       "base": 33.4,
-      "parts": { "plinth": 0.3 },
-      "walls": { "g1": [["F", 0.4, 1.5, 1.9, 1]], "l1": [] }
+      "parts": { "plinth": 0.3, "chimneys": [[1.5, 0.4, "dark"]] },
+      "walls": {
+        "g1": [["F", 0.35, 1.3, 1.9, 1], ["F", 0.8, 1.3, 1, 1]],
+        "l1": [],
+        "l-1": [["F", 0.3, 1.3, 1, 1], ["D", 0.6, 0.3]],
+        "g-1": []
+      }
     }
   ],
   "garden": {
     "hedges": [[[[183.6, -3692.4], [219.5, -3700.8]], 1.8, 1.6], [[[226, -3655.5], [220.6, -3700]], 2.2, 2]],
-    "flagpoles": [[205, -3680, 13]],
-    "fences": [[[[192.8, -3661], [192, -3676], [195, -3678.8]], "stone", 0.5]],
+    "flagpoles": [[197.4, -3687.6, 13]],
+    "fences": [
+      [[[192.4, -3676.6], [195.2, -3680], [198, -3679.6]], "masonry", 0.9],
+      [[[227.8, -3664], [225.4, -3680], [223.6, -3693]], "masonry", 1.1]
+    ],
     "trees": [
       ["broadleaf", 207, -3659, 4],
       ["broadleaf", 209, -3664.5, 4],
-      ["broadleaf", 202.5, -3665.5, 3.5],
+      ["broadleaf", 203, -3667.5, 3.5],
       ["broadleaf", 171, -3664, 13],
       ["broadleaf", 170, -3679, 14],
       ["broadleaf", 176, -3686, 12],
-      ["broadleaf", 198, -3686, 5],
-      ["fruit", 206, -3691, 4.5]
+      ["broadleaf", 190.4, -3681.6, 5],
+      ["broadleaf", 203.6, -3685.4, 5.5],
+      ["broadleaf", 209.5, -3690, 5.5],
+      ["broadleaf", 214, -3684.5, 6],
+      ["broadleaf", 213, -3676, 5.5],
+      ["broadleaf", 215.5, -3669, 5]
+    ],
+    "bushes": [
+      ["bush", 200.2, -3654.6, 1.8],
+      ["bush", 201.4, -3658.6, 1.8],
+      ["bush", 200.4, -3681.5, 2],
+      ["bush", 206.6, -3694, 2.4],
+      ["bush", 212, -3696.4, 2.4]
     ]
   }
 }
