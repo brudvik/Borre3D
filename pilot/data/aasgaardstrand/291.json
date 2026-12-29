@@ -1,0 +1,61 @@
+{
+  "id": "AASGAARDSTRAND-291",
+  "title": "Stort lyst hus nederst i åsen",
+  "facts": [
+    "Lyst hus med stort, lysegrått tak rett ovenfor jordet",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115468, 115481)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Kremhvitt med lysegrått tak",
+  "address": "Damgata 27",
+  "property": "2/271",
+  "buildings": [
+    {
+      "box": [-43, -3250.6, -1.5, 12.8, 9.2, 3.6, 6.8],
+      "shape": "gable",
+      "wall": "#ebe6da",
+      "roof": "#b9b7b0",
+      "parts": { "plinth": 0.8, "chimneys": [[-1, 0.4, "white"]] },
+      "walls": {
+        "l-1": [
+          ["F", 0.15, 1, 1.2, 1.3],
+          ["F", 0.38, 1, 1.2, 1.3],
+          ["F", 0.62, 1, 1.2, 1.3],
+          ["F", 0.85, 1, 1.2, 1.3]
+        ],
+        "g1": [
+          ["F", 0.3, 1, 1.1, 1.1],
+          ["F", 0.7, 1, 1.1, 1.1],
+          ["F", 0.35, 4.2, 0.9, 1.1],
+          ["F", 0.65, 4.2, 0.9, 1.1]
+        ],
+        "g-1": [["F", 0.3, 1, 1.1, 1.1], ["F", 0.7, 1, 1.1, 1.1], ["F", 0.5, 4.2, 1.1, 1.1]],
+        "l1": [["D", 0.5, 0.2], ["F", 0.2, 1, 1.1, 1.1], ["F", 0.8, 1, 1.1, 1.1]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", -31, -3243, 7],
+      ["broadleaf", -33, -3260, 7],
+      ["broadleaf", -29, -3254, 8],
+      ["broadleaf", -56, -3221, 8],
+      ["broadleaf", -51, -3216, 8],
+      ["broadleaf", -44, -3222, 7],
+      ["broadleaf", -52, -3227, 7],
+      ["broadleaf", -28, -3228, 8],
+      ["broadleaf", -34, -3232, 7],
+      ["broadleaf", -55, -3240, 5],
+      ["broadleaf", -22, -3246, 7],
+      ["broadleaf", -18, -3236, 7],
+      ["broadleaf", -24, -3212, 8]
+    ]
+  }
+}
