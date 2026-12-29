@@ -142,6 +142,9 @@ const REPLACED = TOWN.flatMap(({ replaces = [] }) => replaces);
 /** Edges of gardens where the files list the trees themselves. */
 const CLEARED = TOWN.flatMap(({ garden }) => garden?.clear ?? []);
 
+/** Trees from the measurements of our time that the photos show were not there. */
+const GONE_TREES = TOWN.flatMap(({ garden }) => garden?.gone ?? []);
+
 /** Metres between a simple house and the place in a file that means it. */
 const SAME_PLACE = 1.5;
 
@@ -159,5 +162,8 @@ SCENE.farHouses = SCENE.farHouses.filter(
 );
 for (const list of ['westTrees', 'parkTrees', 'trees', 'bushes'])
   SCENE[list] = SCENE[list].filter(
-    ([, x, y]) => !isBuilt(x, y, 1.5) && !CLEARED.some((line) => isWithin(line, x, y)),
+    ([, x, y]) =>
+      !isBuilt(x, y, 1.5) &&
+      !CLEARED.some((line) => isWithin(line, x, y)) &&
+      !GONE_TREES.some(([a, b]) => Math.hypot(x - a, y - b) < 0.5),
   );
