@@ -1,0 +1,55 @@
+{
+  "id": "BORRE-025",
+  "title": "Hytte med to tak ved Steinbryggeveien",
+  "facts": [
+    "Lang, lav hytte med lyst tak, og et lavere tak foran mot sør. Slik ser den ut på flyfotoet fra 1964."
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Kart fra 1954 og 1964"
+  ],
+  "missing": ["Farge og vinduer", "Hvem som eide den"],
+  "basis": "photo",
+  "address": "Steinbrygga 34B",
+  "property": "15/17",
+  "buildings": [
+    {
+      "box": [458.6, -546.7, -0.578, 7.9, 4.2, 2.5, 3.4],
+      "shape": "gable",
+      "wall": "#d9c48e",
+      "roof": "#a39f95",
+      "parts": {
+        "plinth": 0.35,
+        "boarded": true,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -2.9,
+            "to": 2.9,
+            "out": 2,
+            "high": 2.4,
+            "low": 2.1,
+            "roof": "lean",
+            "open": true
+          }
+        ]
+      },
+      "walls": {
+        "g1": [["F", 0.5, 0.85, 1.2, 1.1]],
+        "g-1": [["F", 0.5, 0.85, 1.2, 1.1]],
+        "l1": [
+          ["F", 0.2, 0.85, 1.2, 1.1],
+          ["D", 0.5, 0.12],
+          ["F", 0.8, 0.85, 1.2, 1.1]
+        ],
+        "l-1": [
+          ["F", 0.25, 0.95, 1, 0.9],
+          ["F", 0.7, 0.95, 1, 0.9]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [["fruit", 462.5, -554.5, 3]]
+  }
+}
