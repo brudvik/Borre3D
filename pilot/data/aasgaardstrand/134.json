@@ -1,0 +1,49 @@
+{
+  "id": "AASGAARDSTRAND-134",
+  "title": "Hvitt vinkelhus med flaggstang",
+  "facts": ["Hvitt trehus med gavl mot øst og høy flaggstang, i en rad av gamle hus langs landeveien"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002675, H-007)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115597)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Hvitt med rødbrunt tegltak",
+  "address": "Grev Wedels gate 15",
+  "property": "2/276",
+  "buildings": [
+    {
+      "box": [-55, -3603.6, 1.39, 10.4, 6.6, 3.5, 6.1],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#8f6152",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0.8, 0, "brick"]],
+        "wings": [
+          {
+            "from": -5.2,
+            "to": -0.9,
+            "out": 1.6,
+            "eave": 3.5,
+            "ridge": 6,
+            "features": [["T", 0.35, 1.2, 0.9, 1.3], ["T", 0.65, 1.2, 0.9, 1.3], ["T", 0.5, 4, 0.8, 1]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["T", 0.65, 1.2, 1, 1.3], ["T", 0.85, 1.2, 1, 1.3]],
+        "g-1": [["T", 0.3, 1.2, 1, 1.3], ["T", 0.7, 1.2, 1, 1.3], ["T", 0.5, 4, 0.8, 1]],
+        "l-1": [["D", 0.5, 0.2], ["T", 0.2, 1.2, 1, 1.3], ["T", 0.8, 1.2, 1, 1.3]],
+        "g1": [["T", 0.5, 1.2, 1, 1.3]]
+      }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[-48, -3611, 11]],
+    "trees": [["broadleaf", -46.5, -3602, 6], ["broadleaf", -60, -3611.5, 6], ["broadleaf", -51, -3590, 8]]
+  }
+}
