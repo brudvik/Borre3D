@@ -11,18 +11,20 @@ from .raster import blur, noise
 def _blend(lab, mask, lightness, green_red, blue_yellow):
     """Cover the texture with a colour where the mask is 1. The texture is changed in place."""
     mask = mask[..., None]
-    ones = np.ones(PARK.shape, "f4")
+    ones = np.ones(mask.shape[:2], "f4")
     lab[:] = lab * (1 - mask) + np.dstack([lightness * ones, green_red * ones, blue_yellow * ones]) * mask
 
 
-def _open_land(photo_1954, photo_1964, forest):
+def open_land(photo_1954, photo_1964, forest):
     """Grass with the details of the photos; light fields get a warmer colour."""
     lightness = photo_1954.astype("f4") * .5 + photo_1964.astype("f4") * .5
     lightness = np.clip((blur(lightness, 1.5) - 88) * 1.05 + 100, 60, 190)
-    lab = np.dstack([lightness * .94, np.full_like(lightness, 118.5), np.full_like(lightness, 142.)])
+    # The photos are from May and June, when much of the soil was bare. In the summer the fields were green.
+    lightness = np.minimum(lightness, 112 + (lightness - 112) * .6)
+    lab = np.dstack([lightness * .94, np.full_like(lightness, 117.), np.full_like(lightness, 145.)])
     fields = blur((photo_1954 > 123).astype("f4"), 8) * (1 - forest)
-    lab[..., 1] += fields * 4
-    lab[..., 0] += fields * 6
+    lab[..., 1] += fields * 2
+    lab[..., 0] += fields * 4
     return lab
 
 
@@ -36,10 +38,10 @@ def _add_forest_floor(lab, photo_1954, forest, grain, patches):
     lab[..., 2] = lab[..., 2] * (1 - weight) + 141 * weight
 
 
-def _add_beach(lab, heights, pier, grain, patches):
+def add_beach(lab, canvas, heights, pier, grain, patches):
     """Sand and stones close to sea level, darker where it is wet."""
-    x, y = PARK.grid()
-    beach = np.clip(1 - np.abs(heights - .9) / .75, 0, 1) * (x > 480) * (y < -190)
+    x, y = canvas.grid()
+    beach = np.clip(1 - np.abs(heights - .9) / .75, 0, 1) * ((x > 480) | (y < -600) & (x > 340)) * (y < -190)
     beach = blur(np.maximum(beach, (heights < .3) * 1.), 1.5) * (pier < .5)
     wetness = np.clip((.9 - heights) / .7, 0, 1)
     _blend(lab, beach * .92, 150 + grain * 1.6 + patches * .4 - 28 * wetness, 129, 137)
@@ -64,9 +66,9 @@ def make_park_ground(photos, heights, forest, road_depth, pier, trees, hollows, 
     photo_1954, photo_1964 = photos
     grain = noise(rng, PARK.shape, 1, 9)
     patches = noise(rng, PARK.shape, 12, 90)
-    lab = _open_land(photo_1954, photo_1964, forest)
+    lab = open_land(photo_1954, photo_1964, forest)
     _add_forest_floor(lab, photo_1954, forest, grain, patches)
-    _add_beach(lab, heights, pier, grain, patches)
+    add_beach(lab, PARK, heights, pier, grain, patches)
     _add_roads(lab, road_depth, pier, grain)
     image = cv2.cvtColor(np.clip(lab, 0, 255).astype(np.uint8), cv2.COLOR_LAB2BGR).astype("f4")
     # A soft shadow under every tree.

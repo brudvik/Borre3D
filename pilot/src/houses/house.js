@@ -63,6 +63,8 @@ function describe(record, parts, drawn) {
     plinth: parts.plinth ?? (isOutbuilding ? 0.08 : isOld ? 0.25 : 0.38),
     isHipped: record.shape == 'hip',
     isOutbuilding,
+    // nobody has curtains and potted plants in a barn
+    isBare: isOutbuilding,
     isOld,
     hash,
     photoSide: -record.photoSide,

@@ -9,6 +9,7 @@ import { obstacles, walkAlong } from '../core/meshes.js';
 import { groundHeight } from '../core/terrain.js';
 import { buildHedges, createHedgeMaterial } from '../vegetation/hedges.js';
 import { sharedTile } from './house-types.js';
+import { buildHotbeds, buildTownGlasshouse } from './market-gardens.js';
 import { TOWN } from './town-records.js';
 
 /** White boards of a fence, standing close together. */
@@ -92,6 +93,8 @@ export function buildTownGardens() {
   for (const { garden = {} } of TOWN) {
     garden.fences?.forEach(buildTownFence);
     garden.flagpoles?.forEach(raiseFlagpole);
+    garden.hotbeds?.forEach(buildHotbeds);
+    garden.glasshouses?.forEach(buildTownGlasshouse);
     hedges.push(...(garden.hedges ?? []));
   }
   if (hedges.length) buildHedges(createHedgeMaterial(), hedges);

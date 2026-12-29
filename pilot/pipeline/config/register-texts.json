@@ -979,61 +979,6 @@
       "boxes": [{"box": [577.1, 31.2, 1.227, 17.1, 9.3, null, 4.9]}]
     },
     {
-      "name": "sb_hytte1",
-      "title": "Hus ved Steinbrygga",
-      "facts": [
-        "Det sto et hus her både i 1954 og 1964. Grunnflaten er fra dagens kart. Farge og vinduer er antatt."
-      ],
-      "sources": ["Kart fra 1954 og 1964"],
-      "missing": ["Er det en hytte, et bolighus eller et sjøhus?", "Bilder", "Hvem som eide det"],
-      "basis": "assumed",
-      "boxes": [{"box": [424.2, -509.2, 0.857, 13.4, 7.2, null, 6.2]}]
-    },
-    {
-      "name": "sb_hytte2",
-      "title": "Hus ved Steinbrygga",
-      "facts": [
-        "Det sto et hus her både i 1954 og 1964. Grunnflaten er fra dagens kart. Farge og vinduer er antatt."
-      ],
-      "sources": ["Kart fra 1954 og 1964"],
-      "missing": ["Er det en hytte, et bolighus eller et sjøhus?", "Bilder", "Hvem som eide det"],
-      "basis": "assumed",
-      "boxes": [{"box": [442, -525, -0.71, 9.7, 8.9, null, 4.6]}]
-    },
-    {
-      "name": "sb_hytte3",
-      "title": "Hus ved Steinbrygga",
-      "facts": [
-        "Det sto et hus her både i 1954 og 1964. Grunnflaten er fra dagens kart. Farge og vinduer er antatt."
-      ],
-      "sources": ["Kart fra 1954 og 1964"],
-      "missing": ["Er det en hytte, et bolighus eller et sjøhus?", "Bilder", "Hvem som eide det"],
-      "basis": "assumed",
-      "boxes": [{"box": [457.5, -544.5, -0.68, 9.5, 5.6, null, 3.6]}]
-    },
-    {
-      "name": "sb_hytte4",
-      "title": "Hus ved Steinbrygga",
-      "facts": [
-        "Det sto et hus her både i 1954 og 1964. Grunnflaten er fra dagens kart. Farge og vinduer er antatt."
-      ],
-      "sources": ["Kart fra 1954 og 1964"],
-      "missing": ["Er det en hytte, et bolighus eller et sjøhus?", "Bilder", "Hvem som eide det"],
-      "basis": "assumed",
-      "boxes": [{"box": [484.7, -567.6, 0.884, 5.6, 4.6, null, 2.9]}]
-    },
-    {
-      "name": "sb_gaard",
-      "title": "Gården sør for veien til Steinbrygga",
-      "facts": [
-        "Det hvite huset synes i kartet fra 1954. Grunnflate og høyde er fra dagens kart. Vinduene er antatt."
-      ],
-      "sources": ["Kart fra 1954"],
-      "missing": ["Navnet på stedet", "Bilder"],
-      "basis": "assumed",
-      "boxes": [{"box": [339.4, -566.7, -0.473, 10.5, 10.4, null, 6.8], "groundAt": [339, -567]}]
-    },
-    {
       "name": "steinbrygga",
       "title": "Steinbrygga båthavn",
       "facts": [

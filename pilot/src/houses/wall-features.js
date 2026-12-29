@@ -2,7 +2,7 @@
  * @file Windows, doors, porches and balconies on the walls of ordinary houses.
  */
 import { paint } from '../core/materials.js';
-import { windowMaterial } from '../core/window-glass.js';
+import { outhouseGlass, windowMaterial } from '../core/window-glass.js';
 import { WINDOW_SIZES, place, wallPoint } from './wall-geometry.js';
 
 /**
@@ -34,7 +34,7 @@ export function addFeature(house, face, side, [k, u, Y, W, H, f]) {
     H = H || WINDOW_SIZES[k][1];
     const br = k == 'K' || k == 'k' ? 0.07 : 0.12;
     part(W + 2 * br, H + 2 * br, 0.06, frameMat, 0, Y - br, 0.03);
-    part(W, H, 0.05, windowMaterial(), 0, Y, 0.05);
+    part(W, H, 0.05, house.isBare ? outhouseGlass() : windowMaterial(), 0, Y, 0.05);
     const p = (a, c, g, j) => part(g, j, 0.05, frameMat, a, c, 0.062);
     if (k == 'T' || k == 't') {
       p(0, Y, 0.07, H);

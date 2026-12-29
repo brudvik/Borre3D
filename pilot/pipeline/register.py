@@ -16,6 +16,7 @@ from .register_entries import build_entries
 
 IDS_FILE = DATA / "register-ids.json"
 PREFIX = "BORRE-"
+HOUSE_FILES = DATA / "borre"  # houses with a file of their own, numbered by the name of the file
 MAX_ADDRESS_DISTANCE = 4  # metres from the address point to the wall
 KEY_ORDER = ("name", "title", "facts", "sources", "missing", "boxes", "colours", "address", "property", "id",
              "basis")
@@ -29,7 +30,8 @@ def assign_ids(entries):
     # Without the list, all buildings would silently get new numbers, so a missing file is an error.
     ids = read_json(IDS_FILE)
     new_names = [entry["name"] for entry in entries if entry["name"] not in ids]
-    next_number = max(int(number.removeprefix(PREFIX)) for number in ids.values()) + 1
+    numbers = [int(number.removeprefix(PREFIX)) for number in ids.values()]
+    next_number = max(numbers + [int(file.stem) for file in HOUSE_FILES.glob("*.json")]) + 1
     for number, name in enumerate(new_names, next_number):
         ids[name] = f"{PREFIX}{number:03d}"
     if len(set(ids.values())) != len(ids):
@@ -61,6 +63,15 @@ def add_addresses(entries):
             house["address"], house["property"] = address, property_number
 
 
+def _with_own_files(entries):
+    """The register together with the houses that have files of their own, which take the place of older entries."""
+    houses = [read_json(file) for file in sorted(HOUSE_FILES.glob("*.json"))]
+    numbers = {house["id"] for house in houses}
+    for house in houses:
+        house["boxes"] = [house["buildings"][0]["box"]]
+    return sorted([entry for entry in entries if entry["id"] not in numbers] + houses, key=lambda entry: entry["id"])
+
+
 def _write_csv(entries):
     """Write the list for people to read, in Norwegian and in the form Excel expects."""
     with open(REGISTER_CSV, "w", encoding="utf-8-sig", newline="") as file:
@@ -83,5 +94,5 @@ def run():
     entries.sort(key=lambda entry: entry["id"])
     write_json(DATA / "register.json", [{key: entry[key] for key in KEY_ORDER if key in entry}
                                         for entry in entries])
-    _write_csv(entries)
+    _write_csv(_with_own_files(entries))
     print(f"{len(entries)} in the register, {sum('address' in entry for entry in entries)} with an address")

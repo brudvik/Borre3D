@@ -15,6 +15,7 @@ from .landscape_textures import write_textures
 from .landscape_trees import find_landscape_trees
 from .north import add_north
 from .paths import DATA, WORK
+from .shore import add_shore
 from .south import add_south
 from .terrain_seams import fill_level_crossing, join_seams, raise_woods
 from .tree_clearance import clear_houses
@@ -52,7 +53,8 @@ def run():
     add_houses_1964(scene)
     add_south(scene)
     add_aasgaardstrand(scene, mosaic)
-    join_seams(park, [tile for tile in scene["westTiles"] if tile["picture"] == "north1"])
+    add_shore(scene)
+    join_seams(park, [tile for tile in scene["westTiles"] if tile["picture"] in ("north1", "shore1")])
     join_seams(near, [far, park, *scene["westTiles"]])
     moved = clear_houses(scene)
     write_json(DATA / "scene.json", scene)

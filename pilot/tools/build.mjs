@@ -22,8 +22,8 @@ const STYLES = ['base', 'hud', 'controls', 'panels', 'contribute', 'touch', 'res
 /** Data files, by the name they have in the `DATA` object. */
 const DATA_FILES = ['buildings', 'register', 'facades', 'house-parts', 'places', 'roads', 'town-hall'];
 
-/** The houses of Åsgårdstrand, one file for each, so that people who work on different houses never collide. */
-const TOWN_FOLDER = 'data/aasgaardstrand';
+/** Houses with one file for each, so that people who work on different houses never collide. */
+const HOUSE_FOLDERS = ['data/aasgaardstrand', 'data/borre'];
 
 /** Pictures, by the name they have in `DATA.images`. */
 const IMAGES = {
@@ -84,6 +84,7 @@ const GROUND = [
   'aasgaardstrand7',
   'aasgaardstrand8',
   'aasgaardstrand-wide',
+  'shore1',
 ];
 
 /** Areas with a road mask, named `road-mask-near` and so on. */
@@ -153,10 +154,12 @@ const embed = (name, content) =>
  * @returns {Object[]} the records, as described in docs/DATA.md
  */
 export const readTown = () =>
-  readdirSync(path.join(ROOT, TOWN_FOLDER))
-    .filter((file) => /^\d{3}\.json$/.test(file))
-    .sort()
-    .map((file) => JSON.parse(text(`${TOWN_FOLDER}/${file}`)));
+  HOUSE_FOLDERS.flatMap((folder) =>
+    readdirSync(path.join(ROOT, folder))
+      .filter((file) => /^\d{3}\.json$/.test(file))
+      .sort()
+      .map((file) => JSON.parse(text(`${folder}/${file}`))),
+  );
 
 /**
  * Collects all data. Pictures and sounds become addresses.

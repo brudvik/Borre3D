@@ -75,6 +75,12 @@ export function darkGlass() {
  */
 export const coachGlass = (pitch, end, sill) => makeGlass(1.1, coachGlassOptions(pitch, end, sill));
 
+/** Glass of barns, sheds and garages, made on first use. */
+let outhousePane = null;
+
+/** Glass in a barn or a shed: a dark, bare room without lamps. */
+export const outhouseGlass = () => (outhousePane ??= makeGlass(0.02, BARE_GLASS_OPTIONS));
+
 /** Glass in cabs, vestibules and the guard's van: nobody has curtains or potted plants there. */
 export const bareGlass = () => makeGlass(0.5, BARE_GLASS_OPTIONS);
 

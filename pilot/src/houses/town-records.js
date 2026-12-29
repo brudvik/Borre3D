@@ -1,6 +1,6 @@
 /**
- * @file The houses of Åsgårdstrand, one file for each in `data/aasgaardstrand`: puts them on the ground, and adds them
- * to the register of houses.
+ * @file Houses with one file for each, in `data/aasgaardstrand` and `data/borre`: puts them on the ground, and adds
+ * them to the register of houses.
  */
 import { isWithin } from '../core/harbour-ground.js';
 import { SCENE } from '../core/helpers.js';
@@ -36,6 +36,19 @@ function settle(building) {
   building.deep = Math.max(1.4, building.base - lowest + 0.6);
 }
 
+/**
+ * A greenhouse as a box in the register.
+ *
+ * @param {number[]} a - the middle of one end
+ * @param {number[]} b - the middle of the other end
+ * @param {number} width - metres
+ */
+function glasshouseBox(a, b, width) {
+  const [x, y] = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
+  const [dx, dy] = [b[0] - a[0], b[1] - a[1]];
+  return [x, y, Math.atan2(dy, dx), Math.hypot(dx, dy), width, groundHeight(x, y), 3];
+}
+
 /** The records from the files, with their buildings on the ground. */
 export const TOWN = DATA.town;
 
@@ -46,8 +59,12 @@ for (const house of TOWN) {
     base,
     ridge,
   ]);
+  // what stands in the garden can be clicked, too
+  for (const [a, b, width] of house.garden?.glasshouses ?? []) house.boxes.push(glasshouseBox(a, b, width));
   house.name = house.id;
-  DATA.register.push(house);
+  const older = DATA.register.findIndex(({ id }) => id == house.id);
+  if (older < 0) DATA.register.push(house);
+  else DATA.register[older] = house;
 }
 
 /**
@@ -91,5 +108,8 @@ SCENE.farHouses = SCENE.farHouses.filter(
     ),
 );
 SCENE.westTrees = SCENE.westTrees.filter(
+  ([, x, y]) => !isBuilt(x, y, 1.5) && !CLEARED.some((line) => isWithin(line, x, y)),
+);
+SCENE.parkTrees = SCENE.parkTrees.filter(
   ([, x, y]) => !isBuilt(x, y, 1.5) && !CLEARED.some((line) => isWithin(line, x, y)),
 );

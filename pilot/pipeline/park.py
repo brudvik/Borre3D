@@ -13,6 +13,7 @@ from .park_trees import find_park_trees, place_known_trees
 from .paths import DATA, WORK
 from .raster import blur
 from .road_mask import road_channels, write_road_mask
+from .shore_photo import with_sharp_photo
 from .wide_ground import forest_density, make_wide_ground
 from .wide_terrain import FAR_AWAY, NORTH, SPACING, WEST, XS, YS, wide_landscape
 
@@ -52,7 +53,8 @@ def _make_park(config, rng):
     trees = [tree for tree in trees
              if not any(x1 < tree[1] < x2 and y1 < tree[2] < y2 for x1, y1, x2, y2 in config["openGround"])]
     hollows = mound_hollows(heights, config["mounds"])
-    make_park_ground((photo_1954, photo_1964), heights, forest, road_depth, pier, trees, hollows, rng)
+    photos = with_sharp_photo((photo_1954, photo_1964), PARK)
+    make_park_ground(photos, heights, forest, road_depth, pier, trees, hollows, rng)
     return _park_grid(heights), trees
 
 

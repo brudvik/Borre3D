@@ -19,9 +19,9 @@ export default async function ({ pilot, check }) {
     aasgaardstrand7: 2,
     aasgaardstrand8: 3,
   };
-  // Around Adalstjernet there is bog and wood, and only the end of a drive. At Glenne and Tonsåsen there are only
-  // narrow farm tracks.
-  const FEWEST = { south5: 0, south6: 200, west6: 600, west7: 800 };
+  // Around Adalstjernet there is bog and wood, and only the end of a drive. At Glenne, at Tonsåsen and on the shore
+  // south of the park there are only narrow farm tracks.
+  const FEWEST = { south5: 0, south6: 200, west6: 600, west7: 800, shore1: 150 };
   // In the park, the stones of the pier and the breakwater lie south of y = -390.
   for (const [mask, terrain, allowed, south] of [
     ['road-mask-near', DATA.scene.nearTerrain, 30, -Infinity],

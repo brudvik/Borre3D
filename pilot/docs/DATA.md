@@ -58,6 +58,11 @@ opposite side).
   chimneys are assumed.
 - `wallColour`, `gableColour`, `plinth` and `plinthColour` replace the ordinary colours and height
 
+## borre/ and aasgaardstrand/
+
+Houses with one file for each, described in the README of each folder. New houses are added here, because people who
+work on different houses then never change the same file.
+
 ## surfaces/
 
 Photographed surfaces from Poly Haven, packed by `python -m pipeline surfaces`. Red is the brightness (0.5 is the mean;

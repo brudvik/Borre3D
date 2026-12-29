@@ -5,7 +5,7 @@ import { createBuilder } from '../core/builder.js';
 import { foundationStone, gables, wallBox, whitePaint } from '../core/building-parts.js';
 import { paint } from '../core/materials.js';
 import { groundHeight } from '../core/terrain.js';
-import { darkGlass } from '../core/window-glass.js';
+import { outhouseGlass } from '../core/window-glass.js';
 
 /** White boards that are seen from both sides. */
 export const FARM_WHITE = paint('#e8e5dc', { kind: 2, side: 2 });
@@ -32,7 +32,7 @@ export const farmBuilder = ([x, y, angle]) => createBuilder(x, y, groundHeight(x
  * @param {number} columns - panes beside each other
  * @param {number} crossBars - bars across
  */
-export const outhousePanes = (columns, crossBars) => ({ glass: darkGlass(), columns, crossBars });
+export const outhousePanes = (columns, crossBars) => ({ glass: outhouseGlass(), columns, crossBars });
 
 /**
  * A plain house with a gable at each end, on a foundation. The walls start at the height 0.

@@ -47,6 +47,8 @@ def _blend_border(name, colours, weight, west, north, metres_per_pixel):
     rows, columns = texture.shape[:2]
     around, _ = _cut(colours, weight, west, north, (columns, rows), metres_per_pixel)
     distance = distance_to_border(rows, columns) * metres_per_pixel
+    if name == "ground-park":  # the ground goes on in the same colours south of the park, in shore.py
+        distance[-int(EDGE_WIDTH / metres_per_pixel):] = EDGE_WIDTH
     border = smooth_step(np.clip(1 - distance / EDGE_WIDTH, 0, 1))[..., None].astype("f4")
     _write_lab(name, texture * (1 - border) + around * border, 84)
 
