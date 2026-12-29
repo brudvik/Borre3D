@@ -1,14 +1,17 @@
 {
   "id": "AASGAARDSTRAND-024",
   "title": "Hvitt hus med to gavler mot gården",
-  "facts": ["Langt hvitt hus med kvister og to mørke uthus på den andre siden av gården"],
+  "facts": [
+    "Langt hvitt hus med kvister. På den andre siden av gården lå tre gamle uthus",
+    "Det fremste uthuset, som var mørkt og gammelt, var revet i 1963. Bak det sto det med rødt tak igjen, og det hadde fått gule bord"
+  ],
   "sources": [
-    "Fargefoto fra fly av Widerøe 19. juli 1960 (002628, 002668)",
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002628, 002668, 002656). Uthusene er målt i to av dem",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115471, 115473)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
   ],
-  "missing": ["Fasaden mot nord"],
+  "missing": ["Fasaden mot nord", "Når uthuset ble revet. Det er borte fra dagen det første gang mangler på et bilde"],
   "basis": "photo",
   "address": "Rådstugata 5",
   "property": "113/11",
@@ -17,7 +20,7 @@
       "box": [343.9, -3771.4, -0.01, 19.4, 10.2, 3.5, 6.7],
       "shape": "gable",
       "wall": "white",
-      "roof": "#7c4b41",
+      "roof": "#58352e",
       "isOld": true,
       "base": 20.2,
       "parts": {
@@ -64,24 +67,35 @@
       }
     },
     {
-      "box": [339.7, -3785.2, 0, 13.5, 6.4, 2.5, 4.7],
+      "box": [340.6, -3785.6, 0, 7, 4.7, 2.4, 3.6],
       "shape": "gable",
       "wall": "#4c3a34",
-      "roof": "#8a5144",
+      "roof": "#3c3938",
       "isOutbuilding": true,
       "isOld": true,
       "base": 20,
-      "parts": { "boarded": true }
+      "parts": { "boarded": true },
+      "to": "1963-07-20"
     },
     {
-      "box": [328.8, -3784.6, 0, 7, 6.6, 2.5, 4.7],
+      "box": [324.6, -3785.4, 0, 6, 5, 2.5, 4.4],
       "shape": "gable",
       "wall": "#4c3a34",
-      "roof": "#8a5144",
+      "roof": "#613930",
       "isOutbuilding": true,
       "isOld": true,
       "base": 20.3,
       "parts": { "boarded": true }
+    },
+    {
+      "box": [335.2, -3785.4, 1.5708, 6.4, 4.5, 2.4, 3.9],
+      "shape": "gable",
+      "wall": "#9a7440",
+      "roof": "#56362d",
+      "isOutbuilding": true,
+      "base": 19.8,
+      "parts": { "boarded": true },
+      "walls": { "l1": [["L", 0.7, 0.05, 1.4, 1.9, "#7d5c30"]], "l-1": [], "g1": [], "g-1": [] }
     }
   ]
 }

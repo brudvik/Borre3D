@@ -3,10 +3,10 @@
   "title": "Hvitt hus med balkong i Bakkegata",
   "facts": [
     "Bygd 1889 av brenselshandler Enok Svensen, med lager på tomta",
-    "Hvitt hus med balkong i gavlen, lang sidefløy og et grått, umalt uthus"
+    "Hvitt hus med balkong i gavlen og en bred fløy mot nord. Uthusene bak var grå og umalte i 1960, og det ene var malt hvitt i 1963"
   ],
   "sources": [
-    "Fargefoto fra fly av Widerøe 19. juli 1960 (002655)",
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002655, 002668)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115472, 115460)",
     "Lokalhistorie: Borreminne 1992 s. 54",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
@@ -22,7 +22,7 @@
       "box": [324.5, -3800.4, -0.73, 12.8, 9, 3.9, 7.2],
       "shape": "gable",
       "wall": "white",
-      "roof": "#8d604f",
+      "roof": "#644438",
       "isOld": true,
       "parts": {
         "plinth": 0.5,
@@ -53,35 +53,52 @@
       }
     },
     {
-      "box": [333.4, -3796.8, -0.3, 13, 6.6, 3, 5.4],
+      "box": [321.8, -3796.6, 0.27, 8, 9.6, 3.9, 7],
       "shape": "gable",
       "wall": "white",
-      "roof": "#b0704f",
+      "roof": "#7f5139",
       "isOld": true,
       "parts": { "plinth": 0.5, "chimneys": [] },
       "walls": {
-        "l1": [["T", 0.35, 1.1, 1, 1.5], ["T", 0.6, 1.1, 1, 1.5], ["T", 0.85, 1.1, 1, 1.5]],
-        "l-1": [["D", 0.5, 0.1], ["T", 0.2, 1.1, 1, 1.3], ["T", 0.8, 1.1, 1, 1.3]]
+        "g1": [
+          ["T", 0.27, 1.1, 1.1, 1.7],
+          ["F", 0.45, 1, 1.1, 1.8],
+          ["k", 0.75, 1.5, 0.6, 0.8],
+          ["T", 0.35, 4.2, 0.8, 1]
+        ],
+        "l1": [],
+        "l-1": []
       }
     },
     {
-      "box": [343.4, -3804.6, -0.3, 10.4, 6.4, 3, 5],
+      "box": [339.6, -3804.2, -0.1, 9.6, 5.4, 2.7, 4.4],
       "shape": "gable",
-      "wall": "#75706a",
-      "roof": "#a5725a",
+      "wall": "#e2ded2",
+      "roof": "#563931",
       "isOutbuilding": true,
       "isOld": true,
       "parts": { "plinth": 0.1 },
-      "walls": { "l1": [["O", 0.3, 0.1, 2, 2], ["O", 0.7, 0.1, 2, 2]] }
+      "walls": { "g1": [["k", 0.5, 2.9, 0.5, 0.6]], "l1": [] }
+    },
+    {
+      "box": [333.6, -3797.2, -0.9, 8, 5.6, 2.6, 4.2],
+      "shape": "hip",
+      "wall": "#75706a",
+      "roof": "#58362e",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "l1": [["O", 0.3, 0.1, 1.8, 2]] }
     }
   ],
   "garden": {
     "trees": [
-      ["broadleaf", 333, -3809, 6],
-      ["broadleaf", 338, -3813, 6],
-      ["broadleaf", 344, -3813.5, 6],
-      ["broadleaf", 329, -3808.5, 5],
-      ["broadleaf", 348, -3796, 6],
+      ["broadleaf", 341.7, -3796.4, 6],
+      ["broadleaf", 346.6, -3791.6, 6],
+      ["broadleaf", 337, -3793, 6],
+      ["broadleaf", 330.5, -3790, 6.5],
+      ["broadleaf", 336, -3810, 6],
+      ["broadleaf", 342, -3812, 6],
       ["broadleaf", 344, -3819, 5]
     ]
   },
