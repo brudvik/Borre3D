@@ -1,15 +1,19 @@
 {
   "id": "AASGAARDSTRAND-198",
-  "title": "Nytt hvitt hus med rosa tak",
-  "facts": ["Helt nytt hus sommeren 1960, med bar jord rundt"],
+  "title": "Hvitt hus med rødt tak",
+  "facts": [
+    "Hvitt hus i én etasje med rødt tegltak og lyse skodder. Det var helt nytt i 1960, da det sto på bar jord",
+    "I 1963 hadde det fått plen foran"
+  ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002669, 002658)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115474, 115462)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
   ],
   "missing": ["Veggene mot vest og nord"],
   "basis": "photo",
-  "colours": "Hvitt med rosa tegltak",
+  "colours": "Hvitt med rødt tegltak og lyse, blågrå skodder",
   "address": "Riddervolds vei 8",
   "property": "119/89",
   "buildings": [
@@ -17,20 +21,29 @@
       "box": [325, -3997, 1.56, 13, 9.4, 3, 5.2],
       "shape": "gable",
       "wall": "white",
-      "roof": "#996b66",
-      "parts": { "plinth": 0.9, "plinthColour": "#e6e2d8", "chimneys": [[-1.4, 0, "brick"]], "wings": [] },
+      "roof": "#a04f40",
+      "parts": { "plinth": 0.9, "plinthColour": "#e6e2d8", "chimneys": [[2, 0.6, "white"]], "wings": [] },
       "walls": {
         "l1": [
-          ["G", 0.2, 1, 2.4, 1.4],
-          ["F", 0.45, 1.1, 1, 1.2],
-          ["G", 0.76, 0.9, 1.9, 1.5],
-          ["K", 0.5, -0.6, 0.8, 0.4],
-          ["K", 0.78, -0.6, 0.8, 0.4]
+          ["Y", 0.24, 1, 1.6, 1.4, "#a3b2b6"],
+          ["F", 0.5, 1.1, 1.1, 1.1, "#cfd6d6"],
+          ["Y", 0.77, 1.1, 1.1, 1.3, "#a3b2b6"],
+          ["K", 0.8, -0.6, 0.9, 0.35]
         ],
         "g1": [["F", 0.3, 1, 1.1, 1.1], ["F", 0.7, 1, 1.1, 1.1]],
         "g-1": [["F", 0.3, 1, 1.1, 1.1], ["F", 0.7, 1, 1.1, 1.1]],
         "l-1": [["D", 0.5, 0.2], ["F", 0.2, 1, 1.1, 1.1], ["F", 0.8, 1, 1.1, 1.1]]
       }
     }
-  ]
+  ],
+  "garden": {
+    "clear": [[[331, -4012], [350, -4014], [351, -3991], [333, -3987]]],
+    "trees": [
+      ["fruit", 341, -3989.5, 3],
+      ["fruit", 348, -4004, 3.6],
+      ["broadleaf", 349.5, -3997, 3.4],
+      ["fruit", 346, -4011, 3.4]
+    ],
+    "bushes": [["bush", 331.6, -3995.6, 0.8]]
+  }
 }
