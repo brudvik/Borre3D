@@ -1,14 +1,22 @@
 {
   "id": "AASGAARDSTRAND-112",
   "title": "Hvitt bakhus med røde uthus",
-  "facts": ["Lite, hvitt hus i bakgården til Edvard Munchs gate 18, med lange røde uthus rundt tunet"],
+  "facts": [
+    "Lite, hvitt hus i bakgården til Edvard Munchs gate 18, med lange røde uthus rundt tunet",
+    "Et lite, gult uthus med mørkt tak sto mellom huset og den røde løa i 1963. Oppe i skråningen lå en liten garasje av betong"
+  ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002653, 002654)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115469)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115595)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
   ],
-  "missing": ["Adressen", "Nøyaktig plassering av det hvite huset"],
+  "missing": [
+    "Adressen",
+    "Nøyaktig plassering av det hvite huset",
+    "Når det gule uthuset og garasjen ble bygget. De vises fra dagen de første gang er med på et bilde"
+  ],
   "basis": "photo",
   "colours": "Hvitt hus og mørkerøde uthus, alle med tegltak",
   "buildings": [
@@ -16,7 +24,7 @@
       "box": [286, -3540.2, -1.53, 8.2, 6.2, 2.6, 4.8],
       "shape": "gable",
       "wall": "white",
-      "roof": "#6e4c43",
+      "roof": "#5f433e",
       "isOld": true,
       "base": 25.1,
       "parts": { "plinth": 0.3, "chimneys": [[0.4, 0, "brick"]] },
@@ -49,7 +57,27 @@
       "isOld": true,
       "parts": { "plinth": 0.1 },
       "walls": { "l-1": [["D", 0.5, 0.05]] }
+    },
+    {
+      "box": [284.2, -3544.6, 0.2, 4, 2.6, 2.2, 3.3],
+      "shape": "gable",
+      "wall": "#d2c184",
+      "roof": "#57433f",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] },
+      "from": "1963-07-20"
+    },
+    {
+      "box": [275.8, -3516.4, 0.95, 4.2, 5.4, 2.3, 2.4],
+      "shape": "flat",
+      "wall": "#b9b5ab",
+      "roof": "#a5a29a",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "g1": [], "l1": [["O", 0.5, 0.1, 2.3, 1.9]], "l-1": [], "g-1": [] },
+      "from": "1963-07-20"
     }
   ],
-  "garden": { "flagpoles": [[291, -3544.8, 10]] }
+  "garden": { "flagpoles": [[291.4, -3545.4, 10]] }
 }

@@ -1,19 +1,57 @@
 {
   "id": "AASGAARDSTRAND-119",
-  "title": "Hus i skogholtet ved stranden",
-  "facts": ["Lite hus nesten gjemt i skogholtet mellom Edvard Munchs gate og stranden"],
+  "title": "Nyere hus i skogholtet ved stranden",
+  "facts": [
+    "Hvitt hus nesten gjemt i skogholtet mellom Edvard Munchs gate og stranden",
+    "I 1960 sto det et eldre, kremhvitt hus med mørkt tak her. I 1963 var det bygd ut eller erstattet: lyst rosagrått tak, brun bordkledning i gavlen og en murt terrasse mot sør",
+    "En blå bil sto ved huset den dagen bildet ble tatt"
+  ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002625)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115455)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
   ],
-  "missing": ["Det meste av huset er skjult av trær. Bare sørgavlen er godt synlig"],
+  "missing": [
+    "Det meste av huset er skjult av trær. Bare sørgavlen er godt synlig",
+    "Om huset fra 1960 ble revet eller bygd om. Det vises til dagen det nye første gang er med på et bilde"
+  ],
   "basis": "photo",
-  "colours": "Kremhvitt med mørkebrunt tegltak",
+  "colours": "Hvitt med rosagrått tak og brune bord i gavlen",
   "address": "Havnegata 14",
   "property": "114/3",
   "buildings": [
+    {
+      "box": [363.6, -3513.6, -1.3, 13.4, 8, 2.9, 5.2],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#97807a",
+      "from": "1963-07-20",
+      "base": 7.4,
+      "parts": {
+        "plinth": 0.4,
+        "gableColour": "#6b4c3c",
+        "chimneys": [],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -3.4,
+            "to": 4,
+            "out": 2.6,
+            "high": 0.25,
+            "low": 0.25,
+            "roof": "deck",
+            "wall": "#a59d92"
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [["F", 0.2, 1.1, 1.1, 1], ["F", 0.5, 1.1, 1.8, 1.1], ["F", 0.8, 1.1, 1.1, 1]],
+        "g1": [["G", 0.3, 0.9, 1.8, 1.5], ["D", 0.65, 0.3]],
+        "l1": [["D", 0.5, 0.2], ["F", 0.25, 1.1, 1.1, 1], ["F", 0.75, 1.1, 1.1, 1]],
+        "g-1": [["F", 0.5, 1.1, 1.1, 1]]
+      }
+    },
     {
       "box": [370, -3515.3, -1.3, 9.6, 7.6, 3, 5.7],
       "shape": "gable",
@@ -27,7 +65,8 @@
         "l-1": [["T", 0.2, 1, 1.1, 1.3], ["T", 0.5, 1, 1.1, 1.3], ["T", 0.8, 1, 1.1, 1.3]],
         "g1": [["T", 0.3, 1, 1, 1.3], ["T", 0.7, 1, 1, 1.3]],
         "l1": [["D", 0.5, 0.2], ["T", 0.2, 1, 1, 1.2], ["T", 0.8, 1, 1, 1.2]]
-      }
+      },
+      "to": "1963-07-20"
     },
     {
       "box": [369.3, -3527.7, 0.25, 6.8, 4.2, 2.3, 4],
@@ -42,14 +81,19 @@
   ],
   "garden": {
     "trees": [
-      ["birch", 376.5, -3521, 12],
-      ["broadleaf", 382.5, -3511, 12],
-      ["birch", 379, -3503.5, 13],
-      ["broadleaf", 387.5, -3519.5, 8],
-      ["broadleaf", 363, -3523, 7],
-      ["broadleaf", 361, -3512, 8],
+      ["birch", 375.2, -3529.4, 11],
+      ["birch", 382.4, -3518.3, 12],
+      ["broadleaf", 382.5, -3508.5, 9],
+      ["broadleaf", 363, -3525, 8],
+      ["broadleaf", 358, -3516, 9],
       ["broadleaf", 366.5, -3497.5, 9],
-      ["broadleaf", 358, -3533, 6]
-    ]
+      ["broadleaf", 358, -3533, 7],
+      ["broadleaf", 375.3, -3507.6, 5],
+      ["fruit", 386, -3524.6, 4]
+    ],
+    "cars": [[374, -3519.4, "car", "#2f5f80", 100]],
+    "fences": [[[[389.8, -3521], [386.2, -3510], [383.4, -3501]], "masonry", 0.8]],
+    "bushes": [["bush", 383.5, -3528, 1.8], ["bush", 384.6, -3521, 1.5], ["bush", 380.5, -3526, 1.6]],
+    "beds": [[[[386.6, -3535.6], [387.6, -3530.6]], 3.4]]
   }
 }

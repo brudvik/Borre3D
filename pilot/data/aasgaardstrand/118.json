@@ -4,6 +4,7 @@
   "facts": ["Hvitt trehus rett ovenfor kysttårnet på brygga, med åpne skodder og hvit pipe"],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002625, 002654)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115455)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115470)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
@@ -33,11 +34,11 @@
       "box": [388.6, -3542.2, -1.4, 5, 4.4, 2.3, 4.1],
       "shape": "gable",
       "wall": "white",
-      "roof": "#4e3f3a",
+      "roof": "#6e4b40",
       "isOutbuilding": true,
       "isOld": true,
       "parts": { "plinth": 0.2 },
-      "walls": { "l-1": [["k", 0.5, 1, 0.8, 0.8]], "g1": [["D", 0.5, 0.05]] }
+      "walls": { "g1": [], "l-1": [["T", 0.5, 1, 0.9, 1.2]], "l1": [["D", 0.5, 0.05]], "g-1": [] }
     }
   ],
   "garden": {
@@ -46,6 +47,7 @@
       ["broadleaf", 385.5, -3563, 6],
       ["broadleaf", 392, -3568, 6],
       ["fruit", 388, -3574, 4]
-    ]
+    ],
+    "fences": [[[[400, -3566], [397.8, -3553], [395.6, -3541.6], [392.4, -3530], [389.8, -3521]], "masonry", 0.8]]
   }
 }
