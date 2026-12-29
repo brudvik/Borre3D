@@ -1,0 +1,64 @@
+{
+  "id": "AASGAARDSTRAND-009",
+  "title": "Gult hus med stor peis",
+  "facts": ["Moderne hus fra 1950-årene med stor hvit utvendig peis og buet blomsterkasse foran karnappvinduet"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002628)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115460)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Oker vegger og rødgult taktegl",
+  "address": "Bakkegata 14",
+  "property": "112/72",
+  "buildings": [
+    {
+      "box": [471.6, -3804.9, 0.32, 7.6, 10.4, 3.1, 6.4],
+      "shape": "gable",
+      "wall": "#dcb878",
+      "roof": "#bd7a55",
+      "base": 5.1,
+      "parts": {
+        "plinth": 0.35,
+        "plinthColour": "#e4e2da",
+        "chimneys": [[-1, 4.6, "white"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -5.2,
+            "to": 5.2,
+            "out": 3.6,
+            "high": 4.2,
+            "low": 3.1,
+            "roof": "lean",
+            "features": [["G", 0.22, 0.7, 2.2, 1.8, "#5a2f22"], ["Y", 0.7, 0.9, 1.3, 1.6, "#8fb0c4"]]
+          },
+          {
+            "face": "l",
+            "from": -2,
+            "to": 0,
+            "out": 0.7,
+            "high": 5.2,
+            "low": 5.2,
+            "roof": "flat",
+            "wall": "#e8e6de",
+            "roofColour": "#e8e6de"
+          }
+        ]
+      },
+      "walls": {
+        "g1": [["F", 0.25, 4.4, 1.1, 1.0], ["F", 0.46, 4.4, 1.1, 1.0], ["F", 0.68, 4.4, 1.1, 1.0]],
+        "l1": [["T", 0.1, 0.9, 1.2, 1.4]],
+        "g-1": [["T", 0.25, 1.1, 1.2, 1.2], ["T", 0.75, 1.1, 1.2, 1.2], ["D", 0.5, 0.3]]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [[[[466.5, -3823.5], [476, -3824.8], [485, -3821.6], [489.5, -3817.5], [483.5, -3798.5]], "stone", 0.6]],
+    "flagpoles": [[469, -3819, 11]],
+    "clear": [[[463, -3812], [486, -3806], [489, -3818], [476, -3824], [466, -3822]]],
+    "hedges": [[[[467.5, -3822.6], [476, -3823.6], [484.5, -3820.6]], 0.5, 0.7]]
+  }
+}
