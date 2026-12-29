@@ -1,6 +1,6 @@
 {
   "id": "AASGAARDSTRAND-292",
-  "title": "Brun villa med rødt mansardtak",
+  "title": "Brun villa med rødt, valmet tak",
   "facts": [
     "Brunsvart villa med rødt tegltak, hvite hjørner og glassveranda",
     "Høy flaggstang ved siden av huset",
@@ -20,7 +20,7 @@
   "buildings": [
     {
       "box": [-61, -3196.4, 0.5, 10, 9, 4.6, 7.6],
-      "shape": "hip",
+      "shape": "gable",
       "wall": "#5c3530",
       "roof": "#774035",
       "isOld": true,
@@ -46,14 +46,15 @@
               ["G", 0.86, 0.8, 1.5, 1.5]
             ]
           }
-        ]
+        ],
+        "halfHip": 0.55
       },
       "walls": {
         "l1": [["T", 0.3, 3.4, 1, 1.1], ["T", 0.7, 3.4, 1, 1.1]],
         "g1": [
-          ["T", 0.25, 3.4, 0.9, 1.1],
-          ["T", 0.5, 3.4, 0.9, 1.1],
-          ["T", 0.75, 3.4, 0.9, 1.1],
+          ["T", 0.2, 3.4, 0.7, 1.1],
+          ["T", 0.5, 3.6, 1, 1.6],
+          ["T", 0.8, 3.4, 0.7, 1.1],
           ["T", 0.3, 1, 1, 1.4],
           ["T", 0.7, 1, 1, 1.4]
         ],
