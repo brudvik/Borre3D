@@ -7,7 +7,8 @@
     "N.C. Nielsen eide gården 1854–1896, og fra omkring 1915 drev Wilhelm og Lagertha Skovdahl butikk her",
     "Kommunen kjøpte huset i 1946, og det første møtet i kommunestyret ble holdt her i 1947",
     "De lange sidebygningene bak lager et lukket gårdsrom. Mot Havnegata står den ene på en grå, pusset underetasje med butikkvindu og lasteluke",
-    "På mønet av den bygningen står en liten klokkestøpul: fire hvite stolper under et buet tak med værfløy, og gavlen foran har utskåret topp"
+    "På mønet av den bygningen står en liten klokkestøpul: fire hvite stolper under et buet tak med værfløy, og gavlen foran har utskåret topp",
+    "I 1963 var hagen mot sjøen tett av hekker og busker, med plen foran inngangen og en hvit benk"
   ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002627, 002628, 002655). Klokketårnet og sidebygningen er målt i to av dem",
@@ -32,16 +33,10 @@
       "box": [430.7, -3771.4, -1.3, 15.9, 11, 7, 10.6],
       "shape": "hip",
       "wall": "white",
-      "roof": "#4b4349",
+      "roof": "#35313d",
       "isOld": true,
       "base": 9.4,
-      "parts": {
-        "plinth": 0.55,
-        "chimneys": [
-          [1.6, 0, "dark"],
-          [-2, 0, "dark"]
-        ]
-      },
+      "parts": { "plinth": 0.55, "chimneys": [[1.6, 0, "dark"], [-2, 0, "dark"]] },
       "walls": {
         "l-1": [
           ["T", 0.124, 1.95, 1.1, 1.45],
@@ -67,11 +62,7 @@
           ["T", 0.88, 4.85, 1.05, 1.6],
           ["D", 0.5, 0.5]
         ],
-        "g1": [
-          ["T", 0.23, 1.95, 1, 1.4],
-          ["T", 0.23, 4.85, 1, 1.5],
-          ["T", 0.566, 4.85, 1, 1.5]
-        ],
+        "g1": [["T", 0.23, 1.95, 1, 1.4], ["T", 0.23, 4.85, 1, 1.5], ["T", 0.566, 4.85, 1, 1.5]],
         "g-1": [
           ["T", 0.25, 1.95, 1, 1.4],
           ["T", 0.75, 1.95, 1, 1.4],
@@ -84,16 +75,10 @@
       "box": [406.1, -3776.3, -1.33, 25, 7.5, 4.3, 7.4],
       "shape": "gable",
       "wall": "#d9d6cc",
-      "roof": "#96593f",
+      "roof": "#6a3f2c",
       "isOld": true,
       "base": 11.4,
-      "parts": {
-        "plinth": 0.2,
-        "chimneys": [
-          [9.73, 1.6, "brick"],
-          [-6.77, 1, "brick"]
-        ]
-      },
+      "parts": { "plinth": 0.2, "chimneys": [[9.73, 1.6, "brick"], [-6.77, 1, "brick"]] },
       "walls": {
         "l-1": [
           ["F", 0.208, 2.4, 1.1, 0.6],
@@ -108,7 +93,7 @@
       "box": [410, -3762.1, 0.25, 15, 9.2, 2.6, 5.6],
       "shape": "gable",
       "wall": "#dedcd2",
-      "roof": "#9a5c42",
+      "roof": "#6d412f",
       "isOld": true,
       "base": 13.3,
       "parts": {
@@ -116,15 +101,8 @@
         "deep": 4.4,
         "plinthColour": "#93948d",
         "belfry": 6.9,
-        "hood": {
-          "side": 1,
-          "half": 1.35,
-          "out": 0.35
-        },
-        "chimneys": [
-          [-0.6, -1.2, "brick"],
-          [3.6, -1.2, "brick"]
-        ]
+        "hood": { "side": 1, "half": 1.35, "out": 0.35 },
+        "chimneys": [[-0.6, -1.2, "brick"], [3.6, -1.2, "brick"]]
       },
       "walls": {
         "g1": [
@@ -138,37 +116,18 @@
       "box": [414, -3754.4, 0.25, 4, 3.5, 2.9, 3],
       "shape": "flat",
       "wall": "#93948d",
-      "roof": "#c9c5b8",
+      "roof": "#a5a297",
       "base": 10.2,
-      "parts": {
-        "plinth": 0.05,
-        "boarded": false,
-        "chimneys": []
-      },
-      "walls": {
-        "g1": [["K", 0.68, 0.75, 1.8, 1.4]],
-        "l1": [],
-        "l-1": [],
-        "g-1": []
-      }
+      "parts": { "plinth": 0.05, "boarded": false, "chimneys": [] },
+      "walls": { "g1": [["K", 0.68, 0.75, 1.8, 1.4]], "l1": [], "l-1": [], "g-1": [] }
     }
   ],
   "garden": {
-    "clear": [
-      [
-        [437, -3757],
-        [447, -3757],
-        [459, -3762],
-        [463, -3772],
-        [461, -3779],
-        [452, -3789],
-        [437, -3789]
-      ]
-    ],
+    "clear": [[[437, -3757], [447, -3757], [459, -3762], [463, -3772], [461, -3779], [452, -3789], [437, -3789]]],
     "flagpoles": [[441, -3783, 12]],
     "trees": [
-      ["spruce", 445, -3785, 6.5],
-      ["spruce", 448, -3788, 6.5],
+      ["spruce", 446.7, -3785.9, 6.5],
+      ["spruce", 448.9, -3782.4, 7],
       ["broadleaf", 441.5, -3770, 3.5],
       ["broadleaf", 446, -3767, 5],
       ["broadleaf", 456.5, -3769, 4],
@@ -176,25 +135,8 @@
       ["broadleaf", 437, -3758.5, 6]
     ],
     "hedges": [
-      [
-        [
-          [441.5, -3761],
-          [449, -3761.5],
-          [456.5, -3764.5],
-          [461, -3771],
-          [461, -3775.6]
-        ],
-        1,
-        1
-      ],
-      [
-        [
-          [459, -3780],
-          [457, -3781.5]
-        ],
-        1,
-        1
-      ]
+      [[[441.5, -3761], [449, -3761.5], [456.5, -3764.5], [461, -3771], [461, -3775.6]], 1, 1],
+      [[[459, -3780], [457, -3781.5]], 1, 1]
     ]
   }
 }

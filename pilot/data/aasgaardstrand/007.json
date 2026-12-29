@@ -1,14 +1,23 @@
 {
   "id": "AASGAARDSTRAND-007",
   "title": "Hvitt hus ved Smalgangen",
-  "facts": ["Hvitt toetasjes hus med gavlen mot rådhusplassen og hage mot Smalgangen"],
+  "facts": [
+    "Hvitt toetasjes hus med gavlen mot rådhusplassen og hage mot Smalgangen",
+    "Bak et hvitt stakittgjerde på en lav mur lå en gruset gårdsplass, der det sto en blå bil i 1963",
+    "I 1960 hadde inngangen et skråtak med gult platetak. I 1963 var det byttet med et lite, flatt tak"
+  ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002628, 002655)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115472)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
-    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115459B, 115460), der hagen og gjerdene er målt"
   ],
-  "missing": ["Hvem som bodde her", "Veggene mot nord og vest"],
+  "missing": [
+    "Hvem som bodde her",
+    "Veggene mot nord og vest",
+    "Bilen er fra bildet i 1963. Hva som sto der i mai 1964, vet vi ikke"
+  ],
   "basis": "photo",
   "address": "N C Nielsens gate 3B",
   "property": "113/19",
@@ -17,7 +26,7 @@
       "box": [420.8, -3788.4, 0.26, 12.9, 9.7, 5.4, 9.7],
       "shape": "gable",
       "wall": "white",
-      "roof": "#a1624a",
+      "roof": "#734635",
       "isOld": true,
       "base": 10.2,
       "parts": {
@@ -29,10 +38,12 @@
             "from": 2.6,
             "to": 4.9,
             "out": 1.2,
-            "high": 3.6,
-            "low": 3.1,
-            "roof": "lean",
-            "open": true
+            "high": 2.9,
+            "low": 2.9,
+            "roof": "flat",
+            "open": true,
+            "roofColour": "#4a4548",
+            "sheet": true
           }
         ]
       },
@@ -65,5 +76,13 @@
       }
     }
   ],
-  "garden": { "fences": [[[[405, -3798.6], [414, -3796.4], [427, -3793.9]], "boards", 1.2]] }
+  "garden": {
+    "fences": [
+      [[[418.4, -3799.3], [423.7, -3798.4], [429.9, -3795.8]], "masonry", 0.7],
+      [[[434.9, -3791], [433.6, -3785.5], [433, -3782]], "capped", 0.9]
+    ],
+    "cars": [[431.3, -3786.6, "car", "#2f6ea5", 80]],
+    "bushes": [["broadleaf", 419.5, -3797.3, 1.4], ["broadleaf", 422.5, -3796.6, 1.7], ["broadleaf", 425.5, -3796, 1.5]],
+    "trees": [["broadleaf", 435.8, -3796.6, 5], ["broadleaf", 438.6, -3795, 4]]
+  }
 }

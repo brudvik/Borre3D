@@ -1,7 +1,10 @@
 {
   "id": "AASGAARDSTRAND-010",
   "title": "Hvit toetasjes villa med veranda",
-  "facts": ["Hvitt hus med veranda i to høyder på gavlen mot fjorden"],
+  "facts": [
+    "Hvitt hus med veranda i to høyder på gavlen mot fjorden",
+    "Mot Smalgangen sto et hvitt stakittgjerde. Feltet mellom de to verandaene var blått i 1963"
+  ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002629, 002655)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115473)",
@@ -17,11 +20,12 @@
       "box": [453.6, -3826.7, 0.2, 12.2, 9.5, 5.7, 8.8],
       "shape": "gable",
       "wall": "white",
-      "roof": "#bdbcb6",
+      "roof": "#7b7a75",
       "base": 7.7,
       "parts": { "plinth": 0.6, "chimneys": [[2.8, 0.3, "brick"], [-2.3, 0.3, "brick"]] },
       "walls": {
         "g1": [
+          ["X", 0.6, 2.55, 5, 0.45, "#7f93a8"],
           ["T", 0.23, 4.25, 0.95, 1.3],
           ["T", 0.745, 4.25, 0.95, 1.3],
           ["F", 0.23, 1.55, 0.95, 0.95],
@@ -56,6 +60,7 @@
       ["broadleaf", 446, -3841, 10],
       ["fruit", 437, -3812, 4],
       ["fruit", 441, -3819, 3.5]
-    ]
+    ],
+    "fences": [[[[428.1, -3822.8], [428.2, -3811.1], [429, -3801.6]], "pickets", 1]]
   }
 }
