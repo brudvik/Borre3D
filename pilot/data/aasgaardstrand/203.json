@@ -1,0 +1,48 @@
+{
+  "id": "AASGAARDSTRAND-203",
+  "title": "Hvitt hus med inngangsgavl i Bakkeåsveien",
+  "facts": ["Hvitt hus med lyst tak og bred inngangsgavl mot øst"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002669, 002658)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Hvitt med lyst tak",
+  "address": "Bakkeåsveien 6",
+  "property": "119/104",
+  "buildings": [
+    {
+      "box": [206.8, -3988.4, 1.55, 11, 8.4, 3.6, 6.9],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#d5d1c4",
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -0.3,
+            "to": 4.8,
+            "out": 2,
+            "high": 2.9,
+            "low": 2.3,
+            "roof": "gable",
+            "wall": "white",
+            "roofColour": "#d5d1c4",
+            "features": [["D", 0.35, 0.1, 1.1, 2], ["F", 0.72, 1.1, 0.9, 0.8]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["G", 0.2, 1.1, 2, 1.4]],
+        "g-1": [["F", 0.3, 1.1, 1.1, 1.1], ["F", 0.7, 1.1, 1.1, 1.1], ["F", 0.5, 4.1, 1.1, 1.1]],
+        "g1": [["F", 0.3, 1.1, 1.1, 1.1], ["F", 0.7, 1.1, 1.1, 1.1], ["F", 0.5, 4.1, 1.1, 1.1]],
+        "l-1": [["F", 0.2, 1.1, 1.1, 1.1], ["F", 0.5, 1.1, 1.1, 1.1], ["F", 0.8, 1.1, 1.1, 1.1]]
+      }
+    }
+  ],
+  "garden": { "trees": [["fruit", 217, -3996, 3.5], ["fruit", 216, -3991, 3.5]] }
+}
