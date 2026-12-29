@@ -1,27 +1,31 @@
 {
   "id": "AASGAARDSTRAND-219",
-  "title": "Okergul bungalow ved jordet",
-  "facts": ["Nybygd, okergult hus i én etasje på det gamle jordet, med åker helt inntil hagen"],
+  "title": "Brunbeiset hus ved jordet",
+  "facts": [
+    "Hus i én etasje med brunbeiset, stående panel, hvite vinduer og grått tak. Det var helt nytt og okergult i 1960",
+    "I 1963 hadde det hellelagt uteplass mot sør og stor plen"
+  ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002634, 002672)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115476, 115477)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115510)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
   ],
   "missing": ["Veggene mot vest og nord"],
   "basis": "photo",
-  "colours": "Okergult med grått tak",
+  "colours": "Brunbeiset med hvite vinduer og grått tak",
   "address": "Johan Wesmanns vei 9",
   "property": "120/26",
   "buildings": [
     {
       "box": [551.6, -4189.4, -1.16, 13.4, 8, 2.7, 4.7],
       "shape": "gable",
-      "wall": "#d08a2c",
-      "roof": "#5f6266",
+      "wall": "#694c3d",
+      "roof": "#5a5b63",
       "parts": {
         "plinth": 0.4,
-        "chimneys": [[1, 0, "brick"]],
+        "chimneys": [[2.8, 0.8, "brick"]],
         "annexes": [
           {
             "face": "g",
@@ -32,16 +36,34 @@
             "low": 2.2,
             "back": true,
             "roof": "lean",
-            "wall": "#d08a2c",
-            "roofColour": "#5f6266"
+            "wall": "#694c3d",
+            "roofColour": "#6b6d72"
           }
-        ]
+        ],
+        "plinthColour": "#eceae4",
+        "trim": "#e8e6e0"
       },
       "walls": {
-        "l-1": [["F", 0.2, 1, 1.8, 1.1], ["F", 0.52, 1, 1.1, 1.1], ["F", 0.8, 1, 1, 1.1]],
-        "g1": [["D", 0.5, 0.1], ["F", 0.8, 1, 1, 1.2]],
+        "l-1": [
+          ["G", 0.13, 0.8, 2, 1.6],
+          ["F", 0.43, 1, 1.1, 1.3],
+          ["k", 0.62, 1.4, 0.7, 0.8],
+          ["F", 0.85, 1, 1.2, 1.3]
+        ],
+        "g1": [["S", 0.5, 0.1, 1.5, 2.1], ["F", 0.5, 2.9, 0.9, 1]],
         "l1": [["F", 0.2, 1, 1.1, 1.1], ["F", 0.5, 1, 1.1, 1.1], ["F", 0.8, 1, 1.1, 1.1]]
       }
     }
-  ]
+  ],
+  "garden": {
+    "fences": [[[[550.4, -4197.6], [553.4, -4207.8]], "masonry", 0.6]],
+    "benches": [[553.6, -4199.4, -0.6, 1.4], [558.6, -4197.4, -0.2, 1.2]],
+    "trees": [],
+    "bushes": [
+      ["bush", 560.6, -4181, 1.4],
+      ["bush", 563, -4188, 0.7],
+      ["bush", 566, -4183, 0.8],
+      ["bush", 556.6, -4201.4, 0.8]
+    ]
+  }
 }
