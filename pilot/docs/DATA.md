@@ -71,12 +71,14 @@ sources and the credit are in `SOURCES.md`.
 
 ## scene.json
 
-Terrain grids (`nearTerrain`, `farTerrain`, `parkTerrain`, `wideTerrain`) have the north-west corner `x0`, `y0`, the
-size `nx`, `ny`, the spacing `d`, and `h`: 16-bit heights in centimetres as base64. Beside them are the lists of trees,
+Terrain grids (`nearTerrain`, `farTerrain`, `parkTerrain`, `wideTerrain`, `aasgaardstrandTerrain`) have the
+north-west corner `x0`, `y0`, the size `nx`, `ny`, the spacing `d`, and `h`: 16-bit heights in centimetres as base64. Beside them are the lists of trees,
 bushes, hedges, fences, stone walls, poles, cars, water and farm houses. `camera` is the camera of the 1960 photo.
 
-`westTiles` are the terrain tiles towards Skoppum, Horten and Fjugstad, each with a `picture`. `northRoad` and `townRoad` are the
-main road from the railway to Horten station, and `stationBlock` is the way the bus turns there. `wires` are pairs of
+`westTiles` are the terrain tiles towards Skoppum, Horten, Fjugstad and Åsgårdstrand, each with a `picture`.
+`aasgaardstrandTerrain` takes the place of `wideTerrain` south of its own north edge, where the wide one ends, and
+`aasgaardstrandRoads` are Raveien from Fjugstad, Kjærveien and the coast road to Åsgårdstrand. `northRoad` and
+`townRoad` are the main road from the railway to Horten station, and `stationBlock` is the way the bus turns there. `wires` are pairs of
 `poles` with wires between them, and `granly` holds the greenhouses and the bushes beside Granly skole. `south` holds
 the hedges, the greenhouses and the stacks of planks at the farms in the south, and the narrow track on the bog.
 

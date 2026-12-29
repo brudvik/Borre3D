@@ -6,7 +6,7 @@ export default async function ({ pilot, check }) {
   // Cars on the move are where they should be, and do not count.
   const isTraffic = (x, y) => pilot.cars.some((car) => car.active && Math.hypot(car.x - x, car.y - y) < 6);
   // The station at Skoppum stands on the gravel of the platform. On the way to Horten, houses from the photo of 1964
-  // stand at the edge of farmyards and streets.
+  // stand at the edge of farmyards and streets, and so do some large houses in the narrow streets of Åsgårdstrand.
   // The yard of Granly skole is gravel all the way to the walls, with bicycles and a car on it.
   const isSchoolYard = (x, y) => x > 328 && x < 367 && y > 1676 && y < 1745;
   const ALLOWED = {
@@ -16,6 +16,8 @@ export default async function ({ pilot, check }) {
     north5: 2,
     north6: 25,
     north7: 7,
+    aasgaardstrand7: 2,
+    aasgaardstrand8: 3,
   };
   // Around Adalstjernet there is bog and wood, and only the end of a drive.
   const FEWEST = { south5: 0, south6: 200 };

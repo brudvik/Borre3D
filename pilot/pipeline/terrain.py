@@ -57,6 +57,35 @@ def _south_model(kind):
     return image.astype("f4"), 581000.5, 6581599.5
 
 
+def _aasgaardstrand_tile(kind, east, north):
+    """One of the tiles towards Åsgårdstrand, with the sea at 0."""
+    heights = np.array(Image.open(TERRAIN_MODELS / f"{kind}1_utm32_{east}_{north}_2000x1500.tif")).astype("f4")
+    return np.where((heights > -50) & (heights < 400), heights, 0)
+
+
+@lru_cache(maxsize=2)
+def _aasgaardstrand_models(kind):
+    """Four 2 x 1.5 km tiles south of the full model, down past Åsgårdstrand.
+
+    Over the sea the bare ground has random numbers. Bare ground is never above the surface, so there it is the surface.
+    """
+    models = []
+    for east in (581000, 583000):
+        for north in (6578500, 6580000):
+            heights = surface = _aasgaardstrand_tile("dom", east, north)
+            if kind == "dtm":
+                bare = _aasgaardstrand_tile("dtm", east, north)
+                heights = np.where(bare > surface + 2, surface, bare)
+            # one more row and column around, so that no gap is left between the tiles
+            models.append((np.pad(heights, 1, mode="edge"), east - .5, north + 1500.5))
+    return models
+
+
+def _others(kind):
+    """The models outside the full one, each used where the ones before it do not reach."""
+    return [_skoppum_model(kind), _horten_model(kind), _south_model(kind), *_aasgaardstrand_models(kind)]
+
+
 def _sample(model, east, north):
     """Heights of a 1 m model at any points in UTM zone 32, and which of them it covers."""
     heights, west, top = model
@@ -66,25 +95,25 @@ def _sample(model, east, north):
 
 
 def surface_height(x, y):
-    """Heights with trees and houses today, for an array of points between Skoppum, Horten and Fjugstad."""
+    """Heights with trees and houses today, for an array of points from Skoppum and Horten to Åsgårdstrand."""
     points = local_to_utm32(np.asarray(x, float), np.asarray(y, float))
     heights, covered = _sample(_wide_model("dom"), *points)
-    for other in (_skoppum_model, _horten_model, _south_model):
-        more, inside = _sample(other("dom"), *points)
+    for other in _others("dom"):
+        more, inside = _sample(other, *points)
         heights = np.where(inside & ~covered, more, heights)
         covered |= inside
     return heights
 
 
 def wide_height(x, y):
-    """Heights in the whole 4 x 4 km model, to Skoppum, Horten and Fjugstad; one point gives a plain number."""
+    """Heights in the whole 4 x 4 km model, to Skoppum, Horten and Åsgårdstrand; one point gives a plain number."""
     x, y = np.broadcast_arrays(np.asarray(x, float), np.asarray(y, float))
     is_point = x.ndim == 0
     east, north = local_to_utm32(np.atleast_1d(x), np.atleast_1d(y))
     heights, covered = _sample(_wide_model(), east, north)
-    for other in (_skoppum_model, _horten_model, _south_model):
+    for other in _others("dtm"):
         if not covered.all():
-            more, inside = _sample(other("dtm"), east, north)
+            more, inside = _sample(other, east, north)
             heights = np.where(inside & ~covered, more, heights)
             covered |= inside
     return float(heights[0]) if is_point else heights

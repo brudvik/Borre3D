@@ -29,6 +29,7 @@ export async function loadGround() {
     'ground-park',
     'ground-far',
     'ground-wide',
+    'ground-aasgaardstrand-wide',
     'road-mask-near',
     'road-mask-park',
   ];
@@ -60,8 +61,9 @@ export function buildGround() {
     [RAILWAY, MAIN_LINE, LOOP_LINE, SKOPPUM_SIDING, ...YARD_TRACKS],
     LEVEL_CROSSINGS,
   );
-  const { northRoad, townRoad } = SCENE;
-  digBelowRoads(GROUND_LAYERS, [DATA.roads.raveien, DATA.roads.sandeveien, northRoad, townRoad]);
+  const { northRoad, townRoad, aasgaardstrandRoads } = SCENE;
+  const roads = [DATA.roads.raveien, DATA.roads.sandeveien, northRoad, townRoad, ...Object.values(aasgaardstrandRoads)];
+  digBelowRoads(GROUND_LAYERS, roads);
   for (const { grid, name, lowerBy } of GROUND_LAYERS) {
     const isVillage = grid == SCENE.nearTerrain;
     const whole = WEST.find(({ picture }) => picture == grid.picture);

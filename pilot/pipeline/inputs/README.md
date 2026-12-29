@@ -15,6 +15,7 @@ Files the pipeline needs but cannot make itself. They are committed. The large s
 | `ortho-1964.png` | Grey mosaic of the aerial photo from 18 May 1964, 5 pixels per metre. Put together from screenshots, partly temporary ones, so it cannot be made again by a script. | ©norgeibilder.no, must be credited |
 | `terrain-1m.npy` | Heights every metre within 900 m, in local coordinates. | ©Kartverket, CC BY 4.0 |
 | `terrain-10m.tif` | Heights every 10 m for the wide landscape. | ©Kartverket, CC BY 4.0 |
+| `terrain-10m-south.tif` | Heights every 10 m south of Borre, past Åsgårdstrand (UTM32 578000–587000 E, 6576500–6582000 N), from Kartverket's WCS. | ©Kartverket, CC BY 4.0 |
 | `addresses.json` | Today's addresses: address, x, y, property number, extra name. | ©Kartverket (address register), CC BY 4.0 |
 | `lakes-osm.json` | Outlines of Borrevannet and Adalstjern. | ©OpenStreetMap contributors, ODbL |
 | `church-glass.jpg` | The church windows, prepared by hand from photos in a paper by Kristine Aas Frøysa. | Used with permission, with credit. The heirs of the artist, Sverre Pettersen, allow use in local history, with credit to him. |
