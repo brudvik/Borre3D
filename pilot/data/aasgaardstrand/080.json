@@ -1,0 +1,55 @@
+{
+  "id": "AASGAARDSTRAND-080",
+  "title": "Hus med stor balkong ved dammen",
+  "facts": ["Nytt hus i to etasjer med slakt tak og stor balkong mot øst, rett ved vannverksdammen"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002694, H-007)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115603)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Lyst med grått tak",
+  "address": "Nygårdsveien 7",
+  "property": "1/27",
+  "buildings": [
+    {
+      "box": [30.7, -3750.9, -1.63, 9, 7.2, 4.4, 5.8],
+      "shape": "gable",
+      "wall": "#e2dcc8",
+      "roof": "#8d8983",
+      "base": 44.4,
+      "parts": {
+        "plinth": 0.3,
+        "chimneys": [[-1.4, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": -4.5,
+            "to": -0.8,
+            "out": 2.8,
+            "high": 2.6,
+            "low": 2.5,
+            "roof": "deck",
+            "wall": "#e2dcc8"
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [
+          ["F", 0.17, 2.9, 1.1, 1.2],
+          ["k", 0.33, 3.2, 0.5, 0.8],
+          ["F", 0.56, 3.4, 1, 0.6],
+          ["F", 0.76, 2.9, 1, 1.2],
+          ["F", 0.75, 0.7, 1, 0.9]
+        ],
+        "g-1": [["F", 0.3, 2.9, 1.1, 1.1], ["F", 0.7, 2.9, 1.1, 1.1]],
+        "g1": [["F", 0.5, 2.9, 1.1, 1.1], ["D", 0.7, 0.1]],
+        "l1": [["F", 0.25, 2.9, 1.2, 1.1], ["F", 0.7, 2.9, 1.2, 1.1]]
+      }
+    }
+  ],
+  "garden": { "trees": [["broadleaf", 37.5, -3740, 8], ["broadleaf", 22, -3758, 5], ["fruit", 44, -3757, 3]] }
+}
