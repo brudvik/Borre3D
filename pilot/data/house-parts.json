@@ -81,8 +81,9 @@
   },
   "v_gulvilla": {
     "wallColour": "#e9e0c2",
-    "wings": [{"from": -4.35, "to": -0.1, "eave": 5.35, "ridge": 6.9, "features": [["S", 0.56, 3, 1.6, 1.6]]}],
-    "chimneys": [[0.6, 0, "white"]]
+    "halfHip": 0.3,
+    "wings": [{"from": -4.35, "to": -0.1, "eave": 5.35, "ridge": 7.3, "halfHip": 0.38, "features": [["S", 0.5, 3.2, 1.5, 1.6]]}],
+    "chimneys": [[0.6, 0, "brick"]]
   },
   "v_gulfloy": {
     "wings": [{"from": 0.4, "to": 2.3, "eave": 2.6, "ridge": 3.4, "features": [["D", 0.5, 0.1]]}],
