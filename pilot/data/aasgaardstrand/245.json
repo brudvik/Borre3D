@@ -1,7 +1,10 @@
 {
   "id": "AASGAARDSTRAND-245",
   "title": "Hvitt hus med oransje tak og takvindu",
-  "facts": ["Hvitt hus med oransje tak, langt vindusbånd i taket og dyp veranda, ytterst mot åkeren"],
+  "facts": [
+    "Hvitt hus med oransje tak, langt vindusbånd i taket og veranda med hvite stolper mot øst",
+    "Garasjen med samme tak ligger bak huset, i enden av oppkjørselen"
+  ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002670)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115477, 115510)",
@@ -12,46 +15,69 @@
   "colours": "Hvitt med oransje tegltak",
   "buildings": [
     {
-      "box": [219, -4107.4, -1.42, 13, 9.4, 3, 6.1],
+      "box": [218.6, -4108, -1.35, 12.2, 8.4, 3, 6],
       "shape": "gable",
       "wall": "white",
-      "roof": "#8e542e",
+      "roof": "#a55f42",
       "parts": {
-        "plinth": 0.6,
-        "chimneys": [[1, 0, "brick"]],
+        "plinth": 0.2,
+        "chimneys": [[4.4, 0, "white"]],
         "annexes": [
           {
             "face": "l",
             "back": true,
-            "from": -5.6,
-            "to": 3.4,
-            "out": 1.8,
-            "high": 2.8,
-            "low": 2.4,
+            "from": -6.1,
+            "to": 6.1,
+            "out": 2,
+            "high": 2.9,
+            "low": 2.45,
             "roof": "lean",
-            "wall": "white",
-            "roofColour": "#8e542e",
-            "features": [["O", 0.3, 0.2, 3.4, 2], ["O", 0.75, 0.2, 3, 2]]
+            "open": "posts",
+            "wall": "#efede6",
+            "roofColour": "#a55f42"
+          }
+        ],
+        "plinthColour": "#e6e3da",
+        "dormers": [
+          {
+            "at": 0.4,
+            "width": 5.6,
+            "sill": 4.1,
+            "eave": 4.75,
+            "ridge": 5.0,
+            "shape": "lean",
+            "back": true,
+            "features": [["X", 0.5, 4.2, 5.2, 0.5, "#33373b"]]
           }
         ]
       },
       "walls": {
-        "l-1": [["F", 0.85, 1, 1.1, 1.2]],
-        "g1": [["F", 0.3, 1, 1.1, 1.1], ["F", 0.7, 1, 1.1, 1.1], ["F", 0.5, 3.7, 1.1, 1.1]],
+        "l-1": [
+          ["G", 0.13, 0.7, 2.2, 1.6],
+          ["X", 0.33, 0.1, 0.9, 2, "#3a3230"],
+          ["X", 0.45, 0.5, 1.2, 1.6, "#9fb2b6"],
+          ["G", 0.64, 0.7, 2.2, 1.6],
+          ["F", 0.88, 0.8, 0.9, 1.4]
+        ],
+        "g1": [["F", 0.25, 1, 1.3, 1.2], ["F", 0.75, 1, 1.3, 1.2], ["F", 0.5, 3.6, 1.2, 1.1]],
         "g-1": [["F", 0.3, 1, 1.1, 1.1], ["F", 0.7, 1, 1.1, 1.1], ["F", 0.5, 3.7, 1.1, 1.1]],
         "l1": [["F", 0.2, 1, 1.1, 1.1], ["F", 0.5, 1, 1.1, 1.1], ["F", 0.8, 1, 1.1, 1.1], ["D", 0.35, 0.2]]
       }
     },
     {
-      "box": [210, -4106, -1.42, 8, 6, 2.5, 4.2],
+      "box": [202, -4104.6, 0.2, 6.4, 4.4, 2.5, 4],
       "shape": "gable",
       "wall": "white",
-      "roof": "#8e542e",
+      "roof": "#a55f42",
       "isOutbuilding": true,
       "parts": { "plinth": 0.2 },
-      "walls": { "l-1": [["L", 0.4, 0.05, 2.4, 2, "#4a5248"]] }
+      "walls": { "g1": [["L", 0.5, 0.05, 2.9, 2.1, "#5b625e"]], "l1": [], "l-1": [], "g-1": [] }
     }
   ],
-  "garden": { "hedges": [[[[228, -4099], [231, -4110], [233, -4118.6]], 0.9, 0.7]] },
+  "garden": {
+    "clear": [[[204, -4122], [205, -4101], [222, -4099], [246, -4097], [258, -4108], [256, -4122], [232, -4128]]],
+    "trees": [["broadleaf", 246, -4114, 3]],
+    "bushes": [["bush", 224, -4117, 0.7], ["bush", 221.4, -4116.4, 0.6]]
+  },
   "replaces": [[202.2, -4103.8]]
 }
