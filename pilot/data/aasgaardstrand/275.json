@@ -1,0 +1,67 @@
+{
+  "id": "AASGAARDSTRAND-275",
+  "title": "Hvitt hus med kryssende tak",
+  "facts": [
+    "Hvitt hus med lysegrått tak som faller i flere vinkler, på en liten plen inne i løvskogen",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115466, 115481, 115468)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Hvitt med lysegrått tak",
+  "address": "Sinoberveien 4A",
+  "property": "2/36",
+  "buildings": [
+    {
+      "box": [62.4, -3216, -0.02, 11.6, 8.4, 3.2, 5.8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#bdbdb8",
+      "parts": {
+        "plinth": 1,
+        "plinthColour": "#d9d6cb",
+        "chimneys": [[3, 0.6, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -4.6,
+            "to": 3.4,
+            "out": 3,
+            "high": 3.8,
+            "low": 2.6,
+            "roof": "lean",
+            "wall": "white",
+            "roofColour": "#bdbdb8",
+            "features": [["T", 0.3, 1, 1, 1.3], ["T", 0.6, 1, 1, 1.3], ["K", 0.8, -0.6, 0.8, 0.4]]
+          }
+        ]
+      },
+      "walls": {
+        "g1": [],
+        "l1": [["T", 0.2, 1, 1, 1.3], ["T", 0.5, 1, 1, 1.3], ["T", 0.8, 1, 1, 1.3]],
+        "l-1": [["T", 0.2, 1, 1, 1.3], ["T", 0.8, 1, 1, 1.3], ["D", 0.5, 0.2]],
+        "g-1": [["T", 0.5, 1, 1, 1.3], ["T", 0.5, 3.8, 0.9, 1]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["birch", 66, -3227, 10],
+      ["birch", 33, -3216, 11],
+      ["birch", 36, -3220, 11],
+      ["broadleaf", 55, -3227, 7],
+      ["broadleaf", 51, -3221, 7],
+      ["broadleaf", 72, -3225, 6],
+      ["broadleaf", 50, -3208, 7],
+      ["broadleaf", 76, -3209, 6],
+      ["broadleaf", 80, -3214, 6],
+      ["spruce", 39, -3240, 8],
+      ["spruce", 43, -3243, 8]
+    ]
+  }
+}
