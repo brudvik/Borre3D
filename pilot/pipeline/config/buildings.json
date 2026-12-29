@@ -1162,11 +1162,11 @@
       "shape": "gable",
       "wall": "red",
       "roof": "redBrown",
-      "at": [320, 130],
+      "at": [319.3, 129.8],
       "heading": -25,
-      "size": [38, 15.5],
-      "eave": 6.6,
-      "ridge": 12.6,
+      "size": [36.8, 15.5],
+      "eave": 6.7,
+      "ridge": 11.2,
       "groundAt": [325, 136]
     },
     {

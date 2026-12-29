@@ -12,13 +12,13 @@ const BRICK_TOP = 2.75;
 
 /** Raised parts of the roof towards the yard: from, to, height of the eaves, and how far out they start. */
 const RAISED_ROOFS = [
-  [-18.9, -13.6, 8.6, 0],
-  [-10.6, -6.6, 8.9, 1.1],
-  [6.4, 10.4, 9.2, 1.5],
+  [-18.4, -13.4, 8.3, 0],
+  [-10.4, -6.5, 8.5, 1.1],
+  [6.2, 10.1, 8.75, 1.5],
 ];
 
 /** The ramp up to the hay loft: middle, half width, height at the wall and length. */
-const RAMP = { X: -16.2, half: 2, top: 3.4, length: 15 };
+const RAMP = { X: -15.8, half: 2, top: 3.4, length: 15 };
 
 /**
  * Builds the barn.
