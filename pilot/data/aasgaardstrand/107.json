@@ -1,0 +1,66 @@
+{
+  "id": "AASGAARDSTRAND-107",
+  "title": "Hvitt hus med takopplett",
+  "facts": ["Etterkrigshus i rekken av nye hus langs Falkestien, med lyst eternittak", "Takopplett mot fjorden"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002667, 002627)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115455, 115456, 115595)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggen mot vest"],
+  "basis": "photo",
+  "colours": "Hvitt med lysegrått tak",
+  "address": "Falkestien 8",
+  "property": "114/47",
+  "buildings": [
+    {
+      "box": [216.9, -3611.3, 1.42, 10, 8.2, 4, 8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#cdcac1",
+      "base": 30.4,
+      "parts": {
+        "plinth": 0.8,
+        "plinthColour": "#dad7cd",
+        "chimneys": [[0, 0, "white"]],
+        "raised": [{"from": -0.8, "to": 3.2, "eave": 5.7}],
+        "annexes": [
+          {
+            "face": "g",
+            "back": true,
+            "from": -3.2,
+            "to": 3.2,
+            "out": 1.7,
+            "high": 3.6,
+            "low": 2.9,
+            "roof": "lean",
+            "wall": "white",
+            "roofColour": "#cdcac1",
+            "features": [["F", 0.5, 1.6, 1.2, 1.1]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.14, 1.9, 1.1, 1.1],
+          ["F", 0.62, 1.9, 1.1, 1.1],
+          ["F", 0.9, 1.9, 1.1, 1.1],
+          ["F", 0.62, 4.4, 1.1, 1]
+        ],
+        "g-1": [["F", 0.28, 1.9, 1.1, 1.1], ["F", 0.72, 1.9, 1.1, 1.1], ["F", 0.5, 4.8, 1.2, 1.1]],
+        "g1": [["F", 0.28, 1.9, 1.1, 1.1], ["F", 0.72, 1.9, 1.1, 1.1], ["F", 0.5, 4.8, 1.2, 1.1]],
+        "l-1": [["F", 0.28, 1.9, 1.1, 1.1], ["F", 0.72, 1.9, 1.1, 1.1], ["D", 0.5, 0.9]]
+      }
+    },
+    {
+      "box": [211.9, -3602.2, 1.42, 5.4, 3.2, 2.2, 2.5],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "g1": [["L", 0.5, 0.05, 2.3, 1.9, "#a9b0b2"]] }
+    }
+  ]
+}
