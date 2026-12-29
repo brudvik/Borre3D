@@ -11,7 +11,7 @@ import { random, randomBetween } from '../core/random.js';
 import { isMobile } from '../core/stage.js';
 import { addFloor } from '../core/storeys.js';
 import { groundHeight } from '../core/terrain.js';
-import { moorSteinbryggaBoats } from './pier-boats.js';
+import { layWalkway, moorSteinbryggaBoats } from './pier-boats.js';
 import { scatterStones } from './park-helpers.js';
 
 /** Concrete on the outer arm, the quay and the old pier, worn by the sea. */
@@ -244,6 +244,7 @@ export function buildPier() {
   buildMoleDeck(OUTER_ARM, 5.6, MOLE_HEIGHT + 0.1);
   buildMoleDeck(SCENE.oldPier, 4.8, 1.25);
   buildMoleQuay();
+  layWalkway(MOLE_QUAY, MOLE_HEIGHT + 0.17, MOLE_PARTS);
   moorSteinbryggaBoats(MOLE_PARTS);
   createBuilder(0, 0, 0, 0, MOLE_PARTS).finish();
 }

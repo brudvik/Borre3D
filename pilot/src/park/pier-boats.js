@@ -2,13 +2,16 @@
  * @file The boats at Steinbrygga: rowing boats and small motor boats inside the southern arm, and boats drawn up on the
  * grass between the road and the beach.
  *
- * Places, directions and lengths follow the aerial photo of 18 May 1964. Colours are assumed.
+ * Places, directions and lengths follow the aerial photo of 18 May 1964. Colours are assumed. The walkway of planks,
+ * the stakes and the stones in the harbour are from a photo of the summer of 1960 (Gjengangeren, 9 February 1961).
  */
 import { createBuilder } from '../core/builder.js';
 import { paint } from '../core/materials.js';
-import { obstacles } from '../core/meshes.js';
+import { obstacles, walkAlong } from '../core/meshes.js';
+import { random, randomBetween } from '../core/random.js';
 import { groundHeight } from '../core/terrain.js';
 import { buildBoat } from '../landmarks/harbour-boats.js';
+import { scatterStones } from './park-helpers.js';
 
 /** Planks of the small landing stages and of the trestles. */
 const STAGE_PLANKS = paint('#8d8372', { kind: 1 });
@@ -67,6 +70,65 @@ const STAGES = [
   [682.4, -586.4],
   [687.6, -583.4],
 ];
+
+/** Planks of the walkway, bleached by the sun. */
+const WALKWAY_PLANKS = paint('#b3aa98', { kind: 2 });
+
+/** Stakes that the boats are tied to: most of them grey, and some painted white. */
+const STAKE_WOOD = [paint('#5d554a'), paint('#6b6256'), paint('#dcd8cb')];
+
+/** The row of stakes outside the boats, inside the southern arm. */
+const STAKE_LINE = [
+  [597, -557.5],
+  [612, -569.5],
+  [629, -583.5],
+  [642, -593.5],
+];
+
+/** Stones that stick up in the shallow water by the beach: x, y and size. The places are assumed. */
+const HARBOUR_STONES = [
+  [578.5, -541.5, 0.7],
+  [580.3, -539.8, 1.1],
+  [585.4, -536.9, 1.3],
+  [587.2, -536.4, 0.8],
+  [592.6, -531.8, 0.9],
+  [594.2, -530.5, 1.2],
+  [597.9, -526.8, 1.4],
+  [601.5, -531.2, 0.8],
+  [604.8, -527.6, 0.9],
+];
+
+/**
+ * Lays the walkway of planks on the quay, and sets the stakes outside the boats.
+ *
+ * @param {number[][]} quay - front of the quay
+ * @param {number} height - height of the quay above the sea
+ * @param {Map} parts - parts of the harbour by material
+ */
+export function layWalkway(quay, height, parts) {
+  walkAlong(
+    quay,
+    (x, y, long, angle) => {
+      const build = createBuilder(x, y, 0, angle, parts);
+      for (const Z of [-0.36, -0.12, 0.12, 0.36])
+        build.box(long - 0.02, 0.05, 0.215, WALKWAY_PLANKS, 0, height + randomBetween(0.05, 0.065), Z);
+      build.box(0.12, 0.05, 1, STAGE_PLANKS, 0, height, 0);
+    },
+    4,
+  );
+  walkAlong(
+    STAKE_LINE,
+    (x, y) => {
+      const build = createBuilder(x + randomBetween(-0.6, 0.6), y + randomBetween(-0.6, 0.6), 0, 0, parts);
+      const stake = new THREE.CylinderGeometry(0.035, 0.05, 3.6, 6);
+      const [lean, turn] = [randomBetween(-0.09, 0.09), randomBetween(-0.09, 0.09)];
+      build.add(stake, STAKE_WOOD[Math.floor(random() * 3)], 0, randomBetween(-0.5, 0), 0, lean, 0, turn);
+    },
+    3.2,
+  );
+  const stones = HARBOUR_STONES.map(([x, y, size]) => [x, y, 0.05, size * 1.4, size * 0.6, size]);
+  scatterStones(stones, '#6f6a62');
+}
 
 /**
  * Puts the boats and the landing stages in place.
