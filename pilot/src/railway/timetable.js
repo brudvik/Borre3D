@@ -32,11 +32,11 @@ const VISITOR_WAIT = 60;
 /** Metres from a stop to where the driver looks ahead to the next one. */
 const CLEAR_OF_STATION = 60;
 
-/** The barriers close when the train is this near, in metres. */
+/** The road signals turn red when the train is this near, in metres. The barriers follow some seconds later. */
 const WARNING_DISTANCE = 300;
 
-/** The barriers close this long before the train leaves the platform, in seconds. */
-const WARNING_TIME = 9;
+/** The road signals turn red this long before the train leaves the platform, in seconds. */
+const WARNING_TIME = 12;
 
 /** The doors are closed this long before the train leaves, in seconds. */
 const DOORS_CLOSE = 4;
@@ -235,7 +235,7 @@ export function stepTrain(train, dt) {
 }
 
 /**
- * Should the barriers be down?
+ * Should the road be closed, with red signals and then the barriers down?
  *
  * @param {Object} train - from createTimetable
  */

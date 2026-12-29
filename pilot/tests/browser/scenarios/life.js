@@ -37,6 +37,7 @@ export default async function ({ pilot, wait, check }) {
   train.timetable.timer = 0;
   check('the train leaves', await until(() => record.boxes[0][0] > startX + 3, 12));
   check('and whistles as it starts', train.lastSignal == 'long', train.lastSignal);
+  check('the signals at the crossing are red', train.red > 0, train.red.toFixed(1));
   check('the barriers close', await until(() => train.barrier > 0.3, 8), train.barrier.toFixed(2));
   pilot.goToPlace('toget');
   check('the menu brings the train back', Math.abs(record.boxes[0][0] - startX) < 0.1);
@@ -59,7 +60,7 @@ export default async function ({ pilot, wait, check }) {
   // the train is about to leave, and a car comes towards the crossing
   pilot.goToPlace('toget');
   train.timetable.timer = 8;
-  await until(() => train.barrier > 0.1, 4);
+  await until(() => train.barrier > 0.1, 8);
   const driver = cars.find((one) => one.active);
   const route = cars.map((one) => one.route).find((one) => one.barrierStop < Infinity);
   Object.assign(driver, { route, distance: route.barrierStop - 45, speed: 8, waited: 0 });

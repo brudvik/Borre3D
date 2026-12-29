@@ -159,7 +159,13 @@ export function updateBus(dt) {
   const people = onFoot ? [{ x: state.x, y: state.y }] : [];
   const others = cars.filter(({ active }) => active);
   const before = vehicle.distance;
-  drive(vehicle, people, others, dt, Math.min(stop, train.barrier > 0.02 ? barrier : Infinity));
+  drive(
+    vehicle,
+    people,
+    others,
+    dt,
+    Math.min(stop, train.red > 0 || train.barrier > 0.02 ? barrier : Infinity),
+  );
   if (line.horns.some((place) => before < place && vehicle.distance >= place)) bus.signal = 'horn';
   bus.speed = vehicle.speed;
   vehicle.rolled += vehicle.distance - before;

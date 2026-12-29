@@ -3,6 +3,7 @@
  */
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
+import { lampIsLit } from '../../src/railway/crossing-lamps.js';
 import { runsOn } from '../../src/railway/departures.js';
 import { createTimetable, crossingIsClosed, doorsAreOpen, stepTrain } from '../../src/railway/timetable.js';
 import { whistleSignal } from '../../src/railway/whistle-signals.js';
@@ -80,6 +81,21 @@ test('the barriers are down whenever the train is on the road, and open when it 
     if (crossingIsClosed(train)) closed += 0.05;
   });
   assert.ok(closed > 40 && closed < 400, `closed for ${closed.toFixed(0)} s of 3600`);
+});
+
+test('the road signal flashes slowly in white, and fast in red when the road is closed', () => {
+  const flashes = (colour, isClosed) => {
+    let count = 0;
+    let before = true;
+    for (let time = 0; time < 60; time += 0.01) {
+      const isLit = lampIsLit(colour, isClosed, time);
+      if (isLit && !before) count++;
+      before = isLit;
+    }
+    return count;
+  };
+  assert.ok(flashes('red', true) > 1.5 * flashes('white', false));
+  assert.equal(flashes('white', true) + flashes('red', false), 0);
 });
 
 test('the whistle sounds before crossings and stops, and when the train leaves', () => {

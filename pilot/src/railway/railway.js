@@ -73,9 +73,9 @@ export function buildRailway() {
     buildPlatform(true, track, ...ends.map((end) => track.distanceAt(...end)));
   buildBridges();
   buildHalts();
-  const moveBarriers = buildLevelCrossing(roadX, roadAngle, roadY);
+  const crossing = buildLevelCrossing(roadX, roadAngle, roadY);
   finishOverheadLine();
-  runTrain(buildTrain(lineMaterials.insulator), roadX, moveBarriers);
+  runTrain(buildTrain(lineMaterials.insulator), roadX, crossing);
   buildDepartureBoards();
   buildClocks();
 }

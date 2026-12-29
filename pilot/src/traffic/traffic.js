@@ -125,7 +125,7 @@ export function updateTraffic(dt) {
       [...people, ...longVehicles],
       others,
       dt,
-      train.barrier > 0.02 ? car.route.barrierStop : Infinity,
+      train.red > 0 || train.barrier > 0.02 ? car.route.barrierStop : Infinity,
     );
     placeCar(car);
     // a car at the end of the road stays there while somebody is looking

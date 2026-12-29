@@ -13,17 +13,25 @@ import { STATIONS, stationDistances } from './stations.js';
 import { createTimetable, crossingIsClosed, middleOfCoaches, stepTrain } from './timetable.js';
 
 /**
- * What others can follow: the timetable, or null before the train is built, how far the barriers are down, where the
- * vehicles are, the whistle signal to give now, and the last one that was given. The locomotive is the first vehicle.
+ * What others can follow: the timetable, or null before the train is built, how far the barriers are down, the seconds
+ * since the road signals turned red (0 when the road is clear), where the vehicles are, the whistle signal to give now,
+ * and the last one that was given. The locomotive is the first vehicle.
  */
 export const train = {
   timetable: null,
   barrier: 0,
+  red: 0,
   places: [],
   vehicles: [],
   signal: null,
   lastSignal: null,
 };
+
+/** The barriers start to come down this long after the signals turn red, in seconds. */
+const BARRIER_DELAY = 4;
+
+/** Seconds since the model started, for the flashing signals. */
+let clock = 0;
 
 /** The parts that move. */
 let parts = null;
@@ -120,13 +128,13 @@ function clearTrack() {
  *
  * @param {Object} built - from buildTrain
  * @param {number} crossingX - east position of the level crossing
- * @param {function(number): void} moveBarriers - from buildLevelCrossing
+ * @param {Object} levelCrossing - from buildLevelCrossing
  */
-export function runTrain(built, crossingX, moveBarriers) {
+export function runTrain(built, crossingX, levelCrossing) {
   train.vehicles = built.vehicles;
   train.places = built.vehicles.map(({ group }) => group.position);
   rolled = built.vehicles.map(() => 0);
-  parts = { ...built, moveBarriers, firstObstacle: movingObstacles.length };
+  parts = { ...built, ...levelCrossing, firstObstacle: movingObstacles.length };
   for (const vehicle of built.vehicles) movingObstacles.push([0, 0, 0, vehicle.length / 2 + 0.4, 1.75]);
   const { half, reach } = built;
   const stops = stationDistances();
@@ -147,7 +155,7 @@ export function runTrain(built, crossingX, moveBarriers) {
     isBoarded: () => built.vehicles.includes(state.passenger?.vehicle),
   });
   placeVehicles();
-  moveBarriers(0);
+  levelCrossing.moveBarriers(0);
 }
 
 /**
@@ -176,7 +184,10 @@ export function updateTrain(dt) {
     clearTrack();
     tellMoved(record);
   }
-  const wanted = crossingIsClosed(train.timetable) ? 1 : 0;
+  clock += dt;
+  train.red = crossingIsClosed(train.timetable) ? train.red + dt : 0;
+  parts.lightSignals(train.red > 0, clock);
+  const wanted = train.red > BARRIER_DELAY ? 1 : 0;
   if (train.barrier == wanted) return;
   train.barrier = Math.max(0, Math.min(1, train.barrier + Math.sign(wanted - train.barrier) * dt * 0.22));
   if (Math.abs(train.barrier - wanted) < 0.001) train.barrier = wanted;
