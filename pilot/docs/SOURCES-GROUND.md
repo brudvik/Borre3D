@@ -20,6 +20,8 @@ What the ground of the village is made from, besides what is in [SOURCES.md](SOU
 - Hedges, fences, kitchen gardens, paths and yards are read off the photo of 18 May 1964 (`data/plots.json`). Striped or
   light, sharp-edged plots are taken to be dug ground, and thin, straight lines to be fences. Fences and hedges were moved
   up to 3 m where the roads of the model are wider than those in the photo, and have gaps at the drives.
+- The hedges round the market garden and in front of BORRE-098 follow the same photo. Their heights are from the photos
+  of 1960, which put them 2 to 6 m too far east.
 - The white wall, the yellow fence and the blue fence in Anker Knutsens vei are in Widerøe 136524 of 14 July 1964. The
   same photo shows cows north of the railway, corn between Raveien and the lane in the east, and a field of rapeseed
   behind it, which is taken to be bare soil in May. The other kinds of fence, and what grew in the beds, are assumed.
