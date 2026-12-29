@@ -29,6 +29,9 @@ function builderAt(x, y, angle) {
   return createBuilder(x, y, groundHeight(x, y), angle, shared);
 }
 
+/** Houses where nobody lived: the municipal offices and the old school beside them. */
+const PUBLIC_HOUSES = /^(villa_valm|vaaning)$/;
+
 /** The ends of the logs in a woodpile, one metre of it. */
 let logEnds = null;
 
@@ -191,7 +194,7 @@ export function placeGardenThings() {
       for (const out of [6, 7.5, 9, -6, -7.5, -9]) {
         const [px, py] = besideHouse(box, (gardenRandom() - 0.5) * 3, out * side);
         if (!hasRoom(px, py, angle, 3.4, 1)) continue;
-        hangWashing(builderAt(px, py, angle), px, py, angle, gardenRandom);
+        if (!PUBLIC_HOUSES.test(name)) hangWashing(builderAt(px, py, angle), px, py, angle, gardenRandom);
         break;
       }
     if (number % 3 == 1)
@@ -199,7 +202,7 @@ export function placeGardenThings() {
         const [px, py] = besideHouse(box, (length / 2 - 2.2) * (gardenRandom() < 0.5 ? -1 : 1), s * 0.75);
         if (!hasRoom(px + Math.sin(angle) * -s * 0.6, py + Math.cos(angle) * s * 0.6, angle, 1.5, 0.3))
           continue;
-        stackWood(px, py, angle);
+        if (!PUBLIC_HOUSES.test(name)) stackWood(px, py, angle);
         break;
       }
     if (number % 4 == 2)

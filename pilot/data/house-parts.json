@@ -18,12 +18,12 @@
     ],
     "chimneys": [[-2, 0, "brick"]]
   },
-  "villa_valm": {"chimneys": [[0.4, 0, "dark"]]},
+  "villa_valm": {"chimneys": [[0.4, 0, "dark"]], "boarded": false, "plinth": 0.5},
   "hvitgaard": {
     "wings": [{"from": -3.3, "to": 1.1, "eave": 5.1, "ridge": 6.8, "features": [["T", 0.3, 4], ["T", 0.7, 4]]}],
     "chimneys": [[1.2, 0, "dark"]]
   },
-  "vaaning": {"chimneys": [[1.6, 0, "dark"]]},
+  "vaaning": {"chimneys": [[-1, 0, "dark"], [2.3, 0, "dark"]], "boarded": true, "plinth": 0.45},
   "floy": {"chimneys": []},
   "sveitser": {
     "wings": [

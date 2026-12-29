@@ -1,0 +1,31 @@
+# Sources in Gjengangeren, 1959 to 1961
+
+What the local newspaper Gjengangeren says about Borre around 1960. The newspaper is in the National Library of Norway
+(nb.no) and open to all, but under the licence CC BY-NC-ND. The facts are used here. The pictures were only looked at,
+and none of them is in the project.
+
+| Date and page               | What it says                                                                        |
+| --------------------------- | ----------------------------------------------------------------------------------- |
+| 15 and 26 August 1959, p. 6 | The level crossing by Borre station gets guard rails and asphalt                    |
+| 9 September 1959, p. 3      | Erling Paulsen takes over as stationmaster at Borre on 8 September                  |
+| 11 September 1959, p. 3     | Photo of the municipal office building. It is sold to the sheriff for 65 000 kroner |
+| 6 and 25 April 1960         | Steinbrygga: 50 to 60 boats at the southern arm, and too shallow                    |
+| 13 May 1960, p. 1           | The vicarage is newly painted. The storehouse and smithy are for sale               |
+| 23 July 1960, p. 1          | Photo of guests in front of Borre church                                            |
+| 1 September 1960, p. 5      | NSB announces automatic barriers and light signals at the crossing from 2 September |
+| 9 February 1961, p. 1       | Photo of Steinbrygga at high water in the summer of 1960                            |
+| 13 March 1961, p. 1         | The big outbuilding of the merchant Amundsen burnt in the night before Saturday     |
+| 21 April 1961, p. 1         | A new wall of natural stone from Ramsli is being built around the churchyard        |
+| 28 August 1961, p. 4        | The old municipal room, Klokkergården, is a polling station                         |
+
+## Later than the model
+
+These things came after 1960, and are left out on purpose:
+
+- The new shop of the merchant Amundsen, 162 square metres. The building committee approved it in May 1961 (Tønsbergs
+  Blad, 6 May 1961, p. 5). It is not in the colour photo from 1960, but it is in the aerial photo of 18 May 1964.
+  Borreminne 2020 gives the year 1960.
+- The lawns and the path of flagstones by the road at the town hall (4 March 1961, p. 3).
+- The petrol station and the café at Kirkebakken, from 1970.
+
+The petrol pump in front of Amundsen's shop is known from two older photos. It is gone in the colour photo from 1960.

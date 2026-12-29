@@ -18,6 +18,7 @@ import { buildGranlySchool } from './granly-school.js';
 import { buildHortenGoods } from './horten-goods.js';
 import { buildHortenStation } from './horten-station.js';
 import { buildSandeveienFarm } from './sandeveien-farm.js';
+import { buildSandeveienOffices } from './sandeveien-offices.js';
 import { buildSkoppumStation } from './skoppum-station.js';
 import { buildStation } from './station.js';
 import { buildTonsaasen } from './tonsaasen.js';
@@ -88,6 +89,7 @@ export async function buildLandmarks() {
   buildAdalstjernet();
   buildTonsaasen();
   buildTveten();
+  buildSandeveienOffices();
   buildPlayground();
   buildFerryHarbours();
 }
