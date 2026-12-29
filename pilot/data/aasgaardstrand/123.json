@@ -1,0 +1,96 @@
+{
+  "id": "AASGAARDSTRAND-123",
+  "title": "Langt gammelt hus med mørke skodder",
+  "facts": [
+    "Langt, lavt trehus i flere byggetrinn, med mørke skodder, glassveranda og et stort tuntre foran",
+    "Høyt og fritt på kanten av åsen, med flaggstang mot nord"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002653, 002674)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115455)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Alder og eldre navn på huset", "Veggen mot veien"],
+  "basis": "photo",
+  "colours": "Hvitt med mørke skodder og rødt tegltak",
+  "address": "Ola Abrahamssons vei 11",
+  "property": "2/34",
+  "buildings": [
+    {
+      "box": [180, -3520.6, 1.57, 15, 7, 2.6, 5.4],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#9b6a5b",
+      "isOld": true,
+      "base": 34.3,
+      "parts": {
+        "plinth": 0.6,
+        "plinthColour": "#8f8a80",
+        "chimneys": [[-3.8, 0, "white"], [2.5, 0, "white"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -7.4,
+            "to": -3.2,
+            "out": 1.2,
+            "high": 2.6,
+            "low": 2.1,
+            "roof": "lean",
+            "wall": "white",
+            "roofColour": "#9b6a5b",
+            "features": [["G", 0.18, 0.7, 1.1, 1.2], ["G", 0.5, 0.7, 1.1, 1.2], ["G", 0.82, 0.7, 1.1, 1.2]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["Y", 0.37, 1, 1.0, 1.3, "#2f4238"],
+          ["Y", 0.55, 1, 1.0, 1.3, "#2f4238"],
+          ["Y", 0.73, 1, 1.0, 1.3, "#2f4238"],
+          ["Y", 0.91, 1, 1.0, 1.3, "#2f4238"]
+        ],
+        "g-1": [["Y", 0.35, 1, 1.0, 1.3, "#2f4238"], ["Y", 0.7, 1, 1.0, 1.3, "#2f4238"], ["T", 0.5, 3.4, 0.8, 0.9]],
+        "l-1": [
+          ["D", 0.4, 0.3],
+          ["Y", 0.15, 1, 1.0, 1.3, "#2f4238"],
+          ["Y", 0.6, 1, 1.0, 1.3, "#2f4238"],
+          ["Y", 0.85, 1, 1.0, 1.3, "#2f4238"]
+        ]
+      }
+    },
+    {
+      "box": [180, -3510.7, 1.57, 4.8, 6.6, 3.6, 5.7],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#8f6457",
+      "isOld": true,
+      "base": 34.2,
+      "parts": { "plinth": 0.4, "chimneys": [] },
+      "walls": {
+        "l1": [["T", 0.3, 1.8, 0.9, 1.1], ["D", 0.3, 0.1]],
+        "g1": [["T", 0.5, 1.6, 1, 1.2]],
+        "l-1": [["T", 0.5, 1.6, 1, 1.2]]
+      }
+    },
+    {
+      "box": [178.2, -3494, 1.48, 8, 3.9, 2.4, 4.1],
+      "shape": "gable",
+      "wall": "#6b2f33",
+      "roof": "#9b6a5b",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.2 },
+      "walls": { "l1": [["D", 0.4, 0.05], ["k", 0.8, 1.2, 0.6, 0.6]], "g1": [["D", 0.5, 0.05]] }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[184.5, -3501, 12]],
+    "trees": [
+      ["broadleaf", 187.5, -3517.5, 9],
+      ["broadleaf", 171.8, -3531, 6],
+      ["broadleaf", 191, -3503, 5],
+      ["broadleaf", 194, -3497, 5]
+    ]
+  }
+}
