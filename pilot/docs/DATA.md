@@ -98,7 +98,10 @@ the hedges, the greenhouses and the stacks of planks at the farms in the south, 
 The ground at Åsgårdstrand is made from `pipeline/config/aasgaardstrand.json`: besides the roads and the `streets` it has
 polygons that were sea in 1960 (`seaIn1960`), polygons where no trees are planted (`treeless`), `rocks` that are raised
 from the sea, and `ponds` that are dug. The trees of the town come from `pipeline/aasgaardstrand_town_trees.py`, which
-keeps them away from streets and houses. After a change in a house file that adds, moves or removes a building or uses
+keeps them away from streets and houses. `yards` are outlines of `gravel` or `greyGravel`, `drives` are gravel tracks for
+two wheels, and `lawns` and `mown` are outlines where the grass is short; lawns are also painted green. They go into the
+road masks and the ground pictures, and not into scene.json: a mown place is .2 in the blue channel, and the page paints
+gravel grey where the ground picture is bluer than it is red. After a change in a house file that adds, moves or removes a building or uses
 `replaces`, the step `landscape` must run again, or trees and old footprints may stand inside the new house.
 
 ## east.json

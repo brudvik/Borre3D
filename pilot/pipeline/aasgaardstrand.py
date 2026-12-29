@@ -14,6 +14,7 @@ from .aasgaardstrand_photo import ROUTE_METRE, find_route_woods, route_picture
 from .aasgaardstrand_terrain import main_roads, route_ground, route_height
 from .aasgaardstrand_town_trees import find_town_trees, in_town, is_replaced
 from .aasgaardstrand_wide import paint_wide_ground, route_wide_grid, settle_wide_terrain
+from .aasgaardstrand_yards import add_yards, green_lawns, paint_grey_yards
 from .files import read_config, write_jpeg
 from .landscape_colour import FIELD_BLUE_YELLOW, FIELD_GREEN_RED, FIELD_LIGHTNESS, FIELD_TONES
 from .paths import DATA
@@ -103,10 +104,10 @@ def _find_beach(image, heights, sea):
     return ~sea & by_the_sea & (heights < BEACH_HEIGHT) & (blur(image, 1.5) > BEACH_BRIGHTNESS)
 
 
-def _write_pictures(roads, tile, colours, sea, beach):
+def _write_pictures(config, roads, tile, colours, sea, beach):
     """The road mask and the ground texture of one tile."""
     west, south, east, north = tile["area"]
-    channels = tile_road_channels(roads, *tile["area"])
+    channels = add_yards(tile_road_channels(roads, *tile["area"]), config, tile["area"])
     write_road_mask(DATA / f"road-mask-{tile['name']}.jpg", (channels * 255).astype(np.uint8))
     rows = slice(ROUTE_METRE.north - north, ROUTE_METRE.north - south)
     columns = slice(west - ROUTE_METRE.west, east - ROUTE_METRE.west)
@@ -114,6 +115,7 @@ def _write_pictures(roads, tile, colours, sea, beach):
     size = east - west, north - south
     bare = cv2.resize(channels[..., 1:].max(-1), size, interpolation=cv2.INTER_AREA) > .46
     lab[bare] = np.minimum(lab[bare], 165) * [1, 0, 0] + np.array([0, 131, 137], "f4")
+    paint_grey_yards(lab, config["yards"], rows, columns)
     sand = blur(beach[rows, columns].astype("f4"), 1.2)[..., None]
     lab = lab * (1 - sand) + np.array([172, 129, 138], "f4") * sand
     shore = blur(sea[rows, columns].astype("f4"), 2)[..., None]
@@ -202,13 +204,14 @@ def add_aasgaardstrand(scene, mosaic):
     paint_wide_ground(scene["wideTerrain"], colours, image, woods)
     farms = [tile for tile in scene["westTiles"] if tile["picture"].startswith("south")]
     beach = _find_beach(image, heights, sea)
+    colours = green_lawns(colours, config["lawns"])
     tiles = []
     for tile in config["tiles"]:
         grid = lattice.tile(*tile["area"])
         others = [other["area"] for other in config["tiles"] if other is not tile]
         join_seams(grid, [scene["wideTerrain"], scene["aasgaardstrandTerrain"], *farms], keep=others + NEAR_AREAS)
         tiles.append(dict(grid, picture=tile["name"]))
-        _write_pictures(roads, tile, colours, sea, beach)
+        _write_pictures(config, roads, tile, colours, sea, beach)
     scene["westTiles"] += tiles
     scene["aasgaardstrandRoads"] = {name: line for name, (line, _) in main_roads(config).items()}
     trees = _find_trees(config, image, woods, sea, houses, rng)
