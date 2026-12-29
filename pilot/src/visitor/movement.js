@@ -58,7 +58,7 @@ export function moveFlying(strength, forward, sideways, dt) {
     e = 1 - Math.exp(-dt * (reducedMotion ? 30 : 5));
   for (let i = 0; i < 3; i++) state.velocity[i] += (m[i] - state.velocity[i]) * e;
   let X = Math.max(-4250, Math.min(2850, state.x + state.velocity[0] * dt)),
-    Y = Math.max(-2150, Math.min(5550, state.y + state.velocity[1] * dt));
+    Y = Math.max(-5750, Math.min(5550, state.y + state.velocity[1] * dt));
   state.flightTarget += state.velocity[2] * dt;
   const floor = (p, q) => Math.max(groundHeight(p, q), 0.35) + 1.6;
   state.flightTarget = Math.max(floor(X, Y), Math.min(900, state.flightTarget));

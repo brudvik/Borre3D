@@ -70,10 +70,19 @@ const GROUND = [
   'south4',
   'south5',
   'south6',
+  'aasgaardstrand1',
+  'aasgaardstrand2',
+  'aasgaardstrand3',
+  'aasgaardstrand4',
+  'aasgaardstrand5',
+  'aasgaardstrand6',
+  'aasgaardstrand7',
+  'aasgaardstrand8',
+  'aasgaardstrand-wide',
 ];
 
 /** Areas with a road mask, named `road-mask-near` and so on. */
-const ROAD_MASKS = GROUND.filter((name) => name != 'far' && name != 'wide');
+const ROAD_MASKS = GROUND.filter((name) => !['far', 'wide', 'aasgaardstrand-wide'].includes(name));
 
 /** Photographed surfaces, in the order of the layers in `shading/photo-surface.js`. */
 const SURFACES = [

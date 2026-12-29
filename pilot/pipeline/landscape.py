@@ -4,6 +4,7 @@ Writes the finished scene.json and the ground textures.
 """
 import numpy as np
 
+from .aasgaardstrand import add_aasgaardstrand
 from .files import read_config, read_json, write_json
 from .granly import add_granly
 from .houses_1964 import add_houses_1964
@@ -28,7 +29,7 @@ def _herredshuset_cars():
 
 def run():
     """Write data/scene.json, ground-near.jpg, ground-far.jpg, ground-park.jpg, ground-wide.jpg and the
-    pictures of the tiles towards Skoppum, Horten and Fjugstad."""
+    pictures of the tiles towards Skoppum, Horten, Fjugstad and Åsgårdstrand."""
     scene = read_json(WORK / "scene-park.json")
     mosaic = build_mosaic()
     woods, water = find_woods(mosaic.image, scene["water"]["lake"])
@@ -50,6 +51,7 @@ def run():
     add_granly(scene)
     add_houses_1964(scene)
     add_south(scene)
+    add_aasgaardstrand(scene, mosaic)
     join_seams(park, [tile for tile in scene["westTiles"] if tile["picture"] == "north1"])
     join_seams(near, [far, park, *scene["westTiles"]])
     moved = clear_houses(scene)

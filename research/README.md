@@ -10,7 +10,7 @@ Samlet 27. desember 2026. Åpne `index.html` for søkbart galleri. `katalog_saml
 | `02_fritt_med_kreditering_CC-BY` | Kartverkets terreng- og overflatemodell, Riksantikvaren, Commons | Ja, med kreditering |
 | `02b_…CC-BY-SA` | Commons, DigitaltMuseum | Ja, med kreditering. Bearbeidelser må deles med samme lisens. |
 | `02c_ODbL_openstreetmap` | Dagens bygninger, veier og jernbane som vektordata | Ja: «© OpenStreetMap-bidragsytere». Avledede databaser må deles likt. |
-| `02d_fritt_mot_kreditering_norgeibilder` | Skjermbilder av ortofoto 1947, 1954, 1964, 1986 | Ja, som skjermbilder, kreditert ©norgeibilder.no |
+| `02d_fritt_mot_kreditering_norgeibilder` | Skjermbilder av ortofoto 1947, 1954, 1960, 1964, 1986 | Ja, som skjermbilder, kreditert ©norgeibilder.no |
 | `03_facebook_du-vet-du-kommer-fra-borre` | 139 bilder fra Facebook-gruppen, med katalog og lenker | Prosjekteier opplyser at vi har tillatelse. Fotograf og rettigheter er ikke avklart per bilde: avklar før publisering. |
 | `03b_borreminne-2020_amundsen` | Fire bilder av Amundsens landhandel fra Borreminne 2020 | Avklar med Borre Historielag og fotograf før publisering |
 | `03_uavklart_sjekk_foer_bruk` | Flickr-bilder merket «ingen kjente begrensninger» | Sjekk først |
@@ -120,3 +120,6 @@ Prestegården: Widerøe 24.6.1959 (128831, NB, falt i det fri). Kiosken: fb_092 
 ### Klipp det kan være verdt å spørre eierne om
 Ingen av disse er lastet ned eller brukt. (Volvo B615 fra 1964, kanalen Stoppested, https://www.youtube.com/watch?v=C4hBCoeT9f0, er i bruk etter avtale.)
 - MrA327: https://www.youtube.com/watch?v=gDn8nuif3Yc
+- `02d…/1960_notteroy-tjome/`: 80 skjermbilder fra Norge i bilder, prosjekt 4439 (Nøtterøy - Tjøme 1960), fra Glenne til sør for Åsgårdstrand, 0,33 og 0,66 m per piksel. `*_extents.json` gir utstrekningen til hvert bilde i UTM33. `1964_vestfold/` har seks bilder av Glenne fra prosjekt 4437, der 1960 mangler.
+- `02c…/osm_borre_asgardstrand_sor.json`: veier, bygninger og kystlinje fra OpenStreetMap (Overpass), bbox 59.338,10.435,59.388,10.49.
+- `02…/kartverket_terreng/{dtm1,dom1}_utm32_{581000,583000}_{6578500,6580000}_2000x1500.tif`: 1 m terreng og overflate mot Åsgårdstrand, fra Kartverkets WCS.

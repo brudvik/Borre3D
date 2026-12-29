@@ -4,7 +4,7 @@
  * Coarse terrain is lowered where there is finer terrain above it.
  */
 import { SCENE } from '../core/helpers.js';
-import { insideFar, insideNear, insidePark, isCovered, westTile } from '../core/terrain.js';
+import { insideFar, insideNear, insidePark, insideWide, isCovered, westTile } from '../core/terrain.js';
 
 /**
  * How far a tile on the way to Skoppum or Horten is lowered at a point.
@@ -36,6 +36,11 @@ export const GROUND_LAYERS = [
   {
     grid: SCENE.wideTerrain,
     name: 'wide',
-    lowerBy: (x, y) => (insideFar(x, y, 35) || isCovered(x, y, 35) ? 16 : 0),
+    lowerBy: (x, y) => (insideFar(x, y, 35) || isCovered(x, y, 35) || !insideWide(x, y, 1) ? 16 : 0),
+  },
+  {
+    grid: SCENE.aasgaardstrandTerrain,
+    name: 'aasgaardstrand-wide',
+    lowerBy: (x, y) => (isCovered(x, y, 35) ? 16 : 0),
   },
 ];

@@ -20,6 +20,7 @@ for (const g of [
   SCENE.farTerrain,
   SCENE.parkTerrain,
   SCENE.wideTerrain,
+  SCENE.aasgaardstrandTerrain,
   ...SCENE.westTiles,
 ])
   g.H = decodeHeights(g.h);
@@ -160,6 +161,17 @@ export function insideFar(x, y, margin = 0) {
 }
 
 /**
+ * Is the point in the wide landscape north of the one towards Åsgårdstrand, which begins where the wide one ends?
+ *
+ * @param {number} x - metres east of the origin
+ * @param {number} y - metres north of the origin
+ * @param {number} [margin] - margin in metres; negative widens the area
+ */
+export function insideWide(x, y, margin = 0) {
+  return y > SCENE.aasgaardstrandTerrain.y0 - margin;
+}
+
+/**
  * Height of the ground in metres at a point, from the finest grid that covers it.
  *
  * @param {number} x - metres east of the origin
@@ -168,5 +180,6 @@ export function insideFar(x, y, margin = 0) {
 export function groundHeight(x, y) {
   if (insideNear(x, y)) return sampleGrid(SCENE.nearTerrain, x, y);
   if (insidePark(x, y)) return sampleGrid(SCENE.parkTerrain, x, y);
-  return sampleGrid(westTile(x, y) ?? (insideFar(x, y) ? SCENE.farTerrain : SCENE.wideTerrain), x, y);
+  const wide = insideWide(x, y) ? SCENE.wideTerrain : SCENE.aasgaardstrandTerrain;
+  return sampleGrid(westTile(x, y) ?? (insideFar(x, y) ? SCENE.farTerrain : wide), x, y);
 }

@@ -122,6 +122,19 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
 ## Landscape, park and railway
 
 - About 400 farm houses stand on footprints from today's map, where the photo of 1964 shows a roof and a shadow.
+- The road from Fjugstad to Åsgårdstrand (`pipeline/aasgaardstrand.py`, config/aasgaardstrand.json): Raveien and
+  Kjærveien were traced in the photo "Nøtterøy - Tjøme 1960" at norgeibilder.no (project 4439), taken as screenshots
+  of the map view at 0.33 and 0.66 m per pixel. The road followed today's line within a few metres, with no
+  roundabout. North of Fjugstad, Raveien is the one in config/south.json, which goes first. The streets of the town
+  are those on OpenStreetMap that the photo shows; which ones was decided by looking. That Raveien, Kjærveien, the
+  coast road and Grev Wedels gate were asphalt and the rest gravel is assumed from Widerøe's colour photos of
+  19 July 1960 (002626, 002627).
+- The houses towards Åsgårdstrand are today's footprints with a sharp edge along their outline in the photo of 1960,
+  sharper than the same outline moved 3 m. Houses that are gone are missing, and some sheds in woods are wrongly kept.
+- Piers and fill lower than 2.5 m today, where the photo of 1960 shows dark, even water, are sea.
+- South of the wide terrain (y -2470), a 30 m grid from Kartverket's 10 m model goes on past Åsgårdstrand. In the
+  wide terrain east of the farms and south of the photo of 1964, the woods and fields of the photo of 1960 replace
+  the drawn ones.
 - The breakwater follows the photo of 1964. That it was there in 1960 is local knowledge.
 - The cutting of today's road at the level crossing has been filled in.
 - The saloon of the coaches follows photos of wooden local coaches at DigitaltMuseum (Norsk Jernbanemuseum): litra Co4c

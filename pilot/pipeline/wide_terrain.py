@@ -19,7 +19,7 @@ X_GRID, Y_GRID = np.meshgrid(XS, YS)
 FAR_AWAY = (np.abs(X_GRID - 100) > 1250) | (np.abs(Y_GRID) > 620)
 
 
-def _model_10m():
+def model_10m():
     """Kartverket's 10 m model, without its errors: spikes, and tiny islands that are waves."""
     heights = np.array(Image.open(INPUTS / "terrain-10m.tif")).astype("f4")
     heights = np.nan_to_num(heights, nan=-3.)
@@ -51,7 +51,7 @@ def wide_landscape():
     """Return heights, a mask of the lake, its water level and its outline."""
     east, north = local_to_utm32(X_GRID, Y_GRID)
     rows, columns = (6590500 - north) / 10 - .5, (east - 577500) / 10 - .5
-    heights = map_coordinates(_model_10m(), [rows, columns], order=1, mode="nearest")
+    heights = map_coordinates(model_10m(), [rows, columns], order=1, mode="nearest")
     outline = _lake_outline()
     lake = _lake_cells(outline)
     level = float(np.median(heights[lake]))
