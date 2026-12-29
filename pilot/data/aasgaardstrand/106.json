@@ -1,7 +1,7 @@
 {
   "id": "AASGAARDSTRAND-106",
   "title": "Hvitt hus med lav fløy",
-  "facts": ["Etterkrigshus i rekken av nye hus langs Falkestien, med lyst eternittak"],
+  "facts": ["Etterkrigshus i rekken av nye hus langs Falkestien, med lyst eternittak", "Garasjen ved siden av var rød"],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002667, 002627)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115455, 115456, 115595)",
@@ -18,7 +18,7 @@
       "box": [244.6, -3616.4, 1.42, 8.4, 7.4, 4, 7.6],
       "shape": "gable",
       "wall": "white",
-      "roof": "#aba8a1",
+      "roof": "#938f81",
       "base": 29.4,
       "parts": {
         "plinth": 0.7,
@@ -34,7 +34,7 @@
             "low": 3.1,
             "roof": "lean",
             "wall": "white",
-            "roofColour": "#aba8a1",
+            "roofColour": "#938f81",
             "features": [["D", 0.35, 0.7], ["F", 0.75, 1.7, 1, 1.1]]
           },
           {
@@ -47,7 +47,7 @@
             "low": 3,
             "roof": "lean",
             "wall": "white",
-            "roofColour": "#aba8a1",
+            "roofColour": "#938f81",
             "features": [["F", 0.5, 1.6, 1.2, 1.1]]
           }
         ]
@@ -61,8 +61,8 @@
     {
       "box": [230.8, -3625.3, -0.15, 5.4, 3.2, 2.2, 3.7],
       "shape": "gable",
-      "wall": "white",
-      "roof": "#828382",
+      "wall": "#94403a",
+      "roof": "#8b887f",
       "isOutbuilding": true,
       "parts": { "plinth": 0.1 },
       "walls": { "g1": [["L", 0.5, 0.05, 2.2, 1.9, "#8d9698"]] }

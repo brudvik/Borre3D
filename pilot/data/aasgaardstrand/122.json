@@ -23,7 +23,7 @@
       "base": 33.8,
       "parts": {
         "plinth": 0.5,
-        "chimneys": [[-1.6, 0, "brick"]],
+        "chimneys": [[-1.6, 0, "white"]],
         "annexes": [
           {
             "face": "l",
@@ -60,7 +60,7 @@
       "box": [201, -3550.2, 1.5, 7.2, 4.3, 2.2, 4.2],
       "shape": "gable",
       "wall": "#5e2832",
-      "roof": "#645855",
+      "roof": "#544c49",
       "isOutbuilding": true,
       "isOld": true,
       "base": 31,
@@ -74,6 +74,12 @@
       ["broadleaf", 191, -3536, 7],
       ["broadleaf", 194, -3554, 5],
       ["broadleaf", 207, -3543, 6]
+    ],
+    "bushes": [
+      ["bush", 189.5, -3551, 2],
+      ["bush", 190.6, -3546, 1.8],
+      ["bush", 190, -3541, 1.8],
+      ["bush", 192.5, -3536.5, 2.6]
     ]
   }
 }

@@ -7,6 +7,7 @@
   ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002653, 002674)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115469)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115455)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
@@ -87,10 +88,11 @@
   "garden": {
     "flagpoles": [[184.5, -3501, 12]],
     "trees": [
-      ["broadleaf", 187.5, -3517.5, 9],
-      ["broadleaf", 171.8, -3531, 6],
-      ["broadleaf", 191, -3503, 5],
-      ["broadleaf", 194, -3497, 5]
+      ["broadleaf", 188.6, -3517.5, 10],
+      ["broadleaf", 178.6, -3533.4, 8],
+      ["broadleaf", 191, -3503, 6],
+      ["broadleaf", 194, -3497, 6],
+      ["broadleaf", 186.4, -3533, 6.5]
     ]
   }
 }

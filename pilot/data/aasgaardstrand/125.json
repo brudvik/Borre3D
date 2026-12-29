@@ -1,9 +1,9 @@
 {
   "id": "AASGAARDSTRAND-125",
-  "title": "Nytt hus med ubehandlet kledning",
+  "title": "Hvitt hus med bred gavl",
   "facts": [
-    "Nybygg sommeren 1960: kledningen var fersk og umalt, og jord og materialer lå rundt huset",
-    "Tre år senere var det malt hvitt"
+    "Sommeren 1960 var huset nybygd: kledningen var fersk og umalt, og jord og materialer lå rundt",
+    "I 1963 var det malt hvitt, og hagen var anlagt med steinbed i skråningen"
   ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002667, 002693)",
@@ -13,17 +13,17 @@
   ],
   "missing": ["Veggene mot vest og nord"],
   "basis": "photo",
-  "colours": "Umalt gult treverk med rødt tak",
+  "colours": "Hvitt med rødt tak i 1963. Umalt i 1960",
   "address": "Ola Abrahamssons vei 6",
   "property": "114/65",
   "buildings": [
     {
       "box": [153, -3590.5, -0.04, 9.8, 13.4, 4.4, 9.1],
       "shape": "gable",
-      "wall": "#d3a656",
-      "roof": "#824741",
+      "wall": "white",
+      "roof": "#8a5046",
       "base": 36.3,
-      "parts": { "plinth": 1.3, "plinthColour": "#a5a39c", "trim": "#d9b777", "chimneys": [] },
+      "parts": { "plinth": 1.3, "plinthColour": "#b9b6ae", "trim": "white", "chimneys": [] },
       "walls": {
         "g1": [
           ["G", 0.22, 2.5, 2.2, 1.2],
@@ -40,5 +40,9 @@
         "g-1": [["F", 0.25, 2.5, 1.2, 1.2], ["F", 0.7, 2.5, 1.2, 1.2]]
       }
     }
-  ]
+  ],
+  "garden": {
+    "beds": [[[[162, -3597], [165, -3601.5]], 1.6]],
+    "bushes": [["bush", 160.5, -3596, 1], ["whiteBush", 163.4, -3599.4, 1], ["bush", 164.6, -3595, 0.9]]
+  }
 }

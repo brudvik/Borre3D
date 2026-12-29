@@ -1,19 +1,53 @@
 {
   "id": "AASGAARDSTRAND-124",
-  "title": "Grunnmur til nytt hus",
-  "facts": ["Sommeren 1960 sto bare grunnmuren her, med jordhauger rundt. Huset var ferdig i 1963"],
+  "title": "Nytt, hvitt hus i to etasjer",
+  "facts": [
+    "Sommeren 1960 var bare grunnmuren støpt, med jordhauger rundt. I 1963 sto huset ferdig: hvitt, i to etasjer, med lyserødt tegltak"
+  ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002667)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115455)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
   ],
-  "missing": [],
+  "missing": [
+    "Når huset sto ferdig. Det vises fra dagen det første gang er med på et bilde",
+    "Hvordan første etasje og de tre andre veggene så ut. Vinduene der er antatt",
+    "Når huset sto ferdig. Det vises fra dagen det første gang er med på et bilde",
+    "Hvordan første etasje og de tre andre veggene så ut. Vinduene der er antatt"
+  ],
   "basis": "photo",
-  "colours": "Grå betong",
+  "colours": "Hvitt med rosarødt tak",
   "address": "Ola Abrahamssons vei 3",
   "property": "114/67",
   "buildings": [
+    {
+      "box": [180.6, -3611.7, 1.41, 12, 9, 4.7, 7.5],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#9a6259",
+      "from": "1963-07-20",
+      "base": 34.2,
+      "parts": { "plinth": 0.7, "plinthColour": "#b9b6ae", "chimneys": [[0.8, 0.4, "brick"]] },
+      "walls": {
+        "l1": [
+          ["G", 0.26, 3.4, 1.9, 1.2],
+          ["F", 0.6, 3.4, 1.1, 1.2],
+          ["F", 0.84, 3.4, 1.1, 1.2],
+          ["G", 0.26, 0.9, 1.9, 1.2],
+          ["F", 0.6, 0.9, 1.1, 1.2],
+          ["F", 0.84, 0.9, 1.1, 1.2]
+        ],
+        "g1": [["F", 0.3, 3.4, 1.1, 1.2], ["F", 0.7, 3.4, 1.1, 1.2], ["F", 0.3, 0.9, 1.1, 1.2], ["D", 0.65, 0.5]],
+        "g-1": [
+          ["F", 0.3, 3.4, 1.1, 1.2],
+          ["F", 0.7, 3.4, 1.1, 1.2],
+          ["F", 0.3, 0.9, 1.1, 1.2],
+          ["F", 0.7, 0.9, 1.1, 1.2]
+        ],
+        "l-1": [["F", 0.2, 3.4, 1.1, 1.2], ["F", 0.8, 3.4, 1.1, 1.2], ["D", 0.5, 0.5]]
+      }
+    },
     {
       "box": [180.6, -3611.7, 1.41, 12, 9, 0.7, 0.75],
       "shape": "flat",
@@ -21,7 +55,8 @@
       "roof": "#7d6f5d",
       "isOutbuilding": true,
       "parts": { "plinth": 0.1, "chimneys": [], "trim": "#bdb8ab" },
-      "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] }
+      "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] },
+      "to": "1963-07-20"
     }
   ]
 }

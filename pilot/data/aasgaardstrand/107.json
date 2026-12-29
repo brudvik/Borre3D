@@ -1,6 +1,6 @@
 {
   "id": "AASGAARDSTRAND-107",
-  "title": "Hvitt hus med takopplett",
+  "title": "Lysegult hus med takopplett",
   "facts": ["Etterkrigshus i rekken av nye hus langs Falkestien, med lyst eternittak", "Takopplett mot fjorden"],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002667, 002627)",
@@ -10,21 +10,21 @@
   ],
   "missing": ["Veggen mot vest"],
   "basis": "photo",
-  "colours": "Hvitt med lysegrått tak",
+  "colours": "Lysegult med grågrønne skodder og lysegrått tak i 1963",
   "address": "Falkestien 8",
   "property": "114/47",
   "buildings": [
     {
       "box": [216.9, -3611.3, 1.42, 10, 8.2, 4, 8],
       "shape": "gable",
-      "wall": "white",
-      "roof": "#aba8a1",
+      "wall": "#ddd3a6",
+      "roof": "#938f81",
       "base": 30.4,
       "parts": {
         "plinth": 0.8,
-        "plinthColour": "#dad7cd",
+        "plinthColour": "#cfcabc",
         "chimneys": [[0, 0, "white"]],
-        "raised": [{"from": -0.8, "to": 3.2, "eave": 5.7}],
+        "raised": [{"from": -1.8, "to": 2.7, "eave": 5.7}],
         "annexes": [
           {
             "face": "g",
@@ -35,18 +35,19 @@
             "high": 3.6,
             "low": 2.9,
             "roof": "lean",
-            "wall": "white",
-            "roofColour": "#aba8a1",
+            "wall": "#ddd3a6",
+            "roofColour": "#938f81",
             "features": [["F", 0.5, 1.6, 1.2, 1.1]]
           }
         ]
       },
       "walls": {
         "l1": [
-          ["F", 0.14, 1.9, 1.1, 1.1],
-          ["F", 0.62, 1.9, 1.1, 1.1],
-          ["F", 0.9, 1.9, 1.1, 1.1],
-          ["F", 0.62, 4.4, 1.1, 1]
+          ["Y", 0.45, 1.9, 0.8, 1.1, "#8a9c8c"],
+          ["Y", 0.62, 1.9, 0.8, 1.1, "#8a9c8c"],
+          ["Y", 0.86, 1.9, 1.1, 1.1, "#8a9c8c"],
+          ["Y", 0.55, 4.4, 1, 1, "#8a9c8c"],
+          ["F", 0.14, 1.9, 1.1, 1.1]
         ],
         "g-1": [["F", 0.28, 1.9, 1.1, 1.1], ["F", 0.72, 1.9, 1.1, 1.1], ["F", 0.5, 4.8, 1.2, 1.1]],
         "g1": [["F", 0.28, 1.9, 1.1, 1.1], ["F", 0.72, 1.9, 1.1, 1.1], ["F", 0.5, 4.8, 1.2, 1.1]],
@@ -54,13 +55,17 @@
       }
     },
     {
-      "box": [211.9, -3602.2, 1.42, 5.4, 3.2, 2.2, 2.5],
-      "shape": "gable",
-      "wall": "white",
-      "roof": "#a6a59e",
+      "box": [211.6, -3601.4, -0.15, 5.4, 3.2, 2.2, 2.7],
+      "shape": "lean",
+      "wall": "#a9aaa5",
+      "roof": "#8f8c7e",
       "isOutbuilding": true,
       "parts": { "plinth": 0.1 },
       "walls": { "g1": [["L", 0.5, 0.05, 2.3, 1.9, "#a9b0b2"]] }
     }
-  ]
+  ],
+  "garden": {
+    "poles": [[221.1, -3600.6, 8], [228.1, -3616.2, 8]],
+    "trees": [["fruit", 226.6, -3606.6, 3.5], ["broadleaf", 224.6, -3613, 4.5], ["fruit", 229, -3611.5, 3.5]]
+  }
 }

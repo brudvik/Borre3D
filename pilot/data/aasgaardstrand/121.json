@@ -4,6 +4,7 @@
   "facts": ["Lavt, hvitt hus med rødt tegltak og et brunt uthus bygd inntil"],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002667, 002674)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115456)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115455)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
@@ -18,10 +19,10 @@
       "box": [190, -3570, 1.3, 7.8, 5.8, 2.8, 5],
       "shape": "gable",
       "wall": "white",
-      "roof": "#765144",
+      "roof": "#6c463b",
       "isOld": true,
       "base": 31.8,
-      "parts": { "plinth": 0.5, "chimneys": [[-3.4, 0, "brick"]] },
+      "parts": { "plinth": 0.5, "chimneys": [[-3.4, 0, "white"]] },
       "walls": {
         "l1": [["F", 0.48, 1.1, 1.1, 1.2]],
         "g1": [["T", 0.5, 1.1, 1, 1.2]],
@@ -43,10 +44,18 @@
   ],
   "garden": {
     "trees": [
-      ["broadleaf", 198, -3577, 6],
-      ["broadleaf", 202, -3568, 6],
-      ["broadleaf", 196, -3561, 6],
-      ["broadleaf", 182, -3567, 5]
+      ["broadleaf", 197.6, -3577, 3.6],
+      ["broadleaf", 201, -3572, 3.8],
+      ["broadleaf", 199, -3567, 3.6],
+      ["broadleaf", 196.6, -3558.6, 6],
+      ["broadleaf", 182, -3567, 5],
+      ["broadleaf", 203.4, -3579, 3.8]
+    ],
+    "bushes": [
+      ["bush", 198.6, -3574.6, 2.4],
+      ["bush", 200, -3569.4, 2.4],
+      ["bush", 203, -3575.4, 2.6],
+      ["bush", 196.4, -3563, 2.4]
     ]
   }
 }

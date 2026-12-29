@@ -1,8 +1,9 @@
 {
   "id": "AASGAARDSTRAND-126",
-  "title": "Hvitt hus med turkis markise",
+  "title": "Hvitt hus med lang terrasse",
   "facts": [
-    "Hvitt hus med mørkegrønne skodder, takopplett og turkis markise over terrassen, fritt på jordet under Bakkeåsen"
+    "Hvitt hus med grågrønne skodder, takopplett og terrasse, fritt på jordet under Bakkeåsen",
+    "I 1960 hang en turkis markise over terrassen. I 1963 var den borte"
   ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002667, 002675, 002693)",
@@ -10,9 +11,12 @@
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
   ],
-  "missing": ["Veggen mot vest"],
+  "missing": [
+    "Veggen mot vest",
+    "Når det hvite skuret i lia ble satt opp, og hvem det tilhørte. Det vises fra dagen det første gang er med på et bilde"
+  ],
   "basis": "photo",
-  "colours": "Hvitt med rødt tak, turkis markise",
+  "colours": "Hvitt med rødt tak",
   "address": "Ola Abrahamssons vei 4B",
   "property": "1/3",
   "buildings": [
@@ -20,7 +24,7 @@
       "box": [109, -3597, 1.31, 12.2, 9.2, 3.8, 7.4],
       "shape": "gable",
       "wall": "white",
-      "roof": "#824b41",
+      "roof": "#864f45",
       "base": 39.4,
       "parts": {
         "plinth": 0.7,
@@ -52,10 +56,11 @@
       },
       "walls": {
         "l1": [
-          ["X", 0.18, 2.3, 4, 1.3, "#5fb0a2"],
-          ["L", 0.3, 0.8, 1.2, 1.5],
-          ["Y", 0.52, 1.5, 1.1, 1.2, "#2f4a3c"],
-          ["Y", 0.8, 1.5, 1.1, 1.2, "#2f4a3c"],
+          ["G", 0.17, 1.5, 2.4, 1.5],
+          ["L", 0.33, 0.8, 1.1, 2, "#e2ddd0"],
+          ["Y", 0.47, 1.5, 1, 1.2, "#8b9488"],
+          ["Y", 0.66, 1.5, 1, 1.2, "#8b9488"],
+          ["Y", 0.85, 1.5, 1, 1.2, "#8b9488"],
           ["K", 0.8, 0.1, 0.8, 0.4]
         ],
         "g1": [["G", 0.5, 1.6, 2.2, 1.1], ["F", 0.5, 4.6, 1.1, 1]],
@@ -67,10 +72,37 @@
       "box": [104.5, -3580.5, 0.62, 8.6, 4.6, 2.4, 3.9],
       "shape": "gable",
       "wall": "white",
-      "roof": "#824b41",
+      "roof": "#7f4a45",
       "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.2,
+        "annexes": [
+          {
+            "face": "g",
+            "from": -2.3,
+            "to": 2.3,
+            "out": 1.4,
+            "high": 0.4,
+            "low": 0.4,
+            "roof": "deck",
+            "wall": "white"
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["F", 0.2, 1, 0.9, 1], ["F", 0.55, 1, 0.9, 1], ["F", 0.8, 1, 0.9, 1]],
+        "g1": [["D", 0.4, 0.4], ["F", 0.75, 1, 0.7, 0.9]]
+      }
+    },
+    {
+      "box": [120.6, -3570.6, 1.35, 4.8, 3.6, 2.5, 2.6],
+      "shape": "flat",
+      "wall": "white",
+      "roof": "#8d8a82",
+      "isOutbuilding": true,
+      "from": "1963-07-20",
       "parts": { "plinth": 0.2 },
-      "walls": { "l1": [["F", 0.3, 1, 1, 0.9], ["L", 0.7, 0.1, 1.8, 1.8, "#e6e2d6"]], "g1": [["F", 0.5, 1, 0.9, 0.9]] }
+      "walls": { "l1": [], "g1": [["D", 0.5, 0.1]], "l-1": [], "g-1": [] }
     }
   ],
   "garden": {

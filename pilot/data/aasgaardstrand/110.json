@@ -4,6 +4,7 @@
   "facts": ["Gul boligblokk i to etasjer over garasjer, med valmtak og balkonger mot sør, trolig fra 1950-årene"],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002653, 002667)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115469)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115595)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
@@ -18,7 +19,7 @@
       "box": [232.3, -3559.4, -0.02, 27, 12, 7.2, 10],
       "shape": "hip",
       "wall": "#d2a85a",
-      "roof": "#7d3d2d",
+      "roof": "#80442b",
       "base": 26.9,
       "parts": {
         "plinth": 0.3,
