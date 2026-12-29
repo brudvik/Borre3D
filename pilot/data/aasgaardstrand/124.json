@@ -1,0 +1,26 @@
+{
+  "id": "AASGAARDSTRAND-124",
+  "title": "Grunnmur til nytt hus",
+  "facts": ["Sommeren 1960 sto bare grunnmuren her, med jordhauger rundt. Huset var ferdig i 1963"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002667)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115455)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": [],
+  "basis": "photo",
+  "colours": "Grå betong",
+  "address": "Ola Abrahamssons vei 3",
+  "property": "114/67",
+  "buildings": [
+    {
+      "box": [180.6, -3611.7, 1.41, 12, 9, 0.7, 0.75],
+      "shape": "flat",
+      "wall": "#bdb8ab",
+      "roof": "#a8967d",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.1, "chimneys": [], "trim": "#bdb8ab" }
+    }
+  ]
+}
