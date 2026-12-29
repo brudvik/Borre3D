@@ -1,0 +1,82 @@
+{
+  "id": "BORRE-228",
+  "title": "Hus i svingen på Steinbrygga",
+  "facts": ["Bolighus med lyst tak, tett ved veien, med frukthage bak"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Kart fra 1954 og 1964"
+  ],
+  "missing": ["Farge og vinduer", "Hvem som bodde her"],
+  "basis": "photo",
+  "address": "Steinbrygga 53",
+  "property": "15/66",
+  "buildings": [
+    {
+      "box": [312.1, -718.3, 1.186, 12, 7.6, 3.4, 6.4],
+      "shape": "gable",
+      "wall": "#dfe0d6",
+      "roof": "#9b8577",
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[0.5, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": -3.4,
+            "to": -1,
+            "out": 1.8,
+            "high": 2.9,
+            "low": 2.6,
+            "roof": "lean",
+            "features": [["D", 0.5, 0.35]]
+          },
+          {
+            "face": "l",
+            "from": -3.9,
+            "to": -1.3,
+            "out": 1.2,
+            "high": 3.2,
+            "low": 2.9,
+            "roof": "lean",
+            "features": [["G", 0.5, 1.1, 1.9, 1.3]]
+          }
+        ]
+      },
+      "walls": {
+        "g1": [
+          ["T", 0.28, 1.2, 1.0, 1.2],
+          ["T", 0.72, 1.2, 1.0, 1.2],
+          ["T", 0.5, 3.8, 1.0, 1.2]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.2, 1.0, 1.2],
+          ["T", 0.72, 1.2, 1.0, 1.2],
+          ["T", 0.5, 3.8, 1.0, 1.2]
+        ],
+        "l1": [
+          ["T", 0.55, 1.2, 1.0, 1.2],
+          ["T", 0.73, 1.2, 1.0, 1.2],
+          ["T", 0.9, 1.2, 1.0, 1.2]
+        ],
+        "l-1": [
+          ["T", 0.15, 1.2, 1.0, 1.2],
+          ["T", 0.4, 1.2, 1.0, 1.2],
+          ["T", 0.9, 1.2, 1.0, 1.2]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 303.5, -712, 3.8],
+      ["fruit", 302.5, -722, 3.6],
+      ["fruit", 298, -731, 3.8],
+      ["fruit", 307.5, -729.5, 3.2],
+      ["fruit", 291, -727, 3.8],
+      ["fruit", 292.5, -737.5, 3.4],
+      ["broadleaf", 297, -749.5, 5],
+      ["broadleaf", 295.5, -757, 6]
+    ]
+  }
+}
