@@ -18,7 +18,7 @@
       "shape": "gable",
       "wall": "#ead79c",
       "roof": "#c9ccc6",
-      "base": 17.2,
+      "base": 17.8,
       "parts": { "plinth": 2.1, "plinthColour": "#dcdad2", "chimneys": [[2.5, -0.3, "brick"]] },
       "walls": {
         "g1": [
