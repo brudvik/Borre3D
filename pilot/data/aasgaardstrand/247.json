@@ -1,0 +1,75 @@
+{
+  "id": "AASGAARDSTRAND-247",
+  "title": "Hvitt hus med rosa tak og gult uthus",
+  "facts": ["Hvitt hus med lyserødt tak, rød bakbygning og et okergult uthus rundt et lite tun"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002672, 002700)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115476)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Hvitt med lyserødt tak. Okergult uthus",
+  "address": "Stangs gate 27",
+  "property": "119/2",
+  "buildings": [
+    {
+      "box": [394.6, -4209.2, -1.5, 14.6, 8.6, 3.2, 5.8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#cf9284",
+      "isOld": true,
+      "parts": { "plinth": 0.8, "plinthColour": "#8b8780", "chimneys": [] },
+      "walls": {
+        "l-1": [["T", 0.16, 1.1, 1.1, 1.4], ["T", 0.42, 1.1, 1.1, 1.4], ["G", 0.8, 1.1, 1.8, 1.4]],
+        "g1": [["T", 0.35, 1.1, 1, 1.4], ["D", 0.7, 0.2], ["T", 0.5, 3.8, 0.9, 1]],
+        "g-1": [["T", 0.5, 1.1, 1, 1.4]],
+        "l1": [["T", 0.2, 1.1, 1, 1.4], ["T", 0.8, 1.1, 1, 1.4]]
+      }
+    },
+    {
+      "box": [384.2, -4206.4, 0.05, 9.6, 6, 2.6, 4.6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#a5604a",
+      "isOld": true,
+      "parts": { "plinth": 0.3, "chimneys": [[0, 0, "brick"]] },
+      "walls": { "l1": [["D", 0.6, 0.1], ["T", 0.25, 1, 1, 1.2]] }
+    },
+    {
+      "box": [386, -4197.4, -0.05, 9.6, 6.4, 2.6, 4.8],
+      "shape": "gable",
+      "wall": "#d09a35",
+      "roof": "#cfcac0",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.2 },
+      "walls": { "g1": [["F", 0.5, 1, 0.9, 1]], "l1": [["D", 0.4, 0.05]] }
+    },
+    {
+      "box": [370, -4195.6, -0.02, 9, 4, 2.2, 2.5],
+      "shape": "flat",
+      "wall": "white",
+      "roof": "#dcd9d0",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.1 }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 403, -4196, 8],
+      ["broadleaf", 399, -4192, 7],
+      ["broadleaf", 405, -4189, 7],
+      ["broadleaf", 393, -4190, 7],
+      ["spruce", 404.6, -4204, 7],
+      ["birch", 376, -4206, 16],
+      ["birch", 380, -4211, 16],
+      ["birch", 373, -4212, 15],
+      ["broadleaf", 369, -4205, 8],
+      ["fruit", 378, -4193, 5],
+      ["broadleaf", 383, -4186, 5],
+      ["broadleaf", 373, -4187, 5]
+    ]
+  }
+}
