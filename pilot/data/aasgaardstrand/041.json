@@ -1,0 +1,51 @@
+{
+  "id": "AASGAARDSTRAND-041",
+  "title": "Hvitt hus med ark over porten",
+  "facts": ["Langt hvitt hus med teglrødt tak og en bred ark over midten, høyt over veien på en steinmur"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002667, 002668)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115595)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggen mot vest"],
+  "basis": "photo",
+  "address": "Edvard Munchs gate 2",
+  "property": "114/15",
+  "buildings": [
+    {
+      "box": [312.7, -3682, -1.27, 13, 7.6, 3.3, 6.5],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#94513f",
+      "isOld": true,
+      "base": 24,
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[2.7, 0.2, "brick"], [-0.5, 0.2, "brick"]],
+        "wings": [
+          {
+            "from": -2.4,
+            "to": 1.2,
+            "out": 0.02,
+            "eave": 4.7,
+            "ridge": 6.1,
+            "back": true,
+            "features": [["G", 0.5, 3.7, 1.3, 1.1]]
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [
+          ["T", 0.16, 1.0, 0.85, 1.3],
+          ["T", 0.43, 1.0, 0.85, 1.3],
+          ["T", 0.62, 1.0, 0.85, 1.3],
+          ["T", 0.84, 1.0, 0.85, 1.3]
+        ],
+        "g1": [["T", 0.4, 1, 0.85, 1.3], ["T", 0.65, 1, 0.85, 1.3], ["T", 0.5, 3.9, 0.8, 1]],
+        "l1": [["T", 0.2, 1, 0.85, 1.3], ["T", 0.75, 1, 0.85, 1.3], ["D", 0.5, 0.5]]
+      }
+    }
+  ],
+  "garden": { "flagpoles": [[319.5, -3684, 10]], "trees": [["fruit", 306, -3690.5, 3.5], ["fruit", 319, -3675, 3.5]] }
+}
