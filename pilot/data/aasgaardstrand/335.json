@@ -1,0 +1,49 @@
+{
+  "id": "AASGAARDSTRAND-335",
+  "title": "Hvitt hus med rutet hage",
+  "facts": ["Loddbildet fra 1960 viser takets form og plass. Hagen er delt i firkanter med rette, lyse ganger"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Farger, vinduer og høyder er antatt"],
+  "basis": "map",
+  "colours": "Antatt hvitt. Taket er lyst på flybildet",
+  "address": "Edvard Munchs gate 44",
+  "property": "2/621",
+  "buildings": [
+    {
+      "box": [229.9, -3082, -1.5, 10.6, 10, 3.4, 6.4],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#cbc9bf",
+      "parts": { "plinth": 0.7, "chimneys": [[0.4, 0.3, "brick"]] },
+      "walls": {
+        "l-1": [["F", 0.2, 1, 1.1, 1.2], ["F", 0.8, 1, 1.1, 1.2], ["D", 0.5, 0.2]],
+        "g1": [["F", 0.3, 1, 1.1, 1.2], ["F", 0.7, 1, 1.1, 1.2], ["F", 0.5, 4.1, 1.1, 1.2]],
+        "g-1": [["F", 0.3, 1, 1.1, 1.2], ["F", 0.7, 1, 1.1, 1.2], ["F", 0.5, 4.1, 1.1, 1.2]],
+        "l1": [["F", 0.3, 1, 1.1, 1.2], ["F", 0.7, 1, 1.1, 1.2]]
+      }
+    },
+    {
+      "box": [222.4, -3074.8, 0.05, 8, 4.2, 2.4, 3.2],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#dcdad2",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.2 },
+      "walls": { "l1": [["L", 0.4, 0.05, 2.2, 2, "#ece8dd"]] }
+    }
+  ],
+  "garden": {
+    "hedges": [[[[251.5, -3072], [251.5, -3088]], 1.2, 0.8]],
+    "trees": [
+      ["fruit", 243, -3076, 3.8],
+      ["fruit", 247, -3080, 3.8],
+      ["fruit", 243, -3084, 3.8],
+      ["broadleaf", 205, -3076, 6]
+    ]
+  },
+  "replaces": [[248.5, -3074.2]]
+}

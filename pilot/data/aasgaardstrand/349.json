@@ -1,0 +1,45 @@
+{
+  "id": "AASGAARDSTRAND-349",
+  "title": "Lite hus med rund hage ved stranda",
+  "facts": [
+    "Lite hus mellom strandveien og fjorden",
+    "Hagen er formet som en ring av busker rundt en liten plass, godt synlig på flybildet"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Farger, vinduer og høyder er antatt"],
+  "basis": "map",
+  "colours": "Antatt hvitt",
+  "address": "Åsgårdstrandsveien 611B",
+  "property": "120/53",
+  "buildings": [
+    {
+      "box": [946.6, -4400.2, 0.32, 6.6, 4.6, 2.6, 4],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#a39a90",
+      "parts": { "plinth": 0.8, "chimneys": [[0, 0, "brick"]] },
+      "walls": {
+        "l1": [["F", 0.3, 1, 1.1, 1.2], ["D", 0.7, 0.2]],
+        "g1": [["F", 0.5, 1, 1.1, 1.2]],
+        "l-1": [["F", 0.5, 1, 1.1, 1.2]],
+        "g-1": [["F", 0.5, 1, 1.1, 1.2]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 943, -4377, 3],
+      ["broadleaf", 946, -4374, 3],
+      ["broadleaf", 950, -4373, 3],
+      ["broadleaf", 955, -4375, 3],
+      ["broadleaf", 957, -4379, 3],
+      ["broadleaf", 957, -4384, 3],
+      ["broadleaf", 944, -4388, 3],
+      ["broadleaf", 942, -4383, 3]
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "AASGAARDSTRAND-333",
+  "title": "Hus med hvit terrasse i nord",
+  "facts": ["Loddbildet fra 1960 viser takets form og plass. En hvit terrasse ligger rundt den sørlige enden"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Farger, vinduer og høyder er antatt"],
+  "basis": "map",
+  "colours": "Antatt hvitt. Taket er lyst på flybildet",
+  "address": "Edvard Munchs gate 48",
+  "property": "2/622",
+  "buildings": [
+    {
+      "box": [234, -3019.4, 1.56, 12, 8.6, 3.2, 6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#d0cdc2",
+      "parts": {
+        "plinth": 0.9,
+        "chimneys": [[0, 0, "white"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -4.4,
+            "to": 3.6,
+            "out": 2.2,
+            "high": 0.3,
+            "low": 0.2,
+            "roof": "deck",
+            "wall": "#ece8dd",
+            "back": true
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["G", 0.3, 0.9, 2, 1.4], ["F", 0.7, 1, 1.1, 1.2]],
+        "g1": [["F", 0.5, 1, 1.1, 1.2], ["F", 0.5, 4, 1.1, 1.2]],
+        "g-1": [["L", 0.5, 0.3, 1.6, 2, "#ece8dd"]],
+        "l-1": [["D", 0.5, 0.2], ["F", 0.2, 1, 1.1, 1.2], ["F", 0.8, 1, 1.1, 1.2]]
+      }
+    }
+  ],
+  "garden": { "trees": [["broadleaf", 246, -3028, 5], ["broadleaf", 225, -3030, 7], ["broadleaf", 222, -3012, 5]] }
+}

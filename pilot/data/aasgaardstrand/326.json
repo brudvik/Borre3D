@@ -1,0 +1,44 @@
+{
+  "id": "AASGAARDSTRAND-326",
+  "title": "Vannverket med tre dammer",
+  "facts": [
+    "Tre gravde dammer på jordet ovenfor byen, med et lite pumpehus",
+    "De to vestligste har lys betongkant hele veien rundt",
+    "Loddbildet fra 1960 viser takets form og plass. Skråbildene fra 1960 og 1963 viser det blå vannet"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002693, norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115473, 115603)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Når dammene ble gravd, og når de ble fylt igjen"],
+  "basis": "photo",
+  "colours": "Lyst pumpehus. Lys betong rundt dammene",
+  "buildings": [
+    {
+      "box": [-41.4, -3673.4, 0.1, 4.6, 3.8, 2.3, 3.4],
+      "shape": "gable",
+      "wall": "#d9d2c0",
+      "roof": "#8f867c",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.3 },
+      "walls": { "l1": [["D", 0.5, 0.05]] }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [[-93.4, -3690.6], [-42.6, -3690.6], [-42.6, -3741.4], [-93.4, -3741.4], [-93.4, -3690.6]],
+        "stone",
+        0.35
+      ],
+      [
+        [[-66.4, -3751.6], [-33.6, -3751.6], [-33.6, -3783.4], [-66.4, -3783.4], [-66.4, -3751.6]],
+        "stone",
+        0.35
+      ]
+    ]
+  }
+}

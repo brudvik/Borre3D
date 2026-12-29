@@ -1,0 +1,43 @@
+{
+  "id": "AASGAARDSTRAND-352",
+  "title": "Lite hus på åpen mark",
+  "facts": [
+    "Ligger fritt på en åpen mark med et lite uthus noen meter unna",
+    "Loddbildet fra 1960 viser takets form, retning og plass. Ingen av skråbildene rekker så langt nord"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Farger, vinduer og høyder er antatt"],
+  "basis": "map",
+  "colours": "Antatt hvitt. Taket har fått lys- eller mørkhet fra flybildet",
+  "address": "Hans Heyerdahls vei 4",
+  "property": "2/146",
+  "buildings": [
+    {
+      "box": [195.9, -2648.4, 0.06, 9.3, 8.2, 3.2, 5.7],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#a59f94",
+      "parts": { "plinth": 0.7, "chimneys": [[-1.5, 0, "brick"]] },
+      "walls": {
+        "l1": [["F", 0.3, 1, 1.3, 1.3], ["F", 0.7, 1, 1.3, 1.3]],
+        "l-1": [["D", 0.5, 0.2], ["F", 0.2, 1, 1.1, 1.2], ["F", 0.8, 1, 1.1, 1.2]],
+        "g1": [["F", 0.3, 1, 1.1, 1.2], ["F", 0.7, 1, 1.1, 1.2]],
+        "g-1": [["F", 0.5, 1, 1.1, 1.2]]
+      }
+    },
+    {
+      "box": [194.8, -2664, 0.08, 4.2, 4, 2.2, 3.2],
+      "shape": "gable",
+      "wall": "#8d8378",
+      "roof": "#d8d6cc",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.2 },
+      "walls": { "l1": [["D", 0.5, 0.05]] }
+    }
+  ],
+  "replaces": [[-25.9, -2671.3], [98.1, -2658.1], [103.1, -2691.8]]
+}

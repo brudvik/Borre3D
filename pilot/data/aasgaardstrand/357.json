@@ -1,0 +1,46 @@
+{
+  "id": "AASGAARDSTRAND-357",
+  "title": "To små hytter i skogkanten",
+  "facts": [
+    "To små hytter ved siden av hverandre i kanten av skogen",
+    "Loddbildet fra 1960 viser takets form, retning og plass. Ingen av skråbildene rekker så langt nord"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Farger, vinduer og høyder er antatt"],
+  "basis": "map",
+  "colours": "Antatt brun og hvit",
+  "address": "Edvard Munchs gate 68B",
+  "property": "2/750",
+  "buildings": [
+    {
+      "box": [232.9, -2730.2, -1.47, 7.6, 6, 2.4, 4.0],
+      "shape": "gable",
+      "wall": "#6d4a3c",
+      "roof": "#a59f94",
+      "parts": { "plinth": 0.4, "chimneys": [] },
+      "walls": {
+        "l1": [["F", 0.3, 1, 0.9, 1], ["D", 0.7, 0.1]],
+        "l-1": [["F", 0.5, 1, 1.2, 1]],
+        "g1": [["F", 0.5, 1, 0.9, 1]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [229.6, -2718.8, -0.05, 5.2, 4.8, 2.4, 3.7],
+      "shape": "gable",
+      "wall": "#ece8dd",
+      "roof": "#d8d6cc",
+      "parts": { "plinth": 0.4, "chimneys": [] },
+      "walls": {
+        "l1": [["F", 0.3, 1, 0.9, 1], ["D", 0.7, 0.1]],
+        "l-1": [["F", 0.5, 1, 1.2, 1]],
+        "g1": [["F", 0.5, 1, 0.9, 1]],
+        "g-1": []
+      }
+    }
+  ]
+}

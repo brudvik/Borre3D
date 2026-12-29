@@ -1,0 +1,61 @@
+{
+  "id": "AASGAARDSTRAND-345",
+  "title": "Stort hus helt nede ved sjøen",
+  "facts": [
+    "Stort hus mellom veien og vannkanten, med en lang, lys sidebygning, rund terrasse og egen brygge",
+    "Loddbildet fra 1960 viser takets form og plass."
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Farger, vinduer og høyder er antatt"],
+  "basis": "map",
+  "colours": "Antatt hvitt. Takene er mørke på flybildet, bortsett fra sidebygningen",
+  "address": "Åsgårdstrandsveien 617",
+  "property": "120/28",
+  "buildings": [
+    {
+      "box": [884, -4262.4, -0.8, 15, 10.4, 3.8, 7],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#6f5f5c",
+      "isOld": true,
+      "parts": { "plinth": 1, "chimneys": [[-2, 0, "brick"], [3, 0, "brick"]] },
+      "walls": {
+        "l-1": [
+          ["T", 0.15, 1, 1.1, 1.5],
+          ["T", 0.38, 1, 1.1, 1.5],
+          ["T", 0.62, 1, 1.1, 1.5],
+          ["T", 0.85, 1, 1.1, 1.5]
+        ],
+        "g1": [["T", 0.3, 1, 1.0, 1.4], ["T", 0.7, 1, 1.0, 1.4], ["T", 0.5, 4.4, 1.0, 1.4]],
+        "g-1": [["T", 0.3, 1, 1.0, 1.4], ["T", 0.7, 1, 1.0, 1.4], ["T", 0.5, 4.4, 1.0, 1.4]],
+        "l1": [["D", 0.5, 0.2], ["T", 0.2, 1, 1.0, 1.4], ["T", 0.8, 1, 1.0, 1.4]]
+      }
+    },
+    {
+      "box": [892.4, -4250.6, -0.75, 16, 5.8, 2.6, 3.6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#e0ded5",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.6 },
+      "walls": { "l-1": [["F", 0.2, 1, 1.1, 1.2], ["F", 0.5, 1, 1.1, 1.2], ["F", 0.8, 1, 1.1, 1.2]] }
+    },
+    {
+      "box": [900.4, -4280, 0.7, 6.4, 4, 2.3, 2.9],
+      "shape": "gable",
+      "wall": "#d9d2c0",
+      "roof": "#8f867c",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.2 },
+      "walls": { "g-1": [["L", 0.5, 0.05, 2.2, 1.9, "#ece8dd"]] }
+    }
+  ],
+  "garden": {
+    "fences": [[[[873.5, -4256], [884.5, -4275.5]], "pickets", 1.1]],
+    "trees": [["broadleaf", 896, -4270, 6], ["broadleaf", 903, -4272, 5], ["broadleaf", 872, -4252, 6]]
+  }
+}

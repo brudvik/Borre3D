@@ -1,0 +1,34 @@
+{
+  "id": "AASGAARDSTRAND-365",
+  "title": "Hytte med kjøkkenhage på bakken",
+  "facts": [
+    "Bortenfor hytta ligger en firkantet åkerlapp",
+    "Loddbildet fra 1960 viser takets form, retning og plass. Ingen av skråbildene rekker så langt nord"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Farger, vinduer og høyder er antatt"],
+  "basis": "map",
+  "colours": "Antatt hvit",
+  "address": "Hans Heyerdahls vei 14A",
+  "property": "2/197",
+  "buildings": [
+    {
+      "box": [191, -2834.8, -1.5, 5.6, 5, 2.4, 3.8],
+      "shape": "gable",
+      "wall": "#ece8dd",
+      "roof": "#d8d6cc",
+      "parts": { "plinth": 0.4, "chimneys": [] },
+      "walls": {
+        "l1": [["F", 0.3, 1, 0.9, 1], ["D", 0.7, 0.1]],
+        "l-1": [["F", 0.5, 1, 1.2, 1]],
+        "g1": [["F", 0.5, 1, 0.9, 1]],
+        "g-1": []
+      }
+    }
+  ],
+  "replaces": [[140.2, -2800.5]]
+}
