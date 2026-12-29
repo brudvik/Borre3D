@@ -1,37 +1,83 @@
 {
   "id": "AASGAARDSTRAND-073",
-  "title": "Brunt hus med blå skodder",
-  "facts": ["Lite mørkbrunt hus med skodder i blått, omgitt av tette busker"],
+  "title": "Lite gult hus med rødt tegltak",
+  "facts": [
+    "Lite, lysegult hus på hvit grunnmur, med gavlen mot byen og et stort, rundt tre foran",
+    "Sommeren 1960 var huset mørkebrunt med blå skodder. I juli 1963 var det malt gult, og et gult uthus med rødt tak hadde kommet til nedenfor",
+    "I hagen var det rader med bærbusker eller grønnsaker"
+  ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (H-007)",
-    "Fargefoto fra fly av Widerøe 20. juli 1963 (115475)",
-    "Loddrett flyfoto 1960 (norgeibilder.no)"
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115473, 115474, 115460, HTK-115459B)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Uthusets grunnflate fra OpenStreetMap, der det står en garasje på samme sted"
   ],
-  "missing": ["Langveggene er skjult av trær", "Om dette var hytte eller helårsbolig"],
+  "missing": ["Langveggene er skjult av trær", "Om dette var hytte eller helårsbolig", "Når uthuset ble bygd"],
   "basis": "photo",
-  "colours": "Mørkbrunt med oransjerødt tegltak og blå skodder",
+  "colours": "Lysegult med hvite vindskier, oransjerødt tegltak og hvit grunnmur",
   "address": "Kirkeveien 9",
   "property": "119/24",
   "buildings": [
     {
-      "box": [182.4, -3823.9, 0, 8.8, 5.2, 2.6, 4.9],
+      "box": [182.4, -3823.9, 0, 8.8, 5.2, 3.2, 5.6],
       "shape": "gable",
-      "wall": "#4b2f22",
-      "roof": "#7f5141",
-      "parts": {
-        "plinth": 0.9,
-        "plinthColour": "#d8d4c8",
-        "boarded": true,
-        "trim": "#d8d4c8",
-        "chimneys": [[-1.5, 0, "brick"]]
-      },
+      "wall": "#dcc684",
+      "roof": "#8f5541",
+      "parts": { "plinth": 0.9, "plinthColour": "#dedace", "trim": "#e6e3d8", "chimneys": [[-1.5, 0, "brick"]] },
       "walls": {
-        "g1": [["Y", 0.5, 1.3, 1, 1.1, "#5f86b8"], ["k", 0.5, 3.4, 0.8, 0.8]],
-        "l1": [["Y", 0.25, 1.3, 1, 1.1, "#5f86b8"], ["D", 0.55, 0.8], ["Y", 0.82, 1.3, 1, 1.1, "#5f86b8"]],
+        "g1": [["F", 0.42, 2, 0.75, 1], ["F", 0.62, 2, 0.75, 1], ["K", 0.5, 0.2, 0.5, 0.5]],
+        "l1": [["F", 0.25, 1.2, 1, 1.1], ["D", 0.55, 0.8], ["F", 0.82, 1.2, 1, 1.1]],
         "l-1": [["T", 0.3, 1.3, 0.9, 1], ["T", 0.7, 1.3, 0.9, 1]]
       }
+    },
+    {
+      "box": [201.2, -3823.8, -0.04, 5.6, 4, 2.5, 3.7],
+      "shape": "gable",
+      "wall": "#dcc684",
+      "roof": "#7a3638",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.8, "plinthColour": "#e4e1d7" },
+      "walls": {
+        "g1": [["k", 0.35, 1.2, 0.35, 0.4], ["k", 0.78, 1.2, 0.35, 0.4]],
+        "l1": [["k", 0.5, 1.3, 0.5, 0.5]],
+        "l-1": [["L", 0.5, 0.05]]
+      },
+      "from": "1963-07-20"
     }
   ],
-  "garden": { "trees": [["broadleaf", 190, -3819.5, 5], ["broadleaf", 176, -3819, 5], ["broadleaf", 191.5, -3828.5, 4]] },
+  "garden": {
+    "trees": [
+      ["broadleaf", 183, -3830.2, 8.5],
+      ["broadleaf", 180.5, -3816.5, 11],
+      ["broadleaf", 191.5, -3820.5, 6.5],
+      ["broadleaf", 195, -3815.5, 5],
+      ["broadleaf", 176, -3819, 5]
+    ],
+    "fences": [
+      [[[166.6, -3806.8], [167.3, -3815], [168.7, -3823], [170.6, -3830], [171.6, -3833.6]], "masonry", 0.8],
+      [[[172.3, -3834.8], [173.8, -3839], [177, -3843], [181, -3845.3]], "boards", 0.7, null, "#56789a"]
+    ],
+    "hedges": [[[[192, -3841.5], [198, -3828]], 0.8, 1.6]],
+    "bushes": [
+      ["broadleaf", 178, -3841.5, 2],
+      ["broadleaf", 182.5, -3843, 1.8],
+      ["broadleaf", 176, -3837, 2.2],
+      ["broadleaf", 203, -3818.6, 2],
+      ["broadleaf", 208.5, -3819, 1.3]
+    ],
+    "clear": [
+      [
+        [185, -3833],
+        [193, -3827],
+        [195, -3814],
+        [238, -3812],
+        [262, -3821],
+        [277, -3827],
+        [272, -3852],
+        [194, -3852],
+        [176, -3841]
+      ]
+    ]
+  },
   "replaces": [[150.6, -3845.3], [144, -3820.1]]
 }
