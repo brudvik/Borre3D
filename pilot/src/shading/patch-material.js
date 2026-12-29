@@ -76,6 +76,17 @@ export function patchMaterial(material, options = {}) {
   }
 `,
       );
+    // leaves and grass are nearly as light on the side away from the sun
+    if (options.translucent)
+      s.vertexShader = s.vertexShader.replace(
+        '#include <lights_lambert_vertex>',
+        `#include <lights_lambert_vertex>
+#ifdef DOUBLE_SIDED
+  vLightBack = mix(vLightBack, vLightFront, .8);
+  vIndirectBack = mix(vIndirectBack, vIndirectFront, .8);
+#endif
+`,
+      );
     let f = s.fragmentShader
       .replace(
         '#include <common>',
@@ -90,6 +101,7 @@ export function patchMaterial(material, options = {}) {
   ${hasPhoto ? PHOTO_GLSL : ''}
   ${options.kind || options.baked ? WEATHERING_GLSL : ''}
   ${options.detailed ? PEBBLE_GLSL : ''}
+  ${options.translucent ? 'uniform vec3 uCamera;' : ''}
   ${options.water ? `uniform sampler2D coastMap;uniform vec4 coastArea;${WAVE_GLSL}` : ''}
   ${options.fragmentHead || ''}
 `,
@@ -165,7 +177,8 @@ export function patchMaterial(material, options = {}) {
         '#include <envmap_fragment>',
         `#include <envmap_fragment>
   {
-    vec3 vv = normalize(vWorld - cameraPosition);
+    // three.js does not set cameraPosition for this kind of material
+    vec3 vv = normalize(vWorld - uCamera);
     // some branches are yellower and some are darker
     float tone = texture2D(noiseMap, vWorld.xz * .19 + vWorld.y * .07).g;
     outgoingLight *= mix(vec3(.74, .80, .84), vec3(1.24, 1.17, .98), tone);

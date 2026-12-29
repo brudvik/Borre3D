@@ -36,6 +36,7 @@ import { startFerry } from './ferry/ferry.js';
 import { startTraffic } from './traffic/traffic.js';
 import { buildRain } from './weather/rain.js';
 import { buildLife } from './life/life.js';
+import { plantFlowers } from './outdoors/flower-beds.js';
 import { placeGardenThings } from './outdoors/garden-things.js';
 import { buildRailway } from './railway/railway.js';
 import { loadSurfaces } from './shading/photo-surface.js';
@@ -119,6 +120,7 @@ export async function buildWorld() {
   buildSouthGrounds(whitePaint, hedgeMat);
   parkCars();
   placeGardenThings();
+  plantFlowers();
   await announceStep('Slipper ut folk og dyr …', 0.32);
   buildLife();
   buildRain();
