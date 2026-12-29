@@ -17,8 +17,10 @@ export const STONE = {
   blocks: 9,
   /** Concrete that shows the boards it was cast in. */
   concrete: 10,
-  /** One piece of granite: a boulder, a slab or a stone in a wall. */
+  /** One piece of granite with flat sides: a slab or a step. */
   granite: 11,
+  /** A round stone: a boulder, or one of the stones in a wall. */
+  boulder: 12,
 };
 
 /**
@@ -29,6 +31,12 @@ export const MASONRY_GLSL = `
     vec3 a = fract(vec3(p.xyx) * vec3(.1031, .1030, .0973));
     a += dot(a, a.yzx + 33.33);
     return fract((a.x + a.y) * a.z);
+  }
+  // a round stone gets its grain from the side it is nearest to, so that the picture does not stretch
+  vec3 mainAxis(vec3 N) {
+    vec3 a = abs(N);
+    return a.y > max(a.x, a.z) ? vec3(0., sign(N.y), 0.) : a.x > a.z ? vec3(sign(N.x), 0., 0.)
+      : vec3(0., 0., sign(N.z));
   }
   // grey granite, some of it reddish and some of it dark
   vec3 stoneTint(float v) {
@@ -45,6 +53,8 @@ export const MASONRY_GLSL = `
   }
   vec3 masonry(float k, inout vec3 c, inout float rough, vec3 P, vec3 N, float d) {
     if (k < 6.5) return vec3(0.);
+    float north = .5 - .5 * N.z, up = N.y;
+    if (k > 10.5) N = mainAxis(N);
     bool flat_ = abs(N.y) > .9;
     vec3 T = flat_ ? vec3(1., 0., 0.) : normalize(cross(vec3(0., 1., 0.), N)), B = cross(N, T);
     vec2 q = vec2(dot(P, T), dot(P, B));
@@ -52,7 +62,7 @@ export const MASONRY_GLSL = `
     float near = 1. - smoothstep(12., 45., d);
     // steps and slabs are single stones, seen from above
     if (flat_ && k < 9.5) k = 11.;
-    float north = .5 - .5 * N.z, joint = 0.;
+    float joint = 0.;
     vec3 tilt = vec3(0.);
     if (k < 7.5) {
       vec2 size = vec2(.47, .31), p = q / size;
@@ -84,14 +94,14 @@ export const MASONRY_GLSL = `
       if (x < left) { right = left; i -= 1.; left = i + .55 * (stoneHash(vec2(i, row)) - .5); }
       else if (x > right) { left = right; i += 1.; right = i + 1. + .55 * (stoneHash(vec2(i + 1., row)) - .5); }
       float own = stoneHash(vec2(i + .5, row + 11.));
-      float up = q.y - row * size.y, u = (x - left) * size.x, v = (right - x) * size.x;
-      float across = min(u, v), upright = min(up, size.y - up), edge = min(across, upright);
+      float over = q.y - row * size.y, u = (x - left) * size.x, v = (right - x) * size.x;
+      float across = min(u, v), upright = min(over, size.y - over), edge = min(across, upright);
       // a hewn stone is never quite straight
       edge -= .012 * (texture2D(noiseMap, q * .9 + own).g - .5);
       float seen = 1. - smoothstep(.05, .22, pixel), wide = k < 8.5 ? .008 : .011;
       joint = (1. - smoothstep(wide, wide + .012 + pixel, edge)) * seen;
       float rim = (1. - smoothstep(.0, k < 8.5 ? .045 : .07, edge)) * seen;
-      tilt = (across < upright ? T * (u < v ? -1. : 1.) : B * (up < size.y * .5 ? -1. : 1.)) * rim * .75;
+      tilt = (across < upright ? T * (u < v ? -1. : 1.) : B * (over < size.y * .5 ? -1. : 1.)) * rim * .75;
       // the face was split with wedges, and bulges
       vec2 rocky = vec2(texture2D(noiseMap, q * .55 + own).g, texture2D(noiseMap, q * .55 + own + .37).g) - .5;
       tilt += (T * rocky.x + B * rocky.y) * .55 * near;
@@ -128,8 +138,9 @@ export const MASONRY_GLSL = `
       tilt += (T * rocky.x + B * rocky.y) * .38 * near;
     }
     // moss grows in the joints, on the side away from the sun and where it is damp
+    if (k > 11.5) q = P.xz + P.y * vec2(.7, .5); // goes on around the edges of a round stone
     float damp = texture2D(noiseMap, q * .29 + .5).r;
-    float moss = smoothstep(.50, .80, damp * .55 + north * .30 + joint * .34 + (N.y > .5 ? .06 : 0.));
+    float moss = smoothstep(.50, .80, damp * .55 + north * .30 + joint * .34 + smoothstep(.2, .8, up) * .10);
     if (k > 9.5 && k < 10.5) moss *= .4;
     c = mix(c, vec3(.066, .082, .026) * (.6 + .9 * texture2D(noiseMap, q * 2.9).g), moss * .62 * step(1., P.y));
     // lichen makes grey spots in the light, and yellow ones near the sea

@@ -10,7 +10,7 @@ import { obstacles, walkAlong } from '../core/meshes.js';
 import { randomBetween } from '../core/random.js';
 import { addFloor } from '../core/storeys.js';
 import { groundHeight } from '../core/terrain.js';
-import { scatterStones } from '../park/park-helpers.js';
+import { scatterStones } from '../outdoors/stones.js';
 import { BERTHS, QUAY_HEIGHT } from './berths.js';
 import { buildBerth } from './ramp.js';
 import { TARRED_TIMBER, buildQuayEdge, buildTimberPier, placeBollard } from './quay-parts.js';

@@ -13,6 +13,7 @@ import { drawCompass } from './hud/compass.js';
 import { setSimpleGraphics, simpleGraphics } from './hud/graphics-quality.js';
 import { setTimeOfDay, timeOfDay } from './hud/time-of-day.js';
 import { updateTown } from './houses/town-houses.js';
+import { updateStones } from './outdoors/stones.js';
 import { waveFlags } from './landmarks/flags.js';
 import { updateParkForest } from './park/park-forest.js';
 import { createBloom } from './shading/bloom.js';
@@ -127,6 +128,7 @@ export function renderFrame(now) {
   updateLife(dt);
   aimSun();
   updateTown(camera.position);
+  updateStones(camera.position);
   sharedUniforms.uCamera.value.copy(camera.position);
   if (!reducedMotion) {
     sharedUniforms.uTime.value += dt;

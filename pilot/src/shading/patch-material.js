@@ -161,7 +161,8 @@ export function patchMaterial(material, options = {}) {
   if (!gl_FrontFacing) nw = -nw;
   float kindOf = ${options.baked ? 'vBaked.x' : options.kind.toFixed(1)};
   vec3 ti = relief(kindOf, vWorld, nw, kd2, mk);
-  ti = ti * 1.3 + 1.45 * photoSurface(kindOf, diffuseColor.rgb, roughnessFactor, vWorld, nw, vHeight, kd2);
+  ti = ti * 1.3 + 1.45 * photoSurface(kindOf, diffuseColor.rgb, roughnessFactor, vWorld,
+    kindOf > 10.5 ? mainAxis(nw) : nw, vHeight, kd2);
   ti += masonry(kindOf, diffuseColor.rgb, roughnessFactor, vWorld, nw, kd2);
   diffuseColor.rgb = weather(kindOf, diffuseColor.rgb, vWorld, nw, vHeight, kd2);
   shoreline(kindOf, diffuseColor.rgb, roughnessFactor, vWorld, nw, kd2);

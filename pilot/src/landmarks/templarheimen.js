@@ -43,7 +43,7 @@ const LODGE_WHITE = paint('#eeece4');
 
 /** Stones in the foundation. */
 const FIELD_STONES = ['#8d8a83', '#7b7973', '#9c9588'].map((colour) =>
-  paint(colour, { kind: STONE.granite }),
+  paint(colour, { kind: STONE.boulder }),
 );
 
 /** Mortar of the foundation and the chimney. */

@@ -10,7 +10,7 @@ import { paint } from '../core/materials.js';
 import { walkAlong } from '../core/meshes.js';
 import { random, randomBetween } from '../core/random.js';
 import { launchBoats, placeTrestles } from '../landmarks/harbour-boats.js';
-import { scatterStones } from './park-helpers.js';
+import { scatterStones } from '../outdoors/stones.js';
 
 /** Planks of the small landing stages. */
 const STAGE_PLANKS = paint('#8d8372', { kind: 1 });

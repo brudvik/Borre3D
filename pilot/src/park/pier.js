@@ -12,7 +12,7 @@ import { isMobile } from '../core/stage.js';
 import { addFloor } from '../core/storeys.js';
 import { groundHeight } from '../core/terrain.js';
 import { layWalkway, moorSteinbryggaBoats } from './pier-boats.js';
-import { scatterStones } from './park-helpers.js';
+import { scatterStones } from '../outdoors/stones.js';
 import { STONE } from '../shading/masonry.js';
 
 /** Concrete on the outer arm, the quay and the old pier, worn by the sea. */

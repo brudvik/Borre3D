@@ -13,7 +13,7 @@ import { randomBetween } from '../core/random.js';
 import { addFloor } from '../core/storeys.js';
 import { groundHeight } from '../core/terrain.js';
 import { SEA_LEVEL } from '../ferry/berths.js';
-import { scatterStones } from '../park/park-helpers.js';
+import { scatterStones } from '../outdoors/stones.js';
 import { moorBoats } from './harbour-boats.js';
 import { buildMooringPoles, furnishQuay, furnishSteamshipQuay } from './harbour-gear.js';
 import {

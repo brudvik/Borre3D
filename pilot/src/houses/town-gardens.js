@@ -9,6 +9,8 @@ import { paint } from '../core/materials.js';
 import { obstacles, walkAlong } from '../core/meshes.js';
 import { groundHeight } from '../core/terrain.js';
 import { standCars } from '../outdoors/cars.js';
+import { layDryWall } from '../outdoors/dry-wall.js';
+import { STONE } from '../shading/masonry.js';
 import { buildHedges, createHedgeMaterial } from '../vegetation/hedges.js';
 import { buildBellFrame } from './belfries.js';
 import { buildGardenDetails } from './garden-details.js';
@@ -24,6 +26,9 @@ const STREET_WALL = paint('#dcdad0', { kind: 5 });
 
 /** The plastered wall that holds back a garden above the quay. */
 const RETAINING_WALL = paint('#b3afa3', { kind: 5 });
+
+/** The concrete that a house is going to stand on. */
+const FOOTING = paint('#a3a098', { kind: STONE.concrete });
 
 /** Weathered boards and poles. */
 const GREY_BOARDS = paint('#8d877b', { kind: 1 });
@@ -41,7 +46,8 @@ for (const { garden } of TOWN) {
  * One length of a fence.
  *
  * @param {Object} build - builder that stands on the ground in the middle of the length
- * @param {string} kind - `boards`, `pickets`, `rail`, `grey`, `dark`, `masonry`, `stone` or `capped`, pickets on a wall
+ * @param {string} kind - `boards`, `pickets`, `rail`, `grey`, `dark`, `masonry`, `footing` or `capped`, pickets on
+ *   a wall
  * @param {number} long - metres
  * @param {number} high - metres
  * @param {string} [colour] - of the paint, when it is not white
@@ -55,7 +61,7 @@ function addFenceLength(build, kind, long, high, colour) {
     build.box(long + 0.04, 1.6, 0.3, RETAINING_WALL, 0, -1.55, 0);
     build.box(long + 0.04, 0.06, 0.36, RETAINING_WALL, 0, 0.04, 0);
   }
-  if (kind == 'stone') return build.box(long + 0.04, high + 0.5, 0.45, foundationStone, 0, -0.5, 0);
+  if (kind == 'footing') return build.box(long + 0.04, high + 0.5, 0.45, FOOTING, 0, -0.5, 0);
   const wood = colour ? paint(colour, { kind: 1 }) : kind == 'grey' ? GREY_BOARDS : whitePaint;
   build.box(0.11, high + 0.45, 0.11, wood, -long / 2, -0.4, 0);
   if (kind == 'rail') {
@@ -82,6 +88,7 @@ function addFenceLength(build, kind, long, high, colour) {
  *   null, and the colour if it is not white
  */
 function buildTownFence([line, kind, high, top, colour]) {
+  if (kind == 'stone') return layDryWall(line, { high, thick: Math.max(0.42, high * 0.62) });
   walkAlong(
     line,
     (x, y, long, angle) => {
@@ -89,7 +96,7 @@ function buildTownFence([line, kind, high, top, colour]) {
       addFenceLength(build, kind, long, high, colour);
       obstacles.push([x, y, angle, long / 2 + 0.1, 0.35]);
     },
-    kind == 'masonry' || kind == 'stone' ? 1.6 : 2.2,
+    kind == 'masonry' || kind == 'footing' ? 1.6 : 2.2,
   );
 }
 
