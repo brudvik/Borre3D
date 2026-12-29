@@ -28,6 +28,7 @@ STEPS = [
     ("landscape", "landscape", "data/scene.json and the finished ground textures"),
     ("moss", "moss", "data/east.json, the other side of the fjord, where the ferry goes"),
     ("scrub", "aasgaardstrand_scrub", "data/scrub.json, the overgrown slopes in Åsgårdstrand"),
+    ("verges", "verges", "data/road-mask-park.jpg and data/verges.json, what grows along the road to Steinbrygga"),
     ("register", "register", "data/register.json and husregister.csv"),
 ]
 

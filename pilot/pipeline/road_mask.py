@@ -4,7 +4,8 @@ Each channel holds its own information:
 
 * red: gravel, as the distance to the edge
 * green: asphalt, as the distance to the edge
-* blue: 1 in wheel tracks, 0 in the strip between them, otherwise .3; at the crossroads it is the cobbles
+* blue: 1 in wheel tracks, 0 in the strip between them, otherwise .3; at the crossroads it is the cobbles, and in the
+  park it is .5 where the grass is high
 """
 import hashlib
 

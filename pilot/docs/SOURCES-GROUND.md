@@ -20,6 +20,11 @@ What the ground of the village is made from, besides what is in [SOURCES.md](SOU
 - Which fields were bare, sown or green follows the photo of 18 May 1964. Light, even ground is taken to be newly worked
   soil, and dark, even ground to be grass. What grew there is not known, and the lines after the harrow are assumed. Older
   fields nearer the vicarage are from Widerøe 2608 of 19 July 1960.
+- The road down to the beach follows the same photo: light wheel tracks with grass between them, dark, high grass and
+  ditches beside them, a strip where the track to the south meets the road, a dug plot, and rough places with bushes
+  (`pipeline/config/verges.json`, step `verges`). A colour photo by Widerøe of 20 July 1963 shows the gravel reddish and
+  brown. The size and place of each bush follow its dark spot in the photo, and are not exact. Which plants grew there is
+  assumed: grass, last year's straw, cow parsley and nettles, and lyme grass at the beach.
 - Laser heights show today's road where the model has it. The photo of 1964 is up to 5 m off beside the road there.
 
 ## Spillemannshaugen (BORRE-024)

@@ -174,13 +174,19 @@ export const roadGlsl = ({ isVillage, settsArea }) => `
       gk = mix(gk, mix(vec3(.235, .228, .216), vec3(.180, .176, .168), a2 * .6 + a3 * .4), greyness * .9);
       gk *= mix(1., .66, smoothstep(.44, .495, ad) * (1. - as));
       gk *= clamp(.72 + dot(k0, vec3(.3, .6, .1)) * .85, .7, 1.2);
+      // redder or browner gravel, where the ground picture is that
+      vec3 hue = vec3(k0.r, min(k0.g, k0.r * .84), k0.b);
+      gk *= clamp(hue / max(hue.g, .01) / vec3(1.19, 1., .81), .72, 1.2);
     }
     gravelNormal += tilt * gr * (1. - as);
     // tufts of grass in the middle of narrow gravel roads and along the edge
     float ku =
       max(smoothstep(.62, .82, a1 * .5 + a3 * .5) * (1. - smoothstep(.54, .68, gd)),
       smoothstep(.36, .62, a1 * .5 + a3 * .2 + a5 * .3) * median) * (1. - sp) * (1. - as) * gr * (1. - trodden);
-    diffuseColor.rgb = mix(diffuseColor.rgb, gk, gr * (1. - as) * .94 * (1. - ku * .7));
+    // an old road where few drive has a strip of grass: there the ground picture is green
+    float strip = median * smoothstep(-.004, .016, k0.g - k0.r) * gr * (1. - trodden);
+    ku = max(ku, strip * smoothstep(.30, .46, a1 * .55 + a3 * .45));
+    diffuseColor.rgb = mix(diffuseColor.rgb, gk, gr * (1. - as) * .94 * (1. - ku * .9));
     if (as > .01) {
       vec3 ak = asphaltColour(vWorld.xz, ad, sp, a1, a3, a2, kd, tilt);
       diffuseColor.rgb = mix(diffuseColor.rgb, ak, as * .94);

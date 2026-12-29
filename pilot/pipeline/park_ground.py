@@ -6,6 +6,7 @@ from .files import write_jpeg
 from .park_terrain import PARK
 from .paths import WORK
 from .raster import blur, noise
+from .verge_ground import paint_verges
 from .vicarage_ground import paint_vicarage_fields
 
 
@@ -76,6 +77,7 @@ def make_park_ground(photos, heights, forest, road_depth, paths, pier, trees, ho
     paint_vicarage_fields(lab, PARK, blur(forest.astype("f4"), 2))
     add_beach(lab, PARK, heights, pier, grain, patches)
     _add_roads(lab, road_depth, paths, pier, grain)
+    paint_verges(lab)
     image = cv2.cvtColor(np.clip(lab, 0, 255).astype(np.uint8), cv2.COLOR_LAB2BGR).astype("f4")
     # A soft shadow under every tree.
     shadow = np.zeros(PARK.shape, "f4")

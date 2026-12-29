@@ -2,15 +2,12 @@
  * @file Flowers along the walls of the houses, and high grass and cow parsley along the fences, in the gardens that
  * have a file of their own. Beds can be seen in some of the photos, but not what grew in them. The plants are assumed.
  */
-import { foliageMaterial } from '../core/materials.js';
 import { walkAlong } from '../core/meshes.js';
 import { createRandom } from '../core/random.js';
-import { scene } from '../core/stage.js';
-import { groundHeight } from '../core/terrain.js';
 import { TOWN } from '../houses/town-records.js';
 import { surfaceAt } from '../sound/ground-surface.js';
 import { isFree } from '../visitor/collision.js';
-import { FLOWERS, FLOWER_NAMES, drawPlants } from './flower-pictures.js';
+import { growPlants } from './plant-cards.js';
 
 /** What stands together in a bed. The low ones come first. */
 const BORDERS = [
@@ -112,51 +109,5 @@ export function plantFlowers() {
       if (kind != 'capped') plantAlongFence(line, random, plants);
     plants.push(...(garden?.flowers ?? []));
   }
-  const [map, alphaMap] = drawPlants();
-  const shape = new THREE.BufferGeometry();
-  const [spots, corners, ups] = [[], [], []];
-  for (const turn of [0.4, 0.4 + Math.PI / 2])
-    for (const [u, v] of [
-      [0, 0],
-      [1, 0],
-      [1, 1],
-      [0, 0],
-      [1, 1],
-      [0, 1],
-    ]) {
-      spots.push((u - 0.5) * Math.cos(turn), v, (u - 0.5) * Math.sin(turn));
-      corners.push(u, v);
-      ups.push(0, 1, 0);
-    }
-  shape.setAttribute('position', new THREE.Float32BufferAttribute(spots, 3));
-  shape.setAttribute('uv', new THREE.Float32BufferAttribute(corners, 2));
-  shape.setAttribute('normal', new THREE.Float32BufferAttribute(ups, 3));
-  const kinds = Float32Array.from(plants, ([name]) => FLOWER_NAMES.indexOf(name));
-  shape.setAttribute('plantKind', new THREE.InstancedBufferAttribute(kinds, 1));
-  const material = foliageMaterial(
-    { map, alphaMap, alphaTest: 0.35, alphaToCoverage: true, side: 2 },
-    {
-      sway: 2,
-      translucent: 1,
-      vertexHead: 'attribute float plantKind;uniform vec3 uCamera;',
-      vertexBody: `
-  vUv = vec2((uv.x + plantKind) / ${FLOWER_NAMES.length.toFixed(1)}, uv.y);
-  if (distance(instanceMatrix[3].xyz, uCamera) > ${FLOWER_SIGHT.toFixed(1)}) transformed *= 0.;
-`,
-    },
-  );
-  const mesh = new THREE.InstancedMesh(shape, material, plants.length);
-  const [spot, tint] = [new THREE.Object3D(), new THREE.Color()];
-  plants.forEach(([name, x, y, size], i) => {
-    const { high, wide } = FLOWERS[name];
-    spot.position.set(x, groundHeight(x, y) - 0.03, -y);
-    spot.rotation.y = x * 7 + y * 3;
-    spot.scale.set(wide * size, high * size, wide * size);
-    spot.updateMatrix();
-    mesh.setMatrixAt(i, spot.matrix);
-    mesh.setColorAt(i, tint.setScalar(0.82 + ((i * 7) % 10) / 32));
-  });
-  mesh.frustumCulled = false;
-  mesh.receiveShadow = true;
-  scene.add(mesh);
+  growPlants(plants, FLOWER_SIGHT);
 }

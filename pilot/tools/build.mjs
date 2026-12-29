@@ -31,6 +31,7 @@ const DATA_FILES = [
   'scrub',
   'town-hall',
   'east',
+  'verges',
 ];
 
 /** Houses with one file for each, so that people who work on different houses never collide. */

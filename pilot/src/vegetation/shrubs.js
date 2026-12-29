@@ -20,7 +20,7 @@ export function plantShrubs() {
   for (const n of ['bush', 'whiteBush', 'fruit', 'blossom', 'broadleaf']) {
     const T = TREE_TYPES[n],
       [lt, mat] = foliageTextures(T),
-      all = SCENE.bushes.filter((q) => q[0] == n),
+      all = [...SCENE.bushes, ...DATA.verges.bushes].filter((q) => q[0] == n),
       hasTrunk = !/bush/i.test(n),
       lm = foliageMaterial(
         { map: lt, alphaMap: mat, alphaTest: 0.3, alphaToCoverage: true, side: 2, vertexColors: true },

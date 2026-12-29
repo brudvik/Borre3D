@@ -96,6 +96,10 @@ bushes, hedges, fences, stone walls, poles, cars, water and farm houses. `camera
 `poles` with wires between them, and `granly` holds the greenhouses and the bushes beside Granly skole. `south` holds
 the hedges, the greenhouses and the stacks of planks at the farms in the south, and the narrow track on the bog.
 
+`verges.json` tells where grass, herbs and bushes grow along the road to Steinbrygga: `strips` along a line, `rough`
+outlines and single `bushes`. It is made by the step `verges` from `pipeline/config/verges.json`, together with
+`road-mask-park.jpg`, where the blue channel is .5 in high grass. The plants are placed when the page starts.
+
 The ground at Åsgårdstrand is made from `pipeline/config/aasgaardstrand.json`: besides the roads and the `streets` it
 has polygons that were sea in 1960 (`seaIn1960`), polygons where no trees are planted (`treeless`), `rocks` that are
 raised from the sea, and `ponds` that are dug. `scrub` has outlines of overgrown slopes, with the metres between the

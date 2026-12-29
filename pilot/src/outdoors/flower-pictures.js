@@ -6,7 +6,9 @@ import { createRandom } from '../core/random.js';
 
 /**
  * The plants: colours of the flowers, how they grow, and height and width in metres. `spike` has flowers along the
- * stem, `head` on top of it, `plume` has tiny ones in a flat top, `leaf` has none, and `blades` is high grass.
+ * stem, `head` on top of it, `plume` has tiny ones in a flat top, `leaf` has none, `blades` is high grass in a
+ * tuft, and `stand` is grass that goes on to both sides.
+ * `greens` are the colours of stems and leaves, when they are not green like the others.
  */
 export const FLOWERS = {
   hollyhock: { form: 'spike', petals: ['#a1546f', '#b57a8c', '#8a3f58'], size: 7, high: 1.7, wide: 0.7 },
@@ -25,6 +27,46 @@ export const FLOWERS = {
   fern: { form: 'leaf', petals: [], size: 0, high: 0.8, wide: 1.1 },
   parsley: { form: 'plume', petals: ['#cfcebf', '#dcdacd', '#bfbeac'], size: 3, high: 0.95, wide: 0.9 },
   hay: { form: 'blades', petals: ['#8b8a55', '#7c8049', '#97925f'], size: 3, high: 0.6, wide: 1 },
+  tallGrass: {
+    form: 'stand',
+    petals: ['#a29a6c', '#8f8b5c'],
+    greens: ['#6f8046', '#7e8f52', '#62733c', '#8a9459', '#a89d6d'],
+    size: 3,
+    high: 0.72,
+    wide: 1.5,
+  },
+  straw: {
+    form: 'stand',
+    petals: ['#b0a37a', '#9c8f67'],
+    greens: ['#a5986e', '#b5a87f', '#8f845c', '#7c8a50'],
+    size: 3,
+    high: 0.7,
+    wide: 1.5,
+  },
+  nettle: {
+    form: 'spike',
+    petals: ['#6d7d49', '#7a8854', '#62713f'],
+    greens: ['#667a42', '#73874c', '#5b6d3a'],
+    size: 3,
+    high: 0.55,
+    wide: 0.95,
+  },
+  cowParsley: {
+    form: 'plume',
+    petals: ['#cfcebf', '#dcdacd', '#bfbeac'],
+    greens: ['#6b8045', '#7a8d51', '#5e723c'],
+    size: 3,
+    high: 0.85,
+    wide: 1.15,
+  },
+  lyme: {
+    form: 'stand',
+    petals: ['#b3a67c', '#a3976f'],
+    greens: ['#6f8272', '#819280', '#5f7263'],
+    size: 3,
+    high: 0.9,
+    wide: 1.5,
+  },
 };
 
 /** The names, in the order of the pictures. */
@@ -37,6 +79,35 @@ const STEM_GREENS = ['#465c33', '#52693b', '#3a4e2b'];
 const [PLANT_WIDE, PLANT_HIGH] = [128, 256];
 
 /**
+ * Draws grass that fills its whole picture, lower towards both sides, so that several of them become one.
+ *
+ * @param {CanvasRenderingContext2D} x - as in drawPlant
+ * @param {Object} flower - colours of the ears and of the blades
+ * @param {function(): number} random - random numbers
+ * @param {function(string): string} tone - as in drawPlant
+ */
+function drawStand(x, { petals, greens }, random, tone) {
+  const pick = (list) => list[Math.floor(random() * list.length)];
+  for (let i = 0; i < 84; i++) {
+    const share = 0.06 + random() * 0.88;
+    const middle = 1 - Math.abs(share * 2 - 1) ** 2.5;
+    const tall = PLANT_HIGH * (0.16 + (0.28 + random() * 0.52) * middle);
+    const [from, lean] = [share * PLANT_WIDE, (random() - 0.5) * 16];
+    x.fillStyle = tone(pick(greens));
+    x.beginPath();
+    x.moveTo(from - 1.3, 0);
+    x.quadraticCurveTo(from - 0.6, -tall * 0.6, from + lean, -tall);
+    x.quadraticCurveTo(from + 1.2, -tall * 0.55, from + 1.3, 0);
+    x.fill();
+    if (i % 7 || middle < 0.5) continue;
+    x.fillStyle = tone(pick(petals));
+    x.beginPath();
+    x.ellipse(from + lean, -tall, 1.7, 9, lean * 0.02, 0, 7);
+    x.fill();
+  }
+}
+
+/**
  * Draws one plant with its stems, leaves and flowers.
  *
  * @param {CanvasRenderingContext2D} x - drawing context, placed in the lower left corner of the plant
@@ -44,7 +115,7 @@ const [PLANT_WIDE, PLANT_HIGH] = [128, 256];
  * @param {function(): number} random - random numbers
  * @param {function(string): string} tone - the colour, or white when only the outline counts
  */
-function drawPlant(x, { form, petals, size, eye }, random, tone) {
+function drawPlant(x, { form, petals, size, eye, greens = STEM_GREENS }, random, tone) {
   const pick = (list) => list[Math.floor(random() * list.length)];
   const oval = (px, py, a, b, turn, colour) => {
     x.fillStyle = tone(colour);
@@ -53,6 +124,7 @@ function drawPlant(x, { form, petals, size, eye }, random, tone) {
     x.fill();
   };
   const isFern = form == 'leaf';
+  if (form == 'stand') return drawStand(x, { petals, greens }, random, tone);
   const isHay = form == 'blades';
   const stems = isHay ? 34 : isFern ? 11 : form == 'spike' ? 5 : 11;
   for (let i = 0; i < stems; i++) {
@@ -68,7 +140,7 @@ function drawPlant(x, { form, petals, size, eye }, random, tone) {
           (isFern ? 0.35 * u + 0.65 * u * u : isHay ? 0.4 + 0.6 * u * u : 0.55 + 0.45 * u),
       -tall * (isFern ? Math.sin(u * 1.75) : u),
     ];
-    x.strokeStyle = tone(pick(STEM_GREENS));
+    x.strokeStyle = tone(pick(greens));
     x.lineWidth = isFern ? 2 : 2.6;
     x.beginPath();
     x.moveTo(...at(0));
@@ -88,7 +160,7 @@ function drawPlant(x, { form, petals, size, eye }, random, tone) {
       for (const side of [-1, 1]) {
         const turn = side * (isFern ? 0.35 : 0.5 + random() * 0.4) + lean * 0.6;
         const [px, py] = at(u);
-        oval(px + side * long * 0.8, py - long * 0.25, long, isFern ? 2.6 : 2.8, -turn, pick(STEM_GREENS));
+        oval(px + side * long * 0.8, py - long * 0.25, long, isFern ? 2.6 : 2.8, -turn, pick(greens));
       }
     }
     if (isFern) continue;
@@ -140,6 +212,11 @@ export function drawPlants() {
         x.beginPath();
         x.rect(i * PLANT_WIDE + 2, 0, PLANT_WIDE - 4, PLANT_HIGH);
         x.clip();
+        // the colour around the plant shows as a thin line along its edges
+        if (!asMask) {
+          x.fillStyle = (FLOWERS[name].greens ?? STEM_GREENS)[0];
+          x.fillRect(i * PLANT_WIDE, 0, PLANT_WIDE, PLANT_HIGH);
+        }
         x.translate(i * PLANT_WIDE, PLANT_HIGH);
         drawPlant(x, FLOWERS[name], createRandom(31 + i), (colour) => (asMask ? '#fff' : colour));
         x.restore();

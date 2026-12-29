@@ -44,6 +44,7 @@ import { loadSurfaces } from './shading/photo-surface.js';
 import { sharedUniforms } from './shading/uniforms.js';
 import { buildHedges, createHedgeMaterial } from './vegetation/hedges.js';
 import { plantShrubs } from './vegetation/shrubs.js';
+import { plantVerges } from './vegetation/verge-plants.js';
 import { plantDistantForest, plantMeasuredTrees } from './vegetation/trees.js';
 
 /**
@@ -123,6 +124,7 @@ export async function buildWorld() {
   parkCars();
   placeGardenThings();
   plantFlowers();
+  plantVerges();
   await announceStep('Slipper ut folk og dyr …', 0.32);
   buildLife();
   buildRain();

@@ -2,6 +2,7 @@
 
 Adds its results to the scene from the ``scene`` step and saves them as work/scene-park.json.
 """
+import cv2
 import numpy as np
 from scipy.ndimage import map_coordinates
 
@@ -12,15 +13,34 @@ from .park_ground import make_park_ground
 from .park_terrain import PARK, even_points, mound_hollows, park_heights, park_roads, pier_mask
 from .park_trees import find_park_trees, place_known_trees
 from .paths import DATA, WORK
-from .raster import blur
+from .raster import Canvas, blur, smooth_line
 from .road_mask import road_channels, write_road_mask
 from .roads import ASPHALT, FOOTPATH
 from .shore_photo import with_sharp_photo
+from .verge_ground import mark_high_grass
 from .wide_ground import forest_density, make_wide_ground
 from .wide_terrain import FAR_AWAY, NORTH, SPACING, WEST, XS, YS, wide_landscape
 
 LAKE_TREES = 4200
+FINER = 3  # times as many points in the road mask while it is drawn
 PATH_EDGE = 1.6  # metres of trodden earth that a path has outside its width, both sides together
+
+
+def _park_channels(config):
+    """The channels of the road mask. They are drawn finer than they are saved, so that no steps show."""
+    fine = Canvas(PARK.west, PARK.north, *(FINER * size for size in (PARK.scale, PARK.width, PARK.height)))
+    squares = np.maximum.reduce([fine.polygon(smooth_line([*square, square[0]])) for square in config["squares"]])
+    channels = road_channels(park_roads(config), squares, fine, houses=False).astype("f4")
+    channels = cv2.resize(channels, (PARK.width, PARK.height), interpolation=cv2.INTER_AREA)
+    channels[..., 0] = mark_high_grass(channels[..., 0])
+    return channels
+
+
+def write_park_mask():
+    """Write data/road-mask-park.jpg, which needs no pictures. Returns its channels."""
+    channels = _park_channels(read_config("park"))
+    write_road_mask(DATA / "road-mask-park.jpg", (channels * 255).round().astype(np.uint8))
+    return channels
 
 
 def _park_grid(heights, roads):
@@ -42,10 +62,7 @@ def _make_park(config, rng):
     photo_1964, _ = overview("1964-05-18", PARK)
     pier = pier_mask(config)
     heights = park_heights(config, pier)
-    squares = np.maximum.reduce([PARK.polygon(square) for square in config["squares"]])
-    channels = road_channels(park_roads(config), squares, PARK, houses=False)
-    write_road_mask(DATA / "road-mask-park.jpg", (channels * 255).astype(np.uint8))
-    road_depth = (channels[..., 2] - .5) * 3  # metres inside the road, see edge_distance
+    road_depth = (write_park_mask()[..., 2] - .5) * 3  # metres inside the road, see edge_distance
     forest = PARK.polygon(config["forest"])
     # no trees in the wall or in its two openings
     walls = [PARK.stroke(line, 2.6) for line in config["walls"] + config["wallOpenings"]]
