@@ -42,8 +42,6 @@ Until December 2026 the model showed 1960, so some file names and links still ha
 
 These places still show an earlier state:
 
-- Twenty plots at Kirkebakken where houses came between June 1959 and May 1964: BORRE-088, 094, 103, 105, 112, 117, 118,
-  122, 127, 131, 133, 138 and 173 to 180. The foundation at BORRE-100 had a finished house on it in 1964.
 - Gannestad (BORRE-134, 144 and 146): the old houses. The new nursing home opened in May 1964, and the old
   wing was gone.
 - The town hall: the lawns and the path of flagstones by the road (Gjengangeren, 4 March 1961, p. 3).

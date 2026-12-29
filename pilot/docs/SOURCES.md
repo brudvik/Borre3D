@@ -58,8 +58,8 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
   photos that were used. Besides those above they are Widerøe 7617 (1936), 22258, 22265 and 22277 (May 1950), 32471 to
   32479 (June 1951), 103125 and 103135 (3 September 1956), 128833 and 128834 (24 June 1959), and 115412 and 115413
   (20 July 1963, in colour).
-- Houses on today's map that were not there on 24 June 1959 are plots without a house (`"shape": "plot"` in
-  `pipeline/config/buildings.json`). A few of them may have been built during 1960.
+- Houses that came between 24 June 1959 and 18 May 1964 are plots (`"shape": "plot"`) with a file in `data/borre`. Colours and
+  windows follow Widerøe 136524 (14 July 1964) and 185173 (14 July 1968); in Fogdeveien from number 15 they are assumed.
 - The woods and fields behind the town hall are from the aerial photo of 14 June 1954 and the photos of 1959
   (`woods1954` and `builtAfter1959` in `pipeline/config/landscape.json`).
 - The colours of the grass, the soil and the roofs are matched to the colour photos 2594, 2595 and 2608.

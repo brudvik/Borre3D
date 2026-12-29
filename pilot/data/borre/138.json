@@ -1,0 +1,44 @@
+{
+  "id": "BORRE-138",
+  "title": "Langt grønt hus i Gannestadveien",
+  "from": "1964-05-18",
+  "facts": [
+    "Lavt, langt og lysegrønt hus med rødbrunt tak og en lang rekke vinduer i stua",
+    "I juni 1959 var det jorde her. Huset sto ferdig 18. mai 1964"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 128831 og 128833 fra 24. juni 1959 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes fargefoto nr. 185173 fra 14. juli 1968 (Nasjonalbiblioteket)"
+  ],
+  "missing": [
+    "Når huset ble bygd, mellom 1959 og 1964",
+    "Hvem som bygde",
+    "Bilder fra bakken",
+    "Hvordan siden mot vest så ut"
+  ],
+  "basis": "photo",
+  "address": "Gannestadveien 10",
+  "property": "13/74",
+  "buildings": [
+    {
+      "box": [-367.0, -179.0, 1.2741, 15.0, 9.5, 3.1, 5.4],
+      "shape": "gable",
+      "wall": "#8b987c",
+      "roof": "#8a5b4e",
+      "parts": { "plinth": 0.6, "chimneys": [[-0.6, 0.1, "white"]] },
+      "walls": {
+        "l1": [
+          ["F", 0.09, 1.2, 1.2, 1.4],
+          ["F", 0.18, 1.2, 1.2, 1.4],
+          ["F", 0.27, 1.2, 1.2, 1.4],
+          ["F", 0.36, 1.2, 1.2, 1.4],
+          ["F", 0.56, 1.5, 0.9, 0.9],
+          ["G", 0.8, 1.4, 1.7, 1.2]
+        ],
+        "g1": [["F", 0.5, 1.4, 1.2, 1.2]],
+        "l-1": [["F", 0.2, 1.4, 1.2, 1.2], ["D", 0.5, 0.6], ["F", 0.8, 1.4, 1.2, 1.2]]
+      }
+    }
+  ]
+}

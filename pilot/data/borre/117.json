@@ -1,0 +1,38 @@
+{
+  "id": "BORRE-117",
+  "title": "Hvitt hus med rødt tak i Fogdeveien",
+  "from": "1964-05-18",
+  "facts": [
+    "Lavt, hvitt hus med rødbrunt tak og kjeller i den nordøstre enden",
+    "I juni 1959 var det jorde her. Huset sto ferdig 18. mai 1964"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 128831 og 128833 fra 24. juni 1959 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes fargefoto nr. 185173 fra 14. juli 1968 (Nasjonalbiblioteket)"
+  ],
+  "missing": [
+    "Når huset ble bygd, mellom 1959 og 1964",
+    "Hvem som bygde",
+    "Bilder fra bakken",
+    "Hvordan siden mot nordvest så ut"
+  ],
+  "basis": "photo",
+  "address": "Fogdeveien 11",
+  "property": "13/69",
+  "buildings": [
+    {
+      "box": [-266.0, -138.5, 1.2043, 13.0, 9.5, 3.4, 6.1],
+      "shape": "gable",
+      "wall": "#e5e4dd",
+      "roof": "#8d5d50",
+      "parts": { "plinth": 0.8, "chimneys": [[0.1, 0.1, "white"]] },
+      "walls": {
+        "l1": [["G", 0.25, 1.6, 2, 1.3], ["F", 0.6, 1.6, 1.2, 1.2], ["F", 0.84, 1.6, 1.2, 1.2]],
+        "g1": [["F", 0.3, 1.6, 1.2, 1.2], ["F", 0.62, 1.6, 0.9, 1.2]],
+        "g-1": [["G", 0.4, 1.6, 1.8, 1.3]],
+        "l-1": [["F", 0.2, 1.6, 1.2, 1.2], ["D", 0.5, 0.8], ["F", 0.8, 1.6, 1.2, 1.2]]
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "BORRE-174",
+  "title": "Hus i Fogdeveien",
+  "from": "1964-05-18",
+  "facts": [
+    "I juni 1959 var det jorde her. På flyfotoet fra 18. mai 1964 har huset tak, med nybrutt jord rundt",
+    "Plass og størrelse er fra kartet og flyfotoet. Høyden, fargen og vinduene er antatt"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 128831 og 128833 fra 24. juni 1959 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Når huset ble bygd, mellom 1959 og 1964", "Hvem som bygde", "Bilder av huset"],
+  "basis": "map",
+  "address": "Fogdeveien 18",
+  "property": "13/90",
+  "buildings": [
+    {
+      "box": [-368.0, -346.0, 0.9076, 14.0, 10.0, 4.0, 7.0],
+      "shape": "gable",
+      "wall": "#e3e1d8",
+      "roof": "#8d8a81",
+      "parts": { "plinth": 0.8 }
+    }
+  ]
+}
