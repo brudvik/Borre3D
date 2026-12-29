@@ -21,7 +21,7 @@
       "box": [-361.7, -3585.3, -1.56, 15.7, 7, 2.5, 3.8],
       "shape": "gable",
       "wall": "#a82a33",
-      "roof": "#9fa3a4",
+      "roof": "#787b7c",
       "parts": { "plinth": 0.3, "chimneys": [] },
       "walls": {
         "l-1": [
@@ -37,7 +37,7 @@
       "box": [-349.7, -3608.5, -0.6, 6, 5, 2.2, 3.2],
       "shape": "gable",
       "wall": "#8d8378",
-      "roof": "#a7a49c",
+      "roof": "#7e7c76",
       "isOutbuilding": true,
       "isOld": true,
       "parts": { "plinth": 0.2 },

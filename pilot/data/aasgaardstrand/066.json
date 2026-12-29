@@ -17,7 +17,7 @@
       "box": [262.8, -3438.3, 1.47, 10.4, 8.2, 4.0, 7.5],
       "shape": "gable",
       "wall": "white",
-      "roof": "#6a5a5a",
+      "roof": "#4a3f3f",
       "isOld": true,
       "base": 18.2,
       "parts": {
@@ -51,7 +51,7 @@
       "box": [258.6, -3427.4, -0.07, 7.2, 5.6, 2.3, 4.3],
       "shape": "gable",
       "wall": "white",
-      "roof": "#6a5a5a",
+      "roof": "#4a3f3f",
       "isOutbuilding": true,
       "isOld": true,
       "base": 18.8,

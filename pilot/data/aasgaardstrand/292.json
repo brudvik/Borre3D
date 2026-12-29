@@ -22,7 +22,7 @@
       "box": [-61, -3196.4, 0.5, 10, 9, 4.6, 7.6],
       "shape": "hip",
       "wall": "#5c3530",
-      "roof": "#a85a4b",
+      "roof": "#774035",
       "isOld": true,
       "parts": {
         "plinth": 0.9,
@@ -38,7 +38,7 @@
             "low": 2.6,
             "roof": "lean",
             "wall": "#5c3530",
-            "roofColour": "#a85a4b",
+            "roofColour": "#774035",
             "features": [
               ["G", 0.14, 0.8, 1.5, 1.5],
               ["G", 0.38, 0.8, 1.5, 1.5],

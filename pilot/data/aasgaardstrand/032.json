@@ -17,7 +17,7 @@
       "box": [317.1, -3735.2, 0.02, 8.6, 5.8, 2.9, 4.9],
       "shape": "gable",
       "wall": "white",
-      "roof": "#8a5647",
+      "roof": "#613c32",
       "isOld": true,
       "base": 21.9,
       "parts": { "plinth": 0.3 },

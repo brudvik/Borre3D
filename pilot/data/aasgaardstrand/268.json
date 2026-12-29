@@ -21,7 +21,7 @@
       "box": [199.4, -3146.4, -0.05, 7.8, 5.6, 2.8, 5],
       "shape": "gable",
       "wall": "white",
-      "roof": "#c5877a",
+      "roof": "#92645b",
       "parts": {
         "plinth": 0.8,
         "chimneys": [],
@@ -35,7 +35,7 @@
             "low": 2.2,
             "roof": "lean",
             "wall": "white",
-            "roofColour": "#c5877a",
+            "roofColour": "#92645b",
             "features": [["O", 0.5, 0.3, 2.6, 1.8]]
           }
         ]

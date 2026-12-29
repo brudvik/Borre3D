@@ -18,7 +18,7 @@
       "box": [399.8, -3596.4, -1.25, 12, 10, 3.1, 8.2],
       "shape": "gable",
       "wall": "white",
-      "roof": "#9c6650",
+      "roof": "#6f4939",
       "isOld": true,
       "base": 5.4,
       "parts": {
@@ -54,7 +54,7 @@
       "box": [396, -3588, 0.32, 7, 5, 3, 5],
       "shape": "gable",
       "wall": "white",
-      "roof": "#9c6650",
+      "roof": "#6f4939",
       "isOld": true,
       "base": 5.8,
       "parts": { "plinth": 0.3, "trim": "#6f9088" },

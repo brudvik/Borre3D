@@ -18,7 +18,7 @@
       "box": [297.6, -4073.6, -1.57, 8.6, 7.6, 2.7, 4.5],
       "shape": "gable",
       "wall": "white",
-      "roof": "#b04a43",
+      "roof": "#7c342f",
       "parts": {
         "plinth": 0.7,
         "chimneys": [[1.6, 0.3, "white"]],
@@ -45,7 +45,7 @@
       "box": [292.4, -4088, -1.57, 4.4, 4, 2.1, 3.3],
       "shape": "gable",
       "wall": "white",
-      "roof": "#d4d2ca",
+      "roof": "#b4b2ab",
       "isOutbuilding": true,
       "parts": {
         "plinth": 0.3,

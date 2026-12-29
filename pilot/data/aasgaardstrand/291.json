@@ -21,7 +21,7 @@
       "box": [-43, -3250.6, -1.5, 12.8, 9.2, 3.6, 6.8],
       "shape": "gable",
       "wall": "#ebe6da",
-      "roof": "#b9b7b0",
+      "roof": "#92918b",
       "parts": { "plinth": 0.8, "chimneys": [[-1, 0.4, "white"]] },
       "walls": {
         "l-1": [
@@ -53,7 +53,6 @@
       ["broadleaf", -28, -3228, 8],
       ["broadleaf", -34, -3232, 7],
       ["broadleaf", -55, -3240, 5],
-      
       ["broadleaf", -24, -3212, 8]
     ]
   }

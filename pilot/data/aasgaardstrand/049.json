@@ -22,7 +22,7 @@
       "box": [200.7, -3725.8, 1.31, 11.5, 6.6, 3.4, 5.1],
       "shape": "gable",
       "wall": "white",
-      "roof": "#3f4044",
+      "roof": "#2e2f32",
       "base": 30.5,
       "parts": { "plinth": 0.2 },
       "walls": {
@@ -35,7 +35,7 @@
       "box": [196, -3726.5, 1.31, 2.9, 2.9, 10, 11.3],
       "shape": "hip",
       "wall": "white",
-      "roof": "#3f4044",
+      "roof": "#2e2f32",
       "base": 30.5,
       "parts": { "plinth": 0.2, "chimneys": [] },
       "walls": {

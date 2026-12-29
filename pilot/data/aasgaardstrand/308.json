@@ -22,7 +22,7 @@
       "box": [-280.7, -3612, -0.05, 13.4, 6.8, 3.2, 5.8],
       "shape": "gable",
       "wall": "white",
-      "roof": "#b5534f",
+      "roof": "#813b38",
       "isOld": true,
       "parts": {
         "plinth": 0.6,
@@ -37,7 +37,7 @@
             "low": 2.5,
             "roof": "lean",
             "wall": "white",
-            "roofColour": "#6a4a50",
+            "roofColour": "#4b3439",
             "features": [["G", 0.25, 0.8, 1.5, 1.5], ["G", 0.62, 0.8, 1.5, 1.5]]
           }
         ],

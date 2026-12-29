@@ -17,7 +17,7 @@
       "box": [213.8, -3779, 0.03, 13, 8.9, 3.7, 6.9],
       "shape": "gable",
       "wall": "#e6dfb4",
-      "roof": "#665250",
+      "roof": "#483a39",
       "isOld": true,
       "base": 29.4,
       "parts": {
@@ -42,7 +42,7 @@
       "box": [198.8, -3779, 0, 7.8, 11, 2.8, 5.6],
       "shape": "gable",
       "wall": "#a9803f",
-      "roof": "#6f5a57",
+      "roof": "#4e3f3d",
       "isOutbuilding": true,
       "isOld": true,
       "base": 30,
@@ -53,7 +53,7 @@
       "box": [189.5, -3784, 0, 5, 4, 2.2, 3.3],
       "shape": "gable",
       "wall": "#a9803f",
-      "roof": "#6f5a57",
+      "roof": "#4e3f3d",
       "isOutbuilding": true
     }
   ],

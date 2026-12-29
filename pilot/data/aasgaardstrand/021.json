@@ -17,7 +17,7 @@
       "box": [377.6, -3820.3, 0.1, 27.5, 5.2, 3.2, 5],
       "shape": "gable",
       "wall": "#8c2f2e",
-      "roof": "#6b5048",
+      "roof": "#4c3933",
       "isOld": true,
       "base": 17.2,
       "parts": { "plinth": 0.2, "chimneys": [[8, 0.6, "brick"]] },

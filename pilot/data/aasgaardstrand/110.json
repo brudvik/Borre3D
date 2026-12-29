@@ -18,7 +18,7 @@
       "box": [232.3, -3559.4, -0.02, 27, 12, 7.2, 10],
       "shape": "hip",
       "wall": "#d2a85a",
-      "roof": "#b0563f",
+      "roof": "#7d3d2d",
       "base": 26.9,
       "parts": {
         "plinth": 0.3,
@@ -81,7 +81,7 @@
       "box": [229, -3523.3, 0, 7.6, 6.2, 2.6, 2.8],
       "shape": "flat",
       "wall": "#c9c4b8",
-      "roof": "#b9b6ad",
+      "roof": "#928f88",
       "isOutbuilding": true,
       "parts": { "plinth": 0.1 },
       "walls": { "g1": [["O", 0.55, 0.1, 3.2, 2.1]] }

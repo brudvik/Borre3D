@@ -18,7 +18,7 @@
       "box": [315.8, -3775.8, -1.56, 11.6, 9.6, 3.6, 6.8],
       "shape": "gable",
       "wall": "white",
-      "roof": "#8e5344",
+      "roof": "#633a30",
       "isOld": true,
       "parts": {
         "plinth": 0.4,
@@ -56,7 +56,7 @@
             "low": 2.3,
             "roof": "gable",
             "wall": "white",
-            "roofColour": "#8e5344",
+            "roofColour": "#633a30",
             "features": [["D", 0.5, 0.1]]
           },
           {
@@ -69,7 +69,7 @@
             "low": 2.3,
             "roof": "gable",
             "wall": "white",
-            "roofColour": "#8e5344",
+            "roofColour": "#633a30",
             "features": [["D", 0.5, 0.1]]
           },
           {
@@ -81,7 +81,7 @@
             "low": 2.6,
             "roof": "lean",
             "wall": "white",
-            "roofColour": "#aebdc6",
+            "roofColour": "#8b979e",
             "features": [["T", 0.2, 1, 1, 1.2], ["T", 0.5, 1, 1, 1.2], ["T", 0.8, 1, 1, 1.2]]
           }
         ]
@@ -97,7 +97,7 @@
       "box": [316.6, -3784.6, -1.56, 6, 7.6, 3, 5.4],
       "shape": "gable",
       "wall": "white",
-      "roof": "#a2604c",
+      "roof": "#734436",
       "isOld": true,
       "parts": { "plinth": 0.4, "chimneys": [[0, 0, "brick"]] },
       "walls": { "l-1": [["T", 0.5, 1, 1, 1.3]], "g1": [["T", 0.3, 1, 1, 1.3], ["T", 0.7, 1, 1, 1.3]] }

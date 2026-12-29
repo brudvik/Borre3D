@@ -18,7 +18,7 @@
       "box": [180.6, -3611.7, 1.41, 12, 9, 0.7, 0.75],
       "shape": "flat",
       "wall": "#bdb8ab",
-      "roof": "#a8967d",
+      "roof": "#7d6f5d",
       "isOutbuilding": true,
       "parts": { "plinth": 0.1, "chimneys": [], "trim": "#bdb8ab" },
       "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] }

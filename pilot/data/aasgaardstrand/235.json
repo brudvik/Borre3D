@@ -21,7 +21,7 @@
       "box": [326, -4061.4, -1.57, 12.4, 8.4, 5.2, 6.8],
       "shape": "gable",
       "wall": "#c9a040",
-      "roof": "#a08a7f",
+      "roof": "#75655d",
       "parts": {
         "plinth": 0.2,
         "trim": "#e9e2cf",
@@ -61,7 +61,7 @@
             "back": true,
             "roof": "lean",
             "wall": "#c9a040",
-            "roofColour": "#a08a7f"
+            "roofColour": "#75655d"
           }
         ]
       },
