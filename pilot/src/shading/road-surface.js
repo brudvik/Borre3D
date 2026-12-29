@@ -21,6 +21,11 @@ export const ROAD_HEAD_GLSL = `
     return vec2(dot(east, channel), dot(south, channel)) * 3.3;
   }
 
+  // zero along the long cracks
+  float crackNoise(vec2 p) {
+    return texture2D(noiseMap, p * .037).r - texture2D(noiseMap, p * .061 + .5).g * .35 - .32;
+  }
+
   // asphalt: polished by wheels, mended, cracked, and with grit that the wheels sweep to the side
   vec3 asphaltColour(vec2 p, float inside, float tracks, float fine, float middle, float wide, float d, out vec3 tilt) {
     vec3 c = mix(vec3(.112, .103, .091), vec3(.168, .156, .137), wide * .55 + middle * .4);
@@ -40,8 +45,13 @@ export const ROAD_HEAD_GLSL = `
       c *= 1. - .3 * (1. - smoothstep(.002, .014, abs(edge)));
     }
     // long cracks where two kinds of noise meet, and a net of small ones near the edge
-    float n = texture2D(noiseMap, p * .037).r - texture2D(noiseMap, p * .061 + .5).g * .35 - .32;
+    float n = crackNoise(p);
     float crack = (1. - smoothstep(.0, .010, abs(n))) * smoothstep(.58, .76, texture2D(noiseMap, p * .011).r);
+    if (crack > .01) {
+      // where the noise is nearly level, the crack would curl up into small rings
+      vec2 steep = vec2(crackNoise(p + vec2(.3, 0.)), crackNoise(p + vec2(0., .3))) - n;
+      crack *= smoothstep(.030, .055, length(steep));
+    }
     if (d < 22.) {
       float tired = smoothstep(.50, .66, texture2D(noiseMap, p * .043 + .3).r) * (1. - smoothstep(.72, .95, inside));
       crack = max(crack, (1. - smoothstep(.015, .055, pebble(p * 3.1 + (fine - .5) * .35).x)) * tired * near);
@@ -223,7 +233,7 @@ export const roadGlsl = ({ isVillage, hasYards, settsArea }) => `
       gk *= clamp(.72 + dot(k0, vec3(.3, .6, .1)) * .85, .7, 1.2);
       // redder or browner gravel, where the ground picture is that
       vec3 hue = vec3(k0.r, min(k0.g, k0.r * .84), k0.b);
-      gk *= clamp(hue / max(hue.g, .01) / vec3(1.19, 1., .81), .72, 1.2);
+      gk *= clamp(hue / max(hue.g, .01) / vec3(1.19, 1., .81), vec3(.95, .72, .72), vec3(1.2, 1.2, 1.02));
     }
     gravelNormal += tilt * gr * (1. - as);
     // tufts of grass in the middle of narrow gravel roads and along the edge
