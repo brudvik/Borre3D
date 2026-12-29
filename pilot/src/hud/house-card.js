@@ -129,6 +129,7 @@ export function goToHouse(record) {
         p = x0 + Math.cos(a) * R,
         q = y0 + Math.sin(a) * R;
       if (!insideDetailed(p, q, 6) || groundHeight(p, q) < 0.6 || !isFree(p, q)) continue;
+      const eye = groundHeight(p, q) + 1.7;
       let sp = 0;
       for (let k = 0; k < 8; k++)
         if (!isFree(p + Math.cos(k * 0.785) * 2.2, q + Math.sin(k * 0.785) * 2.2)) sp += 2;
@@ -138,6 +139,7 @@ export function goToHouse(record) {
         const X = p + (x0 - p) * u,
           Y = q + (y0 - q) * u;
         if (Math.hypot(X - x0, Y - y0) < Math.max(length, width) / 2 + 1) break;
+        if (groundHeight(X, Y) > eye + (base + height * 0.5 - eye) * u - 0.2) sp += 1; // a bank hides the house
         for (const e of [-1.1, -0.4, 0.4, 1.1]) if (!isFree(X + vx * e, Y + vy * e)) sp += 0.5;
       }
       const v = sp * 10 + m * 0.35 + Math.abs(R - Math.max(12, height * 2.1)) * 0.3;
