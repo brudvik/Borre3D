@@ -123,3 +123,4 @@ Ingen av disse er lastet ned eller brukt. (Volvo B615 fra 1964, kanalen Stoppest
 - `02d…/1960_notteroy-tjome/`: 80 skjermbilder fra Norge i bilder, prosjekt 4439 (Nøtterøy - Tjøme 1960), fra Glenne til sør for Åsgårdstrand, 0,33 og 0,66 m per piksel. `*_extents.json` gir utstrekningen til hvert bilde i UTM33. `1964_vestfold/` har seks bilder av Glenne fra prosjekt 4437, der 1960 mangler.
 - `02c…/osm_borre_asgardstrand_sor.json`: veier, bygninger og kystlinje fra OpenStreetMap (Overpass), bbox 59.338,10.435,59.388,10.49.
 - `02…/kartverket_terreng/{dtm1,dom1}_utm32_{581000,583000}_{6578500,6580000}_2000x1500.tif`: 1 m terreng og overflate mot Åsgårdstrand, fra Kartverkets WCS.
+- `02d…/1954_horten-havn/` og `02d…/1960_moss-havn/`: skjermbilder fra Norge i bilder til fergeleiene, med Moss 1960 (prosjekt 4788) og Moss – Rygge – Råde – Fredrikstad 1955 (prosjekt 2596) for Jeløya. `*_extents.json` gir midten av hvert bilde og meter per piksel.
