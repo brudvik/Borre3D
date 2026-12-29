@@ -1,0 +1,65 @@
+{
+  "id": "BORRE-161",
+  "title": "Mørkt, lite hus i hagen på Hallingstad",
+  "facts": ["Lite, mørkt hus med lav takvinkel, lys pipe og et tilbygg med eget tak"],
+  "sources": [
+    "Widerøes skråfoto nr. 128834 fra 24. juni 1959 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hvem som bodde her", "Når det ble bygd", "Farger: begge bildene er svart-hvite"],
+  "basis": "drawn",
+  "address": "Hallingstad 4A",
+  "property": "15/80",
+  "buildings": [
+    {
+      "box": [50, -313, -0.61, 7.4, 5.8, 2.6, 4.2],
+      "shape": "gable",
+      "wall": "brown",
+      "roof": "greyBrown",
+      "parts": {
+        "plinth": 0.3,
+        "boarded": true,
+        "chimneys": [[2.2, -0.5, "white"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": 0.2,
+            "to": 2.8,
+            "out": 1.9,
+            "high": 3.1,
+            "low": 2.3,
+            "roof": "gable",
+            "features": [["F", 0.6, 1.1, 0.9, 0.9]]
+          }
+        ]
+      },
+      "walls": {
+        "g1": [["F", 0.25, 1, 1.1, 1.15]],
+        "l1": [
+          ["F", 0.25, 1, 1.1, 1.1],
+          ["D", 0.55, 0.2],
+          ["F", 0.8, 1, 1, 1.1]
+        ],
+        "l-1": [["F", 0.5, 1, 1, 1]],
+        "g-1": [["F", 0.5, 1, 1, 1]]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [46, -305],
+          [53, -310.4],
+          [59.5, -315]
+        ],
+        "grey",
+        1.4
+      ]
+    ],
+    "bushes": [
+      ["fruit", 44.5, -318, 3.6],
+      ["bush", 55.5, -319.5, 2.2]
+    ]
+  }
+}
