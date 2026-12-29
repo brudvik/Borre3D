@@ -1,0 +1,77 @@
+{
+  "id": "AASGAARDSTRAND-390",
+  "title": "Gult hus med uthus innenfor svingen",
+  "facts": [
+    "Lavt, gult hus i flere deler, med to piper og hvite vindskier",
+    "Et langt, rødt uthus, et brunt skur med tegltak og en liten, gul bod sto tett rundt gårdsplassen"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002694, H-007, 002668)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115596, 115603, 115472)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)"
+  ],
+  "missing": ["Veggene mot vest og sør er antatt", "Hvor delene av huset møtes, er delvis antatt"],
+  "basis": "photo",
+  "colours": "Gult med hvite vindskier og mørkerødt tak. Uthusene er røde, brune og gule",
+  "buildings": [
+    {
+      "box": [111.4, -3782.2, -2.09, 6.6, 6, 2.9, 3.9],
+      "shape": "lean",
+      "wall": "#d2b066",
+      "roof": "#5f4543",
+      "base": 40.1,
+      "parts": { "plinth": 0.3, "chimneys": [[2.4, 1.6, "white"]] },
+      "walls": {
+        "l-1": [["F", 0.3, 1.7, 1.5, 0.6], ["F", 0.75, 1.2, 1.1, 1.1]],
+        "g-1": [["F", 0.5, 1.2, 1.1, 1.1]],
+        "l1": [["D", 0.5, 0.1]],
+        "g1": []
+      }
+    },
+    {
+      "box": [107.8, -3785.6, -0.52, 8.6, 4.4, 2.6, 4.3],
+      "shape": "gable",
+      "wall": "#d2b066",
+      "roof": "#857c70",
+      "base": 40.1,
+      "parts": { "plinth": 0.3, "chimneys": [[-3.2, 0, "white"]] },
+      "walls": { "g1": [["F", 0.5, 1.1, 1, 1]], "l1": [["D", 0.4, 0.1], ["F", 0.7, 1.1, 1, 1]] }
+    },
+    {
+      "box": [115.4, -3788.3, -0.52, 5.4, 4.8, 2.2, 3.9],
+      "shape": "gable",
+      "wall": "#7a5a44",
+      "roof": "#6f4a3c",
+      "isOutbuilding": true,
+      "walls": { "g1": [["X", 0.5, 2.5, 1, 0.7, "#6a4c3a"]], "l1": [["D", 0.5, 0.05]] },
+      "base": 40.3
+    },
+    {
+      "box": [105.6, -3789.8, -0.52, 11.4, 4.4, 2.3, 3.3],
+      "shape": "gable",
+      "wall": "#6a282c",
+      "roof": "#5f4743",
+      "isOutbuilding": true,
+      "walls": { "l-1": [["L", 0.3, 0.05], ["D", 0.7, 0.05]], "g1": [["k", 0.5, 1.2, 0.7, 0.6]] }
+    },
+    {
+      "box": [99.6, -3781.6, -0.52, 4.8, 3.2, 2.2, 3.4],
+      "shape": "gable",
+      "wall": "#d3bd86",
+      "roof": "#6f6b66",
+      "isOutbuilding": true,
+      "walls": { "g1": [["D", 0.5, 0.05]] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 116.5, -3777, 4],
+      ["fruit", 112, -3774.5, 3.8],
+      ["fruit", 107, -3776, 3.8],
+      ["broadleaf", 119.5, -3783, 5],
+      ["broadleaf", 106.5, -3794.5, 4.5],
+      ["fruit", 122, -3778.5, 3.5]
+    ],
+    "fences": [[[[97.5, -3777], [102.5, -3771.5], [107.5, -3766.8], [112.5, -3764.8]], "grey", 0.9]]
+  }
+}

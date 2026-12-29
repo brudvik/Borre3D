@@ -1,10 +1,12 @@
 {
   "id": "AASGAARDSTRAND-078",
-  "title": "Transformatorkiosken ved Toldergata",
-  "facts": ["Smalt, hvitt tårn der strømledningene kom sammen, trolig transformatorkiosk"],
+  "title": "Transformatorkiosken i Toldergata",
+  "facts": [
+    "Liten, hvit bygning med nesten flatt tak og små vinduer høyt oppe. Strømledningene kom hit på stolper, så det var trolig en transformatorkiosk"
+  ],
   "sources": [
-    "Fargefoto fra fly av Widerøe 19. juli 1960 (002694)",
-    "Fargefoto fra fly av Widerøe 20. juli 1963 (115603)",
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002694, H-007, 002668)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115596, 115603, 115472)",
     "Loddrett flyfoto 1960 (norgeibilder.no)"
   ],
   "missing": ["Bekreftelse på bruken", "Dører og luker er antatt"],
@@ -12,13 +14,23 @@
   "colours": "Hvit",
   "buildings": [
     {
-      "box": [97.2, -3764.4, -0.6, 3, 2.6, 4.6, 5.1],
-      "shape": "gable",
+      "box": [96.4, -3766.4, 0.82, 4.7, 3.4, 3.2, 3.6],
+      "shape": "lean",
       "wall": "#e6e4dc",
-      "roof": "#929189",
+      "roof": "#c9c8c1",
       "isOutbuilding": true,
       "parts": { "plinth": 0.2 },
-      "walls": { "l1": [["k", 0.5, 3.4, 0.5, 0.5], ["D", 0.5, 0.1]], "g1": [["k", 0.5, 3.4, 0.4, 0.5]] }
+      "walls": {
+        "l1": [["k", 0.27, 1.9, 0.5, 0.6], ["k", 0.74, 1.9, 0.5, 0.6]],
+        "g1": [["k", 0.5, 1.5, 0.5, 0.6]],
+        "g-1": [["X", 0.5, 0.1, 1, 2, "#8f9a9c"]]
+      }
     }
-  ]
+  ],
+  "garden": {
+    "poles": [[99.6, -3761.6, 9], [97.2, -3760.6, 9]],
+    "benches": [[102, -3760.2, 0.6, 1.6, "white", 39.1]],
+    "gone": [[88.7, -3766.3]],
+    "trees": [["broadleaf", 88.5, -3768.5, 8]]
+  }
 }
