@@ -1,0 +1,51 @@
+{
+  "id": "AASGAARDSTRAND-139",
+  "title": "Hvitt hus øverst i Damgata",
+  "facts": ["Lite hvitt hus og rødt uthus helt i kanten av de store åkrene mot vest"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002674)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115596, 115597)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Hvitt med rødbrunt tegltak. Rødt uthus",
+  "address": "Damgata 8",
+  "property": "2/475",
+  "buildings": [
+    {
+      "box": [-14.2, -3498.6, 1.54, 10.6, 7, 2.9, 5.7],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#8a5d50",
+      "isOld": true,
+      "parts": { "plinth": 0.4, "chimneys": [[1.5, 0, "brick"]] },
+      "walls": {
+        "g-1": [["T", 0.38, 1, 1, 1.4], ["T", 0.62, 1, 1, 1.4], ["T", 0.5, 3.6, 0.8, 1]],
+        "l1": [["T", 0.2, 1, 1, 1.3], ["T", 0.8, 1, 1, 1.3], ["D", 0.5, 0.2]],
+        "l-1": [["T", 0.2, 1, 1, 1.3], ["T", 0.5, 1, 1, 1.3], ["T", 0.8, 1, 1, 1.3]],
+        "g1": [["T", 0.5, 1, 1, 1.3]]
+      }
+    },
+    {
+      "box": [-13.6, -3489.2, 1.54, 5, 4.4, 2.4, 4.6],
+      "shape": "gable",
+      "wall": "#8a2f33",
+      "roof": "#8a5d50",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "l1": [["D", 0.5, 0.05]] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", -24, -3498, 9],
+      ["broadleaf", -22, -3506, 8],
+      ["broadleaf", -10.6, -3506.5, 6],
+      ["broadleaf", -24, -3488, 7],
+      ["broadleaf", -20, -3480, 6]
+    ]
+  }
+}
