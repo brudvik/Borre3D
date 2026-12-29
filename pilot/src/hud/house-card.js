@@ -11,7 +11,8 @@ import { isFree } from '../visitor/collision.js';
 import { setFlying } from '../visitor/flight.js';
 import { markPlaceButton } from '../visitor/place-buttons.js';
 import { bringBus, onBusMoved } from '../bus/moving-bus.js';
-import { bringFerry, onFerryMoved } from '../ferry/ferry.js';
+import { bringFerry } from '../ferry/ferry.js';
+import { onFerryMoved } from '../ferry/ferry-record.js';
 import { bringTrain, onTrainMoved } from '../railway/moving-train.js';
 import { showPhoto } from '../visitor/view.js';
 

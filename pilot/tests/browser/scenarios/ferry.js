@@ -77,4 +77,11 @@ export default async function ({ pilot, wait, check }) {
   );
   await holdUntil('w', () => state.y > 4722, 9);
   check('and into the town', state.y > 4720 && Math.abs(state.eyeHeight - 3.65) < 0.6, where());
+
+  // she lies in Moss now, and is brought to Horten for those who look her up
+  pilot.goToHouse(pilot.houses.find(({ name }) => name == 'ferga'));
+  await wait(300);
+  const { position } = ship.group;
+  const distance = Math.hypot(position.x - state.x, -position.z - state.y);
+  check('one who looks up the ferry stands beside her in Horten', distance < 90 && state.x < 3000, where());
 }

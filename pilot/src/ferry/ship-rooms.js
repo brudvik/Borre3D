@@ -5,7 +5,7 @@
  */
 import { signTexture } from '../core/building-parts.js';
 import { indoorPaint, indoorPicture, lampGlobe } from '../core/indoor-light.js';
-import { COUNTER, DECKS, HULL_HALF, SHIP_ROOMS, TABLES, TABLE_GROUP } from './ship-plan.js';
+import { COUNTER, DECKS, HULL_HALF, SHIP_ROOMS, TABLES, TABLE_GROUP, windowWallParts } from './ship-plan.js';
 
 /** The lamps of the ferry. */
 export const SHIP_LAMPS = 'ferga';
@@ -97,6 +97,33 @@ function addCounter(build) {
 }
 
 /**
+ * Panels on the inside of the outer walls and the bulkheads, around the windows and the doors.
+ *
+ * @param {Object} build - from createBuilder
+ * @param {THREE.Material} panel - paint
+ */
+function lineSaloons(build, panel) {
+  const [low, high] = [DECKS.passengers, DECKS.upper - 0.3];
+  const beam = HULL_HALF.beam - 0.06;
+  for (const [from, to] of [SHIP_ROOMS.aft, SHIP_ROOMS.fore]) {
+    for (const side of [-1, 1])
+      for (const part of windowWallParts(from, to, high - low))
+        build.box(part.long, part.high, 0.012, panel, part.middle, low + part.low, side * (beam - 0.054));
+    for (const [X, inwards] of [
+      [from, 1],
+      [to, -1],
+    ]) {
+      const half = Math.abs(X) > 10 ? 0.75 : 0.95;
+      const right = X == SHIP_ROOMS.aft[1] ? 4.6 : beam;
+      const place = X + inwards * 0.054;
+      build.box(0.012, high - low, beam - half, panel, place, low, -(beam + half) / 2);
+      build.box(0.012, high - low, right - half, panel, place, low, (right + half) / 2);
+      build.box(0.012, high - low - 2.15, 2 * half, panel, place, low + 2.15, 0);
+    }
+  }
+}
+
+/**
  * Builds what is inside the saloons.
  *
  * @param {Object} build - from createBuilder
@@ -110,6 +137,7 @@ export function furnishSaloons(build) {
   for (const X of TABLES.left) addTableGroup(build, X, -1);
   for (const X of TABLES.right) addTableGroup(build, X, 1);
   addCounter(build);
+  lineSaloons(build, panel);
   for (const [from, to] of [SHIP_ROOMS.aft, SHIP_ROOMS.fore]) {
     const [middle, long] = [(from + to) / 2, to - from - 0.1];
     build.box(long, 0.015, 9, lino, middle, Y + 0.005, -1.95 + (from > 0 ? 1.95 : 0));

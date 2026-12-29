@@ -8,9 +8,10 @@ import { switchLamps } from '../core/indoor-light.js';
 import { norwegianTime } from '../core/norwegian-time.js';
 import { reducedMotion } from '../core/stage.js';
 import { state } from '../core/state.js';
-import { HOUSES, movingObstacles } from '../visitor/collision.js';
+import { movingObstacles } from '../visitor/collision.js';
 import { BERTHS, SEA_LEVEL, besideBerth } from './berths.js';
 import { beforeDeparture, metresDriven, sinceUnloading, vehiclesOn } from './cargo.js';
+import { recordFerry } from './ferry-record.js';
 import { sailingPlace } from './ferry-route.js';
 import { nextDeparture, shipAt } from './ferry-timetable.js';
 import { VEHICLE_SIZE } from './lorry-model.js';
@@ -54,21 +55,6 @@ let shown = [];
 /** Seconds a car has waited for the visitor. */
 let waitedForVisitor = 0;
 
-/** Bastø I in the register of houses. */
-const ferryRecord = HOUSES.find((house) => house.name == 'ferga');
-
-/** Called when Bastø I has moved. */
-let tellFerryMoved = () => {};
-
-/**
- * Sets who wants to know that Bastø I has moved.
- *
- * @param {function(Object): void} listener - gets the ferry from the register
- */
-export function onFerryMoved(listener) {
-  tellFerryMoved = listener;
-}
-
 /**
  * Builds the ships and the vehicles, and starts the clock.
  */
@@ -86,6 +72,10 @@ export function startFerry() {
 export function bringFerry() {
   ferry.clock = nextDeparture(0, ferry.clock, 0).at - BEFORE_DEPARTURE;
   ferry.rate = 1;
+  if (!ferry.ships.length) return;
+  // the visitor is about to be placed beside her, so she must be there already
+  placeShip(ferry.ships[0], shipAt(0, ferry.clock));
+  recordFerry(ferry.ships[0].group);
 }
 
 /**
@@ -288,8 +278,5 @@ export function updateFerry(dt) {
     if (!vehicle) obstacle[0] = 1e7;
     else obstacle.splice(0, 5, vehicle.x, vehicle.y, vehicle.angle, vehicle.half + 0.1, vehicle.side + 0.1);
   });
-  if (!ferryRecord) return;
-  const { position, rotation } = ferry.ships[0].group;
-  ferryRecord.boxes[0] = [position.x, -position.z, rotation.y, 64.2, 13.3, SEA_LEVEL, 11.4];
-  tellFerryMoved(ferryRecord);
+  recordFerry(ferry.ships[0].group);
 }

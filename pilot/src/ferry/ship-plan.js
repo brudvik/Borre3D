@@ -15,6 +15,33 @@ export const HULL_HALF = { length: 32.1, beam: 6.65 };
 /** The top of the hull at both ends, where people stand behind it. */
 export const BULWARK = 9.25;
 
+/** Heights of the windows of the saloons above the passenger deck. */
+export const SALOON_PANE = { low: 0.95, high: 1.95 };
+
+/**
+ * The parts of a wall with a row of windows: below them, above them and between them.
+ *
+ * @param {number} from - start along the ship
+ * @param {number} to - end along the ship
+ * @param {number} high - height of the wall
+ * @returns {Array<{long: number, high: number, middle: number, low: number}>} low is above the passenger deck
+ */
+export function windowWallParts(from, to, high) {
+  const [long, middle] = [to - from, (from + to) / 2];
+  const pane = SALOON_PANE.high - SALOON_PANE.low;
+  const count = Math.round(long / 1.55);
+  const parts = [
+    { long, high: SALOON_PANE.low, middle, low: 0 },
+    { long, high: high - SALOON_PANE.high, middle, low: SALOON_PANE.high },
+  ];
+  for (let i = 0; i <= count; i++) {
+    const inwards = i == 0 ? 0.16 : i == count ? -0.16 : 0;
+    const place = from + (i * long) / count + inwards;
+    parts.push({ long: inwards ? 0.32 : 0.62, high: pane, middle: place, low: SALOON_PANE.low });
+  }
+  return parts;
+}
+
 /** Half the width of the openings in both ends, and their height above the car deck. */
 export const PORT = { half: 2.75, high: 4.9 };
 
@@ -50,7 +77,7 @@ export const COUNTER = { from: -11.4, to: -5.6, front: 3, back: 4.5 };
 export const FUNNELS = { places: [0.4, -7.9], half: [1.75, 1.15] };
 
 /** Middle and half the length and width of the lifeboats. */
-export const LIFEBOATS = { along: 23.6, across: 5, half: [3.2, 0.95] };
+export const LIFEBOATS = { along: 23.9, across: 5, half: [3.2, 0.95] };
 
 /**
  * The two ships that sailed. `scale` is the size of the ship along and across, compared with Bastø I.

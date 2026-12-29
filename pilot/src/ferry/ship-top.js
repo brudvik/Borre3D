@@ -5,7 +5,16 @@ import { paint } from '../core/materials.js';
 import { addPipeRailing } from './ramp.js';
 import { addEndThings, addFunnels, addLifeboats, addMasts } from './ship-rigging.js';
 import { HULL_PAINT, addShipStair } from './ship-hull.js';
-import { BRIDGE, BULWARK, DECKS, HULL_HALF, SHIP_ROOMS, STAIRS } from './ship-plan.js';
+import {
+  BRIDGE,
+  BULWARK,
+  DECKS,
+  HULL_HALF,
+  SALOON_PANE,
+  SHIP_ROOMS,
+  STAIRS,
+  windowWallParts,
+} from './ship-plan.js';
 
 /** Planks of the open decks. */
 const DECK_PLANKS = paint('#a08a68', { kind: 1 });
@@ -22,9 +31,6 @@ const SHIP_GLASS = paint('#8fa5ab', {
   envMapIntensity: 1,
 });
 
-/** Heights of the windows of the saloons above the passenger deck. */
-const SALOON_PANE = { low: 0.95, high: 1.95 };
-
 /**
  * A wall with a row of windows that one can look through.
  *
@@ -35,27 +41,11 @@ const SALOON_PANE = { low: 0.95, high: 1.95 };
  * @param {THREE.Material} material - paint
  */
 function addWindowWall(build, from, to, Z, material) {
-  const [low, high] = [DECKS.passengers, DECKS.upper];
-  const long = to - from;
-  const count = Math.round(long / 1.55);
-  const step = long / count;
-  build.box(long, SALOON_PANE.low, 0.1, material, (from + to) / 2, low, Z);
-  build.box(long, high - low - SALOON_PANE.high, 0.1, material, (from + to) / 2, low + SALOON_PANE.high, Z);
-  build.box(
-    long,
-    SALOON_PANE.high - SALOON_PANE.low,
-    0.02,
-    SHIP_GLASS,
-    (from + to) / 2,
-    low + SALOON_PANE.low,
-    Z,
-  );
-  for (let i = 0; i <= count; i++) {
-    const isEnd = i == 0 || i == count;
-    const wide = isEnd ? 0.32 : 0.62;
-    const X = from + i * step + (i == 0 ? 0.16 : i == count ? -0.16 : 0);
-    build.box(wide, SALOON_PANE.high - SALOON_PANE.low, 0.1, material, X, low + SALOON_PANE.low, Z);
-  }
+  const low = DECKS.passengers;
+  for (const part of windowWallParts(from, to, DECKS.upper - low))
+    build.box(part.long, part.high, 0.1, material, part.middle, low + part.low, Z);
+  const pane = SALOON_PANE.high - SALOON_PANE.low;
+  build.box(to - from, pane, 0.02, SHIP_GLASS, (from + to) / 2, low + SALOON_PANE.low, Z);
 }
 
 /**
