@@ -1,0 +1,43 @@
+{
+  "id": "AASGAARDSTRAND-202",
+  "title": "Lysegult nytt hus med takopplett",
+  "facts": ["Nybygd lysegult hus i 1960, med jordhauger og plankestabler rundt"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002669, 002658)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Lysegult med lyst tak",
+  "address": "Bakkeåsveien 4",
+  "property": "119/87",
+  "buildings": [
+    {
+      "box": [207.2, -3960, 1.55, 9.4, 8.4, 3.4, 6.9],
+      "shape": "gable",
+      "wall": "#ece3b4",
+      "roof": "#d5d1c4",
+      "parts": {
+        "plinth": 0.6,
+        "plinthColour": "#dcd8cc",
+        "chimneys": [[0.4, -0.3, "white"]],
+        "raised": [{"from": -3.6, "to": -0.2, "eave": 5.7}]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.26, 4, 1.3, 1.2],
+          ["F", 0.26, 1.1, 1.8, 1.3],
+          ["F", 0.72, 1.1, 1.6, 1.3],
+          ["K", 0.28, -0.4, 0.6, 0.3],
+          ["K", 0.72, -0.4, 0.6, 0.3]
+        ],
+        "g1": [["F", 0.4, 1.1, 1.1, 1.1]],
+        "g-1": [["F", 0.3, 1.1, 1.1, 1.1], ["F", 0.7, 1.1, 1.1, 1.1], ["F", 0.5, 4.1, 1.1, 1.1]],
+        "l-1": [["D", 0.5, 0.2], ["F", 0.2, 1.1, 1.1, 1.1], ["F", 0.8, 1.1, 1.1, 1.1]]
+      }
+    }
+  ],
+  "garden": { "hedges": [[[[222, -3944], [221.6, -3966], [220.8, -3984]], 1.8, 1]] },
+  "replaces": [[204.8, -3951.4]]
+}
