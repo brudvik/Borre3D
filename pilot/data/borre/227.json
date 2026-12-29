@@ -1,0 +1,97 @@
+{
+  "id": "BORRE-227",
+  "title": "Lyst hus mellom veien og sjøen",
+  "facts": ["Bolighus med lyst tak og en lav fløy med uthus mot veien", "Tomta gikk helt ned til stranda"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Kart fra 1954 og 1964"
+  ],
+  "missing": ["Farge og vinduer", "Hvem som bodde her", "Hva den runde tingen i hagen var"],
+  "basis": "photo",
+  "address": "Steinbrygga 46",
+  "property": "15/19",
+  "buildings": [
+    {
+      "box": [345.7, -674.6, 1.324, 11, 8.6, 3.4, 6.4],
+      "shape": "gable",
+      "wall": "#e6e3d8",
+      "roof": "#9b8f84",
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[1.2, -0.4, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -1.2,
+            "to": 2.2,
+            "out": 1.4,
+            "high": 1.1,
+            "roof": "deck",
+            "parapet": "#e6e3d8"
+          }
+        ]
+      },
+      "walls": {
+        "g1": [
+          ["T", 0.28, 1.2, 1.0, 1.2],
+          ["T", 0.72, 1.2, 1.0, 1.2],
+          ["T", 0.5, 3.8, 1.0, 1.2]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.2, 1.0, 1.2],
+          ["T", 0.72, 1.2, 1.0, 1.2],
+          ["T", 0.5, 3.8, 1.0, 1.2]
+        ],
+        "l1": [
+          ["T", 0.12, 1.2, 1.0, 1.2],
+          ["G", 0.35, 1.2, 2, 1.3],
+          ["L", 0.57, 0.6, 1.3, 2],
+          ["T", 0.85, 1.2, 1.0, 1.2]
+        ],
+        "l-1": [
+          ["D", 0.35, 0.4],
+          ["T", 0.15, 1.2, 1.0, 1.2],
+          ["T", 0.6, 1.2, 1.0, 1.2],
+          ["T", 0.85, 1.2, 1.0, 1.2]
+        ]
+      }
+    },
+    {
+      "box": [339.6, -666.3, -0.28, 6.6, 3.8, 2.4, 3.6],
+      "shape": "gable",
+      "wall": "#e6e3d8",
+      "roof": "#a39f95",
+      "isOutbuilding": true,
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.05, 2.3, 2],
+          ["F", 0.75, 1.1, 0.8, 0.7]
+        ]
+      }
+    },
+    {
+      "box": [336.3, -670.2, 1.29, 4.2, 3, 2.2, 2.6],
+      "shape": "flat",
+      "wall": "#e6e3d8",
+      "roof": "#a39f95",
+      "isOutbuilding": true
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 334, -683, 3.6],
+      ["fruit", 341.5, -688, 3.8],
+      ["fruit", 349, -689, 3.6],
+      ["fruit", 337, -690.5, 3.4],
+      ["fruit", 357, -685, 3],
+      ["broadleaf", 346, -635.5, 7],
+      ["broadleaf", 353.5, -642.5, 9.5],
+      ["birch", 357, -641.5, 8],
+      ["broadleaf", 362.8, -648.5, 8.5],
+      ["broadleaf", 366.5, -649.5, 6],
+      ["broadleaf", 374.5, -654, 7.5],
+      ["birch", 380, -659.5, 5.5]
+    ]
+  },
+  "replaces": [[339, -707]]
+}
