@@ -9,6 +9,7 @@ import { addDormer } from './dormers.js';
 import { assumedFeatures } from './assumed-features.js';
 import { cutProfile } from './half-hips.js';
 import { FACADES, OLD_HOUSE, OUTBUILDING, ROOF_COLOURS, WALL_COLOURS, sharedTile } from './house-types.js';
+import { addLeanRoof } from './lean-roof.js';
 import { addGabledRoof, addHippedRoof } from './roofs.js';
 import { addStreetFront } from './street-front.js';
 import { addFeature } from './wall-features.js';
@@ -42,6 +43,7 @@ function describe(record, parts, drawn) {
     isOld = record.isOld ?? OLD_HOUSE.test(name),
     hash = [...name].reduce((a, c) => (a * 31 + c.charCodeAt(0)) | 0, 7) >>> 0,
     halfWidth = width / 2,
+    isLean = record.shape == 'lean',
     clad =
       parts.boarded ??
       (/^(red|darkRed|ochre|brown|untreated)$/.test(record.wall) ||
@@ -60,11 +62,12 @@ function describe(record, parts, drawn) {
     halfWidth,
     eaves,
     ridge,
-    slope: (ridge - eaves) / halfWidth,
+    slope: (ridge - eaves) / (isLean ? width : halfWidth),
     overhang: isOutbuilding ? 0.35 : 0.5,
     deep: parts.deep ?? 1.4,
     plinth: parts.plinth ?? (isOutbuilding ? 0.08 : isOld ? 0.25 : 0.38),
     isHipped: record.shape == 'hip',
+    isLean, // one slope, highest at the wall l1
     halfHip: parts.halfHip,
     isOutbuilding,
     // nobody has curtains and potted plants in a barn
@@ -74,11 +77,7 @@ function describe(record, parts, drawn) {
     photoSide: -record.photoSide,
     gableSide: record.photoGable,
     // cross section of the gable: [distance from the middle, height]
-    profile: [
-      [halfWidth, eaves],
-      [0, ridge],
-      [-halfWidth, eaves],
-    ],
+    profile: [[halfWidth, isLean ? ridge : eaves], ...(isLean ? [] : [[0, ridge]]), [-halfWidth, eaves]],
     wallMat: paint(parts.wallColour ?? palette[hash % palette.length], {
       kind: parts.wallKind ?? (clad ? 1 : 2),
       side: 2,
@@ -101,15 +100,16 @@ function describe(record, parts, drawn) {
  * @param {Object} house - measurements and materials of the house
  * @param {string} [gableColour] - colour of the gable in the photo, when it is not like the other walls
  */
-function buildHouseWalls({ build, length, width, eaves, ridge, isHipped, ...house }, gableColour) {
-  const { halfWidth, profile, wallMat, plinthMat, plinth, isOutbuilding, trim, gableSide } = house;
+function buildHouseWalls(house, gableColour) {
+  const { build, length, width, isHipped, halfWidth, profile, wallMat, plinthMat, plinth } = house,
+    { isOutbuilding, trim, gableSide } = house;
   for (const s of [-1, 1])
     build.face(
       wallMat,
       [-length / 2, 0, s * halfWidth],
       [length / 2, 0, s * halfWidth],
-      [length / 2, eaves, s * halfWidth],
-      [-length / 2, eaves, s * halfWidth],
+      [length / 2, heightAt(house, s * halfWidth), s * halfWidth],
+      [-length / 2, heightAt(house, s * halfWidth), s * halfWidth],
     );
   const top = isHipped
     ? [profile[0], profile[2]]
@@ -140,10 +140,18 @@ function addTrim(house) {
   if ((!isOutbuilding && (isOld || hash % 2)) || /laave|n_g_/.test(name))
     for (const e of [-1, 1])
       for (const f of [-1, 1]) {
-        build.box(0.16, eaves - plinth, 0.05, trim, e * (length / 2 - 0.05), plinth, f * (halfWidth + 0.02));
+        build.box(
+          0.16,
+          heightAt(house, f * halfWidth) - plinth,
+          0.05,
+          trim,
+          e * (length / 2 - 0.05),
+          plinth,
+          f * (halfWidth + 0.02),
+        );
         build.box(
           0.05,
-          isHipped ? eaves - plinth : heightAt(house, halfWidth - 0.1) - plinth,
+          isHipped ? eaves - plinth : heightAt(house, f * (halfWidth - 0.1)) - plinth,
           0.16,
           trim,
           e * (length / 2 + 0.02),
@@ -157,7 +165,14 @@ function addTrim(house) {
       build.box(0.05, 0.16, width, trim, e * (length / 2 + 0.02), 3.05, 0);
     }
   }
-  if (isOld && !isHipped && !house.halfHip && ridge - eaves > 2.3 && !/stor|langhus|hjorne|graatt/.test(name))
+  if (
+    isOld &&
+    !isHipped &&
+    !house.isLean &&
+    !house.halfHip &&
+    ridge - eaves > 2.3 &&
+    !/stor|langhus|hjorne|graatt/.test(name)
+  )
     for (const e of [-1, 1]) {
       const X = e * (length / 2 + overhang - 0.04),
         Y = ridge - 1;
@@ -202,6 +217,7 @@ export function buildHouse(record, parts = PARTS[record.name] || {}, drawn = FAC
     openings = (side) => openingsInEaves(house, { ...parts, wings }, side);
   buildHouseWalls(house, parts.gableColour);
   if (isHipped) addHippedRoof(house);
+  else if (house.isLean) addLeanRoof(house);
   else addGabledRoof(house, openings);
   addTrim(house);
   for (const wing of wings) addWing(house, wing);

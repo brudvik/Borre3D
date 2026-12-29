@@ -76,7 +76,7 @@ test('every building in the files has sensible measures', () => {
       assert.ok(box.length === 7 && box.every(Number.isFinite), file);
       assert.ok(x > west && x < east && y > south && y < north, `${file} lies outside the area`);
       assert.ok(Math.abs(angle) <= 7 && length > 1 && width > 1 && eaves > 0.5 && ridge >= eaves, file);
-      assert.ok(ridge < 20 && ['gable', 'hip', 'flat'].includes(shape) && wall && roof, file);
+      assert.ok(ridge < 20 && ['gable', 'hip', 'flat', 'lean'].includes(shape) && wall && roof, file);
     }
   }
 });

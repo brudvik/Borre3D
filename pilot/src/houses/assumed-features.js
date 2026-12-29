@@ -12,7 +12,7 @@ import { WINDOW_SIZES, heightAt } from './wall-geometry.js';
  * @param {number} w - width in metres
  */
 function fits(house, across, Y, w) {
-  return heightAt(house, Math.abs(across) + w / 2 + 0.25) > Y + 0.1;
+  return heightAt(house, (house.isLean ? -1 : 1) * (Math.abs(across) + w / 2 + 0.25)) > Y + 0.1;
 }
 
 /**

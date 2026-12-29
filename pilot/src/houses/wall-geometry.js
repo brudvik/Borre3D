@@ -6,12 +6,13 @@
  * Height of the gable wall at a distance from its middle.
  *
  * @param {Object} house - measurements and materials of the house
- * @param {number} across - distance from the middle of the house in metres
+ * @param {number} across - distance from the middle of the house in metres; towards `l1` is positive
  */
 export function heightAt(house, across) {
   const { eaves, isHipped, profile } = house;
   const q = Math.abs(across);
   if (isHipped) return eaves;
+  if (house.isLean) return eaves + house.slope * (across + house.halfWidth);
   for (let i = 0; i < profile.length - 1; i++) {
     const [a, c] = [profile[i], profile[i + 1]];
     if (q <= a[0] && q >= c[0]) return a[1] + ((c[1] - a[1]) * (a[0] - q)) / (a[0] - c[0]);
