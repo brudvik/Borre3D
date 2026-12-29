@@ -5,7 +5,8 @@
  * Hortens Arbeiderblad of 2 January 1931 gives the size, the logs, the turf and the fireplace. Place, direction and
  * height are from today's map and laser heights, without the wing from 1978. The west gable, the foundation and the
  * chimney follow a photo in Gjengangeren of 10 January 1995. Until 1978 the logs had no boards outside them, as
- * Tønsbergs Blad wrote on 23 March 1979. The door and the windows in the other walls are assumed.
+ * Tønsbergs Blad wrote on 23 March 1979. The way in was in front, towards the street, as remembered in Borre. The door
+ * stands where the photo has a small window from 1978. The windows in the other walls are assumed.
  */
 import { createBuilder } from '../core/builder.js';
 import { gables, wallBox } from '../core/building-parts.js';
@@ -126,7 +127,7 @@ function layLodgeRoof(build, floor) {
 }
 
 /**
- * The windows with small panes, and the door in the south with two steps of stone.
+ * The windows with small panes, and the door towards the street with its steps of stone.
  *
  * @param {Object} build - builder of the house
  */
@@ -134,16 +135,23 @@ function openLodgeWalls(build) {
   const { X, Z } = LODGE_SIZE;
   const [long, gable] = [Z + LOG.radius, X + LOG.radius];
   const panes = (columns, crossBars) => ({ columns, crossBars });
-  // the west gable, as in the photo
+  // the west gable, as in the photo, but with the door
   build.window('g', -2.05, 0.9, 1.95, 0.9, -gable, panes(4, 3));
-  build.window('g', 0.75, 1.25, 1.88, 1.05, -gable, panes(4, 1));
   build.window('g', 0, 2.95, 3.6, 0.55, -gable, panes(3, 2));
   for (const z of [-1.5, 1.5]) build.window('g', z, 0.9, 1.95, 0.9, gable, panes(4, 3));
   for (const x of [-3.2, 0.2, 3.2]) build.window('l', x, 0.9, 1.95, 0.9, -long, panes(4, 3));
-  for (const x of [0, 3]) build.window('l', x, 0.9, 1.95, 0.9, long, panes(4, 3));
-  addFarmDoor(build, 'l', -3, long, [0.95, 1.95], FARM_PLANKS);
-  for (const step of [0, 1])
-    build.box(1.7 + step * 0.3, 0.9, 0.42, FIELD_STONES[0], -3, -1.02 - step * 0.2, long + 0.2 + step * 0.4);
+  for (const x of [-3.2, 0, 3.2]) build.window('l', x, 0.9, 1.95, 0.9, long, panes(4, 3));
+  addFarmDoor(build, 'g', 0.75, -gable, [0.95, 1.95], FARM_PLANKS);
+  for (const step of [0, 1, 2, 3])
+    build.box(
+      0.42,
+      0.9,
+      1.7 + step * 0.2,
+      FIELD_STONES[0],
+      -gable - 0.2 - step * 0.36,
+      -0.98 - step * 0.19,
+      0.75,
+    );
 }
 
 /** Builds Templarheimen on the highest corner of the ground, with its floor a little above it. */

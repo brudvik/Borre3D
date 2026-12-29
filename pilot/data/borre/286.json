@@ -2,7 +2,7 @@
   "id": "BORRE-286",
   "title": "Templarheimen, losjehuset til «Borgen»",
   "facts": [
-    "Laftet tømmerhus på 6 × 10 meter med torvtak, åpen peis, solide benker og høysetestoler. Losje «Borgen» innviet det 30. desember 1930. Ingvar Dilland tegnet huset, og byggmester A. Varpe fra Nøtterøy satte det opp",
+    "Laftet tømmerhus på 6 × 10 meter med torvtak, åpen peis, solide benker og høysetestoler. Losje «Borgen» innviet det 30. desember 1930. Ingvar Dilland tegnet huset, og byggmester A. Varpe fra Nøtterøy satte det opp. Inngangen var foran, ut mot gata",
     "Ludvig Amundsen på Kirkebakken var drivkraften bak huset. Losjen hadde bare fem–seks medlemmer da de begynte",
     "Huset ble brukt av flere lag. I mars 1961 feiret Borre Bondekvinnelag 30 år her, med nyutsprunget bjørkeløv i salen og bål på peisen",
     "Huset fikk vann fra egen brønn, som gikk tom under gravearbeidene i Ynglingeveien i 1966",
@@ -16,7 +16,7 @@
   ],
   "missing": [
     "Bilder av huset før ombyggingen i 1977–79",
-    "Hvor inngangen, brønnen og utedoen var",
+    "Hvor brønnen og utedoen var",
     "Når torvtaket ble byttet ut"
   ],
   "basis": "photo",
@@ -31,16 +31,16 @@
       "isOld": true,
       "drawn": true,
       "walls": {
-        "l1": [["D", 0.2, 0]]
+        "g-1": [["D", 0.62, 0]]
       }
     }
   ],
   "garden": {
     "trees": [
-      ["broadleaf", -491, -8, 14],
-      ["broadleaf", -492, -19.5, 13],
-      ["broadleaf", -481.5, -23.5, 13.5],
-      ["broadleaf", -487.5, -29, 11]
+      ["broadleaf", -487.6, -3.5, 14],
+      ["broadleaf", -486.8, -19.5, 13],
+      ["broadleaf", -480.5, -24, 13.5],
+      ["broadleaf", -485.8, -31, 11]
     ],
     "clear": [
       [
