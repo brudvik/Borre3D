@@ -1,0 +1,82 @@
+{
+  "id": "AASGAARDSTRAND-061",
+  "title": "Stor funkisvilla med orange markiser",
+  "facts": ["Stor hvit villa med mørkt valmtak, terrasse av stein og fire orange markiser mot fjorden"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002675, 002654)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115457, 115595)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggen mot vest", "Hvem som bodde her"],
+  "basis": "photo",
+  "colours": "Hvit, med blåsvart tak",
+  "address": "Grev Wedels gate 3",
+  "property": "114/2",
+  "buildings": [
+    {
+      "box": [184.6, -3665.6, 1.35, 16, 10.2, 5.7, 8.3],
+      "shape": "hip",
+      "wall": "white",
+      "roof": "#3b3946",
+      "base": 33.2,
+      "parts": { "plinth": 0.2, "chimneys": [[-3, 0, "white"], [3, 0, "white"]] },
+      "walls": {
+        "l1": [
+          ["F", 0.13, 3.75, 1.9, 1.1],
+          ["F", 0.37, 3.75, 1.9, 1.1],
+          ["F", 0.6, 3.75, 1.9, 1.1],
+          ["F", 0.83, 3.75, 1.9, 1.1],
+          ["X", 0.13, 4.75, 2.2, 0.75, "#e0713f"],
+          ["X", 0.37, 4.75, 2.2, 0.75, "#e0713f"],
+          ["X", 0.6, 4.75, 2.2, 0.75, "#e0713f"],
+          ["X", 0.83, 4.75, 2.2, 0.75, "#e0713f"],
+          ["R", 0.5, 3, 14.5, 0.7],
+          ["G", 0.18, 0.5, 3.5, 2],
+          ["G", 0.48, 0.5, 3.5, 2],
+          ["G", 0.75, 0.6, 3.2, 1.3]
+        ],
+        "l-1": [
+          ["T", 0.2, 1.2, 1.2, 1.2],
+          ["T", 0.5, 1.2, 1.2, 1.2],
+          ["T", 0.8, 1.2, 1.2, 1.2],
+          ["T", 0.2, 3.9, 1.2, 1.1],
+          ["T", 0.5, 3.9, 1.2, 1.1],
+          ["T", 0.8, 3.9, 1.2, 1.1],
+          ["D", 0.35, 0.3]
+        ],
+        "g1": [["T", 0.3, 3.9, 1.2, 1.1]],
+        "g-1": [
+          ["T", 0.3, 1.2, 1.2, 1.2],
+          ["T", 0.7, 1.2, 1.2, 1.2],
+          ["T", 0.3, 3.9, 1.2, 1.1],
+          ["T", 0.7, 3.9, 1.2, 1.1]
+        ]
+      }
+    },
+    {
+      "box": [183.6, -3652.6, -0.2, 11, 6.6, 3.1, 4.8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#3b3946",
+      "base": 33.4,
+      "parts": { "plinth": 0.3 },
+      "walls": { "g1": [["F", 0.4, 1.5, 1.9, 1]], "l1": [] }
+    }
+  ],
+  "garden": {
+    "hedges": [[[[183.6, -3692.4], [219.5, -3700.8]], 1.8, 1.6], [[[226, -3655.5], [220.6, -3700]], 2.2, 2]],
+    "flagpoles": [[205, -3680, 13]],
+    "fences": [[[[192.8, -3661], [192, -3676], [195, -3678.8]], "stone", 0.5]],
+    "trees": [
+      ["broadleaf", 207, -3659, 4],
+      ["broadleaf", 209, -3664.5, 4],
+      ["broadleaf", 202.5, -3665.5, 3.5],
+      ["broadleaf", 171, -3664, 13],
+      ["broadleaf", 170, -3679, 14],
+      ["broadleaf", 176, -3686, 12],
+      ["broadleaf", 198, -3686, 5],
+      ["fruit", 206, -3691, 4.5]
+    ]
+  }
+}
