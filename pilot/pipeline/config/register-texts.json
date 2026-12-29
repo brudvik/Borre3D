@@ -31,6 +31,20 @@
     "mapMissing": "Farge på vegger og vindusrammer",
     "photoMissing": "Hvordan sidene som ikke synes fra lufta, så ut",
     "colourSentence": "{wall} hus med {roof} tak",
+    "plot": {
+      "title": "Tomt",
+      "facts": [
+        "Her var det jorde da Widerøe fotograferte Borre 24. juni 1959. Huset kom senere, og sto her eller var under bygging 18. mai 1964."
+      ],
+      "sources": [
+        "Widerøes skråfoto nr. 128831 og 128833 fra 24. juni 1959",
+        "Flyfoto fra 1954 og 18. mai 1964, Norge i bilder"
+      ],
+      "missing": [
+        "Når huset ble bygd"
+      ],
+      "basis": "photo"
+    },
     "withoutColours": [
       "herredshuset",
       "kiosk",

@@ -14,7 +14,7 @@ export function bakeContactShadows() {
     q.fillStyle = '#fff';
     q.fillRect(0, 0, w, h);
     q.scale(2, 2);
-    for (const s of [...DATA.buildings, ...SCENE.specialBuildings]) {
+    for (const s of [...DATA.buildings, ...SCENE.specialBuildings].filter(({ shape }) => shape != 'plot')) {
       const [x, y, angle, length, width] = s.box;
       for (let i = 0; i < 8; i++) {
         q.save();

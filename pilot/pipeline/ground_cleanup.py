@@ -2,6 +2,7 @@
 import cv2
 import numpy as np
 
+from .files import read_config
 from .houses import convex_hull, load_houses, roof_outline
 from .raster import NEAR, blur, noise
 
@@ -48,8 +49,21 @@ def _add_small_objects(mask, image):
         mask[cv2.dilate(objects, np.ones((9, 9), np.uint8)) > 0] = 255
 
 
+def fill_building_sites(image, canvas):
+    """Turn the building sites of the 1964 photo back into the fields of the photos from June 1959."""
+    rng = np.random.default_rng(1959)
+    for outline in read_config("landscape")["builtAfter1959"]:
+        inside = canvas.polygon(outline)
+        darkest, lightest = np.percentile(image[inside > .5], (30, 60))
+        field = blur(np.clip(image, darkest, lightest).astype("f4"), 15 * canvas.scale)
+        weight = blur(inside.astype("f4"), 3 * canvas.scale)
+        image = image * (1 - weight) + (field + noise(rng, canvas.shape, 1.1, 6)) * weight
+    return image
+
+
 def remove_objects(image):
     """Fill everything that is not ground with the soft average of the ground around it, plus grain."""
+    image = fill_building_sites(image, NEAR)
     mask = _building_mask()
     _add_small_objects(mask, image)
     ground = mask == 0

@@ -8,12 +8,12 @@ import numpy as np
 
 from .area import SCALE, X_MAX, X_MIN, Y_MAX, Y_MIN
 from .camera import load_camera, project
-from .files import read_json, write_jpeg
+from .files import read_config, read_json, write_jpeg
 from .ground_cleanup import remove_objects
 from .houses import convex_hull, house_corners
 from .paths import INPUTS, WORK
 from .photos import inside_frame, load_photo, on_ground, ortho_1964, rectify
-from .raster import NEAR, blur
+from .raster import NEAR, blur, noise
 from .road_paint import paint_roads
 
 DEFAULT_GRASS = np.array([110, 122, 137], "f4")  # Lab
@@ -29,6 +29,7 @@ OPEN_NORTH = [(-340, 122), (-300, 122), (-220, 146), (-120, 160), (-86, 166), (-
 # Trees in those fields: x, y, radius.
 FIELD_TREES = [(-269, 176, 24), (-84, 184, 18)]
 MEMORIAL = (34, -72)
+WOOD_FLOOR = np.array([94, 122, 142], "f4")  # Lab, as in the woods that go on in the south
 
 
 def _masked_blur(image, mask, sigma):
@@ -122,6 +123,13 @@ def _grade(lab):
     return lab
 
 
+def _lay_wood_floor(lab):
+    """Needles and old leaves where the wood stood until the houses came."""
+    woods = blur(NEAR.draw_polygons(read_config("landscape")["woods1954"]).astype("f4") / 255, 8)[..., None]
+    spots = noise(np.random.default_rng(1954), NEAR.shape, 12, 160)[..., None] * np.array([1, .1, .1], "f4")
+    return lab * (1 - woods) + (WOOD_FLOOR + spots) * woods
+
+
 def run():
     """Write work/ground-near-clean.jpg. The ``landscape`` step blends its edges and writes the final file."""
     aerial = ortho_1964(X_MIN, Y_MIN, X_MAX, Y_MAX, SCALE).astype("f4")
@@ -131,6 +139,6 @@ def run():
     texture = _combine(remove_objects(aerial), colour, photo_lightness, photo_weight)
     open_ground = _open_ground(covered_by_first)
     texture = texture * (1 - open_ground) + _photo_without_memorial(photo) * open_ground
-    texture = paint_roads(_grade(texture).astype("f4"))
+    texture = paint_roads(_lay_wood_floor(_grade(texture)).astype("f4"))
     image = cv2.cvtColor(np.clip(texture, 0, 255).astype(np.uint8), cv2.COLOR_LAB2BGR)
     write_jpeg(WORK / "ground-near-clean.jpg", image, 86)

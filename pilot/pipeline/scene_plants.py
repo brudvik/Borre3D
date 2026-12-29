@@ -5,12 +5,13 @@ A plant is [kind, x, y, height].
 import cv2
 import numpy as np
 
-from .files import read_json
+from .files import read_config, read_json
 from .paths import INPUTS, WORK
 
 TREE_KINDS = ("birch", "spruce", "conifer", "lightBroadleaf")
 # The footpath from the crossroads to the church gate, which must be clear.
 CHURCH_PATH = [(24, -16), (38.2, -12.4), (44, -10.6), (64.5, -8.3)]
+WOOD_SPACING = 6.2  # metres between the trees in a wood
 EYDE_MAUSOLEUM = (163.4, -37.2)
 CHURCHYARD_MIDDLE = np.array([80, -8])
 
@@ -55,6 +56,22 @@ def _away_from(plants, point, distance):
     return [plant for plant in plants if np.hypot(plant[1] - point[0], plant[2] - point[1]) > distance]
 
 
+def _plant_woods():
+    """Trees in the woods of 1954 that were felled for houses, in uneven rows."""
+    rng = np.random.default_rng(1954)
+    trees = []
+    for outline in read_config("landscape")["woods1954"]:
+        corners = np.array(outline, "f4")
+        (west, south), (east, north) = corners.min(0), corners.max(0)
+        for y in np.arange(south, north, WOOD_SPACING):
+            for x in np.arange(west, east, WOOD_SPACING):
+                x1, y1 = np.array((x, y)) + rng.uniform(-2.2, 2.2, 2)
+                if cv2.pointPolygonTest(corners, (float(x1), float(y1)), True) > 1:
+                    kind = ("spruce", "spruce", "broadleaf", "birch")[int(rng.integers(4))]
+                    trees.append([kind, round(float(x1), 1), round(float(y1), 1), round(rng.uniform(10, 16), 1)])
+    return trees
+
+
 def collect_plants(config):
     """Return the trees and the bushes of the near area."""
     from_photos = read_json(INPUTS / "vegetation-1960.json")
@@ -78,6 +95,6 @@ def collect_plants(config):
 
     trees = _away_from(trees + config["vassbaannLindens"], EYDE_MAUSOLEUM, 7.5)
     bushes = _away_from(bushes, EYDE_MAUSOLEUM, 5.5)
-    trees += config["treesFrom1959"]
+    trees += config["treesFrom1959"] + _plant_woods()
     bushes += [["bush", x, y, round(radius * 1.05, 1)] for x, y, radius in config["memorialBushes"]]
     return trees, bushes

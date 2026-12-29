@@ -40,14 +40,15 @@ def house_entry(house, config):
     texts, name = config["generic"], house["name"]
     is_outbuilding = any(word in name for word in texts["outbuildingWords"])
     described = config["houses"].get(name)
-    text = described or _undescribed(house, texts, is_outbuilding)
+    is_plot = house["shape"] == "plot"  # a house on the map that was not built yet
+    text = described or (texts["plot"] if is_plot else _undescribed(house, texts, is_outbuilding))
     basis = text.get("basis", "drawn")
     box = [round(float(value), 2) for value in house["box"][:6]] + [round(float(house["box"][7]), 1)]
     entry = dict(name=name, outbuilding=is_outbuilding, title=text["title"], facts=text["facts"],
                  sources=text["sources"],
                  missing=text.get("missing") or _default_missing(texts, is_outbuilding, basis),
                  basis=basis, boxes=[box])
-    if name not in texts["withoutColours"]:
+    if name not in texts["withoutColours"] and not is_plot:
         names = texts["colourNames"]
         entry["colours"] = texts["colourSentence"].format(wall=names[house["wall"]].capitalize(),
                                                           roof=names[house["roof"]])

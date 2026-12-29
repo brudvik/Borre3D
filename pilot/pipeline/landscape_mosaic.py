@@ -6,6 +6,7 @@ import numpy as np
 
 from .aerial import METRES_PER_PIXEL
 from .files import read_config, read_image
+from .ground_cleanup import fill_building_sites
 from .paths import AERIAL_SCREENSHOTS
 from .raster import Canvas, blur
 
@@ -66,6 +67,7 @@ def build_mosaic():
         weights += weight
     valid = weights > .02
     image = np.where(valid, total / np.maximum(weights, .02), 100)
+    image = fill_building_sites(image, LANDSCAPE)
     return Mosaic(image, valid, np.clip((_distance_from_edge(valid) - 4) / 45, 0, 1))
 
 

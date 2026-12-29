@@ -181,7 +181,8 @@ function putMilkStand(x, y, angle) {
  */
 export function placeGardenThings() {
   const farms = [];
-  DATA.buildings.forEach(({ name, box }, number) => {
+  DATA.buildings.forEach(({ name, box, shape }, number) => {
+    if (shape == 'plot') return; // not built yet in 1960
     const [x, y, angle, length] = box;
     if (/laave/.test(name)) farms.push([x, y]);
     if (OUTBUILDING.test(name)) return;

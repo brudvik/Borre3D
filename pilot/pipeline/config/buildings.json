@@ -330,7 +330,7 @@
     },
     {
       "name": "n_f252",
-      "shape": "gable",
+      "shape": "plot",
       "wall": "darkRed",
       "roof": "darkGrey",
       "at": [-252, -118.5],
@@ -341,7 +341,7 @@
     },
     {
       "name": "n_f266",
-      "shape": "gable",
+      "shape": "plot",
       "wall": "yellow",
       "roof": "greyBrown",
       "at": [-266, -138.5],
@@ -352,7 +352,7 @@
     },
     {
       "name": "n_f269",
-      "shape": "gable",
+      "shape": "plot",
       "wall": "yellow",
       "roof": "red",
       "at": [-269, -164],
@@ -363,7 +363,7 @@
     },
     {
       "name": "n_a229",
-      "shape": "gable",
+      "shape": "plot",
       "wall": "white",
       "roof": "red",
       "at": [-229, -153],
@@ -374,7 +374,7 @@
     },
     {
       "name": "n_a211",
-      "shape": "gable",
+      "shape": "plot",
       "wall": "yellow",
       "roof": "grey",
       "at": [-211, -158],
@@ -385,7 +385,7 @@
     },
     {
       "name": "n_a202",
-      "shape": "gable",
+      "shape": "plot",
       "wall": "yellow",
       "roof": "lightGrey",
       "at": [-202, -166.5],
@@ -396,7 +396,7 @@
     },
     {
       "name": "n_a181",
-      "shape": "gable",
+      "shape": "plot",
       "wall": "white",
       "roof": "lightGrey",
       "at": [-181.5, -179.5],
@@ -508,7 +508,7 @@
     },
     {
       "name": "n_v296",
-      "shape": "gable",
+      "shape": "plot",
       "wall": "white",
       "roof": "grey",
       "at": [-296, -201],
@@ -519,7 +519,7 @@
     },
     {
       "name": "n_v316",
-      "shape": "gable",
+      "shape": "plot",
       "wall": "white",
       "roof": "lightGrey",
       "at": [-316, -231],
@@ -530,7 +530,7 @@
     },
     {
       "name": "n_v339",
-      "shape": "gable",
+      "shape": "plot",
       "wall": "yellow",
       "roof": "lightGrey",
       "at": [-339, -245],
@@ -541,7 +541,7 @@
     },
     {
       "name": "n_v343",
-      "shape": "gable",
+      "shape": "plot",
       "wall": "white",
       "roof": "grey",
       "at": [-343, -183],
@@ -552,7 +552,7 @@
     },
     {
       "name": "n_v367",
-      "shape": "gable",
+      "shape": "plot",
       "wall": "yellow",
       "roof": "lightGrey",
       "at": [-367, -179],
@@ -805,7 +805,7 @@
     },
     {
       "name": "n_fogd304",
-      "shape": "gable",
+      "shape": "plot",
       "wall": "white",
       "roof": "grey",
       "at": [-417, -343],
@@ -816,7 +816,7 @@
     },
     {
       "name": "n_fogd301",
-      "shape": "gable",
+      "shape": "plot",
       "wall": "white",
       "roof": "greyBrown",
       "at": [-368, -346],
@@ -827,7 +827,7 @@
     },
     {
       "name": "n_fogd302",
-      "shape": "gable",
+      "shape": "plot",
       "wall": "white",
       "roof": "lightGrey",
       "at": [-382, -365],
@@ -838,7 +838,7 @@
     },
     {
       "name": "n_fogd303",
-      "shape": "gable",
+      "shape": "plot",
       "wall": "white",
       "roof": "grey",
       "at": [-441, -427],
@@ -849,7 +849,7 @@
     },
     {
       "name": "n_fogd305",
-      "shape": "gable",
+      "shape": "plot",
       "wall": "white",
       "roof": "lightGrey",
       "at": [-434, -363],
@@ -860,7 +860,7 @@
     },
     {
       "name": "n_fogd402",
-      "shape": "gable",
+      "shape": "plot",
       "wall": "white",
       "roof": "lightGrey",
       "at": [-402, -326],
@@ -871,7 +871,7 @@
     },
     {
       "name": "n_fogd349",
-      "shape": "gable",
+      "shape": "plot",
       "wall": "white",
       "roof": "greyBrown",
       "at": [-350, -328],
@@ -882,7 +882,7 @@
     },
     {
       "name": "n_fogd425",
-      "shape": "gable",
+      "shape": "plot",
       "wall": "white",
       "roof": "greyBrown",
       "at": [-425, -407],

@@ -7,7 +7,7 @@ import numpy as np
 
 from .area import SCALE, X_MAX, X_MIN, Y_MAX, Y_MIN
 from .camera import load_camera, project
-from .files import write_json
+from .files import read_config, write_json
 from .houses import convex_hull, load_houses, roof_outline
 from .paths import WORK
 from .photos import inside_frame, on_ground, ortho_1964
@@ -46,6 +46,9 @@ def _blocked_area():
     cv2.polylines(blocked, [HALF.pixels(RAILWAY)], False, 1, 14)
     for west, south, east, north in NOT_VEGETATION:
         cv2.rectangle(blocked, HALF.pixel((west, north)), HALF.pixel((east, south)), 1, -1)
+    config = read_config("landscape")
+    for outline in config["builtAfter1959"] + config["woods1954"]:
+        blocked[HALF.polygon(outline) > .5] = 1  # gardens that were fields and woods in 1960
     points = on_ground(*HALF.grid())
     for photo in (1, 2):
         pixels, depth = project(load_camera(photo), points)
