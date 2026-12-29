@@ -1,0 +1,38 @@
+{
+  "id": "AASGAARDSTRAND-073",
+  "title": "Brunt hus med blå skodder",
+  "facts": ["Lite mørkbrunt hus med skodder i blått, omgitt av tette busker"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (H-007)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115475)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)"
+  ],
+  "missing": ["Langveggene er skjult av trær", "Om dette var hytte eller helårsbolig"],
+  "basis": "photo",
+  "colours": "Mørkbrunt med oransjerødt tegltak og blå skodder",
+  "address": "Kirkeveien 9",
+  "property": "119/24",
+  "buildings": [
+    {
+      "box": [182.4, -3823.9, 0, 8.8, 5.2, 2.6, 4.9],
+      "shape": "gable",
+      "wall": "#4b2f22",
+      "roof": "#b0705a",
+      "base": 23.6,
+      "parts": {
+        "plinth": 0.9,
+        "plinthColour": "#d8d4c8",
+        "boarded": true,
+        "trim": "#d8d4c8",
+        "chimneys": [[-1.5, 0, "brick"]]
+      },
+      "walls": {
+        "g1": [["Y", 0.5, 1.3, 1, 1.1, "#5f86b8"], ["k", 0.5, 3.4, 0.8, 0.8]],
+        "l1": [["Y", 0.25, 1.3, 1, 1.1, "#5f86b8"], ["D", 0.55, 0.8], ["Y", 0.82, 1.3, 1, 1.1, "#5f86b8"]],
+        "l-1": [["T", 0.3, 1.3, 0.9, 1], ["T", 0.7, 1.3, 0.9, 1]]
+      }
+    }
+  ],
+  "garden": { "trees": [["broadleaf", 190, -3819.5, 5], ["broadleaf", 176, -3819, 5], ["broadleaf", 191.5, -3828.5, 4]] },
+  "replaces": [[150.6, -3845.3], [144, -3820.1]]
+}
