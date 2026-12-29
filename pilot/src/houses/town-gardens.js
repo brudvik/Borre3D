@@ -1,6 +1,6 @@
 /**
  * @file The gardens of Åsgårdstrand, from the files of the houses: fences, walls, hedges, trees, flagpoles, football
- * goals and petrol pumps.
+ * goals, petrol pumps and parked cars.
  */
 import { createBuilder } from '../core/builder.js';
 import { foundationStone, whitePaint } from '../core/building-parts.js';
@@ -8,6 +8,7 @@ import { SCENE } from '../core/helpers.js';
 import { paint } from '../core/materials.js';
 import { obstacles, walkAlong } from '../core/meshes.js';
 import { groundHeight } from '../core/terrain.js';
+import { standCars } from '../outdoors/cars.js';
 import { buildHedges, createHedgeMaterial } from '../vegetation/hedges.js';
 import { buildBellFrame } from './belfries.js';
 import { buildGardenDetails } from './garden-details.js';
@@ -143,6 +144,7 @@ export function buildTownGardens() {
     garden.flagpoles?.forEach(raiseFlagpole);
     garden.goals?.forEach(raiseGoal);
     garden.pumps?.forEach(setUpPump);
+    if (garden.cars) standCars(garden.cars, sharedTile(...garden.cars[0]));
     garden.bellFrames?.forEach(buildBellFrame);
     buildGardenDetails(garden);
     garden.hotbeds?.forEach(buildHotbeds);

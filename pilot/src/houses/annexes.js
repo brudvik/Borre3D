@@ -10,7 +10,12 @@ import { wallPoint } from './wall-geometry.js';
 export const chimneys = [];
 
 /** Colours of chimneys: brick, plaster, and black with soot. */
-const CHIMNEYS = { brick: ['#84503f', 6], white: ['#d8d4c8', 5], dark: ['#3d3735', 6] };
+const CHIMNEYS = {
+  brick: ['#84503f', 6],
+  white: ['#d8d4c8', 5],
+  dark: ['#3d3735', 6],
+  zinc: ['#8d939d', 5],
+};
 
 /**
  * Adds an annex on a long wall or a gable.

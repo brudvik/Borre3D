@@ -1,26 +1,34 @@
 {
   "id": "AASGAARDSTRAND-037",
   "title": "Hvitt hus bak Grand Hotell",
-  "facts": ["Hvitt toetasjes hus med rødt tegltak rett bak Grand Hotell"],
+  "facts": [
+    "Hvitt toetasjes hus med rødt tegltak rett bak Grand Hotell",
+    "Mot hotellet sto et lavt tilbygg og en liten glassveranda med rødmalt platetak",
+    "Fram til 1962 lå den lange sidebygningen til hotellet tett foran huset"
+  ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002626, 002627)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115471)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
   ],
-  "missing": ["Om huset hørte til hotellet", "Veggene mot nord og vest"],
+  "missing": [
+    "Om huset hørte til hotellet",
+    "Veggene mot nord og vest",
+    "Hva det lave tilbygget ble brukt til. Målene er omtrentlige, for hotellet dekker mye av det på bildene"
+  ],
   "basis": "photo",
   "buildings": [
     {
       "box": [388.6, -3661.7, 0.27, 11, 8, 4.8, 8],
       "shape": "gable",
       "wall": "white",
-      "roof": "#96593f",
+      "roof": "#7a4535",
       "isOld": true,
       "base": 11.5,
       "parts": {
         "plinth": 0.4,
-        "chimneys": [[1, 0.2, "brick"]],
+        "chimneys": [[1, 0.2, "zinc"]],
         "annexes": [
           {
             "face": "g",
@@ -29,9 +37,21 @@
             "out": 1.8,
             "high": 2.9,
             "low": 2.1,
-            "features": [["G", 0.5, 0.9, 1.8, 0.95]]
+            "features": [["G", 0.5, 0.9, 1.8, 0.95]],
+            "roofColour": "#8c3038",
+            "sheet": true
           },
-          { "face": "g", "from": -3.9, "to": -2.2, "out": 1.4, "high": 2.6, "low": 2, "roof": "gable" }
+          {
+            "face": "g",
+            "from": -3.9,
+            "to": -2.2,
+            "out": 1.4,
+            "high": 2.6,
+            "low": 2,
+            "roof": "gable",
+            "roofColour": "#8c3038",
+            "sheet": true
+          }
         ]
       },
       "walls": {
@@ -59,6 +79,43 @@
           ["T", 0.8, 3.5, 0.9, 1.2]
         ]
       }
+    },
+    {
+      "box": [396.6, -3655.6, 0.27, 4.6, 8.2, 2.2, 2.5],
+      "shape": "flat",
+      "wall": "white",
+      "roof": "#93343c",
+      "isOutbuilding": true,
+      "walls": {
+        "g1": [
+          ["t", 0.3, 1, 0.7, 0.7],
+          ["t", 0.7, 1, 0.7, 0.7]
+        ]
+      }
     }
-  ]
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [377.2, -3680],
+          [376.8, -3670.3],
+          [377.4, -3661.2],
+          [379, -3650]
+        ],
+        "capped",
+        1.0
+      ],
+      [
+        [
+          [379.2, -3649.4],
+          [380, -3643],
+          [381.2, -3634.7],
+          [381.4, -3630]
+        ],
+        "boards",
+        1.1
+      ]
+    ]
+  }
 }

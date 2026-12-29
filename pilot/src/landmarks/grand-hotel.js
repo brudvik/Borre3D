@@ -1,9 +1,10 @@
 /**
- * @file Grand Hotell in Åsgårdstrand as in 1960: an old house with a hipped roof, and a wide veranda of glass over open
+ * @file Grand Hotell in Åsgårdstrand as in 1963: an old house with a hipped roof, and a wide veranda of glass over
  * arches around the corner towards the sea.
  *
- * Places were measured in the aerial photo of 1960. Shapes, windows and colours follow photos taken from the air in
- * 1959, 1960 and 1963. The wall towards the yard follows a photo of 1947, and the northern gable is assumed.
+ * Places were measured in the aerial photo of 1960. Shapes, windows and colours follow photos taken from the air on
+ * 20 July 1963. In 1960 the arches were open and dark, the veranda had light felt on its roof, and the chimneys were
+ * white. The wall towards the yard follows a photo of 1947, and the northern gable is assumed.
  */
 import { createBuilder } from '../core/builder.js';
 import { chimney, placeSign, signTexture, whitePaint } from '../core/building-parts.js';
@@ -20,20 +21,20 @@ const HOTEL_PLASTER = paint('#a69c8b', { kind: 5 });
 /** Dark glazed tiles. */
 const HOTEL_TILES = paint('#30323a', { kind: 3, side: 2 });
 
-/** Whitewashed chimneys. */
-const HOTEL_CHIMNEY = paint('#cbc8bf', { kind: 5 });
+/** Chimneys cased in sheets of zinc. */
+const HOTEL_CHIMNEY = paint('#8d939d', { kind: 5 });
 
 /** Felt on the roof of the veranda. */
-const VERANDA_FELT = paint('#7d7a72', { kind: 5 });
+const VERANDA_FELT = paint('#4a474d', { kind: 5 });
 
 /** Shadow under the arches. */
 const ARCH_SHADE = paint('#26231f', { side: 2 });
 
-/** Doors in the arches towards the street. */
-const ARCH_DOOR = paint('#b9ac98', { kind: 1, side: 2 });
+/** Varnished wood of the windows and doors in the arches. */
+const ARCH_WOOD = paint('#b87f3a', { kind: 1, side: 2 });
 
-/** Pipes of the railing on the roof of the veranda. */
-const ROOF_RAILING = paint('#c9c7bf');
+/** Red enamel of the round signs on the veranda. */
+const RED_SIGN = paint('#b3282c');
 
 /** Heights above the floor of the basement in metres. */
 const LEVEL = { floor: 2.9, sill: 3.95, head: 5.65, felt: 6, wall: 8.8, ridge: 11.4 };
@@ -64,6 +65,24 @@ function addArch(build, material, wide, [low, spring, top], [X, Z, turn]) {
 }
 
 /**
+ * A glazed arch towards the garden: a panel of varnished wood below, and dark glass between posts of the same wood.
+ *
+ * @param {Object} build - builder of the hotel
+ * @param {number} X - metres along the building
+ * @param {number} wide - metres
+ */
+function addGlazedArch(build, X, wide) {
+  const { east } = VERANDA;
+  addArch(build, ARCH_WOOD, wide, [0.05, 1.7, 2.45], [X, east + 0.02, 0]);
+  addArch(build, ARCH_SHADE, wide - 0.16, [0.85, 1.7, 2.36], [X, east + 0.035, 0]);
+  build.box(wide, 0.8, 0.05, ARCH_WOOD, X, 0.05, east + 0.04);
+  for (const at of [-0.27, 0, 0.27]) {
+    const top = 1.7 + 0.72 * Math.sqrt(1 - 4 * at * at);
+    build.box(0.08, top - 0.85, 0.05, ARCH_WOOD, X + at * wide, 0.85, east + 0.04);
+  }
+}
+
+/**
  * The arches and glass towards the sea.
  *
  * @param {Object} build - builder of the hotel
@@ -72,19 +91,17 @@ function addSeaSide(build) {
   const { east, south } = VERANDA;
   const [bays, from] = [9, south + 0.2];
   const pitch = (BODY.X - 0.2 - from) / bays;
-  const [lattice, wide] = [paint('#8f8878'), pitch - 0.75];
   for (let i = 0; i < bays; i++) {
     const X = from + (i + 0.5) * pitch;
-    addArch(build, ARCH_SHADE, wide, [0.05, 1.7, 2.45], [X, east + 0.02, 0]);
-    build.box(wide, 0.16, 0.06, whitePaint, X, 0.85, east + 0.05);
-    for (let k = 0; k < 9; k++)
-      build.box(0.035, 1, 0.03, lattice, X + (k / 8 - 0.5) * (wide - 0.6), 0, east + 0.05, 0, 0, -0.6);
+    addGlazedArch(build, X, pitch - 0.75);
     // beside the corner there is a narrow pane on its own
     if (i == 0) {
       build.window('l', X - 1.05, LEVEL.sill, LEVEL.head, 0.75, east, { columns: 1, crossBars: 1 });
       build.window('l', X + 0.45, LEVEL.sill, LEVEL.head, 1.9, east, { columns: 3, crossBars: 1 });
     } else build.window('l', X, LEVEL.sill, LEVEL.head, pitch - 0.45, east, { columns: 3, crossBars: 1 });
   }
+  for (const X of [-12.4, -4.7, 10.2])
+    build.add(new THREE.CylinderGeometry(0.29, 0.29, 0.06, 20), RED_SIGN, X, 3.4, east + 0.04, Math.PI / 2);
 }
 
 /**
@@ -97,12 +114,13 @@ function addStreetSide(build) {
   const wall = south - 0.02;
   for (const [Z, low, material] of [
     [6.9, 0.55, HOTEL_PLASTER],
-    [4.4, 0.85, ARCH_DOOR],
-    [1.9, 1.15, ARCH_SHADE],
+    [4.4, 0.85, ARCH_WOOD],
+    [1.9, 1.15, HOTEL_PLASTER],
   ]) {
     addArch(build, ARCH_SHADE, 1.36, [low, 2, 2.62], [wall, Z, -Math.PI / 2]);
     addArch(build, material, 1.2, [low, 1.98, 2.52], [wall - 0.02, Z, -Math.PI / 2]);
   }
+  addArch(build, ARCH_SHADE, 0.8, [1.7, 2, 2.42], [wall - 0.04, 4.4, -Math.PI / 2]);
   build.window('g', -2.4, 2, 2.7, 1.2, south, { columns: 2 });
   build.window('g', 6, LEVEL.sill, LEVEL.head, 3.9, south, { columns: 4, crossBars: 1 });
   build.window('g', -1.6, LEVEL.sill + 0.1, LEVEL.head, 2.9, south, { columns: 4 });
@@ -142,6 +160,7 @@ function addBody(build) {
   }
   chimney(build, -7, -0.6, 10.6, 1.7, 0.7, HOTEL_CHIMNEY);
   chimney(build, -2.2, 2.2, 9.6, 1.4, 0.7, HOTEL_CHIMNEY);
+  chimney(build, 5.5, -2, 9.8, 2.2, 1.1, HOTEL_CHIMNEY);
 }
 
 /**
@@ -168,35 +187,17 @@ function addGardenStairs(build) {
     const high = LEVEL.floor - (i * LEVEL.floor) / steps;
     build.box(0.34, 0.12, 1.1, VERANDA_FELT, -1.4 + i * 0.3, high - 0.12, Z);
   }
-  build.box(5, 0.1, 0.08, whitePaint, 0.55, 2.3, Z + 0.55, 0, 0, -0.6);
-  build.box(0.1, 2.9, 0.1, whitePaint, -1.6, 0.9, Z + 0.55);
+  for (const side of [-0.6, 0.6]) build.box(5.1, 0.55, 0.1, HOTEL_PLASTER, 0.75, 1.35, Z + side, 0, 0, -0.6);
 }
 
 /**
- * The terrace on the roof of the veranda, in the corner above the street: a railing of thin pipes, and two deck chairs.
+ * Steps from the door in the southern wall down to the roof of the veranda.
  *
  * @param {Object} build - builder of the hotel
  */
-function addRoofTerrace(build) {
-  const { south, east } = VERANDA;
-  const [floor, edge, front] = [LEVEL.felt + 0.2, south + 0.6, east - 0.6];
-  const [back, end] = [-BODY.Z, -8.2];
-  for (const up of [0.36, 0.68, 1]) {
-    build.box(0.035, 0.035, front - back, ROOF_RAILING, edge, floor + up, (front + back) / 2);
-    build.box(end - edge, 0.035, 0.035, ROOF_RAILING, (edge + end) / 2, floor + up, front);
-  }
-  for (let i = 0; i <= 7; i++)
-    build.box(0.04, 1, 0.04, ROOF_RAILING, edge, floor, back + ((front - back) * i) / 7);
-  for (let i = 1; i <= 4; i++)
-    build.box(0.04, 1, 0.04, ROOF_RAILING, edge + ((end - edge) * i) / 4, floor, front);
-  const canvas = paint('#b9a98a', { side: 2 });
-  for (const X of [-12.6, -11.4]) {
-    build.box(0.55, 0.03, 1.25, canvas, X, floor + 0.45, BODY.Z + 1.5, -0.55);
-    for (const s of [-0.3, 0.3]) {
-      build.box(0.04, 0.04, 1.3, ROOF_RAILING, X + s, floor + 0.42, BODY.Z + 1.5, -0.55);
-      build.box(0.04, 0.04, 1.1, ROOF_RAILING, X + s, floor + 0.3, BODY.Z + 1.5, 0.6);
-    }
-  }
+function addRoofSteps(build) {
+  for (let i = 0; i < 3; i++)
+    build.box(0.3, 0.36 - i * 0.11, 1.2, VERANDA_FELT, -BODY.X - 0.2 - i * 0.28, LEVEL.felt + 0.15, 0.3);
 }
 
 /**
@@ -221,7 +222,7 @@ export function buildGrandHotel() {
   addStreetSide(build);
   addYardEntrance(build);
   addGardenStairs(build);
-  addRoofTerrace(build);
+  addRoofSteps(build);
   build.add(new THREE.CylinderGeometry(0.05, 0.09, 8, 8), whitePaint, -0.4, LEVEL.felt + 4, BODY.Z + 0.4);
   for (const [text, wideSign, X, Z, turn] of [
     ['GRAND HOTELL', 6.4, south - 0.03, 4.9, -Math.PI / 2],
