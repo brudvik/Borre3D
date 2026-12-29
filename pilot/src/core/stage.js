@@ -3,7 +3,10 @@
  */
 import { byId } from './helpers.js';
 import { state } from './state.js';
+import { changeDaylight } from '../shading/daylight-chunks.js';
 import { renderEnvironment, skyDome } from '../shading/sky.js';
+
+changeDaylight();
 
 /** The canvas. */
 export const view = byId('view');

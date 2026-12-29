@@ -116,16 +116,17 @@ export function setTimeOfDay(hours, immediate) {
   sunLight.intensity = moonlit
     ? 0.34 * smoothstep(-2.5, -9, e) * smoothstep(0.02, 0.2, m.y)
     : e < 24
-      ? 1.85 * smoothstep(-2.5, 15, e)
-      : 1.85 + 0.35 * smoothstep(24, 46, e);
+      ? 2.2 * smoothstep(-2.5, 15, e)
+      : 2.2 + 0.4 * smoothstep(24, 46, e);
   sunLight.intensity *= weather.sun;
   if (moonlit) sunLight.color.set('#a9bfee');
   else blendStops(sunLight.color, SUN_COLOURS, e);
-  skyLight.intensity = 0.13 + 0.43 * daylight + 0.1 * smoothstep(24, 46, e);
+  // in grey weather all the light comes from the sky
+  skyLight.intensity = 0.13 + (0.38 + 0.3 * weather.grey) * daylight + 0.1 * smoothstep(24, 46, e);
   skyLight.intensity *= weather.sky;
-  skyLight.color.set('#7f97cf').lerp(srgb('#c9d8f0'), daylight);
-  skyLight.groundColor.set('#30343f').lerp(srgb('#8f8262'), daylight);
-  renderer.toneMappingExposure = 1.12 - 0.2 * daylight;
+  skyLight.color.set('#7f97cf').lerp(srgb('#bccff0'), daylight);
+  skyLight.groundColor.set('#30343f').lerp(srgb('#5f594a'), daylight);
+  renderer.toneMappingExposure = 1.12 - 0.3 * daylight;
   blendStops(scene.fog.color, FOG_COLOURS, e);
   scene.fog.color.lerp(GREY_NIGHT.clone().lerp(GREY_DAY, daylight), weather.grey * 0.9);
   sharedUniforms.uHaze.value.copy(scene.fog.color);

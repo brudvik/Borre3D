@@ -2,6 +2,7 @@
  * @file Places the trees: the measured ones, and simple ones in the distance.
  */
 import { SCENE, TAU, vec3 } from '../core/helpers.js';
+import { castFarShadow } from '../core/far-shadows.js';
 import { foliageMaterial } from '../core/materials.js';
 import { buildGeometry, obstacles, sharedDummy } from '../core/meshes.js';
 import { random, randomBetween } from '../core/random.js';
@@ -136,7 +137,7 @@ export function plantDistantForest(simpleTrees) {
       instances.setMatrixAt(i, sharedDummy.matrix);
     });
     instances.frustumCulled = false;
-    scene.add(instances);
+    scene.add(castFarShadow(instances));
   }
   sharedDummy.rotation.set(0, 0, 0);
   sharedDummy.scale.set(1, 1, 1);

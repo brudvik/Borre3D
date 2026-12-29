@@ -2,9 +2,10 @@
  * @file Draws one frame: movement, light, sky, compass and bloom.
  */
 import { footing } from './core/bridges.js';
+import { aimFarShadows, endFarShadows } from './core/far-shadows.js';
 import { SCENE, byId, vec3 } from './core/helpers.js';
 import { updateIndoorLight } from './core/indoor-light.js';
-import { camera, reducedMotion, renderer, scene, sunLight } from './core/stage.js';
+import { camera, isMobile, reducedMotion, renderer, scene, sunLight } from './core/stage.js';
 import { state } from './core/state.js';
 import { groundHeight } from './core/terrain.js';
 import { showGrass } from './ground/grass.js';
@@ -15,6 +16,7 @@ import { updateTown } from './houses/town-houses.js';
 import { waveFlags } from './landmarks/flags.js';
 import { updateParkForest } from './park/park-forest.js';
 import { createBloom } from './shading/bloom.js';
+import { createCornerShade } from './shading/corner-shade.js';
 import { skyDome } from './shading/sky.js';
 import { sharedUniforms, sunDirection } from './shading/uniforms.js';
 import { churchShadowView, updateChurchLight } from './church/rooms/church-rooms.js';
@@ -32,6 +34,7 @@ import { updateAmbience } from './sound/ambience.js';
 import { updateChurchBell } from './sound/church-bell.js';
 import { updateBusSound } from './sound/bus-sound.js';
 import { updateTrainSound } from './sound/train-sound.js';
+import { weather } from './weather/conditions.js';
 import { updateWeather } from './weather/weather.js';
 import { updateTraffic } from './traffic/traffic.js';
 import { gait, updateGait } from './visitor/gait.js';
@@ -45,6 +48,9 @@ renderer.info.autoReset = false;
 
 /** Draws the bloom on top of the frame. */
 const renderBloom = createBloom(renderer);
+
+/** Draws a frame with soft shade in the corners. */
+const renderShaded = createCornerShade(renderer, isMobile);
 
 /**
  * Draws one frame, and asks for the next.
@@ -122,7 +128,9 @@ export function renderFrame(now) {
     sharedUniforms.uTime.value += dt;
     if (!state.photoMode) waveFlags(sharedUniforms.uTime.value, dt, camera.position.x, -camera.position.z);
   }
-  sharedUniforms.uCloudShadow.value = state.photoMode ? 0 : sharedUniforms.daylight.value;
+  // under a grey sky the light is even
+  const clouds = sharedUniforms.daylight.value * (1 - 0.6 * weather.grey);
+  sharedUniforms.uCloudShadow.value = state.photoMode ? 0 : clouds;
   skyDome.position.set(
     camera.position.x,
     state.photoMode ? camera.position.y + 250 : camera.position.y,
@@ -137,8 +145,13 @@ export function renderFrame(now) {
   updateAmbience(dt);
   drawCompass();
   renderer.info.reset();
-  renderer.render(scene, camera);
-  if (!state.photoMode && !simpleGraphics) renderBloom();
+  const isPlain = state.photoMode || simpleGraphics;
+  if (isPlain || !renderShaded) {
+    renderer.setRenderTarget(null);
+    renderer.render(scene, camera);
+  } else renderShaded(scene, camera);
+  endFarShadows();
+  if (!isPlain) renderBloom();
 }
 
 /**
@@ -174,6 +187,9 @@ function placeEyes(dt) {
   state.eyeHeight = state.stepDown ?? eyes;
 }
 
+/** Metres from the middle of the sharp shadow map to its edge. The wide map goes on from there. */
+const NEAR_REACH = isMobile ? 85 : 60;
+
 /** Bias of the shadows outdoors, where the map is coarse. */
 const WIDE_BIAS = -0.0006;
 
@@ -186,16 +202,17 @@ const SHARP_BIAS = -0.00009;
 function aimSun() {
   const close = state.photoMode || state.orbiting ? null : churchShadowView();
   if (close) return aimShadows(close.middle, close.reach, SHARP_BIAS);
+  aimFarShadows(camera.position.x, -camera.position.z, groundHeight(camera.position.x, -camera.position.z));
   const m = state.photoMode
       ? vec3(-40, 30, 0)
       : state.orbiting
         ? vec3(state.orbitX, groundHeight(state.orbitX, state.orbitY), -state.orbitY)
         : vec3(
-            state.x - Math.sin(state.yaw) * (45 + Math.min(120, state.hover)),
+            state.x - Math.sin(state.yaw) * (NEAR_REACH / 2 + Math.min(120, state.hover)),
             state.hover > 25 ? groundHeight(state.x, state.y) : state.eyeHeight,
-            -state.y - Math.cos(state.yaw) * (45 + Math.min(120, state.hover)),
+            -state.y - Math.cos(state.yaw) * (NEAR_REACH / 2 + Math.min(120, state.hover)),
           ),
-    u = state.photoMode || state.orbiting || state.hover > 25 ? 230 : 85;
+    u = state.photoMode || state.orbiting || state.hover > 25 ? 230 : NEAR_REACH;
   m.x = Math.round(m.x / 4) * 4;
   m.z = Math.round(m.z / 4) * 4;
   aimShadows(m, u, WIDE_BIAS);

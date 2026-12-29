@@ -23,6 +23,11 @@ export const CLOUD_GLSL = `
 
 /** The gaps between boards (1) and the shadow under cladding (2), and how much they darken. */
 export const RELIEF_GLSL = `
+  // how much of a pixel is dark, when a dark line begins at each whole number: x = place, w = width of the pixel
+  float seam(float x, float w, float line) {
+    float a = x - w * .5, b = x + w * .5;
+    return (floor(b) * line + min(fract(b), line) - floor(a) * line - min(fract(a), line)) / w;
+  }
   vec3 relief(float k, vec3 P, vec3 N, float d, out float m) {
     m = 1.;
     float f = 1. - smoothstep(12., 60., d);
@@ -33,12 +38,12 @@ export const RELIEF_GLSL = `
     if (k < 1.5) {
       float x = fract(s / .17) - .5, a = exp(-x * x * 90.);
       t = T * x * a * 7.;
-      m = 1. - .3 * smoothstep(.1, .17, abs(x)) * (1. - smoothstep(.17, .26, abs(x)));
+      float w = max(fwidth(s) / .17, .05);
+      m = 1. - .42 * (seam(s / .17 - .29, w, .08) + seam(s / .17 - .63, w, .08));
     }
     else if (k < 2.5) {
-      float y = fract(r / .145);
       t = -B * .16;
-      m = 1. - .38 * (1. - smoothstep(0., .17, y));
+      m = 1. - .55 * seam(r / .145, max(fwidth(r) / .145, .08), .1);
     }
     // boards narrower than a few pixels would flicker
     f *= 1. - smoothstep(.25, .6, k < 1.5 ? fwidth(s) / .17 : fwidth(r) / .145);

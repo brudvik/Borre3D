@@ -5,6 +5,7 @@
  * assumed, except on the farms and at the station in Horten, where the colour photos of 1960 to 1964 show them.
  */
 import { SCENE } from '../core/helpers.js';
+import { castFarShadow } from '../core/far-shadows.js';
 import { addMesh, buildGeometry, obstacles } from '../core/meshes.js';
 import { westTile } from '../core/terrain.js';
 import { patchMaterial } from '../shading/patch-material.js';
@@ -73,7 +74,8 @@ export function buildSimpleHouses(houses, isNear) {
   const geometry = buildGeometry(positions, new Array((positions.length / 3) * 2).fill(0));
   geometry.setAttribute('color', new THREE.Float32BufferAttribute(colours, 3));
   geometry.setAttribute('baked', new THREE.Float32BufferAttribute(surfaces, 3));
-  return addMesh(geometry, simpleMaterial(), houses.some(isNear), false);
+  const mesh = addMesh(geometry, simpleMaterial(), houses.some(isNear), true);
+  return mesh.castShadow ? mesh : castFarShadow(mesh);
 }
 
 /**

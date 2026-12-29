@@ -96,7 +96,7 @@ export function patchMaterial(material, options = {}) {
         '#include <tonemapping_fragment>',
         `
   ${options.ground ? 'gl_FragColor.rgb = mirrorSky(gl_FragColor.rgb, vWorld);' : ''}
-  ${options.isIndoors ? '' : 'gl_FragColor.rgb *= mix(vec3(1.), vec3(.62, .66, .74), cloudShade(vWorld.xz));'}
+  ${options.isIndoors ? '' : 'gl_FragColor.rgb *= mix(vec3(1.), vec3(.50, .56, .67), cloudShade(vWorld.xz));'}
 #include <tonemapping_fragment>
 `,
       );
@@ -133,7 +133,7 @@ export function patchMaterial(material, options = {}) {
   float h0 = texture2D(noiseMap, q * .8).g;
   vec3 ti =
     vec3(h0 - texture2D(noiseMap, q * .8 + vec2(.01, 0.)).g, 0., h0
-    - texture2D(noiseMap, q * .8 + vec2(0., .01)).g) * mix(1., .45, gs) * ff;
+    - texture2D(noiseMap, q * .8 + vec2(0., .01)).g) * mix(1.1, .8, gs) * ff;
   ti += turfNormal * (1. - gs) * ff;
   ${options.detailed ? 'ti+=gravelNormal;' : ''}
   wetGround(diffuseColor.rgb, roughnessFactor, ti, vWorld, gs, kd2);
@@ -149,7 +149,7 @@ export function patchMaterial(material, options = {}) {
   if (!gl_FrontFacing) nw = -nw;
   float kindOf = ${options.baked ? 'vBaked.x' : options.kind.toFixed(1)};
   vec3 ti = relief(kindOf, vWorld, nw, kd2, mk);
-  ti += photoSurface(kindOf, diffuseColor.rgb, roughnessFactor, vWorld, nw, vHeight, kd2);
+  ti = ti * 1.3 + 1.45 * photoSurface(kindOf, diffuseColor.rgb, roughnessFactor, vWorld, nw, vHeight, kd2);
   diffuseColor.rgb = weather(kindOf, diffuseColor.rgb, vWorld, nw, vHeight, kd2);
   wetWall(diffuseColor.rgb, roughnessFactor, nw);
 `

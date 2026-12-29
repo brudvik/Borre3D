@@ -67,6 +67,9 @@ When a rule is broken, split or document the code. Do not raise the limits.
 - **Random numbers** come from a seeded generator (`core/random.js`). The village is built in a fixed order, so every
   tree looks the same each time. Changing the order in `world.js` changes the trees.
 - **State** that several modules change lives in `core/state.js`.
+- **Depth** comes from four things: `shading/corner-shade.js` darkens where surfaces meet, `core/far-shadows.js` is a wide
+  shadow map beyond the sharp one, `shading/daylight-chunks.js` changes the light and the haze in all materials of
+  three.js, and `hud/time-of-day.js` balances sun and sky. Simple graphics leaves out the first, and phones the second.
 - **Materials** go through `shading/patch-material.js`, which adds cloud shadows, surface relief and wind.
 - **Ordinary houses** are drawn by `houses/` from `buildings.json` and `facades.json`. Landmarks are drawn by hand in
   `landmarks/`, `church/`, `crossroads/`, `park/` and `railway/`.
