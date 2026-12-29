@@ -1,0 +1,44 @@
+{
+  "id": "AASGAARDSTRAND-223",
+  "title": "Lavt hvitt hus tett inntil Stangs gate",
+  "facts": ["Gammelt, lavt hus med hvitt gjerde mot gata og frukthage bak", "I 1963 har det fått blåsvart tak"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002658)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115475)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Hvitt med rødbrunt tegltak (blåsvart fra 1963)",
+  "address": "Stangs gate 17",
+  "property": "119/92",
+  "buildings": [
+    {
+      "box": [427.2, -4031.8, -1.5, 12, 7, 2.6, 4.7],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#8a6254",
+      "isOld": true,
+      "parts": { "plinth": 0.4, "chimneys": [[-0.6, 0, "white"]] },
+      "walls": {
+        "l-1": [["T", 0.16, 1, 1, 1.2], ["T", 0.42, 1, 1, 1.2], ["T", 0.7, 1, 1, 1.2], ["D", 0.88, 0.1]],
+        "g1": [["T", 0.5, 1, 1, 1.2]],
+        "g-1": [["T", 0.5, 1, 1, 1.2]],
+        "l1": [["T", 0.3, 1, 1, 1.2], ["T", 0.7, 1, 1, 1.2]]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [[[[424, -4040.4], [424.6, -4048]], "boards", 1]],
+    "trees": [
+      ["broadleaf", 417, -4041, 6],
+      ["broadleaf", 410, -4037, 7],
+      ["broadleaf", 404, -4030, 7],
+      ["fruit", 399, -4038, 4.5],
+      ["fruit", 412, -4030, 4.5],
+      ["broadleaf", 421, -4046, 6]
+    ]
+  },
+  "replaces": [[415.6, -4027.4]]
+}
