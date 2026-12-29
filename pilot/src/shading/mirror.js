@@ -10,11 +10,29 @@ import { WAVE_GLSL } from './waves.js';
 /** Heights of the sea, the lake and the two ponds. */
 const LEVELS = [SEA_LEVEL, SCENE.water.level, ...SCENE.ponds.map(({ level }) => level)];
 
-/** Uniforms of the mirror: the eye, how the camera is turned, and the heights of all water. */
+/**
+ * The rectangle around an outline: the least and the greatest x and z of the 3D world.
+ *
+ * @param {number[][]} outline - points in metres east and north
+ */
+function waterArea(outline) {
+  const [xs, zs] = [outline.map(([x]) => x), outline.map(([, y]) => -y)];
+  return new THREE.Vector4(Math.min(...xs), Math.min(...zs), Math.max(...xs), Math.max(...zs));
+}
+
+/** Where each water is, for there are fields as high above the sea as the lake. The sea is everywhere. */
+const WATER_AREAS = [
+  new THREE.Vector4(-1e6, -1e6, 1e6, 1e6),
+  waterArea(SCENE.water.lake),
+  ...SCENE.ponds.map(({ outline }) => waterArea(outline)),
+];
+
+/** Uniforms of the mirror: the eye, how the camera is turned, and the heights and places of all water. */
 export const mirrorUniforms = {
   eye: { value: new THREE.Vector3() },
   cameraTurn: { value: new THREE.Matrix3() },
   waterLevels: { value: LEVELS },
+  waterAreas: { value: WATER_AREAS },
   noiseMap: sharedUniforms.noiseMap,
   uTime: sharedUniforms.uTime,
   uWind: sharedUniforms.uWind,
@@ -26,6 +44,7 @@ export const MIRROR_GLSL = `
   uniform vec3 eye;
   uniform mat3 cameraTurn;
   uniform float waterLevels[${LEVELS.length}];
+  uniform vec4 waterAreas[${LEVELS.length}];
   uniform sampler2D noiseMap;
   uniform float uTime;
   ${WAVE_GLSL}
@@ -38,7 +57,8 @@ export const MIRROR_GLSL = `
     float reach = .02 + d * lens.y / halfSize.y;
     int water = -1;
     for (int i = 0; i < ${LEVELS.length}; i++)
-      if (abs(P.y - waterLevels[i]) < reach && eye.y > waterLevels[i]) water = i;
+      if (abs(P.y - waterLevels[i]) < reach && eye.y > waterLevels[i]
+        && all(greaterThan(P.xz, waterAreas[i].xy)) && all(lessThan(P.xz, waterAreas[i].zw))) water = i;
     if (d > 900. || water < 0) return colour;
     vec3 D = normalize(P - eye);
     float pixel = d * lens.y * .002 / max(-D.y, .02);
