@@ -1,0 +1,52 @@
+{
+  "id": "AASGAARDSTRAND-381",
+  "title": "Langt hus inntil granskogen",
+  "facts": [
+    "Eneste hus på skogsiden av denne delen av veien, med høye graner på tre sider",
+    "Loddbildet fra 1960 viser takets form, retning og plass. Ingen av skråbildene rekker så langt nord"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Farger, vinduer og høyder er antatt"],
+  "basis": "map",
+  "colours": "Antatt hvitt. Taket har fått lys- eller mørkhet fra flybildet",
+  "address": "Damgata 43",
+  "property": "2/166",
+  "buildings": [
+    {
+      "box": [-146, -2968.2, -1.45, 14.6, 9.2, 3.2, 6.0],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#d8d6cc",
+      "parts": { "plinth": 0.7, "chimneys": [[0.8, 0, "brick"]] },
+      "walls": {
+        "l1": [["D", 0.5, 0.2], ["F", 0.2, 1, 1.1, 1.2], ["F", 0.8, 1, 1.1, 1.2]],
+        "l-1": [["F", 0.2, 1, 1, 1.2], ["F", 0.5, 1, 1, 1.2], ["F", 0.8, 1, 1, 1.2]],
+        "g1": [["F", 0.3, 1, 1.1, 1.2], ["F", 0.7, 1, 1.1, 1.2]],
+        "g-1": [["F", 0.5, 1, 1.1, 1.2]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["spruce", -137, -2976, 17],
+      ["spruce", -136, -2966, 17],
+      ["spruce", -138, -2957, 17],
+      ["spruce", -147, -2955, 16],
+      ["spruce", -140, -2984, 17],
+      ["spruce", -150, -2985, 15]
+    ]
+  },
+  "replaces": [
+    [-96.2, -2940.2],
+    [-112.5, -2959.9],
+    [-100.7, -2980.9],
+    [-35.5, -2835.5],
+    [-62.3, -2938.9],
+    [-54.7, -2961.5],
+    [10.7, -2976.2]
+  ]
+}
