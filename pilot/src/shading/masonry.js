@@ -156,18 +156,20 @@ export const MASONRY_GLSL = `
   }
   void shoreline(float k, inout vec3 c, inout float rough, vec3 P, vec3 N, float d) {
     if (k < 3.5 || P.y > 1.4) return;
-    vec3 T = abs(N.y) > .9 ? vec3(1., 0., 0.) : normalize(cross(vec3(0., 1., 0.), N));
-    float s = dot(P, T) + (abs(N.y) > .9 ? P.z * .7 : 0.);
-    float uneven = texture2D(noiseMap, vec2(s * .21, .5)).g;
+    bool lies = abs(N.y) > .7;
+    vec3 T = lies ? vec3(1., 0., 0.) : normalize(cross(vec3(0., 1., 0.), N));
+    float s = dot(P, T);
+    vec2 q = lies ? P.xz : vec2(s, P.y);
+    float uneven = texture2D(noiseMap, lies ? P.xz * .21 : vec2(s * .21, .5)).g;
     float close = 1. - smoothstep(25., 90., d);
     // wet up to the splashes
     rough = mix(rough, .38, .7 * (1. - smoothstep(.55, .85 + .25 * uneven, P.y)));
     // barnacles sit in a light belt above the weed
     float belt = smoothstep(.40, .52, P.y + .08 * uneven) * (1. - smoothstep(.62, .80, P.y - .08 * uneven));
-    float shells = smoothstep(.60, .74, texture2D(noiseMap, vec2(s, P.y + P.z * .3) * 2.6).g);
+    float shells = smoothstep(.60, .74, texture2D(noiseMap, q * 2.6).g);
     c = mix(c, vec3(.40, .385, .33), belt * mix(.16, shells * .62, close));
     // bladder wrack hangs down in brown strands
-    float strands = texture2D(noiseMap, vec2(s * 1.35, P.y * .16)).g;
+    float strands = texture2D(noiseMap, lies ? P.xz * vec2(.7, .8) : vec2(s * 1.35, P.y * .16)).g;
     float top = .50 + .17 * uneven + .10 * strands;
     float weed = (1. - smoothstep(top - .03, top, P.y)) * smoothstep(.30, .46, strands * .6 + uneven * .4);
     c = mix(c, mix(vec3(.030, .026, .008), vec3(.105, .082, .022), strands), weed * .9);

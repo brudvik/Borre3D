@@ -10,7 +10,9 @@ import { QUAY, QUAY_FRONTS } from '../core/harbour-ground.js';
 import { paint } from '../core/materials.js';
 import { walkAlong } from '../core/meshes.js';
 import { createRandom } from '../core/random.js';
+import { wornSlab } from '../core/round-edges.js';
 import { addFloor } from '../core/storeys.js';
+import { hangRing } from './quay-iron.js';
 import { timber } from './timber.js';
 import { STONE } from '../shading/masonry.js';
 
@@ -159,6 +161,7 @@ export function buildTownQuay(parts) {
         const build = createBuilder(x, y, 0, angle, parts);
         const top = layPlanking(build, long, 0, 1.6);
         rememberPost(x, y, angle, -long / 2 + 0.2, -0.03, top - 0.12);
+        if (wear() < 0.25) hangRing(build, 0.4, QUAY - 0.32, 1.62, -1);
         build.box(long + 0.05, QUAY - 0.2 - SEABED, 0.6, foundationStone, 0, SEABED, 1.92);
         // slabs of different lengths
         const cut = (wear() - 0.5) * 0.8;
@@ -167,18 +170,11 @@ export function buildTownQuay(parts) {
           [cut, long / 2],
         ]) {
           const [height, out] = [QUAY + (wear() - 0.5) * 0.03, wear() * 0.05];
-          build.box(
-            b - a - 0.02,
-            0.24,
-            0.92 + out,
-            oneOf(QUAY_SLABS),
-            (a + b) / 2,
-            height - 0.24,
-            2.03 - out / 2,
-          );
+          const slab = wornSlab(b - a - 0.02, 0.24, 0.92 + out);
+          build.add(slab, oneOf(QUAY_SLABS), (a + b) / 2, height - 0.12, 2.03 - out / 2);
         }
         // the ground slopes away behind the wall, and is covered here
-        build.box(long + 0.1, 0.12, 3.1, QUAY_GRAVEL, 0, QUAY - 0.13, 3.98);
+        build.box(long + 0.1, 1.2, 3.1, QUAY_GRAVEL, 0, QUAY - 1.21, 3.98);
         layFloor(x, y, angle, long, [-0.05, 1.6], WALKWAY);
         layFloor(x, y, angle, long, [1.6, 4], QUAY);
       },

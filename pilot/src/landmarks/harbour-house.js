@@ -39,13 +39,15 @@ export function buildHarbourHouse() {
   build.box(upperLong + 0.9, 0.2, upperWide + 0.9, whitePaint, back, top, 0);
   build.box(upperLong + 0.8, 0.05, upperWide + 0.8, HARBOUR_ROOF, back, top + 0.2, 0);
   for (const X of [-2.1, -0.7, 0.7, 2.1]) build.window('l', X * (a / 3), 1.5, 2.2, 0.42, b, HARBOUR_PANES);
-  for (const Z of [-1.7, 1.7]) for (const e of [-1, 1]) build.window('g', Z, 1.5, 2.2, 0.42, e * a, HARBOUR_PANES);
+  for (const Z of [-1.7, 1.7])
+    for (const e of [-1, 1]) build.window('g', Z, 1.5, 2.2, 0.42, e * a, HARBOUR_PANES);
   build.box(0.08, 2.05, 0.95, whitePaint, -a - 0.02, 0.05, 0);
   build.box(0.09, 1.95, 0.8, HARBOUR_DOOR, -a - 0.04, 0.05, 0);
   for (const e of [-1, 1]) {
     for (const X of [-c + 0.6, -c + 1.35, c - 1.35, c - 0.6])
       build.window('l', X + back, high + 1.1, high + 1.95, 0.55, e * d, HARBOUR_PANES);
-    for (const Z of [-0.8, 0.8]) build.window('g', Z, high + 1.1, high + 1.95, 0.55, back + e * c, HARBOUR_PANES);
+    for (const Z of [-0.8, 0.8])
+      build.window('g', Z, high + 1.1, high + 1.95, 0.55, back + e * c, HARBOUR_PANES);
   }
   // the railing round the roof
   for (const at of [0.45, 0.9]) {
@@ -56,8 +58,24 @@ export function buildHarbourHouse() {
   }
   for (const e of [-1, 1]) {
     for (let i = 0; i <= 4; i++) {
-      build.box(0.06, 0.95, 0.06, whitePaint, -a - 0.17 + (i * (long + 0.34)) / 4, high + 0.2, e * (b + 0.17));
-      build.box(0.06, 0.95, 0.06, whitePaint, e * (a + 0.17), high + 0.2, -b - 0.17 + (i * (wide + 0.34)) / 4);
+      build.box(
+        0.06,
+        0.95,
+        0.06,
+        whitePaint,
+        -a - 0.17 + (i * (long + 0.34)) / 4,
+        high + 0.2,
+        e * (b + 0.17),
+      );
+      build.box(
+        0.06,
+        0.95,
+        0.06,
+        whitePaint,
+        e * (a + 0.17),
+        high + 0.2,
+        -b - 0.17 + (i * (wide + 0.34)) / 4,
+      );
     }
   }
   build.add(new THREE.CylinderGeometry(0.03, 0.06, 7.4, 8), whitePaint, 1.2, high + 3.7, d + 0.12);
