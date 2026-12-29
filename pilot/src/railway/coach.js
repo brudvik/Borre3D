@@ -10,6 +10,8 @@ import { paint } from '../core/materials.js';
 import { openWall, oneWayPane } from '../core/open-walls.js';
 import { clearGlass } from '../core/clear-glass.js';
 import { coachGlassOptions } from '../shading/coach-interior.js';
+import { addCoachTruck, addRouteSign, addUnderfloor, TRUCK } from './coach-frame.js';
+import { COACH_LAMPS, veneer } from './coach-fittings.js';
 import { buildCoachInterior } from './coach-seats.js';
 import { arch, extrudeProfile } from './vehicle-parts.js';
 
@@ -30,9 +32,6 @@ const SIDE_DOOR = { sill: 1.25, top: 3.25, half: 0.37 };
 
 /** Lower and upper edge of the walls. */
 const WALL = { bottom: 1.2, top: 3.46 };
-
-/** Name of the lamps in the coaches. */
-export const COACH_LAMPS = 'coach';
 
 /**
  * Middle of every pair of windows along the saloon.
@@ -61,18 +60,20 @@ function addSideWall(build, side, { length, windows, boards, trim }, glass) {
     openings.push([X - SIDE_DOOR.half, X + SIDE_DOOR.half, SIDE_DOOR.sill, SIDE_DOOR.top]);
   const wall = { side: 'l', at, from: -length / 2, to: length / 2, openings };
   openWall(build, { ...wall, ...WALL }, [{ material: boards, thickness: 0.04, offset: -side * 0.02 }]);
-  const [lower, upper] = [indoorPaint(COACH_LAMPS, '#6b4022'), indoorPaint(COACH_LAMPS, '#d3cbb0')];
-  const cut = (from, to) => openings.map(([a, b, y0, y1]) => [a, b, Math.max(from, y0), Math.min(to, y1)]);
+  const [lower, upper] = [veneer(), indoorPaint(COACH_LAMPS, '#d3cbb0')];
+  const cut = (from, to) =>
+    openings
+      .map(([a, b, y0, y1]) => [a, b, Math.max(from, y0), Math.min(to, y1)])
+      .filter(([, , y0, y1]) => y1 > y0);
   const lining = (material) => [{ material, thickness: 0.02, offset: -side * 0.055 }];
-  const parts = { bottom: WALL.bottom, middle: 2.05, top: WALL.top };
-  const isDoor = ([, , y0]) => y0 < parts.middle;
+  const parts = { bottom: WALL.bottom, middle: 3.18, top: WALL.top };
   openWall(
     build,
     {
       ...wall,
       bottom: parts.bottom,
       top: parts.middle,
-      openings: cut(parts.bottom, parts.middle).filter(isDoor),
+      openings: cut(parts.bottom, parts.middle),
     },
     lining(lower),
   );
@@ -109,7 +110,7 @@ function addSideWall(build, side, { length, windows, boards, trim }, glass) {
  */
 function addEndWalls(build, end, { length, boards, trim }, isOpen) {
   const cream = indoorPaint(COACH_LAMPS, '#d3cbb0');
-  const brown = indoorPaint(COACH_LAMPS, '#6b4022');
+  const brown = veneer();
   const at = end * (length / 2);
   const across = { side: 'g', from: -COACH_HALF_WIDTH + 0.03, to: COACH_HALF_WIDTH - 0.03, ...WALL };
   const opening = [-0.36, 0.36, SIDE_DOOR.sill, 3.2];
@@ -130,8 +131,8 @@ function addEndWalls(build, end, { length, boards, trim }, isOpen) {
   const inner = end * (length / 2 - COACH_ENDS.saloon);
   const passage = [-0.48, 0.12, SIDE_DOOR.sill, 3.2];
   for (const [bottom, top, material, cutFrom] of [
-    [WALL.bottom, 2.05, brown, SIDE_DOOR.sill],
-    [2.05, WALL.top, cream, 2.05],
+    [WALL.bottom, 3.2, brown, SIDE_DOOR.sill],
+    [3.2, WALL.top, cream, 3.2],
   ])
     openWall(
       build,
@@ -187,20 +188,20 @@ function addSideDoor(group, X, side, boards) {
  *
  * @param {Object} build - builder from createBuilder
  * @param {number} length - length of the coach
- * @param {Object} materials - blackMat, metalMat and trim
+ * @param {Object} materials - blackMat, metalMat, steel and trim
  */
-function addOutside(build, length, { blackMat, metalMat, trim }) {
+function addOutside(build, length, { blackMat, metalMat, steel, trim }) {
   const [half, w] = [length / 2, COACH_HALF_WIDTH];
-  build.box(length, 0.22, 2.5, blackMat, 0, 0.98, 0);
-  build.box(2, 0.4, 0.7, blackMat, 0.6, 0.55, 0);
+  build.box(length, 0.06, 2.5, blackMat, 0, 1.12, 0);
+  addUnderfloor(build, length, { blackMat, steel });
+  addRouteSign(build, 0, w);
   for (const q of [-1, 1]) {
     build.box(length + 0.2, 0.09, 0.05, trim, 0, 3.42, q * (w + 0.06));
     build.box(length, 0.1, 0.05, trim, 0, 1.14, q * (w + 0.015));
     const between = length - 2 * COACH_ENDS.saloon + 0.5;
     build.box(between, 0.07, 0.04, trim, 0, 1.96, q * (w + 0.012));
-    build.box(length - 9, 0.07, 0.07, blackMat, 0, 0.42, q * 0.9);
     for (const e of [-1, 1]) {
-      build.box(2.28, 0.07, 0.07, blackMat, e * (half - 5.5), 0.66, q * 0.9, 0, 0, e * 0.27);
+      if (q > 0) addCoachTruck(build, e * (half - TRUCK.fromEnd), { blackMat, steel });
       const X = e * (half - COACH_ENDS.door);
       for (const k of [-0.47, 0.47]) build.box(0.04, 1.1, 0.05, metalMat, X + k, 1.45, q * (w + 0.06));
       for (const i of [0, 1])
@@ -208,7 +209,6 @@ function addOutside(build, length, { blackMat, metalMat, trim }) {
       for (const k of [-0.41, 0.41]) build.box(0.07, 2.08, 0.05, trim, X + k, 1.22, q * (w + 0.01));
       build.box(0.86, 0.07, 0.05, trim, X, SIDE_DOOR.top, q * (w + 0.01));
     }
-    for (const X of [-1.4, 1.4]) build.box(0.08, 0.55, 0.08, blackMat, X, 0.42, q * 0.9);
   }
 }
 
@@ -245,7 +245,7 @@ function addPassage(build, length, end) {
  * @param {THREE.Group} group - the coach
  * @param {{length: number, pairs: number, passage: number}} type - length, pairs of windows, and the end where one can
  *   walk on to the next coach
- * @param {Object} materials - boards, trim, roof, blackMat and metalMat
+ * @param {Object} materials - boards, trim, roof, blackMat, metalMat and steel
  * @returns {{doors: Object[], inside: THREE.Group, glass: Object}} with the glass from clearGlass
  */
 export function buildCoach(group, { length, pairs, passage }, materials) {

@@ -107,7 +107,7 @@ test('the bell at the crossing starts loud and dies away', () => {
   assert.ok(loudest(0.3, 0.4) < 0.3 && loudest(1, 1.1) < 0.01);
 });
 
-test('the whistle sounds before crossings and stops, and when the train leaves', () => {
+test('the whistle sounds before crossings, on the way in to every stop, and when the train leaves', () => {
   const train = createTimetable(LINE);
   const signals = [];
   follow(train, 900, (before) => {
@@ -118,10 +118,21 @@ test('the whistle sounds before crossings and stops, and when the train leaves',
     // the crossing is just ahead of the platform on the way to Horten
     [1, 'long', 4510],
     [1, 'long', 4590],
-    [1, 'long', 5240],
+    // on the way in to Langgrunn
+    [1, 'long', 5340],
     // the crossing after Langgrunn
     [1, 'long', 5490],
   ]);
+  // every stop hears the train come and leave
+  const heard = { arriving: new Set(), leaving: new Set() };
+  const other = createTimetable(LINE);
+  follow(other, 2400, (before) => {
+    if (!whistleSignal(before, other)) return;
+    if (before.phase == 'stopped') heard.leaving.add(before.at);
+    else if (other.next !== null) heard.arriving.add(other.next);
+  });
+  assert.equal(heard.leaving.size, LINE.stops.length);
+  assert.equal(heard.arriving.size, LINE.stops.length);
 });
 
 test('the trains follow the timetable, and the locomotive has time to turn', () => {

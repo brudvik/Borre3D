@@ -59,9 +59,7 @@ export function updateTrainSound(dt) {
   train.signal = null;
   const sound = soundOutput();
   if (!sound || !timetable) return;
-  const [wheels, long, short] = ['train-rolling', 'whistle-long', 'whistle-short'].map((name) =>
-    recording(sound.context, name),
-  );
+  const [wheels, whistle] = ['train-rolling', 'whistle-long'].map((name) => recording(sound.context, name));
   const now = sound.context.currentTime;
   const [locomotive] = places;
   const pitch = doppler(camera.position.distanceTo(locomotive), dt);
@@ -80,7 +78,6 @@ export function updateTrainSound(dt) {
     rolling.way.move(nearest, 0.6 * Math.min(1, speed) ** 1.3);
     rolling.source.playbackRate.setTargetAtTime((0.6 + 0.4 * speed) * pitch, now, 0.1);
   }
-  const whistle = signal == 'long' ? long : short;
   if (signal && whistle) {
     blast = play(sound, whistle, 130);
     const distance = blast.way.move(locomotive, 0.8);

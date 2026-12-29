@@ -19,7 +19,7 @@ EVEN = (30.95, 31.33)
 PASSING = (14.0, 22.5)
 
 # Seconds of a short and a long blast. The rules of NSB say 1-1.5 and 3-5.
-SHORT, LONG = 1.2, 3.6
+LONG = 3.6
 
 
 def _join(first, second, overlap):
@@ -78,6 +78,5 @@ def run():
     sound = resample_poly(raw / 32768, RATE, rate)
     # the rumble of the train that has just passed is lower than the whistle
     whistle = sosfiltfilt(butter(4, 330, "highpass", fs=RATE, output="sos"), sound)
-    _write("whistle-short", _blast(whistle, SHORT))
     _write("whistle-long", _blast(whistle, LONG))
     _write("train-rolling", _rolling(sosfiltfilt(butter(2, 45, "highpass", fs=RATE, output="sos"), sound)))

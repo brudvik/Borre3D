@@ -173,14 +173,14 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
   Widerøe 32476. The market gardens of Per Jensen and Køltzow are described in Borreminne 2009, pp. 104–107. Which
   buildings were theirs follows from the drying house and the greenhouses, and from today's property numbers.
 - The cutting of today's road at the level crossing has been filled in. Raveien runs there as in the aerial photo of 1964.
+- The locomotive follows El 1 no. 2001 (Beagle84 2007, Wikimedia Commons, CC BY-SA 3.0). Inside the cab is assumed.
 - The saloon of the coaches follows photos of wooden local coaches at DigitaltMuseum (Norsk Jernbanemuseum): litra Co4c
-  in 1951 (JMF017308) and 1954 (JMF017303). The photos are only looked at, not used. They are black and white, so the
-  colours are assumed, and so is that such coaches ran on the Horten line.
+  in 1951 (JMF017308) and 1954 (JMF017303). Colours, hand brake, map, signs and which coaches ran here are assumed.
 - The whistle and the rolling train are from "EL1 2001 Norsk MuseumsTog", filmed at Bryn and published in 2008.
   Copyright (c) NjkJarle [https://www.youtube.com/watch?v=DJonIXu1KD0]. Used by agreement with the owner, who must be
   credited. The whistle is heard after the train has passed, so that it belongs to the El 1 is likely, not certain.
 - The whistle follows NSB's safety rules (Trykk 401, § 310, https://jernbane.net/norge/Trykk401/401_VI.html; edition
-  unknown): one long blast before a crossing and a station. The short blast when leaving for Skoppum is a choice.
+  unknown): one long blast before a crossing. That it sounds at every station, coming and leaving, is a choice.
 - `railway/moving-train.js` moves the boxes of the train in the register.
 - Ditches around the burial mounds: the shapes, with the banks of earth that lead across them, are in Kartverket's
   laser heights. Bjørn Myhre (Borreminne 1991, pp. 39 and 41) writes that about half of the earth in the mound he

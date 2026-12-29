@@ -8,7 +8,9 @@ import { announce } from '../hud/announce.js';
 import { stepInside, walkInside } from '../visitor/cabin-walk.js';
 import { boardVehicle, leaveVehicle } from '../visitor/passenger.js';
 import { BENCHES, benchPlaces } from './coach-seats.js';
-import { COACH_ENDS, COACH_FLOOR, COACH_LAMPS, vestibuleGlass } from './coach.js';
+import { COACH_LAMPS } from './coach-fittings.js';
+import { COACH_ENDS, COACH_FLOOR, vestibuleGlass } from './coach.js';
+import { CAB_LAMPS } from './locomotive-cab.js';
 import { train } from './moving-train.js';
 import { STATIONS } from './stations.js';
 import { doorsAreOpen, nextStop } from './timetable.js';
@@ -200,6 +202,11 @@ export function updateDoors(dt) {
     for (const { leaf, side, swing } of doors)
       leaf.rotation.y = side == platformSide ? swing * openness * openness * (3 - 2 * openness) * 1.45 : 0;
   }
+  const [locomotive] = train.vehicles;
+  const toEngine = Math.hypot(locomotive.group.position.x - state.x, locomotive.group.position.z + state.y);
+  locomotive.inside.visible = toEngine < 60;
+  locomotive.glass.look(toEngine < CLEAR_WITHIN);
+  switchLamps(CAB_LAMPS, false);
   switchLamps(COACH_LAMPS, true);
   if (isAboard) guidePassenger();
 }

@@ -124,7 +124,6 @@ const SURFACES = [
 
 /** Recordings, named as in `sound/`. */
 const SOUNDS = [
-  'whistle-short.wav',
   'whistle-long.wav',
   'train-rolling.wav',
   'bell.mp3',

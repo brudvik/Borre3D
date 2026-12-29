@@ -102,6 +102,7 @@ function placeVehicles() {
   record.title = direction > 0 ? 'Persontog mot Horten' : 'Persontog mot Skoppum';
   const move = phase == 'turning' ? rounds[at ? 1 : 0][turn.move] : null;
   parts.setHeadlights(move ? move.way : direction);
+  parts.setTailLamps(direction);
   parts.turnWheels(rolled);
 }
 

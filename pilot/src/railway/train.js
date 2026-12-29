@@ -7,8 +7,9 @@ import { random, randomBetween } from '../core/random.js';
 import { scene } from '../core/stage.js';
 import { bareGlass } from '../core/window-glass.js';
 import { buildCoach } from './coach.js';
+import { addCoupling, addTailLamps, COACH_WHEEL, TRUCK } from './coach-frame.js';
+import { addVan, GUARDS_VAN } from './guards-van.js';
 import { buildLocomotive } from './locomotive.js';
-import { arch, extrudeProfile } from './vehicle-parts.js';
 import { buildWheels } from './wheels.js';
 
 /**
@@ -43,7 +44,7 @@ function woodenBoards(baseColour, stripeColour) {
  *
  * @param {THREE.Material} insulatorMat - material of the insulators
  * @returns {Object} what moving-train.js moves: the vehicles with the locomotive first, half the length of the coaches,
- *   the distance from their middle to the locomotive, and functions that turn the wheels and set the headlights
+ *   the distance from their middle to the locomotive, and functions that turn the wheels and set the lamps
  */
 export function buildTrain(insulatorMat) {
   const darkSteel = paint('#2b2a27', { metalness: 0.3, roughness: 0.6 }),
@@ -59,80 +60,61 @@ export function buildTrain(insulatorMat) {
     vehicles.push({ group, offset, length, height });
     return group;
   };
-  const addWheels = (build, X, R) =>
-    axles.push({ vehicle: vehicles.length - 1, group: vehicles[vehicles.length - 1].group, X, R });
-  const addBuffers = (build, X) => {
-    const e = Math.sign(X);
-    build.box(0.16, 0.42, 2.5, blackMat, X, 0.82, 0);
-    for (const q of [-0.88, 0.88]) {
-      build.add(
-        new THREE.CylinderGeometry(0.075, 0.1, 0.42, 10),
-        blackMat,
-        X + e * 0.27,
-        1.04,
-        q,
-        0,
-        0,
-        Math.PI / 2,
-      );
-      build.add(
-        new THREE.CylinderGeometry(0.24, 0.24, 0.04, 18),
-        metalMat,
-        X + e * 0.49,
-        1.04,
-        q,
-        0,
-        0,
-        Math.PI / 2,
-      );
-    }
-    build.box(0.45, 0.1, 0.1, blackMat, X + e * 0.2, 0.95, 0);
-  };
-
+  const addWheels = (X, R, kind = 'rolling') =>
+    axles.push({ vehicle: vehicles.length - 1, group: vehicles[vehicles.length - 1].group, X, R, kind });
   const cabGlass = bareGlass();
   const group = addVehicle(0, 13, 4.2);
-  const setHeadlights = buildLocomotive({
-    group,
-    addWheels,
-    blackMat,
-    metalMat,
-    darkSteel,
-    addBuffers,
-    insulatorMat,
-    cabGlass,
-  });
+  const locomotive = buildLocomotive(group, addWheels, { blackMat, metalMat, darkSteel, insulatorMat });
+  Object.assign(vehicles[0], { inside: locomotive.inside, glass: locomotive.glass });
 
-  const trim = paint('#4a251c'),
+  const steel = paint('#4b4a45', { metalness: 0.4, roughness: 0.5 }),
+    trim = paint('#4a251c'),
     roof = paint('#77766f', { roughness: 0.8 }),
     [boards, vanBoards] = [woodenBoards('#6a3728'), woodenBoards('#643a30')];
   const half = TRAIN_SET.reduce((sum, { length }) => sum + length + COUPLING, -COUPLING) / 2;
   let end = half;
+  const tails = {};
   for (const type of TRAIN_SET) {
     const { length, pairs } = type;
     const coach = addVehicle(end - length / 2, length, 4.1);
     const build = createBuilder(0, 0, 0, 0);
     for (const e of [-1, 1]) {
-      addBuffers(build, e * (length / 2 + 0.02));
-      if (!pairs) addWheels(build, e * 2.9, 0.5);
-      else {
-        const X = e * (length / 2 - 3);
-        for (const k of [-1.1, 1.1]) addWheels(build, X + k, 0.48);
-        build.box(3, 0.22, 1.9, blackMat, X, 0.42, 0);
-        for (const q of [-1, 1]) build.box(2.7, 0.16, 0.08, blackMat, X, 0.52, q * 0.98);
-      }
+      build.box(0.14, 0.34, 2.5, blackMat, e * (length / 2 - 0.02), 0.86, 0);
+      addCoupling(build, e, length / 2 + 0.05, { blackMat, metalMat });
+      if (!pairs) addWheels(e * GUARDS_VAN.axle, GUARDS_VAN.wheel);
+      else for (const k of [-1, 1]) addWheels(e * (length / 2 - TRUCK.fromEnd) + k * TRUCK.half, COACH_WHEEL);
     }
-    const materials = { trim, roof, blackMat, metalMat, boards: pairs ? boards : vanBoards };
+    // the free end of the van, and of the last coach
+    if (!pairs || type.passage > 0) {
+      const way = pairs ? -1 : 1;
+      tails[way] = addTailLamps(build, way * (length / 2));
+    }
+    const materials = { trim, roof, blackMat, metalMat, steel, boards: pairs ? boards : vanBoards };
     if (pairs)
       Object.assign(vehicles[vehicles.length - 1], buildCoach(coach, type, materials), {
         pairs,
         passage: type.passage,
       });
     else addVan(build, length, { ...materials, glass: cabGlass });
-    addLettering(build, pairs ? 'N S B        2' : 'N S B', pairs ? 0 : 2.9);
+    addLettering(build, pairs ? 'N S B        2' : 'N S B', pairs ? -3.4 : 2.9);
     build.finish(coach);
     end -= length + COUPLING;
   }
-  return { vehicles, half, reach: half + 7.15, setHeadlights, turnWheels: buildWheels(axles, darkSteel) };
+  const turnWheels = buildWheels(axles);
+  return {
+    vehicles,
+    half,
+    reach: half + 7.15,
+    setHeadlights: locomotive.setHeadlights,
+    // red at the end that is last, when the locomotive is in front
+    setTailLamps: (direction) => {
+      for (const way of [-1, 1]) tails[way].emissiveIntensity = way == direction ? 0 : 1.4;
+    },
+    turnWheels: (rolled) => {
+      turnWheels(rolled);
+      locomotive.moveRods(rolled[0]);
+    },
+  };
 }
 
 /** Metres between two coaches. */
@@ -147,43 +129,6 @@ const TRAIN_SET = [
   { length: 17, pairs: 9, passage: -1 },
   { length: 17, pairs: 7, passage: 1 },
 ];
-
-/**
- * The guard's van.
- *
- * @param {Object} build - builder from createBuilder
- * @param {number} length - its length
- * @param {Object} materials - boards, trim, roof, blackMat and glass
- */
-function addVan(build, length, { boards, trim, roof, blackMat, glass }) {
-  const [half, w] = [length / 2, 1.5];
-  build.box(length, 0.26, 2.5, blackMat, 0, 0.98, 0);
-  build.box(length, 2.28, 2 * w, boards, 0, 1.2, 0);
-  extrudeProfile(build, arch(w + 0.08, 3.46, 3.98), -half - 0.12, half + 0.12, roof);
-  for (const q of [-1, 1]) {
-    build.box(length + 0.2, 0.09, 0.05, trim, 0, 3.42, q * (w + 0.06));
-    for (const [Y, height] of [
-      [1.98, 0.07],
-      [1.18, 0.1],
-    ])
-      build.box(length, height, 0.05, trim, 0, Y, q * (w + 0.015));
-    build.box(2.1, 2.08, 0.07, trim, -0.3, 1.26, q * (w + 0.02));
-    build.box(1.9, 1.95, 0.06, boards, -0.3, 1.32, q * (w + 0.045));
-    for (const k of [-1.2, 0.6]) build.box(0.05, 2, 0.05, blackMat, k, 1.3, q * (w + 0.08));
-    for (const X of [-half + 1.1, half - 1.2]) {
-      build.box(0.72, 0.7, 0.05, trim, X, 2.3, q * (w + 0.012));
-      build.box(0.58, 0.56, 0.04, glass, X, 2.37, q * (w + 0.03));
-    }
-    build.box(4.6, 0.05, 0.05, blackMat, 0.4, 3.36, q * (w + 0.08));
-  }
-  for (const e of [-1, 1]) {
-    build.box(0.1, 2.1, 0.95, trim, e * (half + 0.03), 1.24, 0);
-    build.box(0.05, 0.8, 0.5, glass, e * (half + 0.09), 2.25, 0);
-    build.box(0.5, 0.06, 1.1, blackMat, e * (half + 0.25), 1.14, 0);
-    build.add(new THREE.CylinderGeometry(0.09, 0.09, 0.24, 10), blackMat, e * (half - 1.4), 3.98, e * 0.45);
-    build.add(new THREE.CylinderGeometry(0.17, 0.17, 0.1, 12), blackMat, e * (half - 1.4), 4.12, e * 0.45);
-  }
-}
 
 /**
  * The letters of the railway on both sides of a coach.
