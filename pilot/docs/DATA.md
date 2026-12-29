@@ -25,7 +25,7 @@ The last three may be left out.
 
 | Code          | Feature                                                |
 | ------------- | ------------------------------------------------------ |
-| `T`, `t`      | window with a mullion and a transom, large and small   |
+| `T`, `t`      | window with a mullion and a transom, large and small. All windows but `Y` take a colour for the frame   |
 | `S`           | window with small panes at the top                     |
 | `F`           | plain window with two panes                            |
 | `G`           | wide window with three panes                           |

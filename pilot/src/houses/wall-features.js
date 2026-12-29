@@ -32,20 +32,21 @@ export function addFeature(house, face, side, [k, u, Y, W, H, f]) {
   if (WINDOW_SIZES[k]) {
     W = W || WINDOW_SIZES[k][0];
     H = H || WINDOW_SIZES[k][1];
+    const frames = f && k != 'Y' ? paint(f) : frameMat;
     const br = k == 'K' || k == 'k' ? 0.07 : 0.12;
-    part(W + 2 * br, H + 2 * br, 0.06, frameMat, 0, Y - br, 0.03);
+    part(W + 2 * br, H + 2 * br, 0.06, frames, 0, Y - br, 0.03);
     part(W, H, 0.05, house.isBare ? outhouseGlass() : windowMaterial(), 0, Y, 0.05);
-    const p = (a, c, g, j) => part(g, j, 0.05, frameMat, a, c, 0.062);
+    const p = (a, c, g, j) => part(g, j, 0.05, frames, a, c, 0.062);
     if (k == 'T' || k == 't') {
       p(0, Y, 0.07, H);
       p(0, Y + H * 0.66, W, 0.06);
-      part(W + 0.36, 0.06, 0.16, frameMat, 0, Y + H + br, 0.07);
+      part(W + 0.36, 0.06, 0.16, frames, 0, Y + H + br, 0.07);
     } else if (k == 'S') {
       p(0, Y, 0.07, H);
       for (const q of [-1, 1]) p((q * W) / 4, Y, 0.035, H);
       p(0, Y + H * 0.62, W, 0.05);
       p(0, Y + H * 0.81, W, 0.03);
-      part(W + 0.36, 0.06, 0.16, frameMat, 0, Y + H + br, 0.07);
+      part(W + 0.36, 0.06, 0.16, frames, 0, Y + H + br, 0.07);
     } else if (k == 'F') p(0, Y, 0.08, H);
     else if (k == 'Y') {
       p(0, Y + H * 0.62, W, 0.05);
@@ -53,13 +54,13 @@ export function addFeature(house, face, side, [k, u, Y, W, H, f]) {
         const m = paint(f ?? '#8e9990');
         part(0.4, H + 0.1, 0.05, m, q * (W / 2 + 0.36), Y - 0.05, 0.04);
         for (let i = 1; i < 7; i++)
-          part(0.32, 0.025, 0.02, frameMat, q * (W / 2 + 0.36), Y + (i * H) / 7, 0.07);
+          part(0.32, 0.025, 0.02, frames, q * (W / 2 + 0.36), Y + (i * H) / 7, 0.07);
       }
     } else if (k == 'G') {
       p(-W / 6 - 0.04, Y, 0.08, H);
       p(W / 6 + 0.04, Y, 0.08, H);
     } else if (k == 'k') p(0, Y, 0.05, H);
-    if (k != 'K') part(W + 0.34, 0.05, 0.17, frameMat, 0, Y - br - 0.03, 0.08);
+    if (k != 'K') part(W + 0.34, 0.05, 0.17, frames, 0, Y - br - 0.03, 0.08);
   } else if (k == 'N') {
     // a window with a pointed arch: the arch is built of strips that get narrower
     const spring = Y + H - 0.866 * W,
