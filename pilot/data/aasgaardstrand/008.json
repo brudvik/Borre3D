@@ -1,0 +1,40 @@
+{
+  "id": "AASGAARDSTRAND-008",
+  "title": "Hvit bungalow med blå skodder",
+  "facts": ["Nytt hus omkring 1960: hagen er fortsatt bar jord og stein på bildet fra sommeren 1960"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002628, 002655)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115472)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Hvit, lyseblå gavl og skodder, lyst platetak",
+  "address": "Bakkegata 12B",
+  "property": "112/73",
+  "buildings": [
+    {
+      "box": [447.4, -3803.2, -1.3, 9.7, 8.6, 3.7, 6.4],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#c9c8c2",
+      "base": 8.3,
+      "parts": { "plinth": 0.65, "gableColour": "#a9bfcb", "chimneys": [[1.8, -0.6, "white"]] },
+      "walls": {
+        "l-1": [
+          ["Y", 0.4, 1.9, 1.5, 1.4, "#8fb0c4"],
+          ["Y", 0.79, 2.0, 1.2, 1.1, "#8fb0c4"],
+          ["K", 0.79, 0.1, 0.6, 0.3],
+          ["W", 0.36, 0.5, 3.4, 1]
+        ],
+        "g1": [
+          ["Y", 0.24, 1.9, 1.2, 1.05, "#8fb0c4"],
+          ["Y", 0.79, 1.9, 1.2, 1.05, "#8fb0c4"],
+          ["k", 0.55, 4.3, 0.7, 0.5]
+        ],
+        "l1": [["T", 0.25, 1.9, 1.2, 1.1], ["T", 0.7, 1.9, 1.2, 1.1], ["D", 0.5, 0.5]]
+      }
+    }
+  ]
+}
