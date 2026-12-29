@@ -1,0 +1,64 @@
+{
+  "id": "BORRE-252",
+  "title": "Hus i utkanten av skogen ved Tonsåsen",
+  "facts": [
+    "Lite hus med uthus inntil, der jordet møter skogen",
+    "Plass, størrelse og tak er målt i flyfotoet fra 1964. Vegger, farge og vinduer er antatt"
+  ],
+  "sources": ["Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"],
+  "missing": ["Hvem som bodde her", "Når det ble bygd", "Skråfotoer av huset"],
+  "basis": "photo",
+  "address": "Fogdeveien 63B",
+  "property": "40/11",
+  "buildings": [
+    {
+      "box": [-1238.8, -22.8, 0.2, 9.6, 6.6, 3, 5.8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#a8a59c",
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[0, -0.2, "brick"]]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.16, 1.2, 1.2, 1.2],
+          ["D", 0.42, 0.35],
+          ["F", 0.64, 1.2, 1.2, 1.2],
+          ["F", 0.87, 1.2, 1.2, 1.2]
+        ],
+        "l-1": [
+          ["F", 0.15, 1.2, 1.2, 1.2],
+          ["F", 0.5, 1.2, 1.2, 1.2],
+          ["F", 0.85, 1.2, 1.2, 1.2]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.2, 1.2],
+          ["F", 0.7, 1.2, 1.2, 1.2],
+          ["F", 0.5, 3.55, 1.1, 1]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.2, 1.2, 1.2],
+          ["F", 0.7, 1.2, 1.2, 1.2],
+          ["F", 0.5, 3.55, 1.1, 1]
+        ]
+      }
+    },
+    {
+      "box": [-1242.2, -30.2, -1.35, 8, 6, 2.6, 4.8],
+      "shape": "gable",
+      "wall": "untreated",
+      "roof": "#8f8a82",
+      "isOutbuilding": true,
+      "parts": {
+        "boarded": true
+      },
+      "walls": {
+        "l1": [["G2", 0.4, 0.05, 1, 1.9]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ]
+}
