@@ -30,7 +30,7 @@ export const FLOWERS = {
   tallGrass: {
     form: 'stand',
     petals: ['#a29a6c', '#8f8b5c'],
-    greens: ['#6f8046', '#7e8f52', '#62733c', '#8a9459', '#a89d6d'],
+    greens: ['#8a9f58', '#9aae66', '#7c914b', '#a7ae70', '#bcb283'],
     size: 3,
     high: 0.72,
     wide: 1.5,
@@ -38,7 +38,7 @@ export const FLOWERS = {
   straw: {
     form: 'stand',
     petals: ['#b0a37a', '#9c8f67'],
-    greens: ['#a5986e', '#b5a87f', '#8f845c', '#7c8a50'],
+    greens: ['#bdb085', '#cbbe95', '#a99c72', '#95a463'],
     size: 3,
     high: 0.7,
     wide: 1.5,

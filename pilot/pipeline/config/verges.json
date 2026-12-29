@@ -2,7 +2,7 @@
   "roads": ["southEast", "shore", "moleRoad", "oldPierRoad", "southTrack", "trackLink", "flowerFarmRoad"],
   "crowned": ["southEast", "oldPierRoad", "southTrack", "trackLink", "flowerFarmRoad", "moleRoad"],
   "strips": [
-    {"road": "southEast", "after": 185, "reach": [2.2, 4.3], "plants": "verge", "spacing": 0.42},
+    {"road": "southEast", "after": 45, "reach": [2.2, 4.3], "plants": "verge", "spacing": 0.42},
     {"road": "southEast", "after": 480, "reach": [4.2, 6.2], "plants": "edge", "spacing": 1.3},
     {"road": "shore", "reach": [2.4, 4.6], "plants": "verge", "spacing": 0.4},
     {"road": "moleRoad", "reach": [1.9, 4.4], "plants": "verge", "spacing": 0.42},

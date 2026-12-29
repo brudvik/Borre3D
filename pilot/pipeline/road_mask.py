@@ -4,8 +4,8 @@ Each channel holds its own information:
 
 * red: gravel, as the distance to the edge
 * green: asphalt, as the distance to the edge
-* blue: 1 in wheel tracks, 0 in the strip between them, otherwise .3; at the crossroads it is the cobbles, and in the
-  park it is .5 where the grass is high
+* blue: 1 in wheel tracks, 0 in the strip between them, otherwise .3; at the crossroads it is the cobbles, and down
+  to Steinbrygga it is .5 where the grass is high
 """
 import hashlib
 
@@ -16,19 +16,13 @@ from .area import SCALE, X_MIN, Y_MAX
 from .files import read_config
 from .houses import clear_houses
 from .paths import DATA, WORK
-from .raster import NEAR, Canvas, blur
+from .raster import NEAR, Canvas, blur, signed_distance
 from .roads import ASPHALT, GRAVEL, near_roads, squares_mask
+from .verge_ground import mark_high_grass
 
 # Full colour resolution, since the channels are data and not a picture.
 JPEG_SETTINGS = [cv2.IMWRITE_JPEG_QUALITY, 93,
                  cv2.IMWRITE_JPEG_SAMPLING_FACTOR, cv2.IMWRITE_JPEG_SAMPLING_FACTOR_444]
-
-
-def signed_distance(mask, scale):
-    """Distance to the edge of a mask in metres: positive inside, negative outside."""
-    inside = (mask > .5).astype(np.uint8)
-    return (cv2.distanceTransform(inside, cv2.DIST_L2, 5)
-            - cv2.distanceTransform(1 - inside, cv2.DIST_L2, 5)) / scale
 
 
 def edge_distance(mask, scale):
@@ -114,6 +108,7 @@ def run():
     """Write data/road-mask-near.jpg at half the resolution of the ground texture."""
     cobbles = read_config("roads")["cobbles"]
     channels = road_channels(near_roads(), squares_mask(), NEAR, cobbles)
+    channels[..., 0] = mark_high_grass(channels[..., 0], NEAR)
     size = NEAR.width // 2, NEAR.height // 2
     small = cv2.resize((channels * 255).astype("f4"), size, interpolation=cv2.INTER_AREA)
     write_road_mask(DATA / "road-mask-near.jpg", small.astype(np.uint8))

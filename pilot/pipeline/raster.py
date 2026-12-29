@@ -20,6 +20,13 @@ def noise(rng, shape, sigma, strength):
     return blur(rng.normal(0, 1, shape).astype("f4"), sigma) * strength
 
 
+def signed_distance(mask, scale):
+    """Distance to the edge of a mask in metres: positive inside, negative outside."""
+    inside = (mask > .5).astype(np.uint8)
+    return (cv2.distanceTransform(inside, cv2.DIST_L2, 5)
+            - cv2.distanceTransform(1 - inside, cv2.DIST_L2, 5)) / scale
+
+
 def smooth_line(line):
     """Round the corners of a line with three passes of Chaikin's corner cutting."""
     line = np.array(line, float)

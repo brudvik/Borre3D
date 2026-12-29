@@ -1,9 +1,12 @@
 /**
- * @file High grass, cow parsley and nettles along the road to Steinbrygga, and lyme grass at the beach.
+ * @file High grass, cow parsley and nettles along the road to Steinbrygga and at the foot of the
+ * stone walls, and lyme grass at the beach.
  *
  * The aerial photo of 18 May 1964 shows where it was high and rough beside the road (pipeline/config/verges.json).
  * Which plants grew there is assumed: those that are common in such places, in the middle of May.
  */
+import { SCENE } from '../core/helpers.js';
+import { walkAlong } from '../core/meshes.js';
 import { createRandom } from '../core/random.js';
 import { growPlants } from '../outdoors/plant-cards.js';
 import { surfaceAt } from '../sound/ground-surface.js';
@@ -15,6 +18,7 @@ const VERGE_MIXES = {
   rough: { shares: { tallGrass: 0.42, straw: 0.32, cowParsley: 0.1, nettle: 0.16 }, high: 1 },
   edge: { shares: { tallGrass: 0.7, straw: 0.2, cowParsley: 0.1 }, high: 0.75 },
   meadow: { shares: { tallGrass: 0.74, straw: 0.26 }, high: 0.65 },
+  wall: { shares: { tallGrass: 0.68, straw: 0.16, nettle: 0.1, cowParsley: 0.06 }, high: 0.9 },
   shore: { shares: { lyme: 0.66, straw: 0.2, tallGrass: 0.14 }, high: 0.9 },
 };
 
@@ -31,15 +35,16 @@ const vergeRandom = createRandom(180564);
  * @param {string} place - from VERGE_MIXES
  * @param {number} x - metres east
  * @param {number} y - metres north
+ * @param {boolean} [isClear] - true when it is known that nothing else is there
  */
-function putPlant(plants, place, x, y) {
+function putPlant(plants, place, x, y, isClear = false) {
   const { shares, high } = VERGE_MIXES[place];
   const clump = Math.sin(x * 0.43 + y * 0.31) + Math.sin(x * 1.1 - y * 0.83) * 0.6;
   // the same kinds stand together
   let share = (vergeRandom() + Math.sin(x * 0.21 - y * 0.37) * 0.5 + 0.5) / 2;
   const name = Object.keys(shares).find((kind) => (share -= shares[kind]) < 0) ?? 'tallGrass';
   const size = high * (0.72 + clump * 0.16 + vergeRandom() * 0.4);
-  if (surfaceAt(x, y) == 'grass' && isFree(x, y)) plants.push([name, x, y, size]);
+  if (surfaceAt(x, y) == 'grass' && (isClear || isFree(x, y))) plants.push([name, x, y, size]);
 }
 
 /**
@@ -98,11 +103,32 @@ function plantOutline(plants, { outline, plants: place, spacing }) {
 }
 
 /**
+ * Plants the foot of a stone wall, where the scythe does not reach. Nothing grows in its openings.
+ *
+ * @param {Array[]} plants - as in putPlant
+ * @param {number[][]} line - the middle of the wall
+ */
+function plantFootOfWall(plants, line) {
+  walkAlong(
+    line,
+    (x, y, long, angle) => {
+      if (isFree(x, y)) return;
+      for (const side of [-1, 1]) {
+        const beside = (out) => [x - Math.sin(angle) * out * side, y + Math.cos(angle) * out * side];
+        if (isFree(...beside(1.2))) putPlant(plants, 'wall', ...beside(0.46 + vergeRandom() * 0.25), true);
+      }
+    },
+    0.55,
+  );
+}
+
+/**
  * Lets the grass grow high along the roads. Called when everything else is built, so that nothing grows through it.
  */
 export function plantVerges() {
   const plants = [];
   for (const strip of DATA.verges.strips) plantStrip(plants, strip);
   for (const place of DATA.verges.rough) plantOutline(plants, place);
+  for (const line of [...SCENE.stoneWalls, ...SCENE.parkWalls]) plantFootOfWall(plants, line);
   growPlants(plants, VERGE_SIGHT, 0.12);
 }

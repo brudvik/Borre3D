@@ -201,8 +201,9 @@ function createGrass(isOpen) {
     st *= mix(.62, 1.45, smoothstep(.3, .8, texture2D(noiseMap, q * .021).r));
     // lawns and the football pitch are mown: there the blue channel is .2
     ${isOpen ? 'st *= 1. - .62 * smoothstep(.13, .17, road.b) * (1. - smoothstep(.23, .27, road.b));' : ''}
-    // rough places and the sides of old roads are not mown at all: there it is .5
-    ${isOpen ? 'st *= 1. + 1.5 * smoothstep(.37, .47, road.b) * (.6 + .8 * seed.y) * step(road.r, .5);' : ''}
+    // rough places and the sides of old roads are not mown at all: there it is .5. In the village that is setts
+    st *= 1. + 1.5 * smoothstep(.37, .47, road.b) * (.6 + .8 * seed.y) * step(road.r, .5)
+      ${isOpen ? '' : '* step(60., q.x)'};
     ${isOpen ? '' : 'float close = 1. - texture2D(contactMap, uv2).r;\n    st *= 1. + .8 * smoothstep(.06, .3, close);'}
     ${
       isOpen

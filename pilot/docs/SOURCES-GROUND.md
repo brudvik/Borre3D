@@ -25,6 +25,7 @@ What the ground of the village is made from, besides what is in [SOURCES.md](SOU
   (`pipeline/config/verges.json`, step `verges`). A colour photo by Widerøe of 20 July 1963 shows the gravel reddish and
   brown. The size and place of each bush follow its dark spot in the photo, and are not exact. Which plants grew there is
   assumed: grass, last year's straw, cow parsley and nettles, and lyme grass at the beach.
+  So is the higher grass at the foot of the churchyard wall and the walls of the park.
 - Laser heights show today's road where the model has it. The photo of 1964 is up to 5 m off beside the road there.
 
 ## Spillemannshaugen (BORRE-024)

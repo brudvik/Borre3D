@@ -3,8 +3,7 @@ import numpy as np
 from scipy.spatial import cKDTree
 
 from .area import SCALE, X_MIN, Y_MAX
-from .raster import blur
-from .road_mask import signed_distance
+from .raster import blur, signed_distance
 from .roads import near_drives, roads_mask
 
 

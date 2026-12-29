@@ -15,6 +15,7 @@ from .paths import INPUTS, WORK
 from .photos import inside_frame, load_photo, on_ground, ortho_1964, rectify
 from .raster import NEAR, blur, noise
 from .road_paint import paint_roads
+from .verge_ground import paint_verges
 from .vicarage_ground import paint_vicarage_fields
 
 DEFAULT_GRASS = np.array([110, 122, 137], "f4")  # Lab
@@ -151,5 +152,6 @@ def run():
     texture = texture * (1 - open_ground) + _photo_without_memorial(photo) * open_ground
     texture = _lay_wood_floor(_grade(texture)).astype("f4")
     texture = paint_roads(paint_vicarage_fields(texture, NEAR))
+    paint_verges(texture, NEAR)
     image = cv2.cvtColor(np.clip(texture, 0, 255).astype(np.uint8), cv2.COLOR_LAB2BGR)
     write_jpeg(WORK / "ground-near-clean.jpg", image, 86)
