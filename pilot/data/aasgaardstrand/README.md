@@ -14,13 +14,14 @@ is never used again for another house.
 | `buildings[].isOutbuilding`, `isOld` | Sheds and garages, and houses with small-paned windows |
 | `buildings[].drawn` | True when the building is drawn by hand in `src/landmarks/` |
 | `buildings[].base` | Height of the ground floor above the sea. Without it, the house stands on the highest corner of the ground |
-| `buildings[].parts` | As in `house-parts.json`. `dormers` stand on the roof: `at`, `width`, `sill`, `eave`, `ridge`, `shape` (`gable` or `lean`), `back`, `features` |
+| `buildings[].parts` | As in `house-parts.json`. `dormers` stand on the roof: `at`, `width`, `sill`, `eave`, `ridge`, `shape` (`gable` or `lean`), `back`, `features`. `belfry` is a turret with a bell, in metres along the ridge from the middle. `hood` is a carved gable top: `side` (1 or -1), `half` and `out` |
 | `buildings[].walls` | Windows and doors on `l1`, `l-1`, `g1` and `g-1`, as in `facades.json` |
 | `garden.fences` | `[line, kind, height]`, where the kind is `boards`, `pickets`, `rail`, `grey`, `masonry` or `stone` |
 | `garden.hedges` | `[line, height, width]` |
 | `garden.flagpoles` | `[x, y, height]` |
 | `garden.goals` | Football goals: `[x, y, angle of the goal line]`. The pitch is on the right of it |
 | `garden.pumps` | Petrol pumps: `[x, y, angle]`. The dial is on the right |
+| `garden.bellFrames` | Bells in a frame on the ground: `[x, y, angle of the ridge]` |
 | `garden.trees` | `[species, x, y, height]` |
 | `garden.level` | `[height, edge]`: ground that was levelled, and its height above the sea |
 | `garden.clear` | Edges `[[x, y], …]` where trees from the measurements of our time are left out |

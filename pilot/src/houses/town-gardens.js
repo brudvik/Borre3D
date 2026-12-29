@@ -9,6 +9,7 @@ import { paint } from '../core/materials.js';
 import { obstacles, walkAlong } from '../core/meshes.js';
 import { groundHeight } from '../core/terrain.js';
 import { buildHedges, createHedgeMaterial } from '../vegetation/hedges.js';
+import { buildBellFrame } from './belfries.js';
 import { sharedTile } from './house-types.js';
 import { buildHotbeds, buildTownGlasshouse } from './market-gardens.js';
 import { TOWN } from './town-records.js';
@@ -129,6 +130,7 @@ export function buildTownGardens() {
     garden.flagpoles?.forEach(raiseFlagpole);
     garden.goals?.forEach(raiseGoal);
     garden.pumps?.forEach(setUpPump);
+    garden.bellFrames?.forEach(buildBellFrame);
     garden.hotbeds?.forEach(buildHotbeds);
     garden.glasshouses?.forEach(buildTownGlasshouse);
     hedges.push(...(garden.hedges ?? []));

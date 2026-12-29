@@ -4,6 +4,7 @@
 import { createBuilder } from '../core/builder.js';
 import { paint } from '../core/materials.js';
 import { addAnnex, addChimneys } from './annexes.js';
+import { addGableHood, addRidgeBelfry } from './belfries.js';
 import { addDormer } from './dormers.js';
 import { assumedFeatures } from './assumed-features.js';
 import { cutProfile } from './half-hips.js';
@@ -207,6 +208,8 @@ export function buildHouse(record, parts = PARTS[record.name] || {}, drawn = FAC
   for (const part of parts.raised || []) addRaisedPart(house, part);
   for (const dormer of parts.dormers || []) addDormer(house, dormer);
   for (const annex of parts.annexes || []) addAnnex(house, annex);
+  if (parts.belfry != null) addRidgeBelfry(house, parts.belfry);
+  if (parts.hood) addGableHood(house, parts.hood);
 
   if (name == 'toetasjes')
     build.face(
