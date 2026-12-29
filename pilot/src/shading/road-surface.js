@@ -21,11 +21,6 @@ export const ROAD_HEAD_GLSL = `
     return vec2(dot(east, channel), dot(south, channel)) * 3.3;
   }
 
-  // zero along the long cracks
-  float crackNoise(vec2 p) {
-    return texture2D(noiseMap, p * .037).r - texture2D(noiseMap, p * .061 + .5).g * .35 - .32;
-  }
-
   // asphalt: polished by wheels, mended, cracked, and with grit that the wheels sweep to the side
   vec3 asphaltColour(vec2 p, float inside, float tracks, float fine, float middle, float wide, float d, out vec3 tilt) {
     vec3 c = mix(vec3(.112, .103, .091), vec3(.168, .156, .137), wide * .55 + middle * .4);
@@ -45,15 +40,10 @@ export const ROAD_HEAD_GLSL = `
       c *= 1. - .3 * (1. - smoothstep(.002, .014, abs(edge)));
     }
     // long cracks where two kinds of noise meet, and a net of small ones near the edge
-    float n = crackNoise(p);
-    float crack = (1. - smoothstep(.0, .010, abs(n))) * smoothstep(.58, .76, texture2D(noiseMap, p * .011).r);
-    if (crack > .01) {
-      // where the noise is nearly level, the crack would curl up into small rings
-      vec2 steep = vec2(crackNoise(p + vec2(.3, 0.)), crackNoise(p + vec2(0., .3))) - n;
-      crack *= smoothstep(.030, .055, length(steep));
-    }
+    float n = texture2D(noiseMap, p * .013).r - texture2D(noiseMap, p * .021 + .5).g * .35 - .32 + (fine - .5) * .010;
+    float crack = (1. - smoothstep(.0, .004, abs(n))) * smoothstep(.58, .76, texture2D(noiseMap, p * .011).r);
     if (d < 22.) {
-      float tired = smoothstep(.50, .66, texture2D(noiseMap, p * .043 + .3).r) * (1. - smoothstep(.72, .95, inside));
+      float tired = smoothstep(.56, .62, texture2D(noiseMap, p * .013 + .3).r) * (1. - smoothstep(.72, .95, inside));
       crack = max(crack, (1. - smoothstep(.015, .055, pebble(p * 3.1 + (fine - .5) * .35).x)) * tired * near);
     }
     c *= 1. - .4 * crack;
