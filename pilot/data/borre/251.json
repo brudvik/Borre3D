@@ -1,0 +1,64 @@
+{
+  "id": "BORRE-251",
+  "title": "Hus på plassen i skogen",
+  "facts": [
+    "Lite hus på en ryddet plass inne i skogen, med uthus like ved og et jorde mot sørøst",
+    "Plass, størrelse og tak er målt i flyfotoet fra 1964. Vegger, farge og vinduer er antatt"
+  ],
+  "sources": ["Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"],
+  "missing": ["Hvem som bodde her", "Når det ble bygd", "Skråfotoer av huset"],
+  "basis": "photo",
+  "address": "Sandeveien 62B",
+  "property": "40/15",
+  "buildings": [
+    {
+      "box": [-1277.8, 60.9, -1.2, 10.4, 8.6, 3, 5.8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#8f8a82",
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[0, -0.2, "brick"]]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.16, 1.2, 1.2, 1.2],
+          ["D", 0.42, 0.35],
+          ["F", 0.64, 1.2, 1.2, 1.2],
+          ["F", 0.87, 1.2, 1.2, 1.2]
+        ],
+        "l-1": [
+          ["F", 0.15, 1.2, 1.2, 1.2],
+          ["F", 0.5, 1.2, 1.2, 1.2],
+          ["F", 0.85, 1.2, 1.2, 1.2]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.2, 1.2],
+          ["F", 0.7, 1.2, 1.2, 1.2],
+          ["F", 0.5, 3.55, 1.1, 1]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.2, 1.2, 1.2],
+          ["F", 0.7, 1.2, 1.2, 1.2],
+          ["F", 0.5, 3.55, 1.1, 1]
+        ]
+      }
+    },
+    {
+      "box": [-1284.3, 70.4, 0.45, 7.4, 4.4, 2.4, 4],
+      "shape": "gable",
+      "wall": "untreated",
+      "roof": "#a8a59c",
+      "isOutbuilding": true,
+      "parts": {
+        "boarded": true
+      },
+      "walls": {
+        "l1": [["G2", 0.4, 0.05, 1, 1.9]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ]
+}
