@@ -1,0 +1,64 @@
+{
+  "id": "BORRE-230",
+  "title": "Driftsbygningen på Køltzow gartneri",
+  "facts": [
+    "Hører til Køltzow gartneri, som startet i 1929. Sven Zettergren var bestyrer. Senere drev Isak Dahl og sønnen Odd gartneriet, og solgte grønnsaker og blomster på Torvet i Horten.",
+    "Lang bygning med lave drivhus og rader med drivbenker på sørsiden"
+  ],
+  "sources": [
+    "Borreminne 2009, s. 104–107, om gartneriene i Borre",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Adressebok for Vestfold fylke og Drammen 1960/61",
+    "Kart fra 1954 og 1964"
+  ],
+  "missing": ["Bilder av gartneriet", "Farge og vinduer", "Om det lave taket på sørsiden var av glass"],
+  "basis": "photo",
+  "address": "Steinbrygga 55",
+  "property": "15/6",
+  "buildings": [
+    {
+      "box": [254.6, -711.4, 0.974, 24.2, 8.4, 3.8, 6.9],
+      "shape": "gable",
+      "wall": "#e2dfd2",
+      "roof": "#97938a",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.35,
+        "chimneys": [[-5, 0.3, "brick"]]
+      },
+      "walls": {
+        "l-1": [
+          ["F", 0.1, 1.2, 1.1, 1],
+          ["L", 0.26, 0.1, 2.6, 2.6],
+          ["F", 0.42, 1.2, 1.1, 1],
+          ["F", 0.58, 1.2, 1.1, 1],
+          ["L", 0.74, 0.1, 2.6, 2.6],
+          ["F", 0.9, 1.2, 1.1, 1]
+        ],
+        "l1": [
+          ["F", 0.62, 1.2, 1.1, 1],
+          ["G2", 0.75, 0.1, 1.6, 2.1],
+          ["F", 0.88, 1.2, 1.1, 1]
+        ],
+        "g1": [
+          ["F", 0.25, 1.2, 1.1, 1],
+          ["F", 0.75, 1.2, 1.1, 1],
+          ["F", 0.5, 4.2, 1, 1]
+        ],
+        "g-1": [
+          ["L", 0.5, 0.1, 2.6, 2.6],
+          ["F", 0.5, 4.2, 1, 1]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "glasshouses": [
+      [[257.3, -716.9], [269.5, -724.1], 3.5],
+      [[255.5, -720], [267.7, -727.2], 3.5],
+      [[253.7, -723], [265.9, -730.2], 3.5]
+    ],
+    "hotbeds": [[256.6, -738.2, -0.54, 18, [-5.6, -3.4, -1.2, 1, 3.2, 5.4]]]
+  }
+}
