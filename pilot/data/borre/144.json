@@ -1,0 +1,92 @@
+{
+  "id": "BORRE-144",
+  "title": "Låven på Gannestad",
+  "facts": [
+    "Lang, rød låve med lyst tak, hvite vindskier og en rekke små vinduer oppe under takskjegget. En kjørebru med hvitkalket mur gikk inn i vestgavlen",
+    "Et lite tilbygg med hvitt tak sto på nordsiden i 1954",
+    "Låven ble revet sammen med de andre gamle husene på Gannestad. Et sykehjem og aldershjem åpnet her i mai 1964"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 22265 «Gannestad pleiehjem» fra 19. mai 1950 (Facebook-bildet fb_borre_086)",
+    "Widerøes skråfoto sett fra nordvest (Facebook-bildet fb_borre_084)",
+    "Loddrett flyfoto fra 1954 (norgeibilder.no)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hvilket år låven ble revet", "Hvordan nordsiden så ut"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [-396.2, -118.2, -0.3142, 47, 11.4, 4.4, 9],
+      "shape": "gable",
+      "wall": "red",
+      "roof": "lightGrey",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "annexes": [
+          {
+            "face": "l",
+            "from": 14,
+            "to": 20.5,
+            "out": 3,
+            "back": true,
+            "high": 3.1,
+            "low": 2.6,
+            "roofColour": "#dcd9cf",
+            "features": [["D", 0.5, 0.2]]
+          },
+          {
+            "face": "g",
+            "from": -1.9,
+            "to": 1.9,
+            "out": 9,
+            "back": true,
+            "high": 1.9,
+            "low": 0.15,
+            "wall": "#d8d5cb",
+            "roofColour": "#8d8573",
+            "sheet": true
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["K", 0.32, 3.3, 0.7, 0.6],
+          ["K", 0.375, 3.3, 0.7, 0.6],
+          ["K", 0.43, 3.3, 0.7, 0.6],
+          ["K", 0.485, 3.3, 0.7, 0.6],
+          ["K", 0.54, 3.3, 0.7, 0.6],
+          ["K", 0.595, 3.3, 0.7, 0.6],
+          ["K", 0.65, 3.3, 0.7, 0.6],
+          ["K", 0.705, 3.3, 0.7, 0.6],
+          ["K", 0.76, 3.3, 0.7, 0.6],
+          ["K", 0.815, 3.3, 0.7, 0.6],
+          ["K", 0.87, 3.3, 0.7, 0.6],
+          ["K", 0.925, 3.3, 0.7, 0.6],
+          ["L", 0.42, 0.1, 3, 2.8],
+          ["X", 0.36, 0.1, 1.6, 1.5, "#dcd9cf"],
+          ["D", 0.62, 0.2],
+          ["L", 0.8, 0.1, 3, 2.8]
+        ],
+        "l-1": [
+          ["L", 0.3, 0.1, 3, 2.8],
+          ["D", 0.5, 0.2],
+          ["K", 0.12, 1.4, 0.8, 0.7],
+          ["K", 0.2, 1.4, 0.8, 0.7],
+          ["K", 0.42, 1.4, 0.8, 0.7],
+          ["K", 0.58, 1.4, 0.8, 0.7]
+        ],
+        "g1": [
+          ["K", 0.3, 1.4, 0.8, 0.7],
+          ["K", 0.7, 1.4, 0.8, 0.7],
+          ["O", 0.5, 5.3, 1.2, 1.3]
+        ],
+        "g-1": [
+          ["X", 0.5, 1.9, 3.4, 3.2, "#5b2c28"],
+          ["K", 0.5, 6.4, 0.7, 0.7]
+        ]
+      }
+    }
+  ]
+}
