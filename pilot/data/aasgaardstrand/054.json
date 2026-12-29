@@ -1,0 +1,68 @@
+{
+  "id": "AASGAARDSTRAND-054",
+  "title": "Hvit villa med balkong",
+  "facts": ["Hvit villa med balkong over inngangen og utsikt over byen"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002694, H-007)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115596)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggen mot vest"],
+  "basis": "photo",
+  "address": "Nygårdsveien 2",
+  "property": "114/40",
+  "buildings": [
+    {
+      "box": [141.3, -3722.6, 1.36, 11.6, 8.4, 5, 8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#93504c",
+      "isOld": true,
+      "base": 36.2,
+      "parts": {
+        "plinth": 1.2,
+        "chimneys": [[-2.5, 0.2, "brick"], [2.5, 0.2, "brick"]],
+        "wings": [
+          {
+            "from": -2.05,
+            "to": 2.05,
+            "out": 0.6,
+            "eave": 6.3,
+            "ridge": 7.8,
+            "features": [
+              ["F", 0.27, 5, 0.5, 1.1],
+              ["F", 0.5, 5, 0.5, 1.1],
+              ["F", 0.73, 5, 0.5, 1.1],
+              ["A", 0.5, 4.1, 3, 0.8],
+              ["D", 0.5, 1.2],
+              ["k", 0.8, 2, 0.5, 1.1]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["T", 0.19, 2.3, 1.1, 1.5], ["T", 0.86, 2.3, 1.1, 1.5]],
+        "g1": [["T", 0.3, 2.3, 1, 1.4], ["T", 0.7, 2.3, 1, 1.4], ["T", 0.5, 5.2, 1, 1.2]],
+        "g-1": [["T", 0.3, 2.3, 1, 1.4], ["T", 0.7, 2.3, 1, 1.4], ["T", 0.5, 5.2, 1, 1.2]],
+        "l-1": [["T", 0.2, 2.3, 1, 1.4], ["T", 0.5, 2.3, 1, 1.4], ["T", 0.8, 2.3, 1, 1.4]]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [[[112.2, -3741], [134.4, -3716.2]], "stone", 1],
+      [[[141.8, -3702.8], [146, -3697.6], [150, -3697.2], [163, -3700]], "stone", 1]
+    ],
+    "trees": [
+      ["broadleaf", 146, -3706.5, 12],
+      ["broadleaf", 136, -3710, 9],
+      ["broadleaf", 152, -3712, 8],
+      ["fruit", 150, -3735, 4],
+      ["fruit", 140, -3737, 4],
+      ["fruit", 128, -3732, 4],
+      ["spruce", 158, -3706, 9]
+    ],
+    "flagpoles": [[152, -3726, 10]]
+  }
+}
