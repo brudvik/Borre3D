@@ -1,0 +1,28 @@
+{
+  "id": "BORRE-053",
+  "title": "Uthus",
+  "to": "1964-05-18",
+  "facts": [
+    "Rødt uthus på Widerøes fargebilde fra 1960. Plass, størrelse og takhøyde er målt i bildet",
+    "I flyfotoet fra mai 1964 er uthuset borte, og det er åpen gårdsplass her"
+  ],
+  "sources": ["Widerøes fargebilde nr. 2594 fra 1960", "Flyfoto 18. mai 1964, Norge i bilder"],
+  "missing": ["Hva bygningen ble brukt til", "Når den ble revet", "Bilder eller tegninger"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-15.605, 22.082, 1.86, 5.74, 5.75, 2.818, 4.951],
+      "shape": "gable",
+      "wall": "red",
+      "roof": "greyBrown",
+      "isOutbuilding": true,
+      "base": 30.45,
+      "parts": {
+        "wallColour": "#613a34"
+      },
+      "walls": {
+        "l-1": [["L", 0.5, 0.1, 1.8, 2]]
+      }
+    }
+  ]
+}

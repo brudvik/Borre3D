@@ -21,6 +21,7 @@ const STYLES = ['base', 'hud', 'controls', 'panels', 'contribute', 'touch', 'res
 
 /** Data files, by the name they have in the `DATA` object. */
 const DATA_FILES = [
+  'period',
   'buildings',
   'register',
   'facades',
@@ -101,7 +102,9 @@ const GROUND = [
 ];
 
 /** Areas with a road mask, named `road-mask-near` and so on. */
-const ROAD_MASKS = GROUND.filter((name) => !['far', 'wide', 'aasgaardstrand-wide', 'moss-town', 'east'].includes(name));
+const ROAD_MASKS = GROUND.filter(
+  (name) => !['far', 'wide', 'aasgaardstrand-wide', 'moss-town', 'east'].includes(name),
+);
 
 /** Photographed surfaces, in the order of the layers in `shading/photo-surface.js`. */
 const SURFACES = [

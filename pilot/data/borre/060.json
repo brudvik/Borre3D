@@ -1,0 +1,31 @@
+{
+  "id": "BORRE-060",
+  "title": "Uthus",
+  "to": "1964-05-18",
+  "facts": [
+    "Rødt uthus på Widerøes fargebilde fra 1960. Plass, størrelse og takhøyde er målt i bildet",
+    "Amundsens nye butikk (BORRE-288) kom på denne tomta. I flyfotoet fra mai 1964 er uthuset borte"
+  ],
+  "sources": ["Widerøes fargebilde nr. 2594 fra 1960", "Flyfoto 18. mai 1964, Norge i bilder"],
+  "missing": ["Hva bygningen ble brukt til", "Når den ble revet", "Bilder eller tegninger"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-40.142, 17.729, 1.746, 6.98, 5.517, 3.536, 5.289],
+      "shape": "gable",
+      "wall": "red",
+      "roof": "grey",
+      "isOutbuilding": true,
+      "base": 30.955,
+      "parts": {
+        "wallColour": "#5a3a33"
+      },
+      "walls": {
+        "g-1": [
+          ["k", 0.5, 3.7, 1.2, 0.5],
+          ["D", 0.4, 0.1]
+        ]
+      }
+    }
+  ]
+}

@@ -10,6 +10,7 @@
 import { signTexture, wallBox } from '../core/building-parts.js';
 import { createBuilder } from '../core/builder.js';
 import { paint, standardMaterial } from '../core/materials.js';
+import { isStanding } from '../core/period.js';
 import { shopGlass } from '../houses/shop-display.js';
 import { DOOR_GLASS, STEP_STONE } from '../houses/street-shops.js';
 import { storeNorth } from './facades.js';
@@ -151,6 +152,7 @@ function hangShopAwning(build) {
 
 /** Builds the new shop on the floor level of the old one. */
 export function buildSelfServiceShop() {
+  if (!isStanding('BORRE-288')) return;
   const [x, y, angle, , , base] = storeNorth.box;
   const build = createBuilder(x, y, base, angle);
   raiseShopWalls(build);

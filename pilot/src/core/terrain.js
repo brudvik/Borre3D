@@ -3,6 +3,7 @@
  */
 import { levelGardens, levelHarbour } from './harbour-ground.js';
 import { SCENE } from './helpers.js';
+import { STANDING_HOUSES } from './period.js';
 
 /**
  * Decodes a base64 string of 16-bit heights in centimetres.
@@ -20,7 +21,7 @@ function decodeHeights(base64) {
 export const EAST = DATA.east;
 
 /** Levelled gardens in Åsgårdstrand, from the files of the houses. */
-const LEVELLED = (DATA.town ?? []).flatMap(({ garden }) => garden?.level ?? []);
+const LEVELLED = STANDING_HOUSES.flatMap(({ garden }) => garden?.level ?? []);
 
 for (const g of [
   SCENE.nearTerrain,

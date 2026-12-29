@@ -8,6 +8,7 @@ import numpy as np
 from .camera import load_camera, pixel_rays
 from .files import read_config, read_json, write_json
 from .paths import DATA, INPUTS, WORK
+from .period import names_gone
 from .terrain import ground_height
 
 STYLE_KEYS = ("name", "shape", "wall", "roof")
@@ -99,8 +100,8 @@ def run():
     """Write work/houses.json (all houses), work/special-houses.json and data/buildings.json."""
     config = read_config("buildings")
     crops = read_config("photo-measurements")["crops"]
-    # Houses in the photos from 1960 that were gone by May 1964 are left out, too. They keep their numbers.
-    moves, left_out = config["moved"], config["duplicates"] + config["demolished"]
+    # Houses in the photos from 1960 that were gone by the day the model shows are left out, too.
+    moves, left_out = config["moved"], config["duplicates"] + names_gone()
     photo_houses = [house for house in read_json(INPUTS / "photo-houses.json")
                     if house["name"] not in left_out]
     map_houses = [map_house(house) for house in config["mapBuildings"]]

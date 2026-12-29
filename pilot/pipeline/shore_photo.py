@@ -3,11 +3,13 @@ import cv2
 import numpy as np
 
 from .files import read_image, read_json, write_json
-from .paths import AERIAL_SCREENSHOTS, DATA, WORK
+from .paths import AERIAL_SCREENSHOTS, WORK
+from .period import HOUSE_FILES, standing_houses
 from .raster import blur, noise
 
 PICTURE = AERIAL_SCREENSHOTS / "1964_vestfold/nib1964_steinbrygga_190_-810_780_-440.png"  # west, south, east, north
 WEST, NORTH, PIXELS_PER_METRE = 190, -440, 4
+PHOTO_DAY = "1964-05-18"
 SHADOW = -.62, .78  # metres of shadow to the east and north for each metre of height
 MARGIN = 1.6  # metres outside the walls
 TONES = WORK / "shore-tones.json"
@@ -16,8 +18,7 @@ TONES = WORK / "shore-tones.json"
 def _covered_ground(canvas):
     """Where houses, hotbeds and greenhouses hide the ground, from the files in data/borre."""
     outlines = []
-    for file in (DATA / "borre").glob("*.json"):
-        house = read_json(file)
+    for house in standing_houses(HOUSE_FILES, PHOTO_DAY):
         garden = house.get("garden", {})
         boxes = [building["box"] for building in house["buildings"]]
         for (x1, y1), (x2, y2), width, *_ in garden.get("glasshouses", []):

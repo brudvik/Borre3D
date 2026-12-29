@@ -12,12 +12,11 @@ from .area import ORIGIN_EAST, ORIGIN_NORTH
 from .files import read_config, read_json, write_json
 from .houses import load_houses
 from .paths import DATA, INPUTS, REGISTER_CSV
+from .period import HOUSE_FILES, TOWN_FILES, standing_houses
 from .register_entries import build_entries
 
 IDS_FILE = DATA / "register-ids.json"
 PREFIX = "BORRE-"
-HOUSE_FILES = DATA / "borre"  # houses with a file of their own, numbered by the name of the file
-TOWN_FILES = [DATA / "horten", DATA / "moss"]  # the same, with numbers of their own
 MAX_ADDRESS_DISTANCE = 4  # metres from the address point to the wall
 KEY_ORDER = ("name", "title", "facts", "sources", "missing", "boxes", "colours", "address", "property", "id",
              "formerId", "basis")
@@ -66,7 +65,7 @@ def add_addresses(entries):
 
 def _with_own_files(entries):
     """The register together with the houses that have files of their own, which take the place of older entries."""
-    houses = [read_json(file) for folder in [HOUSE_FILES, *TOWN_FILES] for file in sorted(folder.glob("*.json"))]
+    houses = [house for folder in [HOUSE_FILES, *TOWN_FILES] for house in standing_houses(folder)]
     numbers = {house["id"] for house in houses}
     for house in houses:
         house["boxes"] = [house["buildings"][0]["box"]]

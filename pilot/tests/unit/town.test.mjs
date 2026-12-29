@@ -9,6 +9,12 @@ import path from 'node:path';
 import { test } from 'node:test';
 import { REPOSITORY, readJson } from './files.mjs';
 
+globalThis.DATA = {};
+const { housesOn, numbersGoneBy, stoodOn } = await import('../../src/core/period.js');
+
+/** The day the model shows. */
+const { shown } = readJson('pilot/data/period.json');
+
 /** The folders: what the numbers in them begin with, and the area in metres: west, south, east and north. */
 const FOLDERS = {
   'pilot/data/aasgaardstrand': ['AASGAARDSTRAND', [-1700, -4520, 1100, -2500]],
@@ -75,15 +81,53 @@ test('every building in the files has sensible measures', () => {
   }
 });
 
-test('no two houses with files stand in the same place', () => {
-  const middles = town.flatMap(([file, { buildings }]) => buildings.map(({ box }) => [file, box]));
+test('the model shows a day between 1954 and 1964', () => {
+  assert.match(shown, /^\d{4}-\d{2}-\d{2}$/);
+  assert.ok(shown >= '1954' && shown < '1965', shown);
+});
+
+test('houses that came or went say when, as a year, a month or a day', () => {
+  for (const [file, house] of town)
+    for (const thing of [house, ...house.buildings]) {
+      for (const key of ['from', 'to'])
+        if (key in thing) assert.match(String(thing[key]), /^\d{4}(-\d{2}(-\d{2})?)?$/, `${file}: ${key}`);
+      if (thing.from && thing.to) assert.ok(thing.from < thing.to, `${file} is gone before it is built`);
+    }
+});
+
+test('a house is shown from the day it was built until the day it was gone', () => {
+  assert.ok(stoodOn({}, '1954-06-14'));
+  assert.ok(stoodOn({ from: '1961', to: '1964-05-19' }, '1964-05-18'));
+  assert.ok(!stoodOn({ from: '1964-05-19' }, '1964-05-18'));
+  assert.ok(!stoodOn({ to: '1964-05-18' }, '1964-05-18'));
+  const houses = [
+    { id: 'BORRE-001', buildings: [{ to: '1961' }, { from: '1962' }] },
+    { id: 'BORRE-002', to: '1961', buildings: [{}] },
+    { id: 'BORRE-003', buildings: [{ to: '1961' }] },
+    { id: 'BORRE-004', from: '1970', buildings: [{}] },
+  ];
+  assert.deepEqual(housesOn(houses, '1964'), [{ id: 'BORRE-001', buildings: [{ from: '1962' }] }]);
+  assert.deepEqual(
+    housesOn(houses, '1960').map(({ id }) => id),
+    ['BORRE-001', 'BORRE-002', 'BORRE-003'],
+  );
+  assert.deepEqual(numbersGoneBy(houses, '1964'), ['BORRE-002', 'BORRE-003']);
+});
+
+test('no two houses with files stand in the same place at the same time', () => {
+  // the dates of a building, or else those of its house
+  const middles = town.flatMap(([file, house]) =>
+    house.buildings.map(({ box, from = house.from ?? '', to = house.to ?? '9' }) => [file, box, from, to]),
+  );
   const isInside = ([x, y], [a, b, angle, length, width]) => {
     const [dx, dy, cos, sin] = [x - a, y - b, Math.cos(angle), Math.sin(angle)];
     return Math.abs(dx * cos + dy * sin) < length / 2 && Math.abs(dy * cos - dx * sin) < width / 2;
   };
-  const clashes = middles.flatMap(([file, box]) =>
+  const clashes = middles.flatMap(([file, box, from, to]) =>
     middles
-      .filter(([other, place]) => other > file && isInside(place, box))
+      .filter(
+        ([other, place, start, end]) => other > file && start < to && from < end && isInside(place, box),
+      )
       .map(([other]) => `${file} ${other}`),
   );
   assert.deepEqual(clashes, []);
@@ -93,5 +137,8 @@ test('every window of a dormer in Åsgårdstrand lies on the front of its dormer
   for (const [file, { buildings }] of town)
     for (const { sill, ridge, features = [] } of buildings.flatMap(({ parts }) => parts?.dormers ?? []))
       for (const [code, , bottom, , height] of features)
-        assert.ok(bottom >= sill && bottom + height <= ridge, `${file}: ${code} at ${bottom} in a dormer from ${sill}`);
+        assert.ok(
+          bottom >= sill && bottom + height <= ridge,
+          `${file}: ${code} at ${bottom} in a dormer from ${sill}`,
+        );
 });

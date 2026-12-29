@@ -4,6 +4,7 @@
  */
 import { isWithin } from '../core/harbour-ground.js';
 import { SCENE } from '../core/helpers.js';
+import { GONE_NUMBERS, STANDING_HOUSES } from '../core/period.js';
 import { groundHeight } from '../core/terrain.js';
 
 /** How far the ground floor is above the ground at the highest corner, in metres. */
@@ -87,7 +88,16 @@ function replaceBuilding(name, { box, base }) {
 }
 
 /** The records from the files, with their buildings on the ground. */
-export const TOWN = DATA.town;
+export const TOWN = STANDING_HOUSES;
+
+// a house that was gone by the day the model shows is not built from the pipeline's list, either
+for (const number of GONE_NUMBERS) {
+  const entry = DATA.register.findIndex(({ id }) => id == number);
+  if (entry < 0) continue;
+  const [{ name }] = DATA.register.splice(entry, 1);
+  const building = DATA.buildings.findIndex((record) => record.name == name);
+  if (building >= 0) DATA.buildings.splice(building, 1);
+}
 
 for (const house of TOWN) {
   house.buildings.forEach(settle);
