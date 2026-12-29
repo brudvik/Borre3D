@@ -18,7 +18,6 @@
       "shape": "gable",
       "wall": "#4b2f22",
       "roof": "#b0705a",
-      "base": 23.6,
       "parts": {
         "plinth": 0.9,
         "plinthColour": "#d8d4c8",
