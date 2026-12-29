@@ -1,0 +1,90 @@
+{
+  "id": "AASGAARDSTRAND-005",
+  "title": "Hvit villa ved strandpromenaden",
+  "facts": [
+    "Hvit villa i to etasjer over høy kjeller, med et framskutt midtparti med gavl mot fjorden",
+    "Hagen hadde hvit mur mot veien og høy flaggstang"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002627)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115458A, 115484)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Hvem som bodde her i 1960", "Veggene mot nord og vest"],
+  "basis": "photo",
+  "colours": "Hvitmalt, med brunt tegltak og røde mønepanner",
+  "address": "N C Nielsens gate 4",
+  "property": "113/21",
+  "buildings": [
+    {
+      "box": [460.05, -3726.55, 1.8, 15.8, 10.2, 7.15, 10.4],
+      "shape": "hip",
+      "wall": "white",
+      "roof": "#594a45",
+      "base": 4.2,
+      "parts": {
+        "plinth": 1.7,
+        "plinthColour": "#a9a69c",
+        "chimneys": [[-2.6, -0.3, "brick"], [3, -0.6, "brick"]],
+        "wings": [
+          {
+            "from": -3.2,
+            "to": 3.1,
+            "out": 1.9,
+            "eave": 6.9,
+            "ridge": 8.3,
+            "features": [
+              ["T", 0.2, 2.55, 1.0, 1.65],
+              ["T", 0.5, 2.55, 1.0, 1.65],
+              ["T", 0.8, 2.55, 1.0, 1.65],
+              ["T", 0.2, 5.65, 1.0, 1.1],
+              ["T", 0.5, 5.65, 1.0, 1.1],
+              ["T", 0.8, 5.65, 1.0, 1.1],
+              ["O", 0.5, 0.7, 0.45, 0.45]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.07, 2.55, 1, 1.65],
+          ["T", 0.175, 2.55, 1, 1.65],
+          ["T", 0.775, 2.55, 1, 1.65],
+          ["T", 0.895, 2.55, 1, 1.65],
+          ["T", 0.07, 5.75, 1, 1.1],
+          ["T", 0.175, 5.75, 1, 1.1],
+          ["T", 0.775, 5.75, 1, 1.1],
+          ["T", 0.895, 5.75, 1, 1.1],
+          ["O", 0.215, 0.5, 0.45, 0.9],
+          ["O", 0.8, 0.5, 0.5, 0.8]
+        ],
+        "g-1": [
+          ["T", 0.16, 2.55, 1, 1.6],
+          ["T", 0.72, 2.55, 1, 1.6],
+          ["T", 0.16, 5.75, 1, 1.1],
+          ["T", 0.72, 5.75, 1, 1.1]
+        ],
+        "g1": [
+          ["T", 0.25, 2.55, 1, 1.6],
+          ["T", 0.75, 2.55, 1, 1.6],
+          ["T", 0.25, 5.75, 1, 1.1],
+          ["T", 0.75, 5.75, 1, 1.1]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "clear": [[[450, -3715], [464, -3715], [470, -3746], [457, -3748]]],
+    "fences": [
+      [
+        [[463.8, -3714.6], [467.9, -3738], [467.6, -3743.5], [465, -3747], [461, -3748.8], [455.5, -3748.6]],
+        "masonry",
+        1.1
+      ]
+    ],
+    "flagpoles": [[461.5, -3743.5, 11]],
+    "hedges": [[[[466, -3735], [465.6, -3742.5]], 1, 0.9], [[[454.5, -3738], [455.5, -3746.5]], 1.2, 1]],
+    "trees": [["fruit", 458, -3741, 3.5]]
+  }
+}
