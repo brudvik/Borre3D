@@ -1,0 +1,83 @@
+{
+  "id": "AASGAARDSTRAND-127",
+  "title": "Hvitt hus med lyst tak ved graner",
+  "facts": ["Hvitt hus med lyst tak, og en rekke graner som le mot nord"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002667, 002675, 002693)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115457)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggen mot vest"],
+  "basis": "photo",
+  "colours": "Hvitt med lysegrått tak",
+  "address": "Ola Abrahamssons vei 4",
+  "property": "114/55",
+  "buildings": [
+    {
+      "box": [160.4, -3647.5, 1.48, 9.2, 8.2, 4.2, 7.4],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#c9c4b6",
+      "base": 34,
+      "parts": {
+        "plinth": 0.9,
+        "plinthColour": "#dcd8cc",
+        "chimneys": [[0.4, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -1.7,
+            "to": 0.7,
+            "out": 1.2,
+            "high": 3.4,
+            "low": 3,
+            "roof": "lean",
+            "wall": "white",
+            "features": [["D", 0.3, 0.4]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["T", 0.76, 1.8, 1.3, 1.4]],
+        "g1": [["T", 0.3, 1.8, 1.1, 1.3], ["T", 0.7, 1.8, 1.1, 1.3], ["T", 0.5, 4.8, 1.1, 1.1]],
+        "g-1": [["T", 0.3, 1.8, 1.1, 1.3], ["T", 0.7, 1.8, 1.1, 1.3], ["T", 0.5, 4.8, 1.1, 1.1]],
+        "l-1": [["T", 0.2, 1.8, 1.1, 1.2], ["T", 0.5, 1.8, 1.1, 1.2], ["T", 0.8, 1.8, 1.1, 1.2]]
+      }
+    },
+    {
+      "box": [161.5, -3636, -0.1, 7, 4.8, 2.5, 4.7],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#7f5a4e",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.2,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -3.2,
+            "to": 2.5,
+            "out": 1.8,
+            "high": 2.4,
+            "low": 1.8,
+            "roof": "lean",
+            "wall": "white"
+          }
+        ]
+      },
+      "walls": { "g1": [["D", 0.5, 0.05]] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["spruce", 141.5, -3628.5, 6],
+      ["spruce", 145, -3628.8, 6],
+      ["spruce", 148.5, -3628.3, 6.5],
+      ["spruce", 152, -3628.6, 6.5],
+      ["spruce", 155.5, -3628.2, 7],
+      ["spruce", 159.5, -3628.5, 8.5],
+      ["broadleaf", 166, -3654.5, 4]
+    ]
+  }
+}

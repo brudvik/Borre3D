@@ -1,0 +1,52 @@
+{
+  "id": "AASGAARDSTRAND-084",
+  "title": "Hvitt hus med frukthage ved dammene",
+  "facts": ["Hvitt hus med lyst tak ytterst mot jordene, med plen, flaggstang og en ung frukthage i rader"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002694)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115603)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggen mot vest"],
+  "basis": "photo",
+  "colours": "Hvitt med lysegrått tak",
+  "address": "Toldergata 12",
+  "property": "119/73",
+  "buildings": [
+    {
+      "box": [4.8, -3800.7, -1.57, 9.6, 8.4, 3.2, 7],
+      "shape": "gable",
+      "wall": "#ece8dc",
+      "roof": "#c3beae",
+      "base": 46,
+      "parts": { "plinth": 0.8, "plinthColour": "#b9b5a9", "chimneys": [[-1, 0, "dark"]] },
+      "walls": {
+        "l-1": [
+          ["F", 0.17, 1.6, 1, 1.1],
+          ["G", 0.68, 1.6, 1.7, 1.1],
+          ["K", 0.2, 0.1, 0.8, 0.4],
+          ["K", 0.75, 0.1, 0.8, 0.4]
+        ],
+        "g-1": [["F", 0.3, 1.6, 1.1, 1.1], ["F", 0.7, 1.6, 1.1, 1.1], ["F", 0.5, 4.4, 1.2, 1]],
+        "g1": [["F", 0.3, 1.6, 1.1, 1.1], ["D", 0.7, 0.5], ["F", 0.5, 4.4, 1.2, 1]],
+        "l1": [["F", 0.25, 1.6, 1.1, 1.1], ["F", 0.75, 1.6, 1.1, 1.1]]
+      }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[14.5, -3798.5, 10]],
+    "trees": [
+      ["fruit", 20, -3795, 2.6],
+      ["fruit", 23.7, -3795, 2.6],
+      ["fruit", 15, -3800.6, 2.6],
+      ["fruit", 19.4, -3802, 2.6],
+      ["fruit", 24.4, -3800.6, 2.6],
+      ["fruit", 14.4, -3806.2, 2.6],
+      ["fruit", 18.7, -3806.2, 2.6],
+      ["fruit", 23.7, -3806.2, 2.6],
+      ["fruit", 18, -3810.6, 2.6],
+      ["fruit", 22.5, -3810.6, 2.6]
+    ]
+  }
+}

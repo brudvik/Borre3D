@@ -1,0 +1,76 @@
+{
+  "id": "AASGAARDSTRAND-129",
+  "title": "Hvitt hus med to gavler mot hagen",
+  "facts": ["Hvitt trehus med to like gavler mot hagen og oransjerødt tegltak, der gata møter landeveien"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002675, 002693, H-007)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115596, 115597)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggen mot vest"],
+  "basis": "photo",
+  "colours": "Hvitt med oransjerødt tegltak. Rødt uthus",
+  "address": "Øistein Thurmans vei 1",
+  "property": "1/8",
+  "buildings": [
+    {
+      "box": [63.6, -3637.4, 1.12, 12.4, 6.4, 2.7, 5.3],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#aa6f58",
+      "isOld": true,
+      "base": 41.8,
+      "parts": {
+        "plinth": 0.4,
+        "chimneys": [[0.8, 0, "brick"]],
+        "wings": [
+          {
+            "from": -6.1,
+            "to": -2.3,
+            "out": 1.4,
+            "eave": 3,
+            "ridge": 5.3,
+            "features": [["T", 0.5, 1, 1.1, 1.4], ["T", 0.5, 3.3, 0.7, 0.8]]
+          },
+          {
+            "from": 2.2,
+            "to": 6.1,
+            "out": 1.4,
+            "eave": 3,
+            "ridge": 5.3,
+            "features": [["T", 0.5, 1, 1.1, 1.4], ["T", 0.5, 3.3, 0.7, 0.8]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["T", 0.42, 1, 1, 1.2], ["T", 0.56, 1, 1, 1.2]],
+        "g1": [["T", 0.5, 1, 1, 1.3]],
+        "g-1": [["T", 0.5, 1, 1, 1.3]],
+        "l-1": [["D", 0.5, 0.2], ["T", 0.2, 1, 1, 1.2], ["T", 0.8, 1, 1, 1.2]]
+      }
+    },
+    {
+      "box": [64.3, -3616.3, 1.3, 8, 3.6, 2.1, 2.5],
+      "shape": "gable",
+      "wall": "#7c2e31",
+      "roof": "#b3aca2",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "l1": [["k", 0.15, 1, 0.7, 0.7], ["F", 0.8, 1, 1.2, 0.6]] }
+    },
+    {
+      "box": [60.6, -3614.6, -0.27, 3.6, 3, 2.1, 3.6],
+      "shape": "gable",
+      "wall": "#7c2e31",
+      "roof": "#a06a58",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.1 }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[57.5, -3642.5, 9]],
+    "trees": [["broadleaf", 54.5, -3646.5, 9], ["fruit", 75, -3637, 4], ["fruit", 71, -3645.5, 4]]
+  },
+  "replaces": [[132.8, -3584.3], [73.2, -3641.9]]
+}

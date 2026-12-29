@@ -1,0 +1,68 @@
+{
+  "id": "AASGAARDSTRAND-087",
+  "title": "Hvit villa med glassveranda",
+  "facts": ["Villa med stor glassveranda og ark mot fjorden, og høy kjeller i skråningen"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002667, 002627)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115595)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggen mot gata"],
+  "basis": "photo",
+  "colours": "Hvit med rødbrunt tegltak og grønne kjellerdører",
+  "address": "Edvard Munchs gate 7",
+  "property": "114/23",
+  "buildings": [
+    {
+      "box": [332, -3634.1, -1.35, 9.6, 8.4, 5.2, 8.4],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#8f6455",
+      "isOld": true,
+      "base": 20.4,
+      "parts": {
+        "plinth": 1.3,
+        "plinthColour": "#8d8a84",
+        "chimneys": [[0, 0, "brick"]],
+        "wings": [
+          {
+            "from": -3.3,
+            "to": 1.1,
+            "out": 0.3,
+            "eave": 6.6,
+            "ridge": 8.4,
+            "back": true,
+            "features": [["T", 0.5, 5.2, 1.3, 1.3]]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": -4.1,
+            "to": 2.5,
+            "out": 2.1,
+            "high": 4.7,
+            "low": 3.9,
+            "roof": "gable",
+            "wall": "white",
+            "features": [
+              ["G", 0.17, 2.4, 1.7, 1.2],
+              ["G", 0.5, 2.4, 1.7, 1.2],
+              ["G", 0.83, 2.4, 1.7, 1.2],
+              ["X", 0.5, 0.1, 5.4, 1.2, "#4f6f63"]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [["T", 0.12, 2.7, 1, 1.3], ["T", 0.88, 2.7, 1, 1.3]],
+        "g-1": [["T", 0.3, 2.7, 1.1, 1.3], ["T", 0.7, 2.7, 1.1, 1.3], ["T", 0.5, 5.5, 1, 1.2]],
+        "g1": [["T", 0.3, 2.7, 1.1, 1.3], ["T", 0.7, 2.7, 1.1, 1.3], ["T", 0.5, 5.5, 1, 1.2]],
+        "l1": [["D", 0.5, 1.3], ["T", 0.2, 2.5, 1, 1.3], ["T", 0.8, 2.5, 1, 1.3]]
+      }
+    }
+  ],
+  "garden": { "trees": [["fruit", 346, -3632, 3.5], ["fruit", 349, -3638, 3.5], ["fruit", 343, -3629.5, 3]] }
+}

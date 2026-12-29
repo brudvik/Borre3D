@@ -1,0 +1,33 @@
+{
+  "id": "AASGAARDSTRAND-095",
+  "title": "Kremhvitt hus ved gata",
+  "facts": ["Lavt trehus med langsiden mot gata. I 1963 var langveggen gul"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002653, 002654)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115595)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Vinduene mot gata er skjult på bildene fra 1960", "Veggen mot vest"],
+  "basis": "photo",
+  "colours": "Kremhvitt med rødbrunt tegltak",
+  "address": "Edvard Munchs gate 16",
+  "property": "114/13",
+  "buildings": [
+    {
+      "box": [295.8, -3555.1, -1.45, 10.6, 7.8, 2.8, 6],
+      "shape": "gable",
+      "wall": "#e8dfc4",
+      "roof": "#91685c",
+      "isOld": true,
+      "base": 24.6,
+      "parts": { "plinth": 0.4, "chimneys": [[-0.6, 0, "brick"]] },
+      "walls": {
+        "l-1": [["T", 0.2, 1, 1.1, 1.4], ["T", 0.5, 1, 1.1, 1.4], ["T", 0.8, 1, 1.1, 1.4]],
+        "g-1": [["T", 0.45, 1.2, 1.1, 1.3], ["k", 0.5, 3.9, 0.6, 0.8]],
+        "g1": [["T", 0.4, 1.2, 1.1, 1.3]],
+        "l1": [["D", 0.5, 0.2], ["T", 0.2, 1.2, 1, 1.2], ["T", 0.8, 1.2, 1, 1.2]]
+      }
+    }
+  ]
+}

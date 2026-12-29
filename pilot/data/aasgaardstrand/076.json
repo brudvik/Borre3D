@@ -1,0 +1,48 @@
+{
+  "id": "AASGAARDSTRAND-076",
+  "title": "Mørkerødt hus ved Nygårdsveien",
+  "facts": ["Lite hus kledd med mørkerødt panel, med takopplett mot øst"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002694, H-007)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115596, 115603)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)"
+  ],
+  "missing": ["Veggen mot vest"],
+  "basis": "photo",
+  "colours": "Mørkerødt med lyse vinduer og grått tak",
+  "address": "Nygårdsveien 4",
+  "property": "119/15",
+  "buildings": [
+    {
+      "box": [73, -3764.9, -1.36, 8.4, 6.6, 3.2, 5.9],
+      "shape": "gable",
+      "wall": "#5b2a2e",
+      "roof": "#8b867e",
+      "base": 41.4,
+      "parts": {
+        "plinth": 0.4,
+        "trim": "#8a4a44",
+        "chimneys": [[-1.6, -0.3, "dark"]],
+        "dormers": [
+          {
+            "at": 0.9,
+            "width": 2,
+            "sill": 3.7,
+            "eave": 4.6,
+            "ridge": 5.6,
+            "shape": "lean",
+            "back": true,
+            "features": [["F", 0.5, 3.8, 1.4, 0.6]]
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [["F", 0.2, 1.2, 1.3, 1.1], ["D", 0.45, 0.3], ["F", 0.8, 1.2, 1.3, 1.1]],
+        "g-1": [["F", 0.5, 1.2, 1.2, 1.1], ["F", 0.5, 3.8, 1, 0.8]],
+        "g1": [["F", 0.35, 1.2, 1.2, 1.1], ["F", 0.5, 3.8, 1, 0.8]],
+        "l1": [["F", 0.3, 1.2, 1.2, 1.1], ["F", 0.7, 1.2, 1.2, 1.1]]
+      }
+    }
+  ],
+  "garden": { "trees": [["broadleaf", 64.5, -3761.5, 6], ["broadleaf", 82, -3772, 6], ["spruce", 66, -3770, 5]] }
+}

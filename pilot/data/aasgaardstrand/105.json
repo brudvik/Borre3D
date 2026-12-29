@@ -1,0 +1,48 @@
+{
+  "id": "AASGAARDSTRAND-105",
+  "title": "Hvitt hus med langt takopplett",
+  "facts": ["Hvitt hus med langt, lavt takopplett mot fjorden"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002675, 002667)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115456)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggen mot vest"],
+  "basis": "photo",
+  "colours": "Hvitt med grått tak",
+  "address": "Falkestien 4",
+  "property": "114/54",
+  "buildings": [
+    {
+      "box": [229.3, -3640, 1.44, 9.6, 8.4, 3.9, 7.5],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#8b8d8f",
+      "base": 30.2,
+      "parts": {
+        "plinth": 0.9,
+        "plinthColour": "#dad7cd",
+        "chimneys": [[0, 0, "brick"]],
+        "dormers": [
+          {
+            "at": 0.2,
+            "width": 5.4,
+            "sill": 4.7,
+            "eave": 5.7,
+            "ridge": 7.2,
+            "shape": "lean",
+            "features": [["F", 0.22, 4.95, 0.7, 0.5], ["F", 0.5, 4.95, 0.7, 0.5], ["F", 0.78, 4.95, 0.7, 0.5]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["F", 0.22, 2.2, 1.1, 1.2], ["F", 0.75, 2.2, 1.1, 1.2], ["K", 0.75, 0.4, 1.3, 0.4]],
+        "g-1": [["F", 0.28, 1.9, 1.1, 1.1], ["F", 0.72, 1.9, 1.1, 1.1], ["F", 0.5, 4.8, 1.2, 1.1]],
+        "g1": [["F", 0.28, 1.9, 1.1, 1.1], ["F", 0.72, 1.9, 1.1, 1.1], ["F", 0.5, 4.8, 1.2, 1.1]],
+        "l-1": [["F", 0.28, 1.9, 1.1, 1.1], ["F", 0.72, 1.9, 1.1, 1.1], ["D", 0.5, 1]]
+      }
+    }
+  ],
+  "garden": { "hedges": [[[[239.5, -3647], [238.5, -3631], [237.4, -3626.5]], 2.4, 1.2]] }
+}

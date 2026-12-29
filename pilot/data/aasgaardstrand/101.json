@@ -1,0 +1,63 @@
+{
+  "id": "AASGAARDSTRAND-101",
+  "title": "Lyst hus med valmtak i svingen",
+  "facts": ["Lavt hus med valmtak på den trekantede tomta der Bugges gate svinger, med glassveranda i enden"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002654, 002626)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115470)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggen mot sørvest"],
+  "basis": "photo",
+  "colours": "Lys blågrått med blekt rødt tak",
+  "address": "Bugges gate 6",
+  "property": "114/31",
+  "buildings": [
+    {
+      "box": [374.7, -3599.8, -0.96, 13, 8.4, 3.4, 5.7],
+      "shape": "hip",
+      "wall": "#d3d6d6",
+      "roof": "#b08f86",
+      "isOld": true,
+      "base": 11.9,
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[0.8, -0.6, "dark"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -3,
+            "to": 3,
+            "out": 1.9,
+            "high": 3.2,
+            "low": 2.6,
+            "roof": "lean",
+            "wall": "#d3d6d6",
+            "roofColour": "#c9c7bf",
+            "features": [["G", 0.18, 1, 1.6, 1.3], ["G", 0.5, 1, 1.6, 1.3], ["G", 0.82, 1, 1.6, 1.3]]
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [["G", 0.25, 1.2, 1.7, 1.2], ["T", 0.65, 1.2, 1, 1.2], ["D", 0.45, 0.4]],
+        "l1": [["T", 0.2, 1.2, 1.1, 1.3], ["T", 0.5, 1.2, 1.1, 1.3], ["T", 0.8, 1.2, 1.1, 1.3]],
+        "g-1": [["T", 0.5, 1.2, 1.2, 1.3]]
+      }
+    },
+    {
+      "box": [366.8, -3589.6, -1, 8.4, 5.2, 3.6, 5.7],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#7d5f56",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.3 },
+      "walls": {
+        "l-1": [["D", 0.5, 0.1], ["k", 0.2, 1.6, 0.6, 0.7], ["k", 0.8, 1.6, 0.6, 0.7]],
+        "g-1": [["T", 0.3, 1.2, 0.9, 1], ["T", 0.7, 1.2, 0.9, 1], ["k", 0.5, 3.7, 0.6, 0.6]]
+      }
+    }
+  ],
+  "replaces": [[356.8, -3588.3]]
+}

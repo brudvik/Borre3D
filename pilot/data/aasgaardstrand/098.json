@@ -1,0 +1,69 @@
+{
+  "id": "AASGAARDSTRAND-098",
+  "title": "Lite hvitt hus i skråningen",
+  "facts": ["Lite, hvitt hus på høy grunnmur mellom Edvard Munchs gate og Bugges gate"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002667)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115471, 115595)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Adressen", "Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Hvitt med brunt tegltak",
+  "buildings": [
+    {
+      "box": [341.8, -3621.7, -1.4, 7.4, 6.2, 4.6, 7.4],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#8f6a5e",
+      "isOld": true,
+      "base": 19.3,
+      "parts": {
+        "plinth": 1.1,
+        "plinthColour": "#8d8a84",
+        "chimneys": [[0, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": 1.7,
+            "to": 4.1,
+            "out": 1.9,
+            "high": 3.9,
+            "low": 3,
+            "roof": "lean",
+            "wall": "white",
+            "roofColour": "#b0705a",
+            "features": [["T", 0.5, 1.6, 0.9, 1]]
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [["T", 0.35, 2.1, 1, 1.4], ["T", 0.62, 2.1, 1, 1.4]],
+        "g-1": [["T", 0.35, 2.1, 1, 1.4], ["T", 0.45, 4.9, 0.9, 1.1]],
+        "g1": [["T", 0.5, 2.1, 1, 1.4]],
+        "l1": [["D", 0.5, 1]]
+      }
+    },
+    {
+      "box": [334.4, -3615.5, -1.5, 6.8, 3.6, 2.2, 2.6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#b7bcc0",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "l-1": [["D", 0.3, 0.05]] }
+    },
+    {
+      "box": [360, -3618, -1.35, 5.2, 4, 2.2, 3],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#a99a92",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "l-1": [["F", 0.5, 1, 0.9, 0.7]] }
+    }
+  ],
+  "garden": { "trees": [["fruit", 352, -3625, 3.5], ["fruit", 347, -3614, 3.5], ["broadleaf", 354.5, -3616, 5]] }
+}

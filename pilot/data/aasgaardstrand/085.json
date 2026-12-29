@@ -1,0 +1,35 @@
+{
+  "id": "AASGAARDSTRAND-085",
+  "title": "Røde uthus på jordet",
+  "facts": ["To små uthus mellom kjøkkenhagene"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002675, H-007)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115596)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)"
+  ],
+  "missing": ["Hva de ble brukt til"],
+  "basis": "photo",
+  "colours": "Mørkerødt og brunt med grått tak",
+  "address": "Grev Wedels gate 10B",
+  "property": "1/6",
+  "buildings": [
+    {
+      "box": [79.2, -3713, 1.32, 4, 3.4, 2.1, 3.1],
+      "shape": "gable",
+      "wall": "#7a2733",
+      "roof": "#8b867e",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "g1": [["F", 0.5, 0.9, 0.9, 0.8]], "l1": [["D", 0.4, 0.05]] }
+    },
+    {
+      "box": [70, -3702.6, -0.2, 6.4, 3.8, 2.1, 2.9],
+      "shape": "gable",
+      "wall": "#7a5a48",
+      "roof": "#8b867e",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "l1": [["D", 0.5, 0.05]] }
+    }
+  ]
+}

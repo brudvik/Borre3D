@@ -1,0 +1,60 @@
+{
+  "id": "AASGAARDSTRAND-081",
+  "title": "Hvitt hus med bratt tak",
+  "facts": ["Etterkrigshus med bratt, grått tak som går lenger ned over stua enn over resten av huset"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002675, H-007)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115597, 115603)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggen mot vest"],
+  "basis": "photo",
+  "colours": "Kremhvitt med grått tak",
+  "address": "Grev Wedels gate 12C",
+  "property": "1/10",
+  "buildings": [
+    {
+      "box": [30.3, -3731, -1.65, 8.3, 7.4, 3.7, 7.4],
+      "shape": "gable",
+      "wall": "#e6e1d2",
+      "roof": "#77726c",
+      "base": 43.8,
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[-1, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": -4.15,
+            "to": 0,
+            "out": 1.1,
+            "high": 3.7,
+            "low": 2.66,
+            "roof": "lean",
+            "wall": "#e6e1d2",
+            "roofColour": "#77726c",
+            "features": [["G", 0.5, 0.9, 1.6, 1.4]]
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [["G", 0.76, 1.6, 1.5, 1.3]],
+        "l1": [["D", 0.45, 0.5], ["F", 0.2, 1.3, 1.1, 1.2], ["F", 0.8, 1.3, 1.1, 1.2]],
+        "g-1": [["F", 0.3, 1.3, 1.1, 1.2], ["F", 0.7, 1.3, 1.1, 1.2], ["F", 0.5, 4.2, 1.2, 1.1]],
+        "g1": [["F", 0.3, 1.3, 1.1, 1.2], ["F", 0.38, 4.2, 1.1, 1.1], ["k", 0.62, 4.3, 0.5, 0.8]]
+      }
+    },
+    {
+      "box": [24, -3722.8, -1.65, 4.4, 3.4, 2.3, 3.9],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#77726c",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "l1": [["D", 0.4, 0.05]], "l-1": [["k", 0.5, 1, 0.8, 0.9]] }
+    }
+  ],
+  "garden": { "trees": [["broadleaf", 43, -3726, 6], ["fruit", 40, -3737, 3.5], ["fruit", 44, -3732, 3.5]] }
+}

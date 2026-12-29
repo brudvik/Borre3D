@@ -1,0 +1,52 @@
+{
+  "id": "AASGAARDSTRAND-067",
+  "title": "Hvitt hus ovenfor Munchs hus",
+  "facts": ["To hvite hus med røde tegltak rett over veien for Munchs hus, nesten skjult av hagetrær"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002652)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (HTK-115458B, 115468, 115481)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Vinduene er delvis anslått, fordi trærne skjuler veggene"],
+  "basis": "photo",
+  "address": "Edvard Munchs gate 26",
+  "property": "2/270",
+  "buildings": [
+    {
+      "box": [259.1, -3385.9, 1.47, 12.4, 7.2, 2.9, 5.8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#8d544b",
+      "isOld": true,
+      "parts": { "plinth": 0.5, "chimneys": [[0, 0.2, "brick"]] },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1.1, 1, 1.3],
+          ["T", 0.32, 1.1, 1, 1.3],
+          ["T", 0.68, 1.1, 1, 1.3],
+          ["T", 0.88, 1.1, 1, 1.3],
+          ["D", 0.5, 0.5]
+        ],
+        "g-1": [["T", 0.3, 1.1, 0.9, 1.3], ["T", 0.7, 1.1, 0.9, 1.3], ["T", 0.5, 3.6, 0.8, 1]]
+      }
+    },
+    {
+      "box": [254.4, -3373.4, -0.1, 8.6, 8, 2.8, 5.8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#8d544b",
+      "isOld": true,
+      "parts": { "plinth": 0.5, "chimneys": [[0.8, 0.2, "brick"]] },
+      "walls": { "g1": [["T", 0.4, 3.6, 0.8, 1.1], ["T", 0.3, 1, 0.9, 1.2], ["T", 0.7, 1, 0.9, 1.2]] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 267, -3372, 6],
+      ["broadleaf", 268.5, -3392, 5],
+      ["broadleaf", 255, -3398, 6],
+      ["broadleaf", 247, -3384, 7]
+    ]
+  }
+}

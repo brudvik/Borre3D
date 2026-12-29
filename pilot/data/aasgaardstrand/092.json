@@ -1,0 +1,69 @@
+{
+  "id": "AASGAARDSTRAND-092",
+  "title": "Brunt hus med hage i terrasser",
+  "facts": ["Brunmalt mot fjorden og hvitt i gavlen, med glassrom, takopplett og terrassehage bak steinmur"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002653, 002654)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115595)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggen mot gata"],
+  "basis": "photo",
+  "colours": "Brunt mot øst, hvite gavler og lyst rødt tak",
+  "address": "Edvard Munchs gate 13",
+  "property": "114/14",
+  "buildings": [
+    {
+      "box": [310.2, -3553.5, -1.46, 10, 8.8, 4.5, 7.9],
+      "shape": "gable",
+      "wall": "#6b4a38",
+      "roof": "#a07a70",
+      "isOld": true,
+      "base": 22.7,
+      "parts": {
+        "plinth": 0.4,
+        "gableColour": "white",
+        "trim": "white",
+        "chimneys": [[-0.3, -0.2, "white"]],
+        "dormers": [
+          {
+            "at": 2.2,
+            "width": 4.2,
+            "sill": 5,
+            "eave": 6.3,
+            "ridge": 7.5,
+            "shape": "lean",
+            "back": true,
+            "features": [["G", 0.4, 5.2, 1.4, 0.9]]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": -0.4,
+            "to": 5,
+            "out": 2,
+            "high": 4.2,
+            "low": 3.1,
+            "roof": "lean",
+            "wall": "#6b4a38",
+            "roofColour": "#a07a70",
+            "features": [["G", 0.45, 1, 2, 1.4]]
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [["S", 0.27, 2.4, 1.2, 1.2], ["L", 0.4, 0.6, 1.2, 2]],
+        "g-1": [["T", 0.35, 2.5, 1.1, 1.3], ["T", 0.7, 2.5, 1.1, 1.3], ["T", 0.5, 5.4, 1, 1.2]],
+        "g1": [["T", 0.3, 2.5, 1.1, 1.3], ["T", 0.7, 2.5, 1.1, 1.3], ["T", 0.5, 5.4, 1, 1.2]],
+        "l1": [["T", 0.2, 2.4, 1.1, 1.3], ["T", 0.8, 2.4, 1.1, 1.3], ["D", 0.5, 1.4]]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [[[[317.5, -3546.5], [329.5, -3546], [331.5, -3551], [327, -3556.5]], "stone", 1.1]],
+    "trees": [["fruit", 321, -3549, 3.5], ["broadleaf", 325, -3560, 5]]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "AASGAARDSTRAND-116",
+  "title": "Hvitt hus med takterrasse i svingen",
+  "facts": [
+    "Sammensatt hvitt hus med mange takflater og takterrasse over utbygget, bak en hvit mur som følger svingen"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002654, 002626)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115470)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest"],
+  "basis": "photo",
+  "colours": "Hvitt med lysegrått tak, oransje tegl på den bakerste delen",
+  "address": "Bugges gate 5A",
+  "property": "113/24",
+  "buildings": [
+    {
+      "box": [374.7, -3631, 0.4, 10.4, 5.8, 4.5, 7],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#d3cfc5",
+      "isOld": true,
+      "base": 11.4,
+      "parts": {
+        "plinth": 0.4,
+        "chimneys": [[1, 0, "brick"]],
+        "wings": [
+          {
+            "from": -4.6,
+            "to": -0.4,
+            "out": 1.4,
+            "eave": 4.3,
+            "ridge": 6.6,
+            "features": [["T", 0.5, 1.2, 1.1, 1.2], ["T", 0.5, 4, 0.9, 1]]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -1.9,
+            "to": 1.9,
+            "out": 1.8,
+            "high": 3.7,
+            "low": 3.6,
+            "roof": "deck",
+            "wall": "white",
+            "features": [["F", 0.5, 1.1, 1.1, 1.1]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["T", 0.7, 1.3, 1, 1.2], ["T", 0.88, 1.3, 1, 1.2]],
+        "g-1": [["T", 0.5, 1.3, 1.1, 1.2]],
+        "l-1": [["T", 0.3, 1.3, 1, 1.2], ["T", 0.7, 1.3, 1, 1.2]]
+      }
+    },
+    {
+      "box": [372.7, -3623.8, 0.38, 8.6, 5.4, 3.1, 5.4],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#a8674e",
+      "isOld": true,
+      "base": 12.2,
+      "parts": {
+        "plinth": 0.3,
+        "chimneys": [],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -2.5,
+            "to": 2.5,
+            "out": 3.6,
+            "high": 2.9,
+            "low": 2.2,
+            "roof": "lean",
+            "wall": "white",
+            "roofColour": "#d3cfc5",
+            "features": [["k", 0.5, 1, 0.6, 0.6]]
+          }
+        ]
+      },
+      "walls": { "l1": [["T", 0.3, 1, 1, 1.2], ["T", 0.7, 1, 1, 1.2]], "l-1": [["T", 0.5, 1, 1, 1.2]] }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[369, -3640.5, 9]],
+    "trees": [["broadleaf", 363.5, -3643, 6], ["fruit", 373, -3638, 4], ["fruit", 368, -3634.5, 3.5]]
+  }
+}

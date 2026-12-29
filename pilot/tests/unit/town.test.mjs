@@ -85,3 +85,10 @@ test('no two houses with files stand in the same place', () => {
   );
   assert.deepEqual(clashes, []);
 });
+
+test('every window of a dormer in Åsgårdstrand lies on the front of its dormer', () => {
+  for (const [file, { buildings }] of town)
+    for (const { sill, ridge, features = [] } of buildings.flatMap(({ parts }) => parts?.dormers ?? []))
+      for (const [code, , bottom, , height] of features)
+        assert.ok(bottom >= sill && bottom + height <= ridge, `${file}: ${code} at ${bottom} in a dormer from ${sill}`);
+});

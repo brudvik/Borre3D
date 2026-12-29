@@ -1,0 +1,82 @@
+{
+  "id": "AASGAARDSTRAND-062",
+  "title": "Sveitservilla med tårn",
+  "facts": [
+    "Hvit sveitservilla med et lite tårn med spisst, rødt tak, og en framskutt gavl med fire høye vinduer i hver etasje mot fjorden"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002652, 002653)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115468, 115469)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot gata og mot nord"],
+  "basis": "photo",
+  "colours": "Hvit med brunt tegltak, rødt tak på tårnet",
+  "address": "Edvard Munchs gate 23",
+  "property": "114/38",
+  "buildings": [
+    {
+      "box": [305.4, -3445.8, -1.27, 12.8, 9.6, 4.7, 8.6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#71564f",
+      "isOld": true,
+      "base": 16.8,
+      "parts": {
+        "plinth": 0.3,
+        "plinthColour": "#8b8782",
+        "chimneys": [[-1.6, 0.2, "dark"], [1.4, 0.2, "dark"]],
+        "wings": [
+          {
+            "from": -5.6,
+            "to": -0.2,
+            "out": 2.2,
+            "eave": 4,
+            "ridge": 6.7,
+            "back": true,
+            "features": [
+              ["T", 0.16, 3.1, 0.95, 1.5],
+              ["T", 0.385, 3.1, 0.95, 1.5],
+              ["T", 0.615, 3.1, 0.95, 1.5],
+              ["T", 0.84, 3.1, 0.95, 1.5],
+              ["T", 0.16, 0.25, 0.95, 1.7],
+              ["T", 0.385, 0.25, 0.95, 1.7],
+              ["T", 0.615, 0.25, 0.95, 1.7],
+              ["T", 0.84, 0.25, 0.95, 1.7]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [["T", 0.55, 1.1, 0.9, 1.6], ["T", 0.78, 1.1, 0.9, 1.6]],
+        "g1": [["T", 0.3, 1.1, 0.9, 1.6], ["T", 0.7, 1.1, 0.9, 1.6], ["T", 0.5, 4.6, 0.9, 1.3]],
+        "l1": [["T", 0.2, 1.1, 0.9, 1.6], ["T", 0.8, 1.1, 0.9, 1.6], ["D", 0.5, 0.4]],
+        "g-1": [["T", 0.3, 1.1, 0.9, 1.6], ["T", 0.7, 1.1, 0.9, 1.6], ["T", 0.5, 4.6, 0.9, 1.3]]
+      }
+    },
+    {
+      "box": [302.8, -3452.2, -1.27, 2.4, 2.4, 6.8, 9.6],
+      "shape": "hip",
+      "wall": "white",
+      "roof": "#a5524a",
+      "isOld": true,
+      "base": 16.8,
+      "parts": { "plinth": 0.3, "chimneys": [] },
+      "walls": {
+        "g1": [["F", 0.5, 1.4, 0.7, 1.5], ["k", 0.5, 4.6, 0.6, 0.8]],
+        "l1": [["F", 0.5, 1.4, 0.7, 1.5], ["k", 0.5, 4.6, 0.6, 0.8]],
+        "l-1": [["k", 0.5, 4.6, 0.6, 0.8]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 314, -3438, 8],
+      ["broadleaf", 298, -3429, 7],
+      ["broadleaf", 318, -3449, 6],
+      ["broadleaf", 311, -3429, 10]
+    ],
+    "fences": [[[[311, -3455], [317.5, -3447], [313, -3434]], "stone", 1.2]]
+  }
+}

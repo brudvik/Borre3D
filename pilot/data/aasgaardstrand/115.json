@@ -1,0 +1,58 @@
+{
+  "id": "AASGAARDSTRAND-115",
+  "title": "Lyseblått hus med ark",
+  "facts": ["Langt trehus med ark over inngangen mot sør og takopplett bak"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002667, 002627)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115595)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggen mot vest"],
+  "basis": "photo",
+  "colours": "Blekt blått med rødbrunt tegltak",
+  "address": "Falkestien 3",
+  "property": "114/25",
+  "buildings": [
+    {
+      "box": [275.9, -3631.9, 0.23, 13.6, 8.2, 3.6, 7],
+      "shape": "gable",
+      "wall": "#cdd6dc",
+      "roof": "#a0624c",
+      "isOld": true,
+      "base": 28.4,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-3, 0, "brick"], [3, 0, "brick"]],
+        "wings": [
+          {
+            "from": -2.2,
+            "to": 2.2,
+            "out": 1.2,
+            "eave": 5.2,
+            "ridge": 7,
+            "features": [
+              ["T", 0.5, 3.9, 1.2, 1.3],
+              ["D", 0.5, 0.4],
+              ["T", 0.18, 1.2, 0.8, 1.4],
+              ["T", 0.82, 1.2, 0.8, 1.4]
+            ]
+          }
+        ],
+        "raised": [{"from": -5.8, "to": -1, "eave": 5.4, "back": true}]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.1, 1.2, 1.1, 1.5],
+          ["T", 0.24, 1.2, 1.1, 1.5],
+          ["T", 0.76, 1.2, 1.1, 1.5],
+          ["T", 0.9, 1.2, 1.1, 1.5]
+        ],
+        "g1": [["T", 0.3, 1.2, 1.1, 1.5], ["T", 0.75, 1.2, 1.1, 1.5], ["T", 0.5, 4.2, 1.1, 1.3]],
+        "g-1": [["T", 0.3, 1.2, 1.1, 1.5], ["T", 0.7, 1.2, 1.1, 1.5], ["T", 0.5, 4.2, 1.1, 1.3]],
+        "l-1": [["T", 0.2, 1.2, 1.1, 1.3], ["T", 0.4, 1.2, 1.1, 1.3], ["F", 0.25, 4, 1.1, 1], ["D", 0.6, 0.3]]
+      }
+    }
+  ],
+  "garden": { "trees": [["broadleaf", 285.5, -3624, 8], ["broadleaf", 264.5, -3640, 6]] }
+}

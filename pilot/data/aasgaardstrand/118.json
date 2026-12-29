@@ -1,0 +1,51 @@
+{
+  "id": "AASGAARDSTRAND-118",
+  "title": "Hvitt hus innerst i havna",
+  "facts": ["Hvitt trehus rett ovenfor kysttårnet på brygga, med åpne skodder og hvit pipe"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002625, 002654)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115470)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggen mot vest"],
+  "basis": "photo",
+  "colours": "Hvitt med rødt tegltak",
+  "address": "Havnegata 12",
+  "property": "114/4",
+  "buildings": [
+    {
+      "box": [390.8, -3551.9, -1.4, 10.6, 7.2, 3.5, 6.4],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#a3705c",
+      "isOld": true,
+      "base": 3.9,
+      "parts": { "plinth": 0.6, "chimneys": [[-1.6, 0, "white"]] },
+      "walls": {
+        "l-1": [["T", 0.24, 1.5, 1.1, 1.4], ["T", 0.57, 1.5, 1.1, 1.4], ["T", 0.82, 1.5, 1.1, 1.4]],
+        "g-1": [["G", 0.55, 1.4, 1.6, 1.2], ["T", 0.5, 4, 0.9, 1.1]],
+        "g1": [["T", 0.3, 1.4, 1, 1.3], ["T", 0.7, 1.4, 1, 1.3]],
+        "l1": [["T", 0.2, 1.4, 1, 1.2], ["T", 0.8, 1.4, 1, 1.2], ["D", 0.5, 0.5]]
+      }
+    },
+    {
+      "box": [388.6, -3542.2, -1.4, 5, 4.4, 2.3, 4.1],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#6f5953",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.2 },
+      "walls": { "l-1": [["k", 0.5, 1, 0.8, 0.8]], "g1": [["D", 0.5, 0.05]] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 397.5, -3547.5, 4],
+      ["broadleaf", 385.5, -3563, 6],
+      ["broadleaf", 392, -3568, 6],
+      ["fruit", 388, -3574, 4]
+    ]
+  }
+}

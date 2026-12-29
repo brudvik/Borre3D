@@ -1,0 +1,63 @@
+{
+  "id": "AASGAARDSTRAND-064",
+  "title": "Hvit villa i vinkel",
+  "facts": ["Hvit villa med framskutt gavl og en glassveranda med oransje tegltak mot fjorden"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002652, 002653)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115469)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggen mot gata"],
+  "basis": "photo",
+  "address": "Edvard Munchs gate 21",
+  "property": "114/7",
+  "buildings": [
+    {
+      "box": [315.6, -3470.4, -1.14, 10.4, 7.8, 4, 7.5],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#6e5a58",
+      "isOld": true,
+      "base": 15.6,
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[-1, 0.2, "white"]],
+        "wings": [
+          {
+            "from": 0.6,
+            "to": 5.2,
+            "out": 1.6,
+            "eave": 4.4,
+            "ridge": 6.9,
+            "back": true,
+            "features": [["T", 0.45, 3.5, 1.1, 1.2], ["T", 0.25, 1.0, 0.85, 1.3], ["T", 0.7, 1.0, 0.85, 1.3]]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -4.6,
+            "to": 0,
+            "out": 1.9,
+            "high": 3.4,
+            "low": 2.5,
+            "back": true,
+            "roofColour": "#b5694a",
+            "features": [["G", 0.6, 1, 2, 1.3]]
+          }
+        ]
+      },
+      "walls": {
+        "g1": [["T", 0.35, 3.6, 0.8, 1.0], ["T", 0.65, 3.6, 0.8, 1.0], ["G", 0.52, 1.2, 1.5, 1]],
+        "l1": [["T", 0.2, 1.2, 1, 1.3], ["T", 0.7, 1.2, 1, 1.3], ["D", 0.45, 0.5]],
+        "g-1": [["T", 0.3, 1.2, 0.9, 1.3], ["T", 0.7, 1.2, 0.9, 1.3], ["T", 0.5, 3.7, 0.9, 1.1]]
+      }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[307.5, -3461.5, 12]],
+    "fences": [[[[304.5, -3471], [309.5, -3488]], "boards", 1]],
+    "trees": [["fruit", 325, -3472, 4], ["broadleaf", 304.5, -3464, 4]]
+  }
+}

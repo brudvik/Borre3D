@@ -1,0 +1,81 @@
+{
+  "id": "AASGAARDSTRAND-088",
+  "title": "Hvitt hus med balkong mot gata",
+  "facts": [
+    "Hvitt hus med ark og liten balkong rett mot gata, revet eller bygd om siden",
+    "Bak huset lå et rødt uthus og en grå, umalt bu"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002667, 002627)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115595)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)"
+  ],
+  "missing": ["Veggen mot vest"],
+  "basis": "photo",
+  "colours": "Hvitt med rødbrunt tegltak",
+  "address": "Edvard Munchs gate 8",
+  "property": "114/20",
+  "buildings": [
+    {
+      "box": [312, -3621.1, -1.34, 10.4, 8.2, 3, 7],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#8f6455",
+      "isOld": true,
+      "base": 22.7,
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [[-0.3, 0, "brick"]],
+        "wings": [
+          {
+            "from": 0,
+            "to": 3.7,
+            "out": 0.2,
+            "eave": 4.9,
+            "ridge": 6.8,
+            "back": true,
+            "features": [["T", 0.5, 3.8, 1, 1.2]]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": -0.4,
+            "to": 2.6,
+            "out": 1.3,
+            "high": 1.1,
+            "low": 1,
+            "roof": "deck",
+            "wall": "white"
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [["G", 0.27, 1.2, 1.5, 1.3], ["D", 0.6, 0.9], ["T", 0.9, 1.3, 1.1, 1.3]],
+        "g-1": [["T", 0.3, 1.3, 1.1, 1.3], ["T", 0.7, 1.3, 1.1, 1.3], ["T", 0.5, 4, 1.1, 1.3]],
+        "g1": [["T", 0.3, 1.3, 1.1, 1.3], ["T", 0.7, 1.3, 1.1, 1.3], ["T", 0.5, 4, 1.1, 1.3]],
+        "l1": [["T", 0.3, 1.3, 1.1, 1.3], ["T", 0.7, 1.3, 1.1, 1.3]]
+      }
+    },
+    {
+      "box": [303.3, -3619.5, -1.45, 6.4, 3.2, 2.1, 2.8],
+      "shape": "gable",
+      "wall": "#7a2a30",
+      "roof": "#8f6455",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "l-1": [["k", 0.2, 1, 0.7, 0.5], ["k", 0.85, 1, 0.7, 0.5], ["D", 0.5, 0.05]] }
+    },
+    {
+      "box": [296, -3625.7, 0.02, 7, 4.6, 3, 5.2],
+      "shape": "gable",
+      "wall": "#6d6660",
+      "roof": "#7d655c",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.2 },
+      "walls": { "g1": [["D", 0.5, 0.1]] }
+    }
+  ]
+}

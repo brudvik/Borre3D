@@ -1,0 +1,38 @@
+{
+  "id": "AASGAARDSTRAND-109",
+  "title": "Hvitt hus på hjørnet av Falkestien",
+  "facts": ["Etterkrigshus i rekken av nye hus langs Falkestien, med lyst eternittak"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002667, 002627)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115455, 115456, 115595)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggen mot vest"],
+  "basis": "photo",
+  "colours": "Hvitt med lysegrått tak",
+  "address": "Falkestien 12",
+  "property": "114/45",
+  "buildings": [
+    {
+      "box": [240.3, -3590.8, 1.44, 10, 8.4, 4.2, 8.1],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#cdcac1",
+      "base": 28.4,
+      "parts": { "plinth": 1, "plinthColour": "#dad7cd", "chimneys": [[-0.4, 1, "white"]] },
+      "walls": {
+        "l1": [
+          ["F", 0.27, 2.1, 1.1, 1.1],
+          ["G", 0.76, 2.1, 1.7, 1.1],
+          ["K", 0.27, 0.3, 0.9, 0.4],
+          ["K", 0.62, 0.3, 0.9, 0.4]
+        ],
+        "g-1": [["F", 0.28, 1.9, 1.1, 1.1], ["F", 0.72, 1.9, 1.1, 1.1], ["F", 0.5, 4.8, 1.2, 1.1]],
+        "g1": [["F", 0.28, 1.9, 1.1, 1.1], ["F", 0.72, 1.9, 1.1, 1.1], ["F", 0.5, 4.8, 1.2, 1.1]],
+        "l-1": [["F", 0.28, 1.9, 1.1, 1.1], ["F", 0.72, 1.9, 1.1, 1.1], ["D", 0.5, 1]]
+      }
+    }
+  ],
+  "garden": { "fences": [[[[247.5, -3603.5], [248.8, -3590], [247.5, -3576]], "boards", 1]] }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "AASGAARDSTRAND-111",
+  "title": "Hvitt hus bak den store kastanjen",
+  "facts": ["Hvitt hus med mørkt tegltak, nesten skjult bak en stor kastanje ved gata"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002653, 002654)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115595)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Det meste av huset er skjult av trær, så vinduene er delvis antatt"],
+  "basis": "photo",
+  "colours": "Hvitt med mørkt tak. Rødt uthus",
+  "address": "Edvard Munchs gate 20",
+  "property": "114/11",
+  "buildings": [
+    {
+      "box": [288, -3514.8, -1.08, 8.6, 7.4, 2.7, 6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#6d5a57",
+      "isOld": true,
+      "base": 22.7,
+      "parts": { "plinth": 0.4, "chimneys": [[0, 0, "brick"]] },
+      "walls": {
+        "l-1": [["T", 0.35, 1.1, 1, 1.3], ["T", 0.62, 1.1, 1, 1.3]],
+        "g-1": [["T", 0.5, 1.1, 1, 1.3]],
+        "g1": [["T", 0.35, 1.1, 1, 1.3], ["T", 0.7, 1.1, 1, 1.3], ["k", 0.5, 3.8, 0.7, 0.8]],
+        "l1": [["D", 0.5, 0.2], ["T", 0.2, 1.1, 1, 1.2], ["T", 0.8, 1.1, 1, 1.2]]
+      }
+    },
+    {
+      "box": [280.2, -3512.8, -1.08, 7, 5.6, 2.4, 4.4],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#6d5a57",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": { "plinth": 0.2 },
+      "walls": { "l1": [["D", 0.5, 0.1]] }
+    },
+    {
+      "box": [277.6, -3505.3, 0.42, 7, 4.6, 2.3, 2.7],
+      "shape": "gable",
+      "wall": "#6b2f33",
+      "roof": "#cbc9c2",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.1 },
+      "walls": { "l1": [["D", 0.4, 0.05]] }
+    }
+  ],
+  "garden": {
+    "trees": [["broadleaf", 294, -3512, 11], ["broadleaf", 274, -3520, 7]],
+    "fences": [[[[270.8, -3499.6], [280, -3498.6], [289, -3498.2]], "boards", 1.2]]
+  }
+}
