@@ -1,0 +1,77 @@
+"""The scrub and the small woods in Åsgårdstrand, for data/scrub.json.
+
+The aerial photo of 1960 was taken before the leaves came out, and the search in aasgaardstrand_town_trees.py finds only
+the trees that are dark in it. The colour photos of Widerøe from the summers of 1960 and 1963 show the slopes covered in
+leaves. The outlines of what was overgrown are in config/aasgaardstrand.json (``scrub``), from those photos. Inside them,
+the gaps between the trees that were found one by one are filled here, first where the aerial photo is darkest. So the
+extent is known, but the place of each of these trees is assumed.
+"""
+import numpy as np
+from scipy.spatial import cKDTree
+
+from .aasgaardstrand_photo import ROUTE, route_photo
+from .aasgaardstrand_town_trees import _corners, _town_files
+from .files import read_config, read_json, write_json
+from .paths import DATA
+from .raster import blur
+from .west_terrain import dense
+
+STEP = .8  # metres between the places that are tried
+SMALL = 4.5  # lower than this, it is a bush without a trunk
+BIRCHES = .16
+
+
+def _known(files, scene):
+    """The trees that are already in the model, with room for their crowns."""
+    planted = [tree[1:4] for file in files for name in ("trees", "bushes")
+               for tree in (file.get("garden") or {}).get(name, [])]
+    found = [tree[1:4] for tree in scene["westTrees"]]
+    return np.array(planted + found, float)
+
+
+def _taken(config, files):
+    """Where nothing grows: houses with some room around them, streets and yards."""
+    taken = ROUTE.draw_polygons([_corners(b["box"]) for f in files for b in f["buildings"]]) > 127
+    taken |= ROUTE.draw_polygons([yard[0] for yard in config["yards"]]) > 127
+    return taken
+
+
+def _fill(place, darkness, known, rng):
+    """New trees in one outline: ``spacing`` metres apart, with heights between ``low`` and ``high``."""
+    points = np.array(place["outline"], float)
+    (west, south), (east, north) = points.min(0), points.max(0)
+    x, y = (values.ravel() for values in np.meshgrid(np.arange(west, east, STEP), np.arange(south, north, STEP)))
+    x, y = (values + rng.uniform(-STEP / 2, STEP / 2, len(x)) for values in (x, y))
+    rows, columns = ((ROUTE.north - y) * ROUTE.scale).astype(int), ((x - ROUTE.west) * ROUTE.scale).astype(int)
+    inside = (ROUTE.draw_polygons([place["outline"]]) > 127)[rows, columns] & ~np.isnan(darkness[rows, columns])
+    x, y, dark = x[inside], y[inside], darkness[rows, columns][inside]
+    placed, trees = known[:, :2].tolist(), []
+    old = cKDTree(known[:, :2])
+    gap, nearest = place["spacing"], old.query(np.c_[x, y])[0]
+    for i in np.argsort(-dark - rng.random(len(x)) * 25):
+        room = gap * rng.uniform(.8, 1.25)
+        if nearest[i] < room or trees and min(np.hypot(x[i] - t[1], y[i] - t[2]) for t in trees) < room:
+            continue
+        high = rng.uniform(place["low"], place["high"])
+        kind = "bush" if high < SMALL else "birch" if rng.random() < BIRCHES else "broadleaf"
+        trees.append([kind, round(float(x[i]), 1), round(float(y[i]), 1), round(float(high), 1)])
+    return trees, np.array(placed + [t[1:3] for t in trees], float)
+
+
+def run():
+    """Write data/scrub.json."""
+    config, files = read_config("aasgaardstrand"), _town_files()
+    image, _ = route_photo()
+    darkness = blur(image, 20) - blur(image, 2)
+    darkness[_taken(config, files)] = np.nan
+    known, rng, trees = _known(files, read_json(DATA / "scene.json")), np.random.default_rng(1963), []
+    for place in config["scrub"]:
+        more, places = _fill(place, darkness, known, rng)
+        print(f"   {place['name']}: {len(more)}")
+        trees += more
+        known = np.c_[places, np.zeros(len(places))]
+    for line, width, _, _ in config["streets"]:
+        away = cKDTree(dense(line)[0]).query(np.array([t[1:3] for t in trees]))[0]
+        trees = [tree for tree, far in zip(trees, away) if far > width / 2 + 1.4]
+    write_json(DATA / "scrub.json", {"trees": [t for t in trees if t[0] != "bush"],
+                                     "bushes": [t for t in trees if t[0] == "bush"]})

@@ -160,6 +160,9 @@ SCENE.farHouses = SCENE.farHouses.filter(
       }),
     ),
 );
+// the overgrown slopes of Åsgårdstrand come in a file of their own
+SCENE.westTrees.push(...DATA.scrub.trees);
+SCENE.bushes.push(...DATA.scrub.bushes);
 for (const list of ['westTrees', 'parkTrees', 'trees', 'bushes'])
   SCENE[list] = SCENE[list].filter(
     ([, x, y]) =>

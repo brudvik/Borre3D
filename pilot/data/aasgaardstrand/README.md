@@ -28,6 +28,7 @@ is never used again for another house.
 | `garden.beds`                                                                           | `[line, width]`: shrubs in soil inside an edge of stones                                                                                                                                                                                                                                      |
 | `garden.benches`                                                                        | `[x, y, angle, length]`, and for a white one with a back `"white"` and the height of its foot above the sea. The back is on the left                                                                                                                                                          |
 | `garden.gateposts`, `garden.poles`                                                      | `[x, y, angle, height]` and `[x, y, height]`                                                                                                                                                                                                                                                  |
+| `garden.swings`                                                                         | Garden swings with a canopy: `[x, y, angle, colour]`. The back is on the left                                                                                                                                                                                                                 |
 | `garden.tents`, `garden.washing`                                                        | `[x, y, angle, width, height]` and `[x, y, angle]`                                                                                                                                                                                                                                            |
 | `garden.chalk`                                                                          | Lines on a football pitch: `[line, width]`                                                                                                                                                                                                                                                    |
 | `garden.trees`                                                                          | `[species, x, y, height]`                                                                                                                                                                                                                                                                     |
@@ -43,6 +44,15 @@ pitch were measured in Widerøe's oblique photos of 1959, 1960 and 1963 and in t
 the photos are in the files. Points seen in two photos agree within about 0.2 m. What the photos cannot tell is assumed:
 the size of the bells, the kinds of shrubs, and that the even, grey surface in the school yard was fine gravel. It may
 have been asphalt.
+
+## Sources, and what they show
+
+- The aerial photo of 18 May 1964 does not reach Åsgårdstrand. The newest photos are Widerøe's of 20 July 1963, in colour.
+  A building that is new there has `from` that day, and one that is gone has `to`: the true day is earlier, and unknown.
+- The vertical photo is dated 19 July 1960, but the trees have few leaves. It gives the footprints. Widerøe's photos of
+  1960 and 1963 give walls, windows and colours.
+- The colours of the roofs were compared with the photos of 1963, and the light ones were made darker.
+- Damgata had the same grey surface as the main road in 1963. That it was asphalt is assumed.
 
 ## The harbour
 

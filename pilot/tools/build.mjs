@@ -28,6 +28,7 @@ const DATA_FILES = [
   'house-parts',
   'places',
   'roads',
+  'scrub',
   'town-hall',
   'east',
 ];
