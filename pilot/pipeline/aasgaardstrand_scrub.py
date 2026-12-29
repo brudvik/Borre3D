@@ -1,10 +1,10 @@
 """The scrub and the small woods in Åsgårdstrand, for data/scrub.json.
 
-The aerial photo of 1960 was taken before the leaves came out, and the search in aasgaardstrand_town_trees.py finds only
-the trees that are dark in it. The colour photos of Widerøe from the summers of 1960 and 1963 show the slopes covered in
-leaves. The outlines of what was overgrown are in config/aasgaardstrand.json (``scrub``), from those photos. Inside them,
-the gaps between the trees that were found one by one are filled here, first where the aerial photo is darkest. So the
-extent is known, but the place of each of these trees is assumed.
+The aerial photo of 1960 was taken before the leaves came out, and the search in aasgaardstrand_town_trees.py finds
+only the trees that are dark in it. The colour photos of Widerøe from the summers of 1960 and 1963 show the slopes
+covered in leaves. The outlines of what was overgrown are in config/aasgaardstrand.json (``scrub``), from those
+photos. Inside them, the gaps between the trees that were found one by one are filled here, first where the aerial
+photo is darkest. So the extent is known, but the place of each of these trees is assumed.
 """
 import numpy as np
 from scipy.spatial import cKDTree
