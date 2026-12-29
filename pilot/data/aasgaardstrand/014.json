@@ -61,7 +61,7 @@
       "box": [399.6, -3772.4, -1.27, 9, 7, 2.3, 3.2],
       "shape": "gable",
       "wall": "white",
-      "roof": "#866654",
+      "roof": "#8a6a58",
       "isOutbuilding": true,
       "base": 15.3
     }

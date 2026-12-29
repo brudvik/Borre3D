@@ -1,7 +1,7 @@
 {
   "id": "AASGAARDSTRAND-013",
   "title": "Uthus ved Havnegata",
-  "facts": ["Stort uthus i upanelt, gråhvitt tre, som danner nordsiden av rådhusgårdens tun"],
+  "facts": ["Stort uthus i hvitt, upanelt tre, som danner nordsiden av rådhusgårdens tun. I 1960 var det gråhvitt"],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002627, 002628)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115472)",
@@ -16,7 +16,7 @@
     {
       "box": [404, -3754.8, 0.26, 15, 6.6, 3.1, 5.9],
       "shape": "gable",
-      "wall": "#cfcbc0",
+      "wall": "#e8e5dc",
       "roof": "#5a322a",
       "isOutbuilding": true,
       "isOld": true,
