@@ -1,0 +1,35 @@
+{
+  "id": "AASGAARDSTRAND-344",
+  "title": "Badehuset på steinfot",
+  "facts": [
+    "Lite, hvitt badehus på en firkantet steinfot ute i vannkanten, med gangbro inn til land",
+    "Slike badehus hørte til villaene langs strandveien",
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115485)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Hvem som eide badehuset"],
+  "basis": "photo",
+  "colours": "Hvitt med grått tak",
+  "buildings": [
+    {
+      "box": [871.6, -4209.4, -0.85, 5, 4, 2.5, 3.8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#9a9a98",
+      "base": 2.2,
+      "parts": { "plinth": 2.6, "plinthColour": "#8f8a80", "chimneys": [] },
+      "walls": {
+        "l1": [["F", 0.5, 1, 0.9, 1.1]],
+        "g1": [["F", 0.5, 1, 0.9, 1.1]],
+        "l-1": [["F", 0.5, 1, 0.9, 1.1]],
+        "g-1": [["D", 0.5, 0.1]]
+      }
+    }
+  ],
+  "garden": { "fences": [[[[863, -4228], [869.4, -4212.8]], "rail", 1]] }
+}
