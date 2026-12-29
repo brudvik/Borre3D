@@ -33,7 +33,10 @@ export function sharedTile(x, y) {
  */
 export function flushSharedTiles() {
   const meshes = new Map([...sharedTiles.keys()].map((tile) => [tile, []]));
-  for (const [tile, K] of sharedTiles)
+  for (const [tile, K] of sharedTiles) {
+    // measured from the middle of the tile: some kilometres from the origin, numbers of 32 bits are too coarse for the
+    // shader of the window glass
+    const [east, north] = tile.split(',').map((index) => (Number(index) + 0.5) * 260);
     for (const [mat, l] of K) {
       let n = 0;
       for (const g of l) n += g.attributes.position.count;
@@ -47,12 +50,19 @@ export function flushSharedTiles() {
         if (g.attributes.uv) u.set(g.attributes.uv.array, i * 2);
         i += g.attributes.position.count;
       }
+      for (let k = 0; k < p.length; k += 3) {
+        p[k] -= east;
+        p[k + 2] += north;
+      }
       const g = new THREE.BufferGeometry();
       g.setAttribute('position', new THREE.BufferAttribute(p, 3));
       g.setAttribute('normal', new THREE.BufferAttribute(q, 3));
       g.setAttribute('uv', new THREE.BufferAttribute(u, 2));
-      meshes.get(tile).push(addMesh(g, mat, !mat.userData.noShadow && !mat.userData.isGlass));
+      const mesh = addMesh(g, mat, !mat.userData.noShadow && !mat.userData.isGlass);
+      mesh.position.set(east, 0, -north);
+      meshes.get(tile).push(mesh);
     }
+  }
   sharedTiles.clear();
   return meshes;
 }

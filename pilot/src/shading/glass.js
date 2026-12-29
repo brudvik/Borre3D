@@ -8,6 +8,7 @@
 export const PANE_GLSL = `
   varying vec2 vPane;
   varying vec3 vPlace;
+  uniform mat4 modelMatrix;
   // position in metres from the lower middle of the window, and the size of the window
   vec2 paneAt = vec2(0.);
   vec2 paneSize = vec2(1.);
@@ -19,7 +20,9 @@ export const PANE_GLSL = `
     vec2 ux = dFdx(vPane), uy = dFdy(vPane);
     float det = ux.x * uy.y - uy.x * ux.y;
     if (abs(det) < 1e-12) return;
-    vec3 px = dFdx(vWorld), py = dFdy(vWorld), lx = dFdx(vPlace), ly = dFdy(vPlace);
+    // found from the place in the building, for numbers in the world are too coarse some kilometres from the origin
+    vec3 lx = dFdx(vPlace), ly = dFdy(vPlace);
+    vec3 px = mat3(modelMatrix) * lx, py = mat3(modelMatrix) * ly;
     vec3 U = (px * uy.y - py * ux.y) / det, V = (py * ux.x - px * uy.x) / det;
     paneSize = clamp(vec2(length(U), length(V)), .1, 8.);
     paneRight = normalize(U);
@@ -104,7 +107,7 @@ export const GLASS_OPTIONS = {
     c = hangCurtains(c, d, lamp);
     // the wall is thick, so the edges of the opening are in shade
     vec2 rim = vec2(paneSize.x * .5 - abs(paneAt.x), min(paneAt.y, paneSize.y - paneAt.y));
-    return c * mix(.45, 1., smoothstep(0., .07, min(rim.x, rim.y)));
+    return c * mix(.45, 1., smoothstep(0., .09, min(rim.x, rim.y)));
   }
 `,
 };
