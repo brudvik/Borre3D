@@ -1,0 +1,64 @@
+{
+  "id": "AASGAARDSTRAND-387",
+  "title": "Nytt hus med rosa tak ved dammen",
+  "facts": [
+    "Nytt hus med loft, gulbrunt panel og bredt, rosarødt tak. Den brede gavlen vender mot øst, og kjelleren har små vinduer i en lys grunnmur",
+    "I juli 1960 var det åker her, og i juli 1963 sto huset ferdig. Året det ble bygd, er ikke kjent"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115603, HTK-115458A, 115472, 115460)",
+    "Loddrett flyfoto 1960 (norgeibilder.no), der tomta er åker",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Når det ble bygd", "Veggene mot vest og nord er antatt"],
+  "basis": "photo",
+  "colours": "Gulbrunt panel, hvite vinduer, lys grunnmur og rosarødt tak",
+  "address": "Nygårdsveien 6",
+  "property": "119/72",
+  "from": "1963-07-20",
+  "buildings": [
+    {
+      "box": [46.6, -3774, -0.13, 8.8, 13.2, 2.4, 6.1],
+      "shape": "gable",
+      "wall": "#9a7d52",
+      "roof": "#946060",
+      "base": 43.6,
+      "parts": {
+        "plinth": 0.6,
+        "plinthColour": "#cfcac0",
+        "trim": "#5d4632",
+        "chimneys": [[0.2, 2, "brick"], [2.6, -3.4, "zinc"]]
+      },
+      "walls": {
+        "g1": [
+          ["F", 0.16, 1.2, 1.7, 1.1],
+          ["F", 0.42, 1.2, 1.9, 1.2],
+          ["T", 0.75, 1.2, 0.8, 1.2],
+          ["G", 0.48, 3.7, 2.3, 1.2],
+          ["K", 0.13, -0.4, 0.6, 0.25],
+          ["K", 0.2, -0.4, 0.6, 0.25],
+          ["K", 0.5, -0.4, 0.6, 0.25],
+          ["K", 0.59, -0.4, 0.6, 0.25]
+        ],
+        "l1": [["F", 0.45, 1.1, 1.3, 1.1], ["F", 0.8, 1.1, 1.3, 1.1]],
+        "l-1": [["D", 0.5, 0.1], ["F", 0.2, 1.1, 1.2, 1.1], ["k", 0.75, 1.3, 0.6, 0.7]],
+        "g-1": [["F", 0.25, 1.1, 1.5, 1.1], ["F", 0.7, 1.1, 1.5, 1.1], ["F", 0.5, 3.7, 1.2, 1.1]]
+      }
+    }
+  ],
+  "garden": {
+    "level": [[43.1, [[40.5, -3782.5], [53, -3782.5], [53, -3767], [40.5, -3767]]]],
+    "fences": [[[[52.2, -3767.2], [55.3, -3766.4]], "masonry", 0.4]],
+    "trees": [["broadleaf", 31, -3767, 8]],
+    "bushes": [["broadleaf", 54.5, -3764.8, 1.2], ["broadleaf", 52.6, -3765, 1]],
+    "gone": [
+      [40.6, -3772.3],
+      [48.3, -3767.8],
+      [39.9, -3777.9],
+      [53.5, -3766.0],
+      [60.4, -3770.3],
+      [56.1, -3775.3],
+      [31.9, -3768.2]
+    ]
+  }
+}

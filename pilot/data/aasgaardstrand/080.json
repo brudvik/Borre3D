@@ -1,24 +1,27 @@
 {
   "id": "AASGAARDSTRAND-080",
-  "title": "Hus med stor balkong ved dammen",
-  "facts": ["Nytt hus i to etasjer med slakt tak og stor balkong mot øst, rett ved vannverksdammen"],
+  "title": "Hus med balkong ved dammen",
+  "facts": [
+    "Nytt hus i to etasjer med slakt tak og stor balkong mot øst, rett ved vannverksdammen. Under balkongen er det inngang med brune dører",
+    "Det var under bygging i 1960, og taket var bare halvt tekket. I 1963 var alt ferdig, med grusplass og gul garasje"
+  ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002694, H-007)",
-    "Fargefoto fra fly av Widerøe 20. juli 1963 (115603)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115603, HTK-115458A, 115472, 115460)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
   ],
   "missing": ["Veggene mot vest og nord"],
   "basis": "photo",
-  "colours": "Lyst med grått tak",
+  "colours": "Kremhvitt med lysegrått tak. Garasjen er gul",
   "address": "Nygårdsveien 7",
   "property": "1/27",
   "buildings": [
     {
       "box": [30.7, -3750.9, -1.63, 9, 7.2, 4.4, 5.8],
       "shape": "gable",
-      "wall": "#e2dcc8",
-      "roof": "#67645f",
+      "wall": "#d6caa8",
+      "roof": "#a9a8a0",
       "base": 44.4,
       "parts": {
         "plinth": 0.3,
@@ -33,9 +36,11 @@
             "high": 2.6,
             "low": 2.5,
             "roof": "deck",
-            "wall": "#e2dcc8"
+            "wall": "#d6caa8",
+            "features": [["D", 0.42, 0.1]]
           }
-        ]
+        ],
+        "trim": "#77756e"
       },
       "walls": {
         "l-1": [
@@ -46,10 +51,30 @@
           ["F", 0.75, 0.7, 1, 0.9]
         ],
         "g-1": [["F", 0.3, 2.9, 1.1, 1.1], ["F", 0.7, 2.9, 1.1, 1.1]],
-        "g1": [["F", 0.5, 2.9, 1.1, 1.1], ["D", 0.7, 0.1]],
+        "g1": [["F", 0.3, 2.9, 1.1, 1.1], ["K", 0.72, 0.35, 0.9, 0.4]],
         "l1": [["F", 0.25, 2.9, 1.2, 1.1], ["F", 0.7, 2.9, 1.2, 1.1]]
       }
+    },
+    {
+      "box": [41, -3746.6, -1.63, 5.9, 3.2, 2.1, 2.4],
+      "shape": "lean",
+      "wall": "#c9962c",
+      "roof": "#aeb0ab",
+      "isOutbuilding": true,
+      "base": 43.3,
+      "walls": { "g1": [["O", 0.5, 0.05, 2.7, 1.9]], "l-1": [["k", 0.75, 1.2, 0.6, 0.45]] },
+      "from": "1963-07-20"
     }
   ],
-  "garden": { "trees": [["broadleaf", 37.5, -3740, 8], ["broadleaf", 22, -3758, 5], ["fruit", 44, -3757, 3]] }
+  "garden": {
+    "trees": [["broadleaf", 37.5, -3740, 8], ["broadleaf", 22, -3758, 5]],
+    "cars": [[41.2, -3750.9, "car", "#a9b0a8", -93]],
+    "poles": [[36.6, -3758.3, 9], [50.6, -3758.6, 9]],
+    "fences": [
+      [[[43, -3755.4], [47.7, -3753.3], [52, -3752.9]], "masonry", 0.35],
+      [[[37.9, -3751.4], [38.6, -3749.2], [38.9, -3746.8]], "stone", 0.6],
+      [[[33.4, -3757.2], [35.6, -3757.4]], "stone", 0.5]
+    ],
+    "bushes": [["broadleaf", 44.6, -3752.6, 0.8], ["broadleaf", 46.4, -3751.9, 0.7], ["broadleaf", 43.3, -3743.4, 1.1]]
+  }
 }

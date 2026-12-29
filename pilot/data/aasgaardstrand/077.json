@@ -1,8 +1,15 @@
 {
   "id": "AASGAARDSTRAND-077",
   "title": "Hvitt lagerskur på pilarer",
-  "facts": ["Vindusløst hvitt skur satt opp på pilarer, trolig lager for bygget ved siden av"],
-  "sources": ["Fargefoto fra fly av Widerøe 19. juli 1960 (002694)", "Loddrett flyfoto 1960 (norgeibilder.no)"],
+  "facts": [
+    "Vindusløst hvitt skur satt opp på pilarer, trolig lager for bygget ved siden av",
+    "Et stort løvtre ved siden av skjulte nesten hele skuret i 1963"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002694)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115603, HTK-115458A, 115472, 115460)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)"
+  ],
   "missing": ["Hva det ble brukt til"],
   "basis": "photo",
   "colours": "Hvitt med lysegrått tak",
@@ -18,5 +25,6 @@
       "base": 42.6,
       "parts": { "plinth": 0.5, "plinthColour": "#55524c" }
     }
-  ]
+  ],
+  "garden": { "trees": [["broadleaf", 79.5, -3784.5, 13]] }
 }
