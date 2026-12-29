@@ -18,7 +18,7 @@ function committedFiles() {
     const options = { cwd: REPOSITORY, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] };
     return execFileSync('git', ['ls-tree', '--name-only', `HEAD:${FOLDER}`], options)
       .split('\n')
-      .filter(Boolean);
+      .filter((file) => file.endsWith('.json'));
   } catch {
     return [];
   }
