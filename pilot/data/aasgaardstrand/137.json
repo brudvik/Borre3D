@@ -1,0 +1,42 @@
+{
+  "id": "AASGAARDSTRAND-137",
+  "title": "Lite hus med hvit gavlpipe",
+  "facts": ["Lite hvitt hus med pipa i sørgavlen, nesten gjemt i lia på østsiden av Damgata"],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 19. juli 1960 (002674, 002693, H-007)",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115597)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+  ],
+  "missing": ["Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Hvitt med rødt tegltak",
+  "address": "Damgata 3",
+  "property": "2/267",
+  "buildings": [
+    {
+      "box": [2.8, -3559, 1.54, 8, 6.2, 2.4, 4.7],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#ab6f5c",
+      "isOld": true,
+      "parts": { "plinth": 0.3, "chimneys": [[-3.7, 0, "white"]] },
+      "walls": {
+        "g-1": [["F", 0.25, 1, 0.9, 1]],
+        "l1": [["T", 0.3, 0.9, 1, 1.1], ["T", 0.7, 0.9, 1, 1.1]],
+        "l-1": [["D", 0.5, 0.1], ["T", 0.2, 0.9, 0.9, 1.1], ["T", 0.8, 0.9, 0.9, 1.1]],
+        "g1": [["T", 0.5, 0.9, 1, 1.1]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 11, -3553, 7],
+      ["broadleaf", 10, -3565, 7],
+      ["broadleaf", 5, -3570.5, 8],
+      ["broadleaf", 8, -3578, 7],
+      ["broadleaf", 2.5, -3544, 8]
+    ]
+  },
+  "replaces": [[5.1, -3548.7]]
+}
