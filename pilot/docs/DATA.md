@@ -29,7 +29,8 @@ The last three may be left out.
 | `S`           | window with small panes at the top                     |
 | `F`           | plain window with two panes                            |
 | `G`           | wide window with three panes                           |
-| `Y`           | window with shutters                                   |
+| `Y`           | window with shutters, in the colour given              |
+| `N`           | tall window with a pointed arch                        |
 | `K`, `k`      | cellar window, small window                            |
 | `D`           | door, with steps and a canopy if it is low on the wall |
 | `B`, `P`, `V` | closed porch, open porch, glazed porch                 |
