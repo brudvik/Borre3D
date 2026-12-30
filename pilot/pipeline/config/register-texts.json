@@ -94,12 +94,47 @@
     "missing": ["Haugnummer etter arkeologenes kart", "Bilder fra rundt 1960"]
   },
   "houses": {
+    "garasje": {
+      "title": "Uthus ved Raveien",
+      "facts": [
+        "Plass, størrelse og takhøyde er målt i flyfotoet fra 1960, og fasadene er klippet ut av det.",
+        "Harald Amundsen drev et lite motorsykkelverksted i Raveien, med telefon 7269. Han står i handelskalenderen for 1964. Verkstedet kan ha vært her eller i BORRE-086, men vi vet ikke hvilket av husene det var."
+      ],
+      "sources": [
+        "Widerøes fargebilde nr. 2595 fra 1960",
+        "Borreminne 2020, s. 151–152",
+        "Gjengangeren 25. april 1958, s. 6, og 17. juni 1961, s. 6",
+        "Norges handelskalender 1964, s. 1261–1262, Nasjonalbiblioteket"
+      ],
+      "missing": ["Om motorsykkelverkstedet var her", "Bilder eller tegninger"]
+    },
+    "v_verksted": {
+      "title": "Uthus eller verksted ved Raveien",
+      "facts": [
+        "Plass, størrelse og takhøyde er målt i flyfotoet fra 1960, og fasadene er klippet ut av det.",
+        "På bildet er det en lang bygning med en åpen del, en hvit del med vindu og en rød del kledd med bord.",
+        "Harald Amundsen drev et lite motorsykkelverksted i Raveien, med telefon 7269. Han står i handelskalenderen for 1964. Verkstedet kan ha vært her eller i BORRE-078, men vi vet ikke hvilket av husene det var."
+      ],
+      "sources": [
+        "Widerøes fargebilde nr. 2595 fra 1960",
+        "Borreminne 2020, s. 151–152",
+        "Gjengangeren 25. april 1958, s. 6, og 17. juni 1961, s. 6",
+        "Norges handelskalender 1964, s. 1261–1262, Nasjonalbiblioteket"
+      ],
+      "missing": [
+        "Om motorsykkelverkstedet var her",
+        "Når huset ble bygd",
+        "Bilder fra bakken eller tegninger",
+        "Hvordan sidene som ikke synes fra lufta, så ut"
+      ]
+    },
     "vold": {
       "title": "Våningshuset på Vold",
       "facts": [
         "Gården på Vold ligger ved Borreveien nord for jernbanen. Borreminne 2015 forteller om oppveksten på Vold i 1960-årene.",
         "Formen er tegnet etter skråbilder fra 1960 og 1963, og plassen er målt i flyfotoet fra 1964. Sider som ikke synes, er antatt.",
-        "Adresseboka fra 1960/61 har gårdbrukerne Jacob og Mathias Wold i Borre. I utgaven fra 1962/63 har også kirketjener Sverre Olsen, gartner Kjell Reier og fullmektig Ole Bakke adressen Vold. Vi vet ikke hvem som bodde i hvilket hus."
+        "Adresseboka fra 1960/61 har gårdbrukerne Jacob og Mathias Wold i Borre. I utgaven fra 1962/63 har også kirketjener Sverre Olsen, gartner Kjell Reier og fullmektig Ole Bakke adressen Vold. Vi vet ikke hvem som bodde i hvilket hus.",
+        "Handelskalenderen for 1964 har gartneriet til Kjell Reier i Borre. Han dyrket grønnsaker og blomster på friland på Vold, hadde kuer og solgte planter fra drivhus. Han forpaktet også Klokkergården på Kirkebakken (BORRE-082)."
       ],
       "sources": [
         "Borreminne 2015, s. 54–58",
@@ -107,7 +142,9 @@
         "Widerøes skråfoto nr. 115424 og 115425 fra 1963",
         "Flyfoto 18. mai 1964, Norge i bilder",
         "Adressebok for Vestfold fylke og Drammen 1960/61, s. 553, 554, 559, Nasjonalbiblioteket",
-        "Adressebok for Vestfold fylke og Drammen 1962/63, s. 520, 538, 540, Nasjonalbiblioteket"
+        "Adressebok for Vestfold fylke og Drammen 1962/63, s. 520, 538, 540, Nasjonalbiblioteket",
+        "Norges handelskalender 1964, s. 1261–1262, Nasjonalbiblioteket",
+        "Borreminne 2009, s. 104–107, om gartneriene i Borre"
       ],
       "missing": ["Nærbilder av husene rundt 1960", "Hvem som bodde i de ulike husene på Vold"]
     },
@@ -307,14 +344,16 @@
       "title": "Klokkergården, den gamle skolen",
       "facts": [
         "Kirkebakken skole, med bolig for klokkeren og et lokale for kommunen. Ved valgene i 1961 stemte folk fra Kirkebakken, Langgrunn, Vold og Eik i «det gamle kommunelokalet (klokkergården)». Huset ble senere brukt som skolekontor.",
-        "Inngangen med de buede stiverne, vinduene og grunnmuren av granitt er tegnet etter et bilde fra bakken. Hagen, pipene og gavlen mot øst er tegnet etter fargebildet fra 1960. Høyden på flaggstanga er anslått."
+        "Inngangen med de buede stiverne, vinduene og grunnmuren av granitt er tegnet etter et bilde fra bakken. Hagen, pipene og gavlen mot øst er tegnet etter fargebildet fra 1960. Høyden på flaggstanga er anslått.",
+        "Jorda ble en tid forpaktet av gartner Kjell Reier på Vold (BORRE-186). Kilden sier ikke når."
       ],
       "sources": [
         "Widerøes fargebilde nr. 2594 fra 1960",
         "Facebook-gruppen «Du vet du kommer fra Borre»",
         "Gjengangeren 28. august 1961, s. 4",
         "Borreminne 2000, s. 40–41",
-        "Bilde fra materialet til Borreboka"
+        "Bilde fra materialet til Borreboka",
+        "Borreminne 2009, s. 104–107, om gartneriene i Borre"
       ],
       "missing": ["Når skolekontoret holdt til her"]
     },
@@ -1482,20 +1521,29 @@
       "facts": [
         "Thorvald Meyer eide Fjugstad fra 1856. Senere kom gården til Wedel Jarlsberg og Egeberg, og Lucy og Leif Høegh overtok i 1936. I 1956 ble huset pusset opp etter tegninger av arkitekt Hans Gabriel Finne.",
         "Inngangen mot fjorden og sørgavlen er tegnet etter et skråfoto fra 1950. Flyfotoet fra 1960 viser et hus som er omtrent åtte meter lengre mot nord, med lave fløyer. Vinduene i den nye delen og mot vest er antatt.",
-        "Leif og Lucy Høegh står i adresseboka fra 1960/61, han som skipsreder."
+        "Leif og Lucy Høegh står i adresseboka fra 1960/61, han som skipsreder.",
+        "Handelskalenderen for 1964 har rederiet Leif Høegh & Co. – Borre A/S, med skipsselskapene Alliance, Arcadia og Deodata, i Borre. Høegh hadde også et eget gartneri på gården. At firmaet hadde adresse her på Fjugstad, er antatt."
       ],
       "sources": [
         "Flyfoto «Nøtterøy – Tjøme 1960», Norge i bilder",
         "Widerøes skråfoto nr. 22250 og 22255 fra mai 1950, Nasjonalbiblioteket",
         "Borreminne 2020, s. 49–52 (Sverre Fiskaa)",
-        "Adressebok for Vestfold fylke og Drammen 1960/61, s. 545, Nasjonalbiblioteket"
+        "Adressebok for Vestfold fylke og Drammen 1960/61, s. 545, Nasjonalbiblioteket",
+        "Norges handelskalender 1964, s. 1261–1262, Nasjonalbiblioteket",
+        "Borreminne 2009, s. 104–107, om gartneriene i Borre"
       ],
       "missing": ["Bilder etter ombyggingen i 1956", "Bilder fra vest og nord"],
       "basis": "photo",
       "boxes": [
-        { "box": [-812.7, -1972.2, -1.58, 31.6, 15, null, 12] },
-        { "box": [-828, -1961, -0.01, 14, 7.2, null, 3.3] },
-        { "box": [-798.8, -1946.4, -0.01, 5.8, 10.8, null, 3.3] }
+        {
+          "box": [-812.7, -1972.2, -1.58, 31.6, 15, null, 12]
+        },
+        {
+          "box": [-828, -1961, -0.01, 14, 7.2, null, 3.3]
+        },
+        {
+          "box": [-798.8, -1946.4, -0.01, 5.8, 10.8, null, 3.3]
+        }
       ]
     },
     {
