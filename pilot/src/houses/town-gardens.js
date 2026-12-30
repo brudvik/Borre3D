@@ -157,15 +157,16 @@ function raiseGoal([x, y, angle, wide = 7.44]) {
 }
 
 /**
- * Sets up a petrol pump: red, with a yellow top and a white dial.
+ * Sets up a petrol pump with a white dial: red, with a yellow top, when the file names no other colours.
  *
- * @param {number[]} pump - metres east and north, and the angle; the dial is on the right of it
+ * @param {number[]} pump - metres east and north, the angle, and the colours of the pump and its top; the dial is on
+ *   the right of it
  */
-function setUpPump([x, y, angle]) {
+function setUpPump([x, y, angle, colour = '#c23a2c', top = '#e0b83c']) {
   const build = createBuilder(x, y, groundHeight(x, y), angle, sharedTile(x, y));
   build.box(0.9, 0.35, 0.7, foundationStone, 0, -0.2, 0);
-  build.box(0.56, 1.15, 0.42, paint('#c23a2c'), 0, 0.15, 0);
-  build.box(0.6, 0.42, 0.46, paint('#e0b83c'), 0, 1.3, 0);
+  build.box(0.56, 1.15, 0.42, paint(colour), 0, 0.15, 0);
+  build.box(0.6, 0.42, 0.46, paint(top), 0, 1.3, 0);
   build.box(0.36, 0.26, 0.03, whitePaint, 0, 1.38, 0.24);
   obstacles.push([x, y, angle, 0.45, 0.35]);
 }

@@ -145,7 +145,7 @@ export function addStreetFront(house, key, front) {
   if (front.crown) raiseCrown(board, front.crown, frame);
   for (const dormer of front.roundDormers ?? []) raiseRoundDormer(house, key, dormer, frame);
   for (const balcony of front.balconies ?? []) hangBalcony(board, balcony);
-  for (const sign of front.signs ?? []) hangShopSign(board, sign);
+  for (const sign of front.signs ?? []) hangShopSign(board, sign, front.bands);
   for (const word of front.roofSigns ?? []) raiseRoofLetters(board, word);
   for (const awning of front.awnings ?? []) drawAwning(board, awning);
 }
