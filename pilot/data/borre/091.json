@@ -1,0 +1,60 @@
+{
+  "id": "BORRE-091",
+  "title": "Låve",
+  "facts": [
+    "Rød låve med gråbrunt tegltak, lyse porter mot tunet og kvistvinduer med hvite luker på gavlen mot øst",
+    "Plass og størrelse er rettet etter dagens kart og flyfotoet fra mai 1964: låven sto fem meter lenger sør enn i modellen før"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes flyfoto nr. 141623 fra 27. august 1963 (Nasjonalbiblioteket)",
+    "Widerøes fargebilder nr. 2594 og 2595 fra 19. juli 1960",
+    "Dagens bygningsomriss (OpenStreetMap)"
+  ],
+  "missing": ["Hva bygningen ble brukt til", "Når den ble bygd"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-151.0, 73.5, -0.035, 15.4, 9.6, 4.26, 6.84],
+      "shape": "gable",
+      "wall": "red",
+      "roof": "greyBrown",
+      "isOutbuilding": true,
+      "parts": {
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": -7.6,
+            "to": -1,
+            "out": 3.4,
+            "high": 3.1,
+            "low": 2.2,
+            "features": [["D", 0.3, 0.1]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.29, 0.6, 2.5, 2.9],
+          ["X", 0.13, 3, 0.5, 0.7, "#e9e6db"],
+          ["X", 0.455, 3, 0.5, 0.6, "#e9e6db"],
+          ["X", 0.62, 3, 0.6, 0.6, "#e9e6db"],
+          ["X", 0.86, 3, 0.5, 0.7, "#e9e6db"]
+        ],
+        "g1": [
+          ["L", 0.31, 1.7, 0.7, 1.1],
+          ["X", 0.56, 3.3, 0.6, 0.7, "#e9e6db"]
+        ],
+        "l-1": [
+          ["L", 0.25, 0.2, 2.6, 2.6],
+          ["k", 0.7, 2.4]
+        ],
+        "g-1": [
+          ["L", 0.5, 0.2, 2.6, 2.6],
+          ["X", 0.5, 4.2, 0.6, 0.7, "#e9e6db"]
+        ]
+      }
+    }
+  ]
+}
