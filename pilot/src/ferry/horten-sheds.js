@@ -3,6 +3,7 @@
  *
  * Places and sizes from the aerial photo of 14 June 1954. The waiting room looks as in photos from 1950 and 1966, and
  * the kiosk and the big warehouse as on a postcard from 1965 (Normann). The colours of the other sheds are assumed.
+ * The warehouses by the north quay have ordinary house files, `data/horten/008.json` and `009.json`.
  */
 import { createBuilder } from '../core/builder.js';
 import { foundationStone, gables, signTexture, wallBox, whitePaint } from '../core/building-parts.js';
@@ -33,26 +34,6 @@ const SHEDS = [
     dark: true,
   },
   { at: [1945.6, 3233.6], angle: -0.3, half: [4.4, 3.6], eaves: 2.8, ridge: 4.2, wall: '#cfcabb', gates: 1 },
-  {
-    at: [2001.6, 3379.4],
-    angle: -0.646,
-    half: [12.6, 6.6],
-    eaves: 4.4,
-    ridge: 7.4,
-    wall: '#8a4034',
-    gates: 3,
-    dark: true,
-  },
-  {
-    at: [1986.6, 3396],
-    angle: 0.95,
-    half: [7.4, 4.8],
-    eaves: 3.8,
-    ridge: 6.2,
-    wall: '#c8bd98',
-    gates: 1,
-    dark: true,
-  },
 ];
 
 /**

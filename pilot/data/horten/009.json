@@ -1,34 +1,68 @@
 {
   "id": "HORTEN-009",
-  "title": "Lager ved nordre kai i Horten",
+  "title": "Havnelageret ved nordre kai i Horten",
   "facts": [
-    "Plass, størrelse og tak er målt i flyfotoet fra 1954",
-    "Fargen er antatt"
+    "Det største lageret på kaia, med mørkt tak og gavl av tegl mot øst",
+    "Den nordligste delen av veggen mot byen er okergul, og den østligste rød",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra 18. mai 1964"
   ],
   "sources": [
-    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)"
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Fargefoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/32de14efc54d0adec60b6232e666e077)",
+    "Skråfoto fra Widerøe, 20. april 1961 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/84833b6ba15cafc454e9608d06eec9cf)",
+    "Skråfoto fra Widerøe, 30. august 1965 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/41926f709a3b7484172225457b7d1fd4)"
   ],
-  "missing": [
-    "Hvem som brukte lageret",
-    "Farge og vinduer"
-  ],
-  "basis": "photo",
+  "missing": ["Navnet på bedriften, og når huset ble bygd", "Portene mot kaia er antatt"],
+  "basis": "drawn",
   "buildings": [
     {
-      "box": [
-        1986.6,
-        3396,
-        0.95,
-        14.8,
-        9.6,
-        3.8,
-        6.2
-      ],
-      "base": 1.95,
+      "box": [1977.4, 3398.5, -0.652, 31.5, 16.5, 4.3, 7.6],
       "shape": "gable",
-      "wall": "#c8bd98",
-      "roof": "#4d4a47",
-      "drawn": true
+      "wall": "#cbb981",
+      "roof": "#454650",
+      "base": 1.95,
+      "street": "l1",
+      "parts": {
+        "plinth": 0.35,
+        "chimneys": [],
+        "wallKind": 1,
+        "boarded": true,
+        "fronts": {
+          "l1": {
+            "floors": [],
+            "frame": "#efebe0",
+            "panels": [
+              [3.5, 6.7, 0, 3, "#6a4028"],
+              [14.2, 17.4, 0, 3, "#6a4028"],
+              [25, 28.2, 0, 3, "#6a4028"]
+            ]
+          },
+          "l-1": {
+            "floors": [],
+            "frame": "#efebe0",
+            "panels": [
+              [0, 8, 0, 4.1, "#7a3230"],
+              [13, 16.2, 0, 3, "#5d4a35"],
+              [23.5, 26.7, 0, 3, "#5d4a35"]
+            ]
+          },
+          "g1": {
+            "floors": [],
+            "frame": "#efebe0",
+            "base": [4.3, "#a8755c", 6],
+            "panels": [
+              [2.2, 3.5, 0.2, 2.6, "#e5e1d4"],
+              [6.5, 7.6, 1.3, 2.5, "#e5e1d4"],
+              [11, 13.6, 0, 2.9, "#5d4a35"]
+            ]
+          },
+          "g-1": {
+            "floors": [],
+            "frame": "#efebe0",
+            "panels": [[6.6, 9.9, 0, 3.2, "#6a4028"]]
+          }
+        }
+      }
     }
   ]
 }

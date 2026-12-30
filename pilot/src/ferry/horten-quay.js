@@ -116,6 +116,47 @@ const HARBOUR_FENCES = [
   ],
 ];
 
+/** Shores with a slope of blasted stone, with the sea to the right: by the north quay, and by the factory. */
+const STONE_SHORES = [
+  [
+    [2012, 3357],
+    [2019, 3361.5],
+    [2032, 3377],
+    [2044, 3397],
+    [2056, 3422],
+    [2064, 3441],
+  ],
+  [
+    [1850, 3024],
+    [1862, 3053],
+    [1872, 3087],
+    [1880, 3097],
+    [1887, 3113],
+    [1891, 3138],
+    [1894, 3165],
+    [1899, 3195],
+    [1904, 3211],
+    [1905, 3222],
+  ],
+];
+
+/** Covers the shores with stones, down into the water. */
+function coverStoneShores() {
+  const stones = [];
+  const cover = (x, y, long, angle) => {
+    const [cos, sin] = [Math.cos(angle), Math.sin(angle)];
+    for (let i = 0; i < 13; i++) {
+      const [out, along] = [randomBetween(-1.2, 5), randomBetween(-long / 2, long / 2)];
+      const place = [x + cos * along + sin * out, y + sin * along - cos * out];
+      const size = randomBetween(0.6, 1.5);
+      const height = Math.max(groundHeight(...place), -0.5) + size * 0.1;
+      stones.push([...place, height, size * 1.3, size * 0.8, size]);
+    }
+  };
+  for (const shore of STONE_SHORES) walkAlong(shore, cover, 2);
+  scatterStones(stones, '#aaa294');
+}
+
 /**
  * Heaps stones along the rubble slope.
  */
@@ -198,6 +239,7 @@ export function buildHortenQuays(parts) {
   for (const { cover, ...pier } of TIMBER_PIERS) buildTimberPier(pier, parts, cover);
   for (const at of BOLLARDS) placeBollard(at, parts);
   placeRubble();
+  coverStoneShores();
   fenceStation(parts);
   buildBerth(BERTHS[0], parts, { text: 'HORTEN – MOSS', beyond: RAIL_ON_LAND });
   // the small shed at the end of the north pier
