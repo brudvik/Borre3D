@@ -19,7 +19,7 @@ const { beforeDeparture, metresDriven, sinceUnloading, vehiclesOn } =
 const { sailingPlace } = await import('../../src/ferry/ferry-route.js');
 const { CROSSINGS, CROSSING_TIME, shipAt } = await import('../../src/ferry/ferry-timetable.js');
 const { poseOnWay, vehicleWay } = await import('../../src/ferry/quay-traffic.js');
-const { HULL_HALF, SHIPS } = await import('../../src/ferry/ship-plan.js');
+const { DECKS, HULL_HALF, SHIPS } = await import('../../src/ferry/ship-plan.js');
 const { isFreeOnShip, shipFooting } = await import('../../src/ferry/ship-walk.js');
 
 /** Lengths and widths of the vehicles, as in lorry-model.js, which needs a page. */
@@ -164,8 +164,8 @@ test('one can walk from the car deck to the open deck on top', () => {
   const seen = new Set([start.map((v) => v.toFixed(1)).join()]);
   for (const queue = [start]; queue.length;) {
     const [along, across, feet] = queue.shift();
-    if (feet > 8 && Math.abs(along) < 3) goals.passengers = true;
-    if (feet > 10.9) goals.upper = true;
+    if (feet > DECKS.passengers - 0.2 && Math.abs(along) < 3) goals.passengers = true;
+    if (feet > DECKS.upper - 0.1) goals.upper = true;
     for (const [da, db] of [
       [0.2, 0],
       [-0.2, 0],

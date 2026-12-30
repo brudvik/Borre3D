@@ -14,20 +14,20 @@ import { addSunBench } from './ship-sundeck.js';
 
 /** The extinguishers: along the ship, height of the deck, and across, just off the wall they hang on. */
 const EXTINGUISHERS = [
-  [-0.4, DECKS.passengers, FUNNEL_SHAFT.inner - 0.14],
+  [-3.4, DECKS.passengers, FUNNEL_SHAFT.inner - 0.14],
   [SHIP_ROOMS.aft[0] + 0.18, DECKS.passengers, 1.3],
   [SHIP_ROOMS.fore[1] - 0.18, DECKS.passengers, -1.3],
   [SHIP_ROOMS.fore[0] + 0.18, DECKS.passengers, -1.35],
   [-5.4, DECKS.car, CASING.inner + 0.14],
-  [-0.4, DECKS.car, FUNNEL_SHAFT.inner - 0.14],
+  [-3.4, DECKS.car, FUNNEL_SHAFT.inner - 0.14],
   [15, DECKS.car, 6.02],
   [15, DECKS.car, -6.02],
 ];
 
 /** The hose posts: along the ship, height of the deck, across, and 1 when they are seen from the right, or -1. */
 const HOSE_POSTS = [
-  [1, DECKS.passengers, FUNNEL_SHAFT.inner, -1],
-  [1, DECKS.car, FUNNEL_SHAFT.inner, -1],
+  [-2.4, DECKS.passengers, FUNNEL_SHAFT.inner, -1],
+  [-2.4, DECKS.car, FUNNEL_SHAFT.inner, -1],
   [-7, DECKS.car, CASING.inner + 0.04, 1],
 ];
 
@@ -85,9 +85,9 @@ function hangHosePost(build, [X, Y, Z, facing]) {
 const LIFEBUOYS = [
   [-3, DECKS.passengers + 0.55, 0.17 - HULL_HALF.beam],
   [3, DECKS.passengers + 0.55, HULL_HALF.beam - 0.17],
-  [-8.6, DECKS.upper + 0.5, 0.16 - HULL_HALF.beam],
-  [6, DECKS.upper + 0.5, 0.16 - HULL_HALF.beam],
-  [6, DECKS.upper + 0.5, HULL_HALF.beam - 0.16],
+  [-6, DECKS.upper + 0.5, 0.16 - HULL_HALF.beam],
+  [12, DECKS.upper + 0.5, 0.16 - HULL_HALF.beam],
+  [12, DECKS.upper + 0.5, HULL_HALF.beam - 0.16],
 ];
 
 /**

@@ -50,16 +50,15 @@ export function addFunnels(build, count) {
       c.fillText('A', 64, 70);
     }),
   });
-  const high = 5.4;
-  const { pair, single, half } = FUNNELS;
+  const { pair, single, half, high } = FUNNELS;
   for (const [X, Z] of count == 2 ? pair : single) {
     build.add(shapeFunnel(high), HULL_PAINT.black, X, DECKS.upper, Z);
     for (const side of Z ? [Math.sign(Z)] : [-1, 1])
       build.add(
-        new THREE.PlaneGeometry(1.7, 1.7),
+        new THREE.PlaneGeometry(1.5, 1.5),
         letter,
         X,
-        DECKS.upper + 3.7,
+        DECKS.upper + 2.7,
         Z + side * (half[1] * 0.96 + 0.05),
         side * -0.012,
         side < 0 ? Math.PI : 0,
@@ -97,8 +96,8 @@ function addStay(build, from, to) {
  */
 export function addMasts(build) {
   for (const [X, top] of [
-    [14.6, 26],
-    [-17, 24],
+    [12.3, 24.5],
+    [-18, 22.3],
   ]) {
     build.add(
       new THREE.CylinderGeometry(0.08, 0.2, top - DECKS.upper, 10),
@@ -114,9 +113,9 @@ export function addMasts(build) {
       addStay(build, [X, top - 1, 0], [X + 2.4, DECKS.upper + 0.1, side * 6.3]);
     }
   }
-  addStay(build, [14.6, 25.5, 0], [-17, 23.5, 0]);
-  addStay(build, [14.6, 25.5, 0], [31, BULWARK, 0]);
-  addStay(build, [-17, 23.5, 0], [-31, BULWARK, 0]);
+  addStay(build, [12.3, 24, 0], [-18, 21.8, 0]);
+  addStay(build, [12.3, 24, 0], [31, BULWARK, 0]);
+  addStay(build, [-18, 21.8, 0], [-31, BULWARK, 0]);
   const X = -HULL_HALF.length + 0.5;
   build.add(new THREE.CylinderGeometry(0.035, 0.05, 4.2, 8), HULL_PAINT.white, X, BULWARK + 2, 0);
   const cloth = new THREE.PlaneGeometry(2.2, 1.6, 12, 1).translate(1.1, 0, 0);
@@ -159,7 +158,7 @@ export function addLifeboats(build) {
  * @param {number} side - 1 to the right and -1 to the left
  */
 function paintName(build, letters, end, side) {
-  const [from, wide, low, high] = [26.75, 2.9, 7.48, 8.02];
+  const [from, wide, low, high] = [26.75, 2.9, 5.72, 6.26];
   const columns = 14;
   const name = new THREE.PlaneGeometry(1, 1, columns, 1);
   const { position, uv } = name.attributes;

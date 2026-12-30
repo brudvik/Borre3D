@@ -29,9 +29,15 @@ copied into the model. No photo from inside Bastø I has been found, only one fr
 Assumed: all colours but the grey and black, where each table, the cafeteria and the kiosk stood, what was sold, the
 words on the signs, the bench in the hall, the lifebuoys, and the right side of the open deck.
 
+## The heights
+
+Moss Dagblad (3 June 1961) gives 5.18 metres from the keel to the car deck and 9.58 to the saloons, 4.02 metres free
+height for the cars, and 2.44 in the saloons. The model has 4.4 metres between the decks. In the photo in colour she
+is seen at about 43 degrees. Reckoned with that, the length of the hull, the top of the sides and the windows agree with
+these heights, the two funnels stand abreast, and the bridge is a house of one storey.
+
 ## Known to be wrong
 
-- Moss Dagblad gives 4.4 metres from the car deck up to the saloons of Bastø II. The model has 6.1, measured from the
-  outside in photos. The stairs on both quays, in Horten and in Moss, are built to the height of the model.
+- The hall between the saloons lay about three metres further aft, below the funnels. In the model it is in the middle.
 - The photo in colour shows no large openings in the side of the hall. The photos of 1956 and 1961 show three dark
   ones, which may have been windows. In the model they are open, so that one can go on board there.

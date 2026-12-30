@@ -1,9 +1,9 @@
 /**
  * @file The open deck on top of the ferry, where people sat in the sun: sides, benches, rafts, and the house aft.
  *
- * The benches and the rafts are from a photo of the deck of Bastø II in Moss Avis, 29 May 1961. The left side, with
- * its plates and railings, and the house aft are from a photo of Bastø I in colour (Normann, National Library). The
- * right side is assumed, and so is how many benches there were.
+ * The benches and the rafts are from a photo of the deck of Bastø II in Moss Avis, 29 May 1961. The sides,
+ * with plates and railings, and the house aft are from a photo of Bastø I in colour (Normann, National Library), which
+ * shows the left side. How many benches there were is assumed.
  */
 import { paint } from '../core/materials.js';
 import { addPipeRailing } from './ramp.js';
@@ -26,7 +26,7 @@ export const VARNISHED = paint('#8a5226', { roughness: 0.4, kind: 1 });
 const DECK_PLANKS = paint('#a08a68', { kind: 1 });
 
 /** Paint of the railings between the plates. */
-const DECK_RAIL = paint('#6e3223', { roughness: 0.55 });
+export const DECK_RAIL = paint('#6e3223', { roughness: 0.55 });
 
 /** Heights of the pipes in the railings. */
 const RAIL_ROWS = [0.2, 0.4, 0.6, 0.8, 1];
@@ -46,7 +46,7 @@ function closeDeckSide(build, [from, to], side) {
     if (end - start < 0.1) return;
     addPipeRailing(build, [start, Y, Z], [end, Y, Z], DECK_RAIL, RAIL_ROWS);
   };
-  for (const [a, b] of DECK_PLATES[side < 0 ? 'left' : 'right']) {
+  for (const [a, b] of DECK_PLATES) {
     rail(a);
     build.box(b - a, 1.02, 0.1, HULL_PAINT.white, (a + b) / 2, Y, Z);
     build.box(b - a + 0.04, 0.05, 0.2, DECK_RAIL, (a + b) / 2, Y + 1.02, Z);

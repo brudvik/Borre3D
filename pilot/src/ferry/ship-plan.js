@@ -2,20 +2,21 @@
  * @file The measurements of MF Bastø I, built in 1956: 64.2 metres long and 13.3 metres wide, and of her sister.
  *
  * X runs from the middle of the ship towards the end with the bridge, Z to the right, and heights are above the water.
- * Length and width are from the register of ships. Heights, funnels and masts were measured in photos from 1964 and
- * 1965 (Normann). The rooms inside follow what the newspapers told and showed; see docs/SOURCES-FERRY.md.
+ * Length and width are from the register of ships. The heights of the decks are those of her sister in Moss Dagblad,
+ * 3 June 1961. Windows, funnels, bridge and masts were measured from them in a photo in colour, taken at an angle, from
+ * 1964 or 1965 (Normann). The rooms inside follow what the newspapers told and showed; see docs/SOURCES-FERRY.md.
  */
 
 import { SHOWN_DAY, stoodOn } from '../core/period.js';
 
 /** Heights of the floors in metres above the water: for cars, for passengers, and the open deck on top. */
-export const DECKS = { car: 2.1, passengers: 8.2, upper: 11, bridge: 13.4 };
+export const DECKS = { car: 2.1, passengers: 6.5, upper: 9.3, bridge: 12 };
 
 /** Half the length and half the width of the hull in metres. */
 export const HULL_HALF = { length: 32.1, beam: 6.65 };
 
 /** The top of the hull at both ends, where people stand behind it. */
-export const BULWARK = 9.25;
+export const BULWARK = 7.55;
 
 /** Heights of the windows of the saloons above the passenger deck. */
 export const SALOON_PANE = { low: 0.92, high: 2 };
@@ -63,7 +64,7 @@ export function windowWallParts(from, to, high) {
 }
 
 /** Half the width of the openings in both ends, and their height above the car deck. */
-export const PORT = { half: 2.75, high: 4.9 };
+export const PORT = { half: 2.75, high: 4.02 };
 
 /** The closed parts of the passenger deck, and the part in the middle that is open to the sides. */
 export const SHIP_ROOMS = { aft: [-20.5, -4], hall: [-4, 4], fore: [4, 20.5] };
@@ -84,8 +85,8 @@ export const STAIRS = [
   { from: -25.6, to: -21.4, low: DECKS.passengers, high: DECKS.upper, middle: 3.3, half: 0.55 },
 ];
 
-/** The house under the bridge, and the wheelhouse on top of it. */
-export const BRIDGE = { from: 6.6, to: 14, half: 3.4, wheelhouse: [7.4, 13.2] };
+/** The house on the open deck with the bridge in its fore end, from `wheelhouse` on. */
+export const BRIDGE = { from: 6.2, to: 15, half: 2.9, wheelhouse: 11.9 };
 
 /** The tables by the windows, on the left side and on the right: along the ship, and across it. */
 export const WINDOW_TABLES = {
@@ -142,40 +143,41 @@ export const KIOSK = { from: 4.06, front: 5.85, inner: 3.95 };
  */
 export const FUNNELS = {
   pair: [
-    [0.4, 4.9],
-    [-7.9, -4.9],
+    [-4.1, 4.9],
+    [-4.1, -4.9],
   ],
   single: [[-2.2, 0]],
-  half: [2.35, 1.1],
+  half: [1.8, 1.1],
+  high: 4.1,
 };
 
 /** The shaft from the engines up to the right funnel. */
-export const FUNNEL_SHAFT = { from: -0.9, to: 1.7, inner: 4.6, outer: 6.2 };
+export const FUNNEL_SHAFT = { from: -3.94, to: -1.7, inner: 4.6, outer: 6.2 };
 
 /** The white house at the aft end of the open deck, with the other wheelhouse. */
-export const AFT_HOUSE = { from: -20.2, to: -14, half: 2.2, high: 2.35 };
+export const AFT_HOUSE = { from: -20.2, to: -13, half: 2.2, high: 2.35 };
 
 /** The benches on the open deck, two back to back: along the ship. */
-export const SUN_BENCHES = [-11.9, -9, -6.1, 0.9, 3.8, 16.7, 19.2];
+export const SUN_BENCHES = [-10.8, -7.9, -5, -2.1, 0.8, 3.7, 17, 19.4];
 
 /** The bench of the same kind in the hall, along the ship and across it. */
 export const HALL_BENCH = [0.1, 2.4];
 
 /** The stacks of rafts on the open deck, along the ship and across it. */
 export const RAFTS = [
-  [-3.2, -4.8],
-  [-5.6, 4.8],
+  [-9.6, -4.8],
   [-9.6, 4.8],
+  [-12, 4.8],
+  [3.4, -4.8],
+  [3.4, 4.8],
 ];
 
-/** Where the side of the open deck is closed with plates: from and to, on the left side and on the right. */
-export const DECK_PLATES = {
-  left: [
-    [-12.1, -5.5],
-    [4.3, 20.9],
-  ],
-  right: [[-2.2, 20.9]],
-};
+/** Where both sides of the open deck are closed with plates: from and to along the ship. */
+export const DECK_PLATES = [
+  [-21.4, -16.8],
+  [-7, 0.25],
+  [10.9, 20.9],
+];
 
 /** Middle and half the length and width of the lifeboats. */
 export const LIFEBOATS = { along: 23.9, across: 5, half: [3.2, 0.95] };
@@ -222,5 +224,5 @@ export function halfBeamAt(along, height) {
  */
 export function whiteEdge(along) {
   const u = Math.max(0, Math.min(1, (Math.abs(along) - 19) / 7.4));
-  return 5.2 + (BULWARK - 5.2) * (1 - Math.sqrt(1 - u * u));
+  return 4.3 + (BULWARK - 4.3) * (1 - Math.sqrt(1 - u * u));
 }

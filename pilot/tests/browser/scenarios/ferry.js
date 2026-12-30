@@ -34,14 +34,14 @@ export default async function ({ pilot, wait, check }) {
   await wait(1500);
   check('the ferry lies in Horten', !ferry.status[0].isSailing && ferry.status[0].berth == 0);
   // up the stairs on the quay as far as they go, and then straight towards her side
-  const isUp = () => state.eyeHeight > 10.2 && Math.hypot(...state.walkVelocity) < 0.3;
+  const isUp = () => state.eyeHeight > 8.5 && Math.hypot(...state.walkVelocity) < 0.3;
   pilot.standAt(1905, 3284.4, 116);
   await wait(300);
   check('one walks up the stairs beside the ship', await holdUntil('w', isUp, 9), where());
   state.yaw += Math.PI / 2;
   check('and over the gangway to her side', await holdUntil('w', () => !!state.passenger, 4), where());
   await holdUntil('w', () => state.passenger.across > -4.5, 4);
-  check('and into the hall between the saloons', Math.abs(state.eyeHeight - 10.25) < 0.15, where());
+  check('and into the hall between the saloons', Math.abs(state.eyeHeight - 8.55) < 0.15, where());
   state.yaw += Math.PI;
   check('and back to the quay again', await holdUntil('w', () => !state.passenger, 4), where());
 
@@ -53,14 +53,14 @@ export default async function ({ pilot, wait, check }) {
 
   place(-13.4, -5.4, 2.1);
   face(1);
-  check('one walks up the stairs', await holdUntil('w', () => state.passenger.feet > 8.1, 12), where());
-  place(-2, 0, 8.2);
+  check('one walks up the stairs', await holdUntil('w', () => state.passenger.feet > 6.4, 12), where());
+  place(-2, 0, 6.5);
   face(-1);
   const isByCounter = () => state.passenger.along < -9;
   check('and past the cafeteria in the saloon', await holdUntil('w', isByCounter, 6), where());
-  place(-25.9, 3.3, 8.2);
+  place(-25.9, 3.3, 6.5);
   face(1);
-  check('and up to the open deck', await holdUntil('w', () => state.passenger.feet > 10.9, 12), where());
+  check('and up to the open deck', await holdUntil('w', () => state.passenger.feet > 9.2, 12), where());
 
   ferry.clock += ferry.status[0].until - 1;
   check('the ferry leaves', await until(() => ferry.status[0].isSailing, 5));
@@ -95,9 +95,9 @@ export default async function ({ pilot, wait, check }) {
   check('and into the town', state.y > 4720 && Math.abs(state.eyeHeight - 3.65) < 0.6, where());
 
   // down the stairs beside the waiting house, over the platform
-  ferry.stand(0, -2.2, -5.7, 8.2);
+  ferry.stand(0, -2.2, -5.7, 6.5);
   state.yaw = ship.group.rotation.y;
-  await until(() => state.eyeHeight > 10, 5);
+  await until(() => state.eyeHeight > 8, 5);
   check(
     'one steps out on the platform',
     await holdUntil('w', () => !state.passenger && state.x > 11434.1, 6),
@@ -105,7 +105,7 @@ export default async function ({ pilot, wait, check }) {
   );
   face(1);
   await holdUntil('w', () => state.y < 4673, 6);
-  check('which is high above the quay', Math.abs(state.eyeHeight - 10.25) < 0.4, where());
+  check('which is high above the quay', Math.abs(state.eyeHeight - 8.55) < 0.4, where());
   state.yaw = Math.atan2(-6.4, 4.5) - Math.PI / 2;
   await holdUntil('w', () => state.y < 4664.5, 9);
   check('and walks down to the quay', state.y < 4665 && Math.abs(state.eyeHeight - 3.65) < 0.3, where());

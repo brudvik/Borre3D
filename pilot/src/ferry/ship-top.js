@@ -4,7 +4,7 @@
 import { paint } from '../core/materials.js';
 import { addEndThings, addFunnels, addLifeboats, addMasts } from './ship-rigging.js';
 import { HULL_PAINT } from './ship-hull.js';
-import { VARNISHED, addAftHouse, addUpperDeck } from './ship-sundeck.js';
+import { DECK_RAIL, VARNISHED, addAftHouse, addUpperDeck } from './ship-sundeck.js';
 import {
   BRIDGE,
   BULWARK,
@@ -80,45 +80,40 @@ function addSaloonWalls(build) {
 }
 
 /**
- * The bridge: a white house, and a wheelhouse with windows all around and wings out to the sides.
+ * The bridge: a white house of one storey, with the wheelhouse in its fore end.
  *
  * @param {Object} build - from createBuilder
- * @param {boolean} varnished - whether the wheelhouse is of varnished wood, as on the older ship
+ * @param {boolean} varnished - whether it is of varnished wood, as on the older ship
  */
 function addBridge(build, varnished) {
   const { from, to, half, wheelhouse } = BRIDGE;
   const { white } = HULL_PAINT;
-  // white on the new ships, as in a photo in colour from 1965
-  const lower = varnished ? VARNISHED : white;
-  build.box(to - from, DECKS.bridge - DECKS.upper, 2 * half, lower, (from + to) / 2, DECKS.upper, 0);
+  const wall = varnished ? VARNISHED : white;
   const pane = paint('#26323a', { roughness: 0.12, envMapIntensity: 1 });
-  const middle = (from + to) / 2;
-  for (const side of [-1, 1]) {
-    for (const X of [from + 1.3, middle, to - 1.3])
-      build.box(0.75, 0.75, 0.04, pane, X, DECKS.upper + 1.05, side * half);
-    build.box(0.8, 1.95, 0.05, VARNISHED, middle + 1.85, DECKS.upper + 0.05, side * half);
+  const Y = DECKS.upper;
+  const high = DECKS.bridge - Y;
+  const [middle, front] = [(from + to) / 2, (wheelhouse + to) / 2];
+  build.box(to - from, high, 2 * half, wall, middle, Y, 0);
+  build.box(to - from + 0.1, 0.1, 2 * half + 0.1, white, middle, Y + high, 0);
+  // the roof of the wheelhouse reaches out over the windows as a visor
+  build.box(to - wheelhouse + 0.7, 0.16, 2 * half + 0.5, white, front + 0.2, Y + high + 0.04, 0);
+  for (let i = -2; i <= 2; i++) {
+    build.box(0.06, 0.95, 0.72, wall, to + 0.01, Y + 1.27, i * 1.08);
+    build.box(0.06, 0.85, 0.62, pane, to + 0.03, Y + 1.32, i * 1.08);
   }
-  const [a, b] = wheelhouse;
-  const Y = DECKS.bridge;
-  build.box(to - from + 0.5, 0.14, 2 * HULL_HALF.beam - 0.3, white, middle, Y - 0.1, 0);
-  build.box(b - a, 1, 2 * half - 0.8, lower, (a + b) / 2, Y, 0);
-  build.box(b - a - 0.1, 0.85, 2 * half - 0.9, pane, (a + b) / 2, Y + 1, 0);
-  build.box(b - a, 0.3, 2 * half - 0.8, lower, (a + b) / 2, Y + 1.85, 0);
-  build.box(b - a + 0.7, 0.12, 2 * half, white, (a + b) / 2, Y + 2.15, 0);
-  for (let i = 0; i <= 6; i++)
-    for (const X of [a, b]) build.box(0.12, 0.9, 0.12, lower, X, Y + 0.97, ((i - 3) / 3) * (half - 0.44));
-  for (let i = 0; i <= 4; i++)
-    for (const side of [-1, 1])
-      build.box(0.12, 0.9, 0.12, lower, a + ((b - a) * i) / 4, Y + 0.97, side * (half - 0.4));
-  // the wings, where the captain stands when the ship comes in
   for (const side of [-1, 1]) {
-    const Z = HULL_HALF.beam - 0.2;
-    for (const X of [from, to])
-      build.box(0.06, 1, Z - half + 0.4, white, X, Y, (side * (Z + half - 0.4)) / 2);
-    build.box(to - from, 1, 0.06, white, middle, Y, side * Z);
-    build.box(0.12, 2.4, 0.12, white, to - 0.2, DECKS.upper, side * (Z - 0.1));
-    build.box(0.12, 2.4, 0.12, white, from + 0.2, DECKS.upper, side * (Z - 0.1));
+    const Z = side * half;
+    for (const X of [wheelhouse + 0.7, wheelhouse + 2.1]) build.box(0.8, 0.85, 0.06, pane, X, Y + 1.32, Z);
+    build.box(0.8, 1.95, 0.06, VARNISHED, wheelhouse - 0.75, Y + 0.05, Z);
+    build.box(0.4, 0.55, 0.08, pane, wheelhouse - 0.75, Y + 1.3, Z);
+    for (const X of [from + 1, from + 3.2]) build.box(0.55, 0.75, 0.06, pane, X, Y + 1.25, Z);
+    // hatches in the roof, and lamps by the door
+    build.box(0.9, 0.16, 0.5, DECK_RAIL, from + 2 + side * 1.2, Y + high + 0.1, side * 0.9);
+    build.box(0.14, 0.2, 0.14, white, wheelhouse - 1.5, Y + 2.05, side * (half + 0.07));
   }
+  const lamp = new THREE.CylinderGeometry(0.24, 0.24, 0.34, 16);
+  build.add(lamp, HULL_PAINT.black, to - 0.3, Y + high + 0.62, 0, 0, 0, Math.PI / 2);
+  build.box(0.06, 0.4, 0.06, HULL_PAINT.black, to - 0.3, Y + high + 0.1, 0);
 }
 
 /**

@@ -100,7 +100,6 @@ const SHIP_BLOCKS = [
   ),
   ...SUN_BENCHES.map((X) => onTop(X, 0, 1.2, 0.5)),
   ...RAFTS.map(([X, Z]) => onTop(X, Z, 0.95, 0.7)),
-  onTop(14.6, 0, 0.2, 0.2),
 ];
 
 /** The floors: height at a place, or null where there is none. */
