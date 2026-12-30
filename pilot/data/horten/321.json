@@ -1,0 +1,106 @@
+{
+  "id": "HORTEN-321",
+  "title": "Borreveien 29, Aasers bakeri",
+  "facts": [
+    "Gulgrått trehus med avskårne gavler, stor kvist mot veien og et lavt utbygg med flatt tak ved siden av",
+    "Erling Aaser hadde bakeri og butikk i Borreveien, rett overfor nr. 28, fra 1939",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/85cacb2bb50cbb7efb97c3d859f7c16c)",
+    "Borreminne 1989, s. 14 (borreminne.com)",
+    "Hortenleksikon, «Erling Aaser» (CC BY-SA 4.0)",
+    "Gjengangeren 8. mars 1958 (nb.no)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Kilden sier bare «overfor nr. 28». At det er dette huset, er vår tolkning",
+    "Om bakeriet fortsatt var i drift i mai 1964",
+    "Når huset ble bygd",
+    "Skiltene er tegnet etter navnet i annonsene. Ingen bilder viser hvordan de så ut"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [588.6, 2115.2, 0.68, 10.4, 9.6, 4.8, 8.6],
+      "shape": "hip",
+      "wall": "#d5cdb0",
+      "roof": "#8f8a7c",
+      "street": "l1",
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": [
+          [-2, 1, "brick"],
+          [2.4, 0.4, "brick"]
+        ],
+        "dormers": [
+          {
+            "at": 0.6,
+            "width": 4.6,
+            "sill": 4.9,
+            "eave": 6.4,
+            "ridge": 8.4,
+            "shape": "gable",
+            "features": [
+              ["T", 0.3333333333333333, 5.3500000000000005, 1.35, 1.1],
+              ["T", 0.6666666666666666, 5.3500000000000005, 1.35, 1.1]
+            ]
+          }
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [[1.0, 1.1, 1.4, [1.9, 5.2, 8.5]]],
+            "frame": "#efebe0"
+          },
+          "l1": {
+            "floors": [[1.0, 1.2, 1.4, [1.4]]],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.9,
+              "goods": "cakes",
+              "wood": "#6b4a38",
+              "openings": [
+                ["W", 2.6, 5, 0.8],
+                ["D", 5.5, 6.5],
+                ["W", 7, 9.6, 0.8]
+              ]
+            },
+            "signs": [["ERLING AASER  BAKERI", 2.4, 9.8, 3.05, 0.44, "#e9e2cb", "#7a3a2f"]]
+          },
+          "g1": {
+            "floors": [[1.0, 1.1, 1.4, [2.4, 7.2]]],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [[1.0, 1.1, 1.4, [2.4, 7.2]]],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    },
+    {
+      "box": [582.6, 2108, 0.68, 6.4, 6.4, 3.2, 3.2],
+      "shape": "flat",
+      "wall": "#d5cdb0",
+      "roof": "#b9b6ac",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [],
+        "fronts": {
+          "l-1": {},
+          "l1": {
+            "floors": [[2.02, 1, 1.4, [3.2]]],
+            "frame": "#efebe0"
+          },
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    }
+  ],
+  "garden": {
+    "cars": [[595.6, 2121.6, "van", "#dcd8c6", 130]]
+  }
+}
