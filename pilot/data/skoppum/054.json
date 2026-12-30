@@ -1,0 +1,31 @@
+{
+  "id": "SKOPPUM-054",
+  "title": "Hus på sørsiden av Adalsveien",
+  "facts": ["Langt, lyst hus med et lite uthus i skogen"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "address": "Adalsveien 3",
+  "property": "46/59",
+  "buildings": [
+    {
+      "box": [-2593.4, 355.4, -1.082, 12.4, 7.8, 3.6, 6.4],
+      "shape": "gable",
+      "wall": "#d8d2c0",
+      "roof": "#aca9a1",
+      "parts": { "plinth": 0.5, "chimneys": [[0, 0, "brick"]] }
+    },
+    {
+      "box": [-2603.6, 357.4, -1.082, 6.4, 5, 2.3, 3.5],
+      "shape": "gable",
+      "wall": "#8b867c",
+      "roof": "#aca9a1",
+      "isOutbuilding": true
+    }
+  ],
+  "garden": { "trees": [["spruce", -2611.4, 349, 13], ["spruce", -2605.4, 345, 13], ["spruce", -2613.4, 362, 13]] },
+  "replaces": [[-2592.7, 355.6]]
+}
