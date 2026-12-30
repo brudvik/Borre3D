@@ -1,0 +1,159 @@
+{
+  "id": "HORTEN-147",
+  "title": "Hvit villa med rødt tak ved stasjonen",
+  "facts": [
+    "Høy, hvit villa med rødt, valmet tak og verandaer i to etasjer mot øst. Lave bygg med rødt tak danner et tun bak",
+    "Tegnet etter Widerøes fargefoto fra 30. september 1964, og målt i flyfotoet fra 18. mai 1964"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Fargefoto fra Widerøe, 30. september 1964 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/239b5e818f05ce2fc40135a8da9c3c91)"
+  ],
+  "missing": ["Hvem som bodde i huset, og når det ble bygd", "Sidene som ikke synes på fotoet, er antatt"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [1727.6, 3212.4, 1.09, 13.6, 11.6, 6.4, 10.8],
+      "shape": "hip",
+      "wall": "#ece9dd",
+      "roof": "#8a4f50",
+      "street": "l1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [1.4, -0.4, "brick"],
+          [2.6, -0.4, "brick"]
+        ],
+        "balconies": [],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -4.4,
+            "to": 1.2,
+            "out": 2.4,
+            "high": 5.6,
+            "low": 5.4,
+            "roof": "lean",
+            "features": [
+              ["T", 0.3, 1, 1.4, 1],
+              ["T", 0.7, 1, 1.4, 1],
+              ["T", 0.5, 3.8, 1.3, 1]
+            ]
+          }
+        ],
+        "fronts": {
+          "l1": {
+            "floors": [
+              [1.0, 1.5, 1.05, [11.2]],
+              [4, 1.5, 1.0, [11.2]]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [4, 1.6, 1.1, [3.6]],
+              [1.0, 1.6, 1.2, [4.6]]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [1.0, 1.5, 1.05, 3],
+              [4, 1.4, 1.0, 3]
+            ],
+            "frame": "#efebe0"
+          },
+          "l-1": {
+            "floors": [
+              [1.0, 1.5, 1.05, 3],
+              [4, 1.4, 1.0, 3]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    },
+    {
+      "box": [1721.2, 3219.8, -0.48, 6.4, 6, 5.4, 6.8],
+      "shape": "gable",
+      "wall": "#ece9dd",
+      "roof": "#8a4f50",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [],
+        "fronts": {
+          "l1": {},
+          "l-1": {
+            "floors": [[1.0, 1.5, 1.05, 2]],
+            "frame": "#efebe0"
+          },
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    },
+    {
+      "box": [1718.4, 3228.2, 1.09, 12, 6.2, 2.8, 5.2],
+      "shape": "gable",
+      "wall": "#ece9dd",
+      "roof": "#7f5558",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [],
+        "fronts": {
+          "g-1": {
+            "floors": [[3.3, 0.8, 0.6, [3.1]]],
+            "frame": "#efebe0"
+          },
+          "l1": {
+            "floors": [[1.0, 1.5, 1.05, [2]]],
+            "frame": "#efebe0"
+          },
+          "l-1": {
+            "floors": [[1.0, 1.5, 1.05, 3]],
+            "frame": "#efebe0"
+          },
+          "g1": {}
+        }
+      }
+    },
+    {
+      "box": [1724.6, 3233.6, -0.48, 10, 5.6, 2.8, 4.9],
+      "shape": "gable",
+      "wall": "#ece9dd",
+      "roof": "#7f5558",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [[1, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -1.4,
+            "to": 0.4,
+            "out": 1.2,
+            "high": 2.6,
+            "low": 2.5,
+            "roof": "gable",
+            "features": [["T", 0.5, 1, 1.3, 1.1]]
+          }
+        ],
+        "fronts": {
+          "l1": {
+            "floors": [[1.0, 1.5, 1.05, [3]]],
+            "frame": "#efebe0"
+          },
+          "l-1": {
+            "floors": [[1.0, 1.5, 1.05, 3]],
+            "frame": "#efebe0"
+          },
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    }
+  ]
+}
