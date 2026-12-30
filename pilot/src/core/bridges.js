@@ -8,6 +8,12 @@ import { groundHeight } from './terrain.js';
 /** Half the width of a bridge deck in metres, by what crosses on top. */
 export const DECK_HALF_WIDTH = { railway: 2.7, road: 2.6 };
 
+/** Metres of a cast deck that rest on the wall at each end. */
+export const DECK_BEARING = 0.53;
+
+/** Metres of road behind a cast deck that lie on the wall, in to where the ground is as high as the road. */
+export const DECK_JOINT = 1.2;
+
 /** Metres from the face of a bridge wall to the ground behind it. */
 export const WALL_THICKNESS = 0.8;
 
@@ -18,6 +24,28 @@ export const WALL_THICKNESS = 0.8;
  */
 export function carriesRailway(bridge) {
   return bridge.over != 'railway';
+}
+
+/**
+ * How high an arched deck rises above its ends.
+ *
+ * @param {Object} bridge - from SCENE.bridges
+ * @param {number} share - of the way from the middle to an end, -1 to 1
+ */
+export function deckRise(bridge, share) {
+  return (bridge.camber ?? 0) * Math.max(0, 1 - share * share);
+}
+
+/**
+ * Where a point is on a cast deck, whose ends are parallel to the way below: the share of the way from the middle to
+ * an end, 1 at the end.
+ *
+ * @param {Object} bridge - from SCENE.bridges
+ * @param {number} x - metres east of the origin
+ * @param {number} y - metres north of the origin
+ */
+function shareOfDeck({ at, below, clear }, x, y) {
+  return ((y - at[1]) * Math.cos(below) - (x - at[0]) * Math.sin(below)) / (clear + DECK_BEARING);
 }
 
 /**
@@ -44,9 +72,25 @@ function deckAt(x, y) {
     if (Math.abs(dx) + Math.abs(dy) > 30) return false;
     const cos = Math.cos(bridge.across);
     const sin = Math.sin(bridge.across);
+    if (bridge.halfWidth)
+      return (
+        Math.abs(shareOfDeck(bridge, x, y)) < 1 + DECK_JOINT / (bridge.clear + DECK_BEARING) &&
+        Math.abs(dy * cos - dx * sin) < bridge.halfWidth
+      );
     const width = carriesRailway(bridge) ? DECK_HALF_WIDTH.railway : DECK_HALF_WIDTH.road;
     return Math.abs(dx * cos + dy * sin) < deckHalfLength(bridge) && Math.abs(dy * cos - dx * sin) < width;
   });
+}
+
+/**
+ * Height of a deck at a point on it.
+ *
+ * @param {Object} bridge - from SCENE.bridges
+ * @param {number} x - metres east of the origin
+ * @param {number} y - metres north of the origin
+ */
+function deckHeight(bridge, x, y) {
+  return bridge.upper + (bridge.camber ? deckRise(bridge, shareOfDeck(bridge, x, y)) : 0);
 }
 
 /**
@@ -58,7 +102,7 @@ function deckAt(x, y) {
 export function roadHeight(x, y) {
   const bridge = deckAt(x, y);
   const ground = groundHeight(x, y);
-  return bridge && !carriesRailway(bridge) ? Math.max(ground, bridge.upper) : ground;
+  return bridge && !carriesRailway(bridge) ? Math.max(ground, deckHeight(bridge, x, y)) : ground;
 }
 
 /**
@@ -74,7 +118,7 @@ export function footing(x, y, from) {
   const ground = groundHeight(x, y);
   const floor = floorAt(x, y, from);
   if (floor !== null) return floor;
-  return bridge && from > bridge.upper - 1.2 ? Math.max(ground, bridge.upper) : ground;
+  return bridge && from > bridge.upper - 1.2 ? Math.max(ground, deckHeight(bridge, x, y)) : ground;
 }
 
 /**

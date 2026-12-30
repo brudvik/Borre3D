@@ -1,8 +1,9 @@
 /**
  * @file The bridges between Borre and Skoppum: walls of dressed stone, thin decks and simple wooden railings.
  *
- * The walls are drawn after the underpass at Sandeveien as it is today. The bridge where the road went over the railway
- * had the same walls (recalled by a local), and was narrow, with planks and one rail (Widerøe BK-4527, 1956).
+ * The walls are drawn after the underpass at Sandeveien as it is today. The bridge where the road went over the Horten
+ * line had the same walls (recalled by a local). Its planks and its railing are assumed. The road bridge over the main
+ * line at Skoppum is cast, and has a file of its own.
  */
 import { DECK_HALF_WIDTH, WALL_THICKNESS, carriesRailway, deckHalfLength } from '../core/bridges.js';
 import { createBuilder } from '../core/builder.js';
@@ -10,6 +11,7 @@ import { SCENE } from '../core/helpers.js';
 import { canvasTexture, paint, standardMaterial } from '../core/materials.js';
 import { createRandom } from '../core/random.js';
 import { groundHeight } from '../core/terrain.js';
+import { buildConcreteBridge } from './concrete-bridge.js';
 
 /** Metres of wall in one copy of the picture of stones, and of height. */
 const STONES = [4, 2];
@@ -140,6 +142,10 @@ function buildDeck(bridge, stone) {
 export function buildBridges() {
   const stone = dressedStone();
   for (const bridge of SCENE.bridges) {
+    if (bridge.halfWidth) {
+      buildConcreteBridge(bridge, stone);
+      continue;
+    }
     buildWalls(bridge, stone);
     buildDeck(bridge, paint('#8f8b82', { kind: 4 }));
   }

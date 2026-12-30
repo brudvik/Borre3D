@@ -15,6 +15,11 @@ What the model shows at Skoppum, where it is from, and what is assumed. The vill
   points lay, metre by metre, is read off the photo and may be a little wrong.
 - **The two underpasses**, at Grøstadbakken and at Ryglandveien, were built with the railway around 1880. The book has
   sketches of them, with stone walls and railings. Their widths are read off the photo and the laser heights.
+- **The road bridge over the main line**: the aerial photo of 1964 shows its length, 9.7 m, its slant and the road
+  between the kerbs, 4.9 m. Widerøe's photo BK-4527 from 1956 (National Library of Norway, public domain) shows the light,
+  arched deck, the broad kerbs, the railings, the posts at the ends, a white railing by the road and the poles close by.
+  Heights are worked out from that photo and the laser heights on both sides. The walls below, the beams, and that the
+  deck was concrete are assumed.
 - **Surfaces**: the book tells that the roads were gravel, without street lights. That the main road was asphalt in 1964
   is assumed, because the county put asphalt on its main roads in those years (Gjengangeren, 13 April 1962).
 - Which trees stood where follows the dark tops in the photo. Kinds and heights are assumed.
@@ -68,5 +73,6 @@ What the model shows at Skoppum, where it is from, and what is assumed. The vill
 
 - **Fences, the hedge by the brook, the power line and the telephone line** are placed with the cameras of two photos of
   3 September 1956 and one of 1951. Two photos of the same fence agree within a few metres. Which wires the lines
-  carried is assumed, and so is one telephone pole between the road bridge and the shops.
+  carried is assumed, and so is one telephone pole between the road bridge and the shops. The scrub by the bridge is
+  drawn thinner than in 1956, as in the photo of 1964, but not bush by bush.
 - **High grass** beside the roads is assumed. The photos show rough verges, but not which plants.
