@@ -50,8 +50,9 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
   and 128832 (1959), 2607 and 2608 (July 1960, in colour), and 115412 to 115427 (July 1963).
 - The vicarage with its barn and storehouse, Vadlatun with its porch, and the roof of the station follow 2608.
 - The place of every building at the vicarage is measured in the aerial photo of 18 May 1964, which agrees with today's
-  outlines on OpenStreetMap. The camera of 2608 was then found from the roofs, and the garden, the hedges, the white wall,
-  the lane, the yard and the fields were read off the photo (`pipeline/config/vicarage.json`). The narrow part and the
+  outlines on OpenStreetMap. The camera of 2608 was then found from the roofs, and the garden, the hedges, the lane, the yard
+  and the fields were read off the photo (`pipeline/config/vicarage.json`). So was the white line round the front garden, with
+  its opening and the path to the door. That it was a picket fence is local knowledge. The narrow part and the
   roof terrace at the north end follow 128831 and a photo from 2011 on Wikimedia Commons (Knut Riksen jr.), only looked at.
   A bank against the noise of the new main road was taken out of the laser heights.
 - The houses at Hallingstad, Steinbrygga, Gannestad and up towards Glenne have a file each in `data/borre`, with the

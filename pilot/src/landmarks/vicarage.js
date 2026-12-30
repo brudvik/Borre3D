@@ -7,6 +7,7 @@ import { paint } from '../core/materials.js';
 import { addMesh, obstacles } from '../core/meshes.js';
 import { groundHeight } from '../core/terrain.js';
 import { windowMaterial } from '../core/window-glass.js';
+import { addFlag } from './flags.js';
 
 /**
  * The main house, from the aerial photos of 24 June 1959 and 19 July 1960.
@@ -192,12 +193,12 @@ export function buildVicarageWing() {
   chimney(build, -3, 0, ridge - 0.5, 1.4, 0.75);
   build.obstruct(0, 0, halfLength + 0.35, halfWidth + 0.35);
   build.finish();
-  const fx = 295.6,
-    fy = 77,
-    flightHeight = groundHeight(fx, fy),
-    fs = addMesh(new THREE.CylinderGeometry(0.05, 0.1, 13, 10), whitePaint);
-  fs.position.set(fx, flightHeight + 6.5, -fy);
+  const [fx, fy, height] = [295.6, 77, 13];
+  const flagGround = groundHeight(fx, fy);
+  const pole = addMesh(new THREE.CylinderGeometry(0.05, 0.1, height, 10), whitePaint);
+  pole.position.set(fx, flagGround + height / 2, -fy);
   const knob = addMesh(new THREE.SphereGeometry(0.13, 10, 8), paint('#c9a94c'));
-  knob.position.set(fx, flightHeight + 13, -fy);
+  knob.position.set(fx, flagGround + height, -fy);
+  addFlag(fx, fy, flagGround + height, height);
   obstacles.push([fx, fy, 0, 0.3, 0.3]);
 }
