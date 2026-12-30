@@ -1,0 +1,64 @@
+{
+  "id": "HORTEN-378",
+  "title": "Søsterboligen ved sykehuset",
+  "facts": [
+    "Åtte sykesøstre bodde her, hver med sin hybel og sin balkong mot sør. Huset sto ferdig sommeren 1954, noen måneder etter sykehuset",
+    "Tegnet av arkitekt Arnstein Arneberg, som også gjorde ferdig sykehuset",
+    "Inngangen er under den vestre enden, opp trappa fra gårdsplassen. Villvinen eller eføyen under balkongene er på bildene fra både 1962 og 1964",
+    "Sykehuset hadde 28 søstre i 1954. Arneberg tegnet også to hus til de ansatte, hvert med en leilighet og to hybler",
+    "Huset er borte. I dag ligger et større bygg på tomta"
+  ],
+  "sources": [
+    "Gjengangeren 23. april 1954 (Nasjonalbiblioteket): hvem huset var for, arkitekt og når det skulle være ferdig",
+    "Skråfoto fra Widerøe, 14. september 1962 og i farger 11. juli 1964 (141040 og 136328, Nasjonalbiblioteket, falt i det fri): vegger, vinduer, balkonger, tak og farger",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no): plass, lengde og takform",
+    "Høydedata fra Kartverket: at huset er borte, og høyden på bakken rundt"
+  ],
+  "missing": [
+    "Plantegninger. Huset er målt i flyfotoet, og høydene er regnet ut fra skyggene og skråfotoene",
+    "Nordsiden og vestgavlen er ikke sett på bilder. Vinduene mot bakken er antatt",
+    "Hva de lave delene ved gårdsplassen ble brukt til",
+    "Når huset ble revet"
+  ],
+  "basis": "photo",
+  "from": "1954",
+  "buildings": [
+    {
+      "box": [970.25, 3482.33, 0.158, 19.5, 10.8, 7, 9.5],
+      "shape": "gable",
+      "wall": "#dcc890",
+      "roof": "#4c5762",
+      "drawn": true
+    },
+    {
+      "box": [985.46, 3482.83, 0.158, 10.7, 13.6, 6.2, 8.6],
+      "shape": "gable",
+      "wall": "#dcc890",
+      "roof": "#4c5762",
+      "drawn": true
+    },
+    {
+      "box": [957.97, 3471.36, 0.158, 8.2, 10.2, 3, 3.3],
+      "shape": "flat",
+      "wall": "#dcc890",
+      "roof": "#4c5762",
+      "drawn": true
+    }
+  ],
+  "garden": {
+    "flagpoles": [[969.06, 3467.86, 7.5]],
+    "bushes": [
+      ["bush", 982.46, 3474.65, 0.7],
+      ["bush", 984.25, 3474.84, 0.6],
+      ["bush", 985.81, 3475.19, 0.6],
+      ["bush", 987.41, 3475.34, 0.7],
+      ["bush", 988.97, 3475.69, 0.9],
+      ["bush", 967.25, 3468.38, 1.1],
+      ["bush", 968.02, 3469.92, 0.8],
+      ["bush", 972.21, 3467.76, 1],
+      ["bush", 975.34, 3467.85, 0.8],
+      ["bush", 988.88, 3472.44, 1.8],
+      ["bush", 978.46, 3467.94, 1.3]
+    ]
+  }
+}

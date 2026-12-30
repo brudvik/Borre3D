@@ -56,6 +56,12 @@ def _roads(config):
     return [Road(name, line, width, surface) for name, line, width, surface in config["roads"]]
 
 
+def _plane(points, x, y):
+    """The height of the plane through three points."""
+    a, b, c = np.linalg.solve([[px, py, 1] for px, py, _ in points], [height for *_, height in points])
+    return a * x + b * y + c
+
+
 def _ground(config, canvas):
     """Heights from the tile below, with level yards, even roads and the pond."""
     below = next(tile for tile in read_json(DATA / "scene.json")["westTiles"] if tile["picture"] == UNDER)
@@ -76,7 +82,7 @@ def _ground(config, canvas):
     for part in config["level"]:
         inside = (canvas.polygon(part["outline"]) > .5).astype(np.uint8)
         share = np.clip(1 - cv2.distanceTransform(1 - inside, cv2.DIST_L2, 5) / 2.2, 0, 1)
-        heights = heights * (1 - share) + part["height"] * share
+        heights = heights * (1 - share) + (_plane(part["plane"], x, y) if "plane" in part else part["height"]) * share
     dig_ponds(heights, canvas, config["ponds"])
     return heights
 

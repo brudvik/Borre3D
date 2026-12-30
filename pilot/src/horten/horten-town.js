@@ -6,6 +6,7 @@ import { buildNewHall } from '../bus-factory/new-hall.js';
 import { openOldFactory } from '../bus-factory/old-factory.js';
 import { buildHospitalGrounds } from '../hospital/hospital-grounds.js';
 import { buildHospital } from '../hospital/hospital.js';
+import { buildNursesHome } from '../hospital/nurses-home.js';
 import { sharedTile } from '../houses/house-types.js';
 import { standCars } from '../outdoors/cars.js';
 import { buildBilhuset } from './bilhuset.js';
@@ -128,6 +129,7 @@ export function buildHortenTown() {
   buildGjengangeren();
   buildHospital();
   buildHospitalGrounds();
+  buildNursesHome();
   buildNewHall();
   openOldFactory();
   fillBusYard();
