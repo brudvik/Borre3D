@@ -1,0 +1,35 @@
+{
+  "id": "SKOPPUM-094",
+  "title": "Tre hus nord for Jahrelund",
+  "facts": ["Tre hus med lyse tak rundt veien nordover fra Jahrelund", "Flyfotoet er uskarpt her"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "buildings": [
+    {
+      "box": [-2712.8, 1418.6, 0.262, 11, 8, 3.6, 6.4],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#aca9a1",
+      "parts": { "plinth": 0.5, "chimneys": [[0, 0, "brick"]] }
+    },
+    {
+      "box": [-2676.0, 1417.4, 1.745, 11, 8, 3.6, 6.4],
+      "shape": "gable",
+      "wall": "#e2ddcd",
+      "roof": "#aca9a1",
+      "parts": { "plinth": 0.5, "chimneys": [[0, 0, "brick"]] }
+    },
+    {
+      "box": [-2685.0, 1437.6, 0.698, 11, 8, 3.6, 6.4],
+      "shape": "gable",
+      "wall": "#d8d2c0",
+      "roof": "#aca9a1",
+      "parts": { "plinth": 0.5, "chimneys": [[0, 0, "brick"]] }
+    }
+  ],
+  "replaces": [[-2723.2, 1423.8], [-2683.5, 1440.6], [-2710.8, 1419.7], [-2673.2, 1419.2]]
+}
