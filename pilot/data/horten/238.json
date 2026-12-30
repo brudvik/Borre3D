@@ -1,0 +1,326 @@
+{
+  "id": "HORTEN-238",
+  "title": "Storgata 88, Elektro-Nytt og frisør",
+  "facts": [
+    "Hvitt trehus i to etasjer med gavl og karnapp mot hagen, og et lavt butikkbygg med takterrasse i sør",
+    "Elektro-Nytt solgte og reparerte husholdningsmaskiner her fra 1961, og averterte sist 15. april 1964. I juli var butikken stengt. Frisør Jacobsen holdt til i huset i 1963",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/9ab9c9dd263912505be41c6359bfb58f)",
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/1b9c27210a9e397fd30a20419f457a3d)",
+    "Gjengangeren 4. november 1961, 6. mars 1963, 15. april 1964 og 6. juli 1964 (nb.no)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Når huset ble bygd",
+    "Forsiden mot Storgata. Bildene viser bare baksiden",
+    "Skiltene er tegnet etter navnet i annonsene. Ingen bilder viser hvordan de så ut"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1311.4,
+        2932,
+        1.03,
+        11.4,
+        9.6,
+        5.6,
+        9.2
+      ],
+      "shape": "gable",
+      "wall": "#e2dfd4",
+      "roof": "#5a4a47",
+      "street": "l-1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            -1.8,
+            0.6,
+            "dark"
+          ],
+          [
+            1.8,
+            -0.6,
+            "dark"
+          ]
+        ],
+        "dormers": [
+          {
+            "at": 0.4,
+            "width": 4,
+            "sill": 5.8,
+            "eave": 7.2,
+            "ridge": 8.9,
+            "shape": "gable",
+            "features": [
+              [
+                "T",
+                0.5,
+                6.25,
+                1.35,
+                1
+              ]
+            ]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -0.6,
+            "to": 2.6,
+            "out": 2.4,
+            "high": 6.2,
+            "low": 5.4,
+            "roof": "lean",
+            "features": [
+              [
+                "T",
+                0.3,
+                3.8,
+                1.3,
+                1
+              ],
+              [
+                "T",
+                0.7,
+                3.8,
+                1.3,
+                1
+              ],
+              [
+                "T",
+                0.5,
+                1.1,
+                1.4,
+                1.1
+              ]
+            ]
+          }
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                3.8,
+                1.4,
+                1.05,
+                [
+                  2,
+                  5,
+                  8,
+                  10
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.8,
+              "goods": "electrical",
+              "wood": "#4f5a60",
+              "openings": [
+                [
+                  "W",
+                  0.7,
+                  3.8
+                ],
+                [
+                  "D",
+                  4.3,
+                  5.3
+                ],
+                [
+                  "w",
+                  6.4,
+                  7.6,
+                  1
+                ],
+                [
+                  "D",
+                  8.6,
+                  9.6
+                ]
+              ]
+            },
+            "signs": [
+              [
+                "FRISØR",
+                6.2,
+                9.8,
+                2.9,
+                0.36,
+                "#e9e2cb",
+                "#2d3340"
+              ]
+            ]
+          },
+          "l1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  1.9,
+                  5.7,
+                  9.5
+                ]
+              ],
+              [
+                3.85,
+                1.4,
+                1.05,
+                [
+                  1.9,
+                  5.7,
+                  9.5
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.4,
+                  7.2
+                ]
+              ],
+              [
+                3.85,
+                1.4,
+                1.05,
+                [
+                  2.4,
+                  7.2
+                ]
+              ],
+              [
+                6.65,
+                1.2,
+                1.05,
+                [
+                  4.8
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.4,
+                  7.2
+                ]
+              ],
+              [
+                3.85,
+                1.4,
+                1.05,
+                [
+                  2.4,
+                  7.2
+                ]
+              ],
+              [
+                6.65,
+                1.2,
+                1.05,
+                [
+                  4.8
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    },
+    {
+      "box": [
+        1306.3,
+        2924.4,
+        1.03,
+        3.8,
+        9.6,
+        3.5,
+        3.7
+      ],
+      "shape": "flat",
+      "wall": "#b9b3a4",
+      "roof": "#6f7a72",
+      "street": "l-1",
+      "parts": {
+        "plinth": 0.2,
+        "wallKind": 5,
+        "chimneys": [],
+        "flat": {
+          "edge": "#d9d4c4",
+          "high": 0.9,
+          "over": 0.05
+        },
+        "fronts": {
+          "l-1": {
+            "floors": [],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.8,
+              "goods": "electrical",
+              "wood": "#4f5a60",
+              "openings": [
+                [
+                  "W",
+                  0.3,
+                  2.4
+                ],
+                [
+                  "D",
+                  2.6,
+                  3.5
+                ]
+              ]
+            },
+            "signs": [
+              [
+                "ELEKTRO-NYTT",
+                0.2,
+                3.6,
+                2.9,
+                0.45,
+                "#24406b",
+                "#f1eee6",
+                "plain"
+              ]
+            ]
+          },
+          "g-1": {},
+          "l1": {
+            "floors": [
+              [
+                1.0,
+                1.2,
+                1.2,
+                [
+                  1.9
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {}
+        }
+      }
+    }
+  ]
+}
