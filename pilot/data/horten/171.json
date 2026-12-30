@@ -1,0 +1,160 @@
+{
+  "id": "HORTEN-171",
+  "title": "Storgata 32, urmaker og Brækkes andre butikk",
+  "facts": [
+    "Lavt hus med teglrødt tak og ark, klemt inn mellom to høyere naboer",
+    "Urmaker og optiker Kr. Høvar hadde butikk her. Edv. Brække brukte også vinduer i huset",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/b30c7a639ecdba05dec11f166ecc4e1f)",
+    "Gjengangeren 18. desember 1963 og 3. desember 1964 (nb.no)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Når huset ble bygd",
+    "Fasaden mot Storgata er antatt",
+    "Skiltene er tegnet etter navnet i annonsene. Ingen bilder viser hvordan de så ut"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1587.4,
+        3520.6,
+        1.4,
+        14,
+        9.4,
+        4.2,
+        7.8
+      ],
+      "shape": "gable",
+      "wall": "#e6dfcb",
+      "roof": "#7a4f43",
+      "street": "l-1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            -1,
+            0,
+            "brick"
+          ]
+        ],
+        "dormers": [
+          {
+            "at": -3,
+            "width": 2.4,
+            "sill": 4.9,
+            "eave": 6.2,
+            "ridge": 7.3,
+            "shape": "gable",
+            "features": [
+              [
+                "T",
+                0.5,
+                5.3500000000000005,
+                1.35,
+                1.1
+              ]
+            ],
+            "back": true
+          },
+          {
+            "at": 3,
+            "width": 2.4,
+            "sill": 4.9,
+            "eave": 6.2,
+            "ridge": 7.3,
+            "shape": "gable",
+            "features": [
+              [
+                "T",
+                0.5,
+                5.3500000000000005,
+                1.35,
+                1.1
+              ]
+            ]
+          }
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.9,
+              "wood": "#e6dfcb",
+              "openings": [
+                [
+                  "W",
+                  0.7,
+                  3.9
+                ],
+                [
+                  "D",
+                  4.4,
+                  5.4
+                ],
+                [
+                  "W",
+                  5.9,
+                  8.4
+                ],
+                [
+                  "W",
+                  9.2,
+                  11.4
+                ],
+                [
+                  "D",
+                  11.9,
+                  12.9
+                ]
+              ]
+            },
+            "signs": [
+              [
+                "BRÆKKE",
+                1.2,
+                4.8,
+                3.05,
+                0.42,
+                "#e9e3d2",
+                "#2e3f55"
+              ],
+              [
+                "URMAKER KR. HØVAR OPTIKER",
+                6,
+                12.6,
+                3.05,
+                0.42,
+                "#3b3a38",
+                "#dcc27a"
+              ]
+            ]
+          },
+          "l1": {
+            "floors": [
+              [
+                1.0,
+                1.4,
+                1.05,
+                [
+                  2,
+                  5,
+                  9,
+                  12
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    }
+  ]
+}
