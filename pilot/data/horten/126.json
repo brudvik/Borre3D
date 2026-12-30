@@ -1,0 +1,81 @@
+{
+  "id": "HORTEN-126",
+  "title": "Gult hus med korstak i Lystlundveien",
+  "facts": [
+    "Gulhvitt hus med brunt tegltak og gavler til alle fire sider",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ad0b8715b313660445959426397b3173)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hvem som bodde i huset, og når det ble bygd", "Sidene som ikke synes på bildet, er antatt"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [1806.5, 3819.2, -0.038, 12.6, 8, 4.2, 8],
+      "shape": "gable",
+      "wall": "#e5dab8",
+      "roof": "#7f4a3e",
+      "street": "l-1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [[0, 0, "brick"]],
+        "fronts": {
+          "g1": {
+            "floors": [
+              [1.0, 1.5, 1.05, [2.4, 5.6]],
+              [4.5, 1.4, 1.0, [4]]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [1.0, 1.5, 1.05, 2],
+              [4.5, 1.4, 1.0, [4]]
+            ],
+            "frame": "#efebe0"
+          },
+          "l1": {
+            "floors": [[1.0, 1.5, 1.05, [1.6, 11]]],
+            "frame": "#efebe0"
+          },
+          "l-1": {
+            "floors": [[1.0, 1.5, 1.05, [1.6, 11]]],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    },
+    {
+      "box": [1806.5, 3819.2, 1.533, 12, 6.4, 4.2, 7.9],
+      "shape": "gable",
+      "wall": "#e5dab8",
+      "roof": "#7f4a3e",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [],
+        "fronts": {
+          "g1": {
+            "floors": [
+              [1.0, 1.5, 1.05, 2],
+              [4.5, 1.4, 1.0, [3.2]]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [1.0, 1.5, 1.05, 2],
+              [4.5, 1.4, 1.0, [3.2]]
+            ],
+            "frame": "#efebe0"
+          },
+          "l1": {},
+          "l-1": {}
+        }
+      }
+    }
+  ]
+}
