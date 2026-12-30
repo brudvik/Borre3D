@@ -1,0 +1,31 @@
+{
+  "id": "SKOPPUM-093",
+  "title": "Hus ved Ryglandveien i nord",
+  "facts": ["Langt bygg med lyst tak på nordsiden, og et lite hus ved veien", "Flyfotoet er uskarpt her"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "address": "Ryglandveien 12",
+  "property": "45/1",
+  "buildings": [
+    {
+      "box": [-2396.4, 1110, 1.571, 11, 7.6, 3.4, 6.2],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#8f8c86",
+      "isOld": true,
+      "parts": { "plinth": 0.5, "chimneys": [[0, 0, "brick"]] }
+    },
+    {
+      "box": [-2411.0, 1135, 1.571, 24, 8.6, 4.2, 7.4],
+      "shape": "gable",
+      "wall": "#6e2f2c",
+      "roof": "#8f8c86",
+      "isOutbuilding": true
+    }
+  ],
+  "replaces": [[-2412, 1138], [-2394, 1112]]
+}
