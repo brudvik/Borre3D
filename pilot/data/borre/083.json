@@ -1,0 +1,49 @@
+{
+  "id": "BORRE-083",
+  "title": "Bolighus",
+  "facts": [
+    "Lavt, hvitt hus mellom trærne i hagen, med rødbrunt tegltak. To vinduer vender mot øst",
+    "Lengden er rettet etter flyfotoet fra 1964 og dagens kart"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes fargebilder nr. 2594 og 2595 fra 19. juli 1960",
+    "Dagens bygningsomriss (OpenStreetMap)"
+  ],
+  "missing": [
+    "Hvem som bodde her rundt 1960",
+    "Når huset ble bygd",
+    "Bilder fra bakken",
+    "Sidene mot nord og vest"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-129.9, -8.7, -0.31, 11.2, 7.0, 2.9, 5.6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "redBrown",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.35,
+        "chimneys": [[-0.6, 0, "brick"]]
+      },
+      "walls": {
+        "g1": [
+          ["T", 0.28, 1, 1, 1.3],
+          ["T", 0.72, 1, 1, 1.3]
+        ],
+        "l1": [
+          ["T", 0.2, 1, 1, 1.3],
+          ["D", 0.5, 0.2],
+          ["T", 0.8, 1, 1, 1.3]
+        ],
+        "l-1": [
+          ["T", 0.3, 1, 1, 1.3],
+          ["T", 0.7, 1, 1, 1.3]
+        ],
+        "g-1": [["T", 0.5, 1, 1, 1.3]]
+      }
+    }
+  ]
+}
