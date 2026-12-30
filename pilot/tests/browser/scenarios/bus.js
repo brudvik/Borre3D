@@ -62,7 +62,10 @@ export default async function ({ pilot, wait, check }) {
     await until(() => Math.abs(state.eyeHeight - position.y - 2.62) < 0.05, 3),
   );
   if (!state.passenger) return;
-  await hold('w', 0.55);
+  // until the visitor is there, for the time it takes depends on how fast the machine draws
+  keys.w = 1;
+  await until(() => Math.abs(state.passenger.across) < 0.2, 3);
+  keys.w = 0;
   check(
     'one walks in to the aisle',
     Math.abs(state.passenger.across) < 0.2,

@@ -23,13 +23,12 @@ export default async function ({ pilot, check }) {
   // The quays are paved all the way to the sheds and the ferry, and cars wait there.
   const isQuay = (x, y) => (x > 1790 && x < 2010 && y > 3205 && y < 3400) || x > 11400;
   const ALLOWED = {
-    // the yards of Skoppum reach in under the houses, and stacks and pipes stand at the concrete works
-    skoppum1: 250,
-    skoppum2: 20,
+    // the yards of Skoppum reach in under the houses, and stacks stand at the concrete works and the sawmill
+    skoppum1: 240,
+    skoppum2: 12,
     skoppum3: 2,
-    skoppum4: 2,
-    skoppum5: 18,
-    skoppum6: 4,
+    skoppum5: 14,
+    skoppum6: 150,
     north1: 12,
     north3: 5,
     north5: 2,
