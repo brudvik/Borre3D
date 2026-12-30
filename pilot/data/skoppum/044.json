@@ -1,0 +1,33 @@
+{
+  "id": "SKOPPUM-044",
+  "title": "Hus med svingt oppkjørsel",
+  "facts": ["Hus med utbygg og lyst tak, med en rund plen i svingen foran", "Et langt, smalt uthus lå i nord"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "address": "Tokerødveien 31",
+  "property": "46/17",
+  "buildings": [
+    {
+      "box": [-2827.4, 313.4, 1.833, 9.4, 8.8, 3.8, 6.8],
+      "shape": "gable",
+      "wall": "#d8d2c0",
+      "roof": "#aca9a1",
+      "parts": { "plinth": 0.6, "chimneys": [[0, 0, "brick"]] }
+    },
+    {
+      "box": [-2829.4, 325.8, 0.244, 12, 3.4, 2.2, 3.2],
+      "shape": "lean",
+      "wall": "#8b867c",
+      "roof": "#aca9a1",
+      "isOutbuilding": true
+    }
+  ],
+  "garden": {
+    "trees": [["broadleaf", -2805.4, 305, 8], ["broadleaf", -2796.4, 307, 8], ["broadleaf", -2821.4, 308, 8]]
+  },
+  "replaces": [[-2828.4, 326.5], [-2824.6, 315.6]]
+}
