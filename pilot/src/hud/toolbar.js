@@ -4,6 +4,8 @@
 import { byId } from '../core/helpers.js';
 import { isMobile, view } from '../core/stage.js';
 import { state } from '../core/state.js';
+import { initMap, showMap } from './map/map-panel.js';
+import { initSearch, openSearch } from './search.js';
 import { setTimeOfDay, timeOfDay } from './time-of-day.js';
 import { toggleFlight } from '../visitor/flight.js';
 import { keys } from '../visitor/movement.js';
@@ -19,6 +21,7 @@ import { resizeView, showPhoto } from '../visitor/view.js';
 function showPlaceMenu(open) {
   byId('places').hidden = !open;
   byId('places-button').setAttribute('aria-expanded', open);
+  if (open) openSearch();
 }
 
 /**
@@ -49,6 +52,12 @@ function publishHudHeight() {
 export function initToolbar() {
   byId('places-button').onclick = () => showPlaceMenu(byId('places').hidden);
   view.addEventListener('pointerdown', () => showPlaceMenu(false));
+  initSearch(() => showPlaceMenu(false));
+  initMap();
+  byId('places-map').onclick = () => {
+    showPlaceMenu(false);
+    showMap(true);
+  };
   document.querySelectorAll('nav [data-place]').forEach(
     (b) =>
       (b.onclick = () => {

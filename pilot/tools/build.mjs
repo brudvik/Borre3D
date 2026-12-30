@@ -8,7 +8,7 @@
  * Usage: node pilot/tools/build.mjs
  */
 import { createHash } from 'node:crypto';
-import { mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { copyFileSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { bundle } from './bundle.mjs';
@@ -17,7 +17,18 @@ import { bundle } from './bundle.mjs';
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 /** Style sheets in the order they are applied. */
-const STYLES = ['base', 'hud', 'controls', 'panels', 'contribute', 'touch', 'responsive', 'phone'];
+const STYLES = [
+  'base',
+  'hud',
+  'controls',
+  'panels',
+  'contribute',
+  'search',
+  'map',
+  'touch',
+  'responsive',
+  'phone',
+];
 
 /** Data files, by the name they have in the `DATA` object. */
 const DATA_FILES = [
@@ -128,6 +139,9 @@ const SOUNDS = [
 
 /** The model in one file. The small page sends people here when it is opened without a server. */
 const STANDALONE = 'borre-1960.html';
+
+/** Shown where the address is shared. Its name never changes, for other sites remember where it was. */
+export const SHARED_PICTURE = 'share.jpg';
 
 /** What each kind of picture and sound is called on the web. */
 const MEDIA_TYPES = {
@@ -259,7 +273,7 @@ export function buildSite() {
 /**
  * Writes the model for a server.
  *
- * @param {string} folder - where to put `index.html` and `assets`. Old files in `assets` are removed
+ * @param {string} folder - where to put `index.html`, `share.jpg` and `assets`. Old files in `assets` are removed
  * @returns {{page: string, assets: Map<string, Buffer>}} what was written
  */
 export function writeSite(folder) {
@@ -268,6 +282,7 @@ export function writeSite(folder) {
   mkdirSync(path.join(folder, 'assets'), { recursive: true });
   for (const [name, content] of site.assets) writeFileSync(path.join(folder, 'assets', name), content);
   writeFileSync(path.join(folder, 'index.html'), site.page);
+  copyFileSync(path.join(ROOT, 'src/page', SHARED_PICTURE), path.join(folder, SHARED_PICTURE));
   return site;
 }
 

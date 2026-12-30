@@ -8,6 +8,24 @@
       name="claude:search"
       content="Gåbar 3D-modell av Borre slik stedet så ut på begynnelsen av 60-tallet, bygd av gamle flyfoto: Kirkebakken, Borreparken, og veien og jernbanen til Skoppum og Horten, og gårdene sørover til Fjugstad. Man går rundt i første person og kan legge det originale flyfotoet over modellen. Virtuell historisk rekonstruksjon, tidsreise."
     />
+    <meta
+      name="description"
+      content="Gå rundt i Borre slik det så ut på 60-tallet: kirken, krysset, stasjonen og veien til Horten, Skoppum og Åsgårdstrand. En 3D-modell bygd av gamle flyfoto, kart og bilder."
+    />
+    <!-- what Facebook and messages show when the address is shared. They need whole addresses -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="nb_NO" />
+    <meta property="og:url" content="https://map.brudvik.org/" />
+    <meta property="og:title" content="Borre på 60-tallet" />
+    <meta
+      property="og:description"
+      content="Gå rundt i Borre slik det så ut på 60-tallet: kirken, krysset, stasjonen og veien til Horten, Skoppum og Åsgårdstrand. En 3D-modell bygd av gamle flyfoto, kart og bilder."
+    />
+    <meta property="og:image" content="https://map.brudvik.org/share.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Borre kirke med kirkegården, i 3D-modellen" />
+    <meta name="twitter:card" content="summary_large_image" />
     <!-- build:styles -->
   </head>
   <body>
@@ -26,7 +44,10 @@
               <path d="M12 21.2s-6.8-6-6.8-11.3a6.8 6.8 0 0 1 13.6 0c0 5.3-6.8 11.3-6.8 11.3z" />
               <circle cx="12" cy="9.9" r="2.5" />
             </svg>
-            <span>Steder</span>
+            <span>
+              <i>Søk og steder</i>
+              <b>Steder</b>
+            </span>
           </button>
           <button class="icon" id="fly-button" aria-pressed="false">
             <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -36,6 +57,17 @@
             <span>
               Fly
               <kbd aria-hidden="true">F</kbd>
+            </span>
+          </button>
+          <button class="icon" id="map-button" aria-expanded="false" aria-controls="map">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3.4" y="3.4" width="17.2" height="17.2" rx="2.4" />
+              <path d="M8.2 20.4c0-4.4 7.4-3.6 7.4-8.2 0-3-3.6-4-3.6-8.6" />
+              <path d="M6.2 7.6h2.4M16.8 16.4h1.6" />
+            </svg>
+            <span>
+              Kart
+              <kbd aria-hidden="true">M</kbd>
             </span>
           </button>
           <button class="icon" data-place="luft">
@@ -163,6 +195,19 @@
         </button>
       </div>
       <div id="places" hidden>
+        <div id="search-row">
+          <input
+            id="search"
+            type="search"
+            autocomplete="off"
+            enterkeyhint="go"
+            placeholder="Navn, adresse eller nummer"
+            aria-label="Søk etter hus og steder"
+          />
+          <button id="places-map">Kart</button>
+        </div>
+        <p id="hit-count" role="status"></p>
+        <div id="hits"></div>
         <!-- build:places -->
       </div>
     </nav>
@@ -170,6 +215,22 @@
     <section id="house-card" aria-live="polite" aria-label="Om huset" hidden></section>
     <section id="contribute" role="dialog" aria-labelledby="contribute-title" hidden>
       <!-- build:contribute -->
+    </section>
+    <section id="map" aria-label="Kart" hidden>
+      <canvas
+        id="map-view"
+        role="img"
+        aria-label="Kart som viser hvor du er. Klikk for å flytte deg."
+      ></canvas>
+      <p id="map-wait">Tegner kartet …</p>
+      <div id="map-buttons">
+        <button id="map-nearer" aria-label="Større målestokk">+</button>
+        <button id="map-farther" aria-label="Mindre målestokk">−</button>
+        <button id="map-here" aria-label="Vis hvor jeg er" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.6 18.4 20 12 16.4 5.6 20z" /></svg>
+        </button>
+      </div>
+      <button id="map-close" aria-label="Lukk kartet">×</button>
     </section>
     <div id="house-label" hidden></div>
     <button id="ferry-hurry" aria-pressed="false" hidden>Spol over fjorden</button>

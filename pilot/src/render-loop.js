@@ -11,6 +11,7 @@ import { showStillThings } from './core/still-things.js';
 import { groundHeight } from './core/terrain.js';
 import { showGrass } from './ground/grass.js';
 import { drawCompass } from './hud/compass.js';
+import { drawMap } from './hud/map/map-view.js';
 import { setSimpleGraphics, simpleGraphics } from './hud/graphics-quality.js';
 import { setTimeOfDay, timeOfDay } from './hud/time-of-day.js';
 import { updateStones } from './outdoors/stones.js';
@@ -172,6 +173,7 @@ export function renderFrame(now) {
   updateHarbourSound(dt);
   updateBoatEngine();
   drawCompass();
+  drawMap();
   renderer.info.reset();
   updateClouds(renderer, isMobile);
   const isPlain = state.photoMode || simpleGraphics;

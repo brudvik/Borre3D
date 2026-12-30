@@ -2,12 +2,12 @@
  * @file Tests the bundler, and that the model can be built.
  */
 import assert from 'node:assert/strict';
-import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { after, test } from 'node:test';
 import vm from 'node:vm';
-import { ROOT, buildSite, buildStandalone } from '../../tools/build.mjs';
+import { ROOT, SHARED_PICTURE, buildSite, buildStandalone } from '../../tools/build.mjs';
 import { bundle, collectModules } from '../../tools/bundle.mjs';
 import { serve } from '../../tools/serve.mjs';
 import { ownFiles } from './files.mjs';
@@ -93,6 +93,21 @@ test('the page for a server is small, and everything it asks for is there', () =
   assert.deepEqual(new Set(asked.map((match) => match[1])), new Set(assets.keys()));
   for (const name of assets.keys()) assert.match(name, /^[\w-]+\.[0-9a-f]{10}\.(js|css|jpg|webp|mp3|wav)$/);
   assert.deepEqual([...buildSite().assets.keys()], [...assets.keys()]);
+});
+
+test('a shared address has a title, a text and a picture of the size it says', () => {
+  const page = readFileSync(path.join(ROOT, 'src/page/index.html'), 'utf8');
+  const told = Object.fromEntries(
+    [...page.matchAll(/<meta\s+property="og:([^"]+)"\s+content="([^"]+)"/g)].map((match) => match.slice(1)),
+  );
+  assert.ok(told.title && told.description.length < 200);
+  assert.equal(told.image, told.url + SHARED_PICTURE);
+  const picture = readFileSync(path.join(ROOT, 'src/page', SHARED_PICTURE));
+  assert.ok(picture.length < 300 * 1024, 'some do not fetch large pictures');
+  // the frame of a JPEG file tells its height and width
+  const frame = picture.findIndex((byte, i) => byte == 0xff && [0xc0, 0xc2].includes(picture[i + 1]));
+  const size = [picture.readUInt16BE(frame + 7), picture.readUInt16BE(frame + 5)];
+  assert.deepEqual(size, [Number(told['image:width']), Number(told['image:height'])]);
 });
 
 test('the small server gives the files of the model, and nothing else', async () => {

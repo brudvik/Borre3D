@@ -6,8 +6,8 @@ import { camera } from '../core/stage.js';
 import { timeOfDay } from './time-of-day.js';
 import { sharedUniforms, skyUniforms } from '../shading/uniforms.js';
 
-/** The compass strip: the direction the visitor faces, with places and the sun. */
-const COMPASS_PLACES = [
+/** The places on the compass strip and on the map: name, what it is called, metres east and metres north. */
+export const COMPASS_PLACES = [
   ['kirken', 'Kirken', 84, -6],
   ['stasjon', 'Stasjonen', 223, 182],
   ['herred', 'Herredshuset', -260, -269],

@@ -32,7 +32,7 @@ const ALONE = ['frame-rate'];
 const WITHOUT_SERVER = ['standalone'];
 
 /** Window size of scenarios that need another one than the default. */
-const WINDOW = { hud: '1920,1080', 'frame-rate': '1920,1080' };
+const WINDOW = { hud: '1920,1080', search: '1280,720', 'frame-rate': '1920,1080' };
 
 const CHROME = [
   process.env.CHROME,

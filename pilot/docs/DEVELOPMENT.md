@@ -10,6 +10,9 @@ from is in [SOURCES.md](SOURCES.md).
 - `pilot/borre-1960.html` is the whole model in one file. It needs no server and no network, and can be given away on a
   memory stick. `index.html` sends people here when it is opened as a file.
 
+`src/page/share.jpg` is the picture that Facebook and messages show when the address is shared. It lies at the top of the
+site as `share.jpg`, and its name must not change. The text is in the head of `src/page/index.html`.
+
 The model has no framework. Nearly all of it is WebGL, and the few buttons are plain HTML; Angular is used in the admin,
 where there are forms and lists.
 
@@ -72,6 +75,17 @@ When a rule is broken, split or document the code. Do not raise the limits.
 - **Depth** comes from four things: `shading/corner-shade.js` darkens where surfaces meet, `core/far-shadows.js` is a wide
   shadow map beyond the sharp one, `shading/daylight-chunks.js` changes the light and the haze in all materials of
   three.js, and `hud/time-of-day.js` balances sun and sky. Simple graphics leaves out the first, and phones the second.
+- **What stands still** and was built with `finish()` is handed to `keepStill` in `core/still-things.js`. It draws only
+  what is large enough to be seen from where the visitor is, and three.js never looks at the rest. Things that may
+  move go through `core/small-things.js`. Trees, bushes and leaves are divided in squares by `core/squares.js`, and trees
+  far away have a simple shape (`vegetation/simple-trees.js`).
+- **The ground** is laid in blocks with fewer points far away (`ground/ground-blocks.js`).
+- **Memory**: `core/compact-geometry.js` shortens the shapes that never change, and lets go of the browser's copy when the
+  graphics card has them. Do not read or change `position`, `normal` or `uv` of a merged mesh after the first frame.
+- **The start** waits for the programs of the graphics card, which `core/prepare-graphics.js` lets the browser make side
+  by side.
+- **The map** (`hud/map/`) is painted from the ground pictures and the heights when it is first opened, so it shows what the
+  model shows. **The search** (`hud/search.js`) finds the houses of the register and the places in the menu.
 - **Materials** go through `shading/patch-material.js`, which adds cloud shadows, surface relief and wind.
 - **Ordinary houses** are drawn by `houses/` from `buildings.json` and `facades.json`. Landmarks are drawn by hand in
   `landmarks/`, `church/`, `crossroads/`, `park/` and `railway/`.

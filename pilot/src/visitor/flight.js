@@ -56,6 +56,31 @@ export function setFlying(on, immediate) {
 }
 
 /**
+ * Moves the visitor to a point. One who flies stays in the air, and one who walks lands on the nearest free place.
+ *
+ * @param {number} x - metres east of the origin
+ * @param {number} y - metres north of the origin
+ * @returns {number[]} metres east and north of where they came, and the compass direction in degrees
+ */
+export function goToGround(x, y) {
+  if (state.photoMode) showPhoto(false);
+  const wasFlying = state.flying;
+  state.orbiting = false;
+  state.passenger = null;
+  setFlying(true);
+  [state.x, state.y] = [x, y];
+  if (wasFlying) {
+    // hills may be higher there
+    state.flightTarget = Math.max(state.flightTarget, groundHeight(x, y) + 15);
+    state.flightHeight = Math.max(state.flightHeight, state.flightTarget);
+  } else {
+    state.flightHeight = groundHeight(x, y) + EYES;
+    setFlying(false);
+  }
+  return [state.x, state.y, ((((-state.yaw * 180) / Math.PI) % 360) + 360) % 360];
+}
+
+/**
  * Handles the fly button: takes off or lands, and explains it to the visitor.
  */
 export function toggleFlight() {
