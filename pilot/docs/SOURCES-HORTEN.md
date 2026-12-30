@@ -20,7 +20,10 @@ No picture from the films is in the model or the repository.
 
 - Streets, houses and trees are measured in the aerial photo of 14 June 1954 (©norgeibilder.no). Outlines of houses that
   still stand are checked against today's map (©OpenStreetMap contributors, ODbL). Terrain: Kartverket (CC BY 4.0).
-- Setts from y = 3601 to 3925 in Storgata are from the film and the photo; where they began and ended is assumed. That
+- The setts in Storgata are from the film and the photo. They went all the way south to Tveiten: Gjengangeren tells of the
+  first paving [on 27 October 1958](https://www.nb.no/items/URN:NBN:no-nb_digavis_gjengangeren_null_null_19581027_108_248_1?page=5),
+  calls the street «brolagt» [on 20 March 1965](https://www.nb.no/items/URN:NBN:no-nb_digavis_gjengangeren_null_null_19650320_115_67_1?page=0),
+  and tells of asphalt on top [on 30 August 1965](https://www.nb.no/items/URN:NBN:no-nb_digavis_gjengangeren_null_null_19650830_115_200_1?page=1). That
   the side streets were gravel, and the pavements slabs, is assumed too.
 - Houses that still stand are drawn as they look today, seen from the street. Colours in 1960 are assumed, as are the
   goods in the windows, the awnings and most shop fronts. What is only measured in the photo says so on its card.
@@ -29,8 +32,8 @@ No picture from the films is in the model or the repository.
 - The streets from Torget to the harbour are measured in the photo of 1964. Which of them had asphalt is seen in it; the
   width of the pavements is partly assumed.
 - Storgata south of Falsens gate, and Borreveien, are measured in the same photo. Widerøe's colour photos of 19 July 1960
-  (002499 – 002551, 002615 – 002617, NB, public domain) show asphalt with a pale, broad pavement along the west side and
-  a narrow one along the other. That both had kerbs is assumed, and so is the gravel in most side streets.
+  (002496 – 002551, 002615 – 002617, NB, public domain) show a pale, broad pavement along the west side and a narrow one
+  along the other. Borreveien was to get a hard surface in 1963; that it had asphalt in 1964 is assumed. That both had kerbs is assumed, and so is the gravel in most side streets.
 - The cars on Torget stand where cars stood in the photo of 1964. Kinds and colours are assumed.
 
 ## Houses with sources of their own
@@ -70,5 +73,6 @@ No picture from the films is in the model or the repository.
 | HORTEN-138, the traffic islands and the asphalt of the crossing by the harbour                                                              | The aerial photo of 18 May 1964 for places and sizes, and the colours from a photo by Widerøe of [30 September 1964](https://www.nb.no/items/b88cf9d35801ae6ca22bada4a654a9fb) (NB, public domain). What the house was used for is not known                                                                                                                                                                                                                            |
 | HORTEN-139 – 161, around Falsens gate, Grand Hotell and the station, and in Søndre Enggate, with the streets and the trees behind the hotel | The aerial photo of 18 May 1964 for places and sizes, and a photo in colour by Widerøe of [30 September 1964](https://www.nb.no/items/239b5e818f05ce2fc40135a8da9c3c91) (NB, public domain) for walls, roofs and windows. Sides that are not seen are assumed                                                                                                                                                                                                           |
 | The streets south-west of Langgata: Falsens gate, the south end of Langgata, and the lanes between them                                     | Lines and widths from the aerial photo of 18 May 1964. That they had asphalt is seen in the photo in colour by Widerøe of [30 September 1964](https://www.nb.no/items/239b5e818f05ce2fc40135a8da9c3c91) (NB, public domain)                                                                                                                                                                                                                                             |
+| HORTEN-162 – 191, along Storgata from Torget to Thranes gate                                                                                | The aerial photo of 18 May 1964 for places and sizes, and photos in colour by Widerøe of 19 July 1960 (NB, public domain) for walls, roofs, windows and signs. Who were in the houses is from notices and advertisements in Gjengangeren; the days are on the cards. Sides that are not seen, and most words on the signs, are assumed                                                                                                                                  |
 
 The articles in Hortenleksikon are by Jan Ingar Hansen.

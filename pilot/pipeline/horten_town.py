@@ -9,14 +9,14 @@ import numpy as np
 from scipy.spatial import cKDTree
 
 from .files import read_config, read_image, read_json, write_json, write_jpeg
-from .horten_south import south_roads, streets_for_page
-from .horten_streets import SETTS, town_config, town_streets
+from .horten_south import lay_setts, lay_yards, south_roads, streets_for_page
+from .horten_streets import town_config, town_streets
 from .landscape_colour import FIELD_BLUE_YELLOW, FIELD_GREEN_RED, FIELD_LIGHTNESS, FIELD_TONES
 from .north_terrain import north_ground, north_height
 from .paths import AERIAL_SCREENSHOTS, DATA
 from .raster import Canvas, blur, noise
 from .road_mask import edge_distance, tile_road_channels, write_road_mask
-from .roads import ASPHALT, Road
+from .roads import Road
 from .terrain import wide_height
 from .terrain_lattice import Lattice
 from .terrain_seams import join_seams
@@ -100,17 +100,10 @@ def _write_mask(config):
     from_south = [Road("street", *street) for street in read_config("north")["streets"]] + south_roads()
     channels = tile_road_channels(town_streets() + from_south, west, south, east, north, SCALE)
     canvas = Canvas(west, north, SCALE, (east - west) * SCALE, (north - south) * SCALE)
-    for outline, surface in config["yards"]:
-        yard = edge_distance(canvas.polygon(outline), SCALE)
-        channels[..., 1 if surface == ASPHALT else 2] = np.maximum(channels[..., 1 if surface == ASPHALT else 2], yard)
+    lay_yards(channels, canvas, config["yards"])
     square = edge_distance(canvas.polygon(config["square"]), SCALE)
     channels[..., 1:] = np.maximum(channels[..., 1:], square[..., None])
-    setts = np.zeros(canvas.shape, "f4")
-    for _, line, width, surface, pavement in config["streets"]:
-        if surface == SETTS:
-            setts = np.maximum(setts, canvas.stroke(line, width + 2 * np.max(pavement)))
-    channels[..., 0] = edge_distance(setts, SCALE)
-    channels[..., 1] *= channels[..., 0] < .5
+    lay_setts(channels, canvas)
     write_road_mask(DATA / f"road-mask-{NAME}.jpg", (channels * 255).astype(np.uint8))
     return canvas, channels[..., 1:].max(-1)
 
@@ -187,7 +180,7 @@ def add_horten_town(scene):
     neighbours = [tile for tile in scene["westTiles"]
                   if tile["picture"] in ("north6", "north9") and not tile.get("fine")]
     join_seams(grid, [scene["wideTerrain"], *neighbours])
-    scene["westTiles"].append(dict(grid, picture=NAME))
+    scene["westTiles"].append(dict(grid, picture=NAME, setts=True))
 
     canvas, paved = _write_mask(config)
     photo, known = _photo(canvas, config["photo"])

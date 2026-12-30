@@ -3,9 +3,6 @@
  */
 import { insideChurch } from '../church/rooms/church-plan.js';
 
-/** The tile around Torget in Horten, where the blue channel of the mask is setts everywhere. */
-export const SETTS_TILE = 'horten1';
-
 /** The masks as pixels, in the order they are looked up. */
 const masks = [];
 

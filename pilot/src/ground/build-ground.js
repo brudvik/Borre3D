@@ -15,7 +15,7 @@ import {
   YARD_TRACKS,
 } from '../railway/alignment.js';
 import { LEVEL_CROSSINGS } from '../railway/crossings.js';
-import { SETTS_TILE, readRoadMasks } from '../sound/ground-surface.js';
+import { readRoadMasks } from '../sound/ground-surface.js';
 import { grassGround, layGrass } from './grass.js';
 import { GROUND_LAYERS } from './ground-layers.js';
 import { layGardenPaths } from './plots.js';
@@ -91,7 +91,7 @@ export function buildGround() {
       mask: pictures[`road-mask-${name}`]?.texture,
       area: gridArea(whole ?? grid),
       isVillage,
-      hasSetts: name == SETTS_TILE,
+      hasSetts: whole?.setts,
       hasYards: /^(aasgaardstrand|skoppum)\d/.test(name),
       cellars: isVillage ? villageCellars() : [],
       lowerBy,
@@ -101,11 +101,7 @@ export function buildGround() {
     [pictures['road-mask-crossing'].image, gridArea(SCENE.crossingTerrain)],
     [pictures['road-mask-near'].image, gridArea(SCENE.nearTerrain)],
     [pictures['road-mask-park'].image, gridArea(SCENE.parkTerrain)],
-    ...WEST.map((tile) => [
-      pictures[`road-mask-${tile.picture}`].image,
-      gridArea(tile),
-      tile.picture == SETTS_TILE,
-    ]),
+    ...WEST.map((tile) => [pictures[`road-mask-${tile.picture}`].image, gridArea(tile), tile.setts]),
   ]);
 }
 

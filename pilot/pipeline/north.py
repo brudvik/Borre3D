@@ -10,13 +10,13 @@ from scipy.spatial import cKDTree
 
 from .files import pack_heights, read_config, unpack_heights, write_jpeg
 from .granly import granly_roads
-from .horten_south import south_roads
+from .horten_south import lay_setts, lay_yards, south_config, south_roads
 from .landscape_colour import FIELD_BLUE_YELLOW, FIELD_GREEN_RED, FIELD_LIGHTNESS, FIELD_TONES
 from .north_photo import NORTH, find_north_woods, with_wide_mosaic
 from .north_terrain import north_ground, north_height
 from .park_terrain import EVEN_ROADS, park_roads
 from .paths import DATA
-from .raster import blur, noise
+from .raster import Canvas, blur, noise
 from .road_mask import tile_road_channels, write_road_mask
 from .roads import ASPHALT, GRAVEL, Road
 from .terrain import surface_height
@@ -27,6 +27,7 @@ from .west_terrain import dense
 SPACING = 2.5  # metres in the ordinary tiles
 FINE, FINE_HALF = .5, 26  # the small tile at the bridge
 MAX_TREES = 4300
+MASK_SCALE = 2  # pixels of the road mask for each metre
 AVENUE_END = 409  # metres east: the avenue at Tveten had no trees of its own in front of the garden
 FOREST_FLOOR = 99, 122.5, 141  # Lab, as in Borreparken
 PALE_GROUND = 158  # in the photo, open ground lighter than this is gravel or fill
@@ -100,9 +101,12 @@ def _colours(config, image, woods, rng):
 
 
 def _write_pictures(config, tile, colours):
-    """The road mask and the ground texture of one tile."""
+    """The road mask and the ground texture of one tile. Tells whether it has setts."""
     west, south, east, north = tile["area"]
-    channels = tile_road_channels(_roads(config), *tile["area"])
+    channels = tile_road_channels(_roads(config), *tile["area"]).copy()
+    canvas = Canvas(west, north, MASK_SCALE, (east - west) * MASK_SCALE, (north - south) * MASK_SCALE)
+    lay_yards(channels, canvas, south_config()["yards"])
+    has_setts = lay_setts(channels, canvas)
     write_road_mask(DATA / f"road-mask-{tile['name']}.jpg", (channels * 255).astype(np.uint8))
     lab = colours[NORTH.north - north:NORTH.north - south, west - NORTH.west:east - NORTH.west].copy()
     size = east - west, north - south
@@ -110,6 +114,7 @@ def _write_pictures(config, tile, colours):
     lab[bare] = np.minimum(lab[bare], 165) * [1, 0, 0] + np.array([0, 131, 137], "f4")
     image = cv2.cvtColor(np.clip(lab, 0, 255).astype(np.uint8), cv2.COLOR_LAB2BGR)
     write_jpeg(DATA / f"ground-{tile['name']}.jpg", image, 80)
+    return has_setts
 
 
 def _inside(tiles, x, y, margin=0):
@@ -194,8 +199,8 @@ def add_north(scene, mosaic):
         grid = lattice.tile(*tile["area"])
         join_seams(grid, [scene["wideTerrain"]], keep=[other["area"] for other in config["tiles"] if other is not tile]
                    + [[-480, -480, 350, 230], [200, -700, 950, 340]])
-        tiles.append(dict(grid, picture=tile["name"]))
-        _write_pictures(config, tile, colours)
+        has_setts = _write_pictures(config, tile, colours)
+        tiles.append(dict(grid, picture=tile["name"], **({"setts": True} if has_setts else {})))
     for bridge in bridges:
         x, y = np.round(bridge["at"])
         parent = next(tile for tile in config["tiles"] if _inside([tile], x, y, FINE_HALF))

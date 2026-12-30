@@ -9,6 +9,9 @@ from .paths import DATA
 #: Metres from a wall to the nearest trunk.
 CLEARANCE = 2.0
 
+#: Metres from the edge of a street to a tree.
+TO_TREE = .6
+
 #: Lists of trees in scene.json.
 TREE_LISTS = ("trees", "distantTrees", "parkTrees", "wideTrees", "westTrees")
 
@@ -43,8 +46,19 @@ def _push_out(x, y, house):
     return centre_x + along * cos - across * sin, centre_y + along * sin + across * cos
 
 
+def _in_street(x, y, streets):
+    """Whether a tree stands in one of the streets of Horten: their lines with the points close together."""
+    for _, line, width, *_ in streets:
+        for (ax, ay), (bx, by) in zip(line, line[1:]):
+            long = (bx - ax) ** 2 + (by - ay) ** 2
+            along = min(max(((x - ax) * (bx - ax) + (y - ay) * (by - ay)) / long, 0), 1) if long else 0
+            if math.hypot(x - ax - along * (bx - ax), y - ay - along * (by - ay)) < width / 2 + TO_TREE:
+                return True
+    return False
+
+
 def clear_houses(scene):
-    """Changes the trees of the scene in place, and returns how many were moved."""
+    """Changes the trees of the scene in place, and returns how many were moved. Those that end in a street go."""
     houses = [tuple(house[:5]) for house in scene["farHouses"]] + DRAWN_HOUSES
     houses += [tuple(house["box"][:5]) for house in read_json(DATA / "buildings.json")]
     squares = {}
@@ -52,6 +66,7 @@ def clear_houses(scene):
         squares.setdefault((int(house[0] // SQUARE), int(house[1] // SQUARE)), []).append(house)
     moved = 0
     for name in TREE_LISTS:
+        in_the_way = []
         for tree in scene[name]:
             first = 1 if isinstance(tree[0], str) else 0
             start = place = (tree[first], tree[first + 1])
@@ -67,4 +82,7 @@ def clear_houses(scene):
             if place != start:
                 tree[first : first + 2] = [round(value, 1) for value in place]
                 moved += 1
+                if _in_street(*place, scene.get("hortenStreets", [])):
+                    in_the_way.append(id(tree))
+        scene[name] = [tree for tree in scene[name] if id(tree) not in in_the_way]
     return moved

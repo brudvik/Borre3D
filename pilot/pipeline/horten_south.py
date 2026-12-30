@@ -1,14 +1,17 @@
 """Storgata from Torget and southwards, and Borreveien on to the main road from Tveiten.
 
 Measured in the aerial photo of 18 May 1964, where the gardens and the walls along the street show how wide it was.
-In the colour photos of 1960 there is a pale pavement along the west side, and a narrow one along the other.
+In the colour photos of 1960 there is a pale pavement along the west side, and a narrow one along the other. Storgata
+is as brown as granite in them, and the newspaper tells that it had setts from Tveiten to Torget until August 1965.
 """
 from functools import lru_cache
 
 import numpy as np
 
 from .files import read_config
-from .roads import Road
+from .horten_streets import SETTS, town_config
+from .road_mask import edge_distance
+from .roads import ASPHALT, GRAVEL, Road
 from .west_terrain import dense, grade, levels_along
 
 TO_FENCE = .8  # metres behind the pavement that are level with it
@@ -48,8 +51,38 @@ def south_roads():
     roads = []
     for name, line, width, surface, pavement, _ in south_config()["streets"]:
         whole, offset = _whole_width(width, pavement)
-        roads.append(Road(name, _beside(line, offset), whole, surface))
+        roads.append(Road(name, _beside(line, offset), whole, GRAVEL if surface == SETTS else surface))
     return roads
+
+
+def setts_on(canvas):
+    """Where there are setts in Storgata, with its pavements, from 0 to 1."""
+    setts = np.zeros(canvas.shape, "f4")
+    for _, line, width, surface, pavement in town_config()["streets"]:
+        if surface == SETTS:
+            setts = np.maximum(setts, canvas.stroke(line, width + 2 * np.max(pavement)))
+    for road, street in zip(south_roads(), south_config()["streets"]):
+        if street[3] == SETTS:
+            setts = np.maximum(setts, canvas.stroke(road.line, road.width))
+    return setts
+
+
+def lay_setts(channels, canvas):
+    """Put the setts in the blue channel, instead of how worn the roads are. Tells whether there are any."""
+    setts = setts_on(canvas)
+    if setts.max() < .5:
+        return False
+    channels[..., 0] = edge_distance(setts, canvas.scale)
+    channels[..., 1] *= channels[..., 0] < .5
+    return True
+
+
+def lay_yards(channels, canvas, yards):
+    """Draw yards and forecourts in the road mask: a list of outlines, with what they are covered with."""
+    for outline, surface in yards:
+        channel = 1 if surface == ASPHALT else 2
+        yard = edge_distance(canvas.polygon(outline), canvas.scale)
+        channels[..., channel] = np.maximum(channels[..., channel], yard)
 
 
 def level_south_streets(heights, raster):
