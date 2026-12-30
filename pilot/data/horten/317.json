@@ -1,0 +1,132 @@
+{
+  "id": "HORTEN-317",
+  "title": "Hanchegata 2, hvitt og mørkerødt hjørnehus",
+  "facts": [
+    "Hvitt hus med mørkerødt tak, på hjørnet av Hanchegata",
+    "I hagen lå robåter, og ved gata sto en lang garasje med flatt, grønt tak. Langs Hanchegata gikk et rødbrunt gjerde",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/74d6ea93acbf830651b51fac01c2f503)",
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/85cacb2bb50cbb7efb97c3d859f7c16c)",
+    "Borreminne 2006, s. 47 (borreminne.com)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Borreminne nevner et «Gøthesenhus» på hjørnet av Hanchegata, der det en gang var navigasjonsskole. Om det er dette huset, er ikke kjent",
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Båtene er ikke tegnet"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [650.8, 2131.6, 0.68, 10.9, 9.4, 4.4, 8],
+      "shape": "gable",
+      "wall": "#e4e2d8",
+      "roof": "#6e423e",
+      "street": "l-1",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[1, 0.3, "brick"]],
+        "dormers": [
+          {
+            "at": 0,
+            "width": 4.6,
+            "sill": 4.5,
+            "eave": 6,
+            "ridge": 7.5,
+            "shape": "lean",
+            "features": [
+              ["T", 0.3, 4.8, 1, 1],
+              ["T", 0.7, 4.8, 1, 1]
+            ]
+          }
+        ],
+        "annexes": [],
+        "fronts": {
+          "l-1": {
+            "floors": [[1.0, 1.1, 1.4, [1.9, 9.0]]],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.6,
+              "wood": "#6b4a38",
+              "openings": [["D", 4.9, 5.9]]
+            }
+          },
+          "l1": {
+            "floors": [[1.0, 1.1, 1.4, [1.9, 5.45, 9.0]]],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [1.0, 1.1, 1.4, [2.4, 7.0]],
+              [3.9, 1.2, 1.05, [4.7]]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [1.0, 1.1, 1.4, [2.4, 7.0]],
+              [3.9, 1.2, 1.05, [4.7]]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    },
+    {
+      "box": [671.8, 2125.2, 0.8, 11.4, 6.4, 2.7, 3],
+      "shape": "flat",
+      "wall": "#ddd8c4",
+      "roof": "#7f9484",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [],
+        "fronts": {
+          "l-1": {},
+          "l1": {
+            "floors": [[1.47, 1.05, 0.7, [3.4, 8.2]]],
+            "frame": "#efebe0"
+          },
+          "g1": {},
+          "g-1": {
+            "floors": [],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.2,
+              "wood": "#8a8376",
+              "openings": [["P", 1.8, 4.6]]
+            }
+          }
+        }
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [640.6, 2131],
+          [646, 2122.6],
+          [656, 2110.6]
+        ],
+        "boards",
+        0.9,
+        null,
+        "#6e3f3a"
+      ],
+      [
+        [
+          [652.8, 2143],
+          [641.4, 2134.4]
+        ],
+        "boards",
+        0.9,
+        null,
+        "#6e3f3a"
+      ]
+    ]
+  }
+}
