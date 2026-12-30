@@ -1,0 +1,101 @@
+{
+  "id": "HORTEN-375",
+  "title": "Den nye hallen til Vestfold Bil & Karosseri",
+  "facts": [
+    "Bussfabrikken vokste over sidegata: denne hallen er 71 meter lang og 29 meter bred, like stor som resten av fabrikken til sammen",
+    "Mot gata er det ni porter som vipper ut, mellom rød tegl. Gavlen i sør har striper i gult og rosa, som på fargefotoet fra juli 1964",
+    "Gå inn: her står bussene i alle stadier, fra chassiset til den ferdige bussen. Et skjelett av lettmetall ble klinket sammen på chassiset, og kledd med aluminiumsplater",
+    "Lettmetallet kom i 1953, etter en sveitsisk byggemåte. Fra 1957 ble fronter, bakparter og stigtrinn støpt i glassfiber",
+    "Ute står rekkene av chassis som ventet på karosseri"
+  ],
+  "sources": [
+    "Skråfoto i farger, 14. juli 1964 (Widerøe 136525, Nasjonalbiblioteket, falt i det fri): porter, farger, gavl, overlys og det som sto ute",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no): mål, overlys, chassis og busser på plassen",
+    "Fargefoto fra lufta, 10. juni 1969 (Widerøe 192450, Nasjonalbiblioteket, falt i det fri): sidene mot sør og øst",
+    "Borreminne 1996, s. 43–54, «VBK 50 år» av Brit Connie Stuksrud (borreminne.com): byggemåten og avdelingene"
+  ],
+  "missing": [
+    "Når hallen ble bygd. Den sto der 18. mai 1964, og ser ny ut",
+    "Hvordan det så ut inne. Vi har ikke funnet bilder derfra før 1964. Maskiner, benker, farger og rekkefølgen på arbeidet er antatt",
+    "Hvilke busser og chassis som sto her. Fargene på to av bussene er fra 1960-bildet av fabrikken",
+    "Rommene bak de gule feltene er ikke bygd"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [533.4, 1833.1, 1.1825, 70.8, 28.8, 6.1, 6.4],
+      "base": 37.0,
+      "shape": "flat",
+      "wall": "#a7b3b6",
+      "roof": "#7d8184",
+      "parts": {
+        "chimneys": [],
+        "flat": {
+          "edge": "#9aa7aa",
+          "high": 0.15,
+          "over": 0.12
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      },
+      "isBare": true,
+      "walkIn": true,
+      "drawn": "near"
+    },
+    {
+      "box": [542.6, 1898.8, -0.371, 6.4, 3.6, 2.3, 3.0],
+      "shape": "gable",
+      "wall": "#cfcabb",
+      "roof": "#d2d2cb",
+      "isOutbuilding": true,
+      "parts": {
+        "wallKind": 1,
+        "chimneys": []
+      },
+      "walls": {
+        "trim": "#dedacd",
+        "l1": [["D", 0.3, 0.05, 0.9, 1.9, "#8d8672"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [494, 1800],
+        [535, 1784],
+        [548, 1790],
+        [575, 1868],
+        [577, 1888],
+        [556, 1900],
+        [540, 1903],
+        [533, 1892],
+        [526, 1878],
+        [520, 1868]
+      ]
+    ],
+    "fences": [
+      [
+        [
+          [496.6, 1801.6],
+          [512.3, 1795.7],
+          [533.6, 1786.6]
+        ],
+        "boards",
+        1.7,
+        null,
+        "#b2994c"
+      ]
+    ]
+  },
+  "replaces": [
+    [550.6, 1884.2],
+    [571.6, 1898.8]
+  ]
+}

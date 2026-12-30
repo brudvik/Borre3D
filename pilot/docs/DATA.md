@@ -62,7 +62,8 @@ opposite side).
   a list the chimneys are assumed.
 - `wallColour`, `gableColour`, `plinth` and `plinthColour` replace the ordinary colours and height
 
-A building with `isBare` has no curtains or flowers in its windows, and is used for factories and halls.
+A building with `isBare` has no curtains or flowers in its windows, and is used for factories and halls. A hall with
+`walkIn` can be entered from the yard: the gravel goes on under it, so that no grass grows through the floor.
 
 ## borre/, horten/, moss/, skoppum/, bastoy/ and aasgaardstrand/
 

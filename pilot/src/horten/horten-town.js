@@ -1,6 +1,8 @@
 /**
  * @file Builds what is drawn by hand around Storgata and Torget in Horten.
  */
+import { fillBusYard } from '../bus-factory/factory-yard.js';
+import { buildNewHall } from '../bus-factory/new-hall.js';
 import { sharedTile } from '../houses/house-types.js';
 import { standCars } from '../outdoors/cars.js';
 import { buildBilhuset } from './bilhuset.js';
@@ -121,6 +123,8 @@ export function buildHortenTown() {
   setUpMarket();
   buildBilhuset();
   buildGjengangeren();
+  buildNewHall();
+  fillBusYard();
   buildStadium();
   buildSportsHouse();
   lightGravelPitch();

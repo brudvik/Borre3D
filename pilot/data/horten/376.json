@@ -1,0 +1,38 @@
+{
+  "id": "HORTEN-376",
+  "title": "Transformatorkiosken ved bussfabrikken",
+  "facts": [
+    "Hvit, murt kiosk med flatt, mørkt tak. Den sto her alt i 1956, da det bare var skog på denne siden av gata"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 17. september 1956 (104629), 19. juli 1960 (002613) og 10. juni 1969 (192450), Nasjonalbiblioteket, falt i det fri",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Når den ble bygd", "Døra er antatt"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [536, 1884.9, 1.17, 5, 4.6, 4.1, 4.3],
+      "shape": "flat",
+      "wall": "#e4e2d9",
+      "roof": "#4b4d50",
+      "parts": {
+        "wallKind": 5,
+        "chimneys": [],
+        "flat": {
+          "edge": "#55575a",
+          "high": 0.18,
+          "over": 0.35
+        }
+      },
+      "walls": {
+        "trim": "#d9d6cb",
+        "l1": [["D", 0.5, 0.1, 1.1, 2.1, "#5d6a64"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {}
+}

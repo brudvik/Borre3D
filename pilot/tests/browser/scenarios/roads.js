@@ -23,6 +23,12 @@ export default async function ({ pilot, check }) {
     [-334, 74, -326, 84], // the gravel up to the house at Sandeveien 23
   ];
   const isYard = (x, y) => YARDS.some(([w, s, e, n]) => x > w && x < e && y > s && y < n);
+  // At the bus factory the gravel goes on under the floor of the new hall, and chassis stand in rows in the yard.
+  const isBusYard = (x, y) => {
+    const [cos, sin, dx, dy] = [Math.cos(1.1825), Math.sin(1.1825), x - 533.4, y - 1833.1];
+    const [along, across] = [dx * cos + dy * sin, dx * sin - dy * cos];
+    return along > -42 && along < 72 && across > -15.5 && across < 30;
+  };
   // The quays are paved all the way to the sheds and the ferry, and cars wait there.
   const isQuay = (x, y) => (x > 1790 && x < 2010 && y > 3205 && y < 3400) || x > 11400;
   // The mask covers the pavements too, and they reach the walls of the houses. The carriageways are checked below.
@@ -45,7 +51,7 @@ export default async function ({ pilot, check }) {
     skoppum5: 14,
     skoppum6: 150,
     north1: 12,
-    north3: 5,
+    north3: 14, // buses and cars that were parked by the street at the bus factory
     north5: 2,
     north6: 25,
     north7: 7,
@@ -125,7 +131,8 @@ export default async function ({ pilot, check }) {
           isSchoolYard(x, y) ||
           isQuay(x, y) ||
           isPavement(x, y) ||
-          isYard(x, y)
+          isYard(x, y) ||
+          isBusYard(x, y)
         )
           continue;
         if (!pilot.isFree(x, y) && !blocked.some(([a, b]) => Math.hypot(a - x, b - y) < 3))
