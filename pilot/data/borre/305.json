@@ -1,0 +1,39 @@
+{
+  "id": "BORRE-305",
+  "title": "Hus i Ynglingeveien",
+  "from": "1964-05-18",
+  "facts": [
+    "I juni 1959 var det skogkant og beite her. På flyfotoet fra 18. mai 1964 har huset lyst tak, og materialer ligger på vestsiden",
+    "Plass, størrelse og takform er lest av flyfotoet. Farger, høyde og vinduer er antatt"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 128831 og 128833 fra 24. juni 1959 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964, 0,17 m per bildepunkt (norgeibilder.no)",
+    "Dagens bygningsomriss og adresse (OpenStreetMap og Kartverket)"
+  ],
+  "missing": ["Når huset ble bygd", "Hvem som bygde", "Bilder fra bakken"],
+  "basis": "map",
+  "address": "Ynglingeveien 10",
+  "property": "13/227",
+  "buildings": [
+    {
+      "box": [-601.4, -428, -1.51, 13.4, 9.0, 3.5, 5.7],
+      "shape": "gable",
+      "wall": "#e6e2d2",
+      "roof": "#a9a69c",
+      "parts": {
+        "plinth": 0.7,
+        "chimneys": [[1.5, 0, "brick"]]
+      }
+    }
+  ],
+  "garden": {
+    "site": {
+      "planks": [
+        [-613.6, -426.6, 0.5, 4, 1.2, 0.7],
+        [-611.6, -429.8, -0.4, 3.4, 1, 0.5]
+      ]
+    },
+    "isNew": true
+  }
+}
