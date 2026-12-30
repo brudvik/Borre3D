@@ -23,12 +23,13 @@ export default async function ({ pilot, check }) {
   // The quays are paved all the way to the sheds and the ferry, and cars wait there.
   const isQuay = (x, y) => (x > 1790 && x < 2010 && y > 3205 && y < 3400) || x > 11400;
   const ALLOWED = {
-    // simple houses stand in the new yards of Skoppum until they get files of their own
-    skoppum1: 170,
-    skoppum2: 25,
-    skoppum3: 7,
+    // the yards of Skoppum reach in under the houses, and stacks and pipes stand at the concrete works
+    skoppum1: 250,
+    skoppum2: 20,
+    skoppum3: 2,
     skoppum4: 2,
     skoppum5: 18,
+    skoppum6: 4,
     north1: 12,
     north3: 5,
     north5: 2,
@@ -99,6 +100,13 @@ export default async function ({ pilot, check }) {
       blocked.map((p) => p.map(Math.round).join(',')).join(' '),
     );
   }
+
+  // the grass grows along both sides of every road at Skoppum, so these lines are the middle of the roads
+  const inTheWay = [];
+  for (const { line } of DATA['skoppum-land'].verges.filter(({ bothSides }) => bothSides))
+    for (const [x, y] of line)
+      if (!isTraffic(x, y) && !pilot.isFree(x, y)) inTheWay.push(`${Math.round(x)},${Math.round(y)}`);
+  check('the roads of Skoppum are clear', !inTheWay.length, inTheWay.join(' '));
 
   const inStreets = [];
   for (const [name, line, width] of DATA.scene.hortenStreets)
