@@ -1,6 +1,7 @@
 /**
  * @file Builds what is drawn by hand at Semb hovedgård. The ordinary houses there have files in `data/semb`.
  */
+import { buildGreatBarn } from './great-barn.js';
 import { buildManor } from './manor.js';
 
 /**
@@ -8,4 +9,5 @@ import { buildManor } from './manor.js';
  */
 export function buildSemb() {
   buildManor();
+  buildGreatBarn();
 }
