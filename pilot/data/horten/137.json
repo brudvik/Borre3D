@@ -1,0 +1,53 @@
+{
+  "id": "HORTEN-137",
+  "title": "Hvitt skur på nordre pir",
+  "facts": [
+    "Lavt, hvitt skur innerst på piren",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra 18. mai 1964"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Fargefoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/32de14efc54d0adec60b6232e666e077)",
+    "Skråfoto fra Widerøe, 20. april 1961 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/84833b6ba15cafc454e9608d06eec9cf)",
+    "Skråfoto fra Widerøe, 30. august 1965 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/41926f709a3b7484172225457b7d1fd4)"
+  ],
+  "missing": ["Hva skuret ble brukt til"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [2016.2, 3349.8, -0.64, 14.5, 6, 2.7, 3.0],
+      "shape": "flat",
+      "wall": "#e6e4da",
+      "roof": "#a8a89f",
+      "base": 1.95,
+      "street": "l1",
+      "parts": {
+        "plinth": 0.35,
+        "chimneys": [],
+        "wallKind": 1,
+        "boarded": true,
+        "flat": {
+          "edge": "#e6e4da",
+          "high": 0.2
+        },
+        "fronts": {
+          "l1": {
+            "floors": [],
+            "frame": "#efebe0",
+            "panels": [[2, 4.6, 0, 2.3, "#6a4028"]]
+          },
+          "l-1": {
+            "floors": [[1.1, 1, 1, 2]],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": []
+          },
+          "g-1": {
+            "floors": []
+          }
+        }
+      }
+    }
+  ]
+}
