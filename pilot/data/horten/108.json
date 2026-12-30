@@ -1,0 +1,50 @@
+{
+  "id": "HORTEN-108",
+  "title": "Bakbygning i Anders Jørgensens gate",
+  "facts": [
+    "Lavt murbygg med rødbrunt tak inne på tomta. Foran det, ut mot gata, lå et langt bygg med oransje tegltak, trolig pølsefabrikken. Det sto i 1960 og var borte i mai 1964",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/3272da8e357bcd063e8f620888ce6cb5)",
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/b30c7a639ecdba05dec11f166ecc4e1f)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Hortenleksikon: Arnt Gjerpe (Jan Ingar Hansen, CC BY-SA 4.0)"
+  ],
+  "missing": ["Hva bygget ble brukt til"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [1654.6, 3635.4, -0.4, 12.5, 7, 3, 5.2],
+      "shape": "gable",
+      "wall": "#d3cbb4",
+      "roof": "#8a5a4c",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "wallKind": 5,
+        "chimneys": [[-1, -1, "brick"]],
+        "fronts": {
+          "l1": {
+            "floors": [[1.0, 0.9, 0.9, 2]],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [[1.0, 0.9, 0.7, [5]]],
+            "frame": "#efebe0"
+          },
+          "g-1": {},
+          "l-1": {
+            "floors": [[1.0, 0.9, 0.9, [9]]],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.4,
+              "wood": "#6a5a40",
+              "openings": [["D", 5, 6]]
+            }
+          }
+        }
+      }
+    }
+  ]
+}
