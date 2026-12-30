@@ -1,0 +1,79 @@
+{
+  "id": "HORTEN-133",
+  "title": "Lyseblått hus ved steinfyllinga",
+  "facts": [
+    "Langt, lavt og lyseblått hus med rødt tak i to deler, rett ved sjøen",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra 18. mai 1964"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Fargefoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/32de14efc54d0adec60b6232e666e077)",
+    "Skråfoto fra Widerøe, 20. april 1961 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/84833b6ba15cafc454e9608d06eec9cf)",
+    "Skråfoto fra Widerøe, 30. august 1965 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/41926f709a3b7484172225457b7d1fd4)"
+  ],
+  "missing": ["Hva huset ble brukt til, og når det ble bygd"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [2047.5, 3427.8, 0.883, 14.5, 10, 2.9, 4.7],
+      "shape": "gable",
+      "wall": "#a3bed2",
+      "roof": "#a9807a",
+      "street": "l1",
+      "parts": {
+        "plinth": 0.35,
+        "chimneys": [[-1, 0, "brick"]],
+        "wallKind": 1,
+        "boarded": true,
+        "fronts": {
+          "l1": {
+            "floors": [[1.0, 1.2, 1.0, [2.5, 7.2, 12]]],
+            "frame": "#efebe0"
+          },
+          "l-1": {
+            "floors": [[1.0, 1.2, 1.0, 3]],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [[1.0, 1.3, 1.6, [3.2]]],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": []
+          }
+        }
+      }
+    },
+    {
+      "box": [2038.3, 3416.6, 0.883, 14.5, 10.6, 3.0, 5.0],
+      "shape": "gable",
+      "wall": "#a3bed2",
+      "roof": "#8d4f4c",
+      "street": "l1",
+      "parts": {
+        "plinth": 0.35,
+        "chimneys": [],
+        "wallKind": 1,
+        "boarded": true,
+        "fronts": {
+          "l1": {
+            "floors": [[1.0, 1.2, 1.0, [2.2, 6.6, 10]]],
+            "frame": "#efebe0",
+            "panels": [[12.4, 13.4, 0.1, 2.2, "#e9e4d6"]]
+          },
+          "l-1": {
+            "floors": [[1.0, 1.2, 1.0, 3]],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": []
+          },
+          "g-1": {
+            "floors": [[1.0, 1.2, 1.1, 2]],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ]
+}
