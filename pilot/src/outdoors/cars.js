@@ -8,7 +8,7 @@ import { groundHeight } from '../core/terrain.js';
 import { buildCar } from './car-model.js';
 
 /** Half the length and half the width of the shade under a car, in metres. */
-const SHADE = [2.2, 0.95];
+const SHADE = [2.35, 1.12];
 
 /**
  * Lays the dark shade close under the cars, which the shadows of the sun are too coarse to show. It follows the ground.
@@ -53,6 +53,30 @@ function shadeUnderCars(places) {
 }
 
 /**
+ * Builds a car that never moves, with all four wheels on the ground where it slopes.
+ *
+ * @param {Array} car - metres east and north, `van` or `car`, and CSS colour
+ * @param {number} angle - direction in radians
+ * @param {Map} parts - materials and geometries that the cars share
+ */
+function standCar([x, y, type, colour], angle, parts) {
+  const [cos, sin] = [Math.cos(angle), Math.sin(angle)];
+  const height = (ahead, right) => groundHeight(x + cos * ahead + sin * right, y + sin * ahead - cos * right);
+  const [front, back, right, left] = [height(1.27, 0), height(-1.27, 0), height(0, 0.7), height(0, -0.7)];
+  const ahead = new THREE.Vector3(cos, (front - back) / 2.54, -sin).normalize();
+  const across = new THREE.Vector3(sin, (right - left) / 1.4, cos);
+  const up = across.cross(ahead).normalize();
+  const pose = new THREE.Matrix4().makeBasis(ahead, up, ahead.clone().cross(up));
+  pose.setPosition(x, (front + back) / 2 - 0.01, -y);
+  const own = new Map();
+  buildCar(type, colour, null, createBuilder(0, 0, 0, 0, own));
+  for (const [material, pieces] of own) {
+    if (!parts.has(material)) parts.set(material, []);
+    parts.get(material).push(...pieces.map((piece) => piece.applyMatrix4(pose)));
+  }
+}
+
+/**
  * Puts cars that never move on the ground.
  *
  * @param {Array[]} cars - metres east and north, `van` or `car`, CSS colour, and direction in degrees
@@ -60,9 +84,9 @@ function shadeUnderCars(places) {
  */
 export function standCars(cars, parts) {
   const places = cars.map(([x, y, , , degrees]) => [x, y, (degrees * Math.PI) / 180]);
-  for (const [i, [x, y, type, colour]] of cars.entries()) {
-    const angle = places[i][2];
-    buildCar(type, colour, null, createBuilder(x, y, groundHeight(x, y) - 0.03, angle, parts));
+  for (const [i, car] of cars.entries()) {
+    const [x, y, angle] = places[i];
+    standCar(car, angle, parts);
     obstacles.push([x, y, angle, 2.4, 1.1]);
   }
   shadeUnderCars(places);

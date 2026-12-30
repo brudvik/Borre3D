@@ -19,6 +19,8 @@ export default async function ({ pilot, check }) {
     [405, -3784, 426, -3750],
     [-2620, 1120, -2594, 1214], // the platform at Skoppum
     [1378, 3074, 1392, 3088], // the pumps and the sign of the Shell station in Storgata
+    [-560, -42, -546, -29], // the gravel in front of the barn at Sandeveien 28
+    [-334, 74, -326, 84], // the gravel up to the house at Sandeveien 23
   ];
   const isYard = (x, y) => YARDS.some(([w, s, e, n]) => x > w && x < e && y > s && y < n);
   // The quays are paved all the way to the sheds and the ferry, and cars wait there.

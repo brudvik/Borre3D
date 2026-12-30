@@ -1,10 +1,10 @@
 /**
  * @file Draws all cars and lorries on the ferries and the quays. Those of one kind are drawn at once.
  */
-import { linearColour, standardMaterial } from '../core/materials.js';
+import { standardMaterial } from '../core/materials.js';
 import { scene } from '../core/stage.js';
-import { headlights } from '../outdoors/car-model.js';
-import { VEHICLE_SIZE, vehicleShape } from './lorry-model.js';
+import { carLacquer, headlights, lacquerColour } from '../outdoors/car-model.js';
+import { TINTED, VEHICLE_SIZE, vehicleShape } from './lorry-model.js';
 
 /** The most vehicles of one kind that are drawn. */
 const MOST = 40;
@@ -21,7 +21,7 @@ const vehicleTints = new Map();
 /** Builds the shapes. */
 export function buildVehiclePool() {
   const paints = {
-    tinted: standardMaterial({ vertexColors: true, roughness: 0.34, envMapIntensity: 0.8 }),
+    tinted: carLacquer(TINTED),
     shiny: standardMaterial({ vertexColors: true, roughness: 0.18, metalness: 0.45, envMapIntensity: 1 }),
     dull: standardMaterial({ vertexColors: true, roughness: 0.9 }),
     lamps: headlights,
@@ -60,7 +60,7 @@ export function showVehicle({ type, colour }, { x, y, z, angle, tilt }) {
   vehicleDummy.position.set(x, z, -y);
   vehicleDummy.rotation.set(0, angle, tilt);
   vehicleDummy.updateMatrix();
-  if (!vehicleTints.has(colour)) vehicleTints.set(colour, linearColour(colour));
+  if (!vehicleTints.has(colour)) vehicleTints.set(colour, lacquerColour(colour));
   for (const mesh of kind.meshes) mesh.setMatrixAt(kind.shown, vehicleDummy.matrix);
   kind.meshes[0].setColorAt(kind.shown, vehicleTints.get(colour));
   kind.shown++;
