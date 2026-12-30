@@ -54,6 +54,10 @@ export default async function ({ pilot, check }) {
     aasgaardstrand6: 1, // a bench on the quay
     aasgaardstrand7: 2,
     aasgaardstrand8: 3,
+    // on Bastøy, the yards are gravel up to the walls, and washing hangs in one of them
+    bastoy2: 3,
+    bastoy3: 3,
+    bastoy4: 12,
   };
   // Around Adalstjernet there is bog and wood, and only the end of a drive. At Glenne, at Tonsåsen and on the shore
   // south of the park there are only narrow farm tracks, and so there are beside the railway at Skoppum.
