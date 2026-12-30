@@ -1,0 +1,122 @@
+{
+  "id": "HORTEN-184",
+  "title": "Storgata 49, Omar Byes herreklær",
+  "facts": [
+    "Lav butikk med knallrødt tak og brannmur mot hagen i nord",
+    "Omar Bye solgte herreklær her fra 1959 til etter 1964, og averterte senest fire dager før flyfotoet ble tatt. En fiskeforretning brukte samme adresse i 1963",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/4e35b7983ae90990184e43cf294bf42a)",
+    "Gjengangeren 13. april 1963, 14. mai 1964 og 23. desember 1964 (nb.no)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Om fiskeforretningen fortsatt var her i mai 1964",
+    "Butikkvinduene er antatt. Bare en liten del av fasaden synes på bildene",
+    "Skiltene er tegnet etter navnet i annonsene. Ingen bilder viser hvordan de så ut"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1505.6,
+        3350.9,
+        1.17,
+        13,
+        13.4,
+        3.8,
+        6.2
+      ],
+      "shape": "gable",
+      "wall": "#e2dccd",
+      "roof": "#7f3f3e",
+      "street": "l1",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            -1,
+            1,
+            "brick"
+          ]
+        ],
+        "wallKind": 5,
+        "fronts": {
+          "l1": {
+            "floors": [],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.9,
+              "wood": "#d8d1c0",
+              "openings": [
+                [
+                  "W",
+                  0.6,
+                  3.2
+                ],
+                [
+                  "D",
+                  3.6,
+                  4.6
+                ],
+                [
+                  "W",
+                  5.2,
+                  8.4
+                ],
+                [
+                  "D",
+                  8.9,
+                  9.9
+                ],
+                [
+                  "W",
+                  10.3,
+                  12.5
+                ]
+              ]
+            },
+            "signs": [
+              [
+                "OMAR BYE",
+                5,
+                10,
+                3,
+                0.5,
+                "#2d3340",
+                "#eadfbe"
+              ]
+            ],
+            "canopies": [
+              [
+                0,
+                13,
+                2.95,
+                1,
+                "#c77f7f"
+              ]
+            ]
+          },
+          "g1": {},
+          "g-1": {},
+          "l-1": {
+            "floors": [
+              [
+                1.0,
+                1.3,
+                1.05,
+                [
+                  3,
+                  6.4,
+                  10
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ]
+}
