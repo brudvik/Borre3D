@@ -1,0 +1,425 @@
+{
+  "id": "HORTEN-233",
+  "title": "Storgata 96 A, «Frivoldgården»",
+  "facts": [
+    "Rød teglgård fra 1905 på hjørnet av Sollistrandsveien, med mørkt skifertak, blikkledd valm i sør, fem kvister på loftet og en lang balkong mot gården",
+    "Frivolds Eftf. A/S solgte glass, porselen og steintøy i butikken på hjørnet. Bak var det gårdsplass med trapper, sykler og klesvask",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/6ab122cb0558d60751c0859974d545a8)",
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/bf51b983e4567ad7221f1a05b64c911b)",
+    "Gjengangeren 9. oktober 1964 og 18. desember 1964 (nb.no)",
+    "Borreminne 2006, s. 30–32 (borreminne.com)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Forsiden mot Storgata og hvordan butikken så ut",
+    "Skiltene er tegnet etter navnet i annonsene. Ingen bilder viser hvordan de så ut",
+    "Hvor de fem kvistene satt"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1243.6,
+        2822,
+        1.05,
+        17,
+        10.8,
+        8.6,
+        12.8
+      ],
+      "shape": "hip",
+      "wall": "#8c5c51",
+      "roof": "#56504f",
+      "street": "l-1",
+      "parts": {
+        "plinth": 0.9,
+        "plinthColour": "#85827b",
+        "wallKind": 6,
+        "chimneys": [
+          [
+            -3,
+            0.4,
+            "brick"
+          ],
+          [
+            3.6,
+            0.4,
+            "brick"
+          ]
+        ],
+        "cut": [
+          -1,
+          -1,
+          2.4
+        ],
+        "dormers": [
+          {
+            "at": -4.4,
+            "width": 1.5,
+            "sill": 8.9,
+            "eave": 10.4,
+            "ridge": 11.1,
+            "shape": "gable",
+            "features": [
+              [
+                "T",
+                0.5,
+                9.1,
+                1.1,
+                0.9
+              ]
+            ],
+            "back": true
+          },
+          {
+            "at": -0.6,
+            "width": 1.5,
+            "sill": 8.9,
+            "eave": 10.4,
+            "ridge": 11.1,
+            "shape": "gable",
+            "features": [
+              [
+                "T",
+                0.5,
+                9.1,
+                1.1,
+                0.9
+              ]
+            ],
+            "back": true
+          },
+          {
+            "at": 3.2,
+            "width": 1.5,
+            "sill": 8.9,
+            "eave": 10.4,
+            "ridge": 11.1,
+            "shape": "gable",
+            "features": [
+              [
+                "T",
+                0.5,
+                9.1,
+                1.1,
+                0.9
+              ]
+            ],
+            "back": true
+          },
+          {
+            "face": "g",
+            "side": -1,
+            "at": 0,
+            "width": 1.6,
+            "sill": 8.9,
+            "eave": 10.4,
+            "ridge": 11.1,
+            "shape": "gable",
+            "features": [
+              [
+                "T",
+                0.5,
+                9.1,
+                1.1,
+                0.9
+              ]
+            ],
+            "back": true
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": 5,
+            "to": 8.2,
+            "out": 2.6,
+            "high": 8.8,
+            "low": 8,
+            "roof": "lean",
+            "features": [
+              [
+                "T",
+                0.6,
+                2.6,
+                1.6,
+                0.9
+              ],
+              [
+                "T",
+                0.6,
+                5.8,
+                1.6,
+                0.9
+              ]
+            ]
+          }
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                5.1,
+                1.8,
+                1.1,
+                [
+                  2,
+                  4.6,
+                  7.2,
+                  9.8,
+                  12.4
+                ],
+                "hood"
+              ]
+            ],
+            "frame": "#d8d2c4",
+            "bands": [
+              4.1
+            ],
+            "cornice": true,
+            "shop": {
+              "high": 3.4,
+              "wood": "#4a3a30",
+              "openings": [
+                [
+                  "w",
+                  1.4,
+                  2.6,
+                  1.4
+                ],
+                [
+                  "D",
+                  3.6,
+                  4.7
+                ],
+                [
+                  "w",
+                  5.6,
+                  6.8,
+                  1.4
+                ],
+                [
+                  "W",
+                  7.6,
+                  10.4,
+                  0.9
+                ],
+                [
+                  "W",
+                  11,
+                  13.8,
+                  0.9
+                ]
+              ]
+            },
+            "signs": [
+              [
+                "FRIVOLDS EFTF. A/S",
+                7.6,
+                13.8,
+                3.5,
+                0.5,
+                "#2f3f35",
+                "#eadfbe"
+              ]
+            ]
+          },
+          "c": {
+            "floors": [
+              [
+                5.1,
+                1.8,
+                1.1,
+                1,
+                "hood"
+              ]
+            ],
+            "frame": "#d8d2c4",
+            "bands": [
+              4.1
+            ],
+            "cornice": true,
+            "shop": {
+              "high": 3.4,
+              "wood": "#4a3a30",
+              "openings": [
+                [
+                  "D",
+                  1.1,
+                  2.3
+                ]
+              ]
+            }
+          },
+          "g-1": {
+            "floors": [
+              [
+                5.1,
+                1.8,
+                1.1,
+                [
+                  4.4,
+                  8.4
+                ],
+                "hood"
+              ],
+              [
+                1.7,
+                1.8,
+                1.1,
+                [
+                  8.4
+                ]
+              ]
+            ],
+            "frame": "#d8d2c4",
+            "bands": [
+              4.1
+            ],
+            "cornice": true,
+            "shop": {
+              "high": 3.6,
+              "wood": "#4a3a30",
+              "openings": [
+                [
+                  "W",
+                  3.4,
+                  5.4,
+                  0.9
+                ]
+              ]
+            }
+          },
+          "l1": {
+            "floors": [
+              [
+                5.1,
+                1.7,
+                1,
+                [
+                  2.2,
+                  4.6,
+                  8.4,
+                  11.6
+                ]
+              ],
+              [
+                1,
+                1.9,
+                1.6,
+                [
+                  5.4,
+                  9.6
+                ]
+              ]
+            ],
+            "frame": "#d8d2c4",
+            "shop": {
+              "high": 3,
+              "wood": "#b98a2f",
+              "openings": [
+                [
+                  "D",
+                  1.4,
+                  2.4
+                ],
+                [
+                  "D",
+                  7,
+                  8
+                ]
+              ]
+            },
+            "canopies": [
+              [
+                3.2,
+                12.4,
+                4.1,
+                1.4,
+                "#6f7276"
+              ]
+            ],
+            "panels": [
+              [
+                3.2,
+                12.4,
+                4.3,
+                5.1,
+                "#5d6064"
+              ]
+            ]
+          },
+          "g1": {
+            "floors": [
+              [
+                1.0,
+                1.9,
+                1.6,
+                [
+                  3,
+                  7
+                ]
+              ],
+              [
+                5.1,
+                1.7,
+                1.05,
+                [
+                  3,
+                  7
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      [
+        "birch",
+        1250.4,
+        2834.4,
+        10
+      ],
+      [
+        "birch",
+        1248.8,
+        2839.4,
+        11
+      ],
+      [
+        "appleInBloom",
+        1259,
+        2827,
+        4.6
+      ]
+    ],
+    "fences": [
+      [
+        [
+          [
+            1244.4,
+            2810
+          ],
+          [
+            1256,
+            2808.2
+          ],
+          [
+            1263.4,
+            2806
+          ]
+        ],
+        "masonry",
+        0.8,
+        null
+      ]
+    ]
+  }
+}
