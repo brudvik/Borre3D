@@ -88,6 +88,8 @@ function runScenario(name, share, page, folder, server) {
   writeFileSync(file, page.slice(0, end) + scenarioScript(name, share) + page.slice(end));
   const browser = spawn(CHROME, [
     '--headless=new',
+    // clouds, flags and the like are still when the computer asks for less motion, and the tests look for movement
+    '--force-prefers-no-reduced-motion',
     `--user-data-dir=${path.join(folder, `profile-${name}-${share}`)}`,
     '--use-angle=d3d11',
     `--window-size=${WINDOW[name] ?? '800,450'}`,
