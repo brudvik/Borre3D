@@ -1,0 +1,57 @@
+{
+  "id": "HORTEN-155",
+  "title": "Lite, hvitt hus med rødt tak i Søndre Enggate",
+  "facts": [
+    "Lite, hvitt trehus med rødbrunt tak og gavl både mot gata og mot sør",
+    "Tegnet etter Widerøes fargefoto fra 30. september 1964, og målt i flyfotoet fra 18. mai 1964"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Fargefoto fra Widerøe, 30. september 1964 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/239b5e818f05ce2fc40135a8da9c3c91)"
+  ],
+  "missing": ["Hvem som bodde i huset, og når det ble bygd", "Sidene som ikke synes på fotoet, er antatt"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [1751.4, 3420, -0.262, 7.6, 6.6, 3.6, 6],
+      "shape": "gable",
+      "wall": "#ece9dd",
+      "roof": "#8a5a58",
+      "street": "l-1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [],
+        "dormers": [
+          {
+            "at": -1.6,
+            "width": 3.8,
+            "sill": 3.4,
+            "eave": 3.7,
+            "ridge": 5.8,
+            "shape": "gable",
+            "features": []
+          }
+        ],
+        "fronts": {
+          "l1": {
+            "floors": [[1.5, 0.4, 0.6, [5.8]]],
+            "frame": "#efebe0"
+          },
+          "l-1": {
+            "floors": [[1.0, 1.5, 1.05, [1.6, 5.6]]],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [[1.0, 1.5, 1.05, 2]],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [[1.0, 1.5, 1.05, 1]],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ]
+}
