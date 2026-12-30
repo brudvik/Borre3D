@@ -1,0 +1,30 @@
+{
+  "id": "SKOPPUM-040",
+  "title": "Lyst hus med kjøkkenhage",
+  "facts": ["Lyst hus med lavt tak, og lange, rette bed øst for huset"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "address": "Pauliveien 7",
+  "property": "46/39",
+  "buildings": [
+    {
+      "box": [-2812.6, 399.6, 1.518, 12.6, 10.2, 3.5, 5.7],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#aca9a1",
+      "parts": { "plinth": 0.5, "chimneys": [[0, 0, "brick"]] }
+    }
+  ],
+  "garden": {
+    "beds": [
+      [[[-2805.9, 408.5], [-2798.4, 404]], 1],
+      [[[-2802.9, 411], [-2795.4, 406.4]], 1],
+      [[[-2800.4, 413.6], [-2792.8, 408.6]], 1]
+    ]
+  },
+  "replaces": [[-2811.9, 399.9]]
+}
