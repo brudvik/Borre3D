@@ -1,0 +1,53 @@
+{
+  "id": "BORRE-113",
+  "title": "Bolighus",
+  "facts": [
+    "Lavt, hvitt hus med valmtak og skifer, bygd tett inntil naboen i øst",
+    "Huset er elleve meter langt: på fargebildet fra 1960 ses bare den ene enden. Plass og størrelse er rettet etter dagens kart og flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes fargebilder nr. 2594 og 2595 fra 19. juli 1960"
+  ],
+  "missing": [
+    "Hvem som bodde her rundt 1960",
+    "Når huset ble bygd",
+    "Bilder fra bakken",
+    "Sidene mot nord og vest"
+  ],
+  "basis": "photo",
+  "address": "Sandeveien 10",
+  "property": "13/66",
+  "buildings": [
+    {
+      "box": [-254.2, 25.2, 1.58, 10.8, 7.8, 2.7, 4.7],
+      "shape": "hip",
+      "wall": "white",
+      "roof": "grey",
+      "parts": {
+        "chimneys": [[0.8, 0, "white"]],
+        "plinth": 0.35
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.28, 0.95, 1.4, 1.2],
+          ["F", 0.6, 0.95, 1, 1.2],
+          ["F", 0.86, 0.95, 1.4, 1.2]
+        ],
+        "g1": [
+          ["F", 0.3, 0.95, 1.4, 1.2],
+          ["F", 0.72, 0.95, 1.1, 1.2]
+        ],
+        "g-1": [
+          ["D", 0.3, 0.25],
+          ["F", 0.72, 0.95, 1.1, 1.2]
+        ],
+        "l-1": [
+          ["F", 0.2, 0.95, 1.4, 1.2],
+          ["F", 0.5, 1.1, 0.7, 0.8],
+          ["F", 0.8, 0.95, 1.4, 1.2]
+        ]
+      }
+    }
+  ]
+}
