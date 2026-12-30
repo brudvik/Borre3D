@@ -9,6 +9,7 @@ import { buildSavingsBank } from './savings-bank.js';
 import { buildSquareThings } from './square-things.js';
 import { buildStorgataNineteen } from './storgata-nineteen.js';
 import { paveStreets } from './street-paving.js';
+import { buildUndergroundToilets } from './underground-toilets.js';
 
 /** Cars in rows on Torget, in places where cars stood in the aerial photo of 1954. Kinds and colours are assumed. */
 const TORGET_CARS = [
@@ -35,5 +36,6 @@ export function buildHortenTown() {
   buildSavingsBank();
   buildCinema();
   buildSquareThings();
+  buildUndergroundToilets();
   standCars(TORGET_CARS, sharedTile(1700, 3740));
 }

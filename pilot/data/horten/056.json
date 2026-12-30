@@ -1,33 +1,83 @@
 {
   "id": "HORTEN-056",
-  "title": "Kiosken på Torget",
+  "title": "«Den underjordiske», toalettene på Torget",
   "facts": [
-    "Liten kiosk med valmet tak sør på Torget",
-    "Ved Torget",
-    "Plass og størrelse er målt i flyfotoet fra 1954"
+    "Offentlig toalett i skråningen mellom Apotekergata og Torget, bygd av kommunen som vinterarbeid i 1947–48 og i bruk i 1949. Det var én avdeling for menn og én for kvinner",
+    "Her sto politi- og brannstasjonen før krigen",
+    "Taket lå i høyde med gata. En trapp i hver ende gikk ned til Torget, og på den lave blokken i midten var det plantet blomster",
+    "Tegnet etter et postkort fra begynnelsen av 1950-årene og et flyfoto i farger fra 1960. Plasseringen er målt i flyfotoet fra 18. mai 1964"
   ],
   "sources": [
-    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)"
+    "Gjengangeren 12. november 1947 og 27. august 1949 (nb.no)",
+    "Postkort av Torget, tidlig i 1950-årene, Mittet & Co. (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/e4ca8eeb884be0432d7a8a43f8b31623)",
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ad0b8715b313660445959426397b3173)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
+    "Endre Pedersen: «Det var da, det …», Borreminne 1989, s. 20"
   ],
   "missing": [
-    "Hvem som drev kiosken, og hvordan den så ut"
+    "Hvilken side som var for menn og hvilken for kvinner",
+    "Hvilken dag det åpnet, og når det ble stengt for godt",
+    "Farger på dører og gitter er antatt. Veggen er lavere enn den var, fordi terrenget i modellen er fra vår tid"
   ],
-  "basis": "photo",
+  "basis": "drawn",
   "buildings": [
     {
       "box": [
-        1690,
-        3701.6,
-        -0.768,
-        6.6,
-        4.4,
-        2.8,
-        4.2
+        1690.5,
+        3700.9,
+        -0.66,
+        10,
+        4.8,
+        2.0,
+        2.1
       ],
-      "shape": "hip",
-      "wall": "#d8cfae",
-      "roof": "#55504d",
-      "drawn": "near"
+      "shape": "flat",
+      "wall": "#b4b1a6",
+      "roof": "#85866f",
+      "drawn": "near",
+      "base": 11.5
     }
-  ]
+  ],
+  "garden": {
+    "level": [
+      [
+        [
+          [
+            1688.5,
+            3711.3,
+            11.55
+          ],
+          [
+            1701.1,
+            3701.5,
+            11.36
+          ],
+          [
+            1692.1,
+            3703.0,
+            11.5
+          ]
+        ],
+        [
+          [
+            1687.4,
+            3711.6
+          ],
+          [
+            1701.6,
+            3700.5
+          ],
+          [
+            1698.8,
+            3696.9
+          ],
+          [
+            1684.6,
+            3707.9
+          ]
+        ]
+      ]
+    ]
+  }
 }
