@@ -1,0 +1,74 @@
+{
+  "id": "HORTEN-112",
+  "title": "Villa med mansardtak i Lystlundveien",
+  "facts": [
+    "Grå villa med bratt, svart mansardtak og et hvitt og grønt karnapp mot veien. Inngangen var i østenden, under en liten hvelving",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ad0b8715b313660445959426397b3173)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hvem som bodde i huset, og når det ble bygd", "Sidene som ikke synes på bildet, er antatt"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [1775.6, 3824.9, -0.236, 19.5, 9.6, 3, 8.2],
+      "shape": "gable",
+      "wall": "#b3aa95",
+      "roof": "#34363b",
+      "street": "l-1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "knee": [1.5, 6.3],
+        "chimneys": [
+          [-3, 0, "brick"],
+          [5, 0, "brick"]
+        ],
+        "dormers": [
+          {
+            "at": 0,
+            "width": 3,
+            "sill": 3.1,
+            "eave": 5.6,
+            "ridge": 6.7,
+            "shape": "gable",
+            "features": [["T", 0.5, 3.6, 1.5, 2.1]],
+            "roofColour": "#cfd8d2",
+            "back": true
+          }
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [[1.0, 1.4, 1.05, [2.6, 5.6, 9.7, 14, 17]]],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [1.0, 1.4, 1.2, [7]],
+              [3.9, 1.4, 1.0, [4.8]]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.4,
+              "wood": "#4a4d52",
+              "openings": [["D", 2.4, 3.5]]
+            }
+          },
+          "g-1": {
+            "floors": [
+              [1.0, 1.5, 1.05, 2],
+              [3.9, 1.4, 1.0, [4.8]]
+            ],
+            "frame": "#efebe0"
+          },
+          "l1": {
+            "floors": [[1.0, 1.5, 1.05, 5]],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ]
+}
