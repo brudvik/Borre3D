@@ -1,97 +1,76 @@
 {
   "id": "HORTEN-051",
-  "title": "Rødt trehus på hjørnet mot Skippergata",
+  "title": "Horten & Omegns Privatbank",
   "facts": [
+    "Horten & Omegns Privatbank holdt til på dette hjørnet fra 1921, i Storgata 14. Brannmuren her stanset bybrannen i 1881",
+    "Alf Jacobsens blomster og Aagot Andersens lille kolonial lå vegg i vegg, mot Skippergata",
+    "Huset står ennå, og er rødt i dag. I 1960 var det lyst, med flaggstenger mot Storgata",
+    "Farger, vinduer, dører og markiser er tegnet etter Widerøes fargefoto fra 19. juli 1960",
     "Plass og størrelse er målt i flyfotoet fra 1954",
-    "Ved Storgata",
-    "Huset står ennå, og utseendet er tegnet etter det"
+    "Ved Storgata"
   ],
   "sources": [
     "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
-    "Huset slik det står i dag, sett fra gata"
+    "Huset slik det står i dag, sett fra gata",
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/16116e10d42741fc353fffca0258a9b9)",
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ad0b8715b313660445959426397b3173)",
+    "Endre Pedersen: «Det var da, det …», Borreminne 1989, s. 17–20",
+    "Hortenleksikon: Horten og Omegns Privatbank (Jan Ingar Hansen, CC BY-SA 4.0)"
   ],
-  "missing": [
-    "Hvem som eide huset i 1960, og hvilke butikker som var der"
-  ],
+  "missing": ["Skiltet med navnet er antatt. På fotoet er skiltene for små til å leses"],
   "basis": "drawn",
   "buildings": [
     {
-      "box": [
-        1718.7,
-        3795.2,
-        -2.269,
-        11,
-        12,
-        5.8,
-        9.4
-      ],
-      "shape": "gable",
-      "wall": "#8a3b30",
-      "roof": "#74544a",
+      "box": [1718.7, 3795.2, -2.269, 11, 12, 6.4, 9.6],
+      "shape": "hip",
+      "wall": "#d6cbae",
+      "roof": "#7b7a76",
       "street": "l1",
       "parts": {
-        "boarded": true,
+        "plinth": 0.3,
+        "wallKind": 5,
         "fronts": {
           "l1": {
-            "floors": [
-              [
-                3.7,
-                1.5,
-                1.05,
-                4,
-                "plain"
-              ]
-            ],
+            "cornice": true,
+            "bands": [3.4],
+            "frame": "#ebe4d0",
+            "floors": [[3.9, 1.6, 1.05, 4]],
             "shop": {
-              "high": 2.8,
+              "high": 2.85,
+              "wood": "#6b5a46",
+              "goods": "books",
               "openings": [
-                [
-                  "W",
-                  0.5,
-                  4.47
-                ],
-                [
-                  "D",
-                  4.93,
-                  6.08
-                ],
-                [
-                  "W",
-                  6.53,
-                  10.5
-                ]
-              ],
-              "wood": "#e8e3d4",
-              "goods": "food"
-            }
+                ["w", 0.8, 2],
+                ["w", 2.8, 4],
+                ["D", 5, 6.2],
+                ["w", 7, 8.2],
+                ["w", 9, 10.2]
+              ]
+            },
+            "signs": [["HORTEN & OMEGNS PRIVATBANK", 1.4, 9.6, 2.94, 0.4, null, "#3a3430", "serif"]]
           },
           "g-1": {
-            "floors": [
-              [
-                3.7,
-                1.5,
-                1.05,
-                4,
-                "plain"
-              ],
-              [
-                0.95,
-                1.5,
-                1.05,
-                4,
-                "plain"
-              ],
-              [
-                6.5,
-                1.1,
-                0.9,
-                1,
-                "plain"
+            "cornice": true,
+            "bands": [3.4],
+            "frame": "#ebe4d0",
+            "floors": [[3.9, 1.6, 1.05, 4]],
+            "shop": {
+              "high": 2.85,
+              "wood": "#e8e3d4",
+              "goods": "cakes",
+              "openings": [
+                ["W", 0.6, 3],
+                ["D", 3.4, 4.4],
+                ["W", 6, 8.4, 0.55, "food"],
+                ["D", 8.9, 9.9]
               ]
+            },
+            "signs": [
+              ["BLOMSTER", 0.8, 4.2, 2.94, 0.36, "#3f5a3c", "#f0e6cc"],
+              ["AAGOT ANDERSEN", 6, 10, 2.94, 0.36, "#e8e1cd", "#3a3430"]
             ]
           }
-        },
-        "plinth": 0.12
+        }
       }
     }
   ]
