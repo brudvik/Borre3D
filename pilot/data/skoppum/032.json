@@ -1,0 +1,24 @@
+{
+  "id": "SKOPPUM-032",
+  "title": "Lyst hus ved jordet i Pauliveien",
+  "facts": ["Hus med lyst tak og fersk gårdsplass, lagt av ny jord rundt"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "address": "Pauliveien 19",
+  "property": "46/66",
+  "buildings": [
+    {
+      "box": [-2823.4, 638.8, 1.693, 11.8, 12, 4, 7.2],
+      "shape": "gable",
+      "wall": "#e2ddcd",
+      "roof": "#aca9a1",
+      "parts": { "plinth": 0.6, "chimneys": [[0, -0.3, "brick"]] }
+    }
+  ],
+  "garden": { "trees": [["birch", -2833.4, 626, 5]] },
+  "replaces": [[-2822.6, 638.1]]
+}
