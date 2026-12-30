@@ -1,0 +1,286 @@
+{
+  "id": "HORTEN-195",
+  "title": "Storgata 60, Gunnar Svensen radio",
+  "facts": [
+    "To sammenbygde hus: et lavt hus med vinranker på pergolaen i hagen, og et pusset hus med trappetårn",
+    "Gunnar Svensen solgte radio, fjernsyn og husholdningsmaskiner her fra 1962, og averterte senest 6. mai 1964",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ce96ae132965664a304eead402c5d1d3)",
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/992d20ff1491330e15072f21a295b5cb)",
+    "Gjengangeren 7. mars 1964 og 6. mai 1964 (nb.no)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Når huset ble bygd",
+    "Forsiden mot Storgata. Bildene viser bare baksiden",
+    "Hvilket av de to husene butikken lå i",
+    "Skiltene er tegnet etter navnet i annonsene. Ingen bilder viser hvordan de så ut"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1436.7,
+        3196.9,
+        1,
+        8.6,
+        10.8,
+        4.9,
+        8.4
+      ],
+      "shape": "gable",
+      "wall": "#d9d1b4",
+      "roof": "#6f4f47",
+      "street": "l-1",
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": [],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -3.8,
+            "to": 3.6,
+            "out": 2.4,
+            "high": 2.5,
+            "low": 2.3,
+            "roof": "flat",
+            "features": [
+              [
+                "T",
+                0.3,
+                1,
+                1.2,
+                1
+              ],
+              [
+                "T",
+                0.7,
+                1,
+                1.2,
+                1
+              ]
+            ]
+          }
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                1.0,
+                1.2,
+                1.5,
+                [
+                  1.8,
+                  6.6
+                ]
+              ],
+              [
+                3.5,
+                1.1,
+                1.05,
+                [
+                  1.8,
+                  4.3,
+                  6.6
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.6,
+              "wood": "#6b4a38",
+              "openings": [
+                [
+                  "D",
+                  3.8,
+                  4.8
+                ]
+              ]
+            }
+          },
+          "l1": {
+            "floors": [
+              [
+                3.5,
+                1.1,
+                1.05,
+                [
+                  1.6,
+                  3.9,
+                  6.3
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    },
+    {
+      "box": [
+        1431.2,
+        3188.7,
+        1,
+        11,
+        10.8,
+        5.5,
+        9.2
+      ],
+      "shape": "gable",
+      "wall": "#cfc6b3",
+      "roof": "#755047",
+      "street": "l-1",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            -2,
+            0.6,
+            "dark"
+          ]
+        ],
+        "wallKind": 5,
+        "annexes": [
+          {
+            "face": "l",
+            "from": 1.2,
+            "to": 5.4,
+            "out": 2.4,
+            "high": 6.8,
+            "low": 5.6,
+            "roof": "lean",
+            "features": [
+              [
+                "T",
+                0.5,
+                1.6,
+                1,
+                0.8
+              ],
+              [
+                "T",
+                0.5,
+                4,
+                1.1,
+                0.8
+              ]
+            ]
+          }
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                3.6,
+                1.4,
+                1.05,
+                [
+                  1.8,
+                  4.4,
+                  7,
+                  9.4
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.8,
+              "goods": "electrical",
+              "wood": "#3f4a52",
+              "openings": [
+                [
+                  "W",
+                  0.8,
+                  3.8
+                ],
+                [
+                  "D",
+                  4.2,
+                  5.2
+                ],
+                [
+                  "W",
+                  5.6,
+                  8.8
+                ],
+                [
+                  "D",
+                  9.4,
+                  10.3
+                ]
+              ]
+            },
+            "signs": [
+              [
+                "GUNNAR SVENSEN",
+                1,
+                8.6,
+                2.9,
+                0.5,
+                "#e9e2cb",
+                "#23384f"
+              ]
+            ]
+          },
+          "l1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.3,
+                [
+                  4.8
+                ]
+              ],
+              [
+                3.6,
+                1.4,
+                1.05,
+                [
+                  2.2,
+                  4.8
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [
+                0.5,
+                1.6,
+                0.6,
+                [
+                  5.4
+                ]
+              ],
+              [
+                3.6,
+                0.7,
+                0.5,
+                [
+                  5.4
+                ]
+              ],
+              [
+                6,
+                0.7,
+                0.5,
+                [
+                  5.4
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {}
+        }
+      }
+    }
+  ]
+}
