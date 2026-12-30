@@ -90,9 +90,11 @@ function pavementWidth(edge, out, usual) {
  * @param {Array} street - from SCENE.hortenStreets
  */
 function layPavements(street) {
-  const [, line, width, , usual] = street;
-  if (!usual) return;
+  const [, line, width, , pavement] = street;
+  const [left, right] = Array.isArray(pavement) ? pavement : [pavement, pavement];
   for (const side of [-1, 1]) {
+    const usual = side > 0 ? left : right;
+    if (!usual) continue;
     let count = 0;
     walkAlong(
       besideLine(line, (side * width) / 2),

@@ -27,6 +27,7 @@ STEPS = [
     ("scene", "scene", "terrain, plants and objects of the near area"),
     ("park", "park", "Borreparken, Steinbrygga, the lake and data/road-mask-park.jpg"),
     ("landscape", "landscape", "data/scene.json and the finished ground textures"),
+    ("horten-town", "horten_town", "the town between Torget in Horten and the ferry, in the scene that is there"),
     ("moss", "moss", "data/east.json, the other side of the fjord, where the ferry goes"),
     ("scrub", "aasgaardstrand_scrub", "data/scrub.json, the overgrown slopes in Åsgårdstrand"),
     ("verges", "verges", "data/road-mask-park.jpg and data/verges.json, what grows along the road to Steinbrygga"),
