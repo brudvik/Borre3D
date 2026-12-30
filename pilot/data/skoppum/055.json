@@ -1,0 +1,24 @@
+{
+  "id": "SKOPPUM-055",
+  "title": "Hus ved vestre jorde",
+  "facts": ["Hus med lyst tak ved kanten av jordet, med gårdsplass mot sør"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "address": "Tunveien 34",
+  "property": "47/26",
+  "buildings": [
+    {
+      "box": [-2954.0, 428.4, 1.571, 11.6, 9, 3.7, 6.7],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#aca9a1",
+      "parts": { "plinth": 0.6, "chimneys": [[0, -0.8, "brick"]] }
+    }
+  ],
+  "garden": { "trees": [["birch", -2942.4, 436, 6]] },
+  "replaces": [[-2952.7, 431.6]]
+}
