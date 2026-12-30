@@ -21,7 +21,7 @@ from .west_terrain import dense, sample_raster
 SPACING = 2.5  # metres between the points of the tiles around the school, and twice as many in the woods
 SKERRY_SPACING = 1  # the same on the skerries
 MAX_TREES = 11000
-SHADOW = -5, 6  # metres east and north from a tree or a house to its shadow in the photo
+SHADOW = -.65, .95  # east and north to the shadow in the photo, for each metre of height
 BARE_GRAVEL = np.array([0, 131, 137], "f4")  # Lab, as the ground of the other tiles
 SEA_FLOOR = np.array([128, 128, 136], "f4")
 SAND = np.array([172, 129, 138], "f4")
@@ -151,8 +151,10 @@ def run():
     boxes = [building["box"] for file in sorted((DATA / "bastoy").glob("*.json"))
              for building in read_json(file)["buildings"]]
     near = AREA.draw_polygons([_corners(box, 2.5) for box in boxes]) > 127
-    shadows = near | (AREA.draw_polygons([_corners(box, 2, SHADOW) for box in boxes]) > 127)
-    woods = _find_woods(image, sea, config, near)
+    cast = [_corners(box, 1.5, (SHADOW[0] * box[6] * part, SHADOW[1] * box[6] * part))
+            for box in boxes for part in (.35, .7, 1)]
+    shadows = near | (AREA.draw_polygons(cast) > 127)
+    woods = _find_woods(image, sea, config, shadows)
     colours = paint_open_land(np.where(sea, 128, image), woods, shadows | sea, rng)
     # sand and stones along the water, where the photo is bright
     beach = ~sea & (heights < 1.6) & (blur(image, 1.5) > 150)

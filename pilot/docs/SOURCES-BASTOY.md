@@ -17,3 +17,24 @@ of their own in `pilot/data/bastoy`, and the ground comes from the step `bastoy`
   middle of the woods is thinner than it was. Kinds and heights are assumed.
 - **Fences**: the lines are the borders of the fields in the photo. That they were of wire is assumed.
 - That the roads were gravel is assumed from their light colour in the photo.
+- **Power lines** along the roads: poles are seen in Widerøe's photos of 1951, 1957 and 1965. Not every pole can be made
+  out, so the distances between them are evened out.
+
+## Buildings
+
+- **Where they stood** is from the aerial photo of 18 May 1964. It leans, so a roof lies some metres north of its walls.
+  Houses that still stand have their floor plan from today's map (OpenStreetMap), moved 2.4 m north to where the laser
+  finds the roofs, and their heights from the laser (Kartverket).
+- **Walls, windows and colours** are from Widerøe's oblique photos at Nasjonalbiblioteket, all in the public domain:
+  BK-4027 (1947), 032159 and 032160 (16 June 1951), 087685 (15 July 1955), 106316 (25 May 1957), 157699 and 157700 (in
+  colour, 9 August 1965), and 204252 and 204253 (in colour, 1970). The colours are thus from the year after the day the
+  model shows.
+- **When they were built, and what for**: Statsbygg's
+  [protection plan](https://www.regjeringen.no/contentassets/695c67b222954b6c95555a10a5af3e6b/03_katalog/kriminalomsorgen/bastoy_fengsel.pdf)
+  for the prison that is there now, and
+  [lokalhistoriewiki.no](https://lokalhistoriewiki.no/Bast%C3%B8y_skolehjem) (CC BY-SA 4.0).
+- **The barn** was going up on 15 July 1955, when only the roof trusses stood. The one before it was gone by 1951.
+- **Fram and Fjordgløtt** are gone. The plan says that Fram was the twin of Solvang, and one of the two houses in the
+  photos looks like Solvang. That is how the model tells them apart.
+- **A house that is left out**: north of the road from the quay, at (3577, −42), the photo shows cleared ground. In August
+  1965 a new house stood there.
