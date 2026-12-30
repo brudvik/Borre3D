@@ -226,17 +226,6 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
 - The peat shed at Adalstjernet is in the same photo. The narrow track and the trolleys are told about in Borreminne 2007,
   p. 76–78, and their place is assumed. The pond has the outline of OpenStreetMap, which fits the photo. Pines are drawn as
   small spruces.
-- The farm at Sandeveien 28: places and sizes, the ramp of the barn, the drive and the trees are from the photo of 18
-  May 1964. The west sides are from Widerøe 7617 (1936, National Library). The side of the barn towards the yard
-  follows two private photos from about 1990, which **must not be published**. The history is from Borreminne 2003 p. 51. The yellow paint, the avenue, the gates to the right of the ramp and the windows in the masonry are from someone
-  who lived there from 1981. So are the red storehouse, the white summer house, the wing with the stairs, the cellar
-  way with two hatches, and the level yard with room for a car between the ramp and the main house. The other windows
-  are assumed.
-- Tonsåsen (Sandeveien 58 today): the south gable, the veranda and the flagpole follow a private photo sent in in
-  December 2026, which **must not be published** without a yes. The east side follows Widerøe 103125 (3 September 1956,
-  National Library). The house was shorter then, so its southern part seems to be from between 1956 and 1963. Places and
-  sizes are measured in the photo of 18 May 1964 at 0.17 m per pixel. The owners are from the sender and the address
-  book of 1962/63, p. 527. Colours are assumed.
 - The ground at Glenne and Tonsåsen: roads, gardens and fields are traced in the same photo of 1964. Glenne skole was
   being built then. Widerøe 103125 shows woods there in 1956, so the trees are put back and the level ground is taken
   away (`woods1960` in `config/landscape.json` and `modernGround` in `config/west.json`). The path from Tonsåsen down to
@@ -274,7 +263,7 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
 
 ## Ferry, and the harbours of Horten and Moss
 
-- Own pages: [Roads, fields and shore](SOURCES-GROUND.md), [Horten](SOURCES-HORTEN.md), [Tveten](SOURCES-TVETEN.md), [Skoppum](SOURCES-SKOPPUM.md), [Gjengangeren](SOURCES-GJENGANGEREN.md).
+- Own pages: [Roads, fields and shore](SOURCES-GROUND.md), [Horten](SOURCES-HORTEN.md), [Tveten](SOURCES-TVETEN.md), [Sandeveien](SOURCES-SANDEVEIEN.md), [Skoppum](SOURCES-SKOPPUM.md), [Gjengangeren](SOURCES-GJENGANGEREN.md).
 - Departures: advertisement of A/S Alpha, Moss Avis, 19 April 1960, p. 6. Assumed: which ship took which, the crossings
   at night, and the crossing time of 28 minutes.
 - Bastø I: length and width from the register of ships, the rest measured in photos from 1964 and 1965 (Normann, National

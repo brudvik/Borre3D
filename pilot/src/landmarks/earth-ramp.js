@@ -9,8 +9,8 @@ import { turfGround } from '../park/turf-roof.js';
 /** Weathered planks. */
 const GREY_PLANKS = paint('#8a8577', { kind: 1, side: 2 });
 
-/** How far out from the wall the ramp ends, so that a car can pass between it and the main house. */
-export const RAMP_END = 5.3;
+/** How far out from the wall the ramp ends. A car can still pass between it and the main house. */
+export const RAMP_END = 7;
 
 /**
  * The earth ramp: a broad bank of grass that stops before the wall, and a bridge of planks over the gap.

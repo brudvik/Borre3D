@@ -1,8 +1,8 @@
 /**
  * @file The barn at Sandeveien 28, with the earth ramp up to the hay loft.
  *
- * Its place and size were measured in the aerial photo of 18 May 1964. The side towards the yard follows two photos
- * from around 1990, and the memory of a family who lived here: whitewashed masonry around the southern
+ * Its place and size were measured in the aerial photo of 18 May 1964. The side towards the yard follows photos
+ * from the 1980s and around 1990, and the memory of a family who lived here: whitewashed masonry around the southern
  * corner with two windows in the gable, and two gates at ground level to the right of the ramp. The west side follows
  * Widerøe 7617 from 1936.
  */
@@ -167,7 +167,7 @@ function addLoftGate(build, sheets) {
  * @param {THREE.Material} sheets - roof material
  */
 function addBarnAnnex(build, sheets) {
-  const [X, half, back, front, eaves, ridge] = [-4.75, 1.95, TALL.Z, TALL.Z + 2.1, 2.05, 3.05];
+  const [X, half, back, front, eaves, ridge] = [-4.65, 2.15, TALL.Z, TALL.Z + 1.8, 1.9, 2.9];
   build.box(2 * half + 0.06, 0.9, front - back, foundationStone, X, -0.85, (front + back) / 2);
   for (const e of [-1, 1]) {
     const [wall, edge] = [X + e * half, X + e * (half + 0.3)];
@@ -196,9 +196,41 @@ function addBarnAnnex(build, sheets) {
     [X, ridge - 0.05, front],
     [X - half, eaves, front],
   );
-  build.box(1, 1.85, 0.07, GATE_GREEN, X + 1.05, 0.05, front + 0.02);
-  build.window('l', X - 0.75, 1.05, 1.65, 1.1, front, { ...barnPanes, columns: 4, crossBars: 0 });
+  build.box(1, 1.75, 0.07, GATE_GREEN, X + 1.25, 0.05, front + 0.02);
+  build.window('l', X - 0.65, 1.1, 1.75, 1.35, front, { ...barnPanes, columns: 4, crossBars: 0 });
   build.obstruct(X, (front + back) / 2, half + 0.3, 1.4);
+}
+
+/**
+ * The two privies: a small lean-to on the southern gable, with a door each towards the summer house. Someone who lived
+ * here from 1981 tells of them. Their size, and that they stand between the two windows, are assumed.
+ *
+ * @param {Object} build - builder of the barn
+ * @param {THREE.Material} sheets - roof material
+ */
+function addPrivies(build, sheets) {
+  const [half, high, low] = [1.05, 2.45, 2.05];
+  const [wall, front] = [-TALL.X - 0.08, -TALL.X - 1.35];
+  build.box(wall - front, 0.95, 2 * half, foundationStone, (wall + front) / 2, -0.9, 0);
+  build.face(BARN_RED, [front, 0, -half], [front, 0, half], [front, low, half], [front, low, -half]);
+  for (const e of [-1, 1]) {
+    const Z = e * half;
+    build.face(BARN_RED, [wall, 0, Z], [front, 0, Z], [front, low, Z], [wall, high, Z]);
+    build.box(0.05, 1.8, 0.82, whitePaint, front - 0.01, 0.05, e * 0.5);
+    build.box(0.05, 1.72, 0.7, GATE_GREEN, front - 0.035, 0.07, e * 0.5);
+    build.box(0.03, 0.1, 0.1, foundationStone, front - 0.055, 1.5, e * 0.5);
+    build.box(0.05, 0.16, 0.04, GATE_HINGES, front - 0.07, 0.9, e * 0.22);
+  }
+  build.face(
+    sheets,
+    [front - 0.25, low - 0.02, -half - 0.2],
+    [front - 0.25, low - 0.02, half + 0.2],
+    [wall, high + 0.06, half + 0.2],
+    [wall, high + 0.06, -half - 0.2],
+  );
+  build.box(0.05, 0.14, 2 * half + 0.4, whitePaint, front - 0.24, low - 0.17, 0);
+  build.box(0.5, 0.95, 2 * half, foundationStone, front - 0.27, -0.92, 0);
+  build.obstruct((wall + front) / 2, 0, 0.95, half + 0.3);
 }
 
 /**
@@ -235,6 +267,7 @@ export function buildSandeveienBarn() {
   addLoftGate(build, sheets);
   addEarthRamp(build, { ...LOFT_GATE, wall: Z, foot: ground(LOFT_GATE.X, Z + RAMP_END) - 0.12 });
   addBarnAnnex(build, sheets);
+  addPrivies(build, sheets);
   build.obstruct((LOWER.far - X) / 2, 0, (X + LOWER.far) / 2 + 0.35, Z + 0.35);
   build.finish();
 }

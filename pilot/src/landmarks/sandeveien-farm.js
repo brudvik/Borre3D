@@ -1,27 +1,25 @@
 /**
- * @file The farm at Sandeveien 28: the main house, the storehouse and the summer house. The barn has its own file.
+ * @file The farm at Sandeveien 28: the main house and the storehouse. The barn and the summer house have own files.
  *
  * Places and sizes were measured in the aerial photo of 18 May 1964. The west side of the main house follows Widerøe
- * 7617 from 1936, when it was being raised to two storeys. The colours, the wing with the stairs and the way
- * down to the cellar are from someone who lived here from 1981. The other windows are assumed.
+ * 7617 from 1936, when it was being raised to two storeys. The colours and the wing with the stairs are from someone
+ * who lived here from 1981, and the way down to the cellar follows a private photo from the 1980s. The other windows
+ * are assumed.
  */
 import { chimney, foundationStone, gables, wallBox, whitePaint } from '../core/building-parts.js';
 import { paint } from '../core/materials.js';
-import { farmBuilder } from './farm-parts.js';
+import { addHipRoof, farmBuilder } from './farm-parts.js';
 import { buildSandeveienBarn } from './sandeveien-barn.js';
+import { buildSummerHouse } from './sandeveien-summer-house.js';
 
 /** Middle of each building in metres, and its direction in radians. X runs along it, and Z to the right of that. */
 const FARM = {
   house: [-541.7, -31.4, -0.03],
   storehouse: [-535.2, -44.6, -0.27],
-  summerHouse: [-569.2, -107.4, -0.585],
 };
 
 /** Yellow boards of the main house. */
 const YELLOW_BOARDS = paint('#d9bf78', { kind: 2, side: 2 });
-
-/** White boards of the summer house. */
-const WHITE_BOARDS = paint('#e6e3d9', { kind: 1, side: 2 });
 
 /** Red boards of the storehouse. */
 const STOREHOUSE_RED = paint('#83352c', { kind: 1, side: 2 });
@@ -29,35 +27,19 @@ const STOREHOUSE_RED = paint('#83352c', { kind: 1, side: 2 });
 /** Brown tiles on the houses. */
 const FARM_TILES = paint('#7c5c4e', { kind: 3, side: 2 });
 
-/** The light grey roof of the summer house. */
-const PALE_ROOF = paint('#99958b', { kind: 3, side: 2 });
-
 /** Weathered wood of doors and hatches. */
 const WEATHERED_WOOD = paint('#80705a', { kind: 1, side: 2 });
 
+/** Grey, weathered boards of the hatches to the cellar, and the paler boards on the sides below them. */
+const [HATCH_BOARDS, HATCH_SIDES] = ['#8b8378', '#b39a78'].map((colour) =>
+  paint(colour, { kind: 1, side: 2 }),
+);
+
+/** Hinges and handles. */
+const HATCH_IRON = paint('#3f3a37');
+
 /** The dark inside an open door. */
 const DARK_OPENING = paint('#241d1b');
-
-/**
- * A roof that slopes to all four sides.
- *
- * @param {Object} build - builder from createBuilder
- * @param {THREE.Material} mat - tiles
- * @param {number[]} half - half the length and half the width of the walls
- * @param {number[]} heights - eaves and ridge
- * @param {number} over - how far the roof reaches outside the walls
- */
-function addHipRoof(build, mat, [X, Z], [eaves, ridge], over) {
-  const low = eaves - (over * (ridge - eaves)) / Z;
-  const [a, b, top] = [X + over, Z + over, X - Z];
-  for (const e of [-1, 1]) {
-    build.face(mat, [-a, low, e * b], [a, low, e * b], [top, ridge, 0], [-top, ridge, 0]);
-    build.face(mat, [e * a, low, -b], [e * a, low, b], [e * top, ridge, 0]);
-    build.box(2 * a, 0.18, 0.05, whitePaint, 0, low - 0.14, e * b);
-    build.box(0.05, 0.18, 2 * b, whitePaint, e * a, low - 0.14, 0);
-  }
-  build.box(2 * a, 0.04, 2 * b, whitePaint, 0, low - 0.16, 0);
-}
 
 /**
  * The wing with the stairs, in the full height of the house. The door is on the side towards the barn.
@@ -102,33 +84,30 @@ function addStairWing(build, wall) {
 }
 
 /**
- * The slanting way down to the cellar, behind the wing: two hatches side by side on a low wall.
+ * The slanting way down to the cellar, a bit away from the wing: a frame of planks with two hatches, on low walls.
  *
  * @param {Object} build - builder of the main house
  * @param {number} at - middle of the hatches along the house
  * @param {number} wall - the southern wall of the house
  */
 function addCellarHatch(build, at, wall) {
-  const [half, deep, high, low] = [0.9, 1.8, 0.95, 0.2];
+  const [half, deep, high, low] = [0.95, 2, 1.15, 0.36];
   const tilt = Math.atan2(high - low, deep);
-  const side = paint('#8b867b', { kind: 4, side: 2 });
+  const long = deep / Math.cos(tilt) + 0.1;
+  /** A board that lies on the slope, at a place between the wall (0) and the low end (1). */
+  const onSlope = (w, h, d, mat, X, t, above) =>
+    build.box(w, h, d, mat, X, high + (low - high) * t + above, wall + deep * t, tilt);
   for (const e of [-1, 1]) {
     const X = at + e * half;
-    build.face(side, [X, -1.3, wall], [X, -1.3, wall + deep], [X, low, wall + deep], [X, high, wall]);
-    const leaf = at + (e * half) / 2;
-    build.box(
-      half - 0.02,
-      0.07,
-      deep / Math.cos(tilt) + 0.1,
-      WEATHERED_WOOD,
-      leaf,
-      (high + low) / 2,
-      wall + deep / 2,
-      tilt,
-    );
-    build.box(0.05, 0.06, 0.22, DARK_OPENING, at + e * 0.12, low + 0.38, wall + deep * 0.68, tilt);
+    build.face(HATCH_SIDES, [X, -1.3, wall], [X, -1.3, wall + deep], [X, low, wall + deep], [X, high, wall]);
+    // the plank of the frame, the hatch inside it, its two hinges and the iron handle in the middle
+    onSlope(0.17, 0.07, long, HATCH_BOARDS, at + e * (half - 0.06), 0.5, 0.01);
+    onSlope(half - 0.17, 0.05, long - 0.02, HATCH_BOARDS, at + (e * (half - 0.14)) / 2, 0.5, 0);
+    for (const t of [0.2, 0.8]) onSlope(0.24, 0.015, 0.09, HATCH_IRON, at + e * (half - 0.2), t, 0.075);
+    onSlope(0.025, 0.025, 0.3, HATCH_IRON, at + e * 0.09, 0.66, 0.12);
+    for (const t of [0.592, 0.728]) onSlope(0.025, 0.07, 0.025, HATCH_IRON, at + e * 0.09, t, 0.06);
   }
-  build.box(2 * half, low + 1.3, 0.08, foundationStone, at, -1.3, wall + deep);
+  build.box(2 * half, low + 1.3, 0.05, HATCH_BOARDS, at, -1.3, wall + deep);
   build.obstruct(at, wall + deep / 2, half + 0.2, deep / 2 + 0.2);
 }
 
@@ -152,7 +131,7 @@ function addFarmHouse() {
   build.window('g', -1.2, 4, 5.2, 0.95, -X);
   build.window('g', 2.1, 1.3, 2.5, 1.2, -X);
   addStairWing(build, Z);
-  addCellarHatch(build, 1.95, Z);
+  addCellarHatch(build, 3, Z);
   build.obstruct(0, 0, X + 0.35, Z + 0.35);
   build.finish();
 }
@@ -178,33 +157,11 @@ function addFarmStorehouse() {
 }
 
 /**
- * The old summer house farther back: one low storey with small windows.
- */
-function addSummerHouse() {
-  const build = farmBuilder(FARM.summerHouse);
-  const [X, Z, eaves, ridge] = [4.2, 3.3, 2.7, 4.9];
-  build.box(2 * X + 0.06, 1.7, 2 * Z + 0.06, foundationStone, 0, -1.4, 0);
-  wallBox(build, WHITE_BOARDS, -X, X, -Z, Z, eaves);
-  gables(build, WHITE_BOARDS, -X, X, Z, eaves, ridge);
-  build.gableRoof(PALE_ROOF, -X, X, 0, Z, eaves, ridge, 0.4, 0.35);
-  for (const e of [-1, 1]) build.bargeboards(whitePaint, e * (X + 0.35), 0, Z, eaves, ridge, 0.4);
-  chimney(build, 0.8, 0, ridge - 0.5, 1.1);
-  for (const a of [-2.7, 2.6])
-    for (const e of [-1, 1]) build.window('l', a, 1.05, 2.15, 1.1, e * Z, { crossBars: 2 });
-  for (const e of [-1, 1]) build.window('g', 0, 1.05, 2.15, 1.1, e * X, { crossBars: 2 });
-  build.box(1.1, 2.1, 0.05, whitePaint, 0, 0.3, Z + 0.02);
-  build.box(0.9, 1.95, 0.07, WEATHERED_WOOD, 0, 0.3, Z + 0.04);
-  build.box(1.4, 0.4, 0.7, foundationStone, 0, -0.1, Z + 0.4);
-  build.obstruct(0, 0, X + 0.35, Z + 0.35);
-  build.finish();
-}
-
-/**
  * Builds the farm.
  */
 export function buildSandeveienFarm() {
   addFarmHouse();
   buildSandeveienBarn();
   addFarmStorehouse();
-  addSummerHouse();
+  buildSummerHouse();
 }

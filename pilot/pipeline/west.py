@@ -163,7 +163,7 @@ def add_west(scene, mosaic, colours, woods, water):
     planted = _plant_groves(config, mosaic, scene["westTrees"], rng)
     scene["westTrees"] += planted["trees"]
     scene["westTrees"] += config["plantedTrees"]
-    scene["bushes"] += planted["bushes"]
+    scene["bushes"] += planted["bushes"] + config["plantedBushes"]
     scene["ponds"] = config["ponds"]
     scene["farHouses"] += config["houses"]
     for name in ("distantTrees", "wideTrees"):

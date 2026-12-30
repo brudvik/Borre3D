@@ -117,3 +117,24 @@ export function addFarmDoor(build, side, at, wall, [wide, high], leaf, frame = w
 export function addWindowRow(build, side, places, [low, high, wide], wall, look) {
   for (const at of places) build.window(side, at, low, high, wide, wall, look);
 }
+
+/**
+ * A roof that slopes to all four sides.
+ *
+ * @param {Object} build - builder from createBuilder
+ * @param {THREE.Material} mat - tiles
+ * @param {number[]} half - half the length and half the width of the walls
+ * @param {number[]} heights - eaves and ridge
+ * @param {number} over - how far the roof reaches outside the walls
+ */
+export function addHipRoof(build, mat, [X, Z], [eaves, ridge], over) {
+  const low = eaves - (over * (ridge - eaves)) / Z;
+  const [a, b, top] = [X + over, Z + over, X - Z];
+  for (const e of [-1, 1]) {
+    build.face(mat, [-a, low, e * b], [a, low, e * b], [top, ridge, 0], [-top, ridge, 0]);
+    build.face(mat, [e * a, low, -b], [e * a, low, b], [e * top, ridge, 0]);
+    build.box(2 * a, 0.18, 0.05, whitePaint, 0, low - 0.14, e * b);
+    build.box(0.05, 0.18, 2 * b, whitePaint, e * a, low - 0.14, 0);
+  }
+  build.box(2 * a, 0.04, 2 * b, whitePaint, 0, low - 0.16, 0);
+}
