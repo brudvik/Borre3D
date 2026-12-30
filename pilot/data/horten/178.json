@@ -1,0 +1,274 @@
+{
+  "id": "HORTEN-178",
+  "title": "Horten Standard, Ford-forhandler i Storgata 42",
+  "facts": [
+    "Bilforretning og verksted i tre bygg på rad: hall mot Falsens gate, et eldre hus med teglrødt valmtak og et flatt verksted med takvindu",
+    "Horten Standard A/S kjøpte huset i desember 1959 og bygde om og ut fra 1960 til 1962. Firmaet skrøt av byens største utstillingsvindu",
+    "I juli 1960 hadde hallen bølgeblikktak, og foran sto taket til en gammel bensinstasjon. På flyfotoet fra 1964 er taket mørkt og bensintaket borte",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/4e35b7983ae90990184e43cf294bf42a)",
+    "Gjengangeren 1. oktober 1960, 20. februar 1961, 3. mars 1962, 18. april 1964 og 19. juni 1964 (nb.no)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Hvordan byggene så ut etter ombyggingen i 1960–62. De er tegnet slik de var i juli 1960, med større utstillingsvinduer og nytt tak",
+    "Fasaden mot Storgata synes ikke på bildene",
+    "Skiltene er tegnet etter navnet i annonsene. Ingen bilder viser hvordan de så ut"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1558,
+        3386.6,
+        -0.3,
+        14.8,
+        11,
+        4.9,
+        7.2
+      ],
+      "shape": "gable",
+      "wall": "#e2ddd0",
+      "roof": "#5c5a5b",
+      "street": "g-1",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [],
+        "wallKind": 5,
+        "fronts": {
+          "g-1": {
+            "floors": [],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 3.4,
+              "wood": "#d8d3c6",
+              "openings": [
+                [
+                  "W",
+                  0.5,
+                  10.5
+                ]
+              ]
+            },
+            "signs": [
+              [
+                "HORTEN STANDARD A/S",
+                2,
+                9,
+                3.6,
+                0.6,
+                "#27467d",
+                "#eee9dc"
+              ]
+            ]
+          },
+          "l-1": {
+            "floors": [
+              [
+                1.2,
+                1.6,
+                1.4,
+                [
+                  2,
+                  4.8,
+                  7.4
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 3.4,
+              "wood": "#d8d3c6",
+              "openings": [
+                [
+                  "W",
+                  9.2,
+                  14.3
+                ]
+              ]
+            },
+            "signs": [
+              [
+                "Ford",
+                10.4,
+                13,
+                3.55,
+                0.7,
+                null,
+                "#27467d",
+                "script"
+              ]
+            ]
+          },
+          "l1": {
+            "floors": [
+              [
+                1,
+                1.5,
+                1.9,
+                [
+                  2,
+                  5,
+                  8,
+                  11
+                ]
+              ]
+            ],
+            "frame": "#3b3b3d"
+          },
+          "g1": {}
+        }
+      }
+    },
+    {
+      "box": [
+        1553.2,
+        3373.4,
+        1.22,
+        10,
+        9.4,
+        3.6,
+        6.6
+      ],
+      "shape": "hip",
+      "wall": "#c9c3b5",
+      "roof": "#774e42",
+      "street": "l-1",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            -3.6,
+            2,
+            "white"
+          ]
+        ],
+        "wallKind": 5,
+        "fronts": {
+          "l-1": {
+            "floors": [],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.9,
+              "wood": "#b9b3a5",
+              "openings": [
+                [
+                  "P",
+                  1.2,
+                  4.4
+                ],
+                [
+                  "w",
+                  5.4,
+                  6.6
+                ],
+                [
+                  "w",
+                  7.6,
+                  8.8
+                ]
+              ]
+            }
+          },
+          "l1": {
+            "floors": [
+              [
+                1,
+                1.3,
+                1.1,
+                [
+                  3.4,
+                  6.4
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    },
+    {
+      "box": [
+        1549.6,
+        3363.6,
+        -0.36,
+        12.4,
+        9.8,
+        5,
+        5
+      ],
+      "shape": "flat",
+      "wall": "#d9d3c5",
+      "roof": "#6b6763",
+      "street": "g-1",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            -2,
+            4.4,
+            "white"
+          ]
+        ],
+        "wallKind": 5,
+        "flat": {
+          "edge": "#cfc9bb",
+          "high": 0.35,
+          "over": 0.05,
+          "hats": [
+            [
+              0,
+              0,
+              4.6,
+              2.4,
+              0.7,
+              "#aab4b4"
+            ]
+          ]
+        },
+        "fronts": {
+          "g-1": {
+            "floors": [],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 3.4,
+              "wood": "#c9c3b5",
+              "openings": [
+                [
+                  "P",
+                  0.8,
+                  4.2
+                ],
+                [
+                  "W",
+                  5,
+                  9
+                ]
+              ]
+            }
+          },
+          "g1": {
+            "floors": [
+              [
+                2.9,
+                2.2,
+                1.6,
+                [
+                  2.7,
+                  6.9
+                ]
+              ]
+            ],
+            "frame": "#4a4a4a"
+          },
+          "l1": {},
+          "l-1": {}
+        }
+      }
+    }
+  ]
+}
