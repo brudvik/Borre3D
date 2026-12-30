@@ -1,0 +1,98 @@
+{
+  "id": "HORTEN-306",
+  "title": "Idrettsveien 2, det lange hvite hjørnehuset",
+  "facts": [
+    "Lavt, hvitt trehus med oransje tegltak og fire små vinduer på rad mot Borreveien, innenfor et hvitt gjerde rundt hjørnet",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/fd4b889fda10321978fbc5a8327ad2de)",
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/74d6ea93acbf830651b51fac01c2f503)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hvem som bodde i huset", "Når huset ble bygd", "Sidene som ikke synes på bildene, er antatt"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [724.7, 2232.5, 0.94, 12.2, 8, 3.2, 6.6],
+      "shape": "gable",
+      "wall": "#e4e2d8",
+      "roof": "#8a5a48",
+      "street": "l1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [[-1, -0.2, "brick"]],
+        "fronts": {
+          "l-1": {
+            "floors": [[1.0, 1.1, 1.4, [1.9, 7.5, 10.3]]],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.6,
+              "wood": "#6b4a38",
+              "openings": [["D", 5.5, 6.5]]
+            }
+          },
+          "l1": {
+            "floors": [[0.9, 1, 1.4, [1.8, 4.6, 7.4, 10.2]]],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [1.0, 1.1, 1.4, [2.4, 5.6]],
+              [3.9, 1.2, 1.05, [4.0]]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [1.0, 1.1, 1.4, [2.4, 5.6]],
+              [3.9, 1.2, 1.05, [4.0]]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    },
+    {
+      "box": [709.6, 2234.4, -0.6, 8, 4.6, 2.6, 4.6],
+      "shape": "gable",
+      "wall": "#6e3338",
+      "roof": "#764f46",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [],
+        "fronts": {
+          "l-1": {},
+          "l1": {},
+          "g1": {
+            "floors": [],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.2,
+              "wood": "#5a4a3c",
+              "openings": [["D", 1.8, 2.7]]
+            }
+          },
+          "g-1": {}
+        }
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [731.0, 2237.4],
+          [733.4, 2235.6],
+          [723.0, 2223.0],
+          [719.0, 2221.0]
+        ],
+        "boards",
+        1
+      ]
+    ],
+    "trees": [["appleInBloom", 713, 2242.4, 5]]
+  }
+}
