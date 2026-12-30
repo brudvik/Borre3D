@@ -96,7 +96,7 @@ function raiseRoundDormer(house, key, [at, wide, low, high], frame) {
  *   `awnings`, `signs`, `balconies`, `bands` with heights of string courses, `cornice`, `quoins`, `pilasters` with
  *   places, `crown`, `roundDormers`, and `frame`, the colour of the frames. `base` is another surface at the foot of
  *   the wall: how high, colour and kind. `canopies` are `[from, to, low, out, colour]`, and `roofSigns` are letters
- *   on the roof, as in letters.js
+ *   on the roof, as in letters.js. `panels` are coloured plates `[from, to, low, high, colour]`
  */
 export function addStreetFront(house, key, front) {
   const board = drawingBoard(house, key);
@@ -114,6 +114,7 @@ export function addStreetFront(house, key, front) {
     const [high, colour, kind = 5] = front.base;
     box(start, end, 0, high, 0.05, paint(colour, { kind }), 0.01);
   }
+  for (const [a, b, low, high, colour] of front.panels ?? []) box(a, b, low, high, 0.09, paint(colour), 0.05);
   if (front.shop) drawShop(board, front.shop);
   for (const [a, b, low, out, colour] of front.canopies ?? [])
     box(a, b, low, low + 0.22, out, paint(colour), out / 2);

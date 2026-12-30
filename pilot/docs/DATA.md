@@ -78,6 +78,7 @@ A front has shop windows, doors and awnings, and these keys, all counted from th
   wall, in the font `script`, `plain` or `serif`
 - `roofSigns`: `[text, from, to, metres above the wall, height, colour, font, metres in from the wall]`, on a frame
 - `base`: `[height, colour, kind]`, for a ground floor of another material
+- `panels`: `[from, to, low, high, colour]`, coloured plates between the windows of a modern front
 - `shop.openings`: `[kind, from, to, sill, goods]`, where the last two may be left out, and the kind is `W` shop window, `D` door, `G` gateway, `P` a pair of large
   doors or `w` ordinary window
 - `canopies`: `[from, to, low, out, colour]`

@@ -1,5 +1,6 @@
 /**
- * @file More kinds of goods for the shop windows: meat, hardware, shoes, cakes, yarn, furniture and electrical goods.
+ * @file More kinds of goods for the shop windows: meat, hardware, shoes, cakes, yarn, furniture and electrical goods,
+ * and the window of an office.
  * What lay in each window is assumed from what the shop sold.
  */
 
@@ -141,5 +142,26 @@ export const SHOP_GOODS = {
         c.fillRect(x + 9, floor - 52, 42, 34);
         drawOval(c, '#e6d9b0', [x + 67, floor - 34, 7]);
       }
+  },
+  // an office: thin curtains, a counter with a lamp, and a plant in a pot
+  office(c) {
+    c.fillStyle = 'rgba(226,220,200,.5)';
+    for (let x = 0; x < ACROSS; x += 26) if (x < 150 || x > 350) c.fillRect(x, 0, 19, 306);
+    c.fillStyle = '#7d5f3f';
+    c.fillRect(0, 236, ACROSS, 70);
+    c.fillStyle = '#cdb98c';
+    c.fillRect(0, 226, ACROSS, 12);
+    c.fillStyle = '#2f3a36';
+    c.fillRect(222, 168, 6, 58);
+    drawOval(c, '#e3d6a2', [225, 166, 30, 14]);
+    for (const [x, y] of [
+      [300, 176],
+      [318, 162],
+      [336, 180],
+      [316, 190],
+    ])
+      drawOval(c, '#4c6b3c', [x, y, 16, 24]);
+    c.fillStyle = '#9a5236';
+    c.fillRect(300, 200, 34, 26);
   },
 };

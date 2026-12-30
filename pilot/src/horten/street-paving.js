@@ -85,6 +85,40 @@ function pavementWidth(edge, out, usual) {
 }
 
 /**
+ * One slab of the pavement with its kerb. A slab that reaches into another street is halved, down to a few feet, so
+ * that the pavements meet at the corners.
+ *
+ * @param {Object} edge - `street`, `side` (1 to the left, -1 to the right) and `usual`, the width without a house
+ * @param {number[]} kerb - the middle of the slab along the kerb
+ * @param {number} long - length in metres
+ * @param {number} angle - direction of the street in radians
+ * @param {Object} slab - material of the slab
+ */
+function laySlab(edge, kerb, long, angle, slab) {
+  const { street, side, usual } = edge;
+  const [cos, sin] = [Math.cos(angle), Math.sin(angle)];
+  const out = [-side * sin, side * cos];
+  const wide = pavementWidth(kerb, out, usual);
+  const [x, y] = [kerb[0] + (out[0] * wide) / 2, kerb[1] + (out[1] * wide) / 2];
+  const ends = [-0.5, 0.5].map((e) => [x + e * cos * long, y + e * sin * long]);
+  const corners = ends.flatMap(([a, b]) =>
+    [0.4, wide / 2].map((r) => [a + out[0] * (r - 0.3), b + out[1] * (r - 0.3)]),
+  );
+  if ([[x, y], ...corners].some(([a, b]) => isCarriageway(a, b, street))) {
+    if (long < 0.7) return;
+    for (const e of [-0.25, 0.25])
+      laySlab(edge, [kerb[0] + e * cos * long, kerb[1] + e * sin * long], long / 2, angle, slab);
+    return;
+  }
+  const heights = ends.map(([a, b]) => groundHeight(a, b) + KERB);
+  const build = createBuilder(x, y, (heights[0] + heights[1]) / 2, angle, sharedTile(x, y));
+  const tilt = Math.atan2(heights[1] - heights[0], long);
+  build.box(long + 0.04, 0.6, wide - 0.16, slab, 0, -0.6, side * -0.08, 0, 0, tilt);
+  build.box(long + 0.04, 0.62, 0.17, KERB_STONE, 0, -0.61, side * (wide / 2 - 0.085), 0, 0, tilt);
+  addFloor({ at: [x, y], angle, half: [long / 2 + 0.05, wide / 2], heights, along: 'x' });
+}
+
+/**
  * The pavements of one street.
  *
  * @param {Array} street - from SCENE.hortenStreets
@@ -98,35 +132,8 @@ function layPavements(street) {
     let count = 0;
     walkAlong(
       besideLine(line, (side * width) / 2),
-      (kerbX, kerbY, long, angle) => {
-        count++;
-        const [cos, sin] = [Math.cos(angle), Math.sin(angle)];
-        const out = [-side * sin, side * cos];
-        const wide = pavementWidth([kerbX, kerbY], out, usual);
-        const [x, y] = [kerbX + (out[0] * wide) / 2, kerbY + (out[1] * wide) / 2];
-        const ends = [-0.5, 0.5].map((e) => [x + e * cos * long, y + e * sin * long]);
-        const corners = ends.flatMap(([a, b]) =>
-          [0.4, wide / 2].map((r) => [a + out[0] * (r - 0.3), b + out[1] * (r - 0.3)]),
-        );
-        if ([[x, y], ...corners].some(([a, b]) => isCarriageway(a, b, street))) return;
-        const heights = ends.map(([a, b]) => groundHeight(a, b) + KERB);
-        const build = createBuilder(x, y, (heights[0] + heights[1]) / 2, angle, sharedTile(x, y));
-        const tilt = Math.atan2(heights[1] - heights[0], long);
-        build.box(
-          long + 0.04,
-          0.6,
-          wide - 0.16,
-          PAVEMENT_SLABS[count % 2],
-          0,
-          -0.6,
-          side * -0.08,
-          0,
-          0,
-          tilt,
-        );
-        build.box(long + 0.04, 0.62, 0.17, KERB_STONE, 0, -0.61, side * (wide / 2 - 0.085), 0, 0, tilt);
-        addFloor({ at: [x, y], angle, half: [long / 2 + 0.05, wide / 2], heights, along: 'x' });
-      },
+      (x, y, long, angle) =>
+        laySlab({ street, side, usual }, [x, y], long, angle, PAVEMENT_SLABS[++count % 2]),
       2.4,
     );
   }
