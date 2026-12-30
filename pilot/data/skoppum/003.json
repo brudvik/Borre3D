@@ -1,0 +1,111 @@
+{
+  "id": "SKOPPUM-003",
+  "title": "Skoppum Landhandleri",
+  "facts": [
+    "Landhandelen lengst sør på Skoppum, fem hundre meter fra stasjonen",
+    "Kjøpmannen drev den fra 1940-årene. Butikken hadde dør og vinduer under et ark mot veien, og en støpt kant mot svingen",
+    "Gjengangeren har annonser for handelen i 1957 og skriver om et innbrudd i juli 1962"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Skråfoto fra Widerøe, 17. september 1956 (104657, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 17. september 1956 (104656, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 1956 (BK-4527, Nasjonalbiblioteket, falt i det fri)",
+    "Bygdeboka «Skoppum fram til 1970» (lest, ikke gjengitt)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene mot vest", "Ordlyden på skiltet, og hva uthusene ble brukt til"],
+  "basis": "photo",
+  "colours": "Lyse vegger med tegltak",
+  "address": "Tokerødveien 11",
+  "property": "46/6",
+  "buildings": [
+    {
+      "box": [-2685.0, 553.4, 1.571, 13.2, 10.2, 3.7, 7.4],
+      "shape": "gable",
+      "wall": "#dcd6c4",
+      "roof": "#7a4a3c",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.4,
+        "chimneys": [[0.6, 0.2, "brick"], [4.2, -0.4, "brick"]],
+        "wings": [
+          {
+            "from": -1.4,
+            "to": 3,
+            "out": 0.5,
+            "eave": 4.3,
+            "ridge": 7.1,
+            "features": [["F", 0.5, 4, 1.3, 1.1], ["D", 0.28, 0.2], ["G", 0.72, 0.8, 1.9, 1.6]]
+          },
+          {
+            "back": true,
+            "from": -2.4,
+            "to": 2.4,
+            "out": 1.5,
+            "eave": 3.7,
+            "ridge": 7.1,
+            "features": [["T", 0.3, 1], ["T", 0.7, 1]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["G", 0.12, 0.8, 2.4, 1.6], ["D", 0.3, 0.2], ["G", 0.84, 1.1, 2.3, 1.2]],
+        "g1": [["T", 0.5, 4.6, 1, 1.2], ["T", 0.3, 1.1, 1, 1.4], ["T", 0.72, 1.1, 1, 1.4]],
+        "g-1": [["T", 0.5, 4.6, 1, 1.2], ["T", 0.3, 1], ["T", 0.7, 1]],
+        "l-1": [["T", 0.12, 1], ["T", 0.88, 1]]
+      }
+    },
+    {
+      "box": [-2694.6, 544.3, 1.571, 7, 8, 3.2, 6],
+      "shape": "gable",
+      "wall": "#dcd6c4",
+      "roof": "#8f8c86",
+      "isOutbuilding": true,
+      "walls": {
+        "l1": [["L", 0.35, 0.1, 2.4, 2.3], ["k", 0.8, 1.4]],
+        "g1": [["X", 0.5, 3.4, 1, 1.2, "#e9e6db"]],
+        "g-1": [],
+        "l-1": []
+      }
+    },
+    {
+      "box": [-2683.4, 537.3, 1.658, 5.6, 6.4, 2.7, 4.6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#7a4a3c",
+      "isOutbuilding": true,
+      "walls": {
+        "g1": [["D", 0.7, 0.1], ["k", 0.3, 1.3]],
+        "l1": [],
+        "l-1": [],
+        "g-1": [["L", 0.5, 0.1, 2.4, 2.1]]
+      }
+    },
+    {
+      "box": [-2691.0, 535, 1.571, 4, 3, 2, 2.8],
+      "shape": "gable",
+      "wall": "#8b867c",
+      "roof": "#aca9a1",
+      "isOutbuilding": true
+    }
+  ],
+  "garden": {
+    "flagpoles": [[-2695.4, 518.6, 10]],
+    "fences": [
+      [[[-2680.2, 534.4], [-2673.6, 534.9], [-2673.2, 538.6]], "masonry", 1.1],
+      [[[-2687.9, 523], [-2681.4, 520], [-2675.9, 526]], "stone", 0.8]
+    ],
+    "cars": [[-2677.8, 543, "van", "#5b6b62", 95], [-2676.9, 556.5, "car", "#2d3034", 88]],
+    "trees": [
+      ["fruit", -2723.4, 540, 5],
+      ["fruit", -2713.4, 533, 4],
+      ["fruit", -2722.4, 533, 4],
+      ["fruit", -2713.4, 543, 4],
+      ["broadleaf", -2689.4, 520.5, 7],
+      ["broadleaf", -2683.4, 527, 6],
+      ["fruit", -2705.4, 541, 4]
+    ]
+  },
+  "replaces": [[-2682.3, 552.4]]
+}
