@@ -2,22 +2,25 @@
   "id": "BORRE-303",
   "title": "Lav murbygning ved kommunens kontorbygning",
   "facts": [
-    "Lav, lys murbygning med flatt tak i skråningen bak huset. Eføy vokste på veggen i 1960",
-    "Høyden er anslått av bildene"
+    "Lav, lys murbygning med flatt tak inntil østgavlen på kommunens kontorbygning. Taket lå rett under vinduet i gavlen, og eføy vokste på veggen",
+    "Mot grusplassen sto en mørk, rødbrun vegg som var høyere enn taket",
+    "Plass og høyde er målt i de to fargebildene fra 1960"
   ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
     "Widerøes fargebilder nr. 2594 og 2595 fra 19. juli 1960"
   ],
-  "missing": ["Når den ble bygd", "Hva den ble brukt til"],
+  "missing": ["Når den ble bygd", "Hva den ble brukt til", "Hvor døra var. Den synes ikke på bildene"],
   "basis": "photo",
   "buildings": [
     {
-      "box": [-79.2, 23.6, -0.47, 6.6, 5, 1.6, 1.6],
+      "box": [-81.33, 27.9, -0.4, 3.87, 9.2, 1.5, 1.5],
       "shape": "flat",
       "wall": "#cfcfc4",
       "roof": "#a8a69c",
-      "isOutbuilding": true
+      "isOutbuilding": true,
+      "base": 31.3,
+      "drawn": true
     }
   ]
 }
