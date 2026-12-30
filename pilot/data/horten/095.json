@@ -1,25 +1,24 @@
 {
   "id": "HORTEN-095",
-  "title": "Pølsefabrikken i Anders Jørgensens gate",
+  "title": "Langt bygg med oransje tak i Anders Jørgensens gate",
   "facts": [
     "Langt, lavt murbygg med oransje tegltak helt ut mot gata. Her lå trolig pølsefabrikken og slakteriet til Brandstrup-Christensen, som Arnt Gjerpe overtok i 1960",
-    "På flyfotoet fra 18. mai 1964 er bygget borte og tomta tom",
     "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra 1964"
   ],
   "sources": [
     "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/3272da8e357bcd063e8f620888ce6cb5)",
     "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/b30c7a639ecdba05dec11f166ecc4e1f)",
-    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Skråfoto fra Widerøe, 30. september 1964 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/2f962bf159eb44142364b377c2c9c633)",
     "Hortenleksikon: Arnt Gjerpe (Jan Ingar Hansen, CC BY-SA 4.0)"
   ],
   "missing": [
     "Om fabrikken lå akkurat i dette bygget. Kilden sier bare at den lå i krysset med Vognmannsgata",
-    "Når bygget ble revet. Det sto i juli 1960 og var borte i mai 1964"
+    "Flyfotoet fra 18. mai 1964 er vanskelig å tyde akkurat her. At bygget sto da, er sluttet av at det synes tydelig på fotoene fra juli 1960 og september 1964"
   ],
   "basis": "drawn",
   "buildings": [
     {
-      "box": [1661.2, 3622.6, -0.35, 23, 8, 3.6, 6.6],
+      "box": [1663.2, 3623.4, -0.32, 21, 8, 3.6, 6.6],
       "shape": "gable",
       "wall": "#d8c99c",
       "roof": "#b0603c",
@@ -31,7 +30,7 @@
         "chimneys": [],
         "fronts": {
           "l-1": {
-            "floors": [[1.6, 0.9, 0.9, [6, 10.5, 13, 14.2, 16.6, 17.8]]],
+            "floors": [[1.7, 0.7, 1.2, [2.4, 6.6, 9.8, 12.4, 14.2]]],
             "frame": "#efebe0"
           },
           "g1": {
@@ -39,7 +38,7 @@
             "frame": "#efebe0"
           },
           "g-1": {
-            "floors": [[1.0, 1.1, 0.9, [4]]],
+            "floors": [],
             "frame": "#efebe0"
           },
           "l1": {
@@ -54,6 +53,5 @@
         }
       }
     }
-  ],
-  "to": "1964-05-18"
+  ]
 }
