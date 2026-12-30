@@ -34,6 +34,8 @@ export default async function ({ pilot, wait, check }) {
     'fotballbanen',
     'torget',
     'storgata',
+    'semb',
+    'sembparken',
   ]) {
     document.querySelector(`[data-place=${place}]`).click();
     await measure(place);

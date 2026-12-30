@@ -168,11 +168,15 @@ const WALKS = [
 /**
  * Runs the scenario.
  *
- * @param {Object} context - `pilot`, `wait` and `check`
+ * @param {Object} context - `pilot`, `wait` and `check`, and which `share` of the walks this browser does
  */
-export default async function ({ pilot, wait, check }) {
+export default async function ({ pilot, wait, check, share, shares }) {
   const { state, keys } = pilot;
+  let walk = -1;
   for (const [id, name, start, places, level] of WALKS) {
+    // a walk that goes on from the last one is done by the same browser
+    if (start) walk++;
+    if (walk % shares != share) continue;
     const { place, foot, floor } = HOUSES[id];
     const [x, y, angle] = place;
     const [cos, sin] = [Math.cos(angle), Math.sin(angle)];
