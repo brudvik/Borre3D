@@ -1,0 +1,24 @@
+{
+  "id": "SKOPPUM-052",
+  "title": "Lyst hus i Adalsveien",
+  "facts": ["Lyst hus med lyst tak og en kant av mur mot øst"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "address": "Adalsveien 4",
+  "property": "46/70",
+  "buildings": [
+    {
+      "box": [-2599.7, 406.4, -0.471, 10.6, 9.4, 3.7, 6.6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#aca9a1",
+      "parts": { "plinth": 0.6, "chimneys": [[0, 0, "brick"]] }
+    }
+  ],
+  "garden": { "trees": [["fruit", -2589.4, 394, 3.5], ["fruit", -2586.4, 392, 3.5]] },
+  "replaces": [[-2599.3, 406]]
+}
