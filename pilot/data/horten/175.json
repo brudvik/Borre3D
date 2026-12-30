@@ -1,0 +1,302 @@
+{
+  "id": "HORTEN-175",
+  "title": "Storgata 40, Trikotasjemagasinet",
+  "facts": [
+    "Murgård i tre etasjer med rødt tegltak, rødmalte vinduer og balkonger mot gården",
+    "Trikotasjemagasinet hadde butikk her. Det var kontorer og tannlege i etasjene over",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/4e35b7983ae90990184e43cf294bf42a)",
+    "Gjengangeren 17. januar 1964 og 5. august 1964 (nb.no)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Når huset ble bygd",
+    "Fasaden mot Storgata er antatt",
+    "Skiltene er tegnet etter navnet i annonsene. Ingen bilder viser hvordan de så ut"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1562.3,
+        3428.8,
+        1.23,
+        14.6,
+        10.6,
+        10,
+        14.2
+      ],
+      "shape": "gable",
+      "wall": "#dfcf9f",
+      "roof": "#845244",
+      "street": "l-1",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            -3,
+            -2,
+            "brick"
+          ],
+          [
+            4,
+            0,
+            "brick"
+          ],
+          [
+            6.4,
+            -2,
+            "brick"
+          ]
+        ],
+        "wallKind": 5,
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                4.1,
+                1.6,
+                1.2,
+                [
+                  1.8,
+                  4.6,
+                  7.3,
+                  10,
+                  12.8
+                ]
+              ],
+              [
+                7.2,
+                1.6,
+                1.2,
+                [
+                  1.8,
+                  4.6,
+                  7.3,
+                  10,
+                  12.8
+                ]
+              ]
+            ],
+            "frame": "#8a3a34",
+            "shop": {
+              "high": 3.1,
+              "wood": "#cfc09a",
+              "openings": [
+                [
+                  "W",
+                  0.8,
+                  3.9
+                ],
+                [
+                  "D",
+                  4.4,
+                  5.4
+                ],
+                [
+                  "W",
+                  5.9,
+                  9
+                ],
+                [
+                  "D",
+                  9.6,
+                  10.6
+                ],
+                [
+                  "W",
+                  11.1,
+                  13.9
+                ]
+              ]
+            },
+            "signs": [
+              [
+                "TRIKOTASJEMAGASINET",
+                1.2,
+                9,
+                3.25,
+                0.5,
+                "#e7dfc8",
+                "#8a2f2c"
+              ]
+            ]
+          },
+          "l1": {
+            "floors": [
+              [
+                1.0,
+                1.5,
+                1.2,
+                [
+                  1.6,
+                  4.6
+                ]
+              ],
+              [
+                4.6,
+                1.5,
+                1.2,
+                [
+                  1.6,
+                  4.6
+                ]
+              ],
+              [
+                7.6,
+                1.5,
+                1.2,
+                [
+                  1.6,
+                  4.6
+                ]
+              ]
+            ],
+            "frame": "#8a3a34"
+          },
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    },
+    {
+      "box": [
+        1570,
+        3430.6,
+        -0.34,
+        9.4,
+        8.4,
+        10,
+        13.6
+      ],
+      "shape": "gable",
+      "wall": "#e6e1d4",
+      "roof": "#845244",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [],
+        "wallKind": 5,
+        "fronts": {
+          "g1": {
+            "floors": [
+              [
+                1.5,
+                1.6,
+                1.4,
+                [
+                  1.6,
+                  5.6
+                ]
+              ],
+              [
+                4.6,
+                2,
+                0.8,
+                [
+                  1.6
+                ]
+              ],
+              [
+                4.7,
+                1.5,
+                1.7,
+                [
+                  5.6
+                ]
+              ],
+              [
+                7.6,
+                2,
+                0.8,
+                [
+                  1.6
+                ]
+              ],
+              [
+                7.8,
+                1.5,
+                1.7,
+                [
+                  5.6
+                ]
+              ],
+              [
+                11,
+                1.6,
+                0.9,
+                [
+                  4.2
+                ]
+              ]
+            ],
+            "frame": "#8a3a34"
+          },
+          "l1": {
+            "floors": [
+              [
+                1.0,
+                1.5,
+                1.3,
+                [
+                  2
+                ]
+              ],
+              [
+                4.6,
+                1.5,
+                1.05,
+                [
+                  2
+                ]
+              ],
+              [
+                7.6,
+                1.5,
+                1.05,
+                [
+                  2
+                ]
+              ]
+            ],
+            "frame": "#8a3a34"
+          },
+          "l-1": {
+            "floors": [
+              [
+                1.0,
+                1.5,
+                1.05,
+                [
+                  3,
+                  6
+                ]
+              ],
+              [
+                4.6,
+                1.5,
+                1.05,
+                [
+                  3,
+                  6
+                ]
+              ],
+              [
+                7.6,
+                1.5,
+                1.05,
+                [
+                  3,
+                  6
+                ]
+              ]
+            ],
+            "frame": "#8a3a34"
+          },
+          "g-1": {}
+        }
+      }
+    }
+  ]
+}
