@@ -1,0 +1,29 @@
+{
+  "id": "HORTEN-343",
+  "title": "Trebrua over kanalen",
+  "facts": [
+    "Gangbru av tre ved utløpet mot båthavna. Den er bratt, så båtene kan gå under",
+    "Den hviler på to bukker av tømmer og to pilarer av betong",
+    "På skiltet står det «Sakte fart»"
+  ],
+  "sources": [
+    "Foto av Mittet, nr. 2049 og 2059 (Nasjonalbiblioteket, falt i det fri): formen, rekkverket, bukkene, pilarene og skiltet",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no): plassen, lengden og bredden"
+  ],
+  "missing": [
+    "Når brua ble bygd, er ikke funnet",
+    "Bildene er ikke datert. Brua på flyfotoet fra 1964 har samme plass og lengde"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [2325.4, 3816, 0.44, 27.2, 2.2, 2, 3.4],
+      "shape": "flat",
+      "wall": "#9a8f7e",
+      "roof": "#9a8f7e",
+      "drawn": true,
+      "base": 0.35
+    }
+  ],
+  "garden": {}
+}

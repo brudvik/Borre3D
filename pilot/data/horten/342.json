@@ -1,0 +1,39 @@
+{
+  "id": "HORTEN-342",
+  "title": "Broen over kanalen",
+  "facts": [
+    "Den faste broen mellom Lystlunden og Karljohansvern",
+    "Murene er av granitt, og båtene går under den flate buen i midten",
+    "På østsiden er det en brygge med trapp ned til vannet",
+    "Skuret ved broen står i flyfotoet fra 18. mai 1964"
+  ],
+  "sources": [
+    "Foto av Mittet, nr. 2057 og 2068 (Nasjonalbiblioteket, falt i det fri): murene, buen, rekkverket, bryggen og stokken i vannet",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no): plassen, lengden og bredden",
+    "Høyder fra laserskanning (© Kartverket)"
+  ],
+  "missing": [
+    "Når broen ble bygd, er ikke funnet",
+    "Høyden på veien over broen, 3 meter over vannet, er regnet ut fra bildene",
+    "Hva skuret ble brukt til, og veggene mot nord og øst"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [2105.6, 4268.2, 0.487, 6.4, 4.6, 2.5, 2.9],
+      "shape": "gable",
+      "wall": "#5b4636",
+      "roof": "#4a4b4c",
+      "base": 3.5,
+      "isOutbuilding": true,
+      "walls": {
+        "trim": "#8a7a66",
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [["L", 0.5, 0.05, 3.4, 2.1, "#3f342b"]]
+      }
+    }
+  ],
+  "garden": {}
+}

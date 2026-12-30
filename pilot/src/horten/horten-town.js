@@ -5,6 +5,8 @@ import { sharedTile } from '../houses/house-types.js';
 import { standCars } from '../outdoors/cars.js';
 import { buildBilhuset } from './bilhuset.js';
 import { fillFactoryYard } from './cable-drums.js';
+import { layCanalBanks } from './canal-banks.js';
+import { buildCanalBridge } from './canal-bridge.js';
 import { buildCemeteryChapel } from './cemetery-chapel.js';
 import { placeCemeteryStones } from './cemetery.js';
 import { buildCinema } from './cinema.js';
@@ -22,6 +24,7 @@ import { buildStorgataNineteen } from './storgata-nineteen.js';
 import { paveStreets } from './street-paving.js';
 import { buildTennisCourts } from './tennis-courts.js';
 import { buildUndergroundToilets } from './underground-toilets.js';
+import { buildWoodenBridge } from './wooden-bridge.js';
 
 /**
  * Cars on Torget, each in a place where one stood in the aerial photo of 18 May 1964, and light or dark as it is there.
@@ -99,5 +102,8 @@ export function buildHortenTown() {
   buildPond();
   buildCemeteryChapel();
   placeCemeteryStones();
+  buildCanalBridge();
+  buildWoodenBridge();
+  layCanalBanks();
   standCars(TORGET_CARS, sharedTile(1700, 3740));
 }
