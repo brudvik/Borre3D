@@ -1,0 +1,108 @@
+{
+  "id": "BORRE-132",
+  "title": "Bolighus",
+  "facts": [
+    "Hvitt hus i to etasjer med glatt, grått tak og hvite vindskier. Pipa står midt på taket, litt mot nord",
+    "Gavlen mot øst har bare ett vindu, oppe. Gavlen mot vest har fire. Slik var det både i 1936, 1951 og 1960",
+    "Mot nord, bort fra veien, står et smalt tilbygg nesten i full høyde. Det er med på bildene fra 1936 og 1964",
+    "I 1936 hadde huset også en liten veranda mot veien, og et hvitt gjerde langs innkjørselen. Begge deler var borte i 1960",
+    "Grusen går fra Sandeveien opp langs vestsiden og rundt huset. Det sto lave, runde busker langs veggene mot sør og øst"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 7617 fra 1936 (Nasjonalbiblioteket)",
+    "Widerøes skråfoto nr. 32460 og 32465 fra 20. juni 1951 (Nasjonalbiblioteket)",
+    "Widerøes fargebilder nr. 2594 og 2595 fra 19. juli 1960 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes fargefoto nr. 185173 fra 14. juli 1968 (Nasjonalbiblioteket)"
+  ],
+  "missing": [
+    "Når huset ble bygd",
+    "Siden mot nord på nært hold. Døra, trappa og vinduene der er antatt",
+    "Hva som vokste i hagen. Plenen, åpen jord og buskene synes på bildene, men ikke hvilke sorter"
+  ],
+  "basis": "photo",
+  "address": "Sandeveien 23",
+  "property": "44/7",
+  "buildings": [
+    {
+      "box": [-313.1, 68.8, -0.037, 8, 7.4, 4.35, 7.65],
+      "shape": "gable",
+      "wall": "#ebe9df",
+      "roof": "grey",
+      "base": 30.85,
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[0.1, -0.55, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": -2.7,
+            "to": 0.4,
+            "out": 1.5,
+            "high": 4.2,
+            "low": 3.8,
+            "roof": "lean",
+            "features": [
+              ["D", 0.35, 0.1],
+              ["t", 0.5, 3, 0.7, 0.7]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.25, 1.35, 1.2, 1.25],
+          ["F", 0.755, 1.35, 1.2, 1.25]
+        ],
+        "g1": [["T", 0.52, 4.15, 0.85, 1.25]],
+        "g-1": [
+          ["F", 0.29, 4.15, 0.9, 1.25],
+          ["F", 0.66, 4.15, 0.9, 1.25],
+          ["F", 0.26, 1.25, 0.95, 1.3],
+          ["F", 0.72, 1.25, 0.95, 1.3],
+          ["K", 0.3, 0.05, 0.8, 0.4]
+        ],
+        "l-1": [["F", 0.82, 1.35, 1.1, 1.2]]
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [-326, 57.5],
+        [-299.3, 56],
+        [-299.3, 84],
+        [-326, 84]
+      ]
+    ],
+    "bushes": [
+      ["bush", -316.1, 64.1, 0.8],
+      ["bush", -315, 64.2, 0.7],
+      ["whiteBush", -313, 64.2, 0.8],
+      ["bush", -309.6, 64.2, 0.8],
+      ["bush", -308.3, 65.4, 0.85],
+      ["bush", -308, 66.9, 0.8],
+      ["bush", -306.6, 67.8, 1.4],
+      ["bush", -303.6, 70.6, 1.2],
+      ["whiteBush", -299.8, 60.8, 1.5],
+      ["blossom", -317.2, 78.8, 2]
+    ],
+    "trees": [
+      ["fruit", -303.4, 78.5, 3.6],
+      ["fruit", -300.6, 73.6, 3.4],
+      ["broadleaf", -341.8, 88.2, 10.5]
+    ],
+    "fences": [
+      [
+        [
+          [-301.4, 80],
+          [-301.6, 92],
+          [-301.8, 105]
+        ],
+        "wire",
+        1
+      ]
+    ]
+  }
+}

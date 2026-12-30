@@ -1,6 +1,6 @@
 # Sources for Sandeveien
 
-What the farm at Sandeveien 28 and Tonsåsen are built from.
+What the farm at Sandeveien 28, the house at Sandeveien 23 and Tonsåsen are built from.
 
 - The farm at Sandeveien 28: places and sizes, the ramp of the barn, the drive and the trees are from the photo of 18
   May 1964. The west sides are from Widerøe 7617 (1936, National Library). The side of the barn towards the yard
@@ -16,3 +16,9 @@ What the farm at Sandeveien 28 and Tonsåsen are built from.
   National Library). The house was shorter then, so its southern part seems to be from between 1956 and 1963. Places and
   sizes are measured in the photo of 18 May 1964 at 0.17 m per pixel. The owners are from the sender and the address
   book of 1962/63, p. 527. Colours are assumed.
+- Sandeveien 23 (BORRE-132) and its sheds (BORRE-125 and 129): the place, the sheds, the gravel and the garden are measured in
+  the photo of 18 May 1964. The walls to the east and south are from Widerøe 2594 and 2595 (19 July 1960, in colour), the
+  wall to the west and the narrow part to the north from 7617 (1936), and 32460 and 32465 (20 June 1951) show the same
+  house from both ends. 185173 (14 July 1968) has the gravel all the way round. The camera of 7617 and of 185173 was found
+  from the roofs. The door in the narrow part, its steps and what grew in the garden are assumed. BORRE-124 was the shed
+  BORRE-125 drawn a second time, from an error in the camera of 2595. The number is not used again.

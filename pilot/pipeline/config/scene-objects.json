@@ -564,11 +564,7 @@
       "kind": "flag"
     },
     {
-      "at": {
-        "photo": 1,
-        "base": 1500,
-        "pixels": [[202, 352]]
-      },
+      "at": [-289.6, 61.8],
       "height": 10,
       "kind": "flag"
     },

@@ -1,0 +1,36 @@
+{
+  "id": "BORRE-129",
+  "title": "Uthus",
+  "facts": [
+    "Uthus med lyst tak, ved grusveien mellom Sandeveien 23 og nabohuset i vest",
+    "Plass og størrelse er målt i flyfotoet fra 1964. Høyden er regnet ut av skyggen"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes skråfoto nr. 32460 fra 20. juni 1951 (Nasjonalbiblioteket)"
+  ],
+  "missing": ["Hvem det hørte til, og hva det ble brukt til", "Farge, dører og vinduer er antatt"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-328.8, 78.4, 1.536, 7.4, 4.4, 2.2, 3.7],
+      "shape": "gable",
+      "wall": "red",
+      "roof": "lightGrey",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.2,
+        "boarded": true
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.05, 2.2, 1.9],
+          ["F", 0.75, 1, 0.8, 0.7]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ]
+}
