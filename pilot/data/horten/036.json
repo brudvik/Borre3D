@@ -1,156 +1,70 @@
 {
   "id": "HORTEN-036",
-  "title": "Storgata 13",
+  "title": "Storgata 17, Chr. Nilsens jernvarer",
   "facts": [
+    "Storgata 17: jernvareforretningen til Chr. Nilsen, tvers over gata for Privatbanken",
+    "Fotograf Lind holdt også til i nr. 17, til 1967",
+    "Farger, vinduer, dører og markiser er tegnet etter Widerøes fargefoto fra 19. juli 1960",
     "Lys murgård i to og en halv etasje på hjørnet mot Torggata. I filmen fra 1958 ser vi de høye vinduene med rammer, de små loftsvinduene og rekken av markiser",
     "Plass og størrelse er målt i flyfotoet fra 1954"
   ],
   "sources": [
     "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
     "Filmen «Flåteparaden for HM Kongen, Horten 1958» (Forsvarets historiske filmarkiv, YouTube)",
-    "Huset slik det står i dag, sett fra gata"
+    "Huset slik det står i dag, sett fra gata",
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/16116e10d42741fc353fffca0258a9b9)",
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ad0b8715b313660445959426397b3173)",
+    "Endre Pedersen: «Det var da, det …», Borreminne 1989, s. 17–20",
+    "Hortenleksikon: Fotograf Lind (Jan Ingar Hansen, CC BY-SA 4.0)"
   ],
   "missing": [
-    "Hvem som eide huset i 1960, og hvilke butikker som var der"
+    "Skiltet med navnet er antatt. På fotoet er skiltene for små til å leses",
+    "Hvor i huset fotograf Lind holdt til"
   ],
   "basis": "drawn",
   "buildings": [
     {
-      "box": [
-        1690.2,
-        3800,
-        0.857,
-        14.4,
-        12,
-        8.6,
-        11.6
-      ],
+      "box": [1690.2, 3800, 0.857, 14.4, 12, 8.6, 11.6],
       "shape": "gable",
-      "wall": "#d6cfba",
-      "roof": "#55504d",
+      "wall": "#e8e6da",
+      "roof": "#989a93",
       "street": "l1",
       "parts": {
         "fronts": {
           "l1": {
-            "cornice": false,
-            "bands": [
-              3.55
-            ],
-            "frame": "#efebdf",
+            "bands": [3.55],
+            "frame": "#f0ede2",
             "floors": [
-              [
-                4.3,
-                2,
-                1.15,
-                5,
-                "hood"
-              ],
-              [
-                7.35,
-                0.75,
-                1,
-                5,
-                "plain"
-              ]
+              [4.25, 1.8, 1.05, [1.5, 4.4, 7.3, 10.3, 12.8]],
+              [7.2, 0.75, 1.1, [2.2, 7.2, 12]]
             ],
             "shop": {
-              "high": 3.1,
+              "high": 3.05,
+              "wood": "#2f2a2a",
+              "goods": "hardware",
               "openings": [
-                [
-                  "W",
-                  0.5,
-                  2.71
-                ],
-                [
-                  "D",
-                  3.16,
-                  4.31
-                ],
-                [
-                  "W",
-                  4.76,
-                  6.97
-                ],
-                [
-                  "W",
-                  7.42,
-                  9.64
-                ],
-                [
-                  "D",
-                  10.09,
-                  11.24
-                ],
-                [
-                  "W",
-                  11.69,
-                  13.9
-                ]
-              ],
-              "wood": "#403029",
-              "goods": "clothes"
-            },
-            "awnings": [
-              [
-                0.5,
-                6.6,
-                3.2,
-                "#ece7d8",
-                "#8f8a7c"
-              ],
-              [
-                7.6,
-                14,
-                3.2,
-                "#ece7d8",
-                "#8f8a7c"
+                ["W", 0.5, 3.6],
+                ["D", 4.1, 5.3],
+                ["W", 5.8, 9.2],
+                ["W", 9.6, 13.9]
               ]
-            ]
+            },
+            "signs": [["CHR. NILSEN · JERNVARER", 3.2, 11, 3.12, 0.4, "#e6e2d4", "#3a3430"]]
           },
           "g-1": {
-            "bands": [
-              3.55
-            ],
+            "bands": [3.55],
             "frame": "#efebdf",
             "floors": [
-              [
-                4.3,
-                2,
-                1.15,
-                4,
-                "hood"
-              ],
-              [
-                7.35,
-                0.75,
-                1,
-                4,
-                "plain"
-              ]
+              [4.3, 2, 1.15, 4, "hood"],
+              [7.35, 0.75, 1, 4, "plain"]
             ],
             "shop": {
               "high": 3.1,
               "openings": [
-                [
-                  "W",
-                  0.5,
-                  4.66
-                ],
-                [
-                  "D",
-                  5.82,
-                  6.97
-                ],
-                [
-                  "w",
-                  8.14,
-                  9.24
-                ],
-                [
-                  "w",
-                  10.4,
-                  11.5
-                ]
+                ["W", 0.5, 4.66],
+                ["D", 5.82, 6.97],
+                ["w", 8.14, 9.24],
+                ["w", 10.4, 11.5]
               ],
               "wood": "#403029"
             }
@@ -161,46 +75,14 @@
       },
       "walls": {
         "l-1": [
-          [
-            "T",
-            0.125,
-            1
-          ],
-          [
-            "T",
-            0.375,
-            1
-          ],
-          [
-            "T",
-            0.625,
-            1
-          ],
-          [
-            "T",
-            0.875,
-            1
-          ],
-          [
-            "T",
-            0.125,
-            4.3
-          ],
-          [
-            "T",
-            0.375,
-            4.3
-          ],
-          [
-            "T",
-            0.625,
-            4.3
-          ],
-          [
-            "T",
-            0.875,
-            4.3
-          ]
+          ["T", 0.125, 1],
+          ["T", 0.375, 1],
+          ["T", 0.625, 1],
+          ["T", 0.875, 1],
+          ["T", 0.125, 4.3],
+          ["T", 0.375, 4.3],
+          ["T", 0.625, 4.3],
+          ["T", 0.875, 4.3]
         ],
         "g1": []
       }
