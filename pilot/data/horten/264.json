@@ -1,0 +1,170 @@
+{
+  "id": "HORTEN-264",
+  "title": "Storgata 123, nytt hus i den gamle hagen",
+  "facts": [
+    "Hus med lyse vegger og grått tak, som viser i flyfotoet fra 1964",
+    "I 1960 var tomta en stor hage med frukttrær i blomst, syriner og hvitt gjerde mot Storgata",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Lodd flyfoto 18. mai 1964, ©norgeibilder.no",
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/38baa3d979429c276f8fc42833713cea)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Når huset ble bygd. Det skjedde mellom bildene fra 1960 og 1964",
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vinduer og dører er antatt"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1077,
+        2673.5,
+        0.74,
+        12,
+        8.8,
+        3.8,
+        6.8
+      ],
+      "shape": "gable",
+      "wall": "#e2ded2",
+      "roof": "#77756f",
+      "street": "l1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            1,
+            0.4,
+            "brick"
+          ]
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  1.9,
+                  10.1
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.6,
+              "wood": "#6b4a38",
+              "openings": [
+                [
+                  "D",
+                  5.1,
+                  6.1
+                ]
+              ]
+            }
+          },
+          "l1": {
+            "floors": [
+              [
+                2.2,
+                1.1,
+                1.4,
+                [
+                  2.6,
+                  9.2
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.4,
+                  6.4
+                ]
+              ],
+              [
+                3.9,
+                1.2,
+                1.05,
+                [
+                  4.4
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.4,
+                  6.4
+                ]
+              ],
+              [
+                3.9,
+                1.2,
+                1.05,
+                [
+                  4.4
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [
+            1090.6,
+            2672
+          ],
+          [
+            1068.6,
+            2648.4
+          ],
+          [
+            1054.6,
+            2658.4
+          ]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      [
+        "broadleaf",
+        1066,
+        2658,
+        4.4
+      ],
+      [
+        "appleInBloom",
+        1071.6,
+        2688.6,
+        5
+      ]
+    ]
+  }
+}
