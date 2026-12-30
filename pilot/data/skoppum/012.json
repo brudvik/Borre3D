@@ -1,0 +1,99 @@
+{
+  "id": "SKOPPUM-012",
+  "title": "Mørkt hus med takark i skogkanten",
+  "facts": [
+    "Mørkt trehus med hvite lister, tre høye vinduer mot øst og et bredt takark på hver side",
+    "Gavlen mot nord har inngang med lite tak på stolper. Høsten 1956 lå det bord på taket, som om det ble tekket"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Skråfoto fra Widerøe, 1956 (BK-4527, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 17. september 1956 (104657, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 17. september 1956 (104656, Nasjonalbiblioteket, falt i det fri)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggen mot vest"],
+  "basis": "photo",
+  "colours": "Mørkebrunt med hvite lister",
+  "address": "Skrenten 2",
+  "property": "46/148",
+  "buildings": [
+    {
+      "box": [-2642.4, 509.6, 1.388, 13.8, 9.8, 3.9, 8.4],
+      "shape": "gable",
+      "wall": "#54392d",
+      "roof": "#8a867e",
+      "isOld": true,
+      "parts": {
+        "boarded": true,
+        "plinth": 0.7,
+        "chimneys": [[3.2, 1, "brick"]],
+        "dormers": [
+          {
+            "at": 0.2,
+            "width": 4.4,
+            "sill": 4.9,
+            "eave": 6.1,
+            "ridge": 6.9,
+            "shape": "lean",
+            "features": [["G", 0.5, 5.05, 2.9, 0.9]]
+          },
+          {
+            "at": 0,
+            "width": 5,
+            "sill": 4.9,
+            "eave": 6.1,
+            "ridge": 6.9,
+            "shape": "lean",
+            "back": true,
+            "features": [["G", 0.5, 5.05, 2.9, 0.9]]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -1.4,
+            "to": 1.6,
+            "out": 1.9,
+            "high": 3.7,
+            "low": 2.8,
+            "roof": "gable",
+            "open": "posts",
+            "features": []
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["T", 0.2, 0.9, 1.2, 2.1], ["T", 0.42, 0.9, 1.2, 2.1], ["T", 0.64, 0.9, 1.2, 2.1]],
+        "g1": [
+          ["T", 0.25, 4.3, 1.1, 1.3],
+          ["T", 0.75, 4.3, 1.1, 1.3],
+          ["D", 0.5, 0.6],
+          ["T", 0.2, 1],
+          ["T", 0.82, 1]
+        ],
+        "g-1": [["T", 0.3, 4.3, 1.1, 1.3], ["T", 0.7, 4.3, 1.1, 1.3], ["T", 0.3, 1], ["T", 0.7, 1]],
+        "l-1": [["T", 0.2, 1], ["T", 0.5, 1], ["T", 0.8, 1]]
+      }
+    },
+    {
+      "box": [-2626.9, 505, 1.745, 5.4, 3.2, 2, 3.1],
+      "shape": "gable",
+      "wall": "#54392d",
+      "roof": "#5c5048",
+      "isOutbuilding": true
+    }
+  ],
+  "garden": {
+    "washing": [[-2639.4, 498, 0.3]],
+    "trees": [
+      ["spruce", -2633.4, 519, 13],
+      ["spruce", -2651.4, 497, 13],
+      ["spruce", -2656.4, 503, 13],
+      ["spruce", -2640.4, 492, 13],
+      ["spruce", -2629.4, 493, 13],
+      ["spruce", -2635.4, 524, 10]
+    ]
+  },
+  "replaces": [[-2641.5, 509.6]]
+}
