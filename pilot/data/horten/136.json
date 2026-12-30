@@ -1,0 +1,157 @@
+{
+  "id": "HORTEN-136",
+  "title": "Trelasttomt ved Strandpromenaden",
+  "facts": [
+    "Lave skur med tak av bølgeblikk rundt en åpen plass der det lå stabler med planker",
+    "I 1960 lå en stor kullhaug mot sjøen. Den var borte da Widerøe fotograferte i september 1962",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra 18. mai 1964"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Fargefoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/32de14efc54d0adec60b6232e666e077)",
+    "Skråfoto fra Widerøe, 20. april 1961 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/84833b6ba15cafc454e9608d06eec9cf)",
+    "Skråfoto fra Widerøe, 30. august 1965 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/41926f709a3b7484172225457b7d1fd4)",
+    "Skråfoto fra Widerøe, 14. september 1962 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/4898174fa17cb5fd5408d77688f01857)"
+  ],
+  "missing": ["Hvem som eide tomta", "Skurene er forenklet, og de minste er ikke tegnet"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [2021.2, 3479.3, -0.588, 39, 6.5, 2.9, 3.6],
+      "shape": "lean",
+      "wall": "#d9d4c4",
+      "roof": "#a6aba4",
+      "street": "l1",
+      "parts": {
+        "plinth": 0.35,
+        "chimneys": [],
+        "wallKind": 1,
+        "boarded": true,
+        "fronts": {
+          "l1": {
+            "floors": []
+          },
+          "l-1": {
+            "floors": []
+          },
+          "g1": {
+            "floors": []
+          },
+          "g-1": {
+            "floors": []
+          }
+        }
+      }
+    },
+    {
+      "box": [2011.8, 3484.8, -0.62, 13, 9.5, 3.6, 5],
+      "shape": "gable",
+      "wall": "#8f8a80",
+      "roof": "#b4c1c0",
+      "street": "l1",
+      "parts": {
+        "plinth": 0.35,
+        "chimneys": [],
+        "wallKind": 1,
+        "boarded": true,
+        "fronts": {
+          "l1": {
+            "floors": []
+          },
+          "l-1": {
+            "floors": []
+          },
+          "g1": {
+            "floors": []
+          },
+          "g-1": {
+            "floors": []
+          }
+        }
+      }
+    },
+    {
+      "box": [2049.5, 3468, 0.905, 15, 13, 3.6, 5.6],
+      "shape": "gable",
+      "wall": "#77716a",
+      "roof": "#5d5a58",
+      "street": "g1",
+      "parts": {
+        "plinth": 0.35,
+        "chimneys": [],
+        "wallKind": 1,
+        "boarded": true,
+        "fronts": {
+          "g1": {
+            "floors": [],
+            "frame": "#efebe0",
+            "panels": [[2, 11, 0, 3.1, "#2b2a29"]]
+          },
+          "l1": {
+            "floors": []
+          },
+          "l-1": {
+            "floors": []
+          },
+          "g-1": {
+            "floors": []
+          }
+        }
+      }
+    },
+    {
+      "box": [2062.3, 3482.9, 0.905, 22, 7.4, 2.9, 3.7],
+      "shape": "lean",
+      "wall": "#77716a",
+      "roof": "#66686a",
+      "street": "l1",
+      "parts": {
+        "plinth": 0.35,
+        "chimneys": [],
+        "wallKind": 1,
+        "boarded": true,
+        "fronts": {
+          "l1": {
+            "floors": []
+          },
+          "l-1": {
+            "floors": []
+          },
+          "g1": {
+            "floors": []
+          },
+          "g-1": {
+            "floors": []
+          }
+        }
+      }
+    },
+    {
+      "box": [2053.4, 3500.2, -0.65, 29, 6.4, 2.8, 3.5],
+      "shape": "lean",
+      "wall": "#8d8576",
+      "roof": "#b7c0be",
+      "street": "l1",
+      "parts": {
+        "plinth": 0.35,
+        "chimneys": [],
+        "wallKind": 1,
+        "boarded": true,
+        "fronts": {
+          "l1": {
+            "floors": []
+          },
+          "l-1": {
+            "floors": []
+          },
+          "g1": {
+            "floors": []
+          },
+          "g-1": {
+            "floors": []
+          }
+        }
+      }
+    }
+  ]
+}
