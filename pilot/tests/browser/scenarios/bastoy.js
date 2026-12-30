@@ -6,6 +6,8 @@
 const HOUSES = {
   administration: { place: [3781.45, -516, 0], foot: [3769, -516], floor: 1.2 },
   school: { place: [3777.9, -458.2, Math.PI / 2], foot: [3786.9, -458.2], floor: 1.1 },
+  quay: { place: [3375.2, 215.7, 0.193], foot: [3420, 224], floor: 0 },
+  pier: { place: [3387, 70.4, 0.1], foot: [3430, 74], floor: 0 },
 };
 
 /** From the yard through the main door of the school to the hall. A walk must start outside, on the ground. */
@@ -87,6 +89,28 @@ const WALKS = [
     [
       [13.8, 29.5],
       [8.4, 29.5],
+    ],
+    null,
+  ],
+  [
+    'quay',
+    'out on the middle quay',
+    [46, 0],
+    [
+      [30, 0],
+      [1, 0],
+      [-1.8, -9],
+    ],
+    null,
+  ],
+  [
+    'pier',
+    'out on the breakwater',
+    [48, 3.4],
+    [
+      [38, 0],
+      [3, 1.4],
+      [-8, 2.5],
     ],
     null,
   ],

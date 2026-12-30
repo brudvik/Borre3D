@@ -1,0 +1,43 @@
+{
+  "id": "BASTOY-033",
+  "title": "Båthuset ved søndre brygge",
+  "facts": [
+    "Lyst båthus med rødt tegltak, der steinfyllingen til den gamle skøytebrygga begynner",
+    "På fyllingen gikk det skinner ut til motorskøyta i 1932. Moloen utenfor var støpt i betong",
+    "Like sør for brygga lå en stor, svart lekter"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Fargefoto fra Widerøe, 9. august 1965 (157700, Nasjonalbiblioteket, falt i det fri)",
+    "Statsbyggs verneplan for Bastøy fengsel (kompleks 2574, regjeringen.no), etter Stortingsmelding nr. 10 fra 1913, 1932 og 1958",
+    "Høyder fra laserskanning (© Kartverket)"
+  ],
+  "missing": [
+    "Dører og vinduer mot nord og øst",
+    "Om skinnene ennå lå der i 1964. De er ikke tegnet",
+    "Fargene er fra august 1965, året etter dagen modellen viser"
+  ],
+  "basis": "photo",
+  "colours": "Lyse vegger og rødt tegltak",
+  "buildings": [
+    {
+      "box": [3431.4, 78.2, 0.06, 10.4, 3.8, 2.1, 3.4],
+      "shape": "gable",
+      "wall": "#d9cfb4",
+      "roof": "#8a4532",
+      "isOutbuilding": true,
+      "parts": {
+        "boarded": true
+      },
+      "walls": {
+        "g1": [["L", 0.5, 0.05, 2, 1.9, "#3d332c"]],
+        "g-1": [["L", 0.5, 0.05, 2, 1.9, "#5a4636"]],
+        "l1": [],
+        "l-1": [
+          ["k", 0.3, 1.2],
+          ["k", 0.7, 1.2]
+        ]
+      }
+    }
+  ]
+}

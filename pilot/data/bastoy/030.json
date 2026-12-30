@@ -1,11 +1,17 @@
 {
   "id": "BASTOY-030",
   "title": "Huset ved brygga",
-  "facts": ["Hus i to etasjer rett opp for brygga", "Hage med prydbusker og to småhus mot stranda"],
+  "facts": [
+    "Hus i to etasjer rett opp for brygga",
+    "Hage med prydbusker og to småhus mot stranda",
+    "Det gule skuret er nok redskapshuset for skøyta og motorbåten, omtalt i 1958"
+  ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
     "Grunnflate fra dagens kart (© OpenStreetMap contributors)",
-    "Høyder fra laserskanning (© Kartverket)"
+    "Høyder fra laserskanning (© Kartverket)",
+    "Statsbyggs verneplan for Bastøy fengsel (kompleks 2574, regjeringen.no)",
+    "Fargefoto fra Widerøe, 9. august 1965 (157700, Nasjonalbiblioteket, falt i det fri)"
   ],
   "missing": ["Farger, vinduer og hva huset ble brukt til er antatt: ingen av bildene viser veggene"],
   "basis": "photo",
@@ -90,7 +96,7 @@
     {
       "box": [3415.8, 247.2, 0.6, 4.6, 3.6, 2.2, 2.6],
       "shape": "gable",
-      "wall": "#7f2f35",
+      "wall": "#d3b95c",
       "roof": "#c6c4bb",
       "isOutbuilding": true
     },

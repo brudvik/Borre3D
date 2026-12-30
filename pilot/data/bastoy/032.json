@@ -1,0 +1,40 @@
+{
+  "id": "BASTOY-032",
+  "title": "Huset ved nordre brygge",
+  "facts": [
+    "Høyt, smalt hus ved enden av nordre brygge, som var 35 meter lang: 11 meter på tre, og resten mur",
+    "Et båthus på 14 x 18 meter sto her i 1913"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Statsbyggs verneplan for Bastøy fengsel (kompleks 2574, regjeringen.no), etter Stortingsmelding nr. 10 fra 1913, 1932 og 1958",
+    "Høyder fra laserskanning (© Kartverket)"
+  ],
+  "missing": [
+    "Om huset er en rest av båthuset fra 1913",
+    "Farger, dører og vinduer. Trær skjuler huset på fotoet fra 1965"
+  ],
+  "basis": "photo",
+  "colours": "Mørke, tjærede vegger og grått tak er antatt",
+  "buildings": [
+    {
+      "box": [3386.7, 303.8, 1.86, 13.6, 4.6, 4, 5.8],
+      "shape": "gable",
+      "wall": "#4d4038",
+      "roof": "#8f8f88",
+      "isOutbuilding": true,
+      "parts": {
+        "boarded": true
+      },
+      "walls": {
+        "g1": [["L", 0.5, 0.05, 2.6, 2.8, "#3f342d"]],
+        "g-1": [],
+        "l1": [
+          ["k", 0.3, 1.6],
+          ["k", 0.7, 1.6]
+        ],
+        "l-1": [["k", 0.5, 1.6]]
+      }
+    }
+  ]
+}

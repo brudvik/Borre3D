@@ -47,3 +47,8 @@ of their own in `pilot/data/bastoy`, and the ground comes from the step `bastoy`
   upstairs. Its posts, ceiling, pews, altar and pulpit follow newer photos in the protection plan. The desks, the
   equipment in the gymnasium, the organ and the hymn numbers are assumed. The lower part of the windows in the
   gymnasium was covered between 1951 and 1965, and they are shown whole.
+- **The quays**: the protection plan quotes reports from 1913, 1932 and 1958. The northern quay was 35 x 10.5 metres, 11 of
+  them on timber. The old quay in the south had a fill of stone with rails, and a breakwater of concrete. The new one
+  between them, with a shed for the boats, was reported in 1958. The outlines follow the photo of 1964, the heights the
+  laser scan, and the looks the colour photo of 1965, which also shows that what looks like a jetty in the south was a
+  black barge. The booms, the crates, how the decks were nailed, and the walls of BASTOY-032 are assumed.
