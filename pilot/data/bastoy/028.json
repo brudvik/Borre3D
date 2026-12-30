@@ -1,0 +1,106 @@
+{
+  "id": "BASTOY-028",
+  "title": "Hvitt hus i skogen, det nordre",
+  "facts": [
+    "Et av to like hus i skogkanten sørøst for låven, med felles gårdsplass",
+    "Bolig for ansatte på skolen. Ti hus for ansatte og elever kom til på øya mellom 1952 og 1966"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Fargefoto fra Widerøe, 9. august 1965 (157699 og 157700, Nasjonalbiblioteket, falt i det fri)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)",
+    "Høyder fra laserskanning (© Kartverket)"
+  ],
+  "missing": ["Når huset ble bygd", "Veggene mot nord og øst"],
+  "basis": "photo",
+  "colours": "Hvitt panel, rødbrunt tak og okergul inngang",
+  "buildings": [
+    {
+      "box": [3922.3, -789.6, 1.451, 10.8, 7.6, 2.9, 5.6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#7e504f",
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": [[1, 0.3, "white"]],
+        "annexes": [
+          {
+            "face": "g",
+            "back": true,
+            "from": -0.6,
+            "to": 2.2,
+            "out": 1.7,
+            "high": 2.9,
+            "low": 2.4,
+            "roof": "lean",
+            "wall": "#b87a2e",
+            "roofColour": "#9aa3a8",
+            "features": [["k", 0.3, 1.2, 0.5, 0.5]]
+          }
+        ]
+      },
+      "walls": {
+        "g-1": [
+          ["T", 0.2, 1],
+          ["F", 0.5, 3.4, 1.1, 1]
+        ],
+        "l1": [
+          ["T", 0.25, 1],
+          ["T", 0.7, 1]
+        ],
+        "l-1": [
+          ["T", 0.2, 1],
+          ["T", 0.5, 1],
+          ["T", 0.8, 1]
+        ],
+        "g1": [
+          ["T", 0.3, 1],
+          ["T", 0.7, 1],
+          ["F", 0.5, 3.4, 1.1, 1]
+        ]
+      }
+    },
+    {
+      "box": [3938, -806.8, 1.522, 6.4, 4.6, 2.3, 3.6],
+      "shape": "gable",
+      "wall": "#8b2733",
+      "roof": "#7e504f",
+      "isOutbuilding": true,
+      "walls": {
+        "g-1": [
+          ["k", 0.45, 1.4, 1.1, 0.5],
+          ["D", 0.82, 0.1, 0.7, 1.9, "#e9e6dc"]
+        ],
+        "g1": [],
+        "l1": [],
+        "l-1": [["L", 0.5, 0.1, 2, 2, "#8b2733"]]
+      }
+    }
+  ],
+  "garden": {
+    "washing": [[3930, -788, 0.3]],
+    "hedges": [
+      [
+        [
+          [3905.6, -779],
+          [3904.8, -812],
+          [3917, -815.5]
+        ],
+        1.8,
+        1.1
+      ]
+    ],
+    "fences": [
+      [
+        [
+          [3942, -787],
+          [3948, -798],
+          [3951, -808]
+        ],
+        "rail",
+        0.9
+      ]
+    ]
+  }
+}
