@@ -24,18 +24,28 @@ No picture from the films is in the model or the repository.
   the side streets were gravel, and the pavements slabs, is assumed too.
 - Houses that still stand are drawn as they look today, seen from the street. Colours in 1960 are assumed, as are the
   goods in the windows, the awnings and most shop fronts. What is only measured in the photo says so on its card.
-- The 220 houses behind the main streets are simple, with assumed heights and colours, and have no numbers.
+- The 350 houses behind the main streets are simple, with assumed heights and colours, and have no numbers. Their places
+  are from the aerial photo of 18 May 1964 (©norgeibilder.no), and from today's map for those that still stand.
+- The streets from Torget to the harbour are measured in the photo of 1964. Which of them had asphalt is seen in it; the
+  width of the pavements is partly assumed.
+- The cars on Torget stand where cars stood in the photo of 1964. Kinds and colours are assumed.
 
 ## Houses with sources of their own
 
-| House                               | Source                                                                                                                                                         |
-| ----------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| HORTEN-014, Storgata 19             | The film, and C. F. W. Larsen in [Hortenleksikon](https://hortenleksikon.min-sky.org/artikkel/larsen-c-f-w)                                                    |
-| HORTEN-015, Braarudgården           | The film, and Ole Eriksen Grinde in [Hortenleksikon](https://hortenleksikon.min-sky.org/artikkel/grinde-ole-eriksen)                                           |
-| HORTEN-032, "Appell"                | [Hortenleksikon](https://hortenleksikon.min-sky.org/artikkel/appell-minne-bauta-for-de-falne). The place in the park and the shape are approximate             |
-| HORTEN-039, Storgata 9              | The library, in [Hortenleksikon](https://hortenleksikon.min-sky.org/artikkel/folkebiblioteket)                                                                 |
-| HORTEN-049, Hortens Sparebank       | Photo from 1935 in the public domain, in [Hortenleksikon](https://hortenleksikon.min-sky.org/bilde/fa793ba7-5e51-499b-8556-6b489c5fdb24)                       |
-| HORTEN-052, Christiansens konditori | [Hortenleksikon](https://hortenleksikon.min-sky.org/artikkel/christens-konditori-chris)                                                                        |
-| HORTEN-054, Horten kino             | The architect's drawing from 1935, in the public domain, in [Hortenleksikon](https://hortenleksikon.min-sky.org/artikkel/horten-kino). The posters are made up |
+| House                                | Source                                                                                                                                                                                                                   |
+| ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| HORTEN-014, Storgata 19              | The film, and C. F. W. Larsen in [Hortenleksikon](https://hortenleksikon.min-sky.org/artikkel/larsen-c-f-w)                                                                                                              |
+| HORTEN-015, Braarudgården            | The film, and Ole Eriksen Grinde in [Hortenleksikon](https://hortenleksikon.min-sky.org/artikkel/grinde-ole-eriksen)                                                                                                     |
+| HORTEN-032, "Appell"                 | [Hortenleksikon](https://hortenleksikon.min-sky.org/artikkel/appell-minne-bauta-for-de-falne). The place in the park and the shape are approximate                                                                       |
+| HORTEN-039, Storgata 9               | The library, in [Hortenleksikon](https://hortenleksikon.min-sky.org/artikkel/folkebiblioteket)                                                                                                                           |
+| HORTEN-049, Hortens Sparebank        | Photo from 1935 in the public domain, in [Hortenleksikon](https://hortenleksikon.min-sky.org/bilde/fa793ba7-5e51-499b-8556-6b489c5fdb24)                                                                                 |
+| HORTEN-052, Horten Glasmagasin       | Postcards from about 1964 and Widerøe 30 September 1964 (NB, public domain), Gjengangeren 1962 to 1964, and [Hortenleksikon](https://hortenleksikon.min-sky.org/artikkel/christens-konditori-chris) for the confectioner |
+| HORTEN-053, "Onkel Toms hytte"       | Widerøe 18 June 1955 (NB, public domain), where it is gone, and Endre Pedersen in Borreminne 1989, p. 19                                                                                                                 |
+| HORTEN-054, Horten kino              | The architect's drawing from 1935, in the public domain, in [Hortenleksikon](https://hortenleksikon.min-sky.org/artikkel/horten-kino). The posters are made up                                                           |
+| HORTEN-056, the toilets under Torget | Postcard from the early 1950s (NB, public domain), Gjengangeren 1947 and 1949, and Endre Pedersen in Borreminne 1989, p. 20                                                                                              |
+| HORTEN-060, Hortens Sparebank        | Postcards from about 1964 and Widerøe 30 September 1964 (NB, public domain), and [Hortenleksikon](https://hortenleksikon.min-sky.org/artikkel/hortens-sparebank)                                                         |
+| HORTEN-061, the kiosk                | The aerial photo of 18 May 1964, and Widerøe 30 September 1964 (NB, public domain). What was sold is assumed                                                                                                             |
+| HORTEN-062, the market               | Two postcards and Widerøe 1960 (NB, public domain), and Borreminne 2009, pp. 90–107. The place of each stall is assumed                                                                                                  |
+| HORTEN-063, the fountain             | [Hortenleksikon](https://hortenleksikon.min-sky.org/artikkel/fontenen-paa-torvet), and a postcard (NB, public domain)                                                                                                    |
 
 The articles in Hortenleksikon are by Jan Ingar Hansen.
