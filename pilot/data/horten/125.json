@@ -1,0 +1,51 @@
+{
+  "id": "HORTEN-125",
+  "title": "Lite hus ved elektrisitetsverket",
+  "facts": [
+    "Lite, hvitt hus med lysegrått tak og gavl mot øst",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ad0b8715b313660445959426397b3173)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hvem som bodde i huset, og når det ble bygd", "Sidene som ikke synes på bildet, er antatt"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [1770.6, 3847.8, -0.2, 10.5, 6.6, 3.2, 5.8],
+      "shape": "gable",
+      "wall": "#e2ddce",
+      "roof": "#a7a294",
+      "street": "l1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [[0, 0, "brick"]],
+        "fronts": {
+          "l1": {
+            "floors": [[1.0, 1.2, 1.05, [2, 8.4]]],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.4,
+              "wood": "#5a3b28",
+              "openings": [["D", 4.8, 5.8]]
+            }
+          },
+          "g1": {
+            "floors": [[1.0, 1.2, 1.05, [3.3]]],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [[1.0, 1.2, 1.05, [3.3]]],
+            "frame": "#efebe0"
+          },
+          "l-1": {
+            "floors": [[1.0, 1.2, 1.05, 2]],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ]
+}
