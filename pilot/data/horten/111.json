@@ -1,0 +1,68 @@
+{
+  "id": "HORTEN-111",
+  "title": "Hvitt hus med rødt tak i Skippergata",
+  "facts": [
+    "Hvitt trehus med knallrødt tak, gavl mot øst og en stor, blomstrende busk på hjørnet",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ad0b8715b313660445959426397b3173)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hvem som bodde i huset, og når det ble bygd", "Sidene som ikke synes på bildet, er antatt"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [1756.4, 3809.2, -0.22, 11.6, 9.2, 4, 8],
+      "shape": "gable",
+      "wall": "#ece7d8",
+      "roof": "#a8464a",
+      "street": "l1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [[-1, 0.4, "brick"]],
+        "dormers": [
+          {
+            "at": -2.8,
+            "width": 3.8,
+            "sill": 3.9,
+            "eave": 5.6,
+            "ridge": 7.4,
+            "shape": "gable",
+            "features": [["T", 0.5, 4.35, 1.35, 1.1]]
+          }
+        ],
+        "fronts": {
+          "l1": {
+            "floors": [[1.0, 1.5, 1.05, [1.8, 4.6, 9.6]]],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.5,
+              "wood": "#5a3b28",
+              "openings": [["D", 6.4, 7.4]]
+            }
+          },
+          "g1": {
+            "floors": [
+              [1.0, 1.5, 1.1, [2.6, 6.6]],
+              [4.4, 1.3, 1.2, [4.6]]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [1.0, 1.5, 1.05, 2],
+              [4.4, 1.4, 1.0, [4.6]]
+            ],
+            "frame": "#efebe0"
+          },
+          "l-1": {
+            "floors": [[1.0, 1.3, 1.05, [2, 9.4]]],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ]
+}
