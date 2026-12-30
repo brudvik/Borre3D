@@ -137,6 +137,11 @@ export const CANAL_AFLOAT = [
   // a fishing boat and a yacht at anchor
   [2467.2, 3696.2, 52, 9, 0, 'mast'],
   [2470.6, 3704, 80, 5, 1],
+  // fishing smacks and a barge at the breakwater
+  [2451.5, 3585.6, 172, 16.5, 7, 'cutter'],
+  [2453.6, 3591.8, 172, 19, 0, 'cutter'],
+  [2474.8, 3591.4, 52, 14.5, 7, 'cutter'],
+  [2469.2, 3590.4, 60, 6.8, 3, 'cabin'],
   // by the quay, and in the mouth of the canal
   [2328.8, 3787.6, 160, 7, 0],
   [2346.9, 3803, 75, 7.6, 0, 'mast'],

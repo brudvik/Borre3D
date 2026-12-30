@@ -10,6 +10,7 @@ import { buildCanalBridge } from './canal-bridge.js';
 import { buildCanalHarbour } from './canal-harbour.js';
 import { buildCemeteryChapel } from './cemetery-chapel.js';
 import { placeCemeteryStones } from './cemetery.js';
+import { buildBreakwater } from './breakwater.js';
 import { buildCinema } from './cinema.js';
 import { buildFountain } from './fountain.js';
 import { buildGjengangeren } from './gjengangeren.js';
@@ -106,6 +107,7 @@ export function buildHortenTown() {
   buildCanalBridge();
   buildWoodenBridge();
   buildCanalHarbour();
+  buildBreakwater();
   layCanalBanks();
   standCars(TORGET_CARS, sharedTile(1700, 3740));
 }

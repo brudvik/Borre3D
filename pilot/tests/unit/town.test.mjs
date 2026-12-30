@@ -20,7 +20,7 @@ const FOLDERS = {
   'pilot/data/aasgaardstrand': ['AASGAARDSTRAND', [-1700, -4520, 1100, -2500]],
   'pilot/data/bastoy': ['BASTOY', [2700, -2850, 4640, 1000]],
   'pilot/data/borre': ['BORRE', [-3000, -2500, 2000, 3500]],
-  'pilot/data/horten': ['HORTEN', [250, 1600, 2500, 5200]],
+  'pilot/data/horten': ['HORTEN', [250, 1600, 2600, 5200]],
   'pilot/data/moss': ['MOSS', [11000, 4000, 12500, 5500]],
   'pilot/data/skoppum': ['SKOPPUM', [-3400, 0, -2100, 1600]],
 };
