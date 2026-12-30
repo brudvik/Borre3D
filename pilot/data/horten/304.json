@@ -1,0 +1,84 @@
+{
+  "id": "HORTEN-304",
+  "title": "Borreveien 12 B, huset på hjørnet av Pedersgata",
+  "facts": [
+    "Hvitt og lyseblått trehus med beigegrått tak med avskårne gavler og hvit kvist, på hjørnet der Pedersgata tar av mot sjøen",
+    "Tveiten Kolonial holdt til ved Pedersgata i 1964, og bussen til byen og utfluktsbussene gikk herfra",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/fd4b889fda10321978fbc5a8327ad2de)",
+    "Gjengangeren 8. april og 20. juli 1964 (nb.no)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hvilket hus ved Pedersgata butikken lå i", "Hvem som bodde i huset", "Når huset ble bygd"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [767.4, 2242.6, 0.85, 11.6, 9.6, 4.6, 8.4],
+      "shape": "hip",
+      "wall": "#e4e2d8",
+      "roof": "#a19a8c",
+      "street": "l-1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [[1.6, 0.4, "brick"]],
+        "dormers": [
+          {
+            "at": -0.6,
+            "width": 2.8,
+            "sill": 5,
+            "eave": 6.5,
+            "ridge": 7.6,
+            "shape": "gable",
+            "features": [["T", 0.5, 5.2, 1.1, 1.2]],
+            "back": true
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -1,
+            "to": 3,
+            "out": 2,
+            "high": 3.6,
+            "low": 2.8,
+            "roof": "lean",
+            "features": [["T", 0.5, 1.1, 1.3, 1.6]]
+          }
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [[1.0, 1.1, 1.4, [1.9, 9.7]]],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.6,
+              "wood": "#6b4a38",
+              "openings": [["D", 5.5, 6.5]]
+            }
+          },
+          "l1": {
+            "floors": [[1.0, 1.1, 1.4, [1.9, 5.8, 9.7]]],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [[1.0, 1.1, 1.4, [2.4, 7.2]]],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [[1.0, 1.1, 1.4, [2.4, 7.2]]],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 772, 2235.4, 7],
+      ["broadleaf", 776.6, 2233.6, 6]
+    ],
+    "bushes": [[761.6, 2237.6, 1.2]]
+  }
+}
