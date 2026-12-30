@@ -1,0 +1,117 @@
+{
+  "id": "BASTOY-012",
+  "title": "Granly",
+  "facts": [
+    "Bygd i 1902, av samme slag som Breidablikk",
+    "Internat for 30 gutter, tegnet av arkitekt Christian Fürst i sveitserstil, men i mur",
+    "Stue, leseværelse og leilighet for lærerfamilien nede, sovesal oppe og to arrester på loftet",
+    "Pusset opp og bygd om i 1960",
+    "Lå høyest og lengst inn i skogen"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Skråfoto fra Widerøe, 25. mai 1957 (106316, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 15. juli 1955 (087685, Nasjonalbiblioteket, falt i det fri)",
+    "Statsbyggs verneplan for Bastøy fengsel (kompleks 2574, regjeringen.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)",
+    "Høyder fra laserskanning (© Kartverket)"
+  ],
+  "missing": ["Farger og vinduer er antatt som på Breidablikk, så langt bildene ikke viser dem"],
+  "basis": "photo",
+  "colours": "Teglstein og hvit puss, skifertak",
+  "buildings": [
+    {
+      "box": [4031.5, -320, -0.927, 20.1, 9.9, 6.5, 11.2],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#a3a5a3",
+      "parts": {
+        "plinth": 0.6,
+        "wallKind": 5,
+        "plinthColour": "#8d8a83",
+        "lower": {
+          "to": 3.9,
+          "colour": "#7f4b41",
+          "kind": 6
+        },
+        "chimneys": [
+          [0, 0.6, "brick"],
+          [-6, 0, "brick"]
+        ],
+        "wings": [
+          {
+            "from": 0.6,
+            "to": 10,
+            "out": 5.6,
+            "eave": 6.5,
+            "ridge": 10.8,
+            "features": [
+              ["T", 0.28, 1.1, 1.1, 1.9],
+              ["T", 0.72, 1.1, 1.1, 1.9],
+              ["T", 0.28, 4.5, 1, 1.4],
+              ["T", 0.72, 4.5, 1, 1.4],
+              ["k", 0.5, 7.7, 0.7, 0.9]
+            ]
+          },
+          {
+            "back": true,
+            "from": -10,
+            "to": -4,
+            "out": 1.2,
+            "eave": 6.5,
+            "ridge": 9.6,
+            "features": [
+              ["T", 0.28, 1.1, 1.1, 1.9],
+              ["T", 0.72, 1.1, 1.1, 1.9],
+              ["T", 0.28, 4.5, 1, 1.4],
+              ["T", 0.72, 4.5, 1, 1.4],
+              ["k", 0.5, 7.7, 0.7, 0.9]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "g1": [
+          ["F", 0.27, 1, 1.4, 2, "#3d4a4c"],
+          ["D", 0.56, 0.5, 1.1, 2.3, "#35646b"],
+          ["T", 0.2, 4.4, 0.9, 1.2],
+          ["T", 0.5, 4.4, 0.95, 1.5],
+          ["T", 0.8, 4.4, 0.9, 1.2],
+          ["k", 0.5, 7.6, 0.8, 0.9]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.1, 1.1, 1.9],
+          ["T", 0.72, 1.1, 1.1, 1.9],
+          ["T", 0.28, 4.5, 1, 1.4],
+          ["T", 0.72, 4.5, 1, 1.4],
+          ["k", 0.5, 7.7, 0.7, 0.9]
+        ],
+        "l1": [
+          ["T", 0.12, 1.1, 1.1, 1.8],
+          ["T", 0.26, 1.1, 1.1, 1.8],
+          ["T", 0.44, 1.1, 1.1, 1.8],
+          ["k", 0.12, 4.6, 0.9, 1.1],
+          ["k", 0.26, 4.6, 0.9, 1.1],
+          ["k", 0.44, 4.6, 0.9, 1.1]
+        ],
+        "l-1": [
+          ["T", 0.1, 1.1, 1.1, 1.8],
+          ["T", 0.25, 1.1, 1.1, 1.8],
+          ["T", 0.42, 1.1, 1.1, 1.8],
+          ["T", 0.58, 1.1, 1.1, 1.8],
+          ["k", 0.1, 4.7, 0.9, 1],
+          ["k", 0.25, 4.7, 0.9, 1],
+          ["k", 0.42, 4.7, 0.9, 1],
+          ["k", 0.58, 4.7, 0.9, 1]
+        ]
+      }
+    },
+    {
+      "box": [4058.4, -361.6, 0.62, 6, 4.6, 2.4, 3.5],
+      "shape": "gable",
+      "wall": "#7a2f33",
+      "roof": "#a9a79f",
+      "isOutbuilding": true
+    }
+  ]
+}
