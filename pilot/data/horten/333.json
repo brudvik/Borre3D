@@ -1,0 +1,66 @@
+{
+  "id": "HORTEN-333",
+  "title": "Gjengangeren, C. Andersens gate 1",
+  "facts": [
+    "Her ble Gjengangeren skrevet, satt og trykt fra 1930. Avisen hadde første etasje, og kontoret lå på hjørnet, bak det store vinduet. Gå gjerne inn",
+    "Rolf Baggethun var redaktør fra 1935 til 1965",
+    "Tre settemaskiner støpte linjer av bly. Om natta gikk «Rotasjonen», en amerikansk Duplex-presse fra 1937, og guttene hentet bunkene tidlig på morgenen",
+    "Huset var boktrykkeriet til Conrad Andersen, som gata er oppkalt etter. Horten Handelsstands Forening overtok det i 1930, og hadde lokaler i andre etasje. Det ble kalt Handelsstandens gård",
+    "Folk satte syklene sine i portrommet, skrev avisen i september 1964",
+    "Fronten, takene og vinduene er målt i Widerøes fargefoto fra 1960 og et gatebilde fra 1971. Rommene er de avisen fortalte om i 1951, men plasseringen er antatt",
+    "På nabotomta mot Torggata ble Torvgaten 9 og 11 revet våren 1964, for å gi plass til en bensinstasjon"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ad0b8715b313660445959426397b3173)",
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/16116e10d42741fc353fffca0258a9b9)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Gjengangeren 16. februar 1971, bilag: huset fra gata, og bilder fra rommene i eldre tid (https://www.nb.no/items/da13671cc574126b6f3fa956ccc27e73)",
+    "Gjengangerens jubileumsnummer 14. april 1951, s. 58–59: rommene og maskinene (https://www.nb.no/items/93b8de8081b132537f1e65aea49583cd)",
+    "Gjengangerens jubileumsnummer 11. september 1976, s. 15–19, 52 og 62 (https://www.nb.no/items/8b2d01aa9bd9da414803993687a07f47)",
+    "Gjengangeren 11. desember 1969, s. 1: redaksjonen var i første etasje til da (https://www.nb.no/items/c6226058837c316dec8bdc4f4345340a)",
+    "Gjengangeren 15. september 1964, s. 1: syklene i portrommet (https://www.nb.no/items/50444706f0a6f133c7f52e96a519895d)",
+    "Adressebok for Vestfold fylke og Drammen, 1958–1966 (Nasjonalbiblioteket)",
+    "Hortenleksikon: «Gjengangeren» og «C. Andersens gate» (https://hortenleksikon.min-sky.org)"
+  ],
+  "missing": [
+    "Når huset ble bygd, og hvem som tegnet det",
+    "Hvor veggene sto inne, og fargene på rommene. Bildene derfra er i svart-hvitt og fra 1940-årene eller før",
+    "Nøyaktig type på settemaskinene og de små pressene",
+    "Baksiden mot gården, som bare sees skrått fra lufta"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [1555.06, 3811.47, 2.3668, 21.8, 8.6, 7.1, 10.15],
+      "shape": "gable",
+      "wall": "#e6e1d3",
+      "roof": "#a2634f",
+      "drawn": true,
+      "base": 16.8
+    },
+    {
+      "box": [1571.93, 3817.77, 0.796, 24, 9.7, 7.55, 10.3],
+      "shape": "gable",
+      "wall": "#e6e1d3",
+      "roof": "#a2634f",
+      "drawn": true,
+      "base": 16.8
+    },
+    {
+      "box": [1570.88, 3833.14, 2.3668, 13.3, 6.5, 5.7, 9.4],
+      "shape": "gable",
+      "wall": "#e6e1d3",
+      "roof": "#a2634f",
+      "drawn": true,
+      "base": 16.8
+    },
+    {
+      "box": [1555.13, 3821.05, 2.3668, 8.5, 5.2, 8.4, 11.2],
+      "shape": "gable",
+      "wall": "#e6e1d3",
+      "roof": "#a2634f",
+      "drawn": true,
+      "base": 16.8
+    }
+  ]
+}
