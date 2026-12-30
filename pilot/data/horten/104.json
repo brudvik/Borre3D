@@ -1,0 +1,87 @@
+{
+  "id": "HORTEN-104",
+  "title": "Hus med svart tak på hjørnet av Langgata",
+  "facts": [
+    "Lysegrått trehus med ark mot Apotekergata og gavl mot Langgata",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/3272da8e357bcd063e8f620888ce6cb5)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hvem som bodde i huset, og når det ble bygd", "Sidene som ikke synes på bildet, er antatt"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [1759.4, 3639.7, -0.75, 15, 9.8, 4.4, 8.6],
+      "shape": "gable",
+      "wall": "#cfcbbd",
+      "roof": "#4b4448",
+      "street": "l1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [-2, 0, "brick"],
+          [1, 0.3, "brick"]
+        ],
+        "dormers": [
+          {
+            "at": -1.6,
+            "width": 4.6,
+            "sill": 4.1,
+            "eave": 6,
+            "ridge": 8,
+            "shape": "gable",
+            "features": [["T", 0.5, 4.55, 1.35, 1.1]]
+          }
+        ],
+        "fronts": {
+          "l1": {
+            "floors": [[1.0, 1.5, 1.05, [1.8, 4.6, 9, 12.6]]],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [1.0, 1.4, 1.05, [2.4, 7]],
+              [4.7, 1.5, 1.7, [4.8]],
+              [4.7, 0.7, 0.5, [2.2, 7.4]]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [[1.0, 1.5, 1.05, 2]],
+            "frame": "#efebe0"
+          },
+          "l-1": {
+            "floors": [[1.0, 1.5, 1.05, 4]],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    },
+    {
+      "box": [1770, 3646, 0.88, 11, 6.6, 3, 5.4],
+      "shape": "gable",
+      "wall": "#dedacb",
+      "roof": "#8a5a4c",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [],
+        "fronts": {
+          "l1": {},
+          "l-1": {
+            "floors": [[1.0, 1.2, 1.05, 3]],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [[1.0, 1.2, 1.05, [3.3]]],
+            "frame": "#efebe0"
+          },
+          "g-1": {}
+        }
+      }
+    }
+  ]
+}
