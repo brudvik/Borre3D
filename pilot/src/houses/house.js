@@ -94,7 +94,7 @@ function describe(record, parts, drawn) {
       ? brokenProfile(parts.knee, halfWidth, eaves, ridge)
       : [[halfWidth, isLean ? ridge : eaves], ...(isLean ? [] : [[0, ridge]]), [-halfWidth, eaves]],
     wallMat,
-    roofMat: paint(ROOF_COLOURS[record.roof] ?? record.roof, { kind: 3, side: 2 }),
+    roofMat: paint(ROOF_COLOURS[record.roof] ?? record.roof, { kind: parts.flat ? 5 : 3, side: 2 }),
     // on a slope, the boards of a shed go down to the ground
     plinthMat:
       isOutbuilding && parts.deep && !parts.plinthColour
