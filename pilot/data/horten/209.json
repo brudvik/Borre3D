@@ -1,0 +1,324 @@
+{
+  "id": "HORTEN-209",
+  "title": "Storgata 73, «Menesgården»",
+  "facts": [
+    "Brun murgård fra etterkrigstida, med tre fulle etasjer og en tilbaketrukket toppetasje på det flate taket",
+    "I første etasje lå elektrikeren Kontakt og Kurt Holums frukt- og grønnsaksbutikk, under en markise med rød og hvit kant som gikk langs hele fasaden",
+    "Gården ble revet etter 2007",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/992d20ff1491330e15072f21a295b5cb)",
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/3e2a732abda5e41556851379f1b8fcbd)",
+    "Gjengangeren 22. september 1961, 19. desember 1964 og 24. desember 1964 (nb.no)",
+    "Borreminne 2007, s. 43–44 (borreminne.com)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Når gården ble bygd",
+    "Hvilken butikk som lå hvor under markisen",
+    "Skiltene er tegnet etter navnet i annonsene. Ingen bilder viser hvordan de så ut",
+    "Vest- og nordsiden er antatt"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1370.8,
+        3117.2,
+        1.2,
+        21.2,
+        12.9,
+        9.6,
+        9.9
+      ],
+      "shape": "flat",
+      "wall": "#8d6455",
+      "roof": "#5b5552",
+      "street": "l1",
+      "parts": {
+        "plinth": 0.2,
+        "chimneys": [],
+        "wallKind": 6,
+        "flat": {
+          "edge": "#cbc6ba",
+          "high": 0.35,
+          "over": 0.05,
+          "hats": [
+            [
+              -1.5,
+              2.4,
+              12,
+              6,
+              2.6,
+              "#8d6455"
+            ]
+          ]
+        },
+        "fronts": {
+          "l1": {
+            "floors": [
+              [
+                4.1,
+                1.35,
+                1.5,
+                [
+                  1.6,
+                  3.9,
+                  6.2,
+                  8.5,
+                  10.7,
+                  13,
+                  15.2,
+                  17.6,
+                  19.8
+                ]
+              ],
+              [
+                6.9,
+                1.35,
+                1.5,
+                [
+                  1.6,
+                  3.9,
+                  6.2,
+                  8.5,
+                  10.7,
+                  13,
+                  15.2,
+                  17.6,
+                  19.8
+                ]
+              ]
+            ],
+            "frame": "#ddd3b0",
+            "shop": {
+              "high": 2.75,
+              "wood": "#d8d2c0",
+              "openings": [
+                [
+                  "W",
+                  1.1,
+                  4,
+                  0.4,
+                  "electrical"
+                ],
+                [
+                  "D",
+                  4.3,
+                  5.3
+                ],
+                [
+                  "W",
+                  5.7,
+                  9.8,
+                  0.4,
+                  "food"
+                ],
+                [
+                  "D",
+                  10.2,
+                  11.3
+                ],
+                [
+                  "W",
+                  11.6,
+                  13.4,
+                  0.4,
+                  "food"
+                ],
+                [
+                  "W",
+                  13.8,
+                  16.2
+                ],
+                [
+                  "D",
+                  16.4,
+                  17.2
+                ]
+              ]
+            },
+            "signs": [
+              [
+                "KONTAKT",
+                1.2,
+                5.4,
+                3,
+                0.5,
+                "#a3262c",
+                "#f2ecdf",
+                "plain"
+              ],
+              [
+                "KURT HOLUM FRUKT",
+                6,
+                13.4,
+                3,
+                0.5,
+                "#e9e2cb",
+                "#3f6b3a"
+              ]
+            ],
+            "awnings": [
+              [
+                0.2,
+                21,
+                2.95,
+                "#d9d3c6",
+                "#a5383a"
+              ]
+            ],
+            "panels": [
+              [
+                17.4,
+                21,
+                0.3,
+                2.8,
+                "#dcd8cd"
+              ]
+            ]
+          },
+          "g-1": {
+            "floors": [
+              [
+                4.1,
+                1.35,
+                1.2,
+                [
+                  2.4
+                ]
+              ],
+              [
+                6.9,
+                1.35,
+                1.2,
+                [
+                  2.4
+                ]
+              ]
+            ],
+            "frame": "#ddd3b0"
+          },
+          "g1": {
+            "floors": [
+              [
+                4.1,
+                1.35,
+                1.5,
+                [
+                  2.4,
+                  6.4,
+                  10.4
+                ]
+              ],
+              [
+                6.9,
+                1.35,
+                1.5,
+                [
+                  2.4,
+                  6.4,
+                  10.4
+                ]
+              ]
+            ],
+            "frame": "#ddd3b0"
+          },
+          "l-1": {
+            "floors": [
+              [
+                4.1,
+                1.35,
+                1.2,
+                [
+                  2,
+                  5,
+                  8
+                ]
+              ],
+              [
+                6.9,
+                1.35,
+                1.2,
+                [
+                  2,
+                  5,
+                  8
+                ]
+              ]
+            ],
+            "frame": "#ddd3b0"
+          }
+        }
+      }
+    },
+    {
+      "box": [
+        1363.9,
+        3125,
+        1.2,
+        12.4,
+        5.4,
+        9.6,
+        9.9
+      ],
+      "shape": "flat",
+      "wall": "#8d6455",
+      "roof": "#5b5552",
+      "parts": {
+        "plinth": 0.2,
+        "chimneys": [],
+        "wallKind": 6,
+        "flat": {
+          "edge": "#cbc6ba",
+          "high": 0.35,
+          "over": 0.05
+        },
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                1.2,
+                1.2,
+                1.35,
+                [
+                  2,
+                  5,
+                  8,
+                  10.6
+                ]
+              ],
+              [
+                4.1,
+                1.35,
+                1.2,
+                [
+                  2,
+                  5,
+                  8,
+                  10.6
+                ]
+              ],
+              [
+                6.9,
+                1.35,
+                1.2,
+                [
+                  2,
+                  5,
+                  8,
+                  10.6
+                ]
+              ]
+            ],
+            "frame": "#ddd3b0"
+          },
+          "g1": {},
+          "g-1": {},
+          "l1": {}
+        }
+      }
+    }
+  ]
+}
