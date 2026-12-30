@@ -1,0 +1,53 @@
+{
+  "id": "HORTEN-090",
+  "title": "Hvitt hus med mansardtak i Apotekergata",
+  "facts": [
+    "Hvitt hus med brutt tak og gavl mot havna",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/3272da8e357bcd063e8f620888ce6cb5)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Hvem som bodde i huset, og når det ble bygd", "Sidene som ikke synes på bildet, er antatt"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [1905.9, 3499.8, -0.73, 9.6, 8.6, 3.3, 8.6],
+      "shape": "gable",
+      "wall": "#f0ebe0",
+      "roof": "#857872",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "knee": [1.1, 6.3],
+        "chimneys": [[1, 0, "brick"]],
+        "fronts": {
+          "g1": {
+            "floors": [
+              [1.0, 1.3, 1.3, [2.6]],
+              [4.2, 1.3, 1.3, [4.3]]
+            ],
+            "frame": "#efebe0"
+          },
+          "l1": {
+            "floors": [[1.0, 1.3, 1.05, 2]],
+            "frame": "#efebe0"
+          },
+          "l-1": {
+            "floors": [[1.0, 1.3, 1.05, 3]],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [1.0, 1.3, 1.05, 2],
+              [4.2, 1.3, 1.1, [4.3]]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ]
+}
