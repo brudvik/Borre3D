@@ -1,0 +1,56 @@
+{
+  "id": "HORTEN-113",
+  "title": "Beige murhus i Skippergata",
+  "facts": [
+    "Smalt murhus med gavl mot øst, grå underdel og en blå lampe over døra",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ad0b8715b313660445959426397b3173)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hvem som bodde i huset, og når det ble bygd", "Sidene som ikke synes på bildet, er antatt"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [1739.6, 3792.6, -0.22, 12, 7.6, 5.6, 8],
+      "shape": "gable",
+      "wall": "#d3c8ab",
+      "roof": "#7b7168",
+      "street": "l-1",
+      "parts": {
+        "chimneys": [[1, 0, "brick"]],
+        "plinth": 0.4,
+        "wallKind": 5,
+        "boarded": false,
+        "fronts": {
+          "l-1": {
+            "floors": [[3.5, 1.4, 1.0, [1.8, 4.4, 7.4, 10]]],
+            "frame": "#efebe0",
+            "base": [2.7, "#9b9484", 5],
+            "shop": {
+              "high": 2.4,
+              "wood": "#5b4a3c",
+              "openings": [
+                ["D", 5, 6],
+                ["w", 1.4, 3],
+                ["w", 8, 9.6]
+              ]
+            },
+            "signs": []
+          },
+          "g1": {
+            "floors": [[3.4, 1.5, 1.0, [4]]],
+            "frame": "#efebe0",
+            "base": [2.7, "#9b9484", 5]
+          },
+          "g-1": {},
+          "l1": {
+            "floors": [[3.5, 1.4, 1.0, 3]],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ]
+}
