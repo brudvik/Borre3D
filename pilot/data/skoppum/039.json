@@ -1,0 +1,41 @@
+{
+  "id": "SKOPPUM-039",
+  "title": "Hus med fløy i Pauliveien",
+  "facts": ["Lyst hus med en fløy mot sør og to piper, ved svingen i Pauliveien", "En innhegning lå mot vest"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "address": "Pauliveien 9",
+  "property": "46/46",
+  "buildings": [
+    {
+      "box": [-2834.2, 416.7, -0.07, 15, 7.8, 3.5, 6.4],
+      "shape": "gable",
+      "wall": "#d8d2c0",
+      "roof": "#aca9a1",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[1, 1.4, "brick"], [-1.6, 0.2, "brick"]],
+        "wings": [
+          {
+            "from": -5.4,
+            "to": 3,
+            "out": 6,
+            "eave": 3.5,
+            "ridge": 6.3,
+            "features": [["F", 0.25, 1], ["F", 0.7, 1]]
+          }
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [[[-2841.9, 416.5], [-2848.4, 415], [-2848.0, 410], [-2844.4, 401.6], [-2840.4, 402.5]], "pickets", 1]
+    ]
+  },
+  "replaces": [[-2833.5, 413.4]]
+}
