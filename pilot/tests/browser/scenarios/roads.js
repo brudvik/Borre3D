@@ -23,16 +23,17 @@ export default async function ({ pilot, check }) {
     [-334, 74, -326, 84], // the gravel up to the house at Sandeveien 23
   ];
   const isYard = (x, y) => YARDS.some(([w, s, e, n]) => x > w && x < e && y > s && y < n);
-  // At the bus factory the gravel goes on under the floors of the halls, and chassis stand in rows in the yard: the
-  // middle, the direction, and how far this reaches along and across it.
-  const BUS_YARDS = [
+  // At the bus factory the gravel goes on under the floors, and chassis stand in rows in the yard: a place,
+  // the direction, and how far this reaches along and across it.
+  const OPEN_FLOORS = [
     [533.4, 1833.1, 1.1825, -42, 72, -15.5, 30],
     [495.7, 1921.5, -0.38, -31.5, 31.5, -12.5, 12.5],
     [505.6, 1891.1, -0.38, -11.5, 11.5, -14.2, 20.5],
     [487.6, 1868.2, -0.36, -9, 9, -4.5, 4.5],
+    [918.1, 3436.1, 0.158, -34, 42, -30, 5], // the hospital, its yard, and the canopy at the door
   ];
-  const isBusYard = (x, y) =>
-    BUS_YARDS.some(([east, north, angle, from, to, left, right]) => {
+  const isOpenFloor = (x, y) =>
+    OPEN_FLOORS.some(([east, north, angle, from, to, left, right]) => {
       const [cos, sin, dx, dy] = [Math.cos(angle), Math.sin(angle), x - east, y - north];
       const [along, across] = [dx * cos + dy * sin, dx * sin - dy * cos];
       return along > from && along < to && across > left && across < right;
@@ -140,7 +141,7 @@ export default async function ({ pilot, check }) {
           isQuay(x, y) ||
           isPavement(x, y) ||
           isYard(x, y) ||
-          isBusYard(x, y)
+          isOpenFloor(x, y)
         )
           continue;
         if (!pilot.isFree(x, y) && !blocked.some(([a, b]) => Math.hypot(a - x, b - y) < 3))
