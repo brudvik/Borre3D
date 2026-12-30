@@ -1,0 +1,23 @@
+{
+  "id": "SKOPPUM-062",
+  "title": "Sørligste huset på rekka i vest",
+  "facts": ["Lyst hus med lyst tak, det sørligste på rekka"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "address": "Tunveien 45",
+  "property": "47/20",
+  "buildings": [
+    {
+      "box": [-2964.7, 293.4, 1.78, 13.6, 9, 3.8, 6.8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#aca9a1",
+      "parts": { "plinth": 0.6, "chimneys": [[0.8, -0.4, "brick"]] }
+    }
+  ],
+  "replaces": [[-2963.7, 292.8]]
+}
