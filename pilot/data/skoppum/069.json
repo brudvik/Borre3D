@@ -1,0 +1,21 @@
+{
+  "id": "SKOPPUM-069",
+  "title": "Hus i skogkanten ved jordet",
+  "facts": ["Lite hus med lys takflate mot øst, der stien går inn i skogen"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "buildings": [
+    {
+      "box": [-2971.8, 546.8, 1.309, 9.6, 8, 3.4, 6.2],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#8f8c86",
+      "parts": { "plinth": 0.5, "chimneys": [[0, 0, "brick"]] }
+    }
+  ],
+  "garden": { "trees": [["spruce", -2984.4, 556, 12], ["spruce", -2982.4, 563, 12], ["spruce", -2974.4, 560, 12]] }
+}
