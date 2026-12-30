@@ -74,7 +74,7 @@ export const OLD_HOUSE = new RegExp(
   `^(${[
     'rodtak\\d?|villa_valm|hvitgaard|vaaning|floy|dragevilla|sveitser|hvit_ark|lite_hvitt|hvit_vest',
     'blodbok|hvit_nv2?|vei[12]|hjorne|stor[12]|langhus|sor[1-4]|v_gulvilla|v_gulfloy|v_rodgavl',
-    'v_villa|v_hvitlite|v_langhvit|n_ved_kirken|n_sande1|n_k_uthus|graatt|n_hallgaard|n_hallhvit',
+    'v_villa|v_hvitlite|v_langhvit|n_ved_kirken|n_sande1|n_k_uthus|n_hallgaard|n_hallhvit',
     'n_hall19|vold|vold_(langhus|tomanns|nord|sor|sorfloy|villa|vest)',
   ].join('|')})$`,
 );
@@ -82,7 +82,7 @@ export const OLD_HOUSE = new RegExp(
 /** Names of outbuildings: no plinth, and few windows. The house by Vadlatun turned out to be a dwelling. */
 export const OUTBUILDING = new RegExp(
   `^(?!n_k_uthus$).*(${[
-    'uthus|bod|skur|skjul|garasje|laave|rodlite|gods|stabbur|n_g_|anneks|sorgar|stikk_gar|fjos|drift|n_a122b',
+    'uthus|bod|skur|skjul|garasje|laave|rodlite|gods|stabbur|n_g_|sorgar|stikk_gar|fjos|drift|n_a122b',
     'ved_kirken_b|hvit349|v_langtak|verksted|sor4[03]6|sande1b',
   ].join('|')})`,
 );

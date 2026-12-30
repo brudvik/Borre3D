@@ -14,7 +14,7 @@
       "lyshus",
       "anneks"
     ],
-    "titles": {"outbuilding": "Uthus", "house": "Bolighus", "small": "Mindre bygning"},
+    "titles": { "outbuilding": "Uthus", "house": "Bolighus", "small": "Mindre bygning" },
     "photoFact": "Plass, størrelse og takhøyde er målt i flyfotoet, og fasadene er klippet ut av det.",
     "mapFact": "Plass og grunnflate er fra kartet fra 1964. Høyden er anslått av skyggen, og vinduene er antatt.",
     "photoSources": {
@@ -40,9 +40,7 @@
         "Widerøes skråfoto nr. 128831 og 128833 fra 24. juni 1959",
         "Flyfoto fra 1954 og 18. mai 1964, Norge i bilder"
       ],
-      "missing": [
-        "Når huset ble bygd"
-      ],
+      "missing": ["Når huset ble bygd"],
       "basis": "photo"
     },
     "withoutColours": [
@@ -87,7 +85,11 @@
       "Haugen skal ha vært gravd ut uten at det ble funnet noe (Borreminne 2002).",
       "Trær og høyt gras på haugen og den nyharvede åkeren rundt følger flyfotoet fra 18. mai 1964. Hvor hvert tre sto, og hva slags trær det var, er antatt."
     ],
-    "namedSources": ["Kartverkets terrengmodell og stedsnavn", "Flyfoto 18. mai 1964, ©norgeibilder.no", "Borreminne 2002, s. 30–31"],
+    "namedSources": [
+      "Kartverkets terrengmodell og stedsnavn",
+      "Flyfoto 18. mai 1964, ©norgeibilder.no",
+      "Borreminne 2002, s. 30–31"
+    ],
     "sources": ["Kartverkets terrengmodell", "Borreminne 1991, s. 37–47"],
     "missing": ["Haugnummer etter arkeologenes kart", "Bilder fra rundt 1960"]
   },
@@ -120,9 +122,7 @@
         "Widerøes skråfoto nr. 115424 og 115425 fra 1963",
         "Flyfoto 18. mai 1964, Norge i bilder"
       ],
-      "missing": [
-        "Hva huset ble brukt til i 1960"
-      ]
+      "missing": ["Hva huset ble brukt til i 1960"]
     },
     "vold_drift": {
       "title": "Driftsbygningen på Vold",
@@ -135,9 +135,7 @@
         "Widerøes skråfoto nr. 115424 og 115425 fra 1963",
         "Flyfoto 18. mai 1964, Norge i bilder"
       ],
-      "missing": [
-        "Hva de ulike delene ble brukt til"
-      ]
+      "missing": ["Hva de ulike delene ble brukt til"]
     },
     "vold_fjos": {
       "title": "Uthuset på Vold",
@@ -150,9 +148,7 @@
         "Widerøes skråfoto nr. 115424 og 115425 fra 1963",
         "Flyfoto 18. mai 1964, Norge i bilder"
       ],
-      "missing": [
-        "Om dette var fjøset"
-      ]
+      "missing": ["Om dette var fjøset"]
     },
     "vold_tomanns": {
       "title": "Hvitt hus på Vold",
@@ -164,9 +160,7 @@
         "Widerøes skråfoto nr. 115424 og 115425 fra 1963",
         "Flyfoto 18. mai 1964, Norge i bilder"
       ],
-      "missing": [
-        "Hvem som bodde her i 1960"
-      ]
+      "missing": ["Hvem som bodde her i 1960"]
     },
     "vold_nord": {
       "title": "Det nordligste huset på Vold",
@@ -178,9 +172,7 @@
         "Widerøes skråfoto nr. 115424 og 115425 fra 1963",
         "Flyfoto 18. mai 1964, Norge i bilder"
       ],
-      "missing": [
-        "Hvem som bodde her i 1960"
-      ]
+      "missing": ["Hvem som bodde her i 1960"]
     },
     "vold_uthus": {
       "title": "Uthus på Vold",
@@ -192,9 +184,7 @@
         "Widerøes skråfoto nr. 115424 og 115425 fra 1963",
         "Flyfoto 18. mai 1964, Norge i bilder"
       ],
-      "missing": [
-        "Hva det ble brukt til"
-      ]
+      "missing": ["Hva det ble brukt til"]
     },
     "vold_bod": {
       "title": "Bod på Vold",
@@ -206,9 +196,7 @@
         "Widerøes skråfoto nr. 115424 og 115425 fra 1963",
         "Flyfoto 18. mai 1964, Norge i bilder"
       ],
-      "missing": [
-        "Hva den ble brukt til"
-      ]
+      "missing": ["Hva den ble brukt til"]
     },
     "vold_sor": {
       "title": "Bolighus sør for Vold",
@@ -221,9 +209,7 @@
         "Widerøes skråfoto nr. 115424 og 115425 fra 1963",
         "Flyfoto 18. mai 1964, Norge i bilder"
       ],
-      "missing": [
-        "Hvem som bodde her i 1960"
-      ]
+      "missing": ["Hvem som bodde her i 1960"]
     },
     "vold_sorfloy": {
       "title": "Fløy med garasjer sør for Vold",
@@ -236,9 +222,7 @@
         "Widerøes skråfoto nr. 115424 og 115425 fra 1963",
         "Flyfoto 18. mai 1964, Norge i bilder"
       ],
-      "missing": [
-        "Hva fløya ble brukt til"
-      ]
+      "missing": ["Hva fløya ble brukt til"]
     },
     "vold_sorbod": {
       "title": "Skur sør for Vold",
@@ -250,9 +234,7 @@
         "Widerøes skråfoto nr. 115424 og 115425 fra 1963",
         "Flyfoto 18. mai 1964, Norge i bilder"
       ],
-      "missing": [
-        "Hva det ble brukt til"
-      ]
+      "missing": ["Hva det ble brukt til"]
     },
     "vold_soruthus": {
       "title": "Brunt uthus sør for Vold",
@@ -264,9 +246,7 @@
         "Widerøes skråfoto nr. 115424 og 115425 fra 1963",
         "Flyfoto 18. mai 1964, Norge i bilder"
       ],
-      "missing": [
-        "Hva det ble brukt til"
-      ]
+      "missing": ["Hva det ble brukt til"]
     },
     "vold_villa": {
       "title": "Hvit villa sør for Vold",
@@ -278,9 +258,7 @@
         "Widerøes skråfoto nr. 115424 og 115425 fra 1963",
         "Flyfoto 18. mai 1964, Norge i bilder"
       ],
-      "missing": [
-        "Hvem som bodde her i 1960"
-      ]
+      "missing": ["Hvem som bodde her i 1960"]
     },
     "vold_vest": {
       "title": "Hvitt hus med rødt tak vest for veien",
@@ -292,21 +270,15 @@
         "Widerøes skråfoto nr. 115424 og 115425 fra 1963",
         "Flyfoto 18. mai 1964, Norge i bilder"
       ],
-      "missing": [
-        "Hvem som bodde her i 1960"
-      ]
+      "missing": ["Hvem som bodde her i 1960"]
     },
     "n_a147": {
       "title": "Tomt",
       "facts": [
         "Flyfotoet fra 19. juli 1960 viser bare en ubebygd tomt her. Huset som står på dagens kart, kom senere."
       ],
-      "sources": [
-        "Widerøes fargebilder fra 19. juli 1960"
-      ],
-      "missing": [
-        "Når huset ble bygd"
-      ]
+      "sources": ["Widerøes fargebilder fra 19. juli 1960"],
+      "missing": ["Når huset ble bygd"]
     },
     "villa_valm": {
       "title": "Kommunens kontorbygning, senere lensmannsgård",
@@ -329,10 +301,7 @@
       "facts": [
         "Arken, glassverandaen og vinduene er tegnet etter flyfotoet fra 1960 og sammenlignet med eldre bilder."
       ],
-      "sources": [
-        "Widerøes fargebilde nr. 2594 fra 1960",
-        "Facebook-gruppen «Du vet du kommer fra Borre»"
-      ]
+      "sources": ["Widerøes fargebilde nr. 2594 fra 1960", "Facebook-gruppen «Du vet du kommer fra Borre»"]
     },
     "vaaning": {
       "title": "Klokkergården, den gamle skolen",
@@ -347,9 +316,7 @@
         "Borreminne 2000, s. 40–41",
         "Bilde fra materialet til Borreboka"
       ],
-      "missing": [
-        "Når skolekontoret holdt til her"
-      ]
+      "missing": ["Når skolekontoret holdt til her"]
     },
     "stor1": {
       "title": "Amundsens landhandel",
@@ -380,17 +347,51 @@
     "graatt": {
       "title": "Harald Wivestads forretning",
       "facts": [
-        "Butikken er tegnet etter et svart-hvitt bilde uten årstall. Fargene på skilt og dører er antatt.",
-        "Adresseboka fra 1960/61 har Harald Wivestad som landhandler i Borre. Her ble kundene fortsatt ekspedert over disk, mens Amundsen rett over veien hadde gått over til selvbetjening.",
-        "Telefonnummeret var Horten 7222."
+        "Harald Wivestad drev landhandel her, med «assortert landhandleri» i annonsen fra 1957 og telefon Horten 7222. Han står i handelskalenderen for 1964, så butikken var i drift det året.",
+        "Her ble kundene ekspedert over disk, mens Amundsen rett over veien hadde gått over til selvbetjening.",
+        "I mars 1954 ble dypfryst fisk og grønt vist fram i butikken. Før jul 1963 annonserte Wivestad med kaffe «De må prøve», frisk og hermetisk frukt, julegodter og knask.",
+        "Forsiden er målt i et svart-hvitt bilde av et 17. mai-tog, uten årstall: skiltet på fem meter, de to utstillingsvinduene, døra, lyktskiltet og de små skiltene. Gavlen, taket, baksiden og bislaget er målt i to flyfoto fra 1960.",
+        "Huset er flyttet og gjort større etter flyfotoet fra 18. mai 1964 og dagens kart. Før stod det nesten fem meter for langt mot nordvest.",
+        "Fargene på skiltene er antatt, og det som står på de små skiltene, kan ikke leses. Disken, hyllene og varene innenfor vinduene er også antatt. En kan ikke gå inn."
       ],
       "sources": [
         "Facebook-gruppen «Du vet du kommer fra Borre»",
-        "Adressebok for Vestfold fylke og Drammen 1958/59, s. 572, Nasjonalbiblioteket",
-        "Adressebok for Vestfold fylke og Drammen 1960/61, s. 559, Nasjonalbiblioteket",
+        "Widerøes fargebilder nr. 2594 og 2595 fra 19. juli 1960, Nasjonalbiblioteket",
+        "Flyfoto fra 18. mai 1964, Kartverket",
+        "Norges handels-kalender 1964, Borre, Nasjonalbiblioteket",
+        "Gjengangeren 30. mars 1954 s. 5, 29. juni 1957 s. 5 og 13. desember 1963 s. 5",
+        "Adressebok for Vestfold fylke og Drammen 1958/59, s. 572, og 1960/61, s. 559, Nasjonalbiblioteket",
         "Borreminne 2020, s. 155"
       ],
-      "missing": ["Fargene på skilt og dører"]
+      "missing": [
+        "Fargene på skiltene, og hva som står på de små skiltene",
+        "Bilder fra innsiden av butikken",
+        "Vestveggen, som ingen av bildene viser",
+        "Når huset ble bygd, og når butikken åpnet og stengte"
+      ]
+    },
+    "anneks": {
+      "title": "Garasjen til Harald Wivestads forretning",
+      "facts": [
+        "Den lange, hvite bygningen har grønn garasjeport og tre grønne dører mot gårdsplassen, og en lav del med flatt tak i enden. Alt er målt i to flyfoto fra 1960.",
+        "Plassen er fra flyfotoet fra 18. mai 1964, og grunnrisset stemmer med dagens kart.",
+        "Gårdsplassen var gruslagt, med frukttrær langs kanten. At bygningen hørte til butikken, er antatt fordi de deler gårdsplass."
+      ],
+      "sources": [
+        "Widerøes fargebilder nr. 2594 og 2595 fra 19. juli 1960, Nasjonalbiblioteket",
+        "Flyfoto fra 18. mai 1964, Kartverket",
+        "Dagens kart"
+      ],
+      "missing": ["Hva de ulike rommene ble brukt til", "Baksiden mot vest"]
+    },
+    "wivestad_skjul": {
+      "title": "Skjul i hagen bak landhandelen",
+      "facts": [
+        "Skjulet er seks meter langt og har lyst tak i flyfotoet fra 18. mai 1964. Høyden er anslått av skyggen.",
+        "I bildene fra 1960 er plassen skjult bak ei stor bjørk, så det er ikke kjent om skjulet stod der da. Fargen på veggene og døra er antatt."
+      ],
+      "sources": ["Flyfoto fra 18. mai 1964, Kartverket"],
+      "missing": ["Hva skjulet ble brukt til", "Når det kom", "Bilder fra bakken"]
     },
     "hjorne": {
       "title": "Huset der løytnant Dons bodde",
@@ -549,7 +550,10 @@
       "facts": [
         "Tegnet etter flyfoto fra 24. juni 1959. Plassen er målt i flyfotoet fra 1964 og stemmer med dagens kart."
       ],
-      "sources": ["Widerøe 128831 (1959)", "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"]
+      "sources": [
+        "Widerøe 128831 (1959)",
+        "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+      ]
     },
     "prest_laave": {
       "title": "Borre prestegård, låven",
@@ -589,10 +593,7 @@
         "Adressebok for Vestfold fylke og Drammen 1958/59, s. 555, Nasjonalbiblioteket",
         "Adressebok for Vestfold fylke og Drammen 1962/63, s. 539, Nasjonalbiblioteket"
       ],
-      "missing": [
-        "Når stasjonen ble malt rød",
-        "Hvor telefonkiosken sto"
-      ]
+      "missing": ["Når stasjonen ble malt rød", "Hvor telefonkiosken sto"]
     },
     "stasjon_b": {
       "title": "Borre stasjon, godsdelen",
@@ -623,30 +624,22 @@
     },
     "n_g_floy": {
       "title": "Gannestad, fløyen",
-      "facts": [
-        "Hører til den gamle fogdegården. Plass og grunnflate er fra kartet fra 1964 og skråfoto."
-      ],
+      "facts": ["Hører til den gamle fogdegården. Plass og grunnflate er fra kartet fra 1964 og skråfoto."],
       "sources": ["Kart fra 1964", "Facebook-bildene fb_borre_084, 085 og 086"]
     },
     "n_g_vest": {
       "title": "Gannestad, uthuset i vest",
-      "facts": [
-        "Hører til den gamle fogdegården. Plass og grunnflate er fra kartet fra 1964 og skråfoto."
-      ],
+      "facts": ["Hører til den gamle fogdegården. Plass og grunnflate er fra kartet fra 1964 og skråfoto."],
       "sources": ["Kart fra 1964", "Facebook-bildene fb_borre_084, 085 og 086"]
     },
     "n_g_uthus": {
       "title": "Gannestad, uthuset",
-      "facts": [
-        "Hører til den gamle fogdegården. Plass og grunnflate er fra kartet fra 1964 og skråfoto."
-      ],
+      "facts": ["Hører til den gamle fogdegården. Plass og grunnflate er fra kartet fra 1964 og skråfoto."],
       "sources": ["Kart fra 1964", "Facebook-bildene fb_borre_084, 085 og 086"]
     },
     "n_g_stabbur": {
       "title": "Gannestad, stabburet",
-      "facts": [
-        "Hører til den gamle fogdegården. Plass og grunnflate er fra kartet fra 1964 og skråfoto."
-      ],
+      "facts": ["Hører til den gamle fogdegården. Plass og grunnflate er fra kartet fra 1964 og skråfoto."],
       "sources": ["Kart fra 1964", "Facebook-bildene fb_borre_084, 085 og 086"]
     },
     "n_hall361": {
@@ -654,10 +647,7 @@
       "facts": [
         "Formen er tegnet etter skråfotoet fra 24. juni 1959. Plassen er fra flyfotoet fra 1964. Fargene er antatt, for begge bildene er svart-hvite."
       ],
-      "sources": [
-        "Widerøes skråfoto nr. 128834 fra 24. juni 1959",
-        "Flyfoto 18. mai 1964, Norge i bilder"
-      ],
+      "sources": ["Widerøes skråfoto nr. 128834 fra 24. juni 1959", "Flyfoto 18. mai 1964, Norge i bilder"],
       "missing": [
         "Hvem som bodde her eller eide bygningen",
         "Når den ble bygd",
@@ -670,10 +660,7 @@
       "facts": [
         "Formen er tegnet etter skråfotoet fra 24. juni 1959. Plassen er fra flyfotoet fra 1964. Fargene er antatt, for begge bildene er svart-hvite."
       ],
-      "sources": [
-        "Widerøes skråfoto nr. 128834 fra 24. juni 1959",
-        "Flyfoto 18. mai 1964, Norge i bilder"
-      ],
+      "sources": ["Widerøes skråfoto nr. 128834 fra 24. juni 1959", "Flyfoto 18. mai 1964, Norge i bilder"],
       "missing": [
         "Hvem som bodde her eller eide bygningen",
         "Når den ble bygd",
@@ -686,10 +673,7 @@
       "facts": [
         "Formen er tegnet etter skråfotoet fra 24. juni 1959. Plassen er fra flyfotoet fra 1964. Fargene er antatt, for begge bildene er svart-hvite."
       ],
-      "sources": [
-        "Widerøes skråfoto nr. 128834 fra 24. juni 1959",
-        "Flyfoto 18. mai 1964, Norge i bilder"
-      ],
+      "sources": ["Widerøes skråfoto nr. 128834 fra 24. juni 1959", "Flyfoto 18. mai 1964, Norge i bilder"],
       "missing": [
         "Hvem som bodde her eller eide bygningen",
         "Når den ble bygd",
@@ -702,10 +686,7 @@
       "facts": [
         "Formen er tegnet etter skråfotoet fra 24. juni 1959. Plassen er fra flyfotoet fra 1964. Fargene er antatt, for begge bildene er svart-hvite."
       ],
-      "sources": [
-        "Widerøes skråfoto nr. 128834 fra 24. juni 1959",
-        "Flyfoto 18. mai 1964, Norge i bilder"
-      ],
+      "sources": ["Widerøes skråfoto nr. 128834 fra 24. juni 1959", "Flyfoto 18. mai 1964, Norge i bilder"],
       "missing": [
         "Hvem som bodde her eller eide bygningen",
         "Når den ble bygd",
@@ -718,10 +699,7 @@
       "facts": [
         "Formen er tegnet etter skråfotoet fra 24. juni 1959. Plassen er fra flyfotoet fra 1964. Fargene er antatt, for begge bildene er svart-hvite."
       ],
-      "sources": [
-        "Widerøes skråfoto nr. 128834 fra 24. juni 1959",
-        "Flyfoto 18. mai 1964, Norge i bilder"
-      ],
+      "sources": ["Widerøes skråfoto nr. 128834 fra 24. juni 1959", "Flyfoto 18. mai 1964, Norge i bilder"],
       "missing": [
         "Hvem som bodde her eller eide bygningen",
         "Når den ble bygd",
@@ -734,10 +712,7 @@
       "facts": [
         "Formen er tegnet etter skråfotoet fra 24. juni 1959. Plassen er fra flyfotoet fra 1964. Fargene er antatt, for begge bildene er svart-hvite."
       ],
-      "sources": [
-        "Widerøes skråfoto nr. 128834 fra 24. juni 1959",
-        "Flyfoto 18. mai 1964, Norge i bilder"
-      ],
+      "sources": ["Widerøes skråfoto nr. 128834 fra 24. juni 1959", "Flyfoto 18. mai 1964, Norge i bilder"],
       "missing": [
         "Hvem som bodde her eller eide bygningen",
         "Når den ble bygd",
@@ -750,10 +725,7 @@
       "facts": [
         "Formen er tegnet etter skråfotoet fra 24. juni 1959. Plassen er fra flyfotoet fra 1964. Fargene er antatt, for begge bildene er svart-hvite."
       ],
-      "sources": [
-        "Widerøes skråfoto nr. 128834 fra 24. juni 1959",
-        "Flyfoto 18. mai 1964, Norge i bilder"
-      ],
+      "sources": ["Widerøes skråfoto nr. 128834 fra 24. juni 1959", "Flyfoto 18. mai 1964, Norge i bilder"],
       "missing": [
         "Hvem som bodde her eller eide bygningen",
         "Når den ble bygd",
@@ -766,10 +738,7 @@
       "facts": [
         "Formen er tegnet etter skråfotoet fra 24. juni 1959. Plassen er fra flyfotoet fra 1964. Fargene er antatt, for begge bildene er svart-hvite."
       ],
-      "sources": [
-        "Widerøes skråfoto nr. 128834 fra 24. juni 1959",
-        "Flyfoto 18. mai 1964, Norge i bilder"
-      ],
+      "sources": ["Widerøes skråfoto nr. 128834 fra 24. juni 1959", "Flyfoto 18. mai 1964, Norge i bilder"],
       "missing": [
         "Hvem som bodde her eller eide bygningen",
         "Når den ble bygd",
@@ -782,10 +751,7 @@
       "facts": [
         "Formen er tegnet etter skråfotoet fra 24. juni 1959. Plassen er fra flyfotoet fra 1964. Fargene er antatt, for begge bildene er svart-hvite."
       ],
-      "sources": [
-        "Widerøes skråfoto nr. 128834 fra 24. juni 1959",
-        "Flyfoto 18. mai 1964, Norge i bilder"
-      ],
+      "sources": ["Widerøes skråfoto nr. 128834 fra 24. juni 1959", "Flyfoto 18. mai 1964, Norge i bilder"],
       "missing": [
         "Hvem som bodde her eller eide bygningen",
         "Når den ble bygd",
@@ -798,10 +764,7 @@
       "facts": [
         "Formen er tegnet etter skråfotoet fra 24. juni 1959. Plassen er fra flyfotoet fra 1964. Fargene er antatt, for begge bildene er svart-hvite."
       ],
-      "sources": [
-        "Widerøes skråfoto nr. 128834 fra 24. juni 1959",
-        "Flyfoto 18. mai 1964, Norge i bilder"
-      ],
+      "sources": ["Widerøes skråfoto nr. 128834 fra 24. juni 1959", "Flyfoto 18. mai 1964, Norge i bilder"],
       "missing": [
         "Hvem som bodde her eller eide bygningen",
         "Når den ble bygd",
@@ -814,10 +777,7 @@
       "facts": [
         "Formen er tegnet etter skråfotoet fra 24. juni 1959. Plassen er fra flyfotoet fra 1964. Fargene er antatt, for begge bildene er svart-hvite."
       ],
-      "sources": [
-        "Widerøes skråfoto nr. 128834 fra 24. juni 1959",
-        "Flyfoto 18. mai 1964, Norge i bilder"
-      ],
+      "sources": ["Widerøes skråfoto nr. 128834 fra 24. juni 1959", "Flyfoto 18. mai 1964, Norge i bilder"],
       "missing": [
         "Hvem som bodde her eller eide bygningen",
         "Når den ble bygd",
@@ -830,10 +790,7 @@
       "facts": [
         "Formen er tegnet etter skråfotoet fra 24. juni 1959. Plassen er fra flyfotoet fra 1964. Fargene er antatt, for begge bildene er svart-hvite."
       ],
-      "sources": [
-        "Widerøes skråfoto nr. 128834 fra 24. juni 1959",
-        "Flyfoto 18. mai 1964, Norge i bilder"
-      ],
+      "sources": ["Widerøes skråfoto nr. 128834 fra 24. juni 1959", "Flyfoto 18. mai 1964, Norge i bilder"],
       "missing": [
         "Hvem som bodde her eller eide bygningen",
         "Når den ble bygd",
@@ -846,10 +803,7 @@
       "facts": [
         "Formen er tegnet etter skråfotoet fra 24. juni 1959. Plassen er fra flyfotoet fra 1964. Fargene er antatt, for begge bildene er svart-hvite."
       ],
-      "sources": [
-        "Widerøes skråfoto nr. 128834 fra 24. juni 1959",
-        "Flyfoto 18. mai 1964, Norge i bilder"
-      ],
+      "sources": ["Widerøes skråfoto nr. 128834 fra 24. juni 1959", "Flyfoto 18. mai 1964, Norge i bilder"],
       "missing": [
         "Hvem som bodde her eller eide bygningen",
         "Når den ble bygd",
@@ -862,10 +816,7 @@
       "facts": [
         "Formen er tegnet etter skråfotoet fra 24. juni 1959. Plassen er fra flyfotoet fra 1964. Fargene er antatt, for begge bildene er svart-hvite."
       ],
-      "sources": [
-        "Widerøes skråfoto nr. 128834 fra 24. juni 1959",
-        "Flyfoto 18. mai 1964, Norge i bilder"
-      ],
+      "sources": ["Widerøes skråfoto nr. 128834 fra 24. juni 1959", "Flyfoto 18. mai 1964, Norge i bilder"],
       "missing": [
         "Hvem som bodde her eller eide bygningen",
         "Når den ble bygd",
@@ -878,10 +829,7 @@
       "facts": [
         "Formen er tegnet etter skråfotoet fra 24. juni 1959. Plassen er fra flyfotoet fra 1964. Fargene er antatt, for begge bildene er svart-hvite."
       ],
-      "sources": [
-        "Widerøes skråfoto nr. 128834 fra 24. juni 1959",
-        "Flyfoto 18. mai 1964, Norge i bilder"
-      ],
+      "sources": ["Widerøes skråfoto nr. 128834 fra 24. juni 1959", "Flyfoto 18. mai 1964, Norge i bilder"],
       "missing": [
         "Hvem som bodde her eller eide bygningen",
         "Når den ble bygd",
@@ -894,10 +842,7 @@
       "facts": [
         "Formen er tegnet etter skråfotoet fra 24. juni 1959. Plassen er fra flyfotoet fra 1964. Fargene er antatt, for begge bildene er svart-hvite."
       ],
-      "sources": [
-        "Widerøes skråfoto nr. 128834 fra 24. juni 1959",
-        "Flyfoto 18. mai 1964, Norge i bilder"
-      ],
+      "sources": ["Widerøes skråfoto nr. 128834 fra 24. juni 1959", "Flyfoto 18. mai 1964, Norge i bilder"],
       "missing": [
         "Hvem som bodde her eller eide bygningen",
         "Når den ble bygd",
@@ -910,10 +855,7 @@
       "facts": [
         "Formen er tegnet etter skråfotoet fra 24. juni 1959. Plassen er fra flyfotoet fra 1964. Fargene er antatt, for begge bildene er svart-hvite."
       ],
-      "sources": [
-        "Widerøes skråfoto nr. 128834 fra 24. juni 1959",
-        "Flyfoto 18. mai 1964, Norge i bilder"
-      ],
+      "sources": ["Widerøes skråfoto nr. 128834 fra 24. juni 1959", "Flyfoto 18. mai 1964, Norge i bilder"],
       "missing": [
         "Hvem som bodde her eller eide bygningen",
         "Når den ble bygd",
@@ -927,10 +869,7 @@
         "Huset er med i flyfotoet fra 18. mai 1964. I skråfotoet fra 24. juni 1959 er det bare hage og åker her. Vi vet derfor ikke om det sto her i 1960.",
         "Høyde, farge og vinduer er antatt."
       ],
-      "sources": [
-        "Widerøes skråfoto nr. 128834 fra 24. juni 1959",
-        "Flyfoto 18. mai 1964, Norge i bilder"
-      ],
+      "sources": ["Widerøes skråfoto nr. 128834 fra 24. juni 1959", "Flyfoto 18. mai 1964, Norge i bilder"],
       "missing": ["Når huset ble bygd", "Hvem som bodde her"],
       "basis": "assumed"
     },
@@ -940,10 +879,7 @@
         "Huset er med i flyfotoet fra 18. mai 1964. I skråfotoet fra 24. juni 1959 ligger det en sandhaug her, så huset kan ha vært under bygging. Vi vet ikke om det sto ferdig i 1960.",
         "Høyde, farge og vinduer er antatt."
       ],
-      "sources": [
-        "Widerøes skråfoto nr. 128834 fra 24. juni 1959",
-        "Flyfoto 18. mai 1964, Norge i bilder"
-      ],
+      "sources": ["Widerøes skråfoto nr. 128834 fra 24. juni 1959", "Flyfoto 18. mai 1964, Norge i bilder"],
       "missing": ["Når huset ble bygd", "Hvem som bodde her"],
       "basis": "assumed"
     }
@@ -989,7 +925,7 @@
       ],
       "missing": ["Når mausoleet ble bygd, og hvem som tegnet det", "Mål"],
       "basis": "drawn",
-      "boxes": [{"box": [163.4, -37.2, -1.52, 5, 5, null, 6]}]
+      "boxes": [{ "box": [163.4, -37.2, -1.52, 5, 5, null, 6] }]
     },
     {
       "name": "bautaen",
@@ -1000,7 +936,7 @@
       "sources": ["Borreminne 2022", "Facebook-bilde fb_borre_072"],
       "missing": ["Navnene slik de står på hella"],
       "basis": "drawn",
-      "boxes": [{"box": [36.2, -75.5, 0, 2, 2, null, 2.8]}]
+      "boxes": [{ "box": [36.2, -75.5, 0, 2, 2, null, 2.8] }]
     },
     {
       "name": "drivhus1",
@@ -1017,8 +953,8 @@
       "missing": ["Hva som ble dyrket"],
       "basis": "drawn",
       "boxes": [
-        {"box": [-38.9, 95, 1.62, 21.5, 5, null, 3.2]},
-        {"box": [-29, 94.4, 1.79, 26.4, 6.4, null, 3.2]}
+        { "box": [-38.9, 95, 1.62, 21.5, 5, null, 3.2] },
+        { "box": [-29, 94.4, 1.79, 26.4, 6.4, null, 3.2] }
       ]
     },
     {
@@ -1034,9 +970,13 @@
         "Dagbladet, begynnelsen av 1960-årene (DigitaltMuseum 011013622721 og 011013622723)",
         "Foto fra 17. mai 1987, Svend Aage Madsen"
       ],
-      "missing": ["Når huset ble bygd", "Hva det ble brukt til i 1960", "Bilder av baksiden og av rommene inne"],
+      "missing": [
+        "Når huset ble bygd",
+        "Hva det ble brukt til i 1960",
+        "Bilder av baksiden og av rommene inne"
+      ],
       "basis": "map",
-      "boxes": [{"box": [577.1, 31.2, 1.227, 17.1, 9.3, null, 4.9]}]
+      "boxes": [{ "box": [577.1, 31.2, 1.227, 17.1, 9.3, null, 4.9] }]
     },
     {
       "name": "steinbrygga",
@@ -1048,7 +988,9 @@
         "Plankegangen, stakene og steinene i vannet er tegnet etter et avisbilde fra sommeren 1960. I april 1960 var gangveien på den søndre armen under arbeid, og der lå det 50–60 båter. Havna var så grunn at noen båter ble liggende i sølen ved lavvann."
       ],
       "sources": [
-        "Borreminne 2006, s. 26–27", "Borreminne 2016, s. 109–115", "Widerøe 32476 (20. juni 1951)",
+        "Borreminne 2006, s. 26–27",
+        "Borreminne 2016, s. 109–115",
+        "Widerøe 32476 (20. juni 1951)",
         "Flyfoto 18. mai 1964, Norge i bilder",
         "Gjengangeren 6. april 1960, s. 3, og 9. februar 1961, s. 1"
       ],
@@ -1056,8 +998,23 @@
       "basis": "drawn",
       "segments": {
         "lines": [
-          [[532, -520], [560, -546], [600, -578], [630, -602.5], [648, -612.5], [680, -593.2], [705.5, -577.2]],
-          [[682, -428], [700, -462], [722, -497], [744, -532], [746, -542], [728, -560]]
+          [
+            [532, -520],
+            [560, -546],
+            [600, -578],
+            [630, -602.5],
+            [648, -612.5],
+            [680, -593.2],
+            [705.5, -577.2]
+          ],
+          [
+            [682, -428],
+            [700, -462],
+            [722, -497],
+            [744, -532],
+            [746, -542],
+            [728, -560]
+          ]
         ],
         "width": 8,
         "ground": 0,
@@ -1103,7 +1060,7 @@
       ],
       "missing": ["Bilder av bommene og lyssignalene", "Opptak av klokkene"],
       "basis": "assumed",
-      "boxes": [{"box": [334, 219.3, 1.169, 14, 9, null, 2.2], "groundAt": [334, 219]}]
+      "boxes": [{ "box": [334, 219.3, 1.169, 14, 9, null, 2.2], "groundAt": [334, 219] }]
     },
     {
       "name": "startstotten",
@@ -1120,7 +1077,7 @@
       ],
       "missing": ["Når støtten ble flyttet", "Nærbilder fra den gamle plassen"],
       "basis": "drawn",
-      "boxes": [{"box": [-226.2, -273, 0.46, 1, 0.9, null, 2.75]}]
+      "boxes": [{ "box": [-226.2, -273, 0.46, 1, 0.9, null, 2.75] }]
     },
     {
       "name": "skoppum_stasjon",
@@ -1145,9 +1102,9 @@
       "missing": ["Fargen rundt 1960", "Hva lampene og klokka hang på", "Bilder fra rommene inne"],
       "basis": "drawn",
       "boxes": [
-        {"box": [-2607.4, 1171.8, 1.459, 14.5, 9.4, null, 9]},
-        {"box": [-2609.8, 1161, 1.459, 5.2, 9.6, null, 5.6]},
-        {"box": [-2613.8, 1130.5, 1.459, 8.7, 8.8, null, 6.3]}
+        { "box": [-2607.4, 1171.8, 1.459, 14.5, 9.4, null, 9] },
+        { "box": [-2609.8, 1161, 1.459, 5.2, 9.6, null, 5.6] },
+        { "box": [-2613.8, 1130.5, 1.459, 8.7, 8.8, null, 6.3] }
       ]
     },
     {
@@ -1165,7 +1122,7 @@
       ],
       "missing": ["Når undergangen ble bygd", "Bilder fra før rekkverket ble byttet"],
       "basis": "drawn",
-      "boxes": [{"box": [-964.4, 68.6, -0.369, 8, 6, 32.8, 2]}]
+      "boxes": [{ "box": [-964.4, 68.6, -0.369, 8, 6, 32.8, 2] }]
     },
     {
       "name": "plankebrua",
@@ -1181,7 +1138,7 @@
       ],
       "missing": ["Når brua ble bygd og revet", "Bilder fra veien"],
       "basis": "drawn",
-      "boxes": [{"box": [-1812.9, 497.5, -2.2166, 15, 5.4, 39.5, 1.6]}]
+      "boxes": [{ "box": [-1812.9, 497.5, -2.2166, 15, 5.4, 39.5, 1.6] }]
     },
     {
       "name": "bussen",
@@ -1199,7 +1156,7 @@
       ],
       "missing": ["Bilder av rutebilen på Kirkebakken", "Tidene fra Skoppum", "Hvor holdeplassene lå"],
       "basis": "drawn",
-      "boxes": [{"box": [97, 53, 0.55, 9.6, 2.5, null, 2.6]}]
+      "boxes": [{ "box": [97, 53, 0.55, 9.6, 2.5, null, 2.6] }]
     },
     {
       "name": "ferga",
@@ -1222,9 +1179,14 @@
         "Filmen «Med Mossekråka på Mossebesøk» (1950-årene), Østfoldmuseene. Brukt bare til å se på",
         "Flyfoto av Horten havn 1954 og Moss havn 1960: ©norgeibilder.no"
       ],
-      "missing": ["Hva som sto på tårnene ved rampa i Moss", "Flere bilder fra salongene, og bilder fra bildekket", "Hvilken ferge som tok hvilken avgang", "Når bilfilene i Horten ble malt opp"],
+      "missing": [
+        "Hva som sto på tårnene ved rampa i Moss",
+        "Flere bilder fra salongene, og bilder fra bildekket",
+        "Hvilken ferge som tok hvilken avgang",
+        "Når bilfilene i Horten ble malt opp"
+      ],
       "basis": "drawn",
-      "boxes": [{"box": [1922, 3286.5, -0.454, 64.2, 13.3, null, 11.4]}]
+      "boxes": [{ "box": [1922, 3286.5, -0.454, 64.2, 13.3, null, 11.4] }]
     },
     {
       "name": "sandeveien_28",
@@ -1252,11 +1214,11 @@
       ],
       "basis": "drawn",
       "boxes": [
-        {"box": [-541.7, -31.4, -0.03, 12, 9, null, 8.3]},
-        {"box": [-557, -40.4, 1.517, 19.2, 7, null, 7.8]},
-        {"box": [-535.2, -44.6, -0.27, 4.6, 3.8, null, 4.6]},
-        {"box": [-549.4, -71.4, -0.05, 5.6, 4.6, null, 3.75]},
-        {"box": [-566, -106.7, -0.62, 8, 6.6, null, 4.6]}
+        { "box": [-541.7, -31.4, -0.03, 12, 9, null, 8.3] },
+        { "box": [-557, -40.4, 1.517, 19.2, 7, null, 7.8] },
+        { "box": [-535.2, -44.6, -0.27, 4.6, 3.8, null, 4.6] },
+        { "box": [-549.4, -71.4, -0.05, 5.6, 4.6, null, 3.75] },
+        { "box": [-566, -106.7, -0.62, 8, 6.6, null, 4.6] }
       ]
     },
     {
@@ -1284,9 +1246,9 @@
       ],
       "basis": "drawn",
       "boxes": [
-        {"box": [346.3, 1713, 1.43, 30, 10.5, null, 11]},
-        {"box": [332.2, 1726.3, -0.14, 21.4, 10.6, null, 6.7]},
-        {"box": [353.6, 1673.4, -0.14, 21.4, 11.9, null, 11.5]}
+        { "box": [346.3, 1713, 1.43, 30, 10.5, null, 11] },
+        { "box": [332.2, 1726.3, -0.14, 21.4, 10.6, null, 6.7] },
+        { "box": [353.6, 1673.4, -0.14, 21.4, 11.9, null, 11.5] }
       ]
     },
     {
@@ -1296,17 +1258,10 @@
         "Gården Tveten med alleen fra Borreveien. Trærne i alleen er plantet etter et skråfoto fra 1960.",
         "Huset er tegnet i data/borre/188.json, som gjelder foran denne teksten."
       ],
-      "sources": [
-        "Widerøe 002601 (1960)",
-        "Flyfoto 18. mai 1964, Norge i bilder"
-      ],
-      "missing": [
-        "Bilder av husene på nært hold"
-      ],
+      "sources": ["Widerøe 002601 (1960)", "Flyfoto 18. mai 1964, Norge i bilder"],
+      "missing": ["Bilder av husene på nært hold"],
       "basis": "map",
-      "boxes": [
-        {"box": [441.4, 2015.2, 1.2, 13.5, 8.8, null, 7]}
-      ]
+      "boxes": [{ "box": [441.4, 2015.2, 1.2, 13.5, 8.8, null, 7] }]
     },
     {
       "name": "horten_stasjon",
@@ -1322,15 +1277,9 @@
         "NSBs register over stasjonsbygninger, 1990",
         "Flyfoto 18. mai 1964, Norge i bilder"
       ],
-      "missing": [
-        "Bilder fra innsiden",
-        "Åpningstidene rundt 1960",
-        "Detaljer på godshuset og krana"
-      ],
+      "missing": ["Bilder fra innsiden", "Åpningstidene rundt 1960", "Detaljer på godshuset og krana"],
       "basis": "drawn",
-      "boxes": [
-        {"box": [1758, 3188, 1.195, 22, 9.5, null, 9.5]}
-      ]
+      "boxes": [{ "box": [1758, 3188, 1.195, 22, 9.5, null, 9.5] }]
     },
     {
       "name": "lindenbrua",
@@ -1340,17 +1289,10 @@
         "Veien over jernbanen sør for Horten stasjon. Brua står der flyfotoet fra 1964 viser den.",
         "Steinmurene er tegnet som på bruene i Sandeveien. Rekkverk og høyde er anslått."
       ],
-      "sources": [
-        "Flyfoto 18. mai 1964, Norge i bilder"
-      ],
-      "missing": [
-        "Når brua ble bygd",
-        "Bilder på nært hold"
-      ],
+      "sources": ["Flyfoto 18. mai 1964, Norge i bilder"],
+      "missing": ["Når brua ble bygd", "Bilder på nært hold"],
       "basis": "drawn",
-      "boxes": [
-        {"box": [1672, 2942.5, -0.3445, 16, 5.4, 8.9, 1.6]}
-      ]
+      "boxes": [{ "box": [1672, 2942.5, -0.3445, 16, 5.4, 8.9, 1.6] }]
     },
     {
       "name": "park_do",
@@ -1364,14 +1306,9 @@
         "Flyfoto 18. mai 1964, Norge i bilder",
         "Muntlig opplysning"
       ],
-      "missing": [
-        "Bilder på nært hold",
-        "Når toalettene ble bygd og revet"
-      ],
+      "missing": ["Bilder på nært hold", "Når toalettene ble bygd og revet"],
       "basis": "photo",
-      "boxes": [
-        {"box": [676.5, 254.3, -1.7416, 11, 5, null, 4.2]}
-      ]
+      "boxes": [{ "box": [676.5, 254.3, -1.7416, 11, 5, null, 4.2] }]
     },
     {
       "name": "jorde_hytte",
@@ -1387,9 +1324,7 @@
       ],
       "missing": ["Når hytta ble revet", "Hvem som eide den", "Bilder på nært hold"],
       "basis": "photo",
-      "boxes": [
-        {"box": [436, 122, -0.455, 7, 5, null, 4.6]}
-      ]
+      "boxes": [{ "box": [436, 122, -0.455, 7, 5, null, 4.6] }]
     },
     {
       "name": "park_redskap",
@@ -1401,9 +1336,7 @@
       "sources": ["Widerøes skråfoto nr. 103105 fra mars 1954", "Muntlig opplysning"],
       "missing": ["Hva huset ble brukt til", "Når det ble bygd og revet", "Bilder på nært hold"],
       "basis": "photo",
-      "boxes": [
-        {"box": [727.5, -288, 0.67, 4, 4, null, 8]}
-      ]
+      "boxes": [{ "box": [727.5, -288, 0.67, 4, 4, null, 8] }]
     },
     {
       "name": "prest_stabbur",
@@ -1416,9 +1349,7 @@
       "sources": ["Widerøe 2608 (1960)", "Gjengangeren 13. mai 1960, s. 1"],
       "missing": ["Bilder på nært hold", "Når stabburet ble bygd, og hva som skjedde med det etter 1960"],
       "basis": "photo",
-      "boxes": [
-        {"box": [280.6, 104.9, 1.08, 6, 5.4, null, 6.3]}
-      ]
+      "boxes": [{ "box": [280.6, 104.9, 1.08, 6, 5.4, null, 6.3] }]
     },
     {
       "name": "fagerlund",
@@ -1439,8 +1370,8 @@
       "missing": ["Når huset ble bygd og revet", "Bilder fra tunet"],
       "basis": "photo",
       "boxes": [
-        {"box": [-935.5, -1279.5, -1.37, 17.5, 8.8, null, 7.8]},
-        {"box": [-940, -1262.5, -1.37, 8, 5.5, null, 4.4]}
+        { "box": [-935.5, -1279.5, -1.37, 17.5, 8.8, null, 7.8] },
+        { "box": [-940, -1262.5, -1.37, 8, 5.5, null, 4.4] }
       ]
     },
     {
@@ -1454,16 +1385,12 @@
         "Flyfoto «Nøtterøy – Tjøme 1960», Norge i bilder",
         "Widerøes skråfoto nr. 22258 fra mai 1950, Nasjonalbiblioteket"
       ],
-      "missing": [
-        "Fargen på husene",
-        "Når de ble revet",
-        "Hvilke dyr de hadde"
-      ],
+      "missing": ["Fargen på husene", "Når de ble revet", "Hvilke dyr de hadde"],
       "basis": "photo",
       "boxes": [
-        {"box": [-995, -1272.5, -1.37, 22, 12.4, null, 10.6]},
-        {"box": [-968, -1260, 0.229, 46, 9.4, null, 5.8]},
-        {"box": [-964, -1291, -1.37, 5.6, 5, null, 5.7]}
+        { "box": [-995, -1272.5, -1.37, 22, 12.4, null, 10.6] },
+        { "box": [-968, -1260, 0.229, 46, 9.4, null, 5.8] },
+        { "box": [-964, -1291, -1.37, 5.6, 5, null, 5.7] }
       ]
     },
     {
@@ -1476,14 +1403,9 @@
         "Flyfoto «Nøtterøy – Tjøme 1960», Norge i bilder",
         "Widerøes skråfoto nr. 22258 fra mai 1950, Nasjonalbiblioteket"
       ],
-      "missing": [
-        "Hvem som bodde her",
-        "Når huset ble revet"
-      ],
+      "missing": ["Hvem som bodde her", "Når huset ble revet"],
       "basis": "photo",
-      "boxes": [
-        {"box": [-911.8, -1400, -1.53, 9.6, 8.6, null, 5.9]}
-      ]
+      "boxes": [{ "box": [-911.8, -1400, -1.53, 9.6, 8.6, null, 5.9] }]
     },
     {
       "name": "vestmannrod",
@@ -1502,8 +1424,8 @@
       "missing": ["Bilder fra rundt 1960", "Bilder fra hagen"],
       "basis": "photo",
       "boxes": [
-        {"box": [-831, -1602, -1.49, 24, 10, null, 9.4]},
-        {"box": [-841.5, -1595.3, 0.08, 14, 10.8, null, 9.4]}
+        { "box": [-831, -1602, -1.49, 24, 10, null, 9.4] },
+        { "box": [-841.5, -1595.3, 0.08, 14, 10.8, null, 9.4] }
       ]
     },
     {
@@ -1519,11 +1441,12 @@
         "Borreminne 2016, s. 93–101 (Eli Kari Høihilder og Cathrine Holt)",
         "Adressebok for Vestfold fylke og Drammen 1962/63, s. 535, Nasjonalbiblioteket"
       ],
-      "missing": ["Bilder fra tunet rundt 1960", "Hvordan arbeidet var delt mellom bestyreren og forpakteren"],
+      "missing": [
+        "Bilder fra tunet rundt 1960",
+        "Hvordan arbeidet var delt mellom bestyreren og forpakteren"
+      ],
       "basis": "photo",
-      "boxes": [
-        {"box": [-845.5, -1547.8, 0.138, 50.6, 14.4, null, 10.6]}
-      ]
+      "boxes": [{ "box": [-845.5, -1547.8, 0.138, 50.6, 14.4, null, 10.6] }]
     },
     {
       "name": "lille_vestmannrod",
@@ -1532,18 +1455,10 @@
         "Et stort, hvitt hus med to piper, en lav fløy med flatt tak, og en låve lenger øst. Det kan være Lille Vestmannrød, men det er ikke bekreftet.",
         "Plass og størrelse er målt i flyfotoet fra 1960. Vegger og vinduer er antatt."
       ],
-      "sources": [
-        "Flyfoto «Nøtterøy – Tjøme 1960», Norge i bilder"
-      ],
-      "missing": [
-        "Navnet på stedet",
-        "Hvem som bodde her",
-        "Bilder av husene"
-      ],
+      "sources": ["Flyfoto «Nøtterøy – Tjøme 1960», Norge i bilder"],
+      "missing": ["Navnet på stedet", "Hvem som bodde her", "Bilder av husene"],
       "basis": "photo",
-      "boxes": [
-        {"box": [-812.7, -1332, -1.54, 20, 11, null, 8.2]}
-      ]
+      "boxes": [{ "box": [-812.7, -1332, -1.54, 20, 11, null, 8.2] }]
     },
     {
       "name": "fjugstad",
@@ -1562,9 +1477,9 @@
       "missing": ["Bilder etter ombyggingen i 1956", "Bilder fra vest og nord"],
       "basis": "photo",
       "boxes": [
-        {"box": [-812.7, -1972.2, -1.58, 31.6, 15, null, 12]},
-        {"box": [-828, -1961, -0.01, 14, 7.2, null, 3.3]},
-        {"box": [-798.8, -1946.4, -0.01, 5.8, 10.8, null, 3.3]}
+        { "box": [-812.7, -1972.2, -1.58, 31.6, 15, null, 12] },
+        { "box": [-828, -1961, -0.01, 14, 7.2, null, 3.3] },
+        { "box": [-798.8, -1946.4, -0.01, 5.8, 10.8, null, 3.3] }
       ]
     },
     {
@@ -1583,9 +1498,7 @@
       ],
       "missing": ["Fargen på låven", "Bilder fra tunet"],
       "basis": "photo",
-      "boxes": [
-        {"box": [-797.2, -2064, -1.624, 56, 13.4, null, 10.8]}
-      ]
+      "boxes": [{ "box": [-797.2, -2064, -1.624, 56, 13.4, null, 10.8] }]
     },
     {
       "name": "fjugstad_stabbur",
@@ -1597,14 +1510,9 @@
         "Flyfoto «Nøtterøy – Tjøme 1960», Norge i bilder",
         "Widerøes skråfoto nr. 22250 og 22255 fra mai 1950, Nasjonalbiblioteket"
       ],
-      "missing": [
-        "Hva huset ble brukt til",
-        "Bilder på nært hold"
-      ],
+      "missing": ["Hva huset ble brukt til", "Bilder på nært hold"],
       "basis": "photo",
-      "boxes": [
-        {"box": [-857.5, -2054.5, -0.08, 8.6, 8.4, null, 7.8]}
-      ]
+      "boxes": [{ "box": [-857.5, -2054.5, -0.08, 8.6, 8.4, null, 7.8] }]
     },
     {
       "name": "fjugstad_sag",
@@ -1612,16 +1520,12 @@
       "facts": [
         "Uthus og stabler med planker vest for tunet, slik de ligger i flyfotoet fra 1960. At plankene ble saget her, er antatt."
       ],
-      "sources": [
-        "Flyfoto «Nøtterøy – Tjøme 1960», Norge i bilder"
-      ],
-      "missing": [
-        "Om det var sagbruk her, og når det gikk"
-      ],
+      "sources": ["Flyfoto «Nøtterøy – Tjøme 1960», Norge i bilder"],
+      "missing": ["Om det var sagbruk her, og når det gikk"],
       "basis": "photo",
       "boxes": [
-        {"box": [-857.3, -2111, -1.19, 21.5, 9.5, null, 5.4]},
-        {"box": [-864, -2089.8, -1.18, 16.5, 8, null, 5]}
+        { "box": [-857.3, -2111, -1.19, 21.5, 9.5, null, 5.4] },
+        { "box": [-864, -2089.8, -1.18, 16.5, 8, null, 5] }
       ]
     },
     {
@@ -1635,14 +1539,9 @@
         "Flyfoto «Nøtterøy – Tjøme 1960», Norge i bilder",
         "Borreminne 2007, s. 76–78 (Egil Bexrud)"
       ],
-      "missing": [
-        "Hvor skinnegangen lå",
-        "Bilder av skurene og torvtakingen"
-      ],
+      "missing": ["Hvor skinnegangen lå", "Bilder av skurene og torvtakingen"],
       "basis": "photo",
-      "boxes": [
-        {"box": [-1237, -1531.5, 1.45, 6.4, 4.4, null, 3.1]}
-      ]
+      "boxes": [{ "box": [-1237, -1531.5, 1.45, 6.4, 4.4, null, 3.1] }]
     },
     {
       "name": "tonsaasen",
@@ -1667,8 +1566,8 @@
       ],
       "basis": "drawn",
       "boxes": [
-        {"box": [-1207.9, -122.8, -1.45, 13.4, 6.6, null, 6.2]},
-        {"box": [-1212.4, -112.9, 0.13, 9.6, 4.4, null, 3.7]}
+        { "box": [-1207.9, -122.8, -1.45, 13.4, 6.6, null, 6.2] },
+        { "box": [-1212.4, -112.9, 0.13, 9.6, 4.4, null, 3.7] }
       ]
     },
     {
@@ -1679,12 +1578,25 @@
         "I 1951 var brygga bare en rad med steiner. I 1964 var den glatt og lys på toppen, trolig av betong. Slik er den tegnet."
       ],
       "sources": [
-        "Borreminne 2016, s. 38–45", "Borreminne 1994, s. 78–81", "Widerøe 32476 (20. juni 1951)",
+        "Borreminne 2016, s. 38–45",
+        "Borreminne 1994, s. 78–81",
+        "Widerøe 32476 (20. juni 1951)",
         "Flyfoto 18. mai 1964, Norge i bilder"
       ],
       "missing": ["Når brygga fikk ny topp", "Bilder av den fra bakken"],
       "basis": "drawn",
-      "segments": {"lines": [[[509, -568.3], [535, -583.1], [562, -598.4]]], "width": 5, "ground": 0, "height": 1.3}
+      "segments": {
+        "lines": [
+          [
+            [509, -568.3],
+            [535, -583.1],
+            [562, -598.4]
+          ]
+        ],
+        "width": 5,
+        "ground": 0,
+        "height": 1.3
+      }
     }
   ]
 }

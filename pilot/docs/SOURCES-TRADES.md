@@ -25,3 +25,27 @@ The cards of the houses carry the short version. The newspapers are read at Nasj
 - **The sign.** «Borre Elektriske Forretning A/S» is on the wall in pictures from about 1980 and 1990. The pictures from
   about 1958 and 1964 show none, so it is left out.
 - **Assumed:** the room behind the windows, where each thing stood, the colours of the doors, and the height of the annex.
+
+## Harald Wivestad, Kirkebakken 20D (BORRE-066 and BORRE-067)
+
+| Source                            | What it says                                                                    |
+| --------------------------------- | ------------------------------------------------------------------------------- |
+| fb_borre_021, a 17 May, no year   | The front: the name, two display windows, the door, a lantern sign, small signs |
+| Widerøe 2594 and 2595, 1960       | The east gable, the roof, the back, the porch, the garage, the yard, the fence  |
+| The aerial photo of 18 May 1964   | The place, the length of the garage with its low part, and a shed in the garden |
+| Norges handels-kalender 1964      | Harald Wivestad, landhandel, is in business in Borre                            |
+| Gjengangeren, 30 March 1954, p. 5 | Deep-frozen fish and vegetables are shown in the shop                           |
+| Gjengangeren, 29 June 1957, p. 5  | «Assortert Landhandleri», telephone 7222                                        |
+| Gjengangeren, 13 December 1963    | Coffee, fresh and tinned fruit, sweets and nuts                                 |
+| Borreminne 2020, p. 155           | The customers were still served over the counter                                |
+
+- **The place.** The two photos of 1960 give places up to seven metres wrong here. The house now stands where the aerial
+  photo of 1964 and the map of today have it, five metres from where it was. The garage fits the map within half a metre.
+- **Measures.** The camera of the 17 May picture was found from the corners of the houses in it. The sign is then 5.1 by
+  0.5 metres and the door 0.9 metres wide, and all lines that should be level are level.
+- **Taken away:** a flagpole behind the house. It was a misreading of the white corner of the porch, and neither photo
+  of 1960 shows a pole there. Three bushes and a birch that would have stood in the garage or the yard are gone, too.
+- **Left out:** a dark thing beside the first display window, since it cannot be seen what it is, and long pale things
+  on the ground behind the garage in the aerial photo of 1964.
+- **Assumed:** the colours of the signs, the room and the goods behind the windows, the west wall without windows, where
+  the garden fence ends by the house, and that the garage belonged to the shop.
