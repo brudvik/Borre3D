@@ -1,0 +1,51 @@
+{
+  "id": "BORRE-307",
+  "title": "Hus i Ynglingeveien",
+  "from": "1964-05-18",
+  "facts": [
+    "I juni 1959 var det skogkant og beite her. På flyfotoet fra 18. mai 1964 er huset det eneste i veien med plen rundt, så det var trolig blant de første",
+    "Et lite uthus står for seg selv i vest",
+    "Plass, størrelse og takform er lest av flyfotoet. Farger, høyde og vinduer er antatt"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 128831 og 128833 fra 24. juni 1959 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964, 0,17 m per bildepunkt (norgeibilder.no)",
+    "Dagens bygningsomriss og adresse (OpenStreetMap og Kartverket)"
+  ],
+  "missing": ["Når huset ble bygd", "Hvem som bygde", "Bilder fra bakken"],
+  "basis": "map",
+  "address": "Ynglingeveien 6",
+  "property": "13/204",
+  "buildings": [
+    {
+      "box": [-591.6, -479.4, -1.306, 11.6, 10.4, 3.3, 5.1],
+      "shape": "gable",
+      "wall": "#ece9df",
+      "roof": "#b4b1a7",
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[1.6, 0.4, "brick"]]
+      }
+    },
+    {
+      "box": [-604.4, -475.6, 0.24, 5.8, 3.8, 2.3, 3],
+      "shape": "gable",
+      "wall": "#ece9df",
+      "roof": "#b4b1a7",
+      "isOutbuilding": true
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [-617.5, -478.6],
+          [-605.6, -477.8]
+        ],
+        "wire",
+        1.1
+      ]
+    ],
+    "isNew": true
+  }
+}
