@@ -117,23 +117,47 @@ for (const house of TOWN) {
   }
 }
 
+/** Metres in a square of the map of buildings, which `isBuilt` looks things up in. */
+const BOX_SQUARE = 16;
+
+/** The widest margin that `isBuilt` can be asked about, in metres. */
+const WIDEST_MARGIN = 2;
+
+/** The squares of the map that a stretch covers, by their number. */
+const squaresOf = (from, to) => {
+  const first = Math.floor(from / BOX_SQUARE);
+  return Array.from({ length: Math.floor(to / BOX_SQUARE) - first + 1 }, (_, i) => first + i);
+};
+
+/** Boxes of the buildings in the files, by the squares they reach into. */
+const BOXES_BY_SQUARE = new Map();
+for (const box of TOWN.flatMap(({ boxes }) => boxes)) {
+  const [x, y, , length, width] = box;
+  const reach = Math.hypot(length, width) / 2 + WIDEST_MARGIN;
+  for (const i of squaresOf(x - reach, x + reach))
+    for (const j of squaresOf(y - reach, y + reach)) {
+      const key = `${i},${j}`;
+      if (!BOXES_BY_SQUARE.has(key)) BOXES_BY_SQUARE.set(key, []);
+      BOXES_BY_SQUARE.get(key).push(box);
+    }
+}
+
 /**
  * Is a point in or close to one of the buildings in the files?
  *
  * @param {number} x - metres east of the origin
  * @param {number} y - metres north of the origin
- * @param {number} margin - metres outside the walls
+ * @param {number} margin - metres outside the walls, at most WIDEST_MARGIN
  */
 export function isBuilt(x, y, margin) {
-  return TOWN.some(({ boxes }) =>
-    boxes.some(([a, b, angle, length, width]) => {
-      const [cos, sin, dx, dy] = [Math.cos(angle), Math.sin(angle), x - a, y - b];
-      return (
-        Math.abs(dx * cos + dy * sin) < length / 2 + margin &&
-        Math.abs(dy * cos - dx * sin) < width / 2 + margin
-      );
-    }),
-  );
+  const near = BOXES_BY_SQUARE.get(`${Math.floor(x / BOX_SQUARE)},${Math.floor(y / BOX_SQUARE)}`) ?? [];
+  return near.some(([a, b, angle, length, width]) => {
+    const [cos, sin, dx, dy] = [Math.cos(angle), Math.sin(angle), x - a, y - b];
+    return (
+      Math.abs(dx * cos + dy * sin) < length / 2 + margin &&
+      Math.abs(dy * cos - dx * sin) < width / 2 + margin
+    );
+  });
 }
 
 /** Places of simple houses that a file says were not there. */
