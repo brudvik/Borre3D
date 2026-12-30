@@ -1,0 +1,109 @@
+{
+  "id": "HORTEN-341",
+  "title": "Kapellet på Horten kirkegård",
+  "facts": [
+    "Kapellet ble bygd i 1939–1940 etter tegninger av arkitekt Carl Berner. Per Vigeland malte bildene inne",
+    "I kapellet var det også krematorium",
+    "Kirkegården er fra midten av 1800-tallet. Forsvaret eide grunnen, og drev kirkegården til 1955",
+    "Her ligger polfarerne Oscar Wisting og Martin Rønne",
+    "Villvinen dekket hele gavlen på et bilde fra 1970",
+    "Steinene står der flyfotoet fra 18. mai 1964 viser lyse prikker. Hvordan hver av dem så ut, er antatt, og de har ikke navn"
+  ],
+  "sources": [
+    "Lokalhistoriewiki: Horten kirkegård (https://lokalhistoriewiki.no/wiki/Horten_kirkeg%C3%A5rd, CC BY-SA): året, arkitekten, kunstneren og fotoet av Stig Rune Pedersen fra 2015",
+    "Foto av Jan-Tore Egge, 2011 (Wikimedia Commons, «Horten kapell», CC BY-SA 4.0)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Fargefoto fra lufta, 13. juni 1970 (Widerøe 203311, Nasjonalbiblioteket, falt i det fri)",
+    "Høyder fra laserskanning (© Kartverket)"
+  ],
+  "missing": [
+    "Fargen på pussen i 1964. Den er tegnet slik den var i 2015",
+    "Bakveggen og veggen mot øst",
+    "Om fløyen mot øst er like gammel som kapellet",
+    "Hva slags mur og gjerde som sto rundt kirkegården. De er tegnet etter flyfotoet"
+  ],
+  "from": "1940",
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [1745.7, 4226.9, 1.69, 19.4, 12.8, 9, 12],
+      "shape": "gable",
+      "wall": "#c4964a",
+      "roof": "#86a897",
+      "drawn": true,
+      "base": 4.95
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1651, 4231],
+          [1656.6, 4181],
+          [1662, 4132.4]
+        ],
+        "masonry",
+        1.25
+      ],
+      [
+        [
+          [1662, 4132],
+          [1682, 4122.4],
+          [1716, 4120.8],
+          [1752.6, 4121.6]
+        ],
+        "stone",
+        1
+      ],
+      [
+        [
+          [1761, 4122],
+          [1800, 4131],
+          [1830, 4141],
+          [1880, 4167],
+          [1930, 4196],
+          [1950, 4205]
+        ],
+        "stone",
+        1
+      ],
+      [
+        [
+          [1757.6, 4220.6],
+          [1775, 4222.4],
+          [1795, 4224.2],
+          [1806, 4225.4]
+        ],
+        "stone",
+        1.1
+      ],
+      [
+        [
+          [1874, 4254.5],
+          [1893, 4250],
+          [1912, 4243],
+          [1938, 4224],
+          [1950, 4206]
+        ],
+        "wire",
+        1.1
+      ]
+    ],
+    "hedges": [
+      [
+        [
+          [1808, 4225.6],
+          [1833, 4229.6],
+          [1846, 4236],
+          [1872, 4253]
+        ],
+        2.2,
+        2.2
+      ]
+    ],
+    "gateposts": [
+      [1753.4, 4121.6, 0, 1.7],
+      [1760.2, 4122, 0, 1.7]
+    ]
+  }
+}

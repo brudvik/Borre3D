@@ -5,6 +5,8 @@ import { sharedTile } from '../houses/house-types.js';
 import { standCars } from '../outdoors/cars.js';
 import { buildBilhuset } from './bilhuset.js';
 import { fillFactoryYard } from './cable-drums.js';
+import { buildCemeteryChapel } from './cemetery-chapel.js';
+import { placeCemeteryStones } from './cemetery.js';
 import { buildCinema } from './cinema.js';
 import { buildFountain } from './fountain.js';
 import { buildGjengangeren } from './gjengangeren.js';
@@ -95,5 +97,7 @@ export function buildHortenTown() {
   lightGravelPitch();
   buildTennisCourts();
   buildPond();
+  buildCemeteryChapel();
+  placeCemeteryStones();
   standCars(TORGET_CARS, sharedTile(1700, 3740));
 }

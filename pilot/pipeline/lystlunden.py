@@ -9,6 +9,7 @@ import numpy as np
 from scipy.spatial import cKDTree
 
 from .files import read_config, read_json, write_json, write_jpeg
+from .gravestones import find_graves
 from .horten_streets import town_streets
 from .horten_town import photo_colours
 from .lystlunden_terrain import AREA, lystlunden_ground
@@ -242,6 +243,7 @@ def run():
                    edge=inner_edge(config["stadium"]).tolist())
     write_json(DATA / "lystlunden-land.json", dict(
         tiles=tiles, bridges=[], trees=trees, verges=[], stadium=stadium,
+        graves=find_graves(config, trees),
         ponds=[dict(name=pond["name"], level=pond["level"], outline=_rounded(pond["outline"]))
                for pond in config["ponds"]],
         **{name: config[name] for name in ("fences", "bushRows", "poleLines")}))
