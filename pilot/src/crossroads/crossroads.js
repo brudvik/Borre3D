@@ -1,8 +1,9 @@
 /**
- * @file Puts the drawn facades on the houses around the crossroads.
+ * @file Puts the drawn facades on the houses around the crossroads, and builds Kronstad.
  */
 import { addFacade, dormerFacade, storeNorth, storeSouth } from './facades.js';
-import { buildRaveien10Front, buildWivestadFront } from './shop-fronts.js';
+import { buildKronstad } from './kronstad.js';
+import { buildWivestadFront } from './shop-fronts.js';
 
 /**
  * Redraws the facades around the crossroads. The windows are where the aerial photo shows them.
@@ -61,8 +62,7 @@ export function buildCrossroadsFacades() {
     [10.4, 1.35, 2.75, 1.05],
     [12.9, 1.35, 2.75, 1.05],
   ]);
-  // Raveien 10 and Wivestad's shop: the street fronts from pictures in the Facebook group "Du vet du kommer fra Borre"
-
-  buildRaveien10Front();
+  buildKronstad();
+  // from a picture in the Facebook group "Du vet du kommer fra Borre"
   buildWivestadFront();
 }
