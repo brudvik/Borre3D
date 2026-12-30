@@ -1,0 +1,54 @@
+{
+  "id": "HORTEN-337",
+  "title": "Det gamle huset i Lystlunden",
+  "facts": [
+    "Lavt hus med mørke vegger, lyst tak og to piper, mellom parken og grusbanen",
+    "Ved siden av står et lite uthus",
+    "Husene er målt i flyfotoet fra 18. mai 1964. Fargene er fra et bilde fra 1969, der trærne skjuler det meste av veggene"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Fargefoto fra lufta, 6. juni 1969 (Widerøe 191468, Nasjonalbiblioteket, falt i det fri)"
+  ],
+  "missing": ["Hvem som bodde her, og når huset ble bygd", "Dører og vinduer. De er antatt"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [1965.6, 3870.6, 0.15, 10.6, 8.4, 2.8, 5],
+      "shape": "gable",
+      "wall": "#5a4334",
+      "roof": "#a7aca0",
+      "isOld": true,
+      "parts": {
+        "chimneys": [
+          [-1.5, -1.4, "white"],
+          [0.4, 2.6, "brick"]
+        ]
+      },
+      "walls": {
+        "trim": "#e2dfd4",
+        "l1": [
+          ["S", 0.2, 0.9, 1, 1.2],
+          ["D", 0.48, 0.1, 0.95, 2],
+          ["S", 0.78, 0.9, 1, 1.2]
+        ],
+        "l-1": [
+          ["S", 0.25, 0.9, 1, 1.2],
+          ["S", 0.7, 0.9, 1, 1.2]
+        ],
+        "g1": [
+          ["S", 0.35, 0.9, 1, 1.2],
+          ["k", 0.5, 3.2, 0.7, 0.6]
+        ],
+        "g-1": [["S", 0.5, 0.9, 1, 1.2]]
+      }
+    },
+    {
+      "box": [1973.6, 3873.2, 0.15, 4.4, 4.2, 2.1, 2.7],
+      "shape": "gable",
+      "wall": "#d8d3c4",
+      "roof": "#8a857a",
+      "isOutbuilding": true
+    }
+  ]
+}

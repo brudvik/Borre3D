@@ -8,7 +8,7 @@
     "Rundt banen ligger voller av jord og grus med trinn av planker. Langs langsidene er det benker",
     "Løpebanen er av slagg. Langs den ene langsiden er den bredere, der sprinterne løper",
     "Før gressbanen kom, var det skøytebane i Lystlunden fra omkring 1910, med norgesmesterskap i 1913, 1918, 1931 og 1934. Også i 1953 var det norgesmesterskap her",
-    "Vollene, trappene, rekkverket, bodene og resultattavla er målt i flyfotoet fra 18. mai 1964"
+    "Vollene, trappene, rekkverket, bodene og resultattavla er målt i flyfotoet fra 18. mai 1964. De tre stolpene bak benkene mot nordøst er på et bilde fra 1965"
   ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
@@ -48,9 +48,9 @@
       [1970.03, 3995.04, 3.9968]
     ],
     "flagpoles": [
-      [1944.45, 4091.6, 9],
-      [1967.1, 4071.92, 9],
-      [1989.74, 4052.24, 9]
+      [1955.0, 4079.3, 7.5],
+      [1967.4, 4068.5, 7.5],
+      [1985.9, 4052.4, 7.5]
     ],
     "fences": [
       [
