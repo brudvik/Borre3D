@@ -32,7 +32,7 @@ const STADIUM_HUTS = [
   [1841.9, 4037.6, -12, 2.6, 2.1, 2.2, '#c9a95e', '#a9a69e', false],
   [1941.2, 3927.7, -40, 3.8, 3, 2.4, '#e2ddcc', '#bdbab2', true],
   [1966.2, 3940.2, -35, 2.4, 2, 2.2, '#c9a95e', '#8f8c86', false],
-  [1971.7, 4065, -41, 2.6, 2.2, 2.2, '#e6e3da', '#c9c6bd', false],
+  [1982, 3829.8, 14, 3, 2.5, 2.4, '#ddd6bd', '#a39f97', false],
   [1976.7, 3925.2, 62, 2.8, 1.6, 2.1, '#8b5a3c', '#a9a69e', false],
 ];
 
@@ -136,6 +136,20 @@ function buildStadiumHut([x, y, degrees, long, wide, high, wall, roof, hasHatch]
   build.obstruct(0, 0, long / 2 + 0.2, wide / 2 + 0.2);
 }
 
+/** The small white shelter with a round roof, on top of the bank behind the benches in the north-east. */
+function buildRoundShelter() {
+  const [x, y] = stadiumPoint(8, 54.6);
+  const build = createBuilder(x, y, groundHeight(x, y), STADIUM_ANGLE, sharedTile(x, y));
+  const boards = paint('#e9e6db', { kind: 1 });
+  for (const X of [-1.25, 1.25]) build.box(0.09, 2.15, 1.9, boards, X, -0.3, 0);
+  build.box(2.5, 2.3, 0.08, boards, 0, -0.3, -0.92);
+  build.box(2.4, 0.08, 1.8, paint('#8d877b', { kind: 1 }), 0, 0, 0);
+  build.box(2.3, 0.05, 0.4, paint('#8d877b', { kind: 1 }), 0, 0.48, -0.66);
+  const roof = new THREE.CylinderGeometry(1.75, 1.75, 2.3, 20, 1, true, -0.87, 1.74).rotateX(-Math.PI / 2);
+  build.add(roof, paint('#e4e1d6', { kind: 5, side: 2 }), 0, 0.72, 0.1);
+  build.obstruct(0, 0, 1.4, 1.1);
+}
+
 /** The heap of sand where the jumpers land, and the ring of concrete where they put the shot. */
 function buildFieldEvents() {
   const build = createBuilder(...LANDING_PIT.slice(0, 2), STADIUM.level, 0, sharedTile(...LANDING_PIT));
@@ -195,5 +209,6 @@ export function buildStadium() {
   drawLanes();
   buildScoreboard();
   buildFieldEvents();
+  buildRoundShelter();
   STADIUM_HUTS.forEach(buildStadiumHut);
 }

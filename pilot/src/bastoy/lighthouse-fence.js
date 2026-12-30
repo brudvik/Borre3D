@@ -3,9 +3,10 @@
  * Store norske leksikon tells of it, and the posts are seen in the oldest photo. Its line is assumed.
  */
 import { createBuilder } from '../core/builder.js';
-import { canvasTexture, paint, standardMaterial } from '../core/materials.js';
+import { paint } from '../core/materials.js';
 import { addMesh, mergeGeometries, obstacles } from '../core/meshes.js';
 import { groundHeight } from '../core/terrain.js';
+import { wireNetting } from '../outdoors/wire-netting.js';
 
 /** The fence, from the gap where the path to the boathouse goes through, and around the station. */
 const LIGHT_FENCE = {
@@ -28,25 +29,6 @@ const LIGHT_FENCE = {
   ],
   ...{ high: 1.95, spacing: 3 },
 };
-
-/** Netting of wire, one metre in each direction. */
-function wireNetting() {
-  const map = canvasTexture(256, 256, (c) => {
-    c.clearRect(0, 0, 256, 256);
-    c.strokeStyle = 'rgba(120,124,120,.95)';
-    c.lineWidth = 2.4;
-    const cell = 256 / 14;
-    c.beginPath();
-    for (let i = -14; i <= 28; i++)
-      for (const e of [-1, 1]) {
-        c.moveTo(i * cell, 0);
-        c.lineTo(i * cell + e * 256, 256);
-      }
-    c.stroke();
-  });
-  map.wrapS = map.wrapT = THREE.RepeatWrapping;
-  return standardMaterial({ map, side: 2, transparent: true, depthWrite: false, roughness: 0.8 });
-}
 
 /**
  * The fence of netting on posts of iron that lean outwards at the top, with three barbed wires.

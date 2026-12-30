@@ -11,10 +11,13 @@ import { buildGjengangeren } from './gjengangeren.js';
 import { setUpMarket } from './market.js';
 import { buildMethodistChurch } from './methodist-church.js';
 import { buildSavingsBank } from './savings-bank.js';
+import { lightGravelPitch } from './pitch-lamps.js';
+import { buildSportsHouse } from './sports-house.js';
 import { buildSquareThings } from './square-things.js';
 import { buildStadium } from './stadium.js';
 import { buildStorgataNineteen } from './storgata-nineteen.js';
 import { paveStreets } from './street-paving.js';
+import { buildTennisCourts } from './tennis-courts.js';
 import { buildUndergroundToilets } from './underground-toilets.js';
 
 /**
@@ -87,5 +90,8 @@ export function buildHortenTown() {
   buildBilhuset();
   buildGjengangeren();
   buildStadium();
+  buildSportsHouse();
+  lightGravelPitch();
+  buildTennisCourts();
   standCars(TORGET_CARS, sharedTile(1700, 3740));
 }

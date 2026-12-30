@@ -1,0 +1,49 @@
+{
+  "id": "HORTEN-339",
+  "title": "Tennisbanene i Lystlunden",
+  "facts": [
+    "To baner med rødt dekke. De ble åpnet forsommeren 1950",
+    "Den lille bua var rød med hvite gavler på et fargebilde fra 1970",
+    "Et høyt gjerde av netting stoppet ballene",
+    "Banene, nettene, gjerdet og bua er målt i flyfotoet fra 18. mai 1964"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Skråfoto fra Widerøe, 1965 (142981, Nasjonalbiblioteket, falt i det fri)",
+    "Fargefoto fra lufta, 1970 (Widerøe 203313, Nasjonalbiblioteket, falt i det fri)",
+    "Boka «Horten: ferjestedet som ble marinestasjon og by», 1960, s. 484–490 (https://www.nb.no/items/URN:NBN:no-nb_digibok_2013100308011)"
+  ],
+  "missing": ["Når bua ble bygd, og fargen på den i 1964", "Hvor høyt gjerdet var"],
+  "from": "1950",
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [1968, 4124.7, -1.13, 5.6, 5.2, 2.3, 3.5],
+      "shape": "gable",
+      "wall": "#8f2f28",
+      "roof": "#8d8f8d",
+      "isOutbuilding": true,
+      "walls": {
+        "trim": "#efece2",
+        "l1": [["O", 0.5, 0.1, 2.6, 2]],
+        "g1": [["k", 0.3, 1.1, 0.7, 0.7]],
+        "g-1": [["k", 0.5, 1.1, 0.9, 0.7]]
+      }
+    },
+    {
+      "box": [1968.9, 4119.9, 0.44, 2.2, 2, 2.1, 2.25],
+      "shape": "flat",
+      "wall": "#e4e1d6",
+      "roof": "#c9c6bd",
+      "isOutbuilding": true
+    },
+    {
+      "box": [1971.6, 4121.3, 0.44, 2.2, 2, 2.1, 2.25],
+      "shape": "flat",
+      "wall": "#e4e1d6",
+      "roof": "#c9c6bd",
+      "isOutbuilding": true
+    }
+  ],
+  "garden": { "flagpoles": [[1967.5, 4129.6, 7]] }
+}

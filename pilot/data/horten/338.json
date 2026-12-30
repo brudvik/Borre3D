@@ -1,0 +1,175 @@
+{
+  "id": "HORTEN-338",
+  "title": "Idrettens Hus og grusbanen",
+  "facts": [
+    "Den store tribunen sto ferdig i 1919, og hadde sitteplass til tusen. Gå gjerne opp mellom benkene",
+    "Under benkene var det garderober, bad, styrerom og leilighet til vaktmesteren",
+    "Huset kostet omkring 45 000 kroner. Kommunen overtok det i 1946",
+    "Grusbanen var byens fotballbane før gressbanen kom i 1948. Om vinteren har det vært skøytebane i Lystlunden siden omkring 1910",
+    "Tribunen har to halvdeler med en inngang mellom, og et lite hus på toppen",
+    "Strekene, målene og lysmastene rundt banen er målt i flyfotoet fra 18. mai 1964"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Fargefoto fra lufta, 6. juni 1969 (Widerøe 191468, Nasjonalbiblioteket, falt i det fri)",
+    "Fargefoto fra lufta, 1970 (Widerøe 203313, Nasjonalbiblioteket, falt i det fri): ledningene mellom mastene",
+    "Boka «Horten: ferjestedet som ble marinestasjon og by», 1960, s. 484–490 (https://www.nb.no/items/URN:NBN:no-nb_digibok_2013100308011)",
+    "Gjengangeren, 2026: Garderober i Lystlunden (https://www.gjengangeren.no/garderober-i-lystlunden/o/5-60-1256077)"
+  ],
+  "missing": [
+    "Veggen mot parken, som ingen av bildene viser. Vinduene og dørene der er antatt",
+    "Rommene inne",
+    "Hvordan lampene så ut",
+    "Hvor høye mastene var"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [2005, 3784.8, -1.302, 50.8, 13, 5.4, 7.7],
+      "shape": "flat",
+      "wall": "#e4e1d6",
+      "roof": "#57504a",
+      "drawn": true,
+      "base": 2.94
+    }
+  ],
+  "garden": {
+    "goals": [
+      [2030, 3855.7, 0.245],
+      [2059.6, 3752.9, 3.387]
+    ],
+    "chalk": [
+      [
+        [
+          [1999.0, 3848.0],
+          [2061.0, 3863.5],
+          [2090.0, 3761.0],
+          [2029.0, 3745.0],
+          [1999.0, 3848.0]
+        ],
+        0.12
+      ],
+      [
+        [
+          [2014.0, 3796.5],
+          [2075.5, 3812.25]
+        ],
+        0.12
+      ],
+      [
+        [
+          [2053.54, 3806.63],
+          [2053.86, 3804.87],
+          [2053.84, 3803.09],
+          [2053.46, 3801.36],
+          [2052.75, 3799.75],
+          [2051.73, 3798.31],
+          [2050.45, 3797.11],
+          [2048.94, 3796.18],
+          [2047.28, 3795.57],
+          [2045.52, 3795.3],
+          [2043.72, 3795.38],
+          [2041.97, 3795.8],
+          [2040.33, 3796.56],
+          [2038.85, 3797.61],
+          [2037.6, 3798.92],
+          [2036.62, 3800.45],
+          [2035.96, 3802.12],
+          [2035.63, 3803.89],
+          [2035.66, 3805.67],
+          [2036.03, 3807.4],
+          [2036.74, 3809.01],
+          [2037.76, 3810.45],
+          [2039.05, 3811.65],
+          [2040.55, 3812.57],
+          [2042.22, 3813.18],
+          [2043.99, 3813.45],
+          [2045.78, 3813.37],
+          [2047.54, 3812.94],
+          [2049.19, 3812.19],
+          [2050.66, 3811.14],
+          [2051.91, 3809.82],
+          [2052.88, 3808.3],
+          [2053.54, 3806.63]
+        ],
+        0.12
+      ],
+      [
+        [
+          [2010.48, 3850.87],
+          [2015.09, 3834.97],
+          [2054.03, 3844.78],
+          [2049.52, 3860.63]
+        ],
+        0.12
+      ],
+      [
+        [
+          [2021.14, 3853.53],
+          [2022.66, 3848.24],
+          [2040.38, 3852.68],
+          [2038.86, 3857.97]
+        ],
+        0.12
+      ],
+      [
+        [
+          [2027.49, 3838.1],
+          [2028.69, 3837.3],
+          [2029.98, 3836.7],
+          [2031.35, 3836.3],
+          [2032.76, 3836.1],
+          [2034.18, 3836.13],
+          [2035.57, 3836.36],
+          [2036.89, 3836.81],
+          [2038.13, 3837.46],
+          [2039.25, 3838.29],
+          [2040.22, 3839.28],
+          [2041.01, 3840.41],
+          [2041.62, 3841.66]
+        ],
+        0.12
+      ],
+      [
+        [
+          [2040.29, 3747.96],
+          [2035.69, 3763.86],
+          [2074.2, 3773.89],
+          [2078.71, 3758.04]
+        ],
+        0.12
+      ],
+      [
+        [
+          [2050.78, 3750.71],
+          [2049.25, 3756.01],
+          [2066.71, 3760.58],
+          [2068.22, 3755.29]
+        ],
+        0.12
+      ],
+      [
+        [
+          [2047.96, 3767.06],
+          [2048.55, 3768.31],
+          [2049.34, 3769.44],
+          [2050.29, 3770.44],
+          [2051.4, 3771.28],
+          [2052.62, 3771.93],
+          [2053.93, 3772.39],
+          [2055.31, 3772.63],
+          [2056.71, 3772.66],
+          [2058.11, 3772.48],
+          [2059.46, 3772.08],
+          [2060.75, 3771.48],
+          [2061.93, 3770.69]
+        ],
+        0.12
+      ]
+    ],
+    "benches": [
+      [2021, 3904, 3.3, 4],
+      [2034, 3905, 3.3, 4]
+    ]
+  }
+}
