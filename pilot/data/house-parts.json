@@ -5,7 +5,6 @@
     "chimneys": [[-4.7, 0, "dark"], [2.2, 0, "dark"]]
   },
   "uthus1": {"chimneys": []},
-  "graatt": {"chimneys": []},
   "stor1": {"chimneys": [[-3.6, 0, "brick"], [2.4, 0, "brick"]]},
   "rodtak": {"chimneys": [[0.9, 0, "brick"]]},
   "rodtak2": {
@@ -76,9 +75,6 @@
     "raised": [{"from": -3.5, "to": 3.9, "eave": 5.5}],
     "annexes": [{"face": "g", "from": -3.4, "to": -0.2, "out": 2.3, "high": 4, "low": 3, "features": [["G", 0.5, 1.5, 2.2, 1.2]]}],
     "chimneys": [[0.3, 0, "brick"]]
-  },
-  "anneks": {
-    "annexes": [{"face": "g", "from": -2, "to": 2.2, "out": 6.2, "high": 2.35, "roof": "flat", "roofColour": "#8d8a84", "sheet": true}]
   },
   "v_gulvilla": {
     "wallColour": "#e9e0c2",

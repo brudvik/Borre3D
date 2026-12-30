@@ -25,14 +25,16 @@ import { STONE } from '../shading/masonry.js';
 /** Wings, annexes, chimneys and colours read from photos, by house name. */
 const PARTS = DATA['house-parts'];
 
-/** Sides already drawn from close-ups: the crossroads and Wivestad's shop. */
+/** Sides already drawn from close-ups: the crossroads. */
 const DRAWN_ELSEWHERE = {
   stor1: ['l1', 'g1', 'g-1'],
   stor2: ['l1', 'g1'],
   langhus: ['l1'],
   hjorne: ['l1'],
-  graatt: ['l-1', 'g1'],
 };
+
+/** Houses with files of their own: Kronstad, and Wivestad's shop with its garage, in `src/crossroads`. */
+const BUILT_ELSEWHERE = ['toetasjes', 'graatt', 'anneks'];
 
 /**
  * Measurements, colours and materials of a house, which all its parts need.
@@ -190,7 +192,7 @@ function addTrim(house) {
     !house.halfHip &&
     !house.knee &&
     ridge - eaves > 2.3 &&
-    !/stor|langhus|hjorne|graatt/.test(name)
+    !/stor|langhus|hjorne/.test(name)
   )
     for (const e of [-1, 1]) {
       const X = e * (length / 2 + overhang - 0.04),
@@ -228,8 +230,7 @@ function isBehindPart(house, { wings = [], annexes = [] }, face, side, along) {
  * @param {Object} [drawn] - as in facades.json; `l1`, `l-1`, `g1` and `g-1` are the four walls by their side
  */
 export function buildHouse(record, parts = PARTS[record.name] || {}, drawn = FACADES[record.name] || {}) {
-  // nothing is built on a plot, and Kronstad is in crossroads/kronstad.js
-  if (record.shape == 'plot' || record.name == 'toetasjes') return;
+  if (record.shape == 'plot' || BUILT_ELSEWHERE.includes(record.name)) return;
   const { name } = record,
     house = describe(record, parts, drawn),
     { build, length, ridge, halfWidth, eaves, photoSide, gableSide, isHipped, wallMat, roofMat } = house;
