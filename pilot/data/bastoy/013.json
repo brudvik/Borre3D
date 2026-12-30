@@ -1,0 +1,103 @@
+{
+  "id": "BASTOY-013",
+  "title": "Fram",
+  "facts": [
+    "Internat for en av guttegruppene, og tvilling av Solvang",
+    "Hvit mur nede og rødt panel oppe. Den lave fløya mot sør hadde store vinduer",
+    "Brant ned til grunnen i 1982"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Fargefoto fra Widerøe, 9. august 1965 (157699 og 157700, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 25. mai 1957 (106316, Nasjonalbiblioteket, falt i det fri)",
+    "Statsbyggs verneplan for Bastøy fengsel (kompleks 2574, regjeringen.no)"
+  ],
+  "missing": [
+    "At dette var Fram og ikke Fjordgløtt er sluttet av at Fram skal ha vært lik Solvang",
+    "Fløya mot nord sees bare så vidt",
+    "Fargene er fra august 1965, året etter dagen modellen viser"
+  ],
+  "basis": "photo",
+  "colours": "Hvit mur, rødt panel og tegltak",
+  "buildings": [
+    {
+      "box": [3849, -827.2, 0, 12.6, 8, 7.4, 12],
+      "shape": "gable",
+      "wall": "#8c3a35",
+      "roof": "#7b4a43",
+      "parts": {
+        "plinth": 0.8,
+        "boarded": true,
+        "lower": {
+          "to": 5.2,
+          "colour": "#e6e2d6"
+        },
+        "chimneys": [[1.2, -2, "brick"]],
+        "wings": [
+          {
+            "back": true,
+            "from": -1,
+            "to": 5.6,
+            "out": 4,
+            "eave": 6.8,
+            "ridge": 9.8,
+            "features": [
+              ["T", 0.3, 1.3],
+              ["T", 0.7, 1.3],
+              ["T", 0.5, 5.5]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["S", 0.13, 3.4, 1.2, 1.7]],
+        "g1": [
+          ["T", 0.25, 1.4, 1.1, 1.7],
+          ["T", 0.7, 1.4, 1.1, 1.7],
+          ["T", 0.25, 4.5, 1.1, 1.5],
+          ["T", 0.7, 4.5, 1.1, 1.5],
+          ["T", 0.5, 8.4]
+        ],
+        "g-1": [
+          ["T", 0.3, 1.4, 1.1, 1.7],
+          ["T", 0.3, 4.5, 1.1, 1.5],
+          ["T", 0.7, 4.5, 1.1, 1.5],
+          ["T", 0.35, 8.2, 0.8, 1],
+          ["T", 0.65, 8.2, 0.8, 1]
+        ],
+        "l-1": [
+          ["T", 0.25, 1.4],
+          ["T", 0.25, 5.4]
+        ]
+      }
+    },
+    {
+      "box": [3850, -837.4, 1.571, 12.6, 7.8, 4.4, 7.4],
+      "shape": "gable",
+      "wall": "#e6e2d6",
+      "roof": "#7b4a43",
+      "parts": {
+        "plinth": 0.8,
+        "wallKind": 5,
+        "chimneys": [[-3, -1.2, "brick"]]
+      },
+      "walls": {
+        "l-1": [
+          ["S", 0.2, 1.3, 1.3, 2.3],
+          ["S", 0.5, 1.3, 1.3, 2.3],
+          ["S", 0.8, 1.3, 1.3, 2.3]
+        ],
+        "l1": [
+          ["D", 0.75, 0.9],
+          ["S", 0.2, 1.3, 1.3, 2],
+          ["S", 0.48, 1.3, 1.3, 2]
+        ],
+        "g-1": [
+          ["S", 0.3, 1.3, 1.3, 2.2],
+          ["S", 0.7, 1.3, 1.3, 2.2]
+        ],
+        "g1": []
+      }
+    }
+  ]
+}
