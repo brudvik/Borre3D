@@ -11,6 +11,7 @@ vm.runInThisContext(read('src/vendor/three.min.js'));
 globalThis.DATA = {
   scene: JSON.parse(read('data/scene.json')),
   east: JSON.parse(read('data/east.json')),
+  'skoppum-land': JSON.parse(read('data/skoppum-land.json')),
 };
 const railway = await import('../../src/railway/alignment.js');
 const { GROUND_LAYERS } = await import('../../src/ground/ground-layers.js');
@@ -19,8 +20,8 @@ const { bedPoints, digBelowRoads, digTrackBeds, drawnHeight } = await import('..
 const { LEVEL_CROSSINGS, RAVEIEN_CROSSING, besideCrossingRoad } =
   await import('../../src/railway/crossings.js');
 
-const { RAILWAY, MAIN_LINE, LOOP_LINE, SKOPPUM_SIDING, YARD_TRACKS } = railway;
-const tracks = [RAILWAY, MAIN_LINE, LOOP_LINE, SKOPPUM_SIDING, ...YARD_TRACKS];
+const { GOODS_LINE, RAILWAY, MAIN_LINE, LOOP_LINE, SKOPPUM_SIDING, YARD_TRACKS } = railway;
+const tracks = [RAILWAY, MAIN_LINE, LOOP_LINE, GOODS_LINE, SKOPPUM_SIDING, ...YARD_TRACKS];
 
 test('no cutting is so deep that the track is lost in the ground', () => {
   for (const [x, y, highest] of bedPoints(RAILWAY, LEVEL_CROSSINGS))

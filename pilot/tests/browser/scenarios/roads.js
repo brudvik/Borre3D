@@ -22,7 +22,12 @@ export default async function ({ pilot, check }) {
   // The quays are paved all the way to the sheds and the ferry, and cars wait there.
   const isQuay = (x, y) => (x > 1790 && x < 2010 && y > 3205 && y < 3400) || x > 11400;
   const ALLOWED = {
-    west5: 45,
+    // simple houses stand in the new yards of Skoppum until they get files of their own
+    skoppum1: 130,
+    skoppum2: 25,
+    skoppum3: 7,
+    skoppum4: 2,
+    skoppum5: 18,
     north1: 12,
     north3: 5,
     north5: 2,
@@ -33,8 +38,16 @@ export default async function ({ pilot, check }) {
     aasgaardstrand8: 3,
   };
   // Around Adalstjernet there is bog and wood, and only the end of a drive. At Glenne, at Tonsåsen and on the shore
-  // south of the park there are only narrow farm tracks.
-  const FEWEST = { south5: 0, south6: 200, west6: 600, west7: 800, shore1: 150 };
+  // south of the park there are only narrow farm tracks, and so there are beside the railway at Skoppum.
+  const FEWEST = {
+    south5: 0,
+    south6: 200,
+    west6: 600,
+    west7: 800,
+    shore1: 150,
+    skoppum3: 500,
+    skoppum6: 500,
+  };
   // In the park, the stones of the pier and the breakwater lie south of y = -390.
   for (const [mask, terrain, allowed, south] of [
     ['road-mask-near', DATA.scene.nearTerrain, 30, -Infinity],

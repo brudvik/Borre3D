@@ -6,7 +6,14 @@ import { SCENE } from '../core/helpers.js';
 import { churchCellars } from '../church/rooms/church-plan.js';
 import { loadImage } from '../core/load-image.js';
 import { imageTexture } from '../core/materials.js';
-import { LOOP_LINE, MAIN_LINE, RAILWAY, SKOPPUM_SIDING, YARD_TRACKS } from '../railway/alignment.js';
+import {
+  GOODS_LINE,
+  LOOP_LINE,
+  MAIN_LINE,
+  RAILWAY,
+  SKOPPUM_SIDING,
+  YARD_TRACKS,
+} from '../railway/alignment.js';
 import { LEVEL_CROSSINGS } from '../railway/crossings.js';
 import { SETTS_TILE, readRoadMasks } from '../sound/ground-surface.js';
 import { grassGround, layGrass } from './grass.js';
@@ -64,7 +71,7 @@ export function buildGround() {
   const texture = (name) => pictures[name].texture;
   digTrackBeds(
     GROUND_LAYERS,
-    [RAILWAY, MAIN_LINE, LOOP_LINE, SKOPPUM_SIDING, ...YARD_TRACKS],
+    [RAILWAY, MAIN_LINE, LOOP_LINE, GOODS_LINE, SKOPPUM_SIDING, ...YARD_TRACKS],
     LEVEL_CROSSINGS,
   );
   const { northRoad, townRoad, aasgaardstrandRoads, borderRoads } = SCENE;
@@ -85,7 +92,7 @@ export function buildGround() {
       area: gridArea(whole ?? grid),
       isVillage,
       hasSetts: name == SETTS_TILE,
-      hasYards: /^aasgaardstrand\d/.test(name),
+      hasYards: /^(aasgaardstrand|skoppum)\d/.test(name),
       cellars: isVillage ? villageCellars() : [],
       lowerBy,
     });

@@ -10,7 +10,7 @@ from .area import X_MIN, Y_MAX
 from .files import read_config, read_image
 from .landscape_mosaic import LANDSCAPE, PIXEL
 from .paths import WORK
-from .raster import blur
+from .raster import blur, noise
 from .vicarage_ground import paint_vicarage_fields
 
 # How the lightness of a field compared to its surroundings (first row) is turned into a colour.
@@ -18,6 +18,7 @@ FIELD_TONES = [.62, .78, .9, 1., 1.1, 1.24, 1.4]
 FIELD_LIGHTNESS = [92, 101, 108, 116, 126, 137, 146]
 FIELD_GREEN_RED = [128, 119, 115, 114, 116, 120, 123]
 FIELD_BLUE_YELLOW = [140, 142, 145, 147, 149, 150, 146]
+FOREST_FLOOR = 99, 122.5, 141  # Lab, as in Borreparken
 
 # The part of the landscape that the near ground texture also covers, in whole metres.
 OVERLAP_SIZE = 830, 550
@@ -161,3 +162,26 @@ def colour_landscape(image, woods):
     _match_near_ground(colours, woods, wood_weight)
     colours = _lay_lawns(_apply_1960_fields(colours, details, wood_weight, rng)).astype("f4")
     return paint_vicarage_fields(colours, LANDSCAPE, wood_weight[..., 0]), roads
+
+
+def paint_open_land(image, woods, shadows, rng):
+    """Ground in colour (Lab, float) from a grey photo with one pixel for each metre.
+
+    Fields and gardens get their colour from how light they are compared to the land around. The woods get the colour of
+    the forest floor, and nothing is taken from where ``shadows`` hide the ground.
+    """
+    open_land = ~woods & ~shadows
+    weight = blur(open_land.astype("f4"), 12) + 1e-3
+    typical = blur(np.where(open_land, image, 0), 12) / weight
+    surroundings = np.maximum(blur(np.where(open_land, image, typical), 90), 60)
+    relative = np.where(open_land, image, typical) / surroundings
+    relative = np.where(blur(relative, 1.2) < .72, typical / surroundings, relative)  # single trees stand there
+    tone = np.clip(relative, .62, 1.4)
+    lab = np.dstack([np.interp(tone, FIELD_TONES, values)
+                     for values in (FIELD_LIGHTNESS, FIELD_GREEN_RED, FIELD_BLUE_YELLOW)]).astype("f4")
+    lab[..., 0] = lab[..., 0] * .8 + 23
+    wooded = blur(woods.astype("f4"), 2)[..., None]
+    floor = np.array(FOREST_FLOOR, "f4") + noise(rng, image.shape, 3, 40)[..., None] * np.array([1, .1, .1], "f4")
+    lab = lab * (1 - wooded) + floor * wooded
+    lab[..., 0] += noise(rng, image.shape, .8, 7)
+    return lab

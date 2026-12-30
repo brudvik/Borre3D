@@ -138,6 +138,15 @@ channel, and the page paints gravel grey where the ground picture is bluer than 
 file that adds, moves or removes a building or uses `replaces`, the step `landscape` must run again, or trees and old
 footprints may stand inside the new house.
 
+## skoppum-land.json
+
+The ground at Skoppum, from the step `skoppum` and `pipeline/config/skoppum.json`: `tiles` like `westTiles`, which are
+used before them, `bridges`, and `trees` that are added to `westTrees`. The settings have `roads` as `[name, line, width,
+surface]`, `wooded` and `treeless` outlines that correct what the step reads from the photo, and `unknown` where the photo
+is missing. The step only needs that one photo, and can run without the step `landscape`. It also copies the tracks from
+`pipeline/config/west.json` to `scene.json`: `railway`, `mainLine`, `loopLine`, `goodsLine` and `sidingLine`. Run it
+again after a change in a house file in `data/skoppum` that adds, moves or removes a building.
+
 ## east.json
 
 The other side of the fjord, from the step `moss` and `pipeline/config/moss.json`: the grids `shore` (60 m), `town` (20 m)

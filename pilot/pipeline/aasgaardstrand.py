@@ -16,9 +16,9 @@ from .aasgaardstrand_town_trees import find_town_trees, in_town, is_replaced
 from .aasgaardstrand_wide import paint_wide_ground, route_wide_grid, settle_wide_terrain
 from .aasgaardstrand_yards import add_yards, brown_heaths, green_lawns, paint_grey_yards
 from .files import read_config, write_jpeg
-from .landscape_colour import FIELD_BLUE_YELLOW, FIELD_GREEN_RED, FIELD_LIGHTNESS, FIELD_TONES
+from .landscape_colour import paint_open_land
 from .paths import DATA
-from .raster import blur, noise
+from .raster import blur
 from .road_mask import tile_road_channels, write_road_mask
 from .roads import ASPHALT, GRAVEL, Road
 from .terrain import surface_height
@@ -28,7 +28,6 @@ from .west_terrain import dense
 
 SPACING = 2.5  # metres between the points of the tiles
 MAX_TREES = 4500
-FOREST_FLOOR = 99, 122.5, 141  # Lab, as in Borreparken
 TOWN = -2700  # houses south of this are in Åsgårdstrand: large ones are houses, not barns
 BEACH_WIDTH, BEACH_HEIGHT, BEACH_BRIGHTNESS = 45, 2.2, 118  # metres, metres, and grey in the photo
 HARBOUR_HEIGHT = 1.6  # metres: nothing grows on lower ground
@@ -81,21 +80,7 @@ def _colours(image, woods, houses, rng):
     """The ground in colour (Lab, float), one pixel for each metre."""
     built = ROUTE_METRE.draw_polygons([_corners(house, 2.5) for house in houses]) > 127
     shadows = built | np.roll(np.roll(built, -4, 0), -3, 1)  # the shadows fall to the north-west in the photo
-    open_land = ~woods & ~shadows
-    weight = blur(open_land.astype("f4"), 12) + 1e-3
-    typical = blur(np.where(open_land, image, 0), 12) / weight
-    surroundings = np.maximum(blur(np.where(open_land, image, typical), 90), 60)
-    relative = np.where(open_land, image, typical) / surroundings
-    relative = np.where(blur(relative, 1.2) < .72, typical / surroundings, relative)  # single trees stand there
-    tone = np.clip(relative, .62, 1.4)
-    lab = np.dstack([np.interp(tone, FIELD_TONES, values)
-                     for values in (FIELD_LIGHTNESS, FIELD_GREEN_RED, FIELD_BLUE_YELLOW)]).astype("f4")
-    lab[..., 0] = lab[..., 0] * .8 + 23
-    wooded = blur(woods.astype("f4"), 2)[..., None]
-    floor = np.array(FOREST_FLOOR, "f4") + noise(rng, image.shape, 3, 40)[..., None] * np.array([1, .1, .1], "f4")
-    lab = lab * (1 - wooded) + floor * wooded
-    lab[..., 0] += noise(rng, image.shape, .8, 7)
-    return lab
+    return paint_open_land(image, woods, shadows, rng)
 
 
 def _find_beach(image, heights, sea):

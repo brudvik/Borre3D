@@ -157,8 +157,8 @@ def add_west(scene, mosaic, colours, woods, water):
         parent = next(tile for tile in config["tiles"] if _inside([tile], x, y, FINE_HALF))
         tiles.insert(0, dict(lattice.fine_tile(x, y, FINE_HALF, FINE), picture=parent["name"], fine=True))
     scene["westTiles"], scene["bridges"] = tiles, bridges
-    scene["railway"] = config["railway"] + [point for point in scene["railway"] if point[0] > -480]
-    scene["mainLine"], scene["loopLine"] = config["mainLine"], config["loopLine"]
+    scene["railway"] = railway_line(config, scene)
+    scene.update((name, config[name]) for name in STATION_TRACKS)
     scene["westTrees"] = _find_trees(config, mosaic, woods, water, rng)
     planted = _plant_groves(config, mosaic, scene["westTrees"], rng)
     scene["westTrees"] += planted["trees"]

@@ -195,7 +195,7 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
 - Extra trains and buses run between the printed ones, so that a visitor never waits for hours. That is a choice.
 - Every road line was measured against the photo of 18 May 1964 (©norgeibilder.no) in December 2026. Streets that the
   photo does not show were taken out, and streets that it shows were put in. Roads that were new between 1960 and 1964
-  cannot be told apart. At Skoppum the roads west of the main line, and the crossing south of the station, are uncertain.
+  cannot be told apart. Skoppum has [a page of its own](SOURCES-SKOPPUM.md).
 - The square at the town hall was skewed in 1964 too: its northern edge does not stand square to the house. The way in
   was at the northern corner, and a gravel walk led from the road to the main steps. In 1964 the road to Borreparken left
   Raveien south of the level crossing and followed the track first; a farm road ran on beside the track. Oblique photos
@@ -249,7 +249,7 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
   OpenStreetMap (ODbL). Fourteen were moved up to four metres, because the roads of the model do not lie exactly as in
   the photo. Heights, windows and colours are assumed. Houses built between 1960 and 1964 cannot be told apart, except
   building sites. In the densest streets of Horten, and at the edge of the photo, a few houses may still be missing.
-- The main line south of Skoppum was moved up to ten metres to follow the same photo.
+- The five tracks at Skoppum were traced in the same photo, and checked against the laser heights.
 - Stations: Borreminne 1994 pp. 71–77 and 2001 pp. 46–53, NSB's register of station buildings from 1990 (pp. 134–137 and
   338–339), and photos of Kjelsås station from about 1950 (Mittet, National Library, public domain). No picture from
   inside Horten, Borre or Skoppum was found. The upper storeys are closed.
@@ -274,7 +274,7 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
 
 ## Ferry, and the harbours of Horten and Moss
 
-- Own pages: [Roads, fields and shore](SOURCES-GROUND.md), [Horten](SOURCES-HORTEN.md), [Tveten](SOURCES-TVETEN.md), [Gjengangeren](SOURCES-GJENGANGEREN.md).
+- Own pages: [Roads, fields and shore](SOURCES-GROUND.md), [Horten](SOURCES-HORTEN.md), [Tveten](SOURCES-TVETEN.md), [Skoppum](SOURCES-SKOPPUM.md), [Gjengangeren](SOURCES-GJENGANGEREN.md).
 - Departures: advertisement of A/S Alpha, Moss Avis, 19 April 1960, p. 6. Assumed: which ship took which, the crossings
   at night, and the crossing time of 28 minutes.
 - Bastø I: length and width from the register of ships, the rest measured in photos from 1964 and 1965 (Normann, National

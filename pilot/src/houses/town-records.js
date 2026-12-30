@@ -160,13 +160,19 @@ SCENE.farHouses = SCENE.farHouses.filter(
       }),
     ),
 );
-for (const list of ['westTrees', 'parkTrees', 'trees', 'bushes'])
-  SCENE[list] = SCENE[list].filter(
-    ([, x, y]) =>
-      !isBuilt(x, y, 1.5) &&
-      !CLEARED.some((line) => isWithin(line, x, y)) &&
-      !GONE_TREES.some(([a, b]) => Math.hypot(x - a, y - b) < 0.5),
-  );
+
+/**
+ * May a tree or a bush stand here, or is there a house, or a garden where a file lists them?
+ *
+ * @param {Array} plant - kind, metres east and north, and height
+ */
+const mayGrow = ([, x, y]) =>
+  !isBuilt(x, y, 1.5) &&
+  !CLEARED.some((line) => isWithin(line, x, y)) &&
+  !GONE_TREES.some(([a, b]) => Math.hypot(x - a, y - b) < 0.5);
+
+SCENE.westTrees.push(...DATA['skoppum-land'].trees);
+for (const list of ['westTrees', 'parkTrees', 'trees', 'bushes']) SCENE[list] = SCENE[list].filter(mayGrow);
 // the overgrown slopes of Åsgårdstrand come in a file of their own, and grow where trees of our time are left out
 for (const [list, plants] of [
   [SCENE.westTrees, DATA.scrub.trees],

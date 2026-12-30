@@ -2,7 +2,8 @@
  * @file The moves of the locomotive when it runs around its train at Skoppum and in Horten.
  *
  * It draws forward past the points, goes back on the track beside the train, and forward again to the other end of the
- * coaches. In Horten the photo of 1964 shows the tracks. At Skoppum the track east of the train is assumed.
+ * coaches. The aerial photo of 1964 shows the tracks in both places. At Skoppum it is assumed that the locomotive used
+ * the one east of the train.
  */
 import { RAILWAY, SKOPPUM_SIDING, YARD_TRACKS } from './alignment.js';
 

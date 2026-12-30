@@ -19,6 +19,7 @@ RAIL_HALF_WIDTH = 3.2  # metres from the middle of the track to the edge of the 
 SLOPE = .62  # of embankments and cuttings
 REACH = 14  # metres outside the edge where the ground may be changed
 WALL = .75  # metres from the face of a bridge wall to where the ground behind it begins
+STATION_TRACKS = "mainLine", "loopLine", "goodsLine", "sidingLine"  # the tracks at Skoppum beside the Horten line
 
 
 def dense(line, spacing=1.):
@@ -61,8 +62,16 @@ def _level(heights, place):
     heights += (place["level"] - heights) * weight
 
 
-def levels_along(heights, points, unknown, area=AREA):
-    """The height of a road or a track along its line. Where today's ground says nothing, it is even."""
+def railway_line(config, scene):
+    """The Horten line: from Skoppum to Borre in the settings, and the rest as it is in the scene."""
+    return config["railway"] + [point for point in scene["railway"] if point[0] > -480]
+
+
+def levels_along(heights, points, unknown, area=AREA, even=9):
+    """The height of a road or a track along its line. Where today's ground says nothing, it is even.
+
+    ``even`` is how many metres of the line that are evened out together.
+    """
     around = [sample_raster(heights, points[:, 0] + dx, points[:, 1] + dy, area)
               for dx, dy in ((0, 0), (1.5, 0), (-1.5, 0), (0, 1.5), (0, -1.5))]
     level = np.median(around, axis=0)
@@ -72,7 +81,7 @@ def levels_along(heights, points, unknown, area=AREA):
         known &= (x < west) | (x > east) | (y < south) | (y > north)
     place = np.arange(len(points))
     level = np.interp(place, place[known], level[known]).astype("f4")
-    return cv2.GaussianBlur(level[:, None], (1, 0), sigmaX=1, sigmaY=9, borderType=cv2.BORDER_REPLICATE)[:, 0]
+    return cv2.GaussianBlur(level[:, None], (1, 0), sigmaX=1, sigmaY=even, borderType=cv2.BORDER_REPLICATE)[:, 0]
 
 
 def grade(heights, points, level, half_width, area=AREA):
@@ -144,7 +153,7 @@ def west_ground():
         _remove_modern_ground(heights, polygon)
     for place in config["levelled"]:
         _level(heights, place)
-    tracks = [dense(config[name])[0] for name in ("mainLine", "loopLine")]
+    tracks = [dense(config[name])[0] for name in STATION_TRACKS]
     lines = {}
     for name, line, unknown in (("road", config["road"] + config["stationRoad"][1:], config["unknownRoadLevels"]),
                                 ("railway", config["railway"], config["unknownRailLevels"])):

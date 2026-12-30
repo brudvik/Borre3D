@@ -25,7 +25,8 @@ function committedIds() {
 test('house numbers are never changed or reused', () => {
   const before = committedIds();
   const former = Object.fromEntries(register.map(({ name, formerId }) => [name, formerId]));
-  for (const [name, id] of Object.entries(before ?? {})) if (former[name] != id) assert.equal(ids[name], id, name);
+  for (const [name, id] of Object.entries(before ?? {}))
+    if (former[name] != id) assert.equal(ids[name], id, name);
   const numbers = Object.values(ids);
   numbers.push(...Object.values(former).filter(Boolean));
   assert.equal(new Set(numbers).size, numbers.length);

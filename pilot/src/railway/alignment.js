@@ -70,11 +70,11 @@ function curveBetween(all, i, u) {
 /**
  * A track: where it is at any distance from its start.
  *
- * @param {number[][]|function(): number[][]} line - points to pass through
+ * @param {number[][]} line - points to pass through
  */
 export function createTrack(line) {
   let laid = null;
-  const points = () => (laid ??= layTrack(typeof line == 'function' ? line() : line));
+  const points = () => (laid ??= layTrack(line));
   const nearest = (metresAway) => {
     let best = null;
     for (const point of points()) if (!best || metresAway(point) < metresAway(best)) best = point;
@@ -121,27 +121,17 @@ export const RAILWAY = createTrack(SCENE.railway);
 /** The other tracks in Horten. The first one is where the locomotive runs around its train. */
 export const YARD_TRACKS = SCENE.yardTracks.map((line) => createTrack(line));
 
-/** The track beside the Horten line at Skoppum: from north to south, and metres to the east. */
-const SIDING = { from: [-2584.5, 1296], to: [-2612.5, 1043], beside: 4.7, bend: 38 };
+/** The track east of the Horten line at Skoppum, where the locomotive runs around its train. */
+export const SKOPPUM_SIDING = createTrack(SCENE.sidingLine);
 
 /**
- * The track east of the Horten line at Skoppum, where the locomotive runs around its train. No drawing of the tracks
- * has been found, so it is assumed: the trains turned here, and that needs a second track.
+ * The main line through Skoppum, until the Horten line joins it north of the station. All five tracks were
+ * traced in the aerial photo of 18 May 1964, and the laser heights of today show the beds of three of them.
  */
-export const SKOPPUM_SIDING = createTrack(() => {
-  const [from, to] = [SIDING.from, SIDING.to].map((end) => RAILWAY.distanceAt(...end));
-  const points = [];
-  for (let s = from; s <= to; s += 6) {
-    const [x, y, , angle] = RAILWAY.at(s);
-    const u = Math.min(1, (s - from) / SIDING.bend, (to - s) / SIDING.bend);
-    const beside = SIDING.beside * u * u * (3 - 2 * u);
-    points.push([x - Math.sin(angle) * beside, y + Math.cos(angle) * beside]);
-  }
-  return points;
-});
-
-/** The main line through Skoppum, until the Horten line joins it north of the station. */
 export const MAIN_LINE = createTrack(SCENE.mainLine);
 
 /** The passing track west of the main line at Skoppum. */
 export const LOOP_LINE = createTrack(SCENE.loopLine);
+
+/** The goods track, farthest west at Skoppum. It ends beside the loading ramp. */
+export const GOODS_LINE = createTrack(SCENE.goodsLine);
