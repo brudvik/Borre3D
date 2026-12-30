@@ -34,4 +34,10 @@ colour photo from 1960, but it is in the aerial photo of 18 May 1964, where the 
 2020 gives the year 1960. The front is drawn after the picture in Tønsbergs Blad of 2 March 1992, when the
 shop had closed.
 
+Widerøe 141623 of 27 August 1963 shows the shop in use: dark letters on a light board, goods in the window, and no
+awning out. It also shows the new outbuilding behind it (BORRE-056), with upright boards in front. So both are dated
+from that day at the latest. Borreminne 2020, pages 155 to 160, tells of the rack with magazines, the coffee mill, the
+glass wall and the letters of the sign. The width of the shop differs by about a metre between this photo, the aerial
+photo of 1964 and the surface model of today, where the shop has got a gable roof. The measures from 1964 are kept.
+
 The petrol pump in front of Amundsen's shop is known from two older photos. It is gone in the colour photo from 1960.

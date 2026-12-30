@@ -11,6 +11,7 @@ import { oneWayPane } from '../core/open-walls.js';
 import { hangClock, layFloorAndCeiling, placeTable, standHere } from '../indoors/furniture.js';
 import { createOpenHouse } from '../indoors/open-house.js';
 import { fillShelf } from './grocery-goods.js';
+import { placeCoffeeMill, placeMagazines, raiseOfficeGlass } from './self-service-extras.js';
 
 /** Height of the low shelves in metres. */
 const LOW_SHELVES = 1.3;
@@ -117,6 +118,9 @@ export function buildShopInside(place, { west, east, front, back }, materials) {
   raiseShelves(house, inside);
   placeTill(house, -7.6, at - 1.9);
   placeCheese(house, (west + east) / 2, back + 1.5);
+  placeMagazines(house, -10.1, at - 1.5, 0);
+  placeCoffeeMill(house, -5.6, at - 0.8);
+  raiseOfficeGlass(house, [east - 2.4, east - 0.05], back + 2.9);
   for (const X of [-11.4, -8.9, -6.4])
     for (let Z = front - 2; Z > back + 1; Z -= 2.6) {
       house.inner.box(0.1, 0.06, 1.5, house.paint('#dedace'), X, SHOP_LOOK.height - 0.06, Z);

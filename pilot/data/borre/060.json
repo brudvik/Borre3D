@@ -1,12 +1,15 @@
 {
   "id": "BORRE-060",
   "title": "Uthus",
-  "to": "1964-05-18",
+  "to": "1963-08-27",
   "facts": [
     "Rødt uthus på Widerøes fargebilde fra 1960. Plass, størrelse og takhøyde er målt i bildet",
-    "Amundsens nye butikk (BORRE-288) kom på denne tomta. I flyfotoet fra mai 1964 er uthuset borte"
+    "Amundsens nye butikk (BORRE-288) kom på denne tomta. På bildet fra august 1963 er uthuset borte"
   ],
-  "sources": ["Widerøes fargebilde nr. 2594 fra 1960", "Flyfoto 18. mai 1964, Norge i bilder"],
+  "sources": [
+    "Widerøes fargebilde nr. 2594 fra 1960",
+    "Widerøes bilde nr. 141623 fra 27. august 1963, Nasjonalbiblioteket"
+  ],
   "missing": ["Hva bygningen ble brukt til", "Når den ble revet", "Bilder eller tegninger"],
   "basis": "photo",
   "buildings": [
