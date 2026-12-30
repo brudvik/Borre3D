@@ -1,0 +1,39 @@
+{
+  "id": "BORRE-320",
+  "title": "Bu og materialer",
+  "from": "1964-05-18",
+  "facts": [
+    "Midt på byggefeltet viser flyfotoet fra 18. mai 1964 en liten bu og tre store, lyse stabler, trolig planker og plater",
+    "Hva bua ble brukt til, er antatt"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 128831 og 128833 fra 24. juni 1959 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964, 0,17 m per bildepunkt (norgeibilder.no)",
+    "Dagens bygningsomriss og adresse (OpenStreetMap og Kartverket)"
+  ],
+  "missing": ["Hvem som bygde feltet"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-532.2, -424.2, 0.785, 4, 3.6, 2.3, 2.8],
+      "shape": "gable",
+      "wall": "#b99d70",
+      "roof": "#b4b1a7",
+      "isOutbuilding": true
+    }
+  ],
+  "garden": {
+    "site": {
+      "planks": [
+        [-541.8, -417.8, 0.8, 5.4, 3.6, 1.4],
+        [-538.4, -419.4, 0.8, 5.2, 2.2, 1.2],
+        [-543.6, -429.6, 0.8, 6.2, 5, 1.5],
+        [-541.2, -424, -1.2, 5, 0.7, 0.3],
+        [-477.4, -445.4, 0.8, 3.6, 1.6, 0.7],
+        [-474.4, -448.4, 0.8, 3, 1.4, 0.6]
+      ],
+      "heaps": [[-556.6, -428, 0.4, 7, 4, 0.7]]
+    },
+    "isNew": true
+  }
+}
