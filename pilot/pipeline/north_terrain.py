@@ -9,6 +9,7 @@ import cv2
 import numpy as np
 
 from .files import read_config
+from .horten_south import level_south_streets
 from .granly import restore_ground
 from .north_photo import NORTH
 from .raster import blur
@@ -42,7 +43,7 @@ def north_ground():
     heights = np.where(sea > .5, SEA_BED * depth - .15, np.maximum(heights, .5))
     heights = _level_quays(heights, sea, config)
 
-    lines = {}
+    lines = {"south": level_south_streets(heights, NORTH)}
     for name, line, unknown in (("railway", config["railway"], config["unknownRailLevels"]),
                                 ("road", config["bridgeRoad"], []), ("main", config["road"], []),
                                 ("town", config["townRoad"], []), ("block", config["stationBlock"], [])):

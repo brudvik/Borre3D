@@ -77,9 +77,10 @@ function besideLine(line, offset) {
  * @param {number[]} edge - a point on the kerb
  * @param {number[]} out - direction away from the street, one metre long
  * @param {number} usual - width where there is no house, in metres
+ * @param {number} [widest] - how far away a wall may be, in metres
  */
-function pavementWidth(edge, out, usual) {
-  for (let wide = 0.8; wide < WIDEST; wide += 0.2)
+function pavementWidth(edge, out, usual, widest = WIDEST) {
+  for (let wide = 0.8; wide < widest; wide += 0.2)
     if (isBuilt(edge[0] + out[0] * wide, edge[1] + out[1] * wide, 0)) return wide + 0.1;
   return usual;
 }
@@ -98,7 +99,7 @@ function laySlab(edge, kerb, long, angle, slab) {
   const { street, side, usual } = edge;
   const [cos, sin] = [Math.cos(angle), Math.sin(angle)];
   const out = [-side * sin, side * cos];
-  const wide = pavementWidth(kerb, out, usual);
+  const wide = pavementWidth(kerb, out, usual, street[5]);
   const [x, y] = [kerb[0] + (out[0] * wide) / 2, kerb[1] + (out[1] * wide) / 2];
   const ends = [-0.5, 0.5].map((e) => [x + e * cos * long, y + e * sin * long]);
   const corners = ends.flatMap(([a, b]) =>

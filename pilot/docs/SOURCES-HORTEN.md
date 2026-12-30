@@ -28,6 +28,9 @@ No picture from the films is in the model or the repository.
   are from the aerial photo of 18 May 1964 (©norgeibilder.no), and from today's map for those that still stand.
 - The streets from Torget to the harbour are measured in the photo of 1964. Which of them had asphalt is seen in it; the
   width of the pavements is partly assumed.
+- Storgata south of Falsens gate, and Borreveien, are measured in the same photo. Widerøe's colour photos of 19 July 1960
+  (002499 – 002551, 002615 – 002617, NB, public domain) show asphalt with a pale, broad pavement along the west side and
+  a narrow one along the other. That both had kerbs is assumed, and so is the gravel in most side streets.
 - The cars on Torget stand where cars stood in the photo of 1964. Kinds and colours are assumed.
 
 ## Houses with sources of their own

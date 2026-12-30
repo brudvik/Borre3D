@@ -70,7 +70,9 @@ In Horten, `parts.fronts` draws whole street fronts (`src/houses/street-front.js
 pavement decides the height of the shop floor. `drawn: "near"` is a house drawn by hand in `src/horten/`, which has a
 simple house in its place far away. Streets, Torget and the houses behind are in `pipeline/config/horten-town.json`;
 the step `landscape` makes them into the tile `horten1`, and `hortenStreets` and `hortenSquare` in `scene.json`. The step
-`horten-town` does the same for this tile only, in some seconds, and changes nothing elsewhere.
+`horten-town` does the same for this tile only, in some seconds, and changes nothing elsewhere. South of Falsens gate,
+Storgata and Borreveien with their pavements are in `pipeline/config/horten-south.json`, and the side streets in
+`pipeline/config/north.json`.
 
 A front has shop windows, doors and awnings, and these keys, all counted from the left as seen from the street:
 

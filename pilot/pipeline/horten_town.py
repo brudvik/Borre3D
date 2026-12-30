@@ -9,9 +9,10 @@ import numpy as np
 from scipy.spatial import cKDTree
 
 from .files import read_config, read_image, read_json, write_json, write_jpeg
+from .horten_south import south_roads, streets_for_page
 from .horten_streets import SETTS, town_config, town_streets
 from .landscape_colour import FIELD_BLUE_YELLOW, FIELD_GREEN_RED, FIELD_LIGHTNESS, FIELD_TONES
-from .north_terrain import north_height
+from .north_terrain import north_ground, north_height
 from .paths import AERIAL_SCREENSHOTS, DATA
 from .raster import Canvas, blur, noise
 from .road_mask import edge_distance, tile_road_channels, write_road_mask
@@ -86,6 +87,8 @@ def _terrain(config):
         grade(heights, points, level, width / 2 + pavement + TO_WALL, raster)
         ways.append((points, angles, width + 2 * (pavement + TO_WALL)))
     lattice = Lattice(config["area"], SPACING, lambda x, y: sample_raster(heights, x, y, raster))
+    for way in north_ground()[3]["south"]:
+        lattice.even_road(*way)
     for points, angles, width in ways:
         lattice.even_road(points, angles, sample_raster(heights, *points.T, raster), width)
     return lattice
@@ -94,7 +97,7 @@ def _terrain(config):
 def _write_mask(config):
     """The road mask, where the blue channel is the distance to the edge of the setts, and what is paved."""
     west, south, east, north = config["area"]
-    from_south = [Road("street", *street) for street in read_config("north")["streets"]]
+    from_south = [Road("street", *street) for street in read_config("north")["streets"]] + south_roads()
     channels = tile_road_channels(town_streets() + from_south, west, south, east, north, SCALE)
     canvas = Canvas(west, north, SCALE, (east - west) * SCALE, (north - south) * SCALE)
     for outline, surface in config["yards"]:
@@ -181,7 +184,8 @@ def add_horten_town(scene):
     rng = np.random.default_rng(1958)
     terrain = _terrain(config)
     grid = terrain.tile(west, south, east, north)
-    neighbours = [tile for tile in scene["westTiles"] if tile["picture"] == "north6" and not tile.get("fine")]
+    neighbours = [tile for tile in scene["westTiles"]
+                  if tile["picture"] in ("north6", "north9") and not tile.get("fine")]
     join_seams(grid, [scene["wideTerrain"], *neighbours])
     scene["westTiles"].append(dict(grid, picture=NAME))
 
@@ -203,7 +207,7 @@ def add_horten_town(scene):
         scene[name] = [tree for tree in scene[name] if is_outside(*tree[first:first + 2])]
     scene["westTrees"] += trees
     scene["farHouses"] = [house for house in scene["farHouses"] if is_outside(*house[:2])] + config["houses"]
-    scene["hortenStreets"] = config["streets"]
+    scene["hortenStreets"] = config["streets"] + streets_for_page(read_config("north")["streets"])
     scene["hortenSquare"] = config["square"]
     print(f"{len(config['houses'])} houses and {len(trees)} trees around Torget in Horten")
 

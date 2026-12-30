@@ -22,6 +22,18 @@ export default async function ({ pilot, check }) {
   const isYard = (x, y) => YARDS.some(([w, s, e, n]) => x > w && x < e && y > s && y < n);
   // The quays are paved all the way to the sheds and the ferry, and cars wait there.
   const isQuay = (x, y) => (x > 1790 && x < 2010 && y > 3205 && y < 3400) || x > 11400;
+  // The mask covers the pavements too, and they reach the walls of the houses. The carriageways are checked below.
+  const paved = DATA.scene.hortenStreets.filter(([, , , , pavement]) => Math.max(...[pavement].flat()));
+  const isPavement = (x, y) =>
+    paved.some(([, line, width, , pavement]) =>
+      line.slice(1).some(([bx, by], i) => {
+        const [ax, ay] = line[i];
+        const [dx, dy] = [bx - ax, by - ay];
+        const u = Math.min(1, Math.max(0, ((x - ax) * dx + (y - ay) * dy) / (dx * dx + dy * dy)));
+        const away = Math.hypot(ax + dx * u - x, ay + dy * u - y);
+        return away > width * 0.4 && away < width / 2 + Math.max(...[pavement].flat()) + 0.5;
+      }),
+    );
   const ALLOWED = {
     // the yards of Skoppum reach in under the houses, and stacks stand at the concrete works and the sawmill
     skoppum1: 240,
@@ -34,6 +46,8 @@ export default async function ({ pilot, check }) {
     north5: 2,
     north6: 25,
     north7: 7,
+    north8: 3, // corners of houses close to the street
+    north10: 2,
     aasgaardstrand6: 1, // a bench on the quay
     aasgaardstrand7: 2,
     aasgaardstrand8: 3,
@@ -46,6 +60,7 @@ export default async function ({ pilot, check }) {
     west6: 600,
     west7: 800,
     shore1: 150,
+    north9: 500, // a narrow tile beside Storgata in Horten
     skoppum3: 500,
     skoppum6: 500,
   };
@@ -84,6 +99,7 @@ export default async function ({ pilot, check }) {
           isParked(x, y) ||
           isSchoolYard(x, y) ||
           isQuay(x, y) ||
+          isPavement(x, y) ||
           isYard(x, y)
         )
           continue;

@@ -10,6 +10,7 @@ from scipy.spatial import cKDTree
 
 from .files import pack_heights, read_config, unpack_heights, write_jpeg
 from .granly import granly_roads
+from .horten_south import south_roads
 from .landscape_colour import FIELD_BLUE_YELLOW, FIELD_GREEN_RED, FIELD_LIGHTNESS, FIELD_TONES
 from .north_photo import NORTH, find_north_woods, with_wide_mosaic
 from .north_terrain import north_ground, north_height
@@ -25,7 +26,7 @@ from .west_terrain import dense
 
 SPACING = 2.5  # metres in the ordinary tiles
 FINE, FINE_HALF = .5, 26  # the small tile at the bridge
-MAX_TREES = 3600
+MAX_TREES = 4300
 AVENUE_END = 409  # metres east: the avenue at Tveten had no trees of its own in front of the garden
 FOREST_FLOOR = 99, 122.5, 141  # Lab, as in Borreparken
 PALE_GROUND = 158  # in the photo, open ground lighter than this is gravel or fill
@@ -35,6 +36,8 @@ def _lattice(config, lines):
     """The ground of all tiles, with even roads."""
     areas = np.array([tile["area"] for tile in config["tiles"]])
     lattice = Lattice([*areas[:, :2].min(0), *areas[:, 2:].max(0)], SPACING, north_height)
+    for way in lines["south"]:
+        lattice.even_road(*way)
     lattice.even_road(*lines["town"], config["townRoadWidth"])
     lattice.even_road(*lines["main"], config["roadWidth"])
     return lattice
@@ -45,7 +48,7 @@ def _roads(config):
     return [Road("raveien", config["road"], config["roadWidth"], ASPHALT),
             Road("townRoad", config["townRoad"], config["townRoadWidth"], ASPHALT),
             Road("stationBlock", config["stationBlock"], 5.2, GRAVEL),
-            Road("lindenbrua", config["bridgeRoad"], 4.8, GRAVEL)] + granly_roads(config["streets"]) + [
+            Road("lindenbrua", config["bridgeRoad"], 4.8, GRAVEL)] + granly_roads(config["streets"]) + south_roads() + [
                     road for road in park_roads(read_config("park")) if road.name in EVEN_ROADS]
 
 
@@ -129,6 +132,7 @@ def _find_trees(config, image, woods, sea, rng):
     lines = [(config["railway"], 6), (config["road"], 5), (config["bridgeRoad"], 5),
              (config["townRoad"], 5), (config["stationBlock"], 5)]
     lines += [(line, width / 2 + 1.5) for line, width, _ in config["streets"]]
+    lines += [(road.line, road.width / 2 + 1) for road in south_roads()]
     lines += [(line, 6) for line in config["tracks"].values()]
     for line, distance in lines:
         away, _ = cKDTree(dense(line)[0]).query(np.c_[x, y])
