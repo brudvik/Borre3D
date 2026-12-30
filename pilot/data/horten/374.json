@@ -1,0 +1,92 @@
+{
+  "id": "HORTEN-374",
+  "title": "Stillingene på sletta ved kanalen",
+  "facts": [
+    "Tre runde ringer av betong lå åpent på gresset. De var trolig kanonstillinger",
+    "To små betonghus lå rett nord for den største, og et par til langs stranda",
+    "Rekkene av stein stakk 30 til 40 meter ut i sjøen"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no): ringene, husene, stien og steinrekkene",
+    "Fargefoto fra lufta, 30. august 1965 (Widerøe 162182, Nasjonalbiblioteket, falt i det fri): sletta og steinrekkene"
+  ],
+  "missing": ["Hvem som bygde stillingene, og når", "Hvor høye veggene var, og om det sto igjen kanoner der"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [2419.2, 3827.2, 0, 12, 12, 1.1, 1.2],
+      "shape": "flat",
+      "wall": "#b3ada0",
+      "roof": "#8f8a7c",
+      "isBare": true,
+      "parts": { "chimneys": [], "flat": { "edge": "#c9c5b8", "high": 0.3, "over": 0.15 } },
+      "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] },
+      "drawn": true
+    },
+    {
+      "box": [2443.4, 3783.8, 0, 9, 9, 1.1, 1.2],
+      "shape": "flat",
+      "wall": "#b3ada0",
+      "roof": "#8f8a7c",
+      "isBare": true,
+      "parts": { "chimneys": [], "flat": { "edge": "#c9c5b8", "high": 0.3, "over": 0.15 } },
+      "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] },
+      "drawn": true
+    },
+    {
+      "box": [2474.4, 3832.6, 0, 8, 8, 1.1, 1.2],
+      "shape": "flat",
+      "wall": "#b3ada0",
+      "roof": "#8f8a7c",
+      "isBare": true,
+      "parts": { "chimneys": [], "flat": { "edge": "#c9c5b8", "high": 0.3, "over": 0.15 } },
+      "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] },
+      "drawn": true
+    },
+    {
+      "box": [2426.8, 3845.2, 0.1, 5, 4, 2, 2.2],
+      "shape": "flat",
+      "wall": "#a9a396",
+      "roof": "#9a958a",
+      "isOutbuilding": true,
+      "parts": { "wallKind": 5, "chimneys": [], "flat": { "edge": "#c9c5b8", "high": 0.3, "over": 0.15 } },
+      "walls": { "l1": [["O", 0.5, 0.05, 1, 1.7]], "l-1": [], "g1": [], "g-1": [] }
+    },
+    {
+      "box": [2426.2, 3839, 0.1, 4.2, 3.4, 1.9, 2.1],
+      "shape": "flat",
+      "wall": "#a9a396",
+      "roof": "#9a958a",
+      "isOutbuilding": true,
+      "parts": { "wallKind": 5, "chimneys": [], "flat": { "edge": "#c9c5b8", "high": 0.3, "over": 0.15 } },
+      "walls": { "l1": [["O", 0.5, 0.05, 1, 1.7]], "l-1": [], "g1": [], "g-1": [] }
+    },
+    {
+      "box": [2483.6, 3911.2, -1.5, 10.6, 7.6, 2.6, 2.8],
+      "shape": "flat",
+      "wall": "#a9a396",
+      "roof": "#b5b0a4",
+      "isOutbuilding": true,
+      "parts": { "wallKind": 5, "chimneys": [], "flat": { "edge": "#c9c5b8", "high": 0.3, "over": 0.15 } },
+      "walls": {
+        "l1": [
+          ["O", 0.3, 0.05, 1, 1.9],
+          ["k", 0.7, 1.2, 1.4, 0.5]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [2483.4, 3890.6, -0.1, 3.6, 2, 1.8, 2],
+      "shape": "flat",
+      "wall": "#a9a396",
+      "roof": "#c2bdb1",
+      "isOutbuilding": true,
+      "parts": { "wallKind": 5, "chimneys": [], "flat": { "edge": "#c9c5b8", "high": 0.3, "over": 0.15 } },
+      "walls": { "l1": [["O", 0.5, 0.05, 0.9, 1.6]], "l-1": [], "g1": [], "g-1": [] }
+    }
+  ],
+  "garden": {}
+}

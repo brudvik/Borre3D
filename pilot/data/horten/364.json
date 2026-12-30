@@ -1,0 +1,49 @@
+{
+  "id": "HORTEN-364",
+  "title": "Den runde brakka i leiren",
+  "facts": [
+    "Brakka er like stor som den ved idrettsparken, og har det samme runde taket",
+    "Den sto vegg i vegg med den store hallen"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Fargefoto fra lufta, 6. juni 1969 (Widerøe 191468 og 191469, Nasjonalbiblioteket, falt i det fri): taket stikker opp over trærne"
+  ],
+  "missing": [
+    "Hvem som brukte brakkene i 1964, og hvem som satte dem opp",
+    "Hvor dørene og vinduene satt. De er antatt",
+    "Høydene er regnet ut fra skyggene i flyfotoet, og er usikre"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [1917.0, 4307.8, -1.1, 42.6, 12.6, 2.6, 5.4],
+      "shape": "gable",
+      "wall": "#b5965a",
+      "roof": "#a8a8a1",
+      "isBare": true,
+      "parts": { "chimneys": [] },
+      "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] },
+      "drawn": "near"
+    },
+    {
+      "box": [1919, 4323.3, 0.45, 3.6, 3.4, 2.4, 2.6],
+      "shape": "flat",
+      "wall": "#b5965a",
+      "roof": "#c9c9c2",
+      "isOutbuilding": true,
+      "parts": { "wallKind": 1, "chimneys": [], "flat": { "edge": "#c9c5b8", "high": 0.3, "over": 0.15 } },
+      "walls": { "l-1": [["D", 0.5, 0.05, 0.9, 1.9, "#5f4d34"]], "l1": [], "g1": [], "g-1": [] }
+    },
+    {
+      "box": [1908, 4308, -1.1, 5.4, 3.2, 2.3, 2.5],
+      "shape": "flat",
+      "wall": "#b5965a",
+      "roof": "#c9c9c2",
+      "isOutbuilding": true,
+      "parts": { "wallKind": 1, "chimneys": [], "flat": { "edge": "#c9c5b8", "high": 0.3, "over": 0.15 } },
+      "walls": { "l1": [["D", 0.5, 0.05, 0.9, 1.9, "#5f4d34"]], "l-1": [], "g1": [], "g-1": [] }
+    }
+  ],
+  "garden": {}
+}

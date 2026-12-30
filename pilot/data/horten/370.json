@@ -1,0 +1,96 @@
+{
+  "id": "HORTEN-370",
+  "title": "Teglbygningen ved kanalen på Karljohansvern",
+  "facts": [
+    "Huset har røde murvegger og bleket tegltak på fargefotoet fra 1965",
+    "Det er målt med laser fra fly i nyere tid, og er 33 meter langt"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Fargefoto fra lufta, 30. august 1965 (Widerøe 162182, Nasjonalbiblioteket, falt i det fri): murveggene og taket",
+    "Høyder fra laserskanning (© Kartverket): huset sto fremdeles da det ble målt"
+  ],
+  "missing": ["Hva huset ble brukt til", "Vinduene og dørene. De er antatt"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [2066.6, 4411.6, -1.44, 32.6, 14, 5.6, 9.4],
+      "shape": "gable",
+      "wall": "#9c5f4c",
+      "roof": "#b0887a",
+      "parts": {
+        "wallKind": 6,
+        "chimneys": [
+          [6, 0.6, "brick"],
+          [-7, 0.6, "brick"]
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["S", 0.07, 1.1, 1.2, 1.5],
+          ["S", 0.193, 1.1, 1.2, 1.5],
+          ["S", 0.316, 1.1, 1.2, 1.5],
+          ["S", 0.439, 1.1, 1.2, 1.5],
+          ["S", 0.561, 1.1, 1.2, 1.5],
+          ["S", 0.684, 1.1, 1.2, 1.5],
+          ["S", 0.807, 1.1, 1.2, 1.5],
+          ["S", 0.93, 1.1, 1.2, 1.5],
+          ["S", 0.07, 3.9, 1.1, 1.1],
+          ["S", 0.193, 3.9, 1.1, 1.1],
+          ["S", 0.316, 3.9, 1.1, 1.1],
+          ["S", 0.439, 3.9, 1.1, 1.1],
+          ["S", 0.561, 3.9, 1.1, 1.1],
+          ["S", 0.684, 3.9, 1.1, 1.1],
+          ["S", 0.807, 3.9, 1.1, 1.1],
+          ["S", 0.93, 3.9, 1.1, 1.1]
+        ],
+        "l-1": [
+          ["S", 0.07, 3.9, 1.1, 1.1],
+          ["S", 0.193, 3.9, 1.1, 1.1],
+          ["S", 0.316, 3.9, 1.1, 1.1],
+          ["S", 0.439, 3.9, 1.1, 1.1],
+          ["S", 0.561, 3.9, 1.1, 1.1],
+          ["S", 0.684, 3.9, 1.1, 1.1],
+          ["S", 0.807, 3.9, 1.1, 1.1],
+          ["S", 0.93, 3.9, 1.1, 1.1]
+        ],
+        "g1": [
+          ["S", 0.3, 1.1, 1.2, 1.5],
+          ["S", 0.7, 1.1, 1.2, 1.5],
+          ["S", 0.5, 5.8, 1.1, 1.2]
+        ],
+        "g-1": [
+          ["L", 0.5, 0.05, 2.4, 2.6, "#5f4d34"],
+          ["S", 0.5, 5.8, 1.1, 1.2]
+        ],
+        "trim": "#ece7d8"
+      },
+      "isBare": true
+    },
+    {
+      "box": [2076, 4412, -1.44, 27, 4.8, 3.6, 4.8],
+      "shape": "flat",
+      "wall": "#9c5f4c",
+      "roof": "#b9b5aa",
+      "parts": { "wallKind": 6, "chimneys": [], "flat": { "edge": "#c9c5b8", "high": 0.3, "over": 0.15 } },
+      "walls": {
+        "l-1": [
+          ["S", 0.08, 1.1, 1.2, 1.4],
+          ["S", 0.22, 1.1, 1.2, 1.4],
+          ["S", 0.36, 1.1, 1.2, 1.4],
+          ["S", 0.5, 1.1, 1.2, 1.4],
+          ["S", 0.64, 1.1, 1.2, 1.4],
+          ["S", 0.78, 1.1, 1.2, 1.4],
+          ["S", 0.92, 1.1, 1.2, 1.4],
+          ["D", 0.43, 0.05, 1.1, 2.1, "#5f4d34"]
+        ],
+        "trim": "#ece7d8",
+        "l1": [],
+        "g1": [],
+        "g-1": []
+      },
+      "isBare": true
+    }
+  ],
+  "garden": {}
+}

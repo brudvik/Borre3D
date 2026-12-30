@@ -85,6 +85,9 @@ def lystlunden_ground():
     even_out(heights, AREA, config["changedSince"])
     heights = _keep_town(heights, config)
     _raise_ground(heights, sea, config["raised"])
+    for east, north, radius, floor in config["pits"]:
+        grid_x, grid_y = AREA.grid()
+        heights[np.hypot(grid_x - east, grid_y - north) < radius] = floor
     raise_stadium(heights, AREA, config["stadium"])
     from_shore = cv2.distanceTransform(sea.astype(np.uint8), cv2.DIST_L2, 5)
     x, y = AREA.grid()

@@ -1,0 +1,75 @@
+{
+  "id": "HORTEN-365",
+  "title": "Den store hallen i leiren",
+  "facts": [
+    "Hallen er 35 meter lang og 15 meter bred, og har en lavere fløy mot sør",
+    "Foran hallen lå det en flat plass med mur. Der lå det løse ting på flyfotoet"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Høyder fra laserskanning (© Kartverket): huset sto fremdeles da det ble målt"
+  ],
+  "missing": ["Hva hallen ble brukt til", "Portene, vinduene og fargene på veggene. De er antatt"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [1941, 4317.6, 0.45, 35, 14.6, 4.9, 5.4],
+      "shape": "gable",
+      "wall": "#c9c0a8",
+      "roof": "#96979a",
+      "isBare": true,
+      "parts": { "wallKind": 5, "chimneys": [[6, 5.6, "zinc"]] },
+      "walls": {
+        "g1": [["L", 0.5, 0.05, 4, 3.8, "#6d6a5c"]],
+        "g-1": [["L", 0.5, 0.05, 4, 3.8, "#6d6a5c"]],
+        "l-1": [
+          ["G", 0.08, 2.6, 2.4, 1.2],
+          ["G", 0.22, 2.6, 2.4, 1.2],
+          ["G", 0.36, 2.6, 2.4, 1.2],
+          ["G", 0.5, 2.6, 2.4, 1.2],
+          ["G", 0.64, 2.6, 2.4, 1.2],
+          ["G", 0.78, 2.6, 2.4, 1.2],
+          ["G", 0.92, 2.6, 2.4, 1.2]
+        ],
+        "trim": "#ece7d8",
+        "l1": []
+      }
+    },
+    {
+      "box": [1945.4, 4308.7, 0.45, 35, 5.4, 3.1, 3.5],
+      "shape": "flat",
+      "wall": "#c9c0a8",
+      "roof": "#9b9c9f",
+      "isBare": true,
+      "parts": { "wallKind": 5, "chimneys": [], "flat": { "edge": "#c9c5b8", "high": 0.3, "over": 0.15 } },
+      "walls": {
+        "l1": [
+          ["S", 0.06, 1, 1.7, 1.3],
+          ["S", 0.17, 1, 1.7, 1.3],
+          ["S", 0.28, 1, 1.7, 1.3],
+          ["S", 0.39, 1, 1.7, 1.3],
+          ["S", 0.5, 1, 1.7, 1.3],
+          ["S", 0.61, 1, 1.7, 1.3],
+          ["S", 0.72, 1, 1.7, 1.3],
+          ["S", 0.83, 1, 1.7, 1.3],
+          ["S", 0.94, 1, 1.7, 1.3],
+          ["D", 0.45, 0.05, 1, 2.1, "#6d6a5c"]
+        ],
+        "trim": "#ece7d8",
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [1924, 4340.6, 0.9, 4.6, 3, 2.2, 2.5],
+      "shape": "flat",
+      "wall": "#8d8672",
+      "roof": "#c3c2bb",
+      "isOutbuilding": true,
+      "parts": { "wallKind": 1, "chimneys": [], "flat": { "edge": "#c9c5b8", "high": 0.3, "over": 0.15 } },
+      "walls": { "l1": [["D", 0.5, 0.05, 0.9, 1.9, "#5f4d34"]], "l-1": [], "g1": [], "g-1": [] }
+    }
+  ],
+  "garden": {}
+}

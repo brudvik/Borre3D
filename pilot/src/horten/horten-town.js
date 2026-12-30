@@ -11,8 +11,11 @@ import { buildCanalHarbour } from './canal-harbour.js';
 import { buildCemeteryChapel } from './cemetery-chapel.js';
 import { placeCemeteryStones } from './cemetery.js';
 import { buildArchedHall } from './arched-hall.js';
+import { buildRoundHuts } from './round-huts.js';
 import { buildBatteryFactory } from './battery-factory.js';
 import { buildBreakwater } from './breakwater.js';
+import { buildCanalMouth } from './canal-mouth.js';
+import { buildCanalShore } from './canal-shore.js';
 import { buildCinema } from './cinema.js';
 import { buildCoalYard } from './coal-yard.js';
 import { buildFountain } from './fountain.js';
@@ -32,6 +35,22 @@ import { buildTankerPier } from './tanker-pier.js';
 import { buildTennisCourts } from './tennis-courts.js';
 import { buildUndergroundToilets } from './underground-toilets.js';
 import { buildWoodenBridge } from './wooden-bridge.js';
+
+/**
+ * Cars at the camp by the canal, on the square at Karljohansvern and by the battery factory, where they stood in the
+ * aerial photo of 18 May 1964. Kinds and colours are assumed.
+ */
+const CAMP_CARS = [
+  [2087.6, 4167.4, 'car', '#2b3338', 25],
+  [2088.2, 4163.8, 'car', '#cfcabd', 25],
+  [1975.4, 4540.6, 'car', '#dcd6c6', 90],
+  [1978.4, 4540.4, 'car', '#31424c', 90],
+  [1981.2, 4540.2, 'van', '#4b5548', 90],
+  [1984, 4540, 'car', '#e2ddd0', 90],
+  [1976.2, 4552.6, 'car', '#d8d2c2', 0],
+  [2244, 3767.4, 'car', '#e0dccf', 27],
+  [2249.4, 3770.4, 'car', '#293540', 27],
+];
 
 /**
  * Cars on Torget, each in a place where one stood in the aerial photo of 18 May 1964, and light or dark as it is there.
@@ -119,5 +138,9 @@ export function buildHortenTown() {
   buildTankerPier();
   buildArchedHall();
   buildBatteryFactory();
+  buildRoundHuts();
+  buildCanalMouth();
+  buildCanalShore();
   standCars(TORGET_CARS, sharedTile(1700, 3740));
+  standCars(CAMP_CARS, sharedTile(2080, 4160));
 }

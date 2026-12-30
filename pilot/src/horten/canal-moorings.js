@@ -68,6 +68,21 @@ export const JETTIES = [
     ],
     wide: 2.4,
   },
+  // the small pier outside the harbour, and the one in the inner harbour
+  {
+    ends: [
+      [2492.4, 3706.4],
+      [2506.6, 3720.6],
+    ],
+    wide: 2.4,
+  },
+  {
+    ends: [
+      [1891.4, 4520.2],
+      [1907.4, 4499.8],
+    ],
+    wide: 2,
+  },
   // the landing by the wooden bridge
   {
     ends: [

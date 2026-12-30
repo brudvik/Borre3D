@@ -1,0 +1,40 @@
+{
+  "id": "HORTEN-361",
+  "title": "Den runde brakka ved idrettsparken",
+  "facts": [
+    "Brakka er 43 meter lang og har buet tak. I leiren lenger nord sto det en maken",
+    "I 1969 var veggene okergule og taket lysegrått"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no): lengden, bredden og det runde taket",
+    "Fargefoto fra lufta, 6. juni 1969 (Widerøe 191468 og 191469, Nasjonalbiblioteket, falt i det fri): fargene"
+  ],
+  "missing": [
+    "Hvem som brukte brakkene i 1964, og hvem som satte dem opp",
+    "Hvor dørene og vinduene satt. De er antatt",
+    "Høydene er regnet ut fra skyggene i flyfotoet, og er usikre"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [2071.5, 4124.8, -1.11, 42.6, 12.6, 2.6, 5.4],
+      "shape": "gable",
+      "wall": "#b5965a",
+      "roof": "#a8a8a1",
+      "isBare": true,
+      "parts": { "chimneys": [] },
+      "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] },
+      "drawn": "near"
+    },
+    {
+      "box": [2081.4, 4126.2, -1.11, 4.2, 4.2, 2.3, 2.5],
+      "shape": "flat",
+      "wall": "#b5965a",
+      "roof": "#8f8f8a",
+      "isOutbuilding": true,
+      "parts": { "wallKind": 1, "chimneys": [], "flat": { "edge": "#c9c5b8", "high": 0.3, "over": 0.15 } },
+      "walls": { "l-1": [["D", 0.5, 0.05, 0.9, 1.9, "#5f4d34"]], "l1": [], "g1": [], "g-1": [] }
+    }
+  ],
+  "garden": {}
+}

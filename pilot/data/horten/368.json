@@ -1,0 +1,59 @@
+{
+  "id": "HORTEN-368",
+  "title": "Gangbrua og huset ved kanalmunningen",
+  "facts": [
+    "En smal gangbru krysset kanalen der den møter Indre havn",
+    "Ved stranda sto et hus med utsikt over havna, og ei lita brygge stakk 20 meter ut i vannet"
+  ],
+  "sources": ["Loddrett flyfoto 18. mai 1964 (norgeibilder.no): brua, brygga og huset"],
+  "missing": [
+    "Hvordan brua var bygd, og hvor høyt den lå over vannet. Det er antatt",
+    "Hvem som brukte huset, og hvordan veggene så ut"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [1942.9, 4501.8, 0.601, 25, 1.6, 1.9, 2.1],
+      "shape": "flat",
+      "wall": "#dcd8ca",
+      "roof": "#a59a88",
+      "parts": { "chimneys": [], "flat": { "edge": "#c9c5b8", "high": 0.3, "over": 0.15 } },
+      "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] },
+      "isBare": true,
+      "drawn": true
+    },
+    {
+      "box": [1911.0, 4474.2, -0.907, 14.6, 8.8, 2.8, 4.4],
+      "shape": "gable",
+      "wall": "#e0dac8",
+      "roof": "#a9a9a3",
+      "parts": { "wallKind": 2, "chimneys": [[1, 0.8, "brick"]] },
+      "walls": {
+        "l1": [
+          ["S", 0.08, 0.95, 1.25, 1.4],
+          ["D", 0.29, 0.05, 1, 2.1, "#5f4d34"],
+          ["S", 0.5, 0.95, 1.25, 1.4],
+          ["S", 0.71, 0.95, 1.25, 1.4],
+          ["S", 0.92, 0.95, 1.25, 1.4]
+        ],
+        "l-1": [
+          ["S", 0.08, 0.95, 1.25, 1.4],
+          ["S", 0.29, 0.95, 1.25, 1.4],
+          ["S", 0.5, 0.95, 1.25, 1.4],
+          ["S", 0.71, 0.95, 1.25, 1.4],
+          ["S", 0.92, 0.95, 1.25, 1.4]
+        ],
+        "g1": [
+          ["S", 0.28, 0.95, 1.25, 1.4],
+          ["S", 0.72, 0.95, 1.25, 1.4]
+        ],
+        "g-1": [
+          ["S", 0.28, 0.95, 1.25, 1.4],
+          ["S", 0.72, 0.95, 1.25, 1.4]
+        ],
+        "trim": "#ece7d8"
+      }
+    }
+  ],
+  "garden": {}
+}

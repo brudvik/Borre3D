@@ -1,0 +1,42 @@
+{
+  "id": "HORTEN-373",
+  "title": "Skuret ved båthavna",
+  "facts": [
+    "Det lange skuret lå mellom veien og steinkanten, rett bak båtene",
+    "Sommeren 1965 var taket rødt og veggene brune"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Fargefoto fra lufta, 30. august 1965 (Widerøe 162182, Nasjonalbiblioteket, falt i det fri): fargene",
+    "Fargefoto fra lufta, 6. juni 1969 (Widerøe 191468 og 191469, Nasjonalbiblioteket, falt i det fri)"
+  ],
+  "missing": [
+    "Hva skuret ble brukt til",
+    "Når det ble bygd. Taket ser lyst ut på flyfotoet fra 1964, og kan ha blitt rødt etterpå",
+    "Høydene er regnet ut fra skyggene i flyfotoet, og er usikre"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [2438, 3759.2, -0.72, 17.2, 6.4, 2.6, 3.7],
+      "shape": "gable",
+      "wall": "#6d5c4d",
+      "roof": "#8c5148",
+      "isOutbuilding": true,
+      "parts": { "wallKind": 1, "chimneys": [] },
+      "walls": {
+        "l-1": [
+          ["L", 0.14, 0.05, 2.5, 2, "#574a3f"],
+          ["L", 0.38, 0.05, 2.5, 2, "#574a3f"],
+          ["L", 0.62, 0.05, 2.5, 2, "#574a3f"],
+          ["L", 0.86, 0.05, 2.5, 2, "#574a3f"]
+        ],
+        "g1": [["D", 0.5, 0.05, 1, 2, "#574a3f"]],
+        "trim": "#d9d1bd",
+        "l1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {}
+}

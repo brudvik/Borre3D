@@ -1,0 +1,75 @@
+{
+  "id": "HORTEN-362",
+  "title": "Brakka ved kanalen",
+  "facts": [
+    "Et fargefoto fra 30. august 1965 viser okergule vegger, grått tak og en mørk dør midt på gavlen",
+    "To biler sto ved garasjen da flyfotoet ble tatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Fargefoto fra lufta, 30. august 1965 (Widerøe 162182, Nasjonalbiblioteket, falt i det fri): fargene og gavlen",
+    "Fargefoto fra lufta, 6. juni 1969 (Widerøe 191468 og 191469, Nasjonalbiblioteket, falt i det fri)"
+  ],
+  "missing": [
+    "Hvem som brukte brakkene i 1964, og hvem som satte dem opp",
+    "Vinduene på langsidene. De er antatt",
+    "Høydene er regnet ut fra skyggene i flyfotoet, og er usikre"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [2108.3, 4156.5, -1.087, 22.6, 11, 2.8, 4.4],
+      "shape": "gable",
+      "wall": "#b5965a",
+      "roof": "#a6a69f",
+      "parts": {
+        "wallKind": 2,
+        "chimneys": [
+          [-7, 1, "brick"],
+          [-2, -1.6, "brick"],
+          [4, 1.5, "brick"]
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["S", 0.08, 0.95, 1.25, 1.4],
+          ["S", 0.22, 0.95, 1.25, 1.4],
+          ["D", 0.36, 0.05, 1, 2.1, "#5f4d34"],
+          ["S", 0.5, 0.95, 1.25, 1.4],
+          ["S", 0.64, 0.95, 1.25, 1.4],
+          ["S", 0.78, 0.95, 1.25, 1.4],
+          ["S", 0.92, 0.95, 1.25, 1.4]
+        ],
+        "l-1": [
+          ["S", 0.08, 0.95, 1.25, 1.4],
+          ["S", 0.22, 0.95, 1.25, 1.4],
+          ["S", 0.36, 0.95, 1.25, 1.4],
+          ["S", 0.5, 0.95, 1.25, 1.4],
+          ["S", 0.64, 0.95, 1.25, 1.4],
+          ["S", 0.78, 0.95, 1.25, 1.4],
+          ["S", 0.92, 0.95, 1.25, 1.4]
+        ],
+        "g1": [
+          ["D", 0.5, 0.05, 1.5, 2.1, "#3d3429"],
+          ["S", 0.2, 0.95, 1.1, 1.3],
+          ["S", 0.8, 0.95, 1.1, 1.3]
+        ],
+        "g-1": [
+          ["S", 0.28, 0.95, 1.25, 1.4],
+          ["S", 0.72, 0.95, 1.25, 1.4]
+        ],
+        "trim": "#ece7d8"
+      }
+    },
+    {
+      "box": [2083, 4163.2, -1.087, 5.6, 4.6, 2.3, 2.6],
+      "shape": "flat",
+      "wall": "#b5965a",
+      "roof": "#c5c5bf",
+      "isOutbuilding": true,
+      "parts": { "wallKind": 1, "chimneys": [], "flat": { "edge": "#c9c5b8", "high": 0.3, "over": 0.15 } },
+      "walls": { "g-1": [["L", 0.5, 0.05, 2.4, 2, "#5f4d34"]], "l1": [], "l-1": [], "g1": [] }
+    }
+  ],
+  "garden": {}
+}
