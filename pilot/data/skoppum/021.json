@@ -1,0 +1,74 @@
+{
+  "id": "SKOPPUM-021",
+  "title": "Hvitt hus ved undergangen",
+  "facts": [
+    "Hvitt hus med gavlen mot sør og et lavt tilbygg, rett sør for undergangen",
+    "To små uthus sto ved hovedbanen"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Skråfoto fra Widerøe, 20. juni 1951 (32471, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 17. september 1956 (104656, Nasjonalbiblioteket, falt i det fri)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggen mot vest"],
+  "basis": "photo",
+  "colours": "Hvitt med mørkt tegltak",
+  "address": "Stasjonsveien 13",
+  "property": "45/209",
+  "buildings": [
+    {
+      "box": [-2654.2, 864.7, 1.623, 9.8, 8.2, 3.4, 6.4],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#5f463d",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -2,
+            "to": 2,
+            "out": 2,
+            "high": 2.9,
+            "low": 2.3,
+            "roof": "lean",
+            "features": [["D", 0.5, 0.3]]
+          }
+        ]
+      },
+      "walls": {
+        "g-1": [["T", 0.27, 1], ["T", 0.7, 1], ["T", 0.5, 4, 1, 1.2]],
+        "l1": [["T", 0.25, 1], ["T", 0.75, 1]],
+        "g1": [["T", 0.5, 4, 1, 1.2]],
+        "l-1": [["T", 0.25, 1], ["T", 0.75, 1]]
+      }
+    },
+    {
+      "box": [-2670.4, 842.6, 1.082, 7, 3.8, 2.3, 3.3],
+      "shape": "gable",
+      "wall": "#6f3230",
+      "roof": "#aca9a1",
+      "isOutbuilding": true
+    },
+    {
+      "box": [-2664.0, 835.4, 1.396, 6, 4, 2.2, 3.2],
+      "shape": "gable",
+      "wall": "#8b867c",
+      "roof": "#aca9a1",
+      "isOutbuilding": true
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", -2660.4, 873, 9],
+      ["broadleaf", -2656.4, 877, 9],
+      ["broadleaf", -2667.4, 872, 9],
+      ["fruit", -2659.4, 855, 4],
+      ["fruit", -2660.4, 845, 4]
+    ]
+  },
+  "replaces": [[-2668.9, 842.7]]
+}
