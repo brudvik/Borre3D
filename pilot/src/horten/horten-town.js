@@ -4,6 +4,7 @@
 import { sharedTile } from '../houses/house-types.js';
 import { standCars } from '../outdoors/cars.js';
 import { buildBilhuset } from './bilhuset.js';
+import { fillFactoryYard } from './cable-drums.js';
 import { buildCinema } from './cinema.js';
 import { buildFountain } from './fountain.js';
 import { setUpMarket } from './market.js';
@@ -78,6 +79,7 @@ export function buildHortenTown() {
   buildCinema();
   buildSquareThings();
   buildFountain();
+  fillFactoryYard();
   buildUndergroundToilets();
   setUpMarket();
   buildBilhuset();

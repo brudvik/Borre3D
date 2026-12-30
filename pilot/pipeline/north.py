@@ -58,6 +58,11 @@ def _corners(house, margin=0.):
             for u, v in ((1, 1), (1, -1), (-1, -1), (-1, 1))]
 
 
+def _yards(config):
+    """Where the ground is gravel, by the station and around the factory of Nordisk Metalaktieselskab."""
+    return np.maximum(NORTH.polygon(config["yardGravel"]), NORTH.polygon(config["factoryGravel"]))
+
+
 def _colours(config, image, woods, rng):
     """The ground in colour (Lab, float), one pixel for each metre."""
     houses = NORTH.draw_polygons([_corners(house, 2.5) for house in config["houses"]]) > 127
@@ -77,7 +82,7 @@ def _colours(config, image, woods, rng):
     pale = np.clip((blur(image, 2.5) - PALE_GROUND) / 14, 0, 1)[..., None] * open_land[..., None]
     gravel = np.dstack([118 + (image - 170) * .35, np.full(image.shape, 129.5), np.full(image.shape, 136.5)])
     lab = lab * (1 - pale) + gravel * pale
-    yard = blur(NORTH.polygon(config["yardGravel"]), 2)[..., None]
+    yard = blur(_yards(config), 2)[..., None]
     ballast = np.dstack([102 + (image - 150) * .3, np.full(image.shape, 130.), np.full(image.shape, 136.)])
     lab = lab * (1 - yard) + ballast * yard
     wooded = blur(woods.astype("f4"), 2)[..., None]
@@ -115,6 +120,7 @@ def _find_trees(config, image, woods, sea, rng):
     dark = blur(image, 1.4)
     surroundings = blur(image, 13)
     tops = (dark == minimum_filter(dark, size=6)) & ~sea
+    tops &= _yards(config) < .5  # what is dark there are drums and wagons
     tops &= woods & (dark < surroundings + 2) | (dark < surroundings - 20) & (dark < 88)
     rows, columns = np.nonzero(tops)
     x, y = NORTH.west + columns + .5, NORTH.north - rows - .5

@@ -19,7 +19,7 @@ from .roads import ASPHALT, GRAVEL, Road
 from .terrain import surface_height
 from .terrain_lattice import Lattice, plant_groves
 from .terrain_seams import join_seams
-from .west_terrain import dense, west_ground, west_height
+from .west_terrain import STATION_TRACKS, dense, railway_line, west_ground, west_height
 
 SPACING = 2  # metres in the ordinary tiles
 FINE, FINE_HALF = .5, 26  # the small tiles at the bridges
