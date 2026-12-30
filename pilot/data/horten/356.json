@@ -1,0 +1,86 @@
+{
+  "id": "HORTEN-356",
+  "title": "Det blågrønne huset i Strandpromenaden",
+  "facts": [
+    "Et langt hus i to etasjer med lyse, blågrønne vegger. Sommeren 1965 hang det blå markiser over vinduene mot sør",
+    "Det lille huset ved porten hadde gavl med vindu"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Fargefoto fra lufta, 30. august 1965 (Widerøe 162183, Nasjonalbiblioteket, falt i det fri): fargene, vinduene og markisene",
+    "Fargefoto fra lufta, 6. juni 1969 (Widerøe 191468 og 191469, Nasjonalbiblioteket, falt i det fri)"
+  ],
+  "missing": [
+    "Hvem som holdt til her",
+    "Om markisene hang der i mai 1964. De er ikke tatt med",
+    "Høydene er regnet ut fra skyggene i flyfotoet, og er usikre"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [2179.8, 3634.6, 0.32, 23.4, 12.4, 5.7, 8.4],
+      "shape": "gable",
+      "wall": "#b7c8bd",
+      "roof": "#9d968b",
+      "parts": { "wallKind": 1, "chimneys": [[4, 0, "brick"]] },
+      "walls": {
+        "l1": [
+          ["F", 0.2, 3.6, 1.7, 1.3],
+          ["F", 0.387, 3.6, 1.7, 1.3],
+          ["F", 0.573, 3.6, 1.7, 1.3],
+          ["F", 0.76, 3.6, 1.7, 1.3],
+          ["F", 0.2, 1, 1.7, 1.2],
+          ["F", 0.39, 1, 1.7, 1.2],
+          ["D", 0.62, 0.05, 1, 2.1, "#6d7c75"],
+          ["F", 0.78, 1, 1.7, 1.2]
+        ],
+        "g1": [
+          ["F", 0.3, 3.6, 1.3, 1.3],
+          ["F", 0.7, 3.6, 1.3, 1.3],
+          ["F", 0.3, 1, 1.3, 1.2],
+          ["F", 0.7, 1, 1.3, 1.2]
+        ],
+        "g-1": [
+          ["F", 0.3, 3.6, 1.3, 1.3],
+          ["F", 0.7, 3.6, 1.3, 1.3],
+          ["F", 0.3, 1, 1.3, 1.2],
+          ["F", 0.7, 1, 1.3, 1.2]
+        ],
+        "l-1": [
+          ["F", 0.1, 3.6, 1.3, 1.3],
+          ["F", 0.26, 3.6, 1.3, 1.3],
+          ["F", 0.42, 3.6, 1.3, 1.3],
+          ["F", 0.58, 3.6, 1.3, 1.3],
+          ["F", 0.74, 3.6, 1.3, 1.3],
+          ["F", 0.9, 3.6, 1.3, 1.3],
+          ["F", 0.18, 1, 1.3, 1.2],
+          ["F", 0.36, 1, 1.3, 1.2],
+          ["F", 0.54, 1, 1.3, 1.2],
+          ["F", 0.72, 1, 1.3, 1.2],
+          ["F", 0.9, 1, 1.3, 1.2],
+          ["D", 0.09, 0.05, 1, 2.1, "#6d7c75"]
+        ],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2186, 3649.4, -1.22, 9.6, 5.2, 2.6, 4.5],
+      "shape": "gable",
+      "wall": "#aebfc6",
+      "roof": "#8b7e74",
+      "isOutbuilding": true,
+      "parts": { "wallKind": 1, "chimneys": [] },
+      "walls": {
+        "g1": [["S", 0.5, 1, 1.8, 1.2]],
+        "l1": [
+          ["D", 0.3, 0.05, 0.95, 2, "#6a6a62"],
+          ["F", 0.65, 1, 1, 1]
+        ],
+        "l-1": [["F", 0.5, 1, 1, 1]],
+        "trim": "#e8e6dc",
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {}
+}

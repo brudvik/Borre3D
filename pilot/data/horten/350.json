@@ -1,0 +1,100 @@
+{
+  "id": "HORTEN-350",
+  "title": "Det gule huset ved båthavna",
+  "facts": [
+    "Et nytt hus av gul stein i to etasjer med flatt tak og garasje i den ene enden. Det er ikke med på et foto fra 20. april 1961",
+    "Det lave, hvite huset ved siden av var der alt i 1961"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Foto fra lufta, 20. april 1961 (Widerøe 138805, Nasjonalbiblioteket, falt i det fri): bare det lave, hvite huset",
+    "Fargefoto fra lufta, 30. august 1965 (Widerøe 162183, Nasjonalbiblioteket, falt i det fri): fargene, vinduene og garasjeporten",
+    "Fargefoto fra lufta, 6. juni 1969 (Widerøe 191468 og 191469, Nasjonalbiblioteket, falt i det fri)"
+  ],
+  "missing": [
+    "Hvem som holdt til her",
+    "Året det gule huset ble bygd. Det var mellom 20. april 1961 og mai 1964",
+    "Høydene er regnet ut fra skyggene i flyfotoet, og er usikre"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [2326.4, 3650, 0.346, 11.4, 9.8, 6.1, 6.4],
+      "shape": "flat",
+      "wall": "#cfae69",
+      "roof": "#3f4042",
+      "parts": { "wallKind": 6, "chimneys": [], "flat": { "edge": "#d8d4c8", "high": 0.34, "over": 0.3 } },
+      "walls": {
+        "l1": [
+          ["F", 0.14, 4, 1.3, 1.2, "#ece7da"],
+          ["F", 0.38, 4, 1.3, 1.2, "#ece7da"],
+          ["F", 0.62, 4, 1.3, 1.2, "#ece7da"],
+          ["F", 0.86, 4, 1.3, 1.2, "#ece7da"],
+          ["L", 0.76, 0.05, 3, 2.4, "#a4743c"],
+          ["F", 0.2, 1.2, 1.3, 1],
+          ["D", 0.45, 0.05, 1, 2.1, "#6b5136"]
+        ],
+        "g1": [
+          ["F", 0.2, 4, 1.3, 1.2, "#ece7da"],
+          ["F", 0.5, 4, 1.3, 1.2, "#ece7da"],
+          ["F", 0.8, 4, 1.3, 1.2, "#ece7da"],
+          ["F", 0.3, 1.2, 1.3, 1, "#ece7da"],
+          ["F", 0.7, 1.2, 1.3, 1, "#ece7da"]
+        ],
+        "g-1": [
+          ["F", 0.3, 4, 1.3, 1.2, "#ece7da"],
+          ["F", 0.7, 4, 1.3, 1.2, "#ece7da"]
+        ],
+        "l-1": [
+          ["F", 0.14, 4, 1.3, 1.2, "#ece7da"],
+          ["F", 0.38, 4, 1.3, 1.2, "#ece7da"],
+          ["F", 0.62, 4, 1.3, 1.2, "#ece7da"],
+          ["F", 0.86, 4, 1.3, 1.2, "#ece7da"],
+          ["F", 0.2, 1.2, 1.3, 1, "#ece7da"],
+          ["F", 0.5, 1.2, 1.3, 1, "#ece7da"],
+          ["F", 0.8, 1.2, 1.3, 1, "#ece7da"]
+        ],
+        "trim": "#ece7da"
+      },
+      "isBare": true
+    },
+    {
+      "box": [2315.8, 3638.6, 0.33, 13.4, 6.8, 2.7, 3.3],
+      "shape": "gable",
+      "wall": "#e4e0d3",
+      "roof": "#b9b7ad",
+      "parts": { "wallKind": 2, "chimneys": [] },
+      "walls": {
+        "l1": [
+          ["F", 0.2, 1, 1.4, 1.1],
+          ["F", 0.45, 1, 1.4, 1.1],
+          ["F", 0.7, 1, 1.4, 1.1],
+          ["D", 0.87, 0.05, 0.95, 2, "#7a7466"]
+        ],
+        "g-1": [["F", 0.5, 1, 1.2, 1]],
+        "trim": "#f0ede2",
+        "l-1": [],
+        "g1": []
+      }
+    },
+    {
+      "box": [2307.8, 3645, 0.33, 7.6, 7, 2.5, 3.4],
+      "shape": "gable",
+      "wall": "#d9c98a",
+      "roof": "#77766f",
+      "isOutbuilding": true,
+      "parts": { "wallKind": 1, "chimneys": [] },
+      "walls": {
+        "l1": [
+          ["L", 0.32, 0.05, 2.5, 2.1, "#e4dcc0"],
+          ["L", 0.72, 0.05, 2.5, 2.1, "#e4dcc0"]
+        ],
+        "g1": [["k", 0.5, 1.1, 0.9, 0.8]],
+        "trim": "#e8e2cc",
+        "l-1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {}
+}

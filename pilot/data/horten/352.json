@@ -1,0 +1,43 @@
+{
+  "id": "HORTEN-352",
+  "title": "Den gule stua på Fyllinga",
+  "facts": ["En lav, gul stue under trærne der veien svingte ned mot båthavna"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Fargefoto fra lufta, 6. juni 1969 (Widerøe 191468 og 191469, Nasjonalbiblioteket, falt i det fri): fargen og taket"
+  ],
+  "missing": [
+    "Hva stua ble brukt til",
+    "Når den ble bygd",
+    "Høydene er regnet ut fra skyggene i flyfotoet, og er usikre"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [2296, 3741.6, -1.2, 12.6, 7.2, 2.6, 4.6],
+      "shape": "gable",
+      "wall": "#d2bf83",
+      "roof": "#8d6452",
+      "parts": { "wallKind": 1, "chimneys": [[0, 0, "brick"]] },
+      "walls": {
+        "g1": [
+          ["F", 0.35, 1, 1.1, 1.1],
+          ["D", 0.72, 0.1, 0.95, 2, "#6e4b36"]
+        ],
+        "l-1": [
+          ["F", 0.2, 1, 1.1, 1.1],
+          ["F", 0.5, 1, 1.1, 1.1],
+          ["F", 0.8, 1, 1.1, 1.1]
+        ],
+        "l1": [
+          ["F", 0.2, 1, 1.1, 1.1],
+          ["F", 0.5, 1, 1.1, 1.1],
+          ["F", 0.8, 1, 1.1, 1.1]
+        ],
+        "g-1": [["F", 0.5, 1, 1.1, 1.1]],
+        "trim": "#efe9d6"
+      }
+    }
+  ],
+  "garden": {}
+}

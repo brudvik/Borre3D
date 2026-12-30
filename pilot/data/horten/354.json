@@ -1,0 +1,37 @@
+{
+  "id": "HORTEN-354",
+  "title": "Den rustne hallen",
+  "facts": [
+    "En gammel lagerhall med gulbrune vegger og rustent bølgeblikk på taket",
+    "Øst for hallen lå stabler og hyller langs gjerdet mot kulltomta"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Fargefoto fra lufta, 30. august 1965 (Widerøe 162183, Nasjonalbiblioteket, falt i det fri): rusten på taket og fargen på veggene",
+    "Fargefoto fra lufta, 6. juni 1969 (Widerøe 191468 og 191469, Nasjonalbiblioteket, falt i det fri)"
+  ],
+  "missing": ["Hva hallen ble brukt til", "Høydene er regnet ut fra skyggene i flyfotoet, og er usikre"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [2250.4, 3673.6, -0.02, 24.4, 12.6, 4, 7],
+      "shape": "gable",
+      "wall": "#a98c55",
+      "roof": "#8a5544",
+      "isOutbuilding": true,
+      "parts": { "wallKind": 1, "chimneys": [] },
+      "walls": {
+        "l1": [
+          ["k", 0.2, 2.2, 1, 0.8],
+          ["k", 0.5, 2.2, 1, 0.8],
+          ["L", 0.8, 0.05, 3, 3, "#8d7446"]
+        ],
+        "g1": [["L", 0.5, 0.05, 3.2, 3.2, "#8d7446"]],
+        "g-1": [["k", 0.5, 4.4, 0.9, 0.8]],
+        "trim": "#977c4a",
+        "l-1": []
+      }
+    }
+  ],
+  "garden": {}
+}

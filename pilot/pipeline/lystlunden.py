@@ -30,6 +30,7 @@ SHADOW = -.45, .6  # metres of shadow to the east and north for each metre of he
 MOWN = .2  # in the blue channel, where the page draws short grass
 GREY = np.array([138, 127, 120], "f4")  # Lab. The page paints gravel grey where the ground is bluer than it is red
 CLAY = np.array([136, 155, 157], "f4")
+COAL = np.array([44, 127, 124], "f4")
 PITCH = np.array([150, 130, 138], "f4")  # the gravel pitch, pale in the colour photos of 1969 and 1970
 LAWN = np.array([116, 114, 148], "f4")
 FOREST_FLOOR = np.array([84, 124, 142], "f4")
@@ -90,7 +91,7 @@ def _mask(config, tile, roads):
     canvas = Canvas(west, north, SCALE, (east - west) * SCALE, (north - south) * SCALE)
     channels = tile_road_channels(roads, west, south, east, north, SCALE)
     outer, grass = cinder_outlines(config["stadium"])
-    yards = [canvas.polygon(outline) for outline, _ in config["yards"]]
+    yards = [canvas.polygon(outline) for outline, kind in config["yards"] if kind != "coal"]
     yards += [canvas.polygon(outer) * (1 - canvas.polygon(grass)), bank_masks(canvas, config["stadium"])]
     for yard in yards:
         channels[..., 2] = np.maximum(channels[..., 2], edge_distance(yard, SCALE))
@@ -125,7 +126,7 @@ def _colours(config, sea, rng):
     lab = _paint(lab, WIDE.polygon(outer) * (1 - WIDE.polygon(grass)), GREY)
     for outline, kind in config["yards"]:
         if kind != "gravel":
-            lab = _paint(lab, blur(WIDE.polygon(outline), 1), CLAY if kind == "clay" else PITCH)
+            lab = _paint(lab, blur(WIDE.polygon(outline), 1), {"clay": CLAY, "pitch": PITCH, "coal": COAL}[kind])
     lab[..., 0] += noise(rng, photo.shape, .8, 5)
     wet = blur(cv2.resize(sea.astype("f4"), WIDE.shape[::-1]), 3)[..., None]
     return lab * (1 - wet) + SEA_FLOOR * wet

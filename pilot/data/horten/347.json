@@ -1,0 +1,141 @@
+{
+  "id": "HORTEN-347",
+  "title": "Østlandske tankrenseanlegg",
+  "facts": [
+    "Skip som hadde fraktet olje, ble gjort rene ved den lange brygga, og oljen ble skilt fra vannet i tankene her",
+    "Anlegget var under bygging 20. april 1961: på et foto fra lufta står stillasene rundt begge husene",
+    "Den store tanken er 22 meter bred. De tre små står nord for den, og to av dem på bein"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Foto fra lufta, 20. april 1961 (Widerøe 138805, Nasjonalbiblioteket, falt i det fri): husene med stillas, og tankene",
+    "Fargefoto fra lufta, 30. august 1965 (Widerøe 162183, Nasjonalbiblioteket, falt i det fri): fargene, vinduene og rørene",
+    "Fargefoto fra lufta, 6. juni 1969 (Widerøe 191468 og 191469, Nasjonalbiblioteket, falt i det fri)"
+  ],
+  "missing": [
+    "Hvordan det så ut inne",
+    "Hvilken farge tankene hadde i 1964. Fargene er fra 1965",
+    "Høydene er regnet ut fra skyggene i flyfotoet, og er usikre"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [2265.8, 3594.4, 0.4, 16.6, 11.6, 6.2, 8.1],
+      "shape": "gable",
+      "wall": "#bf8577",
+      "roof": "#a3a094",
+      "isBare": true,
+      "parts": { "wallKind": 5, "chimneys": [] },
+      "walls": {
+        "l1": [
+          ["S", 0.1, 4, 1.1, 1],
+          ["S", 0.2, 4, 1.1, 1],
+          ["S", 0.3, 4, 1.1, 1],
+          ["S", 0.4, 4, 1.1, 1],
+          ["S", 0.16, 1.5, 1.1, 1],
+          ["S", 0.26, 1.5, 1.1, 1],
+          ["S", 0.36, 1.5, 1.1, 1],
+          ["S", 0.72, 3.4, 0.9, 2.6],
+          ["S", 0.8, 3.4, 0.9, 2.6],
+          ["S", 0.88, 3.4, 0.9, 2.6],
+          ["D", 0.62, 0.1, 1.1, 2.1, "#5d5a52"]
+        ],
+        "g1": [
+          ["S", 0.3, 1.4, 1, 1.2],
+          ["S", 0.7, 1.4, 1, 1.2],
+          ["S", 0.3, 4, 1, 1.2],
+          ["S", 0.7, 4, 1, 1.2]
+        ],
+        "g-1": [["L", 0.4, 0.1, 2.6, 2.6, "#7d6b5a"]],
+        "l-1": [
+          ["S", 0.12, 4, 1.1, 1],
+          ["S", 0.31, 4, 1.1, 1],
+          ["S", 0.5, 4, 1.1, 1],
+          ["S", 0.69, 4, 1.1, 1],
+          ["S", 0.88, 4, 1.1, 1]
+        ],
+        "trim": "#d8cfc0"
+      }
+    },
+    {
+      "box": [2283.6, 3563.4, 0.4, 21.6, 10.4, 4.3, 5.6],
+      "shape": "gable",
+      "wall": "#d8c795",
+      "roof": "#a7a89f",
+      "isBare": true,
+      "parts": { "wallKind": 5, "chimneys": [] },
+      "walls": {
+        "l1": [
+          ["S", 0.32, 1.9, 1, 1.8],
+          ["S", 0.465, 1.9, 1, 1.8],
+          ["S", 0.61, 1.9, 1, 1.8],
+          ["S", 0.755, 1.9, 1, 1.8],
+          ["S", 0.9, 1.9, 1, 1.8],
+          ["k", 0.1, 1.5, 1.2, 0.7]
+        ],
+        "g1": [["L", 0.5, 0.1, 2.8, 2.8, "#8c8468"]],
+        "l-1": [
+          ["S", 0.2, 2, 1, 1.4],
+          ["S", 0.4, 2, 1, 1.4],
+          ["S", 0.6, 2, 1, 1.4],
+          ["S", 0.8, 2, 1, 1.4]
+        ],
+        "g-1": [["D", 0.6, 0.1, 1, 2, "#7c7458"]],
+        "trim": "#efe8d2"
+      }
+    },
+    {
+      "box": [2274.4, 3579.6, 0.38, 6.8, 3, 2.3, 2.6],
+      "shape": "flat",
+      "wall": "#c9c2ab",
+      "roof": "#8d8b82",
+      "isOutbuilding": true,
+      "parts": { "wallKind": 2, "chimneys": [], "flat": { "edge": "#c9c5b8", "high": 0.3, "over": 0.15 } },
+      "walls": {
+        "l1": [
+          ["D", 0.3, 0.05, 0.9, 1.9, "#6c6a5c"],
+          ["k", 0.7, 1, 0.9, 0.8]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [2253.2, 3575.6, -1.22, 10.4, 6.4, 2.9, 3.6],
+      "shape": "gable",
+      "wall": "#bccbc0",
+      "roof": "#c3cdc2",
+      "isOutbuilding": true,
+      "parts": { "wallKind": 1, "chimneys": [] },
+      "walls": {
+        "l1": [
+          ["O", 0.3, 0.05, 2.6, 2.3],
+          ["O", 0.72, 0.05, 2.6, 2.3]
+        ],
+        "trim": "#cdd5cb",
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [2248.8, 3591.2, 0.42, 10.6, 6.2, 2.9, 3.2],
+      "shape": "flat",
+      "wall": "#d2c9a6",
+      "roof": "#b7b3a6",
+      "isOutbuilding": true,
+      "parts": { "wallKind": 2, "chimneys": [], "flat": { "edge": "#c9c5b8", "high": 0.3, "over": 0.15 } },
+      "walls": {
+        "l1": [
+          ["k", 0.3, 1, 1, 0.9],
+          ["D", 0.7, 0.05, 0.95, 2, "#6d6a58"]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {}
+}

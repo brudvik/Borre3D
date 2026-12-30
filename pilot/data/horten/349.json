@@ -1,0 +1,43 @@
+{
+  "id": "HORTEN-349",
+  "title": "Langskuret på Fyllinga",
+  "facts": [
+    "Et langt, åpent lagerskur av umalte bord med bølgeblikk på taket. Åpningene vendte mot veien",
+    "Skuret sto her alt i 1961, og fremdeles i 1969"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Foto fra lufta, 20. april 1961 (Widerøe 138805, Nasjonalbiblioteket, falt i det fri)",
+    "Fargefoto fra lufta, 30. august 1965 (Widerøe 162183, Nasjonalbiblioteket, falt i det fri): taket, bordene og åpningene",
+    "Fargefoto fra lufta, 6. juni 1969 (Widerøe 191468 og 191469, Nasjonalbiblioteket, falt i det fri)"
+  ],
+  "missing": [
+    "Hva som ble lagret her, og hvem som eide det",
+    "Høydene er regnet ut fra skyggene i flyfotoet, og er usikre"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [2299.6, 3626.2, -0.055, 38.6, 11.4, 3.1, 6.1],
+      "shape": "gable",
+      "wall": "#8d8572",
+      "roof": "#9f9a7c",
+      "isOutbuilding": true,
+      "parts": { "wallKind": 1, "chimneys": [] },
+      "walls": {
+        "l1": [
+          ["O", 0.14, 0.05, 3.2, 2.5],
+          ["O", 0.4, 0.05, 3.4, 2.5],
+          ["O", 0.63, 0.05, 3.4, 2.5],
+          ["L", 0.86, 0.05, 3.2, 2.5, "#77705f"]
+        ],
+        "g1": [["L", 0.5, 0.05, 3.2, 2.7, "#7d7563"]],
+        "g-1": [["k", 0.5, 3.6, 0.9, 0.8]],
+        "trim": "#857d6a",
+        "l-1": []
+      },
+      "isBare": true
+    }
+  ],
+  "garden": {}
+}

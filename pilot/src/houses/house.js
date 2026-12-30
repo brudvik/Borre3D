@@ -86,8 +86,8 @@ function describe(record, parts, drawn) {
     halfHip: parts.halfHip,
     cut: parts.cut,
     isOutbuilding,
-    // nobody has curtains and potted plants in a barn
-    isBare: isOutbuilding,
+    // nobody has curtains and potted plants in a barn or a factory
+    isBare: record.isBare ?? isOutbuilding,
     isOld,
     hash,
     photoSide: -record.photoSide,

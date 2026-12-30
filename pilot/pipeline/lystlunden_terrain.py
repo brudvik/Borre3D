@@ -17,7 +17,7 @@ from .stadium_ground import raise_stadium
 from .terrain_lattice import dig_ponds, even_out
 from .west_terrain import grade_side_roads
 
-AREA = Canvas(west=1566, north=4660, scale=1, width=978, height=1128)
+AREA = Canvas(west=1566, north=4660, scale=1, width=978, height=1204)
 LASER = "{}1_utm32_583900_6587000_1400x1400.tif"
 WEST, TOP = 583900.5, 6588399.5  # of the laser model
 SHORE = .3  # today's ground lower than this is sea

@@ -1,0 +1,203 @@
+{
+  "id": "HORTEN-358",
+  "title": "Det hvite fabrikkbygget i Strandpromenaden",
+  "facts": [
+    "En moderne fabrikk med lange vindusbånd, trapperom med terrasse på taket, og en høyere fløy med store vinduer",
+    "Mellom huset og veien lå det plen med store trær",
+    "Bak fabrikken gikk en vei til noen små hus i skogkanten"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Fargefoto fra lufta, 30. august 1965 (Widerøe 162183, Nasjonalbiblioteket, falt i det fri): vindusbåndene, terrassen og fargene",
+    "Fargefoto fra lufta, 6. juni 1969 (Widerøe 191468 og 191469, Nasjonalbiblioteket, falt i det fri)"
+  ],
+  "missing": [
+    "Hvilken bedrift som holdt til her i 1964, og når det ble bygd",
+    "Hvordan det så ut inne",
+    "Høydene er regnet ut fra skyggene i flyfotoet, og er usikre"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [2156.2, 3663.4, 0.766, 62, 23.6, 4.3, 4.5],
+      "shape": "flat",
+      "wall": "#e2ded1",
+      "roof": "#8a8c89",
+      "parts": {
+        "lower": { "to": 1.2, "colour": "#5a4038", "kind": 6 },
+        "wallKind": 5,
+        "chimneys": [],
+        "flat": { "edge": "#e9e6db", "high": 0.5, "over": 0.7 }
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.03, 1.7, 2.9, 1.5, "#efece2"],
+          ["G", 0.093, 1.7, 2.9, 1.5, "#efece2"],
+          ["G", 0.155, 1.7, 2.9, 1.5, "#efece2"],
+          ["G", 0.218, 1.7, 2.9, 1.5, "#efece2"],
+          ["G", 0.281, 1.7, 2.9, 1.5, "#efece2"],
+          ["G", 0.343, 1.7, 2.9, 1.5, "#efece2"],
+          ["G", 0.406, 1.7, 2.9, 1.5, "#efece2"],
+          ["G", 0.469, 1.7, 2.9, 1.5, "#efece2"],
+          ["G", 0.531, 1.7, 2.9, 1.5, "#efece2"],
+          ["G", 0.594, 1.7, 2.9, 1.5, "#efece2"],
+          ["G", 0.657, 1.7, 2.9, 1.5, "#efece2"],
+          ["G", 0.719, 1.7, 2.9, 1.5, "#efece2"],
+          ["G", 0.782, 1.7, 2.9, 1.5, "#efece2"],
+          ["G", 0.845, 1.7, 2.9, 1.5, "#efece2"],
+          ["G", 0.907, 1.7, 2.9, 1.5, "#efece2"],
+          ["G", 0.97, 1.7, 2.9, 1.5, "#efece2"]
+        ],
+        "l-1": [
+          ["G", 0.05, 1.7, 2.6, 1.4, "#efece2"],
+          ["G", 0.132, 1.7, 2.6, 1.4, "#efece2"],
+          ["G", 0.214, 1.7, 2.6, 1.4, "#efece2"],
+          ["G", 0.295, 1.7, 2.6, 1.4, "#efece2"],
+          ["G", 0.377, 1.7, 2.6, 1.4, "#efece2"],
+          ["G", 0.459, 1.7, 2.6, 1.4, "#efece2"],
+          ["G", 0.541, 1.7, 2.6, 1.4, "#efece2"],
+          ["G", 0.623, 1.7, 2.6, 1.4, "#efece2"],
+          ["G", 0.705, 1.7, 2.6, 1.4, "#efece2"],
+          ["G", 0.786, 1.7, 2.6, 1.4, "#efece2"],
+          ["G", 0.868, 1.7, 2.6, 1.4, "#efece2"],
+          ["G", 0.95, 1.7, 2.6, 1.4, "#efece2"]
+        ],
+        "g-1": [
+          ["G", 0.12, 1.7, 2.6, 1.4, "#efece2"],
+          ["G", 0.31, 1.7, 2.6, 1.4, "#efece2"],
+          ["G", 0.5, 1.7, 2.6, 1.4, "#efece2"],
+          ["G", 0.69, 1.7, 2.6, 1.4, "#efece2"],
+          ["G", 0.88, 1.7, 2.6, 1.4, "#efece2"]
+        ],
+        "trim": "#efece2",
+        "g1": []
+      },
+      "isBare": true
+    },
+    {
+      "box": [2183.6, 3684.2, 0.75, 9.4, 13, 7.6, 7.8],
+      "shape": "flat",
+      "wall": "#e2ded1",
+      "roof": "#8f8f8a",
+      "parts": {
+        "wallKind": 5,
+        "chimneys": [],
+        "flat": {
+          "edge": "#efece2",
+          "high": 0.5,
+          "over": 0.12,
+          "hats": [
+            [-1.6, 1.5, 4, 5, 2.6, "#e2ded1"],
+            [2.8, -3.6, 1, 1, 1.8, "#50565a"]
+          ]
+        }
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.27, 1.2, 2.4, 1.5, "#efece2"],
+          ["G", 0.73, 1.2, 2.4, 1.5, "#efece2"],
+          ["G", 0.27, 4.6, 2.4, 1.5, "#efece2"],
+          ["G", 0.73, 4.6, 2.4, 1.5, "#efece2"],
+          ["D", 0.5, 0.05, 1.4, 2.2, "#4b5a60"]
+        ],
+        "l-1": [
+          ["G", 0.27, 4.6, 2.4, 1.5, "#efece2"],
+          ["G", 0.73, 4.6, 2.4, 1.5, "#efece2"]
+        ],
+        "trim": "#efece2",
+        "g1": [],
+        "g-1": []
+      },
+      "isBare": true
+    },
+    {
+      "box": [2199.2, 3696.8, 0.727, 26.4, 9.4, 8.2, 8.5],
+      "shape": "flat",
+      "wall": "#e0dac6",
+      "roof": "#8a8c89",
+      "parts": { "wallKind": 5, "chimneys": [], "flat": { "edge": "#efece2", "high": 0.35, "over": 0.2 } },
+      "walls": {
+        "l1": [
+          ["S", 0.07, 1, 2.4, 2.4, "#f0ece0"],
+          ["S", 0.193, 1, 2.4, 2.4, "#f0ece0"],
+          ["S", 0.316, 1, 2.4, 2.4, "#f0ece0"],
+          ["S", 0.439, 1, 2.4, 2.4, "#f0ece0"],
+          ["S", 0.561, 1, 2.4, 2.4, "#f0ece0"],
+          ["S", 0.684, 1, 2.4, 2.4, "#f0ece0"],
+          ["S", 0.807, 1, 2.4, 2.4, "#f0ece0"],
+          ["S", 0.93, 1, 2.4, 2.4, "#f0ece0"],
+          ["S", 0.07, 4.7, 2.4, 2.4, "#f0ece0"],
+          ["S", 0.193, 4.7, 2.4, 2.4, "#f0ece0"],
+          ["S", 0.316, 4.7, 2.4, 2.4, "#f0ece0"],
+          ["S", 0.439, 4.7, 2.4, 2.4, "#f0ece0"],
+          ["S", 0.561, 4.7, 2.4, 2.4, "#f0ece0"],
+          ["S", 0.684, 4.7, 2.4, 2.4, "#f0ece0"],
+          ["S", 0.807, 4.7, 2.4, 2.4, "#f0ece0"],
+          ["S", 0.93, 4.7, 2.4, 2.4, "#f0ece0"]
+        ],
+        "l-1": [
+          ["S", 0.07, 1, 2.4, 2.2, "#f0ece0"],
+          ["S", 0.193, 1, 2.4, 2.2, "#f0ece0"],
+          ["S", 0.316, 1, 2.4, 2.2, "#f0ece0"],
+          ["S", 0.439, 1, 2.4, 2.2, "#f0ece0"],
+          ["S", 0.561, 1, 2.4, 2.2, "#f0ece0"],
+          ["S", 0.684, 1, 2.4, 2.2, "#f0ece0"],
+          ["S", 0.807, 1, 2.4, 2.2, "#f0ece0"],
+          ["S", 0.93, 1, 2.4, 2.2, "#f0ece0"],
+          ["S", 0.07, 4.7, 2.4, 2.2, "#f0ece0"],
+          ["S", 0.193, 4.7, 2.4, 2.2, "#f0ece0"],
+          ["S", 0.316, 4.7, 2.4, 2.2, "#f0ece0"],
+          ["S", 0.439, 4.7, 2.4, 2.2, "#f0ece0"],
+          ["S", 0.561, 4.7, 2.4, 2.2, "#f0ece0"],
+          ["S", 0.684, 4.7, 2.4, 2.2, "#f0ece0"],
+          ["S", 0.807, 4.7, 2.4, 2.2, "#f0ece0"],
+          ["S", 0.93, 4.7, 2.4, 2.2, "#f0ece0"]
+        ],
+        "g1": [
+          ["S", 0.3, 4.7, 2, 2.2],
+          ["S", 0.7, 4.7, 2, 2.2],
+          ["D", 0.5, 0.05, 1.1, 2.1, "#54605e"]
+        ],
+        "trim": "#f0ece0",
+        "g-1": []
+      },
+      "isBare": true
+    },
+    {
+      "box": [2170.6, 3716.4, 0.75, 8, 6.6, 2.5, 3.6],
+      "shape": "gable",
+      "wall": "#c9c4b4",
+      "roof": "#c3c0b4",
+      "isOutbuilding": true,
+      "parts": { "wallKind": 1, "chimneys": [] },
+      "walls": {
+        "l1": [
+          ["L", 0.4, 0.05, 2.4, 2, "#8a8472"],
+          ["k", 0.8, 1.2, 0.8, 0.7]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [2164.2, 3709.8, 0.75, 3.6, 3, 2.2, 2.5],
+      "shape": "flat",
+      "wall": "#d4cfbf",
+      "roof": "#cdcabf",
+      "isOutbuilding": true,
+      "parts": { "wallKind": 1, "chimneys": [], "flat": { "edge": "#c9c5b8", "high": 0.3, "over": 0.15 } },
+      "walls": { "l1": [["D", 0.5, 0.05, 0.9, 1.9, "#77715f"]], "l-1": [], "g1": [], "g-1": [] }
+    },
+    {
+      "box": [2161, 3706.6, 0.75, 3.6, 3, 2.2, 2.5],
+      "shape": "flat",
+      "wall": "#d4cfbf",
+      "roof": "#cdcabf",
+      "isOutbuilding": true,
+      "parts": { "wallKind": 1, "chimneys": [], "flat": { "edge": "#c9c5b8", "high": 0.3, "over": 0.15 } },
+      "walls": { "l1": [["D", 0.5, 0.05, 0.9, 1.9, "#77715f"]], "l-1": [], "g1": [], "g-1": [] }
+    }
+  ],
+  "garden": {}
+}

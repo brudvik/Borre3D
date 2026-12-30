@@ -1,0 +1,60 @@
+{
+  "id": "HORTEN-351",
+  "title": "Det hvite huset ved båthavna",
+  "facts": [
+    "Et hvitt hus med bratt, mørkt tak, midt mellom båtopplaget og hallen",
+    "Bakgården var full av deler og vrak på alle bildene"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Fargefoto fra lufta, 30. august 1965 (Widerøe 162183, Nasjonalbiblioteket, falt i det fri): gavlen mot sør, taket og fargene",
+    "Fargefoto fra lufta, 6. juni 1969 (Widerøe 191468 og 191469, Nasjonalbiblioteket, falt i det fri)"
+  ],
+  "missing": [
+    "Hvem som bodde eller arbeidet her",
+    "Når det ble bygd",
+    "Høydene er regnet ut fra skyggene i flyfotoet, og er usikre"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [2308.8, 3710, -1.33, 13.6, 7.4, 3.1, 6.9],
+      "shape": "gable",
+      "wall": "#e9e6dc",
+      "roof": "#3f4146",
+      "parts": { "wallKind": 1, "chimneys": [[1.5, 0, "brick"]] },
+      "walls": {
+        "g1": [
+          ["F", 0.5, 1.1, 1.9, 1.2],
+          ["F", 0.5, 4, 1.1, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.5, 1.1, 1.4, 1.2],
+          ["F", 0.5, 4, 1.1, 1.1]
+        ],
+        "l-1": [
+          ["F", 0.18, 1.1, 1.3, 1.2],
+          ["F", 0.5, 1.1, 1.3, 1.2],
+          ["F", 0.82, 1.1, 1.3, 1.2],
+          ["D", 0.62, 0.1, 0.95, 2, "#5c4a3a"]
+        ],
+        "l1": [
+          ["F", 0.18, 1.1, 1.3, 1.2],
+          ["F", 0.5, 1.1, 1.3, 1.2],
+          ["F", 0.82, 1.1, 1.3, 1.2]
+        ],
+        "trim": "#f4f2ea"
+      }
+    },
+    {
+      "box": [2292.6, 3699.7, -1.33, 8.4, 6.4, 2.5, 2.7],
+      "shape": "flat",
+      "wall": "#dcdad0",
+      "roof": "#d3d1c8",
+      "isOutbuilding": true,
+      "parts": { "wallKind": 2, "chimneys": [], "flat": { "edge": "#c9c5b8", "high": 0.3, "over": 0.15 } },
+      "walls": { "l-1": [["L", 0.5, 0.05, 2.4, 2, "#a9a596"]], "l1": [], "g1": [], "g-1": [] }
+    }
+  ],
+  "garden": {}
+}
