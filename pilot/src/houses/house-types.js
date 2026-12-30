@@ -2,6 +2,7 @@
  * @file Which houses count as old houses or outbuildings, their colours, and the windows read from photos.
  */
 import { addMesh } from '../core/meshes.js';
+import { keepStill } from '../core/still-things.js';
 
 /** Parts of ordinary houses, collected per 260 m tile. */
 const sharedTiles = new Map();
@@ -29,10 +30,9 @@ export function sharedTile(x, y) {
 /**
  * Turns the collected parts of all houses into meshes.
  *
- * @returns {Map<string, THREE.Mesh[]>} the meshes of each tile
+ * @param {function(string): Object} [rangeOf] - when the meshes of a tile are shown, as in `keepStill`
  */
-export function flushSharedTiles() {
-  const meshes = new Map([...sharedTiles.keys()].map((tile) => [tile, []]));
+export function flushSharedTiles(rangeOf = () => ({})) {
   for (const [tile, K] of sharedTiles) {
     // measured from the middle of the tile: some kilometres from the origin, numbers of 32 bits are too coarse for the
     // shader of the window glass
@@ -60,11 +60,10 @@ export function flushSharedTiles() {
       g.setAttribute('uv', new THREE.BufferAttribute(u, 2));
       const mesh = addMesh(g, mat, !mat.userData.noShadow && !mat.userData.isGlass);
       mesh.position.set(east, 0, -north);
-      meshes.get(tile).push(mesh);
+      keepStill(mesh, rangeOf(tile));
     }
   }
   sharedTiles.clear();
-  return meshes;
 }
 
 /** Windows and doors read from photos, by house name. */

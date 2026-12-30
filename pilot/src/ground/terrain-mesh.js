@@ -1,12 +1,12 @@
 /**
  * @file The ground: terrain meshes with a shader for grass, gravel, asphalt and setts.
  */
-import { addMesh, buildGeometry } from '../core/meshes.js';
 import { patchMaterial } from '../shading/patch-material.js';
 import { FIND_PLOT_GLSL, PLOT_GLSL, PLOT_HEAD_GLSL } from '../shading/plot-ground.js';
 import { FIND_YARD_GLSL, ROAD_HEAD_GLSL, YARD_GLSL, roadGlsl } from '../shading/road-surface.js';
 import { ROCK_GLSL } from '../shading/rock-ground.js';
 import { shoreGlsl } from '../shading/shore-ground.js';
+import { layBlocks } from './ground-blocks.js';
 
 /** GLSL for the paved area between Raveien and Sandeveien. */
 const VILLAGE_SETTS = 'vWorld.x > -36. && vWorld.x < 25. && vWorld.z > 3. && vWorld.z < 42.';
@@ -41,7 +41,7 @@ export function cellarGlsl([x, y, angle, halfLength, halfWidth], point) {
 }
 
 /**
- * Builds one terrain mesh. Coarse meshes are lowered where a finer one covers them.
+ * Builds the terrain of one grid. Coarse meshes are lowered where a finer one covers them.
  *
  * @param {Object} grid - terrain grid
  * @param {THREE.Texture} texture - picture of the ground
@@ -70,20 +70,19 @@ export function buildTerrain(
   } = {},
 ) {
   const isOuter = !mask;
-  const positions = [],
-    uvs = [],
-    indices = [];
-  for (let j = 0; j < grid.ny; j++)
+  const count = grid.nx * grid.ny;
+  const [positions, uvs] = [new Float32Array(count * 3), new Float32Array(count * 2)];
+  const indices = new Uint32Array((grid.nx - 1) * (grid.ny - 1) * 6);
+  for (let j = 0, at = 0; j < grid.ny; j++)
     for (let i = 0; i < grid.nx; i++) {
-      const x = grid.x0 + i * grid.d,
+      const k = j * grid.nx + i,
+        x = grid.x0 + i * grid.d,
         y = grid.y0 - j * grid.d;
-      positions.push(x, grid.H[j * grid.nx + i] / 100, -y);
-      uvs.push((x - area.x) / area.z, 1 - (area.y - y) / area.w);
-    }
-  for (let j = 0; j < grid.ny - 1; j++)
-    for (let i = 0; i < grid.nx - 1; i++) {
-      const k = j * grid.nx + i;
-      indices.push(k, k + grid.nx, k + 1, k + 1, k + grid.nx, k + grid.nx + 1);
+      positions.set([x, grid.H[k] / 100, -y], k * 3);
+      uvs.set([(x - area.x) / area.z, 1 - (area.y - y) / area.w], k * 2);
+      if (i == grid.nx - 1 || j == grid.ny - 1) continue;
+      indices.set([k, k + grid.nx, k + 1, k + 1, k + grid.nx, k + grid.nx + 1], at);
+      at += 6;
     }
   const m = patchMaterial(
     new THREE.MeshStandardMaterial({ map: texture, roughness: 1, envMapIntensity: 0.2 }),
@@ -174,10 +173,16 @@ export function buildTerrain(
     },
   );
   m.userData.u = { roadMask: { value: mask ?? null }, maskArea: { value: area } };
-  const geometry = buildGeometry(positions, uvs, indices);
+  const points = new THREE.BufferGeometry();
+  points.setAttribute('position', new THREE.BufferAttribute(positions, 3));
+  points.setAttribute('uv', new THREE.BufferAttribute(uvs, 2));
+  points.setIndex(new THREE.BufferAttribute(indices, 1));
+  points.computeVertexNormals();
   // lowered after the normals are found, so that no shadow shows where the ground goes down below a finer mesh
-  const at = geometry.attributes.position;
-  if (lowerBy) for (let i = 0; i < at.count; i++) at.setY(i, at.getY(i) - lowerBy(at.getX(i), -at.getZ(i)));
-  geometry.computeBoundingSphere();
-  addMesh(geometry, m, false);
+  const lowered = new Float32Array(count);
+  for (let i = 0; lowerBy && i < count; i++) {
+    lowered[i] = lowerBy(positions[i * 3], -positions[i * 3 + 2]);
+    positions[i * 3 + 1] -= lowered[i];
+  }
+  layBlocks(grid, points, m, lowered);
 }

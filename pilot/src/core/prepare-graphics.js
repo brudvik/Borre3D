@@ -3,6 +3,7 @@
  * machines. The browser makes many at the same time as long as nobody asks about them, so all are ordered first, and
  * three.js is told what is in them when they are done.
  */
+import { compactGeometry } from './compact-geometry.js';
 import { announceStep } from './loading-screen.js';
 import { camera, renderer, scene } from './stage.js';
 
@@ -10,7 +11,7 @@ import { camera, renderer, scene } from './stage.js';
 const WORK_TIME = 90;
 
 /** How many objects are prepared at a time. For each time, three.js looks for lamps in the whole scene. */
-const BATCH = 12;
+const BATCH = 40;
 
 /** The text on the loading screen. */
 const LIGHTING_STEP = 'Tenner lys og kaster skygger …';
@@ -36,8 +37,7 @@ function objectsToPrepare() {
  */
 function orderPrograms(gl, objects) {
   const ask = gl.getProgramParameter;
-  gl.getProgramParameter = (program, name) =>
-    name == gl.ACTIVE_UNIFORMS ? 0 : ask.call(gl, program, name);
+  gl.getProgramParameter = (program, name) => (name == gl.ACTIVE_UNIFORMS ? 0 : ask.call(gl, program, name));
   // three.js prepares all that is found by going through the scene, so it is only shown these
   scene.traverse = (visit) => objects.forEach(visit);
   try {
@@ -75,6 +75,7 @@ function readUniforms(gl, objects) {
  * @param {number} from - how much of the building was done before, 0..1
  */
 export async function prepareGraphics(from) {
+  compactGeometry();
   const gl = renderer.getContext();
   const parallel = gl.getExtension('KHR_parallel_shader_compile');
   const show = (part) => announceStep(LIGHTING_STEP, from + (0.98 - from) * part);
@@ -92,7 +93,7 @@ export async function prepareGraphics(from) {
   renderer.debug.checkShaderErrors = isChecking;
   const isDone = ({ program }) => gl.getProgramParameter(program, parallel.COMPLETION_STATUS_KHR);
   const { programs } = renderer.info;
-  for (let done = 0; parallel && done < programs.length && !gl.isContextLost(); ) {
+  for (let done = 0; parallel && done < programs.length && !gl.isContextLost();) {
     done = programs.filter(isDone).length;
     await show(0.3 + (0.7 * done) / programs.length);
   }

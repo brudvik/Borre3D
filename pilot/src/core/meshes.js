@@ -36,7 +36,8 @@ export function buildGeometry(positions, uvs, indices) {
 }
 
 /**
- * One geometry from many without index, so that they are drawn at once.
+ * One geometry from many without index, so that they are drawn at once. Its places and directions must not be changed
+ * after the first frame.
  *
  * @param {THREE.BufferGeometry[]} parts - geometries, in place
  * @param {Array[]} [extra] - names and sizes of more attributes to keep
@@ -53,6 +54,8 @@ export function mergeGeometries(parts, extra = []) {
     }
     merged.setAttribute(name, new THREE.BufferAttribute(values, size));
   }
+  // see compact-geometry.js
+  merged.userData.isFixed = true;
   return merged;
 }
 

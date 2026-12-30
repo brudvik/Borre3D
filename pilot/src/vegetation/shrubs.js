@@ -5,12 +5,16 @@ import { SCENE, TAU, vec3 } from '../core/helpers.js';
 import { foliageMaterial, linearColour, standardMaterial } from '../core/materials.js';
 import { buildGeometry, obstacles, sharedDummy } from '../core/meshes.js';
 import { createRandom, randomBetween } from '../core/random.js';
-import { isMobile, scene } from '../core/stage.js';
+import { addInSquares } from '../core/squares.js';
+import { isMobile } from '../core/stage.js';
 import { state } from '../core/state.js';
 import { groundHeight } from '../core/terrain.js';
 import { foliageTextures } from './foliage.js';
 import { crownLight } from './tree-growth.js';
 import { TREE_TYPES } from './tree-types.js';
+
+/** Metres from the visitor where bushes are too small to be seen. */
+const SHRUB_SIGHT = isMobile ? 450 : 900;
 
 /**
  * Bushes, fruit trees and small trees: position and height were found in the aerial photos
@@ -137,13 +141,12 @@ export function plantShrubs() {
         b.setColorAt(i, tint.setRGB(g * (1 + ((i % 3) - 1) * 0.05), g, g * 0.95));
         if (h > 1.4) obstacles.push([x, y, 0, hasTrunk ? 0.25 : h * 0.3, hasTrunk ? 0.25 : h * 0.3]);
       });
+      b.customDepthMaterial = depthMat;
       for (const o of [a, b])
         if (o) {
           o.castShadow = o.receiveShadow = true;
-          o.frustumCulled = false;
-          scene.add(o);
+          addInSquares(o, { nearer: SHRUB_SIGHT });
         }
-      b.customDepthMaterial = depthMat;
     }
   }
 }

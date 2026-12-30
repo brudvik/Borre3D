@@ -2,23 +2,27 @@
  * @file Places the trees: the measured ones, and simple ones in the distance.
  */
 import { SCENE, TAU, vec3 } from '../core/helpers.js';
-import { castFarShadow } from '../core/far-shadows.js';
 import { foliageMaterial, paint } from '../core/materials.js';
 import { buildGeometry, obstacles, sharedDummy } from '../core/meshes.js';
 import { random, randomBetween } from '../core/random.js';
-import { isMobile, scene } from '../core/stage.js';
+import { addInSquares } from '../core/squares.js';
+import { isMobile } from '../core/stage.js';
 import { state } from '../core/state.js';
 import { groundHeight } from '../core/terrain.js';
 import { patchMaterial } from '../shading/patch-material.js';
 import { barkTexture, foliageTextures } from './foliage.js';
+import { DISTANT_STEM, plantSimpleTrees } from './simple-trees.js';
 import { crownLight, growTree } from './tree-growth.js';
 import { TREE_TYPES, treeVariety } from './tree-types.js';
 
 /** Layer in the photographed surfaces and strength of the furrows, where it is not the bark of a broadleaf. */
 const BARK = { birch: [8, 0.3], spruce: [9, 0.8], conifer: [9, 1], copperBeech: [8, 0.4] };
 
-/** Stem of a tree far away, one unit high like the crown. */
-export const DISTANT_STEM = new THREE.CylinderGeometry(0.012, 0.024, 0.5, 5).translate(0, 0.25, 0);
+/** Metres from the visitor where the measured trees change between their full shape and a simple one. */
+const FULL_SHAPE = 330;
+
+/** The measured trees as simple ones, for `plantSimpleTrees`. */
+const measuredAfar = [];
 
 /**
  * Plants the trees that were measured in the photos.
@@ -75,21 +79,21 @@ export function plantMeasuredTrees(treeModels) {
         a.setMatrixAt(i, sharedDummy.matrix);
         b.setMatrixAt(i, sharedDummy.matrix);
         const g = 0.88 + ((((x * 31 + y * 17) % 10) + 10) % 10) / 42;
+        measuredAfar.push({ n, x, y, z: groundHeight(x, y) - 0.12, h, w, f: g });
         b.setColorAt(i, tint.setRGB(g * 1.02, g, g * 0.95));
         obstacles.push([x, y, 0, 0.35, 0.35]);
       });
+      b.customDepthMaterial = depthMat;
       for (const o of [a, b]) {
         o.castShadow = o.receiveShadow = true;
-        o.frustumCulled = false;
-        scene.add(o);
+        addInSquares(o, { nearer: FULL_SHAPE });
       }
-      b.customDepthMaterial = depthMat;
     }
   }
 }
 
 /**
- * Plants simple trees in the distance.
+ * Plants simple trees in the distance, and simple copies of the measured trees for those who see them from afar.
  *
  * @param {Object} simpleTrees - simple tree models
  */
@@ -152,9 +156,10 @@ export function plantDistantForest(simpleTrees) {
       instances.setMatrixAt(i, sharedDummy.matrix);
       stems.setMatrixAt(i, sharedDummy.matrix);
     });
-    instances.frustumCulled = stems.frustumCulled = false;
-    scene.add(castFarShadow(instances), stems);
+    addInSquares(instances, { castsFar: true, size: 400 });
+    addInSquares(stems, { size: 400 });
   }
+  plantSimpleTrees(simpleTrees, measuredAfar, { farther: FULL_SHAPE, castsFar: true });
   sharedDummy.rotation.set(0, 0, 0);
   sharedDummy.scale.set(1, 1, 1);
 }

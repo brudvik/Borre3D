@@ -2,53 +2,87 @@
  * @file The forest in the park, around the lake and on the way to Skoppum. Only the nearest trees get their full shape.
  */
 import { SCENE, TAU } from '../core/helpers.js';
-import { linearColour, paint } from '../core/materials.js';
 import { obstacles } from '../core/meshes.js';
 import { isMobile, scene } from '../core/stage.js';
+import { switchThings } from '../core/still-things.js';
 import { groundHeight, sampleGrid } from '../core/terrain.js';
-import { TREE_TYPES, treeVariety } from '../vegetation/tree-types.js';
-import { DISTANT_STEM } from '../vegetation/trees.js';
-import { parkDummy, parkTint } from './park-helpers.js';
-
-/** The leaves of a kind of tree, in linear light. */
-const leafTone = ({ leafColours }) => linearColour(leafColours[1]);
-
-/** How a simple tree differs from the simple spruce or broadleaf that it is drawn as: the colour and the width. */
-const SIMPLE_LOOKS = Object.fromEntries(
-  Object.entries(TREE_TYPES).map(([name, type]) => {
-    const drawnAs = TREE_TYPES[name == 'spruce' || name == 'conifer' ? 'spruce' : 'broadleaf'];
-    const [own, model] = [leafTone(type), leafTone(drawnAs)];
-    const tone = new THREE.Color(own.r / model.r, own.g / model.g, own.b / model.b);
-    return [name, { tone, wide: type.crownWidth / drawnAs.crownWidth }];
-  }),
-);
+import { plantSimpleTrees } from '../vegetation/simple-trees.js';
+import { treeVariety } from '../vegetation/tree-types.js';
 
 /** Trees farther away than this are behind other trees and hills, in metres. */
 const OUT_OF_VIEW = 1300;
 
-/** The woods of Bastøy are seen across the fjord. From afar one of so many trees is enough, when it is wider. */
+/** From afar, as across the fjord or from the air, one of so many trees is enough, when it is wider. */
 const ONE_OF = 3;
 
-/** How much wider the trees of Bastøy are from afar. */
+/** How much wider the trees are from afar. */
 const WIDER_AFAR = 1.6;
 
-/** West edge of the trees of Bastøy, in metres. */
+/** West edge of the trees of Bastøy, in metres. Those are seen from afar by people on the ground, too. */
 const [ISLAND_WEST] = DATA['bastoy-land'].area;
 
-/** Redistributes the park trees around a point. Set when the forest is planted. */
+/** The kinds of trees in the forest that have a full shape. */
+const FULL_KINDS = [
+  ...['broadleaf', 'linden', 'ash', 'oak', 'rowan', 'apple', 'appleInBloom'],
+  ...['spruce', 'birch', 'conifer'],
+];
+
+/** How many trees of each kind and shape can have their full shape at the same time. */
+const NEAR_LIMIT = isMobile ? 24 : 70;
+
+/** Metres from the visitor to the trees with their full shape. */
+const FULL_REACH = isMobile ? 38 : 72;
+
+/** Metres the visitor moves before the nearest trees are found again. */
+const FOREST_STEP = 7;
+
+/** Matrix of a tree that is not to be seen where it is drawn in a simple way. */
+const HIDDEN_TREE = new THREE.Matrix4().makeScale(0, 0, 0);
+
+/** Helpers for the places and the colours. */
+const [parkDummy, parkTint] = [new THREE.Object3D(), new THREE.Color()];
+
+/** Brings the nearest trees around a point to their full shape. Set when the forest is planted. */
 export let updateParkForest = null;
 
 /**
+ * Meshes for the trees with their full shape, by kind and variety: the stems and the leaves.
+ *
+ * @param {Object} treeModels - geometries and materials per species
+ */
+function makeFullTrees(treeModels) {
+  const full = {};
+  const make = (geometry, material) => {
+    const mesh = new THREE.InstancedMesh(geometry, material, NEAR_LIMIT);
+    mesh.castShadow = mesh.receiveShadow = true;
+    mesh.frustumCulled = false;
+    mesh.count = 0;
+    scene.add(mesh);
+    return mesh;
+  };
+  for (const kind of FULL_KINDS)
+    for (const variety of [0, 1]) {
+      const model = treeModels[kind] && (treeModels[kind][variety] || treeModels[kind][0]);
+      if (!model) continue;
+      const stems = make(model.stemGeometry, model.barkMat);
+      const leaves = make(model.leafGeometry, model.leafMat);
+      leaves.instanceColor = new THREE.InstancedBufferAttribute(new Float32Array(NEAR_LIMIT * 3).fill(1), 3);
+      leaves.customDepthMaterial = model.depthMat;
+      full[kind + variety] = [stems, leaves];
+    }
+  return full;
+}
+
+/**
  * The forest: 1747 trees in the park found in the 1954 map, and those along Sandeveien and the railway found in the
- * photo from 1964. The nearest ones get their full shape, and the rest are simple. Trees far away are left out when the
- * visitor is on the ground. The list is redistributed when the visitor moves.
+ * photo from 1964. All of them stand as simple trees, in squares. When the visitor comes near, the full shape of a tree
+ * takes the place of the simple one. Trees far away are left out when the visitor is on the ground.
  *
  * @param {Object} treeModels - geometries and materials per species
  * @param {Object} simpleTrees - simple tree models
  */
 export function plantParkForest(treeModels, simpleTrees) {
-  const T = [...SCENE.parkTrees, ...SCENE.westTrees].map(([kind, x, y, h], i) => ({
-    isSeenAfar: x > ISLAND_WEST && h > 6 && i % ONE_OF == 0,
+  const trees = [...SCENE.parkTrees, ...SCENE.westTrees].map(([kind, x, y, h]) => ({
     n: treeVariety([kind, x, y, h]),
     x,
     y,
@@ -58,92 +92,63 @@ export function plantParkForest(treeModels, simpleTrees) {
     f: 0.84 + ((((x * 31 + y * 17) % 10) + 10) % 10) / 38,
     w: 1 + ((x * 13 + y * 7) % 10) / 45,
   }));
-  for (const t of T) obstacles.push([t.x, t.y, 0, 0.38, 0.38]);
-  const G = {},
-    NEAR_LIMIT = isMobile ? 24 : 70,
-    mk = (g, m, n, sk) => {
-      const o = new THREE.InstancedMesh(g, m, n);
-      o.castShadow = o.receiveShadow = sk;
-      o.frustumCulled = false;
-      o.instanceColor = new THREE.InstancedBufferAttribute(new Float32Array(n * 3).fill(1), 3);
-      o.count = 0;
-      scene.add(o);
-      return o;
-    };
-  for (const n of [
-    'broadleaf',
-    'linden',
-    'ash',
-    'oak',
-    'rowan',
-    'apple',
-    'appleInBloom',
-    'spruce',
-    'birch',
-    'conifer',
-  ])
-    for (const v of [0, 1]) {
-      const b = treeModels[n] && (treeModels[n][v] || treeModels[n][0]);
-      if (!b) continue;
-      const q = mk(b.stemGeometry, b.barkMat, NEAR_LIMIT, true),
-        l = mk(b.leafGeometry, b.leafMat, NEAR_LIMIT, true);
-      l.customDepthMaterial = b.depthMat;
-      G[n + v] = [q, l];
-    }
-  const E = [mk(...simpleTrees.spruce, T.length, false), mk(...simpleTrees.broadleaf, T.length, false)],
-    st = mk(DISTANT_STEM, paint('#4a4037'), T.length, false);
-  let ax = 1e9,
-    ay = 0,
-    wasAbove = false;
+  for (const { x, y } of trees) obstacles.push([x, y, 0, 0.38, 0.38]);
+  const full = makeFullTrees(treeModels);
+  const { spots } = plantSimpleTrees(simpleTrees, trees, { nearer: OUT_OF_VIEW });
+  const afar = trees.filter((_, i) => i % ONE_OF == 0);
+  const range = { farther: OUT_OF_VIEW, wider: WIDER_AFAR, size: 520 };
+  const [island, mainland] = [true, false].map((isIsland) =>
+    afar.filter(({ x }) => x > ISLAND_WEST == isIsland),
+  );
+  plantSimpleTrees(simpleTrees, island, range);
+  const { squares: fromTheAir } = plantSimpleTrees(simpleTrees, mainland, range);
+
+  /** The simple trees that are hidden now: the mesh, the number in it, and the matrix to put back. */
+  let hidden = [];
+  let [lastX, lastY, wasAbove] = [1e9, 0, null];
+
+  /** Hides a simple tree, or puts it back. */
+  const setSimple = (mesh, at, matrix) => {
+    mesh.setMatrixAt(at, matrix);
+    mesh.instanceMatrix.needsUpdate = true;
+  };
+
   updateParkForest = (x, y, fromAbove) => {
-    if (Math.hypot(x - ax, y - ay) < 7 && wasAbove == fromAbove) return;
-    ax = x;
-    ay = y;
+    if (wasAbove != fromAbove) switchThings(fromTheAir, fromAbove);
     wasAbove = fromAbove;
-    const k = {},
-      e = [0, 0],
-      R2 = isMobile ? 38 : 72;
-    let s = 0;
-    for (const t of T) t.d = Math.hypot(t.x - x, t.y - y);
-    const shown = fromAbove ? T.slice() : T.filter((t) => t.d < OUT_OF_VIEW || t.isSeenAfar);
-    for (const t of shown.sort((a, b) => a.d - b.d)) {
-      const g = G[t.n + t.v],
-        i = g ? k[t.n + t.v] || 0 : NEAR_LIMIT;
-      parkDummy.position.set(t.x, t.z, -t.y);
-      parkDummy.rotation.set(0, (t.x * 7 + t.y * 3) % TAU, 0);
-      parkDummy.scale.set(t.h * t.w, t.h, t.h * t.w);
-      parkDummy.updateMatrix();
-      parkTint.setRGB(t.f * 1.02, t.f, t.f * 0.95);
-      if (t.d < R2 && i < NEAR_LIMIT) {
-        for (const o of g) o.setMatrixAt(i, parkDummy.matrix);
-        g[1].setColorAt(i, parkTint);
-        k[t.n + t.v] = i + 1;
-      } else {
-        const b = t.n == 'spruce' || t.n == 'conifer' ? 0 : 1;
-        const { tone, wide: slim } = SIMPLE_LOOKS[t.n];
-        const wide = t.d < OUT_OF_VIEW ? slim : slim * WIDER_AFAR;
-        parkTint.multiply(tone);
-        parkDummy.scale.x *= wide;
-        parkDummy.scale.z *= wide;
-        parkDummy.updateMatrix();
-        E[b].setMatrixAt(e[b], parkDummy.matrix);
-        E[b].setColorAt(e[b]++, parkTint);
-        st.setMatrixAt(s++, parkDummy.matrix);
-      }
-    }
-    for (const n in G) {
-      for (const o of G[n]) {
-        o.count = k[n] || 0;
-        o.instanceMatrix.needsUpdate = true;
-      }
-      if (G[n][1].instanceColor) G[n][1].instanceColor.needsUpdate = true;
-    }
-    E.forEach((o, i) => {
-      o.count = e[i];
-      o.instanceMatrix.needsUpdate = o.instanceColor.needsUpdate = true;
+    if (Math.hypot(x - lastX, y - lastY) < FOREST_STEP) return;
+    [lastX, lastY] = [x, y];
+    for (const spot of hidden) setSimple(...spot);
+    hidden = [];
+    const counts = {};
+    const near = trees.flatMap((tree, i) => {
+      const away = Math.hypot(tree.x - x, tree.y - y);
+      return away < FULL_REACH ? [[away, tree, i]] : [];
     });
-    st.count = s;
-    st.instanceMatrix.needsUpdate = true;
+    for (const [, tree, i] of near.sort(([a], [b]) => a - b)) {
+      const kind = tree.n + tree.v;
+      const at = counts[kind] ?? 0;
+      if (!full[kind] || at >= NEAR_LIMIT) continue;
+      counts[kind] = at + 1;
+      parkDummy.position.set(tree.x, tree.z, -tree.y);
+      parkDummy.rotation.y = (tree.x * 7 + tree.y * 3) % TAU;
+      parkDummy.scale.set(tree.h * tree.w, tree.h, tree.h * tree.w);
+      parkDummy.updateMatrix();
+      for (const mesh of full[kind]) mesh.setMatrixAt(at, parkDummy.matrix);
+      full[kind][1].setColorAt(at, parkTint.setRGB(tree.f * 1.02, tree.f, tree.f * 0.95));
+      for (const [mesh, number] of spots[i]) {
+        const matrix = new THREE.Matrix4();
+        mesh.getMatrixAt(number, matrix);
+        hidden.push([mesh, number, matrix]);
+        setSimple(mesh, number, HIDDEN_TREE);
+      }
+    }
+    for (const kind in full)
+      for (const mesh of full[kind]) {
+        mesh.count = counts[kind] ?? 0;
+        mesh.instanceMatrix.needsUpdate = true;
+        if (mesh.instanceColor) mesh.instanceColor.needsUpdate = true;
+      }
   };
 }
 
@@ -153,24 +158,16 @@ export function plantParkForest(treeModels, simpleTrees) {
  * @param {Object} simpleTrees - simple tree models
  */
 export function plantLakeForest(simpleTrees) {
-  const o2 = [0, 1].map((b) => {
-    const l = SCENE.wideTrees.filter((q) => q[3] == b),
-      o = new THREE.InstancedMesh(...simpleTrees[b ? 'spruce' : 'broadleaf'], l.length);
-    l.forEach(([x, y, h], i) => {
-      parkDummy.position.set(x, sampleGrid(SCENE.wideTerrain, x, y) - 3, -y);
-      parkDummy.rotation.set(0, x, 0);
-      parkDummy.scale.set(h * 1.5, h * 1.15, h * 1.5);
-      parkDummy.updateMatrix();
-      o.setMatrixAt(i, parkDummy.matrix);
-    });
-    o.frustumCulled = false;
-    o.visible = false;
-    scene.add(o);
-    return o;
-  });
-  const f = updateParkForest;
+  const trees = SCENE.wideTrees.map(([x, y, h, isSpruce]) => ({
+    ...{ n: isSpruce == 1 ? 'spruce' : 'broadleaf', x, y, h: h * 1.15, w: 1.5 / 1.15, f: 1 },
+    z: sampleGrid(SCENE.wideTerrain, x, y) - 3,
+  }));
+  const { squares } = plantSimpleTrees(simpleTrees, trees, { size: 780 });
+  const updateForest = updateParkForest;
+  let wasShown = null;
   updateParkForest = (x, y, fromAbove) => {
-    for (const o of o2) o.visible = fromAbove;
-    f(x, y, fromAbove);
+    if (wasShown != fromAbove) switchThings(squares, fromAbove);
+    wasShown = fromAbove;
+    updateForest(x, y, fromAbove);
   };
 }

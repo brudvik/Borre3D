@@ -5,10 +5,14 @@ import { SCENE, TAU, vec3 } from '../core/helpers.js';
 import { canvasTexture, foliageMaterial, linearColour, standardMaterial } from '../core/materials.js';
 import { addMesh, buildGeometry, obstacles, walkAlong } from '../core/meshes.js';
 import { random, randomBetween } from '../core/random.js';
-import { isMobile, scene } from '../core/stage.js';
+import { addInSquares } from '../core/squares.js';
+import { isMobile } from '../core/stage.js';
 import { groundHeight } from '../core/terrain.js';
 import { foliageTextures } from './foliage.js';
 import { TREE_TYPES } from './tree-types.js';
+
+/** Metres from the visitor where the leaves of the hedges cannot be told from the body below them. */
+const LEAF_SIGHT = 280;
 
 /**
  * Material for the body of the hedges.
@@ -181,6 +185,5 @@ export function buildHedges(hedgeMat, hedges = SCENE.hedges) {
   });
   m.castShadow = false;
   m.receiveShadow = true;
-  m.frustumCulled = false;
-  scene.add(m);
+  addInSquares(m, { nearer: LEAF_SIGHT });
 }

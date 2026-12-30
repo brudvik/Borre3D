@@ -1,16 +1,11 @@
 /**
- * @file Leaves out small things that are too far away to be seen. The towns have thousands of them, and each one costs
- * as much as a house.
+ * @file Leaves out small things that may move, such as doors and cars, when they are too far away to be seen.
+ * Those that never move are looked after by `still-things.js`.
  *
  * It uses the layers of the meshes, and not `visible`, which belongs to those who built them.
  */
 import { scene } from './stage.js';
-
-/** A thing is left out when it is farther away than this many times its own radius: some pixels on the screen. */
-const TIMES_ITS_SIZE = 380;
-
-/** Things larger than this, in metres from the middle, are always drawn: the ground, the sea and rows of houses. */
-const LARGE = 60;
+import { LARGE, TIMES_ITS_SIZE } from './still-things.js';
 
 /** Metres the camera moves before the list is gone through again. */
 const LOOK_AGAIN = 15;

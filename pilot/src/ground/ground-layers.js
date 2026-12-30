@@ -12,8 +12,8 @@ import {
   insidePark,
   insideWide,
   isCovered,
-  westTile,
 } from '../core/terrain.js';
+import { westTile } from '../core/west-tiles.js';
 
 /**
  * Is there another tile on top of a tile at a point and everywhere around it? Small, fine tiles lie on the whole ones,

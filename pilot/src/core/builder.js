@@ -1,9 +1,11 @@
 /**
  * @file Builder for hand-drawn buildings. All parts that share a material are merged into one mesh.
  */
+import { placedBox } from './box-shape.js';
 import { vec3 } from './helpers.js';
 import { paint } from './materials.js';
 import { addMesh, buildGeometry, mergeGeometries, obstacles } from './meshes.js';
+import { keepStill } from './still-things.js';
 import { windowMaterial } from './window-glass.js';
 
 /**
@@ -21,23 +23,23 @@ export function createBuilder(x, y, z, angle, shared) {
     Q = new THREE.Quaternion(),
     e1 = vec3(1, 1, 1),
     placement = shared ? new THREE.Matrix4().makeRotationY(angle).setPosition(x, z, -y) : null;
+  const whereabouts = new THREE.Matrix4();
+  /** Turns and moves a part inside the building, and then puts it where the building is. */
+  const place = (X, Y, Z, rx, rotY, rz) => {
+    whereabouts.compose(vec3(X, Y, Z), Q.setFromEuler(E.set(rx, rotY, rz)), e1);
+    return placement ? whereabouts.premultiply(placement) : whereabouts;
+  };
+  const collect = (geometry, mat) => {
+    if (!K.has(mat)) K.set(mat, []);
+    K.get(mat).push(geometry);
+  };
   const add = (geometry, mat, X, Y, Z, rx = 0, rotY = 0, rz = 0) => {
     const g = geometry.index ? geometry.toNonIndexed() : geometry;
-    g.applyMatrix4(new THREE.Matrix4().compose(vec3(X, Y, Z), Q.setFromEuler(E.set(rx, rotY, rz)), e1));
-    if (placement) g.applyMatrix4(placement);
-    if (!K.has(mat)) K.set(mat, []);
-    K.get(mat).push(g);
+    collect(g.applyMatrix4(place(X, Y, Z, rx, rotY, rz)), mat);
   };
-  const box = (w, h, d, mat, X, Y, Z, rx, rotY, rz) => {
-    const g = new THREE.BoxGeometry(w, h, d),
-      u = g.attributes.uv;
-    if (!mat.userData.isGlass)
-      for (let i = 0; i < 24; i++) {
-        const s = i < 8 ? [d, h] : i < 16 ? [w, d] : [w, h];
-        u.setXY(i, u.getX(i) * s[0], u.getY(i) * s[1]);
-      }
-    add(g, mat, X, Y + h / 2, Z, rx, rotY, rz);
-  }; // Y is the underside
+  // Y is the underside
+  const box = (w, h, d, mat, X, Y, Z, rx = 0, rotY = 0, rz = 0) =>
+    collect(placedBox([w, h, d], place(X, Y + h / 2, Z, rx, rotY, rz), !mat.userData.isGlass), mat);
   const face = (mat, ...p) => {
     const positions = [],
       uvs = [],
@@ -118,7 +120,10 @@ export function createBuilder(x, y, z, angle, shared) {
       }
       o.position.set(x, z, -y);
       o.rotation.y = angle;
+      keepStill(o);
     }
+    // the parts are in the merged meshes now, and many builders live on for their measures
+    K.clear();
   };
   const cos = Math.cos(angle),
     sin = Math.sin(angle),

@@ -163,8 +163,24 @@ export function isBuilt(x, y, margin) {
 /** Places of simple houses that a file says were not there. */
 const REPLACED = TOWN.flatMap(({ replaces = [] }) => replaces);
 
-/** Edges of gardens where the files list the trees themselves. */
-const CLEARED = TOWN.flatMap(({ garden }) => garden?.clear ?? []);
+/** Gardens where the files list the trees themselves: the edge, and the lowest and highest numbers in it. */
+const CLEARED = TOWN.flatMap(({ garden }) => garden?.clear ?? []).map((line) => {
+  const [xs, ys] = [0, 1].map((axis) => line.map((corner) => corner[axis]));
+  return {
+    line,
+    west: Math.min(...xs),
+    east: Math.max(...xs),
+    south: Math.min(...ys),
+    north: Math.max(...ys),
+  };
+});
+
+/** Is a point in one of those gardens? */
+const isCleared = (x, y) =>
+  CLEARED.some(
+    ({ line, west, east, south, north }) =>
+      x >= west && x <= east && y >= south && y <= north && isWithin(line, x, y),
+  );
 
 /** Trees from the measurements of our time that the photos show were not there. */
 const GONE_TREES = TOWN.flatMap(({ garden }) => garden?.gone ?? []);
@@ -191,9 +207,7 @@ SCENE.farHouses = SCENE.farHouses.filter(
  * @param {Array} plant - kind, metres east and north, and height
  */
 const mayGrow = ([, x, y]) =>
-  !isBuilt(x, y, 1.5) &&
-  !CLEARED.some((line) => isWithin(line, x, y)) &&
-  !GONE_TREES.some(([a, b]) => Math.hypot(x - a, y - b) < 0.5);
+  !isBuilt(x, y, 1.5) && !isCleared(x, y) && !GONE_TREES.some(([a, b]) => Math.hypot(x - a, y - b) < 0.5);
 
 SCENE.westTrees.push(...LANDS.flatMap(({ trees }) => trees));
 for (const list of ['westTrees', 'parkTrees', 'trees', 'bushes']) SCENE[list] = SCENE[list].filter(mayGrow);

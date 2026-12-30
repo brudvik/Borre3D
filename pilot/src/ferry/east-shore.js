@@ -8,7 +8,8 @@ import { createBuilder } from '../core/builder.js';
 import { obstacles } from '../core/meshes.js';
 import { scene } from '../core/stage.js';
 import { state } from '../core/state.js';
-import { EAST, groundHeight, westTile } from '../core/terrain.js';
+import { EAST, groundHeight } from '../core/terrain.js';
+import { westTile } from '../core/west-tiles.js';
 import { buildSimpleHouses } from '../houses/distant-houses.js';
 import { buildMossQuay } from './moss-quay.js';
 

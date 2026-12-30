@@ -7,7 +7,8 @@
 import { SCENE } from '../core/helpers.js';
 import { castFarShadow } from '../core/far-shadows.js';
 import { addMesh, buildGeometry, obstacles } from '../core/meshes.js';
-import { westTile } from '../core/terrain.js';
+import { keepStill } from '../core/still-things.js';
+import { westTile } from '../core/west-tiles.js';
 import { patchMaterial } from '../shading/patch-material.js';
 import { drawHouse } from './simple-house.js';
 import { cornerHeights } from './town-records.js';
@@ -89,7 +90,7 @@ export function buildDistantHouses() {
     squares.get(key).push(house);
   }
   const isNear = ([x, y]) => !!westTile(x, y);
-  for (const houses of squares.values()) buildSimpleHouses(houses, isNear);
+  for (const houses of squares.values()) keepStill(buildSimpleHouses(houses, isNear));
   for (const [x, y, angle, length, width] of SCENE.farHouses.filter(isNear))
     obstacles.push([x, y, angle, length / 2 + 0.35, width / 2 + 0.35]);
 }

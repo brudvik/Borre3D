@@ -2,7 +2,7 @@
  * @file Draws many plants as two crossed cards each, in groups, so that those behind the visitor cost nothing.
  */
 import { foliageMaterial } from '../core/materials.js';
-import { scene } from '../core/stage.js';
+import { keepStill } from '../core/still-things.js';
 import { groundHeight } from '../core/terrain.js';
 import { FLOWERS, FLOWER_NAMES, drawPlants } from './flower-pictures.js';
 
@@ -95,6 +95,6 @@ export function growPlants(plants, sight, sunk = 0.03) {
     });
     shape.boundingSphere = box.expandByScalar(2).getBoundingSphere(new THREE.Sphere());
     mesh.receiveShadow = true;
-    scene.add(mesh);
+    keepStill(mesh, { nearer: sight + shape.boundingSphere.radius });
   }
 }

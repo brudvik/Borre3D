@@ -4,6 +4,7 @@
  */
 import { obstacles } from '../core/meshes.js';
 import { state } from '../core/state.js';
+import { keepStill } from '../core/still-things.js';
 import { buildBastoy } from '../bastoy/bastoy.js';
 import { buildHortenTown } from '../horten/horten-town.js';
 import { buildSemb } from '../semb/semb.js';
@@ -16,9 +17,6 @@ import { TOWN } from './town-records.js';
 
 /** Metres from the visitor to the middle of a tile where its houses change between simple and detailed. */
 const DETAIL_REACH = 620;
-
-/** For each tile: its middle, the detailed meshes and the simple mesh. */
-const townTiles = [];
 
 /**
  * The house as a simple one, in the form of SCENE.farHouses.
@@ -77,26 +75,15 @@ export function buildTown() {
   buildHortenTown();
   buildBastoy();
   buildSemb();
-  const detailed = flushSharedTiles();
-  for (const [key, { x, y, houses }] of simple)
-    townTiles.push({
-      x: x / houses.length,
-      y: y / houses.length,
-      detailed: detailed.get(key) ?? [],
-      simple: buildSimpleHouses(houses, () => false),
-    });
-  state.randomSeed = seed;
-}
-
-/**
- * Shows the details of the tiles that are close to the eyes of the visitor.
- *
- * @param {THREE.Vector3} eyes - where the camera is
- */
-export function updateTown(eyes) {
-  for (const { x, y, detailed, simple } of townTiles) {
-    const isClose = Math.hypot(eyes.x - x, eyes.y, -eyes.z - y) < DETAIL_REACH;
-    simple.visible = !isClose;
-    for (const mesh of detailed) mesh.visible = isClose;
+  const middles = new Map();
+  for (const [key, { x, y, houses }] of simple) {
+    const middle = new THREE.Vector3(x / houses.length, 0, -y / houses.length);
+    middles.set(key, middle);
+    keepStill(
+      buildSimpleHouses(houses, () => false),
+      { middle, farther: DETAIL_REACH },
+    );
   }
+  flushSharedTiles((key) => (middles.has(key) ? { middle: middles.get(key), nearer: DETAIL_REACH } : {}));
+  state.randomSeed = seed;
 }

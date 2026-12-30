@@ -5,6 +5,7 @@ import { levelBarnYard } from './barn-yard.js';
 import { levelGardens, levelHarbour, MOLE_BASIN } from './harbour-ground.js';
 import { SCENE } from './helpers.js';
 import { STANDING_HOUSES } from './period.js';
+import { westTile } from './west-tiles.js';
 
 /**
  * Decodes a base64 string of 16-bit heights in centimetres.
@@ -168,25 +169,6 @@ export function insidePark(x, y, margin = 0) {
     x < PARK_X + PARK_WIDTH - margin &&
     y > PARK_Y - PARK_DEPTH + margin &&
     y < PARK_Y - margin
-  );
-}
-
-/**
- * The finest tile on the way to Skoppum that covers a point, or undefined.
- *
- * @param {number} x - metres east of the origin
- * @param {number} y - metres north of the origin
- * @param {number} [margin] - margin in metres; negative widens the area
- * @param {boolean} [wholeTiles] - leave out the small, fine tiles at the bridges
- */
-export function westTile(x, y, margin = 0, wholeTiles = false) {
-  return SCENE.westTiles.find(
-    (tile) =>
-      !(wholeTiles && tile.fine) &&
-      x >= tile.x0 + margin &&
-      x <= tile.x0 + (tile.nx - 1) * tile.d - margin &&
-      y <= tile.y0 - margin &&
-      y >= tile.y0 - (tile.ny - 1) * tile.d + margin,
   );
 }
 

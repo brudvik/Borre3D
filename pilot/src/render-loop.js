@@ -7,12 +7,12 @@ import { updateIndoorLight } from './core/indoor-light.js';
 import { camera, isMobile, reducedMotion, renderer, scene, sunLight } from './core/stage.js';
 import { leaveOutSmallThings } from './core/small-things.js';
 import { state } from './core/state.js';
+import { showStillThings } from './core/still-things.js';
 import { groundHeight } from './core/terrain.js';
 import { showGrass } from './ground/grass.js';
 import { drawCompass } from './hud/compass.js';
 import { setSimpleGraphics, simpleGraphics } from './hud/graphics-quality.js';
 import { setTimeOfDay, timeOfDay } from './hud/time-of-day.js';
-import { updateTown } from './houses/town-houses.js';
 import { updateStones } from './outdoors/stones.js';
 import { waveFlags } from './landmarks/flags.js';
 import { updateParkForest } from './park/park-forest.js';
@@ -146,7 +146,7 @@ export function renderFrame(now) {
   updateLife(dt);
   leaveOutSmallThings(camera.position, scene.fog.far);
   aimSun();
-  updateTown(camera.position);
+  showStillThings(camera.position, scene.fog.far);
   updateStones(camera.position);
   sharedUniforms.uCamera.value.copy(camera.position);
   if (!reducedMotion) {

@@ -3,8 +3,26 @@
  */
 import { insideChurch } from '../church/rooms/church-plan.js';
 
-/** The masks as pixels, in the order they are looked up. */
+/** The masks in the order they are looked up. Each has one number for a point, which is a sum of what COVER tells. */
 const masks = [];
+
+/** What there may be at a point. */
+const COVER = { gravel: 1, asphalt: 2, setts: 4 };
+
+/**
+ * Keeps only what is asked for: one byte for each point, instead of four.
+ *
+ * @param {Uint8ClampedArray} pixels - red, green, blue and one more for each point
+ */
+function readCover(pixels) {
+  const cover = new Uint8Array(pixels.length / 4);
+  for (let i = 0, from = 0; i < cover.length; i++, from += 4)
+    cover[i] =
+      (pixels[from] > 127 ? COVER.gravel : 0) +
+      (pixels[from + 1] > 127 ? COVER.asphalt : 0) +
+      (pixels[from + 2] > 127 ? COVER.setts : 0);
+  return cover;
+}
 
 /**
  * Reads the masks: red is gravel, green is asphalt, and blue is setts at the crossroads and in Horten.
@@ -18,7 +36,8 @@ export function readRoadMasks(pictures) {
     canvas.height = image.height;
     const draw = canvas.getContext('2d', { willReadFrequently: true });
     draw.drawImage(image, 0, 0);
-    masks.push({ x, y, width, depth, hasSetts, image: draw.getImageData(0, 0, image.width, image.height) });
+    const cover = readCover(draw.getImageData(0, 0, image.width, image.height).data);
+    masks.push({ x, y, width, depth, hasSetts, cover, columns: image.width, rows: image.height });
   }
 }
 
@@ -45,14 +64,14 @@ export function surfaceAt(x, y) {
   if (insideChurch(x, y)) return 'stone';
   if (x > 517 && x < 760 && y < -512) return 'stone';
   for (const mask of masks) {
-    const column = Math.floor(((x - mask.x) / mask.width) * mask.image.width);
-    const row = Math.floor(((mask.y - y) / mask.depth) * mask.image.height);
-    if (column < 0 || row < 0 || column >= mask.image.width || row >= mask.image.height) continue;
-    const [red, green, blue] = mask.image.data.subarray((row * mask.image.width + column) * 4);
-    if (green > 127) return 'asphalt';
+    const column = Math.floor(((x - mask.x) / mask.width) * mask.columns);
+    const row = Math.floor(((mask.y - y) / mask.depth) * mask.rows);
+    if (column < 0 || row < 0 || column >= mask.columns || row >= mask.rows) continue;
+    const cover = mask.cover[row * mask.columns + column];
+    if (cover & COVER.asphalt) return 'asphalt';
     const crossroads = x > -36 && x < 25 && y > -42 && y < -3;
-    if ((crossroads || mask.hasSetts) && blue > 127) return 'stone';
-    if (red > 127) return hasFlagstones(x, y) ? 'stone' : 'gravel';
+    if ((crossroads || mask.hasSetts) && cover & COVER.setts) return 'stone';
+    if (cover & COVER.gravel) return hasFlagstones(x, y) ? 'stone' : 'gravel';
     return 'grass';
   }
   return 'grass';
