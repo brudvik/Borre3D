@@ -1,0 +1,75 @@
+{
+  "id": "HORTEN-153",
+  "title": "Lave garasjer bak havneveien",
+  "facts": [
+    "Garasje med tak av bølgeblikk, og en lav, hvit murbygning med brunt tak ved siden av",
+    "Tegnet etter Widerøes fargefoto fra 30. september 1964, og målt i flyfotoet fra 18. mai 1964"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Fargefoto fra Widerøe, 30. september 1964 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/239b5e818f05ce2fc40135a8da9c3c91)"
+  ],
+  "missing": [
+    "Hvem som brukte garasjene, og når de ble bygd",
+    "Vegger uten vinduer er antatt der fotoet ikke viser dem"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [1775.6, 3385.2, -0.437, 3.6, 6, 2.7, 3.4],
+      "shape": "lean",
+      "wall": "#dcd6c2",
+      "roof": "#9eb0b8",
+      "street": "l1",
+      "parts": {
+        "plinth": 0.1,
+        "wallKind": 5,
+        "boarded": false,
+        "chimneys": [],
+        "fronts": {
+          "l1": {
+            "floors": [],
+            "frame": "#efebe0",
+            "panels": [[0.5, 3.1, 0, 2.2, "#e6e0c6"]]
+          },
+          "l-1": {},
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    },
+    {
+      "box": [1782, 3382.2, -0.437, 9.4, 6.2, 2.9, 5],
+      "shape": "gable",
+      "wall": "#e8e4d2",
+      "roof": "#66525a",
+      "street": "l1",
+      "parts": {
+        "plinth": 0.1,
+        "wallKind": 5,
+        "boarded": false,
+        "chimneys": [[-4, 0, "brick"]],
+        "dormers": [
+          {
+            "at": 2.6,
+            "width": 2.6,
+            "sill": 2.4,
+            "eave": 3.6,
+            "ridge": 4.6,
+            "shape": "gable",
+            "features": []
+          }
+        ],
+        "fronts": {
+          "l1": {},
+          "l-1": {
+            "floors": [[1.0, 1.5, 1.05, [4]]],
+            "frame": "#efebe0"
+          },
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    }
+  ]
+}
