@@ -1,0 +1,90 @@
+{
+  "id": "HORTEN-142",
+  "title": "Høyt, hvitt hus med røde takkanter",
+  "facts": [
+    "Hvitt hus i to etasjer med rødbrunt tak og røde kanter på gavlene, og en lavere del med gavl mot veien bak",
+    "Tegnet etter Widerøes fargefoto fra 30. september 1964, og målt i flyfotoet fra 18. mai 1964"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Fargefoto fra Widerøe, 30. september 1964 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/239b5e818f05ce2fc40135a8da9c3c91)"
+  ],
+  "missing": ["Hvem som bodde i huset, og når det ble bygd", "Sidene som ikke synes på fotoet, er antatt"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [1666.7, 3243.6, -0.48, 8.6, 7.2, 6.2, 8.7],
+      "shape": "gable",
+      "wall": "#ece9dd",
+      "roof": "#86605a",
+      "street": "l1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [],
+        "fronts": {
+          "l1": {
+            "floors": [[4, 1.5, 1.1, [2.6, 6.2]]],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [1.0, 1.5, 1.05, [3.6]],
+              [4.1, 1.4, 1.0, [3.6]]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [1.0, 1.5, 1.05, 2],
+              [4.1, 1.4, 1.0, 2]
+            ],
+            "frame": "#efebe0"
+          },
+          "l-1": {}
+        }
+      }
+    },
+    {
+      "box": [1670.5, 3250.6, 1.09, 8.4, 7.8, 4.6, 8],
+      "shape": "gable",
+      "wall": "#ece9dd",
+      "roof": "#69565a",
+      "street": "l1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [[-1, -1, "brick"]],
+        "dormers": [
+          {
+            "at": 0.6,
+            "width": 3.6,
+            "sill": 4.4,
+            "eave": 6,
+            "ridge": 7.4,
+            "shape": "gable",
+            "features": [["T", 0.5, 4.8500000000000005, 1.35, 1.1]]
+          }
+        ],
+        "fronts": {
+          "l1": {
+            "floors": [[1.0, 1.5, 1.05, [1.8, 6.4]]],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [1.0, 1.5, 1.05, 2],
+              [4.6, 1.4, 1.0, [3.9]]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {},
+          "l-1": {
+            "floors": [[1.0, 1.5, 1.05, 2]],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ]
+}
