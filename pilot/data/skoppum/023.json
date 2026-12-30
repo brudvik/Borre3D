@@ -1,0 +1,54 @@
+{
+  "id": "SKOPPUM-023",
+  "title": "Hvitt hus med halvvalmet tak",
+  "facts": [
+    "Hvitt hus med halvvalmet, lyst tak og to brede vinduer mot veien",
+    "Hagen var ny og ryddig, med bed, ganger og garasje ved oppkjørselen"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Skråfoto fra Widerøe, 20. juni 1951 (32471, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 17. september 1956 (104656, Nasjonalbiblioteket, falt i det fri)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggen mot vest"],
+  "basis": "photo",
+  "colours": "Hvitt med lyst tak",
+  "address": "Stasjonsveien 9",
+  "property": "45/44",
+  "buildings": [
+    {
+      "box": [-2691.6, 728.9, 1.658, 9.8, 10, 3.5, 7.2],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#aca9a1",
+      "isOld": true,
+      "parts": { "plinth": 0.6, "halfHip": 0.38, "chimneys": [[0.8, 0, "brick"]] },
+      "walls": {
+        "l1": [["G", 0.27, 1.1, 1.7, 1.4], ["G", 0.74, 1.1, 1.7, 1.4]],
+        "g1": [["T", 0.3, 1.1, 1, 1.4], ["T", 0.7, 1.1, 1, 1.4], ["T", 0.5, 3.9, 1.1, 1.2]],
+        "g-1": [["T", 0.3, 1], ["D", 0.6, 0.5], ["T", 0.5, 3.9, 1.1, 1.2]],
+        "l-1": [["T", 0.25, 1], ["T", 0.75, 1]]
+      }
+    },
+    {
+      "box": [-2700.0, 738.4, -0.14, 6.4, 4.4, 2.4, 3.5],
+      "shape": "gable",
+      "wall": "#6f3230",
+      "roof": "#aca9a1",
+      "isOutbuilding": true,
+      "walls": { "g1": [["L", 0.5, 0.1, 2.5, 2.1]], "l1": [["k", 0.5, 1.3]], "g-1": [], "l-1": [] }
+    }
+  ],
+  "garden": {
+    "hedges": [[[[-2667.9, 741], [-2691.4, 741.4]], 0.9, 0.7]],
+    "beds": [[[[-2697.4, 719.5], [-2681.4, 717]], 1.2]],
+    "trees": [
+      ["fruit", -2703.4, 730, 3.5],
+      ["fruit", -2704.4, 722, 3.5],
+      ["fruit", -2678.4, 729, 3.5],
+      ["fruit", -2673.4, 732, 3.5]
+    ]
+  },
+  "replaces": [[-2701.2, 737.4], [-2691.1, 728.6]]
+}
