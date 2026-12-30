@@ -1,0 +1,70 @@
+{
+  "id": "HORTEN-353",
+  "title": "Hallen med buetaket",
+  "facts": [
+    "En stor hall med rundt tak og en gavl av glass mot havna",
+    "En lav, hvit fløy langs Strandpromenaden hørte til. Fra den stakk to rør opp gjennom taket"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Fargefoto fra lufta, 30. august 1965 (Widerøe 162183, Nasjonalbiblioteket, falt i det fri): buen, glasset og fløyen",
+    "Fargefoto fra lufta, 6. juni 1969 (Widerøe 191468 og 191469, Nasjonalbiblioteket, falt i det fri)"
+  ],
+  "missing": [
+    "Hvem som eide hallen i 1964, og hva den ble brukt til",
+    "Hvordan det så ut inne, og veggene mot nord",
+    "Høydene er regnet ut fra skyggene i flyfotoet, og er usikre"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [2274.6, 3718.6, -0.82, 27.2, 24.2, 2.5, 9.2],
+      "shape": "gable",
+      "wall": "#d9d5c8",
+      "roof": "#c6c4ba",
+      "parts": { "chimneys": [] },
+      "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] },
+      "drawn": "near"
+    },
+    {
+      "box": [2245.6, 3701, 0.75, 34.6, 12.8, 3.2, 5.6],
+      "shape": "gable",
+      "wall": "#e1ddd0",
+      "roof": "#aeaca2",
+      "parts": {
+        "wallKind": 5,
+        "chimneys": [
+          [-4, -1, "zinc"],
+          [1.5, -1, "zinc"]
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.12, 1.1, 1.6, 1.1],
+          ["F", 0.277, 1.1, 1.6, 1.1],
+          ["F", 0.435, 1.1, 1.6, 1.1],
+          ["F", 0.593, 1.1, 1.6, 1.1],
+          ["F", 0.75, 1.1, 1.6, 1.1],
+          ["L", 0.9, 0.05, 2.8, 2.4, "#a7a292"]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.1, 1.4, 1.1],
+          ["F", 0.7, 1.1, 1.4, 1.1]
+        ],
+        "l-1": [
+          ["F", 0.08, 1.1, 1.6, 1.1],
+          ["F", 0.22, 1.1, 1.6, 1.1],
+          ["F", 0.36, 1.1, 1.6, 1.1],
+          ["F", 0.5, 1.1, 1.6, 1.1],
+          ["F", 0.64, 1.1, 1.6, 1.1],
+          ["F", 0.78, 1.1, 1.6, 1.1],
+          ["F", 0.92, 1.1, 1.6, 1.1]
+        ],
+        "trim": "#efece2",
+        "g1": []
+      },
+      "isBare": true
+    }
+  ],
+  "garden": {}
+}
