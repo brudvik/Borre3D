@@ -1,0 +1,24 @@
+{
+  "id": "SKOPPUM-085",
+  "title": "Huset ved grinda til Jahrelund",
+  "facts": ["Hus med lyst tak ved avkjøringen, det første en kommer til i Jahrelund"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "address": "Jahrelundveien 4",
+  "property": "45/52",
+  "buildings": [
+    {
+      "box": [-2677.2, 1283, -0.052, 8.4, 7.8, 3.7, 6.6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#aca9a1",
+      "parts": { "plinth": 0.6, "chimneys": [[0, 0, "brick"]] }
+    }
+  ],
+  "garden": { "trees": [["broadleaf", -2687.4, 1291, 7], ["broadleaf", -2691.4, 1279, 7]] },
+  "replaces": [[-2676.9, 1283.4]]
+}
