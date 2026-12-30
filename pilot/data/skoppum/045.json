@@ -1,0 +1,38 @@
+{
+  "id": "SKOPPUM-045",
+  "title": "Hvitt hus med hjørnevinduer",
+  "facts": ["Hvitt hus i to etasjer med gavlen mot veien og et vindu ved hjørnet, sett i 1956"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Skråfoto fra Widerøe, 1956 (BK-4527, Nasjonalbiblioteket, falt i det fri)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene mot sør og vest"],
+  "basis": "photo",
+  "colours": "Hvitt",
+  "address": "Tokerødveien 29",
+  "property": "46/20",
+  "buildings": [
+    {
+      "box": [-2794.6, 317.8, 0.314, 9.4, 8.8, 4.8, 7.6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#aca9a1",
+      "parts": { "plinth": 0.6, "chimneys": [[-1, 0, "brick"]] },
+      "walls": {
+        "g1": [["F", 0.2, 1, 1.3, 1.4], ["F", 0.75, 4.1, 1.6, 1.4]],
+        "l1": [
+          ["F", 0.12, 1, 1.3, 1.4],
+          ["F", 0.5, 1],
+          ["F", 0.85, 1],
+          ["F", 0.3, 3.5, 1.2, 1],
+          ["F", 0.7, 3.5, 1.2, 1]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [["broadleaf", -2799.4, 303, 7], ["broadleaf", -2793.4, 306, 7], ["broadleaf", -2784.4, 304, 7]]
+  },
+  "replaces": [[-2795, 316]]
+}
