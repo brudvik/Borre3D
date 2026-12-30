@@ -1,0 +1,90 @@
+{
+  "id": "HORTEN-119",
+  "title": "Verksted i gården bak Apotekergata",
+  "facts": [
+    "Verksted i to etasjer med flatt tak, vinduer på rad og en vegg av grå blokker. Bak lå et lavt skur med brunrøde vegger",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960 og 30. september 1964, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/3272da8e357bcd063e8f620888ce6cb5)",
+    "Skråfoto fra Widerøe, 30. september 1964 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/2f962bf159eb44142364b377c2c9c633)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hva slags verksted det var"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [1825.4, 3601.5, -0.873, 16, 12.6, 6, 6.2],
+      "shape": "flat",
+      "wall": "#b9b4a5",
+      "roof": "#9c9b94",
+      "street": "l1",
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.1,
+        "wallKind": 5,
+        "flat": {
+          "edge": "#c9c5b8",
+          "high": 0.2,
+          "over": 0.15,
+          "hats": [[-2, 2, 0.8, 0.8, 0.9, "#8a5a48"]]
+        },
+        "fronts": {
+          "l1": {
+            "floors": [[3.9, 1.3, 1.6, [1.6, 4, 6.4, 8.8, 11.2, 13.8]]],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.9,
+              "wood": "#54606a",
+              "openings": [
+                ["P", 1, 4],
+                ["P", 4.8, 7.8],
+                ["D", 8.8, 9.8],
+                ["W", 10.6, 14.6, 0.9, "office"]
+              ]
+            }
+          },
+          "g1": {},
+          "g-1": {
+            "floors": [[3.9, 1.3, 1.6, [4, 8]]],
+            "frame": "#efebe0"
+          },
+          "l-1": {}
+        }
+      }
+    },
+    {
+      "box": [1835.4, 3614.8, 0.838, 17, 10.5, 3, 3.2],
+      "shape": "flat",
+      "wall": "#7a4537",
+      "roof": "#a3a29b",
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.1,
+        "wallKind": 1,
+        "flat": {
+          "edge": "#6d4a3c",
+          "high": 0.15,
+          "over": 0.3
+        },
+        "fronts": {
+          "l1": {
+            "floors": [],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.5,
+              "wood": "#8a5a3c",
+              "openings": [
+                ["P", 2, 4.8],
+                ["P", 6, 8.8]
+              ]
+            }
+          },
+          "g1": {},
+          "g-1": {},
+          "l-1": {}
+        }
+      }
+    }
+  ]
+}
