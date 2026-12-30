@@ -26,7 +26,7 @@ const PARTS = DATA['house-parts'];
 
 /** Sides already drawn from close-ups: the crossroads, Wivestad's shop and Raveien 10. */
 const DRAWN_ELSEWHERE = {
-  stor1: ['l1', 'g1'],
+  stor1: ['l1', 'g1', 'g-1'],
   stor2: ['l1', 'g1'],
   langhus: ['l1'],
   hjorne: ['l1'],
