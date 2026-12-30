@@ -1,0 +1,73 @@
+{
+  "id": "BASTOY-017",
+  "title": "Hus 17B",
+  "facts": [
+    "Et av husene fra tiden da øya var gårder, før staten kjøpte den i 1898",
+    "Den eldste delen er laftet og trolig bygd mellom 1780 og 1820. Utvidet i 1962",
+    "Bolig for ansatte på skolen"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Fargefoto fra Widerøe, 9. august 1965 (157699 og 157700, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 25. mai 1957 (106316, Nasjonalbiblioteket, falt i det fri)",
+    "Statsbyggs verneplan for Bastøy fengsel (kompleks 2574, regjeringen.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)",
+    "Høyder fra laserskanning (© Kartverket)"
+  ],
+  "missing": ["Fargene er fra august 1965, året etter dagen modellen viser"],
+  "basis": "photo",
+  "colours": "Hvitt panel og lyst tak",
+  "buildings": [
+    {
+      "box": [3822.8, -238.8, 1.42, 12.4, 10, 3, 4.8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#bdbab0",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.35,
+        "boarded": true,
+        "chimneys": [[0, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -4,
+            "to": 1.6,
+            "out": 2.4,
+            "high": 2.9,
+            "low": 2.4,
+            "roof": "lean",
+            "features": [
+              ["T", 0.25, 0.9, 1.1, 1.1],
+              ["T", 0.7, 0.9, 1.1, 1.1]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "g-1": [
+          ["T", 0.27, 0.9, 1.2, 1.2],
+          ["T", 0.72, 0.9, 1.2, 1.2],
+          ["T", 0.5, 3, 0.8, 0.9]
+        ],
+        "l-1": [
+          ["D", 0.7, 0.35],
+          ["T", 0.2, 0.9],
+          ["T", 0.5, 0.9]
+        ],
+        "l1": [["T", 0.8, 0.9]],
+        "g1": [
+          ["T", 0.3, 0.9],
+          ["T", 0.7, 0.9]
+        ]
+      }
+    },
+    {
+      "box": [3843.8, -231.6, 1.5, 13.6, 4.4, 2.5, 3.9],
+      "shape": "gable",
+      "wall": "#e6e4da",
+      "roof": "#b3b0a7",
+      "isOutbuilding": true
+    }
+  ]
+}
