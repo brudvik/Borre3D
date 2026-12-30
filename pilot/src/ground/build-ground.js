@@ -3,6 +3,7 @@
  */
 import { specialBox } from '../core/building-parts.js';
 import { SCENE } from '../core/helpers.js';
+import { factoryCellars } from '../bus-factory/old-factory-plan.js';
 import { churchCellars } from '../church/rooms/church-plan.js';
 import { loadImage } from '../core/load-image.js';
 import { imageTexture } from '../core/materials.js';
@@ -15,6 +16,7 @@ import {
   YARD_TRACKS,
 } from '../railway/alignment.js';
 import { LEVEL_CROSSINGS } from '../railway/crossings.js';
+import { TOWN } from '../houses/town-records.js';
 import { readRoadMasks } from '../sound/ground-surface.js';
 import { grassGround, layGrass } from './grass.js';
 import { GROUND_LAYERS } from './ground-layers.js';
@@ -65,6 +67,16 @@ function villageCellars() {
 }
 
 /**
+ * The halls of the bus factory, where the ground is higher than the floor at the back.
+ *
+ * @param {Object} grid - the tile
+ */
+function factoryFloors({ picture }) {
+  const factory = picture == 'north3' && TOWN.find(({ id }) => id == 'HORTEN-324');
+  return factory ? factoryCellars(factory.buildings) : [];
+}
+
+/**
  * Digs the beds of the tracks, and builds the terrain.
  */
 export function buildGround() {
@@ -94,7 +106,7 @@ export function buildGround() {
       hasSetts: whole?.setts,
       hasRock: grid.isRock,
       hasYards: /^(aasgaardstrand|skoppum|bastoy)\d/.test(name),
-      cellars: isVillage ? villageCellars() : [],
+      cellars: isVillage ? villageCellars() : factoryFloors(grid),
       lowerBy,
     });
   }

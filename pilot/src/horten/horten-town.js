@@ -3,6 +3,7 @@
  */
 import { fillBusYard } from '../bus-factory/factory-yard.js';
 import { buildNewHall } from '../bus-factory/new-hall.js';
+import { openOldFactory } from '../bus-factory/old-factory.js';
 import { sharedTile } from '../houses/house-types.js';
 import { standCars } from '../outdoors/cars.js';
 import { buildBilhuset } from './bilhuset.js';
@@ -124,6 +125,7 @@ export function buildHortenTown() {
   buildBilhuset();
   buildGjengangeren();
   buildNewHall();
+  openOldFactory();
   fillBusYard();
   buildStadium();
   buildSportsHouse();

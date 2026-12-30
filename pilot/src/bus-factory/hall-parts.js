@@ -149,3 +149,44 @@ export function addRoofPipe(build, [X, Z, level], [radius, high], sheet) {
   build.add(new THREE.CylinderGeometry(radius, radius, high, 14), sheet, X, level + high / 2 - 0.1, Z);
   build.add(new THREE.CylinderGeometry(0.03, radius * 1.6, radius, 14), sheet, X, level + high + 0.12, Z);
 }
+
+/**
+ * A skylight like a small hipped roof of glass between white bars.
+ *
+ * @param {Object} build - builder from createBuilder
+ * @param {number[]} place - middle along and across, length and width
+ * @param {number} level - height of the roof
+ * @param {{glass: THREE.Material, frame: THREE.Material}} look - glass, and the painted bars
+ */
+export function addGlassHip(build, [X, Z, long, wide], level, { glass, frame }) {
+  const [half, side] = [long / 2 + 0.1, wide / 2 + 0.1];
+  const [foot, ridge] = [level + 0.22, level + 1.45];
+  const top = half - side * 0.8;
+  const corner = (u, v) => [X + u * half, foot, Z + v * side];
+  const peak = (u) => [X + u * top, ridge, Z];
+  const bar = (a, b, thick = 0.06) => {
+    const [dx, dy, dz] = [b[0] - a[0], b[1] - a[1], b[2] - a[2]];
+    const run = Math.hypot(dx, dy, dz);
+    const middle = new THREE.Vector3((a[0] + b[0]) / 2, (a[1] + b[1]) / 2, (a[2] + b[2]) / 2);
+    const rod = new THREE.BoxGeometry(run, thick, thick);
+    const turn = new THREE.Quaternion();
+    turn.setFromUnitVectors(new THREE.Vector3(1, 0, 0), new THREE.Vector3(dx / run, dy / run, dz / run));
+    rod.applyMatrix4(new THREE.Matrix4().makeRotationFromQuaternion(turn));
+    rod.translate(middle.x, middle.y, middle.z);
+    build.add(rod, frame, 0, 0, 0);
+  };
+  const count = Math.max(4, Math.round(top / 0.45));
+  for (const e of [-1, 1]) {
+    build.box(2 * half + 0.1, 0.34, 0.1, frame, X, level - 0.08, Z + e * side);
+    build.box(0.1, 0.34, 2 * side, frame, X + e * half, level - 0.08, Z);
+    build.face(glass, corner(-1, e), corner(1, e), peak(1), peak(-1));
+    build.face(glass, corner(e, -1), corner(e, 1), peak(e), peak(e));
+    for (const v of [-1, 1]) bar(corner(e, v), peak(e), 0.08);
+    bar([X + e * half, foot, Z], peak(e));
+    for (let i = 0; i <= count; i++) {
+      const u = X - top + (2 * top * i) / count;
+      bar([u, foot, Z + e * side], [u, ridge, Z], 0.05);
+    }
+  }
+  bar(peak(-1), peak(1), 0.1);
+}
