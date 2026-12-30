@@ -1,0 +1,226 @@
+{
+  "id": "HORTEN-216",
+  "title": "Storgata 79, hvitt hus med takark",
+  "facts": [
+    "Lavt, hvitt trehus på høy grunnmur med brunt tak og takark mot Storgata. Et rødt, overgrodd uthus sto i hagen bak",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/3e2a732abda5e41556851379f1b8fcbd)",
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/1b9c27210a9e397fd30a20419f457a3d)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Sidene som ikke synes på bildene, er antatt"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1349.2,
+        3051.1,
+        1.075,
+        10.3,
+        8.2,
+        3.8,
+        7.2
+      ],
+      "shape": "gable",
+      "wall": "#e4e1d8",
+      "roof": "#6e4f47",
+      "street": "l1",
+      "parts": {
+        "boarded": true,
+        "plinth": 1,
+        "chimneys": [
+          [
+            1,
+            1,
+            "brick"
+          ]
+        ],
+        "dormers": [
+          {
+            "at": 0.2,
+            "width": 3.4,
+            "sill": 3.9,
+            "eave": 5.3,
+            "ridge": 6.9,
+            "shape": "gable",
+            "features": [
+              [
+                "T",
+                0.5,
+                4.35,
+                1.35,
+                1.1
+              ]
+            ]
+          }
+        ],
+        "fronts": {
+          "l1": {
+            "floors": [
+              [
+                1.0,
+                1.6,
+                1.5,
+                [
+                  1.6,
+                  3.8,
+                  6.8,
+                  8.8
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [
+                1.0,
+                1.6,
+                1.5,
+                [
+                  2.6,
+                  5.6
+                ]
+              ],
+              [
+                4.4,
+                1.2,
+                1.05,
+                4.1
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [
+                1.0,
+                1.6,
+                1.5,
+                [
+                  2.6,
+                  5.6
+                ]
+              ],
+              [
+                4.4,
+                1.2,
+                1.05,
+                4.1
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "l-1": {
+            "floors": [
+              [
+                1.0,
+                1.6,
+                1.5,
+                [
+                  2.4,
+                  7.6
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.9,
+              "wood": "#6b4a38",
+              "openings": [
+                [
+                  "D",
+                  4.6,
+                  5.5
+                ]
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "box": [
+        1341.1,
+        3058.9,
+        -0.5,
+        8.5,
+        4.9,
+        2.6,
+        4.8
+      ],
+      "shape": "gable",
+      "wall": "#7e3035",
+      "roof": "#654b44",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [],
+        "fronts": {
+          "l1": {
+            "floors": [],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.2,
+              "wood": "#6a2a30",
+              "openings": [
+                [
+                  "P",
+                  3,
+                  5
+                ]
+              ]
+            }
+          },
+          "l-1": {},
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [
+            1350.6,
+            3044
+          ],
+          [
+            1346.4,
+            3037.2
+          ]
+        ],
+        "pickets",
+        1.1
+      ]
+    ],
+    "hedges": [
+      [
+        [
+          [
+            1346.8,
+            3041.6
+          ],
+          [
+            1336.4,
+            3047.6
+          ],
+          [
+            1329,
+            3051.4
+          ]
+        ],
+        1.3,
+        1.1
+      ]
+    ]
+  }
+}
