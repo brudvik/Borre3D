@@ -1,359 +1,139 @@
 {
   "id": "HORTEN-050",
-  "title": "Hvit gård med rund gavl",
+  "title": "Storgata 12, gullsmed Bjørnbak",
   "facts": [
-    "Hvitt trehus med svart mansardtak. Gavlen midt på huset er buet",
+    "Storgata 12: urmaker og gullsmed Lars Bjørnbak kjøpte gården i 1924. En elektrisk forretning lå i nærheten, trolig i samme gård",
+    "Den hvite delen hadde lyst grått tak i 1960, og hjørnet mot Lystlundveien hadde brunt tegltak",
+    "Farger, vinduer, dører og markiser er tegnet etter Widerøes fargefoto fra 19. juli 1960",
+    "Hvitt trehus med mansardtak. Gavlen midt på huset er buet",
     "Ved Storgata",
     "Plass og størrelse er målt i flyfotoet fra 1954"
   ],
   "sources": [
     "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
-    "Huset slik det står i dag, sett fra gata"
+    "Huset slik det står i dag, sett fra gata",
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/16116e10d42741fc353fffca0258a9b9)",
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ad0b8715b313660445959426397b3173)",
+    "Endre Pedersen: «Det var da, det …», Borreminne 1989, s. 17–20",
+    "Hortenleksikon: Lars Bjørnbak (Jan Ingar Hansen, CC BY-SA 4.0)"
   ],
   "missing": [
-    "Hvem som eide huset i 1960, og hvilke butikker som var der",
-    "Hvilken butikk som var her i 1960"
+    "Skiltet med navnet er antatt. På fotoet er skiltene for små til å leses",
+    "Om den elektriske forretningen lå i dette huset"
   ],
   "basis": "drawn",
   "buildings": [
     {
-      "box": [
-        1739.2,
-        3817.6,
-        -2.025,
-        14.4,
-        10.4,
-        6.6,
-        10.4
-      ],
+      "box": [1739.2, 3817.6, -2.025, 14.4, 10.4, 6.6, 10.4],
       "shape": "gable",
       "wall": "#dedbd0",
-      "roof": "#3f3d3c",
+      "roof": "#a5a79c",
       "street": "l1",
       "parts": {
         "boarded": true,
         "fronts": {
           "l1": {
-            "bands": [
-              3.4
-            ],
-            "floors": [
-              [
-                4,
-                1.65,
-                1.1,
-                5,
-                "hood"
-              ]
-            ],
+            "bands": [3.4],
+            "floors": [[4, 1.65, 1.1, 5, "hood"]],
             "shop": {
               "high": 2.95,
               "openings": [
-                [
-                  "W",
-                  0.5,
-                  4.13
-                ],
-                [
-                  "D",
-                  4.58,
-                  5.73
-                ],
-                [
-                  "W",
-                  6.18,
-                  9.82
-                ],
-                [
-                  "W",
-                  10.27,
-                  13.9
-                ]
+                ["W", 0.5, 4.13],
+                ["D", 4.58, 5.73],
+                ["W", 6.18, 9.82],
+                ["W", 10.27, 13.9]
               ],
               "wood": "#2f3236",
-              "goods": "clothes"
+              "goods": "books"
             },
-            "crown": [
-              7.2,
-              4.6,
-              3
-            ]
+            "crown": [7.2, 4.6, 3],
+            "signs": [["LARS BJØRNBAK · GULLSMED", 4, 10.4, 3.0, 0.38, "#2f3236", "#ecd9a6"]]
           }
         },
         "plinth": 0.12
       },
       "walls": {
         "l-1": [
-          [
-            "T",
-            0.125,
-            1
-          ],
-          [
-            "T",
-            0.375,
-            1
-          ],
-          [
-            "T",
-            0.625,
-            1
-          ],
-          [
-            "T",
-            0.875,
-            1
-          ],
-          [
-            "T",
-            0.125,
-            4
-          ],
-          [
-            "T",
-            0.375,
-            4
-          ],
-          [
-            "T",
-            0.625,
-            4
-          ],
-          [
-            "T",
-            0.875,
-            4
-          ]
+          ["T", 0.125, 1],
+          ["T", 0.375, 1],
+          ["T", 0.625, 1],
+          ["T", 0.875, 1],
+          ["T", 0.125, 4],
+          ["T", 0.375, 4],
+          ["T", 0.625, 4],
+          ["T", 0.875, 4]
         ],
         "g-1": [],
         "g1": [
-          [
-            "T",
-            0.167,
-            1
-          ],
-          [
-            "T",
-            0.5,
-            1
-          ],
-          [
-            "T",
-            0.833,
-            1
-          ],
-          [
-            "T",
-            0.167,
-            4
-          ],
-          [
-            "T",
-            0.5,
-            4
-          ],
-          [
-            "T",
-            0.833,
-            4
-          ]
+          ["T", 0.167, 1],
+          ["T", 0.5, 1],
+          ["T", 0.833, 1],
+          ["T", 0.167, 4],
+          ["T", 0.5, 4],
+          ["T", 0.833, 4]
         ]
       }
     },
     {
-      "box": [
-        1750.6,
-        3830.4,
-        -0.227,
-        18.4,
-        10.4,
-        6.6,
-        10.4
-      ],
-      "shape": "gable",
+      "box": [1750.6, 3830.4, -0.227, 18.4, 10.4, 6.6, 10.4],
+      "shape": "hip",
       "wall": "#dedbd0",
-      "roof": "#3f3d3c",
+      "roof": "#6f5044",
       "street": "l-1",
       "parts": {
         "boarded": true,
         "fronts": {
           "l-1": {
-            "bands": [
-              3.4
-            ],
+            "bands": [3.4],
             "floors": [
-              [
-                4,
-                1.65,
-                1.1,
-                7,
-                "hood"
-              ],
-              [
-                1,
-                1.6,
-                1.1,
-                [
-                  8,
-                  10.6,
-                  13.2,
-                  15.8
-                ],
-                "plain"
-              ]
+              [4, 1.65, 1.1, 7, "hood"],
+              [1, 1.6, 1.1, [8, 10.6, 13.2, 15.8], "plain"]
             ],
             "shop": {
               "high": 2.95,
               "openings": [
-                [
-                  "W",
-                  0.8,
-                  4
-                ],
-                [
-                  "D",
-                  4.8,
-                  6
-                ]
+                ["W", 0.8, 4],
+                ["D", 4.8, 6]
               ],
               "wood": "#2f3236",
-              "goods": "books"
-            }
+              "goods": "electrical"
+            },
+            "signs": [["ELEKTRISK FORRETNING", 0.8, 6, 3.0, 0.38, "#e8e1cd", "#8c2a2a"]]
           }
         },
         "plinth": 0.12
       },
       "walls": {
         "l1": [
-          [
-            "T",
-            0.1,
-            1
-          ],
-          [
-            "T",
-            0.3,
-            1
-          ],
-          [
-            "T",
-            0.5,
-            1
-          ],
-          [
-            "T",
-            0.7,
-            1
-          ],
-          [
-            "T",
-            0.9,
-            1
-          ],
-          [
-            "T",
-            0.1,
-            4
-          ],
-          [
-            "T",
-            0.3,
-            4
-          ],
-          [
-            "T",
-            0.5,
-            4
-          ],
-          [
-            "T",
-            0.7,
-            4
-          ],
-          [
-            "T",
-            0.9,
-            4
-          ]
+          ["T", 0.1, 1],
+          ["T", 0.3, 1],
+          ["T", 0.5, 1],
+          ["T", 0.7, 1],
+          ["T", 0.9, 1],
+          ["T", 0.1, 4],
+          ["T", 0.3, 4],
+          ["T", 0.5, 4],
+          ["T", 0.7, 4],
+          ["T", 0.9, 4]
         ],
         "g1": [
-          [
-            "T",
-            0.167,
-            1
-          ],
-          [
-            "T",
-            0.5,
-            1
-          ],
-          [
-            "T",
-            0.833,
-            1
-          ],
-          [
-            "T",
-            0.167,
-            4
-          ],
-          [
-            "T",
-            0.5,
-            4
-          ],
-          [
-            "T",
-            0.833,
-            4
-          ]
+          ["T", 0.167, 1],
+          ["T", 0.5, 1],
+          ["T", 0.833, 1],
+          ["T", 0.167, 4],
+          ["T", 0.5, 4],
+          ["T", 0.833, 4]
         ],
         "g-1": [
-          [
-            "T",
-            0.167,
-            1
-          ],
-          [
-            "T",
-            0.5,
-            1
-          ],
-          [
-            "T",
-            0.833,
-            1
-          ],
-          [
-            "T",
-            0.167,
-            4
-          ],
-          [
-            "T",
-            0.5,
-            4
-          ],
-          [
-            "T",
-            0.833,
-            4
-          ],
-          [
-            "T",
-            0.167,
-            7.4
-          ],
-          [
-            "T",
-            0.5,
-            7.4
-          ],
-          [
-            "T",
-            0.833,
-            7.4
-          ]
+          ["T", 0.167, 1],
+          ["T", 0.5, 1],
+          ["T", 0.833, 1],
+          ["T", 0.167, 4],
+          ["T", 0.5, 4],
+          ["T", 0.833, 4],
+          ["T", 0.167, 7.4],
+          ["T", 0.5, 7.4],
+          ["T", 0.833, 7.4]
         ]
       }
     }
