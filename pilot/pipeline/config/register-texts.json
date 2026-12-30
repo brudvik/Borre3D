@@ -540,9 +540,12 @@
       "title": "Borre prestegård, låven",
       "facts": [
         "Den store røde låven med kjørebro, teglmur nederst og grønne dører. Gårdssiden og gavlen mot hagen er tegnet etter fargebildet fra 19. juli 1960.",
-        "Siden mot jordet er tegnet etter et bilde fra mars 1954. Dører og vinduer i muren på den siden er delvis antatt."
+        "Siden mot jordet er tegnet etter et bilde fra mars 1954. Dører og vinduer i muren på den siden er delvis antatt.",
+        "Man kan gå inn. Kjørebrua fører opp til høyloftet, og nede er fjøset med båser og hestebokser. Bakken heller fra tunet ned mot dørene, slik bildene fra 1959 og 1960 viser.",
+        "Ingen bilder viser låven innvendig. Båsene, tømmeret, høyet og redskapen er tegnet slik det var vanlig i store låver."
       ],
-      "sources": ["Widerøe 128831 (1959)", "Widerøe 2608 (1960)", "Widerøe 66106 (1954)"]
+      "sources": ["Widerøe 128831 (1959)", "Widerøe 2608 (1960)", "Widerøe 66106 (1954)"],
+      "missing": ["Bilder av låven innvendig", "Hvor mange dyr det var plass til"]
     },
     "kiosk": {
       "title": "Kiosken i Raveien",

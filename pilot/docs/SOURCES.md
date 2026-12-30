@@ -55,6 +55,8 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
   its opening and the path to the door. That it was a picket fence is local knowledge. The narrow part and the
   roof terrace at the north end follow 128831 and a photo from 2011 on Wikimedia Commons (Knut Riksen jr.), only looked at.
   A bank against the noise of the new main road was taken out of the laser heights.
+- The barn of the vicarage is open. The way in, the ramp and the slope of the yard down to the doors are from 2608 and 128831.
+  Everything inside is assumed, after how large barns were usually arranged.
 - The houses at Hallingstad, Steinbrygga, Gannestad and up towards Glenne have a file each in `data/borre`, with the
   photos that were used. Besides those above they are Widerøe 7617 (1936), 22258, 22265 and 22277 (May 1950), 32471 to
   32479 (June 1951), 103125 and 103135 (3 September 1956), 128833 and 128834 (24 June 1959), and 115412 and 115413

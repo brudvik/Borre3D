@@ -4,12 +4,16 @@
  * The long side with positive Z is towards the yard, and the gable with positive X is towards the garden.
  */
 import { createBuilder } from '../core/builder.js';
-import { foundationStone, gables, specialBox, wallBox } from '../core/building-parts.js';
+import { foundationStone, gables, specialBox } from '../core/building-parts.js';
 import { paint } from '../core/materials.js';
+import { obstacles } from '../core/meshes.js';
+import { addFloor } from '../core/storeys.js';
+import { openCowhouse } from '../indoors/vicarage-cowhouse.js';
+import { openHayloft } from '../indoors/vicarage-hayloft.js';
 import { STONE } from '../shading/masonry.js';
 
 /** Height of the brick ground floor, in metres. */
-const BRICK_TOP = 2.75;
+const BRICK_TOP = 3;
 
 /** Raised parts of the roof towards the yard: from, to, height of the eaves, and how far out they start. */
 const RAISED_ROOFS = [
@@ -18,8 +22,8 @@ const RAISED_ROOFS = [
   [6.2, 10.1, 8.75, 1.5],
 ];
 
-/** The ramp up to the hay loft: middle, half width, height at the wall and length. */
-const RAMP = { X: -15.8, half: 2, top: 3.4, length: 15 };
+/** The ramp up to the hay loft: middle, half width, height at the wall, length, and height at its foot. */
+const RAMP = { X: -15.8, half: 2, top: 3.4, length: 16, foot: 1.3 };
 
 /**
  * Builds the barn.
@@ -36,9 +40,11 @@ export function buildVicarageBarn() {
     X = length / 2,
     Z = width / 2,
     barn = { build, X, Z, eaves, ridge, red, brick, roofMat, white, green, dark };
-  build.box(length + 0.1, 1.9, width + 0.1, foundationStone, 0, -1.85, 0);
-  wallBox(build, brick, -X, X, -Z, Z, BRICK_TOP);
-  wallBox(build, red, -X - 0.06, X + 0.06, -Z - 0.06, Z + 0.06, eaves, BRICK_TOP - 0.1);
+  build.box(length + 0.1, 1.8, width + 0.1, foundationStone, 0, -1.84, 0);
+  openCowhouse([x, y, base, angle], [X, Z], { wall: brick, frame: white }, BRICK_TOP);
+  const [floor, skin] = [RAMP.top, 0.06];
+  const loft = { ramp: RAMP, bottom: BRICK_TOP - floor, eaves: eaves - floor, ridge: ridge - floor };
+  openHayloft([x, y, base + floor, angle], [X + skin, Z + skin], { wall: red, frame: white }, loft);
   gables(build, red, -X - 0.06, X + 0.06, Z + 0.06, eaves, ridge);
   build.gableRoof(roofMat, -X, X, 0, Z, eaves, ridge, 0.6, 0.6);
   for (const e of [-1, 1]) {
@@ -47,10 +53,10 @@ export function buildVicarageBarn() {
   }
   addGableOpenings(barn);
   addYardSide(barn);
-  addFieldSide(barn);
+  for (const a of [-16, -9.6, -3.2, 3.2, 9.6, 16]) addHatch(barn, 'l', a, eaves - 1.05, -Z);
   for (const part of RAISED_ROOFS) raiseRoof(barn, part);
   addRamp(barn);
-  build.obstruct(0, 0, X + 0.35, Z + 0.35);
+  stepOnRamp([x, y, base, angle], Z);
   build.finish();
 }
 
@@ -70,14 +76,12 @@ function addHatch({ build, white }, side, a, y0, pos) {
 }
 
 /**
- * The two gables: windows in the brick wall, hatches, and a row of panes high up.
+ * The two gables: hatches, and a row of panes high up. What is in the brick wall is in vicarage-cowhouse.js.
  *
  * @param {Object} barn - builder, measurements and materials
  */
 function addGableOpenings(barn) {
-  const { build, X, eaves, green } = barn;
-  for (const Z of [6.1, 2.4, -1.5, -4.7]) build.window('g', Z, 0.95, 2, 1.3, X, { columns: 3 });
-  build.box(0.1, 2.1, 1.05, green, X + 0.03, -0.1, -6.7);
+  const { build, X, eaves } = barn;
   for (const e of [-1, 1]) {
     for (const Z of [5.4, 0.1, -5.4]) addHatch(barn, 'g', Z, eaves - 1, e * X);
     build.window('g', 0, eaves + 1, eaves + 1.95, 4, e * (X + 0.06), { columns: 5 });
@@ -85,18 +89,13 @@ function addGableOpenings(barn) {
 }
 
 /**
- * The side towards the yard: hatches under the eaves, green doors, windows, and a small porch of brick.
+ * The side towards the yard: hatches under the eaves, and a small porch of brick.
  *
  * @param {Object} barn - builder, measurements and materials
  */
 function addYardSide(barn) {
-  const { build, Z, eaves, brick, roofMat, white, green, dark } = barn;
+  const { build, Z, eaves, brick, roofMat, white, green } = barn;
   for (const a of [-10, -4, 2.6, 9.2, 15.6]) addHatch(barn, 'l', a, eaves - 1.15, Z);
-  build.box(1.9, 2.4, 0.1, dark, -10.6, -0.1, Z + 0.02);
-  build.window('l', -7.4, 1, 1.95, 1.5, Z, { columns: 2 });
-  build.box(2.6, 2.4, 0.12, green, -4.3, -0.1, Z + 0.03);
-  build.box(0.06, 2.4, 0.05, dark, -4.3, -0.1, Z + 0.1);
-  for (const a of [8.6, 12.2, 16]) build.window('l', a, 0.95, 2, 1.2, Z, { columns: 2 });
   // the porch
   const [from, to, out] = [0.4, 4.8, 3.3],
     middle = (from + to) / 2,
@@ -128,18 +127,6 @@ function addYardSide(barn) {
   build.box(1, 2, 0.1, green, middle - 0.9, -0.1, front + 0.02);
   build.window('g', Z + 1.6, 1, 1.9, 0.9, to, { columns: 2 });
   build.obstruct(middle, Z + out / 2, (to - from) / 2 + 0.3, out / 2 + 0.3);
-}
-
-/**
- * The side towards the field: small hatches under the eaves, and doors and windows in the brick wall.
- *
- * @param {Object} barn - builder, measurements and materials
- */
-function addFieldSide(barn) {
-  const { build, Z, eaves, dark } = barn;
-  for (const a of [-16, -9.6, -3.2, 3.2, 9.6, 16]) addHatch(barn, 'l', a, eaves - 1.05, -Z);
-  for (const a of [-15, -9.5, -4, 8]) build.window('l', a, 1, 1.85, 1.5, -Z, { columns: 3 });
-  for (const a of [-12.3, 2, 13.5]) build.box(1.6, 2.3, 0.1, dark, a, -0.1, -Z - 0.03);
 }
 
 /**
@@ -190,39 +177,60 @@ function raiseRoof({ build, Z, eaves, ridge, red, roofMat, white }, [from, to, t
 }
 
 /**
- * The ramp to the hay loft, with walls of stone, and the open doors above it.
+ * The ramp to the hay loft, with walls of stone, rails and the white doors that stand open.
  *
  * @param {Object} barn - builder, measurements and materials
  */
 function addRamp({ build, Z, white, green, dark }) {
-  const { X, half, top, length } = RAMP,
+  const { X, half, top, length, foot } = RAMP,
     deck = paint('#857c6c', { kind: 1, side: 2 }),
     stone = paint('#908b81', { kind: STONE.rubble, side: 2 }),
-    far = Z + length;
-  build.box(3.6, 4.1, 0.08, dark, X, top, Z + 0.05);
+    far = Z + length,
+    slope = Math.atan2(top - foot, length),
+    heightAt = (o) => top - (o / length) * (top - foot);
   for (const e of [-1, 1]) {
-    build.box(0.08, 3.9, 1.8, white, X + e * 1.9, top + 0.05, Z + 0.95);
+    build.box(0.08, 2.85, 1.8, white, X + e * 1.86, top + 0.03, Z + 0.97);
+    for (const y of [0.4, 1.4, 2.4]) build.box(0.03, 0.1, 1.7, dark, X + e * 1.81, top + y, Z + 0.97);
     build.face(
       stone,
       [X + e * half, -1.4, Z],
-      [X + e * half, -1.4, far],
-      [X + e * half, -0.2, far],
+      [X + e * half, -1.4, far + 2],
+      [X + e * half, foot, far],
       [X + e * half, top, Z],
     );
-    for (let i = 0; i < 6; i++) {
-      const o = 1.6 + i * 2;
-      build.box(0.1, 1, 0.1, deck, X + e * (half - 0.1), top - (o / length) * (top + 0.2), Z + o);
-    }
-    build.face(
-      deck,
-      [X + e * (half - 0.1), top + 0.55, Z + 1.6],
-      [X + e * (half - 0.1), top + 0.75, Z + 1.6],
-      [X + e * (half - 0.1), top + 0.75 - (10 / length) * (top + 0.2), Z + 11.6],
-      [X + e * (half - 0.1), top + 0.55 - (10 / length) * (top + 0.2), Z + 11.6],
-    );
+    const rail = X + e * (half - 0.1);
+    for (let o = 2.1; o < length - 1; o += 1.9) build.box(0.1, 1, 0.1, deck, rail, heightAt(o), Z + o);
+    const long = (length - 3) / Math.cos(slope);
+    for (const y of [0.5, 0.92])
+      build.box(0.05, 0.13, long, deck, rail, heightAt(length / 2 + 0.4) + y, Z + length / 2 + 0.4, slope);
   }
-  build.face(deck, [X - half, top, Z], [X + half, top, Z], [X + half, -0.2, far], [X - half, -0.2, far]);
-  // a door into the room under the ramp
-  build.box(0.1, 1.9, 1.5, green, X + half + 0.03, -0.1, Z + 1.7);
-  build.obstruct(X, Z + 4.5, half + 0.2, 4.6);
+  build.face(deck, [X - half, top, Z], [X + half, top, Z], [X + half, foot, far], [X - half, foot, far]);
+  // the doors into the room under the ramp, and its window
+  for (const o of [1.5, 5.6]) {
+    build.box(0.08, 1.9, 1.3, green, X + half + 0.03, -0.05, Z + o);
+    build.box(0.05, 0.1, 1.5, white, X + half + 0.05, 1.86, Z + o);
+  }
+  build.window('g', Z + 3.6, 0.8, 1.5, 0.9, X + half, { columns: 2 });
+}
+
+/**
+ * Lets the visitor walk up the ramp, and keeps everyone from walking through its walls.
+ *
+ * @param {number[]} place - of the barn: metres east and north, height, and direction
+ * @param {number} Z - half width of the barn
+ */
+function stepOnRamp([x, y, base, angle], Z) {
+  const { X, half, top, length, foot } = RAMP;
+  const [cos, sin] = [Math.cos(angle), Math.sin(angle)];
+  const toGround = (a, b) => [x + cos * a + sin * b, y + sin * a - cos * b];
+  const middle = Z + length / 2;
+  addFloor({
+    at: toGround(X, middle),
+    angle,
+    half: [half, length / 2],
+    heights: [base + top, base + foot],
+    along: 'z',
+  });
+  for (const e of [-1, 1])
+    obstacles.push([...toGround(X + e * half, Z + length / 2 - 1.2), angle, 0.3, length / 2 - 1.2]);
 }
