@@ -119,7 +119,11 @@ function offerReload(message) {
  * Explains what happened if the browser takes the graphics memory back, which phones do when they need it.
  */
 function watchGraphicsMemory() {
-  view.addEventListener('webglcontextlost', () => offerReload('Mobilen trengte minnet til noe annet.'));
+  view.addEventListener('webglcontextlost', () => {
+    // the shapes were only on the graphics card, so nothing can be drawn again before the page is loaded
+    state.ready = false;
+    offerReload('Mobilen trengte minnet til noe annet.');
+  });
 }
 
 /**
