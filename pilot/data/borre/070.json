@@ -1,0 +1,88 @@
+{
+  "id": "BORRE-070",
+  "title": "Bolighus",
+  "facts": [
+    "Hvitt hus i halvannen etasje med rødt tegltak og pipe midt på mønet. Gavlen mot krysset har ett stort vindu mellom to små oppe",
+    "Hagen hadde hvitt gjerde mot veien og mot naboen i vest"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes flyfoto nr. 141623 fra 27. august 1963 (Nasjonalbiblioteket)",
+    "Widerøes fargebilder nr. 2594 og 2595 fra 19. juli 1960",
+    "Widerøes fargefoto nr. 136524 fra 14. juli 1964 (Nasjonalbiblioteket)"
+  ],
+  "missing": [
+    "Hvem som bodde her rundt 1960",
+    "Når huset ble bygd",
+    "Bilder fra bakken",
+    "Sidene mot nord og vest"
+  ],
+  "basis": "photo",
+  "address": "Sandeveien 2A",
+  "property": "13/9",
+  "buildings": [
+    {
+      "box": [-80.3, -8.2, -0.41, 9.4, 8.0, 3.7, 7.0],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "red",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.55,
+        "chimneys": [[-0.5, 0, "brick"]]
+      },
+      "walls": {
+        "g1": [
+          ["T", 0.5, 3.7, 1.1, 1.3],
+          ["k", 0.2, 4.0, 0.5, 0.7],
+          ["k", 0.82, 4.0, 0.5, 0.7],
+          ["T", 0.28, 1, 0.95, 1.5],
+          ["T", 0.73, 1, 0.95, 1.5]
+        ],
+        "l1": [
+          ["T", 0.42, 1.2, 0.9, 1.1],
+          ["T", 0.14, 1.2, 0.9, 1.1]
+        ],
+        "l-1": [
+          ["T", 0.18, 1, 1, 1.4],
+          ["D", 0.5, 0.3],
+          ["T", 0.82, 1, 1, 1.4]
+        ],
+        "g-1": [
+          ["T", 0.5, 3.7, 1, 1.2],
+          ["T", 0.3, 1, 1, 1.4],
+          ["T", 0.7, 1, 1, 1.4]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [-85.4, 2.6],
+          [-97.9, -20.2]
+        ],
+        "boards",
+        1
+      ],
+      [
+        [
+          [-97.9, -20.2],
+          [-85.2, -27]
+        ],
+        "boards",
+        1
+      ],
+      [
+        [
+          [-82.4, 2.6],
+          [-62.4, -5.3],
+          [-64.2, -9.6]
+        ],
+        "boards",
+        1
+      ]
+    ]
+  }
+}
