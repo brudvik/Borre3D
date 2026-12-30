@@ -1,0 +1,43 @@
+{
+  "id": "BASTOY-001",
+  "title": "Administrasjonsbygningen",
+  "facts": [
+    "Hovedbygningen på Bastøy skolehjem fra 1900: hvit puss med mønster i brun tegl, skifertak og et rundt trappetårn",
+    "Spisesalen og kjøkkenet lå i første etasje. Gå gjerne inn sørdøra",
+    "Arkitekten het Christian Fürst. Han tegnet også kirken og skolen rett nord for huset",
+    "Staten kjøpte øya i 1898, og skolehjemmet åpnet i 1900 med femten bygninger",
+    "Fra 1953 til 1970 het det Foldin offentlige skole"
+  ],
+  "sources": [
+    "Statsbyggs verneplan for Bastøy fengsel (kompleks 2574, regjeringen.no)",
+    "Fargefoto fra Widerøe, 9. august 1965 (157700, Nasjonalbiblioteket, falt i det fri)",
+    "Fargefoto fra Widerøe, 1970 (204252, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 16. juni 1951 (032159 og 032160, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 1947 (BK-4027, Nasjonalbiblioteket, falt i det fri)",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)",
+    "Høyder fra laserskanning (© Kartverket)"
+  ],
+  "missing": [
+    "Hvor i første etasje spisesalen lå. Rommet følger et nyere foto i verneplanen, men møblene er antatt",
+    "Romfordelingen ellers, og kjøkkenet",
+    "Vinduene i første etasje mot øst, bak trærne"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [3781.45, -522, 1.5708, 16, 13.7, 9.6, 16.9],
+      "shape": "hip",
+      "wall": "#e9e6db",
+      "roof": "#8f918e",
+      "drawn": true
+    },
+    {
+      "box": [3781, -507.85, 0, 18, 12.3, 9.6, 16.9],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#8f918e",
+      "drawn": true
+    }
+  ]
+}

@@ -38,3 +38,7 @@ of their own in `pilot/data/bastoy`, and the ground comes from the step `bastoy`
   photos looks like Solvang. That is how the model tells them apart.
 - **A house that is left out**: north of the road from the quay, at (3577, −42), the photo shows cleared ground. In August
   1965 a new house stood there.
+- **The administration building** (BASTOY-001) is drawn by hand. The roofs are measured in the laser scan, and the bands,
+  windows and doors in the photos of 1947, 1951, 1965 and 1970 and in those of the protection plan, which are not in the
+  project. The dining hall follows a photo in the plan: the grey squares on the floor, the square columns and the
+  colours. Where it was on the ground floor, the tables and the hatch are assumed.
