@@ -1,0 +1,90 @@
+{
+  "id": "HORTEN-314",
+  "title": "Borreveien 25, gul villa på hjørnet av Blix gate",
+  "facts": [
+    "Lysegul villa i to etasjer med rosa tegltak og flat hage rundt hjørnet av Blix gate",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/74d6ea93acbf830651b51fac01c2f503)",
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/85cacb2bb50cbb7efb97c3d859f7c16c)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hvem som bodde i huset", "Når huset ble bygd", "Sidene som ikke synes på bildene, er antatt"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [635, 2161.4, 0.63, 12, 10.4, 5.6, 8.8],
+      "shape": "gable",
+      "wall": "#dccf9c",
+      "roof": "#b0705c",
+      "street": "l1",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[1.6, -0.6, "brick"]],
+        "dormers": [
+          {
+            "at": -2.6,
+            "width": 4.4,
+            "sill": 5.7,
+            "eave": 7,
+            "ridge": 8.6,
+            "shape": "gable",
+            "features": [["T", 0.5, 6.15, 1.35, 1.1]]
+          }
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [1.0, 1.1, 1.4, [1.9, 10.1]],
+              [3.85, 1.4, 1.05, [1.9, 6.0, 10.1]]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.6,
+              "wood": "#6b4a38",
+              "openings": [["D", 5.5, 6.5]]
+            }
+          },
+          "l1": {
+            "floors": [
+              [1.0, 1.1, 1.4, [1.9, 6.0, 10.1]],
+              [3.85, 1.4, 1.05, [1.9, 6.0, 10.1]]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [1.0, 1.1, 1.4, [2.4, 5.2, 8.0]],
+              [3.85, 1.4, 1.05, [2.4, 5.2, 8.0]],
+              [6.65, 1.2, 1.05, [5.2]]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [1.0, 1.1, 1.4, [2.4, 5.2, 8.0]],
+              [3.85, 1.4, 1.05, [2.4, 5.2, 8.0]],
+              [6.65, 1.2, 1.05, [5.2]]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [643, 2154],
+          [634.6, 2146],
+          [629.6, 2145.6],
+          [622, 2154]
+        ],
+        1,
+        1.1
+      ]
+    ]
+  }
+}
