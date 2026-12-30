@@ -1,0 +1,38 @@
+{
+  "id": "HORTEN-063",
+  "title": "Fontenen på Torget",
+  "facts": [
+    "Billedhuggeren Carl E. Paulsen laget fontenen. Den ble avduket 5. desember 1954, og var en gave fra Horten Gjensidige Brannassuranseforening",
+    "På toppen leker en bjørneunge med en ball, og på hver side av søylen sitter et barn",
+    "Figurene er av bronse, og kummen er av granitt",
+    "Tegnet etter postkort fra 1960-årene. Plass og størrelse er målt i flyfotoet fra 18. mai 1964"
+  ],
+  "sources": [
+    "Hortenleksikon: «Fontenen på Torvet» (https://hortenleksikon.min-sky.org/artikkel/fontenen-paa-torvet)",
+    "Postkort av fontenen, Husmo for Mittet & Co. (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ace143280cbe9c4d9cc7fb50688bf2e4)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Figurene er forenklet",
+    "Om vannet var satt på i midten av mai"
+  ],
+  "basis": "drawn",
+  "from": "1954-12-05",
+  "buildings": [
+    {
+      "box": [
+        1718.2,
+        3733.5,
+        -0.716,
+        6.2,
+        6.2,
+        3.6,
+        3.7
+      ],
+      "shape": "flat",
+      "wall": "#a8a297",
+      "roof": "#5f7f7c",
+      "drawn": true
+    }
+  ]
+}

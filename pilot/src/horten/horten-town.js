@@ -4,6 +4,7 @@
 import { sharedTile } from '../houses/house-types.js';
 import { standCars } from '../outdoors/cars.js';
 import { buildCinema } from './cinema.js';
+import { buildFountain } from './fountain.js';
 import { buildMethodistChurch } from './methodist-church.js';
 import { buildSavingsBank } from './savings-bank.js';
 import { buildSquareThings } from './square-things.js';
@@ -36,6 +37,7 @@ export function buildHortenTown() {
   buildSavingsBank();
   buildCinema();
   buildSquareThings();
+  buildFountain();
   buildUndergroundToilets();
   standCars(TORGET_CARS, sharedTile(1700, 3740));
 }
