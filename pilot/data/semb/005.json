@@ -1,0 +1,61 @@
+{
+  "id": "SEMB-005",
+  "title": "Semb hovedgård, Hovet",
+  "facts": [
+    "Det hvite huset på jordet sør for hovedgården heter Hovet i dag, og er fra rundt 1920",
+    "På flyfotoet fra 1964 har det to piper, så det kan ha vært plass til to familier"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. mai 1950, 16. juni 1951 og 17. september 1956 (Nasjonalbiblioteket, falt i det fri): hvitt hus på jordet",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): taket og de to pipene",
+    "Laserskanning (© Kartverket): høyden på taket",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)",
+    "Salgsprospekt fra 2021: navnet og alderen"
+  ],
+  "missing": ["Vinduer og dører er antatt", "Hvem som bodde der", "Fargene. Bildene er i svart-hvitt"],
+  "basis": "photo",
+  "colours": "Hvitt hus med rødt tegltak. Taket er antatt rødt",
+  "buildings": [
+    {
+      "box": [-384.8, 1647.6, 1.405, 16.4, 8.2, 3.7, 6.6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#7a4a3c",
+      "parts": {
+        "chimneys": [
+          [4, 0, "brick"],
+          [-3, 0, "brick"]
+        ],
+        "plinth": 0.6
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.1, 1, 1.1, 1.35],
+          ["T", 0.28, 1, 1.1, 1.35],
+          ["D", 0.47, 0.4],
+          ["T", 0.66, 1, 1.1, 1.35],
+          ["T", 0.88, 1, 1.1, 1.35]
+        ],
+        "g1": [
+          ["T", 0.27, 1, 1.1, 1.35],
+          ["T", 0.73, 1, 1.1, 1.35],
+          ["T", 0.5, 4, 1.1, 1.25]
+        ],
+        "g-1": [
+          ["T", 0.27, 1, 1.1, 1.35],
+          ["T", 0.73, 1, 1.1, 1.35],
+          ["T", 0.5, 4, 1.1, 1.25]
+        ],
+        "l-1": [
+          ["T", 0.12, 1, 1.1, 1.35],
+          ["T", 0.34, 1, 1.1, 1.35],
+          ["T", 0.62, 1, 1.1, 1.35],
+          ["T", 0.86, 1, 1.1, 1.35]
+        ]
+      },
+      "base": 24.2,
+      "isOld": true
+    }
+  ],
+  "replaces": [[-383.7, 1647.6]]
+}
