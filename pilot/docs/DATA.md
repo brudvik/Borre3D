@@ -198,6 +198,13 @@ with a metre between the points, and lies on the four others. The step also move
 here, and lowers `wideTerrain` under the tiles. Run it again after a change in a house file in `data/semb` that adds,
 moves or removes a building.
 
+## old-oaks.json
+
+The old oaks, from the step `old-oaks` and `pipeline/config/old-oaks.json`: `[x, y, height, crown, stem, number, form]`,
+all in metres, the thickest first. `crown` is the width of the crown and `stem` the thickness of the stem in 1964,
+`number` the one in Naturbase, and `form` is `candelabra` or missing. An oak takes the place of the other trees that would
+stand under it.
+
 ## east.json
 
 The other side of the fjord, from the step `moss` and `pipeline/config/moss.json`: the grids `shore` (60 m), `town` (20 m)

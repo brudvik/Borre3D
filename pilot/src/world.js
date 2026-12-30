@@ -47,6 +47,7 @@ import { sharedUniforms } from './shading/uniforms.js';
 import { buildHedges, createHedgeMaterial } from './vegetation/hedges.js';
 import { plantShrubs } from './vegetation/shrubs.js';
 import { plantVerges } from './vegetation/verge-plants.js';
+import { plantOldOaks } from './vegetation/old-oaks.js';
 import { plantDistantForest, plantMeasuredTrees } from './vegetation/trees.js';
 
 /**
@@ -99,6 +100,7 @@ export async function buildWorld() {
   sharedDummy.scale.set(1, 1, 1);
   const simpleTrees = {};
   plantDistantForest(simpleTrees);
+  plantOldOaks(treeModels, simpleTrees);
 
   growGrass();
 

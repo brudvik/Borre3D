@@ -209,8 +209,23 @@ SCENE.farHouses = SCENE.farHouses.filter(
 const mayGrow = ([, x, y]) =>
   !isBuilt(x, y, 1.5) && !isCleared(x, y) && !GONE_TREES.some(([a, b]) => Math.hypot(x - a, y - b) < 0.5);
 
+/** The old oaks that have a place in the open. Where a house stood in the way, the oak is left out. */
+SCENE.oldOaks = DATA['old-oaks'].oaks.filter(([x, y]) => !isBuilt(x, y, 0.8));
+
+/**
+ * Does a tree or a bush stand so close to an old oak that it is the oak itself, or hidden in its crown?
+ *
+ * @param {Array} plant - kind, metres east and north, and height
+ */
+const isInOak = ([, x, y]) =>
+  SCENE.oldOaks.some(([a, b, , crown]) => {
+    const reach = crown * 0.3;
+    return Math.abs(x - a) < reach && Math.abs(y - b) < reach && Math.hypot(x - a, y - b) < reach;
+  });
+
 SCENE.westTrees.push(...LANDS.flatMap(({ trees }) => trees));
-for (const list of ['westTrees', 'parkTrees', 'trees', 'bushes']) SCENE[list] = SCENE[list].filter(mayGrow);
+for (const list of ['westTrees', 'parkTrees', 'trees', 'bushes'])
+  SCENE[list] = SCENE[list].filter((plant) => mayGrow(plant) && !isInOak(plant));
 // the overgrown slopes of Åsgårdstrand come in a file of their own, and grow where trees of our time are left out
 for (const [list, plants] of [
   [SCENE.westTrees, DATA.scrub.trees],
