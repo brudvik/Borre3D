@@ -174,7 +174,9 @@ The ground of the park Lystlunden, the churchyard and the canal in Horten, from 
 `pipeline/config/lystlunden.json`. It has the same parts as `skoppum-land.json`, and `stadium`: the middle of the field,
 its direction, the measures of the track and the banks in metres, and the lines `rail` and `edge` around the track. The
 tiles lie on top of the northern part of the tile `horten1`. In the settings, `park` outlines what is new inside that
-tile, `groves` and `treeRows` are where trees are planted, and `changedSince` and `seaIn1964` are as for Bastøy.
+tile, `groves` and `treeRows` are where trees are planted, and `changedSince` and `seaIn1964` are as for Bastøy. `graves`
+are the places of the gravestones, which `pipeline/gravestones.py` finds in the photo; `graveless` outlines where it does
+not look.
 
 ## east.json
 
