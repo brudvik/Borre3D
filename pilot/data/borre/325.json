@@ -1,0 +1,62 @@
+{
+  "id": "BORRE-325",
+  "title": "Brakker på byggeplassen",
+  "from": "1964-05-18",
+  "facts": [
+    "Lave bygg med lyst tak ved innkjøringen til byggeplassen på flyfotoet fra 18. mai 1964, med biler og materialer rundt",
+    "At det var brakker for dem som bygde, er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964, 0,17 m per bildepunkt (norgeibilder.no)",
+    "Dagens bygningsomriss og adresse (OpenStreetMap og Kartverket)"
+  ],
+  "missing": ["Hvem som bygde", "Bilder fra bakken"],
+  "basis": "photo",
+  "property": "11/2",
+  "buildings": [
+    {
+      "box": [-1192.6, -442, 1.6, 6.4, 2.6, 2.3, 2.8],
+      "shape": "gable",
+      "wall": "#7a5a40",
+      "roof": "#b4b1a7",
+      "isOutbuilding": true
+    },
+    {
+      "box": [-1192.2, -450.4, 1.6, 6, 2.4, 2.3, 2.8],
+      "shape": "gable",
+      "wall": "#7a5a40",
+      "roof": "#b4b1a7",
+      "isOutbuilding": true
+    },
+    {
+      "box": [-1180.6, -444.4, 0.2, 2.4, 2, 2.1, 2.6],
+      "shape": "gable",
+      "wall": "#7a5a40",
+      "roof": "#b4b1a7",
+      "isOutbuilding": true
+    },
+    {
+      "box": [-1143.4, -434.4, 0.1, 5, 2.4, 2.3, 2.8],
+      "shape": "gable",
+      "wall": "#b99d70",
+      "roof": "#b4b1a7",
+      "isOutbuilding": true
+    }
+  ],
+  "garden": {
+    "cars": [
+      [-1199.6, -443.4, "van", "#6f7f86", 82],
+      [-1202.6, -443.2, "car", "#2e3a44", 85],
+      [-1195.2, -456.4, "car", "#e6e2d6", 112],
+      [-1193.8, -462, "car", "#d8d2c2", 105],
+      [-1192.6, -434.4, "van", "#e2ddcf", 150]
+    ],
+    "site": {
+      "planks": [
+        [-1188, -451.6, 0.6, 4.4, 3, 0.8],
+        [-1187.6, -456.6, 0.1, 2.8, 1.6, 0.6]
+      ]
+    },
+    "isNew": true
+  }
+}
