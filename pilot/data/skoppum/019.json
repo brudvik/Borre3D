@@ -1,0 +1,44 @@
+{
+  "id": "SKOPPUM-019",
+  "title": "Hvitt hus ved Hortenslinja",
+  "facts": [
+    "Lite, hvitt hus med tegltak, tett ved Hortenslinja",
+    "To like vinduer mot øst, og et lite uthus nord for huset"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Skråfoto fra Widerøe, 20. juni 1951 (32471, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 17. september 1956 (104656, Nasjonalbiblioteket, falt i det fri)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggen mot vest"],
+  "basis": "photo",
+  "colours": "Hvitt med tegltak",
+  "address": "Stasjonsveien 10",
+  "property": "45/210",
+  "buildings": [
+    {
+      "box": [-2609.1, 805.1, 1.868, 9.4, 7.6, 3.3, 6.3],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#6d4a40",
+      "isOld": true,
+      "parts": { "plinth": 0.6, "chimneys": [[0, 0, "brick"]] },
+      "walls": {
+        "l1": [["T", 0.3, 1.1, 1.2, 1.4], ["T", 0.72, 1.1, 1.2, 1.4]],
+        "g-1": [["T", 0.5, 4, 0.8, 1], ["T", 0.27, 1.1, 1, 1.4], ["T", 0.73, 1.1, 1, 1.4]],
+        "g1": [["D", 0.5, 0.5], ["T", 0.5, 4, 0.8, 1]],
+        "l-1": [["T", 0.3, 1], ["T", 0.7, 1]]
+      }
+    },
+    {
+      "box": [-2619.4, 821.8, 0.209, 7, 4, 2.3, 3.4],
+      "shape": "gable",
+      "wall": "#6f3230",
+      "roof": "#aca9a1",
+      "isOutbuilding": true
+    }
+  ],
+  "garden": { "trees": [["fruit", -2600.4, 813, 4], ["fruit", -2601.4, 799, 4], ["fruit", -2615.4, 794, 4]] },
+  "replaces": [[-2619, 821], [-2609.4, 806.6]]
+}
