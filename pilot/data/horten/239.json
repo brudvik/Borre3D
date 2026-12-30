@@ -1,0 +1,320 @@
+{
+  "id": "HORTEN-239",
+  "title": "Storgata 86, bakeriet til Arnold Jensen",
+  "facts": [
+    "Hvitt trehus i to etasjer med brunt og oransje tegltak, gavl og karnapp mot gården, på hjørnet av Harald Hansens gate",
+    "Bakermester Arnold Jensen hadde bakeri og butikk her. I desember 1962 åpnet Frysebokssentralen i samme gård, med inngang fra Harald Hansens gate. Der kunne folk leie fryseboks",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/9ab9c9dd263912505be41c6359bfb58f)",
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/1b9c27210a9e397fd30a20419f457a3d)",
+    "Gjengangeren 5. desember 1962 og 10. april 1964 (nb.no)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Når huset ble bygd",
+    "Forsiden mot Storgata. Bildene viser bare baksiden",
+    "Skiltene er tegnet etter navnet i annonsene. Ingen bilder viser hvordan de så ut"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1318.6,
+        2944.4,
+        1.04,
+        13.4,
+        9.6,
+        5.6,
+        9.4
+      ],
+      "shape": "gable",
+      "wall": "#e2dfd4",
+      "roof": "#6a4e48",
+      "street": "l-1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            -1.6,
+            0.2,
+            "dark"
+          ],
+          [
+            2,
+            0.8,
+            "dark"
+          ]
+        ],
+        "dormers": [
+          {
+            "at": 1,
+            "width": 4.6,
+            "sill": 5.8,
+            "eave": 7.4,
+            "ridge": 9.2,
+            "shape": "gable",
+            "features": [
+              [
+                "T",
+                0.5,
+                6.25,
+                1.35,
+                0.8
+              ]
+            ]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -0.8,
+            "to": 2.6,
+            "out": 2.6,
+            "high": 6,
+            "low": 5.2,
+            "roof": "lean",
+            "features": [
+              [
+                "T",
+                0.5,
+                3.6,
+                1.2,
+                1
+              ]
+            ]
+          }
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                3.8,
+                1.4,
+                1.05,
+                [
+                  2,
+                  5,
+                  8,
+                  11.4
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.8,
+              "goods": "cakes",
+              "wood": "#7a4a2f",
+              "openings": [
+                [
+                  "w",
+                  1.4,
+                  2.6,
+                  1
+                ],
+                [
+                  "D",
+                  4,
+                  5
+                ],
+                [
+                  "w",
+                  6,
+                  7.2,
+                  1
+                ],
+                [
+                  "D",
+                  8,
+                  9
+                ],
+                [
+                  "W",
+                  9.5,
+                  12.8
+                ]
+              ]
+            },
+            "signs": [
+              [
+                "ARNOLD JENSEN  BAKERI",
+                4.6,
+                12.8,
+                2.95,
+                0.45,
+                "#e9e2cb",
+                "#7a3a2f"
+              ]
+            ]
+          },
+          "l1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  1.9,
+                  5.1,
+                  8.3,
+                  11.5
+                ]
+              ],
+              [
+                3.85,
+                1.4,
+                1.05,
+                [
+                  1.9,
+                  5.1,
+                  8.3,
+                  11.5
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [
+                3.8,
+                1.4,
+                1.05,
+                [
+                  2.4,
+                  7.2
+                ]
+              ],
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.4
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.7,
+              "wood": "#5a6a72",
+              "openings": [
+                [
+                  "D",
+                  5.6,
+                  6.7
+                ]
+              ]
+            },
+            "signs": [
+              [
+                "FRYSEBOKSER",
+                4.2,
+                8.2,
+                2.85,
+                0.36,
+                "#3f6f8f",
+                "#f1eee6",
+                "plain"
+              ]
+            ]
+          },
+          "g-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.4,
+                  7.2
+                ]
+              ],
+              [
+                3.85,
+                1.4,
+                1.05,
+                [
+                  2.4,
+                  7.2
+                ]
+              ],
+              [
+                6.65,
+                1.2,
+                1.05,
+                [
+                  4.8
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    },
+    {
+      "box": [
+        1333.2,
+        2943.4,
+        -0.42,
+        9,
+        7.6,
+        2.8,
+        5.4
+      ],
+      "shape": "gable",
+      "wall": "#a39b8b",
+      "roof": "#5c4540",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [],
+        "fronts": {
+          "l1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1,
+                [
+                  2.4
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.4,
+              "wood": "#7a6a58",
+              "openings": [
+                [
+                  "P",
+                  4.4,
+                  7
+                ]
+              ]
+            }
+          },
+          "l-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1,
+                [
+                  2.4,
+                  6
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    }
+  ]
+}
