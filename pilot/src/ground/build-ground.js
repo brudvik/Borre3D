@@ -92,6 +92,7 @@ export function buildGround() {
       area: gridArea(whole ?? grid),
       isVillage,
       hasSetts: whole?.setts,
+      hasRock: grid.isRock,
       hasYards: /^(aasgaardstrand|skoppum|bastoy)\d/.test(name),
       cellars: isVillage ? villageCellars() : [],
       lowerBy,

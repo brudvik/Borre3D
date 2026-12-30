@@ -138,7 +138,7 @@ def _tiles(config, heights, roads):
             grid = Lattice(tile["area"], SKERRY_SPACING, height_at).tile(*tile["area"])
         else:
             grid = _coarse_tile(lattice, *tile["area"]) if tile.get("coarse") else lattice.tile(*tile["area"])
-        tiles.append(dict(grid, picture=tile["name"]))
+        tiles.append(dict(grid, picture=tile["name"], **({"isRock": True} if tile.get("skerry") else {})))
     return tiles
 
 
@@ -160,7 +160,9 @@ def run():
     beach = ~sea & (heights < 1.6) & (blur(image, 1.5) > 150)
     share = blur(beach.astype("f4"), 1.2)[..., None]
     colours = colours * (1 - share) + SAND * share
-    bare_rock = blur(AREA.draw_polygons(config["rocky"]) / 255., 3) * np.clip((blur(image, 1) - 112) / 34, 0, 1)
+    # heather and grass are paler on the skerries than on the island
+    darkest = 112 + 36 * blur(AREA.draw_polygons(config["heather"]) / 255., 3)
+    bare_rock = blur(AREA.draw_polygons(config["rocky"]) / 255., 3) * np.clip((blur(image, 1) - darkest) / 34, 0, 1)
     rock = np.dstack([image * .72 + 30, *(np.full_like(image, value) for value in ROCK_COLOUR)])
     colours = colours * (1 - bare_rock[..., None]) + rock * bare_rock[..., None]
     lines = [Road(name, line, width, GRAVEL) for name, line, width, _ in config["roads"]]

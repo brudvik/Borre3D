@@ -56,17 +56,27 @@ for (const g of [
   levelBarnYard(g);
 }
 
+/** Water in the coarse grids is no higher than this, in centimetres: the laser has measured waves in some places. */
+const HIGHEST_WAVE = 35;
+
 /**
- * Gives the fjord a depth in a coarse grid that has zero for all water. The points along the shore are kept.
+ * Gives the fjord a depth in a coarse grid that has only the surface of the water. The points along the shore are kept.
  *
  * @param {Object} grid - terrain grid
+ * @param {boolean} hasBed - true for a grid that has a depth, where only the false islets are taken away
  */
-function deepenFjord({ nx, ny, H }) {
-  const isWater = Array.from(H, (height) => height == 0);
-  const around = [-nx - 1, -nx, 1 - nx, -1, 0, 1, nx - 1, nx, nx + 1];
-  for (let k = nx; k < nx * (ny - 1); k++) if (around.every((step) => isWater[k + step])) H[k] = FJORD_BED;
+function deepenFjord({ nx, ny, H }, hasBed) {
+  const around = [-nx - 1, -nx, 1 - nx, -1, 1, nx - 1, nx, nx + 1];
+  const isWater = Array.from(H, (height) => height <= HIGHEST_WAVE);
+  const inner = Array.from({ length: nx * (ny - 2) }, (_, k) => k + nx);
+  // one or two high points alone in the water are a boat or a wave
+  const lone = inner.filter((k) => !isWater[k] && around.filter((step) => !isWater[k + step]).length < 2);
+  for (const k of lone) isWater[k] = true;
+  for (const k of hasBed ? lone : inner)
+    if (isWater[k] && around.every((step) => isWater[k + step])) H[k] = FJORD_BED;
 }
-for (const grid of [SCENE.wideTerrain, SCENE.farTerrain]) deepenFjord(grid);
+for (const grid of [SCENE.wideTerrain, SCENE.farTerrain]) deepenFjord(grid, false);
+deepenFjord(SCENE.aasgaardstrandTerrain, true);
 for (const grid of [SCENE.wideTerrain, SCENE.aasgaardstrandTerrain, EAST.shore]) sinkIsland(grid);
 
 /** West edge of the detailed terrain. */

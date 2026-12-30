@@ -70,3 +70,6 @@ of their own in `pilot/data/bastoy`, and the ground comes from the step `bastoy`
 - **The lights at night** (`shore-lamps.js`): the light on Østenskjær goes out for a moment every sixth second, and that on
   Bastøy three times in ten seconds, as today (ibiblio.org, Lighthouses of Norway). What they did in 1964 is not found, and
   the red and green sectors are left out.
+- **The rock of the skerries** (`src/shading/rock-ground.js`): the photo of 1964 shows where rock, heather and bushes were on
+  Østenskjær, and that the cracks run from west to east. The colours are from the photos of 2001. Lichen and small cracks are
+  drawn by the shader.
