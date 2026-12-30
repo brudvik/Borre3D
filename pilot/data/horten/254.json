@@ -1,0 +1,401 @@
+{
+  "id": "HORTEN-254",
+  "title": "Storgata 106, bakeriet til B. Christensens Eftf.",
+  "facts": [
+    "Langt, hvitt trehus med rødbrunt tak og to piper. Mot hagen hadde det platting med tak, klessnor og en grønn dør med trapp",
+    "B. Christensens Eftf. drev bakeri og butikk her på hjørnet av Statsråd Johansens gate",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/b344d3ef5660b6102e40b93e89a4fe11)",
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/5be204e6f493655bc0394a3d53612e33)",
+    "Gjengangeren 16. desember 1955 (nb.no)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Om bakeriet fortsatt var i drift i mai 1964",
+    "Når huset ble bygd",
+    "Forsiden mot Storgata. Bildene viser bare baksiden",
+    "Skiltene er tegnet etter navnet i annonsene. Ingen bilder viser hvordan de så ut"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1166.6,
+        2715.2,
+        0.86,
+        16.4,
+        8.8,
+        3.8,
+        7.6
+      ],
+      "shape": "gable",
+      "wall": "#e2dfd4",
+      "roof": "#7b5245",
+      "street": "l-1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            -3,
+            0.4,
+            "dark"
+          ],
+          [
+            5,
+            0.4,
+            "white"
+          ]
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -0.4,
+            "to": 4,
+            "out": 2.4,
+            "high": 3.2,
+            "low": 2.6,
+            "roof": "lean",
+            "features": [
+              [
+                "T",
+                0.3,
+                1.2,
+                1.2,
+                1
+              ],
+              [
+                "T",
+                0.72,
+                1.2,
+                1.2,
+                1
+              ]
+            ]
+          }
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                1.1,
+                1.2,
+                1.4,
+                [
+                  2,
+                  14.6
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.8,
+              "goods": "cakes",
+              "wood": "#6b3f35",
+              "openings": [
+                [
+                  "W",
+                  3.6,
+                  6
+                ],
+                [
+                  "D",
+                  6.5,
+                  7.5
+                ],
+                [
+                  "W",
+                  8,
+                  10.4
+                ],
+                [
+                  "D",
+                  12,
+                  13
+                ]
+              ]
+            },
+            "signs": [
+              [
+                "B. CHRISTENSENS EFTF.  BAKERI",
+                3.6,
+                10.8,
+                2.95,
+                0.42,
+                "#e9e2cb",
+                "#7a3a2f"
+              ]
+            ]
+          },
+          "l1": {
+            "floors": [
+              [
+                1.0,
+                1.4,
+                1,
+                [
+                  12.8,
+                  14.4
+                ]
+              ],
+              [
+                1.0,
+                1.2,
+                1.5,
+                [
+                  4.4
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 3,
+              "wood": "#4d6b52",
+              "openings": [
+                [
+                  "D",
+                  1.5,
+                  2.5
+                ]
+              ]
+            }
+          },
+          "g1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.4,
+                  6.4
+                ]
+              ],
+              [
+                3.9,
+                1.2,
+                1.05,
+                [
+                  4.4
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.4,
+                  6.4
+                ]
+              ],
+              [
+                3.9,
+                1.2,
+                1.05,
+                [
+                  4.4
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    },
+    {
+      "box": [
+        1186.2,
+        2714.8,
+        -0.49,
+        10.4,
+        9,
+        5,
+        8
+      ],
+      "shape": "gable",
+      "wall": "#e2dfd6",
+      "roof": "#7f7d79",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            1.6,
+            0.2,
+            "dark"
+          ]
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  1.9,
+                  8.5
+                ]
+              ],
+              [
+                3.77,
+                1.05,
+                1.05,
+                [
+                  1.9,
+                  5.2,
+                  8.5
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.6,
+              "wood": "#6b4a38",
+              "openings": [
+                [
+                  "D",
+                  4.5,
+                  5.5
+                ]
+              ]
+            }
+          },
+          "l1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  1.9,
+                  5.2,
+                  8.5
+                ]
+              ],
+              [
+                3.77,
+                1.05,
+                1.05,
+                [
+                  1.9,
+                  5.2,
+                  8.5
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.4,
+                  6.6
+                ]
+              ],
+              [
+                3.85,
+                1.4,
+                1.05,
+                [
+                  2.4,
+                  6.6
+                ]
+              ],
+              [
+                6.3,
+                1.05,
+                1.05,
+                [
+                  4.5
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.4,
+                  6.6
+                ]
+              ],
+              [
+                3.85,
+                1.4,
+                1.05,
+                [
+                  2.4,
+                  6.6
+                ]
+              ],
+              [
+                6.3,
+                1.05,
+                1.05,
+                [
+                  4.5
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      [
+        "appleInBloom",
+        1155.4,
+        2699.4,
+        7.5
+      ],
+      [
+        "appleInBloom",
+        1163.4,
+        2694,
+        5
+      ]
+    ],
+    "washing": [
+      [
+        1172,
+        2703.4,
+        0.86
+      ]
+    ],
+    "fences": [
+      [
+        [
+          [
+            1156.6,
+            2707.6
+          ],
+          [
+            1146.6,
+            2696.8
+          ]
+        ],
+        "boards",
+        0.9
+      ]
+    ]
+  }
+}
