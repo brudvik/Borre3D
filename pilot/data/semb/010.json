@@ -1,0 +1,175 @@
+{
+  "id": "SEMB-010",
+  "title": "Midtre Semb, låven",
+  "facts": [
+    "Øverst på låven står et lite tårn av bord. Taket går langt ned mot sør over et tilbygg, helt til det nesten når bakken",
+    "Nederst mot gårdsplassen er veggen murt, for der sto dyrene. Lufta fra fjøset gikk opp i en firkantet sjakt utenpå veggen",
+    "Det lange skjulet ved veien har lyst tak og er åpent mot veien. Der sto vogner og redskap"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 17. september 1956 (Nasjonalbiblioteket, falt i det fri): langsiden mot sør, gavlen, tårnet, tilbyggene og skjulet",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): takene",
+    "Laserskanning (© Kartverket): bakken. Låven er byttet ut siden"
+  ],
+  "missing": [
+    "Høyden på låven er regnet ut fra bildene",
+    "Siden mot nord er antatt",
+    "Hva som sto i skjulet, er antatt",
+    "Fargene. Bildene er i svart-hvitt"
+  ],
+  "basis": "photo",
+  "colours": "Mørkt panel med hvite lister og gammelt tegltak. At panelet var rødt, er antatt",
+  "buildings": [
+    {
+      "box": [-155.6, 1706.1, -0.357, 26.4, 12.4, 6.3, 10.8],
+      "shape": "gable",
+      "wall": "#6e2f2c",
+      "roof": "#6b4a40",
+      "parts": {
+        "chimneys": [],
+        "lower": {
+          "to": 3.6,
+          "colour": "#cfc8b8",
+          "kind": 5
+        },
+        "annexes": [
+          {
+            "face": "l",
+            "from": 1.6,
+            "to": 13.2,
+            "out": 6.2,
+            "high": 6.2,
+            "low": 1.9,
+            "roof": "lean",
+            "features": []
+          },
+          {
+            "face": "g",
+            "from": -5.6,
+            "to": 3.6,
+            "out": 2.6,
+            "high": 3.6,
+            "low": 2.9,
+            "roof": "lean",
+            "features": [
+              ["O", 0.12, 0.9, 1.2, 1.5],
+              ["T", 0.45, 1.7, 0.8, 0.7]
+            ]
+          },
+          {
+            "face": "l",
+            "from": -4.4,
+            "to": -1.2,
+            "out": 1.7,
+            "high": 1.35,
+            "low": 1.35,
+            "roof": "flat",
+            "colour": "#e6e1d2",
+            "features": []
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.04, 0.1, 1.5, 2.5],
+          ["X", 0.12, 2.6, 0.9, 1, "#e9e6db"],
+          ["X", 0.24, 2.6, 0.9, 1, "#e9e6db"],
+          ["X", 0.36, 2.6, 0.9, 1, "#e9e6db"],
+          ["X", 0.17, 4.5, 0.5, 0.95, "#e9e6db"],
+          ["X", 0.28, 4.5, 0.5, 0.95, "#e9e6db"],
+          ["k", 0.46, 2.3, 1, 1]
+        ],
+        "g1": [
+          ["X", 0.28, 6.8, 0.55, 1.1, "#e9e6db"],
+          ["X", 0.72, 6.8, 0.55, 1.1, "#e9e6db"],
+          ["T", 0.2, 3.9, 0.9, 0.8],
+          ["T", 0.4, 3.9, 0.9, 0.8],
+          ["T", 0.56, 3.9, 0.9, 0.8],
+          ["T", 0.72, 3.9, 0.9, 0.8]
+        ],
+        "g-1": [
+          ["L", 0.5, 0.1, 2.8, 2.6],
+          ["X", 0.5, 7.2, 0.7, 1.1, "#e9e6db"]
+        ],
+        "l-1": [
+          ["L", 0.25, 0.1, 3.2, 3.2],
+          ["L", 0.62, 0.1, 3.2, 3.2],
+          ["X", 0.1, 4, 0.6, 0.9, "#e9e6db"],
+          ["X", 0.44, 4, 0.6, 0.9, "#e9e6db"],
+          ["X", 0.8, 4, 0.6, 0.9, "#e9e6db"]
+        ]
+      },
+      "base": 30.8,
+      "isOutbuilding": true
+    },
+    {
+      "box": [-166.7, 1710.2, -0.357, 3.9, 3.7, 11.4, 12.9],
+      "shape": "gable",
+      "wall": "#6e2f2c",
+      "roof": "#6b4a40",
+      "parts": {
+        "chimneys": [],
+        "plinth": 0
+      },
+      "walls": {
+        "l1": [],
+        "g1": [],
+        "g-1": [],
+        "l-1": []
+      },
+      "base": 30.8,
+      "isOutbuilding": true
+    },
+    {
+      "box": [-157.2, 1699.6, -0.357, 1.01, 1.01, 8.3, 8.4],
+      "shape": "gable",
+      "wall": "#cfc8b8",
+      "roof": "#6b4a40",
+      "parts": {
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "g1": [],
+        "g-1": [],
+        "l-1": []
+      },
+      "drawn": true,
+      "isChimney": true,
+      "base": 30.8
+    },
+    {
+      "box": [-98.7, 1661.2, 2.224, 34.6, 6.8, 2.7, 4.1],
+      "shape": "lean",
+      "wall": "#6a5a4a",
+      "roof": "#b9b6aa",
+      "parts": {
+        "chimneys": [],
+        "plinth": 0
+      },
+      "walls": {
+        "l1": [
+          ["O", 0.0625, 0.05, 3.7, 2.9],
+          ["O", 0.1875, 0.05, 3.7, 2.9],
+          ["O", 0.3125, 0.05, 3.7, 2.9],
+          ["O", 0.4375, 0.05, 3.7, 2.9],
+          ["O", 0.5625, 0.05, 3.7, 2.9],
+          ["O", 0.6875, 0.05, 3.7, 2.9],
+          ["O", 0.8125, 0.05, 3.7, 2.9],
+          ["O", 0.9375, 0.05, 3.7, 2.9]
+        ],
+        "g1": [],
+        "g-1": [],
+        "l-1": [["L", 0.62, 0.1, 2.2, 2.1]]
+      },
+      "isOutbuilding": true
+    }
+  ],
+  "replaces": [
+    [-106, 1716],
+    [-158, 1710],
+    [-140, 1693],
+    [-77, 1673],
+    [-100.9, 1660.2]
+  ]
+}
