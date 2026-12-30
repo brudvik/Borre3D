@@ -57,6 +57,7 @@ export function lowestGround({ box }, [X, Z], halfAlong, halfAcross) {
  * @param {number} [known] - depth from the file of the house
  */
 export function foundationDepth(box, known = 1.4) {
+  if (known === 0) return 0; // the upper part of a storehouse, which stands on the lower
   return Math.max(known, INTO_GROUND - lowestGround({ box }, [0, 0], box[3] / 2, box[4] / 2));
 }
 

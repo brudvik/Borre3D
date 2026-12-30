@@ -60,7 +60,7 @@ test('no number is taken away, and every file has the number of its house', () =
 
 test('every house with a file has a title, evidence and sources', () => {
   for (const [file, house] of town) {
-    assert.match(house.id, /^(AASGAARDSTRAND|BORRE|HORTEN|MOSS|SKOPPUM)-\d{3}$/);
+    assert.match(house.id, /^(AASGAARDSTRAND|BASTOY|BORRE|HORTEN|MOSS|SKOPPUM)-\d{3}$/);
     assert.ok(house.title, file);
     assert.ok(['drawn', 'photo', 'map', 'lidar', 'assumed'].includes(house.basis), `${file}: ${house.basis}`);
     for (const list of ['facts', 'sources', 'missing'])

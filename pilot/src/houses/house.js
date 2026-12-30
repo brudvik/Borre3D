@@ -14,6 +14,7 @@ import { cutProfile } from './half-hips.js';
 import { foundationDepth, plinthKind, stepsBegin } from './footing.js';
 import { FACADES, OLD_HOUSE, OUTBUILDING, ROOF_COLOURS, WALL_COLOURS, sharedTile } from './house-types.js';
 import { addLeanRoof } from './lean-roof.js';
+import { addLowerWalls } from './lower-walls.js';
 import { addGabledRoof, addHippedRoof } from './roofs.js';
 import { addStreetFront } from './street-front.js';
 import { addFeature } from './wall-features.js';
@@ -244,6 +245,7 @@ export function buildHouse(record, parts = PARTS[record.name] || {}, drawn = FAC
   else addGabledRoof(house, openings);
   addTrim(house);
   for (const wing of wings) addWing(house, wing);
+  if (parts.lower) addLowerWalls(house, parts.lower, wings);
   for (const part of parts.raised || []) addRaisedPart(house, part);
   for (const dormer of parts.dormers || []) addDormer(house, dormer);
   for (const annex of parts.annexes || []) addAnnex(house, annex);

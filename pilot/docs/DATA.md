@@ -55,6 +55,7 @@ opposite side).
   `roof`: `lean`, `gable`, `flat` or `deck` (a terrace with a parapet, and `steps` in
   front, or `sideSteps` to both sides: half the length of the landing between them)
 - `halfHip`: the share of the gable, from the ridge downwards, that a half-hipped roof cuts off, on a house or a wing
+- `lower`: the lower part of the walls when it is not like the upper: `to` which height, `colour` and `kind` of surface
 - `knee`: a broken roof, `[metres in from the wall, height]` of the line where the steep part ends, for `gable` and `hip`
 - `dormers`: small houses on the roof; `face` is `g` for the end of a hipped roof
 - `chimneys`: `[to the right, towards the viewer, kind]`, where the kind is `brick`, `white`, `dark` or `zinc`. Without
