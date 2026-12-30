@@ -31,6 +31,7 @@ SHADOW = -.45, .6  # metres of shadow to the east and north for each metre of he
 PALE_GROUND = 128  # in the photo, open ground lighter than this is gravel
 LIVING_TREE = 86  # and darker than this is the top of a tree
 MAX_TREES = 1100
+SHORE = .4  # metres above the sea where trees may begin to grow
 PHOTO = AERIAL_SCREENSHOTS / "1964_horten-by/nib1964_horten-by.png"
 HARBOUR_NORTH = 3556  # south of this, the ground is that of the way to Horten, with quays, sea and railway
 WOODS = [[1775, 3780, 2070, 3996], [1880, 3650, 2070, 3780]]  # Lystlunden: west, south, east, north
@@ -133,12 +134,12 @@ def _write_ground(photo, hidden, paved, rng):
     return pale[..., 0] > .5
 
 
-def _find_trees(canvas, photo, known, hidden, rng):
-    """Dark spots in the gardens and in Lystlunden, one for each crown."""
+def _find_trees(canvas, photo, may_grow, height_at, rng):
+    """Dark spots in the gardens and in Lystlunden, one for each crown. The sea is dark too, and has no trees."""
     dark = blur(photo, 2.6)
     size = 9
     lowest = cv2.erode(dark, np.ones((size, size), np.uint8))
-    tops = (dark == lowest) & (dark < LIVING_TREE) & (known > .9) & ~hidden
+    tops = (dark == lowest) & (dark < LIVING_TREE) & may_grow
     rows, columns = np.nonzero(tops)
     order = rng.permutation(len(rows))
     x, y = canvas.west + columns[order] / SCALE, canvas.north - rows[order] / SCALE
@@ -147,7 +148,7 @@ def _find_trees(canvas, photo, known, hidden, rng):
     away, nearest = cKDTree(streets).query(np.c_[x, y])
     square = np.array(town_config()["square"], "f4")
     trees = [["broadleaf", x_tree, y_tree, height] for x_tree, y_tree, height in town_config()["squareTrees"]]
-    for i in np.nonzero(away > reach[nearest])[0]:
+    for i in np.nonzero((away > reach[nearest]) & (height_at(x, y) > SHORE))[0]:
         if cv2.pointPolygonTest(square, (float(x[i]), float(y[i])), True) > -2:
             continue  # the trees at Torget are in the settings, with their heights
         if any(np.hypot(x[i] - tree[1], y[i] - tree[2]) < 4.2 for tree in trees):
@@ -177,7 +178,8 @@ def add_horten_town(scene):
     config = town_config()
     west, south, east, north = config["area"]
     rng = np.random.default_rng(1958)
-    grid = _terrain(config).tile(west, south, east, north)
+    terrain = _terrain(config)
+    grid = terrain.tile(west, south, east, north)
     neighbours = [tile for tile in scene["westTiles"] if tile["picture"] == "north6" and not tile.get("fine")]
     join_seams(grid, [scene["wideTerrain"], *neighbours])
     scene["westTiles"].append(dict(grid, picture=NAME))
@@ -187,7 +189,9 @@ def add_horten_town(scene):
     boxes = _boxes(config)
     hidden = canvas.draw_polygons(_outlines(boxes, 1.2, True)) > 127
     _write_ground(photo, hidden | (known < .5), paved, rng)
-    trees = _find_trees(canvas, photo, known, canvas.draw_polygons(_outlines(boxes, 2.2, True)) > 127, rng)
+    near_houses = canvas.draw_polygons(_outlines(boxes, 2.2, True)) > 127
+    # what is dark on paved ground is a car
+    trees = _find_trees(canvas, photo, (known > .9) & ~near_houses & (paved < .5), terrain.drawn, rng)
 
     def is_outside(x, y):
         return not (west < x < east and south < y < north)

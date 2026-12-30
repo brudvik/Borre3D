@@ -83,3 +83,15 @@ test('wires hang between poles, and nothing stands inside Granly skole', () => {
     assert.deepEqual(places.filter(isInside), []);
   }
 });
+
+test('no tree grows in the sea', () => {
+  const { sea } = readJson('pilot/pipeline/config/north.json');
+  const isInSea = ([, x, y]) => {
+    const crossings = sea.filter(([ax, ay], number) => {
+      const [bx, by] = sea[(number + 1) % sea.length];
+      return ay > y != by > y && x < ax + ((y - ay) / (by - ay)) * (bx - ax);
+    });
+    return crossings.length % 2 == 1;
+  };
+  assert.deepEqual(readJson('pilot/data/scene.json').westTrees.filter(isInSea), []);
+});
