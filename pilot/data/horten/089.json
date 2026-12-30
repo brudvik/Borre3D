@@ -1,0 +1,62 @@
+{
+  "id": "HORTEN-089",
+  "title": "Gult hus på hjørnet av Apotekergata og Strandpromenaden",
+  "facts": [
+    "Gult hus med mørkt, valmet tak, og ark med to vinduer mot havna",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/3272da8e357bcd063e8f620888ce6cb5)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Hvem som bodde i huset, og når det ble bygd", "Sidene som ikke synes på bildet, er antatt"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [1924.4, 3488.8, 0.52, 17.8, 10, 4.2, 8.2],
+      "shape": "hip",
+      "wall": "#e6d9a8",
+      "roof": "#4e4548",
+      "street": "l1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [],
+        "plinthColour": "#e9e6dc",
+        "dormers": [
+          {
+            "at": 0.8,
+            "width": 5.6,
+            "sill": 3.9,
+            "eave": 5.7,
+            "ridge": 7.4,
+            "shape": "gable",
+            "features": [
+              ["T", 0.3333333333333333, 4.35, 1.35, 1.0],
+              ["T", 0.6666666666666666, 4.35, 1.35, 1.0]
+            ]
+          }
+        ],
+        "fronts": {
+          "l1": {
+            "floors": [[1.0, 1.6, 1.1, [2, 6, 9.4, 11.6, 15.2]]],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [[1.0, 1.6, 1.1, 2]],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [[1.0, 1.5, 1.05, 2]],
+            "frame": "#efebe0"
+          },
+          "l-1": {
+            "floors": [[1.0, 1.5, 1.05, 5]],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ]
+}
