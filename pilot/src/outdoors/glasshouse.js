@@ -76,7 +76,7 @@ export function slopingSpace(a, b) {
   const [low, high] = [groundHeight(...a), groundHeight(...b)];
   const line = (u) => (low + high) / 2 + ((high - low) * u) / long;
   const place = (u, v) => [x + cos * u - sin * v, y + sin * u + cos * v];
-  // the floor is as high as the highest point of the ground under it
+  // the woodwork and the tables are level across, and stand no lower than the highest point of the ground under them
   let lift = 0;
   for (let u = -long / 2; u <= long / 2; u += 1)
     for (const v of [-1.5, 0, 1.5]) lift = Math.max(lift, groundHeight(...place(u, v)) - line(u));
@@ -143,6 +143,17 @@ export function slopingSpace(a, b) {
             .toArray(),
         );
       prism(material, ring(p), ring(q));
+    },
+    /** Covers the ground between two values of u and v. It follows the ground, and lies a little above it. */
+    carpet: (material, [u0, u1], [v0, v1], above) => {
+      const [nu, nv] = [Math.ceil((u1 - u0) / 0.6), Math.ceil((v1 - v0) / 0.6)];
+      const point = (i, j) => {
+        const [u, v] = [u0 + ((u1 - u0) * i) / nu, v0 + ((v1 - v0) * j) / nv];
+        return [u, v, groundHeight(...place(u, v)) - level(u) + above];
+      };
+      for (let i = 0; i < nu; i++)
+        for (let j = 0; j < nv; j++)
+          quad(material, point(i, j), point(i + 1, j), point(i + 1, j + 1), point(i, j + 1));
     },
     /** Stops the visitor between two values of u and v. */
     block: ([u0, u1], [v0, v1]) => {

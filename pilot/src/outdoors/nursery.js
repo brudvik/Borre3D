@@ -63,7 +63,7 @@ function raiseFrame(a, b, { width, base, eaves, ridge }, bays) {
   const space = slopingSpace(a, b);
   const [half, end] = [width / 2, space.long / 2];
   const wood = (p, q, thick) => space.bar(GLAZING_WOOD, p, q, thick);
-  space.beam(TURNED_SOIL, [-end, end], [-half, half], [-0.4, 0.05]);
+  space.carpet(TURNED_SOIL, [-end, end], [-half, half], 0.04);
   for (const s of [-1, 1]) {
     space.beam(CONCRETE, [-end - 0.1, end + 0.1], [s * half - 0.1, s * half + 0.1], [-0.6, base]);
     space.block([-end - 0.2, end + 0.2], [s * half - 0.3, s * half + 0.3]);

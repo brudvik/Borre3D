@@ -83,7 +83,7 @@ function buildPlantTable(house, side, [from, to], outer) {
   for (let i = 0; i <= legs; i++) {
     const u = from + 0.05 + ((to - from - 0.1) * i) / legs;
     for (const v of [INNER + 0.05, outer - 0.05])
-      space.beam(TABLE_WOOD, [u - 0.04, u + 0.04], span(v - 0.04, v + 0.04), [-0.1, TABLE_HIGH]);
+      space.beam(TABLE_WOOD, [u - 0.04, u + 0.04], span(v - 0.04, v + 0.04), [-0.5, TABLE_HIGH]);
   }
   const sections = Math.max(1, Math.round((to - from) / SECTION));
   const kinds = ['boxes', 'pots', 'boxes', 'pots', 'empty', 'boxes', 'bare', 'pots'];
@@ -105,8 +105,8 @@ function buildPlantTable(house, side, [from, to], outer) {
  */
 function makeBed({ space, plants, random, roof }, side, [from, to], outer) {
   const span = (a, b) => (side < 0 ? [-b, -a] : [a, b]);
-  space.beam(SOIL, [from, to], span(INNER, outer), [-0.1, 0.17]);
-  for (const v of [INNER, outer]) space.beam(TABLE_WOOD, [from, to], span(v - 0.02, v + 0.02), [-0.1, 0.22]);
+  space.beam(SOIL, [from, to], span(INNER, outer), [-0.5, 0.17]);
+  for (const v of [INNER, outer]) space.beam(TABLE_WOOD, [from, to], span(v - 0.02, v + 0.02), [-0.5, 0.22]);
   for (const v of [INNER + 0.25, Math.min(outer - 0.2, INNER + 0.85)]) {
     const wire = Math.min(2.05, roof(v) - 0.12);
     space.bar(STRING, [from, side * v, wire], [to, side * v, wire], 0.012);
@@ -154,8 +154,9 @@ export function furnishGlasshouse(space, { width, eaves, ridge }, kinds, door) {
   const random = createRandom(Math.abs(Math.round(x * 13 + y * 7)) + 3);
   const roof = (v) => ridge - (Math.abs(v) / half) * (ridge - eaves);
   const house = { space, plants, random, roof };
-  space.beam(SOIL, [-end, end], [-half, half], [-0.4, 0.02]);
-  space.beam(PATH, [-end, end], [-0.46, 0.46], [-0.4, 0.045]);
+  // one walks on the ground itself, so the soil and the path follow it
+  space.carpet(SOIL, [-end, end], [-half, half], 0.025);
+  space.carpet(PATH, [-end, end], [-0.46, 0.46], 0.045);
   const along = [-1, 1].map((e) => e * (end - (door.includes(e) ? 1.1 : 0.45)));
   const outer = Math.min(half - 0.38, INNER + 1.2);
   [-1, 1].forEach((side, i) => {
