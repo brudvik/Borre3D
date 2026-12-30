@@ -1,0 +1,85 @@
+{
+  "id": "HORTEN-148",
+  "title": "Hvitt hus med skifertak ved stasjonen",
+  "facts": [
+    "Hvitt trehus med blågrått skifertak, gavl mot sør og tverrfløyer til begge sider",
+    "Tegnet etter Widerøes fargefoto fra 30. september 1964, og målt i flyfotoet fra 18. mai 1964"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Fargefoto fra Widerøe, 30. september 1964 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/239b5e818f05ce2fc40135a8da9c3c91)"
+  ],
+  "missing": ["Hvem som bodde i huset, og når det ble bygd", "Sidene som ikke synes på fotoet, er antatt"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [1710.8, 3194.6, 1.09, 11.3, 9.2, 4.2, 8.2],
+      "shape": "gable",
+      "wall": "#ece9dd",
+      "roof": "#767b82",
+      "street": "l1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [[0.4, -1.4, "brick"]],
+        "dormers": [
+          {
+            "at": 1.6,
+            "width": 5,
+            "sill": 4,
+            "eave": 6,
+            "ridge": 7.8,
+            "shape": "gable",
+            "features": [["T", 0.5, 4.45, 1.35, 1.1]]
+          },
+          {
+            "at": 1.6,
+            "width": 5,
+            "sill": 4,
+            "eave": 6,
+            "ridge": 7.8,
+            "shape": "gable",
+            "features": [["T", 0.5, 4.45, 1.35, 1.1]],
+            "back": true
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -4.6,
+            "to": -1.4,
+            "out": 2.2,
+            "high": 3.2,
+            "low": 3,
+            "roof": "lean",
+            "features": [["T", 0.5, 1, 1.3, 1.2]]
+          }
+        ],
+        "fronts": {
+          "g-1": {
+            "floors": [
+              [1.0, 1.5, 1.05, [2.4, 6.8]],
+              [4.4, 1.2, 1.9, [4.6]]
+            ],
+            "frame": "#efebe0"
+          },
+          "l1": {
+            "floors": [[1.0, 1.5, 1.05, [8.6]]],
+            "frame": "#efebe0"
+          },
+          "l-1": {
+            "floors": [[1.0, 1.5, 1.05, [2, 9]]],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [1.0, 1.5, 1.05, 2],
+              [4.5, 1.4, 1.0, [4.6]]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ]
+}
