@@ -1,0 +1,211 @@
+{
+  "id": "HORTEN-291",
+  "title": "Storgata 151, gulgrå kalkhus med bakhus",
+  "facts": [
+    "Langt, lavt trehus med gulgrå vegger og brunt tak, trukket inn fra gata bak syriner og hvitt gjerde. Bak sto et lite uthus. Ved gjerdet sto et venteskur med mørkt tak",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/2c82c35db30c3743ecc483191614731c)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Om skuret var for bussen"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        833.6,
+        2375.8,
+        0.95,
+        12.3,
+        6.4,
+        3,
+        6
+      ],
+      "shape": "gable",
+      "wall": "#c9bf9f",
+      "roof": "#78564c",
+      "street": "l1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            1.6,
+            -0.2,
+            "brick"
+          ]
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  1.9,
+                  7.57,
+                  10.4
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.6,
+              "wood": "#6b4a38",
+              "openings": [
+                [
+                  "D",
+                  5.5,
+                  6.5
+                ]
+              ]
+            }
+          },
+          "l1": {
+            "floors": [
+              [
+                1.1,
+                1,
+                1.5,
+                [
+                  1.8,
+                  8.2,
+                  10.8
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.4,
+              "wood": "#6b4a38",
+              "openings": [
+                [
+                  "D",
+                  4.5,
+                  5.5
+                ]
+              ]
+            }
+          },
+          "g1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  3.2
+                ]
+              ],
+              [
+                3.9,
+                1.2,
+                1.05,
+                [
+                  3.2
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  3.2
+                ]
+              ],
+              [
+                3.9,
+                1.2,
+                1.05,
+                [
+                  3.2
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    },
+    {
+      "box": [
+        837.4,
+        2366.4,
+        0.95,
+        4,
+        2.6,
+        2.3,
+        3
+      ],
+      "shape": "hip",
+      "wall": "#5d6a5c",
+      "roof": "#4a4a4e",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [],
+        "fronts": {
+          "l-1": {},
+          "l1": {},
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [
+            850,
+            2383.8
+          ],
+          [
+            840.6,
+            2371.6
+          ]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [
+            836,
+            2366
+          ],
+          [
+            829.6,
+            2358.4
+          ]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "bushes": [
+      [
+        840.4,
+        2376.8,
+        2
+      ],
+      [
+        837.6,
+        2373.4,
+        1.6
+      ]
+    ]
+  }
+}
