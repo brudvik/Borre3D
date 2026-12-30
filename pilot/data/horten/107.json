@@ -1,0 +1,46 @@
+{
+  "id": "HORTEN-107",
+  "title": "Langt, brunt trehus bak Trygdegården",
+  "facts": [
+    "Langt trehus med mørke langvegger, brunt tegltak og lys gavl mot Langgata",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/3272da8e357bcd063e8f620888ce6cb5)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hva huset ble brukt til"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [1735.6, 3603.8, -0.42, 19, 9, 5.2, 8.4],
+      "shape": "gable",
+      "wall": "#5d4b40",
+      "roof": "#66453c",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [[1, 0, "brick"]],
+        "gableColour": "#d8cfb4",
+        "fronts": {
+          "l1": {
+            "floors": [[1.2, 1.1, 0.9, [3, 8, 13]]],
+            "frame": "#cfc6aa"
+          },
+          "g1": {
+            "floors": [
+              [4, 1.4, 1.7, [4.5]],
+              [1.0, 1.4, 1, [6.4]]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {},
+          "l-1": {
+            "floors": [[1.0, 1.1, 0.9, 4]],
+            "frame": "#cfc6aa"
+          }
+        }
+      }
+    }
+  ]
+}
