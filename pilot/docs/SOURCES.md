@@ -278,7 +278,7 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
 - Departures: advertisement of A/S Alpha, Moss Avis, 19 April 1960, p. 6. Assumed: which ship took which, the crossings
   at night, and the crossing time of 28 minutes.
 - Bastø I: length and width from the register of ships, the rest measured in photos from 1964 and 1965 (Normann, National
-  Library). Everything inside is assumed.
+  Library). The rooms inside, and the Bastø II of 1961: [The ferry](SOURCES-FERRY.md).
 - Horten: ramp and waiting room as in photos from 1950 and 1966, the promenade as in a postcard from 1965 (Normann), and
   the rest from the aerial photo of 14 June 1954 (©norgeibilder.no). Most colours and the painted lanes are assumed.
 - Moss: measured in the aerial photo of 1960 (©norgeibilder.no). Stairs, towers, waiting house and posts look as in the
