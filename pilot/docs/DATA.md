@@ -61,7 +61,7 @@ opposite side).
   a list the chimneys are assumed.
 - `wallColour`, `gableColour`, `plinth` and `plinthColour` replace the ordinary colours and height
 
-## borre/, horten/, moss/ and aasgaardstrand/
+## borre/, horten/, moss/, skoppum/ and aasgaardstrand/
 
 Houses with one file for each, described in the README of each folder. New houses are added here, because people who
 work on different houses then never change the same file.

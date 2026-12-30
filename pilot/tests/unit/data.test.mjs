@@ -33,7 +33,7 @@ test('house numbers are never changed or reused', () => {
 
 test('every house in the register has its permanent number', () => {
   for (const { id, name } of register) {
-    assert.match(id, /^(BORRE|HORTEN)-\d{3}$/);
+    assert.match(id, /^(BORRE|HORTEN|SKOPPUM)-\d{3}$/);
     assert.equal(ids[name], id, name);
   }
 });

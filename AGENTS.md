@@ -20,7 +20,7 @@ The whole rule, with examples, is in [PERIOD.md](pilot/docs/PERIOD.md).
 
 ## Houses
 
-- A number (`BORRE-001`, `HORTEN-001`, `MOSS-001` …) never changes, and is never given to another house.
+- A number (`BORRE-001`, `HORTEN-001`, `MOSS-001`, `SKOPPUM-001` …) never changes, and is never given to another house.
 - Everything needs a source. What is assumed is called assumed, on the card and in the panel «Hva er ekte?».
 - Private pictures and names of people who may be living are never put in the project. It is public.
 

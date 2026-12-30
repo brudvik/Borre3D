@@ -1104,6 +1104,7 @@
     },
     {
       "name": "skoppum_stasjon",
+      "formerId": "BORRE-182",
       "title": "Skoppum stasjon",
       "facts": [
         "Stasjonen ble åpnet i 1881 og er tegnet av Balthazar Lange. Den ligger mellom Vestfoldbanen og Hortenlinjen, så reisende kunne bytte tog over plattformen.",
