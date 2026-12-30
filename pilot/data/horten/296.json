@@ -1,0 +1,104 @@
+{
+  "id": "HORTEN-296",
+  "title": "Borreveien 3, hvitt hus med blå gavl",
+  "facts": [
+    "Hvitt trehus med mørkt, gråbrunt tak, lyseblå gavl mot sør og to brede vinduer mot veien. Bak sto et hvitt uthus med rødbrunt tak",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/fd4b889fda10321978fbc5a8327ad2de)",
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/910a3dd25c3af14954a928fa0d553016)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hvem som bodde i huset", "Når huset ble bygd", "Sidene som ikke synes på bildene, er antatt"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [796.2, 2319, -2.142, 10.4, 10, 4.4, 8.6],
+      "shape": "gable",
+      "wall": "#e4e2d8",
+      "roof": "#54484a",
+      "street": "l-1",
+      "parts": {
+        "plinth": 0.5,
+        "gableColour": "#9db7c6",
+        "boarded": true,
+        "chimneys": [[1, 0.4, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": 1,
+            "to": 4.4,
+            "out": 2.6,
+            "high": 4.4,
+            "low": 3.2,
+            "roof": "gable",
+            "features": [["T", 0.5, 1.1, 1.3, 1]]
+          }
+        ],
+        "fronts": {
+          "l1": {
+            "floors": [[1.0, 1.1, 1.4, [1.9, 5.2, 8.5]]],
+            "frame": "#efebe0"
+          },
+          "l-1": {
+            "floors": [[1.8, 1.3, 1.6, [2.8, 7.6]]],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [1.0, 1.1, 1.4, [2.4, 7.6]],
+              [3.9, 1.2, 1.05, [5.0]]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [1.0, 1.1, 1.4, [2.4, 7.6]],
+              [3.9, 1.2, 1.05, [5.0]]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    },
+    {
+      "box": [784.6, 2324, 0.96, 5.4, 8, 2.7, 4.4],
+      "shape": "gable",
+      "wall": "#e4e2d8",
+      "roof": "#764b41",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [],
+        "fronts": {
+          "l-1": {},
+          "l1": {},
+          "g1": {},
+          "g-1": {
+            "floors": [],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.2,
+              "wood": "#5a4a3c",
+              "openings": [["D", 3, 4]]
+            }
+          }
+        }
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [809.4, 2327.2],
+          [794.6, 2304.8]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [["appleInBloom", 788.4, 2331.6, 5]]
+  }
+}
