@@ -43,7 +43,30 @@ function drawSteps({ box, pavement }, from, to) {
 }
 
 /**
- * The openings of a shop: `W` a shop window, `D` a door with glass, `G` a gateway, and `w` an ordinary window.
+ * A pair of large doors of boards, with a row of small panes at the top.
+ *
+ * @param {Object} board - from drawingBoard
+ * @param {number} from - metres from the left corner
+ * @param {number} to - metres from the left corner
+ * @param {number} high - to the top
+ * @param {THREE.Material} timber - the painted boards
+ */
+function drawLargeDoors({ house, box }, from, to, high, timber) {
+  const half = (from + to) / 2;
+  box(from - 0.12, to + 0.12, -0.3, high + 0.12, 0.06, house.trim, 0.02);
+  for (const [a, b] of [
+    [from, half - 0.02],
+    [half + 0.02, to],
+  ]) {
+    box(a, b, -0.3, high, 0.07, timber, 0.05);
+    for (const low of [0.15, 1.3, high - 0.85]) box(a, b, low, low + 0.14, 0.05, timber, 0.09);
+    box(a + 0.15, b - 0.15, high - 0.62, high - 0.15, 0.04, DOOR_GLASS, 0.08);
+  }
+}
+
+/**
+ * The openings of a shop: `W` a shop window, `D` a door with glass, `G` a gateway, `P` a pair of large doors
+ * as in a garage, and `w` an ordinary window.
  *
  * @param {Object} board - from drawingBoard
  * @param {Object} shop - from the file
@@ -60,6 +83,10 @@ export function drawShop(board, { high = 3, openings, wood = '#3f4a3f', wall, go
     if (kind == 'G') {
       box(from - 0.18, to + 0.18, -0.3, high + 0.1, 0.08, house.trim, 0.04);
       box(from, to, -0.6, high - 0.1, 0.06, GATEWAY, 0.07);
+      continue;
+    }
+    if (kind == 'P') {
+      drawLargeDoors(board, from, to, high, timber);
       continue;
     }
     box(from - 0.12, to + 0.12, kind == 'D' ? 0 : sill - 0.3, high, 0.08, timber, 0.04);

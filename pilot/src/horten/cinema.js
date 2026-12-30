@@ -1,12 +1,14 @@
 /**
- * @file Horten kino from 1936, in brick with a flat roof: the drawing of the architect Kristofer Lange from 1935.
+ * @file Horten kino from 1936, in brick with a flat roof, by the architect Kristofer Lange.
  *
- * The round pillars and the cases with posters by the doors are from a colour film of the 1960s. The posters are made
- * up. Sizes are from the aerial photo of 1954.
+ * The front is from two photographs of Torget from about 1964: nine windows, a clock without a face, the name on
+ * the canopy, and a tobacconist nearest the bank. The cases with posters are from a colour film of the 1960s, and the
+ * posters are made up. Sizes are from the aerial photo of 1954.
  */
 import { canvasTexture, paint, standardMaterial } from '../core/materials.js';
 import { drawTownWindow, drawingBoard } from '../houses/front-board.js';
-import { DOOR_GLASS } from '../houses/street-shops.js';
+import { hangLetters } from '../houses/letters.js';
+import { DOOR_GLASS, drawAwning, drawShop, hangShopSign } from '../houses/street-shops.js';
 import { boxHouse, startHouse } from './drawn-house.js';
 
 /** Sky, hill or figure, and lettering of the posters. */
@@ -43,58 +45,104 @@ function posterCase() {
 }
 
 /**
- * A single letter of metal in front of the bricks.
+ * The clock on the bricks: twelve strokes in a ring, and two hands.
  *
- * @param {string} letter - the letter
+ * @param {Object} board - from drawingBoard
+ * @param {number} at - metres from the left corner to the middle
+ * @param {number} high - metres above the floor to the middle
  */
-function letterMaterial(letter) {
-  const map = canvasTexture(64, 64, (c) => {
-    c.font = '700 60px Arial,sans-serif';
-    c.textAlign = 'center';
-    c.textBaseline = 'middle';
-    c.fillStyle = '#f3ecd6';
-    c.fillText(letter, 32, 35);
-  });
-  return standardMaterial({ map, transparent: true, alphaTest: 0.4, roughness: 0.5 });
+function hangCinemaClock({ house, point, turn }, at, high) {
+  const metal = paint('#e4e1d6', { roughness: 0.5 });
+  const stroke = (angle, from, to, wide) => {
+    const [a, b] = [from, to].map((r) => [at + Math.sin(angle) * r, high + Math.cos(angle) * r]);
+    const [X, Y, Z] = point((a[0] + b[0]) / 2, (a[1] + b[1]) / 2, 0.36);
+    const bar = new THREE.BoxGeometry(wide, to - from, 0.03).applyMatrix4(
+      new THREE.Matrix4().makeRotationZ(-angle),
+    );
+    house.build.add(bar, metal, X, Y, Z, 0, turn, 0);
+  };
+  for (let hour = 0; hour < 12; hour++) stroke((hour * Math.PI) / 6, 0.66, 0.8, 0.07);
+  stroke(4.0, 0, 0.62, 0.05);
+  stroke(0.9, 0, 0.44, 0.07);
 }
 
 /**
- * The front towards Torget: pillars, doors and posters below the canopy, and a ribbon of windows above it.
+ * The tobacconist nearest the bank, with a striped awning.
+ *
+ * @param {Object} board - from drawingBoard
+ */
+function drawTobacconist(board) {
+  const openings = [
+    ['D', 3.6, 4.5],
+    ['W', 4.7, 7.2],
+  ];
+  drawShop(board, { high: 2.9, wood: '#4a3a2c', openings });
+  hangShopSign(board, ['TIEDEMANNS TOBAK', 3.6, 7.5, 2.95, 0.42, '#e9e3d2', '#7c2a22', 'plain']);
+  drawAwning(board, [4.5, 7.4, 2.85, '#efe9da', '#9a4a3a']);
+}
+
+/**
+ * The front towards Torget: gate, tobacconist, doors, posters and shop windows below the canopy, bricks above it.
  *
  * @param {Object} house - from startHouse
  * @param {Object} colours - brick, concrete and plaster
  */
-function drawEntrance(house, { concrete, plaster }) {
+function drawEntrance(house, { brick, concrete, plaster }) {
   const { build, length } = house;
   const board = drawingBoard(house, 'l1');
   const { box, point, turn } = board;
   const steel = paint('#3a3f42', { roughness: 0.5 });
-  box(0.02, length - 0.02, 0.05, 3.2, 0.06, plaster, 0.02);
-  box(-0.3, length + 0.3, 3.2, 3.5, 2.3, concrete, 1.15);
-  for (let i = 0; i < 6; i++) {
-    const [X, , Z] = point(1.4 + i * ((length - 2.8) / 5), 0, 1.9);
-    build.add(new THREE.CylinderGeometry(0.23, 0.23, 4, 18), plaster, X, 1.25, Z);
+  const dark = paint('#1d1b1a');
+  // the wall stands a little further out than the part above the gate
+  box(3.4, length, 3.3, house.eaves - 0.02, 0.3, brick, 0.15);
+  box(3.3, length + 0.15, house.eaves - 0.2, house.eaves + 0.06, 0.5, concrete, 0.2);
+  box(-0.1, length + 0.1, 3.18, 3.36, 1.5, concrete, 0.75);
+  box(0, length, -0.5, 0.05, 1.2, concrete, 0.6);
+  // the gate to the yard
+  box(0.3, 3.1, -0.4, 3, 0.06, dark, 0.02);
+  for (let at = 0.4; at < 3.1; at += 0.18) box(at, at + 0.03, -0.2, 1.5, 0.03, steel, 0.1);
+  box(3.35, length, 0.05, 3.2, 0.06, plaster, 0.02);
+  drawTobacconist(board);
+  box(7.8, 11.8, 0.05, 3.1, 0.05, dark, 0.05);
+  for (const at of [8, 9.9]) {
+    box(at, at + 1.7, 0.1, 2.75, 0.06, steel, 0.08);
+    for (const side of [0.12, 0.92]) box(at + side, at + side + 0.66, 0.35, 2.62, 0.05, DOOR_GLASS, 0.1);
   }
-  box(0, length, -0.5, 0.05, 2.2, concrete, 1.1);
-  for (const at of [7.2, 9.1, 11, 12.9]) {
-    box(at, at + 1.7, 0.1, 2.75, 0.08, steel, 0.06);
-    for (const side of [0.12, 0.92]) box(at + side, at + side + 0.66, 0.35, 2.62, 0.06, DOOR_GLASS, 0.09);
+  const [caseX, caseY, caseZ] = point(13.2, 1.7, 0.17);
+  box(11.95, 14.45, 0.6, 2.8, 0.12, steel, 0.08);
+  build.add(new THREE.PlaneGeometry(2.36, 1.9), posterCase(), caseX, caseY, caseZ, 0, turn, 0);
+  drawShop(board, {
+    ...{ high: 3, wood: '#6b665c', goods: 'books' },
+    openings: [
+      ['W', 15, 17.8],
+      ['W', 18.5, 21.1],
+    ],
+  });
+  const wall = outerBoard(board, 0.3);
+  for (let i = 0; i < 9; i++) drawTownWindow(wall, [5 + i * 1.83, 4.6, 1.45, 1.4], 'pane', concrete);
+  for (const at of [7, 10.7, 14.4, 18.1]) {
+    box(at, at + 0.5, 8.85, 9.45, 0.04, dark, 0.31);
+    box(at - 0.06, at + 0.56, 8.78, 8.85, 0.12, concrete, 0.34);
   }
-  for (const at of [1.2, 16.2]) {
-    const [X, Y, Z] = point(at + 2, 1.65, 0.17);
-    box(at, at + 4, 0.65, 2.65, 0.12, steel, 0.08);
-    build.add(new THREE.PlaneGeometry(3.8, 1.8), posterCase(), X, Y, Z, 0, turn, 0);
-  }
-  // the ribbon of windows
-  box(1, length - 1, 4.5, 6.1, 0.08, concrete, 0.03);
-  for (let i = 0; i < 12; i++) {
-    const at = 1.2 + i * 1.6;
-    box(at, at + 1.46, 4.65, 5.95, 0.06, DOOR_GLASS, 0.06);
-  }
-  for (const [i, letter] of [...'KINO'].entries()) {
-    const [X, Y, Z] = point(1.2 + i * 1.05, 4, 2.2);
-    build.add(new THREE.PlaneGeometry(1, 1), letterMaterial(letter), X, Y, Z, 0, turn, 0);
-  }
+  drawTownWindow(board, [1.7, 4.6, 1.5, 1.4], 'pane', concrete);
+  drawTownWindow(board, [1.7, 8.7, 1.6, 0.7], 'pane', concrete);
+  hangCinemaClock(board, 11.8, 7.1);
+  hangLetters(board, ['KINO', 12.1, 14.9, 3.4, 0.75, '#2b2b2c', 'plain'], 1.2);
+}
+
+/**
+ * The same board for a wall that stands further out.
+ *
+ * @param {Object} board - from drawingBoard
+ * @param {number} out - metres
+ */
+function outerBoard({ box, point, ...board }, out) {
+  return {
+    ...board,
+    point: (at, high, from) => point(at, high, from + out),
+    box: (from, to, low, high, thick, material, middle = 0) =>
+      box(from, to, low, high, thick, material, middle + out),
+  };
 }
 
 /**
@@ -108,7 +156,7 @@ export function buildCinema() {
   const front = { ...startHouse('HORTEN-054', 1), wallMat: brick };
   boxHouse(hall, concrete);
   boxHouse(front, concrete);
-  drawEntrance(front, { concrete, plaster });
+  drawEntrance(front, { brick, concrete, plaster });
   // small square vents high up on the hall, and the doors out
   for (const key of ['g1', 'g-1', 'l-1']) {
     const board = drawingBoard(hall, key);

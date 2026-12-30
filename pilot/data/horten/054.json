@@ -2,18 +2,23 @@
   "id": "HORTEN-054",
   "title": "Horten kino",
   "facts": [
-    "Kinoen ved Torget åpnet 2. juledag 1936. Arkitekten var Kristofer Lange, og huset er tegnet etter forslaget hans fra 1935",
+    "Kinoen ved Torget åpnet 2. juledag 1936. Arkitekten var Kristofer Lange",
     "Adresse i dag: Torggata 2",
-    "I den fargede filmen fra 1960-årene går tre kadetter forbi plakatene ved inngangen",
-    "Plass og størrelse er målt i flyfotoet fra 1954"
+    "Fronten er tegnet etter to fotografier fra omkring 1964: ni vinduer i rekke, klokke uten skive og navnet stående på takutspringet",
+    "Nærmest banken lå en tobakksbutikk med skiltet «Tiedemanns». Porten til venstre førte inn til gården",
+    "I en film fra 1960-årene går tre kadetter forbi plakatene ved inngangen. Plakatene i modellen er funnet på"
   ],
   "sources": [
+    "Postkort av Torget fra omkring 1964, Husmo for Mittet & Co. (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/f41f1db10c6e993effefe08b2c24d8e6)",
+    "Postkort av fontenen, Husmo for Mittet & Co. (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ace143280cbe9c4d9cc7fb50688bf2e4)",
+    "Skråfoto fra Widerøe, 30. september 1964 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/2f962bf159eb44142364b377c2c9c633)",
     "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
-    "Hortenleksikon: «Horten kino», arkitektens tegning, falt i det fri (https://hortenleksikon.min-sky.org/artikkel/horten-kino)",
-    "Filmen «Sjømilitære korps» (1960-årene, Forsvarets historiske filmarkiv, YouTube)"
+    "Filmen «Sjømilitære korps» (1960-årene, Forsvarets historiske filmarkiv, YouTube)",
+    "Hortenleksikon: «Horten kino» (https://hortenleksikon.min-sky.org/artikkel/horten-kino)"
   ],
   "missing": [
-    "Hvor mye som ble endret fra tegningen til det ferdige huset"
+    "Høydene er regnet ut fra banken ved siden av, og er omtrentlige",
+    "Hvem som drev tobakksbutikken"
   ],
   "basis": "drawn",
   "buildings": [
@@ -24,8 +29,8 @@
         -0.724,
         17.3,
         26.4,
-        10.4,
-        11.4
+        10.6,
+        11.2
       ],
       "shape": "flat",
       "wall": "#8a5240",
@@ -39,8 +44,8 @@
         -0.803,
         21.5,
         9.4,
-        7.2,
-        7.6
+        10.1,
+        10.4
       ],
       "shape": "flat",
       "wall": "#8a5240",

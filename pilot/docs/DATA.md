@@ -78,6 +78,8 @@ A front has shop windows, doors and awnings, and these keys, all counted from th
   wall, in the font `script`, `plain` or `serif`
 - `roofSigns`: `[text, from, to, metres above the wall, height, colour, font, metres in from the wall]`, on a frame
 - `base`: `[height, colour, kind]`, for a ground floor of another material
+- `shop.openings`: `[kind, from, to]`, where the kind is `W` shop window, `D` door, `G` gateway, `P` a pair of large
+  doors or `w` ordinary window
 - `canopies`: `[from, to, low, out, colour]`
 
 A building with the shape `flat` has a real flat roof with `parts.flat` (`src/houses/flat-roof.js`): `edge`, `high` and
