@@ -29,7 +29,7 @@ export function bakeContactShadows() {
         q.restore();
       }
     }
-    for (const [t, x, y, h] of SCENE.trees)
+    for (const [t, x, y, h] of [...SCENE.trees, ...SCENE.oldOaks.map((oak) => ['oak', ...oak])])
       for (let i = 1; i < 6; i++) {
         q.fillStyle = 'rgba(0,0,0,.075)';
         q.beginPath();

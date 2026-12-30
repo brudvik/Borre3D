@@ -49,6 +49,7 @@ const DATA_FILES = [
   'lystlunden-land',
   'hospital-land',
   'semb-land',
+  'old-oaks',
 ];
 
 /** Houses with one file for each, so that people who work on different houses never collide. */
