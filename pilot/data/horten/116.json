@@ -1,0 +1,48 @@
+{
+  "id": "HORTEN-116",
+  "title": "Teglhus med brannmurer ved brannstasjonen",
+  "facts": [
+    "Høyt teglhus i to etasjer med rødbrunt tak mellom hvite brannmurer. Gavlen mot Langgata var pusset grå og hadde ingen vinduer",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960 og 30. september 1964, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/3272da8e357bcd063e8f620888ce6cb5)",
+    "Skråfoto fra Widerøe, 30. september 1964 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/2f962bf159eb44142364b377c2c9c633)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hva huset ble brukt til, og når det ble bygd"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [1805.5, 3695, -0.77, 11, 12, 5.8, 9.4],
+      "shape": "gable",
+      "wall": "#94765a",
+      "roof": "#7a443b",
+      "parts": {
+        "chimneys": [[1, 1, "brick"]],
+        "plinth": 0.4,
+        "wallKind": 6,
+        "boarded": false,
+        "gableColour": "#b7ae9c",
+        "fronts": {
+          "l1": {
+            "floors": [
+              [1.6, 0.8, 1.1, [2, 5.4, 8.8]],
+              [4.2, 0.8, 1.1, [2, 5.4, 8.8]]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {},
+          "g-1": {},
+          "l-1": {
+            "floors": [
+              [1.0, 1.5, 1.05, 3],
+              [3.9, 1.4, 1.0, 3]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ]
+}
