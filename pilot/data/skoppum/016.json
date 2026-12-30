@@ -1,0 +1,52 @@
+{
+  "id": "SKOPPUM-016",
+  "title": "Lyst hus ved krysset",
+  "facts": ["Hus med lyst tak i to høyder, ved veien mot Søndre Skoppum", "Garasjen sto vest i hagen"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Skråfoto fra Widerøe, 17. september 1956 (104657, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 17. september 1956 (104656, Nasjonalbiblioteket, falt i det fri)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "photo",
+  "colours": "Lyst",
+  "address": "Tokerødveien 7",
+  "property": "46/4",
+  "buildings": [
+    {
+      "box": [-2602.6, 652.3, 1.71, 12, 9.2, 3.6, 6.6],
+      "shape": "gable",
+      "wall": "#e2ddcd",
+      "roof": "#aca9a1",
+      "parts": { "plinth": 0.6, "chimneys": [[0, 0, "brick"]] },
+      "walls": {
+        "g1": [["F", 0.3, 1], ["D", 0.62, 0.4], ["F", 0.5, 4.1, 1.1, 1.1]],
+        "l1": [["F", 0.15, 1.1, 1.4, 1.3], ["F", 0.5, 1.1, 1.4, 1.3], ["F", 0.85, 1.1, 1.4, 1.3]]
+      }
+    },
+    {
+      "box": [-2620.4, 655.4, 0.175, 10.8, 4.8, 2.4, 3.6],
+      "shape": "gable",
+      "wall": "#e2ddcd",
+      "roof": "#aca9a1",
+      "isOutbuilding": true,
+      "walls": {
+        "l1": [["L", 0.2, 0.1, 2.4, 2.1], ["L", 0.5, 0.1, 2.4, 2.1], ["D", 0.82, 0.1]],
+        "g1": [],
+        "g-1": [],
+        "l-1": []
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [[[[-2620.9, 634], [-2597.9, 641.5]], 1.1, 0.8], [[[-2623.9, 634], [-2635.4, 629.5]], 1.1, 0.8]],
+    "trees": [
+      ["broadleaf", -2616.4, 645.5, 8],
+      ["fruit", -2631.4, 642, 4],
+      ["fruit", -2635.4, 648, 4],
+      ["fruit", -2609.4, 640, 4]
+    ]
+  },
+  "replaces": [[-2619.3, 654.4], [-2603.1, 651.4]]
+}
