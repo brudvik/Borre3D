@@ -1,0 +1,193 @@
+{
+  "id": "HORTEN-243",
+  "title": "Storgata 107, gult tomannshus",
+  "facts": [
+    "Gult trehus i to etasjer med lyserødt tak, hvit grunnmur og plen foran, bygd som tomannsbolig",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/6ab122cb0558d60751c0859974d545a8)",
+    "Gjengangeren 28. mars 1956 (nb.no)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Nord-, sør- og vestsiden er antatt"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1193.6,
+        2797.4,
+        1.02,
+        12,
+        9.6,
+        6.2,
+        8.8
+      ],
+      "shape": "gable",
+      "wall": "#d2b45e",
+      "roof": "#916156",
+      "street": "l1",
+      "parts": {
+        "boarded": true,
+        "plinth": 1.1,
+        "plinthColour": "#e6e3da",
+        "chimneys": [
+          [
+            -0.6,
+            0.4,
+            "brick"
+          ]
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                1.0,
+                1.8,
+                1.4,
+                [
+                  1.9,
+                  6.0,
+                  10.1
+                ]
+              ],
+              [
+                4.55,
+                1.4,
+                1.05,
+                [
+                  1.9,
+                  6.0,
+                  10.1
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "l1": {
+            "floors": [
+              [
+                2.3,
+                1.8,
+                1.4,
+                [
+                  3,
+                  9
+                ]
+              ],
+              [
+                4.5,
+                1.4,
+                1.3,
+                [
+                  1.8,
+                  3.8,
+                  7.6,
+                  9.8
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [
+                1.0,
+                1.8,
+                1.4,
+                [
+                  2.4,
+                  7.2
+                ]
+              ],
+              [
+                4.55,
+                1.4,
+                1.05,
+                [
+                  2.4,
+                  7.2
+                ]
+              ],
+              [
+                7.18,
+                1.05,
+                1.05,
+                [
+                  4.8
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [
+                1.0,
+                1.8,
+                1.4,
+                [
+                  2.4,
+                  7.2
+                ]
+              ],
+              [
+                4.55,
+                1.4,
+                1.05,
+                [
+                  2.4,
+                  7.2
+                ]
+              ],
+              [
+                7.18,
+                1.05,
+                1.05,
+                [
+                  4.8
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [
+            1207,
+            2800.4
+          ],
+          [
+            1205,
+            2797.6
+          ]
+        ],
+        "masonry",
+        0.8
+      ],
+      [
+        [
+          [
+            1204,
+            2796
+          ],
+          [
+            1196,
+            2783.6
+          ]
+        ],
+        "boards",
+        0.9
+      ]
+    ]
+  }
+}
