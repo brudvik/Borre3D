@@ -1,0 +1,58 @@
+{
+  "id": "BORRE-319",
+  "title": "Grunnmur",
+  "from": "1964-05-18",
+  "facts": [
+    "Lav grunnmur i vinkel på flyfotoet fra 18. mai 1964, med opprotet jord og grøfter rundt",
+    "Huset over kom senere"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 128831 og 128833 fra 24. juni 1959 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964, 0,17 m per bildepunkt (norgeibilder.no)",
+    "Dagens bygningsomriss og adresse (OpenStreetMap og Kartverket)"
+  ],
+  "missing": ["Når huset ble ferdig", "Hvem som bygde"],
+  "basis": "photo",
+  "address": "Alfred Øverlands vei 16",
+  "property": "13/113",
+  "buildings": [
+    {
+      "box": [-437.4, -302, 1.03, 13, 10, 0.6, 0.6],
+      "shape": "flat",
+      "wall": "grey",
+      "roof": "grey",
+      "drawn": true
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [-444.4, -300.6],
+          [-436, -307.8],
+          [-429.8, -298.6]
+        ],
+        "footing",
+        0.5
+      ],
+      [
+        [
+          [-443, -296.4],
+          [-440.6, -291.4],
+          [-436.6, -293.2]
+        ],
+        "footing",
+        0.5
+      ]
+    ],
+    "site": {
+      "heaps": [
+        [-447.6, -299.6, -0.25, 11, 3, 0.9],
+        [-440.6, -308.6, -0.2, 7, 2.6, 0.6],
+        [-430, -304.4, 1, 8, 3, 0.8],
+        [-425.4, -305, 1, 8, 3, 0.8]
+      ]
+    },
+    "isNew": true
+  }
+}
