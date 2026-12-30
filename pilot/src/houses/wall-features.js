@@ -85,7 +85,9 @@ export function addFeature(house, face, side, [k, u, Y, W, H, f]) {
     for (const at of [0.3, 0.6]) part(W, 0.05, 0.05, frameMat, 0, Y + H * at, 0.062);
   } else if (k == 'D') {
     W = W || 0.95;
-    H = H || 2.05;
+    // in a low shed, the door ends below the eaves
+    const room = isOutbuilding && face == 'l' ? Math.max(1.2, house.eaves - Y - 0.16) : 2.05;
+    H = H || Math.min(2.05, room);
     const c = paint(f ?? doorColours[hash % 5]);
     part(W + 0.24, H + 0.12, 0.06, frameMat, 0, Y, 0.03);
     part(W, H, 0.05, c, 0, Y, 0.05);
@@ -98,7 +100,7 @@ export function addFeature(house, face, side, [k, u, Y, W, H, f]) {
         if (out != null) addDoorSteps(house, wall, { width: W + 0.7, top: Y, out });
       }
     }
-    part(0.05, 0.05, 0.07, paint('#b7a26a'), W * 0.4, Y + 1, 0.08);
+    part(0.05, 0.05, 0.07, paint('#b7a26a'), W * 0.4, Y + H * 0.49, 0.08);
   } else if (k == 'B') {
     const D = 1.35,
       G = 2;

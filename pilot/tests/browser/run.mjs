@@ -23,7 +23,7 @@ const PARALLEL = 4;
 const TIMEOUT = 110;
 
 /** Long scenarios that are shared between several browsers: name and number of shares. */
-const SHARES = { houses: 8, life: 3, gjengangeren: 6 };
+const SHARES = { houses: 8, life: 4, gjengangeren: 6 };
 
 /** Scenarios that measure speed, and must have the machine to themselves. */
 const ALONE = ['frame-rate'];

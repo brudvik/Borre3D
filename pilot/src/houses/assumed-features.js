@@ -32,8 +32,9 @@ export function assumedFeatures(house, face, side) {
     H = WINDOW_SIZES[k][1];
   if (isOutbuilding) {
     if (face == 'l') {
-      if (!/anneks/.test(name)) r.push(['D', 0.3, plinth]);
-      if (length > 4.5) r.push(['k', 0.72, 1.25]);
+      // nobody walks into what is lower than this
+      if (!/anneks/.test(name) && eaves - plinth > 1.35) r.push(['D', 0.3, plinth]);
+      if (length > 4.5 && eaves > 1.95) r.push(['k', 0.72, 1.25]);
       if (length > 9) r.push(['L', 0.52, plinth, 2.2, Math.min(2.4, eaves - 0.4)]);
       if (length > 20)
         for (const u of [0.1, 0.2, 0.4, 0.62, 0.82, 0.9]) r.push(['k', u, eaves - 1.2, 0.6, 0.6]);

@@ -53,12 +53,12 @@ async function walkAndTakeTheTrain({ pilot, wait, check }) {
 }
 
 /**
- * The cars stop for the visitor and at the barriers, and the church bell strikes.
+ * The cars stop for the visitor, and the church bell strikes.
  *
  * @param {Object} context - `pilot`, `wait` and `check`
  */
 async function meetTheCars({ pilot, wait, check }) {
-  const { state, train, cars } = pilot;
+  const { state, cars } = pilot;
   const car = cars.find((one) => one.active && one.distance < one.route.points.length - 80);
   const [x, y] = car.route.points[Math.floor(car.distance) + 30];
   pilot.standAt(x, y, 0);
@@ -73,8 +73,15 @@ async function meetTheCars({ pilot, wait, check }) {
   pilot.setTimeOfDay(17.1);
   check('the bell strikes five', await until(wait, () => pilot.strokesLeft() > 0, 2), pilot.strokesLeft());
   check('and falls silent', await until(wait, () => pilot.strokesLeft() == 0, 14));
+}
 
-  // the train is about to leave, and a car comes towards the crossing
+/**
+ * The train is about to leave, and a car comes towards the crossing.
+ *
+ * @param {Object} context - `pilot`, `wait` and `check`
+ */
+async function meetTheBarriers({ pilot, wait, check }) {
+  const { train, cars } = pilot;
   pilot.goToPlace('toget');
   train.timetable.timer = 8;
   await until(wait, () => train.barrier > 0.1, 8);
@@ -142,5 +149,5 @@ async function watchTheAnimals({ pilot, wait, check }) {
  * @param {Object} context - `pilot`, `wait`, `check` and `share`, which half this browser does
  */
 export default async function (context) {
-  await [walkAndTakeTheTrain, meetTheCars, watchTheAnimals][context.share](context);
+  await [walkAndTakeTheTrain, meetTheCars, meetTheBarriers, watchTheAnimals][context.share](context);
 }
