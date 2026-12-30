@@ -1,0 +1,81 @@
+{
+  "id": "HORTEN-315",
+  "title": "Den brune gården ved Borreveien 22",
+  "facts": [
+    "Lavt, brunt hus med mørkt tak helt ute ved veien, med hvitt vindu og et gammelt skur bygd inntil",
+    "Nord for huset lå et stort, åpent jorde. En sti gikk opp fra jordet til veien",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/74d6ea93acbf830651b51fac01c2f503)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Hva huset ble brukt til, og husnummeret",
+    "Når huset ble bygd",
+    "Forsiden mot veien. Bildene viser bare baksiden"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [672.6, 2154, 0.68, 8, 6.6, 2.9, 5.6],
+      "shape": "gable",
+      "wall": "#6d5a4c",
+      "roof": "#5d4a45",
+      "street": "l-1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [[0.6, 0.2, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -2.8,
+            "to": 0.6,
+            "out": 2.8,
+            "high": 2.9,
+            "low": 2.2,
+            "roof": "lean",
+            "features": [["T", 0.5, 1, 0.9, 1]]
+          }
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [[1.0, 1.1, 1.4, [1.9, 6.1]]],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.6,
+              "wood": "#6b4a38",
+              "openings": [["D", 3.5, 4.5]]
+            }
+          },
+          "l1": {
+            "floors": [[1.0, 1.1, 1.4, [1.9, 6.1]]],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [1.0, 1.1, 1.4, [3.3]],
+              [3.8, 1.05, 1.05, [3.3]]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [1.0, 1.1, 1.4, [3.3]],
+              [3.8, 1.05, 1.05, [3.3]]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ],
+  "garden": {
+    "bushes": [
+      [677, 2166, 1.4],
+      [681, 2169.4, 1.2],
+      [685.4, 2172.6, 1.4]
+    ]
+  }
+}
