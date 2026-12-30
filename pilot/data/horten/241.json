@@ -1,0 +1,237 @@
+{
+  "id": "HORTEN-241",
+  "title": "Storgata 82, skomakerverkstedet",
+  "facts": [
+    "Langt, hvitt trehus med lyst grått tak og to altaner med brunrødt rekkverk mot hagen",
+    "Skomaker O. Andersen hadde verksted her fra 1954 eller før, og var her fortsatt i juli 1964",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/9ab9c9dd263912505be41c6359bfb58f)",
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/3e2a732abda5e41556851379f1b8fcbd)",
+    "Gjengangeren 9. november 1963 og 29. juli 1964 (nb.no)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Når huset ble bygd",
+    "Forsiden mot Storgata. Bildene viser bare baksiden",
+    "Skiltene er tegnet etter navnet i annonsene. Ingen bilder viser hvordan de så ut"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1337,
+        2977.4,
+        1.09,
+        15.4,
+        9,
+        5.4,
+        8.6
+      ],
+      "shape": "gable",
+      "wall": "#e2dfd4",
+      "roof": "#a39c92",
+      "street": "l-1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            -4,
+            0.4,
+            "brick"
+          ],
+          [
+            3,
+            0.4,
+            "brick"
+          ]
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                3.7,
+                1.4,
+                1.05,
+                [
+                  2,
+                  5,
+                  8,
+                  11,
+                  13.6
+                ]
+              ],
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2,
+                  8.4,
+                  13.6
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.7,
+              "goods": "shoes",
+              "wood": "#5a4636",
+              "openings": [
+                [
+                  "D",
+                  4.2,
+                  5.2
+                ],
+                [
+                  "W",
+                  5.6,
+                  7.4
+                ],
+                [
+                  "D",
+                  10.4,
+                  11.4
+                ]
+              ]
+            },
+            "signs": [
+              [
+                "SKOMAKER",
+                3.8,
+                7.6,
+                2.85,
+                0.36,
+                "#e9e2cb",
+                "#4a3a30"
+              ]
+            ]
+          },
+          "l1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2,
+                  6,
+                  10,
+                  13.4
+                ]
+              ],
+              [
+                3.7,
+                1.4,
+                1.05,
+                [
+                  2,
+                  6,
+                  10,
+                  13.4
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "canopies": [
+              [
+                3.6,
+                7.8,
+                3,
+                1.4,
+                "#8a4a42"
+              ],
+              [
+                9,
+                12.6,
+                3,
+                1.4,
+                "#8a4a42"
+              ]
+            ],
+            "panels": [
+              [
+                3.6,
+                7.8,
+                3.1,
+                3.9,
+                "#8a4a42"
+              ],
+              [
+                9,
+                12.6,
+                3.1,
+                3.9,
+                "#8a4a42"
+              ]
+            ]
+          },
+          "g1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.4,
+                  6.6
+                ]
+              ],
+              [
+                3.85,
+                1.4,
+                1.05,
+                [
+                  2.4,
+                  6.6
+                ]
+              ],
+              [
+                6.65,
+                1.2,
+                1.05,
+                [
+                  4.5
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.4,
+                  6.6
+                ]
+              ],
+              [
+                3.85,
+                1.4,
+                1.05,
+                [
+                  2.4,
+                  6.6
+                ]
+              ],
+              [
+                6.65,
+                1.2,
+                1.05,
+                [
+                  4.5
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ]
+}
