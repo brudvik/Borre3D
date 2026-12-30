@@ -1,0 +1,295 @@
+{
+  "id": "HORTEN-189",
+  "title": "Storgata 50, Ingvald Skaanes jernvareforretning",
+  "facts": [
+    "Hvitpusset gård i to etasjer med laksrødt, avvalmet tak, tårnformet utbygg og balkong mot gården, og en smal brun fløy i nordenden",
+    "Ingvald Skaane solgte jernvarer, sykler, sportsutstyr og fiskeredskap. Et neonskilt kom på sørveggen i 1959, og butikken ble ombygd vinteren 1962–63",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ce96ae132965664a304eead402c5d1d3)",
+    "Gjengangeren 5. september 1959 og 14. mai 1964 (nb.no)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Når huset ble bygd",
+    "Fasaden mot Storgata er antatt",
+    "Hvordan neonskiltet så ut"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1499,
+        3284,
+        0.94,
+        19.4,
+        10.6,
+        6.6,
+        11
+      ],
+      "shape": "gable",
+      "wall": "#e8e3d6",
+      "roof": "#b0705a",
+      "street": "l-1",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            -4,
+            0,
+            "brick"
+          ],
+          [
+            0.6,
+            0,
+            "brick"
+          ],
+          [
+            5.6,
+            0,
+            "brick"
+          ]
+        ],
+        "wallKind": 5,
+        "halfHip": 0.45,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -2.6,
+            "to": 1.6,
+            "out": 1.7,
+            "high": 7.2,
+            "low": 6.4,
+            "roof": "flat",
+            "features": [
+              [
+                "T",
+                0.5,
+                4.2,
+                1.3,
+                1.1
+              ]
+            ]
+          }
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                4.1,
+                1.5,
+                1.2,
+                [
+                  2,
+                  5,
+                  8,
+                  11.4,
+                  14.4,
+                  17.4
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 3,
+              "wood": "#d8d2c3",
+              "openings": [
+                [
+                  "W",
+                  0.7,
+                  4
+                ],
+                [
+                  "W",
+                  4.5,
+                  7.8
+                ],
+                [
+                  "D",
+                  8.3,
+                  9.5
+                ],
+                [
+                  "W",
+                  10,
+                  13.3
+                ],
+                [
+                  "W",
+                  13.8,
+                  17
+                ],
+                [
+                  "D",
+                  17.5,
+                  18.6
+                ]
+              ]
+            },
+            "signs": [
+              [
+                "INGVALD SKAANE",
+                2.4,
+                9.4,
+                3.15,
+                0.6,
+                null,
+                "#2d4f7c",
+                "plain"
+              ],
+              [
+                "SPORT · SYKLER · JERNVARE",
+                10,
+                17.6,
+                3.2,
+                0.42,
+                "#e9e3d2",
+                "#7a2f2a"
+              ]
+            ]
+          },
+          "g-1": {
+            "floors": [
+              [
+                1,
+                1.6,
+                1.4,
+                [
+                  2.6,
+                  8
+                ]
+              ],
+              [
+                4.3,
+                1.4,
+                1,
+                [
+                  2.6,
+                  8
+                ]
+              ],
+              [
+                7.2,
+                0.9,
+                0.8,
+                5.3
+              ]
+            ],
+            "frame": "#efebe0",
+            "signs": [
+              [
+                "SKAANE",
+                3.6,
+                7,
+                6.1,
+                0.7,
+                null,
+                "#c23b32",
+                "plain"
+              ]
+            ]
+          },
+          "l1": {
+            "floors": [
+              [
+                1.0,
+                1.8,
+                1.3,
+                [
+                  2.4,
+                  16.6
+                ]
+              ],
+              [
+                4.4,
+                1.4,
+                1.05,
+                [
+                  2.4,
+                  16.6
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.6,
+              "wood": "#4a4a4a",
+              "openings": [
+                [
+                  "w",
+                  12.2,
+                  13.6
+                ]
+              ]
+            }
+          },
+          "g1": {}
+        }
+      }
+    },
+    {
+      "box": [
+        1505.9,
+        3293.2,
+        0.94,
+        3.2,
+        9,
+        6,
+        8.2
+      ],
+      "shape": "gable",
+      "wall": "#5d4b42",
+      "roof": "#7f4f41",
+      "street": "l-1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                3.8,
+                1.5,
+                1.05,
+                1.6
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.6,
+              "wood": "#4a382f",
+              "openings": [
+                [
+                  "D",
+                  1,
+                  2.1
+                ]
+              ]
+            }
+          },
+          "l1": {
+            "floors": [
+              [
+                0.8,
+                2.2,
+                0.7,
+                1.6
+              ],
+              [
+                4.4,
+                0.7,
+                0.8,
+                1.6
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    }
+  ]
+}
