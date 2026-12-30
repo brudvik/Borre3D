@@ -1,0 +1,55 @@
+{
+  "id": "HORTEN-135",
+  "title": "Lagerskur med lyst tak ved Tollbugata",
+  "facts": [
+    "Bredt, lavt lager med lyst tak, like ved fabrikken på nordre kai",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra 18. mai 1964"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Fargefoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/32de14efc54d0adec60b6232e666e077)",
+    "Skråfoto fra Widerøe, 20. april 1961 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/84833b6ba15cafc454e9608d06eec9cf)",
+    "Skråfoto fra Widerøe, 30. august 1965 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/41926f709a3b7484172225457b7d1fd4)"
+  ],
+  "missing": ["Navnet på bedriften, og når huset ble bygd", "Portene mot vest er antatt"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [1979.1, 3441.2, -0.6657963267948965, 17.5, 17, 4.0, 6.5],
+      "shape": "gable",
+      "wall": "#b3c3cc",
+      "roof": "#b9b38c",
+      "street": "l1",
+      "parts": {
+        "plinth": 0.35,
+        "chimneys": [],
+        "wallKind": 1,
+        "boarded": true,
+        "fronts": {
+          "l-1": {
+            "floors": [],
+            "frame": "#efebe0",
+            "panels": [
+              [8.4, 12, 0.3, 3.2, "#54493f"],
+              [14.6, 15.6, 0.1, 2.2, "#7a4a34"]
+            ]
+          },
+          "l1": {
+            "floors": [],
+            "frame": "#efebe0",
+            "panels": [
+              [3, 6.4, 0, 3.2, "#54493f"],
+              [11, 14.4, 0, 3.2, "#54493f"]
+            ]
+          },
+          "g1": {
+            "floors": []
+          },
+          "g-1": {
+            "floors": []
+          }
+        }
+      }
+    }
+  ]
+}
