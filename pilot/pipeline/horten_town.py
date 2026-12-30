@@ -147,7 +147,8 @@ def _find_trees(canvas, photo, may_grow, height_at, rng):
     reach = np.concatenate([np.full(len(dense(road.line)[0]), road.width / 2 + 1.2) for road in town_streets()])
     away, nearest = cKDTree(streets).query(np.c_[x, y])
     square = np.array(town_config()["square"], "f4")
-    trees = [["broadleaf", x_tree, y_tree, height] for x_tree, y_tree, height in town_config()["squareTrees"]]
+    planted = town_config()["squareTrees"] + town_config()["hotelTrees"]
+    trees = [["broadleaf", x_tree, y_tree, height] for x_tree, y_tree, height in planted]
     for i in np.nonzero((away > reach[nearest]) & (height_at(x, y) > SHORE))[0]:
         if cv2.pointPolygonTest(square, (float(x[i]), float(y[i])), True) > -2:
             continue  # the trees at Torget are in the settings, with their heights
@@ -194,7 +195,8 @@ def add_horten_town(scene):
     trees = _find_trees(canvas, photo, (known > .9) & ~near_houses & (paved < .5), terrain.drawn, rng)
 
     def is_outside(x, y):
-        return not (west < x < east and south < y < north)
+        # trees on the edge itself belong to the town, or they would pile up each time it is drawn
+        return not (west <= x <= east and south <= y <= north)
 
     for name in ("distantTrees", "wideTrees", "westTrees"):
         first = 1 if name == "westTrees" else 0  # these begin with their kind

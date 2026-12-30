@@ -95,3 +95,14 @@ test('no tree grows in the sea', () => {
   };
   assert.deepEqual(readJson('pilot/data/scene.json').westTrees.filter(isInSea), []);
 });
+
+test('no two trees stand in the same place in Horten', () => {
+  const [west, south, east, north] = readJson('pilot/pipeline/config/horten-town.json').area;
+  const places = readJson('pilot/data/scene.json')
+    .westTrees.filter(([, x, y]) => west <= x && x <= east && south <= y && y <= north)
+    .map(([, x, y]) => `${x},${y}`);
+  assert.deepEqual(
+    places.filter((place, number) => places.indexOf(place) != number),
+    [],
+  );
+});
