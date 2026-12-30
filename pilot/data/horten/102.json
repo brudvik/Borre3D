@@ -1,0 +1,72 @@
+{
+  "id": "HORTEN-102",
+  "title": "Forretningsgård med flatt tak i Apotekergata",
+  "facts": [
+    "Gråhvitt murbygg fra etterkrigstida med flatt tak og butikker mot gata. Markisene var lyserøde i 1960",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/3272da8e357bcd063e8f620888ce6cb5)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hvilke butikker som holdt til her. Varene i vinduene er antatt"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [1813.4, 3589.5, -0.77, 18.4, 13, 6.6, 6.8],
+      "shape": "flat",
+      "wall": "#b9b3a4",
+      "roof": "#a19e96",
+      "street": "l1",
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.1,
+        "wallKind": 5,
+        "flat": {
+          "edge": "#cbc7bb",
+          "high": 0.2,
+          "over": 0.1,
+          "hats": [
+            [-3, -2, 1.4, 1.2, 1, "#c9c4b6"],
+            [2, 1, 0.7, 0.7, 0.9, "#8a5a48"]
+          ]
+        },
+        "fronts": {
+          "l1": {
+            "frame": "#d9d5c8",
+            "floors": [[4, 1.4, 1.7, [2, 5, 8, 11, 14.4]]],
+            "shop": {
+              "high": 2.9,
+              "wood": "#4a4642",
+              "goods": "electrical",
+              "openings": [
+                ["W", 0.8, 4],
+                ["D", 4.5, 5.6],
+                ["W", 6.2, 9.4],
+                ["W", 10.4, 13, 0.55, "furniture"],
+                ["D", 13.4, 14.5],
+                ["W", 14.9, 16.9, 0.55, "furniture"]
+              ]
+            },
+            "awnings": [
+              [0.6, 5, 3, "#e2b0a4"],
+              [9.9, 16.9, 3, "#e2b0a4"]
+            ]
+          },
+          "g1": {},
+          "g-1": {
+            "floors": [[4, 1.4, 1.6, [10]]],
+            "frame": "#efebe0"
+          },
+          "l-1": {
+            "floors": [
+              [1, 1.4, 1.6, 4],
+              [4, 1.4, 1.6, 4]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ]
+}
