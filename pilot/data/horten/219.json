@@ -1,0 +1,193 @@
+{
+  "id": "HORTEN-219",
+  "title": "Storgata 78, hvitt hus med stor takark",
+  "facts": [
+    "Hvitt trehus med lyst grått tak og en bred ark mot hagen, på hjørnet av Rasmussens gate",
+    "Hartmann Hansen hadde adresse her fra 1956 til 1965, og i 1959 ble loftet innredet",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/3e2a732abda5e41556851379f1b8fcbd)",
+    "Gjengangeren 31. oktober 1959 og 24. februar 1965 (nb.no)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Når huset ble bygd",
+    "Hva slags virksomhet Hartmann Hansen drev",
+    "Forsiden mot Storgata er antatt"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1351.8,
+        3008,
+        1.1,
+        11,
+        9.3,
+        3.3,
+        7.2
+      ],
+      "shape": "gable",
+      "wall": "#e4e1d8",
+      "roof": "#aaa39a",
+      "street": "l-1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            -2,
+            0.6,
+            "brick"
+          ]
+        ],
+        "dormers": [
+          {
+            "at": -0.4,
+            "width": 4.6,
+            "sill": 3.4,
+            "eave": 5,
+            "ridge": 6.9,
+            "shape": "gable",
+            "features": [
+              [
+                "T",
+                0.25,
+                3.85,
+                1.35,
+                0.8
+              ],
+              [
+                "T",
+                0.5,
+                3.85,
+                1.35,
+                0.8
+              ],
+              [
+                "T",
+                0.75,
+                3.85,
+                1.35,
+                0.8
+              ]
+            ]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": 1.6,
+            "to": 4.4,
+            "out": 1.6,
+            "high": 3,
+            "low": 2.5,
+            "roof": "lean",
+            "features": [
+              [
+                "D",
+                0.5,
+                0.2,
+                2,
+                0.9
+              ]
+            ]
+          }
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2,
+                  5,
+                  9
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.6,
+              "wood": "#6b4a38",
+              "openings": [
+                [
+                  "D",
+                  6.4,
+                  7.4
+                ]
+              ]
+            }
+          },
+          "l1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2,
+                  4.6
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.8,
+                  6.4
+                ]
+              ],
+              [
+                3.9,
+                1.3,
+                1.05,
+                4.6
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.8,
+                  6.4
+                ]
+              ],
+              [
+                3.9,
+                1.3,
+                1.05,
+                4.6
+              ]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      [
+        "broadleaf",
+        1346.6,
+        3015.4,
+        5
+      ]
+    ]
+  }
+}
