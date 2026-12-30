@@ -1,0 +1,174 @@
+{
+  "id": "HORTEN-230",
+  "title": "Storgata 99 A, hvitt hus bak trærne",
+  "facts": [
+    "Hvitt trehus med oransje tegltak og takark, delvis skjult bak trær på hjørnet",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/6ab122cb0558d60751c0859974d545a8)",
+    "Gjengangeren 24. oktober 1963 (nb.no)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Sidene som ikke synes på bildene, er antatt"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1234,
+        2861,
+        1.18,
+        11.3,
+        8.6,
+        3.6,
+        7.6
+      ],
+      "shape": "gable",
+      "wall": "#dfe0dc",
+      "roof": "#82584a",
+      "street": "l1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            -2,
+            0.4,
+            "brick"
+          ],
+          [
+            2,
+            0.4,
+            "brick"
+          ]
+        ],
+        "dormers": [
+          {
+            "at": 0,
+            "width": 3.6,
+            "sill": 3.7,
+            "eave": 5.2,
+            "ridge": 7.3,
+            "shape": "gable",
+            "features": [
+              [
+                "T",
+                0.3333333333333333,
+                4.15,
+                1.35,
+                1
+              ],
+              [
+                "T",
+                0.6666666666666666,
+                4.15,
+                1.35,
+                1
+              ]
+            ]
+          }
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  1.9,
+                  9.4
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.6,
+              "wood": "#6b4a38",
+              "openings": [
+                [
+                  "D",
+                  5.1,
+                  6.1
+                ]
+              ]
+            }
+          },
+          "l1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  1.9,
+                  5.65,
+                  9.4
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.4,
+                  6.2
+                ]
+              ],
+              [
+                3.9,
+                1.2,
+                1.05,
+                [
+                  4.3
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.4,
+                  6.2
+                ]
+              ],
+              [
+                3.9,
+                1.2,
+                1.05,
+                [
+                  4.3
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      [
+        "broadleaf",
+        1241,
+        2857.6,
+        6
+      ]
+    ]
+  }
+}
