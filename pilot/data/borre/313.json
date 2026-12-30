@@ -1,0 +1,48 @@
+{
+  "id": "BORRE-313",
+  "title": "Tomannsbolig i Fogdeveien",
+  "from": "1964-05-18",
+  "facts": [
+    "I juni 1959 var det skogkant og beite her. På flyfotoet fra 18. mai 1964 kaster huset en lang skygge, så det hadde to etasjer",
+    "To små bygg med lyst, flatt tak står foran, mot veien",
+    "Plass, størrelse og takform er lest av flyfotoet. Farger, høyde og vinduer er antatt"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 128831 og 128833 fra 24. juni 1959 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964, 0,17 m per bildepunkt (norgeibilder.no)",
+    "Dagens bygningsomriss og adresse (OpenStreetMap og Kartverket)"
+  ],
+  "missing": ["Når huset ble bygd", "Hvem som bygde", "Bilder fra bakken"],
+  "basis": "map",
+  "address": "Fogdeveien 35",
+  "property": "13/87 og 13/97",
+  "buildings": [
+    {
+      "box": [-501.6, -430.6, 0.785, 13.0, 8.4, 5.4, 7.6],
+      "shape": "gable",
+      "wall": "#dcd8c8",
+      "roof": "#85827b",
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[-2.6, 0.2, "brick"]]
+      }
+    },
+    {
+      "box": [-495.6, -433.6, 0.785, 4.6, 3.4, 2.3, 2.5],
+      "shape": "flat",
+      "wall": "#dcd8c8",
+      "roof": "#c4c1b6",
+      "isOutbuilding": true
+    },
+    {
+      "box": [-501.4, -439.4, 0.785, 4.8, 3.4, 2.3, 2.5],
+      "shape": "flat",
+      "wall": "#dcd8c8",
+      "roof": "#c4c1b6",
+      "isOutbuilding": true
+    }
+  ],
+  "garden": {
+    "isNew": true
+  }
+}
