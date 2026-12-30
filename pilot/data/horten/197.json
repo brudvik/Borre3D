@@ -1,0 +1,166 @@
+{
+  "id": "HORTEN-197",
+  "title": "Langgata 33, hvitt hus med to balkonger",
+  "facts": [
+    "Hvitpusset hus i to etasjer og kjeller, med grått valmtak og balkonger i enden mot hagen",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ce96ae132965664a304eead402c5d1d3)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Når huset ble bygd",
+    "Sidene som ikke synes på bildene, er antatt"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1470.8,
+        3185.3,
+        -0.55,
+        19.4,
+        10,
+        6,
+        9
+      ],
+      "shape": "hip",
+      "wall": "#dcd9d0",
+      "roof": "#a29d95",
+      "street": "l-1",
+      "parts": {
+        "plinth": 1,
+        "chimneys": [
+          [
+            2,
+            0,
+            "brick"
+          ]
+        ],
+        "wallKind": 5,
+        "fronts": {
+          "l1": {
+            "floors": [
+              [
+                1.2,
+                1.9,
+                1.4,
+                [
+                  3,
+                  6.6,
+                  11,
+                  15.6
+                ]
+              ],
+              [
+                4.4,
+                1.4,
+                1.2,
+                [
+                  3,
+                  6.6,
+                  11,
+                  15.6
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "l-1": {
+            "floors": [
+              [
+                1.2,
+                1.9,
+                1.4,
+                [
+                  3,
+                  7,
+                  15.6
+                ]
+              ],
+              [
+                4.4,
+                1.4,
+                1.2,
+                [
+                  3,
+                  7,
+                  11,
+                  15.6
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.6,
+              "wood": "#5b4a3c",
+              "openings": [
+                [
+                  "D",
+                  10.4,
+                  11.4
+                ]
+              ]
+            }
+          },
+          "g-1": {
+            "floors": [
+              [
+                1.0,
+                1.9,
+                1.4,
+                [
+                  2.4,
+                  7.6
+                ]
+              ],
+              [
+                4.4,
+                1.4,
+                1.05,
+                [
+                  2.4,
+                  7.6
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "canopies": [
+              [
+                1.4,
+                4.2,
+                3.6,
+                1.3,
+                "#d8d4ca"
+              ]
+            ]
+          },
+          "g1": {
+            "floors": [
+              [
+                1.0,
+                1.9,
+                1.4,
+                [
+                  3,
+                  7
+                ]
+              ],
+              [
+                4.4,
+                1.4,
+                1.05,
+                [
+                  3,
+                  7
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ]
+}
