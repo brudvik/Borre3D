@@ -1,0 +1,173 @@
+{
+  "id": "HORTEN-199",
+  "title": "Storgata 64, Stabell Kolonial",
+  "facts": [
+    "Hvitt trehus med teglrødt tak og bred takark mot hagen, på hjørnet av Salmakergata",
+    "Stabell Kolonial åpnet her 2. mars 1964. Det var kolonialbutikk i huset før det også",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/992d20ff1491330e15072f21a295b5cb)",
+    "Gjengangeren 2. mars 1964 og 4. mai 1964 (nb.no)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Når huset ble bygd",
+    "Forsiden mot Storgata",
+    "Skiltene er tegnet etter navnet i annonsene. Ingen bilder viser hvordan de så ut"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1407.8,
+        3142.6,
+        1.2,
+        12.3,
+        8.8,
+        3.8,
+        7.6
+      ],
+      "shape": "gable",
+      "wall": "#dedacb",
+      "roof": "#885748",
+      "street": "l-1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            2.4,
+            0.6,
+            "brick"
+          ]
+        ],
+        "dormers": [
+          {
+            "at": -0.4,
+            "width": 4.4,
+            "sill": 3.9,
+            "eave": 5.8,
+            "ridge": 7.4,
+            "shape": "gable",
+            "features": [
+              [
+                "T",
+                0.3333333333333333,
+                4.35,
+                1.35,
+                0.9
+              ],
+              [
+                "T",
+                0.6666666666666666,
+                4.35,
+                1.35,
+                0.9
+              ]
+            ],
+            "roofColour": "#7f584d"
+          }
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.7,
+              "wood": "#3f5a46",
+              "openings": [
+                [
+                  "W",
+                  0.8,
+                  3.8
+                ],
+                [
+                  "D",
+                  4.2,
+                  5.2
+                ],
+                [
+                  "W",
+                  5.6,
+                  8.6
+                ],
+                [
+                  "w",
+                  9.8,
+                  11.2
+                ]
+              ]
+            },
+            "signs": [
+              [
+                "STABELL KOLONIAL",
+                0.9,
+                8.6,
+                2.85,
+                0.5,
+                "#e9e2cb",
+                "#2f5a3a"
+              ]
+            ]
+          },
+          "l1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2,
+                  5,
+                  9.8
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.4,
+                  6.4
+                ]
+              ],
+              [
+                4.3,
+                1.3,
+                1.05,
+                4.4
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.4,
+                  6.4
+                ]
+              ],
+              [
+                4.3,
+                1.3,
+                1.05,
+                4.4
+              ]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ]
+}
