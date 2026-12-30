@@ -1,0 +1,428 @@
+{
+  "id": "HORTEN-290",
+  "title": "Storgata 149, Evensens gartneri",
+  "facts": [
+    "Hvitt våningshus med brunt tak, rødt uthus med tegltak, to drivhus, en hvit fyringsbygning med høy teglpipe, og lange rader med hundrevis av drivbenkeglass",
+    "Mot Storgata lå en stor plen, et felt med gule blomster og hvitt gjerde. Gartneriet hadde rundt 200 kvadratmeter drivhus. Bensinstasjonen som siden sto her, kom senere",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/2c82c35db30c3743ecc483191614731c)",
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/8d5f2520e5b49c4deeaadb2f4f569e81)",
+    "Lodd flyfoto 18. mai 1964, ©norgeibilder.no",
+    "Gjengangeren 1. juni 1961 og 23. desember 1964 (nb.no)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Hva som ble dyrket i hver benk",
+    "Når huset ble bygd",
+    "Baksidene er antatt"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        848.6,
+        2424.4,
+        0.66,
+        12,
+        7,
+        3.4,
+        6.8
+      ],
+      "shape": "gable",
+      "wall": "#e6e4da",
+      "roof": "#6d4f47",
+      "street": "l1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            1.6,
+            0.2,
+            "brick"
+          ]
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -5.6,
+            "to": 0.4,
+            "out": 4,
+            "high": 5.8,
+            "low": 3.6,
+            "roof": "gable",
+            "features": [
+              [
+                "T",
+                0.5,
+                1.1,
+                1.3,
+                1.7
+              ],
+              [
+                "T",
+                0.5,
+                4,
+                0.8,
+                0.8
+              ]
+            ]
+          }
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  1.9,
+                  6.0,
+                  10.1
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "l1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  1.9,
+                  6.0,
+                  10.1
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.6,
+              "wood": "#6b4a38",
+              "openings": [
+                [
+                  "D",
+                  7.5,
+                  8.5
+                ]
+              ]
+            }
+          },
+          "g1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.4,
+                  4.6
+                ]
+              ],
+              [
+                3.9,
+                1.2,
+                1.05,
+                [
+                  3.5
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.4,
+                  4.6
+                ]
+              ],
+              [
+                3.9,
+                1.2,
+                1.05,
+                [
+                  3.5
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    },
+    {
+      "box": [
+        836,
+        2433.4,
+        0.62,
+        16.4,
+        6.4,
+        2.9,
+        5.6
+      ],
+      "shape": "gable",
+      "wall": "#8a3432",
+      "roof": "#7f4b41",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            0,
+            0.4,
+            "white"
+          ]
+        ],
+        "fronts": {
+          "l1": {
+            "floors": [
+              [
+                1.0,
+                1,
+                1,
+                [
+                  3,
+                  8
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.3,
+              "wood": "#d6d2c6",
+              "openings": [
+                [
+                  "P",
+                  9.6,
+                  12
+                ]
+              ]
+            }
+          },
+          "l-1": {
+            "floors": [
+              [
+                1.0,
+                1.2,
+                0.9,
+                [
+                  4,
+                  12
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    },
+    {
+      "box": [
+        826.8,
+        2421.4,
+        -0.93,
+        8,
+        6,
+        3.6,
+        6
+      ],
+      "shape": "gable",
+      "wall": "#e2e0d6",
+      "roof": "#c9c9c2",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            2.4,
+            1,
+            "brick",
+            4
+          ]
+        ],
+        "fronts": {
+          "g1": {
+            "floors": [
+              [
+                0.8,
+                1.3,
+                1.4,
+                [
+                  1.6,
+                  4.2
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "l1": {
+            "floors": [
+              [
+                1.0,
+                1.2,
+                1.2,
+                [
+                  4
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "l-1": {},
+          "g-1": {}
+        }
+      }
+    }
+  ],
+  "garden": {
+    "glasshouses": [
+      [
+        [
+          812.4,
+          2407.4
+        ],
+        [
+          826.4,
+          2419
+        ],
+        5.6
+      ],
+      [
+        [
+          817,
+          2402.4
+        ],
+        [
+          831.4,
+          2414
+        ],
+        5.6
+      ]
+    ],
+    "hotbeds": [
+      [
+        828.2,
+        2404.4,
+        0.69,
+        17,
+        [
+          -5.4,
+          -3.2,
+          -1,
+          1.2,
+          3.4
+        ]
+      ],
+      [
+        818.6,
+        2441.4,
+        0.69,
+        18,
+        [
+          -6,
+          -3.8,
+          -1.6,
+          0.6,
+          2.8,
+          5
+        ]
+      ]
+    ],
+    "fences": [
+      [
+        [
+          [
+            873.6,
+            2404.4
+          ],
+          [
+            850,
+            2383.8
+          ]
+        ],
+        "boards",
+        1
+      ]
+    ],
+    "trees": [
+      [
+        "broadleaf",
+        848.4,
+        2392.6,
+        8
+      ],
+      [
+        "spruce",
+        842.6,
+        2387.4,
+        9
+      ],
+      [
+        "spruce",
+        839.6,
+        2384.6,
+        8.5
+      ],
+      [
+        "spruce",
+        858.6,
+        2435.4,
+        9
+      ],
+      [
+        "broadleaf",
+        854,
+        2438.6,
+        5
+      ]
+    ],
+    "hedges": [
+      [
+        [
+          [
+            846.6,
+            2413.6
+          ],
+          [
+            840.8,
+            2421
+          ]
+        ],
+        1.6,
+        1.8
+      ]
+    ],
+    "bushes": [
+      [
+        846.4,
+        2412.4,
+        2
+      ]
+    ],
+    "poles": [
+      [
+        873.4,
+        2406,
+        8
+      ],
+      [
+        862.4,
+        2394.4,
+        8
+      ]
+    ],
+    "washing": []
+  }
+}
