@@ -4,6 +4,7 @@
 import { carriesRailway } from '../core/bridges.js';
 import { SCENE, vec3 } from '../core/helpers.js';
 import { groundHeight } from '../core/terrain.js';
+import { ASPHALT_TOP, sunkInStreet } from './crossings.js';
 
 /**
  * Is the point on a bridge that carries the railway?
@@ -37,6 +38,8 @@ function layTrack(line) {
     const around = ground.slice(Math.max(0, i - 9), i + 10).filter((height) => height !== null);
     const level = around.reduce((sum, height) => sum + height, 0) / around.length;
     point[2] = Math.max(level, ground[i] === null ? -Infinity : ground[i] - 0.05);
+    const sunk = sunkInStreet(...point);
+    if (sunk) point[2] += (ground[i] - ASPHALT_TOP - point[2]) * sunk;
     point[3] = distance;
   });
   return points;

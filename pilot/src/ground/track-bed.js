@@ -5,7 +5,7 @@
  * point beside the track would cover the ballast.
  */
 import { smoothstep } from '../core/helpers.js';
-import { ASPHALT_TOP, besideCrossingRoad } from '../railway/crossings.js';
+import { ASPHALT_TOP, besideCrossingRoad, sunkInStreet } from '../railway/crossings.js';
 
 /** Metres from the middle of the track to the edge of the bed. The top of the ballast ends at 1.65 metres. */
 const BED_HALF_WIDTH = 1.8;
@@ -116,7 +116,9 @@ export function bedPoints(track, crossings) {
     for (let line = 0; line < LINES; line++) {
       const across = BED_HALF_WIDTH * ((2 * line) / (LINES - 1) - 1);
       const place = [x - Math.sin(angle) * across, y + Math.cos(angle) * across];
-      points.push([...place, level + highestAt(crossings, ...place)]);
+      const highest = highestAt(crossings, ...place);
+      const sunk = sunkInStreet(x, y);
+      points.push([...place, level + highest + (ASPHALT_TOP + 0.01 - highest) * sunk]);
     }
   }
   return points;

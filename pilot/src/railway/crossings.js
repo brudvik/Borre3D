@@ -38,5 +38,17 @@ export function besideCrossingRoad({ at, width, heading }, x, y) {
   return Math.abs(dy * Math.cos(heading) - dx * Math.sin(heading)) - width / 2;
 }
 
+/**
+ * How much of the track by the harbour in Horten is sunk in the street: 0 where it lies on ballast, and 1 where only
+ * the top of the rails shows, from the end of the station and past Bilhuset (aerial photo of 1964).
+ *
+ * @param {number} x - metres east of the origin
+ * @param {number} y - metres north of the origin
+ */
+export function sunkInStreet(x, y) {
+  const share = x > 1795 ? Math.max(0, Math.min(1, (y - 3264) / 18)) : 0;
+  return share * share * (3 - 2 * share);
+}
+
 /** Every level crossing, with the width of the road in metres. */
 export const LEVEL_CROSSINGS = [RAVEIEN_CROSSING, ...OPEN_CROSSINGS.map((at) => ({ at, width: 5.2 }))];
