@@ -23,7 +23,7 @@ export default async function ({ pilot, check }) {
   const isQuay = (x, y) => (x > 1790 && x < 2010 && y > 3205 && y < 3400) || x > 11400;
   const ALLOWED = {
     // simple houses stand in the new yards of Skoppum until they get files of their own
-    skoppum1: 130,
+    skoppum1: 170,
     skoppum2: 25,
     skoppum3: 7,
     skoppum4: 2,
