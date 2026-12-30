@@ -1,0 +1,24 @@
+{
+  "id": "HORTEN-334",
+  "title": "Uthuset bak Torvgaten 9 og 11",
+  "facts": [
+    "Lavt uthus med røde porter i gården. Det ble revet våren 1964, sammen med husene på tomta, for å gi plass til en bensinstasjon",
+    "Da veggen mot Handelsstandens gård kom til syne, sto årstallet 1895 på den"
+  ],
+  "sources": [
+    "Gjengangeren 11. april 1964, s. 8 (Nasjonalbiblioteket)",
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ad0b8715b313660445959426397b3173)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no). Der er uthuset borte"
+  ],
+  "missing": ["Dagen det ble revet. Avisen omtalte det 11. april 1964"],
+  "basis": "photo",
+  "to": "1964-04-11",
+  "buildings": [
+    {
+      "box": [1575.7, 3845.7, 0.838, 10, 6, 2.4, 3.2],
+      "shape": "gable",
+      "wall": "#6a2f2b",
+      "roof": "#8d8b84"
+    }
+  ]
+}
