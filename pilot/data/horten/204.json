@@ -1,0 +1,163 @@
+{
+  "id": "HORTEN-204",
+  "title": "Storgata 65, huset med reklamemaleri på gavlen",
+  "facts": [
+    "Høyt, kremhvitt trehus i to etasjer med rødbrunt tak. På murgavlen mot sør satt en stor, malt plakat i svart, hvitt og rødt, og det var et butikkvindu mot gata",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/992d20ff1491330e15072f21a295b5cb)",
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ce96ae132965664a304eead402c5d1d3)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Hva som sto på plakaten. Bildet er for grovt til å leses, og ordet er antatt",
+    "Hva slags butikk det var, og om den var der i 1964",
+    "Når huset ble bygd"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1417.4,
+        3212.6,
+        1.1,
+        13.1,
+        9.3,
+        5.9,
+        9
+      ],
+      "shape": "gable",
+      "wall": "#ddd6c3",
+      "roof": "#774f47",
+      "street": "l1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            2.4,
+            0.6,
+            "dark"
+          ]
+        ],
+        "gableColour": "#c4b9a6",
+        "fronts": {
+          "l1": {
+            "floors": [
+              [
+                1.1,
+                1.1,
+                1.5,
+                [
+                  2.4,
+                  9.5,
+                  11.4
+                ]
+              ],
+              [
+                3.8,
+                1.6,
+                1.1,
+                [
+                  2.5,
+                  4.9,
+                  6.8,
+                  10.6
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.7,
+              "wood": "#4a4038",
+              "openings": [
+                [
+                  "W",
+                  4.4,
+                  7
+                ],
+                [
+                  "D",
+                  7.6,
+                  8.6
+                ]
+              ]
+            }
+          },
+          "g-1": {
+            "floors": [
+              [
+                6.2,
+                1.1,
+                1.05,
+                4.6
+              ]
+            ],
+            "frame": "#efebe0",
+            "signs": [
+              [
+                "KAFFE",
+                6.4,
+                8.6,
+                1.5,
+                1.9,
+                "#2b2f3a",
+                "#c9574a",
+                "plain"
+              ]
+            ]
+          },
+          "g1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.5,
+                [
+                  3,
+                  6.4
+                ]
+              ],
+              [
+                3.8,
+                1.5,
+                1.05,
+                [
+                  3,
+                  6.4
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "l-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  3,
+                  7,
+                  10.6
+                ]
+              ],
+              [
+                3.8,
+                1.4,
+                1.05,
+                [
+                  3,
+                  7,
+                  10.6
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ]
+}
