@@ -198,7 +198,9 @@ export function westTile(x, y, margin = 0, wholeTiles = false) {
  * @param {number} [margin] - margin in metres; negative widens the area
  */
 export function insideDetailed(x, y, margin = 0) {
-  return insideNear(x, y, margin) || insidePark(x, y, margin) || !!westTile(x, y, margin);
+  if (insideNear(x, y, margin) || insidePark(x, y, margin) || westTile(x, y, margin)) return true;
+  // near the edge of a tile, but with another tile beside it
+  return margin > 0 && isCovered(x, y, margin);
 }
 
 /**
