@@ -1,0 +1,318 @@
+{
+  "id": "HORTEN-237",
+  "title": "Storgata 90, Leketøyhuset",
+  "facts": [
+    "Hvitt trehus i to etasjer med valmet, oransjebrunt tak på hjørnet av sidegata, og et langt, lavt hus i hagen bak",
+    "Leketøyhuset åpnet her 18. april 1964, en måned før flyfotoet ble tatt. Butikken lå rett overfor Horten Dampfarveri",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/9ab9c9dd263912505be41c6359bfb58f)",
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/1b9c27210a9e397fd30a20419f457a3d)",
+    "Gjengangeren 18. april 1964 og 30. juni 1964 (nb.no)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Når huset ble bygd",
+    "Forsiden mot Storgata. Bildene viser bare baksiden",
+    "Skiltene er tegnet etter navnet i annonsene. Ingen bilder viser hvordan de så ut"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1300.2,
+        2915.2,
+        0.99,
+        12.4,
+        9.8,
+        6,
+        9
+      ],
+      "shape": "hip",
+      "wall": "#e2dfd4",
+      "roof": "#80564a",
+      "street": "l-1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            0.4,
+            0.4,
+            "white"
+          ]
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": 1.8,
+            "to": 5.4,
+            "out": 2.2,
+            "high": 5.8,
+            "low": 4.8,
+            "roof": "gable",
+            "features": [
+              [
+                "T",
+                0.3,
+                3.4,
+                1,
+                0.9
+              ],
+              [
+                "T",
+                0.7,
+                3.4,
+                1,
+                0.9
+              ]
+            ]
+          }
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                3.9,
+                1.4,
+                1.05,
+                [
+                  2,
+                  5,
+                  8,
+                  10.6
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.8,
+              "wood": "#24507a",
+              "openings": [
+                [
+                  "W",
+                  0.7,
+                  3.9
+                ],
+                [
+                  "D",
+                  4.4,
+                  5.4
+                ],
+                [
+                  "W",
+                  5.9,
+                  9.1
+                ],
+                [
+                  "w",
+                  10,
+                  11.2,
+                  1
+                ]
+              ]
+            },
+            "signs": [
+              [
+                "LEKETØYHUSET",
+                0.9,
+                9,
+                2.95,
+                0.55,
+                "#c9372f",
+                "#f7e9b0",
+                "plain"
+              ]
+            ]
+          },
+          "l1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  1.9,
+                  4.77,
+                  7.63,
+                  10.5
+                ]
+              ],
+              [
+                3.85,
+                1.4,
+                1.05,
+                [
+                  1.9,
+                  4.77,
+                  7.63,
+                  10.5
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.4,
+                  7.4
+                ]
+              ],
+              [
+                3.85,
+                1.4,
+                1.05,
+                [
+                  2.4,
+                  7.4
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.4,
+                  7.4
+                ]
+              ],
+              [
+                3.85,
+                1.4,
+                1.05,
+                [
+                  2.4,
+                  7.4
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    },
+    {
+      "box": [
+        1316.4,
+        2908.4,
+        1.09,
+        14,
+        6.4,
+        3,
+        5.8
+      ],
+      "shape": "gable",
+      "wall": "#d9d6cc",
+      "roof": "#4f4744",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            2,
+            0,
+            "brick"
+          ]
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  1.9,
+                  5.3,
+                  8.7,
+                  12.1
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.6,
+              "wood": "#6b4a38",
+              "openings": [
+                [
+                  "D",
+                  6.5,
+                  7.5
+                ]
+              ]
+            }
+          },
+          "l1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  1.9,
+                  5.3,
+                  8.7,
+                  12.1
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  3.2
+                ]
+              ],
+              [
+                3.9,
+                1.12,
+                1.05,
+                [
+                  3.2
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  3.2
+                ]
+              ],
+              [
+                3.9,
+                1.12,
+                1.05,
+                [
+                  3.2
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ]
+}
