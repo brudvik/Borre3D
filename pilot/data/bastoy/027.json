@@ -1,0 +1,90 @@
+{
+  "id": "BASTOY-027",
+  "title": "Hvitt hus ved bekken",
+  "facts": [
+    "Hvit villa med kryssende gavler ved veien til Fjordgløtt",
+    "Et lengre rødbrunt skjul lå i skogen bak"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Fargefoto fra Widerøe, 1970 (204252, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 25. mai 1957 (106316, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 16. juni 1951 (032159 og 032160, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 1947 (BK-4027, Nasjonalbiblioteket, falt i det fri)"
+  ],
+  "missing": ["Hvem huset var bygd for, og når", "Veggene mot nord og vest"],
+  "basis": "photo",
+  "colours": "Hvitt panel og grått tak",
+  "buildings": [
+    {
+      "box": [3646.8, -648.4, 1.53, 13.6, 9.6, 4.2, 8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#94918a",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": [
+          [-3.4, 0, "brick"],
+          [3, 0, "brick"]
+        ],
+        "wings": [
+          {
+            "from": -2.2,
+            "to": 3,
+            "out": 1,
+            "eave": 4.4,
+            "ridge": 7,
+            "features": [
+              ["D", 0.5, 0.5],
+              ["T", 0.5, 3.8]
+            ]
+          },
+          {
+            "back": true,
+            "from": -3,
+            "to": 2.6,
+            "out": 0.8,
+            "eave": 4.4,
+            "ridge": 7,
+            "features": [
+              ["T", 0.3, 1],
+              ["T", 0.7, 1],
+              ["T", 0.5, 3.9]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1],
+          ["T", 0.24, 1],
+          ["T", 0.82, 1]
+        ],
+        "l-1": [
+          ["T", 0.12, 1],
+          ["T", 0.88, 1]
+        ],
+        "g-1": [
+          ["T", 0.27, 1],
+          ["T", 0.73, 1],
+          ["T", 0.35, 4.2, 0.9, 1.2],
+          ["T", 0.65, 4.2, 0.9, 1.2]
+        ],
+        "g1": [
+          ["T", 0.27, 1],
+          ["T", 0.73, 1],
+          ["T", 0.5, 4.2]
+        ]
+      }
+    },
+    {
+      "box": [3627.6, -676.4, 1.571, 14.8, 5, 2.4, 3.8],
+      "shape": "gable",
+      "wall": "#5a3a33",
+      "roof": "#6b635a",
+      "isOutbuilding": true
+    }
+  ]
+}
