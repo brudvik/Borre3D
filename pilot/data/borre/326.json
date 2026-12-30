@@ -1,0 +1,38 @@
+{
+  "id": "BORRE-326",
+  "title": "Hytte ved Glenneveien",
+  "facts": [
+    "En liten hytte med svært lyst tak i skogkanten på flyfotoet fra 18. mai 1964",
+    "Vegger, farge og vinduer er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964, 0,17 m per bildepunkt (norgeibilder.no)"
+  ],
+  "missing": ["Hvem som eide hytta", "Når den ble bygd og når den forsvant", "Bilder fra bakken"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-1022.6, -382.4, -0.55, 6.2, 5.4, 2.4, 3.8],
+      "shape": "gable",
+      "wall": "#6b4a36",
+      "roof": "#d2cfc4",
+      "parts": {
+        "plinth": 0.3,
+        "boarded": true,
+        "chimneys": [[1.2, 0.3, "brick"]]
+      },
+      "walls": {
+        "l1": [
+          ["S", 0.25, 0.9, 0.9, 1],
+          ["D", 0.7, 0.2]
+        ],
+        "l-1": [
+          ["S", 0.3, 0.9, 0.9, 1],
+          ["S", 0.7, 0.9, 0.9, 1]
+        ],
+        "g1": [["S", 0.5, 0.9, 1.1, 1]],
+        "g-1": [["S", 0.5, 0.9, 0.9, 1]]
+      }
+    }
+  ]
+}
