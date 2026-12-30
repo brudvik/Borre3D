@@ -2,33 +2,51 @@
   "id": "HORTEN-008",
   "title": "Lager på nordre kai i Horten",
   "facts": [
-    "Plass, størrelse og tak er målt i flyfotoet fra 1954",
-    "Fargen er antatt"
+    "Langt lager ved kaia, lyseblått med mørkt tak",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra 18. mai 1964"
   ],
   "sources": [
-    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)"
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Fargefoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/32de14efc54d0adec60b6232e666e077)",
+    "Skråfoto fra Widerøe, 20. april 1961 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/84833b6ba15cafc454e9608d06eec9cf)",
+    "Skråfoto fra Widerøe, 30. august 1965 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/41926f709a3b7484172225457b7d1fd4)"
   ],
-  "missing": [
-    "Hvem som brukte lageret",
-    "Farge og vinduer"
-  ],
-  "basis": "photo",
+  "missing": ["Navnet på bedriften, og når huset ble bygd"],
+  "basis": "drawn",
   "buildings": [
     {
-      "box": [
-        2001.6,
-        3379.4,
-        -0.646,
-        25.2,
-        13.2,
-        4.4,
-        7.4
-      ],
-      "base": 1.95,
+      "box": [2001.3, 3378.2, -0.646, 27, 12, 3.6, 6.2],
       "shape": "gable",
-      "wall": "#8a4034",
-      "roof": "#4d4a47",
-      "drawn": true
+      "wall": "#b7c9d6",
+      "roof": "#474750",
+      "base": 1.95,
+      "street": "l1",
+      "parts": {
+        "plinth": 0.35,
+        "chimneys": [[9.5, 1.5, "brick"]],
+        "wallKind": 1,
+        "boarded": true,
+        "fronts": {
+          "l1": {
+            "floors": [[1.2, 1.1, 1.0, [3, 8, 19, 24]]],
+            "frame": "#efebe0",
+            "panels": [[11.5, 14.5, 0, 2.8, "#6a4028"]]
+          },
+          "l-1": {
+            "floors": [[1.2, 1.1, 1.2, [2.5, 9, 17, 23]]],
+            "frame": "#efebe0",
+            "panels": [[12, 15, 0, 2.8, "#6a4028"]]
+          },
+          "g1": {
+            "floors": [[1.2, 1.0, 1.1, [2.6]]],
+            "frame": "#efebe0",
+            "panels": [[7.4, 8.4, 0, 2.1, "#5a6a74"]]
+          },
+          "g-1": {
+            "floors": []
+          }
+        }
+      }
     }
   ]
 }
