@@ -1,0 +1,96 @@
+{
+  "id": "HORTEN-082",
+  "title": "Høyt, hvitt hus i Apotekergata",
+  "facts": [
+    "Huset hadde to høye etasjer og loft, med hvit gavl mot havna. Mot gården sto et grått, uhøvlet tilbygg i tre etasjer",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/3272da8e357bcd063e8f620888ce6cb5)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hvem som bodde i huset, og når det ble bygd", "Sidene som ikke synes på bildet, er antatt"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [1858.8, 3520.2, -0.7, 13, 10, 6.3, 10.4],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#73716e",
+      "street": "l-1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [-3, 0, "brick"],
+          [0, 0, "brick"]
+        ],
+        "gableColour": "#eceae2",
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [1.0, 1.5, 1.05, [1.8, 4.4, 9, 11.6]],
+              [4.1, 1.5, 1.05, [1.8, 4.4, 6.6, 9, 11.6]]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.6,
+              "wood": "#5a3b28",
+              "openings": [["D", 6.2, 7.2]]
+            }
+          },
+          "g1": {
+            "floors": [
+              [1.0, 1.5, 1.05, [8]],
+              [4.1, 1.6, 1.1, [2.2, 8]],
+              [7.2, 1.1, 1.1, [5]]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [1.0, 1.5, 1.05, 2],
+              [4.1, 1.5, 1, 2]
+            ],
+            "frame": "#efebe0"
+          },
+          "l1": {}
+        }
+      }
+    },
+    {
+      "box": [1853.9, 3514.4, -0.7, 9, 5.4, 7.2, 7.8],
+      "shape": "flat",
+      "wall": "#6d6a66",
+      "roof": "#73716e",
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.4,
+        "wallKind": 1,
+        "flat": {
+          "edge": "#73716e",
+          "high": 0.15,
+          "over": 0.3
+        },
+        "fronts": {
+          "g1": {
+            "floors": [
+              [3.8, 1.2, 0.9, [1.6]],
+              [1, 1.2, 0.9, [3.6]]
+            ],
+            "frame": "#efebe0"
+          },
+          "l1": {
+            "floors": [
+              [1, 1.2, 0.9, 2],
+              [3.8, 1.2, 0.9, 2]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {},
+          "l-1": {}
+        }
+      }
+    }
+  ]
+}
