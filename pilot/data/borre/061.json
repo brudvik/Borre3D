@@ -1,0 +1,40 @@
+{
+  "id": "BORRE-061",
+  "title": "Uthus",
+  "facts": [
+    "Et lavt, hvitt uthus bak butikken, med tegltak og to brede vinduer høyt på gavlen mot sør",
+    "Porten og sidene mot gårdsplassen er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes fargebilder nr. 2594 og 2595 fra 19. juli 1960",
+    "Widerøes fargefoto nr. 136524 fra 14. juli 1964 (Nasjonalbiblioteket)"
+  ],
+  "missing": ["Hva bygningen ble brukt til", "Når den ble bygd"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-43.7, -26.0, 1.134, 9.6, 6.8, 2.7, 4.9],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "red",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.25
+      },
+      "walls": {
+        "l1": [],
+        "g-1": [
+          ["G", 0.33, 1.55, 1.6, 0.6],
+          ["G", 0.67, 1.55, 1.6, 0.6]
+        ],
+        "l-1": [
+          ["L", 0.3, 0.05, 2.4, 2.1],
+          ["D", 0.72, 0.05]
+        ],
+        "g1": [["k", 0.5, 1.5, 0.8, 0.7]]
+      }
+    }
+  ]
+}
