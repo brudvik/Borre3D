@@ -1,0 +1,319 @@
+{
+  "id": "HORTEN-261",
+  "title": "Storgata 117 A, Galant frukt og tobakk",
+  "facts": [
+    "Hvitt trehus i to etasjer med grått valmtak og hvitt listverk, med butikkvinduer mot Storgata og inngang i hjørnet mot Heimdals gate",
+    "Galant solgte frukt og tobakk her i 1961. På bildet fra 1960 henger det røde reklameskilt ved døra",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/b344d3ef5660b6102e40b93e89a4fe11)",
+    "Gjengangeren 18. mars 1961 (nb.no)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Om Galant fortsatt holdt til her i mai 1964",
+    "Når huset ble bygd",
+    "Skiltene er tegnet etter navnet i annonsene. Ingen bilder viser hvordan de så ut",
+    "Vestsiden er antatt"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1121,
+        2704.3,
+        0.75,
+        11.6,
+        11,
+        5.9,
+        8.6
+      ],
+      "shape": "hip",
+      "wall": "#e4e1d6",
+      "roof": "#757168",
+      "street": "l1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            1.6,
+            2,
+            "white"
+          ]
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  1.9,
+                  5.8,
+                  9.7
+                ]
+              ],
+              [
+                3.85,
+                1.4,
+                1.05,
+                [
+                  1.9,
+                  5.8,
+                  9.7
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "l1": {
+            "floors": [
+              [
+                3.9,
+                1.4,
+                1.8,
+                [
+                  2,
+                  5.8,
+                  9.4
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "panels": [
+              [
+                0,
+                11.6,
+                3.25,
+                3.42,
+                "#cfcaba"
+              ]
+            ],
+            "shop": {
+              "high": 2.8,
+              "wood": "#d9d4c4",
+              "openings": [
+                [
+                  "w",
+                  0.8,
+                  2.8,
+                  0.9
+                ],
+                [
+                  "w",
+                  4,
+                  6.6,
+                  0.9
+                ],
+                [
+                  "W",
+                  7.4,
+                  9.6
+                ],
+                [
+                  "D",
+                  10,
+                  11
+                ]
+              ]
+            },
+            "signs": [
+              [
+                "GALANT",
+                7.2,
+                11,
+                2.86,
+                0.36,
+                "#b8322c",
+                "#f4efe2"
+              ],
+              [
+                "Coca-Cola",
+                11.05,
+                11.5,
+                1.2,
+                0.45,
+                "#c62f2a",
+                "#f4efe2"
+              ]
+            ]
+          },
+          "g1": {
+            "floors": [
+              [
+                3.9,
+                1.4,
+                1.4,
+                [
+                  3,
+                  8
+                ]
+              ],
+              [
+                1.4,
+                1.1,
+                1.4,
+                [
+                  8
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.6,
+              "wood": "#6b4a38",
+              "openings": [
+                [
+                  "D",
+                  1.9,
+                  2.9
+                ]
+              ]
+            }
+          },
+          "g-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.4,
+                  5.5,
+                  8.6
+                ]
+              ],
+              [
+                3.85,
+                1.4,
+                1.05,
+                [
+                  2.4,
+                  5.5,
+                  8.6
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    },
+    {
+      "box": [
+        1104,
+        2712,
+        0.87,
+        13,
+        9,
+        3,
+        4.8
+      ],
+      "shape": "hip",
+      "wall": "#a59d8f",
+      "roof": "#7d7a74",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  1.9,
+                  4.97,
+                  8.03,
+                  11.1
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "l1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  1.9,
+                  4.97,
+                  8.03,
+                  11.1
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.4,
+                  6.6
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.4,
+                  6.6
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [
+            1127.6,
+            2710.6
+          ],
+          [
+            1129.6,
+            2705.2
+          ]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [
+            1117.6,
+            2697.4
+          ],
+          [
+            1108.6,
+            2705.4
+          ]
+        ],
+        "boards",
+        0.9
+      ]
+    ]
+  }
+}
