@@ -1,0 +1,67 @@
+{
+  "id": "BASTOY-016",
+  "title": "Hus 17A",
+  "facts": [
+    "Et av husene fra tiden da øya var gårder, før staten kjøpte den i 1898",
+    "Bygd omkring 1830 og pusset opp i 1958",
+    "Bolig for ansatte på skolen"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Fargefoto fra Widerøe, 9. august 1965 (157699 og 157700, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 25. mai 1957 (106316, Nasjonalbiblioteket, falt i det fri)",
+    "Statsbyggs verneplan for Bastøy fengsel (kompleks 2574, regjeringen.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)",
+    "Høyder fra laserskanning (© Kartverket)"
+  ],
+  "missing": ["Fargene er fra august 1965, året etter dagen modellen viser"],
+  "basis": "photo",
+  "colours": "Hvitt panel og lyst tak",
+  "buildings": [
+    {
+      "box": [3828.3, -215.3, 1.435, 12.6, 9.4, 3.6, 6.2],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#bdbab0",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.4,
+        "boarded": true,
+        "chimneys": [[1, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -3,
+            "to": 1.4,
+            "out": 2.6,
+            "high": 3.2,
+            "low": 2.5,
+            "roof": "lean",
+            "features": [
+              ["D", 0.3, 0.4],
+              ["T", 0.72, 1]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "g-1": [
+          ["T", 0.25, 1],
+          ["T", 0.72, 1],
+          ["T", 0.5, 3.7, 1, 1.2]
+        ],
+        "l-1": [
+          ["T", 0.2, 1],
+          ["T", 0.5, 1],
+          ["T", 0.8, 1]
+        ],
+        "l1": [["T", 0.88, 1]],
+        "g1": [
+          ["T", 0.3, 1],
+          ["T", 0.7, 1],
+          ["T", 0.5, 3.7, 1, 1.2]
+        ]
+      }
+    }
+  ]
+}
