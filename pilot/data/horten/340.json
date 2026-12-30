@@ -1,0 +1,51 @@
+{
+  "id": "HORTEN-340",
+  "title": "Dammen i Lystlunden",
+  "facts": [
+    "Svanene bodde i det lille mørke huset på øya. På et bilde fra 1961 har de fått tre unger",
+    "Fontenen sto midt i dammen, med en høy stråle",
+    "Et lavt gjerde av netting holdt barna borte fra vannet",
+    "Dammen, øya og stien rundt er målt i flyfotoet fra 18. mai 1964"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Fargefoto fra Normann, 1958 (P-2-C-4, Nasjonalbiblioteket, falt i det fri): svane, fontene, svanehus og gjerde",
+    "Fargefoto fra Normann, 1961 (P-2-C-9, Nasjonalbiblioteket, falt i det fri): svaner med unger"
+  ],
+  "missing": [
+    "Når dammen ble gravd",
+    "Hvor gjerdet gikk rundt hele dammen",
+    "Om svanene var der akkurat denne dagen"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [1823.2, 3943.8, 0.35, 1.5, 1.35, 0.7, 0.8],
+      "shape": "flat",
+      "wall": "#3b2d25",
+      "roof": "#3b2d25",
+      "drawn": true,
+      "isOutbuilding": true
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["lightBroadleaf", 1822.4, 3946.6, 5.6],
+      ["lightBroadleaf", 1824.9, 3949.8, 6.4]
+    ],
+    "bushes": [
+      ["bush", 1821, 3949.8, 1.2],
+      ["bush", 1825.6, 3945.4, 1]
+    ],
+    "benches": [
+      [1860.2, 3926, 1.5, 1.9, "white"],
+      [1856.6, 3946, 1.95, 1.9, "white"],
+      [1804.6, 3946, -1.5, 1.9, "white"],
+      [1923.6, 3829, -1.45, 1.9, "white"],
+      [1924.2, 3836.4, -1.5, 1.9, "white"],
+      [1923.8, 3844, -1.6, 1.9, "white"],
+      [1923.2, 3851, -1.6, 1.9, "white"],
+      [1922.4, 3858, -1.7, 1.9, "white"]
+    ]
+  }
+}

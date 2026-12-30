@@ -12,6 +12,7 @@ import { setUpMarket } from './market.js';
 import { buildMethodistChurch } from './methodist-church.js';
 import { buildSavingsBank } from './savings-bank.js';
 import { lightGravelPitch } from './pitch-lamps.js';
+import { buildPond } from './pond.js';
 import { buildSportsHouse } from './sports-house.js';
 import { buildSquareThings } from './square-things.js';
 import { buildStadium } from './stadium.js';
@@ -93,5 +94,6 @@ export function buildHortenTown() {
   buildSportsHouse();
   lightGravelPitch();
   buildTennisCourts();
+  buildPond();
   standCars(TORGET_CARS, sharedTile(1700, 3740));
 }

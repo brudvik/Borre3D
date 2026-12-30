@@ -3,6 +3,7 @@
  */
 import { weather } from '../weather/conditions.js';
 import { state } from '../core/state.js';
+import { updatePond } from '../horten/pond.js';
 import { buildBirds, updateBirds } from './birds.js';
 import { buildLivestock, updateLivestock } from './livestock.js';
 import { buildSmoke, updateSmoke } from './smoke.js';
@@ -30,4 +31,5 @@ export function updateLife(dt) {
   // birds take shelter from the rain, and are not seen in fog
   updateBirds(time, !state.photoMode && weather.rain < 0.4 && weather.mist < 0.6);
   updateLivestock(time, dt, !state.photoMode);
+  updatePond(time);
 }

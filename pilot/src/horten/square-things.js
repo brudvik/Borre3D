@@ -2,8 +2,8 @@
  * @file The small things around Torget and in Lystlunden: the kiosk, the war memorial, the bust with its flower bed,
  * and the music pavilion.
  *
- * The kiosk is from aerial photos of 1964. The place and size of the pavilion are from the photo of 1954, and what
- * it looked like is assumed.
+ * The kiosk is from aerial photos of 1964. The place of the pavilion is from the photo of 1954, and what it looked like
+ * from a colour photo of 1958.
  */
 import { signTexture } from '../core/building-parts.js';
 import { paint, standardMaterial } from '../core/materials.js';
@@ -99,38 +99,34 @@ function buildBust() {
   build.obstruct(0, 1.2, 2.7, 1.4);
 }
 
-/** The music pavilion: a floor with eight posts and a pointed roof. */
+/** The music pavilion: eight posts on a high floor with a parapet, under a dome of slates. */
 function buildMusicPavilion() {
-  const { build, length, eaves, trim, deep } = startHouse('HORTEN-057');
+  const { build, length, eaves, ridge, trim, deep } = startHouse('HORTEN-057');
   const radius = length / 2;
-  const eight = (top, bottom, high, mat, Y) =>
-    build.add(new THREE.CylinderGeometry(top, bottom, high, 8), mat, 0, Y, 0, 0, Math.PI / 8);
-  eight(radius, radius, deep + 0.9, paint('#d8d3c2', { kind: 1 }), 0.9 - (deep + 0.9) / 2);
-  eight(radius + 0.12, radius + 0.12, 0.12, trim, 0.94);
+  const [parapet, floor] = [1.85, 0.95];
+  const wall = paint('#d9d5c8', { kind: 1, side: 2 });
+  const eight = (top, bottom, high, mat, Y, isOpen = false) =>
+    build.add(...[new THREE.CylinderGeometry(top, bottom, high, 8, 1, isOpen), mat, 0, Y, 0, 0, Math.PI / 8]);
+  eight(radius - 0.1, radius - 0.1, deep + floor, paint('#8f8c86', { kind: STONE.hewn }), (floor - deep) / 2);
+  eight(radius, radius, parapet - 0.35, wall, (parapet + 0.35) / 2, true);
+  eight(radius - 0.08, radius - 0.08, parapet - 0.35, wall, (parapet + 0.35) / 2, true);
+  const side = 2 * radius * Math.sin(Math.PI / 8);
+  const reach = radius * Math.cos(Math.PI / 8);
   for (let i = 0; i < 8; i++) {
     const turn = (Math.PI * i) / 4;
-    const [X, Z] = [Math.cos(turn) * (radius - 0.25), Math.sin(turn) * (radius - 0.25)];
-    build.box(0.18, eaves - 0.9, 0.18, trim, X, 1, Z, 0, -turn, 0);
-    if (i == 2) continue; // the way in
+    const [X, Z] = [Math.cos(turn) * (radius - 0.06), Math.sin(turn) * (radius - 0.06)];
+    build.box(0.2, eaves - parapet, 0.2, trim, X, parapet, Z, 0, -turn);
     const middle = turn + Math.PI / 8;
-    const reach = (radius - 0.25) * Math.cos(Math.PI / 8);
-    for (const Y of [1.35, 1.9])
-      build.box(
-        0.07,
-        0.08,
-        2 * (radius - 0.25) * Math.sin(Math.PI / 8),
-        trim,
-        Math.cos(middle) * reach,
-        Y,
-        Math.sin(middle) * reach,
-        0,
-        -middle,
-        0,
-      );
+    const [east, south] = [Math.cos(middle) * reach, Math.sin(middle) * reach];
+    build.box(0.16, 0.09, side + 0.06, trim, east, parapet, south, 0, -middle);
+    build.box(0.22, 0.3, side + 0.1, trim, east, eaves - 0.3, south, 0, -middle);
   }
-  eight(radius + 0.35, radius + 0.35, 0.3, trim, eaves + 0.12);
-  eight(0.35, radius + 0.7, 2.1, paint('#7c7f78', { kind: 3 }), eaves + 1.3);
-  eight(0.05, 0.38, 0.9, trim, eaves + 2.8);
+  const dome = new THREE.SphereGeometry(1, 8, 12, 0, Math.PI * 2, 0, Math.PI / 2);
+  dome.scale(radius + 0.35, ridge - eaves, radius + 0.35);
+  const facets = dome.toNonIndexed();
+  facets.computeVertexNormals();
+  build.add(facets, paint('#8d9296', { kind: 3, side: 2 }), 0, eaves, 0);
+  eight(0.12, 0.3, 0.35, trim, ridge + 0.1);
   build.obstruct(0, 0, radius, radius);
 }
 
