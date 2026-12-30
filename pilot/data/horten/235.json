@@ -1,0 +1,354 @@
+{
+  "id": "HORTEN-235",
+  "title": "Storgata 94, Hjemkjøp",
+  "facts": [
+    "Hvitt trehus med balkong mot gården, og et langt forretningsbygg i to etasjer med flatt tak bak",
+    "Hjemkjøp solgte kolonialvarer på bestilling, og averterte med tre telefonnumre 12. mai 1964. I 1960 sto det en blå varebil i gården. Huset var en gammel kjøpmannsgård, og i 1954 var det radioforretning her",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/bf51b983e4567ad7221f1a05b64c911b)",
+    "Gjengangeren 20. november 1963 og 12. mai 1964 (nb.no)",
+    "Borreminne 2009, s. 58 (borreminne.com)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Når huset ble bygd",
+    "Forsiden mot Storgata. Bildene viser bare baksiden",
+    "Skiltene er tegnet etter navnet i annonsene. Ingen bilder viser hvordan de så ut"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1262.4,
+        2859.6,
+        1.04,
+        9.6,
+        8.4,
+        5.4,
+        8.6
+      ],
+      "shape": "gable",
+      "wall": "#e2ded2",
+      "roof": "#6b4f49",
+      "street": "l-1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            -2,
+            -0.4,
+            "dark"
+          ]
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": 1.4,
+            "to": 4.4,
+            "out": 1.8,
+            "high": 6,
+            "low": 5.2,
+            "roof": "lean",
+            "features": [
+              [
+                "T",
+                0.5,
+                3.6,
+                1,
+                0.8
+              ]
+            ]
+          }
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                3.8,
+                1.4,
+                1.05,
+                [
+                  2,
+                  4.8,
+                  7.6
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.8,
+              "wood": "#3f5a46",
+              "openings": [
+                [
+                  "W",
+                  0.7,
+                  3.4
+                ],
+                [
+                  "D",
+                  3.9,
+                  4.9
+                ],
+                [
+                  "W",
+                  5.4,
+                  8.6
+                ]
+              ]
+            },
+            "signs": [
+              [
+                "HJEMKJØP",
+                2,
+                7.6,
+                2.95,
+                0.5,
+                "#2f5a3a",
+                "#f1eee6",
+                "plain"
+              ]
+            ]
+          },
+          "l1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.6
+                ]
+              ],
+              [
+                3.8,
+                1.4,
+                1.05,
+                [
+                  2.6
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "canopies": [
+              [
+                1.4,
+                6,
+                3.1,
+                1.2,
+                "#d8d4c8"
+              ]
+            ],
+            "panels": [
+              [
+                1.4,
+                6,
+                3.2,
+                4,
+                "#d8d4c8"
+              ]
+            ]
+          },
+          "g1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.4,
+                  6.0
+                ]
+              ],
+              [
+                3.85,
+                1.4,
+                1.05,
+                [
+                  2.4,
+                  6.0
+                ]
+              ],
+              [
+                6.65,
+                1.2,
+                1.05,
+                [
+                  4.2
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.4,
+                  6.0
+                ]
+              ],
+              [
+                3.85,
+                1.4,
+                1.05,
+                [
+                  2.4,
+                  6.0
+                ]
+              ],
+              [
+                6.65,
+                1.2,
+                1.05,
+                [
+                  4.2
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    },
+    {
+      "box": [
+        1278.6,
+        2857.6,
+        -0.43,
+        19.4,
+        7.4,
+        6.2,
+        6.4
+      ],
+      "shape": "flat",
+      "wall": "#d6d2c6",
+      "roof": "#85868a",
+      "parts": {
+        "plinth": 0.2,
+        "wallKind": 5,
+        "chimneys": [
+          [
+            1,
+            1,
+            "zinc"
+          ]
+        ],
+        "flat": {
+          "edge": "#93a8ba",
+          "high": 0.3,
+          "over": 0.1
+        },
+        "fronts": {
+          "l1": {
+            "floors": [
+              [
+                1.6,
+                1.2,
+                1.1,
+                [
+                  4,
+                  6.6
+                ]
+              ],
+              [
+                3.9,
+                1.3,
+                1.7,
+                [
+                  2,
+                  4.8,
+                  10.4,
+                  13,
+                  15.8
+                ]
+              ]
+            ],
+            "frame": "#6d6458",
+            "shop": {
+              "high": 2.6,
+              "wood": "#6a5a48",
+              "openings": [
+                [
+                  "P",
+                  8.8,
+                  11.4
+                ],
+                [
+                  "D",
+                  13,
+                  14
+                ]
+              ]
+            },
+            "canopies": [
+              [
+                8.2,
+                12,
+                2.9,
+                1.6,
+                "#d6d2c6"
+              ]
+            ]
+          },
+          "g1": {
+            "floors": [
+              [
+                1.6,
+                1.3,
+                0.6,
+                [
+                  2,
+                  5.2
+                ]
+              ],
+              [
+                3.9,
+                1.3,
+                1.8,
+                [
+                  2,
+                  5.2
+                ]
+              ]
+            ],
+            "frame": "#cdbb84"
+          },
+          "l-1": {
+            "floors": [
+              [
+                3.9,
+                1.2,
+                1.4,
+                [
+                  3,
+                  7,
+                  11,
+                  15
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {}
+        }
+      }
+    }
+  ],
+  "garden": {
+    "cars": [
+      [
+        1273.6,
+        2849.6,
+        "van",
+        "#4d7d9e",
+        60
+      ]
+    ]
+  }
+}
