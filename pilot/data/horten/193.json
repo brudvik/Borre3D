@@ -1,0 +1,232 @@
+{
+  "id": "HORTEN-193",
+  "title": "Storgata 56, Solberg sport og Iris Frukt og Tobakk",
+  "facts": [
+    "Hvitpusset murgård i tre etasjer med brannmurer i begge ender, og terrasse over bakgården",
+    "Ernst Solberg solgte sportsutstyr, barnevogner og hagemøbler. Her var også Iris Frukt og Tobakk og malerfirmaet A. Ødegaard & Sønn",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ce96ae132965664a304eead402c5d1d3)",
+    "Gjengangeren 22. september 1961, 17. juli 1964 og 24. desember 1964 (nb.no)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Når huset ble bygd",
+    "Forsiden mot Storgata. Bildene viser bare baksiden",
+    "Skiltene er tegnet etter navnet i annonsene. Ingen bilder viser hvordan de så ut",
+    "Hvilken butikk som lå på hvilken side"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1461,
+        3230.6,
+        0.985,
+        18.2,
+        16.4,
+        9.2,
+        11.8
+      ],
+      "shape": "gable",
+      "wall": "#e3ddcc",
+      "roof": "#8f8a82",
+      "street": "l-1",
+      "parts": {
+        "plinth": 0.4,
+        "chimneys": [
+          [
+            -5,
+            1.5,
+            "dark"
+          ],
+          [
+            -1.4,
+            0,
+            "dark"
+          ],
+          [
+            6.6,
+            1,
+            "dark"
+          ]
+        ],
+        "wallKind": 5,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -1,
+            "to": 8.6,
+            "out": 3.6,
+            "high": 3.3,
+            "low": 3.3,
+            "roof": "flat",
+            "features": [
+              [
+                "T",
+                0.6,
+                1.2,
+                1.2,
+                0.9
+              ]
+            ]
+          }
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                4.2,
+                1.6,
+                1.5,
+                [
+                  2,
+                  5,
+                  8,
+                  11,
+                  14,
+                  16.6
+                ]
+              ],
+              [
+                7,
+                1.6,
+                1.5,
+                [
+                  2,
+                  5,
+                  8,
+                  11,
+                  14,
+                  16.6
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 3,
+              "wood": "#5b5147",
+              "openings": [
+                [
+                  "W",
+                  0.6,
+                  4.4
+                ],
+                [
+                  "D",
+                  4.8,
+                  5.8
+                ],
+                [
+                  "W",
+                  6.2,
+                  8.8
+                ],
+                [
+                  "D",
+                  9.2,
+                  10.2
+                ],
+                [
+                  "W",
+                  10.6,
+                  12.8
+                ],
+                [
+                  "D",
+                  13.2,
+                  14.1
+                ],
+                [
+                  "W",
+                  14.5,
+                  17.6
+                ]
+              ]
+            },
+            "signs": [
+              [
+                "ERNST SOLBERG",
+                0.8,
+                8.6,
+                3.12,
+                0.55,
+                "#24406b",
+                "#f1eee6"
+              ],
+              [
+                "IRIS FRUKT OG TOBAKK",
+                10.4,
+                17.6,
+                3.12,
+                0.5,
+                "#e9e2cb",
+                "#3f6b3a"
+              ]
+            ]
+          },
+          "l1": {
+            "floors": [
+              [
+                4.2,
+                1.3,
+                1.8,
+                [
+                  2.1,
+                  5.6
+                ]
+              ],
+              [
+                4.2,
+                1.5,
+                1.7,
+                [
+                  11.8,
+                  15.4
+                ]
+              ],
+              [
+                4.2,
+                1.4,
+                0.9,
+                [
+                  8.7
+                ]
+              ],
+              [
+                7,
+                1.4,
+                1.8,
+                [
+                  2.1,
+                  5.6
+                ]
+              ],
+              [
+                7,
+                1.5,
+                0.9,
+                [
+                  8.7
+                ]
+              ],
+              [
+                7,
+                1.5,
+                1.7,
+                [
+                  11.8,
+                  15.4
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    }
+  ]
+}
