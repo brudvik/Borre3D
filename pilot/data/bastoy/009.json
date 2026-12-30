@@ -1,0 +1,68 @@
+{
+  "id": "BASTOY-009",
+  "title": "Verkstedskurene i skogkanten",
+  "facts": ["Tre lange skur nord for snekkerverkstedet, med stabler av bord utenfor"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Fargefoto fra Widerøe, 9. august 1965 (157699 og 157700, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 16. juni 1951 (032159 og 032160, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 1947 (BK-4027, Nasjonalbiblioteket, falt i det fri)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)",
+    "Høyder fra laserskanning (© Kartverket)"
+  ],
+  "missing": ["Hva hvert skur ble brukt til", "Fargene er fra august 1965, året etter dagen modellen viser"],
+  "basis": "photo",
+  "colours": "Mørkt og rødt panel, med lyse tak",
+  "buildings": [
+    {
+      "box": [3854, -414.8, 1.556, 12.8, 5.4, 2.8, 4.6],
+      "shape": "gable",
+      "wall": "#7c2e33",
+      "roof": "#aaa79f",
+      "isOutbuilding": true,
+      "walls": {
+        "g-1": [["k", 0.72, 1.4, 0.8, 0.7, "#cfc3b5"]],
+        "g1": [["L", 0.5, 0.1, 2.2, 2.3, "#6a2a2e"]],
+        "l1": [],
+        "l-1": [["L", 0.4, 0.1, 2.2, 2.3, "#6a2a2e"]]
+      }
+    },
+    {
+      "box": [3841.6, -370.6, 1.735, 19.4, 8.6, 2.8, 4.2],
+      "shape": "gable",
+      "wall": "#8b867c",
+      "roof": "#aebdc6",
+      "isOutbuilding": true,
+      "walls": {
+        "l-1": [
+          ["L", 0.3, 0.1, 2.6, 2.4, "#6f6a62"],
+          ["k", 0.6, 1.3],
+          ["k", 0.8, 1.3]
+        ],
+        "l1": [
+          ["k", 0.2, 1.3],
+          ["k", 0.5, 1.3],
+          ["k", 0.8, 1.3]
+        ],
+        "g1": [],
+        "g-1": [["L", 0.5, 0.1, 2.6, 2.4, "#6f6a62"]]
+      }
+    },
+    {
+      "box": [3848.3, -345.2, 1.676, 19, 5.2, 2.5, 3.9],
+      "shape": "gable",
+      "wall": "#6d665c",
+      "roof": "#8f8d86",
+      "isOutbuilding": true,
+      "walls": {
+        "l1": [],
+        "l-1": [
+          ["L", 0.25, 0.1, 2.4, 2.2, "#5c564e"],
+          ["L", 0.7, 0.1, 2.4, 2.2, "#5c564e"]
+        ],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ]
+}
