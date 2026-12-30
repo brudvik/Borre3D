@@ -2,6 +2,9 @@
   "id": "HORTEN-014",
   "title": "Storgata 19",
   "facts": [
+    "I andre etasje til høyre lå kafeen Fylkingen, bak de brede vinduene. På fargefotoet henger det gule gardiner der, og et lyseblått skilt under dem",
+    "Foran butikkene sto det frukt og grønt i kasser på fortauet",
+    "Farger, vinduer, dører og markiser er tegnet etter Widerøes fargefoto fra 19. juli 1960",
     "Funksjonalistisk murgård med flatt tak, tårn med tallet 19 og et høyt felt av glassbyggerstein",
     "Taket ble lagt da flyfotoet ble tatt i juni 1954. Filmen fra 1958 viser gården ferdig, med et skilt for Blue Master over butikken",
     "Landhandler C. F. W. Larsen begynte i et eldre hus på tomta i 1855"
@@ -10,26 +13,21 @@
     "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
     "Filmen «Flåteparaden for HM Kongen, Horten 1958» (Forsvarets historiske filmarkiv, YouTube)",
     "Huset slik det står i dag, sett fra gata",
-    "Hortenleksikon: «Larsen, C.F.W» (https://hortenleksikon.min-sky.org/artikkel/larsen-c-f-w)"
+    "Hortenleksikon: «Larsen, C.F.W» (https://hortenleksikon.min-sky.org/artikkel/larsen-c-f-w)",
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ee2919ffb93d9883d7394bba1c843013)",
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/b30c7a639ecdba05dec11f166ecc4e1f)",
+    "Endre Pedersen: «Det var da, det …», Borreminne 1989, s. 17–20"
   ],
   "missing": [
     "Arkitekten, og hvem som leide butikkene i 1960",
-    "Fargen: pussen er grå i dag"
+    "Hva det sto på det lyseblå skiltet. Teksten er antatt"
   ],
   "basis": "drawn",
   "buildings": [
     {
-      "box": [
-        1609.4,
-        3717.7,
-        1.019,
-        29.4,
-        17,
-        10.2,
-        13
-      ],
+      "box": [1609.4, 3717.7, 1.019, 29.4, 17, 10.2, 13],
       "shape": "flat",
-      "wall": "#c5c1b4",
+      "wall": "#dcd8ca",
       "roof": "#5a5753",
       "drawn": "near",
       "street": "l1"
