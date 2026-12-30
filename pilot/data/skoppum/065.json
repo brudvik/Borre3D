@@ -1,0 +1,27 @@
+{
+  "id": "SKOPPUM-065",
+  "title": "Hus på knausen",
+  "facts": ["Hus omgitt av fjell og fyllmasse, sør for svingen"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "address": "Langmyra 12",
+  "property": "47/11",
+  "buildings": [
+    {
+      "box": [-2914.0, 193.6, 0.192, 12.4, 9.4, 4, 7.2],
+      "shape": "gable",
+      "wall": "#d8d2c0",
+      "roof": "#8f8c86",
+      "parts": { "plinth": 0.7, "chimneys": [[0, 0, "brick"]] }
+    }
+  ],
+  "garden": {
+    "rocks": [[-2926.4, 206, 4, 2.5, 0.9, 0.3], [-2933.4, 200, 3, 2, 0.7, 0.9]],
+    "trees": [["spruce", -2904.4, 205, 11], ["spruce", -2937.4, 190, 11]]
+  },
+  "replaces": [[-2914.3, 195.7]]
+}
