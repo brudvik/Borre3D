@@ -4,6 +4,7 @@
  */
 import { obstacles } from '../core/meshes.js';
 import { state } from '../core/state.js';
+import { buildBastoy } from '../bastoy/bastoy.js';
 import { buildHortenTown } from '../horten/horten-town.js';
 import { buildTownLandmarks } from '../landmarks/town-landmarks.js';
 import { buildSimpleHouses } from './distant-houses.js';
@@ -73,6 +74,7 @@ export function buildTown() {
   buildTownGardens();
   buildTownLandmarks();
   buildHortenTown();
+  buildBastoy();
   const detailed = flushSharedTiles();
   for (const [key, { x, y, houses }] of simple)
     townTiles.push({
