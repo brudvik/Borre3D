@@ -1,0 +1,157 @@
+{
+  "id": "SKOPPUM-009",
+  "title": "Gården ved Skoppumbrua",
+  "facts": [
+    "Hvitt sveitserhus med glassveranda i to etasjer, et langt eldre hus og en stor låve på rekke",
+    "Hagen mot sør hadde flaggstang og frukttrær. Høyet ble slått på jordet mot landhandelen"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Skråfoto fra Widerøe, 1956 (BK-4527, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 17. september 1956 (104657, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 17. september 1956 (104656, Nasjonalbiblioteket, falt i det fri)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Navnet på gården", "Veggene mot vest"],
+  "basis": "photo",
+  "colours": "Hvite hus og rød låve",
+  "address": "Tokerødveien 13",
+  "property": "46/150",
+  "buildings": [
+    {
+      "box": [-2704.6, 435.4, 1.414, 10.2, 10.6, 5, 8.7],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#7a4a3c",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.7,
+        "chimneys": [[1, -0.4, "brick"]],
+        "wings": [
+          {
+            "from": -2.2,
+            "to": 1.8,
+            "out": 2.2,
+            "eave": 5.4,
+            "ridge": 7.6,
+            "features": [["G", 0.5, 3.6, 2.6, 1.4], ["G", 0.5, 1, 2.6, 1.5]]
+          }
+        ],
+        "dormers": [
+          {
+            "at": 0,
+            "width": 2.6,
+            "sill": 5.4,
+            "eave": 6.9,
+            "ridge": 7.9,
+            "back": true,
+            "features": [["T", 0.5, 5.6, 1, 1.1]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["T", 0.1, 1], ["T", 0.88, 1]],
+        "g1": [["T", 0.33, 4.6, 1.1, 1.5], ["T", 0.67, 4.6, 1.1, 1.5], ["T", 0.25, 1], ["T", 0.75, 1]],
+        "g-1": [["T", 0.33, 4.6, 1.1, 1.5], ["T", 0.67, 4.6, 1.1, 1.5], ["T", 0.25, 1], ["T", 0.75, 1]],
+        "l-1": [["D", 0.5, 0.6], ["T", 0.2, 1], ["T", 0.8, 1]]
+      }
+    },
+    {
+      "box": [-2702.6, 453, 1.431, 16.2, 7.2, 3, 5.9],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#6b4a40",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.4,
+        "chimneys": [[0, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": 2.4,
+            "to": 7.9,
+            "out": 4,
+            "high": 3.2,
+            "low": 2.5,
+            "roof": "lean",
+            "roofColour": "#aca9a1",
+            "features": [["T", 0.3, 0.9, 1, 1.2], ["D", 0.75, 0.1]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["T", 0.12, 1, 1, 1.3], ["D", 0.3, 0.3], ["T", 0.48, 1, 1, 1.3]],
+        "g1": [["X", 0.5, 3.3, 1, 1.3, "#e9e6db"]],
+        "g-1": [["T", 0.3, 1], ["T", 0.7, 1], ["T", 0.5, 3.5, 0.9, 1]],
+        "l-1": [["T", 0.2, 1], ["T", 0.5, 1], ["T", 0.8, 1]]
+      }
+    },
+    {
+      "box": [-2706.1, 472.2, -0.262, 24, 10.4, 6.9, 10.6],
+      "shape": "gable",
+      "wall": "#6f3230",
+      "roof": "#7a4a3c",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": 5,
+            "to": 11.4,
+            "out": 4.6,
+            "high": 3.8,
+            "low": 2.4,
+            "roof": "lean",
+            "features": [["L", 0.42, 0.1, 1.9, 2]]
+          }
+        ]
+      },
+      "walls": {
+        "g1": [
+          ["L", 0.42, 0.4, 3.4, 4.2],
+          ["k", 0.76, 4.6, 0.8, 1],
+          ["k", 0.92, 4.6, 0.8, 1],
+          ["X", 0.5, 7.6, 0.8, 1.1, "#e9e6db"]
+        ],
+        "l-1": [
+          ["X", 0.05, 5.3, 0.8, 1.1, "#e9e6db"],
+          ["X", 0.2, 5.3, 0.8, 1.1, "#e9e6db"],
+          ["X", 0.35, 5.3, 0.8, 1.1, "#e9e6db"],
+          ["X", 0.52, 5.3, 0.8, 1.1, "#e9e6db"],
+          ["X", 0.66, 5.3, 0.8, 1.1, "#e9e6db"],
+          ["X", 0.82, 5.3, 0.8, 1.1, "#e9e6db"],
+          ["X", 0.95, 5.3, 0.8, 1.1, "#e9e6db"]
+        ],
+        "l1": [
+          ["L", 0.3, 0.1, 3, 3],
+          ["L", 0.7, 0.1, 2.4, 2.4],
+          ["X", 0.1, 5.3, 0.8, 1.1, "#e9e6db"],
+          ["X", 0.5, 5.3, 0.8, 1.1, "#e9e6db"],
+          ["X", 0.9, 5.3, 0.8, 1.1, "#e9e6db"]
+        ],
+        "g-1": [["X", 0.5, 7.6, 0.8, 1.1, "#e9e6db"]]
+      }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[-2696.2, 421.6, 11]],
+    "hedges": [[[[-2696.4, 438.3], [-2681.9, 436.3], [-2682.9, 426.6], [-2698.4, 428.6]], 1, 0.7]],
+    "fences": [[[[-2689.4, 461], [-2688.4, 478]], "grey", 1.1]],
+    "poles": [[-2684.1, 463.4, 9], [-2667.7, 485.4, 9]],
+    "trees": [
+      ["fruit", -2715.4, 437, 4],
+      ["fruit", -2719.4, 427, 4],
+      ["fruit", -2711.4, 421, 4],
+      ["fruit", -2705.4, 418, 4],
+      ["fruit", -2718.4, 447, 4],
+      ["fruit", -2713.4, 452, 4],
+      ["fruit", -2703.4, 411, 4],
+      ["broadleaf", -2689.4, 449, 7],
+      ["birch", -2688.0, 468.5, 9]
+    ],
+    "bushes": [["bush", -2693.4, 474, 2.4], ["bush", -2690.4, 472, 2.2]]
+  },
+  "replaces": [[-2708, 473], [-2702, 453], [-2707, 437]]
+}
