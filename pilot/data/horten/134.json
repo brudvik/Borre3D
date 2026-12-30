@@ -1,0 +1,172 @@
+{
+  "id": "HORTEN-134",
+  "title": "Fabrikkbygningene ved nordre kai",
+  "facts": [
+    "Hvit fabrikk i to etasjer, med lavere bygninger bak og en høy skorstein av tegl",
+    "Fabrikken er tydelig på alle flyfoto fra 1960 til 1965, men ingen kilde vi har funnet, sier hva som ble laget her",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra 18. mai 1964"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Fargefoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/32de14efc54d0adec60b6232e666e077)",
+    "Skråfoto fra Widerøe, 20. april 1961 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/84833b6ba15cafc454e9608d06eec9cf)",
+    "Skråfoto fra Widerøe, 30. august 1965 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/41926f709a3b7484172225457b7d1fd4)"
+  ],
+  "missing": ["Navnet på bedriften, hva den laget, og når husene ble bygd", "Sidene mot vest er antatt"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [2005.4, 3423.5, 0.905, 30.5, 10.4, 7.0, 10],
+      "shape": "gable",
+      "wall": "#eceadd",
+      "roof": "#836760",
+      "street": "l1",
+      "parts": {
+        "plinth": 0.35,
+        "chimneys": [],
+        "wallKind": 5,
+        "boarded": false,
+        "fronts": {
+          "l1": {
+            "floors": [
+              [1.2, 1.5, 1.05, 11],
+              [4.4, 1.5, 1.05, 11]
+            ],
+            "frame": "#efebe0"
+          },
+          "l-1": {
+            "floors": [[4.6, 1.3, 1.05, 8]],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [1.2, 1.5, 1.05, 3],
+              [4.4, 1.5, 1.05, 3]
+            ],
+            "frame": "#efebe0",
+            "panels": []
+          },
+          "g1": {
+            "floors": []
+          }
+        }
+      }
+    },
+    {
+      "box": [2024.0, 3446.9, 0.905, 29, 11, 4.6, 7.6],
+      "shape": "gable",
+      "wall": "#eceadd",
+      "roof": "#c3beae",
+      "street": "l1",
+      "parts": {
+        "plinth": 0.35,
+        "chimneys": [
+          [11, 1.5, "brick"],
+          [-11, 1.5, "brick"]
+        ],
+        "wallKind": 5,
+        "boarded": false,
+        "fronts": {
+          "l1": {
+            "floors": [
+              [1.2, 1.5, 1.05, [2, 5.5, 9, 13, 17, 20.6, 24.6]],
+              [3.4, 0.7, 0.6, [23.4, 24.6, 25.8]]
+            ],
+            "frame": "#efebe0"
+          },
+          "l-1": {
+            "floors": [[1.2, 1.4, 1.05, 5]],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": []
+          },
+          "g-1": {
+            "floors": []
+          }
+        }
+      }
+    },
+    {
+      "box": [2037.7, 3460.7, -0.6657963267948965, 14.5, 9, 4.4, 6.1],
+      "shape": "gable",
+      "wall": "#b3c3cc",
+      "roof": "#bcc8c8",
+      "street": "g1",
+      "parts": {
+        "plinth": 0.35,
+        "chimneys": [],
+        "wallKind": 1,
+        "boarded": true,
+        "fronts": {
+          "g1": {
+            "floors": [],
+            "frame": "#efebe0",
+            "panels": [[0.6, 8.4, 0, 3.9, "#2c3033"]]
+          },
+          "l1": {
+            "floors": []
+          },
+          "l-1": {
+            "floors": []
+          },
+          "g-1": {
+            "floors": []
+          }
+        }
+      }
+    },
+    {
+      "box": [1993.6, 3433.0, 0.905, 30, 12.4, 5.4, 8.3],
+      "shape": "gable",
+      "wall": "#b3c3cc",
+      "roof": "#757b6e",
+      "street": "g1",
+      "parts": {
+        "plinth": 0.35,
+        "chimneys": [],
+        "wallKind": 1,
+        "boarded": true,
+        "fronts": {
+          "g1": {
+            "floors": [
+              [1.2, 2.3, 0.8, [2.2, 3.7]],
+              [3.6, 1.0, 0.9, [8.4, 9.9]]
+            ],
+            "frame": "#efebe0"
+          },
+          "l1": {
+            "floors": [[2.6, 1.3, 1.1, 6]],
+            "frame": "#efebe0"
+          },
+          "l-1": {
+            "floors": [[1.6, 1.6, 1.3, 7]],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [],
+            "frame": "#efebe0",
+            "panels": [[4.4, 8, 0, 3.6, "#5f6c74"]]
+          }
+        }
+      }
+    },
+    {
+      "box": [2002.8, 3430.6, 0.905, 1.7, 1.7, 14.3, 14.6],
+      "shape": "flat",
+      "wall": "#6e4a40",
+      "roof": "#3b3532",
+      "parts": {
+        "plinth": 0.35,
+        "chimneys": [],
+        "wallKind": 6,
+        "boarded": false,
+        "flat": {
+          "edge": "#4b3b36",
+          "high": 0.15
+        },
+        "fronts": {}
+      }
+    }
+  ]
+}
