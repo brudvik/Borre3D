@@ -1,0 +1,216 @@
+{
+  "id": "HORTEN-258",
+  "title": "Storgata 114, hvitt hus med flaggstang",
+  "facts": [
+    "Lavt, hvitt trehus med rødbrunt tak på høy grunnmur, et lite tilbygg med trapp, og en hage med flaggstang ut mot hjørnet av Rybergs gate",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/38baa3d979429c276f8fc42833713cea)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Forsiden mot Storgata. Bildene viser bare baksiden"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1106.4,
+        2655.2,
+        0.87,
+        13.4,
+        8.6,
+        3.7,
+        7.2
+      ],
+      "shape": "gable",
+      "wall": "#e4e1d8",
+      "roof": "#7f5448",
+      "street": "l-1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.8,
+        "chimneys": [
+          [
+            0.6,
+            0.4,
+            "white"
+          ]
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": 1.6,
+            "to": 5.4,
+            "out": 2.2,
+            "high": 4.2,
+            "low": 3.2,
+            "roof": "lean",
+            "features": [
+              [
+                "T",
+                0.7,
+                1.3,
+                1.4,
+                1
+              ],
+              [
+                "D",
+                0.25,
+                0.4,
+                2,
+                0.9
+              ]
+            ]
+          }
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                1.0,
+                1.5,
+                1.4,
+                [
+                  1.9,
+                  5.1,
+                  11.5
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.6,
+              "wood": "#6b4a38",
+              "openings": [
+                [
+                  "D",
+                  6.5,
+                  7.5
+                ]
+              ]
+            }
+          },
+          "l1": {
+            "floors": [
+              [
+                1.5,
+                1.5,
+                1.3,
+                [
+                  3,
+                  8
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [
+                1.0,
+                1.5,
+                1.4,
+                [
+                  2.4,
+                  6.2
+                ]
+              ],
+              [
+                4.3,
+                1.2,
+                1.05,
+                [
+                  4.3
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [
+                1.0,
+                1.5,
+                1.4,
+                [
+                  2.4,
+                  6.2
+                ]
+              ],
+              [
+                4.3,
+                1.2,
+                1.05,
+                [
+                  4.3
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ],
+  "garden": {
+    "flagpoles": [
+      [
+        1102.6,
+        2645.4,
+        9
+      ]
+    ],
+    "fences": [
+      [
+        [
+          [
+            1099,
+            2658.6
+          ],
+          [
+            1092,
+            2654
+          ],
+          [
+            1090,
+            2651
+          ],
+          [
+            1091.4,
+            2648
+          ],
+          [
+            1104.6,
+            2636.8
+          ]
+        ],
+        "boards",
+        1
+      ]
+    ],
+    "trees": [
+      [
+        "appleInBloom",
+        1098.6,
+        2651.4,
+        4.6
+      ],
+      [
+        "appleInBloom",
+        1114,
+        2643.4,
+        5.4
+      ],
+      [
+        "broadleaf",
+        1108.4,
+        2639.4,
+        5.5
+      ]
+    ]
+  }
+}
