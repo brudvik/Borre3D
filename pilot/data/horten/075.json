@@ -1,0 +1,166 @@
+{
+  "id": "HORTEN-075",
+  "title": "Forsamlingshuset i Falsens gate",
+  "facts": [
+    "Stort, pusset hus med høye vinduer og en trapp opp til en inngang med tak på søyler. Formen tyder på et forsamlingshus",
+    "Tegnet etter Widerøes fargefoto fra 1960"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/6c7c6a72a546f6d30f5cd2a29e0346b4)",
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/32de14efc54d0adec60b6232e666e077)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Hva huset ble brukt til. At det er et forsamlingshus, er antatt",
+    "Når huset ble bygd"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1724.5,
+        3334.8,
+        -0.3,
+        26,
+        13,
+        7,
+        12.2
+      ],
+      "shape": "gable",
+      "wall": "#b7b09c",
+      "roof": "#8a4b38",
+      "street": "l1",
+      "parts": {
+        "plinth": 2,
+        "chimneys": [
+          [
+            4,
+            0,
+            "brick"
+          ]
+        ],
+        "wallKind": 5,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -8.6,
+            "to": -5.2,
+            "out": 2.2,
+            "high": 4.9,
+            "low": 4.2,
+            "roof": "lean",
+            "features": [
+              [
+                "D",
+                0.5,
+                1.7,
+                2.2,
+                1.3
+              ]
+            ]
+          }
+        ],
+        "fronts": {
+          "l1": {
+            "frame": "#d8d2c0",
+            "floors": [
+              [
+                3.4,
+                2.2,
+                1.2,
+                [
+                  2.2
+                ]
+              ],
+              [
+                3.6,
+                1.8,
+                1.1,
+                [
+                  10.4,
+                  12.6,
+                  14.8,
+                  18.6
+                ]
+              ],
+              [
+                3.6,
+                1.8,
+                1.4,
+                [
+                  22.8
+                ]
+              ],
+              [
+                0.4,
+                1.1,
+                1.1,
+                [
+                  10.4,
+                  12.6,
+                  14.8,
+                  18.6
+                ]
+              ]
+            ]
+          },
+          "g1": {
+            "frame": "#d8d2c0",
+            "floors": [
+              [
+                3.6,
+                1.6,
+                1.1,
+                [
+                  3,
+                  10
+                ]
+              ],
+              [
+                7.6,
+                1.4,
+                1,
+                [
+                  5.2,
+                  7.8
+                ]
+              ]
+            ],
+            "shop": {
+              "high": 2.7,
+              "openings": [
+                [
+                  "G",
+                  5.4,
+                  8
+                ]
+              ]
+            }
+          },
+          "g-1": {
+            "frame": "#d8d2c0",
+            "floors": [
+              [
+                3.6,
+                1.6,
+                1.1,
+                3
+              ]
+            ]
+          },
+          "l-1": {
+            "frame": "#d8d2c0",
+            "floors": [
+              [
+                3.6,
+                1.8,
+                1.1,
+                7
+              ]
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
