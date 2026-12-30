@@ -1,0 +1,32 @@
+{
+  "id": "HORTEN-344",
+  "title": "Båthavna på Fyllinga",
+  "facts": [
+    "Lange brygger på peler, der småbåtene lå med baugen inn og tau til staker i vannet",
+    "Hver båt ligger der den lå på flyfotoet 18. mai 1964: om lag 130 på vannet og 50 på land",
+    "Ytterst på tverrbryggen sto et lite hus på en egen plattform"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no): bryggene, murene og båtene",
+    "Fargefoto av Normann, 1958 (P-2-C-3, Nasjonalbiblioteket, falt i det fri): bryggekanten, presenningene og tauene",
+    "Foto av Mittet, nr. 2069 og 2083 (Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra lufta, 20. april 1961 (Widerøe 138805, Nasjonalbiblioteket, falt i det fri)"
+  ],
+  "missing": [
+    "Fargene på båtene, og hvilke som hadde kahytt eller presenning. Det er antatt",
+    "Hva huset ytterst på bryggen ble brukt til. At det solgte bensin, er antatt",
+    "Når bryggene ble bygd"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [2374, 3710.8, -1.05, 9.2, 6.4, 2.4, 2.6],
+      "shape": "flat",
+      "wall": "#cfcabb",
+      "roof": "#77736a",
+      "drawn": true,
+      "base": 1.6
+    }
+  ],
+  "garden": {}
+}

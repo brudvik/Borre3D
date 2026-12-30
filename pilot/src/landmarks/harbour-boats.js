@@ -37,6 +37,7 @@ function boatEnd(boat, u) {
  * @param {Array[]} afloat - as for buildBoat
  * @param {Array[]} [ashore] - as for buildBoat
  * @param {Function} [tieUp] - called with the fleet, each boat afloat and its place
+ * @returns {THREE.Mesh} all of them
  */
 export function launchBoats(afloat, ashore = [], tieUp) {
   const fleet = createFleet();
@@ -52,7 +53,7 @@ export function launchBoats(afloat, ashore = [], tieUp) {
     fleet.add(buildBoat(boat, ground + 0.36), [x, y, angle], 0);
     obstacles.push([x, y, angle, long / 2, long * 0.17]);
   }
-  fleet.finish();
+  return fleet.finish();
 }
 
 /**

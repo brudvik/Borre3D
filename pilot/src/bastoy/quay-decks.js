@@ -38,7 +38,9 @@ export function layQuayDeck(build, [x, y, angle], [x0, x1, z0, z1], top) {
     const plank = ISLAND_PLANKS[Math.floor(quayWear() * ISLAND_PLANKS.length)];
     const [near, far] = [quayWear() * 0.07, quayWear() * 0.07];
     const X = x0 + (i + 0.5) * step;
-    build.box(step - 0.018, 0.07, z1 - z0 - near - far, plank, X, top - 0.07, (z0 + z1 + near - far) / 2);
+    const Z = (z0 + z1 + near - far) / 2;
+    // turned, so that the grain runs along the plank
+    build.box(z1 - z0 - near - far, 0.07, step - 0.018, plank, X, top - 0.07, Z, 0, Math.PI / 2);
   }
   const [X, Z] = [(x0 + x1) / 2, (z0 + z1) / 2];
   const [cos, sin] = [Math.cos(angle), Math.sin(angle)];

@@ -1,0 +1,43 @@
+{
+  "id": "HORTEN-345",
+  "title": "Bua på Fyllinga",
+  "facts": [
+    "Bu i to etasjer på bryggekanten ved trebrua",
+    "Den har stående bord og hvite vinduer. I 1958 var den grønnblå",
+    "Foran den sto det stabler med kasser"
+  ],
+  "sources": [
+    "Fargefoto av Normann, 1958 (P-2-C-3, Nasjonalbiblioteket, falt i det fri): gavlen mot sør",
+    "Foto av Mittet, nr. 2059 (Nasjonalbiblioteket, falt i det fri): veggene mot nord og øst, lampen og kassene",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Fargen er tegnet etter et bilde som er blitt lilla med årene",
+    "Hva bua ble brukt til. Kassene kan tyde på fisk",
+    "Veggen mot vest"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [2316.6, 3797.4, -1.155, 6.4, 4.9, 4.7, 5.8],
+      "shape": "gable",
+      "wall": "#7f9a93",
+      "roof": "#a19c90",
+      "isOutbuilding": true,
+      "base": 1.6,
+      "walls": {
+        "trim": "#e6e3d8",
+        "g1": [
+          ["S", 0.2, 0.9, 0.95, 1.15],
+          ["D", 0.5, 0.05, 1.1, 2, "#6d8780"],
+          ["S", 0.8, 0.9, 0.95, 1.15]
+        ],
+        "g-1": [],
+        "l1": [],
+        "l-1": [["L", 0.6, 0.05, 2, 2, "#6d8780"]]
+      },
+      "parts": { "wallKind": 1 }
+    }
+  ],
+  "garden": {}
+}

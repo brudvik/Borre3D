@@ -39,14 +39,17 @@ const LOOKS = [
   ['#bd8a3f', '#7a4c2a', '#dcd6c4', '#c99a52'],
 ];
 
-/** Blue canvas over a boat. */
-const BLUE_CANVAS = tone('#3f6d98');
+/** Canvas over a boat for the night, by kind: blue, or one of three pale ones. */
+const BOAT_COVERS = {
+  cover: [tone('#3f6d98')],
+  tarp: ['#9c9883', '#868a7b', '#a89f86'].map(tone),
+};
 
 /** The hood of an outboard motor. */
 const MOTOR_HOOD = tone('#d9dbd6');
 
 /** Has the boat no deck, so that one sees into it? */
-const isOpen = ([, , , , , kind]) => !kind || kind == 'dinghy' || kind == 'cover';
+const isOpen = ([, , , , , kind]) => !kind || kind == 'dinghy' || kind in BOAT_COVERS;
 
 /** A number in 0..1 that belongs to a boat, so that it looks the same every time. */
 const chance = ([x, y], n) => {
@@ -103,7 +106,8 @@ function fitOpenBoat(build, shape, boat, colours, add) {
     });
     add(skin(rows), i % 2 ? PINE : FLOORBOARD);
   }
-  const isCovered = boat[5] == 'cover';
+  const canvas = BOAT_COVERS[boat[5]];
+  const isCovered = Boolean(canvas);
   if (isCovered || (!boat[5] && chance(boat, 2) < 0.1)) {
     // canvas over a pole
     const cover = steps(-0.97, 0.97, 12).map((u) => {
@@ -114,7 +118,7 @@ function fitOpenBoat(build, shape, boat, colours, add) {
         t * (half + 0.03),
       ]);
     });
-    add(skin(cover), isCovered ? BLUE_CANVAS : CANVAS_COVER);
+    add(skin(cover), isCovered ? canvas[Math.floor(chance(boat, 6) * canvas.length)] : CANVAS_COVER);
     return;
   }
   const seat = depth * 0.74;
@@ -235,8 +239,8 @@ function fitDeckedBoat(build, shape, boat, colours, add) {
  * Builds one boat.
  *
  * @param {Array} boat - metres east and north, direction of the stem in degrees, length in metres, number of the
- *   colours in LOOKS, `mast`, `cabin` or `cutter` for boats with a deck, and `dinghy` or `cover` for open ones with
- *   a mast or under blue canvas
+ *   colours in LOOKS, `mast`, `cabin` or `cutter` for boats with a deck, and `dinghy`, `cover` or `tarp` for open ones
+ *   with a mast, or under blue or pale canvas
  * @param {number} keel - height of the keel above zero
  * @returns {Map} geometries by colour, in place
  */

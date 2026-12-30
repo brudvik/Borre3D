@@ -3,6 +3,7 @@
  */
 import { weather } from '../weather/conditions.js';
 import { state } from '../core/state.js';
+import { updateCanalHarbour } from '../horten/canal-harbour.js';
 import { updatePond } from '../horten/pond.js';
 import { buildBirds, updateBirds } from './birds.js';
 import { buildLivestock, updateLivestock } from './livestock.js';
@@ -32,4 +33,5 @@ export function updateLife(dt) {
   updateBirds(time, !state.photoMode && weather.rain < 0.4 && weather.mist < 0.6);
   updateLivestock(time, dt, !state.photoMode);
   updatePond(time);
+  updateCanalHarbour();
 }
