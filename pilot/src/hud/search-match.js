@@ -49,13 +49,16 @@ function fit(word, text) {
 }
 
 /**
- * Which of two equally good hits comes first: along a street by number, and else the shortest name.
+ * Which of two equally good hits comes first: along a street by number, and else by name.
  *
  * @param {Object} a - with title and address
  * @param {Object} b - with title and address
  */
 function inOrder(a, b) {
-  return a.address.localeCompare(b.address, 'nb', { numeric: true }) || a.title.length - b.title.length;
+  return (
+    a.address.localeCompare(b.address, 'nb', { numeric: true }) ||
+    a.title.localeCompare(b.title, 'nb', { numeric: true })
+  );
 }
 
 /**

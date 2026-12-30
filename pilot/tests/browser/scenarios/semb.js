@@ -145,7 +145,7 @@ const PARK_WALK = [
   ['the foot of the stairs', -481.5, 1890.2, 21.6],
   ['the end of the rose garden', -538.2, 1897.7, 19.6],
   ['the floor of the sunken court', -543.4, 1898.4, 18.26],
-  ['the gravel outside, past the fountain', -550.4, 1900.9, 18.1, [-545.4, 1900.8]],
+  ['the gravel outside, past the fountain', -550.4, 1900.9, 18.1, [-544, 1901]],
   ['the start of the avenue', -556, 1901, 17.9],
 ];
 

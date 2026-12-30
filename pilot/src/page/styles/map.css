@@ -75,4 +75,7 @@
     width: 44vw;
     height: calc(100dvh - var(--hud, 60px) - 16px);
   }
+  body:has(#map:not([hidden])) #hint {
+    display: none;
+  }
 }

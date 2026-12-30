@@ -9,6 +9,12 @@
   padding: 10px 18px 8px;
   background: #141c19;
 }
+@media (max-width: 860px), (max-height: 500px) and (pointer: coarse) {
+  #places #search-row {
+    margin: 0 -10px;
+    padding: 10px 10px 8px;
+  }
+}
 #search {
   flex: 1;
   min-width: 0;
