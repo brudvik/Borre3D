@@ -130,14 +130,15 @@ function raiseFlagpole([x, y, high]) {
 }
 
 /**
- * Puts up a football goal: white woodwork 7.32 by 2.44 metres, with stays behind that held the net.
+ * Puts up a football goal: white woodwork, 7.32 by 2.44 metres, with stays behind that held the net.
  *
- * @param {number[]} goal - metres east and north, and the angle of the goal line; the pitch is on the right of it
+ * @param {number[]} goal - metres east and north, the angle of the goal line, and the width of a smaller goal;
+ *   the pitch is on the right of it
  */
-function raiseGoal([x, y, angle]) {
+function raiseGoal([x, y, angle, wide = 7.44]) {
   const build = createBuilder(x, y, groundHeight(x, y), angle, sharedTile(x, y));
-  build.box(7.56, 0.12, 0.12, whitePaint, 0, 2.44, 0);
-  for (const side of [-3.72, 3.72]) {
+  build.box(wide + 0.12, 0.12, 0.12, whitePaint, 0, 2.44, 0);
+  for (const side of [-wide / 2, wide / 2]) {
     build.box(0.12, 2.94, 0.12, whitePaint, side, -0.5, 0);
     build.box(0.07, 0.07, 1.5, whitePaint, side, 2.44, -0.75);
     build.box(0.07, 2.94, 0.07, whitePaint, side, -0.5, -1.5);
