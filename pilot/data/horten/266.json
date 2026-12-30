@@ -1,0 +1,221 @@
+{
+  "id": "HORTEN-266",
+  "title": "Storgata 127, hvitt hus med tegltak",
+  "facts": [
+    "Hvitt trehus med oransje tegltak, steinmur under og hvitt stakittgjerde. Bak sto en hvit garasje med svart tak",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/44329484405f5c2eac37bcc2ffe8f4d1)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Sidene som ikke synes på bildene, er antatt"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1052.2,
+        2640.8,
+        0.85,
+        10.8,
+        8.8,
+        3.5,
+        7.2
+      ],
+      "shape": "gable",
+      "wall": "#e2e2dc",
+      "roof": "#8f5745",
+      "street": "l1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.6,
+        "chimneys": [
+          [
+            1,
+            0.6,
+            "brick"
+          ]
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                1.0,
+                1.3,
+                1.4,
+                [
+                  1.9,
+                  5.4,
+                  8.9
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "l1": {
+            "floors": [
+              [
+                1.6,
+                1.3,
+                1.3,
+                [
+                  2.4,
+                  8
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [
+                1.0,
+                1.3,
+                1.4,
+                [
+                  2.4
+                ]
+              ],
+              [
+                4.1,
+                1.2,
+                1.05,
+                [
+                  4.4
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.6,
+              "wood": "#6b4a38",
+              "openings": [
+                [
+                  "D",
+                  5.1,
+                  6.1
+                ]
+              ]
+            }
+          },
+          "g-1": {
+            "floors": [
+              [
+                1.0,
+                1.3,
+                1.4,
+                [
+                  2.4,
+                  6.4
+                ]
+              ],
+              [
+                4.1,
+                1.2,
+                1.05,
+                [
+                  4.4
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    },
+    {
+      "box": [
+        1044,
+        2651.2,
+        -0.7,
+        7.4,
+        5.4,
+        2.6,
+        4.2
+      ],
+      "shape": "gable",
+      "wall": "#e2e2dc",
+      "roof": "#4e4a4b",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [],
+        "fronts": {
+          "g1": {
+            "floors": [],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.1,
+              "wood": "#d8d4c8",
+              "openings": [
+                [
+                  "P",
+                  1.4,
+                  4
+                ]
+              ]
+            }
+          },
+          "l1": {},
+          "l-1": {},
+          "g-1": {}
+        }
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [
+            1064.2,
+            2643
+          ],
+          [
+            1054.4,
+            2631.6
+          ],
+          [
+            1049.4,
+            2636.6
+          ]
+        ],
+        "pickets",
+        1.1
+      ],
+      [
+        [
+          [
+            1064.2,
+            2643
+          ],
+          [
+            1056.4,
+            2648.8
+          ]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      [
+        "appleInBloom",
+        1042.6,
+        2642.4,
+        7.5
+      ]
+    ],
+    "bushes": [
+      [
+        1059.6,
+        2650.4,
+        2.4
+      ]
+    ]
+  }
+}
