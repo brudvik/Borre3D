@@ -1,0 +1,358 @@
+{
+  "id": "HORTEN-231",
+  "title": "Storgata 101, murgård med slakterbutikk",
+  "facts": [
+    "Rød teglgård i to etasjer fra 1905 med gule teglbånd og buer over vinduene, hvitpusset første etasje og stripete markise",
+    "Slakter Ernst Hansen hadde butikk her fra 1954 eller før, og averterte til jul i 1963. Nr. 101 og 103 ble bygd samtidig",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/6ab122cb0558d60751c0859974d545a8)",
+    "Gjengangeren 24. desember 1954 og 24. desember 1963 (nb.no)",
+    "Borreminne 2006, s. 30–32 (borreminne.com)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Om slakteren fortsatt holdt til her i mai 1964",
+    "Skiltene er tegnet etter navnet i annonsene. Ingen bilder viser hvordan de så ut",
+    "Nordsiden mot sidegata og vinduene i bakgården"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1225,
+        2840.6,
+        1.03,
+        15,
+        10,
+        7,
+        10.8
+      ],
+      "shape": "gable",
+      "wall": "#8a4f45",
+      "roof": "#a39d94",
+      "street": "l1",
+      "parts": {
+        "plinth": 0.4,
+        "wallKind": 6,
+        "chimneys": [
+          [
+            -3.4,
+            0.6,
+            "brick"
+          ],
+          [
+            5,
+            0.4,
+            "brick"
+          ]
+        ],
+        "dormers": [
+          {
+            "at": -0.4,
+            "width": 2,
+            "sill": 7.3,
+            "eave": 8.7,
+            "ridge": 9.4,
+            "shape": "gable",
+            "features": [
+              [
+                "T",
+                0.5,
+                7.5,
+                1,
+                1.1
+              ]
+            ]
+          }
+        ],
+        "fronts": {
+          "l1": {
+            "floors": [
+              [
+                4.4,
+                1.7,
+                1.7,
+                [
+                  2.4,
+                  12.6
+                ]
+              ],
+              [
+                4.4,
+                1.7,
+                1.1,
+                [
+                  6.4,
+                  8.8
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "base": [
+              3.5,
+              "#dedacb",
+              5
+            ],
+            "bands": [
+              3.5
+            ],
+            "panels": [
+              [
+                0,
+                15,
+                4.05,
+                4.2,
+                "#c9a45c"
+              ],
+              [
+                0,
+                15,
+                5.35,
+                5.5,
+                "#c9a45c"
+              ],
+              [
+                0,
+                15,
+                6.5,
+                6.75,
+                "#c9a45c"
+              ],
+              [
+                1.4,
+                3.4,
+                6.12,
+                6.35,
+                "#d2b06a"
+              ],
+              [
+                5.7,
+                7.1,
+                6.12,
+                6.35,
+                "#d2b06a"
+              ],
+              [
+                8.1,
+                9.5,
+                6.12,
+                6.35,
+                "#d2b06a"
+              ],
+              [
+                11.6,
+                13.6,
+                6.12,
+                6.35,
+                "#d2b06a"
+              ]
+            ],
+            "shop": {
+              "high": 2.9,
+              "goods": "meat",
+              "wood": "#6b3f35",
+              "openings": [
+                [
+                  "W",
+                  0.9,
+                  4
+                ],
+                [
+                  "D",
+                  4.5,
+                  5.5
+                ],
+                [
+                  "w",
+                  7,
+                  8.2,
+                  1
+                ],
+                [
+                  "w",
+                  9,
+                  10.2,
+                  1
+                ],
+                [
+                  "W",
+                  11.4,
+                  14.2
+                ]
+              ]
+            },
+            "awnings": [
+              [
+                0.7,
+                4.2,
+                2.8,
+                "#e3ddcc",
+                "#8a8579"
+              ]
+            ],
+            "signs": [
+              [
+                "ERNST HANSEN",
+                5.6,
+                10.6,
+                3.05,
+                0.36,
+                null,
+                "#6b3a34",
+                "plain"
+              ]
+            ]
+          },
+          "g-1": {
+            "floors": [
+              [
+                4.4,
+                1.6,
+                0.9,
+                [
+                  3.4,
+                  5.6
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.7,
+              "wood": "#4a3a30",
+              "openings": [
+                [
+                  "D",
+                  6.6,
+                  7.6
+                ]
+              ]
+            }
+          },
+          "g1": {
+            "floors": [
+              [
+                4.4,
+                1.6,
+                1,
+                [
+                  3,
+                  7
+                ]
+              ],
+              [
+                1,
+                1.2,
+                1.6,
+                [
+                  3,
+                  7
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "l-1": {
+            "floors": [
+              [
+                1.0,
+                1.2,
+                1.5,
+                [
+                  2.4,
+                  6,
+                  10,
+                  13
+                ]
+              ],
+              [
+                4.4,
+                1.5,
+                1.05,
+                [
+                  2.4,
+                  6,
+                  10,
+                  13
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    },
+    {
+      "box": [
+        1210.4,
+        2855.2,
+        -0.49,
+        22,
+        5.6,
+        3,
+        5.4
+      ],
+      "shape": "gable",
+      "wall": "#6d4a42",
+      "roof": "#6c4c46",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            -4,
+            0,
+            "brick"
+          ]
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.1,
+                [
+                  3,
+                  7,
+                  17
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.4,
+              "wood": "#5a4038",
+              "openings": [
+                [
+                  "P",
+                  10,
+                  12.6
+                ]
+              ]
+            }
+          },
+          "l1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.1,
+                [
+                  4,
+                  9,
+                  14,
+                  19
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    }
+  ]
+}
