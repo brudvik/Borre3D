@@ -3,14 +3,19 @@
   "title": "Uthus hos Amundsen",
   "facts": [
     "Et uthus hos Amundsen brant natt til 11. mars 1961. Det var trolig det røde uthuset som sto her på bildene fra 1960",
-    "I flyfotoet fra 18. mai 1964 står det en ny bygning med flatt tak og lys støpt plass foran, noen meter lenger vest. Det er den som vises her"
+    "I flyfotoet fra 18. mai 1964 står det en ny bygning med flatt tak og lys støpt plass foran, noen meter lenger vest. Det er den som vises her",
+    "Grusen går på begge sider av bygningen, og veien fortsetter mellom hekken og bygningen mot gartneriet i nord. Den er målt i flyfotoet fra 1964"
   ],
   "sources": [
     "Flyfoto 18. mai 1964, Norge i bilder",
     "Gjengangeren 13. mars 1961, s. 1",
     "Widerøes fargebilde nr. 2594 fra 1960"
   ],
-  "missing": ["Hva den nye bygningen ble brukt til", "Bilder fra bakken. Portene og fargen er antatt"],
+  "missing": [
+    "Hva den nye bygningen ble brukt til",
+    "Bilder fra bakken. Portene og fargen er antatt",
+    "Hva slags gjerde det var i vest. Stolper og bord er antatt"
+  ],
   "basis": "photo",
   "buildings": [
     {
@@ -60,5 +65,14 @@
         ]
       }
     }
-  ]
+  ],
+  "garden": {
+    "gone": [
+      [-26.2, 27.7],
+      [-27.4, 31.9],
+      [-28.7, 35.2],
+      [-29.7, 30.8],
+      [-27.4, 47.7]
+    ]
+  }
 }
