@@ -1,0 +1,124 @@
+{
+  "id": "BASTOY-030",
+  "title": "Huset ved brygga",
+  "facts": ["Hus i to etasjer rett opp for brygga", "Hage med prydbusker og to småhus mot stranda"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)",
+    "Høyder fra laserskanning (© Kartverket)"
+  ],
+  "missing": ["Farger, vinduer og hva huset ble brukt til er antatt: ingen av bildene viser veggene"],
+  "basis": "photo",
+  "colours": "Lyse vegger og lyst tak (antatt)",
+  "buildings": [
+    {
+      "box": [3469.4, 256.2, -0.545, 14.2, 9.8, 4.9, 7.6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#c2bfb3",
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [
+          [-1.5, 0, "brick"],
+          [2.5, 0, "brick"]
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -4.6,
+            "to": -1.2,
+            "out": 1.5,
+            "high": 3.2,
+            "low": 2.6,
+            "roof": "lean",
+            "features": [["D", 0.5, 0.5]]
+          },
+          {
+            "face": "l",
+            "from": 3.4,
+            "to": 6.8,
+            "out": 1.5,
+            "high": 3.2,
+            "low": 2.6,
+            "roof": "lean",
+            "features": [["D", 0.5, 0.5]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.1, 1],
+          ["T", 0.52, 1],
+          ["T", 0.64, 1],
+          ["T", 0.12, 3.4, 1, 1.2],
+          ["T", 0.32, 3.4, 1, 1.2],
+          ["T", 0.5, 3.4, 1, 1.2],
+          ["T", 0.68, 3.4, 1, 1.2],
+          ["T", 0.88, 3.4, 1, 1.2]
+        ],
+        "l-1": [
+          ["T", 0.12, 1],
+          ["T", 0.32, 1],
+          ["T", 0.5, 1],
+          ["T", 0.68, 1],
+          ["T", 0.88, 1],
+          ["T", 0.12, 3.4, 1, 1.2],
+          ["T", 0.32, 3.4, 1, 1.2],
+          ["T", 0.5, 3.4, 1, 1.2],
+          ["T", 0.68, 3.4, 1, 1.2],
+          ["T", 0.88, 3.4, 1, 1.2]
+        ],
+        "g1": [
+          ["T", 0.3, 1],
+          ["T", 0.7, 1],
+          ["T", 0.5, 3.5]
+        ],
+        "g-1": [
+          ["T", 0.3, 1],
+          ["T", 0.7, 1],
+          ["T", 0.5, 3.5]
+        ]
+      }
+    },
+    {
+      "box": [3463.8, 284.3, -0.05, 5.8, 4, 2.3, 3.4],
+      "shape": "gable",
+      "wall": "#7f2f35",
+      "roof": "#b1aea4",
+      "isOutbuilding": true
+    },
+    {
+      "box": [3415.8, 247.2, 0.6, 4.6, 3.6, 2.2, 2.6],
+      "shape": "gable",
+      "wall": "#7f2f35",
+      "roof": "#c6c4bb",
+      "isOutbuilding": true
+    },
+    {
+      "box": [3415.6, 252.6, 0.12, 4.4, 1.8, 2, 2.2],
+      "shape": "flat",
+      "wall": "#8b867c",
+      "roof": "#d2d0c8",
+      "isOutbuilding": true
+    },
+    {
+      "box": [3391.6, 304.8, 0.3, 2.6, 2, 1.9, 2.2],
+      "shape": "flat",
+      "wall": "#8b867c",
+      "roof": "#c6c4bb",
+      "isOutbuilding": true
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [3426, 280.2],
+          [3458, 281]
+        ],
+        1.5,
+        1
+      ]
+    ]
+  }
+}
