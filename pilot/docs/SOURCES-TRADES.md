@@ -49,3 +49,21 @@ The cards of the houses carry the short version. The newspapers are read at Nasj
   on the ground behind the garage in the aerial photo of 1964.
 - **Assumed:** the colours of the signs, the room and the goods behind the windows, the west wall without windows, where
   the garden fence ends by the house, and that the garage belonged to the shop.
+
+## Kirkebakken kiosk, Raveien (BORRE-010)
+
+| Source                            | What it says                                                                         |
+| --------------------------------- | ------------------------------------------------------------------------------------ |
+| The aerial photo of 18 May 1964   | The place and the shape, the pole with its shadow, and five white tables and benches |
+| Widerøe 136524, 14 July 1964      | The posters, the window, the white lid over the hatch, the round yellow sign         |
+| Tønsbergs Blad, 9 June 1964, p. 5 | «Kirkebakken kiosk ved Gannestad»; the pane in the door was broken                   |
+| Gjengangeren, 9 June 1964, p. 1   | A kiosk on Gannestadjordet lost its tobacco and chocolate in the night to Monday     |
+| Tønsbergs Blad, 28 January 1965   | Somebody broke in again                                                              |
+
+- **Measures.** The camera of the photo from July was found from the roofs of six houses along Raveien. The wall with the
+  posters is 4.2 metres long there. The aerial photo gives a roof of about 4.7 by 6.4 metres. The kiosk was drawn with
+  its length across, and is turned the right way now.
+- **The six white stones** that were drawn beside it are tables and benches in the photo from July.
+- **Left out:** the cars in the photo from July, since the aerial photo of 18 May shows none there.
+- **Assumed:** the goods inside, the place of the door, the words on the sign and the posters, and the shape of the
+  tables.

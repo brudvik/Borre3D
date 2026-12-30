@@ -1,14 +1,12 @@
 /**
- * @file Signs, the small road triangle, the notice board and the kiosk.
+ * @file Signs, the small road triangle and the notice board.
  */
 import { createBuilder } from '../core/builder.js';
-import { foundationStone, gables, specialBox, wallBox, whitePaint } from '../core/building-parts.js';
 import { canvasTexture, paint, standardMaterial } from '../core/materials.js';
 import { addBox, addMesh, buildGeometry } from '../core/meshes.js';
 import { random, randomBetween } from '../core/random.js';
 import { scene } from '../core/stage.js';
 import { groundHeight } from '../core/terrain.js';
-import { windowMaterial } from '../core/window-glass.js';
 import { buildWhiteBenches } from './white-benches.js';
 
 /**
@@ -83,71 +81,6 @@ export function buildRoadTriangle() {
   instances.castShadow = instances.receiveShadow = true;
   instances.frustumCulled = false;
   scene.add(instances);
-}
-
-/**
- * The kiosk on Raveien: yellow with a red roof (fb_092). Hatch and sign are simplified, the sign
- * carries no text.
- */
-export function buildKiosk() {
-  const [x, y, angle, length, width, base, eaves, ridge] = specialBox('kiosk'),
-    build = createBuilder(x, y, base, angle),
-    wallMat = paint('#e8dcab', { kind: 1, side: 2 }),
-    trim = paint('#f1efe6'),
-    roofMat = paint('#93403a', { kind: 3, side: 2 }),
-    ro = paint('#a5483c'),
-    halfLength = length / 2,
-    halfWidth = width / 2;
-  build.box(length + 0.1, 0.9, width + 0.1, foundationStone, 0, -0.85, 0);
-  wallBox(build, wallMat, -halfLength, halfLength, -halfWidth, halfWidth, eaves);
-  gables(build, wallMat, -halfLength, halfLength, halfWidth, eaves, ridge);
-  build.gableRoof(roofMat, -halfLength, halfLength, 0, halfWidth, eaves, ridge, 0.4, 0.45);
-  for (const X of [-halfLength - 0.45, halfLength + 0.45])
-    build.bargeboards(trim, X, 0, halfWidth, eaves, ridge, 0.4);
-  build.window('g', 0.2, 1.05, 2.05, 2.3, halfLength, {
-    trim,
-    columns: 3,
-    glass: windowMaterial(1),
-    sill: false,
-  });
-  build.box(0.45, 0.06, 2.7, trim, halfLength + 0.22, 0.95, 0.2);
-  build.box(0.8, 0.06, 2.9, ro, halfLength + 0.42, 2.18, 0.2, 0, 0, -0.22);
-  build.window('l', halfLength - 1.1, 1.05, 2, 1.2, halfWidth, {
-    trim,
-    columns: 2,
-    glass: windowMaterial(1),
-  });
-  build.box(0.62, 0.62, 0.04, ro, halfLength - 2.2, 1.2, halfWidth + 0.03);
-  build.window('l', -halfLength + 1, 1.15, 1.95, 0.8, halfWidth, { trim });
-  build.box(0.95, 2, 0.08, ro, -halfLength + 1.4, 0.02, -halfWidth - 0.03);
-  build.box(0.06, 2.9, 0.06, trim, halfLength + 1, -0.2, halfWidth + 0.2);
-  build.box(0.07, 0.6, 0.6, paint('#efe3b0'), halfLength + 1, 2.6, halfWidth + 0.2);
-  build.obstruct(0, 0, halfLength + 0.35, halfWidth + 0.35);
-  build.finish();
-  for (let i = 0; i < 6; i++) {
-    const X = -137 + i * 1.7,
-      Y = -218.2 + i * 0.35,
-      k = addMesh(paintedStone(i), whitePaint);
-    k.position.set(X, groundHeight(X, Y) + 0.07, -Y);
-    k.rotation.y = i * 2;
-  }
-}
-
-/**
- * The shape of a stone from the beach, painted white and dug halfway into the ground.
- *
- * @param {number} i - number that gives each stone its own shape
- */
-function paintedStone(i) {
-  const stone = new THREE.IcosahedronGeometry(0.25, 3);
-  const points = stone.attributes.position;
-  for (let j = 0; j < points.count; j++) {
-    const [x, y, z] = [points.getX(j), points.getY(j), points.getZ(j)];
-    const bump =
-      1 + 0.09 * Math.sin(x * 11 + i) + 0.08 * Math.sin(z * 13 + i * 2) + 0.05 * Math.sin(y * 17 + i);
-    points.setXYZ(j, x * bump * (1.05 + (i % 3) * 0.1), y * bump * 0.72, z * bump);
-  }
-  return stone;
 }
 
 /**
