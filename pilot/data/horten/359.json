@@ -1,0 +1,166 @@
+{
+  "id": "HORTEN-359",
+  "title": "Norsk Akkumulator Co.",
+  "facts": [
+    "Fabrikken laget batterier. Flyfotoene fra 1951 er merket med navnet Norsk Akkumulator Co.",
+    "Hallen har sju buede tak etter hverandre, med lange overlys og luftehatter på toppen. I sør ligger kontorene, og i nord et hus på tre etasjer",
+    "Den høye pipa hørte til fyrhuset. Den er målt etter skyggen sin på flyfotoet",
+    "Hallen med buene, fyrhuset og de to lagerhusene står her fremdeles"
+  ],
+  "sources": [
+    "Foto fra lufta, 16. juni 1951 (Widerøe 32146 og 32147, Nasjonalbiblioteket, falt i det fri): vinduene, dørene og takene",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no): pipa, lagerhusene og stablene på plassen",
+    "Foto av Mittet, nr. 2058 (Nasjonalbiblioteket, falt i det fri): fabrikken sett over kanalen",
+    "Fargefoto fra lufta, 30. august 1965 (Widerøe 162183, Nasjonalbiblioteket, falt i det fri): fargene på takene",
+    "Høyder fra laserskanning (© Kartverket)"
+  ],
+  "missing": [
+    "Når fabrikken ble bygd",
+    "Hvordan det så ut inne",
+    "Hva som lå i stablene på plassen. Det er antatt",
+    "Fargene på vinduene og dørene"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [2225.1, 3849.1, -1.084, 72.8, 40.8, 4.1, 6.2],
+      "shape": "flat",
+      "wall": "#e2ded0",
+      "roof": "#6d7074",
+      "parts": { "chimneys": [], "flat": { "edge": "#c9c5b8", "high": 0.3, "over": 0.15 } },
+      "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] },
+      "isBare": true,
+      "drawn": "near"
+    },
+    {
+      "box": [2245.9, 3809.9, -1.084, 14, 40.8, 7.1, 7.4],
+      "shape": "flat",
+      "wall": "#e2ded0",
+      "roof": "#6d7074",
+      "parts": { "chimneys": [], "flat": { "edge": "#c9c5b8", "high": 0.3, "over": 0.15 } },
+      "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] },
+      "isBare": true,
+      "drawn": "near"
+    },
+    {
+      "box": [2190.3, 3883.8, -1.084, 14.7, 12, 10.6, 10.9],
+      "shape": "flat",
+      "wall": "#e2ded0",
+      "roof": "#6d7074",
+      "parts": { "chimneys": [], "flat": { "edge": "#c9c5b8", "high": 0.3, "over": 0.15 } },
+      "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] },
+      "isBare": true,
+      "drawn": "near"
+    },
+    {
+      "box": [2208.1, 3894.2, -1.084, 12.6, 28.8, 4.7, 7.6],
+      "shape": "flat",
+      "wall": "#e2ded0",
+      "roof": "#6d7074",
+      "parts": { "chimneys": [], "flat": { "edge": "#c9c5b8", "high": 0.3, "over": 0.15 } },
+      "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] },
+      "isBare": true,
+      "drawn": "near"
+    },
+    {
+      "box": [2178.8, 3817.4, -1.1, 22.4, 9.4, 3.2, 5.2],
+      "shape": "gable",
+      "wall": "#e2ded1",
+      "roof": "#a2a29b",
+      "isBare": true,
+      "parts": {
+        "wallKind": 5,
+        "chimneys": [
+          [-7, 0.4, "white"],
+          [-1.5, 0.4, "white"],
+          [4.5, 0.4, "white"]
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.36, 0.05, 1, 2, "#5b625f"],
+          ["F", 0.46, 1.1, 0.9, 1.1],
+          ["F", 0.68, 1.1, 1, 1.1],
+          ["F", 0.84, 1.1, 1, 1.1]
+        ],
+        "g1": [["D", 0.14, 0.05, 1.1, 2.1, "#5b625f"]],
+        "l-1": [
+          ["F", 0.12, 1.1, 1.3, 1.1],
+          ["F", 0.31, 1.1, 1.3, 1.1],
+          ["F", 0.5, 1.1, 1.3, 1.1],
+          ["F", 0.69, 1.1, 1.3, 1.1],
+          ["F", 0.88, 1.1, 1.3, 1.1]
+        ],
+        "trim": "#e9e6da",
+        "g-1": []
+      }
+    },
+    {
+      "box": [2184, 3804.4, -1.1, 6.6, 6.2, 2.7, 4.1],
+      "shape": "gable",
+      "wall": "#e2ded1",
+      "roof": "#a2a29b",
+      "isBare": true,
+      "parts": { "wallKind": 5, "chimneys": [[0, 0.4, "white"]] },
+      "walls": {
+        "g1": [["S", 0.55, 1, 1.3, 1.1]],
+        "l1": [
+          ["D", 0.3, 0.05, 0.9, 2, "#5b625f"],
+          ["D", 0.72, 0.05, 0.9, 2, "#5b625f"]
+        ],
+        "trim": "#e9e6da",
+        "l-1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [2142.4, 3810.8, -1.571, 40.2, 12.2, 3.1, 5.1],
+      "shape": "gable",
+      "wall": "#d8d4c6",
+      "roof": "#b0b0a8",
+      "isOutbuilding": true,
+      "parts": { "wallKind": 1, "chimneys": [] },
+      "walls": {
+        "l-1": [
+          ["L", 0.14, 0.05, 3, 2.6, "#8b8573"],
+          ["L", 0.38, 0.05, 3, 2.6, "#8b8573"],
+          ["L", 0.62, 0.05, 3, 2.6, "#8b8573"],
+          ["L", 0.86, 0.05, 3, 2.6, "#8b8573"],
+          ["k", 0.26, 1.6, 1, 0.8],
+          ["k", 0.5, 1.6, 1, 0.8],
+          ["k", 0.74, 1.6, 1, 0.8]
+        ],
+        "g1": [["k", 0.5, 2.6, 0.9, 0.8]],
+        "trim": "#e2dfd3",
+        "l1": [],
+        "g-1": []
+      },
+      "isBare": true
+    },
+    {
+      "box": [2159, 3781.4, 0.115, 26.4, 10.8, 3.1, 5.7],
+      "shape": "gable",
+      "wall": "#d8d4c6",
+      "roof": "#a9a8a0",
+      "isOutbuilding": true,
+      "parts": { "wallKind": 1, "chimneys": [] },
+      "walls": {
+        "l-1": [
+          ["L", 0.2, 0.05, 3, 2.6, "#8b8573"],
+          ["L", 0.5, 0.05, 3, 2.6, "#8b8573"],
+          ["L", 0.8, 0.05, 3, 2.6, "#8b8573"]
+        ],
+        "g1": [["k", 0.5, 3.4, 0.9, 0.8]],
+        "l1": [
+          ["k", 0.14, 1.7, 1, 0.8],
+          ["k", 0.38, 1.7, 1, 0.8],
+          ["k", 0.62, 1.7, 1, 0.8],
+          ["k", 0.86, 1.7, 1, 0.8]
+        ],
+        "trim": "#e2dfd3",
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {}
+}

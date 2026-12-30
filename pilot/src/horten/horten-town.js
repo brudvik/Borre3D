@@ -11,6 +11,7 @@ import { buildCanalHarbour } from './canal-harbour.js';
 import { buildCemeteryChapel } from './cemetery-chapel.js';
 import { placeCemeteryStones } from './cemetery.js';
 import { buildArchedHall } from './arched-hall.js';
+import { buildBatteryFactory } from './battery-factory.js';
 import { buildBreakwater } from './breakwater.js';
 import { buildCinema } from './cinema.js';
 import { buildCoalYard } from './coal-yard.js';
@@ -117,5 +118,6 @@ export function buildHortenTown() {
   buildCoalYard();
   buildTankerPier();
   buildArchedHall();
+  buildBatteryFactory();
   standCars(TORGET_CARS, sharedTile(1700, 3740));
 }
