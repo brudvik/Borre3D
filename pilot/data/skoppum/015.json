@@ -1,0 +1,44 @@
+{
+  "id": "SKOPPUM-015",
+  "title": "Lite hus med valmtak",
+  "facts": [
+    "Lite, nesten kvadratisk hus med lyst valmtak og høy grunnmur",
+    "Uthuset ved siden av hadde samme slags tak"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Skråfoto fra Widerøe, 17. september 1956 (104657, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 17. september 1956 (104656, Nasjonalbiblioteket, falt i det fri)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene mot vest og sør", "Farger"],
+  "basis": "photo",
+  "colours": "Lysegult (antatt)",
+  "address": "Anemoneveien 2",
+  "property": "46/22",
+  "buildings": [
+    {
+      "box": [-2578.6, 618.4, 0.506, 9.6, 9.2, 3.4, 5.7],
+      "shape": "hip",
+      "wall": "#d6c9a4",
+      "roof": "#aca9a1",
+      "parts": { "plinth": 0.9, "chimneys": [[-0.5, -0.6, "brick"]] },
+      "walls": {
+        "g1": [["F", 0.24, 1.4, 1.4, 1.3], ["F", 0.74, 1.4, 1.4, 1.3]],
+        "l1": [["F", 0.3, 1.4, 1.4, 1.3], ["D", 0.6, 0.9]],
+        "l-1": [["F", 0.3, 1.4, 1.4, 1.3], ["F", 0.7, 1.4, 1.4, 1.3]],
+        "g-1": [["F", 0.5, 1.4, 1.4, 1.3]]
+      }
+    },
+    {
+      "box": [-2583.7, 626.6, 0.506, 4.8, 4.2, 2.3, 3.4],
+      "shape": "hip",
+      "wall": "#d6c9a4",
+      "roof": "#aca9a1",
+      "isOutbuilding": true,
+      "walls": { "l-1": [["D", 0.5, 0.1]], "g1": [], "g-1": [], "l1": [["k", 0.5, 1.3]] }
+    }
+  ],
+  "garden": { "trees": [["fruit", -2569.4, 611, 3.5], ["fruit", -2567.4, 618, 3.5], ["fruit", -2573.4, 626, 3.5]] },
+  "replaces": [[-2585, 626], [-2578.3, 618.1]]
+}
