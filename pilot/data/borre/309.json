@@ -1,0 +1,33 @@
+{
+  "id": "BORRE-309",
+  "title": "Hus i Fogdeveien",
+  "from": "1964-05-18",
+  "facts": [
+    "I juni 1959 var det skogkant og beite her. På flyfotoet fra 18. mai 1964 har det lille huset et bratt tak som er mørkt mot veien og lyst i sola",
+    "Plass, størrelse og takform er lest av flyfotoet. Farger, høyde og vinduer er antatt"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 128831 og 128833 fra 24. juni 1959 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964, 0,17 m per bildepunkt (norgeibilder.no)",
+    "Dagens bygningsomriss og adresse (OpenStreetMap og Kartverket)"
+  ],
+  "missing": ["Når huset ble bygd", "Hvem som bygde", "Bilder fra bakken"],
+  "basis": "map",
+  "address": "Fogdeveien 34",
+  "property": "13/198",
+  "buildings": [
+    {
+      "box": [-513.2, -492.6, 0.777, 8.8, 8.0, 3.4, 6.6],
+      "shape": "gable",
+      "wall": "#a9583f",
+      "roof": "#8f8c84",
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [[1, 0, "brick"]]
+      }
+    }
+  ],
+  "garden": {
+    "isNew": true
+  }
+}
