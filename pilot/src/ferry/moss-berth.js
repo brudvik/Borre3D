@@ -11,7 +11,7 @@ import { obstacles, walkAlong } from '../core/meshes.js';
 import { addFloor } from '../core/storeys.js';
 import { QUAY_HEIGHT, SEA_LEVEL, besideBerth } from './berths.js';
 import { QUAY_TOP, TARRED_TIMBER } from './quay-parts.js';
-import { GANGWAY, STAIR_WHITE, addPipeRailing } from './ramp.js';
+import { GANGWAY, STAIR_WHITE, addPipeRailing, blockCrossing } from './ramp.js';
 import { DECKS } from './ship-plan.js';
 
 /** The front of the quay where the ferry lies, with the water on the left. */
@@ -170,15 +170,16 @@ export function buildMossStairs(build, berth, parts) {
     build.box(5.6, 0.14, 0.1, TARRED_TIMBER, out, QUAY_HEIGHT + 3, -7.6, 0, 0, e * 1.02);
 
   const { out } = GANGWAY;
+  const opening = GANGWAY.opening + 0.05;
   const [near, far] = [northShip[1], northHouse[1]];
   const rows = [0.25, 0.5, 0.75, 1];
   const rail = (from, to, material) =>
     addPipeRailing(build, [from[0], PLATFORM, -from[1]], [to[0], PLATFORM, -to[1]], material, rows);
   rail(northHouse, southHouse, DARK_RAIL);
-  rail(northShip, [out - 0.95, near], STAIR_WHITE);
-  rail([out + 0.95, near], southShip, STAIR_WHITE);
-  for (const X of [-0.95, 0.95]) rail([out + X, near], [out + X, 6.85], STAIR_WHITE);
-  build.box(1.9, 0.09, near - 6.7, STEP_WOOD, out, PLATFORM - 0.1, -(near + 6.7) / 2);
+  rail(northShip, [out - opening, near], STAIR_WHITE);
+  rail([out + opening, near], southShip, STAIR_WHITE);
+  for (const X of [-opening, opening]) rail([out + X, near], [out + X, 6.85], STAIR_WHITE);
+  build.box(2 * opening, 0.09, near - 6.7, STEP_WOOD, out, PLATFORM - 0.1, -(near + 6.7) / 2);
 
   const floor = (along, across, half) =>
     addFloor({
@@ -189,7 +190,7 @@ export function buildMossStairs(build, berth, parts) {
       along: 'x',
     });
   floor((MOSS_FLIGHTS[0].top[0] + MOSS_FLIGHTS[1].top[0]) / 2, (near + far) / 2, [5.2, (far - near) / 2]);
-  floor(out, (near + 6.6) / 2, [0.85, (near - 6.6) / 2 + 0.2]);
+  floor(out, (near + 6.6) / 2, [GANGWAY.opening, (near - 6.6) / 2 + 0.2]);
   const block = ([x0, side0], [x1, side1]) =>
     obstacles.push([
       ...besideBerth(berth, (x0 + x1) / 2, (side0 + side1) / 2),
@@ -200,8 +201,9 @@ export function buildMossStairs(build, berth, parts) {
       PLATFORM + 1,
     ]);
   block(northHouse, southHouse);
-  block(northShip, [out - 0.95, near]);
-  block([out + 0.95, near], southShip);
+  block(northShip, [out - opening, near]);
+  block([out + opening, near], southShip);
+  blockCrossing(berth, near, PLATFORM);
   for (const flight of MOSS_FLIGHTS) raiseFlight(berth, parts, flight);
 }
 

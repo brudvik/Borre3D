@@ -23,8 +23,14 @@ import {
 import { buildRamp } from './ramp-apron.js';
 import { DECKS } from './ship-plan.js';
 
-/** The stairs beside the ship: metres out from the ramp, and the steps. */
-export const GANGWAY = { out: 29.9, side: 9.3, half: 0.85, long: 9.6 };
+/**
+ * The stairs beside the ship: metres out from the ramp to the middle of the gate in her side, the steps, and half the
+ * width of the way over to her. It is as wide as the gate.
+ */
+export const GANGWAY = { out: 29.57, side: 9.3, half: 0.85, long: 9.6, opening: 1.3 };
+
+/** Metres from the middle of the ship to the end of the way over to her. */
+const SHIP_SIDE = 6.75;
 
 /** The lamps by the ramps. */
 export const BERTH_LAMPS = 'fergekai';
@@ -109,11 +115,13 @@ function buildGuideTowers(build, text) {
  * @param {number} quay - 1 when the quay is on the right seen from land, otherwise -1
  */
 function buildGangway(build, berth, quay) {
-  const { out, side, half, long } = GANGWAY;
+  const { out, side, half, long, opening } = GANGWAY;
   const top = DECKS.passengers + SEA_LEVEL;
   const steps = 26;
   const rise = (top - QUAY_HEIGHT) / steps;
-  const foot = out - 1.2 - long;
+  // the platform is no longer than the way over, so that one who comes up cannot walk past it
+  const [from, to] = [out - opening - 0.05, out + opening + 0.05];
+  const foot = from - long;
   const Z = quay * side;
   for (let i = 0; i < steps; i++)
     build.box(
@@ -147,11 +155,10 @@ function buildGangway(build, berth, quay) {
     );
   }
   // the platform at the top, and the way over to the ship
-  const [from, to] = [out - 1.3, out + 1.3];
   build.box(to - from, 0.12, 2 * half + 0.3, STAIR_WHITE, out, top - 0.12, Z);
-  const shipSide = quay * 6.75;
+  const shipSide = quay * SHIP_SIDE;
   build.box(
-    1.7,
+    2 * opening + 0.1,
     0.09,
     Math.abs(Z - shipSide) - half,
     STAIR_WHITE,
@@ -163,7 +170,7 @@ function buildGangway(build, berth, quay) {
     for (const e of [-1, 1])
       build.box(0.2, top - QUAY_HEIGHT, 0.2, TARRED_TIMBER, X, QUAY_HEIGHT - 0.1, Z + e * half);
   for (const e of [-1, 1])
-    build.box(3.4, 0.12, 0.12, TARRED_TIMBER, out, QUAY_HEIGHT + 2.6, Z + e * half, 0, 0, e * 0.62);
+    build.box(3.5, 0.12, 0.12, TARRED_TIMBER, out, QUAY_HEIGHT + 2.6, Z + e * half, 0, 0, e * 0.62);
   addPipeRailing(
     build,
     [from, top, Z + quay * (half + 0.1)],
@@ -171,7 +178,7 @@ function buildGangway(build, berth, quay) {
     STAIR_WHITE,
   );
   addPipeRailing(build, [to, top, Z + quay * half], [to, top, Z - quay * half], STAIR_WHITE);
-  for (const X of [-0.85, 0.85])
+  for (const X of [-opening, opening])
     addPipeRailing(
       build,
       [out + X, top, Z - quay * half],
@@ -183,14 +190,31 @@ function buildGangway(build, berth, quay) {
   const floor = (along, across, halves, heights) =>
     addFloor({ at: besideBerth(berth, along, across), angle, half: halves, heights, along: 'x' });
   floor(foot + long / 2, side, [long / 2 + 0.05, half - 0.1], [QUAY_HEIGHT, top]);
-  floor(out, side, [1.3, half], [top, top]);
-  floor(out, (side + 6.6) / 2, [0.75, (side - 6.6) / 2 + 0.2], [top, top]);
+  floor(out, side, [opening + 0.05, half], [top, top]);
+  floor(out, (side + 6.6) / 2, [opening, (side - 6.6) / 2 + 0.2], [top, top]);
   const block = (along, across, a, b, low, high) =>
     obstacles.push([...besideBerth(berth, along, across), angle, a, b, low, high]);
   for (const e of [-1, 1])
     block(foot + long / 2 + 0.3, side + e * half, long / 2 - 0.2, 0.08, QUAY_HEIGHT - 1, top + 1);
-  block(out, side + half + 0.1, 1.4, 0.1, top - 1, top + 1);
-  block(out + 1.35, side, 0.1, half, top - 1, top + 1);
+  // thick, so that one who runs up does not step through them
+  block(out, side + half + 0.3, opening + 0.6, 0.35, top - 1, top + 1);
+  block(to + 0.25, side, 0.4, half + 0.5, top - 1, top + 1);
+  blockCrossing(berth, side - half, top);
+}
+
+/**
+ * Keeps people on the way over to the ship: rails on both sides, and nothing but air at the end when she is away.
+ *
+ * @param {Object} berth - from BERTHS
+ * @param {number} near - metres from the middle of the ship to the platform
+ * @param {number} floor - height of the platform
+ */
+export function blockCrossing(berth, near, floor) {
+  const { out, opening } = GANGWAY;
+  const block = (along, across, a, b) =>
+    obstacles.push([...besideBerth(berth, along, across), berth.out, a, b, floor - 1, floor + 1]);
+  for (const e of [-1, 1]) block(out + e * (opening + 0.12), (near + 6.4) / 2, 0.12, (near - 6.4) / 2);
+  block(out, 6.35, opening, 0.25);
 }
 
 /**
@@ -227,16 +251,16 @@ export function buildBerth(berth, parts, { text, beyond, raiseTowers, raiseStair
     build.box(long, 0.42, 1, QUAY_TOP, X, QUAY_HEIGHT - 0.06, quay * 8.75, 0, X * 0.006);
   const drum = paint('#c9c6bc', { roughness: 0.6 });
   for (const [X, Z] of [
-    [15.6, 9.1],
-    [16.3, 9.2],
-    [16.9, 9],
-    [15.9, 9.8],
-    [16.6, 9.9],
+    [13.8, 9.1],
+    [14.5, 9.2],
+    [15.1, 9],
+    [14.1, 9.8],
+    [14.8, 9.9],
   ]) {
     build.add(new THREE.CylinderGeometry(0.29, 0.29, 0.88, 16), drum, X, QUAY_HEIGHT + 0.44, quay * Z);
     for (const up of [0.29, 0.59, 0.87])
       build.add(new THREE.CylinderGeometry(0.305, 0.305, 0.03, 16), drum, X, QUAY_HEIGHT + up, quay * Z);
   }
-  obstacles.push([...besideBerth(berth, 16.3, 9.4), angle, 1.1, 0.75]);
+  obstacles.push([...besideBerth(berth, 14.5, 9.4), angle, 1.1, 0.75]);
   for (const out of [7, 21, 47]) placeBollard(besideBerth(berth, out, 9.2), parts);
 }

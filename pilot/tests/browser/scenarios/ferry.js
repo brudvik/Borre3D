@@ -33,6 +33,18 @@ export default async function ({ pilot, wait, check }) {
   ferry.bring();
   await wait(1500);
   check('the ferry lies in Horten', !ferry.status[0].isSailing && ferry.status[0].berth == 0);
+  // up the stairs on the quay as far as they go, and then straight towards her side
+  const isUp = () => state.eyeHeight > 10.2 && Math.hypot(...state.walkVelocity) < 0.3;
+  pilot.standAt(1905, 3284.4, 116);
+  await wait(300);
+  check('one walks up the stairs beside the ship', await holdUntil('w', isUp, 9), where());
+  state.yaw += Math.PI / 2;
+  check('and over the gangway to her side', await holdUntil('w', () => !!state.passenger, 4), where());
+  await holdUntil('w', () => state.passenger.across > -4.5, 4);
+  check('and into the hall between the saloons', Math.abs(state.eyeHeight - 10.25) < 0.15, where());
+  state.yaw += Math.PI;
+  check('and back to the quay again', await holdUntil('w', () => !state.passenger, 4), where());
+
   // on the ramp, facing the bow port
   pilot.standAt(1888.3, 3302.8, 116);
   await wait(300);

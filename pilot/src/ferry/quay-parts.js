@@ -59,7 +59,16 @@ export function buildQuayEdge(line, parts, { depth = 5, hasBeam = true, hasPosts
         along: 'x',
       });
       if (hasBeam)
-        obstacles.push([x + Math.sin(angle) * 0.2, y - Math.cos(angle) * 0.2, angle, long / 2, 0.25]);
+        // it does not reach up to the stairs beside the ship
+        obstacles.push([
+          x + Math.sin(angle) * 0.2,
+          y - Math.cos(angle) * 0.2,
+          angle,
+          long / 2,
+          0.25,
+          QUAY_HEIGHT - 3,
+          QUAY_HEIGHT + 2,
+        ]);
     },
     3.6,
   );

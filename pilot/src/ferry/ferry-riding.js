@@ -10,7 +10,7 @@ import { SEA_LEVEL } from './berths.js';
 import { ferry, hitsVehicle, shipOfVisitor } from './ferry.js';
 import { clockText } from './ferry-timetable.js';
 import { GANGWAY } from './ramp.js';
-import { DECKS, HULL_HALF } from './ship-plan.js';
+import { DECKS, HULL_HALF, SHIP_ROOMS } from './ship-plan.js';
 import { isFreeOnShip, shipFooting } from './ship-walk.js';
 
 /** Names of the two sides. */
@@ -27,6 +27,9 @@ const OPEN_SEA = { from: 25, to: 175 };
 
 /** How fast one walks and runs on board, compared with walking in a coach. */
 const DECK_PACE = { walk: 1.9, run: 3.6 };
+
+/** Metres from the middle of the ship where one on the stairs beside her steps on board. */
+const BOARDING_LINE = 7.3;
 
 /** What the visitor was told last. */
 let lastNotice = '';
@@ -97,12 +100,15 @@ export function boardFerry(x, y, feet) {
       Math.abs(across) < 2.6;
     const byStairs =
       Math.abs(height - DECKS.passengers) < 0.6 &&
-      Math.abs(along - gangwayAlong(ship, status.berth)) < 0.8 &&
-      across > -6.75 &&
+      Math.abs(along - gangwayAlong(ship, status.berth)) < GANGWAY.opening + 0.1 &&
+      across > -BOARDING_LINE &&
       across < 0;
     if (!byRamp && !byStairs) continue;
     const inside = byStairs ? Math.max(across, -beam + 0.75) : Math.max(-2, Math.min(2, across));
-    standOnFerry(number, along, inside, byStairs ? DECKS.passengers : DECKS.car);
+    // clear of the walls at both ends of the hall
+    const reach = (SHIP_ROOMS.hall[1] - 0.35) * ship.scale[0];
+    const place = byStairs ? Math.max(-reach, Math.min(reach, along)) : along;
+    standOnFerry(number, place, inside, byStairs ? DECKS.passengers : DECKS.car);
     const goal = SIDES[status.next.from ? 0 : 1];
     const advice = byStairs ? 'Salongene er til begge sider.' : stairAdvice(status.berth);
     notify(`Du er om bord i ${ship.label} til ${goal}. ${advice}`);
@@ -159,8 +165,9 @@ function passToQuay(place, along, across) {
     stepOnLand(place, Math.sign(along) * (reach + 0.25), across);
     return true;
   }
-  if (!isAtStairs || Math.abs(along - gangwayAlong(vehicle, status.berth)) > 0.75) return false;
-  stepOnLand(place, along, -7.05);
+  if (!isAtStairs || Math.abs(along - gangwayAlong(vehicle, status.berth)) > GANGWAY.opening - 0.1)
+    return false;
+  stepOnLand(place, along, -BOARDING_LINE - 0.1);
   return true;
 }
 
