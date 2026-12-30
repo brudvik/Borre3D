@@ -1,0 +1,31 @@
+{
+  "id": "BASTOY-036",
+  "title": "Uthuset ved Bastøy fyr",
+  "facts": ["Lite, hvitt hus med rødt tegltak på berget bak fyret, med to små vinduer mot nord"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Fargefoto fra Widerøe, 1970 (204253, Nasjonalbiblioteket, falt i det fri)",
+    "Høyder fra laserskanning (© Kartverket)"
+  ],
+  "missing": ["Hva huset ble brukt til", "Dører og vinduer mot sør og vest"],
+  "basis": "photo",
+  "colours": "Hvite vegger og rødt tegltak",
+  "buildings": [
+    {
+      "box": [4458.9, 141.2, 1.571, 8.2, 4.4, 2, 4],
+      "shape": "gable",
+      "wall": "#f0ede4",
+      "roof": "#8e4a3a",
+      "isOutbuilding": true,
+      "walls": {
+        "g1": [
+          ["k", 0.32, 1.3],
+          ["k", 0.68, 1.3]
+        ],
+        "g-1": [],
+        "l1": [],
+        "l-1": [["L", 0.3, 0.05, 0.9, 1.9, "#5b4334"]]
+      }
+    }
+  ]
+}
