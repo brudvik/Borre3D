@@ -16,7 +16,7 @@ import { scatterStones } from '../outdoors/stones.js';
 const STAGE_PLANKS = paint('#8d8372', { kind: 1 });
 
 /** Boats on the water: x, y, direction in degrees, length, colour (see harbour-boats.js), and `cabin` or `mast`. */
-const MOORED = [
+export const MOORED = [
   [584, -555, 215, 4.2, 0],
   [592, -563, 230, 3.4, 3],
   [597, -567.5, 210, 4.2, 0],

@@ -31,6 +31,8 @@ import { updateFerryRide } from './ferry/ferry-riding.js';
 import { updateFerryWaiting } from './ferry/ferry-waiting.js';
 import { updateShoreLamps } from './bastoy/shore-lamps.js';
 import { updateCutterRide } from './boats/cutter-riding.js';
+import { updateMotorBoatRide } from './boats/motor-boat-riding.js';
+import { updateMotorBoat } from './boats/motor-boat.js';
 import { updateSchoolCutter } from './boats/school-cutter.js';
 import { updateBus } from './bus/moving-bus.js';
 import { updateBusDoor } from './bus/bus-riding.js';
@@ -38,6 +40,7 @@ import { updateTrain } from './railway/moving-train.js';
 import { updateDoors } from './railway/riding.js';
 import { updateAmbience } from './sound/ambience.js';
 import { updateChurchBell } from './sound/church-bell.js';
+import { updateBoatEngine } from './sound/boat-engine.js';
 import { updateBusSound } from './sound/bus-sound.js';
 import { updateCrossingBells } from './sound/crossing-bell.js';
 import { updateHarbourSound } from './sound/harbour-sound.js';
@@ -92,6 +95,7 @@ export function renderFrame(now) {
   updateBus(dt);
   updateFerry(dt);
   updateSchoolCutter(dt);
+  updateMotorBoat(dt);
   if (state.photoMode) {
     camera.position.set(K.p[0], K.p[2], -K.p[1]);
     camera.rotation.set(K.pitch, -K.yaw, K.roll);
@@ -105,7 +109,10 @@ export function renderFrame(now) {
     let f = (keys.w || 0) - (keys.s || 0) - stick.y,
       s = (keys.d || 0) - (keys.a || 0) + stick.x;
     if ((f || s) && !state.flying) byId('hint').style.opacity = 0;
-    state.yaw += ((keys.q || 0) - (keys.e || 0)) * 1.7 * dt;
+    // the arrows to the sides turn the head on foot, and the boat for the one who steers
+    const turn = (keys.e || 0) - (keys.q || 0);
+    if (state.passenger?.isSteering) s += turn;
+    else state.yaw -= turn * 1.7 * dt;
     const n = Math.hypot(f, s);
     if (!carryPassenger({ forward: f, sideways: s, isFast: !!keys.shift }, dt)) {
       if (state.flying) moveFlying(n, f, s, dt);
@@ -125,6 +132,7 @@ export function renderFrame(now) {
   updateBusDoor(dt);
   updateFerryRide();
   updateCutterRide();
+  updateMotorBoatRide(dt);
   updateFerryWaiting();
   showEastShore();
   updateOpenHouses(dt);
@@ -160,6 +168,7 @@ export function renderFrame(now) {
   updateBusSound(dt);
   updateAmbience(dt);
   updateHarbourSound(dt);
+  updateBoatEngine();
   drawCompass();
   renderer.info.reset();
   updateClouds(renderer, isMobile);

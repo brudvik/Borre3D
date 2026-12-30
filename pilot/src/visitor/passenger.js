@@ -11,7 +11,8 @@ const STEP_TIME = 0.45;
 /**
  * Puts the visitor in a vehicle.
  *
- * @param {Object} place - `vehicle` with a `group`, `along` and `across` in metres, and `walk`, which moves the visitor
+ * @param {Object} place - `vehicle` with a `group`, `along` and `across` in metres, `walk`, which
+ *   moves the visitor, and `isSteering` for one who steers with the arrows
  */
 export function boardVehicle(place) {
   const angle = place.vehicle.group.rotation.y;

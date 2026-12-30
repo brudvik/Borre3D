@@ -7,6 +7,7 @@ import { state } from '../core/state.js';
 import { floorAt } from '../core/storeys.js';
 import { groundHeight, insideDetailed } from '../core/terrain.js';
 import { boardCutter } from '../boats/cutter-riding.js';
+import { boardMotorBoat } from '../boats/motor-boat-riding.js';
 import { boardBus } from '../bus/bus-riding.js';
 import { boardFerry } from '../ferry/ferry-riding.js';
 import { deckUnder } from '../ferry/ship-places.js';
@@ -138,7 +139,8 @@ function takeStep(velocity, dt) {
       !isAbyss(p, q) &&
       (stuck || isFree(p, q, feet)) &&
       !isTooSteep([state.x, state.y], [p, q], feet);
-  if (boardTrain(X, Y) || boardBus(X, Y) || boardFerry(X, Y, feet) || boardCutter(X, Y, feet)) return;
+  if (boardTrain(X, Y) || boardBus(X, Y) || boardFerry(X, Y, feet)) return;
+  if (boardCutter(X, Y, feet) || boardMotorBoat(X, Y)) return;
   if (ok(X, Y)) {
     state.x = X;
     state.y = Y;

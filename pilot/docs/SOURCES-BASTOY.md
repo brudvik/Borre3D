@@ -73,3 +73,6 @@ of their own in `pilot/data/bastoy`, and the ground comes from the step `bastoy`
 - **The rock of the skerries** (`src/shading/rock-ground.js`): the photo of 1964 shows where rock, heather and bushes were on
   Østenskjær, and that the cracks run from west to east. The colours are from the photos of 2001. Lichen and small cracks are
   drawn by the shader.
+- **The motor boat at Steinbrygga** (`src/boats/motor-boat*.js`): one that the visitor can drive. The photo of 1964 shows
+  boats of her size there, but she is no particular boat. Her paint, fittings, speed and berth are assumed, and the sound of
+  the engine is made by the program (`src/sound/boat-engine.js`).

@@ -32,6 +32,8 @@ import { ferry } from './ferry/ferry.js';
 import { initFerryRide } from './ferry/ferry-riding.js';
 import { initFerryWaiting } from './ferry/ferry-waiting.js';
 import { initCutterRide } from './boats/cutter-riding.js';
+import { initMotorBoatRide } from './boats/motor-boat-riding.js';
+import { motorBoat } from './boats/motor-boat.js';
 import { cutter } from './boats/school-cutter.js';
 import { bus } from './bus/moving-bus.js';
 import { cars } from './traffic/traffic.js';
@@ -161,6 +163,7 @@ const testApi = {
   bus,
   ferry,
   cutter,
+  motorBoat,
   strokesLeft,
   ambience,
   harbourSounds,
@@ -181,6 +184,7 @@ initSound();
 initFerryRide();
 initFerryWaiting();
 initCutterRide();
+initMotorBoatRide();
 initHud();
 initGraphicsSwitch();
 initHousePicking();

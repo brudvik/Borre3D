@@ -49,6 +49,7 @@ button[aria-pressed="true"] {
   min-width: 0;
 }
 #ferry-hurry,
+#boat-step,
 #ferry-fetch {
   position: fixed;
   left: 50%;
@@ -56,6 +57,7 @@ button[aria-pressed="true"] {
   transform: translateX(-50%);
 }
 #ferry-hurry[hidden],
+#boat-step[hidden],
 #ferry-fetch[hidden] {
   display: none;
 }
