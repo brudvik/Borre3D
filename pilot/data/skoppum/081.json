@@ -1,0 +1,24 @@
+{
+  "id": "SKOPPUM-081",
+  "title": "Hus ved veien vestover",
+  "facts": ["Smalt hus med lyst tak, lang kjørevei og hageflekk mot nordøst"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "address": "Pauliveien 43A",
+  "property": "45/37",
+  "buildings": [
+    {
+      "box": [-2847.0, 907.6, 1.117, 12.6, 7.6, 3.8, 6.8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#8f8c86",
+      "parts": { "plinth": 0.6, "chimneys": [[0, 0, "brick"]] }
+    }
+  ],
+  "garden": { "poles": [[-2856.4, 922, 8]] },
+  "replaces": [[-2844.8, 911.1]]
+}
