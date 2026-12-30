@@ -1,6 +1,6 @@
 /**
- * @file Tests the houses that have one file each, in `data/aasgaardstrand`, `data/borre`, `data/horten`, `data/moss`
- * `data/skoppum` and `data/bastoy`.
+ * @file Tests the houses that have one file each, in `data/aasgaardstrand`, `data/borre`, `data/horten`, `data/moss`,
+ * `data/semb`, `data/skoppum` and `data/bastoy`.
  */
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
@@ -22,6 +22,7 @@ const FOLDERS = {
   'pilot/data/borre': ['BORRE', [-3000, -2500, 2000, 3500]],
   'pilot/data/horten': ['HORTEN', [250, 1600, 2600, 5200]],
   'pilot/data/moss': ['MOSS', [11000, 4000, 12500, 5500]],
+  'pilot/data/semb': ['SEMB', [-1200, 1300, 200, 2700]],
   'pilot/data/skoppum': ['SKOPPUM', [-3400, 0, -2100, 1600]],
 };
 
@@ -60,7 +61,7 @@ test('no number is taken away, and every file has the number of its house', () =
 
 test('every house with a file has a title, evidence and sources', () => {
   for (const [file, house] of town) {
-    assert.match(house.id, /^(AASGAARDSTRAND|BASTOY|BORRE|HORTEN|MOSS|SKOPPUM)-\d{3}$/);
+    assert.match(house.id, /^(AASGAARDSTRAND|BASTOY|BORRE|HORTEN|MOSS|SEMB|SKOPPUM)-\d{3}$/);
     assert.ok(house.title, file);
     assert.ok(['drawn', 'photo', 'map', 'lidar', 'assumed'].includes(house.basis), `${file}: ${house.basis}`);
     for (const list of ['facts', 'sources', 'missing'])

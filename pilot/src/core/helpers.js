@@ -29,10 +29,12 @@ export const SCENE = DATA.scene;
 SCENE.westTiles.push(DATA.east.harbour);
 
 /**
- * Skoppum, Bastøy, Lystlunden and the hospital have files of their own with the ground, the trees and what
+ * Skoppum, Bastøy, Lystlunden, the hospital and Semb have files of their own with the ground, the trees and what
  * stands along the roads.
  */
-export const LANDS = ['skoppum', 'bastoy', 'lystlunden', 'hospital'].map((name) => DATA[`${name}-land`]);
+export const LANDS = ['skoppum', 'bastoy', 'lystlunden', 'hospital', 'semb'].map(
+  (name) => DATA[`${name}-land`],
+);
 
 for (const { tiles, bridges, ponds, bushes = [] } of LANDS) {
   // the fine tiles come first, since the first tile that covers a point is used

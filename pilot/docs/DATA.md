@@ -65,7 +65,7 @@ opposite side).
 A building with `isBare` has no curtains or flowers in its windows, and is used for factories and halls. A hall with
 `walkIn` can be entered from the yard: the gravel goes on under it, so that no grass grows through the floor.
 
-## borre/, horten/, moss/, skoppum/, bastoy/ and aasgaardstrand/
+## borre/, horten/, moss/, skoppum/, bastoy/, semb/ and aasgaardstrand/
 
 Houses with one file for each, described in the README of each folder. New houses are added here, because people who
 work on different houses then never change the same file.
@@ -189,6 +189,14 @@ The hill around Horten sykehus, from the step `hospital` and `pipeline/config/ho
 `[kind, x, y, height]`. In the settings, `level` evens out the ground, to a `height` or to a `plane` through three points;
 `floors` keeps the grass out of the basement; `heath` and `rock` are colours of the ground; and `groves` get trees where
 the photo of 1964 is dark, in the share of the ground that `darker` gives.
+
+## semb-land.json
+
+The land around Semb hovedgård, by the east shore of Borrevannet, made by the step `semb` from the aerial photo of 1964,
+the laser heights of today and `pipeline/config/semb.json`, with the same keys as `bastoy-land.json`. `semb1` is the park,
+with a metre between the points, and lies on the four others. The step also moves the shore of the lake in `scene.json`
+here, and lowers `wideTerrain` under the tiles. Run it again after a change in a house file in `data/semb` that adds,
+moves or removes a building.
 
 ## east.json
 

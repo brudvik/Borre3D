@@ -7,7 +7,8 @@ from .files import read_json
 from .paths import DATA
 
 HOUSE_FILES = DATA / "borre"  # houses with a file of their own, numbered by the name of the file
-TOWN_FILES = [DATA / name for name in ("horten", "moss", "skoppum", "bastoy")]  # the same, with numbers of their own
+# the same, with numbers of their own
+TOWN_FILES = [DATA / name for name in ("horten", "moss", "skoppum", "bastoy", "semb")]
 
 
 def shown_day():

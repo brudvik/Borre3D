@@ -37,10 +37,11 @@ const DATA_FILES = [
   'bastoy-land',
   'lystlunden-land',
   'hospital-land',
+  'semb-land',
 ];
 
 /** Houses with one file for each, so that people who work on different houses never collide. */
-const HOUSE_FOLDERS = ['aasgaardstrand', 'bastoy', 'borre', 'horten', 'moss', 'skoppum'].map(
+const HOUSE_FOLDERS = ['aasgaardstrand', 'bastoy', 'borre', 'horten', 'moss', 'semb', 'skoppum'].map(
   (area) => `data/${area}`,
 );
 
@@ -79,6 +80,7 @@ const GROUND = [
   ...['bastoy9', 'bastoy10', 'bastoy11', 'bastoy12'],
   ...['lystlunden1', 'lystlunden2', 'lystlunden3', 'kanalen1', 'kanalen2', 'kanalen3'],
   'sykehuset1',
+  ...['semb1', 'semb2', 'semb3', 'semb4', 'semb5'],
   ...['south1', 'south2', 'south3', 'south4', 'south5', 'south6', 'shore1', 'aasgaardstrand-wide'],
   ...['aasgaardstrand1', 'aasgaardstrand2', 'aasgaardstrand3', 'aasgaardstrand4'],
   ...['aasgaardstrand5', 'aasgaardstrand6', 'aasgaardstrand7', 'aasgaardstrand8'],

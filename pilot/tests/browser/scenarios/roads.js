@@ -80,6 +80,9 @@ export default async function ({ pilot, check }) {
     kanalen1: 560,
     kanalen2: 8,
     kanalen3: 20,
+    semb1: 60, // the pots, the basin and the trees on the gravel in front of the main house
+    semb2: 20,
+    semb5: 8,
   };
   // Around Adalstjernet there is bog and wood, and only the end of a drive. At Glenne, at Tonsåsen and on the shore
   // south of the park there are only narrow farm tracks, and so there are beside the railway at Skoppum.
@@ -102,6 +105,8 @@ export default async function ({ pilot, check }) {
     bastoy10: 250,
     bastoy11: 0,
     bastoy12: 0,
+    semb3: 190, // one road through the woods
+    semb4: 400,
     kanalen2: 500, // only the towpaths along the canal
   };
   // In the park, the stones of the pier and the breakwater lie south of y = -390.
