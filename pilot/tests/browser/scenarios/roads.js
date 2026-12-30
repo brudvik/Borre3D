@@ -58,7 +58,13 @@ export default async function ({ pilot, check }) {
     bastoy2: 3,
     bastoy3: 3,
     bastoy4: 12,
-    lystlunden1: 20, // the music pavilion stands on a square of gravel
+    lystlunden1: 45, // the music pavilion stands on a square of gravel, and yards reach the walls
+    lystlunden2: 85, // the railing and the benches stand at the edge of the running track
+    lystlunden3: 15,
+    // along the canal, boats, benches, heaps of coal and houses stand on open gravel
+    kanalen1: 560,
+    kanalen2: 8,
+    kanalen3: 20,
   };
   // Around Adalstjernet there is bog and wood, and only the end of a drive. At Glenne, at Tonsåsen and on the shore
   // south of the park there are only narrow farm tracks, and so there are beside the railway at Skoppum.
