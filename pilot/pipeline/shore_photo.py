@@ -24,7 +24,7 @@ def _covered_ground(canvas):
         for (x1, y1), (x2, y2), width, *_ in garden.get("glasshouses", []):
             boxes.append([(x1 + x2) / 2, (y1 + y2) / 2, np.arctan2(y2 - y1, x2 - x1), np.hypot(x2 - x1, y2 - y1),
                           width, 2, 3])
-        for x, y, angle, length, rows in garden.get("hotbeds", []):
+        for x, y, angle, length, rows, *_ in garden.get("hotbeds", []):
             middle = (min(rows) + max(rows)) / 2
             boxes.append([x - np.sin(angle) * middle, y + np.cos(angle) * middle, angle, length,
                           max(rows) - min(rows) + 2, 0, 0])
