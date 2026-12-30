@@ -1,0 +1,87 @@
+{
+  "id": "BASTOY-020",
+  "title": "Hus 5",
+  "facts": [
+    "Lite gult hus ved kirken, bygd omkring 1880, før skolehjemmet",
+    "Andre etasje kom til omkring 1950",
+    "Bolig for ansatte på skolen"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Fargefoto fra Widerøe, 9. august 1965 (157699 og 157700, Nasjonalbiblioteket, falt i det fri)",
+    "Fargefoto fra Widerøe, 1970 (204252, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 25. mai 1957 (106316, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 15. juli 1955 (087685, Nasjonalbiblioteket, falt i det fri)",
+    "Statsbyggs verneplan for Bastøy fengsel (kompleks 2574, regjeringen.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)",
+    "Høyder fra laserskanning (© Kartverket)"
+  ],
+  "missing": ["Veggene mot nord og vest", "Fargene er fra august 1965, året etter dagen modellen viser"],
+  "basis": "photo",
+  "colours": "Lysegult med tegltak",
+  "buildings": [
+    {
+      "box": [3783.2, -408.8, 1.414, 9.8, 8, 4, 6.6],
+      "shape": "gable",
+      "wall": "#e2cf9a",
+      "roof": "#82524b",
+      "parts": {
+        "plinth": 0.4,
+        "boarded": true,
+        "chimneys": [[0, 0, "brick"]],
+        "dormers": [
+          {
+            "at": -1.5,
+            "width": 2.6,
+            "sill": 4.2,
+            "eave": 5.2,
+            "ridge": 6.2,
+            "features": [["T", 0.5, 4.3, 1.1, 0.9]]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -4,
+            "to": -0.6,
+            "out": 1.8,
+            "high": 3,
+            "low": 2.5,
+            "roof": "lean",
+            "features": [["D", 0.5, 0.4]]
+          }
+        ]
+      },
+      "walls": {
+        "g-1": [
+          ["T", 0.27, 1],
+          ["T", 0.73, 1],
+          ["T", 0.5, 3.7, 1, 1.1]
+        ],
+        "l1": [["T", 0.8, 1]],
+        "l-1": [
+          ["T", 0.25, 1],
+          ["T", 0.75, 1]
+        ],
+        "g1": [
+          ["T", 0.5, 1],
+          ["T", 0.5, 3.7]
+        ]
+      }
+    },
+    {
+      "box": [3787, -426, -0.04, 6, 5, 2.3, 3.4],
+      "shape": "gable",
+      "wall": "#e2d6b0",
+      "roof": "#a7a49a",
+      "isOutbuilding": true
+    },
+    {
+      "box": [3777.6, -365.3, 0, 4.4, 3.4, 2, 2.8],
+      "shape": "gable",
+      "wall": "#7a2f33",
+      "roof": "#8f8b82",
+      "isOutbuilding": true
+    }
+  ]
+}
