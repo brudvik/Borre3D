@@ -67,6 +67,33 @@ export const FLOWERS = {
     high: 0.9,
     wide: 1.5,
   },
+  // in the greenhouses
+  seedling: { form: 'leaf', petals: [], greens: ['#5f8a3c', '#6f9a48'], size: 0, high: 0.12, wide: 0.24 },
+  lettuce: {
+    form: 'leaf',
+    petals: [],
+    greens: ['#7fa650', '#93b862', '#6d9443'],
+    size: 0,
+    high: 0.13,
+    wide: 0.27,
+  },
+  tomato: {
+    form: 'spike',
+    petals: ['#55763a', '#4d6d33', '#5f8040', '#5a7a34', '#62823f', '#6a8a45', '#a89c45'],
+    greens: ['#4a6b31', '#577a3a', '#3f5e2a'],
+    size: 6,
+    high: 1.3,
+    wide: 0.62,
+  },
+  pansy: {
+    form: 'head',
+    petals: ['#4b3f86', '#c9a93a', '#7d4a7f'],
+    size: 13,
+    high: 0.17,
+    wide: 0.24,
+    eye: '#d9b83c',
+  },
+  geranium: { form: 'head', petals: ['#b1372f', '#c2473c', '#9f2f2b'], size: 13, high: 0.32, wide: 0.32 },
 };
 
 /** The names, in the order of the pictures. */

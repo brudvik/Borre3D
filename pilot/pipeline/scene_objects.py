@@ -20,7 +20,5 @@ def place_objects(config):
         poles=[[*resolve_point(pole["at"]), pole["height"], pole["kind"]] for pole in config["poles"]],
         cars=[[*resolve_point(car["at"]), car["kind"], car["colour"], car["heading"]]
               for car in config["cars"]],
-        railway=config["railway"],
-        greenhouses=[[*_line(house), house["width"]] for house in config["greenhouses"]],
-        boilerHouse=resolve_line(config["boilerHouse"], decimals=1),
-        boilerChimney=resolve_point(config["boilerChimney"]))
+        railway=config["railway"])
+

@@ -6,7 +6,7 @@ import { whitePaint } from '../core/building-parts.js';
 import { paint } from '../core/materials.js';
 import { obstacles } from '../core/meshes.js';
 import { groundHeight } from '../core/terrain.js';
-import { buildGlasshouse } from '../outdoors/greenhouses.js';
+import { buildGlasshouse } from '../outdoors/nursery.js';
 import { sharedTile } from './house-types.js';
 
 /** Tarred boards around the hotbeds. */
@@ -15,6 +15,9 @@ const FRAME_BOARDS = paint('#6d6459', { kind: 1 });
 /** The panes over the hotbeds, with plants below. */
 const FRAME_PANES = paint('#8fa39b', { side: 2 });
 
+/** Panes painted with chalk against the sun. */
+const CHALKED_PANES = paint('#e4e4dd', { side: 2 });
+
 /** Width of a row of hotbeds and of one pane, in metres. */
 const [BED_WIDTH, PANE_LENGTH] = [1.5, 1];
 
@@ -22,9 +25,9 @@ const [BED_WIDTH, PANE_LENGTH] = [1.5, 1];
  * Builds rows of hotbeds side by side. The panes fall to the south, where the sun is.
  *
  * @param {Array} beds - x and y of the middle, the angle and length of the rows, and metres from one row to the next
- *   for each row, measured from the middle to the left
+ *   for each row, measured from the middle to the left, and `white` when the panes are whitewashed
  */
-export function buildHotbeds([x, y, angle, length, rows]) {
+export function buildHotbeds([x, y, angle, length, rows, cover]) {
   for (const row of rows) {
     const [east, north] = [x - Math.sin(angle) * row, y + Math.cos(angle) * row];
     // in short lengths that follow the ground
@@ -43,7 +46,13 @@ export function buildHotbeds([x, y, angle, length, rows]) {
       const corners = [-1, 1].flatMap((e) =>
         [-1, 1].map((f) => [(e * long) / 2, 0.35 - f * 0.085, f * 0.75]),
       );
-      build.face(FRAME_PANES, corners[0], corners[1], corners[3], corners[2]);
+      build.face(
+        cover == 'white' ? CHALKED_PANES : FRAME_PANES,
+        corners[0],
+        corners[1],
+        corners[3],
+        corners[2],
+      );
       const panes = Math.round(long / PANE_LENGTH);
       const tilt = Math.atan2(0.17, BED_WIDTH);
       for (let k = 0; k <= panes; k++)
@@ -58,5 +67,4 @@ export function buildHotbeds([x, y, angle, length, rows]) {
  *
  * @param {Array} glasshouse - the middle of both ends, the width, and the share of the roof that is whitewashed
  */
-export const buildTownGlasshouse = ([a, b, width, whitewashed]) =>
-  buildGlasshouse(a, b, width, whitePaint, whitewashed);
+export const buildTownGlasshouse = ([a, b, width, whitewashed]) => buildGlasshouse(a, b, width, whitewashed);

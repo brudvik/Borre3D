@@ -8,7 +8,7 @@ import { chimneyBrick } from '../core/building-parts.js';
 import { addBox, addMesh, obstacles } from '../core/meshes.js';
 import { groundHeight } from '../core/terrain.js';
 import { parkBicycles } from './bicycles.js';
-import { buildGlasshouse } from './greenhouses.js';
+import { buildGlasshouse } from './nursery.js';
 
 /** The row of bicycles along the north fence, from one end to the other. */
 const BICYCLE_ROW = [
@@ -19,14 +19,12 @@ const BICYCLE_ROW = [
 /**
  * Builds the grounds.
  *
- * @param {THREE.Material} whitePaint - white paint
  * @param {THREE.Material} hedgeMat - material of the hedges
  */
-export function buildGranlyGrounds(whitePaint, hedgeMat) {
+export function buildGranlyGrounds(hedgeMat) {
   const { bushes, greenhouses, greenhouseChimney } = SCENE.granly;
   parkBicycles(...BICYCLE_ROW);
-  for (const [from, to, width, whitewashed] of greenhouses)
-    buildGlasshouse(from, to, width, whitePaint, whitewashed);
+  for (const [from, to, width, whitewashed] of greenhouses) buildGlasshouse(from, to, width, whitewashed);
   const [x, y, height] = greenhouseChimney;
   addBox(x, y, groundHeight(x, y) - 0.3, 0.75, height + 0.3, 0.75, 0, chimneyBrick);
   obstacles.push([x, y, 0, 0.6, 0.6]);

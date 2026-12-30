@@ -39,6 +39,19 @@ What the ground of the village is made from, besides what is in [SOURCES.md](SOU
   So is the higher grass at the foot of the churchyard wall and the walls of the park.
 - Laser heights show today's road where the model has it. The photo of 1964 is up to 5 m off beside the road there.
 
+## The market garden (BORRE-059)
+
+- The outlines are measured in the photo of 18 May 1964 (©norgeibilder.no). Heights, colours, the chimney and the boiler
+  house are read off Widerøe 2594 and 2595 (19 July 1960), 136524 (14 July 1964), and 185173 and 185174 (14 July 1968).
+- The photo of 19 July 1960 already shows three greenhouses and the boiler house. The first drawing had only two, 3–4 m too
+  far to the east. It is kept in the file with `to: 1960`, as the owner asked, and what is shown now has `from: 1960`.
+- The largest greenhouse was only a frame in May 1964, and had its glass in July 1968. The photo of 18 May 1964 is the
+  first that shows it, so that is its `from`.
+- White parts of the roofs are taken to be glass painted with chalk against the sun, and white strips in the south to be
+  covered hotbeds. That the light stacks by the hedge are panes and the others are boxes, is assumed.
+- No source shows the inside. The tables, seedlings, tomatoes, pots, pipes and tools are assumed, here and in the other
+  greenhouses of the model. So are the open doors and vents.
+
 ## Spillemannshaugen (BORRE-024)
 
 - Place, width and height are measured in Kartverket's laser heights. The mound stands alone in the fields.

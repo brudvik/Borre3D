@@ -33,5 +33,7 @@ export default async function ({ pilot, wait, check }) {
   await run('through the park gate', [622, 181, 106, 4], [642, 654, 165, 182]);
   await run('through the narrow opening beside it', [627.2, 175.5, 192, 4], [620, 628, 160, 167.5]);
   await run('the pillar beside the park gate stops', [628, 183, 98, 2.5], [628, 639.5, 178, 186]);
+  await run('into a greenhouse', [-28.3, 76, 349.4, 5], [-35, -28, 86, 102]);
+  await run('the wall of a greenhouse stops', [-24, 90, 259, 2.5], [-29, -23, 84, 96]);
   await run('the wall of the park stops', [598, 134, 100, 2.5], [600, 608, 128, 138]);
 }

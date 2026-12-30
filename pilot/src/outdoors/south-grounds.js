@@ -9,7 +9,7 @@ import { createRandom } from '../core/random.js';
 import { state } from '../core/state.js';
 import { groundHeight } from '../core/terrain.js';
 import { buildHedges } from '../vegetation/hedges.js';
-import { buildGlasshouse } from './greenhouses.js';
+import { buildGlasshouse } from './nursery.js';
 
 /** Height of one layer of planks, with the air between the layers, in metres. */
 const PLANK_LAYER = 0.16;
@@ -43,14 +43,13 @@ function stackPlanks() {
 /**
  * Builds the grounds.
  *
- * @param {THREE.Material} whitePaint - white paint
  * @param {THREE.Material} hedgeMat - material of the hedges
  */
-export function buildSouthGrounds(whitePaint, hedgeMat) {
+export function buildSouthGrounds(hedgeMat) {
   // the leaves are drawn at random, and what is built after this must look the same as before
   const seed = state.randomSeed;
   buildHedges(hedgeMat, SCENE.south.hedges);
   state.randomSeed = seed;
-  for (const [from, to, width] of SCENE.south.greenhouses) buildGlasshouse(from, to, width, whitePaint);
+  for (const [from, to, width] of SCENE.south.greenhouses) buildGlasshouse(from, to, width);
   stackPlanks();
 }

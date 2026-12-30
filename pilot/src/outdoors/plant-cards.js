@@ -57,7 +57,8 @@ function plantMaterial(sight) {
 /**
  * Draws plants.
  *
- * @param {Array[]} plants - name from FLOWERS, metres east and north, and the size of each
+ * @param {Array[]} plants - name from FLOWERS, metres east and north, the size of each, and its height above the
+ *   sea when it does not stand on the ground
  * @param {number} sight - metres from the visitor where they are too small to be seen
  * @param {number} [sunk] - metres that they stand down in the ground, so that no gap shows where it slopes
  */
@@ -82,9 +83,9 @@ export function growPlants(plants, sight, sunk = 0.03) {
     shape.setAttribute('plantKind', new THREE.InstancedBufferAttribute(kinds, 1));
     const mesh = new THREE.InstancedMesh(shape, material, group.length);
     box.makeEmpty();
-    group.forEach(([name, x, y, size], i) => {
+    group.forEach(([name, x, y, size, level], i) => {
       const { high, wide } = FLOWERS[name];
-      spot.position.set(x, groundHeight(x, y) - sunk, -y);
+      spot.position.set(x, level ?? groundHeight(x, y) - sunk, -y);
       spot.rotation.y = x * 7 + y * 3;
       spot.scale.set(wide * size, high * size, wide * size);
       spot.updateMatrix();
