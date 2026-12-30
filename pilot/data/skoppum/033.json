@@ -1,0 +1,24 @@
+{
+  "id": "SKOPPUM-033",
+  "title": "Hus på skrå ved bekken",
+  "facts": ["Hus med lyst tak på skrå mot veien, ved bekken"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "address": "Pauliveien 17",
+  "property": "46/38",
+  "buildings": [
+    {
+      "box": [-2816.2, 590, 1.92, 13, 9.4, 3.8, 6.8],
+      "shape": "gable",
+      "wall": "#d8d2c0",
+      "roof": "#8f8c86",
+      "parts": { "plinth": 0.6, "chimneys": [[1, 0, "brick"]] }
+    }
+  ],
+  "garden": { "trees": [["broadleaf", -2828.4, 612, 7], ["broadleaf", -2815.4, 611, 7]] },
+  "replaces": [[-2814, 588]]
+}
