@@ -1,0 +1,32 @@
+{
+  "id": "SKOPPUM-079",
+  "title": "Hus mellom granene",
+  "facts": ["Hus med lys takflate mot sørøst, nesten skjult av store grantrær"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "address": "Grøstadbakken 12",
+  "property": "45/60",
+  "buildings": [
+    {
+      "box": [-2723.0, 947.4, 1.309, 11.6, 9.4, 4, 7.2],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#8f8c86",
+      "isOld": true,
+      "parts": { "plinth": 0.6, "chimneys": [[0, 0, "brick"]] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["spruce", -2711.4, 956, 14],
+      ["spruce", -2707.4, 949, 14],
+      ["spruce", -2733.4, 957, 14],
+      ["spruce", -2716.4, 936, 14]
+    ]
+  },
+  "replaces": [[-2719.9, 949.7]]
+}
