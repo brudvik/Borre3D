@@ -11,7 +11,7 @@ import { buildHortenSheds } from './horten-sheds.js';
 
 /** Boats in the harbour of Horten: as in the list of Åsgårdstrand. Places are assumed. */
 const HORTEN_BOATS = [
-  [1939.6, 3340, 58, 11.5, 0, 'cutter'],
+  [1978.2, 3367.2, -37.5, 11.5, 0, 'cutter'],
   [1923.4, 3331.6, -36, 9.5, 1, 'mast'],
   [1912.4, 3339, -36, 6, 0, 'cabin'],
   [1905.2, 3344.6, -40, 4.6, 1],

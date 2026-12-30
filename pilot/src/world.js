@@ -33,6 +33,7 @@ import { buildSouthGrounds } from './outdoors/south-grounds.js';
 import { buildPark } from './park/park.js';
 import { startBus } from './bus/moving-bus.js';
 import { plantEastTrees } from './ferry/east-shore.js';
+import { launchSchoolCutter } from './boats/school-cutter.js';
 import { startFerry } from './ferry/ferry.js';
 import { startTraffic } from './traffic/traffic.js';
 import { buildRain } from './weather/rain.js';
@@ -131,5 +132,6 @@ export async function buildWorld() {
   startTraffic();
   startBus();
   startFerry();
+  launchSchoolCutter();
   mergeBoxes();
 }

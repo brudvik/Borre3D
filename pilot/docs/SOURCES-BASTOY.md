@@ -52,3 +52,7 @@ of their own in `pilot/data/bastoy`, and the ground comes from the step `bastoy`
   between them, with a shed for the boats, was reported in 1958. The outlines follow the photo of 1964, the heights the
   laser scan, and the looks the colour photo of 1965, which also shows that what looks like a jetty in the south was a
   black barge. The booms, the crates, how the decks were nailed, and the walls of BASTOY-032 are assumed.
+- **The cutter** (`src/boats`): the reports tell of a motor cutter, and of a new one bought in 1937. The one in the model is
+  measured in the photo of 18 May 1964, 9.4 metres long, by the new quay. Her dark hull and grey-green house are from
+  1965. Her fittings, the timetable, where she lay in Horten and the way over the fjord are assumed. She lies on the side
+  where the visitor is, and leaves when the visitor has come on board.

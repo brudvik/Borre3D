@@ -29,6 +29,8 @@ import { updateFerry } from './ferry/ferry.js';
 import { showEastShore } from './ferry/east-shore.js';
 import { updateFerryRide } from './ferry/ferry-riding.js';
 import { updateFerryWaiting } from './ferry/ferry-waiting.js';
+import { updateCutterRide } from './boats/cutter-riding.js';
+import { updateSchoolCutter } from './boats/school-cutter.js';
 import { updateBus } from './bus/moving-bus.js';
 import { updateBusDoor } from './bus/bus-riding.js';
 import { updateTrain } from './railway/moving-train.js';
@@ -88,6 +90,7 @@ export function renderFrame(now) {
   updateTrain(dt);
   updateBus(dt);
   updateFerry(dt);
+  updateSchoolCutter(dt);
   if (state.photoMode) {
     camera.position.set(K.p[0], K.p[2], -K.p[1]);
     camera.rotation.set(K.pitch, -K.yaw, K.roll);
@@ -120,6 +123,7 @@ export function renderFrame(now) {
   updateDoors(dt);
   updateBusDoor(dt);
   updateFerryRide();
+  updateCutterRide();
   updateFerryWaiting();
   showEastShore();
   updateOpenHouses(dt);
