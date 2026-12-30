@@ -1,0 +1,41 @@
+{
+  "id": "SKOPPUM-026",
+  "title": "Villa over Grøstad",
+  "facts": ["Stort hus med lyst tak på høyden, med uthus rett sør for hagen"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "address": "Pauliveien 39A",
+  "property": "45/220",
+  "buildings": [
+    {
+      "box": [-2750.3, 847.2, 1.274, 10.6, 10.4, 4.6, 8.2],
+      "shape": "gable",
+      "wall": "#e2ddcd",
+      "roof": "#8f8c86",
+      "isOld": true,
+      "parts": { "plinth": 0.6, "chimneys": [[0, 0, "brick"]] }
+    },
+    {
+      "box": [-2753.6, 834.2, -0.384, 11, 6.4, 2.8, 4.6],
+      "shape": "gable",
+      "wall": "#6f3230",
+      "roof": "#aca9a1",
+      "isOutbuilding": true
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["spruce", -2765.4, 826, 10],
+      ["spruce", -2741.4, 829, 10],
+      ["spruce", -2736.4, 826, 10],
+      ["fruit", -2740.4, 857, 4],
+      ["fruit", -2736.4, 850, 4],
+      ["fruit", -2760.4, 843, 4]
+    ]
+  },
+  "replaces": [[-2751.3, 848.6], [-2753, 834.3]]
+}
