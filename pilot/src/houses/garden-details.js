@@ -208,7 +208,7 @@ function chalkMaterial() {
  *
  * @param {Array} stroke - the line in metres, and the width
  */
-function drawChalk([line, width]) {
+export function drawChalk([line, width]) {
   chalk = chalk ?? chalkMaterial();
   let gone = 0;
   walkAlong(

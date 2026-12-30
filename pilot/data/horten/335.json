@@ -1,0 +1,203 @@
+{
+  "id": "HORTEN-335",
+  "title": "Lystlunden stadion",
+  "facts": [
+    "Gressbanen med løpebane rundt ble åpnet 24. og 25. juli 1948. Grusbanen ved siden av er mye eldre. Gå gjerne inn på banen og opp på tribunene",
+    "Hortens Turnforening leide jorda til idrettsplass fra 1904. Marinen eide grunnen, og kommunen overtok ansvaret for idrettsplassen i 1946",
+    "Professor Olav Moen skisserte anlegget i 1944, og hagearkitekt Eyvind Strøm førte det videre",
+    "Rundt banen ligger voller av jord og grus med trinn av planker. Langs langsidene er det benker",
+    "Løpebanen er av slagg. Langs den ene langsiden er den bredere, der sprinterne løper",
+    "Før gressbanen kom, var det skøytebane i Lystlunden fra omkring 1910, med norgesmesterskap i 1913, 1918, 1931 og 1934. Også i 1953 var det norgesmesterskap her",
+    "Vollene, trappene, rekkverket, bodene og resultattavla er målt i flyfotoet fra 18. mai 1964"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Skråfoto fra Widerøe, august 1951 (Nasjonalbiblioteket, falt i det fri)",
+    "Fargefoto fra lufta 1969 og 1970 (Nasjonalbiblioteket, falt i det fri)",
+    "Høydedata fra Kartverket: det som er igjen av vollene",
+    "Boka «Horten: ferjestedet som ble marinestasjon og by», 1960, s. 484–490 (https://www.nb.no/items/URN:NBN:no-nb_digibok_2013100308011)",
+    "Wikipedia: Lystlunden (https://no.wikipedia.org/wiki/Lystlunden)"
+  ],
+  "missing": [
+    "Hvordan benkene så ut i 1964. De er tegnet etter bilder fra 1951, 1969 og 1970",
+    "Teksten på resultattavla, og fargene på bodene",
+    "Hvilke streker som var malt opp akkurat denne dagen. De er tegnet som på bildet fra 1951"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [1893.1, 3992.74, -0.7156, 114.6, 7.8, 2, 2.2],
+      "shape": "flat",
+      "wall": "#978a77",
+      "roof": "#978a77",
+      "drawn": true,
+      "base": 3.62
+    },
+    {
+      "box": [1965.24, 4059.88, -0.7156, 84, 8.4, 2, 2.2],
+      "shape": "flat",
+      "wall": "#978a77",
+      "roof": "#978a77",
+      "drawn": true,
+      "base": 3.62
+    }
+  ],
+  "garden": {
+    "goals": [
+      [1888.22, 4066.15, 0.8552],
+      [1970.03, 3995.04, 3.9968]
+    ],
+    "flagpoles": [
+      [1944.45, 4091.6, 9],
+      [1967.1, 4071.92, 9],
+      [1989.74, 4052.24, 9]
+    ],
+    "fences": [
+      [
+        [
+          [1851, 4032.6],
+          [1837.4, 4016.8]
+        ],
+        "rail",
+        1
+      ],
+      [
+        [
+          [1943.4, 3953.2],
+          [1937.2, 3931]
+        ],
+        "boards",
+        1.5
+      ]
+    ],
+    "chalk": [
+      [
+        [
+          [1867.22, 4042.0],
+          [1949.03, 3970.89],
+          [1991.02, 4019.19],
+          [1909.21, 4090.31],
+          [1867.22, 4042.0]
+        ],
+        0.1
+      ],
+      [
+        [
+          [1908.13, 4006.45],
+          [1950.11, 4054.75]
+        ],
+        0.1
+      ],
+      [
+        [
+          [1936.03, 4024.59],
+          [1937.06, 4026.06],
+          [1937.8, 4027.69],
+          [1938.2, 4029.44],
+          [1938.25, 4031.23],
+          [1937.95, 4033.0],
+          [1937.31, 4034.68],
+          [1936.36, 4036.2],
+          [1935.12, 4037.5],
+          [1933.66, 4038.54],
+          [1932.02, 4039.27],
+          [1930.28, 4039.67],
+          [1928.48, 4039.72],
+          [1926.71, 4039.42],
+          [1925.04, 4038.78],
+          [1923.52, 4037.83],
+          [1922.22, 4036.6],
+          [1921.18, 4035.14],
+          [1920.44, 4033.5],
+          [1920.04, 4031.75],
+          [1919.99, 4029.96],
+          [1920.29, 4028.19],
+          [1920.93, 4026.51],
+          [1921.89, 4024.99],
+          [1923.12, 4023.69],
+          [1924.58, 4022.65],
+          [1926.22, 4021.92],
+          [1927.97, 4021.52],
+          [1929.76, 4021.47],
+          [1931.53, 4021.77],
+          [1933.2, 4022.41],
+          [1934.72, 4023.36],
+          [1936.03, 4024.59]
+        ],
+        0.1
+      ],
+      [
+        [
+          [1875.0, 4050.95],
+          [1887.45, 4040.12],
+          [1913.89, 4070.54],
+          [1901.43, 4081.36]
+        ],
+        0.1
+      ],
+      [
+        [
+          [1882.21, 4059.25],
+          [1886.36, 4055.64],
+          [1898.37, 4069.45],
+          [1894.22, 4073.06]
+        ],
+        0.1
+      ],
+      [
+        [
+          [1895.87, 4049.81],
+          [1897.28, 4049.82],
+          [1898.67, 4050.05],
+          [1900.01, 4050.48],
+          [1901.27, 4051.12],
+          [1902.42, 4051.94],
+          [1903.42, 4052.93],
+          [1904.26, 4054.07],
+          [1904.92, 4055.32],
+          [1905.38, 4056.65],
+          [1905.62, 4058.04],
+          [1905.65, 4059.45],
+          [1905.47, 4060.85]
+        ],
+        0.1
+      ],
+      [
+        [
+          [1956.81, 3979.83],
+          [1944.35, 3990.66],
+          [1970.79, 4021.07],
+          [1983.25, 4010.25]
+        ],
+        0.1
+      ],
+      [
+        [
+          [1964.02, 3988.13],
+          [1959.87, 3991.74],
+          [1971.88, 4005.55],
+          [1976.03, 4001.94]
+        ],
+        0.1
+      ],
+      [
+        [
+          [1952.78, 4000.34],
+          [1952.59, 4001.74],
+          [1952.62, 4003.15],
+          [1952.86, 4004.54],
+          [1953.32, 4005.88],
+          [1953.98, 4007.12],
+          [1954.82, 4008.26],
+          [1955.82, 4009.25],
+          [1956.97, 4010.07],
+          [1958.23, 4010.71],
+          [1959.57, 4011.15],
+          [1960.96, 4011.37],
+          [1962.37, 4011.38]
+        ],
+        0.1
+      ]
+    ]
+  }
+}
