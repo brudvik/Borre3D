@@ -1,0 +1,24 @@
+{
+  "id": "SKOPPUM-057",
+  "title": "Hytte i skogen",
+  "facts": ["Lite hus med lyst tak mellom trærne"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "address": "Tunveien 36A",
+  "property": "47/14",
+  "buildings": [
+    {
+      "box": [-2935.0, 386.4, 0.96, 8.4, 6, 2.8, 4.8],
+      "shape": "gable",
+      "wall": "#6f3230",
+      "roof": "#aca9a1",
+      "parts": { "plinth": 0.4, "chimneys": [[0, 0, "brick"]] }
+    }
+  ],
+  "garden": { "trees": [["birch", -2944.4, 392, 10], ["birch", -2927.4, 394, 10]] },
+  "replaces": [[-2937, 390]]
+}
