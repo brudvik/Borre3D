@@ -16,6 +16,17 @@ import {
 } from '../core/terrain.js';
 
 /**
+ * Is a point inside a tile, and not on its border?
+ *
+ * @param {Object} tile - from SCENE.westTiles
+ * @param {number} x - metres east of the origin
+ * @param {number} y - metres north of the origin
+ */
+function isWithinTile({ x0, y0, nx, ny, d }, x, y) {
+  return x > x0 && x < x0 + (nx - 1) * d && y < y0 && y > y0 - (ny - 1) * d;
+}
+
+/**
  * How far a tile on the way to Skoppum or Horten is lowered at a point.
  *
  * The points of the small, fine tiles and of the village lie on the same lines as the tiles with 2 metres between the
@@ -27,8 +38,10 @@ import {
  */
 function lowerTile(tile, x, y) {
   const margin = tile.d == 2 ? 0.1 : 2;
-  const isBelow =
-    insideNear(x, y, margin) || insidePark(x, y, 2) || (!tile.fine && westTile(x, y, 0.1)?.fine);
+  const top = westTile(x, y, 0.1);
+  // the tiles of Lystlunden lie on top of the tile of the town
+  const isCoveredHere = !tile.fine && top && (top.fine || (top != tile && isWithinTile(tile, x, y)));
+  const isBelow = insideNear(x, y, margin) || insidePark(x, y, 2) || isCoveredHere;
   return isBelow ? 14 : 0;
 }
 

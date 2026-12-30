@@ -8,6 +8,7 @@ import numpy as np
 from scipy.spatial import cKDTree
 
 from .files import terrain_grid
+from .raster import blur
 
 SHOULDER = 1.  # metres outside the edge of the road that are as even as the road
 ROUNDS = 80
@@ -108,6 +109,21 @@ class Lattice:
         share = share * share * (3 - 2 * share)
         heights = self.height_at(x, y) * share + self.drawn(x, y) * (1 - share)
         return terrain_grid(west, north, len(xs), len(ys), spacing, heights)
+
+
+def even_out(heights, canvas, outlines):
+    """Let the ground around flow evenly into a place that was dug or filled after 1964."""
+    for outline in outlines:
+        mask = cv2.dilate((canvas.polygon(outline) > .5).astype(np.uint8), np.ones((5, 5), np.uint8))
+        rows, columns = np.nonzero(mask)
+        part = np.s_[rows.min() - 40:rows.max() + 40, columns.min() - 40:columns.max() + 40]
+        hidden = mask[part] > 0
+        filled = np.where(hidden, heights[part][~hidden].mean(), heights[part])
+        # like a skin stretched over the hole: first in large steps, then in small ones
+        for reach in np.repeat([24, 12, 6, 3], 60):
+            filled[hidden] = blur(filled, float(reach))[hidden]
+        share = np.clip(blur(hidden.astype("f4"), 2) * 1.6, 0, 1)
+        heights[part] = heights[part] * (1 - share) + filled * share
 
 
 def dig_ponds(heights, canvas, ponds):

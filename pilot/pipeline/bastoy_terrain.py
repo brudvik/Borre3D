@@ -13,7 +13,7 @@ from .files import read_config
 from .paths import TERRAIN_MODELS
 from .projection import local_to_utm32
 from .raster import Canvas, blur
-from .terrain_lattice import dig_ponds
+from .terrain_lattice import dig_ponds, even_out
 from .west_terrain import grade_side_roads
 
 AREA = Canvas(west=2660, north=970, scale=1, width=1990, height=3840)
@@ -45,28 +45,13 @@ def _find_sea(heights, config):
     return (area < SMALLEST_ROCK) | is_boat
 
 
-def _even_out(heights, outlines):
-    """Let the ground around flow evenly into a place that was dug or filled after 1964."""
-    for outline in outlines:
-        mask = cv2.dilate((AREA.polygon(outline) > .5).astype(np.uint8), np.ones((5, 5), np.uint8))
-        rows, columns = np.nonzero(mask)
-        part = np.s_[rows.min() - 40:rows.max() + 40, columns.min() - 40:columns.max() + 40]
-        hidden = mask[part] > 0
-        filled = np.where(hidden, heights[part][~hidden].mean(), heights[part])
-        # like a skin stretched over the hole: first in large steps, then in small ones
-        for reach in np.repeat([24, 12, 6, 3], 60):
-            filled[hidden] = blur(filled, float(reach))[hidden]
-        share = np.clip(blur(hidden.astype("f4"), 2) * 1.6, 0, 1)
-        heights[part] = heights[part] * (1 - share) + filled * share
-
-
 @lru_cache(maxsize=1)
 def bastoy_ground():
     """The 1 m raster, where the sea is, and every road as points, angles, levels and width."""
     config = read_config("bastoy")
     heights = today("dtm").copy()
     sea = _find_sea(heights, config)
-    _even_out(heights, config["changedSince"])
+    even_out(heights, AREA, config["changedSince"])
     for place in config["levelled"]:
         share = np.clip(blur((AREA.polygon(place["area"]) > .5).astype("f4"), 1.5) * 1.8, 0, 1)
         heights += (place["level"] - heights) * share

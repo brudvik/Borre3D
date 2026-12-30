@@ -108,8 +108,8 @@ def _write_mask(config):
     return canvas, channels[..., 1:].max(-1)
 
 
-def _write_ground(photo, hidden, paved, rng):
-    """The ground texture: gardens in the colours of the fields around the town, and gravel in the yards."""
+def photo_colours(photo, hidden, paved, rng, pale_ground=PALE_GROUND):
+    """The ground in colour (Lab): gardens like the fields around the town, and gravel where it is pale."""
     visible = (~hidden & (photo > LIVING_TREE)).astype("f4")
     typical = (blur(photo * visible, 9) + .02 * blur(photo * visible, 50)) / (
         blur(visible, 9) + .02 * blur(visible, 50) + 1e-6)
@@ -119,15 +119,13 @@ def _write_ground(photo, hidden, paved, rng):
     lab = np.dstack([np.interp(tone, FIELD_TONES, values)
                      for values in (FIELD_LIGHTNESS, FIELD_GREEN_RED, FIELD_BLUE_YELLOW)]).astype("f4")
     lab[..., 0] = lab[..., 0] * .8 + 23
-    pale = np.clip((blur(typical * (1 - visible) + photo * visible, 3) - PALE_GROUND) / 12, 0, 1)
+    pale = np.clip((blur(typical * (1 - visible) + photo * visible, 3) - pale_ground) / 12, 0, 1)
     pale = np.maximum(pale, np.clip((paved - .44) / .04, 0, 1))[..., None]
     gravel = np.dstack([112 + (np.clip(seen, 90, 190) - 140) * .3, np.full(seen.shape, 129.5),
                         np.full(seen.shape, 136.5)])
     lab = lab * (1 - pale) + gravel * pale
     lab[..., 0] += noise(rng, seen.shape, .8, 7)
-    image = cv2.cvtColor(np.clip(lab, 0, 255).astype(np.uint8), cv2.COLOR_LAB2BGR)
-    write_jpeg(DATA / f"ground-{NAME}.jpg", image, 80)
-    return pale[..., 0] > .5
+    return lab
 
 
 def _find_trees(canvas, photo, may_grow, height_at, rng):
@@ -186,7 +184,9 @@ def add_horten_town(scene):
     photo, known = _photo(canvas, config["photo"])
     boxes = _boxes(config)
     hidden = canvas.draw_polygons(_outlines(boxes, 1.2, True)) > 127
-    _write_ground(photo, hidden | (known < .5), paved, rng)
+    colours = photo_colours(photo, hidden | (known < .5), paved, rng)
+    image = cv2.cvtColor(np.clip(colours, 0, 255).astype(np.uint8), cv2.COLOR_LAB2BGR)
+    write_jpeg(DATA / f"ground-{NAME}.jpg", image, 80)
     near_houses = canvas.draw_polygons(_outlines(boxes, 2.2, True)) > 127
     # what is dark on paved ground is a car
     trees = _find_trees(canvas, photo, (known > .9) & ~near_houses & (paved < .5), terrain.drawn, rng)

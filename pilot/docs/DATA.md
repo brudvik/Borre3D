@@ -168,6 +168,14 @@ parts as `skoppum-land.json`, and `area`: the part of the fjord that is sea in t
 the land in it. In the settings, `seaIn1964` and `levelled` correct the shore, `changedSince` outlines what was dug or
 filled later, `planted` is trees that are listed one by one, and `rocky` is where bright ground is bare rock.
 
+## lystlunden-land.json
+
+The ground of the park Lystlunden, the churchyard and the canal in Horten, from the step `lystlunden` and
+`pipeline/config/lystlunden.json`. It has the same parts as `skoppum-land.json`, and `stadium`: the middle of the field,
+its direction, the measures of the track and the banks in metres, and the lines `rail` and `edge` around the track. The
+tiles lie on top of the northern part of the tile `horten1`. In the settings, `park` outlines what is new inside that
+tile, `groves` and `treeRows` are where trees are planted, and `changedSince` and `seaIn1964` are as for Bastøy.
+
 ## east.json
 
 The other side of the fjord, from the step `moss` and `pipeline/config/moss.json`: the grids `shore` (60 m), `town` (20 m)

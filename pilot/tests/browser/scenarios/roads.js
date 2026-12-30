@@ -58,6 +58,7 @@ export default async function ({ pilot, check }) {
     bastoy2: 3,
     bastoy3: 3,
     bastoy4: 12,
+    lystlunden1: 20, // the music pavilion stands on a square of gravel
   };
   // Around Adalstjernet there is bog and wood, and only the end of a drive. At Glenne, at Tonsåsen and on the shore
   // south of the park there are only narrow farm tracks, and so there are beside the railway at Skoppum.
@@ -80,6 +81,7 @@ export default async function ({ pilot, check }) {
     bastoy10: 250,
     bastoy11: 0,
     bastoy12: 0,
+    kanalen2: 500, // only the towpaths along the canal
   };
   // In the park, the stones of the pier and the breakwater lie south of y = -390.
   for (const [mask, terrain, allowed, south] of [
