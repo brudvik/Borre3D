@@ -1,0 +1,345 @@
+{
+  "id": "HORTEN-211",
+  "title": "Storgata 74, Horten Auto og Fiskeforsyningen",
+  "facts": [
+    "Langt, kremgult trehus i to etasjer med grått tak og listverk mellom etasjene, og et lavt forretningsbygg med blått tak i nord",
+    "Horten Auto solgte Vauxhall her fra 1963, og Fiskeforsyningen solgte fisk i samme hus fra 1956 til etter 1964",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/3e2a732abda5e41556851379f1b8fcbd)",
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/1b9c27210a9e397fd30a20419f457a3d)",
+    "Gjengangeren 24. desember 1960, 8. april 1964 og 1. juni 1964 (nb.no)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Når huset ble bygd",
+    "Forsiden mot Storgata. Bildene viser gavlen i sør og baksiden",
+    "Hvilken forretning som lå hvor",
+    "Skiltene er tegnet etter navnet i annonsene. Ingen bilder viser hvordan de så ut"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1371.6,
+        3051.5,
+        1.16,
+        18.5,
+        7.8,
+        5.8,
+        8.6
+      ],
+      "shape": "gable",
+      "wall": "#ddd7c6",
+      "roof": "#a19a90",
+      "street": "l-1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            -2,
+            0.4,
+            "brick"
+          ],
+          [
+            5.6,
+            1.2,
+            "brick"
+          ]
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                3.8,
+                1.5,
+                1.05,
+                [
+                  1.6,
+                  4.4,
+                  7.4,
+                  10.4,
+                  13.6,
+                  16.8
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "panels": [
+              [
+                0,
+                18.5,
+                3.25,
+                3.45,
+                "#b9ad92"
+              ]
+            ],
+            "shop": {
+              "high": 2.8,
+              "wood": "#5a4636",
+              "openings": [
+                [
+                  "W",
+                  0.8,
+                  3.6,
+                  0.4,
+                  "meat"
+                ],
+                [
+                  "D",
+                  4,
+                  5
+                ],
+                [
+                  "W",
+                  5.4,
+                  7.6,
+                  0.4,
+                  "meat"
+                ],
+                [
+                  "D",
+                  9.4,
+                  10.4
+                ],
+                [
+                  "w",
+                  12,
+                  13.2
+                ],
+                [
+                  "w",
+                  15.4,
+                  16.6
+                ]
+              ]
+            },
+            "signs": [
+              [
+                "FISKEFORSYNINGEN",
+                0.8,
+                7.8,
+                2.88,
+                0.36,
+                "#e9e2cb",
+                "#24507a"
+              ]
+            ]
+          },
+          "g-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.6,
+                [
+                  2.6,
+                  4.8
+                ]
+              ],
+              [
+                3.8,
+                1.6,
+                1.05,
+                [
+                  2.6,
+                  4.8
+                ]
+              ],
+              [
+                6.6,
+                1.2,
+                0.8,
+                3.9
+              ]
+            ],
+            "frame": "#efebe0",
+            "panels": [
+              [
+                0,
+                7.8,
+                3.25,
+                3.45,
+                "#b9ad92"
+              ]
+            ]
+          },
+          "l1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.5,
+                [
+                  4,
+                  8,
+                  14.6
+                ]
+              ],
+              [
+                3.8,
+                1.5,
+                1.05,
+                [
+                  3,
+                  8.4,
+                  12.6,
+                  16.4
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [
+                3.8,
+                1.5,
+                1.05,
+                [
+                  2.6,
+                  5.2
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    },
+    {
+      "box": [
+        1376.3,
+        3062.3,
+        1.16,
+        5,
+        7.6,
+        2.9,
+        3.1
+      ],
+      "shape": "flat",
+      "wall": "#c6c0b2",
+      "roof": "#7d92a3",
+      "street": "l-1",
+      "parts": {
+        "plinth": 0.2,
+        "chimneys": [],
+        "wallKind": 5,
+        "flat": {
+          "edge": "#8fa2b1",
+          "high": 0.25,
+          "over": 0.15
+        },
+        "fronts": {
+          "l-1": {
+            "floors": [],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.5,
+              "wood": "#3f5468",
+              "openings": [
+                [
+                  "W",
+                  0.5,
+                  3.2
+                ],
+                [
+                  "D",
+                  3.6,
+                  4.6
+                ]
+              ]
+            },
+            "signs": [
+              [
+                "HORTEN AUTO",
+                0.4,
+                4.6,
+                2.56,
+                0.32,
+                "#24406b",
+                "#f1eee6"
+              ]
+            ]
+          },
+          "l1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.1,
+                [
+                  3.4
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [
+                1.4,
+                1.1,
+                1.2,
+                [
+                  2,
+                  5.4
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {}
+        }
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [
+            1366.8,
+            3042.4
+          ],
+          [
+            1357.2,
+            3027.8
+          ],
+          [
+            1372,
+            3021.8
+          ],
+          [
+            1382.4,
+            3017.8
+          ]
+        ],
+        "masonry",
+        0.7
+      ]
+    ],
+    "trees": [
+      [
+        "broadleaf",
+        1362.6,
+        3034.4,
+        7
+      ],
+      [
+        "broadleaf",
+        1371,
+        3029.6,
+        3.6
+      ],
+      [
+        "broadleaf",
+        1377.6,
+        3031.4,
+        4.4
+      ]
+    ]
+  }
+}
