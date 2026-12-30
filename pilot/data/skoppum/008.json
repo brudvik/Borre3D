@@ -1,0 +1,31 @@
+{
+  "id": "SKOPPUM-008",
+  "title": "Lavt verksted ved jernbanen",
+  "facts": ["Langt og lavt trehus med lyst tak, ovnsrør, port og et vindu med små ruter i gavlen"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Skråfoto fra Widerøe, 20. juni 1951 (32471, Nasjonalbiblioteket, falt i det fri)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Hva huset ble brukt til"],
+  "basis": "photo",
+  "colours": "Lyst, ubehandlet",
+  "address": "Stasjonsveien 5C",
+  "property": "46/8",
+  "buildings": [
+    {
+      "box": [-2710.0, 694, 1.518, 12, 4.8, 2.3, 3.3],
+      "shape": "gable",
+      "wall": "#b5afa1",
+      "roof": "#aca9a1",
+      "isOutbuilding": true,
+      "walls": {
+        "g-1": [["T", 0.28, 0.9, 1, 1], ["D", 0.68, 0.1]],
+        "l1": [["L", 0.6, 0.1, 2.2, 2], ["k", 0.25, 1.1], ["k", 0.85, 1.1]],
+        "l-1": [["k", 0.5, 1.1]],
+        "g1": []
+      }
+    }
+  ],
+  "replaces": [[-2709.5, 693.1]]
+}
