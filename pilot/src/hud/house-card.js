@@ -145,20 +145,24 @@ export function goToHouse(record) {
         p = x0 + Math.cos(a) * R,
         q = y0 + Math.sin(a) * R;
       if (!insideDetailed(p, q, 6) || quayHeight(p, q, base) < 0.6 || !isFree(p, q)) continue;
-      const eye = quayHeight(p, q, base) + 1.7;
+      // the best a place can get here, and how much may be in the way before a place found earlier is better
+      const least = m * 0.35 + Math.abs(R - Math.max(12, height * 2.1)) * 0.3;
+      const most = b ? (b[0] - least) / 10 : Infinity;
       let sp = 0;
       for (let k = 0; k < 8; k++)
         if (!isFree(p + Math.cos(k * 0.785) * 2.2, q + Math.sin(k * 0.785) * 2.2)) sp += 2;
+      if (sp >= most) continue;
+      const eye = quayHeight(p, q, base) + 1.7;
       const vx = -(y0 - q) / R,
         vy = (x0 - p) / R;
-      for (let u = 0.02; u < 0.96; u += 0.5 / R) {
+      for (let u = 0.02; u < 0.96 && sp < most; u += 0.5 / R) {
         const X = p + (x0 - p) * u,
           Y = q + (y0 - q) * u;
         if (Math.hypot(X - x0, Y - y0) < Math.max(length, width) / 2 + 1) break;
         if (quayHeight(X, Y, base) > eye + (base + height * 0.5 - eye) * u - 0.2) sp += 1; // a bank hides the house
         for (const e of [-1.1, -0.4, 0.4, 1.1]) if (!isFree(X + vx * e, Y + vy * e)) sp += 0.5;
       }
-      const v = sp * 10 + m * 0.35 + Math.abs(R - Math.max(12, height * 2.1)) * 0.3;
+      const v = sp * 10 + least;
       if (!b || v < b[0]) b = [v, p, q];
     }
   if (b) {
@@ -169,16 +173,11 @@ export function goToHouse(record) {
     state.x = b[1];
     state.y = b[2];
     state.yaw = Math.atan2(-(x0 - state.x), y0 - state.y);
-    state.pitch = Math.max(
-      -0.2,
-      Math.min(
-        0.3,
-        Math.atan2(
-          base + height * 0.5 - quayHeight(state.x, state.y, base) - 1.7,
-          Math.hypot(x0 - state.x, y0 - state.y),
-        ),
-      ),
-    );
+    const eye = quayHeight(state.x, state.y, base) + 1.7;
+    const away = Math.hypot(x0 - state.x, y0 - state.y);
+    // not far up at a tall house, but always so far that the foot of a house on a slope is seen
+    const highest = Math.max(0.3, Math.atan2(base + 1 - eye, away));
+    state.pitch = Math.max(-0.2, Math.min(highest, Math.atan2(base + height * 0.5 - eye, away)));
     markPlaceButton();
   }
   selectHouse(record);
