@@ -1,0 +1,183 @@
+{
+  "id": "HORTEN-221",
+  "title": "Storgata 85, hvitt hus i den runde hagen",
+  "facts": [
+    "Lavt, hvitt trehus med teglrødt tak, inne i en stor plen med hvitt gjerde i bue rundt gatehjørnet",
+    "Frikirken hadde adresse her i 1957 og 1959",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/9ab9c9dd263912505be41c6359bfb58f)",
+    "Gjengangeren 21. mai 1957 og 27. januar 1959 (nb.no)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Om Frikirken holdt møter i dette huset, og hvor lenge",
+    "Når huset ble bygd",
+    "Sidene som ikke synes på bildene, er antatt"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1308.2,
+        3005.2,
+        1.07,
+        10.9,
+        8.1,
+        3.2,
+        6.8
+      ],
+      "shape": "gable",
+      "wall": "#e4e1d9",
+      "roof": "#88584a",
+      "street": "l1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            1,
+            0.4,
+            "brick"
+          ]
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  1.9,
+                  9.0
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.6,
+              "wood": "#6b4a38",
+              "openings": [
+                [
+                  "D",
+                  4.9,
+                  5.9
+                ]
+              ]
+            }
+          },
+          "l1": {
+            "floors": [
+              [
+                0.95,
+                1.1,
+                1.5,
+                [
+                  1.8,
+                  3.2,
+                  7.2,
+                  8.8
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.4,
+                  5.7
+                ]
+              ],
+              [
+                3.9,
+                1.2,
+                1.05,
+                [
+                  4.05
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.4,
+                  5.7
+                ]
+              ],
+              [
+                3.9,
+                1.2,
+                1.05,
+                [
+                  4.05
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [
+            1313.6,
+            3007.4
+          ],
+          [
+            1319,
+            3004.4
+          ],
+          [
+            1322,
+            3000.6
+          ],
+          [
+            1322.6,
+            2996
+          ],
+          [
+            1320.6,
+            2991
+          ],
+          [
+            1317.6,
+            2986
+          ]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      [
+        "broadleaf",
+        1312.8,
+        2994,
+        4.4
+      ],
+      [
+        "broadleaf",
+        1316.2,
+        2991.4,
+        3.8
+      ]
+    ]
+  }
+}
