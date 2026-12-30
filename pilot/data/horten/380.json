@@ -1,0 +1,60 @@
+{
+  "id": "HORTEN-380",
+  "title": "Ansattbolig ved sykehuset",
+  "facts": [
+    "Det nederste av to like hus i svingen på veien opp til sykehuset",
+    "Arkitekt Arnstein Arneberg tegnet to hus til de ansatte ved sykehuset. Hvert hadde en familieleilighet og to hybler. Det er trolig dette huset og naboen, som er like",
+    "Okergult hus med bratt tak av rød tegl, rød pipe og to små takvinduer. Huset står fortsatt"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 11. juli 1964 (136328), og 14. september 1962 (141040, Nasjonalbiblioteket, falt i det fri): farger, tak, pipe og vinduer",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no) og høydedata fra Kartverket: plass, mål og takvinkel",
+    "Gjengangeren 23. april 1954 (Nasjonalbiblioteket): de to husene til de ansatte"
+  ],
+  "missing": [
+    "At dette er et av husene avisen skrev om, er sannsynlig, men ikke bekreftet. Derfor er heller ikke byggeåret oppgitt",
+    "Veggene mot veien og mot nordøst er ikke sett på bilder. Vinduer og dør der er antatt"
+  ],
+  "basis": "photo",
+  "replaces": [[997.0, 3395.4]],
+  "buildings": [
+    {
+      "box": [996.98, 3396.57, 1.049, 10.4, 8.8, 3.9, 8.4],
+      "shape": "gable",
+      "wall": "#b8924a",
+      "roof": "#b4634a",
+      "base": 54.5,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-1.9, 0.7, "brick"]]
+      },
+      "walls": {
+        "trim": "#ece7d8",
+        "l1": [
+          ["F", 0.18, 1.3, 1.5, 1.2],
+          ["k", 0.48, 1.7, 0.6, 0.7],
+          ["G", 0.75, 1.2, 2.2, 1.3]
+        ],
+        "l-1": [
+          ["D", 0.42, 0.5],
+          ["F", 0.2, 1.4, 1.2, 1.1],
+          ["F", 0.75, 1.4, 1.2, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.3, 1.2, 1.2],
+          ["F", 0.7, 1.3, 1.2, 1.2],
+          ["G", 0.5, 4.5, 2, 1.2]
+        ],
+        "g1": [
+          ["F", 0.3, 1.3, 1.2, 1.2],
+          ["F", 0.7, 1.3, 1.2, 1.2],
+          ["G", 0.5, 4.5, 2, 1.2]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "bushes": [["bush", 1001.55, 3390.48, 0.9]],
+    "trees": [["apple", 1006.36, 3394.63, 3]]
+  }
+}
