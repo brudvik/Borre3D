@@ -1,0 +1,149 @@
+{
+  "id": "HORTEN-087",
+  "title": "Teglbygget ved sporet",
+  "facts": [
+    "Teglbygget sto langs havnesporet, med et tårn i den ene enden og villvin oppover veggene. Ved siden av lå et svart skur med flatt tak",
+    "Bygget står ennå, og er kontor",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/3272da8e357bcd063e8f620888ce6cb5)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Hva bygget ble brukt til i 1964, og når det ble bygd", "Villvinen på veggene er ikke tegnet"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [1882.4, 3412.5, 0.832, 5, 7.9, 8.7, 8.9],
+      "shape": "flat",
+      "wall": "#95705c",
+      "roof": "#3a3a3e",
+      "street": "l1",
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.3,
+        "wallKind": 6,
+        "flat": {
+          "edge": "#d9d6cc",
+          "high": 0.25,
+          "over": 0.1
+        },
+        "fronts": {
+          "l1": {
+            "floors": [
+              [1.0, 1.4, 1.5, [2.5]],
+              [3.9, 1.3, 1.5, [2.5]],
+              [6.7, 1, 1.1, [2.5]]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {},
+          "l-1": {
+            "floors": [[1.0, 1.4, 1.2, [2.5]]],
+            "frame": "#efebe0"
+          },
+          "g1": {}
+        }
+      }
+    },
+    {
+      "box": [1887.1, 3417.7, 0.832, 9, 7.9, 5.8, 6],
+      "shape": "flat",
+      "wall": "#95705c",
+      "roof": "#45454a",
+      "street": "l1",
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.3,
+        "wallKind": 6,
+        "flat": {
+          "edge": "#8b8a86",
+          "high": 0.15,
+          "over": 0.1
+        },
+        "fronts": {
+          "l1": {
+            "floors": [
+              [1.0, 1.4, 1.7, [1.5, 4.5, 7.5]],
+              [3.8, 1.4, 1.7, [1.5, 4.5, 7.5]]
+            ],
+            "frame": "#efebe0"
+          },
+          "l-1": {
+            "floors": [
+              [1.0, 1.4, 1.4, 3],
+              [3.8, 1.4, 1.4, 3]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    },
+    {
+      "box": [1893.1, 3424.3, -0.739, 7.9, 8.9, 5.6, 9.2],
+      "shape": "gable",
+      "wall": "#95705c",
+      "roof": "#5a4440",
+      "street": "g1",
+      "parts": {
+        "chimneys": [[2, 0, "brick"]],
+        "plinth": 0.3,
+        "wallKind": 6,
+        "fronts": {
+          "g1": {
+            "floors": [
+              [1.0, 1.6, 0.8, [1.6, 4.4, 7.4]],
+              [3.8, 1.6, 0.8, [1.6, 4.4, 7.4]],
+              [6.6, 0.8, 0.6, [3.2, 5.7]]
+            ],
+            "frame": "#efebe0"
+          },
+          "l1": {
+            "floors": [
+              [1.0, 1.4, 1, 2],
+              [3.8, 1.4, 1, 2]
+            ],
+            "frame": "#efebe0"
+          },
+          "l-1": {
+            "floors": [
+              [1.0, 1.4, 1, 2],
+              [3.8, 1.4, 1, 2]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [[1.0, 1.5, 1.05, 2]],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    },
+    {
+      "box": [1874.1, 3406.3, -0.72, 12, 6.6, 3, 3.1],
+      "shape": "flat",
+      "wall": "#38332f",
+      "roof": "#c4c4be",
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.1,
+        "wallKind": 1,
+        "flat": {
+          "edge": "#8d8f8c",
+          "high": 0.15,
+          "over": 0.05,
+          "hats": [[2, 0, 0.3, 0.3, 1.3, "#d9d6cc"]]
+        },
+        "fronts": {
+          "l1": {},
+          "g1": {},
+          "g-1": {},
+          "l-1": {}
+        }
+      }
+    }
+  ]
+}
