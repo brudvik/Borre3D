@@ -1,0 +1,49 @@
+{
+  "id": "HORTEN-151",
+  "title": "Lavt, rødt hus med hvite vinduer",
+  "facts": [
+    "Lavt, rødbrunt hus med tre høye, hvite vinduer ved siden av hverandre mot sør",
+    "Tegnet etter Widerøes fargefoto fra 30. september 1964, og målt i flyfotoet fra 18. mai 1964"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Fargefoto fra Widerøe, 30. september 1964 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/239b5e818f05ce2fc40135a8da9c3c91)"
+  ],
+  "missing": ["Hva huset ble brukt til, og når det ble bygd", "Sidene som ikke synes på fotoet, er antatt"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [1746, 3383.6, -0.377, 11, 9, 3, 5.8],
+      "shape": "gable",
+      "wall": "#8b4a45",
+      "roof": "#5b5360",
+      "street": "l1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [[1.6, -0.5, "brick"]],
+        "fronts": {
+          "l1": {
+            "floors": [
+              [0.7, 1.9, 1.05, [1.4, 2.6, 3.8]],
+              [1.0, 1.5, 1.05, [7.6]]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [[1.0, 1.5, 1.05, 2]],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [[1.0, 1.5, 1.05, 2]],
+            "frame": "#efebe0"
+          },
+          "l-1": {
+            "floors": [[1.0, 1.5, 1.05, 2]],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ]
+}
