@@ -1,89 +1,50 @@
 {
   "id": "HORTEN-025",
-  "title": "Hvit murgård med butikk",
+  "title": "Teglsteinshuset ved Metodistkirken",
   "facts": [
-    "Hvitpusset hus i to etasjer",
+    "Teglsteinshus med trappete murer mot naboene og gavl mot sør. Taket var oransje i 1960",
+    "Farger, vinduer, dører og markiser er tegnet etter Widerøes fargefoto fra 19. juli 1960",
     "Ved Storgata",
     "Plass og størrelse er målt i flyfotoet fra 1954"
   ],
   "sources": [
     "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
-    "Huset slik det står i dag, sett fra gata"
+    "Huset slik det står i dag, sett fra gata",
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ee2919ffb93d9883d7394bba1c843013)",
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/b30c7a639ecdba05dec11f166ecc4e1f)",
+    "Endre Pedersen: «Det var da, det …», Borreminne 1989, s. 17–20"
   ],
-  "missing": [
-    "Hvem som eide huset i 1960, og hvilke butikker som var der"
-  ],
+  "missing": ["Hvilke butikker som var her"],
   "basis": "drawn",
   "buildings": [
     {
-      "box": [
-        1634.1,
-        3693.3,
-        -1.99,
-        13.2,
-        14,
-        6.6,
-        8.8
-      ],
-      "shape": "hip",
-      "wall": "#dedacd",
-      "roof": "#8b8983",
+      "box": [1634.1, 3693.3, -1.99, 13.2, 14, 7, 11],
+      "shape": "gable",
+      "wall": "#dcd6c6",
+      "roof": "#b8623e",
       "street": "l1",
       "parts": {
         "fronts": {
           "l1": {
-            "bands": [
-              3.5
-            ],
-            "floors": [
-              [
-                4.1,
-                1.6,
-                1.3,
-                5,
-                "plain"
-              ]
-            ],
+            "bands": [3.5],
+            "floors": [[4.1, 1.6, 1.3, 5, "plain"]],
             "shop": {
               "high": 3,
               "openings": [
-                [
-                  "W",
-                  0.5,
-                  3.73
-                ],
-                [
-                  "D",
-                  4.18,
-                  5.33
-                ],
-                [
-                  "W",
-                  5.78,
-                  9.02
-                ],
-                [
-                  "W",
-                  9.47,
-                  12.7
-                ]
+                ["W", 0.5, 3.73],
+                ["D", 4.18, 5.33],
+                ["W", 5.78, 9.02],
+                ["W", 9.47, 12.7]
               ],
               "wood": "#3a3f44",
               "goods": "clothes"
             },
-            "awnings": [
-              [
-                0.5,
-                12.6,
-                3.1,
-                "#dcd6c4",
-                "#6d7f6a"
-              ]
-            ]
+            "awnings": [[0.5, 12.6, 3.1, "#dcd6c4", "#6d7f6a"]]
           }
         },
         "plinth": 0.12,
-        "wallKind": 5
+        "wallKind": 5,
+        "gableColour": "#7d756c"
       }
     }
   ]
