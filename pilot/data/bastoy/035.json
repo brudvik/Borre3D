@@ -1,0 +1,50 @@
+{
+  "id": "BASTOY-035",
+  "title": "Naustet ved Bastøy fyr",
+  "facts": [
+    "Støpt naust med rundt tak og rød port, bygd sammen med fyrstasjonen i 1918",
+    "Et hvitt uthus med rødt tegltak står inntil naustet",
+    "Skinner går fra porten og ut på den støpte brygga, der båtene ble satt ut"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Fargefoto fra Widerøe, 1970 (204253, Nasjonalbiblioteket, falt i det fri)",
+    "Høyder fra laserskanning (© Kartverket)",
+    "Foto fra de første årene etter 1918 (S-1602U1-017, Riksarkivet, falt i det fri, Wikimedia Commons)",
+    "Store norske leksikon: Bastøy fyr"
+  ],
+  "missing": [
+    "Om båten lå inne i mai 1964. Porten er derfor lukket",
+    "Når krana ytterst på brygga kom",
+    "Hva uthuset ble brukt til, og vinduene i det. De følger foto fra 2002"
+  ],
+  "basis": "photo",
+  "colours": "Grå betong, rød port, hvitt uthus og rødt tegltak",
+  "buildings": [
+    {
+      "box": [4471.7, 188.3, 1.45, 7.6, 4.8, 2.2, 3.7],
+      "shape": "gable",
+      "wall": "#c9c6bb",
+      "roof": "#928f78",
+      "drawn": true
+    },
+    {
+      "box": [4469.75, 179.55, 1.45, 9.4, 3.6, 1.9, 3.7],
+      "shape": "gable",
+      "wall": "#f0ede4",
+      "roof": "#8e4a3a",
+      "isOutbuilding": true,
+      "walls": {
+        "g1": [],
+        "g-1": [["k", 0.5, 1.2]],
+        "l1": [
+          ["k", 0.2, 0.9],
+          ["L", 0.42, 0.05, 0.9, 1.9, "#6d2529"],
+          ["k", 0.65, 0.9],
+          ["k", 0.86, 0.9]
+        ],
+        "l-1": [["k", 0.5, 0.9]]
+      }
+    }
+  ]
+}

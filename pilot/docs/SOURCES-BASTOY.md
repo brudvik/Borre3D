@@ -62,3 +62,6 @@ of their own in `pilot/data/bastoy`, and the ground comes from the step `bastoy`
   (CC BY 3.0). The history is from Lokalhistoriewiki, Store norske leksikon and the Norwegian Wikipedia, which disagree on
   the height of the tower. The model follows the photos, about 10.5 metres up to the gallery. The rooms, the stairs and the
   lens are assumed, and so is that the red parapet had come by 1964.
+- **The shore by the lighthouse**, BASTOY-035 and BASTOY-036 (`lighthouse-shore.js`, `lighthouse-fence.js`): places from
+  the photo of 1964, and looks from 1970. The rails and the crane on the jetty are seen in newer photos. Store norske
+  leksikon tells that a high fence with barbed wire kept the pupils of the school out. Its line is assumed.

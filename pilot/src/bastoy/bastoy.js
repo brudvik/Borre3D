@@ -5,6 +5,7 @@ import { buildAdministration } from './administration.js';
 import { buildBarnBridge } from './barn-bridge.js';
 import { buildIslandQuays } from './island-quays.js';
 import { buildLighthouse } from './lighthouse.js';
+import { buildLighthouseShore } from './lighthouse-shore.js';
 import { buildSchoolChurch } from './school-church.js';
 
 /**
@@ -16,4 +17,5 @@ export function buildBastoy() {
   buildBarnBridge();
   buildIslandQuays();
   buildLighthouse();
+  buildLighthouseShore();
 }
