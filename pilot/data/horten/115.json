@@ -1,0 +1,65 @@
+{
+  "id": "HORTEN-115",
+  "title": "Stort, hvitt hus i Langgata",
+  "facts": [
+    "Hvitt trehus i to etasjer med rødbrunt tegltak og bred gavl mot Langgata",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960 og 30. september 1964, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/3272da8e357bcd063e8f620888ce6cb5)",
+    "Skråfoto fra Widerøe, 30. september 1964 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/2f962bf159eb44142364b377c2c9c633)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hvem som bodde i huset, og når det ble bygd", "Sidene som ikke synes på bildet, er antatt"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [1790.4, 3661, -0.77, 15, 14.4, 5.7, 9.8],
+      "shape": "gable",
+      "wall": "#efece2",
+      "roof": "#8b4639",
+      "street": "g1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [-2, 0, "brick"],
+          [2, 0, "brick"]
+        ],
+        "fronts": {
+          "l1": {
+            "floors": [
+              [1.0, 1.5, 1.05, [2, 5, 8.4, 12.6]],
+              [3.9, 1.4, 1.0, [2, 5, 8.4, 12.6]]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [1.0, 1.5, 1.05, [2.4, 11.8]],
+              [3.9, 1.4, 1.0, [3.4, 6.6, 9.8]],
+              [7.2, 1.2, 1.1, [7.2]]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.5,
+              "wood": "#5a3b28",
+              "openings": [["D", 6.6, 7.7]]
+            }
+          },
+          "g-1": {
+            "floors": [
+              [1.0, 1.5, 1.05, 3],
+              [3.9, 1.4, 1.0, 3]
+            ],
+            "frame": "#efebe0"
+          },
+          "l-1": {
+            "floors": [[1.0, 1.5, 1.05, 4]],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -6,6 +6,7 @@ import { paint } from '../core/materials.js';
 import { windowMaterial } from '../core/window-glass.js';
 import { drawTownWindow, drawingBoard } from './front-board.js';
 import { raiseRoofLetters } from './letters.js';
+import { raiseStairTower } from './stair-tower.js';
 import { STEP_STONE, drawAwning, drawShop, hangShopSign } from './street-shops.js';
 
 /**
@@ -96,7 +97,8 @@ function raiseRoundDormer(house, key, [at, wide, low, high], frame) {
  *   `awnings`, `signs`, `balconies`, `bands` with heights of string courses, `cornice`, `quoins`, `pilasters` with
  *   places, `crown`, `roundDormers`, and `frame`, the colour of the frames. `base` is another surface at the foot of
  *   the wall: how high, colour and kind. `canopies` are `[from, to, low, out, colour]`, and `roofSigns` are letters
- *   on the roof, as in letters.js. `panels` are coloured plates `[from, to, low, high, colour]`
+ *   on the roof, as in letters.js. `panels` are coloured plates `[from, to, low, high, colour]`,
+ *   and `tower` a round stair tower, as in stair-tower.js
  */
 export function addStreetFront(house, key, front) {
   const board = drawingBoard(house, key);
@@ -139,6 +141,7 @@ export function addStreetFront(house, key, front) {
     box(at - 0.22, at + 0.22, from + 0.28, eaves - 0.62, 0.1, frame, 0.05);
     box(at - 0.3, at + 0.3, eaves - 0.9, eaves - 0.62, 0.18, frame, 0.09);
   }
+  if (front.tower) raiseStairTower(board, front.tower);
   if (front.crown) raiseCrown(board, front.crown, frame);
   for (const dormer of front.roundDormers ?? []) raiseRoundDormer(house, key, dormer, frame);
   for (const balcony of front.balconies ?? []) hangBalcony(board, balcony);

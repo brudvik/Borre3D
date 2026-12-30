@@ -1,12 +1,15 @@
 /**
- * @file Hortens Sparebank on the corner of Storgata and Lystlundveien, with its door in the cut corner.
+ * @file The old Hortens Sparebank on the corner of Storgata and Lystlundveien, with its door in the cut corner. The
+ * bank moved to Torget in 1956, and the power company took over the house.
  *
- * It follows a photo from 1935, which is in the public domain, and the house as it still stands.
+ * The front follows a photo from 1935, and the back Widerøe's colour photo of 1960. Both are in the public domain.
  */
+import { whitePaint } from '../core/building-parts.js';
 import { paint } from '../core/materials.js';
+import { windowMaterial } from '../core/window-glass.js';
 import { addHippedRoof } from '../houses/roofs.js';
 import { addStreetFront } from '../houses/street-front.js';
-import { DOOR_GLASS, hangShopSign } from '../houses/street-shops.js';
+import { DOOR_GLASS } from '../houses/street-shops.js';
 import { startHouse } from './drawn-house.js';
 import { STONE } from '../shading/masonry.js';
 
@@ -18,7 +21,7 @@ const CUT = 3;
  */
 export function buildSavingsBank() {
   const house = startHouse('HORTEN-049');
-  const { build, length, width, eaves, ridge, wallMat, deep } = house;
+  const { build, length, width, eaves, ridge, wallMat, roofMat, deep } = house;
   const [a, b] = [length / 2, width / 2];
   const stone = paint('#8f8c86', { kind: STONE.hewn });
   const outline = [
@@ -95,10 +98,21 @@ export function buildSavingsBank() {
   box(1.1, 0.9, 0.06, DOOR_GLASS, 0, 2, 0.09);
   for (let i = 0; i < 4; i++) box(3.1, 0.9, 0.34, stone, 0, -0.45 - i * 0.16, 1.05 + i * 0.32);
   box(3.3, 0.9, 1.1, stone, 0, -0.45, 0.45);
-  const board = { house: corner, box: null, point: null, turn: 0 };
-  board.box = (from, to, low, high, depth, mat, out) =>
-    box(to - from, high - low, depth, mat, (from + to) / 2 - wide / 2, low, out);
-  board.point = (X, Y, out) => [X - wide / 2, Y, out];
-  hangShopSign(board, ['BANK', wide / 2 - 1.1, wide / 2 + 1.1, eaves - 0.62, 0.5, '#e9e5d8', '#2b2927']);
+  // the back, with the stair tower and three dormers
+  addStreetFront(house, 'l1', {
+    frame: '#efece2',
+    floors: [
+      [4.5, 1.7, 1.15, [4.2, 7, 14.8, 18]],
+      [1.2, 1.5, 1.3, [4.2, 14.8, 18]],
+    ],
+    tower: [10.8, 1.75, eaves + 0.5, '#aeb0ad'],
+  });
+  for (const X of [-4.4, 3.4, 7.4]) {
+    build.box(1.9, 1.7, 2.4, roofMat, X, eaves + 0.5, b - 2.1);
+    build.box(1.5, 1.05, 0.06, whitePaint, X, eaves + 0.85, b - 0.88);
+    build.box(1.3, 0.85, 0.06, windowMaterial(), X, eaves + 0.95, b - 0.85);
+    build.box(2.2, 0.12, 2.7, paint('#aeb0ad'), X, eaves + 2.2, b - 2.05);
+  }
+  for (const X of [-3, 5]) build.box(0.8, 1.9, 0.8, paint('#d9d5c9', { kind: 5 }), X, ridge - 0.7, 0);
   build.obstruct(0, 0, a + 0.2, b + 0.2);
 }
