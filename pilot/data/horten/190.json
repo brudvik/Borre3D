@@ -1,0 +1,312 @@
+{
+  "id": "HORTEN-190",
+  "title": "Storgata 52, slakter Arnt Gjerpe",
+  "facts": [
+    "Kremgul trebygning med tre gavler og skifergrått tak, på hjørnet av Thranes gate. Høye butikkvinduer mot gata",
+    "Slakter Arnt Gjerpe kjøpte gården i november 1960, bygde om fasaden høsten 1962 og hadde pølsemakeri i gården. I et lite lokale solgte E. Ringheim Nilsen tobakk og aviser",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ce96ae132965664a304eead402c5d1d3)",
+    "Gjengangeren 13. oktober 1962, 5. november 1963 og 20. desember 1963 (nb.no)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Når huset ble bygd",
+    "Hvordan fasaden så ut etter ombyggingen i 1962. Huset er tegnet slik det var i juli 1960",
+    "Skiltene er tegnet etter navnet i annonsene. Ingen bilder viser hvordan de så ut"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1484.1,
+        3266.4,
+        1.02,
+        17,
+        8.6,
+        6.8,
+        10.4
+      ],
+      "shape": "gable",
+      "wall": "#e3d9b6",
+      "roof": "#4b4247",
+      "street": "l-1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            -4,
+            0,
+            "brick"
+          ],
+          [
+            2,
+            0,
+            "brick"
+          ]
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                4.4,
+                1.6,
+                1.05,
+                [
+                  1.6,
+                  4.6,
+                  7.6,
+                  10.6,
+                  13.6,
+                  15.8
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 3.1,
+              "wood": "#d8cda9",
+              "openings": [
+                [
+                  "W",
+                  0.6,
+                  3
+                ],
+                [
+                  "D",
+                  3.4,
+                  4.3
+                ],
+                [
+                  "W",
+                  5.2,
+                  8.4
+                ],
+                [
+                  "D",
+                  8.9,
+                  10
+                ],
+                [
+                  "W",
+                  10.5,
+                  13.7
+                ],
+                [
+                  "w",
+                  14.8,
+                  15.9
+                ]
+              ]
+            },
+            "signs": [
+              [
+                "ARNT GJERPE",
+                5.6,
+                12.8,
+                3.25,
+                0.6,
+                "#efe8d4",
+                "#a02c2a"
+              ],
+              [
+                "TOBAKK",
+                0.6,
+                3.6,
+                3.25,
+                0.42,
+                "#3e5a3a",
+                "#ecdc9e"
+              ]
+            ]
+          },
+          "g-1": {},
+          "l1": {
+            "floors": [
+              [
+                1.0,
+                1.8,
+                1.5,
+                [
+                  8.4
+                ]
+              ],
+              [
+                4.6,
+                1.4,
+                1.05,
+                [
+                  7.4,
+                  9.4
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {}
+        }
+      }
+    },
+    {
+      "box": [
+        1487.2,
+        3257.4,
+        -0.545,
+        11,
+        7.6,
+        6.8,
+        10
+      ],
+      "shape": "gable",
+      "wall": "#e3d9b6",
+      "roof": "#4b4247",
+      "street": "l1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [],
+        "fronts": {
+          "l1": {
+            "floors": [
+              [
+                1.05,
+                1.6,
+                2.1,
+                [
+                  1.8,
+                  5,
+                  7.6,
+                  9
+                ]
+              ],
+              [
+                4.7,
+                1.6,
+                1,
+                [
+                  1.8,
+                  5,
+                  7.6,
+                  9
+                ]
+              ]
+            ],
+            "frame": "#d8c98f"
+          },
+          "g1": {
+            "floors": [
+              [
+                4.2,
+                1.8,
+                0.9,
+                3.4
+              ],
+              [
+                7.4,
+                1.4,
+                0.8,
+                4.2
+              ],
+              [
+                0.5,
+                0.5,
+                0.5,
+                [
+                  1.4
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "l-1": {},
+          "g-1": {}
+        }
+      }
+    },
+    {
+      "box": [
+        1491,
+        3270.6,
+        -0.545,
+        8.6,
+        6.4,
+        6.8,
+        9.8
+      ],
+      "shape": "gable",
+      "wall": "#e3d9b6",
+      "roof": "#4b4247",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [],
+        "fronts": {
+          "g1": {
+            "floors": [
+              [
+                1.3,
+                1.6,
+                1.5,
+                [
+                  2
+                ]
+              ],
+              [
+                4.6,
+                1.6,
+                0.9,
+                [
+                  2.6
+                ]
+              ],
+              [
+                7.2,
+                1.1,
+                0.8,
+                3.2
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "l1": {
+            "floors": [
+              [
+                4.4,
+                1.5,
+                1.9,
+                [
+                  6.6
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "l-1": {
+            "floors": [
+              [
+                1.0,
+                1.6,
+                1.05,
+                [
+                  3
+                ]
+              ],
+              [
+                4.6,
+                1.5,
+                1.05,
+                [
+                  3
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {}
+        }
+      }
+    }
+  ]
+}
