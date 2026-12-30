@@ -4,16 +4,19 @@
  *
  * Tønsbergs Blad of 6 May 1961 gives the 162 square metres. Place and size are from the aerial photo of 18 May 1964.
  * The front and the heights follow the picture in Tønsbergs Blad of 2 March 1992, the day after the shop closed for
- * good. The sign and the awning may have been others in the 1960s. The walls to the west, north and east are assumed,
- * except the low window by the corner.
+ * good. The sign may have been another in the 1960s. That the awning was red and white, the door of glass and the slabs
+ * in front of slate is local knowledge. The walls to the west, north and east are assumed, except the low window by the
+ * corner.
  */
-import { signTexture, wallBox } from '../core/building-parts.js';
+import { signTexture } from '../core/building-parts.js';
 import { createBuilder } from '../core/builder.js';
 import { paint, standardMaterial } from '../core/materials.js';
 import { isStanding } from '../core/period.js';
-import { shopGlass } from '../houses/shop-display.js';
+import { addFloor } from '../core/storeys.js';
 import { DOOR_GLASS, STEP_STONE } from '../houses/street-shops.js';
 import { storeNorth } from './facades.js';
+import { buildShopInside } from './self-service-inside.js';
+import { hangStripedAwning, laySlate } from './shop-awning.js';
 
 /** The roof in the coordinates of the old store: west and east edge, the edge of the canopy, and north edge. */
 const SHOP_ROOF = { west: -13.4, east: -4.45, south: -3.8, north: -21.7 };
@@ -42,9 +45,6 @@ const [DARK_WOOD, SHOP_FRAME] = [paint('#3a302a', { kind: 1 }), paint('#efede5')
 /** Roofing felt. */
 const SHOP_FELT = paint('#a3a29c');
 
-/** Two colours of canvas in the awning. */
-const AWNING_CANVAS = ['#d9d3c0', '#8d8f8c'].map((colour) => paint(colour, { side: 2 }));
-
 /**
  * Outer walls and foundation.
  *
@@ -56,7 +56,10 @@ function raiseShopWalls(build) {
     SHOP_ROOF.east - SHOP_EAVES,
     SHOP_ROOF.north + SHOP_EAVES,
   ];
-  wallBox(build, SHOP_PLASTER, west, east, north, SHOP_FRONT, SHOP_CANOPY.low + 0.1);
+  const top = SHOP_CANOPY.low + 0.1;
+  for (const x of [west, east])
+    build.face(SHOP_PLASTER, [x, 0, north], [x, 0, SHOP_FRONT], [x, top, SHOP_FRONT], [x, top, north]);
+  build.face(SHOP_PLASTER, [west, 0, north], [east, 0, north], [east, top, north], [west, top, north]);
   build.box(
     east - west,
     1.5,
@@ -112,55 +115,56 @@ function layShopRoof(build) {
 }
 
 /**
- * The front under the canopy, from the west: the shop window, the door with windows beside it, and the dark wood where
- * the posters hung.
+ * What hangs on the dark front and stands before it: the slate, the awning, signs, and the granite below.
  *
  * @param {Object} build - builder in the coordinates of the old store
  */
 function dressShopFront(build) {
   const [west, east] = [SHOP_ROOF.west + SHOP_EAVES + 0.3, OLD_STORE_WALL.x];
-  const panel = (x0, x1, low, high, material, out) =>
-    build.box(x1 - x0, high - low, 0.06, material, (x0 + x1) / 2, low, SHOP_FRONT + out);
-  panel(west, east, 0, SHOP_CANOPY.low, DARK_WOOD, 0.03);
-  panel(-12.7, -10.55, 0.42, 2.62, SHOP_FRAME, 0.07);
-  panel(-12.6, -10.65, 0.52, 2.52, shopGlass('food'), 0.09);
-  panel(-10.3, -9.2, 0.1, 2.35, SHOP_FRAME, 0.06);
-  panel(-10.22, -9.28, 0.14, 2.28, DOOR_GLASS, 0.08);
-  panel(-9.37, -9.32, 0.95, 1.3, SHOP_FRAME, 0.12);
-  panel(-9.05, -8.1, 0.75, 2.35, SHOP_FRAME, 0.06);
-  panel(-8.97, -8.18, 0.83, 2.28, shopGlass('food'), 0.08);
-  // the step along the whole front
   const wide = OLD_STORE_WALL.x - SHOP_ROOF.west;
-  build.box(wide, 1.3, 1.75, STEP_STONE, SHOP_ROOF.west + wide / 2, -1.24, SHOP_FRONT + 0.87);
+  build.box(wide, 1.24, 1.75, STEP_STONE, SHOP_ROOF.west + wide / 2, -1.24, SHOP_FRONT + 0.87);
+  laySlate(build, [west, east, SHOP_FRONT, SHOP_FRONT + 1.75], 0.055);
+  hangStripedAwning(build, {
+    from: -12.75,
+    to: -7.15,
+    stripes: 21,
+    top: 2.92,
+    low: 2.45,
+    back: SHOP_FRONT + 0.1,
+    out: SHOP_FRONT + 1.35,
+  });
 }
 
-/**
- * The striped awning over the shop window and the door.
- *
- * @param {Object} build - builder in the coordinates of the old store
- */
-function hangShopAwning(build) {
-  const [from, to, stripes] = [-12.75, -8.6, 14];
-  const [top, low, back, out] = [2.98, 2.5, SHOP_FRONT + 0.1, SHOP_FRONT + 1.3];
-  for (let i = 0; i < stripes; i++) {
-    const [a, b] = [i, i + 1].map((k) => from + ((to - from) * k) / stripes);
-    const cloth = AWNING_CANVAS[i % 2];
-    build.face(cloth, [a, low, out], [b, low, out], [b, top, back], [a, top, back]);
-    build.face(cloth, [a, low - 0.2, out], [b, low - 0.2, out], [b, low, out], [a, low, out]);
-  }
-}
+/** The floor is this much higher than in the old store, so that it stands on the ground, in metres. */
+const FLOOR_LIFT = 0.32;
 
-/** Builds the new shop on the floor level of the old one. */
+/** Builds the new shop beside the old one. */
 export function buildSelfServiceShop() {
   if (!isStanding('BORRE-288')) return;
-  const [x, y, angle, , , base] = storeNorth.box;
+  const [x, y, angle] = storeNorth.box;
+  const base = storeNorth.box[5] + FLOOR_LIFT;
   const build = createBuilder(x, y, base, angle);
   raiseShopWalls(build);
   layShopRoof(build);
   dressShopFront(build);
-  hangShopAwning(build);
+  const room = {
+    west: SHOP_ROOF.west + SHOP_EAVES,
+    east: SHOP_ROOF.east - SHOP_EAVES,
+    front: SHOP_FRONT,
+    back: SHOP_ROOF.north + SHOP_EAVES,
+  };
+  buildShopInside([x, y, base, angle], room, { wall: DARK_WOOD, frame: SHOP_FRAME });
   build.finish();
   const { west, east, north } = SHOP_ROOF;
+  // the slate, for the visitor to stand on
+  const [X, Z] = [(west + OLD_STORE_WALL.x) / 2, SHOP_FRONT + 0.875];
+  addFloor({
+    at: [x + Math.cos(angle) * X + Math.sin(angle) * Z, y + Math.sin(angle) * X - Math.cos(angle) * Z],
+    angle,
+    half: [(OLD_STORE_WALL.x - west) / 2, 0.875],
+    heights: [base + 0.055, base + 0.055],
+    along: 'x',
+  });
   build.obstruct(
     (west + east) / 2,
     (SHOP_FRONT + north) / 2,
