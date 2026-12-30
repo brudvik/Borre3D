@@ -107,6 +107,9 @@ const SHIP_FLOORS = [
   (along, across) => {
     const isInside = Math.abs(across) < halfBeamAt(along, 3) - 0.65;
     const isAtEnd = Math.abs(along) > HULL_HALF.length - 1.6;
+    // nobody walks below the steps, between the walls around them
+    if (along > CASING.from + 1 && along < CASING.to && across > CASING.outer && across < CASING.inner)
+      return null;
     if (isAtEnd) return Math.abs(across) < 2.5 ? DECKS.car : null;
     return isInside ? DECKS.car : null;
   },
@@ -123,7 +126,7 @@ const SHIP_FLOORS = [
     return isOnTop && Math.abs(across) < HULL_HALF.beam - 0.5 ? DECKS.upper : null;
   },
   ...STAIRS.map(({ from, to, low, high, middle, half }) => (along, across) => {
-    if (along < from - 0.05 || along > to + 0.05 || Math.abs(across - middle) > half - 0.1) return null;
+    if (along < from - 0.05 || along > to + 0.05 || Math.abs(across - middle) > half) return null;
     return low + (high - low) * Math.max(0, Math.min(1, (along - from) / (to - from)));
   }),
 ];
@@ -144,6 +147,20 @@ export function shipFooting(along, across, feet) {
     if (best === null || height > best) best = height;
   }
   return best;
+}
+
+/**
+ * The deck below someone in the air above the ship, or inside her.
+ *
+ * @param {number} along - metres from the middle of the ship
+ * @param {number} across - metres to the right
+ * @param {number} feet - height of the feet above the water
+ * @returns {?number} metres above the water, or null beside the ship and below the lowest deck
+ */
+export function deckBelow(along, across, feet) {
+  const heights = SHIP_FLOORS.map((floor) => floor(along, across));
+  const below = heights.filter((height) => height !== null && height < feet + SHIP_STEP);
+  return below.length ? Math.max(...below) : null;
 }
 
 /**

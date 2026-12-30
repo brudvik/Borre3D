@@ -146,7 +146,7 @@ export function placeBollard([x, y], parts) {
   const build = createBuilder(x, y, QUAY_HEIGHT, 0, parts);
   build.add(new THREE.CylinderGeometry(0.15, 0.2, 0.5, 12), TARRED_TIMBER, 0, 0.25, 0);
   build.add(new THREE.CylinderGeometry(0.24, 0.24, 0.1, 12), TARRED_TIMBER, 0, 0.52, 0);
-  obstacles.push([x, y, 0, 0.3, 0.3]);
+  obstacles.push([x, y, 0, 0.3, 0.3, 0, QUAY_HEIGHT + 0.6]);
 }
 
 /**

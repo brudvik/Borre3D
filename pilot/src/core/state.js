@@ -50,6 +50,8 @@ export const state = {
   photoMode: false,
   /** Height of the eyes above sea level. */
   eyeHeight: 1.7,
+  /** Height of what the feet stand on, or null in the air and in a vehicle. */
+  feet: null,
   /** Where a visitor who rides in a vehicle is, or null. */
   passenger: null,
   /** Height of the eyes while stepping down from a vehicle, or null. */

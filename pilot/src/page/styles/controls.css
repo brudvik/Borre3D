@@ -48,12 +48,14 @@ button[aria-pressed="true"] {
   accent-color: #ffd23f;
   min-width: 0;
 }
-#ferry-hurry {
+#ferry-hurry,
+#ferry-fetch {
   position: fixed;
   left: 50%;
   bottom: 24px;
   transform: translateX(-50%);
 }
-#ferry-hurry[hidden] {
+#ferry-hurry[hidden],
+#ferry-fetch[hidden] {
   display: none;
 }

@@ -25,7 +25,7 @@ export function goToPlace(name) {
   if (state.photoMode) showPhoto(false);
   if (name == 'toget') bringTrain();
   if (name == 'bussen') bringBus();
-  if (name == 'ferga') bringFerry();
+  if (name == 'ferga' || name == 'hortenhavn') bringFerry();
   state.orbiting = name == 'luft';
   if (state.orbiting) {
     const l = Math.hypot(state.x + 30, state.y + 10) > 330;

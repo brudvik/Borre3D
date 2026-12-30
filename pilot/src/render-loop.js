@@ -1,7 +1,6 @@
 /**
  * @file Draws one frame: movement, light, sky, compass and bloom.
  */
-import { footing } from './core/bridges.js';
 import { aimFarShadows, endFarShadows } from './core/far-shadows.js';
 import { SCENE, byId, vec3 } from './core/helpers.js';
 import { updateIndoorLight } from './core/indoor-light.js';
@@ -29,6 +28,7 @@ import { updateClocks } from './railway/station-clock.js';
 import { updateFerry } from './ferry/ferry.js';
 import { showEastShore } from './ferry/east-shore.js';
 import { updateFerryRide } from './ferry/ferry-riding.js';
+import { updateFerryWaiting } from './ferry/ferry-waiting.js';
 import { updateBus } from './bus/moving-bus.js';
 import { updateBusDoor } from './bus/bus-riding.js';
 import { updateTrain } from './railway/moving-train.js';
@@ -42,6 +42,7 @@ import { updateTrainSound } from './sound/train-sound.js';
 import { weather } from './weather/conditions.js';
 import { updateWeather } from './weather/weather.js';
 import { updateTraffic } from './traffic/traffic.js';
+import { placeEyes } from './visitor/eyes.js';
 import { gait, updateGait } from './visitor/gait.js';
 import { carryPassenger } from './visitor/passenger.js';
 import { keys, moveFlying, moveOrbiting, moveWalking, stick } from './visitor/movement.js';
@@ -119,6 +120,7 @@ export function renderFrame(now) {
   updateDoors(dt);
   updateBusDoor(dt);
   updateFerryRide();
+  updateFerryWaiting();
   showEastShore();
   updateOpenHouses(dt);
   updateClearGlass(dt);
@@ -169,32 +171,6 @@ export function renderFrame(now) {
  */
 function seaView() {
   return Math.max(0, Math.min(1, (state.x - 1500) / 380));
-}
-
-/** Where the visitor was in the last frame. */
-let lastPlace = [0, 0];
-
-/**
- * Finds the height of the eyes of a visitor on foot or in the air.
- *
- * @param {number} dt - time step in seconds
- */
-function placeEyes(dt) {
-  const feet = state.flying ? 0 : footing(state.x, state.y, state.eyeHeight - 1.7 - state.hover);
-  const eyes = (state.flying ? groundHeight(state.x, state.y) : feet) + 1.7 + state.hover;
-  // those who step up or down do not jump, but those who go to another place do
-  const step = Math.abs(eyes - state.eyeHeight);
-  const isWalking = !state.flying && Math.hypot(state.x - lastPlace[0], state.y - lastPlace[1]) < 1;
-  lastPlace = [state.x, state.y];
-  if (isWalking && state.stepDown === null && step > 0.12 && step < 2.5) state.stepDown = state.eyeHeight;
-  if (state.stepDown !== null) state.stepDown += (eyes - state.stepDown) * (1 - Math.exp(-dt * 9));
-  if (
-    state.stepDown === null ||
-    Math.abs(state.stepDown - eyes) < 0.02 ||
-    Math.abs(state.stepDown - eyes) > 4
-  )
-    state.stepDown = null;
-  state.eyeHeight = state.stepDown ?? eyes;
 }
 
 /** Metres from the middle of the sharp shadow map to its edge. The wide map goes on from there. */

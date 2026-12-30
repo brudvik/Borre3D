@@ -124,6 +124,20 @@ export function nextDeparture(from, clock, ship = null) {
 }
 
 /**
+ * The next arrival at a side.
+ *
+ * @param {number} side - 0 in Horten and 1 in Moss
+ * @param {number} clock - seconds after midnight
+ * @returns {{at: number, wait: number}} seconds after midnight, and seconds until then
+ */
+export function nextArrival(side, clock) {
+  const arrivals = CROSSINGS.flat()
+    .filter(({ from }) => from != side)
+    .map(({ at, takes }) => ({ at: (at + takes) % FERRY_DAY, wait: secondsUntil(clock, at + takes) }));
+  return arrivals.reduce((a, b) => (b.wait < a.wait ? b : a));
+}
+
+/**
  * Time of the day as it was printed.
  *
  * @param {number} seconds - seconds after midnight

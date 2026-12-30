@@ -189,13 +189,13 @@ function buildGangway(build, berth, quay) {
   const angle = berth.out;
   const floor = (along, across, halves, heights) =>
     addFloor({ at: besideBerth(berth, along, across), angle, half: halves, heights, along: 'x' });
-  floor(foot + long / 2, side, [long / 2 + 0.05, half - 0.1], [QUAY_HEIGHT, top]);
+  floor(foot + long / 2, side, [long / 2 + 0.05, half], [QUAY_HEIGHT, top]);
   floor(out, side, [opening + 0.05, half], [top, top]);
   floor(out, (side + 6.6) / 2, [opening, (side - 6.6) / 2 + 0.2], [top, top]);
   const block = (along, across, a, b, low, high) =>
     obstacles.push([...besideBerth(berth, along, across), angle, a, b, low, high]);
   for (const e of [-1, 1])
-    block(foot + long / 2 + 0.3, side + e * half, long / 2 - 0.2, 0.08, QUAY_HEIGHT - 1, top + 1);
+    block(foot + long / 2 + 0.1, side + e * half, long / 2 - 0.05, 0.08, QUAY_HEIGHT - 1, top + 1);
   // thick, so that one who runs up does not step through them
   block(out, side + half + 0.3, opening + 0.6, 0.35, top - 1, top + 1);
   block(to + 0.25, side, 0.4, half + 0.5, top - 1, top + 1);
@@ -262,5 +262,11 @@ export function buildBerth(berth, parts, { text, beyond, raiseTowers, raiseStair
       build.add(new THREE.CylinderGeometry(0.305, 0.305, 0.03, 16), drum, X, QUAY_HEIGHT + up, quay * Z);
   }
   obstacles.push([...besideBerth(berth, 14.5, 9.4), angle, 1.1, 0.75]);
-  for (const out of [7, 21, 47]) placeBollard(besideBerth(berth, out, 9.2), parts);
+  // the middle one stands between the stairs and the water, so that nobody walks into it on the steps
+  for (const [out, side] of [
+    [7, 9.2],
+    [21, 7.95],
+    [47, 9.2],
+  ])
+    placeBollard(besideBerth(berth, out, side), parts);
 }

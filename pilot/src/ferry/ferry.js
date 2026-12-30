@@ -47,6 +47,9 @@ const DRIVER_PATIENCE = 25;
 /** How many vehicles can stand in the way of the visitor. */
 const NEAREST_VEHICLES = 40;
 
+/** Height above the wheels where one passes over a vehicle, on the stairs beside the ferry, in metres. */
+const VEHICLE_ROOM = 2.4;
+
 /** Room for the vehicles among the obstacles that move. */
 const vehicleObstacles = Array.from({ length: NEAREST_VEHICLES }, () => [1e7, 1e7, 0, 1, 1]);
 
@@ -279,7 +282,10 @@ export function updateFerry(dt) {
   vehicleObstacles.forEach((obstacle, i) => {
     const vehicle = shown[i];
     if (!vehicle) obstacle[0] = 1e7;
-    else obstacle.splice(0, 5, vehicle.x, vehicle.y, vehicle.angle, vehicle.half + 0.1, vehicle.side + 0.1);
+    else {
+      const { x, y, z, angle, half, side } = vehicle;
+      obstacle.splice(0, 7, x, y, angle, half + 0.1, side + 0.1, z - 1.2, z + VEHICLE_ROOM);
+    }
   });
   recordFerry(ferry.ships[0].group);
 }

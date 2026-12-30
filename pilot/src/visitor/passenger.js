@@ -25,6 +25,7 @@ export function boardVehicle(place) {
     north: state.y,
   };
   state.walkVelocity = [0, 0];
+  state.feet = null;
 }
 
 /**

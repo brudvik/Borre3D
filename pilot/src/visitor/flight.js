@@ -4,8 +4,11 @@
 import { TAU, byId } from '../core/helpers.js';
 import { isMobile, view } from '../core/stage.js';
 import { state } from '../core/state.js';
+import { floorAt } from '../core/storeys.js';
 import { groundHeight } from '../core/terrain.js';
-import { canStand } from './collision.js';
+import { landOnFerry } from '../ferry/ferry-riding.js';
+import { canStand, isFree } from './collision.js';
+import { EYES } from './eyes.js';
 import { keys } from './movement.js';
 import { markPlaceButton } from './place-buttons.js';
 import { showPhoto } from './view.js';
@@ -24,8 +27,10 @@ export function setFlying(on, immediate) {
   if (on && !state.flying) {
     state.flightHeight = groundHeight(state.x, state.y) + 1.7 + state.hover;
     state.flightTarget = state.flightHeight + 14;
-  } else if (!on && state.flying && !immediate) {
-    if (!canStand(state.x, state.y)) {
+  } else if (!on && state.flying && !immediate && !landOnFerry(state.x, state.y, state.flightHeight - EYES)) {
+    let floor = floorAt(state.x, state.y, state.flightHeight - EYES);
+    if (floor !== null && !isFree(state.x, state.y, floor)) floor = null;
+    if (floor === null && !canStand(state.x, state.y)) {
       let b = null;
       for (let r = 2; r < 5200 && !b; r += r < 60 ? 2 : r < 400 ? 8 : 40)
         for (let i = 0; i < 32; i++) {
@@ -40,7 +45,8 @@ export function setFlying(on, immediate) {
         [state.x, state.y] = b;
       }
     }
-    state.hover = Math.max(0, Math.min(40, state.flightHeight - groundHeight(state.x, state.y) - 1.7));
+    state.feet = floor ?? groundHeight(state.x, state.y);
+    state.hover = Math.max(0, Math.min(40, state.flightHeight - state.feet - EYES));
   }
   state.flying = on;
   state.velocity = [0, 0, 0];

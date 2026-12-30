@@ -11,6 +11,7 @@ import { ferry, hitsVehicle, shipOfVisitor } from './ferry.js';
 import { clockText } from './ferry-timetable.js';
 import { GANGWAY } from './ramp.js';
 import { DECKS, HULL_HALF, SHIP_ROOMS } from './ship-plan.js';
+import { deckUnder, placeOnShip } from './ship-places.js';
 import { isFreeOnShip, shipFooting } from './ship-walk.js';
 
 /** Names of the two sides. */
@@ -30,6 +31,9 @@ const DECK_PACE = { walk: 1.9, run: 3.6 };
 
 /** Metres from the middle of the ship where one on the stairs beside her steps on board. */
 const BOARDING_LINE = 7.3;
+
+/** How far from the place right below one may land on board, in metres. */
+const LANDING_REACH = 6;
 
 /** What the visitor was told last. */
 let lastNotice = '';
@@ -88,10 +92,7 @@ export function boardFerry(x, y, feet) {
   for (const [number, ship] of ferry.ships.entries()) {
     const status = ferry.status[number];
     if (!isAtQuay(status)) continue;
-    const { position, rotation } = ship.group;
-    const [dx, dy] = [x - position.x, y + position.z];
-    const [cos, sin] = [Math.cos(rotation.y), Math.sin(rotation.y)];
-    const [along, across] = [dx * cos + dy * sin, dx * sin - dy * cos];
+    const [along, across] = placeOnShip(ship, x, y);
     const height = feet - SEA_LEVEL;
     const beam = HULL_HALF.beam * ship.scale[1];
     const byRamp =
@@ -114,6 +115,30 @@ export function boardFerry(x, y, feet) {
     notify(`Du er om bord i ${ship.label} til ${goal}. ${advice}`);
     return true;
   }
+  return false;
+}
+
+/**
+ * Lands on the ferry, in the nearest free place on the deck below.
+ *
+ * @param {number} x - metres east of the origin
+ * @param {number} y - metres north of the origin
+ * @param {number} feet - height of the feet above the sea level of the map
+ * @returns {boolean} true when the visitor is now on the ferry
+ */
+export function landOnFerry(x, y, feet) {
+  const place = deckUnder(x, y, feet);
+  if (!place) return false;
+  const { number, along, across, deck } = place;
+  const { scale, funnels } = ferry.ships[number];
+  for (let away = 0; away < LANDING_REACH; away += 0.3)
+    for (let turn = 0; turn < 2 * Math.PI; turn += Math.PI / 8) {
+      const [a, b] = [along + Math.cos(turn) * away, across + Math.sin(turn) * away];
+      if (!isFreeOnShip(a / scale[0], b / scale[1], deck, funnels)) continue;
+      standOnFerry(number, a, b, shipFooting(a / scale[0], b / scale[1], deck));
+      notify(`Du er om bord i ${ferry.ships[number].label}.`);
+      return true;
+    }
   return false;
 }
 
@@ -154,8 +179,13 @@ function passToQuay(place, along, across) {
   const { vehicle, feet } = place;
   const status = ferry.status[place.number];
   const [reach, beam] = [HULL_HALF.length * vehicle.scale[0], HULL_HALF.beam * vehicle.scale[1]];
-  const isAtEnd = Math.abs(feet - DECKS.car) < 0.3 && Math.abs(along) > reach - 0.25;
-  const isAtStairs = Math.abs(feet - DECKS.passengers) < 0.3 && across < -beam + 0.62;
+  // only those who walk outwards: one who has just come on board stands as near to the edge
+  const isAtEnd =
+    Math.abs(feet - DECKS.car) < 0.3 &&
+    Math.abs(along) > reach - 0.25 &&
+    Math.abs(along) > Math.abs(place.along);
+  const isAtStairs =
+    Math.abs(feet - DECKS.passengers) < 0.3 && across < -beam + 0.62 && across < place.across;
   if (!isAtEnd && !isAtStairs) return false;
   if (!isAtQuay(status)) {
     if (isAtEnd) notify('Baugporten er stengt til ferga ligger ved kai.');

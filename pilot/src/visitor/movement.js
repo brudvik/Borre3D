@@ -1,18 +1,26 @@
 /**
  * @file Moves the visitor: walking, flying, and circling in the overview.
  */
-import { isTooSteep } from '../core/bridges.js';
+import { footing, isTooSteep } from '../core/bridges.js';
 import { camera, reducedMotion, scene } from '../core/stage.js';
 import { state } from '../core/state.js';
 import { floorAt } from '../core/storeys.js';
 import { groundHeight, insideDetailed } from '../core/terrain.js';
 import { boardBus } from '../bus/bus-riding.js';
 import { boardFerry } from '../ferry/ferry-riding.js';
+import { deckUnder } from '../ferry/ship-places.js';
 import { boardTrain } from '../railway/riding.js';
 import { insideHouse, isFree } from './collision.js';
+import { EYES, feetHeight } from './eyes.js';
 
 /** Held keys, by movement. */
 export const keys = {};
+
+/** The longest step that is tried at once, in metres: shorter than a railing is thick. */
+const LONGEST_STEP = 0.12;
+
+/** Nobody walks over the edge of a stair or a landing that is higher than this, in metres. */
+const HIGHEST_DROP = 1.5;
 
 /** Position of the joystick, -1..1. */
 export const stick = { x: 0, y: 0 };
@@ -62,7 +70,10 @@ export function moveFlying(strength, forward, sideways, dt) {
   let X = Math.max(-4250, Math.min(13000, state.x + state.velocity[0] * dt)),
     Y = Math.max(-5750, Math.min(5550, state.y + state.velocity[1] * dt));
   state.flightTarget += state.velocity[2] * dt;
-  const floor = (p, q) => Math.max(groundHeight(p, q), 0.35) + 1.6;
+  // quays, landings and the decks of the ferry carry those who come from above
+  const above = state.flightHeight - EYES;
+  const floor = (p, q) =>
+    Math.max(groundHeight(p, q), 0.35, floorAt(p, q, above) ?? 0, deckUnder(p, q, above)?.height ?? 0) + 1.6;
   state.flightTarget = Math.max(floor(X, Y), Math.min(900, state.flightTarget));
   let Z = state.flightHeight + (state.flightTarget - state.flightHeight) * (1 - Math.exp(-dt * 6));
   Z = Math.max(Z, floor(X, Y));
@@ -104,13 +115,28 @@ export function moveWalking(dt, strength, forward, sideways) {
     state.walkVelocity = [0, 0];
     return;
   }
+  const count = Math.ceil((Math.hypot(...velocity) * dt) / LONGEST_STEP);
+  for (let i = 0; i < count && !state.passenger; i++) takeStep(velocity, dt / count);
+}
+
+/**
+ * Takes one short step, unless something is in the way.
+ *
+ * @param {number[]} velocity - metres per second east and north; set to zero where the visitor is stopped
+ * @param {number} dt - time step in seconds
+ */
+function takeStep(velocity, dt) {
   const X = state.x + velocity[0] * dt,
     Y = state.y + velocity[1] * dt,
-    feet = state.eyeHeight - 1.7 - state.hover,
+    feet = feetHeight(),
     isDry = (p, q) => (insideDetailed(p, q, 5) && groundHeight(p, q) > 0.42) || floorAt(p, q, feet) !== null,
     stuck = !isFree(state.x, state.y, feet),
+    isAbyss = (p, q) => floorAt(state.x, state.y, feet) !== null && footing(p, q, feet) < feet - HIGHEST_DROP,
     ok = (p, q) =>
-      isDry(p, q) && (stuck || isFree(p, q, feet)) && !isTooSteep([state.x, state.y], [p, q], feet);
+      isDry(p, q) &&
+      !isAbyss(p, q) &&
+      (stuck || isFree(p, q, feet)) &&
+      !isTooSteep([state.x, state.y], [p, q], feet);
   if (boardTrain(X, Y) || boardBus(X, Y) || boardFerry(X, Y, feet)) return;
   if (ok(X, Y)) {
     state.x = X;
@@ -121,5 +147,6 @@ export function moveWalking(dt, strength, forward, sideways) {
   } else if (ok(state.x, Y)) {
     state.y = Y;
     velocity[0] = 0;
-  } else state.walkVelocity = [0, 0];
+  } else velocity[0] = velocity[1] = 0;
+  if (state.feet !== null) state.feet = footing(state.x, state.y, feet);
 }
