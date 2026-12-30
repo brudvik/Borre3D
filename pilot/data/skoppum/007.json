@@ -1,0 +1,53 @@
+{
+  "id": "SKOPPUM-007",
+  "title": "Lageret til elektrisitetsverket",
+  "facts": [
+    "Åpent skur med mørkt tak i 1951. I 1956 hadde det fått et lyst tilbygg på nordsiden",
+    "Stolper lå stablet mellom skuret og veien"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Skråfoto fra Widerøe, 20. juni 1951 (32471, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 17. september 1956 (104656, Nasjonalbiblioteket, falt i det fri)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Om skuret hørte til verket, er antatt etter stolpene som lå der"],
+  "basis": "photo",
+  "colours": "Ubehandlede bord",
+  "address": "Stasjonsveien 5B",
+  "property": "46/8",
+  "buildings": [
+    {
+      "box": [-2686.2, 693.6, 0.035, 12.8, 6.8, 3.1, 5],
+      "shape": "gable",
+      "wall": "#a39d90",
+      "roof": "#3f3b38",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": -6.3,
+            "to": 6.3,
+            "out": 4,
+            "high": 3.3,
+            "low": 2.7,
+            "roof": "lean",
+            "roofColour": "#aca9a1",
+            "wall": "#cfcabd",
+            "features": [["D", 0.2, 0.1], ["k", 0.6, 1.4], ["k", 0.85, 1.4]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["O", 0.42, 0.1, 3.2, 2.5], ["L", 0.24, 0.1, 1.4, 2.4], ["L", 0.62, 0.1, 1.4, 2.4]],
+        "g1": [["L", 0.4, 0.1, 2.4, 2.4]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": { "poles": [[-2675.2, 699, 8.5]] },
+  "replaces": [[-2685.2, 695]]
+}
