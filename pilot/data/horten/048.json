@@ -1,80 +1,70 @@
 {
   "id": "HORTEN-048",
-  "title": "Murhuset nord for banken",
+  "title": "Baker Thoner",
   "facts": [
+    "Baker Thoner hadde bakeri og butikk i Storgata 6, i et teglhus fra 1895",
+    "Teglhus med svartbrunt tak, hvite brannmurer og et rundt trappetårn på baksiden",
     "Plass og størrelse er målt i flyfotoet fra 1954",
     "Ved Storgata",
-    "Utseendet er antatt"
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra 1964"
   ],
   "sources": [
-    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)"
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ad0b8715b313660445959426397b3173)",
+    "Hortenleksikon: «Baker Thoner»",
+    "Endre Pedersen: «Det var da, det …», Borreminne 1989, s. 17–20"
   ],
   "missing": [
-    "Hvem som eide huset i 1960, og hvilke butikker som var der",
-    "Farge, dører og vinduer"
+    "Fronten mot Storgata synes ikke på bildene. Vinduer, dører og skilt der er antatt",
+    "Når baker Thoner solgte. Det var en gang på 1960-tallet"
   ],
   "basis": "photo",
   "buildings": [
     {
-      "box": [
-        1760.7,
-        3874.8,
-        -1.798,
-        13,
-        10,
-        6.6,
-        10
-      ],
+      "box": [1760.7, 3874.8, -1.798, 13, 10, 6.6, 10],
       "shape": "gable",
-      "wall": "#c7b48c",
-      "roof": "#74544a",
+      "wall": "#8f5340",
+      "roof": "#5b474a",
       "street": "l1",
       "parts": {
         "fronts": {
           "l1": {
-            "bands": [
-              3.4
-            ],
-            "floors": [
-              [
-                4,
-                1.6,
-                1.1,
-                5,
-                "plain"
-              ]
-            ],
+            "bands": [3.4],
+            "floors": [[4, 1.6, 1.1, 5, "plain"]],
             "shop": {
               "high": 2.9,
+              "wood": "#e6dcc4",
+              "goods": "cakes",
               "openings": [
-                [
-                  "W",
-                  0.5,
-                  3.67
-                ],
-                [
-                  "D",
-                  4.12,
-                  5.27
-                ],
-                [
-                  "W",
-                  5.72,
-                  8.88
-                ],
-                [
-                  "W",
-                  9.33,
-                  12.5
-                ]
-              ],
-              "wood": "#4c3b30",
-              "goods": "food"
-            }
+                ["W", 0.8, 4.2],
+                ["D", 4.7, 5.8],
+                ["W", 6.3, 9.7],
+                ["D", 10.6, 11.7]
+              ]
+            },
+            "frame": "#ece6d6",
+            "signs": [["BAKER THONER", 2, 8.6, 2.98, 0.4, "#efe4c8", "#7a3a22"]]
+          },
+          "l-1": {
+            "frame": "#ece6d6",
+            "floors": [
+              [1.0, 1.5, 1.05, [2.2, 8, 11]],
+              [4.1, 1.5, 1.0, [2.2, 8, 11]]
+            ],
+            "tower": [5.2, 1.5, 7.2, "#a9b3b0"]
           }
         },
         "plinth": 0.12,
-        "wallKind": 5
+        "wallKind": 6,
+        "boarded": false,
+        "chimneys": [
+          [-3, 0, "brick"],
+          [3, 0, "brick"]
+        ]
+      },
+      "walls": {
+        "g1": [],
+        "g-1": []
       }
     }
   ]
