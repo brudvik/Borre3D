@@ -1,0 +1,281 @@
+{
+  "id": "HORTEN-176",
+  "title": "Hjørnegården i rød tegl, Garanti Skomagasin",
+  "facts": [
+    "Murgård i rød tegl med gule bånd og takark, bygd med langsiden mot Falsens gate og gavlen mot Storgata",
+    "Garanti Skomagasin solgte og reparerte sko her, i Storgata 40",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/4e35b7983ae90990184e43cf294bf42a)",
+    "Gjengangeren 5. november 1963 (med bilde) og 20. mai 1964 (nb.no)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Når huset ble bygd",
+    "Gavlen mot Storgata synes så vidt på et bilde i avisa. Butikkvinduene er antatt",
+    "Skiltene er tegnet etter navnet i annonsene. Ingen bilder viser hvordan de så ut"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1558.4,
+        3410.4,
+        -0.29,
+        13.6,
+        10.4,
+        8,
+        12.6
+      ],
+      "shape": "gable",
+      "wall": "#99685a",
+      "roof": "#845244",
+      "street": "g-1",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            -3,
+            0,
+            "brick"
+          ],
+          [
+            4,
+            1,
+            "brick"
+          ]
+        ],
+        "wallKind": 6,
+        "plinthColour": "#aaa294",
+        "dormers": [
+          {
+            "at": -1.6,
+            "width": 2.3,
+            "sill": 7.8,
+            "eave": 9.5,
+            "ridge": 10.7,
+            "shape": "gable",
+            "features": [
+              [
+                "T",
+                0.5,
+                8.25,
+                1.35,
+                1.3
+              ]
+            ],
+            "roofColour": "#7f4f43"
+          }
+        ],
+        "fronts": {
+          "l1": {
+            "floors": [
+              [
+                1.25,
+                1.8,
+                1.7,
+                [
+                  4.6,
+                  9.6
+                ]
+              ],
+              [
+                5,
+                1.7,
+                1.25,
+                [
+                  1.4,
+                  4.6,
+                  9.6
+                ]
+              ]
+            ],
+            "frame": "#cdb98e",
+            "shop": {
+              "high": 3,
+              "wood": "#6b4a38",
+              "openings": [
+                [
+                  "W",
+                  0.6,
+                  2.4,
+                  1
+                ]
+              ]
+            },
+            "panels": [
+              [
+                0,
+                13.6,
+                3.5,
+                3.75,
+                "#c2a067"
+              ],
+              [
+                0,
+                13.6,
+                4.7,
+                4.85,
+                "#c2a067"
+              ],
+              [
+                0,
+                13.6,
+                6.8,
+                6.95,
+                "#c2a067"
+              ]
+            ]
+          },
+          "g-1": {
+            "floors": [
+              [
+                5,
+                1.7,
+                1.25,
+                [
+                  2.2,
+                  5.2,
+                  8.2
+                ]
+              ],
+              [
+                8.6,
+                1.4,
+                1.05,
+                5.2
+              ]
+            ],
+            "frame": "#cdb98e",
+            "shop": {
+              "high": 3.1,
+              "wood": "#6b4a38",
+              "openings": [
+                [
+                  "W",
+                  0.8,
+                  4
+                ],
+                [
+                  "D",
+                  4.6,
+                  5.8
+                ],
+                [
+                  "W",
+                  6.4,
+                  9.6
+                ]
+              ]
+            },
+            "signs": [
+              [
+                "GARANTI SKOMAGASIN",
+                1,
+                9.4,
+                3.25,
+                0.5,
+                "#2f4a5c",
+                "#eee6cf"
+              ]
+            ]
+          },
+          "g1": {
+            "floors": [
+              [
+                1.6,
+                1.2,
+                0.8,
+                [
+                  7.6
+                ]
+              ],
+              [
+                7.4,
+                1.3,
+                0.8,
+                [
+                  2.4
+                ]
+              ],
+              [
+                8.4,
+                1.3,
+                0.9,
+                [
+                  5.2
+                ]
+              ]
+            ],
+            "frame": "#cdb98e"
+          },
+          "l-1": {}
+        }
+      }
+    },
+    {
+      "box": [
+        1559.4,
+        3418.6,
+        1.23,
+        7,
+        9.6,
+        6.8,
+        11
+      ],
+      "shape": "gable",
+      "wall": "#a06f5f",
+      "roof": "#7f5043",
+      "street": "l-1",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [],
+        "wallKind": 6,
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                4.4,
+                1.5,
+                1.05,
+                [
+                  2,
+                  5
+                ]
+              ]
+            ],
+            "frame": "#cdb98e",
+            "shop": {
+              "high": 2.9,
+              "wood": "#6b4a38",
+              "openings": [
+                [
+                  "G",
+                  1.6,
+                  5
+                ]
+              ]
+            }
+          },
+          "l1": {
+            "floors": [
+              [
+                4.6,
+                1.5,
+                1.05,
+                [
+                  2,
+                  5
+                ]
+              ]
+            ],
+            "frame": "#cdb98e"
+          },
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    }
+  ]
+}
