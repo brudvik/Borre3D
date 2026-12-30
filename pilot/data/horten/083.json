@@ -1,0 +1,78 @@
+{
+  "id": "HORTEN-083",
+  "title": "Det okergule huset i Teatergata",
+  "facts": [
+    "Okergult hus med rødt teglsteinstak, ark mot gata og karnapp med eget tak mot hagen",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/3272da8e357bcd063e8f620888ce6cb5)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hvem som bodde i huset, og når det ble bygd", "Sidene som ikke synes på bildet, er antatt"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [1841.2, 3488.2, -0.66, 11, 9, 4.7, 9],
+      "shape": "gable",
+      "wall": "#c0892b",
+      "roof": "#8f4a38",
+      "street": "l1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [-2, 0, "brick"],
+          [0, 0.4, "brick"]
+        ],
+        "dormers": [
+          {
+            "at": -0.8,
+            "width": 4.4,
+            "sill": 4.4,
+            "eave": 6.1,
+            "ridge": 8.1,
+            "shape": "gable",
+            "features": [["T", 0.5, 4.8500000000000005, 1.35, 1.1]]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -2.1,
+            "to": 0.9,
+            "out": 1.4,
+            "high": 3.6,
+            "low": 3,
+            "roof": "gable",
+            "features": [["T", 0.5, 1.2, 1.5, 2]]
+          }
+        ],
+        "fronts": {
+          "l1": {
+            "floors": [[1.0, 1.5, 1.05, [1.8, 4.2, 6.8, 9.2]]],
+            "frame": "#8a5a24"
+          },
+          "g1": {
+            "floors": [
+              [1.0, 1.6, 1.05, [7]],
+              [4.9, 1.4, 1, [3.6, 5.5]]
+            ],
+            "frame": "#8a5a24"
+          },
+          "g-1": {
+            "floors": [
+              [1.0, 1.5, 1.05, 2],
+              [5, 1.3, 1, [4.5]]
+            ],
+            "frame": "#8a5a24"
+          },
+          "l-1": {
+            "floors": [[1.0, 1.5, 1.05, 3]],
+            "frame": "#8a5a24"
+          }
+        }
+      }
+    }
+  ]
+}
