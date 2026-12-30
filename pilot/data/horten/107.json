@@ -1,31 +1,36 @@
 {
   "id": "HORTEN-107",
-  "title": "Langt, brunt trehus bak Trygdegården",
+  "title": "Langt hus med rosa tegltak bak Trygdegården",
   "facts": [
-    "Langt trehus med mørke langvegger, brunt tegltak og lys gavl mot Langgata",
-    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra 1964"
+    "Langt trehus med gul langvegg mot sør og falmet, rosa tegltak. I 1960 var langveggen mørk brun",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960 og 30. september 1964, og målt i flyfotoet fra mai 1964"
   ],
   "sources": [
     "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/3272da8e357bcd063e8f620888ce6cb5)",
+    "Skråfoto fra Widerøe, 30. september 1964 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/2f962bf159eb44142364b377c2c9c633)",
     "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
   ],
-  "missing": ["Hva huset ble brukt til"],
+  "missing": ["Hva huset ble brukt til, og når det ble malt om"],
   "basis": "drawn",
   "buildings": [
     {
-      "box": [1735.6, 3603.8, -0.42, 19, 9, 5.2, 8.4],
+      "box": [1735.6, 3603.8, -0.42, 20, 9, 5.2, 8.4],
       "shape": "gable",
-      "wall": "#5d4b40",
-      "roof": "#66453c",
+      "wall": "#e0cf8d",
+      "roof": "#b48378",
       "parts": {
         "boarded": true,
         "plinth": 0.5,
-        "chimneys": [[1, 0, "brick"]],
-        "gableColour": "#d8cfb4",
+        "chimneys": [[1, -1, "brick"]],
+        "gableColour": "#d8d2bf",
         "fronts": {
           "l1": {
-            "floors": [[1.2, 1.1, 0.9, [3, 8, 13]]],
-            "frame": "#cfc6aa"
+            "floors": [
+              [1.2, 1.1, 0.9, [5]],
+              [1.0, 1.4, 1.3, [13.6]],
+              [3.6, 0.5, 0.8, [9, 17]]
+            ],
+            "frame": "#efebe0"
           },
           "g1": {
             "floors": [
@@ -34,10 +39,13 @@
             ],
             "frame": "#efebe0"
           },
-          "g-1": {},
+          "g-1": {
+            "floors": [[1.0, 1.2, 1, [4.5]]],
+            "frame": "#efebe0"
+          },
           "l-1": {
             "floors": [[1.0, 1.1, 0.9, 4]],
-            "frame": "#cfc6aa"
+            "frame": "#efebe0"
           }
         }
       }
