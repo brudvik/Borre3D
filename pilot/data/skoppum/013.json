@@ -1,0 +1,52 @@
+{
+  "id": "SKOPPUM-013",
+  "title": "Langt eldre hus med to piper",
+  "facts": [
+    "Langt hus i én etasje med tegltak og to piper",
+    "Døra er midt på langsiden, med to vinduer på hver side"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Skråfoto fra Widerøe, 17. september 1956 (104657, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 17. september 1956 (104656, Nasjonalbiblioteket, falt i det fri)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggen mot vest", "Fargen. Bildene fra 1956 er i svart-hvitt"],
+  "basis": "photo",
+  "colours": "Lyst okergult (antatt) med tegltak",
+  "address": "Anemoneveien 4",
+  "property": "46/80",
+  "buildings": [
+    {
+      "box": [-2588.8, 595.8, 1.742, 15.4, 9, 2.9, 6.4],
+      "shape": "gable",
+      "wall": "#cbb98c",
+      "roof": "#6d4d42",
+      "isOld": true,
+      "parts": { "plinth": 0.4, "chimneys": [[0.3, -0.5, "brick"], [2.6, -0.2, "brick"]] },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 0.8, 1.1, 1.4],
+          ["T", 0.25, 0.8, 1.1, 1.4],
+          ["G2", 0.48, 0.2, 1.5, 2.1],
+          ["T", 0.7, 0.8, 1.1, 1.4],
+          ["T", 0.84, 0.8, 1.1, 1.4]
+        ],
+        "g1": [["k", 0.5, 4, 0.6, 0.9]],
+        "g-1": [["T", 0.3, 1], ["T", 0.7, 1], ["T", 0.5, 3.9, 0.9, 1.1]],
+        "l-1": [["T", 0.2, 1], ["T", 0.5, 1], ["D", 0.65, 0.3], ["T", 0.85, 1]]
+      }
+    }
+  ],
+  "garden": {
+    "washing": [[-2599.4, 583, 0.2]],
+    "flagpoles": [[-2578.9, 592, 9]],
+    "trees": [
+      ["fruit", -2597.4, 586, 4],
+      ["fruit", -2602.4, 575, 4],
+      ["fruit", -2593.4, 577, 4],
+      ["fruit", -2583.4, 580, 4]
+    ]
+  },
+  "replaces": [[-2589, 594.9]]
+}
