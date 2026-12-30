@@ -1,244 +1,98 @@
 {
   "id": "HORTEN-035",
-  "title": "Eldre bygård ved Torget",
+  "title": "Halvorsens skoforretning",
   "facts": [
-    "Bygård i tre etasjer som sto her før dagens blokk ble bygd. I filmen fra 1958 ser vi den mellom J. K. Johansen og hjørnet mot Torggata",
+    "Gult hus i to etasjer med ark over tre vinduer. Halvorsen drev skoforretning her i tredje generasjon, og i samme gård lå Thorvaldsens elektriske",
+    "Et rødt skilt sto ut fra veggen i andre etasje i 1960",
+    "Huset brant ned i 1988",
+    "Farger, vinduer, dører og markiser er tegnet etter Widerøes fargefoto fra 19. juli 1960",
     "Adresse i dag: Storgata 15",
     "Plass og størrelse er målt i flyfotoet fra 1954"
   ],
   "sources": [
     "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
-    "Filmen «Flåteparaden for HM Kongen, Horten 1958» (Forsvarets historiske filmarkiv, YouTube)"
+    "Filmen «Flåteparaden for HM Kongen, Horten 1958» (Forsvarets historiske filmarkiv, YouTube)",
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/16116e10d42741fc353fffca0258a9b9)",
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ad0b8715b313660445959426397b3173)",
+    "Endre Pedersen: «Det var da, det …», Borreminne 1989, s. 17–20",
+    "Borreminne 2002, s. 81"
   ],
-  "missing": [
-    "Hvem som eide huset i 1960, og hvilke butikker som var der",
-    "Når den ble revet"
-  ],
+  "missing": ["Hva det sto på det røde skiltet. Teksten er antatt"],
   "basis": "drawn",
   "buildings": [
     {
-      "box": [
-        1659.5,
-        3766.5,
-        0.812,
-        14.8,
-        13,
-        9.8,
-        13.6
-      ],
+      "box": [1659.7495999999999, 3766.7192, 0.812, 18.6, 13, 6.5, 10.4],
       "shape": "gable",
-      "wall": "#d5d0c0",
-      "roof": "#74544a",
+      "wall": "#dcc690",
+      "roof": "#5f4a48",
       "street": "l1",
       "parts": {
+        "plinth": 0.12,
+        "wallKind": 2,
         "dormers": [
           {
-            "at": -4,
-            "width": 1.6,
-            "sill": 10.5,
-            "eave": 11.9,
-            "ridge": 12.9,
+            "at": 0.39999999999999997,
+            "width": 5.2,
+            "sill": 6.2,
+            "eave": 8.4,
+            "ridge": 9.9,
             "shape": "gable",
             "features": [
-              [
-                "T",
-                0.5,
-                10.8,
-                0.9,
-                1
-              ]
-            ]
-          },
-          {
-            "at": 4,
-            "width": 1.6,
-            "sill": 10.5,
-            "eave": 11.9,
-            "ridge": 12.9,
-            "shape": "gable",
-            "features": [
-              [
-                "T",
-                0.5,
-                10.8,
-                0.9,
-                1
-              ]
+              ["T", 0.22, 6.95, 1.25, 0.9],
+              ["T", 0.5, 6.95, 1.25, 0.9],
+              ["T", 0.78, 6.95, 1.25, 0.9]
             ]
           }
         ],
         "fronts": {
           "l1": {
-            "cornice": true,
-            "bands": [
-              3.5
-            ],
-            "frame": "#eeeade",
-            "floors": [
-              [
-                4.2,
-                1.8,
-                1.1,
-                6,
-                "hood"
-              ],
-              [
-                7.2,
-                1.6,
-                1.1,
-                6,
-                "plain"
-              ]
-            ],
+            "bands": [3.4],
+            "frame": "#efe6cc",
+            "floors": [[4, 1.45, 0.95, [3.5, 6.4, 8.3, 11.0, 12.6, 15.1]]],
             "shop": {
-              "high": 3,
+              "high": 2.85,
+              "wood": "#5a4638",
+              "goods": "shoes",
               "openings": [
-                [
-                  "W",
-                  0.5,
-                  2.81
-                ],
-                [
-                  "D",
-                  3.26,
-                  4.41
-                ],
-                [
-                  "W",
-                  4.86,
-                  7.17
-                ],
-                [
-                  "W",
-                  7.62,
-                  9.94
-                ],
-                [
-                  "D",
-                  10.39,
-                  11.54
-                ],
-                [
-                  "W",
-                  11.99,
-                  14.3
-                ]
-              ],
-              "wood": "#5a3a2a",
-              "goods": "books"
-            },
-            "awnings": [
-              [
-                0.6,
-                5.6,
-                3.05,
-                "#e2dcc8",
-                "#8a3b30"
-              ],
-              [
-                9.2,
-                14.2,
-                3.05,
-                "#e2dcc8"
+                ["W", 0.7, 5.0],
+                ["D", 5.4, 6.4],
+                ["W", 6.8, 8.6],
+                ["D", 9.2, 10.4],
+                ["W", 11.0, 13.0, 0.55, "electrical"],
+                ["W", 13.4, 15.8, 0.55, "electrical"]
               ]
+            },
+            "signs": [
+              ["SKO", 9.0, 10.2, 4.1, 1.1, "#a3202c", "#f2e8d2"],
+              ["THORVALDSENS ELEKTRISKE", 11.0, 15.799999999999999, 2.92, 0.4, "#e8e1cd", "#3a3430"]
             ]
           }
-        },
-        "plinth": 0.12,
-        "wallKind": 5
+        }
       },
       "walls": {
         "l-1": [
-          [
-            "T",
-            0.1,
-            1
-          ],
-          [
-            "T",
-            0.3,
-            1
-          ],
-          [
-            "T",
-            0.5,
-            1
-          ],
-          [
-            "T",
-            0.7,
-            1
-          ],
-          [
-            "T",
-            0.9,
-            1
-          ],
-          [
-            "T",
-            0.1,
-            4.2
-          ],
-          [
-            "T",
-            0.3,
-            4.2
-          ],
-          [
-            "T",
-            0.5,
-            4.2
-          ],
-          [
-            "T",
-            0.7,
-            4.2
-          ],
-          [
-            "T",
-            0.9,
-            4.2
-          ],
-          [
-            "T",
-            0.1,
-            7.2
-          ],
-          [
-            "T",
-            0.3,
-            7.2
-          ],
-          [
-            "T",
-            0.5,
-            7.2
-          ],
-          [
-            "T",
-            0.7,
-            7.2
-          ],
-          [
-            "T",
-            0.9,
-            7.2
-          ]
+          ["T", 0.1, 1],
+          ["T", 0.3, 1],
+          ["T", 0.5, 1],
+          ["T", 0.7, 1],
+          ["T", 0.9, 1],
+          ["T", 0.1, 4.2],
+          ["T", 0.3, 4.2],
+          ["T", 0.5, 4.2],
+          ["T", 0.7, 4.2],
+          ["T", 0.9, 4.2],
+          ["T", 0.1, 7.2],
+          ["T", 0.3, 7.2],
+          ["T", 0.5, 7.2],
+          ["T", 0.7, 7.2],
+          ["T", 0.9, 7.2]
         ],
         "g1": [],
         "g-1": []
       }
     },
     {
-      "box": [
-        1645,
-        3778,
-        -0.733,
-        24,
-        6.5,
-        6,
-        8.6
-      ],
+      "box": [1645, 3778, -0.733, 24, 6.5, 5, 7.6],
       "shape": "gable",
       "wall": "#c7c2b4",
       "roof": "#74544a",
