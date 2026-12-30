@@ -1,0 +1,191 @@
+{
+  "id": "HORTEN-214",
+  "title": "Storgata 75, gult hus med veranda",
+  "facts": [
+    "Lavt, gulmalt trehus med grått tak, høy grunnmur mot gata og en veranda med flatt tak i sørgavlen",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/3e2a732abda5e41556851379f1b8fcbd)",
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/c0ad17e0f24e747af42f055afe84a291)",
+    "Gjengangeren 2. august 1960 og 2. desember 1961 (nb.no)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Sidene som ikke synes på bildene, er antatt"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1367.9,
+        3098.3,
+        1.2,
+        11.4,
+        9,
+        3.7,
+        7.2
+      ],
+      "shape": "gable",
+      "wall": "#d6cba2",
+      "roof": "#a79f92",
+      "street": "l1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            1,
+            0.4,
+            "brick"
+          ]
+        ],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -2.6,
+            "to": 3.4,
+            "out": 2.4,
+            "high": 3,
+            "low": 3,
+            "roof": "flat",
+            "features": [
+              [
+                "T",
+                0.3,
+                1,
+                1.5,
+                1.3
+              ],
+              [
+                "T",
+                0.75,
+                1,
+                1.5,
+                1.3
+              ]
+            ]
+          }
+        ],
+        "fronts": {
+          "l1": {
+            "floors": [
+              [
+                1.4,
+                1.2,
+                1.7,
+                [
+                  2.4,
+                  8.6
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [
+                4,
+                1.3,
+                1.2,
+                [
+                  4.5
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [
+                1.0,
+                1.2,
+                1.5,
+                [
+                  2.6,
+                  6.4
+                ]
+              ],
+              [
+                4,
+                1.3,
+                1.05,
+                4.5
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "l-1": {
+            "floors": [
+              [
+                1.0,
+                1.2,
+                1.5,
+                [
+                  3,
+                  8
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.6,
+              "wood": "#6b4a38",
+              "openings": [
+                [
+                  "D",
+                  5,
+                  5.9
+                ]
+              ]
+            }
+          }
+        }
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [
+            1370,
+            3092
+          ],
+          [
+            1367.8,
+            3087.2
+          ],
+          [
+            1362.4,
+            3088.6
+          ],
+          [
+            1356.4,
+            3091.6
+          ]
+        ],
+        "boards",
+        1.1,
+        null,
+        "#ded3ab"
+      ]
+    ],
+    "trees": [
+      [
+        "broadleaf",
+        1359.6,
+        3096,
+        6
+      ],
+      [
+        "broadleaf",
+        1358.8,
+        3102.6,
+        6.5
+      ]
+    ]
+  }
+}
