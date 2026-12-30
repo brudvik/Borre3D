@@ -1,170 +1,95 @@
 {
   "id": "HORTEN-028",
-  "title": "Bygård på sørsiden av Torget",
+  "title": "Hvitt trehus på sørsiden av Torget",
   "facts": [
-    "Skyggen i flyfotoet viser at gården var høy",
-    "Ved Apotekergata",
-    "Plass og størrelse er målt i flyfotoet fra 1954",
-    "Utseendet er antatt"
+    "Hvitt trehus i to etasjer med svartbrunt tegltak og gavl mot øst. Mot gården hang en gul markise i 1964",
+    "I denne rekka holdt frisør Sørsdal og Vestfold Bygg til",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960 og 30. september 1964, og målt i flyfotoet fra mai 1964"
   ],
   "sources": [
-    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)"
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/217f9edeaaf0a97680ab02573b9d70f5)",
+    "Skråfoto fra Widerøe, 30. september 1964 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/2f962bf159eb44142364b377c2c9c633)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Endre Pedersen: «Det var da, det …», Borreminne 1989, s. 17–20"
   ],
   "missing": [
-    "Hvem som eide huset i 1960, og hvilke butikker som var der",
-    "Farge, dører og vinduer"
+    "Hvem som hadde hvilken dør. Rekkefølgen er fra kilden, men hvilket hus hver butikk lå i, er antatt",
+    "Fronten mot Torget synes ikke på bildene. Vinduene, dørene og skiltene der er antatt"
   ],
-  "basis": "photo",
+  "basis": "drawn",
   "buildings": [
     {
-      "box": [
-        1679.6,
-        3683.7,
-        2.435,
-        26,
-        10,
-        7.6,
-        11
-      ],
+      "box": [1676, 3685.4, 2.435, 19.6, 10.4, 6, 9.6],
       "shape": "gable",
-      "wall": "#d3cdbc",
-      "roof": "#55504d",
+      "wall": "#ece8dc",
+      "roof": "#55454c",
       "street": "l1",
       "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [-5, 0, "brick"],
+          [4, -1, "brick"]
+        ],
         "dormers": [
           {
-            "at": -7.5,
-            "width": 1.7,
-            "sill": 8.4,
-            "eave": 9.9,
-            "ridge": 10.7,
+            "at": 8,
+            "width": 3.4,
+            "sill": 5.8,
+            "eave": 7.2,
+            "ridge": 8.6,
             "shape": "gable",
-            "features": [
-              [
-                "T",
-                0.5,
-                8.7,
-                0.95,
-                1.1
-              ]
-            ]
-          },
-          {
-            "at": 0,
-            "width": 1.7,
-            "sill": 8.4,
-            "eave": 9.9,
-            "ridge": 10.7,
-            "shape": "gable",
-            "features": [
-              [
-                "T",
-                0.5,
-                8.7,
-                0.95,
-                1.1
-              ]
-            ]
-          },
-          {
-            "at": 7.5,
-            "width": 1.7,
-            "sill": 8.4,
-            "eave": 9.9,
-            "ridge": 10.7,
-            "shape": "gable",
-            "features": [
-              [
-                "T",
-                0.5,
-                8.7,
-                0.95,
-                1.1
-              ]
-            ]
+            "features": [["T", 0.5, 6.25, 1.35, 1.1]],
+            "back": true
           }
         ],
         "fronts": {
           "l1": {
-            "cornice": true,
-            "bands": [
-              3.5
-            ],
-            "frame": "#ebe7da",
-            "floors": [
-              [
-                4.2,
-                1.8,
-                1.1,
-                9,
-                "hood"
-              ]
-            ],
+            "frame": "#f2eee2",
+            "bands": [3.3],
+            "floors": [[3.9, 1.5, 1.05, 7, "plain"]],
             "shop": {
-              "high": 3,
+              "high": 2.85,
+              "wood": "#4c5a60",
+              "goods": "hardware",
               "openings": [
-                [
-                  "W",
-                  0.5,
-                  3.28
-                ],
-                [
-                  "D",
-                  3.73,
-                  4.88
-                ],
-                [
-                  "W",
-                  5.33,
-                  8.12
-                ],
-                [
-                  "W",
-                  8.57,
-                  11.35
-                ],
-                [
-                  "G",
-                  11.8,
-                  14.2
-                ],
-                [
-                  "W",
-                  14.65,
-                  17.43
-                ],
-                [
-                  "D",
-                  17.88,
-                  19.03
-                ],
-                [
-                  "W",
-                  19.48,
-                  22.27
-                ],
-                [
-                  "W",
-                  22.72,
-                  25.5
-                ]
-              ],
-              "wood": "#463a33",
-              "goods": "clothes"
-            },
-            "awnings": [
-              [
-                0.6,
-                8,
-                3.1,
-                "#e2dcc9",
-                "#7a6a4c"
+                ["w", 0.8, 2.4],
+                ["D", 2.8, 3.8],
+                ["w", 4.2, 5.8],
+                ["W", 7, 10.2, 0.55, "hardware"],
+                ["D", 10.7, 11.8],
+                ["W", 12.3, 15.4, 0.55, "hardware"],
+                ["W", 15.8, 19, 0.55, "hardware"]
               ]
+            },
+            "signs": [
+              ["FRISØR", 1.2, 4.4, 2.95, 0.34, "#efe9d8", "#28456a"],
+              ["VESTFOLD BYGG", 9, 16, 2.95, 0.36, "#7a2f28", "#f0e6cc"]
             ]
+          },
+          "l-1": {
+            "frame": "#f2eee2",
+            "floors": [
+              [1.0, 1.4, 1.05, [2, 5, 8.4, 12, 16.4]],
+              [4, 1.3, 1.0, [2, 5, 8.4, 12, 16.4]]
+            ],
+            "awnings": [[6.8, 10.2, 3.1, "#e0c22e"]]
+          },
+          "g-1": {
+            "floors": [
+              [7, 1.2, 0.9, [3, 5.2, 7.4]],
+              [4, 1.3, 1.0, [2.4, 8]]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [1.0, 1.5, 1.05, [3]],
+              [4, 1.3, 1.0, [3, 7.4]]
+            ],
+            "frame": "#efebe0"
           }
-        },
-        "plinth": 0.12,
-        "wallKind": 5
+        }
       }
     }
   ]
