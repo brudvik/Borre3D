@@ -53,11 +53,9 @@ of their own in `pilot/data/bastoy`, and the ground comes from the step `bastoy`
   laser scan, and the looks the colour photo of 1965, which also shows that what looks like a jetty in the south was a
   black barge. The booms, the crates, how the decks were nailed, and the walls of BASTOY-032 are assumed.
 - **The cutter** (`src/boats`): the reports tell of a motor cutter, and of a new one bought in 1937. The one in the model is
-  measured in the photo of 18 May 1964, 9.4 metres long, by the new quay. Her dark hull and grey-green house are from
-  1965. Her fittings, the timetable, where she lay in Horten and the way over the fjord are assumed. She lies on the side
+  measured in the photo of 18 May 1964, 9.4 metres long, by the new quay. Her dark hull and grey-green house are from 1965. Her fittings, the timetable, where she lay in Horten and the way over the fjord are assumed. She lies on the side
   where the visitor is, and leaves when the visitor has come on board.
-- **The lighthouse**, BASTOY-034 (`src/bastoy/lighthouse*.js`): the outlines follow the laser scan, the map and the photo of
-  1964. The looks follow Widerøe's colour photo of 1970 (204253) and three photos on Wikimedia Commons: S-1602U1-017 from
+- **The lighthouse**, BASTOY-034 (`src/bastoy/lighthouse*.js`): the outlines follow the laser scan, the map and the photo of 1964. The looks follow Widerøe's colour photo of 1970 (204253) and three photos on Wikimedia Commons: S-1602U1-017 from
   the first years (Riksarkivet, public domain), one from 2002 (Svend Aage Madsen, CC BY-SA 4.0) and one from 2012
   (CC BY 3.0). The history is from Lokalhistoriewiki, Store norske leksikon and the Norwegian Wikipedia, which disagree on
   the height of the tower. The model follows the photos, about 10.5 metres up to the gallery. The rooms, the stairs and the
@@ -65,3 +63,10 @@ of their own in `pilot/data/bastoy`, and the ground comes from the step `bastoy`
 - **The shore by the lighthouse**, BASTOY-035 and BASTOY-036 (`lighthouse-shore.js`, `lighthouse-fence.js`): places from
   the photo of 1964, and looks from 1970. The rails and the crane on the jetty are seen in newer photos. Store norske
   leksikon tells that a high fence with barbed wire kept the pupils of the school out. Its line is assumed.
+- **The light on Østenskjær**, BASTOY-037 (`skerry-light.js`): the measures are from photos of 2001 (Svend Aage Madsen,
+  CC BY-SA, Lokalhistoriewiki) and 2023 (listoflights.org, looked at only), set against the laser scan. The aerial photo of
+  1964 shows other paint than today: white, with a dark stripe down the middle of the side, and a pale roof. When it was
+  built is not found. A small pale hut, BASTOY-038, stood north of it in 1964 and is gone today.
+- **The lights at night** (`shore-lamps.js`): the light on Østenskjær goes out for a moment every sixth second, and that on
+  Bastøy three times in ten seconds, as today (ibiblio.org, Lighthouses of Norway). What they did in 1964 is not found, and
+  the red and green sectors are left out.

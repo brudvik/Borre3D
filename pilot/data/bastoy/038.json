@@ -1,0 +1,29 @@
+{
+  "id": "BASTOY-038",
+  "title": "Den hvite hytta på Østenskjær",
+  "facts": [
+    "En liten, lys hytte på knausen nord for lykta. Den er på flyfotoet fra 1964, men står der ikke i dag"
+  ],
+  "sources": ["Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)"],
+  "missing": [
+    "Hva hytta ble brukt til",
+    "Dør, vinduer og farge på taket. Alt som ikke er størrelse og sted, er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Lyse vegger og lyst tak, etter flyfotoet",
+  "buildings": [
+    {
+      "box": [2777, -2661.4, 0, 3, 2.7, 1.9, 2.7],
+      "shape": "gable",
+      "wall": "#e9e5da",
+      "roof": "#c4c0b4",
+      "isOutbuilding": true,
+      "walls": {
+        "g1": [["L", 0.5, 0.05, 0.8, 1.7, "#7b6a54"]],
+        "g-1": [],
+        "l1": [],
+        "l-1": [["k", 0.5, 1.2]]
+      }
+    }
+  ]
+}

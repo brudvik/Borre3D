@@ -10,10 +10,11 @@ import { groundHeight } from '../core/terrain.js';
 import { addFloor } from '../core/storeys.js';
 import { createOpenHouse } from '../indoors/open-house.js';
 import { raiseKeepersHouse } from './lighthouse-house.js';
-import { LIGHTHOUSE_PLACE, LIGHT_LINK } from './lighthouse-plan.js';
+import { LANTERN, LIGHTHOUSE_PLACE, LIGHT_LINK } from './lighthouse-plan.js';
 import { LIGHT_PAINT } from './lighthouse-paint.js';
 import { furnishLighthouse, lighthouseWalls, openGallery } from './lighthouse-rooms.js';
 import { raiseLightTower } from './lighthouse-tower.js';
+import { lightShoreLamp } from './shore-lamps.js';
 
 /** Colours in the rooms: pale green below and white above, with grey woodwork. */
 const LIGHT_ROOMS = {
@@ -77,4 +78,15 @@ export function buildLighthouse() {
     6.4,
   );
   house.finish();
+  const [x, y, z] = LIGHTHOUSE_PLACE;
+  const lamp = z + LANTERN.sill + 0.42;
+  lightShoreLamp({
+    at: [x, y, lamp],
+    round: 10,
+    dark: [
+      [0, 0.9],
+      [2, 0.9],
+      [4, 0.9],
+    ],
+  });
 }

@@ -1,0 +1,34 @@
+{
+  "id": "BASTOY-037",
+  "title": "Lykta på Østenskjær",
+  "facts": [
+    "Et firkantet tårn av grov stein med en sekskantet lykt på toppen, midt på skjæret mellom Bastøy og Åsgårdstrand",
+    "På flyfotoet fra 1964 er tårnet hvitt med en mørk stripe midt på siden. I dag er det omvendt: svarte hjørner og hvit stripe",
+    "Skjæret var et kjent badested for folk fra Horten, Borre og Åsgårdstrand",
+    "Sjøen mellom skjæret og Bastøy er grunn, og mange båter har gått på der"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Foto fra sjøen, 2001 (Svend Aage Madsen, CC BY-SA, Lokalhistoriewiki)",
+    "Lokalhistoriewiki: Østenskjær",
+    "Lighthouses of Norway: Western Oslofjord (ibiblio.org)",
+    "Høyder fra laserskanning (© Kartverket)"
+  ],
+  "missing": [
+    "Når lykta ble bygd",
+    "Fargen på taket i 1964. På flyfotoet er det lyst, og i dag er det rødt",
+    "Om stigen sto på vestsiden også i 1964",
+    "Hvordan lyset blinket på 60-tallet. Modellen bruker det som gjelder i dag: mørkt et øyeblikk hvert sjette sekund"
+  ],
+  "basis": "drawn",
+  "colours": "Hvitkalket stein med mørk stripe, hvit lykt",
+  "buildings": [
+    {
+      "box": [2776.6, -2681.6, 0, 3.1, 3.1, 3.9, 7.4],
+      "shape": "hip",
+      "wall": "#ebe8de",
+      "roof": "#e3e0d6",
+      "drawn": true
+    }
+  ]
+}

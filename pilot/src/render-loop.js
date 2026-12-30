@@ -29,6 +29,7 @@ import { updateFerry } from './ferry/ferry.js';
 import { showEastShore } from './ferry/east-shore.js';
 import { updateFerryRide } from './ferry/ferry-riding.js';
 import { updateFerryWaiting } from './ferry/ferry-waiting.js';
+import { updateShoreLamps } from './bastoy/shore-lamps.js';
 import { updateCutterRide } from './boats/cutter-riding.js';
 import { updateSchoolCutter } from './boats/school-cutter.js';
 import { updateBus } from './bus/moving-bus.js';
@@ -129,6 +130,7 @@ export function renderFrame(now) {
   updateOpenHouses(dt);
   updateClearGlass(dt);
   updateIndoorLight(sharedUniforms.daylight.value);
+  updateShoreLamps(dt);
   updateChurchLight();
   updateClocks();
   updateTraffic(dt);
