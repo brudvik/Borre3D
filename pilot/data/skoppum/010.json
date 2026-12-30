@@ -1,0 +1,17 @@
+{
+  "id": "SKOPPUM-010",
+  "title": "Lite hus ved brua",
+  "facts": ["Lite hus i skogkanten øst for brua over jernbanen"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Fasadene og hva huset ble brukt til"],
+  "basis": "map",
+  "address": "Tokerødveien 12B",
+  "property": "46/45",
+  "buildings": [
+    { "box": [-2691.0, 362, 1.606, 8, 6.2, 2.7, 4.7], "shape": "gable", "wall": "white", "roof": "#8f8c86" }
+  ],
+  "replaces": [[-2691.2, 361.5]]
+}
