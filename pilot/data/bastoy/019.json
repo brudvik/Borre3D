@@ -1,0 +1,104 @@
+{
+  "id": "BASTOY-019",
+  "title": "Hus 2B",
+  "facts": [
+    "Lite bruk fra 1880, fra før skolehjemmet",
+    "Andre etasje kom omkring 1935. Huset fikk eternittplater og brede vinduer omkring 1950",
+    "Bolig for ansatte på skolen"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Fargefoto fra Widerøe, 9. august 1965 (157699 og 157700, Nasjonalbiblioteket, falt i det fri)",
+    "Statsbyggs verneplan for Bastøy fengsel (kompleks 2574, regjeringen.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)",
+    "Høyder fra laserskanning (© Kartverket)"
+  ],
+  "missing": ["Vinduene mot nord og vest", "Fargene er fra august 1965, året etter dagen modellen viser"],
+  "basis": "photo",
+  "colours": "Hvite plater og lysegrått tak",
+  "buildings": [
+    {
+      "box": [3524.2, -60.2, 1.72, 12.4, 8.7, 4, 6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#b4b0a2",
+      "parts": {
+        "plinth": 0.4,
+        "chimneys": [[0, 0, "brick"]],
+        "wings": [
+          {
+            "from": 0.4,
+            "to": 6.2,
+            "out": 6.6,
+            "eave": 3.4,
+            "ridge": 5.6,
+            "features": [
+              ["T", 0.3, 1],
+              ["T", 0.7, 1]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "g-1": [
+          ["G", 0.3, 0.9, 1.8, 1.2],
+          ["T", 0.75, 0.9],
+          ["T", 0.5, 3.6, 0.9, 1]
+        ],
+        "l1": [
+          ["D", 0.4, 0.4],
+          ["T", 0.2, 1]
+        ],
+        "l-1": [
+          ["T", 0.2, 1],
+          ["T", 0.5, 1],
+          ["T", 0.8, 1]
+        ],
+        "g1": [
+          ["T", 0.3, 1],
+          ["T", 0.7, 1]
+        ]
+      }
+    },
+    {
+      "box": [3550.5, -84, 0.228, 8.6, 5, 2.5, 4.4],
+      "shape": "gable",
+      "wall": "#e6e4da",
+      "roof": "#c0bda9",
+      "isOutbuilding": true,
+      "walls": {
+        "l1": [
+          ["k", 0.2, 1.2, 0.7, 0.5],
+          ["k", 0.6, 1.2, 0.9, 0.6]
+        ],
+        "l-1": [["L", 0.5, 0.1, 2.2, 2.1]],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [3504.8, -41],
+          [3508.6, -65],
+          [3514, -96.5],
+          [3530, -94.5],
+          [3541.5, -92]
+        ],
+        1.5,
+        1
+      ],
+      [
+        [
+          [3508.6, -69.5],
+          [3538.5, -67.5],
+          [3541.5, -90]
+        ],
+        1.3,
+        0.9
+      ]
+    ]
+  }
+}
