@@ -3,6 +3,44 @@
 What is known about the shops, workshops and other trades in Borre around 18 May 1964, and what was decided from it.
 The cards of the houses carry the short version. The newspapers are read at Nasjonalbiblioteket.
 
+## Every trade in Borre in 1964
+
+Norges handelskalender 1964, pages 1261 and 1262, lists these under Borre. The address book for Vestfold 1964/65 and
+Borreminne 2009, pages 90 to 107, add a little about some of them. «Not placed» means that no source we have found says
+in which house it was. Such a trade is not shown, and no house is given to it by guess.
+
+| Trade                                                    | Where in the model                            |
+| -------------------------------------------------------- | --------------------------------------------- |
+| Ludv. Amundsen, general store                            | BORRE-002 and BORRE-288                       |
+| Nils A. Amundsen, market garden                          | BORRE-059                                     |
+| Harald Wivestad, general store                           | BORRE-066                                     |
+| Borre Elektriske Forretning                              | BORRE-009                                     |
+| Kirkebakken kiosk (from the newspapers)                  | BORRE-010                                     |
+| Gannestad Pleiehjem                                      | BORRE-134                                     |
+| Per Jensen, market garden, Solvang                       | BORRE-028, BORRE-224 and BORRE-225            |
+| Kjell Reier, market garden, Vold                         | BORRE-186                                     |
+| Leif Høegh & Co. – Borre A/S, and its companies          | BORRE-215, assumed: the shipowner lived there |
+| Harald Amundsen, motorcycle workshop, Kirkebakken        | BORRE-078 or BORRE-086: see below             |
+| Bjørgulf Løvaas and Anun Stensrud, market gardens        | At Glenne, but the house is not known         |
+| Gannestad Smie og reparasjonsverksted                    | At Gannestad, but the house is not known      |
+| Sven Zettergren, market garden, Samleveien               | Not placed                                    |
+| Bakke Gartneri (Gunnar Pettersen), Mastebakke            | Not placed                                    |
+| Ra Landhandleri A/S (Olaf Abell)                         | Not placed                                    |
+| Ra Bilverksted (Alf C. Thoresen), with petrol            | Not placed                                    |
+| Ra Bilopphugning and Almek Industri                      | Not placed                                    |
+| Åge Brandstrup-Christensen, butcher and sausages         | Not placed                                    |
+| Arthur Hansen, poultry, Vårli                            | Not placed                                    |
+| Johs. Falch Nilsen, market garden                        | Not placed                                    |
+| Ingrid Midtgård, physiotherapy                           | Not placed                                    |
+| Arne Karlsen and Harald Nilsen, carpenters               | Not placed                                    |
+| Thoralf Sten, gardener                                   | Not placed                                    |
+| Borre Telefonselskap                                     | Not placed                                    |
+| Edvar Pedersen, baker, Borreveien 74 (address book only) | Not placed                                    |
+
+- **The motorcycle workshop.** Borreminne 2020, page 151, puts it in Raveien. The advertisements of 1958 and 1961 say
+  Kirkebakken, telephone 7269. A picture from 1986 with its name shows a low house like BORRE-078, but BORRE-086 had an
+  open bay in 1960. Until somebody who remembers it tells, both cards leave it open.
+
 ## Borre Elektriske Forretning, Raveien 10 (BORRE-009)
 
 | Source                         | What it says                                                                           |
