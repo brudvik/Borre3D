@@ -1,0 +1,31 @@
+{
+  "id": "SKOPPUM-051",
+  "title": "Lite hus ved Adalsveien",
+  "facts": ["Lite, lyst hus på tvers i skogkanten, med et lite uthus"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "address": "Adalsveien 2A",
+  "property": "46/11",
+  "buildings": [
+    {
+      "box": [-2629.1, 424.4, 0.698, 8, 7, 3.2, 5.8],
+      "shape": "gable",
+      "wall": "#e2ddcd",
+      "roof": "#aca9a1",
+      "parts": { "plinth": 0.5, "chimneys": [[1, 0, "brick"]] }
+    },
+    {
+      "box": [-2606.8, 425, 1.082, 4.8, 3, 2, 3],
+      "shape": "gable",
+      "wall": "#8b867c",
+      "roof": "#aca9a1",
+      "isOutbuilding": true
+    }
+  ],
+  "garden": { "trees": [["spruce", -2625.4, 411, 12], ["spruce", -2618.4, 414, 12], ["spruce", -2639.4, 436, 12]] },
+  "replaces": [[-2623.8, 410.5], [-2629.7, 427.4], [-2608.8, 427.1]]
+}
