@@ -2,156 +2,57 @@
   "id": "HORTEN-034",
   "title": "Murgården til J. K. Johansen",
   "facts": [
+    "J. K. Johansen, «Garn-Johansen» på folkemunne, solgte garn og manufaktur. I samme gård lå Hortens Broderiforretning",
+    "Farger, vinduer, dører og markiser er tegnet etter Widerøes fargefoto fra 19. juli 1960",
     "I filmen fra 1958 står det «J. K. JOHANSEN» eller noe lignende over butikkvinduene, og det henger flagg i alle vinduer",
     "Adresse i dag: Storgata 17",
-    "Hvit og rikt pyntet murfasade med søyler i første etasje",
+    "Gul og rikt pyntet murfasade med søyler i første etasje",
     "Plass og størrelse er målt i flyfotoet fra 1954"
   ],
   "sources": [
     "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
     "Filmen «Flåteparaden for HM Kongen, Horten 1958» (Forsvarets historiske filmarkiv, YouTube)",
-    "Huset slik det står i dag, sett fra gata"
+    "Huset slik det står i dag, sett fra gata",
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/16116e10d42741fc353fffca0258a9b9)",
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ad0b8715b313660445959426397b3173)",
+    "Endre Pedersen: «Det var da, det …», Borreminne 1989, s. 17–20"
   ],
-  "missing": [
-    "Hva butikken het. Skiltet er vanskelig å lese",
-    "Når gården ble bygd"
-  ],
+  "missing": ["Når gården ble bygd"],
   "basis": "drawn",
   "buildings": [
     {
-      "box": [
-        1649.1,
-        3753.2,
-        0.817,
-        15.4,
-        11.4,
-        10.4,
-        14
-      ],
+      "box": [1649.1, 3753.2, 0.817, 15.4, 11.4, 10.4, 14],
       "shape": "gable",
-      "wall": "#c9b98a",
-      "roof": "#55504d",
+      "wall": "#dcc38a",
+      "roof": "#9a9a90",
       "street": "l1",
       "parts": {
-        "dormers": [
-          {
-            "at": 0,
-            "width": 2.2,
-            "sill": 11,
-            "eave": 12.8,
-            "ridge": 13.9,
-            "shape": "gable",
-            "features": [
-              [
-                "F",
-                0.5,
-                11.5,
-                1.3,
-                1.1
-              ]
-            ]
-          }
-        ],
         "fronts": {
           "l1": {
             "cornice": true,
-            "bands": [
-              3.75,
-              7
-            ],
-            "frame": "#e9e5d8",
-            "pilasters": [
-              0.4,
-              5.3,
-              10.1,
-              15
-            ],
+            "bands": [3.75, 7],
+            "frame": "#efe6cf",
+            "pilasters": [0.4, 5.3, 10.1, 15],
             "floors": [
-              [
-                4.4,
-                1.95,
-                1.15,
-                [
-                  1.7,
-                  3.9,
-                  6.6,
-                  8.8,
-                  11.5,
-                  13.7
-                ],
-                "arch"
-              ],
-              [
-                7.55,
-                1.7,
-                1.1,
-                [
-                  1.7,
-                  3.9,
-                  6.6,
-                  8.8,
-                  11.5,
-                  13.7
-                ],
-                "hood"
-              ]
+              [4.4, 1.95, 1.15, [1.7, 3.9, 6.6, 8.8, 11.5, 13.7], "arch"],
+              [7.55, 1.7, 1.1, [1.7, 3.9, 6.6, 8.8, 11.5, 13.7], "hood"]
             ],
             "shop": {
               "high": 3.15,
               "openings": [
-                [
-                  "W",
-                  0.5,
-                  3.36
-                ],
-                [
-                  "W",
-                  3.81,
-                  6.67
-                ],
-                [
-                  "D",
-                  7.12,
-                  8.28
-                ],
-                [
-                  "W",
-                  8.72,
-                  11.59
-                ],
-                [
-                  "W",
-                  12.04,
-                  14.9
-                ]
+                ["W", 0.5, 3.36],
+                ["W", 3.81, 6.67],
+                ["D", 7.12, 8.28],
+                ["W", 8.72, 11.59],
+                ["W", 12.04, 14.9]
               ],
-              "wood": "#2f2a28",
-              "goods": "clothes"
+              "wood": "#d8cba8",
+              "goods": "yarn"
             },
-            "signs": [
-              [
-                "J. K. JOHANSEN",
-                3.4,
-                12,
-                3.2,
-                0.45,
-                "#26211e",
-                "#e8dcb4"
-              ]
-            ],
+            "signs": [["J. K. JOHANSEN", 3.4, 12, 3.2, 0.45, "#26211e", "#e8dcb4"]],
             "awnings": [
-              [
-                0.5,
-                5.6,
-                3.15,
-                "#dfd9c6"
-              ],
-              [
-                9.8,
-                14.9,
-                3.15,
-                "#dfd9c6"
-              ]
+              [0.5, 6.9, 3.15, "#ece6d2"],
+              [8.6, 14.9, 3.15, "#ece6d2"]
             ]
           }
         },
@@ -160,107 +61,31 @@
       },
       "walls": {
         "l-1": [
-          [
-            "T",
-            0.1,
-            1
-          ],
-          [
-            "T",
-            0.3,
-            1
-          ],
-          [
-            "T",
-            0.5,
-            1
-          ],
-          [
-            "T",
-            0.7,
-            1
-          ],
-          [
-            "T",
-            0.9,
-            1
-          ],
-          [
-            "T",
-            0.1,
-            4.4
-          ],
-          [
-            "T",
-            0.3,
-            4.4
-          ],
-          [
-            "T",
-            0.5,
-            4.4
-          ],
-          [
-            "T",
-            0.7,
-            4.4
-          ],
-          [
-            "T",
-            0.9,
-            4.4
-          ],
-          [
-            "T",
-            0.1,
-            7.6
-          ],
-          [
-            "T",
-            0.3,
-            7.6
-          ],
-          [
-            "T",
-            0.5,
-            7.6
-          ],
-          [
-            "T",
-            0.7,
-            7.6
-          ],
-          [
-            "T",
-            0.9,
-            7.6
-          ]
+          ["T", 0.1, 1],
+          ["T", 0.3, 1],
+          ["T", 0.5, 1],
+          ["T", 0.7, 1],
+          ["T", 0.9, 1],
+          ["T", 0.1, 4.4],
+          ["T", 0.3, 4.4],
+          ["T", 0.5, 4.4],
+          ["T", 0.7, 4.4],
+          ["T", 0.9, 4.4],
+          ["T", 0.1, 7.6],
+          ["T", 0.3, 7.6],
+          ["T", 0.5, 7.6],
+          ["T", 0.7, 7.6],
+          ["T", 0.9, 7.6]
         ],
         "g1": [],
         "g-1": [
-          [
-            "T",
-            0.25,
-            7.6
-          ],
-          [
-            "T",
-            0.75,
-            7.6
-          ]
+          ["T", 0.25, 7.6],
+          ["T", 0.75, 7.6]
         ]
       }
     },
     {
-      "box": [
-        1631,
-        3757,
-        -0.838,
-        24,
-        6.5,
-        5.6,
-        8
-      ],
+      "box": [1631, 3757, -0.838, 24, 6.5, 5.6, 8],
       "shape": "gable",
       "wall": "#b9ab86",
       "roof": "#74544a",
