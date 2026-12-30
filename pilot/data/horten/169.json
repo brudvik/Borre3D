@@ -1,0 +1,157 @@
+{
+  "id": "HORTEN-169",
+  "title": "Storgata 28, gult murhus med teglrødt tak",
+  "facts": [
+    "Hus i gul teglstein med ark mot hagen, takstein i lys rødt og brannmur mot nabogården",
+    "Posten holdt til på denne tomta fra 1888 til 1903. I 1954 var det gjerde mot gata",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/b30c7a639ecdba05dec11f166ecc4e1f)",
+    "Gjengangeren 25. mai 1954 (nb.no)",
+    "Borreminne 1990, s. 37 (borreminne.com)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Når huset ble bygd",
+    "Siden mot Storgata synes ikke på bildene og er antatt lik hagesiden",
+    "Hvem som bodde her"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1595.6,
+        3556.6,
+        1.4,
+        14.6,
+        11,
+        5.2,
+        9.4
+      ],
+      "shape": "gable",
+      "wall": "#c39d5f",
+      "roof": "#c07a5c",
+      "street": "l-1",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            -4,
+            0,
+            "brick"
+          ],
+          [
+            5,
+            0,
+            "brick"
+          ]
+        ],
+        "wallKind": 6,
+        "dormers": [
+          {
+            "at": -0.4,
+            "width": 4.2,
+            "sill": 4.4,
+            "eave": 6.4,
+            "ridge": 8.3,
+            "shape": "gable",
+            "features": [
+              [
+                "T",
+                0.5,
+                4.8500000000000005,
+                1.35,
+                1.1
+              ]
+            ],
+            "back": true
+          },
+          {
+            "at": 0.4,
+            "width": 4.2,
+            "sill": 4.4,
+            "eave": 6.4,
+            "ridge": 8.3,
+            "shape": "gable",
+            "features": [
+              [
+                "T",
+                0.5,
+                4.8500000000000005,
+                1.35,
+                1.1
+              ]
+            ]
+          }
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                1.0,
+                1.7,
+                1.8,
+                [
+                  1.8,
+                  4.6,
+                  10,
+                  12.8
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.8,
+              "wood": "#6d4a2e",
+              "openings": [
+                [
+                  "D",
+                  6.8,
+                  7.9
+                ]
+              ]
+            }
+          },
+          "l1": {
+            "floors": [
+              [
+                1.0,
+                1.7,
+                1.8,
+                [
+                  1.8,
+                  5,
+                  9.4,
+                  12.6
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [
+                1.0,
+                1.7,
+                1.8,
+                [
+                  2.8,
+                  8
+                ]
+              ],
+              [
+                4.9,
+                1.5,
+                1.05,
+                5.5
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {}
+        }
+      }
+    }
+  ]
+}
