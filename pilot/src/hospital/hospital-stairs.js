@@ -117,6 +117,9 @@ export function buildHospitalStairs(storeys) {
       (turn + z0) / 2,
     );
     house.floor(x0 - 0.1, x1 + 0.1, z0, turn + 0.02, half);
+    // the floors begin a little out from the first and the last step
+    house.floor(middle, x1 + 0.1, z1 - 0.02, z1 + 0.14, low);
+    house.floor(x0 - 0.1, middle, z1 - 0.02, z1 + 0.14, high);
     // nobody steps from one flight to the other
     const [Z, reach] = [(z1 + turn) / 2 - 0.1, (z1 - turn) / 2 - 0.1];
     for (const floor of [half - 1.5, half + 0.7]) house.block(middle, Z, 0.09, reach, floor);
