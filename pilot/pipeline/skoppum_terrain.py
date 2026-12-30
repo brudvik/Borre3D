@@ -11,6 +11,7 @@ from scipy.spatial import cKDTree
 from .files import read_config
 from .raster import Canvas
 from .terrain import wide_height
+from .terrain_lattice import dig_ponds
 from .west_terrain import (RAIL_HALF_WIDTH, STATION_TRACKS, WALL, dense, describe_bridge, grade, levels_along,
                            open_bridges, sample_raster, west_ground)
 
@@ -62,6 +63,7 @@ def skoppum_ground():
     today = wide_height(x, y).astype("f4")
     heights = np.where(x > WEST_EDGE, sample_raster(west_ground()[0], x, y), today).astype("f4")
     tracks = _lay_tracks(heights, today, config, west)
+    dig_ponds(heights, AREA, config["ponds"])
     before = heights.copy()
     through = {bridge["road"] for bridge in config["bridges"] if bridge["over"] == "road"}
     roads = {}
@@ -121,4 +123,5 @@ def skoppum_height(x, y):
             ground = _open_underpass(ground, bridge, road, x, y)
         else:
             ground = open_bridges(ground, [bridge], road, x, y)
-    return ground
+    _, west_bridges, lines = west_ground()
+    return open_bridges(ground, [bridge for bridge in west_bridges if bridge["over"] == "stream"], lines["road"], x, y)
