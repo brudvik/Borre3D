@@ -29,11 +29,18 @@ const STATION_TROLLEYS = [
   [-10.6, -1.7, 0.05, 2.3],
 ];
 
-/** The dark sheds beside the Horten line: metres east and north, direction, length, width, eaves and ridge. */
+/**
+ * The dark sheds beside the Horten line, and a hut in the south: metres east and north, direction, length, width, eaves
+ * and ridge.
+ */
 const TRACK_SHEDS = [
   [-2606.6, 1094.6, 1.38, 7.2, 3.8, 2.3, 3.2],
   [-2591.7, 1094.2, 1.38, 7, 4, 2.3, 3.3],
+  [-2642.4, 1000.2, 1.42, 1.7, 1.5, 1.9, 2.4], // a hut between the tracks and the road, use unknown
 ];
+
+/** Dark boards of the doors of the sheds. */
+const SHED_DOOR = paint('#463026', { kind: 1 });
 
 /** The front of the loading ramp, from south to north: metres east and north. */
 const LOADING_RAMP = [
@@ -163,10 +170,12 @@ function buildSheds() {
     for (const X of [-half, half])
       build.face(TARRED_WALL, [X, eaves, -width / 2], [X, eaves, width / 2], [X, ridge, 0]);
     build.gableRoof(paint('#57524c', { side: 2 }), -half, half, 0, width / 2, eaves, ridge, 0.25, 0.25);
-    for (const X of [-half / 2, half / 2]) {
-      build.box(1.3, 2, 0.06, paint('#463026', { kind: 1 }), X, 0.03, -width / 2 - 0.03);
+    // the smallest has one narrow door
+    const [doors, wide] = length > 4 ? [[-half / 2, half / 2], 1.3] : [[0], 0.75];
+    for (const X of doors) {
+      build.box(wide, Math.min(2, eaves - 0.15), 0.06, SHED_DOOR, X, 0.03, -width / 2 - 0.03);
       for (const Y of [0.4, 1.5])
-        build.box(0.5, 0.05, 0.08, paint('#232323'), X - 0.35, Y, -width / 2 - 0.05);
+        build.box(0.5, 0.05, 0.08, paint('#232323'), X - wide * 0.27, Y, -width / 2 - 0.05);
     }
     build.finish();
     obstacles.push([x, y, angle, half + 0.3, width / 2 + 0.3]);
