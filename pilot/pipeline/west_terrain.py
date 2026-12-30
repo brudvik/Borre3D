@@ -60,9 +60,9 @@ def _remove_modern_ground(heights, polygon):
     heights[part] = heights[part] * (1 - weight) + filled * weight
 
 
-def _level(heights, place):
+def level_yard(heights, place, area=AREA):
     """Raise or lower a yard to one height, with a slope of a few metres around it."""
-    weight = np.clip(blur((AREA.polygon(place["area"]) > .5).astype("f4"), 2) * 1.8, 0, 1)
+    weight = np.clip(blur((area.polygon(place["area"]) > .5).astype("f4"), 2) * 1.8, 0, 1)
     heights += (place["level"] - heights) * weight
 
 
@@ -156,7 +156,7 @@ def west_ground():
     for polygon in config["modernGround"]:
         _remove_modern_ground(heights, polygon)
     for place in config["levelled"]:
-        _level(heights, place)
+        level_yard(heights, place)
     tracks = [dense(config[name])[0] for name in STATION_TRACKS]
     lines = {}
     for name, line, unknown in (("road", config["road"] + config["stationRoad"][1:], config["unknownRoadLevels"]),

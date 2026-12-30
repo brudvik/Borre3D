@@ -110,6 +110,7 @@ export function buildGround() {
       hasSetts: whole?.setts,
       hasRock: grid.isRock,
       hasYards: /^(aasgaardstrand|skoppum|bastoy|semb)\d/.test(name),
+      hasMeadows: name.startsWith('glenne'),
       cellars: isVillage ? villageCellars() : dugOutFloors(grid),
       lowerBy,
     });

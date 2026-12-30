@@ -229,10 +229,12 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
 - The peat shed at Adalstjernet is in the same photo. The narrow track and the trolleys are told about in Borreminne 2007,
   p. 76–78, and their place is assumed. The pond has the outline of OpenStreetMap, which fits the photo. Pines are drawn as
   small spruces.
-- The ground at Glenne and Tonsåsen: roads, gardens and fields are traced in the same photo of 1964. Glenne skole was
-  being built then. Widerøe 103125 shows woods there in 1956, so the trees are put back and the level ground is taken
-  away (`woods1960` in `config/landscape.json` and `modernGround` in `config/west.json`). The path from Tonsåsen down to
+- The ground at Tonsåsen: roads, gardens and fields are traced in the same photo of 1964. The path from Tonsåsen down to
   the avenue is assumed.
+- The ground from Glenne to Gannestad (`pipeline/config/glenne.json`): roads, fields, ditches, woods and planted spruces
+  are traced in the photo of 18 May 1964, at 0.17 m for each pixel. It shows Glenne skole and the houses along
+  Fogdeveien and Ynglingeveien being built. Widerøe 103125 (1956) and 115412 – 115414 (20 July 1963) show the fields and
+  the woods from the side. Which crops grew in 1964, and so the colours of the fields, are assumed from how dark they are.
 - Houses outside the detailed areas come from today's map, and are kept if the photo of 1964 shows them. In December
   2026 the photo was also read square by square for houses that were missing. The extract of today's map ends 1.7 km
   west of the church, so nearly all houses at Skoppum were missing, and so were houses that have been torn down since.

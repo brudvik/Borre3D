@@ -8,7 +8,7 @@ import vm from 'node:vm';
 
 const read = (name) => readFileSync(new URL(`../../${name}`, import.meta.url), 'utf8');
 vm.runInThisContext(read('src/vendor/three.min.js'));
-const [scene, east, period, skoppum, bastoy, lystlunden, hospital, semb] = [
+const [scene, east, period, skoppum, bastoy, lystlunden, hospital, semb, glenne] = [
   'scene',
   'east',
   'period',
@@ -17,6 +17,7 @@ const [scene, east, period, skoppum, bastoy, lystlunden, hospital, semb] = [
   'lystlunden-land',
   'hospital-land',
   'semb-land',
+  'glenne-land',
 ].map((name) => JSON.parse(read(`data/${name}.json`)));
 globalThis.DATA = {
   scene,
@@ -27,6 +28,7 @@ globalThis.DATA = {
   'lystlunden-land': lystlunden,
   'hospital-land': hospital,
   'semb-land': semb,
+  'glenne-land': glenne,
 };
 const { groundHeight } = await import('../../src/core/terrain.js');
 const { BERTHS, SEA_LEVEL } = await import('../../src/ferry/berths.js');

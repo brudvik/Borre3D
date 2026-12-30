@@ -49,6 +49,7 @@ const DATA_FILES = [
   'lystlunden-land',
   'hospital-land',
   'semb-land',
+  'glenne-land',
   'old-oaks',
 ];
 
@@ -86,13 +87,13 @@ const GROUND = [
   ...['crossing', 'near', 'far', 'park', 'wide', 'moss', 'moss-town', 'east'],
   ...['north1', 'north2', 'north3', 'north4', 'north5', 'north6', 'north7', 'north8'],
   ...['north9', 'north10', 'north11', 'horten1'],
-  ...['west1', 'west2', 'west3', 'west6', 'west7'],
+  ...['west1', 'west2', 'west3', 'west6'],
   ...['skoppum1', 'skoppum2', 'skoppum3', 'skoppum4', 'skoppum5', 'skoppum6'],
   ...['bastoy1', 'bastoy2', 'bastoy3', 'bastoy4', 'bastoy5', 'bastoy6', 'bastoy7', 'bastoy8'],
   ...['bastoy9', 'bastoy10', 'bastoy11', 'bastoy12'],
   ...['lystlunden1', 'lystlunden2', 'lystlunden3', 'kanalen1', 'kanalen2', 'kanalen3'],
   'sykehuset1',
-  ...['semb1', 'semb2', 'semb3', 'semb4', 'semb5'],
+  ...['semb1', 'semb2', 'semb3', 'semb4', 'semb5', 'glenne1', 'glenne2', 'glenne3'],
   ...['south1', 'south2', 'south3', 'south4', 'south5', 'south6', 'shore1', 'aasgaardstrand-wide'],
   ...['aasgaardstrand1', 'aasgaardstrand2', 'aasgaardstrand3', 'aasgaardstrand4'],
   ...['aasgaardstrand5', 'aasgaardstrand6', 'aasgaardstrand7', 'aasgaardstrand8'],

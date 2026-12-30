@@ -1,26 +1,15 @@
 """Trees at Semb hovedgård: those the aerial photo shows, the orchard, the avenue and the rows. Part of ``semb``."""
 import cv2
 import numpy as np
-from scipy.ndimage import minimum_filter
 from scipy.spatial import cKDTree
 
-from .raster import blur
+from .land_photo import tree_places
 from .semb_terrain import AREA
 from .terrain import surface_height, wide_height
 from .west_terrain import dense
 
 MAX_TREES = 5200
-WOOD_TONE, TREE_TONE = 96, 92  # in the photo, woods and single trees are darker than this
 SPRUCE_TONE = 70
-
-
-def find_woods(image, config, closed):
-    """Where trees stand so close that the photo shows no ground."""
-    texture = np.sqrt(np.maximum(blur(image * image, 4) - blur(image, 4) ** 2, 0))
-    woods = blur((image < WOOD_TONE).astype("f4"), 5) * .9 + np.clip((texture - 13) / 24, 0, .8) > .62
-    woods = cv2.morphologyEx(woods.astype(np.uint8), cv2.MORPH_OPEN, np.ones((11, 11), np.uint8)) > 0
-    woods |= AREA.draw_polygons(config["wooded"]) > 127
-    return woods & ~closed & ~(AREA.draw_polygons(config["treeless"]) > 127)
 
 
 def _orchard(config, rng):
@@ -56,28 +45,12 @@ def _rows(config, rng):
     return trees
 
 
-def _tops(image, water, woods, closed, config, lines):
-    """Places with a dark tree top in the woods, or a dark spot in open land."""
-    dark = blur(image, .9)
-    single = ~woods & ~closed & (dark < blur(image, 13) - 20) & (dark < TREE_TONE)
-    tops = (dark == minimum_filter(dark, size=4)) & ~water & (woods & (dark < blur(image, 9) + 2) | single)
-    bare = config["treeless"] + [yard[0] for yard in config["yards"]]
-    tops &= AREA.draw_polygons(bare) < 127
-    rows, columns = np.nonzero(tops)
-    x, y = AREA.west + columns + .5, AREA.north - rows - .5
-    keep = np.any([(x > w + 2) & (x < e - 2) & (y > s + 2) & (y < n - 2)
-                   for w, s, e, n in (tile["area"] for tile in config["tiles"])], axis=0)
-    for points, half in lines:
-        keep &= cKDTree(points).query(np.c_[x, y])[0] > half + 1.8
-    return x[keep], y[keep], rows[keep], columns[keep], dark
-
-
 def plant(config, image, water, woods, closed, rng):
     """All the trees: kind, x, y and height."""
     lines = [(dense(line)[0], width / 2) for line, width in
              [(road[1], road[2]) for road in config["roads"]] + [(path[0], path[1]) for path in config["paths"]]]
     placed = _orchard(config, rng) + _rows(config, rng) + config["planted"]
-    x, y, rows, columns, dark = _tops(image, water, woods, closed, config, lines)
+    x, y, rows, columns, dark = tree_places(image, water, woods, closed, config, lines, AREA)
     keep = cKDTree([tree[1:3] for tree in placed]).query(np.c_[x, y])[0] > 4.5
     x, y, rows, columns = (values[keep] for values in (x, y, rows, columns))
     in_woods, tone = woods[rows, columns], dark[rows, columns]

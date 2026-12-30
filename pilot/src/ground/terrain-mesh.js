@@ -2,7 +2,7 @@
  * @file The ground: terrain meshes with a shader for grass, gravel, asphalt and setts.
  */
 import { patchMaterial } from '../shading/patch-material.js';
-import { FIND_PLOT_GLSL, PLOT_GLSL, PLOT_HEAD_GLSL } from '../shading/plot-ground.js';
+import { FIND_PLOT_GLSL, MEADOW_GLSL, PLOT_GLSL, PLOT_HEAD_GLSL } from '../shading/plot-ground.js';
 import { FIND_YARD_GLSL, ROAD_HEAD_GLSL, YARD_GLSL, roadGlsl } from '../shading/road-surface.js';
 import { ROCK_GLSL } from '../shading/rock-ground.js';
 import { shoreGlsl } from '../shading/shore-ground.js';
@@ -50,6 +50,7 @@ export function cellarGlsl([x, y, angle, halfLength, halfWidth], point) {
  * @param {boolean} [options.isVillage] - true for the village, which has setts and contact shadows
  * @param {boolean} [options.hasSetts] - true where the blue channel of the mask is setts everywhere, as in Horten
  * @param {boolean} [options.hasYards] - true where light places in the picture are gravel, and not fields
+ * @param {boolean} [options.hasMeadows] - true where the grass goes on into that of the village
  * @param {boolean} [options.hasRock] - true where bare places are rock, and not gravel
  * @param {Function} [options.lowerBy] - how far to lower the ground at a point
  * @param {number[][]} [options.cellars] - houses with rooms below the ground: middle, angle, half length and half width
@@ -63,6 +64,7 @@ export function buildTerrain(
     isVillage = false,
     hasSetts = false,
     hasYards = false,
+    hasMeadows = false,
     hasRock = false,
     lowerBy,
     cellars = [],
@@ -91,6 +93,7 @@ export function buildTerrain(
       detailed: !isOuter,
       village: isVillage,
       yards: hasYards,
+      meadows: hasMeadows,
       extraUniforms: 1,
       fragmentHead: `
   uniform sampler2D roadMask;
@@ -122,6 +125,7 @@ export function buildTerrain(
       a4 = texture2D(noiseMap, vWorld.xz * .012).r;
     ${hasYards ? FIND_YARD_GLSL : ''}
     ${isVillage ? FIND_PLOT_GLSL : ''}
+    ${hasMeadows ? MEADOW_GLSL : ''}
     greenness = smoothstep(.004, .04, k0.g - max(k0.r, k0.b))${hasYards ? ' * (1. - yard)' : ''};
     diffuseColor.rgb *= 1. + ((a1 - .5) * mix(.5, .7, 1. - greenness) + (a3 - .5) * .35)
       * (1. - smoothstep(5., 90., kd)) + (a2 - .5) * .22;

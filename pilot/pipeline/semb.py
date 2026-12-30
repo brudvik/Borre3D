@@ -7,71 +7,24 @@ in data/scene.json to where the laser and the photo have it, and takes the simpl
 import cv2
 import numpy as np
 
-from .aasgaardstrand_yards import add_yards
 from .files import read_config, read_json, write_jpeg, write_json
+from .land_photo import BARE_GRAVEL, find_woods, hidden_by_houses, read_photo, write_tile
 from .landscape_colour import paint_open_land
-from .paths import AERIAL_SCREENSHOTS, DATA
+from .paths import DATA
 from .raster import Canvas, blur, noise
 from .road_mask import edge_distance, tile_road_channels, write_road_mask
 from .roads import GRAVEL, Road
-from .semb_plants import find_woods, plant
+from .semb_plants import plant
 from .semb_terrain import AREA, semb_ground, semb_tiles, settle_wide_terrain
 from .west_terrain import dense
 
 FINE = 4  # pixels for each metre in the park
 AVENUE = 4.2  # metres wide
 MOWN = .2  # in the blue channel, where the page draws short grass
-SHADOW = -.65, .95  # east and north to the shadow in the photo, for each metre of height
-BARE_GRAVEL = np.array([0, 131, 137], "f4")  # Lab, as the ground of the other tiles
-LAWN = np.array([118, 114, 149], "f4")
+LAWN = np.array([118, 114, 149], "f4")  # Lab
 SOIL = np.array([88, 131, 139], "f4")
 MARSH = np.array([150, 128, 143], "f4")  # last year's reeds
 SMALL_TREES = ("wideTrees", 0), ("distantTrees", 0), ("westTrees", 1), ("bushes", 1)
-
-
-def _photo(config, canvas):
-    """The photo of 1964 as grey tones on a canvas. The last cut that covers a place is used."""
-    image = np.zeros(canvas.shape, "f4")
-    for name, west, north, pixel in config["photos"]:
-        path = AERIAL_SCREENSHOTS / "semb_1964" / name
-        cut = cv2.imdecode(np.fromfile(str(path), np.uint8), cv2.IMREAD_GRAYSCALE).astype("f4")
-        scale = pixel * canvas.scale
-        move = np.array([[scale, 0, (west - canvas.west) * canvas.scale],
-                         [0, scale, (canvas.north - north) * canvas.scale]], "f4")
-        cut = blur(cut, max(.45 / scale, .3))
-        known = cv2.warpAffine(np.ones_like(cut), move, canvas.shape[::-1], flags=cv2.INTER_NEAREST) > 0
-        image = np.where(known, cv2.warpAffine(cut, move, canvas.shape[::-1]), image)
-    return image
-
-
-def _corners(box, margin=0., shift=(0, 0)):
-    """The corners of a house in metres."""
-    x, y, heading, length, width = box[:5]
-    cos, sin = np.cos(heading), np.sin(heading)
-    half, across = length / 2 + margin, width / 2 + margin
-    return [(x + shift[0] + cos * u * half - sin * v * across, y + shift[1] + sin * u * half + cos * v * across)
-            for u, v in ((1, 1), (1, -1), (-1, -1), (-1, 1))]
-
-
-def _hidden_by_houses():
-    """Where the photo shows a house or its shadow."""
-    boxes = [building["box"] for file in sorted((DATA / "semb").glob("*.json"))
-             for building in read_json(file)["buildings"]]
-    cast = [_corners(box, 1.5, (SHADOW[0] * box[6] * part, SHADOW[1] * box[6] * part))
-            for box in boxes for part in (.35, .7, 1)]
-    return AREA.draw_polygons([_corners(box, 2.5) for box in boxes] + cast) > 127
-
-
-def _write_pictures(config, roads, tile, colours):
-    """The road mask and the ground texture of one of the wide tiles."""
-    west, south, east, north = tile["area"]
-    channels = add_yards(tile_road_channels(roads, *tile["area"]), config, tile["area"])
-    write_road_mask(DATA / f"road-mask-{tile['name']}.jpg", (channels * 255).astype(np.uint8))
-    lab = colours[AREA.north - north:AREA.north - south, west - AREA.west:east - AREA.west].copy()
-    bare = cv2.resize(channels[..., 1:].max(-1), lab.shape[1::-1], interpolation=cv2.INTER_AREA) > .46
-    lab[bare] = np.minimum(lab[bare], 165) * [1, 0, 0] + BARE_GRAVEL
-    image = cv2.cvtColor(np.clip(lab, 0, 255).astype(np.uint8), cv2.COLOR_LAB2BGR)
-    write_jpeg(DATA / f"ground-{tile['name']}.jpg", image, 82)
 
 
 def _oval(canvas, at, half, angle):
@@ -109,7 +62,7 @@ def _write_park(config, roads, colours, rng):
     write_road_mask(DATA / f"road-mask-{name}.jpg", (channels * 255).astype(np.uint8))
     part = colours[AREA.north - north:AREA.north - south, west - AREA.west:east - AREA.west]
     lab = cv2.resize(part, canvas.shape[::-1], interpolation=cv2.INTER_CUBIC)
-    photo = _photo(config, canvas)
+    photo = read_photo("semb_1964", config["photos"], canvas)
     relief = np.clip((photo - blur(photo, 40)) / 70, -1, 1)[..., None]
 
     def lay(weight, colour, depth):
@@ -159,9 +112,9 @@ def run():
     rng = np.random.default_rng(1825)
     scene = _clear_scene(config)
     heights, water, graded = semb_ground()
-    image = _photo(config, AREA)
-    closed = _hidden_by_houses()
-    woods = find_woods(image, config, closed | water)
+    image = read_photo("semb_1964", config["photos"], AREA)
+    closed = hidden_by_houses("semb", AREA)
+    woods = find_woods(image, config, closed | water, AREA)
     colours = paint_open_land(np.where(water, 128, image), woods, closed | water, rng)
     level = scene["water"]["level"]
     marsh = blur((~water & (heights < level + 1.1)).astype("f4"), 3)[..., None] * .8
@@ -169,7 +122,7 @@ def run():
     roads = [Road(name, line, width, GRAVEL) for name, line, width, _ in config["roads"]]
     roads.append(Road("alleen", config["avenue"], AVENUE, GRAVEL))
     for tile in config["tiles"]:
-        _write_pictures(config, roads, tile, colours)
+        write_tile(config, roads, tile, colours, AREA)
     _write_park(config, roads, colours, rng)
     trees = plant(config, image, water, woods, closed, rng)
     verges = _verges(config, [*graded, (*dense(config["avenue"]), None, AVENUE)])

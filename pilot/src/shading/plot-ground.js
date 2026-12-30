@@ -52,6 +52,15 @@ export const PLOT_HEAD_GLSL = `
   }
 `;
 
+/** GLSL for how much of the colour of a meadow the green places in the ground picture get. */
+const MEADOW_SHARE = '.55 * smoothstep(.004, .03, k0.g - max(k0.r, k0.b))';
+
+/** GLSL that gives the grass outside the village the same colour as the meadows in it. */
+export const MEADOW_GLSL = `
+    k0 = mix(k0, ${MEADOW_COLOUR} * (.72 + .5 * a2), ${MEADOW_SHARE});
+    diffuseColor.rgb = k0;
+`;
+
 /** GLSL that reads the kinds of ground, and changes the colour in the ground picture where people mow. */
 export const FIND_PLOT_GLSL = `
     vec2 pu = vec2(vWorld.x - maskArea.x, maskArea.w - maskArea.y - vWorld.z) / maskArea.zw;
@@ -61,8 +70,7 @@ export const FIND_PLOT_GLSL = `
     float tilled = smoothstep(.36, .64, land.b + (a1 - .5) * .34);
     float lawn = smoothstep(.36, .64, land.g + (a1 - .5) * .30) * (1. - tilled) * offRoad;
     k0 = mix(k0, ${LAWN_COLOUR} * (.90 + .2 * a3), lawn * .86);
-    float meadow = smoothstep(.004, .03, k0.g - max(k0.r, k0.b)) * (1. - lawn) * offRoad;
-    k0 = mix(k0, ${MEADOW_COLOUR} * (.72 + .5 * a2), meadow * .55);
+    k0 = mix(k0, ${MEADOW_COLOUR} * (.72 + .5 * a2), ${MEADOW_SHARE} * (1. - lawn) * offRoad);
     diffuseColor.rgb = k0;
 `;
 

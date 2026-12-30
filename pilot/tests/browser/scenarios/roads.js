@@ -90,7 +90,7 @@ export default async function ({ pilot, check }) {
     south5: 0,
     south6: 200,
     west6: 600,
-    west7: 800,
+    glenne3: 500, // the drives to a few farms
     shore1: 150,
     north9: 500, // a narrow tile beside Storgata in Horten
     skoppum3: 500,
