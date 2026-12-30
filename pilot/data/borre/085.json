@@ -1,0 +1,50 @@
+{
+  "id": "BORRE-085",
+  "title": "Uthus",
+  "facts": [
+    "Langt, lavt uthus bak kommunens kontorbygning, med hvit langside mot tunet og to lyse porter",
+    "Plass og størrelse er rettet etter dagens kart og flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes fargebilder nr. 2594 og 2595 fra 19. juli 1960",
+    "Dagens bygningsomriss (OpenStreetMap)"
+  ],
+  "missing": [
+    "Hvem som bodde her rundt 1960",
+    "Når huset ble bygd",
+    "Bilder fra bakken",
+    "Sidene mot nord og vest"
+  ],
+  "basis": "photo",
+  "address": "Sandeveien 7R",
+  "property": "40/48",
+  "buildings": [
+    {
+      "box": [-134.3, 61.4, 1.285, 13.2, 5.6, 2.6, 4.84],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "greyBrown",
+      "isOld": true,
+      "parts": {
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.1, 1, 0.9, 1],
+          ["D", 0.24, 0.1],
+          ["L", 0.46, 0.1, 1.7, 2],
+          ["L", 0.66, 0.1, 1.7, 2],
+          ["T", 0.86, 1, 0.9, 1]
+        ],
+        "g1": [["k", 0.5, 1.4, 0.7, 0.7]],
+        "g-1": [["k", 0.5, 1.4, 0.7, 0.7]],
+        "l-1": [
+          ["k", 0.2, 1.4],
+          ["k", 0.5, 1.4],
+          ["k", 0.8, 1.4]
+        ]
+      }
+    }
+  ]
+}
