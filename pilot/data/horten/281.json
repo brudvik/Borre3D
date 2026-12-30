@@ -1,0 +1,297 @@
+{
+  "id": "HORTEN-281",
+  "title": "Storgata 144, hvitt hus med lang side",
+  "facts": [
+    "Hvitt trehus med rødbrunt tak på sørenden og grått platetak på resten, lyst oppbygg og grønn hage med hvitt gjerde. Bak sto et brunt uthus",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/2c82c35db30c3743ecc483191614731c)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Forsiden mot Storgata. Bildene viser bare baksiden"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        853,
+        2360.4,
+        0.76,
+        15,
+        9,
+        4.4,
+        8.2
+      ],
+      "shape": "gable",
+      "wall": "#e2dfd2",
+      "roof": "#77716c",
+      "street": "l-1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            -2.6,
+            0.6,
+            "white"
+          ]
+        ],
+        "dormers": [
+          {
+            "at": 1.4,
+            "width": 7,
+            "sill": 4.5,
+            "eave": 6.2,
+            "ridge": 7.8,
+            "shape": "lean",
+            "features": [
+              [
+                "T",
+                0.25,
+                4.8,
+                1,
+                1
+              ],
+              [
+                "T",
+                0.7,
+                4.8,
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "at": -0.6,
+            "width": 4,
+            "sill": 4.6,
+            "eave": 6,
+            "ridge": 7.9,
+            "shape": "gable",
+            "features": [
+              [
+                "T",
+                0.5,
+                5.05,
+                1.35,
+                1.2
+              ]
+            ],
+            "back": true
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -6.6,
+            "to": -2.6,
+            "out": 2.2,
+            "high": 3.8,
+            "low": 2.8,
+            "roof": "lean",
+            "roofColour": "#7b4d40",
+            "features": [
+              [
+                "T",
+                0.3,
+                1.3,
+                0.8,
+                1
+              ],
+              [
+                "T",
+                0.7,
+                1.3,
+                0.8,
+                1
+              ]
+            ]
+          }
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  1.9,
+                  5.63,
+                  9.37,
+                  13.1
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.6,
+              "wood": "#6b4a38",
+              "openings": [
+                [
+                  "D",
+                  7.1,
+                  8.1
+                ]
+              ]
+            }
+          },
+          "l1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  1.9,
+                  5.63,
+                  9.37,
+                  13.1
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.4,
+                  6.6
+                ]
+              ],
+              [
+                3.9,
+                1.2,
+                1.05,
+                [
+                  4.5
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.4,
+                  6.6
+                ]
+              ],
+              [
+                3.9,
+                1.2,
+                1.05,
+                [
+                  4.5
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    },
+    {
+      "box": [
+        867.8,
+        2349.6,
+        -0.5,
+        8.4,
+        5.6,
+        2.6,
+        5
+      ],
+      "shape": "gable",
+      "wall": "#9b7f66",
+      "roof": "#724e43",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            0,
+            0,
+            "dark"
+          ]
+        ],
+        "fronts": {
+          "l1": {
+            "floors": [
+              [
+                1.0,
+                1,
+                0.9,
+                [
+                  6
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.1,
+              "wood": "#6b4a38",
+              "openings": [
+                [
+                  "D",
+                  2.5,
+                  3.5
+                ]
+              ]
+            }
+          },
+          "l-1": {},
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [
+            846.4,
+            2359
+          ],
+          [
+            837.6,
+            2350.4
+          ],
+          [
+            838.6,
+            2348.4
+          ]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      [
+        "appleInBloom",
+        862,
+        2362.4,
+        5
+      ],
+      [
+        "broadleaf",
+        857.4,
+        2344.6,
+        5
+      ]
+    ]
+  }
+}
