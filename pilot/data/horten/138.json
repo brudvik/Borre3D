@@ -1,0 +1,54 @@
+{
+  "id": "HORTEN-138",
+  "title": "Lite hus ved krysset på havna",
+  "facts": [
+    "Lite, lyst hus med rødt tak midt på den store plassen ved havna",
+    "Huset står i flyfotoet fra 18. mai 1964. I et fargefoto fra 19. juli 1960 er det bare gras, trær og en reklamesøyle på plassen",
+    "Formen er tegnet etter et fargefoto fra september 1964"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Fargefoto fra Widerøe, 30. september 1964 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/b88cf9d35801ae6ca22bada4a654a9fb)",
+    "Skråfoto fra Widerøe, 30. august 1965 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/41926f709a3b7484172225457b7d1fd4)",
+    "Fargefoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/32de14efc54d0adec60b6232e666e077)"
+  ],
+  "missing": [
+    "Hva huset ble brukt til. Det ligner en kiosk",
+    "Når det ble bygd, mellom juli 1960 og mai 1964",
+    "Vinduer og dør er antatt"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [1940.1, 3468.5, -0.87, 7.8, 5, 2.6, 4.1],
+      "shape": "gable",
+      "wall": "#ece6da",
+      "roof": "#8a4648",
+      "street": "l1",
+      "parts": {
+        "plinth": 0.15,
+        "wallKind": 1,
+        "boarded": true,
+        "chimneys": [],
+        "fronts": {
+          "l1": {
+            "floors": [[1.0, 1.1, 1.5, [1.6, 6]]],
+            "frame": "#efebe0",
+            "panels": [[3.4, 4.4, 0.05, 2.1, "#8a4a40"]]
+          },
+          "l-1": {
+            "floors": [[1.1, 1, 1.1, 2]],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [[1.0, 1.1, 1.8, 1]],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": []
+          }
+        }
+      }
+    }
+  ]
+}
