@@ -1,0 +1,111 @@
+{
+  "id": "HORTEN-308",
+  "title": "Borreveien 14, lite hus på hjørnet av Pedersgata",
+  "facts": [
+    "Lite, hvitt trehus med rødbrunt tak og hvite vindskier, helt ute ved veien, med en liten glassveranda mot hagen og et hvitt uthus ved siden av",
+    "Huset er borte i dag. I desember 1964 skrev avisen at et lite hus i Pedersgata skulle rives",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/fd4b889fda10321978fbc5a8327ad2de)",
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/74d6ea93acbf830651b51fac01c2f503)",
+    "Gjengangeren 5. desember 1964 (nb.no)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Om det er dette huset avisen skriver om",
+    "Hvem som bodde i huset",
+    "Forsiden mot veien. Bildene viser bare baksiden"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [750.8, 2226.2, 0.85, 9.4, 7, 3.2, 6.6],
+      "shape": "gable",
+      "wall": "#e4e2d8",
+      "roof": "#7c5245",
+      "street": "l-1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [[0.6, 0.2, "dark"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -1.2,
+            "to": 1.4,
+            "out": 2,
+            "high": 3.6,
+            "low": 2.8,
+            "roof": "gable",
+            "features": [["T", 0.5, 1.1, 1.1, 1.8]]
+          }
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [[1.0, 1.1, 1.4, [1.9, 7.5]]],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.6,
+              "wood": "#6b4a38",
+              "openings": [["D", 4.3, 5.3]]
+            }
+          },
+          "l1": {
+            "floors": [[1.0, 1.1, 1.4, [1.9, 4.7, 7.5]]],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [1.0, 1.1, 1.4, [2.4, 4.6]],
+              [3.9, 1.2, 1.05, [3.5]]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [1.0, 1.1, 1.4, [2.4, 4.6]],
+              [3.9, 1.2, 1.05, [3.5]]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    },
+    {
+      "box": [760.8, 2224.4, -0.6, 5.6, 4, 2.5, 4.2],
+      "shape": "gable",
+      "wall": "#e4e2d8",
+      "roof": "#7c5245",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [],
+        "fronts": {
+          "l-1": {
+            "floors": [],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.2,
+              "wood": "#5a4a3c",
+              "openings": [["D", 1.6, 2.5]]
+            }
+          },
+          "l1": {},
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 757, 2231.4, 6],
+      ["broadleaf", 738.6, 2214, 6],
+      ["broadleaf", 735.4, 2209.6, 5.5],
+      ["appleInBloom", 745.6, 2214.6, 5],
+      ["appleInBloom", 751, 2209.6, 5]
+    ]
+  },
+  "replaces": [[750, 2220.5]]
+}
