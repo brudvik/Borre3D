@@ -6,7 +6,8 @@
     "Spisesalen og kjøkkenet lå i første etasje. Gå gjerne inn sørdøra",
     "Arkitekten het Christian Fürst. Han tegnet også kirken og skolen rett nord for huset",
     "Staten kjøpte øya i 1898, og skolehjemmet åpnet i 1900 med femten bygninger",
-    "Fra 1953 til 1970 het det Foldin offentlige skole"
+    "Fra 1953 til 1970 het det Foldin offentlige skole",
+    "Den høye flaggstanga i alleen er på bildet fra 1965"
   ],
   "sources": [
     "Statsbyggs verneplan for Bastøy fengsel (kompleks 2574, regjeringen.no)",
@@ -39,5 +40,8 @@
       "roof": "#8f918e",
       "drawn": true
     }
-  ]
+  ],
+  "garden": {
+    "flagpoles": [[3751, -502, 14]]
+  }
 }

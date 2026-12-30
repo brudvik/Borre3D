@@ -3,7 +3,7 @@
   "title": "Bestyrerboligen",
   "facts": [
     "Toetasjes trevilla fra 1900, tegnet av arkitekt Christian Fürst for bestyreren av skolehjemmet",
-    "Skifertak med flere gavler, glassveranda mot vest og en mur rundt gårdsplassen i sør",
+    "Skifertak med flere gavler, glassveranda mot vest og en mur rundt gårdsplassen i sør. En lav, hvit mur går rundt hagen",
     "Foldin offentlige skole hadde bestyrer her i 1964"
   ],
   "sources": [
@@ -126,6 +126,16 @@
           [3782.4, -576.9],
           [3782.4, -583.6],
           [3795.5, -583.6]
+        ],
+        "masonry",
+        0.9
+      ],
+      [
+        [
+          [3764, -559.7],
+          [3738.6, -560.6],
+          [3738.6, -591.6],
+          [3781.6, -592.3]
         ],
         "masonry",
         0.9

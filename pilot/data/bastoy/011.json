@@ -5,7 +5,8 @@
     "Bygd i 1900",
     "Internat for 30 gutter, tegnet av arkitekt Christian Fürst i sveitserstil, men i mur",
     "Stue, leseværelse og leilighet for lærerfamilien nede, sovesal oppe og to arrester på loftet",
-    "Gjort om til boliger for de ansatte omkring 1950"
+    "Gjort om til boliger for de ansatte omkring 1950",
+    "På flyfotoet fra 1964 er det en ballplass i skogen nord for huset, med slitt gress foran målene"
   ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
@@ -17,7 +18,11 @@
     "Grunnflate fra dagens kart (© OpenStreetMap contributors)",
     "Høyder fra laserskanning (© Kartverket)"
   ],
-  "missing": ["Veggen mot nord", "Fargene er fra august 1965, året etter dagen modellen viser"],
+  "missing": [
+    "Veggen mot nord",
+    "Fargene er fra august 1965, året etter dagen modellen viser",
+    "Størrelsen på fotballmålene. De er plassert etter slitasjen i gresset"
+  ],
   "basis": "photo",
   "colours": "Rød teglstein nede, hvit puss oppe og skifertak",
   "buildings": [
@@ -121,5 +126,11 @@
       "roof": "#a9b3a6",
       "isOutbuilding": true
     }
-  ]
+  ],
+  "garden": {
+    "goals": [
+      [3871, -229.6, 0, 5.4],
+      [3877.5, -290.5, 3.1416, 5.4]
+    ]
+  }
 }
