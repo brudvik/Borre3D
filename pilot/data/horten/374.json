@@ -1,16 +1,23 @@
 {
   "id": "HORTEN-374",
-  "title": "Stillingene på sletta ved kanalen",
+  "title": "Fyllingbatteriet",
   "facts": [
-    "Tre runde ringer av betong lå åpent på gresset. De var trolig kanonstillinger",
-    "To små betonghus lå rett nord for den største, og et par til langs stranda",
+    "Batteriet er fra 1874, og ligger på jorda som ble til overs da kanalen ble gravd. Derfor heter stedet Fyllinga",
+    "Den største stillingen er gravd over tre meter ned i bakken, med inngang fra nord",
+    "Under krigen satte tyskerne opp luftvernkanoner her, og bygde et kommandohus av betong",
     "Rekkene av stein stakk 30 til 40 meter ut i sjøen"
   ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964 (norgeibilder.no): ringene, husene, stien og steinrekkene",
-    "Fargefoto fra lufta, 30. august 1965 (Widerøe 162182, Nasjonalbiblioteket, falt i det fri): sletta og steinrekkene"
+    "Fargefoto fra lufta, 30. august 1965 (Widerøe 162182, Nasjonalbiblioteket, falt i det fri): sletta og steinrekkene",
+    "Historisk tursti 3A på Karljohansvern (ut.no): historien til batteriet",
+    "Høyder fra laserskanning (© Kartverket): den nedgravde stillingen"
   ],
-  "missing": ["Hvem som bygde stillingene, og når", "Hvor høye veggene var, og om det sto igjen kanoner der"],
+  "missing": [
+    "Om alt i ringene sto igjen i 1964. Det er tatt med det som synes på flyfotoet",
+    "Hvor høye veggene på de to små ringene var",
+    "Hvilket av husene som var kommandohuset"
+  ],
   "basis": "drawn",
   "buildings": [
     {

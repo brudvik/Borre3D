@@ -62,6 +62,8 @@ opposite side).
   a list the chimneys are assumed.
 - `wallColour`, `gableColour`, `plinth` and `plinthColour` replace the ordinary colours and height
 
+A building with `isBare` has no curtains or flowers in its windows, and is used for factories and halls.
+
 ## borre/, horten/, moss/, skoppum/, bastoy/ and aasgaardstrand/
 
 Houses with one file for each, described in the README of each folder. New houses are added here, because people who
@@ -176,7 +178,8 @@ its direction, the measures of the track and the banks in metres, and the lines 
 tiles lie on top of the northern part of the tile `horten1`. In the settings, `park` outlines what is new inside that
 tile, `groves` and `treeRows` are where trees are planted, and `changedSince` and `seaIn1964` are as for Bastøy. `graves`
 are the places of the gravestones, which `pipeline/gravestones.py` finds in the photo; `graveless` outlines where it does
-not look.
+not look. `yards` are areas of gravel, clay or `coal`, `raised` lifts the ground to a level, `pits` digs round holes in it,
+and `bridgeEnds` keeps a road at a bridge from dipping.
 
 ## east.json
 
