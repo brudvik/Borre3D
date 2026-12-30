@@ -1,8 +1,11 @@
 {
   "id": "HORTEN-016",
-  "title": "Nordbergården",
+  "title": "Nordbygården",
   "facts": [
-    "Murgård i tre etasjer på hjørnet av Storgata og Thuegata",
+    "Nordbygården, Storgata 23, ble bygd i 1923–24 for kjøpmann L. A. Nordby",
+    "Kaffistova lå i andre etasje, i store lokaler med eventyrbilder på veggene. Navnet sto med røde bokstaver på det skrå hjørnet. Telegrafen holdt til i samme etasje",
+    "Første etasje var grå, og huset over var gult",
+    "Farger, vinduer, dører og markiser er tegnet etter Widerøes fargefoto fra 19. juli 1960",
     "Adresse i dag: Storgata 22",
     "I filmen fra 1958 ser vi den øverste delen bak Storgata 21",
     "Plass og størrelse er målt i flyfotoet fra 1954"
@@ -10,360 +13,146 @@
   "sources": [
     "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
     "Filmen «Flåteparaden for HM Kongen, Horten 1958» (Forsvarets historiske filmarkiv, YouTube)",
-    "Huset slik det står i dag, sett fra gata"
+    "Huset slik det står i dag, sett fra gata",
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ee2919ffb93d9883d7394bba1c843013)",
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/b30c7a639ecdba05dec11f166ecc4e1f)",
+    "Endre Pedersen: «Det var da, det …», Borreminne 1989, s. 17–20",
+    "Hortenleksikon: Lauritz August Nordby (Jan Ingar Hansen, CC BY-SA 4.0)"
   ],
-  "missing": [
-    "Hvem som eide huset i 1960, og hvilke butikker som var der",
-    "Når gården ble bygd"
-  ],
+  "missing": ["Hvilke butikker som holdt til i første etasje i 1964"],
   "basis": "drawn",
   "buildings": [
     {
-      "box": [
-        1586.7,
-        3650.4,
-        1.344,
-        27,
-        13,
-        11,
-        14
-      ],
+      "box": [1586.7, 3650.4, 1.344, 27, 13, 10.6, 14],
       "shape": "hip",
-      "wall": "#c9c3b2",
-      "roof": "#55504d",
+      "wall": "#cdb983",
+      "roof": "#7e8482",
       "street": "l1",
       "parts": {
+        "plinth": 0.12,
+        "wallKind": 5,
+        "cut": [1, 1, 2.5, 1],
         "fronts": {
           "l1": {
             "cornice": true,
             "quoins": true,
-            "bands": [
-              3.5
-            ],
-            "frame": "#cfc9ba",
+            "frame": "#d9cba4",
+            "base": [3.55, "#928d86", 5],
+            "bands": [3.55],
             "floors": [
-              [
-                4.3,
-                1.9,
-                1.15,
-                9,
-                "hood"
-              ],
-              [
-                7.7,
-                1.7,
-                1.15,
-                9,
-                "plain"
-              ]
+              [4.45, 2, 1.15, [1.8, 4.7, 7.8, 11, 14.4, 17.9, 21.7]],
+              [7.7, 2, 1.15, [1.8, 4.7, 7.8, 11, 14.4, 17.9, 21.7]]
             ],
             "shop": {
               "high": 3.1,
+              "wood": "#4a4642",
+              "goods": "clothes",
               "openings": [
-                [
-                  "W",
-                  0.5,
-                  3.66
-                ],
-                [
-                  "D",
-                  4.11,
-                  5.26
-                ],
-                [
-                  "W",
-                  5.71,
-                  8.87
-                ],
-                [
-                  "W",
-                  9.32,
-                  12.47
-                ],
-                [
-                  "D",
-                  12.93,
-                  14.08
-                ],
-                [
-                  "W",
-                  14.53,
-                  17.68
-                ],
-                [
-                  "W",
-                  18.13,
-                  21.29
-                ],
-                [
-                  "D",
-                  21.74,
-                  22.89
-                ],
-                [
-                  "W",
-                  23.34,
-                  26.5
-                ]
-              ],
-              "wood": "#4a3a2c",
-              "goods": "clothes"
+                ["W", 0.9, 3.1],
+                ["D", 4.3, 5.5],
+                ["W", 7, 9.4, 0.55, "food"],
+                ["D", 10.6, 11.9],
+                ["W", 12.7, 16.2, 0.55, "food"],
+                ["W", 17.1, 18],
+                ["D", 18.2, 19.3],
+                ["W", 20.4, 23.6, 0.55, "cakes"]
+              ]
             },
             "awnings": [
-              [
-                0.6,
-                6.8,
-                3.25,
-                "#c8c2b0",
-                "#7b3a30"
-              ],
-              [
-                14,
-                20,
-                3.25,
-                "#c8c2b0",
-                "#7b3a30"
-              ]
+              [12.5, 16.4, 3.2, "#b08a4e"],
+              [20.2, 23.8, 3.2, "#d99a90", "#efe2d2"]
             ]
+          },
+          "c": {
+            "cornice": true,
+            "frame": "#d9cba4",
+            "base": [3.55, "#928d86", 5],
+            "bands": [3.55],
+            "floors": [
+              [4.45, 2, 1.15, 1],
+              [7.7, 2, 1.15, 1]
+            ],
+            "shop": {
+              "high": 3.1,
+              "wood": "#4a4642",
+              "openings": [["D", 1.05, 2.5]]
+            },
+            "signs": [["Kaffistova", 0.2, 3.3, 6.62, 0.85, null, "#9c2a2c", "script"]]
           },
           "g1": {
             "cornice": true,
-            "quoins": true,
-            "bands": [
-              3.5
-            ],
-            "frame": "#cfc9ba",
+            "frame": "#d9cba4",
+            "base": [3.55, "#928d86", 5],
+            "bands": [3.55],
             "floors": [
-              [
-                4.3,
-                1.9,
-                1.15,
-                4,
-                "hood"
-              ],
-              [
-                7.7,
-                1.7,
-                1.15,
-                4,
-                "plain"
-              ]
+              [4.45, 2, 1.15, [4.2, 6.8, 9.4]],
+              [7.7, 2, 1.15, [4.2, 6.8, 9.4]]
             ],
             "shop": {
               "high": 3.1,
+              "wood": "#4a4642",
+              "goods": "food",
               "openings": [
-                [
-                  "W",
-                  0.5,
-                  4.66
-                ],
-                [
-                  "D",
-                  5.92,
-                  7.07
-                ],
-                [
-                  "W",
-                  8.34,
-                  12.5
-                ]
-              ],
-              "wood": "#4a3a2c",
-              "goods": "food"
+                ["W", 3, 5.4],
+                ["W", 6, 8.4]
+              ]
             }
           }
-        },
-        "plinth": 0.12,
-        "wallKind": 5
+        }
       },
       "walls": {
         "l-1": [
-          [
-            "T",
-            0.071,
-            1
-          ],
-          [
-            "T",
-            0.214,
-            1
-          ],
-          [
-            "T",
-            0.357,
-            1
-          ],
-          [
-            "T",
-            0.5,
-            1
-          ],
-          [
-            "T",
-            0.643,
-            1
-          ],
-          [
-            "T",
-            0.786,
-            1
-          ],
-          [
-            "T",
-            0.929,
-            1
-          ],
-          [
-            "T",
-            0.071,
-            4.3
-          ],
-          [
-            "T",
-            0.214,
-            4.3
-          ],
-          [
-            "T",
-            0.357,
-            4.3
-          ],
-          [
-            "T",
-            0.5,
-            4.3
-          ],
-          [
-            "T",
-            0.643,
-            4.3
-          ],
-          [
-            "T",
-            0.786,
-            4.3
-          ],
-          [
-            "T",
-            0.929,
-            4.3
-          ],
-          [
-            "T",
-            0.071,
-            7.7
-          ],
-          [
-            "T",
-            0.214,
-            7.7
-          ],
-          [
-            "T",
-            0.357,
-            7.7
-          ],
-          [
-            "T",
-            0.5,
-            7.7
-          ],
-          [
-            "T",
-            0.643,
-            7.7
-          ],
-          [
-            "T",
-            0.786,
-            7.7
-          ],
-          [
-            "T",
-            0.929,
-            7.7
-          ]
+          ["T", 0.071, 1],
+          ["T", 0.214, 1],
+          ["T", 0.357, 1],
+          ["T", 0.5, 1],
+          ["T", 0.643, 1],
+          ["T", 0.786, 1],
+          ["T", 0.929, 1],
+          ["T", 0.071, 4.3],
+          ["T", 0.214, 4.3],
+          ["T", 0.357, 4.3],
+          ["T", 0.5, 4.3],
+          ["T", 0.643, 4.3],
+          ["T", 0.786, 4.3],
+          ["T", 0.929, 4.3],
+          ["T", 0.071, 7.7],
+          ["T", 0.214, 7.7],
+          ["T", 0.357, 7.7],
+          ["T", 0.5, 7.7],
+          ["T", 0.643, 7.7],
+          ["T", 0.786, 7.7],
+          ["T", 0.929, 7.7]
         ],
         "g-1": [
-          [
-            "T",
-            0.167,
-            4.3
-          ],
-          [
-            "T",
-            0.5,
-            4.3
-          ],
-          [
-            "T",
-            0.833,
-            4.3
-          ],
-          [
-            "T",
-            0.167,
-            7.7
-          ],
-          [
-            "T",
-            0.5,
-            7.7
-          ],
-          [
-            "T",
-            0.833,
-            7.7
-          ]
+          ["T", 0.167, 4.3],
+          ["T", 0.5, 4.3],
+          ["T", 0.833, 4.3],
+          ["T", 0.167, 7.7],
+          ["T", 0.5, 7.7],
+          ["T", 0.833, 7.7]
         ]
       }
     },
     {
-      "box": [
-        1574,
-        3659.3,
-        -0.131,
-        20,
-        13,
-        11,
-        14
-      ],
+      "box": [1574, 3659.3, -0.131, 20, 13, 10.6, 14],
       "shape": "hip",
-      "wall": "#c9c3b2",
-      "roof": "#55504d",
+      "wall": "#cdb983",
+      "roof": "#7e8482",
       "street": "l-1",
       "parts": {
         "fronts": {
           "l-1": {
             "cornice": true,
-            "quoins": true,
-            "bands": [
-              3.5
-            ],
-            "frame": "#cfc9ba",
+            "quoins": false,
+            "bands": [3.5],
+            "frame": "#d9cba4",
             "floors": [
-              [
-                0.95,
-                1.8,
-                1.15,
-                7,
-                "plain"
-              ],
-              [
-                4.3,
-                1.9,
-                1.15,
-                7,
-                "hood"
-              ],
-              [
-                7.7,
-                1.7,
-                1.15,
-                7,
-                "plain"
-              ]
-            ]
+              [1, 1.7, 1.15, 7],
+              [4.45, 2, 1.15, 7],
+              [7.7, 2, 1.15, 7]
+            ],
+            "base": [3.55, "#928d86", 5]
           }
         },
         "plinth": 0.12,
@@ -371,129 +160,33 @@
       },
       "walls": {
         "l1": [
-          [
-            "T",
-            0.1,
-            1
-          ],
-          [
-            "T",
-            0.3,
-            1
-          ],
-          [
-            "T",
-            0.5,
-            1
-          ],
-          [
-            "T",
-            0.7,
-            1
-          ],
-          [
-            "T",
-            0.9,
-            1
-          ],
-          [
-            "T",
-            0.1,
-            4.3
-          ],
-          [
-            "T",
-            0.3,
-            4.3
-          ],
-          [
-            "T",
-            0.5,
-            4.3
-          ],
-          [
-            "T",
-            0.7,
-            4.3
-          ],
-          [
-            "T",
-            0.9,
-            4.3
-          ],
-          [
-            "T",
-            0.1,
-            7.7
-          ],
-          [
-            "T",
-            0.3,
-            7.7
-          ],
-          [
-            "T",
-            0.5,
-            7.7
-          ],
-          [
-            "T",
-            0.7,
-            7.7
-          ],
-          [
-            "T",
-            0.9,
-            7.7
-          ]
+          ["T", 0.1, 1],
+          ["T", 0.3, 1],
+          ["T", 0.5, 1],
+          ["T", 0.7, 1],
+          ["T", 0.9, 1],
+          ["T", 0.1, 4.3],
+          ["T", 0.3, 4.3],
+          ["T", 0.5, 4.3],
+          ["T", 0.7, 4.3],
+          ["T", 0.9, 4.3],
+          ["T", 0.1, 7.7],
+          ["T", 0.3, 7.7],
+          ["T", 0.5, 7.7],
+          ["T", 0.7, 7.7],
+          ["T", 0.9, 7.7]
         ],
         "g1": [],
         "g-1": [
-          [
-            "T",
-            0.167,
-            1
-          ],
-          [
-            "T",
-            0.5,
-            1
-          ],
-          [
-            "T",
-            0.833,
-            1
-          ],
-          [
-            "T",
-            0.167,
-            4.3
-          ],
-          [
-            "T",
-            0.5,
-            4.3
-          ],
-          [
-            "T",
-            0.833,
-            4.3
-          ],
-          [
-            "T",
-            0.167,
-            7.7
-          ],
-          [
-            "T",
-            0.5,
-            7.7
-          ],
-          [
-            "T",
-            0.833,
-            7.7
-          ]
+          ["T", 0.167, 1],
+          ["T", 0.5, 1],
+          ["T", 0.833, 1],
+          ["T", 0.167, 4.3],
+          ["T", 0.5, 4.3],
+          ["T", 0.833, 4.3],
+          ["T", 0.167, 7.7],
+          ["T", 0.5, 7.7],
+          ["T", 0.833, 7.7]
         ]
       }
     }
