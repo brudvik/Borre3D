@@ -1,0 +1,121 @@
+{
+  "id": "HORTEN-294",
+  "title": "Annie Skaus vei 2, hvitt hus på hjørnet",
+  "facts": [
+    "Hvitt trehus med lysegrått tak, blåmalt gavl og et lite karnapp mot hagen, bak hvitt gjerde rundt hjørnet",
+    "Uthuset med lyst tak sto innerst i Annie Skaus vei",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/fd4b889fda10321978fbc5a8327ad2de)",
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/910a3dd25c3af14954a928fa0d553016)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hvem som bodde i huset", "Når huset ble bygd", "Sidene som ikke synes på bildene, er antatt"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [808.9, 2340.6, -1.962, 10.4, 8.8, 4, 7.8],
+      "shape": "gable",
+      "wall": "#e4e2d8",
+      "roof": "#a5a39c",
+      "street": "l-1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "gableColour": "#9db7c6",
+        "chimneys": [[-1.6, 0.4, "brick"]],
+        "annexes": [],
+        "dormers": [
+          {
+            "at": -1,
+            "width": 3.6,
+            "sill": 4.1,
+            "eave": 5.5,
+            "ridge": 7.4,
+            "shape": "gable",
+            "features": [["T", 0.5, 4.55, 1.35, 1.2]],
+            "back": true
+          }
+        ],
+        "fronts": {
+          "l1": {
+            "floors": [[1.0, 1.1, 1.4, [1.9, 5.2, 8.5]]],
+            "frame": "#efebe0"
+          },
+          "l-1": {
+            "floors": [[1.0, 1.1, 1.4, [1.9, 5.2, 8.5]]],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [1.0, 1.1, 1.4, [2.4, 6.4]],
+              [3.9, 1.2, 1.05, [4.4]]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.6,
+              "wood": "#6b4a38",
+              "openings": [["D", 3.9, 4.9]]
+            }
+          },
+          "g1": {
+            "floors": [
+              [1.0, 1.1, 1.4, [2.4, 6.4]],
+              [3.9, 1.2, 1.05, [4.4]]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    },
+    {
+      "box": [794.6, 2345.3, 1.2, 5.8, 3.9, 2.5, 3.9],
+      "shape": "gable",
+      "wall": "#e4e2d8",
+      "roof": "#b5b2aa",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [],
+        "fronts": {
+          "l-1": {},
+          "l1": {
+            "floors": [],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.2,
+              "wood": "#5a4a3c",
+              "openings": [["D", 2.4, 3.3]]
+            }
+          },
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [814.4, 2344.9],
+          [817.4, 2343.6],
+          [817.6, 2340.6],
+          [812.4, 2331.6]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [812.4, 2331.6],
+          [802.0, 2336.0]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [["broadleaf", 800.4, 2333, 5]]
+  }
+}
