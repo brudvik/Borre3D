@@ -1,61 +1,86 @@
 {
   "id": "HORTEN-106",
-  "title": "Teglbygg med rødt og svart tak i Apotekergata",
+  "title": "Teglgården med rundt trappetårn i Apotekergata",
   "facts": [
-    "Høyt hus av tegl med bratt tak i rødt og svart, og to små arker",
-    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra 1964"
+    "Teglgård i to etasjer med svart og rødt tak, små arker og et trappetårn på baksiden",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960 og 30. september 1964, og målt i flyfotoet fra mai 1964"
   ],
   "sources": [
     "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/3272da8e357bcd063e8f620888ce6cb5)",
+    "Skråfoto fra Widerøe, 30. september 1964 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/2f962bf159eb44142364b377c2c9c633)",
     "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
   ],
-  "missing": ["Hva bygget ble brukt til"],
+  "missing": ["Hva bygget ble brukt til, og når det ble bygd", "Sidene som ikke synes på bildene, er antatt"],
   "basis": "drawn",
   "buildings": [
     {
-      "box": [1744.4, 3623, -0.72, 14.5, 10.5, 5.6, 9.6],
+      "box": [1744.4, 3623, -0.72, 14.5, 10.5, 6.3, 10],
       "shape": "gable",
-      "wall": "#7b5140",
-      "roof": "#5a3a3c",
+      "wall": "#8d5f4e",
+      "roof": "#4d3f44",
       "street": "l-1",
       "parts": {
-        "chimneys": [[-4, 0, "brick"]],
+        "chimneys": [
+          [-5, 1, "brick"],
+          [-3, 1, "brick"],
+          [3, 0, "brick"]
+        ],
         "plinth": 0.4,
         "wallKind": 6,
         "dormers": [
           {
-            "at": -2.6,
-            "width": 2.6,
-            "sill": 5.6,
-            "eave": 7.2,
-            "ridge": 8.5,
+            "at": 0.6,
+            "width": 2.3,
+            "sill": 6.2,
+            "eave": 7.9,
+            "ridge": 9.3,
             "shape": "gable",
-            "features": [["T", 0.5, 6.05, 1.35, 1]],
-            "roofColour": "#8c3438"
+            "features": [["T", 0.5, 6.65, 1.35, 1]],
+            "roofColour": "#97343b"
           },
           {
-            "at": 2.6,
-            "width": 2.6,
-            "sill": 5.6,
-            "eave": 7.2,
-            "ridge": 8.5,
+            "at": 3.8,
+            "width": 2.3,
+            "sill": 6.2,
+            "eave": 7.9,
+            "ridge": 9.3,
             "shape": "gable",
-            "features": [["T", 0.5, 6.05, 1.35, 1]],
-            "roofColour": "#8c3438"
+            "features": [["T", 0.5, 6.65, 1.35, 1]],
+            "roofColour": "#97343b"
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -2.9,
+            "to": -0.7,
+            "out": 1.3,
+            "high": 7.6,
+            "low": 6.6,
+            "roof": "gable",
+            "features": [
+              ["T", 0.5, 2.4, 1.4, 0.7],
+              ["T", 0.5, 5, 1.4, 0.7]
+            ]
           }
         ],
         "fronts": {
           "l1": {
             "floors": [
-              [1.0, 1.4, 1.1, 4],
-              [3.7, 1.3, 1, [2, 12.4]]
+              [1.0, 1.6, 1.05, [1.6, 3.4, 8.6, 10.4, 12.8]],
+              [4.1, 1.5, 1.0, [1.6, 3.4, 8.6, 10.4, 12.8]]
             ],
-            "frame": "#efebe0"
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.5,
+              "wood": "#5a3b28",
+              "openings": [["D", 2.1, 3]]
+            }
           },
           "l-1": {
             "floors": [
-              [1.0, 1.5, 1.1, [1.8, 4.6, 10, 12.8]],
-              [3.8, 1.3, 1.1, 4]
+              [1.0, 1.6, 1.1, [1.8, 4.6, 10, 12.8]],
+              [4.1, 1.5, 1.0, 5]
             ],
             "frame": "#efebe0",
             "shop": {
@@ -66,15 +91,15 @@
           },
           "g1": {
             "floors": [
-              [1.0, 1.5, 1.05, 2],
-              [3.8, 1.3, 1, 2]
+              [1.0, 1.6, 1.05, 2],
+              [4.1, 1.5, 1.0, 2]
             ],
             "frame": "#efebe0"
           },
           "g-1": {
             "floors": [
-              [1.0, 1.5, 1.05, 2],
-              [3.8, 1.3, 1, 2]
+              [1.0, 1.6, 1.05, 2],
+              [4.1, 1.5, 1.0, 2]
             ],
             "frame": "#efebe0"
           }
