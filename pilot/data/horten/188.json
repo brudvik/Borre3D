@@ -1,0 +1,211 @@
+{
+  "id": "HORTEN-188",
+  "title": "Storgata 48, Finn Hovlands Farvehandel",
+  "facts": [
+    "Gulmalt trehus med høyt teglrødt tak og tre piper, på hjørnet av Fergegata",
+    "Finn Hovland solgte maling og tapet på hjørnet fra 1961 til 1965",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ce96ae132965664a304eead402c5d1d3)",
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/4e35b7983ae90990184e43cf294bf42a)",
+    "Gjengangeren 2. mars 1964 og 11. juni 1964 (nb.no)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Når huset ble bygd",
+    "Fasadene mot Storgata og Fergegata er antatt",
+    "Skiltene er tegnet etter navnet i annonsene. Ingen bilder viser hvordan de så ut"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1515.8,
+        3305,
+        1.087,
+        17.2,
+        10.6,
+        6,
+        10
+      ],
+      "shape": "gable",
+      "wall": "#ddd09c",
+      "roof": "#8f5743",
+      "street": "l-1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            -6,
+            0.5,
+            "brick"
+          ],
+          [
+            -1.5,
+            0.5,
+            "brick"
+          ],
+          [
+            2.4,
+            0.5,
+            "brick"
+          ]
+        ],
+        "gableColour": "#cfc7a8",
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                3.9,
+                1.4,
+                1.05,
+                [
+                  1.6,
+                  4.4,
+                  7.2,
+                  10,
+                  12.8,
+                  15.6
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.9,
+              "wood": "#d3c591",
+              "openings": [
+                [
+                  "W",
+                  0.7,
+                  3.9
+                ],
+                [
+                  "D",
+                  4.4,
+                  5.4
+                ],
+                [
+                  "W",
+                  5.9,
+                  9.1
+                ],
+                [
+                  "w",
+                  10.4,
+                  11.6
+                ],
+                [
+                  "w",
+                  13.4,
+                  14.6
+                ]
+              ]
+            },
+            "signs": [
+              [
+                "FINN HOVLANDS FARVEHANDEL",
+                0.8,
+                9,
+                3.05,
+                0.5,
+                "#e9e2cb",
+                "#2f5f8a"
+              ]
+            ]
+          },
+          "g1": {
+            "floors": [
+              [
+                3.9,
+                1.4,
+                1.05,
+                [
+                  3,
+                  7.6
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.9,
+              "wood": "#d3c591",
+              "openings": [
+                [
+                  "W",
+                  6.6,
+                  9.8
+                ],
+                [
+                  "w",
+                  2.4,
+                  3.6
+                ]
+              ]
+            }
+          },
+          "l1": {
+            "floors": [
+              [
+                1.0,
+                1.4,
+                1.4,
+                [
+                  5.2,
+                  8.6,
+                  15.2
+                ]
+              ],
+              [
+                3.9,
+                1.4,
+                1.05,
+                [
+                  2.4,
+                  5.4,
+                  9,
+                  15.2
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.6,
+              "wood": "#6b4a38",
+              "openings": [
+                [
+                  "D",
+                  6.4,
+                  7.3
+                ]
+              ]
+            }
+          },
+          "g-1": {
+            "floors": [
+              [
+                1.0,
+                1.4,
+                1.4,
+                [
+                  3,
+                  7.6
+                ]
+              ],
+              [
+                5.6,
+                1.4,
+                1.05,
+                [
+                  5.3
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ]
+}
