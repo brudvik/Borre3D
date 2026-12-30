@@ -1,0 +1,71 @@
+{
+  "id": "HORTEN-098",
+  "title": "Gult hus på hjørnet av Langgata og Anders Jørgensens gate",
+  "facts": [
+    "Gult hus i to etasjer med brunt tegltak og gavl mot hagen",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/3272da8e357bcd063e8f620888ce6cb5)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hvem som bodde i huset, og når det ble bygd", "Sidene som ikke synes på bildet, er antatt"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [1747.6, 3563.4, 0.86, 14.5, 8, 5.4, 9],
+      "shape": "gable",
+      "wall": "#dfc878",
+      "roof": "#74483c",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [-2, 0, "brick"],
+          [4, 0.5, "brick"]
+        ],
+        "dormers": [
+          {
+            "at": -4.6,
+            "width": 5.6,
+            "sill": 5.2,
+            "eave": 6.2,
+            "ridge": 8.6,
+            "shape": "gable",
+            "features": [["T", 0.5, 5.65, 1.35, 1]]
+          }
+        ],
+        "fronts": {
+          "l1": {
+            "floors": [
+              [1.0, 1.4, 1.05, [2.6, 5.4, 10, 13.6]],
+              [3.8, 1.4, 1, [2.6, 5.4, 10, 13.6]]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [1.0, 1.5, 1.05, 2],
+              [3.8, 1.4, 1, 2]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [1.0, 1.5, 1.05, 2],
+              [3.8, 1.4, 1, 2]
+            ],
+            "frame": "#efebe0"
+          },
+          "l-1": {
+            "floors": [
+              [1.0, 1.5, 1.05, 4],
+              [3.8, 1.4, 1, 4]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ]
+}
