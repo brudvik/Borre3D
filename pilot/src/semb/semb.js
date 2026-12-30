@@ -1,0 +1,11 @@
+/**
+ * @file Builds what is drawn by hand at Semb hovedgård. The ordinary houses there have files in `data/semb`.
+ */
+import { buildManor } from './manor.js';
+
+/**
+ * Builds the landmark by Borrevannet.
+ */
+export function buildSemb() {
+  buildManor();
+}

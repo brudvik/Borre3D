@@ -42,7 +42,7 @@ def add_yards(channels, config, area):
                                       if (surface == "asphalt") == is_paved]) / 255.
         edge = cv2.resize(edge_distance(yards, canvas.scale).astype("f4"), size, interpolation=cv2.INTER_AREA)
         channels[..., channel] = np.maximum(channels[..., channel], edge)
-    mown = canvas.draw_polygons([outline for outline, _ in config["lawns"] + config["mown"]])
+    mown = canvas.draw_polygons([outline for outline, _ in config["lawns"] + config.get("mown", [])])
     mown = cv2.resize(mown, size, interpolation=cv2.INTER_AREA) > 127
     channels[mown & (channels[..., 1:].max(-1) < .3), 0] = MOWN
     return channels

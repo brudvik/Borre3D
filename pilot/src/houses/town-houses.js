@@ -6,6 +6,7 @@ import { obstacles } from '../core/meshes.js';
 import { state } from '../core/state.js';
 import { buildBastoy } from '../bastoy/bastoy.js';
 import { buildHortenTown } from '../horten/horten-town.js';
+import { buildSemb } from '../semb/semb.js';
 import { buildTownLandmarks } from '../landmarks/town-landmarks.js';
 import { buildSimpleHouses } from './distant-houses.js';
 import { ROOF_COLOURS, WALL_COLOURS, flushSharedTiles, sharedTileKey } from './house-types.js';
@@ -75,6 +76,7 @@ export function buildTown() {
   buildTownLandmarks();
   buildHortenTown();
   buildBastoy();
+  buildSemb();
   const detailed = flushSharedTiles();
   for (const [key, { x, y, houses }] of simple)
     townTiles.push({
