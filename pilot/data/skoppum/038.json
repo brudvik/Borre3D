@@ -1,0 +1,27 @@
+{
+  "id": "SKOPPUM-038",
+  "title": "Hus med nesten flatt tak",
+  "facts": ["Bredt, lyst hus med lavt tak og pipe midt på, ved lange bed mot veien"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "address": "Pauliveien 11",
+  "property": "46/57",
+  "buildings": [
+    {
+      "box": [-2846.1, 466.7, -0.105, 12.4, 10.4, 3.4, 5.2],
+      "shape": "hip",
+      "wall": "#e2ddcd",
+      "roof": "#aca9a1",
+      "parts": { "plinth": 0.5, "chimneys": [[-0.7, -0.4, "brick"]] }
+    }
+  ],
+  "garden": {
+    "hedges": [[[[-2861.9, 479], [-2866.4, 449]], 0.9, 0.7]],
+    "beds": [[[[-2862.4, 487], [-2842.4, 485]], 1.2], [[[-2862.4, 482.5], [-2842.4, 480.8]], 1.2]]
+  },
+  "replaces": [[-2845.3, 466.2]]
+}
