@@ -1,0 +1,35 @@
+{
+  "id": "SKOPPUM-031",
+  "title": "Lyst hus i Pauliveien",
+  "facts": ["Hus med lyst tak, og et lite uthus bak", "Grunnmuren til et nytt hus sto åpen på nabotomta mot øst"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "address": "Pauliveien 21",
+  "property": "46/67",
+  "buildings": [
+    {
+      "box": [-2826.4, 664.7, 1.728, 10.8, 11.8, 4, 7],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#aca9a1",
+      "parts": { "plinth": 0.6, "chimneys": [[0.2, -0.4, "brick"]] }
+    },
+    {
+      "box": [-2830.6, 672.6, 0.14, 4.2, 2.6, 2.1, 3],
+      "shape": "gable",
+      "wall": "#6f3230",
+      "roof": "#aca9a1",
+      "isOutbuilding": true
+    }
+  ],
+  "garden": {
+    "fences": [
+      [[[-2805.7, 662.7], [-2805.7, 671.4], [-2797.6, 671.8], [-2797.4, 663], [-2805.7, 662.7]], "footing", 0.5]
+    ]
+  },
+  "replaces": [[-2825.8, 666.3]]
+}
