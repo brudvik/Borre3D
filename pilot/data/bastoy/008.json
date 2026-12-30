@@ -1,0 +1,102 @@
+{
+  "id": "BASTOY-008",
+  "title": "Snekkerverkstedet",
+  "facts": [
+    "Verksted i to etasjer, med to fløyer og store vinduer mot sør",
+    "Guttene på skolen fikk opplæring i snekring, og skolen hadde også verksteder for rørlegging, elektrisk arbeid og skomakeri",
+    "Brant ned i 2009"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Fargefoto fra Widerøe, 9. august 1965 (157699 og 157700, Nasjonalbiblioteket, falt i det fri)",
+    "Fargefoto fra Widerøe, 1970 (204252, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 16. juni 1951 (032159 og 032160, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 1947 (BK-4027, Nasjonalbiblioteket, falt i det fri)",
+    "Statsbyggs verneplan for Bastøy fengsel (kompleks 2574, regjeringen.no)"
+  ],
+  "missing": [
+    "Hvilke andre verksteder som var i huset",
+    "Fargene er fra august 1965, året etter dagen modellen viser"
+  ],
+  "basis": "photo",
+  "colours": "Hvit mur nede, rødbrunt panel oppe og tegltak",
+  "buildings": [
+    {
+      "box": [3859.3, -454.8, 1.571, 21.6, 7.6, 5.5, 8.4],
+      "shape": "gable",
+      "wall": "#9d4a33",
+      "roof": "#70433e",
+      "parts": {
+        "plinth": 0.3,
+        "boarded": true,
+        "lower": {
+          "to": 2.9,
+          "colour": "#e6e4dc"
+        },
+        "chimneys": [[4, 0, "brick"]]
+      },
+      "walls": {
+        "g-1": [
+          ["S", 0.5, 0.9, 1.8, 1.4],
+          ["G", 0.5, 3.7, 2.7, 1.4]
+        ],
+        "g1": [["T", 0.5, 3.8, 1.2, 1.3]],
+        "l1": [
+          ["T", 0.1, 3.9, 1.2, 1.2],
+          ["T", 0.233, 3.9, 1.2, 1.2],
+          ["T", 0.366, 3.9, 1.2, 1.2],
+          ["T", 0.499, 3.9, 1.2, 1.2],
+          ["T", 0.632, 3.9, 1.2, 1.2],
+          ["T", 0.765, 3.9, 1.2, 1.2],
+          ["T", 0.898, 3.9, 1.2, 1.2],
+          ["T", 0.1, 1, 1.2, 1.2],
+          ["T", 0.233, 1, 1.2, 1.2],
+          ["T", 0.366, 1, 1.2, 1.2],
+          ["T", 0.499, 1, 1.2, 1.2],
+          ["T", 0.632, 1, 1.2, 1.2],
+          ["T", 0.765, 1, 1.2, 1.2],
+          ["T", 0.898, 1, 1.2, 1.2]
+        ],
+        "l-1": [
+          ["D", 0.55, 0.3],
+          ["T", 0.7, 1, 1.2, 1.2],
+          ["T", 0.9, 1, 1.2, 1.2],
+          ["T", 0.5, 3.9, 1.2, 1.2],
+          ["T", 0.7, 3.9, 1.2, 1.2],
+          ["T", 0.9, 3.9, 1.2, 1.2]
+        ]
+      }
+    },
+    {
+      "box": [3852.6, -447.2, 0, 6, 7.4, 5.5, 8.2],
+      "shape": "gable",
+      "wall": "#8a3a34",
+      "roof": "#70433e",
+      "parts": {
+        "plinth": 0.3,
+        "boarded": true,
+        "lower": {
+          "to": 2.9,
+          "colour": "#e6e4dc"
+        },
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.5, 1, 1.9, 1.3],
+          ["G", 0.5, 3.9, 1.9, 1.1]
+        ],
+        "l-1": [
+          ["T", 0.5, 1],
+          ["T", 0.5, 3.9]
+        ],
+        "g-1": [
+          ["T", 0.3, 1],
+          ["T", 0.7, 1],
+          ["G", 0.5, 3.8, 2.4, 1.3]
+        ],
+        "g1": []
+      }
+    }
+  ]
+}
