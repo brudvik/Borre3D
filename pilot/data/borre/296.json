@@ -18,7 +18,12 @@
       "shape": "gable",
       "wall": "#8f8a7d",
       "roof": "#514e4c",
-      "parts": { "plinth": 0.7 }
+      "parts": {
+        "plinth": 0.7
+      }
     }
-  ]
+  ],
+  "garden": {
+    "isNew": true
+  }
 }
