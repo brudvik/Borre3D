@@ -9,6 +9,7 @@ import { addBrokenRoof, brokenProfile } from './broken-roofs.js';
 import { addDormer } from './dormers.js';
 import { assumedFeatures } from './assumed-features.js';
 import { addFlatRoof } from './flat-roof.js';
+import { addCutRoof, addCutWalls, cutCornerWall } from './cut-corners.js';
 import { cutProfile } from './half-hips.js';
 import { foundationDepth, plinthKind, stepsBegin } from './footing.js';
 import { FACADES, OLD_HOUSE, OUTBUILDING, ROOF_COLOURS, WALL_COLOURS, sharedTile } from './house-types.js';
@@ -82,6 +83,7 @@ function describe(record, parts, drawn) {
     isHipped: record.shape == 'hip' || !!parts.flat,
     isLean, // one slope, highest at the wall l1
     halfHip: parts.halfHip,
+    cut: parts.cut,
     isOutbuilding,
     // nobody has curtains and potted plants in a barn
     isBare: isOutbuilding,
@@ -153,7 +155,7 @@ function buildHouseWalls(house, gableColour) {
 function addTrim(house) {
   const { build, name, length, width, halfWidth, eaves, ridge, slope, plinth, overhang } = house,
     { isOutbuilding, isOld, isHipped, hash, trim } = house;
-  if ((!isOutbuilding && (isOld || hash % 2)) || /laave|n_g_/.test(name))
+  if (!house.cut && ((!isOutbuilding && (isOld || hash % 2)) || /laave|n_g_/.test(name)))
     for (const e of [-1, 1])
       for (const f of [-1, 1]) {
         build.box(
@@ -232,8 +234,10 @@ export function buildHouse(record, parts = PARTS[record.name] || {}, drawn = FAC
     { build, length, ridge, halfWidth, eaves, photoSide, gableSide, isHipped, wallMat, roofMat } = house;
   const wings = parts.wings ?? (record.dormers || []),
     openings = (side) => openingsInEaves(house, { ...parts, wings }, side);
-  buildHouseWalls(house, parts.gableColour);
+  if (house.cut) addCutWalls(house);
+  else buildHouseWalls(house, parts.gableColour);
   if (parts.flat) addFlatRoof(house, parts.flat);
+  else if (house.cut) addCutRoof(house);
   else if (house.knee) addBrokenRoof(house, openings);
   else if (isHipped) addHippedRoof(house);
   else if (house.isLean) addLeanRoof(house);
@@ -272,6 +276,7 @@ export function buildHouse(record, parts = PARTS[record.name] || {}, drawn = FAC
         if (known || !isBehindPart(house, parts, face, side, feature[1]))
           addFeature(house, face, side, feature);
     }
+  if (parts.fronts?.c) addStreetFront(cutCornerWall(house), 'l1', parts.fronts.c);
   addChimneys(house, parts.chimneys);
   // ventilation cowls on the large barns
   if (/laave/.test(name) && length > 11)

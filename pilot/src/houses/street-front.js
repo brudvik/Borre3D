@@ -101,6 +101,7 @@ function raiseRoundDormer(house, key, [at, wide, low, high], frame) {
 export function addStreetFront(house, key, front) {
   const board = drawingBoard(house, key);
   const { box, long } = board;
+  const [start, end] = board.span;
   const { trim, eaves } = house;
   const frame = front.frame ? paint(front.frame) : trim;
   for (const [sill, high, wide, places, style = 'plain'] of front.floors ?? []) {
@@ -111,27 +112,27 @@ export function addStreetFront(house, key, front) {
   }
   if (front.base) {
     const [high, colour, kind = 5] = front.base;
-    box(0, long, 0, high, 0.05, paint(colour, { kind }), 0.01);
+    box(start, end, 0, high, 0.05, paint(colour, { kind }), 0.01);
   }
   if (front.shop) drawShop(board, front.shop);
   for (const [a, b, low, out, colour] of front.canopies ?? [])
     box(a, b, low, low + 0.22, out, paint(colour), out / 2);
   for (const low of front.bands ?? []) {
-    box(-0.05, long + 0.05, low, low + 0.2, 0.08, frame, 0.04);
-    box(-0.1, long + 0.1, low + 0.2, low + 0.28, 0.18, frame, 0.08);
+    box(start - 0.05, end + 0.05, low, low + 0.2, 0.08, frame, 0.04);
+    box(start - 0.1, end + 0.1, low + 0.2, low + 0.28, 0.18, frame, 0.08);
   }
   if (front.cornice) {
-    box(-0.05, long + 0.05, eaves - 0.62, eaves - 0.42, 0.08, frame, 0.04);
-    for (let at = 0.3; at < long; at += 0.6)
+    box(start - 0.05, end + 0.05, eaves - 0.62, eaves - 0.42, 0.08, frame, 0.04);
+    for (let at = start + 0.3; at < end; at += 0.6)
       box(at - 0.09, at + 0.09, eaves - 0.42, eaves - 0.2, 0.26, frame, 0.13);
-    box(-0.12, long + 0.12, eaves - 0.2, eaves - 0.04, 0.4, frame, 0.2);
+    box(start - 0.12, end + 0.12, eaves - 0.2, eaves - 0.04, 0.4, frame, 0.2);
   }
   const from = front.bands?.[0] ?? 0.4;
   if (front.quoins)
     for (let low = from + 0.35, i = 0; low < eaves - 0.9; low += 0.42, i++) {
       const wide = i % 2 ? 0.62 : 0.42;
-      box(0.01, wide, low, low + 0.36, 0.06, frame, 0.03);
-      box(long - wide, long - 0.01, low, low + 0.36, 0.06, frame, 0.03);
+      box(start + 0.01, start + wide, low, low + 0.36, 0.06, frame, 0.03);
+      box(end - wide, end - 0.01, low, low + 0.36, 0.06, frame, 0.03);
     }
   for (const at of front.pilasters ?? []) {
     box(at - 0.22, at + 0.22, from + 0.28, eaves - 0.62, 0.1, frame, 0.05);

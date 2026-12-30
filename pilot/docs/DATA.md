@@ -78,9 +78,12 @@ A front has shop windows, doors and awnings, and these keys, all counted from th
   wall, in the font `script`, `plain` or `serif`
 - `roofSigns`: `[text, from, to, metres above the wall, height, colour, font, metres in from the wall]`, on a frame
 - `base`: `[height, colour, kind]`, for a ground floor of another material
-- `shop.openings`: `[kind, from, to]`, where the kind is `W` shop window, `D` door, `G` gateway, `P` a pair of large
+- `shop.openings`: `[kind, from, to, sill, goods]`, where the last two may be left out, and the kind is `W` shop window, `D` door, `G` gateway, `P` a pair of large
   doors or `w` ordinary window
 - `canopies`: `[from, to, low, out, colour]`
+
+A hipped house may have a cut corner, as at the crossings in Storgata: `parts.cut` is `[end, side, metres]`, and the front
+`c` is the corner itself, counted from its left.
 
 A building with the shape `flat` has a real flat roof with `parts.flat` (`src/houses/flat-roof.js`): `edge`, `high` and
 `over` for the edge, and `hats` for rooms on the roof, `[X, Z, length, width, height, colour]`.

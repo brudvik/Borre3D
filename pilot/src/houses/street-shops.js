@@ -72,10 +72,10 @@ function drawLargeDoors({ house, box }, from, to, high, timber) {
  * @param {Object} shop - from the file
  */
 export function drawShop(board, { high = 3, openings, wood = '#3f4a3f', wall, goods = 'food' }) {
-  const { house, box, long } = board;
+  const { house, box, span } = board;
   const timber = paint(wood, { kind: 1 });
-  if (wall) box(0.02, long - 0.02, 0.05, high + 0.3, 0.05, paint(wall, { kind: 2 }), 0.015);
-  for (const [kind, from, to, sill = 0.55] of openings) {
+  if (wall) box(span[0] + 0.02, span[1] - 0.02, 0.05, high + 0.3, 0.05, paint(wall, { kind: 2 }), 0.015);
+  for (const [kind, from, to, sill = 0.55, stock = goods] of openings) {
     if (kind == 'w') {
       drawTownWindow(board, [(from + to) / 2, 0.95, to - from, 1.6], 'plain', house.frameMat);
       continue;
@@ -91,7 +91,7 @@ export function drawShop(board, { high = 3, openings, wood = '#3f4a3f', wall, go
     }
     box(from - 0.12, to + 0.12, kind == 'D' ? 0 : sill - 0.3, high, 0.08, timber, 0.04);
     if (kind == 'W') {
-      box(from, to, sill, high - 0.12, 0.05, shopGlass(goods), 0.07);
+      box(from, to, sill, high - 0.12, 0.05, shopGlass(stock), 0.07);
       box(from, to, high - 0.75, high - 0.69, 0.05, timber, 0.09);
       if (to - from > 2.4)
         box((from + to) / 2 - 0.04, (from + to) / 2 + 0.04, sill, high - 0.12, 0.05, timber, 0.09);

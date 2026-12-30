@@ -6,6 +6,20 @@ import { windowMaterial } from '../core/window-glass.js';
 import { place, wallPoint } from './wall-geometry.js';
 
 /**
+ * Where a front begins and ends, in metres from the left. A cut corner takes some of it.
+ *
+ * @param {Object} house - measurements and materials of the house
+ * @param {string} face - `l` or `g`
+ * @param {number} side - 1 or -1
+ * @param {number} long - the length of the whole wall
+ */
+function frontSpan({ cut }, face, side, long) {
+  if (!cut || cut[face == 'l' ? 1 : 0] != side) return [0, long];
+  const isRight = face == 'l' ? cut[0] == side : cut[1] != side;
+  return isRight ? [0, long - cut[2]] : [cut[2], long];
+}
+
+/**
  * One side of a house as a drawing board: metres from the left corner seen from the street, height, and distance out.
  *
  * @param {Object} house - measurements and materials of the house
@@ -19,6 +33,7 @@ export function drawingBoard(house, key) {
   return {
     house,
     long,
+    span: frontSpan(house, face, side, long),
     turn,
     box: (from, to, low, high, depth, mat, out = 0) =>
       place(house, face, side, (from + to) / 2 / long, to - from, high - low, depth, mat, low, out),

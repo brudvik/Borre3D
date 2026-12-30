@@ -4,6 +4,7 @@
  */
 import { canvasTexture } from '../core/materials.js';
 import { createRandom } from '../core/random.js';
+import { SHOP_GOODS } from './shop-goods.js';
 import { patchMaterial } from '../shading/patch-material.js';
 
 /** Lamps in the window, lit when it is dark. */
@@ -77,13 +78,13 @@ function drawBooks(c, random) {
     }
 }
 
-/** The three kinds of windows, made on first use. */
+/** The kinds of windows, made on first use. */
 const displays = {};
 
 /**
  * The glass of a shop window.
  *
- * @param {string} goods - `food`, `clothes` or `books`
+ * @param {string} goods - `food`, `clothes`, `books` or one of the kinds in shop-goods.js
  */
 export function shopGlass(goods) {
   displays[goods] ??= (() => {
@@ -94,7 +95,7 @@ export function shopGlass(goods) {
       back.addColorStop(1, '#54493b');
       c.fillStyle = back;
       c.fillRect(0, 0, WIDE, HIGH);
-      ({ food: drawGroceries, clothes: drawClothes, books: drawBooks })[goods](c, random);
+      ({ food: drawGroceries, clothes: drawClothes, books: drawBooks, ...SHOP_GOODS })[goods](c, random);
       // the street is brighter than the shop, and the glass shows some of it
       const sheen = c.createLinearGradient(0, 0, WIDE, HIGH);
       sheen.addColorStop(0, 'rgba(150,170,180,.28)');
