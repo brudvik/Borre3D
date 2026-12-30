@@ -50,7 +50,6 @@
         "annexes": [
           {
             "face": "g",
-            "back": true,
             "from": -2.4,
             "to": 2.4,
             "out": 1.9,
