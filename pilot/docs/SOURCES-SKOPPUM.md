@@ -30,11 +30,13 @@ What the model shows at Skoppum, where it is from, and what is assumed. The vill
   the name on the gable, and two chimneys on the house behind.
 - **In the aerial photo of 1964**: the narrow platform between the main line and the passing track, the hut in the north,
   two dark sheds by the Horten line, and the light front of the loading ramp. That the open, light place between the
-  sheds was gravel, that the ramp was stone, and what the sheds were used for, is assumed or unknown.
+  sheds was gravel, that the ramp was stone, and what the sheds were used for, is assumed or unknown. A tiny hut stood
+  between the tracks and the road, 110 metres south of the platform. No wagons stood on the tracks that day, so none are
+  shown.
 
 ## The houses (SKOPPUM-002 and up)
 
-- **Where they stood**: walls and roofs of 93 places are measured in the aerial photo of 18 May 1964. The roof is where
+- **Where they stood**: walls and roofs of 94 places are measured in the aerial photo of 18 May 1964. The roof is where
   the light falls on it, and the length of the shadow gives the height, within about half a metre.
 - **What they looked like**: aerial photos from the side by Widerøe (National Library of Norway, public domain), from
   1950, 1951 and 1956. The camera of each photo was found from points that are known on the ground, so that a house in
@@ -46,7 +48,7 @@ What the model shows at Skoppum, where it is from, and what is assumed. The vill
   the other along the road, and tells of the power company, Ysterisalen, Borreborg, Jahresalen, Skytterplanen and
   Sande mølle. The addresses are those of today (Kartverket, CC BY 4.0), found by the nearest house number.
 - **Unknown**: where the chapel Evangeliesalen from 1932 stood, what many of the sheds were used for, and the year when
-  most of the houses were built. The houses at Sande sag are still simple ones from the map.
+  most of the houses were built. The three buildings in the far north-east are still simple ones from the map.
 - **Borreborg** stands under trees in the photo. Its length, roof and chimneys are measured, and the portal and the high
   windows follow the description in the book.
 
@@ -56,8 +58,11 @@ What the model shows at Skoppum, where it is from, and what is assumed. The vill
   banks of today. The level of the water, 21.5 metres above the sea, is read off the banks and may be half a metre off.
 - **Sande mølle** (SKOPPUM-091) is drawn after a photo from the side of 3 September 1956. In 1964 the roofs were light, as
   if new. The mill ran until 1971, says the book.
+- **Sande sag** (SKOPPUM-095): the long mill building, the two sheds, the dwelling and the rows of stacks lie in the
+  photo of 1964. That the long, narrow sheds were for drying planks, how high the stacks were, and all walls, are
+  assumed. That it was a sawmill until late in the 1960s is from the book.
 - By the mill and south of it, today's photo hid the one of 1964 on norgeibilder.no. The ground there follows a coarser
-  copy of the same photo, and the southern part of the road to the mill is assumed.
+  copy of the same photo, and so does the road to the mill, past the stacks of the sawmill.
 
 ## Along the roads
 

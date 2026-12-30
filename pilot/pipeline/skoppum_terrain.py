@@ -21,6 +21,7 @@ WEST_EDGE = -2780  # metres: the ground of west_terrain.py begins here
 TRACKS = "railway", *STATION_TRACKS
 AROUND_BRIDGE = 13  # metres from a bridge where the ground is left as it is today
 OPENING = 12  # metres around an underpass where the laser saw the road and not the track
+MAIN_ROADS = "sandeveien", "stasjonsveien"
 TRACK_ROOM = 5  # metres from the middle of a track that belong to the railway
 
 
@@ -35,6 +36,14 @@ def _away_from_bridges(points, bridges):
     """Which points of a road are so far from every bridge that the ground may be made even."""
     away = [np.hypot(points[:, 0] - x, points[:, 1] - y) for x, y in (bridge["at"] for bridge in bridges)]
     return np.min(away, axis=0) > AROUND_BRIDGE
+
+
+def _pave(heights, points, level, half_width):
+    """Give a main road its own surface back, where a narrow road beside it was dug down along its edge."""
+    rows, columns = np.nonzero(AREA.stroke(points[::8], 2 * half_width + 4) > .5)
+    distance, nearest = cKDTree(points).query(np.c_[AREA.west + columns, AREA.north - rows])
+    share = np.clip(half_width + 1 - distance, 0, 1)
+    heights[rows, columns] = heights[rows, columns] * (1 - share) + level[nearest] * share
 
 
 def _lay_tracks(heights, today, config, west):
@@ -67,17 +76,23 @@ def skoppum_ground():
     dig_ponds(heights, AREA, config["ponds"])
     before = heights.copy()
     through = {bridge["road"] for bridge in config["bridges"] if bridge["over"] == "road"}
-    roads = {}
+    roads, main = {}, []
     for name, line, width, _ in own_roads():
         points, angles = dense(line)
         if len(points) < 5:
             continue
         level = levels_along(today if name in through else heights, points, config["unknownLevels"], AREA,
                              even=3 if name in through else 9)
-        keep = _away_from_bridges(points, config["bridges"])
+        # the main road runs past the underpasses, and only the bridge over the railway carries it
+        keep = _away_from_bridges(points, [bridge for bridge in config["bridges"]
+                                           if name not in MAIN_ROADS or bridge["over"] == "railway"])
         if keep.sum() > 5:
             grade(heights, points[keep], level[keep], width / 2 + .5, AREA)
         roads.setdefault(name, []).append((points, angles, level, width))
+        if name in MAIN_ROADS:
+            main.append((points[keep], level[keep], width / 2))
+    for points, level, half_width in main:
+        _pave(heights, points, level, half_width)
     # the railway was there first: the roads do not dig into its bed
     beds = np.vstack([points for points, _, _ in tracks.values()])
     near = AREA.stroke(tracks["mainLine"][0][::8], 60) + AREA.stroke(tracks["railway"][0][::8], 60) > .5

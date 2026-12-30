@@ -57,6 +57,7 @@ const NARROW = [
   { at: [-964.4, 68.6], reach: 26, speed: 4, hasHorn: true },
   { at: [-1813, 497], reach: 30, speed: 5 },
   { at: [-2316, 478.5], reach: 18, speed: 6 },
+  { at: [-2651, 895], reach: 26, speed: 6 },
 ];
 
 /**
