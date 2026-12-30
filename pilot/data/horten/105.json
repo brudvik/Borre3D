@@ -1,0 +1,92 @@
+{
+  "id": "HORTEN-105",
+  "title": "Gulhvitt hus i øvre Apotekergata",
+  "facts": [
+    "Gulhvitt trehus med brunt tegltak, ark mot gata og gavl mot havna",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/3272da8e357bcd063e8f620888ce6cb5)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hvem som bodde i huset, og når det ble bygd", "Sidene som ikke synes på bildet, er antatt"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [1744.6, 3651.4, -0.75, 13.5, 8.8, 4.3, 8.4],
+      "shape": "gable",
+      "wall": "#ddd0a8",
+      "roof": "#6d4d45",
+      "street": "l1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [-2, 0, "brick"],
+          [2, 0, "brick"]
+        ],
+        "dormers": [
+          {
+            "at": -2,
+            "width": 4.2,
+            "sill": 4,
+            "eave": 5.8,
+            "ridge": 7.8,
+            "shape": "gable",
+            "features": [["T", 0.5, 4.45, 1.35, 1.1]]
+          }
+        ],
+        "fronts": {
+          "l1": {
+            "floors": [[1.0, 1.5, 1.05, [1.8, 4.4, 9.2, 12.6]]],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [1.0, 1.5, 1.1, [4.3]],
+              [4.7, 1.3, 1.1, [4.3]]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [[1.0, 1.5, 1.05, 2]],
+            "frame": "#efebe0"
+          },
+          "l-1": {
+            "floors": [[1.0, 1.5, 1.05, 4]],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    },
+    {
+      "box": [1735.6, 3661.2, -0.75, 8.6, 7.8, 4, 7.4],
+      "shape": "gable",
+      "wall": "#d4c79f",
+      "roof": "#4d4349",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [[0, 0, "brick"]],
+        "fronts": {
+          "l1": {
+            "floors": [[1.0, 1.5, 1.05, 2]],
+            "frame": "#efebe0"
+          },
+          "g1": {},
+          "g-1": {
+            "floors": [
+              [1.0, 1.5, 1.05, 2],
+              [4.4, 1.2, 1, [3.9]]
+            ],
+            "frame": "#efebe0"
+          },
+          "l-1": {
+            "floors": [[1.0, 1.5, 1.05, 2]],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ]
+}
