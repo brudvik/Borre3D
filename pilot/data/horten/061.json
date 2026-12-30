@@ -1,0 +1,35 @@
+{
+  "id": "HORTEN-061",
+  "title": "Kiosken på Torget",
+  "facts": [
+    "Gul kiosk med flatt tak nær Storgata. Den står på flyfotoet fra 18. mai 1964, og i farger på et skråfoto fra 30. september samme år",
+    "I 1960 sto det en mindre, rød kiosk ved Storgata",
+    "Adkomst og varer er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Skråfoto fra Widerøe, 30. september 1964 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/2f962bf159eb44142364b377c2c9c633)",
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/217f9edeaaf0a97680ab02573b9d70f5)"
+  ],
+  "missing": [
+    "Hvem som drev kiosken, og hva som sto på skiltet"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1698.4,
+        3750.2,
+        -0.716,
+        3.6,
+        2.6,
+        2.45,
+        2.65
+      ],
+      "shape": "flat",
+      "wall": "#e2cf93",
+      "roof": "#b9b4a4",
+      "drawn": "near"
+    }
+  ]
+}

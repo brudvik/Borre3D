@@ -2,12 +2,12 @@
  * @file The small things around Torget and in Lystlunden: the kiosk, the war memorial, the bust with its flower bed,
  * and the music pavilion.
  *
- * Places and sizes of the kiosk and the pavilion are from the aerial photo of 1954; what they looked like is assumed.
+ * The kiosk is from aerial photos of 1964. The place and size of the pavilion are from the photo of 1954, and what
+ * it looked like is assumed.
  */
 import { signTexture } from '../core/building-parts.js';
 import { paint, standardMaterial } from '../core/materials.js';
 import { createRandom } from '../core/random.js';
-import { addHippedRoof } from '../houses/roofs.js';
 import { shopGlass } from '../houses/shop-display.js';
 import { startHouse } from './drawn-house.js';
 import { STONE } from '../shading/masonry.js';
@@ -18,36 +18,19 @@ const GRANITE = paint('#8f8c86', { kind: STONE.granite });
 /** Bronze that has darkened. */
 const BRONZE = paint('#3f4438', { metalness: 0.45, roughness: 0.55 });
 
-/** A kiosk with counters on two sides. */
+/** The kiosk by Storgata: boards in cream yellow, a flat roof, and one hatch towards the square. */
 function buildSquareKiosk() {
-  const house = startHouse('HORTEN-056');
-  const { build, length, width, eaves, ridge, trim, deep } = house;
-  const boards = paint('#d9cda6', { kind: 1 });
-  build.box(length, deep + 1, width, boards, 0, -deep, 0);
-  build.box(length - 0.12, eaves - 1, width - 0.12, shopGlass('food'), 0, 1, 0);
-  for (const X of [-1, -0.33, 0.33, 1])
-    for (const Z of [-1, 1])
-      build.box(0.12, eaves - 0.9, 0.12, trim, (X * (length - 0.1)) / 2, 0.95, (Z * (width - 0.1)) / 2);
-  for (const Z of [-1, 1]) build.box(length, 0.06, 0.45, trim, 0, 0.98, Z * (width / 2 + 0.15));
-  build.box(length + 0.04, 0.5, width + 0.04, trim, 0, eaves - 0.5, 0);
-  addHippedRoof({
-    ...{ ...house, overhang: 0.6, gutterMat: paint('#5b534b') },
-    slope: (ridge - eaves) / (width / 2),
-  });
-  const sign = standardMaterial({
-    map: signTexture('KIOSK', '#7a2f27', '#f1e7cd', 512, 96, '600 66px Georgia,serif', '#f1e7cd'),
-  });
-  for (const side of [-1, 1])
-    build.add(
-      new THREE.PlaneGeometry(2.6, 0.44),
-      sign,
-      0,
-      eaves - 0.78,
-      side * (width / 2 + 0.03),
-      0,
-      side > 0 ? 0 : Math.PI,
-    );
-  build.obstruct(0, 0, length / 2 + 0.3, width / 2 + 0.3);
+  const house = startHouse('HORTEN-061');
+  const { build, length, width, eaves, trim, deep, wallMat, roofMat } = house;
+  build.box(length, deep + eaves, width, wallMat, 0, -deep, 0);
+  build.box(length + 0.5, 0.16, width + 0.5, trim, 0, eaves, 0);
+  build.box(length + 0.4, 0.04, width + 0.4, roofMat, 0, eaves + 0.16, 0);
+  const front = width / 2;
+  build.box(length - 1, 1.05, 0.06, trim, 0, 1, front + 0.01);
+  build.box(length - 1.16, 0.9, 0.06, shopGlass('food'), 0, 1.08, front + 0.03);
+  build.box(length - 0.9, 0.05, 0.4, trim, 0, 0.98, front + 0.16);
+  build.box(0.8, 1.95, 0.05, paint('#6b4a35', { kind: 1 }), 0.5, 0.05, -front - 0.01);
+  build.obstruct(0, 0, length / 2 + 0.2, width / 2 + 0.2);
 }
 
 /** «Appell»: a woman of bronze who calls out, on a plinth between two plates with names. */
