@@ -1,0 +1,23 @@
+{
+  "id": "SKOPPUM-084",
+  "title": "Hus i svingen av veien vestover",
+  "facts": ["Hus med lys takflate mot sørøst, på nordsiden av veien", "Flyfotoet er uskarpt her"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "address": "Pauliveien 47",
+  "property": "45/41",
+  "buildings": [
+    {
+      "box": [-2903.4, 941.6, 0.698, 10.4, 9.4, 3.7, 6.8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#8f8c86",
+      "parts": { "plinth": 0.5, "chimneys": [[0, 0, "brick"]] }
+    }
+  ],
+  "replaces": [[-2901.6, 943.7]]
+}
