@@ -1,0 +1,186 @@
+{
+  "id": "HORTEN-173",
+  "title": "Storgata 36, Samvirkelagets filial",
+  "facts": [
+    "Lite, hvitt trehus på halvannen etasje, med ark og butikkvindu mot Storgata, på hjørnet av Søndre Enggate",
+    "Storgatens Papir- og Kortevare holdt til her før. Samvirkelaget tok over i oktober 1963, og i mars 1964 hang det gamle skiltet fortsatt over døra",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/4e35b7983ae90990184e43cf294bf42a)",
+    "Gjengangeren 5. november 1963 (med bilde) og 24. mars 1964 (nb.no)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Når huset ble bygd",
+    "Husene i nr. 36 og 38 ble revet senere, da Samvirkelaget bygde nytt. Datoen er ikke funnet",
+    "Hva som står på skiltet, er tegnet etter navnet på den gamle butikken"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1577.2,
+        3461.2,
+        1.27,
+        11.4,
+        10.4,
+        3.9,
+        8.2
+      ],
+      "shape": "gable",
+      "wall": "#ece6d8",
+      "roof": "#754c43",
+      "street": "l-1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            0,
+            0,
+            "brick"
+          ]
+        ],
+        "dormers": [
+          {
+            "at": 0,
+            "width": 4.2,
+            "sill": 3.8,
+            "eave": 5.6,
+            "ridge": 7.8,
+            "shape": "gable",
+            "features": [
+              [
+                "T",
+                0.5,
+                4.25,
+                1.35,
+                1.1
+              ]
+            ],
+            "back": true
+          },
+          {
+            "at": -1,
+            "width": 3.6,
+            "sill": 3.8,
+            "eave": 5.4,
+            "ridge": 7.4,
+            "shape": "gable",
+            "features": [
+              [
+                "T",
+                0.5,
+                4.25,
+                1.35,
+                1
+              ]
+            ]
+          }
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                1.0,
+                1.4,
+                1.05,
+                [
+                  9.6
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.7,
+              "wood": "#ddd6c4",
+              "openings": [
+                [
+                  "W",
+                  0.8,
+                  3.8
+                ],
+                [
+                  "D",
+                  4.3,
+                  5.3
+                ],
+                [
+                  "W",
+                  5.8,
+                  8.2
+                ]
+              ]
+            },
+            "signs": [
+              [
+                "PAPIR OG KORTEVARE",
+                1.2,
+                7.6,
+                2.85,
+                0.42,
+                "#3d4f5c",
+                "#e9e3d2"
+              ]
+            ]
+          },
+          "g-1": {
+            "floors": [
+              [
+                1.0,
+                1.4,
+                1.05,
+                [
+                  3,
+                  7.4
+                ]
+              ],
+              [
+                4.4,
+                1.5,
+                1.05,
+                5.2
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [
+                1.0,
+                1.4,
+                1.05,
+                [
+                  3,
+                  7.4
+                ]
+              ],
+              [
+                4.4,
+                1.5,
+                1.05,
+                5.2
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "l1": {
+            "floors": [
+              [
+                1.0,
+                1.4,
+                1.05,
+                [
+                  2,
+                  8.6
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ]
+}
