@@ -1,0 +1,114 @@
+{
+  "id": "HORTEN-062",
+  "title": "Torghandelen",
+  "facts": [
+    "Gartnere og bønder fra omegnen solgte grønnsaker, bær, planter og blomster fra boder på Torget. Lørdag var den store dagen",
+    "Salget gikk hver hverdag fra klokka 7 til 15 etter reglene kommunen foreslo i 1954 og 1961. Fisk skulle ikke selges her",
+    "Modellen viser en vanlig torgdag. 18. mai 1964 var annen pinsedag, og da var det trolig ikke handel",
+    "Bodene er tegnet etter postkort fra omkring 1964: bord av umalte planker på bukker, under seil på en enkel ramme av tre"
+  ],
+  "sources": [
+    "Postkort av torghandelen, Husmo for Mittet & Co. (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/44fc3affdd88dad979340c0e408bc5f0)",
+    "Postkort i farger, Normanns kunstforlag (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/322e038b8fa94f19523bd6366e3bb7b9)",
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/217f9edeaaf0a97680ab02573b9d70f5)",
+    "Gjengangeren 12. oktober 1954 og 20. juni 1961 (nb.no)",
+    "Borreminne 2009, s. 90–107"
+  ],
+  "missing": [
+    "Nøyaktig hvor hver bod sto, og hvem som hadde den",
+    "Om kommunen vedtok reglene fra 1961"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1679.5,
+        3734.5,
+        -2.3,
+        3.4,
+        2.4,
+        2.3,
+        2.5
+      ],
+      "shape": "gable",
+      "wall": "#e6dfcc",
+      "roof": "#e6dfcc",
+      "drawn": true
+    },
+    {
+      "box": [
+        1682.6,
+        3739.2,
+        -2.25,
+        3.4,
+        2.4,
+        2.3,
+        2.5
+      ],
+      "shape": "gable",
+      "wall": "#e6dfcc",
+      "roof": "#e6dfcc",
+      "drawn": true
+    },
+    {
+      "box": [
+        1686,
+        3744.2,
+        -2.2,
+        3.4,
+        2.4,
+        2.3,
+        2.5
+      ],
+      "shape": "gable",
+      "wall": "#e6dfcc",
+      "roof": "#e6dfcc",
+      "drawn": true
+    },
+    {
+      "box": [
+        1689.2,
+        3749.4,
+        -2.2,
+        3.4,
+        2.4,
+        2.3,
+        2.5
+      ],
+      "shape": "gable",
+      "wall": "#e6dfcc",
+      "roof": "#e6dfcc",
+      "drawn": true
+    },
+    {
+      "box": [
+        1686.6,
+        3732.6,
+        0.86,
+        3.4,
+        2.4,
+        2.3,
+        2.5
+      ],
+      "shape": "gable",
+      "wall": "#e6dfcc",
+      "roof": "#e6dfcc",
+      "drawn": true
+    },
+    {
+      "box": [
+        1691.2,
+        3738.4,
+        0.88,
+        3.4,
+        2.4,
+        2.3,
+        2.5
+      ],
+      "shape": "gable",
+      "wall": "#e6dfcc",
+      "roof": "#e6dfcc",
+      "drawn": true
+    }
+  ]
+}
