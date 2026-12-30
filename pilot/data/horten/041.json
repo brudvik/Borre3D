@@ -1,7 +1,10 @@
 {
   "id": "HORTEN-041",
-  "title": "Det lyse hjørnehuset i enden av Storgata",
+  "title": "Storgata 7, Skaane og Wendel",
   "facts": [
+    "Storgata 7: hos Skaane på hjørnet fikk man jernvarer, farger, verktøy og sykler. Ved siden av åpnet Wendels bok- og papirhandel 2. juli 1958. Fotografen O. I. Moe hadde Fotomagasinet der før",
+    "På fargefotoet er hele butikketasjen gul, med «WENDEL» i mørke bokstaver og en rødstripet markise",
+    "Farger, vinduer, dører og markiser er tegnet etter Widerøes fargefoto fra 19. juli 1960",
     "Det hvite huset med mørkt valmtak som står midt i gata når kongens følge kjører nordover i filmen fra 1958: fem vinduer i andre etasje og et skilt over døra",
     "Adresse i dag: Storgata 5",
     "Plass og størrelse er målt i flyfotoet fra 1954"
@@ -9,166 +12,93 @@
   "sources": [
     "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
     "Filmen «Flåteparaden for HM Kongen, Horten 1958» (Forsvarets historiske filmarkiv, YouTube)",
-    "Huset slik det står i dag, sett fra gata"
+    "Huset slik det står i dag, sett fra gata",
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/16116e10d42741fc353fffca0258a9b9)",
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ad0b8715b313660445959426397b3173)",
+    "Endre Pedersen: «Det var da, det …», Borreminne 1989, s. 17–20",
+    "Hortenleksikon: Wendels bok- og papirhandel (Jan Ingar Hansen, CC BY-SA 4.0)",
+    "Hortenleksikon: Ingvald Skaane (Jan Ingar Hansen, CC BY-SA 4.0)"
   ],
-  "missing": [
-    "Hvem som eide huset i 1960, og hvilke butikker som var der",
-    "Hva skiltet over døra sa"
-  ],
+  "missing": ["Hva det sto på skiltet til Skaane. Teksten er antatt"],
   "basis": "drawn",
   "buildings": [
     {
-      "box": [
-        1729,
-        3866.8,
-        -0.209,
-        17,
-        12.4,
-        7.6,
-        11.6
-      ],
-      "shape": "hip",
-      "wall": "#ddd8c9",
-      "roof": "#55504d",
+      "box": [1732.4, 3866.1, 1.362, 12.4, 10, 7.5, 10.9],
+      "shape": "gable",
+      "wall": "#cfc9bb",
+      "roof": "#8b8a82",
       "street": "l1",
       "parts": {
+        "plinth": 0.12,
+        "wallKind": 5,
         "fronts": {
           "l1": {
-            "bands": [
-              3.6
-            ],
-            "frame": "#efebe0",
+            "frame": "#f0ece0",
             "floors": [
-              [
-                4.4,
-                1.8,
-                1.1,
-                5,
-                "hood"
-              ]
+              [4.4, 1.85, 1.15, [2.2, 5.5, 7.75]],
+              [4.4, 1.85, 1.7, [10.8]]
             ],
+            "base": [3.75, "#e6cd85", 5],
             "shop": {
-              "high": 3.1,
+              "high": 2.75,
+              "wood": "#d9c27a",
+              "goods": "hardware",
               "openings": [
-                [
-                  "W",
-                  0.5,
-                  3.76
-                ],
-                [
-                  "W",
-                  4.21,
-                  7.47
-                ],
-                [
-                  "D",
-                  7.93,
-                  9.08
-                ],
-                [
-                  "W",
-                  9.53,
-                  12.79
-                ],
-                [
-                  "W",
-                  13.24,
-                  16.5
-                ]
-              ],
-              "wood": "#3a3431",
-              "goods": "clothes"
+                ["W", 0.75, 3.1],
+                ["W", 3.5, 6.1],
+                ["W", 6.5, 7.3, 0.55, "books"],
+                ["D", 7.5, 8.7],
+                ["W", 8.9, 11.9, 0.55, "books"]
+              ]
             },
-            "awnings": [
-              [
-                0.6,
-                7,
-                3.2,
-                "#e8e3d3"
-              ],
-              [
-                10,
-                16.4,
-                3.2,
-                "#e8e3d3"
-              ]
-            ]
+            "signs": [
+              ["SKAANE", 1.6, 4.6, 3.1, 0.4, null, "#3a3430", "plain"],
+              ["WENDEL", 8.8, 11.4, 3.1, 0.42, null, "#3a3430", "plain"]
+            ],
+            "awnings": [[5.9, 9.6, 2.95, "#cf7f74", "#f0e6d2"]]
           },
-          "g1": {
-            "bands": [
-              3.6
-            ],
-            "frame": "#efebe0",
-            "floors": [
-              [
-                4.4,
-                1.8,
-                1.1,
-                4,
-                "hood"
-              ]
-            ],
+          "g-1": {
+            "frame": "#f0ece0",
+            "floors": [[4.4, 1.8, 1.15, 3]],
+            "base": [3.75, "#e6cd85", 5],
             "shop": {
-              "high": 3.1,
+              "high": 2.75,
+              "wood": "#d9c27a",
+              "goods": "hardware",
               "openings": [
-                [
-                  "W",
-                  0.5,
-                  4.66
-                ],
-                [
-                  "D",
-                  5.62,
-                  6.78
-                ],
-                [
-                  "W",
-                  7.74,
-                  11.9
-                ]
-              ],
-              "wood": "#3a3431",
-              "goods": "clothes"
+                ["W", 0.9, 4.2],
+                ["W", 5, 9]
+              ]
+            },
+            "signs": [["SKAANE", 3.2, 6.6, 3.1, 0.42, null, "#3a3430", "plain"]]
+          }
+        }
+      }
+    },
+    {
+      "box": [1724.6, 3867.7, -0.209, 8.6, 9.6, 7.5, 10.9],
+      "shape": "gable",
+      "wall": "#cfc9bb",
+      "roof": "#8b8a82",
+      "street": "l1",
+      "parts": {
+        "plinth": 0.12,
+        "wallKind": 5,
+        "fronts": {
+          "l1": {
+            "frame": "#f0ece0",
+            "floors": [[4.4, 1.85, 1.15, 2]],
+            "shop": {
+              "high": 2.75,
+              "wood": "#d9c27a",
+              "goods": "hardware",
+              "openings": [
+                ["W", 0.6, 3.4],
+                ["D", 4.2, 5.4]
+              ]
             }
           }
-        },
-        "plinth": 0.12,
-        "wallKind": 5
-      },
-      "walls": {
-        "l-1": [],
-        "g-1": [
-          [
-            "T",
-            0.167,
-            1
-          ],
-          [
-            "T",
-            0.5,
-            1
-          ],
-          [
-            "T",
-            0.833,
-            1
-          ],
-          [
-            "T",
-            0.167,
-            4.4
-          ],
-          [
-            "T",
-            0.5,
-            4.4
-          ],
-          [
-            "T",
-            0.833,
-            4.4
-          ]
-        ]
+        }
       }
     }
   ]
