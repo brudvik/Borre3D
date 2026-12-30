@@ -1,0 +1,69 @@
+{
+  "id": "HORTEN-091",
+  "title": "Hvitt hus med glassveranda i Apotekergata",
+  "facts": [
+    "Lavt, hvitt trehus med gavl og glassveranda mot havna",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/3272da8e357bcd063e8f620888ce6cb5)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Hvem som bodde i huset, og når det ble bygd", "Sidene som ikke synes på bildet, er antatt"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [1893.2, 3515.4, -0.752, 10.4, 9.6, 3.7, 7.7],
+      "shape": "gable",
+      "wall": "#efece2",
+      "roof": "#7d4a3c",
+      "street": "l1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [[1, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -4.4,
+            "to": -0.4,
+            "out": 2.2,
+            "high": 3.5,
+            "low": 2.8,
+            "roof": "gable",
+            "features": [
+              ["T", 0.2, 1, 1.4, 0.9],
+              ["T", 0.5, 1, 1.4, 1.1],
+              ["T", 0.8, 1, 1.4, 0.9]
+            ]
+          }
+        ],
+        "fronts": {
+          "l1": {
+            "floors": [[1.0, 1.5, 1.05, [2, 4.6, 8.2]]],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [1.0, 1.5, 1.05, [7.4]],
+              [4.2, 1.2, 0.9, [4.8]]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [1.0, 1.5, 1.05, 2],
+              [4.2, 1.2, 0.9, [4.8]]
+            ],
+            "frame": "#efebe0"
+          },
+          "l-1": {
+            "floors": [[1.0, 1.5, 1.05, 3]],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ]
+}
