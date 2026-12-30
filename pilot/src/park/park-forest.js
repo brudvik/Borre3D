@@ -26,6 +26,15 @@ const SIMPLE_LOOKS = Object.fromEntries(
 /** Trees farther away than this are behind other trees and hills, in metres. */
 const OUT_OF_VIEW = 1300;
 
+/** The woods of Bastøy are seen across the fjord. From afar one of so many trees is enough, when it is wider. */
+const ONE_OF = 3;
+
+/** How much wider the trees of Bastøy are from afar. */
+const WIDER_AFAR = 1.6;
+
+/** West edge of the trees of Bastøy, in metres. */
+const [ISLAND_WEST] = DATA['bastoy-land'].area;
+
 /** Redistributes the park trees around a point. Set when the forest is planted. */
 export let updateParkForest = null;
 
@@ -38,7 +47,8 @@ export let updateParkForest = null;
  * @param {Object} simpleTrees - simple tree models
  */
 export function plantParkForest(treeModels, simpleTrees) {
-  const T = [...SCENE.parkTrees, ...SCENE.westTrees].map(([kind, x, y, h]) => ({
+  const T = [...SCENE.parkTrees, ...SCENE.westTrees].map(([kind, x, y, h], i) => ({
+    isSeenAfar: x > ISLAND_WEST && h > 6 && i % ONE_OF == 0,
     n: treeVariety([kind, x, y, h]),
     x,
     y,
@@ -95,7 +105,7 @@ export function plantParkForest(treeModels, simpleTrees) {
       R2 = isMobile ? 38 : 72;
     let s = 0;
     for (const t of T) t.d = Math.hypot(t.x - x, t.y - y);
-    const shown = fromAbove ? T.slice() : T.filter((t) => t.d < OUT_OF_VIEW);
+    const shown = fromAbove ? T.slice() : T.filter((t) => t.d < OUT_OF_VIEW || t.isSeenAfar);
     for (const t of shown.sort((a, b) => a.d - b.d)) {
       const g = G[t.n + t.v],
         i = g ? k[t.n + t.v] || 0 : NEAR_LIMIT;
@@ -110,7 +120,8 @@ export function plantParkForest(treeModels, simpleTrees) {
         k[t.n + t.v] = i + 1;
       } else {
         const b = t.n == 'spruce' || t.n == 'conifer' ? 0 : 1;
-        const { tone, wide } = SIMPLE_LOOKS[t.n];
+        const { tone, wide: slim } = SIMPLE_LOOKS[t.n];
+        const wide = t.d < OUT_OF_VIEW ? slim : slim * WIDER_AFAR;
         parkTint.multiply(tone);
         parkDummy.scale.x *= wide;
         parkDummy.scale.z *= wide;

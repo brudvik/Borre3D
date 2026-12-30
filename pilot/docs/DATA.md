@@ -61,7 +61,7 @@ opposite side).
   a list the chimneys are assumed.
 - `wallColour`, `gableColour`, `plinth` and `plinthColour` replace the ordinary colours and height
 
-## borre/, horten/, moss/, skoppum/ and aasgaardstrand/
+## borre/, horten/, moss/, skoppum/, bastoy/ and aasgaardstrand/
 
 Houses with one file for each, described in the README of each folder. New houses are added here, because people who
 work on different houses then never change the same file.
@@ -159,6 +159,13 @@ settings are left dry, `verges` like the strips of `verges.json`, `fences` and `
 `poleLines` with the `kind`, mast or pole, and the `posts`, `[x, y, height]`, that carry the wires. In the settings, the
 `verges` with a `road` follow it on both sides, and `roadside` is what every other road gets. `fromMosaic` outlines places
 where the sharp photo shows a later year, and where the coarser mosaic of 1964 is used.
+
+## bastoy-land.json
+
+The ground of Bastøy, Rødskjær and Østenskjær, from the step `bastoy` and `pipeline/config/bastoy.json`. It has the same
+parts as `skoppum-land.json`, and `area`: the part of the fjord that is sea in the coarse grids, because these tiles cover
+the land in it. In the settings, `seaIn1964` and `levelled` correct the shore, `changedSince` outlines what was dug or
+filled later, `planted` is trees that are listed one by one, and `rocky` is where bright ground is bare rock.
 
 ## east.json
 

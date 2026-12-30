@@ -167,10 +167,11 @@ export function renderFrame(now) {
 }
 
 /**
- * How far out towards the open fjord the visitor is, from 0 to 1. The air is clear there, and one sees the other side.
+ * How far out towards the open fjord the visitor is, from 0 to 1. The air is clear there, and one sees Bastøy and
+ * the other side. It begins at the shore of Borre.
  */
 function seaView() {
-  return Math.max(0, Math.min(1, (state.x - 1500) / 380));
+  return Math.max(0, Math.min(1, (state.x - 480) / 250));
 }
 
 /** Metres from the middle of the sharp shadow map to its edge. The wide map goes on from there. */

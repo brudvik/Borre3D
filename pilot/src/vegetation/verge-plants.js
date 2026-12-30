@@ -5,7 +5,7 @@
  * The aerial photo of 18 May 1964 shows where it was high and rough beside the road (pipeline/config/verges.json).
  * Which plants grew there is assumed: those that are common in such places, in the middle of May.
  */
-import { SCENE } from '../core/helpers.js';
+import { LANDS, SCENE } from '../core/helpers.js';
 import { walkAlong } from '../core/meshes.js';
 import { createRandom } from '../core/random.js';
 import { growPlants } from '../outdoors/plant-cards.js';
@@ -51,7 +51,7 @@ function putPlant(plants, place, x, y, isClear = false) {
  * Plants a strip along a line.
  *
  * @param {Array[]} plants - as in putPlant
- * @param {Object} strip - from data/verges.json or skoppum-land.json: line, reach from the line in metres, spacing, and
+ * @param {Object} strip - from data/verges.json or the file of a land: line, reach from it in metres, spacing, and
  *   whether both sides
  */
 function plantStrip(plants, { line, reach: [near, far], bothSides, plants: place, spacing }) {
@@ -128,7 +128,8 @@ function plantFootOfWall(plants, line) {
  */
 export function plantVerges() {
   const plants = [];
-  for (const strip of [...DATA.verges.strips, ...DATA['skoppum-land'].verges]) plantStrip(plants, strip);
+  for (const strip of [...DATA.verges.strips, ...LANDS.flatMap(({ verges }) => verges)])
+    plantStrip(plants, strip);
   for (const place of DATA.verges.rough) plantOutline(plants, place);
   for (const line of [...SCENE.stoneWalls, ...SCENE.parkWalls]) plantFootOfWall(plants, line);
   growPlants(plants, VERGE_SIGHT, 0.12);

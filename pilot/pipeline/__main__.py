@@ -32,6 +32,7 @@ STEPS = [
     ("scrub", "aasgaardstrand_scrub", "data/scrub.json, the overgrown slopes in Åsgårdstrand"),
     ("verges", "verges", "data/road-mask-park.jpg and data/verges.json, what grows along the road to Steinbrygga"),
     ("skoppum", "skoppum", "data/skoppum-land.json and the ground textures of Skoppum"),
+    ("bastoy", "bastoy", "data/bastoy-land.json and the ground textures of Bastøy and the skerries"),
     ("register", "register", "data/register.json and husregister.csv"),
 ]
 

@@ -28,10 +28,15 @@ export const SCENE = DATA.scene;
 /** The ferry quay in Moss is one more tile where people can walk. */
 SCENE.westTiles.push(DATA.east.harbour);
 
-// Skoppum has a file of its own. Its fine tiles come first, since the first tile that covers a point is used
-SCENE.westTiles.unshift(...DATA['skoppum-land'].tiles);
-SCENE.bridges.push(...DATA['skoppum-land'].bridges);
-SCENE.ponds.push(...DATA['skoppum-land'].ponds);
+/** Skoppum and Bastøy have files of their own with the ground, the trees and what stands along the roads. */
+export const LANDS = [DATA['skoppum-land'], DATA['bastoy-land']];
+
+for (const { tiles, bridges, ponds } of LANDS) {
+  // the fine tiles come first, since the first tile that covers a point is used
+  SCENE.westTiles.unshift(...tiles);
+  SCENE.bridges.push(...bridges);
+  SCENE.ponds.push(...ponds);
+}
 
 /** A full turn in radians. */
 export const TAU = Math.PI * 2;

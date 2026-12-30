@@ -1,9 +1,9 @@
 /**
- * @file Houses with one file for each, in `data/aasgaardstrand`, `data/borre`, `data/horten`, `data/moss` and
- * `data/skoppum`: puts them on the ground, and adds them to the register of houses.
+ * @file Houses with one file for each, in `data/aasgaardstrand`, `data/bastoy`, `data/borre`, `data/horten`,
+ * `data/moss` and `data/skoppum`: puts them on the ground, and adds them to the register of houses.
  */
 import { isWithin } from '../core/harbour-ground.js';
-import { SCENE } from '../core/helpers.js';
+import { LANDS, SCENE } from '../core/helpers.js';
 import { GONE_NUMBERS, STANDING_HOUSES } from '../core/period.js';
 import { groundHeight } from '../core/terrain.js';
 
@@ -195,7 +195,7 @@ const mayGrow = ([, x, y]) =>
   !CLEARED.some((line) => isWithin(line, x, y)) &&
   !GONE_TREES.some(([a, b]) => Math.hypot(x - a, y - b) < 0.5);
 
-SCENE.westTrees.push(...DATA['skoppum-land'].trees);
+SCENE.westTrees.push(...LANDS.flatMap(({ trees }) => trees));
 for (const list of ['westTrees', 'parkTrees', 'trees', 'bushes']) SCENE[list] = SCENE[list].filter(mayGrow);
 // the overgrown slopes of Åsgårdstrand come in a file of their own, and grow where trees of our time are left out
 for (const [list, plants] of [

@@ -56,7 +56,7 @@ tests of the API and the site need Docker, and Node 22.
 - Every file says at the top what it is for. Every top-level name in the model has a comment.
 - Names and comments are in English. Text for the visitor is Norwegian.
 - No circular imports, no unused modules, and no top-level name used twice.
-- House numbers (`BORRE-001`, `HORTEN-001`, `MOSS-001`, `SKOPPUM-001` …) never change. New houses get the next free number.
+- House numbers (`BORRE-001`, `HORTEN-001`, `MOSS-001`, `SKOPPUM-001`, `BASTOY-001` …) never change. New houses get the next free number.
 - A house that is gone keeps its file, with the date in `to`. The dates are right, and no two houses share a place at
   the same time. See [the period](PERIOD.md).
 

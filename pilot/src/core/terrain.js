@@ -24,6 +24,21 @@ export const EAST = DATA.east;
 /** Levelled gardens in Åsgårdstrand, from the files of the houses. */
 const LEVELLED = STANDING_HOUSES.flatMap(({ garden }) => garden?.level ?? []);
 
+/** Height of the seabed out in the fjord and around Bastøy in the coarse grids, in centimetres. */
+const FJORD_BED = -600;
+
+/**
+ * Takes Bastøy and the skerries out of a coarse grid. They have finer terrain of their own, with sea around it.
+ *
+ * @param {Object} grid - terrain grid
+ */
+function sinkIsland({ x0, y0, nx, ny, d, H }) {
+  const [west, south, east, north] = DATA['bastoy-land'].area;
+  for (let j = Math.max(0, Math.ceil((y0 - north) / d)); j < ny && y0 - j * d > south; j++)
+    for (let i = Math.max(0, Math.ceil((west - x0) / d)); i < nx && x0 + i * d < east; i++)
+      H[j * nx + i] = Math.min(H[j * nx + i], FJORD_BED);
+}
+
 for (const g of [
   SCENE.crossingTerrain,
   SCENE.nearTerrain,
@@ -40,6 +55,19 @@ for (const g of [
   levelGardens(g, [MOLE_BASIN, ...LEVELLED]);
   levelBarnYard(g);
 }
+
+/**
+ * Gives the fjord a depth in a coarse grid that has zero for all water. The points along the shore are kept.
+ *
+ * @param {Object} grid - terrain grid
+ */
+function deepenFjord({ nx, ny, H }) {
+  const isWater = Array.from(H, (height) => height == 0);
+  const around = [-nx - 1, -nx, 1 - nx, -1, 0, 1, nx - 1, nx, nx + 1];
+  for (let k = nx; k < nx * (ny - 1); k++) if (around.every((step) => isWater[k + step])) H[k] = FJORD_BED;
+}
+for (const grid of [SCENE.wideTerrain, SCENE.farTerrain]) deepenFjord(grid);
+for (const grid of [SCENE.wideTerrain, SCENE.aasgaardstrandTerrain, EAST.shore]) sinkIsland(grid);
 
 /** West edge of the detailed terrain. */
 export const NEAR_X = SCENE.nearTerrain.x0;

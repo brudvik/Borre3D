@@ -34,10 +34,13 @@ const DATA_FILES = [
   'verges',
   'plots',
   'skoppum-land',
+  'bastoy-land',
 ];
 
 /** Houses with one file for each, so that people who work on different houses never collide. */
-const HOUSE_FOLDERS = ['data/aasgaardstrand', 'data/borre', 'data/horten', 'data/moss', 'data/skoppum'];
+const HOUSE_FOLDERS = ['aasgaardstrand', 'bastoy', 'borre', 'horten', 'moss', 'skoppum'].map(
+  (area) => `data/${area}`,
+);
 
 /** Pictures, by the name they have in `DATA.images`. */
 const IMAGES = {
@@ -70,6 +73,8 @@ const GROUND = [
   ...['north9', 'north10', 'north11', 'horten1'],
   ...['west1', 'west2', 'west3', 'west6', 'west7'],
   ...['skoppum1', 'skoppum2', 'skoppum3', 'skoppum4', 'skoppum5', 'skoppum6'],
+  ...['bastoy1', 'bastoy2', 'bastoy3', 'bastoy4', 'bastoy5', 'bastoy6', 'bastoy7', 'bastoy8'],
+  ...['bastoy9', 'bastoy10', 'bastoy11', 'bastoy12'],
   ...['south1', 'south2', 'south3', 'south4', 'south5', 'south6', 'shore1', 'aasgaardstrand-wide'],
   ...['aasgaardstrand1', 'aasgaardstrand2', 'aasgaardstrand3', 'aasgaardstrand4'],
   ...['aasgaardstrand5', 'aasgaardstrand6', 'aasgaardstrand7', 'aasgaardstrand8'],

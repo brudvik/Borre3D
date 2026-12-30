@@ -5,7 +5,7 @@ import { SEA_LEVEL } from '../ferry/berths.js';
 import { sharedUniforms } from './uniforms.js';
 
 /** The part of the coast with shallow water and foam: west and north edge, size and spacing in metres. */
-const COAST = { x0: 60, y0: 5000, wide: 2600, long: 10500, d: 2.5 };
+const COAST = { x0: 60, y0: 5000, wide: 4560, long: 10500, d: 2.5 };
 
 /** Metres of water that the map of the coast can tell. */
 const DEEPEST = 6;

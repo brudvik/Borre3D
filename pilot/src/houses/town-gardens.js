@@ -4,7 +4,7 @@
  */
 import { createBuilder } from '../core/builder.js';
 import { foundationStone, whitePaint } from '../core/building-parts.js';
-import { SCENE } from '../core/helpers.js';
+import { LANDS, SCENE } from '../core/helpers.js';
 import { paint } from '../core/materials.js';
 import { obstacles, walkAlong } from '../core/meshes.js';
 import { groundHeight } from '../core/terrain.js';
@@ -38,6 +38,13 @@ const FOOTING = paint('#a3a098', { kind: STONE.concrete });
 /** Weathered boards and poles. */
 const GREY_BOARDS = paint('#8d877b', { kind: 1 });
 
+/**
+ * What the lands with files of their own have of a kind.
+ *
+ * @param {string} kind - a list in the file
+ */
+const ofLands = (kind) => LANDS.flatMap((land) => land[kind]);
+
 /** Dark stained boards between white posts. */
 const DARK_BOARDS = paint('#3d3533', { kind: 1 });
 
@@ -48,7 +55,7 @@ for (const { garden } of TOWN) {
 }
 
 // berry bushes and other bushes in rows around Kirkebakken, and those along the brook at Skoppum
-for (const [i, [line, step, high]] of [...DATA.plots.bushRows, ...DATA['skoppum-land'].bushRows].entries()) {
+for (const [i, [line, step, high]] of [...DATA.plots.bushRows, ...ofLands('bushRows')].entries()) {
   const random = createRandom(6400 + i);
   walkAlong(
     line,
@@ -176,8 +183,8 @@ function setUpPump([x, y, angle, colour = '#c23a2c', top = '#e0b83c']) {
  */
 export function buildTownGardens() {
   const hedges = [...DATA.plots.hedges];
-  [...DATA.plots.fences, ...DATA['skoppum-land'].fences].forEach(buildTownFence);
-  DATA['skoppum-land'].poleLines.forEach(stringPoleLine);
+  [...DATA.plots.fences, ...ofLands('fences')].forEach(buildTownFence);
+  ofLands('poleLines').forEach(stringPoleLine);
   for (const { garden = {} } of TOWN) {
     garden.fences?.forEach(buildTownFence);
     garden.flagpoles?.forEach(raiseFlagpole);

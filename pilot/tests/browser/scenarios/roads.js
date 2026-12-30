@@ -66,6 +66,16 @@ export default async function ({ pilot, check }) {
     north9: 500, // a narrow tile beside Storgata in Horten
     skoppum3: 500,
     skoppum6: 500,
+    // on Bastøy there are few roads outside the school, and none in the woods and on the skerries
+    bastoy1: 90,
+    bastoy5: 10,
+    bastoy6: 0,
+    bastoy7: 200,
+    bastoy8: 400,
+    bastoy9: 0,
+    bastoy10: 250,
+    bastoy11: 0,
+    bastoy12: 0,
   };
   // In the park, the stones of the pier and the breakwater lie south of y = -390.
   for (const [mask, terrain, allowed, south] of [

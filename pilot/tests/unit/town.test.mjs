@@ -1,6 +1,6 @@
 /**
  * @file Tests the houses that have one file each, in `data/aasgaardstrand`, `data/borre`, `data/horten`, `data/moss`
- * and `data/skoppum`.
+ * `data/skoppum` and `data/bastoy`.
  */
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
@@ -18,6 +18,7 @@ const { shown } = readJson('pilot/data/period.json');
 /** The folders: what the numbers in them begin with, and the area in metres: west, south, east and north. */
 const FOLDERS = {
   'pilot/data/aasgaardstrand': ['AASGAARDSTRAND', [-1700, -4520, 1100, -2500]],
+  'pilot/data/bastoy': ['BASTOY', [2700, -2850, 4640, 1000]],
   'pilot/data/borre': ['BORRE', [-3000, -2500, 2000, 3500]],
   'pilot/data/horten': ['HORTEN', [250, 1600, 2500, 5200]],
   'pilot/data/moss': ['MOSS', [11000, 4000, 12500, 5500]],
