@@ -1,0 +1,304 @@
+{
+  "id": "HORTEN-177",
+  "title": "Hvit gård med portrom i Falsens gate",
+  "facts": [
+    "Hvitpusset gård i to etasjer med arker, portrom til gården og verkstedfløy med stripete markiser",
+    "Stolpene på taket bar telefonledningene",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/4e35b7983ae90990184e43cf294bf42a)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Når huset ble bygd",
+    "Hva verkstedet i gården laget",
+    "Baksidene er antatt"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1576.8,
+        3404.4,
+        -0.305,
+        13,
+        9.6,
+        7,
+        11
+      ],
+      "shape": "gable",
+      "wall": "#e2ddd0",
+      "roof": "#825143",
+      "street": "l1",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            6,
+            -1,
+            "brick"
+          ]
+        ],
+        "wallKind": 5,
+        "dormers": [
+          {
+            "at": -1.6,
+            "width": 2.4,
+            "sill": 6.4,
+            "eave": 8.5,
+            "ridge": 9.8,
+            "shape": "gable",
+            "features": [
+              [
+                "T",
+                0.5,
+                6.8500000000000005,
+                1.35,
+                1.2
+              ]
+            ]
+          }
+        ],
+        "fronts": {
+          "l1": {
+            "floors": [
+              [
+                1.15,
+                1.7,
+                1.6,
+                [
+                  1.7,
+                  5.8,
+                  10.3
+                ]
+              ],
+              [
+                4.6,
+                1.6,
+                1.15,
+                [
+                  1.7,
+                  5.8,
+                  10.3
+                ]
+              ]
+            ],
+            "frame": "#5f7569"
+          },
+          "g1": {
+            "floors": [
+              [
+                7.4,
+                1.2,
+                0.8,
+                [
+                  3.6,
+                  6.6
+                ]
+              ]
+            ],
+            "frame": "#5f7569"
+          },
+          "g-1": {},
+          "l-1": {
+            "floors": [
+              [
+                1.0,
+                1.7,
+                1.05,
+                [
+                  3,
+                  9
+                ]
+              ],
+              [
+                4.6,
+                1.5,
+                1.05,
+                [
+                  3,
+                  6,
+                  9
+                ]
+              ]
+            ],
+            "frame": "#5f7569"
+          }
+        }
+      }
+    },
+    {
+      "box": [
+        1585,
+        3401.8,
+        -0.305,
+        4.2,
+        9.6,
+        6.6,
+        6.6
+      ],
+      "shape": "flat",
+      "wall": "#e2ddd0",
+      "roof": "#87827a",
+      "street": "l1",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [],
+        "wallKind": 5,
+        "flat": {
+          "edge": "#64877a",
+          "high": 0.2,
+          "over": 0.1
+        },
+        "fronts": {
+          "l1": {
+            "floors": [
+              [
+                4.6,
+                1.6,
+                1.2,
+                [
+                  1.9
+                ]
+              ]
+            ],
+            "frame": "#5f7569",
+            "shop": {
+              "high": 3.2,
+              "wood": "#5f8a7a",
+              "openings": [
+                [
+                  "G",
+                  0.6,
+                  3.6
+                ]
+              ]
+            }
+          },
+          "g1": {},
+          "l-1": {
+            "floors": [],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 3.2,
+              "wood": "#5f8a7a",
+              "openings": [
+                [
+                  "G",
+                  0.6,
+                  3.6
+                ]
+              ]
+            }
+          },
+          "g-1": {}
+        }
+      }
+    },
+    {
+      "box": [
+        1586.2,
+        3411.6,
+        1.266,
+        10.6,
+        7.6,
+        6.8,
+        6.8
+      ],
+      "shape": "flat",
+      "wall": "#e2ddd0",
+      "roof": "#7f7a74",
+      "street": "l1",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [],
+        "wallKind": 5,
+        "flat": {
+          "edge": "#64877a",
+          "high": 0.2,
+          "over": 0.1,
+          "hats": [
+            [
+              1,
+              0,
+              1.6,
+              1.4,
+              0.7,
+              "#c9c6bd"
+            ]
+          ]
+        },
+        "fronts": {
+          "l1": {
+            "floors": [
+              [
+                1.6,
+                1.2,
+                1.1,
+                [
+                  2.2,
+                  5.2
+                ]
+              ],
+              [
+                4.3,
+                1.4,
+                1.9,
+                [
+                  2.2,
+                  5.2
+                ]
+              ]
+            ],
+            "frame": "#4c6f70",
+            "awnings": [
+              [
+                1,
+                3.4,
+                6.0,
+                "#c0604f",
+                "#e8e0d0"
+              ],
+              [
+                4,
+                6.4,
+                6.0,
+                "#c0604f",
+                "#e8e0d0"
+              ]
+            ],
+            "shop": {
+              "high": 2.4,
+              "wood": "#4c7f76",
+              "openings": [
+                [
+                  "D",
+                  7.6,
+                  8.8
+                ]
+              ]
+            }
+          },
+          "l-1": {
+            "floors": [
+              [
+                4.3,
+                1.5,
+                1.05,
+                [
+                  2,
+                  5,
+                  8
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    }
+  ]
+}
