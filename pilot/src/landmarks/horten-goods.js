@@ -10,8 +10,11 @@ import { obstacles } from '../core/meshes.js';
 import { groundHeight } from '../core/terrain.js';
 import { YARD_TRACKS } from '../railway/alignment.js';
 
-/** Middle of the goods house and its direction in radians. */
-const GOODS_HOUSE = [1820, 3212, 1.195];
+/** Middle of the goods house, its direction in radians, its length and its width, as in `data/horten/004.json`. */
+const GOODS_HOUSE = [1819.9, 3209.9, 1.195, 44, 10.5];
+
+/** Metres of roof over the ramps along both sides. */
+const OVER_RAMP = 2.3;
 
 /** Middle of the crane over the track, and its direction. */
 const CRANE = [1806, 3246, 1.195];
@@ -29,29 +32,46 @@ const WAGONS = [
 ];
 
 /**
- * The goods house: white boards, a dark roof, and gates towards the track and the street.
+ * The goods house: white boards, and a dark roof that reaches out over the ramps. Gates to the track and the street.
  */
 function buildGoodsHouse() {
-  const [x, y, angle] = GOODS_HOUSE;
+  const [x, y, angle, length, width] = GOODS_HOUSE;
   const base = groundHeight(x, y) + 0.95;
   const build = createBuilder(x, y, base, angle);
-  const [half, wide, eaves, ridge] = [14, 5, 3.6, 5.7];
-  const white = paint('#dedbd0', { kind: 2, side: 2 });
-  const gate = paint('#6b4a36', { kind: 1 });
+  const [half, wide, eaves, ridge] = [length / 2, width / 2, 3.7, 5.75];
+  const white = paint('#e3dfd0', { kind: 2, side: 2 });
+  const gate = paint('#4d5a63', { kind: 1 });
   build.box(2 * half + 0.2, 1.4, 2 * wide + 0.2, foundationStone, 0, -1.4, 0);
   wallBox(build, white, -half, half, -wide, wide, eaves);
   gables(build, white, -half, half, wide, eaves, ridge);
-  build.gableRoof(paint('#4b4844', { kind: 3, side: 2 }), -half, half, 0, wide, eaves, ridge, 1.6, 0.6);
-  for (const X of [-half - 0.6, half + 0.6]) build.bargeboards(whitePaint, X, 0, wide, eaves, ridge, 1.6);
+  build.gableRoof(
+    paint('#4c4e58', { kind: 5, side: 2 }),
+    -half,
+    half,
+    0,
+    wide,
+    eaves,
+    ridge,
+    OVER_RAMP,
+    0.35,
+  );
+  build.bargeboards(whitePaint, -half - 0.35, 0, wide, eaves, ridge, OVER_RAMP);
+  const fall = ((ridge - eaves) / wide) * OVER_RAMP;
+  // the last metres towards the office have no ramp
+  const [from, to] = [-half, half - 6.5];
   for (const side of [-1, 1]) {
-    build.box(2 * half, 0.95, 1.4, foundationStone, 0, -0.98, side * (wide + 0.75));
-    for (const X of [-9.5, 0, 9.5]) {
-      build.box(2.9, 2.85, 0.08, whitePaint, X, 0, side * (wide + 0.04));
-      build.box(2.6, 2.7, 0.08, gate, X, 0, side * (wide + 0.08));
+    build.box(to - from, 0.95, 1.9, foundationStone, (from + to) / 2, -0.98, side * (wide + 0.95));
+    build.box(2 * half + 0.7, 0.2, 0.06, whitePaint, 0, eaves - fall - 0.12, side * (wide + OVER_RAMP));
+    for (const X of [-17, -9, -1, 7, 13]) {
+      build.box(2.9, 2.75, 0.08, whitePaint, X, 0, side * (wide + 0.04));
+      build.box(2.6, 2.6, 0.08, gate, X, 0, side * (wide + 0.08));
     }
-    for (const X of [-4.8, 4.8]) build.window('l', X, 1.7, 2.7, 1.2, side * wide, { trim: whitePaint });
+    for (const X of [-13, -5, 3, 17, 19.5])
+      build.window('l', X, 1.3, 2.3, 1.1, side * wide, { trim: whitePaint });
   }
-  build.obstruct(0, 0, half + 0.3, wide + 1.6);
+  build.box(0.08, 2.9, 3.1, paint('#d8cdb8', { kind: 1 }), -half - 0.04, 0, 0);
+  build.obstruct((from + to) / 2, 0, (to - from) / 2 + 0.2, wide + 2);
+  build.obstruct(half - 3.2, 0, 3.4, wide + 0.3);
   build.finish();
 }
 
@@ -61,7 +81,7 @@ function buildGoodsHouse() {
 function buildCrane() {
   const [x, y, angle] = CRANE;
   const build = createBuilder(x, y, groundHeight(x, y), angle);
-  const steel = paint('#5d6a66', { metalness: 0.3 });
+  const steel = paint('#b4b8b3', { roughness: 0.6 });
   for (const X of [-2.4, 2.4])
     for (const e of [-1, 1]) {
       build.box(0.24, 6.4, 0.24, steel, X, 0, e * 5.4);

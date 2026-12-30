@@ -1,33 +1,64 @@
 {
   "id": "HORTEN-004",
-  "title": "Godshuset i Horten",
+  "title": "Godshuset og godskontoret i Horten",
   "facts": [
     "Godset ble lastet om mellom jernbanevogner og biler her",
-    "Plass og størrelse er målt i flyfotoet fra 1964, og utseendet er tegnet etter flyfoto fra 1960-årene"
+    "Huset hadde lasteramper og tak over rampene på begge langsidene, og et kontor i to etasjer i nordenden",
+    "Lengden, bredden og stedet er målt i flyfotoet fra 18. mai 1964, og utseendet er tegnet etter Widerøes fargefoto fra 1960 og 1964"
   ],
   "sources": [
-    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
-    "Flyfoto av Widerøe fra 1960-årene"
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Fargefoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/aa682476a6275b017b6b904a4d3815d5)",
+    "Fargefoto fra Widerøe, 30. september 1964 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/b88cf9d35801ae6ca22bada4a654a9fb)"
   ],
-  "missing": [
-    "Når huset ble bygd og revet"
-  ],
+  "missing": ["Når huset ble bygd og revet", "Vestsiden mot sporet er antatt lik østsiden"],
   "basis": "photo",
   "buildings": [
     {
-      "box": [
-        1820,
-        3212,
-        1.195,
-        28,
-        10,
-        4.5,
-        6.6
-      ],
+      "box": [1819.9, 3209.9, 1.195, 44, 10.5, 4.5, 6.7],
       "shape": "gable",
-      "wall": "#dedbd0",
-      "roof": "#4b4844",
+      "wall": "#e3dfd0",
+      "roof": "#4c4e58",
       "drawn": true
+    },
+    {
+      "box": [1833.2, 3237.2, 1.195, 16.5, 13, 7.3, 9.9],
+      "shape": "gable",
+      "wall": "#e8e4d6",
+      "roof": "#63676c",
+      "street": "l1",
+      "parts": {
+        "plinth": 0.7,
+        "chimneys": [[1.5, 0, "brick"]],
+        "fronts": {
+          "l1": {
+            "floors": [
+              [1.5, 1.35, 1.0, 8],
+              [4.6, 1.35, 1.0, 8],
+              [0.12, 0.4, 0.8, [9.5, 11.5, 13.5]]
+            ],
+            "frame": "#cfcabb"
+          },
+          "l-1": {
+            "floors": [
+              [1.5, 1.35, 1.0, 7],
+              [4.6, 1.35, 1.0, 7]
+            ],
+            "frame": "#cfcabb"
+          },
+          "g1": {
+            "floors": [
+              [1.5, 1.35, 1.0, [2, 5, 11]],
+              [4.6, 1.35, 1.0, 4]
+            ],
+            "frame": "#cfcabb"
+          },
+          "g-1": {
+            "floors": [[4.9, 1.2, 1.0, [1.2]]],
+            "frame": "#cfcabb"
+          }
+        }
+      }
     }
   ]
 }
