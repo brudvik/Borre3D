@@ -1,0 +1,281 @@
+{
+  "id": "HORTEN-180",
+  "title": "Storgata 44, Anders Hansen skotøy og Preus Foto",
+  "facts": [
+    "Trehus med ark og glassveranda mot gården. Anders Hansen Skotøyforretning og Preus Foto hadde butikker mot Storgata",
+    "Trygve Karlsen drev møbelforretning vegg i vegg med skobutikken. Gården tilhørte familien Karlsen, som hadde verksted i bakgården",
+    "Skobutikken ble drevet til 1980",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/4e35b7983ae90990184e43cf294bf42a)",
+    "Gjengangeren 10. mars 1960, 15. mai 1964 og 11. desember 1965 (nb.no)",
+    "Borreminne 2002, s. 80–85 (borreminne.com)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Når huset ble bygd",
+    "Fasaden mot Storgata er antatt",
+    "Hvilken del av gården møbelforretningen brukte",
+    "Skiltene er tegnet etter navnet i annonsene. Ingen bilder viser hvordan de så ut"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1534.9,
+        3356,
+        1.196,
+        11.4,
+        10.4,
+        5.6,
+        9.6
+      ],
+      "shape": "gable",
+      "wall": "#d3cdbe",
+      "roof": "#6d4e46",
+      "street": "l-1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            -1.6,
+            0,
+            "brick"
+          ],
+          [
+            1.6,
+            0,
+            "brick"
+          ]
+        ],
+        "dormers": [
+          {
+            "at": 0,
+            "width": 4,
+            "sill": 3.8,
+            "eave": 6,
+            "ridge": 8,
+            "shape": "gable",
+            "features": [
+              [
+                "T",
+                0.5,
+                4.25,
+                1.35,
+                1.1
+              ]
+            ],
+            "back": true
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -1.6,
+            "to": 2.4,
+            "out": 1.8,
+            "high": 6.6,
+            "low": 5.8,
+            "roof": "gable",
+            "features": [
+              [
+                "G",
+                0.5,
+                1.2,
+                2.6,
+                1.4
+              ],
+              [
+                "G",
+                0.5,
+                4.2,
+                2.6,
+                1.4
+              ]
+            ]
+          }
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                4,
+                1.2,
+                1.05,
+                [
+                  1.6,
+                  5.7,
+                  9.8
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.9,
+              "wood": "#7a5a42",
+              "openings": [
+                [
+                  "W",
+                  0.6,
+                  3.4
+                ],
+                [
+                  "D",
+                  3.9,
+                  4.9
+                ],
+                [
+                  "W",
+                  5.4,
+                  7.4
+                ],
+                [
+                  "D",
+                  7.8,
+                  8.7
+                ],
+                [
+                  "W",
+                  9,
+                  10.9
+                ]
+              ]
+            },
+            "signs": [
+              [
+                "ANDERS HANSEN SKO",
+                0.6,
+                5.4,
+                3.05,
+                0.45,
+                "#5a3428",
+                "#ecdcae"
+              ],
+              [
+                "PREUS FOTO",
+                7,
+                10.9,
+                3.05,
+                0.45,
+                "#2b2c31",
+                "#e8c24a"
+              ]
+            ]
+          },
+          "g-1": {
+            "floors": [
+              [
+                1.0,
+                1.5,
+                1.05,
+                [
+                  3.4,
+                  7
+                ]
+              ],
+              [
+                5,
+                1.5,
+                1.05,
+                [
+                  5.2
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [
+                5,
+                1.5,
+                1.05,
+                [
+                  5.2
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "l1": {
+            "floors": [
+              [
+                1.0,
+                1.5,
+                1.05,
+                [
+                  1.4,
+                  9.6
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    },
+    {
+      "box": [
+        1538.8,
+        3364.3,
+        -0.36,
+        8.6,
+        4.2,
+        3.4,
+        3.4
+      ],
+      "shape": "flat",
+      "wall": "#a98a76",
+      "roof": "#a39e94",
+      "street": "g-1",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [],
+        "wallKind": 6,
+        "flat": {
+          "edge": "#b5afa3",
+          "high": 0.2,
+          "over": 0.1
+        },
+        "fronts": {
+          "g-1": {
+            "floors": [],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.7,
+              "wood": "#7a5a42",
+              "openings": [
+                [
+                  "W",
+                  0.4,
+                  2.6
+                ],
+                [
+                  "D",
+                  2.9,
+                  3.8
+                ]
+              ]
+            },
+            "signs": [
+              [
+                "MØBLER",
+                0.5,
+                3.7,
+                2.9,
+                0.4,
+                "#e4dcc6",
+                "#5a3428"
+              ]
+            ]
+          },
+          "l-1": {},
+          "l1": {},
+          "g1": {}
+        }
+      }
+    }
+  ]
+}
