@@ -34,6 +34,7 @@ STEPS = [
     ("skoppum", "skoppum", "data/skoppum-land.json and the ground textures of Skoppum"),
     ("bastoy", "bastoy", "data/bastoy-land.json and the ground textures of Bastøy and the skerries"),
     ("lystlunden", "lystlunden", "data/lystlunden-land.json and the ground textures of Lystlunden and the canal"),
+    ("hospital", "hospital", "data/hospital-land.json and the ground textures around Horten sykehus"),
     ("register", "register", "data/register.json and husregister.csv"),
 ]
 

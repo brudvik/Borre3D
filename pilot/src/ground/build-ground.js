@@ -5,6 +5,8 @@ import { specialBox } from '../core/building-parts.js';
 import { SCENE } from '../core/helpers.js';
 import { factoryCellars } from '../bus-factory/old-factory-plan.js';
 import { churchCellars } from '../church/rooms/church-plan.js';
+import { isStanding } from '../core/period.js';
+import { hospitalCellars } from '../hospital/hospital-plan.js';
 import { loadImage } from '../core/load-image.js';
 import { imageTexture } from '../core/materials.js';
 import {
@@ -67,11 +69,13 @@ function villageCellars() {
 }
 
 /**
- * The halls of the bus factory, where the ground is higher than the floor at the back.
+ * The halls of the bus factory and the basement of the hospital, where the ground is higher than the floor at the back.
  *
  * @param {Object} grid - the tile
  */
-function factoryFloors({ picture }) {
+function dugOutFloors({ picture }) {
+  if (picture == 'north11' || picture == 'sykehuset1')
+    return isStanding('HORTEN-377') ? hospitalCellars() : [];
   const factory = picture == 'north3' && TOWN.find(({ id }) => id == 'HORTEN-324');
   return factory ? factoryCellars(factory.buildings) : [];
 }
@@ -106,7 +110,7 @@ export function buildGround() {
       hasSetts: whole?.setts,
       hasRock: grid.isRock,
       hasYards: /^(aasgaardstrand|skoppum|bastoy)\d/.test(name),
-      cellars: isVillage ? villageCellars() : factoryFloors(grid),
+      cellars: isVillage ? villageCellars() : dugOutFloors(grid),
       lowerBy,
     });
   }
