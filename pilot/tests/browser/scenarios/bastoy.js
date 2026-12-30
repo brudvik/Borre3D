@@ -5,7 +5,14 @@
 /** The houses: where they are, metres east and north, height of the floor above the ground, and direction. */
 const HOUSES = {
   administration: { place: [3781.45, -516, 0], foot: [3769, -516], floor: 1.2 },
+  school: { place: [3777.9, -458.2, Math.PI / 2], foot: [3786.9, -458.2], floor: 1.1 },
 };
+
+/** From the yard through the main door of the school to the hall. A walk must start outside, on the ground. */
+const TO_HALL = [
+  [10.4, 6.85],
+  [11.5, 4.6],
+];
 
 /**
  * Walks: the house, a name, where to start when it does not go on from the last one, places in the coordinates of the
@@ -33,6 +40,55 @@ const WALKS = [
       [-3, -0.8],
     ],
     0,
+  ],
+  ['school', 'through the main door', [8, 9.96], TO_HALL, 0],
+  [
+    'school',
+    'along the corridor',
+    null,
+    [
+      [9.9, 3.65],
+      [8, 3.65],
+      [-13.6, 3.6],
+    ],
+    0,
+  ],
+  ['school', 'out by the south door', null, [[-18.6, 3.45]], null],
+  ['school', 'into the classroom', [8, 9.96], [...TO_HALL, [13.6, 3.4], [13.6, 1.85], [8.6, 1.85]], 0],
+  [
+    'school',
+    'up the stairs to the church',
+    [8, 9.96],
+    [...TO_HALL, [14.5, 5.8], [20.3, 5.8], [20.5, 2.9], [13.8, 2.85]],
+    4.9,
+  ],
+  [
+    'school',
+    'up the aisle to the altar',
+    null,
+    [
+      [13.4, 0],
+      [-11, 0],
+      [-13.1, 0],
+    ],
+    5.2,
+  ],
+  [
+    'school',
+    'through the wing to the gymnasium',
+    [8, 9.96],
+    [...TO_HALL, [13.4, 6.6], [13.4, 19], [13.4, 22]],
+    0,
+  ],
+  [
+    'school',
+    'out in the yard from the gymnasium',
+    null,
+    [
+      [13.8, 29.5],
+      [8.4, 29.5],
+    ],
+    null,
   ],
 ];
 

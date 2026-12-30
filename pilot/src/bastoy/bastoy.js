@@ -3,11 +3,13 @@
  */
 import { buildAdministration } from './administration.js';
 import { buildBarnBridge } from './barn-bridge.js';
+import { buildSchoolChurch } from './school-church.js';
 
 /**
  * Builds the landmarks of the island.
  */
 export function buildBastoy() {
   buildAdministration();
+  buildSchoolChurch();
   buildBarnBridge();
 }

@@ -1,0 +1,51 @@
+{
+  "id": "BASTOY-002",
+  "title": "Kirken og skolen",
+  "facts": [
+    "Kirkesalen er i andre etasje, under det bratte taket, og klasserommene er under den. Gå gjerne inn hoveddøra i hjørnet, og opp trappa i tårnet",
+    "Den lave fløyen har gymsalen. Dit går man gjennom gangen",
+    "Arkitekten het Christian Fürst. Huset er fra skolehjemmets første år, omkring 1900",
+    "Trappegavlene, buene og stjernebåndene er i tegl, og veggene i grov, grå puss",
+    "I august 1965 sto det stillas rundt tårnet"
+  ],
+  "sources": [
+    "Statsbyggs verneplan for Bastøy fengsel (kompleks 2574, regjeringen.no), med plan av første etasje",
+    "Skråfoto fra Widerøe, 16. juni 1951 (032159 og 032160, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 1947 (BK-4027, Nasjonalbiblioteket, falt i det fri)",
+    "Fargefoto fra Widerøe, 9. august 1965 (157700, Nasjonalbiblioteket, falt i det fri)",
+    "Fargefoto fra Widerøe, 1970 (204252, Nasjonalbiblioteket, falt i det fri)",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)",
+    "Høyder fra laserskanning (© Kartverket)"
+  ],
+  "missing": [
+    "Når vinduene i gymsalen ble dekket til nederst. De var hele i 1951, og dekket i 1965",
+    "Bilder fra rommene på 60-tallet. Kirken, gangen og klasserommet følger nyere foto i verneplanen",
+    "Pultene, utstyret i gymsalen, orgelet og salmenumrene er antatt",
+    "Klasserommene mot sørvest, som er lukket her"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [3777.9, -458.2, 1.5708, 31.1, 10.4, 8.8, 13.1],
+      "shape": "gable",
+      "wall": "#8b857b",
+      "roof": "#83857f",
+      "drawn": true
+    },
+    {
+      "box": [3782.2, -439.3, 0, 6.1, 6.1, 13.1, 19.5],
+      "shape": "hip",
+      "wall": "#8b857b",
+      "roof": "#83857f",
+      "drawn": true
+    },
+    {
+      "box": [3800.9, -441.4, 0, 31.4, 10.3, 5.8, 10.6],
+      "shape": "gable",
+      "wall": "#e6e0d0",
+      "roof": "#83857f",
+      "drawn": true
+    }
+  ]
+}

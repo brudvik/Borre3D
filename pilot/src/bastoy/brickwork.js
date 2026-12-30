@@ -13,7 +13,7 @@ export const BRICKWORK = {
   brick: paint('#6c4136', { kind: 6, side: 2 }),
   cream: paint('#e6d3a3', { kind: 5, side: 2 }),
   wood: paint('#6d2a24'),
-  green: paint('#33423a'),
+  green: paint('#33423a', { side: 2 }),
 };
 
 /** Patterns of bricks: `#` is brown, and `.` is cream. Every line is a course. */

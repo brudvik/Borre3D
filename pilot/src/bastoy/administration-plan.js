@@ -44,7 +44,7 @@ export const WINDOW_PLACES = { main: [-0.2, 2.75, 5.7, 8.65, 11.6], gable: [-11.
 
 /** The dining hall on the ground floor: its walls, its height, and its columns. */
 export const DINING_HALL = {
-  x0: -6.74,
+  x0: -6.72,
   x1: 2.4,
   z0: -1.9,
   z1: 13.2,

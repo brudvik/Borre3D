@@ -158,5 +158,5 @@ export function furnishDiningHall(house) {
   house.inner.box(0.03, 0.12, 2, wood, SOUTH_BAY.x1 - 0.24, 1.55, 15.8);
   for (let i = 0; i < 9; i++)
     house.inner.box(0.1, 0.03, 0.03, metal, SOUTH_BAY.x1 - 0.29, 1.58, 14.95 + i * 0.21);
-  house.inner.box(1.2, 0.02, 0.7, house.paint('#54493c', { roughness: 1 }), STAIR_DOOR.u, 0.005, 16.6);
+  house.inner.box(1.2, 0.02, 0.7, house.paint('#54493c', { roughness: 1 }), STAIR_DOOR.u, 0.02, 16.6);
 }

@@ -48,11 +48,11 @@ function hallWalls() {
     },
     { side: 'l', at: z1, from: x0, to: SOUTH_BAY.x1 - 0.1, openings: [{ ...inside, at: u, width: 1.3 }] },
     {
-      ...{ side: 'l', at: SOUTH_BAY.z - 0.11, from: SOUTH_BAY.x0, to: SOUTH_BAY.x1 - 0.1, out: 1 },
+      ...{ side: 'l', at: SOUTH_BAY.z - 0.13, from: SOUTH_BAY.x0, to: SOUTH_BAY.x1 - 0.1, out: 1 },
       openings: [{ at: u, width, y0: 0, y1: top, kind: 'door', colour: '#5b3a2a' }],
     },
     { side: 'g', at: SOUTH_BAY.x0 + 0.4, from: z1, to: SOUTH_BAY.z - 0.1 },
-    { side: 'g', at: SOUTH_BAY.x1 - 0.11, from: z1, to: SOUTH_BAY.z - 0.1, out: 1 },
+    { side: 'g', at: SOUTH_BAY.x1 - 0.13, from: z1, to: SOUTH_BAY.z - 0.1, out: 1 },
   ];
 }
 

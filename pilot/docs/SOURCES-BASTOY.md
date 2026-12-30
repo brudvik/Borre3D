@@ -42,3 +42,8 @@ of their own in `pilot/data/bastoy`, and the ground comes from the step `bastoy`
   windows and doors in the photos of 1947, 1951, 1965 and 1970 and in those of the protection plan, which are not in the
   project. The dining hall follows a photo in the plan: the grey squares on the floor, the square columns and the
   colours. Where it was on the ground floor, the tables and the hatch are assumed.
+- **The church and school** (BASTOY-002) is drawn by hand from the same photos. The floor plan in the protection plan gives
+  the rooms: classrooms, a corridor and the stairs on the ground floor, and the gymnasium in the wing. The church is
+  upstairs. Its posts, ceiling, pews, altar and pulpit follow newer photos in the protection plan. The desks, the
+  equipment in the gymnasium, the organ and the hymn numbers are assumed. The lower part of the windows in the
+  gymnasium was covered between 1951 and 1965, and they are shown whole.
