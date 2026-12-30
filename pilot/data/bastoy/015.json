@@ -1,0 +1,92 @@
+{
+  "id": "BASTOY-015",
+  "title": "Langhuset ved Fjordgløtt",
+  "facts": [
+    "Langt hvitt hus i to etasjer med to piper, vendt mot gårdsplassen",
+    "Trebygning med rader av like vinduer: trolig både verksted og bolig"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Fargefoto fra Widerøe, 9. august 1965 (157699 og 157700, Nasjonalbiblioteket, falt i det fri)",
+    "Fargefoto fra Widerøe, 1970 (204252, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 25. mai 1957 (106316, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 16. juni 1951 (032159 og 032160, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 1947 (BK-4027, Nasjonalbiblioteket, falt i det fri)"
+  ],
+  "missing": ["Hva huset ble brukt til", "Fargene er fra august 1965, året etter dagen modellen viser"],
+  "basis": "photo",
+  "colours": "Hvitmalt panel og rødt tegltak",
+  "buildings": [
+    {
+      "box": [3675.4, -757, 0, 23, 8.8, 5.4, 8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#86473f",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.4,
+        "boarded": true,
+        "chimneys": [
+          [-4.5, 0, "brick"],
+          [6, 0, "brick"]
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.31, 1, 1, 1.3],
+          ["T", 0.44, 1, 1, 1.3],
+          ["T", 0.57, 1, 1, 1.3],
+          ["T", 0.7, 1, 1, 1.3],
+          ["T", 0.31, 3.6, 1, 1.2],
+          ["T", 0.44, 3.6, 1, 1.2],
+          ["T", 0.57, 3.6, 1, 1.2],
+          ["T", 0.7, 3.6, 1, 1.2],
+          ["D", 0.17, 0.4]
+        ],
+        "l-1": [
+          ["D", 0.12, 0.4],
+          ["D", 0.72, 0.4],
+          ["T", 0.24, 1, 1, 1.3],
+          ["T", 0.36, 1, 1, 1.3],
+          ["T", 0.48, 1, 1, 1.3],
+          ["T", 0.6, 1, 1, 1.3],
+          ["T", 0.84, 1, 1, 1.3],
+          ["T", 0.94, 1, 1, 1.3],
+          ["T", 0.08, 3.6, 1, 1.2],
+          ["T", 0.2, 3.6, 1, 1.2],
+          ["T", 0.32, 3.6, 1, 1.2],
+          ["T", 0.44, 3.6, 1, 1.2],
+          ["T", 0.56, 3.6, 1, 1.2],
+          ["T", 0.68, 3.6, 1, 1.2],
+          ["T", 0.8, 3.6, 1, 1.2],
+          ["T", 0.92, 3.6, 1, 1.2]
+        ],
+        "g-1": [
+          ["T", 0.3, 1],
+          ["T", 0.7, 1],
+          ["T", 0.3, 3.6],
+          ["k", 0.5, 6, 0.7, 0.7]
+        ],
+        "g1": [
+          ["T", 0.3, 1],
+          ["T", 0.7, 1],
+          ["T", 0.5, 3.6],
+          ["k", 0.5, 6, 0.7, 0.7]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [3690.2, -694],
+          [3690.4, -724],
+          [3690.8, -768]
+        ],
+        1.6,
+        1.1
+      ]
+    ]
+  }
+}
