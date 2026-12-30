@@ -1,0 +1,46 @@
+{
+  "id": "SKOPPUM-056",
+  "title": "Lyst hus med vinkel i skogkanten",
+  "facts": ["Lyst hus med et brutt tak og et utbygg mot øst, og et lite uthus i skogen"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "address": "Pauliveien 10",
+  "property": "47/25",
+  "buildings": [
+    {
+      "box": [-2894.0, 414, 0.087, 9, 8, 3.6, 6.5],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#aca9a1",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -3,
+            "to": 2.6,
+            "out": 3.4,
+            "high": 3.1,
+            "low": 2.6,
+            "roof": "lean",
+            "features": [["F", 0.5, 1, 1.4, 1.2]]
+          }
+        ]
+      }
+    },
+    {
+      "box": [-2903.4, 400.6, 1.571, 5, 2.4, 2, 2.8],
+      "shape": "gable",
+      "wall": "#8b867c",
+      "roof": "#aca9a1",
+      "isOutbuilding": true
+    }
+  ],
+  "garden": { "trees": [["spruce", -2909.4, 415, 11], ["spruce", -2881.4, 404, 11]] },
+  "replaces": [[-2895.1, 414.4]]
+}
