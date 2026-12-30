@@ -20,6 +20,7 @@
       "street": "l1",
       "parts": {
         "plinth": 0.15,
+        "chimneys": [],
         "wallKind": 1,
         "boarded": true,
         "fronts": {
@@ -46,6 +47,7 @@
       "street": "l1",
       "parts": {
         "plinth": 0.15,
+        "chimneys": [],
         "wallKind": 1,
         "boarded": true,
         "fronts": {
@@ -74,6 +76,7 @@
       "street": "l1",
       "parts": {
         "plinth": 0.15,
+        "chimneys": [],
         "wallKind": 1,
         "boarded": true,
         "fronts": {
@@ -102,6 +105,7 @@
       "street": "l1",
       "parts": {
         "plinth": 0.15,
+        "chimneys": [],
         "wallKind": 1,
         "boarded": true,
         "fronts": {
@@ -130,6 +134,7 @@
       "street": "l1",
       "parts": {
         "plinth": 0.15,
+        "chimneys": [],
         "wallKind": 1,
         "boarded": true,
         "fronts": {
@@ -158,6 +163,7 @@
       "street": "l1",
       "parts": {
         "plinth": 0.15,
+        "chimneys": [],
         "wallKind": 1,
         "boarded": true,
         "fronts": {
@@ -186,6 +192,7 @@
       "street": "l1",
       "parts": {
         "plinth": 0.15,
+        "chimneys": [],
         "wallKind": 1,
         "boarded": true,
         "fronts": {

@@ -30,6 +30,7 @@
       "street": "l1",
       "parts": {
         "plinth": 0.3,
+        "chimneys": [],
         "wallKind": 5,
         "boarded": false,
         "fronts": {
@@ -217,6 +218,7 @@
       "street": "l1",
       "parts": {
         "plinth": 0.3,
+        "chimneys": [],
         "wallKind": 5,
         "boarded": false,
         "flat": {
@@ -268,6 +270,7 @@
       "roof": "#8f9294",
       "parts": {
         "plinth": 0.3,
+        "chimneys": [],
         "wallKind": 6,
         "boarded": false,
         "flat": {
@@ -290,6 +293,7 @@
       "street": "g1",
       "parts": {
         "plinth": 0.2,
+        "chimneys": [],
         "wallKind": 5,
         "boarded": false,
         "fronts": {
