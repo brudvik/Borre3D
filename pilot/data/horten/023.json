@@ -2,111 +2,55 @@
   "id": "HORTEN-023",
   "title": "Murhuset ved Metodistkirken",
   "facts": [
-    "Hus i gul teglstein med hvite rammer og to arker med runde topper",
+    "Hus i gul teglstein mot gata, med hvite rammer og to arker med runde topper. Mot gården var teglsteinen rød",
+    "Taket var oransje i 1960",
     "Ved Storgata",
     "Plass og størrelse er målt i flyfotoet fra 1954"
   ],
   "sources": [
     "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
-    "Huset slik det står i dag, sett fra gata"
+    "Huset slik det står i dag, sett fra gata",
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ee2919ffb93d9883d7394bba1c843013)",
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/b30c7a639ecdba05dec11f166ecc4e1f)",
+    "Endre Pedersen: «Det var da, det …», Borreminne 1989, s. 17–20"
   ],
-  "missing": [
-    "Hvem som eide huset i 1960, og hvilke butikker som var der"
-  ],
+  "missing": [],
   "basis": "drawn",
   "buildings": [
     {
-      "box": [
-        1619.9,
-        3663.6,
-        -1.955,
-        15.4,
-        10,
-        6.6,
-        10.2
-      ],
+      "box": [1619.9, 3663.6, -1.955, 15.4, 10, 6.6, 10.2],
       "shape": "gable",
       "wall": "#b58f52",
-      "roof": "#55504d",
+      "roof": "#b0603f",
       "street": "l1",
       "parts": {
         "wallKind": 6,
         "fronts": {
           "l1": {
             "cornice": true,
-            "bands": [
-              3.5
-            ],
+            "bands": [3.5],
             "frame": "#ddd8ca",
             "floors": [
-              [
-                4.1,
-                1.65,
-                0.9,
-                [
-                  1.6
-                ]
-              ],
-              [
-                4.1,
-                1.65,
-                1.5,
-                [
-                  4.7,
-                  9.2,
-                  13.4
-                ]
-              ]
+              [4.1, 1.65, 0.9, [1.6]],
+              [4.1, 1.65, 1.5, [4.7, 9.2, 13.4]]
             ],
             "roundDormers": [
-              [
-                4.7,
-                2,
-                7.4,
-                8.6
-              ],
-              [
-                9.2,
-                2.6,
-                7.4,
-                8.7
-              ]
+              [4.7, 2, 7.4, 8.6],
+              [9.2, 2.6, 7.4, 8.7]
             ],
             "shop": {
               "high": 3,
               "openings": [
-                [
-                  "W",
-                  0.6,
-                  3.6
-                ],
-                [
-                  "D",
-                  4,
-                  5.4
-                ],
-                [
-                  "W",
-                  6,
-                  13
-                ]
+                ["W", 0.6, 3.6],
+                ["D", 4, 5.4],
+                ["W", 6, 13]
               ],
               "wood": "#3a2620",
               "goods": "books"
             },
             "awnings": [
-              [
-                0.4,
-                3.7,
-                3.1,
-                "#3f5878"
-              ],
-              [
-                5.9,
-                13.2,
-                3.1,
-                "#3f5878"
-              ]
+              [0.4, 3.7, 3.1, "#3f5878"],
+              [5.9, 13.2, 3.1, "#3f5878"]
             ]
           }
         },
@@ -114,46 +58,14 @@
       },
       "walls": {
         "l-1": [
-          [
-            "T",
-            0.125,
-            1
-          ],
-          [
-            "T",
-            0.375,
-            1
-          ],
-          [
-            "T",
-            0.625,
-            1
-          ],
-          [
-            "T",
-            0.875,
-            1
-          ],
-          [
-            "T",
-            0.125,
-            4.1
-          ],
-          [
-            "T",
-            0.375,
-            4.1
-          ],
-          [
-            "T",
-            0.625,
-            4.1
-          ],
-          [
-            "T",
-            0.875,
-            4.1
-          ]
+          ["T", 0.125, 1],
+          ["T", 0.375, 1],
+          ["T", 0.625, 1],
+          ["T", 0.875, 1],
+          ["T", 0.125, 4.1],
+          ["T", 0.375, 4.1],
+          ["T", 0.625, 4.1],
+          ["T", 0.875, 4.1]
         ],
         "g1": [],
         "g-1": []
