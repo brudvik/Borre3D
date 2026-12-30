@@ -1,0 +1,463 @@
+{
+  "id": "HORTEN-324",
+  "title": "Vestfold Bil & Karosseri A/S, bussfabrikken på Tveiten",
+  "facts": [
+    "Her ble det bygd busser. Verkstedet startet som Stedjeberg Auto i 1946, og ble Vestfold Bil & Karosseri (VBK) i 1951. Først på 1960-tallet var det landets største produsent av busskarosserier, med 64 busser i 1960",
+    "Hvitt kontorbygg i to etasjer mot veien, med BP-pumpe under et stort halvtak, og verkstedhaller med flate tak og glassoverlys bak",
+    "På bildet fra 1960 sto det røde stålskjelettet til en ny hall i hagen nord for verkstedet. På flyfotoet fra 1964 er hallen ferdig, med seks lange overlys",
+    "Hallene fra før 1960 er tegnet etter Widerøes fargefoto fra 19. juli 1960. Den nye hallen er målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/c1a3594e3f67183e5e6a108d7d04bf84)",
+    "Borreminne 1996, s. 43–54 (borreminne.com)",
+    "Gjengangeren 30. april 1955 og 1. juni 1957 (nb.no)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Når den store hallen sto ferdig",
+    "Forsiden mot veien er tegnet etter et bilde fra omkring 1950. Skiltet med firmanavnet er antatt",
+    "Om BP-pumpa fortsatt var i bruk i 1964. Fargene på pumpene og skiltet er antatt",
+    "Hva bygningen i sør ble brukt til. Portene er antatt"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [455.6, 1910.6, 1.19, 22.6, 10, 6.8, 7.6],
+      "shape": "hip",
+      "wall": "#e6e6de",
+      "roof": "#84898a",
+      "street": "l-1",
+      "parts": {
+        "plinth": 0.4,
+        "chimneys": [[-2, 0, "white"]],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [4.2, 1.4, 1.5, [1.8, 4.4, 8, 10.6, 14.2, 16.8, 20.4]],
+              [1.6, 1.1, 1.5, [1.8, 20.4]]
+            ],
+            "frame": "#efebe0",
+            "bands": [3.6],
+            "shop": {
+              "high": 2.9,
+              "wood": "#d9d6cc",
+              "openings": [
+                ["W", 3.6, 7.2, 0.8],
+                ["D", 7.8, 8.9],
+                ["W", 9.6, 13.2, 0.8],
+                ["P", 14.4, 17.8]
+              ]
+            },
+            "canopies": [[4, 16, 3.1, 4.6, "#d9d6cc"]],
+            "signs": [
+              ["VESTFOLD BIL & KAROSSERI A/S", 4, 19, 5.95, 0.55, null, "#7a2f2c", "plain"],
+              ["BP", 11.7, 13.1, 3.4, 1.05, "#1f6b3a", "#f0d24a"]
+            ]
+          },
+          "l1": {
+            "floors": [
+              [4.2, 1.4, 1.3, [2, 5, 9, 12, 16, 20]],
+              [1.3, 1.1, 1.4, [2, 5, 9]]
+            ],
+            "frame": "#efebe0",
+            "bands": [3.6]
+          },
+          "g-1": {
+            "floors": [
+              [4.2, 1.4, 1.2, [2, 5, 8]],
+              [1.2, 1.1, 1.4, [2, 5, 8]]
+            ],
+            "frame": "#efebe0",
+            "bands": [3.6]
+          },
+          "g1": {
+            "floors": [[4.2, 1.4, 1.2, [2.6, 7.4]]],
+            "frame": "#efebe0",
+            "bands": [3.6]
+          }
+        }
+      }
+    },
+    {
+      "box": [479.6, 1905, -0.38, 33, 15, 4.6, 4.6],
+      "shape": "flat",
+      "wall": "#d6dccb",
+      "roof": "#5f6366",
+      "parts": {
+        "plinth": 0.2,
+        "chimneys": [],
+        "flat": {
+          "edge": "#cfd3c8",
+          "high": 0.15,
+          "over": 0.25
+        },
+        "fronts": {
+          "l1": {
+            "floors": [[2, 1.1, 1.9, [2.4, 9.6, 13.4, 17.2]]],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 3.4,
+              "wood": "#dfe2d6",
+              "openings": [["P", 4.4, 7.8]]
+            }
+          },
+          "l-1": {},
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    },
+    {
+      "box": [505.4, 1891.6, -0.38, 21, 23, 5, 5],
+      "shape": "flat",
+      "wall": "#d6dccb",
+      "roof": "#64686a",
+      "parts": {
+        "plinth": 0.2,
+        "chimneys": [[-7.6, -1, "white"]],
+        "flat": {
+          "edge": "#d9ddd2",
+          "high": 0.15,
+          "over": 0.3
+        },
+        "fronts": {
+          "g1": {
+            "floors": [],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 3.6,
+              "wood": "#e6e6de",
+              "openings": [
+                ["P", 1.2, 4.8],
+                ["D", 6.6, 7.6],
+                ["P", 9.6, 13],
+                ["P", 13.8, 17.2],
+                ["P", 18, 21.4]
+              ]
+            }
+          },
+          "l-1": {},
+          "l1": {},
+          "g-1": {}
+        }
+      }
+    },
+    {
+      "box": [499.8, 1875.2, -0.38, 20, 8, 2.8, 3.6],
+      "shape": "gable",
+      "wall": "#cfd6c6",
+      "roof": "#9aa5a0",
+      "parts": {
+        "plinth": 0.2,
+        "chimneys": [],
+        "fronts": {
+          "l-1": {},
+          "l1": {
+            "floors": [],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.4,
+              "wood": "#c3cabb",
+              "openings": [["D", 3, 4]]
+            }
+          },
+          "g-1": {}
+        }
+      }
+    },
+    {
+      "box": [495.4, 1921, -0.38, 61, 22.6, 5.4, 5.4],
+      "shape": "flat",
+      "wall": "#dadfd4",
+      "roof": "#a4a8a6",
+      "parts": {
+        "plinth": 0.2,
+        "chimneys": [],
+        "flat": {
+          "edge": "#dfe1d8",
+          "high": 0.2,
+          "over": 0.3
+        },
+        "fronts": {
+          "g-1": {
+            "floors": [[2.6, 1.6, 1.9, [4, 8, 12, 16, 20]]],
+            "frame": "#efebe0"
+          },
+          "l-1": {
+            "floors": [[3, 1.8, 1.7, [4, 10, 16, 22, 28, 34, 40, 46, 52, 57]]],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [[2.6, 1.6, 1.8, [3, 19]]],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 3.8,
+              "wood": "#e2e4da",
+              "openings": [
+                ["P", 6, 9.8],
+                ["P", 11.4, 15.2]
+              ]
+            }
+          },
+          "l1": {}
+        }
+      }
+    },
+    {
+      "box": [484.6, 1858.4, -0.3, 32, 8, 3.2, 3.2],
+      "shape": "flat",
+      "wall": "#dcdcd2",
+      "roof": "#c6c8c4",
+      "parts": {
+        "plinth": 0.2,
+        "chimneys": [],
+        "flat": {
+          "edge": "#d9d9d0",
+          "high": 0.12,
+          "over": 0.25
+        },
+        "fronts": {
+          "l-1": {
+            "floors": [],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.7,
+              "wood": "#8c8f88",
+              "openings": [
+                ["P", 1.4, 5.6],
+                ["P", 7.4, 11.600000000000001],
+                ["P", 13.4, 17.6],
+                ["P", 19.4, 23.599999999999998],
+                ["P", 25.4, 29.599999999999998]
+              ]
+            }
+          },
+          "l1": {},
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    },
+    {
+      "box": [485.4, 1930.6, -0.38, 12, 4.4, 5.67, 6.97],
+      "shape": "hip",
+      "wall": "#7f8c88",
+      "roof": "#40696b",
+      "parts": {
+        "plinth": 0,
+        "chimneys": [],
+        "fronts": {
+          "l-1": {},
+          "l1": {},
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    },
+    {
+      "box": [501, 1924.4, -0.38, 12, 4.4, 6.02, 7.319999999999999],
+      "shape": "hip",
+      "wall": "#7f8c88",
+      "roof": "#40696b",
+      "parts": {
+        "plinth": 0,
+        "chimneys": [],
+        "fronts": {
+          "l-1": {},
+          "l1": {},
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    },
+    {
+      "box": [515.4, 1917.6, -0.38, 12, 4.4, 6.77, 8.07],
+      "shape": "hip",
+      "wall": "#7f8c88",
+      "roof": "#40696b",
+      "parts": {
+        "plinth": 0,
+        "chimneys": [],
+        "fronts": {
+          "l-1": {},
+          "l1": {},
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    },
+    {
+      "box": [482.4, 1920.4, -0.38, 12, 4.4, 6.07, 7.37],
+      "shape": "hip",
+      "wall": "#7f8c88",
+      "roof": "#40696b",
+      "parts": {
+        "plinth": 0,
+        "chimneys": [],
+        "fronts": {
+          "l-1": {},
+          "l1": {},
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    },
+    {
+      "box": [496.8, 1914.2, -0.38, 12, 4.4, 6.49, 7.79],
+      "shape": "hip",
+      "wall": "#7f8c88",
+      "roof": "#40696b",
+      "parts": {
+        "plinth": 0,
+        "chimneys": [],
+        "fronts": {
+          "l-1": {},
+          "l1": {},
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    },
+    {
+      "box": [511.4, 1907.6, -0.38, 12, 4.4, 7.08, 8.38],
+      "shape": "hip",
+      "wall": "#7f8c88",
+      "roof": "#40696b",
+      "parts": {
+        "plinth": 0,
+        "chimneys": [],
+        "fronts": {
+          "l-1": {},
+          "l1": {},
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    },
+    {
+      "box": [471, 1909, -0.38, 9, 4, 4.93, 6.2299999999999995],
+      "shape": "hip",
+      "wall": "#7f8c88",
+      "roof": "#40696b",
+      "parts": {
+        "plinth": 0,
+        "chimneys": [],
+        "fronts": {
+          "l-1": {},
+          "l1": {},
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    },
+    {
+      "box": [485.4, 1903, -0.38, 9, 4, 5.38, 6.68],
+      "shape": "hip",
+      "wall": "#7f8c88",
+      "roof": "#40696b",
+      "parts": {
+        "plinth": 0,
+        "chimneys": [],
+        "fronts": {
+          "l-1": {},
+          "l1": {},
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    },
+    {
+      "box": [507, 1894.6, -0.38, 9.4, 4, 5.37, 6.67],
+      "shape": "hip",
+      "wall": "#7f8c88",
+      "roof": "#40696b",
+      "parts": {
+        "plinth": 0,
+        "chimneys": [],
+        "fronts": {
+          "l-1": {},
+          "l1": {},
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    },
+    {
+      "box": [503.4, 1886.4, -0.38, 9.4, 4, 5.51, 6.81],
+      "shape": "hip",
+      "wall": "#7f8c88",
+      "roof": "#40696b",
+      "parts": {
+        "plinth": 0,
+        "chimneys": [],
+        "fronts": {
+          "l-1": {},
+          "l1": {},
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [437, 1898],
+        [444, 1898],
+        [470, 1888],
+        [466, 1868],
+        [504, 1848],
+        [530, 1922],
+        [498, 1938],
+        [502, 1968],
+        [470, 1973],
+        [474.4, 1958],
+        [458, 1948],
+        [444, 1934]
+      ]
+    ],
+    "pumps": [
+      [446.4, 1912.4, 1.19, "#2f6b43", "#e8c93e"],
+      [447.4, 1914.8, 1.19, "#2f6b43", "#e8c93e"]
+    ],
+    "flagpoles": [],
+    "cars": [
+      [480.4, 1963.4, "car", "#e4e2da", 160],
+      [479.5, 1960.8500000000001, "car", "#7b8f86", 160],
+      [478.59999999999997, 1958.3000000000002, "car", "#2d3a4a", 160],
+      [477.7, 1955.75, "car", "#e4e2da", 160],
+      [494.6, 1964.0, "car", "#7b8f86", 160],
+      [493.65000000000003, 1961.4, "car", "#e4e2da", 160],
+      [492.70000000000005, 1958.8, "car", "#6f8fa6", 160],
+      [491.75, 1956.2, "car", "#3d5a78", 160],
+      [490.8, 1953.6, "car", "#e4e2da", 160],
+      [489.85, 1951.0, "car", "#2d3a4a", 160],
+      [488.90000000000003, 1948.4, "car", "#8a2f35", 160],
+      [487.95000000000005, 1945.8, "car", "#d8d2bc", 160],
+      [487.0, 1943.2, "car", "#e4e2da", 160],
+      [474.8, 1872, "van", "#8d9aa0", 70],
+      [471, 1871.6, "car", "#e4e2da", 70],
+      [449.4, 1932, "car", "#e4e2da", 75],
+      [452, 1931.4, "car", "#d8d2bc", 75]
+    ],
+    "fences": [
+      [
+        [
+          [498.6, 1967],
+          [490.6, 1941.4]
+        ],
+        "boards",
+        1.1
+      ]
+    ]
+  },
+  "replaces": [
+    [473.8, 1890.6],
+    [524.8, 1924.6],
+    [496.5, 1866.8]
+  ]
+}
