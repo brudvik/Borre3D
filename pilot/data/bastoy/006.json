@@ -1,0 +1,86 @@
+{
+  "id": "BASTOY-006",
+  "title": "Gult og hvitt hus øst for låven",
+  "facts": [
+    "Lavt hus i to deler: en gul del med lyst tak, og en eldre hvit del med teglstein og pipe",
+    "Sto der allerede i 1947"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Fargefoto fra Widerøe, 9. august 1965 (157699 og 157700, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 25. mai 1957 (106316, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 1947 (BK-4027, Nasjonalbiblioteket, falt i det fri)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)",
+    "Høyder fra laserskanning (© Kartverket)"
+  ],
+  "missing": ["Hva huset ble brukt til", "Fargene er fra august 1965, året etter dagen modellen viser"],
+  "basis": "photo",
+  "colours": "Gul mur med lyst tak, og hvit del med tegltak",
+  "buildings": [
+    {
+      "box": [3896.8, -511.4, 1.571, 9.6, 11, 2.7, 4.6],
+      "shape": "gable",
+      "wall": "#ead79c",
+      "roof": "#d3d1c8",
+      "parts": {
+        "plinth": 0.3,
+        "wallKind": 5,
+        "chimneys": [[-2, 1.6, "brick"]]
+      },
+      "walls": {
+        "g-1": [["T", 0.14, 1, 1.1, 1.1]],
+        "l1": [
+          ["T", 0.25, 1, 1.1, 1.1],
+          ["T", 0.7, 1, 1.1, 1.1]
+        ],
+        "l-1": [
+          ["D", 0.5, 0.3],
+          ["T", 0.2, 1],
+          ["T", 0.8, 1]
+        ],
+        "g1": [
+          ["T", 0.3, 1],
+          ["T", 0.7, 1]
+        ]
+      }
+    },
+    {
+      "box": [3896.6, -520.9, 1.571, 9.6, 6.8, 3, 5.7],
+      "shape": "gable",
+      "wall": "#dfe3e2",
+      "roof": "#744540",
+      "isOutbuilding": true,
+      "parts": {
+        "gableColour": "#dfe3e2",
+        "annexes": [
+          {
+            "face": "g",
+            "back": true,
+            "from": -3.4,
+            "to": 3.4,
+            "out": 3.8,
+            "high": 3.1,
+            "low": 2.1,
+            "roof": "lean",
+            "features": [
+              ["k", 0.25, 1.2, 0.7, 0.5],
+              ["k", 0.7, 1.2, 0.7, 0.5]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.3, 1],
+          ["T", 0.7, 1]
+        ],
+        "l-1": [
+          ["D", 0.3, 0.1],
+          ["T", 0.7, 1]
+        ],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ]
+}
