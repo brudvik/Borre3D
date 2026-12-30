@@ -1,0 +1,59 @@
+{
+  "id": "HORTEN-161",
+  "title": "Lite hus med veranda i Søndre Enggate",
+  "facts": [
+    "Lite, hvitt hus med rødbrunt tak og en veranda mot hagen",
+    "Tegnet etter Widerøes fargefoto fra 30. september 1964, og målt i flyfotoet fra 18. mai 1964"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Fargefoto fra Widerøe, 30. september 1964 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/239b5e818f05ce2fc40135a8da9c3c91)"
+  ],
+  "missing": ["Hvem som bodde i huset, og når det ble bygd", "Sidene som ikke synes på fotoet, er antatt"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [1726.6, 3424.4, 1.317, 10, 4.8, 3.2, 5.4],
+      "shape": "gable",
+      "wall": "#ece9dd",
+      "roof": "#83585a",
+      "street": "g1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [],
+        "annexes": [
+          {
+            "face": "g",
+            "back": true,
+            "from": -2.1,
+            "to": 2.1,
+            "out": 1.8,
+            "high": 2.7,
+            "low": 2.4,
+            "roof": "lean",
+            "features": [
+              ["T", 0.3, 1, 1.2, 1.1],
+              ["T", 0.7, 1, 1.2, 1.1]
+            ]
+          }
+        ],
+        "fronts": {
+          "g1": {
+            "floors": [[1.0, 1.5, 1.05, [2.4]]],
+            "frame": "#efebe0"
+          },
+          "l1": {
+            "floors": [[1.0, 1.5, 1.05, 3]],
+            "frame": "#efebe0"
+          },
+          "l-1": {
+            "floors": [[1.0, 1.5, 1.05, 2]],
+            "frame": "#efebe0"
+          },
+          "g-1": {}
+        }
+      }
+    }
+  ]
+}
