@@ -1,0 +1,52 @@
+{
+  "id": "HORTEN-156",
+  "title": "Hvitt hus med langt, brunt tak i Søndre Enggate",
+  "facts": [
+    "Lavt, hvitt trehus med stort, brunt tegltak. Bak lå et lite drivhus",
+    "Tegnet etter Widerøes fargefoto fra 30. september 1964, og målt i flyfotoet fra 18. mai 1964"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Fargefoto fra Widerøe, 30. september 1964 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/239b5e818f05ce2fc40135a8da9c3c91)"
+  ],
+  "missing": ["Hvem som bodde i huset, og når det ble bygd", "Sidene som ikke synes på fotoet, er antatt"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [1764.7, 3416.6, -0.262, 11.8, 10, 3.4, 7.2],
+      "shape": "gable",
+      "wall": "#ece9dd",
+      "roof": "#6c5357",
+      "street": "l-1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [[0.2, 0.2, "brick"]],
+        "fronts": {
+          "l1": {
+            "floors": [[1.0, 1.5, 1.05, [1.8, 5.4, 9.6]]],
+            "frame": "#efebe0"
+          },
+          "l-1": {
+            "floors": [[1.0, 1.5, 1.05, [1.8, 4.6, 7.4, 10]]],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [1.0, 1.5, 1.05, 2],
+              [4.2, 1.4, 1.0, [5]]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [1.0, 1.5, 1.05, 2],
+              [4.2, 1.4, 1.0, [5]]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ]
+}
