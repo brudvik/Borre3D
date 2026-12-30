@@ -1,0 +1,78 @@
+{
+  "id": "HORTEN-152",
+  "title": "Teglbygning med heiseluke bak havneveien",
+  "facts": [
+    "Verksted eller lager av tegl, med heiseluke i en liten ark over porten. Vest for det sto et åpent skur med lyst tak",
+    "Tegnet etter Widerøes fargefoto fra 30. september 1964, og målt i flyfotoet fra 18. mai 1964"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Fargefoto fra Widerøe, 30. september 1964 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/239b5e818f05ce2fc40135a8da9c3c91)"
+  ],
+  "missing": ["Hvem som brukte bygningen, og når den ble bygd", "Sidene som ikke synes på fotoet, er antatt"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [1769.5, 3388.9, -0.437, 9.6, 9.6, 4.6, 8],
+      "shape": "gable",
+      "wall": "#8f6258",
+      "roof": "#644e56",
+      "street": "l1",
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.2,
+        "wallKind": 6,
+        "boarded": false,
+        "dormers": [
+          {
+            "at": 0.2,
+            "width": 1.8,
+            "sill": 3.4,
+            "eave": 6,
+            "ridge": 7,
+            "shape": "gable",
+            "features": [["D", 0.5, 3.5, 2.1, 1]]
+          }
+        ],
+        "fronts": {
+          "l1": {
+            "floors": [[1.4, 1.2, 1.1, [1.9, 7.8]]],
+            "frame": "#efebe0",
+            "panels": [[4.1, 5.6, 0.1, 2.6, "#dcd8c4"]]
+          },
+          "g1": {
+            "floors": [[1.4, 1.2, 1.1, 2]],
+            "frame": "#efebe0"
+          },
+          "g-1": {},
+          "l-1": {
+            "floors": [[1.4, 1.2, 1.1, 2]],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    },
+    {
+      "box": [1760.8, 3392.6, -0.437, 8, 12, 3.6, 5],
+      "shape": "lean",
+      "wall": "#8a877c",
+      "roof": "#b5b3a4",
+      "street": "l1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [],
+        "fronts": {
+          "l1": {
+            "floors": [],
+            "frame": "#efebe0",
+            "panels": [[3.8, 7.6, 0, 2.8, "#2f2d2c"]]
+          },
+          "l-1": {},
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    }
+  ]
+}
