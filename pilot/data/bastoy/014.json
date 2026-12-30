@@ -1,0 +1,164 @@
+{
+  "id": "BASTOY-014",
+  "title": "Fjordgløtt",
+  "facts": [
+    "Internat for en av guttegruppene, med halvvalmede gavler, skifertak og store vinduer",
+    "Flaggstang og hekk foran huset",
+    "Brant ned i 1993"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Fargefoto fra Widerøe, 9. august 1965 (157699 og 157700, Nasjonalbiblioteket, falt i det fri)",
+    "Fargefoto fra Widerøe, 1970 (204252, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 16. juni 1951 (032159 og 032160, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 1947 (BK-4027, Nasjonalbiblioteket, falt i det fri)",
+    "Statsbyggs verneplan for Bastøy fengsel (kompleks 2574, regjeringen.no)"
+  ],
+  "missing": [
+    "At dette var Fjordgløtt og ikke Fram er sluttet av at Fram skal ha vært lik Solvang",
+    "Fargene er fra august 1965, året etter dagen modellen viser"
+  ],
+  "basis": "photo",
+  "colours": "Lys puss med bånd av teglstein, og lyst skifertak",
+  "buildings": [
+    {
+      "box": [3657.1, -708.5, 1.571, 25, 9.6, 5.9, 9.8],
+      "shape": "hip",
+      "wall": "#ece3c6",
+      "roof": "#a9aba6",
+      "parts": {
+        "plinth": 0.8,
+        "wallKind": 5,
+        "plinthColour": "#8d8a83",
+        "chimneys": [[3.4, -0.8, "brick"]],
+        "wings": [
+          {
+            "from": -12.4,
+            "to": -4.2,
+            "halfHip": 0.45,
+            "eave": 6.2,
+            "ridge": 9.6,
+            "out": 0.9,
+            "features": [
+              ["S", 0.27, 1.1, 1.4, 2.4],
+              ["S", 0.73, 1.1, 1.4, 2.4],
+              ["k", 0.14, 5, 0.7, 0.95],
+              ["k", 0.32, 5, 0.7, 0.95],
+              ["k", 0.5, 5, 0.7, 0.95],
+              ["k", 0.68, 5, 0.7, 0.95],
+              ["k", 0.86, 5, 0.7, 0.95],
+              ["X", 0.5, 4.35, 7.9, 0.24, "#b9825a"]
+            ]
+          },
+          {
+            "from": 4.2,
+            "to": 12.4,
+            "halfHip": 0.45,
+            "eave": 6.2,
+            "ridge": 9.6,
+            "out": 0.9,
+            "features": [
+              ["S", 0.27, 1.1, 1.4, 2.4],
+              ["S", 0.73, 1.1, 1.4, 2.4],
+              ["k", 0.14, 5, 0.7, 0.95],
+              ["k", 0.32, 5, 0.7, 0.95],
+              ["k", 0.5, 5, 0.7, 0.95],
+              ["k", 0.68, 5, 0.7, 0.95],
+              ["k", 0.86, 5, 0.7, 0.95],
+              ["X", 0.5, 4.35, 7.9, 0.24, "#b9825a"]
+            ]
+          },
+          {
+            "back": true,
+            "from": -12.4,
+            "to": -4.2,
+            "halfHip": 0.45,
+            "eave": 6.2,
+            "ridge": 9.6,
+            "out": 0.9,
+            "features": [
+              ["S", 0.27, 1.1, 1.4, 2.4],
+              ["S", 0.73, 1.1, 1.4, 2.4],
+              ["k", 0.14, 5, 0.7, 0.95],
+              ["k", 0.32, 5, 0.7, 0.95],
+              ["k", 0.5, 5, 0.7, 0.95],
+              ["k", 0.68, 5, 0.7, 0.95],
+              ["k", 0.86, 5, 0.7, 0.95],
+              ["X", 0.5, 4.35, 7.9, 0.24, "#b9825a"]
+            ]
+          },
+          {
+            "back": true,
+            "from": 4.2,
+            "to": 12.4,
+            "halfHip": 0.45,
+            "eave": 6.2,
+            "ridge": 9.6,
+            "out": 0.9,
+            "features": [
+              ["S", 0.27, 1.1, 1.4, 2.4],
+              ["S", 0.73, 1.1, 1.4, 2.4],
+              ["k", 0.14, 5, 0.7, 0.95],
+              ["k", 0.32, 5, 0.7, 0.95],
+              ["k", 0.5, 5, 0.7, 0.95],
+              ["k", 0.68, 5, 0.7, 0.95],
+              ["k", 0.86, 5, 0.7, 0.95],
+              ["X", 0.5, 4.35, 7.9, 0.24, "#b9825a"]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["S", 0.39, 1.1, 1.3, 2.4],
+          ["D", 0.5, 0.8, 1.2, 2.4, "#5b4a3c"],
+          ["S", 0.61, 1.1, 1.3, 2.4],
+          ["k", 0.44, 4.6, 0.8, 0.9],
+          ["k", 0.56, 4.6, 0.8, 0.9]
+        ],
+        "l-1": [
+          ["S", 0.39, 1.1, 1.3, 2.4],
+          ["S", 0.5, 1.1, 1.3, 2.4],
+          ["S", 0.61, 1.1, 1.3, 2.4],
+          ["k", 0.44, 4.6, 0.8, 0.9],
+          ["k", 0.56, 4.6, 0.8, 0.9]
+        ],
+        "g-1": [
+          ["S", 0.25, 1.1, 1.4, 2.4],
+          ["S", 0.75, 1.1, 1.4, 2.4],
+          ["k", 0.4, 4.8, 0.6, 0.6],
+          ["k", 0.5, 4.8, 0.6, 0.6],
+          ["k", 0.6, 4.8, 0.6, 0.6],
+          ["X", 0.5, 4.2, 9.4, 0.24, "#b9825a"]
+        ],
+        "g1": [
+          ["S", 0.25, 1.1, 1.4, 2.4],
+          ["S", 0.75, 1.1, 1.4, 2.4],
+          ["k", 0.5, 4.8, 0.8, 0.7],
+          ["X", 0.5, 4.2, 9.4, 0.24, "#b9825a"]
+        ]
+      }
+    },
+    {
+      "box": [3637.3, -766, 0, 3.6, 6, 2.2, 3],
+      "shape": "gable",
+      "wall": "#8b867c",
+      "roof": "#a9a79f",
+      "isOutbuilding": true
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [3651.8, -721.6],
+          [3630.2, -722],
+          [3631, -758.5]
+        ],
+        "masonry",
+        0.9
+      ]
+    ],
+    "flagpoles": [[3672, -707.5, 14]]
+  }
+}
