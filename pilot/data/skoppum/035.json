@@ -1,0 +1,31 @@
+{
+  "id": "SKOPPUM-035",
+  "title": "Hus ved Skytterplanen",
+  "facts": ["Hus med lys takflate mot øst, like sør for idrettsplassen", "Et lite uthus sto ved veien"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "address": "Pauliveien 35",
+  "property": "45/72",
+  "buildings": [
+    {
+      "box": [-2821.0, 742.2, 1.274, 11, 10.2, 4, 7.2],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#8f8c86",
+      "parts": { "plinth": 0.6, "chimneys": [[0, 0, "brick"]] }
+    },
+    {
+      "box": [-2838.9, 758.5, -0.611, 4.4, 3.6, 2.2, 3.2],
+      "shape": "gable",
+      "wall": "#8b867c",
+      "roof": "#aca9a1",
+      "isOutbuilding": true
+    }
+  ],
+  "garden": { "trees": [["birch", -2834.4, 755, 8], ["birch", -2839.4, 739, 8], ["birch", -2845.4, 741, 8]] },
+  "replaces": [[-2835.8, 757.3], [-2819.1, 741.1]]
+}
