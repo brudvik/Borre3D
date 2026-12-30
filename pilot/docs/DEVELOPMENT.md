@@ -35,6 +35,8 @@ tests of the API and the site need Docker, and Node 22.
 | `npm run test:site`                  | the finished site in Chrome: setup with a passkey, sending in from a phone, reading it |
 | `npm run prepare`                    | turns on the git hook that runs `npm test` before every commit (once per clone)        |
 
+Each browser needs about 4 GB. Set `PARALLEL=2` before the browser tests if the computer runs out of memory.
+
 ## Folders
 
 | Folder           | Content                                                                                   |

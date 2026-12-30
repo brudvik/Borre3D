@@ -4,7 +4,7 @@
  *
  * Usage: node pilot/tests/browser/run.mjs [scenario ...]
  *
- * Set the environment variable CHROME if Chrome is not found.
+ * Set the environment variable CHROME if Chrome is not found, and PARALLEL to 2 if the computer is short of memory.
  */
 import { spawn } from 'node:child_process';
 import { existsSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
@@ -16,8 +16,8 @@ import { serve } from '../../tools/serve.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 
-/** How many browsers may run side by side. */
-const PARALLEL = 4;
+/** How many browsers may run side by side. Each of them needs about 4 GB. */
+const PARALLEL = Number(process.env.PARALLEL) || 4;
 
 /** Seconds before a scenario is stopped. */
 const TIMEOUT = 110;
@@ -30,6 +30,9 @@ const ALONE = ['frame-rate'];
 
 /** Scenarios that open the model that is one file, without a server. */
 const WITHOUT_SERVER = ['standalone'];
+
+/** Scenarios that take the graphics memory from the model on purpose. */
+const WITHOUT_MEMORY = ['graphics-memory'];
 
 /** Window size of scenarios that need another one than the default. */
 const WINDOW = { hud: '1920,1080', search: '1280,720', 'frame-rate': '1920,1080' };
@@ -52,8 +55,11 @@ const CHROME = [
 function scenarioScript(name, share) {
   const source = readFileSync(path.join(HERE, 'scenarios', `${name}.js`), 'utf8');
   const scenario = source.replace('export default async function', 'async function scenario');
+  const watchMemory = `document.querySelector('#view').addEventListener('webglcontextlost', () =>
+  console.log('TEST fail the computer ran out of graphics memory, so try again with PARALLEL=2'));`;
   return `<script>
 addEventListener('error', (event) => console.log('TEST fail script error: ' + event.message));
+${WITHOUT_MEMORY.includes(name) ? '' : watchMemory}
 ${scenario}
 const waitForModel = setInterval(async () => {
   if (!window.pilot) return;
