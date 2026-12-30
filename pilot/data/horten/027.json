@@ -1,95 +1,131 @@
 {
   "id": "HORTEN-027",
-  "title": "Langt trehus ved Torget",
+  "title": "Bygård på sørsiden av Torget",
   "facts": [
-    "Plass og størrelse er målt i flyfotoet fra 1954",
-    "Ved Apotekergata",
-    "Utseendet er antatt"
+    "Pusset bygård i tre etasjer med skifertak, brannmur mot øst og en smal fløy inn i gården",
+    "Langs Apotekergata lå slakter Wiik og Neverdahl med sine utstillingsvinduer",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960 og 30. september 1964, og målt i flyfotoet fra mai 1964"
   ],
   "sources": [
-    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)"
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/217f9edeaaf0a97680ab02573b9d70f5)",
+    "Skråfoto fra Widerøe, 30. september 1964 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/2f962bf159eb44142364b377c2c9c633)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Endre Pedersen: «Det var da, det …», Borreminne 1989, s. 17–20"
   ],
   "missing": [
-    "Hvem som eide huset i 1960, og hvilke butikker som var der",
-    "Farge, dører og vinduer"
+    "Hvem som hadde hvilken dør. Rekkefølgen er fra kilden, men hvilket hus hver butikk lå i, er antatt",
+    "Fronten mot Torget synes ikke på bildene. Vinduene, dørene og skiltene der er antatt"
   ],
-  "basis": "photo",
+  "basis": "drawn",
   "buildings": [
     {
-      "box": [
-        1660.6,
-        3701.4,
-        2.339,
-        20,
-        10,
-        6.2,
-        9.6
-      ],
+      "box": [1660.4, 3701.2, 2.339, 20, 10, 8.6, 12],
       "shape": "gable",
-      "wall": "#cdb88a",
-      "roof": "#74544a",
+      "wall": "#e3dbc2",
+      "roof": "#80868a",
       "street": "l1",
       "parts": {
-        "boarded": true,
+        "halfHip": 0.55,
+        "chimneys": [
+          [-6, -1, "brick"],
+          [4, -1, "brick"],
+          [8, -2, "brick"]
+        ],
+        "plinth": 0.12,
+        "wallKind": 5,
+        "boarded": false,
+        "dormers": [
+          {
+            "at": 0,
+            "width": 4.2,
+            "sill": 8.5,
+            "eave": 10.3,
+            "ridge": 11.8,
+            "shape": "gable",
+            "features": [["T", 0.5, 8.95, 1.35, 1.1]]
+          }
+        ],
         "fronts": {
           "l1": {
-            "bands": [
-              3.35
-            ],
+            "cornice": true,
+            "bands": [3.5],
+            "frame": "#efeadb",
             "floors": [
-              [
-                3.9,
-                1.6,
-                1.05,
-                8,
-                "hood"
-              ]
+              [4.1, 1.6, 1.05, 8, "hood"],
+              [6.6, 1.3, 1.05, 8, "plain"]
             ],
             "shop": {
-              "high": 2.9,
-              "openings": [
-                [
-                  "W",
-                  0.5,
-                  4.43
-                ],
-                [
-                  "D",
-                  4.88,
-                  6.03
-                ],
-                [
-                  "W",
-                  6.48,
-                  10.42
-                ],
-                [
-                  "w",
-                  10.87,
-                  11.97
-                ],
-                [
-                  "w",
-                  12.42,
-                  13.52
-                ],
-                [
-                  "D",
-                  13.97,
-                  15.12
-                ],
-                [
-                  "W",
-                  15.57,
-                  19.5
-                ]
-              ],
+              "high": 3,
               "wood": "#4a3a2e",
-              "goods": "books"
-            }
-          }
-        },
-        "plinth": 0.12
+              "goods": "meat",
+              "openings": [
+                ["W", 0.6, 4.2, 0.55, "meat"],
+                ["D", 4.7, 5.8],
+                ["W", 6.3, 9, 0.55, "meat"],
+                ["D", 10, 11.2],
+                ["W", 11.7, 15.2, 0.55, "clothes"],
+                ["W", 15.7, 19.4, 0.55, "clothes"]
+              ]
+            },
+            "signs": [
+              ["SLAKTER WIIK", 1.6, 6.6, 3.08, 0.4, "#e9e2cf", "#8c2a2a"],
+              ["NEVERDAHL", 12, 18, 3.08, 0.4, "#2f3d4c", "#efe6cc"]
+            ],
+            "awnings": [[0.5, 4.3, 2.98, "#e8e2d0", "#8a3b30"]]
+          },
+          "l-1": {
+            "floors": [
+              [1.3, 1.4, 1.4, [12, 14.6, 17.6]],
+              [4.1, 1.4, 1.4, [12, 14.6, 17.6]],
+              [6.7, 1.2, 1.4, [12, 14.6, 17.6]]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    },
+    {
+      "box": [1654.4, 3694.6, 0.768, 8.6, 8.4, 8.2, 10],
+      "shape": "hip",
+      "wall": "#e3dbc2",
+      "roof": "#80868a",
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.12,
+        "wallKind": 5,
+        "boarded": false,
+        "fronts": {
+          "g-1": {
+            "frame": "#efeadb",
+            "floors": [
+              [4.1, 1.4, 1.0, [1.6, 6.8]],
+              [6.6, 1.3, 1.0, [1.6, 6.8]]
+            ],
+            "shop": {
+              "high": 2.4,
+              "wood": "#5a3b28",
+              "openings": [["D", 3.8, 4.8]]
+            },
+            "balconies": [[4.2, 4.2, 2.2]]
+          },
+          "l1": {
+            "floors": [
+              [4.1, 1.4, 1.0, 2],
+              [6.6, 1.3, 1.0, 2]
+            ],
+            "frame": "#efebe0"
+          },
+          "l-1": {
+            "floors": [
+              [4.1, 1.4, 1.0, 2],
+              [6.6, 1.3, 1.0, 2]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {}
+        }
       }
     }
   ]
