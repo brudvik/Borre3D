@@ -170,6 +170,17 @@ export function buildHaltPlatform(side, track, a, b) {
   buildPlatformSide('slope', side, track, a, b);
 }
 
+/**
+ * The narrow platform between two tracks, to the left of one of them.
+ *
+ * @param {Object} track - from createTrack
+ * @param {number} a - start along the track in metres
+ * @param {number} b - end along the track in metres
+ */
+export function buildNarrowPlatform(track, a, b) {
+  buildPlatformSide('narrow', 1, track, a, b);
+}
+
 /** Cross sections behind the stone edge: metres from the middle of the track, and height. */
 const BEHIND_EDGE = {
   island: [
@@ -183,6 +194,11 @@ const BEHIND_EDGE = {
     [5, 0.1],
     [5.6, -0.25],
   ],
+  narrow: [
+    [2.5, 0.5],
+    [4.3, 0.5],
+    [4.31, -0.4],
+  ],
   wide: [
     [2.5, 0.5],
     [10.6, 0.54],
@@ -190,6 +206,9 @@ const BEHIND_EDGE = {
     [11.6, -0.4],
   ],
 };
+
+/** Middle and width of the walls at the ends, for the platforms where they are wider. */
+const END_WALLS = { wide: [4.8, 6.1], narrow: [3.02, 2.58] };
 
 /**
  * Platform on one side of a track.
@@ -253,7 +272,7 @@ function buildPlatformSide(shape, side, track, a, b) {
   }
   for (const s of [a, b]) {
     const [x, y, z, r] = track.at(s);
-    const [middle, width] = shape == 'wide' ? [4.8, 6.1] : [2.9, 2.3];
+    const [middle, width] = END_WALLS[shape] ?? [2.9, 2.3];
     addBox(
       x - Math.sin(r) * middle * side,
       y + Math.cos(r) * middle * side,

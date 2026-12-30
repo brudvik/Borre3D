@@ -16,7 +16,7 @@ import {
   lineMaterials,
   wireBeside,
 } from './overhead-line.js';
-import { buildLeftPlatform, buildPlatform, layRails, laySleepers } from './track.js';
+import { buildLeftPlatform, buildNarrowPlatform, buildPlatform, layRails, laySleepers } from './track.js';
 import { buildTrain } from './train.js';
 
 /** The part of the platforms at Skoppum along the tracks: from south to north, metres east and north. */
@@ -28,6 +28,10 @@ const SKOPPUM_PLATFORM = {
   branch: [
     [-2595, 1210],
     [-2609.5, 1110],
+  ],
+  between: [
+    [-2628.9, 1100],
+    [-2597.8, 1296],
   ],
 };
 
@@ -42,7 +46,7 @@ const LAMP_POSTS = [
   [131, 170.5, 1],
   [199.5, 183.6, 1],
   [-2606.5, 1106, 1],
-  [-2601, 1185, 1],
+  [-2611.5, 1184, 1],
 ];
 
 /**
@@ -68,6 +72,7 @@ export function buildRailway() {
     [RAILWAY, SKOPPUM_PLATFORM.branch],
   ])
     buildPlatform(true, track, ...ends.map((end) => track.distanceAt(...end)));
+  buildNarrowPlatform(MAIN_LINE, ...SKOPPUM_PLATFORM.between.map((end) => MAIN_LINE.distanceAt(...end)));
   buildBridges();
   buildHalts();
   const crossing = buildLevelCrossing();
