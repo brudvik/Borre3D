@@ -4,6 +4,7 @@
 import { signTexture } from '../core/building-parts.js';
 import { paint, standardMaterial } from '../core/materials.js';
 import { drawTownWindow } from './front-board.js';
+import { hangLetters } from './letters.js';
 import { shopGlass } from './shop-display.js';
 import { STONE } from '../shading/masonry.js';
 
@@ -107,12 +108,15 @@ export function drawAwning({ house, point }, [from, to, high, ...colours]) {
 }
 
 /**
- * A board with a painted name above the shop.
+ * A board with a painted name above the shop, or loose letters when there is no colour behind them.
  *
  * @param {Object} board - from drawingBoard
- * @param {Array} sign - text, from, to, the height of its lower edge, how high it is, and the two colours
+ * @param {Array} sign - text, from, to, the height of its lower edge, how high it is, the colour of the board or null,
+ *   colour of the letters, and the font of loose letters
  */
-export function hangShopSign({ house, box, point, turn }, [text, from, to, low, high, background, letters]) {
+export function hangShopSign(board, [text, from, to, low, high, background, letters, font]) {
+  if (!background) return hangLetters(board, [text, from, to, low, high, letters, font]);
+  const { house, box, point, turn } = board;
   const key = [text, background, letters].join('|');
   if (!signs.has(key)) {
     const wide = Math.min(1024, Math.round(((to - from) / high) * 96));

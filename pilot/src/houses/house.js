@@ -8,6 +8,7 @@ import { addGableHood, addRidgeBelfry } from './belfries.js';
 import { addBrokenRoof, brokenProfile } from './broken-roofs.js';
 import { addDormer } from './dormers.js';
 import { assumedFeatures } from './assumed-features.js';
+import { addFlatRoof } from './flat-roof.js';
 import { cutProfile } from './half-hips.js';
 import { foundationDepth, plinthKind, stepsBegin } from './footing.js';
 import { FACADES, OLD_HOUSE, OUTBUILDING, ROOF_COLOURS, WALL_COLOURS, sharedTile } from './house-types.js';
@@ -77,7 +78,8 @@ function describe(record, parts, drawn) {
     overhang: isOutbuilding ? 0.35 : 0.5,
     deep: foundationDepth(record.box, parts.deep),
     plinth: parts.plinth ?? (isOutbuilding ? 0.08 : isOld ? 0.25 : 0.38),
-    isHipped: record.shape == 'hip',
+    // the walls below a flat roof end at the eaves on all sides, as below a hipped one
+    isHipped: record.shape == 'hip' || !!parts.flat,
     isLean, // one slope, highest at the wall l1
     halfHip: parts.halfHip,
     isOutbuilding,
@@ -231,7 +233,8 @@ export function buildHouse(record, parts = PARTS[record.name] || {}, drawn = FAC
   const wings = parts.wings ?? (record.dormers || []),
     openings = (side) => openingsInEaves(house, { ...parts, wings }, side);
   buildHouseWalls(house, parts.gableColour);
-  if (house.knee) addBrokenRoof(house, openings);
+  if (parts.flat) addFlatRoof(house, parts.flat);
+  else if (house.knee) addBrokenRoof(house, openings);
   else if (isHipped) addHippedRoof(house);
   else if (house.isLean) addLeanRoof(house);
   else addGabledRoof(house, openings);

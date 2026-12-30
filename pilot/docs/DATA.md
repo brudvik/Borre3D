@@ -69,7 +69,19 @@ work on different houses then never change the same file.
 In Horten, `parts.fronts` draws whole street fronts (`src/houses/street-front.js`), with `street` for the wall whose
 pavement decides the height of the shop floor. `drawn: "near"` is a house drawn by hand in `src/horten/`, which has a
 simple house in its place far away. Streets, Torget and the houses behind are in `pipeline/config/horten-town.json`;
-the step `landscape` makes them into the tile `horten1`, and `hortenStreets` and `hortenSquare` in `scene.json`.
+the step `landscape` makes them into the tile `horten1`, and `hortenStreets` and `hortenSquare` in `scene.json`. The step
+`horten-town` does the same for this tile only, in some seconds, and changes nothing elsewhere.
+
+A front has shop windows, doors and awnings, and these keys, all counted from the left as seen from the street:
+
+- `signs`: `[text, from, to, low, high, board, letters, font]`. With `null` for the board, the letters hang loose on the
+  wall, in the font `script`, `plain` or `serif`
+- `roofSigns`: `[text, from, to, metres above the wall, height, colour, font, metres in from the wall]`, on a frame
+- `base`: `[height, colour, kind]`, for a ground floor of another material
+- `canopies`: `[from, to, low, out, colour]`
+
+A building with the shape `flat` has a real flat roof with `parts.flat` (`src/houses/flat-roof.js`): `edge`, `high` and
+`over` for the edge, and `hats` for rooms on the roof, `[X, Z, length, width, height, colour]`.
 
 ## surfaces/
 

@@ -5,6 +5,7 @@
 import { paint } from '../core/materials.js';
 import { windowMaterial } from '../core/window-glass.js';
 import { drawTownWindow, drawingBoard } from './front-board.js';
+import { raiseRoofLetters } from './letters.js';
 import { STEP_STONE, drawAwning, drawShop, hangShopSign } from './street-shops.js';
 
 /**
@@ -93,7 +94,9 @@ function raiseRoundDormer(house, key, [at, wide, low, high], frame) {
  * @param {string} key - `l1`, `l-1`, `g1` or `g-1`
  * @param {Object} front - `floors` with rows of windows `[sill, height, width, how many or places, style]`, `shop`,
  *   `awnings`, `signs`, `balconies`, `bands` with heights of string courses, `cornice`, `quoins`, `pilasters` with
- *   places, `crown`, `roundDormers`, and `frame`, the colour of the frames
+ *   places, `crown`, `roundDormers`, and `frame`, the colour of the frames. `base` is another surface at the foot of
+ *   the wall: how high, colour and kind. `canopies` are `[from, to, low, out, colour]`, and `roofSigns` are letters
+ *   on the roof, as in letters.js
  */
 export function addStreetFront(house, key, front) {
   const board = drawingBoard(house, key);
@@ -106,7 +109,13 @@ export function addStreetFront(house, key, front) {
       : Array.from({ length: places }, (_, i) => ((i + 0.5) * long) / places);
     for (const at of middles) drawTownWindow(board, [at, sill, wide, high], style, frame);
   }
+  if (front.base) {
+    const [high, colour, kind = 5] = front.base;
+    box(0, long, 0, high, 0.05, paint(colour, { kind }), 0.01);
+  }
   if (front.shop) drawShop(board, front.shop);
+  for (const [a, b, low, out, colour] of front.canopies ?? [])
+    box(a, b, low, low + 0.22, out, paint(colour), out / 2);
   for (const low of front.bands ?? []) {
     box(-0.05, long + 0.05, low, low + 0.2, 0.08, frame, 0.04);
     box(-0.1, long + 0.1, low + 0.2, low + 0.28, 0.18, frame, 0.08);
@@ -132,5 +141,6 @@ export function addStreetFront(house, key, front) {
   for (const dormer of front.roundDormers ?? []) raiseRoundDormer(house, key, dormer, frame);
   for (const balcony of front.balconies ?? []) hangBalcony(board, balcony);
   for (const sign of front.signs ?? []) hangShopSign(board, sign);
+  for (const word of front.roofSigns ?? []) raiseRoofLetters(board, word);
   for (const awning of front.awnings ?? []) drawAwning(board, awning);
 }

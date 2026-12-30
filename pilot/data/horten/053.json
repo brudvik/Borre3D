@@ -1,16 +1,19 @@
 {
   "id": "HORTEN-053",
-  "title": "Gult hus ved Torget",
+  "title": "«Onkel Toms hytte»",
   "facts": [
-    "Plass og størrelse er målt i flyfotoet fra 1954",
-    "Adresse i dag: Torggata 4",
-    "Utseendet er antatt"
+    "Her var det sportsforretning. Huset ble revet da Hortens Sparebank skulle bygge ved Torget. Se HORTEN-060",
+    "Huset står på flyfotoet fra 14. juni 1954, men er borte 18. juni 1955. Det vises derfor ikke i modellen",
+    "At dette huset er «Onkel Toms hytte», er sluttet av plasseringen mellom Magnus Aker og kinoen",
+    "Plass og størrelse er målt i flyfotoet fra 1954. Utseendet er antatt"
   ],
   "sources": [
-    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)"
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
+    "Skråfoto fra Widerøe, 18. juni 1955 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/d3ffb5954301a2601f511641733c11ff)",
+    "Endre Pedersen: «Det var da, det …», Borreminne 1989, s. 19"
   ],
   "missing": [
-    "Hvem som eide huset i 1960, og hvilke butikker som var der",
+    "Nøyaktig når huset ble revet",
     "Farge, dører og vinduer"
   ],
   "basis": "photo",
@@ -77,5 +80,6 @@
         "wallKind": 5
       }
     }
-  ]
+  ],
+  "to": "1955"
 }
