@@ -1,0 +1,195 @@
+{
+  "id": "HORTEN-265",
+  "title": "Hvitt hus bak hagen til Storgata 123",
+  "facts": [
+    "Lavt, hvitt trehus med rødbrunt tak, brede vinduer mot hagen og et tilbygg med grått tak i nord",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/38baa3d979429c276f8fc42833713cea)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Husnummeret",
+    "Når huset ble bygd",
+    "Sidene som ikke synes på bildene, er antatt"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1053.4,
+        2668.4,
+        0.98,
+        13.4,
+        9,
+        3.2,
+        6.8
+      ],
+      "shape": "gable",
+      "wall": "#e4e1d6",
+      "roof": "#795245",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            -2,
+            0.4,
+            "brick"
+          ]
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  1.9,
+                  5.1,
+                  8.3,
+                  11.5
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "l1": {
+            "floors": [
+              [
+                1.7,
+                1.1,
+                1.3,
+                [
+                  2.4,
+                  6.8,
+                  11
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.4,
+                  6.6
+                ]
+              ],
+              [
+                3.9,
+                1.2,
+                1.05,
+                [
+                  4.5
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.4,
+                  6.6
+                ]
+              ],
+              [
+                3.9,
+                1.2,
+                1.05,
+                [
+                  4.5
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    },
+    {
+      "box": [
+        1058.8,
+        2676.4,
+        0.98,
+        4.4,
+        6,
+        2.8,
+        4.4
+      ],
+      "shape": "hip",
+      "wall": "#e4e1d6",
+      "roof": "#85837e",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.2
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "l1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.2
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  3.0
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  3.0
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ]
+}
