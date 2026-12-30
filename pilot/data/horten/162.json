@@ -1,0 +1,161 @@
+{
+  "id": "HORTEN-162",
+  "title": "Storgata 31, K.U.F.-huset",
+  "facts": [
+    "Hvitt forsamlingshus i tre med stor gavl mot Storgata, buet pynt under mønet og et lite overbygg over dobbeltdøra",
+    "Horten Kristelige Ungdomsforening holdt møtene sine her. Bokstavene i gavlen kan så vidt leses på flyfotoet",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/b30c7a639ecdba05dec11f166ecc4e1f)",
+    "Gjengangeren 11. september 1963 og 17. april 1964 (nb.no)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Når huset ble bygd",
+    "Nordsiden er antatt"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1565.2,
+        3566.2,
+        -0.19,
+        21,
+        16.5,
+        5.2,
+        10.8
+      ],
+      "shape": "gable",
+      "wall": "#ece6d8",
+      "roof": "#6e4f49",
+      "street": "g1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            -7,
+            1,
+            "brick"
+          ],
+          [
+            -3,
+            0,
+            "brick"
+          ]
+        ],
+        "dormers": [
+          {
+            "at": 4.4,
+            "width": 2.6,
+            "sill": 4.2,
+            "eave": 5.4,
+            "ridge": 6.8,
+            "shape": "gable",
+            "features": []
+          }
+        ],
+        "fronts": {
+          "g1": {
+            "floors": [
+              [
+                2.3,
+                1.5,
+                1.2,
+                [
+                  3,
+                  13.4
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 3.1,
+              "wood": "#8a5226",
+              "openings": [
+                [
+                  "P",
+                  6.9,
+                  9.5
+                ]
+              ]
+            },
+            "canopies": [
+              [
+                6.3,
+                10.1,
+                3.5,
+                1.3,
+                "#ece6d8"
+              ]
+            ],
+            "signs": [
+              [
+                "H.K.U.F.",
+                6.5,
+                9.9,
+                6.6,
+                0.6,
+                null,
+                "#77715f",
+                "plain"
+              ]
+            ]
+          },
+          "l1": {
+            "floors": [
+              [
+                2.3,
+                1.5,
+                1.2,
+                [
+                  2.5,
+                  5.5,
+                  12,
+                  14.4,
+                  16.6,
+                  18.8
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "l-1": {
+            "floors": [
+              [
+                2.3,
+                1.5,
+                1.2,
+                [
+                  3,
+                  6,
+                  9,
+                  12,
+                  15,
+                  18
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [
+                1.6,
+                1.5,
+                1.2,
+                [
+                  5,
+                  11
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ]
+}
