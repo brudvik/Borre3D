@@ -93,12 +93,27 @@ const PROMENADE_RUBBLE = [
   [1939, 3397.8],
 ];
 
-/** The fence between the quay and the railway station. */
-const STATION_FENCE = [
-  [1805, 3290],
-  [1842, 3273],
-  [1875, 3257.5],
-  [1893, 3249],
+/**
+ * The fence between the quay and the railway station, with an opening for the track, and the one around the plot with
+ * the yellow huts.
+ */
+const HARBOUR_FENCES = [
+  [
+    [1805, 3290],
+    [1811.5, 3287],
+  ],
+  [
+    [1820.5, 3282.9],
+    [1842, 3273],
+    [1875, 3257.5],
+    [1893, 3249],
+  ],
+  [
+    [1905, 3202.5],
+    [1861.5, 3218.5],
+    [1864.5, 3232],
+    [1873, 3256],
+  ],
 ];
 
 /**
@@ -160,16 +175,13 @@ function paveCorner(parts) {
  */
 function fenceStation(parts) {
   const wire = paint('#6f726d', { roughness: 0.6 });
-  walkAlong(
-    STATION_FENCE,
-    (x, y, long, angle) => {
-      const build = createBuilder(x, y, groundHeight(x, y), angle, parts);
-      build.box(0.13, 2.1, 0.13, TARRED_TIMBER, -long / 2, -0.15, 0);
-      for (let i = 0; i < 7; i++) build.box(long, 0.014, 0.014, wire, 0, 0.2 + i * 0.26, 0.07);
-      obstacles.push([x, y, angle, long / 2, 0.15]);
-    },
-    3,
-  );
+  const putUp = (x, y, long, angle) => {
+    const build = createBuilder(x, y, groundHeight(x, y), angle, parts);
+    build.box(0.13, 2.1, 0.13, TARRED_TIMBER, -long / 2, -0.15, 0);
+    for (let i = 0; i < 7; i++) build.box(long, 0.014, 0.014, wire, 0, 0.2 + i * 0.26, 0.07);
+    obstacles.push([x, y, angle, long / 2, 0.15]);
+  };
+  for (const fence of HARBOUR_FENCES) walkAlong(fence, putUp, 3);
 }
 
 /**

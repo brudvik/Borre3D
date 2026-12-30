@@ -1,0 +1,210 @@
+{
+  "id": "HORTEN-131",
+  "title": "Gule brakker ved gjerdet til fabrikken",
+  "facts": [
+    "Lave, gule brakker og et skur med lyst tak på den inngjerdete tomta mellom ferga og fabrikken",
+    "Stedet er målt i flyfotoet fra 18. mai 1964, og fargene er fra Widerøes fargefoto fra 30. september samme år"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Fargefoto fra Widerøe, 30. september 1964 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/b88cf9d35801ae6ca22bada4a654a9fb)"
+  ],
+  "missing": ["Hvem brakkene tilhørte, og hva de ble brukt til", "Dører og vinduer er antatt"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [1877.3, 3242.2, 1.087, 10.7, 8.7, 2.7, 3.9],
+      "shape": "gable",
+      "wall": "#c9b68a",
+      "roof": "#b9b7ac",
+      "street": "l1",
+      "parts": {
+        "plinth": 0.15,
+        "wallKind": 1,
+        "boarded": true,
+        "fronts": {
+          "l1": {
+            "floors": []
+          },
+          "l-1": {
+            "floors": []
+          },
+          "g1": {
+            "floors": []
+          },
+          "g-1": {
+            "floors": []
+          }
+        }
+      }
+    },
+    {
+      "box": [1883.6, 3238.2, 1.087, 7.2, 4.0, 2.9, 3.25],
+      "shape": "lean",
+      "wall": "#cda347",
+      "roof": "#a9aaa2",
+      "street": "l1",
+      "parts": {
+        "plinth": 0.15,
+        "wallKind": 1,
+        "boarded": true,
+        "fronts": {
+          "l1": {
+            "floors": [[1.0, 0.8, 0.9, 2]],
+            "frame": "#e9e4d4"
+          },
+          "l-1": {
+            "floors": [[1.0, 0.8, 0.9, 1]],
+            "frame": "#e9e4d4"
+          },
+          "g1": {
+            "floors": []
+          },
+          "g-1": {
+            "floors": []
+          }
+        }
+      }
+    },
+    {
+      "box": [1882.5, 3231.4, -0.42, 8.7, 2.8, 2.6, 2.95],
+      "shape": "lean",
+      "wall": "#cda347",
+      "roof": "#a9aaa2",
+      "street": "l1",
+      "parts": {
+        "plinth": 0.15,
+        "wallKind": 1,
+        "boarded": true,
+        "fronts": {
+          "l1": {
+            "floors": [[1.0, 0.8, 0.9, 2]],
+            "frame": "#e9e4d4"
+          },
+          "l-1": {
+            "floors": [[1.0, 0.8, 0.9, 1]],
+            "frame": "#e9e4d4"
+          },
+          "g1": {
+            "floors": []
+          },
+          "g-1": {
+            "floors": []
+          }
+        }
+      }
+    },
+    {
+      "box": [1881.3, 3227.6, -0.45, 8.7, 2.8, 2.6, 2.95],
+      "shape": "lean",
+      "wall": "#cda347",
+      "roof": "#a9aaa2",
+      "street": "l1",
+      "parts": {
+        "plinth": 0.15,
+        "wallKind": 1,
+        "boarded": true,
+        "fronts": {
+          "l1": {
+            "floors": [[1.0, 0.8, 0.9, 2]],
+            "frame": "#e9e4d4"
+          },
+          "l-1": {
+            "floors": [[1.0, 0.8, 0.9, 1]],
+            "frame": "#e9e4d4"
+          },
+          "g1": {
+            "floors": []
+          },
+          "g-1": {
+            "floors": []
+          }
+        }
+      }
+    },
+    {
+      "box": [1871.3, 3232.4, -0.45, 5.8, 2.4, 2.6, 2.95],
+      "shape": "lean",
+      "wall": "#cda347",
+      "roof": "#a9aaa2",
+      "street": "l1",
+      "parts": {
+        "plinth": 0.15,
+        "wallKind": 1,
+        "boarded": true,
+        "fronts": {
+          "l1": {
+            "floors": [[1.0, 0.8, 0.9, 2]],
+            "frame": "#e9e4d4"
+          },
+          "l-1": {
+            "floors": [[1.0, 0.8, 0.9, 1]],
+            "frame": "#e9e4d4"
+          },
+          "g1": {
+            "floors": []
+          },
+          "g-1": {
+            "floors": []
+          }
+        }
+      }
+    },
+    {
+      "box": [1870.3, 3228.2, -0.45, 8, 2.8, 2.6, 2.95],
+      "shape": "lean",
+      "wall": "#cda347",
+      "roof": "#a9aaa2",
+      "street": "l1",
+      "parts": {
+        "plinth": 0.15,
+        "wallKind": 1,
+        "boarded": true,
+        "fronts": {
+          "l1": {
+            "floors": [[1.0, 0.8, 0.9, 2]],
+            "frame": "#e9e4d4"
+          },
+          "l-1": {
+            "floors": [[1.0, 0.8, 0.9, 1]],
+            "frame": "#e9e4d4"
+          },
+          "g1": {
+            "floors": []
+          },
+          "g-1": {
+            "floors": []
+          }
+        }
+      }
+    },
+    {
+      "box": [1868.9, 3222.9, -0.45, 8.4, 2.9, 2.6, 2.95],
+      "shape": "lean",
+      "wall": "#cda347",
+      "roof": "#a9aaa2",
+      "street": "l1",
+      "parts": {
+        "plinth": 0.15,
+        "wallKind": 1,
+        "boarded": true,
+        "fronts": {
+          "l1": {
+            "floors": [[1.0, 0.8, 0.9, 2]],
+            "frame": "#e9e4d4"
+          },
+          "l-1": {
+            "floors": [[1.0, 0.8, 0.9, 1]],
+            "frame": "#e9e4d4"
+          },
+          "g1": {
+            "floors": []
+          },
+          "g-1": {
+            "floors": []
+          }
+        }
+      }
+    }
+  ]
+}
