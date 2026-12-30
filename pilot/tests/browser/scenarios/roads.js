@@ -80,8 +80,8 @@ export default async function ({ pilot, check }) {
     kanalen1: 560,
     kanalen2: 8,
     kanalen3: 20,
-    semb1: 60, // the pots, the basin and the trees on the gravel in front of the main house
-    semb2: 20,
+    semb1: 100, // the vase and the trees in the yard, the walls and steps of the park, and hedges close to the road
+    semb2: 65, // the same from farther away
     semb5: 8,
   };
   // Around Adalstjernet there is bog and wood, and only the end of a drive. At Glenne, at Tonsåsen and on the shore

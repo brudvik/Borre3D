@@ -38,7 +38,8 @@ export function createHedgeMaterial() {
  * tufts of leaves.
  *
  * @param {THREE.Material} hedgeMat - material of the hedges
- * @param {Array[]} [hedges] - for each hedge a line in metres, the height and the width
+ * @param {Array[]} [hedges] - for each hedge a line in metres, the height and the width, and the
+ *   height of its foot above the sea when it stands on a wall
  */
 export function buildHedges(hedgeMat, hedges = SCENE.hedges) {
   const K = [],
@@ -49,7 +50,8 @@ export function buildHedges(hedgeMat, hedges = SCENE.hedges) {
       Math.sin(x * 1.7 + y * 0.9 + k) * 0.5 +
       Math.sin(x * 0.63 - y * 1.1 + k * 2.1) * 0.6 +
       Math.sin(x * 3.9 + y * 3.1 + k * 0.7) * 0.28;
-  for (const [l, h, b] of hedges) {
+  for (const [l, h, b, base] of hedges) {
+    const floor = (x, y) => base ?? groundHeight(x, y);
     let p = [];
     walkAlong(
       l,
@@ -116,7 +118,7 @@ export function buildHedges(hedgeMat, hedges = SCENE.hedges) {
             (0.72 + 0.28 * en) *
             (1 + 0.055 * bulge(x, y, 7)) *
             (f < 1 ? 0.95 : 1);
-        return vec3(x + nx * w, groundHeight(x + nx * w, y + ny * w) - 0.05 + H, -(y + ny * w));
+        return vec3(x + nx * w, floor(x + nx * w, y + ny * w) - 0.05 + H, -(y + ny * w));
       };
     for (let i = 0; i < n; i++)
       for (let t = 0; t <= R0; t++) {
@@ -152,7 +154,7 @@ export function buildHedges(hedgeMat, hedges = SCENE.hedges) {
           .lerp(B, t - t0)
           .addScaledVector(C.clone().sub(A), random()),
         nn = C.sub(A).cross(B.sub(A)).normalize(),
-        z = groundHeight(p[i][0], p[i][1]);
+        z = floor(p[i][0], p[i][1]);
       if (nn.x * (q.x - p[i][0]) + nn.z * (q.z + p[i][1]) + nn.y * (q.y - z - h * 0.5) < 0) nn.negate();
       K.push([q, nn, Math.max(0, Math.min(1, (q.y - z) / h))]);
     }

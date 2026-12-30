@@ -39,7 +39,7 @@ def semb_ground():
     heights = wide_height(*AREA.grid()).astype("f4")
     even_out(heights, AREA, config["changedSince"])
     for place in config["levelled"]:
-        share = np.clip(blur((AREA.polygon(place["area"]) > .5).astype("f4"), 1.2) * 1.8, 0, 1)
+        share = np.clip(blur((AREA.polygon(place["area"]) > .5).astype("f4"), place.get("soft", 1.2)) * 1.8, 0, 1)
         heights += (place["level"] - heights) * share
     water, level = _water(config), read_json(DATA / "scene.json")["water"]["level"]
     from_shore = cv2.distanceTransform(water.astype(np.uint8), cv2.DIST_L2, 5)

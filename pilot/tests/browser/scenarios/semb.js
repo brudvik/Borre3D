@@ -1,6 +1,6 @@
 /**
  * @file Walks through the main house at Semb: in between the lions, through the house and down to the park, through the
- * rooms, up the stairs, and out on both balconies.
+ * rooms, up the stairs, and out on both balconies. Then through the park to the lake.
  */
 
 /** Where the house is: metres east and north, height of the ground floor, and direction. */
@@ -139,6 +139,22 @@ const WALKS = [
   ],
 ];
 
+/** The walk through the park, in metres east and north, with the height that the visitor stands at in each place. */
+const PARK_WALK = [
+  ['the top of the stairs', -473, 1889.1, 24.08],
+  ['the foot of the stairs', -481.5, 1890.2, 21.6],
+  ['the end of the rose garden', -538.2, 1897.7, 19.6],
+  ['the floor of the sunken court', -543.4, 1898.4, 18.26],
+  ['the gravel outside, past the fountain', -550.4, 1900.9, 18.1, [-545.4, 1900.8]],
+  ['the start of the avenue', -556, 1901, 17.9],
+];
+
+/** The end of the avenue: where the walk starts, and the platform above the steps. */
+const LAKE_WALK = [
+  [-690, 1920],
+  [-703.6, 1921.6],
+];
+
 /**
  * Runs the scenario.
  *
@@ -150,8 +166,8 @@ export default async function ({ pilot, wait, check, share, shares }) {
   const [cos, sin] = [Math.cos(angle), Math.sin(angle)];
   const ground = ([X, Z]) => [x + cos * X + sin * Z, y + sin * X - cos * Z];
   /** Walks towards a place until it is reached, or the time is up. */
-  const walkTo = async (place) => {
-    const [east, north] = ground(place);
+  const walkTo = (place) => walkToPoint(ground(place));
+  const walkToPoint = async ([east, north]) => {
     const away = () => Math.hypot(east - state.x, north - state.y);
     keys.w = 1;
     for (const end = performance.now() + 14000; away() > 0.35 && performance.now() < end; await wait(20)) {
@@ -182,4 +198,23 @@ export default async function ({ pilot, wait, check, share, shares }) {
     check(`one can walk ${name}`, reached, at);
     check('and stands on the floor', Math.abs(feet - LEVELS[end]) < STEP_DOWN, at);
   }
+  if (share != shares - 1) return;
+  const [first, ...others] = PARK_WALK;
+  pilot.standAt(first[1], first[2], 278);
+  await wait(500);
+  for (const [name, east, north, height, by] of others) {
+    if (by) await walkToPoint(by);
+    const reached = await walkToPoint([east, north]);
+    await wait(300);
+    const feet = state.eyeHeight - 1.7;
+    const at = `${state.x.toFixed(1)}, ${state.y.toFixed(1)}, ${feet.toFixed(2)}`;
+    check(`one can walk to ${name}`, reached && Math.abs(feet - height) < 0.6, at);
+  }
+  pilot.standAt(...LAKE_WALK[0], 277);
+  await wait(500);
+  check(
+    'one can walk out to the steps by the lake',
+    await walkToPoint(LAKE_WALK[1]),
+    `${state.x}, ${state.y}`,
+  );
 }

@@ -1,0 +1,125 @@
+{
+  "id": "SEMB-002",
+  "title": "Semb hovedgård, driftsbygningen",
+  "facts": [
+    "Den gamle driftsbygningen brant i 1936. Denne ble bygd etterpå: fjøs og stall med murte vegger nede, og høyloft av tre over",
+    "Den lange rekka har 21 små vinduer. På mønet står åtte luftehatter og et lite tårn med klokke",
+    "To lave hus går fram mot veien og lukker tunet, sammen med en hvit mur med port",
+    "Sigurd Eyde drev gården med melk og sjampinjonger til han døde i 1956",
+    "Bakken er høyere på nordsiden, så høyet kunne kjøres rett inn"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. mai 1950, 16. juni 1951 og 17. september 1956 (Nasjonalbiblioteket, falt i det fri): fasaden mot tunet, vestgavlen, taket, tårnet og muren",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): takets form, fløyene og porten",
+    "Laserskanning (© Kartverket): høyden på taket og på bakken rundt",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)",
+    "Wikipedia, «Semb hovedgård»: brannen i 1936"
+  ],
+  "missing": [
+    "Året den nye sto ferdig",
+    "Fargene. Bildene er i svart-hvitt, og rødt og grønt er antatt",
+    "Veggene mot nord og øst, og portene for høyet, er antatt",
+    "Innsiden er ikke bygd"
+  ],
+  "basis": "photo",
+  "colours": "Hvit mur, mørkt panel og lyst tak. At panelet var rødt og taket av rød tegl er antatt",
+  "from": "1936",
+  "buildings": [
+    {
+      "box": [-368.1, 1936.9, -0.147, 53.2, 12.5, 10.65, 14.55],
+      "base": 25,
+      "shape": "hip",
+      "wall": "#e6e1d2",
+      "roof": "#b0866f",
+      "parts": {
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      },
+      "isBare": true,
+      "drawn": true
+    },
+    {
+      "box": [-386.8, 1949.4, -0.147, 12.5, 6.6, 10.65, 14.55],
+      "base": 25,
+      "shape": "hip",
+      "wall": "#e6e1d2",
+      "roof": "#b0866f",
+      "parts": {
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      },
+      "isBare": true,
+      "drawn": true
+    },
+    {
+      "box": [-346.6, 1943.4, -0.147, 12.5, 6.6, 10.65, 14.55],
+      "base": 25,
+      "shape": "hip",
+      "wall": "#e6e1d2",
+      "roof": "#b0866f",
+      "parts": {
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      },
+      "isBare": true,
+      "drawn": true
+    },
+    {
+      "box": [-390.3, 1921.1, -0.147, 9, 25.3, 3.15, 5.75],
+      "base": 25,
+      "shape": "hip",
+      "wall": "#e6e1d2",
+      "roof": "#b0866f",
+      "parts": {
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      },
+      "isBare": true,
+      "drawn": true
+    },
+    {
+      "box": [-351.3, 1915.5, -0.147, 9, 24.9, 3.15, 5.75],
+      "base": 25,
+      "shape": "hip",
+      "wall": "#e6e1d2",
+      "roof": "#b0866f",
+      "parts": {
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      },
+      "isBare": true,
+      "drawn": true
+    }
+  ],
+  "replaces": [
+    [-369, 1947],
+    [-369, 1930],
+    [-391, 1927],
+    [-347, 1923]
+  ]
+}

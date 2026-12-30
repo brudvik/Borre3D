@@ -1,0 +1,134 @@
+{
+  "id": "SEMB-009",
+  "title": "Midtre Semb, våningshuset",
+  "facts": [
+    "En av Semb-gårdene. Sam Eyde kjøpte dem i 1916, sammen med hovedgården",
+    "Det høye, hvite huset har små ruter i alle vinduene. Et lavere hvitt hus står i vinkel med det, og et mørkt uthus ligger ved siden av",
+    "Det lave huset er borte nå"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 17. september 1956 (Nasjonalbiblioteket, falt i det fri): gavlen mot sør, vinduene, det lave huset og uthuset",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): takene og pipene",
+    "Laserskanning (© Kartverket): høyden på våningshuset, som siden er bygd lengre",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Sidene mot øst og nord er antatt", "Hvem som bodde der", "Fargene. Bildene er i svart-hvitt"],
+  "basis": "photo",
+  "colours": "Hvite hus med tegltak. At uthuset var rødt, er antatt",
+  "buildings": [
+    {
+      "box": [-114.3, 1733.5, -1.432, 18.9, 8.4, 4.95, 8.4],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#6b4a40",
+      "parts": {
+        "chimneys": [
+          [-6.6, 0, "brick"],
+          [2.4, -0.3, "brick"]
+        ],
+        "plinth": 0.4
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.1, 0.85, 1, 1.4],
+          ["T", 0.26, 0.85, 1, 1.4],
+          ["T", 0.72, 0.85, 1, 1.4],
+          ["T", 0.9, 0.85, 1, 1.4],
+          ["D", 0.5, 0.4],
+          ["T", 0.1, 3.05, 0.95, 1.35],
+          ["T", 0.26, 3.05, 0.95, 1.35],
+          ["T", 0.5, 3.05, 0.95, 1.35],
+          ["T", 0.72, 3.05, 0.95, 1.35],
+          ["T", 0.9, 3.05, 0.95, 1.35]
+        ],
+        "g1": [
+          ["T", 0.17, 3.05, 0.95, 1.35],
+          ["T", 0.55, 3.05, 0.95, 1.35],
+          ["T", 0.75, 3.05, 0.95, 1.35],
+          ["T", 0.17, 0.85, 1, 1.4],
+          ["T", 0.55, 0.85, 1, 1.4],
+          ["T", 0.75, 0.85, 1, 1.4],
+          ["T", 0.5, 5.7, 0.9, 1]
+        ],
+        "g-1": [
+          ["T", 0.3, 0.85, 1, 1.4],
+          ["T", 0.7, 0.85, 1, 1.4],
+          ["T", 0.3, 3.05, 0.95, 1.35],
+          ["T", 0.7, 3.05, 0.95, 1.35],
+          ["T", 0.5, 5.7, 0.9, 1]
+        ],
+        "l-1": [
+          ["T", 0.1, 0.85, 1, 1.4],
+          ["T", 0.3, 0.85, 1, 1.4],
+          ["T", 0.5, 0.85, 1, 1.4],
+          ["T", 0.7, 0.85, 1, 1.4],
+          ["T", 0.9, 0.85, 1, 1.4],
+          ["T", 0.1, 3.05, 0.95, 1.35],
+          ["T", 0.3, 3.05, 0.95, 1.35],
+          ["T", 0.5, 3.05, 0.95, 1.35],
+          ["T", 0.7, 3.05, 0.95, 1.35],
+          ["T", 0.9, 3.05, 0.95, 1.35]
+        ]
+      },
+      "base": 35.2,
+      "isOld": true
+    },
+    {
+      "box": [-126.6, 1751.7, 0.08, 12.2, 8.2, 2.9, 6.3],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#6b4a40",
+      "parts": {
+        "chimneys": [
+          [-2.6, 0, "brick"],
+          [1.8, 0, "brick"]
+        ],
+        "plinth": 0.4
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.13, 0.95, 1, 1.35],
+          ["T", 0.4, 0.95, 1, 1.35],
+          ["G", 0.66, 0.95, 1.3, 1.3],
+          ["D", 0.86, 0.3]
+        ],
+        "g1": [],
+        "g-1": [
+          ["T", 0.3, 1, 1, 1.3],
+          ["T", 0.7, 1, 1, 1.3],
+          ["T", 0.5, 3.6, 0.9, 1.1]
+        ],
+        "l-1": [
+          ["T", 0.2, 1, 1, 1.3],
+          ["T", 0.5, 1, 1, 1.3],
+          ["T", 0.8, 1, 1, 1.3]
+        ]
+      },
+      "isOld": true
+    },
+    {
+      "box": [-141, 1754, 1.253, 8.6, 6, 2.8, 5.2],
+      "shape": "gable",
+      "wall": "#5f2a24",
+      "roof": "#6b4a40",
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.3
+      },
+      "walls": {
+        "l1": [
+          ["O", 0.35, 0.1, 1.3, 2],
+          ["L", 0.7, 0.1, 1.6, 2]
+        ],
+        "g1": [],
+        "g-1": [["k", 0.5, 1.2, 0.7, 0.7]],
+        "l-1": []
+      },
+      "isOutbuilding": true
+    }
+  ],
+  "replaces": [
+    [-114.6, 1735.8],
+    [-141, 1754]
+  ]
+}
