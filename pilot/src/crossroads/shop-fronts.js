@@ -1,5 +1,5 @@
 /**
- * @file The street fronts of Raveien 10 and Wivestad's shop.
+ * @file The street front of Wivestad's shop.
  */
 import { canvasTexture, paint, standardMaterial } from '../core/materials.js';
 import { buildGeometry, obstacles } from '../core/meshes.js';
@@ -65,78 +65,6 @@ function shopFront(name) {
     x,
     y,
   };
-}
-
-/**
- * Street front of Raveien 10.
- */
-export function buildRaveien10Front() {
-  const {
-      length: L,
-      width: B,
-      eaves,
-      ridge,
-      addPart,
-      box,
-      trim,
-      glass,
-      window: windowPane,
-      face,
-    } = shopFront('toetasjes'),
-    pu = paint('#e6e2d5'),
-    ro = paint('#7d2f31', { kind: 1, side: 2 }),
-    darkMat = paint('#352a26'),
-    Z = -B / 2,
-    E = 3.3,
-    gr = paint('#8d8a83');
-  box(L + 0.1, E, 0.12, pu, 0, 0, Z - 0.05);
-  box(L + 0.2, eaves - E - 0.03, 0.24, ro, 0, E, Z - 0.11);
-  for (const s of [-1, 1]) {
-    const X = s * (L / 2 + 0.06);
-    box(0.1, E, B + 0.1, pu, s * (L / 2 + 0.03), 0, 0);
-    face(
-      [
-        [-B / 2 - 0.12, E],
-        [B / 2 + 0.02, E],
-        [B / 2 + 0.02, eaves],
-        [0, ridge],
-        [-B / 2 - 0.12, eaves],
-      ],
-      ro,
-      X + s * 0.05,
-    );
-  }
-  box(L + 0.3, 0.14, 0.75, trim, 0, 3.0, Z - 0.38); // narrow roof slab above the shop
-  // five windows on the upper floor
-  for (const a of [5.5, 3.1, 0.7, -1.7, -4.6]) windowPane('l', a, 4.35, 5.75, 1.05, Z - 0.24);
-  const roundWindow = addPart(
-    new THREE.CylinderGeometry(0.42, 0.42, 0.08, 24),
-    glass,
-    L / 2 - 1.05,
-    1.85,
-    Z - 0.13,
-  );
-  roundWindow.rotation.x = Math.PI / 2;
-  const rk = addPart(new THREE.TorusGeometry(0.44, 0.06, 8, 24), trim, L / 2 - 1.05, 1.85, Z - 0.15);
-  windowPane('l', 3.55, 0.85, 2.75, 2.7, Z - 0.11, 2);
-  windowPane('l', -0.75, 0.85, 2.75, 3.0, Z - 0.11, 2);
-  windowPane('l', -5.75, 0.85, 2.75, 2.35, Z - 0.11, 1);
-  windowPane('g', Z + 1.15, 0.85, 2.75, 2.3, -L / 2 - 0.08, 1);
-  for (const a of [1.5, -3.35]) {
-    box(1.15, 2.5, 0.1, trim, a, 0.3, Z - 0.1);
-    box(0.95, 2.35, 0.1, darkMat, a, 0.3, Z - 0.13);
-    box(1.5, 0.3, 0.9, gr, a, 0, Z - 0.5);
-    box(1.5, 0.15, 0.4, gr, a, 0, Z - 1.1);
-  }
-  windowPane('g', -B / 2 + 1.75, 4.3, 5.7, 1.25, -L / 2 - 0.11, 1);
-  windowPane('g', B / 2 - 1.0, 4.3, 5.6, 1.5, -L / 2 - 0.11, 2);
-  windowPane('g', B / 2 - 1.5, 1.3, 2.5, 0.95, -L / 2 - 0.08, 2);
-  for (const [a, w, H] of [
-    [-L / 2 + 0.9, 0.7, 1.7],
-    [L / 2 - 2.6, 1, 1.3],
-  ])
-    box(w, H, 0.6, paint('#8f8478'), a, ridge - 0.35, 0);
-  box(0.35, 0.9, 0.35, paint('#b9b5aa'), -0.6, ridge - 0.2, 0);
 }
 
 /**

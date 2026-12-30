@@ -266,7 +266,7 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
 
 ## Ferry, and the harbours of Horten and Moss
 
-- Own pages: [Roads, fields and shore](SOURCES-GROUND.md), [Horten](SOURCES-HORTEN.md), [Tveten](SOURCES-TVETEN.md), [Sandeveien](SOURCES-SANDEVEIEN.md), [Skoppum](SOURCES-SKOPPUM.md), [Bastøy](SOURCES-BASTOY.md), [Gjengangeren](SOURCES-GJENGANGEREN.md), [Lystlunden](SOURCES-LYSTLUNDEN.md), [The canal](SOURCES-KANALEN.md), [Vestfold Bil & Karosseri](SOURCES-VBK.md), [Horten sykehus](SOURCES-SYKEHUSET.md), [Semb hovedgård](SOURCES-SEMB.md).
+- Own pages: [Roads, fields and shore](SOURCES-GROUND.md), [Horten](SOURCES-HORTEN.md), [Tveten](SOURCES-TVETEN.md), [Sandeveien](SOURCES-SANDEVEIEN.md), [Skoppum](SOURCES-SKOPPUM.md), [Bastøy](SOURCES-BASTOY.md), [Gjengangeren](SOURCES-GJENGANGEREN.md), [Lystlunden](SOURCES-LYSTLUNDEN.md), [The canal](SOURCES-KANALEN.md), [Vestfold Bil & Karosseri](SOURCES-VBK.md), [Horten sykehus](SOURCES-SYKEHUSET.md), [Semb hovedgård](SOURCES-SEMB.md), [Shops and trades in Borre](SOURCES-TRADES.md).
 - Departures: advertisement of A/S Alpha, Moss Avis, 19 April 1960, p. 6. Assumed: which ship took which, the crossings
   at night, and the crossing time of 28 minutes.
 - Bastø I: length and width from the register of ships, the rest measured in photos from 1964 and 1965 (Normann, National

@@ -25,14 +25,13 @@ import { STONE } from '../shading/masonry.js';
 /** Wings, annexes, chimneys and colours read from photos, by house name. */
 const PARTS = DATA['house-parts'];
 
-/** Sides already drawn from close-ups: the crossroads, Wivestad's shop and Raveien 10. */
+/** Sides already drawn from close-ups: the crossroads and Wivestad's shop. */
 const DRAWN_ELSEWHERE = {
   stor1: ['l1', 'g1', 'g-1'],
   stor2: ['l1', 'g1'],
   langhus: ['l1'],
   hjorne: ['l1'],
   graatt: ['l-1', 'g1'],
-  toetasjes: ['l-1', 'g1', 'g-1'],
 };
 
 /**
@@ -229,7 +228,8 @@ function isBehindPart(house, { wings = [], annexes = [] }, face, side, along) {
  * @param {Object} [drawn] - as in facades.json; `l1`, `l-1`, `g1` and `g-1` are the four walls by their side
  */
 export function buildHouse(record, parts = PARTS[record.name] || {}, drawn = FACADES[record.name] || {}) {
-  if (record.shape == 'plot') return; // not built yet in 1960
+  // nothing is built on a plot, and Kronstad is in crossroads/kronstad.js
+  if (record.shape == 'plot' || record.name == 'toetasjes') return;
   const { name } = record,
     house = describe(record, parts, drawn),
     { build, length, ridge, halfWidth, eaves, photoSide, gableSide, isHipped, wallMat, roofMat } = house;
@@ -252,16 +252,6 @@ export function buildHouse(record, parts = PARTS[record.name] || {}, drawn = FAC
   if (parts.belfry != null) addRidgeBelfry(house, parts.belfry);
   if (parts.hood) addGableHood(house, parts.hood);
 
-  if (name == 'toetasjes')
-    build.face(
-      paint('#7d2f31', { kind: 1, side: 2 }),
-      ...[
-        [-length / 2 - 0.1, 3.3],
-        [length / 2 + 0.1, 3.3],
-        [length / 2 + 0.1, eaves],
-        [-length / 2 - 0.1, eaves],
-      ].map(([X, Y]) => [X, Y, photoSide * (halfWidth + 0.012)]),
-    );
   for (const face of ['l', 'g'])
     for (const side of [-1, 1]) {
       if (DRAWN_ELSEWHERE[name]?.includes(face + side)) continue;
