@@ -1,6 +1,6 @@
 /**
- * @file The pond in Lystlunden, HORTEN-340: two swans that swim around the fountain, their house on the island, and the
- * low fence of netting around the grass.
+ * @file The pond in Lystlunden, HORTEN-340: two swans that swim around the fountain, their house on the island,
+ * and the low fence of netting around the grass.
  *
  * All of it is on colour photos by Normann from 1958 and 1961. Where the fence goes is assumed.
  */
@@ -31,16 +31,13 @@ const POND_FENCE = [
   [1833, 3967.4],
 ];
 
-/** Where the swans swim: the middle, half the length and the width of the round, and the height of the water. */
-const SWIM = { at: [1834.6, 3928.6], half: [9.4, 11.2], level: 3.12 };
-
 /** The two swans: how far one is behind the other, and seconds for a round. */
 const SWANS = [
   { behind: 0, round: 170 },
   { behind: 0.42, round: 170 },
 ];
 
-/** The swans in the scene. */
+/** The swans in the scene, with where each of them swims. */
 const swans = [];
 
 /** Tube through some points, thinner towards the end. */
@@ -101,12 +98,16 @@ function buildSwanHouse() {
   build.box(6.1, 0.09, 0.05, dark, 0, 0.42, -0.7);
 }
 
-/** The fence of netting on short posts. */
-function fencePond() {
+/**
+ * A low fence of netting on short posts.
+ *
+ * @param {number[][]} line - points in metres
+ */
+export function fenceWithNetting(line) {
   const post = paint('#4a3a30', { kind: 1 });
   const netting = wireNetting();
   walkAlong(
-    POND_FENCE,
+    line,
     (x, y, long, angle) => {
       const [cos, sin] = [Math.cos(angle), Math.sin(angle)];
       const end = (side) => groundHeight(x + (cos * side * long) / 2, y + (sin * side * long) / 2);
@@ -127,17 +128,27 @@ function fencePond() {
 }
 
 /**
- * Builds everything in and around the pond.
+ * Sets two swans on a pond.
+ *
+ * @param {{at: number[], half: number[], level: number}} swim - the middle of their round, half its length
+ *   and width, and the height of the water
  */
-export function buildPond() {
-  fencePond();
-  buildSwanHouse();
-  startPondFountain(createRandom(1958));
+export function setOutSwans(swim) {
   for (const way of SWANS) {
     const swan = shapeSwan();
     scene.add(swan);
-    swans.push([swan, way]);
+    swans.push([swan, { ...way, ...swim }]);
   }
+}
+
+/**
+ * Builds everything in and around the pond.
+ */
+export function buildPond() {
+  fenceWithNetting(POND_FENCE);
+  buildSwanHouse();
+  startPondFountain(createRandom(1958));
+  setOutSwans({ at: [1834.6, 3928.6], half: [9.4, 11.2], level: 3.12 });
 }
 
 /**
@@ -148,18 +159,15 @@ export function buildPond() {
 export function updatePond(time) {
   if (!swans.length) return;
   runPondFountain(time);
-  const place = (turn) => {
-    // the round is not even: they come nearer to the bank in some places
-    const reach = 1 + 0.12 * Math.sin(turn * 3 + 1);
-    return [
-      SWIM.at[0] + Math.cos(turn) * SWIM.half[0] * reach,
-      SWIM.at[1] + Math.sin(turn) * SWIM.half[1] * reach,
-    ];
-  };
-  for (const [swan, { behind, round }] of swans) {
+  for (const [swan, { behind, round, at, half, level }] of swans) {
+    const place = (turn) => {
+      // the round is not even: they come nearer to the bank in some places
+      const reach = 1 + 0.12 * Math.sin(turn * 3 + 1);
+      return [at[0] + Math.cos(turn) * half[0] * reach, at[1] + Math.sin(turn) * half[1] * reach];
+    };
     const turn = (time / round + behind) * Math.PI * 2;
     const [[x, y], [x2, y2]] = [place(turn), place(turn + 0.02)];
-    swan.position.set(x, SWIM.level + 0.01 + Math.sin(time * 1.1 + behind * 9) * 0.008, -y);
+    swan.position.set(x, level + 0.01 + Math.sin(time * 1.1 + behind * 9) * 0.008, -y);
     swan.rotation.y = Math.atan2(y2 - y, x2 - x);
   }
 }
