@@ -1,0 +1,253 @@
+{
+  "id": "HORTEN-215",
+  "title": "Storgata 77, hjørnehuset til Vestfold Caravan Center",
+  "facts": [
+    "Hvitt trehus i to etasjer med lavt valmtak, høye vinduer, et mønstret belte mellom etasjene og avskåret hjørne",
+    "Vestfold Caravan Center solgte campingvogner av merket Sprite herfra i 1964. Et bilde i Gjengangeren i mai 1965 viser huset med balkong på hjørnet. Da ble det senket 70 centimeter og bygd om",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/3e2a732abda5e41556851379f1b8fcbd)",
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/1b9c27210a9e397fd30a20419f457a3d)",
+    "Gjengangeren 25. april 1964 og 21. mai 1965 (nb.no)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Når huset ble bygd",
+    "Hvor skiltet hang, og hvordan det så ut",
+    "Vest- og nordsiden er antatt"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1356.4,
+        3076.9,
+        1.2,
+        13,
+        11.5,
+        6.6,
+        9.2
+      ],
+      "shape": "hip",
+      "wall": "#e6e3d8",
+      "roof": "#5f4a47",
+      "street": "l1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            1,
+            1,
+            "brick"
+          ]
+        ],
+        "cut": [
+          -1,
+          1,
+          2.6
+        ],
+        "fronts": {
+          "l1": {
+            "floors": [
+              [
+                4.2,
+                1.9,
+                1.3,
+                [
+                  3.6,
+                  6,
+                  8.6,
+                  11
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "panels": [
+              [
+                0,
+                13,
+                3.4,
+                3.7,
+                "#cfc9b8"
+              ]
+            ],
+            "shop": {
+              "high": 2.9,
+              "wood": "#4a3a30",
+              "openings": [
+                [
+                  "w",
+                  2.8,
+                  4,
+                  1
+                ],
+                [
+                  "w",
+                  5.2,
+                  6.4,
+                  1
+                ],
+                [
+                  "D",
+                  7.8,
+                  8.8
+                ],
+                [
+                  "W",
+                  9.6,
+                  12.2
+                ]
+              ]
+            },
+            "signs": [
+              [
+                "VESTFOLD CARAVAN CENTER",
+                4.6,
+                12.4,
+                2.95,
+                0.36,
+                "#e9e2cb",
+                "#24507a"
+              ]
+            ]
+          },
+          "c": {
+            "floors": [
+              [
+                4.2,
+                1.9,
+                1.9,
+                [
+                  1.84
+                ]
+              ],
+              [
+                1.9,
+                1.1,
+                1.8,
+                [
+                  1.84
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "panels": [
+              [
+                0,
+                3.68,
+                3.4,
+                3.7,
+                "#cfc9b8"
+              ]
+            ],
+            "canopies": [
+              [
+                0.2,
+                3.5,
+                3.55,
+                1,
+                "#e6e3d8"
+              ]
+            ]
+          },
+          "g-1": {
+            "floors": [
+              [
+                1.2,
+                1.1,
+                1.8,
+                [
+                  2.6,
+                  6.2
+                ]
+              ],
+              [
+                4.2,
+                1.9,
+                1.2,
+                [
+                  2.6,
+                  6.2
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "panels": [
+              [
+                0,
+                11.5,
+                3.4,
+                3.7,
+                "#cfc9b8"
+              ]
+            ]
+          },
+          "g1": {
+            "floors": [
+              [
+                1.2,
+                1.1,
+                1.8,
+                [
+                  3,
+                  8
+                ]
+              ],
+              [
+                4.2,
+                1.9,
+                1.2,
+                [
+                  3,
+                  8
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "l-1": {
+            "floors": [
+              [
+                1.2,
+                1.1,
+                1.7,
+                [
+                  3,
+                  8
+                ]
+              ],
+              [
+                4.2,
+                1.7,
+                1.2,
+                [
+                  3,
+                  8
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      [
+        "broadleaf",
+        1345.4,
+        3069.6,
+        4.6
+      ],
+      [
+        "broadleaf",
+        1349.6,
+        3066.4,
+        4.2
+      ]
+    ]
+  }
+}
