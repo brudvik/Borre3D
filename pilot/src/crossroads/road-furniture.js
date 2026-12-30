@@ -1,5 +1,5 @@
 /**
- * @file Benches and signs, the small road triangle, the notice board and the kiosk.
+ * @file Signs, the small road triangle, the notice board and the kiosk.
  */
 import { createBuilder } from '../core/builder.js';
 import { foundationStone, gables, specialBox, wallBox, whitePaint } from '../core/building-parts.js';
@@ -9,6 +9,7 @@ import { random, randomBetween } from '../core/random.js';
 import { scene } from '../core/stage.js';
 import { groundHeight } from '../core/terrain.js';
 import { windowMaterial } from '../core/window-glass.js';
+import { buildWhiteBenches } from './white-benches.js';
 
 /**
  * The small triangle with the road sign at the crossroads.
@@ -180,25 +181,7 @@ export function buildNoticeBoard() {
  * @param {THREE.Material} whitePaint - white paint
  */
 export function buildBenchesAndSign(whitePaint) {
-  const addBench = (x, y, r) => {
-    const z = groundHeight(x, y);
-    addBox(x, y, z + 0.42, 1.7, 0.06, 0.45, r, whitePaint);
-    const o = addBox(
-      x - Math.sin(r) * -0.22,
-      y - Math.cos(r) * 0.0 + 0.0,
-      z + 0.55,
-      1.7,
-      0.4,
-      0.05,
-      r,
-      whitePaint,
-    );
-    for (const e of [-0.7, 0.7])
-      addBox(x + Math.cos(r) * e, y + Math.sin(r) * e, z, 0.07, 0.45, 0.4, r, whitePaint);
-  };
-  addBench(12.6, -36.3, 0.7);
-  addBench(17.6, -37.4, -0.3);
-  addBench(10.6, -15.4, 0.35);
+  buildWhiteBenches(whitePaint);
   const sx = 14.4,
     sy = -10.4,
     sz = groundHeight(sx, sy);
