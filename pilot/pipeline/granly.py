@@ -14,12 +14,16 @@ from .roads import ASPHALT, GRAVEL, Road
 
 
 def granly_roads(streets):
-    """The streets of ``north`` with the crossroad paved, and the gravel of the school yard and the road."""
+    """The streets of ``north`` with the crossroad paved, and the gravel of the school yard and the road.
+
+    Borreveien was widened from Tveiten to the school by July 1962 (Gjengangeren, 4 July 1961 and 9 July 1962).
+    """
     config = read_config("granly")
     crossroad = config["crossroad"]
     roads = [Road("street", line, *((crossroad["width"], ASPHALT) if line[0] == crossroad["startsAt"]
                                     else (width, surface)))
              for line, width, surface in streets]
+    roads.append(Road("widened", config["widened"]["line"], config["widened"]["width"], ASPHALT))
     grounds = [Road("granlyYard", line, width, GRAVEL) for line, width in config["yards"]]
     return roads + grounds + [Road("granlyShoulder", line, width, GRAVEL) for line, width in config["shoulders"]]
 
