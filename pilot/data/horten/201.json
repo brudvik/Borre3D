@@ -1,0 +1,182 @@
+{
+  "id": "HORTEN-201",
+  "title": "Storgata 68, kolonialen til Haakon Myhre",
+  "facts": [
+    "Hvitt trehus i to etasjer med skifergrått valmtak, på hjørnet av Rosenquists gate",
+    "Haakon Myhre drev kolonialbutikk her fra 1933 til i hvert fall desember 1962",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/992d20ff1491330e15072f21a295b5cb)",
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/c0ad17e0f24e747af42f055afe84a291)",
+    "Gjengangeren 17. juli 1961 og 7. desember 1962 (nb.no)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Når huset ble bygd",
+    "Om butikken fortsatt var åpen i mai 1964. Derfor er det ikke tegnet noe skilt",
+    "Forsiden mot Storgata er antatt"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1398.1,
+        3112.9,
+        1.2,
+        11.7,
+        11.2,
+        5.6,
+        8.8
+      ],
+      "shape": "hip",
+      "wall": "#e2dfd6",
+      "roof": "#85898a",
+      "street": "l-1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            1.6,
+            1.4,
+            "brick"
+          ]
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -5.4,
+            "to": -2.4,
+            "out": 1.6,
+            "high": 5.2,
+            "low": 4.4,
+            "roof": "lean",
+            "features": [
+              [
+                "T",
+                0.5,
+                1.1,
+                1.6,
+                1.2
+              ],
+              [
+                "T",
+                0.5,
+                3.2,
+                1,
+                1.2
+              ]
+            ]
+          }
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                3.7,
+                1.4,
+                1.05,
+                [
+                  2,
+                  5.6,
+                  9.4
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.8,
+              "wood": "#5a4636",
+              "openings": [
+                [
+                  "W",
+                  0.8,
+                  3.8
+                ],
+                [
+                  "D",
+                  4.4,
+                  5.4
+                ],
+                [
+                  "W",
+                  6,
+                  9
+                ]
+              ]
+            }
+          },
+          "g-1": {
+            "floors": [
+              [
+                1,
+                1.2,
+                1.7,
+                [
+                  8.4
+                ]
+              ],
+              [
+                3.6,
+                1.5,
+                1.3,
+                [
+                  2.8,
+                  6.6
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "l1": {
+            "floors": [
+              [
+                1.4,
+                1.1,
+                1.7,
+                [
+                  5.4,
+                  8.8
+                ]
+              ],
+              [
+                3.7,
+                1.3,
+                1.05,
+                [
+                  5,
+                  9.4
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.5,
+                [
+                  3,
+                  8
+                ]
+              ],
+              [
+                3.7,
+                1.4,
+                1.05,
+                [
+                  3,
+                  8
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ]
+}
