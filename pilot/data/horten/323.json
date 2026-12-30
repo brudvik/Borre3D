@@ -1,0 +1,113 @@
+{
+  "id": "HORTEN-323",
+  "title": "Hvitt hus med tre gavler ved Tveiten",
+  "facts": [
+    "Hvitt trehus med brunt tak, to små gavler på rad mot sør, stor gavl mot øst og et lite vindfang med rødt tak. Et stort blomstrende tre skjulte halve huset",
+    "Rett bak hadde bussfabrikken parkeringsplass. I dag er huset borte",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/c1a3594e3f67183e5e6a108d7d04bf84)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hvem som bodde i huset", "Når huset ble bygd", "Husnummeret", "Vestsiden mot veien er antatt"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [466.8, 1961.6, -0.3, 11.8, 9.4, 4.4, 8.4],
+      "shape": "gable",
+      "wall": "#e4e2d8",
+      "roof": "#6c4f46",
+      "street": "l1",
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": [[-1.4, 0.4, "brick"]],
+        "dormers": [
+          {
+            "at": -3.4,
+            "width": 3.8,
+            "sill": 4.5,
+            "eave": 5.9,
+            "ridge": 8,
+            "shape": "gable",
+            "features": [["T", 0.5, 4.95, 1.35, 1]]
+          },
+          {
+            "at": 1.2,
+            "width": 3.8,
+            "sill": 4.5,
+            "eave": 5.9,
+            "ridge": 8,
+            "shape": "gable",
+            "features": [["T", 0.5, 4.95, 1.35, 1]]
+          },
+          {
+            "at": -1,
+            "width": 4,
+            "sill": 4.5,
+            "eave": 5.9,
+            "ridge": 8,
+            "shape": "gable",
+            "features": [["T", 0.5, 4.95, 1.35, 1.1]],
+            "back": true
+          }
+        ],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -1.6,
+            "to": 1.6,
+            "out": 2,
+            "high": 3.6,
+            "low": 2.8,
+            "roof": "gable",
+            "roofColour": "#9a4c3e",
+            "features": [["T", 0.5, 1.1, 1.3, 2]]
+          }
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [[1.0, 1.1, 1.4, [1.9, 5.9, 9.9]]],
+            "frame": "#efebe0"
+          },
+          "l1": {
+            "floors": [[1.0, 1.1, 1.4, [1.9, 5.9, 9.9]]],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [1.0, 1.1, 1.4, [2.4, 7.0]],
+              [3.9, 1.2, 1.05, [4.7]]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [1.0, 1.1, 1.4, [2.4, 7.0]],
+              [3.9, 1.2, 1.05, [4.7]]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 472.6, 1952.4, 8],
+      ["appleInBloom", 459.6, 1955, 6.5],
+      ["broadleaf", 474.6, 1974.6, 8]
+    ],
+    "hedges": [
+      [
+        [
+          [457.2, 1963],
+          [454.6, 1953.4]
+        ],
+        1,
+        1.1
+      ]
+    ]
+  }
+}
