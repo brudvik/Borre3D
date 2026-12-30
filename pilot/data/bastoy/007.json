@@ -1,0 +1,58 @@
+{
+  "id": "BASTOY-007",
+  "title": "Stallen",
+  "facts": ["Bygd i teglstein i 1900, først for griser og høner, og siden stall", "Forlenget omkring 1950"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Fargefoto fra Widerøe, 9. august 1965 (157699 og 157700, Nasjonalbiblioteket, falt i det fri)",
+    "Statsbyggs verneplan for Bastøy fengsel (kompleks 2574, regjeringen.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)",
+    "Høyder fra laserskanning (© Kartverket)"
+  ],
+  "missing": [
+    "Dørene på langveggene er antatt",
+    "Fargene er fra august 1965, året etter dagen modellen viser"
+  ],
+  "basis": "photo",
+  "colours": "Rød teglstein, rødt panel i gavlene og tegltak",
+  "buildings": [
+    {
+      "box": [3907.5, -577.4, 1.571, 21.2, 8.2, 2.9, 5.2],
+      "shape": "gable",
+      "wall": "#69282c",
+      "roof": "#87564c",
+      "isOutbuilding": true,
+      "parts": {
+        "boarded": true,
+        "lower": {
+          "to": 2.8,
+          "colour": "#93675b",
+          "kind": 6
+        },
+        "chimneys": [[7, -2, "brick"]]
+      },
+      "walls": {
+        "g-1": [
+          ["k", 0.22, 1.6, 0.8, 0.6, "#e8e6dc"],
+          ["k", 0.48, 1.6, 0.8, 0.6, "#e8e6dc"],
+          ["D", 0.78, 0.1, 0.95, 1.9, "#b98f80"]
+        ],
+        "g1": [["L", 0.5, 0.1, 2.2, 2.3, "#69282c"]],
+        "l1": [
+          ["k", 0.12, 1.6, 0.8, 0.6],
+          ["k", 0.3, 1.6, 0.8, 0.6],
+          ["k", 0.7, 1.6, 0.8, 0.6],
+          ["k", 0.88, 1.6, 0.8, 0.6],
+          ["L", 0.5, 0.1, 1.6, 2.1, "#69282c"]
+        ],
+        "l-1": [
+          ["k", 0.12, 1.6, 0.8, 0.6],
+          ["k", 0.3, 1.6, 0.8, 0.6],
+          ["k", 0.5, 1.6, 0.8, 0.6],
+          ["k", 0.88, 1.6, 0.8, 0.6],
+          ["L", 0.7, 0.1, 1.6, 2.1, "#69282c"]
+        ]
+      }
+    }
+  ]
+}
