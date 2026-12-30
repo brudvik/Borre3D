@@ -1,0 +1,60 @@
+{
+  "id": "BASTOY-022",
+  "title": "Hus for ansatte, ved stien til Granly",
+  "facts": ["Bolig for ansatte på skolen. Ti hus for ansatte og elever kom til på øya mellom 1952 og 1966"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Fargefoto fra Widerøe, 9. august 1965 (157699 og 157700, Nasjonalbiblioteket, falt i det fri)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)",
+    "Høyder fra laserskanning (© Kartverket)"
+  ],
+  "missing": [
+    "Farger og vinduer er antatt etter et tilsvarende hus på bildet fra 1965",
+    "Når huset ble bygd"
+  ],
+  "basis": "photo",
+  "colours": "Lys gul puss og rødt tak (antatt)",
+  "buildings": [
+    {
+      "box": [3968, -343.2, 1.45, 13.4, 10.2, 2.9, 5.1],
+      "shape": "gable",
+      "wall": "#e6dab6",
+      "roof": "#87504a",
+      "parts": {
+        "plinth": 0.6,
+        "wallKind": 5,
+        "chimneys": [[1, 0, "brick"]]
+      },
+      "walls": {
+        "g-1": [
+          ["G", 0.28, 1, 1.8, 1.3],
+          ["T", 0.75, 1, 1.2, 1.3],
+          ["F", 0.5, 3.2, 0.9, 0.8]
+        ],
+        "l1": [
+          ["D", 0.45, 0.55],
+          ["T", 0.2, 1],
+          ["T", 0.72, 1, 1.3, 1.3],
+          ["T", 0.9, 1]
+        ],
+        "l-1": [
+          ["T", 0.15, 1, 1.2, 1.3],
+          ["T", 0.4, 1, 1.2, 1.3],
+          ["T", 0.65, 1, 1.2, 1.3],
+          ["T", 0.88, 1, 1.2, 1.3]
+        ],
+        "g1": [
+          ["T", 0.3, 1],
+          ["T", 0.7, 1]
+        ]
+      }
+    },
+    {
+      "box": [3992.8, -316.2, 2.242, 8.4, 4, 2.3, 3.4],
+      "shape": "gable",
+      "wall": "#8b867c",
+      "roof": "#8f8b82",
+      "isOutbuilding": true
+    }
+  ]
+}
