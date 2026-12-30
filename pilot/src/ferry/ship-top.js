@@ -2,26 +2,20 @@
  * @file Everything above the hull of the ferry: the saloons, the open deck and the bridge.
  */
 import { paint } from '../core/materials.js';
-import { addPipeRailing } from './ramp.js';
 import { addEndThings, addFunnels, addLifeboats, addMasts } from './ship-rigging.js';
-import { HULL_PAINT, addShipStair } from './ship-hull.js';
+import { HULL_PAINT } from './ship-hull.js';
+import { VARNISHED, addAftHouse, addUpperDeck } from './ship-sundeck.js';
 import {
   BRIDGE,
   BULWARK,
+  CASING,
   DECKS,
   HULL_HALF,
   SALOON_PANE,
   SHIP_GATES,
   SHIP_ROOMS,
-  STAIRS,
   windowWallParts,
 } from './ship-plan.js';
-
-/** Planks of the open decks. */
-const DECK_PLANKS = paint('#a08a68', { kind: 1 });
-
-/** Varnished wood. */
-export const VARNISHED = paint('#8a5226', { roughness: 0.4, kind: 1 });
 
 /** Panes one can look through from both sides. */
 const SHIP_GLASS = paint('#8fa5ab', {
@@ -75,44 +69,14 @@ function addSaloonWalls(build) {
     [SHIP_ROOMS.fore[0], 0.95],
     [SHIP_ROOMS.fore[1], 0.75],
   ]) {
-    // the stairs from the car deck come up on the right side of the hall
-    const right = X == SHIP_ROOMS.aft[1] ? 4.6 : Z;
-    build.box(0.1, high - low, Z - half, white, X, low, -(Z + half) / 2);
-    build.box(0.1, high - low, right - half, white, X, low, (right + half) / 2);
+    // the stairs from the car deck come up on the left side of the hall
+    const left = X == SHIP_ROOMS.aft[1] ? -CASING.inner : Z;
+    build.box(0.1, high - low, left - half, white, X, low, -(left + half) / 2);
+    build.box(0.1, high - low, Z - half, white, X, low, (Z + half) / 2);
     build.box(0.1, high - low - 2.1, 2 * half, white, X, low + 2.1, 0);
     for (const side of [-1, 1]) build.box(0.14, 2.15, 0.1, VARNISHED, X, low, side * half);
     build.box(0.14, 0.1, 2 * half, VARNISHED, X, low + 2.05, 0);
   }
-}
-
-/**
- * The open deck on top, with its railing.
- *
- * @param {Object} build - from createBuilder
- */
-function addUpperDeck(build) {
-  const [from, to] = [STAIRS[1].to, SHIP_ROOMS.fore[1] + 0.4];
-  const Z = HULL_HALF.beam - 0.15;
-  const [middle, long] = [(from + to) / 2, to - from];
-  build.box(long, 0.06, 2 * Z, DECK_PLANKS, middle, DECKS.upper - 0.02, 0);
-  build.box(long + 0.1, 0.2, 2 * Z + 0.3, HULL_PAINT.white, middle, DECKS.upper - 0.23, 0);
-  const rail = (a, b) => addPipeRailing(build, a, b, HULL_PAINT.white);
-  const Y = DECKS.upper;
-  for (const side of [-1, 1]) {
-    rail([from, Y, side * Z], [to, Y, side * Z]);
-    rail([from, Y, side * Z], [from, Y, side * 3.95]);
-  }
-  rail([from, Y, -2.65], [from, Y, 2.65]);
-  rail([to, Y, -Z], [to, Y, Z]);
-  for (const stair of STAIRS.slice(1)) addShipStair(build, stair, DECK_PLANKS);
-  // benches for those who want sun
-  for (const X of [-16.5, -12.8, 17.6])
-    for (const side of [-1, 1]) {
-      for (const out of [0, 0.17, 0.34])
-        build.box(2.4, 0.04, 0.14, VARNISHED, X, Y + 0.42, side * (3.2 + out));
-      build.box(2.4, 0.34, 0.04, VARNISHED, X, Y + 0.55, side * 3.1);
-      for (const e of [-1, 1]) build.box(0.06, 0.44, 0.44, HULL_PAINT.white, X + e, Y, side * 3.37);
-    }
 }
 
 /**
@@ -124,6 +88,7 @@ function addUpperDeck(build) {
 function addBridge(build, varnished) {
   const { from, to, half, wheelhouse } = BRIDGE;
   const { white } = HULL_PAINT;
+  // white on the new ships, as in a photo in colour from 1965
   const lower = varnished ? VARNISHED : white;
   build.box(to - from, DECKS.bridge - DECKS.upper, 2 * half, lower, (from + to) / 2, DECKS.upper, 0);
   const pane = paint('#26323a', { roughness: 0.12, envMapIntensity: 1 });
@@ -136,15 +101,15 @@ function addBridge(build, varnished) {
   const [a, b] = wheelhouse;
   const Y = DECKS.bridge;
   build.box(to - from + 0.5, 0.14, 2 * HULL_HALF.beam - 0.3, white, middle, Y - 0.1, 0);
-  build.box(b - a, 1, 2 * half - 0.8, VARNISHED, (a + b) / 2, Y, 0);
+  build.box(b - a, 1, 2 * half - 0.8, lower, (a + b) / 2, Y, 0);
   build.box(b - a - 0.1, 0.85, 2 * half - 0.9, pane, (a + b) / 2, Y + 1, 0);
-  build.box(b - a, 0.3, 2 * half - 0.8, VARNISHED, (a + b) / 2, Y + 1.85, 0);
+  build.box(b - a, 0.3, 2 * half - 0.8, lower, (a + b) / 2, Y + 1.85, 0);
   build.box(b - a + 0.7, 0.12, 2 * half, white, (a + b) / 2, Y + 2.15, 0);
   for (let i = 0; i <= 6; i++)
-    for (const X of [a, b]) build.box(0.12, 0.9, 0.12, VARNISHED, X, Y + 0.97, ((i - 3) / 3) * (half - 0.44));
+    for (const X of [a, b]) build.box(0.12, 0.9, 0.12, lower, X, Y + 0.97, ((i - 3) / 3) * (half - 0.44));
   for (let i = 0; i <= 4; i++)
     for (const side of [-1, 1])
-      build.box(0.12, 0.9, 0.12, VARNISHED, a + ((b - a) * i) / 4, Y + 0.97, side * (half - 0.4));
+      build.box(0.12, 0.9, 0.12, lower, a + ((b - a) * i) / 4, Y + 0.97, side * (half - 0.4));
   // the wings, where the captain stands when the ship comes in
   for (const side of [-1, 1]) {
     const Z = HULL_HALF.beam - 0.2;
@@ -166,6 +131,7 @@ export function buildShipTop(build, { name, funnels, varnished }) {
   addSaloonWalls(build);
   addUpperDeck(build);
   addBridge(build, varnished);
+  addAftHouse(build);
   addFunnels(build, funnels);
   addMasts(build);
   addLifeboats(build);

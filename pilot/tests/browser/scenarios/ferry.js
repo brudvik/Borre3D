@@ -51,9 +51,13 @@ export default async function ({ pilot, wait, check }) {
   check('one walks on board over the ramp', await holdUntil('w', () => !!state.passenger, 6), where());
   check('and stands on the car deck', await until(() => Math.abs(state.eyeHeight - 4.15) < 0.15, 3), where());
 
-  place(-12.4, 5.4, 2.1);
+  place(-13.4, -5.4, 2.1);
   face(1);
   check('one walks up the stairs', await holdUntil('w', () => state.passenger.feet > 8.1, 12), where());
+  place(-2, 0, 8.2);
+  face(-1);
+  const isByCounter = () => state.passenger.along < -9;
+  check('and past the cafeteria in the saloon', await holdUntil('w', isByCounter, 6), where());
   place(-25.9, 3.3, 8.2);
   face(1);
   check('and up to the open deck', await holdUntil('w', () => state.passenger.feet > 10.9, 12), where());

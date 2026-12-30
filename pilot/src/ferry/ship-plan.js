@@ -1,10 +1,12 @@
 /**
- * @file The measurements of MF Bastø I, built in 1956: 64.2 metres long and 13.3 metres wide, and of her older sister.
+ * @file The measurements of MF Bastø I, built in 1956: 64.2 metres long and 13.3 metres wide, and of her sister.
  *
  * X runs from the middle of the ship towards the end with the bridge, Z to the right, and heights are above the water.
  * Length and width are from the register of ships. Heights, funnels and masts were measured in photos from 1964 and
- * 1965 (Normann). The rooms inside are assumed.
+ * 1965 (Normann). The rooms inside follow what the newspapers told and showed; see docs/SOURCES-FERRY.md.
  */
+
+import { SHOWN_DAY, stoodOn } from '../core/period.js';
 
 /** Heights of the floors in metres above the water: for cars, for passengers, and the open deck on top. */
 export const DECKS = { car: 2.1, passengers: 8.2, upper: 11, bridge: 13.4 };
@@ -16,7 +18,22 @@ export const HULL_HALF = { length: 32.1, beam: 6.65 };
 export const BULWARK = 9.25;
 
 /** Heights of the windows of the saloons above the passenger deck. */
-export const SALOON_PANE = { low: 0.95, high: 1.95 };
+export const SALOON_PANE = { low: 0.92, high: 2 };
+
+/** The windows sit two and two: metres from pair to pair, between the middles of the two, and the width of one. */
+export const WINDOW_PAIR = { pitch: 2.6, apart: 1.02, wide: 0.58 };
+
+/**
+ * Middles of the pairs of windows in a wall.
+ *
+ * @param {number} from - start along the ship
+ * @param {number} to - end along the ship
+ * @returns {number[]} places along the ship
+ */
+export function windowPairs(from, to) {
+  const count = Math.floor((to - from) / WINDOW_PAIR.pitch);
+  return Array.from({ length: count }, (_, i) => (from + to) / 2 + (i - (count - 1) / 2) * WINDOW_PAIR.pitch);
+}
 
 /**
  * The parts of a wall with a row of windows: below them, above them and between them.
@@ -29,16 +46,19 @@ export const SALOON_PANE = { low: 0.95, high: 1.95 };
 export function windowWallParts(from, to, high) {
   const [long, middle] = [to - from, (from + to) / 2];
   const pane = SALOON_PANE.high - SALOON_PANE.low;
-  const count = Math.round(long / 1.55);
   const parts = [
     { long, high: SALOON_PANE.low, middle, low: 0 },
     { long, high: high - SALOON_PANE.high, middle, low: SALOON_PANE.high },
   ];
-  for (let i = 0; i <= count; i++) {
-    const inwards = i == 0 ? 0.16 : i == count ? -0.16 : 0;
-    const place = from + (i * long) / count + inwards;
-    parts.push({ long: inwards ? 0.32 : 0.62, high: pane, middle: place, low: SALOON_PANE.low });
+  const { apart, wide } = WINDOW_PAIR;
+  let start = from;
+  const fill = (end) =>
+    parts.push({ long: end - start, high: pane, middle: (start + end) / 2, low: SALOON_PANE.low });
+  for (const X of windowPairs(from, to).flatMap((pair) => [pair - apart / 2, pair + apart / 2])) {
+    fill(X - wide / 2);
+    start = X + wide / 2;
   }
+  fill(to);
   return parts;
 }
 
@@ -54,12 +74,12 @@ export const SHIP_GATES = [
   [1.2, 3.86],
 ];
 
-/** The walls around the stairs from the car deck. */
-export const CASING = { from: -12.4, to: -3.2, inner: 4.6, outer: 6.2 };
+/** The walls around the stairs from the car deck. A newspaper of 1956 says that they were on the left side. */
+export const CASING = { from: -13.4, to: -4.2, inner: -4.6, outer: -6.2 };
 
 /** The stairs. They rise from `from` to `to` along the ship. */
 export const STAIRS = [
-  { from: -12, to: -3.2, low: DECKS.car, high: DECKS.passengers, middle: 5.4, half: 0.62 },
+  { from: -13, to: -4.2, low: DECKS.car, high: DECKS.passengers, middle: -5.4, half: 0.62 },
   { from: -25.6, to: -21.4, low: DECKS.passengers, high: DECKS.upper, middle: -3.3, half: 0.55 },
   { from: -25.6, to: -21.4, low: DECKS.passengers, high: DECKS.upper, middle: 3.3, half: 0.55 },
 ];
@@ -67,31 +87,118 @@ export const STAIRS = [
 /** The house under the bridge, and the wheelhouse on top of it. */
 export const BRIDGE = { from: 6.6, to: 14, half: 3.4, wheelhouse: [7.4, 13.2] };
 
-/** Places of the tables along the ship, on the left side and on the right. */
-export const TABLES = {
-  left: [-18.2, -14.9, -11.6, -8.3, 6.6, 9.9, 13.2, 16.5],
-  right: [-18.2, -14.9, 6.6, 9.9, 13.2, 16.5],
+/** The tables by the windows, on the left side and on the right: along the ship, and across it. */
+export const WINDOW_TABLES = {
+  left: [-18.75, -16.15, 5.75, 8.35, 10.95, 13.55, 16.15, 18.75],
+  right: [-18.75, -16.15, -13.55, -10.95, -8.35, -5.75, 8.35, 10.95, 13.55, 16.15, 18.75],
+  middle: 5.68,
+  half: 0.66,
 };
 
-/** Half the length of a table with its two benches, and how near the middle of the ship they reach. */
-export const TABLE_GROUP = { half: 1.35, inner: 3.1 };
+/** The sofas that stand back to back along the ship, on the left side and on the right. */
+export const SOFAS = {
+  left: [
+    [-18.4, -14.7],
+    [6.6, 11],
+    [12.6, 17],
+  ],
+  right: [
+    [-18.4, -13.8],
+    [-12, -7.4],
+    [6.6, 11],
+    [12.6, 17],
+  ],
+  middle: 2.95,
+  half: 0.7,
+};
 
-/** The counter where coffee is sold, in the aft saloon: along and across the ship. */
-export const COUNTER = { from: -11.4, to: -5.6, front: 3, back: 4.5 };
+/** The small tables in front of the sofas in the middle, on the left side and on the right, which has chairs too. */
+export const SOFA_TABLES = {
+  left: [-17.3, -15.8, 7.7, 9.9, 13.7, 15.9],
+  right: [-17.3, -14.9, -10.9, -8.5, 7.7, 9.9, 13.7, 15.9],
+  middle: 1.72,
+  half: 0.29,
+};
 
-/** Middles of the funnels along the ship, and half their length and width. */
-export const FUNNELS = { places: [0.4, -7.9], half: [1.75, 1.15] };
+/** The thick pillars with a mirror, along the ship and across it. */
+export const PILLARS = {
+  places: [
+    [-12.9, 2.95],
+    [11.8, -2.95],
+    [11.8, 2.95],
+  ],
+  half: 0.34,
+};
+
+/** The cafeteria in the aft saloon: the counter, the wall behind it with a hatch, and the back of the kitchen. */
+export const COUNTER = { from: -12.7, to: -5.7, front: -2.6, wall: -3.9, back: -4.56, hatch: [-11.2, -7.2] };
+
+/** The kiosk in the corner of the fore saloon: from the wall to the counter, and its side towards the middle. */
+export const KIOSK = { from: 4.06, front: 5.85, inner: 3.95 };
+
+/**
+ * The funnels, one on each side: middles along the ship and across it, and half their length and width. The older ship
+ * had only one, in the middle.
+ */
+export const FUNNELS = {
+  pair: [
+    [0.4, 4.9],
+    [-7.9, -4.9],
+  ],
+  single: [[-2.2, 0]],
+  half: [2.35, 1.1],
+};
+
+/** The shaft from the engines up to the right funnel. */
+export const FUNNEL_SHAFT = { from: -0.9, to: 1.7, inner: 4.6, outer: 6.2 };
+
+/** The white house at the aft end of the open deck, with the other wheelhouse. */
+export const AFT_HOUSE = { from: -20.2, to: -14, half: 2.2, high: 2.35 };
+
+/** The benches on the open deck, two back to back: along the ship. */
+export const SUN_BENCHES = [-11.9, -9, -6.1, 0.9, 3.8, 16.7, 19.2];
+
+/** The bench of the same kind in the hall, along the ship and across it. */
+export const HALL_BENCH = [0.1, 2.4];
+
+/** The stacks of rafts on the open deck, along the ship and across it. */
+export const RAFTS = [
+  [-3.2, -4.8],
+  [-5.6, 4.8],
+  [-9.6, 4.8],
+];
+
+/** Where the side of the open deck is closed with plates: from and to, on the left side and on the right. */
+export const DECK_PLATES = {
+  left: [
+    [-12.1, -5.5],
+    [4.3, 20.9],
+  ],
+  right: [[-2.2, 20.9]],
+};
 
 /** Middle and half the length and width of the lifeboats. */
 export const LIFEBOATS = { along: 23.9, across: 5, half: [3.2, 0.95] };
 
 /**
- * The two ships that sailed. `scale` is the size of the ship along and across, compared with Bastø I.
+ * All ships that sailed in the years of the model. `scale` is the size of the ship along and across, compared with
+ * Bastø I. The new Bastø II of 1961 was built as her sister, and took over from the one of 1939.
  */
-export const SHIPS = [
-  { name: 'BASTØ I', label: 'Bastø I', scale: [1, 1], funnels: 2, varnished: false },
-  { name: 'BASTØ II', label: 'Bastø II', scale: [54.82 / 64.22, 0.8], funnels: 1, varnished: true },
+const BASTO_SHIPS = [
+  { name: 'BASTØ I', label: 'Bastø I', from: '1956', scale: [1, 1], funnels: 2, varnished: false },
+  {
+    name: 'BASTØ II',
+    label: 'Bastø II',
+    to: '1961',
+    scale: [54.82 / 64.22, 0.8],
+    funnels: 1,
+    varnished: true,
+  },
+  { name: 'BASTØ II', label: 'Bastø II', from: '1961', scale: [1, 1], funnels: 2, varnished: false },
 ];
+
+/** The two ships that sail on the day the model shows. */
+export const SHIPS = BASTO_SHIPS.filter((ship) => stoodOn(ship, SHOWN_DAY));
 
 /**
  * Half the width of the hull at a place.

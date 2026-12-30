@@ -6,9 +6,12 @@ import { lampGlobe } from '../core/indoor-light.js';
 import { scene } from '../core/stage.js';
 import { HULL_PAINT, buildHull } from './ship-hull.js';
 import { BULWARK, DECKS, HULL_HALF, SHIP_GATES } from './ship-plan.js';
-import { SHIP_LAMPS, furnishSaloons } from './ship-rooms.js';
+import { SHIP_LAMPS } from './ship-paint.js';
+import { furnishSaloons } from './ship-rooms.js';
 import { dressBulkheads } from './ship-walls.js';
-import { VARNISHED, buildShipTop } from './ship-top.js';
+import { addShipSafety, raiseFunnelShaft } from './ship-safety.js';
+import { VARNISHED } from './ship-sundeck.js';
+import { buildShipTop } from './ship-top.js';
 import { buildWake } from './wake.js';
 
 /**
@@ -43,8 +46,10 @@ export function buildShip(ship) {
   const [outer, inner] = [createBuilder(0, 0, 0, 0), createBuilder(0, 0, 0, 0)];
   buildHull(outer, inner, { lamp: lampGlobe(SHIP_LAMPS) });
   buildShipTop(outer, ship);
+  if (ship.funnels == 2) raiseFunnelShaft(outer);
   furnishSaloons(inner);
   dressBulkheads(inner);
+  addShipSafety(inner);
   outer.finish(group);
   inner.finish(inside);
   group.add(inside);

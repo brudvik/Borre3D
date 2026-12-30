@@ -7,7 +7,33 @@ import { HULL_PAINT } from './ship-hull.js';
 import { BULWARK, DECKS, FUNNELS, HULL_HALF, LIFEBOATS, halfBeamAt } from './ship-plan.js';
 
 /**
- * The black funnels. The one behind has the letter of A/S Alpha.
+ * One funnel: long and narrow, with round corners, and a little shorter at the top.
+ *
+ * @param {number} high - metres
+ */
+function shapeFunnel(high) {
+  const [long, wide] = FUNNELS.half;
+  const [round, soft] = [0.62, 0.22];
+  const shape = new THREE.Shape();
+  const [a, b] = [long - round - soft, wide - round - soft];
+  shape.absarc(a, b, round, 0, Math.PI / 2, false);
+  shape.absarc(-a, b, round, Math.PI / 2, Math.PI, false);
+  shape.absarc(-a, -b, round, Math.PI, Math.PI * 1.5, false);
+  shape.absarc(a, -b, round, Math.PI * 1.5, Math.PI * 2, false);
+  const bevel = { bevelThickness: soft, bevelSize: soft, bevelSegments: 3 };
+  const pipe = new THREE.ExtrudeGeometry(shape, { depth: high - soft, curveSegments: 6, ...bevel });
+  pipe.rotateX(-Math.PI / 2);
+  const { position } = pipe.attributes;
+  for (let i = 0; i < position.count; i++) {
+    const up = Math.max(0, position.getY(i) / high);
+    position.setX(i, position.getX(i) * (1 - 0.13 * up));
+    position.setZ(i, position.getZ(i) * (1 - 0.06 * up));
+  }
+  return pipe;
+}
+
+/**
+ * The black funnels, with the letter of A/S Alpha on the outside, and the radar.
  *
  * @param {Object} build - from createBuilder
  * @param {number} count - 1 or 2
@@ -24,41 +50,27 @@ export function addFunnels(build, count) {
       c.fillText('A', 64, 70);
     }),
   });
-  const { places, half } = FUNNELS;
-  const shown = count == 2 ? places : [places[0] - 2.6];
-  shown.forEach((X, i) => {
-    const high = 5.4;
-    const pipe = new THREE.CylinderGeometry(1, 1.06, high, 28, 1).scale(half[0], 1, half[1]);
-    const { position } = pipe.attributes;
-    // the top leans back towards the end without the bridge
-    for (let k = 0; k < position.count; k++)
-      if (position.getY(k) > 0)
-        position.setXYZ(
-          k,
-          position.getX(k) - 0.5,
-          position.getY(k) + position.getX(k) * 0.12,
-          position.getZ(k),
-        );
-    build.add(pipe, HULL_PAINT.black, X, DECKS.upper + high / 2, 0);
-    build.add(
-      new THREE.CylinderGeometry(1.12, 1.12, 0.5, 28).scale(half[0], 1, half[1]),
-      HULL_PAINT.white,
-      X,
-      DECKS.upper + 0.25,
-      0,
-    );
-    if (i < shown.length - 1) return;
-    for (const side of [-1, 1])
+  const high = 5.4;
+  const { pair, single, half } = FUNNELS;
+  for (const [X, Z] of count == 2 ? pair : single) {
+    build.add(shapeFunnel(high), HULL_PAINT.black, X, DECKS.upper, Z);
+    for (const side of Z ? [Math.sign(Z)] : [-1, 1])
       build.add(
-        new THREE.PlaneGeometry(1.5, 1.5),
+        new THREE.PlaneGeometry(1.7, 1.7),
         letter,
-        X - 0.35,
-        DECKS.upper + 3.9,
-        side * (half[1] + 0.05),
-        0,
+        X,
+        DECKS.upper + 3.7,
+        Z + side * (half[1] * 0.96 + 0.05),
+        side * -0.012,
         side < 0 ? Math.PI : 0,
       );
-  });
+  }
+  const [X, Z] = (count == 2 ? pair : single)[0];
+  const top = DECKS.upper + high;
+  build.add(new THREE.CylinderGeometry(0.05, 0.08, 2, 10), HULL_PAINT.white, X, top + 1, Z);
+  for (const e of [-1, 1]) build.box(0.05, 1.1, 0.05, HULL_PAINT.white, X, top - 0.05, Z + e * 0.3, e * -0.5);
+  build.box(0.24, 0.2, 0.24, HULL_PAINT.white, X, top + 2, Z);
+  build.box(0.12, 0.2, 1.5, HULL_PAINT.white, X, top + 2.2, Z, 0, 0.6);
 }
 
 /**

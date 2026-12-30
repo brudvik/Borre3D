@@ -40,4 +40,11 @@ export default async function ({ pilot, wait, check }) {
   }
   pilot.standAt(-37.6, 79, 352);
   await measure('in a greenhouse');
+  pilot.goToPlace('hortenhavn');
+  pilot.ferry.bring();
+  await wait(1000);
+  // from the aft end of the saloon, with all the seats in view
+  pilot.ferry.stand(0, -19.5, 1, 8.2);
+  pilot.state.yaw = pilot.ferry.ships[0].group.rotation.y - Math.PI / 2;
+  await measure('in the saloon of the ferry');
 }

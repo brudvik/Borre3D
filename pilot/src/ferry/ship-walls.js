@@ -1,6 +1,6 @@
 /**
- * @file What hangs on the walls across the ferry: wooden panels, a chart of the fjord, the timetable, a clock, and
- * lockers for life belts.
+ * @file What hangs on the walls across the ferry: a dado of grey panels, a chart of the fjord, the timetable, a clock,
+ * and lockers for life belts.
  *
  * The chart is drawn from the terrain of this model, and the times are those of the printed timetable. That such things
  * hung here is assumed.
@@ -11,7 +11,7 @@ import { groundHeight } from '../core/terrain.js';
 import { wholeRoute } from './ferry-route.js';
 import { CROSSINGS } from './ferry-timetable.js';
 import { DECKS, HULL_HALF, SHIP_ROOMS } from './ship-plan.js';
-import { SHIP_LAMPS } from './ship-rooms.js';
+import { SHIP_LAMPS, shipPaint } from './ship-paint.js';
 
 /** The part of the fjord on the chart in metres: west, south, east and north. */
 const CHART_AREA = [-1500, -2400, 14700, 9000];
@@ -114,9 +114,9 @@ function drawTimetable(ctx, w, h) {
  * @param {THREE.Texture} map - the picture
  */
 function hangOnBulkhead(build, [X, facing], [Z, up], [wide, high], map) {
-  const wood = indoorPaint(SHIP_LAMPS, '#7d4d26', { roughness: 0.45 });
+  const frame = shipPaint('black');
   const Y = DECKS.passengers + up;
-  build.box(0.03, high + 0.09, wide + 0.09, wood, X + facing * 0.065, Y - high / 2 - 0.045, Z);
+  build.box(0.03, high + 0.09, wide + 0.09, frame, X + facing * 0.065, Y - high / 2 - 0.045, Z);
   const picture = indoorPicture(SHIP_LAMPS, map);
   build.add(
     new THREE.PlaneGeometry(wide, high),
@@ -183,22 +183,21 @@ function hangShipClock(build, [X, facing]) {
  */
 export function dressBulkheads(build) {
   const Y = DECKS.passengers;
-  const wood = indoorPaint(SHIP_LAMPS, '#9a6331', { roughness: 0.45 });
-  const rail = indoorPaint(SHIP_LAMPS, '#7d4d26', { roughness: 0.4 });
+  const [grey, rail] = [shipPaint('grey'), shipPaint('edge')];
   const locker = indoorPaint(SHIP_LAMPS, '#e8e2d0', { roughness: 0.5 });
   const { aft, fore } = SHIP_ROOMS;
   const inside = HULL_HALF.beam - 0.2;
-  for (const [X, facing, half, right] of [
+  for (const [X, facing, half, right, left = inside] of [
     [aft[0], 1, 0.82, inside],
-    [aft[1], -1, 1.02, 4.55],
+    [aft[1], -1, 1.02, inside, 4.55],
     [fore[0], 1, 1.02, inside],
     [fore[1], -1, 0.82, inside],
   ])
     for (const [from, to] of [
-      [-inside, -half],
+      [-left, -half],
       [half, right],
     ]) {
-      build.box(0.03, 0.95, to - from, wood, X + facing * 0.065, Y, (from + to) / 2);
+      build.box(0.03, 0.95, to - from, grey, X + facing * 0.065, Y, (from + to) / 2);
       build.box(0.06, 0.06, to - from, rail, X + facing * 0.075, Y + 0.95, (from + to) / 2);
       for (let Z = from + 0.6; Z < to - 0.2; Z += 0.6)
         build.box(0.036, 0.95, 0.012, rail, X + facing * 0.066, Y, Z);

@@ -145,12 +145,14 @@ function furnishCarDeck(build, lamp) {
   for (let X = -27; X <= 27; X += 3)
     for (const side of [-1, 1]) {
       const Z = side * (halfBeamAt(X, 4) - 0.42);
-      if (side > 0 && X > CASING.from - 0.3 && X < CASING.to + 0.3) continue;
+      if (side < 0 && X > CASING.from - 0.3 && X < CASING.to + 0.3) continue;
       build.box(0.14, DECKS.passengers - DECKS.car - 0.4, 0.24, HULL_PAINT.ceiling, X, DECKS.car, Z);
     }
   for (let X = -28; X <= 28; X += 3.5) {
-    const wide = 2 * (halfBeamAt(X, 5) - 0.32);
-    build.box(0.16, 0.3, wide, HULL_PAINT.ceiling, X, DECKS.passengers - 0.6, 0);
+    const wide = halfBeamAt(X, 5) - 0.32;
+    // they end at the stairs
+    const left = X > CASING.from && X < CASING.to ? -CASING.inner : wide;
+    build.box(0.16, 0.3, wide + left, HULL_PAINT.ceiling, X, DECKS.passengers - 0.6, (wide - left) / 2);
   }
   for (let X = -26; X <= 26; X += 7)
     for (const Z of [-3, 3]) build.box(0.5, 0.1, 0.26, lamp, X, DECKS.passengers - 0.68, Z);
@@ -168,7 +170,7 @@ function addCasing(build) {
   const height = DECKS.passengers - DECKS.car;
   build.box(long, height, 0.08, HULL_PAINT.ceiling, middle, DECKS.car, inner);
   build.box(long, height, 0.08, HULL_PAINT.ceiling, middle, DECKS.car, outer);
-  build.box(0.08, height, outer - inner, HULL_PAINT.ceiling, to + 0.02, DECKS.car, (inner + outer) / 2);
+  build.box(0.08, height, inner - outer, HULL_PAINT.ceiling, to + 0.02, DECKS.car, (inner + outer) / 2);
   const sign = standardMaterial({
     map: canvasTexture(512, 96, (c) => {
       c.fillStyle = '#23416b';
@@ -180,7 +182,7 @@ function addCasing(build) {
       c.fillText('OPP TIL SALONGEN', 256, 51, 470);
     }),
   });
-  build.add(new THREE.PlaneGeometry(2.2, 0.41), sign, from + 1.4, DECKS.car + 2.5, inner - 0.05, 0, Math.PI);
+  build.add(new THREE.PlaneGeometry(2.2, 0.41), sign, from + 1.4, DECKS.car + 2.5, inner + 0.05);
 }
 
 /**
@@ -239,7 +241,7 @@ export function buildHull(build, inside, { lamp }) {
     build.box(0.05, BULWARK - DECKS.passengers, 0.13, white, X, DECKS.passengers, 0.065 - HULL_HALF.beam);
   addShipDeck(build, deck, DECKS.car, 0.28);
   const [stair] = STAIRS;
-  const hole = [stair.from, stair.to, CASING.inner, CASING.outer];
+  const hole = [stair.from, stair.to, CASING.outer, CASING.inner];
   addShipDeck(build, ceiling, DECKS.passengers - 0.3, 0.05, hole);
   addShipDeck(build, paint('#8a7a63', { kind: 1, side: 2 }), DECKS.passengers, 0.05, hole);
   addShipEnds(build);

@@ -4,18 +4,26 @@
  * Places are given as on Bastø I, in metres along the ship and to the right.
  */
 import {
+  AFT_HOUSE,
   BRIDGE,
   BULWARK,
   CASING,
   DECKS,
   FUNNELS,
+  FUNNEL_SHAFT,
+  HALL_BENCH,
   HULL_HALF,
   LIFEBOATS,
   SHIP_ROOMS,
   COUNTER,
-  TABLES,
-  TABLE_GROUP,
+  KIOSK,
+  PILLARS,
+  RAFTS,
+  SOFAS,
+  SOFA_TABLES,
+  WINDOW_TABLES,
   STAIRS,
+  SUN_BENCHES,
   halfBeamAt,
 } from './ship-plan.js';
 
@@ -44,6 +52,9 @@ const both = (from, to, near, far, low, high) => [
 /** A block at each end of the ship. */
 const ends = (from, to, near, far) => [...both(from, to, near, far), ...both(-to, -from, near, far)];
 
+/** Something on the open deck: its middle along the ship and across it, and half its length and width. */
+const onTop = (X, Z, long, wide) => block(X - long, X + long, Z - wide, Z + wide, DECKS.upper, DECKS.bridge);
+
 /** Everything that is in the way. */
 const SHIP_BLOCKS = [
   // lockers in the hall, and walls across the ship, with a door in the middle
@@ -51,17 +62,25 @@ const SHIP_BLOCKS = [
   ...both(SHIP_ROOMS.aft[0], SHIP_ROOMS.aft[0], 0.8, 7),
   ...both(SHIP_ROOMS.fore[1], SHIP_ROOMS.fore[1], 0.8, 7),
   ...both(SHIP_ROOMS.fore[0], SHIP_ROOMS.fore[0], 1, 7),
-  block(SHIP_ROOMS.aft[1], SHIP_ROOMS.aft[1], 1, 4.5),
-  block(SHIP_ROOMS.aft[1], SHIP_ROOMS.aft[1], -7, -1),
+  block(SHIP_ROOMS.aft[1], SHIP_ROOMS.aft[1], 1, 7),
+  block(SHIP_ROOMS.aft[1], SHIP_ROOMS.aft[1], -4.5, -1),
   // the stairs from the car deck, seen from below and from the saloon
   block(CASING.from + 0.5, CASING.to, CASING.inner, CASING.inner, DECKS.car, DECKS.upper),
   block(CASING.from + 0.5, CASING.to, CASING.outer, CASING.outer, DECKS.car, DECKS.upper),
-  block(CASING.to, CASING.to, CASING.inner, CASING.outer, DECKS.car, DECKS.passengers - 0.9),
-  block(CASING.from, CASING.from, CASING.inner, 7),
-  // tables, the counter, and what stands on the open ends
-  ...TABLES.left.map((X) => block(X - TABLE_GROUP.half, X + TABLE_GROUP.half, -7, -TABLE_GROUP.inner)),
-  ...TABLES.right.map((X) => block(X - TABLE_GROUP.half, X + TABLE_GROUP.half, TABLE_GROUP.inner, 7)),
-  block(COUNTER.from, COUNTER.to, COUNTER.front, 4.6),
+  block(CASING.to, CASING.to, CASING.outer, CASING.inner, DECKS.car, DECKS.passengers - 0.9),
+  block(CASING.from, CASING.from, -7, CASING.inner),
+  // tables, sofas, pillars, the cafeteria and the kiosk, and what stands on the open ends
+  ...WINDOW_TABLES.left.map((X) => block(X - 0.95, X + 0.95, -7, -4.95)),
+  ...WINDOW_TABLES.right.map((X) => block(X - 0.95, X + 0.95, 4.95, 7)),
+  ...SOFAS.left.map((run) => block(...run, -SOFAS.middle - SOFAS.half, -SOFAS.middle + SOFAS.half)),
+  ...SOFAS.right.map((run) => block(...run, SOFAS.middle - SOFAS.half, SOFAS.middle + SOFAS.half)),
+  ...SOFA_TABLES.left.map((X) => block(X - 0.29, X + 0.29, -2.01, -1.43)),
+  ...SOFA_TABLES.right.map((X) => block(X - 0.29, X + 0.29, 0.85, 2.01)),
+  ...PILLARS.places.map(([X, Z]) =>
+    block(X - PILLARS.half, X + PILLARS.half, Z - PILLARS.half, Z + PILLARS.half),
+  ),
+  block(COUNTER.from, COUNTER.to, CASING.inner, COUNTER.front + 0.25),
+  block(SHIP_ROOMS.fore[0], KIOSK.front, KIOSK.inner, 7),
   ...ends(LIFEBOATS.along - 3.2, LIFEBOATS.along + 3.2, LIFEBOATS.across - 0.85, 7),
   ...ends(27.6, 29.2, 0.8, 2.8),
   // the stairs to the open deck
@@ -70,14 +89,18 @@ const SHIP_BLOCKS = [
     block(from + 0.3, to, middle + half + 0.05, middle + half + 0.05, DECKS.passengers, DECKS.upper + 1),
     block(to, to, middle - half, middle + half, DECKS.passengers, DECKS.upper - 0.7),
   ]),
-  // on top: the bridge, the funnels and the benches
+  block(HALL_BENCH[0] - 1.2, HALL_BENCH[0] + 1.2, HALL_BENCH[1] - 0.5, HALL_BENCH[1] + 0.5),
+  // the shaft to the right funnel
+  block(FUNNEL_SHAFT.from, FUNNEL_SHAFT.to, FUNNEL_SHAFT.inner, 7, DECKS.car, DECKS.upper - 0.5),
+  // on top: the bridge, the house aft, the funnels, the benches and the rafts
   block(BRIDGE.from, BRIDGE.to, -BRIDGE.half, BRIDGE.half, DECKS.upper, DECKS.bridge),
-  ...[...FUNNELS.places, FUNNELS.places[0] - 2.6].map((X, i) => ({
-    ...block(X - 1.9, X + 1.9, -1.3, 1.3, DECKS.upper, DECKS.bridge),
-    funnels: i < 2 ? 2 : 1,
-  })),
-  ...[-16.5, -12.8, 17.6].flatMap((X) => both(X - 1.2, X + 1.2, 3, 3.65, DECKS.upper, DECKS.bridge)),
-  ...[14.6, -17].map((X) => block(X - 0.2, X + 0.2, -0.2, 0.2, DECKS.upper, DECKS.bridge)),
+  block(AFT_HOUSE.from, AFT_HOUSE.to, -AFT_HOUSE.half, AFT_HOUSE.half, DECKS.upper, DECKS.bridge),
+  ...['single', 'pair'].flatMap((name, i) =>
+    FUNNELS[name].map(([X, Z]) => ({ ...onTop(X, Z, ...FUNNELS.half), funnels: i + 1 })),
+  ),
+  ...SUN_BENCHES.map((X) => onTop(X, 0, 1.2, 0.5)),
+  ...RAFTS.map(([X, Z]) => onTop(X, Z, 0.95, 0.7)),
+  onTop(14.6, 0, 0.2, 0.2),
 ];
 
 /** The floors: height at a place, or null where there is none. */
@@ -93,7 +116,7 @@ const SHIP_FLOORS = [
       return null;
     const [stair] = STAIRS;
     const isStair =
-      along > stair.from && along < stair.to && across > CASING.inner - 0.1 && across < CASING.outer + 0.1;
+      along > stair.from && along < stair.to && across > CASING.outer - 0.1 && across < CASING.inner + 0.1;
     return isStair ? null : DECKS.passengers;
   },
   (along, across) => {

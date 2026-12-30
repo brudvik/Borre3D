@@ -123,7 +123,7 @@ export function boardFerry(x, y, feet) {
  * @param {number} berth - 0 in Horten and 1 in Moss
  */
 function stairAdvice(berth) {
-  return `Trappen opp til salongen er midt på ${berth ? 'høyre' : 'venstre'} side av bildekket.`;
+  return `Trappen opp til salongen er midt på ${berth ? 'venstre' : 'høyre'} side av bildekket.`;
 }
 
 /**
