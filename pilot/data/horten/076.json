@@ -1,0 +1,204 @@
+{
+  "id": "HORTEN-076",
+  "title": "Hvitt hus med veranda ved parken",
+  "facts": [
+    "Langt, hvitt trehus i to etasjer med teglsteinstak. Mot parken og havna hadde det en veranda med balkong over",
+    "Tegnet etter Widerøes fargefoto fra 1960"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/09b6c5d0b2fa94ab481c8d31662d5709)",
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/6c7c6a72a546f6d30f5cd2a29e0346b4)",
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/32de14efc54d0adec60b6232e666e077)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Hvem som bodde i huset, og hva det ble brukt til",
+    "Når huset ble bygd"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1744.7,
+        3334.8,
+        1.29,
+        24.5,
+        8.5,
+        6.2,
+        9.6
+      ],
+      "shape": "gable",
+      "wall": "#e8e6dc",
+      "roof": "#8a4b38",
+      "street": "l1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.6,
+        "chimneys": [
+          [
+            -3,
+            0,
+            "brick"
+          ],
+          [
+            5,
+            0,
+            "brick"
+          ]
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -3,
+            "to": 3,
+            "out": 2.4,
+            "high": 3.2,
+            "low": 3.2,
+            "roof": "deck",
+            "features": [
+              [
+                "T",
+                0.1,
+                1,
+                1.7,
+                0.95
+              ],
+              [
+                "T",
+                0.30000000000000004,
+                1,
+                1.7,
+                0.95
+              ],
+              [
+                "T",
+                0.5,
+                1,
+                1.7,
+                0.95
+              ],
+              [
+                "T",
+                0.7000000000000001,
+                1,
+                1.7,
+                0.95
+              ],
+              [
+                "T",
+                0.9,
+                1,
+                1.7,
+                0.95
+              ]
+            ]
+          }
+        ],
+        "fronts": {
+          "l1": {
+            "floors": [
+              [
+                3.9,
+                1.5,
+                1,
+                [
+                  1.8,
+                  4.4,
+                  7,
+                  17.5,
+                  20.1,
+                  22.7
+                ]
+              ],
+              [
+                1,
+                1.5,
+                1,
+                [
+                  1.8,
+                  4.4,
+                  7,
+                  17.5,
+                  20.1,
+                  22.7
+                ]
+              ],
+              [
+                3.5,
+                2,
+                1.1,
+                [
+                  12.25
+                ]
+              ]
+            ]
+          },
+          "g1": {
+            "floors": [
+              [
+                3.9,
+                1.5,
+                1,
+                2
+              ],
+              [
+                1,
+                1.5,
+                1,
+                2
+              ],
+              [
+                6.7,
+                1.1,
+                0.9,
+                [
+                  4.25
+                ]
+              ]
+            ]
+          },
+          "g-1": {
+            "floors": [
+              [
+                3.9,
+                1.5,
+                1,
+                2
+              ],
+              [
+                1,
+                1.5,
+                1,
+                2
+              ],
+              [
+                6.7,
+                1.1,
+                0.9,
+                [
+                  4.25
+                ]
+              ]
+            ]
+          },
+          "l-1": {
+            "floors": [
+              [
+                3.9,
+                1.4,
+                1,
+                7
+              ],
+              [
+                1,
+                1.4,
+                1,
+                7
+              ]
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
