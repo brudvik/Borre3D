@@ -567,12 +567,28 @@
       "missing": ["Bilder av låven innvendig", "Hvor mange dyr det var plass til"]
     },
     "kiosk": {
-      "title": "Kiosken i Raveien",
+      "title": "Kirkebakken kiosk, Raveien",
       "facts": [
-        "Plassert etter kartet fra 1964 og farget etter et bilde fra samme tid. Den sto der også i 1960."
+        "Tønsbergs Blad kaller den Kirkebakken kiosk, og Gjengangeren skriver at den lå på Gannestadjordet.",
+        "Natt til mandag 8. juni 1964, tre uker etter dagen modellen viser, brøt noen seg inn. Ruta i inngangsdøra ble knust, og flere hundre pakker sigaretter, 300 pakker tobakk og mye sjokolade var borte.",
+        "Plassen, formen, skiltstanga og de hvite bordene er fra flyfotoet fra 18. mai 1964. Plakatene, luka, høydene og det runde, gule skiltet er målt i Widerøes fargebilde fra 14. juli samme år.",
+        "Plakatene kan ikke leses og er tegnet med enkle flater. Varene innenfor luka, plassen til døra og formen på bordene er antatt.",
+        "Den sto der også i 1960."
       ],
-      "sources": ["Facebook-bilde fb_borre_092 (ca. 1964)", "Lokalkunnskap"],
-      "missing": ["Hvem som drev kiosken", "Skilt og reklame"]
+      "sources": [
+        "Flyfoto fra 18. mai 1964, Kartverket",
+        "Widerøes fargebilde nr. 136524 fra 14. juli 1964, Nasjonalbiblioteket",
+        "Facebook-bilde fb_borre_092 (utsnitt av samme bilde)",
+        "Tønsbergs Blad 9. juni 1964, s. 5",
+        "Gjengangeren 9. juni 1964, s. 1",
+        "Lokalkunnskap"
+      ],
+      "missing": [
+        "Hvem som drev kiosken",
+        "Hva som sto på skiltet og plakatene",
+        "Når den kom, og når den ble borte",
+        "Bilder fra bakken"
+      ]
     },
     "stasjon": {
       "title": "Borre stasjon",
