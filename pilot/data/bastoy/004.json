@@ -1,0 +1,76 @@
+{
+  "id": "BASTOY-004",
+  "title": "Stabburet og vedskjulet",
+  "facts": [
+    "Stabbur fra skolehjemmets første tid, omkring 1900",
+    "Laftet i to høyder, med tegltak og gavlen mot frukthagen",
+    "Et lavt rødt skjul sto ved siden av"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Fargefoto fra Widerøe, 9. august 1965 (157699 og 157700, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 16. juni 1951 (032159 og 032160, Nasjonalbiblioteket, falt i det fri)",
+    "Statsbyggs verneplan for Bastøy fengsel (kompleks 2574, regjeringen.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)",
+    "Høyder fra laserskanning (© Kartverket)"
+  ],
+  "missing": [
+    "Døra vender trolig mot gårdsplassen i nord, og er antatt",
+    "Fargene er fra august 1965, året etter dagen modellen viser"
+  ],
+  "basis": "photo",
+  "colours": "Rødt panel og tegltak",
+  "buildings": [
+    {
+      "box": [3813.2, -593.3, 1.571, 9.2, 6, 2.9, 5.6],
+      "shape": "gable",
+      "wall": "#69282c",
+      "roof": "#8a5b4a",
+      "isOutbuilding": true,
+      "base": 23.35,
+      "parts": {
+        "deep": 0,
+        "plinth": 0.05
+      },
+      "walls": {
+        "g-1": [["G", 0.5, 0.9, 1.7, 0.8]],
+        "g1": [["X", 0.5, 0.5, 1, 1.7, "#5f2229"]],
+        "l1": [],
+        "l-1": []
+      }
+    },
+    {
+      "box": [3813.2, -593.3, 1.571, 7.4, 4.4, 2.5, 2.6],
+      "shape": "flat",
+      "wall": "#69282c",
+      "roof": "#8a5b4a",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.5,
+        "plinthColour": "#8b8880"
+      },
+      "walls": {
+        "g1": [["D", 0.5, 0.5]],
+        "g-1": [],
+        "l1": [],
+        "l-1": []
+      }
+    },
+    {
+      "box": [3799.9, -590.4, 0.02, 10.6, 4.2, 2.3, 3],
+      "shape": "gable",
+      "wall": "#69282c",
+      "roof": "#9b9d9e",
+      "isOutbuilding": true,
+      "walls": {
+        "l1": [
+          ["L", 0.12, 0.1, 1.3, 1.9, "#a8262e"],
+          ["k", 0.62, 1.2, 1.4, 0.5]
+        ],
+        "l-1": [["D", 0.3, 0.1]],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ]
+}
