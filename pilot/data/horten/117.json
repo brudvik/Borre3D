@@ -1,0 +1,57 @@
+{
+  "id": "HORTEN-117",
+  "title": "Den lange, røde rekka i Langgata",
+  "facts": [
+    "Langt hus av tegl og tre med rødt tak mellom to hvite brannmurer. Gavlen var malt mørkerød",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960 og 30. september 1964, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/3272da8e357bcd063e8f620888ce6cb5)",
+    "Skråfoto fra Widerøe, 30. september 1964 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/2f962bf159eb44142364b377c2c9c633)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hva huset ble brukt til"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [1815.5, 3685.6, 0.8, 26, 8.6, 4.4, 7.6],
+      "shape": "gable",
+      "wall": "#8a5a44",
+      "roof": "#8f4c42",
+      "street": "l1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "wallKind": 6,
+        "chimneys": [[2, 0, "brick"]],
+        "gableColour": "#9a2a34",
+        "fronts": {
+          "l1": {
+            "floors": [[1.0, 1.3, 1.05, [2, 5, 8, 12.6, 16, 19.4, 23]]],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.5,
+              "wood": "#5a3b28",
+              "openings": [
+                ["D", 9.8, 10.8],
+                ["P", 20.6, 22.3]
+              ]
+            }
+          },
+          "g-1": {
+            "floors": [
+              [1.0, 1.5, 1.05, 2],
+              [4.6, 1.2, 1.0, [4.3]]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {},
+          "l-1": {
+            "floors": [[1.0, 1.1, 0.9, 5]],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ]
+}
