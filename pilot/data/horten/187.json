@@ -1,0 +1,122 @@
+{
+  "id": "HORTEN-187",
+  "title": "Låven og uthuset bak Storgata 53",
+  "facts": [
+    "Langt, lavt uthus med teglrødt tak, og et okergult uthus ved siden av, i bakgården mellom Åsgata og hagene i nord",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/4e35b7983ae90990184e43cf294bf42a)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Hva uthusene ble brukt til",
+    "Når huset ble bygd"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1479.4,
+        3333.8,
+        1.12,
+        17.4,
+        7,
+        3.6,
+        6.4
+      ],
+      "shape": "gable",
+      "wall": "#e4dcc4",
+      "roof": "#885648",
+      "street": "l1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [],
+        "fronts": {
+          "l1": {
+            "floors": [
+              [
+                1.0,
+                1.2,
+                1,
+                [
+                  3,
+                  4.6,
+                  14
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.3,
+              "wood": "#d8d0b8",
+              "openings": [
+                [
+                  "P",
+                  7,
+                  9.6
+                ]
+              ]
+            }
+          },
+          "g-1": {
+            "floors": [
+              [
+                1.0,
+                1.2,
+                1,
+                [
+                  3.5
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "l-1": {},
+          "g1": {}
+        }
+      }
+    },
+    {
+      "box": [
+        1486.9,
+        3347.2,
+        1.14,
+        9.6,
+        6.9,
+        3.2,
+        5.8
+      ],
+      "shape": "gable",
+      "wall": "#b48a3c",
+      "roof": "#764f47",
+      "street": "l1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [],
+        "fronts": {
+          "l1": {
+            "floors": [],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.3,
+              "wood": "#9b7430",
+              "openings": [
+                [
+                  "P",
+                  3.4,
+                  6
+                ]
+              ]
+            }
+          },
+          "g-1": {},
+          "l-1": {},
+          "g1": {}
+        }
+      }
+    }
+  ]
+}
