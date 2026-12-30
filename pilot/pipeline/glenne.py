@@ -31,6 +31,7 @@ SPRUCE_TONE = 70
 SOIL = np.array([96, 131, 140], "f4")  # Lab. Newly dug, and still moist
 SOWN = np.array([131, 127, 147], "f4")  # dry and harrowed, with the first green
 MEADOW = np.array([124, 116, 148], "f4")
+TRODDEN = np.array([137, 128, 142], "f4")  # earth where the builders walk
 LIGHT = np.array([164, 129, 141], "f4")  # subsoil and stones along the edges and the new drains
 DITCH = np.array([84, 121, 143], "f4")
 ROW = 3.2  # metres between the streaks that the harrow leaves
@@ -127,6 +128,7 @@ def _paint_fields(lab, config, open_land):
     lab = lay(config["meadow"], MEADOW, .6)
     lab = lay(config["sown"], SOWN, .8, 3.2)
     lab = lay(config["soil"], SOIL, .9, 3)
+    lab = lay(config["trodden"], TRODDEN, .75)
     for lines, colour in ((config["light"], LIGHT), ([[line, .9] for line in config["ditches"]], DITCH)):
         for line, width in lines:
             weight = blur(FINE.stroke(line, width), .9)[..., None] * .5

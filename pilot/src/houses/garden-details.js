@@ -11,6 +11,7 @@ import { obstacles, walkAlong } from '../core/meshes.js';
 import { createRandom } from '../core/random.js';
 import { groundHeight } from '../core/terrain.js';
 import { hangWashing } from '../outdoors/washing.js';
+import { buildSite } from './building-site.js';
 import { layBareRock, raiseLatticeMast, raiseLightPost } from './hill-details.js';
 import { sharedTile } from './house-types.js';
 import { TOWN } from './town-records.js';
@@ -275,6 +276,7 @@ export function buildGardenDetails(garden) {
   garden.signs?.forEach(raiseRoundSign);
   garden.chalk?.forEach(drawChalk);
   garden.concrete?.forEach(standConcretePipes);
+  if (garden.site) buildSite(garden.site);
   for (const [x, y, angle] of garden.washing ?? []) {
     const build = createBuilder(x, y, groundHeight(x, y), angle, sharedTile(x, y));
     hangWashing(build, x, y, angle, createRandom(Math.abs(Math.round(x * 10)) + 1));

@@ -99,14 +99,15 @@ export function plantFlowers() {
     if (!/^(AASGAARDSTRAND|BORRE)-/.test(id)) continue;
     const random = createRandom(Number(id.replace(/\D/g, '')) * 97 + 5);
     const home = buildings.find(({ isOutbuilding, street }) => !isOutbuilding && !street);
-    if (home) {
+    // nothing is planted yet where people have just begun to build
+    if (home && !garden?.isNew && home.box[6] > 2) {
       const sunny = wallsOf(home).sort((a, b) => b.south - a.south);
       plantBorder(sunny[0], random, plants);
       if (random() < 0.6) plantBorder(sunny[1], random, plants);
       if (random() < 0.3) plantBorder(sunny[3], random, plants);
     }
     for (const [line, kind] of garden?.fences ?? [])
-      if (kind != 'capped') plantAlongFence(line, random, plants);
+      if (kind != 'capped' && kind != 'footing') plantAlongFence(line, random, plants);
     plants.push(...(garden?.flowers ?? []));
   }
   growPlants(plants, FLOWER_SIGHT);

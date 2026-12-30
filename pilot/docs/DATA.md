@@ -202,8 +202,8 @@ moves or removes a building.
 
 The land from Glenne to the new roads at Gannestad, made by the step `glenne` from the aerial photo of 1964, the laser
 heights of today and `pipeline/config/glenne.json`, with the same keys as `semb-land.json`. In the settings, `soil`, `sown`
-and `meadow` are the outlines of the fields, `rowsAt` the direction of the rows near a point, `light` the pale edges and
-drains, `ditches` the ditches, and `saplings` planted spruces. The step also takes the simple trees out of `scene.json`
+and `meadow` are the outlines of the fields, `rowsAt` the direction of the rows near a point, `trodden` the earth around new houses, `light` the
+pale edges and drains, `ditches` the ditches, and `saplings` planted spruces. The step also takes the simple trees out of `scene.json`
 where the tiles lie. Run it again after a change in a house file here that adds, moves or removes a building. East of
 x = -480 the roads are in `plots.json`.
 
