@@ -1,0 +1,392 @@
+{
+  "id": "HORTEN-259",
+  "title": "Storgata 116, Th. Grimsrud Kolonial",
+  "facts": [
+    "Okergult trehus i to etasjer med rødbrunt tak og to piper, på hjørnet av Rybergs gate, med en okergul sidebygning langs sidegata",
+    "Kolonialhandelen til Th. Grimsrud lå her. I 1960-årene kunne en slik butikk levere varene hjem",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/9bfe54bccb2b41069d890a04b39181c5)",
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/38baa3d979429c276f8fc42833713cea)",
+    "Gjengangeren 20. desember 1957 og 1. juli 1965 (nb.no)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Når huset ble bygd",
+    "Forsiden mot Storgata. Bildene viser bare baksiden",
+    "Skiltene er tegnet etter navnet i annonsene. Ingen bilder viser hvordan de så ut"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1078.8,
+        2634,
+        0.85,
+        15.6,
+        10,
+        6,
+        9.6
+      ],
+      "shape": "gable",
+      "wall": "#a98a4e",
+      "roof": "#6d4e46",
+      "street": "l-1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            -2.6,
+            0.4,
+            "dark"
+          ],
+          [
+            2.2,
+            0.4,
+            "dark"
+          ]
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -1.4,
+            "to": 2.4,
+            "out": 3,
+            "high": 6.4,
+            "low": 6,
+            "roof": "gable",
+            "features": [
+              [
+                "T",
+                0.5,
+                3.9,
+                1.4,
+                1
+              ],
+              [
+                "T",
+                0.5,
+                1.2,
+                1.4,
+                1
+              ]
+            ]
+          }
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                3.9,
+                1.4,
+                1.05,
+                [
+                  2,
+                  5.2,
+                  8.4,
+                  11.6,
+                  13.8
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.9,
+              "wood": "#4f5a46",
+              "openings": [
+                [
+                  "w",
+                  1.4,
+                  2.6,
+                  1
+                ],
+                [
+                  "D",
+                  4,
+                  5
+                ],
+                [
+                  "w",
+                  6,
+                  7.2,
+                  1
+                ],
+                [
+                  "W",
+                  8.2,
+                  10.8
+                ],
+                [
+                  "D",
+                  11.2,
+                  12.2
+                ],
+                [
+                  "W",
+                  12.6,
+                  15
+                ]
+              ]
+            },
+            "signs": [
+              [
+                "TH. GRIMSRUD  KOLONIAL",
+                8.2,
+                15,
+                3,
+                0.46,
+                "#e9e2cb",
+                "#3a4a35"
+              ]
+            ]
+          },
+          "l1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  1.9,
+                  4.85,
+                  7.8,
+                  10.75,
+                  13.7
+                ]
+              ],
+              [
+                3.85,
+                1.4,
+                1.05,
+                [
+                  1.9,
+                  4.85,
+                  7.8,
+                  10.75,
+                  13.7
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.4,
+                  7.6
+                ]
+              ],
+              [
+                3.85,
+                1.4,
+                1.05,
+                [
+                  2.4,
+                  7.6
+                ]
+              ],
+              [
+                6.65,
+                1.2,
+                1.05,
+                [
+                  5.0
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.4,
+                  7.6
+                ]
+              ],
+              [
+                3.85,
+                1.4,
+                1.05,
+                [
+                  2.4,
+                  7.6
+                ]
+              ],
+              [
+                6.65,
+                1.2,
+                1.05,
+                [
+                  5.0
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    },
+    {
+      "box": [
+        1094.4,
+        2625.2,
+        0.88,
+        12,
+        8.2,
+        3,
+        6.4
+      ],
+      "shape": "gable",
+      "wall": "#a98a4e",
+      "roof": "#6d4e46",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            1,
+            0.4,
+            "dark"
+          ]
+        ],
+        "dormers": [
+          {
+            "at": 1,
+            "width": 2.4,
+            "sill": 3.8,
+            "eave": 4.8,
+            "ridge": 5.8,
+            "shape": "gable",
+            "features": [
+              [
+                "T",
+                0.5,
+                4,
+                0.7,
+                1
+              ]
+            ]
+          }
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  1.9,
+                  6.0,
+                  10.1
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "l1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  1.9,
+                  6.0,
+                  10.1
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  5.8
+                ]
+              ],
+              [
+                3.9,
+                1.2,
+                1.05,
+                [
+                  4.1
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.6,
+              "wood": "#6b4a38",
+              "openings": [
+                [
+                  "D",
+                  1.9,
+                  2.9
+                ]
+              ]
+            }
+          },
+          "g-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.4,
+                  5.8
+                ]
+              ],
+              [
+                3.9,
+                1.2,
+                1.05,
+                [
+                  4.1
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [
+            1072.6,
+            2628.6
+          ],
+          [
+            1070,
+            2631.4
+          ],
+          [
+            1061.4,
+            2621.6
+          ]
+        ],
+        "boards",
+        0.9
+      ]
+    ]
+  }
+}
