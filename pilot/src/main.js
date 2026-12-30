@@ -8,6 +8,7 @@ import { byId } from './core/helpers.js';
 import { endLoading } from './core/loading-screen.js';
 import { obstacles } from './core/meshes.js';
 import { prepareGraphics } from './core/prepare-graphics.js';
+import { herds } from './life/livestock.js';
 import { renderer, scene, view } from './core/stage.js';
 import { state } from './core/state.js';
 import { groundHeight } from './core/terrain.js';
@@ -163,6 +164,7 @@ const testApi = {
   weather,
   setWeather,
   isRaining: () => drops.visible,
+  herds,
   stationClock: () => handAngles(norwegianTime()),
 };
 

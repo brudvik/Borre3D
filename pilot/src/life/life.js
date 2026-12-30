@@ -29,5 +29,5 @@ export function updateLife(dt) {
   updateSmoke(time, !state.photoMode);
   // birds take shelter from the rain, and are not seen in fog
   updateBirds(time, !state.photoMode && weather.rain < 0.4 && weather.mist < 0.6);
-  updateLivestock(time, !state.photoMode);
+  updateLivestock(time, dt, !state.photoMode);
 }

@@ -1,5 +1,6 @@
 /**
- * @file Tests what moves: the visitor, the train, the barriers, the cars and the church bell.
+ * @file Tests what moves: the visitor, the train, the barriers, the cars, the church bell and
+ * the animals.
  */
 
 /**
@@ -96,10 +97,50 @@ async function meetTheCars({ pilot, wait, check }) {
 }
 
 /**
+ * The animals graze, walk and lie down, and none of them gets out of its pasture or into another.
+ *
+ * @param {Object} context - `pilot`, `wait` and `check`
+ */
+async function watchTheAnimals({ pilot, wait, check }) {
+  const { herds } = pilot;
+  const isInside = ([...corners], x, y) =>
+    corners.filter(([ax, ay], i) => {
+      const [bx, by] = corners[(i + 1) % corners.length];
+      return ay > y != by > y && x < ((bx - ax) * (y - ay)) / (by - ay) + ax;
+    }).length % 2;
+  check('there are herds', herds.length == 5 && herds.every((herd) => herd.animals.length > 2), herds.length);
+  for (const [i, herd] of herds.entries()) {
+    const { animals, corners, species } = herd;
+    const [{ x, y }] = animals;
+    pilot.standAt(x + 12, y + 12, 220);
+    // two of them are sent for a walk, so that the test need not wait until they feel like it
+    const before = animals.map((one) => [one.x, one.y]);
+    for (const one of animals.slice(0, 2)) Object.assign(one, { timer: 0, mood: 'look', lie: 0 });
+    let isFenced = true;
+    let nearest = Infinity;
+    for (let k = 0; k < 40; k++) {
+      await wait(200);
+      isFenced &&= animals.every((one) => isInside(corners, one.x, one.y));
+      for (const one of animals)
+        for (const other of animals)
+          if (one != other) nearest = Math.min(nearest, Math.hypot(one.x - other.x, one.y - other.y));
+    }
+    const moved = animals.filter(
+      (one, k) => Math.hypot(one.x - before[k][0], one.y - before[k][1]) > 0.2,
+    ).length;
+    check(`some animals in herd ${i} move`, moved > 0, moved);
+    check(`herd ${i} keeps inside the pasture`, isFenced);
+    check(`herd ${i} keeps apart`, nearest > species.size[0], nearest.toFixed(2));
+    const [beast] = animals;
+    check(`the visitor cannot walk through herd ${i}`, !pilot.isFree(beast.x, beast.y));
+  }
+}
+
+/**
  * Runs the scenario: one half in each browser.
  *
  * @param {Object} context - `pilot`, `wait`, `check` and `share`, which half this browser does
  */
 export default async function (context) {
-  await [walkAndTakeTheTrain, meetTheCars][context.share](context);
+  await [walkAndTakeTheTrain, meetTheCars, watchTheAnimals][context.share](context);
 }
