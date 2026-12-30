@@ -7,6 +7,7 @@ const HOUSES = {
   administration: { place: [3781.45, -516, 0], foot: [3769, -516], floor: 1.2 },
   school: { place: [3777.9, -458.2, Math.PI / 2], foot: [3786.9, -458.2], floor: 1.1 },
   quay: { place: [3375.2, 215.7, 0.193], foot: [3420, 224], floor: 0 },
+  lighthouse: { place: [4499.12, 143.38, 3.6757], foot: [4489.73, 149.44], floor: 0.442 },
   pier: { place: [3387, 70.4, 0.1], foot: [3430, 74], floor: 0 },
 };
 
@@ -113,6 +114,54 @@ const WALKS = [
       [-8, 2.5],
     ],
     null,
+  ],
+  [
+    'lighthouse',
+    'through the yard and into the tower',
+    [17, 7.4],
+    [
+      [14, 6.8],
+      [9, 7],
+      [5.9, 5.2],
+      [5.9, 0.9],
+      [3.4, 1.4],
+      [0.5, 1.4],
+    ],
+    0,
+  ],
+  [
+    'lighthouse',
+    'up to the room of the watch',
+    null,
+    [
+      [0.6, -1.65],
+      [1.72, -1.65],
+      [1.72, 1.6],
+      [0.6, 1.5],
+    ],
+    3.3,
+  ],
+  [
+    'lighthouse',
+    'up to the gallery',
+    null,
+    [
+      [0.7, -1.65],
+      [1.72, -1.65],
+      [1.72, 1.9],
+    ],
+    6.65,
+  ],
+  [
+    'lighthouse',
+    'around the lantern',
+    null,
+    [
+      [-1.9, 1.85],
+      [-1.95, -1.8],
+      [1.6, -1.75],
+    ],
+    6.65,
   ],
 ];
 

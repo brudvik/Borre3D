@@ -56,3 +56,9 @@ of their own in `pilot/data/bastoy`, and the ground comes from the step `bastoy`
   measured in the photo of 18 May 1964, 9.4 metres long, by the new quay. Her dark hull and grey-green house are from
   1965. Her fittings, the timetable, where she lay in Horten and the way over the fjord are assumed. She lies on the side
   where the visitor is, and leaves when the visitor has come on board.
+- **The lighthouse**, BASTOY-034 (`src/bastoy/lighthouse*.js`): the outlines follow the laser scan, the map and the photo of
+  1964. The looks follow Widerøe's colour photo of 1970 (204253) and three photos on Wikimedia Commons: S-1602U1-017 from
+  the first years (Riksarkivet, public domain), one from 2002 (Svend Aage Madsen, CC BY-SA 4.0) and one from 2012
+  (CC BY 3.0). The history is from Lokalhistoriewiki, Store norske leksikon and the Norwegian Wikipedia, which disagree on
+  the height of the tower. The model follows the photos, about 10.5 metres up to the gallery. The rooms, the stairs and the
+  lens are assumed, and so is that the red parapet had come by 1964.

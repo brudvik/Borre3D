@@ -1,0 +1,51 @@
+{
+  "id": "BASTOY-034",
+  "title": "Bastøy fyr",
+  "facts": [
+    "Tent første gang 20. november 1918. Det gamle fyret fra 1840 ble slukket på 1890-tallet og revet i 1896",
+    "Tårnet, mellombygget og boligen er murt av hulstein i sement. Lyset sto 16 meter over høyvann",
+    "Døra fra gårdsplassen er åpen. Gå gjerne opp trappene til galleriet rundt lykta",
+    "Fyret brant med acetylengass til 1952. Da kom det strøm, og en nautofon for tåkesignalet",
+    "Fyrvokteren bodde her med familien. Tidlig på 60-tallet ble det en tørnstasjon, der mennene byttet på å være"
+  ],
+  "sources": [
+    "Fargefoto fra Widerøe, 1970 (204253, Nasjonalbiblioteket, falt i det fri)",
+    "Foto fra de første årene etter 1918 (S-1602U1-017, Riksarkivet, falt i det fri, Wikimedia Commons)",
+    "Foto fra sjøen, 2002 (Svend Aage Madsen, CC BY-SA 4.0, Wikimedia Commons) og 2012 (Wikimedia Commons)",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Lokalhistoriewiki, Store norske leksikon og Norsk Wikipedia: Bastøy fyr",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)",
+    "Høyder fra laserskanning (© Kartverket)"
+  ],
+  "missing": [
+    "Bilder og plan av rommene. Trappene og møblene er antatt",
+    "Når galleriet fikk den røde brystningen. På det eldste bildet er det bare et rekkverk der, og i 1970 er den der",
+    "Hvor nautofonen hang, og hva støpestolpen med arm ble brukt til",
+    "Vinduene mot vest, og dørene i uthuset mot gårdsplassen"
+  ],
+  "basis": "drawn",
+  "colours": "Hvite vegger, mørk skifer, rød brystning og rødbrun lykt",
+  "buildings": [
+    {
+      "box": [4499.12, 143.38, 0.5341, 5.1, 4.7, 9.7, 13.2],
+      "shape": "hip",
+      "wall": "#ebe9e2",
+      "roof": "#8d4a3d",
+      "drawn": true
+    },
+    {
+      "box": [4489.7, 136.1, 0.5341, 16.1, 8.6, 4.8, 9],
+      "shape": "gable",
+      "wall": "#ebe9e2",
+      "roof": "#5f6566",
+      "drawn": true
+    },
+    {
+      "box": [4483.4, 151.6, 0.5341, 9.3, 4.8, 3, 5.2],
+      "shape": "gable",
+      "wall": "#eae8e0",
+      "roof": "#5f6566",
+      "drawn": true
+    }
+  ]
+}
