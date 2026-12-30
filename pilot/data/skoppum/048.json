@@ -1,0 +1,37 @@
+{
+  "id": "SKOPPUM-048",
+  "title": "Hus ved åkerkanten",
+  "facts": ["Lyst hus med utbygg mot nord, garasje ved veien og stor hage uten trær"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "address": "Tokerødveien 18",
+  "property": "46/18",
+  "buildings": [
+    {
+      "box": [-2785.4, 263.8, 0.157, 11, 8.4, 3.7, 6.7],
+      "shape": "gable",
+      "wall": "#e2ddcd",
+      "roof": "#aca9a1",
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[0, 0, "brick"]],
+        "wings": [
+          { "back": true, "from": -2, "to": 2.4, "out": 2.2, "eave": 3.7, "ridge": 6, "features": [["F", 0.5, 1]] }
+        ]
+      }
+    },
+    {
+      "box": [-2772.0, 256.8, 1.745, 6, 4.8, 2.3, 3.5],
+      "shape": "gable",
+      "wall": "#6f3230",
+      "roof": "#aca9a1",
+      "isOutbuilding": true
+    }
+  ],
+  "garden": { "fences": [[[[-2822.4, 283], [-2804.9, 241]], "grey", 1]] },
+  "replaces": [[-2786.1, 263.9], [-2771, 256.5]]
+}
