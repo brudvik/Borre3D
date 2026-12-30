@@ -1,0 +1,65 @@
+{
+  "id": "BORRE-106",
+  "title": "Bolighus",
+  "facts": [
+    "Gult funkishus i to etasjer med lavt valmtak og tre hvite piper",
+    "Hjørnevinduene mot sørøst er lagt oppå hverandre i begge etasjer. Plass og størrelse er rettet etter dagens kart og flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes fargebilder nr. 2594 og 2595 fra 19. juli 1960",
+    "Dagens bygningsomriss (OpenStreetMap)"
+  ],
+  "missing": [
+    "Hvem som bodde her rundt 1960",
+    "Når huset ble bygd",
+    "Bilder fra bakken",
+    "Sidene mot nord og vest"
+  ],
+  "basis": "photo",
+  "address": "Sandeveien 8",
+  "property": "13/35",
+  "buildings": [
+    {
+      "box": [-239.1, 27.2, 0, 9.3, 8.3, 5.27, 6.55],
+      "shape": "hip",
+      "wall": "yellow",
+      "roof": "grey",
+      "parts": {
+        "chimneys": [
+          [-0.4, -1.2, "white"],
+          [1.4, -0.8, "white"],
+          [2.8, -1.2, "white"]
+        ],
+        "plinth": 0.6
+      },
+      "walls": {
+        "l1": [
+          ["K", 0.19, 3.7, 0.6, 0.6],
+          ["F", 0.375, 3.6, 1.6, 1.15],
+          ["F", 0.82, 3.6, 1.1, 1.1],
+          ["K", 0.18, 1.5, 0.6, 0.6],
+          ["F", 0.375, 0.95, 1.6, 1.15],
+          ["F", 0.82, 0.95, 1.1, 1.1]
+        ],
+        "g1": [
+          ["F", 0.89, 3.6, 1.6, 1.15],
+          ["F", 0.89, 0.85, 1.6, 1.15]
+        ],
+        "l-1": [
+          ["F", 0.2, 3.6, 1.1, 1.1],
+          ["F", 0.8, 3.6, 1.1, 1.1],
+          ["D", 0.45, 0.4],
+          ["F", 0.2, 0.95, 1.1, 1.1],
+          ["F", 0.8, 0.95, 1.4, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.3, 3.6, 1.1, 1.1],
+          ["F", 0.7, 3.6, 1.1, 1.1],
+          ["F", 0.3, 0.95, 1.4, 1.1],
+          ["F", 0.72, 0.95, 1.1, 1.1]
+        ]
+      }
+    }
+  ]
+}
