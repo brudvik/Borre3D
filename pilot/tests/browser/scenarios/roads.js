@@ -18,6 +18,7 @@ export default async function ({ pilot, check }) {
     [388, -3684, 436, -3651],
     [405, -3784, 426, -3750],
     [-2620, 1120, -2594, 1214], // the platform at Skoppum
+    [1378, 3074, 1392, 3088], // the pumps and the sign of the Shell station in Storgata
   ];
   const isYard = (x, y) => YARDS.some(([w, s, e, n]) => x > w && x < e && y > s && y < n);
   // The quays are paved all the way to the sheds and the ferry, and cars wait there.

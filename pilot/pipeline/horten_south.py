@@ -8,12 +8,14 @@ from functools import lru_cache
 
 import numpy as np
 
-from .files import read_config
+from .files import read_config, read_json
 from .horten_streets import SETTS, town_config
+from .paths import DATA
 from .road_mask import edge_distance
 from .roads import ASPHALT, GRAVEL, Road
 from .west_terrain import dense, grade, levels_along
 
+TO_YARD = .5  # metres from the wall of a house to the paving of a yard
 TO_FENCE = .8  # metres behind the pavement that are level with it
 MEETS = 9  # metres: a side street that ends this near meets the street
 STEP = 8  # metres between the points of a street for the page, which draws straight lines between them
@@ -77,11 +79,23 @@ def lay_setts(channels, canvas):
     return True
 
 
+def _houses_on(canvas):
+    """Where the houses with files stand, with half a metre around them, from 0 to 1."""
+    outlines = []
+    for file in sorted((DATA / "horten").glob("*.json")):
+        for x, y, angle, length, width, *_ in (building["box"] for building in read_json(file)["buildings"]):
+            cos, sin = np.cos(angle), np.sin(angle)
+            outlines.append(np.array([(x + cos * u - sin * v, y + sin * u + cos * v) for u, v in (
+                np.array([[-1, -1], [1, -1], [1, 1], [-1, 1]]) * (length / 2 + TO_YARD, width / 2 + TO_YARD))], "f4"))
+    return canvas.draw_polygons(outlines) / 255
+
+
 def lay_yards(channels, canvas, yards):
-    """Draw yards and forecourts in the road mask: a list of outlines, with what they are covered with."""
+    """Draw yards and forecourts in the road mask, around the houses: outlines, with what they are covered with."""
+    open_ground = 1 - _houses_on(canvas) if yards else 1
     for outline, surface in yards:
         channel = 1 if surface == ASPHALT else 2
-        yard = edge_distance(canvas.polygon(outline), canvas.scale)
+        yard = edge_distance(canvas.polygon(outline) * open_ground, canvas.scale)
         channels[..., channel] = np.maximum(channels[..., channel], yard)
 
 

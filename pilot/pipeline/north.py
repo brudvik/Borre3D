@@ -27,6 +27,7 @@ from .west_terrain import dense
 SPACING = 2.5  # metres in the ordinary tiles
 FINE, FINE_HALF = .5, 26  # the small tile at the bridge
 MAX_TREES = 4300
+IN_BLOOM = .4  # share of the trees in the gardens of Horten that are fruit trees
 MASK_SCALE = 2  # pixels of the road mask for each metre
 AVENUE_END = 409  # metres east: the avenue at Tveten had no trees of its own in front of the garden
 FOREST_FLOOR = 99, 122.5, 141  # Lab, as in Borreparken
@@ -123,8 +124,10 @@ def _inside(tiles, x, y, margin=0):
                    for w, s, e, n in (tile["area"] for tile in tiles)], axis=0)
 
 
-def _find_trees(config, image, woods, sea, rng):
-    """Dark tops in the woods, and dark spots in open land that do not lie in the shadow of a house."""
+def _find_trees(config, image, woods, sea, gardens, rng):
+    """Dark tops in the woods, and dark spots in open land that do not lie in the shadow of a house.
+
+    In the gardens of the town many are fruit trees. In the colour photos of 1960 they are in bloom."""
     dark = blur(image, 1.4)
     surroundings = blur(image, 13)
     tops = (dark == minimum_filter(dark, size=6)) & ~sea
@@ -161,6 +164,8 @@ def _find_trees(config, image, woods, sea, rng):
             height = min(.75 * today[i], 17)
         spruce = in_woods[i] and (darkness[i] < 76 or rng.random() < .35)
         kind = "spruce" if spruce else "birch" if rng.random() < .2 else "broadleaf"
+        if gardens[int(NORTH.north - y[i]), int(x[i] - NORTH.west)] and rng.random() < IN_BLOOM:
+            kind, height = "appleInBloom", min(height, 6)
         trees.append([kind, round(float(x[i]), 1), round(float(y[i]), 1), round(float(height), 1)])
     # the avenue to Tveten: young trees on both sides, from the garden and west to the wood (Widerøe 002601, 1960)
     avenue, angles = dense(config["avenue"], 6.5)
@@ -192,7 +197,8 @@ def add_north(scene, mosaic):
     lattice = _lattice(config, lines)
     _lower_the_fjord(scene["wideTerrain"], sea)
     image = with_wide_mosaic(mosaic)
-    woods = find_north_woods(image) & ~sea
+    gardens = NORTH.polygon(south_config()["gardens"]) > .5
+    woods = find_north_woods(image) & ~sea & ~gardens
     colours = _colours(config, image, woods, rng)
     tiles = []
     for tile in config["tiles"]:
@@ -212,7 +218,7 @@ def add_north(scene, mosaic):
     scene["townRoad"] = config["townRoad"]
     scene["stationBlock"] = config["stationBlock"]
     scene["yardTracks"] = list(config["tracks"].values())
-    trees = _find_trees(config, image, woods, sea, rng)
+    trees = _find_trees(config, image, woods, sea, gardens, rng)
     scene["westTrees"] += trees
     west, south, east, north = NORTH.west, 335, NORTH.west + NORTH.width, NORTH.north
     scene["farHouses"] = [house for house in scene["farHouses"]
