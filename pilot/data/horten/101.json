@@ -1,0 +1,71 @@
+{
+  "id": "HORTEN-101",
+  "title": "Murgård med hvite arker i Apotekergata",
+  "facts": [
+    "Rikt pyntet murgård i to etasjer med høyt skifertak og tre hvite arker med runde topper, rett ned mot havna. Vegg i vegg lå et nyere bygg med butikker og flatt tak",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/3272da8e357bcd063e8f620888ce6cb5)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Hva gården het, og når den ble bygd"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [1799.8, 3601.8, -0.755, 16.3, 12, 7.2, 12.4],
+      "shape": "hip",
+      "wall": "#9ba3a6",
+      "roof": "#7f858a",
+      "street": "l1",
+      "parts": {
+        "chimneys": [
+          [-3, 0, "brick"],
+          [1, 0, "brick"]
+        ],
+        "plinth": 0.5,
+        "wallKind": 5,
+        "fronts": {
+          "l1": {
+            "cornice": true,
+            "quoins": true,
+            "bands": [3.7],
+            "frame": "#ebe9e2",
+            "roundDormers": [
+              [3.4, 2, 7.6, 9.2],
+              [8.1, 2, 7.6, 9.2],
+              [12.8, 2, 7.6, 9.2]
+            ],
+            "floors": [
+              [1.1, 1.9, 1.05, [2, 5, 11.2, 14.2], "hood"],
+              [4.5, 1.9, 1.05, [2, 5, 8.1, 11.2, 14.2], "hood"]
+            ],
+            "shop": {
+              "high": 2.9,
+              "wood": "#5a3b28",
+              "openings": [["D", 7.5, 8.7]]
+            }
+          },
+          "g1": {
+            "floors": [[4.6, 1.5, 1, [2, 9.8]]],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [1.1, 1.8, 1.05, 3],
+              [4.5, 1.8, 1.05, 3]
+            ],
+            "frame": "#efebe0"
+          },
+          "l-1": {
+            "floors": [
+              [1.1, 1.8, 1.05, 4],
+              [4.5, 1.8, 1.05, 4]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ]
+}
