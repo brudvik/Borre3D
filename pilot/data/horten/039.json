@@ -1,7 +1,10 @@
 {
   "id": "HORTEN-039",
-  "title": "Storgata 9",
+  "title": "Storgata 11, møbler og broderi",
   "facts": [
+    "Storgata 11: her drev «Steff» sitt møbelmagasin ved siden av Marie Lunds broderiforretning. Tannlegen holdt til i andre etasje",
+    "Utenfor døra til høyre sto det varer på fortauet da bildet ble tatt",
+    "Farger, vinduer, dører og markiser er tegnet etter Widerøes fargefoto fra 19. juli 1960",
     "Murgård i to og en halv etasje med port inn til gården",
     "Folkebiblioteket flyttet hit i 1915",
     "Plass og størrelse er målt i flyfotoet fra 1954"
@@ -9,78 +12,49 @@
   "sources": [
     "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
     "Huset slik det står i dag, sett fra gata",
-    "Hortenleksikon: «Folkebiblioteket» (https://hortenleksikon.min-sky.org/artikkel/folkebiblioteket)"
+    "Hortenleksikon: «Folkebiblioteket» (https://hortenleksikon.min-sky.org/artikkel/folkebiblioteket)",
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/16116e10d42741fc353fffca0258a9b9)",
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ad0b8715b313660445959426397b3173)",
+    "Endre Pedersen: «Det var da, det …», Borreminne 1989, s. 17–20"
   ],
   "missing": [
-    "Hvem som eide huset i 1960, og hvilke butikker som var der",
-    "Hvor lenge biblioteket var her"
+    "Hvor lenge biblioteket var her",
+    "Skiltet med navnet er antatt. På fotoet er skiltene for små til å leses"
   ],
   "basis": "drawn",
   "buildings": [
     {
-      "box": [
-        1713.5,
-        3827.5,
-        0.899,
-        13.2,
-        11,
-        7.6,
-        10.8
-      ],
+      "box": [1713.5, 3827.5, 0.899, 13.2, 11, 8.3, 11.2],
       "shape": "gable",
-      "wall": "#cfae8a",
-      "roof": "#55504d",
+      "wall": "#cbbf9c",
+      "roof": "#6e6c6a",
       "street": "l1",
       "parts": {
         "fronts": {
           "l1": {
-            "bands": [
-              3.4
-            ],
-            "frame": "#e6dfcf",
+            "bands": [3.6],
+            "frame": "#e2dac4",
             "floors": [
-              [
-                4.1,
-                1.7,
-                1.1,
-                5,
-                "hood"
-              ],
-              [
-                6.65,
-                0.6,
-                0.95,
-                5,
-                "plain"
-              ]
+              [4.4, 1.7, 1, [2.3, 5.2, 7.4, 10.5, 12.3]],
+              [7.55, 0.55, 1.6, [2.3, 6.4, 11.4]]
             ],
             "shop": {
               "high": 2.9,
+              "wood": "#d9d0b8",
+              "goods": "furniture",
               "openings": [
-                [
-                  "G",
-                  0.5,
-                  2.9
-                ],
-                [
-                  "W",
-                  3.35,
-                  7.0
-                ],
-                [
-                  "D",
-                  7.45,
-                  8.6
-                ],
-                [
-                  "W",
-                  9.05,
-                  12.7
-                ]
-              ],
-              "wood": "#4b3a2e",
-              "goods": "books"
-            }
+                ["G", 0.5, 2.9],
+                ["D", 3.9, 4.9],
+                ["W", 5.2, 7.2],
+                ["D", 7.6, 8.6],
+                ["W", 8.9, 10.4, 0.55, "yarn"],
+                ["D", 11, 12, 0.55]
+              ]
+            },
+            "signs": [
+              ["STEFF MØBELMAGASIN", 3.9, 8.4, 3.02, 0.42, "#4a3a2c", "#e8dcb4"],
+              ["MARIE LUND · BRODERI", 8.9, 12.8, 3.02, 0.42, "#e8e1cd", "#6a3a3c"]
+            ]
           }
         },
         "plinth": 0.12,
@@ -88,46 +62,14 @@
       },
       "walls": {
         "l-1": [
-          [
-            "T",
-            0.125,
-            1
-          ],
-          [
-            "T",
-            0.375,
-            1
-          ],
-          [
-            "T",
-            0.625,
-            1
-          ],
-          [
-            "T",
-            0.875,
-            1
-          ],
-          [
-            "T",
-            0.125,
-            4.1
-          ],
-          [
-            "T",
-            0.375,
-            4.1
-          ],
-          [
-            "T",
-            0.625,
-            4.1
-          ],
-          [
-            "T",
-            0.875,
-            4.1
-          ]
+          ["T", 0.125, 1],
+          ["T", 0.375, 1],
+          ["T", 0.625, 1],
+          ["T", 0.875, 1],
+          ["T", 0.125, 4.1],
+          ["T", 0.375, 4.1],
+          ["T", 0.625, 4.1],
+          ["T", 0.875, 4.1]
         ],
         "g1": [],
         "g-1": []
