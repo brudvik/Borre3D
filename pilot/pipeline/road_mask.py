@@ -99,6 +99,21 @@ def tile_road_channels(roads, west, south, east, north, scale=2, finer=3):
     return channels
 
 
+def clear_below_bridges(channels, bridges, area):
+    """Gravel instead of the road where the track passes below it."""
+    west, _, _, north = area
+    rows, columns = np.indices(channels.shape[:2])
+    scale = channels.shape[1] / (area[2] - west)
+    x, y = west + (columns + .5) / scale, north - (rows + .5) / scale
+    for bridge in bridges:
+        if bridge["over"] != "railway":
+            continue
+        dx, dy = x - bridge["at"][0], y - bridge["at"][1]
+        cos, sin = np.cos(bridge["below"]), np.sin(bridge["below"])
+        inside = (np.abs(dx * cos + dy * sin) < 7) & (np.abs(dy * cos - dx * sin) < bridge["clear"] + .3)
+        channels[inside] = 0, 0, 1
+
+
 def write_road_mask(path, channels):
     """Save the channels as a JPEG with full colour resolution."""
     cv2.imwrite(str(path), channels, JPEG_SETTINGS)

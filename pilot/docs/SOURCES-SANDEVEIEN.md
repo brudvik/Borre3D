@@ -22,3 +22,13 @@ What the farm at Sandeveien 28, the house at Sandeveien 23 and Tonsåsen are bui
   house from both ends. 185173 (14 July 1968) has the gravel all the way round. The camera of 7617 and of 185173 was found
   from the roofs. The door in the narrow part, its steps and what grew in the garden are assumed. BORRE-124 was the shed
   BORRE-125 drawn a second time, from an error in the camera of 2595. The number is not used again.
+- The road bridge over the Horten line (`plankebrua`): the photo of 18 May 1964 at 0.04 m per pixel shows where it lay,
+  its slant, the 5 m between its edges, the same surface as on the road, and three low posts or stones by the road. A
+  dark strip on the deck, 8.5 m long, is the shadow of a low, closed parapet on the east side. Its width against the
+  shadow of the whole bridge on the track gives a height of about 0.8 m. Widerøe 7618 (1936, National Library, public
+  domain) shows the parapet as a grey band with a white stone at each end. The photo of 1964 also shows the drive to the
+  house in the south, dark lines at its corners that are taken for hedges, and the scrub in the cutting. The same parapet
+  on the west side, concrete as the material, the beams below, and the kinds of the bushes are assumed. The walls of
+  dressed stone are recalled by a local. The heights are from the laser: the cutting is still there.
+- The Horten line east of that bridge was moved up to 2 m north, to the middle of the bed in the laser heights and in the
+  photo of 1964.

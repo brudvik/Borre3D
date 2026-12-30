@@ -221,6 +221,35 @@ export function digBelowRoads(layers, roads) {
 }
 
 /**
+ * Lets the border of a small, fine tile meet the tile around it again. The digging lowers the two by different amounts,
+ * and then a crack shows between them.
+ *
+ * @param {Object} fine - grid of the small tile
+ * @param {Object} whole - grid of the tile around it, whose points lie on the same lines
+ */
+function closeSeam(fine, whole) {
+  const step = Math.round(whole.d / fine.d);
+  const pointOfWhole = (i, j) => {
+    const column = Math.round((fine.x0 + i * fine.d - whole.x0) / whole.d);
+    return Math.round((whole.y0 - fine.y0 + j * fine.d) / whole.d) * whole.nx + column;
+  };
+  const join = (count, place) => {
+    for (let k = 0; k + step < count; k += step) {
+      const ends = [place(k), place(k + step)].map(([i, j]) => [j * fine.nx + i, pointOfWhole(i, j)]);
+      for (const [inner, outer] of ends)
+        fine.H[inner] = whole.H[outer] = Math.min(fine.H[inner], whole.H[outer]);
+      const [from, to] = ends.map(([inner]) => fine.H[inner]);
+      for (let part = 1; part < step; part++) {
+        const [i, j] = place(k + part);
+        fine.H[j * fine.nx + i] = from + ((to - from) * part) / step;
+      }
+    }
+  };
+  for (const j of [0, fine.ny - 1]) join(fine.nx, (i) => [i, j]);
+  for (const i of [0, fine.nx - 1]) join(fine.ny, (j) => [i, j]);
+}
+
+/**
  * Lowers the ground below the tracks, and no more than it takes. At the crossings the road reaches the planks.
  *
  * @param {Object[]} layers - GROUND_LAYERS
@@ -239,5 +268,10 @@ export function digTrackBeds(layers, tracks, crossings) {
       for (const crossing of paved) paveRoad(layer, tracks[0], crossing);
     }
     digBelow(layer, points);
+  }
+  const grids = layers.map(({ grid }) => grid);
+  for (const fine of grids.filter((grid) => grid.fine)) {
+    const whole = grids.find((grid) => !grid.fine && grid.picture == fine.picture);
+    if (whole) closeSeam(fine, whole);
   }
 }

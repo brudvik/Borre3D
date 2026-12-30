@@ -19,6 +19,10 @@ RAIL_HALF_WIDTH = 3.2  # metres from the middle of the track to the edge of the 
 SLOPE = .62  # of embankments and cuttings
 REACH = 14  # metres outside the edge where the ground may be changed
 WALL = .75  # metres from the face of a bridge wall to where the ground behind it begins
+WALL_SLOPE = 1.  # of the top of the walls beside a road bridge, down to the track
+BANK_ROOM = .7  # from the face of those walls to the bank: a triangle of the fine tiles is as wide as this
+BANK_SLOPE = .8  # of the cutting beside the track and behind those walls, if the bridge has no bankSlope
+CUTTING = 34  # metres from a road bridge where the cutting is dug by cut_below_road
 STATION_TRACKS = "mainLine", "loopLine", "goodsLine", "sidingLine"  # the tracks at Skoppum beside the Horten line
 
 
@@ -132,8 +136,8 @@ def describe_bridge(config, lines):
     over = config["over"]
     below, level = ways[over] if over in ways else (ways["railway"][0] + np.pi / 2, config["level"])
     across, upper = ways["railway" if over != "railway" else "road"]
-    return dict(config, below=round(below, 4), level=round(level, 2), across=round(across, 4),
-                upper=round(upper, 2))
+    across = config.get("across", round(across, 4))  # measured, where the road bends close to the bridge
+    return dict(config, below=round(below, 4), level=round(level, 2), across=across, upper=round(upper, 2))
 
 
 def lead_to_bridge(road, bridge):
@@ -160,24 +164,57 @@ def west_ground():
         points, angles = dense(line)
         lines[name] = points, angles, levels_along(heights, points, unknown)
     for bridge in config["bridges"]:
-        if bridge["over"] != "stream":
+        if bridge["over"] != "stream" and "halfWidth" not in bridge:  # the others are measured in the photo
             bridge["at"] = crossing_point(lines, bridge["at"])
         if "roadLevel" in bridge:
             lead_to_bridge(lines["road"], bridge)
     for points in tracks:
         grade(heights, points, levels_along(heights, points, []), RAIL_HALF_WIDTH)
     grade(heights, lines["road"][0], lines["road"][2], config["roadWidth"] / 2 + 1)
-    grade(heights, lines["railway"][0], lines["railway"][2], RAIL_HALF_WIDTH)
+    points, _, level = lines["railway"]
+    cast = [bridge["at"] for bridge in config["bridges"] if "halfWidth" in bridge]
+    open_line = np.min([np.hypot(*(points - at).T) for at in cast], axis=0) > CUTTING
+    grade(heights, points[open_line], level[open_line], RAIL_HALF_WIDTH)
     dig_ponds(heights, AREA, config["ponds"])
     platform = config["platform"]
     heights[AREA.polygon(platform["corners"]) > .5] = platform["level"]
     return heights, [describe_bridge(bridge, lines) for bridge in config["bridges"]], lines
 
 
+def cut_below_road(ground, bridge, road, x, y):
+    """Lead the road up to its bridge on a bank, and dig the cutting for the track.
+
+    Walls hold the bank back. Their tops slope down along the track, to where the cutting is only a slope.
+    """
+    dx, dy = x - bridge["at"][0], y - bridge["at"][1]
+    cos, sin = np.cos(bridge["below"]), np.sin(bridge["below"])
+    along, beside = dx * cos + dy * sin, -dx * sin + dy * cos
+    close = np.hypot(dx, dy) < CUTTING
+    if not close.any():
+        return ground
+    points, _, level = road
+    away, nearest = cKDTree(points).query(np.c_[x[close], y[close]])
+    along, beside, ground = along[close], beside[close], np.array(ground)
+    turn = bridge["across"] - bridge["below"]
+    middle = np.sign(beside) * bridge["clear"] / np.tan(turn)  # the road crosses the track at a slant
+    past = np.abs(along - middle) - bridge["halfWidth"] / abs(np.sin(turn)) - .4
+    top = np.maximum(bridge["upper"] - np.maximum(past, 0) * WALL_SLOPE, bridge["level"])
+    beside = np.abs(beside)
+    behind = top + np.maximum(beside - bridge["clear"] - BANK_ROOM, 0) * bridge.get("bankSlope", BANK_SLOPE)
+    bank = level[nearest] - .02 - np.maximum(away - 3.4, 0) * SLOPE
+    # by the road, today's ground was dug away together with the bridge
+    held = np.minimum(np.maximum(ground[close], bank), behind)
+    ground[close] = np.where(beside < bridge["clear"] + BANK_ROOM, np.minimum(bridge["level"], held), held)
+    return ground
+
+
 def open_bridges(ground, bridges, road, x, y):
     """Dig the ways below the bridges into the ground at these points, and let the road meet every bridge evenly."""
     points, _, level = road
     for bridge in bridges:
+        if "halfWidth" in bridge:
+            ground = cut_below_road(ground, bridge, road, x, y)
+            continue
         dx, dy = x - bridge["at"][0], y - bridge["at"][1]
         along = dx * np.cos(bridge["below"]) + dy * np.sin(bridge["below"])
         beside = np.abs(-dx * np.sin(bridge["below"]) + dy * np.cos(bridge["below"]))

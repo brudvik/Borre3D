@@ -1,9 +1,17 @@
 /**
- * @file Tests the road bridge at Skoppum: one can walk over it, not off it, and below it along the track.
+ * @file Tests the two cast road bridges: one can walk over them, not off them, and below them along the track.
  */
-export default async function ({ pilot, wait, check }) {
+
+/**
+ * Tests one bridge.
+ *
+ * @param {Object} tools - what the scenario gets
+ * @param {string} name - of the bridge in SCENE.bridges
+ */
+async function testBridge({ pilot, wait, check: report }, name) {
+  const check = (what, ...rest) => report(`${name}: ${what}`, ...rest);
   const { state, keys } = pilot;
-  const bridge = DATA.scene.bridges.find((one) => one.name == 'skoppumbrua');
+  const bridge = DATA.scene.bridges.find((one) => one.name == name);
   const feet = () => state.eyeHeight - 1.7;
   const compass = (angle) => 90 - (angle * 180) / Math.PI;
   const place = (angle, metres) => [
@@ -31,8 +39,12 @@ export default async function ({ pilot, wait, check }) {
   const over = await cross(bridge.across, 13);
   check('the visitor walks over the bridge', over.arrived, `${state.x.toFixed(1)}, ${state.y.toFixed(1)}`);
   check('the road leads evenly up to it', over.lowest > bridge.upper - 0.6, over.lowest.toFixed(2));
-  const crown = bridge.upper + bridge.camber;
-  check('the deck is arched', Math.abs(over.highest - crown) < 0.12, over.highest.toFixed(2));
+  const crown = bridge.upper + (bridge.camber ?? 0);
+  check(
+    'the deck is as high as it should be',
+    Math.abs(over.highest - crown) < 0.12,
+    over.highest.toFixed(2),
+  );
 
   const below = await cross(bridge.below, 11);
   check(
@@ -50,5 +62,9 @@ export default async function ({ pilot, wait, check }) {
   state.yaw += Math.PI / 2;
   await wait(1800);
   keys.w = 0;
-  check('the railing holds', feet() > bridge.upper - 0.1, feet().toFixed(2));
+  check('the edge holds', feet() > bridge.upper - 0.1, feet().toFixed(2));
+}
+
+export default async function (tools) {
+  for (const name of ['skoppumbrua', 'plankebrua']) await testBridge(tools, name);
 }

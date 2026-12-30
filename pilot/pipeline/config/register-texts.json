@@ -1157,16 +1157,16 @@
       "title": "Brua over jernbanen",
       "facts": [
         "Sandeveien krysset tilbake over Hortenlinjen på en smal bru før den gikk videre mot Skoppum. Murene hadde samme huggen stein som undergangen.",
-        "Dekke av planker og enkelt trerekkverk er tegnet etter et skråfoto fra 1956. Høyde og lengde er anslått etter terrenget. I dag går det sykkelvei her."
+        "Dekket hadde samme belegg som veien, med en lav, tett brystning på østsiden og hvite steiner ved endene. Sted, lengde og skråstilling er målt i flyfotoet fra 1964, og brystningen og steinene syns også i et skråfoto fra 1936. At dekket var støpt, og at brystningen var lik på vestsiden, er antatt. I dag går det sykkelvei her."
       ],
       "sources": [
         "Lokalkjent, 2026",
-        "Widerøe BK-4527 (1956)",
+        "Widerøe 7618 (1936), Nasjonalbiblioteket",
         "Flyfoto 18. mai 1964, Norge i bilder"
       ],
       "missing": ["Når brua ble bygd og revet", "Bilder fra veien"],
       "basis": "drawn",
-      "boxes": [{"box": [-1812.9, 496.9, -2.336, 15, 5.4, 39.5, 1.6]}]
+      "boxes": [{"box": [-1812.9, 497.5, -2.2166, 15, 5.4, 39.5, 1.6]}]
     },
     {
       "name": "bussen",

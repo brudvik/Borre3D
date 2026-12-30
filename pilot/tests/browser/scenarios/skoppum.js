@@ -40,7 +40,7 @@ export default async function ({ pilot, wait, check }) {
   await walk(() => false, 0.6);
   check('the wall stops the visitor', feet() < under.level + 0.6, feet().toFixed(1));
 
-  // over the railway on the planks
+  // over the Horten line
   const over = bridge('plankebrua');
   pilot.standAt(...along(over, over.across, -13), compass(over.across));
   await wait(200);

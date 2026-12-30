@@ -40,6 +40,20 @@ test('the ground lies below the top of the ballast everywhere', () => {
     }
 });
 
+test('no crack shows around the small, fine tiles at the bridges', () => {
+  const grids = GROUND_LAYERS.map(({ grid }) => grid);
+  for (const fine of grids.filter((grid) => grid.fine)) {
+    const whole = grids.find((grid) => !grid.fine && grid.picture == fine.picture);
+    const unlowered = { grid: whole, lowerBy: () => 0 };
+    for (let k = 0; k < fine.ny; k++)
+      for (const i of [0, fine.nx - 1]) {
+        const [x, y] = [fine.x0 + i * fine.d, fine.y0 - k * fine.d];
+        const crack = Math.abs(fine.H[k * fine.nx + i] / 100 - drawnHeight(unlowered, x, y));
+        assert.ok(crack < 0.02, `${fine.picture}: ${crack.toFixed(2)} m at ${x}, ${y}`);
+      }
+  }
+});
+
 test('the road meets the planks at every crossing', () => {
   for (const { at, heading } of LEVEL_CROSSINGS) {
     if (heading !== undefined) continue;

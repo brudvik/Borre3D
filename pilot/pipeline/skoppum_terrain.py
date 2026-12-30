@@ -13,8 +13,8 @@ from .files import read_config
 from .raster import Canvas
 from .terrain import wide_height
 from .terrain_lattice import dig_ponds
-from .west_terrain import (RAIL_HALF_WIDTH, SLOPE, STATION_TRACKS, WALL, dense, describe_bridge, grade, lead_to_bridge,
-                           levels_along, open_bridges, sample_raster, west_ground)
+from .west_terrain import (RAIL_HALF_WIDTH, STATION_TRACKS, WALL, cut_below_road, dense, describe_bridge, grade,
+                           lead_to_bridge, levels_along, open_bridges, sample_raster, west_ground)
 
 AREA = Canvas(west=-3140, north=1540, scale=1, width=1020, height=1500)
 WEST_EDGE = -2780  # metres: the ground of west_terrain.py begins here
@@ -22,9 +22,6 @@ TRACKS = "railway", *STATION_TRACKS
 AROUND_BRIDGE = 13  # metres from a bridge where the ground is left as it is today
 OPENING = 12  # metres around an underpass where the laser saw the road and not the track
 MAIN_ROADS = "sandeveien", "stasjonsveien"
-WALL_SLOPE = 1.  # of the top of the walls beside a road bridge, down to the track
-BANK_ROOM = .7  # from the face of those walls to the bank: a triangle of the fine tiles is as wide as this
-BANK_SLOPE = .8  # of the cutting beside the track and behind those walls
 TRACK_ROOM = 5  # metres from the middle of a track that belong to the railway
 
 
@@ -115,7 +112,6 @@ def skoppum_ground():
     for bridge in config["bridges"]:
         road = roads[bridge["road"]][0][:3]
         described = describe_bridge(bridge, {"road": road, "railway": tracks[bridge["track"]]})
-        described["across"] = bridge.get("across", described["across"])  # where the road bends close to the bridge
         settings_only = "road", "track", "roadLevel"
         bridges.append(({key: value for key, value in described.items() if key not in settings_only}, road))
     return heights, bridges, [road for named in roads.values() for road in named]
@@ -141,33 +137,6 @@ def _open_underpass(ground, bridge, road, x, y):
     return ground
 
 
-def _cut_below_road(ground, bridge, road, x, y):
-    """Lead the road up to its bridge on a bank, and dig the cutting for the track.
-
-    Walls hold the bank back. Their tops slope down along the track, to where the cutting is only a slope.
-    """
-    dx, dy = x - bridge["at"][0], y - bridge["at"][1]
-    cos, sin = np.cos(bridge["below"]), np.sin(bridge["below"])
-    along, beside = dx * cos + dy * sin, -dx * sin + dy * cos
-    close = np.hypot(dx, dy) < 34
-    if not close.any():
-        return ground
-    points, _, level = road
-    away, nearest = cKDTree(points).query(np.c_[x[close], y[close]])
-    along, beside, ground = along[close], beside[close], np.array(ground)
-    turn = bridge["across"] - bridge["below"]
-    middle = np.sign(beside) * bridge["clear"] / np.tan(turn)  # the road crosses the track at a slant
-    past = np.abs(along - middle) - bridge["halfWidth"] / abs(np.sin(turn)) - .4
-    top = np.maximum(bridge["upper"] - np.maximum(past, 0) * WALL_SLOPE, bridge["level"])
-    beside = np.abs(beside)
-    behind = top + np.maximum(beside - bridge["clear"] - BANK_ROOM, 0) * BANK_SLOPE
-    bank = level[nearest] - .02 - np.maximum(away - 3.4, 0) * SLOPE
-    # by the road, today's ground was dug away together with the bridge
-    held = np.minimum(np.maximum(ground[close], bank), behind)
-    ground[close] = np.where(beside < bridge["clear"] + BANK_ROOM, np.minimum(bridge["level"], held), held)
-    return ground
-
-
 def skoppum_height(x, y):
     """Heights at any points, with the openings of the bridges."""
     heights, bridges, _ = skoppum_ground()
@@ -177,6 +146,6 @@ def skoppum_height(x, y):
         if bridge["over"] == "road":
             ground = _open_underpass(ground, bridge, road, x, y)
         else:
-            ground = _cut_below_road(ground, bridge, road, x, y)
+            ground = cut_below_road(ground, bridge, road, x, y)
     _, west_bridges, lines = west_ground()
     return open_bridges(ground, [bridge for bridge in west_bridges if bridge["over"] == "stream"], lines["road"], x, y)

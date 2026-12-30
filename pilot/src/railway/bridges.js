@@ -1,9 +1,9 @@
 /**
- * @file The bridges between Borre and Skoppum: walls of dressed stone, thin decks and simple wooden railings.
+ * @file The bridges along the railways: walls of dressed stone, thin decks and simple wooden railings.
  *
- * The walls are drawn after the underpass at Sandeveien as it is today. The bridge where the road went over the Horten
- * line had the same walls (recalled by a local). Its planks and its railing are assumed. The road bridge over the main
- * line at Skoppum is cast, and has a file of its own.
+ * The walls are drawn after the underpass at Sandeveien as it is today. The decks of planks and the railings are
+ * assumed. The two road bridges that are measured in the aerial photo of 1964, over the main line at Skoppum and over
+ * the Horten line at Sandeveien, are cast, and have a file of their own.
  */
 import { DECK_HALF_WIDTH, WALL_THICKNESS, carriesRailway, deckHalfLength } from '../core/bridges.js';
 import { createBuilder } from '../core/builder.js';

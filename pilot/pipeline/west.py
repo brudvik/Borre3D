@@ -14,7 +14,7 @@ from .landscape_mosaic import LANDSCAPE, PIXEL
 from .landscape_trees import tree_tops
 from .paths import DATA
 from .raster import Canvas, blur, noise
-from .road_mask import tile_road_channels, write_road_mask
+from .road_mask import clear_below_bridges, tile_road_channels, write_road_mask
 from .roads import ASPHALT, GRAVEL, Road
 from .terrain import surface_height
 from .terrain_lattice import Lattice, plant_groves
@@ -43,10 +43,11 @@ def _roads(config):
                 Road("side", line, width, GRAVEL) for line, width in config["sideRoads"] + config["yards"]]
 
 
-def _write_pictures(config, tile, colours, woods, rng):
+def _write_pictures(config, tile, bridges, colours, woods, rng):
     """The road mask and the ground texture of one tile."""
     west, south, east, north = tile["area"]
     channels = tile_road_channels(_roads(config), *tile["area"])
+    clear_below_bridges(channels, bridges, tile["area"])
     write_road_mask(DATA / f"road-mask-{tile['name']}.jpg", (channels * 255).astype(np.uint8))
 
     size = east - west, north - south
@@ -151,7 +152,7 @@ def add_west(scene, mosaic, colours, woods, water):
         join_seams(grid, [scene["farTerrain"] if tile["area"][0] > -1140 else scene["wideTerrain"]],
                    keep=[other["area"] for other in config["tiles"] if other is not tile] + [[-480, -480, 350, 220]])
         tiles.append(dict(grid, picture=tile["name"]))
-        _write_pictures(config, tile, colours, woods, rng)
+        _write_pictures(config, tile, bridges, colours, woods, rng)
     for bridge in bridges:
         x, y = np.round(bridge["at"])
         parent = next(tile for tile in config["tiles"] if _inside([tile], x, y, FINE_HALF))

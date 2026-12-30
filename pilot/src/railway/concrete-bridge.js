@@ -1,14 +1,19 @@
 /**
- * @file The road bridge over the main line at Skoppum: a cast, slightly arched deck between walls of stone.
+ * @file The two road bridges over the railway: cast decks between walls of stone.
  *
- * Its length, width and slant are measured in the aerial photo of 18 May 1964. Widerøe's photo BK-4527 from 1956 shows
- * the light deck, the broad kerbs, the railings and the posts at the ends. The beams and the walls below are assumed.
+ * Length, width and slant are measured in the aerial photo of 18 May 1964. At Skoppum, Widerøe's photo BK-4527 from
+ * 1956 shows a light, slightly arched deck with broad kerbs, railings and posts at the ends. Where Sandeveien goes over
+ * the Horten line, the aerial photo shows the same surface as on the road, a low, closed parapet over the track, and
+ * single low stones beside the road. They are light in Widerøe's photo 7618 from 1936. The beams and the concrete below
+ * both bridges are assumed.
  */
 import { DECK_BEARING, DECK_JOINT, deckRise } from '../core/bridges.js';
 import { createBuilder } from '../core/builder.js';
-import { paint } from '../core/materials.js';
+import { canvasTexture, paint, standardMaterial } from '../core/materials.js';
+import { createRandom } from '../core/random.js';
 import { groundHeight } from '../core/terrain.js';
 import { STONE } from '../shading/masonry.js';
+import { buildBankWalls } from './bank-walls.js';
 
 /** Width and height of the kerbs in metres. */
 const DECK_KERB = [0.5, 0.35];
@@ -25,9 +30,6 @@ const PIECES = 14;
 /** Metres between the bars of the railings. Every other bar is a post. */
 const BAR_SPACING = 0.4;
 
-/** Metres of wall in each piece of the sloping tops. */
-const WALL_PIECE = 0.5;
-
 /** The light, worn concrete of the deck. */
 const DECK_CONCRETE = paint('#aeaa9e', { kind: STONE.concrete });
 
@@ -37,20 +39,39 @@ const EDGE_CONCRETE = paint('#a8a499', { kind: STONE.concrete });
 /** The road where it lies on the wall behind the deck. */
 const ROAD_JOINT = paint('#68635a', { kind: STONE.concrete });
 
-/** From the face of a wall to where the bank behind it has its full height. */
-const BEHIND_WALL = 1.4;
+/** Thickness of a parapet, and how far its top stands out, in metres. */
+const PARAPET = [0.24, 0.03];
 
-/** The earth between the coping and the bank. */
-const BANK_EARTH = paint('#5f5b40', { side: 2 });
+/** Width and height of the stones beside the road in metres. */
+const GUARD_STONE = [0.36, 0.7];
 
-/** The coping of the walls, seen from both sides. */
-const COPING = paint('#7f7b71', { kind: STONE.concrete, side: 2 });
+/** The stones beside the road, once painted white. */
+const WORN_WHITE = paint('#c9c6bb', { kind: STONE.concrete });
 
 /** The painted iron of the railings. */
 const RAILING_IRON = paint('#5d625f');
 
 /** The handrail, worn bright. */
 const HANDRAIL_IRON = paint('#a3a7a2');
+
+/**
+ * The worn, grainy asphalt of the road, for the deck. One copy of the picture covers two metres.
+ */
+function deckAsphalt() {
+  const draw = createRandom(1964);
+  const map = canvasTexture(512, 512, (c, w, h) => {
+    c.fillStyle = '#6d6860';
+    c.fillRect(0, 0, w, h);
+    for (let i = 0; i < 15000; i++) {
+      c.fillStyle = draw() < 0.5 ? 'rgba(52,48,43,.24)' : 'rgba(214,206,192,.2)';
+      const size = 2 + draw() * 4;
+      c.fillRect(draw() * w, draw() * h, size, size);
+    }
+  });
+  map.wrapS = map.wrapT = THREE.RepeatWrapping;
+  map.repeat.set(0.5, 0.5);
+  return standardMaterial({ map, roughness: 1 });
+}
 
 /**
  * Places on the deck, from the share of the way across the track. The ends are parallel to the track.
@@ -60,7 +81,7 @@ const HANDRAIL_IRON = paint('#a3a7a2');
  */
 function deckPlaces(bridge) {
   const turn = bridge.across - bridge.below;
-  const reach = bridge.clear + DECK_BEARING;
+  const reach = (bridge.clear + DECK_BEARING) * Math.sign(Math.sin(turn));
   return (share, Z, height) => [
     (share * reach + Z * Math.cos(turn)) / Math.sin(turn),
     height + deckRise(bridge, share),
@@ -117,105 +138,98 @@ function addIronRailing(build, place, Z, long) {
 }
 
 /**
- * The walls that carry the deck and hold back the bank on both sides of it. Their tops slope down with the bank.
+ * The iron railings of a bridge, with a post of concrete at each end.
+ *
+ * @param {Object} build - builder from createBuilder
+ * @param {Function} place - from deckPlaces
+ * @param {Object} bridge - from SCENE.bridges
+ * @param {number} side - 1 or -1
+ */
+function addRailingWithPosts(build, place, { across, below, clear, halfWidth }, side) {
+  const long = (2 * (clear + DECK_BEARING)) / Math.abs(Math.sin(across - below));
+  addIronRailing(build, place, side * (halfWidth - 0.15), long);
+  for (const end of [-1, 1]) {
+    const Z = side * (halfWidth - 0.25);
+    const [X] = place(end, Z, 0);
+    const out = X + 0.27 * Math.sign(X - place(0, Z, 0)[0]);
+    build.box(0.5, HANDRAIL + 1.1, 0.5, EDGE_CONCRETE, out, -1.1, Z);
+    build.box(0.6, 0.1, 0.6, DECK_CONCRETE, out, HANDRAIL, Z);
+  }
+}
+
+/**
+ * A low, closed parapet with a light top, from wall to wall.
+ *
+ * @param {Object} build - builder from createBuilder
+ * @param {Function} place - from deckPlaces
+ * @param {Object} bridge - from SCENE.bridges
+ * @param {number} side - 1 or -1
+ */
+function addParapet(build, place, { halfWidth, parapet }, side) {
+  const [thick, out] = PARAPET;
+  const Z = side * (halfWidth - thick / 2 - out);
+  const [from, to] = [place(-1, Z, 0)[0], place(1, Z, 0)[0]];
+  const [middle, long] = [(from + to) / 2, Math.abs(to - from)];
+  build.box(long, parapet, thick, EDGE_CONCRETE, middle, 0, Z);
+  build.box(long + 2 * out, 0.09, thick + 2 * out, WORN_WHITE, middle, parapet, Z);
+}
+
+/**
+ * Low stones beside the road, where the bank falls off.
  *
  * @param {Object} bridge - from SCENE.bridges
- * @param {THREE.Material} stone - dressed stone
  */
-function buildBankWalls(bridge, stone) {
-  const { at, below, across, level, upper, clear, reach, halfWidth } = bridge;
-  const build = createBuilder(...at, level, below);
-  const [cos, sin] = [Math.cos(below), Math.sin(below)];
-  const turn = across - below;
-  for (const side of [-1, 1]) {
-    // Z is to the right of the track, and the slant moves the deck along it
-    const middle = (-side * clear) / Math.tan(turn);
-    const half = halfWidth / Math.abs(Math.sin(turn));
-    const ground = (along) => {
-      const beside = (clear + BEHIND_WALL + 0.1) * side;
-      return groundHeight(at[0] + cos * along + sin * beside, at[1] + sin * along - cos * beside);
-    };
-    const top = (along) => {
-      const past = Math.abs(along - middle) - half;
-      if (past < 0) return upper - SLAB_AND_BEAM[1] - level;
-      const slope = upper - level - 0.02 - Math.max(0, past - 0.4);
-      return Math.max(-0.5, Math.min(slope, ground(along) + 0.12 - level));
-    };
-    const [front, back, lip, inside] = [
-      clear * side,
-      (clear + BEHIND_WALL) * side,
-      (clear - 0.05) * side,
-      (clear + 0.5) * side,
-    ];
-    const cuts = [middle - half, middle - half - 0.001, middle + half, middle + half + 0.001];
-    for (let along = -reach - 2; along <= reach + 2; along += WALL_PIECE) cuts.push(along);
-    cuts.sort((a, b) => a - b);
-    for (let i = 1; i < cuts.length; i++) {
-      const [a, b] = [cuts[i - 1], cuts[i]];
-      const [A, B] = [top(a), top(b)];
-      if (Math.max(A, B) < -0.4) continue;
-      build.face(stone, [a, -0.6, front], [b, -0.6, front], [b, B, front], [a, A, front]);
-      build.face(stone, [a, -0.6, back], [b, -0.6, back], [b, B, back], [a, A, back]);
-      const isUnderDeck = a >= middle - half && b <= middle + half;
-      if (isUnderDeck) {
-        build.face(stone, [a, A, front], [b, B, front], [b, B, back], [a, A, back]);
-        continue;
-      }
-      // a coping of concrete
-      const [low, high] = [-0.02, 0.09];
-      build.face(
-        COPING,
-        [a, A + high, lip],
-        [b, B + high, lip],
-        [b, B + high, inside],
-        [a, A + high, inside],
-      );
-      build.face(BANK_EARTH, [a, A, inside], [b, B, inside], [b, B - 0.1, back], [a, A - 0.1, back]);
-      build.face(COPING, [a, A + low, lip], [b, B + low, lip], [b, B + high, lip], [a, A + high, lip]);
-      build.face(COPING, [a, A + low, lip], [b, B + low, lip], [b, B + low, front], [a, A + low, front]);
-    }
+function buildGuardStones({ across, guardStones = [] }) {
+  const [wide, high] = GUARD_STONE;
+  for (const [x, y] of guardStones) {
+    const build = createBuilder(x, y, groundHeight(x, y), across);
+    build.box(wide, high + 0.4, wide, WORN_WHITE, 0, -0.4, 0);
+    build.box(wide - 0.1, 0.06, wide - 0.1, WORN_WHITE, 0, high, 0);
+    build.finish();
   }
-  build.finish();
 }
 
 /**
  * Builds the bridge.
  *
- * @param {Object} bridge - from SCENE.bridges, with `halfWidth` and `camber`
+ * @param {Object} bridge - from SCENE.bridges, with `halfWidth`, and with `camber` or `parapet`
  * @param {THREE.Material} stone - dressed stone
  */
 export function buildConcreteBridge(bridge, stone) {
-  buildBankWalls(bridge, stone);
-  const { at, across, below, upper, halfWidth, clear } = bridge;
+  buildBankWalls(bridge, stone, SLAB_AND_BEAM[1]);
+  buildGuardStones(bridge);
+  const { at, across, upper, halfWidth, clear, parapet } = bridge;
   const build = createBuilder(...at, upper, across);
   const place = deckPlaces(bridge);
   const [slab, beam] = SLAB_AND_BEAM;
-  const inner = halfWidth - DECK_KERB[0];
-  addArched(build, place, DECK_CONCRETE, [-inner, inner], [-slab, 0]);
+  const asphalt = parapet && deckAsphalt();
+  const [kerb, kerbHeight] = parapet ? [PARAPET[0], 0] : DECK_KERB;
+  const inner = halfWidth - kerb;
+  // in two halves, because a flat face across the middle has no width in the picture
+  addArched(build, place, asphalt || DECK_CONCRETE, [-inner, 0], [-slab, 0]);
+  addArched(build, place, asphalt || DECK_CONCRETE, [0, inner], [-slab, 0]);
   for (const end of [-1, 1]) {
     // the arch is level at the ends, and so is the road that meets it
     const behind = 1 + DECK_JOINT / (clear + DECK_BEARING);
-    const corners = [
-      [end, -halfWidth],
-      [end * behind, -halfWidth],
-      [end * behind, halfWidth],
-      [end, halfWidth],
-    ].map(([share, Z]) => [place(share, Z, 0)[0], -0.005, Z]);
-    build.face(ROAD_JOINT, ...(end * Math.sin(across - below) > 0 ? corners.reverse() : corners));
+    for (const [left, right] of [
+      [-halfWidth, 0],
+      [0, halfWidth],
+    ]) {
+      const corners = [
+        [end, left],
+        [end * behind, left],
+        [end * behind, right],
+        [end, right],
+      ].map(([share, Z]) => [place(share, Z, 0)[0], 0.006, Z]);
+      build.face(asphalt || ROAD_JOINT, ...(end > 0 ? corners.reverse() : corners));
+    }
   }
   for (const side of [-1, 1]) {
     const edge = [side * inner, side * halfWidth].sort((a, b) => a - b);
-    addArched(build, place, EDGE_CONCRETE, edge, [-beam, DECK_KERB[1]]);
+    addArched(build, place, EDGE_CONCRETE, edge, [-beam, kerbHeight]);
     addArched(build, place, EDGE_CONCRETE, [side * 0.9 - 0.18, side * 0.9 + 0.18], [-beam, -slab]);
-    const long = (2 * (clear + DECK_BEARING)) / Math.abs(Math.sin(across - below));
-    addIronRailing(build, place, side * (halfWidth - 0.15), long);
-    for (const end of [-1, 1]) {
-      const Z = side * (halfWidth - 0.25);
-      const [X] = place(end, Z, 0);
-      const out = X + 0.27 * Math.sign(X - place(0, Z, 0)[0]);
-      build.box(0.5, HANDRAIL + 1.1, 0.5, EDGE_CONCRETE, out, -1.1, Z);
-      build.box(0.6, 0.1, 0.6, DECK_CONCRETE, out, HANDRAIL, Z);
-    }
+    const addEdge = parapet ? addParapet : addRailingWithPosts;
+    addEdge(build, place, bridge, side);
   }
   build.finish();
 }

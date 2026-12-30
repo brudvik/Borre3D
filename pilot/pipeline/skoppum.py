@@ -14,7 +14,7 @@ from .landscape_colour import paint_open_land
 from .landscape_mosaic import LANDSCAPE, PIXEL, build_mosaic
 from .paths import AERIAL_SCREENSHOTS, DATA
 from .raster import Canvas, blur
-from .road_mask import tile_road_channels, write_road_mask
+from .road_mask import clear_below_bridges, tile_road_channels, write_road_mask
 from .roads import ASPHALT, GRAVEL, Road
 from .skoppum_terrain import own_roads, skoppum_ground, skoppum_height
 from .terrain import surface_height
@@ -80,24 +80,11 @@ def _house_boxes():
             for building in read_json(file)["buildings"]]
 
 
-def _clear_below_bridges(channels, bridges, area):
-    """Gravel instead of the road where the track passes below it."""
-    west, _, _, north = area
-    rows, columns = np.indices(channels.shape[:2])
-    scale = channels.shape[1] / (area[2] - west)
-    x, y = west + (columns + .5) / scale, north - (rows + .5) / scale
-    for bridge in bridges:
-        dx, dy = x - bridge["at"][0], y - bridge["at"][1]
-        cos, sin = np.cos(bridge["below"]), np.sin(bridge["below"])
-        inside = (np.abs(dx * cos + dy * sin) < 7) & (np.abs(dy * cos - dx * sin) < bridge["clear"] + .3)
-        channels[inside] = 0, 0, 1
-
-
 def _write_pictures(config, roads, tile, colours, bridges):
     """The road mask and the ground texture of one tile."""
     west, south, east, north = tile["area"]
     channels = add_yards(tile_road_channels(roads, *tile["area"]), config, tile["area"])
-    _clear_below_bridges(channels, [bridge for bridge in bridges if bridge["over"] == "railway"], tile["area"])
+    clear_below_bridges(channels, bridges, tile["area"])
     write_road_mask(DATA / f"road-mask-{tile['name']}.jpg", (channels * 255).astype(np.uint8))
     lab = colours[FIELD.north - north:FIELD.north - south, west - FIELD.west:east - FIELD.west].copy()
     bare = cv2.resize(channels[..., 1:].max(-1), lab.shape[1::-1], interpolation=cv2.INTER_AREA) > .46
