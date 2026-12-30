@@ -1,0 +1,99 @@
+{
+  "id": "HORTEN-326",
+  "title": "Høyt hvitt hus med flatt valmtak",
+  "facts": [
+    "Høyt, hvitt murhus i to etasjer og kjeller, med svært lavt, grått valmtak og blåmalt kant under taket. Bak sto en tett klynge bjørk og gran",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/c1a3594e3f67183e5e6a108d7d04bf84)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Husnummeret",
+    "Sidene som ikke synes på bildene, er antatt"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [437.4, 1856, 1.22, 11, 10.6, 7, 8.2],
+      "shape": "hip",
+      "wall": "#e6e6e0",
+      "roof": "#96979a",
+      "street": "l-1",
+      "parts": {
+        "plinth": 0.9,
+        "chimneys": [[0, 0.4, "white"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -3,
+            "to": 1,
+            "out": 1.4,
+            "high": 4.4,
+            "low": 4.4,
+            "roof": "deck",
+            "features": [["T", 0.5, 1.3, 1.4, 2]]
+          }
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [1.0, 1.6, 1.4, [1.9, 9.1]],
+              [4.35, 1.4, 1.05, [1.9, 5.5, 9.1]]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.6,
+              "wood": "#6b4a38",
+              "openings": [["D", 4.9, 5.9]]
+            }
+          },
+          "l1": {
+            "floors": [
+              [1.0, 1.6, 1.4, [1.9, 5.5, 9.1]],
+              [4.35, 1.4, 1.05, [1.9, 5.5, 9.1]]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [1.0, 1.6, 1.4, [2.4, 5.3, 8.2]],
+              [4.35, 1.4, 1.05, [2.4, 5.3, 8.2]]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [1.0, 1.6, 1.4, [2.4, 5.3, 8.2]],
+              [4.35, 1.4, 1.05, [2.4, 5.3, 8.2]]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["birch", 449.6, 1864, 13],
+      ["birch", 455.4, 1859.6, 12],
+      ["spruce", 452.6, 1854, 12],
+      ["spruce", 458.6, 1864.6, 13],
+      ["birch", 446.6, 1849, 11],
+      ["birch", 461.6, 1855.4, 12]
+    ],
+    "fences": [
+      [
+        [
+          [424, 1878.6],
+          [417.4, 1859.6]
+        ],
+        "masonry",
+        0.5
+      ]
+    ]
+  }
+}
