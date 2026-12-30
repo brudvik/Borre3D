@@ -1,0 +1,23 @@
+{
+  "id": "SKOPPUM-058",
+  "title": "Bredt hus ved åkerveien",
+  "facts": ["Bredt, lyst hus med terrasse mot sør og steinmur ved oppkjørselen"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "address": "Tunveien 39",
+  "property": "47/30",
+  "buildings": [
+    {
+      "box": [-2982.8, 387.2, -0.052, 15, 8.8, 3.7, 6.8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#aca9a1",
+      "parts": { "plinth": 0.7, "chimneys": [[-1.8, -0.4, "brick"]] }
+    }
+  ],
+  "replaces": [[-2982.2, 385.8]]
+}

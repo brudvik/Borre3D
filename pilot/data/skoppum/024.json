@@ -1,0 +1,30 @@
+{
+  "id": "SKOPPUM-024",
+  "title": "Hytta ved planovergangen",
+  "facts": [
+    "Liten, mørk hytte tett ved sporet, nord for planovergangen",
+    "Den er regnet som en bu for banen. Overgangen hadde grinder av tre i 1951"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Skråfoto fra Widerøe, 20. juni 1951 (32471, Nasjonalbiblioteket, falt i det fri)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Hva hytta ble brukt til, og fargen"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-2701.8, 754.6, -0.209, 6.6, 6, 2.4, 3.9],
+      "shape": "gable",
+      "wall": "#56392f",
+      "roof": "#8f8c86",
+      "isOutbuilding": true,
+      "walls": {
+        "l1": [["D", 0.3, 0.1], ["k", 0.7, 1.2]],
+        "g-1": [["k", 0.5, 1.3]],
+        "g1": [["k", 0.5, 1.3]],
+        "l-1": []
+      }
+    }
+  ]
+}

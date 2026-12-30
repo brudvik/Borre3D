@@ -1,0 +1,123 @@
+{
+  "id": "SKOPPUM-091",
+  "title": "Sande mølle",
+  "facts": [
+    "Kornmølla ved Sandedammen, i drift til 1971. Bygdeboka forteller om både mølle og sagbruk her",
+    "I 1956 var den et mørkt trehus i tre etasjer med tårn, stor pipe og et tak på søyler over lasterampen",
+    "Vannet kom fra demningen rett bak huset. I 1964 var takene nye og lyse"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Skråfoto fra Widerøe, 3. september 1956 (103139, Nasjonalbiblioteket, falt i det fri)",
+    "Bygdeboka «Skoppum fram til 1970» (lest, ikke gjengitt)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Hva som sto inne i mølla", "Veggene mot vest og nord"],
+  "basis": "photo",
+  "colours": "Mørkt rødt med hvite vinduer",
+  "buildings": [
+    {
+      "box": [-2207.8, 618, -0.052, 14.4, 12.4, 7.6, 11.8],
+      "shape": "gable",
+      "wall": "#5e2f2b",
+      "roof": "#aca9a1",
+      "isOld": true,
+      "parts": {
+        "boarded": true,
+        "plinth": 1,
+        "chimneys": [],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -5.4,
+            "to": 5.8,
+            "out": 5,
+            "high": 5.2,
+            "low": 4.2,
+            "roof": "lean",
+            "open": "posts",
+            "roofColour": "#aca9a1",
+            "features": []
+          }
+        ]
+      },
+      "walls": {
+        "g1": [
+          ["T", 0.36, 1.3, 1.1, 1.6],
+          ["T", 0.66, 1.3, 1.1, 1.6],
+          ["T", 0.36, 4.4, 1.1, 1.6],
+          ["T", 0.66, 4.4, 1.1, 1.6],
+          ["T", 0.36, 7.8, 1.1, 1.6],
+          ["T", 0.66, 7.8, 1.1, 1.6]
+        ],
+        "l1": [
+          ["L", 0.3, 0.9, 2.2, 2.4],
+          ["D", 0.6, 0.9],
+          ["T", 0.82, 1.3, 1, 1.5],
+          ["T", 0.2, 5.6, 1, 1.4],
+          ["T", 0.5, 5.6, 1, 1.4],
+          ["T", 0.8, 5.6, 1, 1.4]
+        ],
+        "l-1": [
+          ["T", 0.2, 1.3, 1, 1.5],
+          ["T", 0.5, 1.3, 1, 1.5],
+          ["T", 0.8, 1.3, 1, 1.5],
+          ["T", 0.2, 4.6, 1, 1.5],
+          ["T", 0.5, 4.6, 1, 1.5],
+          ["T", 0.8, 4.6, 1, 1.5]
+        ],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-2218.4, 617.4, 1.518, 7, 5.8, 13.6, 15],
+      "shape": "lean",
+      "wall": "#8c867b",
+      "roof": "#5f5a54",
+      "isOld": true,
+      "parts": { "boarded": true, "plinth": 1, "chimneys": [[2, -1.4, "white"]] },
+      "walls": {
+        "l1": [["F", 0.5, 12, 0.8, 0.8]],
+        "g-1": [["F", 0.5, 11.6, 0.8, 1], ["T", 0.5, 5, 1, 1.4]],
+        "l-1": [["T", 0.3, 5, 1, 1.4], ["T", 0.7, 5, 1, 1.4], ["D", 0.5, 0.9]],
+        "g1": [["T", 0.5, 5, 1, 1.4]]
+      }
+    },
+    {
+      "box": [-2216.4, 570.2, 1.292, 17.2, 13, 4.8, 8.6],
+      "shape": "gable",
+      "wall": "#6e2f2c",
+      "roof": "#80503f",
+      "isOutbuilding": true,
+      "parts": { "plinth": 0.6, "chimneys": [] },
+      "walls": {
+        "l1": [["L", 0.3, 0.1, 3, 3], ["L", 0.7, 0.1, 3, 3], ["X", 0.5, 3.6, 0.8, 1.1, "#e9e6db"]],
+        "g1": [["X", 0.5, 6, 0.8, 1.1, "#e9e6db"], ["L", 0.5, 0.1, 2.6, 2.6]],
+        "g-1": [
+          ["X", 0.5, 6, 0.8, 1.1, "#e9e6db"],
+          ["X", 0.3, 3.6, 0.8, 1.1, "#e9e6db"],
+          ["X", 0.7, 3.6, 0.8, 1.1, "#e9e6db"]
+        ],
+        "l-1": [
+          ["X", 0.2, 3.6, 0.8, 1.1, "#e9e6db"],
+          ["X", 0.5, 3.6, 0.8, 1.1, "#e9e6db"],
+          ["X", 0.8, 3.6, 0.8, 1.1, "#e9e6db"]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [[[[-2244.4, 638], [-2232.8, 633], [-2230.8, 620.5]], "masonry", 0.7]],
+    "trees": [
+      ["broadleaf", -2240.4, 617, 9],
+      ["broadleaf", -2244.4, 609, 9],
+      ["broadleaf", -2242.4, 601, 9],
+      ["broadleaf", -2199.4, 632, 9],
+      ["broadleaf", -2211.4, 633, 9],
+      ["broadleaf", -2205.4, 590, 9],
+      ["broadleaf", -2195.4, 597, 7],
+      ["broadleaf", -2218.4, 588, 7]
+    ]
+  },
+  "replaces": [[-2210, 616], [-2216, 573], [-2210, 616], [-2216, 573]]
+}

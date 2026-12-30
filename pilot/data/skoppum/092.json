@@ -1,0 +1,25 @@
+{
+  "id": "SKOPPUM-092",
+  "title": "Hus ved Tokerødveien øst",
+  "facts": ["Hus i to deler på skrå mot veien, med en lys og en mørk takflate"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "address": "Tokerødveien 2",
+  "property": "45/35",
+  "buildings": [
+    {
+      "box": [-2454.8, 406, 0.611, 10.4, 8, 3.6, 6.4],
+      "shape": "gable",
+      "wall": "#d8d2c0",
+      "roof": "#8f8c86",
+      "isOld": true,
+      "parts": { "plinth": 0.5, "chimneys": [[0, 0, "brick"]] }
+    }
+  ],
+  "garden": { "trees": [["spruce", -2469.4, 408, 11], ["spruce", -2466.4, 398, 11], ["spruce", -2471.4, 418, 11]] },
+  "replaces": [[-2457, 409.5], [-2457, 409.5]]
+}

@@ -17,10 +17,14 @@ import { buildBellFrame } from './belfries.js';
 import { buildGardenDetails } from './garden-details.js';
 import { sharedTile } from './house-types.js';
 import { buildHotbeds, buildTownGlasshouse } from './market-gardens.js';
+import { stringPoleLine } from './pole-lines.js';
 import { TOWN } from './town-records.js';
 
 /** White boards of a fence, standing close together. */
 const FENCE_BOARDS = paint('#e6e4da', { kind: 1 });
+
+/** Wire between the posts around the fields. */
+const FENCE_WIRE = paint('#77746c');
 
 /** Whitewashed walls along the streets. */
 const STREET_WALL = paint('#dcdad0', { kind: 5 });
@@ -43,8 +47,8 @@ for (const { garden } of TOWN) {
   SCENE.bushes.push(...(garden?.bushes ?? []));
 }
 
-// berry bushes and other bushes in rows around Kirkebakken
-for (const [i, [line, step, high]] of DATA.plots.bushRows.entries()) {
+// berry bushes and other bushes in rows around Kirkebakken, and those along the brook at Skoppum
+for (const [i, [line, step, high]] of [...DATA.plots.bushRows, ...DATA['skoppum-land'].bushRows].entries()) {
   const random = createRandom(6400 + i);
   walkAlong(
     line,
@@ -57,8 +61,8 @@ for (const [i, [line, step, high]] of DATA.plots.bushRows.entries()) {
  * One length of a fence.
  *
  * @param {Object} build - builder that stands on the ground in the middle of the length
- * @param {string} kind - `boards`, `pickets`, `rail`, `grey`, `dark`, `masonry`, `footing` or `capped`, pickets on
- *   a wall
+ * @param {string} kind - `boards`, `pickets`, `rail`, `grey`, `dark`, `masonry`, `footing`, `wire`, `guards`,
+ *   stones beside a road, or `capped`, pickets on a wall
  * @param {number} long - metres
  * @param {number} high - metres
  * @param {string} [colour] - of the paint, when it is not white
@@ -72,6 +76,12 @@ function addFenceLength(build, kind, long, high, colour) {
     build.box(long + 0.04, 1.6, 0.3, RETAINING_WALL, 0, -1.55, 0);
     build.box(long + 0.04, 0.06, 0.36, RETAINING_WALL, 0, 0.04, 0);
   }
+  if (kind == 'wire') {
+    build.box(0.1, high + 0.45, 0.1, GREY_BOARDS, -long / 2, -0.4, 0);
+    for (const at of [0.35, 0.65, 0.95]) build.box(long, 0.016, 0.016, FENCE_WIRE, 0, high * at, 0.055);
+    return null;
+  }
+  if (kind == 'guards') return build.box(0.3, high + 0.4, 0.26, foundationStone, 0, -0.4, 0);
   if (kind == 'footing') return build.box(long + 0.04, high + 0.5, 0.45, FOOTING, 0, -0.5, 0);
   const wood = colour ? paint(colour, { kind: 1 }) : kind == 'grey' ? GREY_BOARDS : whitePaint;
   build.box(0.11, high + 0.45, 0.11, wood, -long / 2, -0.4, 0);
@@ -130,14 +140,15 @@ function raiseFlagpole([x, y, high]) {
 }
 
 /**
- * Puts up a football goal: white woodwork 7.32 by 2.44 metres, with stays behind that held the net.
+ * Puts up a football goal: white woodwork, 7.32 by 2.44 metres, with stays behind that held the net.
  *
- * @param {number[]} goal - metres east and north, and the angle of the goal line; the pitch is on the right of it
+ * @param {number[]} goal - metres east and north, the angle of the goal line, and the width of a smaller goal;
+ *   the pitch is on the right of it
  */
-function raiseGoal([x, y, angle]) {
+function raiseGoal([x, y, angle, wide = 7.44]) {
   const build = createBuilder(x, y, groundHeight(x, y), angle, sharedTile(x, y));
-  build.box(7.56, 0.12, 0.12, whitePaint, 0, 2.44, 0);
-  for (const side of [-3.72, 3.72]) {
+  build.box(wide + 0.12, 0.12, 0.12, whitePaint, 0, 2.44, 0);
+  for (const side of [-wide / 2, wide / 2]) {
     build.box(0.12, 2.94, 0.12, whitePaint, side, -0.5, 0);
     build.box(0.07, 0.07, 1.5, whitePaint, side, 2.44, -0.75);
     build.box(0.07, 2.94, 0.07, whitePaint, side, -0.5, -1.5);
@@ -164,7 +175,8 @@ function setUpPump([x, y, angle]) {
  */
 export function buildTownGardens() {
   const hedges = [...DATA.plots.hedges];
-  DATA.plots.fences.forEach(buildTownFence);
+  [...DATA.plots.fences, ...DATA['skoppum-land'].fences].forEach(buildTownFence);
+  DATA['skoppum-land'].poleLines.forEach(stringPoleLine);
   for (const { garden = {} } of TOWN) {
     garden.fences?.forEach(buildTownFence);
     garden.flagpoles?.forEach(raiseFlagpole);

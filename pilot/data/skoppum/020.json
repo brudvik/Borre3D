@@ -1,0 +1,56 @@
+{
+  "id": "SKOPPUM-020",
+  "title": "Hvitt hus ved Ryglandveien",
+  "facts": [
+    "Hvitt hus i én etasje med tegltak, nord for undergangen på Hortenslinja",
+    "En gangvei gikk opp til huset gjennom hagen"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Skråfoto fra Widerøe, 20. juni 1951 (32471, Nasjonalbiblioteket, falt i det fri)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene mot nord"],
+  "basis": "photo",
+  "colours": "Hvitt med tegltak",
+  "address": "Ryglandveien 19",
+  "property": "45/25",
+  "buildings": [
+    {
+      "box": [-2610.0, 932.2, 0.192, 10.4, 8.4, 3, 5.7],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#77503f",
+      "isOld": true,
+      "parts": { "plinth": 0.6, "chimneys": [[0, 0, "brick"]] },
+      "walls": {
+        "l1": [["T", 0.25, 1, 1.2, 1.5], ["D", 0.5, 0.4], ["T", 0.75, 1, 1.2, 1.5]],
+        "g1": [["T", 0.5, 3.7, 0.8, 1], ["T", 0.3, 1], ["T", 0.7, 1]],
+        "g-1": [["T", 0.3, 1], ["T", 0.7, 1], ["T", 0.5, 3.7, 0.8, 1]],
+        "l-1": [["T", 0.2, 1], ["T", 0.8, 1]]
+      }
+    },
+    {
+      "box": [-2605.2, 947.2, 0.262, 7, 7, 2.5, 4.4],
+      "shape": "gable",
+      "wall": "#dcd6c4",
+      "roof": "#aca9a1",
+      "isOutbuilding": true,
+      "walls": {
+        "g1": [["L", 0.5, 0.1, 2.4, 2.1]],
+        "l1": [["D", 0.3, 0.1], ["k", 0.7, 1.2]],
+        "g-1": [],
+        "l-1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", -2602.4, 919, 4],
+      ["fruit", -2611.4, 914, 4],
+      ["fruit", -2618.4, 922, 4],
+      ["fruit", -2597.4, 937, 4]
+    ]
+  },
+  "replaces": [[-2605.6, 953], [-2609, 933.6]]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "SKOPPUM-006",
+  "title": "Borre Elektrisitetsverk",
+  "facts": [
+    "Strømverket for Borre holdt til i det gamle garveriet fra omkring 1918 til slutten av 1970-årene",
+    "Bygdeboka forteller om verket ved siden av Vermelid. Stolper, kabeltromler og en vogn lå på tomta i 1951",
+    "Den hvite delen med flatt tak mot veien var under bygging i 1951"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Skråfoto fra Widerøe, 20. juni 1951 (32471, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 17. september 1956 (104657, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 17. september 1956 (104656, Nasjonalbiblioteket, falt i det fri)",
+    "Bygdeboka «Skoppum fram til 1970» (lest, ikke gjengitt)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Hvordan rommene var brukt", "Vinduene mot nord og vest"],
+  "basis": "photo",
+  "colours": "Rødt hus med tegltak, og hvit påbygning",
+  "address": "Stasjonsveien 5A",
+  "property": "46/8",
+  "from": "1918",
+  "buildings": [
+    {
+      "box": [-2697.6, 668.4, 0.0, 12.8, 10.6, 5.4, 8.6],
+      "shape": "gable",
+      "wall": "#6f3230",
+      "roof": "#8a5a4a",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[1.2, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "back": true,
+            "from": -3.6,
+            "to": 0,
+            "out": 3,
+            "high": 2.8,
+            "low": 2.2,
+            "roof": "lean",
+            "roofColour": "#aca9a1",
+            "features": [["k", 0.5, 1.2]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.15, 1],
+          ["T", 0.4, 1],
+          ["D", 0.62, 0.3],
+          ["T", 0.85, 1],
+          ["T", 0.15, 3.6, 1, 1.3],
+          ["T", 0.4, 3.6, 1, 1.3],
+          ["T", 0.62, 3.6, 1, 1.3],
+          ["T", 0.85, 3.6, 1, 1.3]
+        ],
+        "g1": [["T", 0.22, 3.9, 1, 1.3], ["T", 0.42, 3.9, 1, 1.3], ["T", 0.78, 3.9, 1, 1.3]],
+        "g-1": [["T", 0.7, 3.9, 1, 1.3]],
+        "l-1": [["T", 0.2, 1], ["T", 0.5, 1], ["T", 0.8, 1], ["T", 0.3, 3.6, 1, 1.3], ["T", 0.7, 3.6, 1, 1.3]]
+      }
+    },
+    {
+      "box": [-2688.2, 668.3, 0.0, 6, 10.8, 3.6, 3.6],
+      "shape": "flat",
+      "wall": "white",
+      "roof": "#aca9a1",
+      "parts": { "flat": {"edge": "#d9d6cc", "high": 0.5, "over": 0.15}, "plinth": 0.2, "chimneys": [] },
+      "walls": {
+        "g1": [["G", 0.25, 1.1, 2.6, 1.4], ["L", 0.7, 0.1, 2.8, 2.6]],
+        "l1": [["G", 0.5, 1.2, 2.4, 1.2]],
+        "l-1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": { "cars": [[-2679.0, 672.5, "van", "#4a5b52", 85]] },
+  "replaces": [[-2695.4, 667.4]]
+}

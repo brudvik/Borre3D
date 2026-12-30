@@ -114,16 +114,28 @@ test('the road from Skoppum to Borre is even from edge to edge', () => {
   assert.ok(checked > 70, `${checked} places`);
 });
 
-test('the pond has water between its banks', () => {
+/** 1 when an outline goes against the clock, -1 when it goes with it. */
+const turnOf = (outline) =>
+  Math.sign(
+    outline.reduce((sum, [ax, ay], i) => {
+      const [bx, by] = outline[(i + 1) % outline.length];
+      return sum + ax * by - bx * ay;
+    }, 0),
+  );
+
+test('the ponds have water between their banks', () => {
   const ground = (x, y) => Math.max(...GROUND_LAYERS.map((layer) => drawnHeight(layer, x, y)));
   for (const { outline, level } of DATA.scene.ponds) {
-    const [east, north] = [0, 1].map(
-      (k) => outline.reduce((sum, point) => sum + point[k], 0) / outline.length,
-    );
-    assert.ok(ground(east, north) < level - 0.8);
+    // four metres in from the middle of a side is far out in the water, at least at some of the sides
+    const inwards = outline.map(([ax, ay], i) => {
+      const [bx, by] = outline[(i + 1) % outline.length];
+      const reach = (4 * turnOf(outline)) / Math.hypot(bx - ax, by - ay);
+      return ground((ax + bx) / 2 - (by - ay) * reach, (ay + by) / 2 + (bx - ax) * reach);
+    });
+    assert.ok(Math.min(...inwards) < level - 0.8, 'the pond is too shallow');
     // measured straight out from the middle of every side, since a pond may have bays
     const sides = outline.map((a, i) => [a, outline[(i + 1) % outline.length]]);
-    const turn = Math.sign(sides.reduce((sum, [a, b]) => sum + a[0] * b[1] - b[0] * a[1], 0));
+    const turn = turnOf(outline);
     for (const [[ax, ay], [bx, by]] of sides) {
       const out = (3.5 * turn) / Math.hypot(bx - ax, by - ay);
       const [x, y] = [(ax + bx) / 2 + (by - ay) * out, (ay + by) / 2 - (bx - ax) * out];

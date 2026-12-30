@@ -152,6 +152,12 @@ is missing. The step only needs that one photo, and can run without the step `la
 `pipeline/config/west.json` to `scene.json`: `railway`, `mainLine`, `loopLine`, `goodsLine` and `sidingLine`. Run it
 again after a change in a house file in `data/skoppum` that adds, moves or removes a building.
 
+It also has what stands along the roads: `ponds` with the level of the water and an outline, whose `islands` in the
+settings are left dry, `verges` like the strips of `verges.json`, `fences` and `bushRows` like those of `plots.json`, and
+`poleLines` with the `kind`, mast or pole, and the `posts`, `[x, y, height]`, that carry the wires. In the settings, the
+`verges` with a `road` follow it on both sides, and `roadside` is what every other road gets. `fromMosaic` outlines places
+where the sharp photo shows a later year, and where the coarser mosaic of 1964 is used.
+
 ## east.json
 
 The other side of the fjord, from the step `moss` and `pipeline/config/moss.json`: the grids `shore` (60 m), `town` (20 m)

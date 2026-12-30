@@ -111,9 +111,11 @@ class Lattice:
 
 
 def dig_ponds(heights, canvas, ponds):
-    """Give every pond a bed and a bank in a raster of heights with one point for each metre."""
+    """Give every pond a bed, a bank, and perhaps islands in a raster of heights with one point for each metre."""
     for pond in ponds:
         inside = (canvas.polygon(pond["outline"]) > .5).astype(np.uint8)
+        for island in pond.get("islands", []):
+            inside[canvas.polygon(island) > .5] = 0
         from_bank = cv2.distanceTransform(inside, cv2.DIST_L2, 5)
         to_water = cv2.distanceTransform(1 - inside, cv2.DIST_L2, 5)
         heights[inside > 0] = pond["level"] - np.minimum(.25 + from_bank[inside > 0] * .35, 1.6)

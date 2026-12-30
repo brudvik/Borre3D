@@ -1,0 +1,21 @@
+{
+  "id": "SKOPPUM-073",
+  "title": "Hus i nordvest",
+  "facts": ["Lite hus med lys takflate mot øst"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "buildings": [
+    {
+      "box": [-3104.6, 645, 1.536, 9, 7.4, 3.3, 6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#8f8c86",
+      "parts": { "plinth": 0.5, "chimneys": [[0, 0, "brick"]] }
+    }
+  ],
+  "replaces": [[-3106, 645]]
+}

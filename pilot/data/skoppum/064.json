@@ -1,0 +1,21 @@
+{
+  "id": "SKOPPUM-064",
+  "title": "Lite uthus i lia",
+  "facts": ["Lite hus med mørk vestside og lys østside. Rett nord lå rester av et bygg"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "buildings": [
+    {
+      "box": [-2935.4, 306, 1.396, 7.6, 6.6, 2.5, 4.2],
+      "shape": "gable",
+      "wall": "#8b867c",
+      "roof": "#8f8c86",
+      "isOutbuilding": true
+    }
+  ],
+  "replaces": [[-2937.1, 316.4]]
+}

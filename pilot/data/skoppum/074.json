@@ -1,0 +1,23 @@
+{
+  "id": "SKOPPUM-074",
+  "title": "Hus på vestre høyde",
+  "facts": ["Bredt hus med lyst tak ved enden av veien i vest"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "address": "Reirveien 4A",
+  "property": "47/35",
+  "buildings": [
+    {
+      "box": [-3108.4, 502.8, 1.501, 11.6, 10, 3.8, 6.8],
+      "shape": "gable",
+      "wall": "#d8d2c0",
+      "roof": "#aca9a1",
+      "parts": { "plinth": 0.6, "chimneys": [[-1, 0, "brick"]] }
+    }
+  ],
+  "replaces": [[-3115.2, 512.5], [-3106.7, 500.3]]
+}

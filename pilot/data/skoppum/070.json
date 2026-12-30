@@ -1,0 +1,30 @@
+{
+  "id": "SKOPPUM-070",
+  "title": "Hytte og uthus i granskogen",
+  "facts": ["To små hus i en lysning i skogen"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "address": "Sentrum 4",
+  "property": "45/62",
+  "buildings": [
+    {
+      "box": [-2948.2, 595.2, 1.047, 8, 6, 2.8, 4.8],
+      "shape": "gable",
+      "wall": "#6f3230",
+      "roof": "#aca9a1",
+      "parts": { "plinth": 0.4, "chimneys": [[0, 0, "brick"]] }
+    },
+    {
+      "box": [-2953.8, 600.6, -0.489, 5, 4.4, 2.2, 3.4],
+      "shape": "gable",
+      "wall": "#8b867c",
+      "roof": "#aca9a1",
+      "isOutbuilding": true
+    }
+  ],
+  "replaces": [[-2949.5, 596.7]]
+}

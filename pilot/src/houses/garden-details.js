@@ -1,6 +1,7 @@
 /**
  * @file The small things in the gardens and yards of Åsgårdstrand, from the files of the houses: benches, gateposts,
- * poles, planted beds, drying frames, tents, swings, round signs, and chalk lines on the football pitch.
+ * poles, planted beds, drying frames, tents, swings, round signs, chalk lines on the football pitch, and
+ * concrete pipes.
  */
 import { createBuilder } from '../core/builder.js';
 import { foundationStone, whitePaint } from '../core/building-parts.js';
@@ -102,7 +103,7 @@ function raiseGatepost([x, y, angle, high]) {
  *
  * @param {number[]} pole - metres east and north, and the height
  */
-function raiseTelephonePole([x, y, high]) {
+export function raiseTelephonePole([x, y, high]) {
   const build = createBuilder(x, y, groundHeight(x, y), 0.3, sharedTile(x, y));
   build.add(new THREE.CylinderGeometry(0.08, 0.13, high + 0.5, 8), PLAIN_WOOD, 0, high / 2 - 0.25, 0);
   for (const [i, down] of [0.2, 0.45, 0.7, 0.95].entries()) {
@@ -239,6 +240,24 @@ function drawChalk([line, width]) {
 }
 
 /**
+ * Stands concrete pipes on end in a row, as at the concrete works. They are open at the top.
+ *
+ * @param {number[]} row - metres east and north of the first and of the last pipe, and how many there are
+ */
+function standConcretePipes([x0, y0, x1, y1, count]) {
+  const concrete = paint('#b9b5a9', { kind: 5, side: 2 });
+  for (let i = 0; i < count; i++) {
+    const at = i / Math.max(1, count - 1);
+    const [x, y] = [x0 + (x1 - x0) * at, y0 + (y1 - y0) * at];
+    const build = createBuilder(x, y, groundHeight(x, y), 0, sharedTile(x, y));
+    for (const radius of [0.56, 0.44])
+      build.add(new THREE.CylinderGeometry(radius, radius, 1.15, 14, 1, true), concrete, 0, 0.52, 0);
+    build.add(new THREE.RingGeometry(0.44, 0.56, 14).rotateX(-Math.PI / 2), concrete, 0, 1.095, 0);
+    obstacles.push([x, y, 0, 0.6, 0.6]);
+  }
+}
+
+/**
  * Builds the small things in one garden.
  *
  * @param {Object} garden - from the file of the house
@@ -255,6 +274,7 @@ export function buildGardenDetails(garden) {
   garden.swings?.forEach(hangSwing);
   garden.signs?.forEach(raiseRoundSign);
   garden.chalk?.forEach(drawChalk);
+  garden.concrete?.forEach(standConcretePipes);
   for (const [x, y, angle] of garden.washing ?? []) {
     const build = createBuilder(x, y, groundHeight(x, y), angle, sharedTile(x, y));
     hangWashing(build, x, y, angle, createRandom(Math.abs(Math.round(x * 10)) + 1));

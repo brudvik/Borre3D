@@ -1,0 +1,24 @@
+{
+  "id": "SKOPPUM-050",
+  "title": "Hus i sørkanten av bygda",
+  "facts": ["Langt hus med lyst tak, det sørligste som er målt på Skoppum"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "address": "Tokerødveien 24",
+  "property": "46/72",
+  "buildings": [
+    {
+      "box": [-2738.0, 167.4, 1.047, 15.4, 9, 3.8, 7],
+      "shape": "gable",
+      "wall": "#d8d2c0",
+      "roof": "#aca9a1",
+      "parts": { "plinth": 0.5, "chimneys": [[2, 0, "brick"], [-3, 0, "brick"]] }
+    }
+  ],
+  "garden": { "trees": [["spruce", -2751.4, 181, 12], ["spruce", -2725.4, 182, 12], ["spruce", -2756.4, 166, 12]] },
+  "replaces": [[-2736.4, 165.2]]
+}

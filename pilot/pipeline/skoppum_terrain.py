@@ -5,12 +5,14 @@ heights have the openings of the two underpasses and the cutting at the bridge. 
 """
 from functools import lru_cache
 
+import cv2
 import numpy as np
 from scipy.spatial import cKDTree
 
 from .files import read_config
 from .raster import Canvas
 from .terrain import wide_height
+from .terrain_lattice import dig_ponds
 from .west_terrain import (RAIL_HALF_WIDTH, STATION_TRACKS, WALL, dense, describe_bridge, grade, levels_along,
                            open_bridges, sample_raster, west_ground)
 
@@ -62,6 +64,7 @@ def skoppum_ground():
     today = wide_height(x, y).astype("f4")
     heights = np.where(x > WEST_EDGE, sample_raster(west_ground()[0], x, y), today).astype("f4")
     tracks = _lay_tracks(heights, today, config, west)
+    dig_ponds(heights, AREA, config["ponds"])
     before = heights.copy()
     through = {bridge["road"] for bridge in config["bridges"] if bridge["over"] == "road"}
     roads = {}
@@ -82,7 +85,11 @@ def skoppum_ground():
     close = cKDTree(beds).query(np.c_[AREA.west + columns, AREA.north - rows])[0] < TRACK_ROOM
     heights[rows[close], columns[close]] = before[rows[close], columns[close]]
     for place in config["levelled"]:
-        heights[AREA.polygon(place["area"]) > .5] = place["level"]
+        inside = AREA.polygon(place["area"]) > .5
+        if "slope" in place:  # the hillside behind it was dug away
+            away = cv2.distanceTransform((~inside).astype(np.uint8), cv2.DIST_L2, 5)
+            heights = np.minimum(heights, place["level"] + away * place["slope"])
+        heights[inside] = place["level"]
     bridges = []
     for bridge in config["bridges"]:
         road = roads[bridge["road"]][0][:3]
@@ -121,4 +128,5 @@ def skoppum_height(x, y):
             ground = _open_underpass(ground, bridge, road, x, y)
         else:
             ground = open_bridges(ground, [bridge], road, x, y)
-    return ground
+    _, west_bridges, lines = west_ground()
+    return open_bridges(ground, [bridge for bridge in west_bridges if bridge["over"] == "stream"], lines["road"], x, y)

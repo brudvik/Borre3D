@@ -1,0 +1,47 @@
+{
+  "id": "SKOPPUM-005",
+  "title": "Røde lagerhus ved Vermelid",
+  "facts": [
+    "To mørke uthus side om side med gavlen mot veien, regnet som lager for butikken og verket",
+    "I 1951 var det nordligste lyst"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Skråfoto fra Widerøe, 20. juni 1951 (32471, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 17. september 1956 (104657, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 17. september 1956 (104656, Nasjonalbiblioteket, falt i det fri)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Hva husene ble brukt til", "Veggene mot vest"],
+  "basis": "photo",
+  "colours": "Mørkerøde med hvite vindskier",
+  "buildings": [
+    {
+      "box": [-2691.4, 634.2, 0.0, 11.4, 7.8, 3, 5.9],
+      "shape": "gable",
+      "wall": "#6f3230",
+      "roof": "#5a433c",
+      "isOutbuilding": true,
+      "walls": {
+        "g1": [["X", 0.5, 3.3, 1, 1.5, "#e9e6db"], ["L", 0.5, 0.1, 2.4, 2.3]],
+        "l1": [["k", 0.3, 1.5], ["D", 0.6, 0.1]],
+        "l-1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-2691.4, 645.2, 0.052, 11.8, 8.6, 3, 6.2],
+      "shape": "gable",
+      "wall": "#6f3230",
+      "roof": "#6a5a50",
+      "isOutbuilding": true,
+      "walls": {
+        "g1": [["T", 0.5, 3.5, 1, 1.2], ["L", 0.35, 0.1, 2.2, 2.2]],
+        "l1": [["D", 0.3, 0.1], ["k", 0.6, 1.4]],
+        "l-1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "replaces": [[-2692, 643], [-2689, 631]]
+}

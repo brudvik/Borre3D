@@ -1,0 +1,95 @@
+{
+  "id": "SKOPPUM-004",
+  "title": "E. Vermelid, kolonial",
+  "facts": [
+    "Butikken til E. Vermelid, som begynte her i 1945",
+    "Huset har glassveranda i to etasjer mot veien, to store butikkvinduer og et lavt tilbygg med flatt tak",
+    "Gjengangeren har annonser for butikken i juni 1957. Det er fortsatt forretning her"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Skråfoto fra Widerøe, 20. juni 1951 (32471, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 17. september 1956 (104657, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 17. september 1956 (104656, Nasjonalbiblioteket, falt i det fri)",
+    "Bygdeboka «Skoppum fram til 1970» (lest, ikke gjengitt)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggen mot vest", "Ordlyden på skiltet, og fargene"],
+  "basis": "photo",
+  "colours": "Lyst hus med mørkt tak",
+  "address": "Stasjonsveien 1",
+  "property": "46/7",
+  "buildings": [
+    {
+      "box": [-2686.8, 612.2, 1.649, 15.2, 9.2, 3.7, 7.4],
+      "shape": "gable",
+      "wall": "#e4dfcf",
+      "roof": "#5a433c",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[1.2, -0.3, "brick"]],
+        "wings": [
+          {
+            "from": -3.6,
+            "to": 1.2,
+            "out": 2.1,
+            "eave": 5.5,
+            "ridge": 7.3,
+            "features": [
+              ["G", 0.27, 3.5, 1.7, 1.5],
+              ["G", 0.73, 3.5, 1.7, 1.5],
+              ["G", 0.2, 1, 1.1, 1.5],
+              ["D", 0.5, 0.5],
+              ["G", 0.8, 1, 1.1, 1.5]
+            ]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": -1.4,
+            "to": 3.6,
+            "out": 3.2,
+            "high": 3,
+            "low": 2.4,
+            "roof": "lean",
+            "roofColour": "#aca9a1",
+            "features": [["D", 0.3, 0.3], ["k", 0.7, 1.4]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.07, 1, 0.9, 1.5],
+          ["T", 0.17, 1, 0.9, 1.5],
+          ["G", 0.68, 0.6, 2.3, 1.9],
+          ["G", 0.88, 0.6, 2.3, 1.9]
+        ],
+        "g1": [["T", 0.36, 4.5, 1.1, 1.3], ["T", 0.62, 4.5, 1.1, 1.3]],
+        "g-1": [["T", 0.3, 1], ["T", 0.7, 1], ["T", 0.5, 4.5, 1.1, 1.3]],
+        "l-1": [["T", 0.15, 1], ["T", 0.85, 1], ["T", 0.3, 1]]
+      }
+    },
+    {
+      "box": [-2688.0, 622.3, 0.079, 8.6, 4.8, 3.4, 3.4],
+      "shape": "flat",
+      "wall": "#e4dfcf",
+      "roof": "#aca9a1",
+      "parts": { "flat": {"edge": "#efece2", "high": 0.45, "over": 0.2}, "plinth": 0.4, "chimneys": [] },
+      "walls": {
+        "g1": [["G", 0.5, 0.7, 2.6, 1.7]],
+        "l-1": [["D", 0.3, 0.3], ["k", 0.7, 1.5]],
+        "l1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "cars": [[-2677.9, 604.5, "car", "#6d7a80", 80]],
+    "poles": [[-2642.4, 617.7, 9]],
+    "hedges": [[[[-2682.9, 604], [-2689.4, 603.6]], 1, 0.8]]
+  },
+  "replaces": [[-2688, 616]]
+}

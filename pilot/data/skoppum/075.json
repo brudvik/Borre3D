@@ -1,0 +1,20 @@
+{
+  "id": "SKOPPUM-075",
+  "title": "Uthus i skogen i nord",
+  "facts": ["Lite, lyst uthus med stabler rundt"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "buildings": [
+    {
+      "box": [-3051.0, 692, -0.087, 7, 4.6, 2.4, 3.6],
+      "shape": "gable",
+      "wall": "#8b867c",
+      "roof": "#aca9a1",
+      "isOutbuilding": true
+    }
+  ]
+}

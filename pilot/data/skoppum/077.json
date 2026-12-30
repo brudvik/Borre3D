@@ -1,0 +1,125 @@
+{
+  "id": "SKOPPUM-077",
+  "title": "Borreborg",
+  "facts": [
+    "Forsamlingshuset til Borre Ungdomslag, i bruk fra 1925. Bygdeboka forteller at framhaldsskolen holdt til her fra 1936 til 1954",
+    "Stort trehus i skogen vest for stasjonen, med høye vinduer på langsiden og små, firkantede over",
+    "Taket hadde to piper og var valmet mot nord. Et lite uthus sto bak"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Skråfoto fra Widerøe, 20. juni 1951 (32471, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 20. juni 1951 (32472, Nasjonalbiblioteket, falt i det fri)",
+    "Bygdeboka «Skoppum fram til 1970» (lest, ikke gjengitt)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Fargen og veggen mot vest", "Portalen er tegnet etter en beskrivelse, ikke målt"],
+  "basis": "photo",
+  "colours": "Hvitt (antatt) med tegltak",
+  "address": "Grøstadbakken 10",
+  "property": "45/39",
+  "from": "1925",
+  "buildings": [
+    {
+      "box": [-2682.4, 1010, 1.388, 17.6, 14, 6.4, 11],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#6b4b41",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [[-3.6, 2.4, "brick"], [6.4, 1.6, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "back": true,
+            "from": -1.6,
+            "to": 1.6,
+            "out": 1.8,
+            "high": 4.3,
+            "low": 3.5,
+            "roof": "gable",
+            "open": "posts",
+            "features": []
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1.5, 1.2, 2.3],
+          ["F", 0.12, 4.6, 1.1, 0.9],
+          ["T", 0.31, 1.5, 1.2, 2.3],
+          ["F", 0.31, 4.6, 1.1, 0.9],
+          ["T", 0.5, 1.5, 1.2, 2.3],
+          ["F", 0.5, 4.6, 1.1, 0.9],
+          ["T", 0.69, 1.5, 1.2, 2.3],
+          ["F", 0.69, 4.6, 1.1, 0.9],
+          ["T", 0.88, 1.5, 1.2, 2.3],
+          ["F", 0.88, 4.6, 1.1, 0.9]
+        ],
+        "l-1": [
+          ["T", 0.12, 1.5, 1.2, 2.3],
+          ["F", 0.12, 4.6, 1.1, 0.9],
+          ["T", 0.31, 1.5, 1.2, 2.3],
+          ["F", 0.31, 4.6, 1.1, 0.9],
+          ["T", 0.5, 1.5, 1.2, 2.3],
+          ["F", 0.5, 4.6, 1.1, 0.9],
+          ["T", 0.69, 1.5, 1.2, 2.3],
+          ["F", 0.69, 4.6, 1.1, 0.9],
+          ["T", 0.88, 1.5, 1.2, 2.3],
+          ["F", 0.88, 4.6, 1.1, 0.9]
+        ],
+        "g-1": [
+          ["G2", 0.5, 0.8, 1.8, 2.4],
+          ["T", 0.2, 1.5, 1.2, 2],
+          ["T", 0.8, 1.5, 1.2, 2],
+          ["T", 0.32, 6.2, 1.1, 1.5],
+          ["T", 0.5, 6.2, 1.1, 1.5],
+          ["T", 0.68, 6.2, 1.1, 1.5]
+        ],
+        "g1": []
+      }
+    },
+    {
+      "box": [-2680.7, 1018, 1.388, 16.6, 13.98, 6.38, 10.98],
+      "shape": "hip",
+      "wall": "white",
+      "roof": "#6b4b41",
+      "isOld": true,
+      "parts": { "plinth": 0.8, "chimneys": [] },
+      "walls": {
+        "g1": [["T", 0.3, 1.5, 1.1, 1.6], ["D", 0.6, 0.8], ["F", 0.8, 4.6, 1.1, 0.9], ["F", 0.2, 4.6, 1.1, 0.9]],
+        "l1": [
+          ["T", 0.62, 1.5, 1.2, 2.3],
+          ["F", 0.62, 4.6, 1.1, 0.9],
+          ["T", 0.82, 1.5, 1.2, 2.3],
+          ["F", 0.82, 4.6, 1.1, 0.9]
+        ],
+        "l-1": [
+          ["T", 0.18, 1.5, 1.2, 2.3],
+          ["F", 0.18, 4.6, 1.1, 0.9],
+          ["T", 0.38, 1.5, 1.2, 2.3],
+          ["F", 0.38, 4.6, 1.1, 0.9]
+        ],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-2679.8, 1033.6, -0.175, 8.4, 3.6, 2.3, 3.3],
+      "shape": "gable",
+      "wall": "#8b867c",
+      "roof": "#8f8c86",
+      "isOutbuilding": true,
+      "walls": { "l1": [["D", 0.2, 0.1], ["D", 0.45, 0.1], ["D", 0.75, 0.1]], "l-1": [], "g1": [], "g-1": [] }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["spruce", -2696.4, 995, 13],
+      ["spruce", -2663.4, 1030, 13],
+      ["spruce", -2698.4, 1032, 13],
+      ["spruce", -2689.4, 1046, 13]
+    ]
+  },
+  "replaces": [[-2683, 1012]]
+}

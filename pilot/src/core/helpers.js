@@ -31,6 +31,7 @@ SCENE.westTiles.push(DATA.east.harbour);
 // Skoppum has a file of its own. Its fine tiles come first, since the first tile that covers a point is used
 SCENE.westTiles.unshift(...DATA['skoppum-land'].tiles);
 SCENE.bridges.push(...DATA['skoppum-land'].bridges);
+SCENE.ponds.push(...DATA['skoppum-land'].ponds);
 
 /** A full turn in radians. */
 export const TAU = Math.PI * 2;

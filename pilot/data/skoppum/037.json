@@ -1,0 +1,26 @@
+{
+  "id": "SKOPPUM-037",
+  "title": "Stort hus i skogkanten",
+  "facts": ["Langt hus med lyst tak vest for Pauliveien, med trapp mot veien"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "address": "Pauliveien 16",
+  "property": "45/74",
+  "buildings": [
+    {
+      "box": [-2859.8, 794, 1.239, 13.2, 8.6, 3.9, 6.9],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#aca9a1",
+      "parts": { "plinth": 0.6, "chimneys": [[-1, -0.4, "brick"]] }
+    }
+  ],
+  "garden": {
+    "trees": [["spruce", -2873.4, 788, 11], ["spruce", -2870.4, 806, 11], ["broadleaf", -2851.4, 786, 6]]
+  },
+  "replaces": [[-2858.8, 796.1]]
+}

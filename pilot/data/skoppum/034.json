@@ -1,0 +1,31 @@
+{
+  "id": "SKOPPUM-034",
+  "title": "Hus med lyst tak ved myra",
+  "facts": ["Hus med lys takflate mot sør, og et uthus i hagen mot nord"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "address": "Pauliveien 33",
+  "property": "45/233",
+  "buildings": [
+    {
+      "box": [-2828.6, 707, 0.192, 10.2, 9.6, 3.8, 7],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#8f8c86",
+      "parts": { "plinth": 0.6, "chimneys": [[0, 0, "brick"]] }
+    },
+    {
+      "box": [-2817.0, 717.3, -1.274, 8, 5.6, 2.4, 3.8],
+      "shape": "gable",
+      "wall": "#8b867c",
+      "roof": "#aca9a1",
+      "isOutbuilding": true
+    }
+  ],
+  "garden": { "trees": [["fruit", -2841.4, 702, 3.5], ["fruit", -2844.4, 703, 3.5], ["fruit", -2814.4, 707, 3.5]] },
+  "replaces": [[-2817.6, 717], [-2827.8, 707.2]]
+}

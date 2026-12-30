@@ -1,0 +1,28 @@
+{
+  "id": "SKOPPUM-080",
+  "title": "Hytte i lia over Grøstadbakken",
+  "facts": ["Liten hytte med lyst tak mellom trærne, og et lite uthus ovenfor"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "buildings": [
+    {
+      "box": [-2747.0, 903.4, 0.175, 6.4, 5, 2.6, 4.4],
+      "shape": "gable",
+      "wall": "#6f3230",
+      "roof": "#aca9a1",
+      "parts": { "plinth": 0.4, "chimneys": [[0, 0, "brick"]] }
+    },
+    {
+      "box": [-2739.8, 913, 1.571, 4, 2.4, 2, 2.8],
+      "shape": "gable",
+      "wall": "#8b867c",
+      "roof": "#aca9a1",
+      "isOutbuilding": true
+    }
+  ],
+  "replaces": [[-2746.3, 907.6]]
+}

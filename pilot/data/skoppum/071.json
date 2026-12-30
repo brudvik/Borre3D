@@ -1,0 +1,21 @@
+{
+  "id": "SKOPPUM-071",
+  "title": "Hus nord for stien i vest",
+  "facts": ["Hus med lys takflate mot øst og en kjørevei rundt tunet"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "buildings": [
+    {
+      "box": [-3059.0, 556.4, 1.606, 14, 9.6, 3.9, 7],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#8f8c86",
+      "parts": { "plinth": 0.6, "chimneys": [[1, 0, "brick"]] }
+    }
+  ],
+  "replaces": [[-3060.3, 570.8]]
+}

@@ -67,7 +67,7 @@ const CHURCH_PICTURES = [
 const GROUND = [
   ...['crossing', 'near', 'far', 'park', 'wide', 'moss', 'moss-town', 'east'],
   ...['north1', 'north2', 'north3', 'north4', 'north5', 'north6', 'north7', 'horten1'],
-  ...['west1', 'west2', 'west3', 'west4', 'west6', 'west7'],
+  ...['west1', 'west2', 'west3', 'west6', 'west7'],
   ...['skoppum1', 'skoppum2', 'skoppum3', 'skoppum4', 'skoppum5', 'skoppum6'],
   ...['south1', 'south2', 'south3', 'south4', 'south5', 'south6', 'shore1', 'aasgaardstrand-wide'],
   ...['aasgaardstrand1', 'aasgaardstrand2', 'aasgaardstrand3', 'aasgaardstrand4'],

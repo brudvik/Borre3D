@@ -11,6 +11,7 @@ from scipy.spatial import cKDTree
 from .aasgaardstrand_yards import add_yards
 from .files import read_config, read_json, write_jpeg, write_json
 from .landscape_colour import paint_open_land
+from .landscape_mosaic import LANDSCAPE, PIXEL, build_mosaic
 from .paths import AERIAL_SCREENSHOTS, DATA
 from .raster import Canvas, blur
 from .road_mask import tile_road_channels, write_road_mask
@@ -18,7 +19,7 @@ from .roads import ASPHALT, GRAVEL, Road
 from .skoppum_terrain import own_roads, skoppum_ground, skoppum_height
 from .terrain import surface_height
 from .terrain_lattice import Lattice
-from .terrain_seams import join_seams
+from .terrain_seams import areas_beside, join_seams
 from .west_terrain import STATION_TRACKS, dense, railway_line
 
 PHOTO = AERIAL_SCREENSHOTS / "skoppum" / "1964-05-18_x-3120_y1520_0200.png"
@@ -28,6 +29,7 @@ WOOD_SAMPLE = -2878, 64, -2768, 152  # west, south, east and north of a piece of
 SPACING = 2  # metres between the points of the tiles
 FINE = .5  # the same at the bridges
 MAX_TREES = 8500
+VERGES_WEST_OF = -470  # metres: farther east, the step ``verges`` takes over
 SHADOW = -7, 7  # metres east and north from a tree or a house to its shadow in the photo
 BARE_GRAVEL = np.array([0, 131, 137], "f4")
 
@@ -35,10 +37,16 @@ BARE_GRAVEL = np.array([0, 131, 137], "f4")
 def _photo(config):
     """The photo as grey tones from 0 to 255, one pixel for each metre.
 
-    A piece of the wood is laid where the photo is missing, and where today's photo came in its place.
+    A piece of the wood is laid where the photo is missing, and where today's photo came in its place. At the mill, the
+    coarser mosaic of the same photo takes the place of today's.
     """
     fine = cv2.imdecode(np.fromfile(str(PHOTO), np.uint8), cv2.IMREAD_GRAYSCALE)
     image = cv2.resize(fine, FIELD.shape[::-1], interpolation=cv2.INTER_AREA).astype("f4")
+    coarse = cv2.warpAffine(build_mosaic().image.astype("f4"),
+                            np.array([[1 / PIXEL, 0, (FIELD.west - LANDSCAPE.west) / PIXEL],
+                                      [0, 1 / PIXEL, (LANDSCAPE.north - FIELD.north) / PIXEL]]),
+                            FIELD.shape[::-1], flags=cv2.INTER_LINEAR | cv2.WARP_INVERSE_MAP)
+    image = np.where(FIELD.draw_polygons(config["fromMosaic"]) > 127, coarse, image)
     missing = (image < 3) | (FIELD.draw_polygons(config["unknown"]) > 127)
     missing = cv2.dilate(missing.astype(np.uint8), np.ones((3, 3), np.uint8)) > 0
     west, south, east, north = WOOD_SAMPLE
@@ -96,7 +104,8 @@ def _find_trees(config, image, woods, shadows, roads, rng):
     surroundings = blur(image, 13)
     tops = dark == minimum_filter(dark, size=4)
     tops &= (woods & (dark < surroundings + 2)) | (~shadows & (dark < surroundings - 17) & (dark < 92))
-    tops &= FIELD.draw_polygons(config["treeless"] + [yard[0] for yard in config["yards"]]) < 127
+    bare = config["treeless"] + [yard[0] for yard in config["yards"]] + [pond["outline"] for pond in config["ponds"]]
+    tops &= FIELD.draw_polygons(bare) < 127
     rows, columns = np.nonzero(tops)
     x, y = FIELD.west + columns + .5, FIELD.north - rows - .5
     keep = _inside(config["tiles"], x, y, 2)
@@ -119,6 +128,24 @@ def _find_trees(config, image, woods, shadows, roads, rng):
         kind = "spruce" if spruce else "birch" if rng.random() < .25 else "broadleaf"
         trees.append([kind, round(float(x[i]), 1), round(float(y[i]), 1), round(float(height), 1)])
     return trees
+
+
+def _verges(config):
+    """The strips of high grass: along the way from Borre, along the brook, and beside every other road."""
+    roads = own_roads()
+    lines = {name: line for name, line, _, _ in roads}
+    strips = list(config["verges"])
+    named = {strip.get("road") for strip in strips}
+    for name, line, width, _ in roads:
+        if name not in named:
+            reach = [round(width / 2 + out, 2) for out in config["roadside"]["beyond"]]
+            strips.append(dict(config["roadside"], line=line, reach=reach, bothSides=True))
+    for strip in strips:
+        points, _ = dense(lines[strip["road"]] if "road" in strip else strip["line"])
+        if len(points) > 4:
+            yield {"line": np.round(points[points[:, 0] < VERGES_WEST_OF][::4], 1).tolist(),
+                   "bothSides": "road" in strip or strip.get("bothSides", False),
+                   **{key: strip[key] for key in ("reach", "plants", "spacing")}}
 
 
 def _clear_scene(config):
@@ -155,7 +182,7 @@ def run():
     lattice = Lattice([*areas[:, :2].min(0), *areas[:, 2:].max(0)], SPACING, skoppum_height)
     lattice.even_roads(graded, [(*bridge["at"], 12) for bridge, _ in bridges])
     scene = _clear_scene(config)
-    beside = [tile for tile in scene["westTiles"] if tile["picture"] == "west4" and not tile.get("fine")]
+    beside = [tile for tile in scene["westTiles"] if tile["picture"] == "west3" and not tile.get("fine")]
     image = _photo(config)
     boxes = _house_boxes()
     shadows = FIELD.draw_polygons([_corners(box, 2.5) for box in boxes]
@@ -170,12 +197,15 @@ def run():
         tiles.append(dict(lattice.fine_tile(*fine["at"], fine["half"], FINE), picture=tile["name"], fine=True))
     for tile in config["tiles"]:
         grid = lattice.tile(*tile["area"])
-        others = [other["area"] for other in config["tiles"] if other is not tile]
-        join_seams(grid, [scene["wideTerrain"]], keep=[*others, [-2572, 268, -2108, 712]])
+        others = areas_beside([other for other in config["tiles"] if other is not tile])
+        join_seams(grid, [scene["wideTerrain"]], keep=[*others, [-2152, 278, -1528, 612]])
         join_seams(grid, beside, keep=others, margin=-.01)
         tiles.append(dict(grid, picture=tile["name"]))
         _write_pictures(config, roads, tile, colours)
     trees = _find_trees(config, image, woods, shadows, roads, rng)
-    write_json(DATA / "skoppum-land.json", dict(tiles=tiles, bridges=[bridge for bridge, _ in bridges], trees=trees))
+    write_json(DATA / "skoppum-land.json", dict(
+        tiles=tiles, bridges=[bridge for bridge, _ in bridges], trees=trees,
+        ponds=[{key: pond[key] for key in ("name", "level", "outline")} for pond in config["ponds"]],
+        verges=list(_verges(config)), **{name: config[name] for name in ("fences", "bushRows", "poleLines")}))
     print(f"{len(tiles)} tiles and {len(trees)} trees at Skoppum")
     return image, woods

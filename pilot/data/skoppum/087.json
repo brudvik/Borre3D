@@ -1,0 +1,40 @@
+{
+  "id": "SKOPPUM-087",
+  "title": "Banevokterboligen ved Ryglandveien",
+  "facts": [
+    "Hus på en liten høyde øst for stasjonen, med mørke takflater og et langt, lyst uthus",
+    "At det var bolig for folk ved jernbanen, er antatt etter hvor det ligger"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Hvem som bodde her", "Veggene, vinduene og fargene er antatt"],
+  "basis": "photo",
+  "address": "Ryglandveien 15",
+  "property": "45/33",
+  "buildings": [
+    {
+      "box": [-2540.6, 1074.4, -0.995, 10.6, 9, 3.8, 7],
+      "shape": "gable",
+      "wall": "#cbb98c",
+      "roof": "#5a433c",
+      "isOld": true,
+      "parts": { "plinth": 0.6, "chimneys": [[0, 0, "brick"]] }
+    },
+    {
+      "box": [-2545.4, 1090.4, 1.536, 16.4, 5, 2.5, 3.9],
+      "shape": "gable",
+      "wall": "#cbb98c",
+      "roof": "#aca9a1",
+      "isOutbuilding": true,
+      "walls": {
+        "l1": [["D", 0.15, 0.1], ["L", 0.45, 0.1, 2.2, 2.1], ["k", 0.75, 1.3]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "replaces": [[-2541.5, 1076]]
+}

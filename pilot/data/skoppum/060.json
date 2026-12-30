@@ -1,0 +1,38 @@
+{
+  "id": "SKOPPUM-060",
+  "title": "Hus med tilbygg mot nord",
+  "facts": ["Lyst hus med et lavere tilbygg mot nord"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "address": "Tunveien 38A",
+  "property": "47/23",
+  "buildings": [
+    {
+      "box": [-2932.0, 343.2, 1.571, 9, 9.4, 3.9, 6.8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#aca9a1",
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[0, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -4.4,
+            "to": 4.4,
+            "out": 4.2,
+            "high": 3.4,
+            "low": 2.7,
+            "roof": "lean",
+            "features": [["L", 0.3, 0.1, 2.4, 2.1], ["D", 0.75, 0.2]]
+          }
+        ]
+      }
+    }
+  ],
+  "replaces": [[-2931.4, 341.9]]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "SKOPPUM-061",
+  "title": "Nytt hus på rekka i vest",
+  "facts": ["Lyst hus med lyst tak, med jordkanter i hagen som om det nettopp var bygd"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "address": "Tunveien 43",
+  "property": "47/21",
+  "buildings": [
+    {
+      "box": [-2965.2, 315.2, 1.763, 11.8, 9, 3.8, 6.8],
+      "shape": "gable",
+      "wall": "#d8d2c0",
+      "roof": "#aca9a1",
+      "parts": { "plinth": 0.6, "chimneys": [[0.6, -0.5, "brick"]] }
+    }
+  ],
+  "replaces": [[-2963.1, 314]]
+}

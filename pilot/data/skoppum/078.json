@@ -1,0 +1,32 @@
+{
+  "id": "SKOPPUM-078",
+  "title": "Hus nord for Grøstadbakken",
+  "facts": ["Hus med lyst tak ved stien inn i skogen, med et uthus på skrå mot nord"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "address": "Grøstadbakken 4",
+  "property": "45/21",
+  "buildings": [
+    {
+      "box": [-2754.4, 967.2, 1.466, 11, 8.6, 3.8, 6.8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#8f8c86",
+      "isOld": true,
+      "parts": { "plinth": 0.6, "chimneys": [[0, 0, "brick"]] }
+    },
+    {
+      "box": [-2749.8, 983.6, -0.611, 6.6, 4.6, 2.3, 3.5],
+      "shape": "gable",
+      "wall": "#6f3230",
+      "roof": "#8f8c86",
+      "isOutbuilding": true
+    }
+  ],
+  "garden": { "trees": [["spruce", -2765.4, 981, 11], ["spruce", -2761.4, 989, 11]] },
+  "replaces": [[-2746.4, 984.1], [-2754.7, 970.5]]
+}

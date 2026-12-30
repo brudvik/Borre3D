@@ -1,0 +1,23 @@
+{
+  "id": "SKOPPUM-059",
+  "title": "Hus med lyst tak ved åkeren",
+  "facts": ["Hus med lyst tak på kanten av den vestre åkeren"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "address": "Tunveien 41",
+  "property": "47/29",
+  "buildings": [
+    {
+      "box": [-2969.4, 357.4, 1.623, 13.6, 9, 3.7, 6.7],
+      "shape": "gable",
+      "wall": "#e2ddcd",
+      "roof": "#aca9a1",
+      "parts": { "plinth": 0.6, "chimneys": [[-1, -0.6, "brick"]] }
+    }
+  ],
+  "replaces": [[-2968.5, 357.5]]
+}

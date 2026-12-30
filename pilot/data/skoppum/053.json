@@ -1,0 +1,30 @@
+{
+  "id": "SKOPPUM-053",
+  "title": "To hus i ett i Adalsveien",
+  "facts": ["To like deler som er bygd sammen med et lite sprang, med hver sin pipe"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "address": "Adalsveien 6",
+  "property": "46/63",
+  "buildings": [
+    {
+      "box": [-2573.8, 399.2, -0.925, 8.4, 8.2, 3.8, 6.6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#aca9a1",
+      "parts": { "plinth": 0.6, "chimneys": [[0, 0, "brick"]] }
+    },
+    {
+      "box": [-2569.0, 392.6, -0.925, 8, 8.2, 3.8, 6.6],
+      "shape": "gable",
+      "wall": "#e2ddcd",
+      "roof": "#aca9a1",
+      "parts": { "plinth": 0.6, "chimneys": [[0, 0, "brick"]] }
+    }
+  ],
+  "replaces": [[-2572.4, 395.6]]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "SKOPPUM-029",
+  "title": "Hvitt hus ved gangstien",
+  "facts": ["Hvitt hus med lyst tak vest for jernbanen, med to små uthus"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Skråfoto fra Widerøe, 17. september 1956 (104657, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 17. september 1956 (104656, Nasjonalbiblioteket, falt i det fri)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggen mot vest"],
+  "basis": "photo",
+  "colours": "Hvitt med lyst tak",
+  "address": "Pauliveien 25",
+  "property": "46/21",
+  "buildings": [
+    {
+      "box": [-2767.0, 620.8, 1.588, 11, 9, 4.3, 7.4],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#aca9a1",
+      "parts": { "plinth": 0.6, "chimneys": [[-0.5, -0.4, "brick"]] },
+      "walls": {
+        "l1": [["F", 0.28, 1.2, 1.5, 1.4], ["F", 0.7, 1.2, 1.5, 1.4]],
+        "g1": [["F", 0.3, 1], ["F", 0.7, 1], ["F", 0.5, 4.5, 1.2, 1.2]],
+        "g-1": [["D", 0.5, 0.5], ["F", 0.5, 4.5, 1.2, 1.2], ["F", 0.2, 1], ["F", 0.8, 1]],
+        "l-1": [["F", 0.25, 1], ["F", 0.75, 1]]
+      }
+    },
+    {
+      "box": [-2788.8, 622.4, 1.658, 6.2, 3.8, 2.2, 3.3],
+      "shape": "gable",
+      "wall": "#6f3230",
+      "roof": "#aca9a1",
+      "isOutbuilding": true
+    },
+    {
+      "box": [-2799.6, 617.6, 0.0, 4, 3.6, 2, 3],
+      "shape": "gable",
+      "wall": "#8b867c",
+      "roof": "#aca9a1",
+      "isOutbuilding": true
+    }
+  ],
+  "garden": {
+    "fences": [[[[-2791.4, 617.8], [-2782.4, 616]], "boards", 1.2]],
+    "trees": [["fruit", -2756.4, 629, 3.5], ["fruit", -2754.4, 612, 3.5], ["fruit", -2777.4, 609, 3.5]]
+  },
+  "replaces": [[-2788.1, 622.3], [-2766.7, 619.9]]
+}

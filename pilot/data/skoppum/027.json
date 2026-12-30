@@ -1,0 +1,77 @@
+{
+  "id": "SKOPPUM-027",
+  "title": "Mørkt hus i funksjonalisme",
+  "facts": [
+    "Mørkt trehus i to etasjer med valmtak, hvite vinduer og et utbygg på hjørnet",
+    "Garasjen bak hadde tak som en pyramide. Hagen hadde bed og steiner mot jernbanen"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Skråfoto fra Widerøe, 20. juni 1951 (32471, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 17. september 1956 (104656, Nasjonalbiblioteket, falt i det fri)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggen mot vest"],
+  "basis": "photo",
+  "colours": "Mørkebrunt med hvite vinduer",
+  "address": "Pauliveien 37",
+  "property": "45/43",
+  "buildings": [
+    {
+      "box": [-2747.0, 742.3, 1.396, 10.2, 9.4, 5.7, 8],
+      "shape": "hip",
+      "wall": "#5a4235",
+      "roof": "#7f7a72",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.8,
+        "chimneys": [[0, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": 0.8,
+            "to": 4.8,
+            "out": 1.5,
+            "high": 5.7,
+            "low": 5.5,
+            "roof": "flat",
+            "wall": "#5a4235",
+            "features": [["F", 0.5, 1.2, 2.2, 1.4], ["F", 0.5, 3.9, 2.2, 1.4]]
+          }
+        ]
+      },
+      "walls": {
+        "g-1": [
+          ["F", 0.25, 1.2, 1.5, 1.5],
+          ["F", 0.72, 1.2, 1, 0.8],
+          ["F", 0.25, 3.9, 1.5, 1.5],
+          ["F", 0.72, 3.9, 1, 0.8]
+        ],
+        "l1": [["F", 0.25, 1.2, 1.2, 1.5], ["F", 0.25, 3.9, 1.2, 1.5]],
+        "g1": [["D", 0.5, 0.6], ["F", 0.8, 3.9, 1.2, 1.2], ["F", 0.2, 3.9, 1.2, 1.2]],
+        "l-1": [["F", 0.3, 1], ["F", 0.7, 1], ["F", 0.3, 3.9, 1.2, 1.2], ["F", 0.7, 3.9, 1.2, 1.2]]
+      }
+    },
+    {
+      "box": [-2750.1, 757.6, 1.431, 6.4, 4.6, 2.6, 4],
+      "shape": "hip",
+      "wall": "#5a4235",
+      "roof": "#8f8c86",
+      "isOutbuilding": true,
+      "walls": { "g-1": [["L", 0.5, 0.1, 2.5, 2.1]], "l1": [["k", 0.5, 1.3]], "l-1": [], "g1": [] }
+    },
+    {
+      "box": [-2723.9, 767.6, 1.396, 7.2, 5.2, 2.2, 3.4],
+      "shape": "gable",
+      "wall": "#8b867c",
+      "roof": "#aca9a1",
+      "isOutbuilding": true
+    }
+  ],
+  "garden": {
+    "beds": [[[[-2740.9, 747.5], [-2726.4, 750]], 1], [[[-2741.4, 744], [-2729.4, 745]], 1]],
+    "rocks": [[-2739.4, 733, 1.6, 1, 0.5, 0.3], [-2744.4, 731.5, 1.3, 0.9, 0.4, 1]],
+    "trees": [["fruit", -2736.4, 738, 4], ["fruit", -2732.4, 741, 4], ["fruit", -2755.4, 733, 4]]
+  },
+  "replaces": [[-2724, 769], [-2750, 758], [-2745.1, 739.4]]
+}

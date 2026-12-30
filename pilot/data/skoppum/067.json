@@ -1,0 +1,23 @@
+{
+  "id": "SKOPPUM-067",
+  "title": "Hus under tak i 1964",
+  "facts": ["Hus med lyse lekter på taket, som om det ble tekket da flyfotoet ble tatt"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "address": "Tunveien 6",
+  "property": "47/1",
+  "buildings": [
+    {
+      "box": [-3072.8, 408.8, 1.885, 11, 9.6, 3.8, 6.8],
+      "shape": "gable",
+      "wall": "#b9a98a",
+      "roof": "#8a7a62",
+      "parts": { "plinth": 0.7, "chimneys": [[0, 0, "brick"]] }
+    }
+  ],
+  "replaces": [[-3069.7, 407.3]]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "SKOPPUM-082",
+  "title": "Hus på nordsiden av veien vestover",
+  "facts": ["Hus med lyst tak mellom trærne, og et uthus øst for det", "Flyfotoet er uskarpt her"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "address": "Pauliveien 49",
+  "property": "45/54",
+  "buildings": [
+    {
+      "box": [-2913.0, 988.6, -0.209, 10, 8, 3.7, 6.7],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#8f8c86",
+      "parts": { "plinth": 0.5, "chimneys": [[0, 0, "brick"]] }
+    },
+    {
+      "box": [-2896.0, 995, 1.047, 7, 4, 2.3, 3.5],
+      "shape": "gable",
+      "wall": "#6f3230",
+      "roof": "#aca9a1",
+      "isOutbuilding": true
+    }
+  ],
+  "garden": { "trees": [["spruce", -2922.4, 994, 12], ["spruce", -2925.4, 984, 12]] },
+  "replaces": [[-2910.1, 991.4]]
+}

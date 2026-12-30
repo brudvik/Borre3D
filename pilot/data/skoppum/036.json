@@ -1,0 +1,33 @@
+{
+  "id": "SKOPPUM-036",
+  "title": "Skytterplanen",
+  "facts": [
+    "Idrettsplassen på Skoppum, åpnet 11. september 1960, sier bygdeboka. Barna feiret 17. mai her",
+    "Målene og den lyse kanten rundt banen er synlige på flyfotoet. Et lite hus sto ved østsiden"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Bygdeboka «Skoppum fram til 1970» (lest, ikke gjengitt)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Hva det lille huset ble brukt til", "Hvor lang banen var, er lest av på bakken"],
+  "basis": "photo",
+  "from": "1960-09-11",
+  "buildings": [
+    {
+      "box": [-2783.0, 806.4, 1.222, 7.4, 4.6, 2.4, 3.6],
+      "shape": "gable",
+      "wall": "#e2ddcd",
+      "roof": "#aca9a1",
+      "isOutbuilding": true
+    }
+  ],
+  "garden": {
+    "goals": [[-2802.6, 826.2, -0.36, 5.4], [-2818.4, 784.6, 2.78, 5.4]],
+    "chalk": [
+      [[[-2813.9, 831], [-2793.9, 823.4], [-2808.9, 781], [-2829.2, 788.2], [-2813.9, 831]], 0.12],
+      [[[-2821.6, 809.6], [-2801.4, 802.2]], 0.12]
+    ]
+  },
+  "replaces": [[-2784, 807]]
+}
