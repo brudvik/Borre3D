@@ -1,0 +1,23 @@
+{
+  "id": "SKOPPUM-076",
+  "title": "Langhus øst for Anemoneveien",
+  "facts": ["Langt, lavt hus på skrå i terrenget, med hele den lyse takflaten mot sørøst"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene, vinduene og fargene er antatt"],
+  "basis": "map",
+  "address": "Anemoneveien 10",
+  "property": "46/101",
+  "buildings": [
+    {
+      "box": [-2567.6, 563.8, 0.716, 19, 10, 3.2, 5.8],
+      "shape": "gable",
+      "wall": "#e2ddcd",
+      "roof": "#8f8c86",
+      "parts": { "plinth": 0.5, "chimneys": [[-3, 0, "brick"], [4, 0, "brick"]] }
+    }
+  ],
+  "replaces": [[-2572, 564], [-2572, 564]]
+}
