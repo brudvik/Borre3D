@@ -1,0 +1,291 @@
+{
+  "id": "HORTEN-194",
+  "title": "Storgata 58, O. Just-Olsen radio og fjernsyn",
+  "facts": [
+    "Lang murgård med teglrødt tak, fire svarte piper og en rød svalgang med seks brune dører mot bakgården",
+    "O. Just-Olsen A/S solgte radio, fjernsyn og elektriske artikler, og var den butikken i strøket som averterte mest",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ce96ae132965664a304eead402c5d1d3)",
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/992d20ff1491330e15072f21a295b5cb)",
+    "Gjengangeren 13. februar 1964 (nb.no)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Når huset ble bygd",
+    "Forsiden mot Storgata. Bildene viser bare baksiden",
+    "Skiltene er tegnet etter navnet i annonsene. Ingen bilder viser hvordan de så ut"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1448.6,
+        3211.5,
+        1,
+        27.4,
+        16.8,
+        6.8,
+        11.6
+      ],
+      "shape": "gable",
+      "wall": "#ddd6c5",
+      "roof": "#865245",
+      "street": "l-1",
+      "parts": {
+        "plinth": 0.4,
+        "chimneys": [
+          [
+            -12.6,
+            0,
+            "dark"
+          ],
+          [
+            -4.3,
+            0.4,
+            "dark"
+          ],
+          [
+            1.1,
+            0.4,
+            "dark"
+          ],
+          [
+            6.5,
+            0.4,
+            "dark"
+          ]
+        ],
+        "wallKind": 5,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -9.8,
+            "to": -4,
+            "out": 3,
+            "high": 5.1,
+            "low": 5.1,
+            "roof": "flat",
+            "features": [
+              [
+                "T",
+                0.55,
+                1.2,
+                1.6,
+                1.3
+              ],
+              [
+                "T",
+                0.55,
+                3.4,
+                1.5,
+                1.3
+              ]
+            ]
+          },
+          {
+            "face": "l",
+            "from": 5.6,
+            "to": 8.4,
+            "out": 2,
+            "high": 2.7,
+            "low": 2.7,
+            "roof": "flat",
+            "features": [
+              [
+                "T",
+                0.5,
+                1.3,
+                0.7,
+                0.8
+              ]
+            ]
+          }
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                3.9,
+                1.6,
+                1.3,
+                [
+                  2,
+                  5,
+                  8,
+                  11,
+                  14,
+                  17,
+                  20,
+                  23,
+                  25.6
+                ]
+              ],
+              [
+                5.95,
+                0.7,
+                1,
+                [
+                  3.5,
+                  8,
+                  12.5,
+                  17,
+                  21.5,
+                  25.5
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 3,
+              "goods": "electrical",
+              "wood": "#4f5a60",
+              "openings": [
+                [
+                  "W",
+                  0.6,
+                  4.6
+                ],
+                [
+                  "D",
+                  5,
+                  6
+                ],
+                [
+                  "W",
+                  6.4,
+                  10.4
+                ],
+                [
+                  "W",
+                  10.8,
+                  13.4
+                ],
+                [
+                  "D",
+                  14,
+                  15
+                ],
+                [
+                  "D",
+                  16.4,
+                  17.4
+                ],
+                [
+                  "W",
+                  18,
+                  21.6
+                ],
+                [
+                  "W",
+                  22.2,
+                  26.6
+                ]
+              ]
+            },
+            "signs": [
+              [
+                "O. JUST-OLSEN A/S",
+                0.8,
+                8.4,
+                3.1,
+                0.6,
+                "#1f3f63",
+                "#f1eee6"
+              ],
+              [
+                "RADIO  TV",
+                9,
+                13.4,
+                3.1,
+                0.6,
+                "#a3262c",
+                "#f2ecdf",
+                "plain"
+              ]
+            ]
+          },
+          "l1": {
+            "floors": [
+              [
+                1.3,
+                1.1,
+                1.5,
+                [
+                  2.4,
+                  24.9
+                ]
+              ],
+              [
+                3.7,
+                1.4,
+                1,
+                [
+                  2.4,
+                  10.9,
+                  14,
+                  16.2,
+                  18.5,
+                  22,
+                  24.9
+                ]
+              ],
+              [
+                5.85,
+                0.75,
+                0.8,
+                [
+                  2.6,
+                  11.5,
+                  13.9,
+                  16.4,
+                  18.8,
+                  21.4,
+                  25
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "canopies": [
+              [
+                9.7,
+                22,
+                2.85,
+                1.6,
+                "#8d3a35"
+              ]
+            ],
+            "panels": [
+              [
+                9.7,
+                22,
+                2.85,
+                3.05,
+                "#8d3a35"
+              ]
+            ],
+            "shop": {
+              "high": 2.6,
+              "wood": "#6b4a38",
+              "openings": [
+                [
+                  "D",
+                  12,
+                  12.9
+                ],
+                [
+                  "D",
+                  19,
+                  19.9
+                ]
+              ]
+            }
+          },
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    }
+  ]
+}
