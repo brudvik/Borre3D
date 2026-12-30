@@ -1,0 +1,211 @@
+{
+  "id": "HORTEN-287",
+  "title": "Storgata 143, lite hus med blek vegg",
+  "facts": [
+    "Lite trehus med blekgrønne vegger og brunt tak, uthus med gavl like bak og en høy gran i hagen",
+    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/8d5f2520e5b49c4deeaadb2f4f569e81)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Sidene som ikke synes på bildene, er antatt"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        914.8,
+        2443.6,
+        0.67,
+        10,
+        8.4,
+        3.5,
+        6.9
+      ],
+      "shape": "gable",
+      "wall": "#dfe4d8",
+      "roof": "#6b4c46",
+      "street": "l1",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [
+          [
+            -0.4,
+            -0.8,
+            "brick"
+          ]
+        ],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  1.9,
+                  8.1
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.6,
+              "wood": "#6b4a38",
+              "openings": [
+                [
+                  "D",
+                  4.5,
+                  5.5
+                ]
+              ]
+            }
+          },
+          "l1": {
+            "floors": [
+              [
+                1.6,
+                1.2,
+                1.4,
+                [
+                  2.8,
+                  7.6
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.4,
+                  6.0
+                ]
+              ],
+              [
+                3.9,
+                1.2,
+                1.05,
+                [
+                  4.2
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [
+              [
+                1.0,
+                1.1,
+                1.4,
+                [
+                  2.4,
+                  6.0
+                ]
+              ],
+              [
+                3.9,
+                1.2,
+                1.05,
+                [
+                  4.2
+                ]
+              ]
+            ],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    },
+    {
+      "box": [
+        910.6,
+        2453,
+        -0.75,
+        7,
+        5,
+        2.7,
+        4.8
+      ],
+      "shape": "gable",
+      "wall": "#dfe2d6",
+      "roof": "#724e43",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.5,
+        "chimneys": [],
+        "fronts": {
+          "l-1": {
+            "floors": [
+              [
+                1.0,
+                1,
+                0.9,
+                [
+                  2
+                ]
+              ]
+            ],
+            "frame": "#efebe0",
+            "shop": {
+              "high": 2.1,
+              "wood": "#6b4a38",
+              "openings": [
+                [
+                  "D",
+                  4.3,
+                  5.3
+                ]
+              ]
+            }
+          },
+          "l1": {},
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      [
+        "spruce",
+        903.6,
+        2451.6,
+        8
+      ],
+      [
+        "appleInBloom",
+        898,
+        2458.6,
+        7
+      ]
+    ],
+    "fences": [
+      [
+        [
+          [
+            922.8,
+            2443
+          ],
+          [
+            907.6,
+            2430
+          ]
+        ],
+        "boards",
+        0.9
+      ]
+    ]
+  }
+}
