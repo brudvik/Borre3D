@@ -1,0 +1,265 @@
+{
+  "id": "HORTEN-069",
+  "title": "Teglgården ved havna",
+  "facts": [
+    "Leiegård i rød tegl med tre etasjer og bånd i gul tegl. Den hadde fire små balkonger mot gata, og en av dem var blå i 1960",
+    "Tegnet etter Widerøes fargefoto fra 1960"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/09b6c5d0b2fa94ab481c8d31662d5709)",
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/32de14efc54d0adec60b6232e666e077)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": [
+    "Hvem som bodde i huset, og hva det ble brukt til",
+    "Når huset ble bygd",
+    "Baksiden"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [
+        1804.2,
+        3380.7,
+        0.948,
+        19,
+        11,
+        11.6,
+        16
+      ],
+      "shape": "gable",
+      "wall": "#8a4238",
+      "roof": "#45454c",
+      "street": "l1",
+      "parts": {
+        "wallKind": 6,
+        "plinth": 0.6,
+        "chimneys": [
+          [
+            -5,
+            0,
+            "brick"
+          ],
+          [
+            4,
+            -1,
+            "brick"
+          ]
+        ],
+        "fronts": {
+          "l1": {
+            "frame": "#d3ad66",
+            "floors": [
+              [
+                1.7,
+                1.75,
+                1.05,
+                [
+                  6.2,
+                  8.1,
+                  10.9,
+                  12.8
+                ],
+                "arch"
+              ],
+              [
+                5.3,
+                1.75,
+                1.05,
+                [
+                  6.2,
+                  8.1,
+                  10.9,
+                  12.8
+                ],
+                "arch"
+              ],
+              [
+                8.8,
+                1.75,
+                1.05,
+                [
+                  6.2,
+                  8.1,
+                  10.9,
+                  12.8
+                ],
+                "arch"
+              ],
+              [
+                4.95,
+                2.2,
+                1.15,
+                [
+                  2.6,
+                  16.6
+                ],
+                "arch"
+              ],
+              [
+                8.45,
+                2.2,
+                1.15,
+                [
+                  2.6,
+                  16.6
+                ],
+                "arch"
+              ],
+              [
+                1.5,
+                2,
+                1.15,
+                [
+                  16.6
+                ],
+                "arch"
+              ]
+            ],
+            "bands": [
+              4.05,
+              7.75
+            ],
+            "cornice": true,
+            "shop": {
+              "high": 2.9,
+              "wood": "#4a3024",
+              "openings": [
+                [
+                  "D",
+                  2,
+                  3.2
+                ]
+              ]
+            },
+            "balconies": [
+              [
+                2.6,
+                4.8,
+                2
+              ],
+              [
+                16.6,
+                4.8,
+                2
+              ],
+              [
+                2.6,
+                8.3,
+                2
+              ],
+              [
+                16.6,
+                8.3,
+                2
+              ]
+            ]
+          },
+          "g-1": {
+            "frame": "#cfc6b2",
+            "floors": [
+              [
+                1.7,
+                1.6,
+                0.95,
+                [
+                  3,
+                  7.5
+                ]
+              ],
+              [
+                5.3,
+                1.6,
+                0.95,
+                [
+                  3,
+                  7.5
+                ]
+              ],
+              [
+                8.8,
+                1.6,
+                0.95,
+                [
+                  3,
+                  7.5
+                ]
+              ],
+              [
+                12.2,
+                1.2,
+                0.8,
+                [
+                  4.4,
+                  6.6
+                ]
+              ]
+            ]
+          },
+          "g1": {
+            "frame": "#cfc6b2",
+            "floors": [
+              [
+                1.7,
+                1.6,
+                0.95,
+                [
+                  3.5
+                ]
+              ],
+              [
+                5.3,
+                1.6,
+                0.95,
+                [
+                  3.5
+                ]
+              ],
+              [
+                8.8,
+                1.6,
+                0.95,
+                [
+                  3.5
+                ]
+              ],
+              [
+                12.2,
+                1.2,
+                0.8,
+                [
+                  4.4,
+                  6.6
+                ]
+              ]
+            ]
+          },
+          "l-1": {
+            "frame": "#cfc6b2",
+            "floors": [
+              [
+                1.7,
+                1.6,
+                0.95,
+                6
+              ],
+              [
+                5.3,
+                1.6,
+                0.95,
+                6
+              ],
+              [
+                8.8,
+                1.6,
+                0.95,
+                6
+              ]
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
