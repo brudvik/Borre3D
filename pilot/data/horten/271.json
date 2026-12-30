@@ -9,36 +9,18 @@
     "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/df7647f9708926c7d1c8e8a5c57f3ef5)",
     "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
   ],
-  "missing": [
-    "Husnummeret",
-    "Når huset ble bygd",
-    "Sidene som ikke synes på bildene, er antatt"
-  ],
+  "missing": ["Husnummeret", "Når huset ble bygd", "Sidene som ikke synes på bildene, er antatt"],
   "basis": "drawn",
   "buildings": [
     {
-      "box": [
-        1071.8,
-        2563.4,
-        0.95,
-        12,
-        9.2,
-        3.8,
-        8.2
-      ],
+      "box": [1071.8, 2563.4, 0.95, 12, 9.2, 3.8, 8.2],
       "shape": "gable",
       "wall": "#e4e3da",
       "roof": "#6e4f46",
       "parts": {
         "boarded": true,
         "plinth": 0.5,
-        "chimneys": [
-          [
-            2,
-            -0.4,
-            "brick"
-          ]
-        ],
+        "chimneys": [[2, -0.4, "brick"]],
         "annexes": [
           {
             "face": "g",
@@ -48,88 +30,30 @@
             "high": 3.6,
             "low": 2.8,
             "roof": "lean",
-            "features": [
-              [
-                "T",
-                0.6,
-                1,
-                1.3,
-                1
-              ]
-            ]
+            "features": [["T", 0.6, 1, 1.3, 1]],
+            "back": true
           }
         ],
         "fronts": {
           "l-1": {
-            "floors": [
-              [
-                1.0,
-                1.1,
-                1.4,
-                [
-                  1.9,
-                  6.0,
-                  10.1
-                ]
-              ]
-            ],
+            "floors": [[1.0, 1.1, 1.4, [1.9, 6.0, 10.1]]],
             "frame": "#efebe0"
           },
           "l1": {
-            "floors": [
-              [
-                1.0,
-                1.1,
-                1.4,
-                [
-                  4,
-                  9.4
-                ]
-              ]
-            ],
+            "floors": [[1.0, 1.1, 1.4, [4, 9.4]]],
             "frame": "#6e3a38"
           },
           "g1": {
             "floors": [
-              [
-                1.0,
-                1.1,
-                1.4,
-                [
-                  2.4,
-                  6.8
-                ]
-              ],
-              [
-                3.9,
-                1.2,
-                1.05,
-                [
-                  4.6
-                ]
-              ]
+              [1.0, 1.1, 1.4, [2.4, 6.8]],
+              [3.9, 1.2, 1.05, [4.6]]
             ],
             "frame": "#efebe0"
           },
           "g-1": {
             "floors": [
-              [
-                1.0,
-                1.1,
-                1.4,
-                [
-                  2.4,
-                  6.8
-                ]
-              ],
-              [
-                3.9,
-                1.2,
-                1.05,
-                [
-                  4.6
-                ]
-              ]
+              [1.0, 1.1, 1.4, [2.4, 6.8]],
+              [3.9, 1.2, 1.05, [4.6]]
             ],
             "frame": "#efebe0"
           }
