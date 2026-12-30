@@ -241,26 +241,27 @@ export function buildWivestadFront() {
   // the part of the shop nearest the crossroads: two display windows under the sign
   const xs = (a0 + w + L / 2) / 2;
   box(L / 2 - a0 - w, eaves - 0.1, 0.06, wallPaint, xs, 0, -B / 2 - 0.04);
-  for (const e of [-0.82, 0.82]) windowPane('l', xs + e, 0.6, 1.85, 1.2, -B / 2 - 0.06, 1);
-  const sk = canvasTexture(1024, 176, (c, W, H) => {
+  for (const e of [-0.82, 0.82]) windowPane('l', xs + e, 0.45, 1.68, 1.2, -B / 2 - 0.06, 1);
+  // the sign hangs right over the windows, clear of the eaves, as in the photo
+  const sk = canvasTexture(1024, 134, (c, W, H) => {
     c.fillStyle = '#2b2622';
     c.fillRect(0, 0, W, H);
     c.strokeStyle = '#cfc6ae';
-    c.lineWidth = 8;
-    c.strokeRect(12, 12, W - 24, H - 24);
+    c.lineWidth = 6;
+    c.strokeRect(9, 9, W - 18, H - 18);
     c.fillStyle = '#ece4cc';
-    c.font = '600 92px Georgia,serif';
+    c.font = '600 88px Georgia,serif';
     c.textAlign = 'center';
     c.textBaseline = 'middle';
     c.fillText('HARALD WIVESTAD', W / 2, H / 2 + 5, W - 90);
   });
-  box(3.15, 0.54, 0.06, darkMat, xs, 2.03, -B / 2 - 0.12);
+  box(3.3, 0.43, 0.06, darkMat, xs, 1.83, -B / 2 - 0.16);
   const o = addPart(
-    new THREE.PlaneGeometry(3.15, 0.54),
+    new THREE.PlaneGeometry(3.3, 0.43),
     standardMaterial({ map: sk }),
     xs,
-    2.3,
-    -B / 2 - 0.155,
+    2.045,
+    -B / 2 - 0.195,
   );
   o.rotation.y = Math.PI;
   for (const a of [-1.2, 1.1]) box(0.55, 1.3, 0.55, paint('#4d3f3b'), a, ridge - 0.35, 0);
