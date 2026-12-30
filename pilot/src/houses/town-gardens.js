@@ -17,10 +17,14 @@ import { buildBellFrame } from './belfries.js';
 import { buildGardenDetails } from './garden-details.js';
 import { sharedTile } from './house-types.js';
 import { buildHotbeds, buildTownGlasshouse } from './market-gardens.js';
+import { stringPoleLine } from './pole-lines.js';
 import { TOWN } from './town-records.js';
 
 /** White boards of a fence, standing close together. */
 const FENCE_BOARDS = paint('#e6e4da', { kind: 1 });
+
+/** Wire between the posts around the fields. */
+const FENCE_WIRE = paint('#77746c');
 
 /** Whitewashed walls along the streets. */
 const STREET_WALL = paint('#dcdad0', { kind: 5 });
@@ -43,8 +47,8 @@ for (const { garden } of TOWN) {
   SCENE.bushes.push(...(garden?.bushes ?? []));
 }
 
-// berry bushes and other bushes in rows around Kirkebakken
-for (const [i, [line, step, high]] of DATA.plots.bushRows.entries()) {
+// berry bushes and other bushes in rows around Kirkebakken, and those along the brook at Skoppum
+for (const [i, [line, step, high]] of [...DATA.plots.bushRows, ...DATA['skoppum-land'].bushRows].entries()) {
   const random = createRandom(6400 + i);
   walkAlong(
     line,
@@ -57,8 +61,8 @@ for (const [i, [line, step, high]] of DATA.plots.bushRows.entries()) {
  * One length of a fence.
  *
  * @param {Object} build - builder that stands on the ground in the middle of the length
- * @param {string} kind - `boards`, `pickets`, `rail`, `grey`, `dark`, `masonry`, `footing` or `capped`, pickets on
- *   a wall
+ * @param {string} kind - `boards`, `pickets`, `rail`, `grey`, `dark`, `masonry`, `footing`, `wire`, `guards`,
+ *   stones beside a road, or `capped`, pickets on a wall
  * @param {number} long - metres
  * @param {number} high - metres
  * @param {string} [colour] - of the paint, when it is not white
@@ -72,6 +76,12 @@ function addFenceLength(build, kind, long, high, colour) {
     build.box(long + 0.04, 1.6, 0.3, RETAINING_WALL, 0, -1.55, 0);
     build.box(long + 0.04, 0.06, 0.36, RETAINING_WALL, 0, 0.04, 0);
   }
+  if (kind == 'wire') {
+    build.box(0.1, high + 0.45, 0.1, GREY_BOARDS, -long / 2, -0.4, 0);
+    for (const at of [0.35, 0.65, 0.95]) build.box(long, 0.016, 0.016, FENCE_WIRE, 0, high * at, 0.055);
+    return null;
+  }
+  if (kind == 'guards') return build.box(0.3, high + 0.4, 0.26, foundationStone, 0, -0.4, 0);
   if (kind == 'footing') return build.box(long + 0.04, high + 0.5, 0.45, FOOTING, 0, -0.5, 0);
   const wood = colour ? paint(colour, { kind: 1 }) : kind == 'grey' ? GREY_BOARDS : whitePaint;
   build.box(0.11, high + 0.45, 0.11, wood, -long / 2, -0.4, 0);
@@ -165,7 +175,8 @@ function setUpPump([x, y, angle]) {
  */
 export function buildTownGardens() {
   const hedges = [...DATA.plots.hedges];
-  DATA.plots.fences.forEach(buildTownFence);
+  [...DATA.plots.fences, ...DATA['skoppum-land'].fences].forEach(buildTownFence);
+  DATA['skoppum-land'].poleLines.forEach(stringPoleLine);
   for (const { garden = {} } of TOWN) {
     garden.fences?.forEach(buildTownFence);
     garden.flagpoles?.forEach(raiseFlagpole);

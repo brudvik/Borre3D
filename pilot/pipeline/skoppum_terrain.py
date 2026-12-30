@@ -5,6 +5,7 @@ heights have the openings of the two underpasses and the cutting at the bridge. 
 """
 from functools import lru_cache
 
+import cv2
 import numpy as np
 from scipy.spatial import cKDTree
 
@@ -84,7 +85,11 @@ def skoppum_ground():
     close = cKDTree(beds).query(np.c_[AREA.west + columns, AREA.north - rows])[0] < TRACK_ROOM
     heights[rows[close], columns[close]] = before[rows[close], columns[close]]
     for place in config["levelled"]:
-        heights[AREA.polygon(place["area"]) > .5] = place["level"]
+        inside = AREA.polygon(place["area"]) > .5
+        if "slope" in place:  # the hillside behind it was dug away
+            away = cv2.distanceTransform((~inside).astype(np.uint8), cv2.DIST_L2, 5)
+            heights = np.minimum(heights, place["level"] + away * place["slope"])
+        heights[inside] = place["level"]
     bridges = []
     for bridge in config["bridges"]:
         road = roads[bridge["road"]][0][:3]

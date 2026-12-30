@@ -1,5 +1,5 @@
 /**
- * @file High grass, cow parsley and nettles along the road to Steinbrygga and at the foot of the
+ * @file High grass, cow parsley and nettles along the roads to Steinbrygga and to Skoppum and at the foot of the
  * stone walls, and lyme grass at the beach.
  *
  * The aerial photo of 18 May 1964 shows where it was high and rough beside the road (pipeline/config/verges.json).
@@ -51,7 +51,8 @@ function putPlant(plants, place, x, y, isClear = false) {
  * Plants a strip along a line.
  *
  * @param {Array[]} plants - as in putPlant
- * @param {Object} strip - from data/verges.json: line, reach from the line in metres, spacing, and whether both sides
+ * @param {Object} strip - from data/verges.json or skoppum-land.json: line, reach from the line in metres, spacing, and
+ *   whether both sides
  */
 function plantStrip(plants, { line, reach: [near, far], bothSides, plants: place, spacing }) {
   for (let i = 1; i < line.length; i++) {
@@ -127,7 +128,7 @@ function plantFootOfWall(plants, line) {
  */
 export function plantVerges() {
   const plants = [];
-  for (const strip of DATA.verges.strips) plantStrip(plants, strip);
+  for (const strip of [...DATA.verges.strips, ...DATA['skoppum-land'].verges]) plantStrip(plants, strip);
   for (const place of DATA.verges.rough) plantOutline(plants, place);
   for (const line of [...SCENE.stoneWalls, ...SCENE.parkWalls]) plantFootOfWall(plants, line);
   growPlants(plants, VERGE_SIGHT, 0.12);

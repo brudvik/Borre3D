@@ -29,6 +29,7 @@ WOOD_SAMPLE = -2878, 64, -2768, 152  # west, south, east and north of a piece of
 SPACING = 2  # metres between the points of the tiles
 FINE = .5  # the same at the bridges
 MAX_TREES = 8500
+VERGES_WEST_OF = -470  # metres: farther east, the step ``verges`` takes over
 SHADOW = -7, 7  # metres east and north from a tree or a house to its shadow in the photo
 BARE_GRAVEL = np.array([0, 131, 137], "f4")
 
@@ -129,6 +130,24 @@ def _find_trees(config, image, woods, shadows, roads, rng):
     return trees
 
 
+def _verges(config):
+    """The strips of high grass: along the way from Borre, along the brook, and beside every other road."""
+    roads = own_roads()
+    lines = {name: line for name, line, _, _ in roads}
+    strips = list(config["verges"])
+    named = {strip.get("road") for strip in strips}
+    for name, line, width, _ in roads:
+        if name not in named:
+            reach = [round(width / 2 + out, 2) for out in config["roadside"]["beyond"]]
+            strips.append(dict(config["roadside"], line=line, reach=reach, bothSides=True))
+    for strip in strips:
+        points, _ = dense(lines[strip["road"]] if "road" in strip else strip["line"])
+        if len(points) > 4:
+            yield {"line": np.round(points[points[:, 0] < VERGES_WEST_OF][::4], 1).tolist(),
+                   "bothSides": "road" in strip or strip.get("bothSides", False),
+                   **{key: strip[key] for key in ("reach", "plants", "spacing")}}
+
+
 def _clear_scene(config):
     """Take the simple trees out of data/scene.json where the tiles lie. Write it only if something goes.
 
@@ -186,6 +205,7 @@ def run():
     trees = _find_trees(config, image, woods, shadows, roads, rng)
     write_json(DATA / "skoppum-land.json", dict(
         tiles=tiles, bridges=[bridge for bridge, _ in bridges], trees=trees,
-        ponds=[{key: pond[key] for key in ("name", "level", "outline")} for pond in config["ponds"]]))
+        ponds=[{key: pond[key] for key in ("name", "level", "outline")} for pond in config["ponds"]],
+        verges=list(_verges(config)), **{name: config[name] for name in ("fences", "bushRows", "poleLines")}))
     print(f"{len(tiles)} tiles and {len(trees)} trees at Skoppum")
     return image, woods

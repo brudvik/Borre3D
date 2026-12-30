@@ -103,7 +103,7 @@ function raiseGatepost([x, y, angle, high]) {
  *
  * @param {number[]} pole - metres east and north, and the height
  */
-function raiseTelephonePole([x, y, high]) {
+export function raiseTelephonePole([x, y, high]) {
   const build = createBuilder(x, y, groundHeight(x, y), 0.3, sharedTile(x, y));
   build.add(new THREE.CylinderGeometry(0.08, 0.13, high + 0.5, 8), PLAIN_WOOD, 0, high / 2 - 0.25, 0);
   for (const [i, down] of [0.2, 0.45, 0.7, 0.95].entries()) {
