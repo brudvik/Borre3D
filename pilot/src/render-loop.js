@@ -5,6 +5,7 @@ import { aimFarShadows, endFarShadows } from './core/far-shadows.js';
 import { SCENE, byId, vec3 } from './core/helpers.js';
 import { updateIndoorLight } from './core/indoor-light.js';
 import { camera, isMobile, reducedMotion, renderer, scene, sunLight } from './core/stage.js';
+import { leaveOutSmallThings } from './core/small-things.js';
 import { state } from './core/state.js';
 import { groundHeight } from './core/terrain.js';
 import { showGrass } from './ground/grass.js';
@@ -143,6 +144,7 @@ export function renderFrame(now) {
   updateClocks();
   updateTraffic(dt);
   updateLife(dt);
+  leaveOutSmallThings(camera.position, scene.fog.far);
   aimSun();
   updateTown(camera.position);
   updateStones(camera.position);
