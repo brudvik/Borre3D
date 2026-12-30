@@ -1,0 +1,227 @@
+{
+  "id": "SKOPPUM-090",
+  "title": "Skoppum gård, søndre tun",
+  "facts": [
+    "Hvitt hovedhus med gavl midt på fronten, et mindre hvitt hus ved siden av og en rød låve med tverrfløy",
+    "Låven hadde en buet, hvit port mot nord og lys platetekking på det lave skuret mot øst",
+    "Dyrkingsjordene gikk ned mot Sandedammen"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Skråfoto fra Widerøe, 17. september 1956 (104657, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 17. september 1956 (104656, Nasjonalbiblioteket, falt i det fri)",
+    "Skråfoto fra Widerøe, 3. september 1956 (103139, Nasjonalbiblioteket, falt i det fri)",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Veggene mot vest"],
+  "basis": "photo",
+  "colours": "Hvite hus og rød låve",
+  "address": "Tokerødveien 3",
+  "property": "45/1",
+  "buildings": [
+    {
+      "box": [-2312.0, 692.4, 1.466, 15.4, 9.2, 4.1, 7.8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#7a5243",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[-1.6, 0.2, "brick"], [1.8, 0.2, "brick"]],
+        "wings": [
+          {
+            "from": -2.4,
+            "to": 2.4,
+            "out": 0.4,
+            "eave": 5.4,
+            "ridge": 7.7,
+            "features": [
+              ["T", 0.3, 4, 1.1, 1.4],
+              ["T", 0.7, 4, 1.1, 1.4],
+              ["T", 0.3, 1.1, 1.1, 1.6],
+              ["T", 0.7, 1.1, 1.1, 1.6]
+            ]
+          },
+          {
+            "back": true,
+            "from": -2.6,
+            "to": 2.6,
+            "out": 3,
+            "eave": 4.1,
+            "ridge": 7.5,
+            "features": [["T", 0.5, 4.3, 1.1, 1.4], ["D", 0.3, 0.5], ["T", 0.7, 1]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["T", 0.13, 1.1, 1.1, 1.6], ["T", 0.87, 1.1, 1.1, 1.6]],
+        "g1": [
+          ["G", 0.5, 4.4, 1.4, 1.5],
+          ["k", 0.2, 4.3, 0.5, 0.8],
+          ["k", 0.8, 4.3, 0.5, 0.8],
+          ["T", 0.27, 1.1, 1.1, 1.6],
+          ["T", 0.73, 1.1, 1.1, 1.6]
+        ],
+        "g-1": [["T", 0.27, 1.1, 1.1, 1.6], ["T", 0.73, 1.1, 1.1, 1.6], ["T", 0.5, 4.4, 1.1, 1.4]],
+        "l-1": [["T", 0.13, 1], ["T", 0.87, 1]]
+      }
+    },
+    {
+      "box": [-2319.8, 706.2, -0.244, 10, 7.2, 3.1, 6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#6b4a40",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.4,
+        "chimneys": [[0, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": 1.4,
+            "to": 4.6,
+            "out": 3.4,
+            "high": 3.2,
+            "low": 2.4,
+            "roof": "lean",
+            "features": [["D", 0.5, 0.3]]
+          }
+        ]
+      },
+      "walls": {
+        "g1": [["G", 0.5, 3.5, 1.9, 1.4], ["T", 0.3, 1], ["T", 0.7, 1]],
+        "l-1": [["T", 0.7, 1], ["T", 0.3, 1]],
+        "g-1": [["T", 0.5, 1]],
+        "l1": [["T", 0.25, 1]]
+      }
+    },
+    {
+      "box": [-2313.0, 731.8, 1.466, 28.6, 14.8, 6.7, 11.8],
+      "shape": "gable",
+      "wall": "#6e2f2c",
+      "roof": "#80503f",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.7,
+        "chimneys": [],
+        "wings": [
+          {
+            "from": -4.2,
+            "to": 6.6,
+            "out": 8.8,
+            "eave": 6.7,
+            "ridge": 11.2,
+            "features": [
+              ["X", 0.2, 5.2, 0.8, 1.1, "#e9e6db"],
+              ["X", 0.5, 5.2, 0.8, 1.1, "#e9e6db"],
+              ["X", 0.8, 5.2, 0.8, 1.1, "#e9e6db"],
+              ["X", 0.36, 7.4, 0.8, 1.1, "#e9e6db"],
+              ["F", 0.62, 7.4, 0.7, 0.9]
+            ]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -7.2,
+            "to": 4,
+            "out": 4.6,
+            "high": 5.4,
+            "low": 3.6,
+            "roof": "lean",
+            "features": [["L", 0.68, 0.4, 3.2, 3]]
+          },
+          {
+            "face": "l",
+            "back": true,
+            "from": -8.4,
+            "to": 5.4,
+            "out": 3.6,
+            "high": 4,
+            "low": 2.6,
+            "roof": "lean",
+            "features": [["L", 0.3, 0.1, 2.2, 2], ["k", 0.7, 1.4]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["X", 0.06, 5.2, 0.8, 1.1, "#e9e6db"],
+          ["X", 0.2, 5.2, 0.8, 1.1, "#e9e6db"],
+          ["K", 0.1, 1, 0.9, 1.2],
+          ["D", 0.22, 0.1],
+          ["X", 0.92, 5.2, 0.8, 1.1, "#e9e6db"]
+        ],
+        "g1": [
+          ["X", 0.3, 8, 0.8, 1.1, "#e9e6db"],
+          ["X", 0.6, 8, 0.8, 1.1, "#e9e6db"],
+          ["X", 0.12, 5.6, 0.8, 1.1, "#e9e6db"],
+          ["X", 0.78, 5.6, 0.8, 1.1, "#e9e6db"]
+        ],
+        "g-1": [
+          ["X", 0.2, 5.2, 0.8, 1.1, "#e9e6db"],
+          ["X", 0.4, 5.2, 0.8, 1.1, "#e9e6db"],
+          ["X", 0.6, 5.2, 0.8, 1.1, "#e9e6db"],
+          ["X", 0.8, 5.2, 0.8, 1.1, "#e9e6db"],
+          ["X", 0.42, 8, 0.8, 1.1, "#e9e6db"],
+          ["X", 0.58, 8, 0.8, 1.1, "#e9e6db"],
+          ["L", 0.5, 0.1, 3, 3]
+        ],
+        "l-1": [
+          ["X", 0.1, 5.4, 0.8, 1.1, "#e9e6db"],
+          ["X", 0.3, 5.4, 0.8, 1.1, "#e9e6db"],
+          ["X", 0.5, 5.4, 0.8, 1.1, "#e9e6db"],
+          ["X", 0.7, 5.4, 0.8, 1.1, "#e9e6db"],
+          ["X", 0.9, 5.4, 0.8, 1.1, "#e9e6db"]
+        ]
+      }
+    },
+    {
+      "box": [-2294.2, 734, -1.676, 10.2, 3.6, 2.4, 3.7],
+      "shape": "lean",
+      "wall": "#6e2f2c",
+      "roof": "#c4c1b8",
+      "isOutbuilding": true,
+      "parts": { "chimneys": [] },
+      "walls": { "l1": [], "l-1": [["k", 0.3, 1.2]], "g1": [], "g-1": [["D", 0.5, 0.1]] }
+    },
+    {
+      "box": [-2349.2, 652.4, 0.0, 12.6, 9, 3.6, 6.4],
+      "shape": "gable",
+      "wall": "#6e2f2c",
+      "roof": "#6b4a40",
+      "isOutbuilding": true,
+      "walls": {
+        "g1": [["X", 0.5, 4, 0.8, 1.1, "#e9e6db"], ["k", 0.3, 1.4]],
+        "l1": [["L", 0.4, 0.1, 2.8, 2.7]],
+        "l-1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-2355.4, 663.6, -0.052, 8.4, 5, 2.4, 4],
+      "shape": "gable",
+      "wall": "#6e2f2c",
+      "roof": "#6b4a40",
+      "isOutbuilding": true
+    }
+  ],
+  "garden": {
+    "poles": [[-2291.0, 749.5, 8.5]],
+    "flagpoles": [[-2327.2, 700, 9]],
+    "trees": [
+      ["fruit", -2299.4, 689, 5],
+      ["fruit", -2295.4, 696, 5],
+      ["fruit", -2302.4, 680, 5],
+      ["fruit", -2309.4, 677, 5],
+      ["fruit", -2317.4, 680, 5],
+      ["fruit", -2295.4, 683, 5],
+      ["fruit", -2323.4, 686, 5],
+      ["fruit", -2289.4, 692, 5],
+      ["broadleaf", -2340.4, 664, 8],
+      ["broadleaf", -2336.4, 656, 8]
+    ],
+    "bushes": [["bush", -2335.4, 668, 2], ["bush", -2330.4, 664, 1.8]]
+  },
+  "replaces": [[-2314.4, 732.3], [-2324, 706], [-2313, 695.3], [-2356, 664], [-2349, 651]]
+}
