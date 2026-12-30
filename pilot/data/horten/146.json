@@ -1,0 +1,65 @@
+{
+  "id": "HORTEN-146",
+  "title": "Den lange, hvite murgården ved bussgården",
+  "facts": [
+    "Langt, hvitt bygg i to etasjer med lavt, blågrått tak. Nede var det smårutede vinduer og en stor port, som i et verksted",
+    "I gården bak sto det blå busser og røde og hvite fat i september 1964",
+    "Tegnet etter Widerøes fargefoto fra 30. september 1964, og målt i flyfotoet fra 18. mai 1964"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Fargefoto fra Widerøe, 30. september 1964 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/239b5e818f05ce2fc40135a8da9c3c91)"
+  ],
+  "missing": ["Hvem som eide bygget og bussene", "Når det ble bygd", "Sidene mot gården og endene er antatt"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [1685.3, 3205.4, -0.462, 38.6, 14.2, 6.8, 9],
+      "shape": "gable",
+      "wall": "#e9e8dc",
+      "roof": "#777a80",
+      "street": "l1",
+      "parts": {
+        "chimneys": [
+          [-9, -0.6, "brick"],
+          [-1.6, -0.6, "brick"]
+        ],
+        "plinth": 0.2,
+        "wallKind": 5,
+        "boarded": false,
+        "fronts": {
+          "l1": {
+            "floors": [
+              [1.2, 1.0, 1.7, [8.4, 14.2, 19.4, 23, 31.2, 34.6]],
+              [4.4, 1.2, 1.7, [14.2, 19.4, 23.2, 31.2, 34.6]]
+            ],
+            "frame": "#efebe0",
+            "panels": [
+              [10.2, 11, 0.1, 2.3, "#8c9098"],
+              [24.6, 27.6, 0.1, 2.7, "#dcdacd"],
+              [27.6, 28.6, 0.1, 2.6, "#35322f"],
+              [27.2, 28.4, 3.6, 6.2, "#d9d7ca"],
+              [2, 3.1, 4.6, 5.9, "#dddccf"],
+              [5.3, 6.4, 4.6, 5.9, "#dddccf"]
+            ]
+          },
+          "l-1": {
+            "floors": [
+              [1.2, 1.2, 1.5, 8],
+              [4.4, 1.2, 1.5, 8]
+            ],
+            "frame": "#efebe0"
+          },
+          "g1": {
+            "floors": [[4.4, 1.2, 1.4, 2]],
+            "frame": "#efebe0"
+          },
+          "g-1": {
+            "floors": [[4.4, 1.2, 1.4, 2]],
+            "frame": "#efebe0"
+          }
+        }
+      }
+    }
+  ]
+}
