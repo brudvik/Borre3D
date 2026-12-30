@@ -81,6 +81,8 @@ def skoppum_ground():
     rows, columns = np.nonzero(near)
     close = cKDTree(beds).query(np.c_[AREA.west + columns, AREA.north - rows])[0] < TRACK_ROOM
     heights[rows[close], columns[close]] = before[rows[close], columns[close]]
+    for place in config["levelled"]:
+        heights[AREA.polygon(place["area"]) > .5] = place["level"]
     bridges = []
     for bridge in config["bridges"]:
         road = roads[bridge["road"]][0][:3]

@@ -1108,19 +1108,21 @@
       "title": "Skoppum stasjon",
       "facts": [
         "Stasjonen ble åpnet i 1881 og er tegnet av Balthazar Lange. Den ligger mellom Vestfoldbanen og Hortenlinjen, så reisende kunne bytte tog over plattformen.",
-        "Plass, grunnflate og høyder er målt i Kartverkets overflatemodell. Fasadene er tegnet etter nyere bilder og et skråfoto fra 1951. Gulfargen er slik huset er i dag, og er antatt for 1960.",
-        "Erling Guttormsen var stasjonsmester i adresseboka fra 1958/59. Svanhild Johnsen var bestyrer for jernbanerestauranten i 1960/61."
+        "Et bilde fra omkring 1960 viser plattformtaket med bøyde skråbånd, sykkelen, benkene og trallene med gummihjul. Hvor hver av dem sto, er antatt.",
+        "De fem sporene, plattformene, lasterampen og bodene er tegnet etter flyfotoet fra 18. mai 1964. Plass og høyder på huset er målt i Kartverkets overflatemodell.",
+        "Restauranten holdt til i den lave fløyen, og stasjonsmesteren bodde i andre etasje. Gulfargen er slik huset er i dag, og er antatt for 1964."
       ],
       "sources": [
         "Kartverkets overflatemodell (CC BY 4.0)",
+        "Foto av plattformen, DigitaltMuseum (bare brukt som kilde)",
         "Foto Peter Fiskerstrand (CC BY-SA 4.0)",
+        "Anders Beer Wilse 1906, Nasjonalbiblioteket",
         "Widerøe 32471 (1951)",
         "Flyfoto 18. mai 1964, Norge i bilder",
-        "Borreminne 2001, s. 46–53",
-        "Adressebok for Vestfold fylke og Drammen 1958/59, s. 558, Nasjonalbiblioteket",
-        "Adressebok for Vestfold fylke og Drammen 1960/61, s. 556, Nasjonalbiblioteket"
+        "«Skoppum fram til 1970», Nasjonalbiblioteket",
+        "Borreminne 2001, s. 46–53"
       ],
-      "missing": ["Fargen rundt 1960", "Bilder fra plattformen før 1967", "Hvor klokka og rutetavla hang"],
+      "missing": ["Fargen rundt 1960", "Hva lampene og klokka hang på", "Bilder fra rommene inne"],
       "basis": "drawn",
       "boxes": [
         {"box": [-2607.4, 1171.8, 1.459, 14.5, 9.4, null, 9]},
