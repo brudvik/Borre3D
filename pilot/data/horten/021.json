@@ -1,80 +1,232 @@
 {
   "id": "HORTEN-021",
-  "title": "Murhuset med gårdsrom",
+  "title": "Borre Sparebank, Storgata 26",
   "facts": [
-    "Plass og størrelse er målt i flyfotoet fra 1954",
-    "Ved Storgata",
-    "Huset ligger rundt et lite gårdsrom. Utseendet er antatt"
+    "Borre Sparebank flyttet inn i sitt eget nybygg i Storgata 26 mandag 28. november 1938. Banken var for bygda, men lå i byen",
+    "Banken ble startet i 1916 i Firinggården i Apotekergata, og leide i Braarudgården fra 1927. Forløperen var en spareforening på Nykirke fra 1902",
+    "Over banken var det kontorer og leiligheter. Banksjefen bodde i huset under krigen",
+    "Omkring 1960 ble lokalene fornyet: de høye krakkene forsvant, og det kom nattsafe",
+    "Fasaden er tegnet etter bildet i jubileumsboka fra 1966, og taket, sidene og baksiden etter Widerøes fargefoto fra 30. september 1964",
+    "Plass og størrelse er målt i flyfotoet fra 18. mai 1964, på omtrent en meter nær",
+    "På huset sto det «Borre Sparebank» i håndskrevet neonskrift, med et tre ved siden av"
   ],
   "sources": [
-    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)"
+    "Audun Karlsen: «Borre Sparebank 100 år», Borreminne 2016, s. 16–20 (https://www.borreminne.com/article/449-borre-sparebank-100-ar). Bildet av banken på s. 17 er fra Hans-Chr. Oset: «Borre Sparebank 50 års jubileum 1916–1966»",
+    "Jan Hartvig Steen: «9. april 1940», Borreminne 2017, s. 9–16 (https://www.borreminne.com/article/471-9-april-1940)",
+    "Gjengangeren 15. mars 1938, s. 5, og 26. november 1938, s. 6 (nb.no)",
+    "Skråfoto fra Widerøe, 30. september 1964 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/2f962bf159eb44142364b377c2c9c633)",
+    "Loddrett flyfoto 14. juni 1954 og 18. mai 1964 (norgeibilder.no)"
   ],
   "missing": [
-    "Når huset ble bygd",
-    "Farge, dører og vinduer"
+    "Når neonskiltet kom opp. Det er på bildet i boka fra 1966, og er antatt å ha vært der i 1964",
+    "Hvem som tegnet huset",
+    "Fargene på forsiden og på neonrørene: bildet er i svart-hvitt",
+    "Vinduene på baksiden, som er antatt"
   ],
-  "basis": "photo",
+  "basis": "drawn",
+  "from": "1938",
   "buildings": [
     {
-      "box": [
-        1601.5,
-        3577,
-        -1.815,
-        15.6,
-        15.4,
-        6.4,
-        8.6
-      ],
-      "shape": "hip",
-      "wall": "#cdc7b6",
-      "roof": "#8b8983",
-      "street": "l1",
+      "box": [1594.27, 3575.72, 1.382, 14.2, 3, 10.4, 12.4],
+      "shape": "lean",
+      "wall": "#cbc8bb",
+      "roof": "#3b3e46",
+      "street": "l-1",
       "parts": {
+        "wallKind": 5,
+        "plinth": 0.12,
+        "chimneys": [],
         "fronts": {
-          "l1": {
-            "bands": [
-              3.4
-            ],
+          "l-1": {
+            "frame": "#4d4238",
             "floors": [
-              [
-                3.9,
-                1.6,
-                1.1,
-                5,
-                "plain"
-              ]
+              [4.9, 1.45, 0.72, [1.35, 2.9, 7.1], "pane"],
+              [4.9, 1.45, 0.82, [4.2, 5.05, 5.9], "pane"],
+              [8.1, 1.35, 0.72, [1.35, 2.9, 7.1], "pane"],
+              [8.1, 1.35, 0.82, [4.2, 5.05, 5.9], "pane"]
             ],
             "shop": {
               "high": 2.9,
-              "openings": [
-                [
-                  "W",
-                  0.5,
-                  4.53
-                ],
-                [
-                  "D",
-                  4.98,
-                  6.13
-                ],
-                [
-                  "W",
-                  6.58,
-                  10.62
-                ],
-                [
-                  "W",
-                  11.07,
-                  15.1
-                ]
-              ],
-              "wood": "#4a4038",
-              "goods": "food"
+              "wood": "#2f2a26",
+              "goods": "books",
+              "openings": [["D", 0.7, 1.9]]
             }
-          }
-        },
+          },
+          "g1": {},
+          "g-1": {},
+          "l1": {}
+        }
+      }
+    },
+    {
+      "box": [1600.85, 3574.46, -1.76, 14.2, 10.4, 12.4, 12.6],
+      "shape": "flat",
+      "wall": "#cbc8bb",
+      "roof": "#3b3e46",
+      "parts": {
+        "wallKind": 5,
         "plinth": 0.12,
-        "wallKind": 5
+        "chimneys": [
+          [6.6, 2.3, "white"],
+          [0.8, 0.3, "white"],
+          [-5.6, 3.6, "white"]
+        ],
+        "flat": {
+          "edge": "#d6d3c8",
+          "high": 0.12,
+          "over": 0.06,
+          "hats": [[-2.1, 1.7, 4.5, 3.3, 0.45, "#aebfca"]]
+        },
+        "fronts": {
+          "l-1": {
+            "frame": "#e9e6da",
+            "floors": [
+              [1.1, 1.4, 1.1, [2.2]],
+              [4.7, 1.4, 1.2, [2.2, 4.6]],
+              [7.9, 1.4, 1.2, [2.2, 4.6]]
+            ],
+            "balconies": [
+              [3.0, 4.2, 3.6],
+              [3.0, 7.4, 3.6]
+            ]
+          },
+          "g1": {},
+          "g-1": {},
+          "l1": {}
+        }
+      }
+    },
+    {
+      "box": [1593.43, 3572.11, -1.76, 5.2, 3.3, 11.5, 11.7],
+      "shape": "flat",
+      "wall": "#cbc8bb",
+      "roof": "#3b3e46",
+      "street": "l1",
+      "parts": {
+        "wallKind": 5,
+        "plinth": 0.12,
+        "chimneys": [],
+        "flat": {
+          "edge": "#d6d3c8",
+          "high": 0.12,
+          "over": 0.06
+        },
+        "fronts": {
+          "l1": {
+            "frame": "#4d4238",
+            "floors": [
+              [4.9, 2.05, 1.45, [1.15, 2.6, 4.05], "pane"],
+              [8.1, 2.05, 1.45, [1.15, 2.6, 4.05], "pane"]
+            ]
+          },
+          "g1": {},
+          "g-1": {},
+          "l-1": {}
+        }
+      }
+    },
+    {
+      "box": [1593.71, 3574.35, -1.76, 10.9, 3.2, 3.45, 3.65],
+      "shape": "flat",
+      "wall": "#34302c",
+      "roof": "#3b3e46",
+      "street": "l1",
+      "parts": {
+        "wallKind": 5,
+        "plinth": 0.12,
+        "chimneys": [],
+        "flat": {
+          "edge": "#26231f",
+          "high": 0.1,
+          "over": 0.1
+        },
+        "fronts": {
+          "l1": {
+            "shop": {
+              "high": 2.9,
+              "wood": "#34302c",
+              "goods": "office",
+              "openings": [
+                ["D", 0.3, 1.2],
+                ["W", 1.5, 4.6],
+                ["W", 5, 8.7],
+                ["D", 9.3, 10.6]
+              ]
+            },
+            "signs": [["Borre Sparebank", 0.5, 7.8, 3.6, 0.95, null, "#f1efe6", "script"]]
+          },
+          "g1": {},
+          "g-1": {},
+          "l-1": {}
+        }
+      }
+    },
+    {
+      "box": [1607.69, 3577.22, -1.76, 6.2, 2.3, 12.4, 12.6],
+      "shape": "flat",
+      "wall": "#e6d8a4",
+      "roof": "#3b3e46",
+      "parts": {
+        "wallKind": 5,
+        "plinth": 0.12,
+        "chimneys": [],
+        "flat": {
+          "edge": "#d6d3c8",
+          "high": 0.12,
+          "over": 0.06
+        },
+        "fronts": {
+          "l-1": {
+            "frame": "#e9e6da",
+            "floors": [
+              [1.1, 1.4, 1.2, 2],
+              [4.7, 1.4, 1.2, 2],
+              [7.9, 1.4, 1.2, 2]
+            ]
+          },
+          "g1": {},
+          "g-1": {},
+          "l1": {}
+        }
+      }
+    },
+    {
+      "box": [1607.05, 3572.81, -1.76, 2.7, 2.7, 12.95, 13.15],
+      "shape": "flat",
+      "wall": "#e6d8a4",
+      "roof": "#3b3e46",
+      "parts": {
+        "wallKind": 5,
+        "plinth": 0.12,
+        "chimneys": [],
+        "flat": {
+          "edge": "#d6d3c8",
+          "high": 0.12,
+          "over": 0.06
+        },
+        "fronts": {
+          "l1": {},
+          "l-1": {},
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    },
+    {
+      "box": [1609.51, 3572.34, -1.76, 2.9, 2.5, 5, 5.7],
+      "shape": "lean",
+      "wall": "#e6d8a4",
+      "roof": "#3b3e46",
+      "parts": {
+        "wallKind": 5,
+        "plinth": 0.12,
+        "chimneys": [],
+        "fronts": {
+          "l1": {},
+          "l-1": {},
+          "g1": {},
+          "g-1": {}
+        }
       }
     }
   ]
