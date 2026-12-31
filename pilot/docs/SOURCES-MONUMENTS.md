@@ -17,6 +17,7 @@ Hansen. The figures are shaped in Blender after the photographs, as told in [DAT
 | HORTEN-392         | Apenesbautaen, Sigurd Nome                | Five photos, T. Hoff          | The houses behind it, and the aerial | The back, the bed in 1964, the wreath  |
 | HORTEN-393         | Lykkebrønnen, 1919                        | Colour photo, HL              | The aerial of 1964 and W 002408      | The back, the frock, the running water |
 | HORTEN-482         | «Piken med frosken», Arne Durban          | GJ 28 July 1958               | W 002511, in colour                  | Her direction, the size, the flowers   |
+| HORTEN-483         | «Drikkende gutt», Per Palle Storm         | GJ 18 Dec. 1958               | The aerials of 1964 and 1986         | The back, the hands, the exact place   |
 | BORRE-012          | The fallen of Borre, E. Hesselberg        | Photos of 2021, Commons       | Aerial photo of 18 May 1964          | The back, the colour of the letters    |
 | BORRE-329          | The painter Per Deberitz, 1946            | Photos of 2021, Commons       | Both photos, and the aerial of 1964  | The back, the thickness, the bronze    |
 | AASGAARDSTRAND-402 | The fallen seamen, C. E. Paulsen          | TB 22 July 1950, later photos | Aerial of 1960 and W 002655          | The back, the third line, the wreath   |
@@ -172,6 +173,22 @@ the wreaths looked like, and where they lay, is assumed.
   pipes were laid but the frog did not spray. The octagon is about 2.6 metres across in
   [W 002511](https://www.nb.no/items/23bf8c0ab6237377dd3b80b159b97c2d), and its place is measured there.
 
+## HORTEN-483, «Drikkende gutt»
+
+- **The history:** GJ 18 December 1958, p. 1, tells of the unveiling the day before, the money and the speeches. GJ 13 May
+  1959, p. 3, has heard of a boy just like him in Amsterdam, and of the one that was to come to Oslo. GJ 14 November 1964,
+  p. 1, tells of the school sweaters with the boy on the chest. HL
+  («[Drikkende gutt](https://hortenleksikon.min-sky.org/artikkel/drikkende-gutt)») says that the sculptor made two casts,
+  which differ a little, and that the plinth is of granite and nearly a metre high.
+- **The look:** the photo in GJ of 18 December 1958, straight from the front: the knees wide apart, the head bent, and the
+  bowl in front of the face. The block and the slab are measured there, from the people beside them. The real figure is
+  without clothes. In the model it is simplified, and has a plain shirt and shorts.
+- **The place:** «in the yard between the white wooden building and the new school», says GJ. In the aerial photo of 1986
+  (Norge i bilder, project 4505), when the wooden building was gone, a pale square with a shadow stands there, at the edge
+  of the lawn. In 1964 the same spot lay in the shadow of the wooden building, where a pale and a dark patch can just be
+  told apart. Only trees are seen behind him in the newspaper, and the wood is to the east, so he looked west.
+- **Assumed:** the back, how the hands held the bowl, and the place to within two metres.
+
 ## BORRE-012, the fallen of Borre
 
 - **The looks, the words and the 24 names** are from three photographs of 8 July 2021 by Wolfmann at Wikimedia Commons, CC
@@ -239,5 +256,4 @@ These stood in May 1964. Most of them are outside the land that one can walk on.
 - **The two memorials at Karljohansvern**, over the officers at Sjømilitære Samfund and over the fallen of Sjømilitære
   Korps (GJ 15 May 1964, p. 4). No picture has been found.
 - **The memorial at Nykirke kirke** (GJ 19 May 1964, p. 2).
-- **Drikkende gutt** by Per Palle Storm, December 1958. The place is not known.
 - **The stone over Jacob Sverdrup** at Semb. The words are known, but not the place: see the card of SEMB-001.
