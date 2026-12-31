@@ -1,0 +1,75 @@
+{
+  "id": "LANGGRUNN-003",
+  "title": "Sjøguttskolen, bygning med flatt tak ved skogen",
+  "facts": [
+    "Bygningen står ikke på bildene fra 1947, men på flyfotoet fra 18. mai 1964",
+    "Flyfotoet viser en rekke små lufterør på taket, som på et hus med mange små rom, vaskerom eller verksted"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, takform, skygger og vei. Lufterørene på taket",
+    "Skråfoto fra Widerøe, 1947 (Nasjonalbiblioteket, falt i det fri): plassen før huset kom"
+  ],
+  "missing": ["Når bygningen kom, og hva den ble brukt til", "Vegger, vinduer og dører er antatt"],
+  "basis": "photo",
+  "colours": "Lys vegg er antatt",
+  "buildings": [
+    {
+      "box": [987.0, 1066.6, 0, 22.6, 14.6, 3.0, 3.0],
+      "shape": "flat",
+      "wall": "#dcd6c6",
+      "roof": "#aeaba1",
+      "isBare": false,
+      "parts": {
+        "plinth": 0.35,
+        "plinthColour": "#c9c5ba",
+        "chimneys": [],
+        "flat": {
+          "edge": "#ecebe4",
+          "high": 0.3,
+          "over": 0.35,
+          "hats": [
+            [-7.4, -2.2, 0.35, 0.35, 0.4, "#77797a"],
+            [-7, 1, 0.35, 0.35, 0.4, "#77797a"],
+            [-1, -1.6, 0.35, 0.35, 0.4, "#77797a"],
+            [0.2, 0.9, 0.35, 0.35, 0.4, "#77797a"],
+            [2.6, 1.2, 0.35, 0.35, 0.4, "#77797a"],
+            [6.4, 1.4, 0.35, 0.35, 0.4, "#77797a"]
+          ]
+        }
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.08, 1.0, 1.3, 1.25],
+          ["F", 0.2, 1.0, 1.3, 1.25],
+          ["F", 0.32, 1.0, 1.3, 1.25],
+          ["D", 0.44, 0.3, 1.1, 2.1, "#6b5a45"],
+          ["F", 0.56, 1.0, 1.3, 1.25],
+          ["F", 0.68, 1.0, 1.3, 1.25],
+          ["F", 0.8, 1.0, 1.3, 1.25],
+          ["F", 0.92, 1.0, 1.3, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.08, 1.0, 1.3, 1.25],
+          ["F", 0.2, 1.0, 1.3, 1.25],
+          ["F", 0.32, 1.0, 1.3, 1.25],
+          ["F", 0.44, 1.0, 1.3, 1.25],
+          ["F", 0.56, 1.0, 1.3, 1.25],
+          ["F", 0.68, 1.0, 1.3, 1.25],
+          ["F", 0.8, 1.0, 1.3, 1.25],
+          ["F", 0.92, 1.0, 1.3, 1.25]
+        ],
+        "g-1": [
+          ["D", 0.5, 0.3, 1.1, 2.1, "#6b5a45"],
+          ["F", 0.2, 1.0, 1.1, 1.25],
+          ["F", 0.8, 1.0, 1.1, 1.25]
+        ],
+        "g1": [
+          ["F", 0.2, 1.0, 1.1, 1.25],
+          ["F", 0.5, 1.0, 1.1, 1.25],
+          ["F", 0.8, 1.0, 1.1, 1.25]
+        ]
+      }
+    }
+  ],
+  "replaces": [[985.9, 1068.4]]
+}
