@@ -1,0 +1,44 @@
+{
+  "id": "LANGGRUNN-023",
+  "title": "Hall i skogen nord for Langgrunn",
+  "facts": [
+    "En hall på 22 meter med lyst, slakt tak inne i skogen, nord for sjøguttskolen. Det står på flyfotoet fra 1964"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, takform, skygger og vei. Skyggen viser at veggene var omtrent fire meter høye"
+  ],
+  "missing": ["Hva hallen ble brukt til, og om den hørte til Marinen", "Vegger, port og farger er antatt"],
+  "basis": "map",
+  "colours": "Grå vegger er antatt. Taket er lyst",
+  "buildings": [
+    {
+      "box": [1050.6, 1291.3, 1.5708, 22.4, 13.6, 4.1, 5.4],
+      "shape": "gable",
+      "wall": "#b5b0a3",
+      "roof": "#b7b4a9",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "boarded": true,
+        "chimneys": [],
+        "plinth": 0.2,
+        "roofKind": 1
+      },
+      "walls": {
+        "g-1": [["L", 0.5, 0.05, 3.4, 3.2, "#6f6a60"]],
+        "g1": [["L", 0.5, 0.05, 3.4, 3.2, "#6f6a60"]],
+        "l1": [
+          ["F", 0.2, 1.8, 1.4, 0.9],
+          ["F", 0.5, 1.8, 1.4, 0.9],
+          ["F", 0.8, 1.8, 1.4, 0.9]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.8, 1.4, 0.9],
+          ["F", 0.5, 1.8, 1.4, 0.9],
+          ["F", 0.8, 1.8, 1.4, 0.9]
+        ]
+      }
+    }
+  ],
+  "replaces": [[1050.9, 1295]]
+}
