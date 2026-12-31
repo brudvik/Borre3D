@@ -1,7 +1,7 @@
 /**
- * @file The post of concrete by the shore at Langgrunn (LANGGRUNN-021): a railing on its roof, slits to look out of, and
- * an oval platform of steel in front of it. Drawn after two colour photos from July 1966 and the aerial photo of 1964.
- * What it was for is not known. The two red plates on the platform may have been for guns or sights.
+ * @file The post of concrete by the shore at Langgrunn (LANGGRUNN-021): a railing on its roof, slits to look out of,
+ * and an oval platform of steel in front of it. Drawn after two colour photos from July 1966 and the aerial photo of
+ * 1964. What it was for is not known. The two red plates on the platform may have been for guns or sights.
  */
 import { createBuilder } from '../core/builder.js';
 import { paint } from '../core/materials.js';

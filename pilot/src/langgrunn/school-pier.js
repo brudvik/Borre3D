@@ -1,7 +1,7 @@
 /**
- * @file The pier of the seamen's school at Langgrunn. In the aerial photo of 1964 it is a lane of planks 72 metres long.
- * North of the lane, over the first 29 metres, only the beams of a wider deck are left. The posts, the lamp, the white
- * frame with a life buoy and the landing at the end are drawn after two colour photos from July 1966.
+ * @file The pier of the seamen's school at Langgrunn. In the aerial photo of 1964 it is a lane of planks 72 metres
+ * long. North of the lane, over the first 29 metres, only the beams of a wider deck are left. The posts, the lamp,
+ * the white frame with a life buoy and the landing at the end are drawn after two colour photos from July 1966.
  */
 import { driveQuayPiles, layQuayDeck } from '../bastoy/quay-decks.js';
 import { createBuilder } from '../core/builder.js';
