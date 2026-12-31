@@ -1,0 +1,88 @@
+{
+  "id": "GRANLY-009",
+  "title": "Tveitenveien 19B, mørkerødt hus",
+  "facts": [
+    "Mørkerødt hus med hvite vinduer og lyst tak. Inngangen har eget tak på hvite stolper, og mot sør ligger en terrasse",
+    "Tre høye furuer sto mellom huset og veien"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002588 og 002603",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Tveitenveien 19B",
+  "property": "21/124",
+  "buildings": [
+    {
+      "box": [529.7, 1677.6, 1.346, 10.1, 7.5, 3.3, 6.8],
+      "shape": "gable",
+      "wall": "#6b1f28",
+      "roof": "#8f8b82",
+      "parts": {
+        "chimneys": [[0.3, -0.5, "dark"]],
+        "annexes": [
+          {
+            "face": "g",
+            "back": true,
+            "from": -3.7,
+            "to": 0.5,
+            "out": 2.6,
+            "high": 0.7,
+            "low": 0.7,
+            "roof": "deck",
+            "parapet": "#dcd8cc"
+          }
+        ],
+        "boarded": true,
+        "plinth": 0.6,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.2, 1.15, 1.7, 1.35],
+          ["G", 0.55, 1.15, 1.6, 1.35],
+          ["P", 0.8, 0.45, 2.0],
+          ["K", 0.35, -0.1, 0.7, 0.35],
+          ["K", 0.65, -0.1, 0.7, 0.35]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.8, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.76, 1.0, 1.1, 1.6],
+          ["F", 0.33, 3.8, 1.1, 1.25],
+          ["F", 0.62, 3.8, 1.1, 1.25]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [541.6, 1667.5],
+          [545.2, 1680.5]
+        ],
+        "grey",
+        0.7,
+        null,
+        "#6e2a2c"
+      ]
+    ],
+    "gone": [[543.5, 1682.5]]
+  }
+}
