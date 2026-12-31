@@ -2,17 +2,19 @@
   "id": "BORRE-035",
   "title": "Gravkapellet ved Borre kirke",
   "facts": [
-    "Gravkapellet på kirkegården er fra 1930-årene. Ifølge NIKU har det «tydelige likhetstrekk» med Gunnar Asplunds Skogskapellet i Stockholm fra 1920",
+    "Gravkapellet sto ferdig i desember 1930. Arkitektene var Ree og Buch i Oslo, som også restaurerte kirken, og byggmesteren var J. Gusland fra Borre. Sognestyret hadde satt av omkring 10 000 kroner. Ifølge NIKU har det «tydelige likhetstrekk» med Gunnar Asplunds Skogskapellet i Stockholm fra 1920",
     "Hvit mur under et bratt valmtak, med en åpen hall med søyler foran døra. Plassen og taket er målt i flyfotoet fra mai 1964, og høyden og den røde teglen i to flyfoto fra 1963",
     "På alle de gamle bildene står det trær foran veggene. Hallen, døra og vinduene er derfor tegnet etter et bilde fra 2020, og det er antatt at de er som da kapellet ble bygd"
   ],
   "sources": [
+    "Gjengangeren 6. januar, 24. mai og 5. desember 1930, s. 2, og Horten Arbeiderblad 5. desember 1930, s. 2 (Nasjonalbiblioteket)",
+    "Fredrik Berg og Elisabeth Andersen, «Bygninger for sorg og avskjed», Fortidsminneforeningens årbok 2020",
     "Lokalhistoriewiki, «Borre kirke og kirkegård», med bilde av Trond Nygård fra 2020",
     "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
     "Widerøes flyfoto nr. 141623 fra 27. august 1963, fargefoto nr. 115415 fra 20. juli 1963 og skråfoto nr. 128832 fra 24. juni 1959 (Nasjonalbiblioteket)"
   ],
   "missing": [
-    "Hvilket år kapellet ble bygd, og hvem som tegnet det",
+    "Hvorfor avisa oppga 8 x 12 meter, når taket er større i flyfotoet",
     "Bilder fra bakken fra før 2020",
     "Hvordan det så ut inne",
     "Hvordan nord- og østveggen så ut: de er tegnet som sørveggen, uten dører"
@@ -20,6 +22,7 @@
   "basis": "photo",
   "buildings": [
     {
+      "from": "1930-12",
       "box": [138.1, 26.5, 0, 14.2, 9.7, 2.93, 7.5],
       "shape": "hip",
       "wall": "white",
