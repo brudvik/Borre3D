@@ -1,0 +1,26 @@
+{
+  "id": "BORRE-114",
+  "title": "Uthus",
+  "facts": ["Lite uthus med mørkt tegltak og hvit gavl, bak det store uthuset. Døra er antatt"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes fargebilder nr. 2594 og 2595 fra 19. juli 1960"
+  ],
+  "missing": ["Hva bygningen ble brukt til", "Når den ble bygd"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-255.4, 79.6, 1.66, 7.0, 4.6, 2.4, 4.0],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "greyBrown",
+      "isOutbuilding": true,
+      "walls": {
+        "g1": [],
+        "g-1": [["D", 0.5, 0.1]],
+        "l1": [["k", 0.5, 1.4]],
+        "l-1": [["k", 0.5, 1.4]]
+      }
+    }
+  ]
+}
