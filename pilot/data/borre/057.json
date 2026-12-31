@@ -1,0 +1,46 @@
+{
+  "id": "BORRE-057",
+  "title": "Uthus",
+  "facts": ["Langt, smalt skur med tre mørke dører på rad mot hagen, og et gult påbygg i enden"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes flyfoto nr. 141623 fra 27. august 1963 (Nasjonalbiblioteket)",
+    "Widerøes fargebilder nr. 2594 og 2595 fra 19. juli 1960"
+  ],
+  "missing": ["Hva bygningen ble brukt til", "Når den ble bygd"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-36.3, -127.8, -0.47, 7.6, 2.8, 3.33, 4.39],
+      "shape": "gable",
+      "wall": "yellow",
+      "roof": "greyBrown",
+      "isOutbuilding": true,
+      "parts": {
+        "annexes": [
+          {
+            "face": "g",
+            "from": -1.1,
+            "to": 1.1,
+            "out": 1.5,
+            "high": 2.3,
+            "low": 2.1,
+            "wall": "#b98a35",
+            "roofColour": "#a9874a",
+            "sheet": true
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["X", 0.22, 0.1, 0.9, 2, "#5d3f35"],
+          ["X", 0.5, 0.1, 0.9, 2, "#5d3f35"],
+          ["X", 0.78, 0.1, 0.9, 2, "#5d3f35"]
+        ],
+        "g1": [],
+        "l-1": [],
+        "g-1": [["k", 0.5, 1.4]]
+      }
+    }
+  ]
+}
