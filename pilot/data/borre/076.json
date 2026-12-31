@@ -2,7 +2,8 @@
   "id": "BORRE-076",
   "title": "Rød garasje",
   "facts": [
-    "Liten, rød garasje med skrått tak og kraftige, hvite bord rundt kanten. Mot plassen er den åpen mellom hvite stolper"
+    "Liten, rød garasje med skrått tak og kraftige, hvite bord rundt kanten, med port mot plassen og ei lys helle foran",
+    "Porten er rød med hvit ramme i fargebildet fra 1960, og ramma er også med i bildet fra august 1963"
   ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
@@ -19,10 +20,13 @@
       "roof": "#5b4744",
       "isOutbuilding": true,
       "walls": {
-        "l1": [["L", 0.5, 0.05, 2.8, 1.9]],
-        "g1": [["O", 0.5, 0.3, 2.4, 1.6]],
+        "l1": [["X", 0.5, 0.05, 2.5, 1.85, "#5e2229"]],
+        "g1": [],
         "l-1": [],
         "g-1": []
+      },
+      "parts": {
+        "wallColour": "#742d38"
       }
     }
   ]
