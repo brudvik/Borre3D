@@ -25,6 +25,18 @@ What the model shows of the church, outside and inside, where it is from, and wh
 - The bell in the turret is by Olsen Nauen (1846, 100 kg). Its size and suspension are estimated. The shutters
   are folded in, since no photo shows them outside the wall. The bell from 1807 (Borger Riise) is not drawn, because nobody knows where it hung.
 
+## The burial chapel
+
+- BORRE-035 was drawn as a dwelling. [Lokalhistoriewiki](https://lokalhistoriewiki.no/wiki/Borre_kirke_og_kirkegård)
+  tells that it is the burial chapel, from the 1930s, and quotes NIKU on its likeness to Asplund's Skogskapellet (1920).
+- The outline of the roof is from the aerial photo of 18 May 1964. The eaves (2.9 m) and the ridge (7.5 m) follow the
+  shape of the roof in 141623 and 115415 (1963); the place found in 141623 is 1.7 m off, so the place is from 1964. The
+  colour photo 115415 also shows the red-brown tiles. No chimney is seen.
+- The hall, the door, the window and the pilasters are from a photo by Trond Nygård (2020, Lokalhistoriewiki). The depth
+  of the hall, 3.6 m, is worked out from the perspective. That all this was the same in 1964 is assumed.
+- Looked for without luck: the year, the architect, and older photos from the ground, in the newspapers of the National
+  Library, Borreminne, Hortenleksikon and the National Museum.
+
 ## Inside the church
 
 - The rooms show the church as it has been since the restoration of 1927-28 (architect Lorents Ree, colours by Domenico

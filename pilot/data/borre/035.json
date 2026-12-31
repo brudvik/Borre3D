@@ -1,61 +1,31 @@
 {
   "id": "BORRE-035",
-  "title": "Bolighus",
+  "title": "Gravkapellet ved Borre kirke",
   "facts": [
-    "Hvitt hus med valmtak like øst for kirken, godt skjult av graner og lauvtrær",
-    "Plass, størrelse og takform er målt i flyfotoet fra mai 1964 og rettet etter dagens kart. Vinduene er antatt"
+    "Gravkapellet på kirkegården er fra 1930-årene. Ifølge NIKU har det «tydelige likhetstrekk» med Gunnar Asplunds Skogskapellet i Stockholm fra 1920",
+    "Hvit mur under et bratt valmtak, med en åpen hall med søyler foran døra. Plassen og taket er målt i flyfotoet fra mai 1964, og høyden og den røde teglen i to flyfoto fra 1963",
+    "På alle de gamle bildene står det trær foran veggene. Hallen, døra og vinduene er derfor tegnet etter et bilde fra 2020, og det er antatt at de er som da kapellet ble bygd"
   ],
   "sources": [
+    "Lokalhistoriewiki, «Borre kirke og kirkegård», med bilde av Trond Nygård fra 2020",
     "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
-    "Widerøes flyfoto nr. 141623 fra 27. august 1963 (Nasjonalbiblioteket)",
-    "Widerøes fargefoto nr. 185173 fra 14. juli 1968 (Nasjonalbiblioteket)",
-    "Dagens bygningsomriss (OpenStreetMap)"
+    "Widerøes flyfoto nr. 141623 fra 27. august 1963 og fargefoto nr. 115415 fra 20. juli 1963 (Nasjonalbiblioteket)"
   ],
   "missing": [
-    "Hvem som bodde her rundt 1960",
-    "Når huset ble bygd",
-    "Bilder fra bakken",
-    "Vinduer, dører og farger"
+    "Hvilket år kapellet ble bygd, og hvem som tegnet det",
+    "Bilder fra bakken fra før 2020",
+    "Hvordan det så ut inne",
+    "Hvordan nord- og østveggen så ut: de er tegnet som sørveggen, uten dører"
   ],
   "basis": "photo",
   "buildings": [
     {
-      "box": [138.8, 26.7, 0, 14.2, 9.4, 3.6, 6.6],
+      "box": [138.1, 26.5, 0, 14.2, 9.7, 2.93, 7.5],
       "shape": "hip",
       "wall": "white",
-      "roof": "grey",
-      "isOld": true,
-      "parts": {
-        "plinth": 0.5,
-        "chimneys": [
-          [-1.2, 0, "brick"],
-          [2, 0, "brick"]
-        ]
-      },
-      "walls": {
-        "l1": [
-          ["T", 0.1, 1.05, 1, 1.35],
-          ["T", 0.27, 1.05, 1, 1.35],
-          ["T", 0.73, 1.05, 1, 1.35],
-          ["T", 0.9, 1.05, 1, 1.35],
-          ["D", 0.5, 0.35]
-        ],
-        "l-1": [
-          ["T", 0.1, 1.05, 1, 1.35],
-          ["T", 0.3, 1.05, 1, 1.35],
-          ["T", 0.5, 1.05, 1, 1.35],
-          ["T", 0.7, 1.05, 1, 1.35],
-          ["T", 0.9, 1.05, 1, 1.35]
-        ],
-        "g1": [
-          ["T", 0.27, 1.05, 1, 1.35],
-          ["T", 0.73, 1.05, 1, 1.35]
-        ],
-        "g-1": [
-          ["T", 0.27, 1.05, 1, 1.35],
-          ["T", 0.73, 1.05, 1, 1.35]
-        ]
-      }
+      "roof": "red",
+      "drawn": true,
+      "isOutbuilding": true
     }
   ]
 }

@@ -1,6 +1,7 @@
 /**
  * @file Builds the hand-drawn buildings in a fixed order.
  */
+import { buildChapel } from '../church/chapel.js';
 import { paveChurchPaths, paveParkPaths } from '../church/churchyard-paths.js';
 import { buildChurchGate, buildWallSteps } from '../church/churchyard.js';
 import { buildMausoleum } from '../church/mausoleum.js';
@@ -44,6 +45,7 @@ export async function buildLandmarks() {
   buildMausoleum();
   buildWallSteps();
   buildWarMemorial();
+  buildChapel();
   paveParkPaths();
   buildRoadTriangle();
   buildTownHall();
