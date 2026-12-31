@@ -1,0 +1,72 @@
+{
+  "id": "AASGAARDSTRAND-401",
+  "title": "Hus bak bjørka på Ra",
+  "facts": [
+    "Lyst hus med gavlen mot veien og en veranda med rødt valmtak. En stor bjørk skjulte det halve huset sett fra øst"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115614, 115615, Nasjonalbiblioteket)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra kartet, der huset fortsatt står"
+  ],
+  "missing": [
+    "Nord-, sør- og vestsiden, som ikke synes bak bjørka",
+    "Hvor stort huset var i 1964: det er bygd på siden, og målene er tatt fra flyfotoet fra 1960"
+  ],
+  "basis": "photo",
+  "address": "Raveien 307",
+  "property": "4/7",
+  "buildings": [
+    {
+      "box": [-1333.4, -2732.8, -0.3, 10.6, 8, 3.3, 7.2],
+      "shape": "gable",
+      "wall": "#ebe5d3",
+      "roof": "#6e4d42",
+      "parts": {
+        "plinth": 0.4,
+        "chimneys": [[0.5, 0, "brick"]]
+      },
+      "walls": {
+        "g1": [
+          ["V", 0.27, 0.4],
+          ["T", 0.72, 1.1, 1.2, 1.4],
+          ["T", 0.35, 4.3, 0.7, 1.2],
+          ["T", 0.6, 4.3, 0.7, 1.2]
+        ],
+        "g-1": [
+          ["T", 0.3, 1.1],
+          ["T", 0.7, 1.1],
+          ["T", 0.5, 4.3]
+        ],
+        "l1": [
+          ["T", 0.2, 1.1],
+          ["D", 0.5, 0.4],
+          ["T", 0.8, 1.1]
+        ],
+        "l-1": [
+          ["T", 0.25, 1.1],
+          ["T", 0.7, 1.1]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [-1320, -2722],
+        [-1345, -2722],
+        [-1348, -2750],
+        [-1322, -2752]
+      ]
+    ],
+    "trees": [
+      ["birch", -1325.6, -2729.6, 15],
+      ["broadleaf", -1337, -2723.6, 9]
+    ],
+    "bushes": [
+      ["bush", -1324, -2736, 1.5],
+      ["bush", -1326, -2722.6, 1.6]
+    ]
+  },
+  "replaces": [[-1330.5, -2728.7]]
+}
