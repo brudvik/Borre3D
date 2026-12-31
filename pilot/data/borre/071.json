@@ -1,0 +1,71 @@
+{
+  "id": "BORRE-071",
+  "title": "Bolighus",
+  "facts": ["Hvitt hus i to etasjer med rødbrunt tegltak, og balkong over stuevinduet på gavlen mot sør"],
+  "sources": [
+    "Widerøes fargebilde nr. 2595 fra 1960",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes flyfoto nr. 141623 fra 27. august 1963 (Nasjonalbiblioteket)",
+    "Widerøes fargebilder nr. 2594 og 2595 fra 19. juli 1960",
+    "Widerøes fargefoto nr. 136524 fra 14. juli 1964 (Nasjonalbiblioteket)",
+    "Widerøes fargefoto nr. 185173 fra 14. juli 1968 (Nasjonalbiblioteket)",
+    "Dagens bygningsomriss (OpenStreetMap)"
+  ],
+  "missing": [
+    "Hvem som bodde her rundt 1960",
+    "Når huset ble bygd",
+    "Bilder fra bakken",
+    "Sidene mot nord og vest"
+  ],
+  "basis": "photo",
+  "address": "Raveien 12",
+  "property": "13/135",
+  "buildings": [
+    {
+      "box": [-88.5, -186.1, 1.06, 11.0, 7.3, 6.39, 8.87],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "redBrown",
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[0.6, 0, "brick"]]
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.2, 4.5, 1.9, 1.3],
+          ["F", 0.56, 4.5],
+          ["F", 0.86, 4.5],
+          ["D", 0.12, 0.5],
+          ["G", 0.26, 1.6, 1.8, 1.3],
+          ["F", 0.56, 1.7],
+          ["F", 0.86, 1.7],
+          ["K", 0.25, 0.1],
+          ["K", 0.55, 0.1],
+          ["K", 0.87, 0.1]
+        ],
+        "g-1": [
+          ["F", 0.22, 1.6],
+          ["F", 0.75, 1.6],
+          ["D", 0.68, 3.5],
+          ["F", 0.25, 4.4],
+          ["R", 0.42, 3.35, 4.6, 1.2, 1]
+        ],
+        "g1": [
+          ["F", 0.28, 4.5],
+          ["F", 0.72, 4.5],
+          ["F", 0.28, 1.7],
+          ["F", 0.72, 1.7]
+        ],
+        "l-1": [
+          ["F", 0.14, 4.5],
+          ["F", 0.5, 4.5],
+          ["F", 0.86, 4.5],
+          ["F", 0.14, 1.7],
+          ["D", 0.42, 0.5],
+          ["F", 0.66, 1.7],
+          ["F", 0.88, 1.7]
+        ]
+      }
+    }
+  ]
+}
