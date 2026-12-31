@@ -1,0 +1,51 @@
+{
+  "id": "LANGGRUNN-013",
+  "title": "Verksted med platetak, Langgrunn",
+  "facts": ["Et lite verksted eller lager med lett buet tak av bølgeblikk. Det står på bildene fra 1947"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, takform, skygger og vei",
+    "Skråfoto fra Widerøe, 1947 (Nasjonalbiblioteket, falt i det fri): taket, pipene, døra og vinduet mot sør"
+  ],
+  "missing": ["Hva bygningen ble brukt til", "Veggene mot nord og vest er antatt"],
+  "basis": "photo",
+  "colours": "Hvite murvegger som på bildene fra 1947. Taket er grått",
+  "buildings": [
+    {
+      "box": [936.1, 791.7, 1.5708, 21.6, 13.6, 3.4, 4.3],
+      "shape": "gable",
+      "wall": "#e2ded2",
+      "roof": "#8f8b80",
+      "isBare": true,
+      "parts": {
+        "chimneys": [
+          [7.6, -2.6, "white"],
+          [7.6, 2.6, "white"]
+        ],
+        "plinth": 0.2,
+        "wallKind": 5,
+        "roofKind": 1
+      },
+      "walls": {
+        "g-1": [
+          ["L", 0.5, 0.05, 2.4, 2.4, "#8a8577"],
+          ["k", 0.45, 2.75, 0.9, 0.5],
+          ["F", 0.82, 1.3, 1.1, 1]
+        ],
+        "l1": [
+          ["F", 0.12, 1.3, 1.6, 1.1],
+          ["F", 0.3, 1.3, 1.6, 1.1],
+          ["F", 0.48, 1.3, 1.6, 1.1],
+          ["F", 0.66, 1.3, 1.6, 1.1],
+          ["F", 0.84, 1.3, 1.6, 1.1]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.3, 1.6, 1.1],
+          ["F", 0.5, 1.3, 1.6, 1.1],
+          ["F", 0.8, 1.3, 1.6, 1.1]
+        ],
+        "g1": [["D", 0.3, 0.05, 1, 2]]
+      }
+    }
+  ],
+  "replaces": [[935, 790]]
+}
