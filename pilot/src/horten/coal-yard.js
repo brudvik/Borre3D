@@ -3,7 +3,7 @@
  *
  * The wall and the heaps are drawn from the aerial photo of 18 May 1964, and the looks from Widerøe's colour photo
  * 162183 of 30 August 1965 (National Library of Norway, public domain). How high the heaps were is judged from their
- * shadows.
+ * shadows. The name on the wall is hard to read in the photo, but it begins with HORTENS and is as long as this one.
  */
 import { createBuilder } from '../core/builder.js';
 import { canvasTexture, paint, standardMaterial } from '../core/materials.js';
@@ -32,6 +32,9 @@ const COAL_WALL = [
     [2257.4, 3552.4],
   ],
 ];
+
+/** Where the name stands on the wall by the harbour: the middle in metres east and north, and the angle. */
+const NAME_ON_WALL = [2220.2, 3545.42, -0.4];
 
 /** The heaps: metres east and north of both ends of the ridge, how high, and how far the flat top goes out from it. */
 const COAL_HEAPS = [
@@ -79,7 +82,7 @@ function coalHeight(x, y) {
     const furrows = 0.22 * Math.sin(x * 0.9 + y * 0.35) + 0.16 * Math.sin(y * 1.3 - x * 0.4);
     high = Math.max(high, top + furrows - Math.max(0, out - flat) * REPOSE);
   }
-  for (const line of COAL_WALL)
+  for (const [number, line] of COAL_WALL.entries())
     for (let i = 1; i < line.length; i++) {
       const away = distanceToRidge(x, y, [...line[i - 1], ...line[i]]);
       high = Math.min(high, away < WALL_GAP ? -0.4 : 1.3 + (away - WALL_GAP) * REPOSE);
@@ -148,17 +151,36 @@ function heapCoal(build) {
   }
 }
 
+/** Paints the name of the firm on the side of the wall that faces the harbour. */
+function paintFirmName() {
+  const [x, y, angle] = NAME_ON_WALL;
+  const map = canvasTexture(1024, 48, (c) => {
+    c.font = '700 44px Arial,sans-serif';
+    c.textAlign = 'center';
+    c.fillStyle = '#4c4a46';
+    c.fillText('HORTENS BRÆNDSELFORRETNING', 512, 40, 1010);
+  });
+  const letters = standardMaterial({ map, transparent: true, roughness: 0.9 });
+  letters.userData.noShadow = true;
+  const build = createBuilder(x, y, groundHeight(x, y), angle);
+  build.add(new THREE.PlaneGeometry(17.5, 0.75), letters, 0, 1.6, 0.16);
+  build.finish();
+}
+
 /**
  * Builds the wall and tips the coal.
  */
 export function buildCoalYard() {
   const concrete = paint('#cfcabd', { kind: STONE.concrete });
-  for (const line of COAL_WALL)
+  for (const [number, line] of COAL_WALL.entries())
     for (let i = 1; i < line.length; i++) {
       const { x, y, angle, long } = lineBetween([line[i - 1], line[i]]);
       const wall = createBuilder(x, y, groundHeight(x, y), angle);
       wall.box(long + 0.2, 2.6, 0.28, concrete, 0, -0.5, 0);
-      for (let X = -long / 2 + 1.5; X < long / 2; X += 3.4) wall.box(0.3, 2.2, 0.6, concrete, X, -0.5, 0);
+      // the wall by the harbour is smooth on the outside
+      const deep = number ? 0.44 : 0.6;
+      for (let X = -long / 2 + 1.5; X < long / 2; X += 3.4)
+        wall.box(0.3, 2.2, deep, concrete, X, -0.5, deep / 2 - 0.3);
       wall.obstruct(0, 0, long / 2, 0.3);
       wall.finish();
     }
@@ -166,4 +188,5 @@ export function buildCoalYard() {
   const build = createBuilder(west, south, 0, 0);
   heapCoal(build);
   build.finish();
+  paintFirmName();
 }
