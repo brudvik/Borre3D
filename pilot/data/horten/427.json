@@ -1,0 +1,117 @@
+{
+  "id": "HORTEN-427",
+  "title": "Båhusveien 16, hvitt gavlhus på hjørnet",
+  "facts": [
+    "Hvitt hus med rosa tak og gavlen mot Eikveien. I gavlen er det fire vinduer, og foran ligger en stor, hvit terrasse",
+    "Hvitt gjerde og mur går rundt hele hjørnetomta. Hagen var full av frukttrær i blomst og løvetann i juli 1960"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002509",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Båhusveien 16",
+  "property": "20/181",
+  "buildings": [
+    {
+      "box": [820.4, 2050, -0.48, 11.5, 9.4, 4.2, 8.4],
+      "shape": "gable",
+      "wall": "#e9e8dd",
+      "roof": "#b07a70",
+      "parts": {
+        "boarded": false,
+        "plinth": 0.9,
+        "chimneys": [[-1, -0.3, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -1.2,
+            "to": 4.6,
+            "out": 2.4,
+            "high": 0.9,
+            "low": 0.9,
+            "roof": "deck",
+            "parapet": "#e6e4da"
+          },
+          {
+            "face": "l",
+            "from": -4.6,
+            "to": 1.6,
+            "out": 2.4,
+            "high": 2.8,
+            "low": 2.4,
+            "roof": "lean",
+            "features": [["G", 0.6, 1.1, 2.2, 1.2]]
+          }
+        ],
+        "wallKind": 5
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.3, 1.3, 1.1, 1.2],
+          ["F", 0.7, 1.3, 1.1, 1.2]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.18, 1.4, 1.4, 0.5],
+          ["F", 0.55, 1.3, 0.6, 1.2],
+          ["G", 0.8, 1.3, 1.6, 1.3],
+          ["F", 0.42, 4.4, 0.9, 1.2],
+          ["F", 0.62, 4.4, 0.9, 1.2]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [806.4, 2056],
+          [801.4, 2044.4],
+          [802.8, 2038.6],
+          [810.4, 2031.8]
+        ],
+        "masonry",
+        0.8
+      ],
+      [
+        [
+          [811.4, 2029.4],
+          [827.6, 2018],
+          [832.4, 2018.6]
+        ],
+        "masonry",
+        0.8
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 812.5, 2036.8, 4.5],
+      ["appleInBloom", 813.4, 2041.5, 5.0],
+      ["appleInBloom", 822.3, 2036.6, 5.0],
+      ["appleInBloom", 828.3, 2035.8, 4.5],
+      ["appleInBloom", 831.0, 2040.4, 5.0],
+      ["appleInBloom", 824.1, 2029.8, 4.0],
+      ["appleInBloom", 820.7, 2028.1, 4.0],
+      ["appleInBloom", 834.9, 2041.8, 4.5],
+      ["appleInBloom", 839.3, 2042.5, 4.5],
+      ["appleInBloom", 846.1, 2048.7, 4.5]
+    ],
+    "gone": [[808.5, 2037.5]]
+  }
+}
