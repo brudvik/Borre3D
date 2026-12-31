@@ -1,0 +1,81 @@
+{
+  "id": "GRANLY-038",
+  "title": "Tveitenveien 4, hus med valmtak",
+  "facts": ["Hus med valmtak og en ark mot øst. Et uthus med pulttak ligger nord for huset"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer og farger. Skråbildene rekker ikke hit, så bare taket sees, og resten er antatt etter nabohusene"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Tveitenveien 4",
+  "property": "21/105",
+  "buildings": [
+    {
+      "box": [609.7, 1813.6, 1.276, 11.0, 8.2, 3.8, 6.7],
+      "shape": "hip",
+      "wall": "#e4e1d4",
+      "roof": "#8f8b82",
+      "parts": {
+        "chimneys": [[0.2, 0.1, "brick"]],
+        "wings": [
+          {
+            "from": -2.4,
+            "to": 1.8,
+            "out": 1.2,
+            "eave": 3.8,
+            "ridge": 5.6,
+            "features": [["G", 0.5, 1.2, 1.8, 1.4]]
+          }
+        ],
+        "boarded": true,
+        "plinth": 0.6,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.28, 1.2, 1.8, 1.35],
+          ["F", 0.75, 1.3, 1.2, 1.25],
+          ["K", 0.3, -0.1, 0.7, 0.35],
+          ["K", 0.72, -0.1, 0.7, 0.35]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.75, 1.35, 1.15, 1.25],
+          ["D", 0.48, 0.6, 0.95, 2.05, "#7a5632"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [613, 1827.6, -0.38, 6.8, 5.4, 2.3, 2.8],
+      "shape": "lean",
+      "wall": "#6d3530",
+      "roof": "#8f8b82",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["L", 0.5, 0.05, 2.0, 1.9]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ]
+}
