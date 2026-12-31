@@ -21,6 +21,9 @@ What the model shows of the church, outside and inside, where it is from, and wh
 - **The arch.** Today dark stones show around the niche. In 1927 and 1950 the plaster covers them, and later photos have
   leaves in front, so the arch is plastered in the model.
 - The door swings out, as its hinges and Wolfmann's photo show. The two narrow leaves stay shut.
+- **The back of the door** has the same five rows of panels as the front, as Wolfmann's photo shows and local knowledge
+  confirms. There are no shields on it, and the handle is plain. That the narrow leaves are alike on both sides too is
+  assumed.
 - **The porch is 6.6 m wide.** It was 7.8 m in the model, which is the width with the eaves (7.9 m in OpenStreetMap). In
   Wolfmann's photo the wall is 0.8 of the height of the ridge above the ground, and that height is known. The threshold
   is one step above the ground. The gable has boards that lie, and a small round window with a cross: it is in the photo

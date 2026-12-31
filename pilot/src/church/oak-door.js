@@ -23,6 +23,9 @@ export const LEAF_SHARES = { middle: 0.64, side: 0.18 };
 /** How far the rails stand out from the boards. */
 const RAIL_OUT = 0.026;
 
+/** Thickness of a leaf without its rails. */
+const LEAF_THICK = 0.03;
+
 /** The hinges: metres above the threshold. */
 const HINGE_LEVELS = [0.22, 1.12, 2.03];
 
@@ -74,6 +77,7 @@ function doorMaterials() {
     groove: paint('#24150f'),
     carving: standardMaterial({ map: wornCarving(), roughness: 0.6 }),
     iron: paint('#25282a', { metalness: 0.45, roughness: 0.6 }),
+    brass: paint('#b3a070', { metalness: 0.5, roughness: 0.4 }),
     bronze: paint('#4b4a3c', { metalness: 0.45, roughness: 0.42 }),
   };
   return oakMaterials;
@@ -101,7 +105,17 @@ function joinPanel(build, [left, right, low, high], boards) {
 }
 
 /**
- * A leaf with its five rows of panels. The back is plain.
+ * Lets a builder be used from the back of a door.
+ *
+ * @param {Object} build - builder; X to the right, and Z out from the door
+ */
+const fromBehind = (build) => ({
+  box: (wide, high, deep, material, X, y, Z) => build.box(wide, high, deep, material, -X, y, -LEAF_THICK - Z),
+  add: (geometry, material, X, y, Z) => build.add(geometry, material, -X, y, -LEAF_THICK - Z, 0, Math.PI),
+});
+
+/**
+ * One face of a leaf, with its five rows of panels.
  *
  * @param {Object} build - builder; X to the right, and Z out from the door
  * @param {number[]} sides - left and right side
@@ -109,10 +123,9 @@ function joinPanel(build, [left, right, low, high], boards) {
  * @param {number} stile - width of the wood at the sides of the panels
  * @param {boolean} isMiddle - the leaf in the middle has three boards in its large panels
  */
-function joinLeaf(build, [left, right], tall, stile, isMiddle) {
+function joinFace(build, [left, right], tall, stile, isMiddle) {
   const { rails, mouldings } = doorMaterials();
   const middle = (left + right) / 2;
-  build.box(right - left, tall, 0.04, rails, middle, 0, -0.02);
   for (const u of [left + stile / 2, right - stile / 2])
     build.box(stile, tall, RAIL_OUT, rails, u, 0, RAIL_OUT / 2);
   const edges = [0, ...PANEL_ROWS.flat(), tall];
@@ -126,6 +139,21 @@ function joinLeaf(build, [left, right], tall, stile, isMiddle) {
   PANEL_ROWS.forEach(([low, high], row) =>
     joinPanel(build, [left + stile, right - stile, low, high], isMiddle && row % 2 ? 3 : 1),
   );
+}
+
+/**
+ * A leaf. It has the same panels on both sides.
+ *
+ * @param {Object} build - builder; X to the right, and Z out from the door
+ * @param {number[]} sides - left and right side
+ * @param {number} tall - height
+ * @param {number} stile - width of the wood at the sides of the panels
+ * @param {boolean} isMiddle - is it the leaf in the middle?
+ */
+function joinLeaf(build, [left, right], tall, stile, isMiddle) {
+  build.box(right - left, tall, LEAF_THICK, doorMaterials().rails, (left + right) / 2, 0, -LEAF_THICK / 2);
+  joinFace(build, [left, right], tall, stile, isMiddle);
+  joinFace(fromBehind(build), [-right, -left], tall, stile, isMiddle);
 }
 
 /**
@@ -153,14 +181,15 @@ function driveHinges(build, right) {
  * @param {number} tall - height
  */
 export function buildMiddleLeaf(build, wide, tall) {
-  const { carving, bronze, iron } = doorMaterials();
+  const { carving, bronze, brass, iron } = doorMaterials();
   joinLeaf(build, [wide, 0], tall, 0.055, true);
   build.add(withWear(figureShape('door-shield')), carving, wide / 2, 1.75, 0.012);
   build.add(withWear(figureShape('door-monogram')), carving, wide / 2, 0.74, 0.012);
   build.add(figureShape('dolphin-handle'), bronze, wide + 0.135, 1.265, 0.012);
-  // inside there is a plain handle
-  build.box(0.12, 0.022, 0.03, iron, wide + 0.12, 1.2, -0.08);
-  build.box(0.03, 0.12, 0.05, iron, wide + 0.07, 1.14, -0.05);
+  // inside there are no shields, and the handle is plain
+  build.box(0.12, 0.022, 0.026, brass, wide + 0.15, 1.24, -LEAF_THICK - 0.075);
+  build.box(0.024, 0.024, 0.06, brass, wide + 0.1, 1.24, -LEAF_THICK - 0.045);
+  build.box(0.04, 0.2, 0.012, iron, wide + 0.1, 1.12, -LEAF_THICK - 0.016);
 }
 
 /**
@@ -176,7 +205,7 @@ export function buildSideLeaves(front, half, low, tall) {
   const wide = 2 * half * LEAF_SHARES.side;
   const build = {
     box: (w, h, d, material, X, y, Z) => front.box(w, h, d, material, X, y + low, Z),
-    add: (geometry, material, X, y, Z) => front.add(geometry, material, X, y + low, Z),
+    add: (geometry, material, X, y, Z, turnX, turn) => front.add(geometry, material, X, y + low, Z, turn),
   };
   joinLeaf(build, [-half, -half + wide], tall, 0.04, false);
   joinLeaf(build, [half - wide, half], tall, 0.04, false);

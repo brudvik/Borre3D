@@ -99,7 +99,7 @@ export function fromTheWest(build, X, Z) {
   return {
     box: (wide, high, deep, material, right, low, out, lean = 0) =>
       build.box(wide, high, deep, material, X - out, low, Z + right, 0, -Math.PI / 2, lean),
-    add: (geometry, material, right, up, out) =>
-      build.add(geometry, material, X - out, up, Z + right, 0, -Math.PI / 2, 0),
+    add: (geometry, material, right, up, out, turn = 0) =>
+      build.add(geometry, material, X - out, up, Z + right, 0, turn - Math.PI / 2, 0),
   };
 }
