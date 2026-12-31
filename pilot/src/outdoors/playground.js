@@ -1,8 +1,9 @@
 /**
- * @file The playground on the open space by the station fields: a merry-go-round and two seesaws.
+ * @file The playground on the open space by the station fields: a merry-go-round, four seesaws and three swings.
  *
- * Shape and size follow Widerøe 2595 from 1960, and the places the aerial photo of 1964. Colours are read off the
- * photo of 1960, where the wood is worn grey.
+ * Shape and size follow Widerøe 2595 from 1960 and 141623 from 1963, and the places the aerial photo of 1964. Colours
+ * are read off the photo of 1960, where the wood is worn grey. Of the swings only thin frames and their shadows are
+ * seen, so what hung in them is assumed. The gravel and the worn ground are in `data/plots.json`.
  */
 import { createBuilder } from '../core/builder.js';
 import { paint } from '../core/materials.js';
@@ -14,8 +15,17 @@ const MERRY_GO_ROUND = [38.2, -141.9];
 
 /** Seesaws: x, y, direction in degrees, and how much the beam leans, in radians. */
 const SEESAWS = [
-  [43, -144.9, 35, 0.03],
-  [45.4, -145.1, 92, 0.24],
+  [43.4, -144.4, 74, 0.2],
+  [44.5, -144.8, 74, 0.2],
+  [58, -138.6, 68, 0.2],
+  [61.5, -140.3, 66, -0.2],
+];
+
+/** Swings: x, y, and the direction of the bar in degrees. */
+const SWINGS = [
+  [57.6, -149.4, 67],
+  [66, -143.6, 67],
+  [69.2, -136.6, 67],
 ];
 
 /**
@@ -52,7 +62,7 @@ function buildMerryGoRound(wood, iron) {
 function buildSeesaw([x, y, degrees, lean], wood, iron) {
   const angle = (degrees * Math.PI) / 180;
   const build = createBuilder(x, y, groundHeight(x, y), angle);
-  const half = 1.85;
+  const half = 2;
   for (const Z of [-0.24, 0.24]) build.box(0.12, 0.75, 0.1, iron, 0, -0.15, Z);
   build.add(new THREE.CylinderGeometry(0.035, 0.035, 0.56, 8), iron, 0, 0.52, 0, Math.PI / 2);
   build.box(half * 2, 0.07, 0.27, wood, 0, 0.54, 0, 0, 0, lean);
@@ -66,10 +76,31 @@ function buildSeesaw([x, y, degrees, lean], wood, iron) {
   obstacles.push([x, y, angle, half, 0.25]);
 }
 
-/** Builds the merry-go-round and the seesaws. */
+/**
+ * One seat in chains, in a frame of thin pipes.
+ *
+ * @param {number[]} swing - as in SWINGS
+ * @param {THREE.Material} wood - worn planks
+ * @param {THREE.Material} iron - painted iron
+ */
+function buildSwing([x, y, degrees], wood, iron) {
+  const angle = (degrees * Math.PI) / 180;
+  const build = createBuilder(x, y, groundHeight(x, y), angle);
+  for (const side of [-1, 1]) {
+    for (const lean of [-1, 1]) build.box(0.05, 2.5, 0.05, iron, side, -0.15, lean * 0.42, lean * -0.36);
+    build.box(0.015, 1.75, 0.015, iron, side * 0.24, 0.5, 0);
+  }
+  build.box(2.1, 0.06, 0.06, iron, 0, 2.2, 0);
+  build.box(0.56, 0.04, 0.2, wood, 0, 0.46, 0);
+  obstacles.push([x, y, angle, 1.1, 0.15]);
+  build.finish();
+}
+
+/** Builds the merry-go-round, the seesaws and the swings. */
 export function buildPlayground() {
   const wood = paint('#a39885', { kind: 1 });
   const iron = paint('#c9c6ba');
   buildMerryGoRound(wood, iron);
   for (const seesaw of SEESAWS) buildSeesaw(seesaw, wood, iron);
+  for (const swing of SWINGS) buildSwing(swing, wood, iron);
 }
