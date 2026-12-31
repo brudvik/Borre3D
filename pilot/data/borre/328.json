@@ -1,0 +1,56 @@
+{
+  "id": "BORRE-328",
+  "title": "Småhusene bak langhuset",
+  "facts": [
+    "Tre små hus i hagen til langhuset: et hvitt hagehus med gavl mot tunet, et lavt, hvitt skur rett bak langhuset og et uthus med lyst tak lenger inn",
+    "Hagehuset og skuret er synlige på skråbildet fra august 1963, delvis skjult av busker. Uthuset er bare synlig på flyfotoet fra mai 1964. Da var også de store trærne som sto her i 1963, borte",
+    "Høydene, dørene og vinduene er delvis antatt, og det samme er fargen på uthuset"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes flyfoto nr. 141623 fra 27. august 1963 (Nasjonalbiblioteket)",
+    "Dagens bygningsomriss (OpenStreetMap)"
+  ],
+  "missing": ["Hva husene ble brukt til", "Når de ble bygd", "Bilder fra bakken"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [20.1, 27.6, 1.8, 5.2, 4.4, 2.2, 3.9],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "greyBrown",
+      "isOutbuilding": true,
+      "walls": {
+        "g-1": [["L", 0.5, 0.05, 1.9, 1.95]],
+        "l1": [["k", 0.5, 1.2, 0.7, 0.7]],
+        "l-1": [["k", 0.5, 1.2, 0.7, 0.7]]
+      }
+    },
+    {
+      "box": [15.2, 31.5, 0.23, 4.4, 2.6, 2.2, 3.1],
+      "shape": "hip",
+      "wall": "white",
+      "roof": "greyBrown",
+      "isOutbuilding": true,
+      "walls": {
+        "l-1": [["D", 0.35, 0.05]],
+        "g1": [["k", 0.5, 1.2]]
+      }
+    },
+    {
+      "box": [25.9, 38.8, 1.88, 7.4, 4.2, 2.4, 3.3],
+      "shape": "gable",
+      "wall": "#7a5f4d",
+      "roof": "lightGrey",
+      "isOutbuilding": true,
+      "walls": {
+        "l-1": [
+          ["L", 0.28, 0.05, 2.2, 2],
+          ["D", 0.62, 0.05],
+          ["k", 0.85, 1.3]
+        ],
+        "g-1": [["k", 0.5, 1.3]]
+      }
+    }
+  ]
+}

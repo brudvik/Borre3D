@@ -28,7 +28,7 @@
       "isOld": true,
       "parts": {
         "plinth": 0.55,
-        "chimneys": [[-0.4, 0, "white"]],
+        "chimneys": [[-4.1, 0, "white"]],
         "wings": [
           {
             "back": true,

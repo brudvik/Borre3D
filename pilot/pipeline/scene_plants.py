@@ -117,7 +117,7 @@ def collect_plants(config):
 
     trees = _away_from(trees + config["vassbaannLindens"], EYDE_MAUSOLEUM, 7.5)
     bushes = _away_from(bushes, EYDE_MAUSOLEUM, 5.5)
-    trees += config["treesFrom1959"] + _plant_woods()
+    trees += config["treesFrom1959"] + config["treesFrom1964"] + _plant_woods()
     trees, bushes = [outside_open_fields(_clear(plants, config["clearedGardens"]), 1) for plants in (trees, bushes)]
     for garden in config["gardenPlants"]:
         trees, bushes = _plant_garden(garden, trees, bushes)
