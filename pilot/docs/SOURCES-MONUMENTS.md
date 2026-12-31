@@ -5,19 +5,20 @@ The statues and memorials that stood in May 1964, what they are drawn from, and 
 [Hortenleksikon](https://hortenleksikon.min-sky.org), CC BY-SA 4.0; all its articles on the monuments are by Jan Ingar
 Hansen. The figures are shaped in Blender after the photographs, as told in [DATA.md](DATA.md#sculptures).
 
-| Number     | Monument                                  | Looks from              | Place from                           | Assumed                                |
-| ---------- | ----------------------------------------- | ----------------------- | ------------------------------------ | -------------------------------------- |
-| HORTEN-032 | «Appell», the fallen of the town, O. Hilt | Two postcards by Mittet | The postcards and the aerial photo   | The back, the flowers, the wreath      |
-| HORTEN-063 | The fountain on Torget, C. E. Paulsen     | No words known          | Three postcards and the aerial photo | The face of the bear, the fourth child |
-| HORTEN-387 | Leif Welding Olsen, C. E. Paulsen         | Postcards by Mittet     | Aerial photo of 18 May 1964          | The back, the bed, the wreath          |
-| HORTEN-388 | Oscar Wisting with his dog, Paulsen       | Two postcards           | His shadow in the same photo         | The back, the size, the wreath         |
-| HORTEN-389 | «Knelende hjort», Ørnulf Bast             | A negative by Mittet    | The trees, a gate and the aerial     | The colours                            |
-| HORTEN-390 | «Fole», Arne Durban                       | The model, GJ 1959      | The aerial, but not which spot on it | The plinth, the signs, the playthings  |
-| HORTEN-391 | «Piken med fisken», Arne Durban           | None                    | A pale spot in the aerial            | The whole figure and its stone         |
-| HORTEN-392 | Apenesbautaen, Sigurd Nome                | Five photos, T. Hoff    | The houses behind it, and the aerial | The back, the bed in 1964, the wreath  |
-| HORTEN-393 | Lykkebrønnen, 1919                        | Colour photo, HL        | The aerial of 1964 and W 002408      | The back, the frock, the running water |
-| BORRE-012  | The fallen of Borre, E. Hesselberg        | Photos of 2021, Commons | Aerial photo of 18 May 1964          | The back, the colour of the letters    |
-| BORRE-329  | The painter Per Deberitz, 1946            | Photos of 2021, Commons | Both photos, and the aerial of 1964  | The back, the thickness, the bronze    |
+| Number             | Monument                                  | Looks from                    | Place from                           | Assumed                                |
+| ------------------ | ----------------------------------------- | ----------------------------- | ------------------------------------ | -------------------------------------- |
+| HORTEN-032         | «Appell», the fallen of the town, O. Hilt | Two postcards by Mittet       | The postcards and the aerial photo   | The back, the flowers, the wreath      |
+| HORTEN-063         | The fountain on Torget, C. E. Paulsen     | No words known                | Three postcards and the aerial photo | The face of the bear, the fourth child |
+| HORTEN-387         | Leif Welding Olsen, C. E. Paulsen         | Postcards by Mittet           | Aerial photo of 18 May 1964          | The back, the bed, the wreath          |
+| HORTEN-388         | Oscar Wisting with his dog, Paulsen       | Two postcards                 | His shadow in the same photo         | The back, the size, the wreath         |
+| HORTEN-389         | «Knelende hjort», Ørnulf Bast             | A negative by Mittet          | The trees, a gate and the aerial     | The colours                            |
+| HORTEN-390         | «Fole», Arne Durban                       | The model, GJ 1959            | The aerial, but not which spot on it | The plinth, the signs, the playthings  |
+| HORTEN-391         | «Piken med fisken», Arne Durban           | None                          | A pale spot in the aerial            | The whole figure and its stone         |
+| HORTEN-392         | Apenesbautaen, Sigurd Nome                | Five photos, T. Hoff          | The houses behind it, and the aerial | The back, the bed in 1964, the wreath  |
+| HORTEN-393         | Lykkebrønnen, 1919                        | Colour photo, HL              | The aerial of 1964 and W 002408      | The back, the frock, the running water |
+| BORRE-012          | The fallen of Borre, E. Hesselberg        | Photos of 2021, Commons       | Aerial photo of 18 May 1964          | The back, the colour of the letters    |
+| BORRE-329          | The painter Per Deberitz, 1946            | Photos of 2021, Commons       | Both photos, and the aerial of 1964  | The back, the thickness, the bronze    |
+| AASGAARDSTRAND-402 | The fallen seamen, C. E. Paulsen          | TB 22 July 1950, later photos | Aerial of 1960 and W 002655          | The back, the third line, the wreath   |
 
 ## The wreaths
 
@@ -182,3 +183,30 @@ fallen of the town at 10.15. The programme of 1964 has not been found, so the wr
   and [Lokalhistoriewiki](<https://lokalhistoriewiki.no/wiki/Per_Deberitz_(1880–1945)>).
 - **Assumed:** where the words on the back are and how large, how thick the stone is, and the colour of the bronze then. The
   bushes in the photographs are left out. The grave of Bernhard Folkestad is beside it, but no picture of it was found.
+
+## AASGAARDSTRAND-402, the seamen of Åsgårdstrand
+
+TB is Tønsbergs Blad, read at NB. The numbers of photos are Widerøe's, also at NB.
+
+- **The history:** the town council gave up to 10,000 kroner for the park on 28 February 1950, when the seamen's
+  association had asked for it (TB 1 March 1950, p. 1, and GJ the same day, p. 3). The memorial was unveiled on Friday 21
+  July 1950, in the week when the town was 400 years old (TB 22 July 1950, pp. 1 and 5, and 24 July 1950, pp. 1 and 5).
+- **The looks:** two photos in TB 22 July 1950, one of the park and one of the stone. They give the sizes and the outline
+  of the bronze. What it shows is seen in newer colour photos, among them the one with
+  «[Må ikke glemme de som ga sitt liv](https://www.tb.no/nyheter/ma-ikke-glemme-de-som-ga-sitt-liv/s/2-2.516-1.5244647)».
+  [Visit Oslofjorden](https://www.visitoslofjorden.no/turer-i-oslo-og-ved-oslofjorden/2019/6/6/sgrdstrand-nord-horten-historisk-tursti-5)
+  calls it a Phoenician ship. The photos are not in the project.
+- **The words:** nine lines, read in the same photo in TB. The third is worn. It was read from the letters that can be seen
+  and the places between them. Who wrote the verse is not known.
+- **The fallen:** Minnehallen has [Trygve Terkelsen](https://minnehallen.no/personer/trygve-terkelsen/),
+  [Sverre Juul Jensen](https://minnehallen.no/personer/sverre-juul-jensen/) and
+  [Sigurd Strind](https://minnehallen.no/personer/sigurd-strind/) from Åsgårdstrand. The slab with five names is not in the
+  photo of 1950, and no source tells when it came, so it is left out. The stone for the airmen came in 2006
+  ([Borreminne 2008](https://www.borreminne.com/article/343-minnesmerket-i-asgardstrand), pp. 74–77).
+- **The wreath:** the procession of 17 May 1964 went to the memorial, and a wreath was laid (GJ 19 May 1964, p. 3).
+- **The park:** the colour photos 002627, 002628 and 002655 of 19 July 1960. The camera of 002655 was found from the
+  corners of the houses, and the photo was laid on the ground, to half a metre. The steps, the walls, the flagstones, the
+  benches, the flagpole and the trees are measured there. 115459 and 115472 of 20 July 1963 show the same park, and that
+  the place in front and the road along the harbour had a hard surface.
+- **Assumed:** the back of the ship, the colour of the bronze then, what the wreath looked like, the kinds of trees and
+  bushes, and the height of the wall to within ten centimetres.

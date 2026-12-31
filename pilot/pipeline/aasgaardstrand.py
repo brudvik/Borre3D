@@ -19,6 +19,7 @@ from .files import read_config, write_jpeg
 from .landscape_colour import paint_open_land
 from .paths import DATA
 from .raster import blur
+from .retained_ground import hold_ground
 from .road_mask import tile_road_channels, write_road_mask
 from .roads import ASPHALT, GRAVEL, Road
 from .terrain import surface_height
@@ -26,7 +27,7 @@ from .terrain_lattice import Lattice
 from .terrain_seams import areas_beside, join_seams
 from .west_terrain import dense
 
-SPACING = 2.5  # metres between the points of the tiles
+SPACING, FINE = 2.5, .25  # metres between the points of the tiles, and where a wall holds the ground
 MAX_TREES = 4500
 TOWN = -2700  # houses south of this are in Åsgårdstrand: large ones are houses, not barns
 BEACH_WIDTH, BEACH_HEIGHT, BEACH_BRIGHTNESS = 45, 2.2, 118  # metres, metres, and grey in the photo
@@ -172,6 +173,7 @@ def add_aasgaardstrand(scene, mosaic):
     areas = np.array([tile["area"] for tile in config["tiles"]])
     lattice = Lattice([*areas[:, :2].min(0), *areas[:, 2:].max(0)], SPACING, route_height)
     lattice.even_roads(lines.values())
+    lattice.height_at = lambda x, y: hold_ground(route_height(x, y), x, y, config["retained"])  # in the fine tiles
     image = route_picture(mosaic)
     woods = find_route_woods(image, sea)
     scene["aasgaardstrandTerrain"] = route_wide_grid(image, woods, rng)
@@ -191,6 +193,9 @@ def add_aasgaardstrand(scene, mosaic):
     colours = brown_heaths(green_lawns(colours, config["lawns"]), config["heaths"])
     beside = areas_beside(read_config("south")["tiles"])
     tiles = []
+    for fine in config["fineTiles"]:
+        picture = next(tile["name"] for tile in config["tiles"] if _inside([tile], *fine["at"], fine["half"]))
+        tiles.append(dict(lattice.fine_tile(*fine["at"], fine["half"], FINE), picture=picture, fine=True))
     for tile in config["tiles"]:
         grid = lattice.tile(*tile["area"])
         others = [other["area"] for other in config["tiles"] if other is not tile]

@@ -4,6 +4,7 @@
 import { buildGrandHotel } from './grand-hotel.js';
 import { buildHarbourHouse } from './harbour-house.js';
 import { buildHarbour } from './harbour.js';
+import { layMemorialPark } from './memorial-park.js';
 import { buildRaBreaker } from './ra-breaker.js';
 import { buildRaPetrol } from './ra-petrol.js';
 import { buildTownShops } from './town-shops.js';
@@ -16,6 +17,7 @@ export function buildTownLandmarks() {
   buildHarbourHouse();
   buildGrandHotel();
   buildTownShops();
+  layMemorialPark();
   buildRaPetrol();
   buildRaBreaker();
 }

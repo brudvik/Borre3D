@@ -129,6 +129,13 @@ function shapeFlagstone(ring, joint, lift, toGround) {
   }
   const slab = buildGeometry(positions, Array(13 * 2).fill(0), indices).toNonIndexed();
   slab.computeVertexNormals();
+  // the face is one even plane, or the light would show the six pieces that it is made of
+  const normals = slab.attributes.normal;
+  const face = [0, 1, 2, 3, 4, 5].flatMap((k) => [0, 1, 2].map((corner) => k * 9 + corner));
+  const even = new THREE.Vector3();
+  for (const i of face) even.add(new THREE.Vector3().fromBufferAttribute(normals, i));
+  even.normalize();
+  for (const i of face) normals.setXYZ(i, even.x, even.y, even.z);
   return slab;
 }
 
@@ -139,7 +146,7 @@ function shapeFlagstone(ring, joint, lift, toGround) {
  * @param {Object} walk - from FLAGGED_WALKS
  * @param {THREE.Material[]} tones - the kinds of stone
  */
-function layWalk(build, { line, half, joint, lift, rows, covered, seed }, tones) {
+export function layWalk(build, { line, half, joint, lift, rows, covered, seed }, tones) {
   const next = createRandom(seed);
   const curve = new THREE.CatmullRomCurve3(line.map(([x, y]) => new THREE.Vector3(x, 0, y)));
   const long = curve.getLength();

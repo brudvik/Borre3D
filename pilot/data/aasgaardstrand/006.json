@@ -8,7 +8,8 @@
     "Kommunen kjøpte huset i 1946, og det første møtet i kommunestyret ble holdt her i 1947",
     "De lange sidebygningene bak lager et lukket gårdsrom. Mot Havnegata står den ene på en grå, pusset underetasje med butikkvindu og lasteluke",
     "På mønet av den bygningen står en liten klokkestøpul: fire hvite stolper under et buet tak med værfløy, og gavlen foran har utskåret topp",
-    "I 1963 var hagen mot sjøen tett av hekker og busker, med plen foran inngangen og en hvit benk"
+    "Hagen mot havna ble gjort om til park i 1950, med trapp, heller og minnesmerket over de falne sjømennene. Bystyret ga inntil 10 000 kroner til arbeidet i februar det året",
+    "Rundt plenen stod to frukttrær, en høy busk mot Havnegata, og mørke, tette trær bak minnesmerket. Den hvite flaggstanga i hagen var over 15 meter høy"
   ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002627, 002628, 002655). Klokketårnet og sidebygningen er målt i to av dem",
@@ -123,21 +124,41 @@
     }
   ],
   "garden": {
-    "clear": [[[437, -3757], [447, -3757], [459, -3762], [463, -3772], [461, -3779], [452, -3789], [437, -3789]]],
-    "flagpoles": [[441, -3783, 12]],
+    "clear": [
+      [[429, -3753.5], [444, -3756], [453, -3758.6], [460, -3763], [463.4, -3770], [463.8, -3782.5], [456, -3786], [447, -3790], [437, -3790], [437, -3764]]
+    ],
+    "flagpoles": [
+      [444.4, -3778.6, 15.5],
+      [420.5, -3750.6, 11.5]
+    ],
     "trees": [
-      ["spruce", 446.7, -3785.9, 6.5],
-      ["spruce", 448.9, -3782.4, 7],
-      ["broadleaf", 441.5, -3770, 3.5],
-      ["broadleaf", 446, -3767, 5],
-      ["broadleaf", 456.5, -3769, 4],
-      ["broadleaf", 459, -3776, 4.5],
-      ["broadleaf", 437, -3758.5, 6],
+      ["broadleaf", 453.4, -3783.6, 7],
+      ["broadleaf", 448.2, -3783.3, 8],
+      ["spruce", 461.2, -3781.1, 5.2],
+      ["broadleaf", 445.6, -3770.9, 6.8],
+      ["broadleaf", 445.4, -3765.1, 6.4],
+      ["broadleaf", 446.8, -3759.4, 6],
       ["broadleaf", 415.1, -3774.2, 12.5]
     ],
+    "bushes": [
+      ["bush", 449.8, -3759.9, 2.3],
+      ["bush", 452.2, -3760.6, 2.4],
+      ["bush", 454.8, -3761.6, 2.1],
+      ["bush", 460.4, -3772.7, 2.1],
+      ["bush", 460.6, -3770.9, 1.7],
+      ["bush", 460.3, -3769, 1.5],
+      ["bush", 460.6, -3767.1, 0.9],
+      ["bush", 459.8, -3765.3, 0.8],
+      ["bush", 458.2, -3763.2, 0.9],
+      ["bush", 462.7, -3780.9, 1.1],
+      ["bush", 459.4, -3782.6, 1.1],
+      ["bush", 457.5, -3783.5, 0.9],
+      ["bush", 437.6, -3773.6, 1],
+      ["bush", 438.6, -3776.6, 1]
+    ],
     "hedges": [
-      [[[441.5, -3761], [449, -3761.5], [456.5, -3764.5], [461, -3771], [461, -3775.6]], 1, 1],
-      [[[459, -3780], [457, -3781.5]], 1, 1]
+      [[[430.4, -3755.4], [435.6, -3757.5]], 2.6, 2.8],
+      [[[455.6, -3785.1], [447.3, -3788.3]], 0.6, 0.8]
     ]
   }
 }

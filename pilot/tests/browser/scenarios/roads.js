@@ -20,6 +20,7 @@ export default async function ({ pilot, check }) {
     [214, -3886, 232, -3866],
     [388, -3684, 436, -3651],
     [405, -3784, 426, -3750],
+    [426, -3784, 437, -3754], // the hedge that stands in the gravel at the town hall
     [-2620, 1120, -2594, 1214], // the platform at Skoppum
     [1378, 3074, 1392, 3088], // the pumps and the sign of the Shell station in Storgata
     [-560, -42, -546, -29], // the gravel in front of the barn at Sandeveien 28
@@ -74,7 +75,7 @@ export default async function ({ pilot, check }) {
     north8: 3, // corners of houses close to the street
     north10: 2,
     aasgaardstrand1: 24, // the farmyard at Ra is gravel up to the walls
-    aasgaardstrand6: 1, // a bench on the quay
+    aasgaardstrand6: 7, // a bench and a tree by the harbour, and the stone, the benches and the wall of the park
     aasgaardstrand7: 2,
     aasgaardstrand8: 3,
     // on Bastøy, the yards are gravel up to the walls, and washing hangs in one of them
