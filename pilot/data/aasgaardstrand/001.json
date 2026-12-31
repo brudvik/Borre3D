@@ -9,8 +9,9 @@
     "Hotellfagskolen holdt til her fra 1946 til 1965",
     "Hotellet hadde en stor glassveranda mot gata og fjorden, over en rekke murte buer. På brystningen sto «GRAND HOTELL» med store bokstaver, og mellom dem hang runde, røde skilt",
     "Foran buene lå plenen med en bred hekk, og hagen gikk ut til en mur med hvitt stakittgjerde mot kaia. Nord for hotellet var det nyplantet frukthage. I 1960 var det grus nærmest huset",
-    "Bak hotellet lå en lang sidebygning i to etasjer med rødt tegltak. Den brant i 1962, og sommeren etter var plassen gruset og brukt til biler",
-    "I 1960 var buene under verandaen åpne og mørke. I 1963 er det satt inn vinduer og dører av lakkert tre, verandaen har fått mørk takpapp, og pipene er kledd med sink"
+    "Bak hotellet lå en lang sidebygning av tre i to etasjer med rødt tegltak og fire leiligheter. Den brant 16. mars 1962, mens hotellet av betong sto uskadd. Sommeren etter var plassen gruset og brukt til biler",
+    "I 1960 var buene under verandaen åpne og mørke. I 1963 er det satt inn vinduer og dører av lakkert tre, verandaen har fått mørk takpapp, og pipene er kledd med sink",
+    "Høsten 1963 averterte hotellet dans hver lørdag, med øl og vin"
   ],
   "sources": [
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115457, 115458A, 115471, 115482), som huset vises etter",
@@ -20,7 +21,8 @@
     "Borreminne 1989 s. 31 og 1991 om ballastplassene (borreminne.com)",
     "lokalhistoriewiki.no, Åsgårdstrand Eiendomsregister",
     "Lokalhistorisk senter i Horten, «Havnegaten med Grand Hotel»",
-    "DIVE-analyse for Åsgårdstrand, 2016, om brannen i 1962 og hotellfagskolen"
+    "DIVE-analyse for Åsgårdstrand, 2016, om brannen i 1962 og hotellfagskolen",
+    "Tønsbergs Blad 17. mars 1962, s. 1, og 12. oktober 1963, s. 3 (Nasjonalbiblioteket)"
   ],
   "missing": [
     "Gavlen mot nord",
@@ -88,7 +90,7 @@
         ],
         "g-1": [["T", 0.3, 3.3, 0.95, 1.35], ["T", 0.7, 3.3, 0.95, 1.35]]
       },
-      "to": "1962"
+      "to": "1962-03-16"
     }
   ],
   "garden": {

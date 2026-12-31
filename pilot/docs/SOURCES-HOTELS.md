@@ -66,3 +66,8 @@ stay: Baggerød, Central and Grand in Horten, Det Nye Victoria and Grand in Åsg
 - **The day itself:** «2. PINSEDAG danser vi også» (GJ 16 May 1964, p. 6). That was 18 May 1964.
 - **Not drawn:** the outdoor restaurant of June 1957 with «Pernille» on the gateposts (TB 15 June 1957, p. 9). It is not to
   be seen in Widerøe's photos of 1963.
+
+## AASGAARDSTRAND-001, Grand Hotell
+
+- **The side building** burnt on 16 March 1962. It was of wood, with four flats. The hotel of concrete was not harmed (TB 17
+  March 1962, p. 1). In October 1963 there was dancing on Saturdays (TB 12 October 1963, p. 3).
