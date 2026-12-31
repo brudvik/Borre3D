@@ -1,0 +1,142 @@
+{
+  "id": "AASGAARDSTRAND-400",
+  "title": "Hvit villa med høy hekk på Ra",
+  "facts": [
+    "Hvit villa i sveitserstil med teglrødt tak og kryssende gavler, et langt, lavt uthus og en garasje med flatt tak",
+    "Hagen lå bak en tett, klippet hekk, med flaggstang, frukttrær og en hvit parasoll"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115614, 115615, Nasjonalbiblioteket)",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra kartet, der huset fortsatt står"
+  ],
+  "missing": ["Sidene mot veien og mot sør, som er delvis antatt"],
+  "basis": "photo",
+  "address": "Raveien 306A",
+  "property": "3/15",
+  "buildings": [
+    {
+      "box": [-1295.4, -2727.4, 1.33, 10.3, 7.6, 4.3, 8.1],
+      "shape": "gable",
+      "wall": "#eeece4",
+      "roof": "#7a4d41",
+      "base": 86.7,
+      "parts": {
+        "plinth": 0.4,
+        "chimneys": [[0.4, 0.3, "brick"]],
+        "wings": [
+          {
+            "from": -3.9,
+            "to": 0.9,
+            "out": 2.6,
+            "eave": 4.6,
+            "ridge": 7.4,
+            "features": [
+              ["T", 0.5, 4.5, 1.1, 1.7],
+              ["T", 0.5, 1.1, 1.4, 1.4]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "g1": [
+          ["T", 0.5, 4.7, 1.1, 1.6],
+          ["k", 0.2, 4.6, 0.5, 0.9],
+          ["k", 0.8, 4.6, 0.5, 0.9],
+          ["T", 0.3, 1.1, 1.1, 1.4],
+          ["T", 0.7, 1.1, 1.1, 1.4]
+        ],
+        "l1": [["T", 0.85, 1.1, 1.1, 1.4]],
+        "g-1": [
+          ["T", 0.5, 4.7, 1.1, 1.6],
+          ["T", 0.3, 1.1, 1.1, 1.4],
+          ["T", 0.7, 1.1, 1.1, 1.4]
+        ],
+        "l-1": [
+          ["B", 0.5, 0.4],
+          ["T", 0.2, 1.1, 1.1, 1.4],
+          ["T", 0.8, 1.1, 1.1, 1.4]
+        ]
+      }
+    },
+    {
+      "box": [-1287, -2719.7, -0.25, 9.4, 5.2, 2.3, 4.2],
+      "shape": "gable",
+      "wall": "#e9e7df",
+      "roof": "#6f4a40",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "chimneys": [[-0.6, 0.2, "brick"]]
+      },
+      "walls": {
+        "g1": [["k", 0.5, 2.7, 0.5, 0.6]],
+        "l1": [
+          ["D", 0.3, 0.05],
+          ["k", 0.65, 1.1, 0.7, 0.6]
+        ],
+        "l-1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-1279.4, -2721.6, -0.25, 6.2, 4.6, 2.3, 2.3],
+      "shape": "flat",
+      "wall": "#e9e7df",
+      "roof": "#8b8a88",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "flat": {
+          "edge": "#e4e2da",
+          "high": 0.2,
+          "over": 0.15
+        }
+      },
+      "walls": {
+        "l1": [["L", 0.5, 0.05, 2.5, 2, "#e4e2da"]],
+        "g1": [],
+        "g-1": [],
+        "l-1": []
+      }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[-1300, -2740.5, 9]],
+    "hedges": [
+      [
+        [
+          [-1309.6, -2735],
+          [-1303.7, -2712],
+          [-1273, -2718.7],
+          [-1290, -2751.2],
+          [-1313, -2748.7],
+          [-1311.4, -2741]
+        ],
+        1.9,
+        1.3
+      ]
+    ],
+    "clear": [
+      [
+        [-1303, -2713],
+        [-1275, -2720],
+        [-1291, -2750],
+        [-1312, -2747]
+      ]
+    ],
+    "trees": [
+      ["broadleaf", -1299.6, -2736, 5],
+      ["broadleaf", -1296, -2741, 4.6],
+      ["broadleaf", -1302, -2742.6, 4.8],
+      ["broadleaf", -1306, -2738, 4.5],
+      ["broadleaf", -1292, -2737.6, 4.4],
+      ["broadleaf", -1301, -2747, 4.2],
+      ["broadleaf", -1278, -2715.6, 8]
+    ]
+  },
+  "replaces": [
+    [-1294.1, -2727.8],
+    [-1284.2, -2720.5]
+  ]
+}
