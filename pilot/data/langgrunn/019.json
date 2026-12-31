@@ -1,0 +1,44 @@
+{
+  "id": "LANGGRUNN-019",
+  "title": "Hus i skogen nord for skolen, Langgrunn",
+  "facts": [
+    "Et enkelt hus med lyst, slakt tak inne i skogen. Det står på flyfotoet fra 1964. I dag er det borte"
+  ],
+  "sources": ["Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, takform, skygger og vei"],
+  "missing": ["Hva huset ble brukt til", "Vegger, vinduer og farger er antatt. Trærne skjuler østsiden"],
+  "basis": "map",
+  "colours": "Grå vegger er antatt. Taket er lyst",
+  "buildings": [
+    {
+      "box": [971.2, 1180.6, 1.45, 24.5, 11.4, 2.8, 4.0],
+      "shape": "gable",
+      "wall": "#a59f92",
+      "roof": "#b7b4a9",
+      "isBare": true,
+      "parts": {
+        "boarded": true,
+        "chimneys": [],
+        "plinth": 0.2,
+        "roofKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.12, 1.1, 1.2, 1.0],
+          ["F", 0.3, 1.1, 1.2, 1.0],
+          ["F", 0.7, 1.1, 1.2, 1.0],
+          ["F", 0.88, 1.1, 1.2, 1.0],
+          ["D", 0.5, 0.1, 1, 2]
+        ],
+        "l-1": [
+          ["F", 0.12, 1.1, 1.2, 1.0],
+          ["F", 0.3, 1.1, 1.2, 1.0],
+          ["F", 0.5, 1.1, 1.2, 1.0],
+          ["F", 0.7, 1.1, 1.2, 1.0],
+          ["F", 0.88, 1.1, 1.2, 1.0]
+        ],
+        "g-1": [["L", 0.5, 0.05, 2.4, 2.4, "#6f6a60"]]
+      }
+    }
+  ],
+  "replaces": [[968.8, 1178.2]]
+}
