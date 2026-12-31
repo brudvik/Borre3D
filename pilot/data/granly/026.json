@@ -1,0 +1,92 @@
+{
+  "id": "GRANLY-026",
+  "title": "Strømsveien 16, hvitt hus med rødt tak",
+  "facts": [
+    "Hvitt hus med rødt takspon og kjeller i murpuss, bak en grusvei inn fra Strømsveien",
+    "Skuret nord for huset hadde vedstabel og klessnor ved seg i juli 1960"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002588, 002589 og 002603",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto fra Widerøe, 17. september 1956 (Nasjonalbiblioteket, falt i det fri), nr. 104629",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Strømsveien 16",
+  "property": "21/141",
+  "buildings": [
+    {
+      "box": [491.5, 1763.7, 1.239, 11.6, 6.8, 3.4, 6.0],
+      "shape": "gable",
+      "wall": "#e8ebe2",
+      "roof": "#a3645a",
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [[0.1, -0.3, "dark"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -2.6,
+            "to": 2.4,
+            "out": 2.6,
+            "high": 2.7,
+            "low": 2.3,
+            "roof": "lean"
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.3, 1.2, 1.9, 1.1],
+          ["F", 0.8, 1.2, 1.2, 1.4],
+          ["K", 0.17, -0.1, 0.7, 0.35],
+          ["K", 0.46, -0.1, 0.7, 0.35],
+          ["K", 0.78, -0.1, 0.7, 0.35]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["D", 0.5, 0.6, 0.95, 2.05, "#8a5a30"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.52, 1.3, 0.8, 1.3],
+          ["F", 0.4, 3.7, 0.85, 1.2],
+          ["F", 0.62, 3.7, 0.85, 1.2]
+        ]
+      }
+    },
+    {
+      "box": [496.6, 1773.3, -0.33, 4.4, 3.0, 2.2, 3.3],
+      "shape": "gable",
+      "wall": "#e9e6da",
+      "roof": "#8c9690",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["k", 0.5, 1.1, 1.0, 0.5]],
+        "l-1": [],
+        "g1": [["D", 0.5, 0.05, 0.9, 1.85, "#b9b4a4"]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "washing": [[502.5, 1770.2, -0.5]]
+  }
+}
