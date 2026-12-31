@@ -10,6 +10,7 @@ import { paint } from '../core/materials.js';
 import { buildKiosk } from '../crossroads/kiosk.js';
 import { buildRoadTriangle } from '../crossroads/road-furniture.js';
 import { buildFerryHarbours } from '../ferry/ferry-harbours.js';
+import { castPaths } from '../outdoors/concrete-paths.js';
 import { buildPlayground } from '../outdoors/playground.js';
 import { buildAdalstjernet } from './adalstjernet.js';
 import { buildFagerlund } from './fagerlund.js';
@@ -100,5 +101,6 @@ export async function buildLandmarks() {
   buildTemplarheimen();
   buildStationYard();
   buildPlayground();
+  castPaths();
   buildFerryHarbours();
 }

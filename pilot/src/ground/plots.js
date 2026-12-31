@@ -28,6 +28,14 @@ function fillOutline(draw, outline, colour, edge = 0) {
   if (edge) draw.stroke();
 }
 
+/** Metres outside the outline of worn ground, and how bare it is there, from the outermost and in. */
+const WORN_EDGES = [
+  [1.6, 40],
+  [1.1, 80],
+  [0.6, 120],
+  [0, 170],
+];
+
 /**
  * The direction of the rows as one number: 4 to 123, and 128 more in a field than in a kitchen garden.
  *
@@ -41,7 +49,7 @@ function directionByte(angle, isField) {
 
 /**
  * Puts the gardens and fields into the picture of the soft shadows. Red is the shadow, green is mown grass or the crop,
- * blue is dug ground, and the last channel is the direction of the rows.
+ * blue is dug or worn ground, and the last channel is the direction of the rows, which is 0 where the ground is worn.
  *
  * @param {HTMLCanvasElement} shadows - covers the village
  * @returns {THREE.DataTexture} for the ground and the grass
@@ -58,9 +66,12 @@ export function bakePlots(shadows) {
     paint(draw);
     return draw.getImageData(0, 0, width, height).data;
   };
-  const { lawns, fields, beds } = DATA.plots;
+  const { lawns, fields, beds, worn } = DATA.plots;
   const kinds = layer((draw) => {
     for (const outline of lawns) fillOutline(draw, outline, 'rgb(0,255,0)');
+    draw.lineJoin = 'round';
+    for (const [edge, bare] of WORN_EDGES)
+      for (const outline of worn) fillOutline(draw, outline, `rgb(0,255,${bare})`, edge);
     for (const [outline, , crop] of fields)
       fillOutline(draw, outline, `rgb(0,${Math.round(crop * 255)},255)`);
     for (const [outline] of beds) fillOutline(draw, outline, 'rgb(0,0,255)');
@@ -155,7 +166,9 @@ export function layGardenPaths(mask) {
       }
     draw.putImageData(part, left, top);
   };
-  for (const [line, width] of DATA.plots.paths)
+  // the concrete is a little wider than the ground it lies on, so that no grass grows through it
+  const slabs = DATA.plots.slabs.map(([line, width]) => [line, width - 0.3]);
+  for (const [line, width] of [...DATA.plots.paths, ...slabs])
     lay(line, width / 2 + MASK_REACH, (x, y) => {
       const away = line.slice(1).map((b, i) => toLine(x, y, line[i], b));
       return width / 2 - Math.min(...away);

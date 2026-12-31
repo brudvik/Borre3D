@@ -21,6 +21,13 @@ export const PLOT_HEAD_GLSL = `
     vec2 along = vec2(cos(turn), sin(turn));
     float across = dot(p, vec2(-along.y, along.x)), forward = dot(p, along);
     vec3 c = mix(vec3(.192, .145, .106), vec3(.122, .089, .064), wide * .6 + middle * .4);
+    green = 0.;
+    // trodden hard and dry by those who play there
+    if (code < 1.) {
+      vec3 dust = photo(7., p / 3.1);
+      tilt = vec3(dust.g - .5, 0., dust.b - .5) * .5 * (1. - smoothstep(8., 30., d));
+      return mix(vec3(.318, .272, .208), vec3(.236, .198, .148), middle * .6 + fine * .4) * (.8 + .4 * dust.r);
+    }
     float near = 1. - smoothstep(8., 46., d);
     vec3 crumbs = photo(7., p / 2.3);
     c *= mix(1., .42 + 1.16 * crumbs.r, near) * (1. + (fine - .5) * .30);
@@ -67,7 +74,9 @@ export const FIND_PLOT_GLSL = `
     vec4 land = texture2D(contactMap, pu);
     vec3 beside = texture2D(roadMask, pu).rgb;
     float offRoad = 1. - smoothstep(.40, .47, max(beside.r, beside.g));
-    float tilled = smoothstep(.36, .64, land.b + (a1 - .5) * .34);
+    float worn = (1. - step(.004, land.a)) * step(.01, land.b);
+    float tilled = mix(smoothstep(.36, .64, land.b + (a1 - .5) * .34),
+      smoothstep(.30, .72, land.b + (a1 - .5) * .75 + (a3 - .5) * .55) * .9, worn);
     float lawn = smoothstep(.36, .64, land.g + (a1 - .5) * .30) * (1. - tilled) * offRoad;
     k0 = mix(k0, ${LAWN_COLOUR} * (.90 + .2 * a3), lawn * .86);
     k0 = mix(k0, ${MEADOW_COLOUR} * (.72 + .5 * a2), ${MEADOW_SHARE} * (1. - lawn) * offRoad);

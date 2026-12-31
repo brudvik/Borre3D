@@ -1321,23 +1321,6 @@
       ]
     },
     {
-      "name": "bungalowDrive",
-      "surface": "gravel",
-      "width": 2.4,
-      "line": [
-        {
-          "photo": 2,
-          "pixels": [
-            [5030, 4610],
-            [5400, 4570]
-          ]
-        },
-        [40, -183.5],
-        [44, -181.5],
-        [49.5, -172.9]
-      ]
-    },
-    {
       "name": "greenhouses",
       "surface": "gravel",
       "width": 2.6,

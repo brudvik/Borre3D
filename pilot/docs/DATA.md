@@ -131,8 +131,9 @@ outlines and single `bushes`. It is made by the step `verges` from `pipeline/con
 
 `plots.json` tells people's gardens from the fields around Kirkebakken. It is edited by hand, and read when the page
 starts. `lawns` are outlines with mown grass; what is outside them is meadow. `beds` are dug kitchen gardens, `[outline,
-angle of the rows]`, and `fields` are sown, `[outline, angle, how far the crop has come 0..1]`. `yards` are outlines of
-gravel, and `paths` are `[line, width]`; both are added to the road mask. `hedges` and `fences` are as in the files of
+angle of the rows]`, and `fields` are sown, `[outline, angle, how far the crop has come 0..1]`. `worn` are outlines where the grass is
+trodden away. `yards` are outlines of gravel, and `paths` are `[line, width]`; both are added to the road mask. `slabs`
+are paths of cast concrete. `hedges` and `fences` are as in the files of
 the houses, and `bushRows` are `[line, metres between the bushes, height]`. `flowerRows` are `[line, plant, metres
 between the plants, size]`, with a name from `flower-pictures.js`: the beds along the path to the memorial, and the
 triangle in the crossroads. What grew there is assumed.
