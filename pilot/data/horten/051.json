@@ -3,72 +3,154 @@
   "title": "Horten & Omegns Privatbank",
   "facts": [
     "Horten & Omegns Privatbank holdt til på dette hjørnet fra 1921, i Storgata 14. Brannmuren her stanset bybrannen i 1881",
-    "Alf Jacobsens blomster og Aagot Andersens lille kolonial lå vegg i vegg, mot Skippergata",
-    "Huset står ennå, og er rødt i dag. I 1960 var det lyst, med flaggstenger mot Storgata",
-    "Farger, vinduer, dører og markiser er tegnet etter Widerøes fargefoto fra 19. juli 1960",
-    "Plass og størrelse er målt i flyfotoet fra 1954",
+    "Vegg i vegg med banken, mot Skippergata, lå Alf Jacobsens blomsterbutikk, og så Aagot Andersens lille kolonial, med prim og smør i løs vekt",
+    "I mars 1962 delte banken ut gaver til 29 foreninger i byen, fra 100 til 500 kroner hver. Da lekeplassen i Lystlunden fikk skulpturen «Fole» i 1961, var det også en gave herfra",
+    "Gatene møtes i en stump vinkel. Derfor har huset to fløyer, og en egen, smal vegg over hjørnet",
+    "Huset står ennå, og er rødt i dag. I 1960 var det lyst, med to flaggstenger på skrå ut over gatene",
+    "Farger, vinduer og tak er tegnet etter Widerøes fargefoto fra 19. juli 1960",
+    "Grunnflaten er fra dagens kart, og stemmer med flyfotoet fra 18. mai 1964",
     "Ved Storgata"
   ],
   "sources": [
-    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
     "Huset slik det står i dag, sett fra gata",
     "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/16116e10d42741fc353fffca0258a9b9)",
     "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ad0b8715b313660445959426397b3173)",
-    "Endre Pedersen: «Det var da, det …», Borreminne 1989, s. 17–20",
-    "Hortenleksikon: Horten og Omegns Privatbank (Jan Ingar Hansen, CC BY-SA 4.0)"
+    "Endre Pedersen: «Det var da, det …», Borreminne 1989, s. 19 (https://www.borreminne.com/article/40-det-var-da-det)",
+    "Hortenleksikon: Horten og Omegns Privatbank (Jan Ingar Hansen, CC BY-SA 4.0)",
+    "Omrisset av huset i dag (© OpenStreetMaps bidragsytere, ODbL)",
+    "«Gaver fra Horten og Omegns Privatbank A.s», Gjengangeren 2. mars 1962, s. 1 (Nasjonalbiblioteket)",
+    "Hortenleksikon: «Fole» (https://hortenleksikon.min-sky.org/artikkel/fole)"
   ],
-  "missing": ["Skiltet med navnet er antatt. På fotoet er skiltene for små til å leses"],
+  "missing": [
+    "Skiltene er antatt. På fotoet er de for små til å leses",
+    "At inngangen til banken var i det avskårne hjørnet, og dørene og butikkvinduene ellers: første etasje ligger i skyggen på fotoet",
+    "Et smalt, hvitt skilt stikker ut fra veggen ytterst mot Falkensten-gården på fotoet. Det kan ikke leses, og er ikke tegnet"
+  ],
   "basis": "drawn",
   "buildings": [
     {
-      "box": [1718.7, 3795.2, -2.269, 11, 12, 6.4, 9.6],
-      "shape": "hip",
-      "wall": "#d6cbae",
-      "roof": "#7b7a76",
+      "box": [1724.53, 3796.71, 2.8328, 12.18, 11, 6.4, 6.6],
+      "shape": "flat",
+      "wall": "#d3c7b0",
+      "roof": "#77746f",
+      "base": 10.1,
       "street": "l1",
       "parts": {
         "plinth": 0.3,
         "wallKind": 5,
+        "lower": {
+          "to": 3.05,
+          "colour": "#8f8474",
+          "kind": 5
+        },
+        "flat": {
+          "edge": "#d3c7b0",
+          "high": 0.05,
+          "over": 0
+        },
         "fronts": {
           "l1": {
-            "cornice": true,
-            "bands": [3.4],
-            "frame": "#ebe4d0",
-            "floors": [[3.9, 1.6, 1.05, 4]],
+            "frame": "#7d6b57",
+            "floors": [[3.95, 1.7, 1.2, [1.6, 3.8, 6.05, 8.3, 10.5]]],
+            "shop": {
+              "high": 2.85,
+              "wood": "#6f6353",
+              "goods": "cakes",
+              "openings": [
+                ["W", 0.7, 3.3, 0.6, "food"],
+                ["D", 3.7, 4.7],
+                ["D", 5.6, 6.6],
+                ["W", 7, 9.6, 0.6, "cakes"],
+                ["w", 10.2, 11.4]
+              ]
+            },
+            "signs": [
+              ["AAGOT ANDERSEN", 0.7, 4.7, 2.94, 0.36, "#e8e1cd", "#3a3430"],
+              ["BLOMSTER", 5.6, 9.6, 2.94, 0.36, "#3f5a3c", "#f0e6cc"]
+            ]
+          },
+          "g-1": {
+            "frame": "#7d6b57",
+            "floors": [
+              [3.95, 1.5, 1, [3]],
+              [6.9, 1.3, 0.8, [5.5]]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "box": [1717.98, 3795.14, -2.2714, 10.86, 11.2, 6.4, 6.6],
+      "shape": "flat",
+      "wall": "#d3c7b0",
+      "roof": "#77746f",
+      "base": 10.1,
+      "street": "l1",
+      "parts": {
+        "plinth": 0.3,
+        "wallKind": 5,
+        "lower": {
+          "to": 3.05,
+          "colour": "#8f8474",
+          "kind": 5
+        },
+        "flat": {
+          "edge": "#d3c7b0",
+          "high": 0.05,
+          "over": 0
+        },
+        "fronts": {
+          "l1": {
+            "frame": "#7d6b57",
+            "floors": [[3.95, 1.7, 1.2, 4]],
             "shop": {
               "high": 2.85,
               "wood": "#6b5a46",
-              "goods": "books",
+              "goods": "office",
               "openings": [
                 ["w", 0.8, 2],
-                ["w", 2.8, 4],
-                ["D", 5, 6.2],
+                ["w", 2.9, 4.1],
+                ["w", 5, 6.2],
                 ["w", 7, 8.2],
                 ["w", 9, 10.2]
               ]
             },
-            "signs": [["HORTEN & OMEGNS PRIVATBANK", 1.4, 9.6, 2.94, 0.4, null, "#3a3430", "serif"]]
-          },
-          "g-1": {
-            "cornice": true,
-            "bands": [3.4],
-            "frame": "#ebe4d0",
-            "floors": [[3.9, 1.6, 1.05, 4]],
+            "signs": [["HORTEN & OMEGNS PRIVATBANK", 1.2, 9.7, 2.98, 0.4, null, "#3a3430", "serif"]]
+          }
+        }
+      }
+    },
+    {
+      "box": [1719.34, 3801.42, -2.8674, 3.32, 4, 6.4, 6.6],
+      "shape": "flat",
+      "wall": "#d3c7b0",
+      "roof": "#77746f",
+      "base": 10.1,
+      "street": "l1",
+      "parts": {
+        "plinth": 0.3,
+        "wallKind": 5,
+        "lower": {
+          "to": 3.05,
+          "colour": "#8f8474",
+          "kind": 5
+        },
+        "flat": {
+          "edge": "#d3c7b0",
+          "high": 0.05,
+          "over": 0
+        },
+        "fronts": {
+          "l1": {
+            "frame": "#7d6b57",
+            "floors": [[3.95, 1.7, 1.2, [1.66]]],
             "shop": {
               "high": 2.85,
-              "wood": "#e8e3d4",
-              "goods": "cakes",
-              "openings": [
-                ["W", 0.6, 3],
-                ["D", 3.4, 4.4],
-                ["W", 6, 8.4, 0.55, "food"],
-                ["D", 8.9, 9.9]
-              ]
-            },
-            "signs": [
-              ["BLOMSTER", 0.8, 4.2, 2.94, 0.36, "#3f5a3c", "#f0e6cc"],
-              ["AAGOT ANDERSEN", 6, 10, 2.94, 0.36, "#e8e1cd", "#3a3430"]
-            ]
+              "wood": "#5a4636",
+              "goods": "office",
+              "openings": [["D", 0.95, 2.4]]
+            }
           }
         }
       }

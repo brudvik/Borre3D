@@ -34,6 +34,7 @@ import { setUpMarket } from './market.js';
 import { buildGrandHorten } from './grand-horten.js';
 import { buildBaggerodHotel } from './baggerod-hotel.js';
 import { buildMethodistChurch } from './methodist-church.js';
+import { buildPrivateBank } from './private-bank.js';
 import { buildSavingsBank } from './savings-bank.js';
 import { lightGravelPitch } from './pitch-lamps.js';
 import { buildOilTanks } from './oil-tanks.js';
@@ -130,6 +131,7 @@ export function buildHortenTown() {
   buildSavingsBank();
   buildBorreSavingsBank();
   buildBankAtTheSquare();
+  buildPrivateBank();
   buildCinema();
   buildSquareThings();
   buildFountain();

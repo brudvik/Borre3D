@@ -4,12 +4,13 @@ The banks in Horten in May 1964. Everything else is in [SOURCES.md](SOURCES.md).
 National Library of Norway (NB). W is one of Widerøe's photos from the air, at NB and in the public domain. Pictures in
 Borreminne and in newspapers were only looked at.
 
-| Number             | Bank                               | Looks from                                     | Assumed                                    |
-| ------------------ | ---------------------------------- | ---------------------------------------------- | ------------------------------------------ |
-| HORTEN-021         | Borre Sparebank, Storgata 26       | The bank's book from 1966, and W 147215        | Colours of the front, back windows         |
-| HORTEN-049         | Hortens Sparebank until 1956       | See [Horten](SOURCES-HORTEN.md)                | See there                                  |
-| HORTEN-060         | Hortens Sparebank, Torget          | Postcards of about 1964, W 002419 and W 147215 | The side of the wing towards the northwest |
-| AASGAARDSTRAND-025 | Aasgaardstrand og Omegns Sparebank | See [Åsgårdstrand](SOURCES-AASGAARDSTRAND.md)  | See there                                  |
+| Number             | Bank                                    | Looks from                                     | Assumed                                    |
+| ------------------ | --------------------------------------- | ---------------------------------------------- | ------------------------------------------ |
+| HORTEN-021         | Borre Sparebank, Storgata 26            | The bank's book from 1966, and W 147215        | Colours of the front, back windows         |
+| HORTEN-049         | Hortens Sparebank until 1956            | See [Horten](SOURCES-HORTEN.md)                | See there                                  |
+| HORTEN-051         | Horten & Omegns Privatbank, Storgata 14 | W 002418 and W 002419 of 19 July 1960          | Signs, doors and shop windows              |
+| HORTEN-060         | Hortens Sparebank, Torget               | Postcards of about 1964, W 002419 and W 147215 | The side of the wing towards the northwest |
+| AASGAARDSTRAND-025 | Aasgaardstrand og Omegns Sparebank      | See [Åsgårdstrand](SOURCES-AASGAARDSTRAND.md)  | See there                                  |
 
 ## HORTEN-021, Borre Sparebank
 
@@ -41,3 +42,16 @@ Borreminne and in newspapers were only looked at.
 - **The arms:** what they show is from Joh. Beck's book of 1911, as quoted in
   [Borreminne 2017](https://www.borreminne.com/article/477-hortensia-og-horten), pp. 71–72. The postcards are in black
   and white, so the colours are those of the arms and not of this very shield.
+
+## HORTEN-051, Horten & Omegns Privatbank
+
+- **The outline** is that of the house today (© OpenStreetMap contributors, ODbL), for it still stands. The front is
+  10.9 m along Storgata and 12.2 m along Skippergata, with 3.3 m across the corner. It fits the aerial photo of
+  18 May 1964.
+- **The roof, the walls, the windows of the upper floor, the wall against the fire and the two flagpoles** are from
+  [W 002418](https://www.nb.no/items/16116e10d42741fc353fffca0258a9b9) and
+  [W 002419](https://www.nb.no/items/ad0b8715b313660445959426397b3173) of 19 July 1960.
+- **The shops:** Endre Pedersen in [Borreminne 1989](https://www.borreminne.com/article/40-det-var-da-det), p. 19: the
+  bank on the corner, then the flowers of Alf Jacobsen, and then the groceries of Aagot Andersen.
+- **The gifts:** «Gaver fra Horten og Omegns Privatbank A.s», GJ 2 March 1962, p. 1.
+- **Assumed:** the signs, the door in the corner, and the ground floor in detail. It lies in the shade in both photos.
