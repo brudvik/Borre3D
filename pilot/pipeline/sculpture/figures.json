@@ -1,6 +1,8 @@
 {
   "oscar-wisting": { "file": "wisting", "face": [0, 1.65, 0, 1.0] },
   "leif-welding": { "file": "welding", "face": [0.04, 1.78, 0, 1.0] },
+  "bear-cub": { "file": "fountain", "face": [0, 0.5, 0, 1.5] },
+  "fountain-child": { "file": "fountain", "face": [0, 0.3, 0, 0.75] },
   "appell": { "file": "appell", "face": [0.05, 1.6, 0, 1.2] },
   "semb-lion": { "file": "lion", "face": [0, 0.78, 0, 1.9] }
 }

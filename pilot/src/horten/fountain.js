@@ -6,17 +6,18 @@
  * aerial photo of 18 May 1964.
  */
 import { paint, standardMaterial } from '../core/materials.js';
+import { raiseFigure } from '../monuments/cast-figures.js';
 import { STONE } from '../shading/masonry.js';
 import { startHouse } from './drawn-house.js';
 
 /** Light granite in the basin and the steps around it. */
 const FOUNTAIN_BASIN_STONE = paint('#a8a297', { kind: STONE.granite });
 
-/** Dark, polished stone in the pillar. */
-const FOUNTAIN_DARK_STONE = paint('#3a3633', { roughness: 0.35 });
+/** Dark, reddish and rough stone in the pillar, wet from the water. */
+const FOUNTAIN_DARK_STONE = paint('#43362f', { roughness: 0.5 });
 
-/** Wet bronze. */
-const FOUNTAIN_WET_BRONZE = paint('#33342c', { metalness: 0.5, roughness: 0.4 });
+/** Wet bronze, darker than the statues that stand dry. */
+const FOUNTAIN_WET_BRONZE = paint('#443f33', { metalness: 0.4, roughness: 0.25 });
 
 /** Water in the basin. */
 const FOUNTAIN_BASIN_WATER = paint('#5f7f7c', { roughness: 0.06, envMapIntensity: 1.1 });
@@ -30,90 +31,67 @@ const FOUNTAIN_SPRAY = standardMaterial({
   depthWrite: false,
 });
 
-/** Height of the pillar and half its width, in metres. */
-const FOUNTAIN_COLUMN = { high: 2.35, half: 0.42 };
-
-/** A round body of bronze, stretched in three directions. */
-const castLump = (build, [X, Y, Z], [wide, high, deep]) =>
-  build.add(new THREE.SphereGeometry(1, 16, 12).scale(wide, high, deep), FOUNTAIN_WET_BRONZE, X, Y, Z);
+/** Height of the pillar and half its width, and of the shelf where the children sit, in metres. */
+const FOUNTAIN_COLUMN = { high: 2.02, half: 0.32, shelf: 1.17 };
 
 /**
- * An arm or a leg between two points.
+ * A thin jet of water.
  *
  * @param {Object} build - from createBuilder
- * @param {number[]} from - X, Y and Z
- * @param {number[]} to - X, Y and Z
- * @param {number} thick - radius in metres
+ * @param {Function} way - X, Y and Z at a share of the way, from 0 to 1
  */
-function limb(build, from, to, thick) {
-  const [a, b] = [new THREE.Vector3(...from), new THREE.Vector3(...to)];
-  const shape = new THREE.CylinderGeometry(thick * 0.8, thick, a.distanceTo(b), 10);
-  const turn = new THREE.Quaternion().setFromUnitVectors(
-    new THREE.Vector3(0, 1, 0),
-    b.clone().sub(a).normalize(),
-  );
-  const middle = a.add(b).multiplyScalar(0.5);
-  build.add(
-    shape.applyMatrix4(new THREE.Matrix4().makeRotationFromQuaternion(turn)),
-    FOUNTAIN_WET_BRONZE,
-    middle.x,
-    middle.y,
-    middle.z,
-  );
+function layJet(build, way) {
+  const points = [0, 0.2, 0.4, 0.6, 0.8, 1].map((u) => new THREE.Vector3(...way(u)));
+  const jet = new THREE.TubeGeometry(new THREE.CatmullRomCurve3(points), 10, 0.0075, 5);
+  build.add(jet, FOUNTAIN_SPRAY, 0, 0, 0);
 }
 
 /**
- * The bear cub sits and holds the ball over its head.
- * @param {Object} build - from createBuilder
- * @param {number} foot - height of the top of the column
- */
-function castBear(build, foot) {
-  castLump(build, [0, foot + 0.3, 0], [0.29, 0.33, 0.27]);
-  castLump(build, [0, foot + 0.62, 0.08], [0.2, 0.18, 0.2]);
-  castLump(build, [0, foot + 0.58, 0.28], [0.08, 0.07, 0.09]);
-  for (const side of [-1, 1]) {
-    castLump(build, [side * 0.17, foot + 0.76, 0.04], [0.06, 0.07, 0.04]);
-    castLump(build, [side * 0.24, foot + 0.12, 0.2], [0.11, 0.12, 0.19]);
-    limb(build, [side * 0.22, foot + 0.45, 0.05], [side * 0.27, foot + 0.86, -0.02], 0.085);
-  }
-  castLump(build, [0, foot + 1.05, -0.04], [0.27, 0.27, 0.27]);
-}
-
-/**
- * One of the children, sitting with its back to the pillar.
+ * One side of the pillar: a shelf with a curved bracket below, the child on it, and the jet that falls into the basin.
  *
  * @param {Object} build - from createBuilder
+ * @param {number[]} box - of the fountain, with its height at the end
  * @param {number} turn - which side of the pillar, in quarters of a turn
  */
-function castChild(build, turn) {
-  const [cos, sin] = [Math.cos((turn * Math.PI) / 2), Math.sin((turn * Math.PI) / 2)];
-  const at = ([a, Y, out]) => [
-    cos * a + sin * (FOUNTAIN_COLUMN.half + out),
+function seatChild(build, box, turn) {
+  const around = (turn * Math.PI) / 2;
+  const { half, shelf } = FOUNTAIN_COLUMN;
+  const at = (out, Y, aside = 0) => [
+    Math.sin(around) * out + Math.cos(around) * aside,
     Y,
-    -sin * a + cos * (FOUNTAIN_COLUMN.half + out),
+    Math.cos(around) * out - Math.sin(around) * aside,
   ];
-  build.box(0.5, 0.35, 0.5, FOUNTAIN_DARK_STONE, ...at([0, 0.45, 0.2]), 0, (turn * Math.PI) / 2, 0);
-  castLump(build, at([0, 1.02, 0.2]), [0.15, 0.22, 0.15]);
-  castLump(build, at([0, 1.34, 0.22]), [0.13, 0.14, 0.13]);
-  for (const side of [-1, 1]) {
-    limb(build, at([side * 0.09, 0.86, 0.25]), at([side * 0.15, 0.9, 0.52]), 0.07);
-    limb(build, at([side * 0.15, 0.9, 0.52]), at([side * 0.13, 0.66, 0.6]), 0.055);
-    limb(build, at([side * 0.14, 1.14, 0.2]), at([side * 0.27, side > 0 ? 1.4 : 0.92, 0.36]), 0.045);
-  }
-  // a thin jet that falls into the basin
-  for (let i = 0; i < 7; i++) {
-    const [a, b] = [i / 7, (i + 1) / 7].map((u) => at([0, 0.85 + 0.75 * u - 1.05 * u * u, 0.62 + 1.35 * u]));
-    const middle = a.map((value, k) => (value + b[k]) / 2);
-    build.add(new THREE.SphereGeometry(0.03, 6, 4), FOUNTAIN_SPRAY, ...middle);
-    build.add(new THREE.SphereGeometry(0.022, 6, 4), FOUNTAIN_SPRAY, ...b);
-  }
+  build.box(0.32, 0.05, 0.3, FOUNTAIN_DARK_STONE, ...at(half + 0.14, shelf - 0.05), 0, around);
+  build.box(half * 2 + 0.05, 0.05, 0.05, FOUNTAIN_DARK_STONE, ...at(half + 0.01, shelf - 0.05), 0, around);
+  const bracket = new THREE.Shape();
+  bracket.moveTo(0, 0);
+  bracket.lineTo(0.27, 0);
+  bracket.quadraticCurveTo(0.07, -0.12, 0, -0.52);
+  const stone = new THREE.ExtrudeGeometry(bracket, { depth: 0.2, bevelEnabled: false, curveSegments: 8 });
+  stone.translate(half, 0, -0.1).rotateY(around - Math.PI / 2);
+  build.add(stone, FOUNTAIN_DARK_STONE, 0, shelf - 0.05, 0);
+
+  const [x, y, angle, base] = box;
+  const [X, , Z] = at(half, 0);
+  const spot = [
+    x + X * Math.cos(angle) + Z * Math.sin(angle),
+    y + X * Math.sin(angle) - Z * Math.cos(angle),
+    base + shelf,
+  ];
+  raiseFigure('fountain-child', spot, angle + around, 1, FOUNTAIN_WET_BRONZE);
+  // the water comes out below the shelf and spreads
+  for (let i = -3; i <= 3; i++)
+    layJet(build, (u) =>
+      at(half + 0.25 + (0.56 - Math.abs(i) * 0.03) * u, shelf - 0.09 - 0.43 * u * u, i * (0.012 + 0.055 * u)),
+    );
 }
 
 /**
  * Builds the fountain.
  */
 export function buildFountain() {
-  const { build, length, deep } = startHouse('HORTEN-063');
+  const { build, length, deep, box } = startHouse('HORTEN-063');
+  const spot = [...box.slice(0, 3), box[5]];
   const radius = length / 2;
   const ring = (top, bottom, high, Y, sides, mat) =>
     build.add(new THREE.CylinderGeometry(top, bottom, high, sides), mat, 0, Y, 0, 0, Math.PI / 8);
@@ -142,19 +120,19 @@ export function buildFountain() {
     0.2,
     0,
   );
-  castBear(build, FOUNTAIN_COLUMN.high + 0.2);
-  for (const turn of [0, 1, 2, 3]) castChild(build, turn);
-  const top = FOUNTAIN_COLUMN.high + 1.52;
-  for (let i = 0; i < 9; i++) {
-    const turn = (i * Math.PI * 2) / 9;
-    const reach = 0.12 + (i % 3) * 0.07;
-    build.add(
-      new THREE.ConeGeometry(0.045, 0.75 - reach, 6),
-      FOUNTAIN_SPRAY,
-      Math.cos(turn) * reach,
-      top + 0.4 - reach / 2,
-      Math.sin(turn) * reach,
-    );
+  // a plinth in the water, and the two slabs on the top of the pillar
+  build.box(0.8, 0.12, 0.8, FOUNTAIN_DARK_STONE, 0, 0.66, 0);
+  for (const turn of [0, 1, 2, 3]) seatChild(build, spot, turn);
+  const [x, y, angle, base] = spot;
+  const top = FOUNTAIN_COLUMN.high + 0.2;
+  raiseFigure('bear-cub', [x, y, base + top], angle + Math.PI / 4, 0.86, FOUNTAIN_WET_BRONZE);
+  // the jets from the top of the ball rise like a fan and fall apart
+  for (let i = 0; i < 16; i++) {
+    const [turn, reach, high] = [i * 2.4, 0.08 + (i % 4) * 0.05, 0.8 - (i % 3) * 0.1];
+    layJet(build, (u) => {
+      const out = reach * (0.15 + 1.5 * u);
+      return [Math.cos(turn) * out, top + 0.85 + high * (1.9 * u - 1.05 * u * u), Math.sin(turn) * out];
+    });
   }
   build.obstruct(0, 0, radius + 0.1, radius * 0.45);
   build.obstruct(0, 0, radius * 0.45, radius + 0.1);

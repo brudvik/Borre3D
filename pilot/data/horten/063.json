@@ -3,32 +3,27 @@
   "title": "Fontenen på Torget",
   "facts": [
     "Billedhuggeren Carl E. Paulsen laget fontenen. Den ble avduket 5. desember 1954, og var en gave fra Horten Gjensidige Brannassuranseforening",
-    "På toppen leker en bjørneunge med en ball, og på hver side av søylen sitter et barn",
-    "Figurene er av bronse, og kummen er av granitt",
-    "Tegnet etter postkort fra 1960-årene. Plass og størrelse er målt i flyfotoet fra 18. mai 1964"
+    "På toppen ligger en bjørneunge på ryggen og balanserer en ball på føttene. Vannet spruter opp av ballen",
+    "Rundt søylen sitter fire leende barn på hver sin hylle, og under dem renner vannet ned i kummen",
+    "Figurene er av bronse, søylen av mørk stein og kummen av granitt",
+    "Paulsen laget også statuene av Oscar Wisting (HORTEN-388) og Leif Welding Olsen (HORTEN-387)",
+    "Figurene er formet i Blender etter tre postkort fra 1960-årene. Plass og størrelse er målt i flyfotoet fra 18. mai 1964"
   ],
   "sources": [
     "Hortenleksikon: «Fontenen på Torvet» (https://hortenleksikon.min-sky.org/artikkel/fontenen-paa-torvet)",
-    "Postkort av fontenen, Husmo for Mittet & Co. (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ace143280cbe9c4d9cc7fb50688bf2e4)",
+    "Postkort av fontenen (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ace143280cbe9c4d9cc7fb50688bf2e4, https://www.nb.no/items/f41f1db10c6e993effefe08b2c24d8e6 og https://www.nb.no/items/322e038b8fa94f19523bd6366e3bb7b9)",
     "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
   ],
   "missing": [
-    "Figurene er forenklet",
+    "De fire barna er like her. På kortene er de litt forskjellige, og det fjerde er ikke synlig",
+    "Bjørnens ansikt og forbein er delvis skjult på bildene og er antatt",
     "Om vannet var satt på i midten av mai"
   ],
   "basis": "drawn",
   "from": "1954-12-05",
   "buildings": [
     {
-      "box": [
-        1718.2,
-        3733.5,
-        -0.716,
-        6.2,
-        6.2,
-        3.6,
-        3.7
-      ],
+      "box": [1718.2, 3733.5, -0.716, 6.2, 6.2, 3.1, 3.2],
       "shape": "flat",
       "wall": "#a8a297",
       "roof": "#5f7f7c",

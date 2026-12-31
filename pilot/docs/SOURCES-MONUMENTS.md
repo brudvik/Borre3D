@@ -5,11 +5,12 @@ The statues and memorials that stood in May 1964, what they are drawn from, and 
 [Hortenleksikon](https://hortenleksikon.min-sky.org), CC BY-SA 4.0; all its articles on the monuments are by Jan Ingar
 Hansen. The figures are shaped in Blender after the photographs, as told in [DATA.md](DATA.md#sculptures).
 
-| Number     | Monument                                  | Looks from              | Place from                         | Assumed                           |
-| ---------- | ----------------------------------------- | ----------------------- | ---------------------------------- | --------------------------------- |
-| HORTEN-032 | «Appell», the fallen of the town, O. Hilt | Two postcards by Mittet | The postcards and the aerial photo | The back, the flowers, the wreath |
-| HORTEN-387 | Leif Welding Olsen, C. E. Paulsen         | Postcards by Mittet     | Aerial photo of 18 May 1964        | The back, the bed, the wreath     |
-| HORTEN-388 | Oscar Wisting with his dog, Paulsen       | Two postcards           | His shadow in the same photo       | The back, the size, the wreath    |
+| Number     | Monument                                  | Looks from              | Place from                           | Assumed                                |
+| ---------- | ----------------------------------------- | ----------------------- | ------------------------------------ | -------------------------------------- |
+| HORTEN-032 | «Appell», the fallen of the town, O. Hilt | Two postcards by Mittet | The postcards and the aerial photo   | The back, the flowers, the wreath      |
+| HORTEN-063 | The fountain on Torget, C. E. Paulsen     | No words known          | Three postcards and the aerial photo | The face of the bear, the fourth child |
+| HORTEN-387 | Leif Welding Olsen, C. E. Paulsen         | Postcards by Mittet     | Aerial photo of 18 May 1964          | The back, the bed, the wreath          |
+| HORTEN-388 | Oscar Wisting with his dog, Paulsen       | Two postcards           | His shadow in the same photo         | The back, the size, the wreath         |
 
 ## The wreaths
 
@@ -31,6 +32,16 @@ fallen of the town at 10.15. The programme of 1964 has not been found, so the wr
   the same photo; that the lawn was mown is assumed.
 - **The history** is from Lokalhistoriewiki and from HL,
   «[Appell – minnebauta for de falne](https://hortenleksikon.min-sky.org/artikkel/appell-minne-bauta-for-de-falne)».
+
+## HORTEN-063, the fountain on Torget
+
+- **The figures** are shaped after three postcards that show them from different sides:
+  [one from Husmo for Mittet](https://www.nb.no/items/ace143280cbe9c4d9cc7fb50688bf2e4),
+  [another with the savings bank](https://www.nb.no/items/f41f1db10c6e993effefe08b2c24d8e6) and
+  [one in colour by Normann](https://www.nb.no/items/322e038b8fa94f19523bd6366e3bb7b9). The pillar is 64 cm wide, measured
+  against the basin; it was 84 cm in the model before.
+- **The date and the giver** are from HL, «[Fontenen på Torvet](https://hortenleksikon.min-sky.org/artikkel/fontenen-paa-torvet)».
+- **Assumed:** the bear's face and forelegs, which are partly hidden, and that the four children are alike.
 
 ## HORTEN-387, Leif Welding Olsen
 
