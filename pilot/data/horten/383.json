@@ -1,0 +1,252 @@
+{
+  "id": "HORTEN-383",
+  "title": "O. Wexahl, Nordre Enggate 12",
+  "facts": [
+    "O. Wexahl kjørte ut sand, pukk og grus, og leide ut gravemaskiner og bulldosere. På tomta var det også dekkverksted",
+    "Verkstedet er av rødgul stein i to etasjer. På veggen hang et rødt Firestone-skilt, og store dekk sto lent mot muren",
+    "Bak verkstedet, inn mot Falsens gate, lå sandhauger bak et plankegjerde. Der sto også en hjullaster",
+    "Handelskalenderen har Wexahl med blant bensinstasjonene i Horten i 1958, 1962 og 1964",
+    "I annonsene sto det «vis a vis Trygdegården»"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no): plass, mål og bilene",
+    "Fargefoto fra lufta, 30. september 1964 (Widerøe 147215, Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/2f962bf159eb44142364b377c2c9c633): verkstedet, fargene, skiltet og dekkene",
+    "Foto fra lufta, 30. august 1965 (Widerøe 142981, Nasjonalbiblioteket, falt i det fri): sandhaugene, gjerdet og hjullasteren",
+    "Norges handelskalender 1958/59, 1962/63 og 1964/65, «Bensinstasjoner» under Horten (nb.no)",
+    "Annonser i Gjengangeren 1964–1965 (nb.no)"
+  ],
+  "missing": [
+    "Hvor bensinpumpa sto, og hvilket merke den hadde. I den åpne garasjen ser vi noe rødt som kan være den, og der er den tegnet",
+    "Om det hvite huset ved innkjørselen hørte til firmaet. Det er antatt",
+    "Hva de to skurene i øst ble brukt til",
+    "Fargen på hjullasteren og hvor mange hauger det var i mai 1964",
+    "Høydene er regnet ut fra skyggene og bildene, og er usikre"
+  ],
+  "basis": "photo",
+  "replaces": [
+    [1681.4, 3575.5],
+    [1692, 3567.5],
+    [1685, 3564.5],
+    [1665.7, 3558.6]
+  ],
+  "buildings": [
+    {
+      "box": [1681.6, 3572.2, 2.94, 11.3, 6.8, 4.8, 6.4],
+      "shape": "lean",
+      "wall": "#c08a5c",
+      "roof": "#6f7a80",
+      "parts": {
+        "wallKind": 6,
+        "chimneys": []
+      },
+      "walls": {
+        "l-1": [
+          ["D", 0.15, 0.05, 1.2, 2.2, "#e9e6da"],
+          ["F", 0.31, 1, 1.2, 1.3],
+          ["F", 0.31, 3.1, 1.2, 1.1],
+          ["F", 0.46, 1, 1.2, 1.3]
+        ],
+        "l1": [
+          ["F", 0.3, 1.2, 1.2, 1.1],
+          ["F", 0.7, 1.2, 1.2, 1.1]
+        ],
+        "g1": [],
+        "g-1": []
+      },
+      "isBare": true
+    },
+    {
+      "box": [1682.4, 3563.2, 1.356, 9.8, 4.2, 2.4, 3.2],
+      "shape": "lean",
+      "wall": "#b9764f",
+      "roof": "#3a3d41",
+      "isOutbuilding": true,
+      "parts": {
+        "wallKind": 6,
+        "chimneys": []
+      },
+      "walls": {
+        "l-1": [
+          ["F", 0.2, 0.9, 1.1, 1.1],
+          ["D", 0.4, 0.05, 0.9, 2, "#8fa3a6"],
+          ["F", 0.58, 0.9, 1.1, 1.1],
+          ["D", 0.8, 0.05, 0.9, 2, "#8fa3a6"]
+        ],
+        "l1": [],
+        "g1": [],
+        "g-1": []
+      },
+      "isBare": true
+    },
+    {
+      "box": [1680.8, 3556.1, 1.356, 4.8, 4, 2.2, 2.9],
+      "shape": "lean",
+      "wall": "#e4e2d9",
+      "roof": "#3a3d41",
+      "isOutbuilding": true,
+      "parts": {
+        "wallKind": 5,
+        "chimneys": []
+      },
+      "walls": {
+        "g-1": [["O", 0.4, 0.05, 2.3, 2]],
+        "l-1": [["O", 0.75, 0.05, 1.3, 2]],
+        "l1": [],
+        "g1": []
+      },
+      "isBare": true
+    },
+    {
+      "box": [1689.5, 3566, 3.11, 8.3, 6.6, 2.8, 3.4],
+      "shape": "lean",
+      "wall": "#d8d5c9",
+      "roof": "#7a5a50",
+      "isOutbuilding": true,
+      "parts": {
+        "wallKind": 5,
+        "chimneys": []
+      },
+      "walls": {
+        "l-1": [],
+        "l1": [],
+        "g1": [["L", 0.5, 0.05, 2.6, 2.3, "#8a8d88"]],
+        "g-1": []
+      },
+      "isBare": true
+    },
+    {
+      "box": [1688.4, 3557.9, 3.11, 6.6, 9.3, 2.4, 3],
+      "shape": "lean",
+      "wall": "#d3d5d1",
+      "roof": "#c4c8c6",
+      "isOutbuilding": true,
+      "parts": {
+        "wallKind": 5,
+        "chimneys": []
+      },
+      "walls": {
+        "l-1": [],
+        "l1": [],
+        "g1": [["L", 0.5, 0.05, 2.6, 2.1, "#8a8d88"]],
+        "g-1": []
+      },
+      "isBare": true
+    },
+    {
+      "box": [1666.2, 3546.4, 1.431, 9.8, 11, 2.6, 5.3],
+      "shape": "gable",
+      "wall": "#eceae1",
+      "roof": "#a5432f",
+      "parts": {
+        "wallKind": 5,
+        "chimneys": []
+      },
+      "walls": {
+        "g-1": [
+          ["F", 0.27, 1, 0.7, 1.3, "#d8c489"],
+          ["F", 0.36, 1, 0.7, 1.3, "#d8c489"],
+          ["F", 0.66, 0.9, 1.7, 1.5, "#4a3b30"]
+        ],
+        "l1": [
+          ["F", 0.3, 1, 1.3, 1.2],
+          ["F", 0.7, 1, 1.3, 1.2]
+        ],
+        "l-1": [["O", 0.6, 0.1, 2.4, 2]],
+        "g1": [],
+        "trim": "#f3f1ea"
+      }
+    },
+    {
+      "box": [1664.6, 3554.4, 1.431, 6.6, 8.6, 2.9, 5.7],
+      "shape": "gable",
+      "wall": "#eceae1",
+      "roof": "#a5432f",
+      "parts": {
+        "wallKind": 5,
+        "chimneys": [[-2.9, -1.4, "white"]]
+      },
+      "walls": {
+        "l1": [["F", 0.3, 1, 1.2, 1.2]],
+        "l-1": [["D", 0.8, 0.1, 0.95, 2, "#6b4a30"]],
+        "g1": [],
+        "g-1": [],
+        "trim": "#f3f1ea"
+      }
+    },
+    {
+      "box": [1663.7, 3560.4, 1.431, 5.6, 9.8, 3.2, 6.2],
+      "shape": "gable",
+      "wall": "#eceae1",
+      "roof": "#a5432f",
+      "parts": {
+        "wallKind": 5,
+        "chimneys": [[-2.4, 0, "brick"]]
+      },
+      "walls": {
+        "l1": [["F", 0.5, 1.1, 1.2, 1.2]],
+        "l-1": [],
+        "g1": [
+          ["F", 0.3, 1.1, 1.2, 1.2],
+          ["F", 0.65, 1.1, 1.2, 1.2]
+        ],
+        "g-1": [],
+        "trim": "#f3f1ea"
+      }
+    },
+    {
+      "box": [1670.6, 3553.8, 1.431, 4.2, 4, 1.6, 1.8],
+      "shape": "flat",
+      "wall": "#eceae1",
+      "roof": "#b9b7ad",
+      "isOutbuilding": true,
+      "parts": {
+        "wallKind": 5,
+        "chimneys": [],
+        "flat": {
+          "edge": "#f0eee6",
+          "high": 0.7,
+          "over": 0.02
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      },
+      "isBare": true
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [1658, 3539],
+        [1673, 3539],
+        [1678, 3550],
+        [1692, 3552],
+        [1696, 3562],
+        [1702, 3576],
+        [1687, 3589],
+        [1672, 3579],
+        [1659, 3565]
+      ]
+    ],
+    "cars": [
+      [1673.4, 3565, "car", "#e4e2da", 4],
+      [1673.5, 3561.6, "car", "#d8d2bc", 4]
+    ],
+    "fences": [
+      [
+        [
+          [1687.4, 3588.2],
+          [1702.8, 3577.4]
+        ],
+        "boards",
+        1.7,
+        null,
+        "#5c6f52"
+      ]
+    ],
+    "poles": [[1677.2, 3553, 7.5]]
+  }
+}

@@ -52,7 +52,7 @@ const RUBBER = paint('#232326', { roughness: 0.95 });
  * @param {number[]} place - X, Y and Z of its middle
  * @param {number} [lean] - how far it is raised, in radians
  */
-function layTyre(build, [X, Y, Z], lean = 0) {
+export function layTyre(build, [X, Y, Z], lean = 0) {
   build.add(new THREE.TorusGeometry(0.24, 0.095, 6, 12), RUBBER, X, Y, Z, Math.PI / 2 - lean);
 }
 
@@ -128,18 +128,16 @@ function setDownCab() {
   build.obstruct(0.3, 0, 1.4, 1);
 }
 
-/** The heap of gravel between the shed and the garages. */
-function heapGravel() {
-  const [x, y] = [-1300.8, -2799];
-  const build = createBuilder(x, y, groundHeight(x, y), 2.87, sharedTile(x, y));
-  const gravel = paint('#6d665b', { kind: 5, roughness: 1 });
-  const random = createRandom(1964);
-  // three loads tipped beside each other
-  for (const [X, reach, high] of [
-    [-1.9, 1.7, 0.85],
-    [0.1, 2.1, 1.15],
-    [2, 1.6, 0.75],
-  ]) {
+/**
+ * Heaps of sand or gravel, as lorries tip them.
+ *
+ * @param {Object} build - from createBuilder
+ * @param {THREE.Material} material - what is in the heaps
+ * @param {number[][]} loads - for each load, metres along and across, how far it reaches out, and how high it is
+ * @param {function(): number} random - gives numbers from 0 to 1
+ */
+export function tipLoads(build, material, loads, random) {
+  for (const [X, Z, reach, high] of loads) {
     const load = new THREE.ConeGeometry(reach, high, 13, 4);
     const at = load.attributes.position;
     for (let i = 0; i < at.count; i++) {
@@ -149,8 +147,20 @@ function heapGravel() {
       at.setXYZ(i, px * swell, at.getY(i) * (at.getY(i) > high * 0.4 ? 0.82 : 1), pz * swell * 0.85);
     }
     load.computeVertexNormals();
-    build.add(load, gravel, X, high / 2 - 0.08, (random() - 0.5) * 0.5, 0, random() * 3);
+    build.add(load, material, X, high / 2 - 0.08, Z + (random() - 0.5) * 0.5, 0, random() * 3);
   }
+}
+
+/** The heap of gravel between the shed and the garages: three loads tipped beside each other. */
+function heapGravel() {
+  const [x, y] = [-1300.8, -2799];
+  const build = createBuilder(x, y, groundHeight(x, y), 2.87, sharedTile(x, y));
+  const loads = [
+    [-1.9, 0, 1.7, 0.85],
+    [0.1, 0, 2.1, 1.15],
+    [2, 0, 1.6, 0.75],
+  ];
+  tipLoads(build, paint('#6d665b', { kind: 5, roughness: 1 }), loads, createRandom(1964));
   build.obstruct(0, 0, 3, 1.5);
 }
 
