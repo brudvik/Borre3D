@@ -4,7 +4,8 @@
  *
  * `cut` in the parts of a house is `[end, side, metres]`: which end (1 is the one the angle points to), which side
  * (1 is `l1`), and how much is cut off both walls. A fourth number, 1, gives the other end a gable, for a house that is
- * built together with its neighbour. With 2 the ordinary gabled roof reaches out over the corner instead.
+ * built together with its neighbour. With 2 the ordinary gabled roof reaches out over the corner instead. With 3 the
+ * roof is hipped at the corner, and ends in an open gable at the other end.
  */
 import { paint } from '../core/materials.js';
 
@@ -72,6 +73,29 @@ function closeGables({ build, length, halfWidth, eaves, ridge, wallMat, cut: [en
 }
 
 /**
+ * The wall of an open gable, and the white boards along the edge of the roof above it.
+ *
+ * @param {Object} house - measurements and materials of the house
+ * @param {number} out - where the roof ends, in metres along the house
+ * @param {number} low - height of the lowest edge of the roof
+ */
+function closeOpenGable({ build, length, halfWidth, overhang, eaves, ridge, wallMat }, out, low) {
+  const X = (Math.sign(out) * length) / 2;
+  const boards = paint('#e9e4d8', { side: 2 });
+  for (const side of [-1, 1]) {
+    build.face(wallMat, [X, eaves, side * halfWidth], [X, eaves, -side * halfWidth], [X, ridge, 0]);
+    const Z = side * (halfWidth + overhang);
+    build.face(
+      boards,
+      [out, low - 0.18, Z],
+      [out, low + 0.03, Z],
+      [out, ridge + 0.12, 0],
+      [out, ridge - 0.1, 0],
+    );
+  }
+}
+
+/**
  * A hipped roof that follows the cut corner with a slope of its own.
  *
  * @param {Object} house - measurements and materials of the house
@@ -84,10 +108,15 @@ export function addCutRoof(house) {
   const reach = { [end]: end * half, [-end]: -end * (hasGable ? length / 2 + 0.1 : half) };
   const low = eaves - overhang * slope * 0.6 + 0.06;
   const edge = cutOutline(house, overhang);
+  const top = (sign) => sign * (hasGable == 3 && sign == -end ? length / 2 + overhang : half);
   for (const [i, [X, Z]] of edge.entries()) {
     const [U, W] = edge[(i + 1) % edge.length];
     const isLong = Math.abs(Z - W) < 0.01;
-    const tops = isLong ? [Math.sign(U - X) * half, Math.sign(X - U) * half] : [Math.sign(X + U) * half];
+    if (hasGable == 3 && !isLong && Math.sign(X) == -end && Math.abs(X - U) < 0.01) {
+      closeOpenGable(house, X, low);
+      continue;
+    }
+    const tops = isLong ? [top(Math.sign(U - X)), top(Math.sign(X - U))] : [top(Math.sign(X + U))];
     build.face(roofMat, [X, low, Z], [U, low, W], ...tops.map((x) => [x, ridge + 0.1, 0]));
     const [long, turn] = [Math.hypot(U - X, W - Z), Math.atan2(Z - W, U - X)];
     const [nx, nz] = [Math.sin(turn + Math.PI), Math.cos(turn + Math.PI)];

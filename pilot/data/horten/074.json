@@ -2,275 +2,137 @@
   "id": "HORTEN-074",
   "title": "Rønngården",
   "facts": [
-    "Den store, gule gården på hjørnet ved Hortens Brygge hadde to etasjer, skifertak og en balkong på hjørnet. Den sto ved siden av Grand Hotell",
-    "Tegnet etter Widerøes fargefoto fra 1960"
+    "Den store, gule trebygningen lå i Fergegaten 1, på hjørnet av Jernbanegaten. Den hadde vært tollbod, og på 1800-tallet lå gjestgiveriet Hotel Prinds Carl på adressen",
+    "Hjørnet var skåret av, med en balkong av jern i andre etasje. Inngangen mot gata hadde en høy dobbeltdør. I 1964 var gården bolig, og hadde en stor hage med grusganger og pæretrær",
+    "Mellom gården og Grand Hotell var det en smal innkjørsel med hvit port",
+    "Rønngården brant 17. oktober 1974"
   ],
   "sources": [
     "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/6c7c6a72a546f6d30f5cd2a29e0346b4)",
     "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/32de14efc54d0adec60b6232e666e077)",
+    "Skråfoto fra Widerøe, 30. september 1964 (Nasjonalbiblioteket)",
+    "Gjengangeren 8. juni 1968, s. 4, 8. september 1970, s. 2, og 19. oktober 1974, s. 3 og 12 (Nasjonalbiblioteket)",
+    "Adressebok for Vestfold 1964/65 (Nasjonalbiblioteket)",
     "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
     "Borreminne 2004, s. 81"
   ],
   "missing": [
-    "At det er denne gården som ble kalt Rønngården, er sluttet av plasseringen ved siden av Grand Hotell",
-    "Hjørnet var skåret av. Det er tegnet rett",
-    "Hvem som holdt til her i 1964"
+    "Utskjæringene på dørene er ikke tegnet. De er bare omtalt i avisen",
+    "Siden mot hagen er bare delvis synlig på bildene"
   ],
   "basis": "drawn",
   "buildings": [
     {
-      "box": [
-        1772.4,
-        3290.5,
-        1.24,
-        20.6,
-        11,
-        7,
-        11
-      ],
+      "box": [1772.4, 3290.5, 1.24, 20.6, 11, 7, 11],
       "shape": "hip",
-      "wall": "#c79a4d",
-      "roof": "#41424a",
+      "wall": "#c0913f",
+      "roof": "#3c3b45",
       "street": "l1",
       "parts": {
         "boarded": true,
         "plinth": 0.6,
         "chimneys": [
-          [
-            -6,
-            0,
-            "brick"
-          ],
-          [
-            4,
-            -1,
-            "brick"
-          ]
+          [4.7, 0.3, "brick"],
+          [-5.3, 0.3, "brick"]
         ],
         "fronts": {
           "l1": {
-            "frame": "#e9dcb8",
+            "frame": "#efe9da",
             "floors": [
-              [
-                4.3,
-                1.6,
-                1,
-                [
-                  1.8,
-                  5.6,
-                  8.1,
-                  11.3,
-                  13.2,
-                  16.5,
-                  19
-                ]
-              ],
-              [
-                1.1,
-                1.7,
-                1,
-                [
-                  1.8,
-                  5.6,
-                  8.1,
-                  13.2,
-                  16.5,
-                  19
-                ]
-              ]
+              [4.3, 1.6, 1, [1.8, 5.5, 7.7, 10.7, 12.9, 16.5]],
+              [1.1, 1.7, 1, [2, 5.6, 7.8, 13, 16.5]]
             ],
-            "bands": [
-              3.6
-            ],
-            "pilasters": [
-              0.3,
-              3.7,
-              14.9,
-              20.3
-            ],
+            "bands": [3.6],
+            "pilasters": [0.3, 3.6, 14.8],
             "cornice": true,
             "shop": {
               "high": 2.9,
-              "wood": "#8a6a3a",
-              "openings": [
-                [
-                  "D",
-                  10.7,
-                  11.9
-                ]
-              ]
+              "wood": "#c9a869",
+              "openings": [["D", 10.3, 11.7]]
             },
-            "balconies": [
-              [
-                19,
-                3.9,
-                2
-              ]
-            ]
+            "canopies": [[9.95, 12.05, 3.02, 0.3, "#efe9da"]]
           },
           "g-1": {
-            "frame": "#e9dcb8",
+            "frame": "#efe9da",
+            "bands": [3.6],
             "floors": [
-              [
-                4.3,
-                1.6,
-                1,
-                3
-              ],
-              [
-                1.1,
-                1.7,
-                1,
-                2
-              ]
+              [7.5, 1.4, 1, [3.9, 6.6]],
+              [4.3, 1.6, 1, [3.6, 7.4]],
+              [1.1, 1.7, 1, [7.3]]
             ]
           },
           "g1": {
-            "frame": "#e9dcb8",
-            "bands": [
-              3.6
-            ],
+            "frame": "#efe9da",
+            "bands": [3.6],
             "cornice": true,
             "floors": [
-              [
-                4.3,
-                1.6,
-                1,
-                [
-                  2,
-                  5
-                ]
-              ],
-              [
-                1.1,
-                1.7,
-                1,
-                [
-                  2,
-                  5
-                ]
-              ]
+              [4.3, 1.6, 1, [4.3]],
+              [1.1, 1.7, 1, [4.3]]
             ]
           },
           "l-1": {
             "frame": "#e9dcb8",
             "floors": [
-              [
-                4.3,
-                1.6,
-                1,
-                [
-                  2,
-                  5,
-                  8
-                ]
-              ],
-              [
-                1.1,
-                1.7,
-                1,
-                [
-                  2,
-                  5,
-                  8
-                ]
-              ]
+              [4.3, 1.6, 1, [2, 5, 8]],
+              [1.1, 1.7, 1, [2, 5, 8]]
             ]
+          },
+          "c": {
+            "frame": "#efe9da",
+            "floors": [[1.1, 1.7, 1, 1]],
+            "bands": [3.4],
+            "cornice": true,
+            "balconies": [[1.63, 3.95, 2.5]]
           }
-        }
+        },
+        "cut": [1, 1, 2.3, 3],
+        "plinthColour": "#dcd6c6"
       }
     },
     {
-      "box": [
-        1767.8,
-        3297.8,
-        2.8108,
-        23.3,
-        10,
-        7,
-        11
-      ],
-      "shape": "hip",
-      "wall": "#c79a4d",
-      "roof": "#41424a",
+      "box": [1765.08, 3298.65, 2.8108, 17.6, 10, 7, 11],
+      "shape": "gable",
+      "wall": "#c0913f",
+      "roof": "#3c3b45",
       "parts": {
         "boarded": true,
         "plinth": 0.6,
         "chimneys": [
-          [
-            5,
-            0,
-            "brick"
-          ]
+          [4.9, 0.3, "brick"],
+          [2, 0.3, "brick"]
         ],
         "fronts": {
           "l1": {
-            "frame": "#e9dcb8",
-            "bands": [
-              3.6
-            ],
+            "frame": "#efe9da",
+            "bands": [3.6],
             "cornice": true,
             "floors": [
-              [
-                4.3,
-                1.6,
-                1,
-                8
-              ],
-              [
-                1.1,
-                1.7,
-                1,
-                8
-              ]
-            ]
+              [4.3, 1.6, 1, [1.5, 4.8, 8.1, 11.3, 14.9]],
+              [1.1, 1.7, 1, [1.5, 8.1, 11.3, 14.9]]
+            ],
+            "shop": {
+              "high": 2.9,
+              "wood": "#c9a869",
+              "openings": [["D", 4.25, 5.35]]
+            }
           },
           "g1": {
-            "frame": "#e9dcb8",
+            "frame": "#efe9da",
             "floors": [
-              [
-                4.3,
-                1.6,
-                1,
-                2
-              ],
-              [
-                1.1,
-                1.7,
-                1,
-                2
-              ]
+              [4.3, 1.6, 1, 2],
+              [1.1, 1.7, 1, 2]
             ]
           },
+          "g-1": {},
           "l-1": {
-            "frame": "#e9dcb8",
+            "frame": "#efe9da",
             "floors": [
-              [
-                4.3,
-                1.6,
-                1,
-                [
-                  14,
-                  17,
-                  20,
-                  22.5
-                ]
-              ],
-              [
-                1.1,
-                1.7,
-                1,
-                [
-                  14,
-                  17,
-                  20,
-                  22.5
-                ]
-              ]
+              [4.3, 1.6, 1, [1.6, 5]],
+              [1.1, 1.7, 1, [1.6, 5]]
             ]
-          },
-          "g-1": {}
-        }
+          }
+        },
+        "plinthColour": "#dcd6c6"
       }
     }
   ]

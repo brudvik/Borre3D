@@ -1,7 +1,9 @@
 # Sources: the hotels
 
 The hotels that were open in 1964, in Horten and Åsgårdstrand. Everything else is in [SOURCES.md](SOURCES.md). GJ is
-Gjengangeren, read at the National Library of Norway (NB). Pictures in newspapers were only looked at.
+Gjengangeren, read at the National Library of Norway (NB). TB is Tønsbergs Blad, and AB64 the
+address book for Vestfold 1964/65. Pictures in newspapers were only looked at. AB64 (pp. 1379–1380) lists the places to
+stay: Baggerød, Central and Grand in Horten, Det Nye Victoria and Grand in Åsgårdstrand, and Solhøiden Turisthytte.
 
 ## HORTEN-073, Grand Hotell
 
@@ -12,7 +14,9 @@ Gjengangeren, read at the National Library of Norway (NB). Pictures in newspaper
   ([NB](https://www.nb.no/items/72ec81be8c201f61585e5122bd778bc0)), both in the public domain. The first shows «André»
   in letters of light, the second an empty board. So the second is probably the older.
 - **The colours** are from Widerøe's photo of 1960: salmon red walls, brown windows, yellow letters on dark green.
-- **Assumed:** the flowers' colours, the kind of trees, and the back.
+- **The back** is from Widerøe's photos of 30 September 1964 (147213 and 147214), checked against that of 1960.
+- **The day itself:** André advertised music and dancing for 18 May 1964 (GJ 16 May 1964, p. 6).
+- **Assumed:** the flowers' colours, and the kind of trees.
 - Grand bought Central Hotell, and took it over on 1 February 1958 (GJ 22 January 1958, p. 6).
 
 ## HORTEN-072, Baggerød hotell
@@ -24,3 +28,19 @@ Gjengangeren, read at the National Library of Norway (NB). Pictures in newspaper
   with the flagpoles and the white furniture. The aerial photo of 18 May 1964 gives the outline of the lawn.
 - **Assumed:** how many tables there were and where each stood, the shape of the fountain, and the back.
 - The hotel began in Strandgata 1 in 1932 (Borreminne 2016, pp. 102–105).
+
+## HORTEN-182, Central Hotell
+
+- **The house** is from Widerøe's colour photo of 1960
+  ([NB](https://www.nb.no/items/4e35b7983ae90990184e43cf294bf42a)). The windows, balconies and chimneys were counted there.
+- **Its history:** the name is known from 1 February 1927. The roof was raised in 1955 (GJ 18 August 1955), and rooms for
+  staff were made in the loft in 1961 (GJ 13 June 1961). The cafeteria Bagatelle was there from May 1960. In July 1964 the
+  old dining room had two bowling lanes for a while (GJ 11 July 1964, p. 2).
+- **Assumed:** the north and west sides. No picture of a sign for Bagatelle was found, so there is none.
+
+## HORTEN-074, Rønngården
+
+- Not a hotel in 1964, but the inn Hotel Prinds Carl had the address in the 1800s (GJ 8 June 1968, p. 4). The name and the
+  address, Fergegaten 1, are certain now (GJ 8 September 1970, p. 2). It burnt in 1974 (GJ 19 October 1974).
+- **The cut corner, the roof and the windows** are from three of Widerøe's photos of 1960 and 1964.
+- People lived there in 1964. They are not named, since some may be living.
