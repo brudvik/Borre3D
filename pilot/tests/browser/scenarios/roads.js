@@ -4,7 +4,10 @@
 export default async function ({ pilot, check }) {
   // Known obstacles: parked cars, gate posts and signs, and everything on the paved square at the town hall.
   // Cars on the move are where they should be, and do not count.
-  const isTraffic = (x, y) => pilot.cars.some((car) => car.active && Math.hypot(car.x - x, car.y - y) < 6);
+  const bus = pilot.bus.model.group.position;
+  const isTraffic = (x, y) =>
+    Math.hypot(bus.x - x, -bus.z - y) < 8 ||
+    pilot.cars.some((car) => car.active && Math.hypot(car.x - x, car.y - y) < 6);
   // Cars parked in drives and yards in Åsgårdstrand do not count either.
   const parked = DATA.town.flatMap(({ garden }) => garden?.cars ?? []);
   const isParked = (x, y) => parked.some((car) => Math.hypot(car[0] - x, car[1] - y) < 3.5);
