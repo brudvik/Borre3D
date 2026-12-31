@@ -1,0 +1,55 @@
+{
+  "id": "LANGGRUNN-024",
+  "title": "Lite skur på skrå, Langgrunn",
+  "facts": [
+    "Et lite skur i to høyder ved siden av båtskuret. Det står på skrå mot veien på flyfotoet fra 1964. På bildene fra 1966 er det skjult av trær"
+  ],
+  "sources": ["Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, takform, skygger og vei"],
+  "missing": ["Hva skuret ble brukt til", "Vegger, dør og farger er antatt"],
+  "basis": "map",
+  "colours": "Brune, umalte vegger er antatt. Taket er lyst",
+  "buildings": [
+    {
+      "box": [1136.1, 958.7, 0.79, 7.2, 4.6, 2.5, 3.0],
+      "shape": "lean",
+      "wall": "#857560",
+      "roof": "#a3a198",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "boarded": true,
+        "chimneys": [],
+        "roofKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.3, 0.05, 1, 1.95],
+          ["F", 0.7, 1.1, 1.2, 0.8]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [1133.3, 961.4, 0.79, 5, 2.9, 1.6, 2.1],
+      "shape": "lean",
+      "wall": "#857560",
+      "roof": "#a3a198",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "boarded": true,
+        "chimneys": [],
+        "roofKind": 1
+      },
+      "walls": {
+        "g-1": [["D", 0.5, 0.05, 0.9, 1.6]],
+        "l1": [],
+        "l-1": [],
+        "g1": []
+      }
+    }
+  ],
+  "replaces": [[1134.1, 961.8]]
+}
