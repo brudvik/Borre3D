@@ -29,8 +29,8 @@ function builderAt(x, y, angle) {
   return createBuilder(x, y, groundHeight(x, y), angle, shared);
 }
 
-/** Houses where nobody lived: the municipal offices and the old school beside them. */
-const PUBLIC_HOUSES = /^(villa_valm|vaaning)$/;
+/** Houses where nobody lived: the municipal offices, the old school beside them, and the burial chapel. */
+const PUBLIC_HOUSES = /^(villa_valm|vaaning|n_ved_kirken)$/;
 
 /** The ends of the logs in a woodpile, one metre of it. */
 let logEnds = null;
