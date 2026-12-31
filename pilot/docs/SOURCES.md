@@ -99,7 +99,8 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
 - The houses in the south follow Widerøe 128834 (24 June 1959). `n_hall357` and `n_hall355` are not in that photo, and
   are marked as assumed. Whether BORRE-159 and BORRE-160 stood there in 1960 is an open question.
 - The path behind the church follows the aerial photo of 18 May 1964.
-- There are no flagpoles at the church gate or the war memorial: photos from 1950 and 1959 show none.
+- There are no flagpoles at the church gate or the war memorial: photos from 1950 and 1959 show none. When they came is
+  not known. A flag at the church is first told of in Gjengangeren, 26 August 2000.
 
 ## Landscape, park and railway
 

@@ -69,10 +69,20 @@ const AFTER_THE_WALL = 2089324758;
 
 /** Openings in the wall for the gate, the steps and the way in to the chapel: metres east and north, half the width. */
 const WALL_OPENINGS = [
-  [38.2, -12.4, 2.55],
+  [38.2, -12.4, 2.2],
   [75.3, -43.8, 1.45],
   [128.3, 37.2, 2],
 ];
+
+/**
+ * Is a place in one of the openings in the wall around the churchyard?
+ *
+ * @param {number} x - metres east
+ * @param {number} y - metres north
+ */
+export function isWallOpening(x, y) {
+  return WALL_OPENINGS.some(([a, b, half]) => Math.hypot(x - a, y - b) < half);
+}
 
 /**
  * Builds the wall around the churchyard. The aerial photo of 18 May 1964 shows where it went, and that it was moved out
@@ -80,7 +90,7 @@ const WALL_OPENINGS = [
  */
 export function buildStoneWalls() {
   SCENE.stoneWalls.forEach((line, i) => {
-    const isOpen = (x, y) => i == 0 && WALL_OPENINGS.some(([a, b, half]) => Math.hypot(x - a, y - b) < half);
+    const isOpen = (x, y) => i == 0 && isWallOpening(x, y);
     layDryWall(line, { high: 0.86, thick: 0.66, isOpen });
   });
   state.randomSeed = AFTER_THE_WALL;

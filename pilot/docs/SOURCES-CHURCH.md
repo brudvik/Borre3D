@@ -56,6 +56,25 @@ What the model shows of the church, outside and inside, where it is from, and wh
   stops there in the aerial photo. How wide it was, and whether it had a gate, is not known. The height, 0.86 m, is
   estimated from 128832, and is the same for the new wall.
 
+## The gate
+
+- Gjengangeren, 9 May 1968, p. 4: the gate was finished in 1934. No report from that year is found: Gjengangeren from
+  1934 is not on the web, and the other papers that are do not tell of it. Who drew and forged it is not known.
+- **The iron leaves** are gone, but the pins they hung on are still in the pillars, and two sockets are in the paving. Google
+  Street View shows them open in June 2009 and June 2017, only the narrow one open in September 2010, and both closed in
+  August 2012. In September 2019 they are gone. The pattern is read from 2010 and 2012: a leaf of three fields in the north and one of a
+  single field in the south, double bars, short bars that change sides, a lock on both, and a cross in half a ring.
+- **They hung there in 1950.** Riksantikvaren A078-0004 shows the gate from the south-west. With the measures from 2012, the
+  post by the hinge, the two posts between the fields and the post at the slit fall where the photo has them, 1.2 m high.
+- The measures: the height of the pillars, 2.1 m, from Street View and the distance to the camera, and the rest as shares of it
+  in close photographs taken in the winter of 2026. The pillars are 0.6 m wide and 1.3 m deep, with 2.8 m between
+  them. The model had them 1 m wide before, with a frame of beams that no photo shows.
+- The flagstones are drawn after the same photographs and Commons pictures by Wolfmann (2021). In the aerial photo of 1964
+  the walk is not light, as the gravel around the church is.
+- **Not drawn**, since they are not in the photos of 1950 and 1959: two flagpoles, a notice board of wrought iron and a bronze
+  plate, «BORRE KIRKE / OPPFØRT OMKRING 1100. / HOVEDRESTAURERING 1928.», and a brown tile with Psalm 95, verse 4. The
+  first word of a flag at the church is in Gjengangeren, 26 August 2000, p. 4. The poles are in Street View from 2009.
+
 ## The graves and the paths
 
 - The step `churchyard` finds the graves in the aerial photo of 18 May 1964: 457 dark spots, which are stones with their

@@ -3,7 +3,8 @@
  */
 import { buildChapel } from '../church/chapel.js';
 import { paveParkPaths } from '../church/churchyard-paths.js';
-import { buildChurchGate, buildWallSteps } from '../church/churchyard.js';
+import { buildChurchGate } from '../church/church-gate.js';
+import { buildWallSteps } from '../church/churchyard.js';
 import { buildMausoleum } from '../church/mausoleum.js';
 import { buildWarMemorial } from '../church/war-memorial.js';
 import { paint } from '../core/materials.js';

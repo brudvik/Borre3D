@@ -953,6 +953,7 @@
         "Kirken er åpen, og om kvelden er lysene tent. Rommet ble restaurert i 1927–28 av arkitekt Lorents Ree. Domenico Erdmann malte galleriet, orgelhuset og taket i koret, der de fire evangelistene er omgitt av roser og ranker.",
         "Korset mellom vinduene er en kopi av middelalderkorset fra Borre. Sam Eyde ga den til kirken. Dåpsengelen i koret kan senkes ned når noen skal døpes.",
         "Man kan gå bak alteret. Der er døra inn til sakristiet, der presten samler dåpsfølget rundt et stort, mørkt trebord. I sakristiet står en gammel, jernbeslått kiste til kirkesølvet, og på veggen henger silhuetter med bibelske bilder.",
+        "Porten i kirkegårdsmuren sto ferdig i 1934. To stolper av kløyvd porfyr bærer et tegltak, og mellom dem hang to fløyer av smijern: en bred med tre felt og en smal med et kors øverst. Fløyene er på et bilde fra 1950 og på gatebilder til 2017. I 2019 var de borte. Hengslene sitter i stolpene ennå.",
         "Klokka i tårnet er støpt av Olsen Nauen klokkestøperi i 1846 og veier 100 kg. Kirken har også en klokke fra 1807, støpt av Borger Riise. Den er ikke tegnet, for vi vet ikke hvor den hang i 1960."
       ],
       "sources": [
@@ -967,9 +968,14 @@
         "Borreminne 2009, s. 44–53",
         "Borreminne 1998/1999, s. 74–81",
         "Thrap-Meyers grunnplan, ca. 1870",
-        "Lokalkunnskap"
+        "Lokalkunnskap",
+        "Gjengangeren 9. mai 1968, s. 4 (porten)",
+        "Google Street View 2009, 2010, 2012, 2017 og 2019 (smijernsporten)",
+        "Nærbilder av kirken og porten, 2026"
       ],
-      "missing": ["Hvordan trappene i våpenhuset så ut", "Hvem hodet over døra forestiller, og hvor gammelt det er", "Fargen på døra til våpenhuset i 1964", "Bilder fra sakristiet"],
+      "missing": ["Hvordan trappene i våpenhuset så ut", "Hvem hodet over døra forestiller, og hvor gammelt det er", "Fargen på døra til våpenhuset i 1964", "Bilder fra sakristiet",
+        "Hvem som tegnet og smidde porten, og hvorfor smijernet ble tatt bort",
+        "Når oppslagstavla, bronseskiltet og flaggstengene ved porten kom. De er ikke på bildene fra 1950 og 1959, og er ikke tegnet"],
       "basis": "drawn",
       "boxesFrom": "church-boxes.json"
     },

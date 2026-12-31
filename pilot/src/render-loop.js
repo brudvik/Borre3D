@@ -1,6 +1,7 @@
 /**
  * @file Draws one frame: movement, light, sky, compass and bloom.
  */
+import { updateIronGate } from './church/iron-gate.js';
 import { aimFarShadows, endFarShadows } from './core/far-shadows.js';
 import { SCENE, byId, vec3 } from './core/helpers.js';
 import { updateIndoorLight } from './core/indoor-light.js';
@@ -138,6 +139,7 @@ export function renderFrame(now) {
   updateFerryWaiting();
   showEastShore();
   updateOpenHouses(dt);
+  updateIronGate(dt);
   updateClearGlass(dt);
   updateIndoorLight(sharedUniforms.daylight.value);
   updateShoreLamps(dt);

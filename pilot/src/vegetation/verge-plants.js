@@ -10,6 +10,7 @@ import { walkAlong } from '../core/meshes.js';
 import { createRandom } from '../core/random.js';
 import { growPlants } from '../outdoors/plant-cards.js';
 import { surfaceAt } from '../sound/ground-surface.js';
+import { isWallOpening } from '../outdoors/fences.js';
 import { isFree } from '../visitor/collision.js';
 
 /** What grows in each kind of place, with the share of each, and how high it is. `straw` is from last year. */
@@ -113,7 +114,7 @@ function plantFootOfWall(plants, line) {
   walkAlong(
     line,
     (x, y, long, angle) => {
-      if (isFree(x, y)) return;
+      if (isFree(x, y) || isWallOpening(x, y)) return;
       for (const side of [-1, 1]) {
         const beside = (out) => [x - Math.sin(angle) * out * side, y + Math.cos(angle) * out * side];
         if (isFree(...beside(1.2))) putPlant(plants, 'wall', ...beside(0.46 + vergeRandom() * 0.25), true);
