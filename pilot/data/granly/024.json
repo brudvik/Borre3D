@@ -1,0 +1,133 @@
+{
+  "id": "GRANLY-024",
+  "title": "Strømsveien 30, okergult hus med rødt tak",
+  "facts": [
+    "Okergult hus med rødt tak og hvite vinduer. I juli 1960 sto det helt nytt og alene på jordet, med nedlagt grus rundt og en kasse for å blande mørtel ved veggen",
+    "I 1964 hadde det fått stor terrasse mot sør, og hagen var delt opp med lave murer. Sør for huset begynte jordene"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002604",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Strømsveien 30",
+  "property": "20/331",
+  "buildings": [
+    {
+      "box": [441.2, 1549.2, 1.323, 8.3, 8.1, 4.2, 7.0],
+      "shape": "gable",
+      "wall": "#c08f33",
+      "roof": "#a8685a",
+      "parts": {
+        "chimneys": [[0.2, -0.2, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "back": true,
+            "from": -4.05,
+            "to": 4.05,
+            "out": 3.0,
+            "high": 0.5,
+            "low": 0.5,
+            "roof": "deck",
+            "parapet": "#e4e1d6"
+          },
+          {
+            "face": "g",
+            "from": -1.6,
+            "to": 1.6,
+            "out": 1.5,
+            "high": 3.1,
+            "low": 2.6,
+            "roof": "lean",
+            "features": [["D", 0.5, 0.45, 0.95, 2.0, "#6f3426"]]
+          }
+        ],
+        "boarded": true,
+        "plinth": 0.6,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.28, 1.35, 1.3, 1.35],
+          ["F", 0.74, 1.35, 1.3, 1.35],
+          ["K", 0.5, -0.1, 0.7, 0.35]
+        ],
+        "l-1": [
+          ["F", 0.25, 1.35, 1.15, 1.25],
+          ["F", 0.75, 1.35, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.35, 3.9, 1.15, 1.25],
+          ["F", 0.65, 3.9, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.3, 3.95, 1.0, 1.3],
+          ["F", 0.62, 3.95, 1.0, 1.3],
+          ["G", 0.25, 1.2, 1.6, 1.3],
+          ["D", 0.82, 0.5, 0.95, 2.05, "#6f3426"]
+        ]
+      }
+    },
+    {
+      "box": [452.6, 1537.9, 1.35, 3.8, 2.8, 2.1, 2.7],
+      "shape": "gable",
+      "wall": "#d9d5c8",
+      "roof": "#8f8b82",
+      "isOutbuilding": true,
+      "from": "1964-05-18",
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [["D", 0.5, 0.05, 0.85, 1.8, "#8a8478"]],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [426.6, 1538.4],
+          [458.4, 1532.8]
+        ],
+        "masonry",
+        0.5
+      ],
+      [
+        [
+          [430.4, 1562.6],
+          [465.4, 1557]
+        ],
+        "masonry",
+        0.5
+      ],
+      [
+        [
+          [451.8, 1545.6],
+          [449.4, 1535]
+        ],
+        "masonry",
+        0.35
+      ]
+    ],
+    "gone": [[455.5, 1544.5]]
+  },
+  "replaces": [
+    [429.9, 1533],
+    [460.1, 1556.7]
+  ]
+}
