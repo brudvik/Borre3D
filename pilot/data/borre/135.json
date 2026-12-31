@@ -1,0 +1,36 @@
+{
+  "id": "BORRE-135",
+  "title": "Uthus",
+  "facts": [
+    "Rødt uthus bak det hvite huset. Bare den ene gavlen og litt av taket ses på fargebildet, mellom trærne",
+    "Portene er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes fargebilder nr. 2594 og 2595 fra 19. juli 1960"
+  ],
+  "missing": ["Hva bygningen ble brukt til", "Når den ble bygd", "Bilder fra bakken"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-348.0, 90.0, 0.07, 13.5, 5.5, 2.6, 4.8],
+      "shape": "gable",
+      "wall": "red",
+      "roof": "greyBrown",
+      "isOutbuilding": true,
+      "walls": {
+        "l1": [
+          ["L", 0.25, 0.1, 2.4, 2.2],
+          ["D", 0.5, 0.1],
+          ["k", 0.75, 1.5]
+        ],
+        "l-1": [
+          ["k", 0.3, 1.6],
+          ["k", 0.7, 1.6]
+        ],
+        "g1": [["k", 0.5, 2.9, 0.7, 0.7]],
+        "g-1": [["X", 0.5, 2.7, 0.8, 0.8, "#d9d4c5"]]
+      }
+    }
+  ]
+}
