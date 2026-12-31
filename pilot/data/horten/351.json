@@ -1,18 +1,27 @@
 {
   "id": "HORTEN-351",
-  "title": "Det hvite huset ved båthavna",
+  "title": "Horten Motorverksted, BP-stasjonen ved båthavna",
   "facts": [
-    "Et hvitt hus med bratt, mørkt tak, midt mellom båtopplaget og hallen",
-    "Bakgården var full av deler og vrak på alle bildene"
+    "Verkstedet på Fyllinga: et hvitt hus med bratt, mørkt tak, og en bensinstasjon fra BP like sør for det",
+    "Stasjonen var en hvit bod med flatt tak og gult bånd rundt. Foran den sto pumpene på en egen kant, med høye lampestolper som hadde gul fot, og et hvitt skilt med BP-skjoldet",
+    "I april 1961 sto to store BP-skilt lent mot husveggen. Boden er ikke å se på det bildet, men på flyfotoet fra mai 1964 er den på plass",
+    "Bak boden var tankbiler parkert. Gården var full av deler og vrak på alle bildene",
+    "Horten Motorverksted fikk leie mer av plassen av havnevesenet i 1957"
   ],
   "sources": [
-    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
-    "Fargefoto fra lufta, 30. august 1965 (Widerøe 162183, Nasjonalbiblioteket, falt i det fri): gavlen mot sør, taket og fargene",
-    "Fargefoto fra lufta, 6. juni 1969 (Widerøe 191468 og 191469, Nasjonalbiblioteket, falt i det fri)"
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no): plass, mål, pumpene og bilene bak boden",
+    "Skråfoto fra lufta, 20. april 1961 (Widerøe 138805, Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/a8407d1005ef088a31ff7053e702cdc4): BP-skiltene ved veggen",
+    "Fargefoto fra lufta, 30. august 1965 (Widerøe 162183, Nasjonalbiblioteket, falt i det fri): gavlen mot sør, boden, skiltet og fargene",
+    "Fargefoto fra lufta, 6. juni 1969 (Widerøe 191468 og 191469, Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/cea7b25d339c5720c7541244eeabbc15): pumpene og lampene",
+    "Norges handelskalender 1958/59, 1962/63 og 1964/65, «Bensinstasjoner» under Horten: Horten Motorverksted, Kanalhavnen (nb.no)",
+    "Gjengangeren 19. oktober 1957, s. 3, og 15. juni 1959, s. 5 (nb.no)"
   ],
   "missing": [
-    "Hvem som bodde eller arbeidet her",
-    "Når det ble bygd",
+    "At verkstedet er nettopp dette huset, slutter vi av BP-skiltene, bensinstasjonen og adressen. Ingen kilde sier det med rene ord",
+    "Når boden ble bygd. Det var etter april 1961 og før mai 1964",
+    "Hvor mange pumper det var i 1964. Tre er antatt, etter bildet fra 1969. Fargene er fra 1965 og 1969",
+    "Hva slags biler som sto bak boden i 1964. Tankbiler sto der i 1961 og 1969",
+    "Når huset ble bygd",
     "Høydene er regnet ut fra skyggene i flyfotoet, og er usikre"
   ],
   "basis": "photo",
@@ -22,7 +31,10 @@
       "shape": "gable",
       "wall": "#e9e6dc",
       "roof": "#3f4146",
-      "parts": { "wallKind": 1, "chimneys": [[1.5, 0, "brick"]] },
+      "parts": {
+        "wallKind": 1,
+        "chimneys": [[1.5, 0, "brick"]]
+      },
       "walls": {
         "g1": [
           ["F", 0.5, 1.1, 1.9, 1.2],
@@ -52,8 +64,46 @@
       "wall": "#dcdad0",
       "roof": "#d3d1c8",
       "isOutbuilding": true,
-      "parts": { "wallKind": 2, "chimneys": [], "flat": { "edge": "#c9c5b8", "high": 0.3, "over": 0.15 } },
-      "walls": { "l-1": [["L", 0.5, 0.05, 2.4, 2, "#a9a596"]], "l1": [], "g1": [], "g-1": [] }
+      "parts": {
+        "wallKind": 2,
+        "chimneys": [],
+        "flat": {
+          "edge": "#c9c5b8",
+          "high": 0.3,
+          "over": 0.15
+        }
+      },
+      "walls": {
+        "l-1": [["L", 0.5, 0.05, 2.4, 2, "#a9a596"]],
+        "l1": [],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [2308.9, 3681.2, 0.35, 5.2, 5.6, 2.7, 2.9],
+      "shape": "flat",
+      "wall": "#eceae1",
+      "roof": "#55585a",
+      "parts": {
+        "wallKind": 5,
+        "chimneys": [],
+        "flat": {
+          "edge": "#e4c63c",
+          "high": 0.35,
+          "over": 0.65
+        }
+      },
+      "walls": {
+        "g1": [
+          ["F", 0.35, 0.8, 2.6, 1.5],
+          ["D", 0.8, 0.05, 0.95, 2.1, "#4c5a5e"]
+        ],
+        "l1": [["F", 0.68, 1.0, 1.4, 1.2]],
+        "g-1": [],
+        "l-1": []
+      },
+      "isBare": true
     }
   ],
   "garden": {}

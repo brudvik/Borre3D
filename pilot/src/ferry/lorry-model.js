@@ -35,13 +35,29 @@ function pressSheet(build, outline, width, material) {
 }
 
 /**
+ * Puts an oval tank on the platform of a lorry, with a walkway and lids on top.
+ *
+ * @param {Object} build - from createBuilder
+ * @param {string} colour - CSS colour of the tank
+ */
+function loadTank(build, colour) {
+  const enamel = paint(colour, { roughness: 0.35 });
+  const barrel = new THREE.CylinderGeometry(0.72, 0.72, 3.7, 24).rotateZ(Math.PI / 2).scale(1, 0.86, 1.36);
+  build.add(barrel, enamel, -1.6, 1.72, 0);
+  build.box(3.3, 0.06, 0.5, paint('#55585a'), -1.6, 2.32, 0);
+  for (const X of [-2.7, -1.6, -0.5])
+    build.add(new THREE.CylinderGeometry(0.2, 0.2, 0.14, 14), enamel, X, 2.42, 0);
+}
+
+/**
  * Builds a lorry. The front points along x, and it stands on the ground at 0.
  *
  * @param {Object} build - from createBuilder
- * @param {boolean} hasCrates - crates on the platform, and otherwise a tarpaulin
+ * @param {string} load - `crates`, `canvas` for a tarpaulin, or the CSS colour of a tank
+ * @param {string} [colour] - CSS colour of the cab
  */
-function buildLorry(build, hasCrates) {
-  const lacquer = paint(TINTED, { roughness: 0.34, envMapIntensity: 0.8 });
+export function buildLorry(build, load, colour = TINTED) {
+  const lacquer = paint(colour, { roughness: 0.34, envMapIntensity: 0.8 });
   const glass = paint('#2b363b', { roughness: 0.12, metalness: 0.3, envMapIntensity: 1 });
   const chrome = paint('#c9c8c2', { roughness: 0.25, metalness: 0.7, envMapIntensity: 1 });
   const rubber = paint('#1d1c1b');
@@ -81,14 +97,15 @@ function buildLorry(build, hasCrates) {
   build.box(4.1, 0.12, 2.16, boards, -1.6, 0.98, 0);
   for (const side of [-1, 1]) build.box(4.1, 0.48, 0.05, boards, -1.6, 1.1, side * 1.07);
   for (const X of [-3.63, 0.43]) build.box(0.05, 0.48, 2.16, boards, X, 1.1, 0);
-  if (hasCrates) {
+  if (load == 'crates') {
     const crate = paint('#a88756');
     for (let i = 0; i < 24; i++) {
       const [X, up, Z] = [i % 4, Math.floor(i / 12), Math.floor(i / 4) % 3];
       if (i == 23 || i == 14) continue;
       build.box(0.86, 0.6, 0.62, crate, -3 + X * 0.93, 1.1 + up * 0.62, (Z - 1) * 0.67);
     }
-  } else {
+  } else if (load != 'canvas') loadTank(build, load);
+  else {
     const canvas = paint('#6c7056');
     pressSheet(
       build,
@@ -133,8 +150,8 @@ const SHAPES = {
   car: (build) => buildCar('car', '#fffffe', null, build),
   boot: (build) => buildCar('car', TINTED, null, build),
   van: (build) => buildCar('van', TINTED, null, build),
-  lorry: (build) => buildLorry(build, false),
-  crates: (build) => buildLorry(build, true),
+  lorry: (build) => buildLorry(build, 'canvas'),
+  crates: (build) => buildLorry(build, 'crates'),
 };
 
 /**

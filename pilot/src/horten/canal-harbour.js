@@ -19,7 +19,7 @@ import { JETTIES, JETTY_TOP, STAKE_TOPS, lineBetween, tieBetween } from './canal
 import { CANAL_AFLOAT, CANAL_ASHORE } from './canal-berths.js';
 
 /** The platform with the little fuel house at the end of the cross jetty. */
-const FUEL_STAGE = { at: [2374, 3710.8, -1.05], half: [4.6, 3.2] };
+const OUTER_STAGE = { at: [2374, 3710.8, -1.05], half: [4.6, 3.2] };
 
 /** Walls of concrete along the shore, and their thickness and top. */
 const SHORE_WALLS = [
@@ -47,7 +47,7 @@ const SHORE_WALLS = [
 ];
 
 /** Concrete, iron, the pale walls of the fuel house, and stakes. */
-const [SHORE_CONCRETE, MOORING_IRON, FUEL_WALL, FUEL_ROOF] = [
+const [SHORE_CONCRETE, MOORING_IRON, PIER_HUT_WALL, PIER_HUT_ROOF] = [
   paint('#aaa598', { kind: STONE.concrete }),
   paint('#3a3a38', { metalness: 0.3, roughness: 0.6 }),
   paint('#cfcabb', { kind: 1 }),
@@ -119,21 +119,18 @@ function buildJetty({ ends, wide, stakes }) {
 }
 
 /**
- * The platform with the fuel house.
+ * The platform with the hut.
  */
-function buildFuelStage() {
-  const { at, half } = FUEL_STAGE;
+function buildOuterStage() {
+  const { at, half } = OUTER_STAGE;
   const build = createBuilder(at[0], at[1], 0, at[2]);
   const area = [-half[0], half[0], -half[1], half[1]];
   layQuayDeck(build, at, area, JETTY_TOP);
   driveQuayPiles(build, area, JETTY_TOP, 3);
-  build.box(3, 2.35, 2.6, FUEL_WALL, -2.6, JETTY_TOP, 0.6);
-  build.box(3.6, 0.12, 3.2, FUEL_ROOF, -2.6, JETTY_TOP + 2.35, 0.6, 0.05);
+  build.box(3, 2.35, 2.6, PIER_HUT_WALL, -2.6, JETTY_TOP, 0.6);
+  build.box(3.6, 0.12, 3.2, PIER_HUT_ROOF, -2.6, JETTY_TOP + 2.35, 0.6, 0.05);
   build.window('g', 0.6, JETTY_TOP + 1, JETTY_TOP + 1.9, 1.1, -1.1);
   build.window('l', -2.6, JETTY_TOP + 1, JETTY_TOP + 1.9, 1, 1.9);
-  // the pump
-  build.box(0.42, 1.45, 0.36, paint('#b0342b'), 0.6, JETTY_TOP, 1.9);
-  build.box(0.36, 0.3, 0.38, FUEL_WALL, 0.6, JETTY_TOP + 1.05, 1.9);
   build.obstruct(-2.6, 0.6, 1.6, 1.4, JETTY_TOP - 0.5, JETTY_TOP + 2);
   build.finish();
 }
@@ -157,7 +154,7 @@ function buildShoreWalls() {
  */
 export function buildCanalHarbour() {
   JETTIES.forEach(buildJetty);
-  buildFuelStage();
+  buildOuterStage();
   buildShoreWalls();
   // below the road in the south the shore is tipped stone
   tipStones(

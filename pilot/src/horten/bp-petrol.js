@@ -1,6 +1,6 @@
 /**
- * @file What stood outside the BP stations in Horten: the kerb with pumps, the tall lamps with a yellow foot, and
- * the white board with the shield. The buildings are in their files.
+ * @file What stood outside the two BP stations in Horten: the kerb with pumps, the tall lamps with a yellow foot, and
+ * the white board with the shield. The buildings are in `data/horten/382.json` and `data/horten/351.json`.
  *
  * Where the pumps stood is measured in the aerial photo of 18 May 1964. The looks are from Widerøe's colour photos: the
  * station in Torvgata from 1960 (002495), and the one by the canal harbour from 30 August 1965 (162183) and 6 June 1969
@@ -11,13 +11,14 @@ import { foundationStone, whitePaint } from '../core/building-parts.js';
 import { canvasTexture, paint, standardMaterial } from '../core/materials.js';
 import { obstacles } from '../core/meshes.js';
 import { groundHeight } from '../core/terrain.js';
+import { buildLorry } from '../ferry/lorry-model.js';
 import { sharedTile } from '../houses/house-types.js';
 
 /** Green and yellow of BP. */
 const BP_PAINT = { green: '#1f7044', yellow: '#e8c531' };
 
 /**
- * The stations. The kerb is given by its middle, its angle and its length, and the pumps and the lamps by metres
+ * The two stations. The kerb is given by its middle, its angle and its length, and the pumps and the lamps by metres
  * along it. `side` is the way that the lamps reach out: 1 is to the right of the angle.
  */
 const BP_STATIONS = [
@@ -28,6 +29,19 @@ const BP_STATIONS = [
     side: -1,
     board: [1649.9, 3827.6],
   },
+  {
+    kerb: [2315.2, 3685.2, -1.22, 6.2],
+    pumps: [-1, 0.1, 1.2],
+    lamps: [-2.2, 2.3],
+    side: 1,
+    board: [2320, 3687],
+  },
+];
+
+/** Tank lorries that stood behind the hut by the canal harbour: metres east and north, angle, cab and tank. */
+const PARKED_TANKERS = [
+  [2309.2, 3687.4, 3.49, BP_PAINT.green, '#e9e6da'],
+  [2309, 3695, 3.49, BP_PAINT.green, BP_PAINT.yellow],
 ];
 
 /** The face of the board: a yellow shield with a green edge and green letters, on white. */
@@ -120,7 +134,7 @@ function raiseBpBoard([x, y], angle) {
   obstacles.push([x, y, angle, 0.2, 0.2]);
 }
 
-/** Builds the pumps, the lamps and the boards of the stations. */
+/** Builds the pumps, the lamps and the boards of both stations, and the lorries. */
 export function buildBpStations() {
   for (const { kerb, pumps, lamps, side, board } of BP_STATIONS) {
     const [x, y, angle, length] = kerb;
@@ -130,5 +144,9 @@ export function buildBpStations() {
     for (const X of lamps) raiseBpLamp(build, X, side);
     build.obstruct(0, 0, length / 2, 0.55);
     raiseBpBoard(board, angle + Math.PI / 2);
+  }
+  for (const [x, y, angle, cab, tank] of PARKED_TANKERS) {
+    buildLorry(createBuilder(x, y, groundHeight(x, y), angle, sharedTile(x, y)), tank, cab);
+    obstacles.push([x, y, angle, 3.9, 1.2]);
   }
 }
