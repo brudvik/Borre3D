@@ -1,0 +1,84 @@
+{
+  "id": "HORTEN-461",
+  "title": "Rørestrandsveien 11, gammelt hus ved bakken",
+  "facts": [
+    "Hus med saltak på en stor tomt med trær og berg i dagen",
+    "Oppkjørselen kommer fra Hanchegata i øst"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Rørestrandsveien 11",
+  "property": "21/29",
+  "buildings": [
+    {
+      "box": [683, 1889.8, 1.62, 8.4, 8, 4, 7.4],
+      "shape": "gable",
+      "wall": "#e8e5da",
+      "roof": "#8f7a70",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0, 0, "brick"]],
+        "boarded": true,
+        "plinth": 0.6,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.2, 1.2, 1.8, 1.35],
+          ["F", 0.62, 1.35, 1.15, 1.25],
+          ["F", 0.86, 1.35, 1.15, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["D", 0.5, 0.6, 0.95, 2.05, "#7a5632"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1.15, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [661.8, 1931, 1.17, 8, 4.2, 2.4, 3.5],
+      "shape": "gable",
+      "wall": "#8a4a40",
+      "roof": "#a59b90",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["D", 0.5, 0.05, 0.95, 1.9, "#6a3a32"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "gone": [
+      [663.5, 1906.5],
+      [669.5, 1907.5]
+    ]
+  },
+  "replaces": [[700.5, 1901.0]]
+}
