@@ -1,0 +1,63 @@
+{
+  "id": "GRANLY-025",
+  "title": "Tveitenveien 23, nytt hus ved jordet",
+  "facts": [
+    "Tomta var tom eller bare en grunnmur i juli 1960, og huset er med på flyfotoet fra mai 1964. Det er altså bygd i mellomtiden",
+    "Da var dette det siste huset ved Tveitenveien fra denne siden. Sør for det lå åker"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002588 og 002603",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Akkurat når huset ble bygd",
+    "Vegger, vinduer og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Tveitenveien 23",
+  "property": "20/350",
+  "buildings": [
+    {
+      "box": [515.0, 1638.5, 1.37, 11.3, 7.7, 4.0, 7.0],
+      "shape": "gable",
+      "wall": "#e2dfd3",
+      "roof": "#96938c",
+      "parts": {
+        "chimneys": [[0.2, 0.1, "brick"]],
+        "boarded": true,
+        "plinth": 0.6,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.28, 1.2, 1.8, 1.35],
+          ["F", 0.75, 1.3, 1.2, 1.25],
+          ["K", 0.3, -0.1, 0.7, 0.35],
+          ["K", 0.72, -0.1, 0.7, 0.35]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.75, 1.35, 1.15, 1.25],
+          ["D", 0.48, 0.6, 0.95, 2.05, "#7a5632"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["G", 0.35, 1.2, 1.9, 1.4],
+          ["F", 0.3, 3.9, 1.2, 1.25],
+          ["F", 0.7, 3.9, 1.2, 1.25]
+        ]
+      },
+      "from": "1964-05-18"
+    }
+  ],
+  "garden": {
+    "gone": [[497.5, 1634.5]]
+  }
+}
