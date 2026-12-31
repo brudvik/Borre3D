@@ -4,15 +4,14 @@ Each channel holds its own information:
 
 * red: gravel, as the distance to the edge
 * green: asphalt, as the distance to the edge
-* blue: 1 in wheel tracks, 0 in the strip between them, otherwise .3; at the crossroads it is the cobbles, and down
-  to Steinbrygga it is .5 where the grass is high
+* blue: 1 in wheel tracks, 0 in the strip between them, otherwise .3; down to Steinbrygga it is .5 where the
+  grass is high
 """
 import hashlib
 
 import cv2
 import numpy as np
 
-from .area import SCALE, X_MIN, Y_MAX
 from .files import read_config
 from .houses import clear_houses
 from .paths import DATA, WORK
@@ -30,22 +29,12 @@ def edge_distance(mask, scale):
     return np.clip(.5 + signed_distance(mask, scale) / 3, 0, 1)
 
 
-def _add_cobbles(tracks, asphalt, cobbles):
-    """Replace the wheel tracks around the crossroads with the cobbled area between the lanes."""
-    image = np.zeros(NEAR.shape, np.uint8)
-    cv2.fillPoly(image, [NEAR.subpixels(cobbles)], 255, cv2.LINE_AA, 4)
-    distance = edge_distance(image / 255. * (asphalt < .5), NEAR.scale)
-    left, right, top, bottom = [int(value) for value in ((-36 - X_MIN) * SCALE, (25 - X_MIN) * SCALE,
-                                                         (Y_MAX + 3) * SCALE, (Y_MAX + 42) * SCALE)]
-    tracks[top:bottom, left:right] = distance[top:bottom, left:right]
-
-
-def road_channels(roads, squares, canvas, cobbles=None, houses=True):
-    """The three channels of a road mask in OpenCV's order (blue, green, red)."""
-    asphalt = np.zeros(canvas.shape, "f4")
-    gravel = squares.copy()
-    wheel_tracks = asphalt.copy()
-    middle_strip = asphalt.copy()
+def road_channels(roads, squares, canvas, paved=None, houses=True):
+    """The three channels of a road mask in OpenCV's order (blue, green, red). ``paved`` is asphalt beside the roads."""
+    asphalt = np.zeros(canvas.shape, "f4") if paved is None else paved.copy()
+    gravel = np.maximum(squares, asphalt)
+    wheel_tracks = np.zeros(canvas.shape, "f4")
+    middle_strip = wheel_tracks.copy()
     for road in roads:
         line, width = road.line, road.width
         mask = canvas.stroke(line, width)
@@ -65,8 +54,6 @@ def road_channels(roads, squares, canvas, cobbles=None, houses=True):
         gravel = clear_houses(gravel)
         asphalt = clear_houses(asphalt)
     details = np.clip(.3 + .7 * blur(wheel_tracks, 1) - .3 * blur(middle_strip, 1) * (1 - wheel_tracks), 0, 1)
-    if cobbles is not None:
-        _add_cobbles(details, asphalt, cobbles)
     return np.dstack([details, edge_distance(asphalt, canvas.scale), edge_distance(gravel, canvas.scale)])
 
 
@@ -121,8 +108,8 @@ def write_road_mask(path, channels):
 
 def run():
     """Write data/road-mask-near.jpg at half the resolution of the ground texture."""
-    cobbles = read_config("roads")["cobbles"]
-    channels = road_channels(near_roads(), squares_mask(), NEAR, cobbles)
+    paved = NEAR.draw_polygons([read_config("roads")["paved"]]).astype("f4") / 255
+    channels = road_channels(near_roads(), squares_mask(), NEAR, paved)
     channels[..., 0] = mark_high_grass(channels[..., 0], NEAR)
     size = NEAR.width // 2, NEAR.height // 2
     small = cv2.resize((channels * 255).astype("f4"), size, interpolation=cv2.INTER_AREA)

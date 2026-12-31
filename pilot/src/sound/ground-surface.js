@@ -25,7 +25,7 @@ function readCover(pixels) {
 }
 
 /**
- * Reads the masks: red is gravel, green is asphalt, and blue is setts at the crossroads and in Horten.
+ * Reads the masks: red is gravel, green is asphalt, and blue is setts in Horten.
  *
  * @param {Array} pictures - a mask, the area it covers from gridArea, and whether all its blue is setts
  */
@@ -69,8 +69,7 @@ export function surfaceAt(x, y) {
     if (column < 0 || row < 0 || column >= mask.columns || row >= mask.rows) continue;
     const cover = mask.cover[row * mask.columns + column];
     if (cover & COVER.asphalt) return 'asphalt';
-    const crossroads = x > -36 && x < 25 && y > -42 && y < -3;
-    if ((crossroads || mask.hasSetts) && cover & COVER.setts) return 'stone';
+    if (mask.hasSetts && cover & COVER.setts) return 'stone';
     if (cover & COVER.gravel) return hasFlagstones(x, y) ? 'stone' : 'gravel';
     return 'grass';
   }

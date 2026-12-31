@@ -164,9 +164,9 @@ export const YARD_GLSL = `
  * @param {Object} options - how the roads are drawn
  * @param {boolean} options.isVillage - true for the village, with grey gravel at the crossroads
  * @param {boolean} options.hasYards - true where `FIND_YARD_GLSL` has found the yards
- * @param {string} options.settsArea - GLSL that is true where the blue channel of the mask is setts
+ * @param {boolean} options.hasSetts - true where the blue channel of the mask is setts, as in Horten
  */
-export const roadGlsl = ({ isVillage, hasYards, settsArea }) => `
+export const roadGlsl = ({ isVillage, hasYards, hasSetts }) => `
   vec2 vu = vec2(vWorld.x - maskArea.x, maskArea.w - maskArea.y - vWorld.z) / maskArea.zw;
   vec3 vm = texture2D(roadMask, vu).rgb;
   // nobody paves an embankment, but a road keeps its edge beside one
@@ -178,9 +178,9 @@ export const roadGlsl = ({ isVillage, hasYards, settsArea }) => `
   float gd = vm.r + (a3 - .5) * .08 + (a1 - .5) * .06 + trodden * ((a5 - .5) * .24 + (a3 - .5) * .10),
     ad = vm.g + (a3 - .5) * .034 + (a1 - .5) * .030,
     gr = mix(smoothstep(.470, .530, gd), smoothstep(.40, .62, gd), trodden), as = smoothstep(.486, .514, ad);
-  bool crossing = ${settsArea};
-  float cobble = crossing ? smoothstep(.485, .515, vm.b + (a1 - .5) * .03) * (1. - as) : 0.,
-    sp = crossing ? 0. : smoothstep(.45, .95, vm.b), median = crossing ? 0. : 1.
+  bool hasSetts = ${Boolean(hasSetts)};
+  float cobble = hasSetts ? smoothstep(.485, .515, vm.b + (a1 - .5) * .03) * (1. - as) : 0.,
+    sp = hasSetts ? 0. : smoothstep(.45, .95, vm.b), median = hasSetts ? 0. : 1.
     - smoothstep(.06, .2, vm.b);
   // bare soil outside the edge: darkest close to the road, thinning out into the grass
   {
@@ -239,7 +239,7 @@ export const roadGlsl = ({ isVillage, hasYards, settsArea }) => `
       diffuseColor.rgb = mix(diffuseColor.rgb, ak, as * .94);
       gravelNormal += tilt * as;
     }
-    // the paved area between Raveien and Sandeveien: setts in rows, with gravel in the joints
+    // setts in rows, with gravel in the joints
     if (cobble > .01) {
       float nb = 1. - smoothstep(12., 42., kd);
       vec3 b = kd < 44. ? cobbles(vWorld.xz) : vec3(.8, .5, .5);

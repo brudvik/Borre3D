@@ -8,9 +8,6 @@ import { ROCK_GLSL } from '../shading/rock-ground.js';
 import { shoreGlsl } from '../shading/shore-ground.js';
 import { layBlocks } from './ground-blocks.js';
 
-/** GLSL for the paved area between Raveien and Sandeveien. */
-const VILLAGE_SETTS = 'vWorld.x > -36. && vWorld.x < 25. && vWorld.z > 3. && vWorld.z < 42.';
-
 /** Setts laid in arcs across the street, as in the film from Horten in 1958. */
 const SETTS_IN_ARCS = `
     float arc = fract(p.x / 1.5) * 2. - 1.;
@@ -47,7 +44,7 @@ export function cellarGlsl([x, y, angle, halfLength, halfWidth], point) {
  * @param {THREE.Texture} texture - picture of the ground
  * @param {Object} [options] - how it is drawn
  * @param {THREE.Texture} [options.mask] - the road mask, or nothing for the coarse outer grids
- * @param {boolean} [options.isVillage] - true for the village, which has setts and contact shadows
+ * @param {boolean} [options.isVillage] - true for the village, which has gardens and contact shadows
  * @param {boolean} [options.hasSetts] - true where the blue channel of the mask is setts everywhere, as in Horten
  * @param {boolean} [options.hasYards] - true where light places in the picture are gravel, and not fields
  * @param {boolean} [options.hasMeadows] - true where the grass goes on into that of the village
@@ -168,7 +165,7 @@ export function buildTerrain(
       isOuter
         ? ''
         : `
-  ${roadGlsl({ isVillage, hasYards, settsArea: hasSetts ? 'true' : isVillage ? VILLAGE_SETTS : 'false' })}
+  ${roadGlsl({ isVillage, hasYards, hasSetts })}
   ${isVillage ? 'diffuseColor.rgb*=mix(.42,1.,texture2D(contactMap,vu).r);' : ''}
 `
     }

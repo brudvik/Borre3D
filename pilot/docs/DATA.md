@@ -242,6 +242,7 @@ the same register for Excel.
 
 - `ground-*.jpg`: colours of the ground for each terrain grid
 - `road-mask-near.jpg`, `road-mask-park.jpg`: distance to the edge of the road. Red is gravel and green is asphalt; .5
-  is the edge, and the whole scale is 3 m. Blue is wheel tracks, and setts at the crossroads.
+  is the edge, and the whole scale is 3 m. Blue is wheel tracks, and setts in Horten. `paved` in
+  `pipeline/config/roads.json` is the asphalt between Raveien and Sandeveien.
 - `church/*.webp`: carved and painted things inside the church, made by the step `church-pictures`
 - `church-glass.jpg`, `start-memorial.jpg`, `photo-1960.jpg`: the stained glass, the memorial and the aerial photo

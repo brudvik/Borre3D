@@ -9,6 +9,7 @@ import numpy as np
 
 from .files import read_json
 from .paths import WORK
+from .period import HOUSE_FILES, standing_houses
 from .raster import NEAR, SUBPIXEL_BITS
 
 EAVE_OVERHANG = .45
@@ -58,9 +59,13 @@ def load_houses():
 
 
 def clear_houses(mask, margin=.35):
-    """Set a near-area mask to zero under every house. The mask is changed and returned."""
-    for house in load_houses():
-        x, y, heading, length, width = house["box"][:5]
+    """Set a near-area mask to zero under every house. The mask is changed and returned.
+
+    A house with a file of its own may be larger than it was measured to be, so its buildings are cleared too.
+    """
+    boxes = [house["box"] for house in load_houses()]
+    boxes += [building["box"] for house in standing_houses(HOUSE_FILES) for building in house["buildings"]]
+    for x, y, heading, length, width, *_ in boxes:
         cos, sin = np.cos(heading), np.sin(heading)
         half_length = length / 2 + margin
         half_width = width / 2 + margin
