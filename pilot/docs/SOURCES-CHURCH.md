@@ -39,8 +39,12 @@ What the model shows of the church, outside and inside, where it is from, and wh
   Its walls are smooth and white in 128832 (24 June 1959), and its south and east side have no doors or windows. A long, dark
   strip on the east wall, 1.3 m above the ground, is not explained, and not drawn. The door in the west is assumed.
 - East of it the photo of 1964 shows two long, dark strips of ground, 4 m wide. They are drawn as a kitchen garden.
-- Looked for without luck: the year, the architect, and older photos from the ground, in the newspapers of the National
-  Library, Borreminne, Hortenleksikon and the National Museum.
+- **When and by whom.** Gjengangeren, 6 January 1930, page 2: the council decided in May 1929 where it should stand, with
+  about 10,000 kroner for it. 24 May 1930, page 2: the plan by the architect Ree is approved. 5 December 1930, page 2: it is
+  finished, built by J. Gusland of Borre after drawings by Ree og Buch of Oslo. The yearbook of Fortidsminneforeningen for
+  2020 says 1930, too. Another page on the web says the 1950s, and that is wrong.
+- The paper gives the size as 8 by 12 metres. The roof in the photo of 1964 is larger, and the model follows the photo.
+- Looked for without luck: older photos from the ground.
 
 ## The wall around the churchyard
 
@@ -87,8 +91,10 @@ What the model shows of the church, outside and inside, where it is from, and wh
 - The door in the north, the name plate and the grey, banded stone are from the photo of 2013 by Stig Rune Pedersen.
 - The hedge is in 128832, and red-brown in 115415. The aerial photo of 1964 shows a light ring outside it, 8 m wide. That
   the ring was of slabs is assumed.
-- Looked for without luck: the year and the architect, in the newspapers of the National Library, Borreminne,
-  Hortenleksikon, Lokalhistoriewiki and the National Museum.
+- **When.** Demokraten, 1 June 1946, page 3, and Nordlys, 7 June 1946, page 2, say that it was put up «like før krigen
+  brøt løs», just before the war. No exact year is found, so the building has no `from`.
+- Looked for without luck: the architect, in the newspapers of the National Library, Borreminne, Hortenleksikon,
+  Lokalhistoriewiki and the National Museum. Several newspapers from 1940 that mention Eyde can only be read in a library.
 
 ## Inside the church
 

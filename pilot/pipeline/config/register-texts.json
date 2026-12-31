@@ -973,18 +973,19 @@
       "name": "eyde",
       "title": "Sam Eydes mausoleum",
       "facts": [
-        "Gravmausoleet til industrimannen Sam Eyde (1866–1940), i den sørøstre delen av kirkegården. Eyde grunnla Norsk Hydro og eide Semb hovedgård.",
+        "Gravmausoleet til industrimannen Sam Eyde (1866–1940), i den sørøstre delen av kirkegården. Eyde grunnla Norsk Hydro og eide Semb hovedgård. Flere aviser skrev i 1946 at mausoleet ble satt opp «like før krigen brøt løs».",
         "Bygget er et lite kors av grå stein med kuppel, 3,6 meter høyt uten korset på toppen. Formen, den lyse kuppelen med gitter øverst og hekken er målt i Widerøes skråfoto fra 1959, og høyden stemmer med Kartverkets laserskanning.",
         "Steinen, døra og navneplata er tegnet etter et foto fra 2013. Da var kuppelen mørk og uten gitter. Inne står en byste av Eyde."
       ],
       "sources": [
+        "Demokraten 1. juni 1946, s. 3, og Nordlys 7. juni 1946, s. 2 (Nasjonalbiblioteket)",
         "Widerøe 32479 (1951) og 128832 (1959)",
         "Lokalhistoriewiki, «Sam Eyde» og «Borre kirke og kirkegård», foto Stig Rune Pedersen 2013 (CC BY-SA 3.0)",
         "Flyfoto 18. mai 1964, Norge i bilder",
         "Høyder fra laserskanning (© Kartverket)"
       ],
       "missing": [
-        "Når mausoleet ble bygd, og hvem som tegnet det",
+        "Hvilket år mausoleet ble bygd, og hvem som tegnet det",
         "Hvordan det ser ut inne",
         "Om ringen utenfor hekken var av heller eller grus"
       ],
