@@ -3,7 +3,9 @@
 The statues and memorials that stood in May 1964, what they are drawn from, and the words on them. Everything else is in
 [SOURCES.md](SOURCES.md). GJ is Gjengangeren, read at the National Library of Norway (NB). HL is
 [Hortenleksikon](https://hortenleksikon.min-sky.org), CC BY-SA 4.0; all its articles on the monuments are by Jan Ingar
-Hansen. The figures are shaped in Blender after the photographs, as told in [DATA.md](DATA.md#sculptures).
+Hansen. SH is «[Skulptur i Horten](https://www-bib.hive.no/tekster/horten-borre/skulptur/)» by Svein Bjørkås, a booklet
+that Gjengangeren published in 1978, with a photo of each sculpture. Høgskolen i Vestfold put it on the web in 1999, and
+the address is in a footnote in Borreminne 2014, p. 27. The figures are shaped in Blender after the photographs, as told in [DATA.md](DATA.md#sculptures).
 
 | Number             | Monument                                  | Looks from                    | Place from                           | Assumed                                |
 | ------------------ | ----------------------------------------- | ----------------------------- | ------------------------------------ | -------------------------------------- |
@@ -17,7 +19,7 @@ Hansen. The figures are shaped in Blender after the photographs, as told in [DAT
 | HORTEN-392         | Apenesbautaen, Sigurd Nome                | Five photos, T. Hoff          | The houses behind it, and the aerial | The back, the bed in 1964, the wreath  |
 | HORTEN-393         | Lykkebrønnen, 1919                        | Colour photo, HL              | The aerial of 1964 and W 002408      | The back, the frock, the running water |
 | HORTEN-482         | «Piken med frosken», Arne Durban          | GJ 28 July 1958               | W 002511, in colour                  | Her direction, the size, the flowers   |
-| HORTEN-483         | «Drikkende gutt», Per Palle Storm         | GJ 18 Dec. 1958               | The aerials of 1964 and 1986         | The back, the hands, the exact place   |
+| HORTEN-483         | «Drikkende gutt», Per Palle Storm         | GJ 18 Dec. 1958, SH 1978      | The aerials of 1964 and 1986         | The back, the clothes, the exact place |
 | BORRE-012          | The fallen of Borre, E. Hesselberg        | Photos of 2021, Commons       | Aerial photo of 18 May 1964          | The back, the colour of the letters    |
 | BORRE-329          | The painter Per Deberitz, 1946            | Photos of 2021, Commons       | Both photos, and the aerial of 1964  | The back, the thickness, the bronze    |
 | AASGAARDSTRAND-402 | The fallen seamen, C. E. Paulsen          | TB 22 July 1950, later photos | Aerial of 1960 and W 002655          | The back, the third line, the wreath   |
@@ -180,14 +182,16 @@ the wreaths looked like, and where they lay, is assumed.
   p. 1, tells of the school sweaters with the boy on the chest. HL
   («[Drikkende gutt](https://hortenleksikon.min-sky.org/artikkel/drikkende-gutt)») says that the sculptor made two casts,
   which differ a little, and that the plinth is of granite and nearly a metre high.
-- **The look:** the photo in GJ of 18 December 1958, straight from the front: the knees wide apart, the head bent, and the
-  bowl in front of the face. The block and the slab are measured there, from the people beside them. The real figure is
-  without clothes. In the model it is simplified, and has a plain shirt and shorts.
+- **The look:** the photo in SH, from his left and a little from the front, and the one in GJ of 18 December 1958, straight
+  from the front. SH shows the small block that he sits on, the arched back, the cropped hair and how he holds the bowl.
+  It also says that the surface is rough, while the boy in Oslo is polished. The block and the slab of granite are measured
+  in GJ, from the people beside them. The real figure is without clothes. In the model it is simplified, and has a plain
+  shirt and shorts.
 - **The place:** «in the yard between the white wooden building and the new school», says GJ. In the aerial photo of 1986
   (Norge i bilder, project 4505), when the wooden building was gone, a pale square with a shadow stands there, at the edge
   of the lawn. In 1964 the same spot lay in the shadow of the wooden building, where a pale and a dark patch can just be
   told apart. Only trees are seen behind him in the newspaper, and the wood is to the east, so he looked west.
-- **Assumed:** the back, how the hands held the bowl, and the place to within two metres.
+- **Assumed:** the back, the clothes, and the place to within two metres.
 
 ## BORRE-012, the fallen of Borre
 
