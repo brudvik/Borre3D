@@ -1,0 +1,69 @@
+{
+  "id": "HORTEN-436",
+  "title": "Øysteins gate 21, nytt hus der grunnmuren sto i 1960",
+  "facts": [
+    "I juli 1960 var bare gulvet støpt, med grushauger, murstein og en rød redskapsbu rundt. På flyfotoet fra mai 1964 står huset ferdig"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002509",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Akkurat når huset ble bygd",
+    "Vegger, vinduer og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Øysteins gate 21",
+  "property": "20/302",
+  "buildings": [
+    {
+      "box": [887.2, 1945.6, 1.08, 10, 8.4, 3.6, 6.4],
+      "shape": "gable",
+      "wall": "#e2dfd3",
+      "roof": "#96938c",
+      "from": "1964-05-18",
+      "parts": {
+        "chimneys": [[0.6, -0.2, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -3.8,
+            "to": 3.8,
+            "out": 2.2,
+            "high": 0.6,
+            "low": 0.6,
+            "roof": "deck",
+            "back": true,
+            "parapet": "#dad6ca"
+          }
+        ],
+        "boarded": true,
+        "plinth": 0.6,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.25, 1.2, 1.8, 1.35],
+          ["F", 0.62, 1.35, 1.15, 1.25],
+          ["F", 0.86, 1.35, 1.15, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.75, 1.35, 1.15, 1.25],
+          ["D", 0.48, 0.6, 0.95, 2.05, "#7a5632"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25]
+        ]
+      }
+    }
+  ]
+}
