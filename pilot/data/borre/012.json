@@ -1,0 +1,40 @@
+{
+  "id": "BORRE-012",
+  "title": "Bautaen over de falne",
+  "facts": [
+    "På steinen: «FALT FOR / FEDRELANDET / 1940 · 1945», under et relieff av en mann på kne med bøyd hode",
+    "På navneplaten: Sverre Ringard, Steinsnes. Kåre Tveiten, Kimestad. Frank Magnussen, Tveiten. Birger Borgen, Grønlia. Thorbjørn Svendsen, Nygård. Erik Hansen, Tonsåsen. Georg Ekeberg, Kirkebakken. Normann Strøm, Adal. Kristian Knutsen, Bastøy. Thorleif Olsen, Tveiten. Fritz Andersen, Grønlia. Eyolf Klæboe, Steinsnes. Einar Lilaas, S. Baggerød. Paul Hansen, V. Sande. Oscar Mathisen, Åsgården. Tobias Tobiassen, Eik",
+    "I spalten under: Einar Trygve Nilsen, Kirkebakken. Bjarne Alexsander Olsen, Steinsnes. Trygve Henry Eriksen, Tveiten. Johan Edvin Johansen, Grønlia. Thorolf A. Markussen, Tveiten. Rolf Qvernheim Røren, Grønlia. Christian Mønster, Steinsnes. Carl Chr. Christiansen Hanche, Tveiten",
+    "Skissen var av maleren Erik Bryn Hesselberg, som bodde på Solbakken på Kirkebakken. Året før hadde han vært med på Kon-Tiki",
+    "Borre kommune oppnevnte en komité, og bevilget 2000 kroner 21. januar 1947. Folk ga også penger",
+    "Avduket 17. mai 1948, rett etter gudstjenesten i kirken. Thor Dignes Karlsen talte for komiteen og overlot støtten til kommunen, og ordfører Ulf Smith Andersen talte og avduket den. Løytnant H. Chr. Røren takket for de pårørende",
+    "Et kor under ledelse av dirigent Skrede sang «Norge i våre hjerter». Borre Unge Høyre, Vadla Ungdomslag og Borre Ungdomslag la ned kranser og blomster",
+    "Avisen skrev om 23 falne dagen etter. På platen er det 24 navn",
+    "Steinen er 2,5 meter høy og står på en liten haug med en ring av heller rundt, der fire stier og en bred, tredelt vei fra krysset møtes"
+  ],
+  "sources": [
+    "Borreminne 2009, «Minnestøtten ved Borre kirke» av Øivind Beckmann, s. 54–55 (https://www.borreminne.com/article/355-minnestotten-ved-borre-kirke)",
+    "Borreminne 2022 (høyden)",
+    "Gjengangeren 18. mai 1948, s. 2, og 26. mai 1948, s. 3 (nb.no)",
+    "Tre bilder fra 8. juli 2021 av Wolfmann (Wikimedia Commons, CC BY-SA 4.0)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Hvilket steinhuggeri som laget den",
+    "Hvorfor avisen skrev 23, og om et navn er hugget inn siden",
+    "Baksiden av steinen er ikke vist på bildene vi har brukt",
+    "Om det lå krans her i mai 1964. Det har vi ikke funnet noe om, og derfor er ingen tegnet",
+    "Hvilke busker som sto på haugen. De er plassert etter mørke flekker på flyfotoet"
+  ],
+  "basis": "drawn",
+  "from": "1948-05-17",
+  "buildings": [
+    {
+      "box": [36.2, -75.5, 4.162, 1.05, 1.05, 2.45, 2.5],
+      "shape": "flat",
+      "wall": "#a19c90",
+      "roof": "#a19c90",
+      "drawn": "near"
+    }
+  ]
+}
