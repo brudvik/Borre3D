@@ -3,12 +3,12 @@
  * railing and geraniums above it, and the double door with its fanlight.
  */
 import { paint } from '../core/materials.js';
+import { raiseFigure } from '../monuments/cast-figures.js';
 import { growPlants } from '../outdoors/plant-cards.js';
 import { STONE } from '../shading/masonry.js';
 import { growClimber } from './manor-climbers.js';
 import { MANOR_AXIS, MANOR_BODY, MANOR_PLACE, MANOR_PORTAL } from './manor-plan.js';
 import { MANOR_WHITE, MANOR_ZINC } from './manor-roof.js';
-import { carveLion, carvePedestal } from './stone-figures.js';
 
 /** Granite of the steps. */
 export const MANOR_GRANITE = paint('#9b9992', { kind: STONE.granite });
@@ -21,6 +21,9 @@ const [SEMB_DOOR, SEMB_PANE] = [paint('#2f3d33', { roughness: 0.55 }), paint('#3
 
 /** Light stone that the figures are carved in. */
 export const FIGURE_STONE = paint('#e6e1d3', { kind: 5 });
+
+/** The lions and their pedestals are painted white. */
+const LION_WHITE = paint('#e9e6dc', { roughness: 0.75 });
 
 /** How far the lowest step is below the ground floor. */
 const STEPS_DOWN = 0.45;
@@ -129,16 +132,56 @@ function buildFanlight(build) {
 }
 
 /**
- * The lions on their pedestals, beside the steps.
+ * A pedestal under a lion: a foot and a cap with mouldings, and a sunken panel on the front and on the sides.
+ *
+ * @param {Object} build - builder
+ * @param {number} X - its middle
+ * @param {number} Z - its middle
+ */
+function raiseLionPedestal(build, X, Z) {
+  const [wide, deep] = [0.55, 0.64];
+  const slab = (more, high, Y) => build.box(wide + more, high, deep + more, LION_WHITE, X, Y, Z);
+  // the granite of the steps goes on under it
+  build.box(wide + 0.2, 0.28, deep + 0.24, MANOR_GRANITE, X, -STEPS_DOWN, Z);
+  slab(0.12, 0.1, -0.17);
+  slab(0.07, 0.025, -0.07);
+  slab(0, 0.315, -0.045);
+  slab(0.04, 0.02, 0.25);
+  slab(0.09, 0.02, 0.27);
+  slab(0.13, 0.04, 0.29);
+  // the frames around the panels
+  const [low, high] = [0, 0.23];
+  for (const [turn, half, out] of [
+    [0, wide / 2, deep / 2],
+    [Math.PI / 2, deep / 2, wide / 2],
+    [-Math.PI / 2, deep / 2, wide / 2],
+  ]) {
+    const [cos, sin] = [Math.cos(turn), Math.sin(turn)];
+    const strip = (from, to, bottom, top) => {
+      const u = (from + to) / 2;
+      const [x, z] = [X + cos * u + sin * out, Z - sin * u + cos * out];
+      build.box(to - from, top - bottom, 0.024, LION_WHITE, x, bottom, z, 0, turn);
+    };
+    strip(-half, half, low - 0.045, low);
+    strip(-half, half, high, high + 0.03);
+    for (const e of [-1, 1]) strip(e * (half - 0.04) - 0.04, e * (half - 0.04) + 0.04, low, high);
+  }
+}
+
+/**
+ * The lions on their pedestals, beside the steps. The tail lies on the side of the steps.
  *
  * @param {Object} build - builder
  */
 function placeLions(build) {
+  const [x, y, base, angle] = MANOR_PLACE;
+  const [cos, sin] = [Math.cos(angle), Math.sin(angle)];
   const Z = MANOR_PORTAL.front + 0.34;
   for (const e of [-1, 1]) {
     const X = MANOR_AXIS + e * (MANOR_PORTAL.half + 0.14);
-    carvePedestal(build, FIGURE_STONE, [X, -STEPS_DOWN, Z], [0.5, 0.78, 0.56]);
-    carveLion(build, FIGURE_STONE, [X, 0.33, Z], 0, e);
+    raiseLionPedestal(build, X, Z);
+    const spot = [x + X * cos + Z * sin, y + X * sin - Z * cos, base + 0.33];
+    raiseFigure('semb-lion', spot, angle, 1, LION_WHITE, e < 0);
     build.obstruct(X, Z, 0.45, 0.48);
   }
 }

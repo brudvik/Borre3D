@@ -54,13 +54,14 @@ function figureShape(name) {
  * @param {number} angle - radians, as in the box of a house: without a turn it looks south
  * @param {number} [size] - times the size it was made in
  * @param {THREE.Material} [material] - what it is made of
+ * @param {boolean} [isMirrored] - with left and right the other way around, for the other one of a pair
  * @returns {THREE.Mesh} the figure
  */
-export function raiseFigure(name, [x, y, z], angle, size = 1, material = OLD_BRONZE) {
+export function raiseFigure(name, [x, y, z], angle, size = 1, material = OLD_BRONZE, isMirrored = false) {
   const figure = addMesh(figureShape(name), material);
   figure.position.set(x, z, -y);
   figure.rotation.y = angle;
-  figure.scale.setScalar(size);
+  figure.scale.set(isMirrored ? -size : size, size, size);
   keepStill(figure);
   return figure;
 }

@@ -10,6 +10,11 @@ All of these are in the National Library of Norway, in the public domain.
 
 - **28 pictures from the time of Sam Eyde at Semb**: the front door, the lions, the windows, the porch, the sunken court
   with its fountain, the bed of irises below the wall, the lake with the steps and the white boat, and the sphinxes.
+  The lions are seen best in [EYDE 5:17A:156](https://www.nb.no/items/ba6158779fd6a585017bcb232ef615b4) (the pedestal, the
+  paws and the tail), [5:17A:155](https://www.nb.no/items/515638254582f2823e7165318abf2660) (from the front, and one can
+  measure them against the people) and [5:17B:002](https://www.nb.no/items/16d32a400f831077c1869ff8c6686f13) (both, from
+  the yard). They hold nothing in their paws; what we first took for a shield is the slab under them. The figure is made
+  by `pipeline/sculpture/lion.py`.
 - **14 pictures in an album in the archive of Riksantikvaren**, several by K. Teigen: the stairs with the stone
   children, the roses along the path, the box garden, the court seen from the lake, the pavilion on the far shore, and the
   yard with the wing.
