@@ -1,0 +1,81 @@
+{
+  "id": "BORRE-051",
+  "title": "Bolighus",
+  "facts": [
+    "Gult hus med lyst skifertak. Under takoppbygget er det balkong, og på gavlen mot sør en terrasse med rom under"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes flyfoto nr. 141623 fra 27. august 1963 (Nasjonalbiblioteket)",
+    "Widerøes fargebilder nr. 2594 og 2595 fra 19. juli 1960",
+    "Widerøes fargefoto nr. 136524 fra 14. juli 1964 (Nasjonalbiblioteket)",
+    "Dagens bygningsomriss (OpenStreetMap)"
+  ],
+  "missing": [
+    "Hvem som bodde her rundt 1960",
+    "Når huset ble bygd",
+    "Bilder fra bakken",
+    "Sidene mot nord og vest"
+  ],
+  "basis": "photo",
+  "address": "Julie Ihlens vei 3",
+  "property": "13/38",
+  "buildings": [
+    {
+      "box": [-13.9, -189.4, 0.945, 11.0, 7.7, 4.89, 8.16],
+      "shape": "gable",
+      "wall": "yellow",
+      "roof": "lightGrey",
+      "parts": {
+        "raised": [
+          {
+            "from": -3.15,
+            "to": 2.3,
+            "eave": 5.75
+          }
+        ],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -1.2,
+            "to": 3.6,
+            "out": 2.9,
+            "high": 1.1,
+            "roof": "deck",
+            "features": [
+              ["X", 0.3, 0, 1.6, 1, "#7f90a4"],
+              ["X", 0.72, 0, 1.6, 1, "#7f90a4"]
+            ],
+            "back": true
+          }
+        ],
+        "chimneys": [[1.1, 0, "brick"]],
+        "plinth": 0.8
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.28, 1.65, 1.6, 1.2],
+          ["D", 0.49, 3.95],
+          ["F", 0.78, 1.8],
+          ["K", 0.19, 0.1],
+          ["K", 0.75, 0.1]
+        ],
+        "g-1": [
+          ["F", 0.3, 4.1, 1.4, 1.2],
+          ["D", 0.56, 0.95]
+        ],
+        "g1": [
+          ["F", 0.3, 1.7],
+          ["F", 0.7, 1.7],
+          ["F", 0.5, 4.4, 1.2, 1.1]
+        ],
+        "l-1": [
+          ["F", 0.15, 1.7],
+          ["D", 0.4, 0.6],
+          ["F", 0.65, 1.7],
+          ["F", 0.88, 1.7]
+        ]
+      }
+    }
+  ]
+}
