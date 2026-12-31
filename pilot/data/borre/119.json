@@ -61,7 +61,8 @@
           }
         ],
         "chimneys": [[1.5, 0, "brick"]],
-        "plinth": 0.6
+        "plinth": 0.6,
+        "finials": 0.8
       },
       "walls": {
         "l1": [

@@ -35,7 +35,8 @@
             "roofColour": "#8d8573",
             "sheet": true
           }
-        ]
+        ],
+        "finials": 0.8
       },
       "walls": {
         "l1": [

@@ -2,7 +2,7 @@
   "id": "BORRE-087",
   "title": "Bolighus",
   "facts": [
-    "Mørk rødbrun sveitservilla med skifertak og utskårne vindskier. Under den smale arken står en søylebåret veranda med eget tak og trapp til hagen",
+    "Mørk rødbrun sveitservilla med skifertak og utskårne, mørke vindskier. Under den smale arken står en søylebåret veranda med eget tak og trapp til hagen",
     "Den brede arkfløyen har et stort vindu med rutete overlys. Inngangen med høy steintrapp er i et tilbygg mot nord"
   ],
   "sources": [
@@ -53,8 +53,8 @@
             "from": -2.4,
             "to": 2.4,
             "out": 1.9,
-            "high": 3.6,
-            "low": 2.8,
+            "high": 4.3,
+            "low": 3.1,
             "features": [["D", 0.35, 0.6]]
           }
         ]
@@ -78,7 +78,9 @@
           ["T", 0.25, 1.1, 1, 1.4],
           ["T", 0.75, 1.1, 1, 1.4],
           ["T", 0.5, 3.6, 0.8, 0.9]
-        ]
+        ],
+        "boards": "#3f2628",
+        "trim": "#d9cfbd"
       }
     }
   ]
