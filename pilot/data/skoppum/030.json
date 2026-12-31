@@ -2,16 +2,20 @@
   "id": "SKOPPUM-030",
   "title": "Borre Betong",
   "facts": [
-    "Støperi for betongvarer ved hovedbanen. Gjengangeren har en annonse for det i juni 1957",
+    "Støperi for betongvarer ved hovedbanen, stiftet 1956. Det laget byggeblokker og takstein",
     "I 1956 var det et lite, høyt støperi av bord med lyst tak og et skur foran. I 1964 var det bygd ut med to haller",
-    "Lange stabler med stein og rør lå til tørk på plassen"
+    "Lange stabler med stein og rør lå til tørk på plassen",
+    "I mai 1964 garanterte Borre kommune for et lån på 60 000 kroner til bedriften"
   ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
     "Skråfoto fra Widerøe, 1956 (BK-4527, Nasjonalbiblioteket, falt i det fri)",
     "Skråfoto fra Widerøe, 17. september 1956 (104657, Nasjonalbiblioteket, falt i det fri)",
     "Skråfoto fra Widerøe, 17. september 1956 (104656, Nasjonalbiblioteket, falt i det fri)",
-    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)",
+    "Norges handelskalender 1964/65, s. 1262 (Nasjonalbiblioteket)",
+    "Tønsbergs Blad 27. mai 1964, s. 9",
+    "Gjengangeren 24. desember 1957, s. 6"
   ],
   "missing": ["Veggene og portene på hallene fra 1964", "Hvor høye stablene var"],
   "basis": "photo",
@@ -27,9 +31,20 @@
       "isOutbuilding": true,
       "parts": { "plinth": 0.3, "chimneys": [] },
       "walls": {
-        "l1": [["L", 0.3, 0.1, 3, 3.2], ["F", 0.65, 2, 1.6, 1], ["F", 0.87, 2, 1.6, 1]],
-        "g1": [["L", 0.5, 0.1, 3, 3.2], ["k", 0.5, 5, 0.8, 0.8]],
-        "l-1": [["F", 0.2, 2, 1.6, 1], ["F", 0.5, 2, 1.6, 1], ["F", 0.8, 2, 1.6, 1]],
+        "l1": [
+          ["L", 0.3, 0.1, 3, 3.2],
+          ["F", 0.65, 2, 1.6, 1],
+          ["F", 0.87, 2, 1.6, 1]
+        ],
+        "g1": [
+          ["L", 0.5, 0.1, 3, 3.2],
+          ["k", 0.5, 5, 0.8, 0.8]
+        ],
+        "l-1": [
+          ["F", 0.2, 2, 1.6, 1],
+          ["F", 0.5, 2, 1.6, 1],
+          ["F", 0.8, 2, 1.6, 1]
+        ],
         "g-1": []
       }
     },
@@ -39,12 +54,22 @@
       "wall": "#cfcabd",
       "roof": "#aca9a1",
       "isOutbuilding": true,
-      "parts": { "flat": {"edge": "#d9d6cc", "high": 0.25, "over": 0.25}, "chimneys": [], "plinth": 0.3 },
+      "parts": { "flat": { "edge": "#d9d6cc", "high": 0.25, "over": 0.25 }, "chimneys": [], "plinth": 0.3 },
       "walls": {
-        "l1": [["L", 0.2, 0.1, 3, 3.2], ["F", 0.5, 2.4, 1.6, 1], ["F", 0.72, 2.4, 1.6, 1]],
-        "g1": [["L", 0.4, 0.1, 3.2, 3.4], ["F", 0.8, 2.4, 1.6, 1]],
+        "l1": [
+          ["L", 0.2, 0.1, 3, 3.2],
+          ["F", 0.5, 2.4, 1.6, 1],
+          ["F", 0.72, 2.4, 1.6, 1]
+        ],
+        "g1": [
+          ["L", 0.4, 0.1, 3.2, 3.4],
+          ["F", 0.8, 2.4, 1.6, 1]
+        ],
         "l-1": [],
-        "g-1": [["F", 0.3, 2.4, 1.6, 1], ["F", 0.7, 2.4, 1.6, 1]]
+        "g-1": [
+          ["F", 0.3, 2.4, 1.6, 1],
+          ["F", 0.7, 2.4, 1.6, 1]
+        ]
       }
     },
     {
@@ -53,7 +78,7 @@
       "wall": "#cfcabd",
       "roof": "#aca9a1",
       "isOutbuilding": true,
-      "parts": { "flat": {"edge": "#d9d6cc", "high": 0.2, "over": 0.2}, "chimneys": [], "plinth": 0.2 },
+      "parts": { "flat": { "edge": "#d9d6cc", "high": 0.2, "over": 0.2 }, "chimneys": [], "plinth": 0.2 },
       "walls": { "l1": [["L", 0.5, 0.1, 2.6, 2.6]], "g-1": [["D", 0.5, 0.1]], "l-1": [], "g1": [] }
     },
     {
@@ -69,7 +94,7 @@
       "wall": "#bcb8ac",
       "roof": "#b3afa4",
       "isOutbuilding": true,
-      "parts": { "flat": {"edge": "#bcb8ac", "high": 0.02, "over": 0.01}, "chimneys": [], "plinth": 0 },
+      "parts": { "flat": { "edge": "#bcb8ac", "high": 0.02, "over": 0.01 }, "chimneys": [], "plinth": 0 },
       "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] }
     },
     {
@@ -78,7 +103,7 @@
       "wall": "#bcb8ac",
       "roof": "#b3afa4",
       "isOutbuilding": true,
-      "parts": { "flat": {"edge": "#bcb8ac", "high": 0.02, "over": 0.01}, "chimneys": [], "plinth": 0 },
+      "parts": { "flat": { "edge": "#bcb8ac", "high": 0.02, "over": 0.01 }, "chimneys": [], "plinth": 0 },
       "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] }
     },
     {
@@ -87,7 +112,7 @@
       "wall": "#bcb8ac",
       "roof": "#b3afa4",
       "isOutbuilding": true,
-      "parts": { "flat": {"edge": "#bcb8ac", "high": 0.02, "over": 0.01}, "chimneys": [], "plinth": 0 },
+      "parts": { "flat": { "edge": "#bcb8ac", "high": 0.02, "over": 0.01 }, "chimneys": [], "plinth": 0 },
       "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] }
     },
     {
@@ -96,7 +121,7 @@
       "wall": "#bcb8ac",
       "roof": "#b3afa4",
       "isOutbuilding": true,
-      "parts": { "flat": {"edge": "#bcb8ac", "high": 0.02, "over": 0.01}, "chimneys": [], "plinth": 0 },
+      "parts": { "flat": { "edge": "#bcb8ac", "high": 0.02, "over": 0.01 }, "chimneys": [], "plinth": 0 },
       "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] }
     },
     {
@@ -105,7 +130,7 @@
       "wall": "#bcb8ac",
       "roof": "#b3afa4",
       "isOutbuilding": true,
-      "parts": { "flat": {"edge": "#bcb8ac", "high": 0.02, "over": 0.01}, "chimneys": [], "plinth": 0 },
+      "parts": { "flat": { "edge": "#bcb8ac", "high": 0.02, "over": 0.01 }, "chimneys": [], "plinth": 0 },
       "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] }
     },
     {
@@ -114,7 +139,7 @@
       "wall": "#bcb8ac",
       "roof": "#b3afa4",
       "isOutbuilding": true,
-      "parts": { "flat": {"edge": "#bcb8ac", "high": 0.02, "over": 0.01}, "chimneys": [], "plinth": 0 },
+      "parts": { "flat": { "edge": "#bcb8ac", "high": 0.02, "over": 0.01 }, "chimneys": [], "plinth": 0 },
       "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] }
     },
     {
@@ -123,7 +148,7 @@
       "wall": "#bcb8ac",
       "roof": "#b3afa4",
       "isOutbuilding": true,
-      "parts": { "flat": {"edge": "#bcb8ac", "high": 0.02, "over": 0.01}, "chimneys": [], "plinth": 0 },
+      "parts": { "flat": { "edge": "#bcb8ac", "high": 0.02, "over": 0.01 }, "chimneys": [], "plinth": 0 },
       "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] }
     },
     {
@@ -132,7 +157,7 @@
       "wall": "#bcb8ac",
       "roof": "#b3afa4",
       "isOutbuilding": true,
-      "parts": { "flat": {"edge": "#bcb8ac", "high": 0.02, "over": 0.01}, "chimneys": [], "plinth": 0 },
+      "parts": { "flat": { "edge": "#bcb8ac", "high": 0.02, "over": 0.01 }, "chimneys": [], "plinth": 0 },
       "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] }
     },
     {
@@ -141,7 +166,7 @@
       "wall": "#bcb8ac",
       "roof": "#b3afa4",
       "isOutbuilding": true,
-      "parts": { "flat": {"edge": "#bcb8ac", "high": 0.02, "over": 0.01}, "chimneys": [], "plinth": 0 },
+      "parts": { "flat": { "edge": "#bcb8ac", "high": 0.02, "over": 0.01 }, "chimneys": [], "plinth": 0 },
       "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] }
     }
   ],
@@ -154,5 +179,9 @@
     ],
     "cars": [[-2763.4, 466, "van", "#7b3f35", 95]]
   },
-  "replaces": [[-2787, 488], [-2790, 468], [-2752.7, 457.4]]
+  "replaces": [
+    [-2787, 488],
+    [-2790, 468],
+    [-2752.7, 457.4]
+  ]
 }

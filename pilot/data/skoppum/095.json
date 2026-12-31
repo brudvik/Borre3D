@@ -3,13 +3,16 @@
   "title": "Sande sag",
   "facts": [
     "Sagbruket ved Sandeveien, nedenfor Sandedammen. Bygdeboka forteller at det var i drift til slutten av 1960-årene",
+    "Sande Sag og Høvleri ble stiftet i 1920. I 1962 averterte det med alle slags skåret og høvlet last",
     "På flyfotoet fra mai 1964 ligger en lang sagbygning, to åpne tørkeskur og rekker med plankestabler på begge sider av veien til mølla",
     "Bolighuset sto nærmest hovedveien"
   ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
     "Bygdeboka «Skoppum fram til 1970» (lest, ikke gjengitt)",
-    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)",
+    "Norges handelskalender 1964/65, s. 1262 (Nasjonalbiblioteket)",
+    "Gjengangeren 8. september 1962, s. 6"
   ],
   "missing": ["Veggene og fargene på alle husene: bare takene er kjent", "Hvor høye plankestablene var"],
   "basis": "photo",
@@ -39,8 +42,14 @@
           ["k", 0.7, 1.8],
           ["k", 0.85, 1.8]
         ],
-        "g1": [["O", 0.5, 0.1, 4, 3.4], ["k", 0.5, 5.4, 0.8, 0.8]],
-        "g-1": [["O", 0.5, 0.1, 4, 3.4], ["k", 0.5, 5.4, 0.8, 0.8]]
+        "g1": [
+          ["O", 0.5, 0.1, 4, 3.4],
+          ["k", 0.5, 5.4, 0.8, 0.8]
+        ],
+        "g-1": [
+          ["O", 0.5, 0.1, 4, 3.4],
+          ["k", 0.5, 5.4, 0.8, 0.8]
+        ]
       }
     },
     {
@@ -51,8 +60,14 @@
       "isOutbuilding": true,
       "parts": { "plinth": 0.3, "chimneys": [] },
       "walls": {
-        "l1": [["L", 0.3, 0.1, 3.2, 3], ["L", 0.7, 0.1, 3.2, 3]],
-        "l-1": [["k", 0.3, 1.8], ["k", 0.7, 1.8]],
+        "l1": [
+          ["L", 0.3, 0.1, 3.2, 3],
+          ["L", 0.7, 0.1, 3.2, 3]
+        ],
+        "l-1": [
+          ["k", 0.3, 1.8],
+          ["k", 0.7, 1.8]
+        ],
         "g1": [["k", 0.5, 4.6, 0.8, 0.7]],
         "g-1": [["L", 0.5, 0.1, 2.4, 2.4]]
       }
@@ -131,7 +146,7 @@
       "wall": "#b8a27c",
       "roof": "#b8a27c",
       "isOutbuilding": true,
-      "parts": { "flat": {"edge": "#b8a27c", "high": 0.03, "over": 0.12}, "chimneys": [], "plinth": 0.15 },
+      "parts": { "flat": { "edge": "#b8a27c", "high": 0.03, "over": 0.12 }, "chimneys": [], "plinth": 0.15 },
       "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] }
     },
     {
@@ -140,7 +155,7 @@
       "wall": "#b8a27c",
       "roof": "#b8a27c",
       "isOutbuilding": true,
-      "parts": { "flat": {"edge": "#b8a27c", "high": 0.03, "over": 0.12}, "chimneys": [], "plinth": 0.15 },
+      "parts": { "flat": { "edge": "#b8a27c", "high": 0.03, "over": 0.12 }, "chimneys": [], "plinth": 0.15 },
       "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] }
     },
     {
@@ -149,7 +164,7 @@
       "wall": "#b8a27c",
       "roof": "#b8a27c",
       "isOutbuilding": true,
-      "parts": { "flat": {"edge": "#b8a27c", "high": 0.03, "over": 0.12}, "chimneys": [], "plinth": 0.15 },
+      "parts": { "flat": { "edge": "#b8a27c", "high": 0.03, "over": 0.12 }, "chimneys": [], "plinth": 0.15 },
       "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] }
     },
     {
@@ -158,7 +173,7 @@
       "wall": "#b8a27c",
       "roof": "#b8a27c",
       "isOutbuilding": true,
-      "parts": { "flat": {"edge": "#b8a27c", "high": 0.03, "over": 0.12}, "chimneys": [], "plinth": 0.15 },
+      "parts": { "flat": { "edge": "#b8a27c", "high": 0.03, "over": 0.12 }, "chimneys": [], "plinth": 0.15 },
       "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] }
     },
     {
@@ -167,7 +182,7 @@
       "wall": "#b8a27c",
       "roof": "#b8a27c",
       "isOutbuilding": true,
-      "parts": { "flat": {"edge": "#b8a27c", "high": 0.03, "over": 0.12}, "chimneys": [], "plinth": 0.15 },
+      "parts": { "flat": { "edge": "#b8a27c", "high": 0.03, "over": 0.12 }, "chimneys": [], "plinth": 0.15 },
       "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] }
     },
     {
@@ -176,7 +191,7 @@
       "wall": "#b8a27c",
       "roof": "#b8a27c",
       "isOutbuilding": true,
-      "parts": { "flat": {"edge": "#b8a27c", "high": 0.03, "over": 0.12}, "chimneys": [], "plinth": 0.15 },
+      "parts": { "flat": { "edge": "#b8a27c", "high": 0.03, "over": 0.12 }, "chimneys": [], "plinth": 0.15 },
       "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] }
     },
     {
@@ -185,7 +200,7 @@
       "wall": "#b8a27c",
       "roof": "#b8a27c",
       "isOutbuilding": true,
-      "parts": { "flat": {"edge": "#b8a27c", "high": 0.03, "over": 0.12}, "chimneys": [], "plinth": 0.15 },
+      "parts": { "flat": { "edge": "#b8a27c", "high": 0.03, "over": 0.12 }, "chimneys": [], "plinth": 0.15 },
       "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] }
     },
     {
@@ -194,7 +209,7 @@
       "wall": "#b8a27c",
       "roof": "#b8a27c",
       "isOutbuilding": true,
-      "parts": { "flat": {"edge": "#b8a27c", "high": 0.03, "over": 0.12}, "chimneys": [], "plinth": 0.15 },
+      "parts": { "flat": { "edge": "#b8a27c", "high": 0.03, "over": 0.12 }, "chimneys": [], "plinth": 0.15 },
       "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] }
     },
     {
@@ -203,7 +218,7 @@
       "wall": "#b8a27c",
       "roof": "#b8a27c",
       "isOutbuilding": true,
-      "parts": { "flat": {"edge": "#b8a27c", "high": 0.03, "over": 0.12}, "chimneys": [], "plinth": 0.15 },
+      "parts": { "flat": { "edge": "#b8a27c", "high": 0.03, "over": 0.12 }, "chimneys": [], "plinth": 0.15 },
       "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] }
     },
     {
@@ -212,7 +227,7 @@
       "wall": "#a3947a",
       "roof": "#a3947a",
       "isOutbuilding": true,
-      "parts": { "flat": {"edge": "#a3947a", "high": 0.03, "over": 0.12}, "chimneys": [], "plinth": 0.15 },
+      "parts": { "flat": { "edge": "#a3947a", "high": 0.03, "over": 0.12 }, "chimneys": [], "plinth": 0.15 },
       "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] }
     },
     {
@@ -221,7 +236,7 @@
       "wall": "#a3947a",
       "roof": "#a3947a",
       "isOutbuilding": true,
-      "parts": { "flat": {"edge": "#a3947a", "high": 0.03, "over": 0.12}, "chimneys": [], "plinth": 0.15 },
+      "parts": { "flat": { "edge": "#a3947a", "high": 0.03, "over": 0.12 }, "chimneys": [], "plinth": 0.15 },
       "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] }
     },
     {
@@ -230,7 +245,7 @@
       "wall": "#a3947a",
       "roof": "#a3947a",
       "isOutbuilding": true,
-      "parts": { "flat": {"edge": "#a3947a", "high": 0.03, "over": 0.12}, "chimneys": [], "plinth": 0.15 },
+      "parts": { "flat": { "edge": "#a3947a", "high": 0.03, "over": 0.12 }, "chimneys": [], "plinth": 0.15 },
       "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] }
     }
   ],

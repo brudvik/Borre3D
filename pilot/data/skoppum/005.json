@@ -3,14 +3,16 @@
   "title": "Røde lagerhus ved Vermelid",
   "facts": [
     "To mørke uthus side om side med gavlen mot veien, regnet som lager for butikken og verket",
-    "I 1951 var det nordligste lyst"
+    "I 1951 var det nordligste lyst",
+    "Posten på Skoppum flyttet en gang til Vermelids lager. Året er ikke kjent, så det kan ha vært etter 1964. Før det lå den i mange år hos poståpneren"
   ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
     "Skråfoto fra Widerøe, 20. juni 1951 (32471, Nasjonalbiblioteket, falt i det fri)",
     "Skråfoto fra Widerøe, 17. september 1956 (104657, Nasjonalbiblioteket, falt i det fri)",
     "Skråfoto fra Widerøe, 17. september 1956 (104656, Nasjonalbiblioteket, falt i det fri)",
-    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)",
+    "Borreminne 1990, s. 42: «Posten i Borre»"
   ],
   "missing": ["Hva husene ble brukt til", "Veggene mot vest"],
   "basis": "photo",
@@ -23,8 +25,14 @@
       "roof": "#5a433c",
       "isOutbuilding": true,
       "walls": {
-        "g1": [["X", 0.5, 3.3, 1, 1.5, "#e9e6db"], ["L", 0.5, 0.1, 2.4, 2.3]],
-        "l1": [["k", 0.3, 1.5], ["D", 0.6, 0.1]],
+        "g1": [
+          ["X", 0.5, 3.3, 1, 1.5, "#e9e6db"],
+          ["L", 0.5, 0.1, 2.4, 2.3]
+        ],
+        "l1": [
+          ["k", 0.3, 1.5],
+          ["D", 0.6, 0.1]
+        ],
         "l-1": [],
         "g-1": []
       }
@@ -36,12 +44,21 @@
       "roof": "#6a5a50",
       "isOutbuilding": true,
       "walls": {
-        "g1": [["T", 0.5, 3.5, 1, 1.2], ["L", 0.35, 0.1, 2.2, 2.2]],
-        "l1": [["D", 0.3, 0.1], ["k", 0.6, 1.4]],
+        "g1": [
+          ["T", 0.5, 3.5, 1, 1.2],
+          ["L", 0.35, 0.1, 2.2, 2.2]
+        ],
+        "l1": [
+          ["D", 0.3, 0.1],
+          ["k", 0.6, 1.4]
+        ],
         "l-1": [],
         "g-1": []
       }
     }
   ],
-  "replaces": [[-2692, 643], [-2689, 631]]
+  "replaces": [
+    [-2692, 643],
+    [-2689, 631]
+  ]
 }

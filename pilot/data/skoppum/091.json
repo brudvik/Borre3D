@@ -3,6 +3,7 @@
   "title": "Sande mølle",
   "facts": [
     "Kornmølla ved Sandedammen, i drift til 1971. Bygdeboka forteller om både mølle og sagbruk her",
+    "Møllen sto i handelskalenderen for 1964, drevet av familien Hansen Sande",
     "I 1956 var den et mørkt trehus i tre etasjer med tårn, stor pipe og et tak på søyler over lasterampen",
     "Vannet kom fra demningen rett bak huset. I 1964 var takene nye og lyse"
   ],
@@ -10,7 +11,8 @@
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
     "Skråfoto fra Widerøe, 3. september 1956 (103139, Nasjonalbiblioteket, falt i det fri)",
     "Bygdeboka «Skoppum fram til 1970» (lest, ikke gjengitt)",
-    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)",
+    "Norges handelskalender 1964/65, s. 1262 (Nasjonalbiblioteket)"
   ],
   "missing": ["Hva som sto inne i mølla", "Veggene mot vest og nord"],
   "basis": "photo",
@@ -78,8 +80,15 @@
       "parts": { "boarded": true, "plinth": 1, "chimneys": [[2, -1.4, "white"]] },
       "walls": {
         "l1": [["F", 0.5, 12, 0.8, 0.8]],
-        "g-1": [["F", 0.5, 11.6, 0.8, 1], ["T", 0.5, 5, 1, 1.4]],
-        "l-1": [["T", 0.3, 5, 1, 1.4], ["T", 0.7, 5, 1, 1.4], ["D", 0.5, 0.9]],
+        "g-1": [
+          ["F", 0.5, 11.6, 0.8, 1],
+          ["T", 0.5, 5, 1, 1.4]
+        ],
+        "l-1": [
+          ["T", 0.3, 5, 1, 1.4],
+          ["T", 0.7, 5, 1, 1.4],
+          ["D", 0.5, 0.9]
+        ],
         "g1": [["T", 0.5, 5, 1, 1.4]]
       }
     },
@@ -91,8 +100,15 @@
       "isOutbuilding": true,
       "parts": { "plinth": 0.6, "chimneys": [] },
       "walls": {
-        "l1": [["L", 0.3, 0.1, 3, 3], ["L", 0.7, 0.1, 3, 3], ["X", 0.5, 3.6, 0.8, 1.1, "#e9e6db"]],
-        "g1": [["X", 0.5, 6, 0.8, 1.1, "#e9e6db"], ["L", 0.5, 0.1, 2.6, 2.6]],
+        "l1": [
+          ["L", 0.3, 0.1, 3, 3],
+          ["L", 0.7, 0.1, 3, 3],
+          ["X", 0.5, 3.6, 0.8, 1.1, "#e9e6db"]
+        ],
+        "g1": [
+          ["X", 0.5, 6, 0.8, 1.1, "#e9e6db"],
+          ["L", 0.5, 0.1, 2.6, 2.6]
+        ],
         "g-1": [
           ["X", 0.5, 6, 0.8, 1.1, "#e9e6db"],
           ["X", 0.3, 3.6, 0.8, 1.1, "#e9e6db"],
@@ -107,7 +123,17 @@
     }
   ],
   "garden": {
-    "fences": [[[[-2244.4, 638], [-2232.8, 633], [-2230.8, 620.5]], "masonry", 0.7]],
+    "fences": [
+      [
+        [
+          [-2244.4, 638],
+          [-2232.8, 633],
+          [-2230.8, 620.5]
+        ],
+        "masonry",
+        0.7
+      ]
+    ],
     "trees": [
       ["broadleaf", -2240.4, 617, 9],
       ["broadleaf", -2244.4, 609, 9],
@@ -119,5 +145,10 @@
       ["broadleaf", -2218.4, 588, 7]
     ]
   },
-  "replaces": [[-2210, 616], [-2216, 573], [-2210, 616], [-2216, 573]]
+  "replaces": [
+    [-2210, 616],
+    [-2216, 573],
+    [-2210, 616],
+    [-2216, 573]
+  ]
 }

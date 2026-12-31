@@ -57,6 +57,32 @@ What the model shows at Skoppum, where it is from, and what is assumed. The vill
 - **Borreborg** stands under trees in the photo. Its length, roof and chimneys are measured, and the portal and the high
   windows follow the description in the book.
 
+## Shops and trades in 1964
+
+Norges handelskalender 1964/65, page 1262, has a list for Skoppum. The address book for Vestfold 1964/65 adds a few.
+
+| Trade                                                          | Where in the model                        |
+| -------------------------------------------------------------- | ----------------------------------------- |
+| Skoppum Landhandleri (Bjarne Thorsen), 1942                    | SKOPPUM-003                               |
+| E. Vermelid, general store, 1946                               | SKOPPUM-004                               |
+| Borre Elektrisitetsverk, 1917                                  | SKOPPUM-006 and 007                       |
+| Borre Betong A/S, 1956                                         | SKOPPUM-030                               |
+| Sande Mølle, and Sande Sag og Høvleri (1920)                   | SKOPPUM-091 and 095                       |
+| Skoppum Jernbanerestaurant                                     | SKOPPUM-001, the low wing of the station  |
+| The post office                                                | Not known where it was in 1964: see below |
+| Lønneberg Handelsgartneri, Raaen Sag, Hisdal Planteskole       | Not placed                                |
+| Two joiners, a shoemaker, a poultry farm, a painter, two taxis | Not placed                                |
+
+- **The fronts of the two shops** are drawn after Widerøe's photo 104657 of 17 September 1956, the only one that shows
+  them clearly. Vermelid's shop had self-service by April 1963 (Tønsbergs Blad, 20 April 1963, page 19), so its front may have
+  been changed. The goods, the colours, and what the posters showed are assumed or left blank.
+- **Petrol.** The trade lists have Skoppum Landhandleri among the petrol stations in 1958/59 and 1960/61, but not in
+  1962/63 or 1964/65. No pump is therefore shown.
+- **The post office** was in the station until 1928, then for many years in the house of the postmistress, and later in
+  Vermelid's warehouse (Borreminne 1990, page 42). The year it moved is not told. A new postmistress began in May 1963.
+- **The old dairy** (SKOPPUM-025) became a bakery in 1913 and later Gunnestad Trevare (Borreminne 2020, page 149). The
+  joinery is in none of the lists from 1958 to 1966, so the card says that the year is not known.
+
 ## The mill and its pond
 
 - **Sandedammen** lies in the photo of 1964 with its two dams and an islet. The laser heights show the empty bed and the
