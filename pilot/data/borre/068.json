@@ -1,0 +1,46 @@
+{
+  "id": "BORRE-068",
+  "title": "Garasje",
+  "facts": ["Hvit garasje med rødt tegltak ved innkjørselen, med et grått skur av plater inntil"],
+  "sources": [
+    "Widerøes fargebilde nr. 2595 fra 1960",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes flyfoto nr. 141623 fra 27. august 1963 (Nasjonalbiblioteket)",
+    "Widerøes fargebilder nr. 2594 og 2595 fra 19. juli 1960",
+    "Widerøes fargefoto nr. 136524 fra 14. juli 1964 (Nasjonalbiblioteket)",
+    "Dagens bygningsomriss (OpenStreetMap)"
+  ],
+  "missing": ["Hva bygningen ble brukt til", "Når den ble bygd"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-77.8, -178.0, -0.4, 5.0, 3.9, 2.4, 3.44],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "red",
+      "isOutbuilding": true,
+      "parts": {
+        "annexes": [
+          {
+            "face": "g",
+            "back": true,
+            "from": -1.5,
+            "to": 1.5,
+            "out": 3.2,
+            "high": 2.5,
+            "low": 2.1,
+            "wall": "#8f9296",
+            "roofColour": "#8d949b",
+            "sheet": true
+          }
+        ]
+      },
+      "walls": {
+        "l1": [],
+        "g1": [],
+        "l-1": [["k", 0.5, 1.4]],
+        "g-1": [["L", 0.5, 0.05, 2.4, 2]]
+      }
+    }
+  ]
+}
