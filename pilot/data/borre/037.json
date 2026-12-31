@@ -1,0 +1,48 @@
+{
+  "id": "BORRE-037",
+  "title": "Sidehuset på Vassbånn",
+  "facts": [
+    "Hvitt sidehus på Vassbånn, tett ved våningshuset, med grått tak, teglpipe og hvite vindskier mot nord",
+    "Vinduene mot tunet er antatt. Plass, størrelse og takform er målt i flyfotoet fra mai 1964 og rettet etter dagens kart"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes flyfoto nr. 141623 fra 27. august 1963 (Nasjonalbiblioteket)",
+    "Widerøes fargefoto nr. 136524 fra 14. juli 1964 (Nasjonalbiblioteket)",
+    "Dagens bygningsomriss (OpenStreetMap)"
+  ],
+  "missing": ["Hva huset ble brukt til", "Når det ble bygd", "Bilder fra bakken"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [87.0, 82.4, 1.97, 13.8, 4.6, 2.8, 4.9],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "grey",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.35,
+        "chimneys": [[2.4, 0, "brick"]]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.18, 1, 1, 1.35],
+          ["T", 0.5, 1, 1, 1.35],
+          ["T", 0.84, 1, 1, 1.35],
+          ["D", 0.34, 0.1],
+          ["D", 0.68, 0.1]
+        ],
+        "l-1": [
+          ["T", 0.2, 1, 1, 1.35],
+          ["T", 0.5, 1, 1, 1.35],
+          ["T", 0.8, 1, 1, 1.35]
+        ],
+        "g1": [
+          ["T", 0.5, 1, 0.9, 1.2],
+          ["k", 0.5, 3.3, 0.5, 0.6]
+        ],
+        "g-1": [["T", 0.5, 1, 1, 1.35]]
+      }
+    }
+  ]
+}
