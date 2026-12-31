@@ -1,0 +1,26 @@
+{
+  "id": "BORRE-034",
+  "title": "Uthus",
+  "facts": ["Lite uthus ved huset øst for kirken. Farger og dører er antatt"],
+  "sources": ["Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"],
+  "missing": ["Hva bygningen ble brukt til", "Når den ble bygd", "Bilder fra bakken"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [152.0, 28.0, 1.571, 7.0, 3.2, 2.3, 3.6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "grey",
+      "isOutbuilding": true,
+      "walls": {
+        "l1": [],
+        "l-1": [
+          ["D", 0.3, 0.05],
+          ["k", 0.7, 1.4]
+        ],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ]
+}
