@@ -8,7 +8,7 @@ export default async function ({ pilot, check }) {
   const isTraffic = (x, y) =>
     Math.hypot(bus.x - x, -bus.z - y) < 8 ||
     pilot.cars.some((car) => car.active && Math.hypot(car.x - x, car.y - y) < 6);
-  // Cars parked in drives and yards in Åsgårdstrand do not count either.
+  // Cars parked in drives, in yards and along the streets do not count either.
   const parked = DATA.town.flatMap(({ garden }) => garden?.cars ?? []);
   const isParked = (x, y) => parked.some((car) => Math.hypot(car[0] - x, car[1] - y) < 3.5);
   // The station at Skoppum stands on the gravel of the platform. On the way to Horten, houses from the photo of 1964
@@ -187,7 +187,7 @@ export default async function ({ pilot, check }) {
         for (const part of [-0.4, -0.2, 0, 0.2, 0.4]) {
           const [u, out] = [along / long, (part * width) / long];
           const [x, y] = [ax + (bx - ax) * u - (by - ay) * out, ay + (by - ay) * u + (bx - ax) * out];
-          if (!isTraffic(x, y) && !pilot.isFree(x, y))
+          if (!isTraffic(x, y) && !isParked(x, y) && !pilot.isFree(x, y))
             inStreets.push(`${name} ${Math.round(x)},${Math.round(y)}`);
         }
     }
