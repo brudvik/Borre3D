@@ -35,4 +35,4 @@ export const WIVESTAD_TRIM = paint('#f3f1e8');
 export const WIVESTAD_STONE = paint('#8b8880', { kind: STONE.hewn });
 
 /** The green of the doors and the gate in the yard. */
-export const YARD_GREEN = paint('#7f9271', { kind: 1 });
+export const YARD_RED = paint('#6b2f28', { kind: 1 });

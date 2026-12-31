@@ -1,19 +1,13 @@
 /**
  * @file The yard behind Harald Wivestad's shop (BORRE-066): the back wall, the porch, and the garage with its
- * green gate and doors (BORRE-067).
+ * gate and doors (BORRE-067).
  *
- * All of it is measured in the two aerial photos of 1960. The low part at the far end is half hidden by a fruit tree
- * there, so its length is from the aerial photo of 18 May 1964.
+ * All of it is measured in the two aerial photos of 1960. The low part with a flat roof that stood at the far end then
+ * was being pulled down in August 1963. The dark red of the doors is from the colour photo of 14 July 1964.
  */
 import { paint } from '../core/materials.js';
 import { windowMaterial } from '../core/window-glass.js';
-import {
-  WIVESTAD_BOARDS,
-  WIVESTAD_HALF,
-  WIVESTAD_STONE,
-  WIVESTAD_TRIM,
-  YARD_GREEN,
-} from './wivestad-parts.js';
+import { WIVESTAD_BOARDS, WIVESTAD_HALF, WIVESTAD_STONE, WIVESTAD_TRIM, YARD_RED } from './wivestad-parts.js';
 
 /** Height of the yard, below the floor of the shop. */
 const YARD = -0.6;
@@ -21,14 +15,11 @@ const YARD = -0.6;
 /** The garage: its walls to the west and east, its ends, its eaves and its ridge. */
 const GARAGE = { west: -7.15, east: -1.25, near: 6.4, far: 16.9, eaves: 1.74, ridge: 3.52 };
 
-/** The low part with a flat roof at the end of the garage. */
-const LOW_PART = { west: -6.9, east: -3.6, far: 21.4, top: 2.1 };
-
 /** The porch: its walls, the wall with the door, its eaves and its ridge, and the underside of its floor. */
 const BACK_PORCH = { west: -0.75, east: 2, far: 6.3, eaves: 1.95, ridge: 3, floor: -0.15 };
 
-/** Roofing felt with grit, brown and grey. */
-const [BROWN_FELT, GREY_FELT] = [paint('#7d6f69', { side: 2 }), paint('#8d8a84')];
+/** Brown roofing felt with grit. */
+const BROWN_FELT = paint('#7d6f69', { side: 2 });
 
 /** Shaded boards under the eaves. */
 const YARD_SOFFIT = paint('#e4e1d6', { side: 2 });
@@ -87,16 +78,16 @@ function raiseYardGable(build, [west, east], Z, [foot, eaves, ridge]) {
 }
 
 /**
- * A green door in a wall that looks east.
+ * A dark red door in a wall that looks east.
  *
  * @param {Object} build - builder of the house
  * @param {number} X - the wall
  * @param {number[]} edges - from, to, lower and upper edge
  * @param {number} leaves - how many leaves it has
  */
-function hangGreenDoor(build, X, [from, to, low, high], leaves = 1) {
+function hangYardDoor(build, X, [from, to, low, high], leaves = 1) {
   const [middle, wide] = [(from + to) / 2, to - from];
-  build.box(0.05, high - low, wide, YARD_GREEN, X + 0.02, low, middle);
+  build.box(0.05, high - low, wide, YARD_RED, X + 0.02, low, middle);
   for (const Z of [from - 0.05, to + 0.05])
     build.box(0.07, high - low + 0.1, 0.1, WIVESTAD_TRIM, X + 0.02, low, Z);
   build.box(0.07, 0.1, wide + 0.2, WIVESTAD_TRIM, X + 0.02, high, middle);
@@ -107,7 +98,7 @@ function hangGreenDoor(build, X, [from, to, low, high], leaves = 1) {
 }
 
 /**
- * The garage and the low part behind it.
+ * The garage.
  *
  * @param {Object} build - builder of the house
  */
@@ -119,21 +110,13 @@ function buildGarage(build) {
   for (const Z of [near, far]) raiseYardGable(build, [west, east], Z, [foot, eaves, ridge]);
   layYardRoof(build, [west, east], [near - 0.3, far], [eaves, ridge], 0.35);
   build.box(east - west + 0.08, 0.5, far - near + 0.08, WIVESTAD_STONE, (west + east) / 2, YARD - 0.4, 11.65);
-  hangGreenDoor(build, east, [7.45, 8.2, YARD + 0.1, 1.48]);
-  hangGreenDoor(build, east, [9.27, 12.3, YARD + 0.05, 1.48], 2);
-  hangGreenDoor(build, east, [15.3, 15.95, YARD + 0.1, 1.48]);
+  hangYardDoor(build, east, [7.45, 8.2, YARD + 0.1, 1.48]);
+  hangYardDoor(build, east, [9.27, 12.3, YARD + 0.05, 1.48], 2);
+  hangYardDoor(build, east, [15.3, 15.95, YARD + 0.1, 1.48]);
   // two small windows side by side; the wall is west of the middle of the house, so they are drawn here
   build.box(0.05, 0.6, 1.1, WIVESTAD_TRIM, east + 0.02, 0.88, 14.54);
   for (const Z of [14.28, 14.8]) build.box(0.05, 0.44, 0.42, windowMaterial(), east + 0.03, 0.96, Z);
   build.obstruct((west + east) / 2, (near + far) / 2, (east - west) / 2 + 0.3, (far - near) / 2 + 0.3);
-
-  const { west: lowWest, east: lowEast, far: end, top } = LOW_PART;
-  const [middle, long] = [(lowWest + lowEast) / 2, end - far];
-  build.box(lowEast - lowWest, top - foot, long, WIVESTAD_BOARDS, middle, foot, far + long / 2);
-  build.box(lowEast - lowWest + 0.3, 0.09, long + 0.16, GREY_FELT, middle, top, far + long / 2 + 0.08);
-  hangGreenDoor(build, lowEast, [19.8, 20.7, YARD + 0.1, 1.24]);
-  build.box(0.05, 0.5, 1.1, YARD_GREEN, lowEast + 0.02, 0.76, 18.3);
-  build.obstruct(middle, far + long / 2, (lowEast - lowWest) / 2 + 0.3, long / 2 + 0.3);
 }
 
 /**
@@ -154,7 +137,7 @@ function buildBackPorch(build) {
   for (const Z of [5.17, 5.58, 5.99])
     build.window('g', Z, 0.97, 1.8, 0.27, east, { trim: WIVESTAD_TRIM, columns: 1, sill: false });
   // the door, a narrow window beside it, and the steps
-  build.box(0.76, 1.8, 0.05, YARD_GREEN, 0.95, -0.1, far + 0.02);
+  build.box(0.76, 1.8, 0.05, YARD_RED, 0.95, -0.1, far + 0.02);
   for (const X of [0.52, 1.38]) build.box(0.1, 1.9, 0.07, WIVESTAD_TRIM, X, -0.1, far + 0.02);
   build.box(0.96, 0.1, 0.07, WIVESTAD_TRIM, 0.95, 1.7, far + 0.02);
   build.window('l', 0.05, 0.6, 1.62, 0.34, far, { trim: WIVESTAD_TRIM, columns: 1 });
@@ -171,7 +154,7 @@ function buildBackPorch(build) {
 export function buildWivestadBack(build) {
   const wall = WIVESTAD_HALF.wide;
   build.window('l', 3.65, 1.59, 2.03, 0.4, wall, { trim: WIVESTAD_TRIM, columns: 1 });
-  build.box(0.66, 1.9, 0.05, YARD_GREEN, 5.86, 0, wall + 0.02);
+  build.box(0.66, 1.9, 0.05, YARD_RED, 5.86, 0, wall + 0.02);
   for (const X of [5.48, 6.24]) build.box(0.1, 2, 0.07, WIVESTAD_TRIM, X, 0, wall + 0.02);
   build.box(0.86, 0.1, 0.07, WIVESTAD_TRIM, 5.86, 1.9, wall + 0.02);
   build.box(1.1, 0.7, 0.5, WIVESTAD_STONE, 5.86, -0.9, wall + 0.25);
