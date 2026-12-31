@@ -995,10 +995,16 @@
       "name": "bautaen",
       "title": "Bautaen over de falne",
       "facts": [
-        "Avduket 17. mai 1948. Fem rette hellelagte ganger går inn mot den. Omriss og motiv er tegnet etter et bilde fra 2015."
+        "Avduket 17. mai 1948, etter gudstjenesten. Ifølge Borreminne laget Erik Bryn Hesselberg skissen. Han var med på Kon-Tiki-ferden og bodde på Solbakken. Kommunen ga 2000 kroner i januar 1947.",
+        "Den har innskriften «FALT FOR FEDRELANDET 1940–1945» og 24 navn.",
+        "Fem rette hellelagte ganger går inn mot den. Omriss og motiv er tegnet etter et bilde fra 2015."
       ],
-      "sources": ["Borreminne 2022", "Facebook-bilde fb_borre_072"],
-      "missing": ["Navnene slik de står på hella"],
+      "sources": [
+        "Øivind Beckmann, «Minnestøtten ved Borre kirke», Borreminne 2009, s. 54–55, borreminne.com/article/355",
+        "Borreminne 2022",
+        "Facebook-bilde fb_borre_072"
+      ],
+      "missing": ["Navnene slik de står på hella", "Hvem som hugget steinen"],
       "basis": "drawn",
       "boxes": [{ "box": [36.2, -75.5, 0, 2, 2, null, 2.8] }]
     },
