@@ -14,9 +14,8 @@ import { growPlants } from './plant-cards.js';
 /** Metres from the visitor where the plants in a greenhouse are too small to be seen. */
 const PLANT_SIGHT = 60;
 
-/** Light yellow brick, soot, new timber, dug soil and poured concrete. */
-const [PALE_BRICK, SOOT, NEW_WOOD, TURNED_SOIL, CONCRETE] = [
-  paint('#c9bd9d', { kind: 6 }),
+/** Soot, new timber, dug soil and poured concrete. */
+const [SOOT, NEW_WOOD, TURNED_SOIL, CONCRETE] = [
   paint('#2c2a28'),
   paint('#c2ab80', { side: 2 }),
   paint('#5b4838', { side: 2 }),
@@ -107,12 +106,14 @@ function raiseFrame(a, b, { width, base, eaves, ridge }, bays) {
  * Builds the square chimney of the boiler house, with a wider rim at the top.
  *
  * @param {number[]} box - x, y, angle, length, width and height
+ * @param {string} colour - colour of the bricks
  */
-function buildBoilerChimney([x, y, angle, long, wide, high]) {
+function buildBoilerChimney([x, y, angle, long, wide, high], colour) {
+  const brick = paint(colour, { kind: 6 });
   const build = createBuilder(x, y, groundHeight(x, y), angle);
-  build.box(long, high + 0.4, wide, PALE_BRICK, 0, -0.4, 0);
-  build.box(long + 0.12, 0.5, wide + 0.12, PALE_BRICK, 0, high - 0.62, 0);
-  build.box(long + 0.04, 0.14, wide + 0.04, PALE_BRICK, 0, high - 0.1, 0);
+  build.box(long, high + 0.4, wide, brick, 0, -0.4, 0);
+  build.box(long + 0.12, 0.5, wide + 0.12, brick, 0, high - 0.62, 0);
+  build.box(long + 0.04, 0.14, wide + 0.04, brick, 0, high - 0.1, 0);
   build.box(long - 0.35, 0.02, wide - 0.35, SOOT, 0, high + 0.04, 0);
   build.box(0.4, 0.5, 0.04, SOOT, 0, 0.35, wide / 2 + 0.01);
   build.finish();
@@ -176,8 +177,8 @@ function layStack([x, y, angle, count], isBoxes) {
 /** Builds the greenhouses that have a building of their own in the files, and what belongs to them. */
 export function buildNurseries() {
   for (const { buildings, garden = {} } of TOWN) {
-    for (const { box, glass, isChimney } of buildings) {
-      if (isChimney) buildBoilerChimney(box);
+    for (const { box, glass, isChimney, wall } of buildings) {
+      if (isChimney) buildBoilerChimney(box, wall);
       if (!glass) continue;
       const [x, y, angle, long, width, eaves, ridge] = box;
       const [cos, sin] = [(Math.cos(angle) * long) / 2, (Math.sin(angle) * long) / 2];

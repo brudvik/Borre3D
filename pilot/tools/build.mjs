@@ -46,24 +46,15 @@ const DATA_FILES = [
   'verges',
   'plots',
   'churchyard',
-  'skoppum-land',
-  'bastoy-land',
-  'lystlunden-land',
-  'hospital-land',
+  ...['skoppum-land', 'bastoy-land', 'lystlunden-land', 'hospital-land'],
   ...['semb-land', 'glenne-land', 'solhoiden-land', 'apenes-land', 'langgrunn-land'],
   'old-oaks',
 ];
 
 /** Houses with one file for each, so that people who work on different houses never collide. */
 const HOUSE_FOLDERS = [
-  'aasgaardstrand',
-  'bastoy',
-  'borre',
-  'horten',
-  'moss',
-  'nykirke',
-  'semb',
-  'skoppum',
+  ...['aasgaardstrand', 'bastoy', 'borre', 'horten', 'langgrunn', 'moss'],
+  ...['nykirke', 'semb', 'skoppum'],
 ].map((area) => `data/${area}`);
 
 /** Pictures, by the name they have in `DATA.images`. */

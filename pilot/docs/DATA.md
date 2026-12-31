@@ -62,11 +62,12 @@ opposite side).
   a list the chimneys are assumed.
 - `finials`: the height of the spires on the gables of the house and its wings
 - `wallColour`, `gableColour`, `plinth` and `plinthColour` replace the ordinary colours and height
+- `wallKind` and `roofKind`: the surface, as `kind` in `src/core/materials.js`: a roof of corrugated sheets is 1
 
 A building with `isBare` has no curtains or flowers in its windows, and is used for factories and halls. A hall with
 `walkIn` can be entered from the yard: the gravel goes on under it, so that no grass grows through the floor.
 
-## borre/, horten/, moss/, skoppum/, bastoy/, semb/ and aasgaardstrand/
+## borre/, horten/, langgrunn/, moss/, skoppum/, bastoy/, semb/ and aasgaardstrand/
 
 Houses with one file for each, described in the README of each folder. New houses are added here, because people who
 work on different houses then never change the same file.
