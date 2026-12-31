@@ -1,0 +1,64 @@
+{
+  "id": "BORRE-123",
+  "title": "Bolighus",
+  "facts": [
+    "Hvitt, lavt hus med grått valmtak og en kort utbygning mot sør. Plass, størrelse og takform er målt i flyfotoet fra mai 1964 og rettet etter dagens kart",
+    "Taket og de hvite veggene ses på fargebildet fra 1968. Vinduene er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes fargefoto nr. 185173 fra 14. juli 1968 (Nasjonalbiblioteket)",
+    "Dagens bygningsomriss (OpenStreetMap)"
+  ],
+  "missing": [
+    "Hvem som bodde her rundt 1960",
+    "Når huset ble bygd",
+    "Bilder fra bakken",
+    "Vinduer, dører og farger"
+  ],
+  "basis": "photo",
+  "address": "Nøttestien 6",
+  "property": "13/42",
+  "buildings": [
+    {
+      "box": [-303.2, -33.5, 1.17, 11.0, 9.8, 3.1, 5.6],
+      "shape": "hip",
+      "wall": "white",
+      "roof": "grey",
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[0.6, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "back": true,
+            "from": -0.3,
+            "to": 3.1,
+            "out": 1.3,
+            "high": 2.9,
+            "low": 2.6,
+            "features": [["G", 0.5, 1.1, 2.2, 1.2]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.15, 1.05, 1.2, 1.15],
+          ["F", 0.5, 1.05, 1.2, 1.15],
+          ["F", 0.85, 1.05, 1.2, 1.15]
+        ],
+        "l-1": [
+          ["F", 0.15, 1.05, 1.2, 1.15],
+          ["F", 0.38, 1.05, 1.2, 1.15],
+          ["F", 0.85, 1.05, 1.2, 1.15],
+          ["D", 0.62, 0.35]
+        ],
+        "g1": [
+          ["F", 0.25, 1.05, 1.2, 1.15],
+          ["F", 0.75, 1.05, 1.2, 1.15]
+        ],
+        "g-1": [["F", 0.72, 1.05, 1.2, 1.15]]
+      }
+    }
+  ]
+}
