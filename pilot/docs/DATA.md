@@ -209,6 +209,12 @@ pale edges and drains, `ditches` the ditches, and `saplings` planted spruces. Th
 where the tiles lie. Run it again after a change in a house file here that adds, moves or removes a building. East of
 x = -480 the roads are in `plots.json`.
 
+## churchyard.json
+
+The graves around Borre church, from the step `churchyard` and `pipeline/config/churchyard.json`. `stones` are `[x, y]`,
+and `plots` are `[x, y, width, height]` with the middle and the size in metres. In the settings, `graves` are outlines
+where the step looks for graves in the photo of 1964, and `graveless` where it does not.
+
 ## old-oaks.json
 
 The old oaks, from the step `old-oaks` and `pipeline/config/old-oaks.json`: `[x, y, height, crown, stem, number, form]`,

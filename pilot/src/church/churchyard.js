@@ -1,11 +1,9 @@
 /**
- * @file The gate in the churchyard wall, the steps over it, and the gravestones.
+ * @file The gate in the churchyard wall, and the steps over it.
  */
-import { distanceToPath } from './churchyard-paths.js';
 import { createBuilder } from '../core/builder.js';
 import { foundationStone } from '../core/building-parts.js';
 import { canvasTexture, paint, standardMaterial } from '../core/materials.js';
-import { obstacles, sharedDummy } from '../core/meshes.js';
 import { random, randomBetween } from '../core/random.js';
 import { scene } from '../core/stage.js';
 import { groundHeight } from '../core/terrain.js';
@@ -127,52 +125,4 @@ export function buildWallSteps() {
     }
   build.box(2.7, 1.3, 0.6, foundationStone, 0, topZ - 1.3, 0);
   build.finish();
-}
-
-/**
- * Gravestones: the rows are assumed, the area is from the map.
- */
-export function placeGravestones() {
-  const l = [],
-    out = [
-      [62, -16, 115, 6],
-      [112, -6, 130, 1],
-    ];
-  for (let x = 50; x < 148; x += 2.6)
-    for (let y = -44; y < 28; y += 3.4) {
-      const X = x + randomBetween(-0.3, 0.3),
-        Y = y + randomBetween(-0.3, 0.3);
-      if (
-        Math.hypot(X - 38, Y + 12) < 7 ||
-        Y < -34 - (X - 50) * 0.13 ||
-        X < 48 + Math.max(0, -Y - 20) * 0.7 ||
-        X < 44 + Math.max(0, Y) * 1.1 ||
-        Y > 26 ||
-        random() < 0.3 ||
-        out.some((u) => X > u[0] - 2 && X < u[2] && Y > u[1] - 2 && Y < u[3] + 2) ||
-        (X > 126 && Y > 14) ||
-        (Y > -8.3 - (64.5 - X) * 0.12 - 2.2 && Y < -8.3 - (64.5 - X) * 0.12 + 2 && X < 68) ||
-        distanceToPath(X, Y) < 1.7
-      )
-        continue;
-      l.push([X, Y]);
-    }
-  const g = new THREE.BoxGeometry(0.62, 1, 0.16),
-    instances = new THREE.InstancedMesh(g, paint('#77756f'), l.length),
-    tint = new THREE.Color();
-  l.forEach(([x, y], i) => {
-    const h = randomBetween(0.55, 1.35);
-    sharedDummy.position.set(x, groundHeight(x, y) + h / 2 - 0.08, -y);
-    sharedDummy.rotation.set(randomBetween(-0.05, 0.05), Math.PI / 2 + 0.15, randomBetween(-0.04, 0.04));
-    sharedDummy.scale.set(randomBetween(0.6, 1.15), h, 1);
-    sharedDummy.updateMatrix();
-    instances.setMatrixAt(i, sharedDummy.matrix);
-    instances.setColorAt(i, tint.setHSL(0.08, randomBetween(0, 0.08), randomBetween(0.45, 1.05)));
-    obstacles.push([x, y, 0, 0.35, 0.4]);
-  });
-  instances.castShadow = instances.receiveShadow = true;
-  instances.frustumCulled = false;
-  scene.add(instances);
-  sharedDummy.rotation.set(0, 0, 0);
-  sharedDummy.scale.set(1, 1, 1);
 }

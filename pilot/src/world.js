@@ -4,7 +4,7 @@
 import { buildChurch } from './church/church.js';
 import { loadChurchPictures } from './church/rooms/church-paint.js';
 import { buildChurchRooms } from './church/rooms/church-rooms.js';
-import { placeGravestones } from './church/churchyard.js';
+import { placeGraves } from './church/graves.js';
 import { loadImage } from './core/load-image.js';
 import { announceStep } from './core/loading-screen.js';
 import { imageTexture, paint } from './core/materials.js';
@@ -108,7 +108,7 @@ export async function buildWorld() {
   buildHedges(hedgeMat);
   buildFences(whitePaint);
   buildStoneWalls();
-  placeGravestones();
+  placeGraves();
   buildBenchesAndSign(whitePaint);
   await announceStep('Bygger Herredshuset og stasjonene …', 0.16);
   await buildLandmarks();

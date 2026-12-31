@@ -49,6 +49,18 @@ What the model shows of the church, outside and inside, where it is from, and wh
   stops there in the aerial photo. How wide it was, and whether it had a gate, is not known. The height, 0.86 m, is
   estimated from 128832, and is the same for the new wall.
 
+## The graves and the paths
+
+- The step `churchyard` finds the graves in the aerial photo of 18 May 1964: 457 dark spots, which are stones with their
+  shadows, and 129 light patches, which are plots. Some may be something else, and none are found under the trees.
+- The rows run from north to south, and the stones stand at the west end of the graves and face east. That, and how many
+  there were of each kind, is seen in 128832 (24 June 1959). The red flowers are in 115415 (20 July 1963).
+- There are no graves in the new part in the east yet, only a few by the path to the mausoleum.
+- The path is even and light in the aerial photo of 1964, about 2 m wide, and 115415 shows the same. It is gravel. The
+  model had flagstones before, and they were assumed.
+- The grass was mown in 1959 and 1963, in the garden of the mausoleum too.
+- Assumed: which stone stood where, how high it was, and the kerbs and the gravel of the plots. No names are shown.
+
 ## The Eyde mausoleum
 
 - Measured in Widerøe 128832 (24 June 1959, from the south-east): walls 2.5 m high, a dome 3 m wide that ends 3.6 m above
