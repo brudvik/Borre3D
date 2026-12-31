@@ -1,0 +1,76 @@
+{
+  "id": "BORRE-141",
+  "title": "Bolighus",
+  "facts": [
+    "Langt, hvitt hus med mønet mot nord og en lavere del i sør",
+    "En lys stripe over taket viser hvor de to delene møtes. Plass, størrelse og takform er målt i flyfotoet fra mai 1964 og rettet etter dagens kart. Fasadene er ikke synlige på noe bilde vi har, så vinduene og fargene er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Dagens bygningsomriss (OpenStreetMap)"
+  ],
+  "missing": [
+    "Hvem som bodde her rundt 1960",
+    "Når huset ble bygd",
+    "Bilder fra bakken",
+    "Vinduer, dører og farger"
+  ],
+  "basis": "photo",
+  "address": "Sandeveien 18C",
+  "property": "13/32",
+  "buildings": [
+    {
+      "box": [-384.5, 2.9, 1.68, 9.0, 7.6, 3.9, 7.0],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "grey",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0.3, 0, "brick"]]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.18, 1.05, 1.2, 1.15],
+          ["F", 0.5, 1.05, 1.2, 1.15],
+          ["F", 0.82, 1.05, 1.2, 1.15]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.05, 1.2, 1.15],
+          ["F", 0.8, 1.05, 1.2, 1.15],
+          ["D", 0.5, 0.3]
+        ],
+        "g1": [
+          ["F", 0.27, 1.05, 1.2, 1.15],
+          ["F", 0.73, 1.05, 1.2, 1.15],
+          ["F", 0.5, 4.0, 1.2, 1.15]
+        ],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-383.6, -4.85, 1.68, 6.4, 7.0, 3.1, 5.8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "grey",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.3, 1.05, 1.2, 1.15],
+          ["F", 0.75, 1.05, 1.2, 1.15]
+        ],
+        "l-1": [
+          ["F", 0.3, 1.05, 1.2, 1.15],
+          ["F", 0.75, 1.05, 1.2, 1.15]
+        ],
+        "g1": [],
+        "g-1": [
+          ["F", 0.27, 1.05, 1.2, 1.15],
+          ["F", 0.73, 1.05, 1.2, 1.15]
+        ]
+      }
+    }
+  ]
+}
