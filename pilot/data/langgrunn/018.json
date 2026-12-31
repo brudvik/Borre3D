@@ -1,0 +1,64 @@
+{
+  "id": "LANGGRUNN-018",
+  "title": "Lang trebygning i skogkanten, Langgrunn",
+  "facts": [
+    "Bygningen på 42 meter står skrått i skogkanten nord for idrettsplassen. På flyfotoet fra 1964 mangler taket i den nordre enden, så den var under riving eller forfall",
+    "I 1947 var den hel"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, takform, skygger og vei. Taket er borte i nord",
+    "Skråfoto fra Widerøe, 1947 (Nasjonalbiblioteket, falt i det fri): taket mellom trærne"
+  ],
+  "missing": [
+    "Hva den ble brukt til. Den kan ha vært mannskapsbrakke eller lagerbygning",
+    "Vegger, vinduer og farger er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Brune, umalte vegger er antatt. Taket er grått",
+  "buildings": [
+    {
+      "box": [936.6, 1116.0, 1.06, 37, 14.6, 3.0, 5.6],
+      "shape": "gable",
+      "wall": "#8b7a66",
+      "roof": "#8f8b82",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "boarded": true,
+        "chimneys": [],
+        "roofKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.08, 1.1, 1.2, 1.0],
+          ["F", 0.2, 1.1, 1.2, 1.0],
+          ["F", 0.32, 1.1, 1.2, 1.0],
+          ["F", 0.44, 1.1, 1.2, 1.0],
+          ["F", 0.68, 1.1, 1.2, 1.0],
+          ["F", 0.8, 1.1, 1.2, 1.0],
+          ["F", 0.92, 1.1, 1.2, 1.0],
+          ["D", 0.56, 0.05, 1, 2]
+        ],
+        "l-1": [
+          ["F", 0.08, 1.1, 1.2, 1.0],
+          ["F", 0.2, 1.1, 1.2, 1.0],
+          ["F", 0.32, 1.1, 1.2, 1.0],
+          ["F", 0.44, 1.1, 1.2, 1.0],
+          ["F", 0.56, 1.1, 1.2, 1.0],
+          ["F", 0.68, 1.1, 1.2, 1.0],
+          ["F", 0.8, 1.1, 1.2, 1.0],
+          ["F", 0.92, 1.1, 1.2, 1.0]
+        ],
+        "g-1": [["L", 0.5, 0.05, 2.6, 2.5, "#6b5c4a"]],
+        "g1": [["O", 0.5, 0.05, 2.4, 2.3]]
+      }
+    }
+  ],
+  "garden": {
+    "site": {
+      "frames": [[947.4, 1135.2, 1.06, 5.4, 14.6, 2.2, 2.3, 0.35]],
+      "planks": [[952, 1126, 1.06, 4.2, 1.2, 0.6]]
+    }
+  },
+  "replaces": [[938, 1116]]
+}
