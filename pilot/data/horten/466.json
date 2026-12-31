@@ -1,0 +1,76 @@
+{
+  "id": "HORTEN-466",
+  "title": "Sverres gate 7B, stort hus med mørkt tak",
+  "facts": [
+    "Stort hus med mørkt tak på hjørnet av Sverres gate og Hanchegata, med et lavere tilbygg mot nordøst"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Sverres gate 7B",
+  "property": "20/416",
+  "buildings": [
+    {
+      "box": [685.4, 2089.8, 0.72, 12.4, 9.6, 4.4, 7.4],
+      "shape": "gable",
+      "wall": "#e6e2d4",
+      "roof": "#5d5c5e",
+      "parts": {
+        "plinth": 0.7,
+        "chimneys": [[-0.4, 0.1, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -1.6,
+            "to": 3.4,
+            "out": 3,
+            "high": 3.2,
+            "low": 2.6,
+            "roof": "lean",
+            "features": [["F", 0.5, 1.2, 1.1, 1.2]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.2, 1.2, 1.8, 1.35],
+          ["F", 0.62, 1.35, 1.15, 1.25],
+          ["F", 0.86, 1.35, 1.15, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["D", 0.5, 0.6, 0.95, 2.05, "#7a5632"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1.15, 1.25]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "gone": [
+      [693.5, 2079.5],
+      [706.5, 2081.5],
+      [700.5, 2098.5]
+    ]
+  },
+  "replaces": [[712.1, 2092.8]]
+}
