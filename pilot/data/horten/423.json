@@ -1,0 +1,103 @@
+{
+  "id": "HORTEN-423",
+  "title": "Eikveien 19, funkishus med rundt karnapp",
+  "facts": [
+    "Hvitt murhus i funksjonalistisk stil. Et rundt karnapp med vinduer hele veien rundt bærer en balkong, og over døra sitter et lite, rundt vindu",
+    "Garasjen er bygd inn mot huset under et flatt tak med åpning mot gata. Murte stolper med gitter skiller hagen fra Eikveien"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002509",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Eikveien 19",
+  "property": "20/192",
+  "buildings": [
+    {
+      "box": [865.8, 2031.3, 1.17, 8.4, 8, 5.6, 7.2],
+      "shape": "gable",
+      "wall": "#e6e4da",
+      "roof": "#a86c62",
+      "parts": {
+        "boarded": false,
+        "plinth": 0.7,
+        "chimneys": [[0.4, 0.1, "brick"]],
+        "fronts": {
+          "l1": {
+            "tower": [2.0, 1.9, 3.3, null],
+            "hasFeatures": true
+          }
+        },
+        "wallKind": 5
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.2, 3.6, 0.8, 1.9, "#4a4f57"],
+          ["O", 0.72, 4.1, 0.5, 0.5],
+          ["G", 0.52, 1.3, 1.2, 1.3],
+          ["D", 0.76, 0.5, 1, 2.1, "#b5793c"]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["F", 0.2, 3.9, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1.15, 1.25],
+          ["F", 0.8, 3.9, 1.15, 1.25]
+        ],
+        "g1": [],
+        "g-1": [
+          ["F", 0.3, 3.9, 0.8, 1.2],
+          ["F", 0.3, 1.3, 0.9, 1.2]
+        ]
+      }
+    },
+    {
+      "box": [866.9, 2039.6, 1.17, 5.4, 7.6, 3, 3.2],
+      "shape": "flat",
+      "wall": "#e6e4da",
+      "roof": "#dad8ce",
+      "isOutbuilding": true,
+      "parts": {
+        "boarded": false,
+        "plinth": 0.1,
+        "chimneys": [],
+        "wallKind": 5
+      },
+      "walls": {
+        "l1": [["L", 0.5, 0.02, 3.6, 2.3, "#54636c"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [868.8, 2018.6],
+          [873.6, 2028.6]
+        ],
+        "masonry",
+        0.8
+      ],
+      [
+        [
+          [875, 2031.6],
+          [876.4, 2036]
+        ],
+        "masonry",
+        0.8
+      ]
+    ],
+    "trees": [["appleInBloom", 845.7, 2041.8, 4.5]]
+  }
+}
