@@ -1,0 +1,100 @@
+{
+  "id": "HORTEN-398",
+  "title": "Båhusveien 11A, okergult hus med tre vinduer i gavlen",
+  "facts": [
+    "Okergult hus med mørkerosa tak og hvit grunnmur. Tre vinduer på rad fyller gavlen, og en dør fører ut til en liten trapp i hagen",
+    "Gult rekkverk på lav mur skiller hagen fra Båhusveien"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002509",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Båhusveien 11A",
+  "property": "20/255",
+  "buildings": [
+    {
+      "box": [807.2, 2090.8, 1.08, 10, 8.8, 3.9, 7.4],
+      "shape": "gable",
+      "wall": "#c49a3f",
+      "roof": "#a86a66",
+      "parts": {
+        "plinthColour": "#e6e4da",
+        "plinth": 0.8,
+        "chimneys": [[0.6, -0.2, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -3.4,
+            "to": -0.2,
+            "out": 1.4,
+            "high": 0.6,
+            "low": 0.6,
+            "roof": "deck",
+            "parapet": "#8b6a50"
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.32, 0.6, 0.9, 2.05, "#efece0"],
+          ["G", 0.46, 1.25, 1.5, 1.3],
+          ["F", 0.8, 1.3, 1.3, 1.3],
+          ["K", 0.75, -0.1, 0.7, 0.35]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.24, 1.3, 1.1, 1.25],
+          ["F", 0.72, 1.3, 1.1, 1.25],
+          ["F", 0.32, 3.9, 0.9, 1.3],
+          ["F", 0.5, 3.9, 0.9, 1.3],
+          ["F", 0.68, 3.9, 0.9, 1.3],
+          ["K", 0.3, -0.1, 0.7, 0.35],
+          ["K", 0.7, -0.1, 0.7, 0.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [804.8, 2073.4],
+          [811.4, 2087.6]
+        ],
+        "rail",
+        0.9,
+        null,
+        "#d0ad55"
+      ],
+      [
+        [
+          [813.4, 2091.8],
+          [818, 2101.6]
+        ],
+        "rail",
+        0.9,
+        null,
+        "#d0ad55"
+      ]
+    ]
+  }
+}
