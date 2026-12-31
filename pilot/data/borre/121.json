@@ -1,0 +1,76 @@
+{
+  "id": "BORRE-121",
+  "title": "Bolighus",
+  "facts": [
+    "Hvitt hus med grått tak, vindu på loftet under mønet og en lang ark mot nord",
+    "Plass og størrelse er rettet etter dagens kart og flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Widerøes fargebilde nr. 2595 fra 1960",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes fargebilder nr. 2594 og 2595 fra 19. juli 1960",
+    "Dagens bygningsomriss (OpenStreetMap)"
+  ],
+  "missing": [
+    "Hvem som bodde her rundt 1960",
+    "Når huset ble bygd",
+    "Bilder fra bakken",
+    "Sidene mot nord og vest"
+  ],
+  "basis": "photo",
+  "address": "Sandeveien 12",
+  "property": "13/28",
+  "buildings": [
+    {
+      "box": [-286.6, 26.3, -0.1, 9.0, 8.0, 3.9, 7.3],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "grey",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[-0.8, 0.2, "brick"]],
+        "dormers": [
+          {
+            "at": 0,
+            "width": 5.6,
+            "sill": 3.9,
+            "eave": 5.6,
+            "ridge": 6.2,
+            "shape": "lean",
+            "back": true,
+            "features": [
+              ["F", 0.25, 4.3, 1.1, 1],
+              ["F", 0.75, 4.3, 1.1, 1]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "g1": [
+          ["K", 0.55, 5.2, 0.6, 0.7],
+          ["T", 0.3, 3.6],
+          ["T", 0.72, 3.6],
+          ["T", 0.3, 1],
+          ["T", 0.72, 1]
+        ],
+        "l1": [
+          ["T", 0.15, 1],
+          ["T", 0.4, 1],
+          ["D", 0.62, 0.4],
+          ["T", 0.86, 1]
+        ],
+        "l-1": [
+          ["T", 0.15, 1],
+          ["T", 0.5, 1],
+          ["T", 0.85, 1]
+        ],
+        "g-1": [
+          ["T", 0.27, 1, 1, 1.4],
+          ["T", 0.73, 1, 1, 1.4],
+          ["T", 0.5, 3.8, 1, 1.2]
+        ]
+      }
+    }
+  ]
+}
