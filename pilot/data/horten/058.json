@@ -1,31 +1,25 @@
 {
   "id": "HORTEN-058",
-  "title": "Bysten på Torget",
+  "title": "Blomsterkassen ved fontenen",
   "facts": [
-    "I en fargefilm fra 1960-årene ser vi en mørk byste på en steinsokkel, med en lav mur og et bed med røde, hvite og rosa blomster foran",
-    "Plassen på Torget er antatt"
+    "I en fargefilm fra 1960-årene står en stor, lys kasse med røde, hvite og rosa blomster på nordsiden av fontenen på Torget, mens tre gutter fra Sjømilitære korps går forbi",
+    "Tidligere sto det en byste på dette nummeret i modellen. Det var en feil: Den mørke «bysten» i filmen er bjørneungen med ballen på toppen av fontenen (HORTEN-063)"
   ],
   "sources": [
-    "Filmen «Sjømilitære korps» (1960-årene, Forsvarets historiske filmarkiv, YouTube)"
+    "Filmen «Sjømilitære korps», 3:22 (1960-årene, Forsvarets historiske filmarkiv, https://www.youtube.com/watch?v=8KV5_kDEcbM)"
   ],
   "missing": [
-    "Hvem bysten forestiller, og nøyaktig hvor den sto"
+    "Hvilket år filmen er fra, og om kassen sto der i 1964",
+    "Om blomstene var satt ut allerede i midten av mai",
+    "Formen på kassen og den nøyaktige plassen, som er lest av i filmen på et par meter nær"
   ],
   "basis": "assumed",
   "buildings": [
     {
-      "box": [
-        1701.5,
-        3690.5,
-        2.391,
-        3.4,
-        2.4,
-        2.4,
-        2.6
-      ],
+      "box": [1720.4, 3739.5, 2.391, 1.7, 1.7, 0.6, 0.7],
       "shape": "flat",
-      "wall": "#8f8c86",
-      "roof": "#8f8c86",
+      "wall": "#b9b5aa",
+      "roof": "#4d6b35",
       "drawn": "near"
     }
   ]

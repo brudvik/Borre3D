@@ -12,9 +12,10 @@ No picture from the films is in the model or the repository.
   end (HORTEN-041). 8:45: the sign "KONDITORI" over the corner entrance (HORTEN-052). 9:22: Storgata 19 and 21, and
   Nordbergården. 9:29: the crossing by number 17, and a shop sign that may say "J. K. Johansen" (HORTEN-034). The
   signal flags and bunting were for the king, and are left out.
-- "Sjømilitære korps" (1960s, in colour, the same archive, youtube.com/watch?v=8KV5_kDEcbM). 3:22: a dark bust and a
-  bed of flowers on an asphalted Torget (HORTEN-058). 3:27: round pillars and cases with posters, almost certainly the
-  cinema (HORTEN-054).
+- "Sjømilitære korps" (1960s, in colour, the same archive, youtube.com/watch?v=8KV5_kDEcbM). 3:22: the
+  fountain on Torget (HORTEN-063) seen from the north, dark against the sky, with a tub of flowers in front of it
+  (HORTEN-058). The bear on the pillar was taken for a bust before. 3:27: round pillars and cases
+  with posters, almost certainly the cinema (HORTEN-054).
 
 ## The ground, the houses and the trees
 

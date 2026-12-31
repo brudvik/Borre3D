@@ -1,6 +1,6 @@
 /**
- * @file The small things around Torget and in Lystlunden: the kiosk, the bust with its flower bed, and the music
- * pavilion.
+ * @file The small things around Torget and in Lystlunden: the kiosk, the tub of flowers by the fountain and the
+ * music pavilion.
  *
  * The kiosk is from aerial photos of 1964. The place of the pavilion is from the photo of 1954, and what it looked like
  * from a colour photo of 1958.
@@ -10,12 +10,6 @@ import { createRandom } from '../core/random.js';
 import { shopGlass } from '../houses/shop-display.js';
 import { startHouse } from './drawn-house.js';
 import { STONE } from '../shading/masonry.js';
-
-/** Granite. */
-const GRANITE = paint('#8f8c86', { kind: STONE.granite });
-
-/** Bronze that has darkened. */
-const BRONZE = paint('#3f4438', { metalness: 0.45, roughness: 0.55 });
 
 /** The kiosk by Storgata: boards in cream yellow, a flat roof, and one hatch towards the square. */
 function buildSquareKiosk() {
@@ -32,36 +26,36 @@ function buildSquareKiosk() {
   build.obstruct(0, 0, length / 2 + 0.2, width / 2 + 0.2);
 }
 
-/** A dark bust on a plinth, with a low wall and a bed of red, white and pink flowers. */
-function buildBust() {
-  const { build } = startHouse('HORTEN-058');
+/** A tub of pale concrete with red, white and pink flowers. */
+function plantFlowerTub() {
+  const { build, length } = startHouse('HORTEN-058');
   const random = createRandom(58);
-  build.box(5.2, 1.15, 0.35, GRANITE, 0, -0.7, 0.9);
-  build.box(0.8, 1.7, 0.7, GRANITE, 0, -0.1, 0.1);
-  build.box(1, 0.6, 0.9, GRANITE, 0, -0.4, 0.1);
-  build.add(new THREE.SphereGeometry(0.34, 16, 10, 0, 7, 0, 1.6), BRONZE, 0, 1.6, 0.1);
-  build.add(new THREE.CylinderGeometry(0.1, 0.13, 0.2, 10), BRONZE, 0, 1.98, 0.1);
-  build.add(new THREE.SphereGeometry(0.17, 14, 12), BRONZE, 0, 2.2, 0.12);
-  build.box(5, 0.5, 1.5, paint('#4b3a2b'), 0, -0.36, 1.8);
-  const [leaf, ...petals] = ['#4d6b35', '#b3352f', '#efece2', '#d98a9c'].map((colour) => paint(colour));
-  for (let i = 0; i < 150; i++) {
-    const [X, Z] = [(random() - 0.5) * 4.7, 1.8 + (random() - 0.5) * 1.3];
-    const high = 0.12 + random() * 0.14;
-    build.box(0.16, high, 0.16, leaf, X, 0.12, Z, 0, random() * 3, 0);
-    build.box(
-      0.11,
-      0.07,
-      0.11,
-      petals[Math.floor((X + 2.4) * 1.3 + random()) % 3] ?? petals[0],
-      X,
-      0.12 + high,
-      Z,
-      0,
-      random() * 3,
-      0,
-    );
+  const radius = length / 2;
+  const tub = [
+    [radius - 0.2, -0.35],
+    [radius - 0.2, 0],
+    [radius - 0.12, 0.06],
+    [radius, 0.46],
+    [radius - 0.09, 0.46],
+    [radius - 0.12, 0.38],
+    [0, 0.42],
+  ].map(([r, y]) => new THREE.Vector2(r, y));
+  build.add(new THREE.LatheGeometry(tub, 28), paint('#b9b5aa', { roughness: 0.9 }), 0, 0, 0);
+  build.add(new THREE.CircleGeometry(radius - 0.1, 24), paint('#4a3a2c'), 0, 0.43, 0, -Math.PI / 2);
+  const colours = ['#4d6b35', '#5d7c3f', '#b3352f', '#efece2', '#d98a9c'];
+  const [dark, pale, ...petals] = colours.map((colour) => paint(colour, { side: 2 }));
+  for (let i = 0; i < 420; i++) {
+    const [out, turn] = [Math.sqrt(random()) * (radius - 0.06), random() * Math.PI * 2];
+    const [X, Z] = [Math.cos(turn) * out, Math.sin(turn) * out];
+    const top = 0.44 + (1 - (out / radius) ** 2) * 0.26 + random() * 0.08;
+    const isFlower = i % 3 == 0;
+    const shape = isFlower
+      ? new THREE.IcosahedronGeometry(0.035 + random() * 0.02, 0)
+      : new THREE.CircleGeometry(0.075, 5).rotateX(-0.6 - random());
+    const colour = isFlower ? petals[Math.floor(random() * 3)] : i % 2 ? dark : pale;
+    build.add(shape, colour, X, top + (isFlower ? 0.05 : 0), Z, 0, random() * 6);
   }
-  build.obstruct(0, 1.2, 2.7, 1.4);
+  build.obstruct(0, 0, radius, radius);
 }
 
 /** The music pavilion: eight posts on a high floor with a parapet, under a dome of slates. */
@@ -100,6 +94,6 @@ function buildMusicPavilion() {
  */
 export function buildSquareThings() {
   buildSquareKiosk();
-  buildBust();
+  plantFlowerTub();
   buildMusicPavilion();
 }

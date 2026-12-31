@@ -95,7 +95,8 @@ export function buildFountain() {
   const radius = length / 2;
   const ring = (top, bottom, high, Y, sides, mat) =>
     build.add(new THREE.CylinderGeometry(top, bottom, high, sides), mat, 0, Y, 0, 0, Math.PI / 8);
-  // an octagon of slabs with one step
+  // an octagon of slabs with one more step, which shows where Torget is lower
+  ring(radius + 2.42, radius + 2.42, deep, -0.06 - deep / 2, 8, FOUNTAIN_BASIN_STONE);
   ring(radius + 2, radius + 2, deep + 0.12, 0.12 - (deep + 0.12) / 2, 8, FOUNTAIN_BASIN_STONE);
   ring(radius + 0.12, radius + 0.18, 0.2, 0.2, 48, FOUNTAIN_BASIN_STONE);
   const wall = [
