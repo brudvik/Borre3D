@@ -27,6 +27,7 @@ import { buildCoalYard } from './coal-yard.js';
 import { buildFountain } from './fountain.js';
 import { buildGjengangeren } from './gjengangeren.js';
 import { setUpMarket } from './market.js';
+import { buildGrandHorten } from './grand-horten.js';
 import { buildMethodistChurch } from './methodist-church.js';
 import { buildSavingsBank } from './savings-bank.js';
 import { lightGravelPitch } from './pitch-lamps.js';
@@ -117,6 +118,7 @@ const TORGET_CARS = [
 export function buildHortenTown() {
   paveStreets();
   buildStorgataNineteen();
+  buildGrandHorten();
   buildMethodistChurch();
   buildSavingsBank();
   buildCinema();

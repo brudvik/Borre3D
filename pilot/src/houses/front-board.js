@@ -52,7 +52,8 @@ export function drawingBoard(house, key) {
 
 /**
  * A window with its frame. The styles are `plain`, `hood` with a cornice above, `pediment`, `arch`,
- * and `pane`: one large pane in a thin frame, as in the houses of the 1950s.
+ * `pane`: one large pane in a thin frame, as in the houses of the 1950s, and `sliding`: the same with a narrow part to
+ * the right that has a small pane on top.
  *
  * @param {Object} board - from drawingBoard
  * @param {number[]} hole - middle, sill, width and height in metres
@@ -62,10 +63,15 @@ export function drawingBoard(house, key) {
 export function drawTownWindow({ house, box, point }, [at, sill, wide, high], style, frame) {
   const { frameMat, build } = house;
   const [a, b, top] = [at - wide / 2, at + wide / 2, sill + high];
-  if (style == 'pane') {
+  if (style == 'pane' || style == 'sliding') {
     box(a - 0.05, b + 0.05, sill - 0.05, top + 0.05, 0.05, frame, 0.01);
     box(a - 0.08, b + 0.08, sill - 0.1, sill - 0.05, 0.12, frame, 0.05);
     box(a + 0.03, b - 0.03, sill + 0.03, top - 0.03, 0.05, windowMaterial(), 0.02);
+    if (style == 'sliding') {
+      const bar = a + wide * 0.7;
+      box(bar - 0.04, bar + 0.04, sill, top, 0.04, frame, 0.05);
+      box(bar, b, top - high * 0.3, top - high * 0.3 + 0.06, 0.04, frame, 0.05);
+    }
     return;
   }
   const edge = style == 'plain' ? 0.1 : 0.17;
