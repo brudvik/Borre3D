@@ -12,6 +12,7 @@ import { standCars } from '../outdoors/cars.js';
 import { buildApenesStation } from './apenes-station.js';
 import { buildBilhuset } from './bilhuset.js';
 import { fillFactoryYard } from './cable-drums.js';
+import { buildBankAtTheSquare } from './bank-at-the-square.js';
 import { buildBorreSavingsBank } from './borre-savings-bank.js';
 import { buildBpStations } from './bp-petrol.js';
 import { layCanalBanks } from './canal-banks.js';
@@ -128,6 +129,7 @@ export function buildHortenTown() {
   buildMethodistChurch();
   buildSavingsBank();
   buildBorreSavingsBank();
+  buildBankAtTheSquare();
   buildCinema();
   buildSquareThings();
   buildFountain();
