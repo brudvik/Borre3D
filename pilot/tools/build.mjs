@@ -12,130 +12,21 @@ import { copyFileSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSy
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { bundle } from './bundle.mjs';
+import {
+  CHURCH_PICTURES,
+  DATA_FILES,
+  GROUND,
+  HOUSE_FOLDERS,
+  IMAGES,
+  ROAD_MASKS,
+  SOUNDS,
+  STYLES,
+  SURFACES,
+} from './contents.mjs';
 import { readFigures } from './figures.mjs';
 
 /** The pilot folder. */
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-
-/** Style sheets in the order they are applied. */
-const STYLES = [
-  'base',
-  'hud',
-  'controls',
-  'panels',
-  'contribute',
-  'search',
-  'map',
-  'touch',
-  'responsive',
-  'phone',
-];
-
-/** Data files, by the name they have in the `DATA` object. */
-const DATA_FILES = [
-  'period',
-  'buildings',
-  'register',
-  'facades',
-  'house-parts',
-  'places',
-  'roads',
-  'scrub',
-  'town-hall',
-  'east',
-  'verges',
-  'plots',
-  'churchyard',
-  ...['skoppum-land', 'bastoy-land', 'lystlunden-land', 'hospital-land'],
-  ...['semb-land', 'glenne-land', 'solhoiden-land', 'apenes-land', 'langgrunn-land'],
-  'old-oaks',
-];
-
-/** Houses with one file for each, so that people who work on different houses never collide. */
-const HOUSE_FOLDERS = [
-  ...['aasgaardstrand', 'bastoy', 'borre', 'horten', 'langgrunn', 'moss'],
-  ...['nykirke', 'semb', 'skoppum'],
-].map((area) => `data/${area}`);
-
-/** Pictures, by the name they have in `DATA.images`. */
-const IMAGES = {
-  churchGlass: 'church-glass.jpg',
-  startMemorial: 'start-memorial.jpg',
-  photo1960: 'photo-1960.jpg',
-};
-
-/** Pictures cut from photographs of the church inside, named `church-altarpiece` and so on. */
-const CHURCH_PICTURES = [
-  'altarpiece',
-  'pulpit-left',
-  'pulpit-right',
-  'pulpit-canopy',
-  'pulpit-back',
-  'pulpit-stairs',
-  'ceiling',
-  'moses',
-  'peter',
-  'organ-niche',
-  'vault',
-  'painting',
-  'altar-lace',
-];
-
-/** Areas with a picture of the ground, named `ground-near` and so on in `DATA.images`. */
-const GROUND = [
-  ...['crossing', 'near', 'far', 'park', 'wide', 'moss', 'moss-town', 'east'],
-  ...['north1', 'north2', 'north3', 'north4', 'north5', 'north6', 'north7', 'north8'],
-  ...['north9', 'north10', 'north11', 'horten1', 'west1', 'west2', 'west3', 'west6'],
-  ...['skoppum1', 'skoppum2', 'skoppum3', 'skoppum4', 'skoppum5', 'skoppum6'],
-  ...['bastoy1', 'bastoy2', 'bastoy3', 'bastoy4', 'bastoy5', 'bastoy6', 'bastoy7', 'bastoy8'],
-  ...['bastoy9', 'bastoy10', 'bastoy11', 'bastoy12'],
-  ...['lystlunden1', 'lystlunden2', 'lystlunden3', 'kanalen1', 'kanalen2', 'kanalen3'],
-  ...['semb1', 'semb2', 'semb3', 'semb4', 'semb5', 'glenne1', 'glenne2', 'glenne3'],
-  ...['solhoiden1', 'solhoiden-wide', 'sykehuset1', 'apenes1', 'langgrunn1', 'langgrunn2'],
-  ...['south1', 'south2', 'south3', 'south4', 'south5', 'south6', 'shore1', 'aasgaardstrand-wide'],
-  ...['aasgaardstrand1', 'aasgaardstrand2', 'aasgaardstrand3', 'aasgaardstrand4'],
-  ...['aasgaardstrand5', 'aasgaardstrand6', 'aasgaardstrand7', 'aasgaardstrand8'],
-];
-
-/** Areas with a road mask, named `road-mask-near` and so on. */
-const ROAD_MASKS = GROUND.filter(
-  (name) => !['far', 'wide', 'aasgaardstrand-wide', 'moss-town', 'east', 'solhoiden-wide'].includes(name),
-);
-
-/** Photographed surfaces, in the order of the layers in `shading/photo-surface.js`. */
-const SURFACES = [
-  'grain',
-  'flakes',
-  'tiles',
-  'brick',
-  'concrete',
-  'plaster',
-  'asphalt',
-  'gravel',
-  'bark',
-  'pine',
-  'turf',
-];
-
-/** Recordings, named as in `sound/`. */
-const SOUNDS = [
-  'whistle-long.wav',
-  'train-rolling.wav',
-  'bell.mp3',
-  'wind.mp3',
-  'birds.mp3',
-  'waves.mp3',
-  'lapping.mp3',
-  'gulls.mp3',
-  'ropes-boat.mp3',
-  'ropes-ship.mp3',
-  ...['asphalt', 'stone', 'gravel', 'grass'].map((ground) => `steps-${ground}.mp3`),
-  'bus-idle.mp3',
-  'bus-drive.mp3',
-  'bus-start.mp3',
-  'bus-door-yle.mp3',
-  'bus-horn.mp3',
-];
 
 /** The model in one file. The small page sends people here when it is opened without a server. */
 const STANDALONE = 'borre-1960.html';

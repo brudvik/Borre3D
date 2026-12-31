@@ -14,7 +14,7 @@ from .files import pack_heights, read_config, read_json, unpack_heights, write_j
 from .land_photo import find_woods, hidden_by_houses, read_photo, tree_places, write_tile
 from .landscape_colour import paint_open_land
 from .paths import DATA, TERRAIN_MODELS
-from .raster import Canvas
+from .raster import Canvas, blur
 from .roads import ASPHALT, GRAVEL, Road
 from .terrain_lattice import Lattice, even_out
 from .terrain_seams import join_seams
@@ -29,6 +29,7 @@ SPACING = 2
 MAX_TREES = 1500
 SPRUCE_TONE = 74
 OPEN_LAND = -170, 4780, 385, 5125  # west, south, east and north of the open land in the coarse terrain
+TRODDEN = np.array([112, 133, 147], "f4")  # Lab: earth under the old trees, where people walk
 BELOW = 1.5  # metres from the ground of the tile down to the coarse terrain under it
 
 
@@ -103,6 +104,9 @@ def run():
     woods = find_woods(image, config, closed, AREA)
     colours = paint_open_land(image, woods, closed, rng)
     colours = cv2.resize(colours.astype("f4"), FINE.shape[::-1], interpolation=cv2.INTER_LINEAR)
+    share = blur(FINE.draw_polygons(config["trodden"]) / 255., 2.5)
+    share *= np.clip(.62 + blur(rng.normal(size=share.shape).astype("f4"), 5) * 3.5, .2, .95)
+    colours = colours * (1 - share[..., None]) + TRODDEN * share[..., None]
     main = config["mainRoad"]
     roads = [Road("hovedveien", main["line"], main["width"], ASPHALT)]
     roads += [Road(name, line, width, GRAVEL) for name, line, width in config["roads"]]

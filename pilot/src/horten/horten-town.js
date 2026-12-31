@@ -10,6 +10,7 @@ import { buildNursesHome } from '../hospital/nurses-home.js';
 import { sharedTile } from '../houses/house-types.js';
 import { standCars } from '../outdoors/cars.js';
 import { raiseAppell } from '../monuments/appell.js';
+import { raiseApenesStone } from '../monuments/apenes-stone.js';
 import { raiseParkFigures } from '../monuments/park-figures.js';
 import { raisePaulsenStatues } from '../monuments/paulsen-statues.js';
 import { buildApenesStation } from './apenes-station.js';
@@ -145,6 +146,7 @@ export function buildHortenTown() {
   raisePaulsenStatues();
   raiseAppell();
   raiseParkFigures();
+  raiseApenesStone();
   buildSmallestStreets();
   buildCinema();
   buildSquareThings();

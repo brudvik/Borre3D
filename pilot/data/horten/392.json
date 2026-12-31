@@ -1,0 +1,40 @@
+{
+  "id": "HORTEN-392",
+  "title": "Apenesbautaen",
+  "facts": [
+    "På steinen: «EIDSVOLDSMANNEN / OLE RASMUSSEN APENESS / 1765 – 1859», med et portrett i bronse mellom linjene",
+    "Ole Rasmussen Apeness var bonde og lensmann. I 1814 møtte han på Eidsvoll for Jarlsberg grevskap, sammen med grev Herman Wedel Jarlsberg og sorenskriver Blom",
+    "Han drev gården Apenes fra 1794, og flyttet til Gulli i Sem i 1822",
+    "Billedhugger: Sigurd Nome. Bautaen er av grovhugd granitt, og bronserelieffet er felt inn i steinen",
+    "Den var en gave fra Hortens Sparebank til byens hundreårsjubileum, og ble avduket 17. mai 1958 med musikkorps til stede",
+    "Våren 1958 løftet en kranbil fra Wexahl steinen på plass. Fotografen Torolf Hoff tok bilder av arbeidet",
+    "Den sto under store, gamle trær i trekanten der Skoppumveien tar av fra veien til Falkensten. Bussene snudde her, og i 1959 skrev Gjengangeren at gresset i anlegget var tråkket bort",
+    "17. mai ble det lagt krans her. I 1962 skjedde det klokka 8.35",
+    "Tegnet etter Hoffs bilder. Relieffet er formet i Blender. Plassen er regnet ut fra husene bak steinen på ett av bildene, og fra trærne på flyfotoet fra 18. mai 1964"
+  ],
+  "sources": [
+    "Hortenleksikon: fem bilder fra våren 1958 av Torolf Hoff (falt i det fri, https://hortenleksikon.min-sky.org/bilde/f7637d83-9df0-4332-85e1-004f9706e27b) og «Apenes bautaen» (Jan Ingar Hansen, CC BY-SA 4.0, https://hortenleksikon.min-sky.org/artikkel/apenes-bautaen)",
+    "Gjengangeren 16. mai 1958, s. 8, 24. april 1959, s. 3, og 15. mai 1962, s. 6 (nb.no)",
+    "Borreminne 2014, «Ole Rasmussen Apeness – Eidsvollsmannen fra Apenes» av Brit Connie Stuksrud, s. 24–30 (https://www.borreminne.com/article/375-ole-rasmussen-apeness-eidsvollsmannen-fra-apenes)",
+    "Lokalhistoriewiki (https://lokalhistoriewiki.no/wiki/Ole_Rasmussen_Apenes)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Plassen kan bomme med et par meter, og målene er regnet ut fra folkene på bildene",
+    "Bedet er tegnet slik det var på avdukingsdagen i 1958. Hva som vokste der i 1964, er ikke funnet",
+    "Fargene er antatt etter et nyere fargebilde, og baksiden er ikke vist på noe bilde",
+    "Kransen er antatt: programmet for 17. mai 1964 er ikke funnet",
+    "Hvilke slag de store trærne var. De er plassert etter skyggene på flyfotoet"
+  ],
+  "basis": "drawn",
+  "from": "1958-05-17",
+  "buildings": [
+    {
+      "box": [249, 4864, 3.3, 1.02, 1.02, 3.85, 3.9],
+      "shape": "flat",
+      "wall": "#a59c93",
+      "roof": "#a59c93",
+      "drawn": "near"
+    }
+  ]
+}

@@ -103,7 +103,7 @@ A building with the shape `flat` has a real flat roof with `parts.flat` (`src/ho
 
 Photographed surfaces from Poly Haven, packed by `python -m pipeline surfaces`. Red is the brightness (0.5 is the mean;
 in `flakes.jpg` it is where the paint has come off), and green and blue are the slope to the right and upwards. The order
-of the layers is given in `tools/build.mjs`, and used in `shading/photo-surface.js`.
+of the layers is given in `tools/contents.mjs`, and used in `shading/photo-surface.js`.
 
 ## sounds/
 
@@ -226,7 +226,7 @@ change in `data/nykirke` that adds, moves or removes a building.
 
 The land around the petrol station at Apenes, made by the step `apenes` from the aerial photo of 1964, the laser heights
 of today and `pipeline/config/apenes.json`. `houses` are simple houses, as `farHouses` in `scene.json`, and the rest is as
-in `glenne-land.json`. The step also changes `wideTerrain` in `scene.json`: it takes away the wood that lay as higher
+in `glenne-land.json`. `trodden` in the config is where people have worn the grass away. The step also changes `wideTerrain` in `scene.json`: it takes away the wood that lay as higher
 ground over the gardens. Run it again after the step `landscape`.
 
 ## langgrunn-land.json
