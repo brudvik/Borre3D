@@ -1,0 +1,64 @@
+{
+  "id": "HORTEN-438",
+  "title": "Eikveien 24, nytt hus på løvetannenga",
+  "facts": [
+    "Tomta var bare eng og løvetann i juli 1960, og huset står på flyfotoet fra mai 1964. Det er altså bygd i mellomtiden",
+    "Rundt huset lå det fremdeles bar grus og jord i 1964"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002509",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Akkurat når huset ble bygd",
+    "Vegger, vinduer og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Eikveien 24",
+  "property": "20/206",
+  "buildings": [
+    {
+      "box": [854.5, 1944.8, 1.1, 12, 9, 3.6, 6.4],
+      "shape": "gable",
+      "wall": "#d9c9a0",
+      "roof": "#98958e",
+      "from": "1964-05-18",
+      "parts": {
+        "chimneys": [[0.8, -0.2, "brick"]],
+        "boarded": true,
+        "plinth": 0.6,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.2, 1.2, 1.8, 1.35],
+          ["G", 0.45, 1.2, 1.8, 1.35],
+          ["F", 0.75, 1.35, 1.15, 1.25],
+          ["F", 0.92, 1.35, 1.15, 1.25],
+          ["K", 0.3, -0.1, 0.7, 0.35],
+          ["K", 0.7, -0.1, 0.7, 0.35]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["D", 0.5, 0.6, 0.95, 2.05, "#7a4a2a"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "isNew": true
+  },
+  "replaces": [[859.7, 1943.5]]
+}
