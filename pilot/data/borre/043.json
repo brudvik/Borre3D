@@ -1,0 +1,31 @@
+{
+  "id": "BORRE-043",
+  "title": "Uthus",
+  "facts": ["Lite uthus i samme farger som huset, med mørkebrune hjørnebord"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes fargebilder nr. 2594 og 2595 fra 19. juli 1960",
+    "Dagens bygningsomriss (OpenStreetMap)"
+  ],
+  "missing": ["Hva bygningen ble brukt til", "Når den ble bygd"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [20.9, -195.2, -0.38, 5.0, 2.9, 2.58, 3.53],
+      "shape": "gable",
+      "wall": "yellow",
+      "roof": "grey",
+      "isOutbuilding": true,
+      "parts": {
+        "wallColour": "#dfd3ae"
+      },
+      "walls": {
+        "l1": [["O", 0.78, 0.1, 0.8, 1.9]],
+        "g1": [["k", 0.5, 1.4]],
+        "g-1": [],
+        "l-1": [["k", 0.5, 1.4]],
+        "boards": "#4b302c"
+      }
+    }
+  ]
+}
