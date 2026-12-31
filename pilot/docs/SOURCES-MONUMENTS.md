@@ -13,7 +13,8 @@ Hansen. The figures are shaped in Blender after the photographs, as told in [DAT
 | HORTEN-388 | Oscar Wisting with his dog, Paulsen       | Two postcards           | His shadow in the same photo         | The back, the size, the wreath         |
 | HORTEN-389 | «Knelende hjort», Ørnulf Bast             | A negative by Mittet    | The trees, a gate and the aerial     | The colours                            |
 | HORTEN-390 | «Fole», Arne Durban                       | The model, GJ 1959      | The aerial, but not which spot on it | The plinth, the signs, the playthings  |
-| HORTEN-391 | «Piken med fisken», Arne Durban            | None                    | A pale spot in the aerial            | The whole figure and its stone         |
+| HORTEN-391 | «Piken med fisken», Arne Durban           | None                    | A pale spot in the aerial            | The whole figure and its stone         |
+| HORTEN-392 | Apenesbautaen, Sigurd Nome                | Five photos, T. Hoff    | The houses behind it, and the aerial | The back, the bed in 1964, the wreath  |
 
 ## The wreaths
 
@@ -107,3 +108,25 @@ fallen of the town at 10.15. The programme of 1964 has not been found, so the wr
 - **The place** is a pale spot of less than a metre in the water at the northern end, in the aerial photo of 18 May 1964.
 - **Assumed:** no picture was found, so the figure is a plain one, a small child in a frock with a fish in the arms, and
   the stone under it, too. No water runs from it, for it was often dry.
+
+## HORTEN-392, the stone for Ole Rasmussen Apeness
+
+- **The looks and the words** are from five photographs by Torolf Hoff in HL, in the public domain:
+  [on the ground](https://hortenleksikon.min-sky.org/bilde/f7637d83-9df0-4332-85e1-004f9706e27b),
+  [half-way up](https://hortenleksikon.min-sky.org/bilde/cbf3d15c-0326-43ac-9083-7dd9613ce2bc),
+  [standing](https://hortenleksikon.min-sky.org/bilde/f47fa8e4-4175-47b7-8745-fd5da1750c56),
+  [in the crane](https://hortenleksikon.min-sky.org/bilde/92c4b430-ab1c-4c23-9d38-e8e839cbdd80) and
+  [on the day it was unveiled](https://hortenleksikon.min-sky.org/bilde/7a895e41-9f1e-41a6-a0a9-d9ffaa61a57f). The words
+  are easier to read in a [newer one](https://hortenleksikon.min-sky.org/bilde/41fa3055-e106-4bec-921e-403a89249f40) in
+  colour by Jan Ingar Hansen, which was only used for comparing.
+- **The measures** are worked out from the people beside it: 3.85 metres high, and 72 centimetres wide at the ground.
+- **The place** is worked out from the third photo, where the corners of two houses south of it can be seen behind the
+  stone. That gives a spot in the clearing between the trees in the aerial photo of 18 May 1964, right to a metre or two.
+- **The trees** stand where their shadows begin in the same photo. The one beside the stone, and the row behind the fence,
+  are in Hoff's photos as well. What kinds they were is assumed.
+- **The ground:** Hoff's photos show bare earth and thin grass. In 1959 people complained that the grass was trodden away
+  by those who waited for the bus (GJ 24 April 1959, p. 3). The gravel around it is from the aerial photo.
+- **The kiosk** south-east of it is a pale one with a low roof in the fourth photo.
+- **The history** is from HL, «[Apenes bautaen](https://hortenleksikon.min-sky.org/artikkel/apenes-bautaen)», GJ 16 May
+  1958, p. 8, Borreminne 2014, pp. 24–30, and [Lokalhistoriewiki](https://lokalhistoriewiki.no/wiki/Ole_Rasmussen_Apenes).
+- **Assumed:** that the bed was still as in 1958, the colours, the back, and the wreath.
