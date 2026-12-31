@@ -1,0 +1,122 @@
+{
+  "id": "HORTEN-445",
+  "title": "Rørestrandsveien 5, sveitservilla med balkong",
+  "facts": [
+    "Hvit villa i sveitserstil med utskåret pynt i gavlen. Et karnapp bærer balkongen, og store trær sto tett rundt i 1956",
+    "Hagen er stor, med hvitt stakittgjerde rundt. På flyfotoet fra 1964 ligger det en rund gangvei rundt et bed midt i plenen",
+    "Bare den ene gavlen synes på bildet fra 1956, i kanten av bildet"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto fra Widerøe, 17. september 1956 (Nasjonalbiblioteket, falt i det fri), nr. 104629",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Fargene, og veggene mot nord og vest, som ikke sees på bildet"
+  ],
+  "basis": "photo",
+  "colours": "Bildet fra 1956 og flyfotoet fra 1964 er i svart-hvitt. Fargene er antatt",
+  "address": "Rørestrandsveien 5",
+  "property": "21/16",
+  "buildings": [
+    {
+      "box": [588.6, 1960.6, 1.03, 9.8, 8.8, 5.6, 9],
+      "shape": "gable",
+      "wall": "#e9e8df",
+      "roof": "#77675f",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.9,
+        "chimneys": [[0, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -3.2,
+            "to": 1,
+            "out": 1.5,
+            "high": 3.4,
+            "low": 3.3,
+            "roof": "flat",
+            "back": true,
+            "parapet": "#e9e8df",
+            "features": [
+              ["F", 0.25, 1.5, 0.9, 1.5],
+              ["F", 0.75, 1.5, 0.9, 1.5]
+            ]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.2, 1.5, 1.1, 1.6],
+          ["F", 0.5, 1.5, 1.1, 1.6],
+          ["F", 0.8, 1.5, 1.1, 1.6],
+          ["F", 0.2, 4.2, 1.1, 1.4],
+          ["F", 0.5, 4.2, 1.1, 1.4],
+          ["F", 0.8, 4.2, 1.1, 1.4]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.5, 1.1, 1.6],
+          ["F", 0.8, 1.5, 1.1, 1.6],
+          ["F", 0.2, 4.2, 1.1, 1.4],
+          ["F", 0.5, 4.2, 1.1, 1.4],
+          ["F", 0.8, 4.2, 1.1, 1.4],
+          ["D", 0.5, 0.8, 1, 2.2, "#6b4a38"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.5, 1.1, 1.6],
+          ["F", 0.7, 1.5, 1.1, 1.6],
+          ["F", 0.3, 4.2, 1.1, 1.4],
+          ["F", 0.7, 4.2, 1.1, 1.4]
+        ],
+        "g-1": [
+          ["F", 0.2, 4.1, 0.9, 1.5],
+          ["G", 0.52, 4.1, 2.4, 1.5],
+          ["F", 0.8, 1.5, 1.1, 1.6]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [560.8, 1951],
+          [565.2, 1961],
+          [570.4, 1967.6],
+          [586, 1978],
+          [606.6, 1992.6]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [560.8, 1951],
+          [572.4, 1944.4]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["broadleaf", 592.6, 1973.4, 10],
+      ["broadleaf", 586, 1970.6, 9],
+      ["broadleaf", 562.6, 1957.4, 8]
+    ],
+    "bushes": [
+      ["whiteBush", 575, 1959.6, 1.4],
+      ["bush", 573, 1958.4, 1.1],
+      ["bush", 574, 1961.6, 1.1]
+    ],
+    "gone": [
+      [572.5, 1952.5],
+      [590.5, 1947.5]
+    ]
+  },
+  "replaces": [[604.7, 1956.1]]
+}
