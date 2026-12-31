@@ -21,14 +21,15 @@ from .terrain_seams import join_seams
 from .west_terrain import grade_side_roads, level_yard, sample_raster
 
 FOLDER = "1964_apenes"
-LASER_FILE = "dtm1_utm33_241900_6596180_600x400.tif"
-AREA = Canvas(west=-80, north=5110, scale=1, width=460, height=310)
+LASER_FILE = "dtm1_utm33_241900_6596180_660x400.tif"
+AREA = Canvas(west=-80, north=5110, scale=1, width=540, height=310)
 FINE = Canvas(AREA.west, AREA.north, 2, AREA.width * 2, AREA.height * 2)
-LASER = Canvas(west=-199.5, north=5149.5, scale=1, width=600, height=400)  # the points are in the middle of their cells
+LASER = Canvas(west=-199.5, north=5149.5, scale=1, width=660, height=400)  # the points are in the middle of their cells
 SPACING = 2
 MAX_TREES = 1500
+ORCHARD_SHARE = .3  # of the gardens: the darkest part, where a tree may stand
 SPRUCE_TONE = 74
-OPEN_LAND = -170, 4780, 385, 5125  # west, south, east and north of the open land in the coarse terrain
+OPEN_LAND = -170, 4780, 459, 5125  # west, south, east and north of the open land in the coarse terrain
 TRODDEN = np.array([112, 133, 147], "f4")  # Lab: earth under the old trees, where people walk
 BELOW = 1.5  # metres from the ground of the tile down to the coarse terrain under it
 
@@ -41,13 +42,13 @@ def _ground(config):
     for place in config["levelled"]:
         level_yard(heights, place, AREA)
     main = config["mainRoad"]
-    roads = grade_side_roads(heights, [(main["line"], main["width"]), *(road[1:] for road in config["roads"])], AREA)
+    roads = grade_side_roads(heights, [(main["line"], main["width"]), *(road[1:3] for road in config["roads"])], AREA)
     for place in config["levelled"][1:]:  # the upper yard, and the floor of the station, which is dug into the slope
         level_yard(heights, place, AREA)
     return heights, roads
 
 
-def _open_coarse_ground(scene, heights, tile):
+def _open_coarse_ground(scene, heights, tiles):
     """Take away the wood that the coarse terrain shows as higher ground. In 1964, there were gardens and meadows."""
     grid = scene["wideTerrain"]
     laser = np.array(Image.open(TERRAIN_MODELS / LASER_FILE)).astype("f4")
@@ -55,10 +56,31 @@ def _open_coarse_ground(scene, heights, tile):
     inside = lambda west, south, east, north: (x > west) & (x < east) & (y > south) & (y < north)
     bare = np.where(inside(AREA.west, AREA.north - AREA.height, AREA.west + AREA.width, AREA.north),
                     sample_raster(heights, x, y, AREA), sample_raster(laser, x, y, LASER))
-    bare -= inside(*tile["area"]) * BELOW
+    for tile in tiles:
+        bare -= inside(*tile["area"]) * BELOW
     before = unpack_heights(grid) / 100.
     grid["h"] = pack_heights(np.where(inside(*OPEN_LAND) & (before > .5), bare, before))
     write_json(DATA / "scene.json", scene)
+
+
+def _orchards(config, image, closed, lines, rng):
+    """More fruit trees and berry bushes, in the darkest spots of the gardens that the colour photo of 1960 shows."""
+    ground = AREA.draw_polygons(config["orchards"]) > 127
+    ground &= ~closed & (AREA.draw_polygons([yard[0] for yard in config["yards"]] + config["treeless"]) < 127)
+    contrast = blur(image, 1.2) - blur(image, 12) + rng.normal(size=image.shape) * 1.5
+    trees, places = [], np.empty((0, 2))
+    for cell in np.argsort(np.where(ground, contrast, 1e3), axis=None)[:int(ground.sum() * ORCHARD_SHARE)]:
+        row, column = divmod(int(cell), image.shape[1])
+        place = np.array([AREA.west + column + .5, AREA.north - row - .5])
+        if len(places) and np.hypot(*(places - place).T).min() < rng.uniform(3.6, 6.5):
+            continue
+        if min(cKDTree(points).query(place)[0] - half for points, half in lines) < 1.8:
+            continue
+        places = np.vstack([places, place])
+        draw = rng.random()
+        kind = "appleInBloom" if draw < .42 else "fruit" if draw < .8 else "broadleaf"
+        trees.append([kind, *np.round(place, 1).tolist(), round(float(rng.uniform(2.6, 5.2)), 1)])
+    return trees
 
 
 def _plant(config, image, woods, closed, roads, rng):
@@ -79,6 +101,7 @@ def _plant(config, image, woods, closed, roads, rng):
         else:
             kind, height = "birch" if draw < .7 else "broadleaf", rng.uniform(3, 7)
         trees.append([kind, round(float(x[i]), 1), round(float(y[i]), 1), round(float(height), 1)])
+    trees += _orchards(config, image, closed, lines, rng)
     placed = config["planted"]
     keep = cKDTree([tree[1:3] for tree in placed])
     trees = [tree for tree in trees if keep.query(tree[1:3])[0] > 2]
@@ -109,10 +132,11 @@ def run():
     colours = colours * (1 - share[..., None]) + TRODDEN * share[..., None]
     main = config["mainRoad"]
     roads = [Road("hovedveien", main["line"], main["width"], ASPHALT)]
-    roads += [Road(name, line, width, GRAVEL) for name, line, width in config["roads"]]
-    lattice = Lattice([-68, 4800, 376, 5108], SPACING, lambda x, y: sample_raster(heights, x, y, AREA))
+    roads += [Road(name, line, width, ASPHALT if surface else GRAVEL)
+              for name, line, width, *surface in config["roads"]]
+    lattice = Lattice([-68, 4800, 460, 5108], SPACING, lambda x, y: sample_raster(heights, x, y, AREA))
     lattice.even_roads(graded)
-    _open_coarse_ground(scene, heights, config["tiles"][0])
+    _open_coarse_ground(scene, heights, config["tiles"])
     tiles = []
     for tile in config["tiles"]:
         write_tile(config, roads, tile, colours, FINE, 88)

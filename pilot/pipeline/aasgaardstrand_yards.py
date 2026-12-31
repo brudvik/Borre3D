@@ -19,6 +19,7 @@ from .road_mask import edge_distance, tile_road_channels
 from .roads import GRAVEL, Road
 
 SCALE, FINER = 2, 3  # pixels for each metre in the mask, and how much finer the yards are drawn
+PLAIN = .3  # in the blue channel, where there are no wheel tracks
 MOWN = .2  # in the blue channel, where the page draws short grass
 GREY = np.array([138, 127, 120], "f4")  # Lab. The page paints gravel grey where the ground is bluer than it is red
 HEATH = np.array([-17, 6, 0], "f4")  # Lab: darker, redder and less yellow than the grass around
@@ -37,11 +38,15 @@ def add_yards(channels, config, area):
     channels[on_drive, 0] = drawn[on_drive, 0]
     canvas = Canvas(west, north, SCALE * FINER, (east - west) * SCALE * FINER, (north - south) * SCALE * FINER)
     size = (east - west) * SCALE, (north - south) * SCALE
+    smooth = config.get("smoothYards")  # with no trace in the yards of the roads that lead to them
     for channel, is_paved in ((2, False), (1, True)):
         yards = canvas.draw_polygons([outline for outline, surface, _ in config["yards"]
-                                      if (surface == "asphalt") == is_paved]) / 255.
+                                      if (surface == "asphalt") == is_paved or smooth and not is_paved]) / 255.
         edge = cv2.resize(edge_distance(yards, canvas.scale).astype("f4"), size, interpolation=cv2.INTER_AREA)
         channels[..., channel] = np.maximum(channels[..., channel], edge)
+        if smooth:  # the wheel tracks of the roads end where the yard begins
+            share = np.clip((edge - .5) * 4, 0, 1)
+            channels[..., 0] = channels[..., 0] * (1 - share) + PLAIN * share
     mown = canvas.draw_polygons([outline for outline, _ in config["lawns"] + config.get("mown", [])])
     mown = cv2.resize(mown, size, interpolation=cv2.INTER_AREA) > 127
     channels[mown & (channels[..., 1:].max(-1) < .3), 0] = MOWN

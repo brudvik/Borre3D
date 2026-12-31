@@ -224,10 +224,12 @@ change in `data/nykirke` that adds, moves or removes a building.
 
 ## apenes-land.json
 
-The land around the petrol station at Apenes, made by the step `apenes` from the aerial photo of 1964, the laser heights
-of today and `pipeline/config/apenes.json`. `houses` are simple houses, as `farHouses` in `scene.json`, and the rest is as
-in `glenne-land.json`. `trodden` in the config is where people have worn the grass away. The step also changes `wideTerrain` in `scene.json`: it takes away the wood that lay as higher
-ground over the gardens. Run it again after the step `landscape`.
+The land around the petrol station and Lykkebrønnen at Apenes, made by the step `apenes` from the aerial photo of 1964,
+the laser heights of today and `pipeline/config/apenes.json`. `houses` are simple houses, as `farHouses` in `scene.json`,
+and the rest is as in `glenne-land.json`. In the config, `trodden` is where people have worn the grass away, `orchards`
+where fruit trees are put in the dark spots of the photo, and `smoothYards` hides the ends of the roads in the yards. The
+step also changes `wideTerrain` in `scene.json`: it takes away the wood that lay as higher ground over the gardens. Run it
+again after the step `landscape`.
 
 ## langgrunn-land.json
 
