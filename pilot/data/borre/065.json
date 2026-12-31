@@ -1,0 +1,41 @@
+{
+  "id": "BORRE-065",
+  "title": "Garasje bak Kronstad",
+  "facts": [
+    "Langt garasjebygg bak Kronstad, med rødbrunt tegltak. I 1960 var veggene av umalte planker, i 1964 er de malt lyse, med rød dør på gavlen",
+    "Plass og størrelse er rettet etter dagens kart og flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes flyfoto nr. 141623 fra 27. august 1963 (Nasjonalbiblioteket)",
+    "Widerøes fargebilder nr. 2594 og 2595 fra 19. juli 1960",
+    "Widerøes fargefoto nr. 136524 fra 14. juli 1964 (Nasjonalbiblioteket)",
+    "Dagens bygningsomriss (OpenStreetMap)"
+  ],
+  "missing": ["Hva bygningen ble brukt til", "Når den ble bygd"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-56.1, -161.9, 1.05, 10.0, 4.3, 2.7, 4.4],
+      "shape": "gable",
+      "wall": "ochre",
+      "roof": "redBrown",
+      "isOutbuilding": true,
+      "parts": {
+        "wallColour": "#d6ccb2"
+      },
+      "walls": {
+        "g-1": [
+          ["F", 0.4, 1.1, 1, 0.9],
+          ["D", 0.74, 0.05]
+        ],
+        "l1": [],
+        "g1": [["L", 0.5, 0.05, 2.6, 2.1]],
+        "l-1": [
+          ["L", 0.3, 0.05, 2.3, 2],
+          ["L", 0.7, 0.05, 2.3, 2]
+        ]
+      }
+    }
+  ]
+}
