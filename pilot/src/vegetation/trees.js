@@ -70,8 +70,8 @@ export function plantMeasuredTrees(treeModels) {
       if (!l.length) continue;
       const a = new THREE.InstancedMesh(sg, barrierMat, l.length),
         b = new THREE.InstancedMesh(lg, lm, l.length);
-      l.forEach(([, x, y, h], i) => {
-        const w = 1 + ((x * 13 + y * 7) % 10) / 45;
+      l.forEach(([, x, y, h, crown], i) => {
+        const w = crown ? crown / (h * T.crownWidth) : 1 + ((x * 13 + y * 7) % 10) / 45;
         sharedDummy.position.set(x, groundHeight(x, y) - 0.12, -y);
         sharedDummy.rotation.set(0, (x * 7 + y * 3) % TAU, 0);
         sharedDummy.scale.set(h * w, h, h * w);

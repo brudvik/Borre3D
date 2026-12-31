@@ -39,6 +39,54 @@ What the model shows of the church, outside and inside, where it is from, and wh
 - Looked for without luck: the year, the architect, and older photos from the ground, in the newspapers of the National
   Library, Borreminne, Hortenleksikon and the National Museum.
 
+## The wall around the churchyard
+
+- Gjengangeren, 21 April 1961, p. 1: a new wall of natural stone from Ramsli is being built around the churchyard.
+- Widerøe 128832 (24 June 1959) shows the old wall just east of the mausoleum. In 115415 (20 July 1963) it is gone, and
+  a new wall goes on to the east and turns north. The aerial photo of 18 May 1964 shows all of it: a corner at (220, -60), one at
+  (200, 84), and back to the old wall behind the chapel. No graves are seen in the new part, only grass.
+- That the wall has an opening west of the chapel, where the way in from Kirkebakken ends, is read from the old wall, which
+  stops there in the aerial photo. How wide it was, and whether it had a gate, is not known. The height, 0.86 m, is
+  estimated from 128832, and is the same for the new wall.
+
+## The graves and the paths
+
+- The step `churchyard` finds the graves in the aerial photo of 18 May 1964: 457 dark spots, which are stones with their
+  shadows, and 129 light patches, which are plots. Some may be something else, and none are found under the trees.
+- The rows run from north to south, and the stones stand at the west end of the graves and face east. That, and how many
+  there were of each kind, is seen in 128832 (24 June 1959). The red flowers are in 115415 (20 July 1963).
+- There are no graves in the new part in the east yet, only a few by the path to the mausoleum.
+- The path is even and light in the aerial photo of 1964, about 2 m wide, and 115415 shows the same. It is gravel. The
+  model had flagstones before, and they were assumed.
+- The grass was mown in 1959 and 1963, in the garden of the mausoleum too.
+- Assumed: which stone stood where, how high it was, and the kerbs and the gravel of the plots. No names are shown.
+
+## The trees in the churchyard
+
+- `churchyardTrees` in `pipeline/config/scene-objects.json` has all of them, 33 trees: `[kind, x, y, height, width of the
+  crown]`. They are seen in the aerial photo of 18 May 1964, and in 115415 (1963) or 128832 (1959). The model had ten.
+- The places and heights are measured from the photos and can be a metre off. The two clipped trees by the path stand
+  about 0.8 m further south than measured, so that they are clear of the gravel.
+- Evergreens are dark in the photo from May, when the other trees had hardly come into leaf. What kinds they were is
+  assumed, except for the small tree with plum-red leaves, which 115415 shows.
+- Four trees that only 128832 shows, by the old wall in the east, are left out. They are not seen in 1964.
+- The hedge between the graves and the garden of the mausoleum is in 128832 and in the photo of 1964. Its height is
+  assumed.
+
+## The Eyde mausoleum
+
+- Measured in Widerøe 128832 (24 June 1959, from the south-east): walls 2.5 m high, a dome 3 m wide that ends 3.6 m above
+  the ground, arms 2.5 m wide and 4.2 m from end to end, and openings shaped as a cross in the south, east and west. The
+  camera fits the church and the corners of the chapel within 20 cm. Kartverket's surface model gives 3.6 m, too. The
+  model showed it 1.2 m too high before.
+- The dome was pale in 1959 and in 115415 (1963), with a grating or small panes at the top. In a photo of 2013 it is dark
+  copper without them. What the pale metal was, and when it was changed, is not known.
+- The door in the north, the name plate and the grey, banded stone are from the photo of 2013 by Stig Rune Pedersen.
+- The hedge is in 128832, and red-brown in 115415. The aerial photo of 1964 shows a light ring outside it, 8 m wide. That
+  the ring was of slabs is assumed.
+- Looked for without luck: the year and the architect, in the newspapers of the National Library, Borreminne,
+  Hortenleksikon, Lokalhistoriewiki and the National Museum.
+
 ## Inside the church
 
 - The rooms show the church as it has been since the restoration of 1927-28 (architect Lorents Ree, colours by Domenico

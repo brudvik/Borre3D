@@ -67,13 +67,20 @@ export function buildFences(whitePaint) {
  */
 const AFTER_THE_WALL = 2089324758;
 
+/** Openings in the wall for the gate, the steps and the way in to the chapel: metres east and north, half the width. */
+const WALL_OPENINGS = [
+  [38.2, -12.4, 2.55],
+  [75.3, -43.8, 1.45],
+  [128.3, 37.2, 2],
+];
+
 /**
- * Builds the wall around the churchyard, with gaps for the gate and the steps.
+ * Builds the wall around the churchyard. The aerial photo of 18 May 1964 shows where it went, and that it was moved out
+ * to the east when the churchyard was enlarged.
  */
 export function buildStoneWalls() {
   SCENE.stoneWalls.forEach((line, i) => {
-    const isOpen = (x, y) =>
-      i == 0 && (Math.hypot(x - 38.2, y + 12.4) < 2.55 || Math.hypot(x - 75.3, y + 43.8) < 1.45);
+    const isOpen = (x, y) => i == 0 && WALL_OPENINGS.some(([a, b, half]) => Math.hypot(x - a, y - b) < half);
     layDryWall(line, { high: 0.86, thick: 0.66, isOpen });
   });
   state.randomSeed = AFTER_THE_WALL;

@@ -20,7 +20,7 @@ export default async function ({ pilot, wait, check }) {
     check(what, isInside(box), `${pilot.state.x.toFixed(1)}, ${pilot.state.y.toFixed(1)}`);
   };
   await run('through the gate towards the church', [30.5, -14.6, 74, 2], [40, 50, -14, -8]);
-  await run('along the flagstone path', [44, -10.6, 83.6, 3], [60, 72, -12, -4]);
+  await run('along the path to the church', [44, -10.6, 83.6, 3], [60, 72, -12, -4]);
   await run('the wall beside the gate stops', [32, -5, 90, 2.5], [35, 39.5, -7, -3]);
   await run('over the steps in the wall', [75.6, -50, -4, 2], [72, 78, -43, -33]);
   await run('the gravel road past the church', [35, 8, 48, 6], [50, 90, 25, 60]);

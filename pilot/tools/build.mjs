@@ -44,6 +44,7 @@ const DATA_FILES = [
   'east',
   'verges',
   'plots',
+  'churchyard',
   'skoppum-land',
   'bastoy-land',
   'lystlunden-land',
