@@ -1,0 +1,58 @@
+{
+  "id": "BORRE-126",
+  "title": "Bolighus",
+  "facts": [
+    "Hvitt hus med rødbrunt tegltak. Gavlen mot øst har bare to små vinduer høyt på veggen",
+    "Huset er større enn det så ut til på fargebildene. Plass og størrelse er rettet etter dagens kart og flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes fargebilder nr. 2594 og 2595 fra 19. juli 1960",
+    "Dagens bygningsomriss (OpenStreetMap)"
+  ],
+  "missing": [
+    "Hvem som bodde her rundt 1960",
+    "Når huset ble bygd",
+    "Bilder fra bakken",
+    "Sidene mot nord og vest"
+  ],
+  "basis": "photo",
+  "address": "Sandeveien 29C",
+  "property": "44/2",
+  "buildings": [
+    {
+      "box": [-341.2, 72.9, -0.05, 11.0, 9.6, 3.3, 6.8],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "redBrown",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-1.8, 0, "brick"]]
+      },
+      "walls": {
+        "g1": [
+          ["K", 0.31, 2, 0.7, 0.5],
+          ["K", 0.71, 2, 0.7, 0.5]
+        ],
+        "l1": [
+          ["T", 0.12, 1],
+          ["T", 0.34, 1],
+          ["D", 0.55, 0.4],
+          ["T", 0.78, 1],
+          ["T", 0.92, 1]
+        ],
+        "l-1": [
+          ["T", 0.15, 1],
+          ["T", 0.5, 1],
+          ["T", 0.85, 1]
+        ],
+        "g-1": [
+          ["T", 0.27, 1, 1, 1.4],
+          ["T", 0.73, 1, 1, 1.4],
+          ["T", 0.5, 3.8, 1, 1.2]
+        ]
+      }
+    }
+  ]
+}
