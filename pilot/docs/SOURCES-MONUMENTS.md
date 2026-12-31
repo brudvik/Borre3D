@@ -213,3 +213,17 @@ TB is Tønsbergs Blad, read at NB. The numbers of photos are Widerøe's, also at
   the place in front and the road along the harbour had a hard surface.
 - **Assumed:** the back of the ship, the colour of the bronze then, what the wreath looked like, the kinds of trees and
   bushes, and the height of the wall to within ten centimetres.
+
+## Known, but not in the model
+
+These stood in May 1964. Most of them are outside the land that one can walk on.
+
+- **Hortenspiken** by Arne Durban, 1959, in Falkenstensveien, 150 to 200 metres north of Vanninga (HL, and
+  [Borreminne 2002](https://www.borreminne.com/article/233-vanninga), p. 89).
+- **Geitekilling** at Lillås skole, unveiled on 17 May 1964 (HL, and GJ 10 April 1964, p. 4).
+- **Piken med frosken**, 1958, in front of what is now Sentrum skole (HL, and GJ 24 September 1958, p. 3).
+- **The two memorials at Karljohansvern**, over the officers at Sjømilitære Samfund and over the fallen of Sjømilitære
+  Korps (GJ 15 May 1964, p. 4). No picture has been found.
+- **The memorial at Nykirke kirke** (GJ 19 May 1964, p. 2).
+- **Drikkende gutt** by Per Palle Storm, December 1958. The place is not known.
+- **The stone over Jacob Sverdrup** at Semb. The words are known, but not the place: see the card of SEMB-001.
