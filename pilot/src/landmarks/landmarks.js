@@ -6,6 +6,7 @@ import { paveParkPaths } from '../church/churchyard-paths.js';
 import { buildChurchGate } from '../church/church-gate.js';
 import { buildWallSteps } from '../church/churchyard.js';
 import { buildMausoleum } from '../church/mausoleum.js';
+import { raisePainterStone } from '../church/painter-stone.js';
 import { buildWarMemorial } from '../church/war-memorial.js';
 import { paint } from '../core/materials.js';
 import { buildKiosk } from '../crossroads/kiosk.js';
@@ -49,6 +50,7 @@ export async function buildLandmarks() {
   buildMausoleum();
   buildWallSteps();
   buildWarMemorial();
+  raisePainterStone();
   buildChapel();
   paveParkPaths();
   buildRoadTriangle();

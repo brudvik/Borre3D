@@ -17,6 +17,7 @@ Hansen. The figures are shaped in Blender after the photographs, as told in [DAT
 | HORTEN-392 | Apenesbautaen, Sigurd Nome                | Five photos, T. Hoff    | The houses behind it, and the aerial | The back, the bed in 1964, the wreath  |
 | HORTEN-393 | Lykkebrønnen, 1919                        | Colour photo, HL        | The aerial of 1964 and W 002408      | The back, the frock, the running water |
 | BORRE-012  | The fallen of Borre, E. Hesselberg        | Photos of 2021, Commons | Aerial photo of 18 May 1964          | The back, the colour of the letters    |
+| BORRE-329  | The painter Per Deberitz, 1946            | Photos of 2021, Commons | Both photos, and the aerial of 1964  | The back, the thickness, the bronze    |
 
 ## The wreaths
 
@@ -166,3 +167,18 @@ fallen of the town at 10.15. The programme of 1964 has not been found, so the wr
   half metres in front of it. The mound, the ring of flags and the paths are in the same photo.
 - **Assumed:** the back, and that the letters were painted black then as now. No wreath is drawn, for nothing was found
   about 17 May here. The flowers in the photographs of 2021 are left out.
+
+## BORRE-329, the stone over Per Deberitz
+
+- **The looks and the words** are from two photographs of 8 July 2021 by Wolfmann at Wikimedia Commons, CC BY-SA 4.0, in
+  `research/02b_…/commons/Per_Deberitz_…`. The outline, the palette, the brushes and every dab of paint are measured there.
+- **The history** is from GJ 28 October 1946, p. 2: the stone is from the beach at Borre and was not hewn, the palette is a
+  cast of the one he used the most, and «REIST AV VENNER» is on the back. It was unveiled the Saturday before, 26 October.
+  Arbeiderbladet 29 October 1946, p. 7, tells the same in short.
+- **The place** is worked out from the corners of the church in one photo, and checked against the memorial to the fallen in
+  the other. It is half a metre from a pale spot with a shadow in the aerial photo of 18 May 1964.
+- **His life:** Borreminne 2018, pp. 195–205,
+  «[Per Deberitz stor som maler, menneske, venn](https://www.borreminne.com/article/502-per-deberitz-stor-som-maler-menneske-venn)»,
+  and [Lokalhistoriewiki](<https://lokalhistoriewiki.no/wiki/Per_Deberitz_(1880–1945)>).
+- **Assumed:** where the words on the back are and how large, how thick the stone is, and the colour of the bronze then. The
+  bushes in the photographs are left out. The grave of Bernhard Folkestad is beside it, but no picture of it was found.
