@@ -16,6 +16,7 @@ Hansen. The figures are shaped in Blender after the photographs, as told in [DAT
 | HORTEN-391 | «Piken med fisken», Arne Durban           | None                    | A pale spot in the aerial            | The whole figure and its stone         |
 | HORTEN-392 | Apenesbautaen, Sigurd Nome                | Five photos, T. Hoff    | The houses behind it, and the aerial | The back, the bed in 1964, the wreath  |
 | HORTEN-393 | Lykkebrønnen, 1919                        | Colour photo, HL        | The aerial of 1964 and W 002408      | The back, the frock, the running water |
+| BORRE-012  | The fallen of Borre, E. Hesselberg        | Photos of 2021, Commons | Aerial photo of 18 May 1964          | The back, the colour of the letters    |
 
 ## The wreaths
 
@@ -151,3 +152,17 @@ fallen of the town at 10.15. The programme of 1964 has not been found, so the wr
   The fruit trees stand in the dark spots of the aerial photo, but which kinds they were is assumed. So is the asphalt.
 - **Assumed:** all sides alike, the direction of the child, and that the water ran. The child is made plainer than she is,
   in a frock.
+
+## BORRE-012, the fallen of Borre
+
+- **The looks, the words and the 24 names** are from three photographs of 8 July 2021 by Wolfmann at Wikimedia Commons, CC
+  BY-SA 4.0, in `research/02b_…/commons/FALNE_FRA_BORRE_…`. In full size every name can be read, and the places of the
+  lines are measured there. The list in Borreminne 2009 has «Bjarne Alexander»; the stone has «ALEXSANDER».
+- **The history** is from Borreminne 2009, pp. 54–55,
+  «[Minnestøtten ved Borre kirke](https://www.borreminne.com/article/355-minnestotten-ved-borre-kirke)», and GJ 18 May 1948,
+  p. 2. The newspaper tells of 23 fallen, and there are 24 names on the slab. Why is not known.
+- **Erik Hesselberg** lived at Kirkebakken (GJ 26 May 1948, p. 3, calls him «maleren Hesselberg»).
+- **The place:** two bright spots in the aerial photo of 18 May 1964, one for the stone and one for the slab, three and a
+  half metres in front of it. The mound, the ring of flags and the paths are in the same photo.
+- **Assumed:** the back, and that the letters were painted black then as now. No wreath is drawn, for nothing was found
+  about 17 May here. The flowers in the photographs of 2021 are left out.
