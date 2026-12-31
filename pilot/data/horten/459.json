@@ -1,0 +1,90 @@
+{
+  "id": "HORTEN-459",
+  "title": "Hanchegata 9, hus med hvit mur rundt hjørnet",
+  "facts": [
+    "Hus med saltak på hjørnet av Hanchegata og Per Deberitz vei. En lang, lys mur går rundt hele tomta",
+    "Garasjen står bak i hagen"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Hanchegata 9",
+  "property": "21/57",
+  "buildings": [
+    {
+      "box": [704.6, 1937, -0.36, 10.6, 9.2, 4.6, 7.4],
+      "shape": "gable",
+      "wall": "#e4d8b2",
+      "roof": "#a69c90",
+      "parts": {
+        "plinth": 0.7,
+        "chimneys": [[-0.6, -0.1, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.2, 1.2, 1.8, 1.35],
+          ["F", 0.62, 1.35, 1.15, 1.25],
+          ["F", 0.86, 1.35, 1.15, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["D", 0.5, 0.6, 0.95, 2.05, "#7a5632"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1.15, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [689.4, 1925.4, 1.2, 6.8, 4.6, 2.4, 3.9],
+      "shape": "gable",
+      "wall": "#ddd2ae",
+      "roof": "#b0a99d",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [["L", 0.5, 0, 2.4, 1.9, "#8d877a"]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [701.8, 1947],
+          [705, 1948.4],
+          [718, 1948.4],
+          [720, 1946],
+          [711.2, 1912]
+        ],
+        "masonry",
+        0.6
+      ]
+    ]
+  }
+}
