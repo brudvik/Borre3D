@@ -1,0 +1,145 @@
+{
+  "id": "HORTEN-385",
+  "title": "«Den røde», den gamle folkeskolen i tegl",
+  "from": "1895",
+  "facts": [
+    "Teglskolen kom i 1895, med 12 klasserom. Da gikk det 850 barn på folkeskolen i Horten, og den gule treskolen ved siden av var blitt for liten",
+    "Tegningene var for det meste av byggmester Gulbrandsen i Moss. Gymnastikkbygningen måtte flyttes over gaten for å gi plass",
+    "I juni 1927 brant det i vaktmesterens leilighet, og skolen fikk store skader",
+    "Sommeren 1954 var det ungdomsherberge her. Fire klasserom ble leid ut, med plass til 30",
+    "Lørdag 2. mai 1964 kjørte 20 biler familierally fra Torget. Prøvene var i denne skolegården, «utenfor den røde skolen»",
+    "Trappegavlen, spirene, de hvite feltene og det lave skuret i skolegården er tegnet etter Widerøes fargefoto fra 1960"
+  ],
+  "sources": [
+    "Hortenleksikon: «Den røde som barneskole» (Jan Ingar Hansen, CC BY-SA 4.0, https://hortenleksikon.min-sky.org/artikkel/den-roede-som-barneskole)",
+    "Skråfoto fra Widerøe, datert 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/4e35b7983ae90990184e43cf294bf42a)",
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/92d3bbdc2a94cebf6b95a31d788e6571)",
+    "Gjengangeren 22. juni 1954, s. 2, og 4. mai 1964 (nb.no)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Omrisset av huset i dag (© OpenStreetMaps bidragsytere, ODbL)"
+  ],
+  "missing": [
+    "Sidene mot vest og nord synes ikke på bildene, og er tegnet som siden mot øst",
+    "Hva huset ble brukt til i mai 1964. I 1960-årene hadde folkeskolen fortsatt klasserom i kvartalet",
+    "Hva det gule uthuset i hjørnet av skolegården var"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [1495.75, 3495.7, 1.5558, 25.6, 17.6, 9.4, 15.8],
+      "shape": "gable",
+      "wall": "#92604f",
+      "roof": "#5f6a70",
+      "parts": {
+        "wallKind": 6,
+        "plinth": 1,
+        "chimneys": [
+          [-7.5, -5.6, "brick"],
+          [5.5, -5.6, "brick"]
+        ],
+        "fronts": {
+          "l1": {
+            "frame": "#e6e2d6",
+            "floors": [
+              [1.75, 2.5, 1.25, [1.7, 4.5, 7.2, 11.7, 14.6, 17.5]],
+              [5.75, 2.35, 1.25, [1.7, 4.5, 7.2, 11.7, 14.6, 17.5]]
+            ]
+          },
+          "l-1": {
+            "frame": "#e6e2d6",
+            "floors": [
+              [1.75, 2.5, 1.25, [8.1, 11, 13.9, 18.4, 21.1, 23.9]],
+              [5.75, 2.35, 1.25, [8.1, 11, 13.9, 18.4, 21.1, 23.9]]
+            ]
+          },
+          "g-1": {
+            "frame": "#e6e2d6",
+            "floors": [[8.6, 1.7, 1.9, [14.1], "plain"]]
+          },
+          "g1": {}
+        }
+      },
+      "base": 21.35
+    },
+    {
+      "box": [1495.75, 3508.4, -0.015, 19.5, 11, 9.4, 15.8],
+      "shape": "gable",
+      "wall": "#92604f",
+      "roof": "#5f6a70",
+      "parts": {
+        "wallKind": 6,
+        "plinth": 1,
+        "fronts": {
+          "g1": {
+            "frame": "#e6e2d6",
+            "floors": [
+              [1.75, 2.5, 1.35, [2.6, 5.5, 8.4]],
+              [5.75, 2.35, 1.35, [2.6, 5.5, 8.4]]
+            ]
+          },
+          "g-1": {
+            "frame": "#e6e2d6",
+            "floors": [
+              [1.75, 2.5, 1.35, [2.6, 5.5, 8.4]],
+              [5.75, 2.35, 1.35, [2.6, 5.5, 8.4]]
+            ]
+          },
+          "l-1": {
+            "frame": "#e6e2d6",
+            "floors": [
+              [1.75, 2.5, 1.25, [2, 5, 8, 11.5, 14.5, 17.5]],
+              [5.75, 2.35, 1.25, [2, 5, 8, 11.5, 14.5, 17.5]]
+            ]
+          },
+          "l1": {}
+        }
+      },
+      "base": 21.35
+    },
+    {
+      "box": [1495.15, 3479.2, 3.1266, 5.3, 7.5, 9.1, 14.4],
+      "shape": "lean",
+      "wall": "#92604f",
+      "roof": "#5f6a70",
+      "street": "l-1",
+      "parts": {
+        "wallKind": 6,
+        "plinth": 0.5,
+        "fronts": {
+          "l-1": {
+            "frame": "#8b8378",
+            "shop": {
+              "high": 2.7,
+              "wood": "#6b3a33",
+              "goods": "office",
+              "openings": [["D", 2.3, 3.7]]
+            },
+            "floors": [
+              [4.3, 2.5, 1.05, [1.8, 4]],
+              [7.6, 0.95, 1.05, [1.8, 4]]
+            ]
+          },
+          "g1": {},
+          "g-1": {},
+          "l1": {}
+        }
+      },
+      "base": 21.35
+    },
+    {
+      "box": [1508.8, 3460.8, -0.05, 11.8, 6, 2.7, 5],
+      "shape": "gable",
+      "wall": "#d2a94e",
+      "roof": "#5f534b",
+      "parts": {
+        "boarded": true,
+        "fronts": {
+          "l1": {},
+          "l-1": {},
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    }
+  ]
+}
