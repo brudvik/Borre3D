@@ -39,6 +39,20 @@ What the model shows of the church, outside and inside, where it is from, and wh
 - Looked for without luck: the year, the architect, and older photos from the ground, in the newspapers of the National
   Library, Borreminne, Hortenleksikon and the National Museum.
 
+## The Eyde mausoleum
+
+- Measured in Widerøe 128832 (24 June 1959, from the south-east): walls 2.5 m high, a dome 3 m wide that ends 3.6 m above
+  the ground, arms 2.5 m wide and 4.2 m from end to end, and openings shaped as a cross in the south, east and west. The
+  camera fits the church and the corners of the chapel within 20 cm. Kartverket's surface model gives 3.6 m, too. The
+  model showed it 1.2 m too high before.
+- The dome was pale in 1959 and in 115415 (1963), with a grating or small panes at the top. In a photo of 2013 it is dark
+  copper without them. What the pale metal was, and when it was changed, is not known.
+- The door in the north, the name plate and the grey, banded stone are from the photo of 2013 by Stig Rune Pedersen.
+- The hedge is in 128832, and red-brown in 115415. The aerial photo of 1964 shows a light ring outside it, 8 m wide. That
+  the ring was of slabs is assumed.
+- Looked for without luck: the year and the architect, in the newspapers of the National Library, Borreminne,
+  Hortenleksikon, Lokalhistoriewiki and the National Museum.
+
 ## Inside the church
 
 - The rooms show the church as it has been since the restoration of 1927-28 (architect Lorents Ree, colours by Domenico
