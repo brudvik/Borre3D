@@ -1,0 +1,23 @@
+{
+  "id": "BORRE-040",
+  "title": "Skur på Vassbånn",
+  "facts": ["Lite skur ved hagen på Vassbånn. Farger og dør er antatt"],
+  "sources": ["Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"],
+  "missing": ["Hva bygningen ble brukt til", "Når den ble bygd", "Bilder fra bakken"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [71.5, 98.0, 0.419, 5.5, 4.5, 2.2, 3.6],
+      "shape": "gable",
+      "wall": "red",
+      "roof": "grey",
+      "isOutbuilding": true,
+      "walls": {
+        "l1": [["D", 0.5, 0.05]],
+        "l-1": [],
+        "g1": [],
+        "g-1": [["k", 0.5, 1.3]]
+      }
+    }
+  ]
+}
