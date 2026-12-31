@@ -1,0 +1,70 @@
+{
+  "id": "HORTEN-471",
+  "title": "Sigurds gate 5, hus med steinlagt terrasse",
+  "facts": ["Hus med lyst, belagt uteområde på to sider. Gata utenfor var smal og svingte rundt tomta"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Sigurds gate 5",
+  "property": "20/134",
+  "buildings": [
+    {
+      "box": [767.4, 2013.6, 0.47, 10, 9, 3.8, 6.6],
+      "shape": "gable",
+      "wall": "#e6e2d4",
+      "roof": "#a89f94",
+      "parts": {
+        "chimneys": [[0, -0.1, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -4.4,
+            "to": 4.4,
+            "out": 2.4,
+            "high": 0.35,
+            "low": 0.35,
+            "roof": "deck"
+          }
+        ],
+        "boarded": true,
+        "plinth": 0.6,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.2, 1.2, 1.8, 1.35],
+          ["F", 0.62, 1.35, 1.15, 1.25],
+          ["F", 0.86, 1.35, 1.15, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["D", 0.5, 0.6, 0.95, 2.05, "#7a5632"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [["appleInBloom", 796.9, 2025.2, 4.5]],
+    "gone": [
+      [783.5, 2018.5],
+      [784.5, 2029.5]
+    ]
+  }
+}
