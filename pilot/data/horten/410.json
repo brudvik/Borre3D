@@ -1,0 +1,100 @@
+{
+  "id": "HORTEN-410",
+  "title": "Båhusveien 5, okergult hus i to etasjer",
+  "facts": [
+    "Okergult trehus i to etasjer med lyst tak. Veggen mot sørvest er brunere enn resten, med en balkong på hjørnet",
+    "Hagen foran huset lå som mørk, nyspadd jord i juli 1960, og en lang vedstabel lå i gresset mot nabohuset"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002509",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Båhusveien 5",
+  "property": "20/321",
+  "buildings": [
+    {
+      "box": [827.7, 2145.5, 1.09, 11.4, 8.4, 6, 8.2],
+      "shape": "gable",
+      "wall": "#c39a55",
+      "roof": "#b4b6ae",
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [[-1.4, -0.1, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.2, 1.3, 1.6, 1.3],
+          ["F", 0.57, 1.3, 1.1, 1.3],
+          ["F", 0.86, 1.3, 0.9, 1.3],
+          ["G", 0.2, 4, 1.6, 1.25],
+          ["F", 0.57, 4, 1.2, 1.25],
+          ["F", 0.86, 4, 1.1, 1.25],
+          ["R", 0.22, 0.6, 3.6, 1.3, 1],
+          ["K", 0.25, -0.1, 0.7, 0.35],
+          ["K", 0.6, -0.1, 0.7, 0.35],
+          ["K", 0.88, -0.1, 0.7, 0.35]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["F", 0.2, 3.9, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1.15, 1.25],
+          ["F", 0.8, 3.9, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.3, 3.9, 1.15, 1.25],
+          ["F", 0.7, 3.9, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["A", 0.62, 3.4, 3, 1.3],
+          ["D", 0.7, 3.9, 0.9, 2, "#efece0"],
+          ["F", 0.25, 1.3, 1.1, 1.25],
+          ["F", 0.25, 4, 1.1, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [832.4, 2161.4, 1.09, 3, 2.6, 2.6, 3.4],
+      "shape": "gable",
+      "wall": "#dfe0da",
+      "roof": "#6d7076",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["k", 0.5, 1.3, 0.8, 0.8]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "washing": [[816.4, 2147, 0.9]],
+    "trees": [
+      ["appleInBloom", 815.2, 2138.4, 5.0],
+      ["appleInBloom", 835.9, 2150.5, 5.0]
+    ],
+    "gone": [
+      [838.5, 2156.5],
+      [840.5, 2140.5],
+      [843.5, 2155.5]
+    ]
+  }
+}
