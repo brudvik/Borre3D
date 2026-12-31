@@ -1,0 +1,45 @@
+{
+  "id": "BORRE-145",
+  "title": "Uthus",
+  "facts": [
+    "Rødt uthus ved gårdsplassen. Et mindre skur sto tett inntil i vest. Plass, størrelse og takform er målt i flyfotoet fra mai 1964 og rettet etter dagens kart",
+    "Farger og porter er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Dagens bygningsomriss (OpenStreetMap)"
+  ],
+  "missing": ["Hva bygningen ble brukt til", "Når den ble bygd", "Bilder fra bakken"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-404.7, -14.2, 1.67, 8.6, 4.6, 2.4, 4.0],
+      "shape": "gable",
+      "wall": "red",
+      "roof": "greyBrown",
+      "isOutbuilding": true,
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.05, 2.4, 2.1],
+          ["D", 0.7, 0.05]
+        ],
+        "l-1": [["k", 0.5, 1.5]],
+        "g1": [["k", 0.5, 1.5]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-411.0, -17.0, 1.67, 3.8, 2.2, 2.0, 2.7],
+      "shape": "lean",
+      "wall": "red",
+      "roof": "grey",
+      "isOutbuilding": true,
+      "walls": {
+        "l1": [],
+        "l-1": [["D", 0.5, 0.05]],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ]
+}
