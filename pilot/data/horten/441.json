@@ -1,0 +1,116 @@
+{
+  "id": "HORTEN-441",
+  "title": "Rørestrandsveien 6, hus med lav fløy og blomsterkasse",
+  "facts": [
+    "Lyst hus i to høyder. Den lave fløya mot øst har stue med skodder og en terrasse foran, og på hovedhuset henger en balkong med blomsterkasse",
+    "I 1956 klatret planter opp langs hjørnene, og nyplantede grantrær sto i plenen. En hvit mur av bord går rundt hele svingen"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto fra Widerøe, 17. september 1956 (Nasjonalbiblioteket, falt i det fri), nr. 104629",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Fargene, og veggene mot nord og vest, som ikke sees på bildet"
+  ],
+  "basis": "photo",
+  "colours": "Bildet fra 1956 og flyfotoet fra 1964 er i svart-hvitt. Fargene er antatt",
+  "address": "Rørestrandsveien 6",
+  "property": "21/49",
+  "buildings": [
+    {
+      "box": [527.6, 1946.6, -0.368, 8.6, 8.4, 5.5, 7.5],
+      "shape": "gable",
+      "wall": "#dcd8c6",
+      "roof": "#a08f84",
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[3.2, -0.3, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["A", 0.62, 3.3, 3.2, 1.2],
+          ["D", 0.58, 3.7, 0.9, 2, "#5a5048"],
+          ["F", 0.75, 4, 0.8, 1.2],
+          ["F", 0.86, 1.2, 1.1, 1.4],
+          ["K", 0.6, -0.1, 0.7, 0.35],
+          ["K", 0.7, -0.1, 0.7, 0.35]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["F", 0.2, 3.9, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1.15, 1.25],
+          ["F", 0.8, 3.9, 1.15, 1.25]
+        ],
+        "g1": [["F", 0.2, 4, 1, 1.25]],
+        "g-1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.3, 3.9, 1.15, 1.25],
+          ["F", 0.7, 3.9, 1.15, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [535.2, 1943.4, -0.368, 7.4, 6.6, 3, 4.8],
+      "shape": "gable",
+      "wall": "#dcd8c6",
+      "roof": "#a08f84",
+      "parts": {
+        "plinth": 0.6,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -3.4,
+            "to": 2.8,
+            "out": 2.2,
+            "high": 0.6,
+            "low": 0.6,
+            "roof": "deck",
+            "parapet": "#e6e3d8"
+          }
+        ],
+        "boarded": true,
+        "chimneys": [],
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [["G", 0.6, 0.9, 1.4, 1.8]],
+        "l-1": [["F", 0.5, 1.35, 1.15, 1.25]],
+        "g1": [
+          ["S", 0.45, 1.1, 1.7, 1.4, "#e9e6da"],
+          ["K", 0.4, -0.1, 0.7, 0.35]
+        ],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["spruce", 528.6, 1935.6, 3.4],
+      ["spruce", 523, 1938.4, 2.8],
+      ["spruce", 533, 1933.4, 2.6]
+    ],
+    "fences": [
+      [
+        [
+          [523.4, 1961.6],
+          [539.6, 1954.4],
+          [543.4, 1950],
+          [543, 1944.6],
+          [532.6, 1922.4]
+        ],
+        "boards",
+        0.9,
+        null,
+        "#e6e5dd"
+      ]
+    ]
+  }
+}
