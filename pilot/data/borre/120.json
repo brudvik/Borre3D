@@ -1,0 +1,82 @@
+{
+  "id": "BORRE-120",
+  "title": "Bolighus",
+  "facts": [
+    "Hvitt hus med bratt tak, en ark mot nordøst og en liten glassveranda mot sør",
+    "Fra porten i nord gikk det en rett sti fram til døra. Plass, størrelse og takform er målt i flyfotoet fra mai 1964 og rettet etter dagens kart. Fasadene er ikke synlige på noe bilde vi har, så vinduene og fargene er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Dagens bygningsomriss (OpenStreetMap)"
+  ],
+  "missing": [
+    "Hvem som bodde her rundt 1960",
+    "Når huset ble bygd",
+    "Bilder fra bakken",
+    "Vinduer, dører og farger"
+  ],
+  "basis": "photo",
+  "address": "Nøttestien 4B",
+  "property": "13/41",
+  "buildings": [
+    {
+      "box": [-279.0, -45.2, 0.07, 10.4, 8.8, 4.0, 7.4],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "greyBrown",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-0.9, 0, "brick"]],
+        "wings": [
+          {
+            "back": true,
+            "from": 0.8,
+            "to": 4.4,
+            "eave": 4.4,
+            "ridge": 7.1,
+            "out": 1.2,
+            "features": [
+              ["T", 0.5, 4.1, 1, 1.3],
+              ["T", 0.5, 1.05, 1, 1.3]
+            ]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -3,
+            "to": 0.8,
+            "out": 1.6,
+            "high": 3.3,
+            "low": 2.6,
+            "features": [
+              ["G", 0.3, 1, 1.6, 1.4],
+              ["G", 0.75, 1, 1.6, 1.4]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.15, 1.05, 1, 1.35],
+          ["T", 0.85, 1.05, 1, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.12, 1.05, 1, 1.35],
+          ["T", 0.38, 1.05, 1, 1.35],
+          ["D", 0.62, 0.3]
+        ],
+        "g1": [
+          ["T", 0.27, 1.05, 1, 1.35],
+          ["T", 0.73, 1.05, 1, 1.35],
+          ["T", 0.5, 4.2, 1, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.27, 1.05, 1, 1.35],
+          ["T", 0.73, 1.05, 1, 1.35],
+          ["T", 0.5, 4.2, 1, 1.35]
+        ]
+      }
+    }
+  ]
+}
