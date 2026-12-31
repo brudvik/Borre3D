@@ -1,0 +1,106 @@
+{
+  "id": "GRANLY-033",
+  "title": "Tveitenveien 9, gult hus med rød grunnmur",
+  "facts": [
+    "Gult hus med rødt tak og rødmalt grunnmur. Uteplassen mot vest hadde hvit mur rundt",
+    "Garasjen har samme farger. Bak hagen hang lange rader med klesvask i juli 1960"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002588 og 002603",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Tveitenveien 9",
+  "property": "21/143",
+  "buildings": [
+    {
+      "box": [567.9, 1792.7, 1.239, 8.5, 8.6, 3.6, 6.8],
+      "shape": "gable",
+      "wall": "#dcc98d",
+      "roof": "#ae6d5e",
+      "parts": {
+        "plinth": 0.75,
+        "plinthColour": "#8c3a38",
+        "chimneys": [[0.4, -0.4, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "back": true,
+            "from": -6,
+            "to": -1.8,
+            "out": 2.4,
+            "high": 0.6,
+            "low": 0.6,
+            "roof": "deck",
+            "parapet": "#e2ded0"
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.27, 1.3, 1.9, 1.3],
+          ["F", 0.75, 1.4, 1.1, 1.25],
+          ["K", 0.25, -0.1, 0.7, 0.35],
+          ["K", 0.7, -0.1, 0.7, 0.35]
+        ],
+        "l-1": [
+          ["F", 0.25, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.8, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["D", 0.32, 0.7, 0.95, 2.05, "#e4dcc0"],
+          ["F", 0.4, 3.7, 1.1, 1.3],
+          ["F", 0.66, 3.7, 1.1, 1.3]
+        ]
+      }
+    },
+    {
+      "box": [558.2, 1803.8, -0.35, 7.2, 3.5, 2.4, 3.6],
+      "shape": "gable",
+      "wall": "#dcc98d",
+      "roof": "#ae6d5e",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["k", 0.4, 1.2, 0.9, 0.6]],
+        "l-1": [],
+        "g1": [],
+        "g-1": [["L", 0.5, 0.05, 2.1, 1.95, "#e2d3a2"]]
+      }
+    }
+  ],
+  "garden": {
+    "washing": [
+      [549.6, 1810.4, -0.35],
+      [549, 1807.4, -0.35]
+    ],
+    "bushes": [
+      ["whiteBush", 560.6, 1785, 1.4],
+      ["bush", 563, 1787.4, 1.2]
+    ],
+    "gone": [
+      [542.5, 1800.5],
+      [546.5, 1809.5],
+      [547.5, 1793.5],
+      [556.5, 1790.5]
+    ]
+  }
+}
