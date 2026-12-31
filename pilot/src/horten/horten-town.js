@@ -11,6 +11,7 @@ import { sharedTile } from '../houses/house-types.js';
 import { standCars } from '../outdoors/cars.js';
 import { buildBilhuset } from './bilhuset.js';
 import { fillFactoryYard } from './cable-drums.js';
+import { buildBpStations } from './bp-petrol.js';
 import { layCanalBanks } from './canal-banks.js';
 import { buildCanalBridge } from './canal-bridge.js';
 import { buildCanalHarbour } from './canal-harbour.js';
@@ -130,6 +131,7 @@ export function buildHortenTown() {
   buildUndergroundToilets();
   setUpMarket();
   buildBilhuset();
+  buildBpStations();
   buildGjengangeren();
   buildHospital();
   buildHospitalGrounds();
