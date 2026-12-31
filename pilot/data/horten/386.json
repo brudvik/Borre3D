@@ -1,0 +1,206 @@
+{
+  "id": "HORTEN-386",
+  "title": "Horten høyere skole, gymnaset i Bekkegata",
+  "facts": [
+    "Murskolen sto ferdig i 1918 med sju klasserom, naturfagrom, sangrom og sløydsal. Den hadde brutt tak med runde gavler. I 1956–57 ble den bygd på til tre fulle etasjer etter tegninger av arkitekt Kristiansen",
+    "Det røde takhuset er et stjernetårn. I 1954 ga tannlege Ole Sannerud skolen sin Zeiss stjernekikkert, på det vilkåret at den fikk et rom der en kunne se hele himmelen",
+    "Trebygningen mot sør er den gamle skolen. Mot slutten satt elevene der med paraply, fordi taket lakk. Den ble revet i 1970-årene",
+    "Gymnastikkbygningen var nesten ferdig. Den ble innviet 10. september 1964. En scene til Riksteateret skulle også inn",
+    "11. mai 1964 skrev Gjengangeren at rivingen av den gamle gymsalen var begynt. Flyfotoet en uke senere viser et lavt hus som ennå står foran nybygget, og et ryddet golv ved siden av",
+    "I 1964 overtok fylket ansvaret for skolen. Da hadde den tolv gymnasklasser og 16 realskoleklasser",
+    "«Drikkende gutt» av Per Palle Storm sto i skolegården fra desember 1958, en gave fra tidligere elever. Den er ikke tegnet, for ingen kilde sier hvor den sto"
+  ],
+  "sources": [
+    "Borreminne 2018, «Videregående skoler i Horten i mer enn 150 år» (Brit Connie Stuksrud, s. 49–62, https://www.borreminne.com/article/489-videregaende-skoler-i-horten-i-mer-enn-150-ar): historien, arkitektens tegning og bilder av fasadene",
+    "Skråfoto fra Widerøe, 30. september 1964 (Widerøe 147215, Nasjonalbiblioteket): sidene mot vest og sør, takene og fargene",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no): plassen, målene, vinduene mot Oregata og byggeplassen",
+    "Gjengangeren 28. september 1954, 11. mai, 20. august og 4. september 1964 (nb.no)",
+    "Hortenleksikon: «Horten gymnas og middelskole» (Brit Connie Stuksrud) og «Drikkende gutt» (Jan Ingar Hansen), CC BY-SA 4.0",
+    "Omrisset av husene i dag (© OpenStreetMaps bidragsytere, ODbL)"
+  ],
+  "missing": [
+    "Vinduene i den gamle treskolen mot øst er regnet ut fra flyfotoet. Veggen mot nord er antatt",
+    "Hva det lave huset foran gymnastikkbygningen var. Det er antatt å være en rest av den gamle gymsalen",
+    "Baksidene av gymnastikkbygningen, og hva som lå på byggeplassen. Sandhaugen og plankene er antatt",
+    "Høydene er regnet ut fra skyggene på flyfotoet, og kan være en halv meter feil"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [1750.75, 4019.55, 1.698, 41, 18.2, 10.95, 14.8],
+      "base": 7.1,
+      "shape": "hip",
+      "wall": "#e9e4d0",
+      "roof": "#b06f58",
+      "parts": {
+        "wallKind": 5,
+        "plinth": 1.3,
+        "plinthColour": "#93a5a3",
+        "chimneys": [],
+        "fronts": {
+          "l1": {
+            "frame": "#7d4b3d",
+            "floors": [
+              [1, 2.25, 1.5, [2.8, 5.2, 7.7, 10.2, 12.9, 16.8, 20.7, 23.1, 25.6, 28.7, 31.4, 33.9, 37.9]],
+              [4.65, 2.25, 1.5, [2.8, 5.2, 7.7, 10.2, 12.9, 16.8, 20.7, 23.1, 25.6, 28.7, 31.4, 33.9, 37.9]],
+              [8.3, 2.25, 1.5, [2.8, 5.2, 7.7, 10.2, 12.9, 16.8, 20.7, 23.1, 25.6, 28.7, 31.4, 33.9, 37.9]]
+            ]
+          },
+          "l-1": {
+            "frame": "#7d4b3d",
+            "floors": [
+              [1, 2.25, 1.5, [7.1, 9.6, 12.3, 15.4, 17.9, 20.3, 28.1, 30.8, 33.3, 35.8, 38.2]],
+              [4.65, 2.25, 1.5, [7.1, 9.6, 12.3, 15.4, 17.9, 20.3, 28.1, 30.8, 33.3, 35.8, 38.2]],
+              [8.3, 2.25, 1.5, [7.1, 9.6, 12.3, 15.4, 17.9, 20.3, 28.1, 30.8, 33.3, 35.8, 38.2]],
+              [9.75, 0.8, 1.2, [3.1, 24.2]],
+              [6.6, 2.05, 1.2, [3.1, 24.2]],
+              [2.95, 2.05, 1.2, [3.1, 24.2]]
+            ]
+          },
+          "g-1": {
+            "frame": "#7d4b3d",
+            "floors": [
+              [1, 2.25, 1.8, [2.8, 5.4, 9.2, 12.9, 15.6]],
+              [4.65, 2.25, 1.8, [2.8, 5.4, 9.2, 12.9, 15.6]],
+              [8.3, 2.25, 1.8, [2.8, 5.4, 9.2, 12.9, 15.6]]
+            ],
+            "panels": [
+              [8.1, 10.3, 3.35, 4.55, "#a3b1ae"],
+              [8.1, 10.3, 7, 8.2, "#a3b1ae"]
+            ]
+          },
+          "g1": {
+            "frame": "#7d4b3d",
+            "floors": [
+              [1, 2.25, 1.6, [9.8]],
+              [4.65, 2.25, 1.6, [9.8]],
+              [8.3, 2.25, 1.6, [9.8]]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "box": [1750.7, 3969.5, 1.429, 25.6, 15.5, 7.4, 12],
+      "base": 7.1,
+      "shape": "gable",
+      "wall": "#e2d5a2",
+      "roof": "#726c69",
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [
+          [6.3, 1.6, "brick"],
+          [-4.6, 2.6, "zinc"],
+          [-1.2, 0.9, "zinc"]
+        ],
+        "fronts": {
+          "l1": {
+            "floors": [
+              [0.95, 1.8, 1.15, [1.7, 4.15, 6.6, 9.05, 11.5, 14, 16.45, 18.9, 21.35, 23.8]],
+              [4.4, 1.8, 1.15, [1.7, 4.15, 6.6, 9.05, 11.5, 14, 16.45, 18.9, 21.35, 23.8]]
+            ]
+          },
+          "l-1": { "panels": [[0, 25.6, 0, 7.35, "#77746f"]] },
+          "g-1": {
+            "floors": [
+              [0.95, 1.8, 1.15, [2, 4.7, 10.8, 13.5]],
+              [4.4, 1.8, 1.15, [2, 4.7, 10.8, 13.5]],
+              [8.1, 1.5, 1.1, [6.2, 9.3]]
+            ]
+          },
+          "g1": {
+            "floors": [
+              [0.95, 1.8, 1.15, [2, 4.7, 10.8, 13.5]],
+              [4.4, 1.8, 1.15, [2, 4.7, 10.8, 13.5]]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "box": [1714.55, 4045.9, 0.5616, 28.7, 20.4, 9.6, 9.7],
+      "base": 5.9,
+      "shape": "flat",
+      "wall": "#7f5a4c",
+      "roof": "#b9b7b0",
+      "parts": {
+        "wallKind": 6,
+        "plinth": 0.2,
+        "chimneys": [],
+        "flat": { "edge": "#d9d8d2", "high": 0.25, "over": 0.1 },
+        "fronts": { "l1": {}, "l-1": {}, "g1": {}, "g-1": {} }
+      }
+    },
+    {
+      "box": [1732.2, 4057.4, 0.5616, 5.2, 22, 8.8, 8.9],
+      "base": 5.9,
+      "shape": "flat",
+      "wall": "#7f5a4c",
+      "roof": "#c4c2ba",
+      "parts": {
+        "wallKind": 6,
+        "plinth": 0.2,
+        "chimneys": [],
+        "flat": { "edge": "#d9d8d2", "high": 0.25, "over": 0.1 },
+        "fronts": {
+          "l1": {
+            "floors": [
+              [3.2, 1.5, 1.2, [2.6]],
+              [6.3, 1.3, 1.2, [2.6]]
+            ]
+          },
+          "l-1": {},
+          "g1": {
+            "frame": "#d8d6cc",
+            "floors": [
+              [3.2, 1.5, 1.5, [3, 6.5, 10, 13.5, 17, 20]],
+              [6.3, 1.3, 1.5, [3, 6.5, 10, 13.5, 17, 20]]
+            ]
+          },
+          "g-1": {}
+        }
+      }
+    },
+    {
+      "box": [1710.7, 4022.5, 0.546, 18.2, 4.2, 3, 3.7],
+      "shape": "lean",
+      "wall": "#a99a7c",
+      "roof": "#4d4b4a",
+      "parts": {
+        "plinth": 0.2,
+        "chimneys": [],
+        "fronts": { "l1": { "floors": [[1, 1.2, 1, [3, 7, 11, 15]]] }, "l-1": {}, "g1": {}, "g-1": {} }
+      }
+    }
+  ],
+  "garden": {
+    "gone": [[1738, 3970]],
+    "trees": [
+      ["broadleaf", 1700.5, 4004, 11],
+      ["broadleaf", 1701.5, 3993.5, 9.5]
+    ],
+    "flagpoles": [[1730.5, 3986.5, 13]],
+    "fences": [
+      [
+        [
+          [1705, 4009.5],
+          [1712, 4000],
+          [1722, 3984.5],
+          [1735.5, 3964.5]
+        ],
+        "pickets",
+        1.1,
+        null,
+        "#5d5148"
+      ]
+    ],
+    "cars": [
+      [1763.9, 4038, "car", "#d9d6c8", 277],
+      [1764.6, 4032.2, "car", "#c4cdd0", 97],
+      [1765.2, 4026.4, "car", "#d8cfae", 277],
+      [1765.6, 4020.3, "van", "#cfd3d2", 97],
+      [1765.8, 4013.6, "car", "#2d3338", 277],
+      [1764.6, 3986.5, "van", "#dedbd0", 97]
+    ]
+  }
+}

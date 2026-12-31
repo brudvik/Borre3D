@@ -4,9 +4,10 @@ Schools, offices and other public buildings in Horten in May 1964. Everything el
 Gjengangeren, read at the National Library of Norway (NB). W is one of Widerøe's photos from the air, at NB and in the
 public domain. HL is [Hortenleksikon](https://hortenleksikon.min-sky.org), CC BY-SA 4.0.
 
-| Number     | Building                     | Looks from            | Assumed                             |
-| ---------- | ---------------------------- | --------------------- | ----------------------------------- |
-| HORTEN-385 | «Den røde», the brick school | W 002497 and W 002525 | The sides to the west and the north |
+| Number     | Building                                                                           | Looks from                                     | Assumed                             |
+| ---------- | ---------------------------------------------------------------------------------- | ---------------------------------------------- | ----------------------------------- |
+| HORTEN-385 | «Den røde», the brick school                                                       | W 002497 and W 002525                          | The sides to the west and the north |
+| HORTEN-386 | Horten høyere skole (the gymnas), with the old wooden school and the new gymnasium | W 147215, Borreminne 2018 and the aerial photo | The backs, the sand and the planks  |
 
 ## HORTEN-385, the red school
 
@@ -20,3 +21,19 @@ public domain. HL is [Hortenleksikon](https://hortenleksikon.min-sky.org), CC BY
   trees are in flower, so they are more likely from May or early June.
 - **The outline** is that of the house today (© OpenStreetMap contributors, ODbL). It fits the aerial photo of
   18 May 1964. The heights are judged from the windows.
+
+## HORTEN-386, the gymnas
+
+- **The history** is from Borreminne 2018, pp. 49–62, Brit Connie Stuksrud:
+  «[Videregående skoler i Horten i mer enn 150 år](https://www.borreminne.com/article/489-videregaende-skoler-i-horten-i-mer-enn-150-ar)».
+  Its pictures were used as references only: the school of 1918 with its broken roof, the drawing by the architect
+  Kristiansen from 1956, the north-eastern corner with the statue, and the front of the new gymnasium.
+- **The tower on the roof** was for a Zeiss telescope. The dentist Ole Sannerud gave it in 1954, on the condition that it
+  got a room «slik at man kan få oversikt over hele himmelkulen» (GJ 28 September 1954, p. 3).
+- **The new gymnasium** was handed over and opened on 10 September 1964 (GJ 20 August 1964, p. 1, and 4 September 1964,
+  p. 3). On 18 May it stood, but was not in use. «I den gamle gymsalen på Horten høyere skole har man nu begynt
+  rivningsarbeider» (GJ 11 May 1964, p. 3).
+- **W 147215** is from 30 September 1964 and shows the sides to the west and the south. The windows to the street can be
+  counted in the aerial photo of 18 May 1964: five, one, three, three and one.
+- **The heights** are from the shadows: 0.65 m west and 0.95 m north for each metre.
+- **The gravel** in the yard is in `lystlunden.json` and `horten-town.json`. Only the two masks were written anew.

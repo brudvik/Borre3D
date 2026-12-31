@@ -33,6 +33,8 @@ import { buildGjengangeren } from './gjengangeren.js';
 import { setUpMarket } from './market.js';
 import { buildGrandHorten } from './grand-horten.js';
 import { buildBaggerodHotel } from './baggerod-hotel.js';
+import { buildGymnasSite } from './gymnas-site.js';
+import { buildGymnas } from './gymnas.js';
 import { buildMethodistChurch } from './methodist-church.js';
 import { buildPrivateBank } from './private-bank.js';
 import { buildRedSchool } from './red-school.js';
@@ -134,6 +136,8 @@ export function buildHortenTown() {
   buildBankAtTheSquare();
   buildPrivateBank();
   buildRedSchool();
+  buildGymnas();
+  buildGymnasSite();
   buildCinema();
   buildSquareThings();
   buildFountain();
