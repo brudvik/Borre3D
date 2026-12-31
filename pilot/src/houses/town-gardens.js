@@ -10,6 +10,7 @@ import { obstacles, walkAlong } from '../core/meshes.js';
 import { groundHeight } from '../core/terrain.js';
 import { standCars } from '../outdoors/cars.js';
 import { layDryWall } from '../outdoors/dry-wall.js';
+import { slopeAlong } from '../outdoors/fences.js';
 import { createRandom } from '../core/random.js';
 import { STONE } from '../shading/masonry.js';
 import { buildHedges, createHedgeMaterial } from '../vegetation/hedges.js';
@@ -65,52 +66,59 @@ for (const [i, [line, step, high]] of [...DATA.plots.bushRows, ...ofLands('bushR
 }
 
 /**
- * One length of a fence.
+ * One length of a fence. It leans with the ground, so that it meets the next one at the post.
  *
- * @param {Object} build - builder that stands on the ground in the middle of the length
+ * @param {Object} build - builder that stands halfway between the ground at the two ends
  * @param {string} kind - `boards`, `pickets`, `rail`, `grey`, `dark`, `masonry`, `footing`, `wire`, `guards`,
  *   stones beside a road, or `capped`, pickets on a wall
  * @param {number} long - metres
  * @param {number} high - metres
+ * @param {number} rise - how much higher the ground is at the far end, in metres
  * @param {string} [colour] - of the paint, when it is not white
  */
-function addFenceLength(build, kind, long, high, colour) {
+function addFenceLength(build, kind, long, high, rise, colour) {
+  const tilt = Math.atan2(rise, long);
+  /** A part that goes the whole length: how much is added to it, height, depth, material, foot and distance out. */
+  const lean = (more, tall, deep, material, foot, out) =>
+    build.box(Math.hypot(long, rise) + more, tall, deep, material, 0, foot, out, 0, 0, tilt);
   if (kind == 'masonry') {
-    build.box(long + 0.04, high + 0.5, 0.24, STREET_WALL, 0, -0.5, 0);
-    return build.box(long + 0.04, 0.07, 0.34, whitePaint, 0, high, 0);
+    lean(0.04, high + 0.5, 0.24, STREET_WALL, -0.5, 0);
+    return lean(0.04, 0.07, 0.34, whitePaint, high, 0);
   }
   if (kind == 'capped') {
-    build.box(long + 0.04, 1.6, 0.3, RETAINING_WALL, 0, -1.55, 0);
-    build.box(long + 0.04, 0.06, 0.36, RETAINING_WALL, 0, 0.04, 0);
+    lean(0.04, 1.6, 0.3, RETAINING_WALL, -1.55, 0);
+    lean(0.04, 0.06, 0.36, RETAINING_WALL, 0.04, 0);
   }
   if (kind == 'wire') {
-    build.box(0.1, high + 0.45, 0.1, GREY_BOARDS, -long / 2, -0.4, 0);
-    for (const at of [0.35, 0.65, 0.95]) build.box(long, 0.016, 0.016, FENCE_WIRE, 0, high * at, 0.055);
+    build.box(0.1, high + 0.45, 0.1, GREY_BOARDS, -long / 2, -0.4 - rise / 2, 0);
+    for (const at of [0.35, 0.65, 0.95]) lean(0, 0.016, 0.016, FENCE_WIRE, high * at, 0.055);
     return null;
   }
   if (kind == 'guards') return build.box(0.3, high + 0.4, 0.26, foundationStone, 0, -0.4, 0);
-  if (kind == 'footing') return build.box(long + 0.04, high + 0.5, 0.45, FOOTING, 0, -0.5, 0);
+  if (kind == 'footing') return lean(0.04, high + 0.5, 0.45, FOOTING, -0.5, 0);
   const wood = colour ? paint(colour, { kind: 1 }) : kind == 'grey' ? GREY_BOARDS : whitePaint;
-  build.box(0.11, high + 0.45, 0.11, wood, -long / 2, -0.4, 0);
+  build.box(0.11, high + 0.45, 0.11, wood, -long / 2, -0.4 - rise / 2, 0);
   if (kind == 'rail') {
-    for (const at of [0.42, 0.95]) build.box(long, 0.13, 0.04, wood, 0, high * at - 0.1, 0.06);
+    for (const at of [0.42, 0.95]) lean(0, 0.13, 0.04, wood, high * at - 0.1, 0.06);
     return null;
   }
   if (kind == 'pickets' || kind == 'capped') {
-    for (const at of [0.25, high - 0.25]) build.box(long, 0.08, 0.04, wood, 0, at, 0.04);
+    for (const at of [0.25, high - 0.25]) lean(0, 0.08, 0.04, wood, at, 0.04);
     const count = Math.round(long / 0.17);
-    for (let i = 0; i < count; i++)
-      build.box(0.09, high, 0.025, wood, ((i + 0.5) / count - 0.5) * long, 0.06, 0.075);
+    for (let i = 0; i < count; i++) {
+      const along = (i + 0.5) / count - 0.5;
+      build.box(0.09, high, 0.025, wood, along * long, 0.06 + along * rise, 0.075);
+    }
     return null;
   }
   const boards = { grey: GREY_BOARDS, dark: DARK_BOARDS }[kind] ?? (colour ? wood : FENCE_BOARDS);
-  build.box(long, high - 0.06, 0.05, boards, 0, 0.04, 0.05);
-  if (kind == 'dark') return build.box(long + 0.03, 0.05, 0.12, DARK_BOARDS, 0, high, 0.03);
-  return build.box(long + 0.03, 0.05, 0.15, wood, 0, high, 0.03);
+  lean(0, high - 0.06, 0.05, boards, 0.04, 0.05);
+  if (kind == 'dark') return lean(0.03, 0.05, 0.12, DARK_BOARDS, high, 0.03);
+  return lean(0.03, 0.05, 0.15, wood, high, 0.03);
 }
 
 /**
- * Builds a fence or a wall along a line. It follows the ground in steps, as such fences do.
+ * Builds a fence or a wall along a line. It follows the ground.
  *
  * @param {Array} fence - the line in metres, the kind, the height, for `capped` and level walls of `stone` the top
  *   above the sea or null, and the colour if it is not white
@@ -125,8 +133,8 @@ function buildTownFence([line, kind, high, top, colour]) {
   walkAlong(
     line,
     (x, y, long, angle) => {
-      const build = createBuilder(x, y, top ?? groundHeight(x, y), angle, sharedTile(x, y));
-      addFenceLength(build, kind, long, high, colour);
+      const { middle, rise } = top == null ? slopeAlong(x, y, long, angle) : { middle: top, rise: 0 };
+      addFenceLength(createBuilder(x, y, middle, angle, sharedTile(x, y)), kind, long, high, rise, colour);
       obstacles.push([x, y, angle, long / 2 + 0.1, 0.35]);
     },
     kind == 'masonry' || kind == 'footing' ? 1.6 : 2.2,

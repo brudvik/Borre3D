@@ -8,11 +8,26 @@ import { state } from '../core/state.js';
 import { groundHeight } from '../core/terrain.js';
 import { layDryWall } from './dry-wall.js';
 
+/**
+ * How the ground goes under one length of a fence.
+ *
+ * @param {number} x - middle of the length, metres east of the origin
+ * @param {number} y - middle of the length, metres north of the origin
+ * @param {number} long - metres
+ * @param {number} angle - direction in radians
+ * @returns {{middle: number, rise: number}} height halfway between the ends, and how much higher the far end is
+ */
+export function slopeAlong(x, y, long, angle) {
+  const [east, north] = [(Math.cos(angle) * long) / 2, (Math.sin(angle) * long) / 2];
+  const [near, far] = [groundHeight(x - east, y - north), groundHeight(x + east, y + north)];
+  return { middle: (near + far) / 2, rise: far - near };
+}
+
 /** Paint on picket fences. The turquoise one stood around Granly skole. */
 const PICKETS = { yellow: '#c39a5c', white: '#e8e6de', turquoise: '#6fa3ae' };
 
 /**
- * Builds rail, masonry and picket fences.
+ * Builds rail, masonry and picket fences. Every length leans with the ground, so that the rails meet at the posts.
  *
  * @param {THREE.Material} whitePaint - white paint
  */
@@ -21,18 +36,23 @@ export function buildFences(whitePaint) {
     walkAlong(
       l,
       (x, y, d, r) => {
-        const z = groundHeight(x, y);
+        const { middle: z, rise } = slopeAlong(x, y, d, r);
+        const lean = (high, tall, deep, material) => {
+          const board = addBox(x, y, z + high, Math.hypot(d, rise) + 0.03, tall, deep, r, material);
+          board.rotation.set(0, r, Math.atan2(rise, d));
+        };
         if (t == 'rail') {
-          for (const q of [0.38, 0.8]) addBox(x, y, z + q, d + 0.02, 0.12, 0.04, r, whitePaint);
+          for (const q of [0.38, 0.8]) lean(q, 0.12, 0.04, whitePaint);
           addBox(x, y, z - 0.1, 0.09, h + 0.05, 0.09, r, whitePaint);
-        } else if (t == 'masonry') addBox(x, y, z - 0.3, d + 0.05, h + 0.3, 0.25, r, whitePaint);
+        } else if (t == 'masonry') lean(-0.3, h + 0.3, 0.25, whitePaint);
         else {
           const m = paint(PICKETS[t]);
-          for (const q of [0.3, h - 0.25]) addBox(x, y, z + q, d + 0.02, 0.09, 0.05, r, m);
+          for (const q of [0.3, h - 0.25]) lean(q, 0.09, 0.05, m);
           const n = Math.round(d / 0.16);
           for (let i = 0; i < n; i++) {
-            const u = ((i + 0.5) / n) * d - d / 2;
-            addBox(x + Math.cos(r) * u, y + Math.sin(r) * u, z + 0.08, 0.09, h, 0.03, r, m);
+            const u = (i + 0.5) / n - 0.5;
+            const foot = z + 0.08 + u * rise;
+            addBox(x + Math.cos(r) * u * d, y + Math.sin(r) * u * d, foot, 0.09, h, 0.03, r, m);
           }
         }
         obstacles.push([x, y, r, d / 2 + 0.1, 0.35]);
