@@ -257,7 +257,7 @@ One file for each figure of bronze or stone, in `data/sculptures`. The figures a
 `pipeline/sculpture` and cast by Blender, which is only needed to make them anew. Run this from `pilot`:
 
 ```
-blender -b --factory-startup -P pipeline/sculpture/cast.py -- leif-welding --look some-folder
+blender -b --factory-startup -P pipeline/sculpture/cast.py -- oscar-wisting --look some-folder
 ```
 
 Without names, all figures in `pipeline/sculpture/figures.json` are cast. `--look` also makes pictures of them, to hold

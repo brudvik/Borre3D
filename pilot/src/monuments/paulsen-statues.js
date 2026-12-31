@@ -1,15 +1,53 @@
 /**
- * @file Leif Welding Olsen in Triangelen, by the sculptor Carl E. Paulsen. The words are copied from postcards, and
- * the sizes are measured in them.
+ * @file Two men in bronze by the sculptor Carl E. Paulsen: Oscar Wisting with the polar dog in front of the library,
+ * and Leif Welding Olsen in Triangelen. The words are copied from postcards, and the sizes are measured in them.
  */
 import { paint } from '../core/materials.js';
 import { startHouse } from '../horten/drawn-house.js';
+import { STONE } from '../shading/masonry.js';
 import { raiseFigure } from './cast-figures.js';
 import { writeOnStone } from './stone-letters.js';
 import { layWreath, plantMonumentBed } from './wreaths.js';
 
+/** Labrador stone: the letters are polished and dark, and the ground between them is rough and lighter. */
+const LABRADOR = paint('#8b8b8c', { kind: STONE.granite, roughness: 0.7 });
+
 /** The pale granite under Welding Olsen. The newspaper called it white. */
 const PALE_GRANITE = paint('#d8d4ca', { roughness: 0.8 });
+
+/** Oscar Wisting, a quarter larger than life, on his block of labrador. */
+function raiseWisting() {
+  const { build, box } = startHouse('HORTEN-388');
+  const [step, high, wide] = [0.32, 1.42, 1.28];
+  build.box(1.68, step + 0.5, 1.6, LABRADOR, 0, -0.5, 0);
+  build.box(wide, high, 1.2, LABRADOR, 0, step, 0);
+  writeOnStone(
+    build,
+    {
+      wide: 0.84,
+      high: 0.9,
+      at: [0, step + high - 0.615, 0.603],
+      frame: 0.028,
+      font: '700 # "Arial Narrow",Arial',
+    },
+    [
+      ['OSCAR', 0.122, 0.092, 0.32],
+      ['WISTING', 0.258, 0.122, 0.64],
+      ['1871 — 1936', 0.394, 0.062, 0.41],
+      ['SYDPOLEN - 1911', 0.514, 0.052, 0.45],
+      ['N.O.PASSASJEN - 1918 - 20', 0.606, 0.052, 0.72],
+      ['MAUD - FERDEN - 1921 - 25', 0.696, 0.052, 0.72],
+      ['NORDPOLEN - 1926', 0.788, 0.052, 0.53],
+    ],
+  );
+  const [x, y, angle, , , base] = box;
+  // the slab of bronze reaches farther to the side of the dog
+  const aside = 0.0875;
+  const spot = [x + Math.cos(angle) * aside, y + Math.sin(angle) * aside, base + step + high];
+  raiseFigure('oscar-wisting', spot, angle, 1.25);
+  layWreath(build, [0.34, 0, 0.98], 0);
+  build.obstruct(0, 0, 0.9, 0.86);
+}
 
 /** Leif Welding Olsen on his tall, pale stone. */
 function raiseWelding() {
@@ -44,8 +82,9 @@ function raiseWelding() {
 }
 
 /**
- * Builds the statue.
+ * Builds the two statues.
  */
 export function raisePaulsenStatues() {
+  raiseWisting();
   raiseWelding();
 }

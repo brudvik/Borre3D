@@ -1,3 +1,4 @@
 {
+  "oscar-wisting": { "file": "wisting", "face": [0, 1.65, 0, 1.0] },
   "leif-welding": { "file": "welding", "face": [0.04, 1.78, 0, 1.0] }
 }
