@@ -40,10 +40,10 @@ def _corners(box, margin=0., shift=(0, 0)):
             for u, v in ((1, 1), (1, -1), (-1, -1), (-1, 1))]
 
 
-def hidden_by_houses(folder, canvas):
-    """Where the photo shows a house of a folder in ``data``, or its shadow."""
+def hidden_by_houses(folder, canvas, simple=()):
+    """Where the photo shows a house of a folder in ``data``, or a simple one, or its shadow."""
     boxes = [building["box"] for file in sorted((DATA / folder).glob("*.json"))
-             for building in read_json(file)["buildings"]]
+             for building in read_json(file)["buildings"]] + list(simple)
     cast = [_corners(box, 1.5, (SHADOW[0] * box[6] * part, SHADOW[1] * box[6] * part))
             for box in boxes for part in (.35, .7, 1)]
     return canvas.draw_polygons([_corners(box, 2.5) for box in boxes] + cast) > 127

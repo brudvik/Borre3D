@@ -1,0 +1,78 @@
+{
+  "id": "HORTEN-384",
+  "title": "Ryes Auto Service, FINA-stasjonen på Apenes",
+  "facts": [
+    "Ryes Auto Service solgte FINA-bensin ved veien mot Falkensten. I oktober 1960 annonserte firmaet med «Bilutleie. Ryes Auto Service, FINA bensinstasjon, Apenes»",
+    "Huset er bygd inn i en skråning. Garasjene i første etasje åpner seg mot veien, og andre etasje har store åpninger mot plassen på oversiden, der det sto biler i 1960",
+    "På fargebildet fra juli 1960 er pumpene blå, portene mørkerøde og veggene hvite. To høye lamper bøyer seg ut over pumpene",
+    "Flyfotoet fra 18. mai 1964 viser to rekker med pumper og lamper. Bildet fra 1960 viser bare den innerste",
+    "Handelskalenderen har firmaet blant bensinstasjonene i Horten. Det annonserte fremdeles i 1965"
+  ],
+  "address": "Falkenstensveien 31",
+  "property": "Apenes",
+  "sources": [
+    "Fargefoto fra lufta, 19. juli 1960 (Widerøe 002408, Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/caea62ac771c5bf5b20378456061b7fc): fasaden mot veien, fargene, pumpene og lampene",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no): plass, mål, pumperekkene og veiene omkring",
+    "Annonser i Gjengangeren 28. oktober 1960, 22. august 1961, 11. desember 1963, 28. juli 1964 og 2. oktober 1965 (nb.no)",
+    "Norges handelskalender, «Bensinstasjoner» under Horten (nb.no)",
+    "Kartverkets høydedata (CC BY 4.0): bakken omkring"
+  ],
+  "missing": [
+    "Hva som sto på skiltene. Bildet fra 1960 viser et hvitt, rundt skilt på den ene lampen, men bokstavene kan ikke leses. FINA er skrevet på det fordi annonsene bruker navnet",
+    "Hvor mange pumper som sto i den ytterste rekken. Det er antatt to, i samme blå farge som i 1960",
+    "Når stasjonen ble bygd, og når den ble revet",
+    "Baksiden av huset og veggen mot nordvest. De er tegnet uten vinduer",
+    "Hva de små tingene på plassen bak var. De er tegnet som oljefat",
+    "Høyden er regnet ut fra bildet fra 1960, og er usikker"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [158.2, 4946.9, -0.82, 17.9, 10.7, 7.5, 7.7],
+      "base": 27.2,
+      "shape": "flat",
+      "wall": "#e9e7de",
+      "roof": "#c9c5b8",
+      "parts": {
+        "plinth": 0.1,
+        "wallKind": 5,
+        "chimneys": [[-0.9, 4.5, "brick"]],
+        "flat": { "edge": "#e6e1d3", "high": 0.3, "over": 0.35 },
+        "fronts": {
+          "l-1": {
+            "floors": [[4.5, 1.7, 1.7, [1.9, 5.4, 8.95, 12.5, 16.1]]],
+            "frame": "#d9d8d0",
+            "canopies": [[0, 17.9, 3.2, 0.22, "#e3ddcd"]],
+            "shop": {
+              "high": 3.05,
+              "wood": "#6b2630",
+              "openings": [
+                ["P", 3.6, 6.7, 0],
+                ["P", 7.2, 10.3, 0],
+                ["P", 10.8, 13.9, 0],
+                ["D", 14.4, 15.4]
+              ]
+            }
+          },
+          "g1": {},
+          "g-1": {},
+          "l1": {}
+        }
+      }
+    },
+    {
+      "box": [150.2, 4939.2, -0.82, 10.9, 11, 7.5, 7.7],
+      "base": 27.2,
+      "shape": "flat",
+      "wall": "#e9e7de",
+      "roof": "#c9c5b8",
+      "parts": {
+        "plinth": 0.1,
+        "wallKind": 5,
+        "chimneys": [],
+        "flat": { "edge": "#e6e1d3", "high": 0.3, "over": 0.35 },
+        "fronts": { "l-1": {}, "g1": {}, "g-1": {}, "l1": {} }
+      }
+    }
+  ]
+}

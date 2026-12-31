@@ -49,9 +49,7 @@ const DATA_FILES = [
   'bastoy-land',
   'lystlunden-land',
   'hospital-land',
-  'semb-land',
-  'glenne-land',
-  'solhoiden-land',
+  ...['semb-land', 'glenne-land', 'solhoiden-land', 'apenes-land'],
   'old-oaks',
 ];
 
@@ -94,7 +92,7 @@ const GROUND = [
   ...['bastoy9', 'bastoy10', 'bastoy11', 'bastoy12'],
   ...['lystlunden1', 'lystlunden2', 'lystlunden3', 'kanalen1', 'kanalen2', 'kanalen3'],
   ...['semb1', 'semb2', 'semb3', 'semb4', 'semb5', 'glenne1', 'glenne2', 'glenne3'],
-  ...['solhoiden1', 'solhoiden-wide', 'sykehuset1'],
+  ...['solhoiden1', 'solhoiden-wide', 'sykehuset1', 'apenes1'],
   ...['south1', 'south2', 'south3', 'south4', 'south5', 'south6', 'shore1', 'aasgaardstrand-wide'],
   ...['aasgaardstrand1', 'aasgaardstrand2', 'aasgaardstrand3', 'aasgaardstrand4'],
   ...['aasgaardstrand5', 'aasgaardstrand6', 'aasgaardstrand7', 'aasgaardstrand8'],

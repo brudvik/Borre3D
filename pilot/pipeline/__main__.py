@@ -38,6 +38,7 @@ STEPS = [
     ("semb", "semb", "data/semb-land.json and the ground textures around Semb hovedgård"),
     ("glenne", "glenne", "data/glenne-land.json and the ground textures from Glenne to Gannestad"),
     ("solhoiden", "solhoiden", "data/solhoiden-land.json and the ground textures around Solhøiden"),
+    ("apenes", "apenes", "data/apenes-land.json and the ground texture around the petrol station at Apenes"),
     ("churchyard", "churchyard", "data/churchyard.json, the graves around Borre church"),
     ("old-oaks", "old_oaks", "data/old-oaks.json, the oldest oaks as they were in 1964"),
     ("register", "register", "data/register.json and husregister.csv"),

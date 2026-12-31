@@ -29,19 +29,27 @@ export const SCENE = DATA.scene;
 SCENE.westTiles.push(DATA.east.harbour);
 
 /**
- * Skoppum, Bastøy, Lystlunden, the hospital, Semb, Glenne and Solhøiden have files of their own with the ground, the
- * trees and what stands along the roads.
+ * Skoppum, Bastøy, Lystlunden, the hospital, Semb, Glenne, Solhøiden and Apenes have files of their own with the
+ * ground, the trees and what stands along the roads.
  */
-export const LANDS = ['skoppum', 'bastoy', 'lystlunden', 'hospital', 'semb', 'glenne', 'solhoiden'].map(
-  (name) => DATA[`${name}-land`],
-);
+export const LANDS = [
+  'skoppum',
+  'bastoy',
+  'lystlunden',
+  'hospital',
+  'semb',
+  'glenne',
+  'solhoiden',
+  'apenes',
+].map((name) => DATA[`${name}-land`]);
 
-for (const { tiles, bridges, ponds, bushes = [] } of LANDS) {
+for (const { tiles, bridges, ponds, bushes = [], houses = [] } of LANDS) {
   // the fine tiles come first, since the first tile that covers a point is used
   SCENE.westTiles.unshift(...tiles);
   SCENE.bridges.push(...bridges);
   SCENE.ponds.push(...ponds);
   SCENE.bushes.push(...bushes);
+  SCENE.farHouses.push(...houses);
 }
 
 /** A full turn in radians. */

@@ -220,6 +220,13 @@ The hill between Skoppum and Nykirke with Solhøiden Turisthytte, made by the st
 for what is seen from there: `HILL_COUNTRY` in `src/core/terrain.js`. Nobody can walk on it. Run the step again after a
 change in `data/nykirke` that adds, moves or removes a building.
 
+## apenes-land.json
+
+The land around the petrol station at Apenes, made by the step `apenes` from the aerial photo of 1964, the laser heights
+of today and `pipeline/config/apenes.json`. `houses` are simple houses, as `farHouses` in `scene.json`, and the rest is as
+in `glenne-land.json`. The step also changes `wideTerrain` in `scene.json`: it takes away the wood that lay as higher
+ground over the gardens. Run it again after the step `landscape`.
+
 ## churchyard.json
 
 The graves around Borre church, from the step `churchyard` and `pipeline/config/churchyard.json`. `stones` are `[x, y]`,
