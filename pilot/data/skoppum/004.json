@@ -2,11 +2,15 @@
   "id": "SKOPPUM-004",
   "title": "E. Vermelid, kolonial",
   "facts": [
-    "Butikken til E. Vermelid, som begynte her i 1945",
-    "Huset har glassveranda i to etasjer mot veien, to store butikkvinduer og et lavt tilbygg med flatt tak",
-    "Gjengangeren har annonser for butikken i juni 1957. Det er fortsatt forretning her"
+    "Kolonialforretning fra 1946, og selvbetjening senest våren 1963. Telefonen var 7350",
+    "Huset har glassveranda i to etasjer mot veien, og butikken hadde to store vinduer med døra imellom. Det nordligste vinduet sitter i det lave tilbygget med flatt tak",
+    "I april 1964 solgte Vermelid gjødsel for 28 kroner sekken, fritt tilkjørt. I mars ble butikken foreslått for bevilling til å selge øl",
+    "Det er fortsatt forretning her"
   ],
   "sources": [
+    "Norges handelskalender 1964/65, s. 1262 (Nasjonalbiblioteket)",
+    "Tønsbergs Blad 20. april 1963, s. 19, og 10. mars 1964, s. 6",
+    "Gjengangeren 20. april 1964, s. 5",
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
     "Skråfoto fra Widerøe, 20. juni 1951 (32471, Nasjonalbiblioteket, falt i det fri)",
     "Skråfoto fra Widerøe, 17. september 1956 (104657, Nasjonalbiblioteket, falt i det fri)",
@@ -14,7 +18,11 @@
     "Bygdeboka «Skoppum fram til 1970» (lest, ikke gjengitt)",
     "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
   ],
-  "missing": ["Veggen mot vest", "Ordlyden på skiltet, og fargene"],
+  "missing": [
+    "Om fronten fra 1956 ble bygd om da butikken fikk selvbetjening",
+    "Ordlyden på skiltet, og fargene",
+    "Veggen mot vest"
+  ],
   "basis": "photo",
   "colours": "Lyst hus med mørkt tak",
   "address": "Stasjonsveien 1",
@@ -37,11 +45,12 @@
             "eave": 5.5,
             "ridge": 7.3,
             "features": [
-              ["G", 0.27, 3.5, 1.7, 1.5],
-              ["G", 0.73, 3.5, 1.7, 1.5],
-              ["G", 0.2, 1, 1.1, 1.5],
+              ["T", 0.18, 3.45, 1.15, 1.6],
+              ["T", 0.5, 3.45, 1.15, 1.6],
+              ["T", 0.82, 3.45, 1.15, 1.6],
+              ["T", 0.18, 1, 1.15, 1.6],
               ["D", 0.5, 0.5],
-              ["G", 0.8, 1, 1.1, 1.5]
+              ["T", 0.82, 1, 1.15, 1.6]
             ]
           }
         ],
@@ -56,20 +65,45 @@
             "low": 2.4,
             "roof": "lean",
             "roofColour": "#aca9a1",
-            "features": [["D", 0.3, 0.3], ["k", 0.7, 1.4]]
+            "features": [
+              ["D", 0.3, 0.3],
+              ["k", 0.7, 1.4]
+            ]
           }
-        ]
+        ],
+        "fronts": {
+          "l1": {
+            "hasFeatures": true,
+            "shop": {
+              "high": 2.9,
+              "wood": "#e9e5d8",
+              "openings": [
+                ["W", 9.9, 12.2, 1, "food"],
+                ["D", 12.75, 13.75]
+              ]
+            }
+          }
+        }
       },
       "walls": {
         "l1": [
-          ["T", 0.07, 1, 0.9, 1.5],
-          ["T", 0.17, 1, 0.9, 1.5],
-          ["G", 0.68, 0.6, 2.3, 1.9],
-          ["G", 0.88, 0.6, 2.3, 1.9]
+          ["T", 0.09, 1, 0.95, 1.6],
+          ["T", 0.215, 1, 0.9, 1.6]
         ],
-        "g1": [["T", 0.36, 4.5, 1.1, 1.3], ["T", 0.62, 4.5, 1.1, 1.3]],
-        "g-1": [["T", 0.3, 1], ["T", 0.7, 1], ["T", 0.5, 4.5, 1.1, 1.3]],
-        "l-1": [["T", 0.15, 1], ["T", 0.85, 1], ["T", 0.3, 1]]
+        "g1": [
+          ["T", 0.36, 4.5, 1.1, 1.3],
+          ["T", 0.62, 4.5, 1.1, 1.3]
+        ],
+        "g-1": [
+          ["T", 0.3, 1],
+          ["T", 0.7, 1],
+          ["T", 0.5, 4.5, 1.1, 1.3]
+        ],
+        "l-1": [
+          ["T", 0.15, 1],
+          ["T", 0.85, 1],
+          ["T", 0.3, 1]
+        ]
       }
     },
     {
@@ -77,10 +111,22 @@
       "shape": "flat",
       "wall": "#e4dfcf",
       "roof": "#aca9a1",
-      "parts": { "flat": {"edge": "#efece2", "high": 0.45, "over": 0.2}, "plinth": 0.4, "chimneys": [] },
+      "parts": {
+        "flat": { "edge": "#efece2", "high": 0.45, "over": 0.2 },
+        "plinth": 0.4,
+        "chimneys": [],
+        "fronts": {
+          "g1": {
+            "shop": { "high": 2.7, "wood": "#e9e5d8", "openings": [["W", 0.35, 2.75, 0.85, "food"]] },
+            "signs": [["", 3.3, 4.2, 1.1, 0.9, "#efece2", "#8a857a"]]
+          }
+        }
+      },
       "walls": {
-        "g1": [["G", 0.5, 0.7, 2.6, 1.7]],
-        "l-1": [["D", 0.3, 0.3], ["k", 0.7, 1.5]],
+        "l-1": [
+          ["D", 0.3, 0.3],
+          ["k", 0.7, 1.5]
+        ],
         "l1": [],
         "g-1": []
       }
@@ -89,7 +135,16 @@
   "garden": {
     "cars": [[-2677.9, 604.5, "car", "#6d7a80", 80]],
     "poles": [[-2644.3, 619.6, 9]],
-    "hedges": [[[[-2682.9, 604], [-2689.4, 603.6]], 1, 0.8]]
+    "hedges": [
+      [
+        [
+          [-2682.9, 604],
+          [-2689.4, 603.6]
+        ],
+        1,
+        0.8
+      ]
+    ]
   },
   "replaces": [[-2688, 616]]
 }
