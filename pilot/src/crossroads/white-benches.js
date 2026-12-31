@@ -27,12 +27,12 @@ const BACK_SLATS = [0.54, 0.66, 0.78].map((y) => [-0.2 - (y - 0.45) * 0.26, y]);
 const LEAN = 0.254;
 
 /**
- * Builds one bench.
+ * Builds one bench of this kind.
  *
- * @param {number[]} place - from WHITE_BENCHES
+ * @param {number[]} place - metres east and north, and the direction along the seat in radians
  * @param {THREE.Material} white - paint
  */
-function buildWhiteBench([x, y, angle], white) {
+export function buildWhiteBench([x, y, angle], white) {
   const build = createBuilder(x, y, groundHeight(x, y), angle);
   for (const [v, h] of SEAT_SLATS) build.box(BENCH_LONG, 0.028, 0.075, white, 0, h, -v, 0.1);
   for (const [v, h] of BACK_SLATS) build.box(BENCH_LONG, 0.095, 0.024, white, 0, h, -v, LEAN);

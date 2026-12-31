@@ -70,7 +70,7 @@ export function plantMonumentBed(build, inner, outer, isRound = false) {
   const soil = isRound
     ? new THREE.CylinderGeometry(outer, outer + 0.12, 0.3, 28)
     : new THREE.BoxGeometry(outer * 2, 0.3, outer * 2);
-  build.add(soil, wreathPaint('soil'), 0, -0.1, 0);
+  build.add(soil, wreathPaint('soil'), 0, -0.14, 0);
   for (let i = 0; i < outer * outer * 150; i++) {
     const [X, Z] = [(random() * 2 - 1) * outer, (random() * 2 - 1) * outer];
     const isInStone = Math.max(Math.abs(X), Math.abs(Z)) < inner + 0.08;

@@ -9,6 +9,7 @@ import { buildHospital } from '../hospital/hospital.js';
 import { buildNursesHome } from '../hospital/nurses-home.js';
 import { sharedTile } from '../houses/house-types.js';
 import { standCars } from '../outdoors/cars.js';
+import { raiseAppell } from '../monuments/appell.js';
 import { raisePaulsenStatues } from '../monuments/paulsen-statues.js';
 import { buildApenesStation } from './apenes-station.js';
 import { buildBilhuset } from './bilhuset.js';
@@ -140,6 +141,7 @@ export function buildHortenTown() {
   buildGymnas();
   buildGymnasSite();
   raisePaulsenStatues();
+  raiseAppell();
   buildCinema();
   buildSquareThings();
   buildFountain();

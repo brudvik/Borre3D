@@ -10,6 +10,7 @@ import { drawTownWindow, drawingBoard } from '../houses/front-board.js';
 import { hangLetters } from '../houses/letters.js';
 import { DOOR_GLASS, drawAwning, drawShop, hangShopSign } from '../houses/street-shops.js';
 import { boxHouse, startHouse } from './drawn-house.js';
+import { growClimber } from '../semb/manor-climbers.js';
 
 /** Sky, hill or figure, and lettering of the posters. */
 const FILM_POSTERS = [
@@ -145,6 +146,18 @@ function outerBoard({ box, point, ...board }, out) {
   };
 }
 
+/** The plants on the wall to the south-east: metres from its middle, width and height. */
+const CINEMA_CREEPER = [
+  [10.4, 5.4, 9.6],
+  [7.6, 5.8, 10.2],
+  [4.9, 6, 9.9],
+  [2.2, 5.8, 10.3],
+  [-0.4, 6, 9.7],
+  [-3.2, 6.2, 10.1],
+  [-5.8, 5.6, 9.2],
+  [-8.6, 5, 7.6],
+];
+
 /**
  * Builds the cinema.
  */
@@ -165,6 +178,9 @@ export function buildCinema() {
   }
   const side = drawingBoard(hall, 'g1');
   for (const at of [5, 18]) side.box(at, at + 1.7, 0.05, 2.4, 0.08, paint('#5a3a28', { kind: 1 }), 0.03);
+  // Virginia creeper covers nearly all of the wall towards the monument. In May the leaves are small
+  for (const [at, wide, high] of CINEMA_CREEPER)
+    growClimber(hall.build, 'g', [at, 0, hall.length / 2], [wide, high], 1);
   for (const sill of [1.1, 4.5])
     drawTownWindow(drawingBoard(front, 'g-1'), [4.7, sill, 1.6, 1.4], 'plain', concrete);
   front.build.add(

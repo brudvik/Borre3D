@@ -5,10 +5,11 @@ The statues and memorials that stood in May 1964, what they are drawn from, and 
 [Hortenleksikon](https://hortenleksikon.min-sky.org), CC BY-SA 4.0; all its articles on the monuments are by Jan Ingar
 Hansen. The figures are shaped in Blender after the photographs, as told in [DATA.md](DATA.md#sculptures).
 
-| Number     | Monument                            | Looks from          | Place from                   | Assumed                        |
-| ---------- | ----------------------------------- | ------------------- | ---------------------------- | ------------------------------ |
-| HORTEN-387 | Leif Welding Olsen, C. E. Paulsen   | Postcards by Mittet | Aerial photo of 18 May 1964  | The back, the bed, the wreath  |
-| HORTEN-388 | Oscar Wisting with his dog, Paulsen | Two postcards       | His shadow in the same photo | The back, the size, the wreath |
+| Number     | Monument                                  | Looks from              | Place from                         | Assumed                           |
+| ---------- | ----------------------------------------- | ----------------------- | ---------------------------------- | --------------------------------- |
+| HORTEN-032 | «Appell», the fallen of the town, O. Hilt | Two postcards by Mittet | The postcards and the aerial photo | The back, the flowers, the wreath |
+| HORTEN-387 | Leif Welding Olsen, C. E. Paulsen         | Postcards by Mittet     | Aerial photo of 18 May 1964        | The back, the bed, the wreath     |
+| HORTEN-388 | Oscar Wisting with his dog, Paulsen       | Two postcards           | His shadow in the same photo       | The back, the size, the wreath    |
 
 ## The wreaths
 
@@ -16,6 +17,19 @@ The monuments had wreaths every 17 May, the day before the day of the model. The
 in order (GJ 16 May 1959, p. 6, and 15 May 1962, p. 6). In 1962: the fallen officers at Sjømilitære Samfund at eight
 o'clock, Wisting at eight, Welding at 8.15, the stone at Apenes at 8.35, the fallen of Sjømilitære Korps at nine, and the
 fallen of the town at 10.15. The programme of 1964 has not been found, so the wreaths in the model are assumed.
+
+## HORTEN-032, «Appell»
+
+- **The words and the 104 names** are read from the negative of a [postcard by Mittet](https://www.nb.no/items/1766c27ab38f1c1409fd45f94f0ce59f)
+  from the 1950s, and compared with the list at
+  [Lokalhistoriewiki](https://lokalhistoriewiki.no/wiki/Krigsminnesmerket_ved_Horten_kino). The list has Karl Luis
+  Johansen and Nils Bjarne Aas, but the stone has Karl Luis Jørgensen and Nils Bjarne Aass. Odd Steen Gabrielsen is in the
+  list and not on the postcard.
+- **The place** is worked out from the postcard: the statue stands about 15 metres in front of the wall of the cinema, and
+  the stones five metres behind her. Two bright spots in the aerial photo of 1964 fit, one of them with a long shadow. The
+  model had it ten metres farther north before.
+- **The history** is from Lokalhistoriewiki and from HL,
+  «[Appell – minnebauta for de falne](https://hortenleksikon.min-sky.org/artikkel/appell-minne-bauta-for-de-falne)».
 
 ## HORTEN-387, Leif Welding Olsen
 

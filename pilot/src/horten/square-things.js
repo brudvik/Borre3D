@@ -1,12 +1,11 @@
 /**
- * @file The small things around Torget and in Lystlunden: the kiosk, the war memorial, the bust with its flower bed,
- * and the music pavilion.
+ * @file The small things around Torget and in Lystlunden: the kiosk, the bust with its flower bed, and the music
+ * pavilion.
  *
  * The kiosk is from aerial photos of 1964. The place of the pavilion is from the photo of 1954, and what it looked like
  * from a colour photo of 1958.
  */
-import { signTexture } from '../core/building-parts.js';
-import { paint, standardMaterial } from '../core/materials.js';
+import { paint } from '../core/materials.js';
 import { createRandom } from '../core/random.js';
 import { shopGlass } from '../houses/shop-display.js';
 import { startHouse } from './drawn-house.js';
@@ -31,40 +30,6 @@ function buildSquareKiosk() {
   build.box(length - 0.9, 0.05, 0.4, trim, 0, 0.98, front + 0.16);
   build.box(0.8, 1.95, 0.05, paint('#6b4a35', { kind: 1 }), 0.5, 0.05, -front - 0.01);
   build.obstruct(0, 0, length / 2 + 0.2, width / 2 + 0.2);
-}
-
-/** «Appell»: a woman of bronze who calls out, on a plinth between two plates with names. */
-function buildAppell() {
-  const { build } = startHouse('HORTEN-032');
-  build.box(3.8, 1.2, 2.4, GRANITE, 0, -1.1, 0);
-  build.box(1.1, 1.5, 1.1, GRANITE, 0, 0.1, 0);
-  for (const X of [-1.4, 1.4]) {
-    build.box(0.9, 1.1, 0.24, GRANITE, X, 0.1, 0.3);
-    build.box(0.74, 0.86, 0.03, paint('#55524d', { roughness: 0.5 }), X, 0.24, 0.43);
-  }
-  const text = standardMaterial({
-    map: signTexture('ALT FOR NORGE', '#8f8c86', '#3a3835', 512, 96, '600 54px Georgia,serif'),
-  });
-  build.add(new THREE.PlaneGeometry(0.95, 0.18), text, 0, 1.2, 0.56);
-  const outline = [
-    [0.3, 0],
-    [0.27, 0.35],
-    [0.2, 0.75],
-    [0.21, 0.95],
-    [0.15, 1.12],
-    [0.2, 1.38],
-    [0.17, 1.5],
-    [0.06, 1.55],
-    [0.055, 1.62],
-  ].map(([r, y]) => new THREE.Vector2(r, y));
-  build.add(new THREE.LatheGeometry(outline, 16), BRONZE, 0, 1.6, 0);
-  build.add(new THREE.SphereGeometry(0.12, 14, 10), BRONZE, 0, 3.32, 0.02);
-  build.add(new THREE.SphereGeometry(0.075, 10, 8), BRONZE, 0, 3.27, -0.1);
-  // one arm lifted to the mouth, and the other along the body
-  build.add(new THREE.CylinderGeometry(0.045, 0.05, 0.4, 8), BRONZE, 0.23, 2.98, 0.06, 0.5, 0, 0.5);
-  build.add(new THREE.CylinderGeometry(0.04, 0.045, 0.34, 8), BRONZE, 0.2, 3.14, 0.18, 0.6, 0, -0.7);
-  build.add(new THREE.CylinderGeometry(0.045, 0.05, 0.75, 8), BRONZE, -0.25, 2.72, 0, 0, 0, -0.12);
-  build.obstruct(0, 0, 2, 1.3);
 }
 
 /** A dark bust on a plinth, with a low wall and a bed of red, white and pink flowers. */
@@ -135,7 +100,6 @@ function buildMusicPavilion() {
  */
 export function buildSquareThings() {
   buildSquareKiosk();
-  buildAppell();
   buildBust();
   buildMusicPavilion();
 }

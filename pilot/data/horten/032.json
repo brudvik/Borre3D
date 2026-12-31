@@ -1,30 +1,35 @@
 {
   "id": "HORTEN-032",
-  "title": "Minnesmerket for de falne",
+  "title": "«Appell», minnesmerket over de falne",
   "facts": [
-    "Skulpturen «Appell» av Odd Hilt: en kvinne i bronse på en sokkel av granitt med ordene «Alt for Norge», og to plater med navn",
-    "Ved Torggata",
-    "Den ble avduket 10. september 1950 i det lille parkanlegget ved kinoen"
+    "Skulpturen «Appell» av Odd Hilt (1915–1986): en ung kvinne i sommerkjole som strekker ut armen. Hun er av bronse og står barbeint på en blokk av granitt med ordene «ALT FOR NORGE»",
+    "På de to stenene bak henne: «FALT FOR SITT LAND 1940 – 1945», og 104 navn i alfabetisk rekkefølge. Gå nær, så kan de leses",
+    "Avduket 10. september 1950 i det lille parkanlegget ved kinoen",
+    "Tre billedhuggere konkurrerte om oppdraget: Asbjørg Borgfeldt, Dyre Vaa og Odd Hilt. Prisen var 40 000 kroner",
+    "Støpt hos Kristiania Kunst & Metallstøperi. Sokkelen og navnestenene er fra N.S. Beer & Co. i Fredrikstad",
+    "Leif Welding Olsen, den første som falt, står ikke her. Han har sin egen statue (HORTEN-387)",
+    "Hver 17. mai ble det lagt krans her. I 1962 var det klokka 10.15",
+    "Veggen på kinoen bak var dekket av villvin, og på hver side sto en flaggstang",
+    "Tegnet etter Mittets postkort fra 1950-årene, og formet i Blender. Navnene er lest rett av negativet. Plassen er regnet ut fra kortet og flyfotoet fra 18. mai 1964"
   ],
   "sources": [
-    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
-    "Hortenleksikon: «Appell – minnebauta for de falne» (https://hortenleksikon.min-sky.org/artikkel/appell-minne-bauta-for-de-falne)"
+    "Postkort fra Mittet & Co. (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/1766c27ab38f1c1409fd45f94f0ce59f og https://www.nb.no/items/2292a128bb42768661fc7b55f190e15b)",
+    "Lokalhistoriewiki: «Krigsminnesmerket ved Horten kino» (https://lokalhistoriewiki.no/wiki/Krigsminnesmerket_ved_Horten_kino)",
+    "Hortenleksikon: «Appell – minnebauta for de falne» (Jan Ingar Hansen, CC BY-SA 4.0, https://hortenleksikon.min-sky.org/artikkel/appell-minne-bauta-for-de-falne)",
+    "Gjengangeren 15. mai 1962, s. 6 (nb.no)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
   ],
   "missing": [
-    "Hvor i parken den sto. Plassen og formen i modellen er omtrentlige"
+    "I dag står det også et navn til på stenene, Odd Steen Gabrielsen. Det er ikke på postkortet, og når det kom til, er ikke funnet",
+    "Plassen til den høyre stenen, benkene og flaggstengene kan bomme med en meter",
+    "Baksiden av figuren og fargene på blomstene er antatt",
+    "Kransen er antatt: programmet for 17. mai 1964 er ikke funnet"
   ],
   "basis": "drawn",
+  "from": "1950-09-10",
   "buildings": [
     {
-      "box": [
-        1780.5,
-        3744.5,
-        -0.733,
-        2,
-        1.6,
-        3.4,
-        3.6
-      ],
+      "box": [1780.1, 3735.1, 0.847, 1.4, 1.4, 2.9, 3],
       "shape": "flat",
       "wall": "#8f8c86",
       "roof": "#8f8c86",
