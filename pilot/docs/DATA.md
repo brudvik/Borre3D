@@ -228,6 +228,13 @@ of today and `pipeline/config/apenes.json`. `houses` are simple houses, as `farH
 in `glenne-land.json`. The step also changes `wideTerrain` in `scene.json`: it takes away the wood that lay as higher
 ground over the gardens. Run it again after the step `landscape`.
 
+## langgrunn-land.json
+
+The land around the seamen's school at Langgrunn, made by the step `langgrunn` from the aerial photo of 1964, the laser
+heights of today and `pipeline/config/langgrunn.json`, with the same keys as `glenne-land.json`. In the settings, `sea` is
+the water of 1964, `changedSince` where a harbour and new houses were built later, `stony` the rocks along the shore, and
+`young` where the trees are low. Run it again after a change in `data/langgrunn` that adds, moves or removes a building.
+
 ## churchyard.json
 
 The graves around Borre church, from the step `churchyard` and `pipeline/config/churchyard.json`. `stones` are `[x, y]`,
