@@ -1,0 +1,78 @@
+{
+  "id": "BORRE-069",
+  "title": "Bolighus",
+  "facts": [
+    "Hvitt hus med rødbrunt tegltak, to piper og takoppbygg med skodder mot hagen. Høy hekk skjermer mot hovedveien"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes flyfoto nr. 141623 fra 27. august 1963 (Nasjonalbiblioteket)",
+    "Widerøes fargebilder nr. 2594 og 2595 fra 19. juli 1960",
+    "Widerøes fargefoto nr. 136524 fra 14. juli 1964 (Nasjonalbiblioteket)",
+    "Dagens bygningsomriss (OpenStreetMap)"
+  ],
+  "missing": [
+    "Hvem som bodde her rundt 1960",
+    "Når huset ble bygd",
+    "Bilder fra bakken",
+    "Sidene mot nord og vest"
+  ],
+  "basis": "photo",
+  "address": "Raveien 3",
+  "property": "13/3",
+  "buildings": [
+    {
+      "box": [-79.1, -99.2, 0.978, 12.6, 8.2, 4.22, 9.36],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "redBrown",
+      "isOld": true,
+      "parts": {
+        "raised": [
+          {
+            "from": -4.27,
+            "to": 4.27,
+            "eave": 6.45
+          }
+        ],
+        "chimneys": [
+          [-2.4, 0, "dark"],
+          [2.4, 0, "dark"]
+        ],
+        "plinth": 0.6
+      },
+      "walls": {
+        "l1": [
+          ["Y", 0.28, 4.45, 0.62, 1.1],
+          ["Y", 0.485, 4.45, 0.62, 1.1],
+          ["Y", 0.71, 4.45, 0.62, 1.1],
+          ["T", 0.16, 1.1, 1.4, 1.7],
+          ["T", 0.5, 1.1, 1.4, 1.7],
+          ["T", 0.81, 1.1, 1.4, 1.7],
+          ["K", 0.52, 0.1],
+          ["K", 0.72, 0.1]
+        ],
+        "g-1": [
+          ["T", 0.29, 1],
+          ["T", 0.73, 1],
+          ["T", 0.3, 4.35, 0.95, 1.45],
+          ["T", 0.68, 4.35, 0.95, 1.45],
+          ["k", 0.5, 6.9]
+        ],
+        "g1": [
+          ["T", 0.29, 1, 1, 1.5],
+          ["T", 0.73, 1, 1, 1.5],
+          ["T", 0.3, 4.35, 0.95, 1.45],
+          ["T", 0.68, 4.35, 0.95, 1.45],
+          ["k", 0.5, 6.9]
+        ],
+        "l-1": [
+          ["T", 0.12, 1.1, 1.1, 1.5],
+          ["T", 0.35, 1.1, 1.1, 1.5],
+          ["B", 0.6, 0.4],
+          ["T", 0.86, 1.1, 1.1, 1.5]
+        ]
+      }
+    }
+  ]
+}
