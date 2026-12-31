@@ -1,0 +1,70 @@
+{
+  "id": "BORRE-147",
+  "title": "Bolighus",
+  "facts": [
+    "Hvitt hus i to deler: en høy del i vest og en lavere i øst, begge med lyst tak",
+    "Den store fløyen mot nord er nyere og er ikke med. Plass, størrelse og takform er målt i flyfotoet fra mai 1964 og rettet etter dagens kart. Fasadene er ikke synlige på noe bilde vi har, så vinduene og fargene er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Dagens bygningsomriss (OpenStreetMap)"
+  ],
+  "missing": [
+    "Hvem som bodde her rundt 1960",
+    "Når huset ble bygd",
+    "Bilder fra bakken",
+    "Vinduer, dører og farger"
+  ],
+  "basis": "photo",
+  "address": "Sandeveien 20A",
+  "property": "13/34",
+  "buildings": [
+    {
+      "box": [-415.3, 1.3, 0.08, 8.6, 8.4, 3.9, 7.2],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "lightGrey",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0, 0, "brick"]]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.2, 1.05, 1.2, 1.15],
+          ["F", 0.8, 1.05, 1.2, 1.15],
+          ["D", 0.5, 0.3]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.05, 1.2, 1.15],
+          ["F", 0.5, 1.05, 1.2, 1.15],
+          ["F", 0.8, 1.05, 1.2, 1.15]
+        ],
+        "g1": [["F", 0.5, 4.1, 1.2, 1.15]],
+        "g-1": [
+          ["F", 0.27, 1.05, 1.2, 1.15],
+          ["F", 0.73, 1.05, 1.2, 1.15],
+          ["F", 0.5, 4.1, 1.2, 1.15]
+        ]
+      }
+    },
+    {
+      "box": [-408.6, 1.7, 0.08, 5.0, 7.6, 2.8, 5.4],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "lightGrey",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["F", 0.5, 1.05, 1.2, 1.15]],
+        "l-1": [["F", 0.5, 1.05, 1.2, 1.15]],
+        "g1": [
+          ["F", 0.3, 1.05, 1.2, 1.15],
+          ["F", 0.7, 1.05, 1.2, 1.15]
+        ],
+        "g-1": []
+      }
+    }
+  ]
+}
