@@ -11,6 +11,7 @@ import { groundHeight } from '../core/terrain.js';
 import { sharedTile } from '../houses/house-types.js';
 import { TOWN } from '../houses/town-records.js';
 import { writeOnStone } from '../monuments/stone-letters.js';
+import { layWreath } from '../monuments/wreaths.js';
 import { STONE } from '../shading/masonry.js';
 import { FALLEN_WORDS, NAME_FIELD, NAME_LINES } from './war-memorial-names.js';
 
@@ -248,6 +249,13 @@ export function buildWarMemorial() {
   const field = { wide: 0.86, high: 0.33, at: [0, 0.66, BAUTA_FRONT + 0.005], dots: 1200 };
   writeOnStone(build, { ...field, colour: '#26241f', font: MEMORIAL_FONT }, FALLEN_WORDS);
   build.obstruct(0, 0, 0.55, 0.45);
+  // the wreath of 17 May leans against the corner, clear of the words
+  const [side, out] = [-0.66, 0.6];
+  const [east, north] = [
+    x + Math.cos(angle) * side + Math.sin(angle) * out,
+    y + Math.sin(angle) * side - Math.cos(angle) * out,
+  ];
+  layWreath(build, [side, groundHeight(east, north) - groundHeight(x, y) + 0.03, out], -0.2);
   const [slabX, slabY] = [x + Math.sin(angle) * NAME_SLAB.out, y - Math.cos(angle) * NAME_SLAB.out];
   const level = groundHeight(slabX, slabY) + 0.16;
   layNameSlab(createBuilder(slabX, slabY, level, angle, sharedTile(slabX, slabY)), material);

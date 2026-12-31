@@ -22,10 +22,12 @@ Hansen. The figures are shaped in Blender after the photographs, as told in [DAT
 
 ## The wreaths
 
-The monuments had wreaths every 17 May, the day before the day of the model. The programmes of 1959 and 1962 name them
-in order (GJ 16 May 1959, p. 6, and 15 May 1962, p. 6). In 1962: the fallen officers at Sjømilitære Samfund at eight
-o'clock, Wisting at eight, Welding at 8.15, the stone at Apenes at 8.35, the fallen of Sjømilitære Korps at nine, and the
-fallen of the town at 10.15. The programme of 1964 has not been found, so the wreaths in the model are assumed.
+The monuments had wreaths every 17 May, the day before the day of the model. The programme of 1964 is in GJ 15 May
+1964, p. 4: the fallen officers at Sjømilitære Samfund at eight o'clock, Welding and Wisting at 8.15, the fallen of
+Sjømilitære Korps, with two wreaths, and the stone at Apenes at 8.45, and the fallen of the town at 10.50. The memorial
+at Borre had its wreath at 10.45 (TB 16 May 1964, p. 4), and the one in Åsgårdstrand when the procession came by (GJ 19
+May 1964, p. 3). The programmes of 1959 and 1962 name the same ones (GJ 16 May 1959, p. 6, and 15 May 1962, p. 6). What
+the wreaths looked like, and where they lay, is assumed.
 
 ## HORTEN-032, «Appell»
 
@@ -166,8 +168,9 @@ fallen of the town at 10.15. The programme of 1964 has not been found, so the wr
 - **Erik Hesselberg** lived at Kirkebakken (GJ 26 May 1948, p. 3, calls him «maleren Hesselberg»).
 - **The place:** two bright spots in the aerial photo of 18 May 1964, one for the stone and one for the slab, three and a
   half metres in front of it. The mound, the ring of flags and the paths are in the same photo.
-- **Assumed:** the back, and that the letters were painted black then as now. No wreath is drawn, for nothing was found
-  about 17 May here. The flowers in the photographs of 2021 are left out.
+- **Assumed:** the back, and that the letters were painted black then as now. What the
+  wreath looked like. It lies beside the words, so that they can be read. The flowers in the photographs of 2021 are left
+  out.
 
 ## BORRE-329, the stone over Per Deberitz
 
