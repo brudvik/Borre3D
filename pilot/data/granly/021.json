@@ -1,0 +1,60 @@
+{
+  "id": "GRANLY-021",
+  "title": "Strømsveien 24, langt nytt hus",
+  "facts": [
+    "Tomta var tom eller bare en grunnmur i juli 1960, og huset er med på flyfotoet fra mai 1964. Det er altså bygd i mellomtiden",
+    "Rundt huset lå det fremdeles grus og steiner på rå tomt"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002588 og 002603",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Akkurat når huset ble bygd",
+    "Vegger, vinduer og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Strømsveien 24",
+  "property": "20/353",
+  "buildings": [
+    {
+      "box": [460.6, 1625.6, -0.193, 12.9, 7.5, 3.2, 4.6],
+      "shape": "gable",
+      "wall": "#e4e1d5",
+      "roof": "#8f8b82",
+      "parts": {
+        "plinth": 0.4,
+        "chimneys": [[0.4, -0.3, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.18, 1.0, 1.9, 1.4],
+          ["G", 0.42, 1.0, 1.9, 1.4],
+          ["F", 0.66, 1.2, 1.1, 1.2],
+          ["F", 0.86, 1.2, 1.1, 1.2]
+        ],
+        "l-1": [
+          ["F", 0.15, 1.4, 1.1, 1.0],
+          ["F", 0.4, 1.4, 1.1, 1.0],
+          ["D", 0.62, 0.4, 0.95, 2.05, "#7a4a2a"],
+          ["F", 0.82, 1.4, 1.1, 1.0]
+        ],
+        "g1": [["F", 0.5, 1.2, 1.15, 1.25]],
+        "g-1": [["F", 0.5, 1.2, 1.15, 1.25]]
+      },
+      "from": "1964-05-18"
+    }
+  ],
+  "garden": {
+    "rocks": [
+      [449, 1622, 2.2, 1.5, 0.5, 0.3],
+      [451.6, 1619.4, 1.7, 1.2, 0.5, 1.2],
+      [462.8, 1618, 1.4, 1.1, 0.4, 0.6]
+    ]
+  }
+}
