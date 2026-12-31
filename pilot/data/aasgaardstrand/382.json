@@ -3,7 +3,7 @@
   "title": "Bensinkiosken og boden på havneplassen",
   "facts": [
     "Havneplassen midt mellom Grand Hotell og brygga: hvit bensinkiosk med gult rundt skilt på taket og to pumper, og bak den en lang, lav bygning med tegltak",
-    "Den lille, gule kiosken har grønt tak med spir. Den hvite boden mot sjøen har tre grønne dører",
+    "Den lille, gule kiosken har grønt tak med spir. Sommeren 1963 hang det reklameplakater på fronten, og bord og stoler sto ute. Den hvite boden mot sjøen har tre grønne dører",
     "Et svært piletre skjulte nesten halve lagerbygningen",
     "Skråbildene fra 1960 og 1963 og loddbildet fra 1960 viser alle husene"
   ],
@@ -11,9 +11,14 @@
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002628, norgeibilder 1960)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115458A, 115459B)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
-    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står",
+    "Norges handelskalender 1964, s. 1044–1045 (Nasjonalbiblioteket)"
   ],
-  "missing": ["Hvem som drev kioskene, og når de ble revet", "Veggene mot vest"],
+  "missing": [
+    "Hvem som drev kioskene: handelskalenderen har både Strandveien Kiosk og Kiosken Aasgaardstrand, men ikke hvor de lå",
+    "Hva plakatene viste, og når kioskene ble revet",
+    "Veggene mot vest"
+  ],
   "basis": "photo",
   "colours": "Hvitt, gult med grønt tak og grønne dører, fra skråbildene",
   "buildings": [
@@ -43,9 +48,16 @@
       },
       "walls": {
         "g-1": [["G", 0.5, 0.9, 3, 1.5]],
-        "l1": [["G", 0.25, 0.9, 1.8, 1.5], ["D", 0.75, 0.1]],
+        "l1": [
+          ["G", 0.25, 0.9, 1.8, 1.5],
+          ["D", 0.75, 0.1]
+        ],
         "l-1": [["D", 0.65, 0.1]],
-        "g1": [["K", 0.2, -0.75, 0.6, 0.6], ["K", 0.5, -0.75, 0.6, 0.6], ["K", 0.8, -0.75, 0.6, 0.6]]
+        "g1": [
+          ["K", 0.2, -0.75, 0.6, 0.6],
+          ["K", 0.5, -0.75, 0.6, 0.6],
+          ["K", 0.8, -0.75, 0.6, 0.6]
+        ]
       },
       "base": 4.95
     },
@@ -56,9 +68,17 @@
       "roof": "#745f53",
       "isOutbuilding": true,
       "isOld": true,
-      "parts": { "plinth": 0.3, "chimneys": [] },
+      "parts": {
+        "plinth": 0.3,
+        "chimneys": []
+      },
       "walls": {
-        "l1": [["F", 0.15, 1.1, 1, 0.9], ["F", 0.4, 1.1, 1, 0.9], ["D", 0.6, 0.05], ["F", 0.85, 1.1, 1, 0.9]],
+        "l1": [
+          ["F", 0.15, 1.1, 1, 0.9],
+          ["F", 0.4, 1.1, 1, 0.9],
+          ["D", 0.6, 0.05],
+          ["F", 0.85, 1.1, 1, 0.9]
+        ],
         "g1": [["D", 0.4, 0.05]]
       }
     },
@@ -68,8 +88,16 @@
       "wall": "#e8d489",
       "roof": "#51705a",
       "isOutbuilding": true,
-      "parts": { "plinth": 0.3, "trim": "#4d6b55" },
-      "walls": { "g-1": [["O", 0.5, 1, 1.8, 1.1]], "l1": [["D", 0.5, 0.05]] }
+      "parts": {
+        "plinth": 0.3,
+        "trim": "#4d6b55"
+      },
+      "walls": {
+        "l1": [],
+        "g1": [],
+        "g-1": [],
+        "l-1": [["D", 0.5, 0.05]]
+      }
     },
     {
       "box": [524.4, -3785.7, -1.2, 10.6, 5, 2.4, 4],
@@ -78,9 +106,16 @@
       "roof": "#6f4739",
       "isOutbuilding": true,
       "isOld": true,
-      "parts": { "plinth": 0.2, "trim": "#4d6b55" },
+      "parts": {
+        "plinth": 0.2,
+        "trim": "#4d6b55"
+      },
       "walls": {
-        "l-1": [["X", 0.2, 0.1, 1, 2, "#4d6b55"], ["X", 0.5, 0.1, 1, 2, "#4d6b55"], ["X", 0.8, 0.1, 1, 2, "#4d6b55"]]
+        "l-1": [
+          ["X", 0.2, 0.1, 1, 2, "#4d6b55"],
+          ["X", 0.5, 0.1, 1, 2, "#4d6b55"],
+          ["X", 0.8, 0.1, 1, 2, "#4d6b55"]
+        ]
       }
     },
     {
@@ -90,12 +125,19 @@
       "roof": "#6a5851",
       "isOutbuilding": true,
       "isOld": true,
-      "parts": { "plinth": 0.2 },
-      "walls": { "g1": [["X", 0.5, 0.1, 0.9, 1.8, "#a9a79c"]] }
+      "parts": {
+        "plinth": 0.2
+      },
+      "walls": {
+        "g1": [["X", 0.5, 0.1, 0.9, 1.8, "#a9a79c"]]
+      }
     }
   ],
   "garden": {
-    "pumps": [[483.7, -3763.6, 0.375], [485, -3763.1, 0.375]],
+    "pumps": [
+      [483.7, -3763.6, 0.375],
+      [485, -3763.1, 0.375]
+    ],
     "trees": [
       ["broadleaf", 511.5, -3766, 12],
       ["broadleaf", 509.5, -3771.5, 11.5],
@@ -103,7 +145,18 @@
       ["broadleaf", 497, -3776.6, 2.6],
       ["broadleaf", 500, -3775.4, 2.4]
     ],
-    "fences": [[[[503, -3714], [513, -3711], [524, -3706.6], [538, -3703]], "stone", 0.5]],
+    "fences": [
+      [
+        [
+          [503, -3714],
+          [513, -3711],
+          [524, -3706.6],
+          [538, -3703]
+        ],
+        "stone",
+        0.5
+      ]
+    ],
     "signs": [[482.6, -3759, 9.0, 1.95]]
   }
 }

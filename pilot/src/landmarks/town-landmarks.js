@@ -6,6 +6,7 @@ import { buildHarbourHouse } from './harbour-house.js';
 import { buildHarbour } from './harbour.js';
 import { buildRaBreaker } from './ra-breaker.js';
 import { buildRaPetrol } from './ra-petrol.js';
+import { buildTownShops } from './town-shops.js';
 
 /**
  * Builds the landmarks of the town.
@@ -14,6 +15,7 @@ export function buildTownLandmarks() {
   buildHarbour();
   buildHarbourHouse();
   buildGrandHotel();
+  buildTownShops();
   buildRaPetrol();
   buildRaBreaker();
 }

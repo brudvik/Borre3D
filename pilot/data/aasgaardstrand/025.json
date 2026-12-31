@@ -1,18 +1,21 @@
 {
   "id": "AASGAARDSTRAND-025",
-  "title": "Banken på Thaulows plass",
+  "title": "Banken og posten på Thaulows plass",
   "facts": [
-    "Posten og banken holdt til her fra 1936 til 1969",
-    "Banken hadde inngang under det lille bygget midt på fasaden mot plassen"
+    "Aasgaardstrand og Omegns Sparebank og poståpneriet holdt til her fra 1936 til 1969",
+    "Banken hadde inngang under det lille bygget midt på fasaden mot plassen",
+    "Ved den venstre døra hang det i 1963 et oransje skilt og en rød postkasse. Derfor er den antatt å være postens inngang"
   ],
   "sources": [
+    "Borreminne 1991, s. 14",
+    "Norges handelskalender 1964, s. 1044–1045 (Nasjonalbiblioteket)",
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002656, 002630)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115472)",
     "Horten kommune, områderegulering for Åsgårdstrand",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
   ],
-  "missing": ["Veggene mot nord og vest"],
+  "missing": ["Hva som sto på skiltet", "Veggene mot nord og vest"],
   "basis": "photo",
   "colours": "Hvitt med mørkt, blåglasert tak og tre arker",
   "address": "Thaulows plass 1",
@@ -27,7 +30,10 @@
       "base": 20.3,
       "parts": {
         "plinth": 0.5,
-        "chimneys": [[-4.5, 0, "brick"], [4.5, 0, "brick"]],
+        "chimneys": [
+          [-4.5, 0, "brick"],
+          [4.5, 0, "brick"]
+        ],
         "dormers": [
           {
             "at": -3.8,
@@ -64,9 +70,22 @@
             "low": 5.8,
             "back": true,
             "roofColour": "#81817d",
-            "features": [["T", 0.3, 3.9, 1, 1.3], ["T", 0.7, 3.9, 1, 1.3], ["T", 0.3, 1, 1, 1.3], ["T", 0.7, 1, 1, 1.3]]
+            "features": [
+              ["T", 0.3, 3.9, 1, 1.3],
+              ["T", 0.7, 3.9, 1, 1.3],
+              ["T", 0.3, 1, 1, 1.3],
+              ["T", 0.7, 1, 1, 1.3]
+            ]
           },
-          { "face": "l", "from": -3, "to": 1.4, "out": 0.8, "high": 2.9, "low": 2.9, "roof": "flat" }
+          {
+            "face": "l",
+            "from": -3,
+            "to": 1.4,
+            "out": 0.8,
+            "high": 2.9,
+            "low": 2.9,
+            "roof": "flat"
+          }
         ]
       },
       "walls": {
@@ -95,9 +114,19 @@
           ["T", 0.7, 1.2, 1, 1.4],
           ["T", 0.88, 1.2, 1, 1.4]
         ],
-        "g1": [["T", 0.3, 4.1, 1, 1.4], ["T", 0.7, 4.1, 1, 1.4], ["T", 0.3, 1.2, 1, 1.4], ["T", 0.7, 1.2, 1, 1.4]]
+        "g1": [
+          ["T", 0.3, 4.1, 1, 1.4],
+          ["T", 0.7, 4.1, 1, 1.4],
+          ["T", 0.3, 1.2, 1, 1.4],
+          ["T", 0.7, 1.2, 1, 1.4]
+        ]
       }
     }
   ],
-  "garden": { "trees": [["broadleaf", 352.8, -3857, 7.5], ["spruce", 352.5, -3840, 12]] }
+  "garden": {
+    "trees": [
+      ["broadleaf", 352.8, -3857, 7.5],
+      ["spruce", 352.5, -3840, 12]
+    ]
+  }
 }
