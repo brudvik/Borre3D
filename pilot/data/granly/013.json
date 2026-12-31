@@ -1,0 +1,106 @@
+{
+  "id": "GRANLY-013",
+  "title": "Tveitenveien 15, hvitt hus med mørkerøde gavler",
+  "facts": [
+    "Hvitt hus med mørkerøde gavler og stort rødbrunt tak. Inngangen ligger i et utbygg mot sør, og garasjen med gul port i forlengelsen mot nord"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002588 og 002603",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Tveitenveien 15",
+  "property": "21/132",
+  "buildings": [
+    {
+      "box": [553.2, 1731.5, -0.276, 10.3, 9.8, 3.0, 7.4],
+      "shape": "gable",
+      "wall": "#ebe8de",
+      "roof": "#a37266",
+      "parts": {
+        "gableColour": "#6c1f2b",
+        "chimneys": [[0.9, -0.5, "brick"]],
+        "plinthColour": "#a29a8f",
+        "wings": [
+          {
+            "from": 1.2,
+            "to": 4.9,
+            "out": 1.9,
+            "eave": 2.8,
+            "ridge": 4.4,
+            "features": [
+              ["F", 0.35, 1.1, 0.9, 1.3],
+              ["D", 0.75, 0.45, 0.95, 2.05, "#9a5a22"]
+            ]
+          }
+        ],
+        "boarded": true,
+        "plinth": 0.6,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.14, 1.1, 1.6, 1.4],
+          ["G", 0.36, 1.1, 1.6, 1.4]
+        ],
+        "l-1": [["F", 0.75, 1.35, 1.15, 1.25]],
+        "g1": [
+          ["F", 0.3, 1.2, 1.2, 1.25],
+          ["F", 0.68, 1.2, 1.2, 1.25],
+          ["F", 0.38, 3.7, 1.1, 1.3],
+          ["F", 0.62, 3.7, 1.1, 1.3],
+          ["K", 0.25, -0.05, 0.7, 0.35],
+          ["K", 0.5, -0.05, 0.7, 0.35],
+          ["K", 0.72, -0.05, 0.7, 0.35]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.2, 1.15, 1.25],
+          ["F", 0.7, 1.2, 1.15, 1.25],
+          ["F", 0.5, 3.7, 1.15, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [555, 1737.4, -0.276, 10.1, 2.6, 2.2, 3.0],
+      "shape": "lean",
+      "wall": "#e4e1d6",
+      "roof": "#a37266",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [["L", 0.5, -0.05, 2.1, 2.0, "#c08a2c"]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [553.6, 1713.8],
+          [557.4, 1716.4],
+          [562.4, 1733]
+        ],
+        "masonry",
+        0.6
+      ]
+    ],
+    "gone": [
+      [543.5, 1721.5],
+      [548.5, 1720.5]
+    ]
+  }
+}
