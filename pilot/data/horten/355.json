@@ -1,14 +1,19 @@
 {
   "id": "HORTEN-355",
   "title": "Garasjene i Strandpromenaden",
-  "facts": ["En lang, lav rekke med gule porter under et flatt, hvitt tak. På gårdsplassen sto røde pumper"],
+  "facts": [
+    "En lang, lav rekke med gule porter under et flatt, hvitt tak. I hjørnet mellom de to fløyene sto røde bensinpumper",
+    "Anlegget hørte trolig til Hortens Brændselforretning, som hadde kulltomta rett over muren. Firmaet er med blant bensinstasjonene i handelskalenderen"
+  ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
     "Fargefoto fra lufta, 30. august 1965 (Widerøe 162183, Nasjonalbiblioteket, falt i det fri): portene, taket og pumpene",
-    "Fargefoto fra lufta, 6. juni 1969 (Widerøe 191468 og 191469, Nasjonalbiblioteket, falt i det fri)"
+    "Fargefoto fra lufta, 6. juni 1969 (Widerøe 191468 og 191469, Nasjonalbiblioteket, falt i det fri)",
+    "Norges handelskalender 1958/59, 1962/63 og 1964/65, «Bensinstasjoner» under Horten: Hortens Brændselforretning, Skippergt. 29 (nb.no)"
   ],
   "missing": [
-    "Hvem som eide garasjene, og hvilket merke pumpene hadde",
+    "Hvem som eide garasjene. At det var Hortens Brændselforretning, slutter vi av kulltomta ved siden av og av handelskalenderen",
+    "Merket på pumpene. Firmaet solgte Mobil i 1969. Pumpene er tegnet etter bildet fra 1965, og hvor mange det var, er antatt",
     "Høydene er regnet ut fra skyggene i flyfotoet, og er usikre"
   ],
   "basis": "photo",
@@ -18,7 +23,15 @@
       "shape": "flat",
       "wall": "#dedbd0",
       "roof": "#d6d4ca",
-      "parts": { "wallKind": 5, "chimneys": [], "flat": { "edge": "#e4e2d9", "high": 0.4, "over": 0.5 } },
+      "parts": {
+        "wallKind": 5,
+        "chimneys": [],
+        "flat": {
+          "edge": "#e4e2d9",
+          "high": 0.4,
+          "over": 0.5
+        }
+      },
       "walls": {
         "l1": [
           ["L", 0.09, 0.05, 2.7, 2.6, "#d3a94c"],
@@ -41,7 +54,15 @@
       "shape": "flat",
       "wall": "#d9dad2",
       "roof": "#d6d4ca",
-      "parts": { "wallKind": 5, "chimneys": [], "flat": { "edge": "#e4e2d9", "high": 0.4, "over": 0.3 } },
+      "parts": {
+        "wallKind": 5,
+        "chimneys": [],
+        "flat": {
+          "edge": "#e4e2d9",
+          "high": 0.4,
+          "over": 0.3
+        }
+      },
       "walls": {
         "l1": [
           ["L", 0.3, 0.05, 3, 2.7, "#d3a94c"],
@@ -54,5 +75,10 @@
       "isBare": true
     }
   ],
-  "garden": {}
+  "garden": {
+    "pumps": [
+      [2206.9, 3657.2, -1.571, "#b3262e", "#e9e6da"],
+      [2206.9, 3658.7, -1.571, "#b3262e", "#e9e6da"]
+    ]
+  }
 }
