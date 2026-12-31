@@ -1,0 +1,79 @@
+{
+  "id": "BORRE-137",
+  "title": "Bolighus",
+  "facts": [
+    "Lyst hus med en stor ark mot nord og et lavt tilbygg i vest. Plass, størrelse og takform er målt i flyfotoet fra mai 1964 og rettet etter dagens kart",
+    "På fargebildet fra 1968 er huset kremgult, og det er antatt at det var det i 1964 også"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes fargefoto nr. 185173 fra 14. juli 1968 (Nasjonalbiblioteket)",
+    "Dagens bygningsomriss (OpenStreetMap)"
+  ],
+  "missing": [
+    "Hvem som bodde her rundt 1960",
+    "Når huset ble bygd",
+    "Bilder fra bakken",
+    "Vinduer, dører og farger"
+  ],
+  "basis": "photo",
+  "address": "Sandeveien 16A",
+  "property": "13/31",
+  "buildings": [
+    {
+      "box": [-361.9, 3.6, -0.09, 11.0, 8.0, 3.8, 7.0],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "greyBrown",
+      "parts": {
+        "plinth": 0.5,
+        "wallColour": "#e9dfbd",
+        "chimneys": [[-3.4, 0, "brick"]],
+        "wings": [
+          {
+            "back": true,
+            "from": -2.6,
+            "to": 1.6,
+            "eave": 5.0,
+            "ridge": 6.9,
+            "features": [
+              ["F", 0.3, 4.1, 1.1, 1.1],
+              ["F", 0.7, 4.1, 1.1, 1.1]
+            ]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "g",
+            "back": true,
+            "from": -3.7,
+            "to": -0.4,
+            "out": 2.6,
+            "high": 3.0,
+            "low": 2.4,
+            "features": [["F", 0.5, 1.0, 1, 1.1]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.15, 1.05, 1.2, 1.15],
+          ["F", 0.4, 1.05, 1.2, 1.15],
+          ["F", 0.85, 1.05, 1.2, 1.15],
+          ["D", 0.62, 0.3]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.05, 1.2, 1.15],
+          ["F", 0.5, 1.05, 1.2, 1.15],
+          ["F", 0.8, 1.05, 1.2, 1.15]
+        ],
+        "g1": [
+          ["F", 0.27, 1.05, 1.2, 1.15],
+          ["F", 0.73, 1.05, 1.2, 1.15],
+          ["F", 0.5, 4.0, 1.2, 1.15]
+        ],
+        "g-1": []
+      }
+    }
+  ]
+}
