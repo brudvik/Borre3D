@@ -39,6 +39,16 @@ What the model shows of the church, outside and inside, where it is from, and wh
 - Looked for without luck: the year, the architect, and older photos from the ground, in the newspapers of the National
   Library, Borreminne, Hortenleksikon and the National Museum.
 
+## The wall around the churchyard
+
+- Gjengangeren, 21 April 1961, p. 1: a new wall of natural stone from Ramsli is being built around the churchyard.
+- Widerøe 128832 (24 June 1959) shows the old wall just east of the mausoleum. In 115415 (20 July 1963) it is gone, and
+  a new wall goes on to the east and turns north. The aerial photo of 18 May 1964 shows all of it: a corner at (220, -60), one at
+  (200, 84), and back to the old wall behind the chapel. No graves are seen in the new part, only grass.
+- That the wall has an opening west of the chapel, where the way in from Kirkebakken ends, is read from the old wall, which
+  stops there in the aerial photo. How wide it was, and whether it had a gate, is not known. The height, 0.86 m, is
+  estimated from 128832, and is the same for the new wall.
+
 ## The Eyde mausoleum
 
 - Measured in Widerøe 128832 (24 June 1959, from the south-east): walls 2.5 m high, a dome 3 m wide that ends 3.6 m above
