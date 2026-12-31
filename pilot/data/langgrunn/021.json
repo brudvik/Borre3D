@@ -1,0 +1,44 @@
+{
+  "id": "LANGGRUNN-021",
+  "title": "Betongposten ved sjøen, Langgrunn",
+  "facts": [
+    "Et hvitmalt hus av betong med flatt tak og smale sprekker å se ut av mot fjorden. På taket er det rekkverk",
+    "Foran huset står en oval plattform av stål med rekkverk og to røde plater i dekket",
+    "Marinen hadde området før staten laget skole her. Posten kan ha vært brukt til øvelser med kanoner eller sikter, men det vet vi ikke"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, takform, skygger og vei",
+    "Skråfoto i farger fra Widerøe, juli 1966, nr. 166215 og 166216 (Nasjonalbiblioteket, falt i det fri): veggene, sprekkene, rekkverkene og plattformen"
+  ],
+  "missing": [
+    "Hvem som bygde posten, når det var, og hva den ble brukt til",
+    "Veggen mot vest og døra der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Hvitmalt betong, lyst rekkverk og mørkt dekk, etter bildene fra 1966",
+  "buildings": [
+    {
+      "box": [1203.4, 966.2, -0.05, 8, 8.4, 3.4, 3.4],
+      "shape": "flat",
+      "wall": "#e6e2d6",
+      "roof": "#c9c5b8",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "flat": {
+          "edge": "#dedace",
+          "high": 0.12,
+          "over": 0.02
+        },
+        "wallKind": 5
+      },
+      "walls": {
+        "g-1": [["D", 0.5, 0.05, 1.0, 2, "#5b6163"]],
+        "l1": [],
+        "l-1": [],
+        "g1": []
+      }
+    }
+  ]
+}
