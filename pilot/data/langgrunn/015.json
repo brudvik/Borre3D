@@ -1,0 +1,80 @@
+{
+  "id": "LANGGRUNN-015",
+  "title": "Lang lagerhall, Langgrunn",
+  "facts": [
+    "Hallen er 54 meter lang. I 1947 var taket mørkt i nord og lyst i sør, så den kan være bygd i to omganger",
+    "Hallen står ennå"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, takform, skygger og vei",
+    "Skråfoto fra Widerøe, 1947 (Nasjonalbiblioteket, falt i det fri): taket, pipene og rampen mot vest",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+  ],
+  "missing": ["Hva som ble lagret her", "Veggene er antatt"],
+  "basis": "photo",
+  "colours": "Lyse vegger er antatt. Taket er grått",
+  "buildings": [
+    {
+      "box": [998.4, 799.2, 1.5708, 17, 17, 4.0, 6.0],
+      "shape": "hip",
+      "wall": "#d8d3c5",
+      "roof": "#7b7973",
+      "isBare": true,
+      "parts": {
+        "chimneys": [[3, -0.3, "white"]],
+        "plinth": 0.3,
+        "wallKind": 5,
+        "roofKind": 1
+      },
+      "walls": {
+        "g1": [
+          ["L", 0.5, 0.1, 3.2, 3, "#7c776a"],
+          ["F", 0.2, 1.5, 1.5, 1.1],
+          ["F", 0.8, 1.5, 1.5, 1.1]
+        ],
+        "l-1": [
+          ["L", 0.7, 0.3, 3, 2.6, "#7c776a"],
+          ["F", 0.3, 1.5, 1.5, 1.1]
+        ],
+        "l1": [
+          ["F", 0.2, 1.5, 1.5, 1.1],
+          ["F", 0.5, 1.5, 1.5, 1.1],
+          ["F", 0.8, 1.5, 1.5, 1.1]
+        ]
+      }
+    },
+    {
+      "box": [998.4, 772.6, 1.5708, 36.6, 16.4, 3.7, 5.6],
+      "shape": "gable",
+      "wall": "#d8d3c5",
+      "roof": "#a09d94",
+      "isBare": true,
+      "parts": {
+        "chimneys": [[-6, -0.8, "white"]],
+        "plinth": 0.3,
+        "wallKind": 5,
+        "roofKind": 1
+      },
+      "walls": {
+        "g-1": [["L", 0.5, 0.1, 3.2, 2.9, "#7c776a"]],
+        "l-1": [
+          ["F", 0.1, 1.5, 1.5, 1.1],
+          ["F", 0.25, 1.5, 1.5, 1.1],
+          ["F", 0.4, 1.5, 1.5, 1.1],
+          ["L", 0.6, 0.2, 3, 2.6, "#7c776a"],
+          ["F", 0.75, 1.5, 1.5, 1.1],
+          ["F", 0.9, 1.5, 1.5, 1.1]
+        ],
+        "l1": [
+          ["F", 0.1, 1.5, 1.5, 1.1],
+          ["F", 0.25, 1.5, 1.5, 1.1],
+          ["F", 0.4, 1.5, 1.5, 1.1],
+          ["F", 0.55, 1.5, 1.5, 1.1],
+          ["F", 0.7, 1.5, 1.5, 1.1],
+          ["F", 0.85, 1.5, 1.5, 1.1]
+        ]
+      }
+    }
+  ],
+  "replaces": [[999.3, 779.4]]
+}
