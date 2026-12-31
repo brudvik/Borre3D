@@ -15,6 +15,7 @@ Hansen. The figures are shaped in Blender after the photographs, as told in [DAT
 | HORTEN-390 | «Fole», Arne Durban                       | The model, GJ 1959      | The aerial, but not which spot on it | The plinth, the signs, the playthings  |
 | HORTEN-391 | «Piken med fisken», Arne Durban           | None                    | A pale spot in the aerial            | The whole figure and its stone         |
 | HORTEN-392 | Apenesbautaen, Sigurd Nome                | Five photos, T. Hoff    | The houses behind it, and the aerial | The back, the bed in 1964, the wreath  |
+| HORTEN-393 | Lykkebrønnen, 1919                        | Colour photo, HL        | The aerial of 1964 and W 002408      | The back, the frock, the running water |
 
 ## The wreaths
 
@@ -131,3 +132,22 @@ fallen of the town at 10.15. The programme of 1964 has not been found, so the wr
 - **The history** is from HL, «[Apenes bautaen](https://hortenleksikon.min-sky.org/artikkel/apenes-bautaen)», GJ 16 May
   1958, p. 8, Borreminne 2014, pp. 24–30, and [Lokalhistoriewiki](https://lokalhistoriewiki.no/wiki/Ole_Rasmussen_Apenes).
 - **Assumed:** that the bed was still as in 1958, the colours, the back, and the wreath.
+
+## HORTEN-393, Lykkebrønnen
+
+- **The looks** are from a newer [photograph in colour](https://hortenleksikon.min-sky.org/bilde/dda47b50-a855-4bc0-a008-c60ca6a05b6f)
+  by Jan Ingar Hansen in HL («brukt med tillatelse»: it was only used for comparing). It shows the front, a little of two
+  more sides, and every kind of carving. There is no inscription in it.
+- **The history** is from HL, «[Lykkebrønnen](https://hortenleksikon.min-sky.org/artikkel/lykkebroennen)». GJ 28 September
+  1968, p. 2, has the giver, kommandør Kielland, from the history of Apenes Vel, and puts it in the crossing of Hagerups
+  gate and Hans Gudes gate. GJ 6 September 1948, p. 2, and 3 December 1949, p. 5, call it the only fountain of the town.
+- **The street:** Hans Gudes gate had an avenue of horse chestnuts, which was felled in 1951 (Borreminne 2000,
+  «[Fra marineboliger til verneverdig haveby](https://www.borreminne.com/article/190-fra-marineboliger-til-verneverdig-haveby)»,
+  p. 30). Two or three big trees were left in the photo of 1960.
+- **The place, the round lawn and the measures:** the aerial photo of 18 May 1964 shows the lawn, 9 metres wide, with the
+  shadow of the figure. In [W 002408](https://www.nb.no/items/caea62ac771c5bf5b20378456061b7fc) from 1960 the fountain is
+  about a third as high as the lawn is wide, and there were no roses around it yet.
+- **The houses and gardens around** are simple ones. Their places are from the aerial photo, and their colours from W 002408.
+  The fruit trees stand in the dark spots of the aerial photo, but which kinds they were is assumed. So is the asphalt.
+- **Assumed:** all sides alike, the direction of the child, and that the water ran. The child is made plainer than she is,
+  in a frock.

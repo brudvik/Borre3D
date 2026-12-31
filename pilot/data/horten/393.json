@@ -1,0 +1,40 @@
+{
+  "id": "HORTEN-393",
+  "title": "Lykkebrønnen",
+  "facts": [
+    "Hortens eldste offentlige skulptur. Den ble reist i 1919, like etter at boligene på Apenes var ferdige",
+    "Kommandør Kielland ga den til Apenes Vel. Han ga også hageredskaper til de nye hagene",
+    "Lenge var dette byens eneste fontene. «Og vi har byens eneste fontene!» sa formannen i vellet på 30-årsfesten i 1948. Fontenen på Torget kom i 1954",
+    "En kopi av en fontene i en gammel gård i Oslo. Originalen skal være laget i Italia rundt 1770 og ha kommet til Norge rundt 1820",
+    "Brønnen har åtte kanter, og på hver side er det et relieff med drueklaser og girlander. På søylen er det fire teatermasker, og vannet renner ut av de åpne munnene",
+    "På toppen står en liten jente med et lam. Hun er laget av et annet materiale enn resten",
+    "Den står på en rund plen i krysset mellom Hagerups gate og Hans Gudes gate. I 1949 kalte Gjengangeren Hans Gudes gate byens peneste. Da var den kantet av kastanjetrær, som ble felt i 1951",
+    "Ingen innskrift er kjent",
+    "Tegnet etter et nyere fargebilde. Relieffene, maskene og figuren er formet i Blender. Høyden, 2,9 meter, og plenen er målt på et flyfoto fra 1960 og ett fra 18. mai 1964"
+  ],
+  "sources": [
+    "Hortenleksikon, «Lykkebrønnen» av Jan Ingar Hansen (CC BY-SA 4.0, https://hortenleksikon.min-sky.org/artikkel/lykkebroennen), med et bilde som bare er brukt til sammenlikning (https://hortenleksikon.min-sky.org/bilde/dda47b50-a855-4bc0-a008-c60ca6a05b6f)",
+    "Gjengangeren 6. september 1948, s. 2, 3. desember 1949, s. 5, og 28. september 1968, s. 2 (nb.no)",
+    "Borreminne 2000, «Fra marineboliger til verneverdig haveby» av Flávio Duarte Andersen, s. 8–34 (https://www.borreminne.com/article/190-fra-marineboliger-til-verneverdig-haveby)",
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/caea62ac771c5bf5b20378456061b7fc)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Jenta er tegnet enklere enn hun er, med en enkel kjole, og lammet er litt tydeligere enn på bildet",
+    "Baksiden er ikke vist på noe bilde. Alle sidene er tegnet like",
+    "Hvilken vei hun ser, er antatt etter huset bak henne på det nyere bildet",
+    "Om vannet rant den dagen, vet vi ikke. Fargene er fra det nyere bildet",
+    "Hvem som laget kopien, og hvor i Oslo originalen står"
+  ],
+  "basis": "drawn",
+  "from": "1919",
+  "buildings": [
+    {
+      "box": [390.5, 5011.9, 2.26, 2, 2, 2.9, 2.95],
+      "shape": "flat",
+      "wall": "#805a48",
+      "roof": "#77705c",
+      "drawn": "near"
+    }
+  ]
+}

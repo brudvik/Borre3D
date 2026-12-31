@@ -40,7 +40,7 @@ const FOUNTAIN_COLUMN = { high: 2.02, half: 0.32, shelf: 1.17 };
  * @param {Object} build - from createBuilder
  * @param {Function} way - X, Y and Z at a share of the way, from 0 to 1
  */
-function layJet(build, way) {
+export function layJet(build, way) {
   const points = [0, 0.2, 0.4, 0.6, 0.8, 1].map((u) => new THREE.Vector3(...way(u)));
   const jet = new THREE.TubeGeometry(new THREE.CatmullRomCurve3(points), 10, 0.0075, 5);
   build.add(jet, FOUNTAIN_SPRAY, 0, 0, 0);
