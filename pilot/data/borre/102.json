@@ -1,0 +1,32 @@
+{
+  "id": "BORRE-102",
+  "title": "Uthus",
+  "facts": [
+    "Lavt, rødt bryggerhus eller skur med skifertak. Ett vindu er lukket med en hvit lem",
+    "Plass og størrelse er rettet etter dagens kart og flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes fargebilder nr. 2594 og 2595 fra 19. juli 1960"
+  ],
+  "missing": ["Hva bygningen ble brukt til", "Når den ble bygd"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-203.0, 15.6, 1.1, 6.6, 3.4, 2.5, 3.67],
+      "shape": "gable",
+      "wall": "red",
+      "roof": "darkGrey",
+      "isOutbuilding": true,
+      "walls": {
+        "l1": [
+          ["X", 0.23, 1, 0.9, 1.2, "#e9e6db"],
+          ["F", 0.88, 1, 0.8, 0.9]
+        ],
+        "l-1": [["D", 0.35, 0.1]],
+        "g1": [],
+        "g-1": [["k", 0.5, 1.2, 0.6, 0.7]]
+      }
+    }
+  ]
+}
