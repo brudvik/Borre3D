@@ -1,0 +1,103 @@
+{
+  "id": "GRANLY-029",
+  "title": "Strømsveien 11, lyseblått hus",
+  "facts": [
+    "Blått hus med lyst tak og en ark mot vest. Verandaen i sørvest står på stolper og hadde gult gulv i juli 1960",
+    "I september 1956 var huset så nytt at veggene ennå ikke var malt"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002588, 002589 og 002603",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto fra Widerøe, 17. september 1956 (Nasjonalbiblioteket, falt i det fri), nr. 104629",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Strømsveien 11",
+  "property": "21/97",
+  "buildings": [
+    {
+      "box": [474.6, 1800.4, 1.29, 10.1, 7.9, 4.6, 7.6],
+      "shape": "gable",
+      "wall": "#7f9bb0",
+      "roof": "#8f8b82",
+      "parts": {
+        "chimneys": [[0.3, -0.2, "brick"]],
+        "wings": [
+          {
+            "back": true,
+            "from": -1.6,
+            "to": 2.0,
+            "out": 0.6,
+            "eave": 5.2,
+            "ridge": 6.6,
+            "features": [["F", 0.5, 4, 1.2, 1.2]]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "g",
+            "back": true,
+            "from": -6.2,
+            "to": -2.2,
+            "out": 3.0,
+            "high": 1.2,
+            "low": 1.2,
+            "roof": "deck",
+            "parapet": "#e6e3d8"
+          }
+        ],
+        "boarded": true,
+        "plinth": 0.6,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.27, 1.3, 1.25, 1.3],
+          ["F", 0.77, 1.3, 1.25, 1.3],
+          ["K", 0.45, -0.1, 0.7, 0.35],
+          ["K", 0.8, -0.1, 0.7, 0.35]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["D", 0.5, 0.6, 0.95, 2.05, "#e4e1d5"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.35, 3.9, 1.15, 1.25],
+          ["F", 0.65, 3.9, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["G", 0.3, 1.25, 1.4, 1.4],
+          ["F", 0.76, 1.35, 0.9, 1.0],
+          ["F", 0.36, 3.9, 1.0, 1.3],
+          ["F", 0.7, 3.9, 1.0, 1.3]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["spruce", 474, 1790.6, 3.2],
+      ["fruit", 457.5, 1806.5, 4]
+    ],
+    "fences": [
+      [
+        [
+          [478.2, 1791],
+          [485.6, 1812.4]
+        ],
+        "wire",
+        0.9
+      ]
+    ],
+    "gone": [[455.5, 1804.5]]
+  }
+}
