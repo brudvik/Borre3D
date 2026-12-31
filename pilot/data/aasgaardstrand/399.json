@@ -1,0 +1,99 @@
+{
+  "id": "AASGAARDSTRAND-399",
+  "title": "Hvitt hus i to etasjer på Ra",
+  "facts": [
+    "Høyt, hvitt hus med grått tak, inngang med trapp og balkong på baksiden, og hvit murgard langs innkjørselen"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115617, Nasjonalbiblioteket): sidene mot veien og mot nord",
+    "Foto fra fly av Widerøe 1956 (BK-4517): baksiden",
+    "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Grunnflate fra kartet, der huset fortsatt står"
+  ],
+  "missing": ["Sørgavlen er bare sett på skrå"],
+  "basis": "photo",
+  "address": "Raveien 321A",
+  "property": "4/10",
+  "buildings": [
+    {
+      "box": [-1385.6, -2905.6, 1.26, 11.4, 8.3, 6, 9.3],
+      "shape": "gable",
+      "wall": "#eeece4",
+      "roof": "#75706c",
+      "base": 85.35,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[1.2, 0.2, "brick"]]
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.27, 1.4, 1.7, 1.25],
+          ["T", 0.77, 1.4, 1.2, 1.25],
+          ["G", 0.27, 4.15, 1.7, 1.25],
+          ["T", 0.73, 4.15, 1.2, 1.25]
+        ],
+        "g1": [
+          ["T", 0.5, 7, 0.9, 0.95],
+          ["T", 0.5, 4.3, 0.9, 0.75],
+          ["k", 0.45, 1.8, 0.6, 0.7],
+          ["k", 0.68, 1.5, 0.6, 0.8]
+        ],
+        "g-1": [
+          ["T", 0.3, 1.4, 1.1, 1.25],
+          ["T", 0.7, 1.4, 1.1, 1.25],
+          ["T", 0.3, 4.15, 1.1, 1.25],
+          ["T", 0.7, 4.15, 1.1, 1.25]
+        ],
+        "l-1": [
+          ["D", 0.24, 0.5],
+          ["R", 0.2, 3.2, 2.4, 1.1, 1],
+          ["T", 0.22, 4.15, 0.6, 1.1],
+          ["T", 0.46, 1.4, 1.2, 1.25],
+          ["T", 0.46, 4.15, 1.2, 1.25],
+          ["T", 0.8, 1.4, 1.1, 1.25]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [-1369.6, -2899.8],
+          [-1378, -2897.6],
+          [-1391.5, -2893.2]
+        ],
+        "boards",
+        1.05
+      ]
+    ],
+    "poles": [
+      [-1363.4, -2903.4, 8],
+      [-1372, -2901.6, 7]
+    ],
+    "hedges": [
+      [
+        [
+          [-1372.6, -2914],
+          [-1368.5, -2902.6]
+        ],
+        0.7,
+        0.8
+      ]
+    ],
+    "clear": [
+      [
+        [-1366, -2897],
+        [-1396, -2889],
+        [-1400, -2914],
+        [-1374, -2918]
+      ]
+    ],
+    "trees": [
+      ["broadleaf", -1376.4, -2911.6, 4],
+      ["broadleaf", -1380, -2915.6, 5],
+      ["spruce", -1375.6, -2905.6, 3.4]
+    ]
+  },
+  "replaces": [[-1385.2, -2905.2]]
+}
