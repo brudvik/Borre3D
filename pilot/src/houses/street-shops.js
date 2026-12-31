@@ -46,6 +46,24 @@ function drawSteps({ box, pavement }, from, to) {
 }
 
 /**
+ * A landing in front of a door that stands high above the street, with steps down to the left along the wall.
+ *
+ * @param {Object} board - from drawingBoard
+ * @param {number} from - metres from the left corner
+ * @param {number} to - metres from the left corner
+ */
+function drawSideSteps({ box, pavement }, from, to) {
+  const [left, right, deep] = [from - 0.35, to + 0.5, 1.45];
+  box(left, right, pavement(right) - 0.6, 0.12, deep, STEP_STONE, deep / 2);
+  for (let i = 1; i < 12; i++) {
+    const at = left - i * 0.32;
+    const [low, top] = [pavement(at), 0.12 - i * 0.17];
+    if (top < low + 0.05) break;
+    box(at, at + 0.33, low - 0.6, top, deep, STEP_STONE, deep / 2);
+  }
+}
+
+/**
  * A pair of large doors of boards, with a row of small panes at the top.
  *
  * @param {Object} board - from drawingBoard
@@ -68,13 +86,30 @@ function drawLargeDoors({ house, box }, from, to, high, timber) {
 }
 
 /**
+ * The same drawing board, measured from a floor higher up.
+ *
+ * @param {Object} board - from drawingBoard
+ * @param {number} floor - metres above the ground floor
+ */
+function raiseBoard(board, floor) {
+  return {
+    ...board,
+    box: (from, to, low, high, ...rest) => board.box(from, to, low + floor, high + floor, ...rest),
+    point: (at, Y, out) => board.point(at, Y + floor, out),
+    pavement: (at) => board.pavement(at) - floor,
+  };
+}
+
+/**
  * The openings of a shop: `W` a shop window, `D` a door with glass, `G` a gateway, `P` a pair of large doors
- * as in a garage, and `w` an ordinary window.
+ * as in a garage, and `w` an ordinary window. `floor` is how high the shop's floor lies above that of the house, and
+ * then the steps go down along the wall.
  *
  * @param {Object} board - from drawingBoard
  * @param {Object} shop - from the file
  */
-export function drawShop(board, { high = 3, openings, wood = '#3f4a3f', wall, goods = 'food' }) {
+export function drawShop(board, { high = 3, floor = 0, openings, wood = '#3f4a3f', wall, goods = 'food' }) {
+  if (floor) board = raiseBoard(board, floor);
   const { house, box, span } = board;
   const timber = paint(wood, { kind: 1 });
   if (wall) box(span[0] + 0.02, span[1] - 0.02, 0.05, high + 0.3, 0.05, paint(wall, { kind: 2 }), 0.015);
@@ -103,7 +138,7 @@ export function drawShop(board, { high = 3, openings, wood = '#3f4a3f', wall, go
       box(from, to, 0.1, high - 0.7, 0.05, SHOP_DOOR, 0.07);
       box(from + 0.16, to - 0.16, 0.85, high - 0.85, 0.04, DOOR_GLASS, 0.09);
       box(from, to, high - 0.6, high - 0.12, 0.05, DOOR_GLASS, 0.07);
-      drawSteps(board, from, to);
+      (floor ? drawSideSteps : drawSteps)(board, from, to);
     }
   }
 }
@@ -112,10 +147,12 @@ export function drawShop(board, { high = 3, openings, wood = '#3f4a3f', wall, go
  * An awning of canvas in broad stripes, or in one colour.
  *
  * @param {Object} board - from drawingBoard
- * @param {Array} awning - from, to, height, and one or two colours
+ * @param {Array} awning - from, to, height, one or two colours, and perhaps how broad a stripe is in metres
  */
-export function drawAwning({ house, point }, [from, to, high, ...colours]) {
-  const count = Math.max(1, Math.round((to - from) / 0.42));
+export function drawAwning({ house, point }, [from, to, high, ...rest]) {
+  const colours = rest.filter((part) => typeof part == 'string');
+  const broad = rest.find(Number.isFinite) ?? 0.42;
+  const count = Math.max(1, Math.round((to - from) / broad));
   for (let i = 0; i < count; i++) {
     const cloth = paint(colours[i % colours.length], { side: 2 });
     const [a, b] = [i, i + 1].map((k) => from + ((to - from) * k) / count);
