@@ -61,6 +61,18 @@ What the model shows of the church, outside and inside, where it is from, and wh
 - The grass was mown in 1959 and 1963, in the garden of the mausoleum too.
 - Assumed: which stone stood where, how high it was, and the kerbs and the gravel of the plots. No names are shown.
 
+## The trees in the churchyard
+
+- `churchyardTrees` in `pipeline/config/scene-objects.json` has all of them, 33 trees: `[kind, x, y, height, width of the
+  crown]`. They are seen in the aerial photo of 18 May 1964, and in 115415 (1963) or 128832 (1959). The model had ten.
+- The places and heights are measured from the photos and can be a metre off. The two clipped trees by the path stand
+  about 0.8 m further south than measured, so that they are clear of the gravel.
+- Evergreens are dark in the photo from May, when the other trees had hardly come into leaf. What kinds they were is
+  assumed, except for the small tree with plum-red leaves, which 115415 shows.
+- Four trees that only 128832 shows, by the old wall in the east, are left out. They are not seen in 1964.
+- The hedge between the graves and the garden of the mausoleum is in 128832 and in the photo of 1964. Its height is
+  assumed.
+
 ## The Eyde mausoleum
 
 - Measured in Widerøe 128832 (24 June 1959, from the south-east): walls 2.5 m high, a dome 3 m wide that ends 3.6 m above

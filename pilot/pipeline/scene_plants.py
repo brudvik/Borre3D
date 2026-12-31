@@ -121,5 +121,8 @@ def collect_plants(config):
     trees, bushes = [outside_open_fields(_clear(plants, config["clearedGardens"]), 1) for plants in (trees, bushes)]
     for garden in config["gardenPlants"]:
         trees, bushes = _plant_garden(garden, trees, bushes)
+    churchyard = np.array(wall, "f4")
+    trees = [t for t in trees if cv2.pointPolygonTest(churchyard, (float(t[1]), float(t[2])), False) < 0]
+    trees += config["churchyardTrees"]
     bushes += [["bush", x, y, round(radius * 1.05, 1)] for x, y, radius in config["memorialBushes"]]
     return trees, bushes

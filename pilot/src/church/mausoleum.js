@@ -171,8 +171,18 @@ function layTombSlabs() {
   scene.add(mesh);
 }
 
+/** The hedge between the graves and the garden, in the photos of 1959 and 1964: line, height and width in metres. */
+const TOMB_GARDEN_HEDGE = [
+  [
+    [152.5, -28.3],
+    [155.4, -48.3],
+  ],
+  1.1,
+  0.9,
+];
+
 /**
- * Plants the hedge in a ring, open in front of the door.
+ * Plants the hedge in a ring, open in front of the door, and the one along the west side of the garden.
  */
 function plantTombHedge() {
   const [x, y, angle] = TOMB_PLACE;
@@ -181,7 +191,7 @@ function plantTombHedge() {
     const turn = angle + Math.PI + open + ((TAU - 2 * open) * i) / 40;
     return [x + Math.cos(turn) * radius, y + Math.sin(turn) * radius];
   });
-  buildHedges(createHedgeMaterial(), [[line, high, wide]]);
+  buildHedges(createHedgeMaterial(), [[line, high, wide], TOMB_GARDEN_HEDGE]);
 }
 
 /**
