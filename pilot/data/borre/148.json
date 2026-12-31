@@ -1,0 +1,32 @@
+{
+  "id": "BORRE-148",
+  "title": "Uthus",
+  "facts": [
+    "Rødt uthus i hagen. Plass, størrelse og takform er målt i flyfotoet fra mai 1964 og rettet etter dagens kart",
+    "Farger og porter er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Dagens bygningsomriss (OpenStreetMap)"
+  ],
+  "missing": ["Hva bygningen ble brukt til", "Når den ble bygd", "Bilder fra bakken"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-435.0, -18.4, 0.13, 7.4, 5.2, 2.4, 4.0],
+      "shape": "gable",
+      "wall": "red",
+      "roof": "grey",
+      "isOutbuilding": true,
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.05, 2.3, 2.1],
+          ["D", 0.72, 0.05]
+        ],
+        "l-1": [["k", 0.5, 1.5]],
+        "g1": [],
+        "g-1": [["k", 0.5, 1.5]]
+      }
+    }
+  ]
+}
