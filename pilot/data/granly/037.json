@@ -1,0 +1,76 @@
+{
+  "id": "GRANLY-037",
+  "title": "Tveitenveien 6, hus ved skogen",
+  "facts": [
+    "Hus med saltak og inngang fra gårdsplassen i nord. Østre takflate er lys på flyfotoet, og på sørsiden ligger en liten uteplass"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer og farger. Skråbildene rekker ikke hit, så bare taket sees, og resten er antatt etter nabohusene"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Tveitenveien 6",
+  "property": "21/106",
+  "buildings": [
+    {
+      "box": [602.4, 1790.5, 1.285, 9.9, 8.0, 4.0, 7.2],
+      "shape": "gable",
+      "wall": "#d6c08a",
+      "roof": "#a3645a",
+      "parts": {
+        "chimneys": [[0.4, -0.4, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "back": true,
+            "from": -1,
+            "to": 3.2,
+            "out": 2.0,
+            "high": 0.6,
+            "low": 0.6,
+            "roof": "deck",
+            "parapet": "#dedacd"
+          }
+        ],
+        "boarded": true,
+        "plinth": 0.6,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.28, 1.2, 1.8, 1.35],
+          ["F", 0.75, 1.3, 1.2, 1.25],
+          ["K", 0.3, -0.1, 0.7, 0.35],
+          ["K", 0.72, -0.1, 0.7, 0.35]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.75, 1.35, 1.15, 1.25],
+          ["D", 0.48, 0.6, 0.95, 2.05, "#7a5632"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["G", 0.3, 1.2, 1.8, 1.4],
+          ["F", 0.3, 3.9, 1.1, 1.25],
+          ["F", 0.7, 3.9, 1.1, 1.25]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "gone": [
+      [599.5, 1779.5],
+      [608.5, 1781.5]
+    ]
+  }
+}
