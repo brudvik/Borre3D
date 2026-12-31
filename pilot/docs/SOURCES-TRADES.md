@@ -25,9 +25,9 @@ in which house it was. Such a trade is not shown, and no house is given to it by
 | Gannestad Smie og reparasjonsverksted                    | At Gannestad, but the house is not known      |
 | Sven Zettergren, market garden, Samleveien               | Not placed                                    |
 | Bakke Gartneri (Gunnar Pettersen), Mastebakke            | Not placed                                    |
-| Ra Landhandleri A/S (Olaf Abell)                         | At Ra, not drawn: see below                   |
-| Ra Bilverksted (Alf C. Thoresen), with petrol            | At Ra, not drawn: see below                   |
-| Ra Bilopphugning and Almek Industri                      | At Ra, not drawn: see below                   |
+| Ra Landhandleri A/S (Olaf Abell)                         | AASGAARDSTRAND-395                            |
+| Ra Bilverksted (see SOURCES-RA.md), with petrol          | AASGAARDSTRAND-396                            |
+| Ra Bilopphugning and Almek Industri                      | AASGAARDSTRAND-397                            |
 | Åge Brandstrup-Christensen, butcher and sausages         | Not placed                                    |
 | Arthur Hansen, poultry, Vårli                            | Not placed                                    |
 | Johs. Falch Nilsen, market garden                        | Not placed                                    |
@@ -41,12 +41,7 @@ in which house it was. Such a trade is not shown, and no house is given to it by
   Kirkebakken, telephone 7269. A picture from 1986 with its name shows a low house like BORRE-078, but BORRE-086 had an
   open bay in 1960. Until somebody who remembers it tells, both cards leave it open.
 
-- **The centre at Ra** is told of in Gjengangeren, 17 September 1966. The shop from about 1880 stood on the west side of
-  the main road, where the road from Vest-Adal and Undrumsdal comes in: near Raveien 309 and 311 of today, 2.8 km south
-  of the church. Kirsten and Karsten Andersen had it from 1922 to 1962, then Olaf Abell. It burnt down on 22 January 1968.
-  Ra Bilverksted was cast with two storeys and a flat roof, about 20 by 12 or 13 metres, with petrol pumps and flats
-  above. It was begun late in the 1930s by Erling Bergan. The car breaker was on the next plot to the north, across the
-  road from the shop (Gjengangeren, 15 October 1966). Almek Industri stood near them (23 January 1968).
+- **The centre at Ra** has its own page: [SOURCES-RA.md](SOURCES-RA.md).
 - **Gannestad Smie** was built by the smith Hakon Nilsen on a plot of about 3 decares (Gjengangeren, 7 August 1950). Which
   house it was is still not known.
 

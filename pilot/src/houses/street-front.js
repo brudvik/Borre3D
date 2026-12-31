@@ -98,7 +98,8 @@ function raiseRoundDormer(house, key, [at, wide, low, high], frame) {
  *   places, `crown`, `roundDormers`, and `frame`, the colour of the frames. `base` is another surface at the foot of
  *   the wall: how high, colour and kind. `canopies` are `[from, to, low, out, colour]`, and `roofSigns` are letters
  *   on the roof, as in letters.js. `panels` are coloured plates `[from, to, low, high, colour]`,
- *   and `tower` a round stair tower, as in stair-tower.js
+ *   and `tower` a round stair tower, as in stair-tower.js. With `hasFeatures`, the windows and doors that the file
+ *   lists for the wall are drawn as well
  */
 export function addStreetFront(house, key, front) {
   const board = drawingBoard(house, key);

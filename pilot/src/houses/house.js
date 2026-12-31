@@ -261,7 +261,7 @@ export function buildHouse(record, parts = PARTS[record.name] || {}, drawn = FAC
       const front = parts.fronts?.[face + side];
       if (front) {
         addStreetFront(house, face + side, front);
-        continue;
+        if (!front.hasFeatures) continue;
       }
       const seen = side == (face == 'l' ? photoSide : gableSide) ? drawn[face] : null;
       const known = drawn[face + side] ?? seen;

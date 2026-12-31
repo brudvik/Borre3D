@@ -1,0 +1,157 @@
+{
+  "id": "AASGAARDSTRAND-395",
+  "title": "Ra Landhandleri",
+  "facts": [
+    "Butikken på Ra: et langt, lavt og hvitt trehus med teglrødt tak, inngang og utstillingsvindu mot Raveien",
+    "Butikken skal ha blitt startet rundt 1880. Kirsten og Karsten Andersen drev den fra 1922 til 1962. Da ble Ra Landhandleri A/S stiftet, med Olaf Abell som daglig leder",
+    "Veggen mot veien var full av reklame. Skattyterne kunne hente selvangivelsen sin her",
+    "Bak butikken lå et uthus med utskårne vindskier og pipe, og foran det et lite, okergult bislag",
+    "18. mai 1964 var annen pinsedag, så butikken var stengt",
+    "Butikken brant i april 1967, og brant ned til grunnen 22. januar 1968"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115615, 115616, 115617, Nasjonalbiblioteket): vegger, vinduer, plakater, tak og uthus",
+    "Loddrett flyfoto 1960 (norgeibilder.no): grunnflaten",
+    "Gjengangeren 17. september 1966, side 2: historien om butikken",
+    "Gjengangeren 8. november 1962, side 3: Ra Landhandleri A/S i firmaregisteret",
+    "Gjengangeren 24. desember 1963, side 5, og Norges handelskalender 1964, side 1262: Olaf Abell",
+    "Gjengangeren 9. januar 1964, side 5: selvangivelsene",
+    "Gjengangeren 23. januar 1968, side 1 og 2: brannen, og at huset lå nesten i flukt med veien"
+  ],
+  "missing": [
+    "Hva som sto på plakatene og skiltene: bildene er tatt på for lang avstand. Bare plass, størrelse og farge er kjent",
+    "Vareutvalget i vinduene, som er antatt",
+    "Vestveggen, som ikke vises på noe bilde"
+  ],
+  "basis": "photo",
+  "address": "Raveien 311",
+  "property": "4/2",
+  "buildings": [
+    {
+      "box": [-1341.86, -2786.24, 1.2469, 15.5, 8.4, 3.1, 6.1],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#69483d",
+      "parts": {
+        "plinth": 0.35,
+        "plinthColour": "#6d6a66",
+        "chimneys": [[0.4, 0, "brick"]],
+        "fronts": {
+          "l1": {
+            "hasFeatures": true,
+            "shop": {
+              "high": 2.5,
+              "wood": "#e9e6dc",
+              "openings": [
+                ["W", 9.26, 10.61, 1.05, "food"],
+                ["D", 12.17, 13.16]
+              ]
+            },
+            "panels": [
+              [7.7, 8.53, 0.8, 1.95, "#d8b73e"],
+              [11.32, 12.04, 0.75, 2.8, "#3b5a84"],
+              [13.24, 13.96, 0.75, 2.7, "#c0622d"]
+            ],
+            "signs": [
+              ["", 11.41, 11.94, 1.95, 0.65, "#d9d4c4", "#333333"],
+              ["", 11.41, 11.94, 1.1, 0.65, "#d9d4c4", "#333333"],
+              ["", 13.35, 13.86, 1.75, 0.7, "#e2c069", "#333333"],
+              ["", 14.04, 15.19, 1.2, 0.7, "#e8e4d8", "#a8322b"],
+              ["", 7.08, 7.49, 1.3, 0.6, "#e8e4d8", "#a8322b"]
+            ]
+          },
+          "g1": {
+            "hasFeatures": true,
+            "shop": {
+              "high": 2.6,
+              "wood": "#e9e6dc",
+              "openings": [["W", 0.55, 2.1, 1.1, "food"]]
+            },
+            "panels": [
+              [2.75, 5.15, 1.35, 2.85, "#b5332b"],
+              [0.88, 1.52, 2.8, 3.85, "#d8b73e"]
+            ],
+            "signs": [["", 2.87, 5.03, 1.47, 1.26, "#3a628f", "#ffffff"]]
+          }
+        }
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.131, 1.3, 0.75, 1.1],
+          ["T", 0.413, 1.3, 0.75, 1.1]
+        ],
+        "g1": [
+          ["T", 0.75, 1.7, 0.8, 0.9],
+          ["T", 0.46, 4.05, 0.85, 0.95]
+        ],
+        "g-1": [
+          ["T", 0.3, 1.3, 1, 1.1],
+          ["T", 0.7, 1.3, 1, 1.1],
+          ["T", 0.5, 4.05, 0.85, 0.95]
+        ],
+        "l-1": [
+          ["T", 0.15, 1.3, 1, 1.1],
+          ["D", 0.45, 0.1],
+          ["T", 0.7, 1.3, 1, 1.1]
+        ]
+      }
+    },
+    {
+      "box": [-1345.36, -2772.6, -0.337, 9.9, 5.6, 2.6, 4.6],
+      "shape": "gable",
+      "wall": "#e4e2da",
+      "roof": "#5f4c44",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.2,
+        "chimneys": [[-1, 0.4, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -0.5,
+            "to": 2.1,
+            "out": 4.7,
+            "high": 2.9,
+            "low": 1.9,
+            "roof": "gable",
+            "wall": "#b8862f",
+            "roofColour": "#c9c8c0",
+            "sheet": true,
+            "features": [["D", 0.5, 0.05, 0.85, 1.75, "#8b8f8e"]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [
+          ["k", 0.3, 1.2, 0.7, 0.6],
+          ["k", 0.7, 1.2, 0.7, 0.6]
+        ],
+        "g1": [],
+        "g-1": [["L", 0.5, 0.05, 1.8, 2, "#6e5a48"]]
+      }
+    }
+  ],
+  "garden": {
+    "bushes": [
+      ["bush", -1340.2, -2800.2, 3.2],
+      ["bush", -1341, -2797.6, 3.2],
+      ["bush", -1333.4, -2768.6, 1.6],
+      ["bush", -1336.6, -2767.8, 1.9],
+      ["bush", -1340, -2766.6, 1.5],
+      ["bush", -1343.6, -2765.4, 1.8],
+      ["bush", -1347.4, -2764.2, 1.6]
+    ],
+    "clear": [
+      [
+        [-1318, -2757],
+        [-1336, -2766],
+        [-1358, -2760],
+        [-1362, -2806],
+        [-1345, -2822],
+        [-1330, -2800]
+      ]
+    ]
+  },
+  "replaces": [[-1335, -2766.4]]
+}
