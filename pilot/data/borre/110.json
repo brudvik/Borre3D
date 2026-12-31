@@ -1,0 +1,77 @@
+{
+  "id": "BORRE-110",
+  "title": "Bolighus",
+  "facts": [
+    "Kremgul villa i to etasjer med halvvalmet, rødbrunt tegltak. Inngangen med rød dør ligger under den brede gavlen",
+    "Plass og størrelse er rettet etter dagens kart og flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Widerøes fargebilde nr. 2595 fra 1960",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes fargebilder nr. 2594 og 2595 fra 19. juli 1960",
+    "Dagens bygningsomriss (OpenStreetMap)"
+  ],
+  "missing": [
+    "Hvem som bodde her rundt 1960",
+    "Når huset ble bygd",
+    "Bilder fra bakken",
+    "Sidene mot nord og vest"
+  ],
+  "basis": "photo",
+  "address": "Nøttestien 3",
+  "property": "13/19",
+  "buildings": [
+    {
+      "box": [-249.7, 0.9, -0.06, 9.2, 7.2, 5.18, 7.74],
+      "shape": "gable",
+      "wall": "yellow",
+      "roof": "redBrown",
+      "isOld": true,
+      "parts": {
+        "wallColour": "#e9e0c2",
+        "halfHip": 0.3,
+        "wings": [
+          {
+            "from": -4.35,
+            "to": -0.1,
+            "eave": 5.35,
+            "ridge": 7.3,
+            "halfHip": 0.38,
+            "features": [["S", 0.5, 3.2, 1.5, 1.6]]
+          }
+        ],
+        "chimneys": [[0.6, 0, "brick"]],
+        "plinth": 0.6
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.14, 0.75, 0.8, 1.2],
+          ["D", 0.27, 0.1],
+          ["T", 0.4, 0.75, 0.8, 1.2],
+          ["S", 0.84, 1.1, 1.6, 1.4]
+        ],
+        "g1": [
+          ["T", 0.24, 3.7],
+          ["T", 0.76, 3.7],
+          ["T", 0.26, 1],
+          ["T", 0.77, 1]
+        ],
+        "l-1": [
+          ["T", 0.15, 1],
+          ["T", 0.38, 1],
+          ["D", 0.6, 0.3],
+          ["T", 0.84, 1],
+          ["T", 0.15, 3.7],
+          ["T", 0.5, 3.7],
+          ["T", 0.84, 3.7]
+        ],
+        "g-1": [
+          ["T", 0.26, 1],
+          ["T", 0.77, 1],
+          ["T", 0.24, 3.7],
+          ["T", 0.76, 3.7]
+        ]
+      }
+    }
+  ]
+}
