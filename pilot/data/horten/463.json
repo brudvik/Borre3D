@@ -1,0 +1,80 @@
+{
+  "id": "HORTEN-463",
+  "title": "Hanchegata 1C, lavt hus med valmtak",
+  "facts": [
+    "Lavt hus med valmtak. En liten garasje står bak huset, og ved siden av lå det rader av noe lyst, kanskje drivbenker"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Hanchegata 1C",
+  "property": "21/37",
+  "buildings": [
+    {
+      "box": [650.4, 2084.2, 0.05, 10.4, 8.6, 4, 6.4],
+      "shape": "hip",
+      "wall": "#ded3b0",
+      "roof": "#aaa196",
+      "parts": {
+        "chimneys": [[0, -0.1, "brick"]],
+        "boarded": true,
+        "plinth": 0.6,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.2, 1.2, 1.8, 1.35],
+          ["F", 0.62, 1.35, 1.15, 1.25],
+          ["F", 0.86, 1.35, 1.15, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["D", 0.5, 0.6, 0.95, 2.05, "#7a5632"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [634.6, 2087, 0.7, 5.2, 3.4, 2.2, 2.7],
+      "shape": "gable",
+      "wall": "#d9d3bf",
+      "roof": "#8f8a84",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [["L", 0.5, 0, 2.2, 1.9, "#8d877a"]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "gone": [
+      [660.5, 2075.5],
+      [633.5, 2098.5],
+      [633.5, 2088.5]
+    ]
+  },
+  "replaces": [[663.6, 2081.3]]
+}
