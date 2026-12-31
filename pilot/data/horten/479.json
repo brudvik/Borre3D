@@ -1,0 +1,64 @@
+{
+  "id": "HORTEN-479",
+  "title": "Sverres gate 3B, nytt hus ved Sverres gate",
+  "facts": [
+    "I juli 1960 var tomta en byggeplass med hauger av jord og stabler av bord. I mai 1964 sto huset ferdig, med plen rundt"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002509",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Akkurat når huset ble bygd",
+    "Vegger, vinduer og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Sverres gate 3B",
+  "property": "20/344",
+  "buildings": [
+    {
+      "box": [744.2, 2141, 1.0, 12.4, 9.6, 4.8, 6.6],
+      "shape": "gable",
+      "wall": "#d6cba8",
+      "roof": "#b7b0a4",
+      "parts": {
+        "plinth": 0.7,
+        "chimneys": [[-0.6, -0.1, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.2, 1.2, 1.8, 1.35],
+          ["F", 0.75, 1.35, 1.15, 1.25],
+          ["G", 0.2, 4, 1.8, 1.3],
+          ["F", 0.75, 3.9, 1.15, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["F", 0.2, 3.9, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1.15, 1.25],
+          ["F", 0.8, 3.9, 1.15, 1.25],
+          ["D", 0.5, 0.6, 0.95, 2.05, "#7a5632"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.3, 3.9, 1.15, 1.25],
+          ["F", 0.7, 3.9, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.3, 3.9, 1.15, 1.25],
+          ["F", 0.7, 3.9, 1.15, 1.25]
+        ]
+      },
+      "from": "1964-05-18"
+    }
+  ]
+}
