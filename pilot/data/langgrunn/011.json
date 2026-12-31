@@ -1,0 +1,39 @@
+{
+  "id": "LANGGRUNN-011",
+  "title": "Lav bygning ved fyrhuset, Langgrunn",
+  "facts": [
+    "En lav, lys bygning sør for fyrhuset. Den ligger mellom trærne, og vises bare på flyfotoet fra 1964"
+  ],
+  "sources": ["Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, takform, skygger og vei"],
+  "missing": ["Hva bygningen ble brukt til", "Vegger, vinduer og farger er antatt"],
+  "basis": "map",
+  "colours": "Taket var nesten hvitt på flyfotoet. Veggene er antatt lyse",
+  "buildings": [
+    {
+      "box": [923.6, 909.9, 0, 14.4, 8.0, 2.7, 3.9],
+      "shape": "gable",
+      "wall": "#d9d3c2",
+      "roof": "#c4c1b6",
+      "isBare": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.2
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.25, 0.05, 2.4, 2.2, "#8a8577"],
+          ["F", 0.55, 1.1, 1.4, 0.9],
+          ["F", 0.8, 1.1, 1.4, 0.9]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.1, 1.4, 0.9],
+          ["F", 0.5, 1.1, 1.4, 0.9],
+          ["F", 0.8, 1.1, 1.4, 0.9]
+        ],
+        "g1": [["D", 0.5, 0.05, 1, 2]],
+        "g-1": []
+      }
+    }
+  ],
+  "replaces": [[921, 912]]
+}
