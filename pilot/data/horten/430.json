@@ -1,0 +1,125 @@
+{
+  "id": "HORTEN-430",
+  "title": "Eikveien 16, hvitt hus med glassveranda",
+  "facts": [
+    "Hvitt trehus med oransje tegltak og en liten glassveranda på peler, med trapp ned i hagen",
+    "Mellom dette huset og naboens står et smalt, hvitt uthus med tegltak",
+    "Sør for huset lå en stor kjøkkenhage med lange bed og et blomsterfelt som lyste gult i juli 1960"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002509",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Eikveien 16",
+  "property": "20/108",
+  "buildings": [
+    {
+      "box": [900.4, 2045, 1.16, 9.4, 8.8, 4.2, 8.4],
+      "shape": "gable",
+      "wall": "#e9e9e3",
+      "roof": "#a96145",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.9,
+        "chimneys": [[-0.2, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -3.6,
+            "to": -0.6,
+            "out": 2.1,
+            "high": 3.4,
+            "low": 2.5,
+            "roof": "gable",
+            "features": [["V", 0.5, 0.8, 2.6, 1.5]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.82, 1.35, 1.1, 1.5],
+          ["k", 0.12, 1.5, 0.6, 1]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.35, 1, 1.6],
+          ["F", 0.72, 1.35, 1, 1.6],
+          ["F", 0.33, 4.4, 0.9, 1.4],
+          ["F", 0.66, 4.4, 0.9, 1.4]
+        ]
+      }
+    },
+    {
+      "box": [905.4, 2058.6, -0.42, 5.4, 3.8, 2.4, 4.4],
+      "shape": "gable",
+      "wall": "#e8e8e2",
+      "roof": "#b56a48",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.1,
+        "annexes": [
+          {
+            "face": "g",
+            "from": -1.7,
+            "to": 1.7,
+            "out": 1.4,
+            "high": 2.2,
+            "low": 1.9,
+            "roof": "lean"
+          }
+        ],
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [["k", 0.7, 2.6, 0.5, 0.6]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [880.8, 2023.4],
+          [889.6, 2042]
+        ],
+        "masonry",
+        0.5
+      ]
+    ],
+    "bushes": [
+      ["whiteBush", 884.6, 2026.4, 2.2],
+      ["bush", 886.8, 2030.4, 1.8],
+      ["bush", 926.4, 2034.7, 1.5]
+    ],
+    "trees": [
+      ["appleInBloom", 912.3, 2036.1, 4.5],
+      ["appleInBloom", 916.3, 2036.7, 4.5],
+      ["appleInBloom", 922.4, 2033.1, 4.5],
+      ["broadleaf", 933.4, 2043.9, 5.0]
+    ]
+  }
+}
