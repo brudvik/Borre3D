@@ -34,6 +34,8 @@ What the model shows of the church, outside and inside, where it is from, and wh
   colour photo 115415 also shows the red-brown tiles. No chimney is seen.
 - The hall, the door, the window and the pilasters are from a photo by Trond Nygård (2020, Lokalhistoriewiki). The depth
   of the hall, 3.6 m, is worked out from the perspective. That all this was the same in 1964 is assumed.
+- The small house beside it (BORRE-034) has a hipped roof with the same tiles in 115415. The outline is from the aerial
+  photo of 1964: 9.1 x 5.5 m at the eaves, and not 7 x 3.2 m as it was drawn. What it was used for is not known.
 - Looked for without luck: the year, the architect, and older photos from the ground, in the newspapers of the National
   Library, Borreminne, Hortenleksikon and the National Museum.
 
