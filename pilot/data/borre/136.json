@@ -1,0 +1,36 @@
+{
+  "id": "BORRE-136",
+  "title": "Uthus",
+  "facts": [
+    "Langt, lavt, hvitt uthus med rødt tegltak på det åpne jordet. Gavlen mot sør er helt uten vinduer",
+    "Plass, størrelse og takform er målt i flyfotoet fra mai 1964 og rettet etter dagens kart"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes fargebilder nr. 2594 og 2595 fra 19. juli 1960",
+    "Dagens bygningsomriss (OpenStreetMap)"
+  ],
+  "missing": ["Hva bygningen ble brukt til", "Når den ble bygd", "Bilder fra bakken"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-349.8, 44.2, 1.57, 7.8, 4.2, 2.4, 4.0],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "red",
+      "isOutbuilding": true,
+      "walls": {
+        "l1": [
+          ["k", 0.3, 1.4],
+          ["k", 0.7, 1.4]
+        ],
+        "l-1": [
+          ["D", 0.25, 0.05],
+          ["L", 0.65, 0.05, 2.2, 2]
+        ],
+        "g1": [["k", 0.5, 1.4]],
+        "g-1": []
+      }
+    }
+  ]
+}
