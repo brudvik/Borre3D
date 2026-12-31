@@ -1,0 +1,16 @@
+{
+  "id": "NYKIRKE-010",
+  "title": "Huset ved jordet nordøst for Solhøiden",
+  "facts": ["Et hus ved kanten av jordet innenfor skogen"],
+  "sources": ["Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)", "Laserskanning av bakken (© Kartverket)"],
+  "missing": ["Høyden, fargen, vinduene og dørene er antatt", "Hvem som eide huset, og når det ble bygd"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-2796.4, 6407.2, 0.57, 10.4, 8.6, 3, 5.6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#8d5a49"
+    }
+  ]
+}

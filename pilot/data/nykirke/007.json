@@ -1,0 +1,37 @@
+{
+  "id": "NYKIRKE-007",
+  "title": "Pukkverket ved svingen",
+  "facts": [
+    "To skur og et hus i sand- og steintaket på innsiden av svingen på hovedveien. Flyfotoet viser åpen grus og et transportbånd eller en renne"
+  ],
+  "sources": ["Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)", "Laserskanning av bakken (© Kartverket)"],
+  "missing": [
+    "Hva bedriften het, og hvem som drev den",
+    "At det var et pukkverk eller grustak, er sluttet av det flyfotoet viser",
+    "Høyden, fargen, vinduene og dørene er antatt"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-3221, 6105.6, -0.12, 13.6, 5.6, 3, 4.2],
+      "shape": "gable",
+      "wall": "untreated",
+      "roof": "#a29d92",
+      "isOutbuilding": true
+    },
+    {
+      "box": [-3207.4, 6112.4, 0.42, 8.6, 6.6, 3.4, 4.8],
+      "shape": "gable",
+      "wall": "untreated",
+      "roof": "#a29d92",
+      "isOutbuilding": true
+    },
+    {
+      "box": [-3197.4, 6117, -0.5, 8, 6.6, 3, 4.4],
+      "shape": "gable",
+      "wall": "untreated",
+      "roof": "#a29d92",
+      "isOutbuilding": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "NYKIRKE-005",
+  "title": "Hytta vest for Solhøiden",
+  "facts": ["En hytte på en lysning i skogen vest for Solhøiden Turisthytte"],
+  "sources": ["Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)", "Laserskanning av bakken (© Kartverket)"],
+  "missing": ["Høyden, fargen, vinduene og dørene er antatt", "Hvem som eide huset, og når det ble bygd"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-3250.5, 6279.5, 0.32, 10.6, 6.4, 2.5, 4.3],
+      "shape": "gable",
+      "wall": "brown",
+      "roof": "#8a857a"
+    }
+  ]
+}

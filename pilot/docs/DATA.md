@@ -212,6 +212,14 @@ pale edges and drains, `ditches` the ditches, and `saplings` planted spruces. Th
 where the tiles lie. Run it again after a change in a house file here that adds, moves or removes a building. East of
 x = -480 the roads are in `plots.json`.
 
+## solhoiden-land.json
+
+The hill between Skoppum and Nykirke with Solhøiden Turisthytte, made by the step `solhoiden` from the aerial photo of
+1964, the laser heights of today and `pipeline/config/solhoiden.json`. `tiles`, `trees`, `fences` and the rest are as in
+`glenne-land.json`. `around` is a coarse grid with 30 metres between the points, north of `wideTerrain` and joined to it,
+for what is seen from there: `HILL_COUNTRY` in `src/core/terrain.js`. Nobody can walk on it. Run the step again after a
+change in `data/nykirke` that adds, moves or removes a building.
+
 ## churchyard.json
 
 The graves around Borre church, from the step `churchyard` and `pipeline/config/churchyard.json`. `stones` are `[x, y]`,

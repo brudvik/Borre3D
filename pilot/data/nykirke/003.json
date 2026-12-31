@@ -1,0 +1,17 @@
+{
+  "id": "NYKIRKE-003",
+  "title": "Skjulet vest for Solhøiden",
+  "facts": ["Et lite uthus rett vest for Solhøiden Turisthytte"],
+  "sources": ["Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)", "Laserskanning av bakken (© Kartverket)"],
+  "missing": ["Hva skjulet ble brukt til", "Høyden, fargen, vinduene og dørene er antatt"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-3090, 6297, -0.1, 6, 4.8, 2.3, 3.4],
+      "shape": "gable",
+      "wall": "untreated",
+      "roof": "#77736b",
+      "isOutbuilding": true
+    }
+  ]
+}

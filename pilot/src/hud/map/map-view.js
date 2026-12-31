@@ -197,7 +197,7 @@ export function drawMap() {
   const eyes = eyesOnMap();
   if (mapped.isFollowing) [mapped.x, mapped.y] = [eyes.x, eyes.y];
   const metres = SCALES[mapped.scale];
-  const paper = paperAt(mapped.x, () => (lastMapKey = ''));
+  const paper = paperAt(mapped.x, mapped.y, () => (lastMapKey = ''));
   const inDots = [mapped.x, mapped.y, eyes.x, eyes.y].map((value) => (value / metres).toFixed(1));
   const key = [...inDots, eyes.turn.toFixed(2), metres, wide, high, !!paper.picture].join();
   if (key == lastMapKey) return;

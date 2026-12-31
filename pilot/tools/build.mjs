@@ -51,11 +51,12 @@ const DATA_FILES = [
   'hospital-land',
   'semb-land',
   'glenne-land',
+  'solhoiden-land',
   'old-oaks',
 ];
 
 /** Houses with one file for each, so that people who work on different houses never collide. */
-const HOUSE_FOLDERS = ['aasgaardstrand', 'bastoy', 'borre', 'horten', 'moss', 'semb', 'skoppum'].map(
+const HOUSE_FOLDERS = ['aasgaardstrand', 'bastoy', 'borre', 'horten', 'moss', 'nykirke', 'semb', 'skoppum'].map(
   (area) => `data/${area}`,
 );
 
@@ -87,14 +88,13 @@ const CHURCH_PICTURES = [
 const GROUND = [
   ...['crossing', 'near', 'far', 'park', 'wide', 'moss', 'moss-town', 'east'],
   ...['north1', 'north2', 'north3', 'north4', 'north5', 'north6', 'north7', 'north8'],
-  ...['north9', 'north10', 'north11', 'horten1'],
-  ...['west1', 'west2', 'west3', 'west6'],
+  ...['north9', 'north10', 'north11', 'horten1', 'west1', 'west2', 'west3', 'west6'],
   ...['skoppum1', 'skoppum2', 'skoppum3', 'skoppum4', 'skoppum5', 'skoppum6'],
   ...['bastoy1', 'bastoy2', 'bastoy3', 'bastoy4', 'bastoy5', 'bastoy6', 'bastoy7', 'bastoy8'],
   ...['bastoy9', 'bastoy10', 'bastoy11', 'bastoy12'],
   ...['lystlunden1', 'lystlunden2', 'lystlunden3', 'kanalen1', 'kanalen2', 'kanalen3'],
-  'sykehuset1',
   ...['semb1', 'semb2', 'semb3', 'semb4', 'semb5', 'glenne1', 'glenne2', 'glenne3'],
+  ...['solhoiden1', 'solhoiden-wide', 'sykehuset1'],
   ...['south1', 'south2', 'south3', 'south4', 'south5', 'south6', 'shore1', 'aasgaardstrand-wide'],
   ...['aasgaardstrand1', 'aasgaardstrand2', 'aasgaardstrand3', 'aasgaardstrand4'],
   ...['aasgaardstrand5', 'aasgaardstrand6', 'aasgaardstrand7', 'aasgaardstrand8'],
@@ -102,7 +102,7 @@ const GROUND = [
 
 /** Areas with a road mask, named `road-mask-near` and so on. */
 const ROAD_MASKS = GROUND.filter(
-  (name) => !['far', 'wide', 'aasgaardstrand-wide', 'moss-town', 'east'].includes(name),
+  (name) => !['far', 'wide', 'aasgaardstrand-wide', 'moss-town', 'east', 'solhoiden-wide'].includes(name),
 );
 
 /** Photographed surfaces, in the order of the layers in `shading/photo-surface.js`. */

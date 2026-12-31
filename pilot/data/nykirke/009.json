@@ -1,0 +1,22 @@
+{
+  "id": "NYKIRKE-009",
+  "title": "Huset øst for Solhøiden",
+  "facts": ["Et hus i vinkel ved hovedveien, der jordene åpner seg mot øst"],
+  "sources": ["Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)", "Laserskanning av bakken (© Kartverket)"],
+  "missing": ["Høyden, fargen, vinduene og dørene er antatt", "Hvem som eide huset, og når det ble bygd"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-2849.4, 6215.6, -0.15, 10, 8.4, 3, 5.4],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#8d5a49"
+    },
+    {
+      "box": [-2838.6, 6217.6, 1.33, 16, 6.4, 3, 5],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "#8d5a49"
+    }
+  ]
+}

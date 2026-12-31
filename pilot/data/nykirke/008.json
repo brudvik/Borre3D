@@ -1,0 +1,63 @@
+{
+  "id": "NYKIRKE-008",
+  "title": "Hyttene sør for hovedveien",
+  "facts": [
+    "Fem hytter og tre skjul i skogen sør for hovedveien, rett overfor bussholdeplassen ved Solhøiden"
+  ],
+  "sources": ["Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)", "Laserskanning av bakken (© Kartverket)"],
+  "missing": ["Høyden, fargen, vinduene og dørene er antatt", "Hvem som eide huset, og når det ble bygd"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-3003, 6181.3, -0.15, 10, 5.4, 2.4, 3.9],
+      "shape": "gable",
+      "wall": "brown",
+      "roof": "#8a857a"
+    },
+    {
+      "box": [-2972.6, 6170.2, -0.5, 9, 6, 2.4, 3.9],
+      "shape": "gable",
+      "wall": "ochre",
+      "roof": "#8a857a"
+    },
+    {
+      "box": [-2948.2, 6156, -0.62, 8.6, 5.4, 2.4, 3.9],
+      "shape": "gable",
+      "wall": "brown",
+      "roof": "#8a857a"
+    },
+    {
+      "box": [-2936.6, 6172, -0.5, 8, 6, 2.4, 3.9],
+      "shape": "gable",
+      "wall": "red",
+      "roof": "#8a857a"
+    },
+    {
+      "box": [-2895.6, 6121, 1.95, 9, 6.4, 2.4, 3.9],
+      "shape": "gable",
+      "wall": "untreated",
+      "roof": "#8a857a"
+    },
+    {
+      "box": [-2947.2, 6177.2, 0.7, 4, 3, 2, 2.7],
+      "shape": "gable",
+      "wall": "untreated",
+      "roof": "#8a857a",
+      "isOutbuilding": true
+    },
+    {
+      "box": [-2963, 6151.4, -0.6, 3.6, 2, 2, 2.5],
+      "shape": "gable",
+      "wall": "untreated",
+      "roof": "#8a857a",
+      "isOutbuilding": true
+    },
+    {
+      "box": [-2914.4, 6151.6, -0.7, 5.6, 3, 2, 2.7],
+      "shape": "gable",
+      "wall": "untreated",
+      "roof": "#8a857a",
+      "isOutbuilding": true
+    }
+  ]
+}

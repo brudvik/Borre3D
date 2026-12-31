@@ -25,6 +25,8 @@ import { buildSandeveienFarm } from './sandeveien-farm.js';
 import { buildOfficeAnnex } from './office-annex.js';
 import { buildSandeveienOffices } from './sandeveien-offices.js';
 import { buildSkoppumStation } from './skoppum-station.js';
+import { furnishSolhoiden } from './solhoiden-terrace.js';
+import { buildSolhoiden } from './solhoiden.js';
 import { buildStation } from './station.js';
 import { buildStationYard } from './station-yard.js';
 import { buildTemplarheimen } from './templarheimen.js';
@@ -96,6 +98,8 @@ export async function buildLandmarks() {
   buildFjugstad();
   buildFjugstadBarn();
   buildAdalstjernet();
+  buildSolhoiden();
+  furnishSolhoiden();
   buildTonsaasen();
   buildTveten();
   buildSandeveienOffices();

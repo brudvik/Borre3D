@@ -6,6 +6,7 @@
 import { SCENE } from '../core/helpers.js';
 import {
   EAST,
+  HILL_COUNTRY,
   insideCrossing,
   insideFar,
   insideNear,
@@ -80,6 +81,11 @@ export const GROUND_LAYERS = [
     grid: SCENE.wideTerrain,
     name: 'wide',
     lowerBy: (x, y) => (insideFar(x, y, 35) || isCovered(x, y, 35) || !insideWide(x, y, 1) ? 16 : 0),
+  },
+  {
+    grid: HILL_COUNTRY,
+    name: 'solhoiden-wide',
+    lowerBy: (x, y) => (isCovered(x, y, 35) ? 16 : 0),
   },
   {
     grid: SCENE.aasgaardstrandTerrain,

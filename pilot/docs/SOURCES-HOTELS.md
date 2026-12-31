@@ -1,6 +1,6 @@
 # Sources: the hotels
 
-The hotels that were open in 1964, in Horten and Åsgårdstrand. Everything else is in [SOURCES.md](SOURCES.md). GJ is
+The hotels that were open in 1964, in Horten and Åsgårdstrand and at Nykirke. Everything else is in [SOURCES.md](SOURCES.md). GJ is
 Gjengangeren, read at the National Library of Norway (NB). TB is Tønsbergs Blad, and AB64 the
 address book for Vestfold 1964/65. Pictures in newspapers were only looked at. AB64 (pp. 1379–1380) lists the places to
 stay: Baggerød, Central and Grand in Horten, Det Nye Victoria and Grand in Åsgårdstrand, and Solhøiden Turisthytte.
@@ -71,3 +71,23 @@ stay: Baggerød, Central and Grand in Horten, Det Nye Victoria and Grand in Åsg
 
 - **The side building** burnt on 16 March 1962. It was of wood, with four flats. The hotel of concrete was not harmed (TB 17
   March 1962, p. 1). In October 1963 there was dancing on Saturdays (TB 12 October 1963, p. 3).
+
+## NYKIRKE-001, Solhøiden Turisthytte
+
+- **The history** is from Ole Jan Aasen, «Solhøiden Turisthytte»
+  ([Borreminne 2021, pp. 37–56](https://www.borreminne.com/article/548-solhoiden-turisthytte)): the barrack from Andebu,
+  the opening in July 1947, the rebuilding «around 1960», the sale in 1976 and the fire on 29 April 1980. The reopening on
+  24 September 1949 is in GJ the same day. Norges handelskalender 1964 and AB64 list the place under Nykirke. The article
+  also tells of private matters of people who lived there. They are left out.
+- **The south and the east side** are from an undated colour photo in that article. It was only measured. A camera was
+  fitted to it: the corners of the roof in the aerial photo of 18 May 1964 fall within four pixels. That photo shows the
+  same roofs, so the house was rebuilt before that day.
+- **The ground** is from the aerial photo of 18 May 1964 (norgeibilder.no, project Vestfold 1964) and Kartverket's laser
+  heights. A quarry south of the road and a filling beside the site are newer than 1964, and are evened out.
+- **Assumed:** the back and the western gable, the car, the bushes one by one, the tables on the terrace, that all the
+  conifers are spruces (many were pines), and that the pale line along the outer side of the bend was a low wall.
+  No sign can be read in the picture, so there is none. The rooms are not drawn.
+- **The houses around** (NYKIRKE-002 – 011) have only their roofs from the aerial photo. Heights, colours, windows and
+  doors are assumed. Beyond the detailed tile, only woods, fields and water are shown, and no houses.
+- **Not known:** the exact year of the rebuilding. Gjengangeren has many parties there from 1957 on, but no article about
+  the building was found.

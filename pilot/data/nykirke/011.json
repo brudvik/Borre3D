@@ -1,0 +1,16 @@
+{
+  "id": "NYKIRKE-011",
+  "title": "Hytta i skogen nordøst for Solhøiden",
+  "facts": ["En hytte i skogen, et stykke inn fra hovedveien"],
+  "sources": ["Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)", "Laserskanning av bakken (© Kartverket)"],
+  "missing": ["Høyden, fargen, vinduene og dørene er antatt", "Hvem som eide huset, og når det ble bygd"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-2973.4, 6421.4, 0.75, 9, 7, 2.5, 4.3],
+      "shape": "gable",
+      "wall": "brown",
+      "roof": "#8a857a"
+    }
+  ]
+}

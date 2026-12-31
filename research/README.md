@@ -120,6 +120,8 @@ Prestegården: Widerøe 24.6.1959 (128831, NB, falt i det fri). Kiosken: fb_092 
 ### Klipp det kan være verdt å spørre eierne om
 Ingen av disse er lastet ned eller brukt. (Volvo B615 fra 1964, kanalen Stoppested, https://www.youtube.com/watch?v=C4hBCoeT9f0, er i bruk etter avtale.)
 - MrA327: https://www.youtube.com/watch?v=gDn8nuif3Yc
+- `02d…/1964_solhoiden/`: seks skjermbilder fra Norge i bilder, prosjekt 4437 (Vestfold 1964), av Solhøiden Turisthytte og bakken mot Nykirke, 0,2 til 1,6 m per piksel. `extents.json` gir nordvesthjørnet i modellens meter og meter per piksel.
+- `02…/kartverket_terreng/{dtm1,dom1}_utm33_238600_6597350_900x700.tif` og `dtm10_utm33_237800_6597200_270x140.tif`: terreng ved Solhøiden, fra Kartverkets WCS.
 - `02d…/1960_notteroy-tjome/`: 80 skjermbilder fra Norge i bilder, prosjekt 4439 (Nøtterøy - Tjøme 1960), fra Glenne til sør for Åsgårdstrand, 0,33 og 0,66 m per piksel. `*_extents.json` gir utstrekningen til hvert bilde i UTM33. `1964_vestfold/` har seks bilder av Glenne fra prosjekt 4437, der 1960 mangler.
 - `02c…/osm_borre_asgardstrand_sor.json`: veier, bygninger og kystlinje fra OpenStreetMap (Overpass), bbox 59.338,10.435,59.388,10.49.
 - `02…/kartverket_terreng/{dtm1,dom1}_utm32_{581000,583000}_{6578500,6580000}_2000x1500.tif`: 1 m terreng og overflate mot Åsgårdstrand, fra Kartverkets WCS.

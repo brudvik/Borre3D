@@ -1,0 +1,155 @@
+{
+  "id": "NYKIRKE-001",
+  "title": "Solhøiden Turisthytte",
+  "facts": [
+    "Turisthytte, spisested og selskapslokale på toppen av bakken mellom Skoppum og Nykirke. Hovedveien gikk rett nedenfor, og bussen stoppet ved avkjørselen",
+    "Norsk Motorklubb, avdeling Horten, kjøpte en brakke fra arbeidstjenestens leir i Andebu på auksjon i 1946 og satte den opp her på leid skogsgrunn. Hytta åpnet i juli 1947 med 32 køyplasser",
+    "Egil Aarø malte biler, fly og motorsykler på veggene inne. Spisestuen var gyllenbrun",
+    "Høsten 1949 tok Randi Berge over driften, og et par år senere kjøpte hun og Ivar Berge huset med fem mål tomt",
+    "Rundt 1960 ble brakka bygd om til det huset som vises: en tredel lengre, med ny andre etasje med 18 rom, og med toaletter og bodega i kjelleren. Det var plass til 200 ved bordene",
+    "I kjelleren var det bodega for rundt 35 gjester, og ved hovedinngangen sto en flipperautomat",
+    "Bryllup, foreningsfester og militære konferanser ble holdt her. Noen somre var det campingplass vest for huset",
+    "Huset ble solgt i 1976, brant 29. april 1980 og ble aldri bygd opp igjen. Bussholdeplassen heter fortsatt Solhøyden"
+  ],
+  "sources": [
+    "Ole Jan Aasen: «Solhøiden Turisthytte», Borreminne 2021, s. 37–56 (https://www.borreminne.com/article/548-solhoiden-turisthytte), med et fargefoto av huset etter ombyggingen",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): taket, tunet, plenen og veiene",
+    "Laserskanning av bakken (© Kartverket): høydene",
+    "Gjengangeren 24. september 1949: annonse for gjenåpningen (Nasjonalbiblioteket)",
+    "Norges handelskalender 1964 (Nasjonalbiblioteket): «Solhøiden Turisthytte, restaurant, overnatting»",
+    "Adressebok for Vestfold 1964/65 (Nasjonalbiblioteket)"
+  ],
+  "missing": [
+    "Nøyaktig når huset ble bygd om. Artikkelen sier rundt 1960",
+    "Fargefotoet er ikke datert. Det viser huset slik flyfotoet fra 1964 viser taket, og fargene er tatt fra det",
+    "Baksiden mot nord og gavlen mot vest er ikke med på noe bilde vi har funnet. Vinduene og dørene der er antatt",
+    "Hva som sto på skiltene, og hvor de hang",
+    "Rommene inne er ikke tegnet"
+  ],
+  "basis": "drawn",
+  "colours": "Gråhvit stående panel, hvit mur, røde tak og rødbrunt tre i inngangen, etter fargefotoet i Borreminne",
+  "buildings": [
+    {
+      "box": [-3053.18, 6302.53, -0.055, 4.94, 10.4, 6.6, 6.6],
+      "shape": "flat",
+      "wall": "#e8e6dc",
+      "roof": "#6d6a64",
+      "base": 69.8,
+      "isOld": false,
+      "parts": {
+        "boarded": true,
+        "plinth": 0.03,
+        "plinthColour": "#e2e0d8",
+        "flat": {
+          "edge": "#d6d4ca",
+          "high": 0.16,
+          "over": 0.05
+        },
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-3064.06, 6303.13, -0.055, 16.86, 10.4, 5.64, 6.55],
+      "shape": "gable",
+      "wall": "#e8e6dc",
+      "roof": "#a8483d",
+      "base": 69.8,
+      "isOld": false,
+      "parts": {
+        "boarded": true,
+        "plinth": 0.03,
+        "plinthColour": "#e2e0d8",
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-3064.98, 6309.69, -0.055, 6.5, 2.6, 5.1, 5.6],
+      "shape": "lean",
+      "wall": "#e8e6dc",
+      "roof": "#a8483d",
+      "base": 69.8,
+      "isOld": false,
+      "parts": {
+        "boarded": true,
+        "plinth": 0.03,
+        "plinthColour": "#e2e0d8",
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-3056.59, 6310.18, -0.055, 10.2, 4.5, 2.9, 2.9],
+      "shape": "flat",
+      "wall": "#e8e6dc",
+      "roof": "#6d6a64",
+      "base": 69.8,
+      "isOld": false,
+      "parts": {
+        "boarded": true,
+        "plinth": 0.03,
+        "plinthColour": "#e2e0d8",
+        "flat": {
+          "edge": "#d6d4ca",
+          "high": 0.16,
+          "over": 0.1
+        },
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "bushes": [
+      ["bush", -3071.9, 6289.9, 2.1],
+      ["bush", -3070.5, 6289.6, 2.1],
+      ["bush", -3069.1, 6289.2, 1.7],
+      ["bush", -3067.6, 6289.9, 2.3],
+      ["bush", -3066.2, 6289.5, 1.9],
+      ["bush", -3064.8, 6288.6, 2.0],
+      ["bush", -3063.3, 6288.7, 2.0],
+      ["bush", -3061.8, 6288.8, 1.8],
+      ["bush", -3060.4, 6288.7, 2.3],
+      ["bush", -3056.0, 6288.6, 2.2],
+      ["bush", -3054.6, 6288.4, 1.7],
+      ["bush", -3052.9, 6290.1, 2.3],
+      ["bush", -3051.1, 6290.8, 2.2],
+      ["bush", -3049.4, 6289.7, 1.9],
+      ["bush", -3047.9, 6288.2, 1.5],
+      ["bush", -3050.5, 6287.6, 1.6],
+      ["bush", -3052.7, 6287.5, 1.8],
+      ["bush", -3054.8, 6287.2, 1.6],
+      ["bush", -3046.2, 6286.9, 1.3],
+      ["bush", -3070.8, 6291.7, 2.1],
+      ["bush", -3067.3, 6291.4, 1.9],
+      ["bush", -3063.7, 6291.3, 2]
+    ],
+    "trees": [
+      ["birch", -3044.4, 6286.3, 5.5],
+      ["birch", -3040.3, 6284.6, 7],
+      ["birch", -3042.4, 6289.2, 6]
+    ],
+    "cars": [[-3043.3, 6299.0, "car", "#dfe0cf", -8]]
+  }
+}

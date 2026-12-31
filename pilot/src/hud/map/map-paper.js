@@ -4,7 +4,7 @@
  */
 import { SCENE } from '../../core/helpers.js';
 import { isMobile } from '../../core/stage.js';
-import { EAST, groundHeight } from '../../core/terrain.js';
+import { EAST, HILL_COUNTRY, groundHeight } from '../../core/terrain.js';
 import { SEA_LEVEL } from '../../ferry/berths.js';
 import { GROUND_LAYERS } from '../../ground/ground-layers.js';
 
@@ -21,7 +21,7 @@ const AT_ONCE = 8;
 const HOME_DOT = isMobile ? 7 : 4.5;
 
 /**
- * The papers: this side of the fjord, and Moss. Measures are in metres east and north.
+ * The papers: this side of the fjord, Moss, and the hills around Solhøiden. Measures are in metres east and north.
  */
 const PAPERS = [
   { west: -2820, north: 4760, east: EAST.shore.x0, south: -4300, dot: HOME_DOT },
@@ -32,7 +32,17 @@ const PAPERS = [
     south: EAST.shore.y0 - (EAST.shore.ny - 1) * EAST.shore.d,
     dot: HOME_DOT * 2,
   },
+  {
+    west: HILL_COUNTRY.x0,
+    north: HILL_COUNTRY.y0,
+    east: HILL_COUNTRY.x0 + (HILL_COUNTRY.nx - 1) * HILL_COUNTRY.d,
+    south: 4400,
+    dot: HOME_DOT * 1.5,
+  },
 ];
+
+/** North of this, the map shows the hills around Solhøiden, in metres. */
+const HILLS_FROM = 5200;
 
 /**
  * Loads a picture.
@@ -118,11 +128,12 @@ async function paintPaper(paper) {
  * The paper for a point. It is painted when it is first asked for.
  *
  * @param {number} x - metres east of the origin
+ * @param {number} y - metres north of the origin
  * @param {function(): void} done - called when a new paper is ready
  * @returns {Object} from PAPERS, with `picture` when it is ready
  */
-export function paperAt(x, done) {
-  const paper = PAPERS[x > PAPERS[0].east ? 1 : 0];
+export function paperAt(x, y, done) {
+  const paper = PAPERS[x > PAPERS[0].east ? 1 : y > HILLS_FROM ? 2 : 0];
   paper.painting ??= paintPaper(paper).then(done, (error) => console.error(error));
   return paper;
 }

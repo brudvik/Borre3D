@@ -1,0 +1,22 @@
+{
+  "id": "NYKIRKE-002",
+  "title": "Huset nord for Solhøiden",
+  "facts": ["Et hus på to sider av tunet nord for Solhøiden Turisthytte, ved veien inn i skogen"],
+  "sources": ["Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)", "Laserskanning av bakken (© Kartverket)"],
+  "missing": [
+    "Hva huset ble brukt til. Årsskriftet Borreminne nevner en garasje ved turisthytta",
+    "Høyden, fargen, vinduene og dørene er antatt"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-3069, 6328, -0.055, 8.2, 7, 2.6, 4.6],
+      "shape": "gable",
+      "wall": "untreated",
+      "roof": "#5d5a55",
+      "parts": {
+        "plinth": 0.2
+      }
+    }
+  ]
+}

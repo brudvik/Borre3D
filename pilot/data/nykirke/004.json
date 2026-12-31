@@ -1,0 +1,52 @@
+{
+  "id": "NYKIRKE-004",
+  "title": "Hytter i skogen nord for Solhøiden",
+  "facts": ["Seks hytter og skjul sto tett i skogen nord for Solhøiden Turisthytte"],
+  "sources": ["Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)", "Laserskanning av bakken (© Kartverket)"],
+  "missing": [
+    "Om de hørte til turisthytta eller var private hytter",
+    "Høyden, fargen, vinduene og dørene er antatt"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-3108, 6363.5, -0.25, 8, 5.4, 2.3, 3.7],
+      "shape": "gable",
+      "wall": "brown",
+      "roof": "#8a857a"
+    },
+    {
+      "box": [-3085, 6372, -0.3, 9, 6, 2.4, 4],
+      "shape": "gable",
+      "wall": "ochre",
+      "roof": "#8a857a"
+    },
+    {
+      "box": [-3057, 6372, -0.1, 4.6, 4.2, 2.2, 3.2],
+      "shape": "gable",
+      "wall": "untreated",
+      "roof": "#8a857a",
+      "isOutbuilding": true
+    },
+    {
+      "box": [-3049, 6372, -0.1, 5.4, 4.6, 2.2, 3.3],
+      "shape": "gable",
+      "wall": "brown",
+      "roof": "#8a857a"
+    },
+    {
+      "box": [-3095.6, 6377, -0.35, 4, 3, 2, 2.7],
+      "shape": "gable",
+      "wall": "untreated",
+      "roof": "#8a857a",
+      "isOutbuilding": true
+    },
+    {
+      "box": [-3098.4, 6372.2, 1.2, 3.4, 2.6, 2, 2.6],
+      "shape": "gable",
+      "wall": "untreated",
+      "roof": "#8a857a",
+      "isOutbuilding": true
+    }
+  ]
+}

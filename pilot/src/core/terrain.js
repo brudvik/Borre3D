@@ -22,6 +22,9 @@ function decodeHeights(base64) {
 /** The other side of the fjord, from east.json: the grids `town` and `shore`, and houses. */
 export const EAST = DATA.east;
 
+/** The coarse terrain around Solhøiden, north of the wide landscape. */
+export const HILL_COUNTRY = DATA['solhoiden-land'].around;
+
 /** Levelled gardens in Åsgårdstrand, from the files of the houses. */
 const LEVELLED = STANDING_HOUSES.flatMap(({ garden }) => garden?.level ?? []);
 
@@ -47,6 +50,7 @@ for (const g of [
   SCENE.parkTerrain,
   SCENE.wideTerrain,
   SCENE.aasgaardstrandTerrain,
+  HILL_COUNTRY,
   ...SCENE.westTiles,
   EAST.town,
   EAST.shore,
@@ -246,6 +250,7 @@ export function groundHeight(x, y) {
   if (insideNear(x, y)) return sampleGrid(SCENE.nearTerrain, x, y);
   if (insidePark(x, y)) return sampleGrid(SCENE.parkTerrain, x, y);
   if (x > EAST.shore.x0) return sampleGrid(westTile(x, y) ?? eastGrid(x, y), x, y);
-  const wide = insideWide(x, y) ? SCENE.wideTerrain : SCENE.aasgaardstrandTerrain;
+  const north = y > SCENE.wideTerrain.y0 ? HILL_COUNTRY : SCENE.wideTerrain;
+  const wide = insideWide(x, y) ? north : SCENE.aasgaardstrandTerrain;
   return sampleGrid(westTile(x, y) ?? (insideFar(x, y) ? SCENE.farTerrain : wide), x, y);
 }
