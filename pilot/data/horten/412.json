@@ -1,0 +1,100 @@
+{
+  "id": "HORTEN-412",
+  "title": "Pedersgata 8, hvitt hus med fire vinduer på rad",
+  "facts": [
+    "Eldre, hvitt trehus med rødbrunt tak og fire høye vinduer på rad mot sørøst. Et listverk deler veggen under loftet",
+    "Det lille hvite huset med pipe ved siden av kan ha vært bryggerhus. Et hvitt gjerde går langs begge gatene"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002509",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Om det lille huset virkelig var bryggerhus",
+    "Veggene mot nord er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Pedersgata 8",
+  "property": "20/334",
+  "buildings": [
+    {
+      "box": [864.6, 2208.6, 1.26, 8.8, 7.6, 4.4, 7.8],
+      "shape": "gable",
+      "wall": "#e9e8df",
+      "roof": "#8d5d53",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [[0, -0.1, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 1.4, 0.85, 1.6],
+          ["F", 0.37, 1.4, 0.85, 1.6],
+          ["F", 0.66, 1.4, 0.85, 1.6],
+          ["F", 0.86, 1.4, 0.85, 1.6],
+          ["K", 0.17, -0.1, 0.7, 0.35],
+          ["K", 0.6, -0.1, 0.7, 0.35]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.4, 0.85, 1.6],
+          ["F", 0.8, 1.4, 0.85, 1.6],
+          ["D", 0.5, 0.6, 0.95, 2.1, "#6b4a38"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.4, 0.85, 1.6],
+          ["F", 0.7, 1.4, 0.85, 1.6]
+        ],
+        "g-1": [
+          ["F", 0.45, 4.9, 0.95, 1.4],
+          ["k", 0.15, 5, 0.4, 0.7]
+        ]
+      }
+    },
+    {
+      "box": [853.5, 2204.6, 1.08, 6.4, 4.6, 2.6, 4.3],
+      "shape": "gable",
+      "wall": "#e8e6da",
+      "roof": "#9a6a5c",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.2,
+        "chimneys": [[0.6, 0, "dark"]],
+        "boarded": true
+      },
+      "walls": {
+        "l1": [["k", 0.2, 1.6, 0.4, 0.4]],
+        "l-1": [],
+        "g1": [["D", 0.5, 0.05, 0.9, 1.8, "#7a6a58"]],
+        "g-1": [["k", 0.6, 1, 0.7, 0.7]]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [858.6, 2217.2],
+          [874.8, 2216.4],
+          [873, 2207.4],
+          [867.8, 2196.6]
+        ],
+        "boards",
+        1.0,
+        null,
+        "#e6e5dd"
+      ]
+    ],
+    "gone": [
+      [876.5, 2210.5],
+      [852.5, 2212.5]
+    ]
+  }
+}
