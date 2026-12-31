@@ -177,7 +177,7 @@ export function goToHouse(record) {
     const away = Math.hypot(x0 - state.x, y0 - state.y);
     // not far up at a tall house, but always so far that the foot of a house on a slope is seen
     const highest = Math.max(0.3, Math.atan2(base + 1 - eye, away));
-    state.pitch = Math.max(-0.2, Math.min(highest, Math.atan2(base + height * 0.5 - eye, away)));
+    state.pitch = Math.max(-0.32, Math.min(highest, Math.atan2(base + height * 0.5 - eye, away)));
     markPlaceButton();
   }
   selectHouse(record);

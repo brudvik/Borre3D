@@ -27,6 +27,7 @@ export default async function ({ pilot, check }) {
     [-1320, -2812, -1255, -2768], // the gravel at the breaker's yard and the shop at Ra
     [-1330, -2835, -1300, -2812], // the pumps and the workshop at Ra
     [-334, 74, -326, 84], // the gravel up to the house at Sandeveien 23
+    [1696, 3996, 1764, 4060], // the schoolyard of the gymnas in Horten, and the building site in it
   ];
   const isYard = (x, y) => YARDS.some(([w, s, e, n]) => x > w && x < e && y > s && y < n);
   // At the bus factory the gravel goes on under the floors, and chassis stand in rows in the yard: a place,
