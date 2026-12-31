@@ -1,0 +1,69 @@
+{
+  "id": "GRANLY-014",
+  "title": "Tveitenveien 13, gult hus med lyst tak",
+  "facts": ["Gult hus med lyst tak og pipe på mønet, på en gruslagt tomt med lav mur mot veien i 1960"],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002588 og 002603",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Tveitenveien 13",
+  "property": "21/135",
+  "buildings": [
+    {
+      "box": [553.9, 1749.2, 1.311, 9.4, 7.4, 4.0, 7.0],
+      "shape": "gable",
+      "wall": "#dcc27c",
+      "roof": "#8f8b82",
+      "parts": {
+        "chimneys": [[0.9, -0.4, "brick"]],
+        "boarded": true,
+        "plinth": 0.6,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.27, 1.15, 1.7, 1.35],
+          ["F", 0.84, 1.2, 1.0, 1.35],
+          ["K", 0.2, -0.1, 0.7, 0.35],
+          ["K", 0.72, -0.1, 0.7, 0.35]
+        ],
+        "l-1": [
+          ["F", 0.25, 1.35, 1.15, 1.25],
+          ["D", 0.55, 0.6, 0.95, 2.05, "#7a5632"],
+          ["F", 0.8, 1.3, 1.1, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.7, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["k", 0.3, 1.6, 0.7, 0.7],
+          ["G", 0.55, 3.7, 1.7, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [563.6, 1737],
+          [568.2, 1752.6],
+          [559, 1755.6]
+        ],
+        "masonry",
+        0.5
+      ]
+    ],
+    "gone": [[540.5, 1744.5]]
+  }
+}
