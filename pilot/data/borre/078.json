@@ -1,0 +1,42 @@
+{
+  "id": "BORRE-078",
+  "title": "Uthus ved Raveien",
+  "facts": [
+    "Harald Amundsen drev et lite motorsykkelverksted i Raveien, med telefon 7269. Han står i handelskalenderen for 1964. Verkstedet kan ha vært her eller i BORRE-086, men vi vet ikke hvilket av husene det var.",
+    "Hvitt uthus med rødbrunt tegltak og en rød og en gul port på gavlen"
+  ],
+  "sources": [
+    "Widerøes fargebilde nr. 2595 fra 1960",
+    "Borreminne 2020, s. 151–152",
+    "Gjengangeren 25. april 1958, s. 6, og 17. juni 1961, s. 6",
+    "Norges handelskalender 1964, s. 1261–1262, Nasjonalbiblioteket",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes flyfoto nr. 141623 fra 27. august 1963 (Nasjonalbiblioteket)",
+    "Widerøes fargebilder nr. 2594 og 2595 fra 19. juli 1960",
+    "Widerøes fargefoto nr. 136524 fra 14. juli 1964 (Nasjonalbiblioteket)"
+  ],
+  "missing": ["Hva bygningen ble brukt til", "Når den ble bygd"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-117.2, -121.2, -0.53, 7.2, 4.8, 2.87, 4.59],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "redBrown",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": []
+      },
+      "walls": {
+        "g1": [
+          ["X", 0.25, 0.05, 1.15, 2.1, "#7d2f35"],
+          ["O", 0.52, 0.05, 1.2, 2.1],
+          ["X", 0.8, 0.05, 1.1, 2.1, "#b9873a"]
+        ],
+        "l1": [["F", 0.6, 1.2, 0.9, 0.9]],
+        "l-1": [],
+        "g-1": []
+      }
+    }
+  ]
+}
