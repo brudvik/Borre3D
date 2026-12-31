@@ -1,0 +1,63 @@
+{
+  "id": "GRANLY-005",
+  "title": "Granlyveien 1, gult hus i to etasjer",
+  "facts": [
+    "Gult trehus i to etasjer på hjørnet av Granlyveien og Strømsveien, med altan over inngangen mot øst",
+    "Tegnet etter fargebilder fra juli 1960 og flyfotoet fra 1964"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002588 og 002603",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Granlyveien 1",
+  "property": "21/77",
+  "buildings": [
+    {
+      "box": [466.4, 1704.6, 1.33, 9.8, 8.1, 5.3, 7.8],
+      "shape": "gable",
+      "wall": "#dcc88c",
+      "roof": "#8f8b82",
+      "parts": {
+        "chimneys": [[0.3, -0.7, "brick"]],
+        "boarded": true,
+        "plinth": 0.6,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.56, 1.35, 1.35, 1.25],
+          ["D", 0.84, 0.6, 0.95, 2.05, "#7a4a22"],
+          ["F", 0.55, 3.9, 1.3, 1.25],
+          ["A", 0.84, 3.3, 2.4, 1.3],
+          ["K", 0.3, -0.1, 0.7, 0.35],
+          ["K", 0.62, -0.1, 0.7, 0.35]
+        ],
+        "l-1": [
+          ["F", 0.25, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.25, 3.9, 1.15, 1.25],
+          ["F", 0.7, 3.9, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.3, 3.9, 1.15, 1.25],
+          ["F", 0.7, 3.9, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.27, 1.35, 1.15, 1.25],
+          ["F", 0.74, 1.35, 1.15, 1.25],
+          ["F", 0.27, 3.9, 1.15, 1.25],
+          ["F", 0.74, 3.9, 1.15, 1.25]
+        ]
+      }
+    }
+  ]
+}
