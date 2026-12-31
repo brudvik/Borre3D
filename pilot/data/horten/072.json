@@ -2,33 +2,28 @@
   "id": "HORTEN-072",
   "title": "Baggerød hotell",
   "facts": [
-    "Hotellet i Strandgata 9 fikk nybygg i 1956, tegnet av arkitekten Lange. I kjelleren var det jazzklubb om vinteren",
-    "Foran lå en terrasse med hvite hagemøbler, og en plen med lave steinkanter ned mot havna",
-    "Tegnet etter Widerøes fargefoto fra 1960. Her er det nå leiligheter"
+    "Hotellet i Strandgata 9 åpnet 20. juni 1956. Det hadde 20 gjesterom, spisesal, salong og to selskapslokaler i kjelleren, der det var jazzklubb om vinteren",
+    "Hovedinngangen er i Søndre Enggate. Navnet sto med lysende bokstaver både der og på fronten mot Strandgata",
+    "Foran spisesalen lå en liten friluftsrestaurant med hvite møbler, og en trapp ned til flere bord. Hagen hadde plen, lav steinkant, fontene og fem flaggstenger",
+    "Baggerød begynte som hospits i Strandgata 1 i 1932. Der nybygget kom, hadde det ligget eldre hoteller. Her er det nå leiligheter"
   ],
   "sources": [
     "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/09b6c5d0b2fa94ab481c8d31662d5709)",
     "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/32de14efc54d0adec60b6232e666e077)",
+    "Gjengangeren 21. juni 1956, s. 2–3, med bilde av fronten (Nasjonalbiblioteket)",
     "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
     "Borreminne 2016, s. 102–105",
     "Endre Pedersen: «Det var da, det …», Borreminne 1989, s. 17"
   ],
   "missing": [
-    "At dette er Baggerød, er sluttet av adressen, byggeåret og stilen. Skiltet på veggen er ikke leselig på bildet",
+    "Hvor mange bord som var satt ut i mai 1964, og nøyaktig hvor de sto",
+    "Hvordan fontenen så ut på nært hold",
     "Baksiden"
   ],
   "basis": "drawn",
   "buildings": [
     {
-      "box": [
-        1818,
-        3434.3,
-        0.917,
-        19.5,
-        12,
-        10.7,
-        10.9
-      ],
+      "box": [1818, 3434.3, 0.917, 19.5, 12, 10.7, 10.9],
       "shape": "flat",
       "wall": "#eceade",
       "roof": "#a3a49f",
@@ -38,80 +33,36 @@
         "wallKind": 5,
         "plinth": 1,
         "flat": {
-          "edge": "#d9d8cd",
+          "edge": "#7fa3a0",
           "high": 0.25,
-          "over": 0.3,
+          "over": 0.35,
           "hats": [
-            [
-              -0.5,
-              -1,
-              4.5,
-              3,
-              1.5,
-              "#dedccf"
-            ],
-            [
-              -6.5,
-              -2,
-              1,
-              1,
-              1,
-              "#8b5a49"
-            ]
+            [2.8, -2, 5, 2.6, 1.4, "#cfccbf"],
+            [-8.2, -1.8, 0.9, 0.7, 0.55, "#8b5a49"],
+            [-6.1, 1.3, 0.9, 0.7, 0.55, "#8b5a49"],
+            [-3.1, -0.9, 0.9, 0.7, 0.55, "#8b5a49"],
+            [-1.2, 1.3, 0.9, 0.7, 0.55, "#8b5a49"],
+            [3.5, 1.6, 0.9, 0.7, 0.55, "#8b5a49"],
+            [8.3, -1.1, 1.8, 0.7, 0.55, "#8b5a49"],
+            [1.9, -2.2, 1, 0.9, 2.2, "#6d4a3f"],
+            [3.8, -2.2, 1, 0.9, 2.1, "#6d4a3f"]
           ]
         },
         "annexes": [
           {
             "face": "l",
-            "from": 1.7,
-            "to": 9.6,
+            "from": 1.85,
+            "to": 9.7,
             "out": 2,
-            "high": 3.5,
-            "low": 3.4,
+            "high": 4.1,
+            "low": 4.0,
             "roof": "flat",
             "features": [
-              [
-                "T",
-                0.1,
-                1.3,
-                1.6,
-                1.0
-              ],
-              [
-                "T",
-                0.26,
-                1.3,
-                1.6,
-                1.0
-              ],
-              [
-                "T",
-                0.42000000000000004,
-                1.3,
-                1.6,
-                1.0
-              ],
-              [
-                "T",
-                0.58,
-                1.3,
-                1.6,
-                1.0
-              ],
-              [
-                "T",
-                0.74,
-                1.3,
-                1.6,
-                1.0
-              ],
-              [
-                "T",
-                0.9,
-                1.3,
-                1.6,
-                1.0
-              ]
+              ["F", 0.15, 2.15, 1.05, 1.35],
+              ["F", 0.31, 2.15, 1.05, 1.35],
+              ["F", 0.46, 2.15, 1.05, 1.35],
+              ["F", 0.62, 2.15, 1.05, 1.35],
+              ["F", 0.78, 2.15, 1.05, 1.35]
             ]
           }
         ],
@@ -119,130 +70,77 @@
           "l1": {
             "frame": "#f4f2e8",
             "floors": [
-              [
-                8.2,
-                1.35,
-                1.1,
-                [
-                  2.4,
-                  4.9,
-                  7.3,
-                  9.7,
-                  12.1,
-                  14.5,
-                  16.9
-                ]
-              ],
-              [
-                5.0,
-                1.35,
-                1.1,
-                [
-                  2.4,
-                  4.9,
-                  7.3,
-                  9.7,
-                  12.1,
-                  14.5,
-                  16.9
-                ]
-              ],
-              [
-                1.7,
-                1.35,
-                1.1,
-                [
-                  2.4,
-                  4.9
-                ]
-              ]
+              [8.2, 1.35, 1.1, [4.9, 7.3, 9.7, 12.1, 14.5, 16.9]],
+              [5, 1.35, 1.1, [4.9, 7.3, 9.7, 12.1, 14.5, 16.9]],
+              [7.45, 2.1, 1.2, [2.4]],
+              [4.25, 2.1, 1.2, [2.4]],
+              [1.95, 1.35, 1.1, [2.4, 4.9, 7.3]],
+              [0.3, 0.6, 1, [4.9]]
             ],
-            "shop": {
-              "high": 3.2,
-              "wood": "#5e3427",
-              "openings": [
-                [
-                  "D",
-                  8.6,
-                  10
-                ]
-              ]
-            },
-            "signs": [
-              [
-                "BAGGERØD HOTELL",
-                0.7,
-                6.2,
-                3.75,
-                0.42,
-                null,
-                "#4a4f52",
-                "plain"
-              ]
+            "signs": [["BAGGERØD HOTELL", 0.65, 4.35, 3.65, 0.36, null, "#4a4f52", "plain"]],
+            "panels": [
+              [1.75, 3.05, 7.35, 8.15, "#dfddd3"],
+              [1.75, 3.05, 4.15, 4.95, "#dfddd3"]
             ]
           },
           "g-1": {
             "frame": "#33424f",
-            "floors": [
-              [
-                2.2,
-                7.6,
-                1.3,
-                [
-                  5.2
-                ],
-                "pane"
-              ]
-            ]
+            "floors": [[2.2, 7.6, 1.3, [5.2], "pane"]],
+            "canopies": [[8, 10.4, 2.6, 1, "#8fa3a2"]],
+            "shop": {
+              "high": 2.5,
+              "wood": "#5e3427",
+              "openings": [["D", 8.6, 9.8]]
+            },
+            "signs": [["BAGGERØD HOTELL", 7.6, 10.8, 3.0, 0.32, null, "#4a4f52", "plain"]]
           },
           "g1": {
             "frame": "#f4f2e8",
             "floors": [
-              [
-                1.7,
-                1.35,
-                1.1,
-                3
-              ],
-              [
-                5,
-                1.35,
-                1.1,
-                3
-              ],
-              [
-                8.2,
-                1.35,
-                1.1,
-                3
-              ]
+              [1.7, 1.35, 1.1, 3],
+              [5, 1.35, 1.1, 3],
+              [8.2, 1.35, 1.1, 3]
             ]
           },
           "l-1": {
             "frame": "#f4f2e8",
             "floors": [
-              [
-                1.7,
-                1.35,
-                1.1,
-                7
-              ],
-              [
-                5,
-                1.35,
-                1.1,
-                7
-              ],
-              [
-                8.2,
-                1.35,
-                1.1,
-                7
-              ]
+              [1.7, 1.35, 1.1, 7],
+              [5, 1.35, 1.1, 7],
+              [8.2, 1.35, 1.1, 7]
             ]
           }
         }
-      }
+      },
+      "from": "1956-06-20"
     }
-  ]
+  ],
+  "garden": {
+    "flagpoles": [
+      [1834.5, 3434.1, 6.5],
+      [1837.0, 3432.1, 6.5],
+      [1839.5, 3430.2, 6.5],
+      [1842.1, 3428.2, 6.5],
+      [1844.6, 3426.3, 6.5]
+    ],
+    "hedges": [
+      [
+        [
+          [1833.5, 3434.0],
+          [1843.8, 3426.0]
+        ],
+        0.9,
+        0.6
+      ]
+    ],
+    "clear": [
+      [
+        [1816.2, 3422.1],
+        [1829.3, 3439.2],
+        [1845.2, 3427.0],
+        [1837.1, 3414.9],
+        [1824.2, 3416.0]
+      ]
+    ]
+  }
 }

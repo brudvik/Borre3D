@@ -14,3 +14,13 @@ Gjengangeren, read at the National Library of Norway (NB). Pictures in newspaper
 - **The colours** are from Widerøe's photo of 1960: salmon red walls, brown windows, yellow letters on dark green.
 - **Assumed:** the flowers' colours, the kind of trees, and the back.
 - Grand bought Central Hotell, and took it over on 1 February 1958 (GJ 22 January 1958, p. 6).
+
+## HORTEN-072, Baggerød hotell
+
+- **The opening** was on 20 June 1956 (GJ 21 June 1956, pp. 2–3, with a picture of the front). The paper tells of the
+  rooms, the main door in Søndre Enggate and the lit name on both walls. The front is the same as in Widerøe's photo of
+  1960, where the name can be read too. So it is no longer only assumed that this is the hotel.
+- **The garden:** the paper tells of a lawn, a fountain and a low wall that were to come. The photo of 1960 shows them,
+  with the flagpoles and the white furniture. The aerial photo of 18 May 1964 gives the outline of the lawn.
+- **Assumed:** how many tables there were and where each stood, the shape of the fountain, and the back.
+- The hotel began in Strandgata 1 in 1932 (Borreminne 2016, pp. 102–105).

@@ -28,6 +28,7 @@ import { buildFountain } from './fountain.js';
 import { buildGjengangeren } from './gjengangeren.js';
 import { setUpMarket } from './market.js';
 import { buildGrandHorten } from './grand-horten.js';
+import { buildBaggerodHotel } from './baggerod-hotel.js';
 import { buildMethodistChurch } from './methodist-church.js';
 import { buildSavingsBank } from './savings-bank.js';
 import { lightGravelPitch } from './pitch-lamps.js';
@@ -119,6 +120,7 @@ export function buildHortenTown() {
   paveStreets();
   buildStorgataNineteen();
   buildGrandHorten();
+  buildBaggerodHotel();
   buildMethodistChurch();
   buildSavingsBank();
   buildCinema();
