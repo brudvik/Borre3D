@@ -1,0 +1,103 @@
+{
+  "id": "HORTEN-424",
+  "title": "Eikveien 21, tømmerplassen på hjørnet",
+  "facts": [
+    "Inngjerdet plass med bordstabler, plank og et langt, mørkegrått skur under blågrått papptak. Gjerdet var av mørke bord",
+    "I juli 1960 sto to okergule arbeidsbrakker på plassen. De sees ikke på flyfotoet fra 1964, men skuret og stablene er der",
+    "Hvilket firma som holdt til her, vet vi ikke. Plassen ligner et lager for en byggmester"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002509",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som eide tømmerplassen, og hva den ble brukt til",
+    "Hvor lenge brakkene sto der",
+    "Hva som lå i skuret"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Eikveien 21",
+  "property": "20/97",
+  "buildings": [
+    {
+      "box": [850, 2017.3, 1.1, 10.6, 8, 3.1, 3.7],
+      "shape": "gable",
+      "wall": "#5d6067",
+      "roof": "#9fb0b4",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.05,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.25, 0, 2.4, 2.3, "#54575e"],
+          ["L", 0.7, 0, 2.4, 2.3, "#54575e"]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [836.6, 2021.6, 1.12, 8.8, 8, 2.8, 3.8],
+      "shape": "gable",
+      "wall": "#e4e3da",
+      "roof": "#b7b4aa",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.2,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["k", 0.35, 1.5, 3.2, 0.7]],
+        "l-1": [],
+        "g1": [],
+        "g-1": [["L", 0.35, 0, 2.4, 2, "#d3d0c4"]]
+      }
+    }
+  ],
+  "garden": {
+    "site": {
+      "planks": [
+        [850.4, 2005.6, 0.95, 5.6, 1.3, 0.9],
+        [852.4, 2004.2, 0.95, 5.6, 1.3, 0.7],
+        [854.6, 2002.8, 0.9, 5.2, 1.3, 1.0],
+        [848.4, 2007.2, 0.95, 5, 1.2, 0.6],
+        [861.8, 2008.6, 1.15, 5, 1.2, 0.9],
+        [863.6, 2009, 1.15, 4.6, 1.1, 0.6],
+        [859.6, 2004.4, 0.8, 4.4, 1.1, 0.7],
+        [861.6, 2020.4, -0.35, 5.4, 1.1, 0.5],
+        [854.4, 2025, -0.35, 5, 1.2, 0.8],
+        [844.6, 2022.8, 1.1, 4.4, 1, 0.7]
+      ],
+      "logs": [[865.4, 2013.6, 1.15, 3.8, 6]]
+    },
+    "fences": [
+      [
+        [
+          [839.8, 2012.4],
+          [852, 2001.2],
+          [856.6, 1998.4],
+          [860.6, 2000],
+          [869.6, 2017.6]
+        ],
+        "boards",
+        1.2,
+        null,
+        "#565e6a"
+      ]
+    ],
+    "bushes": [["bush", 856.7, 2019.1, 1.5]],
+    "gone": [
+      [838.5, 2031.5],
+      [839.5, 2035.5],
+      [849.5, 2030.5]
+    ]
+  },
+  "replaces": [[855.0, 2014.0]]
+}
