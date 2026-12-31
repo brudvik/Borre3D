@@ -2,14 +2,15 @@
   "id": "HORTEN-249",
   "title": "Storgata 117, Wålengens Auto med Mobil bensinstasjon",
   "facts": [
-    "Bilverksted med flatt tak og store portar, og foran det en ny stasjonsbygning med butikk og utstilling, bygd etter 1960",
+    "Bilverksted med flatt tak og store porter, og foran det en ny stasjonsbygning med butikk og utstilling, bygd etter 1960",
     "I 1960 var forplassen en gruset parkeringsplass med lastebiler. Wålengens Auto fikk ny bensintank godkjent 27. april 1964, tre uker før flyfotoet",
     "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
   ],
   "sources": [
     "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/b344d3ef5660b6102e40b93e89a4fe11)",
     "Gjengangeren 7. mars 1964 og 28. april 1964 (nb.no)",
-    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Norges handelskalender 1958/59, 1962/63 og 1964/65, «Bensinstasjoner» under Horten (nb.no)"
   ],
   "missing": [
     "Hvordan stasjonen fra 1960-årene så ut. Tomt og tak er målt i flyfotoet fra 1964, resten er antatt",
@@ -19,28 +20,14 @@
   "basis": "drawn",
   "buildings": [
     {
-      "box": [
-        1110.6,
-        2744.2,
-        0.7,
-        22,
-        13.6,
-        4.4,
-        4.6
-      ],
+      "box": [1110.6, 2744.2, 0.7, 22, 13.6, 4.4, 4.6],
       "shape": "flat",
       "wall": "#e2ded3",
       "roof": "#b5b2aa",
       "parts": {
         "plinth": 0.15,
         "wallKind": 5,
-        "chimneys": [
-          [
-            7,
-            -2.4,
-            "brick"
-          ]
-        ],
+        "chimneys": [[7, -2.4, "brick"]],
         "flat": {
           "edge": "#d9d5c9",
           "high": 0.25,
@@ -49,34 +36,11 @@
         "fronts": {
           "l1": {},
           "l-1": {
-            "floors": [
-              [
-                1.8,
-                1.6,
-                1.6,
-                [
-                  3,
-                  7,
-                  11,
-                  15,
-                  19
-                ]
-              ]
-            ],
+            "floors": [[1.8, 1.6, 1.6, [3, 7, 11, 15, 19]]],
             "frame": "#efebe0"
           },
           "g1": {
-            "floors": [
-              [
-                1.6,
-                1.6,
-                1.4,
-                [
-                  4,
-                  9
-                ]
-              ]
-            ],
+            "floors": [[1.6, 1.6, 1.4, [4, 9]]],
             "frame": "#efebe0"
           },
           "g-1": {
@@ -86,16 +50,8 @@
               "high": 3.4,
               "wood": "#5a6066",
               "openings": [
-                [
-                  "P",
-                  1.4,
-                  5
-                ],
-                [
-                  "P",
-                  6.4,
-                  10
-                ]
+                ["P", 1.4, 5],
+                ["P", 6.4, 10]
               ]
             }
           }
@@ -103,15 +59,7 @@
       }
     },
     {
-      "box": [
-        1120.2,
-        2737.1,
-        0.72,
-        19,
-        10.4,
-        4,
-        4.2
-      ],
+      "box": [1120.2, 2737.1, 0.72, 19, 10.4, 4, 4.2],
       "shape": "flat",
       "wall": "#ece8dd",
       "roof": "#b8b5ad",
@@ -133,16 +81,8 @@
               "goods": "hardware",
               "wood": "#5a6066",
               "openings": [
-                [
-                  "P",
-                  0.8,
-                  4
-                ],
-                [
-                  "P",
-                  4.8,
-                  8
-                ]
+                ["P", 0.8, 4],
+                ["P", 4.8, 8]
               ]
             }
           },
@@ -152,43 +92,19 @@
             "shop": {
               "high": 3,
               "wood": "#5a6066",
-              "openings": [
-                [
-                  "P",
-                  1.6,
-                  5
-                ]
-              ]
+              "openings": [["P", 1.6, 5]]
             }
           },
           "l-1": {},
           "g-1": {
-            "floors": [
-              [
-                1.4,
-                1.4,
-                1.2,
-                [
-                  2.4,
-                  5.6
-                ]
-              ]
-            ],
+            "floors": [[1.4, 1.4, 1.2, [2.4, 5.6]]],
             "frame": "#efebe0"
           }
         }
       }
     },
     {
-      "box": [
-        1124.4,
-        2726,
-        -0.57,
-        18.6,
-        7.2,
-        3.6,
-        3.8
-      ],
+      "box": [1124.4, 2726, -0.57, 18.6, 7.2, 3.6, 3.8],
       "shape": "flat",
       "wall": "#ece8dd",
       "roof": "#b8b5ad",
@@ -204,52 +120,19 @@
         },
         "fronts": {
           "l-1": {
-            "floors": [
-              [
-                1.6,
-                1.6,
-                1.2,
-                [
-                  2,
-                  4.6
-                ]
-              ]
-            ],
+            "floors": [[1.6, 1.6, 1.2, [2, 4.6]]],
             "frame": "#efebe0",
             "shop": {
               "high": 3,
               "goods": "hardware",
               "wood": "#5a6066",
               "openings": [
-                [
-                  "W",
-                  7,
-                  10.6
-                ],
-                [
-                  "D",
-                  11.2,
-                  12.2
-                ],
-                [
-                  "W",
-                  12.8,
-                  17.6
-                ]
+                ["W", 7, 10.6],
+                ["D", 11.2, 12.2],
+                ["W", 12.8, 17.6]
               ]
             },
-            "signs": [
-              [
-                "WÅLENGENS AUTO",
-                7.4,
-                17.2,
-                3.08,
-                0.45,
-                null,
-                "#24406b",
-                "plain"
-              ]
-            ]
+            "signs": [["WÅLENGENS AUTO", 7.4, 17.2, 3.08, 0.45, null, "#24406b", "plain"]]
           },
           "g1": {
             "floors": [],
@@ -259,47 +142,15 @@
               "goods": "hardware",
               "wood": "#5a6066",
               "openings": [
-                [
-                  "W",
-                  0.5,
-                  3.2
-                ],
-                [
-                  "D",
-                  3.6,
-                  4.6
-                ],
-                [
-                  "W",
-                  5,
-                  6.8
-                ]
+                ["W", 0.5, 3.2],
+                ["D", 3.6, 4.6],
+                ["W", 5, 6.8]
               ]
             },
-            "signs": [
-              [
-                "Mobil",
-                1.6,
-                5.6,
-                2.98,
-                0.6,
-                "#f4f2ec",
-                "#1f4fa0"
-              ]
-            ]
+            "signs": [["Mobil", 1.6, 5.6, 2.98, 0.6, "#f4f2ec", "#1f4fa0"]]
           },
           "l1": {
-            "floors": [
-              [
-                1.4,
-                1.4,
-                1.2,
-                [
-                  3,
-                  8
-                ]
-              ]
-            ],
+            "floors": [[1.4, 1.4, 1.2, [3, 8]]],
             "frame": "#efebe0"
           },
           "g-1": {}
@@ -309,46 +160,14 @@
   ],
   "garden": {
     "pumps": [
-      [
-        1138.4,
-        2719.6,
-        0.86
-      ],
-      [
-        1140.6,
-        2717.2,
-        0.86
-      ]
+      [1138.4, 2719.6, 0.86],
+      [1140.6, 2717.2, 0.86]
     ],
     "cars": [
-      [
-        1137.4,
-        2735.2,
-        "car",
-        "#2d3a4a",
-        40
-      ],
-      [
-        1140.4,
-        2732.6,
-        "car",
-        "#7b8f86",
-        40
-      ],
-      [
-        1142.6,
-        2729.6,
-        "car",
-        "#e4e2da",
-        40
-      ],
-      [
-        1133.4,
-        2719.4,
-        "car",
-        "#3d5a78",
-        145
-      ]
+      [1137.4, 2735.2, "car", "#2d3a4a", 40],
+      [1140.4, 2732.6, "car", "#7b8f86", 40],
+      [1142.6, 2729.6, "car", "#e4e2da", 40],
+      [1133.4, 2719.4, "car", "#3d5a78", 145]
     ]
   }
 }
