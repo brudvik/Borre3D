@@ -34,9 +34,10 @@ function hutRoofHeight({ halfWidth, eaves, ridge }, Z) {
  * Builds one hut.
  *
  * @param {string} id - number of the house
+ * @param {number} [index] - which of its buildings the hut is. The first one is where a visitor is taken
  */
-function buildRoundHut(id) {
-  const house = startHouse(id);
+function buildRoundHut(id, index = 0) {
+  const house = startHouse(id, index);
   const { build, length, halfWidth, eaves } = house;
   const half = length / 2;
   const across = Array.from(
@@ -92,5 +93,5 @@ function buildRoundHut(id) {
  */
 export function buildRoundHuts() {
   buildRoundHut('HORTEN-361');
-  buildRoundHut('HORTEN-364');
+  buildRoundHut('HORTEN-364', 1);
 }
