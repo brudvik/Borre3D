@@ -4,10 +4,11 @@ Schools, offices and other public buildings in Horten in May 1964. Everything el
 Gjengangeren, read at the National Library of Norway (NB). W is one of Widerøe's photos from the air, at NB and in the
 public domain. HL is [Hortenleksikon](https://hortenleksikon.min-sky.org), CC BY-SA 4.0.
 
-| Number     | Building                                                                           | Looks from                                     | Assumed                             |
-| ---------- | ---------------------------------------------------------------------------------- | ---------------------------------------------- | ----------------------------------- |
-| HORTEN-385 | «Den røde», the brick school                                                       | W 002497 and W 002525                          | The sides to the west and the north |
-| HORTEN-386 | Horten høyere skole (the gymnas), with the old wooden school and the new gymnasium | W 147215, Borreminne 2018 and the aerial photo | The backs, the sand and the planks  |
+| Number     | Building                                                                            | Looks from                                     | Assumed                                       |
+| ---------- | ----------------------------------------------------------------------------------- | ---------------------------------------------- | --------------------------------------------- |
+| HORTEN-385 | «Den røde», the brick school                                                        | W 002497 and W 002525                          | The sides to the west and the north           |
+| HORTEN-386 | Horten høyere skole (the gymnas), with the old wooden school and the new gymnasium  | W 147215, Borreminne 2018 and the aerial photo | The backs, the sand and the planks            |
+| HORTEN-481 | Horten folkeskole (Sentrum skole), with the gymnasium, the sheds and the open place | W 002511 and the aerial photo                  | The north side, the classrooms and the gravel |
 
 ## HORTEN-385, the red school
 
@@ -37,3 +38,17 @@ public domain. HL is [Hortenleksikon](https://hortenleksikon.min-sky.org), CC BY
   counted in the aerial photo of 18 May 1964: five, one, three, three and one.
 - **The heights** are from the shadows: 0.65 m west and 0.95 m north for each metre.
 - **The gravel** in the yard is in `lystlunden.json` and `horten-town.json`. Only the two masks were written anew.
+
+## HORTEN-481, Horten folkeskole
+
+- **The history** is from «Den «nye» folkeskolebygningen i Horten er 25 år» (GJ 1 November 1948, p. 2): proposed in
+  December 1915, the plot chosen in July 1917, 23 classrooms, opened on 30 October 1923. The architect Bucher is named in
+  GJ 13 September 1958, p. 3. HL has «[Sentrum barneskole](https://hortenleksikon.min-sky.org/artikkel/sentrum-barneskole)».
+- **The look** is from [W 002511](https://www.nb.no/items/23bf8c0ab6237377dd3b80b159b97c2d), in colour. The place, the
+  direction and the lens of the camera were found from corners of houses that still stand. The heights of the eaves,
+  ridges, windows and walls were then measured in the photo. W 002497 shows the same sides from farther away.
+- **The date:** NB gives 19 July 1960, but fruit trees are in flower and the children have a break, so it is more likely
+  from May or June.
+- **The land** is traced in the aerial photo of 18 May 1964. The streets are asphalt, for only streets in the outskirts
+  were still without it in 1963 (GJ 28 May 1963, p. 2). The gravel in the yards is judged from the colours.
+- **The classrooms** behind the windows are those of Granly skole, and are assumed.

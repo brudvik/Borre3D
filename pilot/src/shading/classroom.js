@@ -58,11 +58,18 @@ const pickRoom = (axis, [from, to]) =>
   `    if (vPlace.${axis} >= ${from.toFixed(2)}) { first = ${from.toFixed(2)}; last = ${to.toFixed(2)}; }`;
 
 /**
+ * Sets the height of the floor when the window is above it.
+ *
+ * @param {number} floor - metres
+ */
+const pickFloor = (floor) => `    if (vPlace.y > ${floor.toFixed(2)}) base = ${floor.toFixed(2)};`;
+
+/**
  * Finds what the eye meets in the room.
  *
  * @param {string} axis - `x` or `z`: the direction of the wall with the windows, in the coordinates of the building
  * @param {number[][]} rooms - start and end of each room along the wall, from the lowest
- * @param {number[]} floors - height of the lower and the upper floor
+ * @param {number[]} floors - height of each floor, from the lowest
  */
 const lookIn = (axis, rooms, floors) => `
   vec3 roomBehind(vec3 eye, float lamp) {
@@ -73,7 +80,8 @@ const lookIn = (axis, rooms, floors) => `
     float along = vPlace.${axis} * side, first = 0., last = 0.;
 ${rooms.map((room) => pickRoom(axis, room)).join('\n')}
     float size = last - first;
-    float base = vPlace.y > ${floors[1].toFixed(2)} ? ${floors[1].toFixed(2)} : ${floors[0].toFixed(2)};
+    float base = ${floors[0].toFixed(2)};
+${floors.slice(1).map(pickFloor).join('\n')}
     // u from the blackboard, y from the floor and z from the windows
     vec3 o = vec3(along - (side > 0. ? first : -last), vPlace.y - base, 0.);
     vec3 d = view;
@@ -160,13 +168,14 @@ ${rooms.map((room) => pickRoom(axis, room)).join('\n')}
 /**
  * Options for patchMaterial: glass in front of a row of classrooms.
  *
- * @param {Object} plan - `axis`, `rooms` and `floors` as in `lookIn`, and how `deep` the rooms are in metres
+ * @param {Object} plan - `axis`, `rooms` and `floors` as in `lookIn`, and how `deep` and how `high` the rooms are, in
+ *   metres
  */
-export const classroomGlassOptions = ({ axis, rooms, floors, deep }) => ({
+export const classroomGlassOptions = ({ axis, rooms, floors, deep, high = 3 }) => ({
   ...GLASS_OPTIONS,
   fragmentHead: `${PANE_GLSL}${CURTAIN_GLSL}
   const float DEEP = ${deep.toFixed(2)};
-  const float CEILING = 3.0;
+  const float CEILING = ${high.toFixed(2)};
   const float FIRST_ROW = 2.5;
   const float ROW = 1.2;
   const float PAIR = 1.85;

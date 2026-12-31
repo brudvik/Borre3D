@@ -34,6 +34,7 @@ import { buildCanalShore } from './canal-shore.js';
 import { buildCinema } from './cinema.js';
 import { buildCoalYard } from './coal-yard.js';
 import { buildFountain } from './fountain.js';
+import { buildFolkSchool } from './folk-school.js';
 import { buildGjengangeren } from './gjengangeren.js';
 import { setUpMarket } from './market.js';
 import { buildGrandHorten } from './grand-horten.js';
@@ -142,6 +143,7 @@ export function buildHortenTown() {
   buildBankAtTheSquare();
   buildPrivateBank();
   buildRedSchool();
+  buildFolkSchool();
   buildGymnas();
   buildGymnasSite();
   raisePaulsenStatues();

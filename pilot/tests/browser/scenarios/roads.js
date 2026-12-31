@@ -82,6 +82,7 @@ export default async function ({ pilot, check }) {
     bastoy2: 3,
     bastoy3: 3,
     bastoy4: 12,
+    folkeskolen1: 80, // bicycles, the shed and the open shelter stand in the yards, which reach the walls
     lystlunden1: 45, // the music pavilion stands on a square of gravel, and yards reach the walls
     lystlunden2: 85, // the railing and the benches stand at the edge of the running track
     lystlunden3: 15,

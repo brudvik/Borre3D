@@ -191,13 +191,13 @@ are the places of the gravestones, which `pipeline/gravestones.py` finds in the 
 not look. `yards` are areas of gravel, clay or `coal`, `raised` lifts the ground to a level, `pits` digs round holes in it,
 and `bridgeEnds` keeps a road at a bridge from dipping.
 
-## hospital-land.json
+## hospital-land.json and folk-school-land.json
 
 The hill around Horten sykehus, from the step `hospital` and `pipeline/config/hospital.json`: one tile that lies on top of
 `north11` and gets its heights and its picture from there. It has the same parts as `skoppum-land.json`, and `bushes`,
 `[kind, x, y, height]`. In the settings, `level` evens out the ground, to a `height` or to a `plane` through three points;
-`floors` keeps the grass out of the basement; `heath` and `rock` are colours of the ground; and `groves` get trees where
-the photo of 1964 is dark, in the share of the ground that `darker` gives.
+`floors` keeps the grass out of the basement; `heath` and `rock` are colours; and `groves` get trees where the photo is
+dark, in the share that `darker` gives. The step `folk-school` makes such a tile for the school by Falsens gate.
 
 ## semb-land.json
 

@@ -1,0 +1,260 @@
+{
+  "id": "HORTEN-481",
+  "title": "Horten folkeskole, Sentrum skole",
+  "from": "1923-10-30",
+  "facts": [
+    "Skolen ble åpnet 30. oktober 1923. Byens folk strømmet til for å se den. Flyttingen skjedde om sommeren samme år",
+    "I desember 1915 foreslo skoleinspektør J. E. Haslund en større skole. En komité ble satt ned, og i februar 1917 ville formannskapet heller ha tomta ved Sjømennenes leseværelse, senere Meyerløkka. I juli 1917 valgte bystyret komiteens tomt",
+    "Den fikk 23 klasserom, og dessuten spesialrom og et rom for lysbilder. Arkitekten het Bucher",
+    "Før det gikk barna i den gule treskolen fra 1880 og i «Den røde», som begge fortsatt står på den andre siden av gata",
+    "I juni 1959 gikk 200 elever ut av folkeskolen og nær 100 av framhaldsskolen. De holdt fest sammen",
+    "Høsten 1959 var noen av pultene ennå de samme som i 1923",
+    "Guttemusikken i byen byttet navn til Sentrum Skoles Musikkorps i 1963",
+    "Over nordfløyen ligger taket som en pyramide med et lufttårn i to høyder på toppen. Taket over den lange fløyen er litt lavere, og går inn i det",
+    "Ved porten sto et rundt skilt: Her måtte ingen kjøre inn. Sykkelskuret var for lite. I 1960 sto det sykler langt utover skolegården",
+    "Skolen er målt i Widerøes fargefoto fra 1960, etter at vi hadde regnet ut hvor kameraet var"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, «Horten folkeskole, Horten» (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/23bf8c0ab6237377dd3b80b159b97c2d): sidene mot øst og sør, takene, gymnastikkbygningen, skurene, muren og fargene",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no): plassen, skolegårdene, trærne og vinduene mot vest",
+    "Gjengangeren 1. november 1948, s. 2, «Den «nye» folkeskolebygningen i Horten er 25 år» (nb.no)",
+    "Gjengangeren 13. september 1958, s. 3, 25. juni 1959, s. 3, og 1. oktober 1959, s. 3 (nb.no)",
+    "Gjengangeren 28. mai 1963, s. 2, asfaltprogrammet for 1963 (nb.no): Bare gater i utkanten manglet dekke",
+    "Hortenleksikon: «Sentrum barneskole» (Jan Ingar Hansen, CC BY-SA 4.0, https://hortenleksikon.min-sky.org/artikkel/sentrum-barneskole)",
+    "Borreminne 2010, «Hurra for guttemusikken», s. 112 (https://www.borreminne.com/article/433-hurra-for-guttemusikken)",
+    "Omrisset av skolen i dag (© OpenStreetMaps bidragsytere, ODbL)"
+  ],
+  "missing": [
+    "Fotoet er arkivert med datoen 19. juli 1960, men frukttrærne blomstrer og barna har friminutt. Det er nok tatt i mai eller juni",
+    "Siden mot nord og baksiden av gymnastikkbygningen har vi ikke funnet bilder av. Vinduene der er antatt",
+    "Døra mot vest er antatt. På fotoet ses bare et lite tak over den",
+    "At skolegårdene var gruslagt og plassen foran asfaltert, er lest av fargene i fotoet",
+    "Hva de to uthusene av tegl nord for skolen ble brukt til",
+    "Klasserommene bak rutene mot øst er antatt, og de andre rommene er ikke tegnet"
+  ],
+  "basis": "photo",
+  "replaces": [
+    [1397.3, 3452.9],
+    [1415.6, 3425.4],
+    [1469.7, 3465.3]
+  ],
+  "buildings": [
+    {
+      "box": [1420.85, 3423.5, 1.5708, 26.2, 20.9, 17, 24.1],
+      "base": 26,
+      "shape": "hip",
+      "wall": "#e6dbb4",
+      "roof": "#9c6450",
+      "drawn": "near"
+    },
+    {
+      "box": [1421.5, 3446.8, 1.5708, 20.4, 21, 17, 25.2],
+      "base": 26,
+      "shape": "hip",
+      "wall": "#e6dbb4",
+      "roof": "#9c6450",
+      "drawn": "near"
+    },
+    {
+      "box": [1402.55, 3445, 0, 16.9, 11.2, 17, 20.5],
+      "base": 26,
+      "shape": "hip",
+      "wall": "#e6dbb4",
+      "roof": "#9c6450",
+      "drawn": "near"
+    },
+    {
+      "box": [1400.05, 3452.9, 0, 11.9, 4.6, 17, 19],
+      "base": 26,
+      "shape": "hip",
+      "wall": "#e6dbb4",
+      "roof": "#9c6450",
+      "drawn": "near"
+    },
+    {
+      "box": [1420.45, 3409.05, 0, 5.3, 2.7, 17, 19.5],
+      "base": 26,
+      "shape": "gable",
+      "wall": "#e6dbb4",
+      "roof": "#7b3b46",
+      "drawn": "near"
+    },
+    {
+      "box": [1370.25, 3444.35, 1.5708, 22.1, 10.5, 7.2, 11.3],
+      "base": 29,
+      "shape": "hip",
+      "wall": "#d8c698",
+      "roof": "#9c6450",
+      "drawn": "near"
+    },
+    {
+      "box": [1377.75, 3448.4, 0, 4.5, 8.8, 4.9, 7.4],
+      "base": 29,
+      "shape": "gable",
+      "wall": "#d8c698",
+      "roof": "#9c6450",
+      "drawn": "near"
+    },
+    {
+      "box": [1387.05, 3448.4, 0, 14.1, 8.8, 6.15, 8.45],
+      "base": 26,
+      "shape": "gable",
+      "wall": "#5a4a40",
+      "roof": "#9c6450",
+      "drawn": "near"
+    },
+    {
+      "box": [1423.95, 3481.9, 1.5708, 15, 6.9, 3.55, 5.6],
+      "base": 26,
+      "shape": "hip",
+      "wall": "#5d4f45",
+      "roof": "#775a50",
+      "drawn": "near"
+    },
+    {
+      "box": [1415.4, 3486.1, 3.1416, 7.6, 7.2, 3.9, 5.3],
+      "shape": "lean",
+      "wall": "#8a5444",
+      "roof": "#76797a",
+      "isOutbuilding": true,
+      "parts": {
+        "wallKind": 6,
+        "roofKind": 1,
+        "fronts": {
+          "l-1": {
+            "floors": [[1.1, 1, 1.1, [2.2]]],
+            "panels": [[4.6, 6.2, 0.05, 2.1, "#5b4a3c"]]
+          },
+          "l1": {},
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    },
+    {
+      "box": [1406.4, 3486.3, 3.1416, 10.2, 7.6, 3.9, 6.2],
+      "shape": "lean",
+      "wall": "#8a5444",
+      "roof": "#83584b",
+      "isOutbuilding": true,
+      "parts": {
+        "wallKind": 6,
+        "fronts": {
+          "l-1": {
+            "floors": [[1.1, 1, 1.1, [2, 8.2]]],
+            "panels": [[4.3, 6.1, 0.05, 2.1, "#5b4a3c"]]
+          },
+          "l1": {},
+          "g1": {},
+          "g-1": {}
+        }
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [1360, 3410],
+        [1363, 3434],
+        [1364, 3457],
+        [1399, 3457],
+        [1400, 3491],
+        [1437, 3492],
+        [1475, 3491],
+        [1475, 3436],
+        [1473, 3412],
+        [1441, 3412],
+        [1424, 3378],
+        [1409, 3383],
+        [1396, 3390],
+        [1358, 3402]
+      ]
+    ],
+    "trees": [
+      ["broadleaf", 1418.8, 3399.4, 9.5],
+      ["broadleaf", 1463, 3448.6, 8],
+      ["broadleaf", 1462, 3455, 9],
+      ["broadleaf", 1466.4, 3452, 8.5],
+      ["broadleaf", 1461.5, 3461, 10],
+      ["broadleaf", 1466, 3463.4, 10],
+      ["broadleaf", 1462.5, 3468.4, 10.5],
+      ["broadleaf", 1467.4, 3471, 9],
+      ["broadleaf", 1465, 3477, 8.5],
+      ["broadleaf", 1468, 3482, 8],
+      ["broadleaf", 1465.6, 3487, 7.5],
+      ["broadleaf", 1469, 3458, 8.5],
+      ["broadleaf", 1436, 3488.8, 6.5],
+      ["broadleaf", 1441, 3489.4, 7],
+      ["broadleaf", 1446.4, 3488.6, 6],
+      ["broadleaf", 1452, 3489, 7.5],
+      ["broadleaf", 1458.4, 3488.4, 8],
+      ["broadleaf", 1364, 3405, 7],
+      ["broadleaf", 1369, 3403, 7.5],
+      ["broadleaf", 1374.5, 3401.6, 7.5],
+      ["broadleaf", 1380, 3400.2, 8],
+      ["broadleaf", 1386, 3398, 8],
+      ["broadleaf", 1391.5, 3395.4, 7.5],
+      ["broadleaf", 1396, 3391.6, 7]
+    ],
+    "bushes": [
+      ["bush", 1455.2, 3440.6, 2.3],
+      ["bush", 1457, 3441.8, 2.5],
+      ["bush", 1455.8, 3443.2, 2.2]
+    ],
+    "flagpoles": [[1457.4, 3444.8, 14]],
+    "hedges": [
+      [
+        [
+          [1430.2, 3407],
+          [1426.9, 3401],
+          [1421, 3390.2]
+        ],
+        1,
+        0.7
+      ]
+    ],
+    "fences": [
+      [
+        [
+          [1364.8, 3432.8],
+          [1353.6, 3431.2]
+        ],
+        "boards",
+        1.1,
+        null,
+        "#6e5345"
+      ],
+      [
+        [
+          [1430.7, 3406.6],
+          [1427.4, 3400.7],
+          [1421.4, 3389.8]
+        ],
+        "masonry",
+        0.45
+      ],
+      [
+        [
+          [1463.4, 3445.4],
+          [1460.4, 3446.6],
+          [1459.6, 3451],
+          [1458, 3460],
+          [1457.6, 3469.6],
+          [1461.4, 3475],
+          [1461.6, 3480],
+          [1459, 3484.8],
+          [1449, 3485],
+          [1438, 3485.4],
+          [1432.4, 3490.8]
+        ],
+        "wire",
+        1.1
+      ]
+    ],
+    "cars": [
+      [1466.8, 3415.2, "car", "#e4e1d6", 3],
+      [1480.9, 3458.4, "car", "#d9d5c8", 92],
+      [1480.8, 3439.2, "car", "#2c343a", 90]
+    ]
+  }
+}

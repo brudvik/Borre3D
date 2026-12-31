@@ -35,6 +35,7 @@ STEPS = [
     ("bastoy", "bastoy", "data/bastoy-land.json and the ground textures of Bastøy and the skerries"),
     ("lystlunden", "lystlunden", "data/lystlunden-land.json and the ground textures of Lystlunden and the canal"),
     ("hospital", "hospital", "data/hospital-land.json and the ground textures around Horten sykehus"),
+    ("folk-school", "folk_school", "data/folk-school-land.json and the ground textures around Horten folkeskole"),
     ("semb", "semb", "data/semb-land.json and the ground textures around Semb hovedgård"),
     ("glenne", "glenne", "data/glenne-land.json and the ground textures from Glenne to Gannestad"),
     ("solhoiden", "solhoiden", "data/solhoiden-land.json and the ground textures around Solhøiden"),
