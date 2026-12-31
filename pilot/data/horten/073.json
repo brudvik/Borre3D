@@ -2,15 +2,17 @@
   "id": "HORTEN-073",
   "title": "Grand Hotell",
   "facts": [
-    "Grand Hotell lå i Strandgata, rett overfor jernbanestasjonen. Det gamle hotellet, først kalt Sørbys, er fra omkring 1855",
+    "Grand Hotell lå i Jernbanegaten 1, rett overfor jernbanestasjonen. Det gamle hotellet, først kalt Sørbys, er fra omkring 1855",
     "Den nye fløyen åpnet 2. juledag 1957 med dans i første etasje: selskapslokaler, spisesal og eget dansegulv av eikeparkett. I andre etasje kom en festsal, og i tredje elleve gjesterom",
-    "Veggene er pusset i en varm rødfarge og delt av hvite lister. «GRAND» lyste i neon på taket, og «André» i håndskrift over inngangen. Feltet uten vinduer har små, runde lufthull",
-    "I den gamle fløyen sto «GRAND» på et mørkt skilt under den bordkledde balkongen med blomsterkasser. Grand overtok også Central Hotell i februar 1958"
+    "Veggene er pusset i en varm rødfarge og delt av hvite lister. «GRAND» lyste i neon på taket, og navnet på restauranten «André» i håndskrift over inngangen. Annen pinsedag, 18. mai 1964, averterte André musikk og dans fra klokken 20",
+    "I den gamle fløyen sto «GRAND» på et mørkt skilt under den bordkledde balkongen med blomsterkasser. Grand overtok også Central Hotell i februar 1958",
+    "Foran hotellet sto trær og benker langs et nettinggjerde. Trærne og benkene hørte til den lille parken ved jernbanen"
   ],
   "sources": [
     "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/6c7c6a72a546f6d30f5cd2a29e0346b4)",
+    "Skråfoto fra Widerøe, 30. september 1964 (Nasjonalbiblioteket), for baksiden",
     "Postkort av Grand Hotell, Mittet & Co. (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/51fd52649d67999cfeea12e9ea1a6f3f)",
-    "Gjengangeren 21. desember 1957, s. 3, og 22. januar 1958, s. 6 (Nasjonalbiblioteket)",
+    "Gjengangeren 21. desember 1957, s. 3, 22. januar 1958, s. 6, og 16. mai 1964, s. 6 (Nasjonalbiblioteket)",
     "Foto av Grand Hotell, Normanns kunstforlag, udatert (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/72ec81be8c201f61585e5122bd778bc0)",
     "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
     "Dagens kart (© OpenStreetMap contributors)",
@@ -18,7 +20,7 @@
     "Endre Pedersen: «Det var da, det …», Borreminne 1989, s. 17"
   ],
   "missing": [
-    "Baksidene er bare delvis synlige på bildene",
+    "Baksiden av den nye fløyen er bare delvis synlig på bildene",
     "Trærne foran hotellet er plassert etter skyggene på flyfotoet. Hva slags trær det var, er ikke kjent"
   ],
   "basis": "drawn",
@@ -109,13 +111,13 @@
     {
       "box": [1756.5, 3247.6, 1.22, 25, 11, 6.6, 11],
       "shape": "gable",
-      "wall": "#dedacd",
-      "roof": "#8a4b38",
+      "wall": "#e2ded0",
+      "roof": "#6b4038",
       "street": "l1",
       "parts": {
         "boarded": true,
         "plinth": 0.4,
-        "gableColour": "#b4bdc1",
+        "gableColour": "#ddd8c4",
         "chimneys": [
           [-8.5, -0.5, "brick"],
           [-3, -1.2, "brick"],
@@ -137,10 +139,11 @@
             }
           },
           "g-1": {
+            "frame": "#efebe0",
             "floors": [
-              [4, 1.6, 1, [2, 4.2, 7.6]],
-              [1, 1.6, 1, [2, 8]],
-              [7.3, 1.4, 0.9, [4.4, 6.6]]
+              [4, 1.6, 1, [3.3, 8.8]],
+              [1, 1.6, 1, [2.2, 3.4, 8.6]],
+              [7.3, 1.4, 0.9, [4.8, 7.5]]
             ]
           },
           "g1": {},
@@ -150,7 +153,23 @@
               [1, 1.5, 1, 8]
             ]
           }
-        }
+        },
+        "dormers": [
+          {
+            "at": 7,
+            "width": 5,
+            "sill": 7,
+            "eave": 8.3,
+            "ridge": 9.6,
+            "shape": "lean",
+            "back": true,
+            "roofColour": "#7c3b30",
+            "features": [
+              ["T", 0.3, 7.2, 0.9, 0.9],
+              ["T", 0.7, 7.2, 0.9, 0.9]
+            ]
+          }
+        ]
       }
     },
     {
@@ -224,34 +243,57 @@
       }
     },
     {
-      "box": [1737, 3245.6, -0.42, 20, 8.4, 8.6, 9.6],
-      "shape": "flat",
-      "wall": "#a7a496",
-      "roof": "#8b8f8c",
+      "box": [1741.95, 3244.61, -0.36, 30, 8.4, 6.7, 9.4],
+      "shape": "hip",
+      "wall": "#e2ded0",
+      "roof": "#6b4038",
       "parts": {
         "chimneys": [],
         "plinth": 0.4,
         "wallKind": 5,
-        "flat": {
-          "edge": "#8b8f8c",
-          "high": 0.2,
-          "over": 0.15
-        },
         "fronts": {
           "l1": {
+            "frame": "#efebe0",
             "floors": [
-              [1.2, 1.3, 1, 6],
-              [4.2, 1.3, 1, 6],
-              [7, 1, 1.3, 6]
+              [1, 1.6, 1, [1.8, 3.9, 6, 9.2, 11.2, 14.4]],
+              [4.1, 1.6, 1.5, [2.2, 5.7, 9.3, 12.9, 16.6]]
             ]
           },
-          "l-1": {
+          "g-1": {
+            "frame": "#efebe0",
             "floors": [
-              [1.2, 1.3, 1, 6],
-              [4.2, 1.3, 1, 6]
+              [1, 1.6, 1, 2],
+              [4.1, 1.6, 1, 2]
+            ]
+          },
+          "g1": {},
+          "l-1": {
+            "frame": "#efebe0",
+            "floors": [
+              [1, 1.4, 1, [16, 19, 22, 25, 28]],
+              [4.1, 1.4, 1, [16, 19, 22, 25, 28]]
             ]
           }
-        }
+        },
+        "dormers": [
+          {
+            "at": -3.8,
+            "width": 15,
+            "sill": 6.9,
+            "eave": 8.7,
+            "ridge": 9.35,
+            "shape": "lean",
+            "roofColour": "#74797a",
+            "features": [
+              ["T", 0.107, 7.25, 1.2, 1.1],
+              ["T", 0.26, 7.25, 1.2, 1.1],
+              ["T", 0.413, 7.25, 1.2, 1.1],
+              ["T", 0.573, 7.25, 1.2, 1.1],
+              ["T", 0.727, 7.25, 1.2, 1.1],
+              ["T", 0.88, 7.25, 1.2, 1.1]
+            ]
+          }
+        ]
       }
     }
   ],
@@ -263,6 +305,20 @@
       ["broadleaf", 1791, 3286, 6],
       ["broadleaf", 1771, 3225.4, 7],
       ["broadleaf", 1765.7, 3215.7, 7.5]
+    ],
+    "fences": [
+      [
+        [
+          [1772.3, 3276.5],
+          [1773.7, 3279.1]
+        ],
+        "pickets",
+        1.35
+      ]
+    ],
+    "benches": [
+      [1784.6, 3264.8, 1.28, 2.2],
+      [1786.2, 3270, 1.28, 2.2]
     ]
   }
 }

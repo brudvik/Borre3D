@@ -10,6 +10,7 @@ import { windowMaterial } from '../core/window-glass.js';
 import { drawingBoard } from '../houses/front-board.js';
 import { hangLetters } from '../houses/letters.js';
 import { startHouse } from './drawn-house.js';
+import { fenceWithNetting } from './pond.js';
 
 /** Dark iron and the backs of the signs. */
 const SIGN_IRON = paint('#2b2a2c', { roughness: 0.5 });
@@ -74,8 +75,29 @@ function dressOldGrand() {
   }
 }
 
+/** The long balcony of iron outside the rooms in the loft of the wing at the back. */
+function hangLoftBalcony() {
+  const { box } = drawingBoard(startHouse('HORTEN-073', 4), 'l1');
+  const [from, to, floor, out] = [4.4, 17.6, 6.2, 1];
+  box(from, to, floor - 0.12, floor, out, paint('#a9a698', { kind: 5 }), out / 2);
+  for (const low of [0.5, 0.95]) box(from, to, floor + low, floor + low + 0.04, 0.04, SIGN_IRON, out);
+  for (let i = 0; i <= 11; i++) {
+    const at = from + ((to - from) * i) / 11;
+    box(at - 0.02, at + 0.02, floor, floor + 0.97, 0.04, SIGN_IRON, out);
+  }
+}
+
+/** The fence of netting between the street and the strip of grass by the railway. */
+const PARK_FENCE = [
+  [1780.6, 3257],
+  [1784.4, 3271.5],
+  [1789.2, 3286],
+];
+
 /** Builds what is drawn by hand at Grand Hotell. */
 export function buildGrandHorten() {
   drillAirHoles(drawingBoard(startHouse('HORTEN-073'), 'l1'));
   dressOldGrand();
+  hangLoftBalcony();
+  fenceWithNetting(PARK_FENCE, 1.35, '#26282a');
 }

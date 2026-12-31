@@ -99,12 +99,14 @@ function buildSwanHouse() {
 }
 
 /**
- * A low fence of netting on short posts.
+ * A fence of netting on posts, low if nothing else is said.
  *
  * @param {number[][]} line - points in metres
+ * @param {number} [tall] - height of the netting in metres
+ * @param {string} [colour] - of the posts
  */
-export function fenceWithNetting(line) {
-  const post = paint('#4a3a30', { kind: 1 });
+export function fenceWithNetting(line, tall = 0.66, colour = '#4a3a30') {
+  const post = paint(colour, { kind: 1 });
   const netting = wireNetting();
   walkAlong(
     line,
@@ -113,14 +115,14 @@ export function fenceWithNetting(line) {
       const end = (side) => groundHeight(x + (cos * side * long) / 2, y + (sin * side * long) / 2);
       const [low, high] = [end(-1), end(1)];
       const build = createBuilder(x, y, low, angle, sharedTile(x, y));
-      build.box(0.09, 1.1, 0.09, post, -long / 2, -0.35, 0);
-      const sheet = new THREE.PlaneGeometry(long, 0.66);
+      build.box(0.09, tall + 0.44, 0.09, post, -long / 2, -0.35, 0);
+      const sheet = new THREE.PlaneGeometry(long, tall);
       const { position, uv } = sheet.attributes;
       for (let i = 0; i < 4; i++) {
         if (position.getX(i) > 0) position.setY(i, position.getY(i) + high - low);
-        uv.setXY(i, uv.getX(i) * long, uv.getY(i) * 0.66);
+        uv.setXY(i, uv.getX(i) * long, uv.getY(i) * tall);
       }
-      build.add(sheet, netting, 0, 0.37, 0);
+      build.add(sheet, netting, 0, tall / 2 + 0.04, 0);
       obstacles.push([x, y, angle, long / 2 + 0.05, 0.2]);
     },
     2.6,
