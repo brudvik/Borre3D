@@ -1,0 +1,79 @@
+{
+  "id": "GRANLY-030",
+  "title": "Strømsveien 9, okergult hus med valmtak",
+  "facts": [
+    "Okergult hus i funkisstil med valmtak, hjørnevindu og en bred takark. Vinranker klatret på veggen, og hagen var full av stauder",
+    "Store graner sto tett rundt huset"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002588 og 002589",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto fra Widerøe, 17. september 1956 (Nasjonalbiblioteket, falt i det fri), nr. 104629",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Strømsveien 9",
+  "property": "21/87",
+  "buildings": [
+    {
+      "box": [482.9, 1820.0, 1.301, 7.2, 7.1, 3.8, 6.8],
+      "shape": "hip",
+      "wall": "#ac7a30",
+      "roof": "#8f8b82",
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [[0.1, -0.2, "brick"]],
+        "dormers": [
+          {
+            "at": 0.6,
+            "width": 3.4,
+            "sill": 4.2,
+            "eave": 5.15,
+            "ridge": 6.5,
+            "shape": "lean",
+            "features": [["G", 0.5, 4.3, 1.6, 0.75, "#5d5a50"]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.25, 1.3, 1.9, 1.45, "#5d5a50"],
+          ["F", 0.82, 1.4, 1.0, 1.35, "#5d5a50"],
+          ["K", 0.3, -0.1, 0.7, 0.35],
+          ["K", 0.7, -0.1, 0.7, 0.35]
+        ],
+        "l-1": [
+          ["F", 0.25, 1.35, 1.15, 1.25],
+          ["F", 0.75, 1.35, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["D", 0.7, 0.6, 0.95, 2.05, "#6a4a2a"]
+        ],
+        "g-1": [
+          ["F", 0.82, 1.35, 1.1, 1.45, "#5d5a50"],
+          ["F", 0.3, 1.35, 1.1, 1.4, "#5d5a50"]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["spruce", 488.6, 1824.6, 10],
+      ["spruce", 477, 1826, 11]
+    ],
+    "bushes": [
+      ["bush", 478.5, 1813.4, 1.8],
+      ["whiteBush", 482.6, 1812.6, 1.5],
+      ["bush", 487, 1815, 1.2]
+    ]
+  }
+}
