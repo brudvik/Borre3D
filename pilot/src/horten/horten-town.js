@@ -12,6 +12,7 @@ import { standCars } from '../outdoors/cars.js';
 import { raiseAppell } from '../monuments/appell.js';
 import { raiseApenesStone } from '../monuments/apenes-stone.js';
 import { buildLuckyWell } from '../monuments/lucky-well.js';
+import { raiseFrogGirl } from '../monuments/frog-girl.js';
 import { raiseParkFigures } from '../monuments/park-figures.js';
 import { raisePaulsenStatues } from '../monuments/paulsen-statues.js';
 import { buildApenesStation } from './apenes-station.js';
@@ -149,6 +150,7 @@ export function buildHortenTown() {
   raisePaulsenStatues();
   raiseAppell();
   raiseParkFigures();
+  raiseFrogGirl();
   raiseApenesStone();
   buildLuckyWell();
   buildSmallestStreets();

@@ -16,6 +16,7 @@ Hansen. The figures are shaped in Blender after the photographs, as told in [DAT
 | HORTEN-391         | «Piken med fisken», Arne Durban           | None                          | A pale spot in the aerial            | The whole figure and its stone         |
 | HORTEN-392         | Apenesbautaen, Sigurd Nome                | Five photos, T. Hoff          | The houses behind it, and the aerial | The back, the bed in 1964, the wreath  |
 | HORTEN-393         | Lykkebrønnen, 1919                        | Colour photo, HL              | The aerial of 1964 and W 002408      | The back, the frock, the running water |
+| HORTEN-482         | «Piken med frosken», Arne Durban          | GJ 28 July 1958               | W 002511, in colour                  | Her direction, the size, the flowers   |
 | BORRE-012          | The fallen of Borre, E. Hesselberg        | Photos of 2021, Commons       | Aerial photo of 18 May 1964          | The back, the colour of the letters    |
 | BORRE-329          | The painter Per Deberitz, 1946            | Photos of 2021, Commons       | Both photos, and the aerial of 1964  | The back, the thickness, the bronze    |
 | AASGAARDSTRAND-402 | The fallen seamen, C. E. Paulsen          | TB 22 July 1950, later photos | Aerial of 1960 and W 002655          | The back, the third line, the wreath   |
@@ -157,6 +158,20 @@ the wreaths looked like, and where they lay, is assumed.
 - **Assumed:** all sides alike, the direction of the child, and that the water ran. The child is made plainer than she is,
   in a frock.
 
+## HORTEN-482, «Piken med frosken»
+
+- **The history:** a gift for the hundred years of the town from Hortensforeningen in Oslo and others who had moved away,
+  handed over in Ekserserhuset on 26 July 1958 (GJ 28 July 1958, pp. 1 and 4). Where it should stand was debated in GJ on
+  4, 7 and 8 August, 13 September (p. 3) and 20 September 1958 (p. 3). HL
+  («[Piken med frosken](https://hortenleksikon.min-sky.org/artikkel/piken-med-frosken)») says that it was unveiled in June
+  1959, and that the daughters of the sculptor were the models.
+- **The look:** the photo in GJ of 28 July 1958 shows her from the side: squatting, with thick hair cut like a bowl, the
+  head bent and the frog at the edge of a round plate. The real figure is without clothes. In the model it is simplified,
+  and has a plain dress.
+- **The stones:** GJ 25 June 1959, p. 8, tells of a plinth, an octagon of solid stone and a bed of flowers, and that the
+  pipes were laid but the frog did not spray. The octagon is about 2.6 metres across in
+  [W 002511](https://www.nb.no/items/23bf8c0ab6237377dd3b80b159b97c2d), and its place is measured there.
+
 ## BORRE-012, the fallen of Borre
 
 - **The looks, the words and the 24 names** are from three photographs of 8 July 2021 by Wolfmann at Wikimedia Commons, CC
@@ -221,7 +236,6 @@ These stood in May 1964. Most of them are outside the land that one can walk on.
 - **Hortenspiken** by Arne Durban, 1959, in Falkenstensveien, 150 to 200 metres north of Vanninga (HL, and
   [Borreminne 2002](https://www.borreminne.com/article/233-vanninga), p. 89).
 - **Geitekilling** at Lillås skole, unveiled on 17 May 1964 (HL, and GJ 10 April 1964, p. 4).
-- **Piken med frosken**, 1958, in front of what is now Sentrum skole (HL, and GJ 24 September 1958, p. 3).
 - **The two memorials at Karljohansvern**, over the officers at Sjømilitære Samfund and over the fallen of Sjømilitære
   Korps (GJ 15 May 1964, p. 4). No picture has been found.
 - **The memorial at Nykirke kirke** (GJ 19 May 1964, p. 2).

@@ -13,6 +13,30 @@ const BED_PAINTS = {
   dark: ['#4a3566', { side: 2 }],
 };
 
+/** The paints of a bed, by name. */
+export const bedPaint = (name) => paint(...BED_PAINTS[name]);
+
+/**
+ * One plant with five leaves and three flowers, all in the same colour.
+ *
+ * @param {Object} build - builder of the monument
+ * @param {Function} random - from createRandom
+ * @param {number[]} spot - X, height of the earth, and Z
+ * @param {number} turn - which way it looks, in radians
+ */
+export function plantPansy(build, random, [X, Y, Z], turn) {
+  for (let k = 0; k < 5; k++) {
+    const leaf = new THREE.CircleGeometry(0.035, 5).rotateX(-1.1).translate(0, 0.05, 0.045);
+    build.add(leaf.rotateY(k * 1.26 + turn), bedPaint('leaf'), X, Y + 0.03, Z);
+  }
+  const colour = random() < 0.72 ? 'pale' : 'dark';
+  for (let k = 0; k < 3; k++) {
+    const [aside, ahead, high] = [random() * 0.1 - 0.05, random() * 0.1 - 0.05, 0.13 + random() * 0.05];
+    const flower = new THREE.CircleGeometry(0.031, 7).rotateX(-0.75).rotateY(turn + random() - 0.5);
+    build.add(flower, bedPaint(colour), X + aside, Y + high, Z + ahead);
+  }
+}
+
 /**
  * The round bed at the foot, with juniper at the sides and pansies in front.
  *
@@ -21,7 +45,6 @@ const BED_PAINTS = {
  */
 export function plantPansies(build, level) {
   const random = createRandom(1958);
-  const bedPaint = (name) => paint(...BED_PAINTS[name]);
   const radius = 1.45;
   const dome = new THREE.RingGeometry(0.05, radius, 30, 9).rotateX(-Math.PI / 2);
   const points = dome.attributes.position;
@@ -54,15 +77,6 @@ export function plantPansies(build, level) {
     const [turn, out] = [random() * 6.28, 0.62 + random() * 0.66];
     const [X, Z] = [Math.sin(turn) * out, Math.cos(turn) * out];
     if (Z < -0.25 || (Math.abs(X) < 0.35 && Z < 0.55)) continue;
-    for (let k = 0; k < 5; k++) {
-      const leaf = new THREE.CircleGeometry(0.035, 5).rotateX(-1.1).translate(0, 0.05, 0.045);
-      build.add(leaf.rotateY(k * 1.26 + turn), bedPaint('leaf'), X, level(X, Z) + 0.03, Z);
-    }
-    const colour = random() < 0.72 ? 'pale' : 'dark';
-    for (let k = 0; k < 3; k++) {
-      const [aside, ahead, high] = [random() * 0.1 - 0.05, random() * 0.1 - 0.05, 0.13 + random() * 0.05];
-      const flower = new THREE.CircleGeometry(0.031, 7).rotateX(-0.75).rotateY(turn + random() - 0.5);
-      build.add(flower, bedPaint(colour), X + aside, level(X, Z) + high, Z + ahead);
-    }
+    plantPansy(build, random, [X, level(X, Z), Z], turn);
   }
 }

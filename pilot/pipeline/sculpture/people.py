@@ -79,6 +79,22 @@ def head(clay, at, height, turn=None, lean=1., old=0., ears=True):
     return h
 
 
+def child_face(h):
+    """The head of a small child without hair: high forehead, full cheeks and a stub of a nose. ``h`` is a Part."""
+    h.ball((0, .1, -.05), (.39, .42, .45), .06)
+    h.ball((0, -.13, .08), (.34, .33, .32), .1)
+    h.ball((0, -.36, .26), (.11, .08, .09), .06)
+    h.ball((0, -.04, .4), (.06, .055, .065), .035)
+    h.tube([(-.1, -.215, .345, .02), (0, -.205, .388, .026), (.1, -.215, .345, .02)], .02)
+    h.tube([(-.08, -.25, .345, .02), (0, -.26, .382, .028), (.08, -.25, .345, .02)], .02)
+    h.tube([(-.1, -.23, .372, .005), (0, -.233, .414, .006), (.1, -.23, .372, .005)], .01, carve=True)
+    for e in (-1, 1):
+        h.ball((e * .21, -.13, .25), (.12, .11, .11), .06)
+        h.ball((e * .15, .045, .43), (.085, .045, .06), .03, carve=True)
+        h.ball((e * .15, .035, .355), (.062, .042, .05), .008)
+        h.tube([(e * .07, .02, .405, .01), (e * .15, .065, .41, .014), (e * .23, .015, .355, .01)], .01)
+
+
 def hand(clay, at, turn, length=.185, bend=0., side=1, spread=.2):
     """A hand that hangs down from the wrist at ``at``: the back of the hand looks along u of the part, times ``side``.
 
