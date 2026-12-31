@@ -24,6 +24,8 @@ export default async function ({ pilot, check }) {
     [1378, 3074, 1392, 3088], // the pumps and the sign of the Shell station in Storgata
     [-560, -42, -546, -29], // the gravel in front of the barn at Sandeveien 28
     [-1250, -470, -1099, -245], // the building site of Glenne skole, with houses, planks and earth
+    [-1320, -2812, -1255, -2768], // the gravel at the breaker's yard and the shop at Ra
+    [-1330, -2835, -1300, -2812], // the pumps and the workshop at Ra
     [-334, 74, -326, 84], // the gravel up to the house at Sandeveien 23
   ];
   const isYard = (x, y) => YARDS.some(([w, s, e, n]) => x > w && x < e && y > s && y < n);
@@ -70,6 +72,7 @@ export default async function ({ pilot, check }) {
     north7: 7,
     north8: 3, // corners of houses close to the street
     north10: 2,
+    aasgaardstrand1: 24, // the farmyard at Ra is gravel up to the walls
     aasgaardstrand6: 1, // a bench on the quay
     aasgaardstrand7: 2,
     aasgaardstrand8: 3,
