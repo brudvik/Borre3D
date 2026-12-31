@@ -103,7 +103,7 @@ function eavesAndIrons(build) {
   const [tarred, iron] = [paint('#2b2320'), paint('#3a3a3a')];
   for (const [from, to, middle, half, eaves, slope, reach] of [
     [-9.2, 10, 0, 7, 7.2, 0.94, 0.66],
-    [-15.6, -9.9, -0.2, 3.9, 5.2, 0.78, 0.34],
+    [-15.6, -9.9, -0.2, 3.3, 5.6, 0.79, 0.47],
   ]) {
     const count = Math.round((to - from) / 0.96);
     for (let i = 0; i <= count; i++)

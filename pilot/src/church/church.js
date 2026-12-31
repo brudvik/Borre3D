@@ -135,7 +135,7 @@ export function buildChurch(churchGlassMap) {
     east: [rectangle(SACRISTY.north - 0.05, SACRISTY.south + 0.05, floor - 0.2, SACRISTY.ceiling + 0.05)],
   });
   addSection(20.4, 27, -4, 2.6, 3.1, 6.4, 0.25, { west: 'none' });
-  addSection(-15.9, -9.5, -3.7, 4.1, 5.2, 8.2, 0.4, {
+  addSection(-15.9, -9.5, -3.1, 3.5, 5.6, 8.2, 0.55, {
     south: [circleOutline(ROUND_WINDOW.X, ROUND_WINDOW.y, ROUND_WINDOW.radius)],
     west: [nicheOutline(PORTAL_NICHE)],
     east: 'none',

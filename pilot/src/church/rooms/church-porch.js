@@ -4,6 +4,7 @@
  * That there was one stair on each side is known. How the steps lie, and what the porch looks like inside, is assumed.
  */
 import { hangDoor } from '../../indoors/doors.js';
+import { LEAF_SHARES, buildMiddleLeaf } from '../oak-door.js';
 import {
   churchBrass,
   churchPaint,
@@ -16,8 +17,8 @@ import { GALLERY, NAVE, PORCH_ROOM, PORTAL, PORTAL_NICHE, ROUND_WINDOW, STAIR_DO
 import { archOutline, circleOutline, flatWall, rectangle, reveal, turned } from './church-shapes.js';
 import { graniteArch, portalOutline, stairDoorOutline } from './church-shell.js';
 
-/** The door of the porch: its middle across the church, half its width, and its top. */
-export const OUTER_DOOR = { Z: -0.2, half: 0.78, top: 2.42 };
+/** The door of the porch: its middle across the church, half its width, the threshold over the step, and its top. */
+export const OUTER_DOOR = { Z: -0.2, half: 0.76, low: 0.36, top: 2.82 };
 
 /** The stairs: where they start and end along the church, half their width, and the number of steps. */
 const CHURCH_STAIRS = { from: -14.2, to: -9.9, half: 0.48, steps: 14 };
@@ -110,8 +111,8 @@ export function buildChurchPorch(house) {
   const plaster = roughPlaster();
   const { west, east, north, south, floor, ceiling } = PORCH_ROOM;
   const wall = (...rest) => build.add(flatWall(...rest), plaster, 0, 0, 0);
-  const { Z, half, top } = OUTER_DOOR;
-  const door = rectangle(Z - half, Z + half, floor, top);
+  const { Z, half, low, top } = OUTER_DOOR;
+  const door = rectangle(Z - half, Z + half, low, top);
   wall('g', west, rectangle(north, south, floor, ceiling), [door]);
   build.add(reveal('g', PORTAL_NICHE.back, door, west, door), plaster, 0, 0, 0);
   wall('l', north, rectangle(west, east, floor, ceiling));
@@ -140,6 +141,8 @@ export function buildChurchPorch(house) {
     (north + south) / 2,
   );
   const slabs = churchPaint('#7d776d', { roughness: 0.8 });
+  // a step up to the threshold, which lies higher than the floor
+  build.box(0.5, 0.15, 2 * half + 0.3, slabs, west + 0.1, floor, Z);
   build.box(
     east - west + 0.8,
     0.1,
@@ -168,21 +171,22 @@ export function buildChurchPorch(house) {
 
   const solid = (X0, X1, Z0, Z1) =>
     house.block((X0 + X1) / 2, (Z0 + Z1) / 2, (X1 - X0) / 2, (Z1 - Z0) / 2, floor, 6);
-  solid(-16.3, east, -4.5, north + 0.2);
-  solid(-16.3, east, south - 0.2, 4.1);
-  solid(-16.3, west + 0.2, -4.5, Z - half + 0.2);
-  solid(-16.3, west + 0.2, Z + half - 0.2, 4.1);
+  solid(-16.3, east, -3.5, north + 0.2);
+  solid(-16.3, east, south - 0.2, 3.1);
+  solid(-16.3, west + 0.2, -3.5, Z - half + 0.2);
+  solid(-16.3, west + 0.2, Z + half - 0.2, 3.1);
 
   hangDoor(
     house,
     { side: 'g', at: PORTAL_NICHE.back + 0.08, out: -1, bottom: floor },
     {
       at: Z,
-      width: 2 * half - 0.02,
-      y0: floor,
+      width: 2 * half * LEAF_SHARES.middle,
+      y0: low,
       y1: top,
       kind: 'door',
-      colour: '#3b2b24',
+      hinge: 1,
+      buildLeaf: buildMiddleLeaf,
     },
   );
   const at = NAVE.west - 0.35;

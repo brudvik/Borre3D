@@ -41,10 +41,10 @@ export const ARCH = { half: 1.55, spring: 2.5, top: 4.05 };
 export const PORCH_ROOM = { west: -15.1, east: -9.5, north: -3.3, south: 2.9, floor: 0.1, ceiling: 4.75 };
 
 /** The round window in the porch, by the upper end of the stairs: its middle, and the two faces of the wall. */
-export const ROUND_WINDOW = { X: -10.7, y: 3.7, radius: 0.42, outer: 3.7, inner: 2.9 };
+export const ROUND_WINDOW = { X: -10.7, y: 3.7, radius: 0.42, outer: 3.1, inner: 2.9 };
 
 /** The niche around the outer door: its middle, half its width, where its arch starts and ends, and its back wall. */
-export const PORTAL_NICHE = { middle: -0.2, half: 1.22, low: -0.6, spring: 2.78, top: 4.05, back: -15.45 };
+export const PORTAL_NICHE = { middle: -0.2, half: 1.13, low: -0.6, spring: 3.26, top: 4.37, back: -15.45 };
 
 /** The way from the porch to the nave: half its width, and where its arch starts and ends. */
 export const PORTAL = { half: 0.74, spring: 2.3, top: 3.04 };
@@ -92,7 +92,7 @@ export function churchCellars() {
     area(0.35, 0, 9.7, 6.8),
     area(14.9, 0.4, 5.3, 4.3),
     area(23.3, 0.7, 3.4, 3.24),
-    area(-12.5, -0.2, 3.35, 3.7),
+    area(-12.5, -0.2, 3.35, 3.15),
   ];
 }
 

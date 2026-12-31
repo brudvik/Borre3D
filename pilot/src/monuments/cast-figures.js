@@ -28,7 +28,7 @@ function readNumbers(letters, Numbers) {
  *
  * @param {string} name - of the file
  */
-function figureShape(name) {
+export function figureShape(name) {
   if (!unpackedFigures.has(name)) {
     const { low, step, points, directions, corners } = DATA.sculptures[name];
     const places = Float32Array.from(

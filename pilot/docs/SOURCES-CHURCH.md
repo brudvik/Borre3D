@@ -11,8 +11,20 @@ What the model shows of the church, outside and inside, where it is from, and wh
 - The windows, the doors on the south side and the bricked-up door are measured in Riksantikvaren A078-0005 (1950, from the
   south) and in 141623. The camera was found in both, and they agree within 10 cm. The nave windows were 0.6 m too far
   east before, and the window of the chancel 0.6 m too low. The Borre cross follows the windows.
-- The west door is drawn after Riksantikvaren A078-0004 (1950): the niche, the cornice, the carved head and the lantern on
-  its bracket. The head is still there today, but no source tells whom it shows. The depth of the niche is estimated.
+- **The west door** is drawn after close photographs taken in the winter of 2026, and measured in a photo by Wolfmann from
+  straight in front (2021, Wikimedia Commons, CC BY-SA 4.0). What looked like a carved head in A078-0004 (1950) is the
+  Lamb of God with a banner, in a frame of the same granite as the door. The frame, one of the two stars, the cornice,
+  the lantern and its fan of iron are in that photo, and Wilse 31500-B (dated 1927) shows the lamb and the cornice.
+- **The colour of the door.** The slide by Olden from 1964 (PA_AMO_1_115) shows it red-brown, with the same panels, and the
+  same red-brown granite, foot and step. Today the outside is pale oak, but the back has the old colour. The shields can
+  not be seen in the slide. That they were there then is assumed. The round lock is left out, since it looks newer.
+- **The arch.** Today dark stones show around the niche. In 1927 and 1950 the plaster covers them, and later photos have
+  leaves in front, so the arch is plastered in the model.
+- The door swings out, as its hinges and Wolfmann's photo show. The two narrow leaves stay shut.
+- **The porch is 6.6 m wide.** It was 7.8 m in the model, which is the width with the eaves (7.9 m in OpenStreetMap). In
+  Wolfmann's photo the wall is 0.8 of the height of the ridge above the ground, and that height is known. The threshold
+  is one step above the ground. The gable has boards that lie, and a small round window with a cross: it is in the photo
+  from 1927 too. The depth of the niche is estimated.
 - The round window, the small square hole, the window with small panes in the west gable, the pale hatch in the gable of
   the sacristy, the rafter ends and the lightning conductor are in Mittet's postcards 112 and 113 (1952).
 - The timber framing in the west gable is measured in photos by Wilse from after 1927, the east gables in 115415, and both

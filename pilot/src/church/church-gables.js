@@ -4,7 +4,8 @@
  * The west gable is measured in photos by Wilse, and the east gables in Widerøe 115415, in colour, from 1963.
  */
 import { paint } from '../core/materials.js';
-import { flatWall } from './rooms/church-shapes.js';
+import { windowMaterial } from '../core/window-glass.js';
+import { circleOutline, flatWall } from './rooms/church-shapes.js';
 
 /**
  * Every framed gable: where it is along the church, its middle, half its width, eaves and ridge; the heights of the
@@ -99,8 +100,11 @@ export function addRoofBoards(addPart, ends, [middle, half, eaves, ridge, over])
   }
 }
 
+/** The round window in the gable of the porch: its middle across the church, its height, and its radius. */
+const GABLE_LIGHT = { Z: -0.2, y: 5.98, radius: 0.135 };
+
 /**
- * The west gable of the porch: tarred boards that lie, from the eaves to the ridge.
+ * The west gable of the porch: tarred boards that lie, from the eaves to the ridge, with a small round window.
  *
  * @param {Function} addPart - adds a part to the church
  * @param {Function} block - adds a box to the church
@@ -108,10 +112,29 @@ export function addRoofBoards(addPart, ends, [middle, half, eaves, ridge, over])
 export function addPorchGable(addPart, block) {
   const tarred = paint('#2d2420', { kind: 2, side: 2 });
   const gable = [
-    [-4.1, 5.12],
-    [3.7, 5.12],
+    [-3.55, 5.12],
+    [3.15, 5.12],
+    [3.15, 5.56],
     [-0.2, 8.2],
+    [-3.55, 5.56],
   ];
-  addPart(flatWall('g', -15.97, gable), tarred);
-  block(-15.95, 5.12, 0.2, 0.12, 0.16, 7.85, tarred);
+  const { Z, y, radius } = GABLE_LIGHT;
+  addPart(flatWall('g', -15.97, gable, [circleOutline(Z, y, radius)]), tarred);
+  block(-15.95, 5.12, 0.2, 0.12, 0.16, 6.75, tarred);
+  // a turned frame with an outer and an inner ring, and a cross before the pane
+  const frame = paint('#241d1a', { roughness: 0.75 });
+  for (const [reach, thick] of [
+    [radius + 0.085, 0.024],
+    [radius + 0.045, 0.03],
+    [radius + 0.01, 0.018],
+  ]) {
+    const ring = addPart(new THREE.TorusGeometry(reach, thick, 8, 28), frame);
+    ring.position.set(-15.99, y, Z);
+    ring.rotation.y = Math.PI / 2;
+  }
+  const pane = addPart(new THREE.CircleGeometry(radius, 24), windowMaterial());
+  pane.position.set(-15.95, y, Z);
+  pane.rotation.y = -Math.PI / 2;
+  block(-15.97, y, -Z, 0.02, 2 * radius, 0.022, frame);
+  block(-15.97, y, -Z, 0.02, 0.022, 2 * radius, frame);
 }
