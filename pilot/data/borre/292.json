@@ -1,19 +1,48 @@
 {
   "id": "BORRE-292",
-  "title": "Lang garasje ved Sandeveien",
-  "from": "1964-05-18",
-  "facts": ["Langt, smalt uthus med lyst tak. Farge, høyde og porter er antatt"],
-  "sources": ["Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"],
+  "title": "Lite, hvitt hus ved Sandeveien",
+  "facts": [
+    "Lite, hvitt hus med bratt, mørkt tegltak, mellom de to store husene. Det sto her alt i august 1963",
+    "Dører, vinduer og det lave tilbygget i sørvest er antatt: på bildene skjuler huset foran dem"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes flyfoto nr. 141623 fra 27. august 1963 (Nasjonalbiblioteket)"
+  ],
   "missing": ["Når det ble bygd", "Hva det ble brukt til"],
-  "basis": "map",
+  "basis": "photo",
   "buildings": [
     {
-      "box": [-147, -15.5, 1.1, 11, 3.8, 2.2, 3.2],
+      "box": [-146.3, -14.7, 1.18, 7.8, 4.2, 2.9, 5.2],
       "shape": "gable",
-      "wall": "#8b867c",
-      "roof": "#a09c92",
-      "walls": { "l1": [["L", 0.25, 0.1, 2.2, 1.9], ["L", 0.7, 0.1, 2.2, 1.9]] },
-      "isOutbuilding": true
+      "wall": "white",
+      "roof": "greyBrown",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.2,
+        "annexes": [
+          {
+            "face": "g",
+            "back": true,
+            "from": -2.1,
+            "to": 0.9,
+            "out": 2.4,
+            "high": 2.2,
+            "low": 1.8,
+            "roof": "lean",
+            "roofColour": "#c9c5b8"
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.2, 0.1],
+          ["F", 0.5, 1.1, 1, 0.9],
+          ["F", 0.78, 1.1, 1, 0.9]
+        ],
+        "g1": [["k", 0.5, 3.3, 0.6, 0.7]],
+        "l-1": [["F", 0.5, 1.1, 1, 0.9]]
+      }
     }
   ]
 }
