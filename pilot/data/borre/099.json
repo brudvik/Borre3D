@@ -1,0 +1,32 @@
+{
+  "id": "BORRE-099",
+  "title": "Uthus",
+  "facts": [
+    "Rødt uthus med mørkt tegltak. Den lave langsiden mot hagen er uten vinduer",
+    "Plass og størrelse er rettet etter dagens kart og flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes fargebilder nr. 2594 og 2595 fra 19. juli 1960"
+  ],
+  "missing": ["Hva bygningen ble brukt til", "Når den ble bygd"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-200.6, 3.2, 1.14, 9.6, 6.0, 3.18, 5.64],
+      "shape": "gable",
+      "wall": "red",
+      "roof": "greyBrown",
+      "isOutbuilding": true,
+      "walls": {
+        "l1": [],
+        "g1": [["k", 0.5, 1.2, 0.7, 0.8]],
+        "g-1": [["L", 0.5, 0.1, 2.2, 2.1]],
+        "l-1": [
+          ["D", 0.3, 0.1],
+          ["L", 0.62, 0.1, 2.2, 2]
+        ]
+      }
+    }
+  ]
+}
