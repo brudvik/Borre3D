@@ -19,7 +19,7 @@
     "wings": [{"from": -3.3, "to": 1.1, "eave": 5.1, "ridge": 6.8, "features": [["T", 0.3, 4], ["T", 0.7, 4]]}],
     "chimneys": [[1.2, 0, "dark"]]
   },
-  "vaaning": {"chimneys": [[-1, 0, "dark"], [2.3, 0, "dark"]], "boarded": true, "plinth": 0.45},
+  "vaaning": {"chimneys": [[-1, 0, "dark"], [2.3, 0, "dark"]], "boarded": true, "plinth": 0.45, "wings": [{"back": true, "from": -3.55, "to": 2.45, "eave": 4.3, "ridge": 7.7, "features": [["T", 0.3, 4.3, 0.9, 1.3], ["T", 0.7, 4.3, 0.9, 1.3]]}]},
   "floy": {"chimneys": []},
   "sveitser": {
     "wings": [

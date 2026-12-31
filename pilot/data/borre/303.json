@@ -4,7 +4,8 @@
   "facts": [
     "Lav, lys murbygning med flatt tak inntil østgavlen på kommunens kontorbygning. Taket lå rett under vinduet i gavlen, og eføy vokste på veggen",
     "Mot grusplassen sto en mørk, rødbrun vegg som var høyere enn taket",
-    "Plass og høyde er målt i de to fargebildene fra 1960"
+    "Høyden er målt i de to fargebildene fra 1960, og plassen i flyfotoet fra mai 1964",
+    "Bak og på østsida sto et høyt, hvitt plankegjerde med klatreplanter, som skjulte gården. Høyden er anslått"
   ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
@@ -14,7 +15,7 @@
   "basis": "photo",
   "buildings": [
     {
-      "box": [-81.33, 27.9, -0.4, 3.87, 9.2, 1.5, 1.5],
+      "box": [-80.8, 23.1, -0.37, 3, 6.4, 1.5, 1.5],
       "shape": "flat",
       "wall": "#cfcfc4",
       "roof": "#a8a69c",

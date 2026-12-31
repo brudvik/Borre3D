@@ -1350,21 +1350,6 @@
       ]
     },
     {
-      "name": "yardEast",
-      "surface": "gravel",
-      "width": 6.5,
-      "line": [
-        {
-          "photo": 1,
-          "pixels": [
-            [3330, 3000],
-            [3480, 2900],
-            [3600, 2880]
-          ]
-        }
-      ]
-    },
-    {
       "name": "shopForecourt",
       "surface": "gravel",
       "width": 5.5,
