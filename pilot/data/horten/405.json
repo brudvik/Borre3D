@@ -1,0 +1,75 @@
+{
+  "id": "HORTEN-405",
+  "title": "Pedersgata 6, høyt hvitt hus ved Pedersgata",
+  "facts": [
+    "Høyt, hvitt hus i to etasjer med lyst tak. Vindskiene er blå, og gavlen mot sørvest har ingen vinduer",
+    "Huset ligger bak et hvitt gjerde, med fruktrær på begge sider"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002509",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Pedersgata 6",
+  "property": "20/177",
+  "buildings": [
+    {
+      "box": [833, 2205.6, 1.27, 10, 8, 6.2, 8.4],
+      "shape": "gable",
+      "wall": "#e6e6e0",
+      "roof": "#bab8ae",
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[1.2, -0.2, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.25, 1.3, 1.1, 1.25],
+          ["F", 0.7, 1.3, 1.1, 1.25],
+          ["F", 0.25, 4, 1.1, 1.25],
+          ["F", 0.7, 4, 1.5, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["F", 0.2, 3.9, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1.15, 1.25],
+          ["F", 0.8, 3.9, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.3, 3.9, 1.15, 1.25],
+          ["F", 0.7, 3.9, 1.15, 1.25]
+        ],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [826.6, 2216.6],
+          [857.6, 2217.4]
+        ],
+        "boards",
+        1.0,
+        null,
+        "#e6e5dd"
+      ]
+    ],
+    "trees": [["appleInBloom", 827.4, 2212.1, 5.0]],
+    "gone": [[841.5, 2198.5]]
+  }
+}
