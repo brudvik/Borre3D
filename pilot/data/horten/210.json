@@ -4,14 +4,17 @@
   "facts": [
     "Hvit bensinstasjon med vaskehall, verksted og et flatt, avrundet tak over pumpene, på hjørnet av Rosenquists gate",
     "Bileiernes Innkjøpslag drev stasjonen. I juni 1956 averterte den nye vaskehaller, og den var fortsatt i drift i 1965",
+    "Eiere av drosjer og lastebiler gikk sammen om å kjøpe stasjonen. NAF hadde lyskontroll av biler her hver høst",
     "Shell-skjellet hang på en buet stolpe ved Storgata",
     "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
   ],
   "sources": [
     "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/3e2a732abda5e41556851379f1b8fcbd)",
     "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/c0ad17e0f24e747af42f055afe84a291)",
-    "Gjengangeren 30. juni 1956, 1. oktober 1963 og 25. april 1964 (nb.no)",
-    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+    "Borreminne 1993, s. 66, «Drosjene i Horten» av Jan Ingar Hansen (https://www.borreminne.com/article/97-drosjene-i-horten)",
+    "Gjengangeren 30. juni 1956, 24. november 1959, 25. oktober 1960, 1. oktober 1963 og 25. april 1964 (nb.no)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Norges handelskalender 1958/59, 1962/63 og 1964/65, «Bensinstasjoner» under Horten (nb.no)"
   ],
   "missing": [
     "Når stasjonen ble bygd",
@@ -21,15 +24,7 @@
   "basis": "drawn",
   "buildings": [
     {
-      "box": [
-        1410.7,
-        3078.6,
-        -0.41,
-        10.8,
-        13.4,
-        4.1,
-        4.3
-      ],
+      "box": [1410.7, 3078.6, -0.41, 10.8, 13.4, 4.1, 4.3],
       "shape": "flat",
       "wall": "#e4e2da",
       "roof": "#98938b",
@@ -50,46 +45,17 @@
               "high": 3.3,
               "wood": "#c9c2a8",
               "openings": [
-                [
-                  "G",
-                  1,
-                  4.7
-                ],
-                [
-                  "P",
-                  6.1,
-                  9.8
-                ]
+                ["G", 1, 4.7],
+                ["P", 6.1, 9.8]
               ]
             }
           },
           "g1": {
-            "floors": [
-              [
-                1.8,
-                1.7,
-                1.3,
-                [
-                  1.9,
-                  4.8,
-                  7.8
-                ]
-              ]
-            ],
+            "floors": [[1.8, 1.7, 1.3, [1.9, 4.8, 7.8]]],
             "frame": "#6d6a62"
           },
           "l-1": {
-            "floors": [
-              [
-                1.8,
-                1.8,
-                1.2,
-                [
-                  3,
-                  7.6
-                ]
-              ]
-            ],
+            "floors": [[1.8, 1.8, 1.2, [3, 7.6]]],
             "frame": "#6d6a62"
           },
           "g-1": {}
@@ -97,15 +63,7 @@
       }
     },
     {
-      "box": [
-        1403.5,
-        3085,
-        -0.41,
-        7.5,
-        9.8,
-        4.1,
-        4.3
-      ],
+      "box": [1403.5, 3085, -0.41, 7.5, 9.8, 4.1, 4.3],
       "shape": "flat",
       "wall": "#e4e2da",
       "roof": "#55524f",
@@ -120,59 +78,23 @@
         },
         "fronts": {
           "l1": {
-            "floors": [
-              [
-                1.7,
-                1.2,
-                1.6,
-                [
-                  1.8,
-                  4.4
-                ]
-              ]
-            ],
+            "floors": [[1.7, 1.2, 1.6, [1.8, 4.4]]],
             "frame": "#6d6a62"
           },
           "l-1": {
-            "floors": [
-              [
-                2,
-                1.8,
-                1.2,
-                [
-                  3.7
-                ]
-              ]
-            ],
+            "floors": [[2, 1.8, 1.2, [3.7]]],
             "frame": "#6d6a62"
           },
           "g1": {},
           "g-1": {
-            "floors": [
-              [
-                1.4,
-                1.4,
-                1.4,
-                [
-                  6.8
-                ]
-              ]
-            ],
+            "floors": [[1.4, 1.4, 1.4, [6.8]]],
             "frame": "#6d6a62"
           }
         }
       }
     },
     {
-      "box": [
-        1394.6,
-        3075.9,
-        -0.41,
-        8.8,
-        7.2,
-        3.6,
-        3.8
-      ],
+      "box": [1394.6, 3075.9, -0.41, 8.8, 7.2, 3.6, 3.8],
       "shape": "flat",
       "wall": "#e4e2da",
       "roof": "#4f4c4d",
@@ -194,81 +116,25 @@
               "high": 2.7,
               "wood": "#d9d5c8",
               "openings": [
-                [
-                  "W",
-                  0.5,
-                  3
-                ],
-                [
-                  "D",
-                  3.3,
-                  4.3
-                ],
-                [
-                  "W",
-                  4.6,
-                  6.8
-                ]
+                ["W", 0.5, 3],
+                ["D", 3.3, 4.3],
+                ["W", 4.6, 6.8]
               ]
             },
-            "canopies": [
-              [
-                -0.1,
-                7.3,
-                3.2,
-                7.6,
-                "#e4e2da"
-              ]
-            ],
-            "signs": [
-              [
-                "SHELL",
-                2.2,
-                5,
-                3.38,
-                0.42,
-                "#e3bd3f",
-                "#b8402f",
-                "plain"
-              ]
-            ]
+            "canopies": [[-0.1, 7.3, 3.2, 7.6, "#e4e2da"]],
+            "signs": [["SHELL", 2.2, 5, 3.38, 0.42, "#e3bd3f", "#b8402f", "plain"]]
           },
           "l1": {
-            "floors": [
-              [
-                1.3,
-                1.3,
-                1.1,
-                [
-                  2.2
-                ]
-              ]
-            ],
+            "floors": [[1.3, 1.3, 1.1, [2.2]]],
             "frame": "#6d6a62",
             "shop": {
               "high": 2.4,
               "wood": "#cfcabc",
-              "openings": [
-                [
-                  "D",
-                  6.6,
-                  7.5
-                ]
-              ]
+              "openings": [["D", 6.6, 7.5]]
             }
           },
           "l-1": {
-            "floors": [
-              [
-                1.5,
-                1.3,
-                1.2,
-                [
-                  3,
-                  6
-                ]
-              ]
-            ],
+            "floors": [[1.5, 1.3, 1.2, [3, 6]]],
             "frame": "#6d6a62"
           },
           "g1": {}
@@ -279,70 +145,22 @@
   "garden": {
     "clear": [
       [
-        [
-          1379,
-          3100
-        ],
-        [
-          1400,
-          3094.5
-        ],
-        [
-          1421,
-          3085
-        ],
-        [
-          1413,
-          3058
-        ],
-        [
-          1376,
-          3066
-        ]
+        [1379, 3100],
+        [1400, 3094.5],
+        [1421, 3085],
+        [1413, 3058],
+        [1376, 3066]
       ]
     ],
     "pumps": [
-      [
-        1386.2,
-        3079.6,
-        -1.98
-      ],
-      [
-        1384.9,
-        3080.2,
-        -1.98
-      ]
+      [1386.2, 3079.6, -1.98],
+      [1384.9, 3080.2, -1.98]
     ],
-    "poles": [
-      [
-        1380.6,
-        3085.8,
-        3.4
-      ]
-    ],
-    "signs": [
-      [
-        1380.6,
-        3086,
-        29.55,
-        1.2
-      ]
-    ],
+    "poles": [[1380.6, 3085.8, 3.4]],
+    "signs": [[1380.6, 3086, 29.55, 1.2]],
     "cars": [
-      [
-        1412,
-        3067.6,
-        "car",
-        "#8fb0b4",
-        20
-      ],
-      [
-        1385.6,
-        3067.4,
-        "car",
-        "#2c3947",
-        60
-      ]
+      [1412, 3067.6, "car", "#8fb0b4", 20],
+      [1385.6, 3067.4, "car", "#2c3947", 60]
     ]
   }
 }
