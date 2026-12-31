@@ -1,0 +1,189 @@
+{
+  "id": "AASGAARDSTRAND-397",
+  "title": "Ra Bilopphugning",
+  "facts": [
+    "Her ble biler hugget opp og solgt i deler: en ny, hvit verkstedhall, to lave garasjer mot veien og en tomt full av bilvrak, dekk og skrap",
+    "Opphuggeriet ble startet i 1953 av Alf G. Hansen, som kjøpte og solgte nye og brukte biler og deler. Han hadde også det mekaniske verkstedet Almek Industri fra 1957",
+    "Hallen er ikke med på flyfotoet fra 1960, men sto der i juli 1963",
+    "I desember 1962 stjal tyver en dør, bagasjelokket og deler av forstillingen fra en Studebaker Champion på tomta"
+  ],
+  "sources": [
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115615, 115616, 115617, Nasjonalbiblioteket): hallen, garasjene, vrakene, dekkene og skrapet",
+    "Loddrett flyfoto 1960 (norgeibilder.no): garasjene og tomta før hallen kom",
+    "Gjengangeren 17. september 1966, side 2: bildet av opphuggeriet mot nord, og historien",
+    "Norges handelskalender 1964, side 1262: Ra Bilopphugning og Almek Industri (telefon 7377)",
+    "Gjengangeren 7. desember 1962, side 5: tyveriet"
+  ],
+  "missing": [
+    "Hvor mange vrak det var i 1964, og hvor de sto. De er satt der bildene fra 1963 viser vrak; merkene og noen av fargene er antatt",
+    "Hva hvert bygg ble brukt til. Sør- og østveggene på garasjene er nesten skjult av trær",
+    "Vestveggen på hallen"
+  ],
+  "basis": "photo",
+  "address": "Raveien 310",
+  "property": "3/24",
+  "buildings": [
+    {
+      "box": [-1278.5, -2787.55, 1.332, 20.4, 8.4, 2.9, 5.5],
+      "from": "1963-07-20",
+      "shape": "gable",
+      "wall": "#e9e7df",
+      "roof": "#b9bab4",
+      "base": 85.3,
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "wallKind": 5,
+        "gableColour": "#3f5c8a",
+        "lower": {
+          "to": 2.75,
+          "colour": "#e9e7df",
+          "kind": 5
+        }
+      },
+      "walls": {
+        "l1": [
+          ["K", 0.11, 1.45, 1.3, 1],
+          ["L", 0.255, 0.05, 2.2, 2.3, "#7f949c"],
+          ["K", 0.446, 1.35, 1.35, 1],
+          ["D", 0.603, 0.05, 0.85, 2, "#8fb3c4"],
+          ["K", 0.755, 1.35, 1.35, 1],
+          ["K", 0.902, 1.35, 1.35, 1]
+        ],
+        "g1": [
+          ["F", 0.738, 0.95, 2, 1.25],
+          ["L", 0.31, 0.05, 2.6, 2.5, "#7f949c"]
+        ],
+        "g-1": [["L", 0.5, 0.05, 2.8, 2.5, "#7f949c"]],
+        "l-1": [
+          ["K", 0.2, 1.35, 1.35, 1],
+          ["K", 0.5, 1.35, 1.35, 1],
+          ["K", 0.8, 1.35, 1.35, 1]
+        ]
+      }
+    },
+    {
+      "box": [-1311.65, -2779.25, 1.27, 16, 8.2, 2.6, 2.6],
+      "shape": "flat",
+      "wall": "#e4e2d9",
+      "roof": "#8f8a82",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "wallKind": 5,
+        "flat": {
+          "edge": "#4b5563",
+          "high": 0.2,
+          "over": 0.2
+        },
+        "fronts": {
+          "g1": {
+            "panels": [[0.02, 8.18, 0.1, 2.3, "#5b76a0"]]
+          }
+        }
+      },
+      "walls": {
+        "l-1": [
+          ["F", 0.3, 1.1, 1.3, 1.1],
+          ["F", 0.68, 1.1, 1.3, 1.1]
+        ],
+        "g1": [],
+        "l1": [
+          ["L", 0.25, 0.05, 2.5, 2.2, "#8c8f8c"],
+          ["L", 0.6, 0.05, 2.5, 2.2, "#8c8f8c"]
+        ],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-1314.1, -2789.9, 1.27, 7, 10.5, 2.7, 2.7],
+      "shape": "flat",
+      "wall": "#e9e7df",
+      "roof": "#8f8a82",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "wallKind": 5,
+        "flat": {
+          "edge": "#dedcd2",
+          "high": 0.24,
+          "over": 0.15
+        }
+      },
+      "walls": {
+        "l-1": [["L", 0.5, 0.05, 2.8, 2.3, "#8c8f8c"]],
+        "l1": [["K", 0.55, 1.1, 1.2, 1]],
+        "g-1": [
+          ["L", 0.3, 0.05, 2.6, 2.3, "#8c8f8c"],
+          ["F", 0.7, 1.1, 1.3, 1.1]
+        ],
+        "g1": []
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [-1318, -2757],
+        [-1262, -2768],
+        [-1252, -2796],
+        [-1262, -2813.5],
+        [-1296, -2813],
+        [-1318, -2800]
+      ]
+    ],
+    "trees": [
+      ["spruce", -1298.4, -2772.6, 10],
+      ["broadleaf", -1300.8, -2776.6, 8],
+      ["birch", -1297.4, -2780, 9],
+      ["broadleaf", -1299, -2768.6, 7.5],
+      ["spruce", -1294.6, -2770.6, 8.5],
+      ["spruce", -1271.4, -2783.4, 7.5],
+      ["spruce", -1270.6, -2794.4, 8],
+      ["spruce", -1267, -2777.6, 9]
+    ],
+    "bushes": [
+      ["bush", -1296.6, -2775.6, 2],
+      ["bush", -1301.8, -2779.6, 1.8]
+    ],
+    "fences": [
+      [
+        [
+          [-1317.5, -2759.6],
+          [-1300, -2760.8],
+          [-1262, -2769.5],
+          [-1254, -2795],
+          [-1262, -2812.5]
+        ],
+        "wire",
+        1.3
+      ]
+    ],
+    "poles": [
+      [-1326.6, -2764.2, 8],
+      [-1320.8, -2754.9, 8]
+    ],
+    "cars": [
+      [-1304.7, -2765.6, "car", "#cfd2cf", 150],
+      [-1307.8, -2765.2, "car", "#9fb0b8", 156],
+      [-1311.4, -2764.9, "car", "#5d6e78", 160],
+      [-1269.7, -2772.8, "car", "#a9c4d2", 55],
+      [-1263, -2781.5, "car", "#35507a", 20],
+      [-1262.6, -2785.4, "car", "#a8c0ca", 150],
+      [-1265.5, -2789.8, "car", "#6f8796", 10],
+      [-1262.4, -2793.4, "car", "#8a3a34", 165],
+      [-1268.6, -2799.6, "car", "#cfd0ca", 70],
+      [-1264.6, -2801.8, "car", "#8fa3ad", 40],
+      [-1273, -2803.2, "car", "#d8d6cb", 15],
+      [-1303.4, -2788.6, "car", "#5a6d7c", 100],
+      [-1302.4, -2785, "car", "#9aa9ae", 80],
+      [-1286.6, -2777.2, "car", "#4f738c", 30],
+      [-1290.8, -2774.4, "car", "#7d3b35", 120],
+      [-1291.8, -2783, "van", "#b9b39f", 70],
+      [-1303.6, -2793.4, "car", "#3c4148", 60],
+      [-1292.2, -2794.4, "car", "#8c9a8a", 20],
+      [-1289.4, -2790.2, "car", "#6a7f8c", 170]
+    ]
+  },
+  "replaces": [[-1238.2, -2810.3]]
+}
