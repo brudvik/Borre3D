@@ -227,5 +227,4 @@ export function buildSportsHouse() {
   addParkSide(build);
   addStandPassage(build);
   openBleachers(house);
-  build.finish();
 }

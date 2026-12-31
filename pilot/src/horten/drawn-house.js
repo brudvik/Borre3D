@@ -10,6 +10,8 @@ import { STONE } from '../shading/masonry.js';
 
 /**
  * Starts a hand-drawn house: the builder and the measures from its file, in the form that the street fronts use.
+ * The builder puts its parts among those of the neighbours, so it is never to be finished: that would take their parts,
+ * too.
  *
  * @param {string} id - number of the house
  * @param {number} [index] - which of its buildings

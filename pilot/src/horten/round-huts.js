@@ -85,7 +85,6 @@ function buildRoundHut(id, index = 0) {
   }
   build.box(length + 0.1, 0.5, halfWidth * 2 + 0.1, paint('#9a968b', { kind: 5 }), 0, -0.4, 0);
   build.obstruct(0, 0, half + 0.1, halfWidth + 0.1);
-  build.finish();
 }
 
 /**

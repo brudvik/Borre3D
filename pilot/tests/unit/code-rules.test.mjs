@@ -140,3 +140,14 @@ test('names and comments are in English', () => {
     });
   assertNone(problems, 'Translate these:');
 });
+
+test('no hand-drawn house finishes the builder that it shares with its neighbours', () => {
+  // `finish` empties the builder, and then all other houses within 260 metres are gone
+  const drawn = scripts.filter(({ text }) => /from '[./a-z-]*drawn-house\.js'/.test(text));
+  assert.ok(drawn.length > 10, `only ${drawn.length} files with hand-drawn houses found`);
+  const emptied = drawn.filter(({ text }) => /\bbuild\.finish\(\)/.test(text));
+  assertNone(
+    emptied.map(({ name }) => name),
+    'Take away `build.finish()` in:',
+  );
+});

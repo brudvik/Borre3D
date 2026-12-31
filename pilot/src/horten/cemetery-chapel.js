@@ -199,5 +199,4 @@ export function buildCemeteryChapel() {
   build.obstruct(-end - 1, 0, 1, 2.8);
   build.obstruct(5, halfWidth + 5.3, 2.8, 5.4);
   build.obstruct(6.2, -halfWidth - 1.3, 2.5, 1.5);
-  build.finish();
 }

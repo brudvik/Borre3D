@@ -101,5 +101,4 @@ export function buildArchedHall() {
   for (const Z of [-6, 0, 6]) build.window('g', Z, 3.2, 5, 2.2, -long - 0.02, { columns: 4, crossBars: 2 });
   glazeGable(build);
   build.obstruct(0, 0, long, wide + 0.2);
-  build.finish();
 }

@@ -284,7 +284,6 @@ export function buildBatteryFactory() {
   addMachineHall(build);
   addOfficeWing(build);
   addNorthEnd(build);
-  build.finish();
   buildFactoryChimney();
   stackFactoryYard();
 }
