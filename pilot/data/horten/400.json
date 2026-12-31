@@ -1,0 +1,80 @@
+{
+  "id": "HORTEN-400",
+  "title": "Sverres gate 6, lysegult hus med balkong i arken",
+  "facts": [
+    "Lysegult hus med rødt tak. Midt på står en ark med tre vinduer, og foran den en balkong med brunt rekkverk",
+    "Huset så nytt ut i juli 1960, og hagen var ikke ferdig. På nabotomta mot sør lå det da store jordhauger"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002509",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Sverres gate 6",
+  "property": "20/260",
+  "buildings": [
+    {
+      "box": [772.2, 2130.6, 1.01, 10, 8, 4.2, 7.8],
+      "shape": "gable",
+      "wall": "#e6d9a6",
+      "roof": "#b06b5c",
+      "parts": {
+        "boarded": false,
+        "plinth": 0.9,
+        "chimneys": [[-1.6, -0.2, "brick"]],
+        "dormers": [
+          {
+            "at": 0,
+            "width": 3.4,
+            "sill": 4.3,
+            "eave": 5.9,
+            "ridge": 7.2,
+            "shape": "lean",
+            "features": [
+              ["F", 0.25, 4.5, 0.8, 1.2],
+              ["F", 0.5, 4.5, 0.8, 1.2],
+              ["F", 0.75, 4.5, 0.8, 1.2]
+            ]
+          }
+        ],
+        "wallKind": 5
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.24, 1.3, 1.2, 1.3],
+          ["F", 0.8, 1.3, 1.2, 1.3],
+          ["A", 0.5, 3.3, 2.8, 1.3],
+          ["V", 0.5, 1, 2.4, 1.6],
+          ["K", 0.2, -0.1, 0.7, 0.35],
+          ["K", 0.65, -0.1, 0.7, 0.35]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.3, 1.1, 1.25],
+          ["F", 0.72, 1.3, 1.1, 1.25],
+          ["F", 0.45, 4, 1.1, 1.25]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "washing": [[778, 2138.6, 0.4]],
+    "gone": [[774.5, 2149.5]]
+  }
+}
