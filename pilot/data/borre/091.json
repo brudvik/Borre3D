@@ -2,7 +2,8 @@
   "id": "BORRE-091",
   "title": "Låve",
   "facts": [
-    "Rød låve med gråbrunt tegltak, lyse porter mot tunet og kvistvinduer med hvite luker på gavlen mot øst",
+    "Rød låve med gråbrunt tegltak og rekke med små, hvite luker under takskjegget. En jordbro går opp til den hvite kjøreporten mot tunet",
+    "Nederst er gavlen mot øst og en del av veggen mot tunet hvite, og her står et lite, hvitt inngangsbygg. Vinduer og dører i det hvite er delvis antatt",
     "Plass og størrelse er rettet etter dagens kart og flyfotoet fra mai 1964: låven sto fem meter lenger sør enn i modellen før"
   ],
   "sources": [
@@ -21,30 +22,64 @@
       "roof": "greyBrown",
       "isOutbuilding": true,
       "parts": {
+        "chimneys": [[2.6, 0, "white"]],
         "annexes": [
           {
             "face": "l",
-            "back": true,
-            "from": -7.6,
-            "to": -1,
-            "out": 3.4,
-            "high": 3.1,
+            "from": -6.3,
+            "to": -3.1,
+            "out": 6,
+            "high": 1.35,
+            "low": 0.1,
+            "wall": "#7d7a58",
+            "roofColour": "#8d8772",
+            "boards": "#7d7a58",
+            "sheet": true
+          },
+          {
+            "face": "l",
+            "from": 4.7,
+            "to": 7.5,
+            "out": 4.2,
+            "high": 3.2,
             "low": 2.2,
+            "roof": "gable",
+            "wall": "#e4e1d6",
+            "features": [["D", 0.7, 0.15]]
+          },
+          {
+            "face": "l",
+            "back": true,
+            "from": 3.2,
+            "to": 7.7,
+            "out": 3.2,
+            "high": 3.1,
+            "low": 2.4,
+            "wall": "#c9c5b8",
+            "roofColour": "#b5b1a6",
             "features": [["D", 0.3, 0.1]]
           }
         ]
       },
       "walls": {
         "l1": [
-          ["L", 0.29, 0.6, 2.5, 2.9],
-          ["X", 0.13, 3, 0.5, 0.7, "#e9e6db"],
-          ["X", 0.455, 3, 0.5, 0.6, "#e9e6db"],
-          ["X", 0.62, 3, 0.6, 0.6, "#e9e6db"],
-          ["X", 0.86, 3, 0.5, 0.7, "#e9e6db"]
+          ["L", 0.195, 1.4, 2.8, 2.5],
+          ["X", 0.035, 3.2, 0.5, 0.8, "#e9e6db"],
+          ["X", 0.37, 3.2, 0.5, 0.8, "#e9e6db"],
+          ["X", 0.59, 3.2, 0.5, 0.8, "#e9e6db"],
+          ["X", 0.8, 3.2, 0.5, 0.8, "#e9e6db"],
+          ["X", 0.565, -0.1, 0.75, 2, "#e9e6db"],
+          ["X", 0.71, -0.3, 3.4, 2.4, "#e9e6db"],
+          ["k", 0.71, 0.9, 0.6, 0.8]
         ],
         "g1": [
-          ["L", 0.31, 1.7, 0.7, 1.1],
-          ["X", 0.56, 3.3, 0.6, 0.7, "#e9e6db"]
+          ["X", 0.5, -1.2, 9.5, 3.65, "#e9e6db"],
+          ["k", 0.25, 1, 0.7, 0.7],
+          ["D", 0.5, 0.1],
+          ["k", 0.75, 1, 0.7, 0.7],
+          ["X", 0.28, 3.2, 0.5, 1, "#e9e6db"],
+          ["X", 0.72, 3.1, 0.5, 1.1, "#e9e6db"],
+          ["O", 0.52, 4.7, 0.7, 0.8]
         ],
         "l-1": [
           ["L", 0.25, 0.2, 2.6, 2.6],
@@ -56,5 +91,8 @@
         ]
       }
     }
-  ]
+  ],
+  "garden": {
+    "washing": [[-144.2, 52, 1.21]]
+  }
 }
