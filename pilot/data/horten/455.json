@@ -1,0 +1,64 @@
+{
+  "id": "HORTEN-455",
+  "title": "Sverres gate 16, stort hus på hjørnet",
+  "facts": ["Stort hus med valmtak og en fløy mot sør, på hjørnet av Sverres gate og Hanchegata"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Sverres gate 16",
+  "property": "21/59",
+  "buildings": [
+    {
+      "box": [682.4, 2030.2, 0.35, 14.4, 9, 4.2, 7],
+      "shape": "hip",
+      "wall": "#e8e5da",
+      "roof": "#a59b90",
+      "parts": {
+        "plinth": 0.7,
+        "chimneys": [[0.6, 0.1, "brick"]],
+        "wings": [
+          {
+            "from": -6.8,
+            "to": -1,
+            "out": 4.6,
+            "eave": 4.1,
+            "ridge": 6.4,
+            "features": [["G", 0.5, 1.2, 2, 1.4]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.4, 1.2, 1.8, 1.35],
+          ["F", 0.62, 1.35, 1.15, 1.25],
+          ["F", 0.86, 1.35, 1.15, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["D", 0.5, 0.6, 0.95, 2.05, "#7a5632"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1.15, 1.25]
+        ]
+      }
+    }
+  ]
+}
