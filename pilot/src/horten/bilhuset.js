@@ -1,11 +1,16 @@
 /**
- * @file Bilhuset by the ferry: the terrace with coloured tables on the roof, the fins with flagpoles, and the petrol
- * station in front. The walls and signs are in the file of the house, `data/horten/067.json`.
+ * @file Bilhuset by the ferry: the terrace on the roof, the fins with flagpoles, the petrol station in front, and a
+ * lorry that stood there. The walls and signs are in the file of the house, `data/horten/067.json`.
  *
- * All of it is from a colour photo by Widerøe from 1960. The number of tables, and what lies behind them, are read from
- * the photo as well as it allows.
+ * It is drawn from Widerøe's colour photos of 1960 and of 30 September 1964, and the newer one counts where they
+ * differ: four pumps, a pink wall, and no tables. The aerial photo of 18 May 1964 shows no tables either.
  */
+import { createBuilder } from '../core/builder.js';
 import { canvasTexture, paint, standardMaterial } from '../core/materials.js';
+import { obstacles } from '../core/meshes.js';
+import { groundHeight } from '../core/terrain.js';
+import { buildLorry } from '../ferry/lorry-model.js';
+import { sharedTile } from '../houses/house-types.js';
 import { startHouse } from './drawn-house.js';
 
 /** The painted parts of the station. */
@@ -14,45 +19,14 @@ const STATION_WHITE = paint('#efeadb', { roughness: 0.6 });
 /** The red of Caltex, on the pumps and the star. */
 const CALTEX_RED = paint('#b3262e', { roughness: 0.45 });
 
-/** Tables and chairs on the terrace: red, violet, yellow and white. */
-const TERRACE_COLOURS = ['#b22c3a', '#8d3f7c', '#d9b23c', '#ece8dc', '#c2476b', '#ece8dc'].map((colour) =>
-  paint(colour, { roughness: 0.5 }),
-);
+/** Where the terrace is, in metres along the low part, and how high its floor is. */
+const TERRACE = { from: -12.6, to: 12.6, floor: 3.4 };
 
-/** Where the terrace is, in metres along and across the low part, and how high its floor is. */
-const TERRACE = { from: -12.6, to: 12.6, back: -3.3, front: 3.2, floor: 3.4 };
-
-/**
- * A table with four chairs.
- *
- * @param {Object} build - from createBuilder
- * @param {number} X - metres along the house
- * @param {number} Z - metres towards the street
- * @param {number} number - which table it is
- */
-function setTerraceTable(build, X, Z, number) {
-  const top = TERRACE_COLOURS[number % TERRACE_COLOURS.length];
-  const seat = TERRACE_COLOURS[(number * 5 + 1) % TERRACE_COLOURS.length];
-  const { floor } = TERRACE;
-  build.box(0.95, 0.04, 0.7, top, X, floor + 0.7, Z);
-  build.box(0.07, 0.7, 0.07, STATION_WHITE, X, floor, Z);
-  for (const [dx, dz] of [
-    [-0.75, 0],
-    [0.75, 0],
-    [0, -0.65],
-    [0, 0.65],
-  ]) {
-    build.box(0.4, 0.05, 0.4, seat, X + dx, floor + 0.43, Z + dz);
-    build.box(dx ? 0.04 : 0.4, 0.42, dx ? 0.4 : 0.04, seat, X + dx * 1.24, floor + 0.46, Z + dz * 1.28);
-    build.box(0.05, 0.43, 0.05, STATION_WHITE, X + dx, floor, Z + dz);
-  }
-}
-
-/** The terrace with its parapet, the tables, and the dark red wall behind them. */
+/** The empty terrace with its parapet, and the pink wall with two doors behind it. */
 function furnishTerrace() {
   const { build, width } = startHouse('HORTEN-067', 1);
-  const { from, to, back, front, floor } = TERRACE;
-  const wall = paint('#6f2f33', { kind: 1 });
+  const { from, to, floor } = TERRACE;
+  const wall = paint('#c9857d', { kind: 1 });
   const parapet = (long, deep, X, Z) => {
     build.box(long, 0.95, deep, STATION_WHITE, X, floor, Z);
     build.box(long + 0.06, 0.06, deep + 0.06, paint('#8f9490'), X, floor + 0.95, Z);
@@ -62,12 +36,20 @@ function furnishTerrace() {
   parapet(0.16, width - 0.4, 12.8, 0.1);
   // the wall of the upper storey towards the terrace
   build.box(16.7, 2.7, 0.08, wall, 4.4, floor, -width / 2 - 0.02);
-  for (const X of [-2.5, 0.6, 3.7, 6.8, 9.9])
-    build.box(1.9, 1.7, 0.06, paint('#1f262b', { roughness: 0.15 }), X, floor + 0.6, -width / 2 + 0.05);
-  let number = 0;
-  for (let Z = back + 1.1; Z < front - 0.6; Z += 2.05)
-    for (let X = from + 1.3; X < to - 0.8; X += 2.3)
-      setTerraceTable(build, X + (number % 3) * 0.12, Z + (number % 2) * 0.15, number++);
+  for (const X of [-0.45, 9.75]) {
+    const front = -width / 2 + 0.05;
+    build.box(1.9, 2.1, 0.06, STATION_WHITE, X, floor, front);
+    for (const side of [-1, 1])
+      build.box(
+        0.62,
+        1.5,
+        0.05,
+        paint('#1f262b', { roughness: 0.15 }),
+        X + side * 0.45,
+        floor + 0.42,
+        front + 0.03,
+      );
+  }
   // three fins that carry the flagpoles
   for (const X of [-12.75, -0.2, 12.7]) {
     build.box(0.28, 5.4, 0.75, STATION_WHITE, X, -0.2, width / 2 + 0.3);
@@ -123,8 +105,8 @@ function buildPetrolStation() {
   const out = width / 2;
   const kerb = paint('#c9c5b8', { kind: 5 });
   build.box(7, 0.3, 1.5, kerb, -3.6, -0.2, out + 6.3);
-  for (const X of [-5.7, -3.7, -1.7]) placeCaltexPump(build, X, out + 6.3, 0.1);
-  for (const X of [-4.7, -2.6]) {
+  for (const X of [-6, -4.4, -2.8, -1.2]) placeCaltexPump(build, X, out + 6.3, 0.1);
+  for (const X of [-5.2, -2]) {
     build.box(0.1, 3.7, 0.1, STATION_WHITE, X, 0.1, out + 6.3);
     for (const side of [-1, 1]) {
       const arm = new THREE.BoxGeometry(1.9, 0.09, 0.09).applyMatrix4(
@@ -154,8 +136,16 @@ function buildPetrolStation() {
   build.obstruct(X + 2.8, Z, 3.8, 0.5);
 }
 
+/** The long, pale lorry in front of the station in the aerial photo of 18 May 1964. What it was is assumed. */
+function parkLorry() {
+  const [x, y, angle] = [1819.2, 3309.2, -0.33];
+  buildLorry(createBuilder(x, y, groundHeight(x, y), angle, sharedTile(x, y)), 'canvas', '#dfdacb');
+  obstacles.push([x, y, angle, 3.9, 1.2]);
+}
+
 /** Builds what the file of the house cannot tell. */
 export function buildBilhuset() {
   furnishTerrace();
   buildPetrolStation();
+  parkLorry();
 }

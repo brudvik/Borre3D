@@ -2,36 +2,31 @@
   "id": "HORTEN-067",
   "title": "Bilhuset",
   "facts": [
-    "Bilhuset sto ferdig i 1958, med Caltex-stasjon, verksted og kafeteria. Oppå den lave delen lå en terrasse med bord i sterke farger",
+    "Bilhuset sto ferdig i 1958, med Caltex-stasjon, verksted og kafeteria. Oppå den lave delen lå en terrasse. I 1960 sto det bord i sterke farger der",
     "Andersen-søstrenes gamle kiosk, «Stabburkiosken», flyttet inn hit. Fra juni 1960 drev Arne Mathisen forretningen",
     "Den gamle kiosken ble heist bort med kran, i to deler",
-    "Fargene, skiltene og bordene er tegnet etter Widerøes fargefoto fra 1960. Grunnrisset følger dagens kart, for huset står ennå"
+    "Fargene og skiltene er tegnet etter Widerøes fargefoto fra 30. september 1964. Da var det fire pumper, rosa vegg mot terrassen og DUNLOP på veggen. På flyfotoet fra mai 1964 ser vi ingen bord. Grunnrisset følger dagens kart, for huset står ennå"
   ],
   "sources": [
     "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/09b6c5d0b2fa94ab481c8d31662d5709)",
     "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/32de14efc54d0adec60b6232e666e077)",
+    "Fargefoto fra lufta, 30. september 1964 (Widerøe 147213, Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/b88cf9d35801ae6ca22bada4a654a9fb)",
     "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
     "Dagens kart (© OpenStreetMap contributors)",
     "Hortenleksikon: «Stabburkiosken» (https://hortenleksikon.min-sky.org/artikkel/stabburkiosken)",
-    "Borreminne 1993, s. 64"
+    "Borreminne 1993, s. 64",
+    "Norges handelskalender 1958/59, 1962/63 og 1964/65, «Bensinstasjoner» under Horten (nb.no)"
   ],
   "missing": [
     "Hva det stod på det blå skiltet over vinduet: her står «Bilhuset», og det er antatt",
-    "Om skiltene var de samme i 1964 som i 1960",
+    "Om noe ble endret mellom mai og september 1964",
+    "Hva slags lastebil og biler som sto her 18. mai 1964. Plassene er fra flyfotoet",
     "Innsiden"
   ],
   "basis": "drawn",
   "buildings": [
     {
-      "box": [
-        1825.65,
-        3332.98,
-        -0.4237,
-        17,
-        15,
-        6.9,
-        7.1
-      ],
+      "box": [1825.65, 3332.98, -0.4237, 17, 15, 6.9, 7.1],
       "shape": "flat",
       "wall": "#f7f3e8",
       "roof": "#a7a9a4",
@@ -44,123 +39,36 @@
           "edge": "#5f7c66",
           "high": 0.8,
           "over": 0.4,
-          "hats": [
-            [
-              -3.5,
-              0.8,
-              2,
-              1.4,
-              1.1,
-              "#a9805c"
-            ]
-          ]
+          "hats": [[-3.5, 0.8, 2, 1.4, 1.1, "#a9805c"]]
         },
         "fronts": {
           "g1": {
             "frame": "#d9d4c4",
             "floors": [
-              [
-                4.2,
-                1.55,
-                2.3,
-                [
-                  6.1,
-                  9.6,
-                  13.2
-                ]
-              ],
-              [
-                3.95,
-                2.1,
-                2.3,
-                [
-                  2.45
-                ]
-              ],
-              [
-                1.0,
-                1.6,
-                2.3,
-                [
-                  6.1,
-                  9.6,
-                  13.2
-                ]
-              ]
+              [4.2, 1.55, 2.3, [6.1, 9.6, 13.2]],
+              [3.95, 2.1, 2.3, [2.45]],
+              [1.0, 1.6, 2.3, [6.1, 9.6, 13.2]]
             ],
             "shop": {
               "high": 2.55,
               "wood": "#3a2f2a",
               "openings": [
-                [
-                  "D",
-                  1.35,
-                  2.4
-                ],
-                [
-                  "D",
-                  2.5,
-                  3.55
-                ]
+                ["D", 1.35, 2.4],
+                ["D", 2.5, 3.55]
               ]
             },
             "signs": [
-              [
-                "Kafeteria",
-                0.9,
-                4.5,
-                2.62,
-                0.7,
-                null,
-                "#d9ad2c",
-                "script"
-              ],
-              [
-                "BATTERIER",
-                10.9,
-                13.2,
-                3.15,
-                0.38,
-                null,
-                "#b0583f",
-                "plain"
-              ]
+              ["Kafeteria", 0.9, 4.5, 2.62, 0.7, null, "#d9ad2c", "script"],
+              ["DUNLOP", 5.3, 9.4, 3.1, 0.55, null, "#3b444c", "plain"]
             ],
-            "balconies": [
-              [
-                2.45,
-                3.75,
-                2.4
-              ]
-            ],
-            "roofSigns": [
-              [
-                "CALTEX",
-                4.6,
-                12.4,
-                0.35,
-                1.5,
-                "#c8202f",
-                "plain",
-                1.3
-              ]
-            ]
+            "balconies": [[2.45, 3.75, 2.4]],
+            "roofSigns": [["CALTEX", 4.6, 12.4, 0.35, 1.5, "#c8202f", "plain", 1.3]]
           },
           "l-1": {
             "frame": "#d9d4c4",
             "floors": [
-              [
-                4.2,
-                1.55,
-                2.3,
-                4
-              ],
-              [
-                1.0,
-                1.6,
-                2.3,
-                4
-              ]
+              [4.2, 1.55, 2.3, 4],
+              [1.0, 1.6, 2.3, 4]
             ]
           },
           "l1": {},
@@ -169,15 +77,7 @@
       }
     },
     {
-      "box": [
-        1817.12,
-        3324.76,
-        -0.4237,
-        25.8,
-        7,
-        3.35,
-        3.5
-      ],
+      "box": [1817.12, 3324.76, -0.4237, 25.8, 7, 3.35, 3.5],
       "shape": "flat",
       "wall": "#f7f3e8",
       "roof": "#9b9a94",
@@ -199,86 +99,19 @@
               "wood": "#33413f",
               "goods": "food",
               "openings": [
-                [
-                  "W",
-                  0.7,
-                  3.9,
-                  0.4
-                ],
-                [
-                  "W",
-                  4.3,
-                  7.5,
-                  0.4
-                ],
-                [
-                  "D",
-                  7.9,
-                  9
-                ],
-                [
-                  "W",
-                  9.4,
-                  12.2,
-                  0.4
-                ],
-                [
-                  "W",
-                  13.7,
-                  17,
-                  0.7
-                ],
-                [
-                  "D",
-                  17.4,
-                  18.5
-                ],
-                [
-                  "W",
-                  18.9,
-                  21.2,
-                  0.7
-                ],
-                [
-                  "W",
-                  21.8,
-                  23.9,
-                  0.7
-                ],
-                [
-                  "D",
-                  24.2,
-                  25.2
-                ]
+                ["W", 0.7, 3.9, 0.4],
+                ["W", 4.3, 7.5, 0.4],
+                ["D", 7.9, 9],
+                ["W", 9.4, 12.2, 0.4],
+                ["W", 13.7, 17, 0.7],
+                ["D", 17.4, 18.5],
+                ["W", 18.9, 21.2, 0.7],
+                ["W", 21.8, 23.9, 0.7],
+                ["D", 24.2, 25.2]
               ]
             },
-            "signs": [
-              [
-                "CALTEX",
-                8.8,
-                12.3,
-                2.8,
-                0.42,
-                "#b3262e",
-                "#f4efe2"
-              ]
-            ],
-            "awnings": [
-              [
-                13.5,
-                21.3,
-                2.95,
-                "#d8ab35",
-                "#e3bb4c"
-              ],
-              [
-                21.6,
-                25.4,
-                2.95,
-                "#d8ab35",
-                "#e3bb4c"
-              ]
-            ]
+            "signs": [["CALTEX", 8.8, 12.3, 2.8, 0.42, "#b3262e", "#f4efe2"]],
+            "awnings": [[12.9, 16.2, 2.95, "#c9ab82", "#d2b68e"]]
           },
           "g1": {
             "frame": "#4f5a5e",
@@ -286,27 +119,9 @@
               "high": 2.75,
               "wood": "#4f5a5e",
               "goods": "books",
-              "openings": [
-                [
-                  "W",
-                  1.6,
-                  6,
-                  1
-                ]
-              ]
+              "openings": [["W", 1.6, 6, 1]]
             },
-            "signs": [
-              [
-                "Bilhuset",
-                1.9,
-                5.6,
-                2.65,
-                0.75,
-                null,
-                "#2c7fa6",
-                "script"
-              ]
-            ]
+            "signs": [["Bilhuset", 1.9, 5.6, 2.65, 0.75, null, "#2c7fa6", "script"]]
           },
           "g-1": {},
           "l-1": {}
@@ -314,15 +129,7 @@
       }
     },
     {
-      "box": [
-        1813.89,
-        3338.29,
-        -0.4237,
-        8.8,
-        15,
-        3.35,
-        3.5
-      ],
+      "box": [1813.89, 3338.29, -0.4237, 8.8, 15, 3.35, 3.5],
       "shape": "flat",
       "wall": "#f7f3e8",
       "roof": "#9b9a94",
@@ -342,37 +149,27 @@
               "high": 2.9,
               "wood": "#3d4a4a",
               "openings": [
-                [
-                  "P",
-                  0.5,
-                  4
-                ],
-                [
-                  "P",
-                  4.7,
-                  8.2
-                ]
+                ["P", 0.5, 4],
+                ["P", 4.7, 8.2]
               ]
             }
           },
           "g-1": {
             "frame": "#efeadb",
-            "floors": [
-              [
-                1.4,
-                1.1,
-                1.8,
-                [
-                  4,
-                  8
-                ]
-              ]
-            ]
+            "floors": [[1.4, 1.1, 1.8, [4, 8]]]
           },
           "g1": {},
           "l1": {}
         }
       }
     }
-  ]
+  ],
+  "garden": {
+    "cars": [
+      [1802.4, 3314.2, "car", "#e8e4d8", -20],
+      [1835.4, 3309, "car", "#262b30", 50],
+      [1807.2, 3342, "car", "#e2ddcf", -22],
+      [1801.2, 3327, "car", "#23292e", -25]
+    ]
+  }
 }
