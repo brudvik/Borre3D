@@ -1,0 +1,87 @@
+{
+  "id": "GRANLY-020",
+  "title": "Strømsveien 22, nytt hus med fløy mot øst",
+  "facts": [
+    "Tomta var tom eller bare en grunnmur i juli 1960, og huset er med på flyfotoet fra mai 1964. Det er altså bygd i mellomtiden",
+    "En hvit mur skiller hagen fra Strømsveien"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002588 og 002603",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Akkurat når huset ble bygd",
+    "Vegger, vinduer og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Strømsveien 22",
+  "property": "20/346",
+  "buildings": [
+    {
+      "box": [462.4, 1644.7, 1.397, 8.5, 8.3, 3.6, 6.6],
+      "shape": "gable",
+      "wall": "#d8d2be",
+      "roof": "#9a968d",
+      "parts": {
+        "chimneys": [[0.4, -0.4, "brick"]],
+        "wings": [
+          {
+            "from": 0.2,
+            "to": 4.25,
+            "out": 1.8,
+            "eave": 3.6,
+            "ridge": 5.9,
+            "features": [["G", 0.5, 1.2, 1.8, 1.35]]
+          }
+        ],
+        "boarded": true,
+        "plinth": 0.6,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.28, 1.2, 1.8, 1.35],
+          ["F", 0.75, 1.3, 1.2, 1.25],
+          ["K", 0.3, -0.1, 0.7, 0.35],
+          ["K", 0.72, -0.1, 0.7, 0.35]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.75, 1.35, 1.15, 1.25],
+          ["D", 0.48, 0.6, 0.95, 2.05, "#7a5632"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.35, 3.9, 1.15, 1.25],
+          ["F", 0.65, 3.9, 1.15, 1.25]
+        ]
+      },
+      "from": "1964-05-18"
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [443.6, 1639.4],
+          [447, 1659]
+        ],
+        "masonry",
+        0.6
+      ]
+    ],
+    "gone": [
+      [484.5, 1639.5],
+      [486.5, 1645.5]
+    ]
+  }
+}
