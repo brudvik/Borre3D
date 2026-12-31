@@ -1,0 +1,77 @@
+{
+  "id": "LANGGRUNN-002",
+  "title": "Sjøguttskolen, lang bygning med flatt tak",
+  "facts": [
+    "Bygningen står ikke på bildene fra 1947, men på flyfotoet fra 18. mai 1964",
+    "Over hundre gutter kunne bo på skolen. De sov i lugarer med hvert sitt skap. En av bygningene het Internatet og hadde oppslagstavle i gangen",
+    "Dette kan være Internatet, men det vet vi ikke"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, takform, skygger og vei",
+    "Skråfoto i farger fra Widerøe, juli 1966, nr. 166215 og 166216 (Nasjonalbiblioteket, falt i det fri): det flate, lyse taket og pipa av tegl",
+    "Skråfoto fra Widerøe, 1947 (Nasjonalbiblioteket, falt i det fri): plassen før huset kom",
+    "Gjengangeren 17. april 1963 og Sandefjords Blad 20. april 1963: Internatet, lugarene og antall senger"
+  ],
+  "missing": ["Når bygningen kom, og hva den ble brukt til", "Vegger, vinduer og dører er antatt"],
+  "basis": "photo",
+  "colours": "Lys vegg er antatt. Taket er grått som på bildene fra 1966",
+  "buildings": [
+    {
+      "box": [968.9, 1038.2, 1.5708, 28.8, 11.4, 3.0, 3.0],
+      "shape": "flat",
+      "wall": "#dcd6c6",
+      "roof": "#a5a39b",
+      "isBare": false,
+      "parts": {
+        "plinth": 0.35,
+        "plinthColour": "#c9c5ba",
+        "chimneys": [[-7.6, -0.9, "brick"]],
+        "flat": {
+          "edge": "#ecebe4",
+          "high": 0.3,
+          "over": 0.35,
+          "hats": [
+            [10.8, 1.2, 0.4, 0.4, 0.35, "#7d7f7f"],
+            [10.8, 3.2, 0.4, 0.4, 0.35, "#7d7f7f"],
+            [1.6, 1.2, 0.4, 0.4, 0.35, "#7d7f7f"],
+            [1.6, 3.2, 0.4, 0.4, 0.35, "#7d7f7f"]
+          ]
+        }
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.06, 1.0, 1.3, 1.25],
+          ["F", 0.17, 1.0, 1.3, 1.25],
+          ["F", 0.28, 1.0, 1.3, 1.25],
+          ["F", 0.39, 1.0, 1.3, 1.25],
+          ["D", 0.5, 0.3, 1.1, 2.1, "#6b5a45"],
+          ["F", 0.61, 1.0, 1.3, 1.25],
+          ["F", 0.72, 1.0, 1.3, 1.25],
+          ["F", 0.83, 1.0, 1.3, 1.25],
+          ["F", 0.94, 1.0, 1.3, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.06, 1.0, 1.3, 1.25],
+          ["F", 0.17, 1.0, 1.3, 1.25],
+          ["F", 0.28, 1.0, 1.3, 1.25],
+          ["F", 0.39, 1.0, 1.3, 1.25],
+          ["F", 0.5, 1.0, 1.3, 1.25],
+          ["F", 0.61, 1.0, 1.3, 1.25],
+          ["F", 0.72, 1.0, 1.3, 1.25],
+          ["F", 0.83, 1.0, 1.3, 1.25],
+          ["F", 0.94, 1.0, 1.3, 1.25]
+        ],
+        "g-1": [
+          ["D", 0.5, 0.3, 1.1, 2.1, "#6b5a45"],
+          ["F", 0.2, 1.0, 1.1, 1.25],
+          ["F", 0.8, 1.0, 1.1, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.0, 1.1, 1.25],
+          ["F", 0.7, 1.0, 1.1, 1.25]
+        ]
+      }
+    }
+  ],
+  "replaces": [[969.9, 1037.8]]
+}
