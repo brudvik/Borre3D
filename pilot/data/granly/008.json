@@ -1,0 +1,68 @@
+{
+  "id": "GRANLY-008",
+  "title": "Tveitenveien 17, blått hus med rødt tak",
+  "facts": [
+    "Gråblått hus med stort rødt tegltak. Inngangen ligger i en åpning i hjørnet mot sørøst, med teglvegg innenfor",
+    "Hagen var ennå bar jord i juli 1960, så huset var trolig nytt"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002588 og 002603",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Tveitenveien 17",
+  "property": "21/144",
+  "buildings": [
+    {
+      "box": [531.9, 1695.6, 1.301, 9.1, 11.1, 3.0, 6.8],
+      "shape": "gable",
+      "wall": "#6e8494",
+      "roof": "#b06a57",
+      "parts": {
+        "plinth": 0.45,
+        "chimneys": [[-0.6, -1, "white"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["O", 0.13, 0.45, 2.3, 2.15],
+          ["D", 0.2, 0.5, 0.95, 2.0, "#8d4a20"],
+          ["F", 0.36, 0.9, 0.7, 1.6],
+          ["k", 0.66, 1.7, 0.55, 0.7],
+          ["k", 0.84, 1.7, 0.55, 0.7]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.25, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.8, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.15, 0.75, 1.25, 2.0],
+          ["F", 0.38, 1.35, 1.1, 1.25],
+          ["F", 0.78, 1.35, 1.1, 1.25],
+          ["F", 0.36, 3.8, 1.1, 1.25],
+          ["F", 0.64, 3.8, 1.1, 1.25]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "gone": [
+      [519.5, 1704.5],
+      [545.5, 1701.5]
+    ]
+  }
+}
