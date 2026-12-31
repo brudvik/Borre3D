@@ -1,0 +1,36 @@
+{
+  "id": "HORTEN-389",
+  "title": "«Knelende hjort» i Lystlunden",
+  "facts": [
+    "En hind som er i ferd med å reise seg: Bakbena står alt, mens den ennå kneler på forbena. Den ser seg bakover, med ørene oppe",
+    "På platen: «GAVE FRA HORTENS SPAREBANK / MODELERT AV ØRNULF BAST / 1958»",
+    "Billedhugger: Ørnulf Bast (1907–1974). Hinden er av bronse og kneler på en lav stein, også den av bronse, på en flat helle",
+    "Hortens Sparebank ga den til byens 100-årsjubileum. Den ble avduket lørdag 7. juni 1958, rett etter at Hortensfilmen var vist i kinoen",
+    "Marinekaptein Bjarne Bro overrakte den for banken, og ordfører Bentsen tok imot. Bro så et symbol i den: Marinens hovedstasjon skulle flytte til Bergen, men byen ville reise seg igjen",
+    "Noen uker før hadde banken gitt byen bautaen over eidsvollsmannen Ole Apeness",
+    "Gresset rundt var slitt bort av dem som ville se på den og klappe den",
+    "Formet i Blender etter et fotografi fra Mittet og bildet i avisen. Plassen er regnet ut fra trærne og porten bak på fotografiet, og passer med en liten, mørk flekk i flyfotoet fra 18. mai 1964"
+  ],
+  "sources": [
+    "Fotografi fra Mittet & Co. (Nasjonalbiblioteket, https://www.nb.no/items/709cdf9315ffaff32c00048c55e9fa9c)",
+    "Gjengangeren 9. juni 1958, s. 5 (nb.no)",
+    "Hortenleksikon: «Knelende hjort» (Jan Ingar Hansen, CC BY-SA 4.0, https://hortenleksikon.min-sky.org/artikkel/knelende-hjort)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Avisen skrev at den sto omtrent vis-à-vis badstua. Badstua i Lystlunden kan ha vært det gamle huset ved grusbanen, men det er ikke bekreftet",
+    "Plassen kan bomme med en meter, og retningen med noen grader",
+    "Fargene er antatt, siden bildene er i svart-hvitt"
+  ],
+  "basis": "drawn",
+  "from": "1958-06-07",
+  "buildings": [
+    {
+      "box": [1901.9, 3888.4, -0.543, 1.05, 1.25, 1.5, 1.6],
+      "shape": "flat",
+      "wall": "#c3beb3",
+      "roof": "#4b4a3a",
+      "drawn": "near"
+    }
+  ]
+}

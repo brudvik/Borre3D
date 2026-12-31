@@ -11,6 +11,7 @@ Hansen. The figures are shaped in Blender after the photographs, as told in [DAT
 | HORTEN-063 | The fountain on Torget, C. E. Paulsen     | No words known          | Three postcards and the aerial photo | The face of the bear, the fourth child |
 | HORTEN-387 | Leif Welding Olsen, C. E. Paulsen         | Postcards by Mittet     | Aerial photo of 18 May 1964          | The back, the bed, the wreath          |
 | HORTEN-388 | Oscar Wisting with his dog, Paulsen       | Two postcards           | His shadow in the same photo         | The back, the size, the wreath         |
+| HORTEN-389 | «Knelende hjort», Ørnulf Bast             | A negative by Mittet    | The trees, a gate and the aerial     | The colours                            |
 
 ## The wreaths
 
@@ -69,3 +70,15 @@ fallen of the town at 10.15. The programme of 1964 has not been found, so the wr
   [Lokalhistoriewiki](<https://lokalhistoriewiki.no/wiki/Oscar_Wisting_(1871–1936)>).
 - **The ground** is from the two postcards: a round place with gravel, and a low rail with flowers behind it. That the rail
   was of wood is assumed.
+
+## HORTEN-389, «Knelende hjort»
+
+- **The words** are read from the negative of a [photograph by Mittet](https://www.nb.no/items/709cdf9315ffaff32c00048c55e9fa9c),
+  in the public domain. The plate has «MODELERT» with one L.
+- **The unveiling** on 7 June 1958, and the other side of the figure: GJ 9 June 1958, p. 5. HL has a short article,
+  «[Knelende hjort](https://hortenleksikon.min-sky.org/artikkel/knelende-hjort)».
+- **The place** is worked out: the trunks of the old oaks, the gate and the steps on the bank of the stadium in the
+  photograph give where the camera stood. There, in the aerial photo of 18 May 1964, is a small dark spot with a light
+  edge, alone on the lawn. The newspaper says that it stood «omtrent vis a vis badstuen». The Sanitetsforening had a sauna
+  in Lystlunden (Borreminne 1998/1999, p. 121), but which house it was is not confirmed.
+- **The ground:** the bare earth around it and the mown lawn are from the photograph.
