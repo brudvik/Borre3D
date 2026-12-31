@@ -1,0 +1,66 @@
+{
+  "id": "BORRE-149",
+  "title": "Bolighus",
+  "facts": [
+    "Hvitt hus med tegltak og en lavere utbygning mot sør. Plass, størrelse og takform er målt i flyfotoet fra mai 1964 og rettet etter dagens kart",
+    "Fasadene er ikke synlige på noe bilde vi har, så vinduene og fargene er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Dagens bygningsomriss (OpenStreetMap)"
+  ],
+  "missing": [
+    "Hvem som bodde her rundt 1960",
+    "Når huset ble bygd",
+    "Bilder fra bakken",
+    "Vinduer, dører og farger"
+  ],
+  "basis": "photo",
+  "address": "Sandeveien 22C",
+  "property": "13/33",
+  "buildings": [
+    {
+      "box": [-443.9, 2.9, 0.17, 9.4, 8.8, 4.2, 7.6],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "greyBrown",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0.4, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -3.1,
+            "to": 0.6,
+            "out": 1.5,
+            "high": 3.2,
+            "low": 2.5,
+            "features": [["G", 0.5, 1.1, 2.2, 1.2]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.2, 1.05, 1, 1.35],
+          ["T", 0.8, 1.05, 1, 1.35],
+          ["D", 0.5, 0.3]
+        ],
+        "l-1": [
+          ["T", 0.2, 1.05, 1, 1.35],
+          ["T", 0.5, 1.05, 1, 1.35],
+          ["T", 0.8, 1.05, 1, 1.35]
+        ],
+        "g1": [
+          ["T", 0.27, 1.05, 1, 1.35],
+          ["T", 0.73, 1.05, 1, 1.35],
+          ["T", 0.5, 4.1, 1, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.27, 1.05, 1, 1.35],
+          ["T", 0.73, 1.05, 1, 1.35],
+          ["T", 0.5, 4.1, 1, 1.35]
+        ]
+      }
+    }
+  ]
+}
