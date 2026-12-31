@@ -1,0 +1,52 @@
+{
+  "id": "BORRE-033",
+  "title": "Huset ved Vadlatun",
+  "facts": [
+    "Hvitt hus med rødbrunt tak og vinduer på loftet, tegnet etter fargebildet fra juli 1960. Plassen er fra kartet fra 1964.",
+    "Vinduene mot nord og vest er antatt"
+  ],
+  "sources": [
+    "Widerøe 2608 (1960)",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Hvem som bodde her rundt 1960",
+    "Når huset ble bygd",
+    "Bilder fra bakken",
+    "Sidene mot nord og vest"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [181.5, 122.0, 0.209, 8.5, 7.5, 3.2, 7.0],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "redBrown",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[-0.3, 0, "brick"]],
+        "plinth": 0.6
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.25, 1.4],
+          ["T", 0.72, 1.4]
+        ],
+        "g1": [
+          ["T", 0.36, 4.1, 0.8, 1.1],
+          ["T", 0.64, 4.1, 0.8, 1.1],
+          ["T", 0.3, 1.4],
+          ["T", 0.7, 1.4]
+        ],
+        "l-1": [
+          ["T", 0.25, 1.4, 1, 1.35],
+          ["T", 0.75, 1.4, 1, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.3, 1.4, 1, 1.35],
+          ["T", 0.7, 1.4, 1, 1.35]
+        ]
+      }
+    }
+  ]
+}
