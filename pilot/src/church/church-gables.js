@@ -1,7 +1,7 @@
 /**
  * @file The gables of the church: timber framing, dark boards along the roofs, and the boarded gable of the porch.
  *
- * The west gable is measured in photos by Wilse, the east gables in Widerøe 128832 from 1959.
+ * The west gable is measured in photos by Wilse, and the east gables in Widerøe 115415, in colour, from 1963.
  */
 import { paint } from '../core/materials.js';
 import { flatWall } from './rooms/church-shapes.js';
@@ -25,27 +25,28 @@ const FRAMED_GABLES = [
   {
     at: 10.26,
     shape: [0, 7, 7.2, 13.8],
-    rails: [7.2, 8.35, 8.85, 10.1, 11.3],
-    posts: [1, 3, 5],
+    rails: [7.2, 8.45, 9.6, 10.64, 11.66],
+    posts: [0.63, 1.95, 3.2, 4.45],
     braces: [
-      [3, 8.8, 4.4, 7.3],
-      [5, 8.6, 6, 7.4],
+      [3.2, 9.5, 4.45, 8.55],
+      [4.45, 8.4, 5.7, 7.3],
+      [-0.25, 12.85, 0.8, 11.7],
     ],
   },
   {
     at: 20.46,
-    shape: [-0.4, 4.6, 5.2, 10.4],
-    rails: [5.2, 6.5, 7.7, 8.95],
-    posts: [0, 1.35, 2.7],
-    braces: [],
+    shape: [-0.4, 4.6, 5.85, 10.4],
+    rails: [5.7, 6.8, 7.87, 9.03],
+    posts: [0, 1.22, 2.45],
+    braces: [[0.06, 9.05, 0.4, 9.75]],
   },
   {
     at: 27.06,
-    shape: [-0.7, 3.3, 2.8, 6.3],
-    rails: [2.8, 4.7],
-    posts: [0.75, 1.55, 2.3],
-    braces: [[0.08, 4.7, 0.4, 5.75]],
-    sideRail: 3.75,
+    shape: [-0.7, 3.3, 3.1, 6.4],
+    rails: [3.15, 4.78],
+    posts: [0.5, 1.35, 2.2],
+    braces: [[0.08, 4.8, 0.4, 5.6]],
+    sideRail: 4,
   },
 ];
 
@@ -58,8 +59,9 @@ export function addTimberFraming(addPart) {
   const beamMat = paint('#332822');
   for (const { at, shape, rails, posts, braces, sideRail } of FRAMED_GABLES) {
     const [middle, half, eaves, ridge] = shape;
-    const reach = (h) => ((ridge - h) / (ridge - eaves)) * half - 0.05;
-    const roof = (a) => ridge - (Math.abs(a) / half) * (ridge - eaves);
+    const reach = (h) => Math.min(1, (ridge - h) / (ridge - eaves)) * half - 0.05;
+    // the posts end under the upper rail, and short braces stand above it
+    const roof = (a) => Math.min(ridge - (Math.abs(a) / half) * (ridge - eaves), rails[rails.length - 1]);
     const beam = (a0, h0, a1, h1, thick) => {
       const o = addPart(new THREE.BoxGeometry(0.1, thick, Math.hypot(a1 - a0, h1 - h0)), beamMat);
       o.position.set(at, (h0 + h1) / 2, -(middle + (a0 + a1) / 2));
@@ -67,7 +69,7 @@ export function addTimberFraming(addPart) {
     };
     rails.forEach((h, i) => beam(-reach(h), h, reach(h), h, i ? 0.14 : 0.2));
     for (const e of [-1, 1]) {
-      for (const a of posts) if (a || e > 0) beam(e * a, eaves, e * a + 0.001, roof(a) - 0.05, 0.15);
+      for (const a of posts) if (a || e > 0) beam(e * a, rails[0], e * a + 0.001, roof(a) - 0.05, 0.15);
       for (const [a0, h0, a1, h1] of braces) beam(e * a0, h0, e * a1, h1, 0.13);
       if (sideRail) beam(e * posts[0], sideRail, e * reach(sideRail), sideRail, 0.13);
     }
@@ -98,23 +100,18 @@ export function addRoofBoards(addPart, ends, [middle, half, eaves, ridge, over])
 }
 
 /**
- * The west front of the porch: tarred boards above the eaves, a beam over the door, and a lantern above it.
+ * The west gable of the porch: tarred boards that lie, from the eaves to the ridge.
  *
  * @param {Function} addPart - adds a part to the church
  * @param {Function} block - adds a box to the church
- * @param {Object} door - OUTER_DOOR
  */
-export function addPorchFront(addPart, block, door) {
-  const tarred = paint('#2d2420', { kind: 1, side: 2 }),
-    iron = paint('#1f2022');
+export function addPorchGable(addPart, block) {
+  const tarred = paint('#2d2420', { kind: 2, side: 2 });
   const gable = [
-    [-4.1, 4.15],
-    [3.7, 4.15],
+    [-4.1, 5.12],
+    [3.7, 5.12],
     [-0.2, 8.2],
   ];
   addPart(flatWall('g', -15.97, gable), tarred);
-  block(-15.95, 4.17, 0.2, 0.12, 0.16, 7.85, tarred);
-  block(-15.95, door.spring + 0.05, -door.Z, 0.22, 0.12, 2 * door.half + 0.7, tarred);
-  block(-15.98, door.spring + 0.48, -door.Z, 0.2, 0.36, 0.22, iron);
-  block(-15.85, door.spring + 0.68, -door.Z, 0.35, 0.04, 0.04, iron);
+  block(-15.95, 5.12, 0.2, 0.12, 0.16, 7.85, tarred);
 }

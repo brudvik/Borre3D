@@ -12,7 +12,7 @@ import { flatWall, levelFloor, rectangle, reveal } from './church-shapes.js';
 import { furnishSacristy } from './church-sacristy-furniture.js';
 
 /** The door to the churchyard, which stays shut: its middle, half its width, its top, and where the leaf hangs. */
-const SOUTH_DOOR = { X: SACRISTY_PANE.X, half: 0.56, top: 2, at: 3.74 };
+const SOUTH_DOOR = { X: SACRISTY_PANE.X, half: 0.56, top: 2.25, at: 3.74 };
 
 /**
  * A plain dark door with two panels.

@@ -1,18 +1,20 @@
 /**
  * @file Borre church: walls, roofs and doors.
  */
-import { addChurchChimneys, addPorchDetails, addRoughPlaster, addStainedGlass } from './church-details.js';
-import { addPorchFront, addRoofBoards, addTimberFraming } from './church-gables.js';
+import { addBrickedDoor, addChurchChimneys, addRoughPlaster, addStainedGlass } from './church-details.js';
+import { addPorchGable, addRoofBoards, addTimberFraming } from './church-gables.js';
+import { buildChurchOpenings } from './church-openings.js';
 import {
   CHANCEL,
   CHURCH_WINDOWS,
   PORCH_ROOM,
+  PORTAL_NICHE,
+  ROUND_WINDOW,
   SACRISTY,
   churchPlace,
   paneOutline,
 } from './rooms/church-plan.js';
-import { OUTER_DOOR } from './rooms/church-porch.js';
-import { archOutline, flatWall, rectangle } from './rooms/church-shapes.js';
+import { circleOutline, flatWall, nicheOutline, rectangle } from './rooms/church-shapes.js';
 import { addRidgeTurret, addSpire } from './ridge-turret.js';
 import { canvasTexture, paint, standardMaterial } from '../core/materials.js';
 import { buildGeometry } from '../core/meshes.js';
@@ -119,23 +121,23 @@ export function buildChurch(churchGlassMap) {
     }
     addRoofBoards(addPart, [x0, x1], [by, w, eaves, ridge, o]);
   };
-  // roofs measured in the national surface model; windows, doors and turret from the photo taken from the south in 1950
+  // the ridges are measured in the national surface model, and the eaves in Widerøe 141623 and 115415 from 1963
   const panes = CHURCH_WINDOWS.map((window) => paneOutline(window)),
-    { north, south, floor, ceiling } = CHANCEL,
-    { half, spring, top, Z } = OUTER_DOOR;
+    { north, south, floor, ceiling } = CHANCEL;
   addSection(-9.5, 10.2, -7, 7, 7.2, 13.8, 0.8, {
     south: panes.slice(0, 2),
     west: [rectangle(PORCH_ROOM.north - 0.05, PORCH_ROOM.south + 0.05, -0.2, PORCH_ROOM.ceiling + 0.05)],
     east: [rectangle(north - 0.05, south + 0.05, floor - 0.2, ceiling + 0.35)],
   });
-  addSection(10.2, 20.4, -5, 4.2, 5.2, 10.4, 0.55, {
+  addSection(10.2, 20.4, -5, 4.2, 5.85, 10.4, 0.55, {
     south: panes.slice(2),
     west: 'none',
     east: [rectangle(SACRISTY.north - 0.05, SACRISTY.south + 0.05, floor - 0.2, SACRISTY.ceiling + 0.05)],
   });
-  addSection(20.4, 27, -4, 2.6, 2.8, 6.3, 0.5, { west: 'none' });
-  addSection(-15.9, -9.5, -3.7, 4.1, 4.2, 8.2, 0.5, {
-    west: [archOutline(Z, half, PORCH_ROOM.floor, spring, top)],
+  addSection(20.4, 27, -4, 2.6, 3.1, 6.4, 0.25, { west: 'none' });
+  addSection(-15.9, -9.5, -3.7, 4.1, 5.2, 8.2, 0.4, {
+    south: [circleOutline(ROUND_WINDOW.X, ROUND_WINDOW.y, ROUND_WINDOW.radius)],
+    west: [nicheOutline(PORTAL_NICHE)],
     east: 'none',
   });
   addTimberFraming(addPart);
@@ -145,21 +147,12 @@ export function buildChurch(churchGlassMap) {
       o.position.set(x, y, -b);
       return o;
     },
-    wood = paint('#3b2b24'),
-    mk = paint('#1b1d20');
+    wood = paint('#3b2b24');
   addChurchChimneys(block);
-  // the hatch in the west gable, between the two middle posts
-  block(-9.6, 8.95, 0, 0.1, 1.25, 1.24, wood);
-  block(-9.64, 8.95, 0, 0.06, 1.05, 1.04, mk);
-  addPorchFront(addPart, block, OUTER_DOOR);
+  addPorchGable(addPart, block);
   addStainedGlass(churchGlassMap, addPart, wood, block);
-  addPorchDetails(addPart, wallMat, mk, block);
-  // doors: chancel and sacristy. The door of the porch belongs to the rooms inside
-  block(11.9, 0.65, -5.03, 0.95, 1.7, 0.1, paint('#a9a59a'));
-  block(11.9, 0.6, -5.07, 0.75, 1.55, 0.08, wood);
-  block(23, 0.95, -4.04, 1.2, 2.1, 0.1, wood);
-  block(23, 2.05, -4.12, 1.45, 0.14, 0.3, wood);
-  block(23, 1.25, -4.11, 0.62, 0.8, 0.04, mk);
+  addBrickedDoor(addPart);
+  buildChurchOpenings(wallMat);
   // the ridge turret sits in the middle of the nave; the spire goes from square to octagon
   const tx = 0.5;
   addRidgeTurret(tx, addPart, block);

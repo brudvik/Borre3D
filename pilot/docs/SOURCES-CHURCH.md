@@ -1,0 +1,54 @@
+# Sources for Borre church and the churchyard
+
+What the model shows of the church, outside and inside, where it is from, and what is assumed.
+
+## The church outside
+
+- The ridges are from the surface model of Kartverket. The eaves of the porch, the chancel and the sacristy are found by
+  measuring the same points in Widerøe 141623 (27 August 1963, from the south) and 115415 (20 July 1963, in colour, from
+  the south-east); the two agree within 30 cm, and the slopes agree with the surface model. The eaves stood 0.3 to 1 m too
+  low in the model before.
+- The windows, the doors on the south side and the bricked-up door are measured in Riksantikvaren A078-0005 (1950, from the
+  south) and in 141623. The camera was found in both, and they agree within 10 cm. The nave windows were 0.6 m too far
+  east before, and the window of the chancel 0.6 m too low. The Borre cross follows the windows.
+- The west door is drawn after Riksantikvaren A078-0004 (1950): the niche, the cornice, the carved head and the lantern on
+  its bracket. The head is still there today, but no source tells whom it shows. The depth of the niche is estimated.
+- The round window, the small square hole, the window with small panes in the west gable, the pale hatch in the gable of
+  the sacristy, the rafter ends and the lightning conductor are in Mittet's postcards 112 and 113 (1952).
+- The timber framing in the west gable is measured in photos by Wilse from after 1927, the east gables in 115415, and both
+  chimneys in Widerøe 128832 (1959). Colours are checked against 115415 and a slide from the late 1960s, which has faded
+  towards pink.
+- The porch of stone was a gift from Sam Eyde in 1928; before it there was a shed of wood
+  ([Borreminne 1998/1999](https://www.borreminne.com/article/176-100-ar-siden-skipsrederen-kjopte-tilbake-borre-kirke),
+  pp. 74-75).
+- The stained glass from west to east: the history of Israel, the life of Jesus, and Joseph, Samuel, Moses and Isaiah.
+- The bell in the turret is by Olsen Nauen (1846, 100 kg). Its size and suspension are estimated. The shutters
+  are folded in, since no photo shows them outside the wall. The bell from 1807 (Borger Riise) is not drawn, because nobody knows where it hung.
+
+## Inside the church
+
+- The rooms show the church as it has been since the restoration of 1927-28 (architect Lorents Ree, colours by Domenico
+  Erdmann). Measures: Thrap-Meyer's plan and section from about 1870, and the architects' two sections, printed in
+  [Borreminne 2009](https://www.borreminne.com/article/354-sogneprest-med-vyer-sto-bak-restaureringen-av-borre-kirke),
+  pp. 44-53.
+- Pictures used as surfaces: slides by Anna-Margrete Olden from 1964 and 1974 (Riksantikvaren / Nasjonalbiblioteket,
+  CC BY; `PA_AMO_1_117`, `1_120`, `5_249_A`, `5_249_B` and others), and negatives from the 1920s in Riksantikvaren's
+  archive (`RA_M1_A078`, public domain). They are cut out, straightened and given stronger colours, since the slides
+  have turned purple.
+- Looked at, but not shown: photos by Wolfmann from 2021 (Wikimedia Commons, CC BY-SA 4.0). What is newer than 1964 in
+  them is left out: the organ from 1986, the loose candlesticks and the red carpet.
+- The sacristy is 5.6 x 4.0 m, with a door to the churchyard on the south side
+  ([Borreminne 1998/1999](https://www.borreminne.com/article/176-100-ar-siden-skipsrederen-kjopte-tilbake-borre-kirke),
+  pp. 74-81). The door behind the altar, 1.2 m wide, and the free space of almost a metre there are in Thrap-Meyer's plan. His
+  plan shows a window where photos from the 1950s show the south door. The same text mentions the old chest with iron bands
+  for the silver, and biblical silhouettes, a gift from P. O. Moldenhauer.
+- Local knowledge: the large dark table in the sacristy with six chairs, where the priest gathers those who come to a
+  baptism. The chairs are drawn like those in the chancel in `PA_AMO_5_211` (1974). Assumed: the floor, the lamp, the
+  door leaf, where things stand, how the chest looks, and what the silhouettes show.
+- The altar ring is measured in a photo by Wolfmann (2021): 1.5 m from the middle to the rail, ending at the sides of the altar.
+- The church is locked in real life when nobody is there. That it is always open, and that the lamps are lit in the
+  evening, is a choice.
+- Not documented, and assumed: how the steps lie in the porch and what the porch looks like inside (only that there was
+  one stair of stone on each side), the exact places of the chandeliers, the distance between the columns, the pews on
+  the gallery, the hymn numbers, and the tops of two paintings in the ceiling that a beam hides in the photo.
+- The windows stand where they are in the photos from outside. How the wall splays around the chancel window is assumed.

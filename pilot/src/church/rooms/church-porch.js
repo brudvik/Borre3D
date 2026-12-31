@@ -12,12 +12,12 @@ import {
   paintedMarble,
   roughPlaster,
 } from './church-paint.js';
-import { GALLERY, NAVE, PORCH_ROOM, PORTAL, STAIR_DOORS } from './church-plan.js';
-import { archOutline, flatWall, rectangle, reveal, turned } from './church-shapes.js';
+import { GALLERY, NAVE, PORCH_ROOM, PORTAL, PORTAL_NICHE, ROUND_WINDOW, STAIR_DOORS } from './church-plan.js';
+import { archOutline, circleOutline, flatWall, rectangle, reveal, turned } from './church-shapes.js';
 import { graniteArch, portalOutline, stairDoorOutline } from './church-shell.js';
 
-/** The door of the porch: its middle across the church, half its width, and where its arch starts and ends. */
-export const OUTER_DOOR = { Z: -0.2, half: 0.75, spring: 2.5, top: 3.25 };
+/** The door of the porch: its middle across the church, half its width, and its top. */
+export const OUTER_DOOR = { Z: -0.2, half: 0.78, top: 2.42 };
 
 /** The stairs: where they start and end along the church, half their width, and the number of steps. */
 const CHURCH_STAIRS = { from: -14.2, to: -9.9, half: 0.48, steps: 14 };
@@ -110,12 +110,14 @@ export function buildChurchPorch(house) {
   const plaster = roughPlaster();
   const { west, east, north, south, floor, ceiling } = PORCH_ROOM;
   const wall = (...rest) => build.add(flatWall(...rest), plaster, 0, 0, 0);
-  const { Z, half, spring, top } = OUTER_DOOR;
-  const door = archOutline(Z, half, floor, spring, top);
+  const { Z, half, top } = OUTER_DOOR;
+  const door = rectangle(Z - half, Z + half, floor, top);
   wall('g', west, rectangle(north, south, floor, ceiling), [door]);
-  build.add(reveal('g', -15.9, door, west, door), plaster, 0, 0, 0);
+  build.add(reveal('g', PORTAL_NICHE.back, door, west, door), plaster, 0, 0, 0);
   wall('l', north, rectangle(west, east, floor, ceiling));
-  wall('l', south, rectangle(west, east, floor, ceiling));
+  wall('l', south, rectangle(west, east, floor, ceiling), [
+    circleOutline(ROUND_WINDOW.X, ROUND_WINDOW.y, ROUND_WINDOW.radius),
+  ]);
   wall('g', east, rectangle(north, south, floor, ceiling), [
     portalOutline(floor),
     stairDoorOutline(STAIR_DOORS.north),
@@ -173,25 +175,16 @@ export function buildChurchPorch(house) {
 
   hangDoor(
     house,
-    { side: 'g', at: -15.7, out: -1, bottom: floor },
+    { side: 'g', at: PORTAL_NICHE.back + 0.08, out: -1, bottom: floor },
     {
       at: Z,
       width: 2 * half - 0.02,
       y0: floor,
-      y1: spring,
+      y1: top,
       kind: 'door',
       colour: '#3b2b24',
     },
   );
-  // the round part above the outer door is plastered
-  build.add(
-    flatWall('g', -15.7, archOutline(Z, half, spring, spring, top)),
-    churchPaint('#dcd9ce', { side: 2 }),
-    0,
-    0,
-    0,
-  );
-
   const at = NAVE.west - 0.35;
   hangDoor(
     house,
