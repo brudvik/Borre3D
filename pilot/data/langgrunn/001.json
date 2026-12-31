@@ -30,12 +30,7 @@
       "wall": "#e8e4d8",
       "roof": "#5f3b38",
       "base": 8.0,
-      "parts": {
-        "chimneys": [[9.6, -1, "brick"]],
-        "plinth": 0.3,
-        "plinthColour": "#dedad0",
-        "wallKind": 5
-      },
+      "parts": { "chimneys": [[9.6, -1, "brick"]], "plinth": 0.3, "plinthColour": "#dedad0", "wallKind": 5 },
       "walls": {
         "l1": [
           ["t", 0.05, 2.1, 0.9, 1.9],
@@ -76,12 +71,7 @@
       "wall": "#e8e4d8",
       "roof": "#5f3b38",
       "base": 8.0,
-      "parts": {
-        "chimneys": [],
-        "plinth": 0.3,
-        "plinthColour": "#dedad0",
-        "wallKind": 5
-      },
+      "parts": { "chimneys": [], "plinth": 0.3, "plinthColour": "#dedad0", "wallKind": 5 },
       "walls": {
         "g-1": [
           ["T", 0.29, 2.1, 0.95, 1.95],
@@ -174,13 +164,7 @@
       "roof": "#8e8e89",
       "base": 8.0,
       "isBare": true,
-      "parts": {
-        "chimneys": [],
-        "plinth": 0.2,
-        "plinthColour": "#e4e1d6",
-        "wallKind": 5,
-        "roofKind": 1
-      },
+      "parts": { "chimneys": [], "plinth": 0.2, "plinthColour": "#e4e1d6", "wallKind": 5, "roofKind": 1 },
       "walls": {
         "l1": [
           ["L", 0.13, -0.9, 2.2, 2.6, "#e9e7de"],
@@ -199,5 +183,6 @@
     [1007.1, 1021.8],
     [1021.2, 1015.9],
     [987.1, 1014.2]
-  ]
+  ],
+  "garden": { "goals": [[910.6, 1076.8, 0]] }
 }
