@@ -1,0 +1,111 @@
+{
+  "id": "GRANLY-016",
+  "title": "Huset i krysset mellom Granlyveien og Tveitenveien, sør",
+  "facts": [
+    "Lysegult hus med rødt tak: en høy del med tre vinduer på rad i gavlen, og en lav fløy mot øst med pipe og uteplass foran",
+    "Garasjen har samme farger og ligger mellom huset og veien"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002588 og 002603",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [572.4, 1690.9, 1.369, 7.8, 7.1, 5.2, 7.6],
+      "shape": "gable",
+      "wall": "#ddcda4",
+      "roof": "#a87062",
+      "parts": {
+        "plinth": 0.35,
+        "annexes": [
+          {
+            "face": "g",
+            "back": true,
+            "from": -3.4,
+            "to": 0.7,
+            "out": 1,
+            "high": 3.1,
+            "low": 2.4,
+            "roof": "lean",
+            "features": [["G", 0.5, 1.0, 2.6, 1.2]]
+          }
+        ],
+        "wings": [
+          {
+            "from": -0.5,
+            "to": 3.9,
+            "out": 5.0,
+            "eave": 2.5,
+            "ridge": 4.1,
+            "features": [["F", 0.5, 1, 1.3, 1.2]]
+          }
+        ],
+        "boarded": true,
+        "chimneys": [],
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["S", 0.15, 0.9, 1.4, 1.7],
+          ["F", 0.4, 3.9, 1.1, 1.2],
+          ["F", 0.75, 3.9, 1.1, 1.2]
+        ],
+        "l-1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.3, 3.9, 1.15, 1.25],
+          ["F", 0.7, 3.9, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.3, 3.9, 1.15, 1.25],
+          ["F", 0.7, 3.9, 1.15, 1.25]
+        ],
+        "g-1": [["G", 0.36, 4.0, 2.4, 1.25]]
+      }
+    },
+    {
+      "box": [565.3, 1686.7, 1.277, 7.2, 3.4, 2.4, 3.6],
+      "shape": "gable",
+      "wall": "#dccda3",
+      "roof": "#b0685c",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["F", 0.3, 1.1, 1, 0.9]],
+        "l-1": [],
+        "g1": [["L", 0.5, -0.05, 2.2, 2]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [553.4, 1677.5],
+          [560.6, 1700],
+          [565, 1702.8],
+          [599, 1698]
+        ],
+        "masonry",
+        0.7,
+        null,
+        "#d8c58f"
+      ]
+    ],
+    "benches": [[578.6, 1688.4, 0.2, 1.4]],
+    "gone": [[587.5, 1696.5]]
+  }
+}
