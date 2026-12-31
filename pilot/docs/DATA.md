@@ -60,6 +60,7 @@ opposite side).
 - `dormers`: small houses on the roof; `face` is `g` for the end of a hipped roof
 - `chimneys`: `[to the right, towards the viewer, kind]`, where the kind is `brick`, `white`, `dark` or `zinc`. Without
   a list the chimneys are assumed.
+- `finials`: the height of the spires on the gables of the house and its wings
 - `wallColour`, `gableColour`, `plinth` and `plinthColour` replace the ordinary colours and height
 
 A building with `isBare` has no curtains or flowers in its windows, and is used for factories and halls. A hall with

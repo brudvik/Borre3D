@@ -69,9 +69,11 @@ export function stringPowerLines() {
     };
   stringWires(s[0], s[1]);
   stringWires(s[1], s[2]);
-  stringWires(s[2], s[3]);
   stringWires(s[0], s[9]);
   const n = (i) => SCENE.poles[i];
+  stringWires(n(2), n(33));
+  stringWires(n(33), n(3));
+  stringWires(n(2), n(34));
   stringWires(n(21), n(22));
   stringWires(n(22), n(23));
   stringWires(n(17), n(18));

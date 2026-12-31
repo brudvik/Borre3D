@@ -6,9 +6,11 @@ import { addHalfHip, cutProfile, halfHipCut } from './half-hips.js';
 import { addFeature } from './wall-features.js';
 import { roofInset } from './wall-geometry.js';
 
-/** How far the roof of a wing reaches outside its walls, to the sides and in front, in metres. */
-const SIDE_OVERHANG = 0.35,
-  FRONT_OVERHANG = 0.42;
+/** How far the roof of a wing reaches outside its walls, to the sides, in metres. */
+const SIDE_OVERHANG = 0.35;
+
+/** How far the roof of a wing reaches in front of its wall, in metres. */
+export const FRONT_OVERHANG = 0.42;
 
 /**
  * The outline of the front of a wing, as distance from the middle and height, from the eaves to the ridge.
