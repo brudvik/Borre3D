@@ -33,6 +33,40 @@ export function createHedgeMaterial() {
   return hedgeMat;
 }
 
+/** The sharpest turn a hedge makes in a bend, in radians. A sharper one is a corner of the garden, and stays. */
+const BEND = 1.25;
+
+/** How far from a point the bend begins, in metres. */
+const BEND_REACH = 3.2;
+
+/**
+ * Makes soft bends where the line of a hedge was read off a photo as a few straight pieces.
+ *
+ * @param {number[][]} line - points in metres
+ * @returns {number[][]} the line with bends in place of the blunt corners
+ */
+function bendLine(line) {
+  const points = line.filter((p, i) => !i || Math.hypot(p[0] - line[i - 1][0], p[1] - line[i - 1][1]) > 0.05);
+  const bent = [points[0]];
+  for (let i = 1; i < points.length - 1; i++) {
+    const [from, at, to] = [points[i - 1], points[i], points[i + 1]];
+    const legs = [from, to].map((p) => [p[0] - at[0], p[1] - at[1], Math.hypot(p[0] - at[0], p[1] - at[1])]);
+    const [[ax, ay, a], [bx, by, b]] = legs;
+    const turn = Math.PI - Math.acos(Math.max(-1, Math.min(1, (ax * bx + ay * by) / (a * b))));
+    if (turn > BEND) {
+      bent.push(at);
+      continue;
+    }
+    const [near, far] = [Math.min(BEND_REACH, a / 2) / a, Math.min(BEND_REACH, b / 2) / b];
+    for (let k = 0; k <= 6; k++) {
+      const [u, v] = [(1 - k / 6) ** 2 * near, (k / 6) ** 2 * far];
+      bent.push([at[0] + ax * u + bx * v, at[1] + ay * u + by * v]);
+    }
+  }
+  bent.push(points[points.length - 1]);
+  return bent;
+}
+
 /**
  * Every hedge is one continuous, rounded body with an uneven top and sides, covered with small
  * tufts of leaves.
@@ -50,7 +84,8 @@ export function buildHedges(hedgeMat, hedges = SCENE.hedges) {
       Math.sin(x * 1.7 + y * 0.9 + k) * 0.5 +
       Math.sin(x * 0.63 - y * 1.1 + k * 2.1) * 0.6 +
       Math.sin(x * 3.9 + y * 3.1 + k * 0.7) * 0.28;
-  for (const [l, h, b, base] of hedges) {
+  for (const [line, h, b, base] of hedges) {
+    const l = bendLine(line);
     const floor = (x, y) => base ?? groundHeight(x, y);
     let p = [];
     walkAlong(
