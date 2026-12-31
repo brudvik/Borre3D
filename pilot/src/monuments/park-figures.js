@@ -3,7 +3,9 @@
  * the park.
  */
 import { paint } from '../core/materials.js';
+import { createRandom } from '../core/random.js';
 import { startHouse } from '../horten/drawn-house.js';
+import { STONE } from '../shading/masonry.js';
 import { raiseFigure } from './cast-figures.js';
 import { writeOnStone } from './stone-letters.js';
 
@@ -15,6 +17,12 @@ const NAME_PLATE = paint('#5a5340', { roughness: 0.5, metalness: 0.4 });
 
 /** Bronze of three years that children sit on: browner and more polished than the others. */
 const RIDDEN_BRONZE = paint('#78684a', { metalness: 0.3, roughness: 0.36 });
+
+/** The stone in the pond, wet and dark. */
+const POND_STONE = paint('#77746b', { kind: STONE.granite });
+
+/** Height of the water in the pond, in metres above the sea. */
+const POND_LEVEL = 3.12;
 
 /** «Knelende hjort» by Ørnulf Bast: the hind on a low slab, with the plate of the bank at its knees. */
 function raiseHind() {
@@ -62,10 +70,37 @@ function raiseFoal() {
   build.obstruct(0, 0, 0.3, 0.55);
 }
 
+/** The girl with the fish by Arne Durban, on a stone in the water at the end of the pond. No picture was found. */
+function raiseFishGirl() {
+  const { build, box } = startHouse('HORTEN-391');
+  const [x, y, angle, , , base] = box;
+  const random = createRandom(1958);
+  const top = POND_LEVEL + 0.34 - base;
+  const stone = new THREE.CylinderGeometry(0.3, 0.52, 1, 11, 3);
+  const spots = stone.attributes.position;
+  // the same bump for points in the same place, so that the stone has no cracks
+  const bumps = new Map();
+  for (let i = 0; i < spots.count; i++) {
+    const spot = [spots.getX(i), spots.getY(i), spots.getZ(i)];
+    const key = spot.map((v) => v.toFixed(3)).join();
+    if (!bumps.has(key)) bumps.set(key, 0.86 + random() * 0.28);
+    const bump = bumps.get(key);
+    spots.setXYZ(
+      i,
+      spot[0] * bump,
+      spot[1] - (spot[1] > 0.4 && Math.hypot(spot[0], spot[2]) > 0.2 ? random() * 0.02 : 0),
+      spot[2] * bump,
+    );
+  }
+  build.add(stone, POND_STONE, 0, top - 0.49, 0);
+  raiseFigure('fish-girl', [x, y, base + top], angle);
+}
+
 /**
  * Builds the figures in the park.
  */
 export function raiseParkFigures() {
   raiseHind();
   raiseFoal();
+  raiseFishGirl();
 }

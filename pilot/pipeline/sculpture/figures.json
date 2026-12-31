@@ -4,6 +4,7 @@
   "bear-cub": { "file": "fountain", "face": [0, 0.5, 0, 1.5] },
   "fountain-child": { "file": "fountain", "face": [0, 0.3, 0, 0.75] },
   "foal": { "file": "foal", "face": [-0.1, 1.2, 0.65, 0.8] },
+  "fish-girl": { "file": "fish_girl", "face": [0, 0.76, 0, 0.5] },
   "deer": { "file": "deer", "face": [0.12, 1.25, 0.5, 0.9] },
   "appell": { "file": "appell", "face": [0.05, 1.6, 0, 1.2] },
   "semb-lion": { "file": "lion", "face": [0, 0.78, 0, 1.9] }

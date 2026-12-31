@@ -13,6 +13,7 @@ Hansen. The figures are shaped in Blender after the photographs, as told in [DAT
 | HORTEN-388 | Oscar Wisting with his dog, Paulsen       | Two postcards           | His shadow in the same photo         | The back, the size, the wreath         |
 | HORTEN-389 | «Knelende hjort», Ørnulf Bast             | A negative by Mittet    | The trees, a gate and the aerial     | The colours                            |
 | HORTEN-390 | «Fole», Arne Durban                       | The model, GJ 1959      | The aerial, but not which spot on it | The plinth, the signs, the playthings  |
+| HORTEN-391 | «Piken med fisken», Arne Durban            | None                    | A pale spot in the aerial            | The whole figure and its stone         |
 
 ## The wreaths
 
@@ -96,3 +97,13 @@ fallen of the town at 10.15. The programme of 1964 has not been found, so the wr
 - **Assumed:** the foal stands where the sand is palest in the aerial photo. The shape and place of the see-saw, the slide,
   the benches and the signs, and that some of the signs say «give way». Trees that the model had put there at random are
   taken away, for the aerial photo shows open ground.
+
+## HORTEN-391, «Piken med fisken»
+
+- **What is known:** HL has an article,
+  «[Piken med fisken](https://hortenleksikon.min-sky.org/artikkel/piken-med-fisken)»: bronze, a fountain, unveiled in
+  October 1958, at the end of the pond, given by Horten Gjensidige Brannassuranseforening. Gjengangeren of the autumn of
+  1958 was searched without finding the unveiling.
+- **The place** is a pale spot of less than a metre in the water at the northern end, in the aerial photo of 18 May 1964.
+- **Assumed:** no picture was found, so the figure is a plain one, a small child in a frock with a fish in the arms, and
+  the stone under it, too. No water runs from it, for it was often dry.

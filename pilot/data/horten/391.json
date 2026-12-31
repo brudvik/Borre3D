@@ -1,0 +1,32 @@
+{
+  "id": "HORTEN-391",
+  "title": "«Piken med fisken» i dammen i Lystlunden",
+  "facts": [
+    "En liten pike i bronse, laget som fontene",
+    "Billedhugger: Arne Durban (1912–1993). Den har mye til felles med hans «Piken med frosken» ved folkeskolen, avduket i juni 1959",
+    "Avduket i oktober 1958. Gave til byens 100-årsjubileum fra Horten Gjensidige Brannassuranseforening",
+    "Pengene kom fra Forbrukernes Felleskjøp, som skaffet folk brensel under første verdenskrig. Da foreningen ble nedlagt, fikk brannkassen ta vare på det som var igjen",
+    "I flyfotoet fra 18. mai 1964 er det en liten lys flekk i vannet ved enden av dammen. Der står figuren i modellen",
+    "Vi har ikke funnet noe bilde av figuren. Slik den ser ut her, med kjole og en fisk i armene, er den antatt"
+  ],
+  "sources": [
+    "Hortenleksikon: «Piken med fisken» (Jan Ingar Hansen, CC BY-SA 4.0, https://hortenleksikon.min-sky.org/artikkel/piken-med-fisken)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Bilde av figuren: holdning, klær, størrelse og hvordan hun holdt fisken",
+    "Om det kom vann av den denne dagen. I perioder var den tørr, for det var trøbbel med teknikken",
+    "Datoen i oktober 1958 da den ble avduket"
+  ],
+  "basis": "assumed",
+  "from": "1958-10",
+  "buildings": [
+    {
+      "box": [1828.2, 3960, 2.99, 1.02, 1.02, 0.9, 1],
+      "shape": "flat",
+      "wall": "#77746b",
+      "roof": "#4b4a3a",
+      "drawn": "near"
+    }
+  ]
+}
