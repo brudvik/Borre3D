@@ -1,0 +1,37 @@
+{
+  "id": "BORRE-329",
+  "title": "Gravstøtten til maleren Per Deberitz",
+  "facts": [
+    "På steinen: «PER DEBERITZ / 1880 – 1945 / DEN STORE MALEREN / DEN KJÆRE VENNEN». På baksiden: «REIST AV VENNER»",
+    "Steinen er hentet fra Borrestranda og er ikke hugget til. Paletten er støpt i bronse etter den han brukte mest, med malingsklattene slik de lå da han brukte den for siste gang",
+    "Avduket lørdag 26. oktober 1946 av skuespilleren David Knudsen, som var en gammel venn. Familie, venner og flere kunstnerorganisasjoner la ned kranser",
+    "Deberitz ble født på Oscarsborg 27. mars 1880, og vokste opp i Grønlia i Borre fra han var to år. Edvard Munch leide rom hos familien somrene 1885 og 1886",
+    "Hans Gude rettet på tegningene hans, og i Paris gikk han på malerskolen til Henri Matisse. Han slo gjennom på jubileumsutstillingen i Kristiania i 1914",
+    "Han var over to meter høy. Han døde i Oslo 14. oktober 1945",
+    "Han ligger ved siden av maleren Bernhard Folkestad (1879–1933), under et av de store trærne"
+  ],
+  "sources": [
+    "Gjengangeren 28. oktober 1946, s. 2, og Arbeiderbladet 29. oktober 1946, s. 7 (nb.no)",
+    "Borreminne 2018, «Per Deberitz stor som maler, menneske, venn» av Hans-Christian Oset, s. 195–205 (https://www.borreminne.com/article/502-per-deberitz-stor-som-maler-menneske-venn)",
+    "Lokalhistoriewiki (https://lokalhistoriewiki.no/wiki/Per_Deberitz_(1880–1945))",
+    "To bilder fra 8. juli 2021 av Wolfmann (Wikimedia Commons, CC BY-SA 4.0)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+  ],
+  "missing": [
+    "Hvem som støpte paletten og hugget bokstavene",
+    "Bilder av baksiden. Vi vet hva som står der, men ikke hvor og hvor stort",
+    "Hvordan graven til Bernhard Folkestad så ut",
+    "Fargen på bronsen i 1964 og hvor tykk steinen er, er antatt"
+  ],
+  "basis": "drawn",
+  "from": "1946-10-26",
+  "buildings": [
+    {
+      "box": [120.9, -33.1, 1.62, 1.2, 1.05, 1.65, 1.7],
+      "shape": "flat",
+      "wall": "#a3a5a5",
+      "roof": "#a3a5a5",
+      "drawn": "near"
+    }
+  ]
+}

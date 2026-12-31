@@ -12,6 +12,7 @@ import { scene } from '../core/stage.js';
 import { state } from '../core/state.js';
 import { groundHeight } from '../core/terrain.js';
 import { STONE } from '../shading/masonry.js';
+import { isPainterGrave } from './painter-stone.js';
 
 /** How the stones are turned, in radians, so that the front looks east along the church. */
 const GRAVE_ANGLE = Math.PI / 2 + 0.05;
@@ -164,6 +165,7 @@ function raiseStones() {
   for (const [x, y] of DATA.churchyard.stones) {
     let chance = graveRandom();
     const kind = GRAVE_KINDS.findIndex(({ share }) => (chance -= share) < 0);
+    if (isPainterGrave(x, y)) continue;
     kinds[Math.max(0, kind)].push([x, y, -0.06]);
     obstacles.push([x, y, GRAVE_ANGLE, 0.36, 0.2]);
   }
@@ -213,6 +215,7 @@ function plantGraves() {
       x + graveBetween([0.42, 0.6]),
       Math.floor(graveRandom() * GRAVE_FLOWERS.length),
     ];
+    if (isPainterGrave(x, y)) continue;
     leaves.push([middle, y]);
     for (let i = 0; i < 6; i++)
       flowers.push([
