@@ -12,6 +12,7 @@ Hansen. The figures are shaped in Blender after the photographs, as told in [DAT
 | HORTEN-387 | Leif Welding Olsen, C. E. Paulsen         | Postcards by Mittet     | Aerial photo of 18 May 1964          | The back, the bed, the wreath          |
 | HORTEN-388 | Oscar Wisting with his dog, Paulsen       | Two postcards           | His shadow in the same photo         | The back, the size, the wreath         |
 | HORTEN-389 | «Knelende hjort», Ørnulf Bast             | A negative by Mittet    | The trees, a gate and the aerial     | The colours                            |
+| HORTEN-390 | «Fole», Arne Durban                       | The model, GJ 1959      | The aerial, but not which spot on it | The plinth, the signs, the playthings  |
 
 ## The wreaths
 
@@ -82,3 +83,16 @@ fallen of the town at 10.15. The programme of 1964 has not been found, so the wr
   edge, alone on the lawn. The newspaper says that it stood «omtrent vis a vis badstuen». The Sanitetsforening had a sauna
   in Lystlunden (Borreminne 1998/1999, p. 121), but which house it was is not confirmed.
 - **The ground:** the bare earth around it and the mown lawn are from the photograph.
+
+## HORTEN-390, «Fole» and the playground
+
+- **The figure:** GJ 30 October 1959, p. 3, has a large photograph of the sculptor's model. He offered it in bronze, a
+  little more than natural size, on granite, for 20 000 kroner: the gift of Horten og Omegns Privatbank for the hundred
+  years of the town. HL («[Fole](https://hortenleksikon.min-sky.org/artikkel/fole)») says that it was raised in 1961, in a
+  sandpit with an edge of setts, and that riding children have polished it.
+- **The small streets:** GJ 18 August 1960, p. 1, «Hortens yngste garde skal lære trafikkreglene på sin lekeplass», with a
+  photograph of the men who lay the asphalt. It tells of traffic signs (one forbids parking), a see-saw, a slide and a
+  sandpit. In the aerial photo of 18 May 1964 every bend can be traced, and so can the ring and the sand.
+- **Assumed:** the foal stands where the sand is palest in the aerial photo. The shape and place of the see-saw, the slide,
+  the benches and the signs, and that some of the signs say «give way». Trees that the model had put there at random are
+  taken away, for the aerial photo shows open ground.

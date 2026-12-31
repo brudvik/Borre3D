@@ -13,6 +13,9 @@ const PALE_SLAB = paint('#a9a498', { roughness: 0.85 });
 /** The plate of bronze that is screwed to the slab. */
 const NAME_PLATE = paint('#5a5340', { roughness: 0.5, metalness: 0.4 });
 
+/** Bronze of three years that children sit on: browner and more polished than the others. */
+const RIDDEN_BRONZE = paint('#78684a', { metalness: 0.3, roughness: 0.36 });
+
 /** «Knelende hjort» by Ørnulf Bast: the hind on a low slab, with the plate of the bank at its knees. */
 function raiseHind() {
   const { build, box } = startHouse('HORTEN-389');
@@ -50,9 +53,19 @@ function raiseHind() {
   build.obstruct(0, front, 0.5, 0.65);
 }
 
+/** «Fole» by Arne Durban: it stands in the sandpit of the playground, for children to ride on. */
+function raiseFoal() {
+  const { build, box } = startHouse('HORTEN-390');
+  const [x, y, angle, , , base] = box;
+  build.box(0.5, 0.6, 1.05, PALE_SLAB, 0, -0.44, 0.05);
+  raiseFigure('foal', [x, y, base + 0.16], angle, 1, RIDDEN_BRONZE);
+  build.obstruct(0, 0, 0.3, 0.55);
+}
+
 /**
  * Builds the figures in the park.
  */
 export function raiseParkFigures() {
   raiseHind();
+  raiseFoal();
 }

@@ -55,6 +55,7 @@ import { buildTennisCourts } from './tennis-courts.js';
 import { buildUndergroundToilets } from './underground-toilets.js';
 import { buildWexahlYard } from './wexahl-yard.js';
 import { buildWoodenBridge } from './wooden-bridge.js';
+import { buildSmallestStreets } from './playground.js';
 
 /**
  * Cars at the camp by the canal, on the square at Karljohansvern and by the battery factory, where they stood in the
@@ -144,6 +145,7 @@ export function buildHortenTown() {
   raisePaulsenStatues();
   raiseAppell();
   raiseParkFigures();
+  buildSmallestStreets();
   buildCinema();
   buildSquareThings();
   buildFountain();

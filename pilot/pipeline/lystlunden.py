@@ -136,7 +136,8 @@ def _trees(config, sea, rng):
     """Trees in the groves and the wood, and in rows along the avenue: kind, metres east and north, and height."""
     boxes = _houses()
     outer, _ = cinder_outlines(config["stadium"])
-    closed = [outer, *(outline for outline, _ in config["yards"]), *(pond["outline"] for pond in config["ponds"])]
+    closed = [outer, *(outline for outline, _ in config["yards"]), *(pond["outline"] for pond in config["ponds"]),
+              *config["clearings"]]
     # nobody planted on the banks
     closed.append(cv2.convexHull(np.array(rail_line(config["stadium"]), "f4"))[:, 0])
     taken = AREA.draw_polygons(closed + [_outline(box, 3) for box in boxes]) > 127
