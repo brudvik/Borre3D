@@ -1,0 +1,41 @@
+{
+  "id": "HORTEN-387",
+  "title": "Statuen av Leif Welding Olsen",
+  "facts": [
+    "Kaptein Leif Welding Olsen (født i Horten 1895) var sjef på bevoktningsfartøyet «Pol III» i ytre Oslofjord. Om kvelden 8. april 1940 skjøt han varselskudd mot den tyske flåten, og ble den første nordmannen som falt i krigen",
+    "Han ble hardt såret i beina og havnet i sjøen da prammen kantret. Ifølge talen ved avdukingen sa han: «Tenk ikke på meg, jeg er ferdig, redd dere selv. Og hvis dere blir reddet, så hils hjem!»",
+    "På sokkelen: «KAPTEIN LEIF WELDING / FALT FOR SITT LAND 8 APRIL 1940 / HAN VISTE VEIEN». Nederst: «MERKET DET STEND, UM MANNEN HAN STUPA»",
+    "Billedhugger: Carl E. Paulsen. Statuen er av bronse, og står på en høy sokkel av lys granitt",
+    "Avduket 8. mai 1950, fem år etter freden, med flere hundre til stede. Dikteren Arnulf Øverland leste prologen. Viseadmiral Danielsen foretok avdukingen sammen med kanoner Bergan, som var nestkommanderende på «Pol III»",
+    "En gave fra skipsrederne Anders Jahre, Svend Foyn Bruun og Anton von der Lippe. De ønsket å være anonyme",
+    "Stedet ble valgt etter en befaring 14. august 1947: «på grensen mellem Marinen og byen», i ly av løvtrærne ved Triangelen",
+    "Først så han sørover, mot Triangelen. I september 1952 ble både statuen og sokkelen snudd, slik at de vender mot den nye veien og Gressbanen",
+    "Hver 17. mai ble det lagt krans her. I 1962 skjedde det klokka 8.15, med tale og sang av Gulbrandsens Kor",
+    "Tegnet etter Mittets postkort fra før statuen ble snudd, og formet i Blender. Plassen er målt i flyfotoet fra 18. mai 1964, der både sokkelen og skyggen av mannen synes"
+  ],
+  "sources": [
+    "Gjengangeren 9. mai 1950, s. 2–3, 27. september 1952, s. 3, og 15. mai 1962, s. 6 (nb.no)",
+    "Postkort fra Mittet & Co. (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/59e0fe094414ab57edfeac4ae04a298f)",
+    "Hortenleksikon: «Leif Welding» (Jan Ingar Hansen, CC BY-SA 4.0, https://hortenleksikon.min-sky.org/artikkel/leif-welding)",
+    "Store norske leksikon: «Leif Welding Olsen» (https://snl.no/Leif_Welding_Olsen)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Bilde i Borreminne 2018, s. 59 (bare brukt til å se hvilken vei han vender)"
+  ],
+  "missing": [
+    "Baksiden av figuren er antatt",
+    "Leksikonet gjengir datoen på sokkelen som 9. april. Postkortet og avisen viser 8. april",
+    "Kransen er antatt: programmet for 17. mai 1964 er ikke funnet",
+    "Hva som vokste i bedet"
+  ],
+  "basis": "drawn",
+  "from": "1950-05-08",
+  "buildings": [
+    {
+      "box": [1772.3, 4084.7, 1.187, 1.35, 1.35, 4.3, 4.4],
+      "shape": "flat",
+      "wall": "#d8d4ca",
+      "roof": "#4b4a3a",
+      "drawn": "near"
+    }
+  ]
+}

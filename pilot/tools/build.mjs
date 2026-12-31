@@ -12,6 +12,7 @@ import { copyFileSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSy
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { bundle } from './bundle.mjs';
+import { readFigures } from './figures.mjs';
 
 /** The pilot folder. */
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -188,6 +189,7 @@ function readData(place) {
   const media = (file) => place(path.basename(file), readFileSync(path.join(ROOT, 'data', file)));
   const data = Object.fromEntries(DATA_FILES.map((name) => [name, JSON.parse(text(`data/${name}.json`))]));
   data.town = readTown();
+  data.sculptures = readFigures(ROOT);
   data.images = Object.fromEntries(Object.entries(IMAGES).map(([name, file]) => [name, media(file)]));
   for (const name of GROUND) data.images[`ground-${name}`] = media(`ground-${name}.jpg`);
   for (const name of ROAD_MASKS) data.images[`road-mask-${name}`] = media(`road-mask-${name}.jpg`);

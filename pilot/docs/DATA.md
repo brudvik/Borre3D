@@ -251,6 +251,20 @@ The rooms of the town hall, measured on the drawings from 1958: for each of the 
 `from`, `to`, `thickness`) with their `openings`. Positions are metres from the middle of the house, as in
 `createBuilder`, and heights are above sea level.
 
+## sculptures
+
+One file for each figure of bronze or stone, in `data/sculptures`. The figures are shaped by the scripts in
+`pipeline/sculpture` and cast by Blender, which is only needed to make them anew. Run this from `pilot`:
+
+```
+blender -b --factory-startup -P pipeline/sculpture/cast.py -- leif-welding --look some-folder
+```
+
+Without names, all figures in `pipeline/sculpture/figures.json` are cast. `--look` also makes pictures of them, to hold
+beside the photographs. `points` are places as `uint16` in base64, three for each point: times `step` and plus `low`, they
+are metres with y up and the face along z. `directions` are the normals as `int8`, and `corners` the triangles as
+`uint16`. `src/monuments/cast-figures.js` unpacks them.
+
 ## register.json and register-ids.json
 
 The house register: what is known about each house, what is missing, and the sources. The text is Norwegian, since it is
