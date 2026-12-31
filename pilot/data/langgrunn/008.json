@@ -1,0 +1,132 @@
+{
+  "id": "LANGGRUNN-008",
+  "title": "Sjøguttskolen, bygningen sør for veien",
+  "facts": [
+    "En stor bygning med to fløyer i vinkel. Den står på bildene fra 1947, da Marinen hadde området",
+    "I 1947 sto det en høy flaggstang med rundt bed foran huset. Fundamentet er synlig på flyfotoet fra 1964",
+    "Skolelederen hadde kontor med utsikt over tunet. Det kan ha vært her",
+    "I 1966 var veggene okergule med hvit grunnmur"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, takform, skygger og vei",
+    "Skråfoto fra Widerøe, 1947 (Nasjonalbiblioteket, falt i det fri): takene, sørveggen i vest og flaggstanga",
+    "Skråfoto i farger fra Widerøe, juli 1966, nr. 166215 og 166216 (Nasjonalbiblioteket, falt i det fri): østgavlen med vinduene og fargen",
+    "Sandefjords Blad 20. april 1963: kontoret med utsikt"
+  ],
+  "missing": [
+    "Hva bygningen ble brukt til",
+    "Vinduene i den lange sørfløya er antatt, for den er skjult av trær på alle bildene",
+    "Når den ble malt okergul"
+  ],
+  "basis": "photo",
+  "colours": "Lyse vegger som på bildene fra 1947. Taket er rødbrunt etter bildene fra 1966",
+  "buildings": [
+    {
+      "box": [998.9, 951.2, 0, 43.4, 12, 3.9, 7.3],
+      "shape": "gable",
+      "wall": "#e8e4d8",
+      "roof": "#5f3b38",
+      "parts": {
+        "plinth": 0.5,
+        "plinthColour": "#e4e1d6",
+        "chimneys": [
+          [-16, -0.8, "brick"],
+          [9, 0.8, "brick"]
+        ],
+        "wallKind": 5
+      },
+      "walls": {
+        "g1": [
+          ["T", 0.28, 1.4, 1.0, 1.35],
+          ["T", 0.72, 1.4, 1.0, 1.35],
+          ["t", 0.34, 4.35, 0.8, 1.0],
+          ["t", 0.45, 4.35, 0.8, 1.0],
+          ["t", 0.56, 4.35, 0.8, 1.0],
+          ["t", 0.67, 4.35, 0.8, 1.0],
+          ["D", 0.5, -0.6, 1.0, 2.0, "#55524c"]
+        ],
+        "g-1": [
+          ["T", 0.25, 1.4, 1.05, 1.35],
+          ["T", 0.75, 1.4, 1.05, 1.35],
+          ["t", 0.5, 4.6, 0.8, 1]
+        ],
+        "l1": [
+          ["T", 0.03, 1.4, 0.95, 1.35],
+          ["T", 0.065, 1.4, 0.95, 1.35],
+          ["T", 0.1, 1.4, 0.95, 1.35],
+          ["T", 0.5, 1.4, 1.05, 1.35],
+          ["T", 0.58, 1.4, 1.05, 1.35],
+          ["T", 0.66, 1.4, 1.05, 1.35],
+          ["T", 0.74, 1.4, 1.05, 1.35],
+          ["T", 0.82, 1.4, 1.05, 1.35],
+          ["T", 0.9, 1.4, 1.05, 1.35],
+          ["T", 0.97, 1.4, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.05, 1.4, 1.05, 1.35],
+          ["T", 0.13, 1.4, 1.05, 1.35],
+          ["T", 0.21, 1.4, 1.05, 1.35],
+          ["T", 0.29, 1.4, 1.05, 1.35],
+          ["D", 0.38, 0.5, 1.2, 2.1, "#55524c"],
+          ["T", 0.46, 1.4, 1.05, 1.35],
+          ["T", 0.54, 1.4, 1.05, 1.35],
+          ["T", 0.6, 1.4, 1.05, 1.35],
+          ["T", 0.94, 1.4, 1.05, 1.35]
+        ]
+      }
+    },
+    {
+      "box": [986.2, 934.0, 1.5708, 49, 12.6, 3.9, 7.5],
+      "shape": "gable",
+      "wall": "#e8e4d8",
+      "roof": "#5f3b38",
+      "parts": {
+        "plinth": 0.5,
+        "plinthColour": "#e4e1d6",
+        "chimneys": [[-12, 0.8, "brick"]],
+        "wallKind": 5
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.04, 1.4, 1.05, 1.35],
+          ["T", 0.12, 1.4, 1.05, 1.35],
+          ["T", 0.2, 1.4, 1.05, 1.35],
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.36, 1.4, 1.05, 1.35],
+          ["T", 0.44, 1.4, 1.05, 1.35],
+          ["T", 0.52, 1.4, 1.05, 1.35],
+          ["T", 0.6, 1.4, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.4, 1.4, 1.05, 1.35],
+          ["T", 0.48, 1.4, 1.05, 1.35],
+          ["T", 0.56, 1.4, 1.05, 1.35],
+          ["T", 0.64, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35],
+          ["T", 0.8, 1.4, 1.05, 1.35],
+          ["T", 0.88, 1.4, 1.05, 1.35],
+          ["T", 0.96, 1.4, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["D", 0.5, 0.5, 1.2, 2.1, "#55524c"],
+          ["T", 0.2, 1.4, 1.05, 1.35],
+          ["T", 0.8, 1.4, 1.05, 1.35],
+          ["t", 0.5, 4.8, 0.8, 1]
+        ],
+        "g1": [
+          ["T", 0.25, 1.4, 1.05, 1.35],
+          ["T", 0.5, 1.4, 1.05, 1.35],
+          ["T", 0.75, 1.4, 1.05, 1.35],
+          ["t", 0.5, 4.8, 0.8, 1]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[986.6, 972.6, 14]]
+  },
+  "replaces": [
+    [998.8, 952.4],
+    [984.2, 931.2]
+  ]
+}
