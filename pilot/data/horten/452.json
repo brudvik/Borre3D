@@ -1,0 +1,61 @@
+{
+  "id": "HORTEN-452",
+  "title": "Per Deberitz vei 7, bredt hus med lyst tak",
+  "facts": [
+    "Bredt hus med slakt, lyst tak og to piper. Per Deberitz vei var nettopp anlagt her, og grusen ligger åpen på flyfotoet"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Per Deberitz vei 7",
+  "property": "21/94",
+  "buildings": [
+    {
+      "box": [662, 1986.6, -0.55, 12.6, 10.4, 4.2, 5.8],
+      "shape": "gable",
+      "wall": "#d9cba6",
+      "roof": "#c4c0b5",
+      "parts": {
+        "plinth": 0.7,
+        "chimneys": [
+          [-0.4, 0.1, "brick"],
+          [-3.4, -0.6, "dark"]
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.2, 1.2, 1.8, 1.35],
+          ["F", 0.62, 1.35, 1.15, 1.25],
+          ["F", 0.86, 1.35, 1.15, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["D", 0.5, 0.6, 0.95, 2.05, "#7a5632"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "gone": [[677.5, 1991.5]]
+  },
+  "replaces": [[677.7, 1973.0]]
+}
