@@ -1,18 +1,26 @@
 {
   "id": "AASGAARDSTRAND-171",
-  "title": "Den store hvite gården i Stangs gate",
+  "title": "Frantzens bakeri og konditori i Stangs gate",
   "facts": [
-    "Stor toetasjes trebygning med karnapp i to høyder og butikkdører rett ut mot gata",
-    "Her holdt bakeren til senere, med uthus i bakgården"
+    "Bakeri og konditori fra 1914 til 1988, drevet av Kristoffer Frantzen. I 1959 annonserte det også med kafé",
+    "Sommeren 1963 hadde butikkinngangen til høyre en okergul bjelke over seg og felt i rødt, oransje og svart på sidene",
+    "Stor toetasjes trebygning med karnapp i to høyder rett ut mot gata, og uthus i bakgården"
   ],
   "sources": [
+    "Norges handelskalender 1964, s. 1044–1045 (Nasjonalbiblioteket)",
+    "Adressebok for Vestfold 1964/65, s. 609–611 (Nasjonalbiblioteket)",
+    "Tønsbergs Blad 2. august 1963, s. 9: fellesannonse for forretningene i Åsgårdstrand",
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002630, 002669)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115473, 115474)",
     "Lokalhistorie: Borreminne 1985 s. 11",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
   ],
-  "missing": ["Om bakeriet var i drift i 1960", "Baksiden"],
+  "missing": [
+    "Hva som sto på veggen mellom etasjene: bildet fra 1963 viser svake, røde bokstaver som ikke kan leses",
+    "Hva de fargede feltene ved inngangen viste",
+    "Baksiden"
+  ],
   "basis": "photo",
   "colours": "Hvit med mørkt tegltak",
   "address": "Stangs gate 5",
@@ -26,7 +34,10 @@
       "isOld": true,
       "parts": {
         "plinth": 0.5,
-        "chimneys": [[3.6, 0, "white"], [-1.6, 0, "white"]],
+        "chimneys": [
+          [3.6, 0, "white"],
+          [-1.6, 0, "white"]
+        ],
         "wings": [
           {
             "from": -2.4,
@@ -42,7 +53,35 @@
             ],
             "back": true
           }
-        ]
+        ],
+        "fronts": {
+          "l-1": {
+            "hasFeatures": true,
+            "shop": {
+              "high": 2.45,
+              "wood": "#efece4",
+              "goods": "cakes",
+              "openings": [
+                ["W", 12.2, 13.2, 0.6, "cakes"],
+                ["D", 13.4, 14.15]
+              ]
+            },
+            "panels": [
+              [10.1, 11.3, 0.15, 2.6, "#d5cdb8"],
+              [11.5, 14.75, 2.55, 2.88, "#b8973a"],
+              [11.55, 11.98, 0.12, 0.75, "#33202c"],
+              [11.55, 11.98, 0.75, 1.4, "#c9532b"],
+              [11.55, 11.98, 1.4, 1.75, "#4a2430"],
+              [11.55, 11.98, 1.75, 2.1, "#a8893a"],
+              [11.55, 11.98, 2.1, 2.5, "#33202c"],
+              [14.3, 14.72, 0.12, 0.75, "#33202c"],
+              [14.3, 14.72, 0.75, 1.4, "#c9532b"],
+              [14.3, 14.72, 1.4, 1.75, "#4a2430"],
+              [14.3, 14.72, 1.75, 2.1, "#a8893a"],
+              [14.3, 14.72, 2.1, 2.5, "#33202c"]
+            ]
+          }
+        }
       },
       "walls": {
         "l-1": [
@@ -51,9 +90,7 @@
           ["T", 0.76, 3.7, 1, 1.6],
           ["T", 0.9, 3.7, 1, 1.6],
           ["F", 0.09, 0.7, 1.3, 1.8],
-          ["D", 0.24, 0.2, 1.1, 2.3],
-          ["D", 0.75, 0.2, 1.2, 2.3],
-          ["O", 0.9, 0.1, 1.4, 2.4]
+          ["D", 0.24, 0.2, 1.1, 2.3]
         ],
         "g1": [
           ["T", 0.3, 3.7, 1, 1.5],
@@ -82,9 +119,18 @@
       "roof": "#724738",
       "isOutbuilding": true,
       "isOld": true,
-      "parts": { "plinth": 0.3 },
-      "walls": { "l1": [["D", 0.4, 0.05], ["k", 0.7, 1, 0.8, 0.8]] }
+      "parts": {
+        "plinth": 0.3
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.4, 0.05],
+          ["k", 0.7, 1, 0.8, 0.8]
+        ]
+      }
     }
   ],
-  "garden": { "trees": [["birch", 384.5, -3904, 10]] }
+  "garden": {
+    "trees": [["birch", 384.5, -3904, 10]]
+  }
 }
