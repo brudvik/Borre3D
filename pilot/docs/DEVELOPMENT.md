@@ -88,6 +88,8 @@ When a rule is broken, split or document the code. Do not raise the limits.
   by side.
 - **The map** (`hud/map/`) is painted from the ground pictures and the heights when it is first opened, so it shows what the
   model shows. **The search** (`hud/search.js`) finds the houses of the register and the places in the menu.
+- **The help window** (`page/help.html` and `hud/help.js`) tells visitors how to use the model. Change it when a key or a
+  button changes. `for-keys` and `for-touch` mark what only a computer or a touch screen shows.
 - **Materials** go through `shading/patch-material.js`, which adds cloud shadows, surface relief and wind.
 - **Ordinary houses** are drawn by `houses/` from `buildings.json` and `facades.json`. Landmarks are drawn by hand in
   `landmarks/`, `church/`, `crossroads/`, `park/` and `railway/`.

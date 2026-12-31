@@ -9,6 +9,7 @@ export const STYLES = [
   'controls',
   'panels',
   'contribute',
+  'help',
   'search',
   'map',
   'touch',

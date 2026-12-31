@@ -4,6 +4,7 @@
 import { byId } from '../core/helpers.js';
 import { isMobile, view } from '../core/stage.js';
 import { state } from '../core/state.js';
+import { initHelp } from './help.js';
 import { initMap, showMap } from './map/map-panel.js';
 import { initSearch, openSearch } from './search.js';
 import { setTimeOfDay, timeOfDay } from './time-of-day.js';
@@ -54,6 +55,7 @@ export function initToolbar() {
   view.addEventListener('pointerdown', () => showPlaceMenu(false));
   initSearch(() => showPlaceMenu(false));
   initMap();
+  initHelp();
   byId('places-map').onclick = () => {
     showPlaceMenu(false);
     showMap(true);
@@ -123,5 +125,5 @@ export function initHud() {
   publishHudHeight();
   if (isMobile)
     byId('hint').textContent =
-      'Dra for å se deg rundt. Gå med styrespaken. Trykk på et hus for å se hva vi vet.';
+      'Dra for å se deg rundt. Gå med styrespaken. Trykk på et hus for å se hva vi vet. ? gir hjelp.';
 }

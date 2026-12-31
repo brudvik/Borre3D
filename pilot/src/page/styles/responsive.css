@@ -25,18 +25,21 @@
     top: calc(100% + 2px);
   }
 }
-@media (max-width: 860px) {
-  nav {
-    padding: 4px 10px 2px;
-    grid-template-columns: minmax(0, 1fr);
-    grid-template-areas: "title" "time" "compass";
-  }
+/* the buttons and the time of day need all the room */
+@media (max-width: 1020px) {
   h1 {
     position: absolute;
     width: 1px;
     height: 1px;
     overflow: hidden;
     clip-path: inset(50%);
+  }
+}
+@media (max-width: 860px) {
+  nav {
+    padding: 4px 10px 2px;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "title" "time" "compass";
   }
   #buttons {
     flex: 1;
