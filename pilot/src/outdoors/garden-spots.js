@@ -35,6 +35,14 @@ function hasPlant(x, y, distance) {
 }
 
 /**
+ * Is the point among the graves, or on the grass between them and the nearest house?
+ *
+ * @param {number} x - metres east of the origin
+ * @param {number} y - metres north of the origin
+ */
+const isChurchyard = (x, y) => x > 43 && x < 175 && y > -30 && y < 21;
+
+/**
  * Is there room for something on the grass?
  *
  * @param {number} x - metres east of the origin
@@ -49,7 +57,7 @@ export function hasRoom(x, y, angle, length, width) {
     for (const b of [-1, 0, 1]) {
       const px = x + cos * a * length - sin * b * width;
       const py = y + sin * a * length + cos * b * width;
-      if (!isFree(px, py) || surfaceAt(px, py) != 'grass') return false;
+      if (isChurchyard(px, py) || !isFree(px, py) || surfaceAt(px, py) != 'grass') return false;
     }
   return !hasPlant(x, y, Math.max(1.2, length));
 }
