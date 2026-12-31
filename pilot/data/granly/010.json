@@ -1,0 +1,111 @@
+{
+  "id": "GRANLY-010",
+  "title": "Granlyveien 2, hvitt hus med gule gavler",
+  "facts": [
+    "Hvitt hus med gule planker i gavlene, veranda under taket mot sør og stor pipe midt på taket",
+    "En blågrønn stasjonsvogn sto ved den lave garasjen bak huset i juli 1960. Bilen er tegnet inn på samme plass"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002588 og 002603",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Granlyveien 2",
+  "property": "21/129",
+  "buildings": [
+    {
+      "box": [482.2, 1738.2, -0.352, 8.6, 9.4, 3.4, 7.2],
+      "shape": "gable",
+      "wall": "#eae8de",
+      "roof": "#8f8b82",
+      "parts": {
+        "gableColour": "#d9c07c",
+        "chimneys": [[-0.5, 0.7, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -4.2,
+            "to": 1.2,
+            "out": 1.3,
+            "high": 0.6,
+            "low": 0.6,
+            "roof": "deck",
+            "parapet": "#dfdcd0"
+          }
+        ],
+        "boarded": true,
+        "plinth": 0.6,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.22, 0.75, 1.7, 2.0],
+          ["G", 0.45, 0.75, 1.7, 2.0],
+          ["F", 0.8, 1.3, 1.2, 1.3]
+        ],
+        "l-1": [
+          ["F", 0.25, 1.35, 1.15, 1.25],
+          ["F", 0.6, 1.35, 1.15, 1.25]
+        ],
+        "g1": [
+          ["k", 0.3, 1.6, 0.9, 0.55],
+          ["F", 0.68, 1.3, 1.2, 1.25],
+          ["F", 0.4, 3.75, 1.1, 1.2],
+          ["F", 0.57, 3.75, 1.1, 1.2],
+          ["K", 0.45, -0.1, 0.7, 0.35]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.75, 1.15, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [488.3, 1743.9, -0.352, 4.6, 4.6, 2.3, 2.8],
+      "shape": "gable",
+      "wall": "#e6e3d9",
+      "roof": "#8e8d88",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [["L", 0.5, -0.1, 2.3, 2]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "cars": [[494.4, 1742.4, "van", "#1f6271", 150]],
+    "fences": [
+      [
+        [
+          [473.4, 1749.6],
+          [464.6, 1729.4],
+          [465.4, 1726.4],
+          [467.4, 1725.6],
+          [506.6, 1720.6]
+        ],
+        "masonry",
+        0.7
+      ]
+    ],
+    "gone": [
+      [486.5, 1732.5],
+      [489.5, 1725.5],
+      [490.5, 1732.5]
+    ]
+  }
+}
