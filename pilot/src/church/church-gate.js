@@ -1,13 +1,10 @@
 /**
- * @file The gate of the churchyard: two pillars of split stone under one tiled roof, leaves of wrought iron, and the
- * flagstones up to the main door.
+ * @file The gate of the churchyard: two pillars of split stone under one tiled roof, and leaves of wrought iron.
  */
 import { createBuilder } from '../core/builder.js';
 import { paint } from '../core/materials.js';
-import { buildGeometry } from '../core/meshes.js';
-import { createRandom } from '../core/random.js';
 import { groundHeight } from '../core/terrain.js';
-import { STONE } from '../shading/masonry.js';
+import { layChurchFlagstones } from './flagstones.js';
 import { hangIronGate } from './iron-gate.js';
 import { layPillar } from './pillar-stones.js';
 
@@ -22,12 +19,6 @@ const HALF_OPENING = 1.4;
 
 /** How far in front of the middle of the pillars the iron hangs. */
 const IRON_AT = 0.25;
-
-/** The flagstones: where they begin and end, half their width in the gate and beyond it. */
-const WALK = { from: [37.42, -12.51], to: [68.3, -8.02], half: [1.37, 1.02], gateEnds: 1.7 };
-
-/** Metres along the walk and across it for one flagstone. */
-const FLAGSTONE = [0.72, 0.5];
 
 /**
  * The roof: tiles on both sides, black boards in the gables and along the eaves, and a flat ceiling of boards.
@@ -77,69 +68,6 @@ function driveHingePins(build) {
 }
 
 /**
- * Lays large, dark flagstones of all shapes from the road to the main door, with grass in the joints.
- */
-function layFlagstones() {
-  const next = createRandom(1100);
-  const [[x0, y0], [x1, y1]] = [WALK.from, WALK.to];
-  const [long, turn] = [Math.hypot(x1 - x0, y1 - y0), Math.atan2(y1 - y0, x1 - x0)];
-  const [cos, sin] = [Math.cos(turn), Math.sin(turn)];
-  const build = createBuilder(x0, y0, 0, 0);
-  const tones = ['#77736c', '#858078', '#6b6965', '#8a8172'].map((c) => paint(c, { kind: STONE.granite }));
-  const rows = 5;
-  const steps = Math.round(long / (FLAGSTONE[0] / 2));
-  // the corners are shared by the stones around them, so that the joints have the same width all the way
-  const corners = new Map();
-  const corner = (i, j) => {
-    const key = i * 16 + j;
-    if (!corners.has(key)) {
-      const s = Math.max(0, Math.min(long, (i * long) / steps + (next() - 0.5) * 0.3));
-      const share = Math.max(0, Math.min(1, (s - WALK.gateEnds) / 0.8));
-      const half = WALK.half[0] + (WALK.half[1] - WALK.half[0]) * share;
-      const isBorder = j == 0 || j == rows;
-      const across = ((j / rows) * 2 - 1) * half + (next() - 0.5) * (isBorder ? 0.1 : 0.26);
-      corners.set(key, [s, Math.max(-half, Math.min(half, across))]);
-    }
-    return corners.get(key);
-  };
-  for (let j = 0; j < rows; j++)
-    for (let i = -(j % 2); i < steps; i += 2) {
-      const [a, b, c] = [i, i + 1, i + 2].map((k) => Math.max(0, Math.min(steps, k)));
-      const ring = [
-        corner(a, j),
-        corner(b, j),
-        corner(c, j),
-        corner(c, j + 1),
-        corner(b, j + 1),
-        corner(a, j + 1),
-      ];
-      const middle = [0, 1].map((k) => ring.reduce((sum, p) => sum + p[k], 0) / 6);
-      const [positions, indices] = [[], []];
-      const lift = 0.03 + next() * 0.012;
-      const put = ([s, q], down) => {
-        const [X, Y] = [s * cos - q * sin, s * sin + q * cos];
-        positions.push(X, groundHeight(x0 + X, y0 + Y) + lift - down, -Y);
-      };
-      put(middle, 0);
-      for (const down of [0, 0.09])
-        for (const [s, q] of ring) {
-          const [ds, dq] = [s - middle[0], q - middle[1]];
-          const share = 1 - 0.022 / Math.max(0.05, Math.hypot(ds, dq));
-          put([middle[0] + ds * share, middle[1] + dq * share], down);
-        }
-      for (let k = 0; k < 6; k++) {
-        const n = (k + 1) % 6;
-        indices.push(0, 1 + k, 1 + n, 1 + k, 7 + k, 7 + n, 1 + k, 7 + n, 1 + n);
-      }
-      const uvs = Array(13 * 2).fill(0);
-      const slab = buildGeometry(positions, uvs, indices).toNonIndexed();
-      slab.computeVertexNormals();
-      build.add(slab, tones[Math.floor(next() * tones.length)], 0, 0, 0);
-    }
-  build.finish();
-}
-
-/**
  * Builds the gate. Its measures are read from pictures of 2010, 2012 and 2026 and fit the photo from 1950.
  */
 export function buildChurchGate() {
@@ -155,5 +83,5 @@ export function buildChurchGate() {
   driveHingePins(build);
   build.finish();
   hangIronGate({ at: [x, y, ground], angle, half: HALF_OPENING, Z: IRON_AT });
-  layFlagstones();
+  layChurchFlagstones();
 }

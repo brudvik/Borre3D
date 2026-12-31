@@ -113,8 +113,13 @@ What the model shows of the church, outside and inside, where it is from, and wh
 - The rows run from north to south, and the stones stand at the west end of the graves and face east. That, and how many
   there were of each kind, is seen in 128832 (24 June 1959). The red flowers are in 115415 (20 July 1963).
 - There are no graves in the new part in the east yet, only a few by the path to the mausoleum.
-- The path is even and light in the aerial photo of 1964, about 2 m wide, and 115415 shows the same. It is gravel. The
-  model had flagstones before, and they were assumed.
+- The path around the church is even and light in the aerial photo of 1964, about 2 m wide, and 115415 shows the same. On
+  the south side it is **flagstones with grass in the joints**: the slide by Olden from 1964 (PA_AMO_1_115) shows them by
+  the nave. That they go on past the chancel and the sacristy is assumed, since the light band is the same there. The
+  path in the north and the one to the mausoleum are drawn as gravel, for no photo shows them close enough to tell.
+- **The bench** by the south wall is in the same slide: narrow pale slats, blue or green, on thin legs of dark iron. The
+  place of the camera is worked out from ten points on the church, and the bench is within about a metre. Its length, 1.5
+  m, follows from that. The far end, and the shape of the irons, are hidden and are assumed.
 - The grass was mown in 1959 and 1963, in the garden of the mausoleum too.
 - Assumed: which stone stood where, how high it was, and the kerbs and the gravel of the plots. No names are shown.
 

@@ -9,6 +9,7 @@ import { isMobile } from '../core/stage.js';
 import { state } from '../core/state.js';
 import { insideNear, insidePark } from '../core/terrain.js';
 import { westTile } from '../core/west-tiles.js';
+import { churchWalkGlsl } from '../church/flagstones.js';
 import { churchCellars } from '../church/rooms/church-plan.js';
 import { PLOT_GRASS_GLSL } from '../shading/plot-ground.js';
 import { SHORE_GRASS_GLSL } from '../shading/shore-ground.js';
@@ -216,6 +217,7 @@ function createGrass(isOpen) {
             .map((cellar) => `if ${cellarGlsl(cellar, 'q')} st = 0.;`)
             .join('\n')
     }
+    ${isOpen ? '' : churchWalkGlsl('q', 'st')}
     vec3 b =
       vec3(position.x * cos(v) - position.z * sin(v), position.y, position.x * sin(v) + position.z
       * cos(v)) * vec3(.34, .24, .34) * st;

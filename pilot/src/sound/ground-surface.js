@@ -1,6 +1,7 @@
 /**
  * @file What the ground is made of at a point, read from the road masks.
  */
+import { isOnChurchWalk } from '../church/flagstones.js';
 import { insideChurch } from '../church/rooms/church-plan.js';
 
 /** The masks in the order they are looked up. Each has one number for a point, which is a sum of what COVER tells. */
@@ -61,7 +62,7 @@ function hasFlagstones(x, y) {
  * @returns {string} `asphalt`, `stone`, `gravel` or `grass`
  */
 export function surfaceAt(x, y) {
-  if (insideChurch(x, y)) return 'stone';
+  if (insideChurch(x, y) || isOnChurchWalk(x, y)) return 'stone';
   if (x > 517 && x < 760 && y < -512) return 'stone';
   for (const mask of masks) {
     const column = Math.floor(((x - mask.x) / mask.width) * mask.columns);

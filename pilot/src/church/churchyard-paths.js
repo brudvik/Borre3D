@@ -1,5 +1,6 @@
 /**
- * @file Flagstone paths in the memorial park. The paths around the church are gravel, and are in the road mask.
+ * @file Flagstone paths in the memorial park. The walks by the church are in
+ * flagstones.js, and the gravel paths there are in the road mask.
  */
 import { createBuilder } from '../core/builder.js';
 import { foundationStone } from '../core/building-parts.js';
