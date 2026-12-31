@@ -1,0 +1,87 @@
+{
+  "id": "GRANLY-039",
+  "title": "Tveitenveien 2, hus ved krysset",
+  "facts": [
+    "Hus med saltak nærmest krysset med veien mot Lille Rørestrand, og et uthus med pyramidetak mot nord"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer og farger. Skråbildene rekker ikke hit, så bare taket sees, og resten er antatt etter nabohusene"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Tveitenveien 2",
+  "property": "21/99",
+  "buildings": [
+    {
+      "box": [621.6, 1841.7, 1.095, 10.0, 7.2, 3.8, 7.3],
+      "shape": "gable",
+      "wall": "#a9b4b0",
+      "roof": "#8f8b82",
+      "parts": {
+        "chimneys": [[0.4, -0.3, "brick"]],
+        "boarded": true,
+        "plinth": 0.6,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.28, 1.2, 1.8, 1.35],
+          ["F", 0.75, 1.3, 1.2, 1.25],
+          ["K", 0.3, -0.1, 0.7, 0.35],
+          ["K", 0.72, -0.1, 0.7, 0.35]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.75, 1.35, 1.15, 1.25],
+          ["D", 0.48, 0.6, 0.95, 2.05, "#7a5632"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.35, 3.9, 1.15, 1.25],
+          ["F", 0.65, 3.9, 1.15, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [625, 1863.2, -0.45, 8.0, 6.0, 2.6, 4.2],
+      "shape": "hip",
+      "wall": "#dedacd",
+      "roof": "#8f8b82",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.05, 2.1, 1.95],
+          ["D", 0.75, 0.05, 0.9, 1.9, "#8a8478"]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "gone": [
+      [611.5, 1837.5],
+      [627.5, 1831.5],
+      [634.5, 1827.5]
+    ]
+  },
+  "replaces": [[625.2, 1844]]
+}
