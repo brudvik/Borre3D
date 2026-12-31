@@ -133,7 +133,9 @@ outlines and single `bushes`. It is made by the step `verges` from `pipeline/con
 starts. `lawns` are outlines with mown grass; what is outside them is meadow. `beds` are dug kitchen gardens, `[outline,
 angle of the rows]`, and `fields` are sown, `[outline, angle, how far the crop has come 0..1]`. `yards` are outlines of
 gravel, and `paths` are `[line, width]`; both are added to the road mask. `hedges` and `fences` are as in the files of
-the houses, and `bushRows` are `[line, metres between the bushes, height]`.
+the houses, and `bushRows` are `[line, metres between the bushes, height]`. `flowerRows` are `[line, plant, metres
+between the plants, size]`, with a name from `flower-pictures.js`: the beds along the path to the memorial, and the
+triangle in the crossroads. What grew there is assumed.
 
 The ground at Åsgårdstrand is made from `pipeline/config/aasgaardstrand.json`: besides the roads and the `streets` it
 has polygons that were sea in 1960 (`seaIn1960`), polygons where no trees are planted (`treeless`), `rocks` that are

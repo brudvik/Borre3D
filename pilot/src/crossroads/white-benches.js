@@ -1,6 +1,6 @@
 /**
  * @file The white benches by the memorial park and the crossroads near the church: painted slats on wooden sides, with
- * a back that leans and rests for the arms. Where they stand is from the older model of the crossroads. No photo shows
+ * a back that leans and rests for the arms. Where they stand is seen in the aerial photo of 18 May 1964. No photo shows
  * them close enough to tell how they were made, so the shape is assumed, after benches that were usual at the time.
  */
 import { createBuilder } from '../core/builder.js';
@@ -9,8 +9,8 @@ import { groundHeight } from '../core/terrain.js';
 
 /** Where the benches stand: metres east and north, and the direction along the seat in radians. */
 const WHITE_BENCHES = [
-  [12.6, -36.3, 0.7],
-  [17.6, -37.4, -0.3],
+  [12.7, -39.9, 0.8],
+  [15.9, -37.6, 0.35],
   [10.6, -15.4, 0.35],
 ];
 

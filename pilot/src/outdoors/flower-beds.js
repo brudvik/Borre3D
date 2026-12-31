@@ -110,5 +110,15 @@ export function plantFlowers() {
       if (kind != 'capped' && kind != 'footing') plantAlongFence(line, random, plants);
     plants.push(...(garden?.flowers ?? []));
   }
+  const random = createRandom(1963);
+  for (const [line, name, step, size] of DATA.plots.flowerRows)
+    walkAlong(
+      line,
+      (x, y) => {
+        const [east, north] = [x + (random() - 0.5) * 0.2, y + (random() - 0.5) * 0.3];
+        plants.push([name, east, north, size * (0.8 + random() * 0.4)]);
+      },
+      step,
+    );
   growPlants(plants, FLOWER_SIGHT);
 }
