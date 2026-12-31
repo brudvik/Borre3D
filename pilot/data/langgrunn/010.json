@@ -1,0 +1,157 @@
+{
+  "id": "LANGGRUNN-010",
+  "title": "Fyrhuset på Langgrunn",
+  "facts": [
+    "Fyrhuset med den høye, firkantede pipa varmet opp bygningene på området. Det står på bildene fra 1947",
+    "Den midterste delen har høye vinduer på begge sider. Fløya i øst har åtte vinduer mot veien",
+    "I 1966 var veggene lysegule, og på plassen utenfor sto en gul gravemaskin og båter under presenning"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, takform, skygger og vei. Skyggen viser at pipa var omtrent 19 meter høy",
+    "Skråfoto fra Widerøe, 1947 (Nasjonalbiblioteket, falt i det fri): veggen mot sør, pipa, takvinduene og veggen mot nord",
+    "Skråfoto i farger fra Widerøe, juli 1966, nr. 166215 og 166216 (Nasjonalbiblioteket, falt i det fri): fløya i øst, pipa og fargene"
+  ],
+  "missing": ["Hva de andre rommene ble brukt til i 1964"],
+  "basis": "photo",
+  "colours": "Lysegule murvegger, brune vinduer og lyse tak, etter bildene fra 1966. Pipa er av tegl",
+  "buildings": [
+    {
+      "box": [904.8, 959.8, 0, 19.8, 11, 3.0, 4.2],
+      "shape": "gable",
+      "wall": "#e3d7a8",
+      "roof": "#a3a198",
+      "isBare": true,
+      "parts": {
+        "plinth": 0.2,
+        "chimneys": [],
+        "plinthColour": "#cfc9b6",
+        "wallKind": 5,
+        "roofKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.43, 0.05, 2.4, 2.5, "#c3bda8"],
+          ["L", 0.58, 0.05, 2.4, 2.5, "#c3bda8"],
+          ["L", 0.73, 0.05, 2.4, 2.5, "#c3bda8"],
+          ["L", 0.88, 0.05, 2.4, 2.5, "#c3bda8"],
+          ["F", 0.16, 1.2, 1.6, 1.1]
+        ],
+        "l-1": [
+          ["F", 0.15, 1.2, 1.5, 1.1],
+          ["F", 0.32, 1.2, 1.5, 1.1],
+          ["F", 0.5, 1.2, 1.5, 1.1],
+          ["F", 0.68, 1.2, 1.5, 1.1],
+          ["F", 0.85, 1.2, 1.5, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.2, 1.5, 1.1],
+          ["F", 0.7, 1.2, 1.5, 1.1]
+        ]
+      }
+    },
+    {
+      "box": [922.2, 960.0, 0, 12.6, 11.8, 4.9, 4.9],
+      "shape": "flat",
+      "wall": "#e3d7a8",
+      "roof": "#8d8a82",
+      "isBare": true,
+      "parts": {
+        "plinth": 0.2,
+        "chimneys": [],
+        "plinthColour": "#cfc9b6",
+        "flat": {
+          "edge": "#5b5850",
+          "high": 0.25,
+          "over": 0.35
+        },
+        "wallKind": 5
+      },
+      "walls": {
+        "l1": [
+          ["O", 0.16, 0.05, 1.9, 2.2],
+          ["T", 0.4, 1.5, 1.1, 2.4],
+          ["T", 0.53, 1.5, 1.1, 2.4],
+          ["T", 0.66, 1.5, 1.1, 2.4],
+          ["T", 0.79, 1.5, 1.1, 2.4]
+        ],
+        "l-1": [
+          ["T", 0.2, 1.3, 1.1, 2.6],
+          ["T", 0.33, 1.3, 1.1, 2.6],
+          ["T", 0.46, 1.3, 1.1, 2.6],
+          ["T", 0.59, 1.3, 1.1, 2.6],
+          ["T", 0.72, 1.3, 1.1, 2.6]
+        ]
+      }
+    },
+    {
+      "box": [936, 945.7, 1.5708, 28.4, 14.4, 3.3, 5.2],
+      "shape": "hip",
+      "wall": "#e3d7a8",
+      "roof": "#a3a198",
+      "isBare": true,
+      "parts": {
+        "plinth": 0.25,
+        "chimneys": [],
+        "plinthColour": "#cfc9b6",
+        "wallKind": 5,
+        "roofKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.06790123456790124, 1.2, 1.9, 1.35, "#6b4a35"],
+          ["F", 0.19135802469135804, 1.2, 1.9, 1.35, "#6b4a35"],
+          ["F", 0.3148148148148148, 1.2, 1.9, 1.35, "#6b4a35"],
+          ["F", 0.4382716049382716, 1.2, 1.9, 1.35, "#6b4a35"],
+          ["F", 0.5617283950617284, 1.2, 1.9, 1.35, "#6b4a35"],
+          ["F", 0.6851851851851852, 1.2, 1.9, 1.35, "#6b4a35"],
+          ["F", 0.808641975308642, 1.2, 1.9, 1.35, "#6b4a35"],
+          ["F", 0.9320987654320988, 1.2, 1.9, 1.35, "#6b4a35"]
+        ],
+        "l-1": [
+          ["F", 0.62, 1.2, 1.9, 1.35, "#6b4a35"],
+          ["F", 0.76, 1.2, 1.9, 1.35, "#6b4a35"],
+          ["F", 0.9, 1.2, 1.9, 1.35, "#6b4a35"],
+          ["D", 0.5, 0.1, 1.1, 2.1, "#6b4a35"]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.2, 1.9, 1.35, "#6b4a35"],
+          ["L", 0.7, 0.05, 2.6, 2.5, "#6b4a35"]
+        ],
+        "g1": [["F", 0.5, 1.2, 1.9, 1.35, "#6b4a35"]]
+      }
+    },
+    {
+      "box": [909.4, 951.2, 3.1416, 14, 6.2, 2.3, 3.0],
+      "shape": "lean",
+      "wall": "#d8cfa9",
+      "roof": "#a3a198",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 5,
+        "roofKind": 1
+      },
+      "walls": {
+        "l-1": [
+          ["O", 0.25, 0.05, 4.2, 1.9],
+          ["O", 0.7, 0.05, 4.2, 1.9]
+        ]
+      }
+    },
+    {
+      "box": [931.7, 962.2, 0, 2.5, 2.5, 19, 19.1],
+      "shape": "flat",
+      "wall": "#9a5c48",
+      "roof": "#9a5c48",
+      "isOutbuilding": true,
+      "drawn": true,
+      "isChimney": true,
+      "parts": {}
+    }
+  ],
+  "replaces": [
+    [906, 957],
+    [935, 946]
+  ]
+}
