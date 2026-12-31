@@ -8,6 +8,7 @@ import { keepStill } from '../core/still-things.js';
 import { buildBastoy } from '../bastoy/bastoy.js';
 import { buildHortenTown } from '../horten/horten-town.js';
 import { buildSemb } from '../semb/semb.js';
+import { buildGranly } from '../granly/granly.js';
 import { buildLanggrunn } from '../langgrunn/langgrunn.js';
 import { buildTownLandmarks } from '../landmarks/town-landmarks.js';
 import { buildSimpleHouses } from './distant-houses.js';
@@ -77,6 +78,7 @@ export function buildTown() {
   buildBastoy();
   buildSemb();
   buildLanggrunn();
+  buildGranly();
   const middles = new Map();
   for (const [key, { x, y, houses }] of simple) {
     const middle = new THREE.Vector3(x / houses.length, 0, -y / houses.length);

@@ -11,10 +11,8 @@ import { oneWayPane } from '../core/open-walls.js';
 import { hangClock, layFloorAndCeiling, placeTable, standHere } from '../indoors/furniture.js';
 import { createOpenHouse } from '../indoors/open-house.js';
 import { fillShelf } from './grocery-goods.js';
+import { raiseLowShelves, raiseWallShelves } from './shop-shelves.js';
 import { placeCoffeeMill, placeMagazines, raiseOfficeGlass } from './self-service-extras.js';
-
-/** Height of the low shelves in metres. */
-const LOW_SHELVES = 1.3;
 
 /** Colours of the room. */
 const SHOP_LOOK = {
@@ -130,8 +128,13 @@ export function buildShopInside(place, { west, east, front, back }, materials) {
   house.finish();
 }
 
-/** Linoleum in two tones. The picture covers one metre. */
-function checkedFloor() {
+/**
+ * Linoleum in two tones. The picture covers one metre.
+ *
+ * @param {number} [long] - metres of the floor along the house
+ * @param {number} [wide] - metres across it
+ */
+export function checkedFloor(long = 8, wide = 16) {
   const map = canvasTexture(256, 256, (c) => {
     for (let i = 0; i < 16; i++) {
       c.fillStyle = (i + (i >> 2)) % 2 ? '#b9b2a0' : '#8f8b80';
@@ -139,7 +142,7 @@ function checkedFloor() {
     }
   });
   map.wrapS = map.wrapT = THREE.RepeatWrapping;
-  map.repeat.set(8, 16);
+  map.repeat.set(long, wide);
   return map;
 }
 
@@ -163,60 +166,22 @@ function fillShopWindow(house, [from, to], at) {
 }
 
 /**
- * Low shelves on the floor, and higher ones along the walls.
+ * Low shelves on the floor, and higher ones along the walls to the west and east.
  *
  * @param {Object} house - from createOpenHouse
  * @param {number[]} inside - edges of the room: west, east, back and front
  */
 function raiseShelves(house, [west, east, back, front]) {
-  const steel = house.paint('#d9d6cb');
-  const board = house.paint('#e6e2d4');
-  const levels = [0.14, 0.52, 0.9];
-  // rows that run into the room, with goods on both sides
   for (const [i, X] of [-11.15, -9.0, -6.85].entries()) {
     const [near, far] = [front - (i == 2 ? 3.6 : 1.7), back + 3.4];
-    const [middle, long] = [(near + far) / 2, near - far];
-    for (const e of [-1, 1]) {
-      const thing = standHere(house, X, middle, (e * Math.PI) / 2);
-      for (const [k, y] of levels.entries()) {
-        thing.box(long, 0.025, 0.36, board, 0, y - 0.025, 0.18);
-        thing.box(long, 0.05, 0.012, steel, 0, y - 0.045, 0.365);
-        for (const v of [0.29, 0.13])
-          fillShelf(thing, house.name, {
-            from: -long / 2 + 0.03,
-            to: long / 2 - 0.03,
-            y,
-            v,
-            high: 0.36,
-            seed: 1 + i * 11 + k * 5 + (e > 0 ? 3 : 0),
-          });
-      }
-      thing.box(long, 0.1, 0.34, steel, 0, 0, 0.17);
-    }
-    house.inner.box(0.03, LOW_SHELVES, long, steel, X, 0, middle);
-    for (const Z of [near, far]) house.inner.box(0.76, LOW_SHELVES - 0.1, 0.03, board, X, 0, Z);
+    raiseLowShelves(house, { X, Z: (near + far) / 2, long: near - far, seed: 1 + i * 11 });
   }
-  // along the walls to the west and east
-  for (const [X, turn, from, to] of [
-    [west + 0.04, Math.PI / 2, back + 3.2, front - 2.6],
-    [east - 0.04, -Math.PI / 2, back + 3.2, front - 3],
-  ]) {
-    const thing = standHere(house, X, (from + to) / 2, turn);
-    const long = to - from;
-    for (const [k, y] of [0.14, 0.5, 0.86, 1.2].entries()) {
-      thing.box(long, 0.025, 0.36, board, 0, y - 0.025, 0.18);
-      fillShelf(thing, house.name, {
-        from: -long / 2 + 0.03,
-        to: long / 2 - 0.03,
-        y,
-        v: 0.24,
-        high: 0.33,
-        seed: 31 + k * 7 + (turn > 0 ? 2 : 0),
-      });
-    }
-    for (let u = -long / 2; u <= long / 2 + 0.01; u += long / 6)
-      thing.box(0.03, 1.55, 0.36, steel, u, 0, 0.18);
-  }
+  const from = back + 3.2;
+  for (const [X, turn, to, seed] of [
+    [west + 0.04, Math.PI / 2, front - 2.6, 33],
+    [east - 0.04, -Math.PI / 2, front - 3, 31],
+  ])
+    raiseWallShelves(house, [X, (from + to) / 2, turn], to - from, { seed });
 }
 
 /**
@@ -226,7 +191,7 @@ function raiseShelves(house, [west, east, back, front]) {
  * @param {number} X - its middle
  * @param {number} Z - its middle
  */
-function placeTill(house, X, Z) {
+export function placeTill(house, X, Z) {
   const { box, add } = standHere(house, X, Z, 0);
   const [wood, top] = [house.paint('#a07a4e', { roughness: 0.6 }), house.paint('#5d6a62')];
   box(1.9, 0.84, 0.62, wood, 0, 0, 0);
@@ -268,9 +233,10 @@ function placeTill(house, X, Z) {
  * @param {Object} house - from createOpenHouse
  * @param {number} X - its middle
  * @param {number} Z - its middle
+ * @param {number} [turn] - radians. Without one, the customers stand at +Z
  */
-function placeCheese(house, X, Z) {
-  const { box, add } = standHere(house, X, Z, 0);
+export function placeCheese(house, X, Z, turn = 0) {
+  const { at, box, add } = standHere(house, X, Z, turn);
   const white = house.paint('#eceade', { roughness: 0.4 });
   const steel = house.paint('#b7bbbc', { metalness: 0.7, roughness: 0.35 });
   box(4.6, 0.9, 0.7, white, 0, 0, 0);
@@ -281,7 +247,7 @@ function placeCheese(house, X, Z) {
   // scales with a round dial
   box(0.3, 0.1, 0.3, white, 1.5, 0.94, 0);
   add(new THREE.CylinderGeometry(0.16, 0.16, 0.06, 20).rotateX(Math.PI / 2), white, 1.5, 1.22, 0);
-  placeTable(house, X - 1, Z - 1.2, 0, [1.8, 0.4, 0.86], { colour: '#cfc6ae' });
+  placeTable(house, ...at(-1, -1.2), turn, [1.8, 0.4, 0.86], { colour: '#cfc6ae' });
   const bread = house.paint('#a8672f');
   for (const y of [1.3, 1.7]) {
     box(3.6, 0.03, 0.34, white, 0, y, -1.28);

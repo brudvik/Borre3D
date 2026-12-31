@@ -67,7 +67,7 @@ opposite side).
 A building with `isBare` has no curtains or flowers in its windows, and is used for factories and halls. A hall with
 `walkIn` can be entered from the yard: the gravel goes on under it, so that no grass grows through the floor.
 
-## borre/, horten/, langgrunn/, moss/, skoppum/, bastoy/, semb/ and aasgaardstrand/
+## borre/, granly/, horten/, langgrunn/, moss/, skoppum/, bastoy/, semb/ and aasgaardstrand/
 
 Houses with one file for each, described in the README of each folder. New houses are added here, because people who
 work on different houses then never change the same file.

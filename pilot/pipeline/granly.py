@@ -2,7 +2,8 @@
 
 Everything was measured in Widerøe's colour photos 002589 and 002603, after their cameras had been fitted to the
 aerial photo of 1964. The houses and trees of ``north`` come from the photo of 1964 and from today's map, so some
-of them have to go: they were built, or grew up, after 1960.
+of them have to go: they were built, or grew up, after 1960. ``forecourts`` in the settings are yards and drives as the
+aerial photo of 1964 shows them. The step ``north`` lays them in the road mask.
 """
 import cv2
 import numpy as np

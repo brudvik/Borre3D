@@ -1,0 +1,51 @@
+{
+  "id": "GRANLY-001",
+  "title": "T. Braathens kolonialforretning, Strømsveien 27",
+  "facts": [
+    "Kolonialbutikken på Røre åpnet mandag 1. oktober 1962, med kaffe til kundene. Telefonen var 7197. Gå gjerne inn",
+    "I juli 1960 sto her et mørkebrunt hus i to etasjer med altan mot sør og rødt inngangsparti mot nord. I november 1961 behandlet bygningsrådet i Borre et tilbygg til forretning og kontor",
+    "Flyfotoet fra 1964 viser huset forlenget mot sør og nord, og taket ført videre ned over en ny del mot vest",
+    "Kjøpmannen hadde fra før en kolonialbutikk på Tveiten. I januar 1963 averterte han for begge",
+    "I mars 1964 ga kommunen tolv kjøpmenn lov til å selge øl i klasse II. T. Braathen på Røre står først på lista"
+  ],
+  "sources": [
+    "Gjengangeren 1. oktober 1962, s. 7: annonsen da butikken åpnet, med adresse og telefon",
+    "Gjengangeren 13. november 1961, s. 1: byggemeldingen",
+    "Gjengangeren 7. januar 1963, s. 4: butikkene på Tveiten og Røre",
+    "Gjengangeren 10. og 25. mars 1964, s. 3: ølsalget",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002589 og 002604: huset før ombyggingen",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): størrelse, tak og gårdsplass",
+    "Kartverket og OpenStreetMap (ODbL): adressen, og at huset fortsatt er butikk"
+  ],
+  "missing": [
+    "Bilder av butikken i 1960-årene. Forsiden, skiltet, halvtaket og vinduene er antatt",
+    "Hvordan butikken så ut inne, og hvor varene sto. Rommet er tegnet som en selvbetjeningsbutikk fra den tiden",
+    "Om planken fortsatt var mørkebrun i 1964"
+  ],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [412.2, 1580.8, 1.42, 16.4, 9.2, 4.5, 6.5],
+      "shape": "gable",
+      "wall": "#5a3a2b",
+      "roof": "#b4b1a8",
+      "drawn": true,
+      "walkIn": true
+    },
+    {
+      "box": [405.9, 1585.8, 1.42, 8.2, 2.3, 2.5, 3.4],
+      "shape": "lean",
+      "wall": "#5a3a2b",
+      "roof": "#b4b1a8",
+      "drawn": true,
+      "walkIn": true
+    },
+    {
+      "box": [412.4, 1591, 1.42, 3.4, 13.8, 2.5, 2.6],
+      "shape": "flat",
+      "wall": "#5a3a2b",
+      "roof": "#a3a29c",
+      "drawn": true
+    }
+  ]
+}

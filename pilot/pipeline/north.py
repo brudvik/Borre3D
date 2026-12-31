@@ -106,7 +106,7 @@ def _write_pictures(config, tile, colours):
     west, south, east, north = tile["area"]
     channels = tile_road_channels(_roads(config), *tile["area"]).copy()
     canvas = Canvas(west, north, MASK_SCALE, (east - west) * MASK_SCALE, (north - south) * MASK_SCALE)
-    lay_yards(channels, canvas, south_config()["yards"])
+    lay_yards(channels, canvas, south_config()["yards"] + read_config("granly")["forecourts"])
     has_setts = lay_setts(channels, canvas)
     write_road_mask(DATA / f"road-mask-{tile['name']}.jpg", (channels * 255).astype(np.uint8))
     lab = colours[NORTH.north - north:NORTH.north - south, west - NORTH.west:east - NORTH.west].copy()

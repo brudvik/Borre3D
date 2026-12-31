@@ -85,7 +85,7 @@ def _houses_on(canvas):
 
     Halls that one can walk into from the yard are left out, so that no grass grows through their floors."""
     outlines = []
-    for file in sorted((DATA / "horten").glob("*.json")):
+    for file in sorted([*(DATA / "horten").glob("*.json"), *(DATA / "granly").glob("*.json")]):
         for x, y, angle, length, width, *_ in (building["box"] for building in read_json(file)["buildings"]
                                                if not building.get("walkIn")):
             if max(length, width) < STATUE:

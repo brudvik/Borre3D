@@ -1,0 +1,28 @@
+# Sources for the houses around Granly
+
+The houses are in `data/granly`, and what is drawn by hand is in `src/granly`. The school itself and its grounds from May
+1960 are in `pipeline/config/granly.json`, and are told of in `SOURCES.md`.
+
+## Pictures
+
+- Widerøe's oblique colour photos of 19 July 1960, in the public domain, at the National Library: 002588 (Granlyveien,
+  Tveitenveien and the bus factory from the south-east), 002589 (the school, the stone works and Strømsveien from the
+  south-east), 002603 (the crossing of Granlyveien and Strømsveien), 002604 and 002605 (the houses further south).
+- The vertical aerial photo of 18 May 1964 (©norgeibilder.no) gives the place, the size and the shape of the roof of
+  every house, and what had changed since 1960.
+- The cameras of 002588, 002589 and 002603 were fitted to the ridges of houses in the photo of 1964. Most of them are
+  within a metre, so the photos also give the heights.
+- The addresses are from Kartverket's register of today.
+
+## The shop at Strømsveien 27 (GRANLY-001)
+
+- Gjengangeren, 13 November 1961, p. 1: the building council deals with an extension with shop and office.
+- Gjengangeren, 1 October 1962, p. 7: the advertisement of the day the grocery opened, with address and telephone.
+- Gjengangeren, 7 January 1963, p. 4: the owner has shops at Tveiten and at Røre.
+- Gjengangeren, 10 March 1964, p. 3, and 25 March 1964, p. 3: twelve shops may sell beer of class II.
+- Gjengangeren, 8 April 1965, p. 3: a telephone kiosk is to stand by the shop. 12 May 1966, in Tønsbergs Blad, p. 6: a
+  news stand is allowed. Both came later than the day the model shows, and are left out.
+- OpenStreetMap (ODbL) still has a shop in the same house, which is how it was found.
+
+No picture of the shop from the 1960s was found. The house is as in 1960, with the size and the roof of 1964. The front, the
+sign, the canopy and everything inside are assumed.
