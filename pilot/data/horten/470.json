@@ -1,0 +1,73 @@
+{
+  "id": "HORTEN-470",
+  "title": "Sigurds gate 3, hus med valmtak i Sigurds gate",
+  "facts": ["Hus med valmtak og gruset innkjørsel i bue fra Sigurds gate"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Sigurds gate 3",
+  "property": "20/133",
+  "buildings": [
+    {
+      "box": [758.4, 2031.4, 0.48, 9.6, 9, 4, 6.8],
+      "shape": "hip",
+      "wall": "#dfd5b6",
+      "roof": "#a89f94",
+      "parts": {
+        "chimneys": [[0, -0.1, "brick"]],
+        "boarded": true,
+        "plinth": 0.6,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.2, 1.2, 1.8, 1.35],
+          ["F", 0.62, 1.35, 1.15, 1.25],
+          ["F", 0.86, 1.35, 1.15, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["D", 0.5, 0.6, 0.95, 2.05, "#7a5632"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [746, 2034.6, 0.5, 5.4, 3.4, 2.2, 2.7],
+      "shape": "gable",
+      "wall": "#8a4a40",
+      "roof": "#8f8a84",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "gone": [[770.5, 2026.5]]
+  }
+}
