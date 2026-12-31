@@ -1,0 +1,101 @@
+{
+  "id": "BORRE-090",
+  "title": "Bolighus",
+  "facts": [
+    "Høy, hvit villa med valmtak av rødbrun tegl, to piper og en liten ark på hver ende",
+    "Den lave utbygningen ved hjørnet er kledd med plater. Plass og størrelse er rettet etter dagens kart og flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Widerøes fargebilde nr. 2595 fra 1960",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes fargebilder nr. 2594 og 2595 fra 19. juli 1960",
+    "Widerøes fargefoto nr. 136524 fra 14. juli 1964 (Nasjonalbiblioteket)",
+    "Widerøes fargefoto nr. 185173 fra 14. juli 1968 (Nasjonalbiblioteket)",
+    "Dagens bygningsomriss (OpenStreetMap)"
+  ],
+  "missing": [
+    "Hvem som bodde her rundt 1960",
+    "Når huset ble bygd",
+    "Bilder fra bakken",
+    "Sidene mot nord og vest"
+  ],
+  "basis": "photo",
+  "address": "Fogdeveien 6",
+  "property": "13/17",
+  "buildings": [
+    {
+      "box": [-152.4, -85.2, 1.06, 12.8, 7.6, 6.88, 9.9],
+      "shape": "hip",
+      "wall": "white",
+      "roof": "redBrown",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.75,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -6,
+            "to": -2.5,
+            "out": 1.6,
+            "floor": 0.55,
+            "high": 4.1,
+            "low": 3.1,
+            "roof": "gable",
+            "wall": "#b5aea6",
+            "roofColour": "#a9a39c",
+            "sheet": true,
+            "features": [
+              ["X", 0.55, 0.65, 2, 0.75, "#8f8a80"],
+              ["G", 0.55, 1.45, 1.95, 1.35]
+            ]
+          }
+        ],
+        "dormers": [
+          {
+            "face": "g",
+            "at": 0.5,
+            "width": 2,
+            "sill": 7.7,
+            "eave": 8.7,
+            "ridge": 9.3,
+            "shape": "lean",
+            "roofColour": "#b9bcc0",
+            "features": [["F", 0.5, 7.85, 1.1, 0.75]],
+            "back": true
+          }
+        ],
+        "chimneys": [
+          [-1.4, 0, "brick"],
+          [1.6, 0, "brick"]
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["S", 0.16, 4.4, 1.5, 1.7],
+          ["S", 0.5, 4.4, 1.5, 1.7],
+          ["S", 0.86, 4.4, 1.5, 1.7],
+          ["S", 0.5, 1.3, 1.7, 1.8],
+          ["S", 0.86, 1.3, 1.7, 1.8],
+          ["K", 0.47, 0.15, 0.8, 0.4],
+          ["K", 0.84, 0.15, 0.8, 0.4]
+        ],
+        "g-1": [
+          ["S", 0.42, 4.4, 1.3, 1.7],
+          ["S", 0.42, 1.2, 1.3, 1.8]
+        ],
+        "g1": [
+          ["S", 0.5, 4.4, 1.3, 1.7],
+          ["S", 0.5, 1.2, 1.3, 1.8]
+        ],
+        "l-1": [
+          ["S", 0.14, 4.4, 1.3, 1.7],
+          ["S", 0.5, 4.4, 1.1, 1.5],
+          ["S", 0.86, 4.4, 1.3, 1.7],
+          ["S", 0.14, 1.3, 1.3, 1.8],
+          ["B", 0.5, 0.6],
+          ["S", 0.86, 1.3, 1.3, 1.8]
+        ]
+      }
+    }
+  ]
+}
