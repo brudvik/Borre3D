@@ -1,0 +1,71 @@
+{
+  "id": "HORTEN-467",
+  "title": "Sverres gate 12, hus med valmtak ved Sverres gate",
+  "facts": [
+    "Lyst hus med grått valmtak. Bare det ene hjørnet er med på bildet fra 1960",
+    "En bred, gruset oppkjørsel deler tomta fra naboen"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002509",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Det meste av veggene. Bare et hjørne er med på bildet"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Sverres gate 12",
+  "property": "20/160",
+  "buildings": [
+    {
+      "box": [732.4, 2066, 0.78, 9.8, 9.2, 3.8, 7],
+      "shape": "hip",
+      "wall": "#e6e3d6",
+      "roof": "#7f7d7c",
+      "parts": {
+        "chimneys": [[0, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -3.4,
+            "to": 0.6,
+            "out": 3.4,
+            "high": 3.4,
+            "low": 2.8,
+            "roof": "lean",
+            "features": [["D", 0.5, 0.4, 0.9, 2, "#7a5632"]]
+          }
+        ],
+        "boarded": true,
+        "plinth": 0.6,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.25, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "gone": [[718.5, 2071.5]]
+  },
+  "replaces": [[737.1, 2061.5]]
+}
