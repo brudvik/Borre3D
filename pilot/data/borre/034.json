@@ -3,15 +3,18 @@
   "title": "Uthus ved gravkapellet",
   "facts": [
     "Lite hus like øst for gravkapellet, med valmtak og rødbrun tegl som på kapellet. Taket er målt i flyfotoet fra mai 1964 og i et fargefoto fra juli 1963",
-    "Trær skjuler veggene på alle bildene. Fargen og dørene er antatt"
+    "Veggene er hvite og glatte som mur i et skråfoto fra 24. juni 1959. Det viser sør- og østveggen, og ingen dører eller vinduer der",
+    "Øst for huset viser flyfotoet fra mai 1964 to lange, mørke jordstykker, trolig en kjøkkenhage. Døra og vinduet i vest er antatt"
   ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
-    "Widerøes fargefoto nr. 115415 fra 20. juli 1963 (Nasjonalbiblioteket)"
+    "Widerøes skråfoto nr. 128832 fra 24. juni 1959 og fargefoto nr. 115415 fra 20. juli 1963 (Nasjonalbiblioteket)"
   ],
   "missing": [
     "Hva bygningen ble brukt til, og om den hørte til kirkegården",
     "Når den ble bygd",
+    "Hva den lange, mørke stripa på østveggen i 1959 var. Den er ikke tegnet",
+    "Hvem som dyrket i hagen, og hva",
     "Bilder fra bakken"
   ],
   "basis": "photo",
@@ -22,6 +25,7 @@
       "wall": "white",
       "roof": "#6f463b",
       "isOutbuilding": true,
+      "parts": { "lower": { "to": 2.7, "colour": "#e9e6dc", "kind": 5 } },
       "walls": {
         "l1": [],
         "l-1": [

@@ -36,6 +36,9 @@ What the model shows of the church, outside and inside, where it is from, and wh
   of the hall, 3.6 m, is worked out from the perspective. That all this was the same in 1964 is assumed.
 - The small house beside it (BORRE-034) has a hipped roof with the same tiles in 115415. The outline is from the aerial
   photo of 1964: 9.1 x 5.5 m at the eaves, and not 7 x 3.2 m as it was drawn. What it was used for is not known.
+  Its walls are smooth and white in 128832 (24 June 1959), and its south and east side have no doors or windows. A long, dark
+  strip on the east wall, 1.3 m above the ground, is not explained, and not drawn. The door in the west is assumed.
+- East of it the photo of 1964 shows two long, dark strips of ground, 4 m wide. They are drawn as a kitchen garden.
 - Looked for without luck: the year, the architect, and older photos from the ground, in the newspapers of the National
   Library, Borreminne, Hortenleksikon and the National Museum.
 
