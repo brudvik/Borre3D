@@ -2,52 +2,36 @@
   "id": "HORTEN-182",
   "title": "Central Hotell, Storgata 45",
   "facts": [
-    "Lyseblå murgård i fire etasjer med hotell og restaurant, på hjørnet av Falsens gate. «Central» sto i hvite bokstaver over inngangen",
-    "Taket mot Storgata ble hevet i 1955, og i 1961 ble det innredet rom på loftet",
-    "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
+    "Lyseblå murgård i fire etasjer med hotell og restaurant, på hjørnet av Falsens gate. «Central» sto i hvite bokstaver over inngangen, og «Hotel» på veggen over",
+    "Navnet er kjent fra 1927. Grand Hotell overtok 1. februar 1958. I første etasje lå kafeteriaen Bagatelle fra mai 1960. 17. mai 1964 åpnet den klokken 9",
+    "Taket mot Storgata og Falsens gate ble hevet i 1955, og i 1961 ble det innredet rom for de ansatte på loftet. Øverst på begge sider henger små, hvite balkonger",
+    "Tegnet etter Widerøes fargefoto fra 1960, og målt i flyfotoet fra mai 1964"
   ],
   "sources": [
     "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/4e35b7983ae90990184e43cf294bf42a)",
-    "Gjengangeren 18. august 1955, 19. april 1961 og 11. juni 1964 (nb.no)",
+    "Gjengangeren 1. februar 1927, 18. august 1955, 22. januar 1958, 13. februar 1960, 13. juni 1961 og 11. juli 1964 (nb.no)",
     "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
   ],
   "missing": [
     "Når huset ble bygd",
+    "Om Bagatelle hadde et eget skilt. Det er ikke funnet noe bilde av det",
+    "Hva som sto med falmede bokstaver på sørveggen",
     "Nord- og vestsiden er antatt"
   ],
   "basis": "drawn",
   "buildings": [
     {
-      "box": [
-        1522.9,
-        3389.9,
-        1.187,
-        18.8,
-        11,
-        13.2,
-        15.6
-      ],
+      "box": [1522.9, 3389.9, 1.187, 18.8, 11, 13.2, 15.6],
       "shape": "hip",
       "wall": "#b6c5d0",
       "roof": "#98958f",
       "street": "l1",
       "parts": {
         "chimneys": [
-          [
-            -4,
-            1,
-            "brick"
-          ],
-          [
-            -1,
-            1,
-            "brick"
-          ],
-          [
-            3,
-            1,
-            "brick"
-          ]
+          [-5.7, -0.7, "brick"],
+          [-2.1, -0.7, "brick"],
+          [2.8, -0.7, "brick"],
+          [4.1, -0.7, "brick"]
         ],
         "wallKind": 5,
         "plinth": 1.7,
@@ -55,210 +39,53 @@
         "fronts": {
           "l1": {
             "floors": [
-              [
-                1.9,
-                2.8,
-                1.9,
-                [
-                  3.1,
-                  12.1,
-                  16.3
-                ]
-              ],
-              [
-                5.8,
-                1.9,
-                1.9,
-                [
-                  3.1,
-                  8.8,
-                  12.1,
-                  16.3
-                ]
-              ],
-              [
-                8.8,
-                1.9,
-                1.9,
-                [
-                  3.1,
-                  8.8,
-                  12.1,
-                  16.3
-                ]
-              ],
-              [
-                11.5,
-                1.1,
-                1,
-                [
-                  1.8,
-                  4,
-                  8.3,
-                  10.6,
-                  12.8,
-                  16
-                ]
-              ]
+              [2.35, 1.95, 1.75, [3.3, 12.2, 16.4]],
+              [5.5, 1.95, 1.75, [3.3, 12.2, 16.4]],
+              [8.65, 1.95, 1.75, [3.3, 12.2, 16.4]],
+              [5.5, 1.95, 1.35, [8.9]],
+              [8.65, 1.95, 1.35, [8.9]],
+              [11.95, 0.95, 1, [1.95, 4.1, 8.9, 11.1, 13.2, 16.2]],
+              [0.45, 0.45, 0.75, [2.6, 4.8, 6.7, 12.9, 15.9]]
             ],
             "frame": "#efebe0",
             "shop": {
               "high": 2.9,
               "wood": "#5a2f28",
-              "openings": [
-                [
-                  "D",
-                  7.9,
-                  9.7
-                ]
-              ]
+              "openings": [["D", 7.9, 9.7]]
             },
-            "canopies": [
-              [
-                7.3,
-                10.4,
-                3.05,
-                1.2,
-                "#dfe3e4"
-              ]
-            ],
+            "canopies": [[7.3, 10.4, 3.05, 1.2, "#dfe3e4"]],
             "signs": [
-              [
-                "CENTRAL",
-                7.3,
-                10.6,
-                3.3,
-                0.6,
-                null,
-                "#f1eee6",
-                "plain"
-              ],
-              [
-                "HOTEL",
-                7.8,
-                9.9,
-                4.5,
-                0.5,
-                null,
-                "#efe6c4",
-                "plain"
-              ]
+              ["CENTRAL", 7.3, 10.6, 3.3, 0.6, null, "#f1eee6", "plain"],
+              ["HOTEL", 7.8, 9.9, 4.5, 0.5, null, "#efe6c4", "plain"]
             ]
           },
           "g-1": {
             "floors": [
-              [
-                0.9,
-                3,
-                1.1,
-                [
-                  8.4
-                ]
-              ],
-              [
-                2.8,
-                1.9,
-                1.9,
-                [
-                  4.4
-                ]
-              ],
-              [
-                6,
-                1.1,
-                0.9,
-                [
-                  8.4
-                ]
-              ],
-              [
-                5.8,
-                1.9,
-                1.9,
-                [
-                  4.4
-                ]
-              ],
-              [
-                9,
-                1.1,
-                0.9,
-                [
-                  8.4
-                ]
-              ],
-              [
-                8.8,
-                1.9,
-                1.9,
-                [
-                  4.4
-                ]
-              ]
+              [2.1, 2.2, 1.4, [2.9]],
+              [5.3, 2.2, 1.4, [2.9]],
+              [8.5, 2.2, 1.4, [2.9]],
+              [2.8, 1.15, 0.95, [8]],
+              [5.95, 1.15, 0.95, [8]],
+              [9.1, 1.15, 0.95, [8]],
+              [0.45, 0.45, 0.75, [2.9]]
             ],
-            "frame": "#efebe0"
+            "frame": "#efebe0",
+            "balconies": [[3.6, 11.2, 2.1, "#eeeadf"]]
           },
           "g1": {
             "floors": [
-              [
-                1.9,
-                2.8,
-                1.9,
-                [
-                  3,
-                  7.6
-                ]
-              ],
-              [
-                5.8,
-                1.9,
-                1.9,
-                [
-                  3,
-                  7.6
-                ]
-              ],
-              [
-                8.8,
-                1.9,
-                1.9,
-                [
-                  3,
-                  7.6
-                ]
-              ]
+              [2.35, 1.95, 1.75, [3, 7.6]],
+              [5.5, 1.95, 1.75, [3, 7.6]],
+              [8.65, 1.95, 1.75, [3, 7.6]]
             ],
-            "frame": "#efebe0"
+            "frame": "#efebe0",
+            "balconies": [[2, 11.2, 2.1, "#eeeadf"]]
           },
           "l-1": {
             "floors": [
-              [
-                1.0,
-                2.8,
-                1.05,
-                [
-                  12,
-                  16
-                ]
-              ],
-              [
-                5.8,
-                1.5,
-                1.05,
-                [
-                  12,
-                  16
-                ]
-              ],
-              [
-                8.8,
-                1.5,
-                1.05,
-                [
-                  12,
-                  16
-                ]
-              ]
+              [1.0, 2.8, 1.05, [12, 16]],
+              [5.8, 1.5, 1.05, [12, 16]],
+              [8.8, 1.5, 1.05, [12, 16]]
             ],
             "frame": "#efebe0"
           }
@@ -266,96 +93,30 @@
       }
     },
     {
-      "box": [
-        1513.6,
-        3390.7,
-        1.187,
-        13,
-        7.4,
-        12,
-        14.4
-      ],
+      "box": [1513.6, 3390.7, 1.187, 13, 7.4, 12, 14.4],
       "shape": "gable",
       "wall": "#b6c5d0",
-      "roof": "#6d4f48",
+      "roof": "#5d3f3c",
       "parts": {
-        "chimneys": [
-          [
-            1,
-            1,
-            "brick"
-          ]
-        ],
+        "chimneys": [[1, 1, "brick"]],
         "wallKind": 5,
         "plinth": 1.7,
         "plinthColour": "#a39b8b",
         "fronts": {
           "g-1": {
             "floors": [
-              [
-                1.1,
-                2.8,
-                1.8,
-                [
-                  2.2,
-                  5.6
-                ]
-              ],
-              [
-                5.8,
-                1.8,
-                1.1,
-                [
-                  2.2,
-                  5.6
-                ]
-              ],
-              [
-                8.8,
-                1.8,
-                1.1,
-                [
-                  5.6
-                ]
-              ]
+              [2.3, 2.1, 1, [5.6]],
+              [5.4, 2.1, 1, [5.6]],
+              [8.6, 2.1, 1, [5.6]],
+              [9.5, 0.9, 0.55, [2.1]]
             ],
             "frame": "#efebe0"
           },
           "l-1": {
             "floors": [
-              [
-                1.0,
-                2.8,
-                1.05,
-                [
-                  2,
-                  5,
-                  8,
-                  11
-                ]
-              ],
-              [
-                5.8,
-                1.5,
-                1.05,
-                [
-                  2,
-                  5,
-                  8,
-                  11
-                ]
-              ],
-              [
-                8.8,
-                1.5,
-                1.05,
-                [
-                  2,
-                  5,
-                  8,
-                  11
-                ]
-              ]
+              [1.0, 2.8, 1.05, [2, 5, 8, 11]],
+              [5.8, 1.5, 1.05, [2, 5, 8, 11]],
+              [8.8, 1.5, 1.05, [2, 5, 8, 11]]
             ],
             "frame": "#efebe0"
           },

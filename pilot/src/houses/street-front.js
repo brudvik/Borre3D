@@ -10,24 +10,40 @@ import { raiseStairTower } from './stair-tower.js';
 import { STEP_STONE, drawAwning, drawShop, hangShopSign } from './street-shops.js';
 
 /**
- * An iron balcony on consoles, with a door behind it.
+ * The bars of an iron balcony.
+ *
+ * @param {Function} box - from drawingBoard
+ * @param {number[]} place - from, to, the height of the floor, and how far it stands out
+ * @param {THREE.Material} iron - of the bars
+ */
+function addBars(box, [a, b, floor, out], iron) {
+  box(a, b, floor + 0.95, floor + 1, 0.05, iron, out);
+  for (const end of [a, b]) box(end - 0.02, end + 0.02, floor + 0.95, floor + 1, out, iron, out / 2);
+  const count = Math.round((b - a) / 0.16);
+  for (let i = 0; i <= count; i++) {
+    const bar = a + ((b - a) * i) / count;
+    box(bar - 0.012, bar + 0.012, floor, floor + 0.95, 0.024, iron, out);
+  }
+}
+
+/**
+ * A balcony on consoles, with a door behind it.
  *
  * @param {Object} board - from drawingBoard
- * @param {number[]} balcony - middle, height of its floor, and width
+ * @param {Array} balcony - middle, height of its floor, and width, and for one that is closed in front, its colour.
+ *   Otherwise it has bars of iron
  */
-function hangBalcony({ house, box }, [at, floor, wide]) {
+function hangBalcony({ house, box }, [at, floor, wide, colour]) {
   const iron = house.darkMat;
   const [a, b, out] = [at - wide / 2, at + wide / 2, 0.95];
   box(a, b, floor - 0.14, floor, out, STEP_STONE, out / 2);
   for (const end of [a + 0.3, b - 0.3])
     box(end - 0.07, end + 0.07, floor - 0.5, floor - 0.14, 0.5, house.trim, 0.25);
-  box(a, b, floor + 0.95, floor + 1, 0.05, iron, out);
-  for (const end of [a, b]) box(end - 0.02, end + 0.02, floor + 0.95, floor + 1, out, iron, out / 2);
-  const count = Math.round(wide / 0.16);
-  for (let i = 0; i <= count; i++) {
-    const bar = a + (wide * i) / count;
-    box(bar - 0.012, bar + 0.012, floor, floor + 0.95, 0.024, iron, out);
-  }
+  if (colour) {
+    const closed = paint(colour);
+    box(a, b, floor - 0.1, floor + 0.95, 0.07, closed, out);
+    for (const end of [a, b]) box(end - 0.035, end + 0.035, floor - 0.1, floor + 0.95, out, closed, out / 2);
+  } else addBars(box, [a, b, floor, out], iron);
   box(at - 0.62, at + 0.62, floor, floor + 2.45, 0.07, house.frameMat, 0.03);
   box(at - 0.48, at + 0.48, floor + 0.15, floor + 2.3, 0.05, windowMaterial(), 0.06);
 }
