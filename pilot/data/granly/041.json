@@ -1,0 +1,73 @@
+{
+  "id": "GRANLY-041",
+  "title": "Nytt hus i skogkanten, Granlyveien",
+  "facts": [
+    "Et bredt hus med lavt tak som kom mellom 1960 og 1964, med et lite uthus bak",
+    "Huset har ingen adresse i dagens register"
+  ],
+  "sources": ["Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage"],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Akkurat når huset ble bygd",
+    "Vegger, vinduer og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "buildings": [
+    {
+      "box": [632.1, 1711.5, 1.316, 9.6, 10.7, 3.2, 6.4],
+      "shape": "gable",
+      "wall": "#c9bd9a",
+      "roof": "#8f8c86",
+      "parts": {
+        "plinth": 0.4,
+        "chimneys": [[0.3, 0.4, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.2, 1.0, 1.9, 1.4],
+          ["F", 0.5, 1.2, 1.2, 1.25],
+          ["F", 0.8, 1.2, 1.2, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["D", 0.5, 0.45, 0.95, 2.05, "#7a5632"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["G", 0.3, 1.0, 1.9, 1.4],
+          ["F", 0.72, 1.2, 1.2, 1.25]
+        ]
+      },
+      "from": "1964-05-18"
+    },
+    {
+      "box": [623.5, 1720.5, -0.327, 5.5, 4.1, 2.4, 3],
+      "shape": "gable",
+      "wall": "#d5d1c4",
+      "roof": "#8f8b82",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["L", 0.5, 0.05, 2.1, 1.95]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      },
+      "from": "1964-05-18"
+    }
+  ],
+  "garden": {
+    "gone": [[605.5, 1720.5]]
+  }
+}
