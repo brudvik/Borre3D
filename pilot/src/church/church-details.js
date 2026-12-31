@@ -4,7 +4,7 @@
 import { linearColour, paint, standardMaterial } from '../core/materials.js';
 import { CHURCH_WINDOWS, paneOutline } from './rooms/church-plan.js';
 import { paneGeometry } from './rooms/church-glass.js';
-import { flatWall } from './rooms/church-shapes.js';
+import { flatWall, tube } from './rooms/church-shapes.js';
 
 /**
  * The three windows face south and hold Sverre Pettersen's stained glass from 1927; the north wall
@@ -37,21 +37,20 @@ export function addStainedGlass(churchGlassMap, addPart, wood, block) {
 }
 
 /**
- * The trace of the bricked-up door in the south wall.
+ * The trace of the bricked-up door in the south wall. In 1952 and 1964 only a thin line of its arch showed through the
+ * whitewash: from the top and down the east side, and hardly at all in the west.
  *
  * @param {Function} addPart - adds a part to the church
+ * @param {THREE.Material} plaster - of the walls
  */
-export function addBrickedDoor(addPart) {
-  const q = new THREE.Shape();
-  q.moveTo(-1.1, -1);
-  q.lineTo(1.1, -1);
-  q.lineTo(1.1, 2.3);
-  q.absarc(0, 2.3, 1.1, 0, Math.PI, false);
-  const o = addPart(
-    new THREE.ExtrudeGeometry(q, { depth: 0.05, bevelEnabled: false }),
-    standardMaterial({ color: linearColour('#dcd9ce'), kind: 5, roughness: 0.95 }),
+export function addBrickedDoor(addPart, plaster) {
+  const points = [];
+  for (let turn = -0.15; turn < 2.3; turn += 0.15)
+    points.push([-3.45 + Math.cos(turn) * 1.1, 2.3 + Math.sin(turn) * 1.1, 6.995]);
+  addPart(
+    tube(points, (share) => 0.032 * Math.sin(Math.PI * share) ** 0.5 + 0.002, 6, 36),
+    plaster,
   );
-  o.position.set(-3.45, 0, 6.99);
 }
 
 /**
@@ -70,24 +69,4 @@ export function addChurchChimneys(block) {
     block(x, high + 0.04, b, size + 0.12, 0.09, size + 0.12, white);
     block(x, high + 0.1, b, size - 0.3, 0.04, size - 0.3, dark);
   }
-}
-
-/**
- * The rougher plaster low on the west part of the south wall, as in photos from the 1950s.
- *
- * @param {Function} addPart - adds a part to the church
- */
-export function addRoughPlaster(addPart) {
-  const patch = [
-    [-9.45, -1],
-    [-0.6, -1],
-    [-1.3, 1.2],
-    [-3.6, 2.6],
-    [-6.2, 4.6],
-    [-9.45, 6.1],
-  ];
-  addPart(
-    flatWall('l', 7.02, patch),
-    standardMaterial({ color: linearColour('#c9c6bb'), kind: 4, roughness: 1 }),
-  );
 }

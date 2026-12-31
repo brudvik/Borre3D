@@ -1,12 +1,13 @@
 /**
  * @file Small things on the outside of Borre church: the round window and the hatches, the two doors on the south side,
- * the ends of the rafters, and the lightning conductor.
+ * the iron in the wall, and the lightning conductor.
  *
  * Drawn after a photo from 1950 (Riksantikvaren, A078-0005), two postcards from 1952 (Mittet 112 and 113), and measured
  * in Widerøe 141623 and 115415 from 1963.
  */
 import { createBuilder } from '../core/builder.js';
 import { paint, standardMaterial } from '../core/materials.js';
+import { buildEaves } from './church-eaves.js';
 import { buildPortal } from './church-portal.js';
 import { ROUND_WINDOW, SACRISTY_PANE, churchPlace } from './rooms/church-plan.js';
 import { archOutline, circleOutline, flatWall, reveal } from './rooms/church-shapes.js';
@@ -95,32 +96,14 @@ function southDoors(build) {
 }
 
 /**
- * The ends of the rafters under the eaves, the irons in the wall, and the wire that leads lightning to the ground.
+ * The iron in the wall, and the wire that leads lightning to the ground.
  *
  * @param {Object} build - builder from createBuilder
  */
-function eavesAndIrons(build) {
-  const [tarred, iron] = [paint('#2b2320'), paint('#3a3a3a')];
-  for (const [from, to, middle, half, eaves, slope, reach] of [
-    [-9.2, 10, 0, 7, 7.2, 0.94, 0.66],
-    [-15.6, -9.9, -0.2, 3.3, 5.6, 0.79, 0.47],
-  ]) {
-    const count = Math.round((to - from) / 0.96);
-    for (let i = 0; i <= count; i++)
-      for (const e of [-1, 1])
-        build.box(
-          0.13,
-          0.15,
-          reach / Math.cos(Math.atan(slope)),
-          tarred,
-          from + ((to - from) * i) / count,
-          eaves - (reach / 2) * slope - 0.2,
-          middle + e * (half + reach / 2),
-          e * Math.atan(slope),
-        );
-  }
-  build.box(0.025, 6.6, 0.025, iron, 2.1, 0, 7.03);
-  build.box(0.05, 0.6, 0.03, iron, -9.2, 5.5, 7.02);
+function wallIrons(build) {
+  const iron = paint('#3a3a3a');
+  build.box(0.025, 6.2, 0.025, iron, 2.1, 0, 7.03);
+  build.box(0.05, 0.6, 0.03, iron, -9.2, 5.4, 7.02);
 }
 
 /**
@@ -135,6 +118,7 @@ export function buildChurchOpenings(plaster) {
   porchWindows(build, plaster);
   gableOpenings(build);
   southDoors(build);
-  eavesAndIrons(build);
+  buildEaves(build, plaster);
+  wallIrons(build);
   build.finish();
 }

@@ -30,6 +30,12 @@ What the model shows of the church, outside and inside, where it is from, and wh
   from 1927 too. The depth of the niche is estimated.
 - The round window, the small square hole, the window with small panes in the west gable, the pale hatch in the gable of
   the sacristy, the rafter ends and the lightning conductor are in Mittet's postcards 112 and 113 (1952).
+- **Under the eaves** of the nave and the porch there is a dark beam on the wall, with the ends of the tie beams on it and
+  white wall between them. They are in the slide from 1964 (PA_AMO_1_115) and in Mittet 113 (1952). The rafters outside
+  are curved like an S in photographs from 2026, and it is assumed that they were then too. Neither the postcards from
+  1952 nor the slide from 1974 (2_339) shows any on the chancel and the sacristy, so there are none.
+- **The south wall** is evenly white in 1964. The model had a rougher and darker field in the west before, and it is gone.
+  Of the bricked-up door only a thin line of the arch shows, as in 1952 and 1964.
 - The timber framing in the west gable is measured in photos by Wilse from after 1927, the east gables in 115415, and both
   chimneys in Widerøe 128832 (1959). Colours are checked against 115415 and a slide from the late 1960s, which has faded
   towards pink.

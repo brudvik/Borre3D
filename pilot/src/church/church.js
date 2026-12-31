@@ -1,7 +1,7 @@
 /**
  * @file Borre church: walls, roofs and doors.
  */
-import { addBrickedDoor, addChurchChimneys, addRoughPlaster, addStainedGlass } from './church-details.js';
+import { addBrickedDoor, addChurchChimneys, addStainedGlass } from './church-details.js';
 import { addPorchGable, addRoofBoards, addTimberFraming } from './church-gables.js';
 import { buildChurchOpenings } from './church-openings.js';
 import {
@@ -142,7 +142,6 @@ export function buildChurch(churchGlassMap) {
     east: 'none',
   });
   addTimberFraming(addPart);
-  addRoughPlaster(addPart);
   const block = (x, y, b, sx, sy, sz, mat) => {
       const o = addPart(new THREE.BoxGeometry(sx, sy, sz), mat);
       o.position.set(x, y, -b);
@@ -152,7 +151,7 @@ export function buildChurch(churchGlassMap) {
   addChurchChimneys(block);
   addPorchGable(addPart, block);
   addStainedGlass(churchGlassMap, addPart, wood, block);
-  addBrickedDoor(addPart);
+  addBrickedDoor(addPart, wallMat);
   buildChurchOpenings(wallMat);
   // the ridge turret sits in the middle of the nave; the spire goes from square to octagon
   const tx = 0.5;
