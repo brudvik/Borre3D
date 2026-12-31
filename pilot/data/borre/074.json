@@ -1,0 +1,34 @@
+{
+  "id": "BORRE-074",
+  "title": "Uthus",
+  "facts": [
+    "Rødt uthus uten vinduer mot sør. Taket var grønt i 1960 og nesten grått på fargebildet fra juli 1964"
+  ],
+  "sources": [
+    "Widerøes fargebilde nr. 2595 fra 1960",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes flyfoto nr. 141623 fra 27. august 1963 (Nasjonalbiblioteket)",
+    "Widerøes fargebilder nr. 2594 og 2595 fra 19. juli 1960",
+    "Widerøes fargefoto nr. 136524 fra 14. juli 1964 (Nasjonalbiblioteket)"
+  ],
+  "missing": ["Hva bygningen ble brukt til", "Når den ble bygd"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-104.9, -114.6, 0.97, 6.2, 3.6, 2.44, 3.07],
+      "shape": "gable",
+      "wall": "red",
+      "roof": "#8f9a92",
+      "isOutbuilding": true,
+      "parts": {
+        "wallColour": "#742d38"
+      },
+      "walls": {
+        "l1": [],
+        "g-1": [],
+        "g1": [["D", 0.5, 0.05]],
+        "l-1": [["k", 0.5, 1.3]]
+      }
+    }
+  ]
+}
