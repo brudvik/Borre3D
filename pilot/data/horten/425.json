@@ -1,0 +1,87 @@
+{
+  "id": "HORTEN-425",
+  "title": "Båhusveien 14, vinrødt hus i to etasjer",
+  "facts": [
+    "Vinrødt trehus i to etasjer med lyst tak, hvite vinduer og hvit grunnmur",
+    "Blomsterbedet langs veggen sto i blomst i juli 1960, og klesvasken hang ved hjørnet mot veien"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002509",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Båhusveien 14",
+  "property": "20/189",
+  "buildings": [
+    {
+      "box": [831.2, 2070.2, 1.09, 10.6, 8.6, 6.1, 8.4],
+      "shape": "gable",
+      "wall": "#7d2f3a",
+      "roof": "#b9b7ab",
+      "parts": {
+        "plinth": 0.7,
+        "plinthColour": "#dedcd2",
+        "chimneys": [],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.25, 1.3, 1.8, 1.35],
+          ["F", 0.83, 1.3, 1.3, 1.3],
+          ["G", 0.25, 4, 1.8, 1.3],
+          ["F", 0.83, 4, 1.3, 1.3]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["F", 0.2, 3.9, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1.15, 1.25],
+          ["F", 0.8, 3.9, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.3, 3.9, 1.15, 1.25],
+          ["F", 0.7, 3.9, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.27, 1.3, 1, 1.25],
+          ["F", 0.75, 1.3, 0.9, 1.25],
+          ["F", 0.27, 4, 1, 1.25],
+          ["F", 0.75, 4, 0.9, 1.25],
+          ["k", 0.55, 6.3, 0.6, 0.7]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "washing": [[838.2, 2079.8, 0.4]],
+    "fences": [
+      [
+        [
+          [806.8, 2059.4],
+          [822.2, 2091]
+        ],
+        "rail",
+        0.8,
+        null,
+        "#8e4348"
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 847.4, 2072.0, 4.0],
+      ["appleInBloom", 845.6, 2066.6, 4.0],
+      ["appleInBloom", 840.3, 2062.6, 4.0]
+    ],
+    "gone": [[839.5, 2059.5]]
+  }
+}
