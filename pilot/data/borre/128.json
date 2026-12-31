@@ -1,0 +1,37 @@
+{
+  "id": "BORRE-128",
+  "title": "Uthus",
+  "facts": [
+    "Lavt, rødt uthus med lyst tak, som er flekkete av rust eller mose på fargebildet",
+    "Sto tett ved veien. Portene mot veien er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes fargebilder nr. 2594 og 2595 fra 19. juli 1960",
+    "Dagens bygningsomriss (OpenStreetMap)"
+  ],
+  "missing": ["Hva bygningen ble brukt til", "Når den ble bygd", "Bilder fra bakken"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-317.5, 38.5, -0.018, 11.0, 6.0, 2.5, 3.6],
+      "shape": "gable",
+      "wall": "red",
+      "roof": "lightGrey",
+      "isOutbuilding": true,
+      "walls": {
+        "l1": [
+          ["k", 0.3, 1.3],
+          ["k", 0.7, 1.3]
+        ],
+        "l-1": [
+          ["L", 0.25, 0.05, 2.3, 1.9],
+          ["L", 0.6, 0.05, 2.3, 1.9],
+          ["D", 0.87, 0.05]
+        ],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ]
+}
