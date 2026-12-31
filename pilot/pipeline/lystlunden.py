@@ -10,8 +10,8 @@ from scipy.spatial import cKDTree
 
 from .files import read_config, read_json, write_json, write_jpeg
 from .gravestones import find_graves
-from .horten_streets import town_streets
-from .horten_town import photo_colours
+from .horten_streets import town_config, town_streets
+from .horten_town import LAWN, TOWN_LAWN, UP_TO_PATH, mow, paint_lawns, photo_colours
 from .lystlunden_terrain import AREA, canal_banks, lystlunden_ground
 from .paths import AERIAL_SCREENSHOTS, DATA
 from .raster import Canvas, blur, noise, smooth_line
@@ -27,12 +27,10 @@ FINE = 1.25  # the same around the stadium
 SCALE = 2  # pixels for each metre of the pictures
 PALE_GROUND = 176  # in the photo, open ground lighter than this is bare
 SHADOW = -.45, .6  # metres of shadow to the east and north for each metre of height
-MOWN = .2  # in the blue channel, where the page draws short grass
 GREY = np.array([138, 127, 120], "f4")  # Lab. The page paints gravel grey where the ground is bluer than it is red
 CLAY = np.array([136, 155, 157], "f4")
 COAL = np.array([44, 127, 124], "f4")
 PITCH = np.array([150, 130, 138], "f4")  # the gravel pitch, pale in the colour photos of 1969 and 1970
-LAWN = np.array([116, 114, 148], "f4")
 FOREST_FLOOR = np.array([84, 124, 142], "f4")
 SEA_FLOOR = np.array([112, 126, 136], "f4")
 GRAVES = np.array([126, 124, 140], "f4")
@@ -95,8 +93,8 @@ def _mask(config, tile, roads):
     yards += [canvas.polygon(outer) * (1 - canvas.polygon(grass)), bank_masks(canvas, config["stadium"])]
     for yard in yards:
         channels[..., 2] = np.maximum(channels[..., 2], edge_distance(yard, SCALE))
-    mown = canvas.draw_polygons([grass, *config["mown"]]) > 127
-    channels[mown & (channels[..., 1:].max(-1) < .3), 0] = MOWN
+    mow(channels, canvas, [grass, *config["mown"]])
+    mow(channels, canvas, town_config()["lawns"], UP_TO_PATH)
     return channels
 
 
@@ -122,7 +120,9 @@ def _colours(config, sea, rng):
     lab = _paint(lab, churchyard * .5, GRAVES, .9)
     outer, grass = cinder_outlines(config["stadium"])
     lab = _paint(lab, WIDE.polygon(grass) * .8, LAWN, .5)
-    lab = _paint(lab, blur(WIDE.draw_polygons(config["mown"]) / 255., 1) * .7, LAWN, .5)
+    lab = paint_lawns(lab, WIDE, config["mown"], .7)
+    gravel = WIDE.draw_polygons([outline for outline, kind in config["yards"] if kind == "gravel"]) / 255.
+    lab = paint_lawns(lab, WIDE, town_config()["lawns"], TOWN_LAWN, np.maximum(roads, gravel).clip(0, 1))
     lab = _paint(lab, WIDE.polygon(outer) * (1 - WIDE.polygon(grass)), GREY)
     for outline, kind in config["yards"]:
         if kind != "gravel":

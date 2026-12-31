@@ -32,6 +32,10 @@ SHADOW = -.45, .6  # metres of shadow to the east and north for each metre of he
 PALE_GROUND = 128  # in the photo, open ground lighter than this is gravel
 LIVING_TREE = 86  # and darker than this is the top of a tree
 MAX_TREES = 1100
+MOWN = .2  # in the blue channel, where the page draws short grass
+LAWN = np.array([116, 114, 148], "f4")  # Lab
+TOWN_LAWN = .9  # how much of that colour the lawns in the town get
+UP_TO_PATH = .46  # in the road mask: the lawns in the town are mown to the edge of the gravel
 SHORE = .4  # metres above the sea where trees may begin to grow
 PHOTO = AERIAL_SCREENSHOTS / "1964_horten-by/nib1964_horten-by.png"
 HARBOUR_NORTH = 3556  # south of this, the ground is that of the way to Horten, with quays, sea and railway
@@ -104,8 +108,22 @@ def _write_mask(config):
     square = edge_distance(canvas.polygon(config["square"]), SCALE)
     channels[..., 1:] = np.maximum(channels[..., 1:], square[..., None])
     lay_setts(channels, canvas)
+    mow(channels, canvas, config["lawns"], UP_TO_PATH)
     write_road_mask(DATA / f"road-mask-{NAME}.jpg", (channels * 255).astype(np.uint8))
     return canvas, channels[..., 1:].max(-1)
+
+
+def mow(channels, canvas, lawns, limit=.3):
+    """Mark lawns in the road mask, up to a limit by the roads: there the page draws short grass."""
+    mown = canvas.draw_polygons(lawns) > 127
+    channels[mown & (channels[..., 1:].max(-1) < limit), 0] = MOWN
+
+
+def paint_lawns(lab, canvas, lawns, share, paths=0):
+    """The colour of a lawn over the ground beside the paths, with half of the light and dark that was there."""
+    weight = (blur(canvas.draw_polygons(lawns) / 255., 1) * share * (1 - paths))[..., None]
+    lit = LAWN + (lab - blur(lab, 12)) * np.array([.5, 0, 0], "f4")
+    return (lab * (1 - weight) + lit * weight).astype("f4")
 
 
 def photo_colours(photo, hidden, paved, rng, pale_ground=PALE_GROUND):
@@ -185,6 +203,7 @@ def add_horten_town(scene):
     boxes = _boxes(config)
     hidden = canvas.draw_polygons(_outlines(boxes, 1.2, True)) > 127
     colours = photo_colours(photo, hidden | (known < .5), paved, rng)
+    colours = paint_lawns(colours, canvas, config["lawns"], TOWN_LAWN, np.clip((paved - .35) / .1, 0, 1))
     image = cv2.cvtColor(np.clip(colours, 0, 255).astype(np.uint8), cv2.COLOR_LAB2BGR)
     write_jpeg(DATA / f"ground-{NAME}.jpg", image, 80)
     near_houses = canvas.draw_polygons(_outlines(boxes, 2.2, True)) > 127

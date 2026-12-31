@@ -27,7 +27,8 @@ fallen of the town at 10.15. The programme of 1964 has not been found, so the wr
   list and not on the postcard.
 - **The place** is worked out from the postcard: the statue stands about 15 metres in front of the wall of the cinema, and
   the stones five metres behind her. Two bright spots in the aerial photo of 1964 fit, one of them with a long shadow. The
-  model had it ten metres farther north before.
+  model had it ten metres farther north before. The gravel around the statue and the path from the street are drawn after
+  the same photo; that the lawn was mown is assumed.
 - **The history** is from Lokalhistoriewiki and from HL,
   «[Appell – minnebauta for de falne](https://hortenleksikon.min-sky.org/artikkel/appell-minne-bauta-for-de-falne)».
 
@@ -41,6 +42,8 @@ fallen of the town at 10.15. The programme of 1964 has not been found, so the wr
   the stone were turned towards the road and Gressbanen (GJ 27 September 1952, p. 3: «Weldingstatuen er snudd»). The
   postcards are older. A photo in Borreminne 2018, p. 59, shows it as it stood afterwards.
 - **The height** is from the shadow in the aerial photo: about 4.5 metres in all.
+- **The ground** is from the [postcard no. 53](https://www.nb.no/items/59e0fe094414ab57edfeac4ae04a298f): gravel, a square bed
+  with white flowers along the edge, and a mown lawn. How far the gravel reached is assumed.
 
 ## HORTEN-388, Oscar Wisting
 
@@ -53,3 +56,5 @@ fallen of the town at 10.15. The programme of 1964 has not been found, so the wr
   125 per cent of life size, and the other 115. The shadow fits the larger one best.
 - **His life:** [Store norske leksikon](https://snl.no/Oscar_Wisting) and
   [Lokalhistoriewiki](<https://lokalhistoriewiki.no/wiki/Oscar_Wisting_(1871–1936)>).
+- **The ground** is from the two postcards: a round place with gravel, and a low rail with flowers behind it. That the rail
+  was of wood is assumed.

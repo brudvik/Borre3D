@@ -148,12 +148,14 @@ for (const box of TOWN.flatMap(({ boxes }) => boxes)) {
  * @param {number} x - metres east of the origin
  * @param {number} y - metres north of the origin
  * @param {number} margin - metres outside the walls, at most WIDEST_MARGIN
+ * @param {number} [least] - leave out what is shorter than this, such as statues, in metres
  */
-export function isBuilt(x, y, margin) {
+export function isBuilt(x, y, margin, least = 0) {
   const near = BOXES_BY_SQUARE.get(`${Math.floor(x / BOX_SQUARE)},${Math.floor(y / BOX_SQUARE)}`) ?? [];
   return near.some(([a, b, angle, length, width]) => {
     const [cos, sin, dx, dy] = [Math.cos(angle), Math.sin(angle), x - a, y - b];
     return (
+      Math.max(length, width) >= least &&
       Math.abs(dx * cos + dy * sin) < length / 2 + margin &&
       Math.abs(dy * cos - dx * sin) < width / 2 + margin
     );

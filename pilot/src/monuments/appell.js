@@ -14,7 +14,7 @@ import { STONE } from '../shading/masonry.js';
 import { raiseFigure } from './cast-figures.js';
 import { FALLEN_OF_HORTEN } from './fallen-of-horten.js';
 import { writeOnStone } from './stone-letters.js';
-import { layWreath, plantMonumentBed } from './wreaths.js';
+import { layWreath, plantMonumentBed, slopeAround } from './wreaths.js';
 
 /** Pale granite with rough sides. */
 const HEWN_GRANITE = paint('#c2beb4', { kind: STONE.granite });
@@ -65,7 +65,7 @@ function raiseNameStone([x, y, angle], names) {
     ['1940 – 1945', 0.195, 0.055, 0.35],
     ...lines,
   ]);
-  plantMonumentBed(build, 0.42, 1.1);
+  plantMonumentBed(build, 0.42, 1.1, { level: slopeAround([x, y, angle]) });
   build.obstruct(0, 0, 1.1, 1.1);
 }
 
@@ -84,7 +84,7 @@ export function raiseAppell() {
   ]);
   const [x, y, angle, , , base] = box;
   raiseFigure('appell', [x, y, base + high], angle, size);
-  plantMonumentBed(build, 0.48, 1.35);
+  plantMonumentBed(build, 0.48, 1.35, { level: slopeAround(box) });
   layWreath(build, [0.12, 0.06, 0.74], 0);
   build.obstruct(0, 0, 1.35, 1.35);
   for (const [i, place] of NAME_STONES.entries()) raiseNameStone(place, FALLEN_OF_HORTEN[i]);

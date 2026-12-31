@@ -3,6 +3,7 @@
  */
 import { paint } from '../core/materials.js';
 import { createRandom } from '../core/random.js';
+import { groundHeight } from '../core/terrain.js';
 
 /** Colours of the things at the foot of the monuments. */
 const WREATH_PAINTS = {
@@ -58,35 +59,101 @@ export function layWreath(build, [X, Y, Z], turn) {
 }
 
 /**
- * A bed of low green plants with a few flowers, around the foot of a monument.
+ * A square bed of low green plants with a few flowers, around the foot of a monument.
  *
  * @param {Object} build - builder of the monument
  * @param {number} inner - half the width of the stone in the middle, in metres
  * @param {number} outer - half the width of the bed
- * @param {boolean} [isRound] - a round bed and not a square one
+ * @param {Object} [more] - `level`, the height of the ground at X and Z, and `hasEdging`, small white flowers along the
+ *   edge
  */
-export function plantMonumentBed(build, inner, outer, isRound = false) {
+export function plantMonumentBed(build, inner, outer, { level = () => 0, hasEdging = false } = {}) {
   const random = createRandom(Math.round(outer * 100));
-  const soil = isRound
-    ? new THREE.CylinderGeometry(outer, outer + 0.12, 0.3, 28)
-    : new THREE.BoxGeometry(outer * 2, 0.3, outer * 2);
-  build.add(soil, wreathPaint('soil'), 0, -0.14, 0);
+  const soil = new THREE.PlaneGeometry(outer * 2, outer * 2, 8, 8).rotateX(-Math.PI / 2);
+  const points = soil.attributes.position;
+  for (let i = 0; i < points.count; i++) {
+    const [X, Z] = [points.getX(i), points.getZ(i)];
+    // the soil goes down into the ground along the edge
+    const isEdge = Math.max(Math.abs(X), Math.abs(Z)) > outer - 0.01;
+    points.setY(i, level(X, Z) + (isEdge ? -0.25 : 0.05));
+  }
+  soil.computeVertexNormals();
+  build.add(soil, wreathPaint('soil'), 0, 0, 0);
   for (let i = 0; i < outer * outer * 150; i++) {
-    const [X, Z] = [(random() * 2 - 1) * outer, (random() * 2 - 1) * outer];
-    const isInStone = Math.max(Math.abs(X), Math.abs(Z)) < inner + 0.08;
-    if (isInStone || (isRound && Math.hypot(X, Z) > outer)) continue;
+    const [X, Z] = [random() * 2 - 1, random() * 2 - 1].map((share) => share * (outer - 0.16));
+    if (Math.max(Math.abs(X), Math.abs(Z)) < inner + 0.08) continue;
     // a tuft of leaves that lean outwards
     const [high, turn] = [0.09 + random() * 0.08, random() * 6];
     for (let k = 0; k < 5; k++) {
       const leaf = new THREE.CircleGeometry(0.035 + random() * 0.02, 5).scale(1, 1.4, 1).rotateX(-0.9);
       leaf.translate(0, high, 0.04).rotateY(turn + k * 1.26);
-      build.add(leaf, wreathPaint(k % 2 ? 'leaves' : 'spruce'), X, 0.03, Z);
+      build.add(leaf, wreathPaint(k % 2 ? 'leaves' : 'spruce'), X, level(X, Z) + 0.03, Z);
     }
     if (random() < 0.25)
       build.add(
         new THREE.IcosahedronGeometry(0.026, 0),
-        wreathPaint(random() < 0.7 ? 'white' : 'red'),
-        ...[X, high + 0.07, Z],
+        wreathPaint(random() < 0.7 && !hasEdging ? 'white' : 'red'),
+        ...[X, level(X, Z) + high + 0.07, Z],
       );
   }
+  if (!hasEdging) return;
+  for (let i = 0; i < outer * 260; i++) {
+    const [along, out] = [(random() * 2 - 1) * (outer - 0.12), outer - 0.12 - random() * 0.22];
+    const [X, Z] = [
+      [along, out],
+      [out, along],
+      [along, -out],
+      [-out, along],
+    ][i % 4];
+    const high = 0.05 + random() * 0.07;
+    const blossom = new THREE.OctahedronGeometry(0.028 + random() * 0.018, 0).scale(1.2, 0.8, 1.2);
+    build.add(blossom, wreathPaint(i % 5 ? 'white' : 'leaves'), X, level(X, Z) + high, Z, 0, random() * 3);
+  }
 }
+
+/**
+ * A low rail of wood on short posts that bends around the back of a monument, with a border of flowers behind it.
+ *
+ * @param {Object} build - builder of the monument
+ * @param {number} radius - of the rail, in metres
+ * @param {Function} level - the height of the ground at X and Z
+ */
+export function bendLowRail(build, radius, level) {
+  const random = createRandom(388);
+  const [first, last, pieces] = [1.75, Math.PI * 2 - 1.75, 13];
+  const step = (last - first) / pieces;
+  const at = (turn, out) => [Math.sin(turn) * out, Math.cos(turn) * out];
+  const wood = paint('#6d5a45', { kind: 1 });
+  for (let i = 0; i <= pieces; i++) {
+    const [X, Z] = at(first + i * step, radius);
+    build.box(0.09, 0.5, 0.09, wood, X, level(X, Z) - 0.25, Z, 0, first + i * step);
+    if (i == pieces) break;
+    const [middle, half] = [first + (i + 0.5) * step, radius * Math.cos(step / 2)];
+    const [U, W] = at(middle, half);
+    const long = 2 * radius * Math.sin(step / 2) + 0.05;
+    build.box(long, 0.12, 0.045, wood, U, level(U, W) + 0.13, W, 0, middle);
+  }
+  for (let i = 0; i < 700; i++) {
+    const [X, Z] = at(first + random() * (last - first), radius + 0.12 + random() * 0.5);
+    const isFlower = i % 3 == 0;
+    const shape = isFlower
+      ? new THREE.OctahedronGeometry(0.035 + random() * 0.015, 0)
+      : new THREE.CircleGeometry(0.06, 5).rotateX(-0.9);
+    const colour = isFlower ? ['white', 'rose', 'white', 'red'][(i / 3) % 4] : i % 2 ? 'leaves' : 'spruce';
+    const high = (isFlower ? 0.16 : 0.07) + random() * 0.09;
+    build.add(shape, wreathPaint(colour), X, level(X, Z) + high, Z, 0, random() * 6);
+  }
+}
+
+/**
+ * The slope of the ground around a monument: the height at X and Z above the height in the middle.
+ *
+ * @param {number[]} box - metres east and north, and the direction
+ */
+export const slopeAround =
+  ([x, y, angle]) =>
+  (X, Z) =>
+    groundHeight(
+      x + X * Math.cos(angle) + Z * Math.sin(angle),
+      y + X * Math.sin(angle) - Z * Math.cos(angle),
+    ) - groundHeight(x, y);

@@ -7,7 +7,7 @@ import { startHouse } from '../horten/drawn-house.js';
 import { STONE } from '../shading/masonry.js';
 import { raiseFigure } from './cast-figures.js';
 import { writeOnStone } from './stone-letters.js';
-import { layWreath, plantMonumentBed } from './wreaths.js';
+import { bendLowRail, layWreath, plantMonumentBed, slopeAround } from './wreaths.js';
 
 /** Labrador stone: the letters are polished and dark, and the ground between them is rough and lighter. */
 const LABRADOR = paint('#8b8b8c', { kind: STONE.granite, roughness: 0.7 });
@@ -46,6 +46,7 @@ function raiseWisting() {
   const spot = [x + Math.cos(angle) * aside, y + Math.sin(angle) * aside, base + step + high];
   raiseFigure('oscar-wisting', spot, angle, 1.25);
   layWreath(build, [0.34, 0, 0.98], 0);
+  bendLowRail(build, 3.75, slopeAround(box));
   build.obstruct(0, 0, 0.9, 0.86);
 }
 
@@ -76,9 +77,9 @@ function raiseWelding() {
   );
   const [x, y, angle, , , base] = box;
   raiseFigure('leif-welding', [x, y, base + high], angle, 1.02);
-  plantMonumentBed(build, 0.6, 1.35, true);
-  layWreath(build, [0.3, 0.08, 0.98], 0);
-  build.obstruct(0, 0, 1.3, 1.3);
+  plantMonumentBed(build, 0.48, 1.4, { level: slopeAround(box), hasEdging: true });
+  layWreath(build, [0.24, 0.08, 0.8], 0);
+  build.obstruct(0, 0, 1.4, 1.4);
 }
 
 /**

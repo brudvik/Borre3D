@@ -21,6 +21,9 @@ const KERB = 0.11;
 /** How far from the kerb a house may stand and still have the pavement up to its wall, in metres. */
 const WIDEST = 6.5;
 
+/** What is shorter than this is a statue or a kiosk, and the pavement does not go up to it, in metres. */
+const NARROWEST_HOUSE = 2;
+
 /** Slabs of concrete, in two shades so that one sees the joints. */
 const PAVEMENT_SLABS = [paint('#8d8981', { kind: 5 }), paint('#86827a', { kind: 5 })];
 
@@ -81,7 +84,7 @@ function besideLine(line, offset) {
  */
 function pavementWidth(edge, out, usual, widest = WIDEST) {
   for (let wide = 0.8; wide < widest; wide += 0.2)
-    if (isBuilt(edge[0] + out[0] * wide, edge[1] + out[1] * wide, 0)) return wide + 0.1;
+    if (isBuilt(edge[0] + out[0] * wide, edge[1] + out[1] * wide, 0, NARROWEST_HOUSE)) return wide + 0.1;
   return usual;
 }
 

@@ -16,6 +16,7 @@ from .roads import ASPHALT, GRAVEL, Road
 from .west_terrain import dense, grade, levels_along
 
 TO_YARD = .5  # metres from the wall of a house to the paving of a yard
+STATUE = 2  # what is shorter than this in the files of the houses is a statue, in metres
 TO_FENCE = .8  # metres behind the pavement that are level with it
 MEETS = 9  # metres: a side street that ends this near meets the street
 STEP = 8  # metres between the points of a street for the page, which draws straight lines between them
@@ -87,6 +88,8 @@ def _houses_on(canvas):
     for file in sorted((DATA / "horten").glob("*.json")):
         for x, y, angle, length, width, *_ in (building["box"] for building in read_json(file)["buildings"]
                                                if not building.get("walkIn")):
+            if max(length, width) < STATUE:
+                continue  # the gravel goes up to the stone
             cos, sin = np.cos(angle), np.sin(angle)
             outlines.append(np.array([(x + cos * u - sin * v, y + sin * u + cos * v) for u, v in (
                 np.array([[-1, -1], [1, -1], [1, 1], [-1, 1]]) * (length / 2 + TO_YARD, width / 2 + TO_YARD))], "f4"))

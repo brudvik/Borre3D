@@ -74,6 +74,7 @@ work on different houses then never change the same file.
 In Horten, `parts.fronts` draws whole street fronts (`src/houses/street-front.js`), with `street` for the wall whose
 pavement decides the height of the shop floor. `drawn: "near"` is a house drawn by hand in `src/horten/`, which has a
 simple house in its place far away. Streets, Torget and the houses behind are in `pipeline/config/horten-town.json`;
+its `lawns` are outlines of mown grass, which also reach into the tile of Lystlunden;
 the step `landscape` makes them into the tile `horten1`, and `hortenStreets` and `hortenSquare` in `scene.json`. The step
 `horten-town` does the same for this tile only, in some seconds, and changes nothing elsewhere. South of Falsens gate,
 Storgata and Borreveien with their pavements are in `pipeline/config/horten-south.json`, and the side streets in
