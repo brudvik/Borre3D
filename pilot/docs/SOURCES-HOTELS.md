@@ -58,3 +58,11 @@ stay: Baggerød, Central and Grand in Horten, Det Nye Victoria and Grand in Åsg
   ([Borreminne 2004, p. 16](https://www.borreminne.com/article/259-bryggeriet-pa-sollistrand-150-ar)). Hortenleksikon
   says that [the house became Hotel Prins Carl](https://hortenleksikon.min-sky.org/artikkel/teatergata), but Gjengangeren
   gives that name to Fergegaten 1. The sources disagree, and the cards say so.
+
+## AASGAARDSTRAND-165, Det nye Victoria
+
+- **The fire** was on 10 August 1955 (TB 11 August 1955, p. 1, and GJ the same day, p. 3). Older texts say 1955 or 1957.
+  The new house was being built in March 1956 (TB 1 March, p. 4) and was advertised from 21 July (TB, p. 3).
+- **The day itself:** «2. PINSEDAG danser vi også» (GJ 16 May 1964, p. 6). That was 18 May 1964.
+- **Not drawn:** the outdoor restaurant of June 1957 with «Pernille» on the gateposts (TB 15 June 1957, p. 9). It is not to
+  be seen in Widerøe's photos of 1963.

@@ -2,9 +2,10 @@
   "id": "AASGAARDSTRAND-165",
   "title": "Det nye Victoria",
   "facts": [
-    "Vertshus fra 1779 og hotell fra 1889. Det gamle hotellet brant i 1950-årene, og huset på bildene er det nye",
-    "I 1963 averterte Det nye Victoria med orkester og dans hver kveld",
-    "Langt, hvitt bygg med skifertak. Spisesalsverandaen har vinduer i hele lengden mot fjorden, og fløyen ved siden av har tre store vinduer med okergule sprosser"
+    "Vertshus fra 1779 og hotell fra 1889. Det gamle hotellet brant 10. august 1955. Det nye ble avertert fra juli 1956, med varmt og kaldt vann på rommene og sentralfyr",
+    "I mai 1964 averterte Det nye Victoria med festsupé 17. mai, og med dans annen pinsedag, 18. mai. Barna hadde sin egen meny",
+    "Langt, hvitt bygg med skifertak. Spisesalsverandaen har vinduer i hele lengden mot fjorden, og fløyen ved siden av har tre store vinduer med okergule sprosser",
+    "I 1957 fikk hotellet en liten uterestaurant, med hvite møbler og store parasoller. På portstolpene sto «Pernille»"
   ],
   "sources": [
     "Tønsbergs Blad 2. august 1963, s. 9: fellesannonse for forretningene i Åsgårdstrand",
@@ -15,9 +16,15 @@
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115472, 115473)",
     "Lokalhistorie: Borreminne 2020 s. 34–35 og Borreminne 2000 s. 80",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
-    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står",
+    "Tønsbergs Blad 11. august 1955, s. 1, 1. mars 1956, s. 4, 21. juli 1956, s. 3, og 15. juni 1957, s. 9 (Nasjonalbiblioteket)",
+    "Gjengangeren 11. august 1955, s. 3, og 16. mai 1964, s. 6 (Nasjonalbiblioteket)"
   ],
-  "missing": ["Veggene mot plassen og Stangs gate", "Om hotellet brant i 1955 eller 1957: kildene er uenige"],
+  "missing": [
+    "Veggene mot plassen og Stangs gate",
+    "Om uterestauranten Pernille fortsatt var der i 1964. Den synes ikke på bildene fra 1963, og er ikke tegnet",
+    "Hvilken dag det nye hotellet åpnet"
+  ],
   "basis": "photo",
   "colours": "Hvitt med gråblått skifertak",
   "address": "Stangs gate 2A",
@@ -31,7 +38,7 @@
       "isOld": true,
       "parts": {
         "plinth": 1.2,
-        "plinthColour": "#98a0a8",
+        "plinthColour": "#b1b7bb",
         "chimneys": [
           [-5, -0.8, "brick"],
           [5, -1, "white"]
