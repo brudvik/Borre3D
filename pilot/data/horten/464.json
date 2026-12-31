@@ -1,0 +1,106 @@
+{
+  "id": "HORTEN-464",
+  "title": "Sverres gate 11, nytt hus med stor grusplass",
+  "facts": [
+    "Hus med valmtak i lys, nylagt grus. Små busker sto i rekker i grusen på flyfotoet, så hagen må ha vært ny",
+    "To garasjer hører til"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Sverres gate 11",
+  "property": "21/41",
+  "buildings": [
+    {
+      "box": [647, 2049.4, 0.3, 10, 9, 3.8, 5.8],
+      "shape": "hip",
+      "wall": "#e6e3d8",
+      "roof": "#b7b0a4",
+      "parts": {
+        "chimneys": [[0.4, -0.1, "brick"]],
+        "boarded": true,
+        "plinth": 0.6,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.2, 1.2, 1.8, 1.35],
+          ["F", 0.62, 1.35, 1.15, 1.25],
+          ["F", 0.86, 1.35, 1.15, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["D", 0.5, 0.6, 0.95, 2.05, "#7a5632"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [656, 2061.4, 0.6, 7, 5.6, 2.4, 3],
+      "shape": "gable",
+      "wall": "#dedace",
+      "roof": "#c4c0b5",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["L", 0.5, 0, 2.6, 1.9, "#8d877a"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [634.8, 2050, 0.58, 6.2, 3.8, 2.3, 2.8],
+      "shape": "gable",
+      "wall": "#cfc6ac",
+      "roof": "#a39a8f",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "isNew": true,
+    "bushes": [
+      ["bush", 645, 2042.6, 0.7],
+      ["bush", 647.4, 2042, 0.7],
+      ["bush", 649.6, 2042.4, 0.7],
+      ["bush", 646.2, 2040.6, 0.7],
+      ["bush", 651.8, 2043.6, 0.7]
+    ],
+    "gone": [
+      [646.5, 2061.5],
+      [653.5, 2039.5],
+      [647.5, 2036.5]
+    ]
+  }
+}
