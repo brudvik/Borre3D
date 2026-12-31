@@ -1,0 +1,51 @@
+{
+  "id": "BORRE-115",
+  "title": "Tilbygg med rødt tak",
+  "facts": [
+    "Lavt, gult tilbygg med rødt tegltak og en liten ark over døra, bygd inntil den gule villaen",
+    "Plass og størrelse er rettet etter dagens kart og flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Widerøes fargebilde nr. 2595 fra 1960",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes fargebilder nr. 2594 og 2595 fra 19. juli 1960",
+    "Dagens bygningsomriss (OpenStreetMap)"
+  ],
+  "missing": [
+    "Hvem som bodde her rundt 1960",
+    "Når huset ble bygd",
+    "Bilder fra bakken",
+    "Sidene mot nord og vest"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-261.0, 0.2, 1.48, 8.0, 4.6, 2.58, 3.81],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "red",
+      "isOld": true,
+      "parts": {
+        "wings": [
+          {
+            "from": 0.4,
+            "to": 2.3,
+            "eave": 2.6,
+            "ridge": 3.4,
+            "features": [["D", 0.5, 0.1]]
+          }
+        ],
+        "chimneys": [[-0.4, 0, "brick"]]
+      },
+      "walls": {
+        "l1": [["K", 0.3, 1.4, 0.8, 0.5]],
+        "g-1": [["T", 0.5, 0.9, 1, 1.2]],
+        "g1": [["T", 0.5, 0.9, 1, 1.2]],
+        "l-1": [
+          ["F", 0.3, 0.9, 1.2, 1.1],
+          ["F", 0.7, 0.9, 1.2, 1.1]
+        ]
+      }
+    }
+  ]
+}
