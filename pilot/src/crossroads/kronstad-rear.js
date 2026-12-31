@@ -1,6 +1,6 @@
 /**
  * @file The sides of Kronstad, Raveien 10, that do not face the road: the balconies towards the sea, the back door with
- * its landing, the low annex in the corner to the north-east, and the windows there.
+ * its landing, and the windows there.
  *
  * All places are measured in the aerial photo of 1960, which shows this side from the south-east. That the large
  * balcony was pale, and not red as in 1958, is from the photo of about 1964.
@@ -9,14 +9,11 @@ import { paint } from '../core/materials.js';
 import { STEP_STONE } from '../houses/street-shops.js';
 import { KRONSTAD_CONCRETE, KRONSTAD_HALF, KRONSTAD_PLASTER } from './kronstad-parts.js';
 
-/** Pale boards of the balcony and the annex. */
+/** Pale boards of the balcony. */
 const PALE_BOARDS = paint('#cfd0c9', { kind: 1, side: 2 });
 
-/** Zinc and iron. */
-const [SHEET_IRON, REAR_IRON] = [
-  paint('#8f979c', { side: 2 }),
-  paint('#5d5f5e', { roughness: 0.5, metalness: 0.4 }),
-];
+/** Rails of iron. */
+const REAR_IRON = paint('#5d5f5e', { roughness: 0.5, metalness: 0.4 });
 
 /** Windows of the flat towards the sea: middle, lower and upper edge, width, panes. */
 const FLAT_WINDOWS = [
@@ -27,9 +24,6 @@ const FLAT_WINDOWS = [
   [3.12, 4.12, 5.45, 1.2, 2],
   [5.75, 4.2, 5.55, 1.15, 2],
 ];
-
-/** The annex: its ends along the house, its sides across it, and how high the roof is at the house and outside. */
-const ANNEX = { from: 6.9, to: 9, west: 0.67, east: 3.77, high: 2.15, low: 1.92 };
 
 /**
  * The balcony in the corner to the south, with a rail of upright boards.
@@ -114,55 +108,7 @@ function buildBackDoor(build, wall) {
 }
 
 /**
- * The low annex of boards with a roof that is nearly flat, its door to the west, and its window to the north.
- *
- * @param {Object} build - builder of the house
- * @param {THREE.Material} white - paint
- */
-function raiseAnnex(build, white) {
-  const { from, to, west, east, high, low } = ANNEX;
-  const [middle, across] = [(from + to) / 2, (west + east) / 2];
-  build.box(to - from, 1.75, east - west, KRONSTAD_CONCRETE, middle, -1.9, across);
-  build.face(PALE_BOARDS, [to, -0.15, west], [to, -0.15, east], [to, low, east], [to, low, west]);
-  for (const Z of [west, east])
-    build.face(PALE_BOARDS, [from, -0.15, Z], [to, -0.15, Z], [to, low, Z], [from, high, Z]);
-  const fall = (high - low) / (to - from);
-  build.box(
-    to - from + 0.4,
-    0.1,
-    east - west + 0.5,
-    SHEET_IRON,
-    middle + 0.1,
-    (high + low) / 2,
-    across,
-    0,
-    0,
-    -Math.atan(fall),
-  );
-  build.window('g', across, 0.75, 1.65, 1.5, to, { trim: white, columns: 4, crossBars: 1 });
-  build.box(0.05, 0.28, 0.5, paint('#24211f'), to + 0.01, -0.62, across + 0.5);
-  setAnnexDoor(build, white);
-  build.obstruct(middle, across, (to - from) / 2 + 0.3, (east - west) / 2 + 0.3);
-}
-
-/**
- * The door of the annex, which looks to the road, with two steps and a rail.
- *
- * @param {Object} build - builder of the house
- * @param {THREE.Material} white - paint
- */
-function setAnnexDoor(build, white) {
-  const [X, Z] = [8.15, ANNEX.west];
-  build.box(1.02, 2.0, 0.07, white, X, -0.12, Z - 0.02);
-  build.box(0.84, 1.88, 0.07, paint('#6b4a33', { kind: 1 }), X, -0.12, Z - 0.035);
-  for (const [i, out] of [0.35, 0.7, 1.05].entries())
-    build.box(1.2, 1.3, 0.37, STEP_STONE, X, -1.45 - i * 0.18, Z - out + 0.17);
-  for (const out of [0.12, 1.1]) build.box(0.035, 1.1, 0.035, REAR_IRON, X + 0.6, -0.35, Z - out);
-  build.box(0.035, 0.035, 1.02, REAR_IRON, X + 0.6, 0.72, Z - 0.61);
-}
-
-/**
- * Builds everything on the sides towards the sea and the lane.
+ * Builds everything on the side towards the sea, and the window in the gable to the south.
  *
  * @param {Object} build - builder of the house
  * @param {THREE.Material} white - paint of the woodwork
@@ -181,11 +127,9 @@ export function buildKronstadRear(build, white) {
   const dark = { trim: paint('#5b2a27'), columns: 2 };
   build.window('l', -2.32, 1.18, 2.36, 1, wide, dark);
   build.window('l', 2.97, 1.22, 2.44, 1.08, wide, dark);
-  build.window('g', -1.05, 0.7, 2.2, 0.55, long, { ...dark, columns: 1 });
-  build.window('g', 2.03, 1.1, 2.3, 0.85, -long, dark);
+  build.window('g', 2.9, 1.1, 2.3, 0.85, -long, dark);
   build.box(2 * long + 0.02, 0.1, 0.05, KRONSTAD_PLASTER, 0, 2.93, wide);
   for (const X of [-2.28, 2.95])
     build.window('l', X, -0.68, -0.32, 0.9, wide + 0.03, { trim: white, columns: 2, sill: false });
   buildBackDoor(build, wide);
-  raiseAnnex(build, white);
 }

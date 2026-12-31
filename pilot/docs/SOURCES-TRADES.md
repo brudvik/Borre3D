@@ -54,6 +54,8 @@ in which house it was. Such a trade is not shown, and no house is given to it by
 | fb_borre_002, about 1958       | The front and the south gable, white goods and lampshades in the windows, no sign      |
 | Widerøe 2595, 1960             | The side towards the sea with its balconies, the back yard, and the heights            |
 | fb_borre_092, about 1964       | The large balcony is pale, a pale van stands on the gravel, no sign                    |
+| A photo sent in, no date       | The gable to the north, the annex with its door, the front, a long sign, a lamp pole   |
+| Vertical photo, 18 May 1964    | The roof is about 10.4 by 15 metres; a car stands in front of the southern door        |
 | Gjengangeren, 6 May 1957, p. 5 | The shop opens that day; Borreminne gives 1958                                         |
 | Handelsregistre 1957           | Borre Elektriske A/S, statutes of 27 April 1957                                        |
 | Gjengangeren, 1957–1964        | What it sold: Electrolux, Volta, Golden Lux, Hoover, Candy, Sefa-Lett, Jøtul, Termolux |
@@ -64,9 +66,16 @@ in which house it was. Such a trade is not shown, and no house is given to it by
   the colour photos of 1960 and about 1964 it has the colour of the gravel lane beside it, and not of the paved road.
 - **Measures.** The front is measured in the picture on p. 173, which is taken nearly straight on, at 152 pixels for each
   metre. The upper windows agree within 15 cm in three pictures. The other sides are measured in the 1960 photo.
+- **The depth.** The house was first drawn 6.9 metres deep, with a steep roof. The photo that was sent in gives about 9.3
+  metres for the upper floor and a roof of 25 degrees. The photo of 1960, the one of 18 May 1964 and the laser heights of
+  today give the same, so the house is now 9.1 metres deep, and its front stands about three metres nearer to the road.
 - **The sign.** «Borre Elektriske Forretning A/S» is on the wall in pictures from about 1980 and 1990. The pictures from
-  about 1958 and 1964 show none, so it is left out.
-- **Assumed:** the room behind the windows, where each thing stood, the colours of the doors, and the height of the annex.
+  about 1958 and 1964 show none, so it is left out. The photo that was sent in shows a long, dark sign with a diamond at
+  each end. The letters can not be read, and the photo has no date.
+- **The fence** of wire netting along the lane is in the same photo. The photos of 1960 and 18 May 1964 do not show it, so
+  it is left out. The pole with the lamp stood there in 1960 too.
+- **Assumed:** the room behind the windows, where each thing stood, the colours of the doors, and the
+  colours of the annex.
 
 ## Harald Wivestad, Kirkebakken 20D (BORRE-066 and BORRE-067)
 

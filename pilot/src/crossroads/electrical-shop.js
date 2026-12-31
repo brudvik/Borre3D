@@ -145,6 +145,6 @@ export function fillShopRoom(house, { south, north, rear }) {
   }
   standFreezer(house, standHere(house, 2.5, rear - 0.4, TO_ROAD));
   standCooker(house, standHere(house, 3.6, rear - 0.36, TO_ROAD));
-  standPanelOven(house, standHere(house, north - 0.15, -1.2, -Math.PI / 2));
+  standPanelOven(house, standHere(house, north - 0.15, -2.2, -Math.PI / 2));
   standFridge(house, standHere(house, south + 0.4, rear - 0.4, TO_ROAD), FRIDGES[3]);
 }

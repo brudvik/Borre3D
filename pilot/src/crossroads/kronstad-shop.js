@@ -14,7 +14,7 @@ import { DISPLAYS, KRONSTAD_CONCRETE, KRONSTAD_HALF, KRONSTAD_PLASTER } from './
 const GLASS = [0.52, 2.28];
 
 /** The window in the corner: how far it reaches along the road, and along the gable. */
-const CORNER_WINDOW = { road: -5.96, gable: -1.85 };
+const CORNER_WINDOW = { road: -5.96, gable: -2.93 };
 
 /** The doorways: from and to. The doors stand back in them. */
 const DOORWAYS = [
@@ -26,7 +26,7 @@ const DOORWAYS = [
 const DOOR_DEPTH = 0.75;
 
 /** The room behind the windows: its ends, and its rear wall. */
-const SHOP_ROOM = { south: -6.77, north: 4.7, rear: 0.7 };
+const SHOP_ROOM = { south: -6.77, north: 4.7, rear: 0.1 };
 
 /** Light bulbs in white globes outside. */
 const OUTDOOR_GLOBE = paint('#f4efe0', { emissive: '#6b5c3c', roughness: 0.35 });
@@ -189,5 +189,5 @@ export function buildKronstadShop(house) {
   house.inner.box(0.08, house.look.height, rear - front - 0.2, wall, north, 0, (rear + front) / 2 + 0.1);
   fillShopWindows(house, front + 0.22);
   fillShopRoom(house, SHOP_ROOM);
-  for (const X of [-5.2, -2.2, 0.8, 3.4]) hangLamp(house, X, -1.1, { drop: 0.55, radius: 0.15 });
+  for (const X of [-5.2, -2.2, 0.8, 3.4]) hangLamp(house, X, -2, { drop: 0.55, radius: 0.15 });
 }

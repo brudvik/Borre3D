@@ -5,7 +5,7 @@ import { paint } from '../core/materials.js';
 import { STONE } from '../shading/masonry.js';
 
 /** Half the length and half the width of the ground floor. */
-export const KRONSTAD_HALF = { long: 6.99, wide: 3.472 };
+export const KRONSTAD_HALF = { long: 6.99, wide: 4.55 };
 
 /** The display windows between the doors: from, to, and where the glass is divided. */
 export const DISPLAYS = [
