@@ -1,0 +1,83 @@
+{
+  "id": "HORTEN-407",
+  "title": "Sverres gate 3A, hvitt hus i frukthagen",
+  "facts": [
+    "Hvitt hus med rødbrunt tak, halvveis gjemt bak fruktrær i blomst",
+    "Bak huset sto en liten bygning med lyst, flatt tak"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002509",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Sverres gate 3A",
+  "property": "20/50",
+  "buildings": [
+    {
+      "box": [749.8, 2167.4, 1.08, 9.8, 8.4, 3.8, 7.4],
+      "shape": "gable",
+      "wall": "#e9e8e0",
+      "roof": "#7d5349",
+      "parts": {
+        "boarded": false,
+        "plinth": 0.6,
+        "chimneys": [[0.4, 0, "brick"]],
+        "wallKind": 5
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.7, 1.35, 1.2, 1.25],
+          ["F", 0.25, 1.35, 1.2, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.65, 1.35, 1, 1.25],
+          ["F", 0.5, 4.1, 1, 1.2]
+        ]
+      }
+    },
+    {
+      "box": [746.4, 2184.6, 0.7, 6, 3.6, 2.3, 2.8],
+      "shape": "gable",
+      "wall": "#e2e0d2",
+      "roof": "#cfcfc8",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["k", 0.5, 1.1, 0.8, 0.6]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [["appleInBloom", 749.8, 2181.5, 4.0]],
+    "gone": [
+      [744.5, 2159.5],
+      [738.5, 2190.5],
+      [741.5, 2178.5],
+      [743.6, 2171.4]
+    ]
+  }
+}
