@@ -1,6 +1,6 @@
 /**
- * @file Small things on the outside of Borre church: the round window and the hatches, the two doors on the south side,
- * the iron in the wall, and the lightning conductor.
+ * @file Small things on the outside of Borre church: the round window and the hatches, the iron in the
+ * wall, and the lightning conductor.
  *
  * Drawn after a photo from 1950 (Riksantikvaren, A078-0005), two postcards from 1952 (Mittet 112 and 113), and measured
  * in Widerøe 141623 and 115415 from 1963.
@@ -9,7 +9,8 @@ import { createBuilder } from '../core/builder.js';
 import { paint, standardMaterial } from '../core/materials.js';
 import { buildEaves } from './church-eaves.js';
 import { buildPortal } from './church-portal.js';
-import { ROUND_WINDOW, SACRISTY_PANE, churchPlace } from './rooms/church-plan.js';
+import { buildSouthDoors } from './south-doors.js';
+import { ROUND_WINDOW, churchPlace } from './rooms/church-plan.js';
 import { archOutline, circleOutline, flatWall, reveal } from './rooms/church-shapes.js';
 
 /**
@@ -63,39 +64,6 @@ function gableOpenings(build) {
 }
 
 /**
- * The low door to the chancel with its carved leaf, and the door to the sacristy with a thick lintel and a lantern.
- *
- * @param {Object} build - builder from createBuilder
- */
-function southDoors(build) {
-  const [tarred, wood, iron] = [paint('#2d2420'), paint('#4b352b'), paint('#1f2022')];
-  const [X, face] = [12, 5];
-  build.box(0.86, 1.75, 0.06, tarred, X, -0.1, face);
-  build.box(0.62, 1.5, 0.05, wood, X, 0, face + 0.03);
-  for (const e of [-1, 1]) {
-    build.box(0.05, 0.42, 0.03, tarred, X + e * 0.13, 1.06, face + 0.06, 0, 0, e * 0.62);
-    build.box(0.05, 0.85, 0.03, tarred, X + e * 0.06, 0.1, face + 0.06);
-    build.box(0.05, 0.85, 0.03, tarred, X + e * 0.18, 0.1, face + 0.06);
-  }
-  build.box(0.62, 0.05, 0.04, tarred, X, 1.0, face + 0.06);
-
-  const { X: middle, y, width, height } = SACRISTY_PANE;
-  const pane = paint('#1b1f22', { roughness: 0.2 });
-  build.box(1.14, 2.4, 0.08, tarred, middle, -0.1, 4);
-  build.box(0.86, 2.15, 0.05, wood, middle, 0, 4.03);
-  build.box(width, height, 0.04, pane, middle, y - height / 2, 4.05);
-  build.box(0.03, height, 0.05, wood, middle, y - height / 2, 4.06);
-  for (const share of [1 / 3, 2 / 3])
-    build.box(width, 0.03, 0.05, wood, middle, y + height * (share - 0.5), 4.06);
-  build.box(1.44, 0.14, 0.26, tarred, middle, 2.28, 4.06);
-  // the lantern hangs from an iron hook under the eaves
-  build.box(0.03, 0.03, 0.26, iron, middle, 2.86, 4.13);
-  build.box(0.17, 0.05, 0.17, iron, middle, 2.72, 4.26);
-  build.box(0.12, 0.2, 0.12, standardMaterial({ color: '#cfc7ae', roughness: 0.3 }), middle, 2.52, 4.26);
-  build.box(0.16, 0.03, 0.16, iron, middle, 2.5, 4.26);
-}
-
-/**
  * The iron in the wall, and the wire that leads lightning to the ground.
  *
  * @param {Object} build - builder from createBuilder
@@ -117,7 +85,7 @@ export function buildChurchOpenings(plaster) {
   buildPortal(build, plaster);
   porchWindows(build, plaster);
   gableOpenings(build);
-  southDoors(build);
+  buildSouthDoors(build);
   buildEaves(build, plaster);
   wallIrons(build);
   build.finish();

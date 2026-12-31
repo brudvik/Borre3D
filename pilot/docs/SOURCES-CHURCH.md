@@ -34,6 +34,10 @@ What the model shows of the church, outside and inside, where it is from, and wh
   white wall between them. They are in the slide from 1964 (PA_AMO_1_115) and in Mittet 113 (1952). The rafters outside
   are curved like an S in photographs from 2026, and it is assumed that they were then too. Neither the postcards from
   1952 nor the slide from 1974 (2_339) shows any on the chancel and the sacristy, so there are none.
+- **The door to the sacristy** has its frame, its rough lintel and its panes with pale bars from Mittet 112 (1952). A bush
+  hides the lower half there. The small arch between two pilasters, the handle, the sill and the step of granite are drawn
+  after photographs from 2026, and it is assumed that they were there. Today a lantern hangs over the door. In 1952 there
+  was none, and nothing tells when it came, so it is left out. The model had one before.
 - **The south wall** is evenly white in 1964. The model had a rougher and darker field in the west before, and it is gone.
   Of the bricked-up door only a thin line of the arch shows, as in 1952 and 1964.
 - The timber framing in the west gable is measured in photos by Wilse from after 1927, the east gables in 115415, and both
