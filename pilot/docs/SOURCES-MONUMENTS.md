@@ -123,7 +123,8 @@ fallen of the town at 10.15. The programme of 1964 has not been found, so the wr
 - **The place** is worked out from the third photo, where the corners of two houses south of it can be seen behind the
   stone. That gives a spot in the clearing between the trees in the aerial photo of 18 May 1964, right to a metre or two.
 - **The trees** stand where their shadows begin in the same photo. The one beside the stone, and the row behind the fence,
-  are in Hoff's photos as well. What kinds they were is assumed.
+  are in Hoff's photos as well. The two pines are from [W 002408](https://www.nb.no/items/caea62ac771c5bf5b20378456061b7fc)
+  of 1960, which was taken from the east. What kinds the others were is assumed.
 - **The ground:** Hoff's photos show bare earth and thin grass. In 1959 people complained that the grass was trodden away
   by those who waited for the bus (GJ 24 April 1959, p. 3). The gravel around it is from the aerial photo.
 - **The kiosk** south-east of it is a pale one with a low roof in the fourth photo.
