@@ -1,0 +1,60 @@
+{
+  "id": "HORTEN-428",
+  "title": "Eikveien 12, hvitt hus med avvalmet tak",
+  "facts": [
+    "Hvitt hus med rødbrunt tak som er skåret skrått av over gavlen",
+    "Bare veggene mot sørøst og sørvest synes på bildet fra 1960"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002509",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Eikveien 12",
+  "property": "20/100",
+  "buildings": [
+    {
+      "box": [928.2, 2104.6, 1.17, 8.4, 8.4, 4.2, 8],
+      "shape": "gable",
+      "wall": "#e8e8e3",
+      "roof": "#8a5548",
+      "parts": {
+        "plinth": 0.7,
+        "chimneys": [[-0.8, -0.1, "dark"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.3, 1.35, 0.8, 1.5],
+          ["F", 0.75, 1.35, 0.8, 1.5]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.7, 1.35, 1, 1.5],
+          ["F", 0.5, 4.4, 0.9, 1.3]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "gone": [[932.5, 2115.5]]
+  },
+  "replaces": [[951.3, 2129.0]]
+}
