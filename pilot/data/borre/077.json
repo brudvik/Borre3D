@@ -1,0 +1,55 @@
+{
+  "id": "BORRE-077",
+  "title": "Bolighus",
+  "facts": [
+    "Lavt, lysegult hus med lappete, rødt tegltak: noen felter hadde nyere stein",
+    "Tre vinduer med okergule karmer vender mot veien"
+  ],
+  "sources": [
+    "Widerøes fargebilde nr. 2595 fra 1960",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes fargebilder nr. 2594 og 2595 fra 19. juli 1960",
+    "Widerøes fargefoto nr. 136524 fra 14. juli 1964 (Nasjonalbiblioteket)",
+    "Dagens bygningsomriss (OpenStreetMap)"
+  ],
+  "missing": [
+    "Hvem som bodde her rundt 1960",
+    "Når huset ble bygd",
+    "Bilder fra bakken",
+    "Sidene mot nord og vest"
+  ],
+  "basis": "photo",
+  "address": "Raveien 9",
+  "property": "13/4",
+  "buildings": [
+    {
+      "box": [-117.3, -177.3, 1.04, 9.0, 6.2, 3.21, 4.7],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "red",
+      "parts": {
+        "wallColour": "#e6d9b4",
+        "chimneys": [[0.4, 0, "brick"]],
+        "plinth": 0.35
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.18, 1.1, 0.95, 1],
+          ["F", 0.565, 1.1, 0.95, 1],
+          ["F", 0.84, 1.1, 0.95, 1]
+        ],
+        "g-1": [["F", 0.5, 1.1, 0.95, 1]],
+        "g1": [
+          ["F", 0.3, 1.1, 0.95, 1],
+          ["F", 0.7, 1.1, 0.95, 1]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.1, 0.95, 1],
+          ["D", 0.5, 0.3],
+          ["F", 0.8, 1.1, 0.95, 1]
+        ],
+        "trim": "#c99c4e"
+      }
+    }
+  ]
+}
