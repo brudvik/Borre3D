@@ -7,12 +7,14 @@ ground is in `pilot/pipeline/config/langgrunn.json`.
 
 - **Aerial photo of 18 May 1964** (©norgeibilder.no, Statens vegvesen, Kartverket and NIBIO), 0.165 m for each pixel:
   the places of everything, the shore, the roads and the woods. Heights come from the shadows, which are 0.65 m to the
-  west and 0.95 m to the north for each metre. The photo leans: a roof lies about 0.3 m to the east for each metre of
-  height, and in the south as much to the south. This was measured at the halls that still stand.
+  west and 0.95 m to the north for each metre. The photo leans outwards from a point near (680, 1130) in the model: for
+  each metre of height a roof lies (x − 680) / 1000 m to the east and (y − 1130) / 1000 m to the north. This was measured
+  at the halls that still stand.
 - **Oblique photos by Widerøe of 1947**, in the National Library of Norway and in the public domain: BK 4087, 4088,
   9009 – 9015 and 9017. They show the camp when the navy had it, before the school.
 - **Two oblique colour photos by Widerøe of July 1966**, in the same place: 166215 and 166216. They show the colours, the
-  windows towards the fjord, the pier, the boats and the platform by the shore.
+  windows towards the fjord, the pier, the boats and the platform by the shore. They also show that the roads were of
+  concrete, with a joint along the middle and joints across.
 - **Gjengangeren of 17 April 1963** has a photo of the serving counter, and **Sandefjords Blad of 20 April 1963** one of
   the front of the mess building.
 - Heights by laser (© Kartverket) and ground plans from today's map (© OpenStreetMap contributors).
@@ -42,3 +44,6 @@ last source before its day, and the cards tell of the ochre.
 - The number of poles along the road, and where each one stood.
 - The kinds of trees, and how high they were. The photos show spruces, birches and low broadleaved trees by the shore.
 - The seabed in the bays.
+- That the lamp, the frame with the life buoy and the landing at the end of the pier, seen in 1966, were there in 1964.
+  The boats of 1966 are left out, since the aerial photo shows only one.
+- The length of the slabs in the roads, and the walls of the houses that only the aerial photo shows.

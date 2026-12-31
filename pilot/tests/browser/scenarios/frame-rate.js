@@ -36,6 +36,7 @@ export default async function ({ pilot, wait, check }) {
     'storgata',
     'semb',
     'sembparken',
+    'langgrunn',
   ]) {
     document.querySelector(`[data-place=${place}]`).click();
     await measure(place);

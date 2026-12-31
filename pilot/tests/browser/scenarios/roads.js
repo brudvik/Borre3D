@@ -91,6 +91,7 @@ export default async function ({ pilot, check }) {
     semb1: 100, // the vase and the trees in the yard, the walls and steps of the park, and hedges close to the road
     semb2: 65, // the same from farther away
     semb5: 8,
+    langgrunn1: 5, // the yard in front of the mess building, and the drive around the dwelling
     solhoiden1: 35, // the yard of the hotel, and the open gravel around the sheds of the quarry
     apenes1: 5, // the two rows of petrol pumps stand on open gravel
   };
@@ -117,6 +118,7 @@ export default async function ({ pilot, check }) {
     bastoy12: 0,
     semb3: 190, // one road through the woods
     semb4: 400,
+    langgrunn2: 800, // one road between the halls
     kanalen2: 500, // only the towpaths along the canal
   };
   // In the park, the stones of the pier and the breakwater lie south of y = -390.
