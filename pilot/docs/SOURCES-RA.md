@@ -47,6 +47,13 @@ decimetres for the shop, the shed and the workshop, and within 1 to 2 m for the 
 - The wrecks are cars that the model has, set where the photos show wrecks. Under the trees there may have been more.
 - Vestfold Sandblåseri came in the last years before 1966, and is left out.
 
+## The farm and the nearest houses (398 to 401)
+
+- The farm (398) stood in the same crossing, and its red barn closed the view to the west. The barn is not on today's map.
+  Its western side is from the photo of 1956. Nobody is named, since no source we have read says who farmed there.
+- The white houses at Raveien 321A, 306A and 307 (399 to 401) still stand. Raveien 307 is larger today; the size of 1960 is
+  read from the vertical photo, and the great birch hides half of the house in all the slanting photos.
+
 ## Roads and yards
 
 Raveien was moved a little at Ra after 1964. Its line, the road west and all yards follow the vertical photo of 1960. That
