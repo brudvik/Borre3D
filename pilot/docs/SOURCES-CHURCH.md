@@ -37,8 +37,14 @@ What the model shows of the church, outside and inside, where it is from, and wh
   ([Borreminne 1998/1999](https://www.borreminne.com/article/176-100-ar-siden-skipsrederen-kjopte-tilbake-borre-kirke),
   pp. 74-75).
 - The stained glass from west to east: the history of Israel, the life of Jesus, and Joseph, Samuel, Moses and Isaiah.
-- The bell in the turret is by Olsen Nauen (1846, 100 kg). Its size and suspension are estimated. The shutters
-  are folded in, since no photo shows them outside the wall. The bell from 1807 (Borger Riise) is not drawn, because nobody knows where it hung.
+- The bell in the turret is by Olsen Nauen (1846, 100 kg). Its size and suspension are estimated. The bell from 1807
+  (Borger Riise) is not drawn, because nobody knows where it hung.
+- **The shutters of the turret are shut** in A078-0004 and A078-0005 (1950), Mittet 113 (1952) and the slides by Olden from
+  1964 and 1974 (PA_AMO_1_115, 2_338 and 2_339). The boards of the west one can be counted in the postcard.
+- **The spire** is measured in the slides from 1964 and 1974. It has black boards that lie, raised boards along the edges, and
+  goes from a square at the eaves to eight sides. On top are a grey collar, a dark knob, a rod with three whorls of
+  scrolls, a ball, a weathercock with a pale tail and a cross. The shapes of the scrolls, the knob and the cock follow
+  close photographs from 2026. That the tail is gilded, and which way the cock points, is assumed.
 
 ## The burial chapel
 

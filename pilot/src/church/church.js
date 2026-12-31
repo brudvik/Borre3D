@@ -15,7 +15,8 @@ import {
   paneOutline,
 } from './rooms/church-plan.js';
 import { circleOutline, flatWall, nicheOutline, rectangle } from './rooms/church-shapes.js';
-import { addRidgeTurret, addSpire } from './ridge-turret.js';
+import { buildSpire } from './church-spire.js';
+import { addRidgeTurret } from './ridge-turret.js';
 import { canvasTexture, paint, standardMaterial } from '../core/materials.js';
 import { buildGeometry } from '../core/meshes.js';
 import { random, randomBetween } from '../core/random.js';
@@ -156,5 +157,5 @@ export function buildChurch(churchGlassMap) {
   // the ridge turret sits in the middle of the nave; the spire goes from square to octagon
   const tx = 0.5;
   addRidgeTurret(tx, addPart, block);
-  addSpire(addPart, tx, block);
+  buildSpire(tx);
 }

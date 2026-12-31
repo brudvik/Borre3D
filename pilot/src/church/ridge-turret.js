@@ -1,8 +1,9 @@
 /**
- * @file The ridge turret with its bell, shutters and spire.
+ * @file The ridge turret with its bell and black shutters.
+ *
+ * The shutters are shut in photos from 1950, 1952, 1964 and 1974.
  */
 import { linearColour, paint, standardMaterial } from '../core/materials.js';
-import { buildGeometry } from '../core/meshes.js';
 
 /**
  * The ridge turret with openings, shutters and bell.
@@ -38,8 +39,7 @@ export function addRidgeTurret(tx, addPart, block) {
   hu.absarc(0, y0 + rh, br, Math.PI, 0, true);
   hu.lineTo(br, y0);
   wall.holes.push(hu);
-  // every opening has two shutters, hinged at either edge. They are folded in, for no photo
-  // from 1935 to 1963 shows them outside the wall
+  // every opening has two shutters, hinged at either edge
   const foliageMaterial = new THREE.Shape();
   foliageMaterial.moveTo(0.01, 0);
   foliageMaterial.lineTo(br - 0.01, 0);
@@ -51,23 +51,50 @@ export function addRidgeTurret(tx, addPart, block) {
       e.computeVertexNormals();
       return addPart(e, mat);
     },
-    OPEN_ANGLE = 1.5;
+    trim = paint('#e9e7df');
   for (let k = 0; k < 4; k++) {
     const f = (k * Math.PI) / 2;
     g(wall, 0.1, Mx(f, 0, 0, 1.85), pa);
     for (const sp of [0, 1]) {
       const sx = sp ? br : -br;
-      g(foliageMaterial, 0.035, Mx(f, sx, y0, 1.84, OPEN_ANGLE, sp), shutterMat);
+      g(foliageMaterial, 0.035, Mx(f, sx, y0, 1.87, 0, sp), shutterMat);
       for (const h of [0.2, 0.85]) {
         const e = new THREE.BoxGeometry(0.3, 0.05, 0.055);
         e.translate(0.16, h, 0.018);
-        e.applyMatrix4(Mx(f, sx, y0, 1.84, OPEN_ANGLE, sp));
+        e.applyMatrix4(Mx(f, sx, y0, 1.87, 0, sp));
         addPart(e, iron);
       }
     }
     const frame = new THREE.BoxGeometry(2 * br + 0.16, 0.07, 0.2);
     frame.applyMatrix4(Mx(f, 0, y0 - 0.035, 1.94));
-    addPart(frame, standardMaterial({ color: linearColour('#e4e1d8') }));
+    addPart(frame, trim);
+    // boards along the corners, and a cornice under the spire
+    for (const [size, at] of [
+      [
+        [0.2, 4.6, 0.035],
+        [-1.87, 13.6, 1.965],
+      ],
+      [
+        [0.2, 4.6, 0.035],
+        [1.87, 13.6, 1.965],
+      ],
+      [
+        [4.02, 0.2, 0.06],
+        [0, 15.72, 1.98],
+      ],
+      [
+        [4.2, 0.07, 0.16],
+        [0, 15.8, 2.02],
+      ],
+      [
+        [5, 0.03, 0.62],
+        [0, 15.835, 2.19],
+      ],
+    ]) {
+      const board = new THREE.BoxGeometry(...size);
+      board.applyMatrix4(Mx(f, ...at));
+      addPart(board, trim);
+    }
   }
   block(tx, 13.95, 0, 3.7, 0.08, 3.7, beamMat);
   block(tx, 15.86, 0, 3.7, 0.06, 3.7, beamMat);
@@ -106,67 +133,4 @@ export function addRidgeTurret(tx, addPart, block) {
   knob.position.set(tx, kb + 0.2, 0);
   const ball = addPart(new THREE.SphereGeometry(0.045, 12, 10), iron);
   ball.position.set(tx, kb - 0.005, 0);
-}
-
-/**
- * The spire: goes from square to octagon, with ball and vane.
- *
- * @param {Function} addPart - adds a part to the church
- * @param {number} tx - position of the turret along the nave
- * @param {Function} block - adds a box to the church
- */
-export function addSpire(addPart, tx, block) {
-  {
-    const R = [
-        [2.5, 0, 1],
-        [1.95, 0.75, 0.85],
-        [1.4, 1.9, 0.35],
-        [1, 3.9, 0.05],
-        [0.55, 6.3, 0],
-        [0.05, 8.5, 0],
-      ],
-      positions = [],
-      uvs = [],
-      pt = (j, k) => {
-        const [r, y, f] = R[j],
-          h = k % 2,
-          q = ((k + 0.0) * Math.PI) / 4,
-          l = h ? r * (1 + f * 0.414) : r;
-        return [Math.cos(q) * l, y, Math.sin(q) * l];
-      };
-    for (let j = 0; j < R.length - 1; j++)
-      for (let k = 0; k < 8; k++) {
-        const a = pt(j, k),
-          b = pt(j, k + 1),
-          c = pt(j + 1, k + 1),
-          d = pt(j + 1, k);
-        positions.push(...a, ...c, ...b, ...a, ...d, ...c);
-        uvs.push(
-          k,
-          R[j][1],
-          k + 1,
-          R[j + 1][1],
-          k + 1,
-          R[j][1],
-          k,
-          R[j][1],
-          k,
-          R[j + 1][1],
-          k + 1,
-          R[j + 1][1],
-        );
-      }
-    const o = addPart(buildGeometry(positions, uvs), paint('#2c3036', { flatShading: true, side: 2 }));
-    o.position.set(tx, 15.85, 0);
-  }
-  const st = addPart(new THREE.CylinderGeometry(0.04, 0.05, 3.4, 6), paint('#2a2a2a'));
-  st.position.set(tx, 26, 0);
-  for (const [y, r] of [
-    [24.6, 0.2],
-    [27.1, 0.12],
-  ]) {
-    const ball = addPart(new THREE.SphereGeometry(r, 10, 8), paint('#b89a4a'));
-    ball.position.set(tx, y, 0);
-  }
-  block(tx + 0.2, 27.6, 0, 0.55, 0.28, 0.03, paint('#b89a4a'));
 }
