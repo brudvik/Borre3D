@@ -1,0 +1,64 @@
+{
+  "id": "LANGGRUNN-020",
+  "title": "Huset på enga i sør, Langgrunn",
+  "facts": [
+    "Et mørkt hus med stort saltak på enga ved odden. Det står på bildene fra 1947, med vei hit gjennom skogen og blomster langs veggen",
+    "I dag tilhører eiendommen universitetet"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, takform, skygger og vei",
+    "Skråfoto fra Widerøe, 1947 (Nasjonalbiblioteket, falt i det fri): taket med luke, pipa og hjørnet mot sørvest",
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)",
+    "Laserskanning (© Kartverket): høyden på taket"
+  ],
+  "missing": [
+    "Hvem som bodde her",
+    "Bare hjørnet mot sørvest er synlig på bildene. Resten av vinduene er antatt",
+    "Fargene. Bildene er i svart-hvitt"
+  ],
+  "basis": "photo",
+  "colours": "Mørkebrune vegger med hvite vinduer etter bildene fra 1947. Taket er grått",
+  "buildings": [
+    {
+      "box": [1093.4, 686.0, 0, 20.4, 13.2, 2.9, 7.2],
+      "shape": "gable",
+      "wall": "#4d3a30",
+      "roof": "#6d6a66",
+      "parts": {
+        "boarded": true,
+        "chimneys": [[7.4, -1.2, "brick"]],
+        "plinth": 0.35
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.24, 1.0, 1.6, 1.2],
+          ["F", 0.5, 1.0, 1.6, 1.2],
+          ["F", 0.86, 1.0, 1.6, 1.2],
+          ["D", 0.68, 0.35, 1, 2.05, "#e6e2d6"]
+        ],
+        "g-1": [
+          ["F", 0.25, 1, 1.1, 1.25],
+          ["F", 0.75, 1, 1.1, 1.25],
+          ["F", 0.35, 3.9, 1, 1.1],
+          ["F", 0.65, 3.9, 1, 1.1]
+        ],
+        "g1": [
+          ["F", 0.25, 1, 1.1, 1.25],
+          ["F", 0.75, 1, 1.1, 1.25],
+          ["F", 0.35, 3.9, 1, 1.1],
+          ["F", 0.65, 3.9, 1, 1.1]
+        ],
+        "l-1": [
+          ["F", 0.15, 1, 1.1, 1.25],
+          ["F", 0.38, 1, 1.1, 1.25],
+          ["F", 0.62, 1, 1.1, 1.25],
+          ["F", 0.85, 1, 1.1, 1.25]
+        ]
+      }
+    }
+  ],
+  "replaces": [
+    [1092.3, 683.4],
+    [1093.9, 710.8]
+  ]
+}
