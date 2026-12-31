@@ -1,0 +1,117 @@
+{
+  "id": "HORTEN-429",
+  "title": "Eikveien 14, hvitt hus med oransje tak",
+  "facts": [
+    "Hvitt trehus med oransje tegltak, fire vinduer i gavlen og en veranda på høye murer mot hagen",
+    "Ved innkjørselen står et hvitt uthus der den ene takflata er forlenget langt ned og tekket med papp. I juli 1960 sto en blå varebil utenfor på veien"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002509",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Eikveien 14",
+  "property": "20/105",
+  "buildings": [
+    {
+      "box": [917.6, 2084.9, 1.15, 10, 9, 4.2, 8.2],
+      "shape": "gable",
+      "wall": "#e8e9e5",
+      "roof": "#b56a48",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.9,
+        "chimneys": [[-0.4, -0.1, "dark"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -0.8,
+            "to": 2.6,
+            "out": 2,
+            "high": 0.9,
+            "low": 0.9,
+            "roof": "deck",
+            "parapet": "#e6e4da"
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.86, 1.35, 1, 1.4],
+          ["F", 0.3, 1.35, 1, 1.4]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.35, 0.9, 1.5],
+          ["F", 0.7, 1.35, 0.9, 1.5],
+          ["F", 0.34, 4.4, 0.8, 1.4],
+          ["F", 0.64, 4.4, 0.8, 1.4]
+        ]
+      }
+    },
+    {
+      "box": [907.6, 2069.2, -0.42, 7.4, 5, 2.8, 5],
+      "shape": "gable",
+      "wall": "#e8e8e2",
+      "roof": "#b56a48",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.2,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -3.7,
+            "to": 3.7,
+            "out": 3.2,
+            "high": 2.75,
+            "low": 1.9,
+            "roof": "lean"
+          }
+        ],
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [
+          ["k", 0.35, 1.2, 0.6, 0.6],
+          ["k", 0.72, 1.2, 0.5, 0.5],
+          ["k", 0.6, 3.5, 0.5, 0.7]
+        ],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "cars": [[902.8, 2084.6, "van", "#5f8fb5", 64]],
+    "trees": [
+      ["appleInBloom", 918.2, 2069.5, 5.0],
+      ["appleInBloom", 926.8, 2075.2, 4.5],
+      ["appleInBloom", 930.8, 2077.9, 4.5],
+      ["appleInBloom", 933.4, 2083.2, 5.0],
+      ["appleInBloom", 945.6, 2059.7, 8.0],
+      ["appleInBloom", 911.4, 2073.9, 4.0],
+      ["broadleaf", 919.1, 2061.3, 4.0]
+    ],
+    "bushes": [["bush", 925.4, 2067.4, 1.7]]
+  }
+}
