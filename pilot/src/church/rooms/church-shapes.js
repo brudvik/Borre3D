@@ -26,6 +26,23 @@ export function archOutline(middle, half, low, spring, top, steps = 18) {
 }
 
 /**
+ * The outline of a round hole.
+ *
+ * @param {number} middle - its middle along the wall
+ * @param {number} y - height of its middle
+ * @param {number} radius - radius
+ */
+export const circleOutline = (middle, y, radius) =>
+  Array.from({ length: 28 }, (_, i) => {
+    const turn = (i / 14) * Math.PI;
+    return [middle + radius * Math.cos(turn), y + radius * Math.sin(turn)];
+  });
+
+/** The outline of a niche with a round top. */
+export const nicheOutline = ({ middle, half, low, spring, top }) =>
+  archOutline(middle, half, low, spring, top);
+
+/**
  * A flat piece of wall, with holes in it. It is seen from both sides when the material has two.
  *
  * @param {string} side - `l` for a wall along X, and `g` for a wall along Z

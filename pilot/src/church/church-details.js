@@ -1,5 +1,5 @@
 /**
- * @file Stained glass, porch details and chimneys of the church.
+ * @file Stained glass, the bricked-up door and the chimneys of the church.
  */
 import { linearColour, paint, standardMaterial } from '../core/materials.js';
 import { CHURCH_WINDOWS, paneOutline } from './rooms/church-plan.js';
@@ -37,25 +37,11 @@ export function addStainedGlass(churchGlassMap, addPart, wood, block) {
 }
 
 /**
- * Round window and peephole in the porch, and the trace of the bricked-up door.
+ * The trace of the bricked-up door in the south wall.
  *
  * @param {Function} addPart - adds a part to the church
- * @param {THREE.Material} wallMat - wall material
- * @param {THREE.Material} darkMat - dark material
- * @param {Function} block - adds a box to the church
  */
-export function addPorchDetails(addPart, wallMat, darkMat, block) {
-  const r = addPart(new THREE.CylinderGeometry(0.6, 0.6, 0.05, 28), wallMat),
-    v = addPart(new THREE.CylinderGeometry(0.44, 0.44, 0.08, 28), darkMat);
-  for (const o of [r, v]) {
-    o.rotation.x = Math.PI / 2;
-    o.position.set(-11, 2.75, 3.72);
-  }
-  for (const d of [-0.15, 0.15]) {
-    block(-11 + d, 2.75, -3.77, 0.03, 0.82, 0.02, paint('#8a8c88'));
-    block(-11, 2.75 + d, -3.77, 0.82, 0.03, 0.02, paint('#8a8c88'));
-  }
-  block(-15, 1.5, -3.72, 0.4, 0.45, 0.06, darkMat);
+export function addBrickedDoor(addPart) {
   const q = new THREE.Shape();
   q.moveTo(-1.1, -1);
   q.lineTo(1.1, -1);
@@ -65,7 +51,7 @@ export function addPorchDetails(addPart, wallMat, darkMat, block) {
     new THREE.ExtrudeGeometry(q, { depth: 0.05, bevelEnabled: false }),
     standardMaterial({ color: linearColour('#dcd9ce'), kind: 5, roughness: 0.95 }),
   );
-  o.position.set(-3.1, 0, 6.99);
+  o.position.set(-3.45, 0, 6.99);
 }
 
 /**

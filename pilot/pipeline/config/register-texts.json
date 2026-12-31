@@ -944,7 +944,8 @@
       "name": "borre_kirke",
       "title": "Borre kirke",
       "facts": [
-        "Middelalderkirke i stein. Målene er tatt fra dagens overflatemodell, og utseendet er tegnet etter eldre bilder. Glassmaleriene er bygd inn.",
+        "Middelalderkirke i stein. Høyden på taket er tatt fra dagens overflatemodell. Vinduer, dører, takskjegg og bindingsverk er målt i bilder fra 1950, 1952 og 1963. Glassmaleriene er bygd inn.",
+        "Våpenhuset i stein ga Sam Eyde til kirken i 1928. Før sto det et enkelt treskur der. Over døra er det en nisje med et hode hogd i stein og ei lykt av smijern. Det runde vinduet gir lys til trappa opp til galleriet.",
         "Kirken er åpen, og om kvelden er lysene tent. Rommet ble restaurert i 1927–28 av arkitekt Lorents Ree. Domenico Erdmann malte galleriet, orgelhuset og taket i koret, der de fire evangelistene er omgitt av roser og ranker.",
         "Korset mellom vinduene er en kopi av middelalderkorset fra Borre. Sam Eyde ga den til kirken. Dåpsengelen i koret kan senkes ned når noen skal døpes.",
         "Man kan gå bak alteret. Der er døra inn til sakristiet, der presten samler dåpsfølget rundt et stort, mørkt trebord. I sakristiet står en gammel, jernbeslått kiste til kirkesølvet, og på veggen henger silhuetter med bibelske bilder.",
@@ -954,7 +955,9 @@
         "Kartverkets overflatemodell",
         "Olsen Nauens klokkeliste",
         "Lokalhistoriewiki: Borre kirke",
-        "Widerøe 128832 (1959)",
+        "Widerøe 128832 (1959), 115415 (20. juli 1963) og 141623 (27. august 1963)",
+        "Riksantikvaren, A078-0004 og A078-0005 (1950)",
+        "Mittet, postkort 112 og 113 (1952)",
         "Dokument om kirken og vinduene",
         "Anna-Margrete Olden, Riksantikvaren, 1964 og 1974",
         "Borreminne 2009, s. 44–53",
@@ -962,7 +965,7 @@
         "Thrap-Meyers grunnplan, ca. 1870",
         "Lokalkunnskap"
       ],
-      "missing": ["Hvordan trappene i våpenhuset så ut", "Bilder fra sakristiet"],
+      "missing": ["Hvordan trappene i våpenhuset så ut", "Hvem hodet over døra forestiller, og hvor gammelt det er", "Fargen på døra til våpenhuset i 1964", "Bilder fra sakristiet"],
       "basis": "drawn",
       "boxesFrom": "church-boxes.json"
     },

@@ -55,7 +55,7 @@ function wallLamp(build, [X, y, Z], turn, strength = 0.34) {
  * @param {Object} build - builder from createBuilder
  */
 export function hangBorreCross(build) {
-  const [X, foot, top, across] = [2.72, 1.56, 4.57, 3.68];
+  const [X, foot, top, across] = [2.08, 1.56, 4.57, 3.68];
   const wood = churchPaint('#2b1f1b', { side: 2, roughness: 0.7 });
   const half = (away) => 0.125 + 0.018 * Math.sin(away * 34);
   const right = [];

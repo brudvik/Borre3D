@@ -21,7 +21,7 @@ export const SACRISTY = { west: 19.7, east: 25.3, north: -1.65, south: 2.35, flo
 export const SACRISTY_DOOR = { Z: -0.05, outer: 0.64, inner: 0.58, top: 2.03 };
 
 /** The glass in the south door of the sacristy: its middle, and its size. */
-export const SACRISTY_PANE = { X: 23, y: 1.25, Z: 3.74, width: 0.62, height: 0.8 };
+export const SACRISTY_PANE = { X: 23.15, y: 1.55, Z: 3.74, width: 0.62, height: 0.95 };
 
 /**
  * The outline of the door behind the altar, on one of the two sides of the wall.
@@ -40,6 +40,12 @@ export const ARCH = { half: 1.55, spring: 2.5, top: 4.05 };
 /** The porch. */
 export const PORCH_ROOM = { west: -15.1, east: -9.5, north: -3.3, south: 2.9, floor: 0.1, ceiling: 4.75 };
 
+/** The round window in the porch, by the upper end of the stairs: its middle, and the two faces of the wall. */
+export const ROUND_WINDOW = { X: -10.7, y: 3.7, radius: 0.42, outer: 3.7, inner: 2.9 };
+
+/** The niche around the outer door: its middle, half its width, where its arch starts and ends, and its back wall. */
+export const PORTAL_NICHE = { middle: -0.2, half: 1.22, low: -0.6, spring: 2.78, top: 4.05, back: -15.45 };
+
 /** The way from the porch to the nave: half its width, and where its arch starts and ends. */
 export const PORTAL = { half: 0.74, spring: 2.3, top: 3.04 };
 
@@ -49,11 +55,14 @@ export const GALLERY = { depth: 2.9, floor: 2.55, under: 2.3, rail: 3.5 };
 /** The doors from the stairs to the gallery: their middles across the church. */
 export const STAIR_DOORS = { north: -2.8, south: 2.4 };
 
-/** The windows: middle, lower edge, width, height, the outer and the inner face of the wall, and the inner opening. */
+/**
+ * The windows: middle, lower edge, width, height, the outer and the inner face of the wall, and the inner opening.
+ * Measured in two photos that agree within 10 cm: from the ground in 1950, and from the air in 1963.
+ */
 export const CHURCH_WINDOWS = [
-  { X: -0.05, y: 1.35, width: 1.3, height: 3.45, outer: 7, inner: 5.6, wide: 1.46, low: 0.86, high: 5.5 },
-  { X: 5.5, y: 1.35, width: 1.3, height: 3.45, outer: 7, inner: 5.6, wide: 1.46, low: 0.86, high: 5.5 },
-  { X: 15.5, y: 1.3, width: 1.25, height: 2.85, outer: 5, inner: 2.6, wide: 1.2, low: 0.9, high: 4.75 },
+  { X: -0.65, y: 1.35, width: 1.3, height: 3.45, outer: 7, inner: 5.6, wide: 1.46, low: 0.86, high: 5.5 },
+  { X: 4.8, y: 1.35, width: 1.3, height: 3.45, outer: 7, inner: 5.6, wide: 1.46, low: 0.86, high: 5.5 },
+  { X: 15.4, y: 1.85, width: 1.2, height: 2.55, outer: 5, inner: 2.6, wide: 1.2, low: 0.9, high: 4.75 },
 ];
 
 /**
