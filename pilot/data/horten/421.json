@@ -1,0 +1,84 @@
+{
+  "id": "HORTEN-421",
+  "title": "Eikveien 15, gult og blått hus",
+  "facts": [
+    "Smalt hus i to etasjer der den nederste var malt gul og den øverste lyseblå mot sørøst i juli 1960. Gavlen var lys, så det kan hende at de holdt på å male",
+    "Et lavt bislag med eget tak ligger ved gavlen mot sørvest. En grusvei går opp fra Eikveien"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002509",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Eikveien 15",
+  "property": "20/191",
+  "buildings": [
+    {
+      "box": [868.4, 2078.4, 1.18, 9.4, 6.6, 5.2, 7],
+      "shape": "gable",
+      "wall": "#dcc98c",
+      "roof": "#a87a70",
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[0.8, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": 0.2,
+            "to": 3.3,
+            "out": 2,
+            "high": 2.9,
+            "low": 2.3,
+            "roof": "lean",
+            "back": true,
+            "features": [["F", 0.4, 1.2, 0.7, 1]]
+          }
+        ],
+        "fronts": {
+          "l1": {
+            "panels": [
+              [0, 9.4, 2.75, 3.72, "#86adbf"],
+              [0, 1.52, 3.72, 5.15, "#86adbf"],
+              [2.62, 6.6, 3.72, 5.15, "#86adbf"],
+              [7.7, 9.4, 3.72, 5.15, "#86adbf"]
+            ],
+            "floors": [[3.85, 1.1, 0.8, [2.07, 7.14]]],
+            "hasFeatures": true
+          }
+        },
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.22, 1.3, 0.8, 1.2],
+          ["F", 0.76, 1.3, 0.8, 1.2],
+          ["K", 0.2, -0.1, 0.7, 0.35],
+          ["K", 0.7, -0.1, 0.7, 0.35]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["F", 0.2, 3.9, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1.15, 1.25],
+          ["F", 0.8, 3.9, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.3, 3.9, 1.15, 1.25],
+          ["F", 0.7, 3.9, 1.15, 1.25]
+        ],
+        "g-1": [["F", 0.5, 3.9, 0.9, 1.2]]
+      }
+    }
+  ]
+}
