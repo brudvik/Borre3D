@@ -1,0 +1,42 @@
+{
+  "id": "LANGGRUNN-017",
+  "title": "Båtskuret på Langgrunn",
+  "facts": [
+    "Et mørkerødt skur med stor, åpen port mot sjøen. I 1966 lå det noe rundt og rødbrunt innenfor porten, kanskje ei bøye",
+    "Skolen lærte guttene å ro og seile. I 1966 lå det livbåter og joller ved brygga",
+    "Skuret står på bildene fra 1947"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, takform, skygger og vei",
+    "Skråfoto fra Widerøe, 1947 (Nasjonalbiblioteket, falt i det fri): taket",
+    "Skråfoto i farger fra Widerøe, juli 1966, nr. 166215 og 166216 (Nasjonalbiblioteket, falt i det fri): porten, veggene og taket"
+  ],
+  "missing": ["Vestveggen er antatt"],
+  "basis": "photo",
+  "colours": "Mørkerøde vegger og grått platetak, hvit karm rundt porten, etter bildene fra 1966",
+  "buildings": [
+    {
+      "box": [1111, 957.4, 3.0208, 12.4, 22.4, 3.3, 5.4],
+      "shape": "lean",
+      "wall": "#5a2b33",
+      "roof": "#a3a7a8",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "boarded": true,
+        "chimneys": [],
+        "roofKind": 1
+      },
+      "walls": {
+        "l-1": [["O", 0.42, 0.05, 5, 3.1]],
+        "g1": [["k", 0.5, 1.6, 1, 0.8]],
+        "g-1": [
+          ["k", 0.3, 1.6, 1, 0.8],
+          ["k", 0.7, 1.6, 1, 0.8]
+        ],
+        "l1": [["L", 0.5, 0.05, 2.6, 3, "#5a2b33"]]
+      }
+    }
+  ],
+  "replaces": [[1111.4, 957.2]]
+}
