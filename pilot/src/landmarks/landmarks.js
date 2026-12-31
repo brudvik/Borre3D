@@ -8,7 +8,7 @@ import { buildMausoleum } from '../church/mausoleum.js';
 import { buildWarMemorial } from '../church/war-memorial.js';
 import { paint } from '../core/materials.js';
 import { buildKiosk } from '../crossroads/kiosk.js';
-import { buildRoadTriangle } from '../crossroads/road-furniture.js';
+import { buildRoadTriangle, buildWarningSign } from '../crossroads/road-furniture.js';
 import { buildFerryHarbours } from '../ferry/ferry-harbours.js';
 import { castPaths } from '../outdoors/concrete-paths.js';
 import { markRoads } from '../outdoors/ground-lines.js';
@@ -50,6 +50,7 @@ export async function buildLandmarks() {
   paveParkPaths();
   buildRoadTriangle();
   markRoads();
+  buildWarningSign();
   buildTownHall();
   buildStation();
 

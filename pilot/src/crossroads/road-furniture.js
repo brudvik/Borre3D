@@ -145,3 +145,21 @@ export function buildBenchesAndSign(whitePaint) {
     }
   }
 }
+
+/** Where the warning sign by Raveien stands, metres east and north, and the angle it stands along. */
+const WARNING_SIGN = [-74.4, -138.4, -0.55];
+
+/**
+ * The three-sided warning sign by Raveien, seen in the aerial photo of 14 July 1964. What it warned of cannot be seen,
+ * so it is left blank.
+ */
+export function buildWarningSign() {
+  const [x, y, angle] = WARNING_SIGN;
+  const build = createBuilder(x, y, groundHeight(x, y), angle);
+  build.box(0.07, 2.6, 0.07, paint('#d9d6cb'), 0, -0.3, 0);
+  const plate = (radius, deep) =>
+    new THREE.CylinderGeometry(radius, radius, deep, 3).rotateX(Math.PI / 2).rotateZ(Math.PI);
+  build.add(plate(0.5, 0.03), paint('#b3392c'), 0, 2.15, 0.05);
+  build.add(plate(0.36, 0.04), paint('#ecd9a0'), 0, 2.15, 0.055);
+  build.finish();
+}
