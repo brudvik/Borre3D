@@ -1,0 +1,86 @@
+{
+  "id": "HORTEN-439",
+  "title": "Øysteins gate 17, gartneriet med drivhusene",
+  "facts": [
+    "Et lite gartneri med lange drivhus under samme tak, et høyere hus der glasset bare lå på den ene siden, og en høy, firkantet pipe til fyrhuset",
+    "Langs drivhusene lå rader av drivbenker med glassruter, og sørover et stort jorde med svart jord",
+    "I juli 1960 lå det murstein og bord ved fyrhuset, som om det ble bygd om"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002509",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som drev gartneriet, og hva det het",
+    "Hva som ble dyrket der",
+    "Hvor lenge det var i drift",
+    "Hvordan drivhusene så ut inni"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Øysteins gate 17",
+  "property": "20/208",
+  "buildings": [
+    {
+      "box": [913, 1998.6, 1.23, 5, 4, 2.8, 3.8],
+      "shape": "gable",
+      "wall": "#d8d5ca",
+      "roof": "#8d8a84",
+      "isOutbuilding": true,
+      "parts": {
+        "boarded": false,
+        "plinth": 0.1,
+        "chimneys": [
+          [-1.2, 0.3, "brick"],
+          [-1.2, 0.42, "brick"]
+        ],
+        "wallKind": 5
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [["D", 0.5, 0.05, 0.9, 1.9, "#6b6a62"]]
+      }
+    },
+    {
+      "box": [928.6, 1971.4, 1.24, 6, 5, 3.2, 4.6],
+      "shape": "hip",
+      "wall": "#e6e5dd",
+      "roof": "#c9c8c0",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["D", 0.5, 0.05, 0.9, 1.9, "#cfccc0"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "glasshouses": [
+      [[915, 2002.4], [921.6, 2021], 5.6],
+      [[923.2, 1994.4], [932, 2018.6], 4],
+      [[927.4, 1992.8], [936.2, 2017], 4]
+    ],
+    "hotbeds": [[903.4, 1990.6, 0.62, 9, [-2.2, -0.6, 1.2, 3]]],
+    "site": {
+      "planks": [[906.4, 1999.4, 0.6, 3.6, 1.2, 0.6]]
+    },
+    "trees": [
+      ["appleInBloom", 898.3, 1989.6, 5.0],
+      ["broadleaf", 947.4, 2027.8, 9.0],
+      ["broadleaf", 953.4, 2025.2, 9.0]
+    ]
+  },
+  "replaces": [
+    [928.0, 2002.9],
+    [919.5, 2007.7]
+  ]
+}
