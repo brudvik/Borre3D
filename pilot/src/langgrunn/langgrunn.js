@@ -4,11 +4,13 @@
  */
 import { castConcreteRoads } from './concrete-road.js';
 import { buildGunPost } from './gun-post.js';
+import { buildSchoolPier } from './school-pier.js';
 
 /**
- * Builds the roads and the post by the shore.
+ * Builds the roads, the post by the shore and the pier.
  */
 export function buildLanggrunn() {
   castConcreteRoads();
   buildGunPost();
+  buildSchoolPier();
 }
