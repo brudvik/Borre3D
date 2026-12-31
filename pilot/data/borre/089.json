@@ -2,7 +2,7 @@
   "id": "BORRE-089",
   "title": "Bolighus",
   "facts": [
-    "Hvitt hus i to etasjer med gråbrunt tak, en bred utbygning mot veien og et lite inngangsbygg i sør",
+    "Hvitt hus i to etasjer med gråbrunt tak, en bred utbygning mot veien og et lite inngangsbygg i sør. Den vestre delen er litt lavere, og pipa står der de to delene møtes",
     "Plassen er rettet etter dagens kart"
   ],
   "sources": [
@@ -21,19 +21,19 @@
   "basis": "photo",
   "buildings": [
     {
-      "box": [-152.4, 1.1, -0.345, 9.7, 7.9, 5.2, 8.8],
+      "box": [-150.95, 0.58, -0.345, 6.6, 7.9, 5.2, 8.8],
       "shape": "gable",
       "wall": "white",
       "roof": "greyBrown",
       "isOld": true,
       "parts": {
         "plinth": 0.55,
-        "chimneys": [[-4.1, 0, "white"]],
+        "chimneys": [[-2.9, 0, "white"]],
         "wings": [
           {
             "back": true,
-            "from": -3.2,
-            "to": 1.6,
+            "from": -1.6,
+            "to": 2.1,
             "eave": 5.6,
             "ridge": 8.2,
             "features": [
@@ -47,11 +47,11 @@
         "annexes": [
           {
             "face": "l",
-            "from": 1.4,
-            "to": 4.4,
-            "out": 2.6,
-            "high": 3.4,
-            "low": 2.4,
+            "from": 0.8,
+            "to": 3.2,
+            "out": 3,
+            "high": 3.3,
+            "low": 2.3,
             "roof": "gable",
             "features": [["D", 0.5, 0.3]]
           }
@@ -59,23 +59,40 @@
       },
       "walls": {
         "g1": [
-          ["T", 0.28, 4.2, 0.9, 1.2],
-          ["T", 0.74, 4.2, 0.95, 1.4],
+          ["T", 0.72, 4.2, 0.95, 1.4],
           ["T", 0.27, 1.1, 0.95, 1.4],
-          ["T", 0.72, 1.1, 1, 1.5]
+          ["T", 0.72, 1.1, 1.2, 1.5]
         ],
         "l1": [
-          ["T", 0.15, 1.1, 1, 1.4],
-          ["T", 0.45, 1.1, 1, 1.4],
-          ["T", 0.2, 3.6, 1, 1.1],
-          ["T", 0.8, 3.6, 1, 1.1]
+          ["T", 0.28, 1.1, 1, 1.4],
+          ["T", 0.28, 3.6, 1, 1.1],
+          ["T", 0.75, 3.6, 1, 1.1]
+        ],
+        "g-1": [],
+        "l-1": [["T", 0.88, 1.1, 1, 1.4]]
+      }
+    },
+    {
+      "box": [-155.65, 2.27, -0.345, 3.4, 7.9, 4.7, 8.1],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "greyBrown",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.55,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.5, 1.1, 1, 1.4],
+          ["T", 0.5, 3.2, 0.9, 1]
         ],
         "g-1": [
           ["T", 0.3, 1.1, 1, 1.4],
           ["T", 0.7, 1.1, 1, 1.4],
           ["T", 0.5, 4.2, 1, 1.3]
         ],
-        "l-1": [["T", 0.9, 1.1, 1, 1.4]]
+        "l-1": [["T", 0.5, 1.1, 1, 1.4]]
       }
     }
   ]
