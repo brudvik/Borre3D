@@ -1,0 +1,67 @@
+{
+  "id": "BORRE-111",
+  "title": "Bolighus",
+  "facts": [
+    "Dyprødt hus med lyst tak og hvite vinduer. Gavlen mot øst har dør og to vinduer i ulik bredde oppe, og taket er løftet over de vestre rommene mot sør",
+    "Plass og størrelse er rettet etter dagens kart og flyfotoet fra mai 1964"
+  ],
+  "sources": [
+    "Widerøes fargebilde nr. 2595 fra 1960",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes fargebilder nr. 2594 og 2595 fra 19. juli 1960",
+    "Dagens bygningsomriss (OpenStreetMap)"
+  ],
+  "missing": [
+    "Hvem som bodde her rundt 1960",
+    "Når huset ble bygd",
+    "Bilder fra bakken",
+    "Sidene mot nord og vest"
+  ],
+  "basis": "photo",
+  "address": "Fogdeveien 3B",
+  "property": "13/20",
+  "buildings": [
+    {
+      "box": [-251.3, -56.4, -0.19, 10.4, 6.9, 3.7, 6.57],
+      "shape": "gable",
+      "wall": "red",
+      "roof": "lightGrey",
+      "isOld": true,
+      "parts": {
+        "wallColour": "#642f34",
+        "raised": [
+          {
+            "from": 1,
+            "to": 4.5,
+            "eave": 4.7
+          }
+        ],
+        "plinth": 0.6,
+        "chimneys": [[0.4, 0, "brick"]]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.2, 1.1],
+          ["F", 0.5, 1.1],
+          ["F", 0.8, 1.1]
+        ],
+        "g1": [
+          ["F", 0.49, 3.6, 1.1, 1.4],
+          ["F", 0.69, 3.6, 0.7, 1.4],
+          ["F", 0.4, 1.4, 1.2, 0.9],
+          ["D", 0.67, 0.1]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.1],
+          ["F", 0.5, 1.1],
+          ["F", 0.8, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.1],
+          ["F", 0.7, 1.1],
+          ["F", 0.5, 3.8, 1.1, 1.2]
+        ]
+      }
+    }
+  ]
+}
