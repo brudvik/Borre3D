@@ -1,0 +1,102 @@
+{
+  "id": "HORTEN-420",
+  "title": "Eikveien 13, hvit villa med balkong over karnappet",
+  "facts": [
+    "Hvit villa med grått, valmet tak. Over karnappet mot sørøst ligger en balkong med hvitt rekkverk, og døra går ut fra en bred ark",
+    "I juli 1960 hang hvite laken på snor bak huset, og et stort frukttre sto i full blomst ved siden av"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002509",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Eikveien 13",
+  "property": "20/131",
+  "buildings": [
+    {
+      "box": [885.2, 2090.6, 1.2, 9, 8.4, 4.2, 8],
+      "shape": "gable",
+      "wall": "#e9e9e4",
+      "roof": "#77757a",
+      "parts": {
+        "plinth": 0.9,
+        "chimneys": [[-0.6, -0.1, "dark"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -4.0,
+            "to": 1.4,
+            "out": 1.8,
+            "high": 3.1,
+            "low": 3.0,
+            "roof": "flat",
+            "parapet": "#eceae4",
+            "features": [["G", 0.6, 1.3, 2.0, 1.4]]
+          },
+          {
+            "face": "g",
+            "from": -2,
+            "to": 1.6,
+            "out": 1.8,
+            "high": 3.4,
+            "low": 2.6,
+            "roof": "gable"
+          }
+        ],
+        "raised": [
+          {
+            "from": -3.6,
+            "to": 1.0,
+            "eave": 6.4
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [["F", 0.86, 1.3, 1, 1.4]],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.72, 1.35, 1.1, 1.5],
+          ["F", 0.5, 4.5, 0.9, 1.2],
+          ["K", 0.3, -0.1, 0.7, 0.35],
+          ["K", 0.7, -0.1, 0.7, 0.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "washing": [[879.4, 2093.4, 1.2]],
+    "hedges": [
+      [
+        [
+          [886, 2077.6],
+          [893.4, 2093.4]
+        ],
+        1.1,
+        0.7
+      ]
+    ],
+    "gone": [
+      [902.5, 2099.5],
+      [894.5, 2102.5]
+    ]
+  },
+  "replaces": [[875.1, 2108.5]]
+}
