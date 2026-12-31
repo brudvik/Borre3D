@@ -1,14 +1,19 @@
 {
   "id": "AASGAARDSTRAND-046",
   "title": "Hvitt hus ved Torvet",
-  "facts": ["Hvitt hus med lyserødt tegltak og bred gavl mot Torvet, nesten skjult av store hagetrær"],
+  "facts": [
+    "Frode Chr. Brekkes elektriske forretning, grunnlagt i 1920-årene, flyttet hit fra Torvet 1. Den ble drevet til 1971",
+    "Hvitt hus med lyserødt tegltak og bred gavl mot Torvet, nesten skjult av store hagetrær"
+  ],
   "sources": [
+    "Rolf Kristensen, Lokalhistorisk senter: «Åsgårdstrand torv – et viktig knutepunkt», Gjengangeren 22. oktober 2017",
+    "Norges handelskalender 1964, s. 1044–1045 (Nasjonalbiblioteket)",
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002668)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115457, 115471, 115473, 115595)"
   ],
-  "missing": ["Veggene mot nord og vest"],
+  "missing": ["Når forretningen flyttet hit, og om den hadde butikkvindu", "Veggene mot nord og vest"],
   "basis": "photo",
   "address": "Grev Wedels gate 2",
   "property": "113/4",
@@ -20,7 +25,13 @@
       "roof": "#8a5f55",
       "isOld": true,
       "base": 26,
-      "parts": { "plinth": 0.6, "chimneys": [[1.5, 0.2, "white"], [-1.8, 0.2, "white"]] },
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [
+          [1.5, 0.2, "white"],
+          [-1.8, 0.2, "white"]
+        ]
+      },
       "walls": {
         "g1": [
           ["T", 0.5, 3.9, 0.8, 1.1],
@@ -31,8 +42,16 @@
           ["T", 0.7, 1.0, 0.85, 1.35],
           ["T", 0.86, 1.0, 0.85, 1.35]
         ],
-        "l1": [["T", 0.2, 1.0, 1, 1.35], ["T", 0.5, 1.0, 1, 1.35], ["T", 0.8, 1.0, 1, 1.35]],
-        "l-1": [["T", 0.2, 1.0, 1, 1.35], ["T", 0.8, 1.0, 1, 1.35], ["D", 0.5, 0.5]]
+        "l1": [
+          ["T", 0.2, 1.0, 1, 1.35],
+          ["T", 0.5, 1.0, 1, 1.35],
+          ["T", 0.8, 1.0, 1, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.2, 1.0, 1, 1.35],
+          ["T", 0.8, 1.0, 1, 1.35],
+          ["D", 0.5, 0.5]
+        ]
       }
     },
     {
@@ -43,7 +62,9 @@
       "isOutbuilding": true,
       "isOld": true,
       "base": 25.6,
-      "walls": { "g1": [] }
+      "walls": {
+        "g1": []
+      }
     }
   ],
   "garden": {
@@ -56,5 +77,8 @@
       ["fruit", 268, -3743, 4]
     ]
   },
-  "replaces": [[273.9, -3740.2], [254.4, -3748.1]]
+  "replaces": [
+    [273.9, -3740.2],
+    [254.4, -3748.1]
+  ]
 }

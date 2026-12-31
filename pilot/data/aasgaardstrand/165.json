@@ -1,21 +1,23 @@
 {
   "id": "AASGAARDSTRAND-165",
-  "title": "Victoria hotell",
+  "title": "Det nye Victoria",
   "facts": [
-    "Vertshus fra 1779 og hotell fra 1889",
+    "Vertshus fra 1779 og hotell fra 1889. Det gamle hotellet brant i 1950-årene, og huset på bildene er det nye",
+    "I 1963 averterte Det nye Victoria med orkester og dans hver kveld",
     "Langt, hvitt bygg med skifertak. Spisesalsverandaen har vinduer i hele lengden mot fjorden, og fløyen ved siden av har tre store vinduer med okergule sprosser"
   ],
   "sources": [
+    "Tønsbergs Blad 2. august 1963, s. 9: fellesannonse for forretningene i Åsgårdstrand",
+    "Adressebok for Vestfold 1964/65, s. 609–611 (Nasjonalbiblioteket)",
+    "Tønsbergs Blad 23. august 1958, s. 7",
+    "DIVE-analyse for Åsgårdstrand, Horten kommune 2016, s. 13",
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002656, 002629, 002630)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115472, 115473)",
     "Lokalhistorie: Borreminne 2020 s. 34–35 og Borreminne 2000 s. 80",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
   ],
-  "missing": [
-    "Veggene mot plassen og Stangs gate",
-    "En kilde sier at det gamle Victoria brant en gang mellom 1947 og 1964. Bildene viser at dette bygget sto både i 1960 og 1963"
-  ],
+  "missing": ["Veggene mot plassen og Stangs gate", "Om hotellet brant i 1955 eller 1957: kildene er uenige"],
   "basis": "photo",
   "colours": "Hvitt med gråblått skifertak",
   "address": "Stangs gate 2A",
@@ -30,7 +32,10 @@
       "parts": {
         "plinth": 1.2,
         "plinthColour": "#98a0a8",
-        "chimneys": [[-5, -0.8, "brick"], [5, -1, "white"]],
+        "chimneys": [
+          [-5, -0.8, "brick"],
+          [5, -1, "white"]
+        ],
         "annexes": [
           {
             "face": "l",
@@ -111,7 +116,11 @@
       "wall": "white",
       "roof": "#616364",
       "isOld": true,
-      "parts": { "plinth": 2.6, "plinthColour": "#ece8dd", "chimneys": [] },
+      "parts": {
+        "plinth": 2.6,
+        "plinthColour": "#ece8dd",
+        "chimneys": []
+      },
       "walls": {
         "l1": [
           ["S", 0.26, 1, 1.75, 1.8, "#c08a35"],
@@ -132,8 +141,19 @@
       "wall": "white",
       "roof": "#616364",
       "isOld": true,
-      "parts": { "plinth": 2.4, "plinthColour": "#ece8dd", "chimneys": [] },
-      "walls": { "l-1": [["D", 0.25, 0.1], ["T", 0.55, 1, 1, 1.2], ["T", 0.85, 1, 1, 1.2]], "g1": [] }
+      "parts": {
+        "plinth": 2.4,
+        "plinthColour": "#ece8dd",
+        "chimneys": []
+      },
+      "walls": {
+        "l-1": [
+          ["D", 0.25, 0.1],
+          ["T", 0.55, 1, 1, 1.2],
+          ["T", 0.85, 1, 1, 1.2]
+        ],
+        "g1": []
+      }
     }
   ],
   "garden": {

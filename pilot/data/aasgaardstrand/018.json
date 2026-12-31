@@ -1,14 +1,19 @@
 {
   "id": "AASGAARDSTRAND-018",
   "title": "Smalgangen 5",
-  "facts": ["Høyt, smalt hus med gavlen mot Smalgangen"],
+  "facts": [
+    "«Kortevaren» holdt til på Smalgangen 5 fra 1928 til 1976, med ukeblad, aviser, skrivesaker og kortevarer. Kilden sier at den lå i sidebygningen, som kan være dette huset eller det lave huset ved siden av",
+    "Høyt, smalt hus med gavlen mot Smalgangen"
+  ],
   "sources": [
+    "Rolf Kristensen, Lokalhistorisk senter: «Åsgårdstrand torv – et viktig knutepunkt», Gjengangeren 22. oktober 2017",
+    "Norges handelskalender 1964, s. 1044–1045 (Nasjonalbiblioteket)",
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002628, 002655)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115473)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
   ],
-  "missing": ["Veggen mot nord"],
+  "missing": ["Hvilken av bygningene «Kortevaren» lå i", "Veggen mot nord"],
   "basis": "photo",
   "address": "Smalgangen 5",
   "property": "113/17",
@@ -20,11 +25,25 @@
       "roof": "#5f3c34",
       "isOld": true,
       "base": 16.3,
-      "parts": { "plinth": 0.3, "chimneys": [[1.2, 0.2, "brick"]] },
+      "parts": {
+        "plinth": 0.3,
+        "chimneys": [[1.2, 0.2, "brick"]]
+      },
       "walls": {
-        "l1": [["T", 0.3, 1.2, 1, 1.1], ["T", 0.78, 1.2, 1, 1.3]],
-        "l-1": [["T", 0.3, 1.4, 1, 1.2], ["D", 0.65, 0.3]],
-        "g1": [["T", 0.48, 3.4, 1.1, 1.3], ["T", 0.8, 1.3, 1, 1.3], ["D", 0.62, 0.2], ["k", 0.83, 3.4, 0.5, 0.6]]
+        "l1": [
+          ["T", 0.3, 1.2, 1, 1.1],
+          ["T", 0.78, 1.2, 1, 1.3]
+        ],
+        "l-1": [
+          ["T", 0.3, 1.4, 1, 1.2],
+          ["D", 0.65, 0.3]
+        ],
+        "g1": [
+          ["T", 0.48, 3.4, 1.1, 1.3],
+          ["T", 0.8, 1.3, 1, 1.3],
+          ["D", 0.62, 0.2],
+          ["k", 0.83, 3.4, 0.5, 0.6]
+        ]
       }
     }
   ]

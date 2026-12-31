@@ -2,16 +2,22 @@
   "id": "AASGAARDSTRAND-023",
   "title": "Stort hvitt hus ved Rådstugata",
   "facts": [
+    "Antatt å være den gamle skolen. Konfeksjonsfabrikken Else Hauan A/S flyttet inn i «den gamle skolebygningen» 1. oktober 1960",
     "Bredt hvitt hus med tre høye vinduer i gavlen mot Smalgangen",
     "På sørsiden, mot parkeringsplassen, er det en inngang med søyler og store ruter under eget tegltak"
   ],
   "sources": [
+    "Tønsbergs Blad 30. september 1960, s. 5",
+    "DIVE-analyse for Åsgårdstrand, Horten kommune 2016, s. 68",
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002628, 002655)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115461, 115471, 115472, 115473)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
   ],
-  "missing": ["Veggen mot nord"],
+  "missing": [
+    "En kilde som sier rett ut at dette huset er skolen: det er sluttet av hvor skolegården lå",
+    "Veggen mot nord"
+  ],
   "basis": "photo",
   "address": "Smalgangen 1",
   "property": "113/13",
@@ -23,7 +29,14 @@
       "roof": "#58362e",
       "isOld": true,
       "base": 18.8,
-      "parts": { "plinth": 0.4, "chimneys": [[0.5, 2, "dark"], [4.5, 2, "dark"]], "annexes": [] },
+      "parts": {
+        "plinth": 0.4,
+        "chimneys": [
+          [0.5, 2, "dark"],
+          [4.5, 2, "dark"]
+        ],
+        "annexes": []
+      },
       "walls": {
         "g1": [
           ["T", 0.33, 0.9, 1.1, 1.6],
@@ -49,10 +62,20 @@
       "roof": "#5f3b33",
       "isOld": true,
       "base": 18.8,
-      "parts": { "plinth": 0.3, "chimneys": [] },
+      "parts": {
+        "plinth": 0.3,
+        "chimneys": []
+      },
       "walls": {
-        "g1": [["T", 0.3, 0.8, 1.1, 1.6], ["T", 0.68, 0.8, 1.1, 1.6]],
-        "l1": [["D", 0.35, 0.1, 1, 2.1], ["T", 0.65, 0.7, 0.8, 1.7], ["T", 0.88, 0.7, 0.8, 1.7]],
+        "g1": [
+          ["T", 0.3, 0.8, 1.1, 1.6],
+          ["T", 0.68, 0.8, 1.1, 1.6]
+        ],
+        "l1": [
+          ["D", 0.35, 0.1, 1, 2.1],
+          ["T", 0.65, 0.7, 0.8, 1.7],
+          ["T", 0.88, 0.7, 0.8, 1.7]
+        ],
         "l-1": [],
         "g-1": []
       }
@@ -91,6 +114,12 @@
       ["bush", 338, -3749.725, 2],
       ["bush", 346, -3749.125, 1.8]
     ],
-    "gone": [[338.1, -3758.8], [345.1, -3754.8], [338.4, -3751.5], [352.7, -3746.6], [333.9, -3759.4]]
+    "gone": [
+      [338.1, -3758.8],
+      [345.1, -3754.8],
+      [338.4, -3751.5],
+      [352.7, -3746.6],
+      [333.9, -3759.4]
+    ]
   }
 }

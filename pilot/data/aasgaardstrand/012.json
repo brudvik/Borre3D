@@ -1,8 +1,13 @@
 {
   "id": "AASGAARDSTRAND-012",
-  "title": "Hvitt hus med valmet tak og kvist",
-  "facts": ["Huset har to ulike tak: rød tegl på den søndre delen og grå stein på den nordre"],
+  "title": "Russell Johansens forretning i Smalgangen",
+  "facts": [
+    "Kolonial- og tobakksforretning, drevet av Russell Johansen til 1963. Forretningen gikk videre til 1969 med frukt, tobakk og sjokolade",
+    "Huset har to ulike tak: rød tegl på den søndre delen og grå stein på den nordre"
+  ],
   "sources": [
+    "Rolf Kristensen, Lokalhistorisk senter: «Åsgårdstrand torv – et viktig knutepunkt», Gjengangeren 22. oktober 2017",
+    "Norges handelskalender 1964, s. 1044–1045 (Nasjonalbiblioteket)",
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002627)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115472)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
@@ -43,8 +48,15 @@
       },
       "walls": {
         "l-1": [["T", 0.18, 1.7, 1, 1.5]],
-        "l1": [["T", 0.25, 1.7, 1, 1.4], ["T", 0.7, 1.7, 1, 1.4]],
-        "g1": [["T", 0.3, 1.7, 1, 1.4], ["T", 0.7, 1.7, 1, 1.4], ["T", 0.5, 4.6, 1, 1.2]]
+        "l1": [
+          ["T", 0.25, 1.7, 1, 1.4],
+          ["T", 0.7, 1.7, 1, 1.4]
+        ],
+        "g1": [
+          ["T", 0.3, 1.7, 1, 1.4],
+          ["T", 0.7, 1.7, 1, 1.4],
+          ["T", 0.5, 4.6, 1, 1.2]
+        ]
       }
     },
     {
@@ -54,10 +66,20 @@
       "roof": "#615f5a",
       "isOld": true,
       "base": 15.2,
-      "parts": { "plinth": 0.4, "chimneys": [[0.8, 0.2, "brick"]] },
+      "parts": {
+        "plinth": 0.4,
+        "chimneys": [[0.8, 0.2, "brick"]]
+      },
       "walls": {
-        "l-1": [["T", 0.2, 1.7, 1, 1.4], ["T", 0.75, 1.7, 1, 1.4], ["D", 0.5, 0.4]],
-        "l1": [["T", 0.25, 1.7, 1, 1.4], ["T", 0.7, 1.7, 1, 1.4]]
+        "l-1": [
+          ["T", 0.2, 1.7, 1, 1.4],
+          ["T", 0.75, 1.7, 1, 1.4],
+          ["D", 0.5, 0.4]
+        ],
+        "l1": [
+          ["T", 0.25, 1.7, 1, 1.4],
+          ["T", 0.7, 1.7, 1, 1.4]
+        ]
       }
     }
   ],
@@ -69,7 +91,19 @@
       ["broadleaf", 383.4, -3748.4, 6.5],
       ["fruit", 392, -3752, 4]
     ],
-    "fences": [[[[385, -3733.8], [396, -3736.6]], "boards", 1.2]],
-    "poles": [[363.5, -3758.4, 8], [363.3, -3755.6, 8]]
+    "fences": [
+      [
+        [
+          [385, -3733.8],
+          [396, -3736.6]
+        ],
+        "boards",
+        1.2
+      ]
+    ],
+    "poles": [
+      [363.5, -3758.4, 8],
+      [363.3, -3755.6, 8]
+    ]
   }
 }
