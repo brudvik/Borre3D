@@ -1,0 +1,45 @@
+{
+  "id": "BORRE-084",
+  "title": "Uthus",
+  "facts": [
+    "Rødt uthus av stående bord med mosegrodd tegltak og lyse porter, og et påbygg med blikktak i nordenden"
+  ],
+  "sources": [
+    "Widerøes fargebilde nr. 2595 fra 1960",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes fargebilder nr. 2594 og 2595 fra 19. juli 1960",
+    "Widerøes fargefoto nr. 136524 fra 14. juli 1964 (Nasjonalbiblioteket)",
+    "Widerøes fargefoto nr. 185173 fra 14. juli 1968 (Nasjonalbiblioteket)"
+  ],
+  "missing": ["Hva bygningen ble brukt til", "Når den ble bygd"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-133.2, -171, 1.05, 5.4, 4.3, 2.45, 3.71],
+      "shape": "gable",
+      "wall": "red",
+      "roof": "greyBrown",
+      "isOutbuilding": true,
+      "parts": {
+        "wallColour": "#652d35",
+        "annexes": [
+          {
+            "face": "g",
+            "from": -1.6,
+            "to": 1.6,
+            "out": 2.7,
+            "high": 2.5,
+            "low": 2.1,
+            "roofColour": "#8d989b",
+            "sheet": true
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["L", 0.52, 0.1, 1.4, 2]],
+        "g-1": [],
+        "l-1": [["k", 0.5, 1.4]]
+      }
+    }
+  ]
+}
