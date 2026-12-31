@@ -44,3 +44,17 @@ stay: Baggerød, Central and Grand in Horten, Det Nye Victoria and Grand in Åsg
   address, Fergegaten 1, are certain now (GJ 8 September 1970, p. 2). It burnt in 1974 (GJ 19 October 1974).
 - **The cut corner, the roof and the windows** are from three of Widerøe's photos of 1960 and 1964.
 - People lived there in 1964. They are not named, since some may be living.
+
+## HORTEN-076, Baggerøds Hospits
+
+- **Which house it is** follows from the description: Strandgata 1, «rett opp for fergekaia», with a lush garden towards
+  the street, the station and the quay
+  ([Borreminne 2016, pp. 102–105](https://www.borreminne.com/article/465-hotellbyggeren-og-fredsvennen-klara-baggerod)).
+  No other house fits. It was still listed as Baggerød's in AB64.
+- **The garden and the fence:** the council wanted the plot made a park and the old fence taken away, and said that the
+  house badly needed paint (GJ 28 April 1964, p. 2). They are drawn from Widerøe's photo of 1960 and the aerial photo of
+  18 May 1964.
+- **An older name:** Hotell Victoria
+  ([Borreminne 2004, p. 16](https://www.borreminne.com/article/259-bryggeriet-pa-sollistrand-150-ar)). Hortenleksikon
+  says that [the house became Hotel Prins Carl](https://hortenleksikon.min-sky.org/artikkel/teatergata), but Gjengangeren
+  gives that name to Fergegaten 1. The sources disagree, and the cards say so.

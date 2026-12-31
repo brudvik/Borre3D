@@ -1,204 +1,135 @@
 {
   "id": "HORTEN-076",
-  "title": "Hvitt hus med veranda ved parken",
+  "title": "Baggerøds Hospits",
   "facts": [
-    "Langt, hvitt trehus i to etasjer med teglsteinstak. Mot parken og havna hadde det en veranda med balkong over",
-    "Tegnet etter Widerøes fargefoto fra 1960"
+    "Hospitset i Strandgata 1 hadde 20 gjesterom, spisesal og kafé, og en frodig hage ut mot jernbanestasjonen og fergekaia. Det ble drevet fra 1932, og eieren bygde siden Baggerød hotell litt lenger nord",
+    "Huset ble bygd som gjestgiveri på 1800-tallet, og har også hett Hotell Victoria",
+    "I april 1964 ville kommunen gjøre hagen til park og få bort det gamle gjerdet. Huset trengte sårt maling, sto det i avisen",
+    "Tegnet etter Widerøes fargefoto fra 1960, og hagen etter flyfotoet fra 18. mai 1964"
   ],
   "sources": [
     "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/09b6c5d0b2fa94ab481c8d31662d5709)",
     "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/6c7c6a72a546f6d30f5cd2a29e0346b4)",
     "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/32de14efc54d0adec60b6232e666e077)",
-    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Hans-Chr. Oset: «Hotellbyggeren og fredsvennen Klara Baggerød», Borreminne 2016, s. 102–105 (https://www.borreminne.com/article/465-hotellbyggeren-og-fredsvennen-klara-baggerod)",
+    "«Bryggeriet på Sollistrand 150 år», Borreminne 2004, s. 16, om Hotell Victoria (https://www.borreminne.com/article/259-bryggeriet-pa-sollistrand-150-ar)",
+    "Gjengangeren 28. april 1964, s. 2 (Nasjonalbiblioteket)",
+    "Adressebok for Vestfold 1964/65 (Nasjonalbiblioteket)"
   ],
   "missing": [
-    "Hvem som bodde i huset, og hva det ble brukt til",
-    "Når huset ble bygd"
+    "At dette er Strandgata 1, er sluttet av beskrivelsen: rett opp for fergekaia, med forhage mot gata og stasjonen",
+    "Kildene er uenige om det var dette huset eller Fergegaten 1 som en gang het Hotel Prinds Carl",
+    "Når huset ble bygd",
+    "Hvor slitt malingen var, er antatt"
   ],
   "basis": "drawn",
   "buildings": [
     {
-      "box": [
-        1744.7,
-        3334.8,
-        1.29,
-        24.5,
-        8.5,
-        6.2,
-        9.6
-      ],
+      "box": [1744.7, 3334.8, 1.29, 24.5, 8.5, 6.2, 9.6],
       "shape": "gable",
-      "wall": "#e8e6dc",
-      "roof": "#8a4b38",
+      "wall": "#dedacb",
+      "roof": "#834a3b",
       "street": "l1",
       "parts": {
         "boarded": true,
         "plinth": 0.6,
         "chimneys": [
-          [
-            -3,
-            0,
-            "brick"
-          ],
-          [
-            5,
-            0,
-            "brick"
-          ]
+          [-3.5, 0.4, "brick"],
+          [4.6, 0.4, "white"]
         ],
         "annexes": [
           {
             "face": "l",
-            "from": -3,
-            "to": 3,
+            "from": -3.9,
+            "to": 6.6,
             "out": 2.4,
-            "high": 3.2,
-            "low": 3.2,
+            "high": 3.3,
+            "low": 3.3,
             "roof": "deck",
-            "features": [
-              [
-                "T",
-                0.1,
-                1,
-                1.7,
-                0.95
-              ],
-              [
-                "T",
-                0.30000000000000004,
-                1,
-                1.7,
-                0.95
-              ],
-              [
-                "T",
-                0.5,
-                1,
-                1.7,
-                0.95
-              ],
-              [
-                "T",
-                0.7000000000000001,
-                1,
-                1.7,
-                0.95
-              ],
-              [
-                "T",
-                0.9,
-                1,
-                1.7,
-                0.95
-              ]
-            ]
+            "open": "posts"
           }
         ],
         "fronts": {
           "l1": {
+            "frame": "#e6e2d4",
+            "bands": [3.45],
             "floors": [
-              [
-                3.9,
-                1.5,
-                1,
-                [
-                  1.8,
-                  4.4,
-                  7,
-                  17.5,
-                  20.1,
-                  22.7
-                ]
-              ],
-              [
-                1,
-                1.5,
-                1,
-                [
-                  1.8,
-                  4.4,
-                  7,
-                  17.5,
-                  20.1,
-                  22.7
-                ]
-              ],
-              [
-                3.5,
-                2,
-                1.1,
-                [
-                  12.25
-                ]
-              ]
-            ]
+              [4.1, 1.5, 1, [1.8, 4.4, 7, 9.6, 12.2, 14.9, 17.5, 20.1, 22.7]],
+              [1, 1.6, 1, [1.8, 4.4, 7, 9.6, 14.9, 17.5, 20.1, 22.7]]
+            ],
+            "shop": {
+              "high": 2.6,
+              "wood": "#6b5a44",
+              "openings": [["D", 11.6, 12.8]]
+            }
           },
           "g1": {
             "floors": [
-              [
-                3.9,
-                1.5,
-                1,
-                2
-              ],
-              [
-                1,
-                1.5,
-                1,
-                2
-              ],
-              [
-                6.7,
-                1.1,
-                0.9,
-                [
-                  4.25
-                ]
-              ]
+              [3.9, 1.5, 1, 2],
+              [1, 1.5, 1, 2],
+              [6.7, 1.1, 0.9, [4.25]]
             ]
           },
           "g-1": {
             "floors": [
-              [
-                3.9,
-                1.5,
-                1,
-                2
-              ],
-              [
-                1,
-                1.5,
-                1,
-                2
-              ],
-              [
-                6.7,
-                1.1,
-                0.9,
-                [
-                  4.25
-                ]
-              ]
+              [3.9, 1.5, 1, 2],
+              [1, 1.5, 1, 2],
+              [6.7, 1.1, 0.9, [4.25]]
             ]
           },
           "l-1": {
             "floors": [
-              [
-                3.9,
-                1.4,
-                1,
-                7
-              ],
-              [
-                1,
-                1.4,
-                1,
-                7
-              ]
+              [3.9, 1.4, 1, 7],
+              [1, 1.4, 1, 7]
             ]
           }
         }
       }
     }
-  ]
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1747.5, 3324.6],
+          [1775, 3316.2],
+          [1778.6, 3317.6],
+          [1782.6, 3323]
+        ],
+        "boards",
+        1.2,
+        null,
+        "#d3cdbb"
+      ],
+      [
+        [
+          [1785.8, 3327.5],
+          [1789.6, 3339],
+          [1794.8, 3351.6]
+        ],
+        "boards",
+        1.2,
+        null,
+        "#d3cdbb"
+      ]
+    ],
+    "trees": [
+      ["broadleaf", 1783, 3342, 9],
+      ["broadleaf", 1779, 3359, 11],
+      ["broadleaf", 1751.5, 3352, 9],
+      ["broadleaf", 1749, 3315.5, 9],
+      ["fruit", 1760, 3350, 4.5],
+      ["fruit", 1766, 3355, 4.5],
+      ["fruit", 1766.5, 3340, 4],
+      ["fruit", 1773, 3349, 4.5]
+    ],
+    "bushes": [
+      ["bush", 1754.5, 3344.5, 1.8],
+      ["bush", 1760, 3343, 2],
+      ["bush", 1771, 3344, 2.2],
+      ["bush", 1777, 3336, 2]
+    ],
+    "flagpoles": [[1775, 3354, 9]]
+  }
 }
