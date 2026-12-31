@@ -52,3 +52,4 @@ Hans Thorsås, shoemaker and bicycles, the ladies' hairdressers, the painters an
   open corner. That the corner was cut at a slant, with the door in it, is assumed.
 - **Assumed everywhere:** the goods in the windows, the shape of the doors, and how broad the stripes of the awnings were.
 - **The kiosk** in 382: the wall towards the sea was blank, and the adverts hung on the southern side. Its hatch is assumed.
+- **The memorial park** by the town hall is told of in [SOURCES-MONUMENTS.md](SOURCES-MONUMENTS.md).

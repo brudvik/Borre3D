@@ -155,6 +155,8 @@ green. They go into the road masks and the ground pictures, and not into scene.j
 channel, and the page paints gravel grey where the ground picture is bluer than it is red. After a change in a house
 file that adds, moves or removes a building or uses `replaces`, the step `landscape` must run again, or trees and old
 footprints may stand inside the new house.
+`retained` are walls that hold back a garden above a street, and `steps` through them: see `pipeline/retained_ground.py`.
+`fineTiles` are squares with points for every 25 centimetres, `at` a place and `half` as wide, for the ground at such walls.
 
 ## skoppum-land.json
 
