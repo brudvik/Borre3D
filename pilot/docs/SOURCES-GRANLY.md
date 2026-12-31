@@ -8,6 +8,7 @@ The houses are in `data/granly`, and what is drawn by hand is in `src/granly`. T
 - Widerøe's oblique colour photos of 19 July 1960, in the public domain, at the National Library: 002588 (Granlyveien,
   Tveitenveien and the bus factory from the south-east), 002589 (the school, the stone works and Strømsveien from the
   south-east), 002603 (the crossing of Granlyveien and Strømsveien), 002604 and 002605 (the houses further south).
+- Widerøe's oblique photo 104629 of 17 September 1956, in the public domain: Strømsveien 9 to 16 and Tveitenveien 5 to 9.
 - The vertical aerial photo of 18 May 1964 (©norgeibilder.no) gives the place, the size and the shape of the roof of
   every house, and what had changed since 1960.
 - The cameras of 002588, 002589 and 002603 were fitted to the ridges of houses in the photo of 1964. Most of them are
@@ -26,3 +27,17 @@ The houses are in `data/granly`, and what is drawn by hand is in `src/granly`. T
 
 No picture of the shop from the 1960s was found. The house is as in 1960, with the size and the roof of 1964. The front, the
 sign, the canopy and everything inside are assumed.
+
+## Borre Steinhoggeri (GRANLY-002)
+
+- 002589 and 002604 of 19 July 1960 show the workshop, the two flat sheds, the derrick with its stay and jib, the raw slabs
+  on end, the firewood and the slates. The photo of 1964 shows the same shadows in the same places.
+- Advertisements for gravestones and slate, «ved Granly skole»: Gjengangeren, 22 April 1961, p. 7, 2 August 1961, p. 4, and
+  24 April 1964, p. 6; Tønsbergs Blad, 25 August 1962, p. 2.
+- The small, even rows by the main road in the photo of 1964 are taken to be gravestones for sale. They carry no names.
+
+## The other houses (GRANLY-003 to 041)
+
+Walls that face west and north are not in the photos of 1960, and their windows are assumed. Houses that came between July
+1960 and May 1964 (019 to 023, 025, 040 and 041) are only seen from above: their walls and colours are assumed, and `from`
+is the day of the photo. Tveitenveien 2, 4 and 6 (037 to 039) lie outside the oblique photos, and are drawn in the same way.
