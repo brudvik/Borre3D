@@ -1,0 +1,67 @@
+{
+  "id": "LANGGRUNN-007",
+  "title": "Sjøguttskolen, gult hus i skogkanten",
+  "facts": [
+    "Det nordligste av fire like hus langs sideveien. Det står på bildene fra 1947",
+    "I 1966 var det okergult, mens de tre andre var hvite og grå"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, takform, skygger og vei",
+    "Skråfoto fra Widerøe, 1947 (Nasjonalbiblioteket, falt i det fri): taket mellom trærne",
+    "Skråfoto i farger fra Widerøe, juli 1966, nr. 166215 og 166216 (Nasjonalbiblioteket, falt i det fri): østgavlen og fargen"
+  ],
+  "missing": [
+    "Hva huset ble brukt til",
+    "Når det ble malt gult. Fargen er fra 1966",
+    "Veggene mot nord og vest er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Okergule vegger med hvite vinduer, etter bildene fra 1966",
+  "buildings": [
+    {
+      "box": [1061.6, 1093.6, 0, 16.4, 9.7, 3.1, 5.9],
+      "shape": "gable",
+      "wall": "#cf9a45",
+      "roof": "#7a5148",
+      "parts": {
+        "chimneys": [
+          [-2.4, -0.7, "brick"],
+          [4.6, -0.5, "brick"]
+        ],
+        "boarded": true,
+        "plinth": 0.5,
+        "plinthColour": "#cfcabd"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1.35, 0.95, 1.2],
+          ["T", 0.36, 1.35, 0.95, 1.2],
+          ["T", 0.62, 1.35, 0.95, 1.2],
+          ["T", 0.88, 1.35, 0.95, 1.2],
+          ["K", 0.2, -0.45, 0.8, 0.35],
+          ["K", 0.5, -0.45, 0.8, 0.35],
+          ["K", 0.85, -0.45, 0.8, 0.35]
+        ],
+        "g1": [
+          ["T", 0.26, 1.35, 1.05, 1.25],
+          ["T", 0.74, 1.35, 1.05, 1.25],
+          ["t", 0.5, 3.9, 0.9, 0.95],
+          ["K", 0.26, -0.6, 0.85, 0.35]
+        ],
+        "g-1": [
+          ["T", 0.26, 1.35, 1.05, 1.25],
+          ["T", 0.74, 1.35, 1.05, 1.25],
+          ["t", 0.5, 3.9, 0.9, 0.95]
+        ],
+        "l-1": [
+          ["D", 0.52, 0.55, 0.95, 2.05, "#5b4636"],
+          ["T", 0.2, 1.35, 0.95, 1.2],
+          ["T", 0.36, 1.35, 0.95, 1.2],
+          ["T", 0.72, 1.35, 0.95, 1.2],
+          ["T", 0.88, 1.35, 0.95, 1.2]
+        ]
+      }
+    }
+  ],
+  "replaces": [[1063.1, 1094.2]]
+}
