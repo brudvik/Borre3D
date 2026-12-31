@@ -1,0 +1,51 @@
+{
+  "id": "LANGGRUNN-022",
+  "title": "Hus ved jernbanen, Langgrunn",
+  "facts": [
+    "Et hus med saltak rett øst for Hortenbanen, like ved planovergangen til Langgrunn. Det står på flyfotoet fra 1964"
+  ],
+  "sources": ["Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, takform, skygger og vei"],
+  "missing": [
+    "Hvem som bodde her, eller om det var knyttet til jernbanen",
+    "Vegger, vinduer, dører og farger er antatt"
+  ],
+  "basis": "map",
+  "colours": "Lys vegg er antatt. Taket er antatt av tegl",
+  "buildings": [
+    {
+      "box": [791.8, 960.6, 0.1, 12.6, 7.4, 2.9, 5.6],
+      "shape": "gable",
+      "wall": "#e4ddc8",
+      "roof": "#6d443a",
+      "parts": {
+        "chimneys": [[0.6, -0.3, "brick"]],
+        "boarded": true,
+        "plinth": 0.4
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.14, 1, 1.1, 1.2],
+          ["T", 0.38, 1, 1.1, 1.2],
+          ["T", 0.86, 1, 1.1, 1.2],
+          ["D", 0.62, 0.4, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["T", 0.2, 1, 1, 1.2],
+          ["T", 0.5, 1, 1, 1.2],
+          ["T", 0.8, 1, 1, 1.2]
+        ],
+        "g1": [
+          ["T", 0.3, 1, 1, 1.2],
+          ["T", 0.7, 1, 1, 1.2],
+          ["T", 0.5, 3.4, 1, 1]
+        ],
+        "g-1": [
+          ["T", 0.3, 1, 1, 1.2],
+          ["T", 0.7, 1, 1, 1.2],
+          ["T", 0.5, 3.4, 1, 1]
+        ]
+      }
+    }
+  ],
+  "replaces": [[791.5, 961.2]]
+}
