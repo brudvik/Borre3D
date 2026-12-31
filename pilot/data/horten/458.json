@@ -1,0 +1,72 @@
+{
+  "id": "HORTEN-458",
+  "title": "Hanchegata 7, hus med lang, hvit garasje",
+  "facts": ["Hus med saltak, og en smal bygning med hvitt tak ved oppkjørselen fra Hanchegata"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Hanchegata 7",
+  "property": "21/64",
+  "buildings": [
+    {
+      "box": [706, 1966.2, 0.369, 9.8, 8.4, 3.6, 6.8],
+      "shape": "gable",
+      "wall": "#e6e2d4",
+      "roof": "#b9b3a7",
+      "parts": {
+        "chimneys": [[0.2, -0.2, "brick"]],
+        "boarded": true,
+        "plinth": 0.6,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.2, 1.2, 1.8, 1.35],
+          ["F", 0.62, 1.35, 1.15, 1.25],
+          ["F", 0.86, 1.35, 1.15, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["D", 0.5, 0.6, 0.95, 2.05, "#7a5632"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1.15, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [700.2, 1974.6, 0.05, 6.2, 2.8, 2.2, 2.6],
+      "shape": "gable",
+      "wall": "#dedace",
+      "roof": "#dddbd2",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [["L", 0.5, 0, 2.2, 1.9, "#8d877a"]],
+        "g-1": []
+      }
+    }
+  ]
+}
