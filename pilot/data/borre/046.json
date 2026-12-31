@@ -1,0 +1,32 @@
+{
+  "id": "BORRE-046",
+  "title": "Garasje",
+  "facts": ["Liten, hvit garasje med lyst tak: en grå dobbeltport på gavlen, og et lavt vindu over"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes flyfoto nr. 141623 fra 27. august 1963 (Nasjonalbiblioteket)",
+    "Widerøes fargebilder nr. 2594 og 2595 fra 19. juli 1960",
+    "Widerøes fargefoto nr. 136524 fra 14. juli 1964 (Nasjonalbiblioteket)",
+    "Dagens bygningsomriss (OpenStreetMap)"
+  ],
+  "missing": ["Hva bygningen ble brukt til", "Når den ble bygd"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [12.6, -146.6, -0.44, 4.9, 3.3, 2.47, 3.83],
+      "shape": "gable",
+      "wall": "white",
+      "roof": "lightGrey",
+      "isOutbuilding": true,
+      "walls": {
+        "g1": [
+          ["F", 0.5, 2.15, 1.1, 0.5],
+          ["G2", 0.47, 0.05, 1.5, 1.8]
+        ],
+        "l1": [],
+        "l-1": [],
+        "g-1": []
+      }
+    }
+  ]
+}
