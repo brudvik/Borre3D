@@ -1,0 +1,107 @@
+{
+  "id": "GRANLY-035",
+  "title": "Tveitenveien 5, hvitt hus med fløy",
+  "facts": [
+    "Hvitt hus med lyst tak og en høy fløy mot vest. Verandaen ligger i vinkelen mellom dem",
+    "Huset lå øverst ved Tveitenveien, med skog på to sider. Blomsterbedet langs veggen sees på bildet fra 1956"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto fra Widerøe, 17. september 1956 (Nasjonalbiblioteket, falt i det fri), nr. 104629",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Akkurat når huset ble bygd",
+    "Fargene. Bildet fra 1956 er i svart-hvitt, og fargebildene fra 1960 rekker ikke hit",
+    "Veggene mot vest og nord sees ikke på bildet. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Lyse vegger etter bildet fra 1956. Fargetonen er antatt",
+  "address": "Tveitenveien 5",
+  "property": "21/134",
+  "buildings": [
+    {
+      "box": [581.8, 1832.0, 1.279, 11.1, 7.6, 3.8, 7.0],
+      "shape": "gable",
+      "wall": "#ebe8de",
+      "roof": "#8f8b82",
+      "parts": {
+        "chimneys": [[0.8, -0.4, "brick"]],
+        "wings": [
+          {
+            "back": true,
+            "from": -2.2,
+            "to": 2.8,
+            "out": 2.8,
+            "eave": 4.6,
+            "ridge": 6.7,
+            "features": [
+              ["F", 0.3, 3.7, 1, 1.2],
+              ["F", 0.7, 3.7, 1, 1.2],
+              ["G", 0.5, 1.2, 1.7, 1.35]
+            ]
+          }
+        ],
+        "boarded": true,
+        "plinth": 0.6,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.2, 1.35, 1.1, 1.25],
+          ["F", 0.72, 1.35, 1.1, 1.25]
+        ],
+        "l-1": [["F", 0.85, 1.35, 1.15, 1.25]],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.72, 1.35, 1.0, 1.25],
+          ["k", 0.38, 1.7, 0.7, 0.45],
+          ["F", 0.6, 3.9, 1.4, 1.25],
+          ["k", 0.22, 4.1, 0.5, 0.9],
+          ["K", 0.62, -0.1, 0.7, 0.35]
+        ]
+      }
+    },
+    {
+      "box": [576.7, 1845.7, -0.306, 7.6, 3.4, 2.4, 3.8],
+      "shape": "gable",
+      "wall": "#dedacd",
+      "roof": "#8f8b82",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["k", 0.4, 1.2, 0.8, 0.6]],
+        "l-1": [],
+        "g1": [["L", 0.5, 0.05, 2.1, 1.95]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [590.8, 1826],
+          [598, 1848]
+        ],
+        "footing",
+        0.3
+      ]
+    ],
+    "trees": [
+      ["birch", 588, 1846.5, 7],
+      ["birch", 594, 1849, 7.5]
+    ],
+    "beds": []
+  },
+  "replaces": [[579.7, 1846]]
+}
