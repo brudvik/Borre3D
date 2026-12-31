@@ -240,7 +240,7 @@ export function buildHouse(record, parts = PARTS[record.name] || {}, drawn = FAC
   if (house.cut) addCutWalls(house);
   else buildHouseWalls(house, parts.gableColour);
   if (parts.flat) addFlatRoof(house, parts.flat);
-  else if (house.cut) addCutRoof(house);
+  else if (house.cut && house.cut[3] != 2) addCutRoof(house);
   else if (house.knee) addBrokenRoof(house, openings);
   else if (isHipped) addHippedRoof(house);
   else if (house.isLean) addLeanRoof(house);

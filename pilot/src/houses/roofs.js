@@ -127,7 +127,9 @@ export function addGabledRoof(house, openingsOn) {
       );
       const x = f * (length / 2 - 0.05);
       const isOpen = openings.some(({ from, to }) => x > from - 0.1 && x < to + 0.1);
-      if (!house.isOutbuilding && !isOpen) addDownpipe(house, x, e, low);
+      // there is no wall to hold a pipe where the corner is cut away
+      const isCut = house.cut?.[0] == f && house.cut[1] == e;
+      if (!house.isOutbuilding && !isOpen && !isCut) addDownpipe(house, x, e, low);
     }
   }
   if (cut[0])

@@ -4,7 +4,7 @@
  *
  * `cut` in the parts of a house is `[end, side, metres]`: which end (1 is the one the angle points to), which side
  * (1 is `l1`), and how much is cut off both walls. A fourth number, 1, gives the other end a gable, for a house that is
- * built together with its neighbour.
+ * built together with its neighbour. With 2 the ordinary gabled roof reaches out over the corner instead.
  */
 import { paint } from '../core/materials.js';
 
@@ -46,9 +46,29 @@ export function addCutWalls(house) {
     const [U, W] = walls[next];
     build.face(wallMat, [X, 0, Z], [U, 0, W], [U, eaves, W], [X, eaves, Z]);
     const [[A, B], [C, D]] = [foot[i], foot[next]];
-    build.face(plinthMat, [A, -deep, B], [C, -deep, D], [C, plinth, D], [A, plinth, B]);
-    build.face(plinthMat, [A, plinth, B], [C, plinth, D], [U, plinth, W], [X, plinth, Z]);
+    build.face(plinthMat, [A, plinth, B], [C, plinth, D], [C, -deep, D], [A, -deep, B]);
+    build.face(plinthMat, [X, plinth, Z], [U, plinth, W], [C, plinth, D], [A, plinth, B]);
   }
+  if (house.cut[3] == 2) closeGables(house);
+}
+
+/**
+ * The gables above a cut corner, and the ceiling under the roof that reaches out over it.
+ *
+ * @param {Object} house - measurements and materials of the house
+ */
+function closeGables({ build, length, halfWidth, eaves, ridge, wallMat, cut: [end, side, by] }) {
+  for (const e of [-1, 1]) {
+    const X = (e * length) / 2;
+    build.face(wallMat, [X, eaves, -halfWidth], [X, eaves, halfWidth], [X, ridge, 0]);
+  }
+  const [X, Z] = [(end * length) / 2, side * halfWidth];
+  build.face(
+    paint('#dcd8cc', { side: 2 }),
+    [X, eaves, Z],
+    [X - end * by, eaves, Z],
+    [X, eaves, Z - side * by],
+  );
 }
 
 /**
