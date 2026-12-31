@@ -6,10 +6,11 @@
 import { createBuilder } from '../core/builder.js';
 import { foundationStone, whitePaint } from '../core/building-parts.js';
 import { SCENE } from '../core/helpers.js';
-import { canvasTexture, paint, standardMaterial } from '../core/materials.js';
+import { paint } from '../core/materials.js';
 import { obstacles, walkAlong } from '../core/meshes.js';
 import { createRandom } from '../core/random.js';
 import { groundHeight } from '../core/terrain.js';
+import { drawChalk } from '../outdoors/ground-lines.js';
 import { hangWashing } from '../outdoors/washing.js';
 import { buildSite } from './building-site.js';
 import { layBareRock, raiseLatticeMast, raiseLightPost } from './hill-details.js';
@@ -27,9 +28,6 @@ const TENT_CANVAS = paint('#e3e0d3', { side: 2 });
 
 /** Metres between the shrubs in a bed. */
 const SHRUB_STEP = 0.95;
-
-/** Chalk, made when the first line is laid. */
-let chalk = null;
 
 for (const { garden } of TOWN)
   for (const [line, width] of garden?.beds ?? []) {
@@ -177,67 +175,6 @@ function raiseRoundSign([x, y, foot, angle]) {
   build.add(disc(0.62, 0.14), whitePaint, 0, 1.05, 0);
   build.add(disc(0.56, 0.18), paint('#e3bd3f'), 0, 1.05, 0);
   build.box(0.66, 0.13, 0.2, paint('#b8402f'), 0, 0.99, 0);
-}
-
-/**
- * The material of the chalk lines: white dust that the boots have worn thin in places.
- */
-function chalkMaterial() {
-  const random = createRandom(1937);
-  const map = canvasTexture(32, 1024, (c, w, h) => {
-    c.fillStyle = 'rgba(244,242,234,1)';
-    c.fillRect(2, 0, w - 4, h);
-    c.globalCompositeOperation = 'destination-out';
-    for (let i = 0; i < 600; i++) {
-      c.fillStyle = `rgba(0,0,0,${0.1 + random() * 0.45})`;
-      c.fillRect(random() * w, random() * h, 1 + random() * 7, 1 + random() * 12);
-    }
-    for (let i = 0; i < 4; i++) {
-      c.fillStyle = `rgba(0,0,0,${0.2 + random() * 0.35})`;
-      c.fillRect(0, random() * h, w, 15 + random() * 60);
-    }
-  });
-  map.wrapS = map.wrapT = THREE.RepeatWrapping;
-  const material = standardMaterial({ map, transparent: true, depthWrite: false, side: 2 });
-  Object.assign(material, { polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4 });
-  material.userData.noShadow = 1;
-  return material;
-}
-
-/**
- * Draws a line of chalk that follows the ground.
- *
- * @param {Array} stroke - the line in metres, and the width
- */
-export function drawChalk([line, width]) {
-  chalk = chalk ?? chalkMaterial();
-  let gone = 0;
-  walkAlong(
-    line,
-    (x, y, long, angle) => {
-      const build = createBuilder(0, 0, 0, 0, sharedTile(x, y));
-      const [cos, sin] = [Math.cos(angle), Math.sin(angle)];
-      const corner = (along, across) => {
-        const [a, b] = [x + cos * along - sin * across, y + sin * along + cos * across];
-        return [a, groundHeight(a, b) + 0.05, -b];
-      };
-      const [half, side] = [long / 2 + 0.01, width / 2];
-      const geometry = new THREE.BufferGeometry();
-      const [a, b, c, d] = [
-        corner(-half, -side),
-        corner(half, -side),
-        corner(half, side),
-        corner(-half, side),
-      ];
-      geometry.setAttribute('position', new THREE.Float32BufferAttribute([a, b, c, a, c, d].flat(), 3));
-      const [v, w] = [gone / 16, (gone + long) / 16];
-      geometry.setAttribute('uv', new THREE.Float32BufferAttribute([0, v, 0, w, 1, w, 0, v, 1, w, 1, v], 2));
-      geometry.computeVertexNormals();
-      build.add(geometry, chalk, 0, 0, 0);
-      gone += long;
-    },
-    1.25,
-  );
 }
 
 /**

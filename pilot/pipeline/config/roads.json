@@ -1377,23 +1377,6 @@
       ]
     },
     {
-      "name": "pavement",
-      "surface": "footpath",
-      "width": 1.9,
-      "line": [
-        {
-          "photo": 2,
-          "pixels": [
-            [1000, 3560],
-            [1650, 3420],
-            [2000, 3340],
-            [2950, 3182],
-            [3200, 3135]
-          ]
-        }
-      ]
-    },
-    {
       "name": "mainRoad",
       "surface": "asphalt",
       "width": 6.2,

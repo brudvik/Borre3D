@@ -137,7 +137,8 @@ trodden away. `yards` are outlines of gravel, and `paths` are `[line, width]`; b
 are paths of cast concrete. `hedges` and `fences` are as in the files of
 the houses, and `bushRows` are `[line, metres between the bushes, height]`. `flowerRows` are `[line, plant, metres
 between the plants, size]`, with a name from `flower-pictures.js`: the beds along the path to the memorial, and the
-triangle in the crossroads. What grew there is assumed.
+triangle in the crossroads. What grew there is assumed. `roadLines` are the marking on Raveien, `[line, kind]`, where the
+kind is `edge`, `junction`, `corner` or `centre`, with lengths and colours in `src/outdoors/ground-lines.js`.
 
 The ground at Åsgårdstrand is made from `pipeline/config/aasgaardstrand.json`: besides the roads and the `streets` it
 has polygons that were sea in 1960 (`seaIn1960`), polygons where no trees are planted (`treeless`), `rocks` that are

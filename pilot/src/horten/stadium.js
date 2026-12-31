@@ -11,7 +11,7 @@ import { signTexture, whitePaint } from '../core/building-parts.js';
 import { paint, standardMaterial } from '../core/materials.js';
 import { obstacles } from '../core/meshes.js';
 import { groundHeight } from '../core/terrain.js';
-import { drawChalk } from '../houses/garden-details.js';
+import { drawChalk } from '../outdoors/ground-lines.js';
 import { sharedTile } from '../houses/house-types.js';
 import { STONE } from '../shading/masonry.js';
 import { STADIUM, STADIUM_ANGLE, stadiumPoint } from './stadium-frame.js';

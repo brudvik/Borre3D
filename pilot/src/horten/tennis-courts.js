@@ -10,7 +10,7 @@ import { whitePaint } from '../core/building-parts.js';
 import { canvasTexture, paint, standardMaterial } from '../core/materials.js';
 import { obstacles } from '../core/meshes.js';
 import { groundHeight } from '../core/terrain.js';
-import { drawChalk } from '../houses/garden-details.js';
+import { drawChalk } from '../outdoors/ground-lines.js';
 import { sharedTile } from '../houses/house-types.js';
 import { wireNetting } from '../outdoors/wire-netting.js';
 
