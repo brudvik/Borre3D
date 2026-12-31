@@ -1,0 +1,90 @@
+{
+  "id": "HORTEN-413",
+  "title": "Pedersgata 5, det blåhvite huset bak trærne",
+  "facts": [
+    "Eldre hus med rødt tak, nesten skjult av store frukttrær i blomst. Det som sees av veggen, er hvitt og blått",
+    "I hagen sto en høy, hvit flaggstang eller stolpe, og et lavt skur med lyst tak"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002509",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Nesten hele fasaden. Trærne skjuler den, og vinduene er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Pedersgata 5",
+  "property": "20/65",
+  "buildings": [
+    {
+      "box": [839.2, 2243.6, 1.2, 9.6, 8, 4, 7.4],
+      "shape": "gable",
+      "wall": "#dfe5e6",
+      "roof": "#a9604f",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.25, 1.35, 1, 1.4],
+          ["F", 0.72, 1.35, 1, 1.4]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.5, 4.3, 0.9, 1.2],
+          ["F", 0.7, 1.35, 1, 1.4]
+        ]
+      }
+    },
+    {
+      "box": [818.4, 2251.6, -0.4, 6.4, 3, 1.9, 2.4],
+      "shape": "gable",
+      "wall": "#6d6a62",
+      "roof": "#cfd0ca",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[822.6, 2231.4, 9]],
+    "fences": [
+      [
+        [
+          [833, 2224.6],
+          [867.4, 2225.2]
+        ],
+        "boards",
+        1.0,
+        null,
+        "#e6e5dd"
+      ]
+    ]
+  }
+}
