@@ -1,0 +1,29 @@
+{
+  "id": "BORRE-076",
+  "title": "Rød garasje",
+  "facts": [
+    "Liten, rød garasje med skrått tak og kraftige, hvite bord rundt kanten. Mot plassen er den åpen mellom hvite stolper"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes flyfoto nr. 141623 fra 27. august 1963 (Nasjonalbiblioteket)",
+    "Widerøes fargebilder nr. 2594 og 2595 fra 19. juli 1960"
+  ],
+  "missing": ["Hva bygningen ble brukt til", "Når den ble bygd"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [-113.6, -109.0, -0.55, 4.8, 3.8, 2.2, 2.6],
+      "shape": "lean",
+      "wall": "red",
+      "roof": "#5b4744",
+      "isOutbuilding": true,
+      "walls": {
+        "l1": [["L", 0.5, 0.05, 2.8, 1.9]],
+        "g1": [["O", 0.5, 0.3, 2.4, 1.6]],
+        "l-1": [],
+        "g-1": []
+      }
+    }
+  ]
+}
