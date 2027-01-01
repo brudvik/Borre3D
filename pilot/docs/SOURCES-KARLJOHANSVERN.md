@@ -203,6 +203,14 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
 - The guard ship by the south quay fits the Andenes class: 56.8 by 9.3 m, three ships taken over in the same weeks.
 - The colours of the cranes are from Widerøe 181761 (1967). Hull colours, decks and deckhouses are assumed.
 
+## Ekserserhuset (KARLJOHANSVERN-055)
+
+- OpenStreetMap puts the name on the school building. The drill hall is the long house with the trees along its south side:
+  the gable, the slope of the roof and the width of 18 metres fit it, and no other house there.
+- The map of today lies about 5 m east and 5 m south of the house in the aerial photo of 1964. The photo is followed.
+- The gable towards the west is from the photo by Jensens (2008). Heights are from the laser model: 5.1 and 10.1 m.
+- The hall, the blackboard in the window and the wall bars are from Borreminne 2020, p. 192. What is assumed is on the card.
+
 ## The docks
 
 - **The large dock** was begun in the autumn of 1959 and was in use in the spring of 1962. It measures about 231 by 36 m in

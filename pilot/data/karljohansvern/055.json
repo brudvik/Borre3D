@@ -1,0 +1,168 @@
+{
+  "id": "KARLJOHANSVERN-055",
+  "title": "Ekserserhuset",
+  "facts": [
+    "Året 1862 står i jern over døra. Huset ble bygd som gymnastikksal for Sjøkrigsskolen, som flyttet hit fra Fredriksvern i 1864 og ble til 1940",
+    "Dette var landets første innendørs idrettshall med håndballbane og turnsal. På folkemunne het den «Ex-en»",
+    "Hallen er 18 meter bred. En håndballbane skal være 20, så strekene endte i en murvegg på den ene siden og i ribbeveggen på den andre",
+    "Falk trente her om vinteren. Midt i 1950-årene kom også søndagsturneringene for hele Vestfold hit",
+    "Resultatene ble skrevet på en slitt krittavle i et dypt vindu mot sør. Der satt også tidtakeren med armbåndsur og sterk stemme",
+    "15. juli 1958 var kongen i byen til 100-årsjubileet, og festen sluttet her",
+    "Tilbygget mot nord kom i 1955",
+    "Du kan gå inn, og opp på galleriet"
+  ],
+  "sources": [
+    "Hortenleksikon, «Ekserserhuset» (https://hortenleksikon.min-sky.org/artikkel/ekserserhuset): bruken",
+    "Borreminne 2020, s. 191–192, «Ny og utendørs sport» (https://www.borreminne.com/article/541-ny-og-utendors-sport): salen, tavla og håndballen",
+    "Borreminne 2018, s. 107 og 123, «Marinebyen Horten» (https://www.borreminne.com/article/494-marinebyen-horten): byggeåret og festen i 1958",
+    "Borreminne 1995, s. 24–26, «Europa-uken 1914 i Horten» (https://www.borreminne.com/article/122-europa-uken-1914-i-horten): galleriet og trærne",
+    "Landsverneplan for Forsvaret, Karljohansvern (https://lovdata.no/dokument/LF/forskrift/2006-05-31-588): hva husene ble brukt til, og byggeår",
+    "Foto fra 2008 av Jensens (Wikimedia Commons, falt i det fri): vestgavlen og sørsiden",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder"
+  ],
+  "missing": [
+    "Hvordan taket så ut innvendig. Takstolene av tre er antatt",
+    "Hvor galleriet og trappa var. De er tegnet over inngangen",
+    "Fargene inne, og hvilke apparater som sto der",
+    "Østgavlen og nordsiden. De er tegnet lik dem vi har bilde av",
+    "Om det ble tent i vinduene om kvelden"
+  ],
+  "basis": "photo",
+  "colours": "Brunrød teglstein, hvite vinduer og rød tegl på taket, som på bildet fra 2008",
+  "buildings": [
+    {
+      "box": [2236, 4968.6, -0.0384, 56, 18, 5.1, 10.1],
+      "shape": "gable",
+      "wall": "#8a6251",
+      "roof": "#a05a42",
+      "drawn": true,
+      "walkIn": true,
+      "parts": {
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2239.7, 4989, -0.0436, 7, 21.6, 3.4, 3.7],
+      "shape": "flat",
+      "wall": "#a07a66",
+      "roof": "#b9b5a8",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 6,
+        "flat": {
+          "edge": "#cfcabd",
+          "high": 0.3,
+          "over": 0.15
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [
+          ["G", 0.15, 1.2, 1.6, 1.3, "#efece2"],
+          ["G", 0.383, 1.2, 1.6, 1.3, "#efece2"],
+          ["G", 0.617, 1.2, 1.6, 1.3, "#efece2"],
+          ["G", 0.85, 1.2, 1.6, 1.3, "#efece2"],
+          ["X", 0.5, 0.05, 1.1, 2.1, "#dcd8cc"]
+        ],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2249.5, 4987, -0.0436, 13, 17.6, 4.2, 4.5],
+      "shape": "flat",
+      "wall": "#a07a66",
+      "roof": "#b9b5a8",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 6,
+        "flat": {
+          "edge": "#cfcabd",
+          "high": 0.3,
+          "over": 0.15
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [
+          ["G", 0.15, 1.3, 1.6, 1.4, "#efece2"],
+          ["G", 0.383, 1.3, 1.6, 1.4, "#efece2"],
+          ["G", 0.617, 1.3, 1.6, 1.4, "#efece2"],
+          ["G", 0.85, 1.3, 1.6, 1.4, "#efece2"]
+        ],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2251.3, 5008, 1.5237, 26, 15, 5, 7.7],
+      "shape": "gable",
+      "wall": "#a07a66",
+      "roof": "#a86a55",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 6,
+        "plainGables": true,
+        "gableColour": "#a07a66"
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.08, 1.3, 1.7, 1.9, "#efece2"],
+          ["G", 0.22, 1.3, 1.7, 1.9, "#efece2"],
+          ["G", 0.36, 1.3, 1.7, 1.9, "#efece2"],
+          ["G", 0.5, 1.3, 1.7, 1.9, "#efece2"],
+          ["G", 0.64, 1.3, 1.7, 1.9, "#efece2"],
+          ["G", 0.78, 1.3, 1.7, 1.9, "#efece2"],
+          ["G", 0.92, 1.3, 1.7, 1.9, "#efece2"]
+        ],
+        "l-1": [
+          ["G", 0.08, 1.3, 1.7, 1.9, "#efece2"],
+          ["G", 0.22, 1.3, 1.7, 1.9, "#efece2"],
+          ["G", 0.36, 1.3, 1.7, 1.9, "#efece2"],
+          ["G", 0.5, 1.3, 1.7, 1.9, "#efece2"],
+          ["G", 0.64, 1.3, 1.7, 1.9, "#efece2"],
+          ["G", 0.78, 1.3, 1.7, 1.9, "#efece2"],
+          ["G", 0.92, 1.3, 1.7, 1.9, "#efece2"]
+        ],
+        "g1": [
+          ["G", 0.2, 1.3, 1.7, 1.9, "#efece2"],
+          ["G", 0.5, 1.3, 1.7, 1.9, "#efece2"],
+          ["G", 0.8, 1.3, 1.7, 1.9, "#efece2"]
+        ],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["linden", 2213.0, 4955.2, 9.5],
+      ["linden", 2219.6, 4954.95, 9.5],
+      ["linden", 2226.2, 4954.7, 9.5],
+      ["linden", 2232.8, 4954.45, 9.5],
+      ["linden", 2239.4, 4954.2, 9.5],
+      ["linden", 2246.0, 4953.95, 9.5],
+      ["linden", 2252.6, 4953.7, 9.5],
+      ["linden", 2259.2, 4953.45, 9.5],
+      ["linden", 2223, 4990, 7],
+      ["linden", 2232.5, 4993, 6],
+      ["linden", 2226, 4988.5, 6]
+    ]
+  }
+}

@@ -46,7 +46,7 @@ export function gymWalls() {
  * @param {number} turn - radians
  * @param {number} count - how many beside each other
  */
-function hangWallBars(house, X, Z, turn, count) {
+export function hangWallBars(house, X, Z, turn, count) {
   const wood = house.paint('#b98a4e', { roughness: 0.5 });
   const { box, add, block } = standHere(house, X, Z, turn);
   const bar = new THREE.CylinderGeometry(0.019, 0.019, count, 8).rotateZ(Math.PI / 2);
@@ -62,7 +62,7 @@ function hangWallBars(house, X, Z, turn, count) {
  * @param {number} X - its middle
  * @param {number} Z - its middle
  */
-function placeHorse(house, X, Z) {
+export function placeHorse(house, X, Z) {
   const { box, add, block } = standHere(house, X, Z, 0);
   const leather = house.paint('#6b4429', { roughness: 0.5 });
   const wood = house.paint(GYM_PINE);
