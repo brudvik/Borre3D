@@ -1,0 +1,64 @@
+{
+  "id": "SKOPPUM-144",
+  "title": "Hus med hvitt gjerde nord for Solberg",
+  "facts": [
+    "Lite hus med kritthvitt tak, trolig av nye plater. Foran huset går det et langt, hvitt gjerde",
+    "Målt opp på et loddrett flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Hvem som bodde der i 1964", "Når huset ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "basis": "map",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Vikveien 382",
+  "property": "35/25",
+  "buildings": [
+    {
+      "box": [-1759.6, 2584.9, 1.6, 8.8, 6.8, 2.8, 4.2],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#dcdad2",
+      "isOld": false,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[1.4, -1.2, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.25, 1.2, 1.5, 1.2],
+          ["F", 0.75, 1.2, 1.5, 1.2]
+        ],
+        "l-1": [],
+        "g1": [
+          ["F", 0.3, 1.2, 1.5, 1.2],
+          ["F", 0.7, 1.2, 1.5, 1.2]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1.5, 1.2],
+          ["F", 0.72, 1.2, 1.5, 1.2]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [-1762.3, 2575],
+          [-1754, 2574.4],
+          [-1743.6, 2572.7]
+        ],
+        "boards",
+        1
+      ]
+    ],
+    "trees": [
+      ["spruce", -1745.5, 2580, 11],
+      ["spruce", -1766.5, 2579, 9]
+    ]
+  }
+}
