@@ -1,0 +1,76 @@
+{
+  "id": "KARLJOHANSVERN-074",
+  "title": "Det lange huset i Møringaveien",
+  "facts": [
+    "Et langt, lavt hus i vinkel med veien. Taket har tre ulike farger på flyfotoet, så det er trolig bygd i flere omganger"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Skråfoto i farger fra Widerøe (Nasjonalbiblioteket, falt i det fri), nr. 179712: fargene, takene og vinduene"
+  ],
+  "missing": ["Hva huset ble brukt til, og når det ble bygd", "Vinduene og dørene. De er antatt"],
+  "basis": "photo",
+  "colours": "Gulbrun vegg og grått og lyst tak. Fargene er antatt ut fra flyfotoet",
+  "buildings": [
+    {
+      "box": [2285.9, 5190.8, 1.0996, 9.4, 9.5, 3, 5],
+      "shape": "gable",
+      "wall": "#a8884f",
+      "roof": "#6f6d68",
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#9a968c"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.25, 1, 1.2, 1.2, "#efece2"],
+          ["T", 0.75, 1, 1.2, 1.2, "#efece2"]
+        ],
+        "l-1": [
+          ["T", 0.25, 1, 1.2, 1.2, "#efece2"],
+          ["T", 0.75, 1, 1.2, 1.2, "#efece2"]
+        ],
+        "g1": [
+          ["T", 0.3, 1, 1.2, 1.2, "#efece2"],
+          ["T", 0.7, 1, 1.2, 1.2, "#efece2"]
+        ],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2280.4, 5179.9, 1.0996, 15, 9, 2.9, 4.7],
+      "shape": "gable",
+      "wall": "#a8884f",
+      "roof": "#a8a69d",
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#9a968c"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.08, 1, 1.2, 1.2, "#efece2"],
+          ["T", 0.36, 1, 1.2, 1.2, "#efece2"],
+          ["T", 0.64, 1, 1.2, 1.2, "#efece2"],
+          ["T", 0.92, 1, 1.2, 1.2, "#efece2"]
+        ],
+        "l-1": [
+          ["D", 0.3, 0.1, 1.0, 2.1, "#6a4a34"],
+          ["T", 0.1, 1, 1.2, 1.2, "#efece2"],
+          ["T", 0.633, 1, 1.2, 1.2, "#efece2"],
+          ["T", 0.9, 1, 1.2, 1.2, "#efece2"]
+        ],
+        "g1": [],
+        "g-1": [
+          ["T", 0.3, 1, 1.2, 1.2, "#efece2"],
+          ["T", 0.7, 1, 1.2, 1.2, "#efece2"]
+        ],
+        "trim": "#eceae0"
+      }
+    }
+  ]
+}
