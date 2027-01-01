@@ -2,102 +2,89 @@
   "id": "ADAL-069",
   "title": "Lite bruk ved Kimestadveien 130",
   "facts": [
-    "Et lite bruk der Kimestadveien svinger over bekken. Det hvite huset har en mørk skygge på 15 meter, så det må ha vært høyt",
-    "Husene er målt opp på loddrette flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+    "Et lite bruk der Kimestadveien svinger over bekken. Huset er hvitt, med én etasje på høy grunnmur, lyst tak og pipe midt på mønet",
+    "Uthuset ligger med den hvite gavlen mot vest og teglstein på taket. Mellom husene og bekken var det kjøkkenhage"
   ],
   "sources": [
-    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
-    "Kartverkets adresseregister: dagens adresse"
+    "Skråfoto fra Widerøe, 1956 (Nasjonalbiblioteket, falt i det fri), nr. BK-4524: vegger, vinduer, pipe og tak sett fra vest",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister og stedsnavnregister: dagens adresse"
   ],
-  "missing": ["Hvem som bodde der i 1964", "Når husene ble bygd", "Vegger, vinduer og farger. De er antatt"],
-  "basis": "map",
+  "missing": ["Hvem som drev bruket i 1964", "Når husene ble bygd", "Veggene mot øst og sør. De er antatt"],
+  "basis": "photo",
   "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
   "address": "Kimestadveien 130B",
   "property": "51/12",
   "buildings": [
     {
-      "box": [-2200.6, -1545.6, 0.03, 17.4, 8.4, 3.8, 6.9],
+      "box": [-2193.2, -1542.2, 0.1, 14.6, 5.9, 3, 5.3],
       "shape": "gable",
-      "wall": "#8a3436",
-      "roof": "#8f6657",
+      "wall": "#d8d2c4",
+      "roof": "#a0705a",
       "isOutbuilding": true,
       "isOld": true,
       "parts": {
-        "plinth": 0.5,
+        "plinth": 0.3,
         "boarded": true,
         "chimneys": []
       },
       "walls": {
         "l1": [
-          ["L", 0.27, 0.1, 3.2, 3.2, "#6c2b2e"],
-          ["L", 0.72, 0.1, 2.8, 2.9, "#6c2b2e"]
+          ["L", 0.3, 0.1, 2.8, 2.6, "#5f554c"],
+          ["D", 0.6, 0.05, 1, 2.05, "#5f554c"],
+          ["k", 0.85, 1.1, 0.7, 0.6, "#e6e2d6"]
         ],
         "l-1": [
-          ["L", 0.51, 0.1, 3.2, 3.2, "#6c2b2e"],
-          ["k", 0.1, 1.3, 0.8, 0.7, "#e6e2d6"],
-          ["k", 0.2, 1.3, 0.8, 0.7, "#e6e2d6"],
-          ["k", 0.85, 1.3, 0.8, 0.7, "#e6e2d6"]
+          ["k", 0.3, 1.1, 0.7, 0.6, "#e6e2d6"],
+          ["k", 0.6, 1.1, 0.7, 0.6, "#e6e2d6"]
         ],
-        "g1": [
-          ["k", 0.5, 4.9, 0.8, 1, "#e6e2d6"],
-          ["L", 0.5, 0.1, 2.8, 2.9, "#6c2b2e"]
-        ],
-        "g-1": [
-          ["k", 0.5, 4.9, 0.8, 1, "#e6e2d6"],
-          ["k", 0.25, 1.3, 0.8, 0.7, "#e6e2d6"],
-          ["k", 0.75, 1.3, 0.8, 0.7, "#e6e2d6"]
-        ]
+        "g1": [["L", 0.5, 0.1, 2.4, 2.4, "#5f554c"]],
+        "g-1": [["k", 0.5, 3.1, 0.6, 0.7, "#e6e2d6"]]
       }
     },
     {
-      "box": [-2202, -1556, 1.6, 9, 7.6, 5.1, 7.8],
+      "box": [-2195.3, -1555.5, 1.66, 8.8, 7, 4, 7.2],
       "shape": "gable",
       "wall": "#eceae2",
       "roof": "#dcdad2",
       "isOld": true,
       "parts": {
-        "plinth": 0.5,
-        "chimneys": [[0.5, 0, "brick"]],
+        "plinth": 0.9,
         "boarded": true,
-        "wallKind": 2
+        "chimneys": [[0, 0, "white"]]
       },
       "walls": {
         "l1": [
-          ["F", 0.25, 1.2, 1, 1.3],
-          ["F", 0.75, 1.2, 1, 1.3],
-          ["D", 0.5, 0.4, 0.95, 2.05, "#7a3a34"],
-          ["F", 0.25, 3.9, 0.95, 1.25],
-          ["F", 0.75, 3.9, 0.95, 1.25]
+          ["F", 0.2, 1.5, 1.1, 1.5],
+          ["F", 0.8, 1.5, 1.1, 1.5],
+          ["D", 0.5, 1, 0.95, 2.05, "#6a4a35"]
         ],
         "l-1": [
-          ["F", 0.25, 1.2, 1, 1.3],
-          ["F", 0.75, 1.2, 1, 1.3],
-          ["F", 0.25, 3.9, 0.95, 1.25],
-          ["F", 0.75, 3.9, 0.95, 1.25]
+          ["F", 0.18, 1.5, 1.1, 1.5],
+          ["F", 0.37, 1.5, 1.1, 1.5],
+          ["F", 0.82, 1.5, 1.1, 1.5],
+          ["K", 0.2, 0.2, 0.6, 0.35]
         ],
         "g1": [
-          ["F", 0.3, 1.2, 1, 1.3],
-          ["F", 0.7, 1.2, 1, 1.3],
-          ["F", 0.3, 3.9, 0.95, 1.25],
-          ["F", 0.7, 3.9, 0.95, 1.25]
+          ["F", 0.45, 4.4, 0.9, 1.3],
+          ["k", 0.3, 1.9, 0.6, 0.7, "#e6e2d6"]
         ],
         "g-1": [
-          ["F", 0.28, 1.2, 1, 1.3],
-          ["F", 0.72, 1.2, 1, 1.3],
-          ["F", 0.28, 3.9, 0.95, 1.25],
-          ["F", 0.72, 3.9, 0.95, 1.25]
+          ["F", 0.3, 1.5, 1.1, 1.5],
+          ["F", 0.7, 1.5, 1.1, 1.5],
+          ["F", 0.5, 4.4, 0.9, 1.3]
         ]
       }
     }
   ],
   "garden": {
     "trees": [
-      ["spruce", -2212, -1523.0, 8],
-      ["spruce", -2208, -1521.4, 8],
-      ["spruce", -2204, -1519.8, 8],
-      ["spruce", -2200, -1518.2, 8],
-      ["spruce", -2196, -1516.6, 8],
-      ["spruce", -2192, -1515.0, 8]
+      ["spruce", -2205, -1528, 8],
+      ["spruce", -2201.5, -1526.5, 8],
+      ["spruce", -2197.5, -1525, 8],
+      ["spruce", -2194, -1523.2, 8],
+      ["spruce", -2191, -1522, 8],
+      ["spruce", -2188.6, -1521.2, 8]
     ]
   }
 }
