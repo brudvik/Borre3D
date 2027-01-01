@@ -3,16 +3,15 @@
   "title": "Lang trebygning i skogkanten, Langgrunn",
   "facts": [
     "Bygningen på 42 meter står skrått i skogkanten nord for idrettsplassen. På flyfotoet fra 1964 mangler taket i den nordre enden, så den var under riving eller forfall",
+    "På det tyske kartet over MAZA ligger «skur for oppsamling», nr. 8, omtrent her. Like ved sto en stall og et vedskur",
     "I 1947 var den hel"
   ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, takform, skygger og vei. Taket er borte i nord",
-    "Skråfoto fra Widerøe, 1947 (Nasjonalbiblioteket, falt i det fri): taket mellom trærne"
+    "Skråfoto fra Widerøe, 1947 (Nasjonalbiblioteket, falt i det fri): taket mellom trærne",
+    "Borreminne 2005, s. 37–42: Egil Bexrud, «MAZA», med tysk kart over anlegget og nøkkel til det (borreminne.com/article/287)"
   ],
-  "missing": [
-    "Hva den ble brukt til. Den kan ha vært mannskapsbrakke eller lagerbygning",
-    "Vegger, vinduer og farger er antatt"
-  ],
+  "missing": ["Hva den ble brukt til etter krigen", "Vegger, vinduer og farger er antatt"],
   "basis": "photo",
   "colours": "Brune, umalte vegger er antatt. Taket er grått",
   "buildings": [
