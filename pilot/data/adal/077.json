@@ -1,0 +1,142 @@
+{
+  "id": "ADAL-077",
+  "title": "Nordre Pjonkerød",
+  "facts": [
+    "Et gammelt sted mellom jernbanen og Adalsveien. Huset er bygget i vinkel, med en lang, mørk del mot øst og en lysere del mot vest",
+    "Det lange skuret sør for huset er 33 meter i dagens kart, men på bildet fra 1964 er det bare 21. Jordene rundt var i ferd med å gro igjen",
+    "Husene er målt opp på loddrette flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets stedsnavnregister: navnet Nordre Pjonkerød"
+  ],
+  "missing": ["Hvem som bodde der i 1964", "Når husene ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "basis": "map",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "buildings": [
+    {
+      "box": [-2687.6, -565, 1.5, 20, 7.4, 3.4, 6.1],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#77726a",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [
+          [-4, 0, "brick"],
+          [4, 0, "brick"]
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.1, 1.2, 1, 1.3],
+          ["F", 0.3, 1.2, 1, 1.3],
+          ["F", 0.7, 1.2, 1, 1.3],
+          ["F", 0.9, 1.2, 1, 1.3],
+          ["D", 0.5, 0.4, 0.95, 2.05, "#5f6b62"]
+        ],
+        "l-1": [
+          ["F", 0.1, 1.2, 1, 1.3],
+          ["F", 0.5, 1.2, 1, 1.3],
+          ["F", 0.9, 1.2, 1, 1.3]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1, 1.3],
+          ["F", 0.7, 1.2, 1, 1.3],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1, 1.3],
+          ["F", 0.72, 1.2, 1, 1.3],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-2695.6, -570, 0, 8.4, 10, 3.4, 7.0],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#8a6a5e",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.25, 1.2, 1, 1.3],
+          ["F", 0.75, 1.2, 1, 1.3],
+          ["D", 0.5, 0.4, 0.95, 2.05, "#6a4a35"]
+        ],
+        "l-1": [
+          ["F", 0.25, 1.2, 1, 1.3],
+          ["F", 0.75, 1.2, 1, 1.3]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1, 1.3],
+          ["F", 0.7, 1.2, 1, 1.3],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1, 1.3],
+          ["F", 0.72, 1.2, 1, 1.3],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-2670, -537.6, 0.18, 8.6, 8.4, 3, 5.8],
+      "shape": "gable",
+      "wall": "#8a3436",
+      "roof": "#8f6657",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.35, 0.05, 2.3, 2.1, "#6c2b2e"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-2679.6, -597.4, 1.5, 21, 6, 2.6, 4.6],
+      "shape": "gable",
+      "wall": "#8a3436",
+      "roof": "#a0705a",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.35, 0.05, 2.3, 2.1, "#6c2b2e"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ],
+  "replaces": [
+    [-2669.3, -537.3],
+    [-2688.5, -567.5],
+    [-2698, -570],
+    [-2678.2, -600.7]
+  ]
+}
