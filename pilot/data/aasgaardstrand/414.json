@@ -1,0 +1,120 @@
+{
+  "id": "AASGAARDSTRAND-414",
+  "title": "Langt, okergult hus med verksted",
+  "facts": [
+    "Langt, okergult hus i én etasje med lyst tak, tett i tett med verkstedet på andre siden av jordet. Sør i huset er det en lav del med garasjeport",
+    "Huset var nytt i 1960. Bak lå en haug med grov stein og et hvitt skur, og skogen begynte like ved"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002688",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Odins vei 1A",
+  "property": "2/100",
+  "buildings": [
+    {
+      "box": [-937, -3413.8, 1.32, 15, 10.2, 3.8, 6.2],
+      "shape": "gable",
+      "wall": "#b8862f",
+      "roof": "#b9b6ab",
+      "parts": {
+        "plinth": 0.9,
+        "chimneys": [[1, 0, "zinc"]],
+        "wings": [
+          {
+            "from": 0,
+            "to": 7.3,
+            "out": 0.12,
+            "eave": 3.8,
+            "ridge": 6.3,
+            "features": [
+              ["F", 0.3, 1.4, 1, 1.2],
+              ["F", 0.78, 1.4, 1, 1.2],
+              ["k", 0.5, 4.9, 0.5, 0.5]
+            ]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.12, 1.4, 1.1, 1.2],
+          ["F", 0.33, 1.4, 1.1, 1.2],
+          ["F", 0.6, 1.4, 1, 1.2],
+          ["F", 0.86, 1.4, 1, 1.2],
+          ["K", 0.12, -0.1, 0.7, 0.35],
+          ["K", 0.3, -0.1, 0.7, 0.35],
+          ["K", 0.45, -0.1, 0.7, 0.35],
+          ["K", 0.6, -0.1, 0.7, 0.35],
+          ["K", 0.86, -0.1, 0.7, 0.35]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25]
+        ],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-939.6, -3424.8, 1.32, 7, 9, 2.9, 4.9],
+      "shape": "gable",
+      "wall": "#b8862f",
+      "roof": "#b9b6ab",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.3,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["L", 0.5, 0.1, 2.8, 2.2, "#8a7a5a"]],
+        "l-1": [["F", 0.5, 1.35, 1.15, 1.25]],
+        "g1": [],
+        "g-1": [
+          ["F", 0.3, 1.4, 0.8, 0.7],
+          ["F", 0.7, 1.4, 0.8, 0.7]
+        ]
+      }
+    },
+    {
+      "box": [-948.4, -3433.6, -0.2, 5.4, 4.4, 2.4, 3.2],
+      "shape": "gable",
+      "wall": "#e9e8e0",
+      "roof": "#9a9a96",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["D", 0.7, 0.05, 1, 2.05, "#7a4a32"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "site": {
+      "heaps": [
+        [-957, -3426, 0.3, 6, 4, 1],
+        [-951.6, -3440, 0, 4, 3, 0.7]
+      ]
+    }
+  }
+}
