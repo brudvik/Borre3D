@@ -1,0 +1,39 @@
+{
+  "id": "AASGAARDSTRAND-467",
+  "title": "Hvit hytte i treklyngen",
+  "facts": [
+    "En liten, hvit hytte med lyst pyramidetak i kanten av en treklynge, med utsikt over jordet mot byen. Den er borte i dag"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115491",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse og tak"
+  ],
+  "missing": [
+    "Hva den ble brukt til",
+    "Når husene ble bygd, og når den ble borte",
+    "Veggene mot nord, sør og vest. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [78.7, -4167.2, 1.571, 4.4, 4, 2.3, 3.6],
+      "shape": "hip",
+      "wall": "#eceae2",
+      "roof": "#c9c5bb",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["O", 0.16, 1, 0.9, 1]],
+        "l-1": [],
+        "g1": [["D", 0.5, 0.1, 0.95, 2.05, "#6f6a64"]],
+        "g-1": []
+      }
+    }
+  ]
+}
