@@ -1,0 +1,93 @@
+{
+  "id": "OYENE-114",
+  "title": "Huset øst i fortskogen",
+  "facts": [
+    "Et langt hus i to deler med saltak. Den nordre delen er høyest og har det lyseste taket",
+    "Foran huset ligger en åpen, rund grasplass"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "Lokalhistoriewiki, «Vealøs (Horten)» (https://lokalhistoriewiki.no/wiki/Veal%C3%B8s_(Horten)), bygd på Forsvarets verneplan"
+  ],
+  "missing": ["Hva huset ble brukt til", "Vinduene og dørene. Flyfotoet viser bare taket"],
+  "basis": "photo",
+  "colours": "Hvitmalt treverk. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [2394.2, 6611.6, -1.5882, 9.4, 13.2, 4.4, 6.8],
+      "shape": "gable",
+      "wall": "#e9e5d8",
+      "roof": "#85867f",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "roofKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.14, 1.3, 0.9, 0.8, "#7c766a"],
+          ["T", 0.86, 1.3, 0.9, 0.8, "#7c766a"]
+        ],
+        "l-1": [
+          ["T", 0.14, 1.3, 0.9, 0.8, "#7c766a"],
+          ["T", 0.86, 1.3, 0.9, 0.8, "#7c766a"],
+          ["L", 0.5, 0.05, 2.2, 2.3, "#4a2722"]
+        ],
+        "g1": [],
+        "g-1": [["L", 0.5, 0.05, 2.6, 2.5, "#4a2722"]],
+        "trim": "#7c766a"
+      }
+    },
+    {
+      "box": [2396.4, 6600.6, -1.501, 12.8, 11.4, 3.2, 5.6],
+      "shape": "gable",
+      "wall": "#e9e5d8",
+      "roof": "#72736d",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "roofKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.14, 1.1, 0.9, 0.8, "#7c766a"],
+          ["T", 0.5, 1.1, 0.9, 0.8, "#7c766a"],
+          ["T", 0.86, 1.1, 0.9, 0.8, "#7c766a"]
+        ],
+        "l-1": [
+          ["T", 0.14, 1.1, 0.9, 0.8, "#7c766a"],
+          ["T", 0.86, 1.1, 0.9, 0.8, "#7c766a"],
+          ["L", 0.5, 0.05, 2.2, 2.3, "#4a2722"]
+        ],
+        "g1": [],
+        "g-1": [],
+        "trim": "#7c766a"
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [2384.7, 6619.5],
+        [2384.5, 6604.1],
+        [2403.7, 6603.7],
+        [2403.9, 6619.1]
+      ],
+      [
+        [2387.1, 6609.4],
+        [2388.4, 6590.6],
+        [2405.7, 6591.8],
+        [2404.4, 6610.6]
+      ]
+    ]
+  }
+}
