@@ -1,0 +1,80 @@
+{
+  "id": "HORTEN-627",
+  "title": "Øysteins gate 12, brunt og blått hus med lyst tak",
+  "facts": [
+    "Huset har okerbrune vegger, lyst, slakt tak og sterkt blå kanter, og skilte seg ut blant de eldre nabohusene",
+    "Det er bygd i vinkel og ligger godt gjemt mellom trærne",
+    "Arkitekten er ikke kjent for oss",
+    "Målt i flyfotoet er huset omtrent 12,4 x 6,4 m"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002493 og 002509",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Når huset ble bygd, og hvem som tegnet det",
+    "Vinduer og dører. Trærne skjuler det meste av veggene"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Øysteins gate 12",
+  "property": "20/327",
+  "buildings": [
+    {
+      "box": [960.7, 1979.9, -0.353, 12.4, 6.4, 3.4, 4.9],
+      "shape": "gable",
+      "wall": "#a9743c",
+      "roof": "#c3c0b4",
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[0.8, -0.3, "brick"]],
+        "boarded": true
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.24, 1.0, 2.2, 1.35],
+          ["F", 0.56, 1.15, 1.15, 1.2],
+          ["F", 0.84, 1.15, 1.15, 1.2]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.15, 1.1, 1.2],
+          ["D", 0.5, 0.25, 0.95, 2.05],
+          ["F", 0.8, 1.15, 1.1, 1.2]
+        ],
+        "g1": [
+          ["F", 0.3, 1.15, 1.1, 1.2],
+          ["F", 0.72, 1.15, 1.1, 1.2]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.15, 1.1, 1.2],
+          ["F", 0.72, 1.15, 1.1, 1.2]
+        ]
+      },
+      "trim": "#2f5f9f"
+    },
+    {
+      "box": [958.8, 1985.2, 1.218, 6.2, 6, 3.2, 4.3],
+      "shape": "gable",
+      "wall": "#a9743c",
+      "roof": "#c3c0b4",
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {}
+    }
+  ],
+  "garden": {
+    "isNew": true,
+    "trees": [
+      ["broadleaf", 954, 1970, 9],
+      ["broadleaf", 961, 1970, 10],
+      ["broadleaf", 969, 1978, 9]
+    ]
+  },
+  "replaces": [
+    [961.3, 1982.4],
+    [970.9, 2090.0]
+  ]
+}
