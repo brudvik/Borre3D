@@ -1,0 +1,154 @@
+{
+  "id": "OYENE-047",
+  "title": "Det hvite huset på vestpynten",
+  "facts": [
+    "Et høyt, hvitt hus med rødt tegltak ytterst på pynten mot Løvøya. Det er synlig på lang avstand på fotografiet fra 1967",
+    "Skyggen på flyfotoet er like lang som huset, så det hadde to etasjer. To lave utbygg står i hver sin ende",
+    "To uthus lå litt lenger inne, det ene med rødlig tak",
+    "Oppsynsmannen på øya flyttet ut i april 1940 og kom ikke tilbake. Om dette var boligen hans, er ikke kjent",
+    "Øya hørte til marinen og var stengt for folk flest. Her ble det lagret ammunisjon og arbeidet med sprengstoff"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "Skråfoto i farger fra Widerøe, 8. juni 1967 (Nasjonalbiblioteket, falt i det fri), nr. 176046: fargene, sett langt borte",
+    "Wikipedia, «Mellomøya» (https://no.wikipedia.org/wiki/Mellom%C3%B8ya)",
+    "Borreminne 2015, s. 102, «Evakueringen 9. april, 75 år etter» (https://www.borreminne.com/article/414-evakueringen-9-april-75-ar-etter): oppsynsmannen på øya"
+  ],
+  "missing": [
+    "Hva huset ble brukt til i 1964, og når det ble bygd",
+    "Hvem som bodde her i 1964",
+    "Flaggstanga er antatt",
+    "Vinduene og dørene. Flyfotoet viser bare taket"
+  ],
+  "basis": "photo",
+  "colours": "Hvitmalt kledning og rødt tegltak, som på fotografiet fra 1967. Uthusenes farger er delvis antatt",
+  "buildings": [
+    {
+      "box": [326.2, 6619.6, -0.2793, 11, 9, 5.6, 8.5],
+      "shape": "gable",
+      "wall": "#efece2",
+      "roof": "#9a4f3a",
+      "parts": {
+        "chimneys": [[0.1, 0, "brick"]],
+        "wallKind": 1,
+        "roofKind": 3,
+        "plinth": 0.6,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1.1, 1.1, 1.5, "#efece2"],
+          ["T", 0.373, 1.1, 1.1, 1.5, "#efece2"],
+          ["T", 0.627, 1.1, 1.1, 1.5, "#efece2"],
+          ["T", 0.88, 1.1, 1.1, 1.5, "#efece2"],
+          ["T", 0.12, 3.8, 1.1, 1.3, "#efece2"],
+          ["T", 0.373, 3.8, 1.1, 1.3, "#efece2"],
+          ["T", 0.627, 3.8, 1.1, 1.3, "#efece2"],
+          ["T", 0.88, 3.8, 1.1, 1.3, "#efece2"]
+        ],
+        "l-1": [
+          ["D", 0.5, 0.3, 1.1, 2.1, "#5f4a38"],
+          ["T", 0.15, 1.1, 1, 1.4, "#efece2"],
+          ["T", 0.85, 1.1, 1, 1.4, "#efece2"],
+          ["T", 0.15, 3.8, 1, 1.3, "#efece2"],
+          ["T", 0.5, 3.8, 1, 1.3, "#efece2"],
+          ["T", 0.85, 3.8, 1, 1.3, "#efece2"]
+        ],
+        "g1": [
+          ["T", 0.3, 1.1, 1.1, 1.4, "#efece2"],
+          ["T", 0.7, 1.1, 1.1, 1.4, "#efece2"],
+          ["T", 0.5, 3.9, 1.1, 1.3, "#efece2"]
+        ],
+        "g-1": [
+          ["T", 0.3, 1.1, 1.1, 1.4, "#efece2"],
+          ["T", 0.7, 1.1, 1.1, 1.4, "#efece2"],
+          ["T", 0.5, 3.9, 1.1, 1.3, "#efece2"]
+        ],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [324, 6613.6, -0.2793, 4.4, 2.6, 2.5, 3],
+      "shape": "lean",
+      "wall": "#efece2",
+      "roof": "#8f4a36",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [["T", 0.5, 1, 1.2, 1.1, "#efece2"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [364, 6624, -0.3142, 8.6, 5.4, 2.6, 4],
+      "shape": "gable",
+      "wall": "#7f3029",
+      "roof": "#7a3e2c",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "roofKind": 3,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.14, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.86, 1.9, 0.9, 0.8, "#e2ddd0"]
+        ],
+        "l-1": [
+          ["T", 0.14, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.86, 1.9, 0.9, 0.8, "#e2ddd0"]
+        ],
+        "g1": [],
+        "g-1": [["L", 0.5, 0.05, 2.2680000000000002, 2.35, "#4a2722"]],
+        "trim": "#e2ddd0"
+      }
+    },
+    {
+      "box": [356.6, 6635, -0.3142, 5.4, 4, 2.2, 2.6],
+      "shape": "lean",
+      "wall": "#e9e5d8",
+      "roof": "#85867f",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "roofKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [["T", 0.5, 1.9, 0.9, 0.8, "#e2ddd0"]],
+        "l-1": [["T", 0.5, 1.9, 0.9, 0.8, "#e2ddd0"]],
+        "g1": [["L", 0.5, 0.05, 1.68, 1.9500000000000002, "#4a2722"]],
+        "g-1": [],
+        "trim": "#e2ddd0"
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [312, 6598],
+        [350, 6598],
+        [372, 6612],
+        [372, 6645],
+        [345, 6645],
+        [312, 6640]
+      ]
+    ],
+    "flagpoles": [[337, 6611, 9]]
+  }
+}
