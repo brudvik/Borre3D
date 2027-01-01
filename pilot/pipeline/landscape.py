@@ -21,6 +21,7 @@ from .road_surroundings import clear_main_roads, roads_at_borders
 from .shore import add_shore
 from .south import add_south
 from .terrain_seams import fill_level_crossing, join_seams, raise_woods
+from .town_looks import give_town_looks
 from .tree_clearance import clear_houses
 from .west import add_west
 from .vicarage_ground import outside_open_fields
@@ -63,6 +64,7 @@ def run():
     add_aasgaardstrand(scene, mosaic)
     add_shore(scene)
     add_horten_town(scene)
+    give_town_looks(scene)
     join_seams(park, [tile for tile in scene["westTiles"] if tile["picture"] in ("north1", "shore1")])
     join_seams(near, [far, park, *scene["westTiles"]])
     add_crossing(scene)
