@@ -191,6 +191,12 @@ heights of today and `pipeline/config/langgrunn.json`, with the same keys as `gl
 the water of 1964, `changedSince` where a harbour and new houses were built later, `stony` the rocks along the shore, and
 `young` where the trees are low. Run it again after a change in `data/langgrunn` that adds, moves or removes a building.
 
+## steinsnes-land.json
+
+The land at Steinsnes and Rørestrand, made by the step `steinsnes` in the same way from `pipeline/config/steinsnes.json`.
+Today's harbour at Rørestrand is filled out between two piers of 1964, and `sea` takes it away. `wooded` is the only
+place with woods: the gardens are dark in the photo, and get fruit trees where `data/horten` has none of its own.
+
 ## churchyard.json
 
 The graves around Borre church, from the step `churchyard` and `pipeline/config/churchyard.json`. `stones` are `[x, y]`,

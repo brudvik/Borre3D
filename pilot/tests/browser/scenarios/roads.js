@@ -73,8 +73,9 @@ export default async function ({ pilot, check }) {
     skoppum5: 14,
     skoppum6: 150,
     north1: 12,
-    north2: 26, // at Røre, yards and drives go up to walls, steps and terraces
+    north2: 40, // at Røre and Granly, yards and drives go up to walls, steps and terraces
     north3: 24, // buses and cars that were parked by the street at the bus factory, and sheds at the edge of yards
+    north4: 3, // sheds close to the drives
     north5: 2,
     north6: 25,
     north7: 7,
@@ -99,6 +100,7 @@ export default async function ({ pilot, check }) {
     semb1: 100, // the vase and the trees in the yard, the walls and steps of the park, and hedges close to the road
     semb2: 65, // the same from farther away
     semb5: 8,
+    steinsnes3: 14, // the gravel yard of the nursery goes up to its houses
     langgrunn1: 5, // the yard in front of the mess building, and the drive around the dwelling
     solhoiden1: 35, // the yard of the hotel, and the open gravel around the sheds of the quarry
     apenes1: 7, // the two rows of petrol pumps stand on open gravel, and a yard goes up to the wall of its house
@@ -127,6 +129,8 @@ export default async function ({ pilot, check }) {
     semb3: 190, // one road through the woods
     semb4: 400,
     langgrunn2: 800, // one road between the halls
+    steinsnes2: 900, // the shore at Rørestrand, with farm tracks
+    steinsnes3: 400, // most of it is sea
     kanalen2: 500, // only the towpaths along the canal
   };
   // In the park, the stones of the pier and the breakwater lie south of y = -390.

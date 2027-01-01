@@ -41,6 +41,7 @@ STEPS = [
     ("solhoiden", "solhoiden", "data/solhoiden-land.json and the ground textures around Solhøiden"),
     ("apenes", "apenes", "data/apenes-land.json and the ground texture around the petrol station at Apenes"),
     ("langgrunn", "langgrunn", "data/langgrunn-land.json and the ground textures around the seamen's school"),
+    ("steinsnes", "steinsnes", "data/steinsnes-land.json and the ground textures at Steinsnes and Rørestrand"),
     ("churchyard", "churchyard", "data/churchyard.json, the graves around Borre church"),
     ("old-oaks", "old_oaks", "data/old-oaks.json, the oldest oaks as they were in 1964"),
     ("register", "register", "data/register.json and husregister.csv"),

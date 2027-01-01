@@ -38,6 +38,7 @@ export const DATA_FILES = [
   'hospital-land',
   'folk-school-land',
   ...['semb-land', 'glenne-land', 'solhoiden-land', 'apenes-land', 'langgrunn-land'],
+  'steinsnes-land',
   'old-oaks',
 ];
 
@@ -99,6 +100,7 @@ export const GROUND = [
     'langgrunn1',
     'langgrunn2',
   ],
+  ...['steinsnes1', 'steinsnes2', 'steinsnes3'],
   ...['south1', 'south2', 'south3', 'south4', 'south5', 'south6', 'shore1', 'aasgaardstrand-wide'],
   ...['aasgaardstrand1', 'aasgaardstrand2', 'aasgaardstrand3', 'aasgaardstrand4'],
   ...['aasgaardstrand5', 'aasgaardstrand6', 'aasgaardstrand7', 'aasgaardstrand8'],

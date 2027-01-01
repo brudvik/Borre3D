@@ -21,6 +21,7 @@ globalThis.DATA = {
   'solhoiden-land': JSON.parse(read('data/solhoiden-land.json')),
   'apenes-land': JSON.parse(read('data/apenes-land.json')),
   'langgrunn-land': JSON.parse(read('data/langgrunn-land.json')),
+  'steinsnes-land': JSON.parse(read('data/steinsnes-land.json')),
 };
 const railway = await import('../../src/railway/alignment.js');
 const { GROUND_LAYERS } = await import('../../src/ground/ground-layers.js');

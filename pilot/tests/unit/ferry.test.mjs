@@ -22,6 +22,7 @@ const [
   solhoiden,
   apenes,
   langgrunn,
+  steinsnes,
 ] = [
   'scene',
   'east',
@@ -36,6 +37,7 @@ const [
   'solhoiden-land',
   'apenes-land',
   'langgrunn-land',
+  'steinsnes-land',
 ].map((name) => JSON.parse(read(`data/${name}.json`)));
 globalThis.DATA = {
   scene,
@@ -51,6 +53,7 @@ globalThis.DATA = {
   'solhoiden-land': solhoiden,
   'apenes-land': apenes,
   'langgrunn-land': langgrunn,
+  'steinsnes-land': steinsnes,
 };
 const { groundHeight } = await import('../../src/core/terrain.js');
 const { BERTHS, SEA_LEVEL } = await import('../../src/ferry/berths.js');
