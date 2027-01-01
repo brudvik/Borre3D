@@ -1,0 +1,88 @@
+{
+  "id": "HORTEN-550",
+  "title": "Parkveien 8, mørkerødt hus med frontgavl",
+  "facts": [
+    "Mørkerødt trehus i halvannen etasje med brunt, halvvalmet tak og en frontgavl med vinduer i to høyder",
+    "På gårdsplassen bak huset var det grus, og i hagen sto en høy, hvit flaggstang",
+    "En båt under grønn presenning lå på nabotomta",
+    "Målt i fotoene er huset omtrent 8,6 x 9,5 m, og mønet ligger 6,0 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002488",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Parkveien 8",
+  "property": "19/53",
+  "buildings": [
+    {
+      "box": [1351.2, 2014.9, 1.031, 8.6, 9.5, 2.85, 6.05],
+      "shape": "gable",
+      "wall": "#724959",
+      "roof": "#6f5a5e",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-0.14, 0.0, "brick"]],
+        "wings": [
+          {
+            "from": -0.49,
+            "to": 4.04,
+            "out": 0.5,
+            "eave": 3.64,
+            "ridge": 5.51,
+            "shape": "gable",
+            "halfHip": 0.45,
+            "features": [
+              ["T", 0.52, 3.01, 1.43, 1.45],
+              ["T", 0.55, 0.02, 1.55, 1.74]
+            ]
+          }
+        ],
+        "halfHip": 0.45,
+        "plinthColour": "#8d8880"
+      },
+      "walls": {
+        "l1": [["T", 0.244, 0.0, 1.7, 1.29]],
+        "l-1": [
+          ["T", 0.756, 0.0, 1.7, 1.29],
+          ["D", 0.5, 0.25, 0.95, 2.05]
+        ],
+        "g-1": [
+          ["F", 0.322, 2.17, 1.25, 1.5],
+          ["F", 0.605, 2.5, 1.25, 1.5]
+        ],
+        "g1": [
+          ["F", 0.678, 2.17, 1.25, 1.5],
+          ["F", 0.395, 2.5, 1.25, 1.5]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1353.5, 2003.6, 4.5],
+      ["appleInBloom", 1359.4, 2001.5, 4.5],
+      ["appleInBloom", 1361.8, 2006.0, 5],
+      ["broadleaf", 1347.7, 2041.4, 9],
+      ["broadleaf", 1329.7, 2040.3, 7],
+      ["broadleaf", 1360.4, 2013.7, 6]
+    ],
+    "clear": [
+      [
+        [1334.2, 1997.9],
+        [1368.2, 1997.9],
+        [1368.2, 2031.9],
+        [1334.2, 2031.9]
+      ]
+    ],
+    "flagpoles": [[1357.6, 1985.1, 9]]
+  },
+  "replaces": [[1352.2, 2013.6]]
+}
