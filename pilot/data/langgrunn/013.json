@@ -1,12 +1,16 @@
 {
   "id": "LANGGRUNN-013",
   "title": "Verksted med platetak, Langgrunn",
-  "facts": ["Et lite verksted eller lager med lett buet tak av bølgeblikk. Det står på bildene fra 1947"],
+  "facts": [
+    "Et lite verksted eller lager med lett buet tak av bølgeblikk. Det står på bildene fra 1947",
+    "Nr. 11 på det tyske kartet over MAZA: lager for patronhylser. Det hørte sammen med hylseverkstedet i den store hallen like nord for"
+  ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, takform, skygger og vei",
-    "Skråfoto fra Widerøe, 1947 (Nasjonalbiblioteket, falt i det fri): taket, pipene, døra og vinduet mot sør"
+    "Skråfoto fra Widerøe, 1947 (Nasjonalbiblioteket, falt i det fri): taket, pipene, døra og vinduet mot sør",
+    "Borreminne 2005, s. 37–42: Egil Bexrud, «MAZA», med tysk kart over anlegget og nøkkel til det (borreminne.com/article/287)"
   ],
-  "missing": ["Hva bygningen ble brukt til", "Veggene mot nord og vest er antatt"],
+  "missing": ["Hva bygningen ble brukt til i 1964", "Veggene mot nord og vest er antatt"],
   "basis": "photo",
   "colours": "Hvite murvegger som på bildene fra 1947. Taket er grått",
   "buildings": [
