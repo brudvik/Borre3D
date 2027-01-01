@@ -112,6 +112,14 @@ export default async function ({ pilot, check }) {
     karljohansvern6: 300,
     karljohansvern7: 100,
     karljohansvern8: 300,
+    // on the islands, houses, boats and stacks stand on open gravel. The middle of every road there is clear
+    oyene1: 4,
+    oyene5: 65,
+    oyene7: 30,
+    oyene8: 60,
+    oyene12: 155,
+    oyene13: 80,
+    oyene14: 90,
     // in the Adal valley, yards reach trees, steps and hedges, and heaps of sand lie in the pits
     adal3: 24,
     adal7: 3,
@@ -157,6 +165,7 @@ export default async function ({ pilot, check }) {
     semb3: 190, // one road through the woods
     semb4: 400,
     langgrunn2: 800, // one road between the halls
+    birkely1: 140, // one track to the cottages
     steinsnes2: 900, // the shore at Rørestrand, with farm tracks
     steinsnes3: 400, // most of it is sea
     karljohansvern6: 500, // the shore of Møringa and the sea
