@@ -15,7 +15,7 @@ the address is in a footnote in Borreminne 2014, p. 27. The figures are shaped i
 | HORTEN-388         | Oscar Wisting with his dog, Paulsen       | Two postcards                 | His shadow in the same photo         | The back, the size, the wreath         |
 | HORTEN-389         | «Knelende hjort», Ørnulf Bast             | A negative by Mittet          | The trees, a gate and the aerial     | The colours                            |
 | HORTEN-390         | «Fole», Arne Durban                       | The model, GJ 1959            | The aerial, but not which spot on it | The plinth, the signs, the playthings  |
-| HORTEN-391         | «Piken med fisken», Arne Durban           | None                          | A pale spot in the aerial            | The whole figure and its stone         |
+| HORTEN-391         | «Piken med fisken», Arne Durban           | SH 1978, from behind          | A pale place in the aerial           | Her front, the frock, the exact place  |
 | HORTEN-392         | Apenesbautaen, Sigurd Nome                | Five photos, T. Hoff          | The houses behind it, and the aerial | The back, the bed in 1964, the wreath  |
 | HORTEN-393         | Lykkebrønnen, 1919                        | Colour photo, HL              | The aerial of 1964 and W 002408      | The back, the frock, the running water |
 | HORTEN-482         | «Piken med frosken», Arne Durban          | GJ 28 July 1958               | W 002511, in colour                  | Her direction, the size, the flowers   |
@@ -111,13 +111,18 @@ the wreaths looked like, and where they lay, is assumed.
 
 ## HORTEN-391, «Piken med fisken»
 
-- **What is known:** HL has an article,
-  «[Piken med fisken](https://hortenleksikon.min-sky.org/artikkel/piken-med-fisken)»: bronze, a fountain, unveiled in
-  October 1958, at the end of the pond, given by Horten Gjensidige Brannassuranseforening. Gjengangeren of the autumn of
-  1958 was searched without finding the unveiling.
-- **The place** is a pale spot of less than a metre in the water at the northern end, in the aerial photo of 18 May 1964.
-- **Assumed:** no picture was found, so the figure is a plain one, a small child in a frock with a fish in the arms, and
-  the stone under it, too. No water runs from it, for it was often dry.
+- **The look:** the photo in SH, straight from behind: she stands with her feet apart on a thin slab, with the left arm up
+  and the fish in her fist, and the right arm down. The hair is cut straight below the ears. She had been drawn as a girl
+  with a fish in her arms before that photo was found. The real figure is without clothes, and has a plain frock here.
+- **The history:** HL has an article,
+  «[Piken med fisken](https://hortenleksikon.min-sky.org/artikkel/piken-med-fisken)», and SH tells of the two sisters who
+  were the models. GJ 20 September 1958, p. 3, says that she was to stand on a low plinth level with the ground, with
+  water from the mouth of the fish.
+- **The place:** «at the end of the pond», with her face to the water (SH). In the aerial photo of 18 May 1964 a pale place,
+  two metres across, cuts into the dark bank at the northern end. She stands there in the model. A pale spot in the water,
+  five metres farther out, was taken for her before, but she stood on land.
+- **Assumed:** her front and her face, the height of about 90 centimetres, which way the fish points, and the place to
+  within a few metres. No water runs from it, for it was often dry.
 
 ## HORTEN-392, the stone for Ole Rasmussen Apeness
 
