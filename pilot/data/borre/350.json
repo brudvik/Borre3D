@@ -3,42 +3,50 @@
   "title": "Tyriveien 3",
   "facts": [
     "Toetasjes hus med slakt tak, omtrent 12,5 × 8,5 m. Skyggen viser at veggene er rundt seks meter høye",
+    "Hvitt hus, nesten likt naboen i Tyriveien 1: balkong med tett, hvit front i andre etasje, et stort vindu under den og små vinduer i nordgavlen",
+    "Døra i nordgavlen ligger lavt og går rett inn i kjelleren. Foran huset sto et lite hus, trolig til en hund, og ute på tomta lå det steinrøyser",
     "Huset er ett av tolv på det lille boligfeltet Askeveien og Tyriveien på Langgrunn. Mellom dem var det skog og tomme tomter i 1964",
     "Hagen var ikke ferdig: det er bar jord på begge sider av huset, og en lys plass ved sørgavlen"
   ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Widerøes skråfoto BK 4087, Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ac89ce477165c12c7342786156e330b9: vegger, vinduer, balkong og dør. Bildet er udatert, men eldre enn flyfotoet fra mai 1964, siden Tyriveien 4 ikke er bygd ennå",
     "Kartverkets adresseregister, høydedata og dagens kart: adresse, plass og høyde",
     "Hortenleksikon, «Tyriveien», Jan Ingar Hansen, https://hortenleksikon.min-sky.org/artikkel/tyriveien"
   ],
   "missing": [
     "Når huset ble bygd, og hvem som bodde her i 1964",
-    "Vegger, farger, dører og vinduer er antatt. Ingen skråfoto vi har funnet viser huset"
+    "Veggene mot vest og sør er antatt. De vises ikke på skråfotoet"
   ],
   "basis": "map",
-  "colours": "Fargene på veggene er antatt. Takene er tegnet grå, siden flyfotoet er i svart-hvitt",
+  "colours": "Skråfotoet viser hvilke vegger som var lyse og mørke, men er i svart-hvitt. Selve fargene er antatt",
   "address": "Tyriveien 3",
   "property": "19/157",
   "buildings": [
     {
-      "box": [675.5, 918, 1.335, 12.5, 8.6, 6, 8.1],
+      "box": [675.5, 918, 1.335, 12.5, 8.6, 6.1, 8.5],
       "shape": "gable",
-      "wall": "#dcc994",
-      "roof": "#8b8781",
+      "wall": "#ece9df",
+      "roof": "#aeaaa1",
       "base": 24.09,
       "parts": {
         "plinth": 0.75,
-        "plinthColour": "#b3aea4",
-        "chimneys": [[0, -0.9, "brick"]]
+        "plinthColour": "#d6d2c7",
+        "chimneys": [[0, -0.9, "brick"]],
+        "wallKind": 2
       },
       "walls": {
         "l1": [
-          ["F", 0.15, 1.6, 1.15, 1.3],
-          ["D", 0.5, 0.75, 0.95, 2.05],
-          ["F", 0.85, 1.6, 1.15, 1.3],
-          ["F", 0.15, 4.1, 1.15, 1.3],
-          ["F", 0.5, 4.1, 1.15, 1.3],
-          ["F", 0.85, 4.1, 1.15, 1.3]
+          ["D", 0.187, 3.4, 0.85, 2.05, "#e6e3d8"],
+          ["F", 0.272, 4.5, 1.15, 1.25],
+          ["F", 0.568, 4.55, 1.2, 1.2],
+          ["R", 0.236, 3.4, 3.6, 1.1, "wall"],
+          ["F", 0.261, 1.4, 1.6, 1.55],
+          ["F", 0.573, 1.65, 1.25, 1.2],
+          ["K", 0.212, 0.15, 0.45, 0.3],
+          ["K", 0.345, 0.15, 0.4, 0.3],
+          ["K", 0.57, 0.2, 0.6, 0.3],
+          ["K", 0.823, 0.2, 0.6, 0.3]
         ],
         "l-1": [
           ["G", 0.25, 1.6, 2.2, 1.35],
@@ -51,10 +59,13 @@
           ["K", 0.5, 0.12, 0.8, 0.4]
         ],
         "g1": [
-          ["F", 0.27, 1.6, 1.15, 1.3],
-          ["F", 0.73, 1.6, 1.15, 1.3],
-          ["F", 0.27, 4.1, 1.15, 1.3],
-          ["F", 0.73, 4.1, 1.15, 1.3]
+          ["K", 0.504, 7.15, 0.5, 0.65],
+          ["F", 0.191, 4.5, 1, 1.2],
+          ["K", 0.564, 4.75, 0.55, 0.85],
+          ["F", 0.196, 1.65, 1, 1.2],
+          ["K", 0.547, 1.95, 0.55, 0.85],
+          ["X", 0.76, -0.5, 0.8, 2.05, "#8b8578"],
+          ["K", 0.1, 0, 0.5, 0.3]
         ],
         "g-1": [
           ["F", 0.27, 1.6, 1.15, 1.3],
@@ -62,6 +73,24 @@
           ["F", 0.27, 4.1, 1.15, 1.3],
           ["F", 0.73, 4.1, 1.15, 1.3]
         ]
+      }
+    },
+    {
+      "box": [680.84, 917.13, 1.335, 1.1, 1.1, 0.55, 1.0],
+      "shape": "gable",
+      "wall": "#dedacf",
+      "roof": "#b5b1a8",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.05,
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [["O", 0.5, 0.08, 0.4, 0.45]],
+        "g-1": []
       }
     }
   ],
