@@ -145,3 +145,23 @@ from the loading place to the stores in the east. **Assumed:** that this was the
 - The store that was blown up on 21 January 1945 is told of in Borreminne 2010, pages 36–43
   (<https://www.borreminne.com/article/419-viktigere-enn-tungtvannsaksjonen>). Where on the island it lay is not told.
 - The pale bands on three roofs and the low pale slabs at two places are seen from above only. What they were is unknown.
+
+## OYENE-104 to OYENE-118: Vealøs
+
+- Roofs, roads, quays, the slip and the five torpedo boats are traced in the aerial photo of 18 May 1964. Heights are from
+  the shadows, and from today's laser heights where something still stands.
+- The bridge, the store of 1955, the barracks from Apenes, the prison camp and the overseer's house are told of in
+  [Lokalhistoriewiki](<https://lokalhistoriewiki.no/wiki/Veal%C3%B8s_(Horten)>). Which house on the photo is which is a
+  reading of the text, and the cards say so.
+- **The torpedo boats (105):** 25 to 27 metres by 7 in the photo. That fits the
+  [Rapp class](https://en.wikipedia.org/wiki/Rapp-class_patrol_boat). No boat is named.
+- **The boat hall (106):** built in 1939 for torpedo planes, two halls for motor torpedo boats after the war. Shape from
+  the laser heights and an [aerial photo from 1940](https://commons.wikimedia.org/wiki/File:Veal%C3%B8s1940.jpg). See also
+  [Borreminne 1993](https://www.borreminne.com/article/86-flyfabrikken-i-horten). **Assumed:** gates and everything within.
+- **Norske Løve (107):** [Hortenleksikon](https://hortenleksikon.min-sky.org/artikkel/norke-loeve), text and photo by Jan
+  Ingar Hansen, and [Lokalhistoriewiki](<https://lokalhistoriewiki.no/wiki/Norske_L%C3%B8ve_(Karljohansvern)>): 22 rooms for
+  guns, the dry moat, the tower with its winding stair, the changes in the war, and the canteen after it. The plan is from
+  the photo of 1964 and today's laser heights. The photo shows the south side only. **Assumed:** the north side, the walls
+  round the yard, the level of the floors, and the furniture in the canteen and the cabin.
+- **The slip (118):** the place is from the photo. **Assumed:** that the dark lines across are a side track, the carriage
+  and the winch.
