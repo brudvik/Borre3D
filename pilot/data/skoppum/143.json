@@ -1,0 +1,47 @@
+{
+  "id": "SKOPPUM-143",
+  "title": "Lite hus ved Nykirkeveien",
+  "facts": [
+    "Lite hus med lyst tak mellom veien og jordene nordover mot Nykirke. Trolig var det en hytte, for det er bare fem og en halv meter bredt",
+    "Målt opp på et loddrett flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Hvem som bodde der i 1964", "Når huset ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "basis": "map",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Nykirkeveien 300",
+  "property": "38/11",
+  "buildings": [
+    {
+      "box": [-2558.1, 2429, 1.6, 6.9, 5.4, 2.8, 3.9],
+      "shape": "gable",
+      "wall": "#8a5a48",
+      "roof": "#c9c5bb",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0.8, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.25, 1.2, 1.5, 1.2],
+          ["F", 0.75, 1.2, 1.5, 1.2]
+        ],
+        "l-1": [],
+        "g1": [
+          ["F", 0.3, 1.2, 1.5, 1.2],
+          ["F", 0.7, 1.2, 1.5, 1.2]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1.5, 1.2],
+          ["F", 0.72, 1.2, 1.5, 1.2]
+        ]
+      }
+    }
+  ]
+}
