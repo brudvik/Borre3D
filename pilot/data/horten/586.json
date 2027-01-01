@@ -6,7 +6,9 @@
     "I 1921 forpaktet han bort jorda til Aanen Eidsvaag, og solgte siden tomter der husene på Steinsnes ble bygd",
     "Våningshuset er hvitt og i to etasjer, med rødt valmtak og en inngang med søyler og gavl",
     "Det lange, røde huset med to piper og hvite vinduer ligger i vinkel til tunet. Klesvasken hang mellom husene da fotoet ble tatt",
-    "I 1960 sto det en stor, rød låve på tunet, og det røde huset hadde en lengre del mot vest. Begge deler var borte i mai 1964",
+    "I 1960 sto det en stor, rød låve på tunet. Den var borte i mai 1964",
+    "Vest for det røde huset, på samme linje, ligger et lavt uthus med gråbrunt tak. Det er med både på fotoet fra 1960 og i flyfotoet fra mai 1964",
+    "Et hvitt uthus på tunet nord for våningshuset er nytt i flyfotoet fra mai 1964",
     "Målt i fotoene er huset omtrent 13,8 x 10,4 m, og mønet ligger 8,3 m over bakken"
   ],
   "sources": [
@@ -108,6 +110,31 @@
           ["k", 0.512, 3.02, 0.8, 0.7]
         ]
       }
+    },
+    {
+      "box": [1268.6, 1687, -0.6, 14, 7, 2.3, 4.6],
+      "shape": "gable",
+      "wall": "#c9ccd0",
+      "roof": "#6f5f58",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {}
+    },
+    {
+      "box": [1318.3, 1709, -0.53, 6, 5, 2.3, 2.7],
+      "shape": "flat",
+      "wall": "#e2dfd5",
+      "roof": "#d2cfc5",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {},
+      "from": "1964-05-18"
     }
   ],
   "garden": {
