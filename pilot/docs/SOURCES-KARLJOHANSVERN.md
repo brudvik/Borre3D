@@ -239,21 +239,6 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
 - The place is level on the laser heights of today, in a slope. OpenStreetMap has nothing there.
 - Searched without result: Hortenleksikon, Borreminne, the protection orders and the area plan of 2015.
 
-## Vollporten (KARLJOHANSVERN-084)
-
-- History: Hortenleksikon, «Vollporten» (Jan Ingar Hansen), with an older photo that looks north between the two walls.
-- The rampart is in the laser heights, and the ground of the model follows them. The road between the walls is 10 m wide
-  on the aerial photo of 1964. Today the cutting is wider on the west side, for the path.
-- The walls follow the height of the earth behind them. They are drawn in `src/karljohansvern/ramparts/rampart-gate.js`.
-
-## The battery at Tivoli (KARLJOHANSVERN-085)
-
-- History: Hortenleksikon, «Tivolibatteriet» (Jan Ingar Hansen). Its photo looks south over both gun places to the mound
-  and the front of the magazine; it was used for the brick, the thick rim of concrete and the barred stores.
-- drawing of 1887 (navy museum, shown in the same article): heights from 25 to 47 feet, which fits the laser heights of
-  today. The front is 7.1 m wide and 3.3 m high, the door 1.06 by 1.95 m, and the room behind 4.5 m wide.
-- On the aerial photo of 1964 both gun places are light horseshoes, open to the south-west, with about 2.5 m of shadow.
-
 ## Sykestua with the old isolation hospital (HORTEN-369)
 
 - The long wing is drawn after the photo by Jensens of 2007: three kinds of windows, the plinth and six grey chimneys. The
@@ -274,14 +259,6 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
 - The wall to the road is drawn after the photo by Jensens of 2007. The ivy and the young trees in it are left out. The large
   crowns along the road are on the aerial photo.
 - No source was found for the year or the use. The gates to the yard are assumed.
-
-## Fyllingbatteriet (HORTEN-374)
-
-- Hortenleksikon tells of two guns of 23 cm in sunken pits from 1871–76, the magazine between them, and the command post of concrete
-  from the war. Its two photos by Jan Ingar Hansen show the walls, the gate, the command post and the look-out.
-- The aerial photo of 1964 shows the round pit with its rim of concrete, the walls by the gate, and the look-out as a light square. The
-  northern pit has straight shadows and no rim, so its walls are drawn straight.
-- The ground is a fine tile from the step `fyllinga`, since the photos for the step `lystlunden` are not on every machine.
 
 ## The docks
 

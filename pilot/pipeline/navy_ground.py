@@ -47,10 +47,13 @@ def _between(canvas, foot, top):
 
 
 def _raise_hills(heights, hills, canvas):
-    """The rocks that were blown away later."""
+    """The rocks and banks that were taken away later. One with ``fall`` goes down to the north from a line."""
+    _, y = canvas.grid()
     for hill in hills:
+        edge, steepness = hill.get("fall", (0, 0))
+        level = hill["level"] - (y - edge) * steepness
         share = blur(_between(canvas, hill["foot"], hill["top"]).astype("f4"), 1)
-        heights += np.maximum(hill["level"] - heights, 0) * share
+        heights += np.maximum(level - heights, 0) * share
 
 
 def _near_line(canvas, line, reach):
