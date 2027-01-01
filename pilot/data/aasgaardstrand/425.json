@@ -1,0 +1,249 @@
+{
+  "id": "AASGAARDSTRAND-425",
+  "title": "Gammel, hvit villa i stor hage",
+  "facts": [
+    "Hvit villa med mørkt tegltak og to svarte piper, gjemt i en stor hage med gamle epletrær. I gavlen mot øst er det et glassrom over en bue med klatreplanter",
+    "Nord for villaen står et høyt, hvitt hus med rødt tak, og i vest et langt, okergult uthus. Det er tre bygninger til rundt tunet",
+    "Granskogen begynte rett bak. Alle husene som ligger sør for villaen i dag, er bygd senere"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002687",
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115508",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hva villaen het, og hvem som bodde der",
+    "Når husene ble bygd",
+    "Veggene mot vest og nord. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Tors vei 21",
+  "property": "2/517",
+  "buildings": [
+    {
+      "box": [-809.6, -3459.6, 1.31, 13.6, 8.6, 4.3, 8.2],
+      "shape": "gable",
+      "wall": "#e9e8e0",
+      "roof": "#55505a",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [
+          [-2.4, 0, "dark"],
+          [0.8, 0, "dark"]
+        ],
+        "wings": [
+          {
+            "from": 0.2,
+            "to": 4.6,
+            "out": 1.6,
+            "eave": 5.3,
+            "ridge": 7.6,
+            "features": [
+              ["F", 0.28, 3.6, 0.9, 1.5],
+              ["F", 0.5, 3.6, 0.9, 1.5],
+              ["F", 0.72, 3.6, 0.9, 1.5],
+              ["O", 0.5, 0.3, 1.5, 2.3]
+            ]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.16, 1.2, 1, 1.5],
+          ["F", 0.34, 1.2, 1, 1.5],
+          ["F", 0.9, 1.2, 0.9, 1.4]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.2, 1.15, 1.25],
+          ["F", 0.5, 1.2, 1.15, 1.25],
+          ["F", 0.8, 1.2, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.15, 1.25],
+          ["F", 0.7, 1.2, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.2, 1.15, 1.25],
+          ["F", 0.7, 1.2, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1.15, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-820.2, -3438.4, -0.25, 7.8, 7.2, 5.4, 6.7],
+      "shape": "gable",
+      "wall": "#e9e8e0",
+      "roof": "#8f4a52",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.3,
+        "chimneys": [[0, 0.2, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -2,
+            "to": 2.4,
+            "out": 3.4,
+            "high": 2.9,
+            "low": 2.3,
+            "roof": "lean",
+            "back": true,
+            "wall": "#9a5a42",
+            "roofColour": "#b06a4a"
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.52, 3.9, 0.9, 1.2],
+          ["F", 0.3, 1.2, 1.15, 1.25]
+        ],
+        "l-1": [["F", 0.5, 3.9, 1.15, 1.25]],
+        "g1": [
+          ["F", 0.5, 3.9, 0.9, 1.2],
+          ["D", 0.5, 0.2, 0.95, 2.05, "#8f8672"]
+        ],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-824.4, -3457.6, -0.25, 8.6, 6, 3.3, 6],
+      "shape": "gable",
+      "wall": "#b48a45",
+      "roof": "#6a5650",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.3,
+        "chimneys": [[1.6, 0, "dark"]],
+        "boarded": true
+      },
+      "walls": {
+        "l1": [["F", 0.7, 1.3, 0.9, 0.6]],
+        "l-1": [["L", 0.5, 0.1, 2.2, 2.2, "#8a6a35"]],
+        "g1": [
+          ["F", 0.5, 1.1, 1, 1.2],
+          ["O", 0.5, 3.7, 0.8, 1.1]
+        ],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-828.6, -3463.6, 1.32, 8, 5.2, 2.8, 4.9],
+      "shape": "gable",
+      "wall": "#b48a45",
+      "roof": "#6a5650",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["k", 0.3, 1.3, 0.8, 0.5],
+          ["D", 0.6, 0.1, 0.95, 2.05, "#8a6a35"]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": [["k", 0.5, 1.4, 0.7, 0.6]]
+      }
+    },
+    {
+      "box": [-827.6, -3475.6, 1.3, 4.4, 3.4, 2.2, 2.9],
+      "shape": "gable",
+      "wall": "#d8d5ca",
+      "roof": "#9db0b4",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [["D", 0.5, 0.05, 0.9, 2.05, "#a5a294"]]
+      }
+    },
+    {
+      "box": [-816.6, -3475, 1.3, 6, 4.2, 2.4, 3.6],
+      "shape": "gable",
+      "wall": "#d8d5ca",
+      "roof": "#c6c4ba",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["D", 0.3, 0.05, 0.9, 2.05, "#a5a294"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", -801, -3470, 5],
+      ["appleInBloom", -806, -3473, 5],
+      ["apple", -794, -3458, 5],
+      ["appleInBloom", -790, -3450, 5],
+      ["apple", -786, -3464, 4.6],
+      ["appleInBloom", -796, -3446, 5],
+      ["apple", -781, -3455, 4.6],
+      ["spruce", -802, -3478, 13]
+    ]
+  },
+  "replaces": [
+    [-787.7, -3489.5],
+    [-834.2, -3503.8],
+    [-797.3, -3617.6],
+    [-795.5, -3600.5],
+    [-799.5, -3588.7],
+    [-882.8, -3539.0],
+    [-928.0, -3526.5],
+    [-885.3, -3693.2],
+    [-878.3, -3668.2],
+    [-867.7, -3644.9],
+    [-858.4, -3619.8],
+    [-824.7, -3690.2],
+    [-813.2, -3791.6],
+    [-815.0, -3769.6],
+    [-829.9, -3793.8],
+    [-798.7, -3725.2],
+    [-778.0, -3677.0],
+    [-852.3, -3760.9],
+    [-964.5, -3701.0],
+    [-981.1, -3734.2],
+    [-963.4, -3737.9],
+    [-945.3, -3745.0],
+    [-926.8, -3697.1],
+    [-936.5, -3719.3],
+    [-972.8, -3649.6],
+    [-932.6, -3654.1],
+    [-994.6, -3583.8],
+    [-1013.2, -3550.9],
+    [-1025.7, -3547.4],
+    [-1044.5, -3698.9],
+    [-1109.9, -3449.3],
+    [-1106.9, -3469.7],
+    [-1100.0, -3482.8],
+    [-1069.7, -3607.8],
+    [-1114.2, -3650.5],
+    [-1088.8, -3761.0],
+    [-965.6, -3803.9]
+  ]
+}
