@@ -1,0 +1,90 @@
+{
+  "id": "HORTEN-528",
+  "title": "Øysteins gate 22, hvitt hus med høy ark",
+  "facts": [
+    "Hvitt hus med rosa tak. Midt på er veggen løftet til en bred ark med ett vindu",
+    "Foran huset gikk en grusvei med blomsterbed, og der sto en høy, hvit flaggstang",
+    "Gavlen mot vest er skjult av bjørketrær. Vinduene der er antatt",
+    "Målt i fotoene er huset omtrent 9,5 x 8,5 m, og mønet ligger 7,6 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002538",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Øysteins gate 22",
+  "property": "20/223",
+  "buildings": [
+    {
+      "box": [890.3, 1799.7, 1.197, 9.5, 8.5, 3.81, 7.57],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#8a7270",
+      "parts": {
+        "plinth": 0.8,
+        "raised": [
+          {
+            "from": -2.19,
+            "to": 2.35,
+            "eave": 5.58
+          }
+        ],
+        "plinthColour": "#dcd8cc",
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.222, 1.78, 1.62, 0.8],
+          ["T", 0.762, 1.57, 1.8, 1.12],
+          ["T", 0.481, 4.39, 1.25, 1.05]
+        ],
+        "l-1": [
+          ["T", 0.778, 1.78, 1.62, 0.8],
+          ["T", 0.238, 1.57, 1.8, 1.12],
+          ["T", 0.519, 4.39, 1.25, 1.05],
+          ["D", 0.5, 0.25, 0.95, 2.05]
+        ],
+        "g-1": [],
+        "g1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["birch", 890.3, 1790.3, 10],
+      ["birch", 890.3, 1793.2, 9],
+      ["appleInBloom", 898.6, 1780.1, 5],
+      ["appleInBloom", 869.3, 1821.0, 5]
+    ],
+    "clear": [
+      [
+        [873.3, 1782.7],
+        [907.3, 1782.7],
+        [907.3, 1816.7],
+        [873.3, 1816.7]
+      ]
+    ],
+    "bushes": [["bush", 886.0, 1813.9, 2.2]],
+    "fences": [
+      [
+        [
+          [870.8, 1815.7],
+          [874.7, 1823.0]
+        ],
+        "boards",
+        1,
+        null,
+        "#e9e6db"
+      ]
+    ],
+    "flagpoles": [[909.8, 1790.2, 10]]
+  },
+  "replaces": [[890.1, 1799.5]]
+}
