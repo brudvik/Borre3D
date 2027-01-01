@@ -1,0 +1,44 @@
+{
+  "id": "KARLJOHANSVERN-011",
+  "title": "Magasin B",
+  "facts": [
+    "Det første av de to magasinene ved kanalen. Det er fra 1839, av teglstein, og var like langt som Magasin A",
+    "Den nordøstre tredjedelen gikk tapt da de allierte bombet verftet 23. februar 1945. Den ble ikke bygd opp igjen",
+    "Enden der huset ble kuttet, er en naken vegg av betong. Bak den sto et lavt lager",
+    "En del av huset står på peler",
+    "Varene ble heist inn fra kanalen gjennom luker i hver etasje"
+  ],
+  "sources": [
+    "Hortenleksikon, «Magasinene med Magasinkanalen», av Jan Ingar Hansen (https://hortenleksikon.min-sky.org/artikkel/magasinene-med-magasinkanalen)",
+    "Borreminne 2018, s. 92–121, «Marinebyen Horten» (https://www.borreminne.com/article/494-marinebyen-horten)",
+    "Stortinget, skriftlig spørsmål om Magasin B (https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=68856)",
+    "Landsverneplan for Forsvaret, Karljohansvern (https://lovdata.no/dokument/LF/forskrift/2006-05-31-588)",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene, pipene og skyggene",
+    "Skråfoto i farger fra Widerøe, 7. september 1967 (Nasjonalbiblioteket, falt i det fri), nr. 181760 og 181761: fasadene, portene og fargene",
+    "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder"
+  ],
+  "missing": [
+    "Hva de ulike etasjene ble brukt til i 1964",
+    "Når det lave lageret ble bygd",
+    "Siden mot verftet. Den er tegnet lik siden mot kanalen",
+    "Kilder er uenige om alderen: en bildetekst sier 1853"
+  ],
+  "basis": "drawn",
+  "colours": "Rød teglstein med lys stein i hjørnene, betonggavl og tak av metall på den sørvestre halvdelen, etter fotoene fra 1967",
+  "buildings": [
+    {
+      "box": [1923.41, 4719.11, 0.9425, 99.4, 15.7, 16.3, 20.9],
+      "shape": "gable",
+      "wall": "#a0765e",
+      "roof": "#98a3a5",
+      "drawn": true
+    },
+    {
+      "box": [1965.03, 4776.39, 0.9425, 42.2, 16.2, 5.4, 8.6],
+      "shape": "gable",
+      "wall": "#8f8b82",
+      "roof": "#a19f92",
+      "drawn": true
+    }
+  ]
+}

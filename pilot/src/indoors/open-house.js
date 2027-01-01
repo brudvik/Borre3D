@@ -32,7 +32,8 @@ const openHouses = [];
  * @param {string} name - name of the house, which its lamps share
  * @param {number[]} place - metres east and north, height of the floor, and direction in radians
  * @param {Object} settings - materials `wall` and `frame` outside, colours `panel`, `paint`, `trim` and `door`
- *   inside, and the heights `dado` and `height`. Several houses can share the glass `clear`, from clearGlass
+ *   inside, and the heights `dado` and `height`. Several houses can share the glass `clear`, from clearGlass.
+ *   `centre` is X and Z of the middle of the rooms, for a long house where they are far from its origin
  * @param {function(): boolean} isOpen - are the doors unlocked now?
  */
 export function createOpenHouse(name, [x, y, z, angle], settings, isOpen) {
@@ -57,6 +58,7 @@ export function createOpenHouse(name, [x, y, z, angle], settings, isOpen) {
     inside,
     shell,
     toGround,
+    centre: toGround(...(settings.centre ?? [0, 0])),
     doors: [],
     floors: [],
     outer: createBuilder(x, y, z, angle),
@@ -103,7 +105,7 @@ function isVisitorInside({ inside, floors }) {
 export function updateOpenHouses(dt) {
   state.isIndoors = false;
   for (const house of openHouses) {
-    const away = Math.hypot(state.x - house.inside.position.x, state.y + house.inside.position.z);
+    const away = Math.hypot(state.x - house.centre[0], state.y - house.centre[1]);
     const isShown = !house.isShown || house.isShown();
     house.inside.visible = isShown && away < DRAWN_WITHIN && !state.orbiting;
     const isOpen = house.isOpen();

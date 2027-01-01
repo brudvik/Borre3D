@@ -75,6 +75,18 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
 - The guardroom with the cell beside it is told of in Borreminne 454. Its place south of the gateway, and its furniture, are
   assumed. So is the front towards the yard.
 
+## The two magazines (KARLJOHANSVERN-010 and 011)
+
+- The length and the width of Magasin A are in Hortenleksikon. The bays, the storeys, the blind arches, the gates, the hatches
+  and the cornice are measured in Widerøe 181760 and 181761, with the heights from the laser model.
+- Magasin B ends in a bare concrete gable where a third was lost in 1945. The low store behind it is in the photos from 1964
+  and 1967. The side towards the yard is drawn like the side towards the basin.
+- **The museum**: the white arches, dark beams, grey floor and deep windows are as in photos of its old department on Commons,
+  which shows the exhibition room from 1864. Its place in the house, its size, the pictures and where each thing stands are
+  assumed. What was on show in 1964 is not known.
+- **Rap** is 18.2 by 2.4 m and shaped after a photo from 1873. That the long, narrow thing by the wall in the aerial photo is
+  Rap is assumed, and so are the blocks below her and the colour.
+
 ## The docks
 
 - **The large dock** was begun in the autumn of 1959 and was in use in the spring of 1962. It measures about 231 by 36 m in

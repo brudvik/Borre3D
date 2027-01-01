@@ -15,9 +15,9 @@ import { alongWall } from './gothic-walls.js';
  * @param {Object} opening - `at`, `half`, `low`, `spring` and `top`
  * @param {number} [less] - how much smaller all around
  */
-export function openingOutline({ at, half, low, spring, top }, less = 0) {
+export function openingOutline({ at, half, low, spring, top, steps = 12 }, less = 0) {
   if (!spring || spring >= top) return rectangle(at - half + less, at + half - less, low + less, top - less);
-  return archOutline(at, half - less, low + less, spring, top - less, 12);
+  return archOutline(at, half - less, low + less, spring, top - less, steps);
 }
 
 /**
@@ -44,8 +44,10 @@ function glazeBrickOpening(along, opening, looks) {
   along.add(flatWall('l', -deep, outside, [openingOutline(opening, edge)]), looks.frame);
   along.add(flatWall('l', -deep - 0.05, outside), glass);
   const bar = (u, y, width, height, thick = 0.04) => {
-    const geometry = new THREE.BoxGeometry(width, height, thick);
-    geometry.translate(u, y + height / 2, -deep - 0.01);
+    const geometry = opening.isPlain
+      ? new THREE.PlaneGeometry(width, height)
+      : new THREE.BoxGeometry(width, height, thick);
+    geometry.translate(u, y + height / 2, opening.isPlain ? 0.01 - deep : -deep - 0.01);
     along.add(geometry, looks.frame);
   };
   const isArched = spring && spring < top;
@@ -54,7 +56,7 @@ function glazeBrickOpening(along, opening, looks) {
     const u = at - half + (2 * half * i) / columns;
     const share = (u - at) / half;
     const reach = isArched ? spring + (top - spring) * Math.sqrt(1 - share * share) : top;
-    const isMiddle = columns % 2 == 0 && i == columns / 2;
+    const isMiddle = columns % 2 == 0 && i == columns / 2 && !opening.isPlain;
     bar(u, low, isMiddle ? 0.09 : 0.035, reach - low);
   }
   for (let i = 1; i < rows; i++) bar(at, low + ((head - low) * i) / rows, 2 * half, 0.035);
@@ -68,7 +70,8 @@ function glazeBrickOpening(along, opening, looks) {
  * @param {number[][]} corners - from one corner to the next: X and Z
  * @param {{low: number, high: number, outline: number[][]}} size - its heights, or its whole outline
  * @param {Object[]} openings - each with `at`, `half`, `low`, `spring`, `top` and `deep`. `kind` is `niche` for one
- *   with a wall behind, `bare` for a hole, and otherwise it is a window with `columns` and `rows` of panes
+ *   with a wall behind, `bare` for a hole, and otherwise it is a window with `columns` and `rows` of panes.
+ *   `isPlain` makes flat bars, for houses with very many windows
  * @param {Object} looks - materials `brick`, `edge` and `frame`
  */
 export function brickWall(build, [from, to], size, openings, looks) {

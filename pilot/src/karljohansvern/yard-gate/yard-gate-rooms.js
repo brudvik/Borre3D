@@ -14,6 +14,7 @@ import {
   standHere,
 } from '../../indoors/furniture.js';
 import { placeCabinet, placeDesk } from '../../indoors/office-furniture.js';
+import { archedLeaf } from '../arched-doors.js';
 import { YARD_ARCH, GATE_WALLS, GUARD_ROOMS } from './yard-gate-plan.js';
 
 /** Half the width of the gateway behind the gates, where its vault starts, and its top. */
@@ -21,29 +22,6 @@ const YARD_PASSAGE = { half: 1.6, spring: 2.35, top: 3.7 };
 
 /** The door from the gateway to the guardroom. */
 const GUARD_DOOR = { at: 3.3, width: 0.95, y0: 0.1, y1: 2.15, kind: 'door', hinge: 1 };
-
-/**
- * One leaf of a gate with a round top, with six panels and a wicket.
- *
- * @param {Object} looks - from gateLooks
- * @param {boolean} hasWicket - a small door for those who walk
- */
-const gateLeaf = (looks, hasWicket) => (build, width, high) => {
-  const [side, wide] = [Math.sign(width), Math.abs(width)];
-  const { half, spring } = YARD_ARCH;
-  const edgeAt = (u) => Math.min(high, spring + half * Math.sqrt(Math.max(0, 1 - ((half - u) / half) ** 2)));
-  const steps = Array.from({ length: 9 }, (_, i) => (wide * i) / 8);
-  const outline = [[0, 0.03], [side * wide, 0.03], ...steps.reverse().map((u) => [side * u, edgeAt(u)])];
-  for (const at of [-0.03, 0.03]) build.add(flatWall('l', at, outline), looks.gate, 0, 0, 0);
-  for (const u of [0.06, wide / 2, wide - 0.05])
-    build.box(0.1, edgeAt(u) - 0.1, 0.1, looks.trim, side * u, 0.03, 0);
-  for (const y of [0.05, 0.75, 1.45, 2.1])
-    build.box(wide - 0.05, 0.1, 0.1, looks.trim, (side * wide) / 2, y, 0);
-  build.box(wide - 0.45, 0.1, 0.1, looks.trim, side * (wide / 2 + 0.2), 2.75, 0);
-  if (!hasWicket) return;
-  build.box(0.03, 1.9, 0.12, looks.dark, side * 0.3, 0.1, 0);
-  build.box(0.16, 0.05, 0.16, looks.dark, side * (wide - 0.2), 1.05, 0);
-};
 
 /**
  * The gateway: paving, walls of brick, a vault, and gates at both ends.
@@ -91,7 +69,18 @@ function buildGateway(house, looks) {
     [-1, far + 0.1, false],
   ]) {
     const opening = { at: 0, width: YARD_ARCH.half * 2, y0: 0.06, y1: YARD_ARCH.top, kind: 'door' };
-    hangDoor(house, { side: 'l', at: Z, out, bottom: 0 }, { ...opening, buildLeaf: gateLeaf(looks, wicket) });
+    hangDoor(
+      house,
+      { side: 'l', at: Z, out, bottom: 0 },
+      {
+        ...opening,
+        buildLeaf: archedLeaf(
+          { wood: looks.gate, rail: looks.trim, iron: wicket && looks.dark },
+          { half: YARD_ARCH.half, spring: YARD_ARCH.spring },
+          [0.05, 0.75, 1.45, 2.1, 2.75],
+        ),
+      },
+    );
   }
   for (const Z of [-4, 1.5]) hangLamp(house, 0, Z, { drop: 0.55, radius: 0.14, ceiling: YARD_PASSAGE.top });
   const { middle } = GATE_WALLS;

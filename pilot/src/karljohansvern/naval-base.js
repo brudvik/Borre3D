@@ -7,6 +7,7 @@ import { buildBarracks } from './barracks/barracks.js';
 import { buildCitadel } from './citadel/citadel.js';
 import { buildDryDocks } from './dry-docks.js';
 import { buildNavyChurch } from './navy-church/navy-church.js';
+import { buildMagazines } from './magazines/magazines.js';
 import { buildNavyQuays } from './navy-quays.js';
 import { buildYardGate } from './yard-gate/yard-gate.js';
 
@@ -18,6 +19,7 @@ export function buildNavalBase() {
   buildCitadel();
   buildBarracks();
   buildYardGate();
+  buildMagazines();
   const parts = new Map();
   buildNavyQuays(parts);
   buildDryDocks(parts);

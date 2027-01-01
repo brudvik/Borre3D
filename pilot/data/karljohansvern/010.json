@@ -1,0 +1,45 @@
+{
+  "id": "KARLJOHANSVERN-010",
+  "title": "Magasin A med Marinemuseet",
+  "facts": [
+    "Bygd 1861–64 av teglstein uten puss, 157 meter langt og 15,7 meter bredt, med fire etasjer",
+    "Murene er nesten en meter tykke. Inne bærer vegger, pilarer og hvelv av teglstein gulvene, for det var planlagt kanoner på taket",
+    "Marinemuseet ble stiftet i 1853, åpnet i 1861 og har vært her siden 1864. Du kan gå inn i det",
+    "Museet har modellen av fregatten Freia, gallionsfiguren til fregatten Desideria fra 1851, en samurairustning som kom i 1886, et søylestykke fra Kartago på nesten to tonn og en fyrkurv av jern fra Lindesnes fra 1656",
+    "Huset ble truffet da de allierte bombet verftet 23. februar 1945, men fikk lite skade",
+    "Kanalen mellom magasinene er 160 meter lang og 14,1 meter bred. Den ble påbegynt i 1840 og var ferdig i 1869",
+    "Torpedobåten Rap fra 1873, marinens første, ble satt opp ved museumsveggen i 1943"
+  ],
+  "sources": [
+    "Hortenleksikon, «Magasinene med Magasinkanalen», av Jan Ingar Hansen (https://hortenleksikon.min-sky.org/artikkel/magasinene-med-magasinkanalen)",
+    "Hortenleksikon, «Marinemuseet» (https://hortenleksikon.min-sky.org/artikkel/marinemuseet)",
+    "Borreminne 1992, s. 20–21, «Med Kartagos søyler og mumieføtter i lasten» (https://www.borreminne.com/article/68-med-kartagos-soyler-og-mumiefotter-i-lasten)",
+    "Borreminne 1992, s. 22–24, «Preus fotomuseum på historisk grunn» (https://www.borreminne.com/article/69-preus-fotomuseum-pa-historisk-grunn): murene og hvelvene",
+    "Borreminne 1993, s. 84, «En danske og et museum» (https://www.borreminne.com/article/104-en-danske-og-et-museum)",
+    "Lokalhistoriewiki, «Marinemuseet» (https://lokalhistoriewiki.no/wiki/Marinemuseet)",
+    "Gjengangeren, «Rap er restaurert» (https://www.gjengangeren.no/kultur/rap-er-restaurert/s/2-2.426-1.461583)",
+    "Foto av huset og museet på Wikimedia Commons: fasaden, buene, bjelkene og gjenstandene",
+    "Landsverneplan for Forsvaret, Karljohansvern (https://lovdata.no/dokument/LF/forskrift/2006-05-31-588)",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene, pipene og skyggene",
+    "Skråfoto i farger fra Widerøe, 7. september 1967 (Nasjonalbiblioteket, falt i det fri), nr. 181760 og 181761: fasadene, portene og fargene",
+    "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder"
+  ],
+  "missing": [
+    "Hvor i huset museet holdt til i 1964, og hvor døra var. Rommene er tegnet ved porten som hadde en gangvei i 1967",
+    "Hvilke gjenstander som var utstilt i 1964, og hvor de sto. Maleriene er tegnet fritt",
+    "Hvilken side av huset Rap sto på, og fargen. Flyfotoet viser noe langt og smalt under trærne i sør, og det er tatt for båten",
+    "Kilder er uenige om alderen: et sted står det 1862"
+  ],
+  "basis": "drawn",
+  "colours": "Rød teglstein med lysere hjørner, mørke vinduer med små ruter, brune porter og lyst grågrønt tak, etter fotoene fra 1967",
+  "buildings": [
+    {
+      "box": [1969.39, 4721.59, 0.925, 157, 15.7, 16.3, 20.9],
+      "shape": "hip",
+      "wall": "#a0765e",
+      "roof": "#87836f",
+      "drawn": true,
+      "walkIn": true
+    }
+  ]
+}
