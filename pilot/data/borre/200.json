@@ -1,0 +1,52 @@
+{
+  "id": "BORRE-200",
+  "title": "Den hvite boden på Søndre Vold",
+  "facts": [
+    "Liten, hvit bod med blikktak, øst for det store huset. Målene er regnet ut fra to skråfoto: omtrent 5,3 × 3,6 m",
+    "Taket er lyst og flekkete på fargefotoet fra 1960 og mørkere i 1963, som om det holder på å ruste",
+    "Hvite gjerder går fra boden mot sidebygningen og mot det røde uthuset"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 115425 fra 20. juli 1963, i det fri, Nasjonalbiblioteket",
+    "Widerøes fargebilde nr. 002607 fra 19. juli 1960, i det fri, Nasjonalbiblioteket",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)"
+  ],
+  "missing": ["Hva boden ble brukt til", "Døra er antatt"],
+  "basis": "photo",
+  "colours": "Hvit med grått blikktak, som på fargefotoet fra 1960",
+  "property": "17/5",
+  "buildings": [
+    {
+      "box": [454.5, 358.8, 0.11, 5.3, 3.6, 2.15, 3.6],
+      "shape": "gable",
+      "wall": "#e6e3d8",
+      "roof": "#7d7f80",
+      "base": 28.5,
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.2,
+        "chimneys": [],
+        "roofKind": 1,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [],
+        "g1": [],
+        "g-1": [],
+        "l-1": [["D", 0.5, 0.2, 0.85, 1.8, "#d5d6d0"]]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [453, 356.8],
+          [452.6, 353]
+        ],
+        "boards",
+        0.9
+      ]
+    ]
+  }
+}
