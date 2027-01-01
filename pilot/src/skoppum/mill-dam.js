@@ -20,7 +20,7 @@ const DAM_LINE = [
   [-2231.7, 617.4],
 ];
 
-/** Heights above the sea: the walkway, the sill where the water runs over, the water in the brook, and the lowest stone. */
+/** Heights above the sea: the walkway, the sill below it, the water in the brook, and the lowest stone. */
 const DAM = { top: 22.5, sill: 21.44, brook: 13.95, foot: 12.6, thick: 1.3 };
 
 /** From and to along the wall where the water runs over, in metres north. */
