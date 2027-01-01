@@ -49,7 +49,11 @@ function scatterAlong(line, count, random) {
   });
 }
 
-/** The leaves that float by the north-east bank, in groups. */
+/**
+ * The leaves that float by the north-east bank, in groups.
+ *
+ * @param {number} level - of the water, in metres above the sea
+ */
 function floatLilies(level) {
   const random = createRandom(1956);
   const build = createBuilder(...LILY_BANK[1], level + 0.015, 0);
@@ -68,7 +72,11 @@ function floatLilies(level) {
   build.finish();
 }
 
-/** Sedge and reeds where the ground is about as high as the water. */
+/**
+ * Sedge and reeds where the ground is about as high as the water.
+ *
+ * @param {{outline: number[][], level: number, walls: Array}} pond - from skoppum-land.json
+ */
 function growSedge({ outline, level, walls }) {
   const random = createRandom(1964);
   const line = [...outline, outline[0]];
