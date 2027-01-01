@@ -1,0 +1,182 @@
+{
+  "id": "KARLJOHANSVERN-026",
+  "title": "Rekkehusene på Tivoli",
+  "facts": [
+    "Tre rekker med fire boliger i hver, rundt den trekantede plassen på Tivoli. Alle tre sto her i mai 1964",
+    "Inngangene er mot nord, og hagene ligger mot sør og skogen",
+    "Planen fra 2015 sier at trekanten foran husene bør være et grønt område for dem som bor her"
+  ],
+  "sources": [
+    "Horten kommune og Forsvarsbygg, områdeplan for Karljohansvern 2015 (https://horten.kommune.no/_f/p24/i2a4226a3-5fc1-433b-b8f6-a0813a496127/planbeskrivelse-omraderegulering-karljohansvern-2015.pdf): Tivoli ble bygd som boliger for militært personell i 1950-årene",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder"
+  ],
+  "missing": [
+    "Hvem som bodde her i 1964. At det var folk fra marinen og verftet, er antatt",
+    "Fargene i 1964. Trær skjuler husene på bildene fra lufta",
+    "Vinduene og dørene. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Brunt, rødbrunt og gult. Fargene er antatt ut fra de andre husene på Tivoli",
+  "buildings": [
+    {
+      "box": [2210.6, 4508, 0.0628, 22, 10.2, 5.6, 8.1],
+      "shape": "gable",
+      "wall": "#6d4a38",
+      "roof": "#96755f",
+      "parts": {
+        "chimneys": [
+          [-5.5, 0, "brick"],
+          [5.5, 0, "brick"]
+        ],
+        "wallKind": 1,
+        "plinth": 0.4,
+        "plinthColour": "#9a968c",
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.125, 1, 1.9, 1.4, "#efece2"],
+          ["T", 0.375, 1, 1.9, 1.4, "#efece2"],
+          ["T", 0.625, 1, 1.9, 1.4, "#efece2"],
+          ["T", 0.875, 1, 1.9, 1.4, "#efece2"],
+          ["T", 0.07, 3.6, 1.1, 1.2, "#efece2"],
+          ["T", 0.193, 3.6, 1.1, 1.2, "#efece2"],
+          ["T", 0.316, 3.6, 1.1, 1.2, "#efece2"],
+          ["T", 0.439, 3.6, 1.1, 1.2, "#efece2"],
+          ["T", 0.561, 3.6, 1.1, 1.2, "#efece2"],
+          ["T", 0.684, 3.6, 1.1, 1.2, "#efece2"],
+          ["T", 0.807, 3.6, 1.1, 1.2, "#efece2"],
+          ["T", 0.93, 3.6, 1.1, 1.2, "#efece2"]
+        ],
+        "l-1": [
+          ["D", 0.09, 0.3, 1, 2, "#7a5a3a"],
+          ["D", 0.34, 0.3, 1, 2, "#7a5a3a"],
+          ["D", 0.59, 0.3, 1, 2, "#7a5a3a"],
+          ["D", 0.84, 0.3, 1, 2, "#7a5a3a"],
+          ["T", 0.17, 1.1, 0.9, 1, "#efece2"],
+          ["T", 0.42, 1.1, 0.9, 1, "#efece2"],
+          ["T", 0.67, 1.1, 0.9, 1, "#efece2"],
+          ["T", 0.92, 1.1, 0.9, 1, "#efece2"],
+          ["T", 0.07, 3.7, 0.9, 1.1, "#efece2"],
+          ["T", 0.193, 3.7, 0.9, 1.1, "#efece2"],
+          ["T", 0.316, 3.7, 0.9, 1.1, "#efece2"],
+          ["T", 0.439, 3.7, 0.9, 1.1, "#efece2"],
+          ["T", 0.561, 3.7, 0.9, 1.1, "#efece2"],
+          ["T", 0.684, 3.7, 0.9, 1.1, "#efece2"],
+          ["T", 0.807, 3.7, 0.9, 1.1, "#efece2"],
+          ["T", 0.93, 3.7, 0.9, 1.1, "#efece2"]
+        ],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2242, 4515.6, 0.0611, 21.4, 10.2, 5.6, 8.1],
+      "shape": "gable",
+      "wall": "#8a5040",
+      "roof": "#96755f",
+      "parts": {
+        "chimneys": [
+          [-5.35, 0, "brick"],
+          [5.35, 0, "brick"]
+        ],
+        "wallKind": 1,
+        "plinth": 0.4,
+        "plinthColour": "#9a968c",
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.125, 1, 1.9, 1.4, "#efece2"],
+          ["T", 0.375, 1, 1.9, 1.4, "#efece2"],
+          ["T", 0.625, 1, 1.9, 1.4, "#efece2"],
+          ["T", 0.875, 1, 1.9, 1.4, "#efece2"],
+          ["T", 0.07, 3.6, 1.1, 1.2, "#efece2"],
+          ["T", 0.193, 3.6, 1.1, 1.2, "#efece2"],
+          ["T", 0.316, 3.6, 1.1, 1.2, "#efece2"],
+          ["T", 0.439, 3.6, 1.1, 1.2, "#efece2"],
+          ["T", 0.561, 3.6, 1.1, 1.2, "#efece2"],
+          ["T", 0.684, 3.6, 1.1, 1.2, "#efece2"],
+          ["T", 0.807, 3.6, 1.1, 1.2, "#efece2"],
+          ["T", 0.93, 3.6, 1.1, 1.2, "#efece2"]
+        ],
+        "l-1": [
+          ["D", 0.09, 0.3, 1, 2, "#7a5a3a"],
+          ["D", 0.34, 0.3, 1, 2, "#7a5a3a"],
+          ["D", 0.59, 0.3, 1, 2, "#7a5a3a"],
+          ["D", 0.84, 0.3, 1, 2, "#7a5a3a"],
+          ["T", 0.17, 1.1, 0.9, 1, "#efece2"],
+          ["T", 0.42, 1.1, 0.9, 1, "#efece2"],
+          ["T", 0.67, 1.1, 0.9, 1, "#efece2"],
+          ["T", 0.92, 1.1, 0.9, 1, "#efece2"],
+          ["T", 0.07, 3.7, 0.9, 1.1, "#efece2"],
+          ["T", 0.193, 3.7, 0.9, 1.1, "#efece2"],
+          ["T", 0.316, 3.7, 0.9, 1.1, "#efece2"],
+          ["T", 0.439, 3.7, 0.9, 1.1, "#efece2"],
+          ["T", 0.561, 3.7, 0.9, 1.1, "#efece2"],
+          ["T", 0.684, 3.7, 0.9, 1.1, "#efece2"],
+          ["T", 0.807, 3.7, 0.9, 1.1, "#efece2"],
+          ["T", 0.93, 3.7, 0.9, 1.1, "#efece2"]
+        ],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2271.2, 4519, 0.0681, 22, 10.2, 5.6, 8.1],
+      "shape": "gable",
+      "wall": "#a3753a",
+      "roof": "#96755f",
+      "parts": {
+        "chimneys": [
+          [-5.5, 0, "brick"],
+          [5.5, 0, "brick"]
+        ],
+        "wallKind": 1,
+        "plinth": 0.4,
+        "plinthColour": "#9a968c",
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.125, 1, 1.9, 1.4, "#efece2"],
+          ["T", 0.375, 1, 1.9, 1.4, "#efece2"],
+          ["T", 0.625, 1, 1.9, 1.4, "#efece2"],
+          ["T", 0.875, 1, 1.9, 1.4, "#efece2"],
+          ["T", 0.07, 3.6, 1.1, 1.2, "#efece2"],
+          ["T", 0.193, 3.6, 1.1, 1.2, "#efece2"],
+          ["T", 0.316, 3.6, 1.1, 1.2, "#efece2"],
+          ["T", 0.439, 3.6, 1.1, 1.2, "#efece2"],
+          ["T", 0.561, 3.6, 1.1, 1.2, "#efece2"],
+          ["T", 0.684, 3.6, 1.1, 1.2, "#efece2"],
+          ["T", 0.807, 3.6, 1.1, 1.2, "#efece2"],
+          ["T", 0.93, 3.6, 1.1, 1.2, "#efece2"]
+        ],
+        "l-1": [
+          ["D", 0.09, 0.3, 1, 2, "#7a5a3a"],
+          ["D", 0.34, 0.3, 1, 2, "#7a5a3a"],
+          ["D", 0.59, 0.3, 1, 2, "#7a5a3a"],
+          ["D", 0.84, 0.3, 1, 2, "#7a5a3a"],
+          ["T", 0.17, 1.1, 0.9, 1, "#efece2"],
+          ["T", 0.42, 1.1, 0.9, 1, "#efece2"],
+          ["T", 0.67, 1.1, 0.9, 1, "#efece2"],
+          ["T", 0.92, 1.1, 0.9, 1, "#efece2"],
+          ["T", 0.07, 3.7, 0.9, 1.1, "#efece2"],
+          ["T", 0.193, 3.7, 0.9, 1.1, "#efece2"],
+          ["T", 0.316, 3.7, 0.9, 1.1, "#efece2"],
+          ["T", 0.439, 3.7, 0.9, 1.1, "#efece2"],
+          ["T", 0.561, 3.7, 0.9, 1.1, "#efece2"],
+          ["T", 0.684, 3.7, 0.9, 1.1, "#efece2"],
+          ["T", 0.807, 3.7, 0.9, 1.1, "#efece2"],
+          ["T", 0.93, 3.7, 0.9, 1.1, "#efece2"]
+        ],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    }
+  ]
+}
