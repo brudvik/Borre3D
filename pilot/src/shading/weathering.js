@@ -43,7 +43,8 @@ export const WEATHERING_GLSL = `
       c *= .84 + .3 * big;
       c *= mix(vec3(1.), vec3(.78, .84, .68), smoothstep(.6, .95, fine * .4 + big * .6) * north * .7);
     }
-    // what the sea reaches is dark, with green slime
+    // what the sea reaches is dark, with green slime, but not in a dry dock
+    if (abs(fract(k) - .2) < .05) return c;
     float tide = P.y + (fine - .5) * .22 + (big - .5) * .2;
     c *= mix(vec3(.46, .46, .40), vec3(1.), smoothstep(.5, .95, tide));
     return mix(vec3(.034, .044, .018), c, .3 + .7 * smoothstep(.44, .62, tide));

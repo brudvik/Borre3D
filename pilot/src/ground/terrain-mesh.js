@@ -38,6 +38,25 @@ export function cellarGlsl([x, y, angle, halfLength, halfWidth], point) {
 }
 
 /**
+ * GLSL that asks whether a point is inside an outline without inward corners, such as a dry dock.
+ *
+ * @param {number[][]} outline - corners in metres, counter-clockwise
+ * @param {string} point - GLSL for the point: x to the east, and y to the south
+ */
+function outlineGlsl(outline, point) {
+  const sides = outline.map(([x, y], i) => {
+    const [nextX, nextY] = outline[(i + 1) % outline.length];
+    const [dx, dy] = [nextX - x, nextY - y].map((value) => value.toFixed(3));
+    return `(${dx}) * (-${point}.y - (${y.toFixed(3)})) - (${dy}) * (${point}.x - (${x.toFixed(3)})) > 0.`;
+  });
+  return `(${sides.join(' && ')})`;
+}
+
+/** GLSL that leaves out the ground in a cellar or a dock. */
+const cutHoleGlsl = (hole) =>
+  `if ${hole.outline ? outlineGlsl(hole.outline, 'vWorld.xz') : cellarGlsl(hole, 'vWorld.xz')} discard;`;
+
+/**
  * Builds the terrain of one grid. Coarse meshes are lowered where a finer one covers them.
  *
  * @param {Object} grid - terrain grid
@@ -50,7 +69,8 @@ export function cellarGlsl([x, y, angle, halfLength, halfWidth], point) {
  * @param {boolean} [options.hasMeadows] - true where the grass goes on into that of the village
  * @param {boolean} [options.hasRock] - true where bare places are rock, and not gravel
  * @param {Function} [options.lowerBy] - how far to lower the ground at a point
- * @param {number[][]} [options.cellars] - houses with rooms below the ground: middle, angle, half length and half width
+ * @param {Array} [options.cellars] - houses with rooms below the ground: middle, angle, half length and half width, or
+ *   an object with the `outline` of a dry dock
  * @param {THREE.Vector4} [options.area] - what the pictures cover, when it is more than the grid
  */
 export function buildTerrain(
@@ -112,7 +132,7 @@ export function buildTerrain(
   ${isVillage ? PLOT_HEAD_GLSL : ''}
 `,
       mapCode: `
-  ${cellars.map((cellar) => `if ${cellarGlsl(cellar, 'vWorld.xz')} discard;`).join('\n')}
+  ${cellars.map(cutHoleGlsl).join('\n')}
   ${isOuter ? '' : 'vec3 gravelNormal=vec3(0.);'}
   vec3 turfNormal = vec3(0.);
   {

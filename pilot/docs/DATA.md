@@ -197,6 +197,16 @@ The land at Steinsnes and Rørestrand, made by the step `steinsnes` in the same 
 Today's harbour at Rørestrand is filled out between two piers of 1964, and `sea` takes it away. `wooded` is the only
 place with woods: the gardens are dark in the photo, and get fruit trees where `data/horten` has none of its own.
 
+## karljohansvern-land.json
+
+The land at the naval base in Horten, made by the step `karljohansvern` from the aerial photo of 1964, the laser heights
+of today and `pipeline/config/karljohansvern.json`, with the same keys as `glenne-land.json`. The model also reads `quays`
+(the `line` of the edge, its `level`, and whether it is of `granite`) and `docks` (the `outline` from the gate and around,
+the height of the `floor` and of the edge). In the settings, `land` is the shore of 1964, `hills` the rocks that were
+blown away later, between their `foot` and their `top`, `moats` the dry moats around the forts, `levelled` the ground that
+was dug out later, and `built` the houses whose roofs must not be painted on the ground. Run it again after a change in
+`data/karljohansvern` that adds, moves or removes a building.
+
 ## churchyard.json
 
 The graves around Borre church, from the step `churchyard` and `pipeline/config/churchyard.json`. `stones` are `[x, y]`,

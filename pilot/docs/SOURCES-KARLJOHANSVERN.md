@@ -1,0 +1,40 @@
+# Sources for Karljohansvern
+
+What the naval base in Horten is built from, and what is assumed. The ground is in
+`pilot/pipeline/config/karljohansvern.json`.
+
+## The photos
+
+- **The vertical aerial photo of 18 May 1964** (©norgeibilder.no) gives the place, the size and the shape of every roof,
+  the shore, the quays, the docks, the roads and the ships of the very day that the model shows.
+- **Colour photos by Widerøe**, in the National Library of Norway and in the public domain, give the colours, the walls and
+  the windows: 181760 and 181761 (7 September 1967), 176043, 176044 and 176046 (8 June 1967), 179711 and 179712 (1967),
+  191466 to 191474 (6 June 1969), 203310 to 203314 (1970) and 162182 (1965). They are three to six years younger than
+  the day of the model, so what the photo of 1964 does not show in them is left out.
+- **The laser heights of today** (Kartverket, CC BY 4.0) give the ground and the height of the houses that still stand.
+
+## What was written
+
+- Borreminne 2001, pp. 35–45, on Citadellet: <https://www.borreminne.com/article/204-citadellet>.
+- Borreminne 2018, pp. 92–131, «Marinebyen Horten»: <https://www.borreminne.com/article/494-marinebyen-horten>.
+- Borreminne 2016, pp. 46–50, life in the barracks: <https://www.borreminne.com/article/454-brakkeliv-minner-fra-karljohansvern-1940-1950-ara>.
+- Borreminne 2001, p. 70, on Steindokka: <https://www.borreminne.com/article/209-arets-nyheter-i-gjengangeren-fra-1851-og-i-50-ar>.
+- The years of the docks are in B. Stamsø, «Skipsbygging på Horten gjennom 150 år» (1968):
+  <https://urn.nb.no/URN:NBN:no-nb_digibok_2012100106077>.
+- The regulations that protect the buildings, with their numbers and years:
+  <https://lovdata.no/dokument/LF/forskrift/2006-05-31-588>.
+
+## The ground
+
+- The yard blew up Citadellet and the rock below it in 1971. The rock is made again after its outline and its shadow in the
+  photo of 1964. Its height, 10.5 m above the sea, is an estimate.
+- The quays and the shore are those of 1964. The land north and west of them was filled out later.
+- Which quays were of granite is assumed from their age: those around the basin and Steindokka are from the 1800s, and the
+  ones in the yard from after the war.
+
+## The docks
+
+- **The large dock** was begun in the autumn of 1959 and was in use in the spring of 1962. It measures about 231 by 36 m in
+  the photo of 1964. The depth is from the laser heights of today.
+- **Steindokka** was finished in 1861, of granite, and was made 35 m longer in concrete in 1947–51. The steps in its sides,
+  the stairs and both gates are assumed.

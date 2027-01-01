@@ -7,6 +7,7 @@ import { addMesh, obstacles } from '../core/meshes.js';
 import { groundHeight } from '../core/terrain.js';
 import { patchMaterial } from '../shading/patch-material.js';
 import { SEA_LEVEL } from '../ferry/berths.js';
+import { growOutline } from '../core/outlines.js';
 import { drawCoast } from '../shading/waves.js';
 
 /** Metres between the strips that stop the visitor at the bank of a pond. */
@@ -28,6 +29,27 @@ function keepOutOfPond(outline) {
     for (let i = 0; i + 1 < banks.length; i += 2)
       obstacles.push([(banks[i] + banks[i + 1]) / 2, y, 0, (banks[i + 1] - banks[i]) / 2, POND_STRIP / 2]);
   }
+}
+
+/**
+ * The sea as a shape with a hole for every dry dock.
+ *
+ * @returns {THREE.Shape} in metres east and north
+ */
+function seaShape() {
+  const corner = (x, y) => new THREE.Vector2(x, y);
+  const shape = new THREE.Shape(
+    [
+      [-1, -1],
+      [1, -1],
+      [1, 1],
+      [-1, 1],
+    ].map(([a, b]) => corner(8000 + a * 13000, b * 13000 - 1500)),
+  );
+  shape.holes = SCENE.docks.map(
+    ({ outline }) => new THREE.Path(growOutline(outline, 0.3).map((at) => corner(...at))),
+  );
+  return shape;
 }
 
 /**
@@ -56,9 +78,9 @@ export function buildWater() {
     surface(outline, level, pondMat);
     keepOutOfPond(outline);
   }
-  const sea = addMesh(new THREE.PlaneGeometry(26000, 26000), seaMat, false, false);
+  const sea = addMesh(new THREE.ShapeGeometry(seaShape()), seaMat, false, false);
   sea.rotation.x = -Math.PI / 2;
   // before everything else that one can see through, for smoke and glass are nearer than the sea
   sea.renderOrder = -0.5;
-  sea.position.set(8000, SEA_LEVEL, 1500);
+  sea.position.y = SEA_LEVEL;
 }

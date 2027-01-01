@@ -3,6 +3,7 @@
  */
 import { specialBox } from '../core/building-parts.js';
 import { SCENE } from '../core/helpers.js';
+import { growOutline } from '../core/outlines.js';
 import { factoryCellars } from '../bus-factory/old-factory-plan.js';
 import { churchCellars } from '../church/rooms/church-plan.js';
 import { isStanding } from '../core/period.js';
@@ -77,6 +78,11 @@ function villageCellars() {
 function dugOutFloors({ picture }) {
   if (picture == 'north11' || picture == 'sykehuset1')
     return isStanding('HORTEN-377') ? hospitalCellars() : [];
+  // the decks along the docks cover the edge of the hole
+  if (/^karljohansvern[12]$/.test(picture))
+    return SCENE.docks.map(({ outline }) => ({
+      outline: growOutline(outline, [0.2, ...Array(outline.length - 1).fill(2.8)]),
+    }));
   const factory = picture == 'north3' && TOWN.find(({ id }) => id == 'HORTEN-324');
   return factory ? factoryCellars(factory.buildings) : [];
 }
@@ -110,7 +116,10 @@ export function buildGround() {
       isVillage,
       hasSetts: whole?.setts,
       hasRock: grid.isRock,
-      hasYards: /^(aasgaardstrand|skoppum|bastoy|semb|solhoiden|apenes|langgrunn|steinsnes|folkeskolen)\d/.test(name),
+      hasYards:
+        /^(aasgaardstrand|skoppum|bastoy|semb|solhoiden|apenes|langgrunn|steinsnes|karljohansvern|folkeskolen)\d/.test(
+          name,
+        ),
       hasMeadows: name.startsWith('glenne'),
       cellars: isVillage ? villageCellars() : dugOutFloors(grid),
       lowerBy,

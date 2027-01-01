@@ -1,0 +1,17 @@
+/**
+ * @file Builds what is drawn by hand at Karljohansvern in Horten: the quays and the docks of the naval yard. The houses
+ * are in `data/karljohansvern`, and the sources in `docs/SOURCES-KARLJOHANSVERN.md`.
+ */
+import { createBuilder } from '../core/builder.js';
+import { buildDryDocks } from './dry-docks.js';
+import { buildNavyQuays } from './navy-quays.js';
+
+/**
+ * Builds the quays and the docks.
+ */
+export function buildNavalBase() {
+  const parts = new Map();
+  buildNavyQuays(parts);
+  buildDryDocks(parts);
+  createBuilder(0, 0, 0, 0, parts).finish();
+}

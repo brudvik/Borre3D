@@ -17,6 +17,9 @@ export const STONE = {
   blocks: 9,
   /** Concrete that shows the boards it was cast in. */
   concrete: 10,
+  /** The same two in a dry dock, which the sea does not reach although it lies below it. */
+  dryBlocks: 9.2,
+  dryConcrete: 10.2,
   /** One piece of granite with flat sides: a slab or a step. */
   granite: 11,
   /** The same, but cut so lately that nothing grows on it, or washed by running water. */
@@ -161,7 +164,8 @@ export const MASONRY_GLSL = `
     return tilt * mix(1., .6, uWet * .3);
   }
   void shoreline(float k, inout vec3 c, inout float rough, vec3 P, vec3 N, float d) {
-    if (k < 3.5 || P.y > 1.4) return;
+    // the last part of the number tells that the sea is kept out
+    if (k < 3.5 || P.y > 1.4 || abs(fract(k) - .2) < .05) return;
     bool lies = abs(N.y) > .7;
     vec3 T = lies ? vec3(1., 0., 0.) : normalize(cross(vec3(0., 1., 0.), N));
     float s = dot(P, T);
