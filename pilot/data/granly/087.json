@@ -1,0 +1,73 @@
+{
+  "id": "GRANLY-087",
+  "title": "Harald Hårfagres vei 5, nytt hus med trapp mot hagen",
+  "facts": [
+    "I juli 1960 var dette åpent jorde. På flyfotoet fra 18. mai 1964 står huset her, med en liten, inngjerdet uteplass mot øst"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002605",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Akkurat når huset ble bygd",
+    "Vegger, vinduer og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Harald Hårfagres vei 5",
+  "property": "20/365",
+  "buildings": [
+    {
+      "box": [564.4, 1339.6, 1.668, 12.8, 9.2, 4.2, 7],
+      "shape": "gable",
+      "wall": "#6b4a38",
+      "roof": "#a09e94",
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [[0, -0.1, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": 1,
+            "to": 4.4,
+            "out": 2.4,
+            "high": 0.6,
+            "low": 0.6,
+            "roof": "deck",
+            "parapet": "#dedbd0"
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.2, 1.2, 1.8, 1.35],
+          ["F", 0.62, 1.35, 1.15, 1.25],
+          ["F", 0.86, 1.35, 1.15, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["D", 0.5, 0.5, 0.95, 2.05, "#7a5632"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ]
+      },
+      "from": "1964-05-18"
+    }
+  ],
+  "garden": {
+    "gone": [[570.5, 1353.5]]
+  }
+}
