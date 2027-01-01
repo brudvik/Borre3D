@@ -1,0 +1,74 @@
+{
+  "id": "HORTEN-634",
+  "title": "Parkveien 14B, hvitt hus i eplehagen",
+  "facts": [
+    "Hvitt trehus med rødbrunt tegltak og en liten, hvit utbygning i hagen",
+    "Frukttrærne rundt huset sto i blomst da bildet fra 1960 ble tatt",
+    "Det hvite gjerdet oppe til venstre på bildet går langs Parkveien",
+    "Huset er tegnet etter et fargefoto fra 1960 og står også på flyfotoet fra 1964",
+    "Målt i fotoene er huset omtrent 9,5 x 6,9 m, og mønet ligger 7,1 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002488",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Parkveien 14B",
+  "property": "19/72",
+  "buildings": [
+    {
+      "box": [1311.2, 1940.9, 1.08, 9.5, 6.9, 2.9, 7.06],
+      "shape": "gable",
+      "wall": "#ccc5ae",
+      "roof": "#927871",
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.248, 1.25, 1.25, 1.0],
+          ["G", 0.736, 1.19, 1.8, 1.13]
+        ],
+        "l-1": [
+          ["F", 0.752, 1.25, 1.25, 1.0],
+          ["G", 0.264, 1.19, 1.8, 1.13],
+          ["D", 0.5, 0.25, 0.95, 2.05]
+        ],
+        "g-1": [
+          ["F", 0.508, 3.97, 1.25, 1.5],
+          ["F", 0.304, 1.22, 1.25, 1.5],
+          ["F", 0.734, 1.17, 1.23, 1.5]
+        ],
+        "g1": [
+          ["F", 0.492, 3.97, 1.25, 1.5],
+          ["F", 0.696, 1.22, 1.25, 1.5],
+          ["F", 0.266, 1.17, 1.23, 1.5]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1310.8, 1930.9, 4],
+      ["appleInBloom", 1314.4, 1930.2, 4],
+      ["appleInBloom", 1316.4, 1933.7, 4],
+      ["appleInBloom", 1305.9, 1934.9, 3.5]
+    ],
+    "clear": [
+      [
+        [1294.2, 1923.9],
+        [1328.2, 1923.9],
+        [1328.2, 1957.9],
+        [1294.2, 1957.9]
+      ]
+    ]
+  }
+}
