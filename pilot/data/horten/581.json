@@ -1,0 +1,74 @@
+{
+  "id": "HORTEN-581",
+  "title": "Parkveien 1, lite hus med rosa tak",
+  "facts": [
+    "Hus med rosa tegltak og rød pipe. En stor løvtrekrone skjulte nesten hele veggen mot hagen",
+    "Tre hvite garasjer og skur sto i rekke på den andre siden av gårdsplassen",
+    "Veggen mot hagen er antatt, og taket så mørkere ut i flyfotoet fra 1964",
+    "Målt i fotoene er huset omtrent 9,4 x 6,5 m, og mønet ligger 4,7 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002487",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Parkveien 1",
+  "property": "19/51",
+  "buildings": [
+    {
+      "box": [1350.1, 2092.4, 1.067, 9.4, 6.5, 2.16, 4.74],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#af8e80",
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [[-0.13, 0.0, "brick"]],
+        "plinthColour": "#8d8880"
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [["D", 0.5, 0.25, 0.95, 2.05]],
+        "g-1": [["F", 0.374, 1.49, 1.25, 1.5]],
+        "g1": [["F", 0.626, 1.49, 1.25, 1.5]]
+      }
+    },
+    {
+      "box": [1350, 2107.8, 1.09, 5.6, 3.6, 2.2, 2.5],
+      "shape": "flat",
+      "wall": "#e9e6db",
+      "roof": "#a3a3a6",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {}
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 1352.0, 2087.0, 12],
+      ["broadleaf", 1345.5, 2103.6, 7],
+      ["broadleaf", 1344.7, 2088.1, 5]
+    ],
+    "clear": [
+      [
+        [1333.1, 2075.4],
+        [1367.1, 2075.4],
+        [1367.1, 2109.4],
+        [1333.1, 2109.4]
+      ]
+    ]
+  },
+  "replaces": [
+    [1349.8, 2093.4],
+    [1350.3, 2107.5]
+  ]
+}
