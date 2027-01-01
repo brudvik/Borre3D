@@ -1,0 +1,63 @@
+{
+  "id": "KARLJOHANSVERN-052",
+  "title": "Utrustningskaia, kranene og kranbrua",
+  "facts": [
+    "Kaia er 150 meter lang og kom da verftet ble bygd opp igjen etter krigen. Den hadde en kran som løftet 38 tonn",
+    "Et tankskip på rundt 160 meter ligger ved kaia på flyfotoet. Navnet er ikke kjent. Verftet bygde også om og reparerte eldre skip",
+    "Ved sørkaia ligger et grått skip på 57 meter. Det kan være et av oppsynsskipene «Andenes», «Nordkapp» eller «Senja». Marinen overtok dem 30. april, 9. mai og 15. mai 1964",
+    "Mellom platehallen og maskinverkstedet gikk en lang kranbru av stål. Den løftet plater fra lageret og inn i hallen",
+    "Plater, bjelker og rør lå i stabler overalt"
+  ],
+  "sources": [
+    "Hans Gunnar Stamsø, «Skipsbygging på Horten gjennom 150 år», 1968, s. 299–305 (https://urn.nb.no/URN:NBN:no-nb_digibok_2012100106077)",
+    "Hortenleksikon, «Andenes, kystvakt, Andenes-klasse» (https://hortenleksikon.min-sky.org/artikkel/0290-andenes-kystvakt-andenes-klasse-3-stk): målene og datoene",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Skråfoto i farger fra Widerøe, 7. september 1967 (Nasjonalbiblioteket, falt i det fri), nr. 181761: fargene, takene og vinduene"
+  ],
+  "missing": [
+    "Navnet på tankskipet, og om skipet ved sørkaia er et av de tre",
+    "Hvilken av kranene som løftet 38 tonn",
+    "Fargene på skipene. De er antatt",
+    "Hvor hver stabel lå. De er lagt omtrent der flyfotoet viser stål"
+  ],
+  "basis": "photo",
+  "colours": "Gule kranarmer og grå bein, som på fargebildet fra 1967. Skipsfargene er antatt",
+  "buildings": [
+    {
+      "box": [1677.7, 4801.2, 2.1223, 159, 20.7, 4, 9],
+      "shape": "flat",
+      "wall": "#2e2f31",
+      "roof": "#85847e",
+      "isBare": true,
+      "drawn": true,
+      "parts": {
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [1802.5, 4709.5, 3.4296, 56.8, 9.3, 1, 6],
+      "shape": "flat",
+      "wall": "#8d959a",
+      "roof": "#5f6769",
+      "isBare": true,
+      "drawn": true,
+      "parts": {
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    }
+  ]
+}
