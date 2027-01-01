@@ -1,0 +1,66 @@
+{
+  "id": "HORTEN-580",
+  "title": "Parkveien 1B, gult hus med balkong",
+  "facts": [
+    "Sterkt gult hus med lysegrått tak. Gavlen mot sør har en stor balkong på mur",
+    "En parasoll i rødt og hvitt sto oppslått på balkongen da fotoet ble tatt",
+    "Huset ligger på jordstykket mellom Parkveien og jernbanen",
+    "Målt i fotoene er huset omtrent 11,4 x 7,1 m, og mønet ligger 5,8 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002487",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Parkveien 1B",
+  "property": "19/218",
+  "buildings": [
+    {
+      "box": [1334.1, 2105.5, 1.071, 11.4, 7.1, 2.94, 5.84],
+      "shape": "gable",
+      "wall": "#c4a75f",
+      "roof": "#b6ad9f",
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [[-0.79, 0.0, "white"]],
+        "plinthColour": "#a9a498"
+      },
+      "walls": {
+        "l1": [["T", 0.198, 1.07, 1.26, 1.12]],
+        "l-1": [["T", 0.802, 1.07, 1.26, 1.12]],
+        "g-1": [
+          ["F", 0.462, 3.75, 1, 1.05],
+          ["G2", 0.306, 1.58, 2.13, 2.15],
+          ["F", 0.69, 1.62, 1.25, 1.5]
+        ],
+        "g1": [
+          ["F", 0.538, 3.75, 1, 1.05],
+          ["F", 0.31, 1.62, 1.25, 1.5]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 1336.7, 2097.3, 4.5],
+      ["broadleaf", 1321.1, 2109.4, 4],
+      ["broadleaf", 1311.4, 2151.8, 7]
+    ],
+    "clear": [
+      [
+        [1317.1, 2088.5],
+        [1351.1, 2088.5],
+        [1351.1, 2122.5],
+        [1317.1, 2122.5]
+      ]
+    ]
+  },
+  "replaces": [[1334.2, 2106.3]]
+}
