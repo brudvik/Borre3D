@@ -1,0 +1,39 @@
+{
+  "id": "ADAL-047",
+  "title": "Hus med pipe ute på jordet",
+  "facts": [
+    "Et mørkt lite hus på høy, hvit mur, alene ute på beitet nord for Mellom-Adal. Det har pipe i den ene enden og ingen vinduer mot jordet",
+    "Hva det var, vet vi ikke. Det ligner på tørkehus eller bryggerhus, som gjerne ble lagt langt fra gården på grunn av brannfaren"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1956 (Nasjonalbiblioteket, falt i det fri), nr. BK-4520",
+    "Skråfoto fra Widerøe, 3. september 1956 (Nasjonalbiblioteket, falt i det fri), nr. 103129",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage"
+  ],
+  "missing": ["Hva huset ble brukt til", "Når det ble bygd", "Veggene mot øst. De er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "buildings": [
+    {
+      "box": [-2814.4, -2110.6, 1.75, 9.6, 7.2, 4, 6.6],
+      "shape": "gable",
+      "wall": "#4f3f39",
+      "roof": "#8a7a70",
+      "isOutbuilding": true,
+      "isOld": true,
+      "isBare": true,
+      "parts": {
+        "plinth": 1.4,
+        "plinthColour": "#dedbd0",
+        "chimneys": [[-3.4, 0, "brick"]],
+        "boarded": true
+      },
+      "walls": {
+        "l1": [["D", 0.5, 0.6, 1.1, 2.05, "#3f322e"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": [["k", 0.5, 1.6, 0.7, 0.7]]
+      }
+    }
+  ]
+}
