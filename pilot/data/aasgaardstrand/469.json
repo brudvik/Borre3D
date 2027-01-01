@@ -1,0 +1,63 @@
+{
+  "id": "AASGAARDSTRAND-469",
+  "title": "Nytt, gult hus ved jordkanten",
+  "from": "1963-07-20",
+  "facts": [
+    "Gult hus med teglrødt tak og hvit mur, og garasje i kjelleren. Sommeren 1963 var det nettopp bygd, med steinhauger foran kjelleren og en ny vei gravd bortover jordet",
+    "Jordet var tomt her sommeren 1960",
+    "Huset står her fremdeles"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115491 og 115510",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse og tak før huset kom",
+    "Kartverkets laserhøyder fra vår tid: mønet og veggene på husene som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bygde det",
+    "Hvilket år det ble bygd. Det var mellom 1960 og 1963",
+    "Veggene mot nord, vest og sør. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Riddervolds vei 11",
+  "property": "119/2",
+  "buildings": [
+    {
+      "box": [226.3, -4133.8, 1.43, 12.2, 8, 3.7, 5.5],
+      "shape": "gable",
+      "wall": "#bfa063",
+      "roof": "#a05c5a",
+      "parts": {
+        "plinth": 1.1,
+        "chimneys": [
+          [-1.2, 0.4, "brick"],
+          [2.2, 1, "zinc"]
+        ],
+        "boarded": true,
+        "wallKind": 2,
+        "plinthColour": "#e4e1d8"
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.16, 1.75, 1.2, 1.5, "#7a4a34"],
+          ["F", 0.4, 2.1, 1.3, 1],
+          ["F", 0.71, 2, 0.5, 1.1],
+          ["k", 0.44, 0.45, 0.5, 0.25],
+          ["O", 0.83, 0.05, 2.3, 1.5]
+        ],
+        "l-1": [
+          ["F", 0.14, 1.3, 1.1, 1.3],
+          ["F", 0.38, 1.3, 1.1, 1.3],
+          ["F", 0.86, 1.3, 1.1, 1.3],
+          ["D", 0.62, 1.1, 0.95, 2.05, "#7a4a34"]
+        ],
+        "g1": [["F", 0.5, 1.3, 1.1, 1.3]],
+        "g-1": [
+          ["F", 0.27, 1.3, 1.1, 1.3],
+          ["F", 0.73, 1.3, 1.1, 1.3]
+        ]
+      }
+    }
+  ]
+}
