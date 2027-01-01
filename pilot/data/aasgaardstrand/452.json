@@ -1,0 +1,67 @@
+{
+  "id": "AASGAARDSTRAND-452",
+  "title": "To små hytter i skogkanten",
+  "facts": [
+    "To små bygninger tett i skogkanten, rett ved åkeren på Kirkenga. En sti går inn mellom dem",
+    "Begge har lyst tak mot sør og øst. Størrelsen passer best på hytter eller skur",
+    "Husene er målt opp på loddrette flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+  ],
+  "sources": ["Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse og tak"],
+  "missing": [
+    "Hva bygningene ble brukt til",
+    "Når husene ble bygd, og når de ble borte",
+    "Vegger, vinduer og farger. De er antatt"
+  ],
+  "basis": "map",
+  "colours": "Fargene er antatt",
+  "buildings": [
+    {
+      "box": [-894.3, -2619, 1.55, 7.2, 5.8, 2.4, 4],
+      "shape": "gable",
+      "wall": "#7a5f4c",
+      "roof": "#c9c5bb",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.25,
+        "chimneys": [],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.14, 1.3, 1.1, 1.3],
+          ["F", 0.86, 1.3, 1.1, 1.3],
+          ["D", 0.5, 0.25, 0.95, 2.05, "#6a4a35"]
+        ],
+        "l-1": [
+          ["F", 0.14, 1.3, 1.1, 1.3],
+          ["F", 0.86, 1.3, 1.1, 1.3]
+        ],
+        "g1": [["F", 0.5, 1.3, 1.1, 1.3]],
+        "g-1": [["F", 0.5, 1.3, 1.1, 1.3]]
+      }
+    },
+    {
+      "box": [-906.6, -2630.8, 1.5, 7.6, 5, 2.2, 3.5],
+      "shape": "gable",
+      "wall": "#8d8880",
+      "roof": "#c9c5bb",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.3, 0.1, 0.95, 2.05, "#6f6a64"],
+          ["k", 0.7, 1.1, 0.8, 0.7]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ]
+}
