@@ -1,0 +1,146 @@
+{
+  "id": "HORTEN-617",
+  "title": "Halvdan Svartes gate 22A, gult hus i sveitserstil med glassveranda",
+  "facts": [
+    "Gult trehus i sveitserstil med rødbrunt tegltak",
+    "Mot sørøst har det to gavler, en stor og en liten, med buede utskjæringer under mønet",
+    "Under den store gavlen er det en hvit veranda med glass rundt, balkong på taket og trapp ned i hagen",
+    "Nederst på tomta sto et lavt skur og en rund, hvit bygning med kuppeltak. Vi vet ikke hva den ble brukt til. I modellen er kuppelen gjort om til et spisst tak",
+    "Tomta rundt ble senere boligfeltet Hesteskoen",
+    "Målt i fotoene er huset omtrent 11,0 x 6,2 m, og mønet ligger 7,6 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002491 og 002488",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hva den runde bygningen med kuppeltak ble brukt til",
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Halvdan Svartes gate 22A",
+  "property": "20/17",
+  "buildings": [
+    {
+      "box": [1193.6, 2101.5, -0.25, 11, 6.2, 4.2, 7.6],
+      "shape": "gable",
+      "wall": "#dcc88c",
+      "roof": "#8d6a5c",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0.5, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -2.7,
+            "to": 2.4,
+            "out": 2.3,
+            "high": 3.5,
+            "low": 3.5,
+            "roof": "deck",
+            "features": [
+              ["S", 0.13, 0.95, 0.95, 2.1],
+              ["S", 0.34, 0.95, 0.8, 2.1],
+              ["D", 0.6, 0.45, 1, 2.4, "#5a3a34"],
+              ["S", 0.86, 0.95, 0.95, 2.1]
+            ]
+          }
+        ],
+        "plainGables": false
+      },
+      "walls": {
+        "l1": [
+          ["S", 0.263, 1.3, 1, 1.75],
+          ["S", 0.697, 1.3, 1, 1.75]
+        ],
+        "l-1": [
+          ["S", 0.737, 1.3, 1, 1.75],
+          ["S", 0.303, 1.3, 1, 1.75]
+        ],
+        "g1": [["T", 0.471, 4.78, 1.7, 1.33]],
+        "g-1": [["T", 0.529, 4.78, 1.7, 1.33]]
+      }
+    },
+    {
+      "box": [1197, 2111.1, 1.33, 12.6, 8.6, 4.2, 7.4],
+      "shape": "gable",
+      "wall": "#dcc88c",
+      "roof": "#8d6a5c",
+      "parts": {
+        "plainGables": false,
+        "chimneys": [[2.6, 0, "brick"]],
+        "plinth": 0.5,
+        "wings": [
+          {
+            "from": -5.7,
+            "to": -2.9,
+            "out": 0.9,
+            "eave": 4.3,
+            "ridge": 6.6,
+            "features": [
+              ["T", 0.5, 1.3, 1, 1.6],
+              ["k", 0.5, 4.6, 0.7, 0.8]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.42, 1.3, 1, 1.6],
+          ["T", 0.62, 1.3, 1, 1.6],
+          ["T", 0.82, 1.3, 1, 1.6]
+        ],
+        "g1": [
+          ["T", 0.3, 1.3, 1, 1.6],
+          ["T", 0.7, 1.3, 1, 1.6],
+          ["T", 0.5, 4.5, 0.9, 1.2]
+        ],
+        "l-1": [
+          ["D", 0.3, 0.3, 1, 2.1],
+          ["T", 0.6, 1.3, 1, 1.6],
+          ["T", 0.85, 1.3, 1, 1.6]
+        ]
+      }
+    },
+    {
+      "box": [1224.8, 2080.6, -0.24, 5, 2.6, 1.9, 2.4],
+      "shape": "gable",
+      "wall": "#e6e2d6",
+      "roof": "#98948e",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.25, 0.9, 0.9, 0.7],
+          ["O", 0.5, 0.1, 0.8, 1.6],
+          ["F", 0.77, 0.9, 0.9, 0.7]
+        ]
+      }
+    },
+    {
+      "box": [1230.4, 2079.6, -0.24, 3.5, 3.5, 2.7, 4.9],
+      "shape": "hip",
+      "wall": "#ebe7da",
+      "roof": "#d8d2c6",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {}
+    }
+  ],
+  "replaces": [
+    [1203.4, 2082.8],
+    [1230.9, 2090.4],
+    [1215.9, 2098.1],
+    [1195.3, 2108.4]
+  ]
+}
