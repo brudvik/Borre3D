@@ -3,6 +3,7 @@
   "title": "Sjøguttskolen, spise- og fritidsbygget",
   "facts": [
     "Her spiste elevene på sjøguttskolen, og her var de i fritiden. Skolen tok imot de første 26 guttene 16. april 1963",
+    "Tyskerne bygde det som husholdningsbygg, nr. 2 på kartet deres over MAZA, artilleriarsenalet på Langgrunn. Det lå allerede klart på tegnebrettet i mars 1941",
     "Spisesalen var ny kafeteria: brett på en skinne, en lang serveringsdisk og luke for oppvask",
     "I fritidsrommet var det bordtennis og dart. I desember 1963 skrev Gjengangeren om en storsal og en kantine med små bord",
     "404 gutter gikk på de 16 kursene i 1963. De lærte om dekk, maskin og bysse før de dro til sjøs første gang",
@@ -14,7 +15,8 @@
     "Sandefjords Blad 20. april 1963: bilde av forsiden mot veikrysset, med trappa og vinduene",
     "Gjengangeren 17. april og 20. desember 1963: rommene, disken og antall elever",
     "Skråfoto i farger fra Widerøe, juli 1966, nr. 166215 og 166216 (Nasjonalbiblioteket, falt i det fri): østgavlen, arkene, hallen og fargene",
-    "Skråfoto fra Widerøe, 1947 (Nasjonalbiblioteket, falt i det fri): bygget før skolen kom"
+    "Skråfoto fra Widerøe, 1947 (Nasjonalbiblioteket, falt i det fri): bygget før skolen kom",
+    "Borreminne 2005, s. 37–42: Egil Bexrud, «MAZA», med tysk kart over anlegget og nøkkel til det (borreminne.com/article/287)"
   ],
   "missing": [
     "Veggen mot nord og vestgavlen er antatt",
@@ -30,7 +32,12 @@
       "wall": "#e8e4d8",
       "roof": "#5f3b38",
       "base": 8.0,
-      "parts": { "chimneys": [[9.6, -1, "brick"]], "plinth": 0.3, "plinthColour": "#dedad0", "wallKind": 5 },
+      "parts": {
+        "chimneys": [[9.6, -1, "brick"]],
+        "plinth": 0.3,
+        "plinthColour": "#dedad0",
+        "wallKind": 5
+      },
       "walls": {
         "l1": [
           ["t", 0.05, 2.1, 0.9, 1.9],
@@ -71,7 +78,12 @@
       "wall": "#e8e4d8",
       "roof": "#5f3b38",
       "base": 8.0,
-      "parts": { "chimneys": [], "plinth": 0.3, "plinthColour": "#dedad0", "wallKind": 5 },
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.3,
+        "plinthColour": "#dedad0",
+        "wallKind": 5
+      },
       "walls": {
         "g-1": [
           ["T", 0.29, 2.1, 0.95, 1.95],
@@ -164,7 +176,13 @@
       "roof": "#8e8e89",
       "base": 8.0,
       "isBare": true,
-      "parts": { "chimneys": [], "plinth": 0.2, "plinthColour": "#e4e1d6", "wallKind": 5, "roofKind": 1 },
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.2,
+        "plinthColour": "#e4e1d6",
+        "wallKind": 5,
+        "roofKind": 1
+      },
       "walls": {
         "l1": [
           ["L", 0.13, -0.9, 2.2, 2.6, "#e9e7de"],
@@ -184,5 +202,7 @@
     [1021.2, 1015.9],
     [987.1, 1014.2]
   ],
-  "garden": { "goals": [[910.6, 1076.8, 0]] }
+  "garden": {
+    "goals": [[910.6, 1076.8, 0]]
+  }
 }
