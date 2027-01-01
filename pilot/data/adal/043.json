@@ -1,0 +1,152 @@
+{
+  "id": "ADAL-043",
+  "title": "Myre, låven",
+  "facts": [
+    "Låven på Myre er en av de største i bygda: 42 meter lang, rød over en hvit fjøsmur med en lang rad vinduer. Taket er lyst og har fire små luftehatter og en værfløy i nordenden",
+    "Foran ligger et rødt uthus med to etasjer vinduer i gavlen, og et lavt garasjehus gravd halvveis inn i bakken. I 1947 sto det også murvegger uten tak her. De var borte i 1960"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1956 (Nasjonalbiblioteket, falt i det fri), nr. BK-4522 og BK-4523",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets stedsnavnregister: navnet Myre",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som drev gården i 1964",
+    "Når husene ble bygd",
+    "Inni låven. At det var kyr der, er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Adalveien 102",
+  "property": "70/2",
+  "buildings": [
+    {
+      "box": [-2403, -2970.6, 1.57, 41.4, 17.4, 5.6, 11.4],
+      "shape": "gable",
+      "wall": "#8a3436",
+      "roof": "#d3d3cd",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.4,
+        "lower": {
+          "to": 2.8,
+          "colour": "#e4e1d7",
+          "kind": 5
+        },
+        "chimneys": [
+          [-13, 0, "zinc"],
+          [-5, 0, "zinc"],
+          [4, 0, "zinc"],
+          [13, 0, "zinc"]
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": 2,
+            "to": 20,
+            "out": 8,
+            "high": 4,
+            "low": 2.8,
+            "roof": "lean",
+            "features": [
+              ["O", 0.2, 0.1, 4, 2.3],
+              ["O", 0.5, 0.1, 4, 2.3],
+              ["O", 0.8, 0.1, 4, 2.3]
+            ]
+          }
+        ],
+        "boarded": true,
+        "plinthColour": "#e4e1d7"
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.1, 3.6, 3.8, "#6c2b2e"],
+          ["L", 0.7, 0.1, 3.6, 3.8, "#6c2b2e"]
+        ],
+        "l-1": [
+          ["k", 0.04, 1.1, 1, 1],
+          ["k", 0.095, 1.1, 1, 1],
+          ["k", 0.15, 1.1, 1, 1],
+          ["k", 0.205, 1.1, 1, 1],
+          ["k", 0.26, 1.1, 1, 1],
+          ["k", 0.315, 1.1, 1, 1],
+          ["k", 0.37, 1.1, 1, 1],
+          ["k", 0.425, 1.1, 1, 1],
+          ["k", 0.48, 1.1, 1, 1],
+          ["k", 0.535, 1.1, 1, 1],
+          ["k", 0.59, 1.1, 1, 1],
+          ["k", 0.645, 1.1, 1, 1],
+          ["k", 0.08, 4.5, 0.6, 0.6, "#e6e2d6"],
+          ["k", 0.25, 4.5, 0.6, 0.6, "#e6e2d6"],
+          ["k", 0.42, 4.5, 0.6, 0.6, "#e6e2d6"],
+          ["k", 0.6, 4.5, 0.6, 0.6, "#e6e2d6"],
+          ["k", 0.77, 4.5, 0.6, 0.6, "#e6e2d6"],
+          ["k", 0.94, 4.5, 0.6, 0.6, "#e6e2d6"],
+          ["D", 0.72, 0.05, 1.2, 2.05, "#8b8a84"]
+        ],
+        "g1": [
+          ["L", 0.5, 0.1, 3.6, 3.8, "#6c2b2e"],
+          ["k", 0.5, 7.2, 1, 1.2]
+        ],
+        "g-1": [
+          ["G", 0.5, 7, 2.6, 1.5],
+          ["k", 0.3, 4.4, 0.8, 0.9, "#e6e2d6"],
+          ["k", 0.7, 4.4, 0.8, 0.9, "#e6e2d6"],
+          ["k", 0.15, 1.1, 1, 1],
+          ["k", 0.32, 1.1, 1, 1],
+          ["k", 0.85, 1.1, 1, 1],
+          ["L", 0.6, 0.1, 2.4, 2.5, "#8b8a84"]
+        ]
+      }
+    },
+    {
+      "box": [-2424, -2997, 0, 16.6, 7.6, 4.4, 7.2],
+      "shape": "gable",
+      "wall": "#8a3436",
+      "roof": "#8d7f74",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.6,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["k", 0.2, 1.2, 1, 1.2, "#eae7dc"],
+          ["k", 0.8, 1.2, 1, 1.2, "#eae7dc"],
+          ["D", 0.5, 0.05, 1.1, 2.05, "#6c2b2e"]
+        ],
+        "l-1": [["L", 0.5, 0.1, 3, 2.8, "#6c2b2e"]],
+        "g1": [],
+        "g-1": [
+          ["k", 0.35, 1.2, 1, 1.2, "#eae7dc"],
+          ["k", 0.65, 1.2, 1, 1.2, "#eae7dc"],
+          ["k", 0.35, 3.6, 0.9, 1.1, "#eae7dc"],
+          ["k", 0.65, 3.6, 0.9, 1.1, "#eae7dc"]
+        ]
+      }
+    },
+    {
+      "box": [-2428.8, -2961, 1.57, 19.6, 11.6, 2.6, 3.4],
+      "shape": "gable",
+      "wall": "#c9c5b8",
+      "roof": "#a9a79f",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [["L", 0.5, 0.05, 3.2, 2.3, "#8b8a84"]]
+      }
+    }
+  ]
+}
