@@ -1,0 +1,103 @@
+{
+  "id": "ADAL-069",
+  "title": "Lite bruk ved Kimestadveien 130",
+  "facts": [
+    "Et lite bruk der Kimestadveien svinger over bekken. Det hvite huset har en mørk skygge på 15 meter, så det må ha vært høyt",
+    "Husene er målt opp på loddrette flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Hvem som bodde der i 1964", "Når husene ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "basis": "map",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Kimestadveien 130B",
+  "property": "51/12",
+  "buildings": [
+    {
+      "box": [-2200.6, -1545.6, 0.03, 17.4, 8.4, 3.8, 6.9],
+      "shape": "gable",
+      "wall": "#8a3436",
+      "roof": "#8f6657",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.27, 0.1, 3.2, 3.2, "#6c2b2e"],
+          ["L", 0.72, 0.1, 2.8, 2.9, "#6c2b2e"]
+        ],
+        "l-1": [
+          ["L", 0.51, 0.1, 3.2, 3.2, "#6c2b2e"],
+          ["k", 0.1, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.2, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.85, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ],
+        "g1": [
+          ["k", 0.5, 4.9, 0.8, 1, "#e6e2d6"],
+          ["L", 0.5, 0.1, 2.8, 2.9, "#6c2b2e"]
+        ],
+        "g-1": [
+          ["k", 0.5, 4.9, 0.8, 1, "#e6e2d6"],
+          ["k", 0.25, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.75, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ]
+      }
+    },
+    {
+      "box": [-2202, -1556, 1.6, 9, 7.6, 5.1, 7.8],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#dcdad2",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0.5, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.25, 1.2, 1, 1.3],
+          ["F", 0.75, 1.2, 1, 1.3],
+          ["D", 0.5, 0.4, 0.95, 2.05, "#7a3a34"],
+          ["F", 0.25, 3.9, 0.95, 1.25],
+          ["F", 0.75, 3.9, 0.95, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.25, 1.2, 1, 1.3],
+          ["F", 0.75, 1.2, 1, 1.3],
+          ["F", 0.25, 3.9, 0.95, 1.25],
+          ["F", 0.75, 3.9, 0.95, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1, 1.3],
+          ["F", 0.7, 1.2, 1, 1.3],
+          ["F", 0.3, 3.9, 0.95, 1.25],
+          ["F", 0.7, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1, 1.3],
+          ["F", 0.72, 1.2, 1, 1.3],
+          ["F", 0.28, 3.9, 0.95, 1.25],
+          ["F", 0.72, 3.9, 0.95, 1.25]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["spruce", -2212, -1523.0, 8],
+      ["spruce", -2208, -1521.4, 8],
+      ["spruce", -2204, -1519.8, 8],
+      ["spruce", -2200, -1518.2, 8],
+      ["spruce", -2196, -1516.6, 8],
+      ["spruce", -2192, -1515.0, 8]
+    ]
+  }
+}
