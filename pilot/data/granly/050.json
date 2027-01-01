@@ -1,0 +1,66 @@
+{
+  "id": "GRANLY-050",
+  "title": "Rørehagen 3, okergult hus med gavlen mot gata",
+  "facts": [
+    "Okergult hus med teglrødt tak og kritthvite vinduer. Gavlen med to vinduer oppe og ett bredt nede vender mot Strømsveien",
+    "Rundt huset var det bare jord i juli 1960. I mai 1964 var hagen ferdig, med terrasse mot sør"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002590, 002604 og 002605",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Rørehagen 3",
+  "property": "20/314",
+  "buildings": [
+    {
+      "box": [387.2, 1465.2, -0.2, 10.6, 9, 3.8, 7],
+      "shape": "gable",
+      "wall": "#c9a045",
+      "roof": "#b06a5c",
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[-2.6, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -1.6,
+            "to": 3,
+            "out": 2.6,
+            "high": 0.5,
+            "low": 0.5,
+            "roof": "deck"
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [["G", 0.68, 1.2, 1.7, 1.35]],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["D", 0.5, 0.5, 0.95, 2.05, "#7a5632"]
+        ],
+        "g1": [
+          ["F", 0.38, 4, 1, 1.2],
+          ["F", 0.62, 4, 1, 1.2],
+          ["G", 0.66, 1.2, 1.7, 1.35]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ]
+      }
+    }
+  ]
+}
