@@ -1,0 +1,268 @@
+{
+  "id": "KARLJOHANSVERN-015",
+  "title": "Den gule kasernen og skolebygningen, Nedre vei 5 og 7",
+  "facts": [
+    "Den gule kasernen er fra 1851: to etasjer av tre, først 43 meter lang. I 1865 fikk den et bredere stykke på 7,5 meter, med kontorer og rom for offiserene",
+    "Den sto først i Fredriksvern. Der ble den tatt ned og satt opp igjen her, forteller Borreminne",
+    "Utvendige svalganger ble senere kledd inn, og i 1870-årene ble det boliger i andre etasje",
+    "Huset av teglstein ved siden av var skole og kjøkken. Det er bygd sammen med kasernen, og portalen er i hjørnet mellom dem",
+    "Fra 1949 holdt marinens sambandsskole til her i ti år",
+    "Nedre vei ble lagt rundt 1852, og trerekkene er fra 1860-årene"
+  ],
+  "sources": [
+    "Forskrift om fredning fra 2000 (https://lovdata.no/dokument/LF/forskrift/2000-10-18-1048): adresser og byggeår",
+    "Hortenleksikon, «Kadettbrakka» (https://hortenleksikon.min-sky.org/artikkel/kadett-brakka)",
+    "Borreminne 2018, s. 99, «Marinebyen Horten» (https://www.borreminne.com/article/494-marinebyen-horten): at kasernen er flyttet",
+    "Borreminne 2000, s. 62–63, «Verner vegminner i Horten på feil historisk grunnlag» (https://www.borreminne.com/article/196-verner-vegminner-i-horten-pa-feil-historisk-grunnlag): veien og trærne",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Skråfoto i farger fra Widerøe, 8. juni 1967 (Nasjonalbiblioteket, falt i det fri), nr. 176046: fargene, takene og vinduene",
+    "Foto fra 2007 og 2008 av Jensens (Wikimedia Commons, falt i det fri): veggene, vinduene og dørene",
+    "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder"
+  ],
+  "missing": [
+    "Hva husene ble brukt til i 1964. Det militære politiet kom først i 1971",
+    "Siden mot parkeringsplassen. Den er tegnet etter fargebildet, der den er delvis skjult av trær",
+    "Fargen på dørene"
+  ],
+  "basis": "photo",
+  "colours": "Oker kledning, hvite vinduer og rødbrun tegl. Det andre huset er av rød teglstein. Fargene er fra bildet fra 1967",
+  "buildings": [
+    {
+      "box": [2108.3, 4631.5, 1.5411, 44.4, 10.4, 7.1, 11.1],
+      "shape": "gable",
+      "wall": "#a3753a",
+      "roof": "#a5603f",
+      "parts": {
+        "chimneys": [
+          [16, 0, "brick"],
+          [3, 0, "brick"],
+          [-10, 0, "brick"]
+        ],
+        "wallKind": 1,
+        "plinth": 0.5,
+        "plinthColour": "#8a857b",
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.04, 1.3, 1.05, 1.7, "#efece2"],
+          ["T", 0.106, 1.3, 1.05, 1.7, "#efece2"],
+          ["T", 0.171, 1.3, 1.05, 1.7, "#efece2"],
+          ["T", 0.237, 1.3, 1.05, 1.7, "#efece2"],
+          ["T", 0.369, 1.3, 1.05, 1.7, "#efece2"],
+          ["T", 0.434, 1.3, 1.05, 1.7, "#efece2"],
+          ["T", 0.5, 1.3, 1.05, 1.7, "#efece2"],
+          ["T", 0.566, 1.3, 1.05, 1.7, "#efece2"],
+          ["T", 0.631, 1.3, 1.05, 1.7, "#efece2"],
+          ["T", 0.763, 1.3, 1.05, 1.7, "#efece2"],
+          ["T", 0.829, 1.3, 1.05, 1.7, "#efece2"],
+          ["T", 0.894, 1.3, 1.05, 1.7, "#efece2"],
+          ["T", 0.96, 1.3, 1.05, 1.7, "#efece2"],
+          ["T", 0.04, 4.3, 1.05, 1.6, "#efece2"],
+          ["T", 0.106, 4.3, 1.05, 1.6, "#efece2"],
+          ["T", 0.171, 4.3, 1.05, 1.6, "#efece2"],
+          ["T", 0.237, 4.3, 1.05, 1.6, "#efece2"],
+          ["T", 0.303, 4.3, 1.05, 1.6, "#efece2"],
+          ["T", 0.369, 4.3, 1.05, 1.6, "#efece2"],
+          ["T", 0.434, 4.3, 1.05, 1.6, "#efece2"],
+          ["T", 0.5, 4.3, 1.05, 1.6, "#efece2"],
+          ["T", 0.566, 4.3, 1.05, 1.6, "#efece2"],
+          ["T", 0.631, 4.3, 1.05, 1.6, "#efece2"],
+          ["T", 0.697, 4.3, 1.05, 1.6, "#efece2"],
+          ["T", 0.763, 4.3, 1.05, 1.6, "#efece2"],
+          ["T", 0.829, 4.3, 1.05, 1.6, "#efece2"],
+          ["T", 0.894, 4.3, 1.05, 1.6, "#efece2"],
+          ["T", 0.96, 4.3, 1.05, 1.6, "#efece2"],
+          ["D", 0.303, 0.3, 1.2, 2.3, "#6a4a34"],
+          ["D", 0.697, 0.3, 1.2, 2.3, "#6a4a34"]
+        ],
+        "l-1": [
+          ["T", 0.04, 1.3, 1.05, 1.7, "#efece2"],
+          ["T", 0.106, 1.3, 1.05, 1.7, "#efece2"],
+          ["T", 0.171, 1.3, 1.05, 1.7, "#efece2"],
+          ["T", 0.237, 1.3, 1.05, 1.7, "#efece2"],
+          ["T", 0.303, 1.3, 1.05, 1.7, "#efece2"],
+          ["T", 0.369, 1.3, 1.05, 1.7, "#efece2"],
+          ["T", 0.434, 1.3, 1.05, 1.7, "#efece2"],
+          ["T", 0.566, 1.3, 1.05, 1.7, "#efece2"],
+          ["T", 0.631, 1.3, 1.05, 1.7, "#efece2"],
+          ["T", 0.697, 1.3, 1.05, 1.7, "#efece2"],
+          ["T", 0.763, 1.3, 1.05, 1.7, "#efece2"],
+          ["T", 0.829, 1.3, 1.05, 1.7, "#efece2"],
+          ["T", 0.894, 1.3, 1.05, 1.7, "#efece2"],
+          ["T", 0.96, 1.3, 1.05, 1.7, "#efece2"],
+          ["T", 0.04, 4.3, 1.05, 1.6, "#efece2"],
+          ["T", 0.106, 4.3, 1.05, 1.6, "#efece2"],
+          ["T", 0.171, 4.3, 1.05, 1.6, "#efece2"],
+          ["T", 0.237, 4.3, 1.05, 1.6, "#efece2"],
+          ["T", 0.303, 4.3, 1.05, 1.6, "#efece2"],
+          ["T", 0.369, 4.3, 1.05, 1.6, "#efece2"],
+          ["T", 0.434, 4.3, 1.05, 1.6, "#efece2"],
+          ["T", 0.5, 4.3, 1.05, 1.6, "#efece2"],
+          ["T", 0.566, 4.3, 1.05, 1.6, "#efece2"],
+          ["T", 0.631, 4.3, 1.05, 1.6, "#efece2"],
+          ["T", 0.697, 4.3, 1.05, 1.6, "#efece2"],
+          ["T", 0.763, 4.3, 1.05, 1.6, "#efece2"],
+          ["T", 0.829, 4.3, 1.05, 1.6, "#efece2"],
+          ["T", 0.894, 4.3, 1.05, 1.6, "#efece2"],
+          ["T", 0.96, 4.3, 1.05, 1.6, "#efece2"],
+          ["D", 0.5, 0.3, 1.2, 2.3, "#6a4a34"]
+        ],
+        "g1": [
+          ["T", 0.2, 1.3, 1.05, 1.7, "#efece2"],
+          ["T", 0.5, 1.3, 1.05, 1.7, "#efece2"],
+          ["T", 0.8, 1.3, 1.05, 1.7, "#efece2"],
+          ["T", 0.2, 4.3, 1.05, 1.6, "#efece2"],
+          ["T", 0.5, 4.3, 1.05, 1.6, "#efece2"],
+          ["T", 0.8, 4.3, 1.05, 1.6, "#efece2"],
+          ["T", 0.5, 7.6, 1, 1.4, "#efece2"]
+        ],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2108, 4605.6, 1.5411, 7.6, 11.8, 7.2, 11.7],
+      "shape": "gable",
+      "wall": "#a3753a",
+      "roof": "#a5603f",
+      "parts": {
+        "chimneys": [[1, 0, "brick"]],
+        "wallKind": 1,
+        "plinth": 0.5,
+        "plinthColour": "#8a857b",
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.3, 4.3, 1.05, 1.6, "#efece2"],
+          ["T", 0.7, 4.3, 1.05, 1.6, "#efece2"]
+        ],
+        "l-1": [
+          ["T", 0.3, 1.3, 1.05, 1.7, "#efece2"],
+          ["T", 0.7, 1.3, 1.05, 1.7, "#efece2"],
+          ["T", 0.3, 4.3, 1.05, 1.6, "#efece2"],
+          ["T", 0.7, 4.3, 1.05, 1.6, "#efece2"]
+        ],
+        "g1": [],
+        "g-1": [
+          ["T", 0.2, 1.3, 1.05, 1.8, "#efece2"],
+          ["T", 0.5, 1.3, 1.05, 1.8, "#efece2"],
+          ["T", 0.8, 1.3, 1.05, 1.8, "#efece2"],
+          ["T", 0.2, 4.3, 1.05, 1.7, "#efece2"],
+          ["T", 0.5, 4.3, 1.05, 1.7, "#efece2"],
+          ["T", 0.8, 4.3, 1.05, 1.7, "#efece2"],
+          ["T", 0.5, 7.7, 1, 1.6, "#efece2"]
+        ],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2120.2, 4605.6, -0.0314, 13.2, 8.4, 4.4, 7],
+      "shape": "gable",
+      "wall": "#a8705c",
+      "roof": "#a5603f",
+      "parts": {
+        "chimneys": [[-1, 0, "brick"]],
+        "wallKind": 6,
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.42, 1.1, 1.15, 1.7, "#efece2"],
+          ["T", 0.64, 1.1, 1.15, 1.7, "#efece2"],
+          ["T", 0.86, 1.1, 1.15, 1.7, "#efece2"],
+          ["D", 0.14, 0.3, 1.5, 2.6, "#7a4427"]
+        ],
+        "l-1": [
+          ["T", 0.15, 1.1, 1.15, 1.7, "#efece2"],
+          ["T", 0.383, 1.1, 1.15, 1.7, "#efece2"],
+          ["T", 0.617, 1.1, 1.15, 1.7, "#efece2"],
+          ["T", 0.85, 1.1, 1.15, 1.7, "#efece2"]
+        ],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2132.9, 4630.7, 1.5359, 58.5, 13, 4.9, 8.9],
+      "shape": "gable",
+      "wall": "#a8705c",
+      "roof": "#8a5a48",
+      "parts": {
+        "chimneys": [
+          [23, 0, "brick"],
+          [9, 0, "brick"],
+          [-5, 0, "brick"],
+          [-19, 0, "brick"]
+        ],
+        "wallKind": 6,
+        "plainGables": true,
+        "plinth": 0.4,
+        "plinthColour": "#8a8378"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.03, 1.2, 1.15, 1.9, "#efece2"],
+          ["T", 0.082, 1.2, 1.15, 1.9, "#efece2"],
+          ["T", 0.134, 1.2, 1.15, 1.9, "#efece2"],
+          ["T", 0.187, 1.2, 1.15, 1.9, "#efece2"],
+          ["T", 0.239, 1.2, 1.15, 1.9, "#efece2"],
+          ["T", 0.291, 1.2, 1.15, 1.9, "#efece2"],
+          ["T", 0.343, 1.2, 1.15, 1.9, "#efece2"],
+          ["T", 0.396, 1.2, 1.15, 1.9, "#efece2"],
+          ["T", 0.448, 1.2, 1.15, 1.9, "#efece2"],
+          ["T", 0.552, 1.2, 1.15, 1.9, "#efece2"],
+          ["T", 0.604, 1.2, 1.15, 1.9, "#efece2"],
+          ["T", 0.657, 1.2, 1.15, 1.9, "#efece2"],
+          ["T", 0.709, 1.2, 1.15, 1.9, "#efece2"],
+          ["T", 0.761, 1.2, 1.15, 1.9, "#efece2"],
+          ["T", 0.813, 1.2, 1.15, 1.9, "#efece2"],
+          ["T", 0.866, 1.2, 1.15, 1.9, "#efece2"],
+          ["T", 0.918, 1.2, 1.15, 1.9, "#efece2"],
+          ["T", 0.97, 1.2, 1.15, 1.9, "#efece2"],
+          ["D", 0.5, 0.3, 1.3, 2.4, "#6a4a34"]
+        ],
+        "l-1": [
+          ["T", 0.16, 1.2, 1.15, 1.9, "#efece2"],
+          ["T", 0.214, 1.2, 1.15, 1.9, "#efece2"],
+          ["T", 0.268, 1.2, 1.15, 1.9, "#efece2"],
+          ["T", 0.322, 1.2, 1.15, 1.9, "#efece2"],
+          ["T", 0.376, 1.2, 1.15, 1.9, "#efece2"],
+          ["T", 0.484, 1.2, 1.15, 1.9, "#efece2"],
+          ["T", 0.538, 1.2, 1.15, 1.9, "#efece2"],
+          ["T", 0.592, 1.2, 1.15, 1.9, "#efece2"],
+          ["T", 0.646, 1.2, 1.15, 1.9, "#efece2"],
+          ["T", 0.7, 1.2, 1.15, 1.9, "#efece2"],
+          ["T", 0.808, 1.2, 1.15, 1.9, "#efece2"],
+          ["T", 0.862, 1.2, 1.15, 1.9, "#efece2"],
+          ["T", 0.916, 1.2, 1.15, 1.9, "#efece2"],
+          ["T", 0.97, 1.2, 1.15, 1.9, "#efece2"],
+          ["D", 0.43, 0.3, 1.3, 2.4, "#6a4a34"],
+          ["D", 0.754, 0.3, 1.3, 2.4, "#6a4a34"]
+        ],
+        "g1": [
+          ["T", 0.14, 1.2, 1.15, 1.9, "#efece2"],
+          ["T", 0.38, 1.2, 1.15, 1.9, "#efece2"],
+          ["T", 0.62, 1.2, 1.15, 1.9, "#efece2"],
+          ["T", 0.86, 1.2, 1.15, 1.9, "#efece2"],
+          ["T", 0.42, 5.4, 1, 1.4, "#efece2"],
+          ["T", 0.58, 5.4, 1, 1.4, "#efece2"]
+        ],
+        "g-1": [
+          ["T", 0.14, 1.2, 1.15, 1.9, "#efece2"],
+          ["T", 0.38, 1.2, 1.15, 1.9, "#efece2"],
+          ["T", 0.62, 1.2, 1.15, 1.9, "#efece2"],
+          ["T", 0.86, 1.2, 1.15, 1.9, "#efece2"],
+          ["T", 0.42, 5.4, 1, 1.4, "#efece2"],
+          ["T", 0.58, 5.4, 1, 1.4, "#efece2"]
+        ],
+        "trim": "#eceae0"
+      }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[2121, 4615, 12]]
+  }
+}

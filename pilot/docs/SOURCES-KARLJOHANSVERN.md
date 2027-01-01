@@ -113,6 +113,14 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
   house with a brick gable are in Widerøe 176046 from 1967. The sides that the photo does not show are assumed.
 - No source that was read says what was made here.
 
+## The yellow barracks and the school, Nedre vei 5 and 7 (KARLJOHANSVERN-015)
+
+- Years and use are from the protection rules of 2000 and Hortenleksikon; that the barracks came from Fredriksvern is in
+  Borreminne. The colours are in Widerøe 176046 from 1967, and the south end, the link and the brick gable with its rows of
+  windows in a photo by Jensens from 2007 (Commons, public domain).
+- The attic window of the south gable and the white doorway in the corner follow that photo. The side towards the car park is
+  behind trees in all photos, so its windows repeat the other side.
+
 ## The docks
 
 - **The large dock** was begun in the autumn of 1959 and was in use in the spring of 1962. It measures about 231 by 36 m in
