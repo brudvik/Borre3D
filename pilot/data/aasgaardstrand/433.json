@@ -1,0 +1,127 @@
+{
+  "id": "AASGAARDSTRAND-433",
+  "title": "Gjestebygningen på Åsgården",
+  "facts": [
+    "Hvit gjestebygning med 25 værelser, innviet i mai 1932. Arkitekten het Eikran. Gjengangeren mente at huset bandt sammen den gamle hovedgården og den nye restauranten på en god måte",
+    "Hjørnet mot sør har store vinduer i to etasjer under en buet gavl, og taket er svart som på hovedgården",
+    "Under hvert vindu lå det en rullet taustige. Ble det brann, kunne gjesten slippe den ut og klatre ned langs veggen. En avis syntes andre hoteller burde gjøre det samme",
+    "Etter 1951 bodde trolig elever fra døveskolen her. I 1957 ble hotellet lagt ned, og husene skulle bli leiligheter"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002683",
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115599",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Gjengangeren 13. mai 1932, om den nye gjestebygningen (nb.no)",
+    "Indlandsposten 13. august 1932, om taustigene (nb.no)",
+    "Tegn og Tale nr. 12, 1954, om døveskolen (https://andata.no/Deafnet/artikler/tt/TT-1954-12-154.htm)",
+    "Sandefjords Blad 3. august 1957, om at hotellet ble avviklet (nb.no)",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hva arkitekten Eikran het til fornavn",
+    "Hvem som bodde her i 1964. At det var leiligheter, bygger på det avisen skrev i 1957",
+    "Veggene mot vest og nord, og rommene inne"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Åsgården 5",
+  "property": "2/329",
+  "buildings": [
+    {
+      "box": [-507.3, -3327.6, 1.53, 21.6, 11.6, 6.2, 10],
+      "shape": "hip",
+      "wall": "#eceae2",
+      "roof": "#3d3c49",
+      "parts": {
+        "boarded": false,
+        "plinth": 0.6,
+        "ridgeLength": 12,
+        "chimneys": [
+          [-3, 0, "white"],
+          [4, 0, "white"]
+        ],
+        "dormers": [
+          {
+            "at": 1.6,
+            "width": 6,
+            "sill": 6.3,
+            "eave": 6.5,
+            "ridge": 8.9,
+            "shape": "arch",
+            "features": [["k", 0.5, 7.2, 1, 0.5]],
+            "face": "g",
+            "back": true
+          },
+          {
+            "at": 4,
+            "width": 5,
+            "sill": 6.3,
+            "eave": 6.5,
+            "ridge": 8.7,
+            "shape": "arch",
+            "features": [["k", 0.5, 7.1, 1, 0.5]]
+          }
+        ],
+        "wallKind": 5
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.05, 1.2, 1.5, 1.6],
+          ["G", 0.05, 4, 1.5, 1.5],
+          ["F", 0.2, 1.3, 1.1, 1.3],
+          ["F", 0.3, 1.3, 1.1, 1.3],
+          ["F", 0.4, 1.3, 1.1, 1.3],
+          ["F", 0.5, 1.3, 1.1, 1.3],
+          ["F", 0.6, 1.3, 1.1, 1.3],
+          ["F", 0.7, 1.3, 1.1, 1.3],
+          ["F", 0.8, 1.3, 1.1, 1.3],
+          ["F", 0.9, 1.3, 1.1, 1.3],
+          ["F", 0.2, 4, 1.1, 1.3],
+          ["F", 0.3, 4, 1.1, 1.3],
+          ["F", 0.4, 4, 1.1, 1.3],
+          ["F", 0.5, 4, 1.1, 1.3],
+          ["F", 0.6, 4, 1.1, 1.3],
+          ["F", 0.7, 4, 1.1, 1.3],
+          ["F", 0.8, 4, 1.1, 1.3],
+          ["F", 0.9, 4, 1.1, 1.3]
+        ],
+        "l-1": [
+          ["F", 0.1, 1.3, 1.1, 1.3],
+          ["F", 0.2, 1.3, 1.1, 1.3],
+          ["F", 0.3, 1.3, 1.1, 1.3],
+          ["F", 0.4, 1.3, 1.1, 1.3],
+          ["F", 0.6, 1.3, 1.1, 1.3],
+          ["F", 0.7, 1.3, 1.1, 1.3],
+          ["F", 0.8, 1.3, 1.1, 1.3],
+          ["F", 0.9, 1.3, 1.1, 1.3],
+          ["F", 0.1, 4, 1.1, 1.3],
+          ["F", 0.2, 4, 1.1, 1.3],
+          ["F", 0.3, 4, 1.1, 1.3],
+          ["F", 0.4, 4, 1.1, 1.3],
+          ["F", 0.5, 4, 1.1, 1.3],
+          ["F", 0.6, 4, 1.1, 1.3],
+          ["F", 0.7, 4, 1.1, 1.3],
+          ["F", 0.8, 4, 1.1, 1.3],
+          ["F", 0.9, 4, 1.1, 1.3],
+          ["D", 0.5, 0.4, 1.2, 2.05, "#6a4a35"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.3, 1.15, 1.25],
+          ["F", 0.7, 1.3, 1.15, 1.25],
+          ["F", 0.3, 4, 1.15, 1.25],
+          ["F", 0.7, 4, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["G", 0.72, 1.2, 1.5, 1.6],
+          ["G", 0.9, 1.2, 1.5, 1.6],
+          ["G", 0.72, 4, 1.5, 1.5],
+          ["G", 0.9, 4, 1.5, 1.5],
+          ["F", 0.2, 1.3, 1.15, 1.25],
+          ["F", 0.42, 1.3, 1.15, 1.25],
+          ["F", 0.2, 4, 1.15, 1.25],
+          ["F", 0.42, 4, 1.15, 1.25]
+        ]
+      }
+    }
+  ]
+}
