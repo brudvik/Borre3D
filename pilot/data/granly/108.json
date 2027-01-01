@@ -1,26 +1,32 @@
 {
   "id": "GRANLY-108",
-  "title": "Gården ved det gamle krysset, Eikveien 76",
+  "title": "Eik nordre, Eikveien 76",
   "facts": [
-    "Den store gården ligger der Eikveien møter veien fra Borre, med jorder på tre kanter. Målene er regnet ut fra et fargebilde fra 1960, der seks av husene er målt samtidig",
+    "Eik nordre er gnr. 19, bnr. 1, og den nordre halvdelen av en gård som ble delt i 1794. Før den nåværende riksveien kom, gikk veien til Horten forbi her: den tok av østover ved Eik midtre",
+    "Gården har gått i arv siden Kari Hansdatter Eik og Christoffer Vold overtok i 1794. Hans Johan Hansen Eik og Andrea Edvardsdatter Eik drev den i første halvdel av 1900-tallet, og sønnen Aage fra 1945. Han står som gårdbruker på Eik i adresseboka for 1956",
+    "Rundt 1950 var det 145 dekar dyrket jord og 160 dekar skog her, med 3 hester, 14 kyr, 1 okse, 3 ungdyr, 30 griser og 25 høns. De fleste husene skriver seg fra rundt 1860, men er bygd på eller satt i stand senere",
     "Den røde driftsbygningen er omtrent 30 × 14,5 m, med mønet 11 m over bakken. Søndre del står på en høy steinmur med fjøsvinduer. Under takskjegget er det åtte hvite luker på rad, og i gavlen sitter et stort vindu med små ruter mellom seks hvite luker. På taket har noen lagt ny, oransje tegl i brede striper",
-    "Det hvite våningshuset har skifertak, en gavl midt på østsiden og et lavt påbygg med mange vinduer foran. I sørgavlen er det to vinduer oppe",
+    "Mot vest går låvebrua opp til en stor, hvit port i et eget påbygg. Ved siden av brua sto det i 1950 en rund silo av tre. Ved nordenden står et lite hus med to vinduer og dør",
+    "Det hvite våningshuset har skifertak og en gavl på hver langside. Vestgavlen har to vinduer, og i nordvest er det et inngangsbygg med eget tak. På østsiden er det et lavt påbygg med mange vinduer. I sørgavlen er det to vinduer oppe",
     "Den lave, hvite bygningen på den andre siden av gårdsveien har hvit overetasje og mur under, der bakken faller mot øst. To grønne dører står i hver sin høyde. Bak ligger en rød fløy",
     "Nord i tunet står det en rød låve med stor, hvitmalt port, og et langt, rødt redskapshus. Vestre del har tak av bølgeblikk, flekkete av rust, og et åpent vognskjul. Østre del er høyere, med tegltak og hvite vinduer",
     "En hvit, lav mur følger gårdsveien opp til krysset. I hagen blomstrer frukttrærne på bildet, og flaggstanga står på plenen mot vest",
-    "Den røde løa ute på jordet i sørvest hører trolig også til her. Den har en stor, hvit port i gavlen",
-    "I dag har våningshuset adressen Eikveien 76 og låven Langgrunnveien 28. Alle husene, også løa på jordet, har etterfølgere på samme sted på dagens kart"
+    "I dag har våningshuset adressen Eikveien 76 og låven Langgrunnveien 28. På alle plassene står det hus på dagens kart også"
   ],
   "sources": [
     "Widerøes fargebilde nr. 002606 fra 19. juli 1960, i det fri, Nasjonalbiblioteket",
+    "Widerøes skråfoto nr. 022272 «Eik», 19. mai 1950, i det fri, Nasjonalbiblioteket",
     "Widerøes fargebilde nr. 002605 fra 19. juli 1960, i det fri, Nasjonalbiblioteket",
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Borre bygdebok 1954, s. 423–430, om Eik-gårdene",
+    "Adressebok for Vestfold 1956, Borre herred",
+    "Borreminne 2009, s. 25–27: Hans-Christian Oset, «Jensenstua ved Eik Gård», https://www.borreminne.com/article/351-jensenstua-ved-eik-gard",
     "Kartverkets adresseregister og dagens kart: plass og adresse"
   ],
   "missing": [
-    "Hva gården het, og hvem som bodde her i 1964",
-    "Når husene ble bygd",
-    "Vest- og nordsidene sees ikke på bildene. Dører og vinduer der er antatt"
+    "Hvilke av husene som er fra rundt 1860",
+    "Vestsiden er fra bildet i 1950. Det kan ha blitt endret noe før 1964",
+    "Nordsidene sees ikke på bildene. Dører og vinduer der er antatt"
   ],
   "basis": "photo",
   "colours": "Fargene er fra Widerøes fargebilde fra 1960",
@@ -50,6 +56,18 @@
             "eave": 5.5,
             "ridge": 7.5,
             "features": [["T", 0.5, 4.75, 0.95, 1.4]]
+          },
+          {
+            "from": -2.5,
+            "to": 2.7,
+            "out": 0.35,
+            "eave": 5,
+            "ridge": 7.6,
+            "back": true,
+            "features": [
+              ["T", 0.33, 4.4, 1, 1.35],
+              ["T", 0.67, 4.4, 1, 1.35]
+            ]
           }
         ],
         "annexes": [
@@ -71,17 +89,19 @@
           },
           {
             "face": "l",
-            "from": 2.5,
-            "to": 6.1,
-            "out": 2.8,
-            "high": 3.4,
-            "low": 2.5,
+            "from": -5.9,
+            "to": -2.3,
+            "out": 2.9,
+            "high": 4.15,
+            "low": 2.8,
+            "roof": "gable",
             "back": true,
             "wall": "#e6e3d8",
             "roofColour": "#67625f",
             "features": [
-              ["D", 0.35, 0.1, 0.95, 2, "#d9d5ca"],
-              ["F", 0.75, 1, 0.9, 1.1]
+              ["F", 0.2, 0.95, 0.8, 1.25],
+              ["D", 0.53, 0.1, 0.95, 2.05, "#d9d5ca"],
+              ["F", 0.84, 0.95, 0.7, 1.25]
             ]
           }
         ]
@@ -102,9 +122,9 @@
           ["F", 0.7, 1, 1, 1.35]
         ],
         "l-1": [
-          ["F", 0.12, 1, 1, 1.35],
-          ["F", 0.35, 1, 1, 1.35],
-          ["F", 0.58, 1, 1, 1.35]
+          ["F", 0.38, 1.5, 1, 1.3],
+          ["F", 0.59, 1.5, 1, 1.3],
+          ["F", 0.79, 1.5, 1, 1.3]
         ]
       }
     },
@@ -120,6 +140,7 @@
         "stonePlinth": true,
         "wallKind": 1,
         "boarded": true,
+        "plainGables": true,
         "chimneys": [
           [-9.6, 2.8, "dark"],
           [-6.2, -1, "dark"]
@@ -133,14 +154,20 @@
         "annexes": [
           {
             "face": "l",
-            "from": 11,
-            "to": 14.6,
-            "out": 3.6,
-            "high": 4.2,
-            "low": 3.3,
+            "from": -15,
+            "to": -11.1,
+            "out": 3.7,
+            "high": 4.5,
+            "low": 3.1,
+            "roof": "gable",
             "back": true,
             "wall": "#7c3a3c",
-            "roofColour": "#a9a59d"
+            "roofColour": "#a9a59d",
+            "features": [
+              ["X", 0.17, 1.9, 0.55, 0.8, "#d9d5ca"],
+              ["D", 0.5, 1.15, 1.1, 1.85, "#8a5a50"],
+              ["X", 0.83, 1.9, 0.55, 0.8, "#d9d5ca"]
+            ]
           }
         ]
       },
@@ -179,13 +206,19 @@
           ["X", 0.5, 6.9, 1.2, 1.4, "#d9d5ca"]
         ],
         "l-1": [
-          ["L", 0.35, 0.1, 3, 3.2],
-          ["D", 0.55, 0.1, 1, 2.1, "#d9d5ca"]
+          ["X", 0.1, 4.75, 0.42, 0.72, "#d9d5ca"],
+          ["X", 0.23, 4.75, 0.42, 0.72, "#d9d5ca"],
+          ["X", 0.34, 4.75, 0.42, 0.72, "#d9d5ca"],
+          ["X", 0.47, 4.75, 0.42, 0.72, "#d9d5ca"],
+          ["X", 0.22, 1.8, 0.75, 1.05, "#d9d5ca"],
+          ["O", 0.285, 1.15, 1.1, 1.95],
+          ["X", 0.345, 1.2, 0.4, 1.85, "#d9d5ca"],
+          ["X", 0.405, 1.2, 1, 1.85, "#d9d5ca"]
         ]
       }
     },
     {
-      "box": [622.8, 1073, -0.1, 13.5, 8.4, 4.1, 6.9],
+      "box": [622.9, 1072.7, -0.06, 8.8, 8.2, 4.9, 9],
       "shape": "gable",
       "wall": "#7c3a3c",
       "roof": "#7c5e55",
@@ -196,6 +229,7 @@
         "stonePlinth": true,
         "wallKind": 1,
         "boarded": true,
+        "plainGables": true,
         "chimneys": [],
         "lower": {
           "to": 2.4,
@@ -209,9 +243,9 @@
           ["X", 0.4, 1.4, 0.5, 0.85, "#3a3532"],
           ["X", 0.6, 1.4, 0.5, 0.85, "#3a3532"]
         ],
-        "g-1": [["X", 0.5, 4.3, 0.9, 1, "#d9d5ca"]],
+        "g-1": [["L", 0.48, 3, 3, 2.9, "#d9d5ca"]],
         "g1": [],
-        "l-1": [["L", 0.4, 0.1, 2.4, 2.3]]
+        "l-1": []
       }
     },
     {
@@ -258,6 +292,7 @@
         "plinth": 0.2,
         "wallKind": 1,
         "boarded": true,
+        "plainGables": true,
         "chimneys": []
       },
       "walls": {
@@ -281,6 +316,7 @@
         "plinth": 0.2,
         "wallKind": 1,
         "boarded": true,
+        "plainGables": true,
         "chimneys": []
       },
       "walls": {
@@ -304,6 +340,7 @@
         "plinth": 0.15,
         "wallKind": 1,
         "boarded": true,
+        "plainGables": true,
         "chimneys": [],
         "roofKind": 1
       },
@@ -328,6 +365,7 @@
         "plinth": 0.15,
         "wallKind": 1,
         "boarded": true,
+        "plainGables": true,
         "chimneys": []
       },
       "walls": {
@@ -356,6 +394,7 @@
         "plinth": 0.05,
         "wallKind": 1,
         "boarded": true,
+        "plainGables": true,
         "chimneys": []
       },
       "walls": {
@@ -364,29 +403,10 @@
         "g1": [],
         "l-1": []
       }
-    },
-    {
-      "box": [598.6, 1025.9, 1.48, 9.6, 7.1, 2.15, 4.75],
-      "shape": "gable",
-      "wall": "#7c3a3c",
-      "roof": "#6d5852",
-      "base": 30.15,
-      "isOutbuilding": true,
-      "parts": {
-        "plinth": 0.1,
-        "wallKind": 1,
-        "boarded": true,
-        "chimneys": []
-      },
-      "walls": {
-        "g-1": [["L", 0.38, -0.1, 2.7, 1.95, "#d9d5ca"]],
-        "l1": [],
-        "g1": [],
-        "l-1": []
-      }
     }
   ],
   "garden": {
+    "barnRamps": [[[603.5, 1071.6], [618.55, 1073], 3.4, 31.1]],
     "fences": [
       [
         [
@@ -444,7 +464,6 @@
   "replaces": [
     [629.5, 1084.1],
     [605.3, 1111.5],
-    [623.3, 1121.9],
-    [598, 1026]
+    [623.3, 1121.9]
   ]
 }
