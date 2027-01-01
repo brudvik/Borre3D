@@ -1380,7 +1380,7 @@
       "name": "park_do",
       "title": "Toalettene i Borreparken",
       "facts": [
-        "Et lavt, mørkt trehus i skogkanten nord for porten. Det synes på to flyfoto fra mars 1954, og noe avlangt ligger på samme sted på flyfotoet fra 1964. Plass og størrelse er målt i bildene, med inntil ti meters feil.",
+        "Et lavt, mørkt trehus i skogkanten nord for porten. Det synes på to flyfoto fra mars 1954. Plass og størrelse er målt på flyfotoet fra 18. mai 1964, der sørenden ligger i skygge. Lengden er derfor usikker.",
         "At dette var toalettene, at huset var brunt og at det var fire avlukker under samme tak, bygger på minner. Det gjør også at dørene var på langsiden mot prestegården. Vestveggen ligger mørk under takskjegget i bildene. Tak og innhold er antatt."
       ],
       "sources": [
@@ -1390,7 +1390,7 @@
       ],
       "missing": ["Bilder på nært hold", "Når toalettene ble bygd og revet"],
       "basis": "photo",
-      "boxes": [{ "box": [676.5, 254.3, -1.7416, 11, 5, null, 4.2] }]
+      "boxes": [{ "box": [686.6, 253.1, -1.416, 8, 5.4, null, 4.2] }]
     },
     {
       "name": "jorde_hytte",

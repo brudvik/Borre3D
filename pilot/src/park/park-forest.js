@@ -1,6 +1,7 @@
 /**
  * @file The forest in the park, around the lake and on the way to Skoppum. Only the nearest trees get their full shape.
  */
+import { registerBox } from '../core/building-parts.js';
 import { SCENE, TAU } from '../core/helpers.js';
 import { obstacles } from '../core/meshes.js';
 import { isMobile, scene } from '../core/stage.js';
@@ -38,6 +39,17 @@ const FOREST_STEP = 7;
 
 /** Matrix of a tree that is not to be seen where it is drawn in a simple way. */
 const HIDDEN_TREE = new THREE.Matrix4().makeScale(0, 0, 0);
+
+/**
+ * Does a tree from the map stand in the toilets? The map is from 1954, and a few metres off.
+ *
+ * @param {Array} tree - kind, metres east and north, and height
+ */
+function isInToilets([, treeX, treeY]) {
+  const [x, y, angle, length, width] = registerBox('park_do'),
+    [cos, sin, dx, dy] = [Math.cos(angle), Math.sin(angle), treeX - x, treeY - y];
+  return Math.abs(dx * cos + dy * sin) < length / 2 + 1 && Math.abs(dy * cos - dx * sin) < width / 2 + 1;
+}
 
 /** Helpers for the places and the colours. */
 const [parkDummy, parkTint] = [new THREE.Object3D(), new THREE.Color()];
@@ -82,7 +94,8 @@ function makeFullTrees(treeModels) {
  * @param {Object} simpleTrees - simple tree models
  */
 export function plantParkForest(treeModels, simpleTrees) {
-  const trees = [...SCENE.parkTrees, ...SCENE.westTrees].map(([kind, x, y, h]) => ({
+  const inPark = SCENE.parkTrees.filter((tree) => !isInToilets(tree));
+  const trees = [...inPark, ...SCENE.westTrees].map(([kind, x, y, h]) => ({
     n: treeVariety([kind, x, y, h]),
     x,
     y,
