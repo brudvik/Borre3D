@@ -30,24 +30,25 @@ const RIDDEN_BRONZE = paint('#6f5f42', {
 function raiseHind() {
   const { build, box } = startHouse('HORTEN-389');
   const [x, y, angle, , , base] = box;
-  const [top, front] = [0.13, 0.115];
-  build.box(0.88, 0.6, 1.25, PALE_SLAB, 0, top - 0.6, front);
-  raiseFigure('deer', [x, y, base + top], angle);
-  const plate = front + 0.625 - 0.105;
-  build.box(0.46, 0.014, 0.15, NAME_PLATE, 0, top, plate);
+  // the slab shows a hand's breadth above the ground
+  const [top, middle] = [groundHeight(x, y) - base + 0.095, -0.085];
+  build.box(0.88, 0.6, 1, PALE_SLAB, 0, top - 0.6, middle);
+  raiseFigure('deer', [x, y, base + top + 0.04], angle);
+  const plate = middle + 0.5 - 0.067;
+  build.box(0.44, 0.014, 0.118, NAME_PLATE, 0, top, plate);
   for (const [X, Z] of [
-    [-0.215, -0.06],
-    [0.215, -0.06],
-    [-0.215, 0.06],
-    [0.215, 0.06],
+    [-0.206, -0.046],
+    [0.206, -0.046],
+    [-0.206, 0.046],
+    [0.206, 0.046],
   ]) {
     build.add(new THREE.CylinderGeometry(0.007, 0.007, 0.006, 8), PALE_SLAB, X, top + 0.016, plate + Z);
   }
   writeOnStone(
     build,
     {
-      wide: 0.42,
-      high: 0.14,
+      wide: 0.4,
+      high: 0.11,
       at: [0, top + 0.0145, plate],
       tilt: Math.PI / 2,
       colour: '#d9cda6',
@@ -55,12 +56,12 @@ function raiseHind() {
       font: '600 # Arial,sans-serif',
     },
     [
-      ['GAVE FRA HORTENS SPAREBANK', 0.035, 0.018, 0.39],
-      ['MODELERT AV ØRNULF BAST', 0.072, 0.018, 0.34],
-      ['1958', 0.108, 0.018, 0.062],
+      ['GAVE FRA HORTENS SPAREBANK', 0.029, 0.0155, 0.36],
+      ['MODELERT AV ØRNULF BAST', 0.058, 0.0155, 0.31],
+      ['1958', 0.087, 0.0155, 0.056],
     ],
   );
-  build.obstruct(0, front, 0.5, 0.65);
+  build.obstruct(0, middle, 0.5, 0.6);
 }
 
 /** Where the hooves of the foal are: metres to its left and forwards from the middle. */

@@ -13,7 +13,7 @@ the address is in a footnote in Borreminne 2014, p. 27. The figures are shaped i
 | HORTEN-063         | The fountain on Torget, C. E. Paulsen     | No words known                | Three postcards and the aerial photo | The face of the bear, the fourth child |
 | HORTEN-387         | Leif Welding Olsen, C. E. Paulsen         | Postcards by Mittet           | Aerial photo of 18 May 1964          | The back, the bed, the wreath          |
 | HORTEN-388         | Oscar Wisting with his dog, Paulsen       | Two postcards                 | His shadow in the same photo         | The back, the size, the wreath         |
-| HORTEN-389         | «Knelende hjort», Ørnulf Bast             | A negative by Mittet          | The trees, a gate and the aerial     | The colours                            |
+| HORTEN-389         | «Knelende hjort», Ørnulf Bast             | A negative by Mittet, SH 1978 | The trees, a gate and the aerial     | The colours                            |
 | HORTEN-390         | «Fole», Arne Durban                       | SH 1978, a newer photo in HL  | The aerial, but not which spot on it | Its direction, the signs, playthings   |
 | HORTEN-391         | «Piken med fisken», Arne Durban           | SH 1978, from behind          | A pale place in the aerial           | Her front, the frock, the exact place  |
 | HORTEN-392         | Apenesbautaen, Sigurd Nome                | Five photos, T. Hoff          | The houses behind it, and the aerial | The back, the bed in 1964, the wreath  |
@@ -88,6 +88,12 @@ the wreaths looked like, and where they lay, is assumed.
 
 - **The words** are read from the negative of a [photograph by Mittet](https://www.nb.no/items/709cdf9315ffaff32c00048c55e9fa9c),
   in the public domain. The plate has «MODELERT» with one L.
+- **The figure** is shaped after that photograph and the one in SH
+  («[Knelende hjort](https://www-bib.hive.no/tekster/horten-borre/skulptur/hjort.html)»), which shows it from the other
+  end. The places of the joints are measured in both and in a
+  [newer photo](https://hortenleksikon.min-sky.org/bilde/e02e9c15-6a7d-46d9-b119-141e3f1a9851) by Jan Ingar Hansen in HL,
+  which is only used for comparing. The hind legs stood too far apart, and the rock was too long, before SH was found. SH
+  also tells how the bank chose it.
 - **The unveiling** on 7 June 1958, and the other side of the figure: GJ 9 June 1958, p. 5. HL has a short article,
   «[Knelende hjort](https://hortenleksikon.min-sky.org/artikkel/knelende-hjort)».
 - **The place** is worked out: the trunks of the old oaks, the gate and the steps on the bank of the stadium in the
