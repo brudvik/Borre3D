@@ -1,0 +1,137 @@
+{
+  "id": "ADAL-066",
+  "title": "Bergan",
+  "facts": [
+    "Gården ligger på skrå ved Adalsveien, med låven mot åkeren og våningshuset under trærne. Sørgavlen på huset er hvit",
+    "Husene er målt opp på loddrette flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets stedsnavnregister: navnet Bergan",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som drev gården i 1964",
+    "Når husene ble bygd",
+    "Vegger, vinduer og farger. De er antatt"
+  ],
+  "basis": "map",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Adalsveien 58",
+  "property": "52/5",
+  "buildings": [
+    {
+      "box": [-2579.6, -1372.4, 1.72, 14.6, 8.4, 4, 7.1],
+      "shape": "gable",
+      "wall": "#7d4f45",
+      "roof": "#8d8a85",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.27, 0.1, 3.2, 3.2, "#5f554c"],
+          ["L", 0.77, 0.1, 2.8, 2.9, "#5f554c"]
+        ],
+        "l-1": [
+          ["L", 0.42, 0.1, 3.2, 3.2, "#5f554c"],
+          ["k", 0.1, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.2, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.85, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ],
+        "g1": [
+          ["k", 0.5, 5.1, 0.8, 1, "#e6e2d6"],
+          ["L", 0.5, 0.1, 2.8, 2.9, "#5f554c"]
+        ],
+        "g-1": [
+          ["k", 0.5, 5.1, 0.8, 1, "#e6e2d6"],
+          ["k", 0.25, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.75, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ]
+      }
+    },
+    {
+      "box": [-2565.4, -1389.6, 1.72, 15, 8.4, 3.4, 6.4],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#a0705a",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [
+          [2.4, 0, "brick"],
+          [-2.4, 0, "brick"]
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.12, 1.2, 1, 1.3],
+          ["F", 0.62, 1.2, 1, 1.3],
+          ["F", 0.88, 1.2, 1, 1.3],
+          ["D", 0.38, 0.4, 0.95, 2.05, "#6a4a35"]
+        ],
+        "l-1": [
+          ["F", 0.12, 1.2, 1, 1.3],
+          ["F", 0.62, 1.2, 1, 1.3]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1, 1.3],
+          ["F", 0.7, 1.2, 1, 1.3],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1, 1.3],
+          ["F", 0.72, 1.2, 1, 1.3],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-2547, -1374, 0.1, 5.6, 4.6, 2.4, 3.9],
+      "shape": "gable",
+      "wall": "#857a6c",
+      "roof": "#77726a",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.35, 0.05, 1, 2.05, "#5f554c"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-2563.4, -1358.6, 1.7, 5, 4, 2.4, 3.7],
+      "shape": "gable",
+      "wall": "#857a6c",
+      "roof": "#77726a",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["D", 0.67, 0.05, 1, 2.05, "#5f554c"]],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ]
+}
