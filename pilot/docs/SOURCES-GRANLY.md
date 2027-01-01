@@ -41,3 +41,23 @@ sign, the canopy and everything inside are assumed.
 Walls that face west and north are not in the photos of 1960, and their windows are assumed. Houses that came between July
 1960 and May 1964 (019 to 023, 025, 040 and 041) are only seen from above: their walls and colours are assumed, and `from`
 is the day of the photo. Tveitenveien 2, 4 and 6 (037 to 039) lie outside the oblique photos, and are drawn in the same way.
+
+## The Røre field (GRANLY-042 to 112)
+
+The houses south of the shop, between Borreveien and Eikveien, with the farm and the houses west of Borreveien.
+
+- Widerøe's oblique colour photos of 19 July 1960, in the public domain, at the National Library: 002590 and 002604 (the
+  houses along Rørehagen and Strømsveien, and Røre farm), 002605 (the north part, with the fields that were built on later)
+  and 002605_HULL1 (the south part, with the market garden). The last two have the same number, but are two pictures.
+- The cameras of 002590, 002604 and 002605_HULL1 were fitted to the corners of houses in the photo of 1964. What they say
+  of a place is right within one to two metres.
+- The vertical aerial photo of 18 May 1964 (©norgeibilder.no) gives every roof, the drives, yards and paths (`forecourts` in
+  `pipeline/config/granly.json`), the greenhouses, and which trees of the model were not there.
+- The 25 houses that stand on open ground in 1960, and have a roof in 1964, have the day of the photo as `from`: 057, 080 to 103. Most of them are along Harald Hårfagres vei and Eikveien. So have the garages that came in those years.
+- Only the roofs are known of those houses, and of 104, 106, 107, 109, 111 and 112. Their walls, windows and colours are
+  assumed, in the colours that the houses around them have in the photos of 1960. Some of the roofs are made red for the
+  same reason: a red roof and a light grey one look alike in the photo of 1964.
+- The old red house (045), the barn (046) and the decaying farm (079) are gone today. They were still standing in May 1964,
+  but when they were taken down was not found.
+- The farm at Borreveien 77 (110): only the barn and its bridge are in the corner of 002605_HULL1.
+- Who ran the market garden (105) was not found. Packing shed and boiler houses are read from the doors and the chimneys.
