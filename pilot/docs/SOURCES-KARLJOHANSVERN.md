@@ -270,6 +270,11 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
   only the floor is left. The crane with the lattice arm in both is not in the photo of 1964, and is left out.
 - Which kind of steel lay in each stack is assumed. The photos show beams and bars, and some plates on edge.
 
+## The bicycle roofs behind the main office (in the card KARLJOHANSVERN-046)
+
+- Ten of them are in the aerial photo of 1964. Widerøe 181760 and 181761 (1967) show that they were open, with low roofs on posts.
+  The low addition to the west wing and six more roofs, two of them or more with walls, came between 1964 and 1967.
+
 ## The store of buoys north of the Citadel (KARLJOHANSVERN-091)
 
 - The jetty, the hut at its end, the boat, the lighter and each round thing on the grass are in the aerial photo of 1964.
