@@ -1,0 +1,140 @@
+{
+  "id": "BORRE-376",
+  "title": "Rishagerød",
+  "facts": [
+    "Gården Rishagerød ligger for seg selv mellom skogen og strandveien. Folketellingen fra 1910 kaller den «Rød, Rishagerød»",
+    "Den store låven med lyst tak står ennå. På bildet fra 1947 har den mørke bordvegger, og sør for den ligger et lavt uthus og et lite skur med åpen gavl",
+    "Det lille huset øst for låven er borte i dag"
+  ],
+  "sources": [
+    "Loddrett flyfoto sommeren 1960, prosjekt Nøtterøy - Tjøme 1960 (©norgeibilder.no): plass, størrelse og tak",
+    "Widerøes skråfoto nr. 010293 fra 10. juni 1947 (Nasjonalbiblioteket, fri bruk): låven, uthuset, skuret, frukttrærne og jordene rundt",
+    "Kartverkets laserhøyder fra vår tid: høyden på låven og uthuset, som står ennå",
+    "Kartverkets stedsnavnregister: navnet",
+    "Folketellingen 1910, Borre herred (Digitalarkivet): navnet Rød, Rishagerød"
+  ],
+  "missing": [
+    "Når husene ble bygd, og hvem som bodde der i 1964",
+    "Det lille huset er bare sett ovenfra. Vegger, vinduer og farger er antatt",
+    "Farger. Låven var mørk på det svart-hvite bildet, og rødt er antatt"
+  ],
+  "basis": "map",
+  "colours": "Flyfotoet er svart-hvitt. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [59.8, -963, 1.45, 19, 9.5, 5.5, 8.7],
+      "shape": "gable",
+      "wall": "#8a3b33",
+      "roof": "#d3d0c6",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": [],
+        "stonePlinth": true
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.5, 0.1, 3.2, 3, "#5f554c"],
+          ["D", 0.8, 0.05, 1, 2.05, "#5f554c"],
+          ["K", 0.15, 1.2, 0.8, 0.7],
+          ["K", 0.3, 1.2, 0.8, 0.7]
+        ],
+        "l-1": [
+          ["K", 0.2, 1.2, 0.8, 0.7],
+          ["K", 0.5, 1.2, 0.8, 0.7],
+          ["K", 0.8, 1.2, 0.8, 0.7]
+        ],
+        "g1": [["L", 0.5, 0.1, 2.6, 2.6, "#5f554c"]],
+        "g-1": [
+          ["F", 0.3, 1.2, 0.9, 1.1],
+          ["F", 0.72, 1.2, 0.9, 1.1],
+          ["X", 0.5, 4.6, 1.2, 1.5, "#5f554c"]
+        ]
+      }
+    },
+    {
+      "box": [87.3, -970.4, 1.45, 9.3, 7, 3.1, 6.1],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#8b6f62",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": [[0, 0, "brick"]]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.22, 1.15, 1, 1.35],
+          ["D", 0.5, 0.4, 1, 2.1, "#6b4a3a"],
+          ["T", 0.78, 1.15, 1, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.3, 1.15, 1, 1.35],
+          ["T", 0.7, 1.15, 1, 1.35]
+        ],
+        "g1": [
+          ["T", 0.5, 1.15, 1, 1.35],
+          ["T", 0.5, 3.8, 1, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.3, 1.15, 1, 1.35],
+          ["T", 0.7, 1.15, 1, 1.35],
+          ["T", 0.5, 3.8, 1, 1.35]
+        ]
+      }
+    },
+    {
+      "box": [60.3, -983.4, 1.45, 7.5, 5.5, 2.7, 3.8],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#cfccc2",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.3, 0.05, 1, 2.05, "#5f554c"],
+          ["K", 0.7, 1.2, 0.8, 0.7]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": [["K", 0.5, 1.2, 0.8, 0.7]]
+      }
+    },
+    {
+      "box": [67, -999, 1.45, 2.6, 2.4, 2, 2.7],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#dcdad2",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [["O", 0.5, 0.1, 1.3, 1.7]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 84, -985, 9],
+      ["broadleaf", 78, -981, 8],
+      ["broadleaf", 55, -981, 8],
+      ["fruit", 98, -980, 4],
+      ["fruit", 105, -982, 4]
+    ]
+  }
+}
