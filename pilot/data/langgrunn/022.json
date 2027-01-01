@@ -2,11 +2,15 @@
   "id": "LANGGRUNN-022",
   "title": "Hus ved jernbanen, Langgrunn",
   "facts": [
-    "Et hus med saltak rett øst for Hortenbanen, like ved planovergangen til Langgrunn. Det står på flyfotoet fra 1964"
+    "Et hus med saltak rett øst for Hortenbanen, like ved planovergangen til Langgrunn. Det står på flyfotoet fra 1964",
+    "Her lå hovedvakten til det tyske artilleriarsenalet MAZA, nr. 41 på kartet. Rundt hele området gikk et grønnmalt tregjerde på 2,5 meter med piggtråd øverst"
   ],
-  "sources": ["Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, takform, skygger og vei"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, takform, skygger og vei",
+    "Borreminne 2005, s. 37–42: Egil Bexrud, «MAZA», med tysk kart over anlegget og nøkkel til det (borreminne.com/article/287)"
+  ],
   "missing": [
-    "Hvem som bodde her, eller om det var knyttet til jernbanen",
+    "Om huset fra 1964 er selve vaktbygningen, og hvem som brukte det da",
     "Vegger, vinduer, dører og farger er antatt"
   ],
   "basis": "map",
