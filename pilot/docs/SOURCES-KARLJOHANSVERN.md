@@ -154,6 +154,13 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
   doors are assumed. The small brick hut on the lawn is in both.
 - Solbakken: the gable and the long side with its seven rows of windows are in photos from 2007 and in the area plan of 2015.
 
+## The houses in the wood by the canal (KARLJOHANSVERN-021 and 034 to 036)
+
+- Measured by the laser model and the aerial photo of 1964. No source read tells their names, age or use.
+- Nedre vei 3: pale walls and a yellow-grey roof in Widerøe 191467 from 1969.
+- Nedre vei 1: a yellow gable with white trim and a brown roof with a pale strip, in Widerøe 203311 from 1970.
+- Øvre vei 4 and 2: shape only. Trees hide them in the photos, and the colours are assumed.
+
 ## The docks
 
 - **The large dock** was begun in the autumn of 1959 and was in use in the spring of 1962. It measures about 231 by 36 m in
