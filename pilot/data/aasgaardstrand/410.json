@@ -1,0 +1,115 @@
+{
+  "id": "AASGAARDSTRAND-410",
+  "title": "Lavt, hvitt hus under ombygging i veiskillet",
+  "facts": [
+    "Her lå et gammelt, smalt, hvitt hus med brunt tegltak på bildene fra 1960. I 1963 var det bygd ut til dobbel bredde under et nytt, rosa tak. De nye veggene var ikke malt ennå",
+    "Langs grusveien nordover går et hvitt gjerde av planker. Gjerdet fortsetter forbi de neste husene",
+    "I 1960 sto en stolpe på to bein ved veien, med en liten plattform til melkespann under"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002687 og 002688",
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115508",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når det gamle huset ble bygd, og når ombyggingen var ferdig",
+    "Veggene mot vest og nord. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Kjærveien 14",
+  "property": "2/102",
+  "buildings": [
+    {
+      "box": [-917.4, -3375.3, 1.16, 12.7, 10.2, 3, 6],
+      "shape": "gable",
+      "wall": "#e9e8e0",
+      "roof": "#b98f8b",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.4,
+        "chimneys": [[0.4, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["X", 0.45, 0.5, 5.4, 2, "#b8935a"],
+          ["G", 0.45, 1.2, 2.2, 1.35],
+          ["F", 0.12, 1.1, 1.15, 1.25],
+          ["F", 0.86, 1.1, 1.2, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.1, 1.15, 1.25],
+          ["F", 0.7, 1.1, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.1, 1.15, 1.25],
+          ["F", 0.7, 1.1, 1.15, 1.25],
+          ["F", 0.5, 3.5, 0.8, 1]
+        ]
+      }
+    },
+    {
+      "box": [-912.2, -3365.2, -0.38, 8, 3.9, 2.3, 3.9],
+      "shape": "gable",
+      "wall": "#e9e8e0",
+      "roof": "#7d5f52",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["O", 0.3, 0.1, 1, 2]],
+        "l-1": [],
+        "g1": [["F", 0.5, 1, 0.8, 0.8]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [-905.8, -3382],
+          [-893.4, -3358.6]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [-888.2, -3348.6],
+          [-881.4, -3333],
+          [-878.6, -3321]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [-877.2, -3309.6],
+          [-875.6, -3289.4]
+        ],
+        "boards",
+        0.9
+      ]
+    ]
+  },
+  "replaces": [
+    [-903.8, -3343.5],
+    [-913.4, -3252.4],
+    [-918.9, -3238.3],
+    [-941.1, -3234.3]
+  ]
+}
