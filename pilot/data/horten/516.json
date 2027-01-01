@@ -1,0 +1,80 @@
+{
+  "id": "HORTEN-516",
+  "title": "Halvdan Svartes gate 55, gult hus med valmtak",
+  "facts": [
+    "Lavt, gult hus med grått valmtak, to hvite piper og store vinduer rundt hjørnet",
+    "Huset ligger høyt over veien, og ved oppkjørselen var det hvite portstolper",
+    "Målt i fotoene er huset omtrent 13,8 x 7,6 m, og mønet ligger 5,4 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002494",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Halvdan Svartes gate 55",
+  "property": "20/211",
+  "buildings": [
+    {
+      "box": [975.1, 1889.7, 1.248, 13.8, 7.6, 2.78, 5.37],
+      "shape": "hip",
+      "wall": "#cbbd9d",
+      "roof": "#89827f",
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [
+          [-3.89, 0.0, "white"],
+          [2.46, 0.0, "white"]
+        ],
+        "plinthColour": "#8d8880"
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.139, 1.35, 1.8, 0.96],
+          ["G", 0.523, 1.0, 1.72, 1.17],
+          ["T", 0.78, 1.27, 1.73, 1.36],
+          ["K", 0.32, -0.32, 1.17, 0.29],
+          ["K", 0.791, -0.21, 0.94, 0.25]
+        ],
+        "l-1": [
+          ["G", 0.861, 1.35, 1.8, 0.96],
+          ["T", 0.22, 1.27, 1.73, 1.36],
+          ["K", 0.68, -0.32, 1.17, 0.29],
+          ["K", 0.209, -0.21, 0.94, 0.25],
+          ["D", 0.5, 0.25, 0.95, 2.05]
+        ],
+        "g-1": [
+          ["T", 0.217, 0.99, 1.19, 1.63],
+          ["G", 0.856, 1.1, 1.88, 1.75]
+        ],
+        "g1": [
+          ["T", 0.783, 0.99, 1.19, 1.63],
+          ["G", 0.144, 1.1, 1.88, 1.75]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 955.3, 1903.8, 6],
+      ["broadleaf", 982.7, 1877.4, 4],
+      ["broadleaf", 982.8, 1887.3, 3],
+      ["broadleaf", 976.6, 1878.4, 3.5]
+    ],
+    "clear": [
+      [
+        [958.1, 1872.7],
+        [992.1, 1872.7],
+        [992.1, 1906.7],
+        [958.1, 1906.7]
+      ]
+    ]
+  },
+  "replaces": [[975.1, 1889.2]]
+}
