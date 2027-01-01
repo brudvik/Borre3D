@@ -76,6 +76,12 @@ def _find_woods(image, config, closed, place):
     return woods & ~closed & ~(place.area.draw_polygons(config["treeless"]) > 127)
 
 
+def _area_of(grid):
+    """The west, south, east and north of a grid in metres."""
+    east = grid["x0"] + (grid["nx"] - 1) * grid["d"]
+    return grid["x0"], grid["y0"] - (grid["ny"] - 1) * grid["d"], east, grid["y0"]
+
+
 def _tiles(config, scene, heights, roads, place):
     """The terrain of the tiles."""
     lattice = Lattice(config["lattice"], SPACING, lambda x, y: sample_raster(heights, x, y, place.area))
@@ -83,11 +89,13 @@ def _tiles(config, scene, heights, roads, place):
     others = [tile for name in place.beside for tile in read_json(DATA / f"{name}-land.json")["tiles"]]
     beside = [tile for tile in scene["westTiles"] + others
               if not tile.get("fine") and tile["x0"] < place.area.west + place.area.width + 500]
+    # where sharper tiles lie beside these, the coarse grids say nothing about the seam
+    sharper = areas_beside([dict(area=_area_of(tile)) for tile in others if not tile.get("fine")])
     tiles = []
     for tile in config["tiles"]:
         grid = lattice.tile(*tile["area"])
         others = areas_beside([other for other in config["tiles"] if other is not tile])
-        join_seams(grid, [scene["wideTerrain"], scene["aasgaardstrandTerrain"]], keep=others)
+        join_seams(grid, [scene["wideTerrain"], scene["aasgaardstrandTerrain"]], keep=[*others, *sharper])
         join_seams(grid, beside, keep=others, margin=-.01)
         tiles.append(dict(grid, picture=tile["name"]))
     return tiles

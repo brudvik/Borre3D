@@ -18,6 +18,9 @@ export function isOnRailwayBridge(x, y) {
   );
 }
 
+/** Where the ground lifts a track, the lift is this much less at the next point, in metres, so that no step is made. */
+const LIFT_STEP = 0.05;
+
 /**
  * Lays a track through the landscape, level across the bridges.
  *
@@ -32,12 +35,19 @@ function layTrack(line) {
   );
   const points = curve.getSpacedPoints(Math.round(curve.getLength() / 4)).map((p) => [p.x, p.z]);
   const ground = points.map(([x, y]) => (isOnRailwayBridge(x, y) ? null : groundHeight(x, y)));
+  const levels = points.map((_, i) => {
+    // as many points on both sides, so that two tracks that meet end to end do so at the same height
+    const reach = Math.min(9, i, points.length - 1 - i);
+    const around = ground.slice(i - reach, i + reach + 1).filter((height) => height !== null);
+    return around.reduce((sum, height) => sum + height, 0) / around.length;
+  });
+  const lifts = levels.map((level, i) => (ground[i] === null ? 0 : Math.max(0, ground[i] - 0.05 - level)));
   let distance = 0;
   points.forEach((point, i) => {
     if (i) distance += Math.hypot(point[0] - points[i - 1][0], point[1] - points[i - 1][1]);
-    const around = ground.slice(Math.max(0, i - 9), i + 10).filter((height) => height !== null);
-    const level = around.reduce((sum, height) => sum + height, 0) / around.length;
-    point[2] = Math.max(level, ground[i] === null ? -Infinity : ground[i] - 0.05);
+    point[2] = levels[i];
+    for (let k = -9; k <= 9; k++)
+      point[2] = Math.max(point[2], levels[i] + (lifts[i + k] ?? 0) - Math.abs(k) * LIFT_STEP);
     const sunk = sunkInStreet(...point);
     if (sunk) point[2] += (ground[i] - ASPHALT_TOP - point[2]) * sunk;
     point[3] = distance;

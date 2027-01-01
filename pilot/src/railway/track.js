@@ -11,9 +11,6 @@ import { RAVEIEN_CROSSING } from './crossings.js';
 import { sweepAlongTrack } from './sweep.js';
 import { layPlatformFloor } from './platform-floor.js';
 
-/** Where sleepers are laid from, north of Skoppum. */
-const SLEEPERS_FROM = [-2577, 1370];
-
 /**
  * Ballast coloured from the 1970 pictures, sleepers, and rails with a polished head.
  *
@@ -96,11 +93,9 @@ function railPieces(track) {
  * @param {Object} track - from createTrack
  */
 export function laySleepers(dummy, track) {
-  const isHortenLine = track == RAILWAY;
-  const from = isHortenLine ? track.distanceAt(...SLEEPERS_FROM) : 0;
-  const to = track.length;
-  for (let a = from; a < to; a += SLEEPER_PIECE)
-    laySleeperPiece(dummy, track, a, Math.min(to, a + SLEEPER_PIECE));
+  const { length } = track;
+  for (let a = 0; a < length; a += SLEEPER_PIECE)
+    laySleeperPiece(dummy, track, a, Math.min(length, a + SLEEPER_PIECE));
   dummy.rotation.set(0, 0, 0);
 }
 
