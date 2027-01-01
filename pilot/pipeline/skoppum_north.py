@@ -18,7 +18,7 @@ from .paths import TERRAIN_MODELS
 from .raster import Canvas
 from .west_terrain import dense, grade, grade_side_roads, levels_along
 
-AREA = Canvas(west=-3280, north=2600, scale=1, width=2260, height=2060)
+AREA = Canvas(west=-3280, north=2680, scale=1, width=2260, height=2140)
 TRACK_HALF_WIDTH = 4.2  # metres from the middle of the track to the edge of the embankment
 TRACK_EVEN = 40  # metres of the railway that are evened out together
 
