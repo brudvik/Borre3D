@@ -1,0 +1,166 @@
+{
+  "id": "ADAL-045",
+  "title": "Myre, det røde huset med luftehattene",
+  "facts": [
+    "Et stort, rødt hus med hvit underetasje og rader av vinduer i begge etasjene. Fire små luftehatter stikker opp av taket, så det kan ha vært tørkehus eller verksted. Det er en gjetning",
+    "Sør for det ligger to små hus under høye trær, der gårdsveien går ned mot Adalveien. I det ene kunne gårdsfolkene ha bodd"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1956 (Nasjonalbiblioteket, falt i det fri), nr. BK-4522",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hva det røde huset ble brukt til",
+    "Hvem som bodde i de små husene",
+    "Veggene mot nord og øst. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Adalveien 106",
+  "property": "70/12",
+  "buildings": [
+    {
+      "box": [-2429.6, -3066.4, -0.25, 14.4, 9.6, 5.2, 8],
+      "shape": "gable",
+      "wall": "#8a3436",
+      "roof": "#9a7a6c",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.3,
+        "lower": {
+          "to": 2.7,
+          "colour": "#e4e1d7",
+          "kind": 5
+        },
+        "chimneys": [
+          [-5, 0, "zinc"],
+          [0, 0, "zinc"]
+        ],
+        "boarded": true,
+        "wallKind": 2,
+        "plinthColour": "#e4e1d7"
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.15, 1.1, 1.1, 1.1],
+          ["G", 0.38, 1.1, 1.1, 1.1],
+          ["G", 0.62, 1.1, 1.1, 1.1],
+          ["G", 0.85, 1.1, 1.1, 1.1],
+          ["G", 0.15, 3.5, 1, 1.1],
+          ["G", 0.38, 3.5, 1, 1.1],
+          ["G", 0.62, 3.5, 1, 1.1],
+          ["G", 0.85, 3.5, 1, 1.1]
+        ],
+        "l-1": [
+          ["G", 0.2, 3.5, 1, 1.1],
+          ["G", 0.5, 3.5, 1, 1.1],
+          ["G", 0.8, 3.5, 1, 1.1],
+          ["L", 0.5, 0.1, 2.6, 2.4, "#8b8a84"]
+        ],
+        "g1": [],
+        "g-1": [
+          ["G", 0.3, 1.1, 1, 1.1],
+          ["G", 0.7, 1.1, 1, 1.1],
+          ["G", 0.3, 3.5, 1, 1.1],
+          ["G", 0.7, 3.5, 1, 1.1],
+          ["F", 0.5, 5.6, 0.7, 0.9]
+        ]
+      }
+    },
+    {
+      "box": [-2415.8, -3070.6, -0.25, 14, 8.4, 4.8, 7.4],
+      "shape": "gable",
+      "wall": "#8a3436",
+      "roof": "#9a7a6c",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.3,
+        "lower": {
+          "to": 2.7,
+          "colour": "#e4e1d7",
+          "kind": 5
+        },
+        "chimneys": [
+          [-3, 0, "zinc"],
+          [4, 0, "zinc"]
+        ],
+        "boarded": true,
+        "wallKind": 2,
+        "plinthColour": "#e4e1d7"
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.2, 1.1, 1.1, 1.1],
+          ["G", 0.5, 1.1, 1.1, 1.1],
+          ["G", 0.8, 1.1, 1.1, 1.1],
+          ["G", 0.2, 3.4, 1, 1.1],
+          ["G", 0.5, 3.4, 1, 1.1],
+          ["G", 0.8, 3.4, 1, 1.1]
+        ],
+        "l-1": [["L", 0.5, 0.1, 2.6, 2.4, "#8b8a84"]],
+        "g1": [
+          ["G", 0.3, 3.4, 1, 1.1],
+          ["G", 0.7, 3.4, 1, 1.1],
+          ["G", 0.3, 1.1, 1, 1.1],
+          ["G", 0.7, 1.1, 1, 1.1]
+        ],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-2437.6, -3098.8, 1.33, 15.4, 8.2, 3.4, 6.4],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#8a6f62",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0.6, 0, "white"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.12, 1.2, 0.95, 1.25],
+          ["F", 0.38, 1.2, 0.95, 1.25],
+          ["F", 0.62, 1.2, 0.95, 1.25],
+          ["D", 0.88, 0.4, 0.95, 2.05, "#5f6b62"]
+        ],
+        "l-1": [
+          ["F", 0.12, 1.2, 0.95, 1.25],
+          ["F", 0.62, 1.2, 0.95, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 0.95, 1.25],
+          ["F", 0.7, 1.2, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 0.95, 1.25],
+          ["F", 0.72, 1.2, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-2426.6, -3096, 1.28, 5, 4, 2.4, 3.7],
+      "shape": "gable",
+      "wall": "#8a3436",
+      "roof": "#8a6f62",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["D", 0.4, 0.05, 1, 2.05, "#6c2b2e"]],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ]
+}
