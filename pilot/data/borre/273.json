@@ -2,20 +2,17 @@
   "id": "BORRE-273",
   "title": "Det lange hvite huset ved alleen til Tveten",
   "facts": [
-    "Hører til gartneriet på sørsiden av alleen til Tveten. Widerøe kalte det «Gartner Strøm» på et bilde fra 1948",
+    "Hører til Kristian Strøms gartneri på Tveiten, sør for alleen til Tveten. Widerøe kalte det «Gartner Strøm» på et bilde fra 1948",
     "Langt, hvitt hus med to piper og et lite inngangsparti med egen gavl, like ved alleen. Flere dører og vinduer tyder på at det bodde folk her"
   ],
   "sources": [
+    "Borre bygdebok, 1954, s. 458",
+    "Hortenleksikon: «Kristian Strøm, Tveiten», av Jan Ingar Hansen, hortenleksikon.min-sky.org/artikkel/kristian-stroem-tveiten",
     "Widerøes skråfoto nr. 104620 og 104630 fra 17. september 1956 (Nasjonalbiblioteket)",
     "Widerøes fargefoto nr. 002601 fra 1960, «Tveten gård, Horten» (Nasjonalbiblioteket)",
     "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
   ],
-  "missing": [
-    "Når det ble bygd",
-    "Om navnet Strøm hører til akkurat dette gartneriet",
-    "Hvem som bodde her",
-    "Siden mot alleen er antatt"
-  ],
+  "missing": ["Når det ble bygd", "Hvem som bodde her", "Siden mot alleen er antatt"],
   "basis": "drawn",
   "buildings": [
     {
