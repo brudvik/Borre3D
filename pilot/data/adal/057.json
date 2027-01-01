@@ -1,12 +1,13 @@
 {
   "id": "ADAL-057",
-  "title": "Husrekka ved planovergangen på Adal",
+  "title": "Husene ved planovergangen på Adal",
   "facts": [
-    "På begge sider av veien like ved planovergangen ligger en liten klynge hus. På sørsiden er tre bygninger bygget sammen til ei rekke på 30 meter",
-    "Det sto altså mer her enn et vanlig bolighus. Det kan ha vært butikk eller verksted ved stasjonen, men vi har ikke funnet noen kilde til det",
-    "Husene er målt opp på loddrette flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+    "På begge sider av veien like ved planovergangen ligger en liten klynge hus. Hovedhuset i sør har en høy midtgavl mot veien, dør under et lite tak på stolper og store ruter på begge sider",
+    "De store rutene og den brede inngangen kan tyde på at det var butikk her, like ved stasjonen. Det er en tolkning av bildet, for vi har ikke funnet noen kilde til det",
+    "Huset nord for veien er hvitt, med et uthus i mørke bord rett bak. Det lave huset øst for hovedhuset har hvit mur nederst og mørke bord over"
   ],
   "sources": [
+    "Skråfoto 20. juni 1951 av Widerøe (032596, Nasjonalbiblioteket, fri bruk): vegger, vinduer, gavler og piper",
     "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
     "Kartverkets adresseregister: dagens adresse"
   ],
@@ -14,7 +15,7 @@
     "Hva husene ble brukt til",
     "Hvem som bodde der i 1964",
     "Når husene ble bygd",
-    "Vegger, vinduer og farger. De er antatt"
+    "Vinduer på sidene som ikke syns på bildet. De er antatt"
   ],
   "basis": "map",
   "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
@@ -22,27 +23,64 @@
   "property": "54/14",
   "buildings": [
     {
-      "box": [-2918.6, -2280, 0.05, 16.4, 9.4, 3.4, 6.8],
+      "box": [-2917.7, -2280, 0.05, 14.7, 9.2, 3.5, 7],
       "shape": "gable",
       "wall": "#eceae2",
       "roof": "#96705f",
       "isOld": true,
       "parts": {
         "plinth": 0.5,
-        "chimneys": [[0, 0, "brick"]],
+        "chimneys": [[1.2, 0, "dark"]],
         "boarded": true,
-        "wallKind": 2
+        "wallKind": 2,
+        "wings": [
+          {
+            "from": -3.3,
+            "to": 2.5,
+            "out": 0.9,
+            "eave": 5.3,
+            "ridge": 7.3,
+            "back": true,
+            "shape": "gable",
+            "features": [["T", 0.5, 3.9, 1.1, 1.3]]
+          },
+          {
+            "from": -6.9,
+            "to": 1.2,
+            "out": 8.8,
+            "eave": 4.3,
+            "ridge": 8.1,
+            "shape": "gable",
+            "features": [
+              ["F", 0.3, 1.2, 1.1, 1.35],
+              ["F", 0.7, 1.2, 1.1, 1.35],
+              ["F", 0.5, 4.6, 1, 1.3]
+            ]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": -1.7,
+            "to": 0.9,
+            "out": 2.1,
+            "high": 3.2,
+            "low": 2.6,
+            "roof": "gable",
+            "open": true,
+            "roofColour": "#77726a"
+          }
+        ]
       },
       "walls": {
-        "l1": [
-          ["F", 0.12, 1.2, 1.1, 1.35],
-          ["F", 0.62, 1.2, 1.1, 1.35]
-        ],
+        "l1": [["F", 0.85, 1.2, 1.1, 1.35]],
         "l-1": [
-          ["F", 0.12, 1.2, 1.1, 1.35],
-          ["F", 0.62, 1.2, 1.1, 1.35],
-          ["F", 0.88, 1.2, 1.1, 1.35],
-          ["D", 0.38, 0.4, 0.95, 2.05, "#8a5a3a"]
+          ["F", 0.1, 1, 1.6, 1.6],
+          ["F", 0.27, 1, 1.4, 1.6],
+          ["D", 0.53, 0.4, 1.4, 2.1, "#5a3f30"],
+          ["F", 0.74, 1, 1.4, 1.6],
+          ["F", 0.9, 1, 1.6, 1.6]
         ],
         "g1": [
           ["F", 0.3, 1.2, 1.1, 1.35],
@@ -59,20 +97,25 @@
     {
       "box": [-2903, -2281, 0.05, 12.4, 7.6, 3, 5.5],
       "shape": "gable",
-      "wall": "#8a3436",
+      "wall": "#6f5f50",
       "roof": "#8d8a85",
       "isOutbuilding": true,
       "isOld": true,
       "parts": {
         "plinth": 0.15,
         "boarded": true,
-        "chimneys": []
+        "chimneys": [],
+        "lower": {
+          "to": 1.9,
+          "colour": "#dcdad2",
+          "kind": 0
+        }
       },
       "walls": {
         "l1": [],
         "l-1": [
-          ["L", 0.35, 0.05, 2.3, 2.1, "#6c2b2e"],
-          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+          ["L", 0.3, 0.05, 2.3, 2.1, "#5a4a3c"],
+          ["D", 0.68, 0.05, 0.95, 2.05, "#5a4a3c"]
         ],
         "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
         "g-1": []
@@ -133,8 +176,8 @@
     {
       "box": [-2908, -2241.4, 0.15, 10, 5.4, 2.6, 4.4],
       "shape": "gable",
-      "wall": "#8a3436",
-      "roof": "#c3c0b6",
+      "wall": "#6f5f50",
+      "roof": "#9c978c",
       "isOutbuilding": true,
       "isOld": true,
       "parts": {
