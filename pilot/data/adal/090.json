@@ -1,0 +1,218 @@
+{
+  "id": "ADAL-090",
+  "title": "Gården ved bekken øst for Bergan",
+  "facts": [
+    "Våningshuset er smalt og høyt, med to fulle etasjer. Gavlen mot vest har ett vindu i hver etasje og en smal luke under mønet, og nede er veggen lysere enn oppe",
+    "Uthuset i tre deler nord for huset var lappet sammen med lyse plater på taket i 1964. I 1956 var det teglstein på det",
+    "Åkrene går helt inn til veggene, og stien til tunet kommer over jordet fra Nordre Bergan"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1956 (Nasjonalbiblioteket, falt i det fri), nr. BK-4524: vestveggene på huset og uthuset",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og stier",
+    "Kartverkets laserhøyder: høyden på terrenget",
+    "Kartverkets adresseregister og stedsnavnregister: dagens adresse"
+  ],
+  "missing": [
+    "Navnet på gården, og hvem som bodde her i 1964",
+    "Når husene ble bygd",
+    "Veggene mot nord, øst og sør. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Adalsveien 46",
+  "property": "52/14",
+  "buildings": [
+    {
+      "box": [-2404, -1292.6, 0.09, 12.4, 7.3, 5.4, 8.7],
+      "shape": "gable",
+      "wall": "#d8cfbd",
+      "roof": "#a0705a",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": [[-4.8, 0, "brick"]],
+        "lower": {
+          "to": 2.8,
+          "colour": "#e6e0d0",
+          "kind": 2
+        }
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.15, 0.8, 1.05, 1.3],
+          ["F", 0.38, 0.8, 1.05, 1.3],
+          ["F", 0.85, 0.8, 1.05, 1.3],
+          ["F", 0.15, 3.5, 1.05, 1.3],
+          ["F", 0.38, 3.5, 1.05, 1.3],
+          ["F", 0.62, 3.5, 1.05, 1.3],
+          ["F", 0.85, 3.5, 1.05, 1.3],
+          ["D", 0.62, 0.3, 0.95, 2.05, "#6a4a35"]
+        ],
+        "l-1": [
+          ["F", 0.2, 0.8, 1.05, 1.3],
+          ["F", 0.8, 0.8, 1.05, 1.3],
+          ["F", 0.2, 3.5, 1.05, 1.3],
+          ["F", 0.5, 3.5, 1.05, 1.3],
+          ["F", 0.8, 3.5, 1.05, 1.3],
+          ["D", 0.5, 0.3, 0.95, 2.05, "#6a4a35"]
+        ],
+        "g1": [
+          ["F", 0.3, 0.8, 1.05, 1.3],
+          ["F", 0.7, 0.8, 1.05, 1.3],
+          ["F", 0.3, 3.5, 1.05, 1.3],
+          ["F", 0.7, 3.5, 1.05, 1.3],
+          ["F", 0.5, 6.2, 0.8, 1]
+        ],
+        "g-1": [
+          ["F", 0.25, 0.7, 1.15, 1.25],
+          ["F", 0.25, 3.5, 1.15, 1.25],
+          ["k", 0.51, 6.4, 0.4, 0.85, "#4a423b"]
+        ]
+      }
+    },
+    {
+      "box": [-2400.8, -1261.4, 1.66, 5.6, 8.4, 3.6, 5.5],
+      "shape": "gable",
+      "wall": "#cfc7b6",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.3,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["L", 0.5, 0.1, 2.6, 2.5, "#5f554c"]],
+        "l-1": [["D", 0.7, 0.05, 1, 2.05, "#5f554c"]],
+        "g1": [["k", 0.5, 3.6, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-2400.4, -1270.2, 1.62, 10.8, 8.8, 2.9, 4.8],
+      "shape": "gable",
+      "wall": "#b5aa98",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.3,
+        "boarded": true,
+        "chimneys": [],
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": -1.6,
+            "to": 5.4,
+            "out": 2.8,
+            "high": 2.8,
+            "low": 2,
+            "roof": "lean",
+            "features": [["D", 0.4, 0.05, 1, 2.05, "#5f554c"]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.1, 2.6, 2.5, "#5f554c"],
+          ["D", 0.7, 0.05, 1, 2.05, "#5f554c"]
+        ],
+        "l-1": [["O", 0.2, 0.1, 2, 2.1]],
+        "g1": [],
+        "g-1": [
+          ["k", 0.3, 1.1, 0.7, 0.6, "#e6e2d6"],
+          ["k", 0.7, 1.1, 0.7, 0.6, "#e6e2d6"],
+          ["k", 0.5, 3.1, 0.7, 0.6, "#e6e2d6"]
+        ]
+      }
+    },
+    {
+      "box": [-2406.9, -1259.1, 1.5, 5, 2.4, 1.9, 2.3],
+      "shape": "lean",
+      "wall": "#8a8073",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [["D", 0.5, 0.05, 1, 2.05, "#5f554c"]],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-2422, -1278, 1.71, 11.4, 5.5, 2.4, 3.9],
+      "shape": "gable",
+      "wall": "#b5aa98",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.1, 2.4, 2.1, "#5f554c"],
+          ["D", 0.7, 0.05, 1, 2.05, "#5f554c"]
+        ],
+        "l-1": [
+          ["k", 0.3, 1.1, 0.7, 0.6, "#e6e2d6"],
+          ["k", 0.7, 1.1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "g1": [],
+        "g-1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]]
+      }
+    },
+    {
+      "box": [-2436.7, -1182.4, -0.03, 13.8, 4.2, 2.2, 2.9],
+      "shape": "lean",
+      "wall": "#8a8073",
+      "roof": "#77726a",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.1, 2.6, 2, "#5f554c"],
+          ["D", 0.75, 0.05, 1, 2.05, "#5f554c"]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-2447.2, -1231.8, 0, 3.6, 3.2, 2.1, 2.5],
+      "shape": "lean",
+      "wall": "#8a8073",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["D", 0.5, 0.05, 1, 2.05, "#5f554c"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ]
+}
