@@ -5,10 +5,25 @@
 import { SCENE } from '../core/helpers.js';
 import { SEA_LEVEL } from '../ferry/berths.js';
 import { sharedUniforms } from './uniforms.js';
+import { DROP_RINGS_GLSL } from './drop-rings.js';
 import { WAVE_GLSL } from './waves.js';
 
-/** Heights of the sea, the lake and the two ponds. */
-const LEVELS = [SEA_LEVEL, SCENE.water.level, ...SCENE.ponds.map(({ level }) => level)];
+/** How many basins of fountains there is room for. */
+const BASIN_ROOM = 2;
+
+/** Far below everything, for a basin that is not there. */
+const NO_LEVEL = -1e6;
+
+/** Heights of the sea, the lake, the ponds and the basins. */
+const LEVELS = [
+  SEA_LEVEL,
+  SCENE.water.level,
+  ...SCENE.ponds.map(({ level }) => level),
+  ...Array(BASIN_ROOM).fill(NO_LEVEL),
+];
+
+/** The first of them that is a basin. */
+const FIRST_BASIN = LEVELS.length - BASIN_ROOM;
 
 /**
  * The rectangle around an outline: the least and the greatest x and z of the 3D world.
@@ -25,7 +40,22 @@ const WATER_AREAS = [
   new THREE.Vector4(-1e6, -1e6, 1e6, 1e6),
   waterArea(SCENE.water.lake),
   ...SCENE.ponds.map(({ outline }) => waterArea(outline)),
+  ...Array.from({ length: BASIN_ROOM }, () => new THREE.Vector4()),
 ];
+
+/**
+ * Lets the water in the basin of a fountain mirror what is around it.
+ *
+ * @param {number[]} middle - metres east and north
+ * @param {number} reach - from the middle to the edge of the water, in metres
+ * @param {number} level - height of the water above the sea
+ */
+export function mirrorBasin([x, y], reach, level) {
+  const slot = LEVELS.indexOf(NO_LEVEL);
+  if (slot < 0) return;
+  LEVELS[slot] = level;
+  WATER_AREAS[slot].set(x - reach, -y - reach, x + reach, -y + reach);
+}
 
 /** Uniforms of the mirror: the eye, how the camera is turned, and the heights and places of all water. */
 export const mirrorUniforms = {
@@ -48,6 +78,7 @@ export const MIRROR_GLSL = `
   uniform sampler2D noiseMap;
   uniform float uTime;
   ${WAVE_GLSL}
+  ${DROP_RINGS_GLSL}
   vec2 onScreen(vec3 p) {
     return p.xy / (-p.z * lens.xy) * .5 + .5;
   }
@@ -60,9 +91,13 @@ export const MIRROR_GLSL = `
       if (abs(P.y - waterLevels[i]) < reach && eye.y > waterLevels[i]
         && all(greaterThan(P.xz, waterAreas[i].xy)) && all(lessThan(P.xz, waterAreas[i].zw))) water = i;
     if (d > 900. || water < 0) return colour;
+    // a basin is round, and the stone outside it is as high as the water
+    vec4 area = waterAreas[water];
+    if (water >= ${FIRST_BASIN} && distance(P.xz, (area.xy + area.zw) * .5) > (area.z - area.x) * .5) return colour;
     vec3 D = normalize(P - eye);
     float pixel = d * lens.y * .002 / max(-D.y, .02);
     vec3 wave = waveSlope(P.xz, pixel, uTime, water == 0 ? shelter(P.xz) : water == 1 ? .45 : .12);
+    if (water >= ${FIRST_BASIN}) wave.xy += dropRings(P.xz, pixel, uTime);
     // far away many waves share a pixel, and only the long reflection of all of them is seen
     float ripple = mix(.5, .03, smoothstep(5., 50., d));
     vec3 N = normalize(vec3(-wave.x, 1., -wave.y) * vec3(ripple, 1., ripple)), R = reflect(D, N);

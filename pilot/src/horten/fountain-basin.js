@@ -20,9 +20,6 @@ const BASIN_GROOVE = paint('#3b3935', { roughness: 1 });
 /** Mortar in the joints. */
 const BASIN_MORTAR = paint('#b5b0a5', { roughness: 1 });
 
-/** Water in the basin. */
-const BASIN_WATER = paint('#4f6b66', { roughness: 0.12, envMapIntensity: 0.55 });
-
 /** How many pieces the ring is cut into: on the postcard there are 25 degrees between the joints. */
 const BASIN_PIECES = 15;
 
@@ -90,7 +87,7 @@ function layOctagon(build, radius, deep) {
 }
 
 /**
- * Builds the basin with its water.
+ * Builds the basin. The water in it is in fountain.js.
  *
  * @param {Object} build - from createBuilder
  * @param {number} radius - of the basin, in metres
@@ -111,12 +108,4 @@ export function buildFountainBasin(build, radius, deep) {
       build.add(new THREE.LatheGeometry(raised, 1, turn, 0.0035), BASIN_MORTAR, 0, 0, 0);
     }
   }
-  build.add(
-    new THREE.CircleGeometry(radius - 0.34, 48),
-    BASIN_WATER,
-    0,
-    FOUNTAIN_WATER_LEVEL,
-    0,
-    -Math.PI / 2,
-  );
 }

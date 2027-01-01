@@ -12,7 +12,7 @@ import { scene } from '../core/stage.js';
 import { groundHeight } from '../core/terrain.js';
 import { sharedTile } from '../houses/house-types.js';
 import { wireNetting } from '../outdoors/wire-netting.js';
-import { runPondFountain, startPondFountain } from './pond-fountain.js';
+import { startPondFountain } from './pond-fountain.js';
 
 /** The fence, just inside the path around the pond. */
 const POND_FENCE = [
@@ -154,13 +154,12 @@ export function buildPond() {
 }
 
 /**
- * Lets the swans swim and the fountain run.
+ * Lets the swans swim.
  *
  * @param {number} time - seconds
  */
 export function updatePond(time) {
   if (!swans.length) return;
-  runPondFountain(time);
   for (const [swan, { behind, round, at, half, level }] of swans) {
     const place = (turn) => {
       // the round is not even: they come nearer to the bank in some places

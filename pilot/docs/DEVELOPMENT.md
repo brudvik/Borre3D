@@ -98,7 +98,7 @@ When a rule is broken, split or document the code. Do not raise the limits.
   through `movingObstacles` in `visitor/collision.js`.
 - **Sound** comes from recordings in `data/sounds`, and `sound/` decides when and how strong. It starts after the first click or key.
 - **Clouds** are drawn tile by tile to a map of the sky in `shading/clouds.js`, and the sky moves it with the wind.
-- **Water** gets its waves and its surf from `shading/waves.js`, meets the land in `shading/shore-ground.js`, and mirrors what is in the frame with `shading/mirror.js`.
+- **Water** gets its waves and its surf from `shading/waves.js`, meets the land in `shading/shore-ground.js`, and mirrors what is in the frame with `shading/mirror.js`. The fountains throw their drops with `outdoors/falling-water.js`, where the graphics card does all the work, and the water in their basins is from `outdoors/basin-water.js`.
 - **Weather** is a set of numbers in `weather/conditions.js` that light, sky, fog, clouds and wet ground read.
 - **Photographed surfaces** are layers of one texture (`shading/photo-surface.js`), and tint the colours of the houses.
 - **Stone and concrete** get stones, joints, moss, lichen and weed from `shading/masonry.js`. Choose a `kind` from `STONE`.

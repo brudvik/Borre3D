@@ -6,8 +6,10 @@
  * The height and the round lawn are measured in Widerøe's photograph from 1960 and the aerial photo of 18 May 1964.
  */
 import { paint } from '../core/materials.js';
-import { layJet } from '../horten/fountain.js';
 import { startHouse } from '../horten/drawn-house.js';
+import { createRandom } from '../core/random.js';
+import { fillBasin } from '../outdoors/basin-water.js';
+import { FALLING, startFallingWater } from '../outdoors/falling-water.js';
 import { createBuilder } from '../core/builder.js';
 import { groundHeight } from '../core/terrain.js';
 import { sharedTile } from '../houses/house-types.js';
@@ -26,8 +28,11 @@ const WELL_GREY_STONE = paint('#9c9583', { kind: STONE.freshGranite, roughness: 
 const WELL_STEP_STONE = paint('#77705c', { kind: STONE.granite, roughness: 0.9 });
 /** The stone of the slab for the figure itself, without a grain that would hide the shapes. */
 const WELL_CHILD_STONE = paint('#9a9381', { roughness: 0.9, vertexColors: true });
-/** Water in the basin. */
-const WELL_WATER = paint('#3f4f48', { roughness: 0.12, envMapIntensity: 0.55 });
+/** Height of the water over the lawn. */
+const WELL_WATER_LEVEL = 0.64;
+
+/** Seconds that the water takes from the masks to the basin. */
+const WELL_FALL = Math.sqrt((2 * (1.605 - WELL_WATER_LEVEL)) / FALLING);
 
 /** Heights over the lawn in metres, and how far out the walls stand from the middle. */
 const WELL = { rim: 0.76, neck: 1.5, crown: 1.86, slab: 1.96, wall: 0.88, pillar: 0.165 };
@@ -155,8 +160,6 @@ function layBasin(build) {
     0,
     0,
   );
-  const water = new THREE.CircleGeometry(0.82 / Math.cos(Math.PI / 8), 8).rotateZ(Math.PI / 8);
-  build.add(water, WELL_WATER, 0, 0.64, 0, -Math.PI / 2);
   for (let i = 0; i < 8; i++) {
     const side = wellSide(build, (i * Math.PI) / 4);
     side.bar(0.75, 0.035, 0.05, 0, 0.6, wall);
@@ -190,8 +193,9 @@ function raiseVinePillar(build) {
  * The wider stone on the top of the pillar, with a mask on each side and strings of beads at the corners.
  *
  * @param {Object} build - builder of the well
+ * @param {Object} water - from startFallingWater
  */
-function crownPillar(build) {
+function crownPillar(build, water) {
   const { neck, crown, slab } = WELL;
   build.add(cutStone(0.2, 0.06, 0.03), WELL_STONE, 0, neck - 0.015, 0);
   build.add(cutStone(0.24, 0.08, 0.03), WELL_STONE, 0, neck + 0.01, 0);
@@ -204,10 +208,11 @@ function crownPillar(build) {
     for (const e of [-1, 1]) side.bar(0.022, high, 0.035, e * 0.145, neck + 0.038, 0.213);
     side.carving('theatre-mask', 1.68, 0.206);
     // a jet from each mouth
-    layJet(build, (u) => {
-      const [X, Z] = side.place(0, 0.29 + 0.33 * u);
-      return [X, 1.605 - 0.05 * u - 0.85 * u * u, Z];
-    });
+    const [mouth, far] = [side.place(0, 0.27), side.place(0, 0.33 / WELL_FALL)];
+    const from = [mouth[0], 1.605, mouth[1]];
+    const speed = [far[0], -0.1, far[1]];
+    const hit = water.jet({ from, speed, level: WELL_WATER_LEVEL, count: 46, wide: 0.011, stray: 0.03 });
+    water.splash(hit, 26, 0.07);
     const corner = wellSide(build, ((i + 0.5) * Math.PI) / 2);
     corner.bar(0.118, high, 0.05, 0, neck + 0.038, 0.25);
     for (const e of [-1, 1])
@@ -228,7 +233,12 @@ export function buildLuckyWell() {
   const build = createBuilder(x, y, lawn, angle, sharedTile(x, y));
   layBasin(build);
   raiseVinePillar(build);
-  crownPillar(build);
+  const water = startFallingWater([x, y, angle, lawn], createRandom(1919));
+  crownPillar(build, water);
+  water.finish(2.5);
+  const surface = new THREE.CircleGeometry(0.82 / Math.cos(Math.PI / 8), 8).rotateZ(Math.PI / 8 + angle);
+  const look = { reach: 0.85, foot: WELL.pillar, colour: '#2b3c38' };
+  fillBasin([x, y], lawn + WELL_WATER_LEVEL, surface, look);
   raiseFigure('lamb-child', [x, y, lawn + WELL.slab], angle, 1, WELL_CHILD_STONE);
   build.obstruct(0, 0, 1.05, 0.45);
   build.obstruct(0, 0, 0.45, 1.05);

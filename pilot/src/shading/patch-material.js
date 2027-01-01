@@ -13,6 +13,7 @@ import { MASONRY_GLSL } from './masonry.js';
 import { PHOTO_GLSL } from './photo-surface.js';
 import { sharedUniforms } from './uniforms.js';
 import { SURF_GLSL, WATER_GLSL, WAVE_GLSL } from './waves.js';
+import { BASIN_GLSL, DROP_RINGS_GLSL } from './drop-rings.js';
 
 /**
  * Hooks extra GLSL into a material. The options decide which parts are added.
@@ -111,6 +112,7 @@ export function patchMaterial(material, options = {}) {
   ${options.detailed ? PEBBLE_GLSL : ''}
   ${options.translucent ? 'uniform vec3 uCamera;' : ''}
   ${options.water ? WAVE_GLSL + SURF_GLSL : ''}
+  ${options.isBasin ? 'uniform vec3 basinFoot;' + DROP_RINGS_GLSL : ''}
   ${options.isClear ? CLEAR_GLASS_HEAD_GLSL : ''}
   ${options.fragmentHead || ''}
 `,
@@ -150,7 +152,7 @@ export function patchMaterial(material, options = {}) {
     vec3 nw = normalize(vWorldNormal);
     ${
       options.water
-        ? WATER_GLSL(options.water, options.isSea)
+        ? WATER_GLSL(options.water, options.isSea) + (options.isBasin ? BASIN_GLSL : '')
         : options.ground
           ? `
   float gs = 1. - greenness;
