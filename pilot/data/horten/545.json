@@ -1,0 +1,72 @@
+{
+  "id": "HORTEN-545",
+  "title": "Parkveien 20, nytt, gult hus",
+  "facts": [
+    "Gult hus med lysegrått tak, nytt da fotoet ble tatt. Tomta var ennå bare jord, og det lå stein rundt muren",
+    "Bak gavlen mot øst er det et lavt tilbygg i samme farge",
+    "En lys varebil sto i veien ved huset",
+    "Målt i fotoene er huset omtrent 11,7 x 8,2 m, og mønet ligger 6,7 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002488",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Parkveien 20",
+  "property": "19/222",
+  "buildings": [
+    {
+      "box": [1257.5, 1861.7, 0.997, 11.7, 8.2, 4.17, 6.74],
+      "shape": "gable",
+      "wall": "#c8ac6d",
+      "roof": "#c0b9a8",
+      "parts": {
+        "plinth": 0.9,
+        "chimneys": [[-2.75, 0.0, "white"]],
+        "plinthColour": "#a39c90"
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.202, 2.37, 2.34, 0.94, "#3f3a36"],
+          ["F", 0.528, 2.65, 1.25, 0.8, "#3f3a36"],
+          ["F", 0.857, 2.82, 1.25, 0.77, "#3f3a36"],
+          ["K", 0.206, 0.7, 1, 0.39],
+          ["K", 0.451, 0.8, 1, 0.32],
+          ["K", 0.851, 0.94, 1, 0.37]
+        ],
+        "l-1": [
+          ["G", 0.798, 2.37, 2.34, 0.94, "#3f3a36"],
+          ["F", 0.472, 2.65, 1.25, 0.8, "#3f3a36"],
+          ["F", 0.143, 2.82, 1.25, 0.77, "#3f3a36"],
+          ["K", 0.794, 0.7, 1, 0.39],
+          ["K", 0.149, 0.94, 1, 0.37],
+          ["D", 0.5, 0.25, 0.95, 2.05]
+        ],
+        "g-1": [["F", 0.576, 2.2, 1.25, 1.5]],
+        "g1": [["F", 0.424, 2.2, 1.25, 1.5]]
+      }
+    },
+    {
+      "box": [1261.1, 1868.8, 0.997, 4.2, 5.6, 2.7, 3.6],
+      "shape": "gable",
+      "wall": "#d8b04c",
+      "roof": "#b9b7ab",
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {}
+    }
+  ],
+  "garden": {
+    "isNew": true
+  },
+  "replaces": [[1261.7, 1863.2]]
+}
