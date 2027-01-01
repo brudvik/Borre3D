@@ -1,0 +1,141 @@
+{
+  "id": "GRANLY-051",
+  "title": "Borreveien 78, hvitt hus og uthus bak hekk",
+  "facts": [
+    "Lavt, hvitt hus med mørkt tak som går langt ned mot øst, og en høy, svart pipe. Døra i gavlen er grønn",
+    "Langs hagen sto en rekke små, rundklippede trær i 1960, og et stort løvtre ga skygge på tunet",
+    "Den høye, hvite bygningen mot Borreveien har ingen vinduer mot øst, bare en dør med lite tak. Kanskje var det verksted eller lager",
+    "Bygningen øst for huset kom mellom 1960 og 1964"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002590, 002604 og 002605",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Hvem som bodde i huset", "Når husene ble bygd", "Hva den høye, hvite bygningen ble brukt til"],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Borreveien 78",
+  "property": "20/11",
+  "buildings": [
+    {
+      "box": [345.2, 1431.2, 1.6, 10.4, 9.4, 2.7, 5.8],
+      "shape": "gable",
+      "wall": "#e9e8e0",
+      "roof": "#7a6a64",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.3,
+        "chimneys": [[-0.6, 0, "dark"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -4.2,
+            "to": 0.6,
+            "out": 3,
+            "high": 3.6,
+            "low": 2.4,
+            "roof": "lean"
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [["F", 0.3, 1, 0.9, 0.8]],
+        "l-1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25]
+        ],
+        "g1": [],
+        "g-1": [
+          ["D", 0.3, 0.2, 0.95, 2.05, "#3f6b52"],
+          ["F", 0.6, 1.2, 0.9, 1.1]
+        ]
+      }
+    },
+    {
+      "box": [339.9, 1452.6, -0.05, 11.6, 8.6, 4.8, 7.6],
+      "shape": "gable",
+      "wall": "#e9e8e0",
+      "roof": "#a9a79d",
+      "parts": {
+        "boarded": false,
+        "plinth": 0.3,
+        "chimneys": [],
+        "wallKind": 5
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.17, 0.1, 1, 2.1, "#a8713a"],
+          ["k", 0.1, 1.6, 0.7, 0.7]
+        ],
+        "l-1": [
+          ["F", 0.25, 1.35, 1.15, 1.25],
+          ["F", 0.75, 1.35, 1.15, 1.25]
+        ],
+        "g1": [],
+        "g-1": [["F", 0.5, 1.35, 1.15, 1.25]]
+      }
+    },
+    {
+      "box": [356.1, 1442.6, 1.58, 9.8, 9.8, 3, 4.6],
+      "shape": "gable",
+      "wall": "#dcd8cb",
+      "roof": "#b3aea3",
+      "isOutbuilding": true,
+      "from": "1964-05-18",
+      "parts": {
+        "plinth": 0.2,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0, 2.6, 2.1, "#8d877a"],
+          ["F", 0.75, 1.35, 1.15, 1.25]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": [["F", 0.5, 1.35, 1.15, 1.25]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 327.6, 1431.4, 11],
+      ["bush", 341.5, 1420.2, 1.9],
+      ["bush", 344.4, 1420.2, 1.9],
+      ["bush", 347.3, 1420.2, 1.9],
+      ["bush", 350.2, 1420.2, 1.9],
+      ["bush", 353.1, 1420.2, 1.9],
+      ["bush", 356.0, 1420.2, 1.9],
+      ["bush", 358.9, 1420.2, 1.9],
+      ["bush", 361.8, 1420.2, 1.9],
+      ["bush", 363.4, 1422.6, 1.9],
+      ["bush", 363.4, 1425.5, 1.9],
+      ["bush", 363.4, 1428.4, 1.9],
+      ["bush", 363.4, 1431.3, 1.9],
+      ["bush", 363.4, 1434.2, 1.9],
+      ["bush", 363.4, 1437.1, 1.9]
+    ],
+    "hedges": [
+      [
+        [
+          [326, 1420],
+          [326, 1408]
+        ],
+        1.2,
+        1
+      ]
+    ],
+    "gone": [
+      [363.5, 1433.5],
+      [362.5, 1427.5],
+      [362.5, 1420.5],
+      [359.5, 1419.5],
+      [341.5, 1420.5],
+      [327.5, 1427.5]
+    ]
+  }
+}
