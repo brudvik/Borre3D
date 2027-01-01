@@ -1,0 +1,102 @@
+{
+  "id": "OYENE-110",
+  "title": "Den lange brakka bak MTB-hallene",
+  "facts": [
+    "Et lavt hus i to deler. Den vestre har saltak med mørk papp, den østre flatt tak",
+    "Ved østenden er det satt av en firkantet plass med gjerde"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "Lokalhistoriewiki, «Vealøs (Horten)» (https://lokalhistoriewiki.no/wiki/Veal%C3%B8s_(Horten)), bygd på Forsvarets verneplan"
+  ],
+  "missing": ["Vinduene og dørene. Flyfotoet viser bare taket"],
+  "basis": "photo",
+  "colours": "Grått treverk og mørk takpapp. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [2164.4, 6709.3, 0.576, 19.6, 8, 2.7, 4.1],
+      "shape": "gable",
+      "wall": "#a9a39b",
+      "roof": "#4c4a45",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "roofKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.14, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.38, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.62, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.86, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["L", 0.5, 0.05, 2.2, 2.3, "#4a2722"]
+        ],
+        "l-1": [
+          ["T", 0.14, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.38, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.62, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.86, 1.9, 0.9, 0.8, "#e2ddd0"]
+        ],
+        "g1": [],
+        "g-1": [["L", 0.5, 0.05, 2.6, 2.45, "#4a2722"]],
+        "trim": "#e2ddd0"
+      }
+    },
+    {
+      "box": [2179, 6718.3, 0.576, 13, 8, 2.9, 3],
+      "shape": "flat",
+      "wall": "#a9a39b",
+      "roof": "#8b887e",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.08, 1, 1, 1, "#e2ddd0"],
+          ["T", 0.5, 1, 1, 1, "#e2ddd0"],
+          ["T", 0.92, 1, 1, 1, "#e2ddd0"]
+        ],
+        "l-1": [["D", 0.5, 0.05, 1, 2.1, "#4a2722"]],
+        "g1": [["T", 0.5, 1, 1, 1, "#e2ddd0"]],
+        "g-1": [],
+        "trim": "#e2ddd0"
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [2157.5, 6696.5],
+        [2178.9, 6710.4],
+        [2171.3, 6722.1],
+        [2149.9, 6708.2]
+      ],
+      [
+        [2174.8, 6707.3],
+        [2190.8, 6717.6],
+        [2183.2, 6729.3],
+        [2167.2, 6719.0]
+      ]
+    ],
+    "fences": [
+      [
+        [
+          [2171.8, 6711.6],
+          [2178, 6707.4],
+          [2186.2, 6713],
+          [2183.4, 6717]
+        ],
+        "boards",
+        1.5
+      ]
+    ]
+  }
+}
