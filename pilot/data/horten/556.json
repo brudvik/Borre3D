@@ -1,0 +1,82 @@
+{
+  "id": "HORTEN-556",
+  "title": "Parkveien 31, hvitt hus med rosa tak",
+  "facts": [
+    "Hvitt hus i to etasjer med rosa tegltak. De øverste vinduene sitter helt oppunder taket",
+    "Inngangen er på gavlen, med rødbrun dør og en liten balkong over",
+    "Tørkestativ sto ved gavlen, og foran huset var det kjøkkenhage",
+    "Målt i fotoene er huset omtrent 13,4 x 9,4 m, og mønet ligger 8,3 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002489",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Om huset var delt på langs eller i etasjer. Dagens kart har to adresser",
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Parkveien 31",
+  "property": "19/188",
+  "buildings": [
+    {
+      "box": [1138.2, 1758.0, 0.999, 13.4, 9.4, 5.73, 8.3],
+      "shape": "gable",
+      "wall": "#d0c8b4",
+      "roof": "#af9187",
+      "parts": {
+        "plinth": 0.9,
+        "chimneys": [[0.02, 0.0, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "back": true,
+            "from": -4.18,
+            "to": -1.28,
+            "out": 2.0,
+            "high": 3.0,
+            "low": 3.0,
+            "roof": "deck",
+            "features": [["D", 0.5, 0.3, 1, 2.1, "#a5342f"]]
+          }
+        ],
+        "plinthColour": "#cfc9ba"
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.099, 4.69, 1.14, 0.83],
+          ["F", 0.351, 4.58, 1.14, 0.83],
+          ["F", 0.634, 4.43, 1.0, 0.88],
+          ["F", 0.869, 4.42, 1.01, 0.99],
+          ["G", 0.129, 1.54, 1.94, 1.32],
+          ["F", 0.368, 1.78, 1.25, 0.97, "#3f3a36"],
+          ["F", 0.635, 1.84, 1.25, 0.89, "#3f3a36"],
+          ["F", 0.884, 1.73, 1.12, 1.09]
+        ],
+        "l-1": [
+          ["F", 0.901, 4.69, 1.14, 0.83],
+          ["F", 0.649, 4.58, 1.14, 0.83],
+          ["F", 0.366, 4.43, 1.0, 0.88],
+          ["F", 0.131, 4.42, 1.01, 0.99],
+          ["G", 0.871, 1.54, 1.94, 1.32],
+          ["F", 0.632, 1.78, 1.25, 0.97, "#3f3a36"],
+          ["F", 0.365, 1.84, 1.25, 0.89, "#3f3a36"],
+          ["F", 0.116, 1.73, 1.12, 1.09]
+        ],
+        "g-1": [],
+        "g1": []
+      }
+    }
+  ],
+  "garden": {
+    "isNew": true
+  },
+  "replaces": [
+    [1140.8, 1760.4],
+    [1137.9, 1753.5]
+  ]
+}
