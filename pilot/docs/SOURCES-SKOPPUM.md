@@ -117,6 +117,11 @@ Norges handelskalender 1964/65, page 1262, has a list for Skoppum. The address b
   moisture. Where each thing stood, and how the machines looked, is assumed. The pond no longer drove the mill.
 - **How long the mill ran**: the book says until 1971, but Tønsbergs Blad of 29 July and 12 August 1971 tells of a new
   silo and a dryer for 450 000 kroner, and that the mill ground all the year. The card therefore gives no last year.
+- **The yard of the mill**: the mast with the transformer, the wires, the pole in the grass and the round drive are in
+  Widerøe's photo of 1956, and their shadows in the photo of 1964. The heights are from the shadows. The line over the
+  railway follows one tall pair of poles there; where it came from is assumed. The laser heights show a terrace dug for
+  the buildings of today, so the slope of the yard is assumed from the ground around it. No spruce stands by the pond in
+  1956, and the model has none there.
 - **Sande sag** (SKOPPUM-095, `src/skoppum/lumber*.js`): ten buildings, over fifty stacks of planks, leaning planks and
   heaps of logs are measured in the photo of 1964, and the heights of the stacks from their shadows. The silo for
   shavings is known from an advertisement (Tønsbergs Blad, 14 August 1959). A tall, narrow shadow, a pipe and a light

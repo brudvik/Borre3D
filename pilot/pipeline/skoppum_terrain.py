@@ -106,6 +106,12 @@ def skoppum_ground():
     heights[rows[close], columns[close]] = before[rows[close], columns[close]]
     for place in config["levelled"]:
         inside = AREA.polygon(place["area"]) > .5
+        if "plane" in place:  # a yard that slopes, laid through three points, and eased into the ground around
+            a, b, c = np.linalg.solve([[east, north, 1] for east, north, _ in place["plane"]],
+                                      [level for _, _, level in place["plane"]])
+            share = np.clip(cv2.distanceTransform(inside.astype(np.uint8), cv2.DIST_L2, 5) / 4, 0, 1)
+            heights += (a * x + b * y + c - heights) * share
+            continue
         if "slope" in place:  # the hillside behind it was dug away
             away = cv2.distanceTransform((~inside).astype(np.uint8), cv2.DIST_L2, 5)
             heights = np.minimum(heights, place["level"] + away * place["slope"])

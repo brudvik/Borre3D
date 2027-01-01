@@ -116,6 +116,8 @@ def _find_trees(config, image, woods, shadows, roads, rng):
     lines += [(west[name], 6) for name in ("railway", *STATION_TRACKS)]
     for line, distance in lines:
         keep &= cKDTree(dense(line)[0]).query(np.c_[x, y])[0] > distance
+    rows_of, columns_of = rows[keep], columns[keep]
+    leafy = np.max([FIELD.polygon(area) > .5 for area in config["leafy"]], axis=0)
     x, y, in_woods, darkness = x[keep], y[keep], woods[rows[keep], columns[keep]], dark[rows[keep], columns[keep]]
     ways = cKDTree(np.vstack([dense(road.line)[0] for road in roads]))
     order = np.argsort(ways.query(np.c_[x, y])[0] + rng.random(len(x)) * 50 - 80 * ~in_woods)[:MAX_TREES]
@@ -128,6 +130,8 @@ def _find_trees(config, image, woods, shadows, roads, rng):
             height = min(.75 * today[i], 16)
         spruce = in_woods[i] and (darkness[i] < 74 or rng.random() < .4)
         kind = "spruce" if spruce else "birch" if rng.random() < .25 else "broadleaf"
+        if spruce and leafy[rows_of[i], columns_of[i]]:  # no spruce there in a photo from the side
+            kind = "birch" if i % 2 else "broadleaf"
         trees.append([kind, round(float(x[i]), 1), round(float(y[i]), 1), round(float(height), 1)])
     return plant_banks(trees, woods, FIELD, config["tiles"])
 

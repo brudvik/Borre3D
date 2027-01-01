@@ -5,6 +5,7 @@
     "Kornmølla ved Sandedammen, drevet av familien Hansen Sande. Gå gjerne inn fra lasterampen, og opp på loftet",
     "Høsten 1953 kom bønder fra Borre, Nykirke, Undrumsdal, Våle, Slagen og Barkåker hit. Tre steiner malte fôr langs den ene veggen, og to doble valsestoler malte mel under svære trakter fra loftet",
     "Dammen drev ikke mølla lenger i 1953, og var nesten grodd igjen av grønne planter. En gammel møllestein på 1200 kilo sto lent mot veggen",
+    "En gittermast med transformator sto ved innkjørselen, og derfra gikk ledningene til mølla. Den er på skråfotoet fra 1956, og skyggen ligger på flyfotoet fra 1964",
     "Korntørka i tårnet kom i 1953, med oljefyring og en silo på åtte meter. I 1956 tørket den 14 tonn i døgnet, og en ny rensemaskin tok tolv tonn i timen",
     "Høsten 1963 ble både mølla og tørka utvidet. I 1971 fikk den ny silo og malte fortsatt hele året"
   ],
@@ -46,7 +47,7 @@
       "box": [-2216.4, 570.2, 1.292, 17.2, 13, 4.8, 8.6],
       "shape": "gable",
       "wall": "#6e2f2c",
-      "roof": "#80503f",
+      "roof": "#7c5a4b",
       "isOutbuilding": true,
       "parts": {
         "plinth": 0.6,
@@ -54,9 +55,15 @@
       },
       "walls": {
         "l1": [
-          ["L", 0.3, 0.1, 3, 3],
-          ["L", 0.7, 0.1, 3, 3],
-          ["X", 0.5, 3.6, 0.8, 1.1, "#e9e6db"]
+          ["L", 0.5, 0.1, 3, 3],
+          ["T", 0.08, 1.5, 0.8, 0.7],
+          ["T", 0.18, 1.5, 0.8, 0.7],
+          ["T", 0.28, 1.5, 0.8, 0.7],
+          ["T", 0.72, 1.5, 0.8, 0.7],
+          ["T", 0.82, 1.5, 0.8, 0.7],
+          ["T", 0.92, 1.5, 0.8, 0.7],
+          ["X", 0.25, 3.6, 0.8, 0.9, "#e9e6db"],
+          ["X", 0.75, 3.6, 0.8, 0.9, "#e9e6db"]
         ],
         "g1": [
           ["X", 0.5, 6, 0.8, 1.1, "#e9e6db"],
@@ -73,15 +80,76 @@
           ["X", 0.8, 3.6, 0.8, 1.1, "#e9e6db"]
         ]
       }
+    },
+    {
+      "box": [-2235.2, 576.1, 1.53, 6, 7.4, 2.5, 4.3],
+      "shape": "gable",
+      "wall": "#6e2f2c",
+      "roof": "#86807a",
+      "isOutbuilding": true,
+      "parts": {
+        "boarded": true,
+        "plinth": 0.3,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.3, 0.9],
+          ["T", 0.7, 1.1, 0.7, 0.8]
+        ],
+        "l-1": [["T", 0.5, 1.1, 0.7, 0.8]],
+        "g1": [["L", 0.5, 0.1, 2.2, 2]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-2242.4, 582.1, 1.5, 2.8, 2.4, 2.1, 2.7],
+      "shape": "lean",
+      "wall": "#8b867c",
+      "roof": "#b7b3aa",
+      "isOutbuilding": true,
+      "parts": {
+        "boarded": true,
+        "plinth": 0.1,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["D", 0.5, 0.8]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
     }
   ],
   "garden": {
     "trees": [
       ["broadleaf", -2244.4, 609, 9],
       ["broadleaf", -2242.4, 601, 9],
-      ["broadleaf", -2205.4, 590, 9],
-      ["broadleaf", -2195.4, 597, 7],
-      ["broadleaf", -2218.4, 588, 7]
+      ["broadleaf", -2217, 587.6, 5],
+      ["broadleaf", -2207.3, 587.2, 5.5],
+      ["birch", -2238.6, 596.5, 13],
+      ["birch", -2240.5, 589, 14],
+      ["birch", -2241.6, 608.8, 11],
+      ["broadleaf", -2246.5, 572, 12],
+      ["broadleaf", -2200.5, 604.5, 6]
+    ],
+    "fences": [
+      [
+        [
+          [-2224.5, 575],
+          [-2231.4, 575]
+        ],
+        "boards",
+        1.5
+      ],
+      [
+        [
+          [-2245, 566],
+          [-2237, 566.2]
+        ],
+        "boards",
+        1.5
+      ]
     ]
   },
   "replaces": [
