@@ -1,0 +1,139 @@
+{
+  "id": "HORTEN-625",
+  "title": "Halvdan Svartes gate 47A, hvit villa med buer i verandaen",
+  "facts": [
+    "Hvit villa med rødt tegltak og gavlen mot sørøst",
+    "Foran gavlen er det en veranda med buer mellom søylene, og balkong med rekkverk på taket. En brun dør går ut på balkongen",
+    "Mot hagen i sørvest er det en mindre gavl til. Det meste av huset er skjult bak store trær på bildene",
+    "Nord for villaen sto uthusene tett: et brunt uthus med grått tak, et blågrått skur med oransje tegl og flere små skråtak",
+    "Målt i flyfotoet er huset omtrent 12,0 x 8,4 m"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002493 og 002494",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Når huset ble bygd", "Det meste av sørveggen og alt mot nord. Vinduer der er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Halvdan Svartes gate 47A",
+  "property": "20/54",
+  "buildings": [
+    {
+      "box": [984.5, 1968.2, -0.283, 12, 8.4, 4.5, 8.2],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#96564a",
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[-1, 0, "white"]],
+        "boarded": true,
+        "wings": [
+          {
+            "from": -4.8,
+            "to": -1.4,
+            "out": 1,
+            "eave": 4.5,
+            "ridge": 7,
+            "features": [
+              ["T", 0.5, 1.3, 1, 1.5],
+              ["T", 0.5, 4.3, 0.9, 1.3]
+            ]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -3.2,
+            "to": 3,
+            "out": 2.4,
+            "high": 3.6,
+            "low": 3.6,
+            "roof": "deck",
+            "open": true,
+            "floor": 0.8,
+            "rail": 0.8,
+            "stairs": 0
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.24, 1.0, 2.2, 1.35],
+          ["F", 0.56, 1.15, 1.15, 1.2],
+          ["F", 0.84, 1.15, 1.15, 1.2]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.15, 1.1, 1.2],
+          ["D", 0.5, 0.25, 0.95, 2.05],
+          ["F", 0.8, 1.15, 1.1, 1.2]
+        ],
+        "g1": [
+          ["T", 0.25, 1.3, 1, 1.5],
+          ["D", 0.5, 0.85, 1, 2.1],
+          ["T", 0.75, 1.3, 1, 1.5],
+          ["D", 0.5, 3.75, 1, 2, "#8a5a30"]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.15, 1.1, 1.2],
+          ["F", 0.72, 1.15, 1.1, 1.2],
+          ["F", 0.5, 2.9, 1.1, 1.1]
+        ]
+      }
+    },
+    {
+      "box": [978.3, 1987.6, 1.29, 11, 5.4, 2.4, 3.7],
+      "shape": "gable",
+      "wall": "#5f4a42",
+      "roof": "#a39c92",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {
+        "g-1": [["O", 0.5, 0.1, 2.2, 2]]
+      }
+    },
+    {
+      "box": [981, 1994.6, 1.29, 3.6, 3, 2.4, 3.5],
+      "shape": "gable",
+      "wall": "#8496a4",
+      "roof": "#b9785a",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {}
+    },
+    {
+      "box": [969.4, 1990.6, -0.42, 5, 2.8, 1.9, 2.3],
+      "shape": "gable",
+      "wall": "#6b5a50",
+      "roof": "#c3c0b4",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {}
+    }
+  ],
+  "garden": {
+    "isNew": true,
+    "trees": [
+      ["spruce", 981.5, 1958.5, 11],
+      ["broadleaf", 972, 1965, 11],
+      ["broadleaf", 966, 1972, 10],
+      ["broadleaf", 993, 1981, 12]
+    ]
+  },
+  "replaces": [
+    [984.1, 1969.8],
+    [988.4, 1998.1],
+    [922.9, 1724.8],
+    [1176.9, 1791.2],
+    [901.3, 1807.9]
+  ]
+}
