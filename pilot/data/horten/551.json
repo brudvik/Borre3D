@@ -1,0 +1,94 @@
+{
+  "id": "HORTEN-551",
+  "title": "Parkveien 12, hvitt hus med rosa tak",
+  "facts": [
+    "Hvitt trehus med rosa tegltak. Gavlen mot sør har ett vindu oppe og to nede",
+    "Huset ligger tett innpå løvtrærne mot nord, og epletrærne i hagen sto i full blomst",
+    "På plassen bak huset sto en lys bil",
+    "Målt i fotoene er huset omtrent 9,0 x 7,4 m, og mønet ligger 7,5 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002488",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Parkveien 12",
+  "property": "19/71",
+  "buildings": [
+    {
+      "box": [1324.9, 1962.7, 1.033, 9.0, 7.4, 3.47, 7.46],
+      "shape": "gable",
+      "wall": "#d1cab7",
+      "roof": "#a5877a",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-0.24, 0.0, "zinc"]],
+        "plinthColour": "#8d8880"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.281, 1.42, 1.66, 1.27],
+          ["F", 0.752, 1.46, 0.8, 1.2]
+        ],
+        "l-1": [
+          ["T", 0.719, 1.42, 1.66, 1.27],
+          ["F", 0.248, 1.46, 0.8, 1.2],
+          ["D", 0.5, 0.25, 0.95, 2.05]
+        ],
+        "g-1": [
+          ["F", 0.487, 3.9, 1.25, 1.5],
+          ["F", 0.257, 1.06, 1.25, 1.5],
+          ["F", 0.742, 1.19, 1.25, 1.5]
+        ],
+        "g1": [
+          ["F", 0.513, 3.9, 1.25, 1.5],
+          ["F", 0.743, 1.06, 1.25, 1.5],
+          ["F", 0.258, 1.19, 1.25, 1.5]
+        ]
+      }
+    },
+    {
+      "box": [1309.9, 1969.8, 1.033, 5, 2.6, 1.9, 2.2],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#b4b1a6",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {}
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1333.0, 1963.1, 7],
+      ["appleInBloom", 1339.0, 1948.8, 5],
+      ["appleInBloom", 1335.9, 1945.7, 4.5],
+      ["appleInBloom", 1301.5, 1981.2, 5],
+      ["broadleaf", 1324.7, 1952.5, 5],
+      ["broadleaf", 1323.2, 1981.5, 9],
+      ["broadleaf", 1325.7, 1942.1, 4]
+    ],
+    "clear": [
+      [
+        [1307.9, 1945.7],
+        [1341.9, 1945.7],
+        [1341.9, 1979.7],
+        [1307.9, 1979.7]
+      ]
+    ]
+  },
+  "replaces": [
+    [1323.8, 1963.4],
+    [1324.7, 1976.1],
+    [1335.3, 1956.3]
+  ]
+}
