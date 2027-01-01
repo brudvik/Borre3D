@@ -65,6 +65,16 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
 - Assumed: on which wall the plate from 1829 hangs, the doors of the sheds, the windows of the wash-houses, and where the
   doors towards the yards are.
 
+## Verftsporten (KARLJOHANSVERN-009)
+
+- The front is measured in a photo by Jensens from 2008 (Commons, public domain), with the height of the gable from the laser
+  model as the scale: wings of 9 m, a middle part of 12 m, arcades that stand 4.3 m out.
+- In the aerial photo the gable of the north wing throws its shadow on the lower house beyond it, so the outline on the map of
+  today, which is 37.7 m, covers a piece of that house too. The tower with a flat roof by the gable is there both in 1964 and
+  in the laser model.
+- The guardroom with the cell beside it is told of in Borreminne 454. Its place south of the gateway, and its furniture, are
+  assumed. So is the front towards the yard.
+
 ## The docks
 
 - **The large dock** was begun in the autumn of 1959 and was in use in the spring of 1962. It measures about 231 by 36 m in

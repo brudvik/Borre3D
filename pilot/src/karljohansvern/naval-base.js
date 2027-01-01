@@ -8,6 +8,7 @@ import { buildCitadel } from './citadel/citadel.js';
 import { buildDryDocks } from './dry-docks.js';
 import { buildNavyChurch } from './navy-church/navy-church.js';
 import { buildNavyQuays } from './navy-quays.js';
+import { buildYardGate } from './yard-gate/yard-gate.js';
 
 /**
  * Builds the quays and the docks.
@@ -16,6 +17,7 @@ export function buildNavalBase() {
   buildNavyChurch();
   buildCitadel();
   buildBarracks();
+  buildYardGate();
   const parts = new Map();
   buildNavyQuays(parts);
   buildDryDocks(parts);

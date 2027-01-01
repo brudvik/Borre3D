@@ -101,13 +101,14 @@ export const rectangle = (a, b, low, high) => [
  * @param {number[][]} from - the first outline
  * @param {number} second - where the other outline is
  * @param {number[][]} to - the other outline
+ * @param {number} [start] - the corner to begin at: 1 leaves out the lower edge of an opening
  */
-export function reveal(side, first, from, second, to) {
+export function reveal(side, first, from, second, to, start = 0) {
   const positions = [];
   const uvs = [];
   const place = ([u, y], at) => (side == 'l' ? [u, y, at] : [at, y, u]);
   let along = 0;
-  for (let i = 0; i < from.length; i++) {
+  for (let i = start; i < from.length; i++) {
     const k = (i + 1) % from.length;
     const next = along + Math.hypot(to[k][0] - to[i][0], to[k][1] - to[i][1]);
     const corners = [
