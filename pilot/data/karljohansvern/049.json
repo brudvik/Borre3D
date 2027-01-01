@@ -1,0 +1,152 @@
+{
+  "id": "KARLJOHANSVERN-049",
+  "title": "Byggebeddingen på «Krim»",
+  "facts": [
+    "Beddingen ble åpnet i 1953, med en spisesal for 160 under",
+    "I mai 1964 sto de første delene av en fregatt her. Det var trolig KNM «Trondheim». Den første seksjonen ble satt ned 17. januar 1964, og skipet gikk av stabelen 4. september",
+    "To gittertårn med kran gikk på skinner på hver sin side av beddingen",
+    "Ved siden av sto et langt, lyst verksted, en stor ståltank og to haller med hvitt tak"
+  ],
+  "sources": [
+    "Hans Gunnar Stamsø, «Skipsbygging på Horten gjennom 150 år», 1968, s. 299–305 (https://urn.nb.no/URN:NBN:no-nb_digibok_2012100106077)",
+    "Borreminne 2018, s. 154–157, «KNM Narvik, made in Horten» (https://www.borreminne.com/article/496-knm-narvik-made-in-horten): byggingen av fregattene",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Skråfoto i farger fra Widerøe, 7. september 1967 (Nasjonalbiblioteket, falt i det fri), nr. 181761: fargene, takene og vinduene",
+    "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder"
+  ],
+  "missing": [
+    "Hvor bratt beddingen var. Den er antatt",
+    "Hvilke deler av skroget som sto her. De er tegnet etter de lyse og mørke flatene på flyfotoet",
+    "Hva hallene og tanken ble brukt til"
+  ],
+  "basis": "photo",
+  "colours": "Grå gittertårn, gule kranarmer og lyse haller, som på fargebildet fra 1967",
+  "buildings": [
+    {
+      "box": [1641, 5108.7, -1.0472, 168, 17, 4, 6],
+      "shape": "flat",
+      "wall": "#a5a094",
+      "roof": "#a5a094",
+      "isBare": true,
+      "drawn": true,
+      "parts": {
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [1676.8, 5206, 1.4748, 38, 8.6, 4.8, 7],
+      "shape": "gable",
+      "wall": "#cfcdc2",
+      "roof": "#b9b7ab",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 5,
+        "plainGables": true,
+        "roofKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.08, 1.5, 1.8, 1.4, "#77786f"],
+          ["G", 0.2, 1.5, 1.8, 1.4, "#77786f"],
+          ["G", 0.32, 1.5, 1.8, 1.4, "#77786f"],
+          ["G", 0.44, 1.5, 1.8, 1.4, "#77786f"],
+          ["G", 0.56, 1.5, 1.8, 1.4, "#77786f"],
+          ["G", 0.68, 1.5, 1.8, 1.4, "#77786f"],
+          ["G", 0.8, 1.5, 1.8, 1.4, "#77786f"],
+          ["G", 0.92, 1.5, 1.8, 1.4, "#77786f"]
+        ],
+        "l-1": [
+          ["G", 0.08, 1.5, 1.8, 1.4, "#77786f"],
+          ["G", 0.2, 1.5, 1.8, 1.4, "#77786f"],
+          ["G", 0.32, 1.5, 1.8, 1.4, "#77786f"],
+          ["G", 0.44, 1.5, 1.8, 1.4, "#77786f"],
+          ["G", 0.56, 1.5, 1.8, 1.4, "#77786f"],
+          ["G", 0.68, 1.5, 1.8, 1.4, "#77786f"],
+          ["G", 0.8, 1.5, 1.8, 1.4, "#77786f"],
+          ["G", 0.92, 1.5, 1.8, 1.4, "#77786f"]
+        ],
+        "g1": [["L", 0.5, 0.05, 3, 3.2, "#8d8f88"]],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [1684.8, 5109.5, -0.9948, 16.5, 15, 5.5, 7],
+      "shape": "gable",
+      "wall": "#cfcdc2",
+      "roof": "#c9c7bd",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "plainGables": true,
+        "roofKind": 1
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [["L", 0.5, 0.05, 6, 4.4, "#6d706b"]],
+        "g-1": [["L", 0.5, 0.05, 6, 4.4, "#6d706b"]],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [1695.5, 5092.5, -0.9948, 17.5, 16.5, 5.5, 7],
+      "shape": "gable",
+      "wall": "#cfcdc2",
+      "roof": "#c9c7bd",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "plainGables": true,
+        "roofKind": 1
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [["L", 0.5, 0.05, 6, 4.4, "#6d706b"]],
+        "g-1": [["L", 0.5, 0.05, 6, 4.4, "#6d706b"]],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [1603, 5062, -1.0472, 24, 13, 4, 5.4],
+      "shape": "gable",
+      "wall": "#cfcdc2",
+      "roof": "#9d9b90",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "plainGables": true,
+        "roofKind": 1
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [
+          ["G", 0.08, 1.4, 1.8, 1.3, "#77786f"],
+          ["G", 0.29, 1.4, 1.8, 1.3, "#77786f"],
+          ["G", 0.5, 1.4, 1.8, 1.3, "#77786f"],
+          ["G", 0.71, 1.4, 1.8, 1.3, "#77786f"],
+          ["G", 0.92, 1.4, 1.8, 1.3, "#77786f"]
+        ],
+        "g1": [["L", 0.5, 0.05, 4, 3.4, "#6d706b"]],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    }
+  ]
+}
