@@ -1,0 +1,114 @@
+{
+  "id": "GRANLY-067",
+  "title": "Tveitenveien 32A, kremhvitt hus med balkong og terrasse",
+  "facts": [
+    "Kremhvitt hus med lyst tak. I gavlen er det en balkong over en terrasse med støpt rekkverk, og mot hagen går taket ut over et inngangsparti med brun dør",
+    "Bak huset lå en stor kjøkkenhage med poteter i rader. Garasjen i nord kom mellom 1960 og 1964"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002604 og 002605",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Tveitenveien 32A",
+  "property": "20/274",
+  "buildings": [
+    {
+      "box": [503.4, 1388.6, 1.66, 11.6, 8.6, 4.2, 7.8],
+      "shape": "gable",
+      "wall": "#ebe7d6",
+      "roof": "#a09f95",
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [[-1.4, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -1.6,
+            "to": 4.6,
+            "out": 2.4,
+            "high": 4,
+            "low": 3,
+            "roof": "lean",
+            "features": [
+              ["F", 0.28, 1.7, 0.55, 0.7],
+              ["F", 0.72, 1.7, 0.55, 0.7],
+              ["D", 0.5, 0.5, 0.95, 2.05, "#7a3f2c"]
+            ]
+          },
+          {
+            "face": "g",
+            "from": -4.4,
+            "to": 1.4,
+            "out": 2.8,
+            "high": 1,
+            "low": 1,
+            "roof": "deck",
+            "back": true,
+            "parapet": "#c9c5b8"
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [["F", 0.13, 1.3, 1.15, 1.25]],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ],
+        "g-1": [
+          ["A", 0.36, 3.3, 3, 1.1],
+          ["G", 0.4, 4.1, 1.8, 1.3],
+          ["G", 0.36, 1.2, 1.9, 1.3],
+          ["F", 0.8, 1.3, 1, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [516, 1396.2, 0.09, 6, 3.2, 2.3, 2.7],
+      "shape": "gable",
+      "wall": "#e2dfd4",
+      "roof": "#afada5",
+      "isOutbuilding": true,
+      "from": "1964-05-18",
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [["L", 0.5, 0, 2.3, 1.9, "#8d877a"]]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [491.8, 1397.4],
+          [535, 1399]
+        ],
+        "masonry",
+        0.4
+      ]
+    ],
+    "trees": [["blossom", 516.4, 1384.2, 3.6]]
+  }
+}
