@@ -1,0 +1,63 @@
+{
+  "id": "BORRE-348",
+  "title": "Garasjene ved Langgrunnveien 22 og 24",
+  "facts": [
+    "To garasjer bygd inntil hverandre, hver med lyst tak og en fuge mellom. De er til sammen omtrent 6 × 7 m",
+    "Det sto ikke noe våningshus på tomta i 1964. Huset her er kommet senere",
+    "Innkjørselen går rett ut på Langgrunnveien, og bak lå det en hage eller åkerlapp"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Kartverkets adresseregister, høydedata og dagens kart: adresse, plass og høyde",
+    "Hortenleksikon, «Langgrunn veien», Jan Ingar Hansen, https://hortenleksikon.min-sky.org/artikkel/langgrunn-veien"
+  ],
+  "missing": ["Hvem som brukte garasjene", "Når de ble bygd", "Vegger, porter og farger er antatt"],
+  "basis": "map",
+  "colours": "Fargene er antatt",
+  "address": "Langgrunnveien 22",
+  "property": "19/136",
+  "buildings": [
+    {
+      "box": [716.9, 976.3, 1.5708, 7, 3.1, 2.25, 2.4],
+      "shape": "flat",
+      "wall": "#c9c4b6",
+      "roof": "#b5b1a8",
+      "base": 21.6,
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "wallKind": 1,
+        "boarded": true,
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {
+        "g-1": [["L", 0.5, 0.05, 2.4, 2]],
+        "l1": [],
+        "g1": [],
+        "l-1": []
+      }
+    },
+    {
+      "box": [720.1, 976.3, 1.5708, 7, 3.1, 2.25, 2.4],
+      "shape": "flat",
+      "wall": "#c9c4b6",
+      "roof": "#b5b1a8",
+      "base": 21.53,
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "wallKind": 1,
+        "boarded": true,
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {
+        "g-1": [["L", 0.5, 0.05, 2.4, 2]],
+        "l1": [],
+        "g1": [],
+        "l-1": []
+      }
+    }
+  ]
+}
