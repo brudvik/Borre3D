@@ -1,0 +1,81 @@
+{
+  "id": "HORTEN-559",
+  "title": "Strandveien 23, stort hus og garasje med rødt tak",
+  "from": "1964-05-18",
+  "facts": [
+    "Bare garasjen sto her i 1960, nybygd og gul med rødt tak. To barn lekte foran den",
+    "I flyfotoet fra 1964 står huset ferdig, stort og med en lys plass foran",
+    "Målt i flyfotoet er huset omtrent 13,0 x 11,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002489: tomta før huset kom",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Akkurat når huset ble bygd. Datoen på kortet er dagen for flyfotoet, som er det første som viser det",
+    "Vegger, vinduer, farger og høyder. Bare taket sees på flyfotoet, resten er antatt etter nabohusene"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Strandveien 23",
+  "property": "19/234",
+  "buildings": [
+    {
+      "box": [1243, 1761, 0.852, 13, 11, 3, 5.2],
+      "shape": "gable",
+      "wall": "#e6e2d6",
+      "roof": "#8a8884",
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[0.8, -0.3, "brick"]],
+        "boarded": true
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.24, 1.0, 2.2, 1.35],
+          ["F", 0.56, 1.15, 1.15, 1.2],
+          ["F", 0.84, 1.15, 1.15, 1.2]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.15, 1.1, 1.2],
+          ["D", 0.5, 0.25, 0.95, 2.05],
+          ["F", 0.8, 1.15, 1.1, 1.2]
+        ],
+        "g1": [
+          ["F", 0.3, 1.15, 1.1, 1.2],
+          ["F", 0.72, 1.15, 1.1, 1.2]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.15, 1.1, 1.2],
+          ["F", 0.72, 1.15, 1.1, 1.2]
+        ]
+      }
+    },
+    {
+      "box": [1263.7, 1764.1, -0.727, 6.4, 7.7, 2.5, 3.5],
+      "shape": "gable",
+      "wall": "#d9bd7c",
+      "roof": "#8a4453",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {
+        "g1": [
+          ["G2", 0.4, 0.1, 1.1, 2],
+          ["k", 0.14, 1, 0.7, 0.7]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "isNew": true
+  },
+  "replaces": [
+    [1242.3, 1760.5],
+    [1263.7, 1764.2]
+  ]
+}
