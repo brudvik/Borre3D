@@ -1,0 +1,143 @@
+{
+  "id": "BORRE-339",
+  "title": "Eikveien 84",
+  "facts": [
+    "Huset ligger i en gammel hage med store trær, like ved Borreveien. Mellom trærne på bildet fra 1950 sees et langt, mørkt tak, hvite vindskier og en hvitmalt gavl uten vinduer høyt oppe",
+    "Huset er regnet ut til omtrent 13 × 9,5 m, med mønet 9 m over bakken. Nær sørenden er det et stort vindu med mange små ruter, helt oppe under takskjegget",
+    "Den gamle veien mellom Borre og Horten gikk fra Eik midtre, over denne eiendommen og videre forbi Eik nordre. Borreminne kaller stedet Ludvig Larsens eiendom. At det er denne tomta, er tolket ut fra rekkefølgen i teksten",
+    "Flyfotoet fra 1964 viser en hellelagt plass i sørvest, et påbygg mot øst og et uthus med lyst tak på skrå nord for huset",
+    "Huset står fortsatt"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 022272 «Eik», 19. mai 1950, i det fri, Nasjonalbiblioteket",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Borreminne 2009, s. 25–27: Hans-Christian Oset, «Jensenstua ved Eik Gård», https://www.borreminne.com/article/351-jensenstua-ved-eik-gard",
+    "Kartverkets adresseregister og dagens kart: plass og adresse"
+  ],
+  "missing": [
+    "Når huset ble bygd",
+    "Hvem som bodde her i 1964",
+    "Det meste av veggene er skjult av trær på bildet. De fleste vinduene og døra er antatt",
+    "Veggene på uthuset er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Hvitt med mørkt tak, som på bildet fra 1950. Uthuset er antatt rødt",
+  "address": "Eikveien 84",
+  "property": "19/34",
+  "buildings": [
+    {
+      "box": [470.6, 1098.3, 1.79, 13.2, 9.2, 5.35, 9.3],
+      "shape": "gable",
+      "wall": "#e6e3d8",
+      "roof": "#4b4644",
+      "base": 30.95,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [
+          [0.75, 0.9, "white"],
+          [-1.1, 0.9, "white"]
+        ],
+        "wallKind": 2,
+        "plainGables": true,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -4.6,
+            "to": 3.4,
+            "out": 2.5,
+            "high": 3.3,
+            "low": 2.7,
+            "wall": "#e6e3d8",
+            "roofColour": "#8b867e",
+            "features": [
+              ["F", 0.15, 0.95, 1, 1.35],
+              ["F", 0.38, 0.95, 1, 1.35],
+              ["D", 0.62, 0.1, 1, 2.1],
+              ["F", 0.86, 0.95, 1, 1.35]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [
+          ["S", 0.74, 3.55, 1.7, 1.35],
+          ["F", 0.15, 1.1, 1, 1.35],
+          ["F", 0.38, 1.1, 1, 1.35],
+          ["F", 0.6, 1.1, 1, 1.35],
+          ["F", 0.85, 1.1, 1, 1.35],
+          ["F", 0.2, 3.7, 1, 1.35],
+          ["F", 0.45, 3.7, 1, 1.35]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.1, 1, 1.35],
+          ["F", 0.68, 1.1, 1, 1.35]
+        ],
+        "g1": [
+          ["F", 0.3, 1.1, 1, 1.35],
+          ["F", 0.7, 1.1, 1, 1.35],
+          ["F", 0.5, 4.1, 1, 1.35]
+        ],
+        "l1": [
+          ["F", 0.12, 3.7, 1, 1.35],
+          ["F", 0.5, 3.7, 1, 1.35],
+          ["F", 0.88, 3.7, 1, 1.35]
+        ]
+      }
+    },
+    {
+      "box": [466, 1114.3, 0.84, 12, 6.8, 2.4, 4.7],
+      "shape": "gable",
+      "wall": "#7a3236",
+      "roof": "#b0aaa0",
+      "base": 30.9,
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "wallKind": 1,
+        "boarded": true,
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.28, 0.05, 2.4, 2.1],
+          ["D", 0.6, 0.05, 0.95, 1.95, "#dcd9cf"],
+          ["F", 0.82, 0.9, 0.9, 0.95]
+        ],
+        "g1": [["X", 0.5, 2.9, 0.7, 0.8, "#dcd9cf"]],
+        "g-1": [],
+        "l-1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 464, 1127, 12],
+      ["broadleaf", 470, 1131, 13],
+      ["broadleaf", 476, 1127, 12],
+      ["broadleaf", 470, 1122, 11],
+      ["broadleaf", 446, 1114, 11],
+      ["broadleaf", 440, 1109, 10],
+      ["broadleaf", 452, 1118, 10],
+      ["broadleaf", 441, 1120, 10],
+      ["broadleaf", 487, 1126, 8],
+      ["broadleaf", 493, 1118, 7],
+      ["broadleaf", 491, 1090, 7],
+      ["spruce", 476, 1134, 12]
+    ],
+    "bushes": [
+      ["bush", 456, 1098, 2.6],
+      ["bush", 454, 1101, 2.2],
+      ["blossom", 484, 1104, 3.2],
+      ["blossom", 482, 1085, 3.2],
+      ["bush", 479.5, 1092, 2]
+    ]
+  },
+  "replaces": [
+    [472.4, 1096.6],
+    [464.1, 1113.9],
+    [493.7, 1126.4]
+  ]
+}
