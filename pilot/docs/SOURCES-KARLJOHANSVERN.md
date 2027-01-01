@@ -169,6 +169,14 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
   brown roofs. The red of the two blocks is that of the plan's photo from 2015. The colour of the rows of four is assumed.
 - The sides that no photo shows have assumed windows and doors.
 
+## The parsonage and the houses of the officers (KARLJOHANSVERN-028 to 032)
+
+- Measured by the laser model and the aerial photo of 1964. The colours, the dormers, the balcony and the columned porch are in
+  Widerøe 191467 from 1969.
+- The area plan of 2015 names the parsonage as one of the oldest groups of homes here, with a photo on page 27: pale walls, a hipped
+  tile roof with a small dormer, a white picket fence and a gatepost of granite. Which side the photo shows is not stated.
+- The names of the roads are those of today. Hortenleksikon says that Admiralveien is younger than 1964.
+
 ## The docks
 
 - **The large dock** was begun in the autumn of 1959 and was in use in the spring of 1962. It measures about 231 by 36 m in
