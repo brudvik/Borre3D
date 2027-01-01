@@ -1,0 +1,64 @@
+{
+  "id": "OYENE-107",
+  "title": "Norske Løve",
+  "facts": [
+    "Fortet ble bygd i 1850-årene for å stenge innseilingen til Indre Havn. Kaptein Theodor Broch sto for arbeidet",
+    "Ringen av granitt og murstein hadde rom for 22 kanoner på fire tonn, med 17 mann ved hver. Sju kanoner til sto på taket av kasernen i midten",
+    "Rundt fortet går en tørr grav. Nede i den ligger det små hvelv, der geværskyttere kunne skyte langs muren",
+    "Tyskerne bygde kasernen om til to etasjer under krigen, støpte dekke over ringen og gjorde kanonrommene om til 22 lugarer",
+    "Etter krigen var det en stor kantine her for dem som arbeidet på øya",
+    "Gå over brua og gjennom porten. Du kan se kantina og en lugar, og gå opp vindeltrappa til toppen av tårnet"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "Lokalhistoriewiki, «Vealøs (Horten)» (https://lokalhistoriewiki.no/wiki/Veal%C3%B8s_(Horten)), bygd på Forsvarets verneplan",
+    "Hortenleksikon, «Norske Løve» (https://hortenleksikon.min-sky.org/artikkel/norke-loeve): tekst og foto av Jan Ingar Hansen",
+    "Lokalhistoriewiki, «Norske Løve (Karljohansvern)» (https://lokalhistoriewiki.no/wiki/Norske_L%C3%B8ve_(Karljohansvern))",
+    "Borreminne 2018, s. 95, «Marinebyen Horten» (https://www.borreminne.com/article/494-marinebyen-horten)",
+    "Flyfoto av Vealøs fra 1940, Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Veal%C3%B8s1940.jpg)",
+    "Laserhøyder fra i dag, Kartverket"
+  ],
+  "missing": [
+    "Vinduer og dører på nordsida og inne i gården",
+    "Innredningen i kantina og lugaren",
+    "Om granitten dekker hele ringen. Kildene kaller det et mursteinsfort, men på bildet er muren mot sør av granitt",
+    "Vinduene og dørene. Flyfotoet viser bare taket"
+  ],
+  "basis": "photo",
+  "colours": "Rød granitt, rød murstein og rødt tegltak",
+  "buildings": [
+    {
+      "box": [2246.8, 6641, 0.0, 71, 46, 8.4, 17.2],
+      "shape": "flat",
+      "wall": "#7d776e",
+      "roof": "#6f7a45",
+      "isBare": true,
+      "parts": {
+        "chimneys": [],
+        "flat": {
+          "edge": "#8a857b",
+          "high": 0.1,
+          "over": 0
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      },
+      "drawn": true
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [2208.3, 6615.0],
+        [2285.3, 6615.0],
+        [2285.3, 6667.0],
+        [2208.3, 6667.0]
+      ]
+    ]
+  }
+}
