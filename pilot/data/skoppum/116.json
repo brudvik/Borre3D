@@ -1,0 +1,54 @@
+{
+  "id": "SKOPPUM-116",
+  "title": "Hus ved jernbanelinja",
+  "facts": [
+    "Huset ligger i en lomme i skogen, bare femten meter fra skinnene på Vestfoldbanen",
+    "Husene er målt opp på loddrette flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Hvem som bodde der i 1964", "Når husene ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "basis": "map",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Nykirkeveien 299",
+  "property": "37/10",
+  "buildings": [
+    {
+      "box": [-2662.9, 2498.6, -1.2, 10.4, 8.4, 3.4, 6.4],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#b9b5ac",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-1.1, 0, "white"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 1.2, 0.95, 1.25],
+          ["F", 0.83, 1.2, 0.95, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.17, 1.2, 0.95, 1.25],
+          ["F", 0.83, 1.2, 0.95, 1.25],
+          ["D", 0.5, 0.4, 0.95, 2.05, "#6a4a35"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 0.95, 1.25],
+          ["F", 0.7, 1.2, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 0.95, 1.25],
+          ["F", 0.72, 1.2, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    }
+  ],
+  "replaces": [[-2663.5, 2497.3]]
+}
