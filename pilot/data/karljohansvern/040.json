@@ -1,0 +1,175 @@
+{
+  "id": "KARLJOHANSVERN-040",
+  "title": "Maskinverkstedet med monteringshallen",
+  "facts": [
+    "Her ble skipsmotorene bygd. Den høye hallen mot sjøen var monteringshallen. Den var 21 meter høy, så en hel motor kunne reises inne",
+    "Verkstedet var i bruk i 1950, og gulvflaten var på rundt 12 000 kvadratmeter",
+    "Den første motoren av typen Horten-Doxford ble prøvekjørt 22. oktober 1954. Den første nye Sulzer-motoren ble startet 25. oktober 1962",
+    "Den blå porten i vestenden er 13 meter høy",
+    "Det lyse huset med buede vinduer inntil hallen er eldre",
+    "Det hvite taket på høye søyler i øst er med på bildet fra 1967, men ikke på flyfotoet. Det kom altså etter mai 1964"
+  ],
+  "sources": [
+    "Maskin-Tidende 1955, gjengitt på https://www.sandefjordshistorie.no/shipping/yard/1028: målene og motorene",
+    "Norsk Motor- og Dieselhistorie, «Horten Verft» (https://mtdb.no/index.php/Horten_Verft): motorene",
+    "Hans Gunnar Stamsø, «Skipsbygging på Horten gjennom 150 år», 1968 (https://urn.nb.no/URN:NBN:no-nb_digibok_2012100106077)",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Skråfoto i farger fra Widerøe, 7. september 1967 (Nasjonalbiblioteket, falt i det fri), nr. 181761: fargene, takene og vinduene",
+    "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder"
+  ],
+  "missing": [
+    "Hvilket år hallen sto helt ferdig",
+    "Hva det eldre huset med de buede vinduene ble bygd til",
+    "Vinduene mot nord. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Rødgul tegl med hvite kanter, mørkt tak og blå porter, som på fargebildet fra 1967",
+  "buildings": [
+    {
+      "box": [1801.2, 4815.7, 0.4887, 113, 22, 20.4, 20.7],
+      "shape": "flat",
+      "wall": "#8f5f4b",
+      "roof": "#5d5d5b",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 6,
+        "flat": {
+          "edge": "#d6d2c6",
+          "high": 0.4,
+          "over": 0
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [1792.1, 4829.6, 0.4887, 110, 11, 15, 15.3],
+      "shape": "flat",
+      "wall": "#8f5f4b",
+      "roof": "#5d5d5b",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 6,
+        "flat": {
+          "edge": "#d6d2c6",
+          "high": 0.4,
+          "over": 0
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [1794.1, 4845.0, 0.4887, 94, 14.6, 13.5, 13.8],
+      "shape": "flat",
+      "wall": "#8f5f4b",
+      "roof": "#5d5d5b",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 6,
+        "flat": {
+          "edge": "#d6d2c6",
+          "high": 0.4,
+          "over": 0
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [1810.9, 4784.8, 0.5096, 39, 38, 9, 9.3],
+      "shape": "flat",
+      "wall": "#8f5f4b",
+      "roof": "#7d7b70",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 6,
+        "flat": {
+          "edge": "#b9b5a8",
+          "high": 0.3,
+          "over": 0
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [1833.1, 4801.3, -1.0612, 31, 16, 12, 15],
+      "shape": "gable",
+      "wall": "#e3dbc2",
+      "roof": "#a8a28c",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 5,
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [
+          ["G", 0.3, 2.2, 3, 6.4, "#77786f"],
+          ["G", 0.7, 2.2, 3, 6.4, "#77786f"],
+          ["O", 0.5, 11.6, 1.1, 1.1]
+        ],
+        "g-1": [
+          ["G", 0.3, 2.2, 3, 6.4, "#77786f"],
+          ["G", 0.7, 2.2, 3, 6.4, "#77786f"]
+        ],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [1848.2, 4814.3, -1.0612, 23, 23, 5.4, 10.6],
+      "shape": "lean",
+      "wall": "#e3dbc2",
+      "roof": "#a8a28c",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 5
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [
+          ["G", 0.2, 1.4, 2.6, 2.6, "#77786f"],
+          ["G", 0.5, 1.4, 2.6, 2.6, "#77786f"],
+          ["G", 0.8, 1.4, 2.6, 2.6, "#77786f"]
+        ],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    }
+  ]
+}
