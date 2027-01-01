@@ -1,0 +1,115 @@
+{
+  "id": "GRANLY-061",
+  "title": "Tveitenveien 43, mørkerødt hus bak ei stor bjørk",
+  "facts": [
+    "Mørkerødt hus med rødt tak og en fløy mot gata, der trappa går opp til døra. På hjørnet mot sørvest er det en hvit balkong",
+    "Foran huset sto ei stor bjørk i 1960. Hagen har steinbed og en rad busker, og langs gata går et rødt stakittgjerde mellom murte stolper"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002590, 002605_HULL1 og 002605",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Tveitenveien 43",
+  "property": "19/135",
+  "buildings": [
+    {
+      "box": [465.6, 1366, 1.678, 12.4, 8.6, 3.7, 6.8],
+      "shape": "gable",
+      "wall": "#7a2f34",
+      "roof": "#b06a5c",
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [[-1.4, 0, "brick"]],
+        "wings": [
+          {
+            "from": 0.8,
+            "to": 6,
+            "out": 3.4,
+            "eave": 3.4,
+            "ridge": 5.8,
+            "features": [["F", 0.6, 1.4, 1, 1.3]]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -4.3,
+            "to": -1,
+            "out": 2,
+            "high": 0.9,
+            "low": 0.9,
+            "roof": "deck",
+            "back": true,
+            "parapet": "#e6e4da"
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.18, 1.4, 1.15, 1.25],
+          ["F", 0.36, 1.4, 1.15, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ],
+        "g-1": [
+          ["A", 0.3, 3, 3, 1],
+          ["G", 0.3, 3.9, 1.4, 1.2],
+          ["G", 0.65, 1.2, 1.8, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [["birch", 474.6, 1361.4, 10]],
+    "fences": [
+      [
+        [
+          [485.6, 1348],
+          [483.4, 1372.6]
+        ],
+        "pickets",
+        0.8,
+        null,
+        "#7d3038"
+      ],
+      [
+        [
+          [482.6, 1376.4],
+          [482, 1382]
+        ],
+        "pickets",
+        0.8,
+        null,
+        "#7d3038"
+      ]
+    ],
+    "bushes": [
+      ["bush", 479.6, 1356, 1.3],
+      ["whiteBush", 480.4, 1350.6, 1.4],
+      ["bush", 476, 1351, 1.2],
+      ["bush", 472, 1350.4, 1.2],
+      ["bush", 468, 1350.2, 1.2],
+      ["bush", 464, 1350.4, 1.2],
+      ["bush", 460, 1354, 1.6],
+      ["bush", 457.6, 1358, 1.6]
+    ]
+  }
+}
