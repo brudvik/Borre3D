@@ -3,41 +3,53 @@
   "title": "Lyst hus med lite uthus",
   "facts": [
     "Hus med lyst tak midt i en åpen hage. En rett innkjørsel går fra hovedveien, og en sti fører til det lille uthuset i sør",
-    "Husene er målt opp på loddrette flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+    "En rett innkjørsel går fra hovedveien, og en sti fører til det lille uthuset i sør. Uthuset er ikke på fotoet fra 1956, men på det fra 1960",
+    "Huset står her fremdeles"
   ],
-  "sources": ["Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage"],
-  "missing": ["Hvem som bodde der i 1964", "Når husene ble bygd", "Vegger, vinduer og farger. De er antatt"],
-  "basis": "map",
-  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "sources": [
+    "Skråfoto fra fly av Widerøe, 3. september 1956 (Nasjonalbiblioteket, falt i det fri), nr. 103108, merket «Gullerud, Tønsbergveien»: veggen mot vest",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: plass og høyde for husene som fremdeles står"
+  ],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når husene ble bygd",
+    "Veggene mot øst, nord og sør. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fotografiene er i svart-hvitt. Fargene er antatt etter hvor lyse flatene er",
   "buildings": [
     {
-      "box": [-1429.6, -3688.6, -0.15, 10.6, 9.6, 3.4, 6.9],
+      "box": [-1430.7, -3688.6, -1.73, 9.9, 9.1, 4.9, 6.9],
       "shape": "gable",
-      "wall": "#eceae2",
-      "roof": "#c9c5bb",
-      "isOld": true,
+      "wall": "#efede6",
+      "roof": "#bdb9b0",
       "parts": {
-        "plinth": 0.5,
-        "chimneys": [[0.9, 0, "white"]],
+        "plinth": 1.3,
+        "plinthColour": "#a5a198",
         "boarded": true,
-        "wallKind": 2
+        "wallKind": 2,
+        "chimneys": [[0, 0, "white"]]
       },
       "walls": {
         "l1": [
-          ["F", 0.17, 1.2, 1, 1.3],
-          ["F", 0.83, 1.2, 1, 1.3]
+          ["F", 0.24, 2.2, 1.2, 1.1],
+          ["G", 0.7, 2.2, 1.6, 1.1],
+          ["K", 0.25, 0.55, 1, 0.5],
+          ["O", 0.5, 0.05, 1, 1.2],
+          ["K", 0.7, 0.55, 1, 0.5]
         ],
-        "l-1": [],
+        "l-1": [
+          ["F", 0.2, 2.2, 1.2, 1.1],
+          ["D", 0.5, 1.3, 0.95, 2.05, "#8a5a3a"],
+          ["F", 0.8, 2.2, 1.2, 1.1]
+        ],
         "g1": [
-          ["F", 0.3, 1.2, 1, 1.3],
-          ["F", 0.7, 1.2, 1, 1.3],
-          ["F", 0.5, 3.9, 0.95, 1.25]
+          ["F", 0.3, 2.2, 1.1, 1.1],
+          ["F", 0.7, 2.2, 1.1, 1.1],
+          ["k", 0.5, 5, 0.8, 0.7]
         ],
-        "g-1": [
-          ["F", 0.28, 1.2, 1, 1.3],
-          ["F", 0.72, 1.2, 1, 1.3],
-          ["F", 0.5, 3.9, 0.95, 1.25]
-        ]
+        "g-1": [["F", 0.5, 2.2, 1.1, 1.1]]
       }
     },
     {
