@@ -1,0 +1,77 @@
+{
+  "id": "HORTEN-593",
+  "title": "St Halvards vei 11, nytt hus med lyst tak",
+  "from": "1964-05-18",
+  "facts": [
+    "Tomta var ikke bebygd på fotoet fra 1960",
+    "I flyfotoet fra 1964 står huset ferdig, men tomta rundt er ennå ikke sådd til. På nabotomta, nummer 13, var bare muren støpt",
+    "Målt i flyfotoet er huset omtrent 11,0 x 9,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002488: tomta før huset kom",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Akkurat når huset ble bygd. Datoen på kortet er dagen for flyfotoet, som er det første som viser det",
+    "Vegger, vinduer, farger og høyder. Bare taket sees på flyfotoet, resten er antatt etter nabohusene"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "St Halvards vei 11",
+  "property": "19/221",
+  "buildings": [
+    {
+      "box": [1282.5, 1883.6, 1.091, 11, 9, 3.4, 5.4],
+      "shape": "gable",
+      "wall": "#e6e2d6",
+      "roof": "#c3c0b4",
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[0.8, -0.3, "brick"]],
+        "boarded": true
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.24, 1.0, 2.2, 1.35],
+          ["F", 0.56, 1.15, 1.15, 1.2],
+          ["F", 0.84, 1.15, 1.15, 1.2]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.15, 1.1, 1.2],
+          ["D", 0.5, 0.25, 0.95, 2.05],
+          ["F", 0.8, 1.15, 1.1, 1.2]
+        ],
+        "g1": [
+          ["F", 0.3, 1.15, 1.1, 1.2],
+          ["F", 0.72, 1.15, 1.1, 1.2]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.15, 1.1, 1.2],
+          ["F", 0.72, 1.15, 1.1, 1.2]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "isNew": true,
+    "fences": [
+      [
+        [
+          [1293.5, 1874.7],
+          [1299, 1883.5],
+          [1309, 1878],
+          [1303.5, 1868],
+          [1293.5, 1874.7]
+        ],
+        "footing",
+        0.7
+      ]
+    ]
+  },
+  "replaces": [
+    [1277.2, 1883.5],
+    [1301.0, 1875.2]
+  ]
+}
