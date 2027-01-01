@@ -15,7 +15,7 @@
   "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
   "buildings": [
     {
-      "box": [-2687.6, -565, 1.5, 20, 7.4, 3.4, 6.1],
+      "box": [-2688.9, -565.0, 1.53, 18.8, 10.1, 3.4, 6.1],
       "shape": "gable",
       "wall": "#eceae2",
       "roof": "#77726a",
@@ -55,7 +55,7 @@
       }
     },
     {
-      "box": [-2695.6, -570, 0, 8.4, 10, 3.4, 7.0],
+      "box": [-2697, -568.7, -0.05, 8.4, 11, 3.4, 7.0],
       "shape": "gable",
       "wall": "#eceae2",
       "roof": "#8a6a5e",
