@@ -1,0 +1,83 @@
+{
+  "id": "AASGAARDSTRAND-455",
+  "title": "Nytt, hvitt hus vest for Kirkeenga",
+  "from": "1963-07-20",
+  "facts": [
+    "Hvitt hus med grågrønt tak og pipe av teglstein. Sommeren 1960 var bare grunnmuren støpt, med jordhauger rundt. Sommeren 1963 sto huset ferdig",
+    "Ved siden av lå det byggematerialer og et lite, lyst skur i 1963",
+    "Det lå helt for seg selv på jordet, med skogen bak. Det står her fremdeles"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse og tak",
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115601",
+    "Kartverkets laserhøyder fra vår tid: mønet og veggene på husene som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bygde det",
+    "Hvilken måned det sto ferdig",
+    "Veggene mot nord og vest, og det meste av veggen mot sør. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Kirkeenga 16",
+  "property": "2/119",
+  "buildings": [
+    {
+      "box": [-1004.5, -3102.6, -0.1, 9.6, 9.2, 3.3, 7.6],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#97a39a",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0.8, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2,
+        "lower": {
+          "to": 1,
+          "colour": "#8e97a3",
+          "kind": 0
+        }
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.14, 1.3, 1.1, 1.3],
+          ["F", 0.5, 1.3, 1.1, 1.3],
+          ["F", 0.86, 1.3, 1.1, 1.3]
+        ],
+        "l-1": [
+          ["F", 0.14, 1.3, 1.1, 1.3],
+          ["F", 0.86, 1.3, 1.1, 1.3],
+          ["D", 0.5, 0.5, 0.95, 2.05, "#6a4a35"]
+        ],
+        "g1": [
+          ["F", 0.35, 3.7, 1.1, 1.1],
+          ["F", 0.64, 4.3, 1.1, 0.5]
+        ],
+        "g-1": [
+          ["F", 0.27, 1.3, 1.1, 1.3],
+          ["F", 0.73, 1.3, 1.1, 1.3],
+          ["F", 0.5, 3.6, 1, 1.15]
+        ]
+      }
+    },
+    {
+      "box": [-1021.5, -3118.5, 0.1, 3.4, 2.6, 2, 2.4],
+      "shape": "lean",
+      "wall": "#eceae2",
+      "roof": "#c9c5bb",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["D", 0.5, 0.1, 0.95, 2.05, "#6f6a64"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ]
+}
