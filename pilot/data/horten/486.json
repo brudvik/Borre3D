@@ -1,0 +1,107 @@
+{
+  "id": "HORTEN-486",
+  "title": "St. Halvards vei 4, vinrødt hus med halvvalmet tak",
+  "facts": [
+    "Vinrødt trehus med lyst, halvvalmet tak, hvite vinduer og hvit grunnmur",
+    "Et lite, lavt inngangsparti med hvit trapp vender mot veien",
+    "Det vinrøde uthuset bak har rødt tegltak",
+    "Målt i fotoene er huset omtrent 9,3 x 8,3 m, og mønet ligger 7,7 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002480",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "St Halvards vei 4A",
+  "property": "20/115",
+  "buildings": [
+    {
+      "box": [1134.0, 2001.5, 1.005, 9.3, 8.3, 4.07, 7.67],
+      "shape": "gable",
+      "wall": "#612e48",
+      "roof": "#a89588",
+      "parts": {
+        "plinth": 0.8,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -3.21,
+            "to": -0.06,
+            "out": 2.36,
+            "high": 2.32,
+            "low": 3.03,
+            "features": [["G", 0.59, 1.73, 2.69, 0.58]]
+          }
+        ],
+        "halfHip": 0.3,
+        "plinthColour": "#e6e2d6",
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["T", 0.757, 1.75, 1.41, 1.51]],
+        "l-1": [["T", 0.243, 1.75, 1.41, 1.51]],
+        "g-1": [
+          ["t", 0.269, 4.24, 0.9, 1.04],
+          ["T", 0.555, 4.27, 1.63, 1.96],
+          ["T", 0.298, 1.31, 1.88, 2.09],
+          ["T", 0.793, 1.23, 2.06, 2.48]
+        ],
+        "g1": [
+          ["t", 0.731, 4.24, 0.9, 1.04],
+          ["T", 0.445, 4.27, 1.63, 1.96],
+          ["T", 0.702, 1.31, 1.88, 2.09],
+          ["T", 0.207, 1.23, 2.06, 2.48]
+        ]
+      }
+    },
+    {
+      "box": [1141.2, 2011.2, -0.55, 7.5, 4.6, 2.6, 4.6],
+      "shape": "gable",
+      "wall": "#74303a",
+      "roof": "#8a5344",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {
+        "g1": [["k", 0.7, 1.5, 0.5, 0.6]],
+        "l1": [["G2", 0.5, 0.1, 1.7, 2]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1136.0, 1990.0, 4.5],
+      ["appleInBloom", 1112.9, 2032.6, 6],
+      ["appleInBloom", 1152.6, 1989.3, 5],
+      ["appleInBloom", 1146.5, 2002.4, 5]
+    ],
+    "clear": [
+      [
+        [1117.0, 1984.5],
+        [1151.0, 1984.5],
+        [1151.0, 2018.5],
+        [1117.0, 2018.5]
+      ]
+    ],
+    "fences": [
+      [
+        [
+          [1136.8, 1985.6],
+          [1147.1, 1984.3]
+        ],
+        "wire",
+        1.1
+      ]
+    ]
+  },
+  "replaces": [[1137.7, 2000.6]]
+}
