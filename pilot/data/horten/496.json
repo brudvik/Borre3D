@@ -1,0 +1,185 @@
+{
+  "id": "HORTEN-496",
+  "title": "Halvdan Svartes gate 44, høyt hus med valmtak ved krysset",
+  "facts": [
+    "Kremgult hus i to etasjer med rødt valmtak, balkong og tak over inngangen",
+    "Et lavt sidebygg med rødt og brunt tak ligger i vinkel rundt det gruslagte tunet",
+    "På fotoet fra 1960 er det folk ved inngangen og på benken i tunet",
+    "Målt i fotoene er huset omtrent 10,1 x 6,8 m, og mønet ligger 9,3 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002492",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hva huset og sidebygget ble brukt til",
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Halvdan Svartes gate 44C",
+  "property": "20/102",
+  "buildings": [
+    {
+      "box": [1067.6, 2028.1, 1.118, 10.1, 6.8, 5.22, 9.33],
+      "shape": "hip",
+      "wall": "#d6c9ad",
+      "roof": "#99725f",
+      "parts": {
+        "plinth": 0.8,
+        "dormers": [
+          {
+            "face": "g",
+            "back": true,
+            "at": -0.29,
+            "width": 1.29,
+            "sill": 6.27,
+            "eave": 7.35,
+            "ridge": 7.42,
+            "shape": "gable",
+            "features": [["k", 0.47, 6.39, 0.76, 0.68]]
+          }
+        ],
+        "chimneys": [[-0.15, 0.0, "dark"]],
+        "plinthColour": "#8d8880"
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.207, 3.5, 1.26, 1.33, "#5a4038"],
+          ["A", 0.169, 3.02, 3.02, 1.0],
+          ["T", 0.507, 3.46, 0.93, 1.41, "#5a4038"],
+          ["T", 0.208, 0.68, 1.11, 1.35, "#5a4038"],
+          ["T", 0.507, 0.62, 1.04, 1.4, "#5a4038"],
+          ["D", 0.739, -0.21, 0.97, 1.66, "#4a3a32"],
+          ["K", 0.208, -0.79, 0.79, 0.4]
+        ],
+        "l-1": [
+          ["T", 0.493, 3.46, 0.93, 1.41, "#5a4038"],
+          ["T", 0.792, 0.68, 1.11, 1.35, "#5a4038"],
+          ["T", 0.493, 0.62, 1.04, 1.4, "#5a4038"],
+          ["K", 0.792, -0.79, 0.79, 0.4]
+        ],
+        "g-1": [
+          ["T", 0.248, 3.66, 1.19, 1.75, "#5a4038"],
+          ["T", 0.257, -0.11, 1.39, 2.95, "#5a4038"]
+        ],
+        "g1": [
+          ["T", 0.752, 3.66, 1.19, 1.75, "#5a4038"],
+          ["T", 0.743, -0.11, 1.39, 2.95, "#5a4038"]
+        ]
+      }
+    },
+    {
+      "box": [1094.0, 2026.6, 0.99, 5.9, 3.8, 2, 2.7],
+      "shape": "gable",
+      "wall": "#a39e90",
+      "roof": "#9c5b4c",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["O", 0.75, 1.1, 1.2, 0.5]]
+      }
+    },
+    {
+      "box": [1073.5, 2036.0, 0.99, 4.7, 5.2, 3.13, 4.82],
+      "shape": "gable",
+      "wall": "#e6dcbc",
+      "roof": "#a85f45",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [[1.99, 0.0, "dark"]],
+        "halfHip": 0.3,
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.316, 0.92, 1.08, 1.39, "#5a4038"],
+          ["F", 0.678, 0.94, 1.08, 1.43, "#5a4038"]
+        ],
+        "l-1": [
+          ["F", 0.684, 0.92, 1.08, 1.39, "#5a4038"],
+          ["F", 0.322, 0.94, 1.08, 1.43, "#5a4038"],
+          ["D", 0.5, 0.25, 0.95, 2.05]
+        ],
+        "g-1": [],
+        "g1": []
+      }
+    },
+    {
+      "box": [1080.9, 2038.4, -0.511, 11.4, 4.1, 1.87, 3.43],
+      "shape": "gable",
+      "wall": "#e6dcbc",
+      "roof": "#7d5548",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.8,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -3.08,
+            "to": -1.28,
+            "out": 1.8,
+            "high": 2.5,
+            "low": 2.1,
+            "features": [["k", 0.5, 1.2, 0.5, 0.5]]
+          }
+        ],
+        "halfHip": 0.3,
+        "chimneys": [],
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [["G2", 0.782, -0.35, 3.02, 2.36]],
+        "l-1": [],
+        "g1": [
+          ["k", 0.316, 2.5, 0.31, 0.24],
+          ["k", 0.476, 0.92, 0.35, 0.32],
+          ["k", 0.794, 0.59, 0.35, 0.32]
+        ],
+        "g-1": [
+          ["k", 0.684, 2.5, 0.31, 0.24],
+          ["k", 0.524, 0.92, 0.35, 0.32],
+          ["k", 0.206, 0.59, 0.35, 0.32]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1087.7, 2011.0, 4.5],
+      ["broadleaf", 1080.7, 2016.2, 3.5]
+    ],
+    "clear": [
+      [
+        [1050.6, 2011.1],
+        [1084.6, 2011.1],
+        [1084.6, 2045.1],
+        [1050.6, 2045.1]
+      ]
+    ],
+    "fences": [
+      [
+        [
+          [1068.2, 2021.1],
+          [1086.2, 2008.7]
+        ],
+        "boards",
+        1,
+        null,
+        "#b0ab9b"
+      ]
+    ]
+  },
+  "replaces": [
+    [1078.2, 2035.6],
+    [1093.2, 2026.6],
+    [1068.5, 2026.8]
+  ]
+}
