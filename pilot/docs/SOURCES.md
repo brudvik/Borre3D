@@ -217,7 +217,9 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
   building sites. In the densest streets of Horten, and at the edge of the photo, a few houses may still be missing.
   In January 2027 the town west of Storgata and around Sollistrandsveien was read once more. There 77 houses from today's
   map were taken out, because the photo shows lawns, fields or trees in their places, and seventeen were put in or got
-  a new outline. At (701, 1799) there was only a pit for a cellar.
+  a new outline. At (701, 1799) there was only a pit for a cellar. East of there, by the railway and the bay, four more were taken
+  out, one got its smaller outline, and one in Rybergs gate was put in. The blocks between Lystlunden, Storgata and
+  Karljohansvern (x 1070 to 1560, y 3550 to 3900) have about 200 houses in the photo that the model does not have yet.
 - The five tracks at Skoppum were traced in the same photo, and checked against the laser heights.
 - Stations: Borreminne 1994 pp. 71–77 and 2001 pp. 46–53, NSB's register of station buildings from 1990 (pp. 134–137 and
   338–339), and photos of Kjelsås station from about 1950 (Mittet, National Library, public domain). No picture from
