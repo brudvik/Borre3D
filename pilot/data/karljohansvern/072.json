@@ -1,0 +1,48 @@
+{
+  "id": "KARLJOHANSVERN-072",
+  "title": "Huset foran Møringbatteriet",
+  "facts": [
+    "På flyfotoet ligger et lavt, grått hus tett foran teglgangen. Det er delvis gravd inn i bakken",
+    "En vei av betong fører hit",
+    "Huset er borte nå. Plassen foran batteriet er åpen igjen"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder"
+  ],
+  "missing": [
+    "Hva huset ble brukt til, og når det ble bygd og revet",
+    "Veggene, vinduene og dørene. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Grått tak, som på flyfotoet. Veggene er antatt",
+  "buildings": [
+    {
+      "box": [2515.6, 5580.3, 1.85, 13.4, 11, 2.5, 3.4],
+      "shape": "gable",
+      "wall": "#8b8a80",
+      "roof": "#77766d",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#9a968c"
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.3, 0.1, 1, 2, "#5b5a50"],
+          ["T", 0.5, 1, 1.1, 0.9, "#efece2"],
+          ["T", 0.7, 1, 1.1, 0.9, "#efece2"],
+          ["T", 0.9, 1, 1.1, 0.9, "#efece2"]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": [["L", 0.5, 0.05, 2.2, 2.1, "#5b5a50"]],
+        "trim": "#eceae0"
+      },
+      "base": 3.2
+    }
+  ]
+}
