@@ -5,6 +5,7 @@
 import { buildBrewhouse } from './brewhouse.js';
 import { breweryLooks } from './brewery-plan.js';
 import { buildCoachHouse } from './coach-house.js';
+import { buildCrateShed } from './crate-shed.js';
 import { buildBreweryStore } from './store-house.js';
 
 /**
@@ -15,4 +16,5 @@ export function buildBrewery() {
   buildBreweryStore(looks);
   buildBrewhouse(looks);
   buildCoachHouse();
+  buildCrateShed();
 }

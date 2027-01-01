@@ -1,0 +1,123 @@
+{
+  "id": "HORTEN-642",
+  "title": "Horten Bryggeri, garasjene og skurene i sør",
+  "facts": [
+    "Sør for bryggeriet lå plassen der lastebilene snudde, med to garasjer, et åpent skur og et lite rødt lagerhus",
+    "Det åpne skuret og det røde lagerhuset er nyere enn 1955. Begge er med på fargefotoet fra 1960",
+    "På bildene fra 1955 sees en bane med ruller på plassen, der kasser med flasker kunne skyves",
+    "Bryggeriet hadde egen bensinpumpe. Den sto på en liten øy av gress midt på plassen",
+    "To nye bilruter ble satt i gang i mellomkrigstiden, til Holmestrand og til Åsgårdstrand"
+  ],
+  "sources": [
+    "Borreminne 2004, s. 9–27, «Bryggeriet på Sollistrand 150 år» (https://www.borreminne.com/article/259-bryggeriet-pa-sollistrand-150-ar)",
+    "Skråfoto fra Widerøe, 6. juni 1955 (Nasjonalbiblioteket, falt i det fri), nr. 081731 (https://www.nb.no/items/1ca0a0f62ec202b24453065e915690fd)",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002483 (https://www.nb.no/items/b97c913276d7d1cb7c70d538c00cf63c)",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002484 (https://www.nb.no/items/595d2a321a7ff01c72f4713da295d0f5)",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse og tak"
+  ],
+  "missing": [
+    "Merket og fargene på bensinpumpen",
+    "Hva som sto i skuret. Kassene med flasker er antatt",
+    "Portene mot plassen sees ikke tydelig, og er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto fra 1960",
+  "buildings": [
+    {
+      "box": [1392, 2460.55, -0.4262, 21.5, 11.2, 2.5, 6.6],
+      "shape": "gable",
+      "wall": "#dedbcf",
+      "roof": "#aaa698",
+      "isOutbuilding": true,
+      "base": 10.75,
+      "parts": {
+        "plainGables": true,
+        "roofKind": 1,
+        "chimneys": [],
+        "lower": {
+          "to": 2.4,
+          "colour": "#70432f",
+          "kind": 1,
+          "ends": [-10.75, -1]
+        }
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.27, 0.95, 1.1, 1.1, "#e6e3d8"],
+          ["F", 0.39, 0.95, 1.1, 1.1, "#e6e3d8"]
+        ],
+        "l-1": [
+          ["L", 0.14, 0.1, 2.9, 2.2],
+          ["L", 0.34, 0.1, 2.9, 2.2],
+          ["L", 0.6, 0.1, 2.9, 2.2],
+          ["F", 0.84, 1, 1.1, 1, "#e6e3d8"]
+        ],
+        "g1": [],
+        "g-1": [["F", 0.5, 3.4, 1, 1, "#e6e3d8"]]
+      }
+    },
+    {
+      "box": [1428.2, 2478.65, -0.4241, 16.3, 7.4, 2.4, 4.9],
+      "shape": "gable",
+      "wall": "#7f2c33",
+      "roof": "#b5644f",
+      "isOutbuilding": true,
+      "base": 10.9,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {
+        "g1": [["G", 0.5, 1.1, 2.1, 1.15, "#e6e3d8"]],
+        "g-1": [["L", 0.5, 0.05, 2.7, 2.2]],
+        "l1": [
+          ["F", 0.3, 1, 1, 1, "#e6e3d8"],
+          ["F", 0.7, 1, 1, 1, "#e6e3d8"]
+        ],
+        "l-1": [
+          ["F", 0.3, 1, 1, 1, "#e6e3d8"],
+          ["F", 0.7, 1, 1, 1, "#e6e3d8"]
+        ]
+      }
+    },
+    {
+      "box": [1380.56, 2511.5, -0.877, 3.4, 3.3, 4.5, 6],
+      "shape": "gable",
+      "wall": "#7f2c33",
+      "roof": "#6d5245",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {
+        "g1": [
+          ["X", 0.5, 0.25, 1.05, 2, "#e6e3d8"],
+          ["X", 0.5, 3.6, 0.75, 0.95, "#e6e3d8"]
+        ],
+        "g-1": [],
+        "l1": [],
+        "l-1": []
+      }
+    },
+    {
+      "box": [1405.5, 2496.5, -0.42, 16.6, 6.2, 2.5, 3.7],
+      "shape": "gable",
+      "wall": "#5a4034",
+      "roof": "#8f9a86",
+      "isOutbuilding": true,
+      "drawn": true,
+      "parts": {
+        "chimneys": []
+      }
+    }
+  ],
+  "garden": {
+    "pumps": [[1396.6, 2486, -0.42, "#b3262e", "#e9e6da"]],
+    "isNew": true
+  },
+  "replaces": [
+    [1428.2, 2476.4],
+    [1402.1, 2500]
+  ]
+}
