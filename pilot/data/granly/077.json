@@ -1,0 +1,111 @@
+{
+  "id": "GRANLY-077",
+  "title": "Eikveien 77, langt, hvitt hus med to piper",
+  "facts": [
+    "Langt, hvitt hus med lysegrått tak og to piper. Gavlen mot øst har balkong over en veranda med hvitt rekkverk",
+    "Foran huset var det i 1960 plantet frukttrær og bærbusker i nøye, rette rader på hver side av en gangvei"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002605_HULL1",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Eikveien 77",
+  "property": "20/267",
+  "buildings": [
+    {
+      "box": [587.2, 1236.6, 0.05, 14.2, 9, 4, 7.4],
+      "shape": "gable",
+      "wall": "#e9e8e0",
+      "roof": "#9e9b91",
+      "parts": {
+        "plinth": 0.7,
+        "chimneys": [
+          [-2.6, 0, "brick"],
+          [2.6, 0, "brick"]
+        ],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -3.4,
+            "to": 1.6,
+            "out": 1.8,
+            "high": 0.8,
+            "low": 0.8,
+            "roof": "deck",
+            "parapet": "#e6e3d8"
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.14, 1.2, 2, 1.4],
+          ["F", 0.36, 1, 0.9, 1.6],
+          ["F", 0.6, 1.3, 1, 1.2],
+          ["F", 0.84, 1.3, 1.1, 1.2],
+          ["K", 0.3, -0.1, 0.7, 0.35],
+          ["K", 0.55, -0.1, 0.7, 0.35],
+          ["K", 0.8, -0.1, 0.7, 0.35]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["D", 0.5, 0.5, 0.95, 2.05, "#7a5632"]
+        ],
+        "g1": [
+          ["A", 0.4, 3.2, 2.8, 1.1],
+          ["D", 0.32, 3.8, 0.8, 2, "#a8713a"],
+          ["F", 0.62, 4, 0.9, 1.2],
+          ["G", 0.42, 1.1, 2.2, 1.4]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 590.6, 1226.6, 3],
+      ["appleInBloom", 595.4, 1223.4, 3],
+      ["apple", 582, 1226, 3],
+      ["appleInBloom", 580.6, 1220.6, 3]
+    ],
+    "bushes": [
+      ["bush", 576.0, 1229.4, 1],
+      ["bush", 578.6, 1229.4, 1],
+      ["bush", 581.2, 1229.4, 1],
+      ["bush", 583.8, 1229.4, 1],
+      ["bush", 586.4, 1229.4, 1],
+      ["bush", 589.0, 1229.4, 1],
+      ["bush", 591.6, 1229.4, 1],
+      ["bush", 594.2, 1229.4, 1],
+      ["bush", 586, 1218.0, 1],
+      ["bush", 586, 1220.6, 1],
+      ["bush", 586, 1223.2, 1],
+      ["bush", 586, 1225.8, 1]
+    ],
+    "fences": [
+      [
+        [
+          [573.6, 1229],
+          [571.8, 1224],
+          [572.4, 1214.4]
+        ],
+        "boards",
+        0.8
+      ]
+    ]
+  }
+}
