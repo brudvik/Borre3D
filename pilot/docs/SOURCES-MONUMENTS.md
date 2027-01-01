@@ -14,7 +14,7 @@ the address is in a footnote in Borreminne 2014, p. 27. The figures are shaped i
 | HORTEN-387         | Leif Welding Olsen, C. E. Paulsen         | Postcards by Mittet           | Aerial photo of 18 May 1964          | The back, the bed, the wreath          |
 | HORTEN-388         | Oscar Wisting with his dog, Paulsen       | Two postcards                 | His shadow in the same photo         | The back, the size, the wreath         |
 | HORTEN-389         | «Knelende hjort», Ørnulf Bast             | A negative by Mittet          | The trees, a gate and the aerial     | The colours                            |
-| HORTEN-390         | «Fole», Arne Durban                       | The model, GJ 1959            | The aerial, but not which spot on it | The plinth, the signs, the playthings  |
+| HORTEN-390         | «Fole», Arne Durban                       | SH 1978, a newer photo in HL  | The aerial, but not which spot on it | Its direction, the signs, playthings   |
 | HORTEN-391         | «Piken med fisken», Arne Durban           | SH 1978, from behind          | A pale place in the aerial           | Her front, the frock, the exact place  |
 | HORTEN-392         | Apenesbautaen, Sigurd Nome                | Five photos, T. Hoff          | The houses behind it, and the aerial | The back, the bed in 1964, the wreath  |
 | HORTEN-393         | Lykkebrønnen, 1919                        | Colour photo, HL              | The aerial of 1964 and W 002408      | The back, the frock, the running water |
@@ -98,14 +98,19 @@ the wreaths looked like, and where they lay, is assumed.
 
 ## HORTEN-390, «Fole» and the playground
 
-- **The figure:** GJ 30 October 1959, p. 3, has a large photograph of the sculptor's model. He offered it in bronze, a
-  little more than natural size, on granite, for 20 000 kroner: the gift of Horten og Omegns Privatbank for the hundred
+- **The figure:** shaped after the photo in SH («[Fole](https://www-bib.hive.no/tekster/horten-borre/skulptur/fole.html)»)
+  and compared with a [newer one](https://hortenleksikon.min-sky.org/bilde/f818b582-e1fb-4ef0-a35d-6598f4c3d7c8) by Jan
+  Ingar Hansen in HL, which is used with permission there and is not copied. Both show the left side: the head turns to the
+  left, the right hind leg is set far back, and each hoof stands on a low lump of stone. GJ 30 October 1959, p. 3, has a
+  large photograph of the sculptor's model. It is printed the wrong way around, for there the head turns to the right, and
+  the figure in the model was made after that one before. He offered it in bronze, a little more than natural size, on
+  granite, for 20 000 kroner: the gift of Horten og Omegns Privatbank for the hundred
   years of the town. HL («[Fole](https://hortenleksikon.min-sky.org/artikkel/fole)») says that it was raised in 1961, in a
   sandpit with an edge of setts, and that riding children have polished it.
 - **The small streets:** GJ 18 August 1960, p. 1, «Hortens yngste garde skal lære trafikkreglene på sin lekeplass», with a
   photograph of the men who lay the asphalt. It tells of traffic signs (one forbids parking), a see-saw, a slide and a
   sandpit. In the aerial photo of 18 May 1964 every bend can be traced, and so can the ring and the sand.
-- **Assumed:** the foal stands where the sand is palest in the aerial photo. The shape and place of the see-saw, the slide,
+- **Assumed:** the foal stands where the sand is palest in the aerial photo, and looks towards the south-east. The shape and place of the see-saw, the slide,
   the benches and the signs, and that some of the signs say «give way». Trees that the model had put there at random are
   taken away, for the aerial photo shows open ground.
 

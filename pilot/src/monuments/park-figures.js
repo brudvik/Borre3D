@@ -3,12 +3,17 @@
  * the park.
  */
 import { paint } from '../core/materials.js';
+import { groundHeight } from '../core/terrain.js';
 import { startHouse } from '../horten/drawn-house.js';
+import { STONE } from '../shading/masonry.js';
 import { raiseFigure } from './cast-figures.js';
 import { writeOnStone } from './stone-letters.js';
 
 /** The pale slab of granite under the hind. */
 const PALE_SLAB = paint('#a9a498', { roughness: 0.85 });
+
+/** The lumps under the hooves of the foal. */
+const HOOF_STONE = paint('#a39c8e', { kind: STONE.granite, roughness: 0.95 });
 
 /** The plate of bronze that is screwed to the slab. */
 const NAME_PLATE = paint('#5a5340', { roughness: 0.5, metalness: 0.4 });
@@ -53,12 +58,29 @@ function raiseHind() {
   build.obstruct(0, front, 0.5, 0.65);
 }
 
-/** «Fole» by Arne Durban: it stands in the sandpit of the playground, for children to ride on. */
+/** Where the hooves of the foal are: metres to its left and forwards from the middle. */
+const FOAL_HOOVES = [
+  [-0.088, 0.368],
+  [0.088, 0.413],
+  [-0.088, -0.421],
+  [0.088, -0.231],
+];
+
+/**
+ * «Fole» by Arne Durban: it stands in the sandpit of the playground, for children to ride on. There is no plinth,
+ * only a round lump of stone under each hoof.
+ */
 function raiseFoal() {
   const { build, box } = startHouse('HORTEN-390');
   const [x, y, angle, , , base] = box;
-  build.box(0.5, 0.6, 1.05, PALE_SLAB, 0, -0.44, 0.05);
-  raiseFigure('foal', [x, y, base + 0.16], angle, 1, RIDDEN_BRONZE);
+  // the sand lies a little above the ground
+  const sand = groundHeight(x, y) - base + 0.06;
+  const top = sand + 0.065;
+  for (const [X, Z] of FOAL_HOOVES) {
+    const lump = new THREE.SphereGeometry(0.1, 14, 6, 0, Math.PI * 2, 0, Math.PI / 2).scale(0.9, 1.2, 1);
+    build.add(lump, HOOF_STONE, X, top - 0.116, Z, 0, X * 9 + Z * 5);
+  }
+  raiseFigure('foal', [x, y, base + top], angle, 1, RIDDEN_BRONZE);
   build.obstruct(0, 0, 0.3, 0.55);
 }
 
