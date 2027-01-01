@@ -241,7 +241,9 @@ export default async function ({ pilot, check }) {
 
   // the grass grows along both sides of every road at Skoppum, so these lines are the middle of the roads
   const inTheWay = [];
-  for (const { line } of DATA['skoppum-land'].verges.filter(({ bothSides }) => bothSides))
+  for (const { line } of DATA['skoppum-land'].verges.filter(
+    ({ bothSides, plants }) => bothSides && plants != 'rough', // the rough grass is along the brook
+  ))
     for (const [x, y] of line)
       if (!isTraffic(x, y) && !pilot.isFree(x, y)) inTheWay.push(`${Math.round(x)},${Math.round(y)}`);
   check('the roads of Skoppum are clear', !inTheWay.length, inTheWay.join(' '));
