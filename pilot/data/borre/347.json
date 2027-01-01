@@ -1,0 +1,68 @@
+{
+  "id": "BORRE-347",
+  "title": "Langgrunnveien 20",
+  "facts": [
+    "Huset ligger med langsiden mot Langgrunnveien, omtrent 12 × 8,5 m. Skyggen viser et høyt tak",
+    "En bred innkjørsel går inn på hver side, og foran huset er det plen",
+    "Bak huset går det et steingjerde eller en jordkant mot åkeren"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Kartverkets adresseregister, høydedata og dagens kart: adresse, plass og høyde",
+    "Hortenleksikon, «Langgrunn veien», Jan Ingar Hansen, https://hortenleksikon.min-sky.org/artikkel/langgrunn-veien"
+  ],
+  "missing": [
+    "Når huset ble bygd, og hvem som bodde her i 1964",
+    "Vegger, farger, dører og vinduer er antatt. Ingen skråfoto vi har funnet viser huset"
+  ],
+  "basis": "map",
+  "colours": "Fargene på veggene er antatt. Takene er tegnet grå, siden flyfotoet er i svart-hvitt",
+  "address": "Langgrunnveien 20",
+  "property": "19/115",
+  "buildings": [
+    {
+      "box": [687.1, 982.2, 0.043, 12, 8.4, 5, 8.4],
+      "shape": "gable",
+      "wall": "#c6c6bf",
+      "roof": "#98948d",
+      "base": 24.36,
+      "parts": {
+        "plinth": 0.55,
+        "plinthColour": "#b3aea4",
+        "chimneys": [[1.5, 0, "brick"]]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.15, 1.4, 1.15, 1.3],
+          ["D", 0.5, 0.55, 0.95, 2.05],
+          ["F", 0.85, 1.4, 1.15, 1.3]
+        ],
+        "l-1": [
+          ["G", 0.25, 1.4, 2.2, 1.35],
+          ["F", 0.55, 1.4, 1.15, 1.3],
+          ["F", 0.82, 1.4, 1.15, 1.3],
+          ["K", 0.15, 0.12, 0.8, 0.4],
+          ["K", 0.5, 0.12, 0.8, 0.4]
+        ],
+        "g1": [
+          ["F", 0.27, 1.4, 1.15, 1.3],
+          ["F", 0.73, 1.4, 1.15, 1.3],
+          ["F", 0.35, 3.75, 1, 1.15],
+          ["F", 0.65, 3.75, 1, 1.15]
+        ],
+        "g-1": [
+          ["F", 0.27, 1.4, 1.15, 1.3],
+          ["F", 0.73, 1.4, 1.15, 1.3],
+          ["F", 0.35, 3.75, 1, 1.15],
+          ["F", 0.65, 3.75, 1, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "bushes": [
+      ["bush", 681, 972, 1.4],
+      ["bush", 693, 972, 1.4]
+    ]
+  }
+}
