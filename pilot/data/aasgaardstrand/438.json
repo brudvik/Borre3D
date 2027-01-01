@@ -1,0 +1,128 @@
+{
+  "id": "AASGAARDSTRAND-438",
+  "title": "Den store låven på Åsgården",
+  "facts": [
+    "Kjempestor låve med teglrødt tak, skåret skrått av i gavlen. Nederst er den av betong, så kommer et belte av rød murstein, og øverst brune bord med små, hvite vinduer i rekke",
+    "Mot nord, der bakken faller, er det åpne rom mellom søyler i kjelleren. En lavere fløy går vestover",
+    "Gårdsbruket på Åsgården ble solgt til skipsreder Leif Høegh i 1957. Kyr beitet på jordene i 1960 og 1963, og da høyet skulle inn i juli 1963, sto en oransje høyblåser ved veggen",
+    "Det var snakk om golfbane på jordene her i 1950-årene, og om ei jernbanelinje med egen stasjon ved hotellet. Ingen av delene ble noe av"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002682 og 002683",
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115598 og 115599",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Sandefjords Blad 3. august 1957, om at hotellet ble avviklet (nb.no)",
+    "Tønsbergs Blad 11. juli 1966, om golfbanen (nb.no)",
+    "Jarlsberg 24. mai 1951, om jernbanen (nb.no)"
+  ],
+  "missing": [
+    "Når låven ble bygd",
+    "Hvem som forpaktet eller styrte gården i 1964",
+    "Veggene mot vest og nord, og fløyen mot vest. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [-476.2, -3171, 1.49, 42, 17, 7.8, 13.4],
+      "shape": "gable",
+      "wall": "#7b6647",
+      "roof": "#a8684e",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 1.6,
+        "plinthColour": "#b5b1a6",
+        "halfHip": 0.34,
+        "lower": {
+          "to": 3.6,
+          "colour": "#9a5540",
+          "kind": 3
+        },
+        "chimneys": [
+          [-16, 0, "zinc"],
+          [-11, 0, "zinc"]
+        ],
+        "boarded": true
+      },
+      "walls": {
+        "l1": [
+          ["k", 0.05, 6.5, 0.7, 0.9, "#e6e2d6"],
+          ["k", 0.111, 6.5, 0.7, 0.9, "#e6e2d6"],
+          ["k", 0.171, 6.5, 0.7, 0.9, "#e6e2d6"],
+          ["k", 0.231, 6.5, 0.7, 0.9, "#e6e2d6"],
+          ["k", 0.292, 6.5, 0.7, 0.9, "#e6e2d6"],
+          ["k", 0.352, 6.5, 0.7, 0.9, "#e6e2d6"],
+          ["k", 0.413, 6.5, 0.7, 0.9, "#e6e2d6"],
+          ["k", 0.473, 6.5, 0.7, 0.9, "#e6e2d6"],
+          ["k", 0.534, 6.5, 0.7, 0.9, "#e6e2d6"],
+          ["k", 0.595, 6.5, 0.7, 0.9, "#e6e2d6"],
+          ["k", 0.655, 6.5, 0.7, 0.9, "#e6e2d6"],
+          ["k", 0.716, 6.5, 0.7, 0.9, "#e6e2d6"],
+          ["k", 0.776, 6.5, 0.7, 0.9, "#e6e2d6"],
+          ["k", 0.837, 6.5, 0.7, 0.9, "#e6e2d6"],
+          ["k", 0.897, 6.5, 0.7, 0.9, "#e6e2d6"],
+          ["k", 0.958, 6.5, 0.7, 0.9, "#e6e2d6"],
+          ["k", 0.05, 2.3, 1.1, 0.7, "#e6e2d6"],
+          ["k", 0.11, 2.3, 1.1, 0.7, "#e6e2d6"],
+          ["k", 0.17, 2.3, 1.1, 0.7, "#e6e2d6"],
+          ["k", 0.23, 2.3, 1.1, 0.7, "#e6e2d6"],
+          ["X", 0.32, 1.7, 1.6, 2.4, "#7f9090"],
+          ["O", 0.66, -1.2, 2, 1.7],
+          ["O", 0.73, -1.2, 2, 1.7],
+          ["O", 0.8, -1.2, 2, 1.7],
+          ["O", 0.87, -1.2, 2, 1.7],
+          ["O", 0.94, -1.2, 2, 1.7]
+        ],
+        "l-1": [
+          ["L", 0.3, 0.1, 3.4, 3.4, "#5f4f38"],
+          ["L", 0.7, 0.1, 3.4, 3.4, "#5f4f38"]
+        ],
+        "g1": [
+          ["k", 0.18, 5, 0.9, 0.9, "#e6e2d6"],
+          ["k", 0.4, 5, 0.9, 0.9, "#e6e2d6"],
+          ["k", 0.62, 5, 0.9, 0.9, "#e6e2d6"],
+          ["k", 0.84, 5, 0.9, 0.9, "#e6e2d6"]
+        ],
+        "g-1": [
+          ["k", 0.16, 2.3, 1.1, 0.8, "#e6e2d6"],
+          ["k", 0.39, 2.3, 1.1, 0.8, "#e6e2d6"],
+          ["k", 0.62, 2.3, 1.1, 0.8, "#e6e2d6"],
+          ["k", 0.85, 2.3, 1.1, 0.8, "#e6e2d6"],
+          ["k", 0.18, 5, 0.9, 0.9, "#e6e2d6"],
+          ["k", 0.4, 5, 0.9, 0.9, "#e6e2d6"],
+          ["k", 0.62, 5, 0.9, 0.9, "#e6e2d6"],
+          ["k", 0.84, 5, 0.9, 0.9, "#e6e2d6"],
+          ["F", 0.5, 8.2, 1.8, 1]
+        ]
+      }
+    },
+    {
+      "box": [-492, -3151.6, -0.08, 17, 11, 5.6, 10.4],
+      "shape": "gable",
+      "wall": "#7b6647",
+      "roof": "#a8684e",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.9,
+        "plinthColour": "#b5b1a6",
+        "halfHip": 0.3,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.35, 0.1, 3.4, 3.2, "#5f4f38"],
+          ["k", 0.75, 3.6, 0.8, 0.9, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": [
+          ["k", 0.3, 3.6, 0.8, 0.9, "#e6e2d6"],
+          ["k", 0.7, 3.6, 0.8, 0.9, "#e6e2d6"]
+        ]
+      }
+    }
+  ]
+}
