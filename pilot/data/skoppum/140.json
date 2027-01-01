@@ -1,0 +1,53 @@
+{
+  "id": "SKOPPUM-140",
+  "title": "Bygning ved Vikveien",
+  "facts": [
+    "Et stort bygg tett inntil Vikveien, midt mellom Sande bruk og Østre Sande. Taket er mørkt mot veien og lyst mot jordet, slik et saltak blir i morgensola",
+    "Hva bygget ble brukt til, vet vi ikke. Her er det tegnet som et uthus",
+    "Målt opp på et loddrett flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+  ],
+  "sources": ["Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage"],
+  "missing": [
+    "Hva bygget ble brukt til",
+    "Når det ble bygd og revet",
+    "Vegger, dører og farger. De er antatt"
+  ],
+  "basis": "map",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "buildings": [
+    {
+      "box": [-1576.8, 763.7, 1.79, 19, 12, 4, 8.1],
+      "shape": "gable",
+      "wall": "#7a4a42",
+      "roof": "#96705f",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.38, 0.1, 3.2, 3.2, "#5f554c"],
+          ["L", 0.75, 0.1, 2.8, 2.9, "#5f554c"]
+        ],
+        "l-1": [
+          ["L", 0.51, 0.1, 3.2, 3.2, "#5f554c"],
+          ["k", 0.1, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.2, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.85, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ],
+        "g1": [
+          ["k", 0.5, 5.4, 0.8, 1, "#e6e2d6"],
+          ["L", 0.5, 0.1, 2.8, 2.9, "#5f554c"]
+        ],
+        "g-1": [
+          ["k", 0.5, 5.4, 0.8, 1, "#e6e2d6"],
+          ["k", 0.25, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.75, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ]
+      }
+    }
+  ]
+}
