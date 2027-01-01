@@ -1,0 +1,86 @@
+{
+  "id": "AASGAARDSTRAND-428",
+  "title": "Hvitt hus bak bjørkene",
+  "facts": [
+    "Hvitt hus med grått tegltak og to piper, på nordsiden av veien bak en stor lønn og tre høye bjørker. Mot øst er det en liten veranda bak blomstrende busker",
+    "I enga foran gikk steingarden og strømlinja, og kyrne på Åsgården beitet like ved"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002685",
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115601",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Mads vei 2B",
+  "property": "2/539",
+  "buildings": [
+    {
+      "box": [-604.6, -3463.8, -0.2, 12.4, 9, 3.5, 7],
+      "shape": "gable",
+      "wall": "#e9e8e0",
+      "roof": "#8f8a86",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [
+          [-0.6, 0, "brick"],
+          [2.6, 0, "dark"]
+        ],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -0.6,
+            "to": 3.8,
+            "out": 2,
+            "high": 2.9,
+            "low": 2.5,
+            "roof": "lean",
+            "features": [
+              ["F", 0.3, 1, 1, 1.2],
+              ["F", 0.7, 1, 1, 1.2]
+            ]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.16, 1.2, 1.1, 1.3],
+          ["D", 0.44, 0.3, 0.95, 2.05, "#a8763c"],
+          ["F", 0.72, 1.2, 1.1, 1.3]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1, 1.3],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", -619, -3466, 13],
+      ["birch", -612, -3450, 14],
+      ["birch", -604, -3448, 13],
+      ["birch", -596, -3452, 14],
+      ["appleInBloom", -593, -3466, 5]
+    ]
+  }
+}
