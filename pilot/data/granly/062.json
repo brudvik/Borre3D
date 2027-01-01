@@ -1,0 +1,113 @@
+{
+  "id": "GRANLY-062",
+  "title": "Tveitenveien 45, hvitt hus med stor ark og hvit mur",
+  "facts": [
+    "Hvitt hus med grått tak og en bred ark med balkong mot gata. En trapp går opp til en liten terrasse foran døra i gavlen",
+    "Hele tomta er omgitt av en lav, hvit mur. Flaggstanga sto midt i hagen, mellom unge frukttrær"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002605_HULL1",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Tveitenveien 45",
+  "property": "20/265",
+  "buildings": [
+    {
+      "box": [469.2, 1334.7, 1.66, 10.6, 9, 4, 7.4],
+      "shape": "gable",
+      "wall": "#e9e8e0",
+      "roof": "#a9a69b",
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [[-1, 0, "brick"]],
+        "dormers": [
+          {
+            "at": 2,
+            "width": 5,
+            "sill": 4.2,
+            "eave": 6.2,
+            "ridge": 6.9,
+            "shape": "lean",
+            "features": [
+              ["G", 0.35, 4.5, 1.6, 1.3],
+              ["F", 0.75, 4.5, 1, 1.3]
+            ]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -1.6,
+            "to": 4,
+            "out": 1.8,
+            "high": 0.9,
+            "low": 0.9,
+            "roof": "deck",
+            "back": true,
+            "parapet": "#eceae0",
+            "steps": true
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.22, 1.3, 1.7, 1.25],
+          ["G", 0.7, 1.2, 2.2, 1.4]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.27, 1.4, 1.2, 1.3],
+          ["D", 0.72, 0.6, 0.95, 2.05, "#a8713a"],
+          ["F", 0.35, 4, 1.15, 1.25],
+          ["F", 0.65, 4, 1.15, 1.25]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[464.4, 1319.4, 8]],
+    "fences": [
+      [
+        [
+          [484.4, 1341.6],
+          [453.4, 1342.6],
+          [457, 1308.4],
+          [487.6, 1310],
+          [485.8, 1331]
+        ],
+        "masonry",
+        0.7
+      ]
+    ],
+    "trees": [
+      ["apple", 460.0, 1313, 2.4],
+      ["apple", 465.4, 1313, 2.4],
+      ["apple", 470.8, 1313, 2.4],
+      ["apple", 476.2, 1313, 2.4],
+      ["apple", 481.6, 1313, 2.4],
+      ["apple", 460.0, 1318, 2.4],
+      ["apple", 465.4, 1318, 2.4],
+      ["apple", 470.8, 1318, 2.4],
+      ["apple", 476.2, 1318, 2.4]
+    ]
+  }
+}
