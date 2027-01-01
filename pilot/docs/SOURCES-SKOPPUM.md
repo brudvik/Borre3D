@@ -117,11 +117,14 @@ Norges handelskalender 1964/65, page 1262, has a list for Skoppum. The address b
   moisture. Where each thing stood, and how the machines looked, is assumed. The pond no longer drove the mill.
 - **How long the mill ran**: the book says until 1971, but Tønsbergs Blad of 29 July and 12 August 1971 tells of a new
   silo and a dryer for 450 000 kroner, and that the mill ground all the year. The card therefore gives no last year.
-- **Sande sag** (SKOPPUM-095): the long mill building, the two sheds, the dwelling and the rows of stacks lie in the
-  photo of 1964. That the long, narrow sheds were for drying planks, how high the stacks were, and all walls, are
-  assumed. That it was a sawmill until late in the 1960s is from the book.
-- By the mill and south of it, today's photo hid the one of 1964 on norgeibilder.no. The ground there follows a coarser
-  copy of the same photo, and so does the road to the mill, past the stacks of the sawmill.
+- **Sande sag** (SKOPPUM-095, `src/skoppum/lumber*.js`): ten buildings, over fifty stacks of planks, leaning planks and
+  heaps of logs are measured in the photo of 1964, and the heights of the stacks from their shadows. The silo for
+  shavings is known from an advertisement (Tønsbergs Blad, 14 August 1959). A tall, narrow shadow, a pipe and a light
+  heap show where it stood. All walls are assumed. That it was a sawmill until late in the 1960s is from the book.
+- **The underpass at Sande sag**: in the photo of 1964 the road to the mill ran west of the sawmill and below the
+  railway. It is filled in today. How deep the road went, and the walls, are assumed from the other two underpasses.
+- By the mill, today's photo hid the one of 1964 on norgeibilder.no. The ground there follows a coarser copy of the
+  same photo.
 
 ## Along the roads
 
