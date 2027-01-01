@@ -4,7 +4,7 @@
   "facts": [
     "Hvitt trehus med rødbrunt tak, to takoppbygg og en grønngul inngangsdør på gavlen",
     "Klippede hekker sto langs veien ned mot planovergangen",
-    "Garasjen mot sør er ikke med på fotoet fra 1960, men sees i flyfotoet fra 1964",
+    "Garasjen mot sør kom etter 1960. På fotoet fra 1960 er det hage der, og i flyfotoet fra mai 1964 ligger det et lavt bygg på omtrent 10 x 5,6 m med lyst, flatt tak. Portene mot Halvdan Svartes gate er antatt",
     "Målt i fotoene er huset omtrent 10,8 x 9,3 m, og mønet ligger 7,6 m over bakken"
   ],
   "sources": [
@@ -63,16 +63,21 @@
       }
     },
     {
-      "box": [1180, 1926.6, 1.1, 5.6, 3.6, 2.2, 2.9],
-      "shape": "gable",
+      "box": [1180.2, 1925.2, -0.52, 10, 5.6, 2.3, 2.5],
+      "shape": "flat",
       "wall": "#d9d5c8",
-      "roof": "#b4b1a6",
+      "roof": "#d6d3c9",
       "isOutbuilding": true,
       "parts": {
-        "plainGables": true,
         "chimneys": []
       },
-      "walls": {}
+      "walls": {
+        "g1": [
+          ["G2", 0.28, 0.1, 2.3, 2],
+          ["G2", 0.72, 0.1, 2.3, 2]
+        ]
+      },
+      "from": "1964-05-18"
     }
   ],
   "garden": {
@@ -106,7 +111,8 @@
         1.4,
         1.5
       ]
-    ]
+    ],
+    "gone": [[1225.5, 1962.5]]
   },
   "replaces": [
     [1172.0, 1945.1],
