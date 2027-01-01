@@ -1,0 +1,69 @@
+{
+  "id": "OYENE-091",
+  "title": "Magasinet over sørveien",
+  "facts": [
+    "Et langt hus med lyst tak høyt over stranda på vestsida",
+    "Taket stikker langt ut i nord, over en lasteplass",
+    "Øya var stengt område for marinen, med miner, torpedoer og sprengstoff. Mange av skurene kom i 1890-årene, og flere under første og andre verdenskrig"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "Wikipedia, «Østøya» (https://no.wikipedia.org/wiki/%C3%98st%C3%B8ya): hva øya ble brukt til"
+  ],
+  "missing": [
+    "Hva huset ble brukt til i 1964, og når det ble bygd",
+    "Vinduene og dørene. Flyfotoet viser bare taket"
+  ],
+  "basis": "photo",
+  "colours": "Rødmalt treverk og lyst tak. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [1424.2, 6480.4, 1.501, 30, 14.4, 4.4, 6.5],
+      "shape": "gable",
+      "wall": "#7f3029",
+      "roof": "#85867f",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "roofKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.14, 2.2, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.284, 2.2, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.428, 2.2, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.572, 2.2, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.716, 2.2, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.86, 2.2, 0.9, 0.8, "#e2ddd0"],
+          ["L", 0.5, 0.05, 2.2, 2.3, "#4a2722"]
+        ],
+        "l-1": [
+          ["T", 0.14, 2.2, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.284, 2.2, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.428, 2.2, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.572, 2.2, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.716, 2.2, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.86, 2.2, 0.9, 0.8, "#e2ddd0"]
+        ],
+        "g1": [["L", 0.5, 0.05, 2.6, 2.5, "#4a2722"]],
+        "g-1": [],
+        "trim": "#e2ddd0"
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [1433.1, 6461.7],
+        [1435.6, 6497.6],
+        [1415.3, 6499.1],
+        [1412.8, 6463.2]
+      ]
+    ]
+  }
+}
