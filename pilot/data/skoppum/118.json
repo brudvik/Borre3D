@@ -1,0 +1,175 @@
+{
+  "id": "SKOPPUM-118",
+  "title": "Ulfsten",
+  "facts": [
+    "Hvitt hus med høy grunnmur. Midt på fronten sitter en innebygd veranda med mange ruter, og over den en utskåret gavl",
+    "Bak huset ligger et langt, lavt skur i flere deler, med lyst tak. Lenger øst sto en toetasjes, mørk bygning av stående bord i 1956. I 1964 ser den ut til å være halvveis revet, så den er bygd lavere her",
+    "Skogen på Skoppumåsen står som en vegg rett bak tunet"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 17. september 1956 (Nasjonalbiblioteket, falt i det fri), nr. 104667",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets stedsnavnregister: navnet Vestre Solberg",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Hvem som bodde der i 1964", "Når husene ble bygd", "Hva den mørke bygningen ble brukt til"],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Vikveien 415",
+  "property": "37/37",
+  "buildings": [
+    {
+      "box": [-2200.2, 2071.6, 0.08, 12.6, 9.4, 3.9, 7.4],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#93604c",
+      "isOld": true,
+      "parts": {
+        "plinth": 1,
+        "chimneys": [[1.6, 0, "brick"]],
+        "wings": [
+          {
+            "from": -2.2,
+            "to": 2.2,
+            "out": 1.7,
+            "eave": 5.2,
+            "ridge": 7.2,
+            "features": [
+              ["F", 0.2, 1.5, 0.8, 1.7],
+              ["F", 0.4, 1.5, 0.8, 1.7],
+              ["F", 0.6, 1.5, 0.8, 1.7],
+              ["F", 0.8, 1.5, 0.8, 1.7],
+              ["F", 0.5, 4.3, 1.8, 1.5]
+            ]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.12, 1.5, 0.9, 1.5],
+          ["F", 0.24, 1.5, 0.9, 1.5],
+          ["F", 0.76, 1.5, 0.9, 1.5],
+          ["F", 0.88, 1.5, 0.9, 1.5]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.5, 1.15, 1.25],
+          ["F", 0.8, 1.5, 1.15, 1.25],
+          ["D", 0.5, 0.5, 0.95, 2.05, "#7a5632"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.5, 1.15, 1.25],
+          ["F", 0.7, 1.5, 1.15, 1.25],
+          ["F", 0.5, 4.6, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.5, 1.15, 1.25],
+          ["F", 0.7, 1.5, 1.15, 1.25],
+          ["F", 0.5, 4.6, 1.15, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-2202.8, 2107.6, -0.04, 23, 7, 2.7, 4.4],
+      "shape": "gable",
+      "wall": "#8a3436",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.2,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.12, 0.1, 2.4, 2.2, "#6c2b2e"],
+          ["L", 0.28, 0.1, 2.4, 2.2, "#6c2b2e"],
+          ["k", 0.45, 1.1, 0.8, 0.7, "#e6e2d6"],
+          ["L", 0.62, 0.1, 2.4, 2.2, "#6c2b2e"],
+          ["D", 0.85, 0.05, 1, 2.05, "#6c2b2e"]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-2181.3, 2106.6, -0.04, 10, 6, 2.8, 4.8],
+      "shape": "gable",
+      "wall": "#857a6c",
+      "roof": "#9c7a6a",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.35, 0.05, 2.3, 2.1, "#5f554c"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-2173.7, 2089.4, 0.2, 10, 6, 3, 5.0],
+      "shape": "gable",
+      "wall": "#6b6562",
+      "roof": "#9c7a6a",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.35, 0.05, 2.3, 2.1, "#5f554c"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "beds": [
+      [
+        [
+          [-2205, 2062],
+          [-2205, 2057]
+        ],
+        1.6
+      ],
+      [
+        [
+          [-2195, 2062],
+          [-2195, 2057]
+        ],
+        1.6
+      ]
+    ],
+    "trees": [
+      ["broadleaf", -2215, 2060, 10],
+      ["broadleaf", -2182, 2096, 10],
+      ["apple", -2188, 2063, 5]
+    ],
+    "site": {
+      "planks": [[-2178, 2080, 0.3, 6, 1.2, 0.8]]
+    }
+  },
+  "replaces": [
+    [-2202, 2107.3],
+    [-2179.5, 2106.7],
+    [-2175, 2088],
+    [-2198.8, 2073.4]
+  ]
+}
