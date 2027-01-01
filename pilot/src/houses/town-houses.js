@@ -12,6 +12,7 @@ import { buildGranly } from '../granly/granly.js';
 import { buildIslands } from '../islands/islands.js';
 import { buildNavalBase } from '../karljohansvern/naval-base.js';
 import { buildLanggrunn } from '../langgrunn/langgrunn.js';
+import { buildSkoppum } from '../skoppum/skoppum.js';
 import { buildTownLandmarks } from '../landmarks/town-landmarks.js';
 import { buildSimpleHouses } from './distant-houses.js';
 import { ROOF_COLOURS, WALL_COLOURS, flushSharedTiles, sharedTileKey } from './house-types.js';
@@ -81,6 +82,7 @@ export function buildTown() {
   buildSemb();
   buildLanggrunn();
   buildGranly();
+  buildSkoppum();
   buildNavalBase();
   buildIslands();
   const middles = new Map();

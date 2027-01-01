@@ -102,8 +102,16 @@ Norges handelskalender 1964/65, page 1262, has a list for Skoppum. The address b
 
 - **Sandedammen** lies in the photo of 1964 with its two dams and an islet. The laser heights show the empty bed and the
   banks of today. The level of the water, 21.5 metres above the sea, is read off the banks and may be half a metre off.
-- **Sande mølle** (SKOPPUM-091) is drawn after a photo from the side of 3 September 1956. In 1964 the roofs were light, as
-  if new. The mill ran until 1971, says the book.
+- **Sande mølle** (SKOPPUM-091, `src/skoppum/mill*.js`) is drawn after Widerøe's 103139 of 3 September 1956, with the
+  camera found from five points on the mill, Skoppum gård and the railway. Heights fit within about half a metre: the
+  floor by the platform 22.0 metres above the sea, the loft 26.4, the eaves 28.1, the ridge 32.8 and the top of the
+  tower 37.3. In 1964 the roofs were light, as if new. The west and the north side are in no photo.
+- **The rooms of the mill** follow «Travle dager på Sande Mølle» (Gjengangeren, 18 September 1953, pages 2–3): three
+  stones for feed along one wall, two double roller mills below hoppers from the loft, pipes of glass, enclosed
+  elevators, the sieve with silk, stacks of sacks, the leaning mill stone, the scale and the bell-shaped apparatus for
+  moisture. Where each thing stood, and how the machines looked, is assumed. The pond no longer drove the mill.
+- **How long the mill ran**: the book says until 1971, but Tønsbergs Blad of 29 July and 12 August 1971 tells of a new
+  silo and a dryer for 450 000 kroner, and that the mill ground all the year. The card therefore gives no last year.
 - **Sande sag** (SKOPPUM-095): the long mill building, the two sheds, the dwelling and the rows of stacks lie in the
   photo of 1964. That the long, narrow sheds were for drying planks, how high the stacks were, and all walls, are
   assumed. That it was a sawmill until late in the 1960s is from the book.

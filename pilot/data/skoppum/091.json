@@ -2,95 +2,45 @@
   "id": "SKOPPUM-091",
   "title": "Sande mølle",
   "facts": [
-    "Kornmølla ved Sandedammen, i drift til 1971. Bygdeboka forteller om både mølle og sagbruk her",
-    "Møllen sto i handelskalenderen for 1964, drevet av familien Hansen Sande",
-    "I 1956 var den et mørkt trehus i tre etasjer med tårn, stor pipe og et tak på søyler over lasterampen",
-    "Vannet kom fra demningen rett bak huset. I 1964 var takene nye og lyse"
+    "Kornmølla ved Sandedammen, drevet av familien Hansen Sande. Gå gjerne inn fra lasterampen, og opp på loftet",
+    "Høsten 1953 kom bønder fra Borre, Nykirke, Undrumsdal, Våle, Slagen og Barkåker hit. Tre steiner malte fôr langs den ene veggen, og to doble valsestoler malte mel under svære trakter fra loftet",
+    "Dammen drev ikke mølla lenger i 1953, og var nesten grodd igjen av grønne planter. En gammel møllestein på 1200 kilo sto lent mot veggen",
+    "Korntørka i tårnet kom i 1953, med oljefyring og en silo på åtte meter. I 1956 tørket den 14 tonn i døgnet, og en ny rensemaskin tok tolv tonn i timen",
+    "Høsten 1963 ble både mølla og tørka utvidet. I 1971 fikk den ny silo og malte fortsatt hele året"
   ],
   "sources": [
-    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
-    "Skråfoto fra Widerøe, 3. september 1956 (103139, Nasjonalbiblioteket, falt i det fri)",
-    "Bygdeboka «Skoppum fram til 1970» (lest, ikke gjengitt)",
-    "Grunnflate fra dagens kart (© OpenStreetMap contributors)",
-    "Norges handelskalender 1964/65, s. 1262 (Nasjonalbiblioteket)"
+    "Gjengangeren 18. september 1953, s. 2–3: «Travle dager på Sande Mølle» (lest, ikke gjengitt)",
+    "Skråfoto fra Widerøe, 3. september 1956 (103139, Nasjonalbiblioteket, falt i det fri): alt utvendig mot øst og sør",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): takene, skuret, demningen og tunet",
+    "Gjengangeren 20. og 26. september 1956, og Tønsbergs Blad 14. september 1956: tørka og rensemaskinen",
+    "Jarlsberg 8. oktober 1963: utvidelsen. Tønsbergs Blad 29. juli og 12. august 1971: den nye siloen",
+    "Bygdeboka «Skoppum fram til 1970» (lest, ikke gjengitt), og Norges handelskalender 1964/65, s. 1262"
   ],
-  "missing": ["Hva som sto inne i mølla", "Veggene mot vest og nord"],
-  "basis": "photo",
+  "missing": [
+    "Hvordan maskinene så ut, og hvor de sto. Artikkelen fra 1953 forteller hva som var der, men plassen, dørene, trappa og fargene inne er antatt",
+    "Veggene mot vest og nord, og de fire siloene på 40 tonn som sto utenfor veggen i 1953. De er ikke å se på bildene",
+    "Hva som ble bygd i 1963. Hva som drev maskinene etter vannet, er også ukjent. Her er det en elektrisk motor"
+  ],
+  "basis": "drawn",
   "colours": "Mørkt rødt med hvite vinduer",
   "buildings": [
     {
-      "box": [-2207.8, 618, -0.052, 14.4, 12.4, 7.6, 11.8],
+      "box": [-2207.8, 618, -0.052, 14.4, 12.4, 6.1, 10.8],
+      "base": 22,
       "shape": "gable",
       "wall": "#5e2f2b",
-      "roof": "#aca9a1",
+      "roof": "#aeaba3",
       "isOld": true,
-      "parts": {
-        "boarded": true,
-        "plinth": 1,
-        "chimneys": [],
-        "annexes": [
-          {
-            "face": "l",
-            "from": -5.4,
-            "to": 5.8,
-            "out": 5,
-            "high": 5.2,
-            "low": 4.2,
-            "roof": "lean",
-            "open": "posts",
-            "roofColour": "#aca9a1",
-            "features": []
-          }
-        ]
-      },
-      "walls": {
-        "g1": [
-          ["T", 0.36, 1.3, 1.1, 1.6],
-          ["T", 0.66, 1.3, 1.1, 1.6],
-          ["T", 0.36, 4.4, 1.1, 1.6],
-          ["T", 0.66, 4.4, 1.1, 1.6],
-          ["T", 0.36, 7.8, 1.1, 1.6],
-          ["T", 0.66, 7.8, 1.1, 1.6]
-        ],
-        "l1": [
-          ["L", 0.3, 0.9, 2.2, 2.4],
-          ["D", 0.6, 0.9],
-          ["T", 0.82, 1.3, 1, 1.5],
-          ["T", 0.2, 5.6, 1, 1.4],
-          ["T", 0.5, 5.6, 1, 1.4],
-          ["T", 0.8, 5.6, 1, 1.4]
-        ],
-        "l-1": [
-          ["T", 0.2, 1.3, 1, 1.5],
-          ["T", 0.5, 1.3, 1, 1.5],
-          ["T", 0.8, 1.3, 1, 1.5],
-          ["T", 0.2, 4.6, 1, 1.5],
-          ["T", 0.5, 4.6, 1, 1.5],
-          ["T", 0.8, 4.6, 1, 1.5]
-        ],
-        "g-1": []
-      }
+      "drawn": true,
+      "walkIn": true
     },
     {
-      "box": [-2218.4, 617.4, 1.518, 7, 5.8, 13.6, 15],
-      "shape": "lean",
-      "wall": "#8c867b",
-      "roof": "#5f5a54",
-      "isOld": true,
-      "parts": { "boarded": true, "plinth": 1, "chimneys": [[2, -1.4, "white"]] },
-      "walls": {
-        "l1": [["F", 0.5, 12, 0.8, 0.8]],
-        "g-1": [
-          ["F", 0.5, 11.6, 0.8, 1],
-          ["T", 0.5, 5, 1, 1.4]
-        ],
-        "l-1": [
-          ["T", 0.3, 5, 1, 1.4],
-          ["T", 0.7, 5, 1, 1.4],
-          ["D", 0.5, 0.9]
-        ],
-        "g1": [["T", 0.5, 5, 1, 1.4]]
-      }
+      "box": [-2217.95, 617.3, 1.519, 8.6, 5.5, 13.3, 15.3],
+      "base": 22,
+      "shape": "gable",
+      "wall": "#a39c8e",
+      "roof": "#85817a",
+      "drawn": true
     },
     {
       "box": [-2216.4, 570.2, 1.292, 17.2, 13, 4.8, 8.6],
@@ -98,7 +48,10 @@
       "wall": "#6e2f2c",
       "roof": "#80503f",
       "isOutbuilding": true,
-      "parts": { "plinth": 0.6, "chimneys": [] },
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": []
+      },
       "walls": {
         "l1": [
           ["L", 0.3, 0.1, 3, 3],
