@@ -1,0 +1,32 @@
+{
+  "id": "BORRE-368",
+  "title": "Lite uthus med lyst tak innerst i veien på Hallingstad",
+  "facts": [
+    "Et lite uthus med lyst, nesten flatt tak ved kanten av åkeren, innerst i rekka av småhus på Hallingstad"
+  ],
+  "sources": ["Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"],
+  "missing": ["Hvem som eide det, og når det ble bygd", "Bilder fra siden. Vegger, dør og farger er antatt"],
+  "basis": "map",
+  "colours": "Flyfotoet er svart-hvitt. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [161.4, -393.4, 0.94, 4.6, 3.4, 2.2, 2.6],
+      "shape": "lean",
+      "wall": "#8a8073",
+      "roof": "#dcdad2",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [["L", 0.5, 0.1, 2.2, 1.9, "#5f554c"]],
+        "g1": [],
+        "g-1": [["k", 0.5, 1.1, 0.6, 0.5, "#e6e2d6"]]
+      }
+    }
+  ]
+}
