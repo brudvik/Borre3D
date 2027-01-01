@@ -1,0 +1,57 @@
+{
+  "id": "HORTEN-587",
+  "title": "Den røde låven på Rørestrand",
+  "facts": [
+    "Stor, rød låve med rødbrunt tegltak, på tunet til Rørestrand gård. Den sto der i 1960",
+    "I flyfotoet fra 18. mai 1964 er låven borte, og tomta er planert",
+    "En annen gårdsvei går nå i bue over jordet der den gamle gikk",
+    "Målt i fotoene er huset omtrent 25,9 x 9,1 m, og mønet ligger 9,7 m over bakken"
+  ],
+  "sources": [
+    "Borreminne 1992 s. 72–76, Reidar F. Ringard: «Steinsnesminne», https://www.borreminne.com/article/79-steinsnesminne-oppvekst-i-en-kommunal-utkant",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002489",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Akkurat når låven ble revet. Datoen på kortet er den første dagen vi vet at den er borte",
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Strandveien 34",
+  "property": "19/2",
+  "buildings": [
+    {
+      "box": [1303.8, 1702.2, -0.624, 25.9, 9.1, 5.89, 9.72],
+      "shape": "gable",
+      "wall": "#6f2c3a",
+      "roof": "#765c61",
+      "parts": {
+        "plinth": 0.8,
+        "plinthColour": "#8d8880",
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["k", 0.093, 3.7, 0.8, 0.7],
+          ["G2", 0.303, 1.71, 3.81, 3.8],
+          ["k", 0.604, 4.28, 0.8, 0.7],
+          ["k", 0.763, 4.42, 0.8, 0.7],
+          ["k", 0.893, 4.58, 0.8, 0.7]
+        ],
+        "l-1": [
+          ["k", 0.907, 3.7, 0.8, 0.7],
+          ["k", 0.396, 4.28, 0.8, 0.7],
+          ["k", 0.237, 4.42, 0.8, 0.7],
+          ["k", 0.107, 4.58, 0.8, 0.7]
+        ],
+        "g1": [["F", 0.661, 4.13, 0.86, 1.24]],
+        "g-1": [["F", 0.339, 4.13, 0.86, 1.24]]
+      }
+    }
+  ],
+  "to": "1964-05-18"
+}
