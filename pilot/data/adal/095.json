@@ -1,0 +1,69 @@
+{
+  "id": "ADAL-095",
+  "title": "Hytte i skogkanten, Kimestadveien 59",
+  "facts": [
+    "En liten hytte med lyst tak i lia over jordet. En sti går fra hytta opp til utedoen og ned til kjerreveien i skogen",
+    "Hytta er målt opp på loddrett flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og stier",
+    "Kartverkets adresseregister og stedsnavnregister: dagens adresse"
+  ],
+  "missing": [
+    "Om det var hytte eller helårsbolig, og hvem som eide den",
+    "Når den ble bygd",
+    "Vegger, vinduer og farger. De er antatt"
+  ],
+  "basis": "map",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Kimestadveien 59",
+  "property": "51/19",
+  "buildings": [
+    {
+      "box": [-1655.9, -1262.9, 1.64, 6.7, 6, 2.5, 4],
+      "shape": "gable",
+      "wall": "#7a5a42",
+      "roof": "#dcdad2",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.4,
+        "boarded": true,
+        "chimneys": [[1.2, 1.6, "brick"]]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.3, 0.8, 1, 1],
+          ["F", 0.7, 0.8, 1, 1]
+        ],
+        "l-1": [
+          ["F", 0.3, 0.8, 1.2, 1.1],
+          ["F", 0.7, 0.8, 1.2, 1.1]
+        ],
+        "g1": [["F", 0.5, 0.8, 1, 1]],
+        "g-1": [
+          ["D", 0.25, 0.3, 0.95, 2, "#4f3b2c"],
+          ["F", 0.7, 0.8, 1, 1]
+        ]
+      }
+    },
+    {
+      "box": [-1665.6, -1251.7, 1.6, 2.5, 1.6, 2, 2.4],
+      "shape": "lean",
+      "wall": "#7a5a42",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [["D", 0.5, 0.05, 0.8, 2.05, "#5f554c"]]
+      }
+    }
+  ]
+}
