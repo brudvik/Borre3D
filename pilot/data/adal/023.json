@@ -1,0 +1,100 @@
+{
+  "id": "ADAL-023",
+  "title": "Hus med stor kjøkkenhage",
+  "facts": [
+    "Hus i utkanten av skogen, med en lang kjøkkenhage i rette striper helt ned til svingen der Kimestadveien snur. Uthuset står for seg selv ved veien",
+    "Husene er målt opp på loddrette flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Hvem som bodde der i 1964", "Når husene ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "basis": "map",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Kimestadveien 13",
+  "property": "7/12",
+  "buildings": [
+    {
+      "box": [-1180.6, -1795, 0, 11.8, 9.8, 3.4, 6.9],
+      "shape": "gable",
+      "wall": "#e6dfc8",
+      "roof": "#b3ada2",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-1.1, 0, "white"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 1.2, 0.95, 1.25],
+          ["F", 0.83, 1.2, 0.95, 1.25]
+        ],
+        "l-1": [],
+        "g1": [
+          ["F", 0.3, 1.2, 0.95, 1.25],
+          ["F", 0.7, 1.2, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 0.95, 1.25],
+          ["F", 0.72, 1.2, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-1178.5, -1779.4, 0, 8.4, 5.4, 2.4, 4.2],
+      "shape": "gable",
+      "wall": "#8a3436",
+      "roof": "#a5a097",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.35, 0.05, 2.3, 2.1, "#6c2b2e"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "beds": [
+      [
+        [
+          [-1194, -1806],
+          [-1194, -1829]
+        ],
+        2
+      ],
+      [
+        [
+          [-1188.4, -1806],
+          [-1188.4, -1829]
+        ],
+        2.4
+      ],
+      [
+        [
+          [-1182.6, -1806],
+          [-1182.6, -1829]
+        ],
+        2
+      ]
+    ]
+  },
+  "replaces": [
+    [-1178.5, -1779],
+    [-1180.5, -1794]
+  ]
+}
