@@ -1,0 +1,85 @@
+{
+  "id": "HORTEN-633",
+  "title": "Snekkermesterveien 2, nytt, gult hus med terrasse",
+  "facts": [
+    "Gult hus med lysegrønt tak og en gul terrasse mot veien",
+    "Tomta rundt var bar jord i 1960, så huset må ha vært nesten nytt",
+    "Under en grønn presenning ved innkjørselen lå det trolig en båt",
+    "Huset er tegnet etter et fargefoto fra 1960 og står også på flyfotoet fra 1964",
+    "Målt i fotoene er huset omtrent 10,3 x 7,8 m, og mønet ligger 7,3 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002487",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hva som lå under presenningen er vi ikke sikre på",
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Snekkermesterveien 2",
+  "property": "19/202",
+  "buildings": [
+    {
+      "box": [1377.5, 1995.5, 0.963, 10.3, 7.8, 3.58, 7.34],
+      "shape": "gable",
+      "wall": "#bca571",
+      "roof": "#b3b19a",
+      "parts": {
+        "plinth": 0.5,
+        "annexes": [
+          {
+            "face": "g",
+            "back": true,
+            "from": -3.7,
+            "to": 3.7,
+            "out": 3,
+            "high": 1,
+            "low": 1,
+            "roof": "deck",
+            "open": true,
+            "floor": 0.9,
+            "rail": 0.7
+          }
+        ],
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.263, 1.09, 2.01, 1.27],
+          ["F", 0.735, 1.32, 1.25, 1.23]
+        ],
+        "l-1": [
+          ["G", 0.737, 1.09, 2.01, 1.27],
+          ["F", 0.265, 1.32, 1.25, 1.23]
+        ],
+        "g-1": [
+          ["F", 0.526, 4.06, 1.25, 1.5],
+          ["F", 0.277, 1.15, 1.25, 1.5],
+          ["D", 0.773, -0.51, 2.6, 3.53]
+        ],
+        "g1": [
+          ["F", 0.474, 4.06, 1.25, 1.5],
+          ["F", 0.723, 1.15, 1.25, 1.5]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "isNew": true,
+    "hedges": [
+      [
+        [
+          [1384.0, 1997.8],
+          [1379.9, 2005.5]
+        ],
+        2,
+        1.2
+      ]
+    ]
+  }
+}
