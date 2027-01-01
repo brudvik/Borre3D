@@ -1,0 +1,120 @@
+{
+  "id": "KARLJOHANSVERN-032",
+  "title": "Huset med søylene ved stranda",
+  "facts": [
+    "Et hvitt hus i halvannen etasje, rett ovenfor stranda. Midt på siden mot sjøen er det en liten gavl som hviler på søyler over inngangen",
+    "En høy flaggstang står i hagen. Den er med på både flyfotoet fra 1964 og fargebildet fra 1969",
+    "Det er grus rundt huset og gangvei gjennom hagen"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Skråfoto i farger fra Widerøe, 1969 (Nasjonalbiblioteket, falt i det fri), nr. 191467: fargene, takene og vinduene",
+    "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder"
+  ],
+  "missing": [
+    "Navnet, byggeåret og hvem som bodde her. At det var en offisersbolig, er antatt",
+    "Sidene mot vest. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Hvitt med brunt tak, som på fargebildet fra 1969",
+  "buildings": [
+    {
+      "box": [2369.6, 4662, 1.0542, 14.6, 9.8, 4, 8.2],
+      "shape": "gable",
+      "wall": "#efece2",
+      "roof": "#855a4a",
+      "parts": {
+        "chimneys": [[1.2, 0, "brick"]],
+        "wallKind": 1,
+        "plinth": 0.6,
+        "plinthColour": "#8a857b",
+        "plainGables": true,
+        "wings": [
+          {
+            "from": -2.3,
+            "to": 2.3,
+            "out": 0.02,
+            "eave": 4.4,
+            "ridge": 6.9,
+            "features": [["k", 0.5, 5.2, 1, 0.7]]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -2.3,
+            "to": 2.3,
+            "out": 2.2,
+            "high": 6.6,
+            "low": 4.3,
+            "roof": "gable",
+            "open": "posts",
+            "wall": "#efece2",
+            "roofColour": "#855a4a"
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1, 1, 1.6, "#efece2"],
+          ["T", 0.25, 1, 1, 1.6, "#efece2"],
+          ["T", 0.41, 1, 0.9, 1.7, "#efece2"],
+          ["D", 0.5, 0.3, 1.2, 2.2, "#6a5440"],
+          ["T", 0.59, 1, 0.9, 1.7, "#efece2"],
+          ["T", 0.75, 1, 1, 1.6, "#efece2"],
+          ["T", 0.88, 1, 1, 1.6, "#efece2"]
+        ],
+        "l-1": [
+          ["T", 0.1, 1, 1, 1.4, "#efece2"],
+          ["T", 0.3, 1, 1, 1.4, "#efece2"],
+          ["T", 0.5, 1, 1, 1.4, "#efece2"],
+          ["T", 0.7, 1, 1, 1.4, "#efece2"],
+          ["T", 0.9, 1, 1, 1.4, "#efece2"]
+        ],
+        "g1": [
+          ["T", 0.28, 1, 1, 1.5, "#efece2"],
+          ["T", 0.72, 1, 1, 1.5, "#efece2"],
+          ["T", 0.38, 4.3, 0.9, 1.2, "#efece2"],
+          ["T", 0.62, 4.3, 0.9, 1.2, "#efece2"]
+        ],
+        "g-1": [
+          ["T", 0.28, 1, 1, 1.5, "#efece2"],
+          ["T", 0.72, 1, 1, 1.5, "#efece2"],
+          ["T", 0.38, 4.3, 0.9, 1.2, "#efece2"],
+          ["T", 0.62, 4.3, 0.9, 1.2, "#efece2"]
+        ],
+        "trim": "#eceae0"
+      }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[2387.5, 4653.6, 12]],
+    "fences": [
+      [
+        [
+          [2356.4, 4664],
+          [2356.4, 4675],
+          [2396.6, 4673],
+          [2397, 4667]
+        ],
+        "pickets",
+        1
+      ]
+    ],
+    "hedges": [
+      [
+        [
+          [2372, 4649.4],
+          [2388, 4649.8]
+        ],
+        1,
+        0.8
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 2389, 4690, 5],
+      ["bush", 2391, 4661, 2],
+      ["bush", 2379, 4649, 2]
+    ]
+  }
+}
