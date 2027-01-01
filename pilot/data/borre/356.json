@@ -1,0 +1,53 @@
+{
+  "id": "BORRE-356",
+  "title": "Hytta midt på enga ved Birkelyveien 35",
+  "facts": [
+    "Lang, lav hytte med valmtak, omtrent 11,5 × 7 m. Den er den største hytta ved Voldestranda på flyfotoet",
+    "Voldestranda er stranda som hørte til Vold-gårdene. Her lå det spredte hytter i 1964, ute på gammel utmark og eng",
+    "Hytta står ennå, med samme grunnform"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Kartverkets adresseregister, høydedata og dagens kart: adresse, plass og høyde"
+  ],
+  "missing": [
+    "Når den ble bygd, og hvem som brukte den i 1964",
+    "Vegger, farger, dører og vinduer er antatt. Ingen skråfoto vi har funnet viser stedet"
+  ],
+  "basis": "map",
+  "colours": "Fargene er antatt, siden flyfotoet er i svart-hvitt",
+  "address": "Birkelyveien 35",
+  "property": "18/16",
+  "buildings": [
+    {
+      "box": [1000.9, 332.9, 1.507, 11.7, 6.9, 2.75, 4.9],
+      "shape": "hip",
+      "wall": "#7c4a3a",
+      "roof": "#8b8781",
+      "base": 5.59,
+      "parts": {
+        "plinth": 0.35,
+        "plinthColour": "#a8a399",
+        "wallKind": 1,
+        "plainGables": true,
+        "chimneys": [[0.3, 0, "brick"]]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.2, 0.95, 1.1, 1.1],
+          ["D", 0.5, 0.35, 0.9, 2],
+          ["F", 0.8, 0.95, 1.1, 1.1]
+        ],
+        "l-1": [
+          ["F", 0.25, 0.95, 1.1, 1.1],
+          ["F", 0.72, 0.95, 1.1, 1.1]
+        ],
+        "g1": [["F", 0.5, 0.95, 1.1, 1.1]],
+        "g-1": [["F", 0.5, 0.95, 1.1, 1.1]]
+      }
+    }
+  ],
+  "garden": {
+    "bushes": [["bush", 1010, 338, 1.6]]
+  }
+}
