@@ -44,7 +44,8 @@ def _fill(place, darkness, known, rng):
     """New trees in one outline: ``spacing`` metres apart, with heights between ``low`` and ``high``.
 
     With ``darker``, plants only grow where the photo is that much darker than the ground around: then the bushes stand
-    where they stood, close together or far apart. The darkest places get the highest bushes.
+    where they stood, close together or far apart. The darkest places get the highest bushes. ``spruce`` is the share of
+    the trees that are spruces.
     """
     points = np.array(place["outline"], float)
     (west, south), (east, north) = points.min(0), points.max(0)
@@ -56,16 +57,22 @@ def _fill(place, darkness, known, rng):
     placed, trees, least = known[:, :2].tolist(), [], place.get("darker", -np.inf)
     old = cKDTree(known[:, :2])
     gap, nearest = place["spacing"], old.query(np.c_[x, y])[0]
+    cell, near = 1.25 * gap, {}  # the new trees, by squares as wide as the largest distance between two of them
     for i in np.argsort(-dark - rng.random(len(x)) * 25):
         if dark[i] < least:
             continue
         room = gap * rng.uniform(.8, 1.25)
-        if nearest[i] < room or trees and min(np.hypot(x[i] - t[1], y[i] - t[2]) for t in trees) < room:
+        column, row = int(x[i] // cell), int(y[i] // cell)
+        around = [t for c in (-1, 0, 1) for r in (-1, 0, 1) for t in near.get((column + c, row + r), [])]
+        if nearest[i] < room or any(np.hypot(x[i] - t[1], y[i] - t[2]) < room for t in around):
             continue
         share = np.clip(dark[i] / least / 4, .1, 1) if least > 0 else 1
         high = place["low"] + (place["high"] - place["low"]) * share * rng.uniform(.4 if least > 0 else 0, 1)
         kind = "bush" if high < SMALL else "birch" if rng.random() < BIRCHES else "broadleaf"
+        if rng.random() < place.get("spruce", 0):
+            kind = "spruce"
         trees.append([kind, round(float(x[i]), 1), round(float(y[i]), 1), round(float(high), 1)])
+        near.setdefault((column, row), []).append(trees[-1])
     return trees, np.array(placed + [t[1:3] for t in trees], float)
 
 
