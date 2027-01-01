@@ -1,0 +1,180 @@
+{
+  "id": "ADAL-042",
+  "title": "Gården ved veien nedenfor Dal",
+  "facts": [
+    "Rød låve på hvit grunnmur rett ved Solerødveien. Gavlen har to rader med hvite vinduer, og på vestsiden er taket trukket langt ned over en åpen lem",
+    "Våningshuset er hvitt med tegltak og utskårne gavler på alle sider. I juli 1960 sto hekken foran huset høyere enn vinduene"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1956 (Nasjonalbiblioteket, falt i det fri), nr. BK-4112",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002690",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Hvem som drev gården i 1964", "Når husene ble bygd", "Veggene mot nord. De er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Solerødveien 75",
+  "property": "6/6",
+  "buildings": [
+    {
+      "box": [-2003.4, -2495.4, 1.23, 25, 11.6, 5.2, 8.8],
+      "shape": "gable",
+      "wall": "#8a3436",
+      "roof": "#93604c",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "lower": {
+          "to": 2.4,
+          "colour": "#e4e1d7",
+          "kind": 5
+        },
+        "annexes": [
+          {
+            "face": "l",
+            "from": -12.4,
+            "to": 10,
+            "out": 5,
+            "high": 3.8,
+            "low": 2.4,
+            "roof": "lean",
+            "back": true,
+            "features": [
+              ["L", 0.25, 0.1, 3, 2, "#6c2b2e"],
+              ["L", 0.7, 0.1, 3, 2, "#6c2b2e"]
+            ]
+          }
+        ],
+        "boarded": true,
+        "chimneys": [],
+        "plinthColour": "#e4e1d7"
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.35, 0.1, 3.2, 3.2, "#6c2b2e"],
+          ["k", 0.1, 1.2, 0.9, 0.9],
+          ["k", 0.65, 1.2, 0.9, 0.9],
+          ["k", 0.85, 1.2, 0.9, 0.9]
+        ],
+        "l-1": [
+          ["k", 0.2, 3.9, 0.7, 0.7],
+          ["k", 0.5, 3.9, 0.7, 0.7],
+          ["k", 0.8, 3.9, 0.7, 0.7]
+        ],
+        "g1": [["L", 0.5, 0.1, 3.2, 3.2, "#6c2b2e"]],
+        "g-1": [
+          ["k", 0.14, 1.1, 1.1, 1],
+          ["k", 0.32, 1.1, 1.1, 1],
+          ["k", 0.5, 1.1, 1.1, 1],
+          ["k", 0.68, 1.1, 1.1, 1],
+          ["k", 0.86, 1.1, 1.1, 1],
+          ["k", 0.2, 3.4, 0.8, 1.1, "#e6e2d6"],
+          ["k", 0.5, 3.4, 0.8, 1.1, "#e6e2d6"],
+          ["k", 0.8, 3.4, 0.8, 1.1, "#e6e2d6"],
+          ["k", 0.36, 5.6, 0.8, 1.1, "#e6e2d6"],
+          ["k", 0.64, 5.6, 0.8, 1.1, "#e6e2d6"]
+        ]
+      }
+    },
+    {
+      "box": [-1990.4, -2508, 1.23, 16.6, 7.4, 2.6, 4.8],
+      "shape": "gable",
+      "wall": "#8a3436",
+      "roof": "#a0604c",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.2,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["k", 0.15, 1.1, 1, 0.8, "#e6e2d6"],
+          ["k", 0.4, 1.1, 1, 0.8, "#e6e2d6"],
+          ["k", 0.85, 1.1, 1, 0.8, "#e6e2d6"],
+          ["D", 0.62, 0.05, 1.1, 2.05, "#6c2b2e"]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": [["k", 0.5, 1.1, 1, 0.8, "#e6e2d6"]]
+      }
+    },
+    {
+      "box": [-1974, -2497.6, -0.35, 12.6, 9, 4.2, 7.8],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#93604c",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.7,
+        "chimneys": [
+          [-2, 0, "white"],
+          [2.4, 0, "white"]
+        ],
+        "wings": [
+          {
+            "from": -2.2,
+            "to": 2.2,
+            "out": 0.9,
+            "eave": 5,
+            "ridge": 7.8,
+            "features": [
+              ["F", 0.5, 1.2, 1.6, 1.5],
+              ["F", 0.5, 4.2, 1, 1.4]
+            ]
+          },
+          {
+            "from": -2.2,
+            "to": 2.2,
+            "out": 0.9,
+            "eave": 5,
+            "ridge": 7.8,
+            "features": [
+              ["F", 0.5, 1.2, 1.15, 1.25],
+              ["F", 0.5, 4.2, 1, 1.4]
+            ],
+            "back": true
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.15, 1.2, 1, 1.5],
+          ["F", 0.85, 1.2, 1, 1.5],
+          ["D", 0.5, 0.5, 0.95, 2.05, "#7a5632"]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.2, 1.15, 1.25],
+          ["F", 0.8, 1.2, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1, 1.5],
+          ["F", 0.7, 1.2, 1, 1.5],
+          ["F", 0.5, 4.4, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.2, 1, 1.5],
+          ["F", 0.7, 1.2, 1, 1.5],
+          ["F", 0.5, 4.4, 1.15, 1.25]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [-1984, -2506],
+          [-1962, -2499]
+        ],
+        1.5,
+        1.1
+      ]
+    ]
+  }
+}
