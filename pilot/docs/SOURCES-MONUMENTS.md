@@ -15,7 +15,7 @@ the address is in a footnote in Borreminne 2014, p. 27. The figures are shaped i
 | HORTEN-388         | Oscar Wisting with his dog, Paulsen       | Two postcards                 | His shadow in the same photo         | The back, the size, the wreath         |
 | HORTEN-389         | «Knelende hjort», Ørnulf Bast             | A negative by Mittet, SH 1978 | The trees, a gate and the aerial     | The colours                            |
 | HORTEN-390         | «Fole», Arne Durban                       | SH 1978, a newer photo in HL  | The aerial, but not which spot on it | Its direction, the signs, playthings   |
-| HORTEN-391         | «Piken med fisken», Arne Durban           | SH 1978, from behind          | A pale place in the aerial           | Her front, the frock, the exact place  |
+| HORTEN-391         | «Piken med fisken», Arne Durban           | SH 1978 and a photo in HL     | A pale place in the aerial           | The frock, the size, the exact place   |
 | HORTEN-392         | Apenesbautaen, Sigurd Nome                | Five photos, T. Hoff          | The houses behind it, and the aerial | The back, the bed in 1964, the wreath  |
 | HORTEN-393         | Lykkebrønnen, 1919                        | Colour photo, HL              | The aerial of 1964 and W 002408      | The back, the frock, the running water |
 | HORTEN-482         | «Piken med frosken», Arne Durban          | GJ 28 July 1958               | W 002511, in colour                  | Her direction, the size, the flowers   |
@@ -133,6 +133,9 @@ the wreaths looked like, and where they lay, is assumed.
 - **The look:** the photo in SH, straight from behind: she stands with her feet apart on a thin slab, with the left arm up
   and the fish in her fist, and the right arm down. The hair is cut straight below the ears. She had been drawn as a girl
   with a fish in her arms before that photo was found. The real figure is without clothes, and has a plain frock here.
+- **The front** is after a [winter photo](https://hortenleksikon.min-sky.org/bilde/4c8df6ac-7eb7-46b8-af38-2c4f07e1f8e5) in
+  HL by an unknown photographer, which is only used for comparing: the face is lifted, and the fish lies across above her
+  head with the mouth to her right. She holds it from below, a little in front of its middle.
 - **The history:** HL has an article,
   «[Piken med fisken](https://hortenleksikon.min-sky.org/artikkel/piken-med-fisken)», and SH tells of the two sisters who
   were the models. GJ 20 September 1958, p. 3, says that she was to stand on a low plinth level with the ground, with
