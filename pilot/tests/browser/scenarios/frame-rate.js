@@ -37,6 +37,10 @@ export default async function ({ pilot, wait, check }) {
     'semb',
     'sembparken',
     'langgrunn',
+    'verftsporten',
+    'brakkene',
+    'stordokka',
+    'flyhangaren',
   ]) {
     document.querySelector(`[data-place=${place}]`).click();
     await measure(place);
