@@ -1,0 +1,98 @@
+{
+  "id": "HORTEN-582",
+  "title": "Fyrmesterveien 7, hvitt hus med to tak",
+  "facts": [
+    "Hvitt trehus i to rekker med hvert sitt mørkebrune tegltak, side ved side",
+    "På gavlen mot øst er en dobbeltdør ut til hagen, og bak den en balkong på et lavere tilbygg",
+    "Et langt, hvitt stakittgjerde går langs Fyrmesterveien",
+    "Huset er bygd på samme måte som nummer 3, og de er trolig blant de eldre husene ved Steinsneshavna",
+    "Målt i fotoene er huset omtrent 9,9 x 5,7 m, og mønet ligger 6,9 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002486",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Fyrmesterveien 7",
+  "property": "126/352",
+  "buildings": [
+    {
+      "box": [1477.2, 2087.6, -0.068, 9.9, 5.7, 4.19, 6.86],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#5f565e",
+      "parts": {
+        "plinth": 0.8,
+        "plinthColour": "#8d8880",
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["k", 0.247, 1.74, 0.8, 0.7],
+          ["G", 0.568, 0.67, 2.03, 1.75],
+          ["F", 0.896, 0.84, 1.22, 1.5]
+        ],
+        "l-1": [
+          ["k", 0.753, 1.74, 0.8, 0.7],
+          ["G", 0.432, 0.67, 2.03, 1.75],
+          ["F", 0.104, 0.84, 1.22, 1.5]
+        ],
+        "g1": [
+          ["G2", 0.453, -0.02, 1.84, 1.97],
+          ["F", 0.366, 4.12, 1.18, 1.0]
+        ],
+        "g-1": [["F", 0.634, 4.12, 1.18, 1.0]]
+      }
+    },
+    {
+      "box": [1476.7, 2092.8, -0.068, 9.6, 4.6, 4.19, 6.86],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#5f5250",
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {
+        "g1": [["F", 0.5, 3.4, 0.8, 1]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1455.9, 2115.5, 5],
+      ["broadleaf", 1459.0, 2122.6, 5],
+      ["appleInBloom", 1480.9, 2098.8, 5],
+      ["appleInBloom", 1489.1, 2088.4, 6],
+      ["broadleaf", 1476.8, 2085.2, 2],
+      ["broadleaf", 1483.9, 2085.7, 1.5]
+    ],
+    "clear": [
+      [
+        [1460.2, 2070.6],
+        [1494.2, 2070.6],
+        [1494.2, 2104.6],
+        [1460.2, 2104.6]
+      ]
+    ],
+    "fences": [
+      [
+        [
+          [1472.9, 2083.2],
+          [1483.7, 2083.3],
+          [1496.1, 2081.2]
+        ],
+        "pickets",
+        1
+      ]
+    ]
+  },
+  "replaces": [[1476.3, 2089.9]]
+}
