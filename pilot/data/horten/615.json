@@ -1,0 +1,73 @@
+{
+  "id": "HORTEN-615",
+  "title": "Steinsnesveien 1, lavt, gult hus med rødt tak",
+  "facts": [
+    "Gult trehus i én etasje med rødt tegltak og et hjørnevindu",
+    "Hagen ned mot jernbanen var ny, med unge frukttrær i blomst og steinhauger som ikke var ryddet bort",
+    "Nabohuset lenger opp var også gult, men hadde lyst tak",
+    "Målt i fotoene er huset omtrent 10,2 x 8,8 m, og mønet ligger 5,6 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002485",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Steinsnesveien 1",
+  "property": "126/357",
+  "buildings": [
+    {
+      "box": [1350.4, 2254.0, 1.25, 10.2, 8.8, 3.26, 5.64],
+      "shape": "gable",
+      "wall": "#e0b85e",
+      "roof": "#a48c7f",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-2.06, 0.0, "brick"]]
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.184, 1.51, 1.61, 1.02],
+          ["G", 0.779, 1.76, 1.75, 1.01]
+        ],
+        "l-1": [
+          ["G", 0.816, 1.51, 1.61, 1.02],
+          ["G", 0.221, 1.76, 1.75, 1.01],
+          ["D", 0.5, 0.25, 0.95, 2.05]
+        ],
+        "g-1": [
+          ["F", 0.15, 1.04, 1.25, 1.5],
+          ["G", 0.848, 1.47, 2.44, 1.75]
+        ],
+        "g1": [
+          ["F", 0.85, 1.04, 1.25, 1.5],
+          ["G", 0.152, 1.47, 2.44, 1.75]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1359.5, 2247.3, 3.5],
+      ["appleInBloom", 1355.5, 2247.5, 3],
+      ["appleInBloom", 1356.8, 2253.3, 3],
+      ["appleInBloom", 1366.8, 2248.2, 3],
+      ["broadleaf", 1342.8, 2273.2, 4]
+    ],
+    "clear": [
+      [
+        [1333.4, 2237.0],
+        [1367.4, 2237.0],
+        [1367.4, 2271.0],
+        [1333.4, 2271.0]
+      ]
+    ]
+  },
+  "replaces": [[1349.3, 2253.0]]
+}
