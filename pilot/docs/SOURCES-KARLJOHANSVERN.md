@@ -161,6 +161,14 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
 - Nedre vei 1: a yellow gable with white trim and a brown roof with a pale strip, in Widerøe 203311 from 1970.
 - Øvre vei 4 and 2: shape only. Trees hide them in the photos, and the colours are assumed.
 
+## Tivoli (KARLJOHANSVERN-024 to 027)
+
+- The area plan of 2015 says the homes at Tivoli were built for military people in the 1950s. All the houses here are in the
+  aerial photo from May 1964. The year of each house is not known.
+- Colours of the houses for two families are in Widerøe 191467 from 1969: dark brown, nearly black and one yellow, with pale
+  brown roofs. The red of the two blocks is that of the plan's photo from 2015. The colour of the rows of four is assumed.
+- The sides that no photo shows have assumed windows and doors.
+
 ## The docks
 
 - **The large dock** was begun in the autumn of 1959 and was in use in the spring of 1962. It measures about 231 by 36 m in

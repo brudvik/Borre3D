@@ -1,0 +1,253 @@
+{
+  "id": "KARLJOHANSVERN-024",
+  "title": "Tomannsboligene på Tivoli",
+  "facts": [
+    "Tivoli er navnet på området ved batteriet. Boligene for folk i marinen ble bygd her i 1950-årene. Tre slike hus sto her i mai 1964",
+    "De er enkle trehus i to etasjer uten arker, med lave gjerder rundt",
+    "Kommunens plan sier at taket, de lave gjerdene og fargene skal tas vare på",
+    "I skråningen mellom husene og gården sto en lav garasje i 1964. Senere kom det en til ved siden av",
+    "Sør for hagen til Det røde hus lå et gammelt basseng med mur rundt. På flyfotoet er bunnen delvis mørk, som av vann. Hva det var, forteller ikke planen"
+  ],
+  "sources": [
+    "Horten kommune og Forsvarsbygg, områdeplan for Karljohansvern 2015 (https://horten.kommune.no/_f/p24/i2a4226a3-5fc1-433b-b8f6-a0813a496127/planbeskrivelse-omraderegulering-karljohansvern-2015.pdf): Tivoli ble bygd som boliger for militært personell i 1950-årene",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Skråfoto i farger fra Widerøe, 1969 (Nasjonalbiblioteket, falt i det fri), nr. 191467: fargene, takene og vinduene",
+    "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder"
+  ],
+  "missing": [
+    "Hvem som bodde her i 1964. At det var folk fra marinen og verftet, er antatt",
+    "Hvilket år hvert hus ble bygd",
+    "Sidene som ikke synes på bildene. Vinduene der er antatt",
+    "Hva bassenget var laget for"
+  ],
+  "basis": "photo",
+  "colours": "Mørkbrune og nesten svarte bord med hvite vinduer og lysebrunt tak, som på fargebildet fra 1969",
+  "buildings": [
+    {
+      "box": [2215.3, 4544.5, -0.5934, 18.6, 9.6, 5.3, 8.3],
+      "shape": "gable",
+      "wall": "#5a4031",
+      "roof": "#96755f",
+      "parts": {
+        "chimneys": [[0, 0, "brick"]],
+        "wallKind": 1,
+        "plinth": 0.5,
+        "plinthColour": "#9a968c",
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1, 1.5, 1.3, "#efece2"],
+          ["T", 0.373, 1, 1.5, 1.3, "#efece2"],
+          ["T", 0.627, 1, 1.5, 1.3, "#efece2"],
+          ["T", 0.88, 1, 1.5, 1.3, "#efece2"],
+          ["T", 0.12, 3.1999999999999997, 1.4, 1.2, "#efece2"],
+          ["T", 0.373, 3.1999999999999997, 1.4, 1.2, "#efece2"],
+          ["T", 0.627, 3.1999999999999997, 1.4, 1.2, "#efece2"],
+          ["T", 0.88, 3.1999999999999997, 1.4, 1.2, "#efece2"]
+        ],
+        "l-1": [
+          ["D", 0.42, 0.3, 1, 2, "#7a5a3a"],
+          ["D", 0.58, 0.3, 1, 2, "#7a5a3a"],
+          ["T", 0.12, 3.1999999999999997, 1, 1.1, "#efece2"],
+          ["T", 0.373, 3.1999999999999997, 1, 1.1, "#efece2"],
+          ["T", 0.627, 3.1999999999999997, 1, 1.1, "#efece2"],
+          ["T", 0.88, 3.1999999999999997, 1, 1.1, "#efece2"],
+          ["T", 0.14, 1, 1, 1.1, "#efece2"],
+          ["T", 0.86, 1, 1, 1.1, "#efece2"]
+        ],
+        "g1": [
+          ["T", 0.66, 1, 1.2, 1.2, "#efece2"],
+          ["T", 0.6, 3.3, 1.2, 1.2, "#efece2"]
+        ],
+        "g-1": [
+          ["T", 0.34, 1, 1.2, 1.2, "#efece2"],
+          ["T", 0.4, 3.3, 1.2, 1.2, "#efece2"]
+        ],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2234.3, 4563, -0.5934, 18, 9.6, 5.3, 8.3],
+      "shape": "gable",
+      "wall": "#5a4031",
+      "roof": "#96755f",
+      "parts": {
+        "chimneys": [[0, 0, "brick"]],
+        "wallKind": 1,
+        "plinth": 0.5,
+        "plinthColour": "#9a968c",
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1, 1.5, 1.3, "#efece2"],
+          ["T", 0.373, 1, 1.5, 1.3, "#efece2"],
+          ["T", 0.627, 1, 1.5, 1.3, "#efece2"],
+          ["T", 0.88, 1, 1.5, 1.3, "#efece2"],
+          ["T", 0.12, 3.1999999999999997, 1.4, 1.2, "#efece2"],
+          ["T", 0.373, 3.1999999999999997, 1.4, 1.2, "#efece2"],
+          ["T", 0.627, 3.1999999999999997, 1.4, 1.2, "#efece2"],
+          ["T", 0.88, 3.1999999999999997, 1.4, 1.2, "#efece2"]
+        ],
+        "l-1": [
+          ["D", 0.42, 0.3, 1, 2, "#7a5a3a"],
+          ["D", 0.58, 0.3, 1, 2, "#7a5a3a"],
+          ["T", 0.12, 3.1999999999999997, 1, 1.1, "#efece2"],
+          ["T", 0.373, 3.1999999999999997, 1, 1.1, "#efece2"],
+          ["T", 0.627, 3.1999999999999997, 1, 1.1, "#efece2"],
+          ["T", 0.88, 3.1999999999999997, 1, 1.1, "#efece2"],
+          ["T", 0.14, 1, 1, 1.1, "#efece2"],
+          ["T", 0.86, 1, 1, 1.1, "#efece2"]
+        ],
+        "g1": [
+          ["T", 0.66, 1, 1.2, 1.2, "#efece2"],
+          ["T", 0.6, 3.3, 1.2, 1.2, "#efece2"]
+        ],
+        "g-1": [
+          ["T", 0.34, 1, 1.2, 1.2, "#efece2"],
+          ["T", 0.4, 3.3, 1.2, 1.2, "#efece2"]
+        ],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2255.3, 4578.7, -0.5149, 18, 9, 5.4, 8.3],
+      "shape": "gable",
+      "wall": "#3f3a37",
+      "roof": "#96755f",
+      "parts": {
+        "chimneys": [[0, 0, "brick"]],
+        "wallKind": 1,
+        "plinth": 0.5,
+        "plinthColour": "#9a968c",
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1, 1.5, 1.3, "#efece2"],
+          ["T", 0.373, 1, 1.5, 1.3, "#efece2"],
+          ["T", 0.627, 1, 1.5, 1.3, "#efece2"],
+          ["T", 0.88, 1, 1.5, 1.3, "#efece2"],
+          ["T", 0.12, 3.3000000000000003, 1.4, 1.2, "#efece2"],
+          ["T", 0.373, 3.3000000000000003, 1.4, 1.2, "#efece2"],
+          ["T", 0.627, 3.3000000000000003, 1.4, 1.2, "#efece2"],
+          ["T", 0.88, 3.3000000000000003, 1.4, 1.2, "#efece2"]
+        ],
+        "l-1": [
+          ["D", 0.42, 0.3, 1, 2, "#7a5a3a"],
+          ["D", 0.58, 0.3, 1, 2, "#7a5a3a"],
+          ["T", 0.12, 3.3000000000000003, 1, 1.1, "#efece2"],
+          ["T", 0.373, 3.3000000000000003, 1, 1.1, "#efece2"],
+          ["T", 0.627, 3.3000000000000003, 1, 1.1, "#efece2"],
+          ["T", 0.88, 3.3000000000000003, 1, 1.1, "#efece2"],
+          ["T", 0.14, 1, 1, 1.1, "#efece2"],
+          ["T", 0.86, 1, 1, 1.1, "#efece2"]
+        ],
+        "g1": [
+          ["T", 0.66, 1, 1.2, 1.2, "#efece2"],
+          ["T", 0.6, 3.4000000000000004, 1.2, 1.2, "#efece2"]
+        ],
+        "g-1": [
+          ["T", 0.34, 1, 1.2, 1.2, "#efece2"],
+          ["T", 0.4, 3.4000000000000004, 1.2, 1.2, "#efece2"]
+        ],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2224.5, 4586.3, 0.0, 6, 5.6, 2.4, 2.7],
+      "shape": "flat",
+      "wall": "#5a4031",
+      "roof": "#8fa9a4",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "flat": {
+          "edge": 0.15,
+          "high": 0.15,
+          "over": 0.2
+        }
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.27, 0.05, 2.4, 2, "#6d5640"],
+          ["L", 0.73, 0.05, 2.4, 2, "#6d5640"]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2183.6, 4525.5, 0.0, 5.4, 5, 2.3, 2.8],
+      "shape": "lean",
+      "wall": "#5a4031",
+      "roof": "#9d9a92",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [["X", 0.5, 0.05, 1, 1.9, "#6d5640"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [2220.6, 4590.2],
+          [2262, 4590.2],
+          [2268.2, 4584],
+          [2268, 4573.5]
+        ],
+        "stone",
+        0.7
+      ],
+      [
+        [
+          [2220.6, 4590],
+          [2220.5, 4560.5]
+        ],
+        "rail",
+        0.7
+      ],
+      [
+        [
+          [2267, 4571.5],
+          [2250, 4557.5],
+          [2233, 4543.5]
+        ],
+        "rail",
+        0.7
+      ],
+      [
+        [
+          [2226, 4595.6],
+          [2268, 4596]
+        ],
+        "stone",
+        0.9
+      ],
+      [
+        [
+          [2180.6, 4532],
+          [2180.6, 4550.6],
+          [2192.6, 4550.6],
+          [2192.6, 4532],
+          [2180.6, 4532]
+        ],
+        "masonry",
+        0.6
+      ]
+    ]
+  }
+}
