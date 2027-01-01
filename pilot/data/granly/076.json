@@ -1,0 +1,111 @@
+{
+  "id": "GRANLY-076",
+  "title": "Eikveien 83, hvitt hus med bred ark",
+  "facts": [
+    "Hvitt hus med lysegrått tak. En bred ark med en rad smale vinduer ligger i taket mot øst, og hele huset er omgitt av en kant med heller",
+    "En lang, hellelagt oppkjørsel svinger opp fra Eikveien"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002605_HULL1",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Eikveien 83",
+  "property": "20/241",
+  "buildings": [
+    {
+      "box": [554.4, 1179.6, 1.6, 11.2, 9.6, 3.9, 7.2],
+      "shape": "gable",
+      "wall": "#e9e8e0",
+      "roof": "#a09e94",
+      "parts": {
+        "plinth": 0.7,
+        "dormers": [
+          {
+            "at": 1.2,
+            "width": 6,
+            "sill": 4.6,
+            "eave": 5.9,
+            "ridge": 6.7,
+            "shape": "lean",
+            "features": [
+              ["G", 0.35, 4.9, 1.8, 0.8],
+              ["G", 0.7, 4.9, 1.8, 0.8]
+            ]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -1,
+            "to": 2,
+            "out": 1.4,
+            "high": 2.6,
+            "low": 2.3,
+            "roof": "lean"
+          }
+        ],
+        "boarded": true,
+        "chimneys": [],
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.2, 1.3, 1.5, 1.2],
+          ["F", 0.74, 1.3, 1.2, 1.2]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["D", 0.5, 0.5, 0.95, 2.05, "#7a5632"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.2, 1.3, 0.9, 1.2],
+          ["F", 0.4, 4, 0.9, 1.25],
+          ["F", 0.6, 4, 0.9, 1.25]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [534.8, 1190.4],
+          [569.4, 1191.6],
+          [571.4, 1172.4]
+        ],
+        "masonry",
+        0.45
+      ],
+      [
+        [
+          [571.2, 1172],
+          [563.4, 1167.6]
+        ],
+        "masonry",
+        0.6
+      ]
+    ],
+    "trees": [["apple", 563, 1186.4, 3.4]],
+    "bushes": [
+      ["bush", 537.6, 1184.6, 1.4],
+      ["bush", 538.8, 1178.4, 1.4],
+      ["bush", 560.6, 1171.4, 1.2]
+    ]
+  },
+  "replaces": [[541.2, 1171.5]]
+}
