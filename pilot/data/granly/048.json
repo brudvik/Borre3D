@@ -1,0 +1,108 @@
+{
+  "id": "GRANLY-048",
+  "title": "Strømsveien 33, langt, okergult hus med garasje i enden",
+  "facts": [
+    "Langt okergult hus i én etasje med teglrødt tak. Den lave garasjen i nordenden har mørkere tak",
+    "I juli 1960 var grunnen rundt ferdig støpt og planert, og en lav mur gikk mot gata. I 1964 var det plen, hekk og terrasse mot sør"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002590, 002604 og 002605",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Strømsveien 33",
+  "property": "20/328",
+  "buildings": [
+    {
+      "box": [399.4, 1503.4, 1.4, 13.4, 9.4, 3.5, 6],
+      "shape": "gable",
+      "wall": "#c4993f",
+      "roof": "#b06a5c",
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [
+          [-1.6, 0, "brick"],
+          [4.6, 0.1, "zinc"]
+        ],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -2.6,
+            "to": 2.8,
+            "out": 3,
+            "high": 2.8,
+            "low": 2.3,
+            "roof": "lean",
+            "features": [["L", 0.5, 0.1, 2.4, 2, "#a77c30"]]
+          },
+          {
+            "face": "g",
+            "from": -4.6,
+            "to": 1.4,
+            "out": 2.8,
+            "high": 0.4,
+            "low": 0.4,
+            "roof": "deck",
+            "back": true
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.15, 1.2, 1.3, 1.3],
+          ["F", 0.44, 1.2, 1.3, 1.3],
+          ["D", 0.7, 0.4, 0.95, 2.05, "#7a3a30"],
+          ["F", 0.88, 1.4, 0.9, 1.1]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25]
+        ],
+        "g1": [],
+        "g-1": [
+          ["F", 0.4, 1.1, 1.1, 1.6],
+          ["F", 0.5, 3.7, 0.8, 0.9]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [374, 1518],
+          [373.6, 1491.6],
+          [404, 1486.6],
+          [408.8, 1490.4],
+          [411.6, 1514.6]
+        ],
+        "masonry",
+        0.4
+      ]
+    ],
+    "hedges": [
+      [
+        [
+          [379, 1517.2],
+          [411, 1514.8]
+        ],
+        1.1,
+        0.8
+      ]
+    ],
+    "gone": [
+      [399.5, 1489.5],
+      [406.5, 1492.5]
+    ]
+  }
+}
