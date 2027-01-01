@@ -11,6 +11,7 @@ import { buildShoreJetties } from './shore-jetties.js';
 import { buildStromsundBridge } from './stromsund-bridge.js';
 import { buildNavyPiers } from './navy-piers.js';
 import { buildIslandTracks } from './narrow-gauge.js';
+import { buildCareeningQuay } from './careening-quay.js';
 
 /**
  * Builds it.
@@ -26,4 +27,5 @@ export function buildIslands() {
   buildStromsundBridge();
   buildNavyPiers();
   buildIslandTracks();
+  buildCareeningQuay();
 }

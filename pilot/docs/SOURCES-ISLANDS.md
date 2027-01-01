@@ -120,8 +120,7 @@ here in the 1950s and 60s. **Assumed:** windows, gates, and the colours that are
 
 ## The bridge over Strømsund (OYENE-067)
 
-[Wikipedia](https://no.wikipedia.org/wiki/%C3%98st%C3%B8ya) gives the year 1955. The line and the width are from the photo of
-1964. The photo of 1967 (Widerøe, no. 176046) shows the side: a thin deck on pale supports, with seven openings.
+[Wikipedia](https://no.wikipedia.org/wiki/%C3%98st%C3%B8ya) gives the year 1955. The line and the width are from the photo of 1964. The photo of 1967 (Widerøe, no. 176046) shows the side: a thin deck on pale supports, with seven openings.
 **Assumed:** the shape of the supports under water, the kerbs and the rails.
 
 ## The quay on Mellomøya (OYENE-068)
@@ -135,3 +134,14 @@ deck, the ladder and the bundles of piles at the corners.
 [Wikipedia](https://no.wikipedia.org/wiki/%C3%98st%C3%B8ya) tells of several kilometres of track on the two islands, between
 workshops, stores and quays, later sold to Lommedalsbanen. The photo of 1964 shows a straight, even bed through the wood
 from the loading place to the stores in the east. **Assumed:** that this was the track, its gauge of 60 cm, and the trolley.
+
+## OYENE-070 to OYENE-103: Østøya
+
+- Every roof is traced in the aerial photo of 18 May 1964. Heights come from the shadows, and from today's laser heights
+  where a house still stands. Walls, doors, windows and colours are assumed, apart from the overseer's house.
+- The overseer's house is seen in an oblique photo in colour: Widerøe, 8 June 1967 (Nasjonalbiblioteket, no. 176046).
+- What the island was used for is from Wikipedia, «Østøya», and the article on Sjøforsvarets Minevesen in Hortenleksikon.
+  No source found says which house had which use.
+- The store that was blown up on 21 January 1945 is told of in Borreminne 2010, pages 36–43
+  (<https://www.borreminne.com/article/419-viktigere-enn-tungtvannsaksjonen>). Where on the island it lay is not told.
+- The pale bands on three roofs and the low pale slabs at two places are seen from above only. What they were is unknown.
