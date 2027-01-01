@@ -46,6 +46,7 @@ export const DATA_FILES = [
   'adal-land',
   'skoppum-north-land',
   'south-shore-land',
+  'kjaer-land',
   'old-oaks',
 ];
 
@@ -118,6 +119,7 @@ export const GROUND = [
   ...Array.from({ length: 22 }, (_, i) => `adal${i + 1}`),
   ...Array.from({ length: 14 }, (_, i) => `skoppumnord${i + 1}`),
   ...Array.from({ length: 9 }, (_, i) => `southshore${i + 1}`),
+  ...Array.from({ length: 12 }, (_, i) => `kjaer${i + 1}`),
   'north-coast',
   ...['south1', 'south2', 'south3', 'south4', 'south5', 'south6', 'shore1', 'aasgaardstrand-wide'],
   ...['aasgaardstrand1', 'aasgaardstrand2', 'aasgaardstrand3', 'aasgaardstrand4'],

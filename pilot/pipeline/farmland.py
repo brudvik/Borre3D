@@ -1,5 +1,6 @@
-"""What the steps ``adal``, ``skoppum_north`` and ``south_shore`` have in common: farmland and woods where the ground,
-the roads and the trees are made from an aerial photo of one pixel for each metre and the laser heights of today."""
+"""What the steps ``adal``, ``skoppum_north``, ``south_shore`` and ``kjaer`` have in common: farmland and woods where
+the ground, the roads and the trees are made from an aerial photo of one pixel for each metre and the laser heights of
+today."""
 from dataclasses import dataclass
 from typing import Callable
 
@@ -177,18 +178,19 @@ def make_farmland(place):
     image = read_photo(place.photos, config["photos"], place.area)
     closed = np.any([hidden_by_houses(folder, place.area) for folder in place.houses], axis=0)
     sea = place.area.draw_polygons([config["sea"]] if "sea" in config else []) > 127
-    closed |= sea
+    ponds = config.get("ponds", [])
+    closed |= sea | (place.area.draw_polygons([pond["outline"] for pond in ponds]) > 127)
     woods = _find_woods(image, config, closed, place)
     fill = float(image[~woods & ~closed].mean()) if place.has_clearings else 0.
     colours = paint_open_land(np.where(sea, 128, image), woods, closed, rng, fill)
     if "sea" in config:
         colours = paint_shore(colours, config, image, heights, sea, place.area)
-    roads = [Road(name, line, width, GRAVEL) for name, line, width in config["roads"]]
+    roads = [Road(name, line, width, *(surface or [GRAVEL])) for name, line, width, *surface in config["roads"]]
     for tile in config["tiles"]:
         write_tile(config, roads, tile, colours, place.area, houses=_houses(place))
     narrow = [road for road in graded if road[3] >= 2.9]
     write_json(DATA / f"{place.name}-land.json", dict(
-        tiles=_tiles(config, scene, heights, graded, place), bridges=[], ponds=[],
+        tiles=_tiles(config, scene, heights, graded, place), bridges=[], ponds=ponds,
         trees=_plant(config, image, woods, closed, rng, place), verges=make_verges(config, narrow),
         **{name: config[name] for name in ("fences", "bushRows", "poleLines")}))
     return image, woods, heights

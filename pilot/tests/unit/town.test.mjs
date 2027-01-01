@@ -18,7 +18,7 @@ const { shown } = readJson('pilot/data/period.json');
 
 /** The folders: what the numbers in them begin with, and the area in metres: west, south, east and north. */
 const FOLDERS = {
-  'pilot/data/aasgaardstrand': ['AASGAARDSTRAND', [-1700, -4520, 1100, -2500]],
+  'pilot/data/aasgaardstrand': ['AASGAARDSTRAND', [-1950, -4520, 1100, -2500]],
   'pilot/data/adal': ['ADAL', [-3400, -3100, -500, 200]],
   'pilot/data/bastoy': ['BASTOY', [2700, -2850, 4640, 1000]],
   'pilot/data/borre': ['BORRE', [-3000, -2500, 2000, 3500]],

@@ -205,12 +205,12 @@ today and `pipeline/config/skoppum-north.json`. There, `northLine` is the main l
 `scene.json` begins, and `unknownRailLevels` where a passage below the railway breaks the embankment. Run it again after
 the step `skoppum`, and after a change in `data/skoppum` that adds, moves or removes a building here.
 
-## birkely-land.json and south-shore-land.json
+## birkely-land.json, south-shore-land.json and kjaer-land.json
 
-The cottages by Birkelyveien (step `birkely`), and the woods and the shore from Steinbrygga to Åsgårdstrand (step
-`south_shore`), from the aerial photos of 1964 and 1960, the laser heights of today and the settings in
-`pipeline/config`. The keys are those of `langgrunn-land.json`. Run the step again after a change in `data/borre` that
-adds, moves or removes a house there.
+The cottages by Birkelyveien (step `birkely`), the shore from Steinbrygga to Åsgårdstrand (`south_shore`) and the land from
+there to Raveien (`kjaer`), from photos of 1964 and 1960, today's laser heights and `pipeline/config`. The keys are those of
+`langgrunn-land.json`, and `pits` in the settings are `[outline, depth]` of gravel pits that were filled later. Run the step
+again after a change in `data/borre` or `data/aasgaardstrand` that adds, moves or removes a house there.
 
 ## langgrunn-land.json
 

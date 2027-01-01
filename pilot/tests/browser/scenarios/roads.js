@@ -135,6 +135,9 @@ export default async function ({ pilot, check }) {
     adal17: 12,
     southshore5: 4, // earth and planks by a new house at Mastebakke
     southshore8: 3, // the branches of spruces reach the path
+    kjaer5: 1, // at Gullerød, yards go up to the walls and a tree
+    kjaer6: 1,
+    kjaer9: 60, // the pond at the bottom of the gravel pit by Raveien
     solhoiden1: 35, // the yard of the hotel, and the open gravel around the sheds of the quarry
     bryggeriet1: 55, // the yards of the brewery are open gravel up to the walls, with crates and barrels
     apenes1: 7, // the two rows of petrol pumps stand on open gravel, and a yard goes up to the wall of its house
@@ -191,6 +194,7 @@ export default async function ({ pilot, check }) {
     adal21: 400,
     adal22: 0, // only the track into the woods
     ...{ southshore1: 300, southshore2: 450, southshore3: 150, southshore4: 550, southshore5: 500 },
+    ...{ kjaer3: 450, kjaer4: 180, kjaer7: 0, kjaer8: 0, kjaer10: 140, kjaer11: 500, kjaer12: 800 }, // woods and fields
     ...{ southshore6: 550, southshore7: 300, southshore8: 400, southshore9: 180 }, // ways through the woods
     kanalen2: 500, // only the towpaths along the canal
     kanalen3: 0, // the bay west of the canal
