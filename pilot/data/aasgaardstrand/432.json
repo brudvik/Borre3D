@@ -1,0 +1,245 @@
+{
+  "id": "AASGAARDSTRAND-432",
+  "title": "Åsgården, hovedgården",
+  "facts": [
+    "Åsgården er en av de to gårdene som Åsgårdstrand har navn og grunn fra. Hovedgården er hvit, med svart valmet tak, buede gavler og en stor veranda mot øst",
+    "Fra mai 1931 var gården Åsgården Turisthotell. Hotelleier Johan Svendsen drev det til krigen var nesten over",
+    "I august 1934 bodde dronning Wilhelmina og prinsesse Juliane av Nederland her. Hele hovedgården var stilt til rådighet for dem, med fem salonger nede og soverom oppe. Følget var på rundt sju, og de hadde med ti tjenere",
+    "Natt til 9. april 1940 ble Marinens sykehus flyttet hit fra Indre Horten med over 70 pasienter. Det tok fire timer",
+    "Songe-Møllers hotellfagskole holdt til her vintrene etter krigen. Fra høsten 1951 til 1955 leide staten fire av husene til Borre offentlige skole for døve, som hadde 76 elever i 1952. Siden flyttet skolen til Øyer",
+    "Hotellet ble lagt ned i 1957. Gårdsbruket ble solgt til skipsreder Leif Høegh, og avisen skrev at de andre husene skulle bli leiligheter. Slik var det trolig i 1964",
+    "Langs Kjærveien sto et langt, lysegrønt gjerde mellom lyse steinstolper. Midt på svinger muren inn til en port med høye stolper, der alleen går opp gjennom parken",
+    "Øst for gjestebygningen ligger en flat, rektangulær plass på størrelse med en tennisbane. I 1960 grodde den til"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002682 og 002683",
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115598 og 115599",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Vestfold Arbeiderblad 13. mai 1931 og Gjengangeren 16. april 1932, om selskapsbygningen (nb.no)",
+    "Moss Avis 18. august 1934 og Norges Handels og Sjøfartstidende 17. august 1934, om dronning Wilhelmina (nb.no)",
+    "Gjengangeren 10. april 1965, om Marinens sykehus i 1940 (nb.no)",
+    "Lokalhistoriewiki, «Hotellfagskolen – Åsgårdstrand» (https://lokalhistoriewiki.no/wiki/Hotellfagskolen_-_%C3%85sg%C3%A5rdstrand)",
+    "Tegn og Tale nr. 12, 1954, om døveskolen (https://andata.no/Deafnet/artikler/tt/TT-1954-12-154.htm)",
+    "Stortingsforhandlinger 1957, om at døveskolen var flyttet til Øyer (nb.no)",
+    "Sandefjords Blad 3. august 1957, om at hotellet ble avviklet (nb.no)",
+    "«Innstillinger og betenkninger» 1958, s. 107, om hotellene i Vestfold (nb.no)",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Når hovedgården ble bygd, og når den fikk svarte tak og buede gavler",
+    "Hvem som bodde her i 1964. At det var leiligheter, bygger på det avisen skrev i 1957",
+    "Når gjerdet og porten ble bygd, og om plassen øst for gjestebygningen virkelig var tennisbane",
+    "Veggene mot vest og nord, og rommene inne"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Åsgården 7",
+  "property": "2/177",
+  "buildings": [
+    {
+      "box": [-505.6, -3279.2, 1.4, 17.4, 12.6, 7.6, 12],
+      "shape": "hip",
+      "wall": "#eceae2",
+      "roof": "#3d3c49",
+      "isOld": true,
+      "parts": {
+        "boarded": false,
+        "plinth": 1.7,
+        "plinthColour": "#9a968c",
+        "ridgeLength": 7,
+        "chimneys": [
+          [-2, 0, "brick"],
+          [2.4, 0, "brick"]
+        ],
+        "dormers": [
+          {
+            "at": 3.6,
+            "width": 5.6,
+            "sill": 7.7,
+            "eave": 7.9,
+            "ridge": 10.4,
+            "shape": "arch",
+            "features": [["k", 0.5, 8.5, 1.2, 0.6]]
+          },
+          {
+            "at": 0.6,
+            "width": 4.4,
+            "sill": 7.7,
+            "eave": 7.9,
+            "ridge": 9.8,
+            "shape": "arch",
+            "features": [["k", 0.5, 8.4, 1, 0.5]],
+            "face": "g",
+            "back": true
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": 0.6,
+            "to": 8,
+            "out": 2.6,
+            "high": 4.2,
+            "low": 4,
+            "roof": "flat",
+            "features": [
+              ["F", 0.1, 1, 1, 2.1],
+              ["F", 0.26, 1, 1, 2.1],
+              ["F", 0.42, 1, 1, 2.1],
+              ["F", 0.58, 1, 1, 2.1],
+              ["F", 0.74, 1, 1, 2.1],
+              ["F", 0.9, 1, 1, 2.1]
+            ]
+          },
+          {
+            "face": "g",
+            "from": -4.4,
+            "to": 2.4,
+            "out": 2,
+            "high": 3.5,
+            "low": 3.3,
+            "roof": "flat",
+            "back": true,
+            "features": [
+              ["F", 0.2, 1.1, 1.1, 1.5],
+              ["F", 0.5, 1.1, 1.1, 1.5],
+              ["F", 0.8, 1.1, 1.1, 1.5]
+            ]
+          },
+          {
+            "face": "l",
+            "from": 1.6,
+            "to": 6.8,
+            "out": 4.6,
+            "high": 0.5,
+            "low": 0.5,
+            "roof": "deck"
+          }
+        ],
+        "wallKind": 5
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.14, 1.2, 2, 1.5],
+          ["G", 0.36, 1.2, 2, 1.5],
+          ["G", 0.14, 4.6, 2, 1.4],
+          ["G", 0.36, 4.6, 2, 1.4],
+          ["G", 0.62, 4.6, 1.8, 1.4],
+          ["F", 0.74, 4.6, 0.8, 1.4],
+          ["G", 0.86, 4.6, 1.8, 1.4]
+        ],
+        "l-1": [
+          ["F", 0.12, 1.3, 1.2, 1.4],
+          ["F", 0.32, 1.3, 1.2, 1.4],
+          ["F", 0.68, 1.3, 1.2, 1.4],
+          ["F", 0.88, 1.3, 1.2, 1.4],
+          ["F", 0.12, 4.6, 1.2, 1.4],
+          ["F", 0.32, 4.6, 1.2, 1.4],
+          ["F", 0.5, 4.6, 1.2, 1.4],
+          ["F", 0.68, 4.6, 1.2, 1.4],
+          ["F", 0.88, 4.6, 1.2, 1.4],
+          ["D", 0.5, 0.6, 1.3, 2.05, "#6a4a35"]
+        ],
+        "g1": [
+          ["F", 0.25, 1.3, 1.15, 1.25],
+          ["F", 0.75, 1.3, 1.15, 1.25],
+          ["F", 0.25, 4.6, 1.15, 1.25],
+          ["F", 0.75, 4.6, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.25, 4.6, 1.2, 1.4],
+          ["F", 0.75, 4.6, 1.2, 1.4],
+          ["F", 0.15, 1.3, 1.1, 1.4]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [-561.6, -3482.8],
+          [-540, -3488.9],
+          [-519.4, -3494.7]
+        ],
+        "boards",
+        1.1,
+        null,
+        "#9dbcae"
+      ],
+      [
+        [
+          [-519.4, -3494.7],
+          [-516.4, -3493.8],
+          [-514.9, -3490.6]
+        ],
+        "masonry",
+        1.2
+      ],
+      [
+        [
+          [-509.4, -3490],
+          [-508.6, -3493.6],
+          [-506, -3497.4]
+        ],
+        "masonry",
+        1.2
+      ],
+      [
+        [
+          [-506, -3497.4],
+          [-470, -3506.3],
+          [-440, -3513.4],
+          [-415.6, -3519]
+        ],
+        "boards",
+        1.1,
+        null,
+        "#9dbcae"
+      ]
+    ],
+    "gateposts": [
+      [-561.6, -3482.8, -0.28, 1.5],
+      [-557.4, -3484.0, -0.28, 1.5],
+      [-553.2, -3485.2, -0.28, 1.5],
+      [-548.9, -3486.4, -0.28, 1.5],
+      [-544.7, -3487.6, -0.28, 1.5],
+      [-540.5, -3488.8, -0.28, 1.5],
+      [-536.3, -3489.9, -0.28, 1.5],
+      [-532.1, -3491.1, -0.28, 1.5],
+      [-527.8, -3492.3, -0.28, 1.5],
+      [-523.6, -3493.5, -0.28, 1.5],
+      [-519.4, -3494.7, -0.28, 1.5],
+      [-514.9, -3490.4, 0, 2.2],
+      [-509.4, -3489.8, 0, 2.2],
+      [-506.0, -3497.4, -0.24, 1.5],
+      [-501.7, -3498.4, -0.24, 1.5],
+      [-497.4, -3499.5, -0.24, 1.5],
+      [-493.1, -3500.5, -0.24, 1.5],
+      [-488.8, -3501.5, -0.24, 1.5],
+      [-484.5, -3502.5, -0.24, 1.5],
+      [-480.2, -3503.6, -0.24, 1.5],
+      [-475.9, -3504.6, -0.24, 1.5],
+      [-471.6, -3505.6, -0.24, 1.5],
+      [-467.3, -3506.7, -0.24, 1.5],
+      [-463.0, -3507.7, -0.24, 1.5],
+      [-458.6, -3508.7, -0.24, 1.5],
+      [-454.3, -3509.7, -0.24, 1.5],
+      [-450.0, -3510.8, -0.24, 1.5],
+      [-445.7, -3511.8, -0.24, 1.5],
+      [-441.4, -3512.8, -0.24, 1.5],
+      [-437.1, -3513.9, -0.24, 1.5],
+      [-432.8, -3514.9, -0.24, 1.5],
+      [-428.5, -3515.9, -0.24, 1.5],
+      [-424.2, -3516.9, -0.24, 1.5],
+      [-419.9, -3518.0, -0.24, 1.5],
+      [-415.6, -3519.0, -0.24, 1.5]
+    ],
+    "trees": [
+      ["broadleaf", -520, -3292, 15],
+      ["copperBeech", -500, -3478, 15],
+      ["copperBeech", -493, -3481, 14],
+      ["birch", -506, -3474, 15]
+    ]
+  }
+}
