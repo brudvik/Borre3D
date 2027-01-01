@@ -1,0 +1,44 @@
+{
+  "id": "BORRE-197",
+  "title": "Den røde boden ved våningshuset på Vold",
+  "facts": [
+    "Liten, rød bod ved hekken vest for våningshuset, med grått tak og hvite vindskier. Den er omtrent 3 m lang",
+    "Ved boden lå det ved og planker i 1963"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 115424 og 115425 fra 20. juli 1963, i det fri, Nasjonalbiblioteket",
+    "Widerøes fargebilde nr. 002607 fra 19. juli 1960, i det fri, Nasjonalbiblioteket",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)"
+  ],
+  "missing": ["Hva boden ble brukt til", "Døra er antatt"],
+  "basis": "photo",
+  "colours": "Rød med hvite vindskier og gråbrunt tak, som på fargefotoet fra 1960",
+  "property": "18/1",
+  "buildings": [
+    {
+      "box": [345.7, 504, 0.28, 3, 2.3, 1.85, 2.75],
+      "shape": "gable",
+      "wall": "#7c3a3c",
+      "roof": "#6e6a64",
+      "base": 31.1,
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.05,
+        "wallKind": 1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["D", 0.5, 0.05, 0.8, 1.65, "#6d3132"]],
+        "g1": [],
+        "g-1": [],
+        "l-1": []
+      }
+    }
+  ],
+  "garden": {
+    "site": {
+      "planks": [[341.4, 501.5, 0.5, 3.2, 1, 0.5]]
+    }
+  }
+}
