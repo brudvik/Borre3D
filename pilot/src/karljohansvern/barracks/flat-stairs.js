@@ -19,7 +19,7 @@ const RAIL_HALF = 0.05;
  * @param {number[]} from - X, height and Z of the foot of the first banister
  * @param {number[]} to - of the last one
  */
-function raiseRail({ inner }, { white, oak }, from, to) {
+export function raiseRail({ inner }, { white, oak }, from, to) {
   const count = Math.max(1, Math.round(Math.hypot(to[0] - from[0], to[2] - from[2]) / 0.14));
   for (let i = 0; i <= count; i++) {
     const [X, y, Z] = from.map((value, k) => value + ((to[k] - value) * i) / count);
@@ -44,7 +44,7 @@ function raiseRail({ inner }, { white, oak }, from, to) {
  * @param {Object} woods - `white`, `tread` and `oak`
  * @param {Object} flight - X0 and X1, Z where it starts and ends, the heights, and the number of steps
  */
-function layHomeFlight(house, woods, { X0, X1, from, to, low, high, steps, isClosed }) {
+export function layHomeFlight(house, woods, { X0, X1, from, to, low, high, steps, isClosed }) {
   const { inner } = house;
   const [rise, deep] = [(high - low) / steps, (to - from) / steps];
   const [X, wide] = [(X0 + X1) / 2, X1 - X0];

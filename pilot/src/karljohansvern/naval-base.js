@@ -5,6 +5,7 @@
 import { createBuilder } from '../core/builder.js';
 import { buildNavyOffices } from './administration.js';
 import { buildBarracks } from './barracks/barracks.js';
+import { buildWashHouse } from './barracks/wash-house.js';
 import { buildCitadel } from './citadel/citadel.js';
 import { buildDrillHall } from './drill-hall/drill-hall.js';
 import { buildHangars } from './hangars/hangars.js';
@@ -41,6 +42,7 @@ export function buildNavalBase() {
   buildNavyChurch();
   buildCitadel();
   buildBarracks();
+  buildWashHouse();
   buildYardGate();
   buildDrillHall();
   buildNavySociety();

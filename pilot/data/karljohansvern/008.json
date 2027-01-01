@@ -5,7 +5,10 @@
     "Mellom barakkene ligger et stengt tun med bryggerhus, skur og tørkeplass. En hvit mur lukker det mot nord og sør",
     "Bryggerhusene er murt og pusset, med halvvalmet tegltak. Inne var det vedfyrt gryte, rulle for tøyet og et halvåpent tørkeloft",
     "Skurene er av rødmalte bord, og der hadde hver familie en bod",
-    "Før 1949 var det utedoer her"
+    "Før 1949 var det utedoer her",
+    "Ett av bryggerhusene kan besøkes, det nærmest muren i nordøst. Storvasken gikk i den vedfyrte gryta, og alle leilighetene hadde sin faste vaskedag",
+    "Rulla er et tungt bord på fire bein. En vogn full av stein ruller på runde stokker over tøyet, og drives med sveiv og tannhjul. Den presser ut vannet og glatter tøyet",
+    "Opp trappa er det et halvåpent loft med snorer, så tøyet tørket i all slags vær"
   ],
   "sources": [
     "Landsverneplan for Forsvaret, Karljohansvern: byggeår og rekkefølge",
@@ -16,7 +19,11 @@
     "Foto fra 2008 av Jensens (Wikimedia Commons, falt i det fri): muren og portene",
     "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder"
   ],
-  "missing": ["Hvem som brukte hvilket hus, og hvordan dørene i skurene sto", "Når hvert av husene ble bygd"],
+  "missing": [
+    "Hvem som brukte hvilket hus, og hvordan dørene i skurene sto",
+    "Når hvert av husene ble bygd",
+    "Hvor tingene sto i bryggerhuset som kan besøkes. Plassen til gryta, rulla, vasken og trappa er antatt"
+  ],
   "basis": "photo",
   "colours": "Gulhvit puss, rød tegl og røde skur med brunt tak, som på fargebildet fra 1967",
   "buildings": [
@@ -78,7 +85,8 @@
         ],
         "g1": [["k", 0.5, 3.3, 0.5, 0.4, "#eceae0"]],
         "g-1": [["k", 0.5, 3.3, 0.5, 0.4, "#eceae0"]]
-      }
+      },
+      "drawn": true
     },
     {
       "box": [2228.8, 4881.6, 1.5359, 11.6, 9.3, 2.9, 6.3],
@@ -221,7 +229,7 @@
       }
     },
     {
-      "box": [2246.8, 4926.3, -0.0349, 14, 6.8, 2.3, 4.5],
+      "box": [2246.8, 4926.0, -0.0349, 14, 6.2, 2.3, 4.5],
       "shape": "gable",
       "wall": "#8a3a30",
       "roof": "#6d5d52",

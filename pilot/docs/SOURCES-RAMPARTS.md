@@ -62,3 +62,13 @@ flat in the 1940s and 1950s.
 - **Assumed:** which door it was, the walls, the two turns of the stairs, the colours and all the furniture. The
   furniture is of the kinds that were common about 1960.
 - The storeys are 3.5 metres high, as the article in Hortenleksikon says.
+
+## The open wash house
+
+One of the wash houses between barracks C and D (KARLJOHANSVERN-008) can be entered.
+
+- **From the source:** Borreminne 2016, p. 50, tells of the large copper fired with wood, the water from a tap, the
+  mangle on four legs with its wagon of stones on round logs, crank and cogs, and the stairs to an upper floor that was
+  partly open, with lines. Each flat had its own day for washing. The page also has a drawing of such a mangle.
+- **Assumed:** which of the wash houses it was, where each thing stood, the sink, the tubs and the clothes on the lines.
+- The shed beside it is 0.6 metres narrower than it was first measured, for the two cannot stand in each other.
