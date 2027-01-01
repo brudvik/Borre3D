@@ -21,13 +21,28 @@ const UNDER_BRIDGE = [4.95, 5.2];
 const MAST_DISTANCE = 2.75;
 
 /**
- * Where the masts stand to the right of the track, seen towards Horten: from one point to another, metres east and
- * north. Widerøe's photos of 1960 show them there on both sides of the halt Steinsnes. That they change sides at the
- * crossings in the south and in the north is assumed.
+ * Where the masts stand to the right of the track, seen towards Horten and Skoppum: from one point to another, metres
+ * east and north. Widerøe's photos of 1960 show them there on both sides of the halt Steinsnes. That they change sides
+ * at the crossings in the south and in the north is assumed. The others are their shadows in the aerial photos of 1960
+ * and 1964: south of Adal station, north of it, and from Kimestad. In the last two, one end is assumed.
  */
 const MASTS_TO_THE_RIGHT = [
-  [1036.2, 1668.4],
-  [1499.9, 2511.3],
+  [
+    [1036.2, 1668.4],
+    [1499.9, 2511.3],
+  ],
+  [
+    [-2932.5, -2530],
+    [-2942, -2273],
+  ],
+  [
+    [-2986, -2035],
+    [-3037, -1710],
+  ],
+  [
+    [-2846, -510],
+    [-2660, 480],
+  ],
 ];
 
 /** From the edge of a road to the nearest mast, in metres. */
@@ -127,6 +142,23 @@ function besideRoads(track, s, beside) {
 }
 
 /**
+ * Which side of a track the masts stand on.
+ *
+ * @param {Object} track - from createTrack
+ * @returns {function(number): number} from the distance along the track to 1 for the left and -1 for the right
+ */
+function mastSides(track) {
+  const stretches = MASTS_TO_THE_RIGHT.map((ends) =>
+    ends.map(([x, y]) => {
+      const s = track.distanceAt(x, y);
+      const [X, Y] = track.at(s);
+      return Math.hypot(X - x, Y - y) < 9 ? s : Infinity; // another track does not pass here
+    }),
+  );
+  return (s) => (stretches.some(([from, to]) => s > from && s < to) ? -1 : 1);
+}
+
+/**
  * Overhead line: wooden masts, most of them to the left of the track, with a bracket, catenary and contact wire above
  * the track (photos 1967–1977).
  *
@@ -142,12 +174,7 @@ export function buildOverheadLine(track, first, spacing, end = track.length) {
     const [x, y] = track.at(track.distanceAt(...at));
     return over == 'railway' && Math.hypot(at[0] - x, at[1] - y) < 5;
   });
-  const [south, north] = MASTS_TO_THE_RIGHT.map(([x, y]) => {
-    const s = track.distanceAt(x, y);
-    const [X, Y] = track.at(s);
-    return Math.hypot(X - x, Y - y) < 5 ? s : Infinity; // another track does not pass here
-  });
-  const sideOf = (s) => (s > south && s < north ? -1 : 1);
+  const sideOf = mastSides(track);
   const lowered = bridges.map(({ at }) => track.distanceAt(...at));
   const places = lowered.map((s) => ({ s, isBridge: true }));
   for (let s = first - Math.floor(first / spacing) * spacing; s < end; s += spacing)
@@ -180,21 +207,26 @@ export function buildOverheadLine(track, first, spacing, end = track.length) {
 }
 
 /**
- * Hangs wires over a track beside another one, from the same masts.
+ * Hangs wires over a track beside another one, from the same masts. Where a mast stands on the far side, its bracket
+ * reaches over both tracks.
  *
  * @param {Object} siding - the track without masts, from createTrack
- * @param {Object} track - the track with masts to its left
+ * @param {Object} track - the track with masts
  * @param {number} first - distance to the first mast along that track
  * @param {number} spacing - metres between the masts
  */
 export function wireBeside(siding, track, first, spacing) {
   const { iron, insulator } = lineMaterials;
+  const sideOf = mastSides(track);
   let last = null;
   for (let s = first; s < track.length; s += spacing) {
     const [x, y, z, r] = track.at(s);
-    const mast = [x - Math.sin(r) * MAST_DISTANCE, y + Math.cos(r) * MAST_DISTANCE];
+    const beside = MAST_DISTANCE * sideOf(s);
+    const mast = [x - Math.sin(r) * beside, y + Math.cos(r) * beside];
     const [east, north, level] = siding.at(siding.distanceAt(...mast));
-    if (Math.hypot(east - mast[0], north - mast[1]) > 3) continue;
+    const reach = beside > 0 ? 3.7 : MAST_DISTANCE + 5.6;
+    if (Math.hypot(east - mast[0], north - mast[1]) > reach || Math.hypot(east - x, north - y) < 0.3)
+      continue;
     const wires = [WIRE_HEIGHT, CARRIER_HEIGHT].map((height) => vec3(east, level + 0.375 + height, -north));
     const foot = (height) => vec3(mast[0], z + 0.375 + height, -mast[1]);
     addRod(foot(7.1), wires[1], 0.022, iron);

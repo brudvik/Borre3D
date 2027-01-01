@@ -119,7 +119,7 @@ function wireTrack(track, before) {
  *
  * @param {Object} track - from createTrack
  */
-function buildBufferStop(track) {
+export function buildBufferStop(track) {
   const [x, y, z, angle] = track.at(track.length - 0.6);
   const build = createBuilder(x, y, z, angle);
   const [rust, wood] = [paint('#5e4030'), paint('#5a4636')];

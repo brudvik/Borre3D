@@ -13,8 +13,9 @@ from .raster import Canvas
 
 def run():
     """Write the terrain and the trees, and the pictures of the tiles."""
+    config = read_config("adal")
     return make_farmland(Farmland(
         name="adal", photos="adal_kjaer_1960", area=Canvas(west=-3340, north=300, scale=1, width=2100, height=3450),
         laser=laser_height, ground=valley_ground,
-        tracks={"mainLine": railway(), "adalLoop": read_config("adal")["loop"]},
+        tracks={"mainLine": railway(), "adalLoop": config["loop"], "adalSiding": config["siding"]},
         houses=("adal", "skoppum", "aasgaardstrand"), beside=("skoppum",)))

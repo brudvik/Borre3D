@@ -159,5 +159,11 @@ export const LOOP_LINE = createTrack(SCENE.loopLine);
 /** The goods track, farthest west at Skoppum. It ends beside the loading ramp. */
 export const GOODS_LINE = createTrack(SCENE.goodsLine);
 
-/** The passing track west of the main line at Adal station (aerial photo of 1960, and OpenStreetMap). */
+/**
+ * The passing track west of the main line at Adal station. The tracks there are measured in the aerial photo of 1960,
+ * and the two points are where the photo shows that the gravel narrows.
+ */
 export const ADAL_LOOP = createTrack(SCENE.adalLoop);
+
+/** The goods track at Adal station. It ends in front of the goods house (photos of 1951 and 1960). */
+export const ADAL_SIDING = createTrack(SCENE.adalSiding);

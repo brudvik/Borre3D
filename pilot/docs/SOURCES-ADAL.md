@@ -4,7 +4,7 @@ What the model shows along Raveien from Ra to Bakkenteigen, and in the valley we
 from, and what is assumed. The houses have files of their own in `pilot/data/adal`, and the ground comes from the step
 `adal`. The centre of Ra has [a page of its own](SOURCES-RA.md).
 
-## The houses (ADAL-001 to ADAL-097)
+## The houses (ADAL-001 to ADAL-099)
 
 - **Where they stand, how large they are, and which way the roofs turn** is measured in aerial photos from straight above
   (©norgeibilder.no): the summer of 1960 south of Kimestadveien, and 18 May 1964 north of it. The roofs lean a little
@@ -14,8 +14,8 @@ from, and what is assumed. The houses have files of their own in `pilot/data/ada
   to 4525 from 1956, 103129 and 103133 from 3 September 1956, 002690 in colour from 19 July 1960, and 115613 to
   115616 in colour from 20 July 1963. Each card names its own.
 - **Where the card says that no photo from the side was found**, only the plan and the roof are known. The height, the
-  walls, the windows and the colours are then assumed. That goes for about half of the houses, among them Adal station,
-  the houses around it, both farms called Kimestad, Viulsrød, Pjonkerød and Lørge.
+  walls, the windows and the colours are then assumed. That goes for about half of the houses, among them
+  both farms called Kimestad, Viulsrød, Pjonkerød and Lørge.
 - **Bergan and Nordre Bergan** (ADAL-066 and 088 to 091), and the two farms by Kimestadveien (069 and 070), are seen
   from the west in BK-4524. Two photos that the library calls «Bergan», 026614 and BK-4041, show another farm of that
   name by Borrevannet, and are not used. The barn in an angle by the road (089), the sheds in the field (091) and the
@@ -26,7 +26,13 @@ from, and what is assumed. The houses have files of their own in `pilot/data/ada
   Borreminne 2016, and their doors and windows are assumed.
 - **Dal** (ADAL-038 to 041): an auction of cattle is told of in Jarlsberg, 18 September 1954.
 - **Adal station** (ADAL-055): opened in 1881 as Augedal, called Adal from 1894, and a halt without staff from
-  1 September 1960 ([Adal Station](https://wikiwand.com/da/Adal_Station)). No photo of its walls was found.
+  1 September 1960 ([Adal Station](https://wikiwand.com/da/Adal_Station)). Norwegian Wikipedia has the architect,
+  Balthazar Lange, the type, and that it was pulled down in 1991.
+- **Around the station** (ADAL-055 to 058 and 099): Widerøe's photo 032596 from 20 June 1951 shows the two station houses,
+  the sawmill and the neighbours from the north. Heights and widths were measured in it, with the place of the camera found
+  from seven points. The station is 15.5 x 7.9 metres, and the type is known to be 123 square metres. Two outhouses in
+  the yard were gone in 1960. The white house behind the station (056) and the shed in the north (098) came between the two
+  photos. That the house by the crossing was a shop is only a guess from its windows.
 
 ## Roads, tracks and ground
 
@@ -37,9 +43,14 @@ from, and what is assumed. The houses have files of their own in `pilot/data/ada
   Raveien and Kjærveien is dark.
 - **The ways to the farms** are drawn in the photos. Where a photo's leaning roof covers a way, it is led around the wall.
 - **Heights** are the laser heights of Kartverket (CC BY 4.0), which are today's.
-- **The railway** follows the bed of today, and was moved at the station after the photo of 1960. The photo shows two
-  tracks there, with six metres between them. The points are read off the photo and may be some metres wrong. The
-  planks at the two crossings are assumed, and so is that the wires were hung in the same way as at Skoppum.
+- **The railway** follows the bed of today. At the station it was moved after the photo of 1960, so the three tracks there,
+  the points, the gravel and the platform between the tracks are measured in that photo, along the line. The photo lies
+  1.2 metres too far west by the track, which is taken away. The goods track ends at the goods house, as in 1951.
+- **The masts** stand on the side of the track where their shadows fall in the photos: in the east north of Kimestad and
+  on both sides of Adal station, else in the west. North of the field crossing and up to the station the photos are too
+  coarse. That the wires were hung in the same way as at Skoppum, and that the goods track had none, is assumed.
+- **Crossings**: Solerødveien, Stiveien, and three for the farmers, with planks that are seen as light spots. A fourth, 165
+  metres south of Solerødveien, was overgrown in 1960 and is left out. Name board, lamps and buffer stop are assumed.
 - **Woods and trees** stand where the photos are dark and uneven. Hedges and rows along ditches are thinner than in the
   photos, because a dark line can also be the ditch itself. Kinds and heights are assumed.
 - **Fields** have the tones of the photos. What grew there is not known.
@@ -55,4 +66,4 @@ Between Lørge and Kimestad the detailed ground ends at x = −1560. East of it 
 
 - The farms Guttulfsrød and Skreppedal north of Skoppum are in Widerøe's photos, but lie outside the model.
 - A light spot in the woods at Kimestadveien 57 may be a third cabin. It is too unclear to be drawn.
-- A goods wagon that stood on the western track at Adal on the day of the photo in 1960 is not shown.
+- Two goods wagons that stood on the goods track at Adal on the day of the photo in 1960 are not shown.

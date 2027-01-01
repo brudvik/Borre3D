@@ -2,8 +2,10 @@
  * @file The Horten line around 1960: alignment, and the order in which it is built.
  */
 import { buildClocks } from './station-clock.js';
+import { ADAL_MAST, buildAdalStation } from './adal-station.js';
 import {
   ADAL_LOOP,
+  ADAL_SIDING,
   GOODS_LINE,
   LOOP_LINE,
   MAIN_LINE,
@@ -75,6 +77,7 @@ export function buildRailway() {
     GOODS_LINE,
     SKOPPUM_SIDING,
     ADAL_LOOP,
+    ADAL_SIDING,
     ...YARD_TRACKS,
   ];
   layRails(tracks);
@@ -87,8 +90,9 @@ export function buildRailway() {
   // the masts north of Skoppum go on at the same distances
   const north = buildOverheadLine(NORTH_LINE, NORTH_LINE.length + (firstMast % spacing), spacing);
   hangWires(north.at(-1), branch[0]);
-  buildOverheadLine(MAIN_LINE, 20, spacing);
-  wireBeside(ADAL_LOOP, MAIN_LINE, 20, spacing);
+  const adalMast = MAIN_LINE.distanceAt(...ADAL_MAST);
+  buildOverheadLine(MAIN_LINE, adalMast, spacing);
+  wireBeside(ADAL_LOOP, MAIN_LINE, adalMast % spacing, spacing);
   wireBeside(SKOPPUM_SIDING, RAILWAY, firstMast % spacing, spacing);
   for (const post of LAMP_POSTS) buildLampPost(...post);
   buildPlatform(false, RAILWAY, RAILWAY.distanceAtX(186), RAILWAY.distanceAtX(244));
@@ -101,6 +105,7 @@ export function buildRailway() {
   buildNarrowPlatform(MAIN_LINE, ...SKOPPUM_PLATFORM.between.map((end) => MAIN_LINE.distanceAt(...end)));
   buildBridges();
   buildHalts();
+  buildAdalStation();
   for (const { at, width } of VALLEY_CROSSINGS) {
     const [track, s] = trackAt([MAIN_LINE, ADAL_LOOP, RAILWAY, NORTH_LINE], at);
     layPlanks(s, width, track);

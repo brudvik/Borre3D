@@ -12,6 +12,7 @@ import { loadImage } from '../core/load-image.js';
 import { imageTexture } from '../core/materials.js';
 import {
   ADAL_LOOP,
+  ADAL_SIDING,
   GOODS_LINE,
   LOOP_LINE,
   MAIN_LINE,
@@ -108,7 +109,17 @@ export function buildGround() {
   const texture = (name) => pictures[name].texture;
   digTrackBeds(
     GROUND_LAYERS,
-    [RAILWAY, NORTH_LINE, MAIN_LINE, LOOP_LINE, GOODS_LINE, SKOPPUM_SIDING, ADAL_LOOP, ...YARD_TRACKS],
+    [
+      RAILWAY,
+      NORTH_LINE,
+      MAIN_LINE,
+      LOOP_LINE,
+      GOODS_LINE,
+      SKOPPUM_SIDING,
+      ADAL_LOOP,
+      ADAL_SIDING,
+      ...YARD_TRACKS,
+    ],
     LEVEL_CROSSINGS,
   );
   const { northRoad, townRoad, aasgaardstrandRoads, borderRoads } = SCENE;

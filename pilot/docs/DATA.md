@@ -192,10 +192,10 @@ again after the step `landscape`.
 
 The valley west of Ra, from Adal station to Lørge, made by the step `adal` from the aerial photos of 1960 and 1964, the
 laser heights of today and `pipeline/config/adal.json`, with the same keys as `glenne-land.json`. In the settings, `loop`
-is the passing track at the station, `crossings` where a road is kept level with the rails, and `treeless` dark pastures
-that must not be taken for woods. The step also takes the simple trees out of `scene.json` where the tiles lie, and
-writes `mainLine` and `adalLoop` there. Run it again after a change in `data/adal` that adds, moves or removes a building,
-and after the step `skoppum`.
+is the passing track at the station, `siding` the goods track there, `crossings` where a road is kept level with the
+rails, and `treeless` dark pastures that must not be taken for woods. The step also takes the simple trees out of `scene.json` where the tiles lie, and
+writes `mainLine`, `adalLoop` and `adalSiding` there. Run it again after a change in `data/adal` that adds, moves or
+removes a building, and after the step `skoppum`.
 
 ## skoppum-north-land.json
 

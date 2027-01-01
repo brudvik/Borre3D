@@ -36,8 +36,8 @@ const { bedPoints, digBelowRoads, digTrackBeds, drawnHeight } = await import('..
 const { LEVEL_CROSSINGS, RAVEIEN_CROSSING, besideCrossingRoad } =
   await import('../../src/railway/crossings.js');
 
-const { ADAL_LOOP, GOODS_LINE, RAILWAY, MAIN_LINE, NORTH_LINE, LOOP_LINE, SKOPPUM_SIDING, YARD_TRACKS } =
-  railway;
+const { ADAL_LOOP, ADAL_SIDING, GOODS_LINE, RAILWAY, MAIN_LINE, NORTH_LINE, LOOP_LINE } = railway;
+const { SKOPPUM_SIDING, YARD_TRACKS } = railway;
 const tracks = [
   RAILWAY,
   NORTH_LINE,
@@ -46,6 +46,7 @@ const tracks = [
   GOODS_LINE,
   SKOPPUM_SIDING,
   ADAL_LOOP,
+  ADAL_SIDING,
   ...YARD_TRACKS,
 ];
 

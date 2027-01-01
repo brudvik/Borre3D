@@ -39,11 +39,12 @@ def railway():
 
 
 def _grade_tracks(heights, level, config, canvas):
-    """Make the beds of the main line and of the passing track at the station even. Both are at the same level."""
+    """Make the beds of the main line and of the other tracks at the station even. All are at the same level."""
     points, _ = dense(railway())
-    beside, _ = dense(config["loop"])
-    nearest = cKDTree(points).query(beside)[1]
-    grade(heights, beside, level[nearest], RAIL_HALF_WIDTH, canvas)
+    for line in (config["siding"], config["loop"]):
+        beside, _ = dense(line)
+        nearest = cKDTree(points).query(beside)[1]
+        grade(heights, beside, level[nearest], RAIL_HALF_WIDTH, canvas)
     grade(heights, points, level, RAIL_HALF_WIDTH, canvas)
 
 

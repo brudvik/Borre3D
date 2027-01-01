@@ -25,10 +25,11 @@ const HALF_PLATFORM = 24;
  *
  * @param {number} s - metres along the line
  * @param {number} beside - metres to the left of the middle of the track
+ * @param {Object} [track] - from createTrack
  * @returns {number[]} east, north, and the direction of the line in radians
  */
-function besideTrack(s, beside) {
-  const [x, y, , r] = RAILWAY.at(s);
+function besideTrack(s, beside, track = RAILWAY) {
+  const [x, y, , r] = track.at(s);
   return [x - Math.sin(r) * beside, y + Math.cos(r) * beside, r];
 }
 
@@ -39,9 +40,10 @@ function besideTrack(s, beside) {
  * @param {number} s - metres along the line
  * @param {number} side - 1 to the left of the track, and -1 to the right
  * @param {boolean} hasBench - is there a bench beside the board?
+ * @param {Object} [track] - from createTrack
  */
-function addNameBoard(name, s, side, hasBench) {
-  const [x, y, angle] = besideTrack(s, side * 3.5);
+export function addNameBoard(name, s, side, hasBench, track = RAILWAY) {
+  const [x, y, angle] = besideTrack(s, side * 3.5, track);
   const build = createBuilder(x, y, groundHeight(x, y), angle);
   const wood = paint('#5b4a3a', { kind: 1 });
   for (const X of [-1.05, 1.05]) build.box(0.11, 2.5, 0.11, wood, X, 0, 0);
