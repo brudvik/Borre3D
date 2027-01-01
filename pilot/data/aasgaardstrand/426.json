@@ -1,0 +1,113 @@
+{
+  "id": "AASGAARDSTRAND-426",
+  "title": "Hvitt hus med to små hus på rekke",
+  "facts": [
+    "Tre hvite hus ligger på rekke fra veien og ned mot skogen. Øverst er våningshuset, med høy grunnmur av stein og lyst tak. Så kommer et lite hus med egen pipe, og nederst et uthus",
+    "Rundt ligger kjøkkenhage, bærbusker og frukttrær. En gangsti av heller går langs østveggen"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002687",
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115508",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Tors vei 5",
+  "property": "2/479",
+  "buildings": [
+    {
+      "box": [-760.4, -3460.4, 1.32, 11.2, 8.4, 3.4, 6.4],
+      "shape": "gable",
+      "wall": "#e9e8e0",
+      "roof": "#c6c4ba",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.7,
+        "chimneys": [[-0.8, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.14, 1.2, 0.9, 1.3],
+          ["G", 0.68, 1.2, 1.7, 1.35],
+          ["K", 0.25, -0.1, 0.7, 0.35]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.7, 1.1, 0.9, 1.3],
+          ["F", 0.5, 3.6, 0.8, 1.1]
+        ]
+      }
+    },
+    {
+      "box": [-762.8, -3474.6, 1.32, 7.2, 5.2, 2.7, 4.8],
+      "shape": "gable",
+      "wall": "#e9e8e0",
+      "roof": "#c6c4ba",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.3,
+        "chimneys": [[0, 0, "white"]],
+        "boarded": true
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.35, 1, 0.9, 1.2],
+          ["F", 0.75, 1, 0.9, 1.2]
+        ],
+        "l-1": [],
+        "g1": [["D", 0.5, 0.2, 0.95, 2.05, "#8f8672"]],
+        "g-1": [["k", 0.5, 3.1, 0.5, 0.5]]
+      }
+    },
+    {
+      "box": [-767.4, -3485, 1.32, 6.6, 5, 2.4, 3.9],
+      "shape": "gable",
+      "wall": "#e9e8e0",
+      "roof": "#c6c4ba",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["D", 0.75, 0.05, 1, 2.05, "#cfccc0"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["apple", -752, -3466, 4.4],
+      ["appleInBloom", -748, -3455, 4.6],
+      ["spruce", -751, -3474, 8],
+      ["apple", -744, -3462, 4.4]
+    ]
+  },
+  "replaces": [
+    [-759.9, -3522.9],
+    [-771.2, -3495.7],
+    [-751.5, -3495.5],
+    [-738.4, -3476.3]
+  ]
+}
