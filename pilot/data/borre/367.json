@@ -1,0 +1,33 @@
+{
+  "id": "BORRE-367",
+  "title": "Bua ved åkerlappen sør for jernbanen",
+  "facts": ["En liten bu med lyst tak ved en åkerlapp for seg selv mellom jernbanen og jordet"],
+  "sources": ["Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"],
+  "missing": [
+    "Hvem som dyrket jorda, og hva bua ble brukt til",
+    "Bilder fra siden. Vegger, dør og farger er antatt"
+  ],
+  "basis": "map",
+  "colours": "Flyfotoet er svart-hvitt. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [-681, -4.3, 1.48, 3.5, 2.3, 2, 2.4],
+      "shape": "lean",
+      "wall": "#8a8073",
+      "roof": "#dcdad2",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["k", 0.5, 1.1, 0.6, 0.5, "#e6e2d6"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": [["D", 0.5, 0.05, 0.85, 2.05, "#5f554c"]]
+      }
+    }
+  ]
+}
