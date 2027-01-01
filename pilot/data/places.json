@@ -124,5 +124,16 @@
   "kalkovnene": [2266, 5256, 320, 8],
   "moeringbatteriet": [2498, 5558, 60, 5],
   "vollporten": [2084, 4482, 10, 4],
-  "tivolibatteriet": [2300, 4572, 110, -3]
+  "tivolibatteriet": [2300, 4572, 110, -3],
+  "lovoykapell": [-684, 7412, 62, 5],
+  "lovoykapellinne": [-662.4, 7427.9, 92, 4],
+  "vadfiskerstua": [-566, 7219, 40, 3],
+  "skraphandelen": [-530, 7270, 55, 2],
+  "mellomoya": [571, 6378, 205, -4],
+  "ostoya": [958, 6722, 30, 7],
+  "torpedobatene": [2121, 6621.5, 222, -3, 0, 1.75],
+  "mtbhallen": [2118.9, 6698.6, 75, 6],
+  "norskelove": [2202, 6611, 33, 7],
+  "norskelovekantine": [2237.5, 6639.8, 75, 2, 0, 7.2],
+  "norskelovetarnet": [2250.9, 6636.1, 250, -8, 0, 22.3]
 }
