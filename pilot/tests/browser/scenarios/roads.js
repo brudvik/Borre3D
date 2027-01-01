@@ -186,6 +186,7 @@ export default async function ({ pilot, check }) {
     adal19: 800,
     adal20: 0,
     adal21: 400,
+    adal22: 0, // only the track into the woods
     kanalen2: 500, // only the towpaths along the canal
     kanalen3: 0, // the bay west of the canal
   };

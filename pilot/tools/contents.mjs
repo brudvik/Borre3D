@@ -114,7 +114,7 @@ export const GROUND = [
   ...['steinsnes1', 'steinsnes2', 'steinsnes3'],
   ...[1, 2, 3, 4, 5, 6, 7, 8].map((number) => `karljohansvern${number}`),
   ...Array.from({ length: 15 }, (_, i) => `oyene${i + 1}`),
-  ...Array.from({ length: 21 }, (_, i) => `adal${i + 1}`),
+  ...Array.from({ length: 22 }, (_, i) => `adal${i + 1}`),
   ...Array.from({ length: 14 }, (_, i) => `skoppumnord${i + 1}`),
   'north-coast',
   ...['south1', 'south2', 'south3', 'south4', 'south5', 'south6', 'shore1', 'aasgaardstrand-wide'],
