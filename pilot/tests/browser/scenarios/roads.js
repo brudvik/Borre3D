@@ -136,6 +136,7 @@ export default async function ({ pilot, check }) {
     southshore5: 4, // earth and planks by a new house at Mastebakke
     southshore8: 3, // the branches of spruces reach the path
     solhoiden1: 35, // the yard of the hotel, and the open gravel around the sheds of the quarry
+    bryggeriet1: 55, // the yards of the brewery are open gravel up to the walls, with crates and barrels
     apenes1: 7, // the two rows of petrol pumps stand on open gravel, and a yard goes up to the wall of its house
   };
   // Around Adalstjernet there is bog and wood, and only the end of a drive. At Glenne, at Tonsåsen and on the shore

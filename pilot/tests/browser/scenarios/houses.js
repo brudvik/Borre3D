@@ -4,7 +4,9 @@
  */
 export default async function ({ pilot, check, share, shares }) {
   const astray = [];
-  for (const house of pilot.houses)
+  // the train on the main line waits beyond the edge of the map until it is due
+  const standing = pilot.houses.filter(({ name }) => name != 'hovedlinjetoget');
+  for (const house of standing)
     for (const [x, y, angle, length, width, base] of house.boxes) {
       const ground = [0, 1, 2, 3].map((k) => {
         const a = ((k & 1 ? 1 : -1) * length) / 2,
