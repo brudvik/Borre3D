@@ -84,8 +84,9 @@ export function raiseAppell() {
   ]);
   const [x, y, angle, , , base] = box;
   raiseFigure('appell', [x, y, base + high], angle, size);
-  plantMonumentBed(build, 0.48, 1.35, { level: slopeAround(box) });
-  layWreath(build, [0.12, 0.06, 0.74], 0);
+  const level = slopeAround(box);
+  plantMonumentBed(build, 0.48, 1.35, { level });
+  layWreath(build, [0.12, level(0.12, 0.74) + 0.05, 0.74], 0);
   build.obstruct(0, 0, 1.35, 1.35);
   for (const [i, place] of NAME_STONES.entries()) raiseNameStone(place, FALLEN_OF_HORTEN[i]);
   for (const place of MONUMENT_BENCHES) buildWhiteBench(place, paint('#5b4a38', { kind: 1 }));

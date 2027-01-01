@@ -4,7 +4,6 @@
  */
 import { canvasTexture, linearColour, paint, standardMaterial } from '../core/materials.js';
 import { createRandom } from '../core/random.js';
-import { groundHeight } from '../core/terrain.js';
 import { startHouse } from '../horten/drawn-house.js';
 import { figureShape } from './cast-figures.js';
 import { plantPansies } from './pansy-bed.js';
@@ -251,10 +250,7 @@ export function raiseApenesStone() {
   const Z = pillarHalf(1, low) - deep + 0.002;
   // it stands on the lower edge of the hollow
   build.add(modelledRelief(), youngBronze(), 0, low + 0.003, Z);
-  // the builder starts a step above the ground
-  const slope = slopeAround(box);
-  const ground = groundHeight(box[0], box[1]) - box[5];
-  const level = (X, Z) => ground + slope(X, Z);
+  const level = slopeAround(box);
   plantPansies(build, level);
   layWreath(build, [0.05, level(0.05, 0.62) + 0.06, 0.62], 0);
   build.obstruct(0, 0, 1.3, 1.3);

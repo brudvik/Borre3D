@@ -72,10 +72,13 @@ export function plantMonumentBed(build, inner, outer, { level = () => 0, hasEdgi
   const soil = new THREE.PlaneGeometry(outer * 2, outer * 2, 8, 8).rotateX(-Math.PI / 2);
   const points = soil.attributes.position;
   for (let i = 0; i < points.count; i++) {
-    const [X, Z] = [points.getX(i), points.getZ(i)];
-    // the soil goes down into the ground along the edge
+    // the next outermost points are moved out to the edge, where the soil goes steeply down into the ground
+    const [X, Z] = [points.getX(i), points.getZ(i)].map((at) => {
+      const isNextToEdge = Math.abs(Math.abs(at) - outer * 0.75) < 0.01;
+      return isNextToEdge ? Math.sign(at) * (outer - 0.05) : at;
+    });
     const isEdge = Math.max(Math.abs(X), Math.abs(Z)) > outer - 0.01;
-    points.setY(i, level(X, Z) + (isEdge ? -0.25 : 0.05));
+    points.setXYZ(i, X, level(X, Z) + (isEdge ? -0.2 : 0.035), Z);
   }
   soil.computeVertexNormals();
   build.add(soil, wreathPaint('soil'), 0, 0, 0);
@@ -146,14 +149,15 @@ export function bendLowRail(build, radius, level) {
 }
 
 /**
- * The slope of the ground around a monument: the height at X and Z above the height in the middle.
+ * The slope of the ground around a monument: the height at X and Z above the height that it is built from.
  *
- * @param {number[]} box - metres east and north, and the direction
+ * @param {number[]} box - metres east and north, the direction, and as number six the height it is built from,
+ *   when that is not the ground in the middle
  */
 export const slopeAround =
-  ([x, y, angle]) =>
+  ([x, y, angle, , , base = groundHeight(x, y)]) =>
   (X, Z) =>
     groundHeight(
       x + X * Math.cos(angle) + Z * Math.sin(angle),
       y + X * Math.sin(angle) - Z * Math.cos(angle),
-    ) - groundHeight(x, y);
+    ) - base;

@@ -45,8 +45,9 @@ function raiseWisting() {
   const aside = 0.0875;
   const spot = [x + Math.cos(angle) * aside, y + Math.sin(angle) * aside, base + step + high];
   raiseFigure('oscar-wisting', spot, angle, 1.25);
-  layWreath(build, [0.34, 0, 0.98], 0);
-  bendLowRail(build, 3.75, slopeAround(box));
+  const level = slopeAround(box);
+  layWreath(build, [0.34, level(0.34, 0.98), 0.98], 0);
+  bendLowRail(build, 3.75, level);
   build.obstruct(0, 0, 0.9, 0.86);
 }
 
@@ -54,8 +55,9 @@ function raiseWisting() {
 function raiseWelding() {
   const { build, box } = startHouse('HORTEN-387');
   const [high, wide] = [2.42, 0.95];
-  build.box(1.35, 0.5, 1.3, PALE_GRANITE, 0, -0.42, 0);
-  build.box(wide, high, 0.9, PALE_GRANITE, 0, 0, 0);
+  const level = slopeAround(box);
+  build.box(1.35, 0.5, 1.3, PALE_GRANITE, 0, level(0, 0) - 0.43, 0);
+  build.box(wide, high + 0.5, 0.9, PALE_GRANITE, 0, -0.5, 0);
   writeOnStone(
     build,
     {
@@ -77,8 +79,8 @@ function raiseWelding() {
   );
   const [x, y, angle, , , base] = box;
   raiseFigure('leif-welding', [x, y, base + high], angle, 1.02);
-  plantMonumentBed(build, 0.48, 1.4, { level: slopeAround(box), hasEdging: true });
-  layWreath(build, [0.24, 0.08, 0.8], 0);
+  plantMonumentBed(build, 0.48, 1.4, { level, hasEdging: true });
+  layWreath(build, [0.24, level(0.24, 0.8) + 0.05, 0.8], 0);
   build.obstruct(0, 0, 1.4, 1.4);
 }
 
