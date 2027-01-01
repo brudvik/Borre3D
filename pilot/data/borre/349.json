@@ -3,54 +3,65 @@
   "title": "Tyriveien 1",
   "facts": [
     "Toetasjes hus med slakt tak, omtrent 12 × 8,5 m",
-    "Foran sørgavlen er det en lys terrasse eller veranda med en busk i hvert hjørne",
+    "Hvitt hus med store vinduer mot øst. I andre etasje er det balkong med tett, hvit front, og små kjellervinduer sitter i grunnmuren",
+    "I nordgavlen er det to små og to store vinduer, og en dør lavt nede, rett inn i kjelleren",
+    "Terrassen foran sørgavlen hadde ikke rekkverk. Under den var det et rom med port mot øst, og en trapp av betong gikk opp langs huset",
     "Huset er ett av tolv på det lille boligfeltet Askeveien og Tyriveien på Langgrunn. Mellom dem var det skog og tomme tomter i 1964"
   ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Widerøes skråfoto BK 4087, Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ac89ce477165c12c7342786156e330b9: vegger, vinduer, balkong, dør og trapp. Bildet er udatert, men eldre enn flyfotoet fra mai 1964, siden Tyriveien 4 ikke er bygd ennå",
     "Kartverkets adresseregister, høydedata og dagens kart: adresse, plass og høyde",
     "Hortenleksikon, «Tyriveien», Jan Ingar Hansen, https://hortenleksikon.min-sky.org/artikkel/tyriveien"
   ],
   "missing": [
     "Når huset ble bygd, og hvem som bodde her i 1964",
-    "Vegger, farger, dører og vinduer er antatt. Ingen skråfoto vi har funnet viser huset"
+    "Veggene mot vest og sør er antatt. De vises ikke på skråfotoet"
   ],
   "basis": "map",
-  "colours": "Fargene på veggene er antatt. Takene er tegnet grå, siden flyfotoet er i svart-hvitt",
+  "colours": "Skråfotoet viser hvilke vegger som var lyse og mørke, men er i svart-hvitt. Selve fargene er antatt",
   "address": "Tyriveien 1",
   "property": "19/158",
   "buildings": [
     {
-      "box": [680.5, 939.6, 1.335, 12.1, 8.5, 5.6, 7.9],
+      "box": [680.5, 939.6, 1.335, 12.1, 8.5, 5.9, 8.3],
       "shape": "gable",
-      "wall": "#e6e2d6",
-      "roof": "#8b8781",
+      "wall": "#ece9df",
+      "roof": "#aeaaa1",
       "base": 24.12,
       "parts": {
         "plinth": 0.75,
-        "plinthColour": "#b3aea4",
+        "plinthColour": "#dcd9cf",
         "chimneys": [[-0.5, -1, "brick"]],
         "annexes": [
           {
             "face": "g",
-            "from": -3.4,
-            "to": 3.4,
-            "out": 2.4,
-            "high": 0.8,
-            "low": 0.8,
+            "from": -3.8,
+            "to": 3.9,
+            "out": 2.9,
+            "high": 0.1,
+            "low": 0.1,
             "back": true,
-            "roof": "deck"
+            "roof": "deck",
+            "parapet": "none",
+            "wall": "#c3beb2",
+            "kind": 5
           }
-        ]
+        ],
+        "wallKind": 2
       },
       "walls": {
         "l1": [
-          ["F", 0.15, 1.6, 1.15, 1.3],
-          ["D", 0.5, 0.75, 0.95, 2.05],
-          ["F", 0.85, 1.6, 1.15, 1.3],
-          ["F", 0.15, 4.1, 1.15, 1.3],
-          ["F", 0.5, 4.1, 1.15, 1.3],
-          ["F", 0.85, 4.1, 1.15, 1.3]
+          ["D", 0.2, 3.25, 0.85, 2.05, "#e6e3d8"],
+          ["F", 0.292, 4.35, 1.15, 1.2],
+          ["F", 0.58, 4.35, 1.15, 1.2],
+          ["R", 0.247, 3.25, 3.6, 1.1, "wall"],
+          ["K", 0.284, 1.25, 1.65, 1.5],
+          ["F", 0.582, 1.4, 1.2, 1.2],
+          ["K", 0.222, -0.5, 0.4, 0.32],
+          ["K", 0.334, -0.5, 0.4, 0.32],
+          ["K", 0.572, -0.45, 0.6, 0.32],
+          ["K", 0.818, -0.3, 0.6, 0.32]
         ],
         "l-1": [
           ["G", 0.25, 1.6, 2.2, 1.35],
@@ -63,10 +74,13 @@
           ["K", 0.5, 0.12, 0.8, 0.4]
         ],
         "g1": [
-          ["F", 0.27, 1.6, 1.15, 1.3],
-          ["F", 0.73, 1.6, 1.15, 1.3],
-          ["F", 0.27, 4.1, 1.15, 1.3],
-          ["F", 0.73, 4.1, 1.15, 1.3]
+          ["K", 0.524, 7.0, 0.5, 0.6],
+          ["F", 0.184, 4.45, 1, 1.1],
+          ["K", 0.546, 4.75, 0.5, 0.7],
+          ["F", 0.186, 1.5, 1, 1.1],
+          ["K", 0.543, 1.9, 0.5, 0.65],
+          ["X", 0.792, -0.4, 0.8, 1.95, "#5b5148"],
+          ["K", 0.12, -0.5, 0.45, 0.3]
         ],
         "g-1": [
           ["F", 0.27, 1.6, 1.15, 1.3],
@@ -75,12 +89,39 @@
           ["F", 0.73, 4.1, 1.15, 1.3]
         ]
       }
+    },
+    {
+      "box": [683.71, 931.12, 1.335, 2.9, 2.3, 1.17, 1.18],
+      "shape": "flat",
+      "wall": "#c3beb2",
+      "roof": "#8f8b83",
+      "base": 23.05,
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "plainGables": true,
+        "chimneys": [],
+        "wallKind": 5,
+        "flat": {
+          "edge": "#57524c",
+          "high": 0.16,
+          "over": 0.05
+        }
+      },
+      "walls": {
+        "l1": [["X", 0.5, 0.02, 2.3, 1.0, "#4d453e"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
     }
   ],
   "garden": {
     "bushes": [
-      ["bush", 691, 946, 1.8],
-      ["fruit", 690, 934, 2.6]
-    ]
+      ["bush", 684.94, 934.32, 0.9],
+      ["bush", 685.32, 937.41, 0.8],
+      ["bush", 685.81, 939.87, 0.8]
+    ],
+    "steps": [[684.24, 933.76, 4.4766, 1.15, 0.28, 24.22]]
   }
 }
