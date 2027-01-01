@@ -8,7 +8,7 @@ from scipy.spatial import cKDTree
 from .aasgaardstrand_yards import add_yards
 from .files import read_json, write_jpeg
 from .paths import AERIAL_SCREENSHOTS, DATA
-from .raster import blur
+from .raster import Canvas, blur
 from .road_mask import tile_road_channels, write_road_mask
 
 SHADOW = -.65, .95  # east and north to the shadow in the photo, for each metre of height
@@ -49,10 +49,21 @@ def hidden_by_houses(folder, canvas, simple=()):
     return canvas.draw_polygons([_corners(box, 2.5) for box in boxes] + cast) > 127
 
 
-def write_tile(config, roads, tile, colours, canvas, quality=82):
-    """The road mask and the ground texture of a tile. ``colours`` is the whole land in Lab, on the canvas."""
+def _leave_out(channels, houses, area):
+    """Take the gravel away under houses, and half a metre outside their walls."""
+    west, south, east, north = area
+    canvas = Canvas(west, north, channels.shape[1] / (east - west), channels.shape[1], channels.shape[0])
+    channels[canvas.draw_polygons([_corners(box, .5) for box in houses]) > 127, 1:] = 0
+
+
+def write_tile(config, roads, tile, colours, canvas, quality=82, houses=()):
+    """The road mask and the ground texture of a tile. ``colours`` is the whole land in Lab, on the canvas.
+
+    ``houses`` are boxes that yards are not drawn below.
+    """
     west, south, east, north = tile["area"]
     channels = add_yards(tile_road_channels(roads, *tile["area"]), config, tile["area"])
+    _leave_out(channels, houses, tile["area"])
     write_road_mask(DATA / f"road-mask-{tile['name']}.jpg", (channels * 255).astype(np.uint8))
     rows = np.rint(np.array([canvas.north - north, canvas.north - south]) * canvas.scale).astype(int)
     columns = np.rint(np.array([west - canvas.west, east - canvas.west]) * canvas.scale).astype(int)

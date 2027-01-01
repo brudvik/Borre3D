@@ -45,6 +45,7 @@ STEPS = [
     ("steinsnes", "steinsnes", "data/steinsnes-land.json and the ground textures at Steinsnes and Rørestrand"),
     ("karljohansvern", "karljohansvern", "data/karljohansvern-land.json and the ground textures at the naval base"),
     ("islands", "islands", "data/islands-land.json and the ground textures of Løvøya and the other islands"),
+    ("adal", "adal", "data/adal-land.json and the ground textures of the valley from Skoppum to Dal"),
     ("churchyard", "churchyard", "data/churchyard.json, the graves around Borre church"),
     ("old-oaks", "old_oaks", "data/old-oaks.json, the oldest oaks as they were in 1964"),
     ("register", "register", "data/register.json and husregister.csv"),

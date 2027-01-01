@@ -112,6 +112,16 @@ export default async function ({ pilot, check }) {
     karljohansvern6: 300,
     karljohansvern7: 100,
     karljohansvern8: 300,
+    // in the Adal valley, yards reach trees, steps and hedges, and heaps of sand lie in the pits
+    adal3: 24,
+    adal7: 3,
+    adal9: 2,
+    adal10: 1,
+    adal12: 8,
+    adal13: 2,
+    adal14: 18,
+    adal15: 1,
+    adal17: 12,
     solhoiden1: 35, // the yard of the hotel, and the open gravel around the sheds of the quarry
     apenes1: 7, // the two rows of petrol pumps stand on open gravel, and a yard goes up to the wall of its house
   };
@@ -149,6 +159,13 @@ export default async function ({ pilot, check }) {
     oyene7: 550,
     oyene9: 0,
     oyene15: 500, // the road to Vealøs
+    adal4: 100, // in the Adal valley, some tiles have only the end of a road, or the edge of the map
+    adal7: 200,
+    adal10: 700,
+    adal18: 600,
+    adal19: 800,
+    adal20: 0,
+    adal21: 400,
     kanalen2: 500, // only the towpaths along the canal
     kanalen3: 0, // the bay west of the canal
   };

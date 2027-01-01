@@ -116,7 +116,7 @@ def even_out(heights, canvas, outlines):
     for outline in outlines:
         mask = cv2.dilate((canvas.polygon(outline) > .5).astype(np.uint8), np.ones((5, 5), np.uint8))
         rows, columns = np.nonzero(mask)
-        part = np.s_[rows.min() - 40:rows.max() + 40, columns.min() - 40:columns.max() + 40]
+        part = np.s_[max(rows.min() - 40, 0):rows.max() + 40, max(columns.min() - 40, 0):columns.max() + 40]
         hidden = mask[part] > 0
         filled = np.where(hidden, heights[part][~hidden].mean(), heights[part])
         # like a skin stretched over the hole: first in large steps, then in small ones

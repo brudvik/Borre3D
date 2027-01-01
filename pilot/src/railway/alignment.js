@@ -116,6 +116,22 @@ export function createTrack(line) {
 }
 
 /**
+ * The track that a road crosses at a place, and how far along it that is.
+ *
+ * @param {Object[]} tracks - from createTrack
+ * @param {number[]} at - metres east and north
+ * @returns {Array} the track, and the distance along it in metres
+ */
+export function trackAt(tracks, at) {
+  const places = tracks.map((track) => {
+    const s = track.distanceAt(...at);
+    const [x, y] = track.at(s);
+    return [track, s, Math.hypot(x - at[0], y - at[1])];
+  });
+  return places.reduce((best, place) => (place[2] < best[2] ? place : best)).slice(0, 2);
+}
+
+/**
  * The Horten line around 1960, from north of Skoppum, along the first track in Horten to the harbour: standard gauge,
  * electric from 11 December 1957.
  */
@@ -128,8 +144,9 @@ export const YARD_TRACKS = SCENE.yardTracks.map((line) => createTrack(line));
 export const SKOPPUM_SIDING = createTrack(SCENE.sidingLine);
 
 /**
- * The main line through Skoppum, until the Horten line joins it north of the station. All five tracks were
- * traced in the aerial photo of 18 May 1964, and the laser heights of today show the beds of three of them.
+ * The main line from Dal, past Adal station and through Skoppum, until the Horten line joins it north of the station.
+ * All five tracks at Skoppum were traced in the aerial photo of 18 May 1964, and the laser heights of today show the
+ * beds of three of them.
  */
 export const MAIN_LINE = createTrack(SCENE.mainLine);
 
@@ -138,3 +155,6 @@ export const LOOP_LINE = createTrack(SCENE.loopLine);
 
 /** The goods track, farthest west at Skoppum. It ends beside the loading ramp. */
 export const GOODS_LINE = createTrack(SCENE.goodsLine);
+
+/** The passing track west of the main line at Adal station (aerial photo of 1960, and OpenStreetMap). */
+export const ADAL_LOOP = createTrack(SCENE.adalLoop);

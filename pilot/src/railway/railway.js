@@ -2,12 +2,22 @@
  * @file The Horten line around 1960: alignment, and the order in which it is built.
  */
 import { buildClocks } from './station-clock.js';
-import { GOODS_LINE, LOOP_LINE, MAIN_LINE, RAILWAY, SKOPPUM_SIDING, YARD_TRACKS } from './alignment.js';
+import {
+  ADAL_LOOP,
+  GOODS_LINE,
+  LOOP_LINE,
+  MAIN_LINE,
+  RAILWAY,
+  SKOPPUM_SIDING,
+  YARD_TRACKS,
+  trackAt,
+} from './alignment.js';
 import { buildBridges } from './bridges.js';
 import { buildDepartureBoards } from './departure-board.js';
 import { buildHalts } from './halts.js';
 import { buildHortenYard, YARD_START } from './horten-yard.js';
-import { buildLevelCrossing } from './level-crossing.js';
+import { VALLEY_CROSSINGS } from './crossings.js';
+import { buildLevelCrossing, layPlanks } from './level-crossing.js';
 import { runTrain } from './moving-train.js';
 import {
   buildLampPost,
@@ -55,7 +65,7 @@ const LAMP_POSTS = [
 export function buildRailway() {
   const dummy = new THREE.Object3D();
 
-  const tracks = [RAILWAY, MAIN_LINE, LOOP_LINE, GOODS_LINE, SKOPPUM_SIDING, ...YARD_TRACKS];
+  const tracks = [RAILWAY, MAIN_LINE, LOOP_LINE, GOODS_LINE, SKOPPUM_SIDING, ADAL_LOOP, ...YARD_TRACKS];
   layRails(tracks);
   for (const track of tracks) laySleepers(dummy, track);
   const firstMast = RAILWAY.distanceAtX(122),
@@ -63,6 +73,7 @@ export function buildRailway() {
   const yardStart = RAILWAY.distanceAt(...YARD_START);
   buildHortenYard(buildOverheadLine(RAILWAY, firstMast, spacing, yardStart + 5));
   buildOverheadLine(MAIN_LINE, 20, spacing);
+  wireBeside(ADAL_LOOP, MAIN_LINE, 20, spacing);
   wireBeside(SKOPPUM_SIDING, RAILWAY, firstMast % spacing, spacing);
   for (const post of LAMP_POSTS) buildLampPost(...post);
   buildPlatform(false, RAILWAY, RAILWAY.distanceAtX(186), RAILWAY.distanceAtX(244));
@@ -75,6 +86,10 @@ export function buildRailway() {
   buildNarrowPlatform(MAIN_LINE, ...SKOPPUM_PLATFORM.between.map((end) => MAIN_LINE.distanceAt(...end)));
   buildBridges();
   buildHalts();
+  for (const { at, width } of VALLEY_CROSSINGS) {
+    const [track, s] = trackAt([MAIN_LINE, ADAL_LOOP], at);
+    layPlanks(s, width, track);
+  }
   const crossing = buildLevelCrossing();
   finishOverheadLine();
   runTrain(buildTrain(lineMaterials.insulator), crossing);

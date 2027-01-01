@@ -28,9 +28,10 @@ const SEARCH = 25;
  *
  * @param {number} s - distance along the line in metres
  * @param {number} width - width of the road in metres
+ * @param {Object} [track] - from createTrack
  */
-export function layPlanks(s, width) {
-  const [x, y, z, r] = RAILWAY.at(s);
+export function layPlanks(s, width, track = RAILWAY) {
+  const [x, y, z, r] = track.at(s);
   const planks = paint('#5c4d40');
   for (const v of [-1.25, -0.5, -0.25, 0, 0.25, 0.5, 1.25]) {
     const [east, north] = [x - Math.sin(r) * v, y + Math.cos(r) * v];

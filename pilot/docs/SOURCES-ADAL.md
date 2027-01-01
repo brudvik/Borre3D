@@ -1,0 +1,48 @@
+# Sources for Ra, Adal and the valley
+
+What the model shows along Raveien from Ra to Bakkenteigen, and in the valley west of it out to the railway: where it is
+from, and what is assumed. The houses have files of their own in `pilot/data/adal`, and the ground comes from the step
+`adal`. The centre of Ra has [a page of its own](SOURCES-RA.md).
+
+## The houses (ADAL-001 to ADAL-086)
+
+- **Where they stand, how large they are, and which way the roofs turn** is measured in aerial photos from straight above
+  (©norgeibilder.no): the summer of 1960 south of Kimestadveien, and 18 May 1964 north of it. The roofs lean a little
+  outwards in the photos, so a wall can be half a metre wrong.
+- **Walls, windows, doors and colours** are from oblique photos by Widerøe (National Library of Norway, public domain):
+  BK-4499, 4528 and 4529 from 1947, 022250 and 022255 from May 1950, BK-4029, 4030, 4112, 4113, 4517, 4518, 4520 to
+  4523 and 4525 from 1956, 103129 and 103133 from 3 September 1956, 002690 in colour from 19 July 1960, and 115613 to
+  115616 in colour from 20 July 1963. Each card names its own.
+- **Where the card says that no photo from the side was found**, only the plan and the roof are known. The height, the
+  walls, the windows and the colours are then assumed. That goes for about half of the houses, among them Adal station,
+  the houses around it, Kimestad, Viulsrød, Pjonkerød and Lørge.
+- **Names** are from the place names of Kartverket. Names of people are not given.
+- **Dal** (ADAL-038 to 041): an auction of cattle is told of in Jarlsberg, 18 September 1954.
+- **Adal station** (ADAL-055): opened in 1881 as Augedal, called Adal from 1894, and a halt without staff from
+  1 September 1960 ([Adal Station](https://wikiwand.com/da/Adal_Station)). No photo of its walls was found.
+
+## Roads, tracks and ground
+
+- **The roads** follow OpenStreetMap (ODbL) where the photos of 1960 and 1964 show the same road, and the photos
+  elsewhere. Today's main road west of Ra, the new bend of Adalsveien and the houses at Tverrmyra came later. They are
+  taken away, and the ground under them is made even.
+- **All roads in the valley are gravel.** In the photos they are as light as the farm tracks, while the asphalt on
+  Raveien and Kjærveien is dark.
+- **The ways to the farms** are drawn in the photos. Where a photo's leaning roof covers a way, it is led around the wall.
+- **Heights** are the laser heights of Kartverket (CC BY 4.0), which are today's.
+- **The railway** follows the bed of today, and was moved at the station after the photo of 1960. The photo shows two
+  tracks there, with six metres between them. The points are read off the photo and may be some metres wrong. The
+  planks at the two crossings are assumed, and so is that the wires were hung in the same way as at Skoppum.
+- **Woods and trees** stand where the photos are dark and uneven. Hedges and rows along ditches are thinner than in the
+  photos, because a dark line can also be the ditch itself. Kinds and heights are assumed.
+- **Fields** have the tones of the photos. What grew there is not known.
+
+## Where the photos of 1960 and 1964 are missing
+
+In the far west between Solerødveien and Kimestadveien, in the woods between Kimestadveien and Raveien, and south of Dal,
+neither photo could be read. The woods there follow today's photo and are assumed.
+
+## Not built
+
+- The farms Guttulfsrød and Skreppedal north of Skoppum are in Widerøe's photos, but lie outside the model.
+- A goods wagon that stood on the western track at Adal on the day of the photo in 1960 is not shown.

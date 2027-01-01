@@ -1,5 +1,5 @@
 /**
- * @file The places where roads cross the Horten line on the level.
+ * @file The places where roads cross the railways on the level.
  */
 
 /** How high asphalt between the rails lies above the level of the track. The top of the rails is at 0.375 metres. */
@@ -15,6 +15,17 @@ export const OPEN_CROSSINGS = [
   [1335.6, 2145.8],
   [1499.9, 2511.3],
   [1608.2, 2782.3],
+];
+
+/**
+ * Roads across the main line in the Adal valley (aerial photo of 1960): Solerødveien crosses both tracks beside the
+ * station, and Stiveien the one track farther south. `width` is that of the road in metres. What kept people off the
+ * line there is not known, so there are only planks.
+ */
+export const VALLEY_CROSSINGS = [
+  { at: [-2944.7, -2269.6], width: 5.4 },
+  { at: [-2948.3, -2269], width: 5.4 },
+  { at: [-2952.9, -2823.9], width: 3.6 },
 ];
 
 /**
@@ -51,4 +62,8 @@ export function sunkInStreet(x, y) {
 }
 
 /** Every level crossing, with the width of the road in metres. */
-export const LEVEL_CROSSINGS = [RAVEIEN_CROSSING, ...OPEN_CROSSINGS.map((at) => ({ at, width: 5.2 }))];
+export const LEVEL_CROSSINGS = [
+  RAVEIEN_CROSSING,
+  ...OPEN_CROSSINGS.map((at) => ({ at, width: 5.2 })),
+  ...VALLEY_CROSSINGS,
+];

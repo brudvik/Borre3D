@@ -184,6 +184,15 @@ where fruit trees are put in the dark spots of the photo, and `smoothYards` hide
 step also changes `wideTerrain` in `scene.json`: it takes away the wood that lay as higher ground over the gardens. Run it
 again after the step `landscape`.
 
+## adal-land.json
+
+The valley west of Ra, from Adal station to Lørge, made by the step `adal` from the aerial photos of 1960 and 1964, the
+laser heights of today and `pipeline/config/adal.json`, with the same keys as `glenne-land.json`. In the settings, `loop`
+is the passing track at the station, `crossings` where a road is kept level with the rails, and `treeless` dark pastures
+that must not be taken for woods. The step also takes the simple trees out of `scene.json` where the tiles lie, and
+writes `mainLine` and `adalLoop` there. Run it again after a change in `data/adal` that adds, moves or removes a building,
+and after the step `skoppum`.
+
 ## langgrunn-land.json
 
 The land around the seamen's school at Langgrunn, made by the step `langgrunn` from the aerial photo of 1964, the laser

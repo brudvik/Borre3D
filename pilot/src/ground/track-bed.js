@@ -5,6 +5,7 @@
  * point beside the track would cover the ballast.
  */
 import { smoothstep } from '../core/helpers.js';
+import { trackAt } from '../railway/alignment.js';
 import { ASPHALT_TOP, besideCrossingRoad, sunkInStreet } from '../railway/crossings.js';
 
 /** Metres from the middle of the track to the edge of the bed. The top of the ballast ends at 1.65 metres. */
@@ -253,7 +254,7 @@ function closeSeam(fine, whole) {
  * Lowers the ground below the tracks, and no more than it takes. At the crossings the road reaches the planks.
  *
  * @param {Object[]} layers - GROUND_LAYERS
- * @param {Object[]} tracks - from createTrack; the first one is the Horten line, which the roads cross
+ * @param {Object[]} tracks - from createTrack; the first one is the Horten line, which Raveien crosses
  * @param {Object[]} crossings - LEVEL_CROSSINGS
  */
 export function digTrackBeds(layers, tracks, crossings) {
@@ -261,7 +262,10 @@ export function digTrackBeds(layers, tracks, crossings) {
   const points = tracks.map((track) => bedPoints(track, crossings)).flat();
   const open = crossings.filter(({ heading }) => heading === undefined);
   const paved = crossings.filter((crossing) => !open.includes(crossing));
-  const places = open.map(({ at }) => tracks[0].at(tracks[0].distanceAt(...at)));
+  const places = open.map(({ at }) => {
+    const [track, s] = trackAt(tracks, at);
+    return track.at(s);
+  });
   for (const layer of layers) {
     if (layer.grid.d < 20) {
       open.forEach(({ width }, i) => raiseRoad(layer, places[i], width));

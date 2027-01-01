@@ -24,6 +24,7 @@ globalThis.DATA = {
   'steinsnes-land': JSON.parse(read('data/steinsnes-land.json')),
   'karljohansvern-land': JSON.parse(read('data/karljohansvern-land.json')),
   'islands-land': JSON.parse(read('data/islands-land.json')),
+  'adal-land': JSON.parse(read('data/adal-land.json')),
 };
 const railway = await import('../../src/railway/alignment.js');
 const { GROUND_LAYERS } = await import('../../src/ground/ground-layers.js');
@@ -32,8 +33,8 @@ const { bedPoints, digBelowRoads, digTrackBeds, drawnHeight } = await import('..
 const { LEVEL_CROSSINGS, RAVEIEN_CROSSING, besideCrossingRoad } =
   await import('../../src/railway/crossings.js');
 
-const { GOODS_LINE, RAILWAY, MAIN_LINE, LOOP_LINE, SKOPPUM_SIDING, YARD_TRACKS } = railway;
-const tracks = [RAILWAY, MAIN_LINE, LOOP_LINE, GOODS_LINE, SKOPPUM_SIDING, ...YARD_TRACKS];
+const { ADAL_LOOP, GOODS_LINE, RAILWAY, MAIN_LINE, LOOP_LINE, SKOPPUM_SIDING, YARD_TRACKS } = railway;
+const tracks = [RAILWAY, MAIN_LINE, LOOP_LINE, GOODS_LINE, SKOPPUM_SIDING, ADAL_LOOP, ...YARD_TRACKS];
 
 test('no cutting is so deep that the track is lost in the ground', () => {
   for (const [x, y, highest] of bedPoints(RAILWAY, LEVEL_CROSSINGS))
@@ -69,7 +70,8 @@ test('no crack shows around the small, fine tiles at the bridges', () => {
 test('the road meets the planks at every crossing', () => {
   for (const { at, heading } of LEVEL_CROSSINGS) {
     if (heading !== undefined) continue;
-    const [x, y, level, angle] = RAILWAY.at(RAILWAY.distanceAt(...at));
+    const [track, s] = railway.trackAt(tracks, at);
+    const [x, y, level, angle] = track.at(s);
     for (const across of [-1.7, 1.7]) {
       const place = [x - Math.sin(angle) * across, y + Math.cos(angle) * across];
       const below = level + 0.28 - Math.max(...GROUND_LAYERS.map((layer) => drawnHeight(layer, ...place)));
