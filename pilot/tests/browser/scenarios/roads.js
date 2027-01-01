@@ -103,6 +103,14 @@ export default async function ({ pilot, check }) {
     semb5: 8,
     steinsnes3: 14, // the gravel yard of the nursery goes up to its houses
     langgrunn1: 5, // the yard in front of the mess building, and the drive around the dwelling
+    // the naval yard is open gravel from wall to wall, with quays, docks, cranes and stacks on it
+    karljohansvern1: 4000,
+    karljohansvern2: 3000,
+    karljohansvern3: 1500,
+    karljohansvern4: 1500,
+    karljohansvern5: 800,
+    karljohansvern6: 300,
+    karljohansvern7: 100,
     solhoiden1: 35, // the yard of the hotel, and the open gravel around the sheds of the quarry
     apenes1: 7, // the two rows of petrol pumps stand on open gravel, and a yard goes up to the wall of its house
   };
@@ -132,6 +140,8 @@ export default async function ({ pilot, check }) {
     langgrunn2: 800, // one road between the halls
     steinsnes2: 900, // the shore at Rørestrand, with farm tracks
     steinsnes3: 400, // most of it is sea
+    karljohansvern6: 500, // the shore of Møringa and the sea
+    karljohansvern7: 90, // the end of the road to Vealøs
     kanalen2: 500, // only the towpaths along the canal
   };
   // In the park, the stones of the pier and the breakwater lie south of y = -390.

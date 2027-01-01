@@ -8,7 +8,8 @@ from .paths import DATA
 
 HOUSE_FILES = DATA / "borre"  # houses with a file of their own, numbered by the name of the file
 # the same, with numbers of their own
-TOWN_FILES = [DATA / name for name in ("horten", "moss", "skoppum", "bastoy", "semb", "langgrunn", "granly")]
+TOWN_FILES = [DATA / name for name in ("horten", "moss", "skoppum", "bastoy", "semb", "langgrunn", "granly",
+                                    "karljohansvern")]
 
 
 def shown_day():

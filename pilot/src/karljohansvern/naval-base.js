@@ -4,12 +4,14 @@
  */
 import { createBuilder } from '../core/builder.js';
 import { buildDryDocks } from './dry-docks.js';
+import { buildNavyChurch } from './navy-church/navy-church.js';
 import { buildNavyQuays } from './navy-quays.js';
 
 /**
  * Builds the quays and the docks.
  */
 export function buildNavalBase() {
+  buildNavyChurch();
   const parts = new Map();
   buildNavyQuays(parts);
   buildDryDocks(parts);

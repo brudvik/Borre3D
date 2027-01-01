@@ -32,6 +32,18 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
 - Which quays were of granite is assumed from their age: those around the basin and Steindokka are from the 1800s, and the
   ones in the yard from after the war.
 
+## Horten church (KARLJOHANSVERN-001)
+
+- The outline is from the map, and the heights of the ridges, the tower and the spire from the laser heights of today. The
+  windows, the buttresses, the portal and the steps of the gables are measured in two photos from April 2006 by Harald
+  Hansen (Wikimedia Commons, public domain), and compared with Widerøe 176046 from 1967 and a colour photo by Normann from
+  after 1958. The canopy over the door, the terrace and the lamps in front are from later, and are left out.
+- Inside, the form is from Store norske leksikon and from Baggethun, «Horten: ladested og by», p. 144: ten bundles of
+  wooden shafts, arches with pierced ornament along and across, galleries with trefoils, a low sloping ceiling, and a vault
+  with ribs over the choir. No photo from the inside is free to use, so all measures there are fitted to the walls. The
+  painting on the altar is drawn in broad strokes after the motif.
+- Assumed: the lamps, the place of the ship model, the colour of the walls, and in which bay the door from 1904 is.
+
 ## The docks
 
 - **The large dock** was begun in the autumn of 1959 and was in use in the spring of 1962. It measures about 231 by 36 m in

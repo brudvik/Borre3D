@@ -203,10 +203,21 @@ function shipHull(low, high) {
  * @param {Object} build - builder from createBuilder
  */
 export function hangShip(build) {
-  const [X, y, Z] = SHIP;
-  const black = churchPaint('#191614', { side: 2, roughness: 0.6 });
-  const tan = churchPaint('#a5835a', { side: 2 });
-  const [wood, rope] = [churchPaint('#4a3525'), churchPaint('#2d2620')];
+  hangModelShip(build, SHIP, NAVE.beams, churchPaint);
+}
+
+/**
+ * Builds a model of a ship with three masts and furled sails, which hangs from the ceiling of a church.
+ *
+ * @param {Object} build - builder from createBuilder
+ * @param {number[]} place - X, the water line, and Z
+ * @param {number} ceiling - where its wire is fastened
+ * @param {function(string, Object): THREE.Material} paintOf - gives paint of a colour
+ */
+export function hangModelShip(build, [X, y, Z], ceiling, paintOf) {
+  const black = paintOf('#191614', { side: 2, roughness: 0.6 });
+  const tan = paintOf('#a5835a', { side: 2 });
+  const [wood, rope] = [paintOf('#4a3525'), paintOf('#2d2620')];
   const line = (from, to, thick = 0.003, material = rope) => {
     const [a, b] = [new THREE.Vector3(...from), new THREE.Vector3(...to)];
     const rod = new THREE.CylinderGeometry(thick, thick, a.distanceTo(b), 4, 1, true);
@@ -255,6 +266,6 @@ export function hangShip(build) {
     line([at, top * 0.6, 0], next ? [next[0], 0.17, 0] : [0.62, 0.27, 0], 0.002);
   });
   line([-0.32, 0.32, 0], [-0.68, 0.38, 0], 0.006, wood);
-  build.add(new THREE.PlaneGeometry(0.13, 0.09), churchPaint('#8c2f2a', { side: 2 }), X - 0.62, y + 0.27, Z);
-  build.box(0.008, NAVE.beams - y - 0.9, 0.008, churchPaint('#2b2a28'), X, y + 0.9, Z);
+  build.add(new THREE.PlaneGeometry(0.13, 0.09), paintOf('#8c2f2a', { side: 2 }), X - 0.62, y + 0.27, Z);
+  build.box(0.008, ceiling - y - 0.9, 0.008, paintOf('#2b2a28'), X, y + 0.9, Z);
 }

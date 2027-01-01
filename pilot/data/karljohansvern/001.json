@@ -1,0 +1,64 @@
+{
+  "id": "KARLJOHANSVERN-001",
+  "title": "Horten kirke, den gamle garnisonskirken",
+  "facts": [
+    "Bygd av marinen i 1853–55 som garnisonskirke, og vigslet 22. august 1855. Arkitekten var Christian Heinrich Grosch, og kaptein P. L. Thrane ledet arbeidet. Gå gjerne inn",
+    "En av de første nygotiske kirkene i upusset rød tegl i Norge. Gavlene går i trapper med små tårn, som i Nord-Tyskland",
+    "Byen overtok kirken 1. januar 1962, da Haakonsvern ved Bergen ble hovedbase for marinen. Siden heter den Horten kirke",
+    "Inne bærer ti knipper av tresøyler buer med gjennombrutt gotisk mønster. Galleriene har kløverblad i to rader. De var åpne til 1930-årene, da det ble satt plater bak",
+    "Treverket er grått med mye gull etter oppussingen i 1930-årene. Før var det malt som eik",
+    "Altertavla er en kopi av Adolph Tidemands «Jesu dåp», malt av Carl Julius Lorch og satt opp i februar 1869. Den avløste et stort trekors",
+    "Glassmaleriene i koret fra 1920 ble knust 9. april 1940. I 1964 var det fortsatt vanlig glass der. Nye glassmalerier kom rundt 1990",
+    "Orgelet fra 1914 har 18 stemmer og står bak fasaden til det første orgelet, fra 1855",
+    "Døpefonten er hogd av fanger på Akershus. Kildene er ikke enige om steinen: marmor, granitt eller kleberstein",
+    "Etter jordskjelvet i oktober 1904 fikk kirken en utgang i den søndre langveggen og trapper ned fra galleriet inne",
+    "På loftet ligger en stein som kom gjennom taket da verftet ble bombet 23. februar 1945"
+  ],
+  "sources": [
+    "Borreminne 2004, s. 28–32, «Horten kirke i sitt 150. år» (https://www.borreminne.com/article/260-horten-kirke-i-sitt-150-ar)",
+    "Borreminne 1995, s. 85–86, «De tre rystelser» (https://www.borreminne.com/article/132-de-tre-rystelser): jordskjelvet, vinduene og steinen på loftet",
+    "Store norske leksikon, «Horten kirke», av Jens Christian Eldal og Elisabeth Seip (https://snl.no/Horten_kirke): formen ute og inne",
+    "S. C. Baggethun, «Horten: ladested og by» (Nasjonalbiblioteket), s. 144: søylene, benkene og prekestolen i 1855",
+    "Lokalhistoriewiki, «Horten kirke» (https://lokalhistoriewiki.no/wiki/Horten_kirke, CC BY-SA)",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen og taket",
+    "Skråfoto i farger fra Widerøe, 8. juni 1967 (Nasjonalbiblioteket, falt i det fri), nr. 176046: taket, tårnet og fargene",
+    "Foto i farger fra Normann, tatt etter 1958 (Nasjonalbiblioteket, falt i det fri): koret, sakristiet og tårnet",
+    "To foto fra april 2006 av Harald Hansen (Wikimedia Commons, falt i det fri): fronten og nordsiden, målt for vinduer, strebepilarer og portal",
+    "Kartverket, laserhøyder (CC BY 4.0): høyden på mønet, tårnet og spiret"
+  ],
+  "missing": [
+    "Bilder fra innsiden i 1960-årene som er fri til bruk. Rommet er tegnet etter beskrivelsene, og målene inne er tilpasset veggene",
+    "Hvordan lysekronene og lampene så ut, og hvor skipsmodellen hang. Modellen er en dampfregatt fra 1850–60",
+    "Hvilken farge veggene, taket og dørene hadde i 1964. Dørene har fargen de hadde i 2006",
+    "Hvor i søndre langvegg utgangen fra 1904 er. Den er satt lengst mot vest",
+    "Når krusifikset på alteret kom. Det er ikke tatt med"
+  ],
+  "basis": "drawn",
+  "colours": "Rød tegl, svart glasert tegl på taket og irret kobber på spiret, som på fargebildet fra 1967",
+  "buildings": [
+    {
+      "box": [2143, 4829, -0.034, 24.6, 16.5, 10.1, 17.2],
+      "shape": "gable",
+      "wall": "#8c6454",
+      "roof": "#2b2c33",
+      "drawn": true,
+      "walkIn": true
+    },
+    {
+      "box": [2126.9, 4829.5, -0.034, 6.9, 7.4, 17.5, 25.5],
+      "shape": "hip",
+      "wall": "#8c6454",
+      "roof": "#8ba596",
+      "drawn": true,
+      "walkIn": true
+    },
+    {
+      "box": [2160.4, 4828, -0.034, 10.6, 10, 11.4, 15.9],
+      "shape": "hip",
+      "wall": "#8c6454",
+      "roof": "#2b2c33",
+      "drawn": true,
+      "walkIn": true
+    }
+  ]
+}

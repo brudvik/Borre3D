@@ -18,7 +18,7 @@ One record per ordinary house:
 
 Windows, doors, wings, annexes and the other parts of houses are described in [HOUSE-PARTS.md](HOUSE-PARTS.md).
 
-## borre/, granly/, horten/, langgrunn/, moss/, skoppum/, bastoy/, semb/ and aasgaardstrand/
+## borre/, granly/, horten/, karljohansvern/, langgrunn/, moss/, skoppum/, bastoy/, semb/ and aasgaardstrand/
 
 Houses with one file for each, described in the README of each folder. New houses are added here, because people who
 work on different houses then never change the same file.
