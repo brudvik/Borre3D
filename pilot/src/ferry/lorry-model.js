@@ -53,7 +53,7 @@ function loadTank(build, colour) {
  * Builds a lorry. The front points along x, and it stands on the ground at 0.
  *
  * @param {Object} build - from createBuilder
- * @param {string} load - `crates`, `canvas` for a tarpaulin, or the CSS colour of a tank
+ * @param {string} load - `crates`, `canvas` for a tarpaulin, `open` for none, or the CSS colour of a tank
  * @param {string} [colour] - CSS colour of the cab
  */
 export function buildLorry(build, load, colour = TINTED) {
@@ -104,8 +104,8 @@ export function buildLorry(build, load, colour = TINTED) {
       if (i == 23 || i == 14) continue;
       build.box(0.86, 0.6, 0.62, crate, -3 + X * 0.93, 1.1 + up * 0.62, (Z - 1) * 0.67);
     }
-  } else if (load != 'canvas') loadTank(build, load);
-  else {
+  } else if (load.startsWith('#')) loadTank(build, load);
+  else if (load == 'canvas') {
     const canvas = paint('#6c7056');
     pressSheet(
       build,
