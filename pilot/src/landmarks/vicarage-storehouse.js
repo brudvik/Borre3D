@@ -4,15 +4,17 @@
 import { createBuilder } from '../core/builder.js';
 import { foundationStone, registerBox } from '../core/building-parts.js';
 import { paint } from '../core/materials.js';
+import { isStanding } from '../core/period.js';
 import { groundHeight } from '../core/terrain.js';
 
 /** Height of the floor above the ground, in metres. */
 const STOREHOUSE_FLOOR = 0.65;
 
 /**
- * Builds the storehouse. The side with the door is towards the main house.
+ * Builds the storehouse, which was gone by May 1964. The side with the door is towards the main house.
  */
 export function buildStorehouse() {
+  if (!isStanding('BORRE-205')) return;
   const [x, y, angle, length, width, , ridge] = registerBox('prest_stabbur'),
     build = createBuilder(x, y, groundHeight(x, y), angle),
     wallMat = paint('#a08a5e', { kind: 1, side: 2 }),

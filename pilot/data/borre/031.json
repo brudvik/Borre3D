@@ -3,6 +3,7 @@
   "title": "Skjulet på prestegården",
   "facts": [
     "Lite, rødt skjul med teglstein på taket og hvite vindskier, mellom veien og stabburet",
+    "Øst for skjulet sto stabburet, som var til salgs i 1960. Det er borte på flyfotoet fra 18. mai 1964. Like ved der det sto, lå det lange, lyse rader på plenen. Her er de tegnet som bord i stabler, men det er antatt",
     "Plass, størrelse og farger er lest av Widerøes fargebilde fra 1960. Veggene mot tunet hadde verken dører eller vinduer",
     "Døren på baksiden er antatt"
   ],
@@ -26,5 +27,17 @@
         "g-1": []
       }
     }
-  ]
+  ],
+  "garden": {
+    "site": {
+      "planks": [
+        [276.6, 112.5, -0.33, 10.6, 0.8, 0.6],
+        [276.2, 111.3, -0.33, 10.6, 0.8, 0.7],
+        [275.8, 110.1, -0.33, 10.6, 0.8, 0.6],
+        [275.4, 108.9, -0.33, 10.4, 0.8, 0.5],
+        [278.6, 117.4, -0.33, 8.6, 0.7, 0.5],
+        [271.2, 116.6, -0.33, 3.4, 0.7, 0.5]
+      ]
+    }
+  }
 }

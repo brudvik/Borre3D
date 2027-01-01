@@ -1,0 +1,27 @@
+{
+  "id": "BORRE-205",
+  "title": "Stabburet på prestegården",
+  "to": "1964-05-18",
+  "facts": [
+    "Et stabbur på stolper, med okergule vegger, brune dører og bratt tegltak. Tegnet etter fargebildet fra 19. juli 1960",
+    "Stabburet og den gamle smia på jordet var til salgs i mai 1960. På flyfotoet fra 18. mai 1964 er stabburet borte",
+    "Sidene mot veien og låven synes ikke i bildet, og er antatt"
+  ],
+  "sources": [
+    "Widerøes fargebilde nr. 2608 fra 19. juli 1960 (Nasjonalbiblioteket)",
+    "Gjengangeren 13. mai 1960, s. 1",
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
+  ],
+  "missing": ["Når stabburet ble bygd, og når og hvor det ble flyttet eller revet", "Bilder på nært hold"],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [280.6, 104.9, 1.08, 6, 5.4, 3.5, 6.3],
+      "shape": "gable",
+      "wall": "#a08a5e",
+      "roof": "#6d5850",
+      "isOutbuilding": true,
+      "drawn": true
+    }
+  ]
+}
