@@ -45,14 +45,15 @@ export function gunPlaceLooks() {
  * @param {Object} look - the material
  * @param {number[][]} profile - radius and height, from one edge to the other
  * @param {number[]} sweep - where it begins and how far it goes, in radians
+ * @param {number} [picture] - metres that the picture on it covers
  */
-function bendGunWall(build, look, profile, [start, length]) {
+export function bendGunWall(build, look, profile, [start, length], picture = BRICK_PICTURE) {
   const points = profile.map((point) => new THREE.Vector2(...point));
   const shape = new THREE.LatheGeometry(points, 40, start, length);
   const { uv, position } = shape.attributes;
   const radius = profile[0][0];
   for (let i = 0; i < uv.count; i++)
-    uv.setXY(i, (uv.getX(i) * radius * length) / BRICK_PICTURE, position.getY(i) / BRICK_PICTURE);
+    uv.setXY(i, (uv.getX(i) * radius * length) / picture, position.getY(i) / picture);
   build.add(shape, look, 0, 0, 0);
 }
 
@@ -101,7 +102,7 @@ function buildGunStore({ at: [x, y], floor, radius, high, to }, looks, parts) {
  * @param {number} radius - of the floor
  * @param {Object} looks - from gunPlaceLooks
  */
-function layGunFloor(build, radius, looks) {
+export function layGunFloor(build, radius, looks) {
   build.add(new THREE.CylinderGeometry(radius + 0.1, radius + 0.1, 0.5, 40), looks.floor, 0, -0.19, 0);
   const rail = new THREE.TorusGeometry(radius - 0.75, 0.045, 6, 44).rotateX(Math.PI / 2);
   build.add(rail, looks.iron, 0, 0.07, 0);

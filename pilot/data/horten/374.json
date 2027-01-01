@@ -2,32 +2,92 @@
   "id": "HORTEN-374",
   "title": "Fyllingbatteriet",
   "facts": [
-    "Batteriet er fra 1874, og ligger på jorda som ble til overs da kanalen ble gravd. Derfor heter stedet Fyllinga",
-    "Den største stillingen er gravd over tre meter ned i bakken, med inngang fra nord",
-    "Under krigen satte tyskerne opp luftvernkanoner her, og bygde et kommandohus av betong",
+    "Batteriet ble bygd i 1871–1876 for å verne verftet mot fiender fra fjorden. Alt rundt 1850 fantes det planer om et fort her",
+    "Det ligger på jorda som ble til overs da kanalen ble gravd. Derfor heter stedet Fyllinga",
+    "De to kanonene sto i hver sin nedgravde brønn. De var på 23 cm og av Moncrieffs system: kanonen sank ned bak muren når den hadde skutt",
+    "Muren i den store brønnen er av bruddstein, og øverst stikker et tykt lag sement ut over den",
+    "Mellom brønnene ligger kruttmagasinet og kulerommet, med hvelv av teglstein. Gitterporten fører dit",
+    "Tyskerne satte opp luftvernkanoner på 88 mm her under krigen. De bygde også om den runde observasjonsposten til kommandoplass i betong",
     "Rekkene av stein stakk 30 til 40 meter ut i sjøen"
   ],
   "sources": [
-    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no): ringene, husene, stien og steinrekkene",
+    "Hortenleksikon, «Fyllingbatteriet» (https://hortenleksikon.min-sky.org/artikkel/fyllingbatteriet): byggeår, kanoner, murer og ombyggingen under krigen. Artikkel og bilder av Jan Ingar Hansen",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no): brønnene, kommandoplassen, ringene, stien og steinrekkene",
     "Fargefoto fra lufta, 30. august 1965 (Widerøe 162182, Nasjonalbiblioteket, falt i det fri): sletta og steinrekkene",
-    "Historisk tursti 3A på Karljohansvern (ut.no): historien til batteriet",
-    "Høyder fra laserskanning (© Kartverket): den nedgravde stillingen"
+    "Historisk tursti 3A på Karljohansvern (https://ut.no/turforslag/115305): historien til batteriet",
+    "Høyder fra laserskanning (© Kartverket): brønnene og jordvollene"
   ],
   "missing": [
-    "Om alt i ringene sto igjen i 1964. Det er tatt med det som synes på flyfotoet",
-    "Hvor høye veggene på de to små ringene var",
-    "Hvilket av husene som var kommandohuset"
+    "Hvor mye av muren i den nordre brønnen som synes. Den ligger i skygge på flyfotoet, og er tegnet etter terrenget",
+    "Hva som sto igjen av skinner og fester i gulvet i 1964. Skinneringen er antatt",
+    "Hvor høye veggene på de to små ringene nærmere sjøen var"
   ],
   "basis": "drawn",
   "buildings": [
     {
-      "box": [2419.2, 3827.2, 0, 12, 12, 1.1, 1.2],
+      "box": [2418.8, 3826.8, 0, 13, 13, 9.35, 9.4],
       "shape": "flat",
       "wall": "#b3ada0",
       "roof": "#8f8a7c",
       "isBare": true,
-      "parts": { "chimneys": [], "flat": { "edge": "#c9c5b8", "high": 0.3, "over": 0.15 } },
-      "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] },
+      "parts": {
+        "chimneys": [],
+        "flat": {
+          "edge": "#c9c5b8",
+          "high": 0.3,
+          "over": 0.15
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      },
+      "drawn": true
+    },
+    {
+      "box": [2424, 3852, 0, 10, 9, 9.5, 9.6],
+      "shape": "flat",
+      "wall": "#b3ada0",
+      "roof": "#8f8a7c",
+      "isBare": true,
+      "parts": {
+        "chimneys": [],
+        "flat": {
+          "edge": "#c9c5b8",
+          "high": 0.3,
+          "over": 0.15
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      },
+      "drawn": true
+    },
+    {
+      "box": [2424.3, 3841, 0, 7, 4.4, 11.2, 11.4],
+      "shape": "flat",
+      "wall": "#b3ada0",
+      "roof": "#8f8a7c",
+      "isBare": true,
+      "parts": {
+        "chimneys": [],
+        "flat": {
+          "edge": "#c9c5b8",
+          "high": 0.3,
+          "over": 0.15
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      },
       "drawn": true
     },
     {
@@ -36,8 +96,20 @@
       "wall": "#b3ada0",
       "roof": "#8f8a7c",
       "isBare": true,
-      "parts": { "chimneys": [], "flat": { "edge": "#c9c5b8", "high": 0.3, "over": 0.15 } },
-      "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] },
+      "parts": {
+        "chimneys": [],
+        "flat": {
+          "edge": "#c9c5b8",
+          "high": 0.3,
+          "over": 0.15
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      },
       "drawn": true
     },
     {
@@ -46,27 +118,21 @@
       "wall": "#b3ada0",
       "roof": "#8f8a7c",
       "isBare": true,
-      "parts": { "chimneys": [], "flat": { "edge": "#c9c5b8", "high": 0.3, "over": 0.15 } },
-      "walls": { "l1": [], "l-1": [], "g1": [], "g-1": [] },
+      "parts": {
+        "chimneys": [],
+        "flat": {
+          "edge": "#c9c5b8",
+          "high": 0.3,
+          "over": 0.15
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      },
       "drawn": true
-    },
-    {
-      "box": [2426.8, 3845.2, 0.1, 5, 4, 2, 2.2],
-      "shape": "flat",
-      "wall": "#a9a396",
-      "roof": "#9a958a",
-      "isOutbuilding": true,
-      "parts": { "wallKind": 5, "chimneys": [], "flat": { "edge": "#c9c5b8", "high": 0.3, "over": 0.15 } },
-      "walls": { "l1": [["O", 0.5, 0.05, 1, 1.7]], "l-1": [], "g1": [], "g-1": [] }
-    },
-    {
-      "box": [2426.2, 3839, 0.1, 4.2, 3.4, 1.9, 2.1],
-      "shape": "flat",
-      "wall": "#a9a396",
-      "roof": "#9a958a",
-      "isOutbuilding": true,
-      "parts": { "wallKind": 5, "chimneys": [], "flat": { "edge": "#c9c5b8", "high": 0.3, "over": 0.15 } },
-      "walls": { "l1": [["O", 0.5, 0.05, 1, 1.7]], "l-1": [], "g1": [], "g-1": [] }
     },
     {
       "box": [2483.6, 3911.2, -1.5, 10.6, 7.6, 2.6, 2.8],
@@ -74,7 +140,15 @@
       "wall": "#a9a396",
       "roof": "#b5b0a4",
       "isOutbuilding": true,
-      "parts": { "wallKind": 5, "chimneys": [], "flat": { "edge": "#c9c5b8", "high": 0.3, "over": 0.15 } },
+      "parts": {
+        "wallKind": 5,
+        "chimneys": [],
+        "flat": {
+          "edge": "#c9c5b8",
+          "high": 0.3,
+          "over": 0.15
+        }
+      },
       "walls": {
         "l1": [
           ["O", 0.3, 0.05, 1, 1.9],
@@ -91,8 +165,21 @@
       "wall": "#a9a396",
       "roof": "#c2bdb1",
       "isOutbuilding": true,
-      "parts": { "wallKind": 5, "chimneys": [], "flat": { "edge": "#c9c5b8", "high": 0.3, "over": 0.15 } },
-      "walls": { "l1": [["O", 0.5, 0.05, 0.9, 1.6]], "l-1": [], "g1": [], "g-1": [] }
+      "parts": {
+        "wallKind": 5,
+        "chimneys": [],
+        "flat": {
+          "edge": "#c9c5b8",
+          "high": 0.3,
+          "over": 0.15
+        }
+      },
+      "walls": {
+        "l1": [["O", 0.5, 0.05, 0.9, 1.6]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
     }
   ],
   "garden": {}

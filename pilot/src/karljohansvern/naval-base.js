@@ -19,6 +19,7 @@ import { buildMoringaBattery } from './moringa/battery.js';
 import { buildKilns } from './moringa/kilns.js';
 import { dressAircraftWorks } from './moringa/works.js';
 import { buildNavyQuays } from './navy-quays.js';
+import { buildFyllingBattery } from './ramparts/fylling-battery.js';
 import { buildRampartGate } from './ramparts/rampart-gate.js';
 import { buildTivoliBattery } from './ramparts/tivoli-battery.js';
 import { buildYardHalls } from './yard-halls.js';
@@ -47,6 +48,7 @@ export function buildNavalBase() {
   buildKilns();
   buildMoringaBattery();
   buildRampartGate();
+  buildFyllingBattery();
   buildTivoliBattery();
   buildMagazines();
   const parts = new Map();

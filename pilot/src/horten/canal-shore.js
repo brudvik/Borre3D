@@ -1,5 +1,5 @@
 /**
- * @file The shore on the east side of the canal's mouth in Horten, HORTEN-374: three round pits with walls of
+ * @file The shore on the east side of the canal's mouth in Horten, HORTEN-374: two round pits with walls of
  * concrete, rows of stone out into the sea, and benches on the grass.
  *
  * All of it is measured in the aerial photo of 18 May 1964. The rows of stone are also seen in Widerøe's colour
@@ -15,11 +15,10 @@ import { STONE } from '../shading/masonry.js';
 
 /**
  * The pits: metres east and north, radius inside and outside, the direction of the way in, how many pieces it
- * takes out of the ring, and the level of the floor and the top of the wall. The largest is dug into the hill,
- * as the laser heights show.
+ * takes out of the ring, and the level of the floor and the top of the wall. The older, sunken pits are drawn in
+ * `src/karljohansvern/ramparts/fylling-battery.js`.
  */
 const GUN_PITS = [
-  [2419.2, 3827.2, 4.3, 6.1, 1.95, 6, 5.5, 9.35],
   [2443.4, 3783.8, 3.1, 4.5, 1.7, 2, 6.1, 7.35],
   [2474.4, 3832.6, 2.7, 3.9, 2.2, 2, 4.55, 5.8],
 ];

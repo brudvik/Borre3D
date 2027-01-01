@@ -275,6 +275,14 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
   crowns along the road are on the aerial photo.
 - No source was found for the year or the use. The gates to the yard are assumed.
 
+## Fyllingbatteriet (HORTEN-374)
+
+- Hortenleksikon tells of two guns of 23 cm in sunken pits from 1871–76, the magazine between them, and the command post of concrete
+  from the war. Its two photos by Jan Ingar Hansen show the walls, the gate, the command post and the look-out.
+- The aerial photo of 1964 shows the round pit with its rim of concrete, the walls by the gate, and the look-out as a light square. The
+  northern pit has straight shadows and no rim, so its walls are drawn straight.
+- The ground is a fine tile from the step `fyllinga`, since the photos for the step `lystlunden` are not on every machine.
+
 ## The docks
 
 - **The large dock** was begun in the autumn of 1959 and was in use in the spring of 1962. It measures about 231 by 36 m in
