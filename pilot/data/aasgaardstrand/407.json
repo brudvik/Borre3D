@@ -1,0 +1,157 @@
+{
+  "id": "AASGAARDSTRAND-407",
+  "title": "Hvitt hus med rustrødt tegltak og tilbygg",
+  "facts": [
+    "Gammelt, hvitt hus med rustrødt tegltak langt inne på tomta, tett ved granskogen. Det har fått et lavt tilbygg mot øst og ett mot sør",
+    "Bak står tre skur på rad. Ved veien ligger en kremgul garasje med rosa tak, med bare hjulspor inn",
+    "Mellom garasjen og huset var det potetåker i 1963"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002688 og 002689",
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115609",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Sleipners vei 3",
+  "property": "2/229",
+  "buildings": [
+    {
+      "box": [-1018.6, -3417.6, -0.2, 9.8, 7.4, 3.2, 6.6],
+      "shape": "gable",
+      "wall": "#e9e8e0",
+      "roof": "#8a5344",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.4,
+        "chimneys": [[0.4, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -2.6,
+            "to": 1.6,
+            "out": 4,
+            "high": 3.2,
+            "low": 2.6,
+            "roof": "lean",
+            "features": [["F", 0.5, 1, 1.1, 1.2]]
+          },
+          {
+            "face": "l",
+            "from": 0.4,
+            "to": 4.8,
+            "out": 4.4,
+            "high": 2.9,
+            "low": 2.4,
+            "roof": "lean",
+            "roofColour": "#aeb0aa"
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [["F", 0.2, 1.1, 1.15, 1.25]],
+        "l-1": [
+          ["F", 0.25, 1.1, 1.15, 1.25],
+          ["F", 0.75, 1.1, 1.15, 1.25],
+          ["D", 0.5, 0.5, 0.95, 2.05, "#7a5632"]
+        ],
+        "g1": [["F", 0.62, 3.7, 0.9, 1.4]],
+        "g-1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ]
+      }
+    },
+    {
+      "box": [-1020.8, -3430.2, -0.1, 11.6, 4.8, 2.3, 3.4],
+      "shape": "gable",
+      "wall": "#dcd9ce",
+      "roof": "#a39a90",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.3, 0.05, 0.9, 2.05, "#8a5344"],
+          ["k", 0.7, 1.1, 0.7, 0.6]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-1016.6, -3434.6, -0.15, 5.4, 3.4, 2.2, 2.9],
+      "shape": "gable",
+      "wall": "#8a4a40",
+      "roof": "#a39a90",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["D", 0.5, 0.05, 0.9, 2.05, "#6b332f"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-1003.6, -3430.2, -0.1, 5, 3, 2.2, 2.8],
+      "shape": "lean",
+      "wall": "#8d7a66",
+      "roof": "#c6c4ba",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["D", 0.5, 0.05, 0.9, 2.05, "#6f5f50"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-1033.6, -3384.8, 1.49, 7.2, 4.6, 2.5, 3.9],
+      "shape": "gable",
+      "wall": "#ddd3b0",
+      "roof": "#b27a72",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [["L", 0.5, 0.05, 2.6, 2.1, "#cfc6a6"]],
+        "g-1": []
+      }
+    }
+  ],
+  "replaces": [
+    [-1043.7, -3444.1],
+    [-1025.3, -3460.4],
+    [-975.3, -3472.9],
+    [-951.9, -3478.9],
+    [-942.9, -3446.4]
+  ]
+}
