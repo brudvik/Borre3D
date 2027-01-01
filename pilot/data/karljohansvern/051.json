@@ -1,0 +1,44 @@
+{
+  "id": "KARLJOHANSVERN-051",
+  "title": "Gamle dokk, også kalt Steindokka",
+  "facts": [
+    "Dokka er bygd av hogd granitt fra 1852 til 1861. Den ble 35 meter lengre i 1947–51, og da brukte de betong",
+    "På flyfotoet ligger et skip på 62 meter i dokka. Det er helt dekket av stillas",
+    "Hvilket skip det var, vet vi ikke. Oppsynsskipet «Nornen» har riktig størrelse, men ingen kilde sier at hun var i Horten da",
+    "Skipet som ligger i dokka på fargebildet fra 1967, er et annet"
+  ],
+  "sources": [
+    "Hans Gunnar Stamsø, «Skipsbygging på Horten gjennom 150 år», 1968 (https://urn.nb.no/URN:NBN:no-nb_digibok_2012100106077)",
+    "Borreminne 2001, s. 70, «Årets nyheter i Gjengangeren fra 1851 og i 50 år» (https://www.borreminne.com/article/209-arets-nyheter-i-gjengangeren-fra-1851-og-i-50-ar): byggeåret",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Skråfoto i farger fra Widerøe, 7. september 1967 (Nasjonalbiblioteket, falt i det fri), nr. 181761: fargene, takene og vinduene",
+    "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder"
+  ],
+  "missing": [
+    "Navnet på skipet",
+    "Trappene, trinnene i sidene og portene. De er antatt",
+    "Hvordan skipet så ut under stillaset. Det er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Grå granitt og gråmalt skip. Fargen på skipet er antatt",
+  "buildings": [
+    {
+      "box": [1915, 4781, 0.8063, 110, 17, 2, 3],
+      "shape": "flat",
+      "wall": "#8c877f",
+      "roof": "#5f6769",
+      "isBare": true,
+      "drawn": true,
+      "parts": {
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    }
+  ]
+}
