@@ -141,9 +141,9 @@
       ["broadleaf", 411.5, 694.5, 12],
       ["broadleaf", 411, 706, 11],
       ["broadleaf", 410.5, 724, 12],
-      ["broadleaf", 410, 742, 12],
+      ["broadleaf", 411.0, 742.0, 12],
       ["broadleaf", 409.5, 758, 11],
-      ["broadleaf", 407, 773, 11]
+      ["broadleaf", 408.1, 773.5, 11]
     ],
     "bushes": [
       ["blossom", 417, 662, 3.6],

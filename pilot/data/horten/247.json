@@ -10,23 +10,11 @@
     "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/b344d3ef5660b6102e40b93e89a4fe11)",
     "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
   ],
-  "missing": [
-    "Hvem som bodde i huset",
-    "Når huset ble bygd",
-    "Sidene som ikke synes på bildene, er antatt"
-  ],
+  "missing": ["Hvem som bodde i huset", "Når huset ble bygd", "Sidene som ikke synes på bildene, er antatt"],
   "basis": "drawn",
   "buildings": [
     {
-      "box": [
-        1164.6,
-        2754,
-        0.89,
-        11.4,
-        9,
-        3.7,
-        7.6
-      ],
+      "box": [1164.6, 2754, 0.89, 11.4, 9, 3.7, 7.6],
       "shape": "gable",
       "wall": "#a9bfce",
       "roof": "#b0584f",
@@ -34,13 +22,7 @@
       "parts": {
         "boarded": true,
         "plinth": 0.5,
-        "chimneys": [
-          [
-            -1,
-            0.8,
-            "brick"
-          ]
-        ],
+        "chimneys": [[-1, 0.8, "brick"]],
         "annexes": [
           {
             "face": "l",
@@ -51,100 +33,34 @@
             "low": 3,
             "roof": "gable",
             "roofColour": "#b0584f",
-            "features": [
-              [
-                "T",
-                0.5,
-                1,
-                1.5,
-                1.4
-              ]
-            ]
+            "features": [["T", 0.5, 1, 1.5, 1.4]]
           }
         ],
         "fronts": {
           "l-1": {
-            "floors": [
-              [
-                1.0,
-                1.1,
-                1.4,
-                [
-                  1.9,
-                  9.5
-                ]
-              ]
-            ],
+            "floors": [[1.0, 1.1, 1.4, [1.9, 9.5]]],
             "frame": "#efebe0",
             "shop": {
               "high": 2.6,
               "wood": "#6b4a38",
-              "openings": [
-                [
-                  "D",
-                  5.1,
-                  6.1
-                ]
-              ]
+              "openings": [["D", 5.1, 6.1]]
             }
           },
           "l1": {
-            "floors": [
-              [
-                0.95,
-                1.1,
-                1.6,
-                [
-                  1.5,
-                  3.2,
-                  8.4,
-                  10
-                ]
-              ]
-            ],
+            "floors": [[0.95, 1.1, 1.6, [1.5, 3.2, 8.4, 10]]],
             "frame": "#efebe0"
           },
           "g1": {
             "floors": [
-              [
-                1.0,
-                1.1,
-                1.4,
-                [
-                  2.4,
-                  6.6
-                ]
-              ],
-              [
-                3.9,
-                1.2,
-                1.05,
-                [
-                  4.5
-                ]
-              ]
+              [1.0, 1.1, 1.4, [2.4, 6.6]],
+              [3.9, 1.2, 1.05, [4.5]]
             ],
             "frame": "#efebe0"
           },
           "g-1": {
             "floors": [
-              [
-                1.0,
-                1.1,
-                1.4,
-                [
-                  2.4,
-                  6.6
-                ]
-              ],
-              [
-                3.9,
-                1.2,
-                1.05,
-                [
-                  4.5
-                ]
-              ]
+              [1.0, 1.1, 1.4, [2.4, 6.6]],
+              [3.9, 1.2, 1.05, [4.5]]
             ],
             "frame": "#efebe0"
           }
@@ -152,65 +68,27 @@
       }
     },
     {
-      "box": [
-        1158.4,
-        2764,
-        -0.6,
-        9.6,
-        5.6,
-        2.7,
-        5
-      ],
+      "box": [1158.4, 2764, -0.6, 9.6, 5.6, 2.7, 5],
       "shape": "gable",
       "wall": "#a9bfce",
       "roof": "#b0584f",
       "parts": {
         "boarded": true,
         "plinth": 0.5,
-        "chimneys": [
-          [
-            2,
-            0,
-            "brick"
-          ]
-        ],
+        "chimneys": [[2, 0, "brick"]],
         "fronts": {
           "l1": {
-            "floors": [
-              [
-                1.0,
-                1,
-                1,
-                [
-                  2
-                ]
-              ]
-            ],
+            "floors": [[1.0, 1, 1, [2]]],
             "frame": "#efebe0",
             "shop": {
               "high": 2.2,
               "wood": "#4d5a66",
-              "openings": [
-                [
-                  "P",
-                  4,
-                  5.6
-                ]
-              ]
+              "openings": [["P", 4, 5.6]]
             }
           },
           "l-1": {},
           "g1": {
-            "floors": [
-              [
-                1.0,
-                1,
-                1,
-                [
-                  2.8
-                ]
-              ]
-            ],
+            "floors": [[1.0, 1, 1, [2.8]]],
             "frame": "#efebe0"
           },
           "g-1": {}
@@ -222,18 +100,9 @@
     "fences": [
       [
         [
-          [
-            1177.2,
-            2759.4
-          ],
-          [
-            1168.2,
-            2747.6
-          ],
-          [
-            1163.6,
-            2750.6
-          ]
+          [1177.0, 2759.6],
+          [1167.8, 2747.6],
+          [1163.6, 2750.6]
         ],
         "boards",
         0.9
