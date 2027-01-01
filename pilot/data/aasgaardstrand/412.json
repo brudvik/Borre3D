@@ -1,0 +1,96 @@
+{
+  "id": "AASGAARDSTRAND-412",
+  "title": "Hvitt hus med brukket tak",
+  "facts": [
+    "Hvitt hus med grått, brukket tak. Mot øst er det et lite glassbygg med eget tak",
+    "En turkis bil sto under et halvtak på nordsiden i 1960. Ved siden av ligger et lite, hvitt uthus"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002687",
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115508",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Kirkeenga 5",
+  "property": "2/45",
+  "buildings": [
+    {
+      "box": [-868.2, -3328.2, -0.2, 8.8, 9.2, 3.3, 8],
+      "shape": "gable",
+      "wall": "#e9e8e0",
+      "roof": "#77746f",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.6,
+        "knee": [1, 5.9],
+        "chimneys": [[0, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -2.2,
+            "to": 2.2,
+            "out": 1.8,
+            "high": 3.2,
+            "low": 2.6,
+            "roof": "lean",
+            "features": [
+              ["F", 0.25, 1.1, 0.8, 1.1],
+              ["F", 0.5, 1.1, 0.8, 1.1],
+              ["F", 0.75, 1.1, 0.8, 1.1]
+            ]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.3, 1.1, 1, 1.6],
+          ["F", 0.72, 1.1, 1, 1.6]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.33, 4, 0.9, 1.3],
+          ["F", 0.72, 4, 0.9, 1.3]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 4, 1.15, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-860.4, -3320.2, 1.37, 4, 3.4, 2.2, 3.2],
+      "shape": "gable",
+      "wall": "#e9e8e0",
+      "roof": "#8a8782",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["D", 0.5, 0.05, 0.9, 2.05, "#cfccc0"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "cars": [[-872.4, -3320.6, "car", "#4f9a9a", 10]]
+  }
+}
