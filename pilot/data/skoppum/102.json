@@ -2,14 +2,19 @@
   "id": "SKOPPUM-102",
   "title": "Hus i skogkanten ved Sandeveien",
   "facts": [
-    "Huset ligger der to veier møtes, med tett granskog inntil hagen på to sider. Taket har fire flater, og den ene lyser hvitt mot sola",
+    "Huset ligger der to veier møtes, med tett granskog inntil hagen på to sider. Langs veiene sto det hekker i 1964, og på nordsiden av huset stikker et lavt tilbygg med lyst tak ut",
     "Husene er målt opp på loddrette flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
   ],
   "sources": [
     "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
     "Kartverkets adresseregister: dagens adresse"
   ],
-  "missing": ["Hvem som bodde der i 1964", "Når husene ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når husene ble bygd",
+    "Vegger, vinduer og farger. De er antatt",
+    "Hva den lille, lyse gjenstanden i hagen vest for huset var. Den er ikke tegnet"
+  ],
   "basis": "map",
   "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
   "address": "Sandeveien 98",
@@ -26,7 +31,24 @@
         "chimneys": [[0, 0, "brick"]],
         "ridgeLength": 3,
         "boarded": true,
-        "wallKind": 2
+        "wallKind": 2,
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": -3.6,
+            "to": 5,
+            "out": 1.7,
+            "high": 2.9,
+            "low": 2.5,
+            "roof": "lean",
+            "roofColour": "#d9d6cc",
+            "features": [
+              ["D", 0.3, 0.3, 1, 2.05, "#6a4a35"],
+              ["G", 0.72, 1.1, 1.8, 1.1]
+            ]
+          }
+        ]
       },
       "walls": {
         "l1": [
@@ -47,5 +69,37 @@
       }
     }
   ],
-  "replaces": [[-1799.9, 469.5]]
+  "replaces": [[-1799.9, 469.5]],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [-1817, 482.4],
+          [-1820.6, 481.8],
+          [-1825, 475.6],
+          [-1831.6, 468],
+          [-1838, 459.4],
+          [-1843, 450]
+        ],
+        1.5,
+        1.2
+      ],
+      [
+        [
+          [-1814.6, 487.4],
+          [-1814.4, 490],
+          [-1812.6, 492.8]
+        ],
+        1.5,
+        1.1
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", -1820, 465.6, 4],
+      ["apple", -1822.6, 457.6, 3.6],
+      ["appleInBloom", -1824.4, 449, 4],
+      ["apple", -1818, 454, 3.4],
+      ["spruce", -1795.6, 458.6, 9]
+    ]
+  }
 }
