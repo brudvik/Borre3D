@@ -1,0 +1,53 @@
+{
+  "id": "ADAL-097",
+  "title": "Grunnmur ved Adalsveien",
+  "from": "1964-05-18",
+  "facts": [
+    "På flyfotoet fra 18. mai 1964 er grunnmuren til et nytt hus nettopp støpt, med en vegg midt i. Tomta er ryddet i granskogen like ved veien",
+    "Huset over kom senere"
+  ],
+  "sources": ["Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): grunnmuren og tomta"],
+  "missing": ["Hvem som bygde", "Når huset ble ferdig", "Høyden på muren. Den er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "buildings": [
+    {
+      "box": [-2589.1, -228.3, -0.19, 7.6, 7.1, 0.9, 0.9],
+      "shape": "flat",
+      "wall": "grey",
+      "roof": "grey",
+      "drawn": true
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [-2592.3, -224],
+          [-2584.8, -225.4],
+          [-2586, -232.7],
+          [-2593.5, -231],
+          [-2592.3, -224]
+        ],
+        "footing",
+        0.9
+      ],
+      [
+        [
+          [-2588.3, -225],
+          [-2589.1, -231.6]
+        ],
+        "footing",
+        0.8
+      ]
+    ],
+    "site": {
+      "planks": [[-2594.6, -231.8, 0.3, 3, 1.2, 0.5]],
+      "heaps": [
+        [-2589, -219, -0.2, 9, 4, 0.7],
+        [-2585, -234.8, 0.2, 3, 2.2, 0.6]
+      ]
+    },
+    "isNew": true
+  }
+}
