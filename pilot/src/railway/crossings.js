@@ -17,6 +17,9 @@ export const OPEN_CROSSINGS = [
   [1608.2, 2782.3],
 ];
 
+/** Which of them is the one at Langgrunn. */
+export const LANGGRUNN_CROSSING = 2;
+
 /**
  * Roads across the main line in the Adal valley (aerial photo of 1960): Solerødveien crosses both tracks beside the
  * station, and Stiveien the one track farther south. `width` is that of the road in metres. What kept people off the

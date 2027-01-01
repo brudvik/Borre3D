@@ -3,7 +3,8 @@
  *
  * Steinsnes had a gravel platform with a concrete edge north of the crossing in St. Halvards vei, and dark gates that
  * stood open (Widerøe's photos of 1960). The gates were old and sagging, and the signs were rusty (Gjengangeren 1964).
- * The other places are assumed to look the same. What the photos show of Steinsnes alone is in `steinsnes-halt.js`.
+ * Vestre Sande and the other crossings are assumed to look the same. What the photos show of Steinsnes alone is in
+ * `steinsnes-halt.js`. Langgrunn had a platform of planks, see `langgrunn-halt.js`.
  */
 import { createBuilder } from '../core/builder.js';
 import { signTexture } from '../core/building-parts.js';
@@ -12,8 +13,9 @@ import { obstacles } from '../core/meshes.js';
 import { groundHeight } from '../core/terrain.js';
 import { RAILWAY } from './alignment.js';
 import { layPlanks } from './level-crossing.js';
-import { OPEN_CROSSINGS } from './crossings.js';
+import { LANGGRUNN_CROSSING, OPEN_CROSSINGS } from './crossings.js';
 import { STATIONS } from './stations.js';
+import { buildLanggrunnHalt } from './langgrunn-halt.js';
 import { buildSteinsnesHalt } from './steinsnes-halt.js';
 import { buildHaltPlatform } from './track.js';
 
@@ -96,12 +98,18 @@ function buildGatedCrossing(s, number) {
  * Builds the halts and the crossings.
  */
 export function buildHalts() {
-  for (const { name, at, side, isStaffed, board = 0 } of STATIONS) {
-    if (isStaffed) continue;
+  for (const { name, at, side, isStaffed, hasOwnLook, board = 0 } of STATIONS) {
+    if (isStaffed || hasOwnLook) continue;
     const s = RAILWAY.distanceAt(...at);
     buildHaltPlatform(side, RAILWAY, s - HALF_PLATFORM, s + HALF_PLATFORM);
     addNameBoard(name.toUpperCase(), s + board, side, !board);
   }
   buildSteinsnesHalt();
-  OPEN_CROSSINGS.forEach((place, i) => buildGatedCrossing(RAILWAY.distanceAt(...place), i));
+  buildLanggrunnHalt(RAILWAY.distanceAt(...STATIONS.find(({ name }) => name == 'Langgrunn').at));
+  OPEN_CROSSINGS.forEach((place, i) => {
+    const s = RAILWAY.distanceAt(...place);
+    // at Langgrunn a photo shows neither gates nor crosses beside the track, only the navy's gate farther east
+    if (i == LANGGRUNN_CROSSING) layPlanks(s, 5.2);
+    else buildGatedCrossing(s, i);
+  });
 }
