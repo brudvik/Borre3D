@@ -1,0 +1,100 @@
+{
+  "id": "BORRE-199",
+  "title": "Sidebygningen på Søndre Vold, Borreveien 136",
+  "facts": [
+    "Den lange, hvite sidebygningen står i vinkel med hovedhuset. Vestre del er bolig, med dør, dobbelte vinduer og grunnmur av stein. Østre del er uthus, med to brede, lyse dører og tre små luker under takskjegget",
+    "Ved østgavlen er det et lite skur med skråtak. Like ved står en hvit utedo med lyst blikktak",
+    "To mørke piper står på mønet, over boligdelen",
+    "Borreminne 2015 forteller at det bodde to familier i sidebygningen i 1960-årene, en av dem i 2. etasje, med trapp utenpå opp til loftet. Bygningen var noe lengre enn i dag, og hadde kullskjul",
+    "I dag har bygningen adressen Borreveien 136"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 115425 fra 20. juli 1963, i det fri, Nasjonalbiblioteket",
+    "Widerøes fargebilde nr. 002607 fra 19. juli 1960, i det fri, Nasjonalbiblioteket",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Borreminne 2015, s. 54–58: «Oppvekst på Vold i 60-årene» (borreminne.com/article/403)",
+    "Kartverkets adresseregister og dagens kart: plass og adresse"
+  ],
+  "missing": [
+    "Når bygningen ble reist",
+    "Nordsiden, der trappa til loftet kan ha vært, sees ikke på bildene"
+  ],
+  "basis": "photo",
+  "colours": "Hvitt med rødt tegltak, som på fargefotoet fra 1960",
+  "address": "Borreveien 136",
+  "property": "17/5",
+  "buildings": [
+    {
+      "box": [439.5, 382.8, 0.125, 18.5, 6.8, 3.45, 5.95],
+      "shape": "gable",
+      "wall": "#e6e3d8",
+      "roof": "#7c5044",
+      "base": 29.4,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.35,
+        "chimneys": [
+          [-4.6, 0, "dark"],
+          [-0.2, 0, "dark"]
+        ],
+        "wallKind": 2,
+        "plainGables": true,
+        "deep": 1.6,
+        "annexes": [
+          {
+            "face": "g",
+            "from": -1.1,
+            "to": 3.3,
+            "out": 2.2,
+            "high": 2.5,
+            "low": 1.5,
+            "floor": -0.8,
+            "wall": "#e6e3d8",
+            "features": [["D", 0.25, -0.75, 1, 1.75, "#d5d6d0"]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.13, 1.2, 0.9, 1.35],
+          ["F", 0.279, 1.1, 0.9, 1.45],
+          ["D", 0.381, 0.55, 0.95, 2.1, "#c9ccc8"],
+          ["F", 0.48, 1.27, 0.95, 1.38],
+          ["F", 0.572, 1.27, 0.95, 1.38],
+          ["L", 0.688, -0.45, 2.05, 2.1],
+          ["L", 0.86, -0.5, 2.3, 2.05],
+          ["O", 0.702, 2.75, 0.5, 0.5],
+          ["O", 0.815, 2.75, 0.5, 0.5],
+          ["O", 0.93, 2.75, 0.5, 0.5]
+        ],
+        "g1": [],
+        "l-1": [
+          ["F", 0.3, 1.2, 0.9, 1.35],
+          ["D", 0.5, 0.5],
+          ["F", 0.62, 1.2, 0.9, 1.35],
+          ["F", 0.85, 1.2, 0.9, 1.35]
+        ],
+        "g-1": []
+      }
+    },
+    {
+      "box": [454.3, 384.3, 0.05, 2.6, 1.9, 1.8, 2.7],
+      "shape": "gable",
+      "wall": "#e4e1d6",
+      "roof": "#8d938f",
+      "base": 28.6,
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.05,
+        "chimneys": [],
+        "roofKind": 1
+      },
+      "walls": {
+        "l1": [["k", 0.45, 0.8, 0.65, 0.3]],
+        "g1": [["D", 0.5, 0.05, 0.75, 1.6, "#d5d6d0"]],
+        "g-1": [],
+        "l-1": []
+      }
+    }
+  ]
+}
