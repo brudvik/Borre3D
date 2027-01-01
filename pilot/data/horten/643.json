@@ -1,0 +1,114 @@
+{
+  "id": "HORTEN-643",
+  "title": "Rybergs gate 9, det gule huset ved bryggeriet",
+  "facts": [
+    "Gult hus i to etasjer med store vinduer mot sjøen og veranda i sør. Det er med på bildene fra 1955",
+    "Det sto en hvit pipe på vestsiden, og en lang, klippet hekk gikk ned mot jernbanen",
+    "I hagen var det frukttrær i blomst og et lite gult uthus da fargefotoet fra 1960 ble tatt",
+    "Målt i fotoene er huset omtrent 10,7 x 8,2 m, og mønet ligger 8 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002483 (https://www.nb.no/items/b97c913276d7d1cb7c70d538c00cf63c)",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002484 (https://www.nb.no/items/595d2a321a7ff01c72f4713da295d0f5)",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse og tak",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto fra 1960",
+  "address": "Rybergs gate 9",
+  "property": "126/238",
+  "buildings": [
+    {
+      "box": [1435.25, 2455.05, 1.178, 10.7, 8.2, 6, 8],
+      "shape": "gable",
+      "wall": "#cb9734",
+      "roof": "#8a6152",
+      "base": 8.75,
+      "parts": {
+        "plinth": 0.7,
+        "plinthColour": "#dedbd0",
+        "chimneys": [[-0.4, -1.6, "white"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -4.1,
+            "to": 1.2,
+            "out": 2.6,
+            "high": 2.75,
+            "low": 2.5,
+            "roof": "lean",
+            "open": "posts",
+            "floor": 0.1,
+            "back": true,
+            "wall": "#e6e3d8"
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.32, 3.75, 0.95, 1.15],
+          ["G", 0.7, 3.6, 2.3, 1.3],
+          ["A", 0.9, 3.3, 1.5, 1],
+          ["G", 0.28, 0.95, 2.1, 1.25],
+          ["G", 0.72, 0.95, 2.4, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.3, 3.75, 0.95, 1.15],
+          ["D", 0.3, 0.15, 1, 2.05],
+          ["F", 0.78, 0.95, 1, 1.2]
+        ],
+        "l-1": [
+          ["F", 0.2, 3.75, 0.95, 1.1],
+          ["F", 0.7, 3.75, 0.95, 1.1],
+          ["D", 0.5, 0.25, 0.95, 2.05],
+          ["F", 0.8, 0.95, 0.95, 1.15]
+        ],
+        "g1": [
+          ["F", 0.5, 3.75, 0.95, 1.1],
+          ["F", 0.5, 0.95, 0.95, 1.1]
+        ]
+      }
+    },
+    {
+      "box": [1452.3, 2441.5, 1.178, 3, 2.4, 2, 2.8],
+      "shape": "gable",
+      "wall": "#cb9734",
+      "roof": "#8a6152",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["F", 0.5, 0.9, 0.7, 0.7, "#e6e3d8"]],
+        "g1": [],
+        "g-1": [],
+        "l-1": []
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [1444.6, 2473.4],
+          [1462, 2465]
+        ],
+        1.3,
+        1.3
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 1446, 2444, 5],
+      ["appleInBloom", 1450, 2450, 5],
+      ["appleInBloom", 1441, 2440.6, 4.6]
+    ],
+    "isNew": true
+  },
+  "replaces": [[1435.8, 2452.8]]
+}
