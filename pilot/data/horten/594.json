@@ -1,0 +1,80 @@
+{
+  "id": "HORTEN-594",
+  "title": "Parkveien 24, nytt, bredt hus",
+  "from": "1964-05-18",
+  "facts": [
+    "Tomta var ikke bebygd på fotoet fra 1960",
+    "I flyfotoet fra 1964 står huset ferdig, bredt og lavt, med mørk skygge midt i taket. På nabotomta, nummer 22, var bare muren støpt",
+    "Målt i flyfotoet er huset omtrent 12,0 x 10,6 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002488: tomta før huset kom",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Akkurat når huset ble bygd. Datoen på kortet er dagen for flyfotoet, som er det første som viser det",
+    "Vegger, vinduer, farger og høyder. Bare taket sees på flyfotoet, resten er antatt etter nabohusene"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Parkveien 24",
+  "property": "19/224",
+  "buildings": [
+    {
+      "box": [1234.2, 1827.9, 0.986, 12, 10.6, 2.8, 4.6],
+      "shape": "gable",
+      "wall": "#e6e2d6",
+      "roof": "#8a8884",
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[0.8, -0.3, "brick"]],
+        "boarded": true
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.24, 1.0, 2.2, 1.35],
+          ["F", 0.56, 1.15, 1.15, 1.2],
+          ["F", 0.84, 1.15, 1.15, 1.2]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.15, 1.1, 1.2],
+          ["D", 0.5, 0.25, 0.95, 2.05],
+          ["F", 0.8, 1.15, 1.1, 1.2]
+        ],
+        "g1": [
+          ["F", 0.3, 1.15, 1.1, 1.2],
+          ["F", 0.72, 1.15, 1.1, 1.2]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.15, 1.1, 1.2],
+          ["F", 0.72, 1.15, 1.1, 1.2]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "isNew": true,
+    "fences": [
+      [
+        [
+          [1242, 1841],
+          [1248, 1850.5],
+          [1256.5, 1845.5],
+          [1250.5, 1836],
+          [1242, 1841]
+        ],
+        "footing",
+        0.6
+      ]
+    ],
+    "site": {
+      "heaps": [[1236, 1843.5, 0.6, 4.5, 3, 1.2]]
+    }
+  },
+  "replaces": [
+    [1236.6, 1826.7],
+    [1249.3, 1843.1]
+  ]
+}
