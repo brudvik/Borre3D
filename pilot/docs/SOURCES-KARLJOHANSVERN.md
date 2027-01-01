@@ -243,6 +243,14 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
   on the aerial photo of 1964. Today the cutting is wider on the west side, for the path.
 - The walls follow the height of the earth behind them. They are drawn in `src/karljohansvern/ramparts/rampart-gate.js`.
 
+## The battery at Tivoli (KARLJOHANSVERN-085)
+
+- History: Hortenleksikon, «Tivolibatteriet» (Jan Ingar Hansen). Its photo looks south over both gun places to the mound
+  and the front of the magazine; it was used for the brick, the thick rim of concrete and the barred stores.
+- drawing of 1887 (navy museum, shown in the same article): heights from 25 to 47 feet, which fits the laser heights of
+  today. The front is 7.1 m wide and 3.3 m high, the door 1.06 by 1.95 m, and the room behind 4.5 m wide.
+- On the aerial photo of 1964 both gun places are light horseshoes, open to the south-west, with about 2.5 m of shadow.
+
 ## The docks
 
 - **The large dock** was begun in the autumn of 1959 and was in use in the spring of 1962. It measures about 231 by 36 m in
