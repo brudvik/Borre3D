@@ -1,0 +1,100 @@
+{
+  "id": "GRANLY-066",
+  "title": "Rørehagen 7, lyseblått hus med hvite skodder",
+  "facts": [
+    "Lyseblått hus med teglrødt tak og hvite skodder. Foran stuevinduet er det en hvit terrasse med trapp, og kjelleren har dør rett ut på gårdsplassen",
+    "En liten, rød bil sto ved huset i juli 1960. Langs gata var det nettopp plantet en rad småbusker",
+    "I 1964 var huset bygd på mot nordøst"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002590, 002604 og 002605",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Rørehagen 7",
+  "property": "20/289",
+  "buildings": [
+    {
+      "box": [500.8, 1428.6, 0.05, 12.8, 9.6, 3.5, 6.2],
+      "shape": "gable",
+      "wall": "#9fb4c2",
+      "roof": "#b06a5c",
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [[1.4, 0.1, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -6.2,
+            "to": 0.6,
+            "out": 2.4,
+            "high": 0.9,
+            "low": 0.9,
+            "roof": "deck",
+            "parapet": "#eceae0",
+            "steps": true
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["S", 0.33, 1, 2.4, 1.5, "#eceae0"],
+          ["S", 0.76, 1.1, 1.5, 1.3, "#eceae0"],
+          ["k", 0.62, 0.1, 0.6, 0.4]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["D", 0.5, 0.5, 0.95, 2.05, "#7a5632"]
+        ],
+        "g1": [
+          ["S", 0.3, 1.3, 1.3, 1, "#eceae0"],
+          ["S", 0.72, 1.1, 1.1, 1.3, "#eceae0"],
+          ["k", 0.5, 3.9, 0.8, 0.7]
+        ],
+        "g-1": [["F", 0.5, 1.35, 1.15, 1.25]]
+      }
+    },
+    {
+      "box": [510, 1433.4, 0.05, 5.6, 5.8, 3, 4.4],
+      "shape": "gable",
+      "wall": "#9fb4c2",
+      "roof": "#bdbab0",
+      "isOutbuilding": true,
+      "from": "1964-05-18",
+      "parts": {
+        "plinth": 0.2,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["L", 0.5, 0.05, 2.6, 2.1, "#dedace"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "bushes": [
+      ["bush", 488.4, 1428, 0.8],
+      ["bush", 488.5, 1425, 0.8],
+      ["bush", 488.6, 1422, 0.8],
+      ["bush", 488.8, 1419, 0.8],
+      ["bush", 488.9, 1416, 0.8],
+      ["bush", 489.0, 1413, 0.8],
+      ["bush", 489.1, 1410, 0.8],
+      ["bush", 489.2, 1407, 0.8]
+    ]
+  }
+}
