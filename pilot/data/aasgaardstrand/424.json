@@ -1,0 +1,95 @@
+{
+  "id": "AASGAARDSTRAND-424",
+  "title": "Blått hus med flatt tak",
+  "facts": [
+    "Lavt hus med flatt, rødt tak og store vinduer rundt hjørnet, slik moderne hus så ut rundt 1960. De to delene av huset er skjøvet litt fra hverandre",
+    "Det var gult og nybygd i 1960, og blått i 1963. Et hvitt stakittgjerde på mur går mot veien, og foran er det satt ut roser i rad"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002685",
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115508 og 115601",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Kjærveien 42",
+  "property": "2/183",
+  "buildings": [
+    {
+      "box": [-683.8, -3373.2, 1.36, 7.4, 8.6, 3.5, 3.7],
+      "shape": "flat",
+      "wall": "#6f8fa5",
+      "roof": "#93504e",
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [[-1, -1, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [["G", 0.28, 1, 2.4, 1.8]],
+        "l-1": [["F", 0.5, 1.5, 1.15, 1.25]],
+        "g1": [],
+        "g-1": [
+          ["F", 0.2, 1.6, 1, 0.9],
+          ["G", 0.8, 1, 2, 1.8]
+        ]
+      }
+    },
+    {
+      "box": [-685.2, -3365.2, 1.36, 9, 6.8, 3.5, 3.7],
+      "shape": "flat",
+      "wall": "#6f8fa5",
+      "roof": "#93504e",
+      "parts": {
+        "plinth": 0.8,
+        "boarded": true,
+        "chimneys": [],
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.3, 1.6, 1.3, 1.1],
+          ["F", 0.75, 1.5, 1.3, 1.1]
+        ],
+        "l-1": [
+          ["F", 0.3, 1.5, 1.15, 1.25],
+          ["D", 0.7, 0.7, 0.95, 2.05, "#dcd9ce"]
+        ],
+        "g1": [["F", 0.5, 1.5, 1.15, 1.25]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [-699.8, -3377],
+          [-697.4, -3366],
+          [-692.6, -3349.6]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "benches": [[-677, -3367, 1.3, 1.6]],
+    "bushes": [
+      ["whiteBush", -673.4, -3377.0, 0.7],
+      ["whiteBush", -673.1, -3375.4, 0.7],
+      ["whiteBush", -672.8, -3373.8, 0.7],
+      ["whiteBush", -672.6, -3372.2, 0.7],
+      ["whiteBush", -672.3, -3370.6, 0.7],
+      ["whiteBush", -672.0, -3369.0, 0.7],
+      ["whiteBush", -671.7, -3367.4, 0.7],
+      ["whiteBush", -671.4, -3365.8, 0.7],
+      ["whiteBush", -671.2, -3364.2, 0.7]
+    ]
+  }
+}
