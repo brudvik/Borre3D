@@ -1,0 +1,172 @@
+{
+  "id": "BORRE-202",
+  "title": "Den hvite villaen ved jernbanen på Vold",
+  "facts": [
+    "Hvit villa i halvannen etasje i sveitserstil, mellom Borreveien og jernbanen. Gavlene har spir og utskåret pynt under mønet, og mot sør er det et ark med to hvite vindskier som går helt opp til mønet",
+    "Målene er regnet ut fra to skråfoto: omtrent 9,8 × 7,8 m, med mønet snaut 9 m over golvet. Grunnmuren er av stein, med kjellervinduer",
+    "Under østgavlen henger det et rødbrunt espalier på muren. To mørke piper står på mønet",
+    "Bak huset står en hvit garasje med rødt tak, og en liten hvit utedo med mørkt tak. Gårdsplassen er gruslagt, og hagen var full av frukttrær",
+    "Ved jernbanen viser flyfotoet en liten, lys bygning som ikke står på bildet fra 1963",
+    "Huset er borte i dag"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 115425 fra 20. juli 1963, i det fri, Nasjonalbiblioteket",
+    "Widerøes fargebilde nr. 002607 fra 19. juli 1960, i det fri, Nasjonalbiblioteket",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Dagens kart: huset er borte"
+  ],
+  "missing": [
+    "Hvem som bodde her",
+    "Når huset ble bygd og revet",
+    "Vest- og nordsiden sees ikke på bildene. Døra og vinduene der er antatt",
+    "Hva den lyse bygningen ved jernbanen var"
+  ],
+  "basis": "photo",
+  "colours": "Hvitt med rødbrunt tegltak, som på fargefotoet fra 1960",
+  "buildings": [
+    {
+      "box": [426.8, 323.6, 0.136, 9.75, 7.8, 4.2, 8.85],
+      "shape": "gable",
+      "wall": "#ebe9e0",
+      "roof": "#744a44",
+      "base": 27.75,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.45,
+        "plinthColour": "#a09a8f",
+        "chimneys": [
+          [-2.1, 0, "dark"],
+          [0.9, 0, "dark"]
+        ],
+        "wallKind": 2,
+        "finials": 1.3,
+        "wings": [],
+        "dormers": [
+          {
+            "at": -2.3,
+            "width": 3.3,
+            "sill": 4.15,
+            "eave": 5.5,
+            "ridge": 8.8,
+            "shape": "lean",
+            "features": [["T", 0.5, 4.3, 1, 0.95]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.264, 1.5, 1.05, 1.6],
+          ["T", 0.722, 1.5, 1.05, 1.6],
+          ["K", 0.267, 0.1, 0.8, 0.3],
+          ["K", 0.72, 0.1, 0.8, 0.3]
+        ],
+        "g1": [
+          ["T", 0.267, 1.5, 0.95, 1.45],
+          ["T", 0.712, 1.5, 0.95, 1.45],
+          ["T", 0.347, 4.12, 0.85, 1.32],
+          ["T", 0.643, 4.12, 0.85, 1.32],
+          ["k", 0.514, 6.2, 0.6, 0.45],
+          ["X", 0.55, 0.02, 5.6, 0.36, "#7a4b42"]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.5, 0.95, 1.45],
+          ["T", 0.72, 1.5, 0.95, 1.45],
+          ["T", 0.5, 4.12, 0.95, 1.32]
+        ],
+        "l-1": [
+          ["T", 0.2, 1.5, 1.05, 1.6],
+          ["B", 0.5, 0.45],
+          ["T", 0.8, 1.5, 1.05, 1.6]
+        ]
+      }
+    },
+    {
+      "box": [424.3, 334.6, 0.09, 5.9, 4.4, 2.3, 4],
+      "shape": "gable",
+      "wall": "#e6e3d8",
+      "roof": "#7a4b44",
+      "base": 28.1,
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "chimneys": [],
+        "wallKind": 2
+      },
+      "walls": {
+        "g1": [["L", 0.5, 0.1, 2.5, 2.05]],
+        "l1": [["F", 0.5, 1, 0.9, 0.8]],
+        "g-1": [],
+        "l-1": []
+      }
+    },
+    {
+      "box": [430.3, 337.9, 0.1, 1.5, 1.9, 1.9, 2.7],
+      "shape": "gable",
+      "wall": "#e6e3d8",
+      "roof": "#5d5c5f",
+      "base": 28.35,
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.05,
+        "chimneys": []
+      },
+      "walls": {
+        "g1": [["k", 0.5, 1.3, 0.35, 0.5]],
+        "l1": [["D", 0.5, 0.05, 0.7, 1.65, "#d5d6d0"]],
+        "g-1": [],
+        "l-1": []
+      }
+    },
+    {
+      "box": [454, 332.4, 0.05, 4.4, 2.4, 2, 2.5],
+      "shape": "gable",
+      "wall": "#dedbd0",
+      "roof": "#a7a69f",
+      "base": 27.8,
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.05,
+        "chimneys": [],
+        "roofKind": 5
+      },
+      "walls": {
+        "l-1": [["D", 0.5, 0.05, 0.8, 1.75, "#d5d6d0"]],
+        "l1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [392, 306],
+        [449, 306],
+        [463, 330],
+        [440, 341],
+        [392, 340]
+      ]
+    ],
+    "flagpoles": [[411.5, 357, 9]],
+    "fences": [
+      [
+        [
+          [389.5, 326],
+          [390.5, 338.5]
+        ],
+        "wire",
+        1.1
+      ]
+    ],
+    "bushes": [
+      ["fruit", 440, 322, 3.6],
+      ["fruit", 446, 326, 3.4],
+      ["fruit", 437, 314, 3.4],
+      ["fruit", 430, 311, 3],
+      ["fruit", 419, 311.5, 3],
+      ["fruit", 442, 333, 3.4],
+      ["fruit", 448, 319, 3.2],
+      ["fruit", 452, 325.5, 3]
+    ]
+  }
+}
