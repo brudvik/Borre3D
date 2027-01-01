@@ -1,0 +1,67 @@
+{
+  "id": "GRANLY-060",
+  "title": "Tveitenveien 41, grått hus med overbygd inngang",
+  "facts": [
+    "Hus med grå, stående kledning og teglrødt tak. Taket går ut over en overbygd inngang i det ene hjørnet mot sør",
+    "Gavlen mot gata har tre små vinduer på rad oppe og to nede. Grusen lå nylagt rundt huset i juli 1960"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002590 og 002604",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Tveitenveien 41",
+  "property": "20/310",
+  "buildings": [
+    {
+      "box": [465.6, 1399.8, 0.1, 10.6, 10, 3.6, 7],
+      "shape": "gable",
+      "wall": "#7f8080",
+      "roof": "#b06a5c",
+      "parts": {
+        "plinth": 0.4,
+        "chimneys": [[1.6, 0, "dark"]],
+        "fronts": {
+          "l1": {
+            "hasFeatures": true,
+            "panels": [[0.2, 3.9, 0.1, 2.9, "#3b3a3a"]]
+          }
+        },
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.2, 0.5, 1.6, 2],
+          ["K", 0.6, -0.1, 0.7, 0.35]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.36, 4, 0.95, 1.15],
+          ["F", 0.5, 4, 0.95, 1.15],
+          ["F", 0.64, 4, 0.95, 1.15],
+          ["F", 0.28, 1.2, 1.2, 1.25],
+          ["F", 0.74, 1.2, 1.2, 1.25],
+          ["K", 0.4, -0.1, 0.7, 0.35],
+          ["K", 0.8, -0.1, 0.7, 0.35]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ]
+      }
+    }
+  ]
+}
