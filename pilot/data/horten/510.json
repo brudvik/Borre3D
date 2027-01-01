@@ -1,0 +1,85 @@
+{
+  "id": "HORTEN-510",
+  "title": "Halvdan Svartes gate 54, hvitt hus med overbygd uteplass",
+  "facts": [
+    "Hvitt hus med brunt tegltak og en overbygd uteplass i hjørnet mot hagen",
+    "Taket er litt svaiet, og på gavlen er det tre vinduer på rad ned mot bakken",
+    "På gårdsplassen er det grus rundt hele huset",
+    "Målt i fotoene er huset omtrent 9,2 x 8,6 m, og mønet ligger 7,7 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002493",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Halvdan Svartes gate 54",
+  "property": "20/125",
+  "buildings": [
+    {
+      "box": [1025.6, 1899.5, 1.18, 9.2, 8.6, 3.36, 7.7],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#988173",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-0.04, 0.0, "brick"]],
+        "plinthColour": "#8d8880"
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.325, 0.77, 2.55, 1.58, "#5f86a5"],
+          ["k", 0.76, -0.26, 0.51, 0.45]
+        ],
+        "l-1": [
+          ["G", 0.675, 0.77, 2.55, 1.58, "#5f86a5"],
+          ["k", 0.24, -0.26, 0.51, 0.45],
+          ["D", 0.5, 0.25, 0.95, 2.05]
+        ],
+        "g-1": [
+          ["T", 0.51, 4.44, 1.76, 2.03],
+          ["T", 0.739, 2.3, 2.29, 2.35]
+        ],
+        "g1": [
+          ["T", 0.49, 4.44, 1.76, 2.03],
+          ["T", 0.261, 2.3, 2.29, 2.35]
+        ]
+      }
+    },
+    {
+      "box": [1000.9, 1918.4, 1.18, 4, 2.6, 1.9, 2.3],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#b4b1a6",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {}
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 1018.2, 1894.3, 6],
+      ["appleInBloom", 1030.9, 1906.2, 5],
+      ["appleInBloom", 1032.2, 1882.4, 4.5],
+      ["appleInBloom", 1034.7, 1904.6, 5]
+    ],
+    "clear": [
+      [
+        [1008.6, 1882.5],
+        [1042.6, 1882.5],
+        [1042.6, 1916.5],
+        [1008.6, 1916.5]
+      ]
+    ]
+  },
+  "replaces": [[1026.7, 1899.9]]
+}
