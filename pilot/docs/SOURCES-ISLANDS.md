@@ -174,3 +174,15 @@ from the loading place to the stores in the east. **Assumed:** that this was the
   1946 because of shipworm, and that stumps remain. Four marks in the photo of 1964 fit. **Assumed:** that they are the
   stumps, and how high they stood.
 - The pier on the mainland is in the photo, which ends at its outer end. **Unknown:** its owner and its use.
+
+## OYENE-122: the landing and the slip on Mellomøya
+
+- Both are in the aerial photo of 18 May 1964. The landing in the east grows from about 2 to 4.7 metres. In the north, two
+  pale timbers go out from the land. **Assumed:** the height of the landing, and that the timbers were a slip.
+
+## The measured mile, which is not drawn
+
+- [Hortenleksikon](https://hortenleksikon.min-sky.org/artikkel/hortensmila), by Jan Ingar Hansen, tells of four tall masts
+  with a triangle on top, two on Mellomøya and two on Løvøya or Falkensten. New ships were timed between them.
+- **Unknown:** where they stood, and since when. They are not on today's sea chart (Kartverket) or in OpenStreetMap, and were
+  not found in the photo of 1964 or in today's laser heights.

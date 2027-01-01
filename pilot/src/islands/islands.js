@@ -19,6 +19,7 @@ import { buildBoatSlip } from './vealos/boat-slip.js';
 import { buildNorskeLove } from './norske-love/norske-love.js';
 import { buildYardStores } from './vealos/yard-stores.js';
 import { buildBridgeStumps } from './bridge-stumps.js';
+import { buildWoodLandings } from './wood-landings.js';
 
 /**
  * Builds it.
@@ -42,4 +43,5 @@ export function buildIslands() {
   buildNorskeLove();
   buildYardStores();
   buildBridgeStumps();
+  buildWoodLandings();
 }
