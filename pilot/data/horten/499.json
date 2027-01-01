@@ -1,0 +1,106 @@
+{
+  "id": "HORTEN-499",
+  "title": "St. Halvards vei 3, vinrødt hus i to etasjer",
+  "facts": [
+    "Vinrødt trehus i to fulle etasjer med lyst tak, hvite vinduer og lys grunnmur",
+    "Bilen som sto i innkjørselen i 1960, var blå",
+    "Den lille garasjen mot øst sees i flyfotoet fra 1964",
+    "Målt i fotoene er huset omtrent 9,4 x 8,3 m, og mønet ligger 8,2 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002492",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "St Halvards vei 3",
+  "property": "20/281",
+  "buildings": [
+    {
+      "box": [1127.3, 1966.6, 1.088, 9.4, 8.3, 5.64, 8.17],
+      "shape": "gable",
+      "wall": "#762f43",
+      "roof": "#c1b8a7",
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [[-1.07, 0.0, "brick"]],
+        "plinthColour": "#d6d2c6"
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.255, 4.04, 2.28, 1.12],
+          ["F", 0.757, 4.09, 1.7, 1.33],
+          ["G", 0.252, 1.4, 2.29, 1.23],
+          ["F", 0.756, 1.46, 1.67, 1.2],
+          ["K", 0.201, -0.0, 0.93, 0.19]
+        ],
+        "l-1": [
+          ["G", 0.745, 4.04, 2.28, 1.12],
+          ["F", 0.243, 4.09, 1.7, 1.33],
+          ["G", 0.748, 1.4, 2.29, 1.23],
+          ["F", 0.244, 1.46, 1.67, 1.2],
+          ["K", 0.799, -0.0, 0.93, 0.19],
+          ["D", 0.5, 0.25, 0.95, 2.05]
+        ],
+        "g-1": [
+          ["k", 0.469, 5.87, 1.39, 1.62],
+          ["F", 0.253, 3.42, 1.86, 2.02],
+          ["F", 0.749, 3.51, 2.05, 2.03],
+          ["F", 0.265, 0.75, 1.94, 2.05],
+          ["F", 0.744, 0.84, 1.98, 2.06]
+        ],
+        "g1": [
+          ["k", 0.531, 5.87, 1.39, 1.62],
+          ["F", 0.747, 3.42, 1.86, 2.02],
+          ["F", 0.251, 3.51, 2.05, 2.03],
+          ["F", 0.735, 0.75, 1.94, 2.05],
+          ["F", 0.256, 0.84, 1.98, 2.06]
+        ]
+      }
+    },
+    {
+      "box": [1149, 1961, -0.5, 3.6, 3, 2.2, 2.9],
+      "shape": "gable",
+      "wall": "#d9d5c8",
+      "roof": "#b4b1a6",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {}
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1125.8, 1955.9, 5],
+      ["appleInBloom", 1133.0, 1961.7, 4.5],
+      ["broadleaf", 1131.3, 1948.9, 3]
+    ],
+    "clear": [
+      [
+        [1110.3, 1949.6],
+        [1144.3, 1949.6],
+        [1144.3, 1983.6],
+        [1110.3, 1983.6]
+      ]
+    ],
+    "hedges": [
+      [
+        [
+          [1129.8, 1954.3],
+          [1137.8, 1948.7]
+        ],
+        1,
+        0.9
+      ]
+    ]
+  },
+  "replaces": [[1128.8, 1963.7]]
+}
