@@ -1,0 +1,128 @@
+{
+  "id": "KARLJOHANSVERN-020",
+  "title": "Stallen og uthusene på Horten gård",
+  "facts": [
+    "Stallen er fra 1859, med utmurt bindingsverk og rødmalte bord utenpå. Den hadde sju spiltau, og en stige opp til høyloftet",
+    "Porten er dobbel, med fyllinger. Over den er luka der høyet ble heist inn. Stallen har ingen vinduer",
+    "De lave uthusene sør for stallen har lyst blikktak med et luftetårn på mønet",
+    "Det røde skuret på den andre siden av plassen er målt på flyfotoet. Det er borte i dag, og et annet skur står i nærheten"
+  ],
+  "sources": [
+    "Landsverneplan for Forsvaret, Karljohansvern (https://lovdata.no/dokument/LF/forskrift/2006-05-31-588): hva husene ble brukt til, og byggeår",
+    "Forsvarsbygg, «Stall» (inventar 0051): murene, porten og spiltauene",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Skråfoto i farger fra Widerøe, 8. juni 1967 (Nasjonalbiblioteket, falt i det fri), nr. 176046: fargene, takene og vinduene",
+    "Skråfoto i farger fra Widerøe, 1969 (Nasjonalbiblioteket, falt i det fri), nr. 191467: fargene, takene og vinduene",
+    "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder"
+  ],
+  "missing": [
+    "Om det var hester her i 1964",
+    "Dørene på uthusene. De er tegnet etter fargebildene, der bare noen synes",
+    "Når det røde skuret ble revet"
+  ],
+  "basis": "photo",
+  "colours": "Rødt med hvite dører, rødbrun tegl og lyst grønngrått blikk, som på fargebildet fra 1967",
+  "buildings": [
+    {
+      "box": [2216, 4706.2, 1.501, 12.6, 10.8, 3.7, 6.7],
+      "shape": "gable",
+      "wall": "#8e3a34",
+      "roof": "#a5603f",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "stonePlinth": true,
+        "plinth": 0.4,
+        "plinthColour": "#8a857b",
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [["X", 0.25, 0.1, 1, 2, "#e0dccf"]],
+        "l-1": [],
+        "g1": [
+          ["L", 0.5, 0.05, 2.4, 2.5, "#e0dccf"],
+          ["X", 0.5, 3.9, 1.3, 1.5, "#e0dccf"]
+        ],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2214.6, 4683.4, 1.501, 33, 9.6, 2.8, 4.5],
+      "shape": "gable",
+      "wall": "#8e3a34",
+      "roof": "#a3aaa0",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "roofKind": 1,
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.28, 0.05, 2.4, 2, "#e0dccf"],
+          ["L", 0.487, 0.05, 2.4, 2, "#e0dccf"],
+          ["L", 0.693, 0.05, 2.4, 2, "#e0dccf"],
+          ["L", 0.9, 0.05, 2.4, 2, "#e0dccf"]
+        ],
+        "l-1": [
+          ["X", 0.1, 0.1, 1.1, 1.9, "#e0dccf"],
+          ["X", 0.367, 0.1, 1.1, 1.9, "#e0dccf"],
+          ["X", 0.633, 0.1, 1.1, 1.9, "#e0dccf"],
+          ["X", 0.9, 0.1, 1.1, 1.9, "#e0dccf"],
+          ["k", 0.24, 1.3, 0.7, 0.7, "#efece2"],
+          ["k", 0.5, 1.3, 0.7, 0.7, "#efece2"],
+          ["k", 0.76, 1.3, 0.7, 0.7, "#efece2"]
+        ],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2214.8, 4688, 1.501, 1.1, 1.1, 5.2, 6.1],
+      "shape": "hip",
+      "wall": "#a3aaa0",
+      "roof": "#6c7470",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2235.6, 4722.5, -0.0524, 19.2, 6, 2.5, 4.4],
+      "shape": "gable",
+      "wall": "#8e3a34",
+      "roof": "#84564a",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [
+          ["X", 0.1, 0.1, 1, 1.9, "#e0dccf"],
+          ["X", 0.3, 0.1, 1, 1.9, "#e0dccf"],
+          ["X", 0.5, 0.1, 1, 1.9, "#e0dccf"],
+          ["X", 0.7, 0.1, 1, 1.9, "#e0dccf"],
+          ["X", 0.9, 0.1, 1, 1.9, "#e0dccf"]
+        ],
+        "l-1": [["k", 0.5, 1.3, 0.7, 0.7, "#efece2"]],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    }
+  ]
+}
