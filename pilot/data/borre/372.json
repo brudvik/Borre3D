@@ -1,0 +1,33 @@
+{
+  "id": "BORRE-372",
+  "title": "Lite uthus i kjerret sør for jernbanen",
+  "facts": ["Et lite uthus med lyst tak mellom busker og trær, rett sør for jernbanelinja ved Borre stasjon"],
+  "sources": ["Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"],
+  "missing": ["Hvem som eide det, og når det ble bygd", "Bilder fra siden. Vegger, dør og farger er antatt"],
+  "basis": "map",
+  "colours": "Flyfotoet er svart-hvitt. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [166, 158.9, 0.09, 4, 2.7, 2.1, 2.5],
+      "shape": "lean",
+      "wall": "#8a8073",
+      "roof": "#dcdad2",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.35, 0.05, 0.9, 2.05, "#5f554c"],
+          ["K", 0.75, 1.2, 0.8, 0.7]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ]
+}
