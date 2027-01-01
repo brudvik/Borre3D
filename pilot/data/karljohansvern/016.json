@@ -1,0 +1,117 @@
+{
+  "id": "KARLJOHANSVERN-016",
+  "title": "Administrasjonsbygningen, Nedre vei 4",
+  "facts": [
+    "Bygd i 1920 som hjem og kontor for marinens sjefslege. Etter krigen ble det kontorer for sjøforsvarsdistriktet",
+    "Huset er murt og pusset, med hvite fuger som kvaderstein i hjørnene og mellom feltene, og en liten gavl over hver ende av fasaden",
+    "Hovedinngangen er en portal av stein i barokk form, med en kartusj øverst",
+    "Trappene er av granitt, og sokkelen er så høy at kjelleren har egne vinduer"
+  ],
+  "sources": [
+    "Forskrift om fredning fra 2000 (https://lovdata.no/dokument/LF/forskrift/2000-10-18-1048): adresser og byggeår",
+    "Landsverneplan for Forsvaret, Karljohansvern (https://lovdata.no/dokument/LF/forskrift/2006-05-31-588): hva husene ble brukt til, og byggeår",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Foto fra 2007 og 2008 av Jensens (Wikimedia Commons, falt i det fri): veggene, vinduene og dørene. Fargen på veggen er fra dette bildet",
+    "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder"
+  ],
+  "missing": [
+    "Fargen i 1964. Huset er skjult av trær på fargebildene fra 1960-årene",
+    "Sidene mot vest, nord og sør. Vinduene der er antatt",
+    "Hvem som hadde kontor her i 1964"
+  ],
+  "basis": "drawn",
+  "colours": "Grågrønne felt, hvite hjørner og rød tegl, som på et bilde fra 2008. Om fargen var slik i 1964, er ikke kjent",
+  "buildings": [
+    {
+      "box": [2075.1, 4572.3, 1.5394, 25.3, 12.8, 9.2, 12.8],
+      "shape": "hip",
+      "wall": "#99a48f",
+      "roof": "#a5573a",
+      "base": 5.3,
+      "parts": {
+        "chimneys": [
+          [7.5, 1, "brick"],
+          [-6, 1, "brick"]
+        ],
+        "wallKind": 5,
+        "plinth": 1.55,
+        "plinthColour": "#a49d92"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.085, 2.4, 1.15, 1.75, "#f0eee6"],
+          ["T", 0.085, 6.1, 1.15, 1.75, "#f0eee6"],
+          ["T", 0.235, 6.1, 1.15, 1.75, "#f0eee6"],
+          ["T", 0.339, 6.1, 1.15, 1.75, "#f0eee6"],
+          ["T", 0.448, 6.1, 1.15, 1.75, "#f0eee6"],
+          ["T", 0.448, 2.4, 1.15, 1.75, "#f0eee6"],
+          ["K", 0.448, 0.55, 0.95, 0.6, "#f0eee6"],
+          ["T", 0.552, 6.1, 1.15, 1.75, "#f0eee6"],
+          ["T", 0.552, 2.4, 1.15, 1.75, "#f0eee6"],
+          ["K", 0.552, 0.55, 0.95, 0.6, "#f0eee6"],
+          ["T", 0.661, 6.1, 1.15, 1.75, "#f0eee6"],
+          ["T", 0.661, 2.4, 1.15, 1.75, "#f0eee6"],
+          ["K", 0.661, 0.55, 0.95, 0.6, "#f0eee6"],
+          ["T", 0.765, 6.1, 1.15, 1.75, "#f0eee6"],
+          ["T", 0.765, 2.4, 1.15, 1.75, "#f0eee6"],
+          ["K", 0.765, 0.55, 0.95, 0.6, "#f0eee6"],
+          ["T", 0.908, 6.1, 1.3, 1.9, "#f0eee6"]
+        ],
+        "l-1": [
+          ["T", 0.07, 2.4, 1.15, 1.75, "#f0eee6"],
+          ["T", 0.193, 2.4, 1.15, 1.75, "#f0eee6"],
+          ["T", 0.316, 2.4, 1.15, 1.75, "#f0eee6"],
+          ["T", 0.439, 2.4, 1.15, 1.75, "#f0eee6"],
+          ["T", 0.684, 2.4, 1.15, 1.75, "#f0eee6"],
+          ["T", 0.807, 2.4, 1.15, 1.75, "#f0eee6"],
+          ["T", 0.93, 2.4, 1.15, 1.75, "#f0eee6"],
+          ["T", 0.07, 6.1, 1.15, 1.75, "#f0eee6"],
+          ["T", 0.193, 6.1, 1.15, 1.75, "#f0eee6"],
+          ["T", 0.316, 6.1, 1.15, 1.75, "#f0eee6"],
+          ["T", 0.439, 6.1, 1.15, 1.75, "#f0eee6"],
+          ["T", 0.561, 6.1, 1.15, 1.75, "#f0eee6"],
+          ["T", 0.684, 6.1, 1.15, 1.75, "#f0eee6"],
+          ["T", 0.807, 6.1, 1.15, 1.75, "#f0eee6"],
+          ["T", 0.93, 6.1, 1.15, 1.75, "#f0eee6"],
+          ["K", 0.07, 0.55, 0.95, 0.6, "#f0eee6"],
+          ["K", 0.193, 0.55, 0.95, 0.6, "#f0eee6"],
+          ["K", 0.316, 0.55, 0.95, 0.6, "#f0eee6"],
+          ["K", 0.439, 0.55, 0.95, 0.6, "#f0eee6"],
+          ["K", 0.684, 0.55, 0.95, 0.6, "#f0eee6"],
+          ["K", 0.807, 0.55, 0.95, 0.6, "#f0eee6"],
+          ["K", 0.93, 0.55, 0.95, 0.6, "#f0eee6"],
+          ["D", 0.561, 0.3, 1.2, 2.3, "#7a4427"]
+        ],
+        "g1": [
+          ["T", 0.14, 2.4, 1.15, 1.75, "#f0eee6"],
+          ["T", 0.38, 2.4, 1.15, 1.75, "#f0eee6"],
+          ["T", 0.62, 2.4, 1.15, 1.75, "#f0eee6"],
+          ["T", 0.86, 2.4, 1.15, 1.75, "#f0eee6"],
+          ["T", 0.14, 6.1, 1.15, 1.75, "#f0eee6"],
+          ["T", 0.38, 6.1, 1.15, 1.75, "#f0eee6"],
+          ["T", 0.62, 6.1, 1.15, 1.75, "#f0eee6"],
+          ["T", 0.86, 6.1, 1.15, 1.75, "#f0eee6"],
+          ["K", 0.14, 0.55, 0.95, 0.6, "#f0eee6"],
+          ["K", 0.38, 0.55, 0.95, 0.6, "#f0eee6"],
+          ["K", 0.62, 0.55, 0.95, 0.6, "#f0eee6"],
+          ["K", 0.86, 0.55, 0.95, 0.6, "#f0eee6"]
+        ],
+        "g-1": [
+          ["T", 0.14, 2.4, 1.15, 1.75, "#f0eee6"],
+          ["T", 0.38, 2.4, 1.15, 1.75, "#f0eee6"],
+          ["T", 0.62, 2.4, 1.15, 1.75, "#f0eee6"],
+          ["T", 0.86, 2.4, 1.15, 1.75, "#f0eee6"],
+          ["T", 0.14, 6.1, 1.15, 1.75, "#f0eee6"],
+          ["T", 0.38, 6.1, 1.15, 1.75, "#f0eee6"],
+          ["T", 0.62, 6.1, 1.15, 1.75, "#f0eee6"],
+          ["T", 0.86, 6.1, 1.15, 1.75, "#f0eee6"],
+          ["K", 0.14, 0.55, 0.95, 0.6, "#f0eee6"],
+          ["K", 0.38, 0.55, 0.95, 0.6, "#f0eee6"],
+          ["K", 0.62, 0.55, 0.95, 0.6, "#f0eee6"],
+          ["K", 0.86, 0.55, 0.95, 0.6, "#f0eee6"]
+        ],
+        "trim": "#eceae0"
+      }
+    }
+  ]
+}

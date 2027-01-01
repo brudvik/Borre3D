@@ -3,6 +3,7 @@
  * are in `data/karljohansvern`, and the sources in `docs/SOURCES-KARLJOHANSVERN.md`.
  */
 import { createBuilder } from '../core/builder.js';
+import { buildNavyOffices } from './administration.js';
 import { buildBarracks } from './barracks/barracks.js';
 import { buildCitadel } from './citadel/citadel.js';
 import { buildBoatHarbour } from './boat-harbour.js';
@@ -26,6 +27,7 @@ export function buildNavalBase() {
   buildNavyQuays(parts);
   buildDryDocks(parts);
   buildBoatHarbour(parts);
+  buildNavyOffices(parts);
   buildYardHalls();
   createBuilder(0, 0, 0, 0, parts).finish();
 }

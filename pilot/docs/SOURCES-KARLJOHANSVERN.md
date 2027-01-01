@@ -121,6 +121,12 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
 - The attic window of the south gable and the white doorway in the corner follow that photo. The side towards the car park is
   behind trees in all photos, so its windows repeat the other side.
 
+## The administration building, Nedre vei 4 (KARLJOHANSVERN-016)
+
+- Built in 1920 by the protection rules of 2000. The front with its pilasters, two small pediments, stone doorway and arched
+  door is drawn after a photo by Jensens from 2008 (Commons, public domain). Its width and height are from the laser model.
+- The green of the walls is that of 2008. Trees hide the house in all colour photos from the 1960s.
+
 ## The docks
 
 - **The large dock** was begun in the autumn of 1959 and was in use in the spring of 1962. It measures about 231 by 36 m in
