@@ -1,0 +1,53 @@
+{
+  "id": "ADAL-101",
+  "title": "Hus tett ved Raveien",
+  "facts": [
+    "Et nesten firkantet hus med lavt tak, bare noen meter fra hovedveien. Pipa er lys, og hagen går innover mot skogen. Huset er borte i dag",
+    "Husene er målt opp på loddrette flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+  ],
+  "sources": ["Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse og tak"],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når husene ble bygd, og når huset ble revet",
+    "Vegger, vinduer og farger. De er antatt"
+  ],
+  "basis": "map",
+  "colours": "Fargene er antatt",
+  "buildings": [
+    {
+      "box": [-1142.7, -2271, -0.41, 10, 9.2, 3.2, 4.9],
+      "shape": "hip",
+      "wall": "#eceae2",
+      "roof": "#8f8277",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0.3, 0.2, "white"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.14, 1.3, 1.1, 1.3],
+          ["F", 0.5, 1.3, 1.1, 1.3],
+          ["F", 0.86, 1.3, 1.1, 1.3]
+        ],
+        "l-1": [
+          ["F", 0.14, 1.3, 1.1, 1.3],
+          ["F", 0.86, 1.3, 1.1, 1.3],
+          ["D", 0.5, 0.5, 0.95, 2.05, "#6a4a35"]
+        ],
+        "g1": [
+          ["F", 0.27, 1.3, 1.1, 1.3],
+          ["F", 0.5, 1.3, 1.1, 1.3],
+          ["F", 0.73, 1.3, 1.1, 1.3]
+        ],
+        "g-1": [
+          ["F", 0.27, 1.3, 1.1, 1.3],
+          ["F", 0.5, 1.3, 1.1, 1.3],
+          ["F", 0.73, 1.3, 1.1, 1.3]
+        ]
+      }
+    }
+  ]
+}
