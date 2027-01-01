@@ -1,0 +1,101 @@
+{
+  "id": "HORTEN-540",
+  "title": "St Halvards vei 8, hvitt hus med frontgavl",
+  "facts": [
+    "Hvitt trehus i to etasjer med rødt tegltak, halvvalmede gavler og en frontgavl med eget lite vindu øverst",
+    "Huset ligger nærmest holdeplassen Steinsnes. Frukttrær og epletrær sto tett rundt veggene da fotoet ble tatt",
+    "Mot veien gikk et stakittgjerde på en lav mur",
+    "Målt i fotoene er huset omtrent 10,3 x 7,9 m, og mønet ligger 9,3 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002488",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "St Halvards vei 8",
+  "property": "19/55",
+  "buildings": [
+    {
+      "box": [1258.1, 1938.7, 1.06, 10.3, 7.9, 6.02, 9.26],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#987667",
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [[-0.48, 0.0, "white"]],
+        "wings": [
+          {
+            "from": -3.09,
+            "to": 1.58,
+            "out": 0.015,
+            "eave": 5.87,
+            "ridge": 7.31,
+            "shape": "gable",
+            "features": [
+              ["T", 0.43, 3.87, 1.24, 1.16],
+              ["k", 0.47, 6.21, 1.01, 0.53]
+            ]
+          }
+        ],
+        "halfHip": 0.35,
+        "plinthColour": "#8d8880"
+      },
+      "walls": {
+        "l1": [["F", 0.748, 4.49, 0.97, 1.13]],
+        "l-1": [
+          ["F", 0.252, 4.49, 0.97, 1.13],
+          ["D", 0.5, 0.25, 0.95, 2.05]
+        ],
+        "g-1": [
+          ["T", 0.248, 4.03, 1.7, 1.5],
+          ["T", 0.824, 4.21, 1.7, 1.5],
+          ["T", 0.263, 1.2, 1.7, 1.5],
+          ["T", 0.812, 1.1, 1.7, 1.5]
+        ],
+        "g1": [
+          ["T", 0.752, 4.03, 1.7, 1.5],
+          ["T", 0.176, 4.21, 1.7, 1.5],
+          ["T", 0.737, 1.2, 1.7, 1.5],
+          ["T", 0.188, 1.1, 1.7, 1.5]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1254.4, 1930.5, 5],
+      ["appleInBloom", 1247.5, 1935.2, 5],
+      ["appleInBloom", 1260.6, 1938.5, 5],
+      ["appleInBloom", 1262.8, 1942.9, 5],
+      ["appleInBloom", 1263.8, 1927.1, 4],
+      ["appleInBloom", 1242.1, 1939.2, 5]
+    ],
+    "clear": [
+      [
+        [1241.1, 1921.7],
+        [1275.1, 1921.7],
+        [1275.1, 1955.7],
+        [1241.1, 1955.7]
+      ]
+    ],
+    "fences": [
+      [
+        [
+          [1254.3, 1927.1],
+          [1265.9, 1920.3],
+          [1273.8, 1927.4]
+        ],
+        "pickets",
+        1
+      ]
+    ]
+  },
+  "replaces": [[1256.4, 1937.1]]
+}
