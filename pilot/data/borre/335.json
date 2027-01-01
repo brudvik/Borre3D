@@ -1,0 +1,182 @@
+{
+  "id": "BORRE-335",
+  "title": "Kjell Reiers gartneri på Vold, Borreveien 109",
+  "facts": [
+    "Det lyse huset vest for Borreveien har halvvalmet tak og to lyse piper. Målene er regnet ut fra et skråfoto fra 1950: omtrent 12 × 9,5 m, med mønet drøyt 6 m over golvet. Langsiden mot hagen har fire vinduer og ei dør på rad",
+    "En gruslagt vei går fra Borreveien mellom to klipte hekker. På plenen nord for veien står et lite, åttekantet lysthus. Det synes både på bildet fra 1950 og på flyfotoet fra 1964",
+    "Bak huset ligger et uthus med stort tegltak og pipe. Lengst vest er det lyse tak på flyfotoet, som vi tror er drivhus",
+    "I 1950 lå det fire lange rader med drivbenker sør for veien, noen av dem dekket med lyst stoff, og ei rekke hvite kasser som ligner bikuber. På flyfotoet fra 1964 er de ikke å se",
+    "Borreminne 2009 forteller at Kjell Reier drev med grønnsaker og blomster på friland, og hadde plantesalg fra drivhus. Han forpaktet også Klokkergården på Kirkebakken, der han hadde kuer. Varene ble solgt hjemme og engros",
+    "Søsteren Gudrun drev videre etter at han døde",
+    "Navnet hans står skrevet med blyant på kortet til bildet fra 1950. I dag har huset adressen Borreveien 109"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 022276 fra 19. mai 1950, fotograf Helge Skappel, i det fri, Nasjonalbiblioteket",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Borreminne 2009, s. 105: Jan Ingar Hansen og Knut Foss: «Handelsgartneriene og gartnerivirksomheten» (borreminne.com/article/361)",
+    "Hortenleksikon: «Vold, Kjell Reier», av Jan Ingar Hansen (hortenleksikon.min-sky.org/artikkel/kjell-reier-vold)",
+    "Borreminne 2019, s. 9–20: Svend Aage Madsen: «Vinnerloddet» (borreminne.com/article/509)",
+    "Widerøes kortarkiv i Nasjonalbiblioteket: kort til nr. 022276",
+    "Kartverkets adresseregister og dagens kart: plass og adresse"
+  ],
+  "missing": [
+    "Når husene ble bygd",
+    "Hva de lyse takene lengst vest var. Vi har vist dem som drivhus",
+    "Vest- og nordsiden av huset sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Lyst hus med tegltak. Bildet er svart-hvitt, så fargene er antatt",
+  "address": "Borreveien 109",
+  "property": "18/7",
+  "buildings": [
+    {
+      "box": [347.8, 713.7, -1.32, 12.2, 9.4, 2.45, 6.3],
+      "shape": "gable",
+      "wall": "#e6e3d8",
+      "roof": "#6f4c43",
+      "base": 36.0,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.35,
+        "chimneys": [
+          [-0.5, -0.3, "white"],
+          [3.3, -0.3, "white"]
+        ],
+        "halfHip": 0.45,
+        "wallKind": 2,
+        "plainGables": true
+      },
+      "walls": {
+        "l-1": [
+          ["F", 0.12, 0.95, 0.85, 1],
+          ["F", 0.26, 0.95, 0.85, 1],
+          ["D", 0.51, 0.1],
+          ["F", 0.68, 0.95, 0.85, 1],
+          ["F", 0.84, 0.95, 0.85, 1]
+        ],
+        "g1": [
+          ["F", 0.3, 0.8, 0.95, 1.15],
+          ["F", 0.79, 0.8, 0.95, 1.15],
+          ["k", 0.5, 3.15, 0.6, 0.7]
+        ],
+        "l1": [
+          ["F", 0.15, 0.95, 0.85, 1],
+          ["F", 0.38, 0.95, 0.85, 1],
+          ["D", 0.55, 0.1],
+          ["F", 0.8, 0.95, 0.85, 1]
+        ],
+        "g-1": [
+          ["F", 0.3, 0.8, 0.95, 1.15],
+          ["F", 0.7, 0.8, 0.95, 1.15],
+          ["F", 0.5, 3.1, 0.8, 1]
+        ]
+      }
+    },
+    {
+      "box": [328.8, 717.7, 0.26, 12.4, 8.4, 2.6, 5],
+      "shape": "gable",
+      "wall": "#8f8a81",
+      "roof": "#7d5b50",
+      "base": 35.95,
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.2,
+        "wallKind": 1,
+        "boarded": true,
+        "chimneys": [[1.6, 0, "brick"]]
+      },
+      "walls": {
+        "g1": [["X", 0.5, 3, 0.7, 0.8, "#2f2c29"]],
+        "l1": [
+          ["L", 0.3, 0.1, 2.6, 2.2, "#857f77"],
+          ["D", 0.56, 0.1, 0.9, 1.9, "#7d776f"],
+          ["k", 0.8, 1, 0.7, 0.8]
+        ],
+        "g-1": [],
+        "l-1": []
+      }
+    },
+    {
+      "box": [370.7, 710.7, 0.3, 2.4, 2.4, 1.9, 2.9],
+      "shape": "hip",
+      "wall": "#dedbd0",
+      "roof": "#8f8b84",
+      "base": 35.35,
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.05,
+        "chimneys": [],
+        "wallKind": 1,
+        "boarded": true
+      },
+      "walls": {
+        "l1": [["D", 0.5, 0.05, 0.8, 1.7]],
+        "l-1": [["k", 0.5, 0.9, 0.7, 0.7]],
+        "g1": [["k", 0.5, 0.9, 0.7, 0.7]],
+        "g-1": [["k", 0.5, 0.9, 0.7, 0.7]]
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [357.8, 703],
+          [369, 706],
+          [381, 709],
+          [399.3, 714.6]
+        ],
+        1.2,
+        0.9
+      ],
+      [
+        [
+          [354, 706.8],
+          [366, 709.2],
+          [381, 712.9],
+          [399.2, 718.2]
+        ],
+        1.2,
+        0.9
+      ]
+    ],
+    "glasshouses": [
+      [[312.9, 707.4], [310.4, 698.3], 6, 0.7],
+      [[320.6, 709], [318.2, 700.2], 6, 0.5]
+    ],
+    "trees": [
+      ["broadleaf", 345.2, 733.6, 6],
+      ["broadleaf", 336.5, 705, 7],
+      ["broadleaf", 331, 706.5, 7]
+    ],
+    "bushes": [
+      ["bush", 361, 724.2, 3.4],
+      ["bush", 369.6, 720.6, 3.2],
+      ["bush", 381.7, 723.6, 3],
+      ["bush", 368.9, 714, 1.8],
+      ["bush", 359.4, 710.3, 2],
+      ["blossom", 368.2, 737.3, 3.8],
+      ["blossom", 360.5, 733.5, 3],
+      ["blossom", 353.5, 738.5, 3.4],
+      ["blossom", 365.3, 677, 3.4],
+      ["blossom", 358.3, 668.7, 3.4],
+      ["blossom", 347.6, 672.5, 3.6],
+      ["blossom", 345.5, 686.3, 3.4],
+      ["blossom", 387.8, 663, 3.4],
+      ["blossom", 377.5, 666.2, 3.4],
+      ["blossom", 383.4, 692.3, 3.2],
+      ["blossom", 373.8, 680.6, 3.4],
+      ["blossom", 364.5, 687, 3.2],
+      ["blossom", 356, 679, 3.4],
+      ["blossom", 338, 676.5, 3.4],
+      ["blossom", 330, 684, 3.4]
+    ]
+  },
+  "replaces": [
+    [347, 717],
+    [328, 720],
+    [316.7, 701.9],
+    [303.8, 674.6]
+  ]
+}
