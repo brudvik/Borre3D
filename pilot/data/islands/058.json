@@ -1,0 +1,68 @@
+{
+  "id": "OYENE-058",
+  "title": "Det røde magasinet i øst",
+  "facts": [
+    "Et rødt hus på tjueni meter med lyst tak. Gavlen mot sør er godt synlig på fotografiet fra 1967",
+    "Huset ligger for seg selv i skogen, med egen vei fra nord. Slik avstand er vanlig mellom magasiner for sprengstoff",
+    "Øya hørte til marinen og var stengt for folk flest. Her ble det lagret ammunisjon og arbeidet med sprengstoff"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "Skråfoto i farger fra Widerøe, 8. juni 1967 (Nasjonalbiblioteket, falt i det fri), nr. 176046: fargene, sett langt borte",
+    "Wikipedia, «Mellomøya» (https://no.wikipedia.org/wiki/Mellom%C3%B8ya)"
+  ],
+  "missing": [
+    "Hva huset ble brukt til i 1964, og når det ble bygd",
+    "At det ble brukt til sprengstoff, er en slutning ut fra plassen",
+    "Vinduene og dørene. Flyfotoet viser bare taket"
+  ],
+  "basis": "photo",
+  "colours": "Rødmalt treverk og lyst tak, som på fotografiet fra 1967",
+  "buildings": [
+    {
+      "box": [742.6, 6461.4, 1.0647, 27.6, 11, 4.2, 7],
+      "shape": "gable",
+      "wall": "#86281f",
+      "roof": "#85867f",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "roofKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.14, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.32, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.5, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.68, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.86, 1.9, 0.9, 0.8, "#e2ddd0"]
+        ],
+        "l-1": [
+          ["T", 0.14, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.32, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.5, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.68, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.86, 1.9, 0.9, 0.8, "#e2ddd0"]
+        ],
+        "g1": [["L", 0.5, 0.05, 2.6, 2.5, "#4a2722"]],
+        "g-1": [["L", 0.5, 0.05, 2.6, 2.5, "#4a2722"]],
+        "trim": "#e2ddd0"
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [741.9, 6442.6],
+        [758.2, 6472.0],
+        [743.3, 6480.2],
+        [727.0, 6450.8]
+      ]
+    ]
+  }
+}
