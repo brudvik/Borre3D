@@ -91,6 +91,14 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
 - **Rap** is 18.2 by 2.4 m and shaped after a photo from 1873. That the long, narrow thing by the wall in the aerial photo is
   Rap is assumed, and so are the blocks below her and the colour.
 
+## The boat harbour by Sykehusbrygga (KARLJOHANSVERN-012)
+
+- The houses, the wall and the two jetties are measured in the aerial photo from 1964, and the roofs with the laser model. The
+  cream walls, the red gable and the brick wall with light pilasters are in Widerøe 176046 from 1967.
+- What the houses were used for is not known. The protection plan names a shed for rowing gunboats from 1841 and a torpedo
+  boat house from 1899 without a place, so neither name is used.
+- The two cannons on the lawn are two short dark things in both photos. Their shape is assumed.
+
 ## The docks
 
 - **The large dock** was begun in the autumn of 1959 and was in use in the spring of 1962. It measures about 231 by 36 m in

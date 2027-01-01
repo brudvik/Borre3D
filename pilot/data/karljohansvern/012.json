@@ -1,0 +1,210 @@
+{
+  "id": "KARLJOHANSVERN-012",
+  "title": "Båthavna ved Sykehusbrygga, med hus, båtskur og mur",
+  "facts": [
+    "Et stort lyst hus, et rødt uthus og en liten båthavn lå bak en mur av teglstein med lyse pilarer",
+    "Huset er satt sammen av to deler: den nordre er høyest og hadde grått tak, den søndre er lavere og hadde rødbrun tegl",
+    "Uthuset er en rødmalt liten gavl mellom gråtekte fløyer, rundt et trangt tun mot sør",
+    "To trebrygger lå side om side i vannet vest for huset, med plass til småbåter imellom",
+    "Plenen ved sjøen sør for muren hadde to små kanoner. Derfra gikk den korte gaten ned til Sykehusbrygga",
+    "Marinens sykehus lå i bakken ovenfor. Det ble truffet av en bombe 23. februar 1945 og revet i 1955. I 1964 var tomten tom"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Skråfoto i farger fra Widerøe, 8. juni 1967 (Nasjonalbiblioteket, falt i det fri), nr. 176046: fargene, takene og vinduene",
+    "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder",
+    "Borreminne 2018, s. 96–97 og 131, «Marinebyen Horten» (https://www.borreminne.com/article/494-marinebyen-horten): sykehuset, gaten og brygga",
+    "Borreminne 2017, s. 16, «9. april 1940» (https://www.borreminne.com/article/471-9-april-1940): bomben i 1945",
+    "Landsverneplan for Forsvaret, Karljohansvern (https://lovdata.no/dokument/LF/forskrift/2006-05-31-588): hva husene ble brukt til, og byggeår"
+  ],
+  "missing": [
+    "Hva husene ble brukt til i 1964, og når de ble bygd. Verneplanen nevner et roskur for kanonbåter fra 1841 og et torpedobåthus fra 1899, men ikke hvor de sto",
+    "Vinduene og dørene. Bare noen få synes mellom trærne på bildet fra 1967; resten er antatt",
+    "Hvordan kanonene så ut. Størrelsen er fra flyfotoet, formen er antatt",
+    "Høyden på muren. Den er regnet ut fra skyggen"
+  ],
+  "basis": "photo",
+  "colours": "Gulhvite vegger, grått og rødbrunt tak, rødt uthus og rød mur med lyse pilarer, som på fargebildet fra 1967",
+  "buildings": [
+    {
+      "box": [1962.3, 4626.7, -1.3073, 18.6, 14.4, 6.1, 9.7],
+      "shape": "hip",
+      "wall": "#e6dfca",
+      "roof": "#6b6c69",
+      "parts": {
+        "chimneys": [[3, 0.5, "brick"]],
+        "wallKind": 1,
+        "plinth": 0.5,
+        "plinthColour": "#8a857b"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.08, 1.1, 1.1, 1.5, "#f0ede3"],
+          ["T", 0.248, 1.1, 1.1, 1.5, "#f0ede3"],
+          ["T", 0.416, 1.1, 1.1, 1.5, "#f0ede3"],
+          ["T", 0.752, 1.1, 1.1, 1.5, "#f0ede3"],
+          ["T", 0.92, 1.1, 1.1, 1.5, "#f0ede3"],
+          ["D", 0.584, 0.3, 1.1, 2.1, "#5f4a36"],
+          ["T", 0.08, 3.9, 1.1, 1.3, "#f0ede3"],
+          ["T", 0.248, 3.9, 1.1, 1.3, "#f0ede3"],
+          ["T", 0.416, 3.9, 1.1, 1.3, "#f0ede3"],
+          ["T", 0.584, 3.9, 1.1, 1.3, "#f0ede3"],
+          ["T", 0.752, 3.9, 1.1, 1.3, "#f0ede3"],
+          ["T", 0.92, 3.9, 1.1, 1.3, "#f0ede3"]
+        ],
+        "l-1": [
+          ["T", 0.08, 1.1, 1.1, 1.5, "#f0ede3"],
+          ["T", 0.248, 1.1, 1.1, 1.5, "#f0ede3"],
+          ["T", 0.416, 1.1, 1.1, 1.5, "#f0ede3"],
+          ["T", 0.584, 1.1, 1.1, 1.5, "#f0ede3"],
+          ["T", 0.752, 1.1, 1.1, 1.5, "#f0ede3"],
+          ["T", 0.92, 1.1, 1.1, 1.5, "#f0ede3"],
+          ["T", 0.08, 3.9, 1.1, 1.3, "#f0ede3"],
+          ["T", 0.248, 3.9, 1.1, 1.3, "#f0ede3"],
+          ["T", 0.416, 3.9, 1.1, 1.3, "#f0ede3"],
+          ["T", 0.584, 3.9, 1.1, 1.3, "#f0ede3"],
+          ["T", 0.752, 3.9, 1.1, 1.3, "#f0ede3"],
+          ["T", 0.92, 3.9, 1.1, 1.3, "#f0ede3"]
+        ],
+        "g1": [
+          ["T", 0.2, 4, 1, 1.2, "#f0ede3"],
+          ["T", 0.5, 4, 1, 1.2, "#f0ede3"],
+          ["T", 0.8, 4, 1, 1.2, "#f0ede3"]
+        ],
+        "g-1": [
+          ["T", 0.14, 1.1, 1.1, 1.5, "#f0ede3"],
+          ["T", 0.38, 1.1, 1.1, 1.5, "#f0ede3"],
+          ["T", 0.62, 1.1, 1.1, 1.5, "#f0ede3"],
+          ["T", 0.86, 1.1, 1.1, 1.5, "#f0ede3"],
+          ["T", 0.14, 3.9, 1.1, 1.3, "#f0ede3"],
+          ["T", 0.38, 3.9, 1.1, 1.3, "#f0ede3"],
+          ["T", 0.62, 3.9, 1.1, 1.3, "#f0ede3"],
+          ["T", 0.86, 3.9, 1.1, 1.3, "#f0ede3"]
+        ],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [1965.9, 4615.2, -1.3073, 12.4, 13.6, 3.5, 7.3],
+      "shape": "hip",
+      "wall": "#e6dfca",
+      "roof": "#8d5846",
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "plinth": 0.5,
+        "plinthColour": "#8a857b"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.55, 1, 1.1, 1.4, "#f0ede3"],
+          ["T", 0.85, 1, 1.1, 1.4, "#f0ede3"]
+        ],
+        "l-1": [
+          ["T", 0.15, 1, 1.1, 1.4, "#f0ede3"],
+          ["T", 0.45, 1, 1.1, 1.4, "#f0ede3"]
+        ],
+        "g1": [
+          ["T", 0.14, 1, 1.1, 1.4, "#f0ede3"],
+          ["T", 0.38, 1, 1.1, 1.4, "#f0ede3"],
+          ["T", 0.62, 1, 1.1, 1.4, "#f0ede3"],
+          ["T", 0.86, 1, 1.1, 1.4, "#f0ede3"]
+        ],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [1945.2, 4627.1, -1.3177, 10, 5.2, 3, 5.1],
+      "shape": "gable",
+      "wall": "#8e3a34",
+      "roof": "#a5623f",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [[2.5, 0.2, "brick"]],
+        "wallKind": 1,
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.2, 1, 1, 1.2, "#f0ede3"],
+          ["T", 0.45, 1, 1, 1.2, "#f0ede3"],
+          ["D", 0.75, 0.1, 1, 2, "#5d3a2c"]
+        ],
+        "l-1": [],
+        "g1": [["T", 0.5, 1, 1, 1.3, "#f0ede3"]],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [1932.3, 4625, -1.3177, 8.9, 6.2, 2.9, 4.9],
+      "shape": "gable",
+      "wall": "#837d70",
+      "roof": "#666865",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [["L", 0.5, 0.05, 2.6, 2.3, "#6c5a47"]],
+        "g1": [["T", 0.5, 1, 1, 1.1, "#f0ede3"]],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [1938.9, 4628.1, 0.2531, 8.4, 5, 2.7, 4.3],
+      "shape": "gable",
+      "wall": "#8e3a34",
+      "roof": "#666865",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.05, 2.2, 2.1, "#6b2e29"],
+          ["L", 0.7, 0.05, 2.2, 2.1, "#6b2e29"]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [1935.5, 4612, 0.0873, 5, 4, 2.3, 2.6],
+      "shape": "flat",
+      "wall": "#8f8b80",
+      "roof": "#b6b3a6",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [["L", 0.5, 0.05, 3, 2, "#55483b"]],
+        "trim": "#eceae0"
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 1978, 4622, 15],
+      ["broadleaf", 1984, 4617, 14],
+      ["broadleaf", 1979, 4633, 14],
+      ["broadleaf", 1983, 4642, 13],
+      ["broadleaf", 1975, 4650, 12],
+      ["linden", 1945.5, 4612.5, 12]
+    ]
+  }
+}

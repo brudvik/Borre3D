@@ -5,6 +5,7 @@
 import { createBuilder } from '../core/builder.js';
 import { buildBarracks } from './barracks/barracks.js';
 import { buildCitadel } from './citadel/citadel.js';
+import { buildBoatHarbour } from './boat-harbour.js';
 import { buildDryDocks } from './dry-docks.js';
 import { buildNavyChurch } from './navy-church/navy-church.js';
 import { buildMagazines } from './magazines/magazines.js';
@@ -23,5 +24,6 @@ export function buildNavalBase() {
   const parts = new Map();
   buildNavyQuays(parts);
   buildDryDocks(parts);
+  buildBoatHarbour(parts);
   createBuilder(0, 0, 0, 0, parts).finish();
 }
