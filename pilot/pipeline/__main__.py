@@ -38,6 +38,7 @@ STEPS = [
     ("fyllinga", "fyllinga", "the two sunken gun places at Fyllinga, in data/lystlunden-land.json"),
     ("hospital", "hospital", "data/hospital-land.json and the ground textures around Horten sykehus"),
     ("folk-school", "folk_school", "data/folk-school-land.json and the ground textures around Horten folkeskole"),
+    ("brewery", "brewery", "data/brewery-land.json and the ground textures around Horten Bryggeri"),
     ("semb", "semb", "data/semb-land.json and the ground textures around Semb hovedgård"),
     ("glenne", "glenne", "data/glenne-land.json and the ground textures from Glenne to Gannestad"),
     ("solhoiden", "solhoiden", "data/solhoiden-land.json and the ground textures around Solhøiden"),

@@ -29,9 +29,9 @@ export const SCENE = DATA.scene;
 SCENE.westTiles.push(DATA.east.harbour);
 
 /**
- * Skoppum and the land north of it, Bastøy, Lystlunden, the hospital, the folkeskole, Semb, Glenne, Solhøiden, Apenes,
- * Langgrunn, Steinsnes, Karljohansvern, the islands and the Adal valley have files of their own with the ground, the
- * trees and what stands along the roads.
+ * Skoppum and the land north of it, Bastøy, Lystlunden, the hospital, the folkeskole, the brewery, Semb, Glenne,
+ * Solhøiden, Apenes, Langgrunn, Steinsnes, Karljohansvern, the islands and the Adal valley have files of their own with
+ * the ground, the trees and what stands along the roads.
  */
 export const LANDS = [
   'skoppum',
@@ -39,6 +39,7 @@ export const LANDS = [
   'lystlunden',
   'hospital',
   'folk-school',
+  'brewery',
   'semb',
   'glenne',
   'solhoiden',

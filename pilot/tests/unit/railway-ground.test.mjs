@@ -15,6 +15,7 @@ globalThis.DATA = {
   'bastoy-land': JSON.parse(read('data/bastoy-land.json')),
   'lystlunden-land': JSON.parse(read('data/lystlunden-land.json')),
   'hospital-land': JSON.parse(read('data/hospital-land.json')),
+  'brewery-land': JSON.parse(read('data/brewery-land.json')),
   'folk-school-land': JSON.parse(read('data/folk-school-land.json')),
   'semb-land': JSON.parse(read('data/semb-land.json')),
   'glenne-land': JSON.parse(read('data/glenne-land.json')),

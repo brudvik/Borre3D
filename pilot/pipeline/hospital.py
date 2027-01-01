@@ -56,15 +56,15 @@ def _roads(config):
     return [Road(name, line, width, surface) for name, line, width, surface in config["roads"]]
 
 
-def _plane(points, x, y):
+def plane(points, x, y):
     """The height of the plane through three points."""
     a, b, c = np.linalg.solve([[px, py, 1] for px, py, _ in points], [height for *_, height in points])
     return a * x + b * y + c
 
 
-def _ground(config, canvas):
+def shape_ground(config, canvas, under=UNDER):
     """Heights from the tile below, with level yards, even roads and the pond."""
-    below = next(tile for tile in read_json(DATA / "scene.json")["westTiles"] if tile["picture"] == UNDER)
+    below = next(tile for tile in read_json(DATA / "scene.json")["westTiles"] if tile["picture"] == under)
     rough = unpack_heights(below) / 100.
     x, y = canvas.grid()
     columns, rows = (x - below["x0"]) / below["d"], (below["y0"] - y) / below["d"]
@@ -82,15 +82,15 @@ def _ground(config, canvas):
     for part in config["level"]:
         inside = (canvas.polygon(part["outline"]) > .5).astype(np.uint8)
         share = np.clip(1 - cv2.distanceTransform(1 - inside, cv2.DIST_L2, 5) / 2.2, 0, 1)
-        heights = heights * (1 - share) + (_plane(part["plane"], x, y) if "plane" in part else part["height"]) * share
+        heights = heights * (1 - share) + (plane(part["plane"], x, y) if "plane" in part else part["height"]) * share
     dig_ponds(heights, canvas, config["ponds"])
     return heights
 
 
-def _tile(config, canvas, heights):
+def ground_tile(config, canvas, heights, under=UNDER):
     """The terrain as a grid whose border meets the tile below."""
     west, south, east, north = config["tile"]["area"]
-    below = next(tile for tile in read_json(DATA / "scene.json")["westTiles"] if tile["picture"] == UNDER)
+    below = next(tile for tile in read_json(DATA / "scene.json")["westTiles"] if tile["picture"] == under)
     rough = unpack_heights(below) / 100.
     x, y = np.meshgrid(np.arange(west, east + .01, SPACING), np.arange(north, south - .01, -SPACING))
     drawn = cv2.remap(rough.astype("f4"), ((x - below["x0"]) / below["d"]).astype("f4"),
@@ -103,7 +103,7 @@ def _tile(config, canvas, heights):
                 picture=config["tile"]["name"])
 
 
-def _mask(config):
+def ground_mask(config):
     """The road mask: the drive, the paths, the yards, and the mown lawns."""
     west, south, east, north = config["tile"]["area"]
     canvas = Canvas(west, north, 2, (east - west) * 2, (north - south) * 2)
@@ -119,17 +119,17 @@ def _mask(config):
     return channels
 
 
-def _colours(config, canvas, channels, rng):
+def ground_colours(config, canvas, channels, rng, photo, under=UNDER):
     """The ground in colour: the picture of the tile below, painted where we know more."""
     west, south, east, north = config["tile"]["area"]
-    below = next(tile for tile in read_config("north")["tiles"] if tile["name"] == UNDER)["area"]
-    picture = read_image(DATA / f"ground-{UNDER}.jpg")
+    below = next(tile for tile in read_config("north")["tiles"] if tile["name"] == under)["area"]
+    picture = read_image(DATA / f"ground-{under}.jpg")
     scale = picture.shape[1] / (below[2] - below[0])
     part = picture[round((below[3] - north) * scale):round((below[3] - south) * scale),
                    round((west - below[0]) * scale):round((east - below[0]) * scale)]
     lab = cv2.cvtColor(cv2.resize(part, canvas.shape[::-1], interpolation=cv2.INTER_CUBIC), cv2.COLOR_BGR2LAB)
     lab = lab.astype("f4")
-    photo = blur(_photo(config, canvas), 1.6)
+    photo = blur(photo, 1.6)
     relief = np.clip((photo - blur(photo, 60)) / 70, -1, 1)[..., None]
 
     def lay(weight, colour, depth):
@@ -152,11 +152,11 @@ def _colours(config, canvas, channels, rng):
     return cv2.cvtColor(np.clip(lab, 0, 255).astype(np.uint8), cv2.COLOR_LAB2BGR)
 
 
-def _plants(config, channels, rng):
+def grove_plants(config, channels, rng, photo):
     """Trees and bushes in the groves, most of them where the photo is dark."""
     west, south, east, north = config["tile"]["area"]
     canvas = Canvas(west, north, 2, (east - west) * 2, (north - south) * 2)
-    photo = blur(_photo(config, canvas), 2.4)
+    photo = blur(photo, 2.4)
     houses = canvas.draw_polygons([_outline(box, 2.6) for box in _houses(config["tile"]["area"])]) > 127
     closed = houses | (channels[..., 1:].max(-1) > .28)
     closed |= canvas.draw_polygons([pond["outline"] for pond in config["ponds"]]) > 127
@@ -195,14 +195,15 @@ def run():
     rng = np.random.default_rng(1954)
     name, (west, south, east, north) = config["tile"]["name"], config["tile"]["area"]
     raster = Canvas(west, north, 1, east - west, north - south)
-    heights = _ground(config, raster)
-    channels = _mask(config)
+    heights = shape_ground(config, raster)
+    channels = ground_mask(config)
     write_road_mask(DATA / f"road-mask-{name}.jpg", (channels * 255).astype(np.uint8))
     canvas = Canvas(west, north, SCALE, (east - west) * SCALE, (north - south) * SCALE)
-    write_jpeg(DATA / f"ground-{name}.jpg", _colours(config, canvas, channels, rng), 80)
-    trees, bushes = _plants(config, channels, rng)
+    write_jpeg(DATA / f"ground-{name}.jpg", ground_colours(config, canvas, channels, rng, _photo(config, canvas)), 80)
+    half = Canvas(west, north, 2, (east - west) * 2, (north - south) * 2)
+    trees, bushes = grove_plants(config, channels, rng, _photo(config, half))
     write_json(DATA / "hospital-land.json", dict(
-        tiles=[_tile(config, raster, heights)], bridges=[], trees=trees, bushes=bushes, verges=[], fences=[],
+        tiles=[ground_tile(config, raster, heights)], bridges=[], trees=trees, bushes=bushes, verges=[], fences=[],
         poleLines=[], bushRows=config["bushRows"],
         ponds=config["ponds"]))
     print(f"{len(trees)} trees and {len(bushes)} bushes around the hospital")
