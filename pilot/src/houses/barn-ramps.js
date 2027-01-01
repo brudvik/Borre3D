@@ -21,6 +21,9 @@ const [RAMP_WALL, RAMP_KERB] = [0.35, 0.12];
 /** Grey, untreated wood in the fences along the sides. */
 const RAMP_WOOD = paint('#8d8373', { kind: 1, side: 2 });
 
+/** Light planks of a bridge. */
+const RAMP_PLANKS = paint('#b3a68c', { kind: 1, side: 2 });
+
 /** Heights of the two boards of a fence above the gravel, and how far its posts stand from each other. */
 const [RAMP_BOARDS, RAMP_POSTS] = [[0.45, 0.9], 2.2];
 
@@ -50,27 +53,41 @@ function addRampFence(build, half, Z, heightAt) {
 /**
  * Builds one bridge. It rises evenly from the ground to the gate.
  *
- * @param {Array} bridge - `[[x, y], [x, y], width, height, fenced]`: the lower end, the gate, the sill above the
- *   sea, and whether it has a fence of boards along both sides
+ * @param {Array} bridge - `[[x, y], [x, y], width, height, options]`: the lower end, the gate, and the sill above the
+ *   sea. With `fenced` it has a fence of boards along both sides, `from` is the height of a lower end that is not on the
+ *   ground, and a bridge that is `open` is of planks, with nothing below
  */
-export function raiseBarnRamp([foot, gate, wide, sill, isFenced]) {
+export function raiseBarnRamp([foot, gate, wide, sill, { fenced: isFenced, from, open: isOpen } = {}]) {
   const [x, y] = [0, 1].map((i) => (foot[i] + gate[i]) / 2);
   const angle = Math.atan2(gate[1] - foot[1], gate[0] - foot[0]);
   const half = Math.hypot(gate[0] - foot[0], gate[1] - foot[1]) / 2;
-  const start = groundHeight(...foot) + 0.04;
+  const start = from ?? groundHeight(...foot) + 0.04;
   const build = createBuilder(x, y, 0, angle, sharedTile(x, y));
   const bottom = Math.min(start, groundHeight(...gate), groundHeight(x, y)) - 0.6;
   const edge = wide / 2;
-  build.face(
-    RAMP_GRAVEL,
-    [-half, start, edge],
-    [half, sill, edge],
-    [half, sill, -edge],
-    [-half, start, -edge],
-  );
+  const addDeck = (mat, down) =>
+    build.face(
+      mat,
+      [-half, start - down, edge],
+      [half, sill - down, edge],
+      [half, sill - down, -edge],
+      [-half, start - down, -edge],
+    );
+  addDeck(isOpen ? RAMP_PLANKS : RAMP_GRAVEL, 0);
+  if (isOpen) addDeck(RAMP_PLANKS, 0.2);
   for (const side of [-1, 1]) {
     const [near, far] = [side * edge, side * (edge + RAMP_WALL)];
     const [low, high] = [start + RAMP_KERB, sill + RAMP_KERB];
+    if (isOpen) {
+      build.face(
+        RAMP_PLANKS,
+        [-half, start - 0.2, near],
+        [half, sill - 0.2, near],
+        [half, high, near],
+        [-half, low, near],
+      );
+      continue;
+    }
     for (const Z of [near, far])
       build.face(RAMP_STONE, [-half, bottom, Z], [half, bottom, Z], [half, high, Z], [-half, low, Z]);
     build.face(RAMP_STONE, [-half, low, far], [half, high, far], [half, high, near], [-half, low, near]);

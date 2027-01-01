@@ -139,6 +139,11 @@ Norges handelskalender 1964/65, page 1262, has a list for Skoppum. The address b
 - **Østre Sande** (096) is drawn after that photo, BK-4505 of 1947 and BK-4507 of 1956, where the walls are the same. The
   lanes, the garden path and the trees are in the sharp photo of 18 May 1964. The storey of brick is read from the
   courses in the photo of 1950. The flagpole is in the photos of 1947–1956, and its place in 1964 is assumed.
+- **Sande bruk** (099) is drawn after Widerøe's 022279 (from the south-west) and 022280 (from the east) of 19 May 1950:
+  the walls, the cellars of stone, the curved ramp, the bridge of planks to the outhouse, and the main house. The sharp
+  photo of 18 May 1964 gives the places, the yards, the three fields of drying planks and the trees. The outhouse in the
+  orchard is in both. The house with a dark roof north of the drive is only in the photo of 1964, and its walls are
+  assumed. The photo of 1964 shows the ramp and the bridge to the outhouse, but not whether the bell turret was there.
 - **The ground from the mill to Vikveien** follows the photo of 1964 with 17 centimetres for each pixel. The lanes at
   Vestre Sande, Lørgeveien and the sand pit beside it were traced there. In four places today's photo hid the one of
   1964 on norgeibilder.no, and the ground there follows a coarser copy of the same photo.
