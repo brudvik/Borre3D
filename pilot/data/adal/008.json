@@ -1,0 +1,119 @@
+{
+  "id": "ADAL-008",
+  "title": "Furuhaug",
+  "facts": [
+    "Stort, hvitt hus med høye vinduer, to piper og en arkgavl mot øst. Eiendommen heter Furuhaug, og furuene står ennå på tomta på bildet fra 1963",
+    "De høye vinduene er like dem på grendeskolene fra samme tid. Kanskje var huset bygd som skole eller forsamlingslokale. Det har vi ikke funnet noen kilde til",
+    "I 1963 lå det vedstabler langs veggen. Et brunt uthus med tegltak sto ved nordenden, og like nord for det begynte grustaket"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115613",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets stedsnavnregister: navnet Furuhaug",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hva huset ble bygd som, og hvem som bodde der i 1964",
+    "Når det ble bygd",
+    "Veggene mot vest og sør. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Raveien 266",
+  "property": "5/8",
+  "buildings": [
+    {
+      "box": [-1196.4, -2501.6, 1.42, 19.6, 10, 4.3, 8.7],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#6b6562",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.7,
+        "chimneys": [
+          [-4.6, 0, "brick"],
+          [-1.4, 0, "brick"]
+        ],
+        "wings": [
+          {
+            "from": -7.3,
+            "to": -3.2,
+            "out": 0.25,
+            "eave": 6.6,
+            "ridge": 8.4,
+            "features": [["T", 0.5, 4.5, 1.1, 1.7]]
+          },
+          {
+            "from": -3,
+            "to": 4,
+            "out": 3,
+            "eave": 4.3,
+            "ridge": 7.2,
+            "features": [
+              ["T", 0.3, 1, 1, 2],
+              ["T", 0.7, 1, 1, 2]
+            ],
+            "back": true
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.1, 1, 1.1, 2],
+          ["T", 0.28, 1, 1.1, 2],
+          ["T", 0.47, 1, 1.1, 2],
+          ["T", 0.63, 1, 1.1, 2],
+          ["T", 0.78, 1, 1.1, 2],
+          ["k", 0.94, 0.9, 0.8, 1]
+        ],
+        "l-1": [
+          ["T", 0.12, 1, 1.1, 2],
+          ["T", 0.28, 1, 1.1, 2],
+          ["T", 0.72, 1, 1.1, 2],
+          ["T", 0.88, 1, 1.1, 2],
+          ["D", 0.5, 0.6, 1.2, 2.05, "#6a4a35"]
+        ],
+        "g1": [],
+        "g-1": [
+          ["T", 0.3, 1, 1.1, 2],
+          ["T", 0.7, 1, 1.1, 2],
+          ["F", 0.5, 4.9, 1, 1.5]
+        ]
+      }
+    },
+    {
+      "box": [-1185, -2490.2, -0.2, 8.6, 4.6, 2.4, 3.9],
+      "shape": "gable",
+      "wall": "#6f655c",
+      "roof": "#8a6a50",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["D", 0.3, 0.05, 1, 2.05, "#5f554c"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": [["k", 0.5, 1, 0.9, 0.7]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["conifer", -1210, -2484, 14],
+      ["birch", -1214, -2492, 13],
+      ["birch", -1206, -2482, 14]
+    ],
+    "site": {
+      "planks": [
+        [-1186.8, -2510, 1.4, 3, 1, 1],
+        [-1187.4, -2505.6, 1.4, 2.4, 1, 0.9]
+      ]
+    }
+  }
+}
