@@ -1,0 +1,132 @@
+{
+  "id": "HORTEN-522",
+  "title": "Rørestrandsveien 27, hvitt hus med glassveranda",
+  "facts": [
+    "Langt, hvitt trehus med lyst tak, to lave takarker og en glassveranda midt på",
+    "Hekken går i vinkel foran huset, og utenfor sto unge frukttrær på rad",
+    "Det hvite uthuset mot øst har rødt tegltak",
+    "Målt i fotoene er huset omtrent 9,7 x 5,1 m, og mønet ligger 6,1 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002494",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Rørestrandsveien 27",
+  "property": "20/531",
+  "buildings": [
+    {
+      "box": [1052.1, 1755.5, 0.988, 9.7, 5.1, 3.95, 6.06],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#aea290",
+      "parts": {
+        "plinth": 0.8,
+        "dormers": [
+          {
+            "at": -2.72,
+            "width": 1.96,
+            "sill": 3.72,
+            "eave": 4.56,
+            "ridge": 5.81,
+            "shape": "lean",
+            "features": [["F", 0.54, 3.8, 1.51, 0.51]]
+          },
+          {
+            "at": 2.62,
+            "width": 2.51,
+            "sill": 3.72,
+            "eave": 4.4,
+            "ridge": 5.81,
+            "shape": "lean",
+            "features": [["F", 0.51, 3.87, 1.71, 0.45]]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -2.3,
+            "to": 1.19,
+            "out": 1.8,
+            "high": 3.06,
+            "low": 2.4,
+            "features": [
+              ["G", 0.29, 0.92, 1.36, 1.21],
+              ["G", 0.74, 0.88, 1.44, 1.28]
+            ]
+          }
+        ],
+        "plinthColour": "#8d8880",
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.186, 1.1, 0.99, 1.1],
+          ["T", 0.759, 1.14, 1.48, 1.29]
+        ],
+        "l-1": [
+          ["T", 0.814, 1.1, 0.99, 1.1],
+          ["T", 0.241, 1.14, 1.48, 1.29]
+        ],
+        "g-1": [["T", 0.521, 0.91, 1.49, 2.08]],
+        "g1": [["T", 0.479, 0.91, 1.49, 2.08]]
+      }
+    },
+    {
+      "box": [1066.5, 1752.5, -0.5807963267948966, 6.5, 4.6, 2.6, 4.4],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#8d5546",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {
+        "g1": [["F", 0.5, 1.1, 1.6, 1]],
+        "l1": [["G2", 0.4, 0.1, 1.7, 2]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1043.5, 1749.6, 6],
+      ["broadleaf", 1032.4, 1766.6, 9],
+      ["appleInBloom", 1060.1, 1743.4, 3.5],
+      ["appleInBloom", 1063.4, 1746.1, 3],
+      ["appleInBloom", 1066.3, 1737.4, 3.5],
+      ["appleInBloom", 1062.5, 1735.6, 3],
+      ["appleInBloom", 1068.3, 1742.7, 3],
+      ["appleInBloom", 1063.5, 1756.3, 4.5],
+      ["appleInBloom", 1057.8, 1739.0, 3]
+    ],
+    "clear": [
+      [
+        [1035.1, 1738.5],
+        [1069.1, 1738.5],
+        [1069.1, 1772.5],
+        [1035.1, 1772.5]
+      ]
+    ],
+    "hedges": [
+      [
+        [
+          [1052.0, 1746.4],
+          [1054.3, 1744.4],
+          [1057.1, 1749.3],
+          [1059.1, 1755.5]
+        ],
+        1.1,
+        1
+      ]
+    ]
+  },
+  "replaces": [[1051.6, 1753.1]]
+}
