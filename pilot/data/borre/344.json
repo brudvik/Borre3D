@@ -2,56 +2,85 @@
   "id": "BORRE-344",
   "title": "Askeveien 4",
   "facts": [
-    "Hus med slakt tak, omtrent 11,5 × 8 m, med høy grunnmur mot veien",
+    "Hus med slakt tak, omtrent 10 × 8 m, med høy grunnmur mot øst",
+    "Huset var tofarget: hvitt øverst og mørkere, stående bord nederst. Under taket sitter en rekke lave vinduer",
+    "Et flatt tak skjermet inngangen på nordsiden. Et stort tre skjuler hjørnet mot nordøst på skråfotoet. På flyfotoet fra 1964 er treet borte",
     "Huset er ett av tolv på det lille boligfeltet Askeveien og Tyriveien på Langgrunn. Mellom dem var det skog og tomme tomter i 1964",
     "Plenen ligger på gatesiden, med en lav kant mot veien. Tomta skråner mot øst",
     "På nabotomta i sør, Askeveien 6, var det gravd og kjørt på lys masse. Trolig skulle det bygges hus der"
   ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Widerøes skråfoto BK 4087, Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ac89ce477165c12c7342786156e330b9: vegger og vinduer. Bildet er udatert, men eldre enn flyfotoet fra mai 1964, siden Tyriveien 4 ikke er bygd ennå",
     "Kartverkets adresseregister, høydedata og dagens kart: adresse, plass og høyde",
     "Hortenleksikon, «Askeveien», Jan Ingar Hansen, https://hortenleksikon.min-sky.org/artikkel/askeveien"
   ],
   "missing": [
     "Når huset ble bygd, og hvem som bodde her i 1964",
-    "Vegger, farger, dører og vinduer er antatt. Ingen skråfoto vi har funnet viser huset"
+    "Veggene mot vest og sør, og hjørnet bak treet, er antatt"
   ],
   "basis": "map",
-  "colours": "Fargene på veggene er antatt. Takene er tegnet grå, siden flyfotoet er i svart-hvitt",
+  "colours": "Skråfotoet viser hvilke vegger som var lyse og mørke, men er i svart-hvitt. Selve fargene er antatt",
   "address": "Askeveien 4",
   "property": "19/162",
   "buildings": [
     {
-      "box": [637.9, 917.5, 1.335, 11.5, 8.2, 4.9, 6.5],
+      "box": [638.06, 918.18, 1.335, 10.1, 8.2, 5.2, 6.9],
       "shape": "gable",
-      "wall": "#adb7a4",
-      "roof": "#a29e96",
+      "wall": "#ece9df",
+      "roof": "#b5b1a8",
       "base": 27.2,
       "parts": {
         "plinth": 0.55,
-        "plinthColour": "#b3aea4",
-        "chimneys": [[1, -0.5, "brick"]]
+        "plinthColour": "#d6d2c7",
+        "chimneys": [[0.3, -0.5, "brick"]],
+        "lower": {
+          "to": 3.1,
+          "colour": "#8a7560",
+          "kind": 1
+        },
+        "annexes": [
+          {
+            "face": "g",
+            "from": 0.2,
+            "to": 4.9,
+            "out": 1.1,
+            "high": 2.95,
+            "low": 2.85,
+            "roof": "flat",
+            "open": "posts",
+            "wall": "#5b4a3c",
+            "roofColour": "#4b4845"
+          }
+        ],
+        "wallKind": 2
       },
       "walls": {
         "l-1": [
-          ["F", 0.15, 1.4, 1.15, 1.3],
-          ["D", 0.5, 0.55, 0.95, 2.05],
-          ["F", 0.85, 1.4, 1.15, 1.3]
+          ["F", 0.15, 1.45, 1.3, 1.1],
+          ["F", 0.5, 1.45, 1.3, 1.1],
+          ["F", 0.85, 1.45, 1.3, 1.1],
+          ["F", 0.2, 4.1, 1.5, 0.75],
+          ["F", 0.78, 4.1, 1.5, 0.75]
         ],
         "l1": [
-          ["G", 0.25, 1.4, 2.2, 1.35],
-          ["F", 0.55, 1.4, 1.15, 1.3],
-          ["F", 0.82, 1.4, 1.15, 1.3],
-          ["K", 0.15, 0.12, 0.8, 0.4],
-          ["K", 0.5, 0.12, 0.8, 0.4]
+          ["F", 0.178, 4.1, 1.5, 0.75],
+          ["F", 0.772, 4.1, 1.5, 0.75],
+          ["F", 0.173, 1.45, 1.5, 1.1],
+          ["F", 0.77, 1.45, 1.5, 1.1],
+          ["K", 0.12, -0.5, 0.4, 0.32],
+          ["K", 0.22, -0.5, 0.4, 0.32],
+          ["K", 0.7, -0.5, 0.4, 0.32],
+          ["K", 0.84, -0.5, 0.4, 0.32]
         ],
         "g1": [
-          ["F", 0.27, 1.4, 1.15, 1.3],
-          ["F", 0.73, 1.4, 1.15, 1.3]
+          ["F", 0.559, 1.55, 0.95, 1],
+          ["D", 0.78, 0.55, 0.95, 2.05]
         ],
         "g-1": [
-          ["F", 0.27, 1.4, 1.15, 1.3],
-          ["F", 0.73, 1.4, 1.15, 1.3]
+          ["F", 0.27, 1.45, 1.15, 1.1],
+          ["F", 0.73, 1.45, 1.15, 1.1],
+          ["F", 0.5, 4.1, 1.5, 0.75]
         ]
       }
     }
@@ -63,10 +92,7 @@
         [635, 899.8, -0.1, 4, 2.2, 0.6]
       ]
     },
-    "bushes": [
-      ["bush", 645, 907, 1.6],
-      ["fruit", 650, 920, 2.6]
-    ]
+    "bushes": [["bush", 645, 907, 1.6]]
   },
   "replaces": [[634.8, 897.3]]
 }
