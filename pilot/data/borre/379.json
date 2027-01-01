@@ -1,0 +1,64 @@
+{
+  "id": "BORRE-379",
+  "title": "Huset sør i lysningen på Mastebakke",
+  "facts": [
+    "Et høyt hus med lyst tak, alene i sørenden av lysningen. En hjulvei går hit fra gartneriet",
+    "Huset står ennå"
+  ],
+  "sources": [
+    "Loddrett flyfoto sommeren 1960, prosjekt Nøtterøy - Tjøme 1960 (©norgeibilder.no): plass, størrelse og tak",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som står ennå"
+  ],
+  "missing": [
+    "Når det ble bygd, og hvem som bodde der. Taket er så lyst på bildet fra 1960 at huset kan ha vært nytt",
+    "Bilder fra siden. Vegger, vinduer, dører og farger er antatt"
+  ],
+  "basis": "map",
+  "colours": "Flyfotoet er svart-hvitt. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [-244.4, -1287.3, 1.55, 14.5, 9.5, 5.3, 8.7],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#d5d2c8",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": [[0, 0, "brick"]]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.15, 1.15, 1, 1.35],
+          ["T", 0.4, 1.15, 1, 1.35],
+          ["T", 0.65, 1.15, 1, 1.35],
+          ["T", 0.88, 1.15, 1, 1.35],
+          ["T", 0.15, 3.7, 1, 1.35],
+          ["T", 0.4, 3.7, 1, 1.35],
+          ["T", 0.65, 3.7, 1, 1.35],
+          ["T", 0.88, 3.7, 1, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.2, 1.15, 1, 1.35],
+          ["D", 0.5, 0.45, 1.1, 2.1, "#6b4a3a"],
+          ["T", 0.8, 1.15, 1, 1.35],
+          ["T", 0.2, 3.7, 1, 1.35],
+          ["T", 0.5, 3.7, 1, 1.35],
+          ["T", 0.8, 3.7, 1, 1.35]
+        ],
+        "g1": [
+          ["T", 0.3, 1.15, 1, 1.35],
+          ["T", 0.7, 1.15, 1, 1.35],
+          ["T", 0.3, 3.7, 1, 1.35],
+          ["T", 0.7, 3.7, 1, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.3, 1.15, 1, 1.35],
+          ["T", 0.7, 1.15, 1, 1.35],
+          ["T", 0.3, 3.7, 1, 1.35],
+          ["T", 0.7, 3.7, 1, 1.35]
+        ]
+      }
+    }
+  ]
+}
