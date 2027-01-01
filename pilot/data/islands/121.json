@@ -1,0 +1,36 @@
+{
+  "id": "OYENE-121",
+  "title": "Den brede brygga sør for Løvøya",
+  "facts": [
+    "En bred brygge på fastlandet, minst tjueåtte meter lang og fire meter bred",
+    "Flyfotoet vi har, slutter ved enden av brygga. Den kan ha vært lengre"
+  ],
+  "sources": ["Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute"],
+  "missing": ["Hvem som eide brygga, og hva den ble brukt til", "Hvor høyt dekket lå"],
+  "basis": "photo",
+  "colours": "Umalt treverk",
+  "buildings": [
+    {
+      "box": [-511.4, 6961.3, 0.5027, 28, 4.3, 1.7, 1.8],
+      "shape": "flat",
+      "wall": "#7d776e",
+      "roof": "#6f7a45",
+      "isBare": true,
+      "parts": {
+        "chimneys": [],
+        "flat": {
+          "edge": "#8a857b",
+          "high": 0.1,
+          "over": 0
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      },
+      "drawn": true
+    }
+  ]
+}
