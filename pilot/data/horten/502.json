@@ -1,0 +1,88 @@
+{
+  "id": "HORTEN-502",
+  "title": "Foldenveien 4B, gult hus med lyst tak",
+  "facts": [
+    "Gult trehus med lyst tak og en veranda på påler ved gavlen mot vest",
+    "I hagen lå et steinbed, og klesvasken hang til tørk da fotoet ble tatt i 1960",
+    "Målt i fotoene er huset omtrent 8,3 x 7,4 m, og mønet ligger 7,2 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002492",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Foldenveien 4B",
+  "property": "20/292",
+  "buildings": [
+    {
+      "box": [1110.8, 1915.0, 1.121, 8.3, 7.4, 4.05, 7.22],
+      "shape": "gable",
+      "wall": "#d5c59c",
+      "roof": "#c3b9a9",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0.79, 0.0, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "back": true,
+            "from": -1.8,
+            "to": 0.77,
+            "out": 2.05,
+            "high": 0.75,
+            "low": 0.75,
+            "roof": "deck",
+            "features": []
+          }
+        ],
+        "plinthColour": "#a8a498"
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.284, 1.37, 2.28, 1.17],
+          ["F", 0.72, 1.69, 1.58, 0.99],
+          ["K", 0.278, 0.05, 1.18, 0.12],
+          ["K", 0.72, 0.03, 1.08, 0.21]
+        ],
+        "l-1": [
+          ["G", 0.716, 1.37, 2.28, 1.17],
+          ["F", 0.28, 1.69, 1.58, 0.99],
+          ["K", 0.722, 0.05, 1.18, 0.12],
+          ["K", 0.28, 0.03, 1.08, 0.21]
+        ],
+        "g-1": [
+          ["F", 0.353, 3.7, 1.67, 1.98],
+          ["F", 0.702, 3.7, 1.45, 1.66],
+          ["D", 0.497, 0.63, 1.97, 2.44]
+        ],
+        "g1": [
+          ["F", 0.647, 3.7, 1.67, 1.98],
+          ["F", 0.298, 3.7, 1.45, 1.66]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "washing": [[1122.6, 1908.8, 0.5]],
+    "trees": [
+      ["appleInBloom", 1086.6, 1931.2, 5],
+      ["appleInBloom", 1124.4, 1911.1, 4.5]
+    ],
+    "clear": [
+      [
+        [1093.8, 1898.0],
+        [1127.8, 1898.0],
+        [1127.8, 1932.0],
+        [1093.8, 1932.0]
+      ]
+    ]
+  },
+  "replaces": [[1112.0, 1913.9]]
+}
