@@ -24,6 +24,7 @@ FINE = Canvas(AREA.west, AREA.north, 1.6, round(AREA.width * 1.6), round(AREA.he
 SPACING = 2.5  # metres between the points of the tiles, on the same lines as those at Karljohansvern
 WOOD_STEP = 7  # metres. In the woods there is one tree in a square of this size
 CONIFER_TONE = 78  # in the photo, the crowns of spruce and pine are darker than this, for the other trees stood bare
+LOWEST_ROOT = .9  # metres above zero. No tree stands lower, for the sea would reach it
 
 
 def _tiles(config, heights, roads):
@@ -52,7 +53,7 @@ def _thin_out(x, y, woods, rng):
     return keep
 
 
-def _plant(config, image, sea, woods, closed, rng):
+def _plant(config, image, sea, woods, closed, heights, rng):
     """The trees that the photo shows, and those in the settings. The dark crowns are pines and spruces."""
     lines = [(dense(line)[0], width / 2) for line, width in
              [road[1:3] for road in config["roads"]] + [drive[:2] for drive in config["drives"]]]
@@ -60,6 +61,7 @@ def _plant(config, image, sea, woods, closed, rng):
     bare = dict(config, treeless=config["treeless"] + config["stony"] + ponds)
     x, y, rows, columns, dark = tree_places(image, sea, woods, closed, bare, lines, AREA)
     keep = _thin_out(x, y, woods[rows, columns], rng)
+    keep &= heights[rows, columns] > LOWEST_ROOT
     x, y, rows, columns = x[keep], y[keep], rows[keep], columns[keep]
     tone, in_woods = dark[rows, columns], woods[rows, columns]
     high = AREA.draw_polygons(config["pines"])[rows, columns] > 127
@@ -100,6 +102,6 @@ def run():
                         read_json(DATA / "scene.json")["wideTerrain"])
     write_json(DATA / "islands-land.json", dict(
         tiles=_tiles(config, heights, roads), coast=coast, bridges=[], ponds=config["ponds"],
-        trees=_plant(config, image, sea, woods, hidden, rng), verges=make_verges(config, roads),
+        trees=_plant(config, image, sea, woods, hidden, heights, rng), verges=make_verges(config, roads),
         **{name: config[name] for name in ("fences", "bushRows", "poleLines")}))
     return image, woods, heights
