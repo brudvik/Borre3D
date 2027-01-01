@@ -6,10 +6,10 @@
  * stone and the room from photos by Odd Andreas Østtveit from 2014 (Commons, CC BY-SA 3.0).
  */
 import { createBuilder } from '../../core/builder.js';
-import { canvasTexture, paint, standardMaterial } from '../../core/materials.js';
-import { createRandom } from '../../core/random.js';
+import { paint } from '../../core/materials.js';
 import { groundHeight } from '../../core/terrain.js';
 import { createOpenHouse } from '../../indoors/open-house.js';
+import { fieldStones } from './field-stones.js';
 import { furnishSignalRoom } from './signal-room.js';
 
 /** The kilns: metres east and north, and the heights of the stone and of the top of the roof. */
@@ -30,39 +30,6 @@ const KILN_DOOR = { half: 0.5, high: 2.1 };
 /** How many metres of the wall the picture of the stones covers. */
 const RUBBLE_METRES = 3.4;
 
-/** A wall of round and split natural stones in many shades, with light mortar between them. It repeats. */
-function rubble() {
-  const map = canvasTexture(512, 512, (c, size) => {
-    c.fillStyle = '#857b6e';
-    c.fillRect(0, 0, size, size);
-    const random = createRandom(1854);
-    const shades = ['#6f5a52', '#7d685c', '#5f5450', '#86705f', '#6a5f59', '#917a68', '#574b47', '#7a5f55'];
-    const rows = 7;
-    for (let row = 0; row < rows; row++) {
-      const count = 5 + Math.floor(random() * 3);
-      const tall = size / rows;
-      for (let i = 0; i < count; i++) {
-        const wide = size / count;
-        const [x, y] = [(i + 0.5 + (row % 2) * 0.4) * wide, (row + 0.5) * tall];
-        const corners = Array.from({ length: 9 }, (_, k) => {
-          const turn = (k * 2 * Math.PI) / 9;
-          const reach = 0.47 + random() * 0.16;
-          return [Math.cos(turn) * wide * reach * 1.06, Math.sin(turn) * tall * reach * 1.06];
-        });
-        c.fillStyle = shades[Math.floor(random() * shades.length)];
-        for (const shift of [-size, 0, size]) {
-          c.beginPath();
-          corners.forEach(([dx, dy], k) => c[k ? 'lineTo' : 'moveTo'](x + shift + dx, y + dy));
-          c.closePath();
-          c.fill();
-        }
-      }
-    }
-  });
-  map.wrapS = map.wrapT = THREE.RepeatWrapping;
-  return standardMaterial({ map, side: 2, roughness: 0.95 });
-}
-
 /**
  * Makes the picture on a shape repeat evenly.
  *
@@ -77,9 +44,15 @@ function spreadStones(shape, long, tall) {
   return shape;
 }
 
+/** The stones in the towers: the mortar, and the many shades. */
+const KILN_STONES = {
+  mortar: '#857b6e',
+  shades: ['#6f5a52', '#7d685c', '#5f5450', '#86705f', '#6a5f59', '#917a68', '#574b47', '#7a5f55'],
+};
+
 /** The materials of the towers. */
 const kilnLooks = () => ({
-  stone: rubble(),
+  stone: fieldStones(1854, KILN_STONES),
   brick: paint('#8a5646', { kind: 6 }),
   iron: paint('#4a3d38', { roughness: 0.8 }),
   boards: paint('#8e4a3f', { kind: 1, side: 2 }),

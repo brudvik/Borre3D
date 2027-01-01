@@ -1,0 +1,47 @@
+{
+  "id": "KARLJOHANSVERN-071",
+  "title": "Møringbatteriet",
+  "facts": [
+    "Batteriet ble bygd i 1870–1874 og skulle sperre Oslofjorden sammen med batteriene på Tivoli og Hortenstangen",
+    "De to brønnene er murt av gråstein. Kanonene sto på lavetter etter Moncrieffs system: Rekylen kastet kanonen bakover og ned bak muren, så den kunne lades i skjul",
+    "Kanonene kom fra sir William Armstrong & Co. i 1873 og hadde sju tommers løp",
+    "Mellom brønnene går en 29 meter lang gang av tegl med sju rom, blant annet kruttmagasin og dekningsrom. Skyteskårene i veggen er for geværer",
+    "I 1964 var kanonene borte for lenge siden. Steinene de sto på, ligger igjen",
+    "Ringene av betong rundt batteriet er trolig stillinger fra krigen",
+    "Du kan gå inn i gangen gjennom to dører"
+  ],
+  "sources": [
+    "Hortenleksikon, «Møringbatteriet» (https://hortenleksikon.min-sky.org/artikkel/moeringbatteriet): årene, brønnene, gangen og kanonene",
+    "Foto av batteriet på Wikimedia Commons («Møringa old artillery battery»): teglveggen, døra, skyteskårene og brønnen",
+    "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute"
+  ],
+  "missing": [
+    "Hvordan rommene ligger bak gangen, og at det er sju like dører. Det er antatt",
+    "Reolene i rommene. De er antatt",
+    "Om dørene var låst i 1964",
+    "Når kanonene ble tatt bort"
+  ],
+  "basis": "photo",
+  "colours": "Rød tegl, grå og brun gråstein og lys betong, som på fotoet",
+  "buildings": [
+    {
+      "box": [2524.6, 5574.5, 1.5708, 46, 13, 3.4, 3.6],
+      "shape": "flat",
+      "wall": "#9a5f50",
+      "roof": "#7f8a5c",
+      "walkIn": true,
+      "drawn": true,
+      "parts": {
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#9a5f50"
+      }
+    }
+  ]
+}

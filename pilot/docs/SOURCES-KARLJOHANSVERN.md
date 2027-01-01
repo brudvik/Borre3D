@@ -252,6 +252,15 @@ carpenter's shop furthest north. Places are from the aerial photo of 18 May 1964
 heights from the shadows and from the houses that still stand. Which of the long houses by the road was which is assumed.
 In the aerial photo a small square near (2251, 5222) is painted black, so what stood there is not known.
 
+## The battery at Møringa (KARLJOHANSVERN-071)
+
+Hortenleksikon («Møringbatteriet») gives 1870–1874, the two sunken pits of grey stone, Moncrieff's disappearing carriages,
+the guns by Armstrong of 1873, and a passage of 29 m with seven rooms, a powder magazine and a gallery for rifles. In the
+aerial photo the edge of the bank between the pits is 29 m long with a bend in the middle, and today's laser model has the
+same line. The height of 3.5 m is from the laser model. The brick front with its arched door and a loophole for each metre
+is from a photo on Commons. The places of the rooms behind the passage and the racks in them are assumed. The rings of
+concrete are in the aerial photo; that they are from the war is assumed.
+
 ## The docks
 
 - **The large dock** was begun in the autumn of 1959 and was in use in the spring of 1962. It measures about 231 by 36 m in

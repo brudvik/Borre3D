@@ -14,6 +14,7 @@ import { buildBoatHarbour } from './boat-harbour.js';
 import { buildDryDocks } from './dry-docks.js';
 import { buildNavyChurch } from './navy-church/navy-church.js';
 import { buildMagazines } from './magazines/magazines.js';
+import { buildMoringaBattery } from './moringa/battery.js';
 import { buildKilns } from './moringa/kilns.js';
 import { dressAircraftWorks } from './moringa/works.js';
 import { buildNavyQuays } from './navy-quays.js';
@@ -38,6 +39,7 @@ export function buildNavalBase() {
   buildNavySchool();
   buildHangars();
   buildKilns();
+  buildMoringaBattery();
   buildMagazines();
   const parts = new Map();
   buildNavyQuays(parts);
