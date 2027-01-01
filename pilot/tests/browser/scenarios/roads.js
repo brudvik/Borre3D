@@ -104,7 +104,7 @@ export default async function ({ pilot, check }) {
     steinsnes3: 14, // the gravel yard of the nursery goes up to its houses
     langgrunn1: 5, // the yard in front of the mess building, and the drive around the dwelling
     // the naval yard is open gravel from wall to wall, with quays, docks, cranes and stacks on it
-    karljohansvern1: 4000,
+    karljohansvern1: 5000,
     karljohansvern2: 3000,
     karljohansvern3: 1500,
     karljohansvern4: 1500,
