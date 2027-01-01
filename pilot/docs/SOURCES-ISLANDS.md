@@ -146,7 +146,7 @@ from the loading place to the stores in the east. **Assumed:** that this was the
   (<https://www.borreminne.com/article/419-viktigere-enn-tungtvannsaksjonen>). Where on the island it lay is not told.
 - The pale bands on three roofs and the low pale slabs at two places are seen from above only. What they were is unknown.
 
-## OYENE-104 to OYENE-118: Vealøs
+## OYENE-104 to OYENE-119: Vealøs
 
 - Roofs, roads, quays, the slip and the five torpedo boats are traced in the aerial photo of 18 May 1964. Heights are from
   the shadows, and from today's laser heights where something still stands.
@@ -165,3 +165,5 @@ from the loading place to the stores in the east. **Assumed:** that this was the
   round the yard, the level of the floors, and the furniture in the canteen and the cabin.
 - **The slip (118):** the place is from the photo. **Assumed:** that the dark lines across are a side track, the carriage
   and the winch.
+- **What stood in the open (119):** the places of nine vehicles, the low stands by the breakwater and the three lines of
+  stacks are from the photo. **Unknown:** what was in the stacks, and what the stands were for.
