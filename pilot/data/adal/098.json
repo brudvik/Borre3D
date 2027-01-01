@@ -1,0 +1,44 @@
+{
+  "id": "ADAL-098",
+  "title": "Skuret ved overgangen nord for Adal stasjon",
+  "facts": [
+    "Et skur på ni ganger fem meter med langsiden mot jernbanen, like ved en overgang for gårdsredskap 150 meter nord for stasjonen",
+    "I 1951 sto det to mindre skur på samme sted. Skuret på flyfotoet fra 1960 er større, så det må være bygd i årene mellom",
+    "Det ligger på jernbanens grunn. Kanskje brukte banefolkene det til redskap, men vi har ikke funnet noen kilde til det"
+  ],
+  "from": "1960",
+  "sources": [
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse og tak",
+    "Skråfoto 20. juni 1951 av Widerøe (032596, Nasjonalbiblioteket, fri bruk): de to mindre skurene som sto der før"
+  ],
+  "missing": [
+    "Hva skuret ble brukt til, og nøyaktig når det ble bygd",
+    "Bilder fra siden. Vegger, dør og farger er antatt"
+  ],
+  "basis": "map",
+  "colours": "Flyfotoet er svart-hvitt. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [-2987.7, -1994.3, 1.73, 8.8, 4.7, 2.4, 4],
+      "shape": "gable",
+      "wall": "#7d6a52",
+      "roof": "#8d8a85",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [
+          ["L", 0.35, 0.05, 2.2, 2.1, "#5c4636"],
+          ["K", 0.8, 1.2, 0.8, 0.7]
+        ],
+        "g1": [["K", 0.5, 1.2, 0.8, 0.7]],
+        "g-1": [["D", 0.5, 0.05, 0.95, 2.05, "#5f554c"]]
+      }
+    }
+  ]
+}
