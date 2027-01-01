@@ -1,0 +1,48 @@
+{
+  "id": "KARLJOHANSVERN-039",
+  "title": "Platehallen",
+  "facts": [
+    "Den største hallen på verftet, 120 meter lang og over 100 meter bred. Her ble stålplatene skåret til og sveist sammen til deler av skipene",
+    "Ferdige deler gikk ut mot byggebeddingen og den store dokka i nord",
+    "Veggene er av tegl med hvite pilarer. Taket er nesten flatt, med en høyere del midt på og glass som slapp lyset ned",
+    "Hallen hører til utbyggingen etter krigen. Året er ikke oppgitt i kildene vi har lest",
+    "Plater og profiler lå stablet utenfor på alle sider, slik de gjør på flyfotoet"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Skråfoto i farger fra Widerøe, 7. september 1967 (Nasjonalbiblioteket, falt i det fri), nr. 181761: fargene, takene og vinduene",
+    "Hans Gunnar Stamsø, «Skipsbygging på Horten gjennom 150 år», 1968 (https://urn.nb.no/URN:NBN:no-nb_digibok_2012100106077)",
+    "Borreminne 2018, s. 120–125, «Marinebyen Horten» (https://www.borreminne.com/article/494-marinebyen-horten): utbyggingen etter krigen",
+    "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder"
+  ],
+  "missing": [
+    "Byggeåret",
+    "Hvor portene var mot nord. De er antatt",
+    "Vinduene mot nord og øst. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Rød tegl med hvite pilarer og mørkt tak, som på fargebildet fra 1967",
+  "buildings": [
+    {
+      "box": [1710.3, 4936, -1.0385, 120.5, 101.7, 12.4, 14],
+      "shape": "gable",
+      "wall": "#8a5646",
+      "roof": "#6a6a68",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 6,
+        "plainGables": true,
+        "gableColour": "#8a5646"
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    }
+  ]
+}
