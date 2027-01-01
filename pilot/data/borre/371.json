@@ -1,0 +1,73 @@
+{
+  "id": "BORRE-371",
+  "title": "Nytt hus under bygging ved Sandeveien",
+  "from": "1964-05-18",
+  "facts": [
+    "I mai 1964 var et nytt hus under arbeid her, like ved innkjørselen til nabohuset. På flyfotoet ligger grunnmuren åpen i øst, og i vest står det noe lavt med flatt tak eller dekke, i to høyder",
+    "Et langt, lavt hus på 15 × 7 meter står på samme sted i dag. Det er trolig dette huset, ferdig bygd"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Kartverkets laserdata (CC BY 4.0): huset som står her i dag"
+  ],
+  "missing": [
+    "Hvem som bygde, og når huset ble ferdig",
+    "Høydene er anslått etter skyggene, og veggene er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Flyfotoet er svart-hvitt. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [-1179.1, 206.1, 0.474, 8.4, 5.8, 2.3, 2.3],
+      "shape": "flat",
+      "wall": "#a9a69d",
+      "roof": "#8d8a82",
+      "isOutbuilding": true,
+      "parts": {
+        "wallKind": 2,
+        "roofKind": 2
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [["O", 0.5, 0.1, 1, 1.9]]
+      }
+    },
+    {
+      "box": [-1182, 210.3, 0.39, 5.4, 2.4, 1.5, 1.5],
+      "shape": "flat",
+      "wall": "#a9a69d",
+      "roof": "#8d8a82",
+      "isOutbuilding": true,
+      "parts": {
+        "wallKind": 2,
+        "roofKind": 2
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [-1179.6, 214.1],
+          [-1175, 218.5],
+          [-1166.8, 211.7],
+          [-1172.1, 207.6]
+        ],
+        "footing",
+        0.5
+      ]
+    ],
+    "site": {
+      "planks": [[-1172.6, 213.4, -0.7, 3, 1.1, 0.4]],
+      "heaps": [[-1169.5, 217, -0.7, 5, 2, 0.6]]
+    }
+  }
+}
