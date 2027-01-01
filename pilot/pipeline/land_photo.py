@@ -54,8 +54,8 @@ def write_tile(config, roads, tile, colours, canvas, quality=82):
     west, south, east, north = tile["area"]
     channels = add_yards(tile_road_channels(roads, *tile["area"]), config, tile["area"])
     write_road_mask(DATA / f"road-mask-{tile['name']}.jpg", (channels * 255).astype(np.uint8))
-    rows = np.array([canvas.north - north, canvas.north - south]) * canvas.scale
-    columns = np.array([west - canvas.west, east - canvas.west]) * canvas.scale
+    rows = np.rint(np.array([canvas.north - north, canvas.north - south]) * canvas.scale).astype(int)
+    columns = np.rint(np.array([west - canvas.west, east - canvas.west]) * canvas.scale).astype(int)
     lab = colours[rows[0]:rows[1], columns[0]:columns[1]].copy()
     bare = cv2.resize(channels[..., 1:].max(-1), lab.shape[1::-1], interpolation=cv2.INTER_AREA) > .46
     lab[bare] = np.minimum(lab[bare], 165) * [1, 0, 0] + BARE_GRAVEL

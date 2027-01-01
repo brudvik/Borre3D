@@ -29,8 +29,8 @@ export const SCENE = DATA.scene;
 SCENE.westTiles.push(DATA.east.harbour);
 
 /**
- * Skoppum, Bastøy, Lystlunden, the hospital, the folkeskole, Semb, Glenne, Solhøiden, Apenes, Langgrunn, Steinsnes
- * and Karljohansvern have files of their own with the ground, the trees and what stands along the roads.
+ * Skoppum, Bastøy, Lystlunden, the hospital, the folkeskole, Semb, Glenne, Solhøiden, Apenes, Langgrunn, Steinsnes,
+ * Karljohansvern and the islands have files of their own with the ground, the trees and what stands along the roads.
  */
 export const LANDS = [
   'skoppum',
@@ -45,6 +45,7 @@ export const LANDS = [
   'langgrunn',
   'steinsnes',
   'karljohansvern',
+  'islands',
 ].map((name) => DATA[`${name}-land`]);
 
 for (const { tiles, bridges, ponds, bushes = [], houses = [] } of LANDS) {

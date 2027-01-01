@@ -56,7 +56,7 @@ def _raise_hills(heights, hills, canvas):
         heights += np.maximum(level - heights, 0) * share
 
 
-def _near_line(canvas, line, reach):
+def near_line(canvas, line, reach):
     """Every point that is at most ``reach`` metres from a line."""
     image = np.full(canvas.shape, 255, np.uint8)
     cv2.polylines(image, [canvas.pixels(line).reshape(-1, 1, 2)], False, 0)
@@ -73,7 +73,7 @@ def navy_ground(config, canvas):
     from_water = cv2.distanceTransform((~water).astype(np.uint8), cv2.DIST_L2, 5)
     sea, deep = water.copy(), np.zeros_like(water)
     for quay in config["quays"]:
-        near = _near_line(canvas, quay["line"], BASIN_REACH)
+        near = near_line(canvas, quay["line"], BASIN_REACH)
         level = near & ~water
         heights[level] = quay["level"]
         sea |= near & (from_water <= UNDER_DECK)

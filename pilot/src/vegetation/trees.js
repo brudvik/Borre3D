@@ -16,7 +16,7 @@ import { crownLight, growTree } from './tree-growth.js';
 import { TREE_TYPES, treeVariety } from './tree-types.js';
 
 /** Layer in the photographed surfaces and strength of the furrows, where it is not the bark of a broadleaf. */
-const BARK = { birch: [8, 0.3], spruce: [9, 0.8], conifer: [9, 1], copperBeech: [8, 0.4] };
+const BARK = { birch: [8, 0.3], spruce: [9, 0.8], conifer: [9, 1], pine: [9, 1], copperBeech: [8, 0.4] };
 
 /** Metres from the visitor where the measured trees change between their full shape and a simple one. */
 const FULL_SHAPE = 330;

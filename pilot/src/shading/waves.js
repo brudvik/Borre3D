@@ -5,7 +5,7 @@ import { SEA_LEVEL } from '../ferry/berths.js';
 import { sharedUniforms } from './uniforms.js';
 
 /** The part of the coast with shallow water and foam: west and north edge, size and spacing in metres. */
-const COAST = { x0: 60, y0: 5900, wide: 4560, long: 11400, d: 2.5 };
+const COAST = { x0: -1160, y0: 8040, wide: 5780, long: 13540, d: 2.5 };
 
 /** Metres of water that the map of the coast can tell. */
 const DEEPEST = 6;
@@ -151,7 +151,7 @@ export function drawCoast(heightAt) {
       ? LAND_SHARE + (1 - LAND_SHARE) * Math.sqrt(Math.min(1, depth / DEEPEST))
       : LAND_SHARE * Math.max(0, 1 + depth / ABOVE_WATER));
   const depths = new Uint8Array(nx * ny);
-  // every other place first, and those between them only near the shore, for there are four million
+  // every other place first, and those between them only near the shore, for there are twelve million
   for (let j = 0; j < ny; j += 2)
     for (let i = 0; i < nx; i += 2) {
       const depth = depthOf(i, j);

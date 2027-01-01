@@ -4,7 +4,7 @@
  */
 import { SCENE } from '../../core/helpers.js';
 import { isMobile } from '../../core/stage.js';
-import { EAST, HILL_COUNTRY, groundHeight } from '../../core/terrain.js';
+import { EAST, HILL_COUNTRY, NORTH_COAST, groundHeight } from '../../core/terrain.js';
 import { SEA_LEVEL } from '../../ferry/berths.js';
 import { GROUND_LAYERS } from '../../ground/ground-layers.js';
 
@@ -21,7 +21,8 @@ const AT_ONCE = 8;
 const HOME_DOT = isMobile ? 7 : 4.5;
 
 /**
- * The papers: this side of the fjord, Moss, and the hills around Solhøiden. Measures are in metres east and north.
+ * The papers: this side of the fjord, Moss, the hills around Solhøiden, and the coast with
+ * Karljohansvern and the islands. Measures are in metres east and north.
  */
 const PAPERS = [
   { west: -2820, north: 4760, east: EAST.shore.x0, south: -4300, dot: HOME_DOT },
@@ -39,9 +40,16 @@ const PAPERS = [
     south: 4400,
     dot: HOME_DOT * 1.5,
   },
+  {
+    west: HILL_COUNTRY.x0 + (HILL_COUNTRY.nx - 1) * HILL_COUNTRY.d,
+    north: NORTH_COAST.y0,
+    east: NORTH_COAST.x0 + (NORTH_COAST.nx - 1) * NORTH_COAST.d,
+    south: 4000,
+    dot: HOME_DOT * 1.5,
+  },
 ];
 
-/** North of this, the map shows the hills around Solhøiden, in metres. */
+/** North of this, the map shows the hills around Solhøiden and the coast, in metres. */
 const HILLS_FROM = 5200;
 
 /**
@@ -133,7 +141,8 @@ async function paintPaper(paper) {
  * @returns {Object} from PAPERS, with `picture` when it is ready
  */
 export function paperAt(x, y, done) {
-  const paper = PAPERS[x > PAPERS[0].east ? 1 : y > HILLS_FROM ? 2 : 0];
+  const north = x > PAPERS[3].west ? 3 : 2;
+  const paper = PAPERS[x > PAPERS[0].east ? 1 : y > HILLS_FROM ? north : 0];
   paper.painting ??= paintPaper(paper).then(done, (error) => console.error(error));
   return paper;
 }

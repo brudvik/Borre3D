@@ -78,6 +78,23 @@ export const TREE_TYPES = {
     clearStem: 0.2,
     bare: 1,
   },
+  // the pines on the heights along the fjord: a long, bare stem, red at the top, and a flat crown
+  pine: {
+    seed: 7,
+    leafColours: ['#3d5743', '#4a6650', '#5a7659', '#33493a'],
+    leafCount: 12,
+    leafRadius: 7,
+    leafFlatness: 0.4,
+    crownWidth: 0.56,
+    barkColour: '#8c6248',
+    levels: 3,
+    children: 3,
+    spread: 0.9,
+    lift: 0.06,
+    crookedness: 0.14,
+    clusterSize: 0.14,
+    clearStem: 0.45,
+  },
   copperBeech: {
     seed: 4,
     leafColours: ['#52303c', '#653b47', '#7a4a55', '#402531'],

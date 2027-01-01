@@ -23,6 +23,7 @@ globalThis.DATA = {
   'langgrunn-land': JSON.parse(read('data/langgrunn-land.json')),
   'steinsnes-land': JSON.parse(read('data/steinsnes-land.json')),
   'karljohansvern-land': JSON.parse(read('data/karljohansvern-land.json')),
+  'islands-land': JSON.parse(read('data/islands-land.json')),
 };
 const railway = await import('../../src/railway/alignment.js');
 const { GROUND_LAYERS } = await import('../../src/ground/ground-layers.js');

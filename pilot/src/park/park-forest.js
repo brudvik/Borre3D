@@ -24,7 +24,7 @@ const [ISLAND_WEST] = DATA['bastoy-land'].area;
 /** The kinds of trees in the forest that have a full shape. */
 const FULL_KINDS = [
   ...['broadleaf', 'linden', 'ash', 'oak', 'rowan', 'apple', 'appleInBloom'],
-  ...['spruce', 'birch', 'conifer'],
+  ...['spruce', 'birch', 'conifer', 'pine'],
 ];
 
 /** How many trees of each kind and shape can have their full shape at the same time. */

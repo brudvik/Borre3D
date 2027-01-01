@@ -107,7 +107,7 @@ def _plant(config, image, sea, woods, closed, rng):
     return trees + config["planted"]
 
 
-def _verges(config, roads):
+def make_verges(config, roads):
     """High grass along the edges of the roads."""
     look = config["roadside"]
     return [dict(plants=look["plants"], spacing=look["spacing"], bothSides=True, line=np.round(points[::4], 1).tolist(),
@@ -132,6 +132,6 @@ def run():
         write_tile(config, roads, tile, colours, FINE, 90)
     write_json(DATA / "langgrunn-land.json", dict(
         tiles=_tiles(config, scene, heights, graded), bridges=[], ponds=[],
-        trees=_plant(config, image, sea, woods, closed, rng), verges=_verges(config, graded),
+        trees=_plant(config, image, sea, woods, closed, rng), verges=make_verges(config, graded),
         **{name: config[name] for name in ("fences", "bushRows", "poleLines")}))
     return image, woods, heights

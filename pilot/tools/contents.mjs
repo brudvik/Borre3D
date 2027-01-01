@@ -40,6 +40,7 @@ export const DATA_FILES = [
   ...['semb-land', 'glenne-land', 'solhoiden-land', 'apenes-land', 'langgrunn-land'],
   'steinsnes-land',
   'karljohansvern-land',
+  'islands-land',
   'old-oaks',
 ];
 
@@ -105,6 +106,8 @@ export const GROUND = [
   ],
   ...['steinsnes1', 'steinsnes2', 'steinsnes3'],
   ...[1, 2, 3, 4, 5, 6, 7, 8].map((number) => `karljohansvern${number}`),
+  ...Array.from({ length: 15 }, (_, i) => `oyene${i + 1}`),
+  'north-coast',
   ...['south1', 'south2', 'south3', 'south4', 'south5', 'south6', 'shore1', 'aasgaardstrand-wide'],
   ...['aasgaardstrand1', 'aasgaardstrand2', 'aasgaardstrand3', 'aasgaardstrand4'],
   ...['aasgaardstrand5', 'aasgaardstrand6', 'aasgaardstrand7', 'aasgaardstrand8'],
@@ -112,7 +115,10 @@ export const GROUND = [
 
 /** Areas with a road mask, named `road-mask-near` and so on. */
 export const ROAD_MASKS = GROUND.filter(
-  (name) => !['far', 'wide', 'aasgaardstrand-wide', 'moss-town', 'east', 'solhoiden-wide'].includes(name),
+  (name) =>
+    !['far', 'wide', 'aasgaardstrand-wide', 'moss-town', 'east', 'solhoiden-wide', 'north-coast'].includes(
+      name,
+    ),
 );
 
 /** Photographed surfaces, in the order of the layers in `shading/photo-surface.js`. */

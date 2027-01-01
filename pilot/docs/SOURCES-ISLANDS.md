@@ -1,0 +1,36 @@
+# Sources for Løvøya, Mellomøya, Østøya and Vealøs
+
+What the islands north of Horten are built from, and what is assumed.
+
+- **The aerial photo of 18 May 1964** (norgeibilder.no, 0.25 m in the original): the shore, the roads, the fields, the
+  houses, the piers and the boats.
+- **Heights of today** (Kartverket, CC BY 4.0), with one metre between the points on the islands and ten along the coast
+  from Nykirke. The laser also measured the roofs of the houses that still stand.
+- **Norges Kirker**, [Løvøy kapell](https://norgeskirker.no/wiki/L%C3%B8v%C3%B8y_kapell): the chapel, the bell tower and
+  the churchyard, with the year of each thing in it.
+- **Borreminne**: [1998/99](https://www.borreminne.com/article/180-lovoykapellet) on the chapel,
+  [2015](https://www.borreminne.com/article/400-helgen-som-forandret-lovoya) on the roads and Drasund,
+  [2017](https://www.borreminne.com/article/472-skraphandleren) on the scrap yard at Øya,
+  [2010](https://www.borreminne.com/article/419-viktigere-enn-tungtvannsaksjonen) on the explosion at Østøya.
+- **Lokalhistoriewiki**: [Løvøya](<https://lokalhistoriewiki.no/wiki/L%C3%B8v%C3%B8ya_(Horten)>),
+  [Norske Løve](<https://lokalhistoriewiki.no/wiki/Norske_L%C3%B8ve_(Karljohansvern)>) and
+  [Vealøs](<https://lokalhistoriewiki.no/wiki/Veal%C3%B8s_(Horten)>), from the heritage plan of the Armed Forces.
+- **Wikipedia**: [Mellomøya](https://no.wikipedia.org/wiki/Mellom%C3%B8ya) and
+  [Østøya](https://no.wikipedia.org/wiki/%C3%98st%C3%B8ya), which cite the inventory of Forsvarsbygg.
+
+## The ground
+
+The shore of today fits the photo of 1964 nearly everywhere. At Vealøs the sea reached further in on the south-west side,
+in the bay to the east and beside the road, and the step `islands` puts that back. The road along the south shore of
+Løvøya was built by the Germans, and the road past the chapel in the 1930s. Both are drawn with gravel. The road from
+Møringa to Vealøs lies on a fill, with a bridge over the sound.
+
+Mastedammen on Østøya was made in 1840–41, when a bay was walled off to soak masts. Its level is from the laser.
+
+**Assumed:** the depth of the sea; the kinds and the heights of the trees, which the photo shows only as dark or light
+crowns; that the dark ones on the heights are pines; the gravel where the photo shows a light surface; that Drasund had
+the height it has in the model, for the road was raised by about a metre in 1990.
+
+## The coast from Nykirke to Løvøya
+
+A coarse grid with 30 m between the points, with woods as higher ground. There are no houses there yet.

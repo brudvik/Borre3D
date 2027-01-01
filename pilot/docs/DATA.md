@@ -207,6 +207,13 @@ blown away later, between their `foot` and their `top`, `moats` the dry moats ar
 was dug out later, and `built` the houses whose roofs must not be painted on the ground. Run it again after a change in
 `data/karljohansvern` that adds, moves or removes a building.
 
+## islands-land.json
+
+The land on Løvøya, Mellomøya, Østøya and Vealøs, made by the step `islands` from the aerial photo of 1964, the laser
+heights of today and `pipeline/config/islands.json`, with the same keys as `karljohansvern-land.json`. `coast` is the
+coarse grid along the fjord from Nykirke, which is used north of the wide landscape in `scene.json`. In the settings,
+`landThen` was land in 1964 and is not today, and `filledLater` the other way around.
+
 ## churchyard.json
 
 The graves around Borre church, from the step `churchyard` and `pipeline/config/churchyard.json`. `stones` are `[x, y]`,
