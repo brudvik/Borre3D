@@ -1,0 +1,51 @@
+{
+  "id": "BORRE-357",
+  "title": "Den lille hytta ved Birkelyveien 33",
+  "facts": [
+    "Liten hytte med slakt tak, omtrent 5,5 × 4,5 m, med åpen eng rundt",
+    "Voldestranda er stranda som hørte til Vold-gårdene. Her lå det spredte hytter i 1964, ute på gammel utmark og eng",
+    "Hovedhuset på tomta i dag er kommet senere"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Kartverkets adresseregister, høydedata og dagens kart: adresse, plass og høyde"
+  ],
+  "missing": [
+    "Når den ble bygd, og hvem som brukte den i 1964",
+    "Vegger, farger, dører og vinduer er antatt. Ingen skråfoto vi har funnet viser stedet"
+  ],
+  "basis": "map",
+  "colours": "Fargene er antatt, siden flyfotoet er i svart-hvitt",
+  "address": "Birkelyveien 33",
+  "property": "18/20",
+  "buildings": [
+    {
+      "box": [972.4, 301.4, 1.27, 5.6, 4.6, 2.3, 3.4],
+      "shape": "gable",
+      "wall": "#8a7a5c",
+      "roof": "#8b8781",
+      "base": 6.03,
+      "parts": {
+        "plinth": 0.35,
+        "plinthColour": "#a8a399",
+        "wallKind": 1,
+        "plainGables": true,
+        "chimneys": [[0.3, 0, "brick"]]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.2, 0.95, 1.1, 1.1],
+          ["D", 0.5, 0.35, 0.9, 2],
+          ["F", 0.8, 0.95, 1.1, 1.1]
+        ],
+        "l-1": [
+          ["F", 0.25, 0.95, 1.1, 1.1],
+          ["F", 0.72, 0.95, 1.1, 1.1]
+        ],
+        "g1": [["F", 0.5, 0.95, 1.1, 1.1]],
+        "g-1": [["F", 0.5, 0.95, 1.1, 1.1]]
+      }
+    }
+  ],
+  "replaces": [[983.7, 292.5]]
+}
