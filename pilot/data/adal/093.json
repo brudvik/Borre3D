@@ -1,0 +1,141 @@
+{
+  "id": "ADAL-093",
+  "title": "Huset alene i skogen, Kimestadveien 190",
+  "facts": [
+    "Midt i skogen ligger et hus med en liten åkerlapp foran. En smal vei kommer inn fra nord, og en annen følger kanten av åkeren sørover",
+    "Foran huset er det en rett mur med en liten terrasse over. To små uthus ligger i kanten av lysningen",
+    "Husene er målt opp på loddrett flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og åker",
+    "Kartverkets laserhøyder: høyden på huset i dag",
+    "Kartverkets adresseregister og stedsnavnregister: dagens adresse"
+  ],
+  "missing": ["Hvem som bodde her i 1964", "Når husene ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "basis": "map",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Kimestadveien 190",
+  "property": "51/15",
+  "buildings": [
+    {
+      "box": [-2045.3, -903.8, 1.72, 8.2, 7.2, 3.3, 5.8],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#dcdad2",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": [[1, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": -0.2,
+            "to": 3.8,
+            "out": 1.8,
+            "high": 2.7,
+            "low": 2.3,
+            "roof": "lean",
+            "features": [["D", 0.5, 0.3, 0.95, 2.05, "#6a4a35"]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.2, 1.1, 1.05, 1.3],
+          ["F", 0.8, 1.1, 1.05, 1.3]
+        ],
+        "l-1": [
+          ["F", 0.15, 1.1, 1.05, 1.3],
+          ["F", 0.85, 1.1, 1.05, 1.3]
+        ],
+        "g1": [
+          ["F", 0.3, 1.1, 1.05, 1.3],
+          ["F", 0.7, 1.1, 1.05, 1.3],
+          ["F", 0.5, 3.5, 0.9, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.25, 1.1, 1.05, 1.3],
+          ["F", 0.75, 1.1, 1.05, 1.3],
+          ["F", 0.5, 3.5, 0.9, 1.1]
+        ]
+      }
+    },
+    {
+      "box": [-2068.2, -877, 0.02, 7.1, 4.4, 2.4, 3.8],
+      "shape": "gable",
+      "wall": "#8a8073",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.1, 2.4, 2.1, "#5f554c"],
+          ["D", 0.75, 0.05, 1, 2.05, "#5f554c"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-2062.2, -876.7, 1.53, 8, 1.9, 1.9, 2.3],
+      "shape": "lean",
+      "wall": "#8a8073",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["O", 0.3, 0.1, 2.4, 1.5],
+          ["O", 0.7, 0.1, 2.4, 1.5]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-2040, -877, 0, 3.2, 2.8, 2, 2.4],
+      "shape": "lean",
+      "wall": "#8a8073",
+      "roof": "#8d8a85",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["D", 0.5, 0.05, 1, 2.05, "#5f554c"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [-2050.5, -910.8],
+          [-2036.8, -909.6]
+        ],
+        "masonry",
+        0.5
+      ]
+    ]
+  }
+}
