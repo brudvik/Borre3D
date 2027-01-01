@@ -1,0 +1,76 @@
+{
+  "id": "HORTEN-598",
+  "title": "St Halvards vei 15, nytt vinkelhus på hjørnet",
+  "from": "1964-05-18",
+  "facts": [
+    "Tomta var ikke bebygd på fotoet fra 1960",
+    "I flyfotoet fra 1964 står huset ferdig, på hjørnet mot Strandveien, med en lavere del mot sørvest",
+    "Målt i flyfotoet er huset omtrent 13,0 x 7,6 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002488: tomta før huset kom",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Akkurat når huset ble bygd. Datoen på kortet er dagen for flyfotoet, som er det første som viser det",
+    "Vegger, vinduer, farger og høyder. Bare taket sees på flyfotoet, resten er antatt etter nabohusene"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "St Halvards vei 15",
+  "property": "19/229",
+  "buildings": [
+    {
+      "box": [1333.2, 1855.2, 1.094, 13, 7.6, 2.9, 4.8],
+      "shape": "gable",
+      "wall": "#e6e2d6",
+      "roof": "#c3c0b4",
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[0.8, -0.3, "brick"]],
+        "boarded": true
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.24, 1.0, 2.2, 1.35],
+          ["F", 0.56, 1.15, 1.15, 1.2],
+          ["F", 0.84, 1.15, 1.15, 1.2]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.15, 1.1, 1.2],
+          ["D", 0.5, 0.25, 0.95, 2.05],
+          ["F", 0.8, 1.15, 1.1, 1.2]
+        ],
+        "g1": [
+          ["F", 0.3, 1.15, 1.1, 1.2],
+          ["F", 0.72, 1.15, 1.1, 1.2]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.15, 1.1, 1.2],
+          ["F", 0.72, 1.15, 1.1, 1.2]
+        ]
+      }
+    },
+    {
+      "box": [1328.2, 1847.9, 1.094, 4.6, 5.4, 2.5, 3.9],
+      "shape": "gable",
+      "wall": "#e6e2d6",
+      "roof": "#c3c0b4",
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {}
+    }
+  ],
+  "garden": {
+    "isNew": true
+  },
+  "replaces": [
+    [1329.5, 1853.5],
+    [1350.8, 1824.5],
+    [1354.8, 1830.7]
+  ]
+}
