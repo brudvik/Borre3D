@@ -88,7 +88,7 @@ def run():
         print(f"   {place['name']}: {len(more)}")
         trees += more
         known = np.c_[places, np.zeros(len(places))]
-    for line, width, _, _ in config["streets"]:
+    for line, width, *_ in config["streets"] + config["drives"]:
         away = cKDTree(dense(line)[0]).query(np.array([t[1:3] for t in trees]))[0]
         trees = [tree for tree, far in zip(trees, away) if far > width / 2 + 1.4]
     write_json(DATA / "scrub.json", {"trees": [t for t in trees if t[0] != "bush"],
