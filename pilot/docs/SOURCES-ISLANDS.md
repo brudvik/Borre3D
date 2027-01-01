@@ -59,3 +59,12 @@ stood then. Borreminne 2017 tells who built a part of them, but not when.
 Norges Kirker says that it lies south-east of the chapel and has been moved in newer time, without a year. The path in the
 photo of 1964 leads towards the place. The ring of stone and the arch are as in a photo of today. **Assumed:** that they
 stood in 1964.
+
+## Vadfiskerstua (OYENE-004)
+
+The dark roof by the road, 7 by 5 m, stands where the kiosk is today. A photo in
+[Borreminne 2004](https://www.borreminne.com/article/259-bryggeriet-pa-sollistrand-150-ar) shows the front with its sign,
+the rock behind it to the left and the road to the right. So the high side is the one to the north.
+
+**Assumed:** the colours (the photo is black and white), that the kiosk was open on the day, the goods, the tables in the
+yard and the flagpole. The photo has no year, and shows the house with an addition that the aerial photo does not have.

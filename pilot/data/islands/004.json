@@ -1,0 +1,72 @@
+{
+  "id": "OYENE-004",
+  "title": "Vadfiskerstua på Løvøya",
+  "facts": [
+    "Kiosken og kafeen ved badeplassen på Løvøya. Veien hit, forbi kapellet, ble laget i 1930-årene",
+    "Horten Bryggeri fikk enerett på å servere på Løvøya, og Vadfiskerstua åpnet i 1939 med salg av mineralvann. Det var en stor kunde for bryggeriet om sommeren",
+    "Navnet er eldre enn kiosken. På husmannsplassen Øya ovenfor levde folk av jorda og av fiske, og Vadfiskerstua er nevnt som bolig for folk fra Falkensten",
+    "Et bilde i Borreminne viser den lange, lave bygningen med stående bord, skrått tak og skilt over hele fronten: «Solo VADFISKERSTUA»",
+    "Flyfotoet viser kiosken med mørkt tak ved veien, et lite hus bak, og en lys plass mot sør der det senere ble bygd på",
+    "18. mai 1964 var andre pinsedag. At kiosken var åpen, er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Borreminne 2004, s. 22–23, «Bryggeriet på Sollistrand 150 år» (https://www.borreminne.com/article/259-bryggeriet-pa-sollistrand-150-ar): åpningen, og bildet av kiosken",
+    "Borreminne 2002, s. 15, «En kort historikk over Falkensten» (https://www.borreminne.com/article/215-en-kort-historikk-over-falkensten): folkene som bodde i Vadfiskerstua",
+    "Borreminne 2017, s. 18, «Skraphandleren» (https://www.borreminne.com/article/472-skraphandleren): fisket og gården på Øya",
+    "Borreminne 2015, s. 44, «Helgen som forandret Løvøya» (https://www.borreminne.com/article/400-helgen-som-forandret-lovoya): veien"
+  ],
+  "missing": [
+    "Året på bildet. Det viser huset lengre enn taket på flyfotoet, og påbygget er derfor ikke tegnet",
+    "Fargene, for bildet er i svart-hvitt",
+    "Hva som ble solgt i 1964, utenom brus, og hvem som drev kiosken"
+  ],
+  "basis": "photo",
+  "colours": "Brunbeiset kledning, lyst skilt med mørke bokstaver. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [-554.6, 7231, 0.4363, 7, 4.8, 2.5, 3.3],
+      "shape": "lean",
+      "wall": "#5e3f2c",
+      "roof": "#35363a",
+      "base": 2.3,
+      "drawn": "near"
+    },
+    {
+      "box": [-544, 7237, 0.5236, 5.6, 5.4, 2.4, 3],
+      "shape": "lean",
+      "wall": "#6a4a35",
+      "roof": "#b9b6ab",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [["D", 0.5, 0.1, 0.9, 2, "#4a3426"]],
+        "l-1": [],
+        "g1": [["T", 0.5, 1, 0.8, 0.8, "#efece2"]],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[-558.6, 7225.4, 7]],
+    "bushes": [
+      [-559.6, 7222.4, 1.3],
+      [-559.2, 7220.3, 1.7],
+      [-557.7, 7217.6, 1.6],
+      [-556.4, 7215.7, 1.2],
+      [-541.5, 7246.5, 1.8],
+      [-536.2, 7239, 1.6],
+      [-531, 7241, 1.7],
+      [-539.6, 7229.5, 1.4]
+    ],
+    "trees": [
+      ["rowan", -559.4, 7254.4, 4.2],
+      ["birch", -541, 7243.5, 6]
+    ]
+  }
+}
