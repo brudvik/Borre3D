@@ -1,0 +1,84 @@
+{
+  "id": "ADAL-054",
+  "title": "Langt hus ute på jordet",
+  "facts": [
+    "Et 24 meter langt hus under lyst tak, alene i et firkantet stykke gress ute på åkeren. Sørgavlen er hvit. Langs Adalsveien foran lå en haug med lys grus",
+    "Formen ligner på et hønsehus eller fjøs, men hva det ble brukt til, har vi ikke funnet noe om",
+    "Husene er målt opp på loddrette flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Hva huset ble brukt til", "Når husene ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "basis": "map",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Adalsveien 70",
+  "property": "54/22",
+  "buildings": [
+    {
+      "box": [-2527.6, -2581.4, 1.57, 23.6, 8.8, 3.1, 5.6],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#c3c0b6",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["k", 0.08, 1.1, 1.1, 0.9],
+          ["k", 0.2, 1.1, 1.1, 0.9],
+          ["k", 0.32, 1.1, 1.1, 0.9],
+          ["k", 0.44, 1.1, 1.1, 0.9],
+          ["k", 0.56, 1.1, 1.1, 0.9],
+          ["k", 0.68, 1.1, 1.1, 0.9],
+          ["k", 0.8, 1.1, 1.1, 0.9],
+          ["k", 0.92, 1.1, 1.1, 0.9]
+        ],
+        "l-1": [
+          ["k", 0.08, 1.1, 1.1, 0.9],
+          ["k", 0.2, 1.1, 1.1, 0.9],
+          ["k", 0.32, 1.1, 1.1, 0.9],
+          ["k", 0.44, 1.1, 1.1, 0.9],
+          ["k", 0.56, 1.1, 1.1, 0.9],
+          ["k", 0.68, 1.1, 1.1, 0.9],
+          ["k", 0.8, 1.1, 1.1, 0.9],
+          ["k", 0.92, 1.1, 1.1, 0.9]
+        ],
+        "g1": [["D", 0.5, 0.1, 1.1, 2.05, "#8b8a84"]],
+        "g-1": [["L", 0.5, 0.1, 2.4, 2.4, "#8b8a84"]]
+      }
+    },
+    {
+      "box": [-2537.6, -2569, 0.3, 7, 4.4, 2.3, 3.8],
+      "shape": "gable",
+      "wall": "#857a6c",
+      "roof": "#b9b6ab",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.39, 0.05, 1, 2.05, "#5f554c"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "site": {
+      "heaps": [[-2551, -2597, 1.9, 8, 5, 1]]
+    }
+  }
+}
