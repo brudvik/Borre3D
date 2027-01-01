@@ -1,0 +1,84 @@
+{
+  "id": "HORTEN-503",
+  "title": "Foldenveien 16, gult hus med rødt tak",
+  "facts": [
+    "Sterkt gult trehus med rosa tak og mørke vindusrammer",
+    "Ved huset lå en stabel ved, og tunet var ennå bar grus i 1960",
+    "Målt i fotoene er huset omtrent 7,5 x 9,5 m, og mønet ligger 6,9 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002493",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Foldenveien 16",
+  "property": "20/295",
+  "buildings": [
+    {
+      "box": [1148.1, 1887.3, 0.969, 7.5, 9.5, 2.99, 6.87],
+      "shape": "gable",
+      "wall": "#c0a65b",
+      "roof": "#a1726f",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-0.29, 0.0, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -3.2,
+            "to": 1.2,
+            "out": 1.9,
+            "high": 2.5,
+            "low": 2.1,
+            "features": [["k", 0.5, 1.4, 0.5, 0.5]]
+          }
+        ],
+        "plinthColour": "#a8a498"
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.242, 0.92, 1.95, 1.08, "#3f3a36"],
+          ["F", 0.716, 1.04, 1.26, 1.12, "#3f3a36"],
+          ["K", 0.264, 0.03, 0.73, 0.17]
+        ],
+        "l-1": [
+          ["G", 0.758, 0.92, 1.95, 1.08, "#3f3a36"],
+          ["F", 0.284, 1.04, 1.26, 1.12, "#3f3a36"],
+          ["K", 0.736, 0.03, 0.73, 0.17]
+        ],
+        "g-1": [
+          ["F", 0.35, 3.12, 1.94, 2.04],
+          ["F", 0.672, 3.43, 1.29, 1.88],
+          ["D", 0.272, -0.3, 1.78, 2.71]
+        ],
+        "g1": [
+          ["F", 0.65, 3.12, 1.94, 2.04],
+          ["F", 0.328, 3.43, 1.29, 1.88]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1154.8, 1874.3, 4.5],
+      ["appleInBloom", 1151.0, 1898.2, 4.5],
+      ["appleInBloom", 1135.7, 1894.2, 5]
+    ],
+    "clear": [
+      [
+        [1131.1, 1870.3],
+        [1165.1, 1870.3],
+        [1165.1, 1904.3],
+        [1131.1, 1904.3]
+      ]
+    ]
+  },
+  "replaces": [[1149.8, 1886.1]]
+}
