@@ -1,15 +1,21 @@
 {
   "id": "KARLJOHANSVERN-012",
-  "title": "Båthavna ved Sykehusbrygga, med hus, båtskur og mur",
+  "title": "Det hvite hus og båthavna ved Sykehusbrygga",
   "facts": [
-    "Et stort lyst hus, et rødt uthus og en liten båthavn lå bak en mur av teglstein med lyse pilarer",
-    "Huset er satt sammen av to deler: den nordre er høyest og hadde grått tak, den søndre er lavere og hadde rødbrun tegl",
+    "Det hvite hus ble bygd i 1839 som laboratorium. Her ble ammunisjonen til marinen satt sammen",
+    "Franz Wilhelm d'Aubert tegnet det. Det regnes som et av de fineste empirehusene på Karljohansvern",
+    "Fronten mot nord har åtte vinduer med rund bue og en buet dør med trapp. Hjørnene og feltet om døra er murt som kvaderstein",
+    "Huset hadde først bare én etasje. Etter krigen fikk marinen lov til å bygge de store arkene, for å skaffe nok arbeidsplasser",
+    "Det var et av de få husene her som ikke ble ødelagt da verftet ble bombet i februar 1945",
     "Uthuset er en rødmalt liten gavl mellom gråtekte fløyer, rundt et trangt tun mot sør",
     "To trebrygger lå side om side i vannet vest for huset, med plass til småbåter imellom",
     "Plenen ved sjøen sør for muren hadde to små kanoner. Derfra gikk den korte gaten ned til Sykehusbrygga",
     "Marinens sykehus lå i bakken ovenfor. Det ble truffet av en bombe 23. februar 1945 og revet i 1955. I 1964 var tomten tom"
   ],
   "sources": [
+    "Hortenleksikon, «Laboratoriet (Hvite hus)» (https://hortenleksikon.min-sky.org/artikkel/laboratoriet-hvite-hus): arkitekten, bruken og arkene",
+    "Lokalhistoriewiki, «Karljohansvern (kulturminneløype)» (https://lokalhistoriewiki.no/wiki/Karljohansvern_(kulturminneløype)): byggeåret, bruken og bombingen",
+    "Foto fra 2007 av Jensens, «Karljohansvern Det hvite hus» (Wikimedia Commons, falt i det fri): fronten og siden mot øst",
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
     "Skråfoto i farger fra Widerøe, 8. juni 1967 (Nasjonalbiblioteket, falt i det fri), nr. 176046: fargene, takene og vinduene",
     "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder",
@@ -18,97 +24,97 @@
     "Landsverneplan for Forsvaret, Karljohansvern (https://lovdata.no/dokument/LF/forskrift/2006-05-31-588): hva husene ble brukt til, og byggeår"
   ],
   "missing": [
-    "Hva husene ble brukt til i 1964, og når de ble bygd. Verneplanen nevner et roskur for kanonbåter fra 1841 og et torpedobåthus fra 1899, men ikke hvor de sto",
-    "Vinduene og dørene. Bare noen få synes mellom trærne på bildet fra 1967; resten er antatt",
+    "Hva Det hvite hus og uthusene ble brukt til i 1964, og når uthusene ble bygd. Verneplanen nevner et roskur for kanonbåter fra 1841 og et torpedobåthus fra 1899, men ikke hvor de sto",
+    "Sidene mot vest og sør på Det hvite hus, og vinduene i uthusene. De er antatt",
     "Hvordan kanonene så ut. Størrelsen er fra flyfotoet, formen er antatt",
     "Høyden på muren. Den er regnet ut fra skyggen"
   ],
   "basis": "photo",
-  "colours": "Gulhvite vegger, grått og rødbrunt tak, rødt uthus og rød mur med lyse pilarer, som på fargebildet fra 1967",
+  "colours": "Hvit og gul puss, rødbrunt tegltak, rødt uthus og rød mur med lyse pilarer, som på fargebildet fra 1967",
   "buildings": [
     {
-      "box": [1962.3, 4626.7, -1.3073, 18.6, 14.4, 6.1, 9.7],
+      "box": [1963.8, 4623.7, -1.3073, 25.8, 14.4, 5.25, 9.8],
       "shape": "hip",
-      "wall": "#e6dfca",
-      "roof": "#6b6c69",
+      "wall": "#e6e3d8",
+      "roof": "#9a5742",
+      "base": 3.35,
       "parts": {
-        "chimneys": [[3, 0.5, "brick"]],
-        "wallKind": 1,
-        "plinth": 0.5,
-        "plinthColour": "#8a857b"
+        "chimneys": [[-7.4, 0, "brick"]],
+        "wallKind": 5,
+        "plinth": 0.98,
+        "plinthColour": "#d6d2c6",
+        "raised": [
+          {
+            "from": -7,
+            "to": 3.6,
+            "eave": 8.3
+          },
+          {
+            "from": -3.6,
+            "to": 7,
+            "eave": 8.3,
+            "back": true
+          }
+        ]
       },
       "walls": {
         "l1": [
-          ["T", 0.08, 1.1, 1.1, 1.5, "#f0ede3"],
-          ["T", 0.248, 1.1, 1.1, 1.5, "#f0ede3"],
-          ["T", 0.416, 1.1, 1.1, 1.5, "#f0ede3"],
-          ["T", 0.752, 1.1, 1.1, 1.5, "#f0ede3"],
-          ["T", 0.92, 1.1, 1.1, 1.5, "#f0ede3"],
-          ["D", 0.584, 0.3, 1.1, 2.1, "#5f4a36"],
-          ["T", 0.08, 3.9, 1.1, 1.3, "#f0ede3"],
-          ["T", 0.248, 3.9, 1.1, 1.3, "#f0ede3"],
-          ["T", 0.416, 3.9, 1.1, 1.3, "#f0ede3"],
-          ["T", 0.584, 3.9, 1.1, 1.3, "#f0ede3"],
-          ["T", 0.752, 3.9, 1.1, 1.3, "#f0ede3"],
-          ["T", 0.92, 3.9, 1.1, 1.3, "#f0ede3"]
+          ["F", 0.05, 2, 0.85, 1.5, "#f0ede3"],
+          ["F", 0.135, 2, 0.85, 1.5, "#f0ede3"],
+          ["F", 0.22, 2, 0.85, 1.5, "#f0ede3"],
+          ["F", 0.305, 2, 0.85, 1.5, "#f0ede3"],
+          ["F", 0.39, 2, 0.85, 1.5, "#f0ede3"],
+          ["F", 0.475, 2, 0.85, 1.5, "#f0ede3"],
+          ["F", 0.56, 2, 0.85, 1.5, "#f0ede3"],
+          ["F", 0.645, 2, 0.85, 1.5, "#f0ede3"],
+          ["F", 0.73, 2, 0.85, 1.5, "#f0ede3"],
+          ["F", 0.815, 2, 0.85, 1.5, "#f0ede3"],
+          ["F", 0.9, 2, 0.85, 1.5, "#f0ede3"],
+          ["K", 0.1, 0.3, 0.7, 0.5],
+          ["K", 0.26, 0.3, 0.7, 0.5],
+          ["K", 0.42, 0.3, 0.7, 0.5],
+          ["K", 0.58, 0.3, 0.7, 0.5],
+          ["K", 0.74, 0.3, 0.7, 0.5],
+          ["K", 0.9, 0.3, 0.7, 0.5],
+          ["F", 0.26, 6.1, 0.75, 1.2, "#f0ede3"],
+          ["F", 0.328, 6.1, 0.75, 1.2, "#f0ede3"],
+          ["F", 0.396, 6.1, 0.75, 1.2, "#f0ede3"],
+          ["F", 0.464, 6.1, 0.75, 1.2, "#f0ede3"],
+          ["F", 0.532, 6.1, 0.75, 1.2, "#f0ede3"],
+          ["F", 0.6, 6.1, 0.75, 1.2, "#f0ede3"]
         ],
         "l-1": [
-          ["T", 0.08, 1.1, 1.1, 1.5, "#f0ede3"],
-          ["T", 0.248, 1.1, 1.1, 1.5, "#f0ede3"],
-          ["T", 0.416, 1.1, 1.1, 1.5, "#f0ede3"],
-          ["T", 0.584, 1.1, 1.1, 1.5, "#f0ede3"],
-          ["T", 0.752, 1.1, 1.1, 1.5, "#f0ede3"],
-          ["T", 0.92, 1.1, 1.1, 1.5, "#f0ede3"],
-          ["T", 0.08, 3.9, 1.1, 1.3, "#f0ede3"],
-          ["T", 0.248, 3.9, 1.1, 1.3, "#f0ede3"],
-          ["T", 0.416, 3.9, 1.1, 1.3, "#f0ede3"],
-          ["T", 0.584, 3.9, 1.1, 1.3, "#f0ede3"],
-          ["T", 0.752, 3.9, 1.1, 1.3, "#f0ede3"],
-          ["T", 0.92, 3.9, 1.1, 1.3, "#f0ede3"]
+          ["F", 0.1, 2, 0.85, 1.5, "#f0ede3"],
+          ["F", 0.185, 2, 0.85, 1.5, "#f0ede3"],
+          ["F", 0.27, 2, 0.85, 1.5, "#f0ede3"],
+          ["F", 0.355, 2, 0.85, 1.5, "#f0ede3"],
+          ["F", 0.44, 2, 0.85, 1.5, "#f0ede3"],
+          ["F", 0.525, 2, 0.85, 1.5, "#f0ede3"],
+          ["F", 0.61, 2, 0.85, 1.5, "#f0ede3"],
+          ["F", 0.695, 2, 0.85, 1.5, "#f0ede3"],
+          ["F", 0.78, 2, 0.85, 1.5, "#f0ede3"],
+          ["F", 0.865, 2, 0.85, 1.5, "#f0ede3"],
+          ["F", 0.95, 2, 0.85, 1.5, "#f0ede3"],
+          ["K", 0.1, 0.3, 0.7, 0.5],
+          ["K", 0.26, 0.3, 0.7, 0.5],
+          ["K", 0.42, 0.3, 0.7, 0.5],
+          ["K", 0.58, 0.3, 0.7, 0.5],
+          ["K", 0.74, 0.3, 0.7, 0.5],
+          ["K", 0.9, 0.3, 0.7, 0.5],
+          ["F", 0.4, 6.1, 0.75, 1.2, "#f0ede3"],
+          ["F", 0.468, 6.1, 0.75, 1.2, "#f0ede3"],
+          ["F", 0.536, 6.1, 0.75, 1.2, "#f0ede3"],
+          ["F", 0.604, 6.1, 0.75, 1.2, "#f0ede3"],
+          ["F", 0.672, 6.1, 0.75, 1.2, "#f0ede3"],
+          ["F", 0.74, 6.1, 0.75, 1.2, "#f0ede3"]
         ],
         "g1": [
-          ["T", 0.2, 4, 1, 1.2, "#f0ede3"],
-          ["T", 0.5, 4, 1, 1.2, "#f0ede3"],
-          ["T", 0.8, 4, 1, 1.2, "#f0ede3"]
-        ],
-        "g-1": [
-          ["T", 0.14, 1.1, 1.1, 1.5, "#f0ede3"],
-          ["T", 0.38, 1.1, 1.1, 1.5, "#f0ede3"],
-          ["T", 0.62, 1.1, 1.1, 1.5, "#f0ede3"],
-          ["T", 0.86, 1.1, 1.1, 1.5, "#f0ede3"],
-          ["T", 0.14, 3.9, 1.1, 1.3, "#f0ede3"],
-          ["T", 0.38, 3.9, 1.1, 1.3, "#f0ede3"],
-          ["T", 0.62, 3.9, 1.1, 1.3, "#f0ede3"],
-          ["T", 0.86, 3.9, 1.1, 1.3, "#f0ede3"]
-        ],
-        "trim": "#eceae0"
-      }
-    },
-    {
-      "box": [1965.9, 4615.2, -1.3073, 12.4, 13.6, 3.5, 7.3],
-      "shape": "hip",
-      "wall": "#e6dfca",
-      "roof": "#8d5846",
-      "parts": {
-        "chimneys": [],
-        "wallKind": 1,
-        "plinth": 0.5,
-        "plinthColour": "#8a857b"
-      },
-      "walls": {
-        "l1": [
-          ["T", 0.55, 1, 1.1, 1.4, "#f0ede3"],
-          ["T", 0.85, 1, 1.1, 1.4, "#f0ede3"]
-        ],
-        "l-1": [
-          ["T", 0.15, 1, 1.1, 1.4, "#f0ede3"],
-          ["T", 0.45, 1, 1.1, 1.4, "#f0ede3"]
-        ],
-        "g1": [
-          ["T", 0.14, 1, 1.1, 1.4, "#f0ede3"],
-          ["T", 0.38, 1, 1.1, 1.4, "#f0ede3"],
-          ["T", 0.62, 1, 1.1, 1.4, "#f0ede3"],
-          ["T", 0.86, 1, 1.1, 1.4, "#f0ede3"]
+          ["F", 0.12, 2, 0.85, 1.5, "#f0ede3"],
+          ["F", 0.272, 2, 0.85, 1.5, "#f0ede3"],
+          ["F", 0.424, 2, 0.85, 1.5, "#f0ede3"],
+          ["F", 0.576, 2, 0.85, 1.5, "#f0ede3"],
+          ["F", 0.728, 2, 0.85, 1.5, "#f0ede3"],
+          ["F", 0.88, 2, 0.85, 1.5, "#f0ede3"]
         ],
         "g-1": [],
         "trim": "#eceae0"

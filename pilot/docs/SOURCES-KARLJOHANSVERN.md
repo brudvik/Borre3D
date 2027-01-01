@@ -95,7 +95,10 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
 
 - The houses, the wall and the two jetties are measured in the aerial photo from 1964, and the roofs with the laser model. The
   cream walls, the red gable and the brick wall with light pilasters are in Widerøe 176046 from 1967.
-- What the houses were used for is not known. The protection plan names a shed for rowing gunboats from 1841 and a torpedo
+- The large house is Det hvite hus, the laboratory of 1839. The photo from 2007 shows the front to the north, the raised
+  floor behind, the red outhouse to the right and the brick wall behind to the left, and all of it fits this place. The
+  front is drawn in `src/karljohansvern/white-house.js`.
+- What the other houses were used for is not known. The protection plan names a shed for rowing gunboats from 1841 and a torpedo
   boat house from 1899 without a place, so neither name is used.
 - The two cannons on the lawn are two short dark things in both photos. Their shape is assumed.
 

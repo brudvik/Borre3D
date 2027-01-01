@@ -24,6 +24,7 @@ import { buildYardHalls } from './yard-halls.js';
 import { buildFloatingDocks } from './ships/floating-docks.js';
 import { buildNavyShips } from './ships/navy-ships.js';
 import { buildTankers } from './ships/tankers.js';
+import { buildLaboratoryFront } from './white-house.js';
 import { buildYardCranes } from './yard/cranes.js';
 import { dressWorkshops } from './yard/workshops.js';
 import { furnishYardSquare } from './yard/yard-square.js';
@@ -54,6 +55,7 @@ export function buildNavalBase() {
   buildSchoolJetties(parts);
   dressAircraftWorks(parts);
   buildNavyOffices(parts);
+  buildLaboratoryFront(parts);
   buildYardHalls();
   dressWorkshops();
   furnishYardSquare();
