@@ -1,0 +1,44 @@
+{
+  "id": "HORTEN-637",
+  "title": "Horten Bryggeri, bryggerhuset",
+  "facts": [
+    "Ølet ble brygget her. Bryggeriet på Sollistrand ble startet i 1854 av G. G. Bergh, og Johan Rief tok over omkring 1865",
+    "Bryggeriet brant tidlig i 1875 og igjen 17. september 1904. Før jul i 1905 var det bygd opp igjen i den gamle formen, men med en etasje til i den høye delen",
+    "Øverst lå maltloftet, med maltkverna under mønet",
+    "Aksjeselskapet Horten Bryggeri ble stiftet 15. juni 1909, med Einar Kjeldsberg som leder",
+    "Bryggerhuset ble modernisert i 1934 og fikk en kjele av kobber. I 1954 kom en dampkjel med oljefyring, og bryggeriet hadde 25 ansatte",
+    "Vannet kom fra en egen brønn fra 1952, som ga 4500 liter i timen",
+    "Driften ble solgt til Nora i 1970",
+    "Målt i fotoene er huset 25,5 m langt. Mønet ligger 13,9 m over gulvet, og pipa er 18,6 m høy"
+  ],
+  "sources": [
+    "Borreminne 2004, s. 9–27, «Bryggeriet på Sollistrand 150 år» (https://www.borreminne.com/article/259-bryggeriet-pa-sollistrand-150-ar)",
+    "Hortenleksikon, «Bergh, Gerhard Gunnerus» (https://hortenleksikon.min-sky.org/artikkel/bergh-gerhard-gunnerus)",
+    "Hortenleksikon, «Johan Riefs gate» (https://hortenleksikon.min-sky.org/artikkel/johan-riefs-gate)",
+    "Skråfoto fra Widerøe, 6. juni 1955 (Nasjonalbiblioteket, falt i det fri), nr. 081731 (https://www.nb.no/items/1ca0a0f62ec202b24453065e915690fd)",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002484 (https://www.nb.no/items/595d2a321a7ff01c72f4713da295d0f5)",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass og størrelse"
+  ],
+  "missing": [
+    "Veggene mot nord og vest sees ikke på bildene. Vinduene der er antatt",
+    "Hva hvert av de lave tilbyggene ble brukt til. At det brede er kjelehuset, er antatt fordi pipa står der",
+    "Hvordan det så ut inne, er ikke tegnet"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto fra 1960",
+  "buildings": [
+    {
+      "box": [1411.9, 2513.8, -0.4137, 25.5, 12.4, 8.5, 13.9],
+      "shape": "gable",
+      "wall": "#98604e",
+      "roof": "#96594a",
+      "drawn": true,
+      "parts": {
+        "chimneys": []
+      }
+    }
+  ],
+  "garden": {
+    "isNew": true
+  }
+}
