@@ -3,13 +3,15 @@
   "title": "Sjøguttskolen, hvitt hus nærmest veien",
   "facts": [
     "Ett av tre like, hvite hus langs sideveien på Langgrunn. De sto her allerede i 1947",
+    "Tyskerne bygde de fire like husene som boliger for våpeninspektører ved artilleriarsenalet MAZA. Dette er nr. 50 på kartet deres",
     "Marinen hadde området før staten laget sjøguttskole her i 1963"
   ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, takform, skygger og vei",
     "Skråfoto fra Widerøe, 1947 (Nasjonalbiblioteket, falt i det fri): vinduene mot veien, trappa på baksiden og pipene",
     "Skråfoto i farger fra Widerøe, juli 1966, nr. 166215 og 166216 (Nasjonalbiblioteket, falt i det fri): gavlene mot fjorden og fargene",
-    "Laserskanning (© Kartverket): bakken"
+    "Laserskanning (© Kartverket): bakken",
+    "Borreminne 2005, s. 37–42: Egil Bexrud, «MAZA», med tysk kart over anlegget og nøkkel til det (borreminne.com/article/287)"
   ],
   "missing": [
     "Hva huset ble brukt til. Det kan ha vært bolig for lærerne",
@@ -63,5 +65,7 @@
     }
   ],
   "replaces": [[1058.8, 1010.7]],
-  "garden": { "masts": [[1104.4, 989.3, 10.5, 0.8]] }
+  "garden": {
+    "masts": [[1104.4, 989.3, 10.5, 0.8]]
+  }
 }
