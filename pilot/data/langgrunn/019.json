@@ -2,10 +2,17 @@
   "id": "LANGGRUNN-019",
   "title": "Hus i skogen nord for skolen, Langgrunn",
   "facts": [
-    "Et enkelt hus med lyst, slakt tak inne i skogen. Det står på flyfotoet fra 1964. I dag er det borte"
+    "Et enkelt hus med lyst, slakt tak inne i skogen. Det står på flyfotoet fra 1964. I dag er det borte",
+    "På det tyske kartet over MAZA ligger artillerilageret, nr. 7, omtrent her. Dekket over grunnmuren der er regnet ut til å tåle tre–fire tonn på hver kvadratmeter"
   ],
-  "sources": ["Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, takform, skygger og vei"],
-  "missing": ["Hva huset ble brukt til", "Vegger, vinduer og farger er antatt. Trærne skjuler østsiden"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, takform, skygger og vei",
+    "Borreminne 2005, s. 37–42: Egil Bexrud, «MAZA», med tysk kart over anlegget og nøkkel til det (borreminne.com/article/287)"
+  ],
+  "missing": [
+    "Hva huset ble brukt til i 1964, og om det er det samme som sto her under krigen",
+    "Vegger, vinduer og farger er antatt. Trærne skjuler østsiden"
+  ],
   "basis": "map",
   "colours": "Grå vegger er antatt. Taket er lyst",
   "buildings": [
