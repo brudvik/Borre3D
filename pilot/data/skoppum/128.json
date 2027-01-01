@@ -1,0 +1,57 @@
+{
+  "id": "SKOPPUM-128",
+  "title": "Hus på grustomta, Solberg",
+  "facts": [
+    "Huset ligger på en planert plass med spor av bil helt inn til veggen. Det ser nytt ut på flyfotoet fra 1964",
+    "Husene er målt opp på loddrette flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Når huset ble bygd. Det er antatt at det er fra rundt 1960",
+    "Hvem som bodde der i 1964",
+    "Vegger, vinduer og farger. De er antatt"
+  ],
+  "basis": "map",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Vikveien 360",
+  "property": "35/44",
+  "buildings": [
+    {
+      "box": [-1882, 2312.8, 0.37, 14, 9, 2.8, 4.6],
+      "shape": "gable",
+      "wall": "#d9c48a",
+      "roof": "#8a6a5e",
+      "isOld": false,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0.3, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.12, 1.2, 1.5, 1.2],
+          ["F", 0.62, 1.2, 1.5, 1.2],
+          ["F", 0.88, 1.2, 1.5, 1.2],
+          ["D", 0.38, 0.4, 0.95, 2.05, "#7a3a34"]
+        ],
+        "l-1": [
+          ["F", 0.12, 1.2, 1.5, 1.2],
+          ["F", 0.62, 1.2, 1.5, 1.2]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.5, 1.2],
+          ["F", 0.7, 1.2, 1.5, 1.2]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1.5, 1.2],
+          ["F", 0.72, 1.2, 1.5, 1.2]
+        ]
+      }
+    }
+  ],
+  "replaces": [[-1882.2, 2312.3]]
+}
