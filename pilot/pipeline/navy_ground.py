@@ -88,6 +88,7 @@ def navy_ground(config, canvas):
     bed[deep] = QUAY_DEPTH
     lowest = SHORE + np.minimum(from_water * .1, .9)
     heights = np.where(sea, bed, np.maximum(heights, lowest))
+    # the ground is level over the docks, and the model cuts holes in it
     for dock in config["docks"]:
-        heights[canvas.polygon(dock["outline"]) > .5] = dock["floor"]
+        heights[canvas.polygon(dock["outline"]) > .5] = dock["level"]
     return heights.astype("f4"), water

@@ -161,6 +161,22 @@ function guardSide([from, to], level, gap) {
 }
 
 /**
+ * Lets the visitor walk on the floor of a dock. It reaches a little in under the deck at the rounded end.
+ *
+ * @param {number[][]} edge - the outline, with the gate first
+ * @param {number} floor - its height in metres
+ */
+function layDockFloor(edge, floor) {
+  const { angle } = dockSide(edge[1], edge[2]);
+  const [cos, sin] = [Math.cos(angle), Math.sin(angle)];
+  const along = edge.map(([x, y]) => x * cos + y * sin);
+  const across = edge.map(([x, y]) => y * cos - x * sin);
+  const [u, v] = [along, across].map((list) => (Math.min(...list) + Math.max(...list)) / 2);
+  const half = [along, across].map((list) => (Math.max(...list) - Math.min(...list)) / 2);
+  addFloor({ at: [u * cos - v * sin, u * sin + v * cos], angle, half, heights: [floor, floor], along: 'x' });
+}
+
+/**
  * Builds one dock. Its first side is the gate.
  *
  * @param {Object} dock - `name`, `outline`, `floor` and `level`
@@ -180,10 +196,7 @@ function buildDock({ name, outline, floor, level }, parts) {
     [high, inset] = [low, inset + wide];
   }
   build.face(DOCK_FLOOR, ...inwards(inset).map(([x, y]) => [x, floor, -y]));
-  const middle = inwards(inset);
-  const reach = Math.hypot(...[0, 1].map((i) => edge[0][i] - edge[2][i]));
-  const centre = [0, 1].map((i) => middle.reduce((sum, at) => sum + at[i], 0) / middle.length);
-  addFloor({ at: centre, angle: 0, half: [reach, reach], heights: [floor, floor], along: 'x' });
+  layDockFloor(edge, floor);
   // the deck, which also hides where the ground was cut
   const outer = growOutline(edge, [0, ...Array(edge.length - 1).fill(look.deck)]);
   layBand(build, look.stone, around(outer, level + 0.05), around(edge, level + 0.05));
