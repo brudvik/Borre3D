@@ -1,0 +1,87 @@
+{
+  "id": "HORTEN-565",
+  "title": "Snekkermesterveien 1, gult hus med hvit terrasse",
+  "facts": [
+    "Okergult trehus med grått tak og rødbrun terrassedør",
+    "Terrassen på gavlen er hvit, og står på stolper over den skrå tomta",
+    "Den ligger ved jordet bak Parkveien, og jorda rundt var nyspadd i 1960",
+    "Målt i fotoene er huset omtrent 9,7 x 9,7 m, og mønet ligger 6,7 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002488",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Snekkermesterveien 1",
+  "property": "19/107",
+  "buildings": [
+    {
+      "box": [1366.3, 1969.8, 1.081, 9.7, 9.7, 3.04, 6.68],
+      "shape": "gable",
+      "wall": "#b29657",
+      "roof": "#ada597",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-0.63, 0.0, "white"]],
+        "annexes": [
+          {
+            "face": "g",
+            "back": true,
+            "from": -4.45,
+            "to": 2.35,
+            "out": 2.6,
+            "high": 1.1,
+            "low": 1.1,
+            "roof": "deck",
+            "features": []
+          }
+        ],
+        "plinthColour": "#8d8880"
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.267, 0.64, 1.25, 1.29],
+          ["F", 0.75, 1.15, 1.25, 1.09]
+        ],
+        "l-1": [
+          ["F", 0.733, 0.64, 1.25, 1.29],
+          ["F", 0.25, 1.15, 1.25, 1.09]
+        ],
+        "g-1": [
+          ["F", 0.516, 3.19, 1.25, 1.5],
+          ["F", 0.297, 0.28, 1.25, 1.5],
+          ["D", 0.79, 0.2, 1.1, 2.05, "#7a4030"]
+        ],
+        "g1": [
+          ["F", 0.484, 3.19, 1.25, 1.5],
+          ["F", 0.703, 0.28, 1.25, 1.5]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1346.4, 1985.7, 7],
+      ["broadleaf", 1345.7, 1996.6, 7],
+      ["broadleaf", 1337.2, 2000.2, 7],
+      ["conifer", 1372.7, 1942.1, 4]
+    ],
+    "clear": [
+      [
+        [1349.3, 1952.8],
+        [1383.3, 1952.8],
+        [1383.3, 1986.8],
+        [1349.3, 1986.8]
+      ]
+    ],
+    "flagpoles": [[1354.8, 1986.2, 9]]
+  },
+  "replaces": [[1366.1, 1968.8]]
+}
