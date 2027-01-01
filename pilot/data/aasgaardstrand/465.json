@@ -1,0 +1,51 @@
+{
+  "id": "AASGAARDSTRAND-465",
+  "title": "Låven ved veien sørover",
+  "facts": [
+    "En låve eller et stort uthus tett ved veien sør for byen. Den er borte i dag",
+    "Husene er målt opp på loddrette flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+  ],
+  "sources": ["Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse og tak"],
+  "missing": [
+    "Hvilken gård den hørte til",
+    "Når husene ble bygd, og når den ble revet",
+    "Vegger, vinduer og farger. De er antatt",
+    "Høyden. Den er regnet ut av skyggen på flyfotoet"
+  ],
+  "basis": "map",
+  "colours": "Fargene er antatt",
+  "buildings": [
+    {
+      "box": [352.2, -4428, -0.21, 15.2, 9, 3.8, 6.8],
+      "shape": "gable",
+      "wall": "#8a3436",
+      "roof": "#a0705a",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": [],
+        "stonePlinth": true
+      },
+      "walls": {
+        "l1": [
+          ["k", 0.17, 2.7, 0.7, 0.6, "#dedace"],
+          ["k", 0.5, 2.7, 0.7, 0.6, "#dedace"],
+          ["k", 0.83, 2.7, 0.7, 0.6, "#dedace"],
+          ["L", 0.3, 0.1, 2.6, 2.6, "#6c2b2e"]
+        ],
+        "l-1": [
+          ["k", 0.17, 2.7, 0.7, 0.6, "#dedace"],
+          ["k", 0.5, 2.7, 0.7, 0.6, "#dedace"],
+          ["k", 0.83, 2.7, 0.7, 0.6, "#dedace"]
+        ],
+        "g1": [["L", 0.5, 0.1, 3, 3, "#6c2b2e"]],
+        "g-1": [
+          ["k", 0.3, 1.3, 0.8, 0.8],
+          ["k", 0.7, 1.3, 0.8, 0.8]
+        ]
+      }
+    }
+  ]
+}
