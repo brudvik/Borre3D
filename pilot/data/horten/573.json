@@ -1,0 +1,94 @@
+{
+  "id": "HORTEN-573",
+  "title": "Fyrmesterveien 2A, nytt, okergult hus",
+  "facts": [
+    "Okergult hus med lysegrått tak og et stort stuevindu, nytt i 1960",
+    "Terrassen på langsiden var ennå bare planker på stolper, og jorda rundt huset var ikke planert ferdig",
+    "I flyfotoet fra 1964 er det lagt to lyse oppkjørsler ut til Fyrmesterveien",
+    "Målt i fotoene er huset omtrent 11,0 x 7,9 m, og mønet ligger 6,1 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002487",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Fyrmesterveien 2A",
+  "property": "19/219",
+  "buildings": [
+    {
+      "box": [1479.6, 2056.9, -0.484, 11.0, 7.9, 3.03, 6.06],
+      "shape": "gable",
+      "wall": "#bba077",
+      "roof": "#a3a094",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-1.38, 0.0, "white"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -5.3,
+            "to": -6.4,
+            "out": 1.3,
+            "high": 1.0,
+            "low": 1.0,
+            "roof": "deck",
+            "features": []
+          }
+        ],
+        "plinthColour": "#dcd8cc"
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.354, 1.16, 2.69, 1.75],
+          ["F", 0.802, 1.25, 1.25, 1.5],
+          ["K", 0.734, -0.83, 0.95, 0.5]
+        ],
+        "l-1": [
+          ["G", 0.646, 1.16, 2.69, 1.75],
+          ["F", 0.198, 1.25, 1.25, 1.5],
+          ["K", 0.266, -0.83, 0.95, 0.5]
+        ],
+        "g1": [
+          ["F", 0.709, 1.31, 1.25, 1.18],
+          ["k", 0.492, 4.27, 0.66, 0.7],
+          ["K", 0.243, -0.52, 0.72, 0.4],
+          ["K", 0.706, -0.38, 0.72, 0.36]
+        ],
+        "g-1": [
+          ["F", 0.291, 1.31, 1.25, 1.18],
+          ["k", 0.508, 4.27, 0.66, 0.7],
+          ["K", 0.757, -0.52, 0.72, 0.4],
+          ["K", 0.294, -0.38, 0.72, 0.36]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "isNew": true,
+    "trees": [
+      ["appleInBloom", 1480.5, 2048.5, 5],
+      ["appleInBloom", 1493.1, 2055.2, 6],
+      ["broadleaf", 1477.0, 2042.5, 4],
+      ["broadleaf", 1462.7, 2081.6, 2.5]
+    ],
+    "clear": [
+      [
+        [1462.6, 2039.9],
+        [1496.6, 2039.9],
+        [1496.6, 2073.9],
+        [1462.6, 2073.9]
+      ]
+    ]
+  },
+  "replaces": [
+    [1479.4, 2058.7],
+    [1463.1, 2062.3]
+  ]
+}
