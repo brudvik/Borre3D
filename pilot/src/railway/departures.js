@@ -5,6 +5,9 @@
  * table for the other way, and none for Borre, has been found. Four trains in the paper took 13 minutes between Horten
  * and Skoppum, so the other times are estimated from that. Each train goes back with the next one, and that is an
  * estimate too, unless the time is known.
+ *
+ * In May 1964 most of these trains were buses. That the trains of 1960 are kept is the owner's choice for now: see
+ * "For later: the timetable of 1964" in docs/SOURCES.md.
  */
 
 /** Minutes from Horten to Borre and to Skoppum. */

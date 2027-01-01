@@ -163,6 +163,11 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
   (https://urn.nb.no/URN:NBN:no-nb_digavis_gjengangeren_null_null_19600525_110_120_1). The way back and the times on the
   way are estimated from the running time. In print and in the model, estimated times are in italics.
 - Extra trains and buses run between the printed ones, so that a visitor never waits for hours. That is a choice.
+- **For later: the timetable of 1964.** Gjengangeren, 2 May 1964, p. 7
+  (https://urn.nb.no/URN:NBN:no-nb_digavis_gjengangeren_null_null_19640502_114_101_1) gives only five trains from Horten,
+  on weekdays: 14.55, 16.00, 17.15, 18.40 and 20.00. All other departures, and all on Sundays and holidays, were NSB
+  buses. The rule of the newest state asks for that table, but the owner chose on 1 January 2027 to keep the trains of
+  1960 for now, so that there is more to see. To change it, change `railway/departures.js` and the bus, and the boards.
 - Every road line was measured against the photo of 18 May 1964 (©norgeibilder.no) in December 2026. Streets that the
   photo does not show were taken out, and streets that it shows were put in. Roads that were new between 1960 and 1964
   cannot be told apart. Skoppum has [a page of its own](SOURCES-SKOPPUM.md).

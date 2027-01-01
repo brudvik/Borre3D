@@ -84,7 +84,7 @@ Between Lørge and Kimestad the detailed ground ends at x = −1560. East of it 
 - **The meeting**: the trains of 17.12 from Tønsberg and 17.14 from Holmestrand met, probably at Skoppum. Only one train
   is drawn, so the northbound one comes after the other has gone.
 - **The Horten line in 1964**: the same table from Horten gives only five trains, on weekdays (14.55, 16.00, 17.15, 18.40
-  and 20.00). All other departures, and all on Sundays and holidays, were buses. The Horten train in the model still follows the table of 1960.
+  and 20.00). All other departures, and all on Sundays and holidays, were buses. The Horten train in the model still follows the table of 1960. The owner chose that for now: see "For later" in [SOURCES.md](SOURCES.md).
 - **The locomotive**: the head of the district said in Tønsbergs Blad on 2 December 1957, p. 7, that the line would not
   get the largest engines of 3600 horsepower, but engines with an axle load of 16 tonnes and 2300 horsepower. That fits
   El 11 (62 tonnes on four axles, 2280 horsepower), and not El 13. That it was El 11 in 1964 is concluded from this.
