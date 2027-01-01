@@ -13,6 +13,7 @@ import { churchWalkGlsl } from '../church/flagstones.js';
 import { churchCellars } from '../church/rooms/church-plan.js';
 import { PLOT_GRASS_GLSL } from '../shading/plot-ground.js';
 import { SHORE_GRASS_GLSL } from '../shading/shore-ground.js';
+import { bareFloors } from './bare-floors.js';
 import { cellarGlsl, gridArea } from './terrain-mesh.js';
 
 /** An area with nothing in it. */
@@ -210,13 +211,9 @@ function createGrass(isOpen) {
     st *= 1. + 1.5 * smoothstep(.37, .47, road.b) * (.6 + .8 * seed.y) * step(road.r, .5)
       ${isOpen ? '' : '* step(60., q.x)'};
     ${isOpen ? '' : 'float close = 1. - texture2D(contactMap, uv2).r;\n    st *= 1. + .8 * smoothstep(.06, .3, close);'}
-    ${
-      isOpen
-        ? ''
-        : churchCellars()
-            .map((cellar) => `if ${cellarGlsl(cellar, 'q')} st = 0.;`)
-            .join('\n')
-    }
+    ${(isOpen ? bareFloors() : churchCellars())
+      .map((floor) => `if ${cellarGlsl(floor, 'q')} st = 0.;`)
+      .join('\n')}
     ${isOpen ? '' : churchWalkGlsl('q', 'st')}
     vec3 b =
       vec3(position.x * cos(v) - position.z * sin(v), position.y, position.x * sin(v) + position.z

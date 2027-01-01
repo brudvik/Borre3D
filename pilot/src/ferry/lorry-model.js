@@ -27,7 +27,7 @@ export const VEHICLE_SIZE = {
  * @param {number} width - width in metres
  * @param {THREE.Material} material - paint
  */
-function pressSheet(build, outline, width, material) {
+export function pressSheet(build, outline, width, material) {
   const shape = new THREE.Shape(outline.map(([x, y]) => new THREE.Vector2(x, y)));
   const edges = { bevelEnabled: true, bevelThickness: 0.1, bevelSize: 0.06, bevelSegments: 3 };
   const depth = width - 0.2;

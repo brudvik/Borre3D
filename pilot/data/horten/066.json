@@ -2,13 +2,18 @@
   "id": "HORTEN-066",
   "title": "Brannstasjonen",
   "facts": [
-    "Brannstasjonen ved Torget var et lyst hus i to etasjer med flatt tak. Navnet sto i mørke bokstaver over de store, doble portene",
-    "I enden mot Teatergata og Apotekergata lå Hortens Fiskeforretning",
-    "Porten og de første vinduene til venstre er tegnet etter et postkort fra 1960-årene. Resten av fronten er antatt",
-    "Huset er målt i flyfotoet fra 1964",
+    "Brannstasjonen ved Torget var et lyst, gult hus i to etasjer med flatt tak. Sju doble porter av bord sto side om side langs hele fronten, og navnet sto i runde bokstaver over den første",
+    "Horten fikk sin første brannbil i 1936 og en til i 1940. I 1956 kom en moderne bil med vanntank og høytrykkspumpe foran. I 1964 ble det kjøpt en stigebil, men vi vet ikke hvilken måned, og den er ikke tegnet",
+    "Fra 1948 var det fast vakt døgnet rundt: tre brannformenn og ni konstabler på tre skift",
+    "På et foto fra rundt 1940 er to brannbiler på vei ut av de to første portene. De er tegnet etter det. Bilen fra 1956 har vi ikke funnet noe bilde av, så formen er antatt",
+    "Du kan gå inn i garasjen gjennom de åpne portene",
+    "Fiskeforretningen lå vegg i vegg, i det lave tilbygget mot Apotekergata",
+    "Huset er målt i flyfotoet fra 1964, og gulfargen er fra et fargefoto fra samme år",
     "Huset sto til kvartalet ble revet for Domus i 1974–75"
   ],
   "sources": [
+    "Foto av Olaff, trolig rundt 1940, fra samlingen «Horten Før og Nå»",
+    "Jan Ingar Hansen: «80 år siden Horten fikk sitt første brannkorps», Borreminne 1993, s. 42–46 (https://www.borreminne.com/article/92-80-ar-siden-horten-fikk-sitt-forste-brannkorps)",
     "Postkort av fontenen, Husmo for Mittet & Co. (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ace143280cbe9c4d9cc7fb50688bf2e4)",
     "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/217f9edeaaf0a97680ab02573b9d70f5)",
     "Skråfoto fra Widerøe, 30. september 1964 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/2f962bf159eb44142364b377c2c9c633)",
@@ -16,210 +21,25 @@
     "Endre Pedersen: «Det var da, det …», Borreminne 1989, s. 19"
   ],
   "missing": [
-    "Hvor mange porter det var, og hvordan fiskeforretningen så ut",
+    "Hvordan det så ut inne. Alt i garasjen er antatt",
+    "Fargen på brannbilene. Rødt er antatt, for bildene er i svart-hvitt",
+    "Om bilene fra 1936 og 1940 fortsatt var i bruk i 1964",
     "Når huset ble bygd"
   ],
   "basis": "drawn",
   "buildings": [
     {
-      "box": [
-        1760.8,
-        3686.7,
-        0.704,
-        25.6,
-        9.4,
-        6.7,
-        6.9
-      ],
+      "box": [1760.8, 3686.7, 0.704, 25.6, 9.4, 6.7, 6.9],
       "shape": "flat",
-      "wall": "#d9d5c6",
+      "wall": "#ead4a2",
       "roof": "#9a9b98",
-      "street": "l-1",
-      "parts": {
-        "chimneys": [],
-        "wallKind": 5,
-        "plinth": 0.25,
-        "flat": {
-          "edge": "#b9b6ab",
-          "high": 0.25,
-          "over": 0.12,
-          "hats": [
-            [
-              -3,
-              1,
-              1.1,
-              0.9,
-              1.3,
-              "#8b5a49"
-            ]
-          ]
-        },
-        "fronts": {
-          "l-1": {
-            "frame": "#f0ece0",
-            "floors": [
-              [
-                4.3,
-                1.25,
-                1.7,
-                [
-                  2,
-                  5,
-                  9.6,
-                  13,
-                  16.4
-                ],
-                "pane"
-              ],
-              [
-                4.3,
-                1.25,
-                1.7,
-                [
-                  20,
-                  23.4
-                ],
-                "pane"
-              ]
-            ],
-            "shop": {
-              "high": 3.1,
-              "wood": "#4a3b33",
-              "goods": "food",
-              "openings": [
-                [
-                  "P",
-                  0.4,
-                  3.0
-                ],
-                [
-                  "P",
-                  3.7,
-                  6.8
-                ],
-                [
-                  "D",
-                  7.6,
-                  8.6
-                ],
-                [
-                  "P",
-                  9.4,
-                  12.5
-                ],
-                [
-                  "P",
-                  13.2,
-                  16.3
-                ],
-                [
-                  "D",
-                  17.2,
-                  18.3
-                ],
-                [
-                  "W",
-                  19,
-                  21.8
-                ],
-                [
-                  "W",
-                  22.3,
-                  25.1
-                ]
-              ]
-            },
-            "signs": [
-              [
-                "BRANNSTASJON",
-                0.25,
-                3.7,
-                3.3,
-                0.42,
-                null,
-                "#3b332e",
-                "plain"
-              ],
-              [
-                "HORTENS FISKEFORRETNING",
-                18.9,
-                25.2,
-                3.3,
-                0.42,
-                null,
-                "#2f4a5c",
-                "plain"
-              ]
-            ],
-            "awnings": [
-              [
-                18.8,
-                25.3,
-                3.05,
-                "#efe9da",
-                "#4d6f82"
-              ]
-            ]
-          },
-          "l1": {
-            "floors": [
-              [
-                4.9,
-                0.7,
-                1.5,
-                6,
-                "pane"
-              ],
-              [
-                1.2,
-                1.3,
-                1.2,
-                [
-                  4,
-                  8,
-                  19
-                ]
-              ]
-            ],
-            "shop": {
-              "high": 2.9,
-              "wood": "#4a3b33",
-              "openings": [
-                [
-                  "P",
-                  11,
-                  14.4
-                ]
-              ]
-            }
-          },
-          "g-1": {
-            "floors": [
-              [
-                4.3,
-                1.2,
-                1.2,
-                2,
-                "pane"
-              ]
-            ]
-          },
-          "g1": {}
-        }
-      }
+      "drawn": "near",
+      "base": 10.68
     },
     {
-      "box": [
-        1760.2,
-        3673.8,
-        0.704,
-        7.6,
-        9.5,
-        3.4,
-        3.9
-      ],
+      "box": [1760.2, 3673.8, 0.704, 7.6, 9.5, 3.4, 3.9],
       "shape": "flat",
-      "wall": "#cfcab9",
+      "wall": "#ead4a2",
       "roof": "#7f807d",
       "parts": {
         "chimneys": [],
@@ -232,24 +52,10 @@
         },
         "fronts": {
           "g1": {
-            "floors": [
-              [
-                1.1,
-                1.1,
-                1.1,
-                2
-              ]
-            ]
+            "floors": [[1.1, 1.1, 1.1, 2]]
           },
           "l1": {
-            "floors": [
-              [
-                1.1,
-                1.1,
-                1.1,
-                2
-              ]
-            ]
+            "floors": [[1.1, 1.1, 1.1, 2]]
           }
         }
       }
