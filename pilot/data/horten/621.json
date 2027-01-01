@@ -1,0 +1,59 @@
+{
+  "id": "HORTEN-621",
+  "title": "Halvdan Svartes gate 15, hus bak store trær",
+  "facts": [
+    "Huset ligger mellom store trær, og på flyfotoet fra 1964 sees lyse vegger mot sør og øst",
+    "Målt i flyfotoet er huset omtrent 10,6 x 8,6 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Når huset ble bygd",
+    "Vegger, vinduer og høyder. Huset sees bare ovenfra, og resten er antatt etter nabohusene"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Halvdan Svartes gate 15",
+  "property": "126/217",
+  "buildings": [
+    {
+      "box": [1141.2, 2252.6, 1.075, 10.6, 8.6, 4.5, 7.9],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#6b5a54",
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[0.8, -0.3, "brick"]],
+        "boarded": true
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.24, 1.0, 2.2, 1.35],
+          ["F", 0.56, 1.15, 1.15, 1.2],
+          ["F", 0.84, 1.15, 1.15, 1.2]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.15, 1.1, 1.2],
+          ["D", 0.5, 0.25, 0.95, 2.05],
+          ["F", 0.8, 1.15, 1.1, 1.2]
+        ],
+        "g1": [
+          ["F", 0.3, 1.15, 1.1, 1.2],
+          ["F", 0.72, 1.15, 1.1, 1.2],
+          ["F", 0.5, 2.9, 1.1, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.15, 1.1, 1.2],
+          ["F", 0.72, 1.15, 1.1, 1.2],
+          ["F", 0.5, 2.9, 1.1, 1.1]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "isNew": true
+  },
+  "replaces": [[1141.2, 2252.8]]
+}
