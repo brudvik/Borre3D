@@ -229,6 +229,13 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
 - Jetties and boats are measured one by one in the aerial photo of 18 May 1964: eighteen on the water and eight on land.
 - The kinds of boats and their colours are assumed after Widerøe 179712 and 191466.
 
+## The building with a flat roof by Nedre vei (KARLJOHANSVERN-083)
+
+- Seen only on the aerial photo of 1964: about 34 by 19.5 m, a light flat roof, and a shadow of 3.8 m to the north. The
+  Samfund nearby throws 7 m from an eave of 8.1 m, which gives 4.3 m here.
+- The place is level on the laser heights of today, in a slope. OpenStreetMap has nothing there.
+- Searched without result: Hortenleksikon, Borreminne, the protection orders and the area plan of 2015.
+
 ## The docks
 
 - **The large dock** was begun in the autumn of 1959 and was in use in the spring of 1962. It measures about 231 by 36 m in

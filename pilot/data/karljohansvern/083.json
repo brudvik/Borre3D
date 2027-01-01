@@ -1,0 +1,127 @@
+{
+  "id": "KARLJOHANSVERN-083",
+  "title": "Den store bygningen med flatt tak ved Nedre vei",
+  "facts": [
+    "På flyfotoet fra 1964 sto det en bred bygning med flatt, lyst tak her, 34 meter lang og nesten 20 meter bred",
+    "Den er borte i dag, men plassen den sto på, ligger fortsatt flat i skråningen",
+    "Midt på taket og nær kanten mot veien stikker det opp noe som kaster skygge",
+    "To lyse biler sto ved hjørnet mot nordvest, og en sti gikk herfra og opp mot Øvre vei"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Skråfoto i farger fra Widerøe, 30. august 1965 og 1970 (Nasjonalbiblioteket, falt i det fri), nr. 162182 og 203314: trærne rundt. Bygningen er skjult bak dem",
+    "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder"
+  ],
+  "missing": [
+    "Hva bygningen ble brukt til, når den ble bygd, og når den ble revet. Vi har ikke funnet noen kilde som nevner den",
+    "Høyden er regnet ut fra skyggen. Veggene, vinduene, portene og det som står på taket, er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Grå vegger og lyst tak. Veggfargen er antatt",
+  "buildings": [
+    {
+      "box": [2119.2, 4392, 1.7279, 34, 19.4, 4.3, 4.5],
+      "shape": "flat",
+      "wall": "#b5b0a4",
+      "roof": "#b9b7af",
+      "isBare": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 5,
+        "plinth": 0.3,
+        "plinthColour": "#8f8a80",
+        "flat": {
+          "edge": "#b9b4a8",
+          "high": 0.35,
+          "over": 0.15
+        }
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.08, 2.1, 1.7, 0.9, "#dcd8cc"],
+          ["F", 0.22, 2.1, 1.7, 0.9, "#dcd8cc"],
+          ["F", 0.36, 2.1, 1.7, 0.9, "#dcd8cc"],
+          ["F", 0.5, 2.1, 1.7, 0.9, "#dcd8cc"],
+          ["F", 0.64, 2.1, 1.7, 0.9, "#dcd8cc"],
+          ["F", 0.78, 2.1, 1.7, 0.9, "#dcd8cc"],
+          ["F", 0.92, 2.1, 1.7, 0.9, "#dcd8cc"]
+        ],
+        "l-1": [
+          ["L", 0.66, 0.05, 3.4, 3, "#6b7468"],
+          ["L", 0.78, 0.05, 3.4, 3, "#6b7468"],
+          ["D", 0.56, 0.1, 1, 2.1, "#6b7468"],
+          ["F", 0.07, 1.5, 1.9, 1.1, "#dcd8cc"],
+          ["F", 0.193, 1.5, 1.9, 1.1, "#dcd8cc"],
+          ["F", 0.317, 1.5, 1.9, 1.1, "#dcd8cc"],
+          ["F", 0.44, 1.5, 1.9, 1.1, "#dcd8cc"]
+        ],
+        "g1": [
+          ["F", 0.2, 1.5, 1.8, 1.1, "#dcd8cc"],
+          ["F", 0.5, 1.5, 1.8, 1.1, "#dcd8cc"],
+          ["F", 0.8, 1.5, 1.8, 1.1, "#dcd8cc"],
+          ["D", 0.91, 0.1, 1, 2.1, "#6b7468"]
+        ],
+        "g-1": [
+          ["F", 0.2, 1.7, 1.8, 1.1, "#dcd8cc"],
+          ["F", 0.5, 1.7, 1.8, 1.1, "#dcd8cc"],
+          ["F", 0.8, 1.7, 1.8, 1.1, "#dcd8cc"]
+        ],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2112.5, 4395.0, 1.7279, 6, 2.2, 5.6, 5.8],
+      "shape": "flat",
+      "wall": "#b5b0a4",
+      "roof": "#b9b7af",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 5,
+        "flat": {
+          "edge": "#b9b4a8",
+          "high": 0.2,
+          "over": 0.1
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2118.3, 4390.2, 1.7279, 4.4, 1.6, 5.5, 5.7],
+      "shape": "flat",
+      "wall": "#9a958a",
+      "roof": "#b0aca2",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 5,
+        "flat": {
+          "edge": "#b9b4a8",
+          "high": 0.2,
+          "over": 0.1
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    }
+  ],
+  "garden": {
+    "cars": [
+      [2103.4, 4412.3, "van", "#dad8d0", 25],
+      [2107.4, 4416.2, "van", "#cfd0cc", 5]
+    ]
+  }
+}
