@@ -2,19 +2,19 @@
   "id": "BORRE-271",
   "title": "Bolighuset på gartneriet ved Tveten",
   "facts": [
-    "Hører til gartneriet på sørsiden av alleen til Tveten. Widerøe kalte det «Gartner Strøm» på et bilde fra 1948",
+    "Hører til Kristian Strøms gartneri på Tveiten, sør for alleen til Tveten. Widerøe kalte det «Gartner Strøm» på et bilde fra 1948",
+    "I. K. Strøm fra Trondheim kjøpte gården i 1902, og sønnen Kristian overtok i 1920. Fra 1911 ble den lagt om til gartneri, og på det meste var 1500 kvadratmeter under glass. Før Sande bruk kom i gang, var det Vestfolds største gartneri på friland",
+    "Kristian Strøm var også kjent som skøyteløper, med fire norgesmesterskap og en gullpokal fra Nordiska Spelen i Stockholm i 1917",
     "Hvitt hus med en fløy mot veien i to etasjer og en lavere fløy mot tunet. Taket var av teglstein, med to piper"
   ],
   "sources": [
+    "Borre bygdebok, 1954, s. 458",
+    "Hortenleksikon: «Kristian Strøm, Tveiten», av Jan Ingar Hansen, hortenleksikon.min-sky.org/artikkel/kristian-stroem-tveiten",
     "Widerøes skråfoto nr. 104620 og 104630 fra 17. september 1956 (Nasjonalbiblioteket)",
     "Widerøes skråfoto nr. 012538 og 012543 av speiderleiren, 10. juli 1948 (Nasjonalbiblioteket)",
     "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
   ],
-  "missing": [
-    "Når det ble bygd",
-    "Om navnet Strøm hører til akkurat dette gartneriet",
-    "Farge på vinduer og dører er antatt"
-  ],
+  "missing": ["Når det ble bygd", "Farge på vinduer og dører er antatt"],
   "basis": "drawn",
   "buildings": [
     {
