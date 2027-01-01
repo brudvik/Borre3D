@@ -1,0 +1,64 @@
+{
+  "id": "SKOPPUM-137",
+  "title": "Hus i skogkanten vest for jernbanen",
+  "facts": [
+    "Lyst hus nesten gjemt av busker, mellom et tørt, gult jorde og granskogen. Ingen vei synes på flyfotoet, bare en sti langs åkerkanten",
+    "Husene er målt opp på loddrette flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Hvem som bodde der i 1964", "Når husene ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "basis": "map",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Pauliveien 153",
+  "property": "65/10",
+  "buildings": [
+    {
+      "box": [-3146.5, 1485, 0.6, 9.6, 7.6, 2.8, 5.5],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#dcdad2",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0.7, 0, "brick"]],
+        "wings": [
+          {
+            "from": -1.6,
+            "to": 2,
+            "out": 2,
+            "eave": 2.8,
+            "ridge": 4.9,
+            "features": [["F", 0.5, 1.1, 1.15, 1.25]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.25, 1.2, 1, 1.3],
+          ["F", 0.75, 1.2, 1, 1.3],
+          ["D", 0.5, 0.4, 0.95, 2.05, "#5f6b62"]
+        ],
+        "l-1": [
+          ["F", 0.25, 1.2, 1, 1.3],
+          ["F", 0.75, 1.2, 1, 1.3]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1, 1.3],
+          ["F", 0.7, 1.2, 1, 1.3],
+          ["F", 0.5, 3.3, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1, 1.3],
+          ["F", 0.72, 1.2, 1, 1.3],
+          ["F", 0.5, 3.3, 0.95, 1.25]
+        ]
+      }
+    }
+  ],
+  "replaces": [[-3146.9, 1487.3]]
+}
