@@ -127,9 +127,9 @@ export default async function ({ pilot, check }) {
     adal3: 24,
     adal7: 3,
     adal9: 2,
-    adal10: 1,
+    adal10: 5, // timber beside the goods track at Adal station
     adal12: 8,
-    adal13: 2,
+    adal13: 9, // the yard of Adal station goes up to the houses, a birch and the name board
     adal14: 18,
     adal15: 1,
     adal17: 12,
