@@ -46,6 +46,7 @@ export const DATA_FILES = [
 /** Houses with one file for each, so that people who work on different houses never collide. */
 export const HOUSE_FOLDERS = [
   'aasgaardstrand',
+  'adal',
   'bastoy',
   'borre',
   'granly',

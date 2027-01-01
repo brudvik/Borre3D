@@ -1,5 +1,5 @@
 /**
- * @file Tests the houses that have one file each, in `data/aasgaardstrand`, `data/borre`, `data/horten`,
+ * @file Tests the houses that have one file each, in `data/aasgaardstrand`, `data/adal`, `data/borre`, `data/horten`,
  * `data/granly`, `data/karljohansvern`, `data/langgrunn`, `data/moss`,
  * `data/nykirke`, `data/semb`, `data/skoppum` and `data/bastoy`.
  */
@@ -19,6 +19,7 @@ const { shown } = readJson('pilot/data/period.json');
 /** The folders: what the numbers in them begin with, and the area in metres: west, south, east and north. */
 const FOLDERS = {
   'pilot/data/aasgaardstrand': ['AASGAARDSTRAND', [-1700, -4520, 1100, -2500]],
+  'pilot/data/adal': ['ADAL', [-3400, -3100, -500, 200]],
   'pilot/data/bastoy': ['BASTOY', [2700, -2850, 4640, 1000]],
   'pilot/data/borre': ['BORRE', [-3000, -2500, 2000, 3500]],
   'pilot/data/granly': ['GRANLY', [100, 1000, 800, 2100]],
@@ -68,7 +69,7 @@ test('every house with a file has a title, evidence and sources', () => {
   for (const [file, house] of town) {
     assert.match(
       house.id,
-      /^(AASGAARDSTRAND|BASTOY|BORRE|GRANLY|HORTEN|KARLJOHANSVERN|LANGGRUNN|MOSS|NYKIRKE|SEMB|SKOPPUM)-\d{3}$/,
+      /^(AASGAARDSTRAND|ADAL|BASTOY|BORRE|GRANLY|HORTEN|KARLJOHANSVERN|LANGGRUNN|MOSS|NYKIRKE|SEMB|SKOPPUM)-\d{3}$/,
     );
     assert.ok(house.title, file);
     assert.ok(['drawn', 'photo', 'map', 'lidar', 'assumed'].includes(house.basis), `${file}: ${house.basis}`);

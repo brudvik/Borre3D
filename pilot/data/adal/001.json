@@ -1,0 +1,51 @@
+{
+  "id": "ADAL-001",
+  "title": "Hønsehus bak gården på Ra",
+  "facts": [
+    "Langt, brunt uthus i hagen bak gården på Ra, med to lufteluker på mønet og hvite vinduer i to høyder mot vest. I 1956 gikk det høns utenfor, så dette var nok hønsehuset",
+    "Jordet nord for huset hadde lange rader av bærbusker i 1960"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1956 (Nasjonalbiblioteket, falt i det fri), nr. BK-4517",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002690",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage"
+  ],
+  "missing": ["Når det ble bygd, og når det ble borte", "Veggen mot øst. Den er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [-1415.6, -2870.6, 1.28, 18.4, 8.8, 3.8, 6.2],
+      "shape": "gable",
+      "wall": "#7a4f42",
+      "roof": "#a8664e",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "chimneys": [
+          [-2.6, 0, "white"],
+          [3, 0, "white"]
+        ],
+        "boarded": true
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.3, 0.05, 1, 2.05, "#5f4038"],
+          ["k", 0.6, 1, 0.9, 0.7]
+        ],
+        "l-1": [
+          ["k", 0.3, 2.5, 1.5, 0.7, "#e6e2d6"],
+          ["k", 0.62, 2.5, 1.5, 0.7, "#e6e2d6"],
+          ["k", 0.88, 2.5, 1.5, 0.7, "#e6e2d6"],
+          ["k", 0.14, 0.8, 1, 0.9, "#e6e2d6"],
+          ["k", 0.34, 0.8, 1, 0.9, "#e6e2d6"],
+          ["k", 0.54, 0.8, 1, 0.9, "#e6e2d6"],
+          ["k", 0.74, 0.8, 1, 0.9, "#e6e2d6"]
+        ],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ]
+}
