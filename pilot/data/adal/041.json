@@ -1,0 +1,70 @@
+{
+  "id": "ADAL-041",
+  "title": "Det lange hønsehuset på Dal",
+  "facts": [
+    "Et 60 meter langt, lavt, mørkt hus med en rad hvite vinduer på hele sørsiden. Det lå for seg selv ute på jordet øst for gårdsplassen",
+    "Formen er den samme som på hønsehusene fra samme tid, så det er antatt at det var det det ble brukt til",
+    "På postkortet av Læret fra 1956 kan man telle vinduene på den ene halvdelen"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1956 (Nasjonalbiblioteket, falt i det fri), nr. BK-4112",
+    "Skråfoto fra Widerøe, 3. september 1956 (Nasjonalbiblioteket, falt i det fri), nr. 103133",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage"
+  ],
+  "missing": ["Om det var høns i huset i 1964", "Når det ble bygd"],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "buildings": [
+    {
+      "box": [-1912, -2273.4, -0.06, 59, 6.2, 2.5, 3.9],
+      "shape": "gable",
+      "wall": "#5c4a40",
+      "roof": "#a8988a",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.2,
+        "chimneys": [
+          [-14, 0, "white"],
+          [6, 0, "white"],
+          [20, 0, "white"]
+        ],
+        "boarded": true
+      },
+      "walls": {
+        "l1": [
+          ["k", 0.03, 1, 1.1, 0.9, "#eae7dc"],
+          ["k", 0.075, 1, 1.1, 0.9, "#eae7dc"],
+          ["k", 0.12, 1, 1.1, 0.9, "#eae7dc"],
+          ["k", 0.165, 1, 1.1, 0.9, "#eae7dc"],
+          ["k", 0.21, 1, 1.1, 0.9, "#eae7dc"],
+          ["k", 0.255, 1, 1.1, 0.9, "#eae7dc"],
+          ["k", 0.3, 1, 1.1, 0.9, "#eae7dc"],
+          ["k", 0.345, 1, 1.1, 0.9, "#eae7dc"],
+          ["k", 0.39, 1, 1.1, 0.9, "#eae7dc"],
+          ["k", 0.435, 1, 1.1, 0.9, "#eae7dc"],
+          ["k", 0.48, 1, 1.1, 0.9, "#eae7dc"],
+          ["k", 0.525, 1, 1.1, 0.9, "#eae7dc"],
+          ["k", 0.57, 1, 1.1, 0.9, "#eae7dc"],
+          ["k", 0.615, 1, 1.1, 0.9, "#eae7dc"],
+          ["k", 0.66, 1, 1.1, 0.9, "#eae7dc"],
+          ["k", 0.705, 1, 1.1, 0.9, "#eae7dc"],
+          ["k", 0.75, 1, 1.1, 0.9, "#eae7dc"],
+          ["k", 0.795, 1, 1.1, 0.9, "#eae7dc"],
+          ["k", 0.84, 1, 1.1, 0.9, "#eae7dc"],
+          ["k", 0.885, 1, 1.1, 0.9, "#eae7dc"],
+          ["k", 0.93, 1, 1.1, 0.9, "#eae7dc"],
+          ["k", 0.975, 1, 1.1, 0.9, "#eae7dc"]
+        ],
+        "l-1": [
+          ["k", 0.15, 1.2, 0.8, 0.5],
+          ["k", 0.38, 1.2, 0.8, 0.5],
+          ["k", 0.62, 1.2, 0.8, 0.5],
+          ["k", 0.85, 1.2, 0.8, 0.5]
+        ],
+        "g1": [["D", 0.5, 0.05, 1, 2.05, "#eae7dc"]],
+        "g-1": [["D", 0.5, 0.05, 1, 2.05, "#eae7dc"]]
+      }
+    }
+  ]
+}
