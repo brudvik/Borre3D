@@ -11,13 +11,15 @@ import { createRandom } from '../core/random.js';
 import { groundHeight } from '../core/terrain.js';
 import { growPlants } from '../outdoors/plant-cards.js';
 
-/** The bank where the lilies grow, in metres east and north, and how far out from it they reach. */
+/** The bank where the lilies grow, in metres east and north. */
 const LILY_BANK = [
   [-2278, 640.6],
   [-2262.9, 643.4],
   [-2251.6, 639.4],
   [-2244.6, 634.8],
 ];
+
+/** Metres from the bank to the nearest and the farthest leaves. */
 const LILY_REACH = [1, 6.5];
 
 /** Leaves of water lilies in May: green ones, and young ones that are still red. */
