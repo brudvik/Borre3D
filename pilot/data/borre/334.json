@@ -1,0 +1,198 @@
+{
+  "id": "BORRE-334",
+  "title": "Gården øst for veien på Vold nordre, Borreveien 116",
+  "facts": [
+    "Gården ligger øst for Borreveien, midt i en stor frukthage. Målene er regnet ut fra et skråfoto fra 1950 og flyfotoet fra 1964: huset er omtrent 13,5 × 8 m, med mønet snaut 6 m over golvet",
+    "Det hvite våningshuset har tegltak og to mørke piper. I sørgavlen er det to vinduer nede og ett på loftet, med små ruter",
+    "Løa er omtrent 16 m lang, av grå, ubehandlede bord og med tegltak. I sørgavlen er det ei luke, og i langsiden mot jordet to små åpninger",
+    "Nord i tunet står et lavt hus med tegltak og pipe. Det kan ha vært bryggerhus. Foran det stod det i 1950 en lys lastebil eller henger og et hagebord under det store treet",
+    "Langs Borreveien går det ei rekke store lauvtrær på begge sider. I hagen stod frukttrærne i full blomst da bildet ble tatt 19. mai 1950, på dagen nesten som i modellen",
+    "Borre bygdebok forteller at Vold nordre var delt i flere bruk. Anders Mathiassen Wold samlet tre av dem fra 1890 til 1926",
+    "I dag har eiendommen adressen Borreveien 116"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 022276 fra 19. mai 1950, fotograf Helge Skappel, i det fri, Nasjonalbiblioteket",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Borre bygdebok, 1954, s. 412–423, om gårdene på Vold",
+    "Kartverkets adresseregister og dagens kart: plass og adresse"
+  ],
+  "missing": [
+    "Når husene ble bygd",
+    "Hvem som bodde her i 1964",
+    "Om noe ble endret fra 1950 til 1964, utover det flyfotoet viser",
+    "Vest- og nordsidene sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Lyst hus, grå bord og tegltak. Bildet er svart-hvitt, så hvitfargen og fargen på taket er antatt",
+  "address": "Borreveien 116",
+  "property": "18/1",
+  "buildings": [
+    {
+      "box": [436.6, 717, 1.57, 13.6, 7.8, 2.7, 5.9],
+      "shape": "gable",
+      "wall": "#e6e3d8",
+      "roof": "#7a5448",
+      "base": 35.25,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.4,
+        "chimneys": [
+          [-2.1, 0, "dark"],
+          [3.1, 0, "dark"]
+        ],
+        "wallKind": 2,
+        "plainGables": true
+      },
+      "walls": {
+        "g-1": [
+          ["F", 0.24, 0.8, 0.95, 1.35],
+          ["F", 0.81, 0.8, 0.95, 1.35],
+          ["F", 0.52, 3.2, 0.85, 1.3]
+        ],
+        "l1": [
+          ["F", 0.13, 0.8, 0.95, 1.35],
+          ["F", 0.36, 0.8, 0.95, 1.35],
+          ["D", 0.57, 0.1],
+          ["F", 0.81, 0.8, 0.95, 1.35]
+        ],
+        "l-1": [
+          ["F", 0.15, 0.8, 0.95, 1.35],
+          ["D", 0.4, 0.1],
+          ["F", 0.62, 0.8, 0.95, 1.35],
+          ["F", 0.86, 0.8, 0.95, 1.35]
+        ],
+        "g1": [
+          ["F", 0.28, 0.8, 0.95, 1.35],
+          ["F", 0.75, 0.8, 0.95, 1.35],
+          ["F", 0.5, 3.2, 0.85, 1.3]
+        ]
+      }
+    },
+    {
+      "box": [470, 732.2, 1.55, 16, 8.6, 4.5, 7.8],
+      "shape": "gable",
+      "wall": "#938e86",
+      "roof": "#7d5b50",
+      "base": 34.6,
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.2,
+        "wallKind": 1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "boards": "#87827a",
+        "g-1": [
+          ["X", 0.51, 1.05, 0.95, 0.95, "#2f2c29"],
+          ["X", 0.16, 0.6, 0.7, 1, "#6f6a63"]
+        ],
+        "l1": [
+          ["X", 0.33, 1.35, 0.8, 0.45, "#2f2c29"],
+          ["X", 0.45, 1.35, 0.8, 0.45, "#2f2c29"]
+        ],
+        "l-1": [
+          ["L", 0.35, 0.1, 3, 3, "#857f77"],
+          ["D", 0.62, 0.1, 0.95, 2, "#7d776f"],
+          ["L", 0.82, 0.1, 2, 2.4, "#857f77"]
+        ],
+        "g1": []
+      }
+    },
+    {
+      "box": [451, 744.4, 0.03, 9.4, 6.6, 2.15, 4.1],
+      "shape": "gable",
+      "wall": "#e6e3d8",
+      "roof": "#7a5448",
+      "base": 34.75,
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.2,
+        "chimneys": [[0.7, 0, "dark"]],
+        "wallKind": 2,
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.14, 0.8, 0.8, 1],
+          ["D", 0.4, 0.1],
+          ["F", 0.64, 0.8, 0.8, 1],
+          ["D", 0.86, 0.1]
+        ],
+        "g-1": [["F", 0.5, 0.8, 0.8, 1]],
+        "g1": [],
+        "l-1": [
+          ["F", 0.3, 0.8, 0.8, 1],
+          ["F", 0.7, 0.8, 0.8, 1]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 435.5, 733.5, 10],
+      ["broadleaf", 447, 720.5, 7],
+      ["broadleaf", 446.5, 715.2, 6],
+      ["broadleaf", 470.3, 748.6, 9],
+      ["broadleaf", 439.5, 704.5, 7],
+      ["broadleaf", 409, 664.5, 11],
+      ["broadleaf", 410, 679, 12],
+      ["broadleaf", 411.5, 694.5, 12],
+      ["broadleaf", 411, 706, 11],
+      ["broadleaf", 410.5, 724, 12],
+      ["broadleaf", 410, 742, 12],
+      ["broadleaf", 409.5, 758, 11],
+      ["broadleaf", 407, 773, 11]
+    ],
+    "bushes": [
+      ["blossom", 417, 662, 3.6],
+      ["blossom", 429, 668, 3.8],
+      ["blossom", 438.8, 667, 3.6],
+      ["blossom", 450.7, 670, 3.8],
+      ["blossom", 459.2, 672.5, 3.4],
+      ["blossom", 465.5, 674.5, 3.2],
+      ["blossom", 465.5, 681, 3.6],
+      ["blossom", 466, 688.5, 3.6],
+      ["blossom", 459, 693, 3.8],
+      ["blossom", 461.8, 705.6, 3.6],
+      ["blossom", 464.5, 715, 3.4],
+      ["blossom", 433.3, 680, 3.8],
+      ["blossom", 450.6, 696.9, 3.6],
+      ["blossom", 441, 684, 3.6],
+      ["blossom", 426.5, 686.5, 3.8],
+      ["blossom", 452, 684, 3.6],
+      ["blossom", 422, 676, 3.4],
+      ["bush", 440.6, 727, 2.6],
+      ["bush", 430, 707.5, 2.4],
+      ["bush", 452.5, 708.5, 2.8]
+    ],
+    "hedges": [
+      [
+        [
+          [412.5, 661.5],
+          [440, 666.6],
+          [472.6, 671.4]
+        ],
+        1.1,
+        0.8
+      ],
+      [
+        [
+          [472.8, 671.4],
+          [472.4, 690],
+          [472.2, 714]
+        ],
+        1.1,
+        0.8
+      ]
+    ],
+    "site": {
+      "planks": [[457.5, 735.5, 0.4, 3.6, 1, 0.4]]
+    }
+  },
+  "replaces": [
+    [436, 716],
+    [470, 736]
+  ]
+}
