@@ -1,0 +1,100 @@
+{
+  "id": "GRANLY-053",
+  "title": "Strømsveien 39A, hvitt hus for to familier",
+  "facts": [
+    "Hvitt hus i to etasjer med teglrødt tak. I hver ende er det et inngangsparti med eget, teglrødt tak og trapp",
+    "I 1964 var det kommet en garasje på sørsiden. Tre støpte innkjørsler går ned til gata"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002590, 002604 og 002605",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Strømsveien 39A",
+  "property": "20/316",
+  "buildings": [
+    {
+      "box": [393.8, 1418, 1.54, 13.8, 8.2, 6.1, 8.6],
+      "shape": "gable",
+      "wall": "#e9e8e0",
+      "roof": "#b06a5c",
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[0, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -2.6,
+            "to": 3.4,
+            "out": 3,
+            "high": 4.4,
+            "low": 2.6,
+            "roof": "lean",
+            "back": true,
+            "features": [["D", 0.8, 0.4, 0.95, 2.05, "#7a4a32"]]
+          },
+          {
+            "face": "g",
+            "from": -3.4,
+            "to": 2.6,
+            "out": 2.4,
+            "high": 4.4,
+            "low": 2.6,
+            "roof": "lean",
+            "features": [["D", 0.2, 0.4, 0.95, 2.05, "#7a4a32"]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.14, 1.4, 1.15, 1.25],
+          ["F", 0.38, 1.4, 1.15, 1.25],
+          ["F", 0.62, 1.4, 1.15, 1.25],
+          ["F", 0.86, 1.4, 1.15, 1.25],
+          ["F", 0.14, 4, 1.15, 1.25],
+          ["F", 0.38, 4, 1.15, 1.25],
+          ["F", 0.62, 4, 1.15, 1.25],
+          ["F", 0.86, 4, 1.15, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["F", 0.2, 3.9, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1.15, 1.25],
+          ["F", 0.8, 3.9, 1.15, 1.25]
+        ],
+        "g1": [["F", 0.75, 4, 1.15, 1.25]],
+        "g-1": [["F", 0.25, 4, 1.15, 1.25]]
+      }
+    },
+    {
+      "box": [385.1, 1408.1, 0, 7.6, 3.8, 2.3, 2.7],
+      "shape": "gable",
+      "wall": "#dedace",
+      "roof": "#afada5",
+      "isOutbuilding": true,
+      "from": "1964-05-18",
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [["L", 0.5, 0, 2.4, 1.9, "#8d877a"]],
+        "g-1": []
+      }
+    }
+  ]
+}
