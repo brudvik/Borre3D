@@ -254,6 +254,14 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
   today. The front is 7.1 m wide and 3.3 m high, the door 1.06 by 1.95 m, and the room behind 4.5 m wide.
 - On the aerial photo of 1964 both gun places are light horseshoes, open to the south-west, with about 2.5 m of shadow.
 
+## Sykestua with the old isolation hospital (HORTEN-369)
+
+- The long wing is drawn after the photo by Jensens of 2007: three kinds of windows, the plinth and six grey chimneys. The
+  aerial photo of 1964 shows three low parts on the north side, which fit the three entrances in Hortenleksikon.
+- Hortenleksikon says 1918 and that the hospital came after the Spanish flu. The protection order says 1918–24, and that the
+  wing with wards is from 1952.
+- The green of the newer wing is as Hortenleksikon tells of it today. Its windows are assumed.
+
 ## The docks
 
 - **The large dock** was begun in the autumn of 1959 and was in use in the spring of 1962. It measures about 231 by 36 m in
