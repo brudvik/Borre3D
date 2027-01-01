@@ -164,8 +164,8 @@ the wreaths looked like, and where they lay, is assumed.
   [standing](https://hortenleksikon.min-sky.org/bilde/f47fa8e4-4175-47b7-8745-fd5da1750c56),
   [in the crane](https://hortenleksikon.min-sky.org/bilde/92c4b430-ab1c-4c23-9d38-e8e839cbdd80) and
   [on the day it was unveiled](https://hortenleksikon.min-sky.org/bilde/7a895e41-9f1e-41a6-a0a9-d9ffaa61a57f). The words
-  are easier to read in a [newer one](https://hortenleksikon.min-sky.org/bilde/41fa3055-e106-4bec-921e-403a89249f40) in
-  colour by Jan Ingar Hansen, which was only used for comparing.
+  are easier to read in a [newer one](https://hortenleksikon.min-sky.org/bilde/41fa3055-e106-4bec-921e-403a89249f40) by
+  J. I. Hansen. [SH](https://www-bib.hive.no/tekster/horten-borre/skulptur/apenes.html) shows that the bands are pale.
 - **The measures** are worked out from the people beside it: 3.85 metres high, and 72 centimetres wide at the ground.
 - **The place** is worked out from the third photo, where the corners of two houses south of it can be seen behind the
   stone. That gives a spot in the clearing between the trees in the aerial photo of 18 May 1964, right to a metre or two.

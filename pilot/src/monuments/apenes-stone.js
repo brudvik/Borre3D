@@ -23,6 +23,12 @@ const APENESS_WORDS = [
   ['1765 – 1859', 1.553, 0.026, 0.18],
 ];
 
+/** The bands that are cut smooth for the words, across the whole front: the height of their middle, and how high. */
+const APENESS_BANDS = [
+  [2.21, 0.088],
+  [1.588, 0.14],
+];
+
 /**
  * Half the width or half the depth of the pillar at a height.
  *
@@ -187,16 +193,19 @@ function hewPillar(build) {
 }
 
 /**
- * The letters, each line on a band that is hewn smooth.
+ * The letters, on two pale bands that are cut smooth, as in the photo in «Skulptur i Horten».
  *
  * @param {Object} build - builder of the monument
  */
 function cutWords(build) {
   const lean = Math.atan((APENESS_PILLAR.foot[1] - APENESS_PILLAR.top[1]) / APENESS_PILLAR.high);
-  const band = paint('#8f8982', { roughness: 0.75 });
+  const band = paint('#bdb6ab', { roughness: 0.8 });
+  for (const [Y, high] of APENESS_BANDS) {
+    const wide = 2 * pillarHalf(0, Y) - 0.012;
+    build.box(wide, high, 0.006, band, 0, Y - high / 2, pillarHalf(1, Y) - 0.001, -lean);
+  }
   for (const [words, Y, capital, wide] of APENESS_WORDS) {
     const Z = pillarHalf(1, Y);
-    build.box(wide + 0.07, capital + 0.026, 0.006, band, 0, Y - capital / 2 - 0.013, Z - 0.001, -lean);
     const field = { wide: wide + 0.03, high: capital * 1.6, at: [0, Y, Z + 0.004], tilt: lean, dots: 1700 };
     writeOnStone(build, { ...field, colour: '#33302d', font: '600 # Arial,sans-serif' }, [
       [words, capital * 0.8, capital, wide],
