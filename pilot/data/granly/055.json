@@ -1,0 +1,111 @@
+{
+  "id": "GRANLY-055",
+  "title": "Rørehagen 5A, brunt hus med to hvite verandaer",
+  "facts": [
+    "Brunbeiset hus i to etasjer for to familier, med lyst, grågrønt tak. Mot øst er det to like verandaer med hvitt rekkverk og trapp",
+    "Bislaget i sør har balkong oppå. I juli 1960 lå planker og materialer ennå rundt huset, og klesvasken hang ute"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002590, 002604 og 002605",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Rørehagen 5A",
+  "property": "20/336",
+  "buildings": [
+    {
+      "box": [425.5, 1455.4, 1.68, 14.4, 8.8, 6.1, 8.6],
+      "shape": "gable",
+      "wall": "#9a6a35",
+      "roof": "#aeb0a6",
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [[0.2, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -3.4,
+            "to": 0.4,
+            "out": 1.7,
+            "high": 3.1,
+            "low": 3,
+            "roof": "flat",
+            "back": true,
+            "features": [["F", 0.35, 1.4, 0.8, 1.2]]
+          },
+          {
+            "face": "l",
+            "from": -6.6,
+            "to": -1.6,
+            "out": 2,
+            "high": 0.9,
+            "low": 0.9,
+            "roof": "deck",
+            "parapet": "#eceae0",
+            "steps": true
+          },
+          {
+            "face": "l",
+            "from": 2,
+            "to": 6.6,
+            "out": 2,
+            "high": 0.9,
+            "low": 0.9,
+            "roof": "deck",
+            "parapet": "#eceae0",
+            "steps": true
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.2, 1.2, 1.9, 1.5],
+          ["D", 0.08, 0.9, 0.8, 2, "#e2dfd2"],
+          ["G", 0.76, 1.2, 1.9, 1.5],
+          ["D", 0.9, 0.9, 0.8, 2, "#e2dfd2"],
+          ["F", 0.16, 4, 1.15, 1.25],
+          ["F", 0.38, 4, 1.15, 1.25],
+          ["F", 0.62, 4, 1.15, 1.25],
+          ["F", 0.84, 4, 1.15, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["F", 0.2, 3.9, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1.15, 1.25],
+          ["F", 0.8, 3.9, 1.15, 1.25]
+        ],
+        "g1": [["D", 0.55, 3.7, 0.9, 2, "#e2dfd2"]],
+        "g-1": [
+          ["D", 0.45, 3.7, 0.9, 2, "#e2dfd2"],
+          ["k", 0.5, 6.6, 0.7, 0.7]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [414.4, 1444],
+          [412.4, 1462],
+          [416, 1470.6],
+          [421, 1472.2],
+          [438, 1470.4]
+        ],
+        "masonry",
+        0.45
+      ]
+    ]
+  }
+}
