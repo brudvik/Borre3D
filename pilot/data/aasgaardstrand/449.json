@@ -1,0 +1,185 @@
+{
+  "id": "AASGAARDSTRAND-449",
+  "title": "Gården Kjær ute på jordene",
+  "facts": [
+    "Gården ligger midt ute på jordene vest for hovedveien. Låven er bygget i vinkel, med taket lyst i sør og mørkt i nord",
+    "Våningshuset har gavler i kryss. En rett hagegang går fra døra og femti meter sørover, langs en frukthage",
+    "Fem små, lyse firkanter på rad ved grusveien ligner bikuber eller drivbenker",
+    "Husene er målt opp på loddrette flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets stedsnavnregister: navnet Kjær"
+  ],
+  "missing": [
+    "Hvem som drev gården i 1964",
+    "Hva de fem firkantene ved veien var",
+    "Når husene ble bygd",
+    "Vegger, vinduer og farger. De er antatt"
+  ],
+  "basis": "map",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "buildings": [
+    {
+      "box": [-1649.6, -3692, 0.1, 24.4, 11.4, 5, 9.2],
+      "shape": "gable",
+      "wall": "#8a3436",
+      "roof": "#8d8a85",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "lower": {
+          "to": 2.5,
+          "colour": "#dedbd0",
+          "kind": 5
+        },
+        "boarded": true,
+        "chimneys": [],
+        "plinthColour": "#dedbd0"
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.35, 0.1, 3.2, 3.2, "#6c2b2e"],
+          ["L", 0.73, 0.1, 2.8, 2.9, "#6c2b2e"]
+        ],
+        "l-1": [
+          ["L", 0.6, 0.1, 3.2, 3.2, "#6c2b2e"],
+          ["k", 0.1, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.2, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.85, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ],
+        "g1": [
+          ["k", 0.5, 6.5, 0.8, 1, "#e6e2d6"],
+          ["L", 0.5, 0.1, 2.8, 2.9, "#6c2b2e"]
+        ],
+        "g-1": [
+          ["k", 0.5, 6.5, 0.8, 1, "#e6e2d6"],
+          ["k", 0.25, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.75, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ]
+      }
+    },
+    {
+      "box": [-1659, -3708, 1.47, 17, 11, 5, 9.1],
+      "shape": "gable",
+      "wall": "#8a3436",
+      "roof": "#96705f",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "lower": {
+          "to": 2.5,
+          "colour": "#dedbd0",
+          "kind": 5
+        },
+        "boarded": true,
+        "chimneys": [],
+        "plinthColour": "#dedbd0"
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.1, 3.2, 3.2, "#6c2b2e"],
+          ["L", 0.69, 0.1, 2.8, 2.9, "#6c2b2e"]
+        ],
+        "l-1": [
+          ["L", 0.52, 0.1, 3.2, 3.2, "#6c2b2e"],
+          ["k", 0.1, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.2, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.85, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ],
+        "g1": [
+          ["k", 0.5, 6.4, 0.8, 1, "#e6e2d6"],
+          ["L", 0.5, 0.1, 2.8, 2.9, "#6c2b2e"]
+        ],
+        "g-1": [
+          ["k", 0.5, 6.4, 0.8, 1, "#e6e2d6"],
+          ["k", 0.25, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.75, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ]
+      }
+    },
+    {
+      "box": [-1623, -3706, 0.06, 12.4, 9, 3.4, 6.6],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#a0705a",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [
+          [2.6, 0, "brick"],
+          [-2.6, 0, "brick"]
+        ],
+        "wings": [
+          {
+            "from": -2.2,
+            "to": 2.2,
+            "out": 0.9,
+            "eave": 5,
+            "ridge": 7.8,
+            "features": [
+              ["F", 0.3, 1.2, 1.15, 1.25],
+              ["F", 0.7, 1.2, 1.15, 1.25],
+              ["F", 0.5, 4.2, 1, 1.3]
+            ]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 1.2, 0.95, 1.25],
+          ["F", 0.83, 1.2, 0.95, 1.25],
+          ["D", 0.5, 0.4, 0.95, 2.05, "#5f6b62"]
+        ],
+        "l-1": [
+          ["F", 0.17, 1.2, 0.95, 1.25],
+          ["F", 0.83, 1.2, 0.95, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 0.95, 1.25],
+          ["F", 0.7, 1.2, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 0.95, 1.25],
+          ["F", 0.72, 1.2, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", -1598, -3716, 4.6],
+      ["apple", -1598, -3727, 4.6],
+      ["appleInBloom", -1598, -3738, 4.6],
+      ["apple", -1598, -3749, 4.6],
+      ["apple", -1586, -3716, 4.6],
+      ["appleInBloom", -1586, -3727, 4.6],
+      ["apple", -1586, -3738, 4.6],
+      ["appleInBloom", -1586, -3749, 4.6],
+      ["appleInBloom", -1574, -3716, 4.6],
+      ["apple", -1574, -3727, 4.6],
+      ["appleInBloom", -1574, -3738, 4.6],
+      ["apple", -1574, -3749, 4.6],
+      ["apple", -1562, -3716, 4.6],
+      ["appleInBloom", -1562, -3727, 4.6],
+      ["apple", -1562, -3738, 4.6],
+      ["appleInBloom", -1562, -3749, 4.6]
+    ],
+    "hedges": [
+      [
+        [
+          [-1622, -3759],
+          [-1560, -3755]
+        ],
+        1.1,
+        1
+      ]
+    ]
+  }
+}
