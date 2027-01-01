@@ -1,0 +1,49 @@
+{
+  "id": "BORRE-201",
+  "title": "Det røde uthuset på Søndre Vold",
+  "facts": [
+    "Det lange, smale uthuset ligger mot jernbanen, og er omtrent 11,6 × 4,6 m. Mot sør har det hvite vinduer i to høyder: store med små ruter nede, og lave under takskjegget",
+    "På fargefotoet fra 1960 er bygningen brun. I 1963 er den rødmalt, og slik er den vist her",
+    "Vinduene ligner mer på et verksted enn et uthus, men vi har ingen kilde på det"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 115425 fra 20. juli 1963, i det fri, Nasjonalbiblioteket",
+    "Widerøes fargebilde nr. 002607 fra 19. juli 1960, i det fri, Nasjonalbiblioteket",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)"
+  ],
+  "missing": ["Hva bygningen ble brukt til", "Nordsiden og østgavlen sees ikke på bildene"],
+  "basis": "photo",
+  "colours": "Rødt i 1963, med hvite vinduer og vindskier og rødbrunt tegltak",
+  "property": "17/5",
+  "buildings": [
+    {
+      "box": [458.8, 343.6, 0.17, 11.6, 4.6, 2.75, 4.95],
+      "shape": "gable",
+      "wall": "#7c2f36",
+      "roof": "#62504b",
+      "base": 28.14,
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.1,
+        "wallKind": 1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["S", 0.18, 0.3, 1.1, 1.5],
+          ["S", 0.487, 0.3, 1.1, 1.5],
+          ["S", 0.825, 0.3, 1.1, 1.5],
+          ["k", 0.185, 2.15, 1, 0.45],
+          ["k", 0.51, 2.15, 1, 0.45],
+          ["k", 0.82, 2.15, 1, 0.45],
+          ["D", 0.05, 0.1, 0.8, 1.9, "#e6e3d8"]
+        ],
+        "g1": [],
+        "g-1": [],
+        "l-1": [["L", 0.5, 0.1, 2.2, 2.2]]
+      }
+    }
+  ]
+}
