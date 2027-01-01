@@ -4,7 +4,8 @@
   "facts": [
     "Trehus i to farger: rødt nede og gult i gavlen, med rødt tegltak og lang takark",
     "Inngangen er i et lavt bygg på langsiden, og på gavlen er det en rød balkong",
-    "Målt i fotoene er huset omtrent 10,2 x 8,2 m, og mønet ligger 7,7 m over bakken"
+    "Målt i fotoene er huset omtrent 10,2 x 8,2 m, og mønet ligger 7,7 m over bakken",
+    "To drivhus med saltak av glass lå side om side nord for huset, bak en rekke graner, med jordet dyrket opp rundt. Det største er omtrent 20 x 5,6 m. De er med både i 1960 og i 1964"
   ],
   "sources": [
     "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002491",
@@ -12,6 +13,7 @@
     "Kartverkets adresseregister: dagens adresse"
   ],
   "missing": [
+    "Hvem som eide drivhusene, og hva som ble dyrket der. At de hører til dette huset, er antatt",
     "Hvem som bodde i huset",
     "Når huset ble bygd",
     "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
@@ -87,11 +89,16 @@
         [1183.0, 2090.2],
         [1149.0, 2090.2]
       ]
+    ],
+    "glasshouses": [
+      [[1136.8, 2104.5], [1141.6, 2124], 5.6],
+      [[1144.3, 2105], [1149.3, 2123.5], 3.6]
     ]
   },
   "replaces": [
     [1169.5, 2069.4],
     [1192.5, 2064.3],
-    [1263.4, 2088.6]
+    [1263.4, 2088.6],
+    [1136.6, 2115.7]
   ]
 }
