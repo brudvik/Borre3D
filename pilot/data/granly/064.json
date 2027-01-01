@@ -1,0 +1,125 @@
+{
+  "id": "GRANLY-064",
+  "title": "Tveitenveien 53, hvitt hus med hage i skråning",
+  "facts": [
+    "Hvitt hus med lysegrått tak. Midt på framsiden er et lite, svunget tak over den brune døra, og lyseblå heller fører inn fra gata",
+    "Terrassen mot sør ligger over garasjen, og oppkjørselen går ned mellom to hvite murer. Frukttrærne sto i blomst da bildet ble tatt"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002605_HULL1",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Tveitenveien 53",
+  "property": "20/236",
+  "buildings": [
+    {
+      "box": [483.6, 1202.6, 1.578, 13, 9, 3.8, 7.6],
+      "shape": "gable",
+      "wall": "#e9e8e0",
+      "roof": "#c1bcae",
+      "parts": {
+        "plinth": 0.7,
+        "chimneys": [[-1.6, 0, "brick"]],
+        "fronts": {
+          "l1": {
+            "hasFeatures": true,
+            "canopies": [[5, 7.4, 2.7, 0.9, "#8fb0bf"]]
+          }
+        },
+        "annexes": [
+          {
+            "face": "g",
+            "from": -4.4,
+            "to": 4.2,
+            "out": 3.2,
+            "high": 1.1,
+            "low": 1.1,
+            "roof": "deck",
+            "back": true,
+            "parapet": "#eceae0"
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.17, 1.2, 1.6, 1.3],
+          ["D", 0.46, 0.4, 0.95, 2.05, "#8a5630"],
+          ["G", 0.58, 1.1, 1.2, 1.5],
+          ["F", 0.86, 1.3, 1.1, 1.2]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.3, 1.15, 1.25],
+          ["F", 0.36, 4, 1, 1.25],
+          ["F", 0.64, 4, 1, 1.25]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [494.2, 1211],
+          [495.2, 1201.4]
+        ],
+        "masonry",
+        0.6
+      ],
+      [
+        [
+          [495.6, 1198.6],
+          [489.6, 1196.4]
+        ],
+        "masonry",
+        0.7
+      ],
+      [
+        [
+          [496, 1194.6],
+          [489.4, 1193]
+        ],
+        "masonry",
+        0.7
+      ],
+      [
+        [
+          [496, 1194.4],
+          [497.6, 1182.4],
+          [467, 1181]
+        ],
+        "masonry",
+        0.5
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 492.4, 1189, 3.6],
+      ["appleInBloom", 485.4, 1188.4, 3.4],
+      ["appleInBloom", 478.6, 1187.6, 3.4],
+      ["apple", 472.6, 1186.4, 3.2]
+    ],
+    "gone": [
+      [470.5, 1216.5],
+      [493.5, 1213.5]
+    ]
+  }
+}
