@@ -1,0 +1,118 @@
+{
+  "id": "HORTEN-495",
+  "title": "Foldenveien 25, mørkebrunt hus med grønne skodder",
+  "facts": [
+    "Mørkebrunt trehus med lyst tak, grønne skodder og en balkong foran takarken",
+    "Ved gavlen mot vest er det en overbygd veranda",
+    "Garasjen bak huset sees i flyfotoet fra 1964",
+    "Målt i fotoene er huset omtrent 9,6 x 8,5 m, og mønet ligger 8,0 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002491",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Foldenveien 25",
+  "property": "20/250",
+  "buildings": [
+    {
+      "box": [1227.1, 2008.1, 1.054, 9.6, 8.5, 4.27, 7.98],
+      "shape": "gable",
+      "wall": "#1f161e",
+      "roof": "#beb39d",
+      "parts": {
+        "plinth": 0.8,
+        "dormers": [
+          {
+            "at": 0.27,
+            "width": 3.24,
+            "sill": 3.61,
+            "eave": 5.02,
+            "ridge": 7.73,
+            "shape": "lean",
+            "features": [
+              ["D", 0.18, 3.72, 0.68, 1.52],
+              ["T", 0.43, 4.23, 0.74, 0.88],
+              ["T", 0.73, 4.26, 0.78, 0.84]
+            ]
+          }
+        ],
+        "chimneys": [[1.24, 0.0, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "back": true,
+            "from": -3.66,
+            "to": 0.94,
+            "out": 2.2,
+            "high": 2.6,
+            "low": 2.2,
+            "open": true,
+            "floor": 0.45,
+            "rail": true,
+            "stairs": -1
+          }
+        ],
+        "plinthColour": "#dcd8cc"
+      },
+      "walls": {
+        "l1": [
+          ["Y", 0.217, 1.69, 1.82, 1.13, "#4f7a5c"],
+          ["Y", 0.771, 1.82, 2.16, 1.15, "#4f7a5c"],
+          ["R", 0.479, 3.42, 3.43, 1.0, "#4a3a3a"],
+          ["K", 0.202, 0.03, 0.86, 0.46],
+          ["K", 0.789, 0.16, 0.65, 0.43]
+        ],
+        "l-1": [
+          ["Y", 0.783, 1.69, 1.82, 1.13, "#4f7a5c"],
+          ["Y", 0.229, 1.82, 2.16, 1.15, "#4f7a5c"],
+          ["K", 0.798, 0.03, 0.86, 0.46],
+          ["K", 0.211, 0.16, 0.65, 0.43]
+        ],
+        "g-1": [
+          ["T", 0.258, 3.9, 0.76, 1.62],
+          ["T", 0.67, 3.71, 1.09, 2.04]
+        ],
+        "g1": [
+          ["T", 0.742, 3.9, 0.76, 1.62],
+          ["T", 0.33, 3.71, 1.09, 2.04]
+        ]
+      }
+    },
+    {
+      "box": [1235.2, 2017.2, -0.5, 5.5, 3.6, 2.2, 2.9],
+      "shape": "gable",
+      "wall": "#d9d5c8",
+      "roof": "#b4b1a6",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {}
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 1227.7, 1996.6, 6],
+      ["appleInBloom", 1235.9, 2005.2, 4.5],
+      ["appleInBloom", 1215.9, 2022.6, 5]
+    ],
+    "clear": [
+      [
+        [1210.1, 1991.1],
+        [1244.1, 1991.1],
+        [1244.1, 2025.1],
+        [1210.1, 2025.1]
+      ]
+    ]
+  },
+  "replaces": [[1228.6, 2006.6]]
+}
