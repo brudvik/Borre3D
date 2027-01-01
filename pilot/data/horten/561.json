@@ -1,0 +1,97 @@
+{
+  "id": "HORTEN-561",
+  "title": "Snekkermesterveien 7, hvitt hus med nytt utbygg",
+  "facts": [
+    "Hvitt hus med rødt tegltak. I 1960 holdt et utbygg mot hagen på å bli ferdig, med plank på taket og stillas foran",
+    "I flyfotoet fra 1964 er utbygget ferdig. Det er tegnet hvitt som huset, men fargen er antatt",
+    "Støpte kanter deler hagen i bed, og en ny, lav mur går rundt den",
+    "Målt i fotoene er huset omtrent 11,0 x 9,3 m, og mønet ligger 7,2 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002487",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Snekkermesterveien 7",
+  "property": "19/134",
+  "buildings": [
+    {
+      "box": [1457.5, 1916.7, 0.861, 11.0, 9.3, 3.82, 7.21],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#a2847e",
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [[-0.83, 0.0, "brick"]],
+        "dormers": [
+          {
+            "at": 0.46,
+            "width": 3.52,
+            "sill": 4.16,
+            "eave": 5.05,
+            "ridge": 6.96,
+            "shape": "lean",
+            "features": [["D", 0.51, 4.22, 0.83, 0.79, "#e8e6de"]]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -5.18,
+            "to": -0.18,
+            "out": 2.6,
+            "high": 3.83,
+            "low": 2.82,
+            "features": [["G", 0.41, 1.53, 2.32, 0.91, "#3f3a36"]]
+          }
+        ],
+        "plinthColour": "#8d8880"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.79, 1.77, 1.35, 0.96],
+          ["K", 0.774, -0.07, 1, 0.5]
+        ],
+        "l-1": [
+          ["T", 0.21, 1.77, 1.35, 0.96],
+          ["K", 0.226, -0.07, 1, 0.5]
+        ],
+        "g-1": [],
+        "g1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1461.2, 1901.7, 2.5],
+      ["appleInBloom", 1464.9, 1903.8, 2.5],
+      ["appleInBloom", 1468.9, 1906.0, 2.5]
+    ],
+    "clear": [
+      [
+        [1440.5, 1899.7],
+        [1474.5, 1899.7],
+        [1474.5, 1933.7],
+        [1440.5, 1933.7]
+      ]
+    ],
+    "fences": [
+      [
+        [
+          [1445.2, 1916.7],
+          [1457.6, 1906.4]
+        ],
+        "footing",
+        0.3
+      ]
+    ]
+  },
+  "replaces": [[1457.6, 1918.1]]
+}
