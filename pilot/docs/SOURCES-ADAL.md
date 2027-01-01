@@ -4,18 +4,23 @@ What the model shows along Raveien from Ra to Bakkenteigen, and in the valley we
 from, and what is assumed. The houses have files of their own in `pilot/data/adal`, and the ground comes from the step
 `adal`. The centre of Ra has [a page of its own](SOURCES-RA.md).
 
-## The houses (ADAL-001 to ADAL-087)
+## The houses (ADAL-001 to ADAL-097)
 
 - **Where they stand, how large they are, and which way the roofs turn** is measured in aerial photos from straight above
   (©norgeibilder.no): the summer of 1960 south of Kimestadveien, and 18 May 1964 north of it. The roofs lean a little
   outwards in the photos, so a wall can be half a metre wrong.
 - **Walls, windows, doors and colours** are from oblique photos by Widerøe (National Library of Norway, public domain):
-  BK-4499, 4528 and 4529 from 1947, 022250 and 022255 from May 1950, BK-4029, 4030, 4112, 4113, 4517, 4518, 4520 to
-  4523 and 4525 from 1956, 103129 and 103133 from 3 September 1956, 002690 in colour from 19 July 1960, and 115613 to
+  BK-4499, 4528 and 4529 from 1947, 022250 and 022255 from May 1950, BK-4029, 4030, 4112, 4113, 4517, 4518 and 4520
+  to 4525 from 1956, 103129 and 103133 from 3 September 1956, 002690 in colour from 19 July 1960, and 115613 to
   115616 in colour from 20 July 1963. Each card names its own.
 - **Where the card says that no photo from the side was found**, only the plan and the roof are known. The height, the
   walls, the windows and the colours are then assumed. That goes for about half of the houses, among them Adal station,
-  the houses around it, Kimestad, Viulsrød, Pjonkerød and Lørge.
+  the houses around it, both farms called Kimestad, Viulsrød, Pjonkerød and Lørge.
+- **Bergan and Nordre Bergan** (ADAL-066 and 088 to 091), and the two farms by Kimestadveien (069 and 070), are seen
+  from the west in BK-4524. Two photos that the library calls «Bergan», 026614 and BK-4041, show another farm of that
+  name by Borrevannet, and are not used. The barn in an angle by the road (089), the sheds in the field (091) and the
+  house by Adalsveien (092) are gone today.
+- **Seen from above only**: the farm and the cabins in the woods between Lørge and Kimestad (ADAL-093 to 096).
 - **Names** are from the place names of Kartverket. Names of people are not given.
 - **Vestmannrød** (ADAL-087): only the outhouses have a file here. They are red after a later colour photo of the farm in
   Borreminne 2016, and their doors and windows are assumed.
@@ -44,7 +49,10 @@ from, and what is assumed. The houses have files of their own in `pilot/data/ada
 In the far west between Solerødveien and Kimestadveien, in the woods between Kimestadveien and Raveien, and south of Dal,
 neither photo could be read. The woods there follow today's photo and are assumed.
 
+Between Lørge and Kimestad the detailed ground ends at x = −1560. East of it the woods are a simple shape.
+
 ## Not built
 
 - The farms Guttulfsrød and Skreppedal north of Skoppum are in Widerøe's photos, but lie outside the model.
+- A light spot in the woods at Kimestadveien 57 may be a third cabin. It is too unclear to be drawn.
 - A goods wagon that stood on the western track at Adal on the day of the photo in 1960 is not shown.
