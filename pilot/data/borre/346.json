@@ -1,0 +1,112 @@
+{
+  "id": "BORRE-346",
+  "title": "Langgrunnveien 18",
+  "facts": [
+    "Huset ligger med langsiden mot Langgrunnveien, omtrent 10,5 × 8,5 m, med et lavt tilbygg mot nord",
+    "Mot nordøst ligger et langt, smalt uthus med slakt tak på den andre siden av gårdsplassen",
+    "Innkjørselen går øst for huset. Tomta grenser mot jordene til Eik nordre"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Kartverkets adresseregister, høydedata og dagens kart: adresse, plass og høyde",
+    "Hortenleksikon, «Langgrunn veien», Jan Ingar Hansen, https://hortenleksikon.min-sky.org/artikkel/langgrunn-veien"
+  ],
+  "missing": [
+    "Når huset ble bygd, og hvem som bodde her i 1964",
+    "Vegger, farger, dører og vinduer er antatt. Ingen skråfoto vi har funnet viser huset"
+  ],
+  "basis": "map",
+  "colours": "Fargene på veggene er antatt. Takene er tegnet grå, siden flyfotoet er i svart-hvitt",
+  "address": "Langgrunnveien 18",
+  "property": "19/114",
+  "buildings": [
+    {
+      "box": [652.6, 980.9, 0.03, 10.6, 8.4, 4.9, 8.1],
+      "shape": "gable",
+      "wall": "#e6e2d6",
+      "roof": "#7d5347",
+      "base": 26.52,
+      "parts": {
+        "plinth": 0.55,
+        "plinthColour": "#b3aea4",
+        "chimneys": [[0.5, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -3.8,
+            "to": 1.5,
+            "out": 2.4,
+            "high": 3.6,
+            "low": 3,
+            "back": true
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.15, 1.4, 1.15, 1.3],
+          ["D", 0.5, 0.55, 0.95, 2.05],
+          ["F", 0.85, 1.4, 1.15, 1.3]
+        ],
+        "l-1": [
+          ["G", 0.25, 1.4, 2.2, 1.35],
+          ["F", 0.55, 1.4, 1.15, 1.3],
+          ["F", 0.82, 1.4, 1.15, 1.3],
+          ["K", 0.15, 0.12, 0.8, 0.4],
+          ["K", 0.5, 0.12, 0.8, 0.4]
+        ],
+        "g1": [
+          ["F", 0.27, 1.4, 1.15, 1.3],
+          ["F", 0.73, 1.4, 1.15, 1.3],
+          ["F", 0.35, 3.75, 1, 1.15],
+          ["F", 0.65, 3.75, 1, 1.15]
+        ],
+        "g-1": [
+          ["F", 0.27, 1.4, 1.15, 1.3],
+          ["F", 0.73, 1.4, 1.15, 1.3],
+          ["F", 0.35, 3.75, 1, 1.15],
+          ["F", 0.65, 3.75, 1, 1.15]
+        ]
+      }
+    },
+    {
+      "box": [659.9, 993.2, -0.13, 8.8, 4.4, 2.3, 3.2],
+      "shape": "gable",
+      "wall": "#8a5a48",
+      "roof": "#8b8781",
+      "base": 26.28,
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "wallKind": 1,
+        "boarded": true,
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.05, 2.3, 1.9],
+          ["D", 0.75, 0.05, 0.9, 1.9]
+        ],
+        "g1": [],
+        "g-1": [],
+        "l-1": []
+      }
+    }
+  ],
+  "garden": {
+    "bushes": [
+      ["fruit", 656, 973, 3],
+      ["bush", 662, 976, 1.8],
+      ["fruit", 665, 985, 3]
+    ],
+    "clear": [
+      [
+        [644, 969],
+        [669, 969],
+        [669, 1001],
+        [644, 1001]
+      ]
+    ]
+  }
+}
