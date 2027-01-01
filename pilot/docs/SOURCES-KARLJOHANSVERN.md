@@ -218,6 +218,12 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
 - The front to the south is from two photos: Widerøe 176046 (1967) shows four windows in the gabled bay to the west, and the
   photo by Jensens (2008) shows the eastern bay with three windows, the corner, the relief and the fence.
 
+## The barracks of 1952 and the crew barracks (KARLJOHANSVERN-057 and 058)
+
+- Both are measured in the aerial photo of 1964. The crew barracks west of the school are gone today, so their heights come
+  from the length of the shadow: the school beside them is 9.2 m to the eaves, which gives about 6.8 m.
+- Colours and windows are from Widerøe 179712 and 191466, which show the side towards the bay.
+
 ## The docks
 
 - **The large dock** was begun in the autumn of 1959 and was in use in the spring of 1962. It measures about 231 by 36 m in
