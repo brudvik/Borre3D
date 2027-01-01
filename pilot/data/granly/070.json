@@ -1,0 +1,80 @@
+{
+  "id": "GRANLY-070",
+  "title": "Tveitenveien 40A, blåhvit villa med valmtak",
+  "facts": [
+    "Blåhvit murvilla i to etasjer med lyst valmtak. Mot sør er det to balkonger ved siden av hverandre, og under dem to verandaer med blå solseil. Huset kan ha vært bygd for to familier",
+    "Tomta var nysådd plen i 1960"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002605_HULL1",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Tveitenveien 40A",
+  "property": "20/283",
+  "buildings": [
+    {
+      "box": [513.2, 1288.2, 0.077, 13.6, 9.8, 6, 8.2],
+      "shape": "hip",
+      "wall": "#dbe3e6",
+      "roof": "#a09e94",
+      "parts": {
+        "boarded": false,
+        "plinth": 0.7,
+        "chimneys": [[0, 0, "brick"]],
+        "fronts": {
+          "l1": {
+            "hasFeatures": true,
+            "awnings": [
+              [1.8, 5, 2.7, "#8fb0bf"],
+              [8.6, 11.8, 2.7, "#8fb0bf"]
+            ]
+          }
+        },
+        "wallKind": 5
+      },
+      "walls": {
+        "l1": [
+          ["A", 0.25, 3.2, 2.8, 1.1],
+          ["A", 0.75, 3.2, 2.8, 1.1],
+          ["G", 0.25, 3.9, 1.4, 1.3],
+          ["G", 0.75, 3.9, 1.4, 1.3],
+          ["G", 0.25, 1.1, 2, 1.4],
+          ["G", 0.75, 1.1, 2, 1.4]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["F", 0.2, 3.9, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1.15, 1.25],
+          ["F", 0.8, 3.9, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.38, 1.3, 0.8, 1.2],
+          ["F", 0.62, 1.3, 0.8, 1.2],
+          ["F", 0.5, 3.9, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.3, 3.9, 1.15, 1.25],
+          ["F", 0.7, 3.9, 1.15, 1.25]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "gone": [
+      [537.5, 1280.5],
+      [524.5, 1301.5]
+    ]
+  }
+}
