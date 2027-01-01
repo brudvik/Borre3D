@@ -275,6 +275,8 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
 - The jetty, the hut at its end, the boat, the lighter and each round thing on the grass are in the aerial photo of 1964.
 - Widerøe 176044 (8 June 1967) shows that the round things are mooring buoys, with the hole for the chain. It also gives the winch,
   the black hut, the brown shed, the white shed and the red hut. That the things of 1964 were buoys too is assumed.
+- A second lighter at a pale buoy lies 100 m further out in the photo of 1964. The dark fields on its deck are drawn as hatches,
+  which is assumed.
 
 ## The pond and the wall by the school (in the cards KARLJOHANSVERN-022 and 056)
 

@@ -1,7 +1,7 @@
 /**
  * @file The store of mooring buoys on the shore north of the Citadel, and the jetty with the black hut at its end.
  *
- * The buoys, the jetty, the lighter and the boat are measured in the aerial photo of 18 May 1964. What the round
+ * The buoys, the jetty and the boat are measured in the aerial photo of 18 May 1964. What the round
  * things are, and the colours, are in the colour photos Widerøe 176044 and 181761 of 1967. The houses are in
  * `data/karljohansvern/091.json`.
  */
@@ -10,10 +10,10 @@ import { createBuilder } from '../../core/builder.js';
 import { paint } from '../../core/materials.js';
 import { createRandom } from '../../core/random.js';
 import { groundHeight } from '../../core/terrain.js';
-import { SEA_LEVEL } from '../../ferry/berths.js';
 import { sharedTile } from '../../houses/house-types.js';
 import { moorBoats } from '../../landmarks/harbour-boats.js';
 import { layBar } from '../ships/ship-hull.js';
+import { layFlatLighters } from './flat-lighters.js';
 
 /** The corner that the buoys are measured from: metres east and north, and the direction in degrees. */
 const BUOY_FIELD = { at: [1836, 5148], degrees: 45 };
@@ -76,9 +76,6 @@ const BUOY_JETTY = {
   head: { at: [1920.4, 5195.4], half: [4.7, 3.1] },
   top: 1.75,
 };
-
-/** The flat lighter that lay outside the jetty: metres east and north, degrees, length and width. */
-const FLAT_LIGHTER = [1908.2, 5203.4, -9.8, 16, 5];
 
 /** The long, dark boat on the south side, as for buildBoat. */
 const BUOY_BOATS = [[1913.4, 5181.9, 34.6, 17, 7, 'cutter']];
@@ -261,30 +258,6 @@ function buildBuoyJetty() {
   moorBoats(parts, posts, [], BUOY_BOATS, []);
 }
 
-/** Lays the flat lighter of steel outside the jetty: rusty sides, a deck of planks, bollards and a hand winch. */
-function layFlatLighter() {
-  const [x, y, degrees, long, wide] = FLAT_LIGHTER;
-  const build = createBuilder(x, y, SEA_LEVEL, (degrees * Math.PI) / 180, sharedTile(x, y));
-  const { rust, iron, orange } = BUOY_LOOKS;
-  build.box(long - 2, 1.4, wide, rust, 0, -0.6, 0);
-  for (const e of [-1, 1]) {
-    // the ends slope in under the water
-    const end = new THREE.BoxGeometry(1.5, 0.75, wide);
-    build.add(end, rust, e * (long / 2 - 0.75), 0.42, 0, 0, 0, e * 0.12);
-    for (const Z of [-wide / 2 + 0.4, wide / 2 - 0.4]) {
-      build.add(new THREE.CylinderGeometry(0.12, 0.14, 0.5, 12), iron, e * (long / 2 - 1.6), 1, Z);
-      build.box(0.5, 0.08, 0.12, iron, e * (long / 2 - 1.6), 1.1, Z);
-    }
-  }
-  const count = Math.round((long - 1) / 0.25);
-  for (let i = 0; i < count; i++) {
-    const X = -long / 2 + 0.5 + (i + 0.5) * 0.25;
-    build.box(0.235, 0.06, wide - 0.12, BUOY_LOOKS.plank, X, 0.8, 0);
-  }
-  build.add(new THREE.CylinderGeometry(0.28, 0.28, 1, 16), orange, -long / 2 + 3, 1.3, 0, Math.PI / 2);
-  for (const Z of [-0.6, 0.6]) build.box(0.7, 0.75, 0.08, iron, -long / 2 + 3, 0.86, Z);
-}
-
 /**
  * Lays out the buoys, and builds the jetty.
  */
@@ -295,5 +268,5 @@ export function buildBuoyStore() {
   laySparsByStore();
   setShoreWinch();
   buildBuoyJetty();
-  layFlatLighter();
+  layFlatLighters();
 }
