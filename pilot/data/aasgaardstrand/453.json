@@ -1,0 +1,123 @@
+{
+  "id": "AASGAARDSTRAND-453",
+  "title": "Hvitt hus og rød låve ved Kirkeenga",
+  "facts": [
+    "Hvitt hus med rødt tegltak og en liten ark mot øst. Rett ved veien ligger et rødt uthus med tegltak og et lavt tilbygg mot nord",
+    "I 1960 lå åkeren helt inntil hagen. I 1963 begynte grustaket rett nord for huset",
+    "Husene er borte i dag, og det vokser skog på tomta"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002685",
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115600 og 115601",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage"
+  ],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når husene ble bygd, og når de ble revet",
+    "Veggene mot vest og nord. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [-868.9, -2944.9, 1.55, 11.6, 7.8, 3.5, 6.9],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#a0524a",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2,
+        "dormers": [
+          {
+            "at": 1.2,
+            "width": 2.4,
+            "sill": 3.6,
+            "eave": 5.2,
+            "ridge": 6.3,
+            "shape": "gable",
+            "features": [["F", 0.5, 4, 0.9, 1]]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -4.6,
+            "to": -2.4,
+            "out": 1.6,
+            "high": 2.9,
+            "low": 2.4,
+            "roof": "lean"
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.14, 1.3, 1.1, 1.3],
+          ["F", 0.38, 1.3, 1.1, 1.3],
+          ["F", 0.86, 1.3, 1.1, 1.3],
+          ["D", 0.62, 0.5, 0.95, 2.05, "#6a4a35"]
+        ],
+        "l-1": [
+          ["F", 0.14, 1.3, 1.1, 1.3],
+          ["F", 0.38, 1.3, 1.1, 1.3],
+          ["F", 0.62, 1.3, 1.1, 1.3],
+          ["F", 0.86, 1.3, 1.1, 1.3]
+        ],
+        "g1": [
+          ["F", 0.27, 1.3, 1.1, 1.3],
+          ["F", 0.73, 1.3, 1.1, 1.3],
+          ["F", 0.5, 3.9, 1, 1.15]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.3, 1.1, 1.3],
+          ["F", 0.72, 1.3, 1.1, 1.3],
+          ["F", 0.5, 4, 1, 1.2]
+        ]
+      }
+    },
+    {
+      "box": [-876.8, -2938.2, 0, 9.6, 6.2, 2.9, 5],
+      "shape": "gable",
+      "wall": "#8a3436",
+      "roof": "#96584f",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.1, 2.2, 2.1, "#6c2b2e"],
+          ["k", 0.75, 1.3, 0.7, 0.6, "#dedace"]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": [["D", 0.5, 0.1, 0.95, 2.05, "#6c2b2e"]]
+      }
+    },
+    {
+      "box": [-878, -2933.2, 0, 5.6, 3, 2, 2.6],
+      "shape": "lean",
+      "wall": "#8a3436",
+      "roof": "#c9c5bb",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ]
+}
