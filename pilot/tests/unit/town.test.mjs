@@ -30,7 +30,7 @@ const FOLDERS = {
   'pilot/data/moss': ['MOSS', [11000, 4000, 12500, 5500]],
   'pilot/data/nykirke': ['NYKIRKE', [-3310, 6070, -2750, 6470]],
   'pilot/data/semb': ['SEMB', [-1200, 1300, 200, 2700]],
-  'pilot/data/skoppum': ['SKOPPUM', [-3400, 0, -2100, 1600]],
+  'pilot/data/skoppum': ['SKOPPUM', [-3400, 0, -1100, 2700]],
 };
 
 const town = Object.entries(FOLDERS).flatMap(([folder, [prefix, area]]) =>
