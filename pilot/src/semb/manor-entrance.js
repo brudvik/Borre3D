@@ -25,6 +25,9 @@ export const FIGURE_STONE = paint('#e6e1d3', { kind: 5 });
 /** The lions and their pedestals are painted white. */
 const LION_WHITE = paint('#e9e6dc', { roughness: 0.75 });
 
+/** The same paint on the lions themselves, with dirt in the hollows. */
+const LION_COAT = paint('#e9e6dc', { roughness: 0.75, vertexColors: true });
+
 /** How far the lowest step is below the ground floor. */
 const STEPS_DOWN = 0.45;
 
@@ -181,7 +184,7 @@ function placeLions(build) {
     const X = MANOR_AXIS + e * (MANOR_PORTAL.half + 0.14);
     raiseLionPedestal(build, X, Z);
     const spot = [x + X * cos + Z * sin, y + X * sin - Z * cos, base + 0.33];
-    raiseFigure('semb-lion', spot, angle, 1, LION_WHITE, e < 0);
+    raiseFigure('semb-lion', spot, angle, 1, LION_COAT, e < 0);
     build.obstruct(X, Z, 0.45, 0.48);
   }
 }

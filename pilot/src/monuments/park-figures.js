@@ -19,7 +19,12 @@ const HOOF_STONE = paint('#a39c8e', { kind: STONE.granite, roughness: 0.95 });
 const NAME_PLATE = paint('#5a5340', { roughness: 0.5, metalness: 0.4 });
 
 /** Bronze of three years that children sit on: browner and more polished than the others. */
-const RIDDEN_BRONZE = paint('#78684a', { metalness: 0.3, roughness: 0.36 });
+const RIDDEN_BRONZE = paint('#6f5f42', {
+  metalness: 0.5,
+  roughness: 0.34,
+  envMapIntensity: 0.8,
+  vertexColors: true,
+});
 
 /** «Knelende hjort» by Ørnulf Bast: the hind on a low slab, with the plate of the bank at its knees. */
 function raiseHind() {

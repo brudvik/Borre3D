@@ -17,7 +17,12 @@ const FOUNTAIN_BASIN_STONE = paint('#a8a297', { kind: STONE.granite });
 const FOUNTAIN_DARK_STONE = paint('#43362f', { roughness: 0.5 });
 
 /** Wet bronze, darker than the statues that stand dry. */
-const FOUNTAIN_WET_BRONZE = paint('#443f33', { metalness: 0.4, roughness: 0.25 });
+const FOUNTAIN_WET_BRONZE = paint('#443f33', {
+  metalness: 0.5,
+  roughness: 0.25,
+  envMapIntensity: 0.9,
+  vertexColors: true,
+});
 
 /** Water in the basin. */
 const FOUNTAIN_BASIN_WATER = paint('#5f7f7c', { roughness: 0.06, envMapIntensity: 1.1 });

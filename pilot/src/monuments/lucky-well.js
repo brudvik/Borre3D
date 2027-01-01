@@ -23,7 +23,7 @@ const WELL_CARVING = paint('#70493a', { roughness: 0.8 });
 /** The grey-brown stone of the child, and of the slab and the step. */
 const WELL_GREY_STONE = paint('#77705c', { kind: STONE.granite, roughness: 0.9 });
 /** The same stone for the figure itself, without a grain that would hide the shapes. */
-const WELL_CHILD_STONE = paint('#6f6954', { roughness: 0.85 });
+const WELL_CHILD_STONE = paint('#6f6954', { roughness: 0.85, vertexColors: true });
 /** Water in the basin. */
 const WELL_WATER = paint('#40564f', { roughness: 0.07, envMapIntensity: 1.1 });
 
