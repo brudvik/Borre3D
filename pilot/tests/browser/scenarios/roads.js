@@ -143,6 +143,12 @@ export default async function ({ pilot, check }) {
     steinsnes3: 400, // most of it is sea
     karljohansvern6: 500, // the shore of Møringa and the sea
     karljohansvern7: 90, // the end of the road to Vealøs
+    oyene2: 50, // on the islands there are few roads, and none in the woods of Løvøya
+    oyene3: 0,
+    oyene6: 800,
+    oyene7: 550,
+    oyene9: 0,
+    oyene15: 500, // the road to Vealøs
     kanalen2: 500, // only the towpaths along the canal
     kanalen3: 0, // the bay west of the canal
   };

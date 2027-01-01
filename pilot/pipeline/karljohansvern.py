@@ -9,7 +9,7 @@ import numpy as np
 from .files import read_config, read_json, write_json
 from .land_photo import find_woods, hidden_by_houses, read_photo, tree_places, write_tile
 from .landscape_colour import paint_open_land
-from .langgrunn import _verges as make_verges
+from .langgrunn import make_verges
 from .navy_ground import navy_ground
 from .paths import DATA
 from .raster import Canvas, blur
@@ -46,12 +46,12 @@ def _tiles(config, heights, roads):
     return tiles
 
 
-def _paint_shore(colours, config, image, heights, sea):
+def paint_shore(colours, config, image, heights, sea, canvas=AREA):
     """Sand and stones along the water, and the seabed."""
     beach = ~sea & (heights < 1.3) & (blur(image, 1.5) > 138)
     share = blur(beach.astype("f4"), 1.2)[..., None] * .85
     colours = colours * (1 - share) + SAND * share
-    share = blur(AREA.draw_polygons(config["stony"]) / 255., 1.2)[..., None] * .8
+    share = blur(canvas.draw_polygons(config["stony"]) / 255., 1.2)[..., None] * .8
     tones = STONES + np.dstack([image - blur(image, 6), *[np.zeros_like(image)] * 2]) * .8
     colours = colours * (1 - share) + tones * share
     share = blur(sea.astype("f4"), 1.)[..., None]
@@ -99,7 +99,7 @@ def run():
     hidden = hidden_by_houses("karljohansvern", AREA, config["built"])
     woods = find_woods(image, config, hidden | sea, AREA)
     colours = paint_open_land(np.where(sea, 128, image), woods, hidden | sea, rng)
-    colours = _paint_shore(colours, config, image, heights, sea)
+    colours = paint_shore(colours, config, image, heights, sea)
     colours = cv2.resize(colours.astype("f4"), FINE.shape[::-1], interpolation=cv2.INTER_LINEAR)
     surfaces = {"concrete": ASPHALT, "gravel": GRAVEL}
     laid = [Road(name, line, width, surfaces[surface]) for name, line, width, surface in config["roads"]]

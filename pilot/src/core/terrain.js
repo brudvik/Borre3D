@@ -25,6 +25,9 @@ export const EAST = DATA.east;
 /** The coarse terrain around Solhøiden, north of the wide landscape. */
 export const HILL_COUNTRY = DATA['solhoiden-land'].around;
 
+/** The coarse terrain along the fjord north of the wide landscape: Nykirke, Falkensten and the islands. */
+export const NORTH_COAST = DATA['islands-land'].coast;
+
 /** Levelled gardens in Åsgårdstrand, from the files of the houses. */
 const LEVELLED = STANDING_HOUSES.flatMap(({ garden }) => garden?.level ?? []);
 
@@ -51,6 +54,7 @@ for (const g of [
   SCENE.wideTerrain,
   SCENE.aasgaardstrandTerrain,
   HILL_COUNTRY,
+  NORTH_COAST,
   ...SCENE.westTiles,
   EAST.town,
   EAST.shore,
@@ -73,12 +77,13 @@ const HIGHEST_WAVE = 35;
 function deepenFjord({ nx, ny, H }, hasBed) {
   const around = [-nx - 1, -nx, 1 - nx, -1, 1, nx - 1, nx, nx + 1];
   const isWater = Array.from(H, (height) => height <= HIGHEST_WAVE);
-  const inner = Array.from({ length: nx * (ny - 2) }, (_, k) => k + nx);
+  const isWet = (k) => isWater[k] ?? true; // north of the grid the fjord goes on
+  const inner = Array.from({ length: nx * (ny - 1) }, (_, k) => k);
   // one or two high points alone in the water are a boat or a wave
-  const lone = inner.filter((k) => !isWater[k] && around.filter((step) => !isWater[k + step]).length < 2);
+  const lone = inner.filter((k) => !isWater[k] && around.filter((step) => !isWet(k + step)).length < 2);
   for (const k of lone) isWater[k] = true;
   for (const k of hasBed ? lone : inner)
-    if (isWater[k] && around.every((step) => isWater[k + step])) H[k] = FJORD_BED;
+    if (isWater[k] && around.every((step) => isWet(k + step))) H[k] = FJORD_BED;
 }
 for (const grid of [SCENE.wideTerrain, SCENE.farTerrain]) deepenFjord(grid, false);
 deepenFjord(SCENE.aasgaardstrandTerrain, true);
@@ -228,6 +233,26 @@ export function insideWide(x, y, margin = 0) {
 }
 
 /**
+ * Is the point in the coarse terrain around Solhøiden?
+ *
+ * @param {number} x - metres east of the origin
+ * @param {number} y - metres north of the origin
+ * @param {number} [margin] - margin in metres
+ */
+export function insideHills(x, y, margin = 0) {
+  const { x0, y0, nx, ny, d } = HILL_COUNTRY;
+  return x < x0 + (nx - 1) * d - margin && y < y0 - margin && y > y0 - (ny - 1) * d;
+}
+
+/**
+ * The coarse terrain north of the wide landscape at a point.
+ *
+ * @param {number} x - metres east of the origin
+ * @param {number} y - metres north of the origin
+ */
+const northGrid = (x, y) => (insideHills(x, y) ? HILL_COUNTRY : NORTH_COAST);
+
+/**
  * The terrain on the other side of the fjord at a point.
  *
  * @param {number} x - metres east of the origin
@@ -250,7 +275,7 @@ export function groundHeight(x, y) {
   if (insideNear(x, y)) return sampleGrid(SCENE.nearTerrain, x, y);
   if (insidePark(x, y)) return sampleGrid(SCENE.parkTerrain, x, y);
   if (x > EAST.shore.x0) return sampleGrid(westTile(x, y) ?? eastGrid(x, y), x, y);
-  const north = y > SCENE.wideTerrain.y0 ? HILL_COUNTRY : SCENE.wideTerrain;
+  const north = y > SCENE.wideTerrain.y0 ? northGrid(x, y) : SCENE.wideTerrain;
   const wide = insideWide(x, y) ? north : SCENE.aasgaardstrandTerrain;
   return sampleGrid(westTile(x, y) ?? (insideFar(x, y) ? SCENE.farTerrain : wide), x, y);
 }

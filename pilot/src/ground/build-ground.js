@@ -34,6 +34,13 @@ const pictures = {};
 /** The whole tiles on the way to Skoppum and to Horten. The small, fine ones lie inside them. */
 const WEST = SCENE.westTiles.filter((tile) => !tile.fine);
 
+/** The first part of the names of the tiles that have yards of gravel, besides the roads. */
+const YARD_TILES =
+  'aasgaardstrand|skoppum|bastoy|semb|solhoiden|apenes|langgrunn|steinsnes|karljohansvern|oyene|folkeskolen';
+
+/** Finds those tiles. */
+const HAS_YARDS = new RegExp(`^(${YARD_TILES})\\d`);
+
 /**
  * Loads the pictures of the ground and the road masks.
  */
@@ -45,6 +52,7 @@ export async function loadGround() {
     'ground-far',
     'ground-wide',
     'ground-solhoiden-wide',
+    'ground-north-coast',
     'ground-aasgaardstrand-wide',
     'ground-moss-town',
     'ground-east',
@@ -119,10 +127,7 @@ export function buildGround() {
       isVillage,
       hasSetts: whole?.setts,
       hasRock: grid.isRock,
-      hasYards:
-        /^(aasgaardstrand|skoppum|bastoy|semb|solhoiden|apenes|langgrunn|steinsnes|karljohansvern|folkeskolen)\d/.test(
-          name,
-        ),
+      hasYards: HAS_YARDS.test(name),
       hasMeadows: name.startsWith('glenne'),
       cellars: isVillage ? villageCellars() : dugOutFloors(grid),
       lowerBy,
