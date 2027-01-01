@@ -1,0 +1,89 @@
+{
+  "id": "OYENE-046",
+  "title": "Huset sør for det lange magasinet",
+  "facts": [
+    "To sammenbygde deler med lyse, flate tak. En smal gang eller trapp går ut mot nordøst",
+    "Øya hørte til marinen og var stengt for folk flest. Her ble det lagret ammunisjon og arbeidet med sprengstoff"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "Wikipedia, «Mellomøya» (https://no.wikipedia.org/wiki/Mellom%C3%B8ya)"
+  ],
+  "missing": [
+    "Hva huset ble brukt til i 1964, og når det ble bygd",
+    "Vinduene og dørene. Flyfotoet viser bare taket"
+  ],
+  "basis": "photo",
+  "colours": "Lys puss og lyst tak. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [462.4, 6621.4, 0.6981, 12.6, 8.4, 3.2, 3.5],
+      "shape": "lean",
+      "wall": "#c9c4b6",
+      "roof": "#85867f",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 5,
+        "roofKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.14, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.5, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.86, 1.9, 0.9, 0.8, "#e2ddd0"]
+        ],
+        "l-1": [
+          ["T", 0.14, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.5, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.86, 1.9, 0.9, 0.8, "#e2ddd0"]
+        ],
+        "g1": [],
+        "g-1": [["L", 0.5, 0.05, 2.6, 2.5, "#4a2722"]],
+        "trim": "#e2ddd0"
+      }
+    },
+    {
+      "box": [457.6, 6626.6, 0.6981, 7, 4.4, 2.7, 3],
+      "shape": "lean",
+      "wall": "#c9c4b6",
+      "roof": "#85867f",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 5,
+        "roofKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [["T", 0.5, 1.9, 0.9, 0.8, "#e2ddd0"]],
+        "l-1": [["T", 0.5, 1.9, 0.9, 0.8, "#e2ddd0"]],
+        "g1": [],
+        "g-1": [["L", 0.5, 0.05, 1.848, 2.45, "#4a2722"]],
+        "trim": "#e2ddd0"
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [459.9, 6609.9],
+        [474.2, 6621.9],
+        [464.9, 6632.9],
+        [450.6, 6620.9]
+      ],
+      [
+        [456.0, 6618.4],
+        [465.9, 6626.8],
+        [459.2, 6634.8],
+        [449.3, 6626.4]
+      ]
+    ]
+  }
+}
