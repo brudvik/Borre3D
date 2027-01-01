@@ -23,7 +23,8 @@ const CHIMNEYS = {
  * Adds an annex on a long wall or a gable.
  *
  * `roof` is `lean` (falls from the house), `gable` (ridge out from the house), `flat`, or `deck`: a terrace
- * with a parapet, where `steps` go down in front, or `sideSteps` along the house to both sides. `open` leaves the front
+ * with a parapet, where `steps` go down in front, or `sideSteps` along the house to both sides. The colour of the
+ * `parapet` can be its own, and `"none"` leaves it out; `closed` goes round a corner. `open` leaves the front
  * out, as in a shed for carts, and `"posts"` leaves out the sides too. An open porch has a `floor`, a `rail` and
  * `stairs`, as in open-porches.js, and `skirt` is the colour of the boards below it.
  *
@@ -91,11 +92,23 @@ export function addAnnex(house, annex) {
     }
   } else if (roof == 'deck') {
     box(to - from, 0.12, out, paint('#a09c92'), middle, high - 0.05, out / 2);
-    const parapet = annex.parapet ? paint(annex.parapet, { kind: 2 }) : wall;
+    const isBare = annex.parapet == 'none',
+      parapet = annex.parapet && !isBare ? paint(annex.parapet, { kind: 2 }) : wall;
     // with steps, there is an opening in the middle of the parapet
     const gap = annex.steps ? 1.3 : annex.sideSteps ? annex.sideSteps * 2 : 0,
       piece = (to - from - gap) / 2;
-    for (const a of [from + piece / 2, to - piece / 2]) box(piece, 0.85, 0.09, parapet, a, high, out - 0.045);
+    if (!isBare) {
+      for (const a of [from + piece / 2, to - piece / 2])
+        box(piece, 0.85, 0.09, parapet, a, high, out - 0.045);
+      for (const a of [from + 0.045, to - 0.045]) box(0.09, 0.85, out, parapet, a, high, out / 2);
+      if (!gap) box(to - from + 0.08, 0.05, 0.16, trim, middle, high + 0.85, out - 0.045);
+      // where the terrace reaches past the corner of the house, `closed` gives it a parapet on that side too
+      for (const [a, b] of [
+        [from, -size / 2],
+        [size / 2, to],
+      ])
+        if (annex.closed && b - a > 0.2) box(b - a, 0.85, 0.09, parapet, (a + b) / 2, high, 0.045);
+    }
     if (annex.sideSteps) {
       const [X, , Z] = at(middle, 0, out + 0.6);
       const reach = annex.sideSteps + 1.5;
@@ -103,8 +116,6 @@ export function addAnnex(house, annex) {
       addDoubleStairs(house, box, { middle, out, high, landing: annex.sideSteps, ground });
     }
     if (annex.steps) addDoorSteps(house, wallSide, { width: gap + 0.2, top: high - 0.17, out });
-    for (const a of [from + 0.045, to - 0.045]) box(0.09, 0.85, out, parapet, a, high, out / 2);
-    if (!gap) box(to - from + 0.08, 0.05, 0.16, trim, middle, high + 0.85, out - 0.045);
   } else {
     const drop = (o * (high - low)) / out;
     build.face(

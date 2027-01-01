@@ -27,7 +27,7 @@ The last three may be left out.
 | `G2`          | double doors in the door colour                                                                       |
 | `X`           | hatch or panel in the given colour                                                                    |
 | `O`           | dark opening                                                                                          |
-| `A`, `R`      | balcony with railing, balcony with a boarded front                                                    |
+| `A`, `R`      | balcony with railing (the colour `iron`: dark, and without posts), balcony with a boarded front   |
 | `W`           | terrace with steps and a parasol                                                                      |
 
 ## house-parts.json
@@ -42,7 +42,7 @@ opposite side).
   its `dormers` from `buildings.json`.
 - `raised`: parts of the wall that go higher, up to `eave`, with a flatter roof
 - `annexes`: lower parts on the long wall (`face` is `l`) or the gable (`g`): `out`, `high` at the house, `low` in front, and
-  `roof`: `lean`, `gable`, `flat` or `deck` (a terrace with a parapet, and `steps` in
+  `roof`: `lean`, `gable`, `flat` or `deck` (a terrace with a parapet, unless `parapet` is `none`, and `steps` in
   front, or `sideSteps` to both sides: half the length of the landing between them). An open porch has `open`, a `floor`,
   a `rail` and `stairs` (-1 to the left, 1 to the right, 0 straight out), and `skirt` for the boards below it
 - `halfHip`: the share of the gable, from the ridge downwards, that a half-hipped roof cuts off, on a house or a wing

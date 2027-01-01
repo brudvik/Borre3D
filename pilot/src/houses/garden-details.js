@@ -13,6 +13,7 @@ import { groundHeight } from '../core/terrain.js';
 import { drawChalk } from '../outdoors/ground-lines.js';
 import { hangWashing } from '../outdoors/washing.js';
 import { buildSite } from './building-site.js';
+import { buildGardenSteps } from './garden-steps.js';
 import { layBareRock, raiseLatticeMast, raiseLightPost } from './hill-details.js';
 import { sharedTile } from './house-types.js';
 import { TOWN } from './town-records.js';
@@ -204,6 +205,7 @@ export function buildGardenDetails(garden) {
   garden.beds?.forEach(layBed);
   garden.benches?.forEach(placeGardenBench);
   garden.gateposts?.forEach(raiseGatepost);
+  garden.steps?.forEach(buildGardenSteps);
   garden.poles?.forEach(raiseTelephonePole);
   garden.masts?.forEach(raiseLatticeMast);
   garden.lightPosts?.forEach(raiseLightPost);
