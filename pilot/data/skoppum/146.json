@@ -1,0 +1,35 @@
+{
+  "id": "SKOPPUM-146",
+  "title": "Skuret på jordet ved Nordre Kjær",
+  "facts": [
+    "Et lite skur med svart papptak midt ute på jordet, der bekken svinger. En kjerrevei går hit fra Nordre Kjær",
+    "Målt opp på et loddrett flyfoto. Veggene er antatt"
+  ],
+  "sources": ["Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage"],
+  "missing": ["Hva skuret ble brukt til", "Når det ble bygd", "Vegger og dører. De er antatt"],
+  "basis": "map",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "buildings": [
+    {
+      "box": [-1585.9, 1258, -0.62, 6.1, 4.3, 2.3, 2.9],
+      "shape": "lean",
+      "wall": "#6f5b4c",
+      "roof": "#45413f",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.35, 0.05, 2.3, 2.1, "#5f554c"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ]
+}
