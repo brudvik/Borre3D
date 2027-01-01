@@ -43,7 +43,8 @@ def _photo(config):
     A piece of the wood is laid where the photo is missing, and where today's photo came in its place. At the mill, the
     coarser mosaic of the same photo takes the place of today's.
     """
-    fine, sharpest = (cv2.imdecode(np.fromfile(str(path), np.uint8), cv2.IMREAD_GRAYSCALE) for path in (PHOTO, SHARPEST))
+    fine, sharpest = (cv2.imdecode(np.fromfile(str(path), np.uint8), cv2.IMREAD_GRAYSCALE)
+                      for path in (PHOTO, SHARPEST))
     coarse = cv2.warpAffine(build_mosaic().image.astype("f4"),
                             np.array([[1 / PIXEL, 0, (FIELD.west - LANDSCAPE.west) / PIXEL],
                                       [0, 1 / PIXEL, (LANDSCAPE.north - FIELD.north) / PIXEL]]),
