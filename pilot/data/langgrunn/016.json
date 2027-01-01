@@ -1,11 +1,15 @@
 {
   "id": "LANGGRUNN-016",
   "title": "Østre lagerhall, Langgrunn",
-  "facts": ["Hallen står ikke på bildene fra 1947, men på flyfotoet fra 1964. Den står ennå"],
+  "facts": [
+    "Hallen står ikke på bildene fra 1947, men på flyfotoet fra 1964. Den står ennå",
+    "Den er ikke på det tyske kartet over artilleriarsenalet MAZA heller. Trolig er det Marinen som bygde den, mellom 1947 og 1962"
+  ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, takform, skygger og vei",
     "Skråfoto fra Widerøe, 1947 (Nasjonalbiblioteket, falt i det fri): skogen der hallen kom",
-    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)",
+    "Borreminne 2005, s. 37–42: Egil Bexrud, «MAZA», med tysk kart over anlegget og nøkkel til det (borreminne.com/article/287)"
   ],
   "missing": ["Når hallen kom, og hva som ble lagret her", "Vegger og farger er antatt"],
   "basis": "map",
