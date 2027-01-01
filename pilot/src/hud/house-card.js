@@ -128,23 +128,48 @@ function quayHeight(x, y, from) {
 }
 
 /**
- * Places the visitor in front of a house, where the view is clear, and shows its card.
+ * True for something long and narrow, like a dock or a jetty.
  *
- * @param {?Object} record - record from the data files
+ * @param {number[]} box - as in `boxes` of a record
  */
-export function goToHouse(record) {
-  if (record.name == 'toget') bringTrain();
-  if (record.name == 'bussen') bringBus();
-  if (record.name == 'ferga') bringFerry();
-  const [x0, y0, , length, width, base, height] = record.boxes[0];
+const isLong = ([, , , length, width]) =>
+  Math.max(length, width) >= 60 && Math.max(length, width) >= 3 * Math.min(length, width);
+
+/**
+ * How far it is from the middle of a house to its outside. Something long is measured the way one looks at it, and
+ * everything else as if it were round.
+ *
+ * @param {number[]} box - as in `boxes` of a record
+ * @param {number} direction - from the middle to the visitor, in radians
+ * @returns {number} metres
+ */
+function outsideOf(box, direction) {
+  const [, , angle, length, width] = box;
+  if (!isLong(box)) return Math.max(length, width) / 2;
+  const turn = direction - angle;
+  return Math.min(length / 2 / Math.abs(Math.cos(turn)), width / 2 / Math.abs(Math.sin(turn)));
+}
+
+/**
+ * Finds the best place to stand and look at a house.
+ *
+ * @param {number[]} box - as in `boxes` of a record
+ * @param {boolean} isClose - true to go up to the side of something long, and not only outside both its ends
+ * @returns {?number[]} how poor the view is, and the place in metres east and north
+ */
+function findViewpoint(box, isClose) {
+  const [x0, y0, , , , base, height] = box;
   let b = null;
   for (const m of [9, 14, 20, 28])
     for (let i = 0; i < 24; i++) {
       const a = (i / 24) * TAU,
-        R = Math.max(length, width) / 2 + m,
+        outside = isClose ? outsideOf(box, a) : Math.max(box[3], box[4]) / 2,
+        R = outside + m,
         p = x0 + Math.cos(a) * R,
         q = y0 + Math.sin(a) * R;
       if (!insideDetailed(p, q, 6) || quayHeight(p, q, base) < 0.6 || !isFree(p, q)) continue;
+      // not on the floor of a dock, which lies deep below the quay
+      if ((floorAt(p, q, quayHeight(p, q, base)) ?? Infinity) < quayHeight(p, q, base) - 3) continue;
       // the best a place can get here, and how much may be in the way before a place found earlier is better
       const least = m * 0.35 + Math.abs(R - Math.max(12, height * 2.1)) * 0.3;
       const most = b ? (b[0] - least) / 10 : Infinity;
@@ -158,13 +183,27 @@ export function goToHouse(record) {
       for (let u = 0.02; u < 0.96 && sp < most; u += 0.5 / R) {
         const X = p + (x0 - p) * u,
           Y = q + (y0 - q) * u;
-        if (Math.hypot(X - x0, Y - y0) < Math.max(length, width) / 2 + 1) break;
+        if (Math.hypot(X - x0, Y - y0) < outside + 1) break;
         if (quayHeight(X, Y, base) > eye + (base + height * 0.5 - eye) * u - 0.2) sp += 1; // a bank hides the house
         for (const e of [-1.1, -0.4, 0.4, 1.1]) if (!isFree(X + vx * e, Y + vy * e)) sp += 0.5;
       }
       const v = sp * 10 + least;
       if (!b || v < b[0]) b = [v, p, q];
     }
+  return b;
+}
+
+/**
+ * Places the visitor in front of a house, where the view is clear, and shows its card.
+ *
+ * @param {?Object} record - record from the data files
+ */
+export function goToHouse(record) {
+  if (record.name == 'toget') bringTrain();
+  if (record.name == 'bussen') bringBus();
+  if (record.name == 'ferga') bringFerry();
+  const [x0, y0, , , , base, height] = record.boxes[0];
+  const b = findViewpoint(record.boxes[0], true) ?? findViewpoint(record.boxes[0], false);
   if (b) {
     if (state.photoMode) showPhoto(false);
     state.orbiting = false;
@@ -179,7 +218,10 @@ export function goToHouse(record) {
     const highest = Math.max(0.3, Math.atan2(base + 1 - eye, away));
     // and a small thing at the foot of a slope is looked down on
     const lowest = height < 4 ? -0.6 : -0.32;
-    state.pitch = Math.max(lowest, Math.min(highest, Math.atan2(base + height * 0.5 - eye, away)));
+    const middle = base + height * 0.5;
+    // the middle of a ship in a dock lies below the quay, so look at what rises over it
+    const aim = isLong(record.boxes[0]) ? Math.max(middle, Math.min(base + height - 1, eye - 0.5)) : middle;
+    state.pitch = Math.max(lowest, Math.min(highest, Math.atan2(aim - eye, away)));
     markPlaceButton();
   }
   selectHouse(record);
