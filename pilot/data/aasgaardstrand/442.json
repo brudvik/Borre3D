@@ -1,0 +1,148 @@
+{
+  "id": "AASGAARDSTRAND-442",
+  "title": "Hus med melkerampe ved Raveien 363",
+  "facts": [
+    "Hus med stor kjøkkenhage bak, et lite uthus og et lengre uthus i hjørnet mot jordet. En liten bu sto helt ute i veikanten. Den kan ha vært en melkerampe der meieribilen hentet spann",
+    "Husene er målt opp på loddrette flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets stedsnavnregister: navnet Ytre Kjær"
+  ],
+  "missing": ["Hvem som bodde der i 1964", "Når husene ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "basis": "map",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "buildings": [
+    {
+      "box": [-1411.4, -3359.4, -0.03, 14.4, 10, 3.4, 7.0],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#8d8a85",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [
+          [-2.6, 0, "brick"],
+          [3, 0, "brick"]
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.12, 1.2, 1, 1.3],
+          ["F", 0.38, 1.2, 1, 1.3],
+          ["F", 0.62, 1.2, 1, 1.3],
+          ["D", 0.88, 0.4, 0.95, 2.05, "#8a5a3a"]
+        ],
+        "l-1": [
+          ["F", 0.12, 1.2, 1, 1.3],
+          ["F", 0.62, 1.2, 1, 1.3]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1, 1.3],
+          ["F", 0.7, 1.2, 1, 1.3],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1, 1.3],
+          ["F", 0.72, 1.2, 1, 1.3],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-1429.6, -3355.6, 0, 7.6, 5.8, 2.6, 4.5],
+      "shape": "gable",
+      "wall": "#8a3436",
+      "roof": "#96705f",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.55, 0.05, 1, 2.05, "#6c2b2e"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-1429, -3389, 1.52, 13.6, 8, 2.9, 5.5],
+      "shape": "gable",
+      "wall": "#8a3436",
+      "roof": "#8d8a85",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.35, 0.05, 2.3, 2.1, "#6c2b2e"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-1400.4, -3383.6, 1.5, 5.4, 2.4, 2.1, 2.5],
+      "shape": "lean",
+      "wall": "#857a6c",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isBare": true,
+      "parts": {
+        "plinth": 0.9,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["O", 0.5, 0.9, 3, 1]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "beds": [
+      [
+        [
+          [-1441, -3364],
+          [-1441, -3377]
+        ],
+        1.6
+      ],
+      [
+        [
+          [-1436, -3364],
+          [-1436, -3377]
+        ],
+        1.6
+      ],
+      [
+        [
+          [-1431, -3364],
+          [-1431, -3377]
+        ],
+        1.6
+      ]
+    ]
+  },
+  "replaces": [
+    [-1411.3, -3361.9],
+    [-1429.2, -3355.7],
+    [-1428.2, -3388.4]
+  ]
+}
