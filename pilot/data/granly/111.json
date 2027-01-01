@@ -2,9 +2,11 @@
   "id": "GRANLY-111",
   "title": "Borreveien 79, hus med stor hage ved Borreveien",
   "facts": [
-    "Hus med lyst tak ved gården på vestsiden av Borreveien. En garasje og et lite uthus ligger bak det, innerst i hagen"
+    "Hus med lyst tak ved gården på vestsiden av Borreveien. En garasje og to små uthus ligger bak det, innerst i hagen",
+    "Tomta er gnr. 20, bnr. 28. Den var en egen gård fra 1848 til 1918, da Hans Johan Hansen Eik kjøpte den og la jorda til Eik"
   ],
   "sources": [
+    "Borre bygdebok, 1954, s. 451",
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
     "Kartverkets adresseregister: dagens adresse"
   ],
@@ -81,9 +83,31 @@
         "g1": [["L", 0.5, 0.05, 2.4, 2, "#8d877a"]],
         "g-1": []
       }
+    },
+    {
+      "box": [277.4, 1202.2, 0.03, 6.6, 6, 2.4, 2.8],
+      "shape": "flat",
+      "wall": "#cfcbc0",
+      "roof": "#bdbab0",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.25,
+        "chimneys": [],
+        "plainGables": true,
+        "boarded": true
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [["L", 0.5, 0.1, 2.2, 2]],
+        "g-1": []
+      }
     }
   ],
-  "replaces": [[282.7, 1189.3]],
+  "replaces": [
+    [282.7, 1189.3],
+    [279, 1199]
+  ],
   "garden": {
     "gone": [[324.5, 1192.5]]
   }
