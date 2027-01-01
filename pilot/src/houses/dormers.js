@@ -4,7 +4,7 @@
 import { paint } from '../core/materials.js';
 import { addFeature } from './wall-features.js';
 import { roofInset } from './wall-geometry.js';
-import { addWingSlope } from './wings.js';
+import { addWingSlope, slopeOf } from './wings.js';
 
 /** How far the flat or leaning roof of a dormer reaches outside its walls, in metres. */
 const DORMER_OVERHANG = 0.2;
@@ -15,7 +15,8 @@ const DORMER_OVERHANG = 0.2;
  * @param {Object} house - measurements and materials of the house
  * @param {Object} dormer - `at` is metres to the right of the middle of the wall seen from outside, `width` the
  *   width, `sill` the height where its front meets the roof, `eave` and `ridge` heights above the ground floor,
- *   `face` the wall, `g` for the end of a hipped roof, `shape` gable, or lean for a roof that falls towards the front,
+ *   `face` the wall, `g` for the end of a hipped roof, `shape` gable, arch for a round gable, or lean for a roof that
+ *   falls towards the front,
  *   `back` for the side without the photo
  */
 export function addDormer(house, dormer) {
@@ -35,13 +36,21 @@ export function addDormer(house, dormer) {
         ? [side * (length / 2 + o), Y, -side * (middle + a)]
         : [side * (middle + a), Y, side * (halfWidth + o)],
     isLean = shape == 'lean',
-    top = isLean ? [] : [at(0, ridge, out)];
+    outline = isLean ? [] : slopeOf({ shape, eave, ridge }, half),
+    // the front above its eaves, from the right over the top to the left
+    top = [
+      ...outline.slice(1),
+      ...outline
+        .slice(1, -1)
+        .reverse()
+        .map(([a, Y]) => [-a, Y]),
+    ];
   build.face(
     wallMat,
     at(-half, sill, out),
     at(half, sill, out),
     at(half, eave, out),
-    ...top,
+    ...top.map(([a, Y]) => at(a, Y, out)),
     at(-half, eave, out),
   );
   for (const e of [-1, 1]) {
@@ -55,10 +64,7 @@ export function addDormer(house, dormer) {
     if (!isLean)
       addWingSlope(build, {
         ...{ e, at, out, half, behind, roofMat, boards },
-        outline: [
-          [half, eave],
-          [0, ridge],
-        ],
+        outline,
         isHip: false,
       });
   }

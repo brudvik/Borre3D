@@ -12,14 +12,23 @@ const SIDE_OVERHANG = 0.35;
 /** How far the roof of a wing reaches in front of its wall, in metres. */
 export const FRONT_OVERHANG = 0.42;
 
+/** How many flat pieces make half of a round gable. */
+const ARCH_STEPS = 6;
+
 /**
- * The outline of the front of a wing, as distance from the middle and height, from the eaves to the ridge.
+ * The outline of the front of a wing or a dormer, as distance from the middle and height, from the eaves to the ridge.
+ * The roof of an `arch` is a half circle, or flatter.
  *
  * @param {Object} wing - from house-parts.json
  * @param {number} half - half the width of the wing
  */
-function slopeOf({ shape, eave, ridge }, half) {
+export function slopeOf({ shape, eave, ridge }, half) {
   const knee = [half * 0.82, eave + (ridge - eave) * 0.57];
+  if (shape == 'arch')
+    return Array.from({ length: ARCH_STEPS + 1 }, (_, i) => {
+      const turn = ((i / ARCH_STEPS) * Math.PI) / 2;
+      return [half * Math.cos(turn), eave + (ridge - eave) * Math.sin(turn)];
+    });
   return shape == 'gambrel'
     ? [[half, eave], knee, [0, ridge]]
     : [
@@ -161,8 +170,10 @@ function wingCut(share, [[half, eave], [, ridge]]) {
 export function addWingSlope(build, { e, at, outline, out, isHip, half, behind, roofMat, boards, halfHip }) {
   const [[a0, y0], [a1, y1]] = outline,
     reach = isHip ? SIDE_OVERHANG : FRONT_OVERHANG,
-    low = y0 - (SIDE_OVERHANG * (y1 - y0)) / (a0 - a1),
-    line = [[a0 + SIDE_OVERHANG, low], ...outline.slice(1)];
+    steepness = (y1 - y0) / (a0 - a1),
+    // a round gable is nearly upright at its foot, and has no eaves that reach out
+    foot = steepness > 3 ? [a0 + 0.06, y0] : [a0 + SIDE_OVERHANG, y0 - SIDE_OVERHANG * steepness],
+    line = [foot, ...outline.slice(1)];
   const cut = halfHip ? wingCut(halfHip, outline) : [0, y1];
   for (let i = 0; i < line.length - 1; i++) {
     const [[a, Y], [b, H]] = [line[i], line[i + 1]];

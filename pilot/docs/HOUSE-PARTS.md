@@ -37,7 +37,8 @@ measured from the middle of the wall, from left to right as seen from outside, o
 opposite side).
 
 - `wings`: parts with a gable of their own, with `eave` and `ridge`, how far `out` they stand, and their own `features` as
-  in `facades.json`, with positions along the wing. `shape` is `gable`, `gambrel` or `hip`. A house without `wings` gets
+  in `facades.json`, with positions along the wing. `shape` is `gable`, `gambrel`, `arch` (a round
+  gable) or `hip`. A house without `wings` gets
   its `dormers` from `buildings.json`.
 - `raised`: parts of the wall that go higher, up to `eave`, with a flatter roof
 - `annexes`: lower parts on the long wall (`face` is `l`) or the gable (`g`): `out`, `high` at the house, `low` in front, and
@@ -48,7 +49,7 @@ opposite side).
 - `lower`: the lower part of the walls when it is not like the upper: `to` which height, `colour` and `kind` of surface.
   With `ends`, metres from the middle with `g1` as positive, it covers only a part of the house, and there may be a list
 - `knee`: a broken roof, `[metres in from the wall, height]` of the line where the steep part ends, for `gable` and `hip`
-- `dormers`: small houses on the roof; `face` is `g` for the end of a hipped roof
+- `dormers`: small houses on the roof, with `shape` `gable`, `arch` or `lean`; `face` is `g` for the end of a hipped roof
 - `chimneys`: `[to the right, towards the viewer, kind]`, where the kind is `brick`, `white`, `dark` or `zinc`. Without
   a list the chimneys are assumed.
 - `uneven`: a ridge that is not above the middle: metres it is moved towards `l1`, and the height of the eaves on `l-1`
