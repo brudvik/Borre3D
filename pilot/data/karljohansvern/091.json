@@ -1,0 +1,112 @@
+{
+  "id": "KARLJOHANSVERN-091",
+  "title": "Bøyelageret ved stranda nord for Citadellet",
+  "facts": [
+    "De store, runde tingene i gresset er fortøyningsbøyer. De er så høye som et menneske, og skip kunne ligge fast i dem ute på fjorden",
+    "Bøyene ble tatt på land her. Et fargebilde fra 1967 viser dem rustne, oransje, røde og grå, med hull midt i til kjettingen",
+    "Fra stranda gikk det en smal brygge på peler omtrent 50 meter ut. Ytterst sto en svart bu med hvite vinduer",
+    "På flyfotoet ligger en 18 meter lang båt på sørsiden av brygga, og en flat lekter utenfor",
+    "Der brygga begynte, sto et stort, rustent spill. Ved stranda lå også et hvitt skur og en liten, rød bu"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): brygga, båtene, buene og hvor hver bøye lå",
+    "Skråfoto i farger fra Widerøe, 8. juni 1967 (Nasjonalbiblioteket, falt i det fri), nr. 176044: bøyene, spillet, buene og fargene",
+    "Skråfoto i farger fra Widerøe, 7. september 1967 (Nasjonalbiblioteket, falt i det fri), nr. 181761: brygga og bøyene"
+  ],
+  "missing": [
+    "At det var bøyer også i 1964, er antatt. Flyfotoet viser runde og avlange ting på de samme stedene",
+    "Hva slags båt og lekter det var, og hvem som brukte dem",
+    "Hva som lå under presenningen ved det store lageret"
+  ],
+  "basis": "photo",
+  "colours": "Rust, oransje og grått. Svart, hvitt og rødt på buene, som på fargebildene fra 1967",
+  "buildings": [
+    {
+      "box": [1920.7, 5196.3, 1.5708, 7.4, 3.9, 2.3, 3.2],
+      "shape": "gable",
+      "wall": "#3a3534",
+      "roof": "#8a8d84",
+      "isBare": true,
+      "isOutbuilding": true,
+      "base": 1.77,
+      "parts": {
+        "chimneys": [[2.4, 0, "zinc"]],
+        "wallKind": 1,
+        "deep": 0,
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.36, 0.9, 1, 1.1, "#efece2"],
+          ["T", 0.78, 0.9, 0.6, 0.6, "#efece2"]
+        ],
+        "l-1": [["T", 0.5, 0.9, 1, 1.1, "#efece2"]],
+        "g1": [],
+        "g-1": [["D", 0.3, 0.05, 0.95, 2, "#efece2"]],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [1868.5, 5148.7, 0.7854, 5.8, 3.9, 2.2, 2.9],
+      "shape": "gable",
+      "wall": "#54443a",
+      "roof": "#8b8c85",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [["L", 0.5, 0.05, 1.8, 1.9, "#463830"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [1846.9, 5179.3, 0.7854, 6, 4.6, 2, 2.6],
+      "shape": "lean",
+      "wall": "#efece2",
+      "roof": "#a9a79d",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.25, 0.1, 0.9, 1.8, "#8a8375"],
+          ["T", 0.7, 0.9, 0.9, 0.8, "#efece2"]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [1849.9, 5183.9, 0.7854, 4.2, 3.4, 2.1, 2.9],
+      "shape": "gable",
+      "wall": "#8e3a34",
+      "roof": "#8f9089",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [["D", 0.5, 0.1, 0.9, 1.9, "#e9e5d8"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    }
+  ]
+}

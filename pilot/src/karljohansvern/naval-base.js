@@ -29,6 +29,7 @@ import { buildFloatingDocks } from './ships/floating-docks.js';
 import { buildNavyShips } from './ships/navy-ships.js';
 import { buildTankers } from './ships/tankers.js';
 import { buildLaboratoryFront } from './white-house.js';
+import { buildBuoyStore } from './yard/buoy-store.js';
 import { buildYardCranes } from './yard/cranes.js';
 import { dressWorkshops } from './yard/workshops.js';
 import { laySteelStores } from './yard/steel-store.js';
@@ -70,6 +71,7 @@ export function buildNavalBase() {
   dressWorkshops();
   furnishYardSquare();
   laySteelStores();
+  buildBuoyStore();
   buildYardCranes(parts);
   const ships = new Map();
   buildFloatingDocks(ships);
