@@ -1,0 +1,258 @@
+{
+  "id": "ADAL-065",
+  "title": "Søndre Bergan",
+  "facts": [
+    "Låven er 35 meter lang, og taket er lagt i to omganger, så midt på ser man en skjøt. Under takskjegget er det en rad hvite luker",
+    "Våningshuset er høyt og mørkt med hvite vinduer. Det ligger innunder store trær på østsiden, sammen med et stabbur",
+    "Foran står et rødt uthus med to hvite vinduer i gavlen. Widerøe tok bildet fra sør i september 1947"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1956 (Nasjonalbiblioteket, falt i det fri), nr. BK-4525",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets stedsnavnregister: navnet Søndre Bergan",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Hvem som drev gården i 1964", "Når husene ble bygd", "Veggene mot nord. De er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Adalsveien 62B",
+  "property": "52/11",
+  "buildings": [
+    {
+      "box": [-2513.4, -1683.4, 0.04, 35.4, 13.4, 4.8, 9.2],
+      "shape": "gable",
+      "wall": "#7d4f45",
+      "roof": "#a08a7e",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[-9, 0, "white"]],
+        "wings": [
+          {
+            "from": 1,
+            "to": 6,
+            "out": 3,
+            "eave": 4.8,
+            "ridge": 8,
+            "features": [["L", 0.5, 0.1, 3, 3, "#5f3a34"]],
+            "back": true
+          }
+        ],
+        "boarded": true
+      },
+      "walls": {
+        "l1": [
+          ["k", 0.47, 3.7, 0.9, 0.7, "#e6e2d6"],
+          ["k", 0.545, 3.7, 0.9, 0.7, "#e6e2d6"],
+          ["k", 0.62, 3.7, 0.9, 0.7, "#e6e2d6"],
+          ["k", 0.695, 3.7, 0.9, 0.7, "#e6e2d6"],
+          ["k", 0.77, 3.7, 0.9, 0.7, "#e6e2d6"],
+          ["k", 0.845, 3.7, 0.9, 0.7, "#e6e2d6"],
+          ["k", 0.92, 3.7, 0.9, 0.7, "#e6e2d6"],
+          ["k", 0.56, 1.2, 1.4, 1.2, "#e6e2d6"],
+          ["L", 0.2, 0.1, 3, 3, "#5f3a34"]
+        ],
+        "l-1": [
+          ["L", 0.25, 0.1, 3.4, 3.4, "#5f3a34"],
+          ["L", 0.75, 0.1, 3.4, 3.4, "#5f3a34"]
+        ],
+        "g1": [
+          ["k", 0.6, 4.4, 0.8, 1, "#e6e2d6"],
+          ["L", 0.35, 0.1, 3, 3, "#5f3a34"]
+        ],
+        "g-1": [["L", 0.5, 0.1, 3.2, 3.2, "#5f3a34"]]
+      }
+    },
+    {
+      "box": [-2483.4, -1690, 0.05, 15.4, 8.6, 4.8, 7.8],
+      "shape": "gable",
+      "wall": "#4f3f39",
+      "roof": "#8a6a5c",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [
+          [3, 0, "brick"],
+          [-3, 0, "brick"]
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.15, 1.2, 1, 1.3],
+          ["F", 0.3, 1.2, 1, 1.3],
+          ["F", 0.7, 1.2, 1, 1.3],
+          ["F", 0.85, 1.2, 1, 1.3],
+          ["D", 0.5, 0.5, 0.95, 2.05, "#eae7dc"],
+          ["F", 0.15, 3.5, 1, 1.2],
+          ["F", 0.3, 3.5, 1, 1.2],
+          ["F", 0.7, 3.5, 1, 1.2],
+          ["F", 0.85, 3.5, 1, 1.2]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.2, 1.15, 1.25],
+          ["F", 0.5, 1.2, 1.15, 1.25],
+          ["F", 0.8, 1.2, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.28, 1.2, 1.15, 1.25],
+          ["F", 0.72, 1.2, 1.15, 1.25],
+          ["F", 0.28, 3.6, 1, 1.2],
+          ["F", 0.72, 3.6, 1, 1.2],
+          ["F", 0.5, 5.6, 0.7, 1]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1.15, 1.25],
+          ["F", 0.72, 1.2, 1.15, 1.25],
+          ["F", 0.28, 3.6, 1, 1.2],
+          ["F", 0.72, 3.6, 1, 1.2]
+        ]
+      }
+    },
+    {
+      "box": [-2473, -1685.4, 0.05, 6.4, 6, 3.4, 5.6],
+      "shape": "gable",
+      "wall": "#4f3f39",
+      "roof": "#8a6a5c",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.6,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["D", 0.5, 0.6, 1, 2.05, "#3f322e"]],
+        "l-1": [],
+        "g1": [["k", 0.5, 3.6, 0.7, 0.8, "#e6e2d6"]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-2498.4, -1738.4, 1.82, 12.4, 7.4, 2.9, 5.2],
+      "shape": "gable",
+      "wall": "#8a3436",
+      "roof": "#a59a92",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.6,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["L", 0.5, 0.1, 2.6, 2.4, "#6c2b2e"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": [
+          ["k", 0.38, 1.1, 1, 1.3, "#eae7dc"],
+          ["k", 0.66, 1.1, 1, 1.3, "#eae7dc"]
+        ]
+      }
+    },
+    {
+      "box": [-2474.6, -1670.8, 1.57, 8, 5.4, 2.6, 4.4],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#dcdad2",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.35, 0.05, 2.3, 2.1, "#8b8a84"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-2528.6, -1660.6, 1.5, 11, 5, 2.4, 4.0],
+      "shape": "gable",
+      "wall": "#857a6c",
+      "roof": "#b9b6ab",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.39, 0.05, 1, 2.05, "#5f554c"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-2440.6, -1674, 1.7, 11.6, 8, 2.7, 5.3],
+      "shape": "gable",
+      "wall": "#857a6c",
+      "roof": "#b9b6ab",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.35, 0.05, 2.3, 2.1, "#5f554c"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-2490.6, -1664.6, 0.1, 6.4, 4.6, 2.4, 3.9],
+      "shape": "gable",
+      "wall": "#857a6c",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.57, 0.05, 1, 2.05, "#5f554c"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", -2521, -1697, 9],
+      ["broadleaf", -2513, -1699, 8],
+      ["broadleaf", -2503, -1698, 9],
+      ["birch", -2494, -1700, 11],
+      ["broadleaf", -2491, -1705, 11],
+      ["broadleaf", -2536, -1702, 9],
+      ["apple", -2507, -1704, 5],
+      ["broadleaf", -2466, -1700, 13],
+      ["broadleaf", -2461, -1690, 14],
+      ["broadleaf", -2530, -1716, 7]
+    ]
+  }
+}
