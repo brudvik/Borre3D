@@ -1,0 +1,65 @@
+{
+  "id": "HORTEN-599",
+  "title": "Parkveien 26, nytt, stort hus",
+  "from": "1964-05-18",
+  "facts": [
+    "På fotoet fra 1960 var det så vidt begynt på grunnmuren her, og stabler av bord lå klare ved veien",
+    "I flyfotoet fra 1964 står huset ferdig, stort og med lyst tak",
+    "Målt i flyfotoet er huset omtrent 14,0 x 9,4 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002489: tomta før huset kom",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Akkurat når huset ble bygd. Datoen på kortet er dagen for flyfotoet, som er det første som viser det",
+    "Vegger, vinduer, farger og høyder. Bare taket sees på flyfotoet, resten er antatt etter nabohusene"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Parkveien 26",
+  "property": "19/225",
+  "buildings": [
+    {
+      "box": [1219.5, 1801.5, 0.994, 14, 9.4, 3.5, 5.5],
+      "shape": "gable",
+      "wall": "#e6e2d6",
+      "roof": "#c3c0b4",
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[0.8, -0.3, "brick"]],
+        "boarded": true
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.24, 1.0, 2.2, 1.35],
+          ["F", 0.56, 1.15, 1.15, 1.2],
+          ["F", 0.84, 1.15, 1.15, 1.2]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.15, 1.1, 1.2],
+          ["D", 0.5, 0.25, 0.95, 2.05],
+          ["F", 0.8, 1.15, 1.1, 1.2]
+        ],
+        "g1": [
+          ["F", 0.3, 1.15, 1.1, 1.2],
+          ["F", 0.72, 1.15, 1.1, 1.2]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.15, 1.1, 1.2],
+          ["F", 0.72, 1.15, 1.1, 1.2]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "isNew": true
+  },
+  "replaces": [
+    [1219.5, 1802.4],
+    [1201.2, 1832.3],
+    [1229.5, 1778.3]
+  ]
+}
