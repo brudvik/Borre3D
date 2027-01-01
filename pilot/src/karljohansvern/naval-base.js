@@ -7,6 +7,7 @@ import { buildNavyOffices } from './administration.js';
 import { buildBarracks } from './barracks/barracks.js';
 import { buildCitadel } from './citadel/citadel.js';
 import { buildDrillHall } from './drill-hall/drill-hall.js';
+import { buildHangars } from './hangars/hangars.js';
 import { buildNavySchool } from './school/school.js';
 import { buildSchoolJetties } from './school-jetties.js';
 import { buildBoatHarbour } from './boat-harbour.js';
@@ -33,6 +34,7 @@ export function buildNavalBase() {
   buildYardGate();
   buildDrillHall();
   buildNavySchool();
+  buildHangars();
   buildMagazines();
   const parts = new Map();
   buildNavyQuays(parts);

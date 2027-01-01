@@ -1,0 +1,53 @@
+{
+  "id": "KARLJOHANSVERN-060",
+  "title": "Sørhangaren, Horten Flyfabrikk",
+  "facts": [
+    "Hangaren kom i 1939. Den har buet tak, glass over de store dørene og en fløy av teglstein i to etasjer",
+    "Horten Flyfabrikk var i full drift i 1964. Marinens hovedverft overtok den 1. oktober 1965, og da arbeidet 270 mann her",
+    "Under taket hang «Start» fra 1912, det første flyet i Norge. Det hang her fra 1962 til 1966",
+    "Fabrikken overhalte Sikorsky H-19, helikopteret du ser på golvet",
+    "Under krigen var det bygd liksomhus på taket, så hangaren skulle se ut som noe annet fra lufta",
+    "Du kan gå inn gjennom porten som står åpen"
+  ],
+  "sources": [
+    "Borreminne 1993, s. 11–26, «Flyfabrikken i Horten» (https://www.borreminne.com/article/86-flyfabrikken-i-horten): årene, flyene, arbeidet og «Start»",
+    "Skråfoto i farger fra Widerøe, 1969 (Nasjonalbiblioteket, falt i det fri), nr. 191466: fargene, takene og vinduene",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder"
+  ],
+  "missing": [
+    "Bilder av salen. Fagverket, fargene, lampene, verktøyet og hvor flyene sto er antatt",
+    "Fargene på helikoptrene. De er antatt",
+    "Baksiden mot øst. Den er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Rødgul teglstein, hvite porter og grått tak, som på fargebildet fra 1969",
+  "buildings": [
+    {
+      "box": [
+        2222,
+        5261,
+        1.398,
+        42,
+        32,
+        8.6,
+        15.9
+      ],
+      "shape": "gable",
+      "wall": "#ad7c5c",
+      "roof": "#77756d",
+      "drawn": true,
+      "walkIn": true,
+      "parts": {
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    }
+  ]
+}

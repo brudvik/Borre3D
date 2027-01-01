@@ -229,6 +229,14 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
 - Jetties and boats are measured one by one in the aerial photo of 18 May 1964: eighteen on the water and eight on land.
 - The kinds of boats and their colours are assumed after Widerøe 179712 and 191466.
 
+## The hangars at Møringa (KARLJOHANSVERN-060 and 061)
+
+Horten Flyfabrikk was at work until the yard took it over on 1 October 1965 (Borreminne 1993, pp. 11–26). The hangars are
+from 1939 (south) and 1942 (north). Their arches, wings and heights are from the laser model: a span of 42 m, 8.6 m to
+the spring and 15.9 m to the crown. The fronts are from Widerøe 191466 (1969). «Start» hung in the southern hangar from
+1962 to 1966, and H-19 and Albatross were overhauled here. Their measures are those of the types. Nobody has found a
+picture of the inside, so the steel, the tools and where the aircraft stood are assumed.
+
 ## The docks
 
 - **The large dock** was begun in the autumn of 1959 and was in use in the spring of 1962. It measures about 231 by 36 m in
