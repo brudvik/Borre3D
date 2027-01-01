@@ -1,0 +1,118 @@
+{
+  "id": "SKOPPUM-141",
+  "title": "Olsmyra",
+  "facts": [
+    "Olsmyra er et lite bruk i en lysning i granskogen vest for jernbanen, med hvitt hus, grå låve og steinete mark omkring",
+    "På bildet fra 1947 rager låvetaket over trærne bak tunet på Almen. I 1956 ses den hvite gavlen på huset så vidt i bildekanten",
+    "Et gjerde av stein går langs kanten av lysningen nord for huset"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1947 (Nasjonalbiblioteket, falt i det fri), nr. BK-4513",
+    "Skråfoto fra Widerøe, 17. september 1956 (Nasjonalbiblioteket, falt i det fri), nr. 104669 og 104654",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets stedsnavnregister: navnet Olsmyra",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når husene ble bygd",
+    "Veggene som ikke synes på bildene. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Nykirkeveien 393",
+  "property": "67/2",
+  "buildings": [
+    {
+      "box": [-2736, 2182.6, -0.52, 14.5, 8.2, 3.4, 6.4],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#b9a79a",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[1.5, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.12, 1.2, 1, 1.3],
+          ["F", 0.62, 1.2, 1, 1.3],
+          ["F", 0.88, 1.2, 1, 1.3],
+          ["D", 0.38, 0.4, 0.95, 2.05, "#7a3a34"]
+        ],
+        "l-1": [
+          ["F", 0.12, 1.2, 1, 1.3],
+          ["F", 0.62, 1.2, 1, 1.3]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.2, 1.35],
+          ["F", 0.72, 1.2, 1.2, 1.35],
+          ["F", 0.45, 4.2, 1.1, 1.35]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1, 1.3],
+          ["F", 0.72, 1.2, 1, 1.3],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-2765.7, 2187.6, 1.91, 16.5, 9.6, 4.4, 8.4],
+      "shape": "gable",
+      "wall": "#7d6a58",
+      "roof": "#a59a8c",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "annexes": [
+          {
+            "face": "g",
+            "from": -4.6,
+            "to": 0.4,
+            "out": 4.4,
+            "high": 3.4,
+            "low": 2.6,
+            "roof": "lean"
+          }
+        ],
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["L", 0.5, 0.1, 3.2, 3.2, "#5f554c"]],
+        "l-1": [
+          ["L", 0.43, 0.1, 3.2, 3.2, "#5f554c"],
+          ["k", 0.1, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.2, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.85, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ],
+        "g1": [
+          ["k", 0.5, 5.8, 0.8, 1, "#e6e2d6"],
+          ["L", 0.5, 0.1, 2.8, 2.9, "#5f554c"]
+        ],
+        "g-1": [["k", 0.5, 5.6, 0.9, 1, "#4a423b"]]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [-2727.5, 2193],
+          [-2718, 2199],
+          [-2706, 2203]
+        ],
+        "stone",
+        0.8
+      ]
+    ],
+    "trees": [
+      ["spruce", -2728, 2207, 14],
+      ["spruce", -2751, 2206, 13],
+      ["birch", -2745.5, 2203.5, 11]
+    ]
+  }
+}
