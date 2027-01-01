@@ -1,0 +1,86 @@
+{
+  "id": "ADAL-083",
+  "title": "Lite hus alene i skogen",
+  "facts": [
+    "Et lite hus ved skogsveien sør for Lørge, og en hytte lenger øst. Begge ligger helt alene",
+    "Husene er målt opp på loddrette flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+  ],
+  "sources": ["Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage"],
+  "missing": ["Hvem som bodde der i 1964", "Når husene ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "basis": "map",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "buildings": [
+    {
+      "box": [-2014, -639, 0, 8, 6, 2.8, 5.0],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#8f6657",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0.1, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.25, 1.2, 0.95, 1.25],
+          ["F", 0.75, 1.2, 0.95, 1.25],
+          ["D", 0.5, 0.4, 0.95, 2.05, "#5f6b62"]
+        ],
+        "l-1": [
+          ["F", 0.25, 1.2, 0.95, 1.25],
+          ["F", 0.75, 1.2, 0.95, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 0.95, 1.25],
+          ["F", 0.7, 1.2, 0.95, 1.25],
+          ["F", 0.5, 3.3, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 0.95, 1.25],
+          ["F", 0.72, 1.2, 0.95, 1.25],
+          ["F", 0.5, 3.3, 0.95, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-1716, -637, 1.45, 10.6, 6.6, 2.8, 5.2],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#dcdad2",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0.1, 0, "white"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 1.2, 1, 1.3],
+          ["F", 0.5, 1.2, 1, 1.3],
+          ["D", 0.83, 0.4, 0.95, 2.05, "#8a5a3a"]
+        ],
+        "l-1": [
+          ["F", 0.17, 1.2, 1, 1.3],
+          ["F", 0.83, 1.2, 1, 1.3]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1, 1.3],
+          ["F", 0.7, 1.2, 1, 1.3],
+          ["F", 0.5, 3.3, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1, 1.3],
+          ["F", 0.72, 1.2, 1, 1.3],
+          ["F", 0.5, 3.3, 0.95, 1.25]
+        ]
+      }
+    }
+  ],
+  "replaces": [
+    [-2014, -639],
+    [-1716, -637]
+  ]
+}
