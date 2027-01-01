@@ -1,0 +1,113 @@
+{
+  "id": "KARLJOHANSVERN-086",
+  "title": "Garasjen langs Nedre vei",
+  "facts": [
+    "En lang, lav garasje av rød murstein, med lyse pilastre og et lyst bånd under taket",
+    "Mot Nedre vei har den bare små vinduer med sprosser, høyt oppe på veggen",
+    "Den nordlige delen er bredest og har valmtak. Den sørlige delen er lavere, med et tak som skrår ned mot plassen",
+    "Garasjen stenger plassen ved Magasin A av fra veien. Plassen kalles Garasjetorget i planene fra 2015"
+  ],
+  "sources": [
+    "Foto fra 2007 av Jensens, «Karljohansvern garasje» (Wikimedia Commons, falt i det fri): veggen mot Nedre vei, vinduene og taket",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder",
+    "Horten kommune og Forsvarsbygg, områdeplan for Karljohansvern 2015 (https://horten.kommune.no/_f/p24/i2a4226a3-5fc1-433b-b8f6-a0813a496127/planbeskrivelse-omraderegulering-karljohansvern-2015.pdf): navnet Garasjetorget"
+  ],
+  "missing": [
+    "Når garasjen ble bygd, og hvilke biler som sto her",
+    "Portene mot plassen. De synes ikke på noe bilde vi har, og er antatt",
+    "Fargen på taket i 1964. Taksteinen på fotoet fra 2007 er svart og blank, og kan være nyere"
+  ],
+  "basis": "photo",
+  "colours": "Rød murstein, lys gul puss og mørkt tak. Takfargen er antatt",
+  "buildings": [
+    {
+      "box": [2084.8, 4795.0, 1.5376, 27.5, 10.8, 3.65, 7.1],
+      "shape": "hip",
+      "wall": "#8a4a3c",
+      "roof": "#5d5148",
+      "base": 5,
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 6,
+        "plinth": 0.2,
+        "plinthColour": "#8b867c",
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [
+          ["K", 0.05, 1.75, 0.85, 0.72, "#8f958c"],
+          ["K", 0.15, 1.75, 1.25, 0.72, "#8f958c"],
+          ["K", 0.25, 1.75, 0.85, 0.72, "#8f958c"],
+          ["K", 0.35, 1.75, 1.25, 0.72, "#8f958c"],
+          ["K", 0.45, 1.75, 0.85, 0.72, "#8f958c"],
+          ["K", 0.55, 1.75, 1.25, 0.72, "#8f958c"],
+          ["K", 0.65, 1.75, 0.85, 0.72, "#8f958c"],
+          ["K", 0.75, 1.75, 1.25, 0.72, "#8f958c"],
+          ["K", 0.85, 1.75, 0.85, 0.72, "#8f958c"],
+          ["K", 0.95, 1.75, 1.25, 0.72, "#8f958c"]
+        ],
+        "l-1": [
+          ["L", 0.09, 0.05, 2.9, 2.7, "#6b7468"],
+          ["L", 0.227, 0.05, 2.9, 2.7, "#6b7468"],
+          ["L", 0.363, 0.05, 2.9, 2.7, "#6b7468"],
+          ["L", 0.5, 0.05, 2.9, 2.7, "#6b7468"],
+          ["L", 0.637, 0.05, 2.9, 2.7, "#6b7468"],
+          ["L", 0.773, 0.05, 2.9, 2.7, "#6b7468"],
+          ["L", 0.91, 0.05, 2.9, 2.7, "#6b7468"]
+        ],
+        "g1": [
+          ["K", 0.35, 1.75, 1, 0.72, "#8f958c"],
+          ["K", 0.65, 1.75, 1, 0.72, "#8f958c"]
+        ],
+        "g-1": [],
+        "trim": "#cdbb8d"
+      }
+    },
+    {
+      "box": [2084.5, 4763.7, 1.5376, 34.6, 8, 2.95, 4.6],
+      "shape": "lean",
+      "wall": "#8a4a3c",
+      "roof": "#5d5148",
+      "base": 4.95,
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 6,
+        "plinth": 0.2,
+        "plinthColour": "#8b867c",
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [
+          ["L", 0.07, 0.05, 2.8, 2.5, "#6b7468"],
+          ["L", 0.178, 0.05, 2.8, 2.5, "#6b7468"],
+          ["L", 0.285, 0.05, 2.8, 2.5, "#6b7468"],
+          ["L", 0.393, 0.05, 2.8, 2.5, "#6b7468"],
+          ["L", 0.5, 0.05, 2.8, 2.5, "#6b7468"],
+          ["L", 0.608, 0.05, 2.8, 2.5, "#6b7468"],
+          ["L", 0.715, 0.05, 2.8, 2.5, "#6b7468"],
+          ["L", 0.823, 0.05, 2.8, 2.5, "#6b7468"],
+          ["L", 0.93, 0.05, 2.8, 2.5, "#6b7468"]
+        ],
+        "g1": [],
+        "g-1": [],
+        "trim": "#cdbb8d"
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["linden", 2094.2, 4806, 7],
+      ["linden", 2094.2, 4795, 7.5],
+      ["linden", 2094.2, 4784, 7],
+      ["linden", 2094.2, 4772, 7.5],
+      ["linden", 2094.2, 4760, 7],
+      ["linden", 2094.2, 4750, 7.5]
+    ]
+  }
+}

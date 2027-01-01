@@ -267,6 +267,14 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
 - Measured by the laser model (the eastern half is under trees) and the aerial photo of 1964. Pale walls, a brown roof and two
   windows in each storey to the road are in Widerøe 176046 from 1967. No written source was found.
 
+## The garage along Nedre vei (KARLJOHANSVERN-086)
+
+- The roofs are measured by the laser model: a hipped roof of 27.5 by 10.8 m in the north, and a roof that rises from the yard to the
+  road in the south. The pilasters are drawn in `src/karljohansvern/long-garage.js`. The aerial photo of 1964 shows the same outline.
+- The wall to the road is drawn after the photo by Jensens of 2007. The ivy and the young trees in it are left out. The large
+  crowns along the road are on the aerial photo.
+- No source was found for the year or the use. The gates to the yard are assumed.
+
 ## The docks
 
 - **The large dock** was begun in the autumn of 1959 and was in use in the spring of 1962. It measures about 231 by 36 m in
