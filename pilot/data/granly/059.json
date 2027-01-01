@@ -1,0 +1,72 @@
+{
+  "id": "GRANLY-059",
+  "title": "Tveitenveien 39, gult hus med høy, hvit grunnmur",
+  "facts": [
+    "Okergult hus med teglrødt tak på en høy, hvit grunnmur. Under stua er det en brun kjellerdør ut mot hagen",
+    "I 1960 var hele hagen nysådd jord, avgrenset av en lav, støpt kant"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002590 og 002604",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Tveitenveien 39",
+  "property": "20/309",
+  "buildings": [
+    {
+      "box": [463, 1429, 1.65, 11.8, 9.4, 4.3, 6.9],
+      "shape": "gable",
+      "wall": "#c9a23c",
+      "roof": "#b06a5c",
+      "parts": {
+        "plinth": 1.4,
+        "chimneys": [[-1.6, 0.1, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.1, 0.1, 1.1, 1.9, "#7a4326"],
+          ["k", 0.45, 0.6, 0.7, 0.45],
+          ["k", 0.72, 0.6, 0.7, 0.45],
+          ["G", 0.28, 2, 1.8, 1.3],
+          ["G", 0.74, 2, 1.3, 1.3]
+        ],
+        "l-1": [
+          ["F", 0.2, 2, 1.15, 1.25],
+          ["F", 0.8, 2, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 2, 1.15, 1.25],
+          ["D", 0.65, 1.3, 0.95, 2.05, "#7a4326"]
+        ],
+        "g-1": [
+          ["G", 0.7, 2, 1.4, 1.3],
+          ["k", 0.5, 4.8, 0.7, 0.8],
+          ["k", 0.25, 0.6, 0.7, 0.45],
+          ["k", 0.65, 0.6, 0.7, 0.45]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [475.4, 1436.6],
+          [477.6, 1410.4],
+          [452, 1409]
+        ],
+        "masonry",
+        0.35
+      ]
+    ]
+  }
+}
