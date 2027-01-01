@@ -1,0 +1,96 @@
+{
+  "id": "AASGAARDSTRAND-416",
+  "title": "Okergult og hvitt hus i skogkanten",
+  "facts": [
+    "Høyt hus med rosa tak. Nede er veggene hvite, og oppe er det okergult panel og balkong mot øst. Et lavere tilbygg står i nordenden",
+    "I juli 1960 var det nytt, og det lå bare jord og stein rundt. Det var det siste huset mot granskogen. Alle husene sør for det kom senere"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002688",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Odins vei 4",
+  "property": "2/155",
+  "buildings": [
+    {
+      "box": [-912.4, -3457.6, 1.29, 14, 9.4, 5.7, 8.4],
+      "shape": "gable",
+      "wall": "#b8862f",
+      "roof": "#b98780",
+      "parts": {
+        "plinth": 0.8,
+        "lower": {
+          "to": 3.1,
+          "colour": "#e8e6de",
+          "kind": 5
+        },
+        "chimneys": [
+          [-1.6, 0, "brick"],
+          [4, 0, "zinc"]
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["A", 0.24, 3.3, 3, 1.1],
+          ["F", 0.14, 3.8, 0.9, 1.2],
+          ["F", 0.26, 3.8, 0.9, 1.2],
+          ["F", 0.52, 3.8, 0.9, 1.2],
+          ["G", 0.2, 1.2, 1.6, 1.35],
+          ["F", 0.47, 1.2, 1.15, 1.25],
+          ["K", 0.1, -0.1, 0.7, 0.35],
+          ["K", 0.3, -0.1, 0.7, 0.35],
+          ["K", 0.55, -0.1, 0.7, 0.35],
+          ["K", 0.8, -0.1, 0.7, 0.35]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["F", 0.2, 3.9, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1.15, 1.25],
+          ["F", 0.8, 3.9, 1.15, 1.25]
+        ],
+        "g1": [["F", 0.5, 3.9, 1.15, 1.25]],
+        "g-1": [
+          ["F", 0.3, 1.2, 1.15, 1.25],
+          ["D", 0.7, 0.5, 1, 2.1, "#d0b878"],
+          ["F", 0.3, 3.9, 1.15, 1.25],
+          ["F", 0.7, 3.9, 1.15, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-909.6, -3447.4, 1.29, 6.6, 5.8, 4, 5.9],
+      "shape": "gable",
+      "wall": "#e9e8e0",
+      "roof": "#b98780",
+      "parts": {
+        "boarded": false,
+        "plinth": 0.3,
+        "chimneys": [],
+        "wallKind": 5
+      },
+      "walls": {
+        "l1": [["G", 0.5, 2.2, 2, 1]],
+        "l-1": [["F", 0.5, 1.35, 1.15, 1.25]],
+        "g1": [["L", 0.5, 0.1, 2.4, 2.1, "#cfccc0"]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "site": {
+      "heaps": [[-916, -3468, 0.2, 7, 3, 0.7]]
+    }
+  }
+}
