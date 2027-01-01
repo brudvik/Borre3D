@@ -1,0 +1,96 @@
+{
+  "id": "HORTEN-501",
+  "title": "Foldenveien 2, langt og smalt hus i to gulfarger",
+  "facts": [
+    "Langt, smalt og lavt hus med oker og gule vegger, nesten flatt tak og røde vindusrammer",
+    "Et gult bygg på påler er satt inntil gavlen mot vest",
+    "Målt i fotoene er huset omtrent 8,2 x 3,9 m, og mønet ligger 3,9 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002492",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Foldenveien 2",
+  "property": "20/286",
+  "buildings": [
+    {
+      "box": [1121.6, 1946.0, 1.025, 8.2, 3.9, 3.12, 3.86],
+      "shape": "gable",
+      "wall": "#896436",
+      "roof": "#aca397",
+      "parts": {
+        "plinth": 0.8,
+        "plinthColour": "#d6d2c6",
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.255, 1.71, 1.42, 0.97],
+          ["F", 0.733, 1.84, 1.38, 0.94],
+          ["K", 0.2, 0.33, 0.97, 0.27, "#8e3040"],
+          ["K", 0.791, 0.51, 0.51, 0.31, "#8e3040"]
+        ],
+        "l-1": [
+          ["F", 0.745, 1.71, 1.42, 0.97],
+          ["F", 0.267, 1.84, 1.38, 0.94],
+          ["K", 0.8, 0.33, 0.97, 0.27, "#8e3040"],
+          ["K", 0.209, 0.51, 0.51, 0.31, "#8e3040"],
+          ["D", 0.5, 0.25, 0.95, 2.05]
+        ],
+        "g-1": [],
+        "g1": []
+      }
+    },
+    {
+      "box": [1118.7, 1941.3, 1.025, 2.8, 3.4, 2.5, 2.7],
+      "shape": "gable",
+      "wall": "#d9b85c",
+      "roof": "#b4b1a6",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["X", 0.3, 1.2, 0.9, 0.6, "#8e3040"]]
+      }
+    },
+    {
+      "box": [1123.7, 1950.4, 1.025, 1.6, 3.2, 3.0, 3.3],
+      "shape": "gable",
+      "wall": "#b07f33",
+      "roof": "#a86f70",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {}
+    }
+  ],
+  "garden": {
+    "trees": [["appleInBloom", 1123.6, 1956.4, 4.5]],
+    "clear": [
+      [
+        [1104.6, 1929.0],
+        [1138.6, 1929.0],
+        [1138.6, 1963.0],
+        [1104.6, 1963.0]
+      ]
+    ],
+    "bushes": [
+      ["bush", 1099.7, 1956.1, 1.6],
+      ["bush", 1101.3, 1957.8, 1.6],
+      ["bush", 1102.8, 1959.6, 1.6]
+    ]
+  },
+  "replaces": [[1120.6, 1943.5]]
+}
