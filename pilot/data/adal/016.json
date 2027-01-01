@@ -1,0 +1,105 @@
+{
+  "id": "ADAL-016",
+  "title": "Hvitt hus med smale vinduer i to etasjer",
+  "facts": [
+    "Hvitt hus i to etasjer på nordsiden av veien mellom Ra og Dal. Gavlen mot sør har to vinduer i hver etasje, og mot innkjørselen er det en liten inngang med tak",
+    "Garasjen innerst på tomta er hvit med lyst tak. En rekke nyplantede trær følger innkjørselen"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002690",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset i 1964",
+    "Når huset ble bygd",
+    "Veggene som ikke sees på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Solerødveien 50",
+  "property": "5/17",
+  "buildings": [
+    {
+      "box": [-1826.4, -2598.6, 1.5, 9.8, 8.6, 4.9, 7.7],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#d3cdb8",
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[0, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": 0.4,
+            "to": 3,
+            "out": 1.5,
+            "high": 2.9,
+            "low": 2.7,
+            "roof": "flat",
+            "open": "posts"
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.66, 0.5, 0.95, 2.05, "#8a7a5a"],
+          ["F", 0.2, 1.3, 1.15, 1.25],
+          ["F", 0.9, 1.3, 1.15, 1.25],
+          ["F", 0.3, 3.9, 0.9, 0.8]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.3, 1, 1.3],
+          ["F", 0.72, 1.3, 1, 1.3],
+          ["F", 0.28, 3.9, 1.15, 1.25],
+          ["F", 0.72, 3.9, 1.15, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-1817.4, -2581.6, 0.05, 8, 6.2, 2.6, 4.2],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#dcd8ca",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.2,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.05, 2.4, 2.1, "#b9b5a8"],
+          ["D", 0.75, 0.05, 0.95, 2.05, "#8a3436"]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [-1816.4, -2590],
+          [-1813.4, -2625]
+        ],
+        0.9,
+        0.9
+      ]
+    ]
+  }
+}
