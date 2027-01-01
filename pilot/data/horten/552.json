@@ -1,0 +1,94 @@
+{
+  "id": "HORTEN-552",
+  "title": "Parkveien 6B, hvitt hus med hagestue",
+  "facts": [
+    "Hvitt trehus med mørkt tegltak. Taket er trukket ned over en hagestue med fire høye vinduer på rad",
+    "En stripete markise var felt ut over det ene vinduet, og røde hagestoler sto på plenen",
+    "Flaggstangen har rød fot, og foran den vokste et stort blodtre",
+    "Målt i fotoene er huset omtrent 8,8 x 9,0 m, og mønet ligger 8,0 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002487",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Parkveien 6B",
+  "property": "19/46",
+  "buildings": [
+    {
+      "box": [1369.4, 2044.7, 1.033, 8.8, 9.0, 3.97, 7.96],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#6e5f5f",
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [[0.24, 0.0, "white"]],
+        "dormers": [
+          {
+            "at": -0.03,
+            "width": 3.26,
+            "sill": 4.29,
+            "eave": 5.03,
+            "ridge": 7.71,
+            "shape": "lean",
+            "features": [
+              ["k", 0.32, 4.53, 0.92, 0.31],
+              ["k", 0.67, 4.44, 1.0, 0.38]
+            ]
+          }
+        ],
+        "plinthColour": "#8d8880"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.827, 0.78, 1.7, 1.5],
+          ["G", 0.247, 0.96, 1.69, 0.98],
+          ["G", 0.442, 0.94, 1.42, 0.99],
+          ["F", 0.601, 0.9, 0.83, 1.01]
+        ],
+        "l-1": [
+          ["T", 0.173, 0.78, 1.7, 1.5],
+          ["G", 0.753, 0.96, 1.69, 0.98],
+          ["D", 0.5, 0.25, 0.95, 2.05]
+        ],
+        "g-1": [
+          ["G", 0.58, 1.03, 3.2, 1.75, "#3f3a36"],
+          ["F", 0.227, 3.36, 1.25, 1.5],
+          ["F", 0.566, 3.4, 1.25, 1.5]
+        ],
+        "g1": [
+          ["G", 0.42, 1.03, 3.2, 1.75, "#3f3a36"],
+          ["F", 0.773, 3.36, 1.25, 1.5],
+          ["F", 0.434, 3.4, 1.25, 1.5]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 1374.3, 2025.3, 7],
+      ["appleInBloom", 1376.4, 2046.8, 6],
+      ["appleInBloom", 1381.6, 2035.9, 5],
+      ["broadleaf", 1363.8, 2063.4, 9],
+      ["broadleaf", 1340.5, 2069.6, 8],
+      ["broadleaf", 1346.7, 2077.6, 8]
+    ],
+    "clear": [
+      [
+        [1352.4, 2027.7],
+        [1386.4, 2027.7],
+        [1386.4, 2061.7],
+        [1352.4, 2061.7]
+      ]
+    ],
+    "flagpoles": [[1367.2, 2032.3, 10]]
+  },
+  "replaces": [[1368.1, 2042.0]]
+}
