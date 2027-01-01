@@ -1,0 +1,115 @@
+{
+  "id": "AASGAARDSTRAND-466",
+  "title": "Hus og hytter ved stranda sør for byen",
+  "facts": [
+    "Et langt hus med mønet mot sjøen, og to mindre bygninger på rad ved siden av. Plassen mellom dem var sand eller grus",
+    "To av bygningene står her fremdeles, og er målt med laser. Den minste er borte",
+    "Husene er målt opp på loddrette flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse og tak",
+    "Kartverkets laserhøyder fra vår tid: mønet og veggene på husene som fremdeles står"
+  ],
+  "missing": [
+    "Om husene ble brukt hele året",
+    "Når husene ble bygd",
+    "Vegger, vinduer og farger. De er antatt"
+  ],
+  "basis": "map",
+  "colours": "Fargene er antatt",
+  "buildings": [
+    {
+      "box": [917.3, -4506.6, -1.24, 13, 7.6, 3.2, 5.8],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#c9c5bb",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[1, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.14, 1.3, 1.1, 1.3],
+          ["F", 0.38, 1.3, 1.1, 1.3],
+          ["F", 0.86, 1.3, 1.1, 1.3],
+          ["D", 0.62, 0.5, 0.95, 2.05, "#6a4a35"]
+        ],
+        "l-1": [
+          ["F", 0.14, 1.3, 1.1, 1.3],
+          ["F", 0.38, 1.3, 1.1, 1.3],
+          ["F", 0.62, 1.3, 1.1, 1.3],
+          ["F", 0.86, 1.3, 1.1, 1.3]
+        ],
+        "g1": [
+          ["F", 0.27, 1.3, 1.1, 1.3],
+          ["F", 0.73, 1.3, 1.1, 1.3],
+          ["F", 0.5, 3.6, 1, 1.15]
+        ],
+        "g-1": [
+          ["F", 0.27, 1.3, 1.1, 1.3],
+          ["F", 0.73, 1.3, 1.1, 1.3],
+          ["F", 0.5, 3.6, 1, 1.15]
+        ]
+      }
+    },
+    {
+      "box": [902.3, -4504.2, 0.33, 11.6, 6.2, 2.6, 4.9],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#c9c5bb",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.3,
+        "chimneys": [],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.14, 1.3, 1.1, 1.3],
+          ["F", 0.86, 1.3, 1.1, 1.3],
+          ["D", 0.5, 0.3, 0.95, 2.05, "#6a4a35"]
+        ],
+        "l-1": [
+          ["F", 0.14, 1.3, 1.1, 1.3],
+          ["F", 0.5, 1.3, 1.1, 1.3],
+          ["F", 0.86, 1.3, 1.1, 1.3]
+        ],
+        "g1": [
+          ["F", 0.5, 1.3, 1.1, 1.3],
+          ["F", 0.5, 3.0, 1, 1.15]
+        ],
+        "g-1": [
+          ["F", 0.5, 1.3, 1.1, 1.3],
+          ["F", 0.5, 3.0, 1, 1.15]
+        ]
+      }
+    },
+    {
+      "box": [894, -4505.8, 0.3, 6, 5.2, 2.4, 3],
+      "shape": "lean",
+      "wall": "#eceae2",
+      "roof": "#dcdad2",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [
+          ["D", 0.3, 0.1, 0.95, 2.05, "#6f6a64"],
+          ["F", 0.7, 1.2, 1, 0.9]
+        ],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "replaces": [[893, -4506]]
+}
