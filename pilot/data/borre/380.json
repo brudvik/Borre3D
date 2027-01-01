@@ -1,0 +1,74 @@
+{
+  "id": "BORRE-380",
+  "title": "Nytt hus øst på Mastebakke",
+  "facts": [
+    "Et hus og et uthus med lyse tak i skogkanten øst på Mastebakke. Bakken rundt var bar jord i 1960, så huset var trolig nytt",
+    "Dette var begynnelsen på rekka med hus som i dag heter Mastebakke"
+  ],
+  "sources": [
+    "Loddrett flyfoto sommeren 1960, prosjekt Nøtterøy - Tjøme 1960 (©norgeibilder.no): plass, størrelse, tak og den bare jorda",
+    "Kartverkets laserhøyder fra vår tid: høyden på husene, som står ennå"
+  ],
+  "missing": ["Hvilket år huset ble bygd", "Bilder fra siden. Vegger, vinduer, dører og farger er antatt"],
+  "basis": "map",
+  "colours": "Flyfotoet er svart-hvitt. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [-143.5, -1202.3, 1.57, 9.5, 8, 3.3, 5.6],
+      "shape": "gable",
+      "wall": "#e3d9b8",
+      "roof": "#cfccc2",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": [[0, 0, "brick"]]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.25, 1.15, 1, 1.35],
+          ["T", 0.75, 1.15, 1, 1.35]
+        ],
+        "l-1": [
+          ["G", 0.28, 1, 2, 1.4],
+          ["D", 0.6, 0.45, 1, 2.1, "#6b4a3a"],
+          ["T", 0.85, 1.15, 1, 1.35]
+        ],
+        "g1": [["T", 0.5, 1.15, 1, 1.35]],
+        "g-1": [
+          ["T", 0.3, 1.15, 1, 1.35],
+          ["T", 0.7, 1.15, 1, 1.35]
+        ]
+      }
+    },
+    {
+      "box": [-143, -1221, 0, 9, 6.8, 2.5, 4.1],
+      "shape": "gable",
+      "wall": "#8a8073",
+      "roof": "#bdb9ae",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [
+          ["D", 0.3, 0.05, 1, 2.05, "#5f554c"],
+          ["K", 0.7, 1.2, 0.8, 0.7]
+        ],
+        "g1": [],
+        "g-1": [["L", 0.5, 0.1, 2.4, 2.1, "#5f554c"]]
+      }
+    }
+  ],
+  "garden": {
+    "site": {
+      "planks": [[-150.5, -1190.5, 0.1, 5, 1.2, 0.7]],
+      "heaps": [[-134.5, -1207, 1.4, 6, 2.5, 0.9]]
+    },
+    "isNew": true
+  }
+}
