@@ -1,0 +1,107 @@
+{
+  "id": "ADAL-002",
+  "title": "Lavt, hvitt hus med flaggstang",
+  "facts": [
+    "Lavt, hvitt hus under teglrødt tak, med gavlen mot jordene. En lavere del går ut mot veien",
+    "Flaggstanga i hagen var høyere enn husene rundt, og synes på bilder fra både 1956 og 1960. Vest for huset lå ei lita bjørkeskog og et skur"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1956 (Nasjonalbiblioteket, falt i det fri), nr. BK-4517",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002690",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset i 1964",
+    "Når huset ble bygd",
+    "Veggene som ikke sees på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Raveien 323",
+  "property": "4/13",
+  "buildings": [
+    {
+      "box": [-1398, -2920, -0.16, 10.4, 8.2, 3.1, 6],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#93604c",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.2, 1.1, 1.15, 1.25],
+          ["F", 0.5, 1.1, 1.15, 1.25],
+          ["D", 0.8, 0.5, 0.95, 2.05, "#7a5632"]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.34, 1.2, 1, 1.3],
+          ["F", 0.66, 1.2, 1, 1.3],
+          ["F", 0.5, 3.6, 0.8, 1]
+        ]
+      }
+    },
+    {
+      "box": [-1395.4, -2928.4, -0.16, 9.4, 6, 2.7, 4.5],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#93604c",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.3,
+        "boarded": true,
+        "chimneys": [],
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.25, 1.1, 0.9, 1],
+          ["F", 0.6, 1.1, 0.9, 1],
+          ["D", 0.88, 0.2, 0.95, 2.05, "#6a4a35"]
+        ],
+        "l-1": [],
+        "g1": [["F", 0.5, 1.1, 1.15, 1.25]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-1438.6, -2967.4, -0.1, 5.6, 4.4, 2.2, 2.8],
+      "shape": "lean",
+      "wall": "#8d8a82",
+      "roof": "#8d8a85",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["D", 0.5, 0.05, 0.9, 2.05, "#6a5a4a"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[-1389, -2927, 12]]
+  },
+  "replaces": [
+    [-1401.6, -2882.0],
+    [-1401.3, -2923.8]
+  ]
+}
