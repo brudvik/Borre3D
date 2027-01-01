@@ -210,7 +210,7 @@ def run():
     write_json(DATA / "skoppum-land.json", dict(
         tiles=tiles, bridges=[bridge for bridge, _ in bridges], trees=trees,
         brooks=describe_brooks(),
-        ponds=[{key: pond[key] for key in ("name", "level", "outline")} for pond in config["ponds"]],
+        ponds=[{key: pond[key] for key in ("name", "level", "outline", "walls")} for pond in config["ponds"]],
         verges=list(_verges(config)), **{name: config[name] for name in ("fences", "bushRows", "poleLines")}))
     print(f"{len(tiles)} tiles and {len(trees)} trees at Skoppum")
     return image, woods

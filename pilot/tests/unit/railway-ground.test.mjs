@@ -163,9 +163,16 @@ const turnOf = (outline) =>
     }, 0),
   );
 
+/** Is a point inside an outline? */
+const isInside = ([x, y], outline) =>
+  outline.reduce((inside, [ax, ay], i) => {
+    const [bx, by] = outline[(i + 1) % outline.length];
+    return ay > y != by > y && x < ax + ((bx - ax) * (y - ay)) / (by - ay) ? !inside : inside;
+  }, false);
+
 test('the ponds have water between their banks', () => {
   const ground = (x, y) => Math.max(...GROUND_LAYERS.map((layer) => drawnHeight(layer, x, y)));
-  for (const { outline, level } of DATA.scene.ponds) {
+  for (const { outline, level, walls = [] } of DATA.scene.ponds) {
     // four metres in from the middle of a side is far out in the water, at least at some of the sides
     const inwards = outline.map(([ax, ay], i) => {
       const [bx, by] = outline[(i + 1) % outline.length];
@@ -179,6 +186,8 @@ test('the ponds have water between their banks', () => {
     for (const [[ax, ay], [bx, by]] of sides) {
       const out = (3.5 * turn) / Math.hypot(bx - ax, by - ay);
       const [x, y] = [(ax + bx) / 2 + (by - ay) * out, (ay + by) / 2 - (bx - ax) * out];
+      // a dam of stone holds the water there, and not a bank
+      if (walls.some((wall) => isInside([x, y], wall))) continue;
       const low = level - ground(x, y);
       assert.ok(low < 0.05, `the bank is ${low.toFixed(2)} m too low at ${x}, ${y}`);
     }
