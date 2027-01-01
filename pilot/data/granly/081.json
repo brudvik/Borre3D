@@ -1,0 +1,69 @@
+{
+  "id": "GRANLY-081",
+  "title": "Harald Hårfagres vei 2, nytt hus med lyst tak",
+  "facts": [
+    "I juli 1960 var dette åpent jorde. På flyfotoet fra 18. mai 1964 står huset her. Den gruslagte plassen og jorda rundt var ennå rå"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002605",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Akkurat når huset ble bygd",
+    "Vegger, vinduer og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Harald Hårfagres vei 2",
+  "property": "20/369",
+  "buildings": [
+    {
+      "box": [604.5, 1403.3, 1.64, 12.8, 9, 4, 6.4],
+      "shape": "gable",
+      "wall": "#8f5f38",
+      "roof": "#a4a29a",
+      "parts": {
+        "plinth": 0.7,
+        "chimneys": [[-1.4, 0.1, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": 1.6,
+            "to": 6,
+            "out": 1.2,
+            "high": 3.4,
+            "low": 3,
+            "roof": "flat"
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.2, 1.2, 1.8, 1.35],
+          ["F", 0.62, 1.35, 1.15, 1.25],
+          ["F", 0.86, 1.35, 1.15, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["D", 0.5, 0.5, 0.95, 2.05, "#7a5632"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ]
+      },
+      "from": "1964-05-18"
+    }
+  ]
+}
