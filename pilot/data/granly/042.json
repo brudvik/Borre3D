@@ -4,7 +4,7 @@
   "facts": [
     "Våningshuset er hvitt, i to etasjer, med en høy gavl midt på framsiden og veranda under. En lavere fløy står i forlengelsen mot nord",
     "Låven er rød, med teglsteinsrødt tak, og har en nedre etasje av murstein med rundbuede vinduer. Foran låven sto det en rekke høye trær i 1960",
-    "Mot Borreveien er det hvitt stakittgjerde med en hvit port, og videre nordover en klippet hekk. Oppkjørselen går i bue rundt et rundt bed",
+    "Mot Borreveien er det hvitt stakittgjerde, og videre nordover en klippet hekk. I 1960 var det også en hvit port i innkjørselen. Oppkjørselen går i bue rundt et rundt bed",
     "Røre er gårdsnummer 20 i Borre. De fleste tomtene på andre siden av veien er skilt ut fra det samme nummeret"
   ],
   "sources": [
@@ -185,7 +185,7 @@
       [
         [
           [312.8, 1476.6],
-          [322.6, 1498.4]
+          [321.2, 1495.4]
         ],
         "pickets",
         1.1
