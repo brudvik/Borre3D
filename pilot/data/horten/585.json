@@ -1,0 +1,224 @@
+{
+  "id": "HORTEN-585",
+  "title": "Steinsnes gartneri, det hvite huset og drivhusene",
+  "facts": [
+    "Gartneriet ble startet av Gunnar Nilsen i 1930, etter læretid i Grimstad. Det solgte blomster, kranser og frø, og sto i adresseboka for Horten som «Steinsnes Gartneri»",
+    "Det høye, hvite bolighuset har rødt tegltak, og det røde huset ved siden av var trolig pakkhus og lager",
+    "To drivhus foran huset var kalket hvite mot sola. Bak dem ligger to drivhus på rundt 36 meter, og ved enden av dem et fyrhus med høy pipe",
+    "Langs huset sto lange benker under glass. Gartneriet brukte hest til arbeidet helt til 1964",
+    "Familien dro til torget i Horten med varene, og et bilde av dem med gulrøtter er trykt i «Borreminne» i 1992",
+    "Målt i fotoene er huset omtrent 8,7 x 7,7 m, og mønet ligger 9,0 m over bakken"
+  ],
+  "sources": [
+    "Hortenleksikon: «Gunnar Nilsen, Steinsnes Gartneri», https://hortenleksikon.min-sky.org/artikkel/gunnar-nilsen-steinsnes-gartneri",
+    "Borreminne 2009 s. 90–107, om gartneriene i Borre: https://www.borreminne.com/article/361-handelsgartneriene-og-gartnerivirksomheten",
+    "Borreminne 1992 s. 72–76, Reidar F. Ringard: «Steinsnesminne», https://www.borreminne.com/article/79-steinsnesminne-oppvekst-i-en-kommunal-utkant",
+    "Norges handelskalender og skattelister for Horten: «Steinsnes Gartneri (Gunnar Nilsen)»",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002486",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hva hvert av uthusene ble brukt til",
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Fyrmesterveien 17",
+  "property": "126/328",
+  "buildings": [
+    {
+      "box": [1429.6, 2143.7, 1.604, 8.7, 7.7, 6.53, 9.01],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#ad9187",
+      "parts": {
+        "plinth": 0.9,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -3.94,
+            "to": 1.86,
+            "out": 1.1,
+            "high": 3.0,
+            "low": 3.0,
+            "roof": "deck",
+            "features": []
+          }
+        ],
+        "plinthColour": "#8d8880",
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.31, 5.37, 1.25, 0.94],
+          ["F", 0.702, 5.14, 1.25, 0.71],
+          ["T", 0.769, 0.59, 1.7, 1.12]
+        ],
+        "l-1": [
+          ["F", 0.69, 5.37, 1.25, 0.94],
+          ["F", 0.298, 5.14, 1.25, 0.71],
+          ["T", 0.231, 0.59, 1.7, 1.12]
+        ],
+        "g-1": [
+          ["F", 0.531, 5.09, 0.99, 1.18],
+          ["T", 0.719, 2.0, 1.65, 1.5],
+          ["K", 0.691, 0.43, 1, 0.5]
+        ],
+        "g1": [
+          ["F", 0.469, 5.09, 0.99, 1.18],
+          ["T", 0.281, 2.0, 1.65, 1.5],
+          ["K", 0.309, 0.43, 1, 0.5]
+        ]
+      }
+    },
+    {
+      "box": [1421.5, 2146.9, 0.06, 6.5, 4, 2.5, 4.1],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#96604e",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {}
+    },
+    {
+      "box": [1437.6, 2132.9, 0.03, 9, 3.6, 2.6, 2.9],
+      "shape": "flat",
+      "wall": "#e9e6db",
+      "roof": "#d6d2c5",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l-1": [["F", 0.3, 1.2, 1, 0.8]]
+      }
+    },
+    {
+      "box": [1486, 2143, 0.12, 7, 6.6, 3.2, 4],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#d6d2c5",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": [[1.5, 0, "dark"]]
+      },
+      "walls": {}
+    },
+    {
+      "box": [1420.0, 2130.8, 0.052, 12.4, 6.9, 3.07, 6.35],
+      "shape": "gable",
+      "wall": "#7d2f3a",
+      "roof": "#96604e",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [[2.17, 0.0, "brick"]],
+        "plinthColour": "#8d8880",
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [
+          ["k", 0.395, 1.14, 0.8, 0.7],
+          ["T", 0.65, 0.83, 1.04, 1.22],
+          ["T", 0.818, 0.75, 0.96, 1.27]
+        ],
+        "l-1": [
+          ["T", 0.35, 0.83, 1.04, 1.22],
+          ["T", 0.182, 0.75, 0.96, 1.27],
+          ["D", 0.5, 0.25, 0.95, 2.05]
+        ],
+        "g1": [
+          ["k", 0.677, 3.46, 0.8, 0.7],
+          ["k", 0.526, 1.32, 0.8, 0.7],
+          ["k", 0.808, 1.57, 0.8, 0.67]
+        ],
+        "g-1": [
+          ["k", 0.323, 3.46, 0.8, 0.7],
+          ["k", 0.474, 1.32, 0.8, 0.7],
+          ["k", 0.192, 1.57, 0.8, 0.67]
+        ]
+      }
+    },
+    {
+      "box": [1436.1, 2122.5, -1.43, 16.8, 4.2, 0.8, 2.7],
+      "shape": "gable",
+      "wall": "#e4e3da",
+      "roof": "#b9c8c8",
+      "parts": {
+        "chimneys": []
+      },
+      "isOutbuilding": true,
+      "drawn": true,
+      "glass": {
+        "door": [1],
+        "white": [0, 1],
+        "inside": ["tables", "tables"]
+      }
+    },
+    {
+      "box": [1441.5, 2125.2, -1.45, 11.8, 3.6, 0.8, 2.5],
+      "shape": "gable",
+      "wall": "#e4e3da",
+      "roof": "#b9c8c8",
+      "parts": {
+        "chimneys": []
+      },
+      "isOutbuilding": true,
+      "drawn": true,
+      "glass": {
+        "door": [1],
+        "white": [0, 1],
+        "inside": ["tables", "tables"]
+      }
+    },
+    {
+      "box": [1462.4, 2140.8, 0.119, 36, 4.8, 0.9, 2.8],
+      "shape": "gable",
+      "wall": "#e4e3da",
+      "roof": "#b9c8c8",
+      "parts": {
+        "chimneys": []
+      },
+      "isOutbuilding": true,
+      "drawn": true,
+      "glass": {
+        "door": [-1],
+        "white": [0, 1],
+        "inside": ["beds", "beds"]
+      }
+    },
+    {
+      "box": [1463, 2134.2, 0.119, 36.4, 5, 0.9, 2.8],
+      "shape": "gable",
+      "wall": "#e4e3da",
+      "roof": "#b9c8c8",
+      "parts": {
+        "chimneys": []
+      },
+      "isOutbuilding": true,
+      "drawn": true,
+      "glass": {
+        "door": [-1],
+        "inside": ["beds", "beds"]
+      }
+    }
+  ],
+  "garden": {
+    "hotbeds": [
+      [1398, 2130.5, -1.5, 17, [0, 2.4], ""],
+      [1402.3, 2127.5, -1.5, 16, [0], "white"],
+      [1421, 2126.6, 0.04, 14, [0], ""],
+      [1420, 2123.4, 0.04, 16, [0], ""],
+      [1418.5, 2118.8, 0.04, 17, [0], "white"]
+    ]
+  },
+  "replaces": [[1426.4, 2142.9]]
+}
