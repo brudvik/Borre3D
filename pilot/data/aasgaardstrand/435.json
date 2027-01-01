@@ -1,0 +1,131 @@
+{
+  "id": "AASGAARDSTRAND-435",
+  "title": "Hvit villa med svart tak på Åsgården",
+  "facts": [
+    "Hvit villa i to etasjer fra funkistida, med hjørnevinduer, svart valmet tak og et glassrom med terrasse på taket",
+    "Hagen ligger innenfor en lav, hvit mur som går i bue mot øst. Der var det rosebed og en pergola, og i 1963 sto det hvite hagestoler på plenen",
+    "Huset hørte til Åsgården Turisthotell eller eieren av det. Det siste er en antakelse"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002682 og 002683",
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115598",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i villaen",
+    "Når den ble bygd. Stilen tyder på 1930-årene",
+    "Veggene mot vest og nord. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Åsgården 19",
+  "property": "2/174",
+  "buildings": [
+    {
+      "box": [-478.4, -3256.4, -0.09, 15.4, 11.6, 5.8, 9.2],
+      "shape": "hip",
+      "wall": "#eceae2",
+      "roof": "#3d3c49",
+      "parts": {
+        "boarded": false,
+        "plinth": 0.3,
+        "ridgeLength": 4,
+        "chimneys": [[0, 0, "white"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": 0.4,
+            "to": 5.2,
+            "out": 3.4,
+            "high": 3.1,
+            "low": 3,
+            "roof": "flat",
+            "features": [
+              ["F", 0.3, 1, 1.5, 1.6],
+              ["F", 0.7, 1, 1.5, 1.6]
+            ]
+          },
+          {
+            "face": "l",
+            "from": -4.6,
+            "to": -1.4,
+            "out": 1.3,
+            "high": 2.7,
+            "low": 2.6,
+            "roof": "flat",
+            "open": "posts"
+          }
+        ],
+        "wallKind": 5
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.15, 3.8, 1, 1.3],
+          ["F", 0.36, 3.8, 1, 1.3],
+          ["G", 0.9, 3.7, 2, 1.4],
+          ["G", 0.9, 1.2, 2, 1.4],
+          ["D", 0.3, 0.2, 1, 2.05, "#5b7a8a"],
+          ["F", 0.66, 1.3, 1.4, 1.3],
+          ["F", 0.62, 3.8, 1.4, 1.3]
+        ],
+        "l-1": [
+          ["F", 0.15, 1.3, 1.15, 1.25],
+          ["F", 0.5, 1.3, 1.15, 1.25],
+          ["F", 0.85, 1.3, 1.15, 1.25],
+          ["F", 0.15, 3.8, 1.15, 1.25],
+          ["F", 0.5, 3.8, 1.15, 1.25],
+          ["F", 0.85, 3.8, 1.15, 1.25]
+        ],
+        "g1": [
+          ["G", 0.12, 3.7, 1.6, 1.4],
+          ["G", 0.12, 1.2, 1.6, 1.4],
+          ["D", 0.7, 3.1, 1.3, 2.1, "#d8d6cc"]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.3, 1.15, 1.25],
+          ["F", 0.7, 1.3, 1.15, 1.25],
+          ["F", 0.3, 3.8, 1.15, 1.25],
+          ["F", 0.7, 3.8, 1.15, 1.25]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [-500, -3264.8],
+          [-484, -3269.6],
+          [-452.6, -3274.2],
+          [-448.2, -3270.6],
+          [-447.6, -3264.4],
+          [-452, -3256.4]
+        ],
+        "masonry",
+        0.7
+      ]
+    ],
+    "hedges": [
+      [
+        [
+          [-482, -3267.6],
+          [-453.4, -3271.8],
+          [-450.4, -3268.4]
+        ],
+        0.9,
+        0.9
+      ]
+    ],
+    "benches": [[-465.6, -3263.6, -0.1, 1.6]],
+    "beds": [
+      [
+        [
+          [-463.4, -3251],
+          [-462.4, -3258]
+        ],
+        1.2
+      ]
+    ]
+  }
+}
