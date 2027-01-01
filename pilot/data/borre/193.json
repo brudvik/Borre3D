@@ -1,0 +1,103 @@
+{
+  "id": "BORRE-193",
+  "title": "Det gamle uthuset på Vold",
+  "facts": [
+    "Det store uthuset har grå, ubehandlede bord, rødt tegltak og en hvitkalket steinmur nederst i gavlen mot sørøst, med tre små vinduer",
+    "Taket er skjevt: det går nesten til bakken mot sørvest, mens veggen mot tunet er 4,5 m høy. Mønet er regnet ut til knapt 9 m, to meter nærmere tunet enn midten",
+    "I sørhjørnet er det et åpent rom under taket. Ved østhjørnet står en liten, grå bod med oransje tegl, og langs veggen mot tunet er det flere påbygg",
+    "Borreminne 2019 forteller om et gammelt uthus på Vold med steinfjøs og laftede vegger, som Riksantikvaren mente var enestående i distriktet. Vi tror det var dette",
+    "I 1963 lå det stabler av bord utenfor hjørnet mot sør"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 115424 og 115425 fra 20. juli 1963, i det fri, Nasjonalbiblioteket",
+    "Widerøes fargebilde nr. 002607 fra 19. juli 1960, i det fri, Nasjonalbiblioteket",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Borreminne 2019, s. 9–20: Svend Aage Madsen: «Vinnerloddet» (borreminne.com/article/509)"
+  ],
+  "missing": [
+    "Om Borreminne skriver om dette uthuset eller et annet",
+    "Når det ble bygd",
+    "Nordvestgavlen og sørvestsiden sees ikke på bildene"
+  ],
+  "basis": "photo",
+  "colours": "Grå bord, kalket mur og rødt tegltak, som på fargefotoet fra 1960",
+  "property": "18/1",
+  "buildings": [
+    {
+      "box": [348.3, 475, -0.94, 23, 15.4, 1.85, 8.8],
+      "shape": "gable",
+      "wall": "#8b867c",
+      "roof": "#80524a",
+      "base": 29.8,
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.05,
+        "wallKind": 1,
+        "boarded": true,
+        "chimneys": [],
+        "uneven": [-2, 4.5],
+        "lower": {
+          "to": 1.7,
+          "colour": "#dedad0",
+          "kind": 5,
+          "ends": [10.2, 11.5]
+        },
+        "annexes": [
+          {
+            "face": "l",
+            "from": -9.9,
+            "to": -6.4,
+            "out": 2,
+            "high": 3.7,
+            "low": 2.2,
+            "roof": "gable",
+            "back": true,
+            "wall": "#8b867c",
+            "roofColour": "#a8633f",
+            "features": []
+          },
+          {
+            "face": "l",
+            "from": -2.3,
+            "to": 6.2,
+            "out": 3.1,
+            "high": 4.4,
+            "low": 1.95,
+            "back": true,
+            "wall": "#8b867c"
+          },
+          {
+            "face": "l",
+            "from": 6.5,
+            "to": 10.6,
+            "out": 3.6,
+            "high": 4.45,
+            "low": 3.2,
+            "back": true,
+            "wall": "#8b867c"
+          }
+        ]
+      },
+      "walls": {
+        "boards": "#77716a",
+        "g1": [
+          ["O", 0.129, -0.1, 3.2, 1.55],
+          ["X", 0.384, 1.28, 0.62, 0.84, "#4c4844"],
+          ["X", 0.554, 1.28, 0.62, 0.84, "#4c4844"],
+          ["X", 0.8, 1.28, 0.62, 0.84, "#4c4844"]
+        ],
+        "g-1": [["L", 0.5, 0.1, 2.6, 2.6, "#8b867c"]],
+        "l1": [],
+        "l-1": []
+      }
+    }
+  ],
+  "garden": {
+    "site": {
+      "planks": [
+        [345.2, 458.6, 0.5, 4, 1.2, 0.8],
+        [348.6, 457.4, 0.3, 3.4, 1, 0.6]
+      ]
+    }
+  }
+}
