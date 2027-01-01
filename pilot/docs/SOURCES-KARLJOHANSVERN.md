@@ -26,6 +26,10 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
 
 ## The ground
 
+- The step `karljohansvern` also makes the strip from the canal to Øvre vei, x 1860–2330 and y 4296–4646, which the step
+  `lystlunden` made before. `lystlunden` still gives the edges of the water in the canal.
+- The sea front between the canal and the magazines, with its small boat harbour, is traced in the photo of 1964. The heights of
+  its deck, 1.9 and 2.6 m, are estimates from the laser heights of today.
 - The yard blew up Citadellet and the rock below it in 1971. The rock is made again after its outline and its shadow in the
   photo of 1964. Its height, 10.5 m above the sea, is an estimate.
 - The quays and the shore are those of 1964. The land north and west of them was filled out later.

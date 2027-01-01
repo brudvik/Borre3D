@@ -24,7 +24,7 @@ SPACING = 2.5  # metres between the points of the tiles
 SEA_FLOOR = np.array([112, 126, 137], "f4")  # Lab
 STONES = np.array([150, 128, 131], "f4")
 SAND = np.array([166, 129, 138], "f4")
-BESIDE = "kanalen1", "kanalen2", "kanalen3"  # the older tiles that these meet
+BESIDE = "lystlunden2", "kanalen1", "kanalen2", "kanalen3"  # the older tiles that these meet
 CARD_TREE = 4  # metres. No tree is added closer than this to one that a house has in its own file
 
 

@@ -132,6 +132,12 @@ def _colours(config, sea, rng):
     return lab * (1 - wet) + SEA_FLOOR * wet
 
 
+def _is_navy(x, y):
+    """Is a place on a tile of the step ``karljohansvern``, which plants its own trees?"""
+    areas = (tile["area"] for tile in read_config("karljohansvern")["tiles"])
+    return any(west < x < east and south < y < north for west, south, east, north in areas)
+
+
 def _trees(config, sea, rng):
     """Trees in the groves and the wood, and in rows along the avenue: kind, metres east and north, and height."""
     boxes = _houses()
@@ -171,7 +177,7 @@ def _trees(config, sea, rng):
         for x, y in points[2::round(row["spacing"])]:
             trees.append(["linden", round(float(x), 1), round(float(y), 1),
                           round(float(rng.uniform(*row["height"])), 1)])
-    return trees
+    return [tree for tree in trees if not _is_navy(*tree[1:3])]
 
 
 def _clear_scene(config):

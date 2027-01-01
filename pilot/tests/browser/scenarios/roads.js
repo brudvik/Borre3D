@@ -111,6 +111,7 @@ export default async function ({ pilot, check }) {
     karljohansvern5: 800,
     karljohansvern6: 300,
     karljohansvern7: 100,
+    karljohansvern8: 300,
     solhoiden1: 35, // the yard of the hotel, and the open gravel around the sheds of the quarry
     apenes1: 7, // the two rows of petrol pumps stand on open gravel, and a yard goes up to the wall of its house
   };
@@ -143,6 +144,7 @@ export default async function ({ pilot, check }) {
     karljohansvern6: 500, // the shore of Møringa and the sea
     karljohansvern7: 90, // the end of the road to Vealøs
     kanalen2: 500, // only the towpaths along the canal
+    kanalen3: 0, // the bay west of the canal
   };
   // In the park, the stones of the pier and the breakwater lie south of y = -390.
   for (const [mask, terrain, allowed, south] of [
