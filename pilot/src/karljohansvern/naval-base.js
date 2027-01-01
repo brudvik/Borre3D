@@ -25,6 +25,7 @@ import { buildTankers } from './ships/tankers.js';
 import { buildYardCranes } from './yard/cranes.js';
 import { dressWorkshops } from './yard/workshops.js';
 import { furnishYardSquare } from './yard/yard-square.js';
+import { buildNavySociety } from './society/society.js';
 import { buildYardGate } from './yard-gate/yard-gate.js';
 
 /**
@@ -36,6 +37,7 @@ export function buildNavalBase() {
   buildBarracks();
   buildYardGate();
   buildDrillHall();
+  buildNavySociety();
   buildNavySchool();
   buildHangars();
   buildKilns();

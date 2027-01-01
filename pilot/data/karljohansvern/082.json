@@ -1,0 +1,91 @@
+{
+  "id": "KARLJOHANSVERN-082",
+  "title": "Sjømilitære Samfund",
+  "facts": [
+    "Marineoffiserenes eget hus, med ballsal, peisestue, biljard, bibliotek og styrerom. Det ble bygd for penger som offiserene samlet inn: i 1880 var det tegnet andeler for 41 000 kroner, og kong Oscar II ga 1000 av dem",
+    "Arkitekten var Nissen i Christiania, og landskapsmaleren F. W. Schiertz tegnet det ytre. Arbeidet begynte i juni 1882, og huset var ferdig i oktober 1883. 15. november ble det innviet med middag og ball for 150 gjester",
+    "Foreningen er eldre enn huset. Den ble stiftet i Fredriksvern 4. desember 1835 og startet igjen i Horten 7. mai 1866. Før huset kom, møttes medlemmene i klubbens lokale på Karljohansvern",
+    "På veggene henger portretter av 33 offiserer og fire konger, malt av O. P. Balling. Bilder av ham henger også i Senatet i Washington",
+    "Huset ble også byens storstue. Her var det julefester for barna, teater fram til 1908, middager for skip som verftet leverte, og 15. juli 1958 kongemiddag",
+    "Etter krigen var huset forfalt, og høsten 1955 foreslo styret å selge. Et nytt styre fra mai 1956 reparerte taket og himlingen i ballsalen, la inn sentralvarme og pusset opp biblioteket. Fra september 1957 hadde huset egen restauratør",
+    "I trappen mellom etasjene står Peter Tordenskiold i bronse. Anders Svor laget ham i 1891 og vant konkurransen om monumentet i Oslo, men en annen fikk oppdraget. Gipsen kom til Marinemuseet i 1905 og hit i 1945. Skipsreder H. Borthen ga bronsen, og kong Olav avduket den 6. desember 1958",
+    "Ved fester fikk huset heise orlogsflagget. Over verandaen hang marinens merke, et kronet anker",
+    "Du kan gå inn i begge etasjene"
+  ],
+  "sources": [
+    "Borreminne 1998/1999, s. 134–144, «Byens storstue og fagforeningshus» (https://www.borreminne.com/article/188-byens-storstue-og-fagforeningshus): historien, rommene, reparasjonene og restauratøren",
+    "Hortenleksikon, «Sjømilitære Samfund» (https://hortenleksikon.min-sky.org/artikkel/sjoemilitaere-samfund-2): byggingen og portrettene. Der er også det svart-hvite fotoet av huset mot plenen (fotograf ukjent, falt i det fri), som ytterveggene er tegnet etter",
+    "Hortenleksikon, «Tordenskiold» (https://hortenleksikon.min-sky.org/artikkel/tordenskiold): statuen. Den er formet etter foto av Jan Ingar Hansen (falt i det fri)",
+    "Borreminne 1993, s. 59–60, «Skulpturer i Horten: Tordenskiold-statuen» (https://www.borreminne.com/article/95-skulpturer-i-horten-tordenskiold-statuen): statuen",
+    "Borreminne 2018, s. 123, «Marinebyen Horten» (https://www.borreminne.com/article/494-marinebyen-horten): kongemiddagen i 1958",
+    "Foto fra 2007 og 2008 av Jensens (Wikimedia Commons, falt i det fri): veggene, vinduene og dørene. Det er fra etter at huset fikk tilbake de eldste fargene",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder"
+  ],
+  "missing": [
+    "Hvor i huset de enkelte rommene lå, og hvordan de så ut i 1964. Kildene nevner rommene, men ikke plassen. Veggene, møblene og fargene inne er antatt",
+    "Hvem portrettene viste. De malte bildene i modellen er oppdiktet og viser ingen bestemte personer",
+    "Baksiden mot øst er sett bare fra lufta. Døra og trappen med rekkverk der er antatt",
+    "Om de to gamle kanonene på plenen sto der i 1964. De er med på foto fra 2007, og er ikke tegnet",
+    "Et lavt utbygg i sør er på dagens kart, men ikke tydelig på flyfotoet. Det er ikke tegnet"
+  ],
+  "basis": "photo",
+  "colours": "Helt hvitt, som på det svart-hvite fotoet. I dag er huset rosa med rødbrune lister, men det kom senere. Det grå taket er antatt å være av plater",
+  "buildings": [
+    {
+      "box": [2195.1, 4334.8, 1.7575, 31.8, 17, 8.1, 11.7],
+      "shape": "hip",
+      "wall": "#dfdcd0",
+      "roof": "#85898a",
+      "isBare": true,
+      "drawn": true,
+      "walkIn": true,
+      "parts": {
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[2177, 4330.5, 15]],
+    "hedges": [
+      [
+        [
+          [2178.2, 4350.5],
+          [2180.75, 4335.6]
+        ],
+        1,
+        0.7
+      ],
+      [
+        [
+          [2181.65, 4330.8],
+          [2183.6, 4319.5]
+        ],
+        1,
+        0.7
+      ]
+    ],
+    "fences": [],
+    "trees": [
+      ["broadleaf", 2217, 4352, 13],
+      ["broadleaf", 2222, 4341, 14],
+      ["broadleaf", 2216, 4328, 12],
+      ["broadleaf", 2211, 4313, 13],
+      ["broadleaf", 2186, 4311, 12],
+      ["broadleaf", 2197, 4304, 14],
+      ["broadleaf", 2166, 4356, 15],
+      ["broadleaf", 2171, 4317, 14],
+      ["birch", 2188, 4364, 11],
+      ["conifer", 2206, 4307, 12],
+      ["broadleaf", 2223, 4318, 15],
+      ["broadleaf", 2203, 4367, 12]
+    ]
+  }
+}

@@ -1,4 +1,5 @@
 {
+  "peter-tordenskiold": { "file": "tordenskiold", "face": [0.01, 1.66, 0, 0.9] },
   "lamb-child": { "file": "lamb_child", "face": [0, 0.8, 0, 0.5] },
   "theatre-mask": { "file": "lucky_well", "face": [0, 0, 0, 0.55] },
   "vine-panel": { "file": "lucky_well", "face": [0, 0, 0, 0.7] },

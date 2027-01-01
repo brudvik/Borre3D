@@ -267,6 +267,20 @@ No written source tells of these. Places, roofs and the parked cars are from the
 in the bend (073) still stands, so its height is from the laser model. Walls, windows and use are assumed. Right beside it
 a square in the aerial photo is painted black, at about (2246–2256, 5216–5228), so nothing is drawn there.
 
+### Sjømilitære Samfund (KARLJOHANSVERN-082)
+
+The officers' club from 1883, which the visitor can enter (`src/karljohansvern/society`).
+
+- **History:** Borreminne 1998/1999 pp. 134–144 (https://www.borreminne.com/article/188-byens-storstue-og-fagforeningshus).
+- **The side towards the lawn:** a black and white photo in Hortenleksikon, photographer unknown, public domain
+  (https://hortenleksikon.min-sky.org/bilde/c5d7ed4e-40bb-4ae8-813d-2af0d5fe4f56). All of the house is white. A colour
+  photo by Jensens from 2007 (Commons) has the same windows and boards, in the colours that came back later.
+- **Shape and heights:** the map, the aerial photo of 1964 and the laser scan: eaves 8.6 m and ridges 12.2 m above the
+  ground. The low part by the east side and the porch by the door are on the aerial photo.
+- **Tordenskiold:** shaped in Blender (`pipeline/sculpture/tordenskiold.py`) after a photo by Jan Ingar Hansen, public
+  domain (https://hortenleksikon.min-sky.org/bilde/28020e2e-b549-4272-ba23-011096f25c2d). Its height is assumed.
+- **Assumed:** the plan inside, all furniture and colours there, the door and its porch. The portraits are made up.
+
 ## The docks
 
 - **The large dock** was begun in the autumn of 1959 and was in use in the spring of 1962. It measures about 231 by 36 m in
