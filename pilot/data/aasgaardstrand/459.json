@@ -1,0 +1,60 @@
+{
+  "id": "AASGAARDSTRAND-459",
+  "title": "Huset som ble bygd på Gullerød i 1960",
+  "from": "1960",
+  "facts": [
+    "Sommeren 1960 var bare grunnmuren til dette huset støpt, i en stor ring av bar jord ved siden av gårdstunet",
+    "Huset står her fremdeles, og er derfor tegnet slik det er målt med laser. Det er lavt og har saltak",
+    "Sommeren 1963 ses et lavt, hvitt hus med lyst tak her, på langt hold over skogen"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse og tak",
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115485, på nesten tre kilometers avstand",
+    "Kartverkets laserhøyder fra vår tid: mønet og veggene på husene som fremdeles står"
+  ],
+  "missing": [
+    "Hvilket år det sto ferdig",
+    "Hvem det ble bygd til",
+    "Vegger, vinduer og farger. De er antatt"
+  ],
+  "basis": "map",
+  "colours": "Fargene er antatt",
+  "buildings": [
+    {
+      "box": [-1561.7, -4168.6, -0.65, 13, 8.4, 3, 5.6],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#c9c5bb",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[1, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.14, 1.3, 1.1, 1.3],
+          ["F", 0.38, 1.3, 1.1, 1.3],
+          ["F", 0.86, 1.3, 1.1, 1.3],
+          ["D", 0.62, 0.5, 0.95, 2.05, "#6a4a35"]
+        ],
+        "l-1": [
+          ["F", 0.14, 1.3, 1.1, 1.3],
+          ["F", 0.38, 1.3, 1.1, 1.3],
+          ["F", 0.62, 1.3, 1.1, 1.3],
+          ["F", 0.86, 1.3, 1.1, 1.3]
+        ],
+        "g1": [
+          ["F", 0.27, 1.3, 1.1, 1.3],
+          ["F", 0.73, 1.3, 1.1, 1.3],
+          ["F", 0.5, 3.4, 1, 1.15]
+        ],
+        "g-1": [
+          ["F", 0.27, 1.3, 1.1, 1.3],
+          ["F", 0.73, 1.3, 1.1, 1.3],
+          ["F", 0.5, 3.4, 1, 1.15]
+        ]
+      }
+    }
+  ]
+}
