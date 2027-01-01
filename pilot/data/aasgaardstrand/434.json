@@ -1,0 +1,145 @@
+{
+  "id": "AASGAARDSTRAND-434",
+  "title": "Selskapsbygningen på Åsgården",
+  "facts": [
+    "Her lå restauranten og selskapslokalene til Åsgården Turisthotell, innviet med fest 12. mai 1931. Hotellet skrøt av et «moderne societetsbygning» med parkett på dansegulvet og lys som roterte",
+    "Her holdt bilklubben, høyrekvinnene, husmødrene, misjonen og trygdekassene møtene sine, og her var det 17. mai-middag, bridge og bryllup",
+    "Anlegget var lavt og sammensatt, med svarte og lyse tak i flere høyder, en rund sal mot nord og en liten lanterne på mønet",
+    "Etter at hotellet ble lagt ned i 1957, vet vi ikke hva lokalene ble brukt til. Sju år senere sto de fortsatt, men i dag er de borte"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002683",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Vestfold Arbeiderblad 13. mai 1931 og Gjengangeren 16. april 1932, om selskapsbygningen (nb.no)",
+    "Gjengangeren 13. mai 1932, om den nye gjestebygningen (nb.no)",
+    "Gjengangeren 11. mai 1932, 28. mai 1932 og 8. november 1963, og Jarlsberg 24. mai 1951, om det som foregikk her (nb.no)",
+    "Sandefjords Blad 3. august 1957, om at hotellet ble avviklet (nb.no)"
+  ],
+  "missing": [
+    "Hvordan bygget så ut på nært hold. Trærne skjuler det nesten helt på skråbildene, så vegger og vinduer er antatt etter det lille som synes",
+    "Hva det ble brukt til etter 1957, og når det ble revet",
+    "Salen i nord var rund. Her er den tegnet firkantet"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [-490.6, -3374, -0.06, 20.5, 18, 4.1, 8.6],
+      "shape": "hip",
+      "wall": "#eceae2",
+      "roof": "#3d3c49",
+      "isBare": true,
+      "parts": {
+        "boarded": false,
+        "plinth": 0.4,
+        "ridgeLength": 5,
+        "chimneys": [[0, 0, "zinc"]],
+        "wallKind": 5
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.14, 1, 2.2, 1.9],
+          ["G", 0.32, 1, 2.2, 1.9],
+          ["G", 0.5, 1, 2.2, 1.9],
+          ["G", 0.68, 1, 2.2, 1.9],
+          ["G", 0.86, 1, 2.2, 1.9]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.2, 1.15, 1.25],
+          ["F", 0.8, 1.2, 1.15, 1.25]
+        ],
+        "g1": [
+          ["G", 0.25, 1, 2.2, 1.9],
+          ["G", 0.5, 1, 2.2, 1.9],
+          ["G", 0.75, 1, 2.2, 1.9]
+        ],
+        "g-1": [
+          ["D", 0.5, 0.3, 1.5, 2.05, "#6a4a35"],
+          ["F", 0.2, 1.2, 1.15, 1.25],
+          ["F", 0.8, 1.2, 1.15, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-491.8, -3358.4, -0.06, 12, 11.2, 3.7, 3.9],
+      "shape": "flat",
+      "wall": "#eceae2",
+      "roof": "#cfcdc4",
+      "isBare": true,
+      "parts": {
+        "boarded": false,
+        "plinth": 0.4,
+        "chimneys": [],
+        "wallKind": 5
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [
+          ["G", 0.2, 1, 2.4, 1.9],
+          ["G", 0.5, 1, 2.4, 1.9],
+          ["G", 0.8, 1, 2.4, 1.9]
+        ],
+        "g1": [["F", 0.5, 1.2, 1.15, 1.25]],
+        "g-1": [
+          ["G", 0.25, 1, 2.4, 1.9],
+          ["G", 0.75, 1, 2.4, 1.9]
+        ]
+      }
+    },
+    {
+      "box": [-476.8, -3377.4, 1.51, 14.6, 7.4, 3.5, 3.7],
+      "shape": "flat",
+      "wall": "#eceae2",
+      "roof": "#cfcdc4",
+      "isBare": true,
+      "parts": {
+        "boarded": false,
+        "plinth": 0.4,
+        "chimneys": [],
+        "wallKind": 5
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.14, 1, 2.2, 1.8],
+          ["G", 0.38, 1, 2.2, 1.8],
+          ["G", 0.62, 1, 2.2, 1.8],
+          ["G", 0.86, 1, 2.2, 1.8]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": [["G", 0.5, 1, 2.4, 1.8]]
+      }
+    },
+    {
+      "box": [-487.6, -3386, -0.06, 16, 5.2, 3, 3.9],
+      "shape": "lean",
+      "wall": "#eceae2",
+      "roof": "#3d3c49",
+      "isBare": true,
+      "parts": {
+        "boarded": false,
+        "plinth": 0.3,
+        "chimneys": [],
+        "wallKind": 5
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.1, 0.9, 1.8, 1.6],
+          ["G", 0.3, 0.9, 1.8, 1.6],
+          ["G", 0.5, 0.9, 1.8, 1.6],
+          ["G", 0.7, 0.9, 1.8, 1.6],
+          ["G", 0.9, 0.9, 1.8, 1.6]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "replaces": [
+    [-543.8, -3340.8],
+    [-536.7, -3369.1],
+    [-518.8, -3426.3],
+    [-517.7, -3455.5]
+  ]
+}
