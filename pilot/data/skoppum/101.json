@@ -3,7 +3,8 @@
   "title": "Gartneriet og verkstedet ved Sande",
   "facts": [
     "Rødt hus med store, småruta vinduer i gavlen, midt mellom tunene på Sande. Lenger øst lå et langt, mørkt uthus og et lavt hus delt i en lys og en mørk del, med jordbed i lange, rette rader nord for seg",
-    "Bedene og det lyse taket kan tyde på drivhus og grønnsakdyrking. Det er en antakelse"
+    "Bedene og det lyse taket kan tyde på drivhus og grønnsakdyrking. Det er en antakelse",
+    "Bak det røde huset sto en gittermast med transformator, både i 1947 og i 1964. Det lange, smale huset med tegltak nede mot Vikveien er på bilder fra 1950 og 1964"
   ],
   "sources": [
     "Skråfoto fra Widerøe, 1947 (Nasjonalbiblioteket, falt i det fri), nr. BK-4512",
@@ -132,6 +133,49 @@
         "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
         "g-1": []
       }
+    },
+    {
+      "box": [-1715.6, 692.6, 1.4, 5.4, 4.4, 2.3, 3.6],
+      "shape": "gable",
+      "wall": "#857a6c",
+      "roof": "#b9b5ac",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["D", 0.5, 0.9]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-1632.8, 640, 1.34, 23, 3.2, 1.9, 2.7],
+      "shape": "gable",
+      "wall": "#857a6c",
+      "roof": "#a98a78",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 0.9, 0.8, 0.6],
+          ["T", 0.3, 0.9, 0.8, 0.6],
+          ["T", 0.5, 0.9, 0.8, 0.6],
+          ["T", 0.7, 0.9, 0.8, 0.6],
+          ["T", 0.88, 0.9, 0.8, 0.6]
+        ],
+        "l-1": [["D", 0.5, 0.1, 1, 1.7, "#6f665a"]],
+        "g1": [],
+        "g-1": []
+      }
     }
   ],
   "garden": {
@@ -179,7 +223,8 @@
         ],
         1.5
       ]
-    ]
+    ],
+    "trees": [["birch", -1666.5, 578.5, 13]]
   },
   "replaces": [
     [-1718, 694],

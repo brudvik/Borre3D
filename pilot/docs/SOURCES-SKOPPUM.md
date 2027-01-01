@@ -128,6 +128,14 @@ Norges handelskalender 1964/65, page 1262, has a list for Skoppum. The address b
   heap show where it stood. All walls are assumed. That it was a sawmill until late in the 1960s is from the book.
 - **The underpass at Sande sag**: in the photo of 1964 the road to the mill ran west of the sawmill and below the
   railway. It is filled in today. How deep the road went, and the walls, are assumed from the other two underpasses.
+- **Vestre Sande** (SKOPPUM-100) and the nursery (101) are drawn after Widerøe's BK-4512 of 1947, seen from the south:
+  the walls, the glazed porch with its balcony, the barn with walls of stone in its southern half, the gateposts and the
+  mast with the transformer. Every fruit tree stands where the photo of 1964 shows one. The three large trees of 1947
+  were gone by then. The rail around the paddock, and the wires along the ditch, are assumed from lines in that photo.
+- **The power line past Vestre Sande**: three of its posts are shadows in the photo of 1964. The one at −2152 is
+  assumed, to join them to the masts at Skoppum gård.
+- **Widerøe's 022281 of 19 May 1950**, called only «Sande», shows Østre Sande (SKOPPUM-096) from the south-east: the
+  bend in Vikveien, the barn, and the house and the long, low shed on the other side of the road lie as in 1964.
 - **The ground from the mill to Vikveien** follows the photo of 1964 with 17 centimetres for each pixel. The lanes at
   Vestre Sande, Lørgeveien and the sand pit beside it were traced there. In four places today's photo hid the one of
   1964 on norgeibilder.no, and the ground there follows a coarser copy of the same photo.
