@@ -1,0 +1,65 @@
+{
+  "id": "HORTEN-638",
+  "title": "Horten Bryggeri, vognremissen",
+  "facts": [
+    "Her sto hestevognene til bryggeriet, og senere bilene. Remissen var et av husene som klarte seg i brannen 17. september 1904",
+    "Huset er langt og rødt, med et spisst, hvitt tårn på mønet og fire buede porter mot gårdsplassen",
+    "I portene sto det biler da fargefotoet fra 1960 ble tatt. Delen ved siden av var gul",
+    "Ved sørenden sto et lite hus av tegl, som er med på bildet fra 1955",
+    "Målt i fotoene er remissen omtrent 35 x 9,8 m, og mønet ligger 6 m over gulvet"
+  ],
+  "sources": [
+    "Borreminne 2004, s. 9–27, «Bryggeriet på Sollistrand 150 år» (https://www.borreminne.com/article/259-bryggeriet-pa-sollistrand-150-ar)",
+    "Skråfoto fra Widerøe, 6. juni 1955 (Nasjonalbiblioteket, falt i det fri), nr. 081731 (https://www.nb.no/items/1ca0a0f62ec202b24453065e915690fd)",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002483 (https://www.nb.no/items/b97c913276d7d1cb7c70d538c00cf63c)",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002484 (https://www.nb.no/items/595d2a321a7ff01c72f4713da295d0f5)",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse og tak"
+  ],
+  "missing": [
+    "Sørdelen mot gårdsplassen er skjult bak lageret på bildene. Portene der er antatt",
+    "Veggen mot vest sees ikke. Vinduene der er antatt",
+    "Hva det lille teglhuset ble brukt til"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto fra 1960",
+  "buildings": [
+    {
+      "box": [1414.86, 2547.72, 1.239, 34.8, 9.8, 2.7, 6.1],
+      "shape": "gable",
+      "wall": "#7b2f2e",
+      "roof": "#765748",
+      "drawn": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": []
+      }
+    },
+    {
+      "box": [1401.3, 2536.2, 1.239, 4.2, 3.6, 2.4, 3.9],
+      "shape": "gable",
+      "wall": "#98604e",
+      "roof": "#7d5a4b",
+      "isOutbuilding": true,
+      "parts": {
+        "wallKind": 6,
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {
+        "g-1": [["F", 0.5, 1, 1, 1.1, "#e6e3d8"]],
+        "g1": [["D", 0.5, 0.1, 0.9, 2]],
+        "l1": [],
+        "l-1": []
+      }
+    }
+  ],
+  "garden": {
+    "cars": [
+      [1419.9, 2551.9, "car", "#dcdcd6", 341],
+      [1420.8, 2554.4, "car", "#c9ccca", 341],
+      [1421.6, 2556.8, "car", "#8d98a0", 341]
+    ],
+    "isNew": true
+  },
+  "replaces": [[1416.1, 2546.2]]
+}
