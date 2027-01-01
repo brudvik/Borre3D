@@ -77,10 +77,12 @@ function raiseCoachGables(build, looks) {
 function fitCarRoom(build, looks) {
   const { north, half, eaves, back } = COACH_WALLS;
   const from = YELLOW_PART[1] + 1.9;
-  const [long, middle] = [north - from, (north + from) / 2];
+  // a little short of the gable, so that no edge shows through it
+  const end = north - 0.05;
+  const [long, middle] = [end - from, (end + from) / 2];
   build.box(long, 0.3, half - back, looks.floor, middle, -0.28, (half + back) / 2);
   build.box(long, eaves + 0.3, 0.1, looks.inside, middle, 0, back);
-  for (const X of [from, north - 0.1])
+  for (const X of [from, north - 0.12])
     build.box(0.1, eaves, half - back - 0.1, looks.inside, X, 0, (half + back) / 2);
   build.box(long, 0.08, half - back, looks.inside, middle, eaves - 0.02, (half + back) / 2);
 }
