@@ -1,0 +1,185 @@
+{
+  "id": "KARLJOHANSVERN-042",
+  "title": "Den gamle storsmia og det åpne lagerskuret",
+  "facts": [
+    "En nesten 100 meter lang hall av tegl med grått platetak og overlys. I sør er det en lavere del, og i nord et langt sideskip",
+    "Alle hallene er borte i dag. Størrelsen er målt på flyfotoet",
+    "I øst sto et stort, åpent skur med store spenn av tre",
+    "Mellom hallene og Nedre vei lå stabler med rør, vinkeljern og plater"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Skråfoto i farger fra Widerøe, 7. september 1967 (Nasjonalbiblioteket, falt i det fri), nr. 181761: fargene, takene og vinduene",
+    "Hans Gunnar Stamsø, «Skipsbygging på Horten gjennom 150 år», 1968 (https://urn.nb.no/URN:NBN:no-nb_digibok_2012100106077)",
+    "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder"
+  ],
+  "missing": [
+    "Hva hallen ble brukt til. At dette var smia, er antatt",
+    "Byggeåret og når hallen ble revet",
+    "Høyden. Den er regnet ut fra skyggene"
+  ],
+  "basis": "photo",
+  "colours": "Brun tegl og grått platetak, som på fargebildet fra 1967",
+  "buildings": [
+    {
+      "box": [1903.0, 4934.0, 0.5236, 97, 30, 7.9, 13.4],
+      "shape": "gable",
+      "wall": "#7c5a49",
+      "roof": "#827f72",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 6,
+        "plainGables": true,
+        "gableColour": "#7c5a49",
+        "roofKind": 1
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [1890.3, 4950.1, 0.5236, 103, 10, 4, 6.6],
+      "shape": "lean",
+      "wall": "#7c5a49",
+      "roof": "#77786f",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 6,
+        "roofKind": 1
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [
+          ["G", 0.08, 1.2, 3, 1.5, "#77786f"],
+          ["G", 0.145, 1.2, 3, 1.5, "#77786f"],
+          ["G", 0.209, 1.2, 3, 1.5, "#77786f"],
+          ["G", 0.274, 1.2, 3, 1.5, "#77786f"],
+          ["G", 0.338, 1.2, 3, 1.5, "#77786f"],
+          ["G", 0.403, 1.2, 3, 1.5, "#77786f"],
+          ["G", 0.468, 1.2, 3, 1.5, "#77786f"],
+          ["G", 0.532, 1.2, 3, 1.5, "#77786f"],
+          ["G", 0.597, 1.2, 3, 1.5, "#77786f"],
+          ["G", 0.662, 1.2, 3, 1.5, "#77786f"],
+          ["G", 0.726, 1.2, 3, 1.5, "#77786f"],
+          ["G", 0.791, 1.2, 3, 1.5, "#77786f"],
+          ["G", 0.855, 1.2, 3, 1.5, "#77786f"],
+          ["G", 0.92, 1.2, 3, 1.5, "#77786f"]
+        ],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [1930.7, 4921.1, 0.5236, 45, 20, 6.6, 8.6],
+      "shape": "lean",
+      "wall": "#7c5a49",
+      "roof": "#827f72",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 6,
+        "roofKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.08, 1.2, 2, 1.7, "#77786f"],
+          ["G", 0.185, 1.2, 2, 1.7, "#77786f"],
+          ["G", 0.29, 1.2, 2, 1.7, "#77786f"],
+          ["G", 0.395, 1.2, 2, 1.7, "#77786f"],
+          ["G", 0.5, 1.2, 2, 1.7, "#77786f"],
+          ["G", 0.605, 1.2, 2, 1.7, "#77786f"],
+          ["G", 0.71, 1.2, 2, 1.7, "#77786f"],
+          ["G", 0.815, 1.2, 2, 1.7, "#77786f"],
+          ["G", 0.92, 1.2, 2, 1.7, "#77786f"],
+          ["G", 0.08, 4.3, 2, 1.4, "#77786f"],
+          ["G", 0.185, 4.3, 2, 1.4, "#77786f"],
+          ["G", 0.29, 4.3, 2, 1.4, "#77786f"],
+          ["G", 0.395, 4.3, 2, 1.4, "#77786f"],
+          ["G", 0.5, 4.3, 2, 1.4, "#77786f"],
+          ["G", 0.605, 4.3, 2, 1.4, "#77786f"],
+          ["G", 0.71, 4.3, 2, 1.4, "#77786f"],
+          ["G", 0.815, 4.3, 2, 1.4, "#77786f"],
+          ["G", 0.92, 4.3, 2, 1.4, "#77786f"]
+        ],
+        "l-1": [],
+        "g1": [
+          ["G", 0.15, 4.2, 3, 1.4, "#77786f"],
+          ["G", 0.383, 4.2, 3, 1.4, "#77786f"],
+          ["G", 0.617, 4.2, 3, 1.4, "#77786f"],
+          ["G", 0.85, 4.2, 3, 1.4, "#77786f"],
+          ["G", 0.15, 1.2, 1.6, 1.4, "#efece2"],
+          ["G", 0.383, 1.2, 1.6, 1.4, "#efece2"],
+          ["G", 0.617, 1.2, 1.6, 1.4, "#efece2"],
+          ["G", 0.85, 1.2, 1.6, 1.4, "#efece2"]
+        ],
+        "g-1": [
+          ["G", 0.3, 1.2, 2, 1.7, "#77786f"],
+          ["G", 0.575, 1.2, 2, 1.7, "#77786f"],
+          ["G", 0.85, 1.2, 2, 1.7, "#77786f"],
+          ["G", 0.15, 4.2, 2, 1.4, "#77786f"],
+          ["G", 0.383, 4.2, 2, 1.4, "#77786f"],
+          ["G", 0.617, 4.2, 2, 1.4, "#77786f"],
+          ["G", 0.85, 4.2, 2, 1.4, "#77786f"]
+        ],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [1942, 4995, 0.4887, 34, 30, 6.6, 11],
+      "shape": "gable",
+      "wall": "#5b5750",
+      "roof": "#7b828a",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "roofKind": 1,
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [["L", 0.5, 0.05, 18, 5.8, "#2f2d2a"]],
+        "g-1": [["L", 0.5, 0.05, 12, 5, "#3a3834"]],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [1963, 4988.5, -1.0123, 21, 7, 2.7, 3.4],
+      "shape": "lean",
+      "wall": "#5f5548",
+      "roof": "#9a6a44",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "roofKind": 1
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [
+          ["X", 0.1, 0.1, 3.6, 2.3, "#38332c"],
+          ["X", 0.3, 0.1, 3.6, 2.3, "#38332c"],
+          ["X", 0.5, 0.1, 3.6, 2.3, "#38332c"],
+          ["X", 0.7, 0.1, 3.6, 2.3, "#38332c"],
+          ["X", 0.9, 0.1, 3.6, 2.3, "#38332c"]
+        ],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    }
+  ]
+}
