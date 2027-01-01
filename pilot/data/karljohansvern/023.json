@@ -1,0 +1,120 @@
+{
+  "id": "KARLJOHANSVERN-023",
+  "title": "Solbakken",
+  "facts": [
+    "Bygd i 1840 som bolig og kantine. Det er et stort trehus i to etasjer med høyt loft",
+    "Gavlen har fire vinduer i bredden, og langsiden har sju. Midt på langsiden er døra med trapp og tak over",
+    "Sokkelen er av naturstein",
+    "I 1964 var det boliger her. Det er antatt, for slik har det vært siden"
+  ],
+  "sources": [
+    "Landsverneplan for Forsvaret, Karljohansvern (https://lovdata.no/dokument/LF/forskrift/2006-05-31-588): hva husene ble brukt til, og byggeår",
+    "Horten kommune og Forsvarsbygg, områdeplan for Karljohansvern 2015 (https://horten.kommune.no/_f/p24/i2a4226a3-5fc1-433b-b8f6-a0813a496127/planbeskrivelse-omraderegulering-karljohansvern-2015.pdf), s. 27",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Skråfoto i farger fra Widerøe, 8. juni 1967 (Nasjonalbiblioteket, falt i det fri), nr. 176046: fargene, takene og vinduene",
+    "Skråfoto i farger fra Widerøe, 1969 (Nasjonalbiblioteket, falt i det fri), nr. 191467: fargene, takene og vinduene",
+    "Foto fra 2007 og 2008 av Jensens (Wikimedia Commons, falt i det fri): veggene, vinduene og dørene",
+    "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder"
+  ],
+  "missing": [
+    "Hvem som bodde her, og når kantinen ble lagt ned",
+    "Siden mot sørvest. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Hvitt med hvite vinduer og rødbrun tegl, som på fargebildene fra 1967 og 1969",
+  "buildings": [
+    {
+      "box": [2235.6, 4764.9, -1.0507, 22.1, 14.1, 7.2, 11.3],
+      "shape": "gable",
+      "wall": "#efece2",
+      "roof": "#8f5442",
+      "parts": {
+        "chimneys": [
+          [-1, 0, "brick"],
+          [6.5, 0, "brick"]
+        ],
+        "wallKind": 1,
+        "stonePlinth": true,
+        "plinth": 1,
+        "plinthColour": "#8a8378",
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.07, 1.5, 1.1, 1.8, "#efece2"],
+          ["T", 0.213, 1.5, 1.1, 1.8, "#efece2"],
+          ["T", 0.357, 1.5, 1.1, 1.8, "#efece2"],
+          ["T", 0.5, 1.5, 1.1, 1.8, "#efece2"],
+          ["T", 0.643, 1.5, 1.1, 1.8, "#efece2"],
+          ["T", 0.787, 1.5, 1.1, 1.8, "#efece2"],
+          ["T", 0.93, 1.5, 1.1, 1.8, "#efece2"],
+          ["T", 0.07, 4.6, 1.1, 1.7, "#efece2"],
+          ["T", 0.213, 4.6, 1.1, 1.7, "#efece2"],
+          ["T", 0.357, 4.6, 1.1, 1.7, "#efece2"],
+          ["T", 0.5, 4.6, 1.1, 1.7, "#efece2"],
+          ["T", 0.643, 4.6, 1.1, 1.7, "#efece2"],
+          ["T", 0.787, 4.6, 1.1, 1.7, "#efece2"],
+          ["T", 0.93, 4.6, 1.1, 1.7, "#efece2"]
+        ],
+        "l-1": [
+          ["T", 0.07, 1.5, 1.1, 1.8, "#efece2"],
+          ["T", 0.213, 1.5, 1.1, 1.8, "#efece2"],
+          ["T", 0.357, 1.5, 1.1, 1.8, "#efece2"],
+          ["T", 0.643, 1.5, 1.1, 1.8, "#efece2"],
+          ["T", 0.787, 1.5, 1.1, 1.8, "#efece2"],
+          ["T", 0.93, 1.5, 1.1, 1.8, "#efece2"],
+          ["D", 0.5, 0.9, 1.1, 2.2, "#efece2"],
+          ["T", 0.07, 4.6, 1.1, 1.7, "#efece2"],
+          ["T", 0.213, 4.6, 1.1, 1.7, "#efece2"],
+          ["T", 0.357, 4.6, 1.1, 1.7, "#efece2"],
+          ["T", 0.5, 4.6, 1.1, 1.7, "#efece2"],
+          ["T", 0.643, 4.6, 1.1, 1.7, "#efece2"],
+          ["T", 0.787, 4.6, 1.1, 1.7, "#efece2"],
+          ["T", 0.93, 4.6, 1.1, 1.7, "#efece2"]
+        ],
+        "g1": [
+          ["T", 0.14, 1.5, 1.1, 1.8, "#efece2"],
+          ["T", 0.38, 1.5, 1.1, 1.8, "#efece2"],
+          ["T", 0.62, 1.5, 1.1, 1.8, "#efece2"],
+          ["T", 0.86, 1.5, 1.1, 1.8, "#efece2"],
+          ["T", 0.14, 4.6, 1.1, 1.7, "#efece2"],
+          ["T", 0.38, 4.6, 1.1, 1.7, "#efece2"],
+          ["T", 0.62, 4.6, 1.1, 1.7, "#efece2"],
+          ["T", 0.86, 4.6, 1.1, 1.7, "#efece2"],
+          ["T", 0.4, 7.9, 1, 1.6, "#efece2"],
+          ["T", 0.6, 7.9, 1, 1.6, "#efece2"]
+        ],
+        "g-1": [
+          ["T", 0.14, 1.5, 1.1, 1.8, "#efece2"],
+          ["D", 0.38, 0.9, 1, 2.3, "#efece2"],
+          ["T", 0.62, 1.5, 1.1, 1.8, "#efece2"],
+          ["T", 0.86, 1.5, 1.1, 1.8, "#efece2"],
+          ["T", 0.14, 4.6, 1.1, 1.7, "#efece2"],
+          ["T", 0.38, 4.6, 1.1, 1.7, "#efece2"],
+          ["T", 0.62, 4.6, 1.1, 1.7, "#efece2"],
+          ["T", 0.86, 4.6, 1.1, 1.7, "#efece2"],
+          ["T", 0.4, 7.9, 1, 1.6, "#efece2"],
+          ["T", 0.6, 7.9, 1, 1.6, "#efece2"]
+        ],
+        "trim": "#eceae0"
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [2246, 4758],
+          [2250, 4770],
+          [2240, 4784]
+        ],
+        "pickets",
+        1.1
+      ]
+    ],
+    "trees": [
+      ["broadleaf", 2244, 4771, 7],
+      ["lightBroadleaf", 2226.5, 4786, 10]
+    ]
+  }
+}
