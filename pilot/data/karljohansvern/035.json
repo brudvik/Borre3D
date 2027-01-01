@@ -1,0 +1,92 @@
+{
+  "id": "KARLJOHANSVERN-035",
+  "title": "Det gule huset, Nedre vei 1 i dag",
+  "facts": [
+    "Et gult hus i halvannen etasje med hvite kanter, like øst for porten ved kanalbrua",
+    "Taket er brunt med en lys stripe tvers over, og to piper og et par rør står langs mønet",
+    "En lav garasje sto i skogen nord for huset i 1964"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Skråfoto i farger fra Widerøe, 13. juni 1970 (Nasjonalbiblioteket, falt i det fri), nr. 203311: fargene",
+    "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder"
+  ],
+  "missing": [
+    "Navnet, byggeåret og bruken",
+    "Vinduene på sidene som vender bort på fargebildet. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Gult med hvite kanter og brunt tak, som på fargebildet fra 1970",
+  "buildings": [
+    {
+      "box": [2112.6, 4498.8, 2.0944, 12, 10.4, 4.3, 7.9],
+      "shape": "gable",
+      "wall": "#b39348",
+      "roof": "#6f5547",
+      "parts": {
+        "chimneys": [
+          [2.5, 0, "brick"],
+          [-2, 0, "brick"]
+        ],
+        "wallKind": 1,
+        "plinth": 0.6,
+        "plinthColour": "#8a857b",
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1.1, 1.1, 1.4, "#efece2"],
+          ["T", 0.627, 1.1, 1.1, 1.4, "#efece2"],
+          ["T", 0.88, 1.1, 1.1, 1.4, "#efece2"],
+          ["D", 0.38, 0.5, 1.1, 2.1, "#5b4a3a"]
+        ],
+        "l-1": [
+          ["T", 0.12, 1.1, 1.1, 1.4, "#efece2"],
+          ["T", 0.373, 1.1, 1.1, 1.4, "#efece2"],
+          ["T", 0.627, 1.1, 1.1, 1.4, "#efece2"],
+          ["T", 0.88, 1.1, 1.1, 1.4, "#efece2"]
+        ],
+        "g1": [
+          ["T", 0.28, 1.1, 1.1, 1.4, "#efece2"],
+          ["T", 0.72, 1.1, 1.1, 1.4, "#efece2"],
+          ["T", 0.36, 4.2, 1, 1.3, "#efece2"],
+          ["T", 0.64, 4.2, 1, 1.3, "#efece2"]
+        ],
+        "g-1": [
+          ["T", 0.2, 1.1, 1.1, 1.4, "#efece2"],
+          ["T", 0.5, 1.1, 1.1, 1.4, "#efece2"],
+          ["T", 0.8, 1.1, 1.1, 1.4, "#efece2"],
+          ["T", 0.36, 4.2, 1, 1.3, "#efece2"],
+          ["T", 0.64, 4.2, 1, 1.3, "#efece2"]
+        ],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2123, 4520.9, 0.0349, 7, 4.6, 2.2, 2.5],
+      "shape": "flat",
+      "wall": "#dcd8cb",
+      "roof": "#c4c1b6",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 5,
+        "flat": {
+          "edge": 0.15,
+          "high": 0.15,
+          "over": 0.2
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [
+          ["L", 0.27, 0.05, 2.4, 1.9, "#8b8578"],
+          ["L", 0.73, 0.05, 2.4, 1.9, "#8b8578"]
+        ],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    }
+  ]
+}
