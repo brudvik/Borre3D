@@ -2,21 +2,27 @@
   "id": "ADAL-058",
   "title": "Husene vest for jernbanen på Adal",
   "facts": [
-    "Tre bolighus med hver sin hage på vestsiden av jernbanen. En smal gruset vei går inn mellom dem. Hagen i sør har frukttrær i rette rader",
-    "Husene er målt opp på loddrette flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+    "Bolighus med hver sin hage på vestsiden av jernbanen. En smal gruset vei går inn mellom dem og videre til sagbruket. Hagen i sør har frukttrær i rette rader",
+    "Sør for Solerødveien ligger et hvitt hus i to etasjer med tak som en lav pyramide. Det har høy kjeller og store, kvadratiske vinduer",
+    "Nærmest overgangen står et uthus med lyse bord og mørkt tak"
   ],
   "sources": [
+    "Skråfoto 20. juni 1951 av Widerøe (032596, Nasjonalbiblioteket, fri bruk): vegger, vinduer og tak",
     "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
     "Kartverkets adresseregister: dagens adresse"
   ],
-  "missing": ["Hvem som bodde der i 1964", "Når husene ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når husene ble bygd",
+    "Vinduer på sidene som ikke syns på bildet. De er antatt"
+  ],
   "basis": "map",
   "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
   "address": "Solerødveien 182",
   "property": "54/32",
   "buildings": [
     {
-      "box": [-2991.4, -2205.6, 1.55, 13, 9, 3.4, 6.6],
+      "box": [-2987.9, -2204.9, 1.55, 13, 9, 3.4, 6.6],
       "shape": "gable",
       "wall": "#eceae2",
       "roof": "#dcdad2",
@@ -30,6 +36,7 @@
       "walls": {
         "l1": [
           ["F", 0.17, 1.2, 1, 1.3],
+          ["F", 0.5, 1.2, 1, 1.3],
           ["F", 0.83, 1.2, 1, 1.3]
         ],
         "l-1": [
@@ -50,7 +57,7 @@
       }
     },
     {
-      "box": [-3002.6, -2197.6, 0.1, 7, 4, 2.3, 3.6],
+      "box": [-2998.7, -2197.4, 0.1, 6.4, 4.2, 2.3, 3.5],
       "shape": "gable",
       "wall": "#8a3436",
       "roof": "#c9c5bb",
@@ -72,7 +79,7 @@
       }
     },
     {
-      "box": [-2994, -2219.4, 0.1, 7.6, 4, 2.3, 3.6],
+      "box": [-2990, -2222.6, 0.1, 6.6, 4.2, 2.2, 2.9],
       "shape": "gable",
       "wall": "#857a6c",
       "roof": "#77726a",
@@ -94,9 +101,9 @@
       }
     },
     {
-      "box": [-2979.6, -2235, 1.35, 9, 4.4, 2.6, 4.1],
+      "box": [-2977.4, -2235.4, 1.35, 9, 6.2, 2.9, 5.2],
       "shape": "gable",
-      "wall": "#8a3436",
+      "wall": "#c9c2b2",
       "roof": "#5f5a55",
       "isOutbuilding": true,
       "isOld": true,
@@ -116,36 +123,44 @@
       }
     },
     {
-      "box": [-3027, -2256, 0.1, 11, 10.6, 3.4, 7.2],
-      "shape": "gable",
+      "box": [-3020.6, -2255.1, 0.08, 11.6, 9.8, 5.9, 8.2],
+      "shape": "hip",
       "wall": "#eceae2",
-      "roof": "#8f6657",
+      "roof": "#77726a",
       "isOld": true,
       "parts": {
-        "plinth": 0.5,
-        "chimneys": [[-1.0, 0, "white"]],
+        "plinth": 0.9,
+        "chimneys": [[0, 0, "dark"]],
         "boarded": true,
         "wallKind": 2
       },
       "walls": {
         "l1": [
-          ["F", 0.17, 1.2, 1.1, 1.35],
-          ["F", 0.5, 1.2, 1.1, 1.35],
-          ["D", 0.83, 0.4, 0.95, 2.05, "#7a3a34"]
+          ["F", 0.2, 1.5, 1.25, 1.25],
+          ["F", 0.5, 1.5, 1.25, 1.25],
+          ["F", 0.8, 1.5, 1.25, 1.25],
+          ["F", 0.2, 4.2, 1.25, 1.25],
+          ["F", 0.5, 4.2, 1.25, 1.25],
+          ["F", 0.8, 4.2, 1.25, 1.25]
         ],
         "l-1": [
-          ["F", 0.17, 1.2, 1.1, 1.35],
-          ["F", 0.83, 1.2, 1.1, 1.35]
+          ["F", 0.35, 1.5, 1.25, 1.25],
+          ["F", 0.62, 4.2, 1.25, 1.25],
+          ["F", 0.35, 4.2, 1.25, 1.25],
+          ["D", 0.85, 0.9, 1, 2.05, "#7a3a34"],
+          ["K", 0.35, 0.2, 0.8, 0.5],
+          ["K", 0.62, 0.2, 0.8, 0.5]
         ],
         "g1": [
-          ["F", 0.3, 1.2, 1.1, 1.35],
-          ["F", 0.7, 1.2, 1.1, 1.35],
-          ["F", 0.5, 3.9, 0.95, 1.25]
+          ["F", 0.3, 1.5, 1.25, 1.25],
+          ["F", 0.3, 4.2, 1.25, 1.25],
+          ["F", 0.7, 4.2, 1.25, 1.25]
         ],
         "g-1": [
-          ["F", 0.28, 1.2, 1.1, 1.35],
-          ["F", 0.72, 1.2, 1.1, 1.35],
-          ["F", 0.5, 3.9, 0.95, 1.25]
+          ["F", 0.3, 1.5, 1.25, 1.25],
+          ["F", 0.7, 1.5, 1.25, 1.25],
+          ["F", 0.3, 4.2, 1.25, 1.25],
+          ["F", 0.7, 4.2, 1.25, 1.25]
         ]
       }
     },
