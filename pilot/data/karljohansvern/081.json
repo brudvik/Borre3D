@@ -1,0 +1,58 @@
+{
+  "id": "KARLJOHANSVERN-081",
+  "title": "Det lille huset sør for veien til batteriet",
+  "facts": ["Et lavt hus med lyst tak og et lite tilbygg ligger for seg selv på engen mellom de to veiene"],
+  "sources": ["Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute"],
+  "missing": ["Hva huset ble brukt til, og når det ble bygd", "Veggene, vinduene og døra. De er antatt"],
+  "basis": "photo",
+  "colours": "Lyst tak, som på flyfotoet. Veggene er antatt",
+  "buildings": [
+    {
+      "box": [2386.9, 5516.6, 0.0698, 8.4, 6.6, 3, 4.2],
+      "shape": "gable",
+      "wall": "#a99f86",
+      "roof": "#b9b6ac",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [[1, 0, "brick"]],
+        "wallKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#9a968c"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.2, 1, 1.1, 1.1, "#efece2"],
+          ["T", 0.5, 1, 1.1, 1.1, "#efece2"],
+          ["T", 0.8, 1, 1.1, 1.1, "#efece2"]
+        ],
+        "l-1": [
+          ["T", 0.3, 1, 1.1, 1.1, "#efece2"],
+          ["T", 0.7, 1, 1.1, 1.1, "#efece2"]
+        ],
+        "g1": [["T", 0.5, 1, 1.1, 1.1, "#efece2"]],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2380.7, 5513.6, 0.0698, 4.6, 5, 2.5, 3],
+      "shape": "lean",
+      "wall": "#a99f86",
+      "roof": "#b9b6ac",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [["D", 0.5, 0.1, 0.9, 1.9, "#5b5a50"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    }
+  ]
+}
