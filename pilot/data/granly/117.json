@@ -1,0 +1,121 @@
+{
+  "id": "GRANLY-117",
+  "title": "Dyreskurene ute på jordet ved Røre",
+  "facts": [
+    "Fire lave skur i vinkel ved gårdsveien vest for Røre. Skyggene på flyfotoet viser at de bare er litt over to meter høye",
+    "På et fargefoto fra rundt 1960 har de åpne fronter mot tunet og lyse, flate tak. Trolig var de til høner eller griser. Det siste er en antakelse"
+  ],
+  "sources": [
+    "Knut Foss og Jan Ingar Hansen: «Handelsgartneriene og gartnerivirksomheten», Borreminne 2009, s. 90–107, borreminne.com/article/361-handelsgartneriene-og-gartnerivirksomheten. Skurene er øverst på bildet på s. 102",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage"
+  ],
+  "missing": ["Hva skurene ble brukt til, og hvem som eide dem", "Når de ble bygd, og når de ble borte"],
+  "basis": "photo",
+  "colours": "Fargene er lest av et fargefoto i Borreminne",
+  "buildings": [
+    {
+      "box": [134.4, 1511, 1.4, 6.4, 6, 2.2, 2.5],
+      "shape": "flat",
+      "wall": "#8b8378",
+      "roof": "#c2c4c0",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.25,
+        "chimneys": [],
+        "plainGables": true,
+        "boarded": true
+      },
+      "walls": {
+        "l1": [
+          ["O", 0.3, 0.3, 2, 1.3],
+          ["O", 0.7, 0.3, 2, 1.3]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [137.6, 1502.2, 1.5, 8, 3.8, 2, 2.3],
+      "shape": "flat",
+      "wall": "#8b8378",
+      "roof": "#b9bcb9",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.25,
+        "chimneys": [],
+        "plainGables": true,
+        "boarded": true
+      },
+      "walls": {
+        "l1": [
+          ["O", 0.25, 0.3, 2, 1.3],
+          ["O", 0.7, 0.3, 2, 1.3]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [139.6, 1492.6, 1.5, 8.4, 3.8, 2, 2.3],
+      "shape": "flat",
+      "wall": "#8b8378",
+      "roof": "#b9bcb9",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.25,
+        "chimneys": [],
+        "plainGables": true,
+        "boarded": true
+      },
+      "walls": {
+        "l1": [
+          ["O", 0.25, 0.3, 2, 1.3],
+          ["O", 0.7, 0.3, 2, 1.3]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [131, 1486.4, -0.12, 12.5, 4.6, 2, 2.5],
+      "shape": "flat",
+      "wall": "#a58a52",
+      "roof": "#b9bcb9",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.25,
+        "chimneys": [],
+        "plainGables": true,
+        "boarded": true
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [
+          ["O", 0.2, 0.3, 2, 1.3],
+          ["O", 0.5, 0.3, 2, 1.3],
+          ["O", 0.8, 0.3, 2, 1.3]
+        ],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [120, 1480],
+        [154, 1480],
+        [154, 1516],
+        [120, 1516]
+      ]
+    ]
+  },
+  "replaces": [
+    [135, 1512],
+    [138, 1497],
+    [131, 1488]
+  ]
+}
