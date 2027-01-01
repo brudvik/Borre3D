@@ -1,0 +1,144 @@
+{
+  "id": "GRANLY-063",
+  "title": "Tveitenveien 51, hvitt hus med lyseblå hagekant",
+  "facts": [
+    "Hvitt hus med teglrødt tak. Døra ut mot gata har en liten, buet himling, og garasjen ligger i kjelleren under terrassen",
+    "Muren mot gata er malt lyseblå på toppen. I 1964 gikk det to støpte oppkjørsler inn til huset"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002605_HULL1",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Tveitenveien 51",
+  "property": "20/237",
+  "buildings": [
+    {
+      "box": [481.6, 1235, 1.66, 10.4, 8.6, 4, 7.4],
+      "shape": "gable",
+      "wall": "#e9e8e0",
+      "roof": "#b5705f",
+      "parts": {
+        "plinth": 0.7,
+        "chimneys": [
+          [-1.4, 0, "brick"],
+          [1, 0, "zinc"]
+        ],
+        "fronts": {
+          "l1": {
+            "hasFeatures": true,
+            "canopies": [[4.2, 6.4, 2.7, 0.9, "#a8584c"]]
+          }
+        },
+        "annexes": [
+          {
+            "face": "g",
+            "from": -4.2,
+            "to": 3.6,
+            "out": 3,
+            "high": 1,
+            "low": 1,
+            "roof": "deck",
+            "back": true,
+            "parapet": "#eceae0"
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.17, 1.2, 1.7, 1.3],
+          ["F", 0.8, 1.3, 1, 1.2],
+          ["D", 0.5, 0.4, 0.95, 2.05, "#7a4326"]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ],
+        "g-1": [
+          ["G", 0.4, 1.2, 2.2, 1.35],
+          ["G", 0.45, 4, 1.8, 1.2]
+        ]
+      }
+    },
+    {
+      "box": [466.8, 1239.8, 0, 6.4, 2.8, 2.2, 2.6],
+      "shape": "gable",
+      "wall": "#dedace",
+      "roof": "#b1afa7",
+      "isOutbuilding": true,
+      "from": "1964-05-18",
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["D", 0.5, 0.05, 0.95, 2.05, "#8d877a"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [491.6, 1243.6],
+          [492.4, 1238.4]
+        ],
+        "masonry",
+        0.6,
+        null,
+        "#a9c0c9"
+      ],
+      [
+        [
+          [492.8, 1235.4],
+          [493.4, 1229.8]
+        ],
+        "masonry",
+        0.6,
+        null,
+        "#a9c0c9"
+      ],
+      [
+        [
+          [464.4, 1241.6],
+          [491.4, 1244]
+        ],
+        "masonry",
+        0.6,
+        null,
+        "#a9c0c9"
+      ],
+      [
+        [
+          [464.6, 1241],
+          [466.6, 1214]
+        ],
+        "masonry",
+        0.4
+      ]
+    ],
+    "gone": [
+      [477.5, 1218.5],
+      [486.5, 1219.5]
+    ]
+  }
+}
