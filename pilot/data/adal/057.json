@@ -1,0 +1,156 @@
+{
+  "id": "ADAL-057",
+  "title": "Husrekka ved planovergangen på Adal",
+  "facts": [
+    "På begge sider av veien like ved planovergangen ligger en liten klynge hus. På sørsiden er tre bygninger bygget sammen til ei rekke på 30 meter",
+    "Det sto altså mer her enn et vanlig bolighus. Det kan ha vært butikk eller verksted ved stasjonen, men vi har ikke funnet noen kilde til det",
+    "Husene er målt opp på loddrette flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hva husene ble brukt til",
+    "Hvem som bodde der i 1964",
+    "Når husene ble bygd",
+    "Vegger, vinduer og farger. De er antatt"
+  ],
+  "basis": "map",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Solerødveien 175",
+  "property": "54/14",
+  "buildings": [
+    {
+      "box": [-2918.6, -2280, 0.05, 16.4, 9.4, 3.4, 6.8],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#96705f",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.12, 1.2, 1.1, 1.35],
+          ["F", 0.62, 1.2, 1.1, 1.35]
+        ],
+        "l-1": [
+          ["F", 0.12, 1.2, 1.1, 1.35],
+          ["F", 0.62, 1.2, 1.1, 1.35],
+          ["F", 0.88, 1.2, 1.1, 1.35],
+          ["D", 0.38, 0.4, 0.95, 2.05, "#8a5a3a"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.1, 1.35],
+          ["F", 0.7, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1.1, 1.35],
+          ["F", 0.72, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-2903, -2281, 0.05, 12.4, 7.6, 3, 5.5],
+      "shape": "gable",
+      "wall": "#8a3436",
+      "roof": "#8d8a85",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [
+          ["L", 0.35, 0.05, 2.3, 2.1, "#6c2b2e"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-2906.4, -2275.4, 0.05, 5.4, 4.6, 2.4, 3.9],
+      "shape": "gable",
+      "wall": "#857a6c",
+      "roof": "#a0705a",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [
+          ["D", 0.52, 0.05, 1, 2.05, "#5f554c"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-2907, -2255, 1.5, 9.4, 8.6, 3.4, 6.5],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#b9b5ac",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-0.1, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.25, 1.2, 1.1, 1.35],
+          ["F", 0.75, 1.2, 1.1, 1.35]
+        ],
+        "l-1": [],
+        "g1": [
+          ["F", 0.3, 1.2, 1.1, 1.35],
+          ["F", 0.7, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1.1, 1.35],
+          ["F", 0.72, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-2908, -2241.4, 0.15, 10, 5.4, 2.6, 4.4],
+      "shape": "gable",
+      "wall": "#8a3436",
+      "roof": "#c3c0b6",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.35, 0.05, 2.3, 2.1, "#6c2b2e"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ]
+}
