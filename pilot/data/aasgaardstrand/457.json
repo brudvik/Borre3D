@@ -1,0 +1,310 @@
+{
+  "id": "AASGAARDSTRAND-457",
+  "title": "Gullerød nordre",
+  "facts": [
+    "Gården med lang allé av jorder mellom seg og hovedveien. Våningshuset er langt, lavt og hvitt, med tegltak og flaggstang foran. Bak ligger et mørkt uthus ved veien og en stor låve",
+    "I kanten av skogen ligger to lange, smale hønsehus med lyst tak. Det ene sto der i 1956. Det andre kom før 1960",
+    "Rett over veien er det gravd ut et stort grustak"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 3. september 1956 (Nasjonalbiblioteket, falt i det fri), nr. 103108 («Gullerud»)",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: mønet og veggene på husene som fremdeles står",
+    "Kartverkets stedsnavnregister: navnet Gullerød nordre"
+  ],
+  "missing": [
+    "Hvem som drev gården i 1964",
+    "Når husene ble bygd",
+    "Om de lange bygningene virkelig var hønsehus. Formen tyder på det",
+    "Veggene mot øst, og alle vegger på hønsehusene og låven. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Bildet fra 1956 er i svart-hvitt, så fargene er antatt",
+  "buildings": [
+    {
+      "box": [-1352.9, -4016.1, 1.13, 20.4, 9.6, 3.6, 7.2],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#a3796a",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [
+          [-3, 0, "brick"],
+          [4, 0, "brick"]
+        ],
+        "boarded": true,
+        "wallKind": 2,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -3.6,
+            "to": -0.4,
+            "out": 3,
+            "high": 3.4,
+            "low": 2.8,
+            "roof": "lean",
+            "features": [["D", 0.5, 0.5, 0.95, 2.05, "#6a4a35"]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.14, 1.3, 1.1, 1.3],
+          ["F", 0.32, 1.3, 1.1, 1.3],
+          ["F", 0.68, 1.3, 1.1, 1.3],
+          ["F", 0.86, 1.3, 1.1, 1.3],
+          ["D", 0.5, 0.5, 0.95, 2.05, "#6a4a35"]
+        ],
+        "l-1": [
+          ["F", 0.14, 1.3, 1.1, 1.3],
+          ["F", 0.28, 1.3, 1.1, 1.3],
+          ["F", 0.43, 1.3, 1.1, 1.3],
+          ["F", 0.57, 1.3, 1.1, 1.3],
+          ["F", 0.72, 1.3, 1.1, 1.3],
+          ["F", 0.86, 1.3, 1.1, 1.3]
+        ],
+        "g1": [
+          ["F", 0.27, 1.3, 1.1, 1.3],
+          ["F", 0.73, 1.3, 1.1, 1.3],
+          ["F", 0.5, 4.0, 1, 1.15]
+        ],
+        "g-1": [
+          ["F", 0.27, 1.3, 1.1, 1.3],
+          ["F", 0.73, 1.3, 1.1, 1.3],
+          ["F", 0.5, 4.0, 1, 1.15]
+        ]
+      }
+    },
+    {
+      "box": [-1331.5, -4001.5, -0.43, 20.5, 8, 2.9, 5.2],
+      "shape": "gable",
+      "wall": "#6a5040",
+      "roof": "#7d5b55",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.2, 0.1, 2.4, 2.2, "#564033"],
+          ["k", 0.45, 1.2, 0.7, 0.6],
+          ["D", 0.65, 0.1, 0.95, 2.05, "#564033"],
+          ["k", 0.85, 1.2, 0.7, 0.6]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": [["F", 0.5, 1.2, 0.9, 1]]
+      }
+    },
+    {
+      "box": [-1319, -4033.2, 1.107, 23.4, 14, 4.2, 8.2],
+      "shape": "gable",
+      "wall": "#6b4a40",
+      "roof": "#8b7468",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": [],
+        "stonePlinth": true
+      },
+      "walls": {
+        "l1": [
+          ["k", 0.12, 3.1, 0.7, 0.6, "#dedace"],
+          ["k", 0.38, 3.1, 0.7, 0.6, "#dedace"],
+          ["k", 0.62, 3.1, 0.7, 0.6, "#dedace"],
+          ["k", 0.88, 3.1, 0.7, 0.6, "#dedace"],
+          ["L", 0.3, 0.1, 2.6, 2.6, "#6c2b2e"]
+        ],
+        "l-1": [
+          ["k", 0.12, 3.1, 0.7, 0.6, "#dedace"],
+          ["k", 0.38, 3.1, 0.7, 0.6, "#dedace"],
+          ["k", 0.62, 3.1, 0.7, 0.6, "#dedace"],
+          ["k", 0.88, 3.1, 0.7, 0.6, "#dedace"]
+        ],
+        "g1": [["L", 0.5, 0.1, 3, 3, "#6c2b2e"]],
+        "g-1": [
+          ["k", 0.3, 1.3, 0.8, 0.8],
+          ["k", 0.7, 1.3, 0.8, 0.8]
+        ]
+      }
+    },
+    {
+      "box": [-1323.5, -4021.8, 1.107, 8.4, 6.8, 2.9, 3.6],
+      "shape": "lean",
+      "wall": "#8d8880",
+      "roof": "#dcdad2",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [["L", 0.5, 0.1, 2.6, 2.3, "#77726a"]],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-1326.3, -4047, -0.43, 7.8, 5, 2.5, 3.2],
+      "shape": "lean",
+      "wall": "#8d8880",
+      "roof": "#dcdad2",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-1298.8, -4065.6, 0.95, 5.8, 3.2, 2.1, 2.5],
+      "shape": "lean",
+      "wall": "#8d8880",
+      "roof": "#dcdad2",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["D", 0.5, 0.1, 0.95, 2.05, "#6f6a64"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-1280.3, -4041.6, -0.43, 8, 5, 2.3, 3.6],
+      "shape": "gable",
+      "wall": "#8d8880",
+      "roof": "#7d5b55",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.3, 0.1, 0.95, 2.05, "#6f6a64"],
+          ["k", 0.7, 1.2, 0.7, 0.6]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-1298.8, -4094, 0.926, 79, 4.2, 2, 3],
+      "shape": "gable",
+      "wall": "#b9b2a2",
+      "roof": "#dcdad2",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [
+          ["k", 0.04, 0.9, 1.6, 0.8],
+          ["k", 0.086, 0.9, 1.6, 0.8],
+          ["k", 0.132, 0.9, 1.6, 0.8],
+          ["k", 0.178, 0.9, 1.6, 0.8],
+          ["k", 0.224, 0.9, 1.6, 0.8],
+          ["k", 0.27, 0.9, 1.6, 0.8],
+          ["k", 0.316, 0.9, 1.6, 0.8],
+          ["k", 0.362, 0.9, 1.6, 0.8],
+          ["k", 0.408, 0.9, 1.6, 0.8],
+          ["k", 0.454, 0.9, 1.6, 0.8],
+          ["k", 0.5, 0.9, 1.6, 0.8],
+          ["k", 0.546, 0.9, 1.6, 0.8],
+          ["k", 0.592, 0.9, 1.6, 0.8],
+          ["k", 0.638, 0.9, 1.6, 0.8],
+          ["k", 0.684, 0.9, 1.6, 0.8],
+          ["k", 0.73, 0.9, 1.6, 0.8],
+          ["k", 0.776, 0.9, 1.6, 0.8],
+          ["k", 0.822, 0.9, 1.6, 0.8],
+          ["k", 0.868, 0.9, 1.6, 0.8],
+          ["k", 0.914, 0.9, 1.6, 0.8],
+          ["k", 0.96, 0.9, 1.6, 0.8]
+        ],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-1291, -4083.6, 0.926, 5, 5, 2.4, 3.5],
+      "shape": "gable",
+      "wall": "#b9b2a2",
+      "roof": "#dcdad2",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-1327.4, -4104.8, 0.983, 50.6, 4, 2, 2.9],
+      "shape": "gable",
+      "wall": "#b9b2a2",
+      "roof": "#dcdad2",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [
+          ["k", 0.05, 0.9, 1.6, 0.8],
+          ["k", 0.125, 0.9, 1.6, 0.8],
+          ["k", 0.2, 0.9, 1.6, 0.8],
+          ["k", 0.275, 0.9, 1.6, 0.8],
+          ["k", 0.35, 0.9, 1.6, 0.8],
+          ["k", 0.425, 0.9, 1.6, 0.8],
+          ["k", 0.5, 0.9, 1.6, 0.8],
+          ["k", 0.575, 0.9, 1.6, 0.8],
+          ["k", 0.65, 0.9, 1.6, 0.8],
+          ["k", 0.725, 0.9, 1.6, 0.8],
+          ["k", 0.8, 0.9, 1.6, 0.8],
+          ["k", 0.875, 0.9, 1.6, 0.8],
+          ["k", 0.95, 0.9, 1.6, 0.8]
+        ],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[-1371, -4020, 9]]
+  }
+}
