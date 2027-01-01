@@ -1,0 +1,179 @@
+{
+  "id": "SKOPPUM-138",
+  "title": "Hus med høy hekk ved Vikveien",
+  "facts": [
+    "Ganske stort hus med skifergrått tak, et lavere tilbygg i hver ende og veranda mot sør. Hagen er skjermet av en høy, tett hekk i vest og et høyt gjerde i nord",
+    "18. mai 1964 sto det en mørk bil på grusplassen foran garasjen. To store grantrær skygget for innkjørselen, og bjørkene langs veien hadde ennå ikke fått blader",
+    "Husene er målt opp på loddrette flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Hvem som bodde der i 1964", "Når husene ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "basis": "map",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Vikveien 545",
+  "property": "42/53",
+  "buildings": [
+    {
+      "box": [-1596.7, 641.3, 0.27, 16.4, 10.4, 3.4, 7.1],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#6b6562",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [
+          [-3.6, 0, "white"],
+          [-4.6, 1.6, "brick"]
+        ],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -2.6,
+            "to": 3.4,
+            "out": 4.2,
+            "high": 3.2,
+            "low": 2.6,
+            "roof": "lean",
+            "features": [
+              ["F", 0.3, 1.2, 1.2, 1.2],
+              ["D", 0.7, 0.3, 1, 2.05, "#6a4a35"]
+            ]
+          },
+          {
+            "face": "g",
+            "from": -3.8,
+            "to": 2.8,
+            "out": 4.6,
+            "high": 3.2,
+            "low": 2.6,
+            "roof": "lean",
+            "back": true,
+            "features": [
+              ["F", 0.3, 1.2, 1.2, 1.2],
+              ["F", 0.7, 1.2, 1.2, 1.2]
+            ]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.12, 1.2, 1.1, 1.35],
+          ["F", 0.38, 1.2, 1.1, 1.35],
+          ["F", 0.62, 1.2, 1.1, 1.35],
+          ["D", 0.88, 0.4, 0.95, 2.05, "#5f6b62"]
+        ],
+        "l-1": [
+          ["F", 0.12, 1.2, 1.1, 1.35],
+          ["F", 0.62, 1.2, 1.1, 1.35]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.1, 1.35],
+          ["F", 0.7, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1.1, 1.35],
+          ["F", 0.72, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-1592, 666.8, 1.33, 6.4, 4.6, 2.3, 3.8],
+      "shape": "gable",
+      "wall": "#857a6c",
+      "roof": "#6b6562",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": [
+          ["D", 0.36, 0.05, 1, 2.05, "#5f554c"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ]
+      }
+    },
+    {
+      "box": [-1599.1, 658.8, 1.33, 4.6, 2.6, 2.1, 3.0],
+      "shape": "gable",
+      "wall": "#8a3436",
+      "roof": "#6b6562",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["D", 0.45, 0.05, 1, 2.05, "#6c2b2e"]],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "cars": [[-1591.6, 661, "car", "#2f3338", 78]],
+    "hedges": [
+      [
+        [
+          [-1621.4, 652],
+          [-1618.6, 640],
+          [-1615.4, 627.8]
+        ],
+        2.6,
+        2.6
+      ]
+    ],
+    "fences": [
+      [
+        [
+          [-1621.8, 657.9],
+          [-1603.4, 662]
+        ],
+        "boards",
+        1.7
+      ],
+      [
+        [
+          [-1660, 651],
+          [-1626, 654]
+        ],
+        "rail",
+        1
+      ]
+    ],
+    "trees": [
+      ["spruce", -1593.5, 679.5, 15],
+      ["spruce", -1589.5, 673, 13],
+      ["spruce", -1577.5, 668, 16],
+      ["spruce", -1573.5, 663.5, 15],
+      ["pine", -1582, 688, 13],
+      ["pine", -1577.5, 692, 12],
+      ["broadleaf", -1564.8, 654.2, 9],
+      ["birch", -1561.5, 676, 12],
+      ["birch", -1560, 669, 13],
+      ["birch", -1557.5, 658, 13],
+      ["birch", -1555.5, 650, 12],
+      ["birch", -1562.5, 640, 9]
+    ],
+    "bushes": [
+      ["bush", -1578.5, 635.5, 1.6],
+      ["bush", -1593, 630.8, 1.8]
+    ]
+  },
+  "replaces": [[-1597.8, 642.4]]
+}
