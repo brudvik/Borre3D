@@ -1,0 +1,61 @@
+{
+  "id": "ADAL-091",
+  "title": "To løer på jordet mellom Bergan og Kimestad",
+  "facts": [
+    "Et lavt, lyst skur av bord ligger for seg selv i beitet på østsiden av bekken, med to små luker mot dalen. Et mindre skur ligger på skrå nede ved bekken",
+    "På bildet fra 1956 går det dyr på jordene rundt. Ingen av skurene finnes lenger"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1956 (Nasjonalbiblioteket, falt i det fri), nr. BK-4524: veggen og taket på det største skuret",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse og tak"
+  ],
+  "missing": [
+    "Hvem som eide dem, og hva de ble brukt til. Det kan ha vært høy eller dyr",
+    "Det minste skuret er bare sett ovenfra"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "buildings": [
+    {
+      "box": [-2224, -1303.6, 1.62, 9.9, 4.6, 2.2, 2.8],
+      "shape": "gable",
+      "wall": "#c4baa6",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["L", 0.4, 0.1, 2.2, 1.9, "#5f554c"]],
+        "l-1": [
+          ["k", 0.33, 1.2, 0.5, 0.45, "#4a423b"],
+          ["k", 0.45, 0.6, 0.5, 0.5, "#4a423b"]
+        ],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-2282, -1325.3, 0.78, 5.2, 4.2, 2.1, 3.2],
+      "shape": "gable",
+      "wall": "#8a8073",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["L", 0.5, 0.1, 2, 1.8, "#5f554c"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ]
+}
