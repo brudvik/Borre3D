@@ -2,9 +2,13 @@
   "id": "LANGGRUNN-011",
   "title": "Lav bygning ved fyrhuset, Langgrunn",
   "facts": [
-    "En lav, lys bygning sør for fyrhuset. Den ligger mellom trærne, og vises bare på flyfotoet fra 1964"
+    "En lav, lys bygning sør for fyrhuset. Den ligger mellom trærne, og vises bare på flyfotoet fra 1964",
+    "Bygningen er ikke på det tyske kartet over artilleriarsenalet MAZA, så den er trolig kommet etter krigen"
   ],
-  "sources": ["Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, takform, skygger og vei"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, takform, skygger og vei",
+    "Borreminne 2005, s. 37–42: Egil Bexrud, «MAZA», med tysk kart over anlegget og nøkkel til det (borreminne.com/article/287)"
+  ],
   "missing": ["Hva bygningen ble brukt til", "Vegger, vinduer og farger er antatt"],
   "basis": "map",
   "colours": "Taket var nesten hvitt på flyfotoet. Veggene er antatt lyse",
