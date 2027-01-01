@@ -1,0 +1,132 @@
+{
+  "id": "HORTEN-500",
+  "title": "Foldenveien 4A, mørkebrunt hus med glassveranda",
+  "facts": [
+    "Mørkebrunt trehus med rødt tegltak, hvite hjørner og en hvit glassveranda på langsiden",
+    "Hekken foran huset er klippet rund, og en stor hestekastanje skygger for hagen mot øst",
+    "Uthuset har oransje tegltak og et skrått glasstak langs den ene siden",
+    "Målt i fotoene er huset omtrent 8,9 x 7,8 m, og mønet ligger 7,3 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002492",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hva glasstakene ved uthuset ble brukt til",
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Foldenveien 4A",
+  "property": "20/14",
+  "buildings": [
+    {
+      "box": [1138.5, 1925.4, 1.011, 8.9, 7.8, 3.19, 7.26],
+      "shape": "gable",
+      "wall": "#4a3430",
+      "roof": "#77605d",
+      "parts": {
+        "plinth": 0.5,
+        "raised": [
+          {
+            "from": -1.71,
+            "to": 1.86,
+            "eave": 4.99
+          }
+        ],
+        "chimneys": [[0.41, 0.0, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -1.15,
+            "to": 2.02,
+            "out": 1.51,
+            "high": 2.82,
+            "low": 2.05,
+            "features": [
+              ["G", 0.14, 0.92, 0.66, 1.36],
+              ["G", 0.61, -0.05, 2.02, 2.07]
+            ]
+          }
+        ],
+        "halfHip": 0.3,
+        "plinthColour": "#8d8880"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.167, 0.56, 1.38, 1.54],
+          ["T", 0.843, 0.79, 1.13, 1.59],
+          ["T", 0.496, 3.48, 1.84, 1.22]
+        ],
+        "l-1": [
+          ["T", 0.833, 0.56, 1.38, 1.54],
+          ["T", 0.157, 0.79, 1.13, 1.59],
+          ["T", 0.504, 3.48, 1.84, 1.22]
+        ],
+        "g-1": [
+          ["T", 0.445, 2.22, 2.94, 2.68],
+          ["k", 0.228, 0.68, 1.62, 1.61],
+          ["F", 0.751, 1.02, 1.7, 1.64]
+        ],
+        "g1": [
+          ["T", 0.555, 2.22, 2.94, 2.68],
+          ["k", 0.772, 0.68, 1.62, 1.61],
+          ["F", 0.249, 1.02, 1.7, 1.64]
+        ]
+      }
+    },
+    {
+      "box": [1124.2, 1927.0, -0.548, 10.7, 5.0, 1.34, 3.47],
+      "shape": "gable",
+      "wall": "#e2dccb",
+      "roof": "#b56f4c",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[2.13, 0.0, "white"]],
+        "gableColour": "#8e3f48",
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [["D", 0.5, 0.25, 0.95, 2.05]],
+        "g1": [["F", 0.548, -0.37, 1.27, 0.48]],
+        "g-1": [["F", 0.452, -0.37, 1.27, 0.48]]
+      }
+    }
+  ],
+  "garden": {
+    "glasshouses": [[[1131.6, 1934.6], [1137.6, 1931.2], 3.2, 0.1]],
+    "trees": [
+      ["broadleaf", 1158.0, 1913.0, 9],
+      ["appleInBloom", 1153.1, 1905.1, 4],
+      ["appleInBloom", 1136.6, 1915.2, 3.5]
+    ],
+    "clear": [
+      [
+        [1121.5, 1908.4],
+        [1155.5, 1908.4],
+        [1155.5, 1942.4],
+        [1121.5, 1942.4]
+      ]
+    ],
+    "hedges": [
+      [
+        [
+          [1140.7, 1914.0],
+          [1146.4, 1914.0],
+          [1147.4, 1919.7]
+        ],
+        1.2,
+        2.4
+      ]
+    ]
+  },
+  "replaces": [
+    [1145.3, 1935.2],
+    [1141.7, 1920.2]
+  ]
+}
