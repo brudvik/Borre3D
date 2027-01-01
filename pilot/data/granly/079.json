@@ -1,0 +1,159 @@
+{
+  "id": "GRANLY-079",
+  "title": "Forfalt gård med stor, rød uthuslengde",
+  "facts": [
+    "Gammelt, hvitt våningshus i to deler, med tegltak. Allerede i juli 1960 var det hull i taket og store sår i kalken, så det bodde neppe noen her",
+    "Den røde uthuslengden er i to høyder, med en rad små, hvite luker under taket. Et grått bordskur lente seg mot veggen",
+    "Hagen var i ferd med å gro igjen rundt ei stor kastanje, gamle frukttrær og ei høy furu ved gata",
+    "I dag ligger det rekkehus på tomta"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002590, 002604 og 002605",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage"
+  ],
+  "missing": [
+    "Hvem som eide gården, og hva den ble kalt",
+    "Når husene ble bygd, og når de ble revet",
+    "Hvor mye av husene som var igjen i 1964. På flyfotoet sees takene ennå",
+    "Veggene mot vest og nord"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [511.6, 1492.4, 1.62, 11.4, 9.2, 3.8, 7.4],
+      "shape": "gable",
+      "wall": "#dedace",
+      "roof": "#96705f",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-3.4, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.3, 1, 1, 1.3],
+          ["D", 0.55, 0.2, 0.95, 2.05, "#8d877a"],
+          ["F", 0.8, 1, 1, 1.3]
+        ],
+        "l-1": [
+          ["F", 0.3, 1, 1, 1.3],
+          ["F", 0.7, 1, 1, 1.3]
+        ],
+        "g1": [
+          ["F", 0.5, 1, 1, 1.3],
+          ["F", 0.5, 4, 0.9, 1.25]
+        ],
+        "g-1": []
+      }
+    },
+    {
+      "box": [512, 1483.6, 1.62, 6.4, 8.4, 3.2, 6.2],
+      "shape": "gable",
+      "wall": "#dedace",
+      "roof": "#7b655c",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [["F", 0.5, 1, 1, 1.2]],
+        "l-1": [["F", 0.5, 1, 1, 1.2]],
+        "g1": [],
+        "g-1": [
+          ["F", 0.35, 1, 0.9, 1.2],
+          ["F", 0.65, 1, 0.9, 1.2]
+        ]
+      }
+    },
+    {
+      "box": [520.4, 1469, 1.62, 22.6, 7.4, 4.8, 7.2],
+      "shape": "gable",
+      "wall": "#74292f",
+      "roof": "#937062",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.3,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -6.6,
+            "to": -2,
+            "out": 2.6,
+            "high": 2.8,
+            "low": 2,
+            "roof": "lean",
+            "features": [["D", 0.6, 0.05, 0.95, 2.05, "#6f6a62"]]
+          }
+        ],
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["k", 0.07, 3.6, 0.7, 0.8],
+          ["k", 0.2, 3.6, 0.7, 0.8],
+          ["k", 0.3, 3.6, 0.7, 0.8],
+          ["k", 0.41, 3.6, 0.7, 0.8],
+          ["k", 0.6, 3.6, 0.7, 0.8],
+          ["k", 0.71, 3.6, 0.7, 0.8],
+          ["k", 0.82, 3.6, 0.7, 0.8],
+          ["k", 0.92, 3.6, 0.7, 0.8],
+          ["D", 0.07, 0.1, 1.2, 2.05, "#5d2226"]
+        ],
+        "l-1": [["L", 0.4, 0.1, 2.8, 2.8, "#5d2226"]],
+        "g1": [],
+        "g-1": [
+          ["k", 0.28, 3.4, 0.7, 0.8],
+          ["k", 0.72, 3, 0.7, 0.8],
+          ["k", 0.28, 1.2, 0.8, 0.9],
+          ["k", 0.72, 1, 0.8, 0.9],
+          ["k", 0.5, 5.2, 0.6, 0.8]
+        ]
+      }
+    },
+    {
+      "box": [517.4, 1506.4, 0.1, 8, 5.4, 2.6, 4.8],
+      "shape": "gable",
+      "wall": "#74292f",
+      "roof": "#7b655c",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.2,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["D", 0.5, 0.1, 0.95, 2.05, "#5d2226"]],
+        "l-1": [],
+        "g1": [["k", 0.5, 2.9, 0.6, 0.8]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 503.6, 1470.6, 12],
+      ["broadleaf", 508.6, 1474.4, 11],
+      ["spruce", 488.6, 1462.8, 13]
+    ],
+    "gone": [
+      [541.5, 1549.5],
+      [570.5, 1545.5],
+      [577.5, 1544.5],
+      [546.5, 1478.5],
+      [512.5, 1463.5],
+      [520.3, 1480.5],
+      [502.5, 1488.5],
+      [501.5, 1497.5],
+      [513.5, 1500.8]
+    ]
+  }
+}
