@@ -1,0 +1,122 @@
+{
+  "id": "ADAL-071",
+  "title": "Kimestad",
+  "facts": [
+    "Kimestad ligger på en høyde med jorder ned mot Adalsbekken på begge sider. Veien kommer inn mellom låven og våningshuset",
+    "På flyfotoet fra 18. mai 1964 er åkrene nypløyd, og det lå en lys haug ute på jordet bak huset",
+    "Husene er målt opp på loddrette flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets stedsnavnregister: navnet Kimestad",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som drev gården i 1964",
+    "Når husene ble bygd",
+    "Vegger, vinduer og farger. De er antatt"
+  ],
+  "basis": "map",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Kimestadveien 111",
+  "property": "51/3",
+  "buildings": [
+    {
+      "box": [-2004.6, -1342, 1.71, 25.4, 11.6, 4.8, 9.1],
+      "shape": "gable",
+      "wall": "#8a3436",
+      "roof": "#8f6657",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "annexes": [
+          {
+            "face": "l",
+            "from": 0,
+            "to": 4,
+            "out": 3.6,
+            "high": 3,
+            "low": 2.4,
+            "roof": "lean",
+            "features": [["D", 0.5, 0.1, 1, 2.05, "#6c2b2e"]]
+          }
+        ],
+        "lower": {
+          "to": 2.5,
+          "colour": "#dedbd0",
+          "kind": 5
+        },
+        "boarded": true,
+        "chimneys": [],
+        "plinthColour": "#dedbd0"
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.33, 0.1, 3.2, 3.2, "#6c2b2e"],
+          ["L", 0.81, 0.1, 2.8, 2.9, "#6c2b2e"]
+        ],
+        "l-1": [
+          ["L", 0.57, 0.1, 3.2, 3.2, "#6c2b2e"],
+          ["k", 0.1, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.2, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.85, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ],
+        "g1": [
+          ["k", 0.5, 6.3, 0.8, 1, "#e6e2d6"],
+          ["L", 0.5, 0.1, 2.8, 2.9, "#6c2b2e"]
+        ],
+        "g-1": [
+          ["k", 0.5, 6.3, 0.8, 1, "#e6e2d6"],
+          ["k", 0.25, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.75, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ]
+      }
+    },
+    {
+      "box": [-1968.4, -1347, 0.14, 17, 10, 3.4, 7.0],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#8a6a5e",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [
+          [-3.4, 0, "brick"],
+          [3.6, 0, "brick"]
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.1, 1.2, 1.1, 1.35],
+          ["F", 0.3, 1.2, 1.1, 1.35],
+          ["F", 0.5, 1.2, 1.1, 1.35],
+          ["F", 0.9, 1.2, 1.1, 1.35],
+          ["D", 0.7, 0.4, 0.95, 2.05, "#7a3a34"]
+        ],
+        "l-1": [
+          ["F", 0.1, 1.2, 1.1, 1.35],
+          ["F", 0.5, 1.2, 1.1, 1.35],
+          ["F", 0.9, 1.2, 1.1, 1.35]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.1, 1.35],
+          ["F", 0.7, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1.1, 1.35],
+          ["F", 0.72, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "site": {
+      "heaps": [[-1976, -1328, 0, 6, 5, 1]]
+    }
+  }
+}
