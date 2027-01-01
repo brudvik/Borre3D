@@ -1,0 +1,163 @@
+{
+  "id": "AASGAARDSTRAND-439",
+  "title": "Gården i enden av Kirkeenga",
+  "facts": [
+    "Lite gårdsbruk ved veien fra Kjær mot Ra, med skogen på den ene siden og åkrene på den andre. Våningshuset er hvitt med brunt tak. Låven er rød på langsiden og har grå, umalte bord i gavlen",
+    "Et gammelt uthus av brune bord med rustrødt tegltak ligger sør for huset, og et langt skjul på andre siden av veien",
+    "Veien gikk tvers gjennom tunet, mellom huset og skjulet, og videre nordover til Ra"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002685 og 002687",
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115601",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hva bruket het, og hvem som drev det",
+    "Når husene ble bygd",
+    "Veggene mot vest og nord. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Kirkeenga 15",
+  "property": "2/8",
+  "buildings": [
+    {
+      "box": [-884.6, -3151, 1.53, 13.6, 8.4, 3.6, 6.9],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#84675e",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.15, 1.1, 1, 1.4],
+          ["F", 0.4, 1.1, 1, 1.4],
+          ["F", 0.85, 1.1, 1, 1.4],
+          ["D", 0.62, 0.5, 0.95, 2.05, "#6a4a35"]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["D", 0.35, 0.5, 0.95, 2.05, "#7a5632"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.1, 1, 1.4],
+          ["F", 0.7, 1.1, 1, 1.4],
+          ["F", 0.5, 3.9, 0.9, 1.2]
+        ]
+      }
+    },
+    {
+      "box": [-867.8, -3132.4, -0.1, 18, 12, 5, 9],
+      "shape": "gable",
+      "wall": "#8a3436",
+      "roof": "#7d5b55",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.9,
+        "gableColour": "#8d8880",
+        "stonePlinth": true,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["k", 0.1, 3.9, 0.7, 0.6, "#dedace"],
+          ["k", 0.21, 3.9, 0.7, 0.6, "#dedace"],
+          ["k", 0.32, 3.9, 0.7, 0.6, "#dedace"],
+          ["k", 0.43, 3.9, 0.7, 0.6, "#dedace"],
+          ["k", 0.54, 3.9, 0.7, 0.6, "#dedace"],
+          ["k", 0.65, 3.9, 0.7, 0.6, "#dedace"],
+          ["k", 0.76, 3.9, 0.7, 0.6, "#dedace"],
+          ["k", 0.87, 3.9, 0.7, 0.6, "#dedace"],
+          ["L", 0.62, 0.1, 2.2, 2.3, "#dedace"],
+          ["k", 0.8, 1.3, 0.8, 0.9]
+        ],
+        "l-1": [],
+        "g1": [
+          ["X", 0.5, 0.2, 11.2, 4.9, "#8d8880"],
+          ["L", 0.5, 0.5, 3, 3, "#77726a"]
+        ],
+        "g-1": [["L", 0.5, 0.1, 3.2, 3, "#6c2b2e"]]
+      }
+    },
+    {
+      "box": [-876.6, -3176.2, 1.45, 11.4, 7.6, 2.8, 5.2],
+      "shape": "gable",
+      "wall": "#7a5f4c",
+      "roof": "#9a6a52",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.1, 2.2, 2.1, "#655040"],
+          ["k", 0.7, 1.2, 0.7, 0.6]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-899.6, -3143.4, -0.05, 9, 5, 2.5, 4],
+      "shape": "gable",
+      "wall": "#8d8880",
+      "roof": "#84675e",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["O", 0.3, 0.1, 2.2, 1.9],
+          ["D", 0.75, 0.1, 0.95, 2.05, "#6f6a64"]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-902.6, -3155, 0, 2.2, 2, 2, 2.5],
+      "shape": "lean",
+      "wall": "#eceae2",
+      "roof": "#bdbab0",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["D", 0.5, 0.05, 0.8, 2.05, "#a5a294"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [["broadleaf", -893, -3121.6, 15]]
+  }
+}
