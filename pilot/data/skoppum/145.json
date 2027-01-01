@@ -1,0 +1,68 @@
+{
+  "id": "SKOPPUM-145",
+  "title": "Hus på grusplass nordøst for Solberg",
+  "facts": [
+    "Nesten kvadratisk hus på en nyplanert tomt. Grusen rundt huset er lys og bar, så det var trolig nytt i 1964. Ved det nordøstre hjørnet ligger et lite, lyst bygg eller en terrasse",
+    "Målt opp på et loddrett flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+  ],
+  "sources": ["Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage"],
+  "missing": ["Hvem som bodde der i 1964", "Når huset ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "basis": "map",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "buildings": [
+    {
+      "box": [-1643.9, 2583.4, 1.57, 9, 8.8, 2.8, 4.6],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#8a6a5e",
+      "isOld": false,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-0.4, 0, "white"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.25, 1.2, 1.5, 1.2],
+          ["F", 0.75, 1.2, 1.5, 1.2],
+          ["D", 0.5, 0.4, 0.95, 2.05, "#7a3a34"]
+        ],
+        "l-1": [
+          ["F", 0.25, 1.2, 1.5, 1.2],
+          ["F", 0.75, 1.2, 1.5, 1.2]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.5, 1.2],
+          ["F", 0.7, 1.2, 1.5, 1.2]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1.5, 1.2],
+          ["F", 0.72, 1.2, 1.5, 1.2]
+        ]
+      }
+    },
+    {
+      "box": [-1639, 2590.2, 0, 5.4, 4.2, 2.3, 3.7],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#c9c5bb",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.35, 0.05, 2.3, 2.1, "#8b8a84"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ]
+}
