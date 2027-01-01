@@ -1,0 +1,63 @@
+{
+  "id": "HORTEN-619",
+  "title": "Halvdan Svartes gate 12, sageier Braathens hus",
+  "facts": [
+    "Her bodde Torger Braathen, som drev et sagbruk på nordsiden av Bråtenbakken. Bakken ble kalt opp etter ham",
+    "Saga brant ned en gang på 1920-tallet. Gnister fra et lokomotiv skal ha tent en haug med sagflis",
+    "Braathen solgte huset 4. september 1928 til skipsfører Alfred Johnsen",
+    "Målt i flyfotoet er huset omtrent 13,0 x 9,0 m"
+  ],
+  "sources": [
+    "Borreminne 2004 s. 91–92 (Øivind Beckmann, «Uoffisielle stedsnavn»), https://www.borreminne.com/article/274-uoffisielle-stednavn",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002488: litt av taket",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Når huset ble bygd",
+    "Vegger, vinduer og høyder. Huset sees bare ovenfra, og resten er antatt etter nabohusene"
+  ],
+  "basis": "photo",
+  "colours": "Det oransje taket sees så vidt på et fargefoto fra 1960. Veggfargen er antatt",
+  "address": "Halvdan Svartes gate 12",
+  "property": "126/329",
+  "buildings": [
+    {
+      "box": [1204.6, 2224.9, 1.335, 13, 9, 4.7, 8.2],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#b9785a",
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[0.8, -0.3, "brick"]],
+        "boarded": true
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.24, 1.0, 2.2, 1.35],
+          ["F", 0.56, 1.15, 1.15, 1.2],
+          ["F", 0.84, 1.15, 1.15, 1.2]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.15, 1.1, 1.2],
+          ["D", 0.5, 0.25, 0.95, 2.05],
+          ["F", 0.8, 1.15, 1.1, 1.2]
+        ],
+        "g1": [
+          ["F", 0.3, 1.15, 1.1, 1.2],
+          ["F", 0.72, 1.15, 1.1, 1.2],
+          ["F", 0.5, 3.1, 1.1, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.15, 1.1, 1.2],
+          ["F", 0.72, 1.15, 1.1, 1.2],
+          ["F", 0.5, 3.1, 1.1, 1.1]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "isNew": true
+  },
+  "replaces": [[1201.8, 2224.8]]
+}
