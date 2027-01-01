@@ -1,0 +1,66 @@
+{
+  "id": "OYENE-109",
+  "title": "Verkstedet nord for hallene",
+  "facts": [
+    "Et hus på tretti ganger tretten meter med lyst tak, der veien svinger rundt hallene",
+    "Etter krigen kom det et båtverksted og flere andre hus her. Hvilket hus som var båtverkstedet, går ikke fram av kildene",
+    "Huset er revet"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "Lokalhistoriewiki, «Vealøs (Horten)» (https://lokalhistoriewiki.no/wiki/Veal%C3%B8s_(Horten)), bygd på Forsvarets verneplan"
+  ],
+  "missing": ["Vinduene og dørene. Flyfotoet viser bare taket"],
+  "basis": "photo",
+  "colours": "Lys puss. Veggene og fargene er antatt",
+  "buildings": [
+    {
+      "box": [2199.8, 6723.2, -1.0297, 30.4, 12.8, 4.6, 6.2],
+      "shape": "gable",
+      "wall": "#d8d1c0",
+      "roof": "#85867f",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 5,
+        "roofKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.14, 2, 0.9, 0.8, "#7c766a"],
+          ["T", 0.284, 2, 0.9, 0.8, "#7c766a"],
+          ["T", 0.428, 2, 0.9, 0.8, "#7c766a"],
+          ["T", 0.572, 2, 0.9, 0.8, "#7c766a"],
+          ["T", 0.716, 2, 0.9, 0.8, "#7c766a"],
+          ["T", 0.86, 2, 0.9, 0.8, "#7c766a"],
+          ["L", 0.5, 0.05, 2.2, 2.3, "#4a2722"]
+        ],
+        "l-1": [
+          ["T", 0.14, 2, 0.9, 0.8, "#7c766a"],
+          ["T", 0.284, 2, 0.9, 0.8, "#7c766a"],
+          ["T", 0.428, 2, 0.9, 0.8, "#7c766a"],
+          ["T", 0.572, 2, 0.9, 0.8, "#7c766a"],
+          ["T", 0.716, 2, 0.9, 0.8, "#7c766a"],
+          ["T", 0.86, 2, 0.9, 0.8, "#7c766a"]
+        ],
+        "g1": [["L", 0.5, 0.05, 2.6, 2.5, "#4a2722"]],
+        "g-1": [],
+        "trim": "#7c766a"
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [2182.4, 6734.0],
+        [2201.1, 6702.8],
+        [2217.2, 6712.4],
+        [2198.5, 6743.6]
+      ]
+    ]
+  }
+}
