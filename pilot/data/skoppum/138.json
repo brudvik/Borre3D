@@ -1,178 +1,130 @@
 {
   "id": "SKOPPUM-138",
-  "title": "Hus med høy hekk ved Vikveien",
+  "title": "Det hvite huset mellom Sande-gårdene",
   "facts": [
-    "Ganske stort hus med skifergrått tak, et lavere tilbygg i hver ende og veranda mot sør. Hagen er skjermet av en høy, tett hekk i vest og et høyt gjerde i nord",
-    "18. mai 1964 sto det en mørk bil på grusplassen foran garasjen. To store grantrær skygget for innkjørselen, og bjørkene langs veien hadde ennå ikke fått blader",
-    "Husene er målt opp på loddrette flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+    "Hvitt hus med halvvalmet tak, på jordet mellom Vestre og Østre Sande. 19. mai 1950 hadde det veranda med trapp i sørvest, vinduer med tre ruter mot sør og øst, flaggstang, plen og klesvask på snora",
+    "I 1964 var det kommet et lavt tilbygg mot nord, et gårdsrom i øst og en lav hekk rundt plenen. Flaggstanga sto der fortsatt, og det var plantet en liten frukthage nærmest Vikveien",
+    "Langs østsiden av Vikveien sto en rekke høye lauvtrær. De var nakne både 19. mai 1950 og 18. mai 1964. I modellen er de tegnet med blader"
   ],
   "sources": [
+    "Skråfoto fra Widerøe, 19. mai 1950 (Nasjonalbiblioteket, falt i det fri), nr. 022281: veggene mot sør og øst, verandaen og hagen",
     "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
     "Kartverkets adresseregister: dagens adresse"
   ],
-  "missing": ["Hvem som bodde der i 1964", "Når husene ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest, og veggene på tilbygget. De er antatt",
+    "Hva slags trær som sto langs Vikveien. At det var ask, er antatt fordi de kom så sent i blad"
+  ],
   "basis": "map",
   "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
   "address": "Vikveien 545",
   "property": "42/53",
   "buildings": [
     {
-      "box": [-1596.7, 641.3, 0.27, 16.4, 10.4, 3.4, 7.1],
+      "box": [-1596.8, 641.9, 0.12, 10.6, 8.2, 3.3, 7.2],
       "shape": "gable",
-      "wall": "#eceae2",
-      "roof": "#6b6562",
+      "wall": "#eeece5",
+      "roof": "#8b8580",
       "isOld": true,
       "parts": {
-        "plinth": 0.5,
-        "chimneys": [
-          [-3.6, 0, "white"],
-          [-4.6, 1.6, "brick"]
-        ],
+        "plinth": 0.45,
+        "chimneys": [[1.6, -0.5, "white"]],
+        "halfHip": 0.42,
+        "boarded": true,
+        "wallKind": 2,
         "annexes": [
           {
-            "face": "g",
-            "from": -2.6,
-            "to": 3.4,
-            "out": 4.2,
-            "high": 3.2,
-            "low": 2.6,
+            "face": "l",
+            "from": -5.3,
+            "to": -0.9,
+            "out": 2.3,
+            "high": 2.95,
+            "low": 2.55,
             "roof": "lean",
-            "features": [
-              ["F", 0.3, 1.2, 1.2, 1.2],
-              ["D", 0.7, 0.3, 1, 2.05, "#6a4a35"]
-            ]
+            "open": true,
+            "floor": 0.5,
+            "rail": true,
+            "stairs": -1,
+            "skirt": true,
+            "features": []
           },
           {
-            "face": "g",
-            "from": -3.8,
-            "to": 2.8,
-            "out": 4.6,
-            "high": 3.2,
-            "low": 2.6,
-            "roof": "lean",
+            "face": "l",
             "back": true,
+            "from": -5.1,
+            "to": 0.4,
+            "out": 2.8,
+            "high": 2.9,
+            "low": 2.4,
+            "roof": "lean",
             "features": [
-              ["F", 0.3, 1.2, 1.2, 1.2],
-              ["F", 0.7, 1.2, 1.2, 1.2]
+              ["F", 0.25, 1.1, 0.9, 1],
+              ["D", 0.75, 0.3, 0.95, 2, "#6a5a48"]
             ]
           }
-        ],
-        "boarded": true,
-        "wallKind": 2
+        ]
       },
       "walls": {
         "l1": [
-          ["F", 0.12, 1.2, 1.1, 1.35],
-          ["F", 0.38, 1.2, 1.1, 1.35],
-          ["F", 0.62, 1.2, 1.1, 1.35],
-          ["D", 0.88, 0.4, 0.95, 2.05, "#5f6b62"]
+          ["D", 0.24, 0.5, 0.95, 2.05, "#7a5238"],
+          ["G", 0.87, 1.15, 1.6, 1.25]
         ],
-        "l-1": [
-          ["F", 0.12, 1.2, 1.1, 1.35],
-          ["F", 0.62, 1.2, 1.1, 1.35]
-        ],
+        "l-1": [["F", 0.8, 1.2, 1.1, 1.25]],
         "g1": [
-          ["F", 0.3, 1.2, 1.1, 1.35],
-          ["F", 0.7, 1.2, 1.1, 1.35],
-          ["F", 0.5, 3.9, 0.95, 1.25]
+          ["F", 0.12, 1.15, 1.15, 1.25],
+          ["G", 0.72, 1.15, 1.7, 1.25],
+          ["F", 0.45, 3.75, 1.2, 1.2]
         ],
         "g-1": [
-          ["F", 0.28, 1.2, 1.1, 1.35],
-          ["F", 0.72, 1.2, 1.1, 1.35],
-          ["F", 0.5, 3.9, 0.95, 1.25]
+          ["F", 0.28, 1.15, 1.1, 1.25],
+          ["F", 0.72, 1.15, 1.1, 1.25],
+          ["F", 0.5, 3.75, 1.1, 1.2]
         ]
-      }
-    },
-    {
-      "box": [-1592, 666.8, 1.33, 6.4, 4.6, 2.3, 3.8],
-      "shape": "gable",
-      "wall": "#857a6c",
-      "roof": "#6b6562",
-      "isOutbuilding": true,
-      "isOld": true,
-      "parts": {
-        "plinth": 0.15,
-        "boarded": true,
-        "chimneys": []
-      },
-      "walls": {
-        "l1": [],
-        "l-1": [],
-        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
-        "g-1": [
-          ["D", 0.36, 0.05, 1, 2.05, "#5f554c"],
-          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
-        ]
-      }
-    },
-    {
-      "box": [-1599.1, 658.8, 1.33, 4.6, 2.6, 2.1, 3.0],
-      "shape": "gable",
-      "wall": "#8a3436",
-      "roof": "#6b6562",
-      "isOutbuilding": true,
-      "isOld": true,
-      "parts": {
-        "plinth": 0.15,
-        "boarded": true,
-        "chimneys": []
-      },
-      "walls": {
-        "l1": [["D", 0.45, 0.05, 1, 2.05, "#6c2b2e"]],
-        "l-1": [],
-        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
-        "g-1": []
       }
     }
   ],
   "garden": {
-    "cars": [[-1591.6, 661, "car", "#2f3338", 78]],
+    "flagpoles": [[-1597.4, 628.6, 11]],
     "hedges": [
       [
         [
-          [-1621.4, 652],
-          [-1618.6, 640],
-          [-1615.4, 627.8]
+          [-1603.2, 627.6],
+          [-1588.7, 627.6],
+          [-1588.7, 635.8]
         ],
-        2.6,
-        2.6
-      ]
-    ],
-    "fences": [
-      [
-        [
-          [-1621.8, 657.9],
-          [-1603.4, 662]
-        ],
-        "boards",
-        1.7
-      ],
-      [
-        [
-          [-1660, 651],
-          [-1626, 654]
-        ],
-        "rail",
-        1
+        0.8,
+        0.6
       ]
     ],
     "trees": [
-      ["spruce", -1593.5, 679.5, 15],
-      ["spruce", -1589.5, 673, 13],
-      ["spruce", -1577.5, 668, 16],
-      ["spruce", -1573.5, 663.5, 15],
-      ["pine", -1582, 688, 13],
-      ["pine", -1577.5, 692, 12],
-      ["broadleaf", -1564.8, 654.2, 9],
-      ["birch", -1561.5, 676, 12],
-      ["birch", -1560, 669, 13],
-      ["birch", -1562, 659, 13],
-      ["birch", -1555.5, 650, 12],
-      ["birch", -1562.5, 640, 9]
+      ["fruit", -1582.1, 630.6, 2.6],
+      ["fruit", -1577.1, 630.7, 2.6],
+      ["fruit", -1571.7, 631.2, 2.8],
+      ["fruit", -1576.7, 623.8, 2.6],
+      ["fruit", -1569.9, 624.3, 2.8],
+      ["fruit", -1579.9, 649.2, 2.6],
+      ["fruit", -1576.7, 647.4, 2.6],
+      ["fruit", -1565.8, 642.8, 2.8],
+      ["ash", -1571.6, 729.4, 13],
+      ["ash", -1567.7, 716, 14],
+      ["ash", -1563.8, 704, 12],
+      ["ash", -1560, 688, 14],
+      ["ash", -1557.7, 679.4, 13],
+      ["ash", -1554.9, 669.4, 14],
+      ["ash", -1551.6, 659, 15],
+      ["ash", -1549.4, 649.5, 13],
+      ["ash", -1546.6, 640.5, 14],
+      ["ash", -1543.8, 630.5, 12]
     ],
     "bushes": [
-      ["bush", -1578.5, 635.5, 1.6],
-      ["bush", -1593, 630.8, 1.8]
+      ["bush", -1604.3, 632.1, 1.5],
+      ["bush", -1601.2, 632.6, 1.3],
+      ["bush", -1592.5, 634, 0.9],
+      ["bush", -1612, 631.5, 1.4],
+      ["bush", -1609, 634.5, 1.2],
+      ["bush", -1614.5, 629.5, 1.2]
     ]
   },
   "replaces": [[-1597.8, 642.4]]

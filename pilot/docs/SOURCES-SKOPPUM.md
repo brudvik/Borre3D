@@ -130,6 +130,9 @@ Norges handelskalender 1964/65, page 1262, has a list for Skoppum. The address b
   railway. It is filled in today. How deep the road went, and the walls, are assumed from the other two underpasses.
 - **Plants in Sandedammen**: the edge of sedge and the water lilies between the north corner and the dam are in Widerøe's
   103139 of 3 September 1956. That there were fewer and smaller leaves in May is assumed.
+- **The white house between the farms** (SKOPPUM-138): Widerøe's 022281 of 19 May 1950 shows its south and east walls, the
+  porch, the flagpole and the long low shed of SKOPPUM-101. The aerial photo of 1964 in 0.165 m shows the low part to the
+  north, the yard, the hedge and the fruit trees. There was no garage and no tall hedge, as an earlier drawing had.
 - **Vestre Sande** (SKOPPUM-100) and the nursery (101) are drawn after Widerøe's BK-4512 of 1947, seen from the south:
   the walls, the glazed porch with its balcony, the barn with walls of stone in its southern half, the gateposts and the
   mast with the transformer. Every fruit tree stands where the photo of 1964 shows one. The three large trees of 1947
