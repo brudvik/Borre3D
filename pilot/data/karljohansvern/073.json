@@ -1,0 +1,90 @@
+{
+  "id": "KARLJOHANSVERN-073",
+  "title": "Det store huset ved Møringaveien",
+  "facts": [
+    "Et to etasjer høyt hus med saltak ligger i svingen nord for porten til Møringa. Det står ennå",
+    "På flyfotoet er et lite felt ved siden av huset malt svart. Slikt ble gjort med det militære ville holde hemmelig"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder"
+  ],
+  "missing": [
+    "Hva huset ble brukt til, og når det ble bygd",
+    "Fargen og vinduene. De er antatt",
+    "Hva som er skjult under det svarte feltet. Der er det ikke tegnet noe"
+  ],
+  "basis": "photo",
+  "colours": "Grå vegger og grått tak. Fargene er antatt ut fra flyfotoet",
+  "buildings": [
+    {
+      "box": [2271.2, 5228, -1.4957, 24, 12, 6.6, 10.6],
+      "shape": "gable",
+      "wall": "#a39e90",
+      "roof": "#7d7b76",
+      "parts": {
+        "chimneys": [
+          [-5, 0.4, "brick"],
+          [6, 0.4, "brick"]
+        ],
+        "wallKind": 5,
+        "plinth": 0.6,
+        "plinthColour": "#8f8b82",
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.5, 0.4, 1.3, 2.2, "#5f4c3b"],
+          ["T", 0.07, 1.2, 1.2, 1.4, "#efece2"],
+          ["T", 0.213, 1.2, 1.2, 1.4, "#efece2"],
+          ["T", 0.357, 1.2, 1.2, 1.4, "#efece2"],
+          ["T", 0.643, 1.2, 1.2, 1.4, "#efece2"],
+          ["T", 0.787, 1.2, 1.2, 1.4, "#efece2"],
+          ["T", 0.93, 1.2, 1.2, 1.4, "#efece2"],
+          ["T", 0.07, 4.2, 1.2, 1.3, "#efece2"],
+          ["T", 0.213, 4.2, 1.2, 1.3, "#efece2"],
+          ["T", 0.357, 4.2, 1.2, 1.3, "#efece2"],
+          ["T", 0.5, 4.2, 1.2, 1.3, "#efece2"],
+          ["T", 0.643, 4.2, 1.2, 1.3, "#efece2"],
+          ["T", 0.787, 4.2, 1.2, 1.3, "#efece2"],
+          ["T", 0.93, 4.2, 1.2, 1.3, "#efece2"]
+        ],
+        "l-1": [
+          ["T", 0.07, 1.2, 1.2, 1.4, "#efece2"],
+          ["T", 0.213, 1.2, 1.2, 1.4, "#efece2"],
+          ["T", 0.357, 1.2, 1.2, 1.4, "#efece2"],
+          ["T", 0.5, 1.2, 1.2, 1.4, "#efece2"],
+          ["T", 0.643, 1.2, 1.2, 1.4, "#efece2"],
+          ["T", 0.787, 1.2, 1.2, 1.4, "#efece2"],
+          ["T", 0.93, 1.2, 1.2, 1.4, "#efece2"],
+          ["T", 0.07, 4.2, 1.2, 1.3, "#efece2"],
+          ["T", 0.213, 4.2, 1.2, 1.3, "#efece2"],
+          ["T", 0.357, 4.2, 1.2, 1.3, "#efece2"],
+          ["T", 0.5, 4.2, 1.2, 1.3, "#efece2"],
+          ["T", 0.643, 4.2, 1.2, 1.3, "#efece2"],
+          ["T", 0.787, 4.2, 1.2, 1.3, "#efece2"],
+          ["T", 0.93, 4.2, 1.2, 1.3, "#efece2"]
+        ],
+        "g1": [
+          ["T", 0.2, 1.2, 1.2, 1.4, "#efece2"],
+          ["T", 0.5, 1.2, 1.2, 1.4, "#efece2"],
+          ["T", 0.8, 1.2, 1.2, 1.4, "#efece2"],
+          ["T", 0.2, 4.2, 1.2, 1.3, "#efece2"],
+          ["T", 0.5, 4.2, 1.2, 1.3, "#efece2"],
+          ["T", 0.8, 4.2, 1.2, 1.3, "#efece2"],
+          ["T", 0.5, 7.2, 1, 1, "#efece2"]
+        ],
+        "g-1": [
+          ["T", 0.2, 1.2, 1.2, 1.4, "#efece2"],
+          ["T", 0.5, 1.2, 1.2, 1.4, "#efece2"],
+          ["T", 0.8, 1.2, 1.2, 1.4, "#efece2"],
+          ["T", 0.2, 4.2, 1.2, 1.3, "#efece2"],
+          ["T", 0.5, 4.2, 1.2, 1.3, "#efece2"],
+          ["T", 0.8, 4.2, 1.2, 1.3, "#efece2"],
+          ["T", 0.5, 7.2, 1, 1, "#efece2"]
+        ],
+        "trim": "#eceae0"
+      }
+    }
+  ]
+}
