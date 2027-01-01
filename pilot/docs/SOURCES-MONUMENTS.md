@@ -11,7 +11,7 @@ the address is in a footnote in Borreminne 2014, p. 27. The figures are shaped i
 | ------------------ | ----------------------------------------- | ----------------------------- | ------------------------------------ | -------------------------------------- |
 | HORTEN-032         | «Appell», the fallen of the town, O. Hilt | Two postcards by Mittet       | The postcards and the aerial photo   | The back, the flowers, the wreath      |
 | HORTEN-063         | The fountain on Torget, C. E. Paulsen     | No words known                | Three postcards and the aerial photo | The face of the bear, the fourth child |
-| HORTEN-387         | Leif Welding Olsen, C. E. Paulsen         | Postcards by Mittet           | Aerial photo of 18 May 1964          | The back, the bed, the wreath          |
+| HORTEN-387         | Leif Welding Olsen, C. E. Paulsen         | Postcards by Mittet, SH 1978  | Aerial photo of 18 May 1964          | The back, the bed, the wreath          |
 | HORTEN-388         | Oscar Wisting with his dog, Paulsen       | Two postcards                 | His shadow in the same photo         | The back, the size, the wreath         |
 | HORTEN-389         | «Knelende hjort», Ørnulf Bast             | A negative by Mittet, SH 1978 | The trees, a gate and the aerial     | The colours                            |
 | HORTEN-390         | «Fole», Arne Durban                       | SH 1978, a newer photo in HL  | The aerial, but not which spot on it | Its direction, the signs, playthings   |
@@ -67,6 +67,10 @@ the wreaths looked like, and where they lay, is assumed.
   the stone were turned towards the road and Gressbanen (GJ 27 September 1952, p. 3: «Weldingstatuen er snudd»). The
   postcards are older. A photo in Borreminne 2018, p. 59, shows it as it stood afterwards.
 - **The height** is from the shadow in the aerial photo: about 4.5 metres in all.
+- **The figure** is shaped after the postcard from his left side and the photo in SH
+  («[Leif Welding](https://www-bib.hive.no/tekster/horten-borre/skulptur/welding.html)») from his right side. The places
+  of the joints are measured in both. The [newer photo](https://hortenleksikon.min-sky.org/bilde/b63fcc3a-8305-4ee5-a5ed-b29b9b7398d0)
+  by Jan Ingar Hansen in HL is only used for comparing. SH also tells where it was cast.
 - **The ground** is from the [postcard no. 53](https://www.nb.no/items/59e0fe094414ab57edfeac4ae04a298f): gravel, a square bed
   with white flowers along the edge, and a mown lawn. How far the gravel reached is assumed.
 

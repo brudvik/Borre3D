@@ -168,6 +168,17 @@ class Clay:
 
     def panel(self, corners, high, over, soft=.004):
         """Raises the front inside some corners (u, y): a lapel or a pocket. ``over`` as in ``ridge``."""
+        cut, away, v = self._outline(corners, over)
+        share = 1 / (1 + np.exp(-away / soft * 4))
+        self.field[cut] = self.field[cut] - high * share * np.clip((v - over) / .03, 0, 1)
+
+    def patch(self, corners, thick, over, soft=.003):
+        """Lays a piece of cloth on the front, with sharp edges also where the front curves away. As ``panel``."""
+        cut, away, v = self._outline(corners, over)
+        self.merge(cut, np.maximum(np.maximum(self.field[cut] - thick, -away), over - v), soft)
+
+    def _outline(self, corners, over):
+        """The part of the block in front of some corners, the metres inside their outline, and how far out it is."""
         p = np.array(corners, float)
         cut, (u, y, v) = self._cut((*(p.min(0) - .03), over), (*(p.max(0) + .03), over + .6))
         edge, inside = 9., np.zeros(np.broadcast_shapes(u.shape, y.shape), bool)
@@ -177,8 +188,7 @@ class Clay:
             edge = np.minimum(edge, np.hypot(u - u0 - t * du, y - y0 - t * dy))
             if dy:
                 inside ^= ((y0 > y) != (y1 > y)) & (u < du * (y - y0) / dy + u0)
-        share = 1 / (1 + np.exp(-np.where(inside, edge, -edge) / soft * 4))
-        self.field[cut] = self.field[cut] - high * share * np.clip((v - over) / .03, 0, 1)
+        return cut, np.where(inside, edge, -edge), v
 
     def add(self, other, soft=.004):
         """Puts another block on, with the same cubes."""

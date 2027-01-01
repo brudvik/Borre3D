@@ -127,23 +127,28 @@ def boot(clay, at, turn, length=.3, high=.12, blunt=1.):
     return p
 
 
-def officer_cap(h, tilt=0):
-    """The cap of a naval officer on a head: a band, a wide soft crown, a peak and a badge."""
-    turn = turned(-13, 0, tilt)
+def officer_cap(h):
+    """The cap of a naval officer on a head: a band, a peak, a badge, and a wide soft crown, highest in front."""
+    turn = turned(-9, 0, 0)
     clay, at, size = h.clay, h.spot((0, .24, -.03)), h.size
     own = Part(clay, at, h.turn @ turn, size)
-    own.loft([(-.1, 0, 0, .33, .42), (.06, 0, 0, .34, .43)], .012)
-    own.loft([(.03, 0, 0, .345, .435), (.09, 0, -.01, .4, .48), (.15, 0, -.03, .42, .5), (.205, 0, -.04, .37, .44),
-              (.23, 0, -.04, .22, .28)], .01, 2, lambda a, y: .0025 * np.sin(5 * a + 1) * (np.abs(np.cos(a)) + .3))
-    own.ball((0, .19, .22), (.25, .13, .2), .1)
+    own.loft([(-.1, 0, 0, .335, .425), (.07, 0, 0, .345, .435)], .012)
+    # the crown leans backwards, so that it hangs over the band behind
+    soft = Part(clay, own.spot((0, .1, 0)), h.turn @ turn @ turned(-21, 0, 0), size)
+    soft.loft([(-.06, 0, .01, .345, .42), (0, 0, -.015, .415, .5), (.06, 0, -.03, .435, .525), (.12, 0, -.03, .4, .48),
+               (.165, 0, -.02, .26, .33)], .015, 2, lambda a, y: .005 * np.sin(5 * a + 1) * (np.abs(np.cos(a)) + .3))
+    own.ball((0, .23, .28), (.22, .17, .13), .1)
+    for u, lean in ((-.17, .05), (.16, -.05), (.05, .03)):
+        own.tube([(u, .1, .4, .02), (u + lean, .27, .3, .026), (u + 1.6 * lean, .31, .1, .015)], .05)
     # the peak slopes down over the forehead
     peak = clay.like()
     p = Part(peak, at, h.turn @ turn @ turned(24, 0, 0), size)
-    p.loft([(-.03, 0, .22, .3, .33), (-.002, 0, .22, .305, .335)], .004)
+    p.loft([(-.03, 0, .22, .31, .35), (-.002, 0, .22, .315, .355)], .004)
     p.box((0, 0, -.3), (.6, .3, .4), carve=True)
     clay.add(peak, .004)
-    own.ball((0, .05, .425), (.055, .06, .03), .008)
-    own.tube([(-.26, -.045, .32, .014), (0, -.05, .43, .015), (.26, -.045, .32, .014)], .004)
+    own.ball((0, .1, .43), (.06, .085, .035), .008)
+    own.ball((0, .2, .415), (.03, .035, .03), .008)
+    own.tube([(-.27, -.045, .33, .016), (0, -.05, .445, .017), (.27, -.045, .33, .016)], .004)
 
 
 def fine_head(at, height, turn=None, cell=.0022, neck=.062, triangles=7000, **look):
