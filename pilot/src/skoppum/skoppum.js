@@ -5,6 +5,7 @@
 import { layLumberYard } from './lumber.js';
 import { buildMillDam } from './mill-dam.js';
 import { buildSandeMill } from './mill.js';
+import { plantMillPond } from './pond-plants.js';
 
 /**
  * Builds Sande mølle with its dam, and the yard of the sawmill.
@@ -12,5 +13,6 @@ import { buildSandeMill } from './mill.js';
 export function buildSkoppum() {
   buildSandeMill();
   buildMillDam();
+  plantMillPond();
   layLumberYard();
 }

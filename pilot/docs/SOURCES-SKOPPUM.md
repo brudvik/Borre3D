@@ -128,6 +128,8 @@ Norges handelskalender 1964/65, page 1262, has a list for Skoppum. The address b
   heap show where it stood. All walls are assumed. That it was a sawmill until late in the 1960s is from the book.
 - **The underpass at Sande sag**: in the photo of 1964 the road to the mill ran west of the sawmill and below the
   railway. It is filled in today. How deep the road went, and the walls, are assumed from the other two underpasses.
+- **Plants in Sandedammen**: the edge of sedge and the water lilies between the north corner and the dam are in Widerøe's
+  103139 of 3 September 1956. That there were fewer and smaller leaves in May is assumed.
 - **Vestre Sande** (SKOPPUM-100) and the nursery (101) are drawn after Widerøe's BK-4512 of 1947, seen from the south:
   the walls, the glazed porch with its balcony, the barn with walls of stone in its southern half, the gateposts and the
   mast with the transformer. Every fruit tree stands where the photo of 1964 shows one. The three large trees of 1947
