@@ -1,0 +1,160 @@
+{
+  "id": "KARLJOHANSVERN-080",
+  "title": "De to husene med flatt tak i bakken",
+  "facts": [
+    "To høye hus med flate, lyse tak ligger på skrå i bakken mot batteriet. Det største er skåret inn i skråningen, med en lav mur og en gang bak",
+    "Husene er borte nå, og skogen har vokst over tomta"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder"
+  ],
+  "missing": [
+    "Hva husene ble brukt til, og når de ble bygd og revet",
+    "Høyden, som er regnet ut fra skyggen",
+    "Fargen, vinduene og dørene. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Lyse tak, som på flyfotoet. Veggene er antatt",
+  "buildings": [
+    {
+      "box": [2433, 5579, 0.6807, 16.7, 9.7, 6.7, 7],
+      "shape": "flat",
+      "wall": "#c9c4b4",
+      "roof": "#bcb9ae",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 5,
+        "flat": {
+          "edge": "#dedbd0",
+          "high": 0.3,
+          "over": 0.25
+        },
+        "plinth": 0.5,
+        "plinthColour": "#8f8b82"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.1, 4.1, 1.5, 1.4, "#efece2"],
+          ["T", 0.3, 4.1, 1.5, 1.4, "#efece2"],
+          ["T", 0.5, 4.1, 1.5, 1.4, "#efece2"],
+          ["T", 0.7, 4.1, 1.5, 1.4, "#efece2"],
+          ["T", 0.9, 4.1, 1.5, 1.4, "#efece2"]
+        ],
+        "l-1": [
+          ["D", 0.55, 0.2, 1.4, 2.2, "#5b6a6c"],
+          ["T", 0.1, 1.1, 1.5, 1.4, "#efece2"],
+          ["T", 0.3, 1.1, 1.5, 1.4, "#efece2"],
+          ["T", 0.7, 1.1, 1.5, 1.4, "#efece2"],
+          ["T", 0.9, 1.1, 1.5, 1.4, "#efece2"],
+          ["T", 0.1, 4.1, 1.5, 1.4, "#efece2"],
+          ["T", 0.3, 4.1, 1.5, 1.4, "#efece2"],
+          ["T", 0.5, 4.1, 1.5, 1.4, "#efece2"],
+          ["T", 0.7, 4.1, 1.5, 1.4, "#efece2"],
+          ["T", 0.9, 4.1, 1.5, 1.4, "#efece2"]
+        ],
+        "g1": [
+          ["T", 0.3, 4.1, 1.5, 1.4, "#efece2"],
+          ["T", 0.7, 4.1, 1.5, 1.4, "#efece2"]
+        ],
+        "g-1": [
+          ["T", 0.3, 1.1, 1.5, 1.4, "#efece2"],
+          ["T", 0.7, 1.1, 1.5, 1.4, "#efece2"],
+          ["T", 0.3, 4.1, 1.5, 1.4, "#efece2"],
+          ["T", 0.7, 4.1, 1.5, 1.4, "#efece2"]
+        ],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2428.8, 5583.4, 0.6807, 6.4, 3, 6.7, 7],
+      "shape": "flat",
+      "wall": "#c9c4b4",
+      "roof": "#bcb9ae",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 5,
+        "flat": {
+          "edge": "#dedbd0",
+          "high": 0.3,
+          "over": 0.25
+        },
+        "plinth": 0.5,
+        "plinthColour": "#8f8b82"
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [
+          ["T", 0.3, 1.1, 1.3, 1.4, "#efece2"],
+          ["T", 0.7, 1.1, 1.3, 1.4, "#efece2"],
+          ["T", 0.3, 4.1, 1.3, 1.4, "#efece2"],
+          ["T", 0.7, 4.1, 1.3, 1.4, "#efece2"]
+        ],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2444.6, 5590, -0.7505, 12.4, 8.8, 5.2, 5.5],
+      "shape": "flat",
+      "wall": "#c9c4b4",
+      "roof": "#bcb9ae",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 5,
+        "flat": {
+          "edge": "#dedbd0",
+          "high": 0.3,
+          "over": 0.25
+        },
+        "plinth": 0.5,
+        "plinthColour": "#8f8b82"
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.25, 0.1, 2.8, 2.6, "#7f8a8a"],
+          ["T", 0.5, 1.3, 1.4, 1.3, "#efece2"],
+          ["T", 0.71, 1.3, 1.4, 1.3, "#efece2"],
+          ["T", 0.92, 1.3, 1.4, 1.3, "#efece2"]
+        ],
+        "l-1": [
+          ["T", 0.08, 3.4, 1.3, 1.1, "#efece2"],
+          ["T", 0.36, 3.4, 1.3, 1.1, "#efece2"],
+          ["T", 0.64, 3.4, 1.3, 1.1, "#efece2"],
+          ["T", 0.92, 3.4, 1.3, 1.1, "#efece2"]
+        ],
+        "g1": [],
+        "g-1": [
+          ["T", 0.3, 1.3, 1.4, 1.3, "#efece2"],
+          ["T", 0.7, 1.3, 1.4, 1.3, "#efece2"]
+        ],
+        "trim": "#eceae0"
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [2430.5, 5566.6],
+          [2436.3, 5571.6]
+        ],
+        "masonry"
+      ],
+      [
+        [
+          [2437.5, 5572.8],
+          [2444.6, 5578.9]
+        ],
+        "masonry"
+      ]
+    ]
+  }
+}
