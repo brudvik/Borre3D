@@ -24,7 +24,7 @@ export default async function ({ pilot, wait, check }) {
   await run('the wall beside the gate stops', [32, -5, 90, 2.5], [35, 39.5, -7, -3]);
   await run('over the steps in the wall', [75.6, -50, -4, 2], [72, 78, -43, -33]);
   await run('the gravel road past the church', [35, 8, 48, 6], [50, 90, 25, 60]);
-  await run('to the vicarage', [262, 120, 122, 3], [275, 290, 103, 115]);
+  await run('along the drive of the vicarage', [266, 93, 95, 4], [276, 290, 88, 96]);
   await run('the town hall stops', [-240, -258, 240, 3], [-256, -240, -270, -258]);
   await run('along Raveien to the south', [-104, -182, 212, 5], [-140, -110, -225, -190]);
   await run('out on the pier', [526, -514.5, 133, 8], [535, 600, -580, -523]);
