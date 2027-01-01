@@ -1,0 +1,115 @@
+{
+  "id": "SKOPPUM-133",
+  "title": "Hyttene i grankanten",
+  "facts": [
+    "Flere små hus ligger spredt i granskogen øst for Solberg, uten kjørevei helt fram. De kan ha vært hytter",
+    "Husene er målt opp på loddrette flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Hvem som bodde der i 1964", "Når husene ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "basis": "map",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Vikveien 394",
+  "property": "35/14",
+  "buildings": [
+    {
+      "box": [-1757.5, 2474, 1.5, 10, 7.6, 2.8, 5.5],
+      "shape": "gable",
+      "wall": "#8a3436",
+      "roof": "#8a6a5e",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-0.5, 0, "white"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.25, 1.2, 1.1, 1.35],
+          ["F", 0.75, 1.2, 1.1, 1.35],
+          ["D", 0.5, 0.4, 0.95, 2.05, "#8a5a3a"]
+        ],
+        "l-1": [
+          ["F", 0.25, 1.2, 1.1, 1.35],
+          ["F", 0.75, 1.2, 1.1, 1.35]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.1, 1.35],
+          ["F", 0.7, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.3, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1.1, 1.35],
+          ["F", 0.72, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.3, 0.95, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-1743.3, 2478.3, -0.36, 9, 4, 2.3, 3.6],
+      "shape": "gable",
+      "wall": "#857a6c",
+      "roof": "#8f6657",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.41, 0.05, 1, 2.05, "#5f554c"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-1698.3, 2484, 0.03, 8.6, 7, 2.8, 5.3],
+      "shape": "gable",
+      "wall": "#8d6b52",
+      "roof": "#8a6a5e",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-0.4, 0, "white"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.25, 1.2, 1.1, 1.35],
+          ["F", 0.75, 1.2, 1.1, 1.35],
+          ["D", 0.5, 0.4, 0.95, 2.05, "#8a5a3a"]
+        ],
+        "l-1": [
+          ["F", 0.25, 1.2, 1.1, 1.35],
+          ["F", 0.75, 1.2, 1.1, 1.35]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.1, 1.35],
+          ["F", 0.7, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.3, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1.1, 1.35],
+          ["F", 0.72, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.3, 0.95, 1.25]
+        ]
+      }
+    }
+  ],
+  "replaces": [
+    [-1707.6, 2496.4],
+    [-1700.1, 2484.1],
+    [-1743.5, 2478.3],
+    [-1757.4, 2474.3]
+  ]
+}
