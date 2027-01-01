@@ -1,0 +1,47 @@
+{
+  "id": "OYENE-003",
+  "title": "Olavskilden ved Løvøy kapell",
+  "facts": [
+    "Kilden ligger sørøst for kapellet, ved foten av berget. Den er også kalt Hallvardskilden",
+    "Birkebeinernes saga forteller om kilden i 1217, og folk søkte hit lenge etter reformasjonen",
+    "Den gamle kilden lå noen få meter fra hjørnet av kapellet, og er siden flyttet hit",
+    "Vannåren ble skadet like etter at kapellet ble innviet i 1950, og ble ikke reparert før i 2001. I 1964 var det derfor lite vann her",
+    "Det er vanlig å kaste mynter i brønnen"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Norges Kirker, «Løvøy kapell» (https://norgeskirker.no/wiki/L%C3%B8v%C3%B8y_kapell): plassen og alderen",
+    "Horten menighet, «Løvøy kapell» (https://www.horten.kirken.no/Artikler/Artikkeldetaljer/ArticleId/7654/Lovoy-kapell): bilde av brønnen",
+    "Lokalhistoriewiki, «Løvøy kapell» (https://lokalhistoriewiki.no/wiki/L%C3%B8v%C3%B8y_kapell): vannåren og myntene",
+    "Borreminne 2015, s. 41–50, «Helgen som forandret Løvøya» (https://www.borreminne.com/article/400-helgen-som-forandret-lovoya): Løvøya som mål for valfart"
+  ],
+  "missing": [
+    "Hvordan brønnen så ut i 1964. Steinringen og jernbuen er tegnet som de er i dag, og ingen kilde sier når de kom"
+  ],
+  "basis": "assumed",
+  "colours": "Grå stein og svart jern, som på bildet til menigheten",
+  "buildings": [
+    {
+      "box": [-646.6, 7418.2, 0.3491, 1.5, 1.5, 1.9, 2],
+      "shape": "flat",
+      "wall": "#7d776e",
+      "roof": "#6f7a45",
+      "isBare": true,
+      "parts": {
+        "chimneys": [],
+        "flat": {
+          "edge": "#8a857b",
+          "high": 0.1,
+          "over": 0
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      },
+      "drawn": true
+    }
+  ]
+}

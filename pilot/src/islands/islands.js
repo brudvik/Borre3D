@@ -1,6 +1,7 @@
 /**
  * @file What is drawn by hand on Løvøya, Mellomøya, Østøya and Vealøs.
  */
+import { buildHolySpring } from './chapel/holy-spring.js';
 import { buildIslandBellTower } from './chapel/island-bell-tower.js';
 import { buildIslandChapel } from './chapel/island-chapel.js';
 
@@ -10,4 +11,5 @@ import { buildIslandChapel } from './chapel/island-chapel.js';
 export function buildIslands() {
   buildIslandChapel();
   buildIslandBellTower();
+  buildHolySpring();
 }

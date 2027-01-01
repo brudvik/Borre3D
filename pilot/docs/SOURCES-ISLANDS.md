@@ -53,3 +53,9 @@ The walls are where the same photo shows them, and so are the paths of slabs, wi
 
 **Assumed:** the colour of the tower in 1964 (nearly black, as today), the height of the walls, and that all of them
 stood then. Borreminne 2017 tells who built a part of them, but not when.
+
+## The spring of St. Olav (OYENE-003)
+
+Norges Kirker says that it lies south-east of the chapel and has been moved in newer time, without a year. The path in the
+photo of 1964 leads towards the place. The ring of stone and the arch are as in a photo of today. **Assumed:** that they
+stood in 1964.
