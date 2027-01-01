@@ -1,0 +1,101 @@
+{
+  "id": "HORTEN-534",
+  "title": "Øysteins gate 18, lavt, gult hus med grått valmtak",
+  "facts": [
+    "Lavt, lysegult hus med grått valmtak. Midt på langsiden stikker stuen litt ut",
+    "Foran stuen er det en terrasse med mur, og skråningen ned mot veien var beplantet",
+    "Målt i fotoene er huset omtrent 12,1 x 7,5 m, og mønet ligger 4,2 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002538",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Øysteins gate 18",
+  "property": "20/155",
+  "buildings": [
+    {
+      "box": [922.9, 1887.7, 1.182, 12.1, 7.5, 2.28, 4.21],
+      "shape": "hip",
+      "wall": "#bfc1a4",
+      "roof": "#92918b",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-1.74, 0.0, "white"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -4.22,
+            "to": 1.15,
+            "out": 2.96,
+            "high": 3.07,
+            "low": 2.77,
+            "roof": "flat",
+            "features": [
+              ["F", 0.18, 0.36, 1.0, 1.04],
+              ["D", 0.46, -0.44, 0.88, 1.74],
+              ["F", 0.77, 0.26, 1.31, 1.18]
+            ]
+          }
+        ],
+        "plinthColour": "#8d8880"
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.127, 0.26, 2.04, 1.09],
+          ["T", 0.908, 0.43, 0.97, 1.06],
+          ["K", 0.155, -1.42, 0.95, 0.37]
+        ],
+        "l-1": [
+          ["G", 0.873, 0.26, 2.04, 1.09],
+          ["T", 0.092, 0.43, 0.97, 1.06],
+          ["K", 0.845, -1.42, 0.95, 0.37]
+        ],
+        "g-1": [
+          ["G", 0.333, 0.6, 2.4, 1.73],
+          ["G", 0.775, 0.68, 2.24, 1.5]
+        ],
+        "g1": [
+          ["G", 0.667, 0.6, 2.4, 1.73],
+          ["G", 0.225, 0.68, 2.24, 1.5]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 902.7, 1908.1, 4.5],
+      ["broadleaf", 928.6, 1872.4, 3.5],
+      ["appleInBloom", 939.8, 1864.8, 4],
+      ["conifer", 923.9, 1870.1, 4],
+      ["broadleaf", 934.8, 1874.4, 3],
+      ["broadleaf", 914.3, 1903.4, 4]
+    ],
+    "clear": [
+      [
+        [905.9, 1870.7],
+        [939.9, 1870.7],
+        [939.9, 1904.7],
+        [905.9, 1904.7]
+      ]
+    ],
+    "fences": [
+      [
+        [
+          [924.5, 1868.3],
+          [939.9, 1858.9]
+        ],
+        "wire",
+        1.2
+      ]
+    ]
+  },
+  "replaces": [[922.9, 1887.3]]
+}
