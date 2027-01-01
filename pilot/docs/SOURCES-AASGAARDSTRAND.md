@@ -52,4 +52,12 @@ Hans Thorsås, shoemaker and bicycles, the ladies' hairdressers, the painters an
   open corner. That the corner was cut at a slant, with the door in it, is assumed.
 - **Assumed everywhere:** the goods in the windows, the shape of the doors, and how broad the stripes of the awnings were.
 - **The kiosk** in 382: the wall towards the sea was blank, and the adverts hung on the southern side. Its hatch is assumed.
+- **Kjær, Åsgården and Kjærkrysset** (403 to 449) were measured in the photo of 1960. What their walls looked like is
+  from Widerøe's photos that the cards name. Roads, drives and yards are traced in the same photo. That all of them but
+  Raveien and Kjærveien were gravel is read off their tone. Åsgården was a hotel. A
+  school of hotel trades used it in the winters after the war
+  ([lokalhistoriewiki](https://lokalhistoriewiki.no/wiki/Hotellfagskolen_-_Åsgårdstrand)), and a school for deaf
+  pupils from 1951 to 1955 ([Tegn og Tale 1954](https://andata.no/Deafnet/artikler/tt/TT-1954-12-154.htm)). The hotel
+  closed in 1957.
+- **The road from Ra to Undrumsdal** is as light as the gravel roads in the photo of 1960, and is gravel here.
 - **The memorial park** by the town hall is told of in [SOURCES-MONUMENTS.md](SOURCES-MONUMENTS.md).

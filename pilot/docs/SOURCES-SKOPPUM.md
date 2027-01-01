@@ -41,7 +41,7 @@ What the model shows at Skoppum, where it is from, and what is assumed. The vill
 
 ## The houses (SKOPPUM-002 and up)
 
-- **Where they stood**: walls and roofs of 94 places are measured in the aerial photo of 18 May 1964. The roof is where
+- **Where they stood**: walls and roofs of 138 places are measured in the aerial photo of 18 May 1964. The roof is where
   the light falls on it, and the length of the shadow gives the height, within about half a metre.
 - **What they looked like**: aerial photos from the side by Widerøe (National Library of Norway, public domain), from
   1950, 1951 and 1956. The camera of each photo was found from points that are known on the ground, so that a house in
@@ -53,7 +53,12 @@ What the model shows at Skoppum, where it is from, and what is assumed. The vill
   the other along the road, and tells of the power company, Ysterisalen, Borreborg, Jahresalen, Skytterplanen and
   Sande mølle. The addresses are those of today (Kartverket, CC BY 4.0), found by the nearest house number.
 - **Unknown**: where the chapel Evangeliesalen from 1932 stood, what many of the sheds were used for, and the year when
-  most of the houses were built. The three buildings in the far north-east are still simple ones from the map.
+  most of the houses were built.
+- **The farms around the village** (SKOPPUM-096 and up), from Sande in the south to Solberg and Rygland in the north:
+  BK-4504, 4512 and 4513 from 1947, and 104654, 104661 and 104667 to 104669 from 3 September 1956, show about a third
+  of them. Each card names its own. The others are only known from above.
+- **Roads north and east of the village** are only in the picture on the ground, without a surface of their own. The
+  farms Guttulfsrød and Skreppedal, further north, are not built.
 - **Borreborg** stands under trees in the photo. Its length, roof and chimneys are measured, and the portal and the high
   windows follow the description in the book.
 

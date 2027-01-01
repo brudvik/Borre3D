@@ -4,7 +4,7 @@ What the model shows along Raveien from Ra to Bakkenteigen, and in the valley we
 from, and what is assumed. The houses have files of their own in `pilot/data/adal`, and the ground comes from the step
 `adal`. The centre of Ra has [a page of its own](SOURCES-RA.md).
 
-## The houses (ADAL-001 to ADAL-086)
+## The houses (ADAL-001 to ADAL-087)
 
 - **Where they stand, how large they are, and which way the roofs turn** is measured in aerial photos from straight above
   (©norgeibilder.no): the summer of 1960 south of Kimestadveien, and 18 May 1964 north of it. The roofs lean a little
@@ -17,6 +17,8 @@ from, and what is assumed. The houses have files of their own in `pilot/data/ada
   walls, the windows and the colours are then assumed. That goes for about half of the houses, among them Adal station,
   the houses around it, Kimestad, Viulsrød, Pjonkerød and Lørge.
 - **Names** are from the place names of Kartverket. Names of people are not given.
+- **Vestmannrød** (ADAL-087): only the outhouses have a file here. They are red after a later colour photo of the farm in
+  Borreminne 2016, and their doors and windows are assumed.
 - **Dal** (ADAL-038 to 041): an auction of cattle is told of in Jarlsberg, 18 September 1954.
 - **Adal station** (ADAL-055): opened in 1881 as Augedal, called Adal from 1894, and a halt without staff from
   1 September 1960 ([Adal Station](https://wikiwand.com/da/Adal_Station)). No photo of its walls was found.
