@@ -22,8 +22,9 @@
 
 ---
 
-**Borre på 60-tallet** (_Borre in the 1960s_) is a walkable 3D model of Borre in Vestfold, Norway: Kirkebakken with the medieval church, the Viking
-Age burial mounds in Borreparken, and the road and the railway to Skoppum and Horten. It is built from old aerial
+**Borre på 60-tallet** (_Borre in the 1960s_) is a walkable 3D model of Borre in Vestfold, Norway, and the places around
+it: Kirkebakken with the medieval church, the Viking Age burial mounds in Borreparken, the towns of Horten and
+Åsgårdstrand, the naval base Karljohansvern, and the railway from Skoppum to Horten. It is built from old aerial
 photos, maps, lidar data, drawings and local knowledge. Click a house to see what is known about it, where that comes
 from, and what is still missing.
 
@@ -36,17 +37,58 @@ sources tell of, up to the aerial photo of 18 May 1964. [More about the period](
 
 The text in the model is Norwegian. The code and the documentation are in English.
 
+> **The code is ahead of the published model.** [map.brudvik.org](https://map.brudvik.org/) shows version 1.2.0 of
+> 30 December 2026. What is marked _not yet published_ below can be seen when you build the model yourself. The pictures
+> are from the code of 1 January 2027, so the other places may look a little different online too.
+
 ## What there is to see
 
 ### The village
 
-More than two hundred entries in a register of houses, each with a permanent number, facts and sources. The roads and
-the houses follow the aerial photo of 18 May 1964 and oblique photos from the years before it. Walk, or press **F** to
-fly, and lay the aerial photo on top of the model to compare.
+More than 1,700 entries in a register of houses, monuments and other places, each with a permanent number, facts and
+sources. About 1,100 of them are in the published version. The roads and the houses follow the aerial photo of 18 May 1964
+and oblique photos from the years before it. Walk, or press **F** to fly, and lay the aerial photo on top of the model to
+compare.
 
 <p>
   <img src="docs/images/village-from-the-air.jpg" alt="Kirkebakken seen from the air" width="49%">
   <img src="docs/images/town-hall.jpg" alt="The town hall from 1958, with flags and parked cars" width="49%">
+</p>
+
+### Horten and Åsgårdstrand
+
+Torget and Storgata in Horten have their shops, signs and parked cars, and the ferry sails to Moss. In Åsgårdstrand,
+every property is measured in the aerial photo of 1960, and the harbour is drawn after photos from 1958 to 1963. _Not yet
+published:_ Horten hospital, the canal with its boats, Lystlunden, and most of the statues.
+
+<p>
+  <img src="docs/images/horten-square.jpg" alt="Torget in Horten, with the savings bank and rows of parked cars" width="49%">
+  <img src="docs/images/aasgaardstrand-harbour.jpg" alt="The harbour of Åsgårdstrand seen from the air" width="49%">
+</p>
+
+### The naval base Karljohansvern
+
+_Not yet published._ The base and the yard north of the canal, as they were on the day of the aerial photo: a tanker of
+about 230 metres in the big dock, the cranes, the docks and the workshops, the barracks, the church, and Citadellet, the
+round fort that was blasted away in 1971. More is still being added here.
+
+<p>
+  <img src="docs/images/karljohansvern.jpg" alt="Karljohansvern from the air, with the yard, the workshops and a tanker at the quay" width="49%">
+  <img src="docs/images/citadel.jpg" alt="Citadellet, a round fort of red brick, with the cranes of the yard behind it" width="49%">
+</p>
+<p>
+  <img src="docs/images/shipyard.jpg" alt="A tanker in the big dock, between yellow cranes" width="49%">
+  <img src="docs/images/naval-church-inside.jpg" alt="The nave of Horten church, the old garrison church, with galleries and the altar" width="49%">
+</p>
+
+### Semb and Bastøy
+
+_Not yet published._ The manor Semb with its park down to Borrevannet, and the island of Bastøy with the buildings of the
+reform school.
+
+<p>
+  <img src="docs/images/semb-fountain.jpg" alt="The sunken court with the fountain at Semb, and the main house behind it" width="49%">
+  <img src="docs/images/bastoy-church.jpg" alt="The church and school on Bastøy, with stepped gables and a tower" width="49%">
 </p>
 
 ### The railway and the bus
@@ -61,8 +103,11 @@ crossings. Get on the train or the bus, sit down, and ride along.
 
 ### Inside, and in the evening
 
-The church, the stations and the town hall have rooms to walk into. Move the time of day and the weather: lamps are lit,
-the church bell strikes, and rain wets the road.
+The church, the stations, the town hall and the newspaper Gjengangeren have rooms to walk into. _Not yet published:_ the
+rooms of the hospital, the bus factory, Semb, Bastøy, and the church, Citadellet, the naval museum, the hangars and more at
+Karljohansvern.
+
+Move the time of day and the weather: lamps are lit, the church bell strikes, and rain wets the road.
 
 <p>
   <img src="docs/images/church-inside.jpg" alt="The nave of Borre church, with gallery, pulpit and altarpiece" width="49%">
