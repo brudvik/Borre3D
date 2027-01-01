@@ -65,23 +65,36 @@ def _face(h):
         h.ball((e * .17, .13, .335), (.055, .036, .045), .006)
         h.tube([(e * .06, .2, .38, .035), (e * .17, .225, .355, .04), (e * .28, .17, .25, .03)], .02)
         h.tube([(e * .02, .3, .3, .02), (e * .03, .16, .44, .015)], .02, carve=True)
-        h.loft([(.27, e * .29, -.05, .16, .1), (.48, e * .34, -.05, .11, .07), (.7, e * .39, -.04, .02, .02)], .04)
-        h.ball((e * .335, .47, .05), (.07, .17, .06), .02, carve=True)
+        h.loft([(.22, e * .29, -.03, .16, .1), (.42, e * .35, -.03, .115, .07), (.62, e * .4, -.02, .025, .02)], .04)
+        h.ball((e * .345, .4, .06), (.075, .16, .06), .02, carve=True)
 
 
 def _ruff(h):
     """Tufts of long hair that stand out around the face, from below the ears to the chin."""
     dice = np.random.default_rng(12)
-    layers = ((.3, .66, -.2), (.3, .6, -.05), (.3, .5, .1))
+    layers = ((.3, .58, -.2), (.3, .55, -.08), (.28, .5, .04), (.26, .44, .14))
     for layer, (inner, outer, back) in enumerate(layers):
-        for angle in np.radians(np.arange(-198 + 6 * layer, 20, 12)):
+        for angle in np.radians(np.arange(-196 + 4 * layer, 18, 8)):
             a, long = angle + dice.uniform(-.05, .05), outer * dice.uniform(.94, 1.06)
             c, s = np.cos(a), np.sin(a)
             # each tuft is broad, and hangs a little
             long *= 1 + .12 * max(0, -s)
-            h.tube([(c * inner, s * inner - .03, back + .1, .075),
-                    (c * (inner + long) / 2, s * (inner + long) / 2 - .05, back + .06, .068),
-                    (c * long, s * long - .08, back - .03, .026)], .01)
+            h.tube([(c * inner, s * inner - .03, back + .1, .055),
+                    (c * (inner + long) / 2, s * (inner + long) / 2 - .05, back + .07, .047),
+                    (c * long, s * long - .1, back + .0, .02)], .006)
+
+
+def _throat(h):
+    """Locks that hang like rays from the cheeks and the chin down over the throat, in two layers."""
+    dice = np.random.default_rng(14)
+    u0, y0, v0 = h.at
+    for start, end, turn in ((.26, .44, 0), (.4, .62, 4)):
+        for angle in np.radians(np.arange(-172 + turn, -6, 8)):
+            c, s = np.cos(angle), np.sin(angle)
+            long = end * dice.uniform(.92, 1.08)
+            line = [(u0 + c * r * h.size, y0 + (s * r - .1 - (r - start) * .25) * h.size)
+                    for r in (start, (start + long) / 2, long)]
+            h.clay.ridge(line, .0052, .0095, v0 + .01)
 
 
 def polar_dog(at):
@@ -91,9 +104,10 @@ def polar_dog(at):
     f = Part(fur, at)
     _body(f)
     _locks(fur, at)
-    h = Part(fur, at + (0, .64, .04), turned(-3, 6, 0), .215)
+    h = Part(fur, at + (0, .64, .04), turned(5, 4, 0), .215)
     _ruff(h)
     _face(h)
+    _throat(h)
     # the harness: a broad band around the neck, and a strap from it down the chest
     f.loft([(.45, 0, .008, .13, .127), (.468, 0, .008, .143, .138), (.492, 0, .006, .138, .134),
             (.51, 0, .006, .12, .118)], .003)

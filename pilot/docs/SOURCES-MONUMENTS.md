@@ -83,6 +83,10 @@ the wreaths looked like, and where they lay, is assumed.
   «[På sokkel i Storgaten – Oscar Wisting](https://www.borreminne.com/article/195-pa-sokkel-i-storgaten-oscar-wisting)»,
   and HL, «[Oscar Wisting](https://hortenleksikon.min-sky.org/artikkel/oscar-wisting)». The first says that the figure is
   125 per cent of life size, and the other 115. The shadow fits the larger one best.
+- **The figure** is shaped after the two postcards, which are taken from the front and from the side of the dog, and the
+  photo in SH («[Oscar Wisting](https://www-bib.hive.no/tekster/horten-borre/skulptur/wisting.html)») from his left side.
+  The places are measured in the one from the front. SH also tells how the committee worked, and where the sculptor
+  wanted him to stand.
 - **His life:** [Store norske leksikon](https://snl.no/Oscar_Wisting) and
   [Lokalhistoriewiki](<https://lokalhistoriewiki.no/wiki/Oscar_Wisting_(1871–1936)>).
 - **The ground** is from the two postcards: a round place with gravel, and a low rail with flowers behind it. That the rail

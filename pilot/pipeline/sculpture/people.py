@@ -40,7 +40,8 @@ class Part:
 def head(clay, at, height, turn=None, lean=1., old=0., ears=True):
     """A head with a face. ``at`` is the middle between the ears; ``lean``: below 1 for a thin face.
 
-    Measures are in heights of the head: the eyes are half-way up. ``old`` deepens the lines.
+    Measures are in heights of the head: the eyes are half-way up. ``old`` deepens the lines. ``ears`` is their size, or
+    none.
     """
     h = Part(clay, at, turn, height)
     w = lean
@@ -65,10 +66,13 @@ def head(clay, at, height, turn=None, lean=1., old=0., ears=True):
             h.ball((e * .25, -.25, .22), (.05, .1, .06), .12, carve=True)
         if ears:
             ear = turned(0, e * 22, e * -6)
-            h.ball((e * .325 * w, -.03, -.035), (.03, .115, .068), .02, ear)
-            h.ball((e * .352 * w, -.01, -.02), (.02, .068, .036), .02, ear, carve=True)
+            k = float(ears)
+            out = e * (.325 * w + .035 * (k - 1))
+            h.ball((out, -.03, -.035), (.03 * k, .115 * k, .068 * k), .02, ear)
+            h.ball((out + e * .027, -.01, -.02), (.02 * k, .068 * k, .036 * k), .02, ear, carve=True)
     for y in (.17, .215) if old else ():
-        h.tube([(-.14, y - .012, .318, .006), (0, y, .35, .007), (.14, y - .012, .318, .006)], .02, carve=True)
+        h.tube([(-.13, y - .016, .318, .003), (-.05, y, .345, .004), (.05, y - .004, .345, .004),
+                (.13, y - .016, .318, .003)], .035, carve=True)
     h.tube([(0, .055, .325, .036), (0, -.06, .385, .035), (0, -.15, .43, .042)], .035)
     h.ball((0, -.168, .428), (.043, .038, .042), .025)
     h.tube([(-.1, -.283, .285, .012), (-.035, -.262, .335, .02), (0, -.268, .34, .018), (.035, -.262, .335, .02),
