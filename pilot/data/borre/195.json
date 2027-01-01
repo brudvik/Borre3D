@@ -1,0 +1,73 @@
+{
+  "id": "BORRE-195",
+  "title": "Det lave, hvite huset nord i tunet på Vold",
+  "facts": [
+    "Det lave, hvite huset ligger lengst nord i tunet. Det er omtrent 19 m langt, med ei pipe av rød teglstein og hvite vindskier",
+    "På sørsiden synes et dobbelt vindu, en dør og en mørk åpning ned til kjelleren på fargefotoet fra 1960. Resten er skjult bak store trær",
+    "Borreminne 2019 forteller om en gammel bakerovn i det nordligste huset på gården. Vi tror det er dette",
+    "Huset står ennå, med adressen Borreveien 119"
+  ],
+  "sources": [
+    "Widerøes fargebilde nr. 002607 fra 19. juli 1960, i det fri, Nasjonalbiblioteket",
+    "Widerøes skråfoto nr. 115424 og 115425 fra 20. juli 1963, i det fri, Nasjonalbiblioteket",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Borreminne 2019, s. 9–20: Svend Aage Madsen: «Vinnerloddet» (borreminne.com/article/509)",
+    "Kartverkets adresseregister og dagens kart: plass og adresse"
+  ],
+  "missing": [
+    "Når huset ble bygd",
+    "Hvem som bodde her i 1964",
+    "De fleste vinduene er antatt, for trærne dekker mye av sørsiden"
+  ],
+  "basis": "photo",
+  "colours": "Hvitt med mørkt, rødbrunt tegltak, som på fargefotoet fra 1960",
+  "address": "Borreveien 119",
+  "property": "18/1",
+  "buildings": [
+    {
+      "box": [366.35, 565.75, 0.266, 19.4, 7.1, 2.9, 5.7],
+      "shape": "gable",
+      "wall": "#e6e3d8",
+      "roof": "#5f4740",
+      "base": 32.55,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.4,
+        "chimneys": [
+          [3.4, 0, "brick"],
+          [-3.6, 0, "brick"]
+        ],
+        "wallKind": 2,
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.1, 1.2, 0.85, 1.05],
+          ["F", 0.24, 1.2, 0.85, 1.05],
+          ["k", 0.42, 1.4, 0.7, 0.85],
+          ["D", 0.5, 0.35],
+          ["O", 0.42, -0.6, 0.9, 0.95],
+          ["F", 0.62, 1.2, 1.05, 1.05],
+          ["F", 0.76, 1.2, 0.85, 1.05],
+          ["F", 0.9, 1.2, 0.85, 1.05]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 0.85, 1.05],
+          ["F", 0.7, 1.2, 0.85, 1.05],
+          ["F", 0.5, 3.4, 0.7, 0.9]
+        ],
+        "g-1": [
+          ["F", 0.5, 1.2, 0.85, 1.05],
+          ["F", 0.5, 3.4, 0.7, 0.9]
+        ],
+        "l-1": [
+          ["F", 0.12, 1.2, 0.85, 1.05],
+          ["F", 0.32, 1.2, 0.85, 1.05],
+          ["D", 0.5, 0.35],
+          ["F", 0.68, 1.2, 0.85, 1.05],
+          ["F", 0.88, 1.2, 0.85, 1.05]
+        ]
+      }
+    }
+  ]
+}
