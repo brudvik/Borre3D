@@ -42,6 +42,7 @@ STEPS = [
     ("solhoiden", "solhoiden", "data/solhoiden-land.json and the ground textures around Solhøiden"),
     ("apenes", "apenes", "data/apenes-land.json and the ground texture around the petrol station at Apenes"),
     ("langgrunn", "langgrunn", "data/langgrunn-land.json and the ground textures around the seamen's school"),
+    ("birkely", "birkely", "data/birkely-land.json and the ground texture around the cottages by Birkelyveien"),
     ("steinsnes", "steinsnes", "data/steinsnes-land.json and the ground textures at Steinsnes and Rørestrand"),
     ("karljohansvern", "karljohansvern", "data/karljohansvern-land.json and the ground textures at the naval base"),
     ("islands", "islands", "data/islands-land.json and the ground textures of Løvøya and the other islands"),
