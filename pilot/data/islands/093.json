@@ -1,0 +1,70 @@
+{
+  "id": "OYENE-093",
+  "title": "Huset nordvest på plassen",
+  "facts": [
+    "Et hus på tjue meter med piper eller lufteluker i taket. En lys tank eller rund ting sto ved hjørnet mot plassen",
+    "Seks hus står i ring rundt en åpen plass på rundt sytti meter. Det er det tetteste anlegget på øya",
+    "Etter krigen kokte marinen sprengstoff ut av gamle miner på øya, og fra 1953 til 1966 var landets første froskemannsskole her. Hvor på øya det var, går ikke fram av kildene",
+    "Øya var stengt område for marinen, med miner, torpedoer og sprengstoff. Mange av skurene kom i 1890-årene, og flere under første og andre verdenskrig"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "Wikipedia, «Østøya» (https://no.wikipedia.org/wiki/%C3%98st%C3%B8ya): hva øya ble brukt til",
+    "Hortenleksikon, «Sjøforsvarets Minevesen» (https://hortenleksikon.min-sky.org/artikkel/sjoeforsvarets-minevesen): minevesenet"
+  ],
+  "missing": [
+    "Hva huset ble brukt til i 1964, og når det ble bygd",
+    "Vinduene og dørene. Flyfotoet viser bare taket"
+  ],
+  "basis": "photo",
+  "colours": "Lys puss. Veggene og fargene er antatt",
+  "buildings": [
+    {
+      "box": [1478.6, 6463.8, 0.9948, 20.6, 10.6, 3.5, 5.2],
+      "shape": "gable",
+      "wall": "#d8d1c0",
+      "roof": "#85867f",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [
+          [-4, 1.5, "zinc"],
+          [0, 1.5, "zinc"],
+          [4, 1.5, "zinc"]
+        ],
+        "wallKind": 5,
+        "roofKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.14, 1.9, 0.9, 0.8, "#7c766a"],
+          ["T", 0.38, 1.9, 0.9, 0.8, "#7c766a"],
+          ["T", 0.62, 1.9, 0.9, 0.8, "#7c766a"],
+          ["T", 0.86, 1.9, 0.9, 0.8, "#7c766a"]
+        ],
+        "l-1": [
+          ["T", 0.14, 1.9, 0.9, 0.8, "#7c766a"],
+          ["T", 0.38, 1.9, 0.9, 0.8, "#7c766a"],
+          ["T", 0.62, 1.9, 0.9, 0.8, "#7c766a"],
+          ["T", 0.86, 1.9, 0.9, 0.8, "#7c766a"]
+        ],
+        "g1": [],
+        "g-1": [["L", 0.5, 0.05, 2.6, 2.5, "#4a2722"]],
+        "trim": "#7c766a"
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [1478.3, 6448.1],
+        [1492.8, 6470.4],
+        [1478.9, 6479.5],
+        [1464.4, 6457.2]
+      ]
+    ]
+  }
+}
