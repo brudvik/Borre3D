@@ -1,0 +1,82 @@
+{
+  "id": "SKOPPUM-131",
+  "title": "Byggeplassen øst for Solberg",
+  "facts": [
+    "På flyfotoet fra mai 1964 er dette en byggeplass: en firkant av grunnmur med lys grus inni og skygge langs veggene. Derfor er bare muren bygget her",
+    "Hytta ved siden av sto der alt"
+  ],
+  "sources": ["Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage"],
+  "missing": [
+    "Når huset sto ferdig",
+    "Hvem som bygde det",
+    "Vegger, vinduer og farger på hytta. De er antatt"
+  ],
+  "basis": "map",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "buildings": [
+    {
+      "box": [-1696.4, 2213.6, -1.15, 13.6, 8, 1, 1.02],
+      "shape": "flat",
+      "wall": "#b9b6ac",
+      "roof": "#a8a294",
+      "isOutbuilding": true,
+      "isBare": true,
+      "parts": {
+        "plinth": 0.9,
+        "plinthColour": "#b9b6ac",
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-1718.6, 2212.9, 0.65, 9, 7, 2.8, 5.3],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#b9b5ac",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-0.6, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.25, 1.2, 1, 1.3],
+          ["F", 0.75, 1.2, 1, 1.3],
+          ["D", 0.5, 0.4, 0.95, 2.05, "#8a5a3a"]
+        ],
+        "l-1": [
+          ["F", 0.25, 1.2, 1, 1.3],
+          ["F", 0.75, 1.2, 1, 1.3]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1, 1.3],
+          ["F", 0.7, 1.2, 1, 1.3],
+          ["F", 0.5, 3.3, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1, 1.3],
+          ["F", 0.72, 1.2, 1, 1.3],
+          ["F", 0.5, 3.3, 0.95, 1.25]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "site": {
+      "planks": [[-1706, 2208, -1.15, 4, 1.2, 0.8]],
+      "heaps": [[-1688, 2206, -1.1, 7, 4, 1.2]]
+    }
+  },
+  "replaces": [
+    [-1696.4, 2213.1],
+    [-1719.1, 2212.8]
+  ]
+}
