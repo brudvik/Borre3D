@@ -1,0 +1,38 @@
+{
+  "id": "BORRE-375",
+  "title": "Skur i åkerkanten ved Sjølyst",
+  "facts": ["Et lite skur med lyst tak i skillet mellom to jorder, der veien fra Rishagerød tar slutt"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (©norgeibilder.no): plass, størrelse og tak"
+  ],
+  "missing": [
+    "Hva det ble brukt til, og når det ble bygd",
+    "Bilder fra siden. Vegger, vinduer, dører og farger er antatt"
+  ],
+  "basis": "map",
+  "colours": "Flyfotoet er svart-hvitt. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [86.3, -769.8, -0.5, 7, 4.3, 2.3, 3.4],
+      "shape": "gable",
+      "wall": "#8a8073",
+      "roof": "#dcdad2",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [
+          ["L", 0.3, 0.1, 2.2, 2, "#5f554c"],
+          ["K", 0.7, 1.2, 0.8, 0.7]
+        ],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ]
+}
