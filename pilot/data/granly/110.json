@@ -1,0 +1,191 @@
+{
+  "id": "GRANLY-110",
+  "title": "Borreveien 77B, gård med mørkerød låve og låvebru",
+  "facts": [
+    "Stor, mørkerød låve med teglrødt tak, 30 meter lang. Låvebrua går mellom to hvite murer og inn under en egen, liten gavl",
+    "Våningshuset ligger nærmere veien, mellom store trær. Et langt, lavt uthus står på andre siden av tunet",
+    "På bildet fra 1960 er det bare låven som er med, helt i kanten"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002605_HULL1",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som drev gården, og hva den het",
+    "Når husene ble bygd",
+    "Vegger og farger på alt annet enn låven. Bare takene sees på flyfotoet"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Borreveien 77B",
+  "property": "20/23",
+  "buildings": [
+    {
+      "box": [321, 1230.8, 1.6, 15.2, 10, 4.4, 7.6],
+      "shape": "gable",
+      "wall": "#e6e2d4",
+      "roof": "#8a8078",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [
+          [2.6, 0, "dark"],
+          [-2.6, 0, "dark"]
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.2, 1.2, 1.8, 1.35],
+          ["F", 0.62, 1.35, 1.15, 1.25],
+          ["F", 0.86, 1.35, 1.15, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["D", 0.5, 0.5, 0.95, 2.05, "#7a5632"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ]
+      }
+    },
+    {
+      "box": [283.8, 1253.6, 1.691, 30, 14.6, 5, 9.6],
+      "shape": "gable",
+      "wall": "#7a2f3c",
+      "roof": "#a0655a",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.8,
+        "annexes": [
+          {
+            "face": "l",
+            "from": 5.6,
+            "to": 10.6,
+            "out": 6,
+            "high": 6.6,
+            "low": 5.2,
+            "roof": "gable",
+            "features": [["L", 0.5, 2.6, 3, 2.4, "#3b2a2e"]]
+          },
+          {
+            "face": "l",
+            "from": 6,
+            "to": 10.2,
+            "out": 21,
+            "high": 3,
+            "low": 0.25,
+            "roof": "lean",
+            "wall": "#dcd9cd",
+            "kind": 5,
+            "roofColour": "#a49b8c",
+            "sheet": true
+          }
+        ],
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.2, 0.1, 3, 2.8, "#5f2530"],
+          ["k", 0.42, 1.8, 0.9, 0.8],
+          ["k", 0.55, 1.8, 0.9, 0.8]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": [
+          ["L", 0.3, 0.1, 3, 3, "#5f2530"],
+          ["k", 0.5, 6, 0.9, 1]
+        ]
+      }
+    },
+    {
+      "box": [291.6, 1218.9, 0.1, 20.6, 5.8, 2.8, 4.6],
+      "shape": "gable",
+      "wall": "#7a2f3c",
+      "roof": "#a39a90",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.3,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.2, 0.1, 2.6, 2.3, "#5f2530"],
+          ["D", 0.5, 0.1, 1, 2, "#5f2530"],
+          ["L", 0.8, 0.1, 2.6, 2.3, "#5f2530"]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [294, 1209.6, 0, 7.6, 4.4, 2.4, 2.8],
+      "shape": "gable",
+      "wall": "#d8d3c5",
+      "roof": "#afada5",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["D", 0.5, 0.05, 0.9, 2.05, "#7a6a50"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [279.2, 1236.6, 0.08, 7, 3.6, 2.4, 2.8],
+      "shape": "gable",
+      "wall": "#7a2f3c",
+      "roof": "#a4a29a",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 304.6, 1251, 8],
+      ["broadleaf", 328.6, 1234, 8],
+      ["broadleaf", 328.4, 1224.6, 6],
+      ["broadleaf", 313.4, 1236, 7]
+    ],
+    "gone": [
+      [278.5, 1271.5],
+      [292.5, 1263.5],
+      [288.2, 1225.3],
+      [293.2, 1225.8]
+    ]
+  },
+  "replaces": [
+    [298.5, 1246.3],
+    [294.9, 1208.9]
+  ]
+}
