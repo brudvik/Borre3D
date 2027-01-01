@@ -261,6 +261,12 @@ same line. The height of 3.5 m is from the laser model. The brick front with its
 is from a photo on Commons. The places of the rooms behind the passage and the racks in them are assumed. The rings of
 concrete are in the aerial photo; that they are from the war is assumed.
 
+## The houses along Møringaveien (KARLJOHANSVERN-072 to 077)
+
+No written source tells of these. Places, roofs and the parked cars are from the aerial photo, and only the large house
+in the bend (073) still stands, so its height is from the laser model. Walls, windows and use are assumed. Right beside it
+a square in the aerial photo is painted black, at about (2246–2256, 5216–5228), so nothing is drawn there.
+
 ## The docks
 
 - **The large dock** was begun in the autumn of 1959 and was in use in the spring of 1962. It measures about 231 by 36 m in

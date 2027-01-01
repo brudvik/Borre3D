@@ -1,0 +1,128 @@
+{
+  "id": "KARLJOHANSVERN-076",
+  "title": "Parkeringsplassen og skuret ved Møringaveien",
+  "facts": [
+    "18. mai 1964 sto det rundt tretti biler her. De fleste sto i tre tette rekker, og noen sto langs veien",
+    "Ved siden av plassen ligger et langt skur med lyst tak",
+    "Lenger nord ligger en mørk brakke med ei lita bu ved siden av seg"
+  ],
+  "sources": ["Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute"],
+  "missing": [
+    "Hva slags biler det var. De er antatt",
+    "Hva skuret og brakka ble brukt til",
+    "Veggene. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Lyst tak på skuret og mørkt på brakka, som på flyfotoet. Veggene er antatt",
+  "buildings": [
+    {
+      "box": [2313.4, 5092, 1.5708, 18.4, 7.2, 2.9, 4],
+      "shape": "gable",
+      "wall": "#8a8273",
+      "roof": "#b5b2a7",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.08, 1.1, 1.1, 0.8, "#efece2"],
+          ["T", 0.5, 1.1, 1.1, 0.8, "#efece2"],
+          ["T", 0.92, 1.1, 1.1, 0.8, "#efece2"]
+        ],
+        "l-1": [
+          ["L", 0.25, 0.05, 2.6, 2.3, "#6c6a5e"],
+          ["L", 0.55, 0.05, 2.6, 2.3, "#6c6a5e"],
+          ["L", 0.82, 0.05, 2.6, 2.3, "#6c6a5e"]
+        ],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2250.8, 5176.3, 1.693, 10, 6.6, 2.7, 4.1],
+      "shape": "gable",
+      "wall": "#6c5342",
+      "roof": "#55504b",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [[1.5, 0, "brick"]],
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.5, 0.1, 1.0, 2.1, "#6a4a34"],
+          ["T", 0.15, 1, 1, 1.1, "#efece2"],
+          ["T", 0.85, 1, 1, 1.1, "#efece2"]
+        ],
+        "l-1": [
+          ["T", 0.15, 1, 1, 1.1, "#efece2"],
+          ["T", 0.5, 1, 1, 1.1, "#efece2"],
+          ["T", 0.85, 1, 1, 1.1, "#efece2"]
+        ],
+        "g1": [["T", 0.5, 1, 1, 1.1, "#efece2"]],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2248.9, 5188.2, 0.0873, 4.6, 3.4, 2.1, 2.9],
+      "shape": "gable",
+      "wall": "#6c5342",
+      "roof": "#55504b",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [["D", 0.5, 0.05, 0.8, 1.9, "#4a3d33"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    }
+  ],
+  "garden": {
+    "cars": [
+      [2270, 5095.8, "car", "#3d4a57", 75],
+      [2273.3, 5095.68, "car", "#4f6152", 75],
+      [2275.8, 5095.56, "car", "#d2cdbd", 75],
+      [2280.5, 5095.4400000000005, "car", "#8a3b33", 75],
+      [2282.8, 5095.320000000001, "car", "#b8b09a", 75],
+      [2288, 5095.2, "car", "#7f8a84", 75],
+      [2291, 5095.08, "car", "#7a8894", 75],
+      [2293, 5094.96, "car", "#9fb0b0", 75],
+      [2296.5, 5094.84, "car", "#c9c4b2", 75],
+      [2271, 5087.2, "car", "#2e3133", 125],
+      [2274.5, 5086.8, "car", "#5b3a34", 125],
+      [2280.5, 5086.5, "car", "#c9c4b2", 125],
+      [2287.3, 5086.1, "car", "#9fb0b0", 125],
+      [2290.3, 5085.8, "car", "#7a8894", 125],
+      [2293.2, 5085.4, "car", "#7f8a84", 125],
+      [2296.3, 5085.1, "car", "#b8b09a", 125],
+      [2271.5, 5082.8, "car", "#c9c4b2", 76],
+      [2274.2, 5082.4, "car", "#5b3a34", 76],
+      [2276.4, 5082.1, "car", "#2e3133", 76],
+      [2279, 5081.8, "car", "#25292c", 76],
+      [2282.3, 5081.4, "car", "#3d4a57", 76],
+      [2284.7, 5081.1, "car", "#4f6152", 76],
+      [2287, 5080.7, "car", "#d2cdbd", 76],
+      [2289.3, 5080.4, "car", "#8a3b33", 76],
+      [2292, 5080.0, "car", "#b8b09a", 76],
+      [2258, 5147.8, "car", "#c9c4b2", 3],
+      [2258, 5144.8, "car", "#7f8a84", 3],
+      [2258, 5141, "car", "#d2cdbd", 3],
+      [2258, 5137, "car", "#9fb0b0", 3],
+      [2260.8, 5127, "car", "#b8b09a", 3],
+      [2260.8, 5119.5, "car", "#4f6152", 3],
+      [2303.5, 5077.5, "van", "#c9c4b2", 82]
+    ]
+  }
+}
