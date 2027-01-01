@@ -1,0 +1,76 @@
+{
+  "id": "HORTEN-640",
+  "title": "Sollistrand, det gamle bakeriet",
+  "facts": [
+    "Bryggeriet hadde eget bakeri. Det er med i en takst fra 1876 og klarte seg i brannen i 1904. I 1913 ble det leid ut",
+    "Huset er gult, med bratt tak av brune teglstein og en høy pipe i østenden",
+    "Mot hagen lå et lite drivhus med hvite vegger",
+    "Målt i fotoene er huset omtrent 16,5 x 8 m, og mønet ligger 8 m over gulvet"
+  ],
+  "sources": [
+    "Borreminne 2004, s. 9–27, «Bryggeriet på Sollistrand 150 år» (https://www.borreminne.com/article/259-bryggeriet-pa-sollistrand-150-ar)",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002483 (https://www.nb.no/items/b97c913276d7d1cb7c70d538c00cf63c)",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002484 (https://www.nb.no/items/595d2a321a7ff01c72f4713da295d0f5)",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse og tak"
+  ],
+  "missing": [
+    "Hva huset ble brukt til i 1964",
+    "Veggen mot nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto fra 1960",
+  "buildings": [
+    {
+      "box": [1452.25, 2578.95, -0.2583, 16.5, 8, 3.1, 8],
+      "shape": "gable",
+      "wall": "#d3bd78",
+      "roof": "#6d5245",
+      "base": 11.7,
+      "parts": {
+        "plinth": 0.35,
+        "wallKind": 5,
+        "chimneys": [[7.1, -0.6, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": 2.4,
+            "to": 7,
+            "out": 2.7,
+            "high": 2.6,
+            "low": 1.4,
+            "wall": "#e4e1d6",
+            "kind": 5,
+            "roofColour": "#8fa0a6",
+            "sheet": true,
+            "features": [
+              ["G", 0.3, 0.5, 1.7, 0.7],
+              ["G", 0.72, 0.5, 1.7, 0.7]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.1, 1, 1, 1.3],
+          ["D", 0.3, 0.25, 1, 2.1, "#4f5a4e"],
+          ["F", 0.5, 1, 1, 1.3]
+        ],
+        "l-1": [
+          ["F", 0.2, 1, 1, 1.3],
+          ["F", 0.5, 1, 1, 1.3],
+          ["F", 0.8, 1, 1, 1.3]
+        ],
+        "g1": [["F", 0.5, 4, 1, 1.3]],
+        "g-1": [
+          ["F", 0.5, 4, 1, 1.3],
+          ["F", 0.28, 1, 1, 1.3],
+          ["F", 0.72, 1, 1, 1.3]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "isNew": true
+  },
+  "replaces": [[1457.2, 2580.2]]
+}
