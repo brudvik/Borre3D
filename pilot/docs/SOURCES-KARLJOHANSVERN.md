@@ -127,6 +127,15 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
   door is drawn after a photo by Jensens from 2008 (Commons, public domain). Its width and height are from the laser model.
 - The walls were pale grey in Widerøe 203311 from 1970, where the house is seen above the trees. They were green in 2008.
 
+## The admiral's house and the red house (KARLJOHANSVERN-017 and 018)
+
+- The two main houses of the farm Horten. The map from our time lies some metres east of the houses here, so they are placed by
+  the laser model and the aerial photo of 1964.
+- The admiral's house: the long side towards Øvre vei with the bay and the balcony, the north gable and the lower wing are in a
+  photo by Jensens from 2007 (Commons, public domain). White walls and a dark roof are in Widerøe 176046 and 191467.
+- The red house: the front with its white door and the glazed veranda are in the area plan of 2015, page 27. The colours are in
+  Widerøe 191467 from 1969, where the roof is pale red.
+
 ## The docks
 
 - **The large dock** was begun in the autumn of 1959 and was in use in the spring of 1962. It measures about 231 by 36 m in

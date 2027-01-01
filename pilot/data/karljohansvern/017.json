@@ -1,0 +1,281 @@
+{
+  "id": "KARLJOHANSVERN-017",
+  "title": "Admiralboligen, hovedhuset på Horten gård",
+  "facts": [
+    "Bygd i 1783 som nytt hovedhus på gården Horten. Her bodde bonden, og huset var skysstasjon",
+    "Staten tok over i 1820. Siden bodde sjefen for verftet her, og senere admiralen",
+    "I 1871 ble den lave andre etasjen tatt av og bygd opp igjen med høye rom. Da ble hoveddøra flyttet til nordenden",
+    "Karnappet med balkong midt på siden mot Øvre vei står der den første hoveddøra var",
+    "Et langt, lavt mellombygg går over til uthuset, der det var fjøs og vognskjul",
+    "Borreminne tidfester huset til begynnelsen av 1770-årene, og verneplanen til 1783"
+  ],
+  "sources": [
+    "Forskrift om fredning fra 2000 (https://lovdata.no/dokument/LF/forskrift/2000-10-18-1048): adresser og byggeår",
+    "Hortenleksikon, «Admiralboligen» (https://hortenleksikon.min-sky.org/artikkel/admiralboligen)",
+    "Hortenleksikon, «Admiralveien» (https://hortenleksikon.min-sky.org/artikkel/admiralveien)",
+    "Borreminne 1992, s. 5–13, «Gården og fergestedet Horten med Brom» (https://www.borreminne.com/article/66-garden-og-fergestedet-horten-med-brom): gården og husene",
+    "Horten kommune og Forsvarsbygg, områdeplan for Karljohansvern 2015 (https://horten.kommune.no/_f/p24/i2a4226a3-5fc1-433b-b8f6-a0813a496127/planbeskrivelse-omraderegulering-karljohansvern-2015.pdf)",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Skråfoto i farger fra Widerøe, 8. juni 1967 (Nasjonalbiblioteket, falt i det fri), nr. 176046: fargene, takene og vinduene",
+    "Skråfoto i farger fra Widerøe, 1969 (Nasjonalbiblioteket, falt i det fri), nr. 191467: fargene, takene og vinduene",
+    "Foto fra 2007 og 2008 av Jensens (Wikimedia Commons, falt i det fri): veggene, vinduene og dørene",
+    "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder"
+  ],
+  "missing": [
+    "Hvem som bodde her i 1964. At det var admiralen, er antatt",
+    "Sidene mot hagen i øst. Vinduene der er antatt",
+    "Fargen på uthuset"
+  ],
+  "basis": "photo",
+  "colours": "Hvite vegger og mørkt tegltak, som på fargebildene fra 1967 og 1969",
+  "buildings": [
+    {
+      "box": [2184.5, 4646.5, 1.5359, 19.6, 12.2, 7.3, 10.7],
+      "shape": "gable",
+      "wall": "#efece2",
+      "roof": "#4b4c4e",
+      "parts": {
+        "chimneys": [
+          [4.5, 0, "white"],
+          [-2.5, 0, "white"]
+        ],
+        "wallKind": 1,
+        "plinth": 0.5,
+        "plinthColour": "#8a857b",
+        "plainGables": true,
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": -1.6,
+            "to": 1.6,
+            "out": 1.3,
+            "high": 3.9,
+            "low": 3.9,
+            "roof": "flat",
+            "wall": "#efece2",
+            "features": [
+              ["T", 0.25, 1, 0.9, 1.9],
+              ["T", 0.75, 1, 0.9, 1.9]
+            ]
+          },
+          {
+            "face": "g",
+            "back": true,
+            "from": -4.6,
+            "to": 1.6,
+            "out": 3,
+            "high": 3.3,
+            "low": 3.1,
+            "roof": "flat",
+            "wall": "#efece2",
+            "roofColour": "#8a8b88",
+            "features": [
+              ["G", 0.2, 0.9, 1.6, 1.9],
+              ["G", 0.5, 0.9, 1.6, 1.9],
+              ["G", 0.8, 0.9, 1.6, 1.9]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.1, 1.1, 1.1, 1.9, "#efece2"],
+          ["T", 0.225, 1.1, 1.1, 1.9, "#efece2"],
+          ["T", 0.35, 1.1, 1.1, 1.9, "#efece2"],
+          ["T", 0.475, 1.1, 1.1, 1.9, "#efece2"],
+          ["T", 0.6, 1.1, 1.1, 1.9, "#efece2"],
+          ["T", 0.08, 4.5, 1.1, 2, "#efece2"],
+          ["T", 0.248, 4.5, 1.1, 2, "#efece2"],
+          ["T", 0.416, 4.5, 1.1, 2, "#efece2"],
+          ["T", 0.584, 4.5, 1.1, 2, "#efece2"],
+          ["T", 0.752, 4.5, 1.1, 2, "#efece2"],
+          ["T", 0.92, 4.5, 1.1, 2, "#efece2"]
+        ],
+        "l-1": [
+          ["T", 0.1, 1.1, 1.1, 1.9, "#efece2"],
+          ["T", 0.27, 1.1, 1.1, 1.9, "#efece2"],
+          ["T", 0.73, 1.1, 1.1, 1.9, "#efece2"],
+          ["T", 0.9, 1.1, 1.1, 1.9, "#efece2"],
+          ["T", 0.1, 4.5, 1.1, 2, "#efece2"],
+          ["T", 0.27, 4.5, 1.1, 2, "#efece2"],
+          ["G", 0.5, 4.1, 1.9, 2.4, "#efece2"],
+          ["T", 0.73, 4.5, 1.1, 2, "#efece2"],
+          ["T", 0.9, 4.5, 1.1, 2, "#efece2"],
+          ["A", 0.5, 3.95, 3.1, 0.95]
+        ],
+        "g1": [
+          ["T", 0.72, 1.1, 1, 1.9, "#efece2"],
+          ["T", 0.72, 4.5, 1, 2, "#efece2"],
+          ["T", 0.4, 7.9, 0.85, 1.4, "#efece2"],
+          ["T", 0.58, 7.9, 0.85, 1.4, "#efece2"]
+        ],
+        "g-1": [
+          ["T", 0.85, 1.1, 1, 1.9, "#efece2"],
+          ["T", 0.2, 4.5, 1, 2, "#efece2"],
+          ["T", 0.5, 4.5, 1, 2, "#efece2"],
+          ["T", 0.8, 4.5, 1, 2, "#efece2"],
+          ["T", 0.42, 7.9, 0.85, 1.4, "#efece2"],
+          ["T", 0.58, 7.9, 0.85, 1.4, "#efece2"]
+        ],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2195.4, 4652.2, -0.0349, 10.2, 8.2, 5.3, 8.3],
+      "shape": "gable",
+      "wall": "#efece2",
+      "roof": "#4b4c4e",
+      "parts": {
+        "chimneys": [[1, 0, "dark"]],
+        "wallKind": 1,
+        "plinth": 0.5,
+        "plinthColour": "#8a857b",
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.2, 1, 1, 1.4, "#efece2"],
+          ["T", 0.5, 1, 1, 1.4, "#efece2"],
+          ["T", 0.8, 1, 1, 1.4, "#efece2"],
+          ["T", 0.2, 3.5, 0.95, 1.4, "#efece2"],
+          ["T", 0.5, 3.5, 0.95, 1.4, "#efece2"],
+          ["T", 0.8, 3.5, 0.95, 1.4, "#efece2"]
+        ],
+        "l-1": [
+          ["T", 0.2, 3.5, 0.95, 1.4, "#efece2"],
+          ["T", 0.5, 3.5, 0.95, 1.4, "#efece2"],
+          ["T", 0.8, 3.5, 0.95, 1.4, "#efece2"],
+          ["V", 0.7, 0.1, 2.6, 2.6],
+          ["T", 0.2, 1, 1, 1.4, "#efece2"]
+        ],
+        "g1": [
+          ["T", 0.3, 3.5, 0.95, 1.4, "#efece2"],
+          ["T", 0.7, 3.5, 0.95, 1.4, "#efece2"]
+        ],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2206.6, 4649.2, -0.0349, 13.6, 5.6, 2.5, 4.3],
+      "shape": "gable",
+      "wall": "#efece2",
+      "roof": "#4b4c4e",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.15, 0.9, 0.9, 1.1, "#efece2"],
+          ["T", 0.5, 0.9, 0.9, 1.1, "#efece2"],
+          ["T", 0.85, 0.9, 0.9, 1.1, "#efece2"]
+        ],
+        "l-1": [
+          ["L", 0.3, 0.05, 1.8, 2, "#8b8578"],
+          ["L", 0.7, 0.05, 1.8, 2, "#8b8578"]
+        ],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2223.2, 4653.2, -0.0349, 20.6, 7.4, 3.2, 6],
+      "shape": "gable",
+      "wall": "#efece2",
+      "roof": "#4b4c4e",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [
+          ["k", 0.15, 1.4, 0.7, 0.7, "#efece2"],
+          ["k", 0.317, 1.4, 0.7, 0.7, "#efece2"],
+          ["k", 0.483, 1.4, 0.7, 0.7, "#efece2"],
+          ["k", 0.65, 1.4, 0.7, 0.7, "#efece2"]
+        ],
+        "l-1": [
+          ["L", 0.2, 0.05, 2.6, 2.5, "#8b8578"],
+          ["L", 0.5, 0.05, 2.6, 2.5, "#8b8578"],
+          ["X", 0.5, 3.1, 1.1, 1.1, "#8b8578"],
+          ["k", 0.75, 1.4, 0.7, 0.7],
+          ["k", 0.9, 1.4, 0.7, 0.7]
+        ],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2230.6, 4645.6, 1.5359, 8.4, 5.8, 2.6, 4.4],
+      "shape": "gable",
+      "wall": "#efece2",
+      "roof": "#4b4c4e",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [
+          ["L", 0.3, 0.05, 2.2, 2.1, "#8b8578"],
+          ["L", 0.7, 0.05, 2.2, 2.1, "#8b8578"]
+        ],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [2172.2, 4600.5],
+          [2174.2, 4636]
+        ],
+        "pickets",
+        1.1
+      ],
+      [
+        [
+          [2176, 4661],
+          [2192, 4660.3]
+        ],
+        "pickets",
+        1.1
+      ]
+    ],
+    "hedges": [
+      [
+        [
+          [2232, 4638],
+          [2222, 4616],
+          [2214.5, 4601]
+        ],
+        1.4,
+        0.8
+      ]
+    ],
+    "trees": [
+      ["apple", 2194, 4628, 5],
+      ["apple", 2204, 4634, 5],
+      ["apple", 2188, 4618, 5],
+      ["appleInBloom", 2200, 4620, 5],
+      ["appleInBloom", 2190, 4630, 5],
+      ["apple", 2210, 4626, 5],
+      ["linden", 2181, 4612, 15],
+      ["broadleaf", 2217, 4612, 12]
+    ],
+    "flagpoles": [[2184, 4625, 11]]
+  }
+}
