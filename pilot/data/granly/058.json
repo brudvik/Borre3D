@@ -1,0 +1,93 @@
+{
+  "id": "GRANLY-058",
+  "title": "Rørehagen 5B, brunt hus med gul balkong",
+  "facts": [
+    "Brunbeiset hus med nesten hvitt tak. I den ene halvdelen av gavlen er det en uteplass under tak, med balkong oppå og blåmalt dør innerst",
+    "Terrassen har okergult rekkverk og trapp ned i hagen"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002590 og 002604",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Rørehagen 5B",
+  "property": "20/308",
+  "buildings": [
+    {
+      "box": [461.3, 1454.6, 1.66, 9.8, 8.8, 3.9, 7.3],
+      "shape": "gable",
+      "wall": "#9d6c33",
+      "roof": "#a9a79d",
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [[0.8, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -4.4,
+            "to": 0.4,
+            "out": 3,
+            "high": 0.9,
+            "low": 0.9,
+            "roof": "deck",
+            "back": true,
+            "parapet": "#c08f3c",
+            "steps": true
+          },
+          {
+            "face": "g",
+            "from": -1.4,
+            "to": 1.8,
+            "out": 1.6,
+            "high": 3,
+            "low": 2.5,
+            "roof": "lean",
+            "features": [["D", 0.5, 0.4, 0.95, 2.05, "#7a4a32"]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.22, 1.1, 1.6, 1.5],
+          ["G", 0.68, 1.1, 1.4, 1.5]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25]
+        ],
+        "g1": [["F", 0.3, 1.35, 1.15, 1.25]],
+        "g-1": [
+          ["A", 0.27, 3.2, 3.6, 1],
+          ["G", 0.27, 3.9, 1.2, 1.2],
+          ["G", 0.68, 3.9, 1.3, 1.2],
+          ["D", 0.36, 0.9, 1, 2, "#d8dcdc"],
+          ["F", 0.18, 1.4, 0.8, 1.2]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [446.8, 1467],
+          [466, 1464.8],
+          [473.4, 1461.6],
+          [474.6, 1441]
+        ],
+        "masonry",
+        0.45
+      ]
+    ]
+  }
+}
