@@ -2,62 +2,73 @@
   "id": "SKOPPUM-108",
   "title": "Eikelund",
   "facts": [
-    "Et nesten kvadratisk hus for seg selv på et jorde. Skyggen er lang i forhold til huset, så det hadde trolig to hele etasjer",
-    "Husene er målt opp på loddrette flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+    "Hvitt hus for seg selv ved veien til Ødegården. På bildet fra september 1956 ser vi den hvite gavlen mot jordet, med et lite vindu under mønet og pipa på det mørke taket bak",
+    "Et tett holt med store lauvtrær skiller det fra Ødegården"
   ],
   "sources": [
+    "Skråfoto fra Widerøe, 17. september 1956 (Nasjonalbiblioteket, falt i det fri), nr. 104664",
     "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
     "Kartverkets stedsnavnregister: navnet Eikelund",
     "Kartverkets adresseregister: dagens adresse"
   ],
-  "missing": ["Hvem som bodde der i 1964", "Når husene ble bygd", "Vegger, vinduer og farger. De er antatt"],
-  "basis": "map",
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når huset ble bygd",
+    "Det meste av veggene. De står skjult bak trær på bildet"
+  ],
+  "basis": "photo",
   "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
   "address": "Vikveien 498",
   "property": "42/1",
+  "replaces": [[-1415.1, 2057.4]],
   "buildings": [
     {
-      "box": [-1414.6, 2057.1, -0.15, 10.4, 9, 5.1, 8.3],
+      "box": [-1414.6, 2057.4, -0.15, 10.8, 8.4, 3.5, 7.3],
       "shape": "gable",
       "wall": "#eceae2",
-      "roof": "#96705f",
+      "roof": "#7a5a4e",
       "isOld": true,
       "parts": {
         "plinth": 0.5,
-        "chimneys": [[1.2, 0, "white"]],
+        "chimneys": [[-0.6, 0, "brick"]],
+        "wings": [
+          {
+            "from": 0.2,
+            "to": 5.4,
+            "out": 1,
+            "eave": 3.6,
+            "ridge": 6.9,
+            "features": [
+              ["F", 0.3, 1.1, 1, 1.35],
+              ["F", 0.7, 1.1, 1, 1.35],
+              ["F", 0.5, 4.1, 0.8, 1]
+            ]
+          }
+        ],
         "boarded": true,
         "wallKind": 2
       },
       "walls": {
         "l1": [
-          ["F", 0.17, 1.2, 1.1, 1.35],
-          ["F", 0.5, 1.2, 1.1, 1.35],
-          ["D", 0.83, 0.4, 0.95, 2.05, "#6a4a35"],
-          ["F", 0.17, 3.9, 0.95, 1.25],
-          ["F", 0.5, 3.9, 0.95, 1.25],
-          ["F", 0.83, 3.9, 0.95, 1.25]
+          ["F", 0.18, 1.1, 1, 1.35],
+          ["D", 0.34, 0.4, 0.95, 2.05, "#6a4a35"]
         ],
         "l-1": [
-          ["F", 0.17, 1.2, 1.1, 1.35],
-          ["F", 0.83, 1.2, 1.1, 1.35],
-          ["F", 0.17, 3.9, 0.95, 1.25],
-          ["F", 0.5, 3.9, 0.95, 1.25],
-          ["F", 0.83, 3.9, 0.95, 1.25]
+          ["F", 0.2, 1.1, 1, 1.35],
+          ["F", 0.5, 1.1, 1, 1.35],
+          ["F", 0.8, 1.1, 1, 1.35]
         ],
         "g1": [
-          ["F", 0.3, 1.2, 1.1, 1.35],
-          ["F", 0.7, 1.2, 1.1, 1.35],
-          ["F", 0.3, 3.9, 0.95, 1.25],
-          ["F", 0.7, 3.9, 0.95, 1.25]
+          ["F", 0.3, 1.1, 1, 1.35],
+          ["F", 0.7, 1.1, 1, 1.35],
+          ["F", 0.5, 4, 0.95, 1.25]
         ],
         "g-1": [
-          ["F", 0.28, 1.2, 1.1, 1.35],
-          ["F", 0.72, 1.2, 1.1, 1.35],
-          ["F", 0.28, 3.9, 0.95, 1.25],
-          ["F", 0.72, 3.9, 0.95, 1.25]
+          ["F", 0.3, 1.1, 1, 1.35],
+          ["F", 0.7, 1.1, 1, 1.35],
+          ["F", 0.5, 4, 0.95, 1.25]
         ]
       }
     }
-  ],
-  "replaces": [[-1415.1, 2057.4]]
+  ]
 }
