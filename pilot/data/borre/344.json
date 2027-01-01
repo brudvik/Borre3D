@@ -1,0 +1,72 @@
+{
+  "id": "BORRE-344",
+  "title": "Askeveien 4",
+  "facts": [
+    "Hus med slakt tak, omtrent 11,5 × 8 m, med høy grunnmur mot veien",
+    "Huset er ett av tolv på det lille boligfeltet Askeveien og Tyriveien på Langgrunn. Mellom dem var det skog og tomme tomter i 1964",
+    "Plenen ligger på gatesiden, med en lav kant mot veien. Tomta skråner mot øst",
+    "På nabotomta i sør, Askeveien 6, var det gravd og kjørt på lys masse. Trolig skulle det bygges hus der"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Kartverkets adresseregister, høydedata og dagens kart: adresse, plass og høyde",
+    "Hortenleksikon, «Askeveien», Jan Ingar Hansen, https://hortenleksikon.min-sky.org/artikkel/askeveien"
+  ],
+  "missing": [
+    "Når huset ble bygd, og hvem som bodde her i 1964",
+    "Vegger, farger, dører og vinduer er antatt. Ingen skråfoto vi har funnet viser huset"
+  ],
+  "basis": "map",
+  "colours": "Fargene på veggene er antatt. Takene er tegnet grå, siden flyfotoet er i svart-hvitt",
+  "address": "Askeveien 4",
+  "property": "19/162",
+  "buildings": [
+    {
+      "box": [637.9, 917.5, 1.335, 11.5, 8.2, 4.9, 6.5],
+      "shape": "gable",
+      "wall": "#adb7a4",
+      "roof": "#a29e96",
+      "base": 27.2,
+      "parts": {
+        "plinth": 0.55,
+        "plinthColour": "#b3aea4",
+        "chimneys": [[1, -0.5, "brick"]]
+      },
+      "walls": {
+        "l-1": [
+          ["F", 0.15, 1.4, 1.15, 1.3],
+          ["D", 0.5, 0.55, 0.95, 2.05],
+          ["F", 0.85, 1.4, 1.15, 1.3]
+        ],
+        "l1": [
+          ["G", 0.25, 1.4, 2.2, 1.35],
+          ["F", 0.55, 1.4, 1.15, 1.3],
+          ["F", 0.82, 1.4, 1.15, 1.3],
+          ["K", 0.15, 0.12, 0.8, 0.4],
+          ["K", 0.5, 0.12, 0.8, 0.4]
+        ],
+        "g1": [
+          ["F", 0.27, 1.4, 1.15, 1.3],
+          ["F", 0.73, 1.4, 1.15, 1.3]
+        ],
+        "g-1": [
+          ["F", 0.27, 1.4, 1.15, 1.3],
+          ["F", 0.73, 1.4, 1.15, 1.3]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "site": {
+      "heaps": [
+        [629, 896.6, -0.35, 6, 2.2, 0.8],
+        [635, 899.8, -0.1, 4, 2.2, 0.6]
+      ]
+    },
+    "bushes": [
+      ["bush", 645, 907, 1.6],
+      ["fruit", 650, 920, 2.6]
+    ]
+  },
+  "replaces": [[634.8, 897.3]]
+}
