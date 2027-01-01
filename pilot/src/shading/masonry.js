@@ -11,6 +11,10 @@
 export const STONE = {
   /** Field stones of all shapes, laid without order. */
   rubble: 7,
+  /** The same with pale lime mortar between the stones, large and small among each other. */
+  limedRubble: 7.3,
+  /** The same indoors, where nothing grows on it. */
+  limedRubbleInside: 7.4,
   /** Hewn stones in courses, as in foundations. */
   hewn: 8,
   /** Large blocks of granite, as in quays. */
@@ -65,21 +69,22 @@ export const MASONRY_GLSL = `
     vec2 q = vec2(dot(P, T), dot(P, B));
     float pixel = max(length(fwidth(q)) * .7, .0005);
     float near = 1. - smoothstep(12., 45., d);
-    bool isFresh = k > 11.2 && k < 11.5;
+    bool isFresh = k > 11.2 && k < 11.5, isIndoors = k > 7.35 && k < 7.5;
     // steps and slabs are single stones, seen from above
     if (flat_ && k < 9.5) k = 11.;
     float joint = 0.;
     vec3 tilt = vec3(0.);
     if (k < 7.5) {
-      vec2 size = vec2(.47, .31), p = q / size;
-      p += (texture2D(noiseMap, q * .19).rg - .5) * .9;
+      bool isLimed = k > 7.25;
+      vec2 size = isLimed ? vec2(.44, .27) : vec2(.47, .31), p = q / size;
+      p += (texture2D(noiseMap, q * (isLimed ? .021 : .19)).rg - .5) * .9;
       vec2 cell = floor(p), f = p - cell, away = vec2(0.);
       float a = 9., b = 9., own = 0.;
       for (int y = -1; y < 2; y++) for (int x = -1; x < 2; x++) {
         vec2 g = vec2(float(x), float(y)), i = cell + g;
         float h = stoneHash(i);
         vec2 to = g + .12 + .76 * vec2(h, fract(h * 57.31)) - f;
-        float r = dot(to, to);
+        float r = dot(to, to) + (isLimed ? .42 * fract(h * 91.7) : 0.);
         if (r < a) { b = a; a = r; away = -to; own = h; }
         else b = min(b, r);
       }
@@ -88,7 +93,15 @@ export const MASONRY_GLSL = `
       tilt = (T * away.x + B * away.y) * (1. - smoothstep(.0, .13, edge)) * 1.5 * seen;
       c *= mix(vec3(1.), stoneTint(own), .25 + .75 * seen);
       c = granite(c, q + own * 9., near);
-      c *= 1. - .68 * joint;
+      if (isLimed) {
+        // some stones are of dark lava, and some of them are red
+        float kindOf = fract(own * 37.7);
+        c *= mix(vec3(1.), kindOf < .2 ? vec3(.58, .50, .52) : kindOf < .32 ? vec3(1.22, .93, .82) : vec3(1.), seen);
+        float mortar = (1. - smoothstep(.006, .022 + pixel, edge)) * seen;
+        c = mix(c, c * .25 + vec3(.20, .185, .16) * (.8 + .4 * texture2D(noiseMap, q * 2.1).g), mortar);
+        joint *= .3;
+      }
+      else c *= 1. - .68 * joint;
     }
     else if (k < 9.5) {
       vec2 size = k < 8.5 ? vec2(.74, .31) : vec2(1.45, .56);
@@ -151,11 +164,12 @@ export const MASONRY_GLSL = `
     float moss = smoothstep(.50, .80, damp * .55 + north * .30 + joint * .34 + smoothstep(.2, .8, up) * .10);
     if (k > 9.5 && k < 10.5) moss *= .4;
     if (isFresh) moss *= .12;
+    if (isIndoors) moss = 0.;
     c = mix(c, vec3(.066, .082, .026) * (.6 + .9 * texture2D(noiseMap, q * 2.9).g), moss * .62 * step(1., P.y));
     // lichen makes grey spots in the light, and yellow ones near the sea
     float dry = (1. - .75 * north) * (1. - joint) * smoothstep(1., 1.5, P.y);
     float spot = texture2D(noiseMap, q * .93 + .1).g * .62 + texture2D(noiseMap, q * .17 + .3).r * .38;
-    float lichen = smoothstep(.70, .77, spot) * dry * (isFresh ? 0. : k > 9.5 && k < 10.5 ? .45 : 1.);
+    float lichen = smoothstep(.70, .77, spot) * dry * (isFresh || isIndoors ? 0. : k > 9.5 && k < 10.5 ? .45 : 1.);
     float yellow = smoothstep(.55, .7, texture2D(noiseMap, q * .41).r) * (1. - smoothstep(2.6, 4.5, P.y));
     c = mix(c, mix(vec3(.33, .34, .28), vec3(.46, .25, .035), yellow), lichen * .58);
     // stone drinks the rain, and dries first where it bulges

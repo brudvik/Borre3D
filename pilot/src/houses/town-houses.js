@@ -9,6 +9,7 @@ import { buildBastoy } from '../bastoy/bastoy.js';
 import { buildHortenTown } from '../horten/horten-town.js';
 import { buildSemb } from '../semb/semb.js';
 import { buildGranly } from '../granly/granly.js';
+import { buildIslands } from '../islands/islands.js';
 import { buildNavalBase } from '../karljohansvern/naval-base.js';
 import { buildLanggrunn } from '../langgrunn/langgrunn.js';
 import { buildTownLandmarks } from '../landmarks/town-landmarks.js';
@@ -81,6 +82,7 @@ export function buildTown() {
   buildLanggrunn();
   buildGranly();
   buildNavalBase();
+  buildIslands();
   const middles = new Map();
   for (const [key, { x, y, houses }] of simple) {
     const middle = new THREE.Vector3(x / houses.length, 0, -y / houses.length);
