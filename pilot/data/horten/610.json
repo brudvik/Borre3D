@@ -1,0 +1,88 @@
+{
+  "id": "HORTEN-610",
+  "title": "Fjordveien 14A og 14B, hvit tomannsbolig",
+  "facts": [
+    "Hvit tomannsbolig i to etasjer med rødt tegltak",
+    "Hver leilighet har sin terrasse på mur og sin lille balkong over. Under terrassene er feltene malt blå",
+    "Fjordveien ble anlagt som ny vei i 1953, da et nytt boligfelt skulle bygges her",
+    "Målt i fotoene er huset omtrent 13,4 x 9,3 m, og mønet ligger 8,9 m over bakken"
+  ],
+  "sources": [
+    "Hortenleksikon, «Fjordveien» (https://hortenleksikon.min-sky.org/artikkel/fjordvegen)",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002485",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Fjordveien 14A",
+  "property": "126/300",
+  "buildings": [
+    {
+      "box": [1317.3, 2195.2, 1.178, 13.4, 9.3, 6.19, 8.95],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#a5897f",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0.24, 0.0, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -6.61,
+            "to": -2.11,
+            "out": 1.5,
+            "high": 1.35,
+            "low": 1.35,
+            "roof": "deck",
+            "features": [
+              ["X", 0.27, 0.1, 1.5, 0.75, "#35618f"],
+              ["X", 0.73, 0.1, 1.5, 0.75, "#35618f"]
+            ]
+          },
+          {
+            "face": "l",
+            "from": 2.41,
+            "to": 7.61,
+            "out": 2.1,
+            "high": 1.35,
+            "low": 1.35,
+            "roof": "deck",
+            "features": [["X", 0.5, 0.1, 4, 0.75, "#55677a"]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.198, 4.78, 1.4, 1.29],
+          ["F", 0.388, 5.25, 0.88, 0.87],
+          ["F", 0.62, 5.29, 0.81, 0.94],
+          ["G", 0.812, 5.33, 1.29, 0.96],
+          ["G", 0.23, 2.74, 2.24, 0.73],
+          ["G", 0.812, 2.77, 3.12, 0.99],
+          ["R", 0.19, 3.35, 2.5, 1, 1],
+          ["R", 0.82, 3.35, 2.6, 1, 1]
+        ],
+        "l-1": [
+          ["G", 0.802, 4.78, 1.4, 1.29],
+          ["F", 0.612, 5.25, 0.88, 0.87],
+          ["F", 0.38, 5.29, 0.81, 0.94],
+          ["G", 0.188, 5.33, 1.29, 0.96],
+          ["G", 0.77, 2.74, 2.24, 0.73],
+          ["G", 0.188, 2.77, 3.12, 0.99]
+        ],
+        "g-1": [["F", 0.462, 2.08, 1.25, 1.5]],
+        "g1": [["F", 0.538, 2.08, 1.25, 1.5]]
+      }
+    }
+  ],
+  "replaces": [
+    [1314.4, 2199.9],
+    [1313.5, 2192.0]
+  ]
+}
