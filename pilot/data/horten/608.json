@@ -1,0 +1,99 @@
+{
+  "id": "HORTEN-608",
+  "title": "Steinsnesveien 4, vinrødt hus med bred ark",
+  "facts": [
+    "Vinrødt trehus i halvannen etasje med rødt tegltak og hvite hjørnebord",
+    "Midt på veggen mot sørøst er det et fremspring som går opp i en bred ark med hvite vinduer",
+    "En støpt trapp med blomsterkasser går opp til en hvit dør og et stort vindu",
+    "Målt i fotoene er huset omtrent 10,7 x 8,7 m, og mønet ligger 7,6 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002485",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Steinsnesveien 4",
+  "property": "126/360",
+  "buildings": [
+    {
+      "box": [1288.9, 2227.4, 1.212, 10.7, 8.7, 4.1, 7.59],
+      "shape": "gable",
+      "wall": "#54303e",
+      "roof": "#9d8174",
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [[-1.66, 0.0, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -5.27,
+            "to": -2.08,
+            "out": 3.12,
+            "high": 0.9,
+            "low": 0.9,
+            "roof": "deck",
+            "steps": 2.2,
+            "features": []
+          }
+        ],
+        "raised": [
+          {
+            "from": -1.45,
+            "to": 1.72,
+            "eave": 5.25
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.216, 0.83, 2.07, 1.75],
+          ["F", 0.545, 1.33, 1.25, 1.43],
+          ["F", 0.84, 1.32, 1.25, 1.5],
+          ["K", 0.747, 0.22, 0.66, 0.16],
+          ["G", 0.482, 4.15, 2, 1.15]
+        ],
+        "l-1": [
+          ["G", 0.784, 0.83, 2.07, 1.75],
+          ["F", 0.455, 1.33, 1.25, 1.43],
+          ["F", 0.16, 1.32, 1.25, 1.5],
+          ["K", 0.253, 0.22, 0.66, 0.16],
+          ["G", 0.518, 4.15, 2, 1.15]
+        ],
+        "g-1": [
+          ["F", 0.265, 3.59, 1.25, 1.5],
+          ["F", 0.243, 0.92, 1.25, 1.5],
+          ["F", 0.759, 3.97, 1.25, 1.5],
+          ["F", 0.822, 1.29, 1.25, 1.5]
+        ],
+        "g1": [
+          ["F", 0.735, 3.59, 1.25, 1.5],
+          ["F", 0.757, 0.92, 1.25, 1.5],
+          ["F", 0.241, 3.97, 1.25, 1.5],
+          ["F", 0.178, 1.29, 1.25, 1.5]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1260.4, 2251.2, 4],
+      ["appleInBloom", 1260.9, 2252.6, 4]
+    ],
+    "clear": [
+      [
+        [1271.9, 2210.4],
+        [1305.9, 2210.4],
+        [1305.9, 2244.4],
+        [1271.9, 2244.4]
+      ]
+    ]
+  },
+  "replaces": [[1288.8, 2228.4]]
+}
