@@ -3,28 +3,44 @@
   "title": "Hus ved jernbanen, Langgrunn",
   "facts": [
     "Et hus med saltak rett øst for Hortenbanen, like ved planovergangen til Langgrunn. Det står på flyfotoet fra 1964",
-    "Her lå hovedvakten til det tyske artilleriarsenalet MAZA, nr. 41 på kartet. Rundt hele området gikk et grønnmalt tregjerde på 2,5 meter med piggtråd øverst"
+    "Her lå hovedvakten til det tyske artilleriarsenalet MAZA, nr. 41 på kartet. Rundt hele området gikk et grønnmalt tregjerde på 2,5 meter med piggtråd øverst",
+    "Huset hadde tegltak, pipe midt på mønet og lyse vegger av liggende bord med hvite hjørnebord. Midt på nordsiden gikk taket ned over et lite utbygg, og rett utenfor sto porten med en hvit bom over veien"
   ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, takform, skygger og vei",
+    "Widerøes skråfoto BK 4087, Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ac89ce477165c12c7342786156e330b9: østgavl, tak, pipe, utbygg, høyde og port. Bildet er eldre enn desember 1957, for jernbanen har ikke fått kjøreledning ennå",
     "Borreminne 2005, s. 37–42: Egil Bexrud, «MAZA», med tysk kart over anlegget og nøkkel til det (borreminne.com/article/287)"
   ],
   "missing": [
     "Om huset fra 1964 er selve vaktbygningen, og hvem som brukte det da",
-    "Vegger, vinduer, dører og farger er antatt"
+    "Veggene mot sør og vest, døra og hva som var i utbygget er antatt",
+    "Om bommen fortsatt var i bruk i mai 1964. Gjerdet står på flyfotoet fra den dagen"
   ],
-  "basis": "map",
-  "colours": "Lys vegg er antatt. Taket er antatt av tegl",
+  "basis": "photo",
+  "colours": "Lyse vegger og hvite hjørnebord er sett i et svarthvitt foto. Den gule tonen og fargen på teglet er antatt",
   "buildings": [
     {
-      "box": [791.8, 960.6, 0.1, 12.6, 7.4, 2.9, 5.6],
+      "box": [792.4, 960.2, 0.09, 11, 7.3, 2.9, 6],
       "shape": "gable",
       "wall": "#e4ddc8",
       "roof": "#6d443a",
       "parts": {
-        "chimneys": [[0.6, -0.3, "brick"]],
+        "chimneys": [[0.6, 0, "brick"]],
         "boarded": true,
-        "plinth": 0.4
+        "plinth": 0.4,
+        "wallKind": 2,
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": -2.2,
+            "to": 3.0,
+            "out": 1.3,
+            "high": 2.85,
+            "low": 2.05,
+            "roof": "lean"
+          }
+        ]
       },
       "walls": {
         "l1": [
@@ -34,14 +50,12 @@
           ["D", 0.62, 0.4, 0.95, 2.05]
         ],
         "l-1": [
-          ["T", 0.2, 1, 1, 1.2],
-          ["T", 0.5, 1, 1, 1.2],
-          ["T", 0.8, 1, 1, 1.2]
+          ["T", 0.13, 1, 0.9, 1.1],
+          ["T", 0.87, 1, 0.9, 1.1]
         ],
         "g1": [
-          ["T", 0.3, 1, 1, 1.2],
-          ["T", 0.7, 1, 1, 1.2],
-          ["T", 0.5, 3.4, 1, 1]
+          ["T", 0.5, 1, 1, 1.2],
+          ["T", 0.5, 3.5, 0.9, 1]
         ],
         "g-1": [
           ["T", 0.3, 1, 1, 1.2],
