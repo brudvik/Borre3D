@@ -1,0 +1,201 @@
+{
+  "id": "GRANLY-113",
+  "title": "Borreveien 53 og 55, Granly gartneri",
+  "facts": [
+    "Otto Sjøblom kjøpte eiendommen i 1937, bygde drivhus og drev blandet gartneri. Blomster og grønnsaker ble solgt her og på torget i Horten",
+    "Han og brødrene Elving og Kalle kom fra Sverige sist i 1920-årene, og leide først et gartneri på Røre sammen. I 1937 skilte de lag, og Elving drev videre på Røre, i Borreveien 67",
+    "Fire drivhus ligger side om side. Takene på to av dem er kalket hvite mot sola, og i enden står det lille fyrhuset med murt pipe",
+    "Det lave, hvite huset har brunt tegltak, og rett bak står et rødt uthus. I hagen er buskene klippet runde",
+    "I mai 1960 var det bare åker mellom drivhusene og veien. Fire år senere står det et nytt bolighus der"
+  ],
+  "sources": [
+    "Knut Foss og Jan Ingar Hansen: «Handelsgartneriene og gartnerivirksomheten», Borreminne 2009, s. 90–107, borreminne.com/article/361-handelsgartneriene-og-gartnerivirksomheten",
+    "Hortenleksikon: «Otto Sjøblom, Granly gartneri», av Jan Ingar Hansen, hortenleksikon.min-sky.org/artikkel/otto-sjoeblom-granly-gartneri",
+    "Hortenleksikon: «Brødrene Otto, Elving og Kalle Sjøblom», av Jan Ingar Hansen, hortenleksikon.min-sky.org/artikkel/broedrene-otto-elving-og-kalle-sjoeblom",
+    "Skatte- og adressebok for Horten og Borre, rundt 1956",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002589 og 002604",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Et bilde med navnet på. At dette er Granly gartneri, slutter vi av navnet og av at det er det eneste gartneriet ved skolen",
+    "Når det gamle huset og drivhusene ble bygd",
+    "Vegger og farger på det nye huset, og sidene mot nord og vest på de andre. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto. Det nye huset er antatt",
+  "address": "Borreveien 53",
+  "property": "20/1",
+  "buildings": [
+    {
+      "isOld": true,
+      "box": [336.6, 1648.4, 1.47, 9, 7, 2.7, 5],
+      "shape": "gable",
+      "wall": "#e6e3da",
+      "roof": "#75604f",
+      "parts": {
+        "plinth": 0.4,
+        "chimneys": [[0.3, 0, "brick"]],
+        "plainGables": true,
+        "boarded": true
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.42, 1.2, 1.1, 1.2],
+          ["F", 0.8, 1.2, 1.1, 1.2]
+        ],
+        "l-1": [
+          ["F", 0.25, 1.2, 1.1, 1.2],
+          ["F", 0.75, 1.2, 1.1, 1.2],
+          ["D", 0.5, 0.2, 0.95, 2.05]
+        ],
+        "g1": [
+          ["F", 0.35, 1.2, 1.1, 1.2],
+          ["F", 0.7, 1.2, 1.1, 1.2]
+        ],
+        "g-1": [["F", 0.5, 1.3, 1, 1.2]]
+      }
+    },
+    {
+      "from": "1964-05-18",
+      "box": [350.8, 1621.3, 1.52, 11, 9.6, 3, 5.4],
+      "shape": "gable",
+      "wall": "#e6e2d6",
+      "roof": "#a9a69c",
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[0.8, -0.3, "brick"]],
+        "plainGables": true,
+        "boarded": true
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.24, 1, 2.2, 1.35],
+          ["F", 0.56, 1.15, 1.15, 1.2],
+          ["F", 0.84, 1.15, 1.15, 1.2]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.15, 1.1, 1.2],
+          ["D", 0.5, 0.25, 0.95, 2.05],
+          ["F", 0.8, 1.15, 1.1, 1.2]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.1, 1.2],
+          ["F", 0.72, 1.2, 1.1, 1.2]
+        ],
+        "g-1": [
+          ["G", 0.35, 1, 2.2, 1.35],
+          ["F", 0.75, 1.15, 1.1, 1.2]
+        ]
+      }
+    },
+    {
+      "box": [332.4, 1658.4, -0.15, 8.2, 6.8, 2.9, 5.6],
+      "shape": "gable",
+      "wall": "#7a2f33",
+      "roof": "#7a5a4e",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.25,
+        "chimneys": [],
+        "plainGables": true,
+        "boarded": true
+      },
+      "walls": {
+        "l1": [["L", 0.35, 0.1, 2.2, 2.1, "#7a2f33"]],
+        "l-1": [],
+        "g1": [["k", 0.5, 3.4, 0.7, 0.7]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [338.4, 1658.2, 1.42, 6.6, 4.4, 2.1, 3.7],
+      "shape": "gable",
+      "wall": "#7a2f33",
+      "roof": "#6f6663",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.25,
+        "chimneys": [],
+        "plainGables": true,
+        "boarded": true
+      },
+      "walls": {
+        "l1": [["k", 0.5, 1.1, 0.7, 0.6]],
+        "l-1": [],
+        "g1": [],
+        "g-1": [["D", 0.5, 0.05, 0.9, 1.9, "#7a2f33"]]
+      }
+    },
+    {
+      "box": [322.6, 1638.4, -0.05, 4.6, 4.2, 2.8, 3.1],
+      "shape": "flat",
+      "wall": "#b59a6c",
+      "roof": "#b3a27e",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.25,
+        "chimneys": [],
+        "plainGables": true,
+        "boarded": true
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [["D", 0.5, 0.05, 0.95, 2, "#6b4a38"]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [315.6, 1639, -0.05, 9.2, 3, 2.3, 2.7],
+      "shape": "flat",
+      "wall": "#7c5a46",
+      "roof": "#8d7a66",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.25,
+        "chimneys": [],
+        "plainGables": true,
+        "boarded": true
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "glasshouses": [[[290.2, 1630.6], [292.2, 1643.6], 3.4, true]],
+    "hotbeds": [
+      [298, 1639.6, 0.05, 5.5, [-1, 1]],
+      [295.6, 1651.6, 1.45, 9, [0]]
+    ],
+    "hedges": [
+      [
+        [
+          [310, 1609.8],
+          [361, 1609.6]
+        ],
+        0.9,
+        0.8
+      ],
+      [
+        [
+          [362.6, 1611],
+          [364.8, 1637]
+        ],
+        1,
+        0.8
+      ]
+    ]
+  },
+  "replaces": [
+    [334.9, 1648.1],
+    [331.5, 1658.8],
+    [340, 1657.6],
+    [321, 1639.4],
+    [290, 1637]
+  ]
+}
