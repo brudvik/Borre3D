@@ -29,6 +29,11 @@ export default async function ({ pilot, check }) {
     [-1330, -2835, -1300, -2812], // the pumps and the workshop at Ra
     [-334, 74, -326, 84], // the gravel up to the house at Sandeveien 23
     [1696, 3996, 1764, 4060], // the schoolyard of the gymnas in Horten, and the building site in it
+    [385, 1570, 432, 1636], // the stone works near Granly, with slabs, firewood and slates on the gravel
+    [628, 1440, 668, 1472], // the building site at Eikveien 55, with planks, a shed and earth
+    [592, 1366, 618, 1390], // the heaps of earth around the new house at Harald Hårfagres vei 4
+    [436, 1154, 470, 1182], // the heaps of stone at Strømsveien 54
+    [290, 1258, 312, 1266], // the bridge up to the barn at Borreveien 77
   ];
   const isYard = (x, y) => YARDS.some(([w, s, e, n]) => x > w && x < e && y > s && y < n);
   // At the bus factory the gravel goes on under the floors, and chassis stand in rows in the yard: a place,
@@ -68,7 +73,8 @@ export default async function ({ pilot, check }) {
     skoppum5: 14,
     skoppum6: 150,
     north1: 12,
-    north3: 16, // buses and cars that were parked by the street at the bus factory
+    north2: 26, // at Røre, yards and drives go up to walls, steps and terraces
+    north3: 24, // buses and cars that were parked by the street at the bus factory, and sheds at the edge of yards
     north5: 2,
     north6: 25,
     north7: 7,
