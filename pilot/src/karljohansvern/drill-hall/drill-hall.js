@@ -7,9 +7,10 @@ import { createOpenHouse } from '../../indoors/open-house.js';
 import { DRILL_HALL, HALL_SHELL, bayMiddles, drillHallLooks } from './drill-hall-plan.js';
 import { buildDrillHallRooms } from './drill-hall-rooms.js';
 import { buildDrillHallWalls } from './drill-hall-walls.js';
+import { buildGymWing } from './gym-wing.js';
 
 /**
- * Builds the drill hall.
+ * Builds the drill hall, and the white wing north of it.
  */
 export function buildDrillHall() {
   const {
@@ -25,4 +26,5 @@ export function buildDrillHall() {
   buildDrillHallWalls(house.outer, looks);
   buildDrillHallRooms(house, looks);
   house.finish();
+  buildGymWing();
 }

@@ -88,7 +88,10 @@ def _write_csv(entries):
 def run():
     """Write data/register.json and husregister.csv, and add new houses to data/register-ids.json."""
     mounds = read_json(DATA / "scene.json")["mounds"]
-    entries = build_entries(load_houses(), mounds, read_config("register-texts"))
+    # a list of houses from before a double was found may still have both
+    doubles = read_config("buildings")["duplicates"]
+    houses = [house for house in load_houses() if house.get("name") not in doubles]
+    entries = build_entries(houses, mounds, read_config("register-texts"))
     assign_ids(entries)
     add_addresses(entries)
     entries.sort(key=lambda entry: entry["id"])

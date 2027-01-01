@@ -5,14 +5,14 @@
     "Kontorbygget var nytt og i bruk i 1956. Før det holdt kontorene til i Verftsporten",
     "Bygget er i tre etasjer med valmet skifertak. En fløy går mot vest langs veien, og en mot øst og porten",
     "På plenen foran sto den gamle verftsklokka. Det forteller boka om verftet fra 1968",
-    "Biler sto i rekker på plassen mot Gamle dokk. De er med på flyfotoet"
+    "Bak fløyen sto ti små sykkelskur i to rekker. De er med på flyfotoet. Fargebilder fra 1967 viser at de var åpne, med lave tak på stolper, og at seks til var kommet"
   ],
   "sources": [
     "Borreminne 2009, s. 60–65, «Naglegutten som ble verftsdirektør» (https://www.borreminne.com/article/357-naglegutten-som-ble-verftsdirektor): kontoret i 1956",
     "DigitaltMuseum, foto av administrasjonsbygget i mai 1962 (https://digitaltmuseum.no/0210111554499/marinens-hovedverft-pa-karljohansvern-i-horten-administrasjonsbygget-mai)",
     "Hans Gunnar Stamsø, «Skipsbygging på Horten gjennom 150 år», 1968 (https://urn.nb.no/URN:NBN:no-nb_digibok_2012100106077)",
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
-    "Skråfoto i farger fra Widerøe, 7. september 1967 (Nasjonalbiblioteket, falt i det fri), nr. 181761: fargene, takene og vinduene",
+    "Skråfoto i farger fra Widerøe, 7. september 1967 (Nasjonalbiblioteket, falt i det fri), nr. 181760 og 181761: fargene, takene, vinduene og sykkelskurene",
     "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder"
   ],
   "missing": [
@@ -345,18 +345,6 @@
     }
   ],
   "garden": {
-    "cars": [
-      [1976.5, 4820, "car", "#d8d4c8", 86],
-      [1980.6, 4820, "car", "#4a5057", 86],
-      [1984.7, 4820, "car", "#cfcabd", 86],
-      [1988.8, 4820, "car", "#7a8f99", 86],
-      [1999, 4817, "car", "#d9d5c7", 80],
-      [1986.0, 4829.4, "car", "#3b4046", 88],
-      [1991.4, 4829.4, "car", "#d6d2c4", 88],
-      [1996.8, 4829.4, "car", "#6b3532", 88],
-      [2002.2, 4829.4, "car", "#dcd8ca", 88],
-      [2007.6, 4829.4, "car", "#55605c", 88]
-    ],
     "flagpoles": [[2049.5, 4838.5, 12]]
   }
 }

@@ -1,11 +1,12 @@
 /**
- * @file The open square in the naval yard: the roofs for bicycles and the great anchor of the steam
- * frigate KONG SVERRE. The roofs are in the aerial photo of 18 May 1964. Stamsø (1968) tells of the anchor.
+ * @file The open square in the naval yard and the yard behind the main office: the roofs for bicycles, and the great
+ * anchor of the steam frigate KONG SVERRE. The roofs are in the aerial photo of 18 May 1964, and their shape is in the
+ * colour photos Widerøe 181760 and 181761 of 1967. Stamsø (1968) tells of the anchor.
  */
 import { createBuilder } from '../../core/builder.js';
 import { paint } from '../../core/materials.js';
 import { groundHeight } from '../../core/terrain.js';
-import { parkBicycles } from '../../outdoors/bicycles.js';
+import { parkBicycleRows } from '../../outdoors/bicycles.js';
 import { sharedTile } from '../../houses/house-types.js';
 
 /** The bicycle roofs: the middle in metres east and north, the length, and the direction in degrees. */
@@ -17,37 +18,66 @@ const BICYCLE_ROOFS = [
   [1985, 4884.2, 7, 83],
 ];
 
+/** The small ones behind the main office, in the same way: the northern row is green, and the southern is grey. */
+const SMALL_BICYCLE_ROOFS = {
+  sheets: [
+    [1987.3, 4827.4, 4, 90],
+    [1992.4, 4827.3, 4, 90],
+    [1997.7, 4826.7, 4, 90],
+    [2002, 4826.5, 4, 90],
+    [2006.7, 4826.4, 4, 90],
+  ],
+  zinc: [
+    [1976.7, 4818.1, 4, 90],
+    [1980.8, 4817.6, 4, 90],
+    [1984.5, 4817.1, 4, 90],
+    [1988.5, 4816.7, 4, 90],
+    [1998.4, 4815.4, 3.8, 90],
+  ],
+};
+
 /** Where the anchor lies, its direction in degrees, and the length of its shank in metres. */
 const GREAT_ANCHOR = { at: [1953.6, 4865.4], degrees: 8, shank: 4.6 };
 
-/** Paint of the square: green sheets, posts, iron and oak. */
+/** Paint of the square: green and grey sheets, posts, iron and oak. */
 const SQUARE_LOOKS = {
   sheets: paint('#9aa990', { kind: 1 }),
+  zinc: paint('#bcc3c2', { kind: 1 }),
   posts: paint('#6f7067', { roughness: 0.8 }),
   iron: paint('#2b2c2d', { roughness: 0.6, metalness: 0.4 }),
   oak: paint('#6a5139', { roughness: 0.9 }),
 };
 
-/** Builds one roof on two rows of posts, with bicycles under it. */
-function buildBicycleRoof([x, y, long, degrees]) {
+/**
+ * Builds one roof on a row of posts.
+ *
+ * @param {number[]} roof - as in BICYCLE_ROOFS
+ * @param {number} half - from the ridge to the edge, in metres
+ * @param {THREE.Material} look - of the sheets
+ * @returns {number[][][]} the two rows of bicycles under it
+ */
+function buildBicycleRoof([x, y, long, degrees], half, look) {
   const angle = (degrees * Math.PI) / 180;
   const build = createBuilder(x, y, groundHeight(x, y), angle, sharedTile(x, y));
-  const { sheets, posts } = SQUARE_LOOKS;
-  for (const e of [-1, 1]) build.box(long + 0.3, 0.06, 1.32, sheets, 0, 2.16, e * 0.64, e * 0.14);
+  const { posts } = SQUARE_LOOKS;
+  for (const e of [-1, 1]) build.box(long + 0.3, 0.06, half + 0.04, look, 0, 2.16, (e * half) / 2, e * 0.14);
   const bays = Math.round(long / 2.6);
   for (let i = 0; i <= bays; i++) {
     const X = -long / 2 + (long * i) / bays;
     build.box(0.08, 2.2, 0.08, posts, X, -0.1, 0);
-    build.box(0.06, 0.08, 2.3, posts, X, 2.02, 0);
+    build.box(0.06, 0.08, 2 * half - 0.26, posts, X, 2.02, 0);
     build.obstruct(X, 0, 0.1, 0.1);
   }
   build.box(long, 0.08, 0.06, posts, 0, 0.75, 0);
-  const reach = long / 2 - 0.8;
+  const reach = long / 2 - (long > 5 ? 0.8 : 0.25);
   const [dx, dy] = [Math.cos(angle) * reach, Math.sin(angle) * reach];
-  for (const e of [-0.75, 0.75]) {
+  return [-0.75, 0.75].map((e) => {
     const [ox, oy] = [Math.sin(angle) * e, -Math.cos(angle) * e];
-    parkBicycles([x - dx + ox, y - dy + oy], [x + dx + ox, y + dy + oy]);
-  }
+    return [
+      [x - dx + ox, y - dy + oy],
+      [x + dx + ox, y + dy + oy],
+    ];
+  });
 }
 
 /** Lays the anchor: a shank with a ring, two curved arms with flukes, and a stock of oak across it. */
@@ -83,6 +113,9 @@ function layGreatAnchor() {
  * Builds the bicycle roofs and lays the anchor.
  */
 export function furnishYardSquare() {
-  BICYCLE_ROOFS.forEach(buildBicycleRoof);
+  const rows = BICYCLE_ROOFS.flatMap((roof) => buildBicycleRoof(roof, 1.28, SQUARE_LOOKS.sheets));
+  for (const [look, roofs] of Object.entries(SMALL_BICYCLE_ROOFS))
+    rows.push(...roofs.flatMap((roof) => buildBicycleRoof(roof, 1.6, SQUARE_LOOKS[look])));
+  parkBicycleRows(rows);
   layGreatAnchor();
 }

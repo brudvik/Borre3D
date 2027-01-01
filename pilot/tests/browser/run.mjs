@@ -3,6 +3,7 @@
  * from the console.
  *
  * Usage: node pilot/tests/browser/run.mjs [scenario ...]
+ *        node pilot/tests/browser/run.mjs houses:2    (one share of a long scenario)
  *
  * Set the environment variable CHROME if Chrome is not found, and PARALLEL to 2 if the computer is short of memory.
  */
@@ -128,9 +129,10 @@ function runScenario(name, share, page, folder, server) {
  * Runs the scenarios, a few at a time, and prints the results.
  *
  * @param {string[]} names - names of the scenarios
+ * @param {Object<string, number[]>} only - the shares to run of a scenario, when not all of them
  * @returns {Promise<boolean>} true if everything passed
  */
-async function runAll(names) {
+async function runAll(names, only) {
   const folder = mkdtempSync(path.join(tmpdir(), 'borre3d-'));
   const { page } = writeSite(folder);
   const standalone = names.some((name) => WITHOUT_SERVER.includes(name)) ? buildStandalone() : '';
@@ -147,11 +149,15 @@ async function runAll(names) {
         server.address,
       );
       if (result.failed) passed = false;
-      console.log(`${result.failed ? 'FAIL' : 'pass'} ${name}`);
+      const part = SHARES[name] ? `${name}:${share}` : name;
+      console.log(`${result.failed ? 'FAIL' : 'pass'} ${part}`);
       for (const line of result.lines) console.log(`  ${line.replace('TEST ', '')}`);
     }
   };
-  const shared = (name) => Array.from({ length: SHARES[name] ?? 1 }, (_, share) => [name, share]);
+  const shared = (name) =>
+    Array.from({ length: SHARES[name] ?? 1 }, (_, share) => [name, share]).filter(
+      ([, share]) => only[name]?.includes(share) ?? true,
+    );
   const together = names.filter((name) => !ALONE.includes(name)).flatMap(shared);
   await Promise.all(Array.from({ length: PARALLEL }, () => work(together)));
   await work(names.filter((name) => ALONE.includes(name)).flatMap(shared));
@@ -169,10 +175,20 @@ if (!CHROME) {
   process.exit(2);
 }
 const known = readdirSync(path.join(HERE, 'scenarios')).map((file) => path.basename(file, '.js'));
-const wanted = process.argv.slice(2);
+/** The shares to run of each scenario that was given with one, as in `houses:6`. */
+const chosen = {};
+const wanted = [
+  ...new Set(
+    process.argv.slice(2).map((word) => {
+      const [name, share] = word.split(':');
+      if (share) (chosen[name] ??= []).push(Number(share));
+      return name;
+    }),
+  ),
+];
 const unknown = wanted.filter((name) => !known.includes(name));
 if (unknown.length) {
   console.error(`Unknown scenario: ${unknown.join(', ')}. Choose from: ${known.join(', ')}`);
   process.exit(2);
 }
-process.exit((await runAll(wanted.length ? wanted : known)) ? 0 : 1);
+process.exit((await runAll(wanted.length ? wanted : known, chosen)) ? 0 : 1);

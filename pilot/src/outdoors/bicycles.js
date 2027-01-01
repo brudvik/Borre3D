@@ -56,31 +56,47 @@ function bicycleRubber() {
  * @param {number[]} from - metres east and north
  * @param {number[]} to - metres east and north
  */
-export function parkBicycles(from, to) {
-  const chance = createRandom(1954);
-  const [length, along] = [
-    Math.hypot(to[0] - from[0], to[1] - from[1]),
-    Math.atan2(to[1] - from[1], to[0] - from[0]),
-  ];
-  const count = Math.floor(length / BICYCLE_SPACING);
+export const parkBicycles = (from, to) => parkBicycleRows([[from, to]]);
+
+/**
+ * Parks bicycles along many lines. They are all drawn at once.
+ *
+ * @param {number[][][]} rows - both ends of each line, as in parkBicycles
+ */
+export function parkBicycleRows(rows) {
+  const lines = rows.map(([from, to]) => {
+    const [length, along] = [
+      Math.hypot(to[0] - from[0], to[1] - from[1]),
+      Math.atan2(to[1] - from[1], to[0] - from[0]),
+    ];
+    obstacles.push([(from[0] + to[0]) / 2, (from[1] + to[1]) / 2, along, length / 2, 0.95]);
+    return { from, along, count: Math.floor(length / BICYCLE_SPACING) };
+  });
+  const total = lines.reduce((sum, { count }) => sum + count, 0);
   const shapes = [
     [bicycleFrame(), paint('#ffffff', { roughness: 0.5 })],
     [bicycleRubber(), paint('#1f1e1d')],
-  ].map(([geometry, material]) => new THREE.InstancedMesh(geometry, material, count));
-  for (let i = 0; i < count; i++) {
-    const s = (i + 0.5) * BICYCLE_SPACING;
-    const aside = (chance() - 0.5) * 0.3;
-    const [x, y] = [
-      from[0] + Math.cos(along) * s - Math.sin(along) * aside,
-      from[1] + Math.sin(along) * s + Math.cos(along) * aside,
-    ];
-    sharedDummy.position.set(x, groundHeight(x, y), -y);
-    sharedDummy.rotation.set((chance() - 0.5) * 0.24, along + Math.PI / 2 + (chance() - 0.5) * 0.3, 0, 'YXZ');
-    sharedDummy.scale.setScalar(0.92 + chance() * 0.1);
-    sharedDummy.updateMatrix();
-    for (const shape of shapes) shape.setMatrixAt(i, sharedDummy.matrix);
-    shapes[0].setColorAt(i, linearColour(BICYCLE_COLOURS[Math.floor(chance() * BICYCLE_COLOURS.length)]));
-  }
+  ].map(([geometry, material]) => new THREE.InstancedMesh(geometry, material, total));
+  let parked = 0;
+  lines.forEach(({ from, along, count }, n) => {
+    const chance = createRandom(1954 + n);
+    for (let i = 0; i < count; i++, parked++) {
+      const s = (i + 0.5) * BICYCLE_SPACING;
+      const aside = (chance() - 0.5) * 0.3;
+      const [x, y] = [
+        from[0] + Math.cos(along) * s - Math.sin(along) * aside,
+        from[1] + Math.sin(along) * s + Math.cos(along) * aside,
+      ];
+      sharedDummy.position.set(x, groundHeight(x, y), -y);
+      const turn = along + Math.PI / 2 + (chance() - 0.5) * 0.3;
+      sharedDummy.rotation.set((chance() - 0.5) * 0.24, turn, 0, 'YXZ');
+      sharedDummy.scale.setScalar(0.92 + chance() * 0.1);
+      sharedDummy.updateMatrix();
+      for (const shape of shapes) shape.setMatrixAt(parked, sharedDummy.matrix);
+      const colour = BICYCLE_COLOURS[Math.floor(chance() * BICYCLE_COLOURS.length)];
+      shapes[0].setColorAt(parked, linearColour(colour));
+    }
+  });
   sharedDummy.rotation.set(0, 0, 0, 'XYZ');
   sharedDummy.scale.set(1, 1, 1);
   for (const shape of shapes) {
@@ -88,5 +104,4 @@ export function parkBicycles(from, to) {
     shape.frustumCulled = false;
     scene.add(shape);
   }
-  obstacles.push([(from[0] + to[0]) / 2, (from[1] + to[1]) / 2, along, length / 2, 0.95]);
 }
