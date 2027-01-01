@@ -1,0 +1,110 @@
+{
+  "id": "GRANLY-116",
+  "title": "Borreveien 60, tomta der det gamle huset er revet",
+  "facts": [
+    "I mai 1960 lå det et langt, lavt og hvitt hus med brunt tegltak her, rett overfor skolegården. Et stort epletre blomstret ved gavlen, og en svart bil sto på plenen",
+    "På flyfotoet fra mai 1964 er huset borte. Igjen ligger en lys flate med grus og et av de to små uthusene",
+    "I 1960 sto en seilbåt med presenning på land i kanten av hagen"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002589 og 002603",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde her",
+    "Når huset ble bygd, og akkurat når det ble revet. Datoen på huset er dagen for flyfotoet, som er det første som viser at det er borte",
+    "Hva som ble bygd etterpå"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Borreveien 60",
+  "property": "21/7",
+  "buildings": [
+    {
+      "isOld": true,
+      "to": "1964-05-18",
+      "box": [387.5, 1696, 1.5, 11, 6.6, 2.7, 4.9],
+      "shape": "gable",
+      "wall": "#e6e3da",
+      "roof": "#8a6355",
+      "parts": {
+        "plinth": 0.3,
+        "chimneys": [[0, 0, "brick"]],
+        "plainGables": true,
+        "boarded": true
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.3, 1.2, 1.1, 1.2],
+          ["F", 0.75, 1.2, 1.1, 1.2],
+          ["D", 0.52, 0.2, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["F", 0.3, 1.2, 1.1, 1.2],
+          ["F", 0.7, 1.2, 1.1, 1.2]
+        ],
+        "g1": [["F", 0.5, 1.2, 1.1, 1.2]],
+        "g-1": [["F", 0.5, 1.2, 1.1, 1.2]]
+      }
+    },
+    {
+      "to": "1964-05-18",
+      "box": [408.3, 1698, 1.4, 6.5, 4.5, 2.2, 2.6],
+      "shape": "flat",
+      "wall": "#e6e3da",
+      "roof": "#85827c",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.25,
+        "chimneys": [],
+        "plainGables": true,
+        "boarded": true
+      },
+      "walls": {
+        "l1": [["k", 0.4, 1, 0.7, 0.7]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [396.4, 1702, -0.07, 8.4, 4.4, 2.3, 3.6],
+      "shape": "gable",
+      "wall": "#e6e3da",
+      "roof": "#8a6355",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.25,
+        "chimneys": [],
+        "plainGables": true,
+        "boarded": true
+      },
+      "walls": {
+        "l1": [["D", 0.6, 0.05, 0.95, 2, "#dcd8cc"]],
+        "l-1": [],
+        "g1": [["O", 0.5, 1.9, 1.2, 0.6]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "site": {
+      "planks": [[387.2, 1690.2, 0.1, 7.5, 1, 0.35]],
+      "heaps": [[402, 1694, 0.4, 4, 2.6, 0.7]]
+    },
+    "clear": [
+      [
+        [383, 1686],
+        [404, 1686],
+        [404, 1706],
+        [383, 1706]
+      ]
+    ]
+  },
+  "replaces": [
+    [387, 1695.3],
+    [398.7, 1702],
+    [408.3, 1698]
+  ]
+}
