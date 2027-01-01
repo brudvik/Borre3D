@@ -1,0 +1,83 @@
+{
+  "id": "HORTEN-609",
+  "title": "Steinsnesveien 2, hvitt hus med to balkonger",
+  "facts": [
+    "Hvitt hus i to etasjer med rødt tegltak",
+    "På hjørnet mot sørøst ligger to balkonger over hverandre. Den nederste står på en mur med blå felter",
+    "En ny, støpt gang går langs hele huset, og hagen foran er sådd til med gress",
+    "Målt i fotoene er huset omtrent 11,5 x 7,9 m, og mønet ligger 9,0 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002485",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Steinsnesveien 2",
+  "property": "126/305",
+  "buildings": [
+    {
+      "box": [1324.1, 2215.6, 1.205, 11.5, 7.9, 6.09, 9.02],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#a98676",
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [[-2.21, 0.0, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -5.6,
+            "to": -1.41,
+            "out": 1.5,
+            "high": 1.5,
+            "low": 1.5,
+            "roof": "deck",
+            "features": [
+              ["X", 0.27, 0.15, 1.6, 0.85, "#35618f"],
+              ["X", 0.73, 0.15, 1.6, 0.85, "#35618f"]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.219, 4.49, 2.58, 1.27],
+          ["F", 0.569, 4.92, 1.24, 0.85],
+          ["F", 0.853, 4.81, 1.22, 0.86],
+          ["F", 0.582, 1.98, 1.25, 1.19],
+          ["F", 0.86, 2.02, 1.25, 1.11],
+          ["G", 0.277, 1.95, 3.16, 1.08],
+          ["K", 0.583, 0.62, 0.55, 0.2],
+          ["K", 0.863, 0.72, 0.58, 0.17],
+          ["R", 0.219, 3.35, 3.1, 1, 1]
+        ],
+        "l-1": [
+          ["G", 0.781, 4.49, 2.58, 1.27],
+          ["F", 0.431, 4.92, 1.24, 0.85],
+          ["F", 0.147, 4.81, 1.22, 0.86],
+          ["F", 0.418, 1.98, 1.25, 1.19],
+          ["F", 0.14, 2.02, 1.25, 1.11],
+          ["G", 0.723, 1.95, 3.16, 1.08],
+          ["K", 0.417, 0.62, 0.55, 0.2],
+          ["K", 0.137, 0.72, 0.58, 0.17]
+        ],
+        "g-1": [
+          ["F", 0.754, 4.52, 1.25, 1.5],
+          ["F", 0.736, 1.76, 1.25, 1.5]
+        ],
+        "g1": [
+          ["F", 0.246, 4.52, 1.25, 1.5],
+          ["F", 0.264, 1.76, 1.25, 1.5]
+        ]
+      }
+    }
+  ],
+  "replaces": [[1322.6, 2214.8]]
+}
