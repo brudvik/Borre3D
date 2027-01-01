@@ -8,6 +8,9 @@ import { buildFisherKiosk } from './fisher-kiosk.js';
 import { buildIslandScrap } from './island-scrap.js';
 import { buildPileBridges } from './pile-bridges.js';
 import { buildShoreJetties } from './shore-jetties.js';
+import { buildStromsundBridge } from './stromsund-bridge.js';
+import { buildNavyPiers } from './navy-piers.js';
+import { buildIslandTracks } from './narrow-gauge.js';
 
 /**
  * Builds it.
@@ -20,4 +23,7 @@ export function buildIslands() {
   buildIslandScrap();
   buildPileBridges();
   buildShoreJetties();
+  buildStromsundBridge();
+  buildNavyPiers();
+  buildIslandTracks();
 }

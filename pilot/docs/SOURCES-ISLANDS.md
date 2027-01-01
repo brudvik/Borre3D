@@ -117,3 +117,21 @@ ochre sheds by the quay, the red stores with pale roofs, and the white house in 
 powder store, stores for ammunition and explosives, a work house for "trinol" and the overseer's house. It does not say
 which house was which, and neither do the cards. Borreminne 2017, p. 20, tells that the laboratory of the Armed Forces was
 here in the 1950s and 60s. **Assumed:** windows, gates, and the colours that are not in the photo of 1967.
+
+## The bridge over Strømsund (OYENE-067)
+
+[Wikipedia](https://no.wikipedia.org/wiki/%C3%98st%C3%B8ya) gives the year 1955. The line and the width are from the photo of
+1964. The photo of 1967 (Widerøe, no. 176046) shows the side: a thin deck on pale supports, with seven openings.
+**Assumed:** the shape of the supports under water, the kerbs and the rails.
+
+## The quay on Mellomøya (OYENE-068)
+
+An L of timber: about fifty metres out from the shore, and a head of thirty metres to the west. Both are measured in the
+photo of 1964, the outer part in a coarser cut of it. The photo of 1967 shows the dark piles. **Assumed:** the height of the
+deck, the ladder and the bundles of piles at the corners.
+
+## The narrow-gauge track on Mellomøya (OYENE-069)
+
+[Wikipedia](https://no.wikipedia.org/wiki/%C3%98st%C3%B8ya) tells of several kilometres of track on the two islands, between
+workshops, stores and quays, later sold to Lommedalsbanen. The photo of 1964 shows a straight, even bed through the wood
+from the loading place to the stores in the east. **Assumed:** that this was the track, its gauge of 60 cm, and the trolley.
