@@ -2,23 +2,30 @@
   "id": "SKOPPUM-104",
   "title": "Husene ved veidelet",
   "facts": [
-    "Her deler veien seg i to, og det ene huset ligger i vinkelen mellom dem. Ute på jordet øst for veien står et lite hus for seg selv og en liten hytte ved bekken",
-    "Husene er målt opp på loddrette flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+    "Her deler veien seg i to, og det ene huset ligger i vinkelen mellom dem. På bildet fra 1956 har det mørke vegger, hvite vindskier og en flaggstang i hagen",
+    "Øst for veien står en grå låve av umalte bord alene på jordet",
+    "Det lave, hvite huset ved bekken har store vinduer mot sør. På bildet fra 1956 ligger det gjemt mellom trær. Et eldre hus like ved var borte i 1964"
   ],
   "sources": [
+    "Skråfoto fra Widerøe, 1956 (Nasjonalbiblioteket, falt i det fri), nr. BK-4507",
     "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
     "Kartverkets adresseregister: dagens adresse"
   ],
-  "missing": ["Hvem som bodde der i 1964", "Når husene ble bygd", "Vegger, vinduer og farger. De er antatt"],
-  "basis": "map",
+  "missing": ["Hvem som bodde der i 1964", "Når husene ble bygd", "Veggene mot nord og vest. De er antatt"],
+  "basis": "photo",
   "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
   "address": "Sandeveien 93",
   "property": "42/54",
+  "replaces": [
+    [-1365, 456],
+    [-1432.6, 449.3],
+    [-1363, 416]
+  ],
   "buildings": [
     {
       "box": [-1432.5, 449.6, 0.68, 11.6, 8, 3.4, 6.3],
       "shape": "gable",
-      "wall": "#eceae2",
+      "wall": "#6b4a3a",
       "roof": "#b9b5ac",
       "isOld": true,
       "parts": {
@@ -69,77 +76,53 @@
       }
     },
     {
-      "box": [-1364.7, 455.8, -0.1, 12, 8, 2.8, 5.7],
+      "box": [-1362.8, 454.1, 0.12, 10.5, 7.8, 2.9, 6.2],
       "shape": "gable",
-      "wall": "#eceae2",
-      "roof": "#8a6a5e",
+      "wall": "#8b8378",
+      "roof": "#8f6657",
+      "isOutbuilding": true,
       "isOld": true,
       "parts": {
         "plinth": 0.5,
-        "chimneys": [[0.6, 0, "brick"]],
         "boarded": true,
-        "wallKind": 2
+        "chimneys": []
       },
       "walls": {
-        "l1": [
-          ["F", 0.17, 1.2, 1, 1.3],
-          ["F", 0.5, 1.2, 1, 1.3],
-          ["D", 0.83, 0.4, 0.95, 2.05, "#8a5a3a"]
-        ],
-        "l-1": [
-          ["F", 0.17, 1.2, 1, 1.3],
-          ["F", 0.83, 1.2, 1, 1.3]
-        ],
-        "g1": [
-          ["F", 0.3, 1.2, 1, 1.3],
-          ["F", 0.7, 1.2, 1, 1.3],
-          ["F", 0.5, 3.3, 0.95, 1.25]
-        ],
-        "g-1": [
-          ["F", 0.28, 1.2, 1, 1.3],
-          ["F", 0.72, 1.2, 1, 1.3],
-          ["F", 0.5, 3.3, 0.95, 1.25]
-        ]
+        "l1": [["L", 0.5, 0.1, 3, 2.5, "#5f554c"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": [["k", 0.5, 3.9, 0.8, 1, "#4a423b"]]
       }
     },
     {
-      "box": [-1362.5, 416.3, 0, 8, 4.6, 2.8, 4.5],
+      "box": [-1359.6, 414.2, -0.12, 11.6, 6.2, 2.8, 4.1],
       "shape": "gable",
-      "wall": "#8a3436",
+      "wall": "#eceae2",
       "roof": "#8d8a85",
-      "isOld": true,
+      "isOld": false,
       "parts": {
-        "plinth": 0.5,
-        "chimneys": [[0.6, 0, "white"]],
+        "plinth": 0.4,
+        "chimneys": [[0.8, 0.4, "brick"]],
         "boarded": true,
         "wallKind": 2
       },
       "walls": {
         "l1": [
-          ["F", 0.25, 1.2, 1, 1.3],
-          ["F", 0.75, 1.2, 1, 1.3],
-          ["D", 0.5, 0.4, 0.95, 2.05, "#7a3a34"]
+          ["F", 0.3, 1, 1.9, 1.35],
+          ["F", 0.55, 1, 1.9, 1.35],
+          ["F", 0.85, 1.1, 1, 1.2],
+          ["D", 0.1, 0.3, 0.95, 2.05, "#5f554c"]
         ],
         "l-1": [
-          ["F", 0.25, 1.2, 1, 1.3],
-          ["F", 0.75, 1.2, 1, 1.3]
+          ["F", 0.25, 1.1, 1, 1.2],
+          ["F", 0.7, 1.1, 1, 1.2]
         ],
-        "g1": [
-          ["F", 0.3, 1.2, 1, 1.3],
-          ["F", 0.7, 1.2, 1, 1.3],
-          ["F", 0.5, 3.3, 0.95, 1.25]
-        ],
-        "g-1": [
-          ["F", 0.28, 1.2, 1, 1.3],
-          ["F", 0.72, 1.2, 1, 1.3],
-          ["F", 0.5, 3.3, 0.95, 1.25]
-        ]
+        "g1": [["F", 0.5, 1.1, 1.2, 1.2]],
+        "g-1": [["F", 0.5, 1.1, 1.2, 1.2]]
       }
     }
   ],
-  "replaces": [
-    [-1365, 456],
-    [-1432.6, 449.3],
-    [-1363, 416]
-  ]
+  "garden": {
+    "flagpoles": [[-1451, 452, 9]]
+  }
 }

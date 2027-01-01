@@ -41,7 +41,7 @@ What the model shows at Skoppum, where it is from, and what is assumed. The vill
 
 ## The houses (SKOPPUM-002 and up)
 
-- **Where they stood**: walls and roofs of 138 places are measured in the aerial photo of 18 May 1964. The roof is where
+- **Where they stood**: walls and roofs of 146 places are measured in the aerial photo of 18 May 1964. The roof is where
   the light falls on it, and the length of the shadow gives the height, within about half a metre.
 - **What they looked like**: aerial photos from the side by Widerøe (National Library of Norway, public domain), from
   1950, 1951 and 1956. The camera of each photo was found from points that are known on the ground, so that a house in
@@ -55,8 +55,13 @@ What the model shows at Skoppum, where it is from, and what is assumed. The vill
 - **Unknown**: where the chapel Evangeliesalen from 1932 stood, what many of the sheds were used for, and the year when
   most of the houses were built.
 - **The farms around the village** (SKOPPUM-096 and up), from Sande in the south to Solberg and Rygland in the north:
-  BK-4504, 4512 and 4513 from 1947, and 104654, 104661 and 104667 to 104669 from 3 September 1956, show about a third
-  of them. Each card names its own. The others are only known from above.
+  BK-4504, 4505 and 4511 to 4513 from 1947, BK-4507 from 1956, and 104654, 104661, 104664 and 104667 to 104669 from
+  17 September 1956, show about half of them. Each card names its own. The others are only known from above.
+- **Names in the archive that mislead**: BK-4505, «Solberg», shows Østre Sande, and so does BK-4507, «Vestre Sande».
+  The barns, the drive and the road fit the photo of 18 May 1964. BK-4511, «Sande», shows Sande bruk, and 104664, «Toen,
+  Eklund», shows Ødegården and Eikelund.
+- **Olsmyra** (SKOPPUM-141): the barn is in BK-4513, and the gable of the house in the left edge of 104669. The name is
+  from Kartverket's register.
 - **The ground north and east of the village** comes from the step `skoppum_north`: Vikveien, Nykirkeveien, the roads to
   Kjær, Sande and Solberg, the drives, the trees and the railway towards Nykirke. The lines follow the aerial photo of
   18 May 1964. Where its sharp copy is missing, a coarser one is used, and west of x −3170 there is none, so the ground
