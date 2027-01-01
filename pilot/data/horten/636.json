@@ -1,0 +1,41 @@
+{
+  "id": "HORTEN-636",
+  "title": "Horten Bryggeri, lager og tapperi",
+  "facts": [
+    "Her ble øl og mineralvann tappet og lagret. Under huset lå en stor ølkjeller",
+    "Huset ble bygd i 1905 med lager, mineralvann og pasteurisering. Det gamle lageret av tre brant 17. september 1904, men kjelleren under klarte seg",
+    "I 1949 kom en flaskevasker som tok 3000 flasker i timen. I 1963 kjøpte bryggeriet et nytt tappeanlegg fra Larvik",
+    "Bryggeriet laget blant annet pils, bayer, vørterøl, selters, Solo, Isi-Cola og Seven Up",
+    "Den lyse etasjen mot sjøen er nyere enn 1955. Den er med på et fargefoto fra 1960",
+    "Lasterampen lå i smuget mot bryggerhuset, og rør gikk over smuget mellom husene",
+    "Målt i fotoene er huset omtrent 36,7 x 20,2 m, og mønet ligger 11 m over gulvet"
+  ],
+  "sources": [
+    "Borreminne 2004, s. 9–27, «Bryggeriet på Sollistrand 150 år» (https://www.borreminne.com/article/259-bryggeriet-pa-sollistrand-150-ar)",
+    "Skråfoto fra Widerøe, 6. juni 1955 (Nasjonalbiblioteket, falt i det fri), nr. 081731 (https://www.nb.no/items/1ca0a0f62ec202b24453065e915690fd)",
+    "Skråfoto fra Widerøe, 6. juni 1955 (Nasjonalbiblioteket, falt i det fri), nr. 081737 (https://www.nb.no/items/91a140ac730c7d24fa21832427fcf0e2)",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002484 (https://www.nb.no/items/595d2a321a7ff01c72f4713da295d0f5)",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass og størrelse"
+  ],
+  "missing": [
+    "Veggene mot nord og vest sees ikke på bildene. Vinduer og dører der er antatt",
+    "Hvordan det så ut inne, er ikke tegnet"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto fra 1960",
+  "buildings": [
+    {
+      "box": [1437.77, 2504.2, 1.1502, 36.7, 20.2, 4.6, 11],
+      "shape": "gable",
+      "wall": "#98604e",
+      "roof": "#b4705c",
+      "drawn": true,
+      "parts": {
+        "chimneys": []
+      }
+    }
+  ],
+  "garden": {
+    "isNew": true
+  }
+}

@@ -6,6 +6,7 @@ import { obstacles } from '../core/meshes.js';
 import { state } from '../core/state.js';
 import { keepStill } from '../core/still-things.js';
 import { buildBastoy } from '../bastoy/bastoy.js';
+import { buildBrewery } from '../brewery/brewery.js';
 import { buildHortenTown } from '../horten/horten-town.js';
 import { buildSemb } from '../semb/semb.js';
 import { buildGranly } from '../granly/granly.js';
@@ -78,6 +79,7 @@ export function buildTown() {
   buildTownGardens();
   buildTownLandmarks();
   buildHortenTown();
+  buildBrewery();
   buildBastoy();
   buildSemb();
   buildLanggrunn();
