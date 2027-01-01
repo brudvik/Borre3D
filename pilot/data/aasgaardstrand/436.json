@@ -1,0 +1,108 @@
+{
+  "id": "AASGAARDSTRAND-436",
+  "title": "Langt, hvitt hus på Åsgården",
+  "facts": [
+    "Langt, hvitt hus i to etasjer med mørkt tak og to piper, bak store trær vest for hovedgården. En rett gangvei gikk på skrå gjennom hagen opp til huset",
+    "Dette var trolig ett av de fire husene som staten leide til døveskolen fra 1951",
+    "Den høye, hvite flaggstanga på Åsgården sto like ved"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002683",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Tegn og Tale nr. 12, 1954, om døveskolen (https://andata.no/Deafnet/artikler/tt/TT-1954-12-154.htm)",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hva huset het og ble brukt til",
+    "Hvem som bodde her i 1964",
+    "Det meste av veggene. Trærne skjuler dem på bildene, så vinduene er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Åsgården 20",
+  "property": "2/543",
+  "buildings": [
+    {
+      "box": [-561.2, -3267.9, 1.46, 23, 11.6, 5.8, 8.6],
+      "shape": "hip",
+      "wall": "#eceae2",
+      "roof": "#4c4a55",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "ridgeLength": 13,
+        "chimneys": [
+          [-4.4, 0, "brick"],
+          [5, 0, "brick"]
+        ],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -3.4,
+            "to": 3.4,
+            "out": 2.4,
+            "high": 0.6,
+            "low": 0.6,
+            "roof": "deck",
+            "back": true
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.1, 1.3, 1.15, 1.25],
+          ["F", 0.24, 1.3, 1.15, 1.25],
+          ["F", 0.38, 1.3, 1.15, 1.25],
+          ["F", 0.62, 1.3, 1.15, 1.25],
+          ["F", 0.76, 1.3, 1.15, 1.25],
+          ["F", 0.9, 1.3, 1.15, 1.25],
+          ["F", 0.1, 3.9, 1.15, 1.25],
+          ["F", 0.24, 3.9, 1.15, 1.25],
+          ["F", 0.38, 3.9, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1.15, 1.25],
+          ["F", 0.62, 3.9, 1.15, 1.25],
+          ["F", 0.76, 3.9, 1.15, 1.25],
+          ["F", 0.9, 3.9, 1.15, 1.25],
+          ["D", 0.5, 0.3, 1.2, 2.05, "#6a4a35"]
+        ],
+        "l-1": [
+          ["F", 0.1, 1.3, 1.15, 1.25],
+          ["F", 0.24, 1.3, 1.15, 1.25],
+          ["F", 0.38, 1.3, 1.15, 1.25],
+          ["F", 0.5, 1.3, 1.15, 1.25],
+          ["F", 0.62, 1.3, 1.15, 1.25],
+          ["F", 0.76, 1.3, 1.15, 1.25],
+          ["F", 0.9, 1.3, 1.15, 1.25],
+          ["F", 0.1, 3.9, 1.15, 1.25],
+          ["F", 0.24, 3.9, 1.15, 1.25],
+          ["F", 0.38, 3.9, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1.15, 1.25],
+          ["F", 0.62, 3.9, 1.15, 1.25],
+          ["F", 0.76, 3.9, 1.15, 1.25],
+          ["F", 0.9, 3.9, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.3, 1.15, 1.25],
+          ["F", 0.7, 1.3, 1.15, 1.25],
+          ["F", 0.3, 3.9, 1.15, 1.25],
+          ["F", 0.7, 3.9, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.3, 1.15, 1.25],
+          ["F", 0.7, 1.3, 1.15, 1.25],
+          ["F", 0.3, 3.9, 1.15, 1.25],
+          ["F", 0.7, 3.9, 1.15, 1.25]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[-531.6, -3262.6, 14]],
+    "trees": [
+      ["broadleaf", -549, -3257, 14],
+      ["broadleaf", -552, -3250, 13]
+    ]
+  }
+}
