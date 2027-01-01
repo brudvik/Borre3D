@@ -20,6 +20,16 @@ const UNDER_BRIDGE = [4.95, 5.2];
 /** From the middle of the track to the masts, in metres. */
 const MAST_DISTANCE = 2.75;
 
+/**
+ * Where the masts stand to the right of the track, seen towards Horten: from one point to another, metres east and
+ * north. Widerøe's photos of 1960 show them there on both sides of the halt Steinsnes. That they change sides at the
+ * crossings in the south and in the north is assumed.
+ */
+const MASTS_TO_THE_RIGHT = [
+  [1036.2, 1668.4],
+  [1499.9, 2511.3],
+];
+
 /** From the edge of a road to the nearest mast, in metres. */
 const ROOM_BESIDE_ROAD = 1.6;
 
@@ -103,11 +113,12 @@ export function hangWires([a, A], [b, B]) {
  *
  * @param {Object} track - from createTrack
  * @param {number} s - distance along the track in metres
+ * @param {number} beside - metres to the left of the track, negative to the right
  */
-function besideRoads(track, s) {
+function besideRoads(track, s, beside) {
   const isClear = (at) => {
     const [x, y, , r] = track.at(at);
-    const place = [x - Math.sin(r) * MAST_DISTANCE, y + Math.cos(r) * MAST_DISTANCE];
+    const place = [x - Math.sin(r) * beside, y + Math.cos(r) * beside];
     return LEVEL_CROSSINGS.every((crossing) => besideCrossingRoad(crossing, ...place) > ROOM_BESIDE_ROAD);
   };
   for (let step = 0; step < 20; step += 0.5)
@@ -116,7 +127,7 @@ function besideRoads(track, s) {
 }
 
 /**
- * Overhead line: wooden masts to the left of the track with a bracket, catenary and contact wire above
+ * Overhead line: wooden masts, most of them to the left of the track, with a bracket, catenary and contact wire above
  * the track (photos 1967–1977).
  *
  * @param {Object} track - from createTrack
@@ -131,23 +142,31 @@ export function buildOverheadLine(track, first, spacing, end = track.length) {
     const [x, y] = track.at(track.distanceAt(...at));
     return over == 'railway' && Math.hypot(at[0] - x, at[1] - y) < 5;
   });
+  const [south, north] = MASTS_TO_THE_RIGHT.map(([x, y]) => {
+    const s = track.distanceAt(x, y);
+    const [X, Y] = track.at(s);
+    return Math.hypot(X - x, Y - y) < 5 ? s : Infinity; // another track does not pass here
+  });
+  const sideOf = (s) => (s > south && s < north ? -1 : 1);
   const lowered = bridges.map(({ at }) => track.distanceAt(...at));
   const places = lowered.map((s) => ({ s, isBridge: true }));
   for (let s = first - Math.floor(first / spacing) * spacing; s < end; s += spacing)
-    if (lowered.every((bridge) => Math.abs(bridge - s) > 14)) places.push({ s: besideRoads(track, s) });
+    if (lowered.every((bridge) => Math.abs(bridge - s) > 14))
+      places.push({ s: besideRoads(track, s, sideOf(s) * MAST_DISTANCE) });
   places.sort((a, b) => a.s - b.s);
   const supports = places.map(({ s, isBridge }, i) => {
     const [x, y, z, r] = track.at(s),
       T = z + 0.375,
-      W = (v, h) => vec3(x - Math.sin(r) * v, h, -(y + Math.cos(r) * v)),
+      side = sideOf(s),
+      W = (v, h) => vec3(x - Math.sin(r) * v * side, h, -(y + Math.cos(r) * v * side)),
       v = MAST_DISTANCE;
     if (isBridge) return UNDER_BRIDGE.map((height) => W(0, T + height));
-    const foot = groundHeight(x - Math.sin(r) * v, y + Math.cos(r) * v);
+    const foot = groundHeight(x - Math.sin(r) * v * side, y + Math.cos(r) * v * side);
     const mast = new THREE.CylinderGeometry(0.115, 0.16, T + 7.9 - foot + 0.3, 8).toNonIndexed();
     mast.translate(...W(v, (T + 7.9 + foot - 0.3) / 2).toArray());
     keepRod(wood, mast);
     if (insideDetailed(x, y)) {
-      obstacles.push([x - Math.sin(r) * v, y + Math.cos(r) * v, 0, 0.25, 0.25]);
+      obstacles.push([x - Math.sin(r) * v * side, y + Math.cos(r) * v * side, 0, 0.25, 0.25]);
       addRod(W(v - 0.1, T + 7.1), W(0.05, T + CARRIER_HEIGHT), 0.022, iron);
       addRod(W(v - 0.1, T + 5.35), W(-0.05, T + CARRIER_HEIGHT), 0.03, iron);
       addRod(W(v - 0.1, T + 5.35), W(-0.35, T + 5.72), 0.022, iron);
