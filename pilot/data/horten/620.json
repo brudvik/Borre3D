@@ -1,0 +1,77 @@
+{
+  "id": "HORTEN-620",
+  "title": "Halvdan Svartes gate 17, hus med mørkt tak",
+  "facts": [
+    "På flyfotoet fra 1964 har huset mørkt tak og lyse vegger mot sør og øst",
+    "Lenger inn på tomta står en garasje med lyst tak",
+    "Målt i flyfotoet er huset omtrent 13,0 x 11,2 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Når huset ble bygd",
+    "Vegger, vinduer og høyder. Huset sees bare ovenfra, og resten er antatt etter nabohusene"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Halvdan Svartes gate 17",
+  "property": "20/110",
+  "buildings": [
+    {
+      "box": [1143.2, 2222.8, -0.398, 13, 11.2, 4.6, 8.4],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#5f5d5c",
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[0.8, -0.3, "brick"]],
+        "boarded": true
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.24, 1.0, 2.2, 1.35],
+          ["F", 0.56, 1.15, 1.15, 1.2],
+          ["F", 0.84, 1.15, 1.15, 1.2]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.15, 1.1, 1.2],
+          ["D", 0.5, 0.25, 0.95, 2.05],
+          ["F", 0.8, 1.15, 1.1, 1.2]
+        ],
+        "g1": [
+          ["F", 0.3, 1.15, 1.1, 1.2],
+          ["F", 0.72, 1.15, 1.1, 1.2],
+          ["F", 0.5, 2.9999999999999996, 1.1, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.15, 1.1, 1.2],
+          ["F", 0.72, 1.15, 1.1, 1.2],
+          ["F", 0.5, 2.9999999999999996, 1.1, 1.1]
+        ]
+      }
+    },
+    {
+      "box": [1155.6, 2234.9, -0.192, 6.8, 4, 2.3, 2.7],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#c3c0b4",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {
+        "g1": [["L", 0.5, 0.1, 2.3, 2]]
+      }
+    }
+  ],
+  "garden": {
+    "isNew": true
+  },
+  "replaces": [
+    [1143.4, 2223.1],
+    [1155.6, 2234.9]
+  ]
+}
