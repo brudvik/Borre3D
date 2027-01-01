@@ -1,0 +1,98 @@
+{
+  "id": "AASGAARDSTRAND-418",
+  "title": "Lyseblått hus med garasje i kjelleren",
+  "facts": [
+    "Lyseblått hus med lyst tak og balkong i gavlen mot sør. Garasjen ligger i kjelleren, med port mot øst. Et lavere tilbygg står bak",
+    "I 1963 var det satt opp en grill av murstein på plenen, og en ny vedstabel lå på gårdsplassen"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002687",
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115508",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Kjærveien 22",
+  "property": "2/142",
+  "buildings": [
+    {
+      "box": [-836.8, -3351.2, 1.37, 10, 8.6, 3.9, 8],
+      "shape": "gable",
+      "wall": "#a9c3cd",
+      "roof": "#c6c4ba",
+      "parts": {
+        "plinth": 1,
+        "chimneys": [[0.2, 0.2, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.24, 1.3, 1.15, 1.25],
+          ["F", 0.78, 1.3, 1.15, 1.25],
+          ["L", 0.2, -0.95, 2.2, 1.7, "#a8692f"]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25]
+        ],
+        "g1": [],
+        "g-1": [
+          ["A", 0.42, 3.4, 2.8, 1.1],
+          ["G", 0.48, 4, 2, 1.1],
+          ["G", 0.3, 1.3, 1.6, 1.3],
+          ["k", 0.5, 6.4, 0.5, 0.6],
+          ["F", 0.78, 1.2, 1.15, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-837.4, -3343.2, 1.37, 6, 5.4, 2.9, 5.2],
+      "shape": "gable",
+      "wall": "#a9c3cd",
+      "roof": "#c6c4ba",
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": [],
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [["D", 0.3, 0.4, 0.95, 2.05, "#5f6f78"]],
+        "l-1": [["F", 0.5, 1.2, 1.15, 1.25]],
+        "g1": [["L", 0.5, 0.1, 2.2, 2, "#6f7f86"]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-833.4, -3338.4, -0.2, 3, 2.6, 2.1, 2.5],
+      "shape": "lean",
+      "wall": "#5c5650",
+      "roof": "#8a8782",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["D", 0.5, 0.05, 0.9, 2.05, "#4a443e"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "site": {
+      "planks": [[-826.6, -3350.8, 0.3, 4.4, 1.2, 1]]
+    }
+  }
+}
