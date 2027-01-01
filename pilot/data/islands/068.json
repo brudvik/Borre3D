@@ -1,0 +1,64 @@
+{
+  "id": "OYENE-068",
+  "title": "Kaia på Mellomøya",
+  "facts": [
+    "Kai av tre på peler, omtrent femti meter ut fra land, med et tverrstykke på tretti meter mot vest",
+    "På fotografiet fra 1967 ligger et mørkerødt skip ved kaia. I mai 1964 lå det bare småbåter der",
+    "Husene rundt kaia var skur, lager og magasiner",
+    "Det gikk smalspor mellom magasinene, verkstedene og kaiene på øyene"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Skråfoto i farger fra Widerøe, 8. juni 1967 (Nasjonalbiblioteket, falt i det fri), nr. 176046: pelene og dekket",
+    "Wikipedia, «Mellomøya» (https://no.wikipedia.org/wiki/Mellom%C3%B8ya): smalsporet"
+  ],
+  "missing": ["Høyden på dekket. Den er antatt", "Hvilke skip som brukte kaia i 1964"],
+  "basis": "photo",
+  "colours": "Grått tredekke på mørke peler, som på fotografiet fra 1967",
+  "buildings": [
+    {
+      "box": [560, 6352.6, -1.4835, 46, 4.5, 2, 2.7],
+      "shape": "flat",
+      "wall": "#7d776e",
+      "roof": "#6f7a45",
+      "isBare": true,
+      "parts": {
+        "chimneys": [],
+        "flat": {
+          "edge": "#8a857b",
+          "high": 0.1,
+          "over": 0
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      },
+      "drawn": true
+    },
+    {
+      "box": [549.2, 6326.2, 0.0698, 30, 4.5, 2, 2.7],
+      "shape": "flat",
+      "wall": "#7d776e",
+      "roof": "#6f7a45",
+      "isBare": true,
+      "parts": {
+        "chimneys": [],
+        "flat": {
+          "edge": "#8a857b",
+          "high": 0.1,
+          "over": 0
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      },
+      "drawn": true
+    }
+  ]
+}
