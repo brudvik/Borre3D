@@ -1,0 +1,132 @@
+{
+  "id": "ADAL-044",
+  "title": "Myre, hovedbygningen",
+  "facts": [
+    "Hvitt hus i to etasjer med svart valmtak og to hvite piper, bygget på høykant mot jordene i øst. Der er det åtte vinduer i rekke i andre etasje og en liten balkong",
+    "Kjøkkenfløyen ligger for seg selv mot nord, med flatt tak. Rundt hagen går et lavt, hvitt gjerde, og bjørkene sto tett rundt det hele"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1956 (Nasjonalbiblioteket, falt i det fri), nr. BK-4522 og BK-4523",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets stedsnavnregister: navnet Myre"
+  ],
+  "missing": ["Hvem som bodde der i 1964", "Når huset ble bygd", "Rommene inne i huset"],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "buildings": [
+    {
+      "box": [-2364.6, -3018, 1.52, 26.4, 12.4, 5.9, 9.8],
+      "shape": "hip",
+      "wall": "#eceae2",
+      "roof": "#34363c",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.7,
+        "ridgeLength": 14,
+        "chimneys": [
+          [-4, 0, "white"],
+          [1, 0, "white"]
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.06, 3.9, 1, 1.3],
+          ["F", 0.18, 3.9, 1, 1.3],
+          ["F", 0.3, 3.9, 1, 1.3],
+          ["F", 0.42, 3.9, 1, 1.3],
+          ["F", 0.58, 3.9, 1, 1.3],
+          ["F", 0.7, 3.9, 1, 1.3],
+          ["F", 0.82, 3.9, 1, 1.3],
+          ["F", 0.94, 3.9, 1, 1.3],
+          ["G", 0.18, 1, 1.5, 1.6],
+          ["D", 0.36, 0.5, 1.6, 2.3, "#6a5040"],
+          ["G", 0.52, 1.1, 2.4, 1.6],
+          ["F", 0.7, 1.3, 1, 1.3],
+          ["F", 0.82, 1.3, 1, 1.3],
+          ["F", 0.94, 1.3, 1, 1.3],
+          ["A", 0.3, 3.3, 2.6, 1]
+        ],
+        "l-1": [
+          ["F", 0.1, 1.3, 1, 1.4],
+          ["F", 0.26, 1.3, 1, 1.4],
+          ["F", 0.42, 1.3, 1, 1.4],
+          ["F", 0.72, 1.3, 1, 1.4],
+          ["F", 0.9, 1.3, 1, 1.4],
+          ["D", 0.57, 0.5, 0.95, 2.05, "#4a4a48"],
+          ["F", 0.1, 3.9, 1, 1.3],
+          ["F", 0.26, 3.9, 1, 1.3],
+          ["F", 0.42, 3.9, 1, 1.3],
+          ["F", 0.57, 3.9, 1, 1.3],
+          ["F", 0.72, 3.9, 1, 1.3],
+          ["F", 0.9, 3.9, 1, 1.3]
+        ],
+        "g1": [
+          ["F", 0.5, 1.3, 1.15, 1.25],
+          ["F", 0.25, 3.9, 1.15, 1.25],
+          ["F", 0.75, 3.9, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.25, 1.3, 1.15, 1.25],
+          ["F", 0.5, 1.3, 1.15, 1.25],
+          ["F", 0.75, 1.3, 1.15, 1.25],
+          ["F", 0.25, 3.9, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1.15, 1.25],
+          ["F", 0.75, 3.9, 1.15, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-2361.8, -2998.2, 1.52, 11, 7, 2.9, 4.4],
+      "shape": "hip",
+      "wall": "#eceae2",
+      "roof": "#7f5f55",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": [],
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.2, 1.3, 1, 0.9],
+          ["F", 0.5, 1.3, 1, 0.9]
+        ],
+        "l-1": [
+          ["F", 0.7, 1.3, 1.15, 1.25],
+          ["D", 0.3, 0.5, 0.95, 2.05, "#7a5632"]
+        ],
+        "g1": [["F", 0.5, 1.3, 1.15, 1.25]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [-2388, -2990],
+          [-2388, -3043],
+          [-2342.6, -3044],
+          [-2342.6, -2990]
+        ],
+        "boards",
+        0.8
+      ]
+    ],
+    "trees": [
+      ["birch", -2383, -2984, 14],
+      ["birch", -2377, -2978, 13],
+      ["birch", -2350, -2995, 13],
+      ["birch", -2346, -3006, 12],
+      ["birch", -2380, -3000, 14],
+      ["birch", -2376, -3035, 13],
+      ["rowan", -2352, -3038, 8],
+      ["birch", -2370, -2962, 14],
+      ["broadleaf", -2374, -2936, 13],
+      ["broadleaf", -2384, -2940, 12]
+    ]
+  }
+}
