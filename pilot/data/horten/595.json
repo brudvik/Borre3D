@@ -1,0 +1,66 @@
+{
+  "id": "HORTEN-595",
+  "title": "Strandveien 15, nytt hus i to etasjer",
+  "from": "1964-05-18",
+  "facts": [
+    "Tomta var ikke bebygd på fotoet fra 1960",
+    "I flyfotoet fra 1964 står huset ferdig, høyere enn naboene, etter skyggen å dømme",
+    "Målt i flyfotoet er huset omtrent 10,0 x 8,6 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002488: tomta før huset kom",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Akkurat når huset ble bygd. Datoen på kortet er dagen for flyfotoet, som er det første som viser det",
+    "Vegger, vinduer, farger og høyder. Bare taket sees på flyfotoet, resten er antatt etter nabohusene"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Strandveien 15",
+  "property": "19/230",
+  "buildings": [
+    {
+      "box": [1315, 1839.3, 0.85, 10, 8.6, 5.1, 7.3],
+      "shape": "gable",
+      "wall": "#e6e2d6",
+      "roof": "#8a8884",
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[0.8, -0.3, "brick"]],
+        "boarded": true
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.24, 1.0, 2.2, 1.35],
+          ["F", 0.56, 1.15, 1.15, 1.2],
+          ["F", 0.84, 1.15, 1.15, 1.2],
+          ["F", 0.2, 3.3499999999999996, 1.2, 1.15],
+          ["F", 0.5, 3.3499999999999996, 1.2, 1.15],
+          ["F", 0.82, 3.3499999999999996, 1.2, 1.15]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.15, 1.1, 1.2],
+          ["D", 0.5, 0.25, 0.95, 2.05],
+          ["F", 0.8, 1.15, 1.1, 1.2]
+        ],
+        "g1": [
+          ["F", 0.3, 1.15, 1.1, 1.2],
+          ["F", 0.72, 1.15, 1.1, 1.2],
+          ["F", 0.5, 3.4999999999999996, 1.1, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.15, 1.1, 1.2],
+          ["F", 0.72, 1.15, 1.1, 1.2],
+          ["F", 0.5, 3.4999999999999996, 1.1, 1.1]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "isNew": true
+  },
+  "replaces": [[1315.3, 1838.7]]
+}
