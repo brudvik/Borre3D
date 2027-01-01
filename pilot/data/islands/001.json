@@ -1,0 +1,41 @@
+{
+  "id": "OYENE-001",
+  "title": "Løvøy kapell",
+  "facts": [
+    "Trolig bygd mellom 1250 og 1300, og nevnt første gang i 1398. Etter reformasjonen sto det og forfalt, og ruinen ble fredet i 1882. Gå gjerne inn",
+    "Før gjenreisningen sto bare de to gavlene med runde åpninger og halvfalne langvegger igjen. Arbeidet begynte i 1920-årene, ledet av arkitekten Gerhard Fischer",
+    "Kapellet ble tatt i bruk igjen 27. august 1950. Det gamle og det nye murverket er så likt at det er vanskelig å se forskjell",
+    "Veggene er av uhogd stein i mange farger, uten puss, hjørnestein eller sokkel. Taket har en helling på omtrent 55 grader",
+    "Vestdøra har rund bue og måler 108 × 252 cm. Sørdøra har spiss bue og måler 78 × 245 cm. Nisjen ved siden av vestdøra er 50 cm dyp",
+    "Inne er taket åpent med sperrer og kryssende bånd, beiset brunsvart. Kirkeskipet og koret er like brede, og det er ingen vegg mellom dem",
+    "Alteret er murt og har to gamle, sprukne steinheller på toppen. Over det hang et utskåret krusifiks av bart tre fra 1950 til 1970",
+    "Døpefonten av kleberstein er fra 1959, og prekestolen av svidd furu fra 1950-årene. Benkene kom sist i 1950-årene",
+    "Navnet Løvøy kapell ble offisielt i 1962. Før ble det ofte kalt St. Hallvard. Menigheten her fikk eget råd i 1960"
+  ],
+  "sources": [
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Norges Kirker, «Løvøy kapell» (https://norgeskirker.no/wiki/L%C3%B8v%C3%B8y_kapell): historien, målene på åpningene og hva som kom når",
+    "Horten menighet, «Løvøy kapell» (https://www.horten.kirken.no/Artikler/Artikkeldetaljer/ArticleId/7654/Lovoy-kapell): bilder ute og inne, og åpningen i 1950",
+    "Borreminne 1998/99, s. 99–101, «Løvøykapellet» (https://www.borreminne.com/article/180-lovoykapellet): gjenreisningen, benkene og menighetsrådet",
+    "Lokalhistoriewiki, «Løvøy kapell» (https://lokalhistoriewiki.no/wiki/L%C3%B8v%C3%B8y_kapell): historien"
+  ],
+  "missing": [
+    "Hvilket glass vinduene hadde. Glassmaleriene kom i 1977, og her er glasset klart",
+    "Når lampene kom. Kapellet fikk strøm omkring 1956, og lampene er tegnet som de er i dag",
+    "Om benkene var blågrønne i 1964, og hvor mange det var. Fargen og antallet er fra 2013",
+    "Hvor mange sperrer taket har, og mønsteret på prekestolen og fonten. De er tegnet enklere enn de er"
+  ],
+  "basis": "drawn",
+  "colours": "Upusset stein i grått, fiolett og rødt, og oransjerød takstein, som på bildene til menigheten",
+  "buildings": [
+    {
+      "box": [-657.3, 7427.7, -0.0436, 15, 8.8, 4.5, 10.9],
+      "shape": "gable",
+      "wall": "#8b857c",
+      "roof": "#b4583a",
+      "base": 5.75,
+      "drawn": "near"
+    }
+  ]
+}

@@ -34,3 +34,13 @@ the height it has in the model, for the road was raised by about a metre in 1990
 ## The coast from Nykirke to Løvøya
 
 A coarse grid with 30 m between the points, with woods as higher ground. There are no houses there yet.
+
+## Løvøy kapell (OYENE-001)
+
+The size is from the laser model: 15.0 by 8.8 m outside, with the ridge 11 m above the ground. Photos by the parish give
+the same when the south door of 78 by 245 cm is the scale. Wikipedia tells of walls of ten and seven metres, which do not
+fit. Norges Kirker gives the doors, the windows, the niche, the altar, the crucifix (1950–70), the rail, the font (1959)
+and the pulpit, and says that the painted glass (1977), the organ (1969) and the cross of mosaic (1970) came later.
+
+**Assumed:** clear glass, the lamps, the colour and the number of the pews (as in 2013), the number of rafters, and the
+patterns on the pulpit and the font, which are simpler here. That the gap in the pews lies by the south door is assumed.

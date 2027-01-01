@@ -52,6 +52,7 @@ export const HOUSE_FOLDERS = [
   'borre',
   'granly',
   'horten',
+  'islands',
   'karljohansvern',
   'langgrunn',
   'moss',
