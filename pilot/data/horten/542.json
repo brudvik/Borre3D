@@ -5,6 +5,7 @@
   "facts": [
     "På fotoet fra 1960 er huset under bygging: gule plater på veggene, papp på taket og stillas ved gavlen",
     "I flyfotoet fra 1964 er det ferdig, med et bredt, lyst og flatt skrånende tak",
+    "Nord for huset ligger et lavt bygg på 10 x 3,8 m med lyst tak i flyfotoet fra mai 1964. Det var ikke der i 1960. Trolig er det en garasje eller et uthus",
     "Målt i fotoene er huset omtrent 10,7 x 14,2 m, og mønet ligger 4,1 m over bakken"
   ],
   "sources": [
@@ -13,6 +14,7 @@
     "Kartverkets adresseregister: dagens adresse"
   ],
   "missing": [
+    "Hva det lave bygget nord for huset ble brukt til. Veggene der er antatt",
     "Hvilken farge huset fikk da det var ferdig. Hvitt er antatt",
     "Hvem som bodde i huset",
     "Når huset ble bygd",
@@ -48,15 +50,28 @@
         "g-1": [["G", 0.487, -0.03, 2.85, 1.74]],
         "g1": [["G", 0.513, -0.03, 2.85, 1.74]]
       }
+    },
+    {
+      "box": [1267.9, 1999.5, -0.5, 10, 3.8, 2.1, 2.3],
+      "shape": "flat",
+      "wall": "#dcd8cc",
+      "roof": "#d6d3c9",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {},
+      "from": "1964-05-18"
     }
   ],
   "garden": {
     "isNew": true,
     "trees": [
       ["broadleaf", 1267.0, 2015.1, 6],
-      ["appleInBloom", 1261.9, 2003.1, 5],
       ["appleInBloom", 1275.9, 1978.7, 4],
-      ["appleInBloom", 1292.3, 1992.0, 5]
+      ["appleInBloom", 1292.3, 1992.0, 5],
+      ["appleInBloom", 1260.6, 2006.5, 4.5]
     ],
     "clear": [
       [
