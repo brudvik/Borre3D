@@ -1,0 +1,134 @@
+{
+  "id": "ADAL-070",
+  "title": "Gården i løkka ved Kimestadveien",
+  "facts": [
+    "Gårdsveien går i en firkantet løkke rundt en åkerlapp, med tre hus på nordsiden. Nede ved krysset deler Kimestadveien seg i to",
+    "Husene er målt opp på loddrette flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Hvem som bodde der i 1964", "Når husene ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "basis": "map",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Kimestadveien 127",
+  "property": "51/22",
+  "buildings": [
+    {
+      "box": [-2064.4, -1502.4, 1.57, 19.6, 9.6, 4.4, 8.0],
+      "shape": "gable",
+      "wall": "#8a3436",
+      "roof": "#96705f",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -7,
+            "to": 4,
+            "out": 5,
+            "high": 3.4,
+            "low": 2.6,
+            "roof": "lean",
+            "features": [["L", 0.3, 0.1, 2.6, 2.3, "#6c2b2e"]]
+          }
+        ],
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.27, 0.1, 3.2, 3.2, "#6c2b2e"],
+          ["L", 0.82, 0.1, 2.8, 2.9, "#6c2b2e"]
+        ],
+        "l-1": [
+          ["L", 0.6, 0.1, 3.2, 3.2, "#6c2b2e"],
+          ["k", 0.1, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.2, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.85, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ],
+        "g1": [
+          ["k", 0.5, 5.6, 0.8, 1, "#e6e2d6"],
+          ["L", 0.5, 0.1, 2.8, 2.9, "#6c2b2e"]
+        ],
+        "g-1": [
+          ["k", 0.5, 5.6, 0.8, 1, "#e6e2d6"],
+          ["k", 0.25, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.75, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ]
+      }
+    },
+    {
+      "box": [-2084.6, -1525.6, 1.53, 18.4, 8.4, 3.6, 6.7],
+      "shape": "gable",
+      "wall": "#7d4f45",
+      "roof": "#96705f",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.27, 0.1, 3.2, 3.2, "#5f554c"],
+          ["L", 0.75, 0.1, 2.8, 2.9, "#5f554c"]
+        ],
+        "l-1": [
+          ["L", 0.51, 0.1, 3.2, 3.2, "#5f554c"],
+          ["k", 0.1, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.2, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.85, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ],
+        "g1": [
+          ["k", 0.5, 4.7, 0.8, 1, "#e6e2d6"],
+          ["L", 0.5, 0.1, 2.8, 2.9, "#5f554c"]
+        ],
+        "g-1": [
+          ["k", 0.5, 4.7, 0.8, 1, "#e6e2d6"],
+          ["k", 0.25, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.75, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ]
+      }
+    },
+    {
+      "box": [-2057.4, -1525.6, -0.03, 13.6, 8.6, 3.4, 6.5],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#c3c0b6",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[1.4, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.12, 1.2, 1.1, 1.35],
+          ["F", 0.62, 1.2, 1.1, 1.35],
+          ["F", 0.88, 1.2, 1.1, 1.35],
+          ["D", 0.38, 0.4, 0.95, 2.05, "#6a4a35"]
+        ],
+        "l-1": [
+          ["F", 0.12, 1.2, 1.1, 1.35],
+          ["F", 0.62, 1.2, 1.1, 1.35]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.1, 1.35],
+          ["F", 0.7, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1.1, 1.35],
+          ["F", 0.72, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    }
+  ]
+}
