@@ -1,0 +1,88 @@
+{
+  "id": "GRANLY-043",
+  "title": "Borreveien 61, lyseblått hus med halvvalmet tak",
+  "facts": [
+    "Lyseblått hus med lyst, halvvalmet tak, tett inntil Borreveien. To små vinduer vender mot veien, og et rundklippet tre sto foran veggen i 1960",
+    "Bak i hagen står et lavt, lyseblått uthus med teglrødt tak"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002590 og 002604",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Borreveien 61",
+  "property": "20/34",
+  "buildings": [
+    {
+      "box": [304.6, 1466.5, 1.41, 10.8, 8.8, 3, 6.6],
+      "shape": "hip",
+      "wall": "#c3d0d6",
+      "roof": "#b9ae9f",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.4,
+        "ridgeLength": 6.4,
+        "chimneys": [[0.8, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.18, 1.1, 0.9, 1.2],
+          ["F", 0.34, 1.1, 0.9, 1.2],
+          ["F", 0.8, 1.1, 0.9, 1.2]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.1, 0.9, 1.2],
+          ["F", 0.8, 1.1, 0.9, 1.2],
+          ["D", 0.5, 0.2, 0.95, 2.05, "#5f7f95"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.1, 0.9, 1.2],
+          ["F", 0.7, 1.1, 0.9, 1.2]
+        ],
+        "g-1": [
+          ["F", 0.35, 1.1, 0.9, 1.2],
+          ["F", 0.65, 1.1, 0.9, 1.2],
+          ["F", 0.5, 3.6, 0.9, 1]
+        ]
+      }
+    },
+    {
+      "box": [288.6, 1472.4, 0, 11.2, 5, 2.6, 4.6],
+      "shape": "gable",
+      "wall": "#c9d3d8",
+      "roof": "#8f5f55",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.2,
+        "chimneys": [[2, 0, "brick"]],
+        "boarded": true
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.3, 1, 0.8, 0.9],
+          ["D", 0.65, 0.1, 0.95, 2.05, "#5f7f95"]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "gone": [
+      [281.5, 1474.5],
+      [318.3, 1490.6],
+      [316.5, 1485.5]
+    ]
+  }
+}
