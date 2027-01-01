@@ -1,0 +1,41 @@
+{
+  "id": "SKOPPUM-148",
+  "title": "Lite hus ved veien",
+  "facts": [
+    "Et lite hus med lyst tak i hagen ved veien. I dag står det en garasje og en større bolig her",
+    "Husene er målt opp på loddrette flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+  ],
+  "sources": ["Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse og tak"],
+  "missing": ["Hvem som bodde der i 1964", "Når husene ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "basis": "map",
+  "colours": "Fargene er antatt",
+  "buildings": [
+    {
+      "box": [-3074.6, 41.2, 1.55, 8, 6, 2.5, 3.9],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#c9c5bb",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.3,
+        "chimneys": [[0, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.14, 1.3, 1.1, 1.3],
+          ["F", 0.86, 1.3, 1.1, 1.3],
+          ["D", 0.5, 0.3, 0.95, 2.05, "#6a4a35"]
+        ],
+        "l-1": [
+          ["F", 0.14, 1.3, 1.1, 1.3],
+          ["F", 0.5, 1.3, 1.1, 1.3],
+          ["F", 0.86, 1.3, 1.1, 1.3]
+        ],
+        "g1": [["F", 0.5, 1.3, 1.1, 1.3]],
+        "g-1": [["F", 0.5, 1.3, 1.1, 1.3]]
+      }
+    }
+  ]
+}
