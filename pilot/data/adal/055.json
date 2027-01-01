@@ -3,107 +3,139 @@
   "title": "Adal stasjon",
   "facts": [
     "Stasjonen ble åpnet 7. desember 1881, samme dag som Vestfoldbanen. Den het først Augedal, og fikk navnet Adal i april 1894",
-    "1. september 1960 ble den gjort om til holdeplass. I modellens tid stoppet altså toget her fremdeles, men uten stasjonsmester",
+    "Arkitekten var Balthazar Lange. Huset var av samme type som på Skoger, Sem og Stokke: mellomstasjon av 2. klasse, på 123 m². Målt på flyfotoet er huset 15,5 × 7,9 meter, og det er nettopp 123",
+    "I 1960 ble stasjonen gjort om til stoppested. I modellens tid stoppet altså toget her fremdeles, men uten stasjonsmester. De siste reisende gikk av i 1973, og huset ble revet i 1991",
+    "Godshuset har rampe under det store taket mot tunet og kontor med store vinduer mot nord. Lastesporet slutter rett foran veggen",
     "I 1957 skrev Gjengangeren at folk på Adal ønsket at bussen skulle gå innom stasjonen. I samme avis klaget naboene på hundeglam om natta",
-    "Stasjonsbygningen og godshuset er målt opp på loddfotoet fra 1960"
+    "På bildet fra 1951 står to uthus øst på tunet. På flyfotoet fra 1960 er de borte, så de er ikke med"
   ],
   "sources": [
-    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
-    "Wikipedia på dansk: Adal Station, om åpning, navn og 1960",
+    "Skråfoto 20. juni 1951 av Widerøe (032596, Nasjonalbiblioteket, fri bruk): vegger, vinduer, piper, rampe og høyder på begge husene",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak, spor, grus og tømmer",
+    "[Wikipedia: Adal stasjon](https://no.wikipedia.org/wiki/Adal_stasjon): arkitekt, type, 1960, 1973 og 1991",
+    "[Sem stasjon i lokalhistoriewiki](https://lokalhistoriewiki.no/wiki/Sem_stasjon): størrelsen på denne typen stasjon",
     "Gjengangeren 13. og 30. mars 1957 (Nasjonalbiblioteket)",
     "Kartverkets stedsnavnregister: Adal stasjon"
   ],
   "missing": [
-    "Et bilde av stasjonen fra bakken eller fra siden",
-    "Vegger, vinduer og farger. De er antatt ut fra hvordan NSB-stasjoner flest så ut",
-    "Skiltet og klokka på plattformen"
+    "Et bilde av stasjonen fra bakken",
+    "Dører og vinduer mot sporet, mot tunet og mot sør. De er antatt",
+    "Hvordan stasjonen så ut i 1964. Det nyeste bildet er fra 1960",
+    "Hvor folk gikk på do"
   ],
   "basis": "map",
-  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "colours": "Veggene er lyse på bildet fra 1951. At de var gule, er antatt",
   "buildings": [
     {
-      "box": [-2957.8, -2139.6, 1.64, 11, 11, 4.6, 7.6],
+      "box": [-2951.5, -2175.3, 1.72, 15.5, 7.94, 4.5, 8.5],
       "shape": "gable",
-      "wall": "#a8743f",
-      "roof": "#5f5a55",
+      "wall": "#e3d6a8",
+      "roof": "#55524f",
       "isOld": true,
       "parts": {
-        "plinth": 0.5,
-        "chimneys": [[0, 0, "brick"]],
+        "plinth": 0.45,
         "boarded": true,
-        "wallKind": 2
+        "chimneys": [
+          [5.3, 0, "dark"],
+          [-5.1, 0, "dark"]
+        ],
+        "lower": {
+          "to": 3.2,
+          "colour": "#dccf9f",
+          "kind": 2
+        }
       },
       "walls": {
         "l1": [
-          ["F", 0.2, 1.2, 1, 1.5],
-          ["F", 0.8, 1.2, 1, 1.5],
-          ["D", 0.5, 0.5, 0.95, 2.05, "#7a5632"]
+          ["T", 0.1, 1, 1.1, 1.65],
+          ["T", 0.24, 1, 1.1, 1.65],
+          ["D", 0.42, 0.45, 1.1, 2.3, "#5c4636"],
+          ["T", 0.58, 1, 1.1, 1.65],
+          ["T", 0.74, 1, 1.1, 1.65],
+          ["T", 0.9, 1, 1.1, 1.65]
         ],
         "l-1": [
-          ["F", 0.15, 1.2, 1, 1.5],
-          ["F", 0.85, 1.2, 1, 1.5],
-          ["D", 0.4, 0.2, 1.1, 2.2, "#4a3a34"],
-          ["D", 0.62, 0.2, 1.1, 2.2, "#4a3a34"],
-          ["F", 0.3, 4.1, 0.9, 1],
-          ["F", 0.7, 4.1, 0.9, 1]
+          ["T", 0.1, 1, 1.1, 1.65],
+          ["D", 0.28, 0.45, 1.1, 2.3, "#5c4636"],
+          ["T", 0.42, 1, 1.1, 1.65],
+          ["D", 0.58, 0.45, 1.1, 2.3, "#5c4636"],
+          ["T", 0.74, 1, 1.1, 1.65],
+          ["T", 0.9, 1, 1.1, 1.65]
         ],
         "g1": [
-          ["F", 0.3, 1.2, 1, 1.5],
-          ["F", 0.7, 1.2, 1, 1.5],
-          ["F", 0.3, 4.4, 1, 1.3],
-          ["F", 0.7, 4.4, 1, 1.3]
+          ["T", 0.29, 1, 1.1, 1.65],
+          ["T", 0.71, 1, 1.1, 1.65],
+          ["T", 0.35, 4.3, 1, 1.6],
+          ["T", 0.64, 4.3, 1, 1.6]
         ],
         "g-1": [
-          ["F", 0.3, 1.2, 1, 1.5],
-          ["F", 0.7, 1.2, 1, 1.5],
-          ["F", 0.3, 4.4, 1, 1.3],
-          ["F", 0.7, 4.4, 1, 1.3]
+          ["T", 0.29, 1, 1.1, 1.65],
+          ["T", 0.71, 1, 1.1, 1.65],
+          ["T", 0.35, 4.3, 1, 1.6],
+          ["T", 0.64, 4.3, 1, 1.6]
         ]
       }
     },
     {
-      "box": [-2952.9, -2174.4, 1.64, 16.6, 11.4, 3.2, 6],
+      "box": [-2955.9, -2140.9, 1.72, 9.7, 9.5, 3.55, 6.45],
       "shape": "gable",
-      "wall": "#a8743f",
-      "roof": "#5f5a55",
+      "wall": "#e3d6a8",
+      "roof": "#55524f",
       "isOutbuilding": true,
       "isOld": true,
       "parts": {
-        "plinth": 0.8,
+        "plinth": 0.85,
         "boarded": true,
-        "chimneys": []
+        "chimneys": [],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -5.2,
+            "to": 5.2,
+            "out": 2.1,
+            "high": 3.6,
+            "low": 2.75,
+            "roof": "lean",
+            "open": true,
+            "floor": 0.8,
+            "skirt": "#7d7466",
+            "roofColour": "#55524f"
+          }
+        ]
       },
       "walls": {
         "l1": [
-          ["L", 0.3, 0.9, 2.2, 2.2, "#6a4a30"],
-          ["L", 0.7, 0.9, 2.2, 2.2, "#6a4a30"]
+          ["L", 0.3, 0.9, 2, 2.3, "#5c4636"],
+          ["L", 0.72, 0.9, 2, 2.3, "#5c4636"]
         ],
-        "l-1": [
-          ["L", 0.3, 0.9, 2.2, 2.2, "#6a4a30"],
-          ["L", 0.7, 0.9, 2.2, 2.2, "#6a4a30"]
+        "l-1": [["L", 0.5, 0.9, 2.2, 2.3, "#5c4636"]],
+        "g1": [
+          ["F", 0.5, 1.9, 1.05, 1.6],
+          ["F", 0.74, 1.9, 1.05, 1.6],
+          ["F", 0.88, 1.9, 1.05, 1.6],
+          ["X", 0.42, 0.95, 5, 0.35, "#a89a74"]
         ],
-        "g1": [["k", 0.5, 1.6, 0.8, 0.8]],
-        "g-1": [["k", 0.5, 1.6, 0.8, 0.8]]
-      }
-    },
-    {
-      "box": [-2964.6, -2125, 1.7, 4.4, 2.6, 2.3, 3.2],
-      "shape": "gable",
-      "wall": "#a8743f",
-      "roof": "#5f5a55",
-      "isOutbuilding": true,
-      "isOld": true,
-      "parts": {
-        "plinth": 0.15,
-        "boarded": true,
-        "chimneys": []
-      },
-      "walls": {
-        "l1": [["D", 0.5, 0.05, 1, 2.05, "#5f554c"]],
-        "l-1": [],
-        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
-        "g-1": []
+        "g-1": [["F", 0.5, 1.9, 1.05, 1.5]]
       }
     }
-  ]
+  ],
+  "garden": {
+    "trees": [
+      ["birch", -2942.5, -2157, 11],
+      ["birch", -2945.5, -2206, 13],
+      ["birch", -2947.5, -2212, 12],
+      ["birch", -2938, -2227, 12],
+      ["birch", -2936, -2232, 11]
+    ],
+    "site": {
+      "planks": [
+        [-2966, -2091.5, 0.05, 3.2, 2, 1.7],
+        [-2965.2, -2095, 0.05, 3.2, 2, 1.5],
+        [-2964.4, -2098, 0.05, 3, 2, 1.3],
+        [-2979, -2044.5, 0.1, 3, 1.8, 1.2],
+        [-2978, -2049.5, 0.1, 3, 1.8, 1.4]
+      ],
+      "logs": [[-2969.5, -2082, 1.9, 5, 7]]
+    }
+  }
 }
