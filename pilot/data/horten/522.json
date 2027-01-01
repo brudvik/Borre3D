@@ -4,7 +4,8 @@
   "facts": [
     "Langt, hvitt trehus med lyst tak, to lave takarker og en glassveranda midt på",
     "Hekken går i vinkel foran huset, og utenfor sto unge frukttrær på rad",
-    "Det hvite uthuset mot øst har rødt tegltak",
+    "Bak huset sto et hvitt uthus med rødt tegltak i 1960. I flyfotoet fra mai 1964 har bygget der lyst, nesten flatt tak. Om det er bygd om eller nytt, vet vi ikke",
+    "Lenger vest på tunet ligger et lavt, hvitt uthus med grått tak. Det er med på begge bildene",
     "Målt i fotoene er huset omtrent 9,7 x 5,1 m, og mønet ligger 6,1 m over bakken"
   ],
   "sources": [
@@ -80,7 +81,7 @@
       }
     },
     {
-      "box": [1066.5, 1752.5, -0.5807963267948966, 6.5, 4.6, 2.6, 4.4],
+      "box": [1056.9, 1765.5, -0.55, 8.6, 4.6, 2.6, 4.6],
       "shape": "gable",
       "wall": "#e9e6db",
       "roof": "#8d5546",
@@ -92,7 +93,33 @@
       "walls": {
         "g1": [["F", 0.5, 1.1, 1.6, 1]],
         "l1": [["G2", 0.4, 0.1, 1.7, 2]]
-      }
+      },
+      "to": "1964-05-18"
+    },
+    {
+      "box": [1057.3, 1765.3, -0.55, 10, 5.4, 2.4, 2.7],
+      "shape": "flat",
+      "wall": "#e9e6db",
+      "roof": "#c9c5ba",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {},
+      "from": "1964-05-18"
+    },
+    {
+      "box": [1045.2, 1766.9, 1.05, 9.4, 4.6, 2.2, 2.5],
+      "shape": "flat",
+      "wall": "#e9e6db",
+      "roof": "#aba79d",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {}
     }
   ],
   "garden": {
