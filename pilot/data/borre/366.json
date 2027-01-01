@@ -1,0 +1,44 @@
+{
+  "id": "BORRE-366",
+  "title": "Lavt skur ved veien på Gannestad",
+  "facts": ["Langt, lavt skur med lyst tak sør for låven, med stabler av materialer foran"],
+  "sources": ["Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"],
+  "missing": [
+    "Hva det ble brukt til, og når det ble bygd",
+    "Bilder fra siden. Vegger, dører og farger er antatt"
+  ],
+  "basis": "map",
+  "colours": "Flyfotoet er svart-hvitt. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [-405.4, -151, -0.4, 9.2, 3.4, 2, 2.4],
+      "shape": "lean",
+      "wall": "#8a8073",
+      "roof": "#b9b5ac",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["O", 0.25, 0.1, 2.6, 1.6],
+          ["O", 0.65, 0.1, 2.6, 1.6]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "site": {
+      "planks": [
+        [-399.8, -157, -0.4, 3, 1.4, 0.7],
+        [-404, -155.4, -0.4, 2.6, 1.2, 0.5]
+      ]
+    }
+  }
+}
