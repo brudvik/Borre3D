@@ -1,0 +1,101 @@
+{
+  "id": "GRANLY-086",
+  "title": "Harald Hårfagres vei 12, nytt hus med garasje ved svingen",
+  "facts": [
+    "I juli 1960 var dette åpent jorde. På flyfotoet fra 18. mai 1964 står huset her. Garasjen med hvitt tak står nede ved svingen, og en mur går opp til huset"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002605",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Akkurat når huset ble bygd",
+    "Vegger, vinduer og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Harald Hårfagres vei 12",
+  "property": "20/373",
+  "buildings": [
+    {
+      "box": [608.4, 1280.4, 1.652, 13.2, 8.8, 4.2, 6.8],
+      "shape": "gable",
+      "wall": "#9fb0b6",
+      "roof": "#a6a49b",
+      "parts": {
+        "plinth": 0.7,
+        "chimneys": [[-2, 0.1, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -2.6,
+            "to": 3,
+            "out": 1.6,
+            "high": 0.5,
+            "low": 0.5,
+            "roof": "deck",
+            "back": true
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.2, 1.2, 1.8, 1.35],
+          ["F", 0.62, 1.35, 1.15, 1.25],
+          ["F", 0.86, 1.35, 1.15, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["D", 0.5, 0.5, 0.95, 2.05, "#7a5632"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ]
+      },
+      "from": "1964-05-18"
+    },
+    {
+      "box": [601, 1265, 0.05, 4.4, 3.6, 2.4, 2.6],
+      "shape": "flat",
+      "wall": "#e2dfd4",
+      "roof": "#b7b6af",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [["L", 0.5, 0, 2.4, 1.9, "#8d877a"]]
+      },
+      "from": "1964-05-18"
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [603.4, 1266.4],
+          [615.6, 1268.4]
+        ],
+        "masonry",
+        0.5
+      ]
+    ]
+  }
+}
