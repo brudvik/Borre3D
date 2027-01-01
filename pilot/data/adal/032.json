@@ -1,0 +1,154 @@
+{
+  "id": "ADAL-032",
+  "title": "Skurene på tømmerplassen på Fjugstad",
+  "facts": [
+    "Lange trebygninger med lyst tak rundt tømmerplassen på Fjugstad. I 1960 lå det stabler med bord og stokker ute på plassen",
+    "Det lengste skuret er 32 meter og åpent mot nord"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. mai 1950 (Nasjonalbiblioteket, falt i det fri), nr. 022255",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Hvor mye som ble skåret her i 1964", "Veggene. De er antatt ut fra taket"],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Raveien 228",
+  "property": "9/1",
+  "buildings": [
+    {
+      "box": [-864, -2090.4, 1.96, 16.2, 7.8, 3.4, 5.3],
+      "shape": "gable",
+      "wall": "#a08a6e",
+      "roof": "#b9b6ab",
+      "isOutbuilding": true,
+      "isOld": true,
+      "isBare": true,
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.39, 0.1, 3.2, 3.2, "#5f554c"],
+          ["L", 0.7, 0.1, 2.8, 2.9, "#5f554c"]
+        ],
+        "l-1": [
+          ["L", 0.47, 0.1, 3.2, 3.2, "#5f554c"],
+          ["k", 0.1, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.2, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.85, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ],
+        "g1": [
+          ["k", 0.5, 4.1, 0.8, 1, "#e6e2d6"],
+          ["L", 0.5, 0.1, 2.8, 2.9, "#5f554c"]
+        ],
+        "g-1": [
+          ["k", 0.5, 4.1, 0.8, 1, "#e6e2d6"],
+          ["k", 0.25, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.75, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ]
+      }
+    },
+    {
+      "box": [-857.3, -2111.6, 1.95, 21.2, 9.2, 3.5, 5.7],
+      "shape": "gable",
+      "wall": "#a08a6e",
+      "roof": "#b9b6ab",
+      "isOutbuilding": true,
+      "isOld": true,
+      "isBare": true,
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.32, 0.1, 3.2, 3.2, "#5f554c"],
+          ["L", 0.7, 0.1, 2.8, 2.9, "#5f554c"]
+        ],
+        "l-1": [
+          ["L", 0.4, 0.1, 3.2, 3.2, "#5f554c"],
+          ["k", 0.1, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.2, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.85, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ],
+        "g1": [
+          ["k", 0.5, 4.3, 0.8, 1, "#e6e2d6"],
+          ["L", 0.5, 0.1, 2.8, 2.9, "#5f554c"]
+        ],
+        "g-1": [
+          ["k", 0.5, 4.3, 0.8, 1, "#e6e2d6"],
+          ["k", 0.25, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.75, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ]
+      }
+    },
+    {
+      "box": [-867, -2113.6, 0.38, 5.4, 4.8, 2.2, 3.8],
+      "shape": "gable",
+      "wall": "#857a6c",
+      "roof": "#8d8a85",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.69, 0.05, 1, 2.05, "#5f554c"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-853, -2133, 0.27, 31.6, 6, 2.8, 4],
+      "shape": "gable",
+      "wall": "#8f7f6a",
+      "roof": "#77726a",
+      "isOutbuilding": true,
+      "isOld": true,
+      "isBare": true,
+      "parts": {
+        "plinth": 0.2,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [
+          ["O", 0.1, 0.1, 4.4, 2.3],
+          ["O", 0.3, 0.1, 4.4, 2.3],
+          ["O", 0.5, 0.1, 4.4, 2.3],
+          ["O", 0.7, 0.1, 4.4, 2.3],
+          ["O", 0.9, 0.1, 4.4, 2.3]
+        ],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "site": {
+      "planks": [
+        [-880, -2083, 1.5, 5, 1.4, 1.3],
+        [-884, -2090, 1.5, 6, 1.5, 1.6],
+        [-880, -2101, -0.3, 6, 1.5, 1],
+        [-892, -2090, 1.57, 8, 1.4, 1]
+      ]
+    }
+  },
+  "replaces": [
+    [-864, -2089.8],
+    [-857.3, -2111],
+    [-867, -2113],
+    [-853, -2132.5]
+  ]
+}
