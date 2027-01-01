@@ -1,0 +1,96 @@
+{
+  "id": "OYENE-040",
+  "title": "Husene innerst i vika",
+  "facts": [
+    "Et hus med saltak i bakken over stranda, og et mindre rett ved vannet",
+    "Øya hørte til marinen og var stengt for folk flest. Her ble det lagret ammunisjon og arbeidet med sprengstoff"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "Wikipedia, «Mellomøya» (https://no.wikipedia.org/wiki/Mellom%C3%B8ya)"
+  ],
+  "missing": [
+    "Hva huset ble brukt til i 1964, og når det ble bygd",
+    "Vinduene og dørene. Flyfotoet viser bare taket"
+  ],
+  "basis": "photo",
+  "colours": "Grått og rødmalt treverk. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [441.6, 6813.4, 1.0821, 13.6, 7.4, 3.1, 4.6],
+      "shape": "gable",
+      "wall": "#a9a39b",
+      "roof": "#85867f",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "roofKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.14, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.5, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.86, 1.9, 0.9, 0.8, "#e2ddd0"]
+        ],
+        "l-1": [
+          ["T", 0.14, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.5, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.86, 1.9, 0.9, 0.8, "#e2ddd0"]
+        ],
+        "g1": [["L", 0.5, 0.05, 2.6, 2.5, "#4a2722"]],
+        "g-1": [],
+        "trim": "#e2ddd0"
+      }
+    },
+    {
+      "box": [421, 6788.4, 1.0821, 8.6, 6.6, 2.7, 3.9],
+      "shape": "gable",
+      "wall": "#7f3029",
+      "roof": "#85867f",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "roofKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.14, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.86, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["L", 0.5, 0.05, 2.2, 2.3, "#4a2722"]
+        ],
+        "l-1": [
+          ["T", 0.14, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.86, 1.9, 0.9, 0.8, "#e2ddd0"]
+        ],
+        "g1": [],
+        "g-1": [],
+        "trim": "#e2ddd0"
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [442.9, 6801.6],
+        [452.1, 6818.9],
+        [440.3, 6825.2],
+        [431.1, 6807.9]
+      ],
+      [
+        [423.1, 6779.0],
+        [430.0, 6791.9],
+        [418.9, 6797.8],
+        [412.0, 6784.9]
+      ]
+    ]
+  }
+}
