@@ -244,6 +244,14 @@ a winding stair and a room with windows, in use until about 1968. Both stand in 
 high, A is dug into the slope. Kiln A got its walkway and tiled roof back in 2001–2002, so they are not shown. Its low
 roof in 1964 and the furniture in B are assumed. Photos: Odd Andreas Østtveit, 2014 (Commons, CC BY-SA 3.0).
 
+## The works of Horten Flyfabrikk (KARLJOHANSVERN-063 to 070)
+
+Borreminne 1993, pp. 15 and 20, lists the houses: the workshop of 1917–18 with the engine shop of 1939, the office of
+1939, the assembly hall («shed 5»), the boiler house with the garage, a large brick building by the eastern slip and the
+carpenter's shop furthest north. Places are from the aerial photo of 18 May 1964, colours from Widerøe 191466 of 1969,
+heights from the shadows and from the houses that still stand. Which of the long houses by the road was which is assumed.
+In the aerial photo a small square near (2251, 5222) is painted black, so what stood there is not known.
+
 ## The docks
 
 - **The large dock** was begun in the autumn of 1959 and was in use in the spring of 1962. It measures about 231 by 36 m in
