@@ -34,6 +34,7 @@ export default async function ({ pilot, check }) {
     [592, 1366, 618, 1390], // the heaps of earth around the new house at Harald Hårfagres vei 4
     [436, 1154, 470, 1182], // the heaps of stone at Strømsveien 54
     [290, 1258, 312, 1266], // the bridge up to the barn at Borreveien 77
+    [-2285, 335, -2165, 447], // the yard of Sande sag, with stacks of boards, logs and sheds on the gravel
     [1524, 2034, 1580, 2082], // the yard of Steinsnes havn, with boats, cranes and sheds on the gravel
   ];
   const isYard = (x, y) => YARDS.some(([w, s, e, n]) => x > w && x < e && y > s && y < n);
@@ -73,6 +74,8 @@ export default async function ({ pilot, check }) {
     skoppum3: 2,
     skoppum5: 14,
     skoppum6: 150,
+    skoppum7: 6, // the yard of Vestre Sande goes up to the barn and the porch
+    skoppumnord7: 1, // the outhouse at the yard of Østre Sande
     north1: 12,
     north2: 40, // at Røre and Granly, yards and drives go up to walls, steps and terraces
     north3: 24, // buses and cars that were parked by the street at the bus factory, and sheds at the edge of yards
