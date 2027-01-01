@@ -1,0 +1,63 @@
+{
+  "id": "HORTEN-606",
+  "title": "Foldenveien 1, nytt, langt hus",
+  "from": "1964-05-18",
+  "facts": [
+    "Tomta var ikke bebygd på fotoet fra 1960",
+    "I flyfotoet fra 1964 står huset ferdig, langt og bredt, med en stor grusplass på begge sider",
+    "Målt i flyfotoet er huset omtrent 16,0 x 11,6 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002491: tomta før huset kom",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Akkurat når huset ble bygd. Datoen på kortet er dagen for flyfotoet, som er det første som viser det",
+    "Vegger, vinduer, farger og høyder. Bare taket sees på flyfotoet, resten er antatt etter nabohusene"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Foldenveien 1",
+  "property": "20/389",
+  "buildings": [
+    {
+      "box": [1093.3, 1956.4, 1.244, 16, 11.6, 3, 5.4],
+      "shape": "gable",
+      "wall": "#e6e2d6",
+      "roof": "#8a8884",
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[0.8, -0.3, "brick"]],
+        "boarded": true
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.24, 1.0, 2.2, 1.35],
+          ["F", 0.56, 1.15, 1.15, 1.2],
+          ["F", 0.84, 1.15, 1.15, 1.2]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.15, 1.1, 1.2],
+          ["D", 0.5, 0.25, 0.95, 2.05],
+          ["F", 0.8, 1.15, 1.1, 1.2]
+        ],
+        "g1": [
+          ["F", 0.3, 1.15, 1.1, 1.2],
+          ["F", 0.72, 1.15, 1.1, 1.2],
+          ["F", 0.5, 1.4, 1.1, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.15, 1.1, 1.2],
+          ["F", 0.72, 1.15, 1.1, 1.2],
+          ["F", 0.5, 1.4, 1.1, 1.1]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "isNew": true
+  },
+  "replaces": [[1093.3, 1956.4]]
+}
