@@ -42,8 +42,8 @@ Until December 2026 the model showed 1960, so some file names and links still ha
 
 These places still show an earlier state:
 
-- Gannestad: the new nursing home opened in May 1964, and where it stood is not found. The old houses (BORRE-134, 139,
-  144 and 146) stand in the photo of 18 May 1964, and stay.
+- Gannestad: the new nursing home opened in May 1964, and where it stood is not found. The old houses (BORRE-134, 139
+  and 144) stand in the photo of 18 May 1964, and stay.
 - The town hall: the lawns and the path of flagstones by the road (Gjengangeren, 4 March 1961, p. 3).
 - The churchyard: the wall of stone from Ramsli (Gjengangeren, 21 April 1961, p. 1) has not been compared with ours.
 - Åsgårdstrand follows Widerøe's photos of 20 July 1963, the newest there are, where they show a house or a

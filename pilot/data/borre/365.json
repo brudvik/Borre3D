@@ -1,0 +1,48 @@
+{
+  "id": "BORRE-365",
+  "title": "Ny fløy ved låven på Gannestad",
+  "from": "1964-05-18",
+  "facts": [
+    "Lang, lav fløy med lyst tak på tvers av vestgavlen på låven. Den sto her 18. mai 1964, men ikke på bildene fra 1950, 1954 og 1956",
+    "Et lavt mellombygg bandt den sammen med låven. Før gikk kjørebrua opp til høyloftet her"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)",
+    "Widerøes skråfoto nr. 103135 fra 3. september 1956 (Nasjonalbiblioteket)"
+  ],
+  "missing": [
+    "Når den ble bygd, og hva den ble brukt til",
+    "Bilder fra siden. Vegger, dører og farger er antatt"
+  ],
+  "basis": "map",
+  "colours": "Flyfotoet er svart-hvitt. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [-427, -107.3, 1.257, 15.6, 5, 2.8, 3.1],
+      "shape": "lean",
+      "wall": "red",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.3,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.3, 0.05, 1, 2.05, "#5f554c"],
+          ["K", 0.5, 1.2, 0.8, 0.7]
+        ],
+        "l-1": [
+          ["L", 0.25, 0.1, 2.6, 2.3, "#5f554c"],
+          ["K", 0.5, 1.2, 0.8, 0.7],
+          ["K", 0.65, 1.2, 0.8, 0.7],
+          ["K", 0.8, 1.2, 0.8, 0.7]
+        ],
+        "g1": [["K", 0.5, 1.2, 0.8, 0.7]],
+        "g-1": [["D", 0.4, 0.05, 1, 2.05, "#5f554c"]]
+      }
+    }
+  ]
+}
