@@ -1,0 +1,84 @@
+{
+  "id": "OYENE-002",
+  "title": "Klokketårnet og kirkegårdsmuren ved Løvøy kapell",
+  "facts": [
+    "Klokketårnet, eller støpulen, sto ferdig 11. oktober 1956. Det er bygd av tre på en sokkel av betong, med sakristi nederst og klokkerom øverst",
+    "Den nederste etasjen skrår utover mot en bredere fot. Døra mot sør har bord i sildebeinsmønster, og trappa er kledd med steinheller",
+    "Klokkerommet har to luker på hver av de fire sidene. Taket er tekket med skifer, og på toppen står et kors og en fløy med «ANNO 1956»",
+    "De to klokkene er støpt hos Olsen Nauen i 1956. Den største er 83 cm bred og kalt St. Hallvard, den minste 69 cm og kalt St. Martin. De ringes for hånd",
+    "Skyggen på flyfotoet fra 1964 viser at tårnet er omtrent ti meter høyt",
+    "Tørrmurene rundt kirkegården ligger mot sør, vest og nord. I øst stiger berget. En del av muren ble lagt av skraphandleren på Øya og hjelperne hans, med stein fra hans eget brudd"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Norges Kirker, «Løvøy kapell» (https://norgeskirker.no/wiki/L%C3%B8v%C3%B8y_kapell): tårnet, klokkene og murene",
+    "Horten menighet, «Løvøy kapell» (https://www.horten.kirken.no/Artikler/Artikkeldetaljer/ArticleId/7654/Lovoy-kapell): bilder av tårnet, og dagen det sto ferdig",
+    "Borreminne 2017, s. 24–25, «Skraphandleren» (https://www.borreminne.com/article/472-skraphandleren): muren og klokkene"
+  ],
+  "missing": [
+    "Fargen på tårnet i 1964. Det er tegnet nesten svart, som i dag",
+    "Hvor mye av muren som sto ferdig i 1964, og hvor høy den var",
+    "Porten i muren"
+  ],
+  "basis": "drawn",
+  "colours": "Nesten svart kledning, grå luker og grå skifer, som på bildene til menigheten",
+  "buildings": [
+    {
+      "box": [-665.6, 7442.9, -0.0436, 4.4, 4.4, 7.4, 9.5],
+      "shape": "hip",
+      "wall": "#33363a",
+      "roof": "#70756f",
+      "base": 6.4,
+      "drawn": "near"
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [-668.9, 7416.4],
+          [-668.2, 7412],
+          [-667, 7406],
+          [-666, 7401],
+          [-665, 7394],
+          [-664, 7387.4]
+        ],
+        "stone",
+        0.9
+      ],
+      [
+        [
+          [-663.6, 7386.4],
+          [-656, 7386.8],
+          [-648, 7387.3],
+          [-640, 7387.8]
+        ],
+        "stone",
+        0.9
+      ],
+      [
+        [
+          [-670.6, 7420],
+          [-670.9, 7428],
+          [-671, 7437],
+          [-670.6, 7449.8]
+        ],
+        "stone",
+        0.8
+      ],
+      [
+        [
+          [-670, 7450],
+          [-660, 7450.1],
+          [-651, 7450]
+        ],
+        "stone",
+        0.8
+      ]
+    ],
+    "bushes": [
+      [-660, 7413, 1.6],
+      [-656.5, 7413.4, 1.4]
+    ]
+  }
+}

@@ -44,3 +44,12 @@ and the pulpit, and says that the painted glass (1977), the organ (1969) and the
 
 **Assumed:** clear glass, the lamps, the colour and the number of the pews (as in 2013), the number of rafters, and the
 patterns on the pulpit and the font, which are simpler here. That the gap in the pews lies by the south door is assumed.
+
+## The bell tower and the churchyard (OYENE-002)
+
+The tower was finished on 11 October 1956. Its form and measures are from a photo by the parish: the door of two metres
+gives 4.3 m at the foot, 2.9 m above and about 9.5 m to the top, and the shadow in the photo of 1964 gives ten metres.
+The walls are where the same photo shows them, and so are the paths of slabs, with an opening to the road.
+
+**Assumed:** the colour of the tower in 1964 (nearly black, as today), the height of the walls, and that all of them
+stood then. Borreminne 2017 tells who built a part of them, but not when.
