@@ -52,9 +52,19 @@ function outlineGlsl(outline, point) {
   return `(${sides.join(' && ')})`;
 }
 
-/** GLSL that leaves out the ground in a cellar or a dock. */
-const cutHoleGlsl = (hole) =>
-  `if ${hole.outline ? outlineGlsl(hole.outline, 'vWorld.xz') : cellarGlsl(hole, 'vWorld.xz')} discard;`;
+/**
+ * GLSL that asks whether a point is in a round pit, such as the moat of a fort.
+ *
+ * @param {number[]} round - metres east and north, and the radius
+ */
+const roundGlsl = ([x, y, radius]) =>
+  `(distance(vWorld.xz, vec2(${x.toFixed(2)}, ${(-y).toFixed(2)})) < ${radius.toFixed(2)})`;
+
+/** GLSL that leaves out the ground in a cellar, a dock or a moat. */
+const cutHoleGlsl = (hole) => {
+  if (hole.round) return `if ${roundGlsl(hole.round)} discard;`;
+  return `if ${hole.outline ? outlineGlsl(hole.outline, 'vWorld.xz') : cellarGlsl(hole, 'vWorld.xz')} discard;`;
+};
 
 /**
  * Builds the terrain of one grid. Coarse meshes are lowered where a finer one covers them.
@@ -70,7 +80,7 @@ const cutHoleGlsl = (hole) =>
  * @param {boolean} [options.hasRock] - true where bare places are rock, and not gravel
  * @param {Function} [options.lowerBy] - how far to lower the ground at a point
  * @param {Array} [options.cellars] - houses with rooms below the ground: middle, angle, half length and half width, or
- *   an object with the `outline` of a dry dock
+ *   an object with the `outline` of a dry dock, or a `round` pit
  * @param {THREE.Vector4} [options.area] - what the pictures cover, when it is more than the grid
  */
 export function buildTerrain(

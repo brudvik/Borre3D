@@ -1,0 +1,44 @@
+{
+  "id": "KARLJOHANSVERN-002",
+  "title": "Citadellet, den runde festningen på verftet",
+  "facts": [
+    "Bygd 1848–52 på Hortenstangens høyeste punkt, for å verne verftet og flåten mot angrep fra sjøen. Gå gjerne inn: porten, kanonrommene, skytegangen i kjelleren og trappa opp til taket er åpne",
+    "Rund mot sjøen og rett mot sør, der hovedporten er. Rundt går en tørr vollgrav. Forbildet var franske Montalembert, som ville ha kanonene i hvelvede rom bak tykke murer",
+    "Kanonetasjen har 14 hvelvede kanonrom i buen. Ytterveggen er 1,5 m tykk, og over steintaket ligger 1,3 m jord. Bak kanonene var det rom med tregulv for mannskapet, mot borggården",
+    "I kjelleren går en gang langs hele buen med 76 skytehull for gevær. Utenfra ser en 89, men 13 av dem er bare nisjer i muren",
+    "På taket er det et brystvern av jord, 1,9 m høyt og 4,7 m dypt, og mot sør ett av tegl med 27 skytehull. I alt var det plass til 25 tunge kanoner",
+    "Kong Oscar I ga festningen navnet i 1852. Ingen av kanonene kunne skyte mot land, og få år senere gjorde panserskipene slike høye fort gammeldagse",
+    "Det var to tårn med trapp. Det ene falt da verftet ble bombet 23. februar 1945. På det andre var det i 1950-årene en glassbygd vaktstue med rød balkong",
+    "Flagget ble heist her, og festningen hadde saluttbatteri",
+    "Flagget ble firt for siste gang 7. september 1971. Så ble både Citadellet og fjellet under sprengt bort for en sveisehall, og ingen spor er igjen"
+  ],
+  "sources": [
+    "Borreminne 2001, s. 35–45, «Citadellet» (https://www.borreminne.com/article/204-citadellet): bruken, etasjene, målene og rivingen",
+    "Borreminne 2018, s. 94–95, «Marinebyen Horten» (https://www.borreminne.com/article/494-marinebyen-horten): byggeårene og flagget",
+    "Store norske leksikon, «Karljohansvern» (https://snl.no/Karljohansvern)",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): omrisset, vollgraven, borggården, tårnet og betonghuset på taket er målt her",
+    "Skråfoto i farger fra Widerøe, 7. september 1967 (Nasjonalbiblioteket, falt i det fri), nr. 181761: fargene, vaktstua og skurene",
+    "Foto av Anders Beer Wilse, 1903 (Wikimedia Commons, falt i det fri): fronten, porten og høydene",
+    "Tre foto fra 1950-årene og 1962 (Wikimedia Commons, CC0 og falt i det fri): buen, tårnet og flaggstanga",
+    "Foto av modellen i Marinemuseet, av O. A. Østtveit (Wikimedia Commons, CC BY-SA 3.0): formen på borggården og broen"
+  ],
+  "missing": [
+    "Hva rommene ble brukt til i 1964, og hva som sto i dem. De er tegnet tomme, og delingen av rommene mot borggården er antatt",
+    "Hvor trappene og dørene var. Kilden sier at tårnene hadde direkte vei fra gangen i kjelleren. Trappa i tårnet er tegnet etter det",
+    "Hva betonghuset på taket og det lave teglhuset i borggården var. Betonghuset er trolig fra krigen",
+    "Hvor saluttkanonene sto, og hvordan de så ut",
+    "Når brystvernet av jord fikk tekke av papp. Det er ikke der på eldre bilder, men flaten er jevn på flyfotoet fra 1964"
+  ],
+  "basis": "drawn",
+  "colours": "Rødbrun upusset tegl, grå papp og rød balkong, som på fargebildet fra 1967",
+  "buildings": [
+    {
+      "box": [1836, 5018, 0.425, 36, 36, 9, 10],
+      "shape": "flat",
+      "wall": "#8f6350",
+      "roof": "#5d6268",
+      "drawn": true,
+      "walkIn": true
+    }
+  ]
+}

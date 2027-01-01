@@ -10,7 +10,7 @@ from .files import read_config, read_json, write_json
 from .land_photo import find_woods, hidden_by_houses, read_photo, tree_places, write_tile
 from .landscape_colour import paint_open_land
 from .langgrunn import _verges as make_verges
-from .navy_ground import dig_moats, navy_ground
+from .navy_ground import navy_ground
 from .paths import DATA
 from .raster import Canvas, blur
 from .roads import ASPHALT, GRAVEL, Road
@@ -31,7 +31,7 @@ CARD_TREE = 4  # metres. No tree is added closer than this to one that a house h
 def _tiles(config, heights, roads):
     """The terrain of the tiles, and the finer ones around the forts."""
     def at(x, y):
-        return dig_moats(sample_raster(heights, x, y, AREA), config["moats"], x, y)
+        return sample_raster(heights, x, y, AREA)
     lattice = Lattice(config["lattice"], SPACING, at)
     lattice.even_roads(roads)
     beside = [tile for tile in read_json(DATA / "lystlunden-land.json")["tiles"]

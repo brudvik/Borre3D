@@ -53,14 +53,6 @@ def _raise_hills(heights, hills, canvas):
         heights += np.maximum(hill["level"] - heights, 0) * share
 
 
-def dig_moats(heights, moats, x, y):
-    """The dry moats around the forts, with upright walls."""
-    for moat in moats:
-        out = np.hypot(x - moat["at"][0], y - moat["at"][1])
-        heights = np.where((out > moat["inner"]) & (out < moat["outer"]), np.minimum(heights, moat["floor"]), heights)
-    return heights
-
-
 def _near_line(canvas, line, reach):
     """Every point that is at most ``reach`` metres from a line."""
     image = np.full(canvas.shape, 255, np.uint8)

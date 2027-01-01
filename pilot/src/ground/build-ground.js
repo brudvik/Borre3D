@@ -18,6 +18,7 @@ import {
   SKOPPUM_SIDING,
   YARD_TRACKS,
 } from '../railway/alignment.js';
+import { citadelPit } from '../karljohansvern/citadel/citadel-plan.js';
 import { LEVEL_CROSSINGS } from '../railway/crossings.js';
 import { TOWN } from '../houses/town-records.js';
 import { readRoadMasks } from '../sound/ground-surface.js';
@@ -79,10 +80,12 @@ function dugOutFloors({ picture }) {
   if (picture == 'north11' || picture == 'sykehuset1')
     return isStanding('HORTEN-377') ? hospitalCellars() : [];
   // the decks along the docks cover the edge of the hole
-  if (/^karljohansvern[12]$/.test(picture))
-    return SCENE.docks.map(({ outline }) => ({
+  if (/^karljohansvern[12]$/.test(picture)) {
+    const docks = SCENE.docks.map(({ outline }) => ({
       outline: growOutline(outline, [0.2, ...Array(outline.length - 1).fill(2.8)]),
     }));
+    return picture == 'karljohansvern1' ? [...docks, citadelPit()] : docks;
+  }
   const factory = picture == 'north3' && TOWN.find(({ id }) => id == 'HORTEN-324');
   return factory ? factoryCellars(factory.buildings) : [];
 }

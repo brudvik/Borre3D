@@ -44,6 +44,17 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
   painting on the altar is drawn in broad strokes after the motif.
 - Assumed: the lamps, the place of the ship model, the colour of the walls, and in which bay the door from 1904 is.
 
+## Citadellet (KARLJOHANSVERN-002)
+
+- The outline, the moat, the courtyard, the tower and the house of concrete on the roof are measured in the aerial photo of
+  18 May 1964. The heights are from Wilse's photo from 1903 (Wikimedia Commons, public domain), checked with two photos from
+  the 1950s and one from 1962 (Commons, CC0 and public domain), and with Widerøe 181761 from 1967, which gives the colours.
+- The thickness of the walls and the roof, the depth of the building, the number of gun rooms (14) and of loopholes (76 and 13
+  that are only niches, and 27 in the parapet), and the height of the parapets are from Borreminne 2001, pp. 35–45.
+- Assumed: how the rooms behind the guns were divided, the stair in the tower, the rails and lamps, what the small houses
+  were, the place of the saluting guns, and that all rooms were empty.
+- The pit for the moat is cut out of the ground in `src/ground/build-ground.js`, and the visitor is kept from its edge.
+
 ## The docks
 
 - **The large dock** was begun in the autumn of 1959 and was in use in the spring of 1962. It measures about 231 by 36 m in
