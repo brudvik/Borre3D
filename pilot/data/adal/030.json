@@ -1,0 +1,79 @@
+{
+  "id": "ADAL-030",
+  "title": "Hvitt hus ved alleen på Fjugstad",
+  "facts": [
+    "Langt, lavt, hvitt hus like sør for hovedbygningen på Fjugstad. I 1950 kunne man se taket av det bak trærne, fra lufta",
+    "Leif Høegh eide Fjugstad på denne tida, og på gården bodde både gartnere og gårdsarbeidere. Hvem som holdt til i akkurat dette huset, vet vi ikke"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 9. mai 1950 (Nasjonalbiblioteket, falt i det fri), nr. 022250",
+    "Skråfoto fra Widerøe, 19. mai 1950 (Nasjonalbiblioteket, falt i det fri), nr. 022255",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Hvem som bodde der", "Når huset ble bygd", "Vegger og vinduer. De er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Raveien 236",
+  "property": "9/1",
+  "buildings": [
+    {
+      "box": [-825, -2001.8, -0.03, 16.2, 8.6, 2.8, 5.9],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#c9c5bb",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-2, 0, "white"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.12, 1.2, 1.1, 1.35],
+          ["F", 0.38, 1.2, 1.1, 1.35],
+          ["F", 0.62, 1.2, 1.1, 1.35],
+          ["D", 0.88, 0.4, 0.95, 2.05, "#5f6b62"]
+        ],
+        "l-1": [
+          ["F", 0.12, 1.2, 1.1, 1.35],
+          ["F", 0.62, 1.2, 1.1, 1.35]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.1, 1.35],
+          ["F", 0.7, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.3, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1.1, 1.35],
+          ["F", 0.72, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.3, 0.95, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-831, -2009.4, 1.57, 4.2, 4, 2.2, 3.5],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#b9b5aa",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["D", 0.59, 0.05, 1, 2.05, "#8b8a84"]],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ],
+  "replaces": [
+    [-825, -2001],
+    [-831, -2008.5]
+  ]
+}
