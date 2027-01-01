@@ -1,0 +1,83 @@
+{
+  "id": "GRANLY-072",
+  "title": "Tveitenveien 44, gult murhus med balkong",
+  "facts": [
+    "Lysegult murhus i to etasjer med gråbrunt tak. På hjørnet mot hagen er det en balkong med hvitt rekkverk over en åpen veranda",
+    "Frukthagen rundt var tett i 1960, med blomstrende trær helt inn til veggen"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002605_HULL1",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Tveitenveien 44",
+  "property": "20/240",
+  "buildings": [
+    {
+      "box": [516, 1237, 1.61, 10.4, 9.4, 6.1, 8.7],
+      "shape": "gable",
+      "wall": "#e2cf94",
+      "roof": "#b9ae9b",
+      "parts": {
+        "boarded": false,
+        "plinth": 0.7,
+        "chimneys": [[-0.2, 0, "dark"]],
+        "wallKind": 5
+      },
+      "walls": {
+        "l1": [
+          ["A", 0.27, 3.2, 3.4, 1.1],
+          ["G", 0.3, 3.9, 1.8, 1.4],
+          ["F", 0.78, 4, 1.1, 1.2],
+          ["G", 0.27, 0.9, 2.6, 1.6],
+          ["F", 0.78, 1.3, 1.1, 1.2]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["F", 0.2, 3.9, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1.15, 1.25],
+          ["F", 0.8, 3.9, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.3, 3.9, 1.15, 1.25],
+          ["F", 0.7, 3.9, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.35, 1.3, 0.9, 1.2],
+          ["F", 0.66, 1.3, 0.9, 1.2],
+          ["F", 0.35, 4, 0.9, 1.25],
+          ["F", 0.66, 4, 0.9, 1.25],
+          ["k", 0.5, 6.6, 0.6, 0.6],
+          ["k", 0.15, 1.4, 0.5, 0.5]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 524.4, 1245.4, 4],
+      ["appleInBloom", 529, 1240.6, 4],
+      ["apple", 527.4, 1234, 4.2],
+      ["appleInBloom", 524.6, 1228.6, 4],
+      ["apple", 518.4, 1226, 4],
+      ["appleInBloom", 512, 1225.4, 4.2],
+      ["apple", 531.4, 1229, 4.4],
+      ["apple", 530.6, 1246.4, 4]
+    ],
+    "bushes": [
+      ["bush", 509.4, 1244.6, 1.8],
+      ["whiteBush", 508.4, 1230.4, 1.8]
+    ]
+  }
+}
