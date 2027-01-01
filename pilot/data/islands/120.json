@@ -1,0 +1,40 @@
+{
+  "id": "OYENE-120",
+  "title": "Restene av Tyskerbrua",
+  "facts": [
+    "Under krigen bygde tyskerne en bru på pæler ut til Løvøya, sør for dagens vei",
+    "Brua raste sammen i 1946. Pælemarken hadde spist opp treverket",
+    "På flyfotoet er det fire lyse merker i vannet på linje ut fra land. Her er de tegnet som pælestumper, og rester skal være å se ennå"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Ut.no, «Løvøya» (https://ut.no/turforslag/115305)"
+  ],
+  "missing": ["Om merkene på flyfotoet er stumpene. De ligger på rett sted", "Hvor høyt stumpene sto"],
+  "basis": "photo",
+  "colours": "Svartnet treverk",
+  "buildings": [
+    {
+      "box": [-639, 7120.5, 0.0122, 18, 4, 0.9, 1],
+      "shape": "flat",
+      "wall": "#7d776e",
+      "roof": "#6f7a45",
+      "isBare": true,
+      "parts": {
+        "chimneys": [],
+        "flat": {
+          "edge": "#8a857b",
+          "high": 0.1,
+          "over": 0
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      },
+      "drawn": true
+    }
+  ]
+}

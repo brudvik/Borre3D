@@ -167,3 +167,10 @@ from the loading place to the stores in the east. **Assumed:** that this was the
   and the winch.
 - **What stood in the open (119):** the places of nine vehicles, the low stands by the breakwater and the three lines of
   stacks are from the photo. **Unknown:** what was in the stacks, and what the stands were for.
+
+## OYENE-120 and OYENE-121: the German bridge and the broad pier
+
+- [Ut.no](https://ut.no/turforslag/115305) tells of the bridge on piles that the Germans built to Løvøya, that it fell in
+  1946 because of shipworm, and that stumps remain. Four marks in the photo of 1964 fit. **Assumed:** that they are the
+  stumps, and how high they stood.
+- The pier on the mainland is in the photo, which ends at its outer end. **Unknown:** its owner and its use.
