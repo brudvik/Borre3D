@@ -1,0 +1,146 @@
+{
+  "id": "OYENE-095",
+  "title": "Det lyse huset øst på plassen",
+  "facts": [
+    "Et bredt hus med svært lyst, slakt tak",
+    "Ved siden av lå det tre lange, lyse flater på bakken. De kaster ingen skygge, så de var lave. De er tegnet som betongdekker",
+    "Seks hus står i ring rundt en åpen plass på rundt sytti meter. Det er det tetteste anlegget på øya",
+    "Etter krigen kokte marinen sprengstoff ut av gamle miner på øya, og fra 1953 til 1966 var landets første froskemannsskole her. Hvor på øya det var, går ikke fram av kildene",
+    "Øya var stengt område for marinen, med miner, torpedoer og sprengstoff. Mange av skurene kom i 1890-årene, og flere under første og andre verdenskrig"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "Wikipedia, «Østøya» (https://no.wikipedia.org/wiki/%C3%98st%C3%B8ya): hva øya ble brukt til",
+    "Hortenleksikon, «Sjøforsvarets Minevesen» (https://hortenleksikon.min-sky.org/artikkel/sjoeforsvarets-minevesen): minevesenet"
+  ],
+  "missing": [
+    "Hva huset ble brukt til i 1964, og når det ble bygd",
+    "Hva de lyse flatene var",
+    "Vinduene og dørene. Flyfotoet viser bare taket"
+  ],
+  "basis": "photo",
+  "colours": "Lys puss og lyse betongdekker. Veggene og fargene er antatt",
+  "buildings": [
+    {
+      "box": [1540.2, 6460, -0.5411, 21.4, 14.4, 3.6, 5],
+      "shape": "gable",
+      "wall": "#d8d1c0",
+      "roof": "#85867f",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 5,
+        "roofKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.14, 1.9, 0.9, 0.8, "#7c766a"],
+          ["T", 0.38, 1.9, 0.9, 0.8, "#7c766a"],
+          ["T", 0.62, 1.9, 0.9, 0.8, "#7c766a"],
+          ["T", 0.86, 1.9, 0.9, 0.8, "#7c766a"]
+        ],
+        "l-1": [
+          ["T", 0.14, 1.9, 0.9, 0.8, "#7c766a"],
+          ["T", 0.38, 1.9, 0.9, 0.8, "#7c766a"],
+          ["T", 0.62, 1.9, 0.9, 0.8, "#7c766a"],
+          ["T", 0.86, 1.9, 0.9, 0.8, "#7c766a"]
+        ],
+        "g1": [],
+        "g-1": [["L", 0.5, 0.05, 2.6, 2.5, "#4a2722"]],
+        "trim": "#7c766a"
+      }
+    },
+    {
+      "box": [1526, 6454.6, -0.5061, 20, 4.4, 0.55, 0.6],
+      "shape": "flat",
+      "wall": "#a8a498",
+      "roof": "#a9a699",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 10,
+        "roofKind": 10
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [1522.6, 6445.8, -0.5061, 21, 4.4, 0.55, 0.6],
+      "shape": "flat",
+      "wall": "#a8a498",
+      "roof": "#a9a699",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 10,
+        "roofKind": 10
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [1520, 6437.4, -0.5061, 21, 4.4, 0.55, 0.6],
+      "shape": "flat",
+      "wall": "#a8a498",
+      "roof": "#a9a699",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 10,
+        "roofKind": 10
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [1523.2, 6458.3],
+        [1546.7, 6444.2],
+        [1557.2, 6461.7],
+        [1533.7, 6475.8]
+      ],
+      [
+        [1512.1, 6456.4],
+        [1534.8, 6443.7],
+        [1539.9, 6452.8],
+        [1517.2, 6465.5]
+      ],
+      [
+        [1508.3, 6447.8],
+        [1531.9, 6434.7],
+        [1536.9, 6443.8],
+        [1513.3, 6456.9]
+      ],
+      [
+        [1505.7, 6439.4],
+        [1529.3, 6426.3],
+        [1534.3, 6435.4],
+        [1510.7, 6448.5]
+      ]
+    ]
+  }
+}
