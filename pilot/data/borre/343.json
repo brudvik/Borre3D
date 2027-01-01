@@ -1,0 +1,75 @@
+{
+  "id": "BORRE-343",
+  "title": "Askeveien 2",
+  "facts": [
+    "Toetasjes hus med slakt tak, omtrent 11 × 9 m. Skyggen viser at veggene er rundt seks meter høye",
+    "Huset er ett av tolv på det lille boligfeltet Askeveien og Tyriveien på Langgrunn. Mellom dem var det skog og tomme tomter i 1964",
+    "Ved nordøsthjørnet er det en trapp eller platting, og på baksiden en liten kjøkkenhage"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Kartverkets adresseregister, høydedata og dagens kart: adresse, plass og høyde",
+    "Hortenleksikon, «Askeveien», Jan Ingar Hansen, https://hortenleksikon.min-sky.org/artikkel/askeveien"
+  ],
+  "missing": [
+    "Når huset ble bygd, og hvem som bodde her i 1964",
+    "Vegger, farger, dører og vinduer er antatt. Ingen skråfoto vi har funnet viser huset"
+  ],
+  "basis": "map",
+  "colours": "Fargene på veggene er antatt. Takene er tegnet grå, siden flyfotoet er i svart-hvitt",
+  "address": "Askeveien 2",
+  "property": "19/161",
+  "buildings": [
+    {
+      "box": [642.3, 936.7, 1.335, 11.2, 9, 6.05, 8.5],
+      "shape": "gable",
+      "wall": "#d6c8aa",
+      "roof": "#a29e96",
+      "base": 26.94,
+      "parts": {
+        "plinth": 0.75,
+        "plinthColour": "#b3aea4",
+        "chimneys": [[1.8, -1, "brick"]]
+      },
+      "walls": {
+        "l-1": [
+          ["F", 0.15, 1.6, 1.15, 1.3],
+          ["D", 0.5, 0.75, 0.95, 2.05],
+          ["F", 0.85, 1.6, 1.15, 1.3],
+          ["F", 0.15, 4.1, 1.15, 1.3],
+          ["F", 0.5, 4.1, 1.15, 1.3],
+          ["F", 0.85, 4.1, 1.15, 1.3]
+        ],
+        "l1": [
+          ["G", 0.25, 1.6, 2.2, 1.35],
+          ["F", 0.55, 1.6, 1.15, 1.3],
+          ["F", 0.82, 1.6, 1.15, 1.3],
+          ["F", 0.2, 4.1, 1.15, 1.3],
+          ["F", 0.5, 4.1, 1.15, 1.3],
+          ["F", 0.8, 4.1, 1.15, 1.3],
+          ["K", 0.15, 0.12, 0.8, 0.4],
+          ["K", 0.5, 0.12, 0.8, 0.4]
+        ],
+        "g1": [
+          ["F", 0.27, 1.6, 1.15, 1.3],
+          ["F", 0.73, 1.6, 1.15, 1.3],
+          ["F", 0.27, 4.1, 1.15, 1.3],
+          ["F", 0.73, 4.1, 1.15, 1.3]
+        ],
+        "g-1": [
+          ["F", 0.27, 1.6, 1.15, 1.3],
+          ["F", 0.73, 1.6, 1.15, 1.3],
+          ["F", 0.27, 4.1, 1.15, 1.3],
+          ["F", 0.73, 4.1, 1.15, 1.3]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "bushes": [
+      ["fruit", 652, 938, 2.6],
+      ["fruit", 654, 930, 2.6],
+      ["bush", 648, 929, 1.6]
+    ]
+  }
+}
