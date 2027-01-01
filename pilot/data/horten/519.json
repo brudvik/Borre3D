@@ -1,0 +1,67 @@
+{
+  "id": "HORTEN-519",
+  "title": "Halvdan Svartes gate 60, lavt hus med nesten flatt tak",
+  "facts": [
+    "Lavt hus med lysegrått, nesten flatt tak og lyseblå vegger",
+    "Huset var nytt i 1960, og skoddene sto åpne",
+    "Målt i fotoene er huset omtrent 11,1 x 9,2 m, og mønet ligger 3,3 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002494",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Halvdan Svartes gate 60",
+  "property": "19/240",
+  "buildings": [
+    {
+      "box": [1046.0, 1803.2, 1.298, 11.1, 9.2, 2.76, 3.27],
+      "shape": "gable",
+      "wall": "#c6c7b6",
+      "roof": "#9c9991",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-0.13, 0.0, "brick"]],
+        "plinthColour": "#dcd8cc"
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.534, 1.51, 1.17, 0.9],
+          ["F", 0.837, 1.49, 0.95, 1.13]
+        ],
+        "l-1": [
+          ["F", 0.163, 1.49, 0.95, 1.13],
+          ["D", 0.5, 0.25, 0.95, 2.05]
+        ],
+        "g-1": [["F", 0.378, 1.65, 1.27, 1.3]],
+        "g1": [["F", 0.622, 1.65, 1.27, 1.3]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1047.2, 1800.2, 4],
+      ["appleInBloom", 1040.0, 1798.9, 4],
+      ["appleInBloom", 1064.9, 1793.3, 5]
+    ],
+    "clear": [
+      [
+        [1029.0, 1786.2],
+        [1063.0, 1786.2],
+        [1063.0, 1820.2],
+        [1029.0, 1820.2]
+      ]
+    ]
+  },
+  "replaces": [
+    [1045.9, 1804.0],
+    [1063.2, 1806.7]
+  ]
+}
