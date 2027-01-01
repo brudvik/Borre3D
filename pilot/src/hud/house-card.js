@@ -14,6 +14,7 @@ import { markPlaceButton } from '../visitor/place-buttons.js';
 import { bringBus, onBusMoved } from '../bus/moving-bus.js';
 import { bringFerry } from '../ferry/ferry.js';
 import { onFerryMoved } from '../ferry/ferry-record.js';
+import { bringMainLineTrain, onMainLineMoved } from '../railway/main-line-train.js';
 import { bringTrain, onTrainMoved } from '../railway/moving-train.js';
 import { showPhoto } from '../visitor/view.js';
 
@@ -200,6 +201,7 @@ function findViewpoint(box, isClose) {
  */
 export function goToHouse(record) {
   if (record.name == 'toget') bringTrain();
+  if (record.name == 'hovedlinjetoget') bringMainLineTrain();
   if (record.name == 'bussen') bringBus();
   if (record.name == 'ferga') bringFerry();
   const [x0, y0, , , , base, height] = record.boxes[0];
@@ -231,7 +233,7 @@ export function goToHouse(record) {
  * Connects clicking and pointing at houses.
  */
 export function initHousePicking() {
-  for (const listen of [onTrainMoved, onBusMoved, onFerryMoved])
+  for (const listen of [onTrainMoved, onMainLineMoved, onBusMoved, onFerryMoved])
     listen((record) => selected == record && outlineHouse(record));
   view.addEventListener('pointerup', (e) => {
     if (!state.pressed || state.photoMode) return;

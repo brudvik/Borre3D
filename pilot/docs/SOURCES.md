@@ -151,6 +151,7 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
 - The whistle follows NSB's safety rules (Trykk 401, § 310, https://jernbane.net/norge/Trykk401/401_VI.html; edition
   unknown): one long blast before a crossing. That it sounds at every station, coming and leaving, is a choice.
 - `railway/moving-train.js` moves the boxes of the train in the register.
+- The train of the main line is described in [SOURCES-ADAL.md](SOURCES-ADAL.md).
 - Ditches around the burial mounds: the shapes, with the banks of earth that lead across them, are in Kartverket's
   laser heights. Bjørn Myhre (Borreminne 1991, pp. 39 and 41) writes that about half of the earth in the mound he
   examined came from its ditch, and that water still stands in parts of the ditches in winter. The dark, damp ground in

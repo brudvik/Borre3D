@@ -166,19 +166,22 @@ export function buildWheels(axles) {
     shaft: (group) => buildShaft(group, disc, steel),
     rolling: (group) => buildPair(group, { ...look, spokes: 10, isDriven: false }),
   };
-  const sets = Object.entries(kinds).map(([kind, make]) => {
-    const list = axles.filter((axle) => axle.kind == kind);
-    const pair = new THREE.Group();
-    make(pair);
-    const copies = pair.children.map((part) => {
-      const mesh = new THREE.InstancedMesh(part.geometry, part.material, list.length);
-      mesh.castShadow = mesh.receiveShadow = true;
-      mesh.frustumCulled = false;
-      scene.add(mesh);
-      return mesh;
+  const isUsed = ([kind]) => axles.some((axle) => axle.kind == kind);
+  const sets = Object.entries(kinds)
+    .filter(isUsed)
+    .map(([kind, make]) => {
+      const list = axles.filter((axle) => axle.kind == kind);
+      const pair = new THREE.Group();
+      make(pair);
+      const copies = pair.children.map((part) => {
+        const mesh = new THREE.InstancedMesh(part.geometry, part.material, list.length);
+        mesh.castShadow = mesh.receiveShadow = true;
+        mesh.frustumCulled = false;
+        scene.add(mesh);
+        return mesh;
+      });
+      return { list, copies };
     });
-    return { list, copies };
-  });
   const wheel = new THREE.Object3D();
   wheel.rotation.order = 'YXZ';
   return (rolled) => {

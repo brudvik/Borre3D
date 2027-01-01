@@ -4,6 +4,7 @@
 import { state } from '../core/state.js';
 import { bringBus } from '../bus/moving-bus.js';
 import { bringFerry } from '../ferry/ferry.js';
+import { bringMainLineTrain } from '../railway/main-line-train.js';
 import { bringTrain } from '../railway/moving-train.js';
 import { groundHeight } from '../core/terrain.js';
 import { setFlying } from './flight.js';
@@ -24,6 +25,7 @@ export const PLACES = DATA.places;
 export function goToPlace(name) {
   if (state.photoMode) showPhoto(false);
   if (name == 'toget') bringTrain();
+  if (name == 'hovedlinjetoget') bringMainLineTrain();
   if (name == 'bussen') bringBus();
   if (name == 'ferga' || name == 'hortenhavn') bringFerry();
   state.orbiting = name == 'luft';

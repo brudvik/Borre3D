@@ -95,7 +95,7 @@ When a rule is broken, split or document the code. Do not raise the limits.
 - **Ordinary houses** are drawn by `houses/` from `buildings.json` and `facades.json`. Landmarks are drawn by hand in
   `landmarks/`, `church/`, `crossroads/`, `park/` and `railway/`.
 - **What moves** is updated once per frame from `render-loop.js`: the visitor's gait (`visitor/gait.js`), the train
-  (`railway/timetable.js`), the bus (`bus/`), the cars (`traffic/`), and animals, birds and smoke (`life/`). Moving things stop the visitor
+  (`railway/timetable.js`) and the one on the main line (`railway/main-line-train.js`), the bus (`bus/`), the cars (`traffic/`), and animals, birds and smoke (`life/`). Moving things stop the visitor
   through `movingObstacles` in `visitor/collision.js`.
 - **Sound** comes from recordings in `data/sounds`, and `sound/` decides when and how strong. It starts after the first click or key.
 - **Clouds** are drawn tile by tile to a map of the sky in `shading/clouds.js`, and the sky moves it with the wind.

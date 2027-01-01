@@ -39,6 +39,7 @@ import { updateMotorBoat } from './boats/motor-boat.js';
 import { updateSchoolCutter } from './boats/school-cutter.js';
 import { updateBus } from './bus/moving-bus.js';
 import { updateBusDoor } from './bus/bus-riding.js';
+import { updateMainLineTrain } from './railway/main-line-train.js';
 import { updateTrain } from './railway/moving-train.js';
 import { updateDoors } from './railway/riding.js';
 import { updateAmbience } from './sound/ambience.js';
@@ -48,7 +49,7 @@ import { updateBusSound } from './sound/bus-sound.js';
 import { updateCrossingBells } from './sound/crossing-bell.js';
 import { updateFallsSound } from './sound/falls-sound.js';
 import { updateHarbourSound } from './sound/harbour-sound.js';
-import { updateTrainSound } from './sound/train-sound.js';
+import { updateTrainSounds } from './sound/train-sound.js';
 import { weather } from './weather/conditions.js';
 import { updateWeather } from './weather/weather.js';
 import { updateTraffic } from './traffic/traffic.js';
@@ -96,6 +97,7 @@ export function renderFrame(now) {
   }
   // the train and the bus move first, so that those who ride along keep their place in them
   updateTrain(dt);
+  updateMainLineTrain(dt);
   updateBus(dt);
   updateFerry(dt);
   updateSchoolCutter(dt);
@@ -169,7 +171,7 @@ export function renderFrame(now) {
     setTimeOfDay(timeOfDay + dt * 0.12);
   }
   updateChurchBell(dt);
-  updateTrainSound(dt);
+  updateTrainSounds(dt);
   updateCrossingBells(dt);
   updateBusSound(dt);
   updateAmbience(dt);

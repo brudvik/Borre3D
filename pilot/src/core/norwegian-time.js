@@ -14,15 +14,23 @@ const NORWEGIAN_CLOCK = new Intl.DateTimeFormat('en-GB', {
 /** Seconds after midnight at the start of the minute that was read last, and that minute. */
 let lastMinute = { start: 0, number: null };
 
-/** Is it Sunday in Norway? */
-let isSundayNow = false;
+/** The day of the week in Norway, in three letters. */
+let weekdayNow = '';
 
 /**
  * Is it Sunday in Norway now?
  */
 export function isNorwegianSunday() {
   norwegianTime();
-  return isSundayNow;
+  return weekdayNow == 'Sun';
+}
+
+/**
+ * Is it Friday in Norway now?
+ */
+export function isNorwegianFriday() {
+  norwegianTime();
+  return weekdayNow == 'Fri';
 }
 
 /**
@@ -34,7 +42,7 @@ export function norwegianTime() {
   if (number != lastMinute.number) {
     const [weekday, clock] = NORWEGIAN_CLOCK.format(now * 1000).split(/,? /);
     const [hours, minutes] = clock.split(':').map(Number);
-    isSundayNow = weekday == 'Sun';
+    weekdayNow = weekday;
     lastMinute = { start: hours * 3600 + minutes * 60, number };
   }
   return lastMinute.start + (now % 60);

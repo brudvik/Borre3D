@@ -80,4 +80,31 @@ export default async function ({ pilot, wait, check }) {
   const shown = pilot.stationClock();
   const minutes = (((shown.minute / Math.PI) * 30 - time[1] - time[2] / 60 + 90) % 60) - 30;
   check('the station clocks are right', Math.abs(minutes) < 0.2, minutes.toFixed(2));
+
+  await testMainLine({ pilot, wait, check });
+}
+
+/** Tests the train of the main line: it stands at the platform, goes on, and is hidden when it has left. */
+async function testMainLine({ pilot, wait, check }) {
+  const { mainLineTrain, state } = pilot;
+  const record = pilot.houses.find((house) => house.name == 'hovedlinjetoget');
+  pilot.goToPlace('hovedlinjetoget');
+  await wait(300);
+  const isAtPlatform = Math.hypot(record.boxes[0][0] + 2621, record.boxes[0][1] - 1154) < 6;
+  check('the train of the main line stands at Skoppum', isAtPlatform, record.boxes[0].slice(0, 2));
+  check(
+    'with its coaches in line',
+    mainLineTrain.vehicles.every(({ group }) => group.visible),
+  );
+  const [x, y] = record.boxes[1];
+  check('one cannot walk through it', !pilot.isFree(x, y));
+  mainLineTrain.journey.standing = 0.1;
+  const before = mainLineTrain.journey.front;
+  await wait(4000);
+  check('it leaves towards the south', mainLineTrain.journey.front < before - 2, mainLineTrain.journey.front);
+  Object.assign(mainLineTrain.journey, { front: -60, stop: 2, speed: 19 });
+  await wait(2500);
+  check('it is hidden when it has left', !mainLineTrain.vehicles.some(({ group }) => group.visible));
+  check('and the track is free again', !mainLineTrain.journey && pilot.isFree(x, y));
+  check('the visitor was not moved far', Math.hypot(state.x + 2630.5, state.y - 1131) < 4);
 }

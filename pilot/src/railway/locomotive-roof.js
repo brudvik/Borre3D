@@ -64,7 +64,7 @@ function addInsulator(build, [X, Y, Z], porcelain, iron) {
  * @param {boolean} isRaised - does it touch the wire?
  * @param {Object} materials - blackMat, metalMat and insulatorMat
  */
-function addCollector(build, X, foot, isRaised, { blackMat, metalMat, insulatorMat }) {
+export function addCollector(build, X, foot, isRaised, { blackMat, metalMat, insulatorMat }) {
   const { length, width } = COLLECTOR_FRAME;
   const tube = tubeMaker(build, blackMat, 0.02);
   const base = foot + 0.33;

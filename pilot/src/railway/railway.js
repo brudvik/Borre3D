@@ -21,6 +21,7 @@ import { buildHalts } from './halts.js';
 import { buildHortenYard, YARD_START } from './horten-yard.js';
 import { VALLEY_CROSSINGS } from './crossings.js';
 import { buildLevelCrossing, layPlanks } from './level-crossing.js';
+import { buildMainLineTrain } from './main-line-train.js';
 import { runTrain } from './moving-train.js';
 import {
   buildLampPost,
@@ -113,6 +114,7 @@ export function buildRailway() {
   const crossing = buildLevelCrossing();
   finishOverheadLine();
   runTrain(buildTrain(lineMaterials.insulator), crossing);
+  buildMainLineTrain(lineMaterials.insulator);
   buildDepartureBoards();
   buildClocks();
 }

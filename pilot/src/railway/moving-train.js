@@ -5,6 +5,7 @@ import { isNorwegianSunday, norwegianTime } from '../core/norwegian-time.js';
 import { state } from '../core/state.js';
 import { HOUSES, movingObstacles } from '../visitor/collision.js';
 import { RAILWAY } from './alignment.js';
+import { clearTrack } from './clear-track.js';
 import { runsOn } from './departures.js';
 import { whistleSignal } from './whistle-signals.js';
 import { pointOfMove, planRounds } from './run-round.js';
@@ -107,24 +108,6 @@ function placeVehicles() {
 }
 
 /**
- * Moves a visitor who stands on the track out of the way.
- */
-function clearTrack() {
-  if (state.flying || state.orbiting || state.photoMode || state.passenger) return;
-  for (const [x, y, angle, length, width] of movingObstacles.slice(
-    parts.firstObstacle,
-    parts.firstObstacle + 4,
-  )) {
-    const along = (state.x - x) * Math.cos(angle) + (state.y - y) * Math.sin(angle);
-    const beside = -(state.x - x) * Math.sin(angle) + (state.y - y) * Math.cos(angle);
-    if (Math.abs(along) > length + 2 || Math.abs(beside) > width) continue;
-    const step = Math.sign(beside || 1) * (width + 0.15) - beside;
-    state.x -= Math.sin(angle) * step;
-    state.y += Math.cos(angle) * step;
-  }
-}
-
-/**
  * Starts the timetable with the train at the platform.
  *
  * @param {Object} built - from buildTrain
@@ -181,7 +164,7 @@ export function updateTrain(dt) {
   if (signal) train.signal = train.lastSignal = signal;
   if (train.timetable.front != front || turn?.along !== along || train.timetable.phase != phase) {
     placeVehicles();
-    clearTrack();
+    clearTrack(parts.firstObstacle, parts.vehicles.length);
     tellMoved(record);
   }
   clock += dt;

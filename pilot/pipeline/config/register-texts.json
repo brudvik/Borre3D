@@ -1128,6 +1128,33 @@
       "boxesFrom": "train-boxes.json"
     },
     {
+      "name": "hovedlinjetoget",
+      "title": "Persontog på Vestfoldbanen",
+      "facts": [
+        "Dette er et persontog på hovedlinja mellom Oslo, Larvik og Skien. Det kommer når rutetabellen fra våren 1964 sier det: NSB trykte avgangene fra Tønsberg og Holmestrand i avisene 2. mai 1964, og de gjaldt til 31. mai. Tiden på Skoppum er regnet ut som midt mellom de to byene.",
+        "Vestfoldbanen ble elektrisk fra Tønsberg til Drammen 1. desember 1957. Dagen etter sa distriktssjefen i NSB at banen ikke skulle få de største lokomotivene på 3600 hestekrefter, men lokomotiver med 16 tonns akseltrykk og 2300 hestekrefter. Det passer med El 11.",
+        "Lokomotivet er tegnet etter foto av El 11 nr. 2107, og har fått det nummeret. Den røde fargen og vognene følger et foto fra Bergensbanen i 1964. Du kan ikke gå om bord i dette toget.",
+        "Står du en stund på Skoppum eller Adal uten at noe tog er ventet, kommer det et ekstra tog."
+      ],
+      "sources": [
+        "Tønsbergs Blad, Jarlsberg, Gjengangeren og Porsgrunns Dagblad 2. mai 1964 (rutetider)",
+        "Tønsbergs Blad 2. desember 1957, s. 7",
+        "Foto El 11 og B3-vogner 1964: Leif Ørnelund (CC BY-SA 3.0)",
+        "Foto El 11 nr. 2107: Espen Franck-Nielsen 2009 (CC BY-SA 4.0) og Sindre Kinn Andresen 2004 (CC BY-SA 2.5)"
+      ],
+      "missing": [
+        "Hvilke lokomotiver og vogner som gikk her i 1964. Noen El 11 var fortsatt grønne i 1962",
+        "Hvilke tog som stoppet på Adal",
+        "Når togene gikk fra Skoppum på minuttet",
+        "Bredden, høyden og hjulene på El 11. De er anslått",
+        "Godstogene"
+      ],
+      "basis": "drawn",
+      "boxes": [
+        { "box": [-2608, 1222, -1.72, 13.4, 3.1, null, 4.3] }
+      ]
+    },
+    {
       "name": "planovergang",
       "title": "Planovergangen på Raveien",
       "facts": [

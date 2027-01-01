@@ -71,3 +71,25 @@ Between Lørge and Kimestad the detailed ground ends at x = −1560. East of it 
 - The farms Guttulfsrød and Skreppedal north of Skoppum are in Widerøe's photos, but lie outside the model.
 - A light spot in the woods at Kimestadveien 57 may be a third cabin. It is too unclear to be drawn.
 - Two goods wagons that stood on the goods track at Adal on the day of the photo in 1960 are not shown.
+
+## The train on the main line
+
+- **Times**: NSB printed the departures in the papers of 2 May 1964, in force until 31 May: from Tønsberg
+  (Tønsbergs Blad, p. 17, https://urn.nb.no/URN:NBN:no-nb_digavis_tonsbergsblad_null_null_19640502_95_101_1), from
+  Holmestrand (Jarlsberg, p. 5, https://urn.nb.no/URN:NBN:no-nb_digavis_jarlsberg_null_null_19640502_121_50_1), from
+  Horten (Gjengangeren, p. 7) and from Porsgrunn (Porsgrunns Dagblad, p. 10). Skoppum lies halfway between Tønsberg and
+  Holmestrand, and the time there is the middle of the two.
+- **Stops**: a train stops at Skoppum when one of the papers gives it as a connection to or from Horten. Adal became a
+  stopping place on 1 September 1960 and had passengers until 1973. Which trains stopped there is not known.
+- **The meeting**: the trains of 17.12 from Tønsberg and 17.14 from Holmestrand met, probably at Skoppum. Only one train
+  is drawn, so the northbound one comes after the other has gone.
+- **The Horten line in 1964**: the same table from Horten gives only five trains, on weekdays (14.55, 16.00, 17.15, 18.40
+  and 20.00). All other departures, and all on Sundays and holidays, were buses. The Horten train in the model still follows the table of 1960.
+- **The locomotive**: the head of the district said in Tønsbergs Blad on 2 December 1957, p. 7, that the line would not
+  get the largest engines of 3600 horsepower, but engines with an axle load of 16 tonnes and 2300 horsepower. That fits
+  El 11 (62 tonnes on four axles, 2280 horsepower), and not El 13. That it was El 11 in 1964 is concluded from this.
+- **Its look**: no. 2107 in photos by Espen Franck-Nielsen (2009) and Sindre Kinn Andresen (2004). The red colour and the
+  coaches follow Leif Ørnelund's colour photo from the Bergen line in 1964. Some El 11 were still green in 1962. The
+  length of 14.45 metres is printed, and the other measures are estimated.
+- **Not drawn**: the goods trains, for no table of them has been found.
+- **An extra train** comes for a visitor who waits at Skoppum or Adal when none is due. That is a choice.
