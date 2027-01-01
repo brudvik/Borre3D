@@ -1,0 +1,411 @@
+{
+  "id": "BORRE-338",
+  "title": "Eik midtre, Borreveien 104",
+  "facts": [
+    "Eik midtre er gnr. 19, bnr. 5. Den var én gård med Eik nordre til den ble delt i 1794. Eik nevnes i 1575 og er blant de eldste gårdene i Borre",
+    "Gården har fulgt samme familie siden 1865. Sverre Eckdahl Eik drev den da bygdeboka kom ut i 1954, og adresseboka for 1956 har ham som forpakter og moren, Karen Louise Eik, som gårdbruker",
+    "Rundt 1950 var det 110 dekar dyrket jord og 90 dekar skog, med 2 hester, 11 kyr, 1 okse, 4 ungdyr, 3 griser og 200 høns",
+    "Hvitmalte våningshus i to deler står i vinkel: et med lang front mot vest, og et med høyere gavl. Foran døra er det en åpen veranda med små benker, og på taket står det fire piper",
+    "Den lange driftsbygningen er omtrent 31 × 12 m. Den har to hvite porter mot tunet, hvite luker på rad under taket, vinduer og dør i fjøset, og en fløy mot nord. Mellom låven og huset står et stort tre",
+    "Ved låven står et uthus, og i øst ligger et lavt hus med pipe og hvitt vindu. Bygningen på vestsiden av tunet er kommet til mellom 1950 og 1964",
+    "En rekke store bjørker følger innkjørselen fra Borreveien. I nord sto det i 1950 en tett allé. På flyfotoet fra 1964 er den mye tynnere",
+    "Den røde løa ute på jordet hører også til gården. Den har tegltak og en stor, hvit port i gavlen, og er tegnet etter et fargebilde fra 1960",
+    "Ved Borreveien lå plassen Jensenstua. Den sto tom etter tuberkulose, og ble brent ned i 1937",
+    "Målene er regnet ut fra bildet i 1950, der husene på begge Eik-gårdene er målt samtidig"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 022272 «Eik», 19. mai 1950, i det fri, Nasjonalbiblioteket",
+    "Widerøes fargebilde nr. 002606 fra 19. juli 1960, i det fri, Nasjonalbiblioteket: løa på jordet",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Borre bygdebok 1954, s. 423–430, om Eik-gårdene",
+    "Adressebok for Vestfold 1956, Borre herred",
+    "Borreminne 2009, s. 25–27: Hans-Christian Oset, «Jensenstua ved Eik Gård», https://www.borreminne.com/article/351-jensenstua-ved-eik-gard",
+    "Kartverkets adresseregister og dagens kart: plass og adresse"
+  ],
+  "missing": [
+    "Når husene ble bygd",
+    "Fargen på driftsbygningen og takene. Bildet fra 1950 er i svart-hvitt, så rødt og teglrødt er antatt",
+    "Øst- og nordsidene sees ikke på bildene. Dører og vinduer der er antatt",
+    "Hva bygningen fra etter 1950 ble brukt til. Veggene er antatt",
+    "Om alléen var felt eller plantet på nytt i 1964"
+  ],
+  "basis": "photo",
+  "colours": "Hvitt våningshus som på bildet fra 1950. Rød låve og tegltak er antatt. Løa på jordet har farger fra 1960",
+  "address": "Borreveien 104",
+  "property": "19/5",
+  "buildings": [
+    {
+      "box": [461, 1018.8, 1.55, 12.4, 9, 2.65, 5.5],
+      "shape": "gable",
+      "wall": "#e6e3d8",
+      "roof": "#7d6359",
+      "base": 31.2,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.35,
+        "chimneys": [
+          [2.3, 0, "brick"],
+          [-0.6, 0, "brick"]
+        ],
+        "wallKind": 2,
+        "plainGables": true,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -2.5,
+            "to": 0.6,
+            "out": 2,
+            "high": 2.95,
+            "low": 2.3,
+            "roof": "gable",
+            "back": true,
+            "wall": "#e6e3d8",
+            "roofColour": "#7d6359",
+            "open": true,
+            "floor": 0.1,
+            "rail": true,
+            "stairs": 0
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [
+          ["F", 0.1, 0.95, 1, 1.35],
+          ["F", 0.22, 0.95, 1, 1.35],
+          ["D", 0.345, 0.1, 1, 2.1],
+          ["F", 0.71, 0.95, 1, 1.35],
+          ["F", 0.85, 0.95, 1, 1.35]
+        ],
+        "g-1": [
+          ["F", 0.28, 0.75, 1, 1.35],
+          ["F", 0.51, 0.75, 1, 1.35],
+          ["k", 0.42, 2.95, 0.7, 1.1]
+        ],
+        "g1": [
+          ["F", 0.3, 0.95, 1, 1.35],
+          ["F", 0.7, 0.95, 1, 1.35],
+          ["k", 0.5, 2.95, 0.7, 1.1]
+        ],
+        "l1": [
+          ["F", 0.14, 0.95, 1, 1.35],
+          ["F", 0.34, 0.95, 1, 1.35]
+        ]
+      }
+    },
+    {
+      "box": [470.6, 1010.4, 0.02, 17, 7.9, 3.5, 6.35],
+      "shape": "gable",
+      "wall": "#e6e3d8",
+      "roof": "#7d6359",
+      "base": 31,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.4,
+        "chimneys": [
+          [3.1, 0, "brick"],
+          [-4.5, 0, "brick"]
+        ],
+        "wallKind": 2,
+        "plainGables": true
+      },
+      "walls": {
+        "g-1": [
+          ["F", 0.52, 1.05, 1.1, 1.45],
+          ["F", 0.5, 3.75, 0.9, 1],
+          ["k", 0.31, 3.7, 0.65, 0.9],
+          ["k", 0.72, 3.7, 0.5, 0.7]
+        ],
+        "l1": [
+          ["F", 0.09, 1.1, 1, 1.35],
+          ["F", 0.27, 1.1, 1, 1.35],
+          ["F", 0.42, 1.1, 1, 1.35],
+          ["F", 0.62, 1.1, 1, 1.35],
+          ["F", 0.8, 1.1, 1, 1.35]
+        ],
+        "l-1": [
+          ["F", 0.72, 0.95, 1, 1.35],
+          ["D", 0.55, 0.1, 1, 2.1],
+          ["F", 0.88, 0.95, 1, 1.35]
+        ],
+        "g1": [
+          ["F", 0.5, 1.05, 1, 1.35],
+          ["F", 0.5, 3.75, 0.9, 1]
+        ]
+      }
+    },
+    {
+      "box": [482.7, 1005.8, 1.57, 12.2, 4.3, 2.15, 3.65],
+      "shape": "gable",
+      "wall": "#7a3236",
+      "roof": "#7d6359",
+      "base": 30.75,
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "chimneys": [[0.5, 0, "brick"]],
+        "wallKind": 1,
+        "boarded": true,
+        "plainGables": true
+      },
+      "walls": {
+        "g-1": [["F", 0.42, 0.7, 1.3, 1]],
+        "l-1": [
+          ["X", 0.55, 0.02, 5.2, 2, "#e6e3d8"],
+          ["D", 0.62, 0.05, 0.9, 1.85, "#e6e3d8"],
+          ["F", 0.5, 0.8, 0.8, 0.9]
+        ],
+        "g1": [],
+        "l1": [["D", 0.5, 0.05, 1, 1.85]]
+      }
+    },
+    {
+      "box": [473, 1042.3, 0, 31.3, 12, 4.05, 7.6],
+      "shape": "gable",
+      "wall": "#7a3236",
+      "roof": "#7c5e55",
+      "base": 30.7,
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.2,
+        "stonePlinth": true,
+        "wallKind": 1,
+        "boarded": true,
+        "plainGables": true,
+        "chimneys": [],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -5.5,
+            "to": 5.8,
+            "out": 3.1,
+            "high": 3,
+            "low": 2.2,
+            "wall": "#7a3236",
+            "roofColour": "#7c5e55"
+          },
+          {
+            "face": "g",
+            "from": 0.4,
+            "to": 5.2,
+            "out": 2.5,
+            "high": 4,
+            "low": 2.7,
+            "back": true,
+            "wall": "#7a3236",
+            "roofColour": "#7c5e55",
+            "features": [["X", 0.5, 0.9, 1, 1.2, "#5a2a2c"]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.055, 0.02, 1.6, 2.35, "#dcd9cf"],
+          ["L", 0.19, 0.02, 1.5, 2.35, "#dcd9cf"],
+          ["X", 0.465, 0.55, 1.15, 1.6, "#dcd9cf"],
+          ["F", 0.54, 0.65, 0.95, 1.45],
+          ["D", 0.615, 0.05, 1.3, 2.25, "#dcd9cf"],
+          ["F", 0.705, 0.65, 1, 1.5],
+          ["F", 0.785, 0.65, 0.95, 1.5],
+          ["X", 0.255, 3.25, 0.38, 0.6, "#dcd9cf"],
+          ["X", 0.36, 3.25, 0.38, 0.6, "#dcd9cf"],
+          ["X", 0.46, 3.25, 0.38, 0.6, "#dcd9cf"],
+          ["X", 0.55, 3.25, 0.38, 0.6, "#dcd9cf"],
+          ["X", 0.64, 3.25, 0.38, 0.6, "#dcd9cf"],
+          ["X", 0.71, 3.25, 0.38, 0.6, "#dcd9cf"],
+          ["X", 0.79, 3.25, 0.38, 0.6, "#dcd9cf"],
+          ["X", 0.88, 3.25, 0.38, 0.6, "#dcd9cf"]
+        ],
+        "g-1": [
+          ["X", 0.37, 5.05, 0.55, 0.95, "#dcd9cf"],
+          ["X", 0.55, 5.6, 0.55, 0.95, "#dcd9cf"],
+          ["X", 0.25, 3.3, 0.55, 0.9, "#dcd9cf"]
+        ],
+        "g1": [["X", 0.5, 5, 0.9, 1, "#dcd9cf"]],
+        "l-1": [
+          ["X", 0.3, 2, 0.6, 0.8, "#dcd9cf"],
+          ["X", 0.15, 2, 0.6, 0.8, "#dcd9cf"]
+        ]
+      }
+    },
+    {
+      "box": [464.2, 1048.9, 1.57, 10.2, 13.4, 4, 7.1],
+      "shape": "gable",
+      "wall": "#7a3236",
+      "roof": "#7c5e55",
+      "base": 30.6,
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.2,
+        "stonePlinth": true,
+        "wallKind": 1,
+        "boarded": true,
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l-1": [
+          ["X", 0.2, 2.9, 0.5, 0.8, "#dcd9cf"],
+          ["X", 0.5, 2.9, 0.5, 0.7, "#dcd9cf"]
+        ],
+        "g1": [
+          ["L", 0.5, 0.05, 2.8, 2.7, "#7a3236"],
+          ["X", 0.5, 4.9, 0.9, 1, "#dcd9cf"]
+        ],
+        "l1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [436.9, 1049.2, 0.06, 13.1, 6.6, 2.45, 5],
+      "shape": "gable",
+      "wall": "#7a3236",
+      "roof": "#9b948a",
+      "base": 30.5,
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "wallKind": 1,
+        "boarded": true,
+        "plainGables": true,
+        "chimneys": [[-1.9, 0, "white"]]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.72, 0.9, 0.9, 0.95],
+          ["D", 0.84, 0.05, 0.95, 1.95, "#dcd9cf"],
+          ["F", 0.3, 0.9, 0.9, 0.95]
+        ],
+        "g1": [["D", 0.3, 0.05, 0.95, 1.95, "#dcd9cf"]],
+        "g-1": [["X", 0.5, 0.9, 0.9, 0.9, "#dcd9cf"]],
+        "l-1": []
+      }
+    },
+    {
+      "box": [429.6, 1037.6, 1.5, 8, 7.8, 2.5, 3.9],
+      "shape": "gable",
+      "wall": "#b3aea2",
+      "roof": "#a29d95",
+      "base": 30.6,
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "wallKind": 1,
+        "boarded": true,
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.05, 2.5, 2.2],
+          ["L", 0.7, 0.05, 2.5, 2.2]
+        ],
+        "g1": [["F", 0.5, 1, 1, 0.8]],
+        "g-1": [],
+        "l-1": []
+      }
+    },
+    {
+      "box": [598.6, 1025.9, 1.48, 9.6, 7.1, 2.15, 4.75],
+      "shape": "gable",
+      "wall": "#7c3a3c",
+      "roof": "#6d5852",
+      "base": 30.15,
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.1,
+        "wallKind": 1,
+        "boarded": true,
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {
+        "g-1": [["L", 0.38, -0.1, 2.7, 1.95, "#dcd9cf"]],
+        "l1": [],
+        "g1": [],
+        "l-1": []
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [451.5, 1055.4],
+          [470, 1056.2],
+          [500, 1058.4]
+        ],
+        "dark",
+        1.6
+      ],
+      [
+        [
+          [434, 994.3],
+          [455, 996.6],
+          [482, 998.2],
+          [487, 998.8]
+        ],
+        "wire",
+        1.1
+      ]
+    ],
+    "flagpoles": [[445.4, 1029, 9]],
+    "trees": [
+      ["birch", 373.5, 997, 12],
+      ["birch", 377.5, 996.5, 12],
+      ["birch", 381.5, 997.5, 12],
+      ["birch", 385.5, 999, 12],
+      ["birch", 389.5, 1000.5, 12],
+      ["birch", 393.5, 1002.5, 12],
+      ["birch", 397.5, 1004, 12],
+      ["birch", 401.5, 1006.5, 12],
+      ["birch", 405.5, 1009.5, 12],
+      ["birch", 409, 1013, 12],
+      ["birch", 412.5, 1017, 12],
+      ["birch", 415.5, 1021.5, 12],
+      ["birch", 418.5, 1026, 12],
+      ["birch", 421, 1030.5, 12],
+      ["birch", 423.5, 1035, 12],
+      ["broadleaf", 474.6, 1024.3, 10.5],
+      ["broadleaf", 447, 1041.5, 8],
+      ["broadleaf", 449.5, 1034.5, 7],
+      ["broadleaf", 430, 1072, 11],
+      ["broadleaf", 433.5, 1066, 10],
+      ["broadleaf", 414.5, 1053, 8],
+      ["broadleaf", 500, 1074, 9],
+      ["broadleaf", 497.5, 1084, 8],
+      ["broadleaf", 500.5, 1052, 7],
+      ["broadleaf", 454.2, 1027.5, 5.5],
+      ["broadleaf", 371, 1087, 5.5],
+      ["broadleaf", 381, 1087.6, 5.5],
+      ["broadleaf", 391, 1088.2, 5.5],
+      ["broadleaf", 401, 1088.8, 5.5],
+      ["broadleaf", 411, 1089.4, 5.5],
+      ["broadleaf", 421, 1090, 5.5],
+      ["broadleaf", 431, 1090.6, 5.5]
+    ],
+    "bushes": [
+      ["blossom", 466, 1067, 3.4],
+      ["blossom", 480, 1071, 3.6],
+      ["blossom", 485, 1066, 3],
+      ["blossom", 455.5, 1003.5, 2.6],
+      ["blossom", 473, 1000.8, 3],
+      ["blossom", 478, 1001.3, 2.8],
+      ["bush", 459.5, 1001.5, 2.6],
+      ["bush", 445, 1063, 3],
+      ["bush", 452.5, 1014.5, 1.1]
+    ]
+  },
+  "replaces": [
+    [473.3, 1042.9],
+    [467.7, 1014.9],
+    [482.9, 1006],
+    [436.7, 1048.8],
+    [429.9, 1038],
+    [598, 1026]
+  ]
+}
