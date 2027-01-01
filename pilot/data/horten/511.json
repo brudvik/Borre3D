@@ -1,0 +1,87 @@
+{
+  "id": "HORTEN-511",
+  "title": "Halvdan Svartes gate 56, hvitt hus med ark og brune vinduer",
+  "facts": [
+    "Hvitt hus med rødbrunt tak og en ark som går helt ned i veggen",
+    "Under arken er veggen kledd med lysebrun plate, og vinduene har brune rammer",
+    "Mot øst står et mørkt plankegjerde",
+    "Målt i fotoene er huset omtrent 8,4 x 8,6 m, og mønet ligger 6,5 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002493",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Halvdan Svartes gate 56",
+  "property": "20/126",
+  "buildings": [
+    {
+      "box": [1018.0, 1880.6, 1.193, 8.4, 8.6, 2.65, 6.55],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#9a7e70",
+      "parts": {
+        "plinth": 0.5,
+        "raised": [
+          {
+            "from": -4.11,
+            "to": -0.79,
+            "eave": 5.23
+          }
+        ],
+        "plinthColour": "#dcd8cc",
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["X", 0.197, -0.12, 3.18, 2.45, "#c9a878"],
+          ["G", 0.721, 0.55, 1.7, 1.18, "#6d4a3a"],
+          ["T", 0.187, 3.69, 1.14, 0.99]
+        ],
+        "l-1": [
+          ["X", 0.803, -0.12, 3.18, 2.45, "#c9a878"],
+          ["G", 0.279, 0.55, 1.7, 1.18, "#6d4a3a"],
+          ["T", 0.813, 3.69, 1.14, 0.99],
+          ["D", 0.5, 0.25, 0.95, 2.05]
+        ],
+        "g-1": [["F", 0.638, -0.38, 2.16, 2.25, "#6d4a3a"]],
+        "g1": [["F", 0.362, -0.38, 2.16, 2.25, "#6d4a3a"]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["conifer", 1003.8, 1885.1, 8],
+      ["appleInBloom", 1033.7, 1862.5, 4.5],
+      ["broadleaf", 1021.2, 1868.3, 3.5]
+    ],
+    "clear": [
+      [
+        [1001.0, 1863.6],
+        [1035.0, 1863.6],
+        [1035.0, 1897.6],
+        [1001.0, 1897.6]
+      ]
+    ],
+    "fences": [
+      [
+        [
+          [1016.3, 1890.9],
+          [1024.0, 1887.6]
+        ],
+        "boards",
+        1.5,
+        null,
+        "#5a5348"
+      ]
+    ]
+  },
+  "replaces": [[1018.5, 1879.8]]
+}
