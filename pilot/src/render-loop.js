@@ -46,6 +46,7 @@ import { updateChurchBell } from './sound/church-bell.js';
 import { updateBoatEngine } from './sound/boat-engine.js';
 import { updateBusSound } from './sound/bus-sound.js';
 import { updateCrossingBells } from './sound/crossing-bell.js';
+import { updateFallsSound } from './sound/falls-sound.js';
 import { updateHarbourSound } from './sound/harbour-sound.js';
 import { updateTrainSound } from './sound/train-sound.js';
 import { weather } from './weather/conditions.js';
@@ -173,6 +174,7 @@ export function renderFrame(now) {
   updateBusSound(dt);
   updateAmbience(dt);
   updateHarbourSound(dt);
+  updateFallsSound();
   updateBoatEngine();
   drawCompass();
   drawMap();

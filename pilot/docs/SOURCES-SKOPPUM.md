@@ -102,6 +102,11 @@ Norges handelskalender 1964/65, page 1262, has a list for Skoppum. The address b
 
 - **Sandedammen** lies in the photo of 1964 with its two dams and an islet. The laser heights show the empty bed and the
   banks of today. The level of the water, 21.5 metres above the sea, is read off the banks and may be half a metre off.
+- **The dam at the mill** (`src/skoppum/mill-dam.js`): its line and the light walkway are in the photo of 1964, and the
+  shadow on the water shows that it stood about a metre above it. The rails are in Widerøe's photo of 1956. The stone,
+  and the place where the water ran over, are assumed.
+- **Sandeelva** follows the lowest way through the laser heights from the dam to the fields north of Vikveien. In the
+  photo of 1964 the trees stand along the same bends. The width, two to three metres, is assumed, and so are the trees.
 - **Sande mølle** (SKOPPUM-091, `src/skoppum/mill*.js`) is drawn after Widerøe's 103139 of 3 September 1956, with the
   camera found from five points on the mill, Skoppum gård and the railway. Heights fit within about half a metre: the
   floor by the platform 22.0 metres above the sea, the loft 26.4, the eaves 28.1, the ridge 32.8 and the top of the

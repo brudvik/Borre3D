@@ -127,7 +127,10 @@ def even_out(heights, canvas, outlines):
 
 
 def dig_ponds(heights, canvas, ponds):
-    """Give every pond a bed, a bank, and perhaps islands in a raster of heights with one point for each metre."""
+    """Give every pond a bed, a bank, and perhaps islands in a raster of heights with one point for each metre.
+
+    ``walls`` of a pond are areas behind a dam of stone, where there is no bank of earth.
+    """
     for pond in ponds:
         inside = (canvas.polygon(pond["outline"]) > .5).astype(np.uint8)
         for island in pond.get("islands", []):
@@ -137,6 +140,8 @@ def dig_ponds(heights, canvas, ponds):
         heights[inside > 0] = pond["level"] - np.minimum(.25 + from_bank[inside > 0] * .35, 1.6)
         # the dam: level near the water, and a slope on the other side
         bank = (to_water > 0) & (to_water < 11)
+        for wall in pond.get("walls", []):
+            bank &= canvas.polygon(wall) < .5
         top = pond["level"] + np.minimum(to_water[bank] * .12, .35) - np.maximum(to_water[bank] - 5, 0) * .4
         heights[bank] = np.maximum(heights[bank], top)
 

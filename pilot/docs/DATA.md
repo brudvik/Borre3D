@@ -123,6 +123,9 @@ settings are left dry, `verges` like the strips of `verges.json`, `fences` and `
 `poleLines` with the `kind`, mast or pole, and the `posts`, `[x, y, height]`, that carry the wires. In the settings, the
 `verges` with a `road` follow it on both sides, and `roadside` is what every other road gets. `fromMosaic` outlines places
 where the sharp photo shows a later year, and where the coarser mosaic of 1964 is used.
+`brooks` are ribbons of water with half their width and a `line` of `[east, north, height of the water]`. Their settings
+are in `pipeline/config/brooks.json`, and `pipeline/brooks.py` digs the beds and plants the banks. The `walls` of a pond
+are outlines behind a dam of stone, where the ground is not raised into a bank of earth.
 
 ## bastoy-land.json
 

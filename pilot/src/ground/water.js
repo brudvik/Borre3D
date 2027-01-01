@@ -1,5 +1,5 @@
 /**
- * @file Lake Borrevannet, the fjord, the pond south of the underpass at Sandeveien, and Adalstjernet.
+ * @file Lake Borrevannet, the fjord, the ponds and the brooks.
  */
 import { SCENE } from '../core/helpers.js';
 import { linearColour } from '../core/materials.js';
@@ -9,6 +9,7 @@ import { patchMaterial } from '../shading/patch-material.js';
 import { SEA_LEVEL } from '../ferry/berths.js';
 import { growOutline } from '../core/outlines.js';
 import { drawCoast } from '../shading/waves.js';
+import { layBrooks } from './brooks.js';
 
 /** Metres between the strips that stop the visitor at the bank of a pond. */
 const POND_STRIP = 3;
@@ -53,7 +54,7 @@ function seaShape() {
 }
 
 /**
- * Builds the lake, the ponds and the sea.
+ * Builds the lake, the ponds, the brooks and the sea.
  */
 export function buildWater() {
   drawCoast(groundHeight);
@@ -78,6 +79,7 @@ export function buildWater() {
     surface(outline, level, pondMat);
     keepOutOfPond(outline);
   }
+  layBrooks(pondMat);
   const sea = addMesh(new THREE.ShapeGeometry(seaShape()), seaMat, false, false);
   sea.rotation.x = -Math.PI / 2;
   // before everything else that one can see through, for smoke and glass are nearer than the sea

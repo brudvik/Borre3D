@@ -9,6 +9,7 @@ import cv2
 import numpy as np
 from scipy.spatial import cKDTree
 
+from .brooks import dig_brooks
 from .files import read_config
 from .raster import Canvas
 from .terrain import wide_height
@@ -73,6 +74,7 @@ def skoppum_ground():
     today = wide_height(x, y).astype("f4")
     heights = np.where(x > WEST_EDGE, sample_raster(west_ground()[0], x, y), today).astype("f4")
     tracks = _lay_tracks(heights, today, config, west)
+    dig_brooks(heights, AREA)
     dig_ponds(heights, AREA, config["ponds"])
     before = heights.copy()
     through = {bridge["road"] for bridge in config["bridges"] if bridge["over"] == "road"}

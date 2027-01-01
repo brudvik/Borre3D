@@ -9,6 +9,7 @@ from scipy.ndimage import minimum_filter
 from scipy.spatial import cKDTree
 
 from .aasgaardstrand_yards import add_yards
+from .brooks import brook_lines, describe_brooks, plant_banks
 from .files import read_config, read_json, write_jpeg, write_json
 from .landscape_colour import paint_open_land
 from .landscape_mosaic import LANDSCAPE, PIXEL, build_mosaic
@@ -128,7 +129,7 @@ def _find_trees(config, image, woods, shadows, roads, rng):
         spruce = in_woods[i] and (darkness[i] < 74 or rng.random() < .4)
         kind = "spruce" if spruce else "birch" if rng.random() < .25 else "broadleaf"
         trees.append([kind, round(float(x[i]), 1), round(float(y[i]), 1), round(float(height), 1)])
-    return trees
+    return plant_banks(trees, woods, FIELD, config["tiles"])
 
 
 def _verges(config):
@@ -141,7 +142,8 @@ def _verges(config):
         if name not in named:
             reach = [round(width / 2 + out, 2) for out in config["roadside"]["beyond"]]
             strips.append(dict(config["roadside"], line=line, reach=reach, bothSides=True))
-    for strip in strips:
+    banks = [dict(config["brookside"], line=line) for line in brook_lines()]
+    for strip in strips + banks:
         points, _ = dense(lines[strip["road"]] if "road" in strip else strip["line"])
         if len(points) > 4:
             yield {"line": np.round(points[points[:, 0] < VERGES_WEST_OF][::4], 1).tolist(),
@@ -207,6 +209,7 @@ def run():
     trees = _find_trees(config, image, woods, shadows, roads, rng)
     write_json(DATA / "skoppum-land.json", dict(
         tiles=tiles, bridges=[bridge for bridge, _ in bridges], trees=trees,
+        brooks=describe_brooks(),
         ponds=[{key: pond[key] for key in ("name", "level", "outline")} for pond in config["ponds"]],
         verges=list(_verges(config)), **{name: config[name] for name in ("fences", "bushRows", "poleLines")}))
     print(f"{len(tiles)} tiles and {len(trees)} trees at Skoppum")

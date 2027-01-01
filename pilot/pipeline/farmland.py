@@ -43,6 +43,7 @@ class Farmland:
     houses: tuple  # folders with houses
     beside: tuple  # other files with ground that the tiles lie beside
     passing: tuple = ()  # tracks from other steps, that trees are kept away from
+    banks: Callable = lambda trees, *_: trees  # trees, woods, canvas and tiles to the trees with those by a brook
 
 
 def _clear_scene(scene, config, place):
@@ -152,6 +153,7 @@ def _plant(config, image, woods, closed, rng, place):
             kind = "birch" if draw < .25 else "broadleaf"
             height = min(.7 * high, 13) if high > 12 else rng.uniform(3, 7)
         trees.append([kind, round(float(x[i]), 1), round(float(y[i]), 1), round(float(height), 1)])
+    trees = place.banks(trees, woods, place.area, config["tiles"])
     print(f"{len(trees)} of {len(x)} trees, {len(near)} near an edge, {len(deep)} deep in the woods")
     return trees
 

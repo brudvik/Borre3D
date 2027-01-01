@@ -12,6 +12,7 @@ import numpy as np
 from PIL import Image
 from scipy.ndimage import map_coordinates
 
+from .brooks import dig_brooks, plant_banks
 from .farmland import Farmland, make_farmland
 from .files import read_config
 from .paths import TERRAIN_MODELS
@@ -46,6 +47,7 @@ def _ground(config, canvas):
     points, _ = dense(config["northLine"] + _branch()[1:])
     level = levels_along(heights, points, config["unknownRailLevels"], canvas, TRACK_EVEN)
     grade(heights, points, level, TRACK_HALF_WIDTH, canvas)
+    dig_brooks(heights, canvas)
     lines = [road[1:3] for road in config["roads"]] + [drive[:2] for drive in config["drives"] if drive[1] >= 2.6]
     roads = grade_side_roads(heights, lines, canvas)
     grade(heights, points, level, TRACK_HALF_WIDTH, canvas)  # once more, where the roads come close
@@ -57,4 +59,4 @@ def run():
     return make_farmland(Farmland(
         name="skoppum-north", photos="skoppum", area=AREA, laser=_laser_height, ground=_ground,
         tracks={"northLine": read_config("skoppum-north")["northLine"]}, passing=(_branch(),),
-        houses=("skoppum",), beside=("skoppum", "adal")))
+        houses=("skoppum",), banks=plant_banks, beside=("skoppum", "adal")))
