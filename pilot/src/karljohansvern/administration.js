@@ -19,9 +19,9 @@ const BAY = 4.3;
 
 /** Plaster, its joints, tiles, and the grey stone of the doorway and the steps. */
 const OFFICE_LOOKS = {
-  plaster: paint('#ece9e0', { kind: 5 }),
+  plaster: paint('#f1efe8', { kind: 5 }),
   joint: paint('#c9c5ba', { kind: 5 }),
-  green: paint('#99a48f', { kind: 5 }),
+  field: paint('#c6c5bb', { kind: 5 }),
   tile: paint('#a5573a', { kind: 3 }),
   stone: paint('#968d80', { kind: STONE.granite }),
   wood: paint('#77492b', { kind: 1 }),
@@ -50,7 +50,7 @@ function joinedPilaster(build, X, wide) {
  * @param {number} X - the middle of the bay
  */
 function buildPediment(build, X) {
-  const { plaster, tile, green } = OFFICE_LOOKS;
+  const { plaster, tile, field } = OFFICE_LOOKS;
   const [half, rise, low, front] = [BAY / 2 + 0.3, 1.35, OFFICE.eaves - 0.02, OFFICE.side + 0.42];
   const back = front - 4.4;
   const face = (out, wide, high, from, material) =>
@@ -62,7 +62,7 @@ function buildPediment(build, X) {
       [X - wide * 0.01, from + high, out],
     );
   face(OFFICE.side + 0.12, half, rise, low, plaster);
-  face(OFFICE.side + 0.14, half * 0.66, rise * 0.62, low + 0.14, green);
+  face(OFFICE.side + 0.14, half * 0.66, rise * 0.62, low + 0.14, field);
   for (const side of [-1, 1]) {
     const slope = Math.atan2(rise, half);
     const long = Math.hypot(rise, half) + 0.1;

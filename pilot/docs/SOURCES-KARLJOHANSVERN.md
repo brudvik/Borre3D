@@ -125,7 +125,7 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
 
 - Built in 1920 by the protection rules of 2000. The front with its pilasters, two small pediments, stone doorway and arched
   door is drawn after a photo by Jensens from 2008 (Commons, public domain). Its width and height are from the laser model.
-- The green of the walls is that of 2008. Trees hide the house in all colour photos from the 1960s.
+- The walls were pale grey in Widerøe 203311 from 1970, where the house is seen above the trees. They were green in 2008.
 
 ## The docks
 

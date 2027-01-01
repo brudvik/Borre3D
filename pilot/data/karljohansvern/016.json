@@ -11,21 +11,22 @@
     "Forskrift om fredning fra 2000 (https://lovdata.no/dokument/LF/forskrift/2000-10-18-1048): adresser og byggeår",
     "Landsverneplan for Forsvaret, Karljohansvern (https://lovdata.no/dokument/LF/forskrift/2006-05-31-588): hva husene ble brukt til, og byggeår",
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
-    "Foto fra 2007 og 2008 av Jensens (Wikimedia Commons, falt i det fri): veggene, vinduene og dørene. Fargen på veggen er fra dette bildet",
+    "Foto fra 2007 og 2008 av Jensens (Wikimedia Commons, falt i det fri): veggene, vinduene og dørene",
+    "Skråfoto i farger fra Widerøe, 13. juni 1970 (Nasjonalbiblioteket, falt i det fri), nr. 203311: fargene",
     "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder"
   ],
   "missing": [
-    "Fargen i 1964. Huset er skjult av trær på fargebildene fra 1960-årene",
+    "Om feltene i fasaden hadde en annen farge enn hjørnene i 1964",
     "Sidene mot vest, nord og sør. Vinduene der er antatt",
     "Hvem som hadde kontor her i 1964"
   ],
   "basis": "drawn",
-  "colours": "Grågrønne felt, hvite hjørner og rød tegl, som på et bilde fra 2008. Om fargen var slik i 1964, er ikke kjent",
+  "colours": "Lyst grå vegger, hvite hjørner og rød tegl, som på fargebildet fra 1970. I 2008 var feltene grønne",
   "buildings": [
     {
       "box": [2075.1, 4572.3, 1.5394, 25.3, 12.8, 9.2, 12.8],
       "shape": "hip",
-      "wall": "#99a48f",
+      "wall": "#c6c5bb",
       "roof": "#a5573a",
       "base": 5.3,
       "parts": {
