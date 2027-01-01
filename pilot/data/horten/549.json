@@ -1,0 +1,117 @@
+{
+  "id": "HORTEN-549",
+  "title": "Strandveien 9, gult hus med lang takark",
+  "facts": [
+    "Gult trehus med grått tegltak, gule vindskier og en lang takark med to vinduer",
+    "Det lille, gule uthuset bak har samme farge som huset",
+    "Tomta er et hjørne mellom to grusveier, med et lavt stakittgjerde",
+    "Målt i fotoene er huset omtrent 9,4 x 7,9 m, og mønet ligger 8,2 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002488",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Strandveien 9",
+  "property": "19/77",
+  "buildings": [
+    {
+      "box": [1386.2, 1919.1, 1.004, 9.4, 7.9, 3.52, 8.24],
+      "shape": "gable",
+      "wall": "#bba373",
+      "roof": "#817672",
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [[-0.27, 0.0, "dark"]],
+        "dormers": [
+          {
+            "at": -0.06,
+            "width": 5.5,
+            "sill": 3.67,
+            "eave": 4.66,
+            "ridge": 7.99,
+            "shape": "lean",
+            "features": [
+              ["F", 0.23, 4.1, 1.79, 0.52],
+              ["F", 0.75, 3.98, 1.76, 0.64]
+            ]
+          }
+        ],
+        "plinthColour": "#8d8880",
+        "trim": "#dcb25a"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.271, 0.97, 1.7, 1.48],
+          ["T", 0.718, 0.99, 1.7, 1.48],
+          ["K", 0.738, -0.49, 0.74, 0.3]
+        ],
+        "l-1": [
+          ["T", 0.729, 0.97, 1.7, 1.48],
+          ["T", 0.282, 0.99, 1.7, 1.48],
+          ["K", 0.262, -0.49, 0.74, 0.3],
+          ["D", 0.5, 0.25, 0.95, 2.05]
+        ],
+        "g-1": [
+          ["F", 0.26, 3.58, 1.25, 1.5],
+          ["F", 0.626, 3.56, 1.25, 1.5],
+          ["F", 0.261, 0.8, 1.25, 1.5],
+          ["F", 0.728, 0.89, 1.25, 1.5]
+        ],
+        "g1": [
+          ["F", 0.74, 3.58, 1.25, 1.5],
+          ["F", 0.374, 3.56, 1.25, 1.5],
+          ["F", 0.739, 0.8, 1.25, 1.5],
+          ["F", 0.272, 0.89, 1.25, 1.5]
+        ]
+      }
+    },
+    {
+      "box": [1373.4, 1919.5, -0.567, 4.6, 3.2, 2.2, 3.7],
+      "shape": "gable",
+      "wall": "#d9b868",
+      "roof": "#77767a",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {}
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["conifer", 1367.0, 1951.6, 6],
+      ["appleInBloom", 1384.0, 1940.0, 5],
+      ["broadleaf", 1365.7, 1935.1, 5],
+      ["broadleaf", 1380.2, 1913.0, 4],
+      ["broadleaf", 1387.1, 1906.9, 3.5]
+    ],
+    "clear": [
+      [
+        [1369.2, 1902.1],
+        [1403.2, 1902.1],
+        [1403.2, 1936.1],
+        [1369.2, 1936.1]
+      ]
+    ],
+    "fences": [
+      [
+        [
+          [1399.5, 1902.6],
+          [1402.8, 1909.7]
+        ],
+        "pickets",
+        0.9
+      ]
+    ]
+  },
+  "replaces": [[1385.8, 1919.2]]
+}
