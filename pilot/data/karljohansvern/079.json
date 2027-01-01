@@ -1,0 +1,293 @@
+{
+  "id": "KARLJOHANSVERN-079",
+  "title": "Husene ved nordstranda på Møringa",
+  "facts": [
+    "Fire lave hus og noen små skur ligger i skogkanten ved stranda mot nord",
+    "Det gikk et gjerde fra veien og ned til sjøen"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Skråfoto i farger fra Widerøe, 1969 (Nasjonalbiblioteket, falt i det fri), nr. 191466: fargene, takene og vinduene"
+  ],
+  "missing": [
+    "Hva husene ble brukt til, og når de ble bygd",
+    "Høydene, som er regnet ut fra skyggen",
+    "Vinduene og dørene. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Lyse og grå tak, som på flyfotoet. Det ene huset er rødt på fargebildet fra 1969. De andre fargene er antatt",
+  "buildings": [
+    {
+      "box": [2332, 5566.8, -0.4014, 19, 8.2, 2.9, 4.4],
+      "shape": "gable",
+      "wall": "#7d4138",
+      "roof": "#b9b6ac",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#9a968c"
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.5, 0.3, 1, 2, "#d3cfc2"],
+          ["T", 0.1, 1, 1.2, 1.1, "#efece2"],
+          ["T", 0.3, 1, 1.2, 1.1, "#efece2"],
+          ["T", 0.7, 1, 1.2, 1.1, "#efece2"],
+          ["T", 0.9, 1, 1.2, 1.1, "#efece2"]
+        ],
+        "l-1": [
+          ["T", 0.08, 1, 1.2, 1.1, "#efece2"],
+          ["T", 0.29, 1, 1.2, 1.1, "#efece2"],
+          ["T", 0.5, 1, 1.2, 1.1, "#efece2"],
+          ["T", 0.71, 1, 1.2, 1.1, "#efece2"],
+          ["T", 0.92, 1, 1.2, 1.1, "#efece2"]
+        ],
+        "g1": [["T", 0.5, 1, 1.2, 1.1, "#efece2"]],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2345.2, 5577.2, -0.4014, 15, 9, 2.9, 4.6],
+      "shape": "gable",
+      "wall": "#8a8273",
+      "roof": "#96948b",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#9a968c"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.08, 1, 1.2, 1.1, "#efece2"],
+          ["T", 0.36, 1, 1.2, 1.1, "#efece2"],
+          ["T", 0.64, 1, 1.2, 1.1, "#efece2"],
+          ["T", 0.92, 1, 1.2, 1.1, "#efece2"]
+        ],
+        "l-1": [
+          ["T", 0.08, 1, 1.2, 1.1, "#efece2"],
+          ["T", 0.36, 1, 1.2, 1.1, "#efece2"],
+          ["T", 0.64, 1, 1.2, 1.1, "#efece2"],
+          ["T", 0.92, 1, 1.2, 1.1, "#efece2"]
+        ],
+        "g1": [],
+        "g-1": [["L", 0.5, 0.05, 2.6, 2.4, "#6c6a5e"]],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2357.2, 5572.6, -0.4014, 10.4, 8, 2.6, 4],
+      "shape": "gable",
+      "wall": "#8a8273",
+      "roof": "#96948b",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#9a968c"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.25, 1, 1.2, 1.1, "#efece2"],
+          ["T", 0.75, 1, 1.2, 1.1, "#efece2"]
+        ],
+        "l-1": [],
+        "g1": [["L", 0.5, 0.05, 2.6, 2.3, "#6c6a5e"]],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2295.8, 5563.6, -0.1571, 15.4, 9.2, 2.9, 4.7],
+      "shape": "gable",
+      "wall": "#8a8273",
+      "roof": "#96948b",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#9a968c"
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.5, 0.3, 1, 2, "#5b5a50"],
+          ["T", 0.1, 1, 1.2, 1.1, "#efece2"],
+          ["T", 0.3, 1, 1.2, 1.1, "#efece2"],
+          ["T", 0.7, 1, 1.2, 1.1, "#efece2"],
+          ["T", 0.9, 1, 1.2, 1.1, "#efece2"]
+        ],
+        "l-1": [
+          ["T", 0.08, 1, 1.2, 1.1, "#efece2"],
+          ["T", 0.29, 1, 1.2, 1.1, "#efece2"],
+          ["T", 0.5, 1, 1.2, 1.1, "#efece2"],
+          ["T", 0.71, 1, 1.2, 1.1, "#efece2"],
+          ["T", 0.92, 1, 1.2, 1.1, "#efece2"]
+        ],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2263, 5561.3, 1.3614, 11.2, 13, 2.9, 5.2],
+      "shape": "gable",
+      "wall": "#8a8273",
+      "roof": "#96948b",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#9a968c"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.08, 1, 1.2, 1.1, "#efece2"],
+          ["T", 0.5, 1, 1.2, 1.1, "#efece2"],
+          ["T", 0.92, 1, 1.2, 1.1, "#efece2"]
+        ],
+        "l-1": [
+          ["T", 0.08, 1, 1.2, 1.1, "#efece2"],
+          ["T", 0.5, 1, 1.2, 1.1, "#efece2"],
+          ["T", 0.92, 1, 1.2, 1.1, "#efece2"]
+        ],
+        "g1": [],
+        "g-1": [
+          ["L", 0.3, 0.05, 2.6, 2.4, "#6c6a5e"],
+          ["T", 0.75, 1, 1.2, 1.1, "#efece2"]
+        ],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2389.4, 5569.3, 0.6632, 5, 4, 2.3, 2.9],
+      "shape": "gable",
+      "wall": "#d6d2c6",
+      "roof": "#b9b6ac",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.3, 0.1, 0.9, 1.9, "#8a8a80"],
+          ["T", 0.7, 1, 0.9, 0.8, "#efece2"]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2269.6, 5547.3, -0.2618, 4.6, 2.8, 2, 2.5],
+      "shape": "lean",
+      "wall": "#857a68",
+      "roof": "#b9b6ac",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2317.4, 5545.3, 0.1745, 3.6, 2.4, 2, 2.4],
+      "shape": "lean",
+      "wall": "#857a68",
+      "roof": "#b9b6ac",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2325.5, 5543.4, -0.1047, 10, 1.8, 1.9, 2.2],
+      "shape": "lean",
+      "wall": "#857a68",
+      "roof": "#96948b",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2311.6, 5534.6, 1.3963, 4, 3, 2.1, 2.6],
+      "shape": "lean",
+      "wall": "#857a68",
+      "roof": "#b9b6ac",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [2368, 5597],
+          [2376, 5580.5],
+          [2386.5, 5560.5]
+        ],
+        "wire"
+      ],
+      [
+        [
+          [2370.5, 5537],
+          [2372, 5520],
+          [2374, 5504.8],
+          [2390, 5504.5]
+        ],
+        "wire"
+      ]
+    ]
+  }
+}
