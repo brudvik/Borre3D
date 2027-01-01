@@ -2,40 +2,75 @@
   "id": "BORRE-347",
   "title": "Langgrunnveien 20",
   "facts": [
-    "Huset ligger med langsiden mot Langgrunnveien, omtrent 12 × 8,5 m. Skyggen viser et høyt tak",
+    "Huset ligger med langsiden mot Langgrunnveien, omtrent 12 × 8,5 m",
+    "Veggene var av mørke, stående bord. Et langt takopplett vendte mot sør, og i østgavlen er det to vinduer oppe og et bredt nede",
+    "Foran huset mot sør lå det en terrasse. Et stort tre skjuler mye av huset på skråfotoet. På flyfotoet fra 1964 er det borte",
     "En bred innkjørsel går inn på hver side, og foran huset er det plen",
     "Bak huset går det et steingjerde eller en jordkant mot åkeren"
   ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Widerøes skråfoto BK 4087, Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ac89ce477165c12c7342786156e330b9: østgavl, tak, takopplett og høyde. Bildet er udatert, men eldre enn flyfotoet fra mai 1964, siden Tyriveien 4 ikke er bygd ennå",
     "Kartverkets adresseregister, høydedata og dagens kart: adresse, plass og høyde",
     "Hortenleksikon, «Langgrunn veien», Jan Ingar Hansen, https://hortenleksikon.min-sky.org/artikkel/langgrunn-veien"
   ],
   "missing": [
     "Når huset ble bygd, og hvem som bodde her i 1964",
-    "Vegger, farger, dører og vinduer er antatt. Ingen skråfoto vi har funnet viser huset"
+    "Veggene mot sør, vest og nord og vinduene i takopplettet er antatt"
   ],
   "basis": "map",
-  "colours": "Fargene på veggene er antatt. Takene er tegnet grå, siden flyfotoet er i svart-hvitt",
+  "colours": "Skråfotoet viser hvilke vegger som var lyse og mørke, men er i svart-hvitt. Selve fargene er antatt",
   "address": "Langgrunnveien 20",
   "property": "19/115",
   "buildings": [
     {
-      "box": [687.1, 982.2, 0.043, 12, 8.4, 5, 8.4],
+      "box": [687.1, 982.2, 0.043, 12, 8.4, 4.6, 7.9],
       "shape": "gable",
-      "wall": "#c6c6bf",
-      "roof": "#98948d",
+      "wall": "#75543f",
+      "roof": "#aeaaa1",
       "base": 24.36,
       "parts": {
         "plinth": 0.55,
         "plinthColour": "#b3aea4",
-        "chimneys": [[1.5, 0, "brick"]]
+        "chimneys": [[-2.8, -0.5, "white"]],
+        "wallKind": 1,
+        "dormers": [
+          {
+            "at": 0.6,
+            "width": 9.6,
+            "sill": 5.15,
+            "eave": 6.05,
+            "ridge": 7.7,
+            "shape": "lean",
+            "roofColour": "#c4c1b8",
+            "features": [
+              ["F", 0.15, 5.3, 1.1, 0.6],
+              ["F", 0.5, 5.3, 1.1, 0.6],
+              ["F", 0.85, 5.3, 1.1, 0.6]
+            ]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": 1.5,
+            "to": 6,
+            "out": 2,
+            "high": 0.5,
+            "low": 0.5,
+            "roof": "deck",
+            "parapet": "#6a4c39",
+            "wall": "#d3cfc4",
+            "kind": 5
+          }
+        ]
       },
       "walls": {
         "l1": [
-          ["F", 0.15, 1.4, 1.15, 1.3],
-          ["D", 0.5, 0.55, 0.95, 2.05],
-          ["F", 0.85, 1.4, 1.15, 1.3]
+          ["F", 0.12, 1.4, 1.15, 1.3],
+          ["D", 0.36, 0.55, 0.95, 2.05],
+          ["D", 0.66, 0.55, 0.9, 2.1],
+          ["G", 0.83, 1.3, 2, 1.35]
         ],
         "l-1": [
           ["G", 0.25, 1.4, 2.2, 1.35],
@@ -45,16 +80,15 @@
           ["K", 0.5, 0.12, 0.8, 0.4]
         ],
         "g1": [
-          ["F", 0.27, 1.4, 1.15, 1.3],
-          ["F", 0.73, 1.4, 1.15, 1.3],
-          ["F", 0.35, 3.75, 1, 1.15],
-          ["F", 0.65, 3.75, 1, 1.15]
+          ["F", 0.36, 4.15, 1.15, 1.05],
+          ["F", 0.65, 4.15, 1.15, 1.05],
+          ["G", 0.3, 1.35, 1.8, 1.2]
         ],
         "g-1": [
+          ["F", 0.36, 4.15, 1.15, 1.05],
+          ["F", 0.65, 4.15, 1.15, 1.05],
           ["F", 0.27, 1.4, 1.15, 1.3],
-          ["F", 0.73, 1.4, 1.15, 1.3],
-          ["F", 0.35, 3.75, 1, 1.15],
-          ["F", 0.65, 3.75, 1, 1.15]
+          ["F", 0.73, 1.4, 1.15, 1.3]
         ]
       }
     }
