@@ -19,7 +19,7 @@ import { raiseCurvedRamp } from './curved-ramps.js';
 import { buildBellFrame } from './belfries.js';
 import { buildGardenDetails } from './garden-details.js';
 import { sharedTile } from './house-types.js';
-import { buildHotbeds, buildTownGlasshouse } from './market-gardens.js';
+import { buildBasin, buildHotbeds, buildTownGlasshouse } from './market-gardens.js';
 import { stringPoleLine } from './pole-lines.js';
 import { TOWN } from './town-records.js';
 
@@ -206,6 +206,7 @@ export function buildTownGardens() {
     garden.curvedRamps?.forEach(raiseCurvedRamp);
     buildGardenDetails(garden);
     garden.hotbeds?.forEach(buildHotbeds);
+    garden.basins?.forEach(buildBasin);
     garden.glasshouses?.forEach(buildTownGlasshouse);
     hedges.push(...(garden.hedges ?? []));
   }

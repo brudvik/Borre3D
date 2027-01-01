@@ -1,5 +1,5 @@
 /**
- * @file What stands in the market gardens: long rows of hotbeds under glass, and greenhouses.
+ * @file What stands in the market gardens, long rows of hotbeds under glass and greenhouses, and basins for water.
  */
 import { createBuilder } from '../core/builder.js';
 import { whitePaint } from '../core/building-parts.js';
@@ -17,6 +17,12 @@ const FRAME_PANES = paint('#8fa39b', { side: 2 });
 
 /** Panes painted with chalk against the sun. */
 const CHALKED_PANES = paint('#e4e4dd', { side: 2 });
+
+/** The edge of a basin, and the still water in it. */
+const [BASIN_EDGE, BASIN_WATER] = [
+  paint('#b7b3a8', { roughness: 0.9 }),
+  paint('#2b3a38', { roughness: 0.06 }),
+];
 
 /** Width of a row of hotbeds and of one pane, in metres. */
 const [BED_WIDTH, PANE_LENGTH] = [1.5, 1];
@@ -68,3 +74,19 @@ export function buildHotbeds([x, y, angle, length, rows, cover]) {
  * @param {Array} glasshouse - the middle of both ends, the width, and the share of the roof that is whitewashed
  */
 export const buildTownGlasshouse = ([a, b, width, whitewashed]) => buildGlasshouse(a, b, width, whitewashed);
+
+/**
+ * Builds a basin in a garden: a low edge of masonry, with water inside.
+ *
+ * @param {Array} basin - x and y of the middle, angle, length, width, and how high the edge is above the ground
+ */
+export function buildBasin([x, y, angle, length, width, height]) {
+  const wall = 0.3;
+  const build = createBuilder(x, y, groundHeight(x, y), angle, sharedTile(x, y));
+  for (const e of [-1, 1]) {
+    build.box(length, height + 0.6, wall, BASIN_EDGE, 0, -0.6, (e * (width - wall)) / 2);
+    build.box(wall, height + 0.6, width - 2 * wall, BASIN_EDGE, (e * (length - wall)) / 2, -0.6, 0);
+  }
+  build.box(length - 2 * wall, 0.6, width - 2 * wall, BASIN_WATER, 0, height - 0.72, 0);
+  obstacles.push([x, y, angle, length / 2 + 0.2, width / 2 + 0.2]);
+}
