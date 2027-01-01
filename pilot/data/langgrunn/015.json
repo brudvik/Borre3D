@@ -3,14 +3,16 @@
   "title": "Lang lagerhall, Langgrunn",
   "facts": [
     "Hallen er 54 meter lang. I 1947 var taket mørkt i nord og lyst i sør, så den kan være bygd i to omganger",
+    "Nr. 9 på det tyske kartet over MAZA: verksted. Arsenalet skulle overhale og sette i stand kanoner for batteriene rundt Oslofjorden",
     "Hallen står ennå"
   ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, takform, skygger og vei",
     "Skråfoto fra Widerøe, 1947 (Nasjonalbiblioteket, falt i det fri): taket, pipene og rampen mot vest",
-    "Grunnflate fra dagens kart (© OpenStreetMap contributors)"
+    "Grunnflate fra dagens kart (© OpenStreetMap contributors)",
+    "Borreminne 2005, s. 37–42: Egil Bexrud, «MAZA», med tysk kart over anlegget og nøkkel til det (borreminne.com/article/287)"
   ],
-  "missing": ["Hva som ble lagret her", "Veggene er antatt"],
+  "missing": ["Hva hallen ble brukt til i 1964", "Veggene er antatt"],
   "basis": "photo",
   "colours": "Lyse vegger er antatt. Taket er grått",
   "buildings": [
