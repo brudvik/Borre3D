@@ -1,0 +1,111 @@
+{
+  "id": "HORTEN-491",
+  "title": "Halvdan Svartes gate 30, vinrødt hus med rødt gjerde",
+  "facts": [
+    "Vinrødt trehus med rødt tak, halvvalm i begge ender og hvit grunnmur",
+    "Et langt, rødt gjerde sto mot veien, og en klippet hekk langs grensen mot øst",
+    "Målt i fotoene er huset omtrent 8,1 x 7,5 m, og mønet ligger 8,1 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002491",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Halvdan Svartes gate 30A",
+  "property": "20/135",
+  "buildings": [
+    {
+      "box": [1120.0, 2093.3, 0.958, 8.1, 7.5, 3.39, 8.11],
+      "shape": "gable",
+      "wall": "#5f1f3e",
+      "roof": "#a48979",
+      "parts": {
+        "plinth": 0.8,
+        "dormers": [
+          {
+            "at": 0.35,
+            "width": 4.9,
+            "sill": 4.06,
+            "eave": 4.88,
+            "ridge": 7.86,
+            "shape": "lean",
+            "features": [
+              ["F", 0.16, 4.16, 1.56, 0.65],
+              ["F", 0.7, 4.25, 1.53, 0.66]
+            ]
+          }
+        ],
+        "chimneys": [[-0.66, 0.0, "dark"]],
+        "halfHip": 0.38,
+        "plinthColour": "#e6e2d6"
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.276, 1.34, 1.97, 1.44],
+          ["S", 0.735, 1.49, 1.5, 1.38]
+        ],
+        "l-1": [
+          ["G", 0.724, 1.34, 1.97, 1.44],
+          ["S", 0.265, 1.49, 1.5, 1.38],
+          ["D", 0.5, 0.25, 0.95, 2.05]
+        ],
+        "g-1": [
+          ["T", 0.278, 3.45, 1.74, 2.36],
+          ["k", 0.68, 1.82, 1.7, 1.36]
+        ],
+        "g1": [
+          ["T", 0.722, 3.45, 1.74, 2.36],
+          ["k", 0.32, 1.82, 1.7, 1.36]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["spruce", 1106.3, 2095.2, 4],
+      ["appleInBloom", 1119.5, 2079.1, 4.5],
+      ["appleInBloom", 1128.4, 2081.9, 5],
+      ["spruce", 1135.4, 2087.5, 7],
+      ["broadleaf", 1110.1, 2114.1, 4]
+    ],
+    "clear": [
+      [
+        [1103.0, 2076.3],
+        [1137.0, 2076.3],
+        [1137.0, 2110.3],
+        [1103.0, 2110.3]
+      ]
+    ],
+    "fences": [
+      [
+        [
+          [1100.8, 2096.8],
+          [1104.4, 2105.0],
+          [1107.9, 2115.2]
+        ],
+        "boards",
+        1,
+        null,
+        "#83333c"
+      ]
+    ],
+    "hedges": [
+      [
+        [
+          [1111.5, 2111.2],
+          [1123.3, 2101.9]
+        ],
+        1.5,
+        1.4
+      ]
+    ]
+  },
+  "replaces": [[1116.2, 2096.6]]
+}
