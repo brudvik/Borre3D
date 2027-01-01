@@ -1,0 +1,60 @@
+{
+  "id": "KARLJOHANSVERN-050",
+  "title": "Flytedokkene, med en fregatt under utrustning",
+  "facts": [
+    "To flytedokker lå i vannet nord for kaia. Den vestlige var tom på flyfotoet. Rekkene av klosser til å sette kjølen på er lette å se",
+    "I den nordlige ligger et slankt skip på nær 100 meter. Det var trolig KNM «Oslo», den første av fem fregatter bygd på Horten",
+    "«Oslo» gikk av stabelen 17. januar 1964 og ble overtatt av Marinen 29. januar 1966. Hun er 96,6 meter lang og 11,2 meter bred",
+    "Flytedokker fylles med vann og synker. Når skipet er på plass, pumpes de tomme og løfter det opp"
+  ],
+  "sources": [
+    "Hortenleksikon, «Oslo, fregatt, Oslo-klasse» (https://hortenleksikon.min-sky.org/artikkel/0384-oslo-fregatt-oslo-klasse-5-stk): målene og datoene",
+    "Hans Gunnar Stamsø, «Skipsbygging på Horten gjennom 150 år», 1968, s. 299–305 (https://urn.nb.no/URN:NBN:no-nb_digibok_2012100106077)",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute"
+  ],
+  "missing": [
+    "Om skipet i dokka virkelig er «Oslo». Ingen kilde sier hvor hun lå den dagen",
+    "Hvor dokkene kom fra, og hvor høye sidene var",
+    "Fargene"
+  ],
+  "basis": "photo",
+  "colours": "Grått stål og rødbrun grunning. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [1503.8, 5157.5, 1.6755, 91.5, 30, 5, 9.7],
+      "shape": "flat",
+      "wall": "#6c7474",
+      "roof": "#7f7a70",
+      "isBare": true,
+      "drawn": true,
+      "parts": {
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [1585, 5187, 0.5149, 92, 23, 5, 9],
+      "shape": "flat",
+      "wall": "#6c7474",
+      "roof": "#5f6769",
+      "isBare": true,
+      "drawn": true,
+      "parts": {
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    }
+  ]
+}
