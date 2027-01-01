@@ -7,7 +7,8 @@
     "På flyfotoet fra mai 1964 ligger det nesten 60 båter langs moloene, mest snekker og robåter. De er fortøyd i moloen og i en line mellom staker ute i bassenget",
     "På grusplassen sto en blågrå svingkran på betongkloss, en mindre vinsj og en slipp med skinner ned i vannet",
     "Det mørkebrune båthuset har rødt tegltak. Ved siden av ligger et lavt skur med drivhus inntil veggen, og midt på plassen en bitteliten, hvit bod",
-    "Barna på Steinsnes lærte å svømme her, og stupte fra den ytterste stolpen på moloen. Før krigen sto det en bensinpumpe og en kiosk her, «Guttulsrød»"
+    "Barna på Steinsnes lærte å svømme her, og stupte fra den ytterste stolpen på moloen. Før krigen sto det en bensinpumpe og en kiosk her, «Guttulsrød»",
+    "Et lite uthus med hvitt tak i hagen sør for havna er nytt siden 1960. Der fotoet fra 1960 viser et brunt skur blant frukttrærne, viser flyfotoet fra 1964 et hvitt"
   ],
   "sources": [
     "Borreminne 1992 s. 72–76, Reidar F. Ringard: «Steinsnesminne», https://www.borreminne.com/article/79-steinsnesminne-oppvekst-i-en-kommunal-utkant",
@@ -75,6 +76,19 @@
       "walls": {
         "g1": [["D", 0.5, 0.08, 0.65, 1.45]]
       }
+    },
+    {
+      "box": [1564.3, 2031.5, 1.2, 5.4, 3.9, 2.1, 2.5],
+      "shape": "flat",
+      "wall": "#dcd8cc",
+      "roof": "#d2cfc5",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {},
+      "from": "1964-05-18"
     }
   ],
   "garden": {
