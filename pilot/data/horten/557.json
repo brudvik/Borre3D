@@ -1,0 +1,70 @@
+{
+  "id": "HORTEN-557",
+  "title": "Parkveien 29, nytt, gult hus med grått tak",
+  "facts": [
+    "Lavt, gult hus med lysegrått tak og brun dør. Inngangspartiet ligger litt inntrukket under taket",
+    "Huset var nytt i 1960. Det lå jordhauger rundt, og et hvitt redskapshus sto ved veien",
+    "En blå bil sto parkert i gata",
+    "Målt i fotoene er huset omtrent 12,9 x 7,7 m, og mønet ligger 5,8 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002489",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Parkveien 29",
+  "property": "19/187",
+  "buildings": [
+    {
+      "box": [1150.7, 1778.2, 0.983, 12.9, 7.7, 3.03, 5.76],
+      "shape": "gable",
+      "wall": "#c6af82",
+      "roof": "#b3aa9c",
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [[-2.79, 0.0, "brick"]],
+        "plinthColour": "#dcd8cc"
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.184, 1.56, 1.24, 1.34, "#3f3a36"],
+          ["F", 0.396, 1.8, 1.05, 1.1, "#3f3a36"],
+          ["D", 0.701, 0.85, 0.99, 1.7, "#8a5a32"],
+          ["K", 0.184, -0.01, 0.83, 0.3],
+          ["K", 0.428, 0.08, 0.87, 0.3]
+        ],
+        "l-1": [
+          ["F", 0.816, 1.56, 1.24, 1.34, "#3f3a36"],
+          ["F", 0.604, 1.8, 1.05, 1.1, "#3f3a36"],
+          ["K", 0.816, -0.01, 0.83, 0.3],
+          ["K", 0.572, 0.08, 0.87, 0.3]
+        ],
+        "g-1": [["F", 0.293, 1.65, 1.25, 1.5]],
+        "g1": [["F", 0.707, 1.65, 1.25, 1.5]]
+      }
+    },
+    {
+      "box": [1163.4, 1759.1, 0.983, 3.6, 2.2, 2, 2.2],
+      "shape": "flat",
+      "wall": "#e9e6db",
+      "roof": "#cfccc0",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {}
+    }
+  ],
+  "garden": {
+    "isNew": true
+  },
+  "replaces": [[1152.5, 1779.1]]
+}
