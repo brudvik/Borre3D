@@ -1,0 +1,122 @@
+{
+  "id": "HORTEN-538",
+  "title": "Halvdan Svartes gate 63, kremgul villa med klippede hekker",
+  "facts": [
+    "Kremgul villa med grått, halvvalmet skifertak, balkong over et utbygg og gulbrune vinduer",
+    "Lave, klippede hekker ligger som en ring rundt huset, innenfor en støpt gang",
+    "Målt i fotoene er huset omtrent 8,4 x 8,8 m, og mønet ligger 7,8 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002538",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Halvdan Svartes gate 63",
+  "property": "20/113",
+  "buildings": [
+    {
+      "box": [947.3, 1794.1, 1.449, 8.4, 8.8, 4.12, 7.8],
+      "shape": "gable",
+      "wall": "#cccfb6",
+      "roof": "#8a8a84",
+      "parts": {
+        "plinth": 0.5,
+        "dormers": [
+          {
+            "at": -1.24,
+            "width": 2.09,
+            "sill": 4.09,
+            "eave": 5.77,
+            "ridge": 7.55,
+            "shape": "lean",
+            "features": [["D", 0.37, 4.15, 0.88, 0.94]]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -4.13,
+            "to": 0.2,
+            "out": 2.08,
+            "high": 2.38,
+            "low": 2.38,
+            "roof": "deck",
+            "features": [["T", 0.55, 1.11, 1.86, 1.1, "#b08a4a"]]
+          }
+        ],
+        "halfHip": 0.3,
+        "plinthColour": "#8d8880",
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["G", 0.722, 1.28, 1.76, 1.32, "#b08a4a"]],
+        "l-1": [["G", 0.278, 1.28, 1.76, 1.32, "#b08a4a"]],
+        "g-1": [
+          ["T", 0.467, 3.6, 2.03, 2.47],
+          ["T", 0.626, 0.5, 2.36, 2.59]
+        ],
+        "g1": [
+          ["T", 0.533, 3.6, 2.03, 2.47],
+          ["T", 0.374, 0.5, 2.36, 2.59]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["birch", 930.4, 1796.4, 6],
+      ["broadleaf", 926.5, 1806.4, 7],
+      ["appleInBloom", 960.2, 1788.3, 4.5],
+      ["appleInBloom", 963.9, 1790.2, 5],
+      ["appleInBloom", 957.8, 1777.2, 4],
+      ["appleInBloom", 949.9, 1807.0, 5]
+    ],
+    "clear": [
+      [
+        [930.3, 1777.1],
+        [964.3, 1777.1],
+        [964.3, 1811.1],
+        [930.3, 1811.1]
+      ]
+    ],
+    "hedges": [
+      [
+        [
+          [941.6, 1788.8],
+          [947.3, 1787.1]
+        ],
+        0.7,
+        0.9
+      ],
+      [
+        [
+          [948.8, 1786.4],
+          [952.3, 1785.6],
+          [954.8, 1786.6]
+        ],
+        0.7,
+        0.9
+      ],
+      [
+        [
+          [955.4, 1791.6],
+          [955.8, 1797.4],
+          [952.6, 1798.8]
+        ],
+        0.7,
+        0.9
+      ]
+    ]
+  },
+  "replaces": [
+    [947.4, 1794.1],
+    [936.0, 1803.5]
+  ]
+}
