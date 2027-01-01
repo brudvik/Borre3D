@@ -9,6 +9,7 @@
     "Resultatene ble skrevet på en slitt krittavle i et dypt vindu mot sør. Der satt også tidtakeren med armbåndsur og sterk stemme",
     "15. juli 1958 var kongen i byen til 100-årsjubileet, og festen sluttet her",
     "Tilbygget mot nord kom i 1955",
+    "Det lave, hvite tilbygget har trapp og glassdører, ei luke ved inngangen og en lang rekke vinduer. Bak det ligger en gymnastikksal av tegl med vinduene høyt på veggen",
     "Du kan gå inn, og opp på galleriet"
   ],
   "sources": [
@@ -18,6 +19,7 @@
     "Borreminne 1995, s. 24–26, «Europa-uken 1914 i Horten» (https://www.borreminne.com/article/122-europa-uken-1914-i-horten): galleriet og trærne",
     "Landsverneplan for Forsvaret, Karljohansvern (https://lovdata.no/dokument/LF/forskrift/2006-05-31-588): hva husene ble brukt til, og byggeår",
     "Foto fra 2008 av Jensens (Wikimedia Commons, falt i det fri): vestgavlen og sørsiden",
+    "Foto fra 1973 på Facebook-siden «Horten Før og Nå» (https://www.facebook.com/hortenforogna), brukt med tillatelse: tilbygget sett fra vest",
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
     "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder"
   ],
@@ -26,6 +28,7 @@
     "Hvor galleriet og trappa var. De er tegnet over inngangen",
     "Fargene inne, og hvilke apparater som sto der",
     "Østgavlen og nordsiden. De er tegnet lik dem vi har bilde av",
+    "Tilbygget sett fra øst og nord, og fargene på det. Bildet fra 1973 er i svart og hvitt",
     "Om det ble tent i vinduene om kvelden"
   ],
   "basis": "photo",
@@ -52,7 +55,7 @@
     {
       "box": [2239.7, 4989, -0.0436, 7, 21.6, 3.4, 3.7],
       "shape": "flat",
-      "wall": "#a07a66",
+      "wall": "#e9e7df",
       "roof": "#b9b5a8",
       "isBare": true,
       "isOutbuilding": true,
@@ -69,20 +72,15 @@
         "l1": [],
         "l-1": [],
         "g1": [],
-        "g-1": [
-          ["G", 0.15, 1.2, 1.6, 1.3, "#efece2"],
-          ["G", 0.383, 1.2, 1.6, 1.3, "#efece2"],
-          ["G", 0.617, 1.2, 1.6, 1.3, "#efece2"],
-          ["G", 0.85, 1.2, 1.6, 1.3, "#efece2"],
-          ["X", 0.5, 0.05, 1.1, 2.1, "#dcd8cc"]
-        ],
+        "g-1": [],
         "trim": "#eceae0"
-      }
+      },
+      "drawn": true
     },
     {
       "box": [2249.5, 4987, -0.0436, 13, 17.6, 4.2, 4.5],
       "shape": "flat",
-      "wall": "#a07a66",
+      "wall": "#8f6a58",
       "roof": "#b9b5a8",
       "isBare": true,
       "isOutbuilding": true,
@@ -111,7 +109,7 @@
     {
       "box": [2251.3, 5008, 1.5237, 26, 15, 5, 7.7],
       "shape": "gable",
-      "wall": "#a07a66",
+      "wall": "#8f6a58",
       "roof": "#a86a55",
       "isBare": true,
       "isOutbuilding": true,
@@ -119,32 +117,25 @@
         "chimneys": [],
         "wallKind": 6,
         "plainGables": true,
-        "gableColour": "#a07a66"
+        "gableColour": "#8f6a58"
       },
       "walls": {
         "l1": [
-          ["G", 0.08, 1.3, 1.7, 1.9, "#efece2"],
-          ["G", 0.22, 1.3, 1.7, 1.9, "#efece2"],
-          ["G", 0.36, 1.3, 1.7, 1.9, "#efece2"],
-          ["G", 0.5, 1.3, 1.7, 1.9, "#efece2"],
-          ["G", 0.64, 1.3, 1.7, 1.9, "#efece2"],
-          ["G", 0.78, 1.3, 1.7, 1.9, "#efece2"],
-          ["G", 0.92, 1.3, 1.7, 1.9, "#efece2"]
+          ["F", 0.1, 3.3, 2.3, 0.95, "#efece2"],
+          ["F", 0.26, 3.3, 2.3, 0.95, "#efece2"],
+          ["F", 0.42, 3.3, 2.3, 0.95, "#efece2"],
+          ["F", 0.58, 3.3, 2.3, 0.95, "#efece2"],
+          ["F", 0.74, 3.3, 2.3, 0.95, "#efece2"],
+          ["F", 0.9, 3.3, 2.3, 0.95, "#efece2"]
         ],
         "l-1": [
-          ["G", 0.08, 1.3, 1.7, 1.9, "#efece2"],
-          ["G", 0.22, 1.3, 1.7, 1.9, "#efece2"],
-          ["G", 0.36, 1.3, 1.7, 1.9, "#efece2"],
-          ["G", 0.5, 1.3, 1.7, 1.9, "#efece2"],
-          ["G", 0.64, 1.3, 1.7, 1.9, "#efece2"],
-          ["G", 0.78, 1.3, 1.7, 1.9, "#efece2"],
-          ["G", 0.92, 1.3, 1.7, 1.9, "#efece2"]
+          ["F", 0.9, 3.3, 2.3, 0.95, "#efece2"],
+          ["F", 0.746, 3.3, 2.3, 0.95, "#efece2"],
+          ["F", 0.592, 3.3, 2.3, 0.95, "#efece2"],
+          ["F", 0.438, 3.3, 2.3, 0.95, "#efece2"],
+          ["F", 0.285, 3.3, 2.3, 0.95, "#efece2"]
         ],
-        "g1": [
-          ["G", 0.2, 1.3, 1.7, 1.9, "#efece2"],
-          ["G", 0.5, 1.3, 1.7, 1.9, "#efece2"],
-          ["G", 0.8, 1.3, 1.7, 1.9, "#efece2"]
-        ],
+        "g1": [],
         "g-1": [],
         "trim": "#eceae0"
       }
