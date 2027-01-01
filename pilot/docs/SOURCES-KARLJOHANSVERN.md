@@ -55,6 +55,16 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
   were, the place of the saluting guns, and that all rooms were empty.
 - The pit for the moat is cut out of the ground in `src/ground/build-ground.js`, and the visitor is kept from its edge.
 
+## The barracks (KARLJOHANSVERN-003 – 008)
+
+- The outlines are from the map of today, compared with the aerial photo. The fire walls, the chimneys and the houses in the
+  yards are measured in the photo. The colours, the number of windows between the doors, the cornice and the steps are from
+  Widerøe 176046 from 1967. The windows with four by five panes are from photos of 2007–08 (Jensens, Commons, public domain).
+- The years are from the protection plan of the Armed Forces; Hortenleksikon and Borreminne 2016, pp. 46–50, tell of the life
+  there and of the water closets in the wings from 1949.
+- Assumed: on which wall the plate from 1829 hangs, the doors of the sheds, the windows of the wash-houses, and where the
+  doors towards the yards are.
+
 ## The docks
 
 - **The large dock** was begun in the autumn of 1959 and was in use in the spring of 1962. It measures about 231 by 36 m in

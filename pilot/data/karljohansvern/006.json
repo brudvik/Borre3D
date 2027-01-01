@@ -1,0 +1,38 @@
+{
+  "id": "KARLJOHANSVERN-006",
+  "title": "Brakke D, boliger for marinens folk",
+  "facts": [
+    "Bygd 1843 av teglstein med puss, etter tegninger av Benoni d’Aubert. Stilen er empire",
+    "Over en av dørene er det en rød plate med kongens merke og årstallet 1841. I en del av brakke D var det kontorer",
+    "Planen var femten slike kvartaler med 48 leiligheter i hvert. Bare to ble bygd: A og B med tun imellom, og C og D",
+    "Huset har kjeller, to etasjer og loft. Rommene er 3,5 meter høye. I endene bodde offiserene, og der er veggen grå med fuger som kvaderstein",
+    "De minste leilighetene var en gang på 16 kvadratmeter. I 1964 bodde familier fra marinen her",
+    "Fra 1949 fikk barakkene tilbygg med vannklosett mot tunet. Før gikk folk til utedo"
+  ],
+  "sources": [
+    "Landsverneplan for Forsvaret, Karljohansvern: byggeår og rekkefølge",
+    "Hortenleksikon, «Barakkene på Karljohansvern» (https://hortenleksikon.min-sky.org/artikkel/barakkene)",
+    "Borreminne 2016, s. 46–50, «Brakkeliv» (https://www.borreminne.com/article/454-brakkeliv-minner-fra-karljohansvern-1940-1950-ara): livet i brakkene og toalettene fra 1949",
+    "Borreminne 2018, «Marinebyen Horten» (https://www.borreminne.com/article/494-marinebyen-horten)",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene, skorsteinene og tunet",
+    "Skråfoto i farger fra Widerøe, 8. juni 1967 (Nasjonalbiblioteket, falt i det fri), nr. 176046: fargene, vinduene, trappene og tunet",
+    "Foto fra 2007 og 2008 av Jensens (Wikimedia Commons, falt i det fri): vinduene, pussen og dørene",
+    "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder"
+  ],
+  "missing": [
+    "Hvor mange leiligheter det var i 1964, og hvordan de var delt",
+    "Fargen på dørene. Den er tatt fra fargebildet, der de er mørke",
+    "Hvilken vegg platen sitter på"
+  ],
+  "basis": "drawn",
+  "colours": "Grå ender, gråhvit vegg mot gaten, gulhvit mot tunet og rød tegl, som på fargebildet fra 1967",
+  "buildings": [
+    {
+      "box": [2264.6499999999996, 4908.5, 1.5359, 66.9, 12.6, 7.6, 12.6],
+      "shape": "hip",
+      "wall": "#d2d1c8",
+      "roof": "#94553f",
+      "drawn": true
+    }
+  ]
+}
