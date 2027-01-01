@@ -1,0 +1,61 @@
+{
+  "id": "GRANLY-090",
+  "title": "Harald Hårfagres vei 11, nytt hus med rund innkjørsel",
+  "facts": [
+    "I juli 1960 var dette åpent jorde. På flyfotoet fra 18. mai 1964 står huset her. En gangvei går i stor bue fra gata og rundt plenen"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002605_HULL1",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Akkurat når huset ble bygd",
+    "Vegger, vinduer og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Harald Hårfagres vei 11",
+  "property": "20/362",
+  "buildings": [
+    {
+      "box": [565.9, 1259.6, 1.65, 12.6, 8.4, 4.2, 6.8],
+      "shape": "gable",
+      "wall": "#c9a045",
+      "roof": "#a6a49b",
+      "parts": {
+        "plinth": 0.7,
+        "chimneys": [
+          [-0.8, -0.1, "brick"],
+          [2, -0.2, "zinc"]
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.2, 1.2, 1.8, 1.35],
+          ["F", 0.62, 1.35, 1.15, 1.25],
+          ["F", 0.86, 1.35, 1.15, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["D", 0.5, 0.5, 0.95, 2.05, "#7a5632"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ]
+      },
+      "from": "1964-05-18"
+    }
+  ]
+}
