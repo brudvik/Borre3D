@@ -14,6 +14,7 @@ import { slopeAlong } from '../outdoors/fences.js';
 import { createRandom } from '../core/random.js';
 import { STONE } from '../shading/masonry.js';
 import { buildHedges, createHedgeMaterial } from '../vegetation/hedges.js';
+import { raiseBarnRamp } from './barn-ramps.js';
 import { buildBellFrame } from './belfries.js';
 import { buildGardenDetails } from './garden-details.js';
 import { sharedTile } from './house-types.js';
@@ -200,6 +201,7 @@ export function buildTownGardens() {
     garden.pumps?.forEach(setUpPump);
     if (garden.cars) standCars(garden.cars, sharedTile(...garden.cars[0]));
     garden.bellFrames?.forEach(buildBellFrame);
+    garden.barnRamps?.forEach(raiseBarnRamp);
     buildGardenDetails(garden);
     garden.hotbeds?.forEach(buildHotbeds);
     garden.glasshouses?.forEach(buildTownGlasshouse);
