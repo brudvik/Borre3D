@@ -1,0 +1,103 @@
+{
+  "id": "HORTEN-490",
+  "title": "Halvdan Svartes gate 32, hvitt hus med lang takark",
+  "facts": [
+    "Hvitt trehus med lyst tak og en bred ark i nesten hele langsidens lengde",
+    "Huset har en lav fløy med eget tak mot øst",
+    "Målt i fotoene er huset omtrent 9,0 x 7,1 m, og mønet ligger 8,7 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002491",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Halvdan Svartes gate 32",
+  "property": "20/127",
+  "buildings": [
+    {
+      "box": [1104.4, 2073.1, 1.092, 9.0, 7.1, 4.09, 8.65],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#998c80",
+      "parts": {
+        "plinth": 0.8,
+        "dormers": [
+          {
+            "at": 0.06,
+            "width": 5.46,
+            "sill": 4.16,
+            "eave": 5.93,
+            "ridge": 8.4,
+            "shape": "lean",
+            "features": [
+              ["T", 0.28, 4.73, 1.24, 0.94],
+              ["T", 0.72, 4.75, 1.21, 1.01]
+            ]
+          }
+        ],
+        "chimneys": [[0.08, 0.0, "dark"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -1.2,
+            "to": 2.2,
+            "out": 2.2,
+            "high": 2.5,
+            "low": 2.1,
+            "features": [["k", 0.5, 1.2, 0.5, 0.5]]
+          }
+        ],
+        "plinthColour": "#7d7a74"
+      },
+      "walls": {
+        "l1": [
+          ["S", 0.276, 1.6, 1.49, 1.42],
+          ["S", 0.712, 1.63, 1.43, 1.37],
+          ["K", 0.276, 0.04, 1.12, 0.27]
+        ],
+        "l-1": [
+          ["S", 0.724, 1.6, 1.49, 1.42],
+          ["S", 0.288, 1.63, 1.43, 1.37],
+          ["K", 0.724, 0.04, 1.12, 0.27]
+        ],
+        "g-1": [
+          ["T", 0.343, 4.38, 1.23, 1.83],
+          ["T", 0.705, 4.11, 1.51, 2.1],
+          ["T", 0.372, 1.39, 1.24, 2.05],
+          ["T", 0.696, 1.18, 1.52, 2.26]
+        ],
+        "g1": [
+          ["T", 0.657, 4.38, 1.23, 1.83],
+          ["T", 0.295, 4.11, 1.51, 2.1],
+          ["T", 0.628, 1.39, 1.24, 2.05],
+          ["T", 0.304, 1.18, 1.52, 2.26]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["conifer", 1108.2, 2060.3, 6],
+      ["appleInBloom", 1114.9, 2066.3, 4],
+      ["broadleaf", 1111.0, 2081.9, 4.5],
+      ["broadleaf", 1115.4, 2073.7, 3.5],
+      ["spruce", 1102.5, 2093.4, 6]
+    ],
+    "clear": [
+      [
+        [1087.4, 2056.1],
+        [1121.4, 2056.1],
+        [1121.4, 2090.1],
+        [1087.4, 2090.1]
+      ]
+    ]
+  },
+  "replaces": [[1103.7, 2078.7]]
+}
