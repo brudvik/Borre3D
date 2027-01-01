@@ -1,0 +1,78 @@
+{
+  "id": "HORTEN-600",
+  "title": "Parkveien 28, nytt vinkelhus",
+  "from": "1964-05-18",
+  "facts": [
+    "Her var det bare gress på fotoet fra 1960",
+    "I flyfotoet fra 1964 står huset ferdig, i vinkel, med garasjedelen mot Parkveien",
+    "Målt i flyfotoet er huset omtrent 12,0 x 7,6 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002489: tomta før huset kom",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Akkurat når huset ble bygd. Datoen på kortet er dagen for flyfotoet, som er det første som viser det",
+    "Vegger, vinduer, farger og høyder. Bare taket sees på flyfotoet, resten er antatt etter nabohusene"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Parkveien 28",
+  "property": "19/226",
+  "buildings": [
+    {
+      "box": [1209.8, 1783.8, 1.011, 12, 7.6, 3.3, 5.3],
+      "shape": "gable",
+      "wall": "#e0c98a",
+      "roof": "#8a8884",
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[0.8, -0.3, "brick"]],
+        "boarded": true
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.24, 1.0, 2.2, 1.35],
+          ["F", 0.56, 1.15, 1.15, 1.2],
+          ["F", 0.84, 1.15, 1.15, 1.2]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.15, 1.1, 1.2],
+          ["D", 0.5, 0.25, 0.95, 2.05],
+          ["F", 0.8, 1.15, 1.1, 1.2]
+        ],
+        "g1": [
+          ["F", 0.3, 1.15, 1.1, 1.2],
+          ["F", 0.72, 1.15, 1.1, 1.2]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.15, 1.1, 1.2],
+          ["F", 0.72, 1.15, 1.1, 1.2]
+        ]
+      }
+    },
+    {
+      "box": [1205.3, 1789.4, -2.131, 6, 5.5, 2.5, 2.8],
+      "shape": "flat",
+      "wall": "#e0c98a",
+      "roof": "#c3c0b4",
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {
+        "g-1": [["L", 0.5, 0.1, 2.4, 2]]
+      }
+    }
+  ],
+  "garden": {
+    "isNew": true
+  },
+  "replaces": [
+    [1207.9, 1784.9],
+    [1164.4, 1774.0],
+    [1209.7, 1754.6]
+  ]
+}
