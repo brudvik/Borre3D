@@ -44,6 +44,7 @@ export const LANDS = [
   'solhoiden',
   'apenes',
   'langgrunn',
+  'birkely',
   'steinsnes',
   'karljohansvern',
   'islands',

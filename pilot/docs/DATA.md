@@ -201,6 +201,12 @@ today and `pipeline/config/skoppum-north.json`. There, `northLine` is the main l
 `scene.json` begins, and `unknownRailLevels` where a passage below the railway breaks the embankment. Run it again after
 the step `skoppum`, and after a change in `data/skoppum` that adds, moves or removes a building here.
 
+## birkely-land.json
+
+The land around the cottages by Birkelyveien, between the road to Horten and the sea, made by the step `birkely` from the
+aerial photo of 1964, the laser heights of today and `pipeline/config/birkely.json`. The keys are those of
+`langgrunn-land.json`. Run it again after a change in `data/borre` that adds, moves or removes one of the cottages.
+
 ## langgrunn-land.json
 
 The land around the seamen's school at Langgrunn, made by the step `langgrunn` from the aerial photo of 1964, the laser

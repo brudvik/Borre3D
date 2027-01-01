@@ -18,6 +18,7 @@ import { buildTorpedoBoatHall } from './vealos/torpedo-boat-hall.js';
 import { buildBoatSlip } from './vealos/boat-slip.js';
 import { buildNorskeLove } from './norske-love/norske-love.js';
 import { buildYardStores } from './vealos/yard-stores.js';
+import { buildBridgeStumps } from './bridge-stumps.js';
 
 /**
  * Builds it.
@@ -40,4 +41,5 @@ export function buildIslands() {
   buildBoatSlip();
   buildNorskeLove();
   buildYardStores();
+  buildBridgeStumps();
 }

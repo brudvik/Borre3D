@@ -30,6 +30,8 @@ const NAVY_PIERS = [
   // the two landings in the north, towards Breiangen
   [1437.4, 7475.4, 1423.6, 7497.8, 1.3, 1.5],
   [1461, 7485.2, 1460.2, 7492.6, 1.4, 1.5],
+  // the one on the mainland south of Løvøya; who owned it is not known
+  [-523.6, 6954.6, -499.2, 6968, 4.3, 1.7],
 ];
 
 /** Bundles of piles at the corners of the quays. */
