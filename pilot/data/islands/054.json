@@ -1,0 +1,111 @@
+{
+  "id": "OYENE-054",
+  "title": "Skurene ved kaia",
+  "facts": [
+    "Et gulbrunt skur med lys dør sto ved stranda, og et lite vakthus der kaia begynner",
+    "Et lite, hvitt hus lå litt lenger opp i bakken",
+    "Øya hørte til marinen og var stengt for folk flest. Her ble det lagret ammunisjon og arbeidet med sprengstoff"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "Skråfoto i farger fra Widerøe, 8. juni 1967 (Nasjonalbiblioteket, falt i det fri), nr. 176046: fargene, sett langt borte",
+    "Wikipedia, «Mellomøya» (https://no.wikipedia.org/wiki/Mellom%C3%B8ya)"
+  ],
+  "missing": [
+    "Hva huset ble brukt til i 1964, og når det ble bygd",
+    "Vinduene og dørene. Flyfotoet viser bare taket"
+  ],
+  "basis": "photo",
+  "colours": "Gulbrunt og hvitt treverk, som på fotografiet fra 1967",
+  "buildings": [
+    {
+      "box": [542.2, 6384, -1.4486, 8.4, 4.4, 2.5, 3.3],
+      "shape": "gable",
+      "wall": "#b98a45",
+      "roof": "#85867f",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "roofKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [["T", 0.5, 1.9, 0.9, 0.8, "#e2ddd0"]],
+        "l-1": [["T", 0.5, 1.9, 0.9, 0.8, "#e2ddd0"]],
+        "g1": [],
+        "g-1": [["L", 0.5, 0.05, 1.848, 2.25, "#eee9dc"]],
+        "trim": "#e2ddd0"
+      }
+    },
+    {
+      "box": [550.4, 6397.4, -1.4835, 8.4, 4.6, 2.5, 2.9],
+      "shape": "lean",
+      "wall": "#b98a45",
+      "roof": "#85867f",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "roofKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [["T", 0.5, 1.9, 0.9, 0.8, "#eee9dc"]],
+        "l-1": [["T", 0.5, 1.9, 0.9, 0.8, "#eee9dc"]],
+        "g1": [],
+        "g-1": [["L", 0.5, 0.05, 1.9319999999999997, 2.25, "#4a2722"]],
+        "trim": "#eee9dc"
+      }
+    },
+    {
+      "box": [555, 6431.6, 0.2793, 7, 5.4, 2.5, 3.6],
+      "shape": "gable",
+      "wall": "#e9e5d8",
+      "roof": "#85867f",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "roofKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [["T", 0.5, 1.9, 0.9, 0.8, "#e2ddd0"]],
+        "l-1": [["T", 0.5, 1.9, 0.9, 0.8, "#e2ddd0"]],
+        "g1": [["L", 0.5, 0.05, 2.2680000000000002, 2.25, "#6a5a48"]],
+        "g-1": [],
+        "trim": "#e2ddd0"
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [536.2, 6390.5],
+        [537.9, 6376.2],
+        [548.2, 6377.5],
+        [546.5, 6391.8]
+      ],
+      [
+        [544.5, 6404.1],
+        [545.7, 6389.8],
+        [556.3, 6390.7],
+        [555.1, 6405.0]
+      ],
+      [
+        [550.3, 6424.3],
+        [562.8, 6427.9],
+        [559.7, 6438.9],
+        [547.2, 6435.3]
+      ]
+    ]
+  }
+}
