@@ -1,0 +1,73 @@
+{
+  "id": "HORTEN-512",
+  "title": "Foldenveien 9, nytt hus med brun gavl",
+  "facts": [
+    "Lavt hus med bredt, mørkt tak. Gavlen er brun øverst og hvit nederst, og sidene er blå",
+    "Huset var nesten nytt i 1960: det lå ennå stein og planker rundt det",
+    "Målt i fotoene er huset omtrent 10,2 x 13,2 m, og mønet ligger 5,7 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002493",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Foldenveien 9",
+  "property": "19/216",
+  "buildings": [
+    {
+      "box": [1073.6, 1835.4, -0.426, 10.2, 13.2, 2.26, 5.65],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#7d6a67",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0.26, 2, "white"]],
+        "gableColour": "#4a3232",
+        "plinthColour": "#dcd8cc"
+      },
+      "walls": {
+        "l1": [["G", 0.364, 0.35, 3.79, 2.43]],
+        "l-1": [["G", 0.636, 0.35, 3.79, 2.43]],
+        "g1": [
+          ["F", 0.387, 1.13, 1.33, 0.88, "#b08a4a"],
+          ["k", 0.628, 1.76, 0.88, 0.3],
+          ["F", 0.863, 1.12, 1.38, 0.98, "#b08a4a"],
+          ["F", 0.524, 3.7, 1.14, 0.67],
+          ["F", 0.637, 3.78, 1.18, 0.56],
+          ["D", 0.078, 1.16, 1.3, 1.23]
+        ],
+        "g-1": [
+          ["F", 0.613, 1.13, 1.33, 0.88, "#b08a4a"],
+          ["k", 0.372, 1.76, 0.88, 0.3],
+          ["F", 0.137, 1.12, 1.38, 0.98, "#b08a4a"],
+          ["F", 0.476, 3.7, 1.14, 0.67],
+          ["F", 0.363, 3.78, 1.18, 0.56]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "isNew": true,
+    "trees": [
+      ["appleInBloom", 1077.4, 1827.2, 4],
+      ["appleInBloom", 1084.2, 1828.2, 5],
+      ["broadleaf", 1082.4, 1818.4, 5]
+    ],
+    "clear": [
+      [
+        [1056.6, 1818.4],
+        [1090.6, 1818.4],
+        [1090.6, 1852.4],
+        [1056.6, 1852.4]
+      ]
+    ]
+  },
+  "replaces": [[1073.9, 1835.0]]
+}
