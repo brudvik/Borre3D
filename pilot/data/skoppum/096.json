@@ -2,13 +2,15 @@
   "id": "SKOPPUM-096",
   "title": "Østre Sande",
   "facts": [
-    "På bildet fra 1947 står det hvite huset med gavlen over døra midt i en stor frukthage. Gangen fra trappa deler seg rundt et firkantet bed, og det gjorde den fortsatt i 1964",
-    "Den røde låven har tegltak, og nederst er veggene murt og kalket. Opp under taket sitter det hvite luker på rad, ti av dem mot øst",
-    "Låvebrua går opp fra tunet til en port med eget, slakere tak. Bak våningshuset ligger et lavt, hvitt hus med tegltak, og et rødt uthus står på den andre siden av veien inn",
-    "I 1947 sto det bikuber på rekke under trærne langs veien inn, og klesvasken hang til tørk ved siden av"
+    "På bildene fra 1947, 1950 og 1956 står det hvite huset med gavlen over døra øverst i en stor frukthage. Gangen fra trappa deler seg rundt en firkantet plen med flaggstang, og det gjorde den fortsatt i 1964",
+    "Den store låven har tegltak. Den søndre halvdelen har en etasje av teglstein over en lys kjeller med to kjøreåpninger, og den nordre har bord helt ned, over åpne rom mellom pilarer. Under taket sitter åtte hvite luker på rad",
+    "Låvebrua går opp fra tunet mellom to rekkverk, til en port med eget, slakere tak",
+    "Bak våningshuset ligger et lavt, hvitt hus med avvalmet tak, et langt, mørkt uthus på den andre siden av veien inn, og et lite, hvitt uthus mellom dem og låven",
+    "I 1947 hang klesvasken til tørk ved veien inn, under en rekke høye løvtrær"
   ],
   "sources": [
     "Skråfoto fra Widerøe, 1947 (Nasjonalbiblioteket, falt i det fri), nr. BK-4505",
+    "Skråfoto fra Widerøe, 19. mai 1950 (Nasjonalbiblioteket, falt i det fri), nr. 022281: veggene, tunet og hagen på nært hold",
     "Skråfoto fra Widerøe, 1956 (Nasjonalbiblioteket, falt i det fri), nr. BK-4507",
     "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
     "Kartverkets stedsnavnregister: navnet Østre Sande",
@@ -34,11 +36,12 @@
       "isOutbuilding": true,
       "isOld": true,
       "parts": {
-        "plinth": 0.5,
+        "plinth": 0.1,
         "lower": {
-          "to": 2.8,
-          "colour": "#dedbd0",
-          "kind": 5
+          "to": 2.6,
+          "ends": [-16.5, -1],
+          "colour": "#9c5f4b",
+          "kind": 6
         },
         "plinthColour": "#dedbd0",
         "raised": [
@@ -72,37 +75,39 @@
           },
           {
             "face": "l",
-            "from": -3,
-            "to": 1.5,
-            "out": 3.4,
-            "high": 2.9,
-            "low": 2.3,
+            "from": -1.2,
+            "to": 1,
+            "out": 1.5,
+            "high": 2.3,
+            "low": 1.9,
             "roof": "lean",
-            "features": [["k", 0.5, 1, 0.9, 0.7]]
+            "wall": "#b9ab97",
+            "features": []
           }
         ],
         "boarded": true,
-        "chimneys": []
+        "chimneys": [[-0.6, -1.2, "brick"]]
       },
       "walls": {
         "l1": [
-          ["k", 0.06, 4, 0.75, 1, "#e9e6dc"],
-          ["k", 0.158, 4, 0.75, 1, "#e9e6dc"],
-          ["k", 0.256, 4, 0.75, 1, "#e9e6dc"],
-          ["k", 0.354, 4, 0.75, 1, "#e9e6dc"],
-          ["k", 0.452, 4, 0.75, 1, "#e9e6dc"],
-          ["k", 0.55, 4, 0.75, 1, "#e9e6dc"],
-          ["k", 0.648, 4, 0.75, 1, "#e9e6dc"],
-          ["k", 0.746, 4, 0.75, 1, "#e9e6dc"],
-          ["k", 0.844, 4, 0.75, 1, "#e9e6dc"],
-          ["k", 0.942, 4, 0.75, 1, "#e9e6dc"],
-          ["k", 0.08, 1, 0.9, 0.8],
-          ["k", 0.2, 1, 0.9, 0.8],
-          ["k", 0.32, 1, 0.9, 0.8],
-          ["k", 0.62, 1, 0.9, 0.8],
-          ["k", 0.74, 1, 0.9, 0.8],
-          ["k", 0.9, 1, 0.9, 0.8],
-          ["L", 0.84, 0.1, 1.5, 2.1, "#e9e6dc"]
+          ["X", 0.08, 4.1, 0.5, 1.1, "#e9e6dc"],
+          ["X", 0.2, 4.1, 0.5, 1.1, "#e9e6dc"],
+          ["X", 0.32, 4.1, 0.5, 1.1, "#e9e6dc"],
+          ["X", 0.44, 4.1, 0.5, 1.1, "#e9e6dc"],
+          ["X", 0.56, 4.1, 0.5, 1.1, "#e9e6dc"],
+          ["X", 0.69, 4.1, 0.5, 1.1, "#e9e6dc"],
+          ["X", 0.82, 4.1, 0.5, 1.1, "#e9e6dc"],
+          ["X", 0.94, 4.1, 0.5, 1.1, "#e9e6dc"],
+          ["K", 0.07, 0.9, 0.8, 1.25],
+          ["K", 0.17, 0.9, 0.8, 1.25],
+          ["K", 0.29, 0.9, 0.8, 1.25],
+          ["K", 0.4, 0.9, 0.8, 1.25],
+          ["O", 0.11, -2.4, 2.5, 2.1],
+          ["O", 0.27, -2.4, 2.5, 2.1],
+          ["O", 0.6, -2.5, 2.9, 2.3],
+          ["O", 0.71, -2.5, 2.9, 2.3],
+          ["O", 0.82, -2.5, 2.9, 2.3],
+          ["O", 0.93, -2.5, 2.9, 2.3]
         ],
         "l-1": [
           ["L", 0.106, 3, 2.8, 3.4, "#e9e6dc"],
@@ -123,18 +128,19 @@
           ["F", 0.5, 6.6, 1, 0.9]
         ],
         "g-1": [
-          ["k", 0.1, 1, 0.9, 0.8],
-          ["L", 0.3, 0.1, 1.5, 2.1, "#e9e6dc"],
-          ["k", 0.42, 1, 0.8, 0.8],
-          ["k", 0.52, 1, 0.8, 0.8],
-          ["k", 0.67, 1, 0.9, 0.9],
-          ["k", 0.86, 1, 0.9, 0.9],
-          ["k", 0.12, 3.5, 0.5, 0.9, "#e9e6dc"],
-          ["k", 0.35, 3.5, 0.5, 0.9, "#e9e6dc"],
-          ["k", 0.6, 3.5, 0.5, 0.9, "#e9e6dc"],
-          ["k", 0.82, 3.5, 0.5, 0.9, "#e9e6dc"],
-          ["F", 0.37, 6.6, 1, 0.9],
-          ["F", 0.49, 6.6, 1, 0.9]
+          ["X", 0.15, 3.5, 0.7, 1, "#e9e6dc"],
+          ["X", 0.38, 3.5, 0.7, 1, "#e9e6dc"],
+          ["X", 0.62, 3.5, 0.7, 1, "#e9e6dc"],
+          ["X", 0.85, 3.5, 0.7, 1, "#e9e6dc"],
+          ["T", 0.43, 6.5, 1.05, 0.95],
+          ["X", 0.5, 6.5, 0.7, 0.95, "#e9e6dc"],
+          ["T", 0.57, 6.5, 1.05, 0.95],
+          ["K", 0.1, 0.8, 0.85, 1.3],
+          ["K", 0.5, 0.8, 0.85, 1.3],
+          ["K", 0.68, 0.8, 0.85, 1.3],
+          ["K", 0.86, 0.8, 0.85, 1.3],
+          ["X", 0.3, 0.1, 1.2, 2.2, "#e9e6dc"],
+          ["O", 0.5, -1.7, 2.2, 1.5]
         ]
       },
       "isBare": true
@@ -166,26 +172,40 @@
           }
         ],
         "boarded": true,
-        "wallKind": 2
+        "wallKind": 2,
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": -1.3,
+            "to": 1.3,
+            "out": 1.9,
+            "high": 2.9,
+            "low": 2.5,
+            "roof": "lean",
+            "roofColour": "#d6d2c8",
+            "features": [["D", 0.5, 0.3, 1, 2.05, "#6a4a35"]]
+          }
+        ]
       },
       "walls": {
         "l1": [
-          ["F", 0.13, 1.1, 0.95, 1.45],
-          ["F", 0.27, 1.1, 0.95, 1.45],
-          ["F", 0.73, 1.1, 0.95, 1.45],
-          ["F", 0.87, 1.1, 0.95, 1.45]
+          ["T", 0.13, 1.1, 0.95, 1.45],
+          ["T", 0.27, 1.1, 0.95, 1.45],
+          ["T", 0.73, 1.1, 0.95, 1.45],
+          ["T", 0.87, 1.1, 0.95, 1.45]
         ],
         "l-1": [
           ["F", 0.12, 1.1, 0.95, 1.45],
           ["F", 0.38, 1.1, 0.95, 1.45],
           ["F", 0.62, 1.1, 0.95, 1.45],
-          ["F", 0.88, 1.1, 0.95, 1.45],
-          ["D", 0.5, 0.4, 1, 2.05, "#6a4a35"]
+          ["F", 0.88, 1.1, 0.95, 1.45]
         ],
         "g1": [
-          ["F", 0.3, 1.1, 0.95, 1.45],
-          ["F", 0.7, 1.1, 0.95, 1.45],
-          ["F", 0.5, 4.1, 1, 1.3]
+          ["T", 0.3, 1.1, 0.95, 1.45],
+          ["T", 0.7, 1.1, 0.95, 1.45],
+          ["T", 0.36, 4.1, 0.95, 1.35],
+          ["T", 0.64, 4.1, 0.95, 1.35]
         ],
         "g-1": [
           ["F", 0.3, 1.1, 0.95, 1.45],
@@ -202,25 +222,23 @@
       "isOld": true,
       "parts": {
         "plinth": 0.5,
-        "chimneys": [[-1.0, 0, "brick"]],
+        "chimneys": [[-2.6, 0, "brick"]],
         "boarded": true,
-        "wallKind": 2
+        "wallKind": 2,
+        "halfHip": 0.3
       },
       "walls": {
         "l1": [
-          ["F", 0.17, 1.2, 0.95, 1.25],
-          ["F", 0.83, 1.2, 0.95, 1.25]
+          ["F", 0.14, 1.1, 1.1, 1.2],
+          ["F", 0.45, 1.1, 1.1, 1.2],
+          ["X", 0.8, 0.3, 2.2, 2.1, "#e9e6dc"]
         ],
         "l-1": [
           ["F", 0.17, 1.2, 0.95, 1.25],
           ["F", 0.5, 1.2, 0.95, 1.25],
           ["D", 0.83, 0.4, 0.95, 2.05, "#8a5a3a"]
         ],
-        "g1": [
-          ["F", 0.3, 1.2, 0.95, 1.25],
-          ["F", 0.7, 1.2, 0.95, 1.25],
-          ["F", 0.5, 3.3, 0.95, 1.25]
-        ],
+        "g1": [],
         "g-1": [
           ["F", 0.28, 1.2, 0.95, 1.25],
           ["F", 0.72, 1.2, 0.95, 1.25],
@@ -229,10 +247,10 @@
       }
     },
     {
-      "box": [-1475.8, 635.8, 0.22, 13.6, 4.8, 2.4, 4.0],
+      "box": [-1475.6, 636.1, 0.22, 13.6, 5.6, 2.6, 5.2],
       "shape": "gable",
-      "wall": "#8a3436",
-      "roof": "#b9b5ac",
+      "wall": "#6d4a40",
+      "roof": "#a0705a",
       "isOutbuilding": true,
       "isOld": true,
       "parts": {
@@ -253,7 +271,7 @@
     {
       "box": [-1524.8, 618.6, 0.2, 6, 3.6, 2.3, 3.5],
       "shape": "gable",
-      "wall": "#6f5b4c",
+      "wall": "#5b4a40",
       "roof": "#a0705a",
       "isOutbuilding": true,
       "isOld": true,
@@ -264,53 +282,153 @@
       },
       "walls": {
         "l1": [
-          ["D", 0.34, 0.05, 1, 2.05, "#5f554c"],
-          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+          ["k", 0.3, 1, 0.6, 0.7, "#e9e6dc"],
+          ["k", 0.6, 1, 0.6, 0.7, "#e9e6dc"]
         ],
         "l-1": [],
-        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g1": [["L", 0.5, 0.05, 1.7, 1.9, "#8a8172"]],
         "g-1": []
+      }
+    },
+    {
+      "box": [-1462.6, 630.2, 1.79, 8, 5.8, 3.6, 6.4],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#a0705a",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.3,
+        "boarded": true,
+        "chimneys": [],
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [["L", 0.5, 0.1, 2.2, 2.1, "#e9e6dc"]],
+        "g1": [],
+        "g-1": [["D", 0.5, 0.1, 1, 2, "#e9e6dc"]]
       }
     }
   ],
   "garden": {
-    "barnRamps": [[[-1456.5, 631.5], [-1443.2, 634], 3.4, 36.9]],
+    "barnRamps": [[[-1456.5, 631.5], [-1443.2, 634], 3.4, 36.9, true]],
+    "flagpoles": [[-1466.6, 582.6, 10]],
+    "trees": [
+      ["appleInBloom", -1487.7, 585, 5.2],
+      ["apple", -1507.7, 580.5, 4.6],
+      ["fruit", -1501.4, 581, 5.6],
+      ["appleInBloom", -1496.1, 565.6, 4.9],
+      ["apple", -1502.7, 570.5, 5.2],
+      ["appleInBloom", -1489.4, 556.7, 4.6],
+      ["apple", -1482.7, 570.5, 5.6],
+      ["fruit", -1467.2, 570, 4.9],
+      ["appleInBloom", -1456.4, 576, 5.2],
+      ["apple", -1455.9, 587.6, 4.6],
+      ["appleInBloom", -1436.1, 581, 5.6],
+      ["apple", -1441.6, 563.3, 4.9],
+      ["fruit", -1452.2, 557, 5.2],
+      ["appleInBloom", -1460.4, 553, 4.6],
+      ["apple", -1445.0, 569, 5.6],
+      ["appleInBloom", -1426.1, 552, 4.9],
+      ["apple", -1420.4, 557.8, 5.2],
+      ["fruit", -1431.4, 560.6, 4.6],
+      ["appleInBloom", -1415.4, 595.6, 5.6],
+      ["apple", -1413.3, 585, 4.9],
+      ["appleInBloom", -1408.8, 587.8, 5.2],
+      ["apple", -1402.7, 601, 4.6],
+      ["fruit", -1392.2, 602.8, 5.6],
+      ["appleInBloom", -1390.4, 592, 4.9],
+      ["apple", -1445.4, 588.5, 5.2],
+      ["appleInBloom", -1432.4, 571, 4.6],
+      ["apple", -1396.1, 560, 5.6],
+      ["fruit", -1388.4, 561, 4.9],
+      ["appleInBloom", -1476.1, 559, 5.2],
+      ["apple", -1471.4, 563, 4.6],
+      ["appleInBloom", -1479.4, 574, 5.6],
+      ["apple", -1424.4, 568, 4.9],
+      ["fruit", -1410.4, 566, 5.2],
+      ["appleInBloom", -1402.4, 572, 4.6],
+      ["apple", -1436.4, 551, 5.6],
+      ["appleInBloom", -1446.9, 549, 4.9],
+      ["birch", -1445.4, 605.8, 14],
+      ["birch", -1453.6, 611, 11],
+      ["birch", -1472.6, 617, 13],
+      ["birch", -1463.6, 624, 10],
+      ["birch", -1458.2, 627.5, 9],
+      ["birch", -1452.5, 629.2, 7],
+      ["broadleaf", -1486.8, 620.8, 8.5],
+      ["broadleaf", -1484.6, 615.4, 5],
+      ["broadleaf", -1448.6, 622, 4],
+      ["broadleaf", -1479.4, 598.5, 5],
+      ["lightBroadleaf", -1534, 635, 15],
+      ["broadleaf", -1527.5, 638, 17],
+      ["broadleaf", -1521, 634.6, 16],
+      ["lightBroadleaf", -1514.6, 639, 18],
+      ["broadleaf", -1508.6, 636.2, 16],
+      ["broadleaf", -1502.4, 640.4, 17],
+      ["lightBroadleaf", -1496.4, 637.6, 16],
+      ["broadleaf", -1490, 641.6, 15],
+      ["broadleaf", -1484, 645, 13]
+    ],
+    "bushes": [
+      ["broadleaf", -1473.4, 594, 1],
+      ["broadleaf", -1464.6, 595.4, 1]
+    ],
+    "beds": [
+      [
+        [
+          [-1472, 592.9],
+          [-1469.6, 593.4]
+        ],
+        0.8
+      ],
+      [
+        [
+          [-1466.4, 594.2],
+          [-1463, 594.9]
+        ],
+        0.8
+      ]
+    ],
     "fences": [
       [
         [
-          [-1460.6, 597],
-          [-1447.5, 600.5]
+          [-1460.6, 597.2],
+          [-1455.8, 598.4]
         ],
         "rail",
         1
+      ],
+      [
+        [
+          [-1451.4, 599.2],
+          [-1443.6, 601]
+        ],
+        "rail",
+        1
+      ],
+      [
+        [
+          [-1441.6, 602.6],
+          [-1432.6, 599.4],
+          [-1425, 602]
+        ],
+        "rail",
+        1.1,
+        null,
+        "#8d8373"
+      ],
+      [
+        [
+          [-1467, 645.4],
+          [-1458, 649.4],
+          [-1447.6, 651.6]
+        ],
+        "stone",
+        0.9
       ]
     ],
-    "trees": [
-      ["birch", -1449.0, 605.5, 14],
-      ["birch", -1441.5, 613.0, 13],
-      ["broadleaf", -1455.5, 610.0, 8],
-      ["broadleaf", -1473.5, 616.5, 9],
-      ["broadleaf", -1487.0, 621.0, 8],
-      ["broadleaf", -1467.0, 633.0, 8],
-      ["broadleaf", -1480.0, 599.0, 6],
-      ["apple", -1416.0, 597.0, 4.6],
-      ["apple", -1404.0, 601.0, 4.6],
-      ["apple", -1394.0, 602.0, 4.6],
-      ["apple", -1413.0, 586.0, 4.6],
-      ["apple", -1435.0, 581.0, 4.6],
-      ["apple", -1446.0, 591.0, 4.6],
-      ["apple", -1468.0, 572.0, 4.6],
-      ["apple", -1456.5, 588.5, 4.6],
-      ["apple", -1486.0, 570.0, 4.6],
-      ["apple", -1480.0, 574.0, 4.6],
-      ["apple", -1498.0, 568.0, 4.6],
-      ["apple", -1505.0, 580.0, 4.6],
-      ["apple", -1488.0, 585.5, 4.6],
-      ["apple", -1431.0, 592.0, 4.6],
-      ["apple", -1452.0, 572.0, 4.6],
-      ["apple", -1421.0, 579.0, 4.6],
-      ["apple", -1440.0, 570.0, 4.6],
-      ["apple", -1476.0, 564.0, 4.6]
-    ]
+    "washing": [[-1496, 621.5, 0.2]]
   }
 }

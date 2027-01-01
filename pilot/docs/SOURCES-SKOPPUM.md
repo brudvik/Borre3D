@@ -136,6 +136,9 @@ Norges handelskalender 1964/65, page 1262, has a list for Skoppum. The address b
   assumed, to join them to the masts at Skoppum gård.
 - **Widerøe's 022281 of 19 May 1950**, called only «Sande», shows Østre Sande (SKOPPUM-096) from the south-east: the
   bend in Vikveien, the barn, and the house and the long, low shed on the other side of the road lie as in 1964.
+- **Østre Sande** (096) is drawn after that photo, BK-4505 of 1947 and BK-4507 of 1956, where the walls are the same. The
+  lanes, the garden path and the trees are in the sharp photo of 18 May 1964. The storey of brick is read from the
+  courses in the photo of 1950. The flagpole is in the photos of 1947–1956, and its place in 1964 is assumed.
 - **The ground from the mill to Vikveien** follows the photo of 1964 with 17 centimetres for each pixel. The lanes at
   Vestre Sande, Lørgeveien and the sand pit beside it were traced there. In four places today's photo hid the one of
   1964 on norgeibilder.no, and the ground there follows a coarser copy of the same photo.

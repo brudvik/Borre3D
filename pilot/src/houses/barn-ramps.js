@@ -18,15 +18,42 @@ const RAMP_STONE = paint('#8f877a', { kind: STONE.blocks, side: 2 });
 /** Metres that the walls stand out on each side of the gravel, and how high they are above it. */
 const [RAMP_WALL, RAMP_KERB] = [0.35, 0.12];
 
+/** Grey, untreated wood in the fences along the sides. */
+const RAMP_WOOD = paint('#8d8373', { kind: 1, side: 2 });
+
+/** Heights of the two boards of a fence above the gravel, and how far its posts stand from each other. */
+const [RAMP_BOARDS, RAMP_POSTS] = [[0.45, 0.9], 2.2];
+
 /** Metres from the gate back to where the sides are too high to step off. */
 const RAMP_DROP = 0.55;
 
 /**
+ * A fence along one side of a bridge: posts, and two boards that follow the slope.
+ *
+ * @param {Object} build - from `createBuilder`, along the bridge
+ * @param {number} half - of the length
+ * @param {number} Z - where the fence stands
+ * @param {Function} heightAt - of the gravel, by the place along the bridge
+ */
+function addRampFence(build, half, Z, heightAt) {
+  const posts = Math.max(2, Math.round((2 * half) / RAMP_POSTS) + 1);
+  for (let i = 0; i < posts; i++) {
+    const X = -half + 0.1 + ((2 * half - 0.2) * i) / (posts - 1);
+    build.box(0.1, 1.1, 0.1, RAMP_WOOD, X, heightAt(X), Z);
+  }
+  for (const up of RAMP_BOARDS) {
+    const [low, high] = [heightAt(-half) + up, heightAt(half) + up];
+    build.face(RAMP_WOOD, [-half, low, Z], [half, high, Z], [half, high + 0.14, Z], [-half, low + 0.14, Z]);
+  }
+}
+
+/**
  * Builds one bridge. It rises evenly from the ground to the gate.
  *
- * @param {Array} bridge - `[[x, y], [x, y], width, height]`: the lower end, the gate, and the sill above the sea
+ * @param {Array} bridge - `[[x, y], [x, y], width, height, fenced]`: the lower end, the gate, the sill above the
+ *   sea, and whether it has a fence of boards along both sides
  */
-export function raiseBarnRamp([foot, gate, wide, sill]) {
+export function raiseBarnRamp([foot, gate, wide, sill, isFenced]) {
   const [x, y] = [0, 1].map((i) => (foot[i] + gate[i]) / 2);
   const angle = Math.atan2(gate[1] - foot[1], gate[0] - foot[0]);
   const half = Math.hypot(gate[0] - foot[0], gate[1] - foot[1]) / 2;
@@ -54,6 +81,13 @@ export function raiseBarnRamp([foot, gate, wide, sill]) {
       [-half, low, far],
       [-half, low, near],
     );
+    if (isFenced)
+      addRampFence(
+        build,
+        half,
+        side * (edge + 0.1),
+        (X) => start + ((sill - start) * (X + half)) / (2 * half),
+      );
     // nobody walks over the edge where the drop is high
     const along = half * (1 - RAMP_DROP);
     const out = side * (edge + RAMP_WALL / 2);
