@@ -54,8 +54,8 @@ function addRampFence(build, half, Z, heightAt) {
  * Builds one bridge. It rises evenly from the ground to the gate.
  *
  * @param {Array} bridge - `[[x, y], [x, y], width, height, options]`: the lower end, the gate, and the sill above the
- *   sea. With `fenced` it has a fence of boards along both sides, `from` is the height of a lower end that is not on the
- *   ground, and a bridge that is `open` is of planks, with nothing below
+ *   sea. With `fenced` it has a fence of boards along both sides, `from` is the height of a lower end that is not on
+ *   the ground, and a bridge that is `open` is of planks, with nothing below
  */
 export function raiseBarnRamp([foot, gate, wide, sill, { fenced: isFenced, from, open: isOpen } = {}]) {
   const [x, y] = [0, 1].map((i) => (foot[i] + gate[i]) / 2);
@@ -65,6 +65,7 @@ export function raiseBarnRamp([foot, gate, wide, sill, { fenced: isFenced, from,
   const build = createBuilder(x, y, 0, angle, sharedTile(x, y));
   const bottom = Math.min(start, groundHeight(...gate), groundHeight(x, y)) - 0.6;
   const edge = wide / 2;
+  const heightAt = (X) => start + ((sill - start) * (X + half)) / (2 * half);
   const addDeck = (mat, down) =>
     build.face(
       mat,
