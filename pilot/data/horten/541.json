@@ -1,0 +1,97 @@
+{
+  "id": "HORTEN-541",
+  "title": "Parkveien 13, hvitt hus med løftet takparti",
+  "facts": [
+    "Hvitt hus med brunt, halvvalmet tak. Over inngangssiden er veggen løftet til en ark med ett vindu",
+    "Huset ligger mellom jernbanen og Parkveien, bak en lang, lys mur",
+    "Målt i fotoene er huset omtrent 9,0 x 8,5 m, og mønet ligger 7,8 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002488",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Parkveien 13",
+  "property": "19/56",
+  "buildings": [
+    {
+      "box": [1277.5, 1966.2, 1.041, 9.0, 8.5, 3.47, 7.75],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#a18e82",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0.06, 0.0, "zinc"]],
+        "raised": [
+          {
+            "from": -3.84,
+            "to": -0.13,
+            "eave": 5.4
+          }
+        ],
+        "halfHip": 0.3,
+        "plinthColour": "#8d8880"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.261, 1.0, 1.7, 1.5],
+          ["T", 0.731, 1.35, 1.62, 1.36],
+          ["T", 0.262, 3.95, 1.48, 1.26]
+        ],
+        "l-1": [
+          ["T", 0.739, 1.0, 1.7, 1.5],
+          ["T", 0.269, 1.35, 1.62, 1.36],
+          ["T", 0.738, 3.95, 1.48, 1.26],
+          ["D", 0.5, 0.25, 0.95, 2.05]
+        ],
+        "g-1": [
+          ["T", 0.3, 3.43, 1.49, 1.5],
+          ["T", 0.669, 3.41, 1.47, 1.49],
+          ["T", 0.299, 0.87, 1.59, 1.5],
+          ["T", 0.728, 0.93, 1.49, 1.5]
+        ],
+        "g1": [
+          ["T", 0.7, 3.43, 1.49, 1.5],
+          ["T", 0.331, 3.41, 1.47, 1.49],
+          ["T", 0.701, 0.87, 1.59, 1.5],
+          ["T", 0.272, 0.93, 1.49, 1.5]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1249.4, 1992.5, 5],
+      ["appleInBloom", 1272.9, 1955.6, 4.5],
+      ["appleInBloom", 1274.5, 1986.1, 5],
+      ["appleInBloom", 1282.0, 1972.1, 4.5],
+      ["broadleaf", 1254.5, 2000.7, 6]
+    ],
+    "clear": [
+      [
+        [1260.5, 1949.2],
+        [1294.5, 1949.2],
+        [1294.5, 1983.2],
+        [1260.5, 1983.2]
+      ]
+    ],
+    "fences": [
+      [
+        [
+          [1287.6, 1932.3],
+          [1297.4, 1951.4]
+        ],
+        "masonry",
+        0.8
+      ]
+    ]
+  },
+  "replaces": [[1276.6, 1966.9]]
+}
