@@ -51,6 +51,7 @@ export const LANDS = [
   'islands',
   'adal',
   'skoppum-north',
+  'south-shore',
 ].map((name) => DATA[`${name}-land`]);
 
 for (const { tiles, bridges, ponds, bushes = [], houses = [] } of LANDS) {

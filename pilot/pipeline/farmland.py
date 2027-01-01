@@ -1,5 +1,5 @@
-"""What the steps ``adal`` and ``skoppum_north`` have in common: farmland and woods where the ground, the roads and the
-trees are made from an aerial photo of one pixel for each metre and the laser heights of today."""
+"""What the steps ``adal``, ``skoppum_north`` and ``south_shore`` have in common: farmland and woods where the ground,
+the roads and the trees are made from an aerial photo of one pixel for each metre and the laser heights of today."""
 from dataclasses import dataclass
 from typing import Callable
 
@@ -10,7 +10,7 @@ from scipy.spatial import cKDTree
 from .files import read_config, read_json, write_json
 from .land_photo import hidden_by_houses, read_photo, tree_places, write_tile
 from .landscape_colour import paint_open_land
-from .langgrunn import make_verges
+from .langgrunn import make_verges, paint_shore
 from .paths import DATA
 from .raster import Canvas, blur
 from .roads import GRAVEL, Road
@@ -42,6 +42,7 @@ class Farmland:
     tracks: dict  # lines of the railways here, by the name they have in data/scene.json
     houses: tuple  # folders with houses
     beside: tuple  # other files with ground that the tiles lie beside
+    has_clearings: bool = False  # the fields lie one by one in the woods
     passing: tuple = ()  # tracks from other steps, that trees are kept away from
     banks: Callable = lambda trees, *_: trees  # trees, woods, canvas and tiles to the trees with those by a brook
 
@@ -122,7 +123,8 @@ def _garden_trees(place):
 
 
 def _plant(config, image, woods, closed, rng, place):
-    """The trees that the photo shows. Deep in the woods there are fewer, for nobody sees them."""
+    """The trees that the photo shows, and those in the settings. Deep in the woods there are fewer, for nobody sees
+    them."""
     lines = [(dense(line)[0], width / 2) for line, width in
              [road[1:3] for road in config["roads"]] + [drive[:2] for drive in config["drives"]]]
     lines += [(dense(line)[0], 4.5) for line in (*place.tracks.values(), *place.passing)]
@@ -155,7 +157,7 @@ def _plant(config, image, woods, closed, rng, place):
         trees.append([kind, round(float(x[i]), 1), round(float(y[i]), 1), round(float(height), 1)])
     trees = place.banks(trees, woods, place.area, config["tiles"])
     print(f"{len(trees)} of {len(x)} trees, {len(near)} near an edge, {len(deep)} deep in the woods")
-    return trees
+    return trees + config.get("planted", [])
 
 
 def make_farmland(place):
@@ -166,8 +168,13 @@ def make_farmland(place):
     heights, graded = place.ground(config, place.area)
     image = read_photo(place.photos, config["photos"], place.area)
     closed = np.any([hidden_by_houses(folder, place.area) for folder in place.houses], axis=0)
+    sea = place.area.draw_polygons([config["sea"]] if "sea" in config else []) > 127
+    closed |= sea
     woods = _find_woods(image, config, closed, place)
-    colours = paint_open_land(image, woods, closed, rng)
+    fill = float(image[~woods & ~closed].mean()) if place.has_clearings else 0.
+    colours = paint_open_land(np.where(sea, 128, image), woods, closed, rng, fill)
+    if "sea" in config:
+        colours = paint_shore(colours, config, image, heights, sea, place.area)
     roads = [Road(name, line, width, GRAVEL) for name, line, width in config["roads"]]
     for tile in config["tiles"]:
         write_tile(config, roads, tile, colours, place.area, houses=_houses(place))

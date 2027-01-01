@@ -24,7 +24,7 @@ in which house it was. Such a trade is not shown, and no house is given to it by
 | Bjørgulf Løvaas and Anun Stensrud, market gardens        | At Glenne, but the house is not known         |
 | Gannestad Smie og reparasjonsverksted                    | At Gannestad, but the house is not known      |
 | Sven Zettergren, market garden, Samleveien               | Not placed                                    |
-| Bakke Gartneri (Gunnar Pettersen), Mastebakke            | Not placed                                    |
+| Bakke Gartneri (Gunnar Pettersen), Mastebakke            | BORRE-378                                     |
 | Ra Landhandleri A/S (Olaf Abell)                         | AASGAARDSTRAND-395                            |
 | Ra Bilverksted (see SOURCES-RA.md), with petrol          | AASGAARDSTRAND-396                            |
 | Ra Bilopphugning and Almek Industri                      | AASGAARDSTRAND-397                            |

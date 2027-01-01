@@ -191,11 +191,11 @@ again after the step `landscape`.
 ## adal-land.json
 
 The valley west of Ra, from Adal station to Lørge, made by the step `adal` from the aerial photos of 1960 and 1964, the
-laser heights of today and `pipeline/config/adal.json`, with the same keys as `glenne-land.json`. In the settings, `loop`
-is the passing track at the station, `siding` the goods track there, `crossings` where a road is kept level with the
-rails, and `treeless` dark pastures that must not be taken for woods. The step also takes the simple trees out of `scene.json` where the tiles lie, and
-writes `mainLine`, `adalLoop` and `adalSiding` there. Run it again after a change in `data/adal` that adds, moves or
-removes a building, and after the step `skoppum`.
+laser heights of today and `pipeline/config/adal.json`, with the same keys as `glenne-land.json`. In the settings,
+`loop` is the passing track at the station, `siding` the goods track there, `crossings` where a road is kept level with
+the rails, and `treeless` dark pastures that must not be taken for woods. The step also takes the simple trees out of
+`scene.json` where the tiles lie, and writes `mainLine`, `adalLoop` and `adalSiding` there. Run it again after a change
+in `data/adal` that adds, moves or removes a building, and after the step `skoppum`.
 
 ## skoppum-north-land.json
 
@@ -205,11 +205,12 @@ today and `pipeline/config/skoppum-north.json`. There, `northLine` is the main l
 `scene.json` begins, and `unknownRailLevels` where a passage below the railway breaks the embankment. Run it again after
 the step `skoppum`, and after a change in `data/skoppum` that adds, moves or removes a building here.
 
-## birkely-land.json
+## birkely-land.json and south-shore-land.json
 
-The land around the cottages by Birkelyveien, between the road to Horten and the sea, made by the step `birkely` from the
-aerial photo of 1964, the laser heights of today and `pipeline/config/birkely.json`. The keys are those of
-`langgrunn-land.json`. Run it again after a change in `data/borre` that adds, moves or removes one of the cottages.
+The cottages by Birkelyveien (step `birkely`), and the woods and the shore from Steinbrygga to Åsgårdstrand (step
+`south_shore`), from the aerial photos of 1964 and 1960, the laser heights of today and the settings in
+`pipeline/config`. The keys are those of `langgrunn-land.json`. Run the step again after a change in `data/borre` that
+adds, moves or removes a house there.
 
 ## langgrunn-land.json
 
@@ -282,9 +283,8 @@ are metres with y up and the face along z. `directions` are the normals as `int8
 ## register.json and register-ids.json
 
 The house register: what is known about each house, what is missing, and the sources. The text is Norwegian, since it is
-shown on the cards. `boxes` is what the visitor can click: `[x, y, angle, length, width, base, height]`.
-
-`basis` says what the shape rests on: `drawn`, `photo`, `map`, `lidar` or `assumed`.
+shown on the cards. `boxes` is what the visitor can click: `[x, y, angle, length, width, base, height]`. `basis` says
+what the shape rests on: `drawn`, `photo`, `map`, `lidar` or `assumed`.
 
 `register-ids.json` gives each name its permanent number. **Never delete or change a line.** `formerId` is a
 number a house had before its town got a series of its own, and it still leads to the house. `pilot/husregister.csv` is

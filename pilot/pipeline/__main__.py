@@ -50,6 +50,7 @@ STEPS = [
     ("islands", "islands", "data/islands-land.json and the ground textures of Løvøya and the other islands"),
     ("adal", "adal", "data/adal-land.json and the ground textures of the valley from Skoppum to Dal"),
     ("skoppum_north", "skoppum_north", "data/skoppum-north-land.json and the ground textures north of Skoppum"),
+    ("south_shore", "south_shore", "data/south-shore-land.json and the ground textures south of Steinbrygga"),
     ("churchyard", "churchyard", "data/churchyard.json, the graves around Borre church"),
     ("old-oaks", "old_oaks", "data/old-oaks.json, the oldest oaks as they were in 1964"),
     ("register", "register", "data/register.json and husregister.csv"),

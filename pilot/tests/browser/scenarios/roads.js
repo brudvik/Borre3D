@@ -133,6 +133,8 @@ export default async function ({ pilot, check }) {
     adal14: 18,
     adal15: 1,
     adal17: 12,
+    southshore5: 4, // earth and planks by a new house at Mastebakke
+    southshore8: 3, // the branches of spruces reach the path
     solhoiden1: 35, // the yard of the hotel, and the open gravel around the sheds of the quarry
     apenes1: 7, // the two rows of petrol pumps stand on open gravel, and a yard goes up to the wall of its house
   };
@@ -187,6 +189,8 @@ export default async function ({ pilot, check }) {
     adal20: 0,
     adal21: 400,
     adal22: 0, // only the track into the woods
+    ...{ southshore1: 300, southshore2: 450, southshore3: 150, southshore4: 550, southshore5: 500 },
+    ...{ southshore6: 550, southshore7: 300, southshore8: 400, southshore9: 180 }, // ways through the woods
     kanalen2: 500, // only the towpaths along the canal
     kanalen3: 0, // the bay west of the canal
   };

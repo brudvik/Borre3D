@@ -52,9 +52,12 @@ def _horten_model(kind):
 
 @lru_cache(maxsize=2)
 def _south_model(kind):
-    """The 2.4 x 1 km south of the full model, around the farm Fjugstad."""
-    image = read_image(TERRAIN_MODELS / f"{kind}1_utm32_581000_6580600_2400x1000.tif", cv2.IMREAD_UNCHANGED)
-    return image.astype("f4"), 581000.5, 6581599.5
+    """The 2.4 x 1 km south of the full model, around the farm Fjugstad.
+
+    Over the sea the bare ground has random numbers, as below."""
+    image, surface = (read_image(TERRAIN_MODELS / f"{name}1_utm32_581000_6580600_2400x1000.tif",
+                                 cv2.IMREAD_UNCHANGED).astype("f4") for name in (kind, "dom"))
+    return np.where(image > surface + 2, surface, image), 581000.5, 6581599.5
 
 
 def _aasgaardstrand_tile(kind, east, north):

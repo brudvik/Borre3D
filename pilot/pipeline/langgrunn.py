@@ -73,12 +73,12 @@ def _tiles(config, scene, heights, roads):
     return tiles
 
 
-def _paint_shore(colours, config, image, heights, sea):
+def paint_shore(colours, config, image, heights, sea, canvas):
     """Sand and stones along the water, and the seabed."""
     beach = ~sea & (heights < 1.3) & (blur(image, 1.5) > 138)
     share = blur(beach.astype("f4"), 1.2)[..., None] * .85
     colours = colours * (1 - share) + SAND * share
-    share = blur(AREA.draw_polygons(config["stony"]) / 255., 1.2)[..., None] * .8
+    share = blur(canvas.draw_polygons(config["stony"]) / 255., 1.2)[..., None] * .8
     tones = STONES + np.dstack([image - blur(image, 6), *[np.zeros_like(image)] * 2]) * .8
     colours = colours * (1 - share) + tones * share
     share = blur(sea.astype("f4"), 1.5)[..., None]
@@ -124,7 +124,7 @@ def run():
     closed = hidden_by_houses("langgrunn", AREA)
     woods = find_woods(image, config, closed | sea, AREA)
     colours = paint_open_land(np.where(sea, 128, image), woods, closed | sea, rng)
-    colours = _paint_shore(colours, config, image, heights, sea)
+    colours = paint_shore(colours, config, image, heights, sea, AREA)
     colours = cv2.resize(colours.astype("f4"), FINE.shape[::-1], interpolation=cv2.INTER_LINEAR)
     surfaces = {"concrete": ASPHALT, "gravel": GRAVEL}
     roads = [Road(name, line, width, surfaces[surface]) for name, line, width, surface in config["roads"]]

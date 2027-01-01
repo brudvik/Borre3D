@@ -164,15 +164,16 @@ def colour_landscape(image, woods):
     return paint_vicarage_fields(colours, LANDSCAPE, wood_weight[..., 0]), roads
 
 
-def paint_open_land(image, woods, shadows, rng):
+def paint_open_land(image, woods, shadows, rng, fill=0.):
     """Ground in colour (Lab, float) from a grey photo with one pixel for each metre.
 
     Fields and gardens get their colour from how light they are compared to the land around. The woods get the colour of
-    the forest floor, and nothing is taken from where ``shadows`` hide the ground.
+    the forest floor, and nothing is taken from where ``shadows`` hide the ground. Far from open land, ``fill`` is used
+    as the tone: without it, a field alone in a wood looks lighter than it was.
     """
     open_land = ~woods & ~shadows
     weight = blur(open_land.astype("f4"), 12) + 1e-3
-    typical = blur(np.where(open_land, image, 0), 12) / weight
+    typical = (blur(np.where(open_land, image, 0), 12) + 1e-3 * fill) / weight
     surroundings = np.maximum(blur(np.where(open_land, image, typical), 90), 60)
     relative = np.where(open_land, image, typical) / surroundings
     relative = np.where(blur(relative, 1.2) < .72, typical / surroundings, relative)  # single trees stand there
