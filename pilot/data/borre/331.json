@@ -1,0 +1,112 @@
+{
+  "id": "BORRE-331",
+  "title": "Huset bak bjørkene på Vold, Borreveien 137",
+  "facts": [
+    "Huset ligger høyt og fritt vest for Borreveien, sørligst på Vold. På flyfotoet fra 1964 synes et langt, lyst tak fra nord til sør, og skyggen viser at huset er lavt",
+    "Mot jordet i øst stod det et høyt, tett gjerde av hvitmalte bord. Ved sørenden av gjerdet er det en åpning ut mot bjørkene",
+    "Ei rekke store bjørker går fra gjerdet og skrått ned mot veien. Mellom stammene skimtes hvite vegger på skråfotoet fra 1963. Inne på plenen står noen høye bartrær",
+    "Borreminne 2015 forteller at ungene på Vold gikk på besøk til folk på «Voldhøyden». Vi tror det var her",
+    "Et større hus, med adressen Borreveien 137, står på samme sted i dag"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Widerøes skråfoto nr. 115425 fra 20. juli 1963, i det fri, Nasjonalbiblioteket",
+    "Widerøes fargebilde nr. 002607 fra 19. juli 1960, i det fri, Nasjonalbiblioteket",
+    "Borreminne 2015, s. 54–58: «Oppvekst på Vold i 60-årene» (borreminne.com/article/403)",
+    "Kartverkets adresseregister og dagens kart: plass og adresse"
+  ],
+  "missing": [
+    "Veggene er skjult av trær på alle bildene. Dører og vinduer er antatt",
+    "Om dette var «Voldhøyden»",
+    "Når huset ble bygd",
+    "Hva den runde ringen på plenen sør for huset var"
+  ],
+  "basis": "map",
+  "colours": "Hvitt mellom trærne på fargefotoet fra 1963. Taket er lyst på flyfotoet, og fargen er antatt",
+  "address": "Borreveien 137",
+  "property": "17/8",
+  "buildings": [
+    {
+      "box": [295.2, 349.2, -1.42, 15.6, 8, 3, 5.9],
+      "shape": "gable",
+      "wall": "#e6e3d8",
+      "roof": "#a19e97",
+      "base": 26.95,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.35,
+        "chimneys": [[1.2, 0, "brick"]],
+        "wallKind": 2,
+        "plainGables": true
+      },
+      "walls": {
+        "l-1": [
+          ["F", 0.12, 1, 1.1, 1.3],
+          ["F", 0.3, 1, 1.1, 1.3],
+          ["D", 0.46, 0.35],
+          ["F", 0.62, 1, 1.1, 1.3],
+          ["F", 0.84, 1, 1.4, 1.3]
+        ],
+        "g1": [
+          ["F", 0.3, 1, 1.4, 1.3],
+          ["F", 0.7, 1, 1.1, 1.3],
+          ["F", 0.5, 3.4, 0.9, 1]
+        ],
+        "l1": [
+          ["F", 0.15, 1, 1.1, 1.3],
+          ["F", 0.4, 1, 1.1, 1.3],
+          ["F", 0.65, 1, 1.1, 1.3],
+          ["F", 0.87, 1, 1.1, 1.3]
+        ],
+        "g-1": [
+          ["F", 0.3, 1, 1.1, 1.3],
+          ["F", 0.7, 1, 1.1, 1.3],
+          ["F", 0.5, 3.4, 0.9, 1]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [317.9, 345.4],
+          [317.1, 353.5],
+          [315.6, 360.6]
+        ],
+        "boards",
+        2
+      ],
+      [
+        [
+          [312.6, 361.4],
+          [303.2, 358.6]
+        ],
+        "boards",
+        1.8
+      ]
+    ],
+    "clear": [
+      [
+        [299, 314],
+        [317, 314],
+        [316.5, 345],
+        [299, 343.5]
+      ]
+    ],
+    "trees": [
+      ["birch", 318.3, 341.8, 13],
+      ["birch", 321.2, 336.5, 14],
+      ["birch", 324.3, 332, 13],
+      ["birch", 327.9, 327.6, 14],
+      ["birch", 331.6, 323.3, 13],
+      ["birch", 335.2, 317.6, 14],
+      ["birch", 339, 311, 13],
+      ["birch", 342.3, 304.5, 12],
+      ["conifer", 302.5, 354.4, 12],
+      ["conifer", 305.4, 356.1, 13],
+      ["conifer", 300.9, 359.9, 12]
+    ]
+  },
+  "replaces": [[303, 346]]
+}
