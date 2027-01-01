@@ -58,6 +58,7 @@ function scenarioScript(name, share) {
   const watchMemory = `document.querySelector('#view').addEventListener('webglcontextlost', () =>
   console.log('TEST fail the computer ran out of graphics memory, so try again with PARALLEL=2'));`;
   return `<script>
+performance.setResourceTimingBufferSize(2000); // the browser remembers only 250 files otherwise
 addEventListener('error', (event) => console.log('TEST fail script error: ' + event.message));
 ${WITHOUT_MEMORY.includes(name) ? '' : watchMemory}
 ${scenario}
