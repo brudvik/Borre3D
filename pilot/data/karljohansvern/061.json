@@ -1,0 +1,53 @@
+{
+  "id": "KARLJOHANSVERN-061",
+  "title": "Nordhangaren, Horten Flyfabrikk",
+  "facts": [
+    "Hangaren kom i 1942, og er litt lengre enn den fra 1939. Den har en fløy av teglstein i hver ende",
+    "For å få plass rev de skurene 6 til 9",
+    "Fabrikken overhalte Albatross, flybåten i hallen. Den var 19 meter lang og nesten 30 meter mellom vingespissene",
+    "Fra slippene gikk det skinner inn til skurene. De ble brukt til å trekke fly på vogner",
+    "Albatross kom etter Catalina, som var borte omkring 1961",
+    "Du kan gå inn gjennom porten som står åpen"
+  ],
+  "sources": [
+    "Borreminne 1993, s. 11–26, «Flyfabrikken i Horten» (https://www.borreminne.com/article/86-flyfabrikken-i-horten): årene, flyene, skinnene og arbeidet",
+    "Skråfoto i farger fra Widerøe, 1969 (Nasjonalbiblioteket, falt i det fri), nr. 191466: fargene, takene og vinduene",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder"
+  ],
+  "missing": [
+    "Bilder av salen. Fagverket, fargene, lampene, verktøyet og hvor flybåten sto er antatt",
+    "Fargene på flybåten. De er antatt",
+    "Baksiden mot øst. Den er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Rødgul teglstein, hvite porter og mørkt tak, som på fargebildet fra 1969",
+  "buildings": [
+    {
+      "box": [
+        2213.7,
+        5460.6,
+        1.3893,
+        42,
+        29.6,
+        8.6,
+        15.9
+      ],
+      "shape": "gable",
+      "wall": "#ad7c5c",
+      "roof": "#77756d",
+      "drawn": true,
+      "walkIn": true,
+      "parts": {
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    }
+  ]
+}
