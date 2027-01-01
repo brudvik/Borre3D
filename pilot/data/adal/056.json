@@ -1,17 +1,26 @@
 {
   "id": "ADAL-056",
   "title": "Hvitt hus bak Adal stasjon",
+  "from": "1960",
   "facts": [
     "Hvitt hus med lyst tak tett ved stasjonsplassen. Bak ligger en stor, firkantet kjøkkenhage som går helt ut i åkeren",
+    "På bildet fra 1951 står det en transformator på jordet her, og ikke noe hus. Huset må være bygd mellom 1951 og 1960",
     "Husene er målt opp på loddrette flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
   ],
-  "sources": ["Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage"],
-  "missing": ["Hvem som bodde der i 1964", "Når husene ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "sources": [
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto 20. juni 1951 av Widerøe (032596, Nasjonalbiblioteket, fri bruk): jordet før huset kom"
+  ],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Vegger, vinduer og farger. De er antatt",
+    "Nøyaktig hvilket år huset ble bygd"
+  ],
   "basis": "map",
   "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
   "buildings": [
     {
-      "box": [-2926.6, -2139.6, 0.12, 9.4, 7.6, 3.4, 6.1],
+      "box": [-2925.1, -2139.6, 0.12, 9.4, 7.2, 3.4, 6.1],
       "shape": "gable",
       "wall": "#eceae2",
       "roof": "#c3c0b6",
@@ -45,7 +54,7 @@
       }
     },
     {
-      "box": [-2927.4, -2132, 0.12, 6, 3.4, 2.2, 2.7],
+      "box": [-2925.5, -2133.3, 0.12, 5.8, 3.4, 2.2, 2.7],
       "shape": "lean",
       "wall": "#857a6c",
       "roof": "#8a6a5e",
