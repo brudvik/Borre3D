@@ -1,0 +1,116 @@
+{
+  "id": "BORRE-191",
+  "title": "Den lange, hvite bygningen på Vold",
+  "facts": [
+    "Den lange, lave bygningen ligger tett inntil Borreveien, med seks vinduer på rad mot veien og ingen dør på den siden. Målene er regnet ut fra tre skråfoto: omtrent 15,5 m lang og 9,5 m bred",
+    "I sørgavlen er det to vinduer nede og ett på loftet, med et espalier imellom. To piper av rød teglstein står på mønet, og på taket mot veien er det et lite takvindu",
+    "Klipte hekker står langs Borreveien på begge sider av en åpning midt foran huset. Nord for huset går gårdsveien inn til tunet",
+    "Borreminne 2019 mener at sidebygningen på Vold trolig var bolig for arbeidsfolk. Vi tror det var dette huset",
+    "Vold kommer av det norrøne ordet vollr, som betyr gresslette. Gården ble delt flere ganger på 1700- og 1800-tallet, og fikk gårdsnummer 17 og 18",
+    "Huset står ennå, med adressen Borreveien 123"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 115424 og 115425 fra 20. juli 1963, i det fri, Nasjonalbiblioteket",
+    "Widerøes fargebilde nr. 002607 fra 19. juli 1960, i det fri, Nasjonalbiblioteket",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Borreminne 2019, s. 9–20: Svend Aage Madsen: «Vinnerloddet» (borreminne.com/article/509)",
+    "Borre bygdebok, 1954, s. 412–423, om gårdene på Vold",
+    "Kartverkets adresseregister og dagens kart: plass og adresse"
+  ],
+  "missing": [
+    "Når huset ble bygd",
+    "Hvem som bodde her i 1964",
+    "Vest- og nordsiden sees ikke på bildene. Vinduer og dør der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Hvitt med rødbrunt tegltak, som på fargefotoet fra 1960",
+  "address": "Borreveien 123",
+  "property": "18/1",
+  "buildings": [
+    {
+      "box": [387.9, 478.7, 1.494, 15.4, 9.3, 3.1, 6.55],
+      "shape": "gable",
+      "wall": "#e6e3d8",
+      "roof": "#6a4a42",
+      "base": 30.1,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.3,
+        "chimneys": [
+          [-1.6, 0, "brick"],
+          [4, 0, "brick"]
+        ],
+        "wallKind": 2,
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.148, 1, 0.8, 0.98],
+          ["F", 0.272, 1, 0.8, 0.98],
+          ["F", 0.434, 1.12, 0.8, 0.98],
+          ["F", 0.608, 1, 0.8, 0.98],
+          ["F", 0.735, 1, 0.8, 0.98],
+          ["F", 0.864, 1, 0.8, 0.98]
+        ],
+        "g-1": [
+          ["F", 0.22, 0.72, 0.95, 1.35],
+          ["F", 0.82, 0.72, 0.95, 1.35],
+          ["F", 0.52, 3.2, 0.9, 1.3],
+          ["k", 0.18, 3.3, 0.45, 0.6],
+          ["k", 0.85, 3.3, 0.45, 0.6]
+        ],
+        "l-1": [
+          ["F", 0.1, 1, 0.8, 0.98],
+          ["F", 0.26, 1, 0.8, 0.98],
+          ["D", 0.42, 0.3],
+          ["F", 0.58, 1, 0.8, 0.98],
+          ["D", 0.74, 0.3],
+          ["F", 0.9, 1, 0.8, 0.98]
+        ],
+        "g1": [
+          ["F", 0.3, 0.9, 0.9, 1.2],
+          ["F", 0.7, 0.9, 0.9, 1.2],
+          ["F", 0.5, 3.3, 0.8, 1.1]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [393.6, 442],
+          [393.9, 458],
+          [394.3, 475]
+        ],
+        1.1,
+        0.9
+      ],
+      [
+        [
+          [394.4, 477.6],
+          [395, 485.6]
+        ],
+        1.1,
+        0.9
+      ],
+      [
+        [
+          [382.6, 469.2],
+          [386.8, 468.2],
+          [392.8, 467.2]
+        ],
+        0.6,
+        0.7
+      ]
+    ],
+    "bushes": [
+      ["bush", 374.5, 471.3, 2.6],
+      ["bush", 377.2, 470.6, 2.6],
+      ["bush", 376.4, 473.2, 2.4],
+      ["bush", 369.2, 471.2, 2],
+      ["bush", 366.9, 470.2, 1.9],
+      ["fruit", 374.6, 485.4, 3.6]
+    ]
+  }
+}
