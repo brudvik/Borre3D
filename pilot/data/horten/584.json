@@ -1,0 +1,84 @@
+{
+  "id": "HORTEN-584",
+  "title": "Fyrmesterveien 9, hvitt hus med lyst tak",
+  "facts": [
+    "Hvitt trehus med lysegrått tak og en bred, hevet takdel med eget vindu",
+    "Huset ligger bak Fyrmesterveien 7, med drivhusene til Steinsnes gartneri rett bak",
+    "Hagen var delt mellom plen, kjøkkenhage og gamle, blomstrende frukttrær",
+    "Målt i fotoene er huset omtrent 9,8 x 6,8 m, og mønet ligger 6,2 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002486",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Fyrmesterveien 9",
+  "property": "126/353",
+  "buildings": [
+    {
+      "box": [1487.3, 2119.1, 1.478, 9.8, 6.8, 3.05, 6.17],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#8c9187",
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [[-0.51, 0.0, "white"]],
+        "raised": [
+          {
+            "from": -2.76,
+            "to": 3.75,
+            "eave": 4.55
+          }
+        ],
+        "plinthColour": "#8d8880"
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.258, 1.18, 1.17, 1.14],
+          ["F", 0.553, 1.4, 1.17, 1.05],
+          ["K", 0.547, -0.42, 1, 0.2],
+          ["F", 0.638, 3.68, 1.25, 1.06]
+        ],
+        "l-1": [
+          ["F", 0.742, 1.18, 1.17, 1.14],
+          ["F", 0.447, 1.4, 1.17, 1.05],
+          ["K", 0.453, -0.42, 1, 0.2],
+          ["F", 0.362, 3.68, 1.25, 1.06]
+        ],
+        "g-1": [
+          ["F", 0.423, 3.29, 1.25, 1.5],
+          ["D", 0.42, -0.07, 0.98, 2.01]
+        ],
+        "g1": [["F", 0.577, 3.29, 1.25, 1.5]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1482.7, 2111.3, 7],
+      ["appleInBloom", 1482.9, 2116.4, 6],
+      ["appleInBloom", 1489.0, 2111.3, 6],
+      ["appleInBloom", 1490.8, 2100.8, 6],
+      ["appleInBloom", 1498.2, 2090.7, 5],
+      ["appleInBloom", 1492.9, 2126.8, 7],
+      ["broadleaf", 1483.7, 2137.8, 7],
+      ["broadleaf", 1473.6, 2132.5, 8]
+    ],
+    "clear": [
+      [
+        [1470.3, 2102.1],
+        [1504.3, 2102.1],
+        [1504.3, 2136.1],
+        [1470.3, 2136.1]
+      ]
+    ]
+  },
+  "replaces": [[1486.1, 2117.1]]
+}
