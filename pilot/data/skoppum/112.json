@@ -1,0 +1,126 @@
+{
+  "id": "SKOPPUM-112",
+  "title": "Hvitt hus ute på jordet, Rygland",
+  "facts": [
+    "Hvitt hus med svart skifertak, to piper og gavl på alle fire sider. Det ligger helt alene på jordet, med skogen tett bak",
+    "Uthuset på den andre siden av veien er av grå bord under gammel tegl. Ved hjørnet sto det en stabel med ved i 1947",
+    "Huset er borte i dag. Det er tatt med fordi det sto der både i 1947 og i mai 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1947 (Nasjonalbiblioteket, falt i det fri), nr. BK-4504",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage"
+  ],
+  "missing": ["Hvem som bodde der i 1964", "Når huset ble bygd, og når det ble revet"],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "buildings": [
+    {
+      "box": [-2318.9, 1397.2, -0.23, 14, 8.8, 3.7, 7.2],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#4a4a4f",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [
+          [-1.2, 0, "brick"],
+          [2.6, 0, "brick"]
+        ],
+        "wings": [
+          {
+            "from": -2.2,
+            "to": 2.2,
+            "out": 0.9,
+            "eave": 5,
+            "ridge": 7.4,
+            "features": [
+              ["F", 0.5, 1.2, 2, 1.6],
+              ["F", 0.5, 4.3, 1.1, 1.4]
+            ]
+          },
+          {
+            "from": -2.2,
+            "to": 2.2,
+            "out": 0.9,
+            "eave": 5,
+            "ridge": 7.4,
+            "features": [
+              ["D", 0.5, 0.5, 0.95, 2.05, "#7a5632"],
+              ["F", 0.5, 4.3, 1.1, 1.3]
+            ],
+            "back": true
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.14, 1.2, 1.1, 1.5],
+          ["F", 0.86, 1.2, 1.1, 1.5]
+        ],
+        "l-1": [
+          ["F", 0.14, 1.2, 1.1, 1.5],
+          ["F", 0.86, 1.2, 1.1, 1.5]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.1, 1.5],
+          ["F", 0.7, 1.2, 1.1, 1.5],
+          ["F", 0.5, 4.3, 1.1, 1.3]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.2, 1.1, 1.5],
+          ["F", 0.7, 1.2, 1.1, 1.5],
+          ["F", 0.36, 4.3, 0.9, 1.3],
+          ["F", 0.64, 4.3, 0.9, 1.3]
+        ]
+      }
+    },
+    {
+      "box": [-2342.2, 1417, 1.25, 11.6, 7.6, 3.6, 6.4],
+      "shape": "gable",
+      "wall": "#8b8377",
+      "roof": "#96705f",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.28, 0.1, 3.2, 3.2, "#5f554c"],
+          ["L", 0.79, 0.1, 2.8, 2.9, "#5f554c"]
+        ],
+        "l-1": [
+          ["L", 0.5, 0.1, 3.2, 3.2, "#5f554c"],
+          ["k", 0.1, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.2, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.85, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ],
+        "g1": [
+          ["k", 0.5, 4.6, 0.8, 1, "#e6e2d6"],
+          ["L", 0.5, 0.1, 2.8, 2.9, "#5f554c"]
+        ],
+        "g-1": [
+          ["k", 0.5, 4.6, 0.8, 1, "#e6e2d6"],
+          ["k", 0.25, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.75, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["birch", -2316, 1385, 9],
+      ["broadleaf", -2330, 1385, 10],
+      ["broadleaf", -2336, 1393, 9],
+      ["broadleaf", -2302, 1419, 8]
+    ],
+    "site": {
+      "planks": [[-2339, 1426.6, 0.3, 3, 1, 1.2]]
+    }
+  },
+  "replaces": [[-2344, 1419]]
+}
