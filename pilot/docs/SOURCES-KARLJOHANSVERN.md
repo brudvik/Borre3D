@@ -106,6 +106,13 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
 - The sheds along the wall, the two low buildings at the entrance and the long open shelter in the north are measured in the
   same photo. That the shelter was for bicycles is assumed, and so is the use of the sheds.
 
+## The workshops between Nedre vei and Magasin A (KARLJOHANSVERN-014)
+
+- Lengths, widths and heights are from the map and the laser model, and the shape of the roofs from the aerial photo of 1964.
+- The white wall with tall windows, the pink tiles, the sheet roof with its strip of glass, the round chimney and the ochre
+  house with a brick gable are in Widerøe 176046 from 1967. The sides that the photo does not show are assumed.
+- No source that was read says what was made here.
+
 ## The docks
 
 - **The large dock** was begun in the autumn of 1959 and was in use in the spring of 1962. It measures about 231 by 36 m in
