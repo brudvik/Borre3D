@@ -1,0 +1,39 @@
+{
+  "id": "BORRE-382",
+  "title": "Hytta i skogen på Mastebakke",
+  "facts": [
+    "En liten, firkantet hytte med lyst tak i en åpning i skogen. Rundt om ligger lyse flekker der det kan ha vært ryddet til flere hus"
+  ],
+  "sources": [
+    "Loddrett flyfoto sommeren 1960, prosjekt Nøtterøy - Tjøme 1960 (©norgeibilder.no): plass, størrelse og tak"
+  ],
+  "missing": [
+    "Når den ble bygd, og hvem som eide den",
+    "Bilder fra siden. Vegger, vinduer, dører og farger er antatt"
+  ],
+  "basis": "map",
+  "colours": "Flyfotoet er svart-hvitt. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [-136.5, -1278.5, 1.57, 6.3, 5.6, 2.4, 3.5],
+      "shape": "gable",
+      "wall": "#8d6a4c",
+      "roof": "#dcdad2",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.3,
+        "boarded": true,
+        "chimneys": [[0, 0, "brick"]]
+      },
+      "walls": {
+        "l1": [["F", 0.5, 1.1, 1, 1]],
+        "l-1": [
+          ["G", 0.3, 0.9, 1.6, 1.2],
+          ["D", 0.7, 0.2, 0.95, 2, "#4e5b4a"]
+        ],
+        "g1": [],
+        "g-1": [["F", 0.5, 1.1, 1.2, 1.1]]
+      }
+    }
+  ]
+}
