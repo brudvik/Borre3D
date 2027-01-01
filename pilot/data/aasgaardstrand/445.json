@@ -1,14 +1,18 @@
 {
   "id": "AASGAARDSTRAND-445",
-  "title": "Et ferdig hus og et som ble bygget",
+  "title": "Et ferdig hus og et som ble bygd om",
   "facts": [
-    "I 1960 sto det et ferdig hus med uthus her, og på nabotomta lå en firkant med lyse kanter og jord rundt. Det ser ut som grunnmuren til et nytt hus",
-    "I modellen er det nye huset ferdig, slik det trolig var fire år senere. Det er en antakelse",
-    "Husene er målt opp på loddrette flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+    "Huset nærmest hovedveien ble bygd om. I 1956 var det lavt og hvitt, med valmtak. Sommeren 1960 var taket borte, og det lå jord og lyse materialer rundt",
+    "I modellen er det nye huset ferdig, slik det trolig var fire år senere. Det er målt med laser, for det står her fremdeles",
+    "Det andre huset, med uthus, sto der i 1960. Det er ikke på fotoet fra 1956"
   ],
-  "sources": ["Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage"],
+  "sources": [
+    "Skråfoto fra fly av Widerøe, 3. september 1956 (Nasjonalbiblioteket, falt i det fri), nr. 103108, merket «Gullerud, Tønsbergveien»: huset før det ble bygd om",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: plass og høyde for husene som fremdeles står"
+  ],
   "missing": [
-    "Om det nye huset var ferdig i 1964",
+    "Om huset nærmest veien var ferdig ombygd i 1964",
     "Hvem som bodde der i 1964",
     "Når husene ble bygd",
     "Vegger, vinduer og farger. De er antatt"
@@ -52,7 +56,7 @@
       }
     },
     {
-      "box": [-1438, -3664, 1.5, 11, 8.6, 2.8, 4.5],
+      "box": [-1435.7, -3664.1, 1.47, 11.3, 11.2, 4.6, 9],
       "shape": "gable",
       "wall": "#d9c48a",
       "roof": "#6b6562",
