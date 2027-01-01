@@ -1,0 +1,47 @@
+{
+  "id": "KARLJOHANSVERN-048",
+  "title": "Den store dokka, med tankskipet «Harry Borthen»",
+  "facts": [
+    "Arbeidet med dokka begynte høsten 1959. Den var i bruk våren 1962, og tok skip på opptil 50 000 tonn",
+    "På flyfotoet fra 18. mai 1964 ligger et tankskip på rundt 230 meter i dokka. Det må være «Harry Borthen», byggenummer 150",
+    "Skipet ble døpt i dokka i slutten av april 1964 og levert 17. juli samme år. Det var det største skipet som var bygd ved Oslofjorden til da",
+    "Skipet er på 31 825 bruttotonn. Skroget ble satt sammen av deler fra flere verksteder",
+    "Neste skip i dokka ble «Jenny». Det kom ikke i gang før mot slutten av 1964",
+    "To høye kraner gikk på skinner langs dokka. Kranen på østsiden bøyer seg inn over skipet på flyfotoet"
+  ],
+  "sources": [
+    "Hans Gunnar Stamsø, «Skipsbygging på Horten gjennom 150 år», 1968, s. 299–305 (https://urn.nb.no/URN:NBN:no-nb_digibok_2012100106077)",
+    "Borreminne 2009, s. 63–65, «Naglegutten som ble verftsdirektør» (https://www.borreminne.com/article/357-naglegutten-som-ble-verftsdirektor): det første skipet over 50 000 tonn",
+    "Norsk Motor- og Dieselhistorie, «Horten Verft» (https://mtdb.no/index.php/Horten_Verft)",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Skråfoto i farger fra Widerøe, 7. september 1967 (Nasjonalbiblioteket, falt i det fri), nr. 181761: fargene, takene og vinduene",
+    "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder"
+  ],
+  "missing": [
+    "Fargene på skipet. Grått skrog, rød bunn og lys skorstein er antatt",
+    "Hvor langt innredningen var kommet. Flyfotoet viser broen, akterhuset og rørene på dekk",
+    "Hvor mange etasjer overbygget hadde"
+  ],
+  "basis": "photo",
+  "colours": "Grått skrog, rød bunn og hvite hus. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [1733.8, 5168.2, -1.2147, 229, 31.2, 7, 17],
+      "shape": "flat",
+      "wall": "#7f858a",
+      "roof": "#7a5146",
+      "isBare": true,
+      "drawn": true,
+      "parts": {
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    }
+  ]
+}

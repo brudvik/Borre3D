@@ -194,6 +194,15 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
 - The use of most of the smaller houses is not known. The cards say so.
 - `src/karljohansvern/yard` draws the windows with small panes, the roof lights, the arched roofs and the gates.
 
+## The ships, the slip and the cranes (KARLJOHANSVERN-048 to 052)
+
+- The aerial photo gives the place, length and width of every ship. Stamsø (1968, pp. 299–305) tells what the yard had in
+  hand: HARRY BORTHEN was named in the dock in April 1964, OSLO was afloat from 17 January, and the first section of
+  TRONDHEIM was set down the same day. Only HARRY BORTHEN is certain. The others are called probable on the cards.
+- The ship in the old dock (62 by 10 m), the tanker at the west quay (about 160 m) and the small craft have no name.
+- The guard ship by the south quay fits the Andenes class: 56.8 by 9.3 m, three ships taken over in the same weeks.
+- The colours of the cranes are from Widerøe 181761 (1967). Hull colours, decks and deckhouses are assumed.
+
 ## The docks
 
 - **The large dock** was begun in the autumn of 1959 and was in use in the spring of 1962. It measures about 231 by 36 m in

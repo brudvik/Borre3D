@@ -12,7 +12,12 @@ import { buildNavyChurch } from './navy-church/navy-church.js';
 import { buildMagazines } from './magazines/magazines.js';
 import { buildNavyQuays } from './navy-quays.js';
 import { buildYardHalls } from './yard-halls.js';
+import { buildFloatingDocks } from './ships/floating-docks.js';
+import { buildNavyShips } from './ships/navy-ships.js';
+import { buildTankers } from './ships/tankers.js';
+import { buildYardCranes } from './yard/cranes.js';
 import { dressWorkshops } from './yard/workshops.js';
+import { furnishYardSquare } from './yard/yard-square.js';
 import { buildYardGate } from './yard-gate/yard-gate.js';
 
 /**
@@ -31,5 +36,12 @@ export function buildNavalBase() {
   buildNavyOffices(parts);
   buildYardHalls();
   dressWorkshops();
+  furnishYardSquare();
+  buildYardCranes(parts);
+  const ships = new Map();
+  buildFloatingDocks(ships);
+  buildTankers(ships);
+  buildNavyShips(ships);
+  createBuilder(0, 0, 0, 0, ships).finish();
   createBuilder(0, 0, 0, 0, parts).finish();
 }
