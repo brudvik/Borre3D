@@ -1,0 +1,95 @@
+{
+  "id": "HORTEN-576",
+  "title": "Parkveien 2, gulhvitt hus på hjørnet",
+  "facts": [
+    "Gulhvitt hus i to etasjer med brunt valmtak, på hjørnet av Parkveien og Fyrmesterveien",
+    "Under taket var vinduene dekket av lyse rullegardiner",
+    "Foran huset ligger et lavt uthus, nesten skjult av blomstrende busker",
+    "Målt i fotoene er huset omtrent 8,1 x 9,0 m, og mønet ligger 7,5 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002487",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Parkveien 2",
+  "property": "19/90",
+  "buildings": [
+    {
+      "box": [1398.5, 2098.9, 1.052, 8.1, 9.0, 5.02, 7.5],
+      "shape": "hip",
+      "wall": "#d2c6a9",
+      "roof": "#857771",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0.06, 0.0, "white"]],
+        "plinthColour": "#8d8880"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.145, 3.76, 1.7, 1.16],
+          ["T", 0.714, 3.47, 1.42, 1.39],
+          ["T", 0.165, 0.84, 1.62, 1.31],
+          ["T", 0.71, 0.68, 1.43, 1.5]
+        ],
+        "l-1": [
+          ["T", 0.855, 3.76, 1.7, 1.16],
+          ["T", 0.286, 3.47, 1.42, 1.39],
+          ["T", 0.835, 0.84, 1.62, 1.31],
+          ["T", 0.29, 0.68, 1.43, 1.5],
+          ["D", 0.5, 0.25, 0.95, 2.05]
+        ],
+        "g-1": [
+          ["T", 0.16, 3.56, 1.7, 1.5],
+          ["T", 0.852, 3.54, 1.7, 1.5],
+          ["T", 0.16, 0.85, 1.7, 1.5],
+          ["T", 0.854, 0.81, 1.7, 1.5]
+        ],
+        "g1": [
+          ["T", 0.84, 3.56, 1.7, 1.5],
+          ["T", 0.148, 3.54, 1.7, 1.5],
+          ["T", 0.84, 0.85, 1.7, 1.5],
+          ["T", 0.146, 0.81, 1.7, 1.5]
+        ]
+      }
+    },
+    {
+      "box": [1407.6, 2089.7, 1.052, 3.4, 3.2, 1.9, 2.2],
+      "shape": "gable",
+      "wall": "#8f9094",
+      "roof": "#a3a3a6",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {}
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1410.7, 2090.5, 5],
+      ["broadleaf", 1411.5, 2096.0, 7],
+      ["appleInBloom", 1385.8, 2098.0, 6],
+      ["broadleaf", 1376.8, 2111.3, 7],
+      ["broadleaf", 1403.3, 2088.3, 5],
+      ["broadleaf", 1396.2, 2088.0, 4]
+    ],
+    "clear": [
+      [
+        [1381.5, 2081.9],
+        [1415.5, 2081.9],
+        [1415.5, 2115.9],
+        [1381.5, 2115.9]
+      ]
+    ]
+  },
+  "replaces": [[1398.8, 2100.3]]
+}
