@@ -1,0 +1,249 @@
+{
+  "id": "ADAL-040",
+  "title": "Dal gård, nedre tun",
+  "facts": [
+    "Nord for gårdsveien ligger et helt tun av lange, lave hus. Mot jordet i vest er veggen hvit mur, over 50 meter lang, og taket er av gammel tegl",
+    "Like ovenfor tunet sto et lavt, hvitt hus med et lite tårn midt på taket. Det synes tydelig på postkortet Widerøe tok av Læret, og på skråbildene av Dal"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1956 (Nasjonalbiblioteket, falt i det fri), nr. BK-4112 og BK-4113",
+    "Skråfoto fra Widerøe, 3. september 1956 (Nasjonalbiblioteket, falt i det fri), nr. 103133",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002690",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som drev gården i 1964",
+    "Når husene ble bygd",
+    "Hva tårnet på taket var til",
+    "Veggene inne på tunet. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Solerødveien 86",
+  "property": "6/1",
+  "buildings": [
+    {
+      "box": [-2045.6, -2221, 1.53, 33, 11.4, 3.6, 7],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#94655a",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.4,
+        "chimneys": [[6, 0, "white"]],
+        "wings": [
+          {
+            "from": -16,
+            "to": -7,
+            "out": 4,
+            "eave": 3.6,
+            "ridge": 7,
+            "features": [
+              ["k", 0.3, 1.2, 0.9, 0.8],
+              ["k", 0.7, 1.2, 0.9, 0.8],
+              ["k", 0.5, 4.2, 0.8, 1]
+            ],
+            "back": true
+          }
+        ],
+        "boarded": true
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.2, 0.1, 3, 3, "#6c5a4a"],
+          ["L", 0.5, 0.1, 3, 3, "#6c5a4a"],
+          ["L", 0.8, 0.1, 3, 3, "#6c5a4a"]
+        ],
+        "l-1": [
+          ["k", 0.06, 1.2, 0.9, 0.8],
+          ["k", 0.14, 1.2, 0.9, 0.8],
+          ["k", 0.22, 1.2, 0.9, 0.8],
+          ["k", 0.3, 1.2, 0.9, 0.8],
+          ["k", 0.38, 1.2, 0.9, 0.8],
+          ["k", 0.46, 1.2, 0.9, 0.8],
+          ["k", 0.54, 1.2, 0.9, 0.8],
+          ["k", 0.62, 1.2, 0.9, 0.8],
+          ["k", 0.7, 1.2, 0.9, 0.8],
+          ["k", 0.78, 1.2, 0.9, 0.8],
+          ["k", 0.86, 1.2, 0.9, 0.8],
+          ["k", 0.94, 1.2, 0.9, 0.8]
+        ],
+        "g1": [],
+        "g-1": [
+          ["k", 0.3, 1.2, 0.9, 0.8],
+          ["k", 0.7, 1.2, 0.9, 0.8],
+          ["k", 0.5, 4.4, 0.8, 1]
+        ]
+      }
+    },
+    {
+      "box": [-2044.4, -2197, 1.53, 15, 9.6, 3.3, 6.2],
+      "shape": "gable",
+      "wall": "#8a3436",
+      "roof": "#94655a",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.3,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["L", 0.5, 0.1, 3, 2.8, "#6c2b2e"]],
+        "l-1": [
+          ["k", 0.2, 1.3, 0.8, 0.8, "#e6e2d6"],
+          ["k", 0.5, 1.3, 0.8, 0.8, "#e6e2d6"],
+          ["k", 0.8, 1.3, 0.8, 0.8, "#e6e2d6"]
+        ],
+        "g1": [["L", 0.5, 0.1, 2.8, 2.8, "#6c2b2e"]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-2039.4, -2250.6, 1.53, 23.6, 10, 4.2, 7.4],
+      "shape": "gable",
+      "wall": "#8a3436",
+      "roof": "#7f5f55",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.1, 3, 3, "#6c2b2e"],
+          ["L", 0.7, 0.1, 3, 3, "#6c2b2e"]
+        ],
+        "l-1": [
+          ["k", 0.12, 1.3, 0.9, 0.9, "#e6e2d6"],
+          ["k", 0.3, 1.3, 0.9, 0.9, "#e6e2d6"],
+          ["k", 0.7, 1.3, 0.9, 0.9, "#e6e2d6"],
+          ["k", 0.88, 1.3, 0.9, 0.9, "#e6e2d6"],
+          ["k", 0.12, 3.1, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.3, 3.1, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.5, 3.1, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.7, 3.1, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.88, 3.1, 0.8, 0.7, "#e6e2d6"]
+        ],
+        "g1": [["L", 0.5, 0.1, 2.8, 2.8, "#6c2b2e"]],
+        "g-1": [
+          ["k", 0.5, 4.8, 0.8, 1, "#e6e2d6"],
+          ["k", 0.3, 1.3, 0.8, 0.8, "#e6e2d6"],
+          ["k", 0.7, 1.3, 0.8, 0.8, "#e6e2d6"]
+        ]
+      }
+    },
+    {
+      "box": [-2023, -2218, 1.55, 23.6, 10.4, 3.2, 5.6],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#b9b5aa",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.3,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["k", 0.1, 1.2, 1, 0.9],
+          ["k", 0.23, 1.2, 1, 0.9],
+          ["k", 0.36, 1.2, 1, 0.9],
+          ["k", 0.49, 1.2, 1, 0.9],
+          ["k", 0.62, 1.2, 1, 0.9],
+          ["k", 0.75, 1.2, 1, 0.9],
+          ["k", 0.88, 1.2, 1, 0.9]
+        ],
+        "l-1": [
+          ["L", 0.3, 0.1, 2.8, 2.6, "#8b8a84"],
+          ["L", 0.7, 0.1, 2.8, 2.6, "#8b8a84"]
+        ],
+        "g1": [["k", 0.5, 1.2, 1, 0.9]],
+        "g-1": [["L", 0.5, 0.1, 2.6, 2.5, "#8b8a84"]]
+      }
+    },
+    {
+      "box": [-2018.4, -2247.6, 1.55, 16.6, 8, 3, 5.6],
+      "shape": "gable",
+      "wall": "#8a3436",
+      "roof": "#6f5c5c",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.3,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["k", 0.15, 1.2, 0.9, 0.8, "#e6e2d6"],
+          ["k", 0.5, 1.2, 0.9, 0.8, "#e6e2d6"],
+          ["k", 0.85, 1.2, 0.9, 0.8, "#e6e2d6"]
+        ],
+        "l-1": [["L", 0.5, 0.1, 2.8, 2.5, "#6c2b2e"]],
+        "g1": [["L", 0.5, 0.1, 2.6, 2.4, "#6c2b2e"]],
+        "g-1": [["k", 0.5, 1.3, 0.8, 0.8, "#e6e2d6"]]
+      }
+    },
+    {
+      "box": [-1985, -2240.4, 0.1, 17.4, 9.4, 3, 5.4],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#b9b5aa",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.4,
+        "chimneys": [[5, 0, "white"]],
+        "dormers": [
+          {
+            "at": -1.2,
+            "width": 2.2,
+            "sill": 4,
+            "eave": 5.7,
+            "ridge": 6.7,
+            "shape": "gable",
+            "features": [["G", 0.5, 4.5, 1.3, 0.9]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.12, 1.1, 1.4, 1.1],
+          ["F", 0.3, 1.1, 1.4, 1.1],
+          ["F", 0.7, 1.1, 1.4, 1.1],
+          ["F", 0.88, 1.1, 1.4, 1.1],
+          ["D", 0.5, 0.5, 0.95, 2.05, "#7a5632"]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.1, 1.15, 1.25],
+          ["F", 0.5, 1.1, 1.15, 1.25],
+          ["F", 0.8, 1.1, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.1, 1.15, 1.25],
+          ["F", 0.7, 1.1, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.1, 1.15, 1.25],
+          ["F", 0.7, 1.1, 1.15, 1.25]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["spruce", -2003, -2196, 16],
+      ["spruce", -1996, -2204, 15],
+      ["conifer", -1985, -2212, 16],
+      ["spruce", -2009, -2184, 17],
+      ["conifer", -1974, -2232, 13]
+    ]
+  }
+}
