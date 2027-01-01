@@ -1,0 +1,73 @@
+{
+  "id": "AASGAARDSTRAND-451",
+  "title": "Hytta på Kirkenga",
+  "facts": [
+    "En liten, lys hytte og et uthus ved veien gjennom skogen, med en lang, smal åker på østsiden",
+    "På åkeren står det små busker eller trær på rad. Det kan være bær eller unge juletrær",
+    "Et lyst firkantet felt ved hytta er et jordstykke eller en rad drivbenker. I dag står det et nyere hus her",
+    "Husene er målt opp på loddrette flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets stedsnavnregister: navnet Kirkenga"
+  ],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når husene ble bygd",
+    "Hva som vokste i radene på åkeren",
+    "Vegger, vinduer og farger. De er antatt"
+  ],
+  "basis": "map",
+  "colours": "Fargene er antatt",
+  "buildings": [
+    {
+      "box": [-878.5, -2697, 1.53, 10.6, 6, 2.5, 3.9],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#dcdad2",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.3,
+        "chimneys": [[2, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.14, 1.3, 1.1, 1.3],
+          ["F", 0.86, 1.3, 1.1, 1.3],
+          ["D", 0.5, 0.3, 0.95, 2.05, "#6a4a35"]
+        ],
+        "l-1": [
+          ["F", 0.14, 1.3, 1.1, 1.3],
+          ["F", 0.5, 1.3, 1.1, 1.3],
+          ["F", 0.86, 1.3, 1.1, 1.3]
+        ],
+        "g1": [["F", 0.5, 1.3, 1.1, 1.3]],
+        "g-1": [["F", 0.5, 1.3, 1.1, 1.3]]
+      }
+    },
+    {
+      "box": [-882.3, -2681.3, -0.03, 7, 10.6, 2.4, 4.2],
+      "shape": "gable",
+      "wall": "#8d8880",
+      "roof": "#a0705a",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.3, 0.1, 0.95, 2.05, "#6f6a64"],
+          ["k", 0.7, 1.2, 0.7, 0.6]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ]
+}
