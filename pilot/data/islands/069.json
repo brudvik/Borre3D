@@ -1,0 +1,45 @@
+{
+  "id": "OYENE-069",
+  "title": "Smalsporet på Mellomøya",
+  "facts": [
+    "Marinen hadde flere kilometer med smalspor på Mellomøya og Østøya, mellom verksteder, lagre og kaier",
+    "Ammunisjon og miner ble trillet på små vogner",
+    "Her er stykket som er lettest å følge på flyfotoet, gjennom skogen fra lasteplassen og mot magasinene i øst",
+    "Skinnene ble senere solgt til museumsbanen Lommedalsbanen"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute. Traseen er synlig, men ikke skinnene",
+    "Wikipedia, «Østøya» (https://no.wikipedia.org/wiki/%C3%98st%C3%B8ya): smalsporet og salget",
+    "Wikipedia, «Mellomøya» (https://no.wikipedia.org/wiki/Mellom%C3%B8ya)"
+  ],
+  "missing": [
+    "Når sporet ble lagt, og hvor bredt det var. 60 centimeter er antatt",
+    "Resten av linjenettet. Bare dette stykket er tegnet på Mellomøya"
+  ],
+  "basis": "assumed",
+  "colours": "Rustne skinner på tresviller. Alt er antatt",
+  "buildings": [
+    {
+      "box": [712.4, 6686.1, -0.4363, 2, 1.1, 1, 1.6],
+      "shape": "flat",
+      "wall": "#7d776e",
+      "roof": "#6f7a45",
+      "isBare": true,
+      "parts": {
+        "chimneys": [],
+        "flat": {
+          "edge": "#8a857b",
+          "high": 0.1,
+          "over": 0
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      },
+      "drawn": true
+    }
+  ]
+}
