@@ -1,0 +1,110 @@
+{
+  "id": "OYENE-030",
+  "title": "Det store feriehuset mot Drasund",
+  "facts": [
+    "Et langt hus med en fløy i sør, rundt et lite gårdsrom med en lav mur",
+    "Taket er over sytten meter langt. Det er mer enn dobbelt så mye som de fleste hyttene på øya",
+    "Nord for Drasund ligger hyttene tettest ved Løvøypollen, en grunn og sivgrodd bukt"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "ut.no, «Løvøya i Horten» (https://ut.no/turforslag/115305)",
+    "Wikipedia, «Løvøya (Horten)» (https://no.wikipedia.org/wiki/L%C3%B8v%C3%B8ya_(Horten))"
+  ],
+  "missing": [
+    "Hvem som eide hytta, og året den ble bygd",
+    "Veggene, vinduene og fargene. Flyfotoet viser bare taket",
+    "Flaggstanga er antatt",
+    "Hva huset ble brukt til"
+  ],
+  "basis": "photo",
+  "colours": "Lys kledning og lyst tak. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [-861.2, 7641.4, -0.8727, 17.6, 6.2, 2.8, 4.6],
+      "shape": "gable",
+      "wall": "#d8d1bb",
+      "roof": "#787973",
+      "parts": {
+        "chimneys": [[0.15, 0, "brick"]],
+        "wallKind": 1,
+        "plinth": 0.5,
+        "plinthColour": "#8d8a82",
+        "roofKind": 4
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.15, 0.95, 1.1, 1.15, "#efece2"],
+          ["T", 0.29, 0.95, 1.1, 1.15, "#efece2"],
+          ["T", 0.43, 0.95, 1.1, 1.15, "#efece2"],
+          ["T", 0.57, 0.95, 1.7, 1.15, "#efece2"],
+          ["T", 0.71, 0.95, 1.1, 1.15, "#efece2"],
+          ["T", 0.85, 0.95, 1.1, 1.15, "#efece2"]
+        ],
+        "l-1": [
+          ["D", 0.3, 0.25, 0.9, 2, "#4f5b4a"],
+          ["T", 0.18, 1.1, 0.8, 0.9, "#efece2"],
+          ["T", 0.82, 1.1, 0.8, 0.9, "#efece2"]
+        ],
+        "g1": [["T", 0.5, 1, 1.1, 1.1, "#efece2"]],
+        "g-1": [["T", 0.5, 1, 1.1, 1.1, "#efece2"]],
+        "trim": "#efece2"
+      }
+    },
+    {
+      "box": [-858.4, 7633.4, 0.6283, 8.6, 4.2, 2.5, 3.9],
+      "shape": "gable",
+      "wall": "#d8d1bb",
+      "roof": "#787973",
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "plinth": 0.5,
+        "plinthColour": "#8d8a82",
+        "roofKind": 4
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.15, 0.95, 1.7, 1.15, "#efece2"],
+          ["T", 0.85, 0.95, 1.1, 1.15, "#efece2"]
+        ],
+        "l-1": [
+          ["D", 0.5, 0.25, 0.9, 2, "#4f5b4a"],
+          ["T", 0.18, 1.1, 0.8, 0.9, "#efece2"],
+          ["T", 0.82, 1.1, 0.8, 0.9, "#efece2"]
+        ],
+        "g1": [["T", 0.5, 1, 1.1, 1.1, "#efece2"]],
+        "g-1": [["T", 0.5, 1, 1.1, 1.1, "#efece2"]],
+        "trim": "#efece2"
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [-874.2, 7646.6],
+        [-858.4, 7627.7],
+        [-848.2, 7636.2],
+        [-864.0, 7655.1]
+      ],
+      [
+        [-861.4, 7624.3],
+        [-848.8, 7633.5],
+        [-855.4, 7642.5],
+        [-868.0, 7633.3]
+      ]
+    ],
+    "fences": [
+      [
+        [
+          [-865.6, 7635.4],
+          [-862.2, 7631.2]
+        ],
+        "stone",
+        0.9
+      ]
+    ],
+    "flagpoles": [[-868, 7628, 8]]
+  }
+}
