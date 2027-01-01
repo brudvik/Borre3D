@@ -1,0 +1,81 @@
+{
+  "id": "HORTEN-630",
+  "title": "Parkveien 7, rødt hus bak grantrærne",
+  "facts": [
+    "Mørkerødt trehus med bratt, grått tak og en overbygd terrasse i hjørnet mot hagen",
+    "Fra veien var det nesten skjult av høye graner og løvtrær",
+    "Rett bak lå gartneriet og de store, hvite tilbyggene på nabotomta",
+    "Huset er tegnet etter et fargefoto fra 1960 og står også på flyfotoet fra 1964",
+    "Målt i fotoene er huset omtrent 9,2 x 8,4 m, og mønet ligger 7,3 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002488",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Terrassen er delvis skjult av trær, og størrelsen er anslått",
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Parkveien 7",
+  "property": "19/47",
+  "buildings": [
+    {
+      "box": [1308.2, 2030.2, 1.06, 9.2, 8.4, 3.1, 7.3],
+      "shape": "gable",
+      "wall": "#6f2a35",
+      "roof": "#75656c",
+      "parts": {
+        "plinth": 0.4,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -0.2,
+            "to": 4.5,
+            "out": 1.9,
+            "high": 3.1,
+            "low": 2.3,
+            "open": true,
+            "floor": 0.35,
+            "rail": 0.8,
+            "features": []
+          }
+        ],
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["T", 0.25, 1.3, 1.5, 1.3]],
+        "l-1": [["T", 0.75, 1.3, 1.5, 1.3]],
+        "g-1": [
+          ["T", 0.4, 4.2, 1.2, 1.2],
+          ["T", 0.3, 1.3, 1.3, 1.3]
+        ],
+        "g1": [
+          ["T", 0.6, 4.2, 1.2, 1.2],
+          ["T", 0.7, 1.3, 1.3, 1.3]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["spruce", 1294.6, 2036.2, 11],
+      ["spruce", 1293.9, 2040.5, 12],
+      ["spruce", 1313.1, 2031.5, 9],
+      ["broadleaf", 1309.1, 2022.2, 6],
+      ["broadleaf", 1310.5, 2030.2, 6]
+    ],
+    "clear": [
+      [
+        [1291.2, 2013.2],
+        [1325.2, 2013.2],
+        [1325.2, 2047.2],
+        [1291.2, 2047.2]
+      ]
+    ]
+  }
+}
