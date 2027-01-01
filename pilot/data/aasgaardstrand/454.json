@@ -1,0 +1,136 @@
+{
+  "id": "AASGAARDSTRAND-454",
+  "title": "Murhuset ved Kirkeenga",
+  "facts": [
+    "Pusset, lyst hus med rustrødt tegltak. Gavlen mot sør er skåret av øverst, og en hvit ark med ett vindu ser mot øst",
+    "Langs hele østsiden går et lavere tilbygg med eget tegltak. I 1960 så det uferdig ut, med stein og bare jorder rundt",
+    "Et stort tre sto rett vest for huset. Det blomstret hvitt da bildet ble tatt i 1960, og kan være en kastanje",
+    "Øst i hagen ligger et lite skur med flatt, lyst tak. I dag står et nyere hus på tomta"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002685",
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115600 og 115601",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage"
+  ],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når huset ble bygd, og når det ble revet",
+    "Hva skuret ble brukt til",
+    "Veggene mot vest og nord. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [-861.6, -3011.4, 1.55, 12, 8.6, 3.9, 7.4],
+      "shape": "gable",
+      "wall": "#d6d2c4",
+      "roof": "#a5604a",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[1, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 0,
+        "halfHip": 0.45,
+        "dormers": [
+          {
+            "at": -0.4,
+            "width": 2.3,
+            "sill": 4,
+            "eave": 5.8,
+            "ridge": 6.9,
+            "shape": "gable",
+            "features": [["F", 0.5, 4.4, 0.9, 1.2]]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -5.8,
+            "to": -1.2,
+            "out": 2,
+            "high": 3.6,
+            "low": 2.6,
+            "roof": "lean",
+            "features": [
+              ["D", 0.15, 0.5, 0.95, 2.05, "#6b3b3b"],
+              ["F", 0.65, 1.2, 1.1, 1.1]
+            ]
+          },
+          {
+            "face": "l",
+            "from": -1.2,
+            "to": 5.6,
+            "out": 3.6,
+            "high": 3.7,
+            "low": 2.6,
+            "roof": "lean",
+            "features": [
+              ["F", 0.3, 1.1, 1.5, 1.2],
+              ["F", 0.75, 1.1, 1.5, 1.2]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["F", 0.9, 1.3, 1.1, 1.3]],
+        "l-1": [
+          ["F", 0.14, 1.3, 1.1, 1.3],
+          ["F", 0.5, 1.3, 1.1, 1.3],
+          ["F", 0.86, 1.3, 1.1, 1.3]
+        ],
+        "g1": [
+          ["F", 0.3, 1.3, 1.1, 1.3],
+          ["F", 0.7, 1.3, 1.1, 1.3],
+          ["F", 0.5, 4.3, 1, 1.3]
+        ],
+        "g-1": [
+          ["F", 0.27, 0.9, 1.2, 1.7],
+          ["F", 0.66, 0.9, 1.3, 1.6],
+          ["F", 0.45, 4.3, 1, 1.4]
+        ]
+      }
+    },
+    {
+      "box": [-826.3, -2994.8, 0, 5.4, 5.2, 2.5, 2.6],
+      "shape": "flat",
+      "wall": "#a59f90",
+      "roof": "#c9c5bb",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["O", 0.3, 0.9, 1.2, 1]],
+        "l-1": [],
+        "g1": [],
+        "g-1": [["O", 0.35, 0.2, 1.4, 1.9]]
+      }
+    },
+    {
+      "box": [-846, -2990.6, 0, 3.4, 2.6, 1.8, 2.2],
+      "shape": "lean",
+      "wall": "#8d8880",
+      "roof": "#6b655c",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [["broadleaf", -876, -3002, 12]]
+  }
+}
