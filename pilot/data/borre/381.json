@@ -1,0 +1,45 @@
+{
+  "id": "BORRE-381",
+  "title": "Uthuset nord på Mastebakke",
+  "facts": [
+    "Et langt, lavt hus med mørkt tak i skogkanten, like ved stien ned til sjøen. Det står et hus på samme plass i dag"
+  ],
+  "sources": [
+    "Loddrett flyfoto sommeren 1960, prosjekt Nøtterøy - Tjøme 1960 (©norgeibilder.no): plass, størrelse og tak",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset som står der i dag"
+  ],
+  "missing": [
+    "Hva det ble brukt til. Det kan også ha vært et bolighus",
+    "Bilder fra siden. Vegger, vinduer, dører og farger er antatt"
+  ],
+  "basis": "map",
+  "colours": "Flyfotoet er svart-hvitt. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [-145.9, -1124.8, 1.57, 14, 7.3, 2.8, 5.1],
+      "shape": "gable",
+      "wall": "#8a8073",
+      "roof": "#85807a",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["K", 0.3, 1.2, 0.8, 0.7],
+          ["K", 0.7, 1.2, 0.8, 0.7]
+        ],
+        "l-1": [
+          ["L", 0.3, 0.1, 2.4, 2.2, "#5f554c"],
+          ["D", 0.6, 0.05, 1, 2.05, "#5f554c"],
+          ["K", 0.8, 1.2, 0.8, 0.7]
+        ],
+        "g1": [],
+        "g-1": [["K", 0.5, 1.2, 0.8, 0.7]]
+      }
+    }
+  ]
+}
