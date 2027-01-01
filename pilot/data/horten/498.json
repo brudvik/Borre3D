@@ -1,0 +1,75 @@
+{
+  "id": "HORTEN-498",
+  "title": "St. Halvards vei 1, kremgult hus med brune vinduer",
+  "facts": [
+    "Kremgult hus med grått, halvvalmet skifertak og brune vindusrammer",
+    "Hagen var full av blomstrende frukttrær i mai 1960",
+    "Målt i fotoene er huset omtrent 7,7 x 8,6 m, og mønet ligger 7,5 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002492",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "St Halvards vei 1",
+  "property": "20/153",
+  "buildings": [
+    {
+      "box": [1088.9, 1987.3, 1.006, 7.7, 8.6, 3.73, 7.55],
+      "shape": "gable",
+      "wall": "#d6c7ab",
+      "roof": "#887a73",
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [[-0.28, 0.0, "dark"]],
+        "halfHip": 0.3,
+        "plinthColour": "#8d8880"
+      },
+      "walls": {
+        "l1": [
+          ["S", 0.266, 0.74, 1.6, 1.54, "#6d4a3a"],
+          ["S", 0.745, 0.95, 1.53, 1.38, "#6d4a3a"]
+        ],
+        "l-1": [
+          ["S", 0.734, 0.74, 1.6, 1.54, "#6d4a3a"],
+          ["S", 0.255, 0.95, 1.53, 1.38, "#6d4a3a"],
+          ["D", 0.5, 0.25, 0.95, 2.05]
+        ],
+        "g-1": [
+          ["T", 0.304, 2.86, 1.53, 1.85, "#6d4a3a"],
+          ["T", 0.677, 3.01, 1.82, 2.0, "#6d4a3a"],
+          ["F", 0.703, 1.06, 1.97, 1.42, "#6d4a3a"]
+        ],
+        "g1": [
+          ["T", 0.696, 2.86, 1.53, 1.85, "#6d4a3a"],
+          ["T", 0.323, 3.01, 1.82, 2.0, "#6d4a3a"],
+          ["F", 0.297, 1.06, 1.97, 1.42, "#6d4a3a"]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1082.4, 1984.8, 4.5],
+      ["appleInBloom", 1099.3, 1969.6, 5],
+      ["appleInBloom", 1099.4, 1981.1, 4.5],
+      ["appleInBloom", 1106.2, 1975.3, 4.5]
+    ],
+    "clear": [
+      [
+        [1071.9, 1970.3],
+        [1105.9, 1970.3],
+        [1105.9, 2004.3],
+        [1071.9, 2004.3]
+      ]
+    ]
+  },
+  "replaces": [[1092.4, 1982.9]]
+}
