@@ -1,0 +1,132 @@
+{
+  "id": "KARLJOHANSVERN-033",
+  "title": "Den lange gule brakka ved Vollen",
+  "facts": [
+    "En brakke i én etasje, hele 84 meter lang, med svart tak og valmet ende mot sør",
+    "Den ligger der prestegården slutter og den åpne sletta Vollen begynner. Inngangen i sør har ett vindu på hver side",
+    "Verneplanen har med en lang énetasjes brakke fra 1840, som ble skole for Sjømilitære korps i 1865 og siden messen «Carl Johan». Om det er dette huset, har vi ikke fått bekreftet",
+    "Et lite murhus med flatt tak sto ved stien rett sør for brakka"
+  ],
+  "sources": [
+    "Landsverneplan for Forsvaret, Karljohansvern (https://lovdata.no/dokument/LF/forskrift/2006-05-31-588): hva husene ble brukt til, og byggeår. Korpsskolen (inventar 0049)",
+    "Borreminne 1999, s. 140, «Byens storstue og fagforeningshus» (https://www.borreminne.com/article/188-byens-storstue-og-fagforeningshus): messen «Carl Johan»",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Skråfoto i farger fra Widerøe, 1969 (Nasjonalbiblioteket, falt i det fri), nr. 191467: fargene, takene og vinduene",
+    "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder"
+  ],
+  "missing": [
+    "Om dette er korpsskolen fra 1840",
+    "Hva brakka ble brukt til i 1964",
+    "Langsiden mot vest. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Gult med hvite vinduer og svart tak, som på fargebildet fra 1969",
+  "buildings": [
+    {
+      "box": [2285, 4763.9, 1.5254, 83.6, 12.9, 3, 5.5],
+      "shape": "hip",
+      "wall": "#a3753a",
+      "roof": "#4b4d50",
+      "parts": {
+        "chimneys": [
+          [-36, 0, "dark"],
+          [-31, -1.5, "dark"],
+          [-8, 0, "dark"],
+          [-4.5, 0, "dark"],
+          [0, 0, "dark"],
+          [14, 0, "dark"],
+          [27, 0, "dark"],
+          [36, 0, "dark"]
+        ],
+        "wallKind": 1,
+        "plinth": 0.4,
+        "plinthColour": "#8a857b"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.03, 0.9, 1.1, 1.5, "#efece2"],
+          ["T", 0.06, 0.9, 1.1, 1.5, "#efece2"],
+          ["T", 0.1, 0.9, 1.1, 1.5, "#efece2"],
+          ["T", 0.17, 0.9, 1.1, 1.5, "#efece2"],
+          ["T", 0.2, 0.9, 1.1, 1.5, "#efece2"],
+          ["T", 0.26, 0.9, 1.1, 1.5, "#efece2"],
+          ["T", 0.3, 0.9, 1.1, 1.5, "#efece2"],
+          ["T", 0.35, 0.9, 1.1, 1.5, "#efece2"],
+          ["T", 0.41, 0.9, 1.1, 1.5, "#efece2"],
+          ["T", 0.46, 0.9, 1.1, 1.5, "#efece2"],
+          ["T", 0.52, 0.9, 1.1, 1.5, "#efece2"],
+          ["T", 0.56, 0.9, 1.1, 1.5, "#efece2"],
+          ["T", 0.62, 0.9, 1.1, 1.5, "#efece2"],
+          ["T", 0.67, 0.9, 1.1, 1.5, "#efece2"],
+          ["T", 0.73, 0.9, 1.1, 1.5, "#efece2"],
+          ["T", 0.77, 0.9, 1.1, 1.5, "#efece2"],
+          ["T", 0.83, 0.9, 1.1, 1.5, "#efece2"],
+          ["T", 0.87, 0.9, 1.1, 1.5, "#efece2"],
+          ["T", 0.92, 0.9, 1.1, 1.5, "#efece2"],
+          ["T", 0.96, 0.9, 1.1, 1.5, "#efece2"]
+        ],
+        "l-1": [
+          ["T", 0.03, 0.9, 1.1, 1.5, "#efece2"],
+          ["T", 0.08, 0.9, 1.1, 1.5, "#efece2"],
+          ["T", 0.14, 0.9, 1.1, 1.5, "#efece2"],
+          ["T", 0.19, 0.9, 1.1, 1.5, "#efece2"],
+          ["T", 0.29, 0.9, 1.1, 1.5, "#efece2"],
+          ["T", 0.34, 0.9, 1.1, 1.5, "#efece2"],
+          ["T", 0.39, 0.9, 1.1, 1.5, "#efece2"],
+          ["T", 0.44, 0.9, 1.1, 1.5, "#efece2"],
+          ["T", 0.54, 0.9, 1.1, 1.5, "#efece2"],
+          ["T", 0.59, 0.9, 1.1, 1.5, "#efece2"],
+          ["T", 0.64, 0.9, 1.1, 1.5, "#efece2"],
+          ["T", 0.69, 0.9, 1.1, 1.5, "#efece2"],
+          ["T", 0.79, 0.9, 1.1, 1.5, "#efece2"],
+          ["T", 0.84, 0.9, 1.1, 1.5, "#efece2"],
+          ["T", 0.9, 0.9, 1.1, 1.5, "#efece2"],
+          ["T", 0.96, 0.9, 1.1, 1.5, "#efece2"],
+          ["D", 0.24, 0.25, 1.1, 2.1, "#efece2"],
+          ["D", 0.49, 0.25, 1.1, 2.1, "#efece2"],
+          ["D", 0.74, 0.25, 1.1, 2.1, "#efece2"]
+        ],
+        "g1": [
+          ["T", 0.3, 0.9, 1.1, 1.5, "#efece2"],
+          ["T", 0.7, 0.9, 1.1, 1.5, "#efece2"]
+        ],
+        "g-1": [
+          ["T", 0.22, 0.9, 1.1, 1.5, "#efece2"],
+          ["D", 0.5, 0.25, 1.1, 2.1, "#efece2"],
+          ["T", 0.78, 0.9, 1.1, 1.5, "#efece2"]
+        ],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2296.6, 4717.4, 0.0, 3.9, 3.4, 2.1, 2.3],
+      "shape": "flat",
+      "wall": "#8f5c4c",
+      "roof": "#a49a88",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 6,
+        "flat": {
+          "edge": 0.16,
+          "high": 0.16,
+          "over": 0.25
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [["X", 0.5, 0.05, 0.85, 1.8, "#5f4d34"]],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    }
+  ],
+  "garden": {
+    "cars": [
+      [2273.8, 4752.9, "car", "#dcd8ca", 82],
+      [2273, 4759, "car", "#4a5057", 84]
+    ]
+  }
+}

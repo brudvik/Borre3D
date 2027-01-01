@@ -177,6 +177,13 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
   tile roof with a small dormer, a white picket fence and a gatepost of granite. Which side the photo shows is not stated.
 - The names of the roads are those of today. Hortenleksikon says that Admiralveien is younger than 1964.
 
+## The long barracks by Vollen (KARLJOHANSVERN-033)
+
+- Measured by the laser model and the aerial photo of 1964. Yellow boards, a black roof, the door in the south end and the groups of
+  windows on the east side are in Widerøe 191467 from 1969.
+- The protection plan lists a one-storey barracks of 1840 that became a school for the corps in 1865 and later the mess «Carl Johan».
+  This house fits that, but no source read says so.
+
 ## The docks
 
 - **The large dock** was begun in the autumn of 1959 and was in use in the spring of 1962. It measures about 231 by 36 m in
