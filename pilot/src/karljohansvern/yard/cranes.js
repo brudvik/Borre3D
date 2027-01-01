@@ -79,7 +79,7 @@ const STEEL_STORES = [
  * @param {number[]} to - X, height and Z
  * @param {number[]} wide - its width at both ends
  */
-function layLattice(build, material, from, to, [w0, w1]) {
+export function layLattice(build, material, from, to, [w0, w1]) {
   const [a, b] = [new THREE.Vector3(...from), new THREE.Vector3(...to)];
   const ahead = b.clone().sub(a);
   const long = ahead.length();

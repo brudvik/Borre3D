@@ -1,0 +1,64 @@
+{
+  "id": "KARLJOHANSVERN-062",
+  "title": "Kalkovnene på Møringa",
+  "facts": [
+    "Ovnene ble murt i 1852 og 1854 for å brenne kalk til marinens store byggearbeider, blant annet fortet Norske Løve",
+    "Kalksteinen kom med båt fra Langøya utenfor Holmestrand",
+    "Veggene er av naturstein, og selve ovnskammeret er foret med ildfast stein",
+    "Ovn B, den høyeste, var fjernskriversentral i 1964. Ei vindeltrapp går opp gjennom ovnskammeret til et rom med vinduer hele veien rundt",
+    "En av ovnene var dueslag for Marinens Flyvevesen. Brevduene fulgte med flyene og fløy hjem med posisjonen",
+    "Ovn A er delvis gravd inn i bakken. Gangen av tre og trillebrua du ser i dag, ble bygd opp igjen i 2001–2002",
+    "Du kan gå inn i ovn B og opp i tårnrommet"
+  ],
+  "sources": [
+    "Hortenleksikon, «Kalkovnene» (https://hortenleksikon.min-sky.org/artikkel/kalkovnene): årene, bruken, trappa og rommet på toppen",
+    "Foto fra 2014 av Odd Andreas Østtveit (Wikimedia Commons, CC BY-SA 3.0): steinen, panelet og vinduene",
+    "Skråfoto i farger fra Widerøe, 1969 (Nasjonalbiblioteket, falt i det fri), nr. 191466: fargene, takene og vinduene",
+    "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder"
+  ],
+  "missing": [
+    "Hvordan ovn A så ut på toppen i 1964. Det lave taket er antatt",
+    "Hvilken av ovnene som var dueslag. Hortenleksikon mener at de kan være byttet om",
+    "Møblene i fjernskriversentralen. De er antatt",
+    "Året da ovn B ble bygd om. Det kan ha vært mellom 1949 og 1955"
+  ],
+  "basis": "photo",
+  "colours": "Naturstein, brunrødt panel og brunt tak, som på fargebildet fra 1969",
+  "buildings": [
+    {
+      "box": [2256, 5267.3, 0.0, 7, 7, 7.7, 10.5],
+      "shape": "hip",
+      "wall": "#7d6a5f",
+      "roof": "#8a5f45",
+      "drawn": true,
+      "parts": {
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      },
+      "walkIn": true
+    },
+    {
+      "box": [2266.2, 5270, 0.0, 7, 7, 7.7, 10.5],
+      "shape": "hip",
+      "wall": "#7d6a5f",
+      "roof": "#8a5f45",
+      "drawn": true,
+      "parts": {
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    }
+  ]
+}

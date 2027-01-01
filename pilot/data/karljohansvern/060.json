@@ -24,15 +24,7 @@
   "colours": "Rødgul teglstein, hvite porter og grått tak, som på fargebildet fra 1969",
   "buildings": [
     {
-      "box": [
-        2222,
-        5261,
-        1.398,
-        42,
-        32,
-        8.6,
-        15.9
-      ],
+      "box": [2222, 5261, 1.398, 42, 32, 8.6, 15.9],
       "shape": "gable",
       "wall": "#ad7c5c",
       "roof": "#77756d",

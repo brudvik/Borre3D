@@ -237,6 +237,13 @@ the spring and 15.9 m to the crown. The fronts are from Widerøe 191466 (1969). 
 1962 to 1966, and H-19 and Albatross were overhauled here. Their measures are those of the types. Nobody has found a
 picture of the inside, so the steel, the tools and where the aircraft stood are assumed.
 
+## The lime kilns at Møringa (KARLJOHANSVERN-062)
+
+Hortenleksikon («Kalkovnene») gives 1852 and 1854, the limestone from Langøya, and kiln B as the teleprinter station with
+a winding stair and a room with windows, in use until about 1968. Both stand in the laser model, 10 m apart: B is 12 m
+high, A is dug into the slope. Kiln A got its walkway and tiled roof back in 2001–2002, so they are not shown. Its low
+roof in 1964 and the furniture in B are assumed. Photos: Odd Andreas Østtveit, 2014 (Commons, CC BY-SA 3.0).
+
 ## The docks
 
 - **The large dock** was begun in the autumn of 1959 and was in use in the spring of 1962. It measures about 231 by 36 m in
