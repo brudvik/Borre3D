@@ -7,8 +7,10 @@ from, and what is assumed. The houses have files of their own in `pilot/data/ada
 ## The houses (ADAL-001 to ADAL-099)
 
 - **Where they stand, how large they are, and which way the roofs turn** is measured in aerial photos from straight above
-  (©norgeibilder.no): the summer of 1960 south of Kimestadveien, and 18 May 1964 north of it. The roofs lean a little
-  outwards in the photos, so a wall can be half a metre wrong.
+  (©norgeibilder.no): the summer of 1960 south of Kimestadveien, and 18 May 1964 north of it. Where the house still
+  stands, the laser heights of today show its roof in the same place, within a metre. At Ra they lie two to three metres
+  farther north than the photo, and there the houses follow the photo, as the roads do. ADAL-010 stands in a narrow gap
+  between two photos, and is placed after its shadow and the laser.
 - **Walls, windows, doors and colours** are from oblique photos by Widerøe (National Library of Norway, public domain):
   BK-4499, 4528 and 4529 from 1947, 022250 and 022255 from May 1950, BK-4029, 4030, 4112, 4113, 4517, 4518 and 4520
   to 4525 from 1956, 103129 and 103133 from 3 September 1956, 002690 in colour from 19 July 1960, and 115613 to
@@ -41,6 +43,8 @@ from, and what is assumed. The houses have files of their own in `pilot/data/ada
   taken away, and the ground under them is made even.
 - **All roads in the valley are gravel.** In the photos they are as light as the farm tracks, while the asphalt on
   Raveien and Kjærveien is dark.
+- **The garden at Dal**, with its straight paths, terrace and basin, is drawn in the photo of 1960. The water level and the
+  edge of the basin are assumed.
 - **The ways to the farms** are drawn in the photos. Where a photo's leaning roof covers a way, it is led around the wall.
 - **Heights** are the laser heights of Kartverket (CC BY 4.0), which are today's.
 - **The railway** follows the bed of today. At the station it was moved after the photo of 1960, so the three tracks there,
