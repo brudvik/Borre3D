@@ -1,0 +1,107 @@
+{
+  "id": "HORTEN-515",
+  "title": "Halvdan Svartes gate 53, hvitt hus med valmtak og tårnark",
+  "facts": [
+    "Hvitt hus med rødt valmtak og en ark med eget, mørkt valmtak midt på",
+    "Under terrassen er veggen vinrød, og i kjelleren er det garasje med lyseblå port",
+    "Målt i fotoene er huset omtrent 11,3 x 7,0 m, og mønet ligger 6,7 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002494",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Halvdan Svartes gate 53",
+  "property": "20/215",
+  "buildings": [
+    {
+      "box": [974.5, 1912.0, 1.229, 11.3, 7.0, 3.17, 6.65],
+      "shape": "hip",
+      "wall": "#e9e6db",
+      "roof": "#9f7d74",
+      "parts": {
+        "plinth": 1.1,
+        "wings": [
+          {
+            "from": -1.91,
+            "to": 2.19,
+            "out": 0.015,
+            "eave": 5.24,
+            "ridge": 7.58,
+            "shape": "gable",
+            "features": [["D", 0.39, 3.89, 0.74, 1.48]]
+          }
+        ],
+        "chimneys": [[0.84, 0.0, "white"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -7.43,
+            "to": -1.63,
+            "out": 2.4,
+            "high": 1.1,
+            "low": 1.1,
+            "roof": "deck",
+            "wall": "#e9e6db",
+            "features": [
+              ["X", 0.27, -1.0, 2.6, 1.3, "#7d2f3a"],
+              ["X", 0.75, -1.0, 2.6, 1.3, "#7d2f3a"]
+            ]
+          }
+        ],
+        "plinthColour": "#e9e6db"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.155, 1.61, 2.14, 0.95],
+          ["F", 0.726, 1.62, 1.26, 0.55],
+          ["X", 0.782, -1.0, 2.86, 1.24, "#8fa9b5"]
+        ],
+        "l-1": [
+          ["T", 0.845, 1.61, 2.14, 0.95],
+          ["F", 0.274, 1.62, 1.26, 0.55],
+          ["X", 0.218, -1.0, 2.86, 1.24, "#8fa9b5"]
+        ],
+        "g-1": [
+          ["F", 0.266, 1.71, 0.99, 1.38],
+          ["T", 0.85, 1.26, 1.92, 1.65],
+          ["K", 0.253, 0.04, 0.84, 0.64]
+        ],
+        "g1": [
+          ["F", 0.734, 1.71, 0.99, 1.38],
+          ["T", 0.15, 1.26, 1.92, 1.65],
+          ["K", 0.747, 0.04, 0.84, 0.64]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 944.1, 1934.5, 5],
+      ["spruce", 994.9, 1887.0, 7],
+      ["spruce", 1000.1, 1883.6, 8],
+      ["spruce", 1000.6, 1887.7, 8],
+      ["appleInBloom", 984.0, 1897.7, 4],
+      ["appleInBloom", 966.1, 1910.6, 4]
+    ],
+    "clear": [
+      [
+        [957.5, 1895.0],
+        [991.5, 1895.0],
+        [991.5, 1929.0],
+        [957.5, 1929.0]
+      ]
+    ]
+  },
+  "replaces": [
+    [974.4, 1911.5],
+    [991.3, 1890.3]
+  ]
+}
