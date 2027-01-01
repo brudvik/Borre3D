@@ -2,19 +2,17 @@
   "id": "BORRE-274",
   "title": "Drivhusene på gartneriet ved Tveten",
   "facts": [
-    "Hører til gartneriet på sørsiden av alleen til Tveten. Widerøe kalte det «Gartner Strøm» på et bilde fra 1948",
-    "Et langt drivhus med benker under glass foran, og tre drivhus side om side bak låven. Fyrhuset med høy pipe stod mellom dem",
-    "Drivhusene er satt etter bildene fra 1956. I 1964 var det lengste blitt nesten dobbelt så langt"
+    "Hører til Kristian Strøms gartneri på Tveiten, sør for alleen til Tveten. Widerøe kalte det «Gartner Strøm» på et bilde fra 1948",
+    "Et langt drivhus mot sør, benker under glass vest for det, og tre drivhus side om side bak låven. Fyrhuset med høy pipe stod mellom dem",
+    "De tre små drivhusene er satt etter bildene fra 1956. Det lange var da rundt 27 meter. På flyfotoet fra 1964 er det 54 meter"
   ],
   "sources": [
+    "Borre bygdebok, 1954, s. 458",
+    "Hortenleksikon: «Kristian Strøm, Tveiten», av Jan Ingar Hansen, hortenleksikon.min-sky.org/artikkel/kristian-stroem-tveiten",
     "Widerøes skråfoto nr. 104620 og 104630 fra 17. september 1956 (Nasjonalbiblioteket)",
     "Loddrett flyfoto 18. mai 1964, prosjekt Vestfold 1964 (norgeibilder.no)"
   ],
-  "missing": [
-    "Når det ble bygd",
-    "Om navnet Strøm hører til akkurat dette gartneriet",
-    "Når det lange drivhuset ble bygd ut"
-  ],
+  "missing": ["Når det ble bygd", "Når det lange drivhuset ble bygd ut"],
   "basis": "drawn",
   "buildings": [
     {
@@ -43,12 +41,28 @@
   ],
   "garden": {
     "glasshouses": [
-      [[379.6, 1911], [372, 1885.2], 7, 0.15],
+      [[382.6, 1921.4], [367.5, 1869.6], 8, 0.15],
       [[373.6, 1929], [368.9, 1913.6], 5, 0.1],
       [[368.4, 1930.6], [363.7, 1915.2], 5, 0.1],
       [[363.2, 1932.2], [358.5, 1916.8], 5, 0.1]
     ],
-    "hotbeds": [[381.3, 1896.6, 1.285, 19, [-0.9, 0.9]]]
+    "hotbeds": [[355.6, 1889.6, 1.31, 19, [-1, 1]]],
+    "gone": [
+      [368, 1883],
+      [371, 1888],
+      [374, 1893],
+      [377, 1900],
+      [364.9, 1882.2],
+      [364.1, 1879.1]
+    ],
+    "clear": [
+      [
+        [362.9, 1870.4],
+        [372.1, 1868.8],
+        [387.2, 1920.6],
+        [378, 1922.2]
+      ]
+    ]
   },
   "replaces": [
     [378.7, 1909.1],
