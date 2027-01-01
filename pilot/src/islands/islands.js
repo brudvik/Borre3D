@@ -13,6 +13,7 @@ import { buildNavyPiers } from './navy-piers.js';
 import { buildIslandTracks } from './narrow-gauge.js';
 import { buildCareeningQuay } from './careening-quay.js';
 import { buildStripedRoofs } from './striped-roofs.js';
+import { buildTorpedoBoatJetties } from './vealos/torpedo-boat-jetties.js';
 
 /**
  * Builds it.
@@ -30,4 +31,5 @@ export function buildIslands() {
   buildIslandTracks();
   buildCareeningQuay();
   buildStripedRoofs();
+  buildTorpedoBoatJetties();
 }
