@@ -1,0 +1,82 @@
+{
+  "id": "HORTEN-562",
+  "title": "Strandveien 14, lyseblått hus med lyst tak",
+  "facts": [
+    "Lyseblått hus med lysegrått tak, brede stuevinduer og en støpt terrasse mot hagen",
+    "En gul og rødbrun båt med kalesje lå på land ved siden av huset",
+    "Den sørvestlige delen er utenfor fotoet, og er målt i flyfotoet. Veggen der er antatt",
+    "Målt i fotoene er huset omtrent 12,7 x 9,0 m, og mønet ligger 8,5 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002487",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Strandveien 14",
+  "property": "19/92",
+  "buildings": [
+    {
+      "box": [1421.8, 1903.7, 0.856, 12.7, 9.0, 4.25, 8.47],
+      "shape": "gable",
+      "wall": "#b1ada1",
+      "roof": "#bbae9b",
+      "parts": {
+        "plinth": 0.9,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -5.97,
+            "to": -0.17,
+            "out": 2.3,
+            "high": 1.5,
+            "low": 1.5,
+            "roof": "deck",
+            "features": [["K", 0.3, 0.17, 0.9, 0.4]]
+          }
+        ],
+        "plinthColour": "#dcd8cc",
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.37, 1.86, 2.35, 1.03],
+          ["G", 0.791, 1.72, 2.17, 1.07],
+          ["K", 0.528, 0.33, 0.81, 0.27],
+          ["K", 0.803, 0.21, 0.93, 0.25]
+        ],
+        "l-1": [
+          ["G", 0.63, 1.86, 2.35, 1.03],
+          ["G", 0.209, 1.72, 2.17, 1.07],
+          ["K", 0.472, 0.33, 0.81, 0.27],
+          ["K", 0.197, 0.21, 0.93, 0.25]
+        ],
+        "g-1": [],
+        "g1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1400.2, 1930.0, 6],
+      ["appleInBloom", 1403.2, 1931.6, 5],
+      ["appleInBloom", 1437.5, 1893.2, 4.5],
+      ["broadleaf", 1441.8, 1895.6, 4]
+    ],
+    "clear": [
+      [
+        [1404.8, 1886.7],
+        [1438.8, 1886.7],
+        [1438.8, 1920.7],
+        [1404.8, 1920.7]
+      ]
+    ]
+  },
+  "replaces": [[1420.9, 1904.7]]
+}
