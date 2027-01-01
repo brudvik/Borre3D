@@ -1,0 +1,65 @@
+{
+  "id": "KARLJOHANSVERN-059",
+  "title": "Bryggene i bukta ved skolen",
+  "facts": [
+    "To brygger i vinkel. Den brede går ut fra hjørnet av kaimuren, og den smale går ut fra fyllinga",
+    "På flyfotoet fra 18. mai 1964 ligger fjorten båter ved den smale brygga, og fire ved den brede",
+    "Åtte båter sto fortsatt på land på fyllinga den dagen",
+    "Korpset lærte elevene å ro og seile, og skolen hadde egne båter"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Skråfoto i farger fra Widerøe (Nasjonalbiblioteket, falt i det fri), nr. 179712: fargene, takene og vinduene",
+    "Skråfoto i farger fra Widerøe, 1969 (Nasjonalbiblioteket, falt i det fri), nr. 191466: fargene, takene og vinduene",
+    "Borreminne 2018, s. 44, «200 år med skole på marinestasjonen» (https://www.borreminne.com/article/488-200-ar-med-skole-pa-marinestasjonen): opplæringen i korpset"
+  ],
+  "missing": [
+    "Hvem som eide båtene, og hvilke slag det var. Typene og fargene er antatt",
+    "Når bryggene ble bygd",
+    "Hvor høye bryggene var"
+  ],
+  "basis": "photo",
+  "colours": "Grått treverk og lyse båter, som på fargebildene",
+  "buildings": [
+    {
+      "box": [2085.3, 5071.1, -0.6667, 60.4, 4, 1, 1.1],
+      "shape": "flat",
+      "wall": "#8d8474",
+      "roof": "#8d8474",
+      "isBare": true,
+      "isOutbuilding": true,
+      "drawn": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2140.5, 5090.8, 0.8587, 37, 1.6, 1, 1.1],
+      "shape": "flat",
+      "wall": "#8d8474",
+      "roof": "#8d8474",
+      "isBare": true,
+      "isOutbuilding": true,
+      "drawn": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    }
+  ]
+}

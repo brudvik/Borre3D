@@ -224,6 +224,11 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
   from the length of the shadow: the school beside them is 9.2 m to the eaves, which gives about 6.8 m.
 - Colours and windows are from Widerøe 179712 and 191466, which show the side towards the bay.
 
+## The jetties by the school (KARLJOHANSVERN-059)
+
+- Jetties and boats are measured one by one in the aerial photo of 18 May 1964: eighteen on the water and eight on land.
+- The kinds of boats and their colours are assumed after Widerøe 179712 and 191466.
+
 ## The docks
 
 - **The large dock** was begun in the autumn of 1959 and was in use in the spring of 1962. It measures about 231 by 36 m in
