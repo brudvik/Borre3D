@@ -1,0 +1,107 @@
+{
+  "id": "ADAL-007",
+  "title": "Hvitt hus ved grusplassen på Raveien 280",
+  "facts": [
+    "Hvitt hus med høyt, rødbrunt tak og en svær pipe. Langveggen mot øst er uten et eneste vindu",
+    "Den røde garasjen med hvit port var under bygging våren 1960. I 1963 var den ferdig. Mellom husene er det en åpen grusplass med steingjerde rundt"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115613 og 115614",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset i 1964",
+    "Når huset ble bygd",
+    "Veggene som ikke sees på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Raveien 280",
+  "property": "5/7",
+  "buildings": [
+    {
+      "box": [-1211.8, -2546, 1.35, 10.6, 8.8, 4.4, 8.2],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#8a6a5c",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[1.6, 0, "white"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": 1,
+            "to": 4.4,
+            "out": 1.8,
+            "high": 3,
+            "low": 2.6,
+            "roof": "lean",
+            "roofColour": "#8a6a5c"
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [
+          ["F", 0.2, 1.2, 1.2, 1.4],
+          ["F", 0.8, 1.2, 1.2, 1.4],
+          ["D", 0.5, 0.5, 0.95, 2.05, "#7a5632"]
+        ],
+        "g1": [
+          ["F", 0.4, 4.4, 0.9, 1.4],
+          ["F", 0.3, 1.2, 1.15, 1.25],
+          ["F", 0.7, 1.2, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.2, 1.15, 1.25],
+          ["F", 0.7, 1.2, 1.15, 1.25],
+          ["F", 0.5, 4.4, 1.15, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-1196, -2539.4, 1.29, 9.4, 6.6, 2.7, 4.9],
+      "shape": "gable",
+      "wall": "#8a3436",
+      "roof": "#8a6a5c",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.2,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["D", 0.62, 0.1, 1, 2, "#d6d2c6"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": [
+          ["L", 0.72, 0.05, 2.3, 2.1, "#eae7dc"],
+          ["k", 0.3, 1.1, 0.6, 0.9, "#eae7dc"]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [-1186.4, -2547],
+          [-1194.6, -2553.6],
+          [-1204.6, -2556.4]
+        ],
+        "grey",
+        0.8
+      ]
+    ],
+    "trees": [
+      ["birch", -1202.6, -2528.6, 13],
+      ["birch", -1206.4, -2525.4, 14],
+      ["birch", -1210.6, -2530, 12]
+    ]
+  },
+  "replaces": [[-1192.4, -2536.0]]
+}
