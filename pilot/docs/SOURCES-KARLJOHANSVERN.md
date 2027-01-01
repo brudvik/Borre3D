@@ -99,6 +99,13 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
   boat house from 1899 without a place, so neither name is used.
 - The two cannons on the lawn are two short dark things in both photos. Their shape is assumed.
 
+## The car park by Nedre vei (KARLJOHANSVERN-013)
+
+- Every car is where one stands in the aerial photo from 18 May 1964, which was a Monday, and is light or dark as there. Makes
+  and colours are assumed.
+- The sheds along the wall, the two low buildings at the entrance and the long open shelter in the north are measured in the
+  same photo. That the shelter was for bicycles is assumed, and so is the use of the sheds.
+
 ## The docks
 
 - **The large dock** was begun in the autumn of 1959 and was in use in the spring of 1962. It measures about 231 by 36 m in

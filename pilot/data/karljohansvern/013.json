@@ -1,0 +1,284 @@
+{
+  "id": "KARLJOHANSVERN-013",
+  "title": "Parkeringsplassen ved Nedre vei, med skur og vaktbu",
+  "facts": [
+    "På flyfotoet fra 18. mai 1964 kan bilene telles. Her står 66 av dem, hver på sin plass",
+    "Hovedverftet og marinen hadde mange ansatte, og plassen var full på en vanlig mandag",
+    "Langs muren i vest sto en rekke lave skur, og i sør en liten bu med flatt tak ved innkjørselen",
+    "I nord gikk et langt, åpent halvtak. Det var trolig til sykler",
+    "Fargebildet fra 1967 viser at det da var enda flere biler, og et par busser"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Skråfoto i farger fra Widerøe, 8. juni 1967 (Nasjonalbiblioteket, falt i det fri), nr. 176046: fargene, takene og vinduene",
+    "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder"
+  ],
+  "missing": [
+    "Bilmerkene og fargene. Flyfotoet viser bare om en bil var lys eller mørk",
+    "Hva skurene og bua ble brukt til",
+    "Høyden på skurene. Den er regnet ut fra skyggene"
+  ],
+  "basis": "photo",
+  "colours": "Gråbrune skur og lyse, flate tak. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [2010.9, 4608, -0.0349, 5.4, 6.8, 2.6, 2.8],
+      "shape": "flat",
+      "wall": "#cfcabb",
+      "roof": "#d4d1c6",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.3, 1, 1.4, 1.1],
+          ["F", 0.7, 1, 1.4, 1.1]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": [["D", 0.5, 0.1, 0.9, 2, "#5f6a60"]],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2016.3, 4607.4, -0.0349, 5.4, 6, 3.1, 3.3],
+      "shape": "flat",
+      "wall": "#b9b2a0",
+      "roof": "#a5a296",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [["F", 0.5, 1.1, 1.8, 1.2]],
+        "l-1": [["L", 0.5, 0.05, 2.4, 2.2, "#6a5d4c"]],
+        "g1": [["F", 0.5, 1.1, 1.4, 1.1]],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [1997.2, 4621.25, 1.5481, 8.45, 5.2, 2.5, 2.8],
+      "shape": "flat",
+      "wall": "#857868",
+      "roof": "#bcb7a8",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.224, 0.05, 2.6, 2.1, "#5c5042"],
+          ["L", 0.776, 0.05, 2.6, 2.1, "#5c5042"]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [1997.2, 4629.25, 1.5481, 7.45, 5.2, 2.5, 2.8],
+      "shape": "flat",
+      "wall": "#857868",
+      "roof": "#aaa79b",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.253, 0.05, 2.6, 2.1, "#5c5042"],
+          ["L", 0.747, 0.05, 2.6, 2.1, "#5c5042"]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [1997.2, 4637.0, 1.5481, 7.95, 5.2, 2.5, 2.8],
+      "shape": "flat",
+      "wall": "#857868",
+      "roof": "#98958b",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.237, 0.05, 2.6, 2.1, "#5c5042"],
+          ["L", 0.762, 0.05, 2.6, 2.1, "#5c5042"]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [1997.2, 4649.0, 1.5481, 15.95, 5.2, 2.5, 2.8],
+      "shape": "flat",
+      "wall": "#857868",
+      "roof": "#8c8a82",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.119, 0.05, 2.6, 2.1, "#5c5042"],
+          ["L", 0.373, 0.05, 2.6, 2.1, "#5c5042"],
+          ["L", 0.627, 0.05, 2.6, 2.1, "#5c5042"],
+          ["L", 0.881, 0.05, 2.6, 2.1, "#5c5042"]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [1997.2, 4664.25, 1.5481, 14.45, 5.2, 2.5, 2.8],
+      "shape": "flat",
+      "wall": "#857868",
+      "roof": "#a19d92",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.131, 0.05, 2.6, 2.1, "#5c5042"],
+          ["L", 0.377, 0.05, 2.6, 2.1, "#5c5042"],
+          ["L", 0.623, 0.05, 2.6, 2.1, "#5c5042"],
+          ["L", 0.869, 0.05, 2.6, 2.1, "#5c5042"]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2010.7, 4674.7, -0.0349, 7, 4.8, 2.5, 2.8],
+      "shape": "flat",
+      "wall": "#857868",
+      "roof": "#b3afa2",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [["L", 0.5, 0.05, 2.8, 2.1, "#5c5042"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2073, 4672.2, -0.0349, 14, 5.8, 2.6, 2.9],
+      "shape": "flat",
+      "wall": "#857868",
+      "roof": "#6c6a63",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.13, 0.05, 2.6, 2.2, "#5c5042"],
+          ["L", 0.377, 0.05, 2.6, 2.2, "#5c5042"],
+          ["L", 0.623, 0.05, 2.6, 2.2, "#5c5042"],
+          ["L", 0.87, 0.05, 2.6, 2.2, "#5c5042"]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    }
+  ],
+  "garden": {
+    "cars": [
+      [2039, 4652.95, "car", "#c7bd9f", 91.0],
+      [2041.3, 4653.0, "car", "#b9c4c6", 91.2],
+      [2043.4, 4652.7, "car", "#8fa9b8", 89.6],
+      [2045.4, 4652.7, "car", "#b9c4c6", 90.6],
+      [2047.1, 4652.85, "car", "#e4e0d2", 268.9],
+      [2049, 4653.0, "car", "#e4e0d2", 268.8],
+      [2051.5, 4652.65, "car", "#d9d6cb", 90.8],
+      [2054, 4653.1, "car", "#e4e0d2", 89.3],
+      [2056.5, 4653.1, "car", "#dcd9d2", 89.0],
+      [2059, 4653.1, "car", "#b9c4c6", 269.3],
+      [2061.1, 4652.8, "car", "#e4e0d2", 89.2],
+      [2063.9, 4652.8, "car", "#2d3b31", 90.2],
+      [2066.6, 4653.0, "car", "#c9cfd0", 269.5],
+      [2068.6, 4652.8, "car", "#c7bd9f", 89.9],
+      [2061, 4658.3, "car", "#1f2426", 271.4],
+      [2063.7, 4657.95, "car", "#c7bd9f", 268.5],
+      [2066.5, 4658.3, "car", "#c7bd9f", 270.2],
+      [2069.4, 4657.95, "car", "#d9d6cb", 90.3],
+      [2043.5, 4641.5, "car", "#c9cfd0", 91.2],
+      [2046, 4641.5, "car", "#c7bd9f", 271.1],
+      [2048.5, 4641.15, "car", "#8fa9b8", 90.2],
+      [2051.7, 4641.4, "car", "#c7bd9f", 268.6],
+      [2054.2, 4641.5, "car", "#1f2426", 89.5],
+      [2057, 4641.35, "car", "#e4e0d2", 269.3],
+      [2059.7, 4641.4, "car", "#1f2426", 270.5],
+      [2062.3, 4641.2, "car", "#1f2426", 90.6],
+      [2065, 4641.2, "car", "#8fa9b8", 90.6],
+      [2068, 4641.05, "car", "#dcd9d2", 268.5],
+      [2056.8, 4635.3, "car", "#c7bd9f", 269.8],
+      [2059.2, 4635.15, "car", "#d9d6cb", 90.9],
+      [2061.7, 4635.1, "car", "#b9c4c6", 91.4],
+      [2064.1, 4635.2, "car", "#e4e0d2", 268.8],
+      [2066.6, 4635.15, "car", "#3c1f1f", 91.0],
+      [2054.3, 4624.45, "car", "#8fa9b8", 91.4],
+      [2057.7, 4624.55, "car", "#8fa9b8", 269.9],
+      [2063, 4624.45, "car", "#a9b7a6", 88.8],
+      [2040.7, 4618.85, "car", "#dcd9d2", 90.3],
+      [2043.2, 4618.65, "car", "#c7bd9f", 88.7],
+      [2045.6, 4618.55, "car", "#dcd9d2", 268.6],
+      [2048, 4618.8, "car", "#23313d", 90.7],
+      [2051.5, 4618.6, "car", "#d8cfae", 269.2],
+      [2053.6, 4618.9, "car", "#d8cfae", 270.4],
+      [2055.7, 4618.7, "car", "#d9d6cb", 270.1],
+      [2057.9, 4618.55, "car", "#23313d", 269.3],
+      [2061, 4618.7, "car", "#c7bd9f", 269.3],
+      [2063.5, 4618.6, "car", "#a9b7a6", 271.2],
+      [2065.7, 4618.5, "car", "#8fa9b8", 271.3],
+      [2068, 4618.7, "car", "#dcd9d2", 89.0],
+      [2055.8, 4606.7, "car", "#8fa9b8", 270.5],
+      [2058, 4606.9, "car", "#a9b7a6", 90.3],
+      [2060.2, 4607.0, "car", "#2d3b31", 269.4],
+      [2062.4, 4606.8, "car", "#d8cfae", 89.0],
+      [2082.6, 4650.2, "car", "#8fa9b8", 359.1],
+      [2082.6, 4647, "car", "#e4e0d2", 1.4],
+      [2082.6, 4643.5, "car", "#b9c4c6", 358.6],
+      [2082.6, 4640, "car", "#e4e0d2", 359.4],
+      [2082.6, 4637.3, "car", "#e4e0d2", 179.0],
+      [2082.6, 4633.6, "car", "#1f2426", 179.8],
+      [2082.6, 4628, "car", "#a9b7a6", 0.2],
+      [2082.6, 4624.3, "car", "#b9c4c6", 178.5],
+      [2017.3, 4644.1, "van", "#a9b7a6", 176.0],
+      [2002.6, 4644.2, "car", "#c9cfd0", 183.3],
+      [2002.6, 4641, "car", "#2d3b31", 178.7],
+      [2002.6, 4624.6, "car", "#2d3b31", 181.3],
+      [2002.4, 4669.3, "car", "#23313d", 180.9],
+      [2035, 4605.2, "car", "#a9b7a6", 182.9]
+    ]
+  }
+}

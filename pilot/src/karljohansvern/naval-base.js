@@ -10,6 +10,7 @@ import { buildDryDocks } from './dry-docks.js';
 import { buildNavyChurch } from './navy-church/navy-church.js';
 import { buildMagazines } from './magazines/magazines.js';
 import { buildNavyQuays } from './navy-quays.js';
+import { buildYardHalls } from './yard-halls.js';
 import { buildYardGate } from './yard-gate/yard-gate.js';
 
 /**
@@ -25,5 +26,6 @@ export function buildNavalBase() {
   buildNavyQuays(parts);
   buildDryDocks(parts);
   buildBoatHarbour(parts);
+  buildYardHalls();
   createBuilder(0, 0, 0, 0, parts).finish();
 }
