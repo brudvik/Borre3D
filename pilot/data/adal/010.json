@@ -1,0 +1,67 @@
+{
+  "id": "ADAL-010",
+  "title": "Lite hus ved grustaket",
+  "facts": [
+    "Lite hus med uthus ved grusveien inn til Furuhaug og grustakene. I 1963 var garasjen gul med grått tak",
+    "Rundt lå det grustak på begge sider. I 1960 var de i bruk, med ferske spor. Tre år senere vokste det kratt i det sørligste"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115613",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde der",
+    "Når husene ble bygd",
+    "Bare et hjørne av garasjen synes på fargebildet. Resten er antatt etter flyfotoet fra 1960"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Raveien 262",
+  "property": "5/9",
+  "buildings": [
+    {
+      "box": [-1194, -2412.6, -0.5, 7.6, 7, 3, 5.4],
+      "shape": "gable",
+      "wall": "#d9c48a",
+      "roof": "#8d8a85",
+      "parts": {
+        "plinth": 0.4,
+        "chimneys": [[0, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.3, 1.1, 1.15, 1.25],
+          ["D", 0.7, 0.5, 0.95, 2.05, "#7a5632"]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25]
+        ],
+        "g1": [["F", 0.5, 1.1, 1.15, 1.25]],
+        "g-1": [["F", 0.5, 1.35, 1.15, 1.25]]
+      }
+    },
+    {
+      "box": [-1183.6, -2415.6, -0.5, 6, 5, 2.4, 3.8],
+      "shape": "gable",
+      "wall": "#d9c48a",
+      "roof": "#8d8a85",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.2,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["L", 0.5, 0.05, 2.3, 2, "#b9a878"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ]
+}
