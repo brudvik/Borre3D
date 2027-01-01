@@ -262,6 +262,11 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
   wing with wards is from 1952.
 - The green of the newer wing is as Hortenleksikon tells of it today. Its windows are assumed.
 
+## The house at Vollveien 2 (KARLJOHANSVERN-037)
+
+- Measured by the laser model (the eastern half is under trees) and the aerial photo of 1964. Pale walls, a brown roof and two
+  windows in each storey to the road are in Widerøe 176046 from 1967. No written source was found.
+
 ## The docks
 
 - **The large dock** was begun in the autumn of 1959 and was in use in the spring of 1962. It measures about 231 by 36 m in
