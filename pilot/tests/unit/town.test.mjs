@@ -157,10 +157,12 @@ test('every window of a dormer in Åsgårdstrand lies on the front of its dormer
 /** The kinds of fences that `src/houses/town-gardens.js` can build. */
 const FENCE_KINDS = 'boards capped dark footing grey guards masonry pickets rail stone wire'.split(' ');
 
-test('every fence in the files is of a kind that can be built', () => {
+test('every fence in the files is of a kind that can be built, and has a height', () => {
   for (const [number, house] of town)
-    for (const [, kind] of house.garden?.fences ?? [])
+    for (const [, kind, high] of house.garden?.fences ?? []) {
       assert.ok(FENCE_KINDS.includes(kind), `${number}: unknown fence «${kind}»`);
+      assert.ok(high > 0, `${number}: a fence of ${kind} without a height is not drawn`);
+    }
 });
 
 test('every tree in the files is of a kind that can be planted', () => {
