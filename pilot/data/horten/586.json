@@ -1,0 +1,133 @@
+{
+  "id": "HORTEN-586",
+  "title": "Rørestrand gård, det hvite våningshuset og det røde huset",
+  "facts": [
+    "Anders L. Andersen kjøpte gården Rørestrand med plassen Steinsnes av Johan Jonassen i 1909. Han hadde vært sjømann, og drev også kolonial- og møbelforretning i Horten",
+    "I 1921 forpaktet han bort jorda til Aanen Eidsvaag, og solgte siden tomter der husene på Steinsnes ble bygd",
+    "Våningshuset er hvitt og i to etasjer, med rødt valmtak og en inngang med søyler og gavl",
+    "Det lange, røde huset med to piper og hvite vinduer ligger i vinkel til tunet. Klesvasken hang mellom husene da fotoet ble tatt",
+    "I 1960 sto det en stor, rød låve på tunet, og det røde huset hadde en lengre del mot vest. Begge deler var borte i mai 1964",
+    "Målt i fotoene er huset omtrent 13,8 x 10,4 m, og mønet ligger 8,3 m over bakken"
+  ],
+  "sources": [
+    "Borreminne 1992 s. 72–76, Reidar F. Ringard: «Steinsnesminne», https://www.borreminne.com/article/79-steinsnesminne-oppvekst-i-en-kommunal-utkant",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002489",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Akkurat når låven ble revet",
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Strandveien 34",
+  "property": "19/2",
+  "buildings": [
+    {
+      "box": [1310.1, 1677.4, 1.034, 13.8, 10.4, 4.5, 8.35],
+      "shape": "hip",
+      "wall": "#e9e6db",
+      "roof": "#8b7671",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0.32, 0.0, "white"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -2.61,
+            "to": 1.88,
+            "out": 1.8,
+            "high": 2.76,
+            "low": 2.26,
+            "roof": "gable",
+            "features": [["G2", 0.5, 0.3, 1.5, 2.1]]
+          }
+        ],
+        "plinthColour": "#8d8880"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.218, 3.36, 1.68, 0.9],
+          ["F", 0.515, 3.15, 1.25, 1.22],
+          ["T", 0.792, 2.81, 1.69, 1.28],
+          ["T", 0.228, 0.6, 1.2, 1.06],
+          ["T", 0.796, 0.7, 1.7, 1.13]
+        ],
+        "l-1": [
+          ["T", 0.782, 3.36, 1.68, 0.9],
+          ["F", 0.485, 3.15, 1.25, 1.22],
+          ["T", 0.208, 2.81, 1.69, 1.28],
+          ["T", 0.772, 0.6, 1.2, 1.06],
+          ["T", 0.204, 0.7, 1.7, 1.13]
+        ],
+        "g-1": [
+          ["T", 0.267, 2.95, 1.7, 1.5],
+          ["T", 0.737, 3.91, 1.7, 1.5],
+          ["T", 0.263, 0.11, 1.7, 1.5]
+        ],
+        "g1": [
+          ["T", 0.733, 2.95, 1.7, 1.5],
+          ["T", 0.263, 3.91, 1.7, 1.5],
+          ["T", 0.737, 0.11, 1.7, 1.5]
+        ]
+      }
+    },
+    {
+      "box": [1288.0, 1675.1, -0.618, 24.0, 7.3, 2.32, 5.1],
+      "shape": "gable",
+      "wall": "#7a3040",
+      "roof": "#96685c",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [
+          [0.69, 0.0, "brick"],
+          [3.9, 0.0, "brick"]
+        ],
+        "plinthColour": "#8d8880"
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.516, 0.42, 1.25, 1.5],
+          ["F", 0.658, 0.28, 1.25, 1.5],
+          ["F", 0.883, 0.12, 1.25, 1.5]
+        ],
+        "l-1": [
+          ["F", 0.342, 0.28, 1.25, 1.5],
+          ["F", 0.117, 0.12, 1.25, 1.5],
+          ["D", 0.5, 0.25, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.714, 0.08, 1.2, 1.5],
+          ["k", 0.488, 3.02, 0.8, 0.7]
+        ],
+        "g-1": [
+          ["T", 0.286, 0.08, 1.2, 1.5],
+          ["k", 0.512, 3.02, 0.8, 0.7]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1313.7, 1667.3, 7],
+      ["appleInBloom", 1303.3, 1655.9, 5],
+      ["broadleaf", 1312.9, 1658.9, 3]
+    ],
+    "clear": [
+      [
+        [1293.1, 1660.4],
+        [1327.1, 1660.4],
+        [1327.1, 1694.4],
+        [1293.1, 1694.4]
+      ]
+    ],
+    "flagpoles": [[1327.7, 1663.9, 11]]
+  },
+  "replaces": [
+    [1308.9, 1677.4],
+    [1288.2, 1675.0]
+  ]
+}
