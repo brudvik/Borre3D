@@ -1,0 +1,76 @@
+{
+  "id": "AASGAARDSTRAND-422",
+  "title": "Lysegrått hus med terrasse",
+  "facts": [
+    "I juli 1960 var bare grunnmuren støpt. I 1963 sto huset ferdig, lysegrått med lyst tak, hvit terrasse mot sør og brune dører",
+    "Gangstien fram til huset var fylt med ny, blågrå pukk"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002685",
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115508 og 115601",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Nøyaktig når det sto ferdig. Det var mellom juli 1960 og juli 1963",
+    "Veggene mot vest og nord. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Kjærveien 36",
+  "property": "2/101",
+  "from": "1963-07-20",
+  "buildings": [
+    {
+      "box": [-728.4, -3396.6, 1.42, 11.6, 9.2, 3.5, 6.9],
+      "shape": "gable",
+      "wall": "#cfd0c9",
+      "roof": "#c6c4ba",
+      "parts": {
+        "plinth": 1,
+        "chimneys": [[0, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -5,
+            "to": 1.4,
+            "out": 3,
+            "high": 0.9,
+            "low": 0.9,
+            "roof": "deck",
+            "back": true,
+            "parapet": "#dedbd0"
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.38, 1.3, 1.15, 1.25],
+          ["F", 0.9, 1.3, 1.15, 1.25],
+          ["D", 0.62, 0.8, 0.95, 2.05, "#a8763c"],
+          ["K", 0.12, -0.1, 0.7, 0.35],
+          ["K", 0.3, -0.1, 0.7, 0.35],
+          ["K", 0.45, -0.1, 0.7, 0.35]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ],
+        "g-1": [
+          ["D", 0.34, 0.6, 1.3, 2.1, "#8f6a42"],
+          ["F", 0.76, 1.2, 1.15, 1.25],
+          ["F", 0.5, 3.9, 0.9, 1.2]
+        ]
+      }
+    }
+  ]
+}
