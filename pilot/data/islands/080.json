@@ -1,0 +1,99 @@
+{
+  "id": "OYENE-080",
+  "title": "Det høye magasinet øst for Mastedammen",
+  "facts": [
+    "Et høyt hus på tjueåtte meter med lyst tak av plater, langs veien mot Norddalen",
+    "Sør for det ligger et lite hus med mørkt, flatt tak",
+    "Det høye huset står fortsatt",
+    "Øya var stengt område for marinen, med miner, torpedoer og sprengstoff. Mange av skurene kom i 1890-årene, og flere under første og andre verdenskrig"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "Wikipedia, «Østøya» (https://no.wikipedia.org/wiki/%C3%98st%C3%B8ya): hva øya ble brukt til"
+  ],
+  "missing": [
+    "Hva huset ble brukt til i 1964, og når det ble bygd",
+    "Marinen bygde et kruttmagasin av pusset tegl på øya i 1877. Hvilket hus det var, er ikke funnet",
+    "Vinduene og dørene. Flyfotoet viser bare taket"
+  ],
+  "basis": "photo",
+  "colours": "Rød tegl. Veggene og fargene er antatt",
+  "buildings": [
+    {
+      "box": [1437.4, 6641, 1.4137, 27, 13, 5, 8],
+      "shape": "gable",
+      "wall": "#9a5a44",
+      "roof": "#85867f",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 6,
+        "roofKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.14, 2.6, 0.9, 0.8, "#dcd6c8"],
+          ["T", 0.284, 2.6, 0.9, 0.8, "#dcd6c8"],
+          ["T", 0.428, 2.6, 0.9, 0.8, "#dcd6c8"],
+          ["T", 0.572, 2.6, 0.9, 0.8, "#dcd6c8"],
+          ["T", 0.716, 2.6, 0.9, 0.8, "#dcd6c8"],
+          ["T", 0.86, 2.6, 0.9, 0.8, "#dcd6c8"]
+        ],
+        "l-1": [
+          ["T", 0.14, 2.6, 0.9, 0.8, "#dcd6c8"],
+          ["T", 0.284, 2.6, 0.9, 0.8, "#dcd6c8"],
+          ["T", 0.428, 2.6, 0.9, 0.8, "#dcd6c8"],
+          ["T", 0.572, 2.6, 0.9, 0.8, "#dcd6c8"],
+          ["T", 0.716, 2.6, 0.9, 0.8, "#dcd6c8"],
+          ["T", 0.86, 2.6, 0.9, 0.8, "#dcd6c8"],
+          ["L", 0.5, 0.05, 2.2, 2.3, "#4a2722"]
+        ],
+        "g1": [["L", 0.5, 0.05, 2.6, 2.5, "#4a2722"]],
+        "g-1": [["L", 0.5, 0.05, 2.6, 2.5, "#4a2722"]],
+        "trim": "#dcd6c8"
+      }
+    },
+    {
+      "box": [1426.6, 6621.4, 1.3963, 6.6, 6, 2.8, 3.1],
+      "shape": "lean",
+      "wall": "#9a5a44",
+      "roof": "#4f4e4a",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 6,
+        "roofKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [["T", 0.5, 1.9, 0.9, 0.8, "#e2ddd0"]],
+        "l-1": [["T", 0.5, 1.9, 0.9, 0.8, "#e2ddd0"]],
+        "g1": [],
+        "g-1": [["L", 0.5, 0.05, 2.52, 2.5, "#4a2722"]],
+        "trim": "#e2ddd0"
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [1444.2, 6623.2],
+        [1449.4, 6655.8],
+        [1430.6, 6658.8],
+        [1425.4, 6626.2]
+      ],
+      [
+        [1431.4, 6614.2],
+        [1433.6, 6626.6],
+        [1421.8, 6628.6],
+        [1419.6, 6616.2]
+      ]
+    ]
+  }
+}
