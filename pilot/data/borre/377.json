@@ -1,0 +1,35 @@
+{
+  "id": "BORRE-377",
+  "title": "Sjøbod ved Rishagerødstranda",
+  "facts": [
+    "En liten sjøbod mellom strandveien og stranda. En slik sto her også i 1947, med en stang ved siden av"
+  ],
+  "sources": [
+    "Loddrett flyfoto sommeren 1960, prosjekt Nøtterøy - Tjøme 1960 (©norgeibilder.no): plass og størrelse",
+    "Widerøes skråfoto nr. 010293 fra 10. juni 1947 (Nasjonalbiblioteket, fri bruk): boden slik den var i 1947"
+  ],
+  "missing": ["Hvem som eide den", "Bilder fra siden. Vegger, vinduer, dører og farger er antatt"],
+  "basis": "map",
+  "colours": "Flyfotoet er svart-hvitt. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [193, -947.5, 0.55, 4.5, 3.2, 2, 2.9],
+      "shape": "gable",
+      "wall": "#8a8073",
+      "roof": "#77726a",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [["K", 0.5, 1.2, 0.8, 0.7]],
+        "g1": [["L", 0.5, 0.05, 1.7, 1.9, "#5f554c"]],
+        "g-1": []
+      }
+    }
+  ]
+}
