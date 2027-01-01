@@ -236,6 +236,13 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
 - The place is level on the laser heights of today, in a slope. OpenStreetMap has nothing there.
 - Searched without result: Hortenleksikon, Borreminne, the protection orders and the area plan of 2015.
 
+## Vollporten (KARLJOHANSVERN-084)
+
+- History: Hortenleksikon, «Vollporten» (Jan Ingar Hansen), with an older photo that looks north between the two walls.
+- The rampart is in the laser heights, and the ground of the model follows them. The road between the walls is 10 m wide
+  on the aerial photo of 1964. Today the cutting is wider on the west side, for the path.
+- The walls follow the height of the earth behind them. They are drawn in `src/karljohansvern/ramparts/rampart-gate.js`.
+
 ## The docks
 
 - **The large dock** was begun in the autumn of 1959 and was in use in the spring of 1962. It measures about 231 by 36 m in

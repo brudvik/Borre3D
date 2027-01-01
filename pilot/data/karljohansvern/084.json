@@ -1,0 +1,72 @@
+{
+  "id": "KARLJOHANSVERN-084",
+  "title": "Vollporten",
+  "facts": [
+    "Her går Nedre vei gjennom Søndre Voll, jordvollen som skulle stoppe et angrep fra land. Den ble trolig ferdig i 1856",
+    "Vollen er omtrent 200 meter lang. Den går fra Sykestua i vest til veien, og på den andre siden i en bue mot Tivolibatteriet",
+    "Soldatene kunne stå i ly bak vollen, mens en angriper måtte over et stort, åpent jorde",
+    "Veien hadde to store porter. På begge sider av åpningen er vollen murt opp med stein",
+    "Åpningen var først mye smalere. Den ble utvidet i 1920-årene fordi biler og materiell ikke kom igjennom, og igjen i 1960- eller 1970-årene for å gi plass til sykkelstien",
+    "På toppen øst for veien står vollmesterboligen fra 1937",
+    "Den nederste delen av vollen mot Sykestua ble tatt bort i 1918"
+  ],
+  "sources": [
+    "Hortenleksikon, «Vollporten» (https://hortenleksikon.min-sky.org/artikkel/vollporten): historien, og et eldre foto av murene (fotograf ukjent, falt i det fri)",
+    "Lokalhistoriewiki, «Karljohansvern (kulturminneløype)» (https://lokalhistoriewiki.no/wiki/Karljohansvern_(kulturminneløype)): granitten og det som ble tatt bort",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høyder fra laserskanning (© Kartverket, CC BY 4.0): formen på vollen"
+  ],
+  "missing": [
+    "Hvordan portene så ut. Det vet heller ikke kildene",
+    "Steinene i murene, og hvor mye som var grodd til i 1964. På det eldre fotoet er murene helt dekket av planter",
+    "Åpningen er tegnet så bred som på flyfotoet fra 1964"
+  ],
+  "basis": "photo",
+  "colours": "Grå stein og gress",
+  "buildings": [
+    {
+      "box": [2080.9, 4500, 1.5708, 32, 1.1, 3, 3.1],
+      "shape": "flat",
+      "wall": "#7d776e",
+      "roof": "#6f7a45",
+      "isBare": true,
+      "parts": {
+        "chimneys": [],
+        "flat": {
+          "edge": "#8a857b",
+          "high": 0.1,
+          "over": 0
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      },
+      "drawn": true
+    },
+    {
+      "box": [2092.4, 4494, 1.5708, 43, 1.1, 3.6, 3.7],
+      "shape": "flat",
+      "wall": "#7d776e",
+      "roof": "#6f7a45",
+      "isBare": true,
+      "parts": {
+        "chimneys": [],
+        "flat": {
+          "edge": "#8a857b",
+          "high": 0.1,
+          "over": 0
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      },
+      "drawn": true
+    }
+  ]
+}
