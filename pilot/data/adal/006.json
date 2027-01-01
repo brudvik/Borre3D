@@ -1,0 +1,107 @@
+{
+  "id": "ADAL-006",
+  "title": "Hvitt hus med rød gavl",
+  "facts": [
+    "Hvitt hus med grått tak, rød mønekant og den øverste delen av gavlen malt rød. Inngangen mot hagen har et lite tak med rødt mønster og en okergul dør",
+    "Uthuset på tvers har to små vinduer over hverandre i gavlen. På plenen sto et hvitt tørkestativ og hvite hagestoler i 1963",
+    "Hus og uthus sto her på et bilde fra 1947 også"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1947 (Nasjonalbiblioteket, falt i det fri), nr. BK-4499",
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115614 og 115615",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset i 1964",
+    "Når huset ble bygd",
+    "Veggene som ikke sees på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Raveien 292B",
+  "property": "3/3",
+  "buildings": [
+    {
+      "box": [-1245.8, -2671.6, 1.25, 13.4, 8.8, 3.3, 6.9],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#8d8a85",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "gableColour": "#8a3436",
+        "chimneys": [[0.6, 0, "white"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -4.9,
+            "to": -1.2,
+            "out": 1.7,
+            "high": 3,
+            "low": 2.7,
+            "roof": "lean",
+            "roofColour": "#d9cfc0",
+            "features": [
+              ["F", 0.3, 1, 0.8, 1.1],
+              ["F", 0.6, 1, 0.8, 1.1]
+            ]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.34, 0.5, 1, 2.1, "#b5803a"],
+          ["F", 0.55, 1.2, 1.15, 1.25],
+          ["F", 0.8, 1.2, 1.15, 1.25]
+        ],
+        "l-1": [
+          ["D", 0.55, 0.5, 1, 2.1, "#7a5632"],
+          ["F", 0.2, 1.2, 1.5, 1.3],
+          ["F", 0.75, 1.2, 1.5, 1.3]
+        ],
+        "g1": [
+          ["G", 0.55, 4, 1.1, 1],
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.25, 1.2, 1.1, 1.4],
+          ["F", 0.6, 1.2, 1.1, 1.4],
+          ["F", 0.45, 4, 1, 1.2]
+        ]
+      }
+    },
+    {
+      "box": [-1234.6, -2664.2, -0.28, 11.8, 6.6, 3.6, 5.8],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#6f5c5c",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.4,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.4, 0.1, 2.4, 2.2, "#cfccc0"],
+          ["D", 0.75, 0.1, 0.95, 2.05, "#9a9a94"]
+        ],
+        "l-1": [],
+        "g1": [
+          ["G", 0.62, 3.5, 0.9, 1.2],
+          ["k", 0.56, 1.3, 0.8, 0.7]
+        ],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "washing": [[-1246, -2686.4, 1.2]],
+    "benches": [[-1239, -2680.4, 1.1, 1.5]]
+  }
+}
