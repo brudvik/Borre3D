@@ -1,8 +1,8 @@
 /**
  * @file What grows in and around Sandedammen: sedge and last year's reeds along the banks, and water lilies.
  *
- * Widerøe's photo of 3 September 1956 shows a dark edge of sedge along the west and north banks, and the leaves of water
- * lilies along the north-east bank, between the corner and the dam. In May the leaves are few and small.
+ * Widerøe's photo of 3 September 1956 shows a dark edge of sedge along the west and north banks, and the leaves of
+ * water lilies along the north-east bank, between the corner and the dam. In May the leaves are few and small.
  */
 import { createBuilder } from '../core/builder.js';
 import { SCENE } from '../core/helpers.js';
