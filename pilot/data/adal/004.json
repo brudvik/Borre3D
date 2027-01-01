@@ -1,0 +1,78 @@
+{
+  "id": "ADAL-004",
+  "title": "Kremgult hus med rustrødt tak",
+  "facts": [
+    "Lite, kremgult hus med rødbrunt tegltak ved Raveien. I 1947 sto en mørk bil på gårdsplassen",
+    "Det røde uthuset bak har byttet tegl på halve taket, så den ene enden lyser oransje. Et skur med smårutete vindu står ved hagen"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1947 (Nasjonalbiblioteket, falt i det fri), nr. BK-4499",
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115614",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset i 1964",
+    "Når huset ble bygd",
+    "Veggene som ikke sees på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Raveien 291",
+  "property": "4/4",
+  "buildings": [
+    {
+      "box": [-1301.4, -2647.6, 1.25, 10.2, 7.8, 3.2, 6.3],
+      "shape": "gable",
+      "wall": "#e3dcc0",
+      "roof": "#8f6a5a",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[0, 0, "white"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.18, 1.1, 1, 1.4],
+          ["F", 0.72, 1.1, 1, 1.4]
+        ],
+        "l-1": [
+          ["D", 0.5, 0.5, 0.95, 2.05, "#7a5632"],
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25]
+        ],
+        "g1": [["G", 0.46, 3.6, 1.3, 1.2]],
+        "g-1": [
+          ["F", 0.3, 1.1, 1.15, 1.25],
+          ["F", 0.7, 1.1, 1.15, 1.25],
+          ["F", 0.5, 3.6, 1.15, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-1313.8, -2644.4, 1.25, 11.8, 5.6, 2.9, 5],
+      "shape": "gable",
+      "wall": "#8a3436",
+      "roof": "#8a6250",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.2,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.93, 0.1, 1, 2.1, "#b04a30"],
+          ["k", 0.3, 1.3, 0.8, 0.6]
+        ],
+        "l-1": [],
+        "g1": [["D", 0.5, 0.1, 0.95, 2.05, "#6c2b2e"]],
+        "g-1": []
+      }
+    }
+  ],
+  "replaces": [[-1314.9, -2646.3]]
+}
