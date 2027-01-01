@@ -1,0 +1,219 @@
+{
+  "id": "AASGAARDSTRAND-441",
+  "title": "Ytre Kjær",
+  "facts": [
+    "Gården ligger på vestsiden av Raveien rett sør for Kjærkrysset. Mellom det hvite våningshuset og låven gikk det en gårdsvei i halvsirkel rundt en rund hage",
+    "Låven er 28 meter lang. Østveggen lyser hvitt på loddfotoet og har en rad mørke åpninger, så den nederste delen var trolig pusset mur",
+    "Husene er målt opp på loddrette flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets stedsnavnregister: navnet Ytre Kjær",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som drev gården i 1964",
+    "Når husene ble bygd",
+    "Vegger, vinduer og farger. De er antatt"
+  ],
+  "basis": "map",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Raveien 361",
+  "property": "3/25",
+  "buildings": [
+    {
+      "box": [-1407, -3289.4, 0.03, 14.4, 9.6, 5.1, 8.6],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#9c7a6a",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [
+          [3, 0, "brick"],
+          [-3, 0, "brick"]
+        ],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -3,
+            "to": 3,
+            "out": 2.6,
+            "high": 3.2,
+            "low": 2.8,
+            "roof": "lean",
+            "features": [
+              ["F", 0.3, 1, 1, 1.3],
+              ["F", 0.7, 1, 1, 1.3]
+            ]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.12, 1.2, 1, 1.3],
+          ["F", 0.62, 1.2, 1, 1.3],
+          ["F", 0.88, 1.2, 1, 1.3],
+          ["D", 0.38, 0.4, 0.95, 2.05, "#8a5a3a"],
+          ["F", 0.12, 3.9, 0.95, 1.25],
+          ["F", 0.38, 3.9, 0.95, 1.25],
+          ["F", 0.62, 3.9, 0.95, 1.25],
+          ["F", 0.88, 3.9, 0.95, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.12, 1.2, 1, 1.3],
+          ["F", 0.62, 1.2, 1, 1.3],
+          ["F", 0.12, 3.9, 0.95, 1.25],
+          ["F", 0.38, 3.9, 0.95, 1.25],
+          ["F", 0.62, 3.9, 0.95, 1.25],
+          ["F", 0.88, 3.9, 0.95, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1, 1.3],
+          ["F", 0.7, 1.2, 1, 1.3],
+          ["F", 0.3, 3.9, 0.95, 1.25],
+          ["F", 0.7, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1, 1.3],
+          ["F", 0.72, 1.2, 1, 1.3],
+          ["F", 0.28, 3.9, 0.95, 1.25],
+          ["F", 0.72, 3.9, 0.95, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-1436.6, -3328.6, 1.49, 28.4, 14.6, 5.4, 10.8],
+      "shape": "gable",
+      "wall": "#8a3436",
+      "roof": "#9c7a6a",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "lower": {
+          "to": 2.5,
+          "colour": "#dedbd0",
+          "kind": 5
+        },
+        "boarded": true,
+        "chimneys": [],
+        "plinthColour": "#dedbd0"
+      },
+      "walls": {
+        "l1": [
+          ["k", 0.08, 1.1, 1, 1],
+          ["k", 0.16, 1.1, 1, 1],
+          ["k", 0.24, 1.1, 1, 1],
+          ["k", 0.4, 1.1, 1, 1],
+          ["k", 0.48, 1.1, 1, 1],
+          ["k", 0.56, 1.1, 1, 1],
+          ["k", 0.72, 1.1, 1, 1],
+          ["k", 0.8, 1.1, 1, 1],
+          ["k", 0.88, 1.1, 1, 1],
+          ["L", 0.32, 0.1, 2.6, 2.6, "#6c2b2e"],
+          ["L", 0.64, 0.1, 2.6, 2.6, "#6c2b2e"]
+        ],
+        "l-1": [
+          ["L", 0.53, 0.1, 3.2, 3.2, "#6c2b2e"],
+          ["k", 0.1, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.2, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.85, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ],
+        "g1": [
+          ["k", 0.5, 7.3, 0.8, 1, "#e6e2d6"],
+          ["L", 0.5, 0.1, 2.8, 2.9, "#6c2b2e"]
+        ],
+        "g-1": [
+          ["k", 0.5, 7.3, 0.8, 1, "#e6e2d6"],
+          ["k", 0.25, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.75, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ]
+      }
+    },
+    {
+      "box": [-1409.6, -3318.6, 0, 11.4, 8.6, 3.4, 6.6],
+      "shape": "gable",
+      "wall": "#8a3436",
+      "roof": "#b9b5ac",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.37, 0.1, 3.2, 3.2, "#6c2b2e"],
+          ["L", 0.8, 0.1, 2.8, 2.9, "#6c2b2e"]
+        ],
+        "l-1": [
+          ["L", 0.53, 0.1, 3.2, 3.2, "#6c2b2e"],
+          ["k", 0.1, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.2, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.85, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ],
+        "g1": [
+          ["k", 0.5, 4.5, 0.8, 1, "#e6e2d6"],
+          ["L", 0.5, 0.1, 2.8, 2.9, "#6c2b2e"]
+        ],
+        "g-1": [
+          ["k", 0.5, 4.5, 0.8, 1, "#e6e2d6"],
+          ["k", 0.25, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.75, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ]
+      }
+    },
+    {
+      "box": [-1401, -3272.8, 1.5, 6, 5, 2.3, 4.0],
+      "shape": "gable",
+      "wall": "#857a6c",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.37, 0.05, 1, 2.05, "#5f554c"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [-1443, -3285],
+          [-1419, -3289]
+        ],
+        1.3,
+        1
+      ],
+      [
+        [
+          [-1395.4, -3283],
+          [-1397, -3305]
+        ],
+        1.2,
+        1
+      ]
+    ],
+    "trees": [
+      ["broadleaf", -1411, -3309, 11],
+      ["broadleaf", -1418, -3236, 9],
+      ["broadleaf", -1455, -3262, 9]
+    ]
+  },
+  "replaces": [[-1435.4, -3328.5]]
+}
