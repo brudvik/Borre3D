@@ -1,0 +1,100 @@
+{
+  "id": "HORTEN-616",
+  "title": "Halvdan Svartes gate 22B, rød låve",
+  "facts": [
+    "Rød låve med oransje tegltak, høy gavl og tre små, hvite luker",
+    "Mot sørøst er låven bygd ut med et rødbrunt skråtak ned mot tunet, og ved gavlen er det et lavt skur",
+    "Foran låven sto et lite, rødt skur med hvitt vindu, og en stabel med kappet ved",
+    "Låven hørte til det gule huset ved siden av",
+    "Målt i fotoene er huset omtrent 11,5 x 8,2 m, og mønet ligger 6,9 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002480",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hva slags drift det var på gården. Ingen kilde vi har funnet, forteller det",
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Halvdan Svartes gate 22B",
+  "property": "20/516",
+  "buildings": [
+    {
+      "box": [1173.0, 2109.1, 1.33, 11.5, 8.2, 3.8, 6.9],
+      "shape": "gable",
+      "wall": "#7a3f42",
+      "roof": "#b27a5a",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.3,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -5.1,
+            "to": 5.6,
+            "out": 5,
+            "high": 3.5,
+            "low": 2.3,
+            "roof": "lean",
+            "features": [
+              ["O", 0.75, 0.2, 2.6, 2],
+              ["X", 0.5, 0.2, 0.9, 1.9, "#3f5f8a"]
+            ]
+          },
+          {
+            "face": "g",
+            "back": true,
+            "from": -3.6,
+            "to": 3.4,
+            "out": 3,
+            "high": 2.9,
+            "low": 2,
+            "roof": "lean"
+          }
+        ],
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g-1": [
+          ["F", 0.259, 1.32, 0.58, 1.31],
+          ["F", 0.485, 3.51, 0.65, 1.31],
+          ["F", 0.73, 1.09, 0.49, 1.39]
+        ],
+        "g1": [
+          ["F", 0.741, 1.32, 0.58, 1.31],
+          ["F", 0.515, 3.51, 0.65, 1.31],
+          ["F", 0.27, 1.09, 0.49, 1.39]
+        ]
+      }
+    },
+    {
+      "box": [1171.5, 2095.6, -0.24, 7.5, 3, 1.9, 2.5],
+      "shape": "gable",
+      "wall": "#7a3f42",
+      "roof": "#7d5a52",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["S", 0.25, 0.8, 1, 0.8],
+          ["S", 0.7, 0.8, 0.9, 0.7]
+        ]
+      }
+    }
+  ],
+  "replaces": [
+    [1174.6, 2105.2],
+    [1136.6, 2115.7]
+  ]
+}
