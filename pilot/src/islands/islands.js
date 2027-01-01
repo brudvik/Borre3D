@@ -14,6 +14,7 @@ import { buildIslandTracks } from './narrow-gauge.js';
 import { buildCareeningQuay } from './careening-quay.js';
 import { buildStripedRoofs } from './striped-roofs.js';
 import { buildTorpedoBoatJetties } from './vealos/torpedo-boat-jetties.js';
+import { buildTorpedoBoatHall } from './vealos/torpedo-boat-hall.js';
 
 /**
  * Builds it.
@@ -32,4 +33,5 @@ export function buildIslands() {
   buildCareeningQuay();
   buildStripedRoofs();
   buildTorpedoBoatJetties();
+  buildTorpedoBoatHall();
 }

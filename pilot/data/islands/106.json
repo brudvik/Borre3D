@@ -1,0 +1,60 @@
+{
+  "id": "OYENE-106",
+  "title": "MTB-hallene",
+  "facts": [
+    "To haller for motortorpedobåter under ett tak, åtti meter lange og trettiseks meter dype. Døra i den tredje porten fra slippen står åpen, og du kan gå inn",
+    "Hallen ble bygd i 1939 for torpedofly og montering av sjøfly. Etter krigen ble den bygd om til to haller med store, åpne spenn av betong",
+    "Båtene ble trukket opp på slippen, kjørt sidelengs på skinner foran hallen og så inn gjennom portene. Slik er sporene på flyfotoet tolket",
+    "På et flyfoto fra 1940 er taket en lav hvelving, og det er store vinduer øverst i portene",
+    "Hallen står fortsatt og ble modernisert i 2012"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "Lokalhistoriewiki, «Vealøs (Horten)» (https://lokalhistoriewiki.no/wiki/Veal%C3%B8s_(Horten)), bygd på Forsvarets verneplan",
+    "Flyfoto av Vealøs fra 1940, Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Veal%C3%B8s1940.jpg)",
+    "Borreminne 1993, s. 19, «Flyfabrikken i Horten» (https://www.borreminne.com/article/86-flyfabrikken-i-horten): hangarene på Vealøs",
+    "Laserhøyder fra i dag, Kartverket"
+  ],
+  "missing": [
+    "Hvordan portene og vinduene så ut i 1964. De er tegnet etter bildet fra 1940",
+    "Hva som sto inne. Båtene på vogn, stillasene og benkene er antatt",
+    "Vinduene og dørene. Flyfotoet viser bare taket"
+  ],
+  "basis": "photo",
+  "colours": "Lys puss, betong og grønne porter. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [2139.3, 6689.3, -0.9041, 80, 36.4, 9.2, 13.4],
+      "shape": "flat",
+      "wall": "#7d776e",
+      "roof": "#6f7a45",
+      "isBare": true,
+      "parts": {
+        "chimneys": [],
+        "flat": {
+          "edge": "#8a857b",
+          "high": 0.1,
+          "over": 0
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      },
+      "drawn": true
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [2096.0, 6710.0],
+        [2149.2, 6642.4],
+        [2182.6, 6668.6],
+        [2129.4, 6736.2]
+      ]
+    ]
+  }
+}
