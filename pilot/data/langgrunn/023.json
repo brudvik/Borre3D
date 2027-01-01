@@ -2,12 +2,14 @@
   "id": "LANGGRUNN-023",
   "title": "Hall i skogen nord for Langgrunn",
   "facts": [
-    "En hall på 22 meter med lyst, slakt tak inne i skogen, nord for sjøguttskolen. Det står på flyfotoet fra 1964"
+    "En hall på 22 meter med lyst, slakt tak inne i skogen, nord for sjøguttskolen. Det står på flyfotoet fra 1964",
+    "På det tyske kartet over MAZA står to ammunisjonslagre, nr. 24 og 25, og ti små ammunisjonsskur i skogen nord på området. Hallen kan være det ene lageret"
   ],
   "sources": [
-    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, takform, skygger og vei. Skyggen viser at veggene var omtrent fire meter høye"
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, takform, skygger og vei. Skyggen viser at veggene var omtrent fire meter høye",
+    "Borreminne 2005, s. 37–42: Egil Bexrud, «MAZA», med tysk kart over anlegget og nøkkel til det (borreminne.com/article/287)"
   ],
-  "missing": ["Hva hallen ble brukt til, og om den hørte til Marinen", "Vegger, port og farger er antatt"],
+  "missing": ["Hva hallen ble brukt til i 1964, og om den er fra krigen", "Vegger, port og farger er antatt"],
   "basis": "map",
   "colours": "Grå vegger er antatt. Taket er lyst",
   "buildings": [
