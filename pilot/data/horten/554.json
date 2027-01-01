@@ -1,0 +1,177 @@
+{
+  "id": "HORTEN-554",
+  "title": "Parkveien 5, to hus og lange lavbygg rundt et tun",
+  "facts": [
+    "Ved gårdsplassen ligger et hvitt hus med mørkerødt, halvvalmet tak, og bak det et hvitt hus med lyst tak, en ark og gule plater i gavlen",
+    "Rundt tunet går det tre lange, hvite lavbygg med flate tak. Det mot sør har en rekke vinduer og en rød pipe, og det mot nord er åpent under taket",
+    "Byggene ser ut som et verksted eller en liten fabrikk. Hva som foregikk der, har vi ikke funnet noen kilde til",
+    "Målt i fotoene er huset omtrent 7,6 x 7,0 m, og mønet ligger 5,9 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002487",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hva lavbyggene ble brukt til",
+    "Vinduene på de sidene som vender bort fra fotografen er antatt",
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Parkveien 5A",
+  "property": "19/49",
+  "buildings": [
+    {
+      "box": [1317.5, 2052.9, 1.07, 7.6, 7.0, 4.0, 5.94],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#5e4d52",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0.38, 0.0, "dark"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -3.79,
+            "to": 0.81,
+            "out": 2.2,
+            "high": 4.001866200625019,
+            "low": 2.4,
+            "features": [
+              ["T", 0.3, 0.9, 1.2, 1.2],
+              ["D", 0.72, 0.3, 0.9, 2]
+            ]
+          }
+        ],
+        "halfHip": 0.35,
+        "plinthColour": "#8d8880"
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.821, 2.59, 0.67, 0.93, "#3f3a36"],
+          ["F", 0.804, 0.36, 0.68, 1.05, "#3f3a36"]
+        ],
+        "l-1": [
+          ["F", 0.179, 2.59, 0.67, 0.93, "#3f3a36"],
+          ["F", 0.196, 0.36, 0.68, 1.05, "#3f3a36"]
+        ],
+        "g-1": [],
+        "g1": []
+      }
+    },
+    {
+      "box": [1302, 2053.6, 1.03, 12.5, 8.4, 3.3, 3.5],
+      "shape": "flat",
+      "wall": "#e9e6db",
+      "roof": "#c4c0b2",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": [[-2, 3.6, "brick"]]
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.3, 1.3, 3, 0.9, "#3f3a36"],
+          ["G", 0.75, 1.3, 2, 0.9, "#3f3a36"]
+        ]
+      }
+    },
+    {
+      "box": [1309.4, 2043.6, -0.56, 16, 5, 2.5, 2.7],
+      "shape": "flat",
+      "wall": "#e9e6db",
+      "roof": "#a9aca8",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {
+        "g1": [["G2", 0.5, 0.1, 2.2, 1.9]],
+        "l-1": [
+          ["F", 0.3, 1, 1.2, 0.8],
+          ["F", 0.6, 1, 1.2, 0.8]
+        ]
+      }
+    },
+    {
+      "box": [1322.6, 2059.6, -0.475, 27, 5.6, 2.7, 3.1],
+      "shape": "flat",
+      "wall": "#e9e6db",
+      "roof": "#d6d2c5",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["O", 0.62, 0.1, 2.6, 2],
+          ["O", 0.74, 0.1, 2.6, 2],
+          ["O", 0.86, 0.1, 2.6, 2]
+        ]
+      }
+    },
+    {
+      "box": [1306.9, 2062.9, 1.042, 10.4, 8.8, 3.64, 7.38],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#b3a596",
+      "parts": {
+        "plinth": 0.8,
+        "dormers": [
+          {
+            "at": 2.71,
+            "width": 2.64,
+            "sill": 3.88,
+            "eave": 5.38,
+            "ridge": 7.13,
+            "shape": "lean",
+            "features": [["F", 0.51, 4.21, 0.95, 0.93, "#3f3a36"]]
+          }
+        ],
+        "halfHip": 0.3,
+        "plinthColour": "#8d8880",
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [["D", 0.5, 0.25, 0.95, 2.05]],
+        "g-1": [
+          ["F", 0.304, 3.75, 1.25, 1.5, "#e0c070"],
+          ["F", 0.59, 3.78, 1.25, 1.5, "#e0c070"]
+        ],
+        "g1": [
+          ["F", 0.696, 3.75, 1.25, 1.5, "#e0c070"],
+          ["F", 0.41, 3.78, 1.25, 1.5, "#e0c070"]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 1315.7, 2058.9, 7],
+      ["broadleaf", 1310.8, 2049.8, 7],
+      ["broadleaf", 1322.9, 2037.0, 6],
+      ["broadleaf", 1310.7, 2044.9, 5],
+      ["spruce", 1337.0, 2036.7, 9],
+      ["broadleaf", 1314.5, 2068.4, 7]
+    ],
+    "clear": [
+      [
+        [1300.5, 2035.9],
+        [1334.5, 2035.9],
+        [1334.5, 2069.9],
+        [1300.5, 2069.9]
+      ]
+    ]
+  },
+  "replaces": [
+    [1317.9, 2059.3],
+    [1303.1, 2055.8],
+    [1317.2, 2050.6]
+  ]
+}
