@@ -1,0 +1,43 @@
+{
+  "id": "OYENE-067",
+  "title": "Brua over Strømsund",
+  "facts": [
+    "Betongbru på litt over femti meter mellom Mellomøya og Østøya",
+    "Brua ble bygd i 1955",
+    "Den sto på lyse søyler med sju åpninger. Det er synlig på et fotografi fra 1967",
+    "Mellomøya og Østøya hørte til marinen, og brua var ikke åpen for folk flest"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Skråfoto i farger fra Widerøe, 8. juni 1967 (Nasjonalbiblioteket, falt i det fri), nr. 176046: søylene og åpningene",
+    "Wikipedia, «Østøya» (https://no.wikipedia.org/wiki/%C3%98st%C3%B8ya): byggeåret",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning"
+  ],
+  "missing": ["Rekkverket og kantene. De er antatt", "Om brua ble ombygd før 1967"],
+  "basis": "photo",
+  "colours": "Lys betong, som på fotografiet fra 1967",
+  "buildings": [
+    {
+      "box": [963.4, 6643.1, 0.0489, 50, 4.3, 4.2, 4.9],
+      "shape": "flat",
+      "wall": "#7d776e",
+      "roof": "#6f7a45",
+      "isBare": true,
+      "parts": {
+        "chimneys": [],
+        "flat": {
+          "edge": "#8a857b",
+          "high": 0.1,
+          "over": 0
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      },
+      "drawn": true
+    }
+  ]
+}

@@ -117,3 +117,9 @@ ochre sheds by the quay, the red stores with pale roofs, and the white house in 
 powder store, stores for ammunition and explosives, a work house for "trinol" and the overseer's house. It does not say
 which house was which, and neither do the cards. Borreminne 2017, p. 20, tells that the laboratory of the Armed Forces was
 here in the 1950s and 60s. **Assumed:** windows, gates, and the colours that are not in the photo of 1967.
+
+## The bridge over Strømsund (OYENE-067)
+
+[Wikipedia](https://no.wikipedia.org/wiki/%C3%98st%C3%B8ya) gives the year 1955. The line and the width are from the photo of
+1964. The photo of 1967 (Widerøe, no. 176046) shows the side: a thin deck on pale supports, with seven openings.
+**Assumed:** the shape of the supports under water, the kerbs and the rails.
