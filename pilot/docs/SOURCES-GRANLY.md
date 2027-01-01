@@ -60,4 +60,21 @@ The houses south of the shop, between Borreveien and Eikveien, with the farm and
 - The old red house (045), the barn (046) and the decaying farm (079) are gone today. They were still standing in May 1964,
   but when they were taken down was not found.
 - The farm at Borreveien 77 (110): only the barn and its bridge are in the corner of 002605_HULL1.
-- Who ran the market garden (105) was not found. Packing shed and boiler houses are read from the doors and the chimneys.
+- The market garden at Borreveien 90A (105) was started by Lars Taklo in 1929 (Borreminne 2009, p. 103). Which building was
+  the packing shed and which were boiler houses is read from the doors and the chimneys.
+
+## West of Borreveien (GRANLY-113 to 117, BORRE-271 to 275)
+
+- Borreminne 2009, pp. 90–107, Jan Ingar Hansen and Knut Foss, on the market gardens:
+  <https://www.borreminne.com/article/361-handelsgartneriene-og-gartnerivirksomheten>. Page 102 has a photo of Elving
+  Sjøblom's greenhouses at Røre, and page 103 one of Taklo's. They were only looked at.
+- Hortenleksikon: <https://hortenleksikon.min-sky.org/artikkel/otto-sjoeblom-granly-gartneri>,
+  <https://hortenleksikon.min-sky.org/artikkel/sjoeblom-roere-gartneri>,
+  <https://hortenleksikon.min-sky.org/artikkel/broedrene-otto-elving-og-kalle-sjoeblom> and
+  <https://hortenleksikon.min-sky.org/artikkel/kristian-stroem-tveiten>.
+- Borre bygdebok 1954, pp. 447–458: the farms at Røre, and the smithy and foundry of Edvard Hansen Gannestad (051).
+- The tax and address book of about 1956 has «Røre Gartneri (Elving Sjøblom)» and «Sjøblom, Otto, gartneri, Røre».
+- Widerøe's 002588 to 002590, 002603 and 002604 of 1960, and 104627 of 17 September 1956, in the public domain.
+- Borreveien 60 (116): the old house is in the photos of 1960, and was gone on 18 May 1964, when there were planks and a
+  heap of earth on the plot.
+- «Røre Kassefabrikk (Harald Johansen)» is in the address book, but where it stood was not found.

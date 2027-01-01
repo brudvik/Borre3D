@@ -32,6 +32,16 @@ Read in the National Library, and told in our own words.
 - Gjengangeren, 20 December 1963: a great hall in the mess building and a canteen with small tables. 404 pupils in 16
   courses that year. From January 1964 the courses last eleven weeks. The uniforms are dark, with white collars.
 
+The camp during the war, when it was MAZA, the German artillery arsenal:
+
+- Borreminne 2005, pp. 37–42, Egil Bexrud, «MAZA»: <https://www.borreminne.com/article/287-maza>. It has the German map of
+  the area with a number for each building. The cards tell which number each of ours had, and what it was for.
+- Borreminne 2019, pp. 83–94, Ragnar Orten Lie and Vibeke Lia, «Nye funn fra MAZA»:
+  <https://www.borreminne.com/article/515-nye-funn-fra-maza>.
+
+Buildings that are not on that map (011, 014, 016 and 024) are taken to be from after the war. Where the map and the house do
+not quite agree (017 to 019, 022 and 023), the card says so.
+
 ## What we did about the colours
 
 The photo of April 1963 shows light walls right down to the foundation, and so do the photos of 1947. In July 1966 the large
@@ -40,7 +50,7 @@ last source before its day, and the cards tell of the ochre.
 
 ## What is assumed
 
-- What each building was used for, except the mess building.
+- What each building was used for in 1964, except the mess building.
 - The number of poles along the road, and where each one stood.
 - The kinds of trees, and how high they were. The photos show spruces, birches and low broadleaved trees by the shore.
 - The seabed in the bays.
