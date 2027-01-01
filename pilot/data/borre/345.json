@@ -1,0 +1,109 @@
+{
+  "id": "BORRE-345",
+  "title": "Askeveien 8",
+  "facts": [
+    "Toetasjes hus innerst i Askeveien, omtrent 12,5 × 9 m, med terrasse foran sørgavlen",
+    "Huset er ett av tolv på det lille boligfeltet Askeveien og Tyriveien på Langgrunn. Mellom dem var det skog og tomme tomter i 1964",
+    "Garasjen i nordøst har flatt, lyst tak. Langs tomta mot vest og sør går det et gjerde, og rett bak begynner skogen",
+    "Husene lenger sør og øst er bygd senere"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Kartverkets adresseregister, høydedata og dagens kart: adresse, plass og høyde",
+    "Hortenleksikon, «Askeveien», Jan Ingar Hansen, https://hortenleksikon.min-sky.org/artikkel/askeveien"
+  ],
+  "missing": [
+    "Når huset ble bygd, og hvem som bodde her i 1964",
+    "Vegger, farger, dører og vinduer er antatt. Ingen skråfoto vi har funnet viser huset"
+  ],
+  "basis": "map",
+  "colours": "Fargene på veggene er antatt. Takene er tegnet grå, siden flyfotoet er i svart-hvitt",
+  "address": "Askeveien 8",
+  "property": "19/165",
+  "buildings": [
+    {
+      "box": [625.1, 865.4, 1.335, 12.6, 8.9, 6.1, 8.5],
+      "shape": "gable",
+      "wall": "#8c5040",
+      "roof": "#98948d",
+      "base": 27.1,
+      "parts": {
+        "plinth": 0.75,
+        "plinthColour": "#b3aea4",
+        "chimneys": [[-1.2, 0.6, "brick"]]
+      },
+      "walls": {
+        "l-1": [
+          ["F", 0.15, 1.6, 1.15, 1.3],
+          ["D", 0.5, 0.75, 0.95, 2.05],
+          ["F", 0.85, 1.6, 1.15, 1.3],
+          ["F", 0.15, 4.1, 1.15, 1.3],
+          ["F", 0.5, 4.1, 1.15, 1.3],
+          ["F", 0.85, 4.1, 1.15, 1.3]
+        ],
+        "l1": [
+          ["G", 0.25, 1.6, 2.2, 1.35],
+          ["F", 0.55, 1.6, 1.15, 1.3],
+          ["F", 0.82, 1.6, 1.15, 1.3],
+          ["F", 0.2, 4.1, 1.15, 1.3],
+          ["F", 0.5, 4.1, 1.15, 1.3],
+          ["F", 0.8, 4.1, 1.15, 1.3],
+          ["K", 0.15, 0.12, 0.8, 0.4],
+          ["K", 0.5, 0.12, 0.8, 0.4]
+        ],
+        "g1": [
+          ["F", 0.27, 1.6, 1.15, 1.3],
+          ["F", 0.73, 1.6, 1.15, 1.3],
+          ["F", 0.27, 4.1, 1.15, 1.3],
+          ["F", 0.73, 4.1, 1.15, 1.3]
+        ],
+        "g-1": [
+          ["F", 0.27, 1.6, 1.15, 1.3],
+          ["F", 0.73, 1.6, 1.15, 1.3],
+          ["F", 0.27, 4.1, 1.15, 1.3],
+          ["F", 0.73, 4.1, 1.15, 1.3]
+        ]
+      }
+    },
+    {
+      "box": [635.1, 874, -0.2358, 6.1, 4.1, 2.45, 2.5],
+      "shape": "flat",
+      "wall": "#c9c4b6",
+      "roof": "#b5b1a8",
+      "base": 26.69,
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "wallKind": 1,
+        "boarded": true,
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["L", 0.5, 0.05, 2.5, 2.1]],
+        "g1": [],
+        "g-1": [],
+        "l-1": []
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [616.5, 878.5],
+          [609.8, 851.5],
+          [641, 851]
+        ],
+        "rail",
+        1
+      ]
+    ]
+  },
+  "replaces": [
+    [626.8, 844.1],
+    [639.1, 844.3],
+    [651.8, 847.2],
+    [586.9, 834.6]
+  ]
+}
