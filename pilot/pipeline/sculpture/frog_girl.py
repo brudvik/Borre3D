@@ -1,4 +1,5 @@
-"""The girl with the frog by Arne Durban (1958), after the photo in Gjengangeren on 28 July 1958, seen from the side.
+"""The girl with the frog by Arne Durban (1958), after the photo in Gjengangeren on 28 July 1958, seen from the side,
+and one by Leif Preus in Hortenleksikon.
 
 She squats on a round plate with her head bent, and holds the frog down at its edge. The figure
 is simplified, and has got a plain dress.
@@ -9,12 +10,13 @@ from .clay import Clay, hills, turned
 from .people import Part, child_face, fine_hand
 
 FLOOR = .055  # the top of the plate
+FOOT = -.04  # its lower edge
 
 
 def _bowl_head():
     """A head that is bent over the frog, with thick, straight hair that is cut round like a bowl."""
-    at, size = np.array((0, .515, .222)), .19
-    clay = Clay(at - .15, at + .15, .0022)
+    at, size = np.array((0, .52, .218)), .212
+    clay = Clay(at - .165, at + .165, .0024)
     clay.tube([(0, .43, .1, .036), (0, .5, .17, .036)], .015)
     h = Part(clay, at, turned(56, 0, 0), size)
     child_face(h)
@@ -31,9 +33,9 @@ def _bowl_head():
         q = [sum(h.turn[j, i] * p[j] for j in range(3)) for i in range(3)]
         around = np.arctan2(q[0], q[2] + .12)
         waves = .6 * np.sin(38 * around + 3 * np.sin(5 * q[1])) + .4 * np.sin(61 * around + 2 * q[1])
-        return .0011 * waves * np.clip(np.hypot(q[0], q[2] + .12) * 5 - .6, 0, 1)
+        return .0015 * waves * np.clip(np.hypot(q[0], q[2] + .12) * 5 - .6, 0, 1)
 
-    hair.press(at - .145, at + .145, strands)
+    hair.press(at - .16, at + .16, strands)
     clay.add(hair, .004)
     return clay, 6500
 
@@ -72,7 +74,7 @@ def _dress(clay):
 
 def _frog(clay):
     """A small frog that sits at the edge of the plate and looks out."""
-    f = Part(clay, (0, FLOOR + .004, .262), turned(-24, 0, 0), .1)
+    f = Part(clay, (0, FLOOR + .004, .222), turned(-24, 0, 0), .1)
     f.ball((0, .24, 0), (.24, .2, .38), .05)
     f.ball((0, .32, .33), (.2, .13, .2), .06)
     f.tube([(-.16, .29, .43, .012), (0, .28, .53, .012), (.16, .29, .43, .012)], .01, carve=True)
@@ -85,9 +87,10 @@ def _frog(clay):
 
 def frog_girl():
     """The girl, the frog and the round plate they are on."""
-    clay = Clay((-.34, -.01, -.34), (.34, .52, .34), .0042)
-    clay.loft([(0, 0, 0, .31, .31), (.02, 0, 0, .312, .312), (.026, 0, 0, .3, .3), (.046, 0, 0, .302, .302),
-               (FLOOR, 0, 0, .294, .294)], .004)
+    clay = Clay((-.3, FOOT - .01, -.3), (.3, .52, .3), .0042)
+    # a wide ring with a smaller one on it, and a low rim around the top
+    clay.loft([(FOOT, 0, 0, .276, .276), (.018, 0, 0, .28, .28), (.024, 0, 0, .276, .276)], .004)
+    clay.loft([(.01, 0, 0, .25, .25), (FLOOR - .004, 0, 0, .252, .252), (FLOOR, 0, 0, .249, .249)], .004)
     waves = hills(92, 16)
     clay.press((-.3, .045, -.3), (.3, .07, .3), lambda u, y, v: .0018 * waves(u, y, v))
     for e in (-1, 1):
@@ -103,8 +106,8 @@ def frog_girl():
     for e in (-1, 1):
         # arms that go straight down between the knees
         clay.tube([(e * .098, .42, .055, .042), (e * .102, .375, .09, .03)], .012)
-        clay.tube([(e * .1, .37, .1, .027), (e * .088, .255, .19, .025), (e * .062, .16, .228, .019)], .01)
-        hands.append(fine_hand((e * .058, .142, .234), turned(-22, 0, e * 14), .092, 1600, bend=.35, side=e, spread=.3))
+        clay.tube([(e * .1, .37, .1, .027), (e * .086, .255, .165, .025), (e * .06, .16, .192, .019)], .01)
+        hands.append(fine_hand((e * .056, .142, .197), turned(-22, 0, e * 14), .092, 1600, bend=.35, side=e, spread=.3))
     _frog(clay)
     marks = hills(93, 40)
     clay.press((-.3, .06, -.3), (.3, .5, .3), lambda u, y, v: .0009 * marks(u, y, v))

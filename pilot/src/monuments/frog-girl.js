@@ -78,6 +78,6 @@ export function raiseFrogGirl() {
       const out = ring + random() * 0.05 - 0.025;
       plantPansy(build, random, [Math.sin(turn) * out, FROG_BED, Math.cos(turn) * out], turn);
     }
-  raiseFigure('frog-girl', [x, y, base + high - 0.004], angle);
+  raiseFigure('frog-girl', [x, y, base + high + 0.036], angle);
   build.obstruct(0, 0, OCTAGON.outside - 0.05, OCTAGON.outside - 0.05);
 }

@@ -206,8 +206,8 @@ the wreaths looked like, and where they lay, is assumed.
   («[Piken med frosken](https://hortenleksikon.min-sky.org/artikkel/piken-med-frosken)») says that it was unveiled in June
   1959, and that the daughters of the sculptor were the models.
 - **The look:** the photo in GJ of 28 July 1958 shows her from the side: squatting, with thick hair cut like a bowl, the
-  head bent and the frog at the edge of a round plate. The real figure is without clothes. In the model it is simplified,
-  and has a plain dress.
+  head bent and the frog at the edge of a round plate. The head and the two steps of the plate are measured in
+  [a photo by Leif Preus](https://hortenleksikon.min-sky.org/bilde/ae19e649-c358-4d7c-a132-c99943daf07e). Her dress is made up.
 - **The stones:** GJ 25 June 1959, p. 8, tells of a plinth, an octagon of solid stone and a bed of flowers, and that the
   pipes were laid but the frog did not spray. The octagon is about 2.6 metres across in
   [W 002511](https://www.nb.no/items/23bf8c0ab6237377dd3b80b159b97c2d), and its place is measured there.
@@ -295,6 +295,6 @@ These stood in May 1964. Most of them are outside the land that one can walk on.
   [Borreminne 2002](https://www.borreminne.com/article/233-vanninga), p. 89).
 - **Geitekilling** at Lillås skole, unveiled on 17 May 1964 (HL, and GJ 10 April 1964, p. 4).
 - **The two memorials at Karljohansvern**, over the officers at Sjømilitære Samfund and over the fallen of Sjømilitære
-  Korps (GJ 15 May 1964, p. 4). No picture has been found.
+  Korps (GJ 15 May 1964, p. 4). No picture has been found. Indoors there stands Tordenskiold by Anders Svor, 1958 (SH).
 - **The memorial at Nykirke kirke** (GJ 19 May 1964, p. 2).
 - **The stone over Jacob Sverdrup** at Semb. The words are known, but not the place: see the card of SEMB-001.
