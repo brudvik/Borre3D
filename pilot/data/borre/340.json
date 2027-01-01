@@ -3,6 +3,8 @@
   "title": "Askeveien 1",
   "facts": [
     "Hus med bratt tak på hjørnet mot Langgrunnveien, omtrent 12 × 9,5 m",
+    "Hvitt hus. Mot øst er det et lavt, bredt vindu, to større og en hvit dør ned til kjelleren",
+    "Hovedinngangen var i nordgavlen, med et lite saltak over døra og trapp av betong. Over den er det et dobbelt vindu til loftet",
     "Huset er ett av tolv på det lille boligfeltet Askeveien og Tyriveien på Langgrunn. Mellom dem var det skog og tomme tomter i 1964",
     "Langs hele sørgavlen ligger det en lys, hellelagt terrasse. En gangvei følger tomta rundt hjørnet",
     "Huset er bygd på mot nord senere. I dag er det seks meter lenger",
@@ -10,34 +12,40 @@
   ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Widerøes skråfoto BK 4087, Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ac89ce477165c12c7342786156e330b9: vegger, vinduer og dører. Bildet er udatert, men eldre enn flyfotoet fra mai 1964, siden Tyriveien 4 ikke er bygd ennå",
     "Kartverkets adresseregister, høydedata og dagens kart: adresse, plass og høyde",
     "Hortenleksikon, «Askeveien», Jan Ingar Hansen, https://hortenleksikon.min-sky.org/artikkel/askeveien"
   ],
   "missing": [
     "Når huset ble bygd, og hvem som bodde her i 1964",
-    "Vegger, farger, dører og vinduer er antatt. Ingen skråfoto vi har funnet viser huset"
+    "Veggene mot vest og sør er antatt. De vises ikke på skråfotoet"
   ],
   "basis": "map",
-  "colours": "Fargene på veggene er antatt. Takene er tegnet grå, siden flyfotoet er i svart-hvitt",
+  "colours": "Skråfotoet viser hvilke vegger som var lyse og mørke, men er i svart-hvitt. Selve fargene er antatt",
   "address": "Askeveien 1",
   "property": "19/206",
   "buildings": [
     {
       "box": [609.2, 935.9, 1.335, 12.3, 9.5, 4.15, 7.5],
       "shape": "gable",
-      "wall": "#e6e2d6",
-      "roof": "#98948d",
+      "wall": "#ece9df",
+      "roof": "#aeaaa1",
       "base": 28.98,
       "parts": {
         "plinth": 0.55,
-        "plinthColour": "#b3aea4",
-        "chimneys": [[1.5, -0.5, "brick"]]
+        "plinthColour": "#cbc6ba",
+        "chimneys": [[-2.4, 0.5, "brick"]],
+        "wallKind": 2
       },
       "walls": {
         "l1": [
-          ["F", 0.15, 1.4, 1.15, 1.3],
-          ["D", 0.5, 0.55, 0.95, 2.05],
-          ["F", 0.85, 1.4, 1.15, 1.3]
+          ["K", 0.197, 2.95, 1.2, 0.35],
+          ["F", 0.509, 1.9, 1.2, 1.15],
+          ["K", 0.763, 1.95, 0.5, 1.15],
+          ["X", 0.925, -0.5, 0.8, 2.1, "#e6e3d8"],
+          ["k", 0.925, 0.75, 0.4, 0.6],
+          ["K", 0.734, 0.1, 0.8, 0.35],
+          ["K", 0.45, 0.1, 0.8, 0.35]
         ],
         "l-1": [
           ["G", 0.25, 1.4, 2.2, 1.35],
@@ -47,10 +55,8 @@
           ["K", 0.5, 0.12, 0.8, 0.4]
         ],
         "g1": [
-          ["F", 0.27, 1.4, 1.15, 1.3],
-          ["F", 0.73, 1.4, 1.15, 1.3],
-          ["F", 0.35, 3.75, 1, 1.15],
-          ["F", 0.65, 3.75, 1, 1.15]
+          ["F", 0.511, 4.7, 1.4, 1.1],
+          ["D", 0.62, 0.55, 0.95, 2.05]
         ],
         "g-1": [
           ["F", 0.27, 1.4, 1.15, 1.3],
