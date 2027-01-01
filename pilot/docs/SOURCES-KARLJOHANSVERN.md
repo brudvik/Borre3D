@@ -260,6 +260,20 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
   crowns along the road are on the aerial photo.
 - No source was found for the year or the use. The gates to the yard are assumed.
 
+## The steel store behind the old smithy (KARLJOHANSVERN-090)
+
+- Every stack is measured in the aerial photo of 18 May 1964, turned along the rows, and the heights are worked out from the
+  shadows. So are the beds by the plate hall and the stacks south of the long black shed.
+- The ochre shed stands in Widerøe 176044 of 8 June 1967, which gives its walls, windows and roofs. In 181761 of 7 September 1967
+  only the floor is left. The crane with the lattice arm in both is not in the photo of 1964, and is left out.
+- Which kind of steel lay in each stack is assumed. The photos show beams and bars, and some plates on edge.
+
+## The store of buoys north of the Citadel (KARLJOHANSVERN-091)
+
+- The jetty, the hut at its end, the boat, the lighter and each round thing on the grass are in the aerial photo of 1964.
+- Widerøe 176044 (8 June 1967) shows that the round things are mooring buoys, with the hole for the chain. It also gives the winch,
+  the black hut, the brown shed, the white shed and the red hut. That the things of 1964 were buoys too is assumed.
+
 ## The docks
 
 - **The large dock** was begun in the autumn of 1959 and was in use in the spring of 1962. It measures about 231 by 36 m in
