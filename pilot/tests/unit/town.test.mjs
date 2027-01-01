@@ -4,7 +4,7 @@
  */
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
-import { readdirSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 import { test } from 'node:test';
 import { REPOSITORY, readJson } from './files.mjs';
@@ -150,4 +150,20 @@ test('every window of a dormer in Åsgårdstrand lies on the front of its dormer
           bottom >= sill && bottom + height <= ridge,
           `${file}: ${code} at ${bottom} in a dormer from ${sill}`,
         );
+});
+
+/** The kinds of fences that `src/houses/town-gardens.js` can build. */
+const FENCE_KINDS = 'boards capped dark footing grey guards masonry pickets rail stone wire'.split(' ');
+
+test('every fence in the files is of a kind that can be built', () => {
+  for (const [number, house] of town)
+    for (const [, kind] of house.garden?.fences ?? [])
+      assert.ok(FENCE_KINDS.includes(kind), `${number}: unknown fence «${kind}»`);
+});
+
+test('every tree in the files is of a kind that can be planted', () => {
+  const source = readFileSync(path.join(REPOSITORY, 'pilot/src/vegetation/tree-types.js'), 'utf8');
+  for (const [number, house] of town)
+    for (const [kind] of house.garden?.trees ?? [])
+      assert.match(source, new RegExp(`^  ${kind}:`, 'm'), `${number}: unknown tree «${kind}»`);
 });
