@@ -1,0 +1,132 @@
+{
+  "id": "BORRE-186",
+  "title": "Våningshuset på Vold",
+  "facts": [
+    "Det hvite våningshuset står høyt på en mur av stein, med kjeller mot tunet. Målene er regnet ut fra tre skråfoto: omtrent 11,5 × 10,5 m",
+    "Midt på sørsiden er det en åpen veranda med søyler, rekkverk og eget tak. Trappa går ned mot vest langs veggen. Ved siden av verandaen er det kjellerdør og et vindu i muren",
+    "I østgavlen er det tre vinduer på rad, ett på loftet og to i kjellermuren. Ei pipe av rød teglstein står på mønet",
+    "Den lille, røde boden i hekken vest for huset har hvite vindskier. Den har sitt eget kort, BORRE-197",
+    "Borre bygdebok forteller at Anders Mathiassen Wold (1864–1948), som var ordfører, samlet bruk nr. 1, 2 og 3 av Vold nordre fra 1890 til 1926. I 1875 hadde bruk nr. 1 og nr. 3 til sammen tre hester og seksten storfe",
+    "Ifølge Borreminne 2019 drev sønnen Mathias gården til han døde i 1960-årene, og så overtok broren Jacob. Adresseboka fra 1960/61 har begge som gårdbrukere i Borre",
+    "I november 1983 ble gården solgt på auksjon. Da var husene forfalne, og takstein hadde rast av. Bilder fra før auksjonen viser liggende kledning, kjellerdør og veranda på nært hold"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 115424 og 115425 fra 20. juli 1963, i det fri, Nasjonalbiblioteket",
+    "Widerøes fargebilde nr. 002607 fra 19. juli 1960, i det fri, Nasjonalbiblioteket",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Borreminne 2019, s. 9–20: Svend Aage Madsen: «Vinnerloddet» (borreminne.com/article/509)",
+    "Borreminne 2015, s. 54–58: «Oppvekst på Vold i 60-årene» (borreminne.com/article/403)",
+    "Borre bygdebok, 1954, s. 412–423, om gårdene på Vold",
+    "Adressebok for Vestfold fylke og Drammen 1960/61, s. 553, 554, 559, Nasjonalbiblioteket"
+  ],
+  "missing": ["Når huset ble bygd", "Nord- og vestsiden sees ikke på bildene. Vinduene der er antatt"],
+  "basis": "photo",
+  "colours": "Hvitt med rødbrunt tegltak, som på fargefotoet fra 1960",
+  "property": "18/1",
+  "buildings": [
+    {
+      "box": [359.3, 507.6, 0.271, 11.65, 10.5, 3.9, 7.4],
+      "shape": "gable",
+      "wall": "#e6e3d8",
+      "roof": "#6a4a42",
+      "base": 31.07,
+      "isOld": true,
+      "parts": {
+        "plinth": 1.1,
+        "plinthColour": "#a39c90",
+        "chimneys": [[1.6, 0, "brick"]],
+        "wallKind": 2,
+        "plainGables": true,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -1.3,
+            "to": 1.55,
+            "out": 1.7,
+            "high": 5,
+            "low": 3.85,
+            "roof": "gable",
+            "open": "posts",
+            "floor": 1.5,
+            "rail": 0.9,
+            "stairs": -1,
+            "skirt": "#e6e3d8",
+            "wall": "#f0eee5"
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.245, 1.9, 0.95, 1.4],
+          ["F", 0.73, 1.95, 0.95, 1.4],
+          ["D", 0.51, 1.5, 0.95, 2],
+          ["X", 0.845, -0.55, 0.9, 1.6, "#4c4038"],
+          ["F", 0.73, 0.15, 0.95, 0.85]
+        ],
+        "g1": [
+          ["F", 0.27, 2.3, 0.9, 1.35],
+          ["F", 0.49, 2.3, 0.9, 1.35],
+          ["F", 0.71, 2.3, 0.9, 1.35],
+          ["F", 0.49, 4.75, 0.85, 1.15],
+          ["F", 0.49, 0.22, 0.8, 0.82],
+          ["F", 0.72, 0.22, 0.8, 0.82]
+        ],
+        "l-1": [
+          ["F", 0.2, 2, 0.95, 1.4],
+          ["F", 0.5, 2, 0.95, 1.4],
+          ["F", 0.8, 2, 0.95, 1.4]
+        ],
+        "g-1": [
+          ["F", 0.27, 2.3, 0.9, 1.35],
+          ["F", 0.73, 2.3, 0.9, 1.35],
+          ["F", 0.5, 4.75, 0.85, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [327, 498.3],
+          [335, 501.6],
+          [343.5, 506.4],
+          [352.3, 511]
+        ],
+        1.3,
+        1
+      ],
+      [
+        [
+          [369, 504.2],
+          [381, 502],
+          [392.6, 500.2]
+        ],
+        0.9,
+        0.8
+      ],
+      [
+        [
+          [394.4, 490.6],
+          [394.2, 499.6]
+        ],
+        1,
+        0.9
+      ]
+    ],
+    "fences": [
+      [
+        [
+          [366.4, 502.6],
+          [368.8, 503.9]
+        ],
+        "pickets",
+        1
+      ]
+    ],
+    "bushes": [
+      ["bush", 355, 499.6, 3],
+      ["bush", 369, 499.6, 3.2]
+    ]
+  }
+}
