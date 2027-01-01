@@ -1,0 +1,136 @@
+{
+  "id": "ADAL-050",
+  "title": "Gården under de runde trærne",
+  "facts": [
+    "Lavt, hvitt våningshus med to skorsteiner, omgitt av store lønner som var klippet helt runde",
+    "Den høye låven har lyst tak og hvit grunnmur. I 1956 sto den åpne enden med vogner inni ut mot tunet"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1956 (Nasjonalbiblioteket, falt i det fri), nr. BK-4520 og BK-4521",
+    "Skråfoto fra Widerøe, 3. september 1956 (Nasjonalbiblioteket, falt i det fri), nr. 103129",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Hvem som drev gården i 1964", "Når husene ble bygd", "Veggene mot øst. De er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Solerødveien 152",
+  "property": "53/16",
+  "buildings": [
+    {
+      "box": [-2639.6, -2182.4, 1.72, 14, 9.6, 3.4, 7.2],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#c9c5bb",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [
+          [2, 0, "brick"],
+          [-1.4, 0, "brick"]
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.15, 1.2, 1.15, 1.25],
+          ["F", 0.85, 1.2, 1.15, 1.25],
+          ["D", 0.5, 0.5, 0.95, 2.05, "#7a5632"]
+        ],
+        "l-1": [
+          ["F", 0.12, 1.2, 1, 1.5],
+          ["F", 0.32, 1.2, 1, 1.5],
+          ["F", 0.88, 1.2, 1, 1.5]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.15, 1.25],
+          ["F", 0.7, 1.2, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1.1, 1.2]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.2, 1.15, 1.25],
+          ["F", 0.7, 1.2, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1.15, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-2602.6, -2178.6, 1.66, 26.6, 15.4, 5, 10],
+      "shape": "gable",
+      "wall": "#7d4f45",
+      "roof": "#d6d0bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "lower": {
+          "to": 2.2,
+          "colour": "#dedbd0",
+          "kind": 5
+        },
+        "annexes": [
+          {
+            "face": "l",
+            "from": 7.6,
+            "to": 13,
+            "out": 4,
+            "high": 4.6,
+            "low": 3.4,
+            "roof": "gable",
+            "back": true,
+            "open": "posts"
+          },
+          {
+            "face": "l",
+            "from": -12.8,
+            "to": -7,
+            "out": 5,
+            "high": 3.8,
+            "low": 2.9,
+            "roof": "gable",
+            "back": true,
+            "features": [
+              ["k", 0.3, 1.2, 0.9, 0.9],
+              ["k", 0.7, 1.2, 0.9, 0.9]
+            ]
+          }
+        ],
+        "boarded": true,
+        "chimneys": [],
+        "plinthColour": "#dedbd0"
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.1, 3.2, 3.2, "#5f3a34"],
+          ["L", 0.7, 0.1, 3.2, 3.2, "#5f3a34"]
+        ],
+        "l-1": [
+          ["k", 0.15, 3.9, 0.8, 0.9, "#e6e2d6"],
+          ["k", 0.32, 3.9, 0.8, 0.9, "#e6e2d6"],
+          ["k", 0.68, 3.9, 0.8, 0.9, "#e6e2d6"],
+          ["k", 0.85, 3.9, 0.8, 0.9, "#e6e2d6"],
+          ["L", 0.5, 0.1, 3, 3.2, "#5f3a34"]
+        ],
+        "g1": [
+          ["k", 0.5, 7, 0.8, 1],
+          ["L", 0.5, 0.1, 3.2, 3.4, "#5f3a34"]
+        ],
+        "g-1": [
+          ["k", 0.5, 7, 0.8, 1],
+          ["L", 0.4, 0.1, 3.2, 3.4, "#5f3a34"]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", -2628, -2178, 10],
+      ["broadleaf", -2624, -2186, 10],
+      ["broadleaf", -2649, -2192, 9],
+      ["broadleaf", -2631, -2197, 10],
+      ["broadleaf", -2621, -2200, 11],
+      ["broadleaf", -2646, -2170, 8]
+    ]
+  }
+}
