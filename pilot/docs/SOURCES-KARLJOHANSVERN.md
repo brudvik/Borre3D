@@ -184,6 +184,16 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
 - The protection plan lists a one-storey barracks of 1840 that became a school for the corps in 1865 and later the mess «Carl Johan».
   This house fits that, but no source read says so.
 
+## The naval yard: halls and houses (KARLJOHANSVERN-038 to 047)
+
+- Places and lengths come from the aerial photo of 1964. Heights come from the laser model where the house still stands, and from the
+  shadows where it is gone. Colours, windows, gates and roof lights are in Widerøe 181761 from 7 September 1967.
+- Widerøe 181761 also shows what came after 1964 and is left out: the white roof on tall posts east of the machine works.
+- The machine works was in use in 1950, and the erecting hall was 21 metres high (Maskin-Tidende 1955, quoted by
+  sandefjordshistorie.no). The laser model gives 20.7 metres for the tall part today.
+- The use of most of the smaller houses is not known. The cards say so.
+- `src/karljohansvern/yard` draws the windows with small panes, the roof lights, the arched roofs and the gates.
+
 ## The docks
 
 - **The large dock** was begun in the autumn of 1959 and was in use in the spring of 1962. It measures about 231 by 36 m in

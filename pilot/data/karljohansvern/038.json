@@ -1,0 +1,60 @@
+{
+  "id": "KARLJOHANSVERN-038",
+  "title": "Det store lageret i fire etasjer",
+  "facts": [
+    "Et teglhus i fire etasjer med små vinduer i rader og nesten flatt, mørkt tak. Det er rundt 41 meter langt",
+    "Porten er i enden mot dokka. Der kunne vogner kjøre rett inn fra veien rundt Gamle dokk",
+    "Utenfor sto bilene tett på flyfotoet fra 1964. I 1967 var de like mange",
+    "Verftet het Marinens Hovedverft i 1964. Det ble A/S Horten Verft i 1968"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Skråfoto i farger fra Widerøe, 7. september 1967 (Nasjonalbiblioteket, falt i det fri), nr. 181761: fargene, takene og vinduene",
+    "Store norske leksikon, «A/S Horten Verft» (https://snl.no/A/S_Horten_Verft): navnet",
+    "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder"
+  ],
+  "missing": ["Hva huset ble brukt til. At det var lager, er antatt ut fra formen", "Byggeåret"],
+  "basis": "photo",
+  "colours": "Brunrød tegl og mørkt tak, som på fargebildet fra 1967",
+  "buildings": [
+    {
+      "box": [1909.9, 4851.4, -1.0542, 41.5, 19.8, 12.5, 15.3],
+      "shape": "gable",
+      "wall": "#6b4e42",
+      "roof": "#55565a",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 6,
+        "plainGables": true,
+        "gableColour": "#6b4e42"
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    }
+  ],
+  "garden": {
+    "cars": [
+      [1923.5, 4873, "car", "#d8d4c8", -62],
+      [1927, 4871, "car", "#2f3a44", -62],
+      [1930, 4868.5, "car", "#8d3b36", -62],
+      [1933, 4866, "car", "#cfcabd", -62],
+      [1935.5, 4863, "car", "#5b7f8c", -62],
+      [1938, 4860, "car", "#dcd8ca", -60],
+      [1940.5, 4857, "car", "#3b4046", -60],
+      [1943, 4854, "car", "#b9a77a", -58],
+      [1945.5, 4851, "car", "#d6d2c4", -58],
+      [1931.5, 4875.5, "car", "#465a52", -62],
+      [1935, 4873, "car", "#d9d5c7", -62],
+      [1938, 4870, "van", "#8a8d88", -60],
+      [1941, 4867, "car", "#7a2f2e", -60],
+      [1943.5, 4864, "car", "#cdd0cb", -58]
+    ]
+  }
+}
