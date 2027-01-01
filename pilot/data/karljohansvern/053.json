@@ -1,0 +1,74 @@
+{
+  "id": "KARLJOHANSVERN-053",
+  "title": "Skroghallen nord for Citadellet",
+  "facts": [
+    "En stor hall med lyst platetak og åpen ende. Den er omtrent 38 meter lang",
+    "På fargebildet fra 1967 har veggene gråblå plater, med gulaktige vinduer på langsiden",
+    "Hallen sto nær den store dokka, så deler av skrogene kunne settes sammen under tak"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Skråfoto i farger fra Widerøe, 7. september 1967 (Nasjonalbiblioteket, falt i det fri), nr. 181761: fargene, takene og vinduene",
+    "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder"
+  ],
+  "missing": ["Hva hallen ble brukt til. At skrogdeler ble satt sammen her, er antatt", "Byggeåret"],
+  "basis": "photo",
+  "colours": "Gråblå plater og lyst tak, som på fargebildet fra 1967",
+  "buildings": [
+    {
+      "box": [1818.5, 5190.3, -0.1571, 38, 21, 9, 11.6],
+      "shape": "gable",
+      "wall": "#8f9ca0",
+      "roof": "#bdbcb0",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "plainGables": true,
+        "roofKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.1, 2.2, 3, 4, "#a39a68"],
+          ["G", 0.26, 2.2, 3, 4, "#a39a68"],
+          ["G", 0.42, 2.2, 3, 4, "#a39a68"],
+          ["G", 0.58, 2.2, 3, 4, "#a39a68"],
+          ["G", 0.74, 2.2, 3, 4, "#a39a68"],
+          ["G", 0.9, 2.2, 3, 4, "#a39a68"]
+        ],
+        "l-1": [
+          ["G", 0.1, 2.2, 3, 4, "#a39a68"],
+          ["G", 0.26, 2.2, 3, 4, "#a39a68"],
+          ["G", 0.42, 2.2, 3, 4, "#a39a68"],
+          ["G", 0.58, 2.2, 3, 4, "#a39a68"],
+          ["G", 0.74, 2.2, 3, 4, "#a39a68"],
+          ["G", 0.9, 2.2, 3, 4, "#a39a68"]
+        ],
+        "g1": [["L", 0.5, 0.05, 7, 6, "#6d706b"]],
+        "g-1": [["L", 0.5, 0.05, 15, 7.6, "#33353a"]],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [1837.6, 5131, -0.8378, 16.5, 7, 3, 4.6],
+      "shape": "gable",
+      "wall": "#5d564c",
+      "roof": "#6b665c",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [["L", 0.5, 0.05, 2.4, 2.2, "#3a342d"]],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    }
+  ]
+}
