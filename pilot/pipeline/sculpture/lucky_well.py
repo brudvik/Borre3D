@@ -1,11 +1,10 @@
-"""What is carved on Lykkebrønnen at Apenes: the masks, the vines, the garlands, and the child with a lamb on the top.
+"""What is carved on Lykkebrønnen at Apenes: the masks, the vines and the garlands. The child is in lamb_child.py.
 
-Shaped after a colour photograph by Jan Ingar Hansen in Hortenleksikon. The child is a plain figure in a plain frock.
+Shaped after the photo in «Skulptur i Horten» and a colour photograph by Jan Ingar Hansen in Hortenleksikon.
 """
 import numpy as np
 
 from .clay import FAR, Clay, hills, turned
-from .people import Part
 
 BACK = -.012  # how far behind the wall the reliefs go
 
@@ -83,6 +82,14 @@ def theatre_mask():
                     (e * (u + .026 * np.sin(a + .9)), y + .026 * np.cos(a + .9), .034, .009 * size)], .003)
         f.tube([(e * .008, .1, .045, .012), (e * .012, .122, .05, .0105), (e * .03, .132, .046, .007)], .003)
         f.ball((e * .03, .083, .058), (.022, .014, .014), .006)
+    # a thick mane on both sides, in waves that go down beside the cheeks
+    for e in (-1, 1):
+        f.tube([(e * .07, .075, .0, .024), (e * .082, .02, .0, .025), (e * .078, -.04, .0, .022),
+                (e * .066, -.075, .0, .012)], .01)
+        for k, (top, out) in enumerate(((.085, .06), (.06, .074), (.02, .083))):
+            f.tube([(e * (out - .012), top, .02, .012), (e * (out + .014), top - .03, .03, .015),
+                    (e * (out + .002), top - .062, .03, .014), (e * (out + .012), top - .092, .022, .012),
+                    (e * (out - .002), top - .115, .012, .007)], .004)
     marks = hills(81, 90)
     f.press((-.125, -.135, .0), (.125, .14, .125), lambda u, y, v: .0009 * marks(u, y, v))
     _cut_flat(f)
@@ -149,81 +156,3 @@ def well_garland():
         _leaf(f, (u, -.112 + 4 * u * u), angle, .046)
     _cut_flat(f)
     return [(f, 11000)]
-
-
-def _lamb(clay):
-    """The lamb stands on its hind legs at the right side of the child, with its forelegs against the frock."""
-    wool = clay.like()
-    wool.tube([(-.13, .2, -.05, .06), (-.155, .33, -.045, .066), (-.165, .46, -.02, .06), (-.175, .56, .0, .048),
-               (-.178, .62, .02, .04)], .02)
-    curls = hills(83, 42)
-    wool.press((-.3, .1, -.2), (.0, .62, .15), lambda u, y, v: .0045 * np.abs(curls(u, y, v)))
-    clay.add(wool, .008)
-    # the head leans in over the arm of the child
-    clay.tube([(-.178, .655, .03, .041), (-.158, .65, .078, .034), (-.137, .632, .118, .0235)], .012)
-    for e in (-1, 1):
-        clay.tube([(-.178 + e * .033, .682, .02, .011), (-.18 + e * .064, .668, .02, .015),
-                   (-.18 + e * .08, .642, .022, .009)], .006)
-        clay.ball((-.158 + e * .029, .664, .084), (.007, .007, .008), .002)
-        clay.ball((-.133 + e * .009, .637, .139), (.004, .003, .005), .002, carve=True)
-    clay.tube([(-.15, .62, .125, .003), (-.133, .619, .141, .003), (-.117, .622, .128, .003)], .003, carve=True)
-    for v, foot in ((-.085, -.09), (-.01, 0)):
-        clay.tube([(-.13, .2, v, .042), (-.15, .12, v + .03, .023), (-.135, .06, foot, .016),
-                   (-.135, .0, foot + .012, .02)], .012)
-    for v in (.01, .045):
-        clay.tube([(-.14, .43, v, .026), (-.115, .36, v + .035, .017), (-.095, .29, v + .045, .015)], .01)
-
-
-def _bobbed_head():
-    """A bowed head with a thick cap of hair, cut straight over the forehead and at the ears."""
-    at = np.array((0, .82, .012))
-    clay = Clay(at - .15, at + .15, .0023)
-    clay.tube([(0, .69, -.008, .036), (0, .77, .002, .036)], .015)
-    h = Part(clay, at, turned(17, 6, 0), .19)
-    h.ball((0, .06, -.04), (.37, .4, .42), .06)
-    h.ball((0, -.14, .08), (.33, .32, .32), .1)
-    h.ball((0, -.37, .25), (.1, .075, .085), .06)
-    h.tube([(0, .06, .33, .04), (0, -.05, .385, .042), (0, -.08, .41, .048)], .05)
-    h.tube([(-.09, -.235, .345, .018), (0, -.225, .382, .025), (.09, -.235, .345, .018)], .02)
-    h.tube([(-.07, -.268, .345, .018), (0, -.278, .378, .025), (.07, -.268, .345, .018)], .02)
-    h.tube([(-.09, -.25, .37, .005), (0, -.252, .408, .006), (.09, -.25, .37, .005)], .01, carve=True)
-    for e in (-1, 1):
-        h.ball((e * .19, -.15, .25), (.115, .105, .11), .06)
-        h.ball((e * .16, .0, .42), (.07, .036, .05), .03, carve=True)
-        h.ball((e * .155, -.006, .345), (.06, .036, .05), .008)
-        h.tube([(e * .085, -.005, .375, .009), (e * .155, .022, .385, .012), (e * .225, -.015, .335, .009)], .01)
-    hair = clay.like()
-    c = Part(hair, at, h.turn, .19)
-    c.ball((0, .1, -.05), (.49, .43, .5), .02)
-    c.ball((0, -.09, -.07), (.5, .27, .43), .08)
-    c.ball((0, -.2, .46), (.31, .3, .36), .05, carve=True)
-    c.ball((0, -.66, .06), (.7, .33, .7), .03, carve=True)
-    clay.add(hair, .006)
-    way = lambda u, y, v: .0017 * np.sin(26 * np.arctan2(u - at[0], v - at[2] + .02) + 40 * (y - at[1]))
-    clay.press(at - .14, at + .14, lambda u, y, v: way(u, y, v)
-               * np.clip((y - at[1] - .008) / .02 - (v - at[2] - .07) / .03, 0, 1))
-    return clay, 5000
-
-
-def lamb_child():
-    """The child with the lamb, .92 metres high. The slab below is not a part of it."""
-    clay = Clay((-.27, -.01, -.2), (.25, .8, .2), .0044)
-    folds = lambda a, y: np.clip((.6 - y) * 3, 0, 1) * .0065 * np.sin(10 * a + .6)
-    clay.loft([(.27, .02, 0, .13, .112), (.38, .02, 0, .12, .104), (.52, .015, 0, .104, .088),
-               (.63, .01, -.003, .1, .08), (.69, .005, -.008, .084, .062), (.715, 0, -.01, .046, .042)], .02, 2, folds)
-    for e, ahead in ((-1, .012), (1, -.004)):
-        u = .02 + e * .052
-        clay.tube([(u, .32, 0, .05), (u, .19, ahead + .006, .041), (u, .08, ahead - .004, .031)], .012)
-        clay.ball((u + e * .004, .026, ahead + .032), (.034, .028, .068), .02)
-    # one arm holds the lamb, and the other hangs down
-    clay.tube([(-.08, .66, -.008, .036), (-.16, .57, .035, .031), (-.145, .5, .085, .026), (-.07, .5, .118, .022)],
-              .02)
-    clay.ball((-.05, .502, .122), (.034, .022, .024), .015)
-    clay.tube([(.095, .66, -.008, .036), (.145, .53, -.012, .031), (.15, .42, .008, .025), (.142, .37, .02, .02)], .02)
-    clay.ball((.139, .335, .024), (.018, .038, .026), .015)
-    _lamb(clay)
-    # a trunk behind, which carries the weight of the stone
-    clay.tube([(.06, .0, -.09, .085), (.07, .2, -.09, .075), (.04, .36, -.07, .055)], .03)
-    marks = hills(82, 40)
-    clay.press((-.27, .0, -.2), (.25, .76, .2), lambda u, y, v: .0014 * marks(u, y, v))
-    return [(clay, 12000), _bobbed_head()]

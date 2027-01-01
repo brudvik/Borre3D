@@ -2,8 +2,8 @@
  * @file Lykkebrønnen, the fountain at Apenes from 1919: an octagonal basin with garlands, a pillar with vines and four
  * grinning masks, and a child with a lamb on the top.
  *
- * It is drawn after a colour photograph by Jan Ingar Hansen in Hortenleksikon. The height and the round lawn are
- * measured in Widerøe's photograph from 1960 and the aerial photo of 18 May 1964.
+ * It is drawn after the photo in «Skulptur i Horten» and a colour photograph by Jan Ingar Hansen in Hortenleksikon.
+ * The height and the round lawn are measured in Widerøe's photograph from 1960 and the aerial photo of 18 May 1964.
  */
 import { paint } from '../core/materials.js';
 import { layJet } from '../horten/fountain.js';
@@ -15,17 +15,19 @@ import { STONE } from '../shading/masonry.js';
 import { figureShape, raiseFigure } from './cast-figures.js';
 
 /** The red-brown stone of the basin and the pillar, as it is, and where the rain has made it dark. */
-const WELL_STONE = paint('#744c3b', { kind: STONE.concrete, roughness: 0.85 });
+const WELL_STONE = paint('#82594a', { kind: STONE.freshGranite, roughness: 0.9 });
 /** The bottom of the panels, which lies in the shade and holds the moss. */
-const WELL_HOLLOW = paint('#4c3228', { kind: STONE.concrete, roughness: 0.95 });
+const WELL_HOLLOW = paint('#593c31', { kind: STONE.freshGranite, roughness: 0.95 });
 /** The carvings, a little lighter than the hollows they stand in. */
-const WELL_CARVING = paint('#70493a', { roughness: 0.8 });
-/** The grey-brown stone of the child, and of the slab and the step. */
-const WELL_GREY_STONE = paint('#77705c', { kind: STONE.granite, roughness: 0.9 });
-/** The same stone for the figure itself, without a grain that would hide the shapes. */
-const WELL_CHILD_STONE = paint('#6f6954', { roughness: 0.85, vertexColors: true });
+const WELL_CARVING = paint('#7e5647', { roughness: 0.85 });
+/** The grey-white artificial stone of the slab under the child. */
+const WELL_GREY_STONE = paint('#9c9583', { kind: STONE.freshGranite, roughness: 0.9 });
+/** The step, which is grey and stands in the damp grass. */
+const WELL_STEP_STONE = paint('#77705c', { kind: STONE.granite, roughness: 0.9 });
+/** The stone of the slab for the figure itself, without a grain that would hide the shapes. */
+const WELL_CHILD_STONE = paint('#9a9381', { roughness: 0.9, vertexColors: true });
 /** Water in the basin. */
-const WELL_WATER = paint('#40564f', { roughness: 0.07, envMapIntensity: 1.1 });
+const WELL_WATER = paint('#3f4f48', { roughness: 0.12, envMapIntensity: 0.55 });
 
 /** Heights over the lawn in metres, and how far out the walls stand from the middle. */
 const WELL = { rim: 0.76, neck: 1.5, crown: 1.86, slab: 1.96, wall: 0.88, pillar: 0.165 };
@@ -107,7 +109,7 @@ function layBasin(build) {
       [1, 0.19],
       [0.8, 0.19],
     ]),
-    WELL_GREY_STONE,
+    WELL_STEP_STONE,
     0,
     0,
     0,
@@ -154,7 +156,7 @@ function layBasin(build) {
     0,
   );
   const water = new THREE.CircleGeometry(0.82 / Math.cos(Math.PI / 8), 8).rotateZ(Math.PI / 8);
-  build.add(water, WELL_WATER, 0, 0.705, 0, -Math.PI / 2);
+  build.add(water, WELL_WATER, 0, 0.64, 0, -Math.PI / 2);
   for (let i = 0; i < 8; i++) {
     const side = wellSide(build, (i * Math.PI) / 4);
     side.bar(0.75, 0.035, 0.05, 0, 0.6, wall);
@@ -179,7 +181,7 @@ function raiseVinePillar(build) {
       side.bar(0.014, 0.66, 0.012, e * 0.092, 0.8, pillar + 0.017);
     }
     side.bar(0.17, 0.045, 0.03, 0, neck - 0.045, pillar);
-    side.bar(0.17, 0.1, 0.03, 0, 0.7, pillar);
+    side.bar(0.17, 0.3, 0.03, 0, 0.5, pillar);
     side.carving('vine-panel', 1.128, pillar + 0.001);
   }
 }

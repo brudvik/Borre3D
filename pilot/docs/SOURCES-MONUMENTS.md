@@ -17,7 +17,7 @@ the address is in a footnote in Borreminne 2014, p. 27. The figures are shaped i
 | HORTEN-390         | «Fole», Arne Durban                       | SH 1978, a newer photo in HL  | The aerial, but not which spot on it                  | Its direction, the signs, playthings   |
 | HORTEN-391         | «Piken med fisken», Arne Durban           | SH 1978 and a photo in HL     | A pale place in the aerial                            | The frock, the size, the exact place   |
 | HORTEN-392         | Apenesbautaen, Sigurd Nome                | Five photos, T. Hoff          | The houses behind it, and the aerial                  | The back, the bed in 1964, the wreath  |
-| HORTEN-393         | Lykkebrønnen, 1919                        | Colour photo, HL              | The aerial of 1964 and W 002408                       | The back, the frock, the running water |
+| HORTEN-393         | Lykkebrønnen, 1919                        | SH and a colour photo, HL     | The aerial of 1964 and W 002408                       | The back, the frock, the running water |
 | HORTEN-482         | «Piken med frosken», Arne Durban          | GJ 28 July 1958               | W 002511, in colour                                   | Her direction, the size, the flowers   |
 | HORTEN-483         | «Drikkende gutt», Per Palle Storm         | GJ 18 Dec. 1958, SH 1978      | The aerials of 1964 and 1986                          | The back, the clothes, the exact place |
 | BORRE-012          | The fallen of Borre, E. Hesselberg        | Photos of 2021, Commons       | Aerial photo of 18 May 1964                           | The back, the colour of the letters    |
@@ -181,8 +181,9 @@ the wreaths looked like, and where they lay, is assumed.
 ## HORTEN-393, Lykkebrønnen
 
 - **The looks** are from a newer [photograph in colour](https://hortenleksikon.min-sky.org/bilde/dda47b50-a855-4bc0-a008-c60ca6a05b6f)
-  by Jan Ingar Hansen in HL («brukt med tillatelse»: it was only used for comparing). It shows the front, a little of two
-  more sides, and every kind of carving. There is no inscription in it.
+  by Jan Ingar Hansen in HL («brukt med tillatelse»: it was only used for comparing), and the photo in
+  [SH](https://www-bib.hive.no/tekster/horten-borre/skulptur/lykke.html), which shows the lamb aslant on its hind legs,
+  the hand on its chest, and a figure much lighter than the basin. SH also tells of the materials. There is no inscription.
 - **The history** is from HL, «[Lykkebrønnen](https://hortenleksikon.min-sky.org/artikkel/lykkebroennen)». GJ 28 September
   1968, p. 2, has the giver, kommandør Kielland, from the history of Apenes Vel, and puts it in the crossing of Hagerups
   gate and Hans Gudes gate. GJ 6 September 1948, p. 2, and 3 December 1949, p. 5, call it the only fountain of the town.
@@ -191,11 +192,10 @@ the wreaths looked like, and where they lay, is assumed.
   p. 30). Two or three big trees were left in the photo of 1960.
 - **The place, the round lawn and the measures:** the aerial photo of 18 May 1964 shows the lawn, 9 metres wide, with the
   shadow of the figure. In [W 002408](https://www.nb.no/items/caea62ac771c5bf5b20378456061b7fc) from 1960 the fountain is
-  about a third as high as the lawn is wide, and there were no roses around it yet.
+  about a third as high as the lawn is wide, and there were no flowers around it yet, as the tulips in SH.
 - **The houses and gardens around** are simple ones. Their places are from the aerial photo, and their colours from W 002408.
   The fruit trees stand in the dark spots of the aerial photo, but which kinds they were is assumed. So is the asphalt.
-- **Assumed:** all sides alike, the direction of the child, and that the water ran. The child is made plainer than she is,
-  in a frock.
+- **Assumed:** all sides alike, the direction of the child, her frock, and that the water ran.
 
 ## HORTEN-482, «Piken med frosken»
 

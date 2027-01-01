@@ -1,5 +1,5 @@
 {
-  "lamb-child": { "file": "lucky_well", "face": [0, 0.8, 0, 0.5] },
+  "lamb-child": { "file": "lamb_child", "face": [0, 0.8, 0, 0.5] },
   "theatre-mask": { "file": "lucky_well", "face": [0, 0, 0, 0.55] },
   "vine-panel": { "file": "lucky_well", "face": [0, 0, 0, 0.7] },
   "well-garland": { "file": "lucky_well", "face": [0, 0, 0, 1.3] },
