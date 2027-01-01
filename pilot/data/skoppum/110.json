@@ -1,0 +1,211 @@
+{
+  "id": "SKOPPUM-110",
+  "title": "Rygland, tunet ved svingen",
+  "facts": [
+    "Nykirkeveien går rett gjennom tunet. På vestsiden ligger en rød låve og to små, røde hus, på østsiden et hvitt hus i en hage med frukttrær og tett hekk",
+    "På bildet fra september 1956 står det høye bærbusker innenfor hekken, og en bjørk ved låveveggen"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 17. september 1956 (Nasjonalbiblioteket, falt i det fri), nr. 104668 og 104654",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Hvem som drev gården i 1964", "Når husene ble bygd", "Veggene mot nord. De er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Nykirkeveien 340",
+  "property": "38/17",
+  "buildings": [
+    {
+      "box": [-2487.9, 1980.7, -1.31, 22, 11.6, 5, 9.3],
+      "shape": "gable",
+      "wall": "#8a3436",
+      "roof": "#96705f",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "halfHip": 0.3,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.1, 3, 3, "#6c2b2e"],
+          ["k", 0.1, 1.3, 0.8, 0.9, "#e6e2d6"],
+          ["k", 0.5, 1.3, 0.8, 0.9, "#e6e2d6"],
+          ["k", 0.68, 1.3, 0.8, 0.9, "#e6e2d6"],
+          ["k", 0.86, 1.3, 0.8, 0.9, "#e6e2d6"]
+        ],
+        "l-1": [
+          ["L", 0.43, 0.1, 3.2, 3.2, "#6c2b2e"],
+          ["k", 0.1, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.2, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.85, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ],
+        "g1": [
+          ["k", 0.3, 1.2, 0.9, 1, "#e6e2d6"],
+          ["k", 0.5, 1.2, 0.9, 1, "#e6e2d6"],
+          ["k", 0.7, 1.2, 0.9, 1, "#e6e2d6"],
+          ["k", 0.4, 4.4, 0.9, 1, "#e6e2d6"],
+          ["k", 0.6, 4.4, 0.9, 1, "#e6e2d6"]
+        ],
+        "g-1": [
+          ["k", 0.5, 6.5, 0.8, 1, "#e6e2d6"],
+          ["k", 0.25, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.75, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ]
+      }
+    },
+    {
+      "box": [-2467.1, 2012.1, 0.27, 14.4, 8, 3.3, 6.1],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#8f6657",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [
+          [1.4, 0, "brick"],
+          [-3.4, 0, "brick"]
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.18, 1.2, 1.15, 1.25],
+          ["F", 0.5, 1.2, 1.15, 1.25],
+          ["F", 0.82, 1.2, 1.15, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.2, 1.15, 1.25],
+          ["F", 0.8, 1.2, 1.15, 1.25],
+          ["D", 0.5, 0.5, 0.95, 2.05, "#7a5632"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.15, 1.25],
+          ["F", 0.7, 1.2, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.2, 1.15, 1.25],
+          ["F", 0.7, 1.2, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1.15, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-2509.3, 1967.1, -1.22, 10.6, 6.6, 3.4, 5.8],
+      "shape": "gable",
+      "wall": "#8a3436",
+      "roof": "#96705f",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 1.2, 0.95, 1.25],
+          ["F", 0.83, 1.2, 0.95, 1.25],
+          ["D", 0.5, 0.4, 0.95, 2.05, "#6a4a35"]
+        ],
+        "l-1": [
+          ["F", 0.17, 1.2, 0.95, 1.25],
+          ["F", 0.83, 1.2, 0.95, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 0.95, 1.25],
+          ["F", 0.7, 1.2, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 0.95, 1.25],
+          ["F", 0.72, 1.2, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-2479.7, 1961.7, 0.21, 9.6, 6.4, 2.5, 4.6],
+      "shape": "gable",
+      "wall": "#8a3436",
+      "roof": "#8f6657",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.34, 0.05, 1, 2.05, "#6c2b2e"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-2486.6, 1956.4, 0.21, 3.6, 3, 2.2, 3.2],
+      "shape": "gable",
+      "wall": "#8a3436",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["D", 0.31, 0.05, 1, 2.05, "#6c2b2e"]],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [-2477, 2000],
+          [-2466, 1982],
+          [-2459, 1974]
+        ],
+        1.3,
+        1.1
+      ],
+      [
+        [
+          [-2457, 1976],
+          [-2444, 1996]
+        ],
+        1.5,
+        2
+      ]
+    ],
+    "trees": [
+      ["birch", -2476, 1994, 11],
+      ["apple", -2468, 1999, 5],
+      ["apple", -2462, 1993, 5],
+      ["apple", -2460, 2002, 5],
+      ["fruit", -2466, 1988, 5],
+      ["broadleaf", -2504, 1986, 13],
+      ["broadleaf", -2512, 1980, 13]
+    ],
+    "flagpoles": [[-2472, 1996, 9]]
+  },
+  "replaces": [
+    [-2467.1, 2012.9],
+    [-2488, 1981],
+    [-2509.7, 1967.1],
+    [-2480, 1962]
+  ]
+}
