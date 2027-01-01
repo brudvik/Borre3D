@@ -7,7 +7,7 @@ import cv2
 import numpy as np
 
 from .files import read_config, read_json, write_json
-from .island_ground import island_ground, north_coast
+from .island_ground import dig_plots, island_ground, north_coast
 from .karljohansvern import paint_shore
 from .land_photo import find_woods, hidden_by_houses, read_photo, tree_places, write_tile
 from .landscape_colour import paint_open_land
@@ -91,6 +91,7 @@ def run():
     colours = paint_open_land(np.where(sea, 128, image), woods, hidden | sea, rng)
     colours = paint_shore(colours, config, image, heights, sea, AREA)
     colours = cv2.resize(colours.astype("f4"), FINE.shape[::-1], interpolation=cv2.INTER_LINEAR)
+    colours = dig_plots(colours, config["plots"], FINE)
     surfaces = {"concrete": ASPHALT, "gravel": GRAVEL}
     laid = [Road(name, line, width, surfaces[surface]) for name, line, width, surface in config["roads"]]
     for tile in config["tiles"]:

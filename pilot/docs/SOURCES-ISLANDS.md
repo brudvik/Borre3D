@@ -76,3 +76,14 @@ family, the scrap from 1956 and the makes of the cars, and has a photo of the be
 
 **Assumed:** the walls, windows and colours of the house and the barn, which car stood where, what the heap was made of,
 the place of the lorry (a Fargo is told of), and the sorted metal by the barn.
+
+## The cabins on Løvøya (OYENE-006 to 034)
+
+About thirty cabins and small houses, each drawn where its roof is in the photo of 1964: place, direction, length and
+width, lean-tos, terraces and walls. The height follows from the shadows and from today's laser heights where the house
+still stands. [ut.no](https://ut.no/turforslag/115305) tells that the cabins came from the 1930s, and that the road along
+the shore was laid through the plots by the Germans in the war. The small fields below Øya are dug soil in the picture of
+the ground, in the outlines of the photo (`plots` in `pipeline/config/islands.json`).
+
+**Assumed:** the walls, the windows, the colours and the flagpoles, and which roofs had chimneys. Nothing was found on who
+owned the cabins.
