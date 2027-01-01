@@ -1,0 +1,99 @@
+{
+  "id": "GRANLY-054",
+  "title": "Strømsveien 39C, gult hus med garasje i kjelleren",
+  "facts": [
+    "Okergult hus med lyst valmtak på en høy, hvit kjeller. Garasjen med brune porter ligger rett under stua",
+    "I juli 1960 lå bordene igjen i oppkjørselen. I 1964 var det terrasse i sør og en liten garasje over gata"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002590 og 002605",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Strømsveien 39C",
+  "property": "20/317",
+  "buildings": [
+    {
+      "box": [396, 1397.4, 1.543, 12.6, 10, 4.6, 6.4],
+      "shape": "hip",
+      "wall": "#c9a040",
+      "roof": "#bdbab0",
+      "parts": {
+        "plinth": 2.1,
+        "chimneys": [[-1.6, 0.1, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -4.6,
+            "to": 0.6,
+            "out": 3.2,
+            "high": 2,
+            "low": 2,
+            "roof": "deck",
+            "back": true,
+            "parapet": "#dedbd0"
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.13, 0.05, 2.4, 2, "#a8702f"],
+          ["D", 0.29, 0.05, 0.9, 1.95, "#8a5a2c"],
+          ["G", 0.17, 2.6, 1.9, 1.35],
+          ["G", 0.52, 2.6, 1.5, 1.3],
+          ["k", 0.82, 3, 0.8, 0.7],
+          ["k", 0.52, 0.9, 0.7, 0.5],
+          ["k", 0.78, 0.9, 0.7, 0.5]
+        ],
+        "l-1": [
+          ["F", 0.2, 2.6, 1.15, 1.25],
+          ["F", 0.5, 2.6, 1.15, 1.25],
+          ["F", 0.8, 2.6, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 2.6, 1.15, 1.25],
+          ["D", 0.65, 1.9, 0.95, 2.05, "#7a4a32"]
+        ],
+        "g-1": [
+          ["G", 0.35, 2.6, 1.9, 1.4],
+          ["k", 0.4, 0.9, 0.7, 0.5]
+        ]
+      }
+    },
+    {
+      "box": [413.6, 1387.4, 1.6, 5, 3.6, 2.3, 2.7],
+      "shape": "gable",
+      "wall": "#dedace",
+      "roof": "#a4a29a",
+      "isOutbuilding": true,
+      "from": "1964-05-18",
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [["L", 0.5, 0, 2.4, 1.9, "#8d877a"]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "gone": [
+      [374.5, 1344.5],
+      [377.5, 1337.5],
+      [364.5, 1345.5]
+    ]
+  }
+}
