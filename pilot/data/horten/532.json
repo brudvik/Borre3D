@@ -1,0 +1,110 @@
+{
+  "id": "HORTEN-532",
+  "title": "Halvdan Svartes gate 59, vinrødt hus med grønne vinduer",
+  "facts": [
+    "Mørkt vinrødt trehus med skifertak, lysegrønne vindusrammer og karnapp på gavlen",
+    "To gavler med halvvalm vender mot hagen",
+    "Det røde uthuset langs veien har lyst tak",
+    "Målt i fotoene er huset omtrent 9,1 x 6,6 m, og mønet ligger 6,6 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002538",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Halvdan Svartes gate 59",
+  "property": "20/136",
+  "buildings": [
+    {
+      "box": [955.4, 1840.1, 1.271, 9.1, 6.6, 2.87, 6.61],
+      "shape": "gable",
+      "wall": "#552b3c",
+      "roof": "#81807c",
+      "parts": {
+        "plinth": 0.5,
+        "wings": [
+          {
+            "from": 0.34,
+            "to": 4.38,
+            "out": 0.4,
+            "eave": 3.15,
+            "ridge": 6.85,
+            "shape": "gable",
+            "halfHip": 0.45,
+            "features": [["T", 0.48, 3.56, 1.73, 1.36, "#9fae8a"]]
+          }
+        ],
+        "chimneys": [[-0.56, 0.0, "brick"]],
+        "halfHip": 0.4,
+        "trim": "#a9b596",
+        "plinthColour": "#8d8880"
+      },
+      "walls": {
+        "l1": [["T", 0.751, 0.49, 2.14, 1.6, "#9fae8a"]],
+        "l-1": [
+          ["T", 0.249, 0.49, 2.14, 1.6, "#9fae8a"],
+          ["D", 0.5, 0.25, 0.95, 2.05]
+        ],
+        "g-1": [
+          ["T", 0.438, 3.12, 2.62, 2.53, "#9fae8a"],
+          ["T", 0.364, -0.55, 4.27, 3.85, "#9fae8a"]
+        ],
+        "g1": [
+          ["T", 0.562, 3.12, 2.62, 2.53, "#9fae8a"],
+          ["T", 0.636, -0.55, 4.27, 3.85, "#9fae8a"]
+        ]
+      }
+    },
+    {
+      "box": [938.5, 1847.7, 1.353, 7.3, 3.7, 1.99, 3.35],
+      "shape": "gable",
+      "wall": "#6a2c3a",
+      "roof": "#c9c6ba",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [],
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [["D", 0.5, 0.25, 0.95, 2.05]],
+        "g-1": [["G", 0.468, 0.59, 1.86, 1.5]],
+        "g1": [["G", 0.532, 0.59, 1.86, 1.5]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 962.7, 1833.6, 5],
+      ["appleInBloom", 973.9, 1829.2, 5],
+      ["appleInBloom", 960.6, 1819.4, 4.5],
+      ["appleInBloom", 953.3, 1830.0, 4.5],
+      ["appleInBloom", 925.9, 1857.4, 3],
+      ["broadleaf", 969.1, 1822.5, 4]
+    ],
+    "clear": [
+      [
+        [938.4, 1823.1],
+        [972.4, 1823.1],
+        [972.4, 1857.1],
+        [938.4, 1857.1]
+      ]
+    ],
+    "bushes": [
+      ["bush", 959.8, 1847.0, 3],
+      ["bush", 953.2, 1851.1, 2]
+    ]
+  },
+  "replaces": [
+    [955.1, 1839.4],
+    [944.1, 1847.7]
+  ]
+}
