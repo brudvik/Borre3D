@@ -1,28 +1,33 @@
 {
   "id": "HORTEN-391",
-  "title": "«Piken med fisken» i dammen i Lystlunden",
+  "title": "«Piken med fisken» ved dammen i Lystlunden",
   "facts": [
-    "En liten pike i bronse, laget som fontene",
-    "Billedhugger: Arne Durban (1912–1993). Den har mye til felles med hans «Piken med frosken» ved folkeskolen, avduket i juni 1959",
-    "Avduket i oktober 1958. Gave til byens 100-årsjubileum fra Horten Gjensidige Brannassuranseforening",
+    "En liten pike i bronse løfter en fisk høyt i venstre hånd og ser ut over dammen. Figuren er laget som fontene, og vannet skulle sprute ut av munnen på fisken",
+    "Billedhugger: Arne Durban (1912–1993). Modellen var datteren hans. Storesøsteren hennes er «Piken med frosken» ved folkeskolen",
+    "Avduket i oktober 1958. Gave til byens 100-årsjubileum fra Horten Gjensidige Brannassuranseforening, som kjøpte den rett fra atelieret til Durban på Ekely i Oslo",
     "Pengene kom fra Forbrukernes Felleskjøp, som skaffet folk brensel under første verdenskrig. Da foreningen ble nedlagt, fikk brannkassen ta vare på det som var igjen",
-    "I flyfotoet fra 18. mai 1964 er det en liten lys flekk i vannet ved enden av dammen. Der står figuren i modellen",
-    "Vi har ikke funnet noe bilde av figuren. Slik den ser ut her, med kjole og en fisk i armene, er den antatt"
+    "I september 1958 fortalte kommunen at hun skulle stå på en lav sokkel i flukt med bakken",
+    "Hun står med ansiktet mot vannet. I et hefte fra 1978 klages det over at ingen kommer til å se henne forfra",
+    "Figuren er formet i Blender etter et bilde tatt bakfra i det samme heftet. Den er forenklet: Den ekte piken er uten klær, og her har hun fått en enkel kjole"
   ],
   "sources": [
+    "Svein Bjørkås: «Skulptur i Horten» (Gjengangeren 1978, nettutgave Høgskolen i Vestfold 1999), med bilde bakfra (https://www-bib.hive.no/tekster/horten-borre/skulptur/piken.html)",
+    "Gjengangeren 20. september 1958, s. 3, om sokkelen og vannet (nb.no)",
     "Hortenleksikon: «Piken med fisken» (Jan Ingar Hansen, CC BY-SA 4.0, https://hortenleksikon.min-sky.org/artikkel/piken-med-fisken)",
-    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no): plassen"
   ],
   "missing": [
-    "Bilde av figuren: holdning, klær, størrelse og hvordan hun holdt fisken",
-    "Om det kom vann av den denne dagen. I perioder var den tørr, for det var trøbbel med teknikken",
+    "Nøyaktig hvor hun sto. I flyfotoet er det en lys, liten plass på bredden ved nordenden av dammen, og der står hun i modellen. Selve figuren er for liten til å ses",
+    "Ansiktet og forsiden, hvor høy hun er, og hvilken vei fisken peker",
+    "Om det kom vann av fisken denne dagen. I perioder var den tørr, for det var trøbbel med teknikken",
     "Datoen i oktober 1958 da den ble avduket"
   ],
-  "basis": "assumed",
+  "basis": "photo",
   "from": "1958-10",
   "buildings": [
     {
-      "box": [1828.2, 3960, 2.99, 1.02, 1.02, 0.9, 1],
+      "box": [1827.7, 3965.1, 0.09, 1.02, 1.02, 0.9, 1],
+      "base": 3.94,
       "shape": "flat",
       "wall": "#77746b",
       "roof": "#4b4a3a",

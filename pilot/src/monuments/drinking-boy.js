@@ -2,7 +2,8 @@
  * @file The drinking boy by Per Palle Storm, HORTEN-483, in the yard of Horten høyere skole: the figure on its block of
  * granite.
  *
- * The block and the slab on it are measured in the photo in Gjengangeren on 18 December 1958.
+ * The block and the slab on it are measured in the photo in Gjengangeren on 18 December 1958. The figure itself
+ * is shaped after the photo in «Skulptur i Horten» of 1978 as well, in `pipeline/sculpture/drinking_boy.py`.
  */
 import { paint } from '../core/materials.js';
 import { startHouse } from '../horten/drawn-house.js';
