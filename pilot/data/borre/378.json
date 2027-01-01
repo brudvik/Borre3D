@@ -1,0 +1,147 @@
+{
+  "id": "BORRE-378",
+  "title": "Bakke Gartneri, Mastebakke",
+  "facts": [
+    "Midt inne i skogen ligger en lysning med et gartneri. Drivhuset er over 40 meter langt, med fyrhuset på tvers i nordenden",
+    "Norges handelskalender for 1964 har Bakke Gartneri på Mastebakke. Dette er det eneste store drivhuset her, så det må være det",
+    "Øst for drivhuset ligger hagebed, våningshuset og låven. Husene og fyrhuset står ennå, men drivhuset er borte"
+  ],
+  "sources": [
+    "Loddrett flyfoto sommeren 1960, prosjekt Nøtterøy - Tjøme 1960 (©norgeibilder.no): plass, størrelse, drivhus og bed",
+    "Kartverkets laserhøyder fra vår tid: høyden på husene som står ennå",
+    "Norges handelskalender 1964, side 1261 og 1262 (Nasjonalbiblioteket): Bakke Gartneri, Mastebakke",
+    "Kartverkets stedsnavnregister: navnet Mastebakke"
+  ],
+  "missing": [
+    "Når gartneriet begynte og sluttet",
+    "Hva de dyrket",
+    "Bilder fra siden. Vegger, vinduer, dører og farger er antatt",
+    "Om drivhuset var ett bredt eller to smale ved siden av hverandre. Bildet viser to lyse rygger, så to er antatt"
+  ],
+  "basis": "map",
+  "colours": "Flyfotoet er svart-hvitt. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [-224.9, -1175.2, 1.45, 11.5, 9, 4, 6.4],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#a3695a",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": [[0, 0, "brick"]]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.2, 1.15, 1, 1.35],
+          ["T", 0.5, 1.15, 1, 1.35],
+          ["T", 0.8, 1.15, 1, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.2, 1.15, 1, 1.35],
+          ["D", 0.5, 0.45, 1, 2.1, "#4e5b4a"],
+          ["T", 0.8, 1.15, 1, 1.35]
+        ],
+        "g1": [
+          ["T", 0.3, 1.15, 1, 1.35],
+          ["T", 0.7, 1.15, 1, 1.35],
+          ["T", 0.5, 4.1, 1, 1.2]
+        ],
+        "g-1": [
+          ["T", 0.3, 1.15, 1, 1.35],
+          ["T", 0.7, 1.15, 1, 1.35],
+          ["T", 0.5, 4.1, 1, 1.2]
+        ]
+      }
+    },
+    {
+      "box": [-236.2, -1207.6, 1.5, 17.5, 9.5, 3.6, 6.1],
+      "shape": "gable",
+      "wall": "#8a3b33",
+      "roof": "#cfccc2",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": [],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -8,
+            "to": 8,
+            "out": 4.6,
+            "high": 3.4,
+            "low": 2.5,
+            "roof": "lean"
+          }
+        ]
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [
+          ["K", 0.15, 1.2, 0.8, 0.7],
+          ["K", 0.35, 1.2, 0.8, 0.7],
+          ["K", 0.8, 1.2, 0.8, 0.7]
+        ],
+        "g1": [["L", 0.5, 0.1, 2.8, 2.7, "#5f554c"]],
+        "g-1": [
+          ["D", 0.3, 0.05, 1, 2.05, "#5f554c"],
+          ["K", 0.7, 1.2, 0.8, 0.7]
+        ]
+      }
+    },
+    {
+      "box": [-261.5, -1157, 0, 13, 5.6, 2.9, 4.1],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": [[-3.5, 0, "brick"]]
+      },
+      "walls": {
+        "l1": [["T", 0.75, 1.1, 1, 1.1]],
+        "l-1": [
+          ["D", 0.3, 0.05, 1, 2.05, "#5f554c"],
+          ["L", 0.65, 0.1, 2.2, 2.1, "#5f554c"]
+        ],
+        "g1": [["D", 0.5, 0.05, 1, 2.05, "#5f554c"]],
+        "g-1": [["T", 0.5, 1.1, 1, 1.1]]
+      }
+    }
+  ],
+  "garden": {
+    "glasshouses": [
+      [[-264.6, -1160.4], [-264.6, -1199.4], 6, 0.35],
+      [[-258.3, -1160.4], [-258.3, -1199.4], 6, 0.35]
+    ],
+    "trees": [
+      ["fruit", -243, -1167, 4],
+      ["fruit", -241, -1174, 4],
+      ["fruit", -245, -1180, 4]
+    ],
+    "bushes": [
+      ["fruit", -251.5, -1164, 1.1],
+      ["fruit", -251.5, -1168, 1.1],
+      ["fruit", -251.5, -1172, 1.1],
+      ["fruit", -251.5, -1176, 1.1],
+      ["fruit", -251.5, -1180, 1.1],
+      ["fruit", -251.5, -1184, 1.1],
+      ["fruit", -251.5, -1188, 1.1],
+      ["fruit", -251.5, -1192, 1.1],
+      ["fruit", -248.5, -1164, 1.1],
+      ["fruit", -248.5, -1168, 1.1],
+      ["fruit", -248.5, -1172, 1.1],
+      ["fruit", -248.5, -1176, 1.1],
+      ["fruit", -248.5, -1180, 1.1],
+      ["fruit", -248.5, -1184, 1.1],
+      ["fruit", -248.5, -1188, 1.1],
+      ["fruit", -248.5, -1192, 1.1]
+    ]
+  }
+}
