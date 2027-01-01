@@ -136,6 +136,14 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
 - The red house: the front with its white door and the glazed veranda are in the area plan of 2015, page 27. The colours are in
   Widerøe 191467 from 1969, where the roof is pale red.
 
+## Gamle Horten, the stable and the sheds (KARLJOHANSVERN-019 and 020)
+
+- Sources use the name for the whole yard of the old farm. The one-storey house by Øvre vei is taken to be the stable master's,
+  and the two joined wings in the east the homes that were made in the barn. Which house had open galleries is not known.
+- The house by Øvre vei is placed by the laser model: the outline in the map lies five metres too far east.
+- Colours, roofs, dormers and the white doors are in Widerøe 176046 (1967) and 191467 (1969).
+- The stable of 1859 is the tallest of the red buildings, with a gate and a hatch for hay in the north gable.
+
 ## The docks
 
 - **The large dock** was begun in the autumn of 1959 and was in use in the spring of 1962. It measures about 231 by 36 m in
