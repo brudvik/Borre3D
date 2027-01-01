@@ -1,0 +1,119 @@
+{
+  "id": "HORTEN-523",
+  "title": "Rørestrandsveien 29, rødt hus med rødt uthus",
+  "facts": [
+    "Rødt trehus med brunrosa tegltak og et inngangsbygg på langsiden",
+    "Uthuset rett bak er malt i samme rødfarge og har bred port",
+    "I hagen sto en høy, hvit flaggstang",
+    "Målt i fotoene er huset omtrent 8,3 x 5,9 m, og mønet ligger 7,1 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002494",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Rørestrandsveien 29",
+  "property": "20/528",
+  "buildings": [
+    {
+      "box": [1062.5, 1779.8, 0.992, 8.3, 5.9, 3.18, 7.06],
+      "shape": "gable",
+      "wall": "#5e1531",
+      "roof": "#988274",
+      "parts": {
+        "plinth": 0.8,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -4.21,
+            "to": -0.22,
+            "out": 0.96,
+            "high": 3.12,
+            "low": 1.92,
+            "features": [["G", 0.61, 0.76, 1.55, 0.95]]
+          }
+        ],
+        "plinthColour": "#8d8880",
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.771, 1.07, 1.48, 1.23],
+          ["K", 0.727, -0.25, 0.71, 0.31]
+        ],
+        "l-1": [
+          ["T", 0.229, 1.07, 1.48, 1.23],
+          ["K", 0.273, -0.25, 0.71, 0.31]
+        ],
+        "g-1": [
+          ["T", 0.472, 3.53, 1.24, 2.61],
+          ["T", 0.629, 0.65, 1.66, 2.14],
+          ["T", 0.221, 0.4, 1.18, 1.95]
+        ],
+        "g1": [
+          ["T", 0.528, 3.53, 1.24, 2.61],
+          ["T", 0.371, 0.65, 1.66, 2.14],
+          ["T", 0.779, 0.4, 1.18, 1.95]
+        ]
+      }
+    },
+    {
+      "box": [1051.2, 1785.8, 0.961, 6.7, 5.2, 2.83, 5.13],
+      "shape": "gable",
+      "wall": "#7d2f3a",
+      "roof": "#9a7468",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.5,
+        "plinthColour": "#8d8880",
+        "chimneys": [],
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [["X", 0.311, -0.44, 1.86, 1.85, "#7a2836"]],
+        "l-1": [
+          ["X", 0.689, -0.44, 1.86, 1.85, "#7a2836"],
+          ["D", 0.5, 0.25, 0.95, 2.05]
+        ],
+        "g-1": [
+          ["T", 0.445, 1.64, 1.74, 1.84],
+          ["T", 0.501, -0.31, 1.51, 1.77]
+        ],
+        "g1": [
+          ["T", 0.555, 1.64, 1.74, 1.84],
+          ["T", 0.499, -0.31, 1.51, 1.77]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 1069.4, 1766.3, 6],
+      ["broadleaf", 1071.2, 1779.8, 4.5],
+      ["appleInBloom", 1054.7, 1776.4, 5],
+      ["appleInBloom", 1063.1, 1795.0, 5],
+      ["appleInBloom", 1084.6, 1768.3, 4.5],
+      ["broadleaf", 1069.6, 1760.0, 4]
+    ],
+    "clear": [
+      [
+        [1045.5, 1762.8],
+        [1079.5, 1762.8],
+        [1079.5, 1796.8],
+        [1045.5, 1796.8]
+      ]
+    ],
+    "flagpoles": [[1083.4, 1770.1, 9.5]]
+  },
+  "replaces": [
+    [1062.6, 1779.7],
+    [1052.3, 1785.1]
+  ]
+}
