@@ -55,6 +55,7 @@ opposite side).
 - `uneven`: a ridge that is not above the middle: metres it is moved towards `l1`, and the height of the eaves on `l-1`
 - `stonePlinth`: a foundation of hewn stone under an outbuilding
 - `plainGables`: an old house without decorated gables
+- `belfry`: a bell turret on the ridge: metres from the middle, or `{at, spire}` with the height of a pointed spire
 - `finials`: the height of the spires on the gables of the house and its wings
 - `wallColour`, `gableColour`, `plinth` and `plinthColour` replace the ordinary colours and height
 - `wallKind` and `roofKind`: the surface, as `kind` in `src/core/materials.js`: a roof of corrugated sheets is 1

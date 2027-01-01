@@ -33,6 +33,13 @@ const TURRET_CURVE = [
   [0.07, 1.4],
 ];
 
+/** The same for a pointed spire, as shares of its height, for the turrets on barns. */
+const SPIRE_CURVE = [
+  [0.95, 0],
+  [0.5, 0.3],
+  [0.05, 1],
+];
+
 /**
  * Hangs a bell under a beam.
  *
@@ -59,21 +66,24 @@ function hangBell(build, X, top, size) {
  * Builds the turret on a ridge: four white posts under a curved roof, with a bell and a weathervane.
  *
  * @param {Object} house - measurements and materials of the house
- * @param {number} at - metres along the ridge from the middle of the house
+ * @param {number|Object} belfry - metres along the ridge from the middle of the house, or `at` with the height of a
+ *   pointed `spire`
  */
-export function addRidgeBelfry({ build, ridge }, at) {
-  const eave = ridge + 1;
+export function addRidgeBelfry({ build, ridge }, belfry) {
+  const { at, spire } = typeof belfry == 'number' ? { at: belfry } : belfry;
+  const curve = spire ? SPIRE_CURVE.map(([half, share]) => [half, share * spire]) : TURRET_CURVE;
+  const [eave, top] = [ridge + (spire ? 1.5 : 1), curve.at(-1)[1]];
   for (const [X, Z] of [
     [-0.4, -0.4],
     [-0.4, 0.4],
     [0.4, -0.4],
     [0.4, 0.4],
   ])
-    build.box(0.15, 1.6, 0.15, whitePaint, at + X, eave - 1.58, Z);
+    build.box(0.15, eave - ridge + 0.6, 0.15, whitePaint, at + X, ridge - 0.58, Z);
   build.box(1.5, 0.08, 1.5, whitePaint, at, eave - 0.06, 0);
   build.box(0.1, 0.12, 0.9, whitePaint, at, eave - 0.16, 0);
-  for (let i = 1; i < TURRET_CURVE.length; i++) {
-    const [[wide, low], [narrow, high]] = [TURRET_CURVE[i - 1], TURRET_CURVE[i]];
+  for (let i = 1; i < curve.length; i++) {
+    const [[wide, low], [narrow, high]] = [curve[i - 1], curve[i]];
     const [a, b] = [eave + low, eave + high];
     for (const s of [-1, 1]) {
       build.face(
@@ -93,9 +103,9 @@ export function addRidgeBelfry({ build, ridge }, at) {
     }
   }
   hangBell(build, at, eave - 0.16, 0.42);
-  build.box(0.09, 0.55, 0.09, TURRET_SHEET, at, eave + 1.35, 0);
-  build.box(0.025, 0.42, 0.025, BELL_IRON, at, eave + 1.88, 0);
-  build.box(0.42, 0.17, 0.02, TURRET_SHEET, at - 0.17, eave + 2.1, 0, 0, 0.9);
+  build.box(0.09, 0.55, 0.09, TURRET_SHEET, at, eave + top - 0.05, 0);
+  build.box(0.025, 0.42, 0.025, BELL_IRON, at, eave + top + 0.48, 0);
+  build.box(0.42, 0.17, 0.02, TURRET_SHEET, at - 0.17, eave + top + 0.7, 0, 0, 0.9);
 }
 
 /**
