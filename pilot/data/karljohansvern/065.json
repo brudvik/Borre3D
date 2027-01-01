@@ -1,0 +1,79 @@
+{
+  "id": "KARLJOHANSVERN-065",
+  "title": "Det gule huset ved kalkovnene",
+  "facts": [
+    "Et lavt, gult hus med lyst tak ligger mellom kalkovnene og kontorbygningen. Fløyen mot sør har skrå hjørner",
+    "Borreminne nevner ei vakt sør for kontorbygningen. Det kan være dette huset"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Skråfoto i farger fra Widerøe, 1969 (Nasjonalbiblioteket, falt i det fri), nr. 191466: fargene, takene og vinduene",
+    "Borreminne 1993, s. 11–26, «Flyfabrikken i Horten» (https://www.borreminne.com/article/86-flyfabrikken-i-horten): vakta"
+  ],
+  "missing": ["Hva huset ble brukt til. At det var vakta, er antatt", "Høyden og veggene mot sør og øst"],
+  "basis": "photo",
+  "colours": "Gul vegg og lyst tak, som på fargebildet fra 1969",
+  "buildings": [
+    {
+      "box": [2258.8, 5285, -0.0175, 16.6, 8.6, 3, 5.3],
+      "shape": "gable",
+      "wall": "#a87a33",
+      "roof": "#8d8b82",
+      "parts": {
+        "chimneys": [[3, 0, "brick"]],
+        "wallKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#9a968c",
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [["T", 0.85, 1, 1.1, 1.2, "#efece2"]],
+        "l-1": [
+          ["D", 0.5, 0.1, 1.0, 2.1, "#6a4a34"],
+          ["T", 0.1, 1, 1.1, 1.2, "#efece2"],
+          ["T", 0.3, 1, 1.1, 1.2, "#efece2"],
+          ["T", 0.7, 1, 1.1, 1.2, "#efece2"],
+          ["T", 0.9, 1, 1.1, 1.2, "#efece2"]
+        ],
+        "g1": [
+          ["T", 0.3, 1, 1.1, 1.2, "#efece2"],
+          ["T", 0.7, 1, 1.1, 1.2, "#efece2"]
+        ],
+        "g-1": [
+          ["T", 0.3, 1, 1.1, 1.2, "#efece2"],
+          ["T", 0.7, 1, 1.1, 1.2, "#efece2"]
+        ],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2256.8, 5278, 1.5533, 7, 11, 3, 4.6],
+      "shape": "hip",
+      "wall": "#a87a33",
+      "roof": "#8d8b82",
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#9a968c"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.3, 1, 1.1, 1.2, "#efece2"],
+          ["T", 0.7, 1, 1.1, 1.2, "#efece2"]
+        ],
+        "l-1": [
+          ["T", 0.3, 1, 1.1, 1.2, "#efece2"],
+          ["T", 0.7, 1, 1.1, 1.2, "#efece2"]
+        ],
+        "g1": [],
+        "g-1": [
+          ["T", 0.2, 1, 1.1, 1.2, "#efece2"],
+          ["T", 0.5, 1, 1.1, 1.2, "#efece2"],
+          ["T", 0.8, 1, 1.1, 1.2, "#efece2"]
+        ],
+        "trim": "#eceae0"
+      }
+    }
+  ]
+}
