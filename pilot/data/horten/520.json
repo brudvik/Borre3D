@@ -1,0 +1,112 @@
+{
+  "id": "HORTEN-520",
+  "title": "Rørestrandsveien 35, lavt, mørkebrunt hus",
+  "facts": [
+    "Lavt, mørkebrunt hus med svart papptak og gule rullegardiner i vinduene",
+    "Foran huset er det en mur og en terrasse, og langs gjerdet sto klippede busker på rad",
+    "En liten anhenger sto på gårdsplassen i 1960",
+    "Målt i fotoene er huset omtrent 8,4 x 7,0 m, og mønet ligger 3,1 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002494",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Rørestrandsveien 35",
+  "property": "20/175",
+  "buildings": [
+    {
+      "box": [1036.4, 1736.6, 1.014, 8.4, 7.0, 2.64, 3.11],
+      "shape": "gable",
+      "wall": "#4a3a38",
+      "roof": "#3e3747",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-0.27, 0.0, "white"]],
+        "plinthColour": "#8d8880"
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.151, 1.23, 1.45, 1.1, "#d8d2a0"],
+          ["F", 0.429, 1.1, 0.78, 1.07, "#d8d2a0"],
+          ["G", 0.749, 1.05, 1.46, 1.15, "#d8d2a0"],
+          ["F", 0.1, -0.79, 1.07, 0.72]
+        ],
+        "l-1": [
+          ["G", 0.849, 1.23, 1.45, 1.1, "#d8d2a0"],
+          ["G", 0.251, 1.05, 1.46, 1.15, "#d8d2a0"],
+          ["F", 0.9, -0.79, 1.07, 0.72],
+          ["D", 0.5, 0.25, 0.95, 2.05]
+        ],
+        "g-1": [],
+        "g1": []
+      }
+    },
+    {
+      "box": [1039.8, 1740.9, 1.014, 2.4, 4.5, 2.1, 2.3],
+      "shape": "gable",
+      "wall": "#6a5a4c",
+      "roof": "#6d6c70",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {}
+    },
+    {
+      "box": [1034.5, 1747.5, -0.557, 2.2, 1.8, 1.9, 2.6],
+      "shape": "gable",
+      "wall": "#5b555a",
+      "roof": "#5d5f66",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {}
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1047.0, 1728.3, 5],
+      ["appleInBloom", 1048.3, 1734.3, 4.5],
+      ["appleInBloom", 1043.4, 1744.7, 4],
+      ["appleInBloom", 1047.5, 1740.1, 4],
+      ["appleInBloom", 1053.4, 1724.2, 3]
+    ],
+    "clear": [
+      [
+        [1019.4, 1719.6],
+        [1053.4, 1719.6],
+        [1053.4, 1753.6],
+        [1019.4, 1753.6]
+      ]
+    ],
+    "bushes": [
+      ["bush", 1039.9, 1723.8, 2],
+      ["bush", 1040.1, 1727.7, 1.8],
+      ["bush", 1047.8, 1721.0, 2],
+      ["bush", 1051.0, 1720.6, 1.9]
+    ],
+    "fences": [
+      [
+        [
+          [1036.6, 1724.9],
+          [1039.2, 1722.6],
+          [1056.5, 1718.1]
+        ],
+        "wire",
+        1.1
+      ]
+    ]
+  },
+  "replaces": [[1040.8, 1734.4]]
+}
