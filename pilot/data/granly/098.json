@@ -1,0 +1,74 @@
+{
+  "id": "GRANLY-098",
+  "title": "Eikveien 65, nytt, langt hus for to familier",
+  "facts": [
+    "I juli 1960 var dette åpent jorde. På flyfotoet fra 18. mai 1964 står huset her. I dag er det to adresser her, så det kan ha vært bygd for to familier"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002605",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Akkurat når huset ble bygd",
+    "Vegger, vinduer og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Eikveien 65",
+  "property": "20/393",
+  "buildings": [
+    {
+      "box": [658.2, 1332.2, 1.68, 14.8, 9.6, 4.4, 7],
+      "shape": "gable",
+      "wall": "#d7ba78",
+      "roof": "#a6a49b",
+      "parts": {
+        "plinth": 0.7,
+        "chimneys": [[0, 0.1, "brick"]],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -1.6,
+            "to": 1.6,
+            "out": 1.2,
+            "high": 2.9,
+            "low": 2.7,
+            "roof": "flat",
+            "back": true
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.14, 1.2, 1.8, 1.35],
+          ["G", 0.86, 1.2, 1.8, 1.35],
+          ["F", 0.36, 1.35, 1.15, 1.25],
+          ["F", 0.64, 1.35, 1.15, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["D", 0.5, 0.5, 0.95, 2.05, "#7a5632"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ]
+      },
+      "from": "1964-05-18"
+    }
+  ],
+  "garden": {
+    "gone": [[652.5, 1340.5]]
+  }
+}
