@@ -1,0 +1,91 @@
+{
+  "id": "HORTEN-628",
+  "title": "Pedersgata 22, hvitt hus med rødt valmtak",
+  "facts": [
+    "Hvitt trehus med høyt, rødt valmtak, hvite små arker og en bred gesims under taket",
+    "Huset ligger i en stor hage med høye trær, og på bildene sees bare et hjørne av det",
+    "En stor vedstabel lå ved veien ovenfor",
+    "Målt i flyfotoet er huset omtrent 16,5 x 10,0 m"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002491 og 002492",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Når huset ble bygd",
+    "Det meste av huset er skjult av trær. Bare det sørøstre hjørnet sees, og resten er antatt etter det og flyfotoet"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Pedersgata 22",
+  "property": "20/419",
+  "buildings": [
+    {
+      "box": [1052.9, 2120.4, 0.97, 16.5, 10, 4, 8.2],
+      "shape": "hip",
+      "wall": "#e9e6db",
+      "roof": "#9a5647",
+      "parts": {
+        "plinth": 0.7,
+        "chimneys": [[2, 0, "white"]],
+        "boarded": true,
+        "dormers": [
+          {
+            "at": -3.8,
+            "width": 1.8,
+            "sill": 4.9,
+            "eave": 6,
+            "ridge": 6.9,
+            "shape": "gable",
+            "features": [["F", 0.5, 5, 0.9, 0.9]]
+          },
+          {
+            "at": 3.6,
+            "width": 1.8,
+            "sill": 4.9,
+            "eave": 6,
+            "ridge": 6.9,
+            "shape": "gable",
+            "features": [["F", 0.5, 5, 0.9, 0.9]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.12, 1.5, 1.1, 1.5],
+          ["F", 0.3, 1.5, 1.1, 1.5],
+          ["D", 0.5, 0.3, 1.1, 2.2],
+          ["F", 0.7, 1.5, 1.1, 1.5],
+          ["F", 0.88, 1.5, 1.1, 1.5]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.15, 1.1, 1.2],
+          ["D", 0.5, 0.25, 0.95, 2.05],
+          ["F", 0.8, 1.15, 1.1, 1.2]
+        ],
+        "g1": [
+          ["F", 0.3, 1.15, 1.1, 1.2],
+          ["F", 0.72, 1.15, 1.1, 1.2],
+          ["F", 0.5, 2.4, 1.1, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.15, 1.1, 1.2],
+          ["F", 0.72, 1.15, 1.1, 1.2],
+          ["F", 0.5, 2.4, 1.1, 1.1]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "isNew": true,
+    "trees": [
+      ["broadleaf", 1061.5, 2107, 12],
+      ["broadleaf", 1046.5, 2133, 12],
+      ["broadleaf", 1066.5, 2112, 9],
+      ["birch", 1035, 2112, 13],
+      ["birch", 1030, 2121, 13]
+    ]
+  },
+  "replaces": [[1054.4, 2122.4]]
+}
