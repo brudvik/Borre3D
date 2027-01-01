@@ -1,0 +1,129 @@
+{
+  "id": "BORRE-192",
+  "title": "Driftsbygningen på Vold",
+  "facts": [
+    "Den store driftsbygningen er omtrent 35 m lang og 12 m bred, med mønet drøyt 10 m over bakken. Målene er regnet ut fra tre skråfoto",
+    "Søndre del har murstein nederst på langsiden, med tre små vinduer. Over er det grå, ubehandlede bord, og lenger nord er veggen rødmalt",
+    "Under takskjegget mot tunet er det åtte hvite luker på rad. Midt på langsiden står et lite, rødt inngangsbygg med eget tak, og lenger nord er det en bred, lys dobbeltdør",
+    "Ved sørgavlen er det et vognskjul med tegltak og to åpninger. Det raste sammen senere, og ligger i ruiner på et bilde fra rett før auksjonen i 1983",
+    "I nord henger det en lavere del på bygningen",
+    "En større bygning står på omtrent samme sted i dag"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 115424 og 115425 fra 20. juli 1963, i det fri, Nasjonalbiblioteket",
+    "Widerøes fargebilde nr. 002607 fra 19. juli 1960, i det fri, Nasjonalbiblioteket",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Borreminne 2019, s. 9–20: Svend Aage Madsen: «Vinnerloddet» (borreminne.com/article/509)",
+    "Dagens kart"
+  ],
+  "missing": [
+    "Når bygningen ble reist",
+    "Hva de ulike delene ble brukt til",
+    "Vestsiden og nordgavlen sees ikke på bildene. Lukene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Grå bord, rødmalt vegg, rød murstein og rødbrunt tegltak, som på fargefotoet fra 1960",
+  "property": "18/1",
+  "buildings": [
+    {
+      "box": [340.7, 549.2, -1.302, 34.8, 11.8, 6.1, 10.3],
+      "shape": "gable",
+      "wall": "#8b867c",
+      "roof": "#704c44",
+      "base": 32.55,
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "stonePlinth": true,
+        "wallKind": 1,
+        "boarded": true,
+        "chimneys": [],
+        "lower": [
+          {
+            "to": 2.8,
+            "colour": "#9a5f4e",
+            "kind": 6,
+            "ends": [3.8, 17.4]
+          },
+          {
+            "to": 6.05,
+            "colour": "#7c3a3c",
+            "kind": 1,
+            "ends": [-17.4, -4.7]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -3.3,
+            "to": 0.2,
+            "out": 2.6,
+            "high": 4.35,
+            "low": 2.65,
+            "roof": "gable",
+            "back": true,
+            "wall": "#7c3a3c",
+            "features": [
+              ["D", 0.22, 0.25, 0.9, 2.1, "#8f9aa3"],
+              ["F", 0.68, 1.3, 0.8, 1.15]
+            ]
+          },
+          {
+            "face": "g",
+            "from": -5.9,
+            "to": 5.9,
+            "out": 5,
+            "high": 3.1,
+            "low": 0.9,
+            "floor": -1.1,
+            "wall": "#8b867c",
+            "roofColour": "#8a5040",
+            "features": [
+              ["O", 0.24, -1, 2.3, 1.65],
+              ["O", 0.67, -1, 2.3, 1.65]
+            ]
+          },
+          {
+            "face": "g",
+            "from": -5.9,
+            "to": 1,
+            "out": 4,
+            "high": 4.6,
+            "low": 3.4,
+            "back": true,
+            "wall": "#7c3a3c"
+          }
+        ]
+      },
+      "walls": {
+        "boards": "#6e675f",
+        "l-1": [
+          ["k", 0.092, 1.05, 0.5, 1.15],
+          ["k", 0.197, 1.05, 0.5, 1.15],
+          ["k", 0.3, 1.2, 0.5, 1.05],
+          ["L", 0.737, 0.25, 2.1, 2.3],
+          ["X", 0.081, 4.75, 0.42, 0.95, "#dcd9cf"],
+          ["X", 0.195, 4.75, 0.42, 0.95, "#dcd9cf"],
+          ["X", 0.308, 4.75, 0.42, 0.95, "#dcd9cf"],
+          ["X", 0.416, 4.75, 0.42, 0.95, "#dcd9cf"],
+          ["X", 0.529, 4.75, 0.42, 0.95, "#dcd9cf"],
+          ["X", 0.638, 4.75, 0.42, 0.95, "#dcd9cf"],
+          ["X", 0.749, 4.75, 0.42, 0.95, "#dcd9cf"],
+          ["X", 0.866, 4.75, 0.42, 0.95, "#dcd9cf"]
+        ],
+        "g1": [
+          ["X", 0.5, 3.2, 1.9, 2.3, "#8b867c"],
+          ["X", 0.345, 7.3, 0.55, 0.9, "#b9b6ac"],
+          ["X", 0.655, 7.3, 0.55, 0.9, "#b9b6ac"],
+          ["X", 0.8, 5.35, 0.4, 0.8, "#b9b6ac"]
+        ],
+        "l1": [
+          ["L", 0.5, 0.1, 3, 3, "#8b867c"],
+          ["X", 0.2, 4.3, 0.5, 0.9, "#b9b6ac"],
+          ["X", 0.8, 4.3, 0.5, 0.9, "#b9b6ac"]
+        ],
+        "g-1": [["X", 0.5, 6.9, 0.9, 1, "#b9b6ac"]]
+      }
+    }
+  ]
+}
