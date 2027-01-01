@@ -1,0 +1,101 @@
+{
+  "id": "HORTEN-578",
+  "title": "Fyrmesterveien 6, hvitt hus med rosa tak",
+  "facts": [
+    "Hvitt trehus i to etasjer med rosa, halvvalmet tegltak, toetasjes front og en inngang med eget lite tak på stolper",
+    "Gavlene er lyseblå i skyggen på fotoet, men er trolig hvite",
+    "Huset ligner på nabohuset i Parkveien 4A, og kan være bygd etter de samme tegningene",
+    "Målt i fotoene er huset omtrent 8,7 x 7,9 m, og mønet ligger 7,8 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002487",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Fyrmesterveien 6",
+  "property": "19/28",
+  "buildings": [
+    {
+      "box": [1366.6, 2117.1, 1.042, 8.7, 7.9, 3.85, 7.83],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#b2887e",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0.15, 0.0, "brick"]],
+        "wings": [
+          {
+            "from": -0.44,
+            "to": 4.16,
+            "out": 0.5,
+            "eave": 5.38,
+            "ridge": 8.43,
+            "shape": "gable",
+            "halfHip": 0.5,
+            "features": [
+              ["G", 0.5, 3.42, 1.58, 1.57],
+              ["G", 0.5, 1.07, 1.67, 1.27]
+            ]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -3.15,
+            "to": -0.25,
+            "out": 1.9,
+            "high": 3.18,
+            "low": 2.48,
+            "roof": "gable",
+            "features": [["G2", 0.5, 0.3, 1.6, 2]]
+          }
+        ],
+        "halfHip": 0.4,
+        "plinthColour": "#8d8880"
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g-1": [
+          ["T", 0.207, 3.07, 1.15, 1.5],
+          ["T", 0.702, 3.11, 1.31, 1.5],
+          ["T", 0.21, 0.21, 1.15, 1.5],
+          ["T", 0.718, 0.36, 1.31, 1.5]
+        ],
+        "g1": [
+          ["T", 0.793, 3.07, 1.15, 1.5],
+          ["T", 0.298, 3.11, 1.31, 1.5],
+          ["T", 0.79, 0.21, 1.15, 1.5],
+          ["T", 0.282, 0.36, 1.31, 1.5]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1357.5, 2116.6, 6],
+      ["appleInBloom", 1365.2, 2102.3, 6],
+      ["appleInBloom", 1376.5, 2111.4, 6],
+      ["broadleaf", 1373.9, 2106.7, 4],
+      ["broadleaf", 1365.4, 2132.8, 7],
+      ["spruce", 1355.7, 2145.7, 9],
+      ["broadleaf", 1374.7, 2128.9, 4]
+    ],
+    "clear": [
+      [
+        [1349.6, 2100.1],
+        [1383.6, 2100.1],
+        [1383.6, 2134.1],
+        [1349.6, 2134.1]
+      ]
+    ]
+  },
+  "replaces": [[1366.9, 2117.8]]
+}
