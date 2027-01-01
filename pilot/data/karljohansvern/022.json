@@ -1,0 +1,298 @@
+{
+  "id": "KARLJOHANSVERN-022",
+  "title": "Marinemusikken, den gule brakka ved dammen",
+  "facts": [
+    "Bygd i 1838 som brakke. Etter krigen hadde marinemusikken huset sitt her",
+    "Huset er langt og smalt, med en fløy mot øst og en ark med to vinduer i hjørnet mellom dem",
+    "Ved siden av sto et høyt teglhus i tre etasjer, med gavlkanter av blikk. Det er borte i dag, og ingen kilde vi har lest forteller hva det var",
+    "Nord for dammen lå et langt, lavt uthus i 1964. I 1967 var det borte, og her var det bare gress",
+    "Det lille murhuset med flatt tak på plenen nord for husene sto der i både 1964 og 1967. Bruken er ikke kjent",
+    "Dammen foran huset hadde en kant av sand. Den er med på flyfotoet og på fargebildet fra 1967"
+  ],
+  "sources": [
+    "Landsverneplan for Forsvaret, Karljohansvern (https://lovdata.no/dokument/LF/forskrift/2006-05-31-588): hva husene ble brukt til, og byggeår",
+    "Lokalhistoriewiki, «Karljohansvern (kulturminneløype)» (https://lokalhistoriewiki.no/wiki/Karljohansvern_(kulturminneløype))",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Skråfoto i farger fra Widerøe, 8. juni 1967 (Nasjonalbiblioteket, falt i det fri), nr. 176046: fargene, takene og vinduene",
+    "Skråfoto i farger fra Widerøe, 1969 (Nasjonalbiblioteket, falt i det fri), nr. 191467: fargene, takene og vinduene",
+    "Foto fra 2007 og 2008 av Jensens (Wikimedia Commons, falt i det fri): veggene, vinduene og dørene",
+    "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder"
+  ],
+  "missing": [
+    "Hva teglhuset ble brukt til, og når det ble revet",
+    "Fargen, dørene og bruken av det lange uthuset. De er antatt",
+    "Om marinemusikken øvde i huset i 1964",
+    "Vinduene mot dammen. De er tegnet etter et bilde fra 2007"
+  ],
+  "basis": "photo",
+  "colours": "Gult med hvite vinduer og rødbrun tegl, og rødt teglhus, som på fargebildet fra 1967",
+  "buildings": [
+    {
+      "box": [2212.2, 4750.1, 1.2933, 40.5, 8.3, 3.5, 7],
+      "shape": "gable",
+      "wall": "#a3753a",
+      "roof": "#9a5742",
+      "parts": {
+        "chimneys": [
+          [14, 0, "brick"],
+          [-3, 0, "brick"],
+          [-13, 0, "brick"]
+        ],
+        "wallKind": 1,
+        "stonePlinth": true,
+        "plinth": 0.5,
+        "plinthColour": "#8a857b",
+        "plainGables": true,
+        "annexes": [
+          {
+            "face": "g",
+            "back": true,
+            "from": -4.1,
+            "to": 0.9,
+            "out": 2.6,
+            "high": 3.1,
+            "low": 2.5,
+            "roof": "lean",
+            "wall": "#a3753a",
+            "roofColour": "#5b4a44",
+            "features": [
+              ["T", 0.3, 0.9, 0.9, 1.2],
+              ["D", 0.75, 0.15, 0.9, 1.9, "#efece2"]
+            ]
+          },
+          {
+            "face": "l",
+            "from": -18.4,
+            "to": -12.6,
+            "out": 2.7,
+            "high": 3.1,
+            "low": 2.5,
+            "roof": "lean",
+            "wall": "#a3753a",
+            "roofColour": "#5b4a44",
+            "features": [
+              ["T", 0.25, 0.9, 1, 1.2],
+              ["D", 0.6, 0.15, 0.9, 1.9, "#efece2"]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.24, 1, 1.05, 1.7, "#efece2"],
+          ["T", 0.3, 1, 1.05, 1.7, "#efece2"],
+          ["T", 0.36, 1, 1.05, 1.7, "#efece2"]
+        ],
+        "l-1": [
+          ["T", 0.05, 1, 1.05, 1.7, "#efece2"],
+          ["T", 0.125, 1, 1.05, 1.7, "#efece2"],
+          ["T", 0.2, 1, 1.05, 1.7, "#efece2"],
+          ["T", 0.275, 1, 1.05, 1.7, "#efece2"],
+          ["T", 0.425, 1, 1.05, 1.7, "#efece2"],
+          ["T", 0.5, 1, 1.05, 1.7, "#efece2"],
+          ["T", 0.575, 1, 1.05, 1.7, "#efece2"],
+          ["T", 0.65, 1, 1.05, 1.7, "#efece2"],
+          ["T", 0.8, 1, 1.05, 1.7, "#efece2"],
+          ["T", 0.875, 1, 1.05, 1.7, "#efece2"],
+          ["T", 0.95, 1, 1.05, 1.7, "#efece2"],
+          ["D", 0.35, 0.15, 1, 2.3, "#efece2"],
+          ["D", 0.725, 0.15, 1, 2.3, "#efece2"]
+        ],
+        "g1": [
+          ["T", 0.3, 1, 1.05, 1.7, "#efece2"],
+          ["T", 0.7, 1, 1.05, 1.7, "#efece2"],
+          ["T", 0.41, 4, 1, 1.3, "#efece2"],
+          ["T", 0.59, 4, 1, 1.3, "#efece2"]
+        ],
+        "g-1": [
+          ["T", 0.41, 4, 1, 1.3, "#efece2"],
+          ["T", 0.59, 4, 1, 1.3, "#efece2"],
+          ["T", 0.78, 1, 1, 1.4, "#efece2"]
+        ],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2223.9, 4743.9, -0.2775, 17.2, 8.4, 3.5, 6.8],
+      "shape": "gable",
+      "wall": "#a3753a",
+      "roof": "#9a5742",
+      "parts": {
+        "chimneys": [[3, 0, "brick"]],
+        "wallKind": 1,
+        "stonePlinth": true,
+        "plinth": 0.5,
+        "plinthColour": "#8a857b",
+        "plainGables": true,
+        "wings": [
+          {
+            "from": -7.4,
+            "to": -3.2,
+            "out": 0.4,
+            "eave": 5.6,
+            "ridge": 7.1,
+            "features": [
+              ["T", 0.3, 4.1, 0.95, 1.3],
+              ["T", 0.7, 4.1, 0.95, 1.3],
+              ["T", 0.3, 1, 1, 1.5],
+              ["T", 0.7, 1, 1, 1.5]
+            ]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": 0.6,
+            "to": 3,
+            "out": 1.4,
+            "high": 2.9,
+            "low": 2.4,
+            "roof": "lean",
+            "wall": "#a3753a",
+            "roofColour": "#7d3a34",
+            "features": [["D", 0.5, 0.15, 1, 1.9, "#efece2"]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.45, 1, 1, 1.4, "#efece2"],
+          ["T", 0.8, 1, 1, 1.4, "#efece2"],
+          ["T", 0.93, 1, 1, 1.4, "#efece2"]
+        ],
+        "l-1": [
+          ["T", 0.1, 1, 1, 1.4, "#efece2"],
+          ["T", 0.3, 1, 1, 1.4, "#efece2"],
+          ["T", 0.5, 1, 1, 1.4, "#efece2"],
+          ["T", 0.7, 1, 1, 1.4, "#efece2"],
+          ["T", 0.9, 1, 1, 1.4, "#efece2"]
+        ],
+        "g1": [
+          ["T", 0.3, 1, 1, 1.4, "#efece2"],
+          ["T", 0.7, 1, 1, 1.4, "#efece2"],
+          ["T", 0.5, 3.9, 0.95, 1.2, "#efece2"]
+        ],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2223.6, 4756.6, -0.2705, 11.6, 9.8, 7.2, 9.9],
+      "shape": "gable",
+      "wall": "#8f5c4c",
+      "roof": "#8d5446",
+      "isBare": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 6,
+        "plainGables": true,
+        "gableColour": "#8f5c4c"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.2, 1, 0.95, 1.2, "#4a4b48"],
+          ["T", 0.5, 1, 0.95, 1.2, "#4a4b48"],
+          ["T", 0.8, 1, 0.95, 1.2, "#4a4b48"],
+          ["T", 0.2, 3.4, 0.95, 1.1, "#4a4b48"],
+          ["T", 0.5, 3.4, 0.95, 1.1, "#4a4b48"],
+          ["T", 0.8, 3.4, 0.95, 1.1, "#4a4b48"],
+          ["T", 0.2, 5.6, 0.95, 1.1, "#4a4b48"],
+          ["T", 0.5, 5.6, 0.95, 1.1, "#4a4b48"],
+          ["T", 0.8, 5.6, 0.95, 1.1, "#4a4b48"]
+        ],
+        "l-1": [
+          ["T", 0.2, 3.4, 0.95, 1.1, "#4a4b48"],
+          ["T", 0.5, 3.4, 0.95, 1.1, "#4a4b48"],
+          ["T", 0.8, 3.4, 0.95, 1.1, "#4a4b48"],
+          ["T", 0.2, 5.6, 0.95, 1.1, "#4a4b48"],
+          ["T", 0.5, 5.6, 0.95, 1.1, "#4a4b48"],
+          ["T", 0.8, 5.6, 0.95, 1.1, "#4a4b48"]
+        ],
+        "g1": [
+          ["L", 0.5, 0.05, 2, 2.2, "#5f4d34"],
+          ["T", 0.3, 3.4, 0.95, 1.1, "#4a4b48"],
+          ["T", 0.7, 3.4, 0.95, 1.1, "#4a4b48"],
+          ["T", 0.5, 6.1, 0.95, 1.1, "#4a4b48"]
+        ],
+        "g-1": [
+          ["T", 0.3, 5.6, 0.95, 1.1, "#4a4b48"],
+          ["T", 0.7, 5.6, 0.95, 1.1, "#4a4b48"]
+        ],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2221.6, 4767.4, -0.2758, 4, 3.2, 2.6, 3.8],
+      "shape": "gable",
+      "wall": "#a3753a",
+      "roof": "#5b4a44",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [["X", 0.5, 0.1, 0.8, 1.9, "#efece2"]],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2201, 4775.7, -0.2705, 21, 7, 2.5, 4.4],
+      "shape": "gable",
+      "wall": "#8e3a34",
+      "roof": "#7d5f52",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [
+          ["L", 0.14, 0.05, 2.3, 2.1, "#8b8578"],
+          ["L", 0.38, 0.05, 2.3, 2.1, "#8b8578"],
+          ["L", 0.62, 0.05, 2.3, 2.1, "#8b8578"],
+          ["L", 0.86, 0.05, 2.3, 2.1, "#8b8578"]
+        ],
+        "g1": [["k", 0.5, 1.3, 0.7, 0.7, "#efece2"]],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2201.3, 4820.3, -0.1745, 3.9, 3.4, 2.1, 2.3],
+      "shape": "flat",
+      "wall": "#8f5c4c",
+      "roof": "#a49a88",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 6,
+        "flat": {
+          "edge": 0.16,
+          "high": 0.16,
+          "over": 0.25
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [["X", 0.5, 0.05, 0.85, 1.8, "#5f4d34"]],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    }
+  ],
+  "garden": {
+    "cars": [
+      [2210.2, 4778.1, "van", "#e2dfd3", -15],
+      [2197.8, 4752.8, "car", "#d8d4c6", 80]
+    ]
+  }
+}

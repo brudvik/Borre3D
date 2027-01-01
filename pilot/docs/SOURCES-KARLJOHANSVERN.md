@@ -144,6 +144,16 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
 - Colours, roofs, dormers and the white doors are in Widerøe 176046 (1967) and 191467 (1969).
 - The stable of 1859 is the tallest of the red buildings, with a gate and a hatch for hay in the north gable.
 
+## The music corps' house, the brick house and Solbakken (KARLJOHANSVERN-022 and 023)
+
+- The ochre house of 1838 with its wing, the corner gable and the lean-tos are in a photo by Jensens from 2007 (the sign on it
+  has the inventory number 0056) and in Widerøe 176046 from 1967.
+- The tall brick house between the two is measured in the aerial photo from 1964. It is in the photo from 1967 and is gone
+  today. Its use is not known, and only the sides in the photo have known windows.
+- The long shed north of the pond is in the aerial photo from May 1964 and gone in Widerøe 176046 from June 1967. Its colour and
+  doors are assumed. The small brick hut on the lawn is in both.
+- Solbakken: the gable and the long side with its seven rows of windows are in photos from 2007 and in the area plan of 2015.
+
 ## The docks
 
 - **The large dock** was begun in the autumn of 1959 and was in use in the spring of 1962. It measures about 231 by 36 m in
