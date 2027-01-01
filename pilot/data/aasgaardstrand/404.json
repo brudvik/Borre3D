@@ -1,0 +1,96 @@
+{
+  "id": "AASGAARDSTRAND-404",
+  "title": "Gammelt, hvitt hus med rød låve",
+  "facts": [
+    "Lite, hvitt hus med mørkt tak på sørsiden av Kjærveien, halvt gjemt bak ei stor bjørk. Ved siden av står en rød låve",
+    "I hagen var det plen, flaggstang og et rundt bed med stein rundt. En hageport og to lyse benker sees ved husveggen i 1963",
+    "Veien huset har adresse til i dag, kom mange år senere"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002688 og 002689",
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115609",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Sleipners vei 11",
+  "property": "2/4",
+  "buildings": [
+    {
+      "box": [-1082.5, -3373, -0.3, 11.2, 8.8, 3.4, 6.4],
+      "shape": "gable",
+      "wall": "#e9e8e0",
+      "roof": "#5f5a58",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0.4, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.2, 1.2, 1, 1.35],
+          ["F", 0.8, 1.2, 1, 1.35],
+          ["D", 0.5, 0.5, 0.95, 2.05, "#7a5632"]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.32, 1.2, 1, 1.35],
+          ["F", 0.68, 1.2, 1, 1.35],
+          ["F", 0.5, 3.9, 0.8, 0.9]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ]
+      }
+    },
+    {
+      "box": [-1087.2, -3381.8, -0.3, 10.4, 8.2, 3.6, 6.8],
+      "shape": "gable",
+      "wall": "#83423b",
+      "roof": "#5f5456",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.4,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.35, 0.1, 2.4, 2.3, "#6b332f"],
+          ["k", 0.8, 1.6, 0.6, 0.6]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.3, 1.6, 0.6, 0.6]],
+        "g-1": [["L", 0.5, 0.1, 2.6, 2.4, "#6b332f"]]
+      }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[-1073.8, -3377.6, 9]],
+    "beds": [
+      [
+        [
+          [-1075.6, -3383.6],
+          [-1075.4, -3381]
+        ],
+        2
+      ]
+    ],
+    "trees": [["birch", -1078.4, -3381.6, 12]]
+  }
+}
