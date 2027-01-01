@@ -58,13 +58,25 @@ last source before its day, and the cards tell of the ochre.
   The boats of 1966 are left out, since the aerial photo shows only one.
 - The length of the slabs in the roads, and the walls of the houses that only the aerial photo shows.
 
+## The halt, the gate and the ground beside the railway
+
+- **The halt**: BK 4087 shows a platform of planks east of the track, a step at the end, and a pole with a lamp and a white
+  sign. The aerial photo of 1964 shows the platform in the same place, 18 m long. The lettering is assumed.
+- **The crossing** had no gates and no crosses beside the track in BK 4087. Whether that had changed by 1964 is not known.
+- **The gate** with the white boom and the narrow gate are in BK 4087. The aerial photo of 1964 shows the fence, but not
+  whether the boom was in use. LANGGRUNN-022, the house beside it, has its height, roof and annexe from BK 4087.
+- **The ground**: today's main road runs up to six metres deep along the railway, and the laser heights have that cutting.
+  In both photos there are level fields. The step `main-road` fills it evenly from the two sides, so the exact slope is
+  assumed. The yard of LANGGRUNN-022 has the height that fits BK 4087, about 19.3 m above the sea.
+
 ## The houses in Langgrunnveien, Tyriveien and Askeveien
 
 BORRE-340 to BORRE-354, west of the railway. Place and size come from the aerial photo of 18 May 1964.
 
 - **Widerøe BK 4087**, National Library of Norway, public domain:
   https://www.nb.no/items/ac89ce477165c12c7342786156e330b9. An oblique photo from the east-north-east. The library dates it
-  to 1947–1965. It is older than May 1964: Tyriveien 4 (BORRE-353) and the garages (BORRE-348) are not built yet.
+  to 1947–1965. It is older than 11 December 1957, when the line got electric trains: there are no masts and no overhead
+  line (the day is from https://en.wikipedia.org/wiki/Timeline_of_railway_electrification_in_Norway).
 - **How it is used:** the place of the camera was worked out from the corners of nine houses. Windows, doors, balconies and
   terraces on the eastern walls and northern gables were then measured on each wall, to about 20 cm. The eaves of
   Langgrunnveien 18 and 20 turned out lower than the shadows had suggested, and Tyriveien 5 and Askeveien 4 shorter.
