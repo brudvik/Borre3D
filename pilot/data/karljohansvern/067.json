@@ -1,0 +1,178 @@
+{
+  "id": "KARLJOHANSVERN-067",
+  "title": "Fyrhuset og den store murbygningen ved østre slipp",
+  "facts": [
+    "Tyskerne bygde en stor murbygning ved slippen mot øst. Den har saltak og to rekker med vinduer",
+    "I huset nord for den var det fyrhus og garasje. Pipa er høy og kantet",
+    "Slippen gikk rett ut i sjøen, så fly kunne trekkes opp på begge sider av Møringa",
+    "Foran huset sto det en tett busk i et rundt bed"
+  ],
+  "sources": [
+    "Borreminne 1993, s. 11–26, «Flyfabrikken i Horten» (https://www.borreminne.com/article/86-flyfabrikken-i-horten): murbygningen, fyrhuset og slippene",
+    "Hortenleksikon, «Fyrhus og garasje (0210)» (https://hortenleksikon.min-sky.org/artikkel/0210-fyrhus-og-garasje): pussede vegger og saltak",
+    "Skråfoto i farger fra Widerøe, 1969 (Nasjonalbiblioteket, falt i det fri), nr. 191466: fargene, takene og vinduene",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute"
+  ],
+  "missing": [
+    "Hvilket av de to husene som var fyrhus. Det er antatt ut fra pipa",
+    "Høydene, som er regnet ut fra skyggen",
+    "Sidene mot øst"
+  ],
+  "basis": "photo",
+  "colours": "Lysgul puss, rødbrun vegg og grå tak, som på fargebildet fra 1969",
+  "buildings": [
+    {
+      "box": [2289, 5381.5, -0.1484, 34.5, 13.5, 6.2, 9.6],
+      "shape": "gable",
+      "wall": "#b9a777",
+      "roof": "#85817a",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 5,
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.08, 1.2, 1.4, 1.5, "#efece2"],
+          ["T", 0.164, 1.2, 1.4, 1.5, "#efece2"],
+          ["T", 0.248, 1.2, 1.4, 1.5, "#efece2"],
+          ["T", 0.332, 1.2, 1.4, 1.5, "#efece2"],
+          ["T", 0.416, 1.2, 1.4, 1.5, "#efece2"],
+          ["T", 0.5, 1.2, 1.4, 1.5, "#efece2"],
+          ["T", 0.584, 1.2, 1.4, 1.5, "#efece2"],
+          ["T", 0.668, 1.2, 1.4, 1.5, "#efece2"],
+          ["T", 0.752, 1.2, 1.4, 1.5, "#efece2"],
+          ["T", 0.836, 1.2, 1.4, 1.5, "#efece2"],
+          ["T", 0.92, 1.2, 1.4, 1.5, "#efece2"],
+          ["T", 0.08, 4.1, 1.3, 1.3, "#efece2"],
+          ["T", 0.164, 4.1, 1.3, 1.3, "#efece2"],
+          ["T", 0.248, 4.1, 1.3, 1.3, "#efece2"],
+          ["T", 0.332, 4.1, 1.3, 1.3, "#efece2"],
+          ["T", 0.416, 4.1, 1.3, 1.3, "#efece2"],
+          ["T", 0.5, 4.1, 1.3, 1.3, "#efece2"],
+          ["T", 0.584, 4.1, 1.3, 1.3, "#efece2"],
+          ["T", 0.668, 4.1, 1.3, 1.3, "#efece2"],
+          ["T", 0.752, 4.1, 1.3, 1.3, "#efece2"],
+          ["T", 0.836, 4.1, 1.3, 1.3, "#efece2"],
+          ["T", 0.92, 4.1, 1.3, 1.3, "#efece2"]
+        ],
+        "l-1": [
+          ["D", 0.3, 0.1, 1.0, 2.1, "#6a4a34"],
+          ["T", 0.08, 1.2, 1.4, 1.5, "#efece2"],
+          ["T", 0.164, 1.2, 1.4, 1.5, "#efece2"],
+          ["T", 0.416, 1.2, 1.4, 1.5, "#efece2"],
+          ["T", 0.5, 1.2, 1.4, 1.5, "#efece2"],
+          ["T", 0.584, 1.2, 1.4, 1.5, "#efece2"],
+          ["T", 0.668, 1.2, 1.4, 1.5, "#efece2"],
+          ["T", 0.752, 1.2, 1.4, 1.5, "#efece2"],
+          ["T", 0.836, 1.2, 1.4, 1.5, "#efece2"],
+          ["T", 0.92, 1.2, 1.4, 1.5, "#efece2"],
+          ["T", 0.08, 4.1, 1.3, 1.3, "#efece2"],
+          ["T", 0.164, 4.1, 1.3, 1.3, "#efece2"],
+          ["T", 0.248, 4.1, 1.3, 1.3, "#efece2"],
+          ["T", 0.332, 4.1, 1.3, 1.3, "#efece2"],
+          ["T", 0.416, 4.1, 1.3, 1.3, "#efece2"],
+          ["T", 0.5, 4.1, 1.3, 1.3, "#efece2"],
+          ["T", 0.584, 4.1, 1.3, 1.3, "#efece2"],
+          ["T", 0.668, 4.1, 1.3, 1.3, "#efece2"],
+          ["T", 0.752, 4.1, 1.3, 1.3, "#efece2"],
+          ["T", 0.836, 4.1, 1.3, 1.3, "#efece2"],
+          ["T", 0.92, 4.1, 1.3, 1.3, "#efece2"]
+        ],
+        "g1": [
+          ["T", 0.2, 1.2, 1.3, 1.5, "#efece2"],
+          ["T", 0.5, 1.2, 1.3, 1.5, "#efece2"],
+          ["T", 0.8, 1.2, 1.3, 1.5, "#efece2"]
+        ],
+        "g-1": [
+          ["T", 0.2, 1.2, 1.3, 1.5, "#efece2"],
+          ["T", 0.5, 1.2, 1.3, 1.5, "#efece2"],
+          ["T", 0.8, 1.2, 1.3, 1.5, "#efece2"],
+          ["T", 0.2, 4.1, 1.3, 1.3, "#efece2"],
+          ["T", 0.5, 4.1, 1.3, 1.3, "#efece2"],
+          ["T", 0.8, 4.1, 1.3, 1.3, "#efece2"]
+        ],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2294.5, 5403.3, -0.1484, 38, 13, 4.6, 8],
+      "shape": "gable",
+      "wall": "#7f4a40",
+      "roof": "#85817a",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 5,
+        "plainGables": true
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.08, 1.2, 1.3, 1.4, "#efece2"],
+          ["T", 0.164, 1.2, 1.3, 1.4, "#efece2"],
+          ["T", 0.248, 1.2, 1.3, 1.4, "#efece2"],
+          ["T", 0.332, 1.2, 1.3, 1.4, "#efece2"],
+          ["T", 0.416, 1.2, 1.3, 1.4, "#efece2"],
+          ["T", 0.5, 1.2, 1.3, 1.4, "#efece2"],
+          ["T", 0.584, 1.2, 1.3, 1.4, "#efece2"],
+          ["T", 0.668, 1.2, 1.3, 1.4, "#efece2"],
+          ["T", 0.752, 1.2, 1.3, 1.4, "#efece2"],
+          ["T", 0.836, 1.2, 1.3, 1.4, "#efece2"],
+          ["T", 0.92, 1.2, 1.3, 1.4, "#efece2"]
+        ],
+        "l-1": [
+          ["L", 0.1, 0.05, 3, 3, "#6e7f86"],
+          ["L", 0.213, 0.05, 3, 3, "#6e7f86"],
+          ["L", 0.325, 0.05, 3, 3, "#6e7f86"],
+          ["L", 0.438, 0.05, 3, 3, "#6e7f86"],
+          ["L", 0.55, 0.05, 3, 3, "#6e7f86"],
+          ["T", 0.65, 1.2, 1.3, 1.4, "#efece2"],
+          ["T", 0.725, 1.2, 1.3, 1.4, "#efece2"],
+          ["T", 0.8, 1.2, 1.3, 1.4, "#efece2"],
+          ["T", 0.875, 1.2, 1.3, 1.4, "#efece2"],
+          ["T", 0.95, 1.2, 1.3, 1.4, "#efece2"]
+        ],
+        "g1": [],
+        "g-1": [
+          ["L", 0.5, 0.05, 3.2, 3.2, "#6e7f86"],
+          ["T", 0.15, 1.2, 1.1, 1.3, "#efece2"],
+          ["T", 0.85, 1.2, 1.1, 1.3, "#efece2"]
+        ],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2281.5, 5405.6, -0.1484, 2.2, 2.2, 15, 15.2],
+      "shape": "flat",
+      "wall": "#57483f",
+      "roof": "#3c3633",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 6,
+        "flat": {
+          "edge": "#3c3633",
+          "high": 0.2,
+          "over": 0
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    }
+  ],
+  "garden": {
+    "bushes": [
+      [2288, 5366],
+      [2290.5, 5365.6]
+    ]
+  }
+}
