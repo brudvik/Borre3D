@@ -1,0 +1,110 @@
+{
+  "id": "AASGAARDSTRAND-444",
+  "title": "To hus i en firkantet hage",
+  "facts": [
+    "To hus i samme hage ved hovedveien. Det ene har to lyse gavler mot hverandre. Sør for dem er en åpen plass eller åker med hekk rundt",
+    "Husene er målt opp på loddrette flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+  ],
+  "sources": ["Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage"],
+  "missing": ["Hvem som bodde der i 1964", "Når husene ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "basis": "map",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "buildings": [
+    {
+      "box": [-1420.9, -3554.6, 1.5, 14.2, 7.6, 3.4, 6.1],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#b9b5ac",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0.3, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.12, 1.2, 1.1, 1.35],
+          ["F", 0.38, 1.2, 1.1, 1.35],
+          ["F", 0.88, 1.2, 1.1, 1.35],
+          ["D", 0.62, 0.4, 0.95, 2.05, "#6a4a35"]
+        ],
+        "l-1": [
+          ["F", 0.12, 1.2, 1.1, 1.35],
+          ["F", 0.62, 1.2, 1.1, 1.35]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.1, 1.35],
+          ["F", 0.7, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1.1, 1.35],
+          ["F", 0.72, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-1437, -3548.6, -0.1, 11.4, 8.6, 3.4, 6.5],
+      "shape": "gable",
+      "wall": "#e0d2a0",
+      "roof": "#c9c5bb",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-0.5, 0, "brick"]],
+        "wings": [
+          {
+            "from": -2,
+            "to": 2,
+            "out": 0.8,
+            "eave": 4.8,
+            "ridge": 7,
+            "features": [
+              ["F", 0.5, 1.2, 1.15, 1.25],
+              ["F", 0.5, 4, 1, 1.2]
+            ]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 1.2, 1.1, 1.35],
+          ["F", 0.83, 1.2, 1.1, 1.35],
+          ["D", 0.5, 0.4, 0.95, 2.05, "#5f6b62"]
+        ],
+        "l-1": [
+          ["F", 0.17, 1.2, 1.1, 1.35],
+          ["F", 0.83, 1.2, 1.1, 1.35]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.1, 1.35],
+          ["F", 0.7, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1.1, 1.35],
+          ["F", 0.72, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [-1453, -3566],
+          [-1448, -3588],
+          [-1414.6, -3592]
+        ],
+        1.3,
+        1.1
+      ]
+    ]
+  },
+  "replaces": [[-1420.9, -3554.6]]
+}
