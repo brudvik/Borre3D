@@ -1,0 +1,149 @@
+{
+  "id": "KARLJOHANSVERN-058",
+  "title": "Den hvite mannskapsbrakka",
+  "facts": [
+    "En lang, hvit brakke i to etasjer mellom alleen og skolen. Her bodde mannskapene",
+    "Brakka er revet i 1980-årene, og en fløy fra 1989 står på tomta",
+    "På plenen mot bukta sto en høy flaggmast. Den er på fargebildet fra 1969",
+    "Store trær skygget for gården mellom brakka og skolen"
+  ],
+  "sources": [
+    "Hortenleksikon, «Skolebygningene» (https://hortenleksikon.min-sky.org/artikkel/skolebygningene): brakka og rivingen",
+    "Skråfoto i farger fra Widerøe, 1969 (Nasjonalbiblioteket, falt i det fri), nr. 191466: fargene, takene og vinduene",
+    "Skråfoto i farger fra Widerøe (Nasjonalbiblioteket, falt i det fri), nr. 179712: fargene, takene og vinduene",
+    "Skråfoto i farger fra Widerøe, 8. juni 1967 (Nasjonalbiblioteket, falt i det fri), nr. 176046: fargene, takene og vinduene",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute"
+  ],
+  "missing": [
+    "Byggeåret",
+    "Langsidene og sørenden. Vinduene der er antatt",
+    "Høyden er regnet ut fra skyggen på flyfotoet",
+    "Om flaggmasta sto her i 1964"
+  ],
+  "basis": "photo",
+  "colours": "Hvit, med rødbrun tegl på taket, som på fargebildet fra 1969",
+  "buildings": [
+    {
+      "box": [2111.3, 4996.8, 1.5359, 63.5, 12.4, 6.8, 9.4],
+      "shape": "hip",
+      "wall": "#dedacb",
+      "roof": "#a5745f",
+      "parts": {
+        "chimneys": [
+          [-20, 0, "brick"],
+          [0, 0, "brick"],
+          [20, 0, "brick"]
+        ],
+        "wallKind": 1,
+        "plinth": 0.6,
+        "plinthColour": "#9a968c"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.04, 1.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.106, 1.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.171, 1.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.237, 1.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.369, 1.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.434, 1.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.5, 1.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.566, 1.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.631, 1.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.763, 1.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.829, 1.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.894, 1.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.96, 1.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.04, 4.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.106, 4.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.171, 4.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.237, 4.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.303, 4.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.369, 4.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.434, 4.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.5, 4.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.566, 4.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.631, 4.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.697, 4.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.763, 4.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.829, 4.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.894, 4.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.96, 4.3, 1.1, 1.3, "#efece2"],
+          ["D", 0.3, 0.3, 1.2, 2.2, "#5b6a5a"],
+          ["D", 0.7, 0.3, 1.2, 2.2, "#5b6a5a"]
+        ],
+        "l-1": [
+          ["T", 0.04, 1.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.106, 1.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.171, 1.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.237, 1.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.303, 1.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.369, 1.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.434, 1.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.5, 1.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.566, 1.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.631, 1.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.697, 1.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.763, 1.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.829, 1.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.894, 1.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.96, 1.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.04, 4.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.106, 4.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.171, 4.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.237, 4.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.303, 4.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.369, 4.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.434, 4.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.5, 4.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.566, 4.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.631, 4.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.697, 4.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.763, 4.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.829, 4.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.894, 4.3, 1.1, 1.3, "#efece2"],
+          ["T", 0.96, 4.3, 1.1, 1.3, "#efece2"]
+        ],
+        "g1": [
+          ["T", 0.14, 1.3, 1, 1.3, "#efece2"],
+          ["T", 0.38, 1.3, 1, 1.3, "#efece2"],
+          ["T", 0.62, 1.3, 1, 1.3, "#efece2"],
+          ["T", 0.86, 1.3, 1, 1.3, "#efece2"],
+          ["T", 0.14, 4.3, 1, 1.3, "#efece2"],
+          ["T", 0.38, 4.3, 1, 1.3, "#efece2"],
+          ["T", 0.62, 4.3, 1, 1.3, "#efece2"],
+          ["T", 0.86, 4.3, 1, 1.3, "#efece2"]
+        ],
+        "g-1": [
+          ["T", 0.2, 1.3, 1, 1.3, "#efece2"],
+          ["T", 0.5, 1.3, 1, 1.3, "#efece2"],
+          ["T", 0.8, 1.3, 1, 1.3, "#efece2"],
+          ["T", 0.2, 4.3, 1, 1.3, "#efece2"],
+          ["T", 0.5, 4.3, 1, 1.3, "#efece2"],
+          ["T", 0.8, 4.3, 1, 1.3, "#efece2"]
+        ],
+        "trim": "#eceae0"
+      }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[2128.5, 5031, 16]],
+    "trees": [
+      ["linden", 2126, 5017, 11],
+      ["broadleaf", 2133, 5021, 12],
+      ["broadleaf", 2131, 5010, 12],
+      ["linden", 2126, 5001, 13],
+      ["broadleaf", 2138, 5006, 10],
+      ["linden", 2125, 4986, 12],
+      ["broadleaf", 2127, 4974, 11],
+      ["linden", 2165, 5047, 14],
+      ["linden", 2170, 5038, 14],
+      ["broadleaf", 2163, 5055, 10],
+      ["broadleaf", 2172, 5029.5, 8],
+      ["broadleaf", 2141, 5044, 12],
+      ["broadleaf", 2134, 5040, 10],
+      ["birch", 2147, 5038, 11],
+      ["bush", 2114, 5032, 3],
+      ["broadleaf", 2150, 5056, 8]
+    ]
+  }
+}
