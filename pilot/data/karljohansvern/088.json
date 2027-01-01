@@ -1,0 +1,52 @@
+{
+  "id": "KARLJOHANSVERN-088",
+  "title": "Idrettsplassen «Sahara»",
+  "facts": [
+    "Grusbanen sto ferdig i 1933. Nordenden av Byvollen ble gravd bort for å få plass til den",
+    "Banen har fått navnet «Sahara» på folkemunne",
+    "18. mai 1964 sto det et stort fotballmål i hver ende",
+    "Banen var smalere enn i dag. På 1970-tallet ble den utvidet mot sør og øst, og da måtte enda mer av vollen vike"
+  ],
+  "sources": [
+    "Hortenleksikon, «Byvollen / «vollanne»» (https://hortenleksikon.min-sky.org/artikkel/by-vollen-vollanne): året, navnet og utvidelsen (Jan Ingar Hansen)",
+    "Borreminne 1997, s. 77, «Han var den største i alt» (https://www.borreminne.com/article/163-han-var-den-storste-i-alt): navnet",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute. Målene og kanten av banen er tegnet etter det",
+    "Skråfoto i farger fra Widerøe, 1969 (Nasjonalbiblioteket, falt i det fri), nr. 191467: fargene, takene og vinduene"
+  ],
+  "missing": [
+    "Hvordan målene så ut på nært hold",
+    "Lysmastene på et foto fra 1969 synes ikke på flyfotoet fra 1964, og er ikke tegnet"
+  ],
+  "basis": "photo",
+  "colours": "Grå grus og hvite mål",
+  "buildings": [
+    {
+      "box": [2308, 5008, 1.5708, 96, 58, 0.6, 0.7],
+      "shape": "flat",
+      "wall": "#7d776e",
+      "roof": "#6f7a45",
+      "isBare": true,
+      "parts": {
+        "chimneys": [],
+        "flat": {
+          "edge": "#8a857b",
+          "high": 0.1,
+          "over": 0
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      },
+      "drawn": true
+    }
+  ],
+  "garden": {
+    "goals": [
+      [2309.6, 4961.2, 3.19],
+      [2302.8, 5058.8, 0.05]
+    ]
+  }
+}

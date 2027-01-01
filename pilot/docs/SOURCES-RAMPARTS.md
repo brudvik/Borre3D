@@ -33,3 +33,10 @@ what is assumed. The photos and the books are listed in [Karljohansvern](SOURCES
 - The laser model shows the steps behind the crest (8.1 m above the sea, and the crest at 9.4 m). In the aerial photo of
   1964 the bank goes on to the edge of the sports ground at y = 4950, sixteen metres further north than today. That part,
   and the bank along the east side of the ground, are put back in `hills`; their heights are assumed from the land beside.
+
+## The sports ground «Sahara» (KARLJOHANSVERN-088)
+
+- The year 1933, the name and the widening in the 1970s: Hortenleksikon, «Byvollen» (Jan Ingar Hansen). The name is in
+  Borreminne 1997, p. 77 as well.
+- The outline, with round corners in the south, and both goals are traced in the aerial photo of 1964. The light masts
+  on Widerøe 191467 (1969) do not show there, so they are left out.
