@@ -50,3 +50,15 @@ what is assumed. The photos and the books are listed in [Karljohansvern](SOURCES
   jetty at y = 4772.5, two more at y = 4690.5 and 4664.5, and a slab at (2365, 4912).
 - Widerøe 191467 (1969) shows the northern row from the south: boxes of grey sheet metal in uneven heights with openings
   towards the field, so they are taken to be garages. It also shows the slab with a block on it.
+
+## The open flat in barracks C
+
+One flat in barracks C (KARLJOHANSVERN-005) can be entered from the yard. Borreminne 2016, pp. 46–50, «Brakkeliv»
+(https://www.borreminne.com/article/454-brakkeliv-minner-fra-karljohansvern-1940-1950-ara), tells of life in such a
+flat in the 1940s and 1950s.
+
+- **From the source:** kitchen and living room on one floor, the bedroom far in on the loft with one small window in
+  the roof, water only in the kitchen at first, and the closets in the wings towards the yard from 1949.
+- **Assumed:** which door it was, the walls, the two turns of the stairs, the colours and all the furniture. The
+  furniture is of the kinds that were common about 1960.
+- The storeys are 3.5 metres high, as the article in Hortenleksikon says.

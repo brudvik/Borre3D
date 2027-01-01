@@ -6,9 +6,12 @@
  * photos from 2007 and 2008 (Jensens, public domain), the map, and the laser heights.
  */
 import { createBuilder } from '../../core/builder.js';
+import { openWall } from '../../core/open-walls.js';
 import { groundHeight } from '../../core/terrain.js';
 import { buildClosetWing, buildStreetDoor, buildYardPorch, hangPlate } from './barracks-parts.js';
 import { BARRACK_SIDES, BARRACK_HEIGHTS, barracksLooks, wallAround } from './barracks-plan.js';
+import { FLAT_HALL, FLAT_ROOMS, YARD_HOLES } from './flat-plan.js';
+import { buildFlat } from './flat.js';
 
 /** From the end of the house to where its ridge begins. */
 const HIP = 6.4;
@@ -43,6 +46,7 @@ const BARRACKS = [
     step: 2.33,
     porches: [-30.5, 30],
     fire: [-10.8, 16],
+    open: 20.9,
   },
   {
     id: 'D',
@@ -98,8 +102,10 @@ function bandAround(build, material, corners, [low, high], out) {
  * @param {Object} build - builder from createBuilder
  * @param {Object} looks - from barracksLooks
  * @param {number} part - where the ends stop, in metres from the middle
+ * @param {number} [openAt] - height of the ground when there is a flat in it that the visitor can enter
  */
-function buildBarrackWalls(build, looks, part) {
+function buildBarrackWalls(build, looks, part, openAt) {
+  const isOpen = openAt !== undefined;
   const { half, yard, street, cut } = BARRACK_SIDES;
   const left = [
     [-half, yard],
@@ -118,19 +124,51 @@ function buildBarrackWalls(build, looks, part) {
   ];
   const { plinth, band, cornice, eaves } = BARRACK_HEIGHTS;
   for (const corners of [left, right, back, front]) {
-    wallAround(build, looks.plinth, corners, -0.8, plinth);
+    if (corners != back || !isOpen) wallAround(build, looks.plinth, corners, -0.8, plinth);
     bandAround(build, looks.cornice, corners, [cornice + 0.25, eaves - 0.1], 0.14);
     bandAround(build, looks.band, corners, [cornice, cornice + 0.25], 0.06);
   }
   wallAround(build, looks.front, front, plinth, eaves);
-  wallAround(build, looks.yard, back, plinth, eaves);
+  if (isOpen) openYardWall(build, looks, openAt);
+  else wallAround(build, looks.yard, back, plinth, eaves);
   for (const corners of [left, right]) {
     wallAround(build, looks.end, corners, plinth, eaves);
     bandAround(build, looks.band, corners, [band, band + 0.28], 0.05);
     for (let y = plinth + 0.45; y < band - 0.2; y += 0.44)
       bandAround(build, looks.groove, corners, [y, y + 0.025], 0.012);
   }
-  build.obstruct((half + -half) / 2, (yard + street) / 2, half, (street - yard) / 2, -1, eaves);
+  if (!isOpen) build.obstruct(0, (yard + street) / 2, half, (street - yard) / 2, -1, eaves);
+}
+
+/**
+ * The wall to the yard with holes for the flat, and what is solid around it.
+ *
+ * @param {Object} build - builder from createBuilder
+ * @param {Object} looks - from barracksLooks
+ * @param {number} base - height of the ground above the sea
+ */
+function openYardWall(build, looks, base) {
+  const { half, yard, street } = BARRACK_SIDES;
+  const { plinth, eaves } = BARRACK_HEIGHTS;
+  const line = { side: 'l', at: yard, from: -half, to: half };
+  const holes = YARD_HOLES.map(({ at, width, y0, y1 }) => [at - width / 2, at + width / 2, y0, y1]);
+  for (const [material, bottom, top] of [
+    [looks.plinth, -0.8, plinth],
+    [looks.yard, plinth, eaves],
+  ]) {
+    const openings = holes
+      .filter(([, , y0, y1]) => y0 < top && y1 > bottom)
+      .map(([a, b, y0, y1]) => [a, b, Math.max(y0, bottom), Math.min(y1, top)]);
+    openWall(build, { ...line, bottom, top, openings }, [{ material, thickness: 0.06, offset: 0.03 }]);
+  }
+  const { west, east, back } = FLAT_HALL;
+  for (const [X0, X1, Z0, Z1, low, high] of [
+    [-half, west - 0.05, yard, street, -1, eaves],
+    [west - 0.05, half, back + 0.1, street, -1, eaves],
+    [east, half, yard, back + 0.1, -1, 4.2],
+    [FLAT_ROOMS.end, half, yard, back + 0.1, 4.2, eaves],
+  ])
+    build.obstruct((X0 + X1) / 2, (Z0 + Z1) / 2, (X1 - X0) / 2, (Z1 - Z0) / 2, base + low, base + high);
 }
 
 /**
@@ -141,7 +179,7 @@ function buildBarrackWalls(build, looks, part) {
  * @param {Object} looks - from barracksLooks
  * @param {Object} house - one of BARRACKS
  */
-function buildBarrackWindows(place, build, looks, { doors, wings = doors, step, porches }) {
+function buildBarrackWindows(place, build, looks, { doors, wings = doors, step, porches, open = Infinity }) {
   const { half, yard, street, cut } = BARRACK_SIDES;
   const rows = [
     [BARRACK_HEIGHTS.floor + 0.95, BARRACK_HEIGHTS.floor + 2.6],
@@ -153,6 +191,7 @@ function buildBarrackWindows(place, build, looks, { doors, wings = doors, step, 
     for (let X = -Math.floor(31 / step) * step; X < 31; X += step) {
       if (floor || !isNear(doors, X, 1)) build.window('l', X, low, high, 1.05, street, look);
       if (isNear(wings, X, 2.1) || (!floor && isNear(porches, X, 3.4)) || Math.abs(X) > 32) continue;
+      if (floor && X > open && X < FLAT_ROOMS.end) continue; // the flat has real windows
       build.window('l', X, low, high, 1.05, yard, look);
     }
     for (const e of [-1, 1]) for (const Z of [-2, 1.6]) build.window('g', Z, low, high, 1.05, e * half, look);
@@ -223,11 +262,13 @@ export function buildBarracks() {
     const place = [x, y, groundHeight(x, y), angle];
     const build = createBuilder(...place);
     const part = house.step * (house.id == 'C' ? 9.55 : 8.5);
-    buildBarrackWalls(build, looks, part);
+    buildBarrackWalls(build, looks, part, house.open && place[2]);
     buildBarrackWindows(place, build, looks, house);
     buildBarrackRoof(build, looks, house.fire);
     for (const X of house.doors) buildStreetDoor(build, looks, X);
-    for (const X of house.wings ?? house.doors) buildClosetWing(build, looks, X);
+    for (const X of house.wings ?? house.doors)
+      buildClosetWing(build, looks, X, X == house.open ? place[2] : undefined);
+    if (house.open) buildFlat(place, looks);
     for (const X of house.porches) buildYardPorch(build, looks, X);
     if (house.plate) hangPlate(build, house.plate);
     build.finish();

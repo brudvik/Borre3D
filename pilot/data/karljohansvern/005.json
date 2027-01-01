@@ -7,7 +7,10 @@
     "Planen var femten slike kvartaler med 48 leiligheter i hvert. Bare to ble bygd: A og B med tun imellom, og C og D",
     "Huset har kjeller, to etasjer og loft. Rommene er 3,5 meter høye. I endene bodde offiserene, og der er veggen grå med fuger som kvaderstein",
     "De minste leilighetene var en gang på 16 kvadratmeter. I 1964 bodde familier fra marinen her",
-    "Fra 1949 fikk barakkene tilbygg med vannklosett mot tunet. Før gikk folk til utedo"
+    "Fra 1949 fikk barakkene tilbygg med vannklosett mot tunet. Før gikk folk til utedo",
+    "Én leilighet kan besøkes: gå inn døra i det gulhvite tilbygget mot tunet, og opp trappa",
+    "De små leilighetene hadde kjøkken og stue i etasjen. Soverommet lå langt inne på loftet, med ett lite takvindu",
+    "Lenge var vasken på kjøkkenet det eneste stedet med vann i leiligheten"
   ],
   "sources": [
     "Landsverneplan for Forsvaret, Karljohansvern: byggeår og rekkefølge",
@@ -22,7 +25,8 @@
   "missing": [
     "Hvor mange leiligheter det var i 1964, og hvordan de var delt",
     "Fargen på dørene. Den er tatt fra fargebildet, der de er mørke",
-    "Hvordan kjellervinduene så ut"
+    "Hvordan kjellervinduene så ut",
+    "Planen over leiligheten som kan besøkes. Veggene, trappa, fargene og møblene er antatt"
   ],
   "basis": "drawn",
   "colours": "Grå ender, gråhvit vegg mot gaten, gulhvit mot tunet og rød tegl, som på fargebildet fra 1967",

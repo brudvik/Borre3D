@@ -3,7 +3,9 @@
  * plates with the years.
  */
 import { canvasTexture, standardMaterial } from '../../core/materials.js';
+import { openWall } from '../../core/open-walls.js';
 import { BARRACK_SIDES, BARRACK_HEIGHTS, wallAround } from './barracks-plan.js';
+import { WING_OPENINGS } from './flat-plan.js';
 
 /**
  * A door of two leaves with steps to both sides and a rail of iron.
@@ -50,24 +52,24 @@ export function buildStreetDoor(build, looks, X) {
  * @param {Object} build - builder from createBuilder
  * @param {Object} looks - from barracksLooks
  * @param {number} X - where it is along the house
+ * @param {number} [openAt] - height of the ground when the visitor can go in here
  */
-export function buildClosetWing(build, looks, X) {
+export function buildClosetWing(build, looks, X, openAt) {
+  const isOpen = openAt !== undefined;
   const { yard, street } = BARRACK_SIDES;
   const { eaves, ridge } = BARRACK_HEIGHTS;
   const [half, deep] = [2, 1.85];
   const slope = (ridge - eaves) / ((street - yard) / 2);
   const high = eaves - deep * slope;
   const [back, front] = [yard, yard - deep];
-  wallAround(
-    build,
-    looks.yard,
-    [
-      [X + half, front],
-      [X - half, front],
-    ],
-    -0.6,
-    high + 0.05,
-  );
+  if (isOpen) {
+    const openings = WING_OPENINGS.map(({ at, width, y0, y1 }) => [at - width / 2, at + width / 2, y0, y1]);
+    const line = { side: 'l', at: front, from: X - half, to: X + half, bottom: -0.6, top: high + 0.05 };
+    openWall(build, { ...line, openings }, [{ material: looks.yard, thickness: 0.06, offset: 0.03 }]);
+  } else {
+    const ends = [X + half, X - half].map((at) => [at, front]);
+    wallAround(build, looks.yard, ends, -0.6, high + 0.05);
+  }
   for (const e of [-1, 1]) {
     const edge = [
       [X + e * half, -0.6, back],
@@ -88,16 +90,26 @@ export function buildClosetWing(build, looks, X) {
     [X + a, b, back],
   );
   build.box(2 * a, 0.18, 0.06, looks.cornice, X, low - 0.16, front - over + 0.02);
-  build.box(1.05, 2.15, 0.08, looks.frame, X + 0.9, 0.05, front - 0.02);
-  build.box(0.86, 2.02, 0.08, looks.door, X + 0.9, 0.05, front - 0.05);
-  build.box(1.5, 0.35, 1, looks.stone, X + 0.9, -0.33, front - 0.5);
+  const door = X + (isOpen ? -0.9 : 0.9);
+  if (!isOpen) {
+    build.box(1.05, 2.15, 0.08, looks.frame, door, 0.05, front - 0.02);
+    build.box(0.86, 2.02, 0.08, looks.door, door, 0.05, front - 0.05);
+  }
+  build.box(1.5, 0.35, 1, looks.stone, door, -0.33, front - 0.5);
   for (const [u, y] of [
-    [-1, 1.8],
-    [-1, 4.6],
-    [1, 4.6],
-  ])
-    build.window('l', X + u, y, y + 0.75, 0.6, front - 0.01, { trim: looks.frame, columns: 2 });
-  build.obstruct(X, (front + back) / 2, half, deep / 2, -1, 6);
+    [isOpen ? 1 : -1, 1.8],
+    [-1, 5.05],
+    [1, 5.05],
+  ]) {
+    if (isOpen && u > 0 && y > 4) continue; // the closet has a real window
+    build.window('l', X + u, y, y + 0.7, 0.6, front - 0.01, { trim: looks.frame, columns: 2 });
+  }
+  const [Z, reach] = [(front + back) / 2, deep / 2];
+  if (!isOpen) build.obstruct(X, Z, half, reach, -1, 6);
+  else {
+    build.obstruct(X + 1.05, Z, 0.95, reach, openAt - 1, openAt + 4.2);
+    build.obstruct(X - 1, Z, 1, reach, openAt + 4.2, openAt + 6);
+  }
 }
 
 /**
