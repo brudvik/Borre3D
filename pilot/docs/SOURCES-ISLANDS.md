@@ -87,3 +87,9 @@ the ground, in the outlines of the photo (`plots` in `pipeline/config/islands.js
 
 **Assumed:** the walls, the windows, the colours and the flagpoles, and which roofs had chimneys. Nothing was found on who
 owned the cabins.
+
+## The bridge over Løvøysund (OYENE-035)
+
+The line, the length and the width are from the photo of 1964, and the road meets the ground of today's laser heights at
+both ends, about four metres above the sea. [ut.no](https://ut.no/turforslag/115305) tells that the Germans built it on
+piles in the early 1940s, and that it stood until 1995. **Assumed:** the trestles, the beams, the planks and the rails.

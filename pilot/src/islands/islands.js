@@ -6,6 +6,7 @@ import { buildIslandBellTower } from './chapel/island-bell-tower.js';
 import { buildIslandChapel } from './chapel/island-chapel.js';
 import { buildFisherKiosk } from './fisher-kiosk.js';
 import { buildIslandScrap } from './island-scrap.js';
+import { buildPileBridges } from './pile-bridges.js';
 
 /**
  * Builds it.
@@ -16,4 +17,5 @@ export function buildIslands() {
   buildHolySpring();
   buildFisherKiosk();
   buildIslandScrap();
+  buildPileBridges();
 }
