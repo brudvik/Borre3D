@@ -2,9 +2,13 @@
   "id": "LANGGRUNN-024",
   "title": "Lite skur på skrå, Langgrunn",
   "facts": [
-    "Et lite skur i to høyder ved siden av båtskuret. Det står på skrå mot veien på flyfotoet fra 1964. På bildene fra 1966 er det skjult av trær"
+    "Et lite skur i to høyder ved siden av båtskuret. Det står på skrå mot veien på flyfotoet fra 1964. På bildene fra 1966 er det skjult av trær",
+    "Skuret er ikke på det tyske kartet over artilleriarsenalet MAZA"
   ],
-  "sources": ["Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, takform, skygger og vei"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, takform, skygger og vei",
+    "Borreminne 2005, s. 37–42: Egil Bexrud, «MAZA», med tysk kart over anlegget og nøkkel til det (borreminne.com/article/287)"
+  ],
   "missing": ["Hva skuret ble brukt til", "Vegger, dør og farger er antatt"],
   "basis": "map",
   "colours": "Brune, umalte vegger er antatt. Taket er lyst",
