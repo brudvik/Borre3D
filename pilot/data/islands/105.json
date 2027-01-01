@@ -1,0 +1,116 @@
+{
+  "id": "OYENE-105",
+  "title": "Bryggene med torpedobåtene",
+  "facts": [
+    "Her lå fem motortorpedobåter den dagen flyfotoet ble tatt. De er 25 til 27 meter lange og 7 meter brede",
+    "Målene passer med Rapp-klassen, seks båter som ble bygd i Mandal fra 1952 til 1956. De hadde fire torpedorør, en kanon på 40 mm og en på 20 mm, og gjorde over 30 knop",
+    "Ved bryggene lå det også fire større og flere små motorbåter. To av dem var dekket med presenning",
+    "KNM «Valkyrien» og MTB-skvadronen hadde hovedbasen sin her i 1956",
+    "Den lengste brygga går nesten hundre meter ut fra en molo"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "Lokalhistoriewiki, «Vealøs (Horten)» (https://lokalhistoriewiki.no/wiki/Veal%C3%B8s_(Horten)), bygd på Forsvarets verneplan",
+    "Borreminne 2006, s. 39, «På uvanlig tokt med KNM «Valkyrien»» (https://www.borreminne.com/article/308-pa-uvanlig-tokt-med-knm-valkyrien): Vealøs som hovedbase",
+    "Wikipedia, «Rapp-class patrol boat» (https://en.wikipedia.org/wiki/Rapp-class_patrol_boat): målene og våpnene"
+  ],
+  "missing": [
+    "Navnene på båtene",
+    "Om skvadronen fortsatt hadde basen her. Mye av marinen flyttet til Bergen rundt 1962",
+    "Styrhus, master og utstyr på dekk er antatt",
+    "Vinduene og dørene. Flyfotoet viser bare taket"
+  ],
+  "basis": "photo",
+  "colours": "Grå båter og brygger av umalt treverk",
+  "buildings": [
+    {
+      "box": [2111, 6614, 0.6318, 45, 6.7, 1.7, 1.8],
+      "shape": "flat",
+      "wall": "#7d776e",
+      "roof": "#6f7a45",
+      "isBare": true,
+      "parts": {
+        "chimneys": [],
+        "flat": {
+          "edge": "#8a857b",
+          "high": 0.1,
+          "over": 0
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      },
+      "drawn": true
+    },
+    {
+      "box": [2143.8, 6536.4, 0.7732, 90, 4.1, 1.7, 1.8],
+      "shape": "flat",
+      "wall": "#7d776e",
+      "roof": "#6f7a45",
+      "isBare": true,
+      "parts": {
+        "chimneys": [],
+        "flat": {
+          "edge": "#8a857b",
+          "high": 0.1,
+          "over": 0
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      },
+      "drawn": true
+    },
+    {
+      "box": [2239, 6460, 0.672, 62, 5.4, 1.7, 1.8],
+      "shape": "flat",
+      "wall": "#7d776e",
+      "roof": "#6f7a45",
+      "isBare": true,
+      "parts": {
+        "chimneys": [],
+        "flat": {
+          "edge": "#8a857b",
+          "high": 0.1,
+          "over": 0
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      },
+      "drawn": true
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [2094.2, 6593.8],
+        [2135.3, 6623.9],
+        [2127.8, 6634.2],
+        [2086.7, 6604.1]
+      ],
+      [
+        [2113.0, 6499.3],
+        [2181.7, 6566.3],
+        [2174.6, 6573.5],
+        [2105.9, 6506.5]
+      ],
+      [
+        [2215.9, 6434.4],
+        [2269.2, 6476.7],
+        [2262.1, 6485.6],
+        [2208.8, 6443.3]
+      ]
+    ]
+  }
+}

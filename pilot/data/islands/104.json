@@ -1,0 +1,55 @@
+{
+  "id": "OYENE-104",
+  "title": "Veibrua til Vealøs",
+  "facts": [
+    "Tyskerne gjorde Vealøs landfast under krigen, med fyllinger og en trebru på til sammen rundt 720 meter over det grunne sundet",
+    "På flyfotoet er det fylling i begge ender og en lys bru på hundre meter mellom dem",
+    "Veien går videre med betongdekke langs stranda til hallene"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "Lokalhistoriewiki, «Vealøs (Horten)» (https://lokalhistoriewiki.no/wiki/Veal%C3%B8s_(Horten)), bygd på Forsvarets verneplan"
+  ],
+  "missing": [
+    "Om dette var den tyske brua eller en nyere. Pæler, bjelker og rekkverk er antatt",
+    "Hvor høyt brua lå",
+    "Vinduene og dørene. Flyfotoet viser bare taket"
+  ],
+  "basis": "photo",
+  "colours": "Umalt treverk",
+  "buildings": [
+    {
+      "box": [2425.7, 6177.6, 1.6057, 104, 5.3, 2.2, 2.3],
+      "shape": "flat",
+      "wall": "#7d776e",
+      "roof": "#6f7a45",
+      "isBare": true,
+      "parts": {
+        "chimneys": [],
+        "flat": {
+          "edge": "#8a857b",
+          "high": 0.1,
+          "over": 0
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      },
+      "drawn": true
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [2433.3, 6122.8],
+        [2429.4, 6232.8],
+        [2418.1, 6232.4],
+        [2422.0, 6122.4]
+      ]
+    ]
+  }
+}

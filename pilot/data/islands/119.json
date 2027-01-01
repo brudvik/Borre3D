@@ -1,0 +1,111 @@
+{
+  "id": "OYENE-119",
+  "title": "Det som sto ute på Vealøs",
+  "facts": [
+    "Ni kjøretøyer sto her den dagen flyfotoet ble tatt, åtte av dem på rekke nedenfor fortet",
+    "Ved moloen er det lave stativer i rette rekker, og nord for fortet ligger det tre lange rader med stabler",
+    "Ingen kilder forteller hva som lå i stablene"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "Lokalhistoriewiki, «Vealøs (Horten)» (https://lokalhistoriewiki.no/wiki/Veal%C3%B8s_(Horten)), bygd på Forsvarets verneplan"
+  ],
+  "missing": [
+    "Om bilene var private eller marinens. Typene og fargene er antatt",
+    "Hva stativene og stablene var",
+    "Vinduene og dørene. Flyfotoet viser bare taket"
+  ],
+  "basis": "photo",
+  "colours": "Kasser, tønner og treverk",
+  "buildings": [
+    {
+      "box": [2162.5, 6606, -0.7941, 24, 5, 1.5, 1.6],
+      "shape": "flat",
+      "wall": "#7d776e",
+      "roof": "#6f7a45",
+      "isBare": true,
+      "parts": {
+        "chimneys": [],
+        "flat": {
+          "edge": "#8a857b",
+          "high": 0.1,
+          "over": 0
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      },
+      "drawn": true
+    },
+    {
+      "box": [2103, 6736, -0.0611, 29, 12.5, 1.1, 1.2],
+      "shape": "flat",
+      "wall": "#7d776e",
+      "roof": "#6f7a45",
+      "isBare": true,
+      "parts": {
+        "chimneys": [],
+        "flat": {
+          "edge": "#8a857b",
+          "high": 0.1,
+          "over": 0
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      },
+      "drawn": true
+    },
+    {
+      "box": [2241.3, 6730.5, 0.4992, 21, 3.6, 1.3, 1.4],
+      "shape": "flat",
+      "wall": "#7d776e",
+      "roof": "#6f7a45",
+      "isBare": true,
+      "parts": {
+        "chimneys": [],
+        "flat": {
+          "edge": "#8a857b",
+          "high": 0.1,
+          "over": 0
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      },
+      "drawn": true
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [2148.1, 6612.8],
+        [2169.1, 6591.4],
+        [2176.9, 6599.2],
+        [2155.9, 6620.6]
+      ],
+      [
+        [2085.0, 6727.8],
+        [2119.9, 6725.7],
+        [2121.0, 6744.2],
+        [2086.1, 6746.3]
+      ],
+      [
+        [2231.7, 6719.8],
+        [2255.5, 6732.7],
+        [2250.9, 6741.2],
+        [2227.1, 6728.3]
+      ]
+    ]
+  }
+}

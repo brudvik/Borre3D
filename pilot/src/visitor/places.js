@@ -11,8 +11,8 @@ import { markPlaceButton } from './place-buttons.js';
 import { showPhoto } from './view.js';
 
 /**
- * The places in the menu: metres east, metres north, compass direction, pitch, and height for aerial
- * views.
+ * The places in the menu: metres east, metres north, compass direction, pitch, height for aerial views,
+ * and, for a floor high above the ground, its height above the sea.
  */
 export const PLACES = DATA.places;
 
@@ -34,11 +34,12 @@ export function goToPlace(name) {
     state.hover = 0;
     setFlying(false, true);
   } else {
-    const [a, b, k, p, h] = PLACES[name];
+    const [a, b, k, p, h, floor] = PLACES[name];
     state.x = a;
     state.y = b;
     setFlying(!!h, true);
     if (h) state.flightHeight = state.flightTarget = groundHeight(a, b) + 1.7 + h;
+    if (floor) state.feet = floor;
     state.hover = h || 0;
     state.yaw = (-k * Math.PI) / 180;
     state.pitch = (p * Math.PI) / 180;

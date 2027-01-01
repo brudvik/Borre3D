@@ -1,0 +1,75 @@
+{
+  "id": "OYENE-113",
+  "title": "Brakka fra Apenes",
+  "facts": [
+    "En tysk brakke på trettiseks meter. Den er trolig den som ble flyttet hit fra Apenes etter krigen",
+    "Den ligger i le av skogen øst for Norske Løve, med en sti gjennom graset",
+    "Under krigen lå det en leir med brakker for sovjetiske fanger nordøst for fortet"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "Lokalhistoriewiki, «Vealøs (Horten)» (https://lokalhistoriewiki.no/wiki/Veal%C3%B8s_(Horten)), bygd på Forsvarets verneplan"
+  ],
+  "missing": [
+    "Om det er nettopp denne brakka som kom fra Apenes",
+    "Hvor fangeleiren lå",
+    "Vinduene og dørene. Flyfotoet viser bare taket"
+  ],
+  "basis": "photo",
+  "colours": "Brunbeiset treverk og mørk takpapp. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [2326.8, 6617, 0.2304, 36.4, 10.2, 2.7, 5],
+      "shape": "gable",
+      "wall": "#8d7a5c",
+      "roof": "#585751",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "roofKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.14, 1, 0.9, 0.8, "#e8e4d8"],
+          ["T", 0.23, 1, 0.9, 0.8, "#e8e4d8"],
+          ["T", 0.32, 1, 0.9, 0.8, "#e8e4d8"],
+          ["T", 0.41, 1, 0.9, 0.8, "#e8e4d8"],
+          ["T", 0.5, 1, 0.9, 0.8, "#e8e4d8"],
+          ["T", 0.59, 1, 0.9, 0.8, "#e8e4d8"],
+          ["T", 0.68, 1, 0.9, 0.8, "#e8e4d8"],
+          ["T", 0.77, 1, 0.9, 0.8, "#e8e4d8"],
+          ["T", 0.86, 1, 0.9, 0.8, "#e8e4d8"]
+        ],
+        "l-1": [
+          ["T", 0.14, 1, 0.9, 0.8, "#e8e4d8"],
+          ["T", 0.23, 1, 0.9, 0.8, "#e8e4d8"],
+          ["T", 0.32, 1, 0.9, 0.8, "#e8e4d8"],
+          ["T", 0.41, 1, 0.9, 0.8, "#e8e4d8"],
+          ["T", 0.5, 1, 0.9, 0.8, "#e8e4d8"],
+          ["T", 0.59, 1, 0.9, 0.8, "#e8e4d8"],
+          ["T", 0.68, 1, 0.9, 0.8, "#e8e4d8"],
+          ["T", 0.77, 1, 0.9, 0.8, "#e8e4d8"],
+          ["T", 0.86, 1, 0.9, 0.8, "#e8e4d8"]
+        ],
+        "g1": [],
+        "g-1": [["L", 0.5, 0.05, 2.6, 2.45, "#4a2722"]],
+        "trim": "#e8e4d8"
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [2308.0, 6604.3],
+        [2349.3, 6614.0],
+        [2345.6, 6629.7],
+        [2304.3, 6620.0]
+      ]
+    ]
+  }
+}

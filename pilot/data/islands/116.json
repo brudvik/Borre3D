@@ -1,0 +1,89 @@
+{
+  "id": "OYENE-116",
+  "title": "Det gamle huset på sletta",
+  "facts": [
+    "Et gammelt hus med et lite uthus. Det ser ut som det er i ferd med å rives: taket er ujevnt, og det ligger lyst materiale ved vestveggen",
+    "På et flyfoto fra 1940 ligger det et bolighus med en lang uthusfløy og flaggstang omtrent her"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "Lokalhistoriewiki, «Vealøs (Horten)» (https://lokalhistoriewiki.no/wiki/Veal%C3%B8s_(Horten)), bygd på Forsvarets verneplan",
+    "Flyfoto av Vealøs fra 1940, Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Veal%C3%B8s1940.jpg)"
+  ],
+  "missing": [
+    "Om huset på flyfotoet fra 1940 er det samme",
+    "Om det sto ferdig revet senere i 1964",
+    "Vinduene og dørene. Flyfotoet viser bare taket"
+  ],
+  "basis": "photo",
+  "colours": "Gråhvitt treverk. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [2309, 6513.4, -0.733, 13.6, 7, 3, 5.6],
+      "shape": "gable",
+      "wall": "#c9c2ae",
+      "roof": "#75685a",
+      "parts": {
+        "chimneys": [[0, 0, "brick"]],
+        "wallKind": 1,
+        "plinth": 0.5,
+        "plinthColour": "#8d8a82",
+        "roofKind": 3
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.15, 0.95, 1.1, 1.15, "#efece2"],
+          ["T", 0.5, 0.95, 1.1, 1.15, "#efece2"],
+          ["T", 0.85, 0.95, 1.1, 1.15, "#efece2"]
+        ],
+        "l-1": [
+          ["D", 0.5, 0.25, 0.9, 2, "#6a4a34"],
+          ["T", 0.18, 1.1, 0.8, 0.9, "#efece2"],
+          ["T", 0.82, 1.1, 0.8, 0.9, "#efece2"]
+        ],
+        "g1": [["T", 0.5, 1, 1.1, 1.1, "#efece2"]],
+        "g-1": [["T", 0.5, 1, 1.1, 1.1, "#efece2"]],
+        "trim": "#efece2"
+      }
+    },
+    {
+      "box": [2314.8, 6523.6, -0.7679, 6.6, 4.8, 2.5, 3.5],
+      "shape": "gable",
+      "wall": "#a9a39b",
+      "roof": "#72736d",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "roofKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [["T", 0.5, 1.9, 0.9, 0.8, "#e2ddd0"]],
+        "l-1": [["T", 0.5, 1.9, 0.9, 0.8, "#e2ddd0"]],
+        "g1": [["L", 0.5, 0.05, 2.016, 2.25, "#4a2722"]],
+        "g-1": [],
+        "trim": "#e2ddd0"
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [2297.4, 6515.1],
+        [2311.9, 6502.0],
+        [2320.6, 6511.7],
+        [2306.1, 6524.8]
+      ],
+      [
+        [2306.5, 6524.1],
+        [2315.6, 6515.3],
+        [2323.1, 6523.1],
+        [2314.0, 6531.9]
+      ]
+    ]
+  }
+}

@@ -1,8 +1,9 @@
 /**
- * @file The timber bridges on piles that bound the islands together: over Løvøysund, over Strømsund, and to Vealøs.
+ * @file The timber bridges on piles that bound the islands together: over Løvøysund, and to Vealøs.
  *
  * The lines and the widths are from the aerial photo of 18 May 1964. That the bridge over Løvøysund stood on piles is
- * told by ut.no. The shape of the trestles, the beams and the rails is assumed.
+ * told by ut.no, and that the one to Vealøs was of timber by Lokalhistoriewiki. The shape of the trestles, the beams
+ * and the rails is assumed.
  */
 import { createBuilder } from '../core/builder.js';
 import { paint } from '../core/materials.js';
@@ -14,7 +15,12 @@ import { DRIFTWOOD, TARRED, TARRED_POST, addPost } from '../landmarks/harbour-qu
  * The bridges: metres east and north of both ends with the height of the road there, half the width, and metres from
  * one trestle to the next.
  */
-const PILE_BRIDGES = [{ from: [310.5, 7009.1, 4.15], to: [402.5, 6986.2, 4.1], half: 2.5, bay: 4.6 }];
+const PILE_BRIDGES = [
+  // over Løvøysund
+  { from: [310.5, 7009.1, 4.15], to: [402.5, 6986.2, 4.1], half: 2.5, bay: 4.6 },
+  // over the shallow sound to Vealøs
+  { from: [2427.4, 6125.6, 2.15], to: [2424, 6229.6, 2.2], half: 2.65, bay: 4.5 },
+];
 
 /** Half the thickness of the beams below the planks, and where the rails are above the deck. */
 const BRIDGE_TIMBER = { beam: 0.36, rails: [0.55, 1.02] };

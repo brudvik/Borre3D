@@ -1,0 +1,113 @@
+{
+  "id": "OYENE-112",
+  "title": "Skurene ved den nordre stranda",
+  "facts": [
+    "Et lavt skur ved den store brygga, og to små skur ved opplagsplassen i nord",
+    "Rundt dem lå det stabler og stativer på rekke"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "Lokalhistoriewiki, «Vealøs (Horten)» (https://lokalhistoriewiki.no/wiki/Veal%C3%B8s_(Horten)), bygd på Forsvarets verneplan"
+  ],
+  "missing": ["Hva som lå i stablene", "Vinduene og dørene. Flyfotoet viser bare taket"],
+  "basis": "photo",
+  "colours": "Grått og rødmalt treverk. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [2147.3, 6615.2, 0.6109, 12.6, 5.4, 2.7, 3.1],
+      "shape": "lean",
+      "wall": "#a9a39b",
+      "roof": "#85867f",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "roofKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.14, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.86, 1.9, 0.9, 0.8, "#e2ddd0"]
+        ],
+        "l-1": [
+          ["T", 0.14, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.86, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["L", 0.5, 0.05, 2.2, 2.3, "#4a2722"]
+        ],
+        "g1": [["L", 0.5, 0.05, 2.2680000000000002, 2.45, "#4a2722"]],
+        "g-1": [],
+        "trim": "#e2ddd0"
+      }
+    },
+    {
+      "box": [2155.4, 6740.8, -1.5359, 7.4, 6.4, 2.6, 3.5],
+      "shape": "gable",
+      "wall": "#7f3029",
+      "roof": "#85867f",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "roofKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [["T", 0.5, 1.9, 0.9, 0.8, "#e2ddd0"]],
+        "l-1": [["T", 0.5, 1.9, 0.9, 0.8, "#e2ddd0"]],
+        "g1": [["L", 0.5, 0.05, 2.6, 2.35, "#4a2722"]],
+        "g-1": [],
+        "trim": "#e2ddd0"
+      }
+    },
+    {
+      "box": [2162, 6740.2, -1.5359, 6.8, 2.9, 2.2, 2.5],
+      "shape": "lean",
+      "wall": "#a9a39b",
+      "roof": "#85867f",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "roofKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [["L", 0.5, 0.05, 1.218, 1.9500000000000002, "#4a2722"]],
+        "g-1": [],
+        "trim": "#e2ddd0"
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [2143.0, 6605.2],
+        [2158.2, 6615.9],
+        [2151.6, 6625.2],
+        [2136.4, 6614.5]
+      ],
+      [
+        [2149.0, 6747.3],
+        [2149.4, 6733.9],
+        [2161.8, 6734.3],
+        [2161.4, 6747.7]
+      ],
+      [
+        [2157.3, 6746.4],
+        [2157.8, 6733.6],
+        [2166.7, 6734.0],
+        [2166.2, 6746.8]
+      ]
+    ]
+  }
+}
