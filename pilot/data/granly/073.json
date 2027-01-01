@@ -1,0 +1,112 @@
+{
+  "id": "GRANLY-073",
+  "title": "Tveitenveien 46, hvitt hus med rødt tak og lavt tilbygg",
+  "facts": [
+    "Hvitt hus med teglrødt tak. Mot nord har det et lavere tilbygg med samme tak, og ved gavlen går en rund, hellelagt plass",
+    "En støpt kant skiller hagen fra naboen. Den hvite garasjen bak huset kom før 1964"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002605_HULL1",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Tveitenveien 46",
+  "property": "20/239",
+  "buildings": [
+    {
+      "box": [516.4, 1206.7, 1.6, 10.4, 9, 4, 7.4],
+      "shape": "gable",
+      "wall": "#e9e8e0",
+      "roof": "#ab6d5d",
+      "parts": {
+        "plinth": 0.7,
+        "chimneys": [[-1, 0, "dark"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -4.4,
+            "to": 1.6,
+            "out": 3,
+            "high": 4.4,
+            "low": 2.6,
+            "roof": "lean",
+            "features": []
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.17, 1.3, 1.9, 1.2],
+          ["G", 0.76, 1.2, 1.8, 1.3]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["D", 0.5, 0.5, 0.95, 2.05, "#7a5632"]
+        ],
+        "g1": [],
+        "g-1": [
+          ["F", 0.27, 1.3, 1, 1.25],
+          ["F", 0.75, 1.3, 1, 1.25],
+          ["F", 0.38, 4, 0.9, 1.25],
+          ["F", 0.62, 4, 0.9, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [525.8, 1213.6, 0.03, 7.6, 2.8, 2.3, 2.6],
+      "shape": "gable",
+      "wall": "#e2dfd4",
+      "roof": "#b7b6af",
+      "isOutbuilding": true,
+      "from": "1964-05-18",
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [["L", 0.5, 0, 2.2, 1.9, "#8d877a"]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [504, 1215.6],
+          [532.4, 1216.4]
+        ],
+        "masonry",
+        0.35
+      ],
+      [
+        [
+          [533, 1246],
+          [534.6, 1190.6]
+        ],
+        "boards",
+        0.7
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 527.4, 1204.4, 4],
+      ["apple", 523.8, 1198.4, 3.8],
+      ["apple", 530, 1210, 3.8],
+      ["appleInBloom", 530.8, 1197.6, 4]
+    ]
+  }
+}
