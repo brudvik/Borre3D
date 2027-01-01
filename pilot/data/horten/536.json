@@ -1,0 +1,107 @@
+{
+  "id": "HORTEN-536",
+  "title": "Øysteins gate 23, hvitt hus med lysegrønt tak",
+  "facts": [
+    "Hvitt hus med lysegrønt tak. Taket går ned over et lite fremspring ved inngangen",
+    "Ved gavlen mot vest er det terrasse, og nedenfor sto et lite skur",
+    "Målt i fotoene er huset omtrent 10,0 x 7,7 m, og mønet ligger 7,9 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002538",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Øysteins gate 23",
+  "property": "20/288",
+  "buildings": [
+    {
+      "box": [902.8, 1914.9, 1.182, 10.0, 7.7, 4.29, 7.94],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#a5ae9c",
+      "parts": {
+        "plinth": 0.8,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -0.91,
+            "to": 2.47,
+            "out": 0.72,
+            "high": 4.34,
+            "low": 3.14,
+            "features": [["G", 0.58, 2.24, 1.85, 0.71]]
+          },
+          {
+            "face": "g",
+            "back": true,
+            "from": -2.03,
+            "to": 1.57,
+            "out": 1.8,
+            "high": 0.8,
+            "low": 0.8,
+            "roof": "deck",
+            "features": []
+          }
+        ],
+        "plinthColour": "#dcd8cc",
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.222, 2.16, 1.24, 1.02],
+          ["K", 0.163, 0.49, 0.82, 0.26]
+        ],
+        "l-1": [
+          ["F", 0.778, 2.16, 1.24, 1.02],
+          ["K", 0.837, 0.49, 0.82, 0.26]
+        ],
+        "g-1": [
+          ["T", 0.613, 4.55, 1.72, 2.02],
+          ["G", 0.404, 1.24, 2.51, 2.41]
+        ],
+        "g1": [
+          ["T", 0.387, 4.55, 1.72, 2.02],
+          ["G", 0.596, 1.24, 2.51, 2.41]
+        ]
+      }
+    },
+    {
+      "box": [923.4, 1902.0, 1.182, 2.6, 2.2, 1.9, 2.3],
+      "shape": "gable",
+      "wall": "#9b938a",
+      "roof": "#8fa3a0",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {}
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["birch", 885.0, 1922.3, 7],
+      ["appleInBloom", 904.0, 1907.8, 4.5],
+      ["broadleaf", 918.2, 1899.4, 3.5]
+    ],
+    "clear": [
+      [
+        [885.8, 1897.9],
+        [919.8, 1897.9],
+        [919.8, 1931.9],
+        [885.8, 1931.9]
+      ]
+    ]
+  },
+  "replaces": [
+    [902.6, 1914.7],
+    [907.6, 1922.0]
+  ]
+}
