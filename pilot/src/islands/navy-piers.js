@@ -17,16 +17,38 @@ const NAVY_PIERS = [
   // the quay on Mellomøya, and its head
   [557.9, 6376, 562, 6329.6, 4.5, 1.9],
   [564.2, 6327.4, 534.5, 6325.2, 4.5, 1.9],
+  // the jetty below the overseer's house on Østøya, with a landing across its end, and a narrow one beside it
+  [995.7, 6718.6, 995.7, 6698.4, 1.9, 1.5],
+  [992, 6696.7, 1001.6, 6696.9, 2.9, 1.5],
+  [1000.4, 6712.6, 1002.4, 6701.4, 0.9, 1.1],
+  // the western quay of the stores, which bends
+  [1273, 6568.6, 1271, 6544.8, 3.6, 1.9],
+  [1272.6, 6546.4, 1234.2, 6534.2, 4.4, 1.9],
+  // the eastern quay by the dam, with its broad landing
+  [1363.4, 6564.6, 1342.9, 6573.4, 4.4, 1.9],
+  [1362.6, 6563.6, 1330.6, 6526.2, 4.2, 1.9],
+  // the two landings in the north, towards Breiangen
+  [1437.4, 7475.4, 1423.6, 7497.8, 1.3, 1.5],
+  [1461, 7485.2, 1460.2, 7492.6, 1.4, 1.5],
 ];
 
 /** Bundles of piles at the corners of the quays. */
 const NAVY_DOLPHINS = [
   [533.2, 6322.6],
   [565.6, 6324.9],
+  [1233, 6531.4],
+  [1232.4, 6536.6],
+  [1328.4, 6526.4],
+  [1331.6, 6523.6],
 ];
 
 /** The boats: as for `buildBoat` in `landmarks/boat-model.js`. */
-const NAVY_BOATS = [[551, 6358.9, 13, 6.6, 0, 'cabin']];
+const NAVY_BOATS = [
+  [551, 6358.9, 13, 6.6, 0, 'cabin'],
+  [1006.2, 6696.3, -2, 7, 0, 'cabin'],
+  [999, 6704.2, 112, 5.2, 3],
+  [992.7, 6701.6, 85, 3.4, 0],
+];
 
 /**
  * Builds one pier, with a slope of boards down to the land where the deck is higher.

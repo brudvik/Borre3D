@@ -1,0 +1,72 @@
+{
+  "id": "OYENE-087",
+  "title": "Huset nederst på platået",
+  "facts": [
+    "Et langt, smalt hus med lys langkant, tretti meter langt",
+    "Taket er mørkt, med lyse tverrstriper på flyfotoet. Hva stripene er, er ikke kjent. De er tegnet som lys betong over mørk papp",
+    "Huset står fortsatt",
+    "Øya var stengt område for marinen, med miner, torpedoer og sprengstoff. Mange av skurene kom i 1890-årene, og flere under første og andre verdenskrig"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "Wikipedia, «Østøya» (https://no.wikipedia.org/wiki/%C3%98st%C3%B8ya): hva øya ble brukt til"
+  ],
+  "missing": [
+    "Hva huset ble brukt til i 1964, og når det ble bygd",
+    "Vinduene og dørene. Flyfotoet viser bare taket"
+  ],
+  "basis": "photo",
+  "colours": "Rødmalt treverk og mørkt papptak. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [1497.2, 6604.6, 1.3265, 29.6, 10.4, 3.7, 5.2],
+      "shape": "gable",
+      "wall": "#7f3029",
+      "roof": "#44433f",
+      "isBare": true,
+      "isOutbuilding": true,
+      "base": 16.05,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "roofKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.14, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.26, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.38, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.62, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.74, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.86, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["L", 0.5, 0.05, 2.2, 2.3, "#4a2722"]
+        ],
+        "l-1": [
+          ["T", 0.14, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.26, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.38, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.5, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.62, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.74, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.86, 1.9, 0.9, 0.8, "#e2ddd0"]
+        ],
+        "g1": [["L", 0.5, 0.05, 2.6, 2.5, "#4a2722"]],
+        "g-1": [],
+        "trim": "#e2ddd0"
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [1500.9, 6585.3],
+        [1509.5, 6619.9],
+        [1493.5, 6623.9],
+        [1484.9, 6589.3]
+      ]
+    ]
+  }
+}

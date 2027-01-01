@@ -1,0 +1,63 @@
+{
+  "id": "OYENE-084",
+  "title": "Huset på platået",
+  "facts": [
+    "Et bredt hus med slakt, lyst tak på det flate platået øst for dammen, seksten meter over sjøen",
+    "Øya var stengt område for marinen, med miner, torpedoer og sprengstoff. Mange av skurene kom i 1890-årene, og flere under første og andre verdenskrig"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "Wikipedia, «Østøya» (https://no.wikipedia.org/wiki/%C3%98st%C3%B8ya): hva øya ble brukt til"
+  ],
+  "missing": [
+    "Hva huset ble brukt til i 1964, og når det ble bygd",
+    "Vinduene og dørene. Flyfotoet viser bare taket"
+  ],
+  "basis": "photo",
+  "colours": "Rødmalt treverk og lyst tak. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [1486.2, 6672.6, 1.5533, 20, 14.4, 3.4, 4.8],
+      "shape": "gable",
+      "wall": "#7f3029",
+      "roof": "#85867f",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "roofKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.14, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.38, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.62, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.86, 1.9, 0.9, 0.8, "#e2ddd0"]
+        ],
+        "l-1": [
+          ["T", 0.14, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.38, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.62, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.86, 1.9, 0.9, 0.8, "#e2ddd0"]
+        ],
+        "g1": [["L", 0.5, 0.05, 2.6, 2.5, "#4a2722"]],
+        "g-1": [],
+        "trim": "#e2ddd0"
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [1496.2, 6659.4],
+        [1496.6, 6685.4],
+        [1476.2, 6685.8],
+        [1475.8, 6659.8]
+      ]
+    ]
+  }
+}

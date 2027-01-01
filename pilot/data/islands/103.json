@@ -1,0 +1,133 @@
+{
+  "id": "OYENE-103",
+  "title": "De lyse flatene på sørpynten",
+  "facts": [
+    "Tre lange, lyse flater og en mindre ligger ytterst i sør, med utsikt over Indre Havn og Vealøs",
+    "De kaster ingen skygge, så de var lave. De er tegnet som betongdekker",
+    "Marinen hadde planer om et fort på pynten, men det ble aldri bygd",
+    "Øya var stengt område for marinen, med miner, torpedoer og sprengstoff. Mange av skurene kom i 1890-årene, og flere under første og andre verdenskrig"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "Wikipedia, «Østøya» (https://no.wikipedia.org/wiki/%C3%98st%C3%B8ya): hva øya ble brukt til",
+    "Borreminne 2001, s. 38–41, «Citadellet» (https://www.borreminne.com/article/204-citadellet): planene om fort"
+  ],
+  "missing": [
+    "Hva huset ble brukt til i 1964, og når det ble bygd",
+    "Hva flatene var",
+    "Vinduene og dørene. Flyfotoet viser bare taket"
+  ],
+  "basis": "assumed",
+  "colours": "Lys betong, antatt",
+  "buildings": [
+    {
+      "box": [1533, 6219.6, 0.3665, 22.6, 4, 0.55, 0.6],
+      "shape": "flat",
+      "wall": "#a8a498",
+      "roof": "#a9a699",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 10,
+        "roofKind": 10
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [1534.4, 6213, 0.2967, 24.4, 4, 0.55, 0.6],
+      "shape": "flat",
+      "wall": "#a8a498",
+      "roof": "#a9a699",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 10,
+        "roofKind": 10
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [1531.8, 6203.8, 0.1396, 17.4, 4.4, 0.55, 0.6],
+      "shape": "flat",
+      "wall": "#a8a498",
+      "roof": "#a9a699",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 10,
+        "roofKind": 10
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [1551, 6203.8, 0.2618, 8, 3.6, 0.55, 0.6],
+      "shape": "flat",
+      "wall": "#a8a498",
+      "roof": "#a9a699",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 10,
+        "roofKind": 10
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [1521.4, 6209.8],
+        [1548.1, 6220.1],
+        [1544.6, 6229.4],
+        [1517.9, 6219.1]
+      ],
+      [
+        [1521.3, 6203.8],
+        [1550.4, 6212.7],
+        [1547.5, 6222.2],
+        [1518.4, 6213.3]
+      ],
+      [
+        [1520.9, 6197.0],
+        [1544.1, 6200.3],
+        [1542.7, 6210.6],
+        [1519.5, 6207.3]
+      ],
+      [
+        [1545.5, 6197.4],
+        [1559.0, 6201.0],
+        [1556.5, 6210.2],
+        [1543.0, 6206.6]
+      ]
+    ]
+  }
+}

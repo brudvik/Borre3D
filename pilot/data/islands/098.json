@@ -1,0 +1,66 @@
+{
+  "id": "OYENE-098",
+  "title": "Huset i Norddalen",
+  "facts": [
+    "Et hus med lyst tak innerst i dalen mot nord, rett under en bratt bergvegg",
+    "Dalen ender i en smal vik mot Breiangen",
+    "Et torpedolager i fjellet på øya ble sprengt av motstandsmannen Hjalmar Berge 21. januar 1945. 184 stridshoder med nesten 70 tonn sprengstoff gikk i lufta, og vinduer ble knust så langt unna som i Holmestrand",
+    "Åpningen på det fjellageret vendte mot sjøen. Kildene sier ikke hvor på øya det lå",
+    "Øya var stengt område for marinen, med miner, torpedoer og sprengstoff. Mange av skurene kom i 1890-årene, og flere under første og andre verdenskrig"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "Wikipedia, «Østøya» (https://no.wikipedia.org/wiki/%C3%98st%C3%B8ya): hva øya ble brukt til",
+    "Borreminne 2010, s. 36–43, «Viktigere enn Tungtvannsaksjonen» (https://www.borreminne.com/article/419-viktigere-enn-tungtvannsaksjonen): torpedolageret og sprengningen"
+  ],
+  "missing": [
+    "Hva huset ble brukt til i 1964, og når det ble bygd",
+    "Om huset hadde noe med fjellageret å gjøre",
+    "Vinduene og dørene. Flyfotoet viser bare taket"
+  ],
+  "basis": "photo",
+  "colours": "Lys puss. Veggene og fargene er antatt",
+  "buildings": [
+    {
+      "box": [1487.8, 7233.8, -0.2269, 16.6, 9, 3.6, 5],
+      "shape": "gable",
+      "wall": "#d8d1c0",
+      "roof": "#85867f",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 5,
+        "roofKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.14, 1.9, 0.9, 0.8, "#7c766a"],
+          ["T", 0.5, 1.9, 0.9, 0.8, "#7c766a"],
+          ["T", 0.86, 1.9, 0.9, 0.8, "#7c766a"]
+        ],
+        "l-1": [
+          ["T", 0.14, 1.9, 0.9, 0.8, "#7c766a"],
+          ["T", 0.5, 1.9, 0.9, 0.8, "#7c766a"],
+          ["T", 0.86, 1.9, 0.9, 0.8, "#7c766a"]
+        ],
+        "g1": [["L", 0.5, 0.05, 2.6, 2.5, "#4a2722"]],
+        "g-1": [],
+        "trim": "#7c766a"
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [1465, 7180],
+        [1500, 7215],
+        [1500, 7250],
+        [1465, 7250]
+      ]
+    ]
+  }
+}

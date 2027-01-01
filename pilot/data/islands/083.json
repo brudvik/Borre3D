@@ -1,0 +1,112 @@
+{
+  "id": "OYENE-083",
+  "title": "Husene langs veien mot Norddalen",
+  "facts": [
+    "Et lite, lyst hus ved veien, og et langt hus med gress eller mose på taket",
+    "Det lange huset er gravd inn mot bakken, og en mur går langs østsida",
+    "Et firkantet kar eller en ramme sto ved veien mellom dem",
+    "Øya var stengt område for marinen, med miner, torpedoer og sprengstoff. Mange av skurene kom i 1890-årene, og flere under første og andre verdenskrig"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "Wikipedia, «Østøya» (https://no.wikipedia.org/wiki/%C3%98st%C3%B8ya): hva øya ble brukt til"
+  ],
+  "missing": [
+    "Hva huset ble brukt til i 1964, og når det ble bygd",
+    "Vinduene og dørene. Flyfotoet viser bare taket"
+  ],
+  "basis": "photo",
+  "colours": "Hvitt treverk og grå betong med grønt tak. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [1441.8, 6734.8, 1.501, 8.6, 7, 2.8, 4],
+      "shape": "gable",
+      "wall": "#e9e5d8",
+      "roof": "#85867f",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "roofKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [["L", 0.5, 0.05, 2.2, 2.3, "#4a2722"]],
+        "l-1": [["T", 0.5, 1.9, 0.9, 0.8, "#7c766a"]],
+        "g1": [],
+        "g-1": [],
+        "trim": "#7c766a"
+      }
+    },
+    {
+      "box": [1448.6, 6684.2, 1.501, 21.6, 9.4, 2.7, 3.3],
+      "shape": "gable",
+      "wall": "#a5a093",
+      "roof": "#464b3b",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 10,
+        "roofKind": 10,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.14, 1.6, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.86, 1.6, 0.9, 0.8, "#e2ddd0"],
+          ["L", 0.5, 0.05, 2.2, 2.3, "#4a2722"]
+        ],
+        "l-1": [
+          ["T", 0.14, 1.6, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.5, 1.6, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.86, 1.6, 0.9, 0.8, "#e2ddd0"]
+        ],
+        "g1": [],
+        "g-1": [],
+        "trim": "#e2ddd0"
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [1447.8, 6727.1],
+        [1448.8, 6741.6],
+        [1435.8, 6742.5],
+        [1434.8, 6728.0]
+      ],
+      [
+        [1455.3, 6669.9],
+        [1457.2, 6697.4],
+        [1441.9, 6698.5],
+        [1440.0, 6671.0]
+      ]
+    ],
+    "fences": [
+      [
+        [
+          [1459.2, 6690],
+          [1456.6, 6672]
+        ],
+        "masonry",
+        1.8
+      ],
+      [
+        [
+          [1448.4, 6716.4],
+          [1454.4, 6716.4],
+          [1454.4, 6712.4],
+          [1448.4, 6712.4],
+          [1448.4, 6716.4]
+        ],
+        "boards",
+        0.8
+      ]
+    ]
+  }
+}

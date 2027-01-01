@@ -1,0 +1,68 @@
+{
+  "id": "OYENE-101",
+  "title": "Det vestre huset på toppen",
+  "facts": [
+    "Et hus på tjueåtte meter med grått tak i lange striper. Skyggen er bred, så det var høyere enn naboene",
+    "En grop eller grøft går fra huset og ned mot sørvest",
+    "Øya var stengt område for marinen, med miner, torpedoer og sprengstoff. Mange av skurene kom i 1890-årene, og flere under første og andre verdenskrig"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "Wikipedia, «Østøya» (https://no.wikipedia.org/wiki/%C3%98st%C3%B8ya): hva øya ble brukt til"
+  ],
+  "missing": [
+    "Hva huset ble brukt til i 1964, og når det ble bygd",
+    "Vinduene og dørene. Flyfotoet viser bare taket"
+  ],
+  "basis": "photo",
+  "colours": "Grått treverk og grått tak. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [1675, 6968.6, 0.8727, 27, 17, 4.6, 7],
+      "shape": "gable",
+      "wall": "#a9a39b",
+      "roof": "#72736d",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "roofKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.14, 2.2, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.284, 2.2, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.428, 2.2, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.572, 2.2, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.716, 2.2, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.86, 2.2, 0.9, 0.8, "#e2ddd0"]
+        ],
+        "l-1": [
+          ["T", 0.14, 2.2, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.284, 2.2, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.428, 2.2, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.572, 2.2, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.716, 2.2, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.86, 2.2, 0.9, 0.8, "#e2ddd0"]
+        ],
+        "g1": [],
+        "g-1": [["L", 0.5, 0.05, 2.6, 2.5, "#4a2722"]],
+        "trim": "#e2ddd0"
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [1673.2, 6948.6],
+        [1694.4, 6973.8],
+        [1676.8, 6988.6],
+        [1655.6, 6963.4]
+      ]
+    ]
+  }
+}
