@@ -1,0 +1,67 @@
+{
+  "id": "OYENE-097",
+  "title": "Det stripete huset vest på plassen",
+  "facts": [
+    "Et hus med grått tak i lange striper, som plater eller bord, på tvers av resten",
+    "Seks hus står i ring rundt en åpen plass på rundt sytti meter. Det er det tetteste anlegget på øya",
+    "Etter krigen kokte marinen sprengstoff ut av gamle miner på øya, og fra 1953 til 1966 var landets første froskemannsskole her. Hvor på øya det var, går ikke fram av kildene",
+    "Øya var stengt område for marinen, med miner, torpedoer og sprengstoff. Mange av skurene kom i 1890-årene, og flere under første og andre verdenskrig"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "Wikipedia, «Østøya» (https://no.wikipedia.org/wiki/%C3%98st%C3%B8ya): hva øya ble brukt til",
+    "Hortenleksikon, «Sjøforsvarets Minevesen» (https://hortenleksikon.min-sky.org/artikkel/sjoeforsvarets-minevesen): minevesenet"
+  ],
+  "missing": [
+    "Hva huset ble brukt til i 1964, og når det ble bygd",
+    "Vinduene og dørene. Flyfotoet viser bare taket"
+  ],
+  "basis": "photo",
+  "colours": "Grått treverk og grått tak. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [1478.8, 6431.6, -1.117, 19, 12.4, 3.6, 5],
+      "shape": "gable",
+      "wall": "#a9a39b",
+      "roof": "#72736d",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "roofKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.14, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.38, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.62, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.86, 1.9, 0.9, 0.8, "#e2ddd0"]
+        ],
+        "l-1": [
+          ["T", 0.14, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.38, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.62, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.86, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["L", 0.5, 0.05, 2.2, 2.3, "#4a2722"]
+        ],
+        "g1": [["L", 0.5, 0.05, 2.6, 2.5, "#4a2722"]],
+        "g-1": [],
+        "trim": "#e2ddd0"
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [1465.1, 6438.8],
+        [1476.0, 6416.3],
+        [1492.5, 6424.4],
+        [1481.6, 6446.9]
+      ]
+    ]
+  }
+}
