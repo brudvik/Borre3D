@@ -1,0 +1,68 @@
+{
+  "id": "SKOPPUM-142",
+  "title": "Hus vest for jernbanen ved Rygland",
+  "facts": [
+    "Hus med lyst, lavt tak i skogkanten vest for jernbanen. Bak huset er det en lang, lys kant i vinkel, trolig en mur rundt en planert tomt",
+    "Kjerreveien dit går gjennom den smale undergangen under jernbanen. Det er en antakelse, for veien synes bare i stykker mellom trærne",
+    "Målt opp på et loddrett flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Hvem som bodde der i 1964", "Når huset ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "basis": "map",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Nykirkeveien 383",
+  "property": "38/5",
+  "buildings": [
+    {
+      "box": [-2641.7, 1889.1, 2.14, 12, 8.4, 2.8, 4.5],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#c9c5bb",
+      "isOld": false,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [
+          [0.2, 0, "brick"],
+          [-3.4, 0.6, "brick"]
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 1.2, 1.5, 1.2],
+          ["F", 0.5, 1.2, 1.5, 1.2],
+          ["D", 0.83, 0.4, 0.95, 2.05, "#8a5a3a"]
+        ],
+        "l-1": [
+          ["F", 0.17, 1.2, 1.5, 1.2],
+          ["F", 0.83, 1.2, 1.5, 1.2]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.5, 1.2],
+          ["F", 0.7, 1.2, 1.5, 1.2]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1.5, 1.2],
+          ["F", 0.72, 1.2, 1.5, 1.2]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [-2656.7, 1907.1],
+          [-2643.7, 1913.3],
+          [-2638.8, 1909.2]
+        ],
+        "masonry",
+        0.7
+      ]
+    ]
+  }
+}
