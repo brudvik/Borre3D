@@ -1,0 +1,146 @@
+{
+  "id": "ADAL-020",
+  "title": "Stort hvitt hus øst for Fagerlund",
+  "facts": [
+    "Stort hvitt hus med to piper og en lav fløy, ute på jordet øst for Raveien. Et langt rødt uthus står på andre siden av et lite, rundt vann",
+    "Husene er målt opp på loddrette flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+  ],
+  "sources": ["Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage"],
+  "missing": ["Hvem som bodde der i 1964", "Når husene ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "basis": "map",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "buildings": [
+    {
+      "box": [-812.6, -1333, 1.6, 19.8, 10.8, 3.4, 7.3],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#9a9690",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [
+          [5, 0, "brick"],
+          [-5, 0, "brick"]
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.1, 1.2, 1.15, 1.25],
+          ["F", 0.28, 1.2, 1.15, 1.25],
+          ["F", 0.72, 1.2, 1.15, 1.25],
+          ["F", 0.9, 1.2, 1.15, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.1, 1.2, 0.95, 1.25],
+          ["F", 0.3, 1.2, 0.95, 1.25],
+          ["F", 0.5, 1.2, 0.95, 1.25],
+          ["F", 0.9, 1.2, 0.95, 1.25],
+          ["D", 0.7, 0.4, 0.95, 2.05, "#6a4a35"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 0.95, 1.25],
+          ["F", 0.7, 1.2, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 0.95, 1.25],
+          ["F", 0.72, 1.2, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-800.4, -1339.6, 0.08, 11, 5.6, 2.7, 4.5],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#a9a6a0",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.37, 0.05, 1, 2.05, "#8b8a84"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-799.5, -1362.4, -0.05, 6.6, 4.6, 2.4, 3.9],
+      "shape": "gable",
+      "wall": "#8a3436",
+      "roof": "#93604c",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.61, 0.05, 1, 2.05, "#6c2b2e"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-761, -1369, 1.75, 18, 10.4, 4.2, 8.0],
+      "shape": "gable",
+      "wall": "#8a3436",
+      "roof": "#9c8f88",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.34, 0.1, 3.2, 3.2, "#6c2b2e"],
+          ["L", 0.71, 0.1, 2.8, 2.9, "#6c2b2e"]
+        ],
+        "l-1": [
+          ["L", 0.58, 0.1, 3.2, 3.2, "#6c2b2e"],
+          ["k", 0.1, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.2, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.85, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ],
+        "g1": [
+          ["k", 0.5, 5.5, 0.8, 1, "#e6e2d6"],
+          ["L", 0.5, 0.1, 2.8, 2.9, "#6c2b2e"]
+        ],
+        "g-1": [
+          ["k", 0.5, 5.5, 0.8, 1, "#e6e2d6"],
+          ["k", 0.25, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.75, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", -826, -1346, 11],
+      ["broadleaf", -833, -1318, 9],
+      ["bush", -774, -1352, 3]
+    ]
+  },
+  "replaces": [
+    [-812.7, -1332],
+    [-800.5, -1339],
+    [-799.5, -1361.5],
+    [-761, -1368]
+  ]
+}
