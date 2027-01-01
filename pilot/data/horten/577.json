@@ -1,0 +1,117 @@
+{
+  "id": "HORTEN-577",
+  "title": "Parkveien 4A, hvitt hus med verandaer",
+  "facts": [
+    "Hvitt trehus med rødt, halvvalmet tak, toetasjes front og et mørkt verandatak mot hagen",
+    "En lang klessnor med vask hang fra huset og ut i hagen da fotoet ble tatt",
+    "Ved veien står en hvit garasje med flatt tak",
+    "Målt i fotoene er huset omtrent 9,0 x 6,7 m, og mønet ligger 7,9 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002487",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Parkveien 4A",
+  "property": "19/37",
+  "buildings": [
+    {
+      "box": [1389.5, 2075.7, 1.059, 9.0, 6.7, 3.97, 7.92],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#715e5d",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0.34, 0.0, "dark"]],
+        "wings": [
+          {
+            "from": 0.41,
+            "to": 4.42,
+            "out": 0.5,
+            "eave": 5.09,
+            "ridge": 7.9,
+            "shape": "gable",
+            "halfHip": 0.5,
+            "features": [
+              ["G", 0.5, 3.7, 1.61, 1.18],
+              ["G", 0.49, 1.06, 1.61, 1.1]
+            ]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -4.22,
+            "to": 0.68,
+            "out": 1.7,
+            "high": 3.25,
+            "low": 2.05,
+            "features": [
+              ["G", 0.3, 0.55, 1.3, 1.2],
+              ["T", 0.75, 0.55, 1, 1.2]
+            ]
+          }
+        ],
+        "halfHip": 0.35,
+        "plinthColour": "#8d8880"
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g-1": [
+          ["F", 0.392, 3.62, 1.25, 1.5],
+          ["F", 0.878, 3.95, 1.25, 1.5],
+          ["F", 0.407, 0.73, 1.25, 1.5],
+          ["F", 0.889, 1.18, 1.25, 1.5]
+        ],
+        "g1": [
+          ["F", 0.608, 3.62, 1.25, 1.5],
+          ["F", 0.122, 3.95, 1.25, 1.5],
+          ["F", 0.593, 0.73, 1.25, 1.5],
+          ["F", 0.111, 1.18, 1.25, 1.5]
+        ]
+      }
+    },
+    {
+      "box": [1368.0, 2095.3, -0.512, 5.4, 3.2, 2.2, 2.4],
+      "shape": "flat",
+      "wall": "#e9e6db",
+      "roof": "#8d9096",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {
+        "g1": [["G2", 0.5, 0.1, 2.2, 1.9]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1387.8, 2094.8, 7],
+      ["appleInBloom", 1393.7, 2082.9, 6],
+      ["appleInBloom", 1368.8, 2106.9, 5],
+      ["broadleaf", 1396.0, 2061.2, 5],
+      ["broadleaf", 1400.7, 2062.3, 6],
+      ["broadleaf", 1393.5, 2055.8, 5],
+      ["broadleaf", 1404.8, 2064.5, 6]
+    ],
+    "clear": [
+      [
+        [1372.5, 2058.7],
+        [1406.5, 2058.7],
+        [1406.5, 2092.7],
+        [1372.5, 2092.7]
+      ]
+    ]
+  },
+  "replaces": [[1387.8, 2076.0]]
+}
