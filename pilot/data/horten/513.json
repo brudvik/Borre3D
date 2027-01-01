@@ -1,0 +1,95 @@
+{
+  "id": "HORTEN-513",
+  "title": "Halvdan Svartes gate 49, kremgult hus med rosa tak",
+  "facts": [
+    "Kremgult hus med rosa tegltak, rød grunnmur og en terrasse på gavlen",
+    "Langs veien går det en lav hekk og et gjerde",
+    "Målt i fotoene er huset omtrent 9,8 x 8,5 m, og mønet ligger 6,7 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002493",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Halvdan Svartes gate 49",
+  "property": "20/287",
+  "buildings": [
+    {
+      "box": [1001.4, 1937.2, 1.213, 9.8, 8.5, 3.84, 6.72],
+      "shape": "gable",
+      "wall": "#d0c4a6",
+      "roof": "#b89a8b",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-0.76, 0.0, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "back": true,
+            "from": -2.64,
+            "to": 1.56,
+            "out": 1.5,
+            "high": 0.9,
+            "low": 0.9,
+            "roof": "deck",
+            "features": []
+          }
+        ],
+        "plinthColour": "#8e4a44"
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.205, 1.36, 1.96, 1.15],
+          ["F", 0.559, 1.5, 1.31, 0.99],
+          ["F", 0.782, 1.41, 1.27, 1.04],
+          ["K", 0.238, -0.12, 1.03, 0.21],
+          ["K", 0.739, -0.16, 1.03, 0.21]
+        ],
+        "l-1": [
+          ["G", 0.795, 1.36, 1.96, 1.15],
+          ["F", 0.441, 1.5, 1.31, 0.99],
+          ["F", 0.218, 1.41, 1.27, 1.04],
+          ["K", 0.762, -0.12, 1.03, 0.21],
+          ["K", 0.261, -0.16, 1.03, 0.21]
+        ],
+        "g-1": [
+          ["F", 0.434, 3.61, 1.75, 1.98],
+          ["D", 0.791, 0.71, 1.52, 2.16]
+        ],
+        "g1": [["F", 0.566, 3.61, 1.75, 1.98]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 975.3, 1956.5, 6],
+      ["broadleaf", 991.7, 1930.5, 3.5]
+    ],
+    "clear": [
+      [
+        [984.4, 1920.2],
+        [1018.4, 1920.2],
+        [1018.4, 1954.2],
+        [984.4, 1954.2]
+      ]
+    ],
+    "hedges": [
+      [
+        [
+          [1006.8, 1917.0],
+          [1012.9, 1933.2]
+        ],
+        0.9,
+        0.9
+      ]
+    ]
+  },
+  "replaces": [[1001.3, 1937.4]]
+}
