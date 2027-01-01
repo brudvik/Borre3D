@@ -1,0 +1,71 @@
+{
+  "id": "HORTEN-542",
+  "title": "Parkveien 11, huset som ble bygd i 1960",
+  "from": "1960",
+  "facts": [
+    "På fotoet fra 1960 er huset under bygging: gule plater på veggene, papp på taket og stillas ved gavlen",
+    "I flyfotoet fra 1964 er det ferdig, med et bredt, lyst og flatt skrånende tak",
+    "Målt i fotoene er huset omtrent 10,7 x 14,2 m, og mønet ligger 4,1 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002488",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvilken farge huset fikk da det var ferdig. Hvitt er antatt",
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Parkveien 11",
+  "property": "19/217",
+  "buildings": [
+    {
+      "box": [1285.0, 1983.0, 1.067, 10.7, 14.2, 2.33, 4.07],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#c3c0b4",
+      "parts": {
+        "plinth": 0.5,
+        "plinthColour": "#8d8880",
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.178, 0.96, 1.83, 1.48],
+          ["D", 0.338, 0.35, 0.95, 1.95],
+          ["F", 0.705, 1.01, 0.92, 0.69],
+          ["F", 0.858, 1.12, 0.76, 0.74]
+        ],
+        "l-1": [
+          ["G", 0.822, 0.96, 1.83, 1.48],
+          ["F", 0.295, 1.01, 0.92, 0.69],
+          ["F", 0.142, 1.12, 0.76, 0.74]
+        ],
+        "g-1": [["G", 0.487, -0.03, 2.85, 1.74]],
+        "g1": [["G", 0.513, -0.03, 2.85, 1.74]]
+      }
+    }
+  ],
+  "garden": {
+    "isNew": true,
+    "trees": [
+      ["broadleaf", 1267.0, 2015.1, 6],
+      ["appleInBloom", 1261.9, 2003.1, 5],
+      ["appleInBloom", 1275.9, 1978.7, 4],
+      ["appleInBloom", 1292.3, 1992.0, 5]
+    ],
+    "clear": [
+      [
+        [1268.0, 1966.0],
+        [1302.0, 1966.0],
+        [1302.0, 2000.0],
+        [1268.0, 2000.0]
+      ]
+    ]
+  },
+  "replaces": [[1284.7, 1983.1]]
+}
