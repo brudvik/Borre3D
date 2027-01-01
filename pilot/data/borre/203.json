@@ -1,0 +1,146 @@
+{
+  "id": "BORRE-203",
+  "title": "Det hvite huset vest for veien på Vold, Borreveien 129",
+  "facts": [
+    "Det hvite huset vest for Borreveien har halvvalmet tak med rød tegl og to hvite piper. I sørgavlen er det et karnapp med fire vinduer og eget tegltak, og to vinduer over",
+    "På vestsiden er det en lavere del med mørkt tak",
+    "Hvite bordgjerder går langs veien og på nordsiden. Ved innkjørselen stod det en transformator på stolper, og der stod det en parkert bil i 1960",
+    "Borreminne 2015 forteller om «Borgen» på andre siden av veien, med et stort kirsebærtre og kalkuner. Vi tror det var her",
+    "I dag har huset adressen Borreveien 129"
+  ],
+  "sources": [
+    "Widerøes fargebilde nr. 002607 fra 19. juli 1960, i det fri, Nasjonalbiblioteket",
+    "Widerøes skråfoto nr. 115425 fra 20. juli 1963, i det fri, Nasjonalbiblioteket",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Borreminne 2015, s. 54–58: «Oppvekst på Vold i 60-årene» (borreminne.com/article/403)",
+    "Kartverkets adresseregister og dagens kart: plass og adresse"
+  ],
+  "missing": [
+    "Om dette var «Borgen»",
+    "Når huset ble bygd",
+    "Nord- og vestsiden sees ikke på bildene. Vinduer og dør der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Hvitt med rødt tegltak og hvite piper, som på fargefotoet fra 1960",
+  "address": "Borreveien 129",
+  "property": "18/8",
+  "buildings": [
+    {
+      "box": [354.2, 391.4, -1.398, 11, 9.2, 4.85, 8.8],
+      "shape": "gable",
+      "wall": "#e6e3d8",
+      "roof": "#8c5244",
+      "base": 28.4,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.35,
+        "chimneys": [
+          [-1.5, 0, "white"],
+          [1.9, 0, "white"]
+        ],
+        "halfHip": 0.45,
+        "wallKind": 2,
+        "annexes": [
+          {
+            "face": "g",
+            "from": -2.1,
+            "to": 2,
+            "out": 1.3,
+            "high": 3.1,
+            "low": 2.75,
+            "wall": "#ebe9e0",
+            "features": [
+              ["F", 0.14, 0.95, 0.8, 1.4],
+              ["F", 0.38, 0.95, 0.8, 1.4],
+              ["F", 0.62, 0.95, 0.8, 1.4],
+              ["F", 0.86, 0.95, 0.8, 1.4]
+            ]
+          },
+          {
+            "face": "l",
+            "from": -3.4,
+            "to": 3.2,
+            "out": 2.8,
+            "high": 5.6,
+            "low": 3.4,
+            "wall": "#e6e3d8",
+            "roofColour": "#5b5152",
+            "features": [
+              ["D", 0.3, 0.4, 0.95, 2, "#6b5a48"],
+              ["F", 0.7, 1.3, 1, 1.2]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "g1": [
+          ["T", 0.285, 4.5, 0.9, 1.5],
+          ["T", 0.72, 4.5, 0.9, 1.5]
+        ],
+        "l-1": [
+          ["T", 0.13, 1.55, 1, 1.55],
+          ["T", 0.42, 1.55, 1, 1.55],
+          ["T", 0.72, 1.55, 1, 1.55]
+        ],
+        "g-1": [
+          ["T", 0.285, 4.5, 0.9, 1.5],
+          ["T", 0.72, 4.5, 0.9, 1.5],
+          ["T", 0.3, 1.5, 1, 1.5],
+          ["T", 0.7, 1.5, 1, 1.5]
+        ],
+        "l1": [["T", 0.1, 1.5, 0.9, 1.4]]
+      }
+    },
+    {
+      "box": [351, 368.9, 0.2, 4.6, 2.8, 2, 3],
+      "shape": "gable",
+      "wall": "#e2dfd2",
+      "roof": "#6a6764",
+      "base": 28.3,
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.05,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["D", 0.3, 0.05, 0.8, 1.75, "#d5d6d0"]],
+        "g1": [],
+        "g-1": [],
+        "l-1": []
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [382.8, 381.5],
+          [383.4, 395],
+          [385, 407]
+        ],
+        "boards",
+        1.1
+      ],
+      [
+        [
+          [351.5, 404.6],
+          [368, 405.8],
+          [385, 407]
+        ],
+        "boards",
+        1.1
+      ],
+      [
+        [
+          [344, 372.6],
+          [362, 373.2],
+          [378, 376]
+        ],
+        "grey",
+        0.9
+      ]
+    ],
+    "trees": [],
+    "bushes": [["blossom", 369.5, 398.6, 4.6]]
+  }
+}
