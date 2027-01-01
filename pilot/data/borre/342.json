@@ -1,0 +1,63 @@
+{
+  "id": "BORRE-342",
+  "title": "Askeveien 5A",
+  "facts": [
+    "Lavt hus i én etasje med slakt tak, omtrent 12 × 9 m, med pipe midt på mønet",
+    "Huset er ett av tolv på det lille boligfeltet Askeveien og Tyriveien på Langgrunn. Mellom dem var det skog og tomme tomter i 1964",
+    "Tomta rundt er ikke ferdig opparbeidet på flyfotoet: bar jord og kratt, og bare et hjulspor inn fra veien",
+    "Huset må derfor ha vært ganske nytt i 1964. Nabohuset i sør er kommet senere"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Kartverkets adresseregister, høydedata og dagens kart: adresse, plass og høyde",
+    "Hortenleksikon, «Askeveien», Jan Ingar Hansen, https://hortenleksikon.min-sky.org/artikkel/askeveien"
+  ],
+  "missing": [
+    "Når huset ble bygd, og hvem som bodde her i 1964",
+    "Når tomta ble ferdig",
+    "Vegger, farger, dører og vinduer er antatt. Ingen skråfoto vi har funnet viser huset"
+  ],
+  "basis": "map",
+  "colours": "Fargene på veggene er antatt. Takene er tegnet grå, siden flyfotoet er i svart-hvitt",
+  "address": "Askeveien 5A",
+  "property": "19/239",
+  "buildings": [
+    {
+      "box": [593.3, 879.7, 1.335, 11.9, 8.9, 3.6, 5.7],
+      "shape": "gable",
+      "wall": "#c6c6bf",
+      "roof": "#a29e96",
+      "base": 30.16,
+      "parts": {
+        "plinth": 0.55,
+        "plinthColour": "#b3aea4",
+        "chimneys": [[0.2, -0.3, "brick"]]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.15, 1.4, 1.15, 1.3],
+          ["D", 0.5, 0.55, 0.95, 2.05],
+          ["F", 0.85, 1.4, 1.15, 1.3]
+        ],
+        "l-1": [
+          ["G", 0.25, 1.4, 2.2, 1.35],
+          ["F", 0.55, 1.4, 1.15, 1.3],
+          ["F", 0.82, 1.4, 1.15, 1.3],
+          ["K", 0.15, 0.12, 0.8, 0.4],
+          ["K", 0.5, 0.12, 0.8, 0.4]
+        ],
+        "g1": [
+          ["F", 0.27, 1.4, 1.15, 1.3],
+          ["F", 0.73, 1.4, 1.15, 1.3]
+        ],
+        "g-1": [
+          ["F", 0.27, 1.4, 1.15, 1.3],
+          ["F", 0.73, 1.4, 1.15, 1.3]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "isNew": true
+  }
+}
