@@ -19,6 +19,8 @@ export const STONE = {
   concrete: 10,
   /** One piece of granite with flat sides: a slab or a step. */
   granite: 11,
+  /** The same, but cut so lately that nothing grows on it, or washed by running water. */
+  freshGranite: 11.3,
   /** A round stone: a boulder, or one of the stones in a wall. */
   boulder: 12,
 };
@@ -60,6 +62,7 @@ export const MASONRY_GLSL = `
     vec2 q = vec2(dot(P, T), dot(P, B));
     float pixel = max(length(fwidth(q)) * .7, .0005);
     float near = 1. - smoothstep(12., 45., d);
+    bool isFresh = k > 11.2 && k < 11.5;
     // steps and slabs are single stones, seen from above
     if (flat_ && k < 9.5) k = 11.;
     float joint = 0.;
@@ -134,19 +137,22 @@ export const MASONRY_GLSL = `
     else {
       float own = texture2D(noiseMap, P.xz * .37).g;
       c = granite(c, q + own, near);
-      vec2 rocky = vec2(texture2D(noiseMap, q * .8).g, texture2D(noiseMap, q * .8 + .37).g) - .5;
-      tilt += (T * rocky.x + B * rocky.y) * .38 * near;
+      // a stone that is cut flat has only the small marks of the chisel
+      float marks = isFresh ? 5. : .8;
+      vec2 rocky = vec2(texture2D(noiseMap, q * marks).g, texture2D(noiseMap, q * marks + .37).g) - .5;
+      tilt += (T * rocky.x + B * rocky.y) * (isFresh ? .16 : .38) * near;
     }
     // moss grows in the joints, on the side away from the sun and where it is damp
     if (k > 11.5) q = P.xz + P.y * vec2(.7, .5); // goes on around the edges of a round stone
     float damp = texture2D(noiseMap, q * .29 + .5).r;
     float moss = smoothstep(.50, .80, damp * .55 + north * .30 + joint * .34 + smoothstep(.2, .8, up) * .10);
     if (k > 9.5 && k < 10.5) moss *= .4;
+    if (isFresh) moss *= .12;
     c = mix(c, vec3(.066, .082, .026) * (.6 + .9 * texture2D(noiseMap, q * 2.9).g), moss * .62 * step(1., P.y));
     // lichen makes grey spots in the light, and yellow ones near the sea
     float dry = (1. - .75 * north) * (1. - joint) * smoothstep(1., 1.5, P.y);
     float spot = texture2D(noiseMap, q * .93 + .1).g * .62 + texture2D(noiseMap, q * .17 + .3).r * .38;
-    float lichen = smoothstep(.70, .77, spot) * dry * (k > 9.5 && k < 10.5 ? .45 : 1.);
+    float lichen = smoothstep(.70, .77, spot) * dry * (isFresh ? 0. : k > 9.5 && k < 10.5 ? .45 : 1.);
     float yellow = smoothstep(.55, .7, texture2D(noiseMap, q * .41).r) * (1. - smoothstep(2.6, 4.5, P.y));
     c = mix(c, mix(vec3(.33, .34, .28), vec3(.46, .25, .035), yellow), lichen * .58);
     // stone drinks the rain, and dries first where it bulges

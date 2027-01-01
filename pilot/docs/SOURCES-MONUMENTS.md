@@ -7,22 +7,22 @@ Hansen. SH is «[Skulptur i Horten](https://www-bib.hive.no/tekster/horten-borre
 that Gjengangeren published in 1978, with a photo of each sculpture. Høgskolen i Vestfold put it on the web in 1999, and
 the address is in a footnote in Borreminne 2014, p. 27. The figures are shaped in Blender after the photographs, as told in [DATA.md](DATA.md#sculptures).
 
-| Number             | Monument                                  | Looks from                    | Place from                           | Assumed                                |
-| ------------------ | ----------------------------------------- | ----------------------------- | ------------------------------------ | -------------------------------------- |
-| HORTEN-032         | «Appell», the fallen of the town, O. Hilt | Two postcards by Mittet       | The postcards and the aerial photo   | The back, the flowers, the wreath      |
-| HORTEN-063         | The fountain on Torget, C. E. Paulsen     | No words known                | Three postcards and the aerial photo | The face of the bear, the fourth child |
-| HORTEN-387         | Leif Welding Olsen, C. E. Paulsen         | Postcards by Mittet, SH 1978  | Aerial photo of 18 May 1964          | The back, the bed, the wreath          |
-| HORTEN-388         | Oscar Wisting with his dog, Paulsen       | Two postcards                 | His shadow in the same photo         | The back, the size, the wreath         |
-| HORTEN-389         | «Knelende hjort», Ørnulf Bast             | A negative by Mittet, SH 1978 | The trees, a gate and the aerial     | The colours                            |
-| HORTEN-390         | «Fole», Arne Durban                       | SH 1978, a newer photo in HL  | The aerial, but not which spot on it | Its direction, the signs, playthings   |
-| HORTEN-391         | «Piken med fisken», Arne Durban           | SH 1978 and a photo in HL     | A pale place in the aerial           | The frock, the size, the exact place   |
-| HORTEN-392         | Apenesbautaen, Sigurd Nome                | Five photos, T. Hoff          | The houses behind it, and the aerial | The back, the bed in 1964, the wreath  |
-| HORTEN-393         | Lykkebrønnen, 1919                        | Colour photo, HL              | The aerial of 1964 and W 002408      | The back, the frock, the running water |
-| HORTEN-482         | «Piken med frosken», Arne Durban          | GJ 28 July 1958               | W 002511, in colour                  | Her direction, the size, the flowers   |
-| HORTEN-483         | «Drikkende gutt», Per Palle Storm         | GJ 18 Dec. 1958, SH 1978      | The aerials of 1964 and 1986         | The back, the clothes, the exact place |
-| BORRE-012          | The fallen of Borre, E. Hesselberg        | Photos of 2021, Commons       | Aerial photo of 18 May 1964          | The back, the colour of the letters    |
-| BORRE-329          | The painter Per Deberitz, 1946            | Photos of 2021, Commons       | Both photos, and the aerial of 1964  | The back, the thickness, the bronze    |
-| AASGAARDSTRAND-402 | The fallen seamen, C. E. Paulsen          | TB 22 July 1950, later photos | Aerial of 1960 and W 002655          | The back, the third line, the wreath   |
+| Number             | Monument                                  | Looks from                    | Place from                                            | Assumed                                |
+| ------------------ | ----------------------------------------- | ----------------------------- | ----------------------------------------------------- | -------------------------------------- |
+| HORTEN-032         | «Appell», the fallen of the town, O. Hilt | Two postcards by Mittet       | The postcards and the aerial photo                    | The back, the flowers, the wreath      |
+| HORTEN-063         | The fountain on Torget, C. E. Paulsen     | No words known                | Three postcards, the photo in SH and the aerial photo | The face of the bear, the fourth child |
+| HORTEN-387         | Leif Welding Olsen, C. E. Paulsen         | Postcards by Mittet, SH 1978  | Aerial photo of 18 May 1964                           | The back, the bed, the wreath          |
+| HORTEN-388         | Oscar Wisting with his dog, Paulsen       | Two postcards                 | His shadow in the same photo                          | The back, the size, the wreath         |
+| HORTEN-389         | «Knelende hjort», Ørnulf Bast             | A negative by Mittet, SH 1978 | The trees, a gate and the aerial                      | The colours                            |
+| HORTEN-390         | «Fole», Arne Durban                       | SH 1978, a newer photo in HL  | The aerial, but not which spot on it                  | Its direction, the signs, playthings   |
+| HORTEN-391         | «Piken med fisken», Arne Durban           | SH 1978 and a photo in HL     | A pale place in the aerial                            | The frock, the size, the exact place   |
+| HORTEN-392         | Apenesbautaen, Sigurd Nome                | Five photos, T. Hoff          | The houses behind it, and the aerial                  | The back, the bed in 1964, the wreath  |
+| HORTEN-393         | Lykkebrønnen, 1919                        | Colour photo, HL              | The aerial of 1964 and W 002408                       | The back, the frock, the running water |
+| HORTEN-482         | «Piken med frosken», Arne Durban          | GJ 28 July 1958               | W 002511, in colour                                   | Her direction, the size, the flowers   |
+| HORTEN-483         | «Drikkende gutt», Per Palle Storm         | GJ 18 Dec. 1958, SH 1978      | The aerials of 1964 and 1986                          | The back, the clothes, the exact place |
+| BORRE-012          | The fallen of Borre, E. Hesselberg        | Photos of 2021, Commons       | Aerial photo of 18 May 1964                           | The back, the colour of the letters    |
+| BORRE-329          | The painter Per Deberitz, 1946            | Photos of 2021, Commons       | Both photos, and the aerial of 1964                   | The back, the thickness, the bronze    |
+| AASGAARDSTRAND-402 | The fallen seamen, C. E. Paulsen          | TB 22 July 1950, later photos | Aerial of 1960 and W 002655                           | The back, the third line, the wreath   |
 
 ## The wreaths
 
@@ -54,8 +54,17 @@ the wreaths looked like, and where they lay, is assumed.
   [another with the savings bank](https://www.nb.no/items/f41f1db10c6e993effefe08b2c24d8e6) and
   [one in colour by Normann](https://www.nb.no/items/322e038b8fa94f19523bd6366e3bb7b9). The pillar is 64 cm wide, measured
   against the basin; it was 84 cm in the model before.
+- **The children** each sit in their own way. The postcard from Mittet and a winter photo in HL
+  ([J. I. Hansen](https://hortenleksikon.min-sky.org/bilde/81908211-34ca-43f2-836b-32427d5616b5)) show the same two beside
+  each other: one with a hand at the ear and one that leans out. The photo in
+  [SH](https://www-bib.hive.no/tekster/horten-borre/skulptur/fontene.html) shows the one with both arms up to the left of
+  the first. They are unclothed in reality, and have a plain bathing suit here.
+- **The basin and the slabs** follow the postcard from Mittet: a foot, a rough wall that leans inwards between two dark
+  grooves, a rim with rounded edges, pale joints, and an octagon of slabs with a border.
+- **The long story** of the 13 sketches, the quarrel about the place and the jet that never became large is from SH.
 - **The date and the giver** are from HL, «[Fontenen på Torvet](https://hortenleksikon.min-sky.org/artikkel/fontenen-paa-torvet)».
-- **Assumed:** the bear's face and forelegs, which are partly hidden, and that the four children are alike.
+- **Assumed:** the bear's face and forelegs, which are partly hidden, the fourth child, and the number of stones in the
+  basin (15, from the angle between the joints on the postcard).
 
 ## HORTEN-387, Leif Welding Olsen
 

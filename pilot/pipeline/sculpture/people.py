@@ -121,6 +121,14 @@ def hand(clay, at, turn, length=.185, bend=0., side=1, spread=.2):
     return p
 
 
+def aim_hand(fingers, palm, side):
+    """The turn of a hand from the directions that the fingers and the palm point. ``side`` as in ``hand``."""
+    fingers = np.array(fingers, float) / np.linalg.norm(fingers)
+    palm = np.array(palm, float) - fingers * (fingers @ palm)
+    across = -side * palm / np.linalg.norm(palm)
+    return np.stack([across, -fingers, np.cross(across, -fingers)], 1)
+
+
 def boot(clay, at, turn, length=.3, high=.12, blunt=1.):
     """A boot on the ground at ``at``, which points forward. ``at`` is under the ankle."""
     p = Part(clay, at, turn, length)

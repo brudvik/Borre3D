@@ -2,23 +2,29 @@
   "id": "HORTEN-063",
   "title": "Fontenen på Torget",
   "facts": [
-    "Billedhuggeren Carl E. Paulsen laget fontenen. Den ble avduket 5. desember 1954, og var en gave fra Horten Gjensidige Brannassuranseforening",
-    "På toppen ligger en bjørneunge på ryggen og balanserer en ball på føttene. Vannet spruter opp av ballen",
-    "Rundt søylen sitter fire leende barn på hver sin hylle, og under dem renner vannet ned i kummen",
-    "Figurene er av bronse, søylen av mørk stein og kummen av granitt",
+    "Billedhuggeren Carl E. Paulsen laget fontenen. Den ble avduket 5. desember 1954, og var en gave til kommunen fra Horten Gjensidige Brannassuranseforening, som fylte 50 år",
+    "Alt i 1945 kom det forslag i styret om å legge av penger til et jubileumsfond. Noen år senere kom ideen om en fontene",
+    "Formannskapet var uenig om hvordan den skulle se ut. Paulsen spurte hvor mange medlemmer det hadde, fikk svaret 13, og kom tilbake med 13 forskjellige utkast",
+    "Det var også strid om plassen. Noen ville ha den midt på Torget, andre foran Torget 6, som da bare var planlagt. De siste vant",
+    "Arkitekt Lange og kommunen var med på utformingen. Vannstrålen skulle vært mye større, men det lot seg aldri løse teknisk",
+    "På toppen ligger en bjørneunge på ryggen og balanserer en ball på føttene. Vannet spruter opp av ballen, faller over bjørnen og renner ned langs søylen",
+    "Rundt søylen sitter fire leende barn på hver sin hylle. Alle sitter på sin egen måte, og alle har en stor lugg som er svunget opp fra pannen",
+    "Figurene er av bronse. Søylen, kummen og platået rundt er av granitt",
     "Paulsen laget også statuene av Oscar Wisting (HORTEN-388) og Leif Welding Olsen (HORTEN-387)",
     "I en fargefilm fra 1960-årene går tre gutter fra Sjømilitære korps forbi fontenen. Da sto det en stor blomsterkasse ved siden av (HORTEN-058)",
-    "Figurene er formet i Blender etter tre postkort fra 1960-årene. Plass og størrelse er målt i flyfotoet fra 18. mai 1964"
+    "Figurene er formet i Blender etter tre postkort fra 1960-årene og bildet i «Skulptur i Horten». Barna er nakne i virkeligheten, men har fått en enkel badedrakt her. Plass og størrelse er målt i flyfotoet fra 18. mai 1964"
   ],
   "sources": [
     "Hortenleksikon: «Fontenen på Torvet» (https://hortenleksikon.min-sky.org/artikkel/fontenen-paa-torvet)",
+    "Svein Bjørkås: «Skulptur i Horten» (Høgskolen i Vestfold, 1999, https://www-bib.hive.no/tekster/horten-borre/skulptur/fontene.html)",
+    "Bilder av fontenen i Hortenleksikon, brukt til sammenligning: Sven Aage Madsen (https://hortenleksikon.min-sky.org/bilde/4fdaabbd-738d-4781-89ef-b68297d48ca2) og J. I. Hansen (https://hortenleksikon.min-sky.org/bilde/81908211-34ca-43f2-836b-32427d5616b5)",
     "Postkort av fontenen (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ace143280cbe9c4d9cc7fb50688bf2e4, https://www.nb.no/items/f41f1db10c6e993effefe08b2c24d8e6 og https://www.nb.no/items/322e038b8fa94f19523bd6366e3bb7b9)",
     "Filmen «Sjømilitære korps», 3:22 (1960-årene, Forsvarets historiske filmarkiv, https://www.youtube.com/watch?v=8KV5_kDEcbM)",
     "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
   ],
   "missing": [
-    "De fire barna er like her. På kortene er de litt forskjellige, og det fjerde er ikke synlig",
-    "Bjørnens ansikt og forbein er delvis skjult på bildene og er antatt",
+    "Hvordan det fjerde barnet så ut. Tre av dem er formet og plassert ved å sammenligne bildene, men det fjerde er bare delvis synlig",
+    "Bjørnens ansikt og forbein er delvis skjult på bildene og er antatt. Det samme gjelder hvor mange steiner kummen er satt sammen av",
     "Om vannet var satt på i midten av mai"
   ],
   "basis": "drawn",

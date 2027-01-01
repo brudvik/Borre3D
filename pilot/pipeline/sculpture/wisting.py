@@ -7,7 +7,7 @@ bronze is a quarter larger.
 import numpy as np
 
 from .clay import Clay, hills, turned
-from .people import boot, fine_hand, fine_head
+from .people import aim_hand, boot, fine_hand, fine_head
 from .polar_dog import polar_dog
 
 GROUND = .08  # the top of the slab of bronze that he stands on
@@ -157,10 +157,7 @@ def oscar_wisting():
     h.clay.press(h.at + (-.12, -.06, -.13), h.at + (.12, .07, .03), lambda u, y, v:
                  np.clip((.05 - v + h.at[2]) / .09, 0, 1) * (.003 + .0015 * bristle(u, y * .5, v)))
     # the right hand lies over the crown of the dog, with the palm down
-    fingers = np.array((-.2, -.5, .84)) / np.linalg.norm((-.2, -.5, .84))
-    palm = np.array((.25, -1, 0)) - fingers * (fingers @ (.25, -1, 0))
-    palm /= np.linalg.norm(palm)
-    lying = np.stack([palm, -fingers, np.cross(palm, -fingers)], 1)
+    lying = aim_hand((-.2, -.5, .84), (.25, -1, 0), -1)
     return [(clay, 16500), polar_dog((-.335, GROUND, .1)), face,
             fine_hand((-.35, .9, .055), lying, .215, bend=.3, side=-1, spread=.4),
             fine_hand((.302, .9, .03), turned(-12, -35, 4), .215, bend=.5, spread=.1)]
