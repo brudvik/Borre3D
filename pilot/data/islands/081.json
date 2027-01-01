@@ -1,0 +1,69 @@
+{
+  "id": "OYENE-081",
+  "title": "Verkstedhallen ved Mastedammen",
+  "facts": [
+    "En bred hall med slakt tak ved veiskillet. Det måler tjueseks ganger nitten meter, og trekroner skjuler deler av det",
+    "Øya var stengt område for marinen, med miner, torpedoer og sprengstoff. Mange av skurene kom i 1890-årene, og flere under første og andre verdenskrig"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "Wikipedia, «Østøya» (https://no.wikipedia.org/wiki/%C3%98st%C3%B8ya): hva øya ble brukt til"
+  ],
+  "missing": [
+    "Hva huset ble brukt til i 1964, og når det ble bygd",
+    "Hvor langt taket går mot øst. Trærne skjuler kanten",
+    "Vinduene og dørene. Flyfotoet viser bare taket"
+  ],
+  "basis": "photo",
+  "colours": "Grått treverk og grått tak. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [1441.8, 6591, 1.5359, 26, 18.6, 4.2, 5.6],
+      "shape": "gable",
+      "wall": "#a9a39b",
+      "roof": "#72736d",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "roofKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.14, 1.8, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.284, 1.8, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.428, 1.8, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.572, 1.8, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.716, 1.8, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.86, 1.8, 0.9, 0.8, "#e2ddd0"]
+        ],
+        "l-1": [
+          ["T", 0.14, 1.8, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.284, 1.8, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.428, 1.8, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.572, 1.8, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.716, 1.8, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.86, 1.8, 0.9, 0.8, "#e2ddd0"],
+          ["L", 0.5, 0.05, 2.2, 2.3, "#4a2722"]
+        ],
+        "g1": [],
+        "g-1": [["L", 0.5, 0.05, 2.6, 2.5, "#4a2722"]],
+        "trim": "#e2ddd0"
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [1453.5, 6574.6],
+        [1454.7, 6606.6],
+        [1430.1, 6607.4],
+        [1428.9, 6575.4]
+      ]
+    ]
+  }
+}
