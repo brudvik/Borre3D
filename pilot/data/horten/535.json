@@ -1,0 +1,75 @@
+{
+  "id": "HORTEN-535",
+  "title": "Øysteins gate 16, huset som ble bygd i 1960",
+  "from": "1960",
+  "facts": [
+    "På fotoet fra 1960 er huset under bygging: gule veggplater, bare sperrer på taket og stillas rundt",
+    "I flyfotoet fra 1964 ligger taket ferdig lagt, lyst og bredt",
+    "En mann står på stillaset ved inngangen",
+    "Målt i fotoene er huset omtrent 12,7 x 8,9 m, og mønet ligger 5,2 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002538",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvilken farge huset fikk da det var ferdig. Hvitt er antatt",
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Huset var ikke ferdig malt på fotoet fra 1960. Fargene er antatt",
+  "address": "Øysteins gate 16",
+  "property": "20/210",
+  "buildings": [
+    {
+      "box": [939.5, 1913.5, 1.206, 12.7, 8.9, 3.18, 5.25],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#b9b7ab",
+      "parts": {
+        "plinth": 0.9,
+        "plinthColour": "#8d8880",
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.229, 1.18, 2.46, 1.59],
+          ["G", 0.83, 0.63, 2.72, 1.94],
+          ["D", 0.682, -0.96, 0.72, 1.98],
+          ["F", 0.492, 1.12, 1.41, 1.24],
+          ["K", 0.181, -0.44, 1.21, 0.21]
+        ],
+        "l-1": [
+          ["G", 0.771, 1.18, 2.46, 1.59],
+          ["G", 0.17, 0.63, 2.72, 1.94],
+          ["F", 0.508, 1.12, 1.41, 1.24],
+          ["K", 0.819, -0.44, 1.21, 0.21]
+        ],
+        "g-1": [
+          ["F", 0.38, 2.06, 1.94, 1.45],
+          ["D", 0.821, 0.3, 1.53, 2.29]
+        ],
+        "g1": [["F", 0.62, 2.06, 1.94, 1.45]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 941.3, 1896.5, 8],
+      ["broadleaf", 950.3, 1883.7, 8],
+      ["appleInBloom", 960.5, 1892.0, 3.5]
+    ],
+    "clear": [
+      [
+        [922.5, 1896.5],
+        [956.5, 1896.5],
+        [956.5, 1930.5],
+        [922.5, 1930.5]
+      ]
+    ]
+  },
+  "replaces": [[939.3, 1912.2]]
+}
