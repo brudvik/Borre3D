@@ -1,0 +1,99 @@
+{
+  "id": "HORTEN-514",
+  "title": "Halvdan Svartes gate 51, rødt hus i sveitserstil",
+  "facts": [
+    "Rødt trehus i sveitserstil med grønne lister, grønne vindusrammer og en bred midtark",
+    "Kjelleren er høy og hvitkalket, med vinduer mot hagen",
+    "Et langt, lavt uthus med lyst tak ligger bak huset",
+    "Målt i fotoene er huset omtrent 9,6 x 10,3 m, og mønet ligger 7,7 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002493",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Halvdan Svartes gate 51",
+  "property": "20/64",
+  "buildings": [
+    {
+      "box": [974.9, 1937.1, 1.238, 9.6, 10.3, 5.03, 7.7],
+      "shape": "gable",
+      "wall": "#733748",
+      "roof": "#605056",
+      "parts": {
+        "plinth": 1.2,
+        "wings": [
+          {
+            "from": -2.75,
+            "to": 2.25,
+            "out": 0.015,
+            "eave": 4.9,
+            "ridge": 7.75,
+            "shape": "gable",
+            "features": [["T", 0.5, 4.58, 1.55, 1.44, "#7d8f6a"]]
+          }
+        ],
+        "trim": "#7d8f6a",
+        "plinthColour": "#dcd8cc",
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.139, 1.45, 1.57, 1.88, "#7d8f6a"],
+          ["T", 0.478, 1.48, 1.76, 1.94, "#7d8f6a"],
+          ["T", 0.809, 1.72, 1.39, 1.98, "#7d8f6a"],
+          ["K", 0.127, -0.53, 0.73, 0.56],
+          ["K", 0.465, -0.32, 0.72, 0.37],
+          ["K", 0.81, -0.11, 0.84, 0.43]
+        ],
+        "l-1": [
+          ["T", 0.861, 1.45, 1.57, 1.88, "#7d8f6a"],
+          ["T", 0.191, 1.72, 1.39, 1.98, "#7d8f6a"],
+          ["K", 0.873, -0.53, 0.73, 0.56],
+          ["K", 0.19, -0.11, 0.84, 0.43],
+          ["D", 0.5, 0.25, 0.95, 2.05]
+        ],
+        "g-1": [["T", 0.511, 0.22, 2.87, 2.52, "#7d8f6a"]],
+        "g1": [["T", 0.489, 0.22, 2.87, 2.52, "#7d8f6a"]]
+      }
+    },
+    {
+      "box": [963.3, 1942.2, 1.243, 8.6, 2.8, 2.1, 2.6],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#cfccc0",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {}
+    }
+  ],
+  "garden": {
+    "washing": [[991.2, 1923.5, 0.3]],
+    "trees": [
+      ["broadleaf", 972.0, 1920.8, 11],
+      ["broadleaf", 975.8, 1929.5, 3]
+    ],
+    "clear": [
+      [
+        [957.9, 1920.1],
+        [991.9, 1920.1],
+        [991.9, 1954.1],
+        [957.9, 1954.1]
+      ]
+    ]
+  },
+  "replaces": [
+    [975.0, 1936.8],
+    [963.3, 1942.2]
+  ]
+}
