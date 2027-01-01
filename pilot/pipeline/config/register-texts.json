@@ -1531,18 +1531,6 @@
       "boxes": [{ "box": [-845.5, -1547.8, 0.138, 50.6, 14.4, null, 10.6] }]
     },
     {
-      "name": "lille_vestmannrod",
-      "title": "Huset øst for Raveien",
-      "facts": [
-        "Et stort, hvitt hus med to piper, en lav fløy med flatt tak, og en låve lenger øst. Det kan være Lille Vestmannrød, men det er ikke bekreftet.",
-        "Plass og størrelse er målt i flyfotoet fra 1960. Vegger og vinduer er antatt."
-      ],
-      "sources": ["Flyfoto «Nøtterøy – Tjøme 1960», Norge i bilder"],
-      "missing": ["Navnet på stedet", "Hvem som bodde her", "Bilder av husene"],
-      "basis": "photo",
-      "boxes": [{ "box": [-812.7, -1332, -1.54, 20, 11, null, 8.2] }]
-    },
-    {
       "name": "fjugstad",
       "title": "Fjugstad",
       "facts": [
@@ -1604,20 +1592,6 @@
       "missing": ["Hva huset ble brukt til", "Bilder på nært hold"],
       "basis": "photo",
       "boxes": [{ "box": [-857.5, -2054.5, -0.08, 8.6, 8.4, null, 7.8] }]
-    },
-    {
-      "name": "fjugstad_sag",
-      "title": "Tømmerplassen på Fjugstad",
-      "facts": [
-        "Uthus og stabler med planker vest for tunet, slik de ligger i flyfotoet fra 1960. At plankene ble saget her, er antatt."
-      ],
-      "sources": ["Flyfoto «Nøtterøy – Tjøme 1960», Norge i bilder"],
-      "missing": ["Om det var sagbruk her, og når det gikk"],
-      "basis": "photo",
-      "boxes": [
-        { "box": [-857.3, -2111, -1.19, 21.5, 9.5, null, 5.4] },
-        { "box": [-864, -2089.8, -1.18, 16.5, 8, null, 5] }
-      ]
     },
     {
       "name": "adalstjernet",

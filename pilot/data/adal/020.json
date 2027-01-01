@@ -1,9 +1,11 @@
 {
   "id": "ADAL-020",
+  "formerId": "BORRE-214",
   "title": "Stort hvitt hus øst for Fagerlund",
   "facts": [
     "Stort hvitt hus med to piper og en lav fløy, ute på jordet øst for Raveien. Et langt rødt uthus står på andre siden av et lite, rundt vann",
-    "Husene er målt opp på loddrette flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+    "Husene er målt opp på loddrette flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt",
+    "Det kan være Lille Vestmannrød, men det er ikke bekreftet"
   ],
   "sources": ["Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage"],
   "missing": ["Hvem som bodde der i 1964", "Når husene ble bygd", "Vegger, vinduer og farger. De er antatt"],
