@@ -1,0 +1,95 @@
+{
+  "id": "HORTEN-527",
+  "title": "Rørestrandsveien 21A, hvitt hus med glassveranda",
+  "facts": [
+    "Hvitt trehus med mørkt, halvvalmet tegltak, skodder ved vinduene og glassveranda på gavlen",
+    "Flaggstangen sto ved innkjørselen",
+    "Målt i fotoene er huset omtrent 9,8 x 9,6 m, og mønet ligger 6,7 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002538",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Rørestrandsveien 21A",
+  "property": "20/117",
+  "buildings": [
+    {
+      "box": [891.0, 1775.1, 1.284, 9.8, 9.6, 3.37, 6.71],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#635b60",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0.55, 0.0, "dark"]],
+        "annexes": [
+          {
+            "face": "g",
+            "back": true,
+            "from": -3.58,
+            "to": -0.18,
+            "out": 2.4,
+            "high": 2.84,
+            "low": 2.24,
+            "roof": "lean",
+            "features": [["G", 0.5, 0.94, 2.4, 1.2]]
+          }
+        ],
+        "halfHip": 0.3,
+        "plinthColour": "#8d8880"
+      },
+      "walls": {
+        "l1": [
+          ["Y", 0.26, 0.51, 1.65, 1.19, "#e9e6db"],
+          ["Y", 0.696, 0.52, 1.74, 1.22, "#e9e6db"]
+        ],
+        "l-1": [
+          ["Y", 0.74, 0.51, 1.65, 1.19, "#e9e6db"],
+          ["Y", 0.304, 0.52, 1.74, 1.22, "#e9e6db"]
+        ],
+        "g-1": [["F", 0.474, 2.2, 3.18, 2.27]],
+        "g1": [["F", 0.526, 2.2, 3.18, 2.27]]
+      }
+    },
+    {
+      "box": [883.8, 1787.3, 1.24, 7, 5, 2.4, 4.2],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#8a5344",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {}
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 906.9, 1760.0, 7],
+      ["appleInBloom", 905.8, 1768.6, 4.5],
+      ["appleInBloom", 906.7, 1776.3, 5],
+      ["appleInBloom", 901.2, 1757.9, 5]
+    ],
+    "clear": [
+      [
+        [874.0, 1758.1],
+        [908.0, 1758.1],
+        [908.0, 1792.1],
+        [874.0, 1792.1]
+      ]
+    ],
+    "flagpoles": [[891.7, 1763.0, 9]]
+  },
+  "replaces": [
+    [891.4, 1774.6],
+    [885.3, 1787.9]
+  ]
+}
