@@ -34,6 +34,7 @@ export default async function ({ pilot, check }) {
     [592, 1366, 618, 1390], // the heaps of earth around the new house at Harald Hårfagres vei 4
     [436, 1154, 470, 1182], // the heaps of stone at Strømsveien 54
     [290, 1258, 312, 1266], // the bridge up to the barn at Borreveien 77
+    [1524, 2034, 1580, 2082], // the yard of Steinsnes havn, with boats, cranes and sheds on the gravel
   ];
   const isYard = (x, y) => YARDS.some(([w, s, e, n]) => x > w && x < e && y > s && y < n);
   // At the bus factory the gravel goes on under the floors, and chassis stand in rows in the yard: a place,

@@ -15,6 +15,7 @@ import { buildFerryHarbours } from '../ferry/ferry-harbours.js';
 import { castPaths } from '../outdoors/concrete-paths.js';
 import { markRoads } from '../outdoors/ground-lines.js';
 import { buildPlayground } from '../outdoors/playground.js';
+import { buildSteinsnes } from '../steinsnes/steinsnes.js';
 import { buildAdalstjernet } from './adalstjernet.js';
 import { buildFagerlund } from './fagerlund.js';
 import { buildFjugstad } from './fjugstad.js';
@@ -112,4 +113,5 @@ export async function buildLandmarks() {
   buildPlayground();
   castPaths();
   buildFerryHarbours();
+  buildSteinsnes();
 }

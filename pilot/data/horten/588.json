@@ -1,0 +1,93 @@
+{
+  "id": "HORTEN-588",
+  "title": "Steinsnes havn, båthuset og moloene",
+  "facts": [
+    "Båthavna ble bygd for hånd i mellomkrigstida. Aanen Eidsvaag og brødrene Landaas, som også gravde ut tomtene på Steinsnes, la moloene",
+    "Navnet Steinsnes kommer trolig av at teglstein fra Semb hovedgård ble skipet ut herfra på 1700-tallet. Steinen ble kjørt hit med hest og kjerre",
+    "På flyfotoet fra mai 1964 ligger det nesten 60 båter langs moloene, mest snekker og robåter. De er fortøyd i moloen og i en line mellom staker ute i bassenget",
+    "På grusplassen sto en blågrå svingkran på betongkloss, en mindre vinsj og en slipp med skinner ned i vannet",
+    "Det mørkebrune båthuset har rødt tegltak. Ved siden av ligger et lavt skur med drivhus inntil veggen, og midt på plassen en bitteliten, hvit bod",
+    "Barna på Steinsnes lærte å svømme her, og stupte fra den ytterste stolpen på moloen. Før krigen sto det en bensinpumpe og en kiosk her, «Guttulsrød»"
+  ],
+  "sources": [
+    "Borreminne 1992 s. 72–76, Reidar F. Ringard: «Steinsnesminne», https://www.borreminne.com/article/79-steinsnesminne-oppvekst-i-en-kommunal-utkant",
+    "Borreminne 2022 s. 39–44: «Minner fra Steinsnes», https://www.borreminne.com/article/564-minner-fra-steinsnes",
+    "Borreminne 2004 s. 91–93: «Uoffisielle stednavn», https://www.borreminne.com/article/274-uoffisielle-stednavn",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): moloene, båtene langs dem og plassen",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002486: husene, kranene, slippen og båtene på land"
+  ],
+  "missing": [
+    "Hvilket år moloene ble bygd, og hvor høye de var. Høydene er antatt",
+    "Hva slags båt som lå på hver plass i 1964. Lengde og plass er målt, utseendet er antatt etter fotoet fra 1960",
+    "Båtene på land står som på fotoet fra 1960",
+    "Hva den lange, rette streken ut fra land nord for havna var. Flyfotoet viser den, men ingen kilde forteller om den",
+    "Hvem som eide båthuset og skuret"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [1538.9, 2046.6, -0.3, 9.2, 5.4, 2.3, 4.3],
+      "shape": "gable",
+      "wall": "#4b3b33",
+      "roof": "#9a5a45",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {
+        "g1": [["T", 0.5, 0.1, 1.9, 2]],
+        "l1": [["K", 0.3, 1.1, 0.7, 0.6]]
+      }
+    },
+    {
+      "box": [1551.5, 2048.1, -0.225, 12.2, 3, 2, 2.5],
+      "shape": "gable",
+      "wall": "#5a4a3e",
+      "roof": "#8f8c86",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {
+        "g1": [["D", 0.5, 0.1, 0.8, 1.75]],
+        "l1": [["D", 0.2, 0.1, 0.8, 1.75]]
+      }
+    },
+    {
+      "box": [1541.2, 2067.3, 0.3, 1.5, 1.5, 1.7, 2.2],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#8c5a4c",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.05,
+        "boarded": true,
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {
+        "g1": [["D", 0.5, 0.08, 0.65, 1.45]]
+      }
+    }
+  ],
+  "garden": {
+    "glasshouses": [[[1546.4, 2045.9], [1559.3, 2042.9], 2.6, 0.15]],
+    "trees": [
+      ["birch", 1535, 2057.5, 15],
+      ["appleInBloom", 1566, 2044.3, 5],
+      ["appleInBloom", 1570.5, 2044.6, 4.5]
+    ],
+    "bushes": [
+      [1562, 2045, 1.6],
+      [1555, 2040.5, 1.8]
+    ]
+  },
+  "replaces": []
+}

@@ -98,9 +98,11 @@ function nearest(points, place) {
  * @param {Map} parts - parts of the harbour by material
  * @param {number[][]} posts - where ropes can be tied: metres east and north, and height
  * @param {number[][]} line - points of the rope between the poles in the harbour
+ * @param {Array[]} [afloat] - as for buildBoat; the boats of Åsgårdstrand unless others are given
+ * @param {Array[]} [ashore] - as for buildBoat
  */
-export function moorBoats(parts, posts, line) {
-  launchBoats(AFLOAT, ASHORE, (fleet, boat, place) => {
+export function moorBoats(parts, posts, line, afloat = AFLOAT, ashore = ASHORE) {
+  launchBoats(afloat, ashore, (fleet, boat, place) => {
     const ends = [boatEnd(boat, 0.99), boatEnd(boat, -0.99)];
     const near = ends.map((end) => nearest(posts, end));
     const inner = near[0][1] < near[1][1] ? 0 : 1;
@@ -127,5 +129,5 @@ export function moorBoats(parts, posts, line) {
     ]);
     fleet.add(float, [...buoy.slice(0, 2), place[2]], 0.8);
   });
-  placeTrestles(ASHORE, parts);
+  placeTrestles(ashore, parts);
 }
