@@ -1,0 +1,36 @@
+{
+  "id": "AASGAARDSTRAND-462",
+  "title": "Grustaket ved Gullerød",
+  "facts": [
+    "Det største grustaket mellom Åsgårdstrand og Ra. Veier går ned i gropa, og kantene er bratte og hullete",
+    "Ved enden av et kjørespor i skogkanten sto det noe lite og helt hvitt i 1960, omtrent fire meter langt. Det er tegnet som en brakke"
+  ],
+  "sources": ["Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse og tak"],
+  "missing": [
+    "Hvem som tok ut grusen, og om taket var i drift i 1964",
+    "Hvor dypt det var. Gropa er fylt igjen, så dybden er antatt",
+    "Hva det hvite var. Det kan også ha vært en henger"
+  ],
+  "basis": "map",
+  "colours": "Fargene er antatt",
+  "buildings": [
+    {
+      "box": [-1103.6, -4008, 1.55, 4, 2, 2.1, 2.3],
+      "shape": "flat",
+      "wall": "#f0eee6",
+      "roof": "#dcdad2",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [["D", 0.3, 0.1, 0.95, 2.05, "#8f9aa0"]],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ]
+}
