@@ -1,0 +1,131 @@
+{
+  "id": "HORTEN-529",
+  "title": "Øysteins gate 20, gult hus med hvite skodder",
+  "facts": [
+    "Gult trehus med lyst tak, hvite skodder og hvit grunnmur",
+    "Mot veien går et langt, hvitt plankegjerde, og innenfor sto unge tujaer på rad",
+    "Ved siden av huset står et lite, gult uthus",
+    "Målt i fotoene er huset omtrent 9,7 x 7,9 m, og mønet ligger 7,7 m over bakken"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002538",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Øysteins gate 20",
+  "property": "20/224",
+  "buildings": [
+    {
+      "box": [903.0, 1829.4, 1.198, 9.7, 7.9, 3.55, 7.73],
+      "shape": "gable",
+      "wall": "#c7c19b",
+      "roof": "#abae9f",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-0.04, 0.0, "brick"]],
+        "plinthColour": "#dcd8cc"
+      },
+      "walls": {
+        "l1": [
+          ["Y", 0.288, 2.03, 3.05, 0.95, "#e9e6db"],
+          ["Y", 0.717, 2.05, 2.71, 1.05, "#e9e6db"]
+        ],
+        "l-1": [
+          ["Y", 0.712, 2.03, 3.05, 0.95, "#e9e6db"],
+          ["Y", 0.283, 2.05, 2.71, 1.05, "#e9e6db"]
+        ],
+        "g-1": [
+          ["T", 0.538, 3.93, 2.27, 2.48],
+          ["T", 0.36, 1.47, 3.68, 2.51],
+          ["D", 0.805, 1.14, 2.05, 2.21]
+        ],
+        "g1": [
+          ["T", 0.462, 3.93, 2.27, 2.48],
+          ["T", 0.64, 1.47, 3.68, 2.51]
+        ]
+      }
+    },
+    {
+      "box": [902.5, 1839.5, 1.198, 3, 2.4, 2, 2.7],
+      "shape": "gable",
+      "wall": "#d6b978",
+      "roof": "#b4b1a6",
+      "isOutbuilding": true,
+      "parts": {
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {}
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 899.6, 1824.6, 3.5],
+      ["appleInBloom", 910.8, 1811.6, 4],
+      ["appleInBloom", 924.7, 1820.3, 4]
+    ],
+    "clear": [
+      [
+        [886.0, 1812.4],
+        [920.0, 1812.4],
+        [920.0, 1846.4],
+        [886.0, 1846.4]
+      ]
+    ],
+    "bushes": [
+      ["bush", 888.2, 1828.5, 1.8],
+      ["bush", 888.4, 1829.8, 1.8],
+      ["bush", 888.7, 1831.1, 1.8],
+      ["bush", 888.9, 1832.4, 1.8]
+    ],
+    "fences": [
+      [
+        [
+          [879.3, 1834.9],
+          [882.7, 1848.5]
+        ],
+        "boards",
+        1,
+        null,
+        "#e9e6db"
+      ],
+      [
+        [
+          [903.5, 1840.3],
+          [910.9, 1837.8]
+        ],
+        "wire",
+        1.1
+      ]
+    ],
+    "hedges": [
+      [
+        [
+          [906.4, 1819.7],
+          [909.3, 1827.4]
+        ],
+        0.7,
+        0.7
+      ],
+      [
+        [
+          [909.5, 1828.3],
+          [911.6, 1834.3]
+        ],
+        0.7,
+        0.7
+      ]
+    ]
+  },
+  "replaces": [
+    [903.1, 1829.2],
+    [896.7, 1819.4]
+  ]
+}
