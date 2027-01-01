@@ -3,12 +3,14 @@
   "title": "Den store hallen på Langgrunn",
   "facts": [
     "Hallen er 66 meter lang og nesten 20 meter bred, med svært slakt tak. Den står på bildene fra 1947, da taket var nylagt med mørk papp",
+    "I det tyske artilleriarsenalet MAZA var hallen verksted for patronhylser, nr. 10 på kartet. Hvor mye som ble laget her, vet ingen sikkert",
     "Mot sør er det fire vinduer og en stor dør i det østre hjørnet",
     "Den ble lager og verksted i Marinens tid. Hva hallen ble brukt til i 1964 er ikke kjent"
   ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, takform, skygger og vei",
-    "Skråfoto fra Widerøe, 1947 (Nasjonalbiblioteket, falt i det fri): taket, sørveggen og østveggen"
+    "Skråfoto fra Widerøe, 1947 (Nasjonalbiblioteket, falt i det fri): taket, sørveggen og østveggen",
+    "Borreminne 2005, s. 37–42: Egil Bexrud, «MAZA», med tysk kart over anlegget og nøkkel til det (borreminne.com/article/287)"
   ],
   "missing": ["Bruken i 1964. Lager og verksted er antatt", "Vinduene i vestveggen er antatt"],
   "basis": "photo",
