@@ -14,14 +14,19 @@
     "Kartverkets stedsnavnregister: navnet Dal",
     "Kartverkets adresseregister: dagens adresse"
   ],
-  "missing": ["Hvem som eide Dal i 1964", "Når husene ble bygd", "Rommene inne i huset"],
+  "missing": [
+    "Hvem som eide Dal i 1964",
+    "Når husene ble bygd",
+    "Rommene inne i huset",
+    "Kanten rundt bassenget. Den er antatt"
+  ],
   "basis": "photo",
   "colours": "Fargene er fra Widerøes fargefoto",
   "address": "Solerødveien 80",
   "property": "6/1",
   "buildings": [
     {
-      "box": [-2020, -2364, 1.5, 23.6, 13.6, 6.2, 10.2],
+      "box": [-2013.8, -2363.6, 1.53, 18.9, 10.4, 6.2, 10.2],
       "shape": "hip",
       "wall": "#eceae2",
       "roof": "#3c3f48",
@@ -129,7 +134,7 @@
       }
     },
     {
-      "box": [-2006.8, -2341.2, 1.52, 15.8, 8.4, 3.2, 6.4],
+      "box": [-2001.3, -2341.4, 1.52, 15.3, 8.4, 3.2, 6.4],
       "shape": "gable",
       "wall": "#eceae2",
       "roof": "#8a6a5c",
@@ -165,7 +170,7 @@
       }
     },
     {
-      "box": [-2043.4, -2341, 1.5, 7.6, 6, 3.8, 6],
+      "box": [-2041.0, -2340.1, 1.56, 7.3, 6.4, 3.8, 6],
       "shape": "gable",
       "wall": "#8a3436",
       "roof": "#b9b0a4",
@@ -186,9 +191,9 @@
   ],
   "garden": {
     "glasshouses": [
-      [[-1988, -2353.4], [-1972.4, -2353.4], 4.6, true],
-      [[-1987, -2360.4], [-1974, -2360.4], 4.4, true],
-      [[-1966.6, -2353], [-1966.6, -2374], 6, true]
+      [[-1985, -2351.7], [-1969, -2352.2], 6.2, true],
+      [[-1982.3, -2358.7], [-1969.7, -2358.7], 4.4, true],
+      [[-1963.4, -2355.7], [-1963.4, -2374.3], 6.2, true]
     ],
     "hedges": [
       [
@@ -215,6 +220,7 @@
       ["spruce", -2046, -2398, 14],
       ["broadleaf", -2037, -2412, 13],
       ["birch", -2043, -2424, 13]
-    ]
+    ],
+    "basins": [[-2006, -2398, 0, 6.6, 4.6, 0.4]]
   }
 }
