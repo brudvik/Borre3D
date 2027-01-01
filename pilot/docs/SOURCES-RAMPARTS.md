@@ -40,3 +40,13 @@ what is assumed. The photos and the books are listed in [Karljohansvern](SOURCES
   Borreminne 1997, p. 77 as well.
 - The outline, with round corners in the south, and both goals are traced in the aerial photo of 1964. The light masts
   on Widerøe 191467 (1969) do not show there, so they are left out.
+
+## The beach at Vollen (KARLJOHANSVERN-089)
+
+- What the field was used for, and the name: Hortenleksikon, «Vollen (Vollane)» (Jan Ingar Hansen). The article says that
+  the beach south of Jakobsbrygga is called Tivolistranda. Which jetty had that name in 1964 is not known.
+- The aerial photo of 1964 shows eleven units in a row at about (2376–2416, 5055–5042), ten at (2350–2386, 4726) and a
+  taller building beside them, a hut with a light roof at (2426, 4708), one with four slopes at (2423, 5003), the narrow
+  jetty at y = 4772.5, two more at y = 4690.5 and 4664.5, and a slab at (2365, 4912).
+- Widerøe 191467 (1969) shows the northern row from the south: boxes of grey sheet metal in uneven heights with openings
+  towards the field, so they are taken to be garages. It also shows the slab with a block on it.
