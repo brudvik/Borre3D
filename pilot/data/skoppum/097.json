@@ -1,0 +1,168 @@
+{
+  "id": "SKOPPUM-097",
+  "title": "Nordre Kjær",
+  "facts": [
+    "Gården ligger ut mot Borremyra, med flate jorder på tre sider. En rekke store lauvtrær skjermer låven og tunet mot sør, slik det synes på skråbildet fra september 1956",
+    "Det hvite våningshuset har to piper og lavt tak. Ved siden av står et lite, hvitt hus med bratt gavl",
+    "På bildet ligger det stabler med tømmer langs veien inn til gården"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 17. september 1956 (Nasjonalbiblioteket, falt i det fri), nr. 104661",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets stedsnavnregister: navnet Nordre Kjær",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Hvem som drev gården i 1964", "Når husene ble bygd", "Veggene mot nord og øst. De er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Vikveien 510",
+  "property": "41/1",
+  "buildings": [
+    {
+      "box": [-1447, 1241, -0.7, 35, 15, 5.2, 10.8],
+      "shape": "gable",
+      "wall": "#7d4f45",
+      "roof": "#96705f",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "lower": {
+          "to": 2.5,
+          "colour": "#dedbd0",
+          "kind": 5
+        },
+        "boarded": true,
+        "chimneys": [],
+        "plinthColour": "#dedbd0"
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.37, 0.1, 3.2, 3.2, "#5f554c"],
+          ["L", 0.72, 0.1, 2.8, 2.9, "#5f554c"]
+        ],
+        "l-1": [
+          ["L", 0.48, 0.1, 3.2, 3.2, "#5f554c"],
+          ["k", 0.1, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.2, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.85, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ],
+        "g1": [
+          ["k", 0.5, 7.1, 0.8, 1, "#e6e2d6"],
+          ["L", 0.5, 0.1, 2.8, 2.9, "#5f554c"]
+        ],
+        "g-1": [
+          ["k", 0.5, 7.1, 0.8, 1, "#e6e2d6"],
+          ["k", 0.25, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.75, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ]
+      }
+    },
+    {
+      "box": [-1438.3, 1194.2, 1.19, 13, 10.6, 3.4, 6.6],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#8a6a5e",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [
+          [2, 0, "white"],
+          [-2, 0, "white"]
+        ],
+        "halfHip": 0.3,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 1.2, 1.1, 1.35],
+          ["F", 0.5, 1.2, 1.1, 1.35],
+          ["D", 0.83, 0.4, 0.95, 2.05, "#7a3a34"]
+        ],
+        "l-1": [
+          ["F", 0.17, 1.2, 1.1, 1.35],
+          ["F", 0.83, 1.2, 1.1, 1.35]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.1, 1.35],
+          ["F", 0.7, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1.1, 1.35],
+          ["F", 0.72, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-1458.3, 1182.6, -0.1, 16.6, 7.4, 2.9, 5.3],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#96705f",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.35, 0.05, 2.3, 2.1, "#8b8a84"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-1483, 1203.3, -0.42, 12, 7, 2.5, 4.8],
+      "shape": "gable",
+      "wall": "#8a3436",
+      "roof": "#b9b5ac",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.33, 0.05, 1, 2.05, "#6c2b2e"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["linden", -1482.0, 1196, 12],
+      ["linden", -1475.5, 1187, 13],
+      ["oak", -1478, 1224, 14],
+      ["broadleaf", -1470, 1215, 13],
+      ["ash", -1422, 1180, 14],
+      ["broadleaf", -1414, 1188, 13],
+      ["apple", -1452, 1170, 5],
+      ["apple", -1440, 1172, 5]
+    ],
+    "site": {
+      "planks": [
+        [-1500, 1196, 0.95, 8, 1.4, 1],
+        [-1506, 1187, 0.95, 7, 1.4, 0.9]
+      ]
+    }
+  },
+  "replaces": [
+    [-1446.2, 1241.5],
+    [-1438.5, 1194.4],
+    [-1457.9, 1182.3],
+    [-1483.0, 1202.7]
+  ]
+}
