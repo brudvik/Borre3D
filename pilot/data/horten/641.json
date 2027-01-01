@@ -1,0 +1,177 @@
+{
+  "id": "HORTEN-641",
+  "title": "Horten Bryggeri, det store uthuset",
+  "facts": [
+    "Gården på Sollistrand hørte til bryggeriet. Uthuset brant 29. august 1919 og ble bygd opp igjen",
+    "Driften av gården tok slutt i 1912. I 1950-årene var huset ennå i bruk, med port mot en plass der biler sto",
+    "Nederst er veggene av tegl. Over er de av mørkerødt tre, med et vindu med fire felt høyt i gavlen",
+    "Målt i fotoene er huset 41 x 13,4 m, med en fløy på 16 m mot vest. Mønet ligger omtrent 10,6 m over bakken i sør",
+    "Bakken rundt er fylt opp siden. I modellen er den lagt tilbake etter foten av veggene på bildene"
+  ],
+  "sources": [
+    "Borreminne 2004, s. 9–27, «Bryggeriet på Sollistrand 150 år» (https://www.borreminne.com/article/259-bryggeriet-pa-sollistrand-150-ar)",
+    "Skråfoto fra Widerøe, 6. juni 1955 (Nasjonalbiblioteket, falt i det fri), nr. 081731 (https://www.nb.no/items/1ca0a0f62ec202b24453065e915690fd)",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002483 (https://www.nb.no/items/b97c913276d7d1cb7c70d538c00cf63c)",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002484 (https://www.nb.no/items/595d2a321a7ff01c72f4713da295d0f5)",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse og tak"
+  ],
+  "missing": [
+    "Hva huset ble brukt til i 1964",
+    "Veggene mot nord og vest sees ikke på bildene. Vinduer og dører der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto fra 1960",
+  "address": "Sollistrandsveien 30",
+  "property": "126/480",
+  "buildings": [
+    {
+      "box": [1372.4, 2566.15, 1.1484, 40.9, 13.4, 3.8, 10.6],
+      "shape": "gable",
+      "wall": "#742c2c",
+      "roof": "#775848",
+      "isOutbuilding": true,
+      "base": 14.5,
+      "parts": {
+        "plinth": 0.1,
+        "plinthColour": "#98604e",
+        "plainGables": true,
+        "lower": {
+          "to": 2.6,
+          "colour": "#98604e",
+          "kind": 6
+        },
+        "chimneys": [
+          [15, -5, "brick"],
+          [9.6, 4.6, "brick"],
+          [-2.2, -3.6, "brick"]
+        ],
+        "dormers": [
+          {
+            "at": 7,
+            "width": 4.6,
+            "sill": 5.6,
+            "eave": 7,
+            "ridge": 8.7,
+            "shape": "lean",
+            "features": [["G", 0.5, 5.85, 2.9, 0.85, "#e6e3d8"]]
+          },
+          {
+            "at": 1,
+            "width": 4,
+            "sill": 5.6,
+            "eave": 7,
+            "ridge": 8.7,
+            "shape": "lean",
+            "back": true,
+            "features": [["F", 0.5, 5.85, 1.4, 0.85, "#e6e3d8"]]
+          }
+        ]
+      },
+      "walls": {
+        "g-1": [
+          ["G", 0.43, 5.3, 2.9, 1.45, "#e6e3d8"],
+          ["X", 0.46, 8.5, 0.65, 0.65, "#e6e3d8"],
+          ["X", 0.12, 2.95, 0.85, 0.95, "#e6e3d8"],
+          ["X", 0.82, 2.95, 0.85, 0.95, "#e6e3d8"],
+          ["F", 0.24, 1, 1, 1.3, "#e6e3d8"],
+          ["L", 0.48, 0.1, 2.3, 2.2],
+          ["X", 0.68, 0.6, 1.5, 1.5, "#b5a592"],
+          ["L", 0.87, 0.1, 1.6, 2.1]
+        ],
+        "l1": [
+          ["F", 0.08, 0.6, 1, 1.2, "#e6e3d8"],
+          ["F", 0.2, 0.6, 1, 1.2, "#e6e3d8"],
+          ["L", 0.34, -0.3, 2.3, 2.3],
+          ["F", 0.47, 0.6, 1, 1.2, "#e6e3d8"],
+          ["F", 0.6, 0.6, 1, 1.2, "#e6e3d8"],
+          ["L", 0.74, -0.5, 2.3, 2.3],
+          ["F", 0.88, 0.6, 1, 1.2, "#e6e3d8"]
+        ],
+        "l-1": [
+          ["F", 0.1, 1, 1, 1.2, "#e6e3d8"],
+          ["L", 0.24, 0.1, 2.4, 2.3],
+          ["F", 0.38, 1, 1, 1.2, "#e6e3d8"],
+          ["F", 0.52, 1, 1, 1.2, "#e6e3d8"]
+        ],
+        "g1": [
+          ["F", 0.25, 1, 1, 1.3, "#e6e3d8"],
+          ["L", 0.5, -0.3, 2.4, 2.5],
+          ["F", 0.75, 1, 1, 1.3, "#e6e3d8"],
+          ["F", 0.5, 5.5, 1.2, 1.3, "#e6e3d8"]
+        ]
+      }
+    },
+    {
+      "box": [1356.04, 2557.43, 2.7192, 22.7, 10.2, 4.2, 10.5],
+      "shape": "gable",
+      "wall": "#742c2c",
+      "roof": "#84614f",
+      "isOutbuilding": true,
+      "base": 14.55,
+      "parts": {
+        "plinth": 0.1,
+        "plinthColour": "#98604e",
+        "plainGables": true,
+        "lower": {
+          "to": 2.9,
+          "colour": "#98604e",
+          "kind": 6
+        },
+        "chimneys": [],
+        "dormers": [
+          {
+            "at": -1,
+            "width": 3,
+            "sill": 5.7,
+            "eave": 6.9,
+            "ridge": 8.8,
+            "shape": "lean",
+            "back": true,
+            "features": [["G", 0.5, 5.9, 2, 0.8, "#e6e3d8"]]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "g",
+            "from": 0.4,
+            "to": 4.6,
+            "out": 3.4,
+            "high": 3.5,
+            "low": 3,
+            "roof": "lean",
+            "open": true,
+            "wall": "#6d5f52",
+            "roofColour": "#8a8578",
+            "sheet": true
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [
+          ["L", 0.09, 1, 2.6, 2.1],
+          ["F", 0.22, 1.5, 1, 1.2, "#e6e3d8"],
+          ["X", 0.31, 1.5, 0.95, 1.2, "#e6e3d8"],
+          ["F", 0.4, 1.5, 1, 1.2, "#e6e3d8"],
+          ["X", 0.49, 1.5, 0.95, 1.2, "#e6e3d8"],
+          ["F", 0.58, 1.5, 1, 1.2, "#e6e3d8"]
+        ],
+        "l1": [
+          ["F", 0.5, 1.5, 1, 1.2, "#e6e3d8"],
+          ["L", 0.68, 1, 2.6, 2.3],
+          ["F", 0.86, 1.5, 1, 1.2, "#e6e3d8"]
+        ],
+        "g1": [["F", 0.5, 5.4, 1.2, 1.3, "#e6e3d8"]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "poles": [
+      [1373.8, 2593.6, 8],
+      [1364.6, 2578, 8],
+      [1351, 2587.6, 8]
+    ],
+    "isNew": true
+  },
+  "replaces": [[1369.1, 2573.1]]
+}
