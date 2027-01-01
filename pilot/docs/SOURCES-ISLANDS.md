@@ -68,3 +68,11 @@ the rock behind it to the left and the road to the right. So the high side is th
 
 **Assumed:** the colours (the photo is black and white), that the kiosk was open on the day, the goods, the tables in the
 yard and the flagpole. The photo has no year, and shows the house with an addition that the aerial photo does not have.
+
+## Øya, the scrap yard (OYENE-005)
+
+The roofs, the heap of about 14 by 10 m and the cars are where the photo of 1964 shows them. Borreminne 2017 tells of the
+family, the scrap from 1956 and the makes of the cars, and has a photo of the bench with the bay behind it.
+
+**Assumed:** the walls, windows and colours of the house and the barn, which car stood where, what the heap was made of,
+the place of the lorry (a Fargo is told of), and the sorted metal by the barn.

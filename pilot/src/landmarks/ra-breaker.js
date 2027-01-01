@@ -76,7 +76,7 @@ function stackOldTyres() {
  * @param {number[]} heap - from SCRAP_HEAPS
  * @param {function(): number} random - gives numbers in 0..1
  */
-function pileScrap([x, y, long, wide, high], random) {
+export function pileScrap([x, y, long, wide, high], random) {
   const build = createBuilder(x, y, groundHeight(x, y), 1.27, sharedTile(x, y));
   const count = Math.round(long * wide * 7);
   for (let i = 0; i < count; i++) {
