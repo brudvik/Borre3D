@@ -1,0 +1,40 @@
+{
+  "id": "BORRE-364",
+  "title": "Løa på jordet vest for Borreveien",
+  "facts": [
+    "Et lite uthus som står helt alene ute på åkeren, omtrent 6 × 4,5 m",
+    "Pløyefurene går tett inntil på alle sider, så det har neppe vært noe annet enn en redskapsbu eller en liten høyløe",
+    "Det finnes ikke lenger"
+  ],
+  "sources": ["Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)", "Kartverkets høydedata: høyden på bakken"],
+  "missing": [
+    "Hvem det tilhørte, og hva det ble brukt til",
+    "Når det ble revet",
+    "Vegger og dører er antatt"
+  ],
+  "basis": "map",
+  "colours": "Fargene er antatt, siden flyfotoet er i svart-hvitt",
+  "buildings": [
+    {
+      "box": [234.3, 619, 0, 6, 4.6, 2.5, 3.9],
+      "shape": "gable",
+      "wall": "#8a5a48",
+      "roof": "#98948d",
+      "base": 30.22,
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "wallKind": 1,
+        "boarded": true,
+        "plainGables": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["L", 0.5, 0.05, 2.2, 2.1]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ]
+}
