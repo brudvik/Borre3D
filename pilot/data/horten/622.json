@@ -1,0 +1,63 @@
+{
+  "id": "HORTEN-622",
+  "title": "Bryggeriveien 16, det siste huset i Bryggeriveien",
+  "facts": [
+    "Huset er bredt og har lyst tak på flyfotoet fra 1964",
+    "På et fargefoto fra 1960 sees bare kanten av huset, med rødt tak og hvit vegg",
+    "Veien fikk navnet Bryggeriveien i 1953. Den stoppet her, ved skogen",
+    "Målt i flyfotoet er huset omtrent 12,6 x 11,4 m"
+  ],
+  "sources": [
+    "Hortenleksikon, «Bryggeriveien» (https://hortenleksikon.min-sky.org/artikkel/bryggeriveien)",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002485: litt av taket",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Når huset ble bygd",
+    "Vegger, vinduer og høyder. Huset sees bare ovenfra, og resten er antatt etter nabohusene"
+  ],
+  "basis": "photo",
+  "colours": "Rødt tak og hvit vegg sees i kanten av et fargefoto fra 1960",
+  "address": "Bryggeriveien 16",
+  "property": "126/359",
+  "buildings": [
+    {
+      "box": [1239.6, 2196.4, 1.352, 12.6, 11.4, 3.5, 6.6],
+      "shape": "gable",
+      "wall": "#e9e6db",
+      "roof": "#b9877a",
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[0.8, -0.3, "brick"]],
+        "boarded": true
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.24, 1.0, 2.2, 1.35],
+          ["F", 0.56, 1.15, 1.15, 1.2],
+          ["F", 0.84, 1.15, 1.15, 1.2]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.15, 1.1, 1.2],
+          ["D", 0.5, 0.25, 0.95, 2.05],
+          ["F", 0.8, 1.15, 1.1, 1.2]
+        ],
+        "g1": [
+          ["F", 0.3, 1.15, 1.1, 1.2],
+          ["F", 0.72, 1.15, 1.1, 1.2],
+          ["F", 0.5, 1.9, 1.1, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.15, 1.1, 1.2],
+          ["F", 0.72, 1.15, 1.1, 1.2],
+          ["F", 0.5, 1.9, 1.1, 1.1]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "isNew": true
+  },
+  "replaces": [[1240.4, 2195.9]]
+}
