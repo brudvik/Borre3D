@@ -1,0 +1,105 @@
+{
+  "id": "GRANLY-056",
+  "title": "Strømsveien 38, brunt hus med hvit pipe",
+  "facts": [
+    "Brunbeiset hus i to etasjer med lyst tak og hvitmalt pipe. Døra med lite tak over er i enden av langveggen",
+    "I 1964 hadde huset fått et tilbygg mot nord"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002590, 002604 og 002605",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Strømsveien 38",
+  "property": "20/312",
+  "buildings": [
+    {
+      "box": [427.3, 1427, 1.662, 12.4, 8.8, 6.1, 8.7],
+      "shape": "gable",
+      "wall": "#9a6a35",
+      "roof": "#bdbab0",
+      "parts": {
+        "plinth": 0.7,
+        "chimneys": [[-1, -0.1, "white"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -3.4,
+            "to": 3.4,
+            "out": 3.4,
+            "high": 3.4,
+            "low": 2.6,
+            "roof": "lean",
+            "features": [["F", 0.5, 1.2, 1.15, 1.25]]
+          },
+          {
+            "face": "l",
+            "from": -6,
+            "to": -2.4,
+            "out": 1.8,
+            "high": 1,
+            "low": 1,
+            "roof": "deck",
+            "back": true,
+            "parapet": "#a86a35"
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.18, 1.4, 1.15, 1.25],
+          ["F", 0.5, 1.4, 1.15, 1.25],
+          ["F", 0.76, 1.4, 0.8, 1.3],
+          ["D", 0.92, 0.4, 0.95, 2.05, "#c08a45"],
+          ["F", 0.18, 4, 1.15, 1.25],
+          ["F", 0.5, 4, 1.15, 1.25],
+          ["F", 0.76, 4, 0.8, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["F", 0.2, 3.9, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1.15, 1.25],
+          ["F", 0.8, 3.9, 1.15, 1.25]
+        ],
+        "g1": [["F", 0.5, 4, 1.15, 1.25]],
+        "g-1": [
+          ["F", 0.35, 1.4, 1.15, 1.25],
+          ["F", 0.35, 4, 1.15, 1.25],
+          ["k", 0.5, 6.6, 0.8, 0.8]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [415.6, 1412],
+          [414, 1436]
+        ],
+        "masonry",
+        0.4
+      ],
+      [
+        [
+          [415.8, 1411.4],
+          [446, 1413.6]
+        ],
+        "masonry",
+        0.35
+      ]
+    ],
+    "gone": [[438.5, 1414.5]]
+  }
+}
