@@ -1,0 +1,55 @@
+{
+  "id": "KARLJOHANSVERN-054",
+  "title": "Plassen midt på verftet, med Kong Sverres anker",
+  "facts": [
+    "Det store ankeret er fra dampfregatten «Kong Sverre». Det lå på den åpne plassen i enden av alleen fra Verftsporten",
+    "«Kong Sverre» ble bygd her og gikk av stabelen 23. oktober 1860. Hun var det største krigsskipet Norge hadde hatt, med 600 mann om bord, men hun var på bare ett tokt",
+    "Mange av de ansatte syklet til arbeidet. Flyfotoet viser lange, smale tak i rekke, og på fargebildet fra 1967 er de grønne",
+    "Skipet ble liggende på Horten som losji for rekrutter, og ble slept til hogging i Stavanger i september 1932",
+    "Store trær ga skygge ved den gule brakka og malerverkstedet"
+  ],
+  "sources": [
+    "Hans Gunnar Stamsø, «Skipsbygging på Horten gjennom 150 år», 1968 (https://urn.nb.no/URN:NBN:no-nb_digibok_2012100106077): ankeret og plassen",
+    "Norsk Skipsfartshistorisk Selskap, «Dampfregatt Kong Sverre» (https://www.sjohistorie.no/no/skip/16675): skipet",
+    "Wikipedia, «HNoMS Kong Sverre» (https://en.wikipedia.org/wiki/HNoMS_Kong_Sverre): toktet og mannskapet",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Skråfoto i farger fra Widerøe, 7. september 1967 (Nasjonalbiblioteket, falt i det fri), nr. 181761: fargene, takene og vinduene"
+  ],
+  "missing": [
+    "Hvor på plassen ankeret lå, og hvilken vei det pekte. Det er lagt der flyfotoet viser noe som kan være det",
+    "Om ankeret var malt"
+  ],
+  "basis": "photo",
+  "colours": "Grønne platetak og svart jern, som på fargebildet fra 1967. Ankerfargen er antatt",
+  "buildings": [
+    {
+      "box": [1961.1, 4890.2, 1.4486, 17.2, 2.6, 2.1, 2.5],
+      "shape": "flat",
+      "wall": "#6f7067",
+      "roof": "#9aa990",
+      "isBare": true,
+      "drawn": true,
+      "parts": {
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["linden", 1948.6, 4858, 11],
+      ["linden", 1969.5, 4895, 10],
+      ["linden", 1977, 4886.5, 9],
+      ["birch", 1987, 4894, 10],
+      ["linden", 1990.5, 4871, 9],
+      ["linden", 1997.5, 4877, 10],
+      ["linden", 2004.5, 4866, 10]
+    ]
+  }
+}
