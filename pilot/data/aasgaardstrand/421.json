@@ -1,0 +1,129 @@
+{
+  "id": "AASGAARDSTRAND-421",
+  "title": "Hvitt hus med ark og veranda",
+  "facts": [
+    "Hvitt hus med rødbrunt tak, to rødmalte piper og en bred ark mot øst. Under arken er det en veranda med glass",
+    "Hagen hadde bjørker mot veien, en klippet hekk og en gammel frukthage med en gul bikube eller et lite skur i 1960"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002687",
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115508",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Kjærveien 30",
+  "property": "2/67",
+  "buildings": [
+    {
+      "box": [-788.8, -3407, 1.33, 13, 9.4, 3.4, 7],
+      "shape": "gable",
+      "wall": "#e9e8e0",
+      "roof": "#8a5148",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [
+          [-3.4, 0, "brick"],
+          [0, 0, "brick"]
+        ],
+        "dormers": [
+          {
+            "at": 3.2,
+            "width": 4.6,
+            "sill": 4,
+            "eave": 5.7,
+            "ridge": 6.5,
+            "shape": "lean",
+            "features": [["G", 0.5, 4.3, 2, 1]]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": 0.8,
+            "to": 6,
+            "out": 2.2,
+            "high": 3.3,
+            "low": 2.8,
+            "roof": "lean",
+            "features": [
+              ["F", 0.5, 1, 0.9, 1.3],
+              ["F", 0.68, 1, 0.9, 1.3],
+              ["F", 0.86, 1, 0.9, 1.3],
+              ["D", 0.2, 0.4, 0.95, 2.05, "#a88a4a"]
+            ]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.14, 1.2, 1.15, 1.25],
+          ["F", 0.34, 1.2, 1.15, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ],
+        "g-1": [
+          ["S", 0.28, 1.2, 1.3, 1.1],
+          ["F", 0.42, 3.7, 0.7, 0.9],
+          ["F", 0.6, 3.7, 0.7, 0.9],
+          ["F", 0.7, 1.2, 1.15, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-759.6, -3409.6, -0.2, 2.6, 2.2, 1.9, 2.4],
+      "shape": "lean",
+      "wall": "#d8c48c",
+      "roof": "#c4bfae",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["D", 0.5, 0.05, 0.8, 2.05, "#b8a46c"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [-780.4, -3414.6],
+          [-772, -3416.6],
+          [-770.4, -3409.6]
+        ],
+        1,
+        1
+      ]
+    ],
+    "trees": [
+      ["birch", -800, -3420, 11],
+      ["birch", -808, -3421, 12],
+      ["birch", -793, -3427, 11],
+      ["apple", -772, -3422, 4],
+      ["apple", -766, -3417, 4]
+    ]
+  }
+}
