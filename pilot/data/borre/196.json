@@ -1,0 +1,43 @@
+{
+  "id": "BORRE-196",
+  "title": "Det røde uthuset nord på Vold",
+  "facts": [
+    "Lite, rødt uthus bak det lave huset. Mot sør har det ei hvit dør, og østre tredel er åpen, med stolper under taket",
+    "Taket er av rød tegl"
+  ],
+  "sources": [
+    "Widerøes fargebilde nr. 002607 fra 19. juli 1960, i det fri, Nasjonalbiblioteket",
+    "Widerøes skråfoto nr. 115424 og 115425 fra 20. juli 1963, i det fri, Nasjonalbiblioteket",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)"
+  ],
+  "missing": ["Hva det ble brukt til", "Nordsiden og gavlene sees ikke på bildene"],
+  "basis": "photo",
+  "colours": "Rødt med hvit dør og rødt tegltak, som på fargefotoet fra 1960",
+  "property": "18/1",
+  "buildings": [
+    {
+      "box": [348.6, 573.2, 0.27, 8.6, 4.8, 2.2, 3.9],
+      "shape": "gable",
+      "wall": "#7c3a3c",
+      "roof": "#8a5444",
+      "base": 33.3,
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.05,
+        "wallKind": 1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.47, 0.05, 1, 2, "#e6e3d8"],
+          ["O", 0.735, 0.45, 0.95, 1.35],
+          ["O", 0.89, 0.45, 0.95, 1.35]
+        ],
+        "g1": [],
+        "g-1": [],
+        "l-1": []
+      }
+    }
+  ]
+}
