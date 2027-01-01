@@ -1,0 +1,132 @@
+{
+  "id": "OYENE-076",
+  "title": "Husene ved den vestre kaia",
+  "facts": [
+    "Et langt hus med mørkt tak og et smalt, lyst skur ved siden av. Veien går rett ned til kaia",
+    "Et lite skur ligger for seg selv lenger øst langs veien",
+    "Øya var stengt område for marinen, med miner, torpedoer og sprengstoff. Mange av skurene kom i 1890-årene, og flere under første og andre verdenskrig"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "Wikipedia, «Østøya» (https://no.wikipedia.org/wiki/%C3%98st%C3%B8ya): hva øya ble brukt til"
+  ],
+  "missing": [
+    "Hva huset ble brukt til i 1964, og når det ble bygd",
+    "Vinduene og dørene. Flyfotoet viser bare taket"
+  ],
+  "basis": "photo",
+  "colours": "Grått treverk og mørkt tak. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [1276.8, 6605.6, 1.4312, 28.6, 12.4, 4, 6.6],
+      "shape": "gable",
+      "wall": "#a9a39b",
+      "roof": "#585751",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "roofKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.14, 2, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.284, 2, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.428, 2, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.572, 2, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.716, 2, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.86, 2, 0.9, 0.8, "#e2ddd0"]
+        ],
+        "l-1": [
+          ["T", 0.14, 2, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.284, 2, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.428, 2, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.572, 2, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.716, 2, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.86, 2, 0.9, 0.8, "#e2ddd0"]
+        ],
+        "g1": [["L", 0.5, 0.05, 2.6, 2.5, "#4a2722"]],
+        "g-1": [],
+        "trim": "#e2ddd0"
+      }
+    },
+    {
+      "box": [1258.8, 6602, 1.4312, 15, 5, 2.5, 3.1],
+      "shape": "gable",
+      "wall": "#5d4433",
+      "roof": "#85867f",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "roofKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.14, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.5, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.86, 1.9, 0.9, 0.8, "#e2ddd0"]
+        ],
+        "l-1": [
+          ["T", 0.14, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.5, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.86, 1.9, 0.9, 0.8, "#e2ddd0"]
+        ],
+        "g1": [["L", 0.5, 0.05, 2.1, 2.25, "#4a2722"]],
+        "g-1": [],
+        "trim": "#e2ddd0"
+      }
+    },
+    {
+      "box": [1303.6, 6606, 0.4712, 9.4, 4, 2.4, 2.9],
+      "shape": "lean",
+      "wall": "#5d4433",
+      "roof": "#85867f",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "roofKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [["L", 0.5, 0.05, 2.2, 2.1, "#4a2722"]],
+        "l-1": [["T", 0.5, 1.9, 0.9, 0.8, "#e2ddd0"]],
+        "g1": [],
+        "g-1": [],
+        "trim": "#e2ddd0"
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [1283.5, 6587.2],
+        [1288.3, 6621.5],
+        [1270.1, 6624.0],
+        [1265.3, 6589.7]
+      ],
+      [
+        [1262.8, 6590.8],
+        [1265.7, 6611.6],
+        [1254.8, 6613.2],
+        [1251.9, 6592.4]
+      ],
+      [
+        [1299.0, 6598.0],
+        [1312.7, 6605.0],
+        [1308.2, 6614.0],
+        [1294.5, 6607.0]
+      ]
+    ]
+  }
+}
