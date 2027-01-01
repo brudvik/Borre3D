@@ -1,0 +1,85 @@
+{
+  "id": "AASGAARDSTRAND-419",
+  "title": "Bredt, grågrønt hus med rødt tak",
+  "facts": [
+    "Bredt hus med slakt, teglrødt tak og balkong over inngangen mot sør. I 1960 var det nytt og gult, og i 1963 var det malt grågrønt med hvite vinduer",
+    "En grå garasje sto ved innkjørselen i 1963, med ved stablet langs veggen",
+    "Nord for huset var det åpne jorder helt til Ra"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002687",
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115508",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Kjærveien 26",
+  "property": "2/190",
+  "buildings": [
+    {
+      "box": [-786.2, -3355.4, 1.38, 10.4, 13.4, 3.3, 7.4],
+      "shape": "gable",
+      "wall": "#8c978a",
+      "roof": "#a8584a",
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [[-0.4, 0.2, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.28, 1.2, 2, 1.35],
+          ["F", 0.76, 1.2, 1.15, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ],
+        "g-1": [
+          ["A", 0.45, 3.3, 3, 1.1],
+          ["G", 0.45, 3.9, 2.2, 1.2],
+          ["D", 0.5, 0.4, 0.95, 2.05, "#8a3f2c"],
+          ["F", 0.33, 1.3, 0.8, 0.9],
+          ["F", 0.77, 1.2, 1.15, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-801.4, -3358, -0.2, 6.2, 4, 2.4, 2.7],
+      "shape": "flat",
+      "wall": "#a5a89c",
+      "roof": "#c6c4ba",
+      "isOutbuilding": true,
+      "from": "1963-07-20",
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [["L", 0.5, 0.05, 2.4, 2, "#dcd9ce"]]
+      }
+    }
+  ],
+  "garden": {
+    "site": {
+      "planks": [[-800.4, -3361, -0.2, 4.6, 0.8, 1.2]]
+    }
+  }
+}
