@@ -2,7 +2,8 @@
  * @file Farms and houses out in the landscape, and along the way to Horten.
  *
  * The footprints are on today's map and show a roof and a shadow in the aerial photo of 1964. Colours and windows are
- * assumed, except on the farms and at the station in Horten, where the colour photos of 1960 to 1964 show them.
+ * assumed, except on the farms and at the station in Horten, where the colour photos of 1960 to 1964 show them, and
+ * west of Storgata in Horten, where a colour photo of 1969 shows the colours and the roofs.
  */
 import { SCENE } from '../core/helpers.js';
 import { castFarShadow } from '../core/far-shadows.js';

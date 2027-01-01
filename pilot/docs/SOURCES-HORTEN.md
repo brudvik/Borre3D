@@ -28,6 +28,11 @@ No picture from the films is in the model or the repository.
   the side streets were gravel, and the pavements slabs, is assumed too.
 - Houses that still stand are drawn as they look today, seen from the street. Colours in 1960 are assumed, as are the
   goods in the windows, the awnings and most shop fronts. What is only measured in the photo says so on its card.
+- **The houses west of Storgata and Borreveien**, around Redaktør Thommessens gate and Annie Skaus vei (about 250, without cards):
+  the colours, the storeys, the hipped roofs and the terraced houses are from a colour photo by Widerøe of 1969 on the Facebook page
+  «Horten Før og Nå» (<https://www.facebook.com/photo/?fbid=122113194608538035>), used with permission. The place of the camera was worked
+  out from known houses, and then each house was found in the photo (`pipeline/config/town-looks.json`). That the colours were the
+  same in 1964 is assumed.
 - The 350 houses behind the main streets are simple, with assumed heights and colours, and have no numbers. Their places
   are from the aerial photo of 18 May 1964 (©norgeibilder.no), and from today's map for those that still stand.
 - The streets from Torget to the harbour are measured in the photo of 1964. Which of them had asphalt is seen in it; the

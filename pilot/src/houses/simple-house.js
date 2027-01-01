@@ -2,6 +2,8 @@
  * @file One simple house out in the landscape: walls, roof, windows and chimney as coloured polygons.
  */
 
+import { drawSimpleHipRoof } from './simple-hip-roof.js';
+
 /** Wall colours of barns and sheds, when nothing else is known. */
 const BARN_WALLS = ['#5f302c', '#66332f', '#5f4034'];
 
@@ -38,25 +40,27 @@ function roofColour(brightness, seed) {
  * Measures and colours of a house. What the data does not tell is assumed from its size.
  *
  * @param {Array} house - x, y, angle, length, width, roof brightness, and perhaps height, wall colour and roof
- *   colour; the roof may also be `flat`. Last, `house` when it is large but no barn
+ *   colour; the roof may also be `flat`. Then `house` when it is large but no barn, or `hip` when it also has a hipped
+ *   roof, and last the height of the eaves
  */
-export function describeHouse([x, y, , length, width, brightness, top, wall, roof, use]) {
+export function describeHouse([x, y, , length, width, brightness, top, wall, roof, use, low]) {
   const seed = [...String(x * 7 + y)].reduce((a, q) => (a * 31 + q.charCodeAt(0)) | 0, 3) >>> 0;
   const area = length * width;
   const isFlat = roof == 'flat';
   const isOutbuilding = area < 62;
-  const isBarn = !isFlat && use != 'house' && area > (top ? 260 : 190);
+  const isBarn = !isFlat && !use && area > (top ? 260 : 190);
   let eaves = isBarn ? 4.8 : isOutbuilding ? 2.4 : seed % 3 ? 3.4 : 5.2;
   let ridge = eaves + (width / 2) * (isBarn ? 0.85 : 0.72);
   if (top) {
     ridge = top;
-    eaves = isFlat ? top : Math.max(2.2, top - (width / 2) * 0.78);
+    eaves = low ?? (isFlat ? top : Math.max(2.2, top - (width / 2) * 0.78));
   }
   const plain = isBarn || (isOutbuilding && seed % 2) ? BARN_WALLS[seed % 3] : HOUSE_WALLS[seed % 7];
   return {
     isBarn,
     isOutbuilding,
     isFlat,
+    isHip: use == 'hip',
     eaves,
     ridge,
     wall: wall ?? plain,
@@ -74,7 +78,7 @@ export function describeHouse([x, y, , length, width, brightness, top, wall, roo
  * @param {function(number, number, number): number[]} at - a point: along, across and up
  * @param {boolean} isNear - whether people can walk there, so that the windows need frames
  */
-function drawWindows({ isBarn, isOutbuilding, isFlat, eaves }, length, width, polygon, at, isNear) {
+function drawWindows({ isBarn, isOutbuilding, isFlat, isHip, eaves }, length, width, polygon, at, isNear) {
   const isHome = !isBarn && !isOutbuilding && !isFlat;
   const pane = (place, Y, w, h, e) => {
     if (isNear && !isBarn)
@@ -116,7 +120,7 @@ function drawWindows({ isBarn, isOutbuilding, isFlat, eaves }, length, width, po
         );
       }
     if (isBarn || isOutbuilding || isFlat) continue;
-    const gables = eaves + 1.4 < eaves + (width / 2) * 0.78 ? [[0, eaves]] : [];
+    const gables = !isHip && eaves + 1.4 < eaves + (width / 2) * 0.78 ? [[0, eaves]] : [];
     for (const [v, Y] of [[-width / 4, 1], [width / 4, 1], ...gables])
       pane((a, h, out) => at((e * length) / 2 + out, v + a, h), Y, 0.5, 1.2, e);
   }
@@ -172,7 +176,7 @@ function drawBargeboards(side, l, w, low, high, polygon, at) {
 export function drawHouse(data, ground, polygon, isNear, foot) {
   const [x, y, angle, length, width] = data;
   const house = describeHouse(data);
-  const { isBarn, isOutbuilding, isFlat, eaves, ridge, wall, roof } = house;
+  const { isBarn, isOutbuilding, isFlat, isHip, eaves, ridge, wall, roof } = house;
   const [cos, sin] = [Math.cos(angle), Math.sin(angle)];
   const covered = (colour, kind) => (isNear ? { colour, kind } : colour);
   const boards = isBarn || isOutbuilding ? SURFACE.upright : SURFACE.cladding;
@@ -186,7 +190,7 @@ export function drawHouse(data, ground, polygon, isNear, foot) {
       at(e * l, -w, foot),
       at(e * l, w, foot),
       at(e * l, w, eaves),
-      at(e * l, 0, ridge),
+      at(e * l, 0, isHip ? eaves : ridge),
       at(e * l, -w, eaves),
     );
     if (isNear)
@@ -236,8 +240,9 @@ export function drawHouse(data, ground, polygon, isNear, foot) {
     }
     return;
   }
+  if (isHip) drawSimpleHipRoof([l, w], eaves, ridge, covered(roof, SURFACE.tiles), FRAME, polygon, at);
   const slope = (ridge - eaves) / w;
-  for (const e of [-1, 1]) {
+  for (const e of isHip ? [] : [-1, 1]) {
     const edge = eaves - o * slope + 0.1;
     if (isNear) drawBargeboards(e, l + o, w + o, edge, ridge + 0.1, polygon, at);
     polygon(
