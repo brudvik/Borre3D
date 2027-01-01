@@ -3,81 +3,120 @@
   "title": "Ødegården",
   "facts": [
     "Lite, gammelt bruk i skogkanten mot Borrevannet. Veien går i en bue rundt en åkerlapp og ender på tunet",
-    "Husene er målt opp på loddrette flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
+    "På bildet fra september 1956 henger klesvasken på en lang snor foran det lave, hvite huset, og flaggstanga står ved hjørnet. Den røde låven bak har hvite luker og tak som går langt ned på østsiden",
+    "Store eiker og andre lauvtrær står tett bak husene"
   ],
   "sources": [
+    "Skråfoto fra Widerøe, 17. september 1956 (Nasjonalbiblioteket, falt i det fri), nr. 104664",
     "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
     "Kartverkets stedsnavnregister: navnet Ødegården",
     "Kartverkets adresseregister: dagens adresse"
   ],
-  "missing": ["Hvem som bodde der i 1964", "Når husene ble bygd", "Vegger, vinduer og farger. De er antatt"],
-  "basis": "map",
+  "missing": ["Hvem som bodde der i 1964", "Når husene ble bygd", "Veggene mot nord. De er antatt"],
+  "basis": "photo",
   "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
   "address": "Vikveien 500",
   "property": "42/1",
+  "replaces": [
+    [-1363.3, 2144.5],
+    [-1359.9, 2121.1]
+  ],
   "buildings": [
     {
-      "box": [-1359, 2121, 0.27, 12, 8, 3.4, 6.3],
+      "box": [-1359, 2121, 0.27, 12.4, 7.6, 3, 6.2],
       "shape": "gable",
       "wall": "#eceae2",
       "roof": "#8f6657",
       "isOld": true,
       "parts": {
-        "plinth": 0.5,
+        "plinth": 0.4,
         "chimneys": [
-          [-2.4, 0, "brick"],
-          [2.4, 0, "brick"]
+          [-4.6, 0, "brick"],
+          [-1, 0, "brick"]
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -1.5,
+            "to": 3.5,
+            "out": 2.6,
+            "high": 2.7,
+            "low": 2.1,
+            "roof": "lean",
+            "back": true
+          }
         ],
         "boarded": true,
         "wallKind": 2
       },
       "walls": {
         "l1": [
-          ["F", 0.17, 1.2, 1.1, 1.35],
-          ["F", 0.83, 1.2, 1.1, 1.35],
-          ["D", 0.5, 0.4, 0.95, 2.05, "#7a3a34"]
+          ["F", 0.3, 1.05, 1, 1.25],
+          ["F", 0.68, 1.05, 1, 1.25],
+          ["F", 0.9, 1.05, 0.9, 1.2]
         ],
         "l-1": [
-          ["F", 0.17, 1.2, 1.1, 1.35],
-          ["F", 0.83, 1.2, 1.1, 1.35]
+          ["F", 0.2, 1.05, 0.95, 1.2],
+          ["F", 0.8, 1.05, 0.95, 1.2],
+          ["D", 0.5, 0.3, 0.95, 2.05, "#7a3a34"]
         ],
         "g1": [
-          ["F", 0.3, 1.2, 1.1, 1.35],
-          ["F", 0.7, 1.2, 1.1, 1.35],
-          ["F", 0.5, 3.9, 0.95, 1.25]
+          ["F", 0.5, 1.05, 1, 1.25],
+          ["F", 0.5, 3.6, 0.8, 1]
         ],
         "g-1": [
-          ["F", 0.28, 1.2, 1.1, 1.35],
-          ["F", 0.72, 1.2, 1.1, 1.35],
-          ["F", 0.5, 3.9, 0.95, 1.25]
+          ["F", 0.5, 1.05, 1, 1.25],
+          ["F", 0.5, 3.6, 0.8, 1]
         ]
       }
     },
     {
-      "box": [-1363.4, 2144, -1.3, 8, 6, 2.7, 4.7],
+      "box": [-1363.2, 2144.6, 1.84, 12.4, 7.6, 3.8, 7],
       "shape": "gable",
       "wall": "#8a3436",
-      "roof": "#b9b5ac",
+      "roof": "#8f6657",
       "isOutbuilding": true,
       "isOld": true,
       "parts": {
-        "plinth": 0.15,
+        "plinth": 0.3,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -6.2,
+            "to": 6.2,
+            "out": 2.6,
+            "high": 3.7,
+            "low": 2,
+            "roof": "lean",
+            "features": [["k", 0.3, 1, 1, 0.5]]
+          }
+        ],
         "boarded": true,
         "chimneys": []
       },
       "walls": {
-        "l1": [
-          ["L", 0.35, 0.05, 2.3, 2.1, "#6c2b2e"],
-          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
-        ],
-        "l-1": [],
-        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
-        "g-1": []
+        "l1": [],
+        "l-1": [["L", 0.5, 0.1, 2.8, 2.8, "#6c2b2e"]],
+        "g1": [["k", 0.5, 4.7, 0.7, 0.9, "#e9e6dc"]],
+        "g-1": [
+          ["k", 0.35, 4.7, 0.7, 0.9, "#e9e6dc"],
+          ["k", 0.3, 2.5, 0.7, 0.7, "#e9e6dc"],
+          ["k", 0.62, 2.8, 0.6, 0.8, "#e9e6dc"],
+          ["L", 0.68, 0.1, 1.2, 2.1, "#e9e6dc"],
+          ["k", 0.3, 0.9, 1.1, 0.6]
+        ]
       }
     }
   ],
-  "replaces": [
-    [-1363.3, 2144.5],
-    [-1359.9, 2121.1]
-  ]
+  "garden": {
+    "flagpoles": [[-1367.5, 2113.5, 9]],
+    "washing": [
+      [-1363.5, 2112.3, 0.27],
+      [-1356, 2114.3, 0.27]
+    ],
+    "trees": [
+      ["broadleaf", -1369, 2118, 4],
+      ["broadleaf", -1350.5, 2122.5, 4]
+    ]
+  }
 }
