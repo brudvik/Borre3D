@@ -1,0 +1,53 @@
+{
+  "id": "AASGAARDSTRAND-406",
+  "title": "Langt trebygg under oppføring",
+  "facts": [
+    "Lang, smal trebygning med grønt tak som sto på stolper i 1963, halvferdig, med skråstøtter mot veggene. Den lignet mest en brakke som var flyttet hit",
+    "Tomta var tom på bildene fra 1960",
+    "Hva bygget skulle bli, vet vi ikke"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115609",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hva bygget var, og hvem som eide det",
+    "Hvordan det så ut da det var ferdig",
+    "Veggene mot vest og nord. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Sleipners vei 15A",
+  "property": "2/162",
+  "from": "1963",
+  "buildings": [
+    {
+      "box": [-1139.6, -3388.6, 1.33, 17, 6.6, 2.9, 5],
+      "shape": "gable",
+      "wall": "#cdc8b6",
+      "roof": "#6f8a7c",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.7,
+        "chimneys": [[-4.4, 0, "white"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.16, 1.1, 1, 1.1],
+          ["F", 0.38, 1.2, 0.5, 1],
+          ["F", 0.68, 1.2, 0.5, 1],
+          ["D", 0.52, 0.5, 0.95, 2.05, "#8f8672"]
+        ],
+        "l-1": [
+          ["F", 0.3, 1.1, 1, 1.1],
+          ["F", 0.7, 1.1, 1, 1.1]
+        ],
+        "g1": [],
+        "g-1": [["X", 0.5, 0.3, 5.4, 1.8, "#9a8b78"]]
+      }
+    }
+  ]
+}
