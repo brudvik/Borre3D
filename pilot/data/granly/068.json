@@ -1,0 +1,110 @@
+{
+  "id": "GRANLY-068",
+  "title": "Tveitenveien 34B, hvitt hus med stor terrasse",
+  "facts": [
+    "Hvitt hus med lysegrått tak og en stor pipe midt på mønet. Terrassen mot sør har hvitt rekkverk på en mur av naturstein",
+    "I hagen sto en gammel, grønn lastebil i juli 1960, og klesstativene var satt opp på gårdsplassen. Garasjene langs nabogrensa kom til før 1964"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002604, 002605 og 002605_HULL1",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot vest og nord sees ikke på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Tveitenveien 34B",
+  "property": "20/264",
+  "buildings": [
+    {
+      "box": [504.6, 1363, 1.645, 11.6, 8.4, 4.2, 7.8],
+      "shape": "gable",
+      "wall": "#e9e8e0",
+      "roof": "#bfbbb0",
+      "parts": {
+        "plinth": 0.9,
+        "chimneys": [[0.6, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -4.2,
+            "to": 2.2,
+            "out": 3.4,
+            "high": 1,
+            "low": 1,
+            "roof": "deck",
+            "back": true,
+            "parapet": "#eceae0",
+            "steps": true
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.66, 1.6, 1.1, 1],
+          ["k", 0.6, 0.1, 0.6, 0.5],
+          ["D", 0.6, -0.05, 0.8, 2.05, "#e6e3d8"]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.3, 1.15, 1.25],
+          ["F", 0.74, 1.2, 1, 1.4],
+          ["F", 0.42, 4.1, 1.4, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [518.6, 1370.2, 0.09, 8, 3.2, 2.3, 2.7],
+      "shape": "gable",
+      "wall": "#e2dfd4",
+      "roof": "#b2b1a9",
+      "isOutbuilding": true,
+      "from": "1964-05-18",
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [["L", 0.5, 0, 2.3, 1.9, "#8d877a"]]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [491.4, 1373.4],
+          [513, 1374]
+        ],
+        "masonry",
+        0.35
+      ]
+    ],
+    "washing": [[513.6, 1361.6, 1.6]],
+    "gone": [
+      [516.5, 1382.5],
+      [518.5, 1373.5],
+      [530.5, 1362.5]
+    ]
+  },
+  "replaces": [[534.2, 1369.8]]
+}
