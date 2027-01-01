@@ -14,7 +14,9 @@ import { addCutRoof, addCutWalls, cutCornerWall } from './cut-corners.js';
 import { cutProfile } from './half-hips.js';
 import { foundationDepth, plinthKind, stepsBegin } from './footing.js';
 import { FACADES, OLD_HOUSE, OUTBUILDING, ROOF_COLOURS, WALL_COLOURS, sharedTile } from './house-types.js';
+import { addTrim } from './house-trim.js';
 import { addLeanRoof } from './lean-roof.js';
+import { addUnevenRoof, unevenProfile } from './uneven-roof.js';
 import { addLowerWalls } from './lower-walls.js';
 import { addGabledRoof, addHippedRoof } from './roofs.js';
 import { addStreetFront } from './street-front.js';
@@ -84,6 +86,8 @@ function describe(record, parts, drawn) {
     plinth: parts.plinth ?? (isOutbuilding ? 0.08 : isOld ? 0.25 : 0.38),
     // the walls below a flat roof end at the eaves on all sides, as below a hipped one
     isHipped: record.shape == 'hip' || !!parts.flat,
+    isUneven: !!parts.uneven,
+    hasPlainGables: parts.plainGables, // an old house without decorated gables
     isLean, // one slope, highest at the wall l1
     halfHip: parts.halfHip,
     cut: parts.cut,
@@ -97,7 +101,9 @@ function describe(record, parts, drawn) {
     // cross section of the gable: [distance from the middle, height]
     profile: parts.knee
       ? brokenProfile(parts.knee, halfWidth, eaves, ridge)
-      : [[halfWidth, isLean ? ridge : eaves], ...(isLean ? [] : [[0, ridge]]), [-halfWidth, eaves]],
+      : parts.uneven
+        ? unevenProfile(parts.uneven, halfWidth, eaves, ridge)
+        : [[halfWidth, isLean ? ridge : eaves], ...(isLean ? [] : [[0, ridge]]), [-halfWidth, eaves]],
     wallMat,
     roofMat: paint(ROOF_COLOURS[record.roof] ?? record.roof, {
       kind: parts.roofKind ?? (parts.flat ? 5 : 3),
@@ -105,7 +111,7 @@ function describe(record, parts, drawn) {
     }),
     // on a slope, the boards of a shed go down to the ground
     plinthMat:
-      isOutbuilding && parts.deep && !parts.plinthColour
+      isOutbuilding && parts.deep && !parts.plinthColour && !parts.stonePlinth
         ? wallMat
         : paint(parts.plinthColour ?? (isOld ? '#8b8880' : '#a3a098'), { kind: plinthKind(parts, isOld) }),
     stoneMat: paint('#98958c', { kind: STONE.granite }),
@@ -154,60 +160,6 @@ function buildHouseWalls(house, gableColour) {
 }
 
 /**
- * Corner boards, cornice bands and the decorated gables of old houses.
- *
- * @param {Object} house - measurements and materials of the house
- */
-function addTrim(house) {
-  const { build, name, length, width, halfWidth, eaves, ridge, slope, plinth, overhang } = house,
-    { isOutbuilding, isOld, isHipped, hash, trim } = house;
-  if (!house.cut && ((!isOutbuilding && (isOld || hash % 2)) || /laave|n_g_/.test(name)))
-    for (const e of [-1, 1])
-      for (const f of [-1, 1]) {
-        build.box(
-          0.16,
-          heightAt(house, f * halfWidth) - plinth,
-          0.05,
-          trim,
-          e * (length / 2 - 0.05),
-          plinth,
-          f * (halfWidth + 0.02),
-        );
-        build.box(
-          0.05,
-          isHipped ? eaves - plinth : heightAt(house, f * (halfWidth - 0.1)) - plinth,
-          0.16,
-          trim,
-          e * (length / 2 + 0.02),
-          plinth,
-          f * (halfWidth - 0.05),
-        );
-      }
-  if (isOld && eaves > 4.2 && !isHipped) {
-    for (const e of [-1, 1]) {
-      build.box(length, 0.16, 0.05, trim, 0, 3.05, e * (halfWidth + 0.02));
-      build.box(0.05, 0.16, width, trim, e * (length / 2 + 0.02), 3.05, 0);
-    }
-  }
-  if (
-    isOld &&
-    !isHipped &&
-    !house.isLean &&
-    !house.halfHip &&
-    !house.knee &&
-    ridge - eaves > 2.3 &&
-    !/stor|langhus|hjorne/.test(name)
-  )
-    for (const e of [-1, 1]) {
-      const X = e * (length / 2 + overhang - 0.04),
-        Y = ridge - 1;
-      build.box(0.06, 0.1, (2 / slope) * 0.98, trim, X, Y, 0);
-      build.box(0.06, 1, 0.1, trim, X, Y, 0);
-      for (const f of [-1, 1]) build.box(0.05, 0.08, 1.05, trim, X, Y + 0.32, f * 0.42, f * 0.62);
-    }
-}
-
-/**
  * Is this place on a wall behind an annex or a wing?
  *
  * @param {Object} house - measurements and materials of the house
@@ -247,10 +199,11 @@ export function buildHouse(record, parts = PARTS[record.name] || {}, drawn = FAC
   else if (house.knee) addBrokenRoof(house, openings);
   else if (isHipped) addHippedRoof(house);
   else if (house.isLean) addLeanRoof(house);
+  else if (house.isUneven) addUnevenRoof(house);
   else addGabledRoof(house, openings);
   addTrim(house);
   for (const wing of wings) addWing(house, wing);
-  if (parts.lower) addLowerWalls(house, parts.lower, wings);
+  for (const lower of [parts.lower ?? []].flat()) addLowerWalls(house, lower, wings);
   for (const part of parts.raised || []) addRaisedPart(house, part);
   for (const dormer of parts.dormers || []) addDormer(house, dormer);
   for (const annex of parts.annexes || []) addAnnex(house, annex);

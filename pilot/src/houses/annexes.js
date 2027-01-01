@@ -4,6 +4,7 @@
 import { paint } from '../core/materials.js';
 import { addDoubleStairs } from './double-stairs.js';
 import { addDoorSteps, lowestGround, standOnGround } from './footing.js';
+import { addPorchRail } from './open-porches.js';
 import { addFeature } from './wall-features.js';
 import { wallPoint } from './wall-geometry.js';
 
@@ -23,7 +24,8 @@ const CHIMNEYS = {
  *
  * `roof` is `lean` (falls from the house), `gable` (ridge out from the house), `flat`, or `deck`: a terrace
  * with a parapet, where `steps` go down in front, or `sideSteps` along the house to both sides. `open` leaves the front
- * out, as in a shed for carts, and `"posts"` leaves out the sides too.
+ * out, as in a shed for carts, and `"posts"` leaves out the sides too. An open porch has a `floor`, a `rail` and
+ * `stairs`, as in open-porches.js, and `skirt` is the colour of the boards below it.
  *
  * @param {Object} house - measurements and materials of the house
  * @param {Object} annex - from house-parts.json
@@ -62,7 +64,9 @@ export function addAnnex(house, annex) {
     );
   else for (const a of [from, middle, to]) box(0.14, low - floor, 0.14, wall, a, floor, out - 0.07);
   const wallSide = { face, side, along: 0.5 + middle / size };
-  standOnGround(house, wallSide, [to - from + 0.08, out + 0.04], floor + 0.05, out / 2, plinthMat);
+  const skirt = annex.skirt ? paint(annex.skirt, { kind: 1 }) : plinthMat;
+  standOnGround(house, wallSide, [to - from + 0.08, out + 0.04], floor + 0.05, out / 2, skirt);
+  if (annex.rail) addPorchRail(house, annex, side, box);
   const o = 0.3;
   if (isGable) {
     const drop = (o * (high - low)) / (to - middle);

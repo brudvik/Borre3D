@@ -68,7 +68,8 @@ export function foundationDepth(box, known = 1.4) {
  * @param {Object} parts - from the file of the house
  * @param {boolean} isOld - built before the war
  */
-export function plinthKind({ plinthColour }, isOld) {
+export function plinthKind({ plinthColour, stonePlinth }, isOld) {
+  if (stonePlinth) return STONE.hewn;
   const { r, g, b } = linearColour(plinthColour ?? '#8b8880');
   if (g > 0.45 || Math.abs(r - b) > 0.15) return 5;
   return isOld ? STONE.hewn : STONE.concrete;
@@ -126,7 +127,7 @@ function layFlight(house, { face, side, along }, { width, top, out }, turn) {
  * @param {number[][]} line - corners of the rail: metres along the wall from the door, out from the wall, and height
  *   of the step below
  */
-function addStepRail(house, { face, side, along }, line) {
+export function addStepRail(house, { face, side, along }, line) {
   const { build, gutterMat } = house;
   const size = face == 'l' ? house.length : house.width;
   const points = line.map(([a, o, Y]) => {
@@ -226,7 +227,8 @@ export function stepsBegin(house, { annexes = [] }, features, { face, side, alon
     (one) => one.face == face && side == (one.back ? -front : front) && at > one.from && at < one.to,
   );
   if (!annex) return 0;
-  return annex.open ? annex.out : null;
+  // an open porch with a rail has its own steps
+  return annex.open && !annex.rail ? annex.out : null;
 }
 
 /**

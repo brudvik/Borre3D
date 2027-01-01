@@ -7,7 +7,7 @@ import { addDoorSteps, barnDoorHeight, standOnGround } from './footing.js';
 import { WINDOW_SIZES, place, wallPoint } from './wall-geometry.js';
 
 /**
- * Adds one feature to a wall. The code letters are explained in docs/DATA.md.
+ * Adds one feature to a wall. The code letters are explained in docs/HOUSE-PARTS.md.
  *
  * @param {Object} house - measurements and materials of the house
  * @param {string} face - 'l' for the long wall, 'g' for the gable
@@ -95,7 +95,9 @@ export function addFeature(house, face, side, [k, u, Y, W, H, f]) {
       part(W * 0.62, H * 0.3, 0.04, windowMaterial(), 0, Y + H * 0.58, 0.062);
       part(W * 0.62, H * 0.32, 0.02, paint('#2f2a26'), 0, Y + H * 0.14, 0.075);
       if (Y < 2) {
-        part(W + 0.9, 0.08, 0.9, trim, 0, Y + H + 0.25, 0.45);
+        // under low eaves there is no room for a canopy
+        const isUnderEaves = face == 'l' && Y + H + 0.33 > house.eaves - house.overhang * house.slope;
+        if (!isUnderEaves) part(W + 0.9, 0.08, 0.9, trim, 0, Y + H + 0.25, 0.45);
         const out = house.stepsFrom ? house.stepsFrom(wall) : 0;
         if (out != null) addDoorSteps(house, wall, { width: W + 0.7, top: Y, out });
       }

@@ -10,7 +10,7 @@
  */
 export function heightAt(house, across) {
   const { eaves, isHipped, profile } = house;
-  const q = Math.abs(across);
+  const q = house.isUneven ? across : Math.abs(across);
   if (isHipped) return eaves;
   if (house.isLean) return eaves + house.slope * (across + house.halfWidth);
   for (let i = 0; i < profile.length - 1; i++) {
