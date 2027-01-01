@@ -1,0 +1,71 @@
+{
+  "id": "OYENE-108",
+  "title": "Betonglageret under Norske Løve",
+  "facts": [
+    "Et lager av betong i to etasjer, bygd i 1955. Det er delvis bygd inn i berget nordvest for fortet",
+    "Taket er flatt og måler førtito ganger tretten meter",
+    "Huset står fortsatt"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "Lokalhistoriewiki, «Vealøs (Horten)» (https://lokalhistoriewiki.no/wiki/Veal%C3%B8s_(Horten)), bygd på Forsvarets verneplan",
+    "Laserhøyder fra i dag, Kartverket"
+  ],
+  "missing": ["Vinduene og dørene. Flyfotoet viser bare taket"],
+  "basis": "photo",
+  "colours": "Grå betong. Porter, vinduer og farger er antatt",
+  "buildings": [
+    {
+      "box": [2216, 6701.2, 0.6021, 42, 13, 5.2, 5.4],
+      "shape": "flat",
+      "wall": "#bdb9ad",
+      "roof": "#a9a699",
+      "isBare": true,
+      "isOutbuilding": true,
+      "base": 2.1,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 10,
+        "roofKind": 10
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.12, 0.1, 2.8, 2.6, "#5a6a5c"],
+          ["L", 0.5, 0.1, 2.8, 2.6, "#5a6a5c"],
+          ["L", 0.88, 0.1, 2.8, 2.6, "#5a6a5c"],
+          ["T", 0.08, 3.5, 1.3, 0.9, "#e8e4d8"],
+          ["T", 0.248, 3.5, 1.3, 0.9, "#e8e4d8"],
+          ["T", 0.416, 3.5, 1.3, 0.9, "#e8e4d8"],
+          ["T", 0.584, 3.5, 1.3, 0.9, "#e8e4d8"],
+          ["T", 0.752, 3.5, 1.3, 0.9, "#e8e4d8"],
+          ["T", 0.92, 3.5, 1.3, 0.9, "#e8e4d8"]
+        ],
+        "l-1": [
+          ["T", 0.08, 3.5, 1.3, 0.9, "#e8e4d8"],
+          ["T", 0.248, 3.5, 1.3, 0.9, "#e8e4d8"],
+          ["T", 0.416, 3.5, 1.3, 0.9, "#e8e4d8"],
+          ["T", 0.584, 3.5, 1.3, 0.9, "#e8e4d8"],
+          ["T", 0.752, 3.5, 1.3, 0.9, "#e8e4d8"],
+          ["T", 0.92, 3.5, 1.3, 0.9, "#e8e4d8"]
+        ],
+        "g1": [["T", 0.5, 3.5, 1.3, 0.9, "#e8e4d8"]],
+        "g-1": [
+          ["L", 0.5, 0.1, 3, 2.8, "#5a6a5c"],
+          ["T", 0.5, 3.5, 1.3, 0.9, "#e8e4d8"]
+        ],
+        "trim": "#e8e4d8"
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [2201.6, 6679.8],
+        [2241.2, 6707.0],
+        [2230.4, 6722.6],
+        [2190.8, 6695.4]
+      ]
+    ]
+  }
+}
