@@ -1,0 +1,110 @@
+{
+  "id": "KARLJOHANSVERN-056",
+  "title": "Skolen «Kong Sverre»",
+  "facts": [
+    "Bygd i 1862 for Sjøkrigsskolen etter tegninger av kaptein Thrane. Kadettene flyttet hit fra Fredriksvern i 1864",
+    "Det første huset var 22,6 meter langt. Det fikk tilbygg i 1878–80, 1900–05 og 1916, og mellombygget ble høynet i 1948–52",
+    "Det lave huset i gården ble bygd for skolens tilsynsmann i 1864 og høynet i 1950",
+    "Sjøkrigsskolen var her til 1940. I 1946 overtok Sjømilitære Korps",
+    "I 1964 var utdanningen seks år lang, med skole og praksis om hverandre. To kull på opptil 75 elever begynte hvert år",
+    "Den hvite brakka vest for skolen er revet siden, og en ny fløy fra 1989 står der"
+  ],
+  "sources": [
+    "Hortenleksikon, «Skolebygningene» (https://hortenleksikon.min-sky.org/artikkel/skolebygningene): byggeårene",
+    "Borreminne 2018, s. 40 og 44, «200 år med skole på marinestasjonen» (https://www.borreminne.com/article/488-200-ar-med-skole-pa-marinestasjonen): Sjøkrigsskolen og korpset",
+    "Landsverneplan for Forsvaret, Karljohansvern (https://lovdata.no/dokument/LF/forskrift/2006-05-31-588): hva husene ble brukt til, og byggeår",
+    "Skråfoto i farger fra Widerøe, 8. juni 1967 (Nasjonalbiblioteket, falt i det fri), nr. 176046: fargene, takene og vinduene",
+    "Foto fra 2008 av Jensens (Wikimedia Commons, falt i det fri): sørsiden, østenden, døra, relieffet og gjerdet",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Kart og laserhøyder fra Kartverket (CC BY 4.0) og OpenStreetMap (ODbL): mål og høyder"
+  ],
+  "missing": [
+    "Når relieffet med «SMC» og ankeret kom. Det er på et bilde fra 2008",
+    "Nordsiden og gården mot vest. Vinduene der er antatt",
+    "Om gjerdet av jern sto her i 1964",
+    "Rommene inne"
+  ],
+  "basis": "photo",
+  "colours": "Rød teglstein og lysegrå skifer, som på fargefotoet fra 1967",
+  "buildings": [
+    {
+      "box": [2154, 4970.2, 0.0, 48, 11.7, 9, 12.6],
+      "shape": "hip",
+      "wall": "#8d5d4a",
+      "roof": "#757a78",
+      "drawn": true,
+      "parts": {
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2165, 5001.5, 0.0, 27, 16, 9.2, 13.5],
+      "shape": "hip",
+      "wall": "#8d5d4a",
+      "roof": "#757a78",
+      "drawn": true,
+      "parts": {
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2164, 4984.8, 1.5708, 17.4, 20.8, 9, 12.5],
+      "shape": "gable",
+      "wall": "#8d5d4a",
+      "roof": "#757a78",
+      "drawn": true,
+      "parts": {
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    },
+    {
+      "box": [2143.5, 4992.5, 0.0, 16, 8, 4.9, 7.5],
+      "shape": "gable",
+      "wall": "#8d5d4a",
+      "roof": "#757a78",
+      "drawn": true,
+      "parts": {
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    }
+  ],
+  "garden": {
+    "cars": [
+      [2189.0, 4992, "car", "#3f5a6e", 90],
+      [2191.5, 4992, "car", "#c9c3b4", 90],
+      [2194.0, 4992, "car", "#7a2f2c", 90],
+      [2196.5, 4992, "car", "#5f6f5c", 90],
+      [2180.5, 4977, "car", "#d8d4c8", 92],
+      [2184.1, 4977, "car", "#2f3e4c", 92],
+      [2187.7, 4977, "car", "#8a8f86", 92]
+    ]
+  }
+}

@@ -211,6 +211,13 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
 - The gable towards the west is from the photo by Jensens (2008). Heights are from the laser model: 5.1 and 10.1 m.
 - The hall, the blackboard in the window and the wall bars are from Borreminne 2020, p. 192. What is assumed is on the card.
 
+## The school (KARLJOHANSVERN-056)
+
+- Places are from the aerial photo of 1964 and heights from the laser model. The roofs of 1964 had other ridges than those of
+  today: a gable roof between the two wings, with a flat roof to the east of it. The photo of 1964 is followed.
+- The front to the south is from two photos: Widerøe 176046 (1967) shows four windows in the gabled bay to the west, and the
+  photo by Jensens (2008) shows the eastern bay with three windows, the corner, the relief and the fence.
+
 ## The docks
 
 - **The large dock** was begun in the autumn of 1959 and was in use in the spring of 1962. It measures about 231 by 36 m in
