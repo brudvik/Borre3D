@@ -1,0 +1,53 @@
+{
+  "id": "BORRE-332",
+  "title": "Den grå løa i utkanten av jordet på Vold",
+  "facts": [
+    "Den lille, grå løa står alene der jordet møter skogholtet vest for Vold. Målene er regnet ut fra et skråfoto og flyfotoet: omtrent 9,6 × 6 m, med mønet drøyt 4 m over bakken",
+    "Veggene er av ubehandlede, grå bord, og taket er av rød tegl. Midt på langsiden mot øst er det ei bred, lys dør",
+    "Sørgavlen er halvt gjemt bak store lauvtrær på bildet fra 1963, og ved hjørnet ligger det noen lyse steiner",
+    "På dagens kart er det ikke noe hus her"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 115424 fra 20. juli 1963, i det fri, Nasjonalbiblioteket",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Dagens kart"
+  ],
+  "missing": [
+    "Når løa ble bygd, og når den ble borte",
+    "Hva den ble brukt til",
+    "Nordgavlen og vestsiden sees ikke på bildene"
+  ],
+  "basis": "photo",
+  "colours": "Grå bord og rødbrunt tegltak, som på fargefotoet fra 1963",
+  "property": "18/1",
+  "buildings": [
+    {
+      "box": [293.7, 540, 1.76, 9.6, 6, 2.6, 4.35],
+      "shape": "gable",
+      "wall": "#928d86",
+      "roof": "#7a5853",
+      "base": 31.85,
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "wallKind": 1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "boards": "#7f7a73",
+        "l1": [["L", 0.4, 0.05, 2.9, 2.3, "#a7a08f"]],
+        "g1": [],
+        "g-1": [],
+        "l-1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 288, 531.5, 7],
+      ["broadleaf", 284, 538.5, 8]
+    ]
+  },
+  "replaces": [[273, 550.7]]
+}
