@@ -1,0 +1,92 @@
+{
+  "id": "BORRE-336",
+  "title": "Løa på knausen på Vold",
+  "facts": [
+    "Den lille løa står på en knaus midt på jordet vest for Borreveien, der gårdsveiene møtes. Målene er regnet ut fra et skråfoto fra 1950 og flyfotoet fra 1964: omtrent 8,5 × 6,2 m, med mønet snaut 5 m over bakken",
+    "Veggene er av ubehandlede bord, og taket har tegl. I østgavlen er det ei høy, lys dør og ei luke over",
+    "På knausen ligger det rester av gamle gråsteinsmurer, et lite, lavt krypinn av stein og et skrått gjerde. De vises på begge bildene",
+    "På dagens kart er det ikke noe hus her"
+  ],
+  "sources": [
+    "Widerøes skråfoto nr. 022276 fra 19. mai 1950, fotograf Helge Skappel, i det fri, Nasjonalbiblioteket",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Dagens kart"
+  ],
+  "missing": [
+    "Når løa ble bygd, og når den ble borte",
+    "Hva murene har vært",
+    "Nordsiden og vestgavlen sees ikke på bildene"
+  ],
+  "basis": "photo",
+  "colours": "Grå bord og lyst tegltak. Bildet er svart-hvitt, så fargene er antatt",
+  "buildings": [
+    {
+      "box": [286.6, 805.6, 0.2, 8.5, 6.2, 2.05, 4.75],
+      "shape": "gable",
+      "wall": "#8c867d",
+      "roof": "#8a675b",
+      "base": 30.15,
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "wallKind": 1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "boards": "#7f7a72",
+        "g1": [
+          ["L", 0.67, 0.05, 1.9, 2, "#c5bfb2"],
+          ["X", 0.44, 2.2, 0.6, 0.9, "#a29c90"]
+        ],
+        "l1": [["X", 0.5, 0.3, 2.4, 1.5, "#827c73"]],
+        "g-1": [],
+        "l-1": []
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [284.9, 796.1],
+          [288.5, 791.1],
+          [291, 789.5]
+        ],
+        "stone",
+        0.7
+      ],
+      [
+        [
+          [296.4, 788.2],
+          [303.8, 782.8],
+          [305.8, 780.6]
+        ],
+        "stone",
+        0.7
+      ],
+      [
+        [
+          [302.8, 795.2],
+          [304.9, 790.6]
+        ],
+        "stone",
+        1
+      ],
+      [
+        [
+          [276.4, 807.1],
+          [279, 797.4],
+          [285, 793.5]
+        ],
+        "grey",
+        1
+      ]
+    ],
+    "bushes": [
+      ["bush", 300.8, 808.8, 1.8],
+      ["bush", 303.3, 803.2, 1.4]
+    ]
+  },
+  "replaces": [[286, 805]]
+}
