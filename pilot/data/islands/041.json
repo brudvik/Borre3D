@@ -1,0 +1,76 @@
+{
+  "id": "OYENE-041",
+  "title": "Huset med pipene ved veien",
+  "facts": [
+    "Et lite hus med saltak, piper og en ark mot sør. Det ligner et bolighus",
+    "En smal hage eller plass ligger ned mot vika",
+    "Øya hørte til marinen og var stengt for folk flest. Her ble det lagret ammunisjon og arbeidet med sprengstoff"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "Wikipedia, «Mellomøya» (https://no.wikipedia.org/wiki/Mellom%C3%B8ya)"
+  ],
+  "missing": [
+    "Hva huset ble brukt til i 1964, og når det ble bygd",
+    "Hvem som bodde eller arbeidet her",
+    "Vinduene og dørene. Flyfotoet viser bare taket"
+  ],
+  "basis": "photo",
+  "colours": "Hvitmalt kledning og lyst tak. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [475.6, 6808, 0.3142, 10.4, 7.6, 2.9, 5],
+      "shape": "gable",
+      "wall": "#e9e5d8",
+      "roof": "#90908a",
+      "parts": {
+        "chimneys": [[-0.2, 0.05, "brick"]],
+        "wallKind": 1,
+        "plinth": 0.5,
+        "plinthColour": "#8d8a82",
+        "roofKind": 1,
+        "dormers": [
+          {
+            "at": 0.2,
+            "width": 2.2,
+            "sill": 3.2,
+            "eave": 4.2,
+            "ridge": 4.5,
+            "shape": "lean",
+            "features": [["T", 0.5, 3.3, 1.2, 0.8, "#efece2"]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.15, 0.95, 1.1, 1.15, "#efece2"],
+          ["T", 0.5, 0.95, 1.1, 1.15, "#efece2"],
+          ["T", 0.85, 0.95, 1.1, 1.15, "#efece2"]
+        ],
+        "l-1": [
+          ["D", 0.5, 0.25, 0.9, 2, "#6a4a34"],
+          ["T", 0.18, 1.1, 0.8, 0.9, "#efece2"],
+          ["T", 0.82, 1.1, 0.8, 0.9, "#efece2"]
+        ],
+        "g1": [["T", 0.5, 1, 1.1, 1.1, "#efece2"]],
+        "g-1": [["T", 0.5, 1, 1.1, 1.1, "#efece2"]],
+        "trim": "#efece2"
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [469.9, 6799.0],
+        [485.5, 6804.1],
+        [481.3, 6817.0],
+        [465.7, 6811.9]
+      ]
+    ],
+    "bushes": [
+      [468, 6799, 1.8],
+      [482, 6799, 1.6]
+    ]
+  }
+}

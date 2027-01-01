@@ -1,0 +1,64 @@
+{
+  "id": "OYENE-051",
+  "title": "Det brede magasinet i sørvest",
+  "facts": [
+    "Et hus på tjueen meter med saltak, der veien til de sørlige magasinene tar av",
+    "Øya hørte til marinen og var stengt for folk flest. Her ble det lagret ammunisjon og arbeidet med sprengstoff"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "Wikipedia, «Mellomøya» (https://no.wikipedia.org/wiki/Mellom%C3%B8ya)"
+  ],
+  "missing": [
+    "Hva huset ble brukt til i 1964, og når det ble bygd",
+    "Vinduene og dørene. Flyfotoet viser bare taket"
+  ],
+  "basis": "photo",
+  "colours": "Rødmalt treverk og lyst tak. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [538, 6470, 0.6632, 21, 11.4, 3.4, 5.6],
+      "shape": "gable",
+      "wall": "#7f3029",
+      "roof": "#85867f",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "roofKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.14, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.38, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.62, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.86, 1.9, 0.9, 0.8, "#e2ddd0"]
+        ],
+        "l-1": [
+          ["T", 0.14, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.38, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.62, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.86, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["L", 0.5, 0.05, 2.2, 2.3, "#4a2722"]
+        ],
+        "g1": [],
+        "g-1": [],
+        "trim": "#e2ddd0"
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [532.7, 6454.8],
+        [554.0, 6471.5],
+        [543.3, 6485.2],
+        [522.0, 6468.5]
+      ]
+    ]
+  }
+}

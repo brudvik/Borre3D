@@ -1,0 +1,46 @@
+{
+  "id": "OYENE-035",
+  "title": "Brua over Løvøysund",
+  "facts": [
+    "Trebru på peler mellom Løvøya og Mellomøya, omtrent 95 meter lang",
+    "Tyskerne bygde brua tidlig i 1940-årene, sammen med veien langs stranda på Løvøya",
+    "Mellomøya var stengt for folk flest. Øya var militær, og brua førte rett inn på området til marinen",
+    "Brua sto til 1995"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "ut.no, «Løvøya i Horten» (https://ut.no/turforslag/115305): brua, veien og årene",
+    "Wikipedia, «Løvøya (Horten)» (https://no.wikipedia.org/wiki/L%C3%B8v%C3%B8ya_(Horten))"
+  ],
+  "missing": [
+    "Bilder av brua fra siden. Pelebukkene, bjelkene og rekkverket er antatt",
+    "Om det sto port eller skilt her i 1964"
+  ],
+  "basis": "photo",
+  "colours": "Grått, værbitt treverk på mørke, tjærede peler. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [356.5, 6997.6, -0.2443, 94, 5, 4.2, 4.9],
+      "shape": "flat",
+      "wall": "#7d776e",
+      "roof": "#6f7a45",
+      "isBare": true,
+      "parts": {
+        "chimneys": [],
+        "flat": {
+          "edge": "#8a857b",
+          "high": 0.1,
+          "over": 0
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      },
+      "drawn": true
+    }
+  ]
+}

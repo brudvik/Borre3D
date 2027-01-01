@@ -7,7 +7,7 @@ import cv2
 import numpy as np
 
 from .files import read_config, read_json, write_json
-from .island_ground import island_ground, north_coast
+from .island_ground import dig_plots, island_ground, north_coast
 from .karljohansvern import paint_shore
 from .land_photo import find_woods, hidden_by_houses, read_photo, tree_places, write_tile
 from .landscape_colour import paint_open_land
@@ -24,6 +24,7 @@ FINE = Canvas(AREA.west, AREA.north, 1.6, round(AREA.width * 1.6), round(AREA.he
 SPACING = 2.5  # metres between the points of the tiles, on the same lines as those at Karljohansvern
 WOOD_STEP = 7  # metres. In the woods there is one tree in a square of this size
 CONIFER_TONE = 78  # in the photo, the crowns of spruce and pine are darker than this, for the other trees stood bare
+LOWEST_ROOT = .9  # metres above zero. No tree stands lower, for the sea would reach it
 
 
 def _tiles(config, heights, roads):
@@ -52,7 +53,7 @@ def _thin_out(x, y, woods, rng):
     return keep
 
 
-def _plant(config, image, sea, woods, closed, rng):
+def _plant(config, image, sea, woods, closed, heights, rng):
     """The trees that the photo shows, and those in the settings. The dark crowns are pines and spruces."""
     lines = [(dense(line)[0], width / 2) for line, width in
              [road[1:3] for road in config["roads"]] + [drive[:2] for drive in config["drives"]]]
@@ -60,13 +61,15 @@ def _plant(config, image, sea, woods, closed, rng):
     bare = dict(config, treeless=config["treeless"] + config["stony"] + ponds)
     x, y, rows, columns, dark = tree_places(image, sea, woods, closed, bare, lines, AREA)
     keep = _thin_out(x, y, woods[rows, columns], rng)
+    keep &= heights[rows, columns] > LOWEST_ROOT
     x, y, rows, columns = x[keep], y[keep], rows[keep], columns[keep]
     tone, in_woods = dark[rows, columns], woods[rows, columns]
-    high = AREA.draw_polygons(config["pines"])[rows, columns] > 127
+    high, leafy = [AREA.draw_polygons(config[name])[rows, columns] > 127 for name in ("pines", "leafy")]
     trees = []
     for i in range(len(x)):
         draw = rng.random()
-        if tone[i] < CONIFER_TONE:
+        # where the wood was bare in May, the dark spots are mostly the shadows of trees without leaves
+        if draw < .12 if leafy[i] and not high[i] else tone[i] < CONIFER_TONE:
             kind = "pine" if draw < (.75 if high[i] else .3) else "spruce"
             height = rng.uniform(9, 16)
         else:
@@ -91,6 +94,7 @@ def run():
     colours = paint_open_land(np.where(sea, 128, image), woods, hidden | sea, rng)
     colours = paint_shore(colours, config, image, heights, sea, AREA)
     colours = cv2.resize(colours.astype("f4"), FINE.shape[::-1], interpolation=cv2.INTER_LINEAR)
+    colours = dig_plots(colours, config["plots"], FINE)
     surfaces = {"concrete": ASPHALT, "gravel": GRAVEL}
     laid = [Road(name, line, width, surfaces[surface]) for name, line, width, surface in config["roads"]]
     for tile in config["tiles"]:
@@ -99,6 +103,6 @@ def run():
                         read_json(DATA / "scene.json")["wideTerrain"])
     write_json(DATA / "islands-land.json", dict(
         tiles=_tiles(config, heights, roads), coast=coast, bridges=[], ponds=config["ponds"],
-        trees=_plant(config, image, sea, woods, hidden, rng), verges=make_verges(config, roads),
+        trees=_plant(config, image, sea, woods, hidden, heights, rng), verges=make_verges(config, roads),
         **{name: config[name] for name in ("fences", "bushRows", "poleLines")}))
     return image, woods, heights

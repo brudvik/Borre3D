@@ -1,0 +1,90 @@
+{
+  "id": "OYENE-057",
+  "title": "Huset under trærne i sør",
+  "facts": [
+    "Et hus på seksten meter, delvis skjult av trekroner, og et lite skur like ovenfor",
+    "Øya hørte til marinen og var stengt for folk flest. Her ble det lagret ammunisjon og arbeidet med sprengstoff"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "Wikipedia, «Mellomøya» (https://no.wikipedia.org/wiki/Mellom%C3%B8ya)"
+  ],
+  "missing": [
+    "Hva huset ble brukt til i 1964, og når det ble bygd",
+    "Hvor langt huset gikk mot øst. Trærne skjuler enden",
+    "Vinduene og dørene. Flyfotoet viser bare taket"
+  ],
+  "basis": "photo",
+  "colours": "Grått treverk. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [706.4, 6412.6, -0.2269, 16, 6, 2.9, 4.5],
+      "shape": "gable",
+      "wall": "#a9a39b",
+      "roof": "#85867f",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "roofKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.14, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.5, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.86, 1.9, 0.9, 0.8, "#e2ddd0"]
+        ],
+        "l-1": [
+          ["T", 0.14, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.86, 1.9, 0.9, 0.8, "#e2ddd0"],
+          ["L", 0.5, 0.05, 2.2, 2.3, "#4a2722"]
+        ],
+        "g1": [],
+        "g-1": [["L", 0.5, 0.05, 2.52, 2.5, "#4a2722"]],
+        "trim": "#e2ddd0"
+      }
+    },
+    {
+      "box": [697.4, 6431, 0.1745, 4.4, 3.6, 2.2, 2.5],
+      "shape": "lean",
+      "wall": "#5d4433",
+      "roof": "#85867f",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "roofKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [["L", 0.5, 0.05, 1.512, 1.9500000000000002, "#4a2722"]],
+        "g-1": [],
+        "trim": "#e2ddd0"
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [694.3, 6409.2],
+        [715.8, 6404.3],
+        [718.5, 6416.0],
+        [697.0, 6420.9]
+      ],
+      [
+        [693.1, 6425.4],
+        [703.4, 6427.2],
+        [701.7, 6436.6],
+        [691.4, 6434.8]
+      ]
+    ]
+  }
+}

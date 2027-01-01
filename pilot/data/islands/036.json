@@ -1,0 +1,133 @@
+{
+  "id": "OYENE-036",
+  "title": "Badebryggene og småbåtene på Løvøya",
+  "facts": [
+    "Langs stranda lå det en smal brygge nedenfor nesten hver hytte. De er tegnet der de ligger på flyfotoet",
+    "Båtene er også tegnet der de lå den dagen bildet ble tatt, både på vannet og på land",
+    "Veien til tyskerne skilte hyttene fra bryggene",
+    "I den grunne bukta nord for brua ved Drasund lå det en liten båthavn med ei brygge på omtrent 25 meter"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "ut.no, «Løvøya i Horten» (https://ut.no/turforslag/115305): hyttene og veien",
+    "Wikipedia, «Løvøya (Horten)» (https://no.wikipedia.org/wiki/L%C3%B8v%C3%B8ya_(Horten))"
+  ],
+  "missing": [
+    "Hvem som eide bryggene og båtene",
+    "Slaget og fargene på båtene. Flyfotoet viser bare lengden og formen"
+  ],
+  "basis": "photo",
+  "colours": "Grått treverk på mørke stolper. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [-831.6, 7438.2, 1.6406, 18, 2, 1.1, 1.8],
+      "shape": "flat",
+      "wall": "#7d776e",
+      "roof": "#6f7a45",
+      "isBare": true,
+      "parts": {
+        "chimneys": [],
+        "flat": {
+          "edge": "#8a857b",
+          "high": 0.1,
+          "over": 0
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      },
+      "drawn": true
+    },
+    {
+      "box": [-230.6, 7008.9, 4.1539, 12, 1.5, 1.1, 1.8],
+      "shape": "flat",
+      "wall": "#7d776e",
+      "roof": "#6f7a45",
+      "isBare": true,
+      "parts": {
+        "chimneys": [],
+        "flat": {
+          "edge": "#8a857b",
+          "high": 0.1,
+          "over": 0
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      },
+      "drawn": true
+    },
+    {
+      "box": [23.9, 7024.8, -1.2915, 10, 1.5, 1.1, 1.8],
+      "shape": "flat",
+      "wall": "#7d776e",
+      "roof": "#6f7a45",
+      "isBare": true,
+      "parts": {
+        "chimneys": [],
+        "flat": {
+          "edge": "#8a857b",
+          "high": 0.1,
+          "over": 0
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      },
+      "drawn": true
+    },
+    {
+      "box": [128.1, 7031.8, 1.5708, 9.6, 1.5, 1.1, 1.8],
+      "shape": "flat",
+      "wall": "#7d776e",
+      "roof": "#6f7a45",
+      "isBare": true,
+      "parts": {
+        "chimneys": [],
+        "flat": {
+          "edge": "#8a857b",
+          "high": 0.1,
+          "over": 0
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      },
+      "drawn": true
+    },
+    {
+      "box": [228.4, 7018, -1.8326, 11.3, 1.5, 1.1, 1.8],
+      "shape": "flat",
+      "wall": "#7d776e",
+      "roof": "#6f7a45",
+      "isBare": true,
+      "parts": {
+        "chimneys": [],
+        "flat": {
+          "edge": "#8a857b",
+          "high": 0.1,
+          "over": 0
+        }
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      },
+      "drawn": true
+    }
+  ]
+}

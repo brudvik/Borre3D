@@ -1,0 +1,126 @@
+{
+  "id": "OYENE-042",
+  "title": "De to husene på østsida av veien",
+  "facts": [
+    "To hus med saltak side om side. Det vestre har pipe og en liten ark",
+    "Foran husene er det en åpen plass mot veien",
+    "Øya hørte til marinen og var stengt for folk flest. Her ble det lagret ammunisjon og arbeidet med sprengstoff"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "Wikipedia, «Mellomøya» (https://no.wikipedia.org/wiki/Mellom%C3%B8ya)"
+  ],
+  "missing": [
+    "Hva huset ble brukt til i 1964, og når det ble bygd",
+    "Om husene var boliger eller arbeidsrom",
+    "Flaggstanga er antatt",
+    "Vinduene og dørene. Flyfotoet viser bare taket"
+  ],
+  "basis": "photo",
+  "colours": "Gul og rødmalt kledning. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [509, 6812, 0.2793, 13.6, 8.2, 2.9, 5.2],
+      "shape": "gable",
+      "wall": "#d8c68f",
+      "roof": "#90908a",
+      "parts": {
+        "chimneys": [[0.15, 0.05, "brick"]],
+        "wallKind": 1,
+        "plinth": 0.5,
+        "plinthColour": "#8d8a82",
+        "roofKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.15, 0.95, 1.1, 1.15, "#efece2"],
+          ["T", 0.38, 0.95, 1.1, 1.15, "#efece2"],
+          ["T", 0.62, 0.95, 1.1, 1.15, "#efece2"],
+          ["T", 0.85, 0.95, 1.1, 1.15, "#efece2"]
+        ],
+        "l-1": [
+          ["D", 0.5, 0.25, 0.9, 2, "#6a4a34"],
+          ["T", 0.18, 1.1, 0.8, 0.9, "#efece2"],
+          ["T", 0.82, 1.1, 0.8, 0.9, "#efece2"]
+        ],
+        "g1": [["T", 0.5, 1, 1.1, 1.1, "#efece2"]],
+        "g-1": [["T", 0.5, 1, 1.1, 1.1, "#efece2"]],
+        "trim": "#efece2"
+      }
+    },
+    {
+      "box": [528, 6809.6, 0.3491, 10.6, 8.4, 2.8, 5],
+      "shape": "gable",
+      "wall": "#8a4232",
+      "roof": "#90908a",
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "plinth": 0.5,
+        "plinthColour": "#8d8a82",
+        "roofKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.15, 0.95, 1.1, 1.15, "#efece2"],
+          ["T", 0.5, 0.95, 1.1, 1.15, "#efece2"],
+          ["T", 0.85, 0.95, 1.1, 1.15, "#efece2"]
+        ],
+        "l-1": [
+          ["D", 0.5, 0.25, 0.9, 2, "#6a4a34"],
+          ["T", 0.18, 1.1, 0.8, 0.9, "#efece2"],
+          ["T", 0.82, 1.1, 0.8, 0.9, "#efece2"]
+        ],
+        "g1": [["T", 0.5, 1, 1.1, 1.1, "#efece2"]],
+        "g-1": [["T", 0.5, 1, 1.1, 1.1, "#efece2"]],
+        "trim": "#efece2"
+      }
+    },
+    {
+      "box": [498.6, 6816.4, 0.3142, 9, 2.2, 2, 2.3],
+      "shape": "lean",
+      "wall": "#5d4433",
+      "roof": "#85867f",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "roofKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [["L", 0.5, 0.05, 2.2, 1.7, "#4a2722"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#e2ddd0"
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [501.5, 6802.5],
+        [520.4, 6807.9],
+        [516.5, 6821.5],
+        [497.6, 6816.1]
+      ],
+      [
+        [522.7, 6800.0],
+        [538.3, 6805.7],
+        [533.3, 6819.2],
+        [517.7, 6813.5]
+      ],
+      [
+        [492.7, 6810.2],
+        [507.0, 6814.8],
+        [504.5, 6822.6],
+        [490.2, 6818.0]
+      ]
+    ],
+    "flagpoles": [[502, 6801, 9]]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "OYENE-014",
+  "title": "Hytta vest i skråningen",
+  "facts": [
+    "En hytte med lyst saltak og et lavere tilbygg i sørøst",
+    "Fra 1930-årene ble det bygd hytter i skråningen mot sør på Løvøya, med utsikt over Indre Havn"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "ut.no, «Løvøya i Horten» (https://ut.no/turforslag/115305)",
+    "Wikipedia, «Løvøya (Horten)» (https://no.wikipedia.org/wiki/L%C3%B8v%C3%B8ya_(Horten))"
+  ],
+  "missing": [
+    "Hvem som eide hytta, og året den ble bygd",
+    "Veggene, vinduene og fargene. Flyfotoet viser bare taket",
+    "Flaggstanga er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Gulbrun kledning og lyst tak. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [-247.6, 7059, -0.9774, 8.4, 5.6, 2.4, 4],
+      "shape": "gable",
+      "wall": "#8c6b3d",
+      "roof": "#7a7b75",
+      "parts": {
+        "chimneys": [[0.1, 0, "brick"]],
+        "wallKind": 1,
+        "plinth": 0.5,
+        "plinthColour": "#8d8a82",
+        "roofKind": 4
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.15, 0.95, 1.1, 1.15, "#efece2"],
+          ["T", 0.5, 0.95, 1.7, 1.15, "#efece2"],
+          ["T", 0.85, 0.95, 1.1, 1.15, "#efece2"]
+        ],
+        "l-1": [
+          ["D", 0.5, 0.25, 0.9, 2, "#4f5b4a"],
+          ["T", 0.18, 1.1, 0.8, 0.9, "#efece2"],
+          ["T", 0.82, 1.1, 0.8, 0.9, "#efece2"]
+        ],
+        "g1": [["T", 0.5, 1, 1.1, 1.1, "#efece2"]],
+        "g-1": [["T", 0.5, 1, 1.1, 1.1, "#efece2"]],
+        "trim": "#efece2"
+      }
+    },
+    {
+      "box": [-243.2, 7053.4, -0.9774, 2.8, 4, 2, 2.6],
+      "shape": "lean",
+      "wall": "#8c6b3d",
+      "roof": "#7a7b75",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [-257.1, 7061.9],
+        [-248.5, 7049.1],
+        [-238.1, 7056.1],
+        [-246.7, 7068.9]
+      ],
+      [
+        [-250.5, 7054.4],
+        [-245.0, 7046.3],
+        [-235.9, 7052.4],
+        [-241.4, 7060.5]
+      ]
+    ],
+    "flagpoles": [[-252, 7052, 6]]
+  }
+}

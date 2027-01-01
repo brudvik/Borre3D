@@ -1,0 +1,67 @@
+{
+  "id": "OYENE-055",
+  "title": "Det røde magasinet ved kaia",
+  "facts": [
+    "Et rødt hus med lyst tak og et hvitt vindu i gavlen. Slik ser det ut på fotografiet fra 1967",
+    "Veien fra kaia deler seg foran huset",
+    "Huset står fortsatt",
+    "Øya hørte til marinen og var stengt for folk flest. Her ble det lagret ammunisjon og arbeidet med sprengstoff"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "Skråfoto i farger fra Widerøe, 8. juni 1967 (Nasjonalbiblioteket, falt i det fri), nr. 176046: fargene, sett langt borte",
+    "Wikipedia, «Mellomøya» (https://no.wikipedia.org/wiki/Mellom%C3%B8ya)"
+  ],
+  "missing": [
+    "Hva huset ble brukt til i 1964, og når det ble bygd",
+    "Vinduene og dørene. Flyfotoet viser bare taket"
+  ],
+  "basis": "photo",
+  "colours": "Rødmalt treverk og lyst tak, som på fotografiet fra 1967",
+  "buildings": [
+    {
+      "box": [586.6, 6408.4, 0.2269, 17.6, 8, 3.4, 5.4],
+      "shape": "gable",
+      "wall": "#86281f",
+      "roof": "#85867f",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "roofKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.14, 1.6, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.38, 1.6, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.62, 1.6, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.86, 1.6, 0.9, 0.8, "#e2ddd0"]
+        ],
+        "l-1": [
+          ["T", 0.14, 1.6, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.38, 1.6, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.62, 1.6, 0.9, 0.8, "#e2ddd0"],
+          ["T", 0.86, 1.6, 0.9, 0.8, "#e2ddd0"],
+          ["L", 0.5, 0.05, 2.2, 2.3, "#4a2722"]
+        ],
+        "g1": [],
+        "g-1": [],
+        "trim": "#e2ddd0"
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [576.7, 6398.9],
+        [599.7, 6404.2],
+        [596.5, 6417.9],
+        [573.5, 6412.6]
+      ]
+    ]
+  }
+}

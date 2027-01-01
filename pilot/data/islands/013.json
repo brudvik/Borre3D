@@ -1,0 +1,62 @@
+{
+  "id": "OYENE-013",
+  "title": "Den lille hytta ved lysningen",
+  "facts": [
+    "En liten hytte med grått tak og en lys platting mot sørøst",
+    "Foran hytta er skogen hogd i et bredt belte ned mot sjøen",
+    "Fra 1930-årene ble det bygd hytter i skråningen mot sør på Løvøya, med utsikt over Indre Havn"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "ut.no, «Løvøya i Horten» (https://ut.no/turforslag/115305)",
+    "Wikipedia, «Løvøya (Horten)» (https://no.wikipedia.org/wiki/L%C3%B8v%C3%B8ya_(Horten))"
+  ],
+  "missing": [
+    "Hvem som eide hytta, og året den ble bygd",
+    "Veggene, vinduene og fargene. Flyfotoet viser bare taket",
+    "Flaggstanga er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Gråblå kledning. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [-318.4, 7156.4, -0.8727, 6.8, 6.2, 2.4, 3.9],
+      "shape": "gable",
+      "wall": "#6f7d83",
+      "roof": "#696863",
+      "parts": {
+        "chimneys": [[0.1, 0.1, "brick"]],
+        "wallKind": 1,
+        "plinth": 0.5,
+        "plinthColour": "#8d8a82",
+        "roofKind": 4
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.15, 0.95, 1.7, 1.15, "#efece2"],
+          ["T", 0.85, 0.95, 1.1, 1.15, "#efece2"]
+        ],
+        "l-1": [
+          ["D", 0.5, 0.25, 0.9, 2, "#4f5b4a"],
+          ["T", 0.18, 1.1, 0.8, 0.9, "#efece2"],
+          ["T", 0.82, 1.1, 0.8, 0.9, "#efece2"]
+        ],
+        "g1": [["T", 0.5, 1, 1.1, 1.1, "#efece2"]],
+        "g-1": [["T", 0.5, 1, 1.1, 1.1, "#efece2"]],
+        "trim": "#efece2"
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [-327.9, 7157.4],
+        [-319.0, 7146.9],
+        [-308.9, 7155.4],
+        [-317.8, 7165.9]
+      ]
+    ],
+    "flagpoles": [[-323, 7151, 6]]
+  }
+}

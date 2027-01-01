@@ -1,0 +1,62 @@
+{
+  "id": "OYENE-064",
+  "title": "Det hvite huset på sørøstpynten",
+  "facts": [
+    "Et lite hus for seg selv på pynten mot Indre Havn. Den hvite veggen er synlig på fotografiet fra 1967",
+    "Øya hørte til marinen og var stengt for folk flest. Her ble det lagret ammunisjon og arbeidet med sprengstoff"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "Skråfoto i farger fra Widerøe, 8. juni 1967 (Nasjonalbiblioteket, falt i det fri), nr. 176046: fargene, sett langt borte",
+    "Wikipedia, «Mellomøya» (https://no.wikipedia.org/wiki/Mellom%C3%B8ya)"
+  ],
+  "missing": [
+    "Hva huset ble brukt til i 1964, og når det ble bygd",
+    "Vinduene og dørene. Flyfotoet viser bare taket"
+  ],
+  "basis": "photo",
+  "colours": "Hvitmalt treverk, som på fotografiet fra 1967",
+  "buildings": [
+    {
+      "box": [770.6, 6381.6, -0.2793, 12.6, 6.6, 2.8, 4.4],
+      "shape": "gable",
+      "wall": "#e9e5d8",
+      "roof": "#85867f",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1,
+        "roofKind": 1,
+        "plinth": 0.3,
+        "plinthColour": "#8f8c85"
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.14, 1.9, 0.9, 0.8, "#7c766a"],
+          ["T", 0.5, 1.9, 0.9, 0.8, "#7c766a"],
+          ["T", 0.86, 1.9, 0.9, 0.8, "#7c766a"]
+        ],
+        "l-1": [
+          ["T", 0.14, 1.9, 0.9, 0.8, "#7c766a"],
+          ["T", 0.5, 1.9, 0.9, 0.8, "#7c766a"],
+          ["T", 0.86, 1.9, 0.9, 0.8, "#7c766a"]
+        ],
+        "g1": [],
+        "g-1": [["L", 0.5, 0.05, 2.6, 2.5, "#4a2722"]],
+        "trim": "#7c766a"
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [759.9, 6378.1],
+        [777.8, 6373.0],
+        [781.3, 6385.1],
+        [763.4, 6390.2]
+      ]
+    ]
+  }
+}

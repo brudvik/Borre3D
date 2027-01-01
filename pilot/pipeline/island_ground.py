@@ -29,6 +29,9 @@ CANOPY = 9  # metres that the coarse ground is raised in the woods
 FAR_BED = -5
 SEA = np.array([70, 122, 118], "f4")  # Lab. The page draws the water itself, above this
 
+PLOT_SOIL = [92, 131, 139]  # Lab. Dug in the spring
+PLOT_ROW = 2.6  # metres between the rows that can be told apart in the picture
+
 
 @lru_cache(maxsize=1)
 def _laser():
@@ -66,6 +69,19 @@ def island_ground(config, canvas):
         heights[near & land] = quay["level"]
     lowest = SHORE + np.minimum(from_water * .1, .9)
     return np.where(land, np.maximum(heights, lowest), bed).astype("f4"), ~land
+
+
+def dig_plots(colours, plots, canvas):
+    """Give the small fields bare, dark soil in rows. A plot is its outline, and the angle of the rows in degrees."""
+    x, y = canvas.grid()
+    for outline, degrees in plots:
+        angle = np.deg2rad(degrees)
+        across = y * np.cos(angle) - x * np.sin(angle)
+        rows = np.sin(across * 2 * np.pi / PLOT_ROW) * 4 + np.sin(across * 2 * np.pi / (PLOT_ROW * 4.7)) * 5
+        weight = blur(canvas.draw_polygons([outline]) / 255., .9)[..., None] * .92
+        soil = np.dstack([PLOT_SOIL[0] + rows, *(np.full_like(rows, tone) for tone in PLOT_SOIL[1:])])
+        colours = colours * (1 - weight) + soil * weight
+    return colours.astype("f4")
 
 
 def _far_laser(kind):

@@ -76,3 +76,44 @@ family, the scrap from 1956 and the makes of the cars, and has a photo of the be
 
 **Assumed:** the walls, windows and colours of the house and the barn, which car stood where, what the heap was made of,
 the place of the lorry (a Fargo is told of), and the sorted metal by the barn.
+
+## The cabins on Løvøya (OYENE-006 to 034)
+
+About thirty cabins and small houses, each drawn where its roof is in the photo of 1964: place, direction, length and
+width, lean-tos, terraces and walls. The height follows from the shadows and from today's laser heights where the house
+still stands. [ut.no](https://ut.no/turforslag/115305) tells that the cabins came from the 1930s, and that the road along
+the shore was laid through the plots by the Germans in the war. The small fields below Øya are dug soil in the picture of
+the ground, in the outlines of the photo (`plots` in `pipeline/config/islands.json`).
+
+**Assumed:** the walls, the windows, the colours and the flagpoles, and which roofs had chimneys. Nothing was found on who
+owned the cabins.
+
+## The bridge over Løvøysund (OYENE-035)
+
+The line, the length and the width are from the photo of 1964, and the road meets the ground of today's laser heights at
+both ends, about four metres above the sea. [ut.no](https://ut.no/turforslag/115305) tells that the Germans built it on
+piles in the early 1940s, and that it stood until 1995. **Assumed:** the trestles, the beams, the planks and the rails.
+
+## The jetties and the small boats (OYENE-036)
+
+Twenty-four jetties and twenty-eight boats, each with the place, the length and the direction it has in the photo of
+18 May 1964. **Assumed:** the kinds and the colours of the boats, and that the jetties were planks on posts.
+
+## The woods on the islands
+
+The leaf trees stood bare when the photo was taken, so their crowns are not in it, only the trunks and their shadows. A
+photo in colour from Widerøe, 8 June 1967 (Nasjonalbiblioteket, no. 176046, public domain), shows that leafy wood covered
+Mellomøya and the west of Østøya. There the trees are planted on the dark spots of 1964 (`leafy` in the config), one in
+every square of seven metres. **Assumed:** the kinds and the heights of the single trees.
+
+## The houses on Mellomøya (OYENE-037 to 066)
+
+About fifty houses, each with the place, the direction, the length and the width of its roof in the photo of 1964. The
+heights are from today's laser heights where the house still stands, and from the shadows where it is gone. The photo of
+1967 gives the colours of eight of them: the white house with the red roof on the western point, the grey store and the
+ochre sheds by the quay, the red stores with pale roofs, and the white house in the south-east.
+
+[Wikipedia](https://no.wikipedia.org/wiki/Mellom%C3%B8ya) lists what the Armed Forces have registered on the island: a
+powder store, stores for ammunition and explosives, a work house for "trinol" and the overseer's house. It does not say
+which house was which, and neither do the cards. Borreminne 2017, p. 20, tells that the laboratory of the Armed Forces was
+here in the 1950s and 60s. **Assumed:** windows, gates, and the colours that are not in the photo of 1967.

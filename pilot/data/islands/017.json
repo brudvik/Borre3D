@@ -1,0 +1,89 @@
+{
+  "id": "OYENE-017",
+  "title": "Hytta med tre tak",
+  "facts": [
+    "Taket er satt sammen av flere deler, og et smalere tilbygg ligger på nordsida",
+    "Foran hytta er det en lys, åpen plass ned mot veien",
+    "Fra 1930-årene ble det bygd hytter i skråningen mot sør på Løvøya, med utsikt over Indre Havn",
+    "Veien langs stranda ble bygd av tyskerne under krigen. Den gikk tvers over hyttetomtene"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "ut.no, «Løvøya i Horten» (https://ut.no/turforslag/115305)",
+    "Wikipedia, «Løvøya (Horten)» (https://no.wikipedia.org/wiki/L%C3%B8v%C3%B8ya_(Horten))"
+  ],
+  "missing": [
+    "Hvem som eide hytta, og året den ble bygd",
+    "Veggene, vinduene og fargene. Flyfotoet viser bare taket",
+    "Flaggstanga er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Grønn kledning. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [-177.3, 7008.6, -0.4189, 8.8, 7.4, 2.6, 4.3],
+      "shape": "gable",
+      "wall": "#4f5f58",
+      "roof": "#767670",
+      "parts": {
+        "chimneys": [[-0.15, 0, "brick"]],
+        "wallKind": 1,
+        "plinth": 0.5,
+        "plinthColour": "#8d8a82",
+        "roofKind": 4
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.15, 0.95, 1.1, 1.15, "#efece2"],
+          ["T", 0.5, 0.95, 1.7, 1.15, "#efece2"],
+          ["T", 0.85, 0.95, 1.1, 1.15, "#efece2"]
+        ],
+        "l-1": [
+          ["D", 0.5, 0.25, 0.9, 2, "#4f5b4a"],
+          ["T", 0.18, 1.1, 0.8, 0.9, "#efece2"],
+          ["T", 0.82, 1.1, 0.8, 0.9, "#efece2"]
+        ],
+        "g1": [["T", 0.5, 1, 1.1, 1.1, "#efece2"]],
+        "g-1": [["T", 0.5, 1, 1.1, 1.1, "#efece2"]],
+        "trim": "#efece2"
+      }
+    },
+    {
+      "box": [-178.7, 7014.6, -0.4189, 6.6, 2.7, 2.1, 2.7],
+      "shape": "lean",
+      "wall": "#4f5f58",
+      "roof": "#767670",
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [["D", 0.5, 0.1, 0.9, 1.9, "#7a5a3a"]],
+        "g1": [],
+        "g-1": [],
+        "trim": "#eceae0"
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [-187.4, 7005.2],
+        [-173.0, 6998.8],
+        [-167.2, 7012.0],
+        [-181.6, 7018.4]
+      ],
+      [
+        [-186.9, 7012.9],
+        [-174.5, 7007.4],
+        [-170.5, 7016.3],
+        [-182.9, 7021.8]
+      ]
+    ],
+    "flagpoles": [[-182, 7001, 7]]
+  }
+}

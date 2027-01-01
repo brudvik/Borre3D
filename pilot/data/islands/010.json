@@ -1,0 +1,73 @@
+{
+  "id": "OYENE-010",
+  "title": "Hytta på neset sør for veien",
+  "facts": [
+    "En nesten kvadratisk hytte med lyst tak på det lille neset mellom veien og sjøen",
+    "Fra neset gikk det en smal brygge ut i bukta",
+    "Veien langs stranda ble bygd av tyskerne under krigen. Den gikk tvers over hyttetomtene"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "ut.no, «Løvøya i Horten» (https://ut.no/turforslag/115305)",
+    "Wikipedia, «Løvøya (Horten)» (https://no.wikipedia.org/wiki/L%C3%B8v%C3%B8ya_(Horten))"
+  ],
+  "missing": [
+    "Hvem som eide hytta, og året den ble bygd",
+    "Veggene, vinduene og fargene. Flyfotoet viser bare taket",
+    "Flaggstanga er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Gulhvit kledning og lyst tak. Fargene er antatt",
+  "buildings": [
+    {
+      "box": [-500.9, 7168.8, -0.6981, 8.4, 7.4, 2.5, 4.2],
+      "shape": "gable",
+      "wall": "#dfd6b8",
+      "roof": "#8e8d85",
+      "parts": {
+        "chimneys": [[0.05, 0, "brick"]],
+        "wallKind": 1,
+        "plinth": 0.5,
+        "plinthColour": "#8d8a82",
+        "roofKind": 4
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.15, 0.95, 1.1, 1.15, "#efece2"],
+          ["T", 0.5, 0.95, 1.7, 1.15, "#efece2"],
+          ["T", 0.85, 0.95, 1.1, 1.15, "#efece2"]
+        ],
+        "l-1": [
+          ["D", 0.5, 0.25, 0.9, 2, "#4f5b4a"],
+          ["T", 0.18, 1.1, 0.8, 0.9, "#efece2"],
+          ["T", 0.82, 1.1, 0.8, 0.9, "#efece2"]
+        ],
+        "g1": [["T", 0.5, 1, 1.1, 1.1, "#efece2"]],
+        "g-1": [["T", 0.5, 1, 1.1, 1.1, "#efece2"]],
+        "trim": "#efece2"
+      }
+    }
+  ],
+  "garden": {
+    "clear": [
+      [
+        [-511.4, 7168.2],
+        [-499.6, 7158.3],
+        [-490.4, 7169.4],
+        [-502.2, 7179.3]
+      ]
+    ],
+    "flagpoles": [[-507, 7164, 6]],
+    "bushes": [
+      [-506, 7177, 1.7],
+      [-493, 7174, 1.6],
+      [-489, 7166, 1.8],
+      [-512, 7177, 1.5]
+    ],
+    "trees": [
+      ["birch", -490, 7175, 7],
+      ["rowan", -507.5, 7182, 5]
+    ]
+  }
+}
