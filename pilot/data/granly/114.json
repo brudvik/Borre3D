@@ -1,0 +1,219 @@
+{
+  "id": "GRANLY-114",
+  "title": "Borreveien 67, Røre gartneri",
+  "facts": [
+    "Gartneren Lønn bygde opp gartneriet. De svenske brødrene Otto, Elving og Kalle Sjøblom leide det sist i 1920-årene, og Elving ble boende",
+    "Elving Sjøblom kom fra Øland og var gift med Johanne Hafskjold fra Lier. Han dyrket blomster og grønnsaker, og var kjent for krysantemum på friland. Varene gikk til torget i Horten, til folk som kom innom, og engros",
+    "Når han ble eier, er kildene uenige om: bygdeboka sier 1929, Borreminne sier 1937",
+    "Jorda var det som var igjen av en av de gamle Røre-gårdene, gnr. 20, bnr. 29, med 14 dekar dyrket mark rundt 1950",
+    "Fire drivhus står i rekke mot et langt fyrhus med høy, murt pipe. Foran ligger benkene, og på den andre siden to lange drivhus til",
+    "Våningshuset er mørkt rødbrunt med rødt tegltak og hvite lister. Sørgavlen har en åpen, dyp veranda",
+    "Senere overtok Arne Holum. I dag er gartneriet borte, og det er staller og ridehall her"
+  ],
+  "sources": [
+    "Knut Foss og Jan Ingar Hansen: «Handelsgartneriene og gartnerivirksomheten», Borreminne 2009, s. 90–107, borreminne.com/article/361-handelsgartneriene-og-gartnerivirksomheten. Bildet på s. 102 viser gartneriet med navnet under",
+    "Hortenleksikon: «Sjøblom Røre gartneri», av Jan Ingar Hansen, hortenleksikon.min-sky.org/artikkel/sjoeblom-roere-gartneri",
+    "Borre bygdebok, 1954, s. 451",
+    "Skatte- og adressebok for Horten og Borre, rundt 1956",
+    "Skråfoto fra Widerøe, 17. september 1956 (Nasjonalbiblioteket, falt i det fri), nr. 104627",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Når Arne Holum overtok",
+    "Når drivhusene og husene ble bygd",
+    "Høyden på pipa er regnet ut fra bildet i 1956, og er omtrentlig",
+    "Nordsidene av husene sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er lest av et fargefoto i Borreminne",
+  "address": "Borreveien 67A",
+  "property": "20/8",
+  "buildings": [
+    {
+      "isOld": true,
+      "box": [263.3, 1442.4, -1.21, 14.5, 9.2, 2.9, 5.7],
+      "shape": "gable",
+      "wall": "#5d2f2b",
+      "roof": "#9c4a40",
+      "parts": {
+        "plinth": 0.45,
+        "chimneys": [[4.2, 0, "white"]],
+        "plainGables": true,
+        "boarded": true,
+        "trim": "#eae5da"
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.2, 1.2, 1.1, 1.2],
+          ["F", 0.5, 1.2, 1.1, 1.2],
+          ["F", 0.8, 1.2, 1.1, 1.2]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.2, 1.1, 1.2],
+          ["F", 0.45, 1.2, 1.1, 1.2],
+          ["D", 0.75, 0.3, 0.95, 2.05, "#eae5da"]
+        ],
+        "g1": [
+          ["O", 0.3, 0.45, 2.9, 2.1],
+          ["O", 0.7, 0.45, 2.9, 2.1],
+          ["F", 0.5, 3.5, 1, 0.8]
+        ],
+        "g-1": [["F", 0.5, 1.2, 1.1, 1.2]]
+      }
+    },
+    {
+      "box": [257, 1455.7, 0.33, 11, 8.6, 3.3, 6.2],
+      "shape": "gable",
+      "wall": "#5d2f2b",
+      "roof": "#9c4a40",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.4,
+        "chimneys": [],
+        "plainGables": true,
+        "boarded": true,
+        "trim": "#eae5da"
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.25, 1.2, 1.3, 0.7],
+          ["L", 0.65, 0.1, 2.2, 2.1, "#5d2f2b"]
+        ],
+        "l-1": [
+          ["F", 0.3, 1.2, 1.1, 1.2],
+          ["F", 0.7, 1.2, 1.1, 1.2]
+        ],
+        "g1": [["F", 0.5, 1.2, 1.1, 1.2]],
+        "g-1": [["F", 0.5, 1.2, 1.1, 1.2]]
+      }
+    },
+    {
+      "box": [242.4, 1431, 0.15, 5.8, 4.6, 2.6, 2.9],
+      "shape": "flat",
+      "wall": "#dddad0",
+      "roof": "#c9c6bb",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.25,
+        "chimneys": [],
+        "plainGables": true,
+        "boarded": true
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [["D", 0.5, 0.05, 0.95, 2, "#7b8a86"]],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [236.7, 1423.9, 1.75, 3.8, 3.6, 2.4, 2.7],
+      "shape": "flat",
+      "wall": "#dddad0",
+      "roof": "#c4c1b6",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.25,
+        "chimneys": [],
+        "plainGables": true,
+        "boarded": true
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [222.3, 1422.1, 0.145, 23.5, 3.4, 2.7, 3],
+      "shape": "flat",
+      "wall": "#dedbd0",
+      "roof": "#4f4b47",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.25,
+        "chimneys": [],
+        "plainGables": true,
+        "boarded": false
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [
+          ["k", 0.3, 1.4, 0.8, 0.7],
+          ["D", 0.55, 0.05, 0.95, 2, "#5f5a50"],
+          ["k", 0.8, 1.4, 0.8, 0.7]
+        ],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "drawn": true,
+      "isChimney": true,
+      "box": [219.4, 1421.9, 0.145, 1.1, 1.1, 11, 11],
+      "shape": "gable",
+      "wall": "#8d4f3f",
+      "roof": "#2c2a28",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.25,
+        "chimneys": [],
+        "plainGables": true,
+        "boarded": true
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "glasshouses": [
+      [[215.5, 1419.8], [222.4, 1385.3], 9, false],
+      [[224.7, 1420.2], [230.8, 1387], 6.2, false],
+      [[232, 1421.2], [237.7, 1388.8], 6.5, false],
+      [[239, 1421.4], [243, 1399.4], 3.6, false],
+      [[246, 1426.7], [258.6, 1428.6], 7.2, true],
+      [[264.8, 1421.5], [270.2, 1396.5], 4.5, false],
+      [[270.3, 1423.5], [275.6, 1398.8], 4.3, false]
+    ],
+    "hotbeds": [
+      [252.2, 1411.2, 0.17, 16, [-1.9, 0.1]],
+      [254, 1416, 0.17, 9, [0]],
+      [241.4, 1436.4, 1.85, 3.6, [-1, 1], "white"]
+    ],
+    "trees": [
+      ["spruce", 247.6, 1437.6, 10],
+      ["broadleaf", 266, 1459, 9],
+      ["broadleaf", 269, 1452.5, 8],
+      ["spruce", 272.6, 1439.8, 5],
+      ["spruce", 240, 1467.6, 9],
+      ["appleInBloom", 277.5, 1446, 4.4],
+      ["appleInBloom", 281, 1452, 4.6]
+    ],
+    "clear": [
+      [
+        [206, 1382],
+        [282, 1382],
+        [281, 1420],
+        [276, 1428],
+        [276, 1444],
+        [283, 1456],
+        [262, 1468],
+        [238, 1470],
+        [206, 1428]
+      ]
+    ]
+  },
+  "replaces": [
+    [222.6, 1407.9],
+    [266, 1441.9],
+    [255.4, 1455.9],
+    [246.7, 1431.2],
+    [239.4, 1424.8]
+  ]
+}
