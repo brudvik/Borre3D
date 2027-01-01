@@ -1,0 +1,82 @@
+{
+  "id": "HORTEN-611",
+  "title": "Fjordveien 16A, blått hus med hvite skodder",
+  "facts": [
+    "Blått hus i to etasjer med rødt tegltak og hvite skodder ved de store stuevinduene",
+    "Inngangen er i et lite tilbygg på gavlen, med eget tak og en terrasse på hvit mur",
+    "I dag er huset delt i 16A og 16B",
+    "Veien ble anlagt som ny vei i 1953",
+    "Målt i fotoene er huset omtrent 12,1 x 8,7 m, og mønet ligger 7,2 m over bakken"
+  ],
+  "sources": [
+    "Hortenleksikon, «Fjordveien» (https://hortenleksikon.min-sky.org/artikkel/fjordvegen)",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002485",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på bildene. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Fjordveien 16A",
+  "property": "126/363",
+  "buildings": [
+    {
+      "box": [1308.0, 2171.1, 1.196, 12.1, 8.7, 4.92, 7.22],
+      "shape": "gable",
+      "wall": "#8fa6bd",
+      "roof": "#a37a6f",
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-0.14, 0.0, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "back": true,
+            "from": -3.85,
+            "to": -0.05,
+            "out": 2.5,
+            "high": 3.9,
+            "low": 2.7,
+            "roof": "gable",
+            "features": [["D", 0.3, 0.75, 0.9, 2, "#c98a4a"]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.168, 3.66, 1.25, 0.9],
+          ["F", 0.374, 3.71, 1.25, 0.93],
+          ["F", 0.607, 3.79, 1.25, 0.88],
+          ["F", 0.821, 3.76, 1.25, 0.92],
+          ["G", 0.268, 0.58, 2.81, 1.34],
+          ["G", 0.716, 0.63, 2.89, 1.34],
+          ["K", 0.266, -0.52, 0.69, 0.3],
+          ["K", 0.716, -0.24, 0.6, 0.22]
+        ],
+        "l-1": [
+          ["F", 0.832, 3.66, 1.25, 0.9],
+          ["F", 0.626, 3.71, 1.25, 0.93],
+          ["F", 0.393, 3.79, 1.25, 0.88],
+          ["F", 0.179, 3.76, 1.25, 0.92],
+          ["G", 0.732, 0.58, 2.81, 1.34],
+          ["G", 0.284, 0.63, 2.89, 1.34],
+          ["K", 0.734, -0.52, 0.69, 0.3],
+          ["K", 0.284, -0.24, 0.6, 0.22]
+        ],
+        "g-1": [
+          ["F", 0.278, 3.22, 1.25, 1.5],
+          ["F", 0.712, 0.84, 1.25, 1.5]
+        ],
+        "g1": [
+          ["F", 0.722, 3.22, 1.25, 1.5],
+          ["F", 0.288, 0.84, 1.25, 1.5]
+        ]
+      }
+    }
+  ],
+  "replaces": [[1308.6, 2175.3]]
+}
