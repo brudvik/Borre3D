@@ -28,6 +28,7 @@ import { buildSandeveienFarm } from './sandeveien-farm.js';
 import { buildOfficeAnnex } from './office-annex.js';
 import { buildSandeveienOffices } from './sandeveien-offices.js';
 import { buildSkoppumStation } from './skoppum-station.js';
+import { buildSouthShore } from './south-shore.js';
 import { furnishSolhoiden } from './solhoiden-terrace.js';
 import { buildSolhoiden } from './solhoiden.js';
 import { buildStation } from './station.js';
@@ -114,4 +115,5 @@ export async function buildLandmarks() {
   castPaths();
   buildFerryHarbours();
   buildSteinsnes();
+  buildSouthShore();
 }
