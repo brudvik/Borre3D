@@ -1,0 +1,101 @@
+{
+  "id": "GRANLY-108",
+  "title": "Rød låve ved det gamle krysset",
+  "facts": [
+    "Rød låve med tak av både bølgeblikk og teglstein. I enden mot vest er det et åpent vognskjul, og gavlen mot øst har hvite vinduer",
+    "Bak står et hus med lyst tak. Bare et hjørne av låven er med på bildet fra 1960"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002605_HULL1",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage"
+  ],
+  "missing": [
+    "Hvem som bodde her",
+    "Når husene ble bygd",
+    "Veggene på våningshuset. Bare taket sees på flyfotoet"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [608.4, 1152.2, -0.05, 15.4, 8, 3.4, 6.4],
+      "shape": "gable",
+      "wall": "#7a2f38",
+      "roof": "#a9b3ae",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.4,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.18, 0.05, 2.6, 2.6, "#2e2a2a"],
+          ["D", 0.45, 0.1, 1, 2.1, "#dedace"],
+          ["F", 0.62, 1.2, 1.4, 1],
+          ["F", 0.85, 1.2, 1, 1]
+        ],
+        "l-1": [],
+        "g1": [
+          ["F", 0.35, 1.4, 1.1, 1],
+          ["F", 0.7, 1.4, 1.1, 1]
+        ],
+        "g-1": []
+      }
+    },
+    {
+      "box": [624.2, 1142.4, 1.52, 11, 8.6, 3.8, 6.8],
+      "shape": "gable",
+      "wall": "#e2ded0",
+      "roof": "#aaa59a",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.2, 1.2, 1.8, 1.35],
+          ["F", 0.62, 1.35, 1.15, 1.25],
+          ["F", 0.86, 1.35, 1.15, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["D", 0.5, 0.5, 0.95, 2.05, "#7a5632"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [589.6, 1160.4],
+          [603, 1136]
+        ],
+        "masonry",
+        0.6
+      ]
+    ],
+    "trees": [
+      ["broadleaf", 584.4, 1163.6, 11],
+      ["broadleaf", 577.6, 1167, 10],
+      ["broadleaf", 588.8, 1165.4, 10]
+    ],
+    "gone": [[713.5, 1163.5]]
+  }
+}
