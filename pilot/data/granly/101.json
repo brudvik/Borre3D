@@ -1,0 +1,91 @@
+{
+  "id": "GRANLY-101",
+  "title": "Eikveien 75, nytt hus der det sto et skur",
+  "facts": [
+    "I juli 1960 sto det bare et lite, hvitt skur med mørkt tak på denne enga. På flyfotoet fra mai 1964 er det bygd et langt hus her",
+    "Et nytt uthus står for seg selv ute ved veikrysset"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002605_HULL1",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Akkurat når huset ble bygd",
+    "Vegger, vinduer og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Eikveien 75",
+  "property": "20/244",
+  "buildings": [
+    {
+      "box": [581.2, 1205, 1.566, 13.4, 8.8, 4.2, 7],
+      "shape": "gable",
+      "wall": "#8f5f38",
+      "roof": "#a6a49b",
+      "parts": {
+        "plinth": 0.7,
+        "chimneys": [[1.4, -0.1, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -2,
+            "to": 3,
+            "out": 2.4,
+            "high": 0.6,
+            "low": 0.6,
+            "roof": "deck",
+            "back": true
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.2, 1.2, 1.8, 1.35],
+          ["F", 0.62, 1.35, 1.15, 1.25],
+          ["F", 0.86, 1.35, 1.15, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["D", 0.5, 0.5, 0.95, 2.05, "#7a5632"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ]
+      },
+      "from": "1964-05-18"
+    },
+    {
+      "box": [604.4, 1221.2, 0.62, 7.8, 5.2, 2.6, 4],
+      "shape": "gable",
+      "wall": "#cfc6ac",
+      "roof": "#bdb9ae",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["L", 0.3, 0, 2.4, 2, "#8d877a"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      },
+      "from": "1964-05-18"
+    }
+  ],
+  "replaces": [[606.2, 1218.4]]
+}
