@@ -1,0 +1,146 @@
+{
+  "id": "GRANLY-109",
+  "title": "Eikveien 54, gård med stor låve og drivhus",
+  "facts": [
+    "Gård med en stor låve der taket er lappet med lyse felt, våningshus med to tverrgavler mot øst og et langt drivhus mot sør",
+    "Tunet ligger for seg selv øst for det nye feltet, med store trær mot vest"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som drev gården, og hva den het",
+    "Når husene ble bygd",
+    "Vegger, vinduer og farger. Bare takene sees på flyfotoet"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Eikveien 54",
+  "property": "19/16",
+  "buildings": [
+    {
+      "box": [698.2, 1443.4, 1.6, 14.8, 9.4, 4.6, 7.6],
+      "shape": "gable",
+      "wall": "#6b4a38",
+      "roof": "#aaa59a",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [
+          [2.6, 0, "brick"],
+          [-2.6, 0, "brick"]
+        ],
+        "dormers": [
+          {
+            "at": -4.6,
+            "width": 4,
+            "sill": 4.6,
+            "eave": 5.6,
+            "ridge": 7.4,
+            "shape": "gable",
+            "features": [["F", 0.5, 4.6, 1.2, 1.2]]
+          },
+          {
+            "at": 1.4,
+            "width": 4,
+            "sill": 4.6,
+            "eave": 5.6,
+            "ridge": 7.4,
+            "shape": "gable",
+            "features": [["F", 0.5, 4.6, 1.2, 1.2]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.2, 1.3, 1.15, 1.25],
+          ["F", 0.5, 1.3, 1.15, 1.25],
+          ["F", 0.8, 1.3, 1.15, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25],
+          ["D", 0.5, 0.5, 0.95, 2.05, "#7a5632"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.35, 1.15, 1.25],
+          ["F", 0.7, 1.35, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1, 1.1]
+        ]
+      }
+    },
+    {
+      "box": [697.4, 1468.4, 0.04, 20.6, 10.6, 4.4, 8],
+      "shape": "gable",
+      "wall": "#86373a",
+      "roof": "#9a958c",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.25, 0.1, 3, 3, "#6c2b2e"],
+          ["k", 0.6, 1.8, 0.8, 0.7]
+        ],
+        "l-1": [],
+        "g1": [["L", 0.5, 0.1, 3, 3, "#6c2b2e"]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [704.8, 1461, 1.6, 7, 5.4, 3, 4.8],
+      "shape": "gable",
+      "wall": "#86373a",
+      "roof": "#8f8a82",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.3,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["D", 0.5, 0.1, 0.95, 2.05, "#6c2b2e"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [715.6, 1477.4, 0.02, 12.8, 5.6, 2.8, 3.6],
+      "shape": "lean",
+      "wall": "#8d7a66",
+      "roof": "#aaa59a",
+      "isOutbuilding": true,
+      "isBare": true,
+      "parts": {
+        "plinth": 0.2,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["L", 0.3, 0.1, 2.8, 2.4, "#6f5f50"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "glasshouses": [[[698.4, 1401.4], [697, 1424.6], 6.4, false]],
+    "gone": [[715.3, 1484.0]]
+  },
+  "replaces": [[696.7, 1412]]
+}
