@@ -92,8 +92,8 @@ export const CHURCH_PICTURES = [
 export const GROUND = [
   ...['crossing', 'near', 'far', 'park', 'wide', 'moss', 'moss-town', 'east'],
   ...['north1', 'north2', 'north3', 'north4', 'north5', 'north6', 'north7', 'north8'],
-  ...['north9', 'north10', 'north11', 'horten1', 'west1', 'west2', 'west3', 'west6'],
-  ...['skoppum1', 'skoppum2', 'skoppum3', 'skoppum4', 'skoppum5', 'skoppum6'],
+  ...['north9', 'north10', 'north11', 'horten1', 'west1', 'west2', 'west6'],
+  ...['skoppum1', 'skoppum2', 'skoppum3', 'skoppum4', 'skoppum5', 'skoppum6', 'skoppum7'],
   ...['bastoy1', 'bastoy2', 'bastoy3', 'bastoy4', 'bastoy5', 'bastoy6', 'bastoy7', 'bastoy8'],
   ...['bastoy9', 'bastoy10', 'bastoy11', 'bastoy12'],
   ...['lystlunden1', 'lystlunden2', 'lystlunden3', 'kanalen1', 'kanalen2', 'kanalen3'],

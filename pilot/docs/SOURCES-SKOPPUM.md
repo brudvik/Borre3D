@@ -128,8 +128,9 @@ Norges handelskalender 1964/65, page 1262, has a list for Skoppum. The address b
   heap show where it stood. All walls are assumed. That it was a sawmill until late in the 1960s is from the book.
 - **The underpass at Sande sag**: in the photo of 1964 the road to the mill ran west of the sawmill and below the
   railway. It is filled in today. How deep the road went, and the walls, are assumed from the other two underpasses.
-- By the mill, today's photo hid the one of 1964 on norgeibilder.no. The ground there follows a coarser copy of the
-  same photo.
+- **The ground from the mill to Vikveien** follows the photo of 1964 with 17 centimetres for each pixel. The lanes at
+  Vestre Sande, Lørgeveien and the sand pit beside it were traced there. In four places today's photo hid the one of
+  1964 on norgeibilder.no, and the ground there follows a coarser copy of the same photo.
 
 ## Along the roads
 

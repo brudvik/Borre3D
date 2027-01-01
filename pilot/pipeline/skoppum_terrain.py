@@ -17,7 +17,7 @@ from .terrain_lattice import dig_ponds
 from .west_terrain import (RAIL_HALF_WIDTH, STATION_TRACKS, WALL, cut_below_road, dense, describe_bridge, grade,
                            lead_to_bridge, levels_along, open_bridges, sample_raster, west_ground)
 
-AREA = Canvas(west=-3140, north=1540, scale=1, width=1020, height=1500)
+AREA = Canvas(west=-3140, north=1540, scale=1, width=1640, height=1500)
 WEST_EDGE = -2780  # metres: the ground of west_terrain.py begins here
 TRACKS = "railway", *STATION_TRACKS
 AROUND_BRIDGE = 13  # metres from a bridge where the ground is left as it is today
@@ -31,6 +31,11 @@ def own_roads():
     config, west = read_config("skoppum"), read_config("west")
     return [("sandeveien", west["road"], west["roadWidth"], "asphalt"),
             ("stasjonsveien", west["stationRoad"], west["roadWidth"], "gravel"), *config["roads"]]
+
+
+def west_bridges():
+    """The bridges of west_terrain.py that lie in the tiles here: one over the railway, and one over the brook."""
+    return [bridge for bridge in west_ground()[1] if AREA.west < bridge["at"][0] < AREA.west + AREA.width]
 
 
 def _away_from_bridges(points, bridges):
@@ -89,7 +94,7 @@ def skoppum_ground():
             if bridge["road"] == name and "roadLevel" in bridge:
                 lead_to_bridge((points, angles, level), bridge)
         # the main road runs past the underpasses, and only the bridge over the railway carries it
-        keep = _away_from_bridges(points, [bridge for bridge in config["bridges"]
+        keep = _away_from_bridges(points, [bridge for bridge in config["bridges"] + west_bridges()
                                            if name not in MAIN_ROADS or bridge["over"] == "railway"])
         if keep.sum() > 5:
             grade(heights, points[keep], level[keep], width / 2 + .5, AREA)
@@ -155,5 +160,4 @@ def skoppum_height(x, y):
             ground = _open_underpass(ground, bridge, road, x, y)
         else:
             ground = cut_below_road(ground, bridge, road, x, y)
-    _, west_bridges, lines = west_ground()
-    return open_bridges(ground, [bridge for bridge in west_bridges if bridge["over"] == "stream"], lines["road"], x, y)
+    return open_bridges(ground, west_bridges(), west_ground()[2]["road"], x, y)

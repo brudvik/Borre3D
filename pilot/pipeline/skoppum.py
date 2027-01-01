@@ -17,19 +17,21 @@ from .paths import AERIAL_SCREENSHOTS, DATA
 from .raster import Canvas, blur
 from .road_mask import clear_below_bridges, tile_road_channels, write_road_mask
 from .roads import ASPHALT, GRAVEL, Road
-from .skoppum_terrain import own_roads, skoppum_ground, skoppum_height
+from .skoppum_terrain import own_roads, skoppum_ground, skoppum_height, west_bridges
 from .terrain import surface_height
 from .terrain_lattice import Lattice
 from .terrain_seams import areas_beside, join_seams
 from .west_terrain import STATION_TRACKS, dense, railway_line
 
 PHOTO = AERIAL_SCREENSHOTS / "skoppum" / "1964-05-18_x-3120_y1520_0200.png"
-PHOTO_PIXEL = .2  # metres
-FIELD = Canvas(west=-3120, north=1520, scale=1, width=980, height=1460)  # the photo with one pixel for each metre
+PHOTO_WIDTH = 980  # metres
+SHARPEST = AERIAL_SCREENSHOTS / "skoppum" / "1964-05-18_sande_x-2420_y790_0165.jpg"  # the same photo farther east
+SHARPEST_AREA = -2420, 310, -1540, 790  # west, south, east and north of it
+FIELD = Canvas(west=-3120, north=1520, scale=1, width=1580, height=1460)  # the photos with one pixel for each metre
 WOOD_SAMPLE = -2878, 64, -2768, 152  # west, south, east and north of a piece of the wood in the photo
 SPACING = 2  # metres between the points of the tiles
 FINE = .5  # the same at the bridges
-MAX_TREES = 8500
+MAX_TREES = 10500
 VERGES_WEST_OF = -470  # metres: farther east, the step ``verges`` takes over
 SHADOW = -7, 7  # metres east and north from a tree or a house to its shadow in the photo
 BARE_GRAVEL = np.array([0, 131, 137], "f4")
@@ -41,12 +43,17 @@ def _photo(config):
     A piece of the wood is laid where the photo is missing, and where today's photo came in its place. At the mill, the
     coarser mosaic of the same photo takes the place of today's.
     """
-    fine = cv2.imdecode(np.fromfile(str(PHOTO), np.uint8), cv2.IMREAD_GRAYSCALE)
-    image = cv2.resize(fine, FIELD.shape[::-1], interpolation=cv2.INTER_AREA).astype("f4")
+    fine, sharpest = (cv2.imdecode(np.fromfile(str(path), np.uint8), cv2.IMREAD_GRAYSCALE) for path in (PHOTO, SHARPEST))
     coarse = cv2.warpAffine(build_mosaic().image.astype("f4"),
                             np.array([[1 / PIXEL, 0, (FIELD.west - LANDSCAPE.west) / PIXEL],
                                       [0, 1 / PIXEL, (LANDSCAPE.north - FIELD.north) / PIXEL]]),
                             FIELD.shape[::-1], flags=cv2.INTER_LINEAR | cv2.WARP_INVERSE_MAP)
+    image = coarse.copy()
+    image[:, :PHOTO_WIDTH] = cv2.resize(fine, (PHOTO_WIDTH, FIELD.shape[0]), interpolation=cv2.INTER_AREA)
+    west, south, east, north = SHARPEST_AREA
+    sharpest = cv2.resize(sharpest, (east - west, north - south), interpolation=cv2.INTER_AREA).astype("f4")
+    rows = slice(FIELD.north - north, FIELD.north - south)
+    image[rows, PHOTO_WIDTH:] = sharpest[:, FIELD.west + PHOTO_WIDTH - west:]
     image = np.where(FIELD.draw_polygons(config["fromMosaic"]) > 127, coarse, image)
     missing = (image < 3) | (FIELD.draw_polygons(config["unknown"]) > 127)
     missing = cv2.dilate(missing.astype(np.uint8), np.ones((3, 3), np.uint8)) > 0
@@ -187,9 +194,10 @@ def run():
     _, bridges, graded = skoppum_ground()
     areas = np.array([tile["area"] for tile in config["tiles"]])
     lattice = Lattice([*areas[:, :2].min(0), *areas[:, 2:].max(0)], SPACING, skoppum_height)
-    lattice.even_roads(graded, [(*bridge["at"], 12) for bridge, _ in bridges])
+    lattice.even_roads(graded, [(*bridge["at"], 12) for bridge, _ in bridges]
+                       + [(*bridge["at"], 14) for bridge in west_bridges()])
     scene = _clear_scene(config)
-    beside = [tile for tile in scene["westTiles"] if tile["picture"] == "west3" and not tile.get("fine")]
+    beside = [tile for tile in scene["westTiles"] if tile["picture"] == "west2"]
     image = _photo(config)
     boxes = _house_boxes()
     shadows = FIELD.draw_polygons([_corners(box, 2.5) for box in boxes]
@@ -206,10 +214,10 @@ def run():
     for tile in config["tiles"]:
         grid = lattice.tile(*tile["area"])
         others = areas_beside([other for other in config["tiles"] if other is not tile])
-        join_seams(grid, [scene["wideTerrain"]], keep=[*others, *north, [-2152, 278, -1528, 612]])
+        join_seams(grid, [scene["wideTerrain"]], keep=[*others, *north])
         join_seams(grid, beside, keep=others, margin=-.01)
         tiles.append(dict(grid, picture=tile["name"]))
-        _write_pictures(config, roads, tile, colours, [bridge for bridge, _ in bridges])
+        _write_pictures(config, roads, tile, colours, [*(bridge for bridge, _ in bridges), *west_bridges()])
     trees = _find_trees(config, image, woods, shadows, roads, rng)
     write_json(DATA / "skoppum-land.json", dict(
         tiles=tiles, bridges=[bridge for bridge, _ in bridges], trees=trees,
