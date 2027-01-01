@@ -20,12 +20,14 @@ export const OPEN_CROSSINGS = [
 /**
  * Roads across the main line in the Adal valley (aerial photo of 1960): Solerødveien crosses both tracks beside the
  * station, and Stiveien the one track farther south. `width` is that of the road in metres. What kept people off the
- * line there is not known, so there are only planks.
+ * line there is not known, so there are only planks. The last one is a path over the line north of Skoppum
+ * (aerial photo of 18 May 1964).
  */
 export const VALLEY_CROSSINGS = [
   { at: [-2944.7, -2269.6], width: 5.4 },
   { at: [-2948.3, -2269], width: 5.4 },
   { at: [-2952.9, -2823.9], width: 3.6 },
+  { at: [-2656.5, 2511.1], width: 3.6 },
 ];
 
 /**

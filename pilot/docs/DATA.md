@@ -193,6 +193,14 @@ that must not be taken for woods. The step also takes the simple trees out of `s
 writes `mainLine` and `adalLoop` there. Run it again after a change in `data/adal` that adds, moves or removes a building,
 and after the step `skoppum`.
 
+## skoppum-north-land.json
+
+The land north and east of Skoppum, with Vikveien, Nykirkeveien and the farms at Rygland, Solberg, Sande and Kjær. The
+step `skoppum_north` makes it in the same way as `adal-land.json`, from the aerial photo of 1964, the laser heights of
+today and `pipeline/config/skoppum-north.json`. There, `northLine` is the main line from Nykirke to where `railway` in
+`scene.json` begins, and `unknownRailLevels` where a passage below the railway breaks the embankment. Run it again after
+the step `skoppum`, and after a change in `data/skoppum` that adds, moves or removes a building here.
+
 ## langgrunn-land.json
 
 The land around the seamen's school at Langgrunn, made by the step `langgrunn` from the aerial photo of 1964, the laser

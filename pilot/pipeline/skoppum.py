@@ -192,6 +192,7 @@ def run():
     colours = paint_open_land(image, woods, shadows, rng)
     roads = [Road(name, line, width, ASPHALT if surface == "asphalt" else GRAVEL)
              for name, line, width, surface in own_roads()]
+    north = areas_beside(read_config("skoppum-north")["tiles"])  # these tiles join themselves to the ones here
     tiles = []
     for fine in config["fineTiles"]:
         tile = next(tile for tile in config["tiles"] if _inside([tile], *np.array(fine["at"]), 2))
@@ -199,7 +200,7 @@ def run():
     for tile in config["tiles"]:
         grid = lattice.tile(*tile["area"])
         others = areas_beside([other for other in config["tiles"] if other is not tile])
-        join_seams(grid, [scene["wideTerrain"]], keep=[*others, [-2152, 278, -1528, 612]])
+        join_seams(grid, [scene["wideTerrain"]], keep=[*others, *north, [-2152, 278, -1528, 612]])
         join_seams(grid, beside, keep=others, margin=-.01)
         tiles.append(dict(grid, picture=tile["name"]))
         _write_pictures(config, roads, tile, colours, [bridge for bridge, _ in bridges])

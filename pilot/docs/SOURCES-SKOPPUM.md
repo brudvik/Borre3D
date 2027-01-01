@@ -57,8 +57,13 @@ What the model shows at Skoppum, where it is from, and what is assumed. The vill
 - **The farms around the village** (SKOPPUM-096 and up), from Sande in the south to Solberg and Rygland in the north:
   BK-4504, 4512 and 4513 from 1947, and 104654, 104661 and 104667 to 104669 from 3 September 1956, show about a third
   of them. Each card names its own. The others are only known from above.
-- **Roads north and east of the village** are only in the picture on the ground, without a surface of their own. The
-  farms Guttulfsrød and Skreppedal, further north, are not built.
+- **The ground north and east of the village** comes from the step `skoppum_north`: Vikveien, Nykirkeveien, the roads to
+  Kjær, Sande and Solberg, the drives, the trees and the railway towards Nykirke. The lines follow the aerial photo of
+  18 May 1964. Where its sharp copy is missing, a coarser one is used, and west of x −3170 there is none, so the ground
+  there has one even colour. The heights are today's. That every road had gravel is assumed.
+- **Below the railway** north of Rygland, the laser heights show a narrow passage through the embankment, and the photo a
+  path up to it. When it was built is not known, and the model shows the embankment without it.
+- The farms Guttulfsrød and Skreppedal, further north, are not built.
 - **Borreborg** stands under trees in the photo. Its length, roof and chimneys are measured, and the portal and the high
   windows follow the description in the book.
 

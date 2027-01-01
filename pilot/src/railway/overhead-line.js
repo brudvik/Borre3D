@@ -134,7 +134,7 @@ function besideRoads(track, s, beside) {
  * @param {number} first - distance to one of the masts in metres
  * @param {number} spacing - metres between the masts
  * @param {number} [end] - distance to where the masts end
- * @returns {THREE.Vector3[]} the wires at the last support
+ * @returns {THREE.Vector3[][]} the wires at every support
  */
 export function buildOverheadLine(track, first, spacing, end = track.length) {
   const { wood, iron, insulator } = lineMaterials;
@@ -176,7 +176,7 @@ export function buildOverheadLine(track, first, spacing, end = track.length) {
     return [W(i % 2 ? 0.2 : -0.2, T + WIRE_HEIGHT), W(0, T + CARRIER_HEIGHT)];
   });
   for (let i = 1; i < supports.length; i++) hangWires(supports[i - 1], supports[i]);
-  return supports[supports.length - 1];
+  return supports;
 }
 
 /**

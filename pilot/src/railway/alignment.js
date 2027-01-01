@@ -137,6 +137,9 @@ export function trackAt(tracks, at) {
  */
 export const RAILWAY = createTrack(SCENE.railway);
 
+/** The main line from the direction of Nykirke, until where the page begins to draw the Horten line (photo of 1964). */
+export const NORTH_LINE = createTrack(SCENE.northLine);
+
 /** The other tracks in Horten. The first one is where the locomotive runs around its train. */
 export const YARD_TRACKS = SCENE.yardTracks.map((line) => createTrack(line));
 

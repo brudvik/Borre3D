@@ -15,6 +15,7 @@ import {
   GOODS_LINE,
   LOOP_LINE,
   MAIN_LINE,
+  NORTH_LINE,
   RAILWAY,
   SKOPPUM_SIDING,
   YARD_TRACKS,
@@ -37,7 +38,8 @@ const WEST = SCENE.westTiles.filter((tile) => !tile.fine);
 
 /** The first part of the names of the tiles that have yards of gravel, besides the roads. */
 const YARD_TILES =
-  'aasgaardstrand|skoppum|bastoy|semb|solhoiden|apenes|langgrunn|steinsnes|karljohansvern|oyene|folkeskolen|adal';
+  'aasgaardstrand|skoppum|skoppumnord|bastoy|semb|solhoiden|apenes|langgrunn|steinsnes|karljohansvern|oyene|' +
+  'folkeskolen|adal';
 
 /** Finds those tiles. */
 const HAS_YARDS = new RegExp(`^(${YARD_TILES})\\d`);
@@ -106,7 +108,7 @@ export function buildGround() {
   const texture = (name) => pictures[name].texture;
   digTrackBeds(
     GROUND_LAYERS,
-    [RAILWAY, MAIN_LINE, LOOP_LINE, GOODS_LINE, SKOPPUM_SIDING, ADAL_LOOP, ...YARD_TRACKS],
+    [RAILWAY, NORTH_LINE, MAIN_LINE, LOOP_LINE, GOODS_LINE, SKOPPUM_SIDING, ADAL_LOOP, ...YARD_TRACKS],
     LEVEL_CROSSINGS,
   );
   const { northRoad, townRoad, aasgaardstrandRoads, borderRoads } = SCENE;

@@ -136,6 +136,14 @@ export default async function ({ pilot, check }) {
     north9: 500, // a narrow tile beside Storgata in Horten
     skoppum3: 500,
     skoppum6: 500,
+    // north of Skoppum, some tiles have only a path or the end of a road
+    skoppumnord1: 0,
+    skoppumnord2: 100,
+    skoppumnord4: 450,
+    skoppumnord6: 150,
+    skoppumnord11: 700,
+    skoppumnord12: 800,
+    skoppumnord13: 700,
     // on Bastøy there are few roads outside the school, and none in the woods and on the skerries
     bastoy1: 90,
     bastoy5: 10,

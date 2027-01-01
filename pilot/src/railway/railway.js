@@ -7,6 +7,7 @@ import {
   GOODS_LINE,
   LOOP_LINE,
   MAIN_LINE,
+  NORTH_LINE,
   RAILWAY,
   SKOPPUM_SIDING,
   YARD_TRACKS,
@@ -23,6 +24,7 @@ import {
   buildLampPost,
   buildOverheadLine,
   finishOverheadLine,
+  hangWires,
   lineMaterials,
   wireBeside,
 } from './overhead-line.js';
@@ -65,13 +67,26 @@ const LAMP_POSTS = [
 export function buildRailway() {
   const dummy = new THREE.Object3D();
 
-  const tracks = [RAILWAY, MAIN_LINE, LOOP_LINE, GOODS_LINE, SKOPPUM_SIDING, ADAL_LOOP, ...YARD_TRACKS];
+  const tracks = [
+    RAILWAY,
+    NORTH_LINE,
+    MAIN_LINE,
+    LOOP_LINE,
+    GOODS_LINE,
+    SKOPPUM_SIDING,
+    ADAL_LOOP,
+    ...YARD_TRACKS,
+  ];
   layRails(tracks);
   for (const track of tracks) laySleepers(dummy, track);
   const firstMast = RAILWAY.distanceAtX(122),
     spacing = (RAILWAY.distanceAtX(235) - firstMast) / 2;
   const yardStart = RAILWAY.distanceAt(...YARD_START);
-  buildHortenYard(buildOverheadLine(RAILWAY, firstMast, spacing, yardStart + 5));
+  const branch = buildOverheadLine(RAILWAY, firstMast, spacing, yardStart + 5);
+  buildHortenYard(branch.at(-1));
+  // the masts north of Skoppum go on at the same distances
+  const north = buildOverheadLine(NORTH_LINE, NORTH_LINE.length + (firstMast % spacing), spacing);
+  hangWires(north.at(-1), branch[0]);
   buildOverheadLine(MAIN_LINE, 20, spacing);
   wireBeside(ADAL_LOOP, MAIN_LINE, 20, spacing);
   wireBeside(SKOPPUM_SIDING, RAILWAY, firstMast % spacing, spacing);
@@ -87,7 +102,7 @@ export function buildRailway() {
   buildBridges();
   buildHalts();
   for (const { at, width } of VALLEY_CROSSINGS) {
-    const [track, s] = trackAt([MAIN_LINE, ADAL_LOOP], at);
+    const [track, s] = trackAt([MAIN_LINE, ADAL_LOOP, RAILWAY, NORTH_LINE], at);
     layPlanks(s, width, track);
   }
   const crossing = buildLevelCrossing();
