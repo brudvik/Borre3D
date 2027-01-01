@@ -17,7 +17,7 @@ import { writeOnStone } from './stone-letters.js';
 import { layWreath, plantMonumentBed, slopeAround } from './wreaths.js';
 
 /** Pale granite with rough sides. */
-const HEWN_GRANITE = paint('#c2beb4', { kind: STONE.granite });
+const HEWN_GRANITE = paint('#bfaea2', { kind: STONE.freshGranite, roughness: 0.95 });
 
 /** The face of the stones, which was cut smooth for the names. */
 const SMOOTH_GRANITE = paint('#cbc7bc', { roughness: 0.85 });

@@ -44,8 +44,9 @@ the wreaths looked like, and where they lay, is assumed.
   the stones five metres behind her. Two bright spots in the aerial photo of 1964 fit, one of them with a long shadow. The
   model had it ten metres farther north before. The gravel around the statue and the path from the street are drawn after
   the same photo; that the lawn was mown is assumed.
-- **The history** is from Lokalhistoriewiki and from HL,
-  «[Appell – minnebauta for de falne](https://hortenleksikon.min-sky.org/artikkel/appell-minne-bauta-for-de-falne)».
+- **The history** is from Lokalhistoriewiki, HL
+  («[Appell](https://hortenleksikon.min-sky.org/artikkel/appell-minne-bauta-for-de-falne)») and
+  [SH](https://www-bib.hive.no/tekster/horten-borre/skulptur/appell.html). SH calls it her right arm; the pictures show the left.
 
 ## HORTEN-063, the fountain on Torget
 
