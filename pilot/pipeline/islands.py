@@ -64,11 +64,12 @@ def _plant(config, image, sea, woods, closed, heights, rng):
     keep &= heights[rows, columns] > LOWEST_ROOT
     x, y, rows, columns = x[keep], y[keep], rows[keep], columns[keep]
     tone, in_woods = dark[rows, columns], woods[rows, columns]
-    high = AREA.draw_polygons(config["pines"])[rows, columns] > 127
+    high, leafy = [AREA.draw_polygons(config[name])[rows, columns] > 127 for name in ("pines", "leafy")]
     trees = []
     for i in range(len(x)):
         draw = rng.random()
-        if tone[i] < CONIFER_TONE:
+        # where the wood was bare in May, the dark spots are mostly the shadows of trees without leaves
+        if draw < .12 if leafy[i] and not high[i] else tone[i] < CONIFER_TONE:
             kind = "pine" if draw < (.75 if high[i] else .3) else "spruce"
             height = rng.uniform(9, 16)
         else:
