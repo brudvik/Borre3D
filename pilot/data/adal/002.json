@@ -2,7 +2,7 @@
   "id": "ADAL-002",
   "title": "Lavt, hvitt hus med flaggstang",
   "facts": [
-    "Lavt, hvitt hus under teglrødt tak, med gavlen mot jordene. En lavere del går ut mot veien",
+    "Lavt, hvitt hus under teglrødt tak, med gavlen mot jordene. En lavere del ligger på sørsida",
     "Flaggstanga i hagen var høyere enn husene rundt, og synes på bilder fra både 1956 og 1960. Vest for huset lå ei lita bjørkeskog og et skur"
   ],
   "sources": [
@@ -22,7 +22,7 @@
   "property": "4/13",
   "buildings": [
     {
-      "box": [-1398, -2920, -0.16, 10.4, 8.2, 3.1, 6],
+      "box": [-1400.5, -2917.2, -0.16, 11.4, 6.4, 3.1, 6],
       "shape": "gable",
       "wall": "#eceae2",
       "roof": "#93604c",
@@ -56,7 +56,7 @@
       }
     },
     {
-      "box": [-1395.4, -2928.4, -0.16, 9.4, 6, 2.7, 4.5],
+      "box": [-1402.5, -2922.6, -0.16, 6.5, 4.6, 2.7, 4.5],
       "shape": "gable",
       "wall": "#eceae2",
       "roof": "#93604c",
