@@ -1,0 +1,85 @@
+{
+  "id": "BORRE-352",
+  "title": "Langgrunnveien 21",
+  "facts": [
+    "Toetasjes hus på hjørnet av Tyriveien, omtrent 12 × 8,5 m",
+    "Innkjørselen kommer fra Langgrunnveien i nord, og ved nordgavlen er det et lite inngangsparti",
+    "Huset er ett av tolv på det lille boligfeltet Askeveien og Tyriveien på Langgrunn. Mellom dem var det skog og tomme tomter i 1964"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Kartverkets adresseregister, høydedata og dagens kart: adresse, plass og høyde",
+    "Hortenleksikon, «Langgrunn veien», Jan Ingar Hansen, https://hortenleksikon.min-sky.org/artikkel/langgrunn-veien"
+  ],
+  "missing": [
+    "Når huset ble bygd, og hvem som bodde her i 1964",
+    "Vegger, farger, dører og vinduer er antatt. Ingen skråfoto vi har funnet viser huset"
+  ],
+  "basis": "map",
+  "colours": "Fargene på veggene er antatt. Takene er tegnet grå, siden flyfotoet er i svart-hvitt",
+  "address": "Langgrunnveien 21",
+  "property": "19/152",
+  "buildings": [
+    {
+      "box": [717.1, 941.1, 1.335, 12.2, 8.5, 6.1, 8.3],
+      "shape": "gable",
+      "wall": "#b7c3c8",
+      "roof": "#a29e96",
+      "base": 21.54,
+      "parts": {
+        "plinth": 0.75,
+        "plinthColour": "#b3aea4",
+        "chimneys": [[-0.5, -0.9, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -0.5,
+            "to": 3.4,
+            "out": 2.2,
+            "high": 3.5,
+            "low": 2.9
+          }
+        ]
+      },
+      "walls": {
+        "l-1": [
+          ["F", 0.15, 1.6, 1.15, 1.3],
+          ["D", 0.5, 0.75, 0.95, 2.05],
+          ["F", 0.85, 1.6, 1.15, 1.3],
+          ["F", 0.15, 4.1, 1.15, 1.3],
+          ["F", 0.5, 4.1, 1.15, 1.3],
+          ["F", 0.85, 4.1, 1.15, 1.3]
+        ],
+        "l1": [
+          ["G", 0.25, 1.6, 2.2, 1.35],
+          ["F", 0.55, 1.6, 1.15, 1.3],
+          ["F", 0.82, 1.6, 1.15, 1.3],
+          ["F", 0.2, 4.1, 1.15, 1.3],
+          ["F", 0.5, 4.1, 1.15, 1.3],
+          ["F", 0.8, 4.1, 1.15, 1.3],
+          ["K", 0.15, 0.12, 0.8, 0.4],
+          ["K", 0.5, 0.12, 0.8, 0.4]
+        ],
+        "g1": [
+          ["F", 0.27, 1.6, 1.15, 1.3],
+          ["F", 0.73, 1.6, 1.15, 1.3],
+          ["F", 0.27, 4.1, 1.15, 1.3],
+          ["F", 0.73, 4.1, 1.15, 1.3]
+        ],
+        "g-1": [
+          ["F", 0.27, 1.6, 1.15, 1.3],
+          ["F", 0.73, 1.6, 1.15, 1.3],
+          ["F", 0.27, 4.1, 1.15, 1.3],
+          ["F", 0.73, 4.1, 1.15, 1.3]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "bushes": [
+      ["bush", 724, 949, 2],
+      ["bush", 725, 944, 1.8],
+      ["fruit", 731, 938, 2.8]
+    ]
+  }
+}
