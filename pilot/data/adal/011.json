@@ -1,0 +1,81 @@
+{
+  "id": "ADAL-011",
+  "title": "Okergult hus under de store granene",
+  "facts": [
+    "Stort hus med rosa tak og en brun gavl, halvt gjemt mellom graner og furuer. I 1963 var det ikke helt ferdig, og det lå grus og bord rundt veggene",
+    "I 1960 sto bare et lite, hvitt hus her, med et steinbrudd eller grustak bak"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115613",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bygde huset",
+    "Om huset var ferdig i 1964",
+    "Det meste av veggene. Trærne skjuler dem"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Raveien 272",
+  "property": "5/15",
+  "buildings": [
+    {
+      "box": [-1111.4, -2459.4, 1.38, 13.4, 9.6, 3.4, 6.4],
+      "shape": "gable",
+      "wall": "#c9a45e",
+      "roof": "#c79aa0",
+      "parts": {
+        "plinth": 0.7,
+        "gableColour": "#6f5a4a",
+        "chimneys": [[0, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.25, 1.2, 1.8, 1.35],
+          ["F", 0.55, 1.2, 1.15, 1.25],
+          ["F", 0.8, 1.2, 1.15, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.35, 1.15, 1.25],
+          ["F", 0.5, 1.35, 1.15, 1.25],
+          ["F", 0.8, 1.35, 1.15, 1.25]
+        ],
+        "g1": [
+          ["G", 0.35, 1.2, 1.5, 1.2],
+          ["D", 0.75, 0.5, 0.95, 2.05, "#8a7a5a"]
+        ],
+        "g-1": [["G", 0.5, 1.2, 1.8, 1.35]]
+      }
+    },
+    {
+      "box": [-1099.6, -2452, -0.3, 7, 4.4, 2.2, 2.9],
+      "shape": "lean",
+      "wall": "#8d8a82",
+      "roof": "#a9a8a2",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["D", 0.5, 0.05, 0.9, 2.05, "#6a5a4a"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "site": {
+      "heaps": [[-1118, -2449, 0.4, 4, 3, 0.8]]
+    }
+  },
+  "replaces": [
+    [-1114.6, -2451.6],
+    [-1115.1, -2465.6]
+  ]
+}
