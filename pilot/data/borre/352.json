@@ -3,68 +3,92 @@
   "title": "Langgrunnveien 21",
   "facts": [
     "Toetasjes hus på hjørnet av Tyriveien, omtrent 12 × 8,5 m",
-    "Innkjørselen kommer fra Langgrunnveien i nord, og ved nordgavlen er det et lite inngangsparti",
+    "Veggene var av mørkt treverk, med hvite vinduer med små ruter. Øverst i gavlen er det et lite vindu",
+    "I hjørnet mot sørøst var det terrasse med tett, lys brystning, som gikk et stykke forbi huset. En dør og et stort vindu vendte ut mot den",
+    "Inngangen i nordgavlen hadde et skråtak over seg og trapp av betong. Ved siden av sto det en bil da skråfotoet ble tatt",
+    "Innkjørselen kommer fra Langgrunnveien i nord",
     "Huset er ett av tolv på det lille boligfeltet Askeveien og Tyriveien på Langgrunn. Mellom dem var det skog og tomme tomter i 1964"
   ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
+    "Widerøes skråfoto BK 4087, Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/ac89ce477165c12c7342786156e330b9: vegger, vinduer, terrasse og inngang. Bildet er udatert, men eldre enn flyfotoet fra mai 1964, siden Tyriveien 4 ikke er bygd ennå",
     "Kartverkets adresseregister, høydedata og dagens kart: adresse, plass og høyde",
     "Hortenleksikon, «Langgrunn veien», Jan Ingar Hansen, https://hortenleksikon.min-sky.org/artikkel/langgrunn-veien"
   ],
   "missing": [
     "Når huset ble bygd, og hvem som bodde her i 1964",
-    "Vegger, farger, dører og vinduer er antatt. Ingen skråfoto vi har funnet viser huset"
+    "Veggene mot vest og sør er antatt. De vises ikke på skråfotoet"
   ],
   "basis": "map",
-  "colours": "Fargene på veggene er antatt. Takene er tegnet grå, siden flyfotoet er i svart-hvitt",
+  "colours": "Skråfotoet viser hvilke vegger som var lyse og mørke, men er i svart-hvitt. Selve fargene er antatt",
   "address": "Langgrunnveien 21",
   "property": "19/152",
   "buildings": [
     {
-      "box": [717.1, 941.1, 1.335, 12.2, 8.5, 6.1, 8.3],
+      "box": [717.1, 941.1, 1.335, 12.2, 8.5, 6.1, 8.6],
       "shape": "gable",
-      "wall": "#b7c3c8",
-      "roof": "#a29e96",
+      "wall": "#8f7455",
+      "roof": "#aeaaa1",
       "base": 21.54,
       "parts": {
         "plinth": 0.75,
-        "plinthColour": "#b3aea4",
+        "plinthColour": "#dcd9cf",
         "chimneys": [[-0.5, -0.9, "brick"]],
         "annexes": [
           {
+            "face": "l",
+            "from": -7.5,
+            "to": -3.45,
+            "out": 2,
+            "high": 0.55,
+            "low": 0.55,
+            "roof": "deck",
+            "parapet": "#d3cfc3",
+            "wall": "#e2dfd4",
+            "closed": true,
+            "kind": 5
+          },
+          {
             "face": "g",
-            "from": -0.5,
-            "to": 3.4,
-            "out": 2.2,
-            "high": 3.5,
-            "low": 2.9
+            "from": -0.3,
+            "to": 4.25,
+            "out": 1.6,
+            "high": 3.8,
+            "low": 3.1,
+            "open": "posts",
+            "floor": 0.66,
+            "wall": "#6e5740"
           }
-        ]
+        ],
+        "wallKind": 2
       },
       "walls": {
         "l-1": [
           ["F", 0.15, 1.6, 1.15, 1.3],
-          ["D", 0.5, 0.75, 0.95, 2.05],
+          ["F", 0.5, 1.6, 1.15, 1.3],
           ["F", 0.85, 1.6, 1.15, 1.3],
           ["F", 0.15, 4.1, 1.15, 1.3],
           ["F", 0.5, 4.1, 1.15, 1.3],
           ["F", 0.85, 4.1, 1.15, 1.3]
         ],
         "l1": [
-          ["G", 0.25, 1.6, 2.2, 1.35],
-          ["F", 0.55, 1.6, 1.15, 1.3],
-          ["F", 0.82, 1.6, 1.15, 1.3],
-          ["F", 0.2, 4.1, 1.15, 1.3],
-          ["F", 0.5, 4.1, 1.15, 1.3],
-          ["F", 0.8, 4.1, 1.15, 1.3],
-          ["K", 0.15, 0.12, 0.8, 0.4],
-          ["K", 0.5, 0.12, 0.8, 0.4]
+          ["S", 0.215, 4.4, 2.45, 1.25],
+          ["S", 0.563, 4.4, 1.35, 1.2],
+          ["S", 0.852, 4.4, 1.35, 1.2],
+          ["X", 0.145, 0.6, 0.85, 2.25, "#e9e6db"],
+          ["K", 0.145, 1.4, 0.5, 1.25],
+          ["K", 0.265, 1.35, 1.65, 1.4],
+          ["S", 0.563, 1.55, 1.35, 1.2],
+          ["S", 0.852, 1.55, 1.35, 1.2],
+          ["K", 0.345, -0.15, 0.7, 0.45],
+          ["K", 0.562, -0.1, 0.65, 0.35],
+          ["K", 0.856, 0, 0.65, 0.32]
         ],
         "g1": [
-          ["F", 0.27, 1.6, 1.15, 1.3],
-          ["F", 0.73, 1.6, 1.15, 1.3],
-          ["F", 0.27, 4.1, 1.15, 1.3],
-          ["F", 0.73, 4.1, 1.15, 1.3]
+          ["K", 0.536, 6.9, 0.5, 0.55],
+          ["F", 0.668, 4.2, 1.35, 1.3],
+          ["X", 0.554, 0.7, 0.95, 2.05, "#d9d5c9"],
+          ["K", 0.554, 1.95, 0.6, 0.5]
         ],
         "g-1": [
           ["F", 0.27, 1.6, 1.15, 1.3],
@@ -80,6 +104,7 @@
       ["bush", 724, 949, 2],
       ["bush", 725, 944, 1.8],
       ["fruit", 731, 938, 2.8]
-    ]
+    ],
+    "steps": [[716.62, 950.22, 4.4766, 1.7, 0.3, 22.2]]
   }
 }
