@@ -22,7 +22,7 @@ export default async function ({ pilot, check }) {
     [405, -3784, 426, -3750],
     [426, -3784, 437, -3754], // the hedge that stands in the gravel at the town hall
     [-2620, 1120, -2594, 1214], // the platform at Skoppum
-    [1378, 3074, 1392, 3088], // the pumps and the sign of the Shell station in Storgata
+    [1378, 3070, 1420, 3098], // the pumps, the roof, the walls and the sign of the Shell station in Storgata
     [-560, -42, -546, -29], // the gravel in front of the barn at Sandeveien 28
     [-1250, -470, -1099, -245], // the building site of Glenne skole, with houses, planks and earth
     [-1320, -2812, -1255, -2768], // the gravel at the breaker's yard and the shop at Ra
@@ -140,6 +140,11 @@ export default async function ({ pilot, check }) {
     kjaer9: 60, // the pond at the bottom of the gravel pit by Raveien
     solhoiden1: 35, // the yard of the hotel, and the open gravel around the sheds of the quarry
     bryggeriet1: 55, // the yards of the brewery are open gravel up to the walls, with crates and barrels
+    // the wall of the churchyard at Nykirke, and corners of houses and a barn close to the road
+    ...{ nykirke9: 2, nykirke11: 2, nykirke12: 1, nykirke17: 1 },
+    ...{ kopstad4: 1, kopstad6: 2 }, // the pumps at Kopstadkrysset, and the house by the bridge
+    falkensten17: 2, // boats on the open shore
+    borrevannet3: 105, // the yard of the waterworks goes on below the building
     apenes1: 7, // the two rows of petrol pumps stand on open gravel, and a yard goes up to the wall of its house
   };
   // Around Adalstjernet there is bog and wood, and only the end of a drive. At Glenne, at Tonsåsen and on the shore
@@ -199,6 +204,18 @@ export default async function ({ pilot, check }) {
     kanalen2: 500, // only the towpaths along the canal
     kanalen3: 0, // the bay west of the canal
   };
+  // Around Nykirke and Falkensten many tiles are only woods and fields, so the roads are counted for the whole area.
+  const WIDE = {
+    ...{
+      nykirke: 24000,
+      kopstad: 32000,
+      falkensten: 26000,
+      vikveien: 5000,
+      borrevannet: 2300,
+      skogland: 1600,
+    },
+  };
+  const counted = {};
   // In the park, the stones of the pier and the breakwater lie south of y = -390.
   for (const [mask, terrain, allowed, south] of [
     ['road-mask-near', DATA.scene.nearTerrain, 30, -Infinity],
@@ -242,7 +259,10 @@ export default async function ({ pilot, check }) {
         if (!pilot.isFree(x, y) && !blocked.some(([a, b]) => Math.hypot(a - x, b - y) < 3))
           blocked.push([x, y]);
       }
-    check(`${mask} covers roads`, count >= (FEWEST[terrain.picture] ?? 1000), count);
+    const area = terrain.picture?.replace(/\d+$/, '');
+    counted[area] = (counted[area] ?? 0) + count;
+    const fewest = FEWEST[terrain.picture] ?? (area in WIDE ? 0 : 1000);
+    check(`${mask} covers roads`, count >= fewest, count);
     // around Torget the mask covers the pavements to the walls, and the carriageways are checked below
     if (terrain.picture == 'horten1') continue;
     check(
@@ -251,6 +271,9 @@ export default async function ({ pilot, check }) {
       blocked.map((p) => p.map(Math.round).join(',')).join(' '),
     );
   }
+
+  for (const [area, fewest] of Object.entries(WIDE))
+    check(`the tiles of ${area} cover roads`, counted[area] >= fewest, counted[area]);
 
   // the grass grows along both sides of every road at Skoppum, so these lines are the middle of the roads
   const inTheWay = [];
