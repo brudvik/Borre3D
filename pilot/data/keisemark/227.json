@@ -1,0 +1,142 @@
+{
+  "id": "KEISEMARK-227",
+  "title": "Geddes gate 9B, hvitt hus",
+  "facts": [
+    "To etasjes hvitt hus med brunt saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees takoppletter og utbygg",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,8 x 9,8 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002396: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Hekken mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Geddes gate 9B",
+  "property": "130/204",
+  "buildings": [
+    {
+      "box": [531.9, 4809.0, -0.601, 10.8, 9.8, 4.4, 8.6],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "dormers": [
+          {
+            "at": -2.16,
+            "width": 2.4,
+            "sill": 4.7,
+            "eave": 6.05,
+            "ridge": 6.35,
+            "shape": "lean",
+            "features": [["T", 0.5, 4.82, 1.3, 1.0]],
+            "back": true
+          },
+          {
+            "at": 2.16,
+            "width": 2.4,
+            "sill": 4.7,
+            "eave": 6.05,
+            "ridge": 6.35,
+            "shape": "lean",
+            "features": [["T", 0.5, 4.82, 1.3, 1.0]],
+            "back": true
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": 1.4,
+            "to": 5.4,
+            "out": 2.5,
+            "high": 3.85,
+            "low": 3.3,
+            "roof": "lean",
+            "features": [["T", 0.5, 1.9, 1.1, 1.3]],
+            "back": true
+          },
+          {
+            "face": "g",
+            "from": -3.96,
+            "to": 0.04,
+            "out": 3.0,
+            "high": 3.85,
+            "low": 3.3,
+            "roof": "lean",
+            "features": [["T", 0.5, 1.9, 1.1, 1.3]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.17, 3.0, 1.05, 1.35],
+          ["T", 0.5, 3.0, 1.05, 1.35],
+          ["T", 0.83, 3.0, 1.05, 1.35],
+          ["D", 0.67, 1.0, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["T", 0.12, 1.95, 1.05, 1.35],
+          ["T", 0.38, 1.95, 1.05, 1.35],
+          ["T", 0.62, 1.95, 1.05, 1.35]
+        ],
+        "g1": [["T", 0.5, 3.6, 1.05, 1.35]],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.6, 1.05, 1.35],
+          ["T", 0.72, 3.6, 1.05, 1.35],
+          ["T", 0.28, 5.01, 0.95, 1.15],
+          ["T", 0.72, 5.01, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [516.7, 4805.5],
+          [520.1, 4811.7]
+        ],
+        1.1,
+        0.7
+      ],
+      [
+        [
+          [521.1, 4813.4],
+          [526.7, 4823.5]
+        ],
+        1.1,
+        0.7
+      ]
+    ],
+    "trees": [
+      ["fruit", 526.2, 4816.3, 4.1],
+      ["fruit", 544.2, 4815.3, 3.8],
+      ["fruit", 539.2, 4798.3, 4.3],
+      ["fruit", 528.2, 4820.3, 3.4],
+      ["appleInBloom", 540.2, 4816.3, 4.3],
+      ["fruit", 534.2, 4821.3, 4.2]
+    ],
+    "bushes": [["bush", 541.2, 4808.3, 1.7]]
+  },
+  "replaces": [[532.4, 4809.3]]
+}
