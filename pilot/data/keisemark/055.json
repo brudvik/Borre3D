@@ -1,0 +1,62 @@
+{
+  "id": "KEISEMARK-055",
+  "title": "Knudsrødveien 39",
+  "facts": [
+    "Knutsrødgrenda ligger i skogen mellom Apenes og Borrevannet. Kartverket har navnene Knutsrød, Jensebråten og Kongsten i nærheten",
+    "Huset nederst ved veien har bærbusker eller frukttrær i rader på sørsida"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Hvem som bodde der i 1964", "Når huset ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Knudsrødveien 39",
+  "property": "26/7",
+  "buildings": [
+    {
+      "box": [-228.6, 4535, -0.1, 11, 8.4, 3.4, 6],
+      "shape": "gable",
+      "wall": "#c9a66a",
+      "roof": "#a8a399",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[1.2, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 1.2, 1.1, 1.35],
+          ["F", 0.83, 1.2, 1.1, 1.35],
+          ["D", 0.5, 0.4, 0.95, 2.05, "#7a3a34"]
+        ],
+        "l-1": [
+          ["F", 0.17, 1.2, 1.1, 1.35],
+          ["F", 0.83, 1.2, 1.1, 1.35]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.1, 1.35],
+          ["F", 0.7, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1.1, 1.35],
+          ["F", 0.72, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", -240, 4530, 3, 1.6],
+      ["fruit", -236, 4527, 3, 1.6],
+      ["fruit", -240, 4523, 3, 1.6],
+      ["fruit", -236, 4520, 3, 1.6]
+    ]
+  }
+}
