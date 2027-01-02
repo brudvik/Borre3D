@@ -1,0 +1,103 @@
+{
+  "id": "FALKENSTEN-149",
+  "title": "Det lave huset på berget",
+  "facts": [
+    "Lavt, hvitt hus med tre fløyer rundt en gårdsplass. Det var under arbeid sommeren 1960 og ferdig på flyfotoet fra 1964"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002407",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når huset ble bygd",
+    "Veggene som ikke sees på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Gamleveien 29",
+  "property": "130/268",
+  "buildings": [
+    {
+      "box": [103.5, 5280.5, -1.3, 21, 7.6, 3.2, 4.2],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#c9c5b8",
+      "isOld": false,
+      "parts": {
+        "boarded": true,
+        "plinth": 0.6,
+        "chimneys": [],
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.12, 0.8, 1.9, 1.5],
+          ["F", 0.3, 0.8, 1.9, 1.5],
+          ["F", 0.5, 0.8, 1.9, 1.5],
+          ["F", 0.7, 0.8, 1.9, 1.5],
+          ["F", 0.88, 0.8, 1.9, 1.5]
+        ],
+        "l-1": [
+          ["F", 0.12, 0.8, 1.9, 1.5],
+          ["F", 0.3, 0.8, 1.9, 1.5],
+          ["F", 0.5, 0.8, 1.9, 1.5],
+          ["F", 0.7, 0.8, 1.9, 1.5],
+          ["F", 0.88, 0.8, 1.9, 1.5]
+        ],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [117, 5282.5, -1.3, 17, 7, 3.2, 4.2],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#c9c5b8",
+      "isOld": false,
+      "parts": {
+        "boarded": true,
+        "plinth": 0.6,
+        "chimneys": [],
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.15, 0.8, 1.9, 1.5],
+          ["F", 0.4, 0.8, 1.9, 1.5],
+          ["F", 0.65, 0.8, 1.9, 1.5],
+          ["F", 0.88, 0.8, 1.9, 1.5]
+        ],
+        "l-1": [
+          ["F", 0.15, 0.8, 1.9, 1.5],
+          ["F", 0.4, 0.8, 1.9, 1.5],
+          ["F", 0.65, 0.8, 1.9, 1.5],
+          ["F", 0.88, 0.8, 1.9, 1.5]
+        ],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [111.3, 5291.5, 0.27, 8, 6, 3, 3],
+      "shape": "flat",
+      "wall": "#eceae2",
+      "roof": "#8f8a80",
+      "isOld": false,
+      "parts": {
+        "boarded": true,
+        "plinth": 0.6,
+        "chimneys": [],
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [["D", 0.5, 0.1, 1.1, 2.1, "#6b4a3a"]],
+        "l-1": [["F", 0.5, 0.8, 2, 1.4]],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ]
+}
