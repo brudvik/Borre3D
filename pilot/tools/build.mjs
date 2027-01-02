@@ -63,7 +63,7 @@ const embed = (name, content) =>
 export const readTown = () =>
   HOUSE_FOLDERS.flatMap((folder) =>
     readdirSync(path.join(ROOT, folder))
-      .filter((file) => /^\d{3}\.json$/.test(file))
+      .filter((file) => /^\d{3,4}\.json$/.test(file))
       .sort()
       .map((file) => JSON.parse(text(`${folder}/${file}`))),
   );

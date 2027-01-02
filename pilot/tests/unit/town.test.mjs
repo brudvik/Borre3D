@@ -75,7 +75,7 @@ test('every house with a file has a title, evidence and sources', () => {
       new RegExp(
         `^(${Object.values(FOLDERS)
           .map(([prefix]) => prefix)
-          .join('|')})-\\d{3}$`,
+          .join('|')})-\\d{3,4}$`,
       ),
     );
     assert.ok(house.title, file);
