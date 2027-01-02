@@ -1,0 +1,135 @@
+{
+  "id": "FALKENSTEN-200",
+  "title": "Bygningene ved den lange brygga, Sølvkronen",
+  "facts": [
+    "Ved foten av den lange brygga ligger en langbygning med riflet tak, et naust, et redskapshus og et bygg med en rund tank i enden",
+    "Kartverket kaller stedet «Sølvkronen» og fører det som et militært område. Hva bygningene ble brukt til i 1964 er ikke kjent"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står"
+  ],
+  "missing": [
+    "Hva bygningene ble brukt til",
+    "Når huset ble bygd",
+    "Vegger, vinduer og farger. De er antatt",
+    "Den runde tanken er ikke tegnet"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "buildings": [
+    {
+      "box": [660, 5011.5, 0.07, 26, 9, 4, 6.4],
+      "shape": "gable",
+      "wall": "#8d8a85",
+      "roof": "#a8a399",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.29, 0.1, 3.2, 3.2, "#5f554c"],
+          ["L", 0.71, 0.1, 2.8, 2.9, "#5f554c"]
+        ],
+        "l-1": [
+          ["L", 0.48, 0.1, 3.2, 3.2, "#5f554c"],
+          ["k", 0.1, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.2, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.85, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ],
+        "g1": [
+          ["k", 0.5, 5.8, 0.8, 1, "#e6e2d6"],
+          ["L", 0.5, 0.1, 2.8, 2.9, "#5f554c"]
+        ],
+        "g-1": [
+          ["k", 0.5, 5.8, 0.8, 1, "#e6e2d6"],
+          ["k", 0.25, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.75, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ]
+      }
+    },
+    {
+      "box": [663.5, 5027, 0.05, 14, 6, 3, 3],
+      "shape": "flat",
+      "wall": "#cfcbc0",
+      "roof": "#c9c5b8",
+      "isOld": false,
+      "isOutbuilding": true,
+      "parts": {
+        "boarded": true,
+        "plinth": 0.6,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.2, 1, 1.2, 1],
+          ["F", 0.5, 1, 1.2, 1],
+          ["F", 0.8, 1, 1.2, 1]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [699.5, 5030, -0.55, 13, 8, 3.6, 6],
+      "shape": "gable",
+      "wall": "#8d8a85",
+      "roof": "#a8a399",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.36, 0.1, 3.2, 3.2, "#5f554c"],
+          ["L", 0.71, 0.1, 2.8, 2.9, "#5f554c"]
+        ],
+        "l-1": [
+          ["L", 0.47, 0.1, 3.2, 3.2, "#5f554c"],
+          ["k", 0.1, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.2, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.85, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ],
+        "g1": [
+          ["k", 0.5, 5.6, 0.8, 1, "#e6e2d6"],
+          ["L", 0.5, 0.1, 2.8, 2.9, "#5f554c"]
+        ],
+        "g-1": [
+          ["k", 0.5, 5.6, 0.8, 1, "#e6e2d6"],
+          ["k", 0.25, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.75, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ]
+      }
+    },
+    {
+      "box": [703.5, 4998, 1.07, 14, 5.6, 3, 3],
+      "shape": "flat",
+      "wall": "#cfcbc0",
+      "roof": "#c9c5b8",
+      "isOld": false,
+      "isOutbuilding": true,
+      "parts": {
+        "boarded": true,
+        "plinth": 0.6,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.3, 1, 1.2, 1],
+          ["F", 0.7, 1, 1.2, 1]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ]
+}
