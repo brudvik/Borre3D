@@ -1,0 +1,100 @@
+{
+  "id": "KEISEMARK-237",
+  "title": "Gundersens gate 7, hvitt murhus",
+  "facts": [
+    "Hvitt murhus med skifergrått valmet tak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees utbygg med altan på taket",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,0 x 9,8 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002435: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Gundersens gate 7",
+  "property": "128/301",
+  "buildings": [
+    {
+      "box": [1353.9, 3817.4, -0.671, 10.0, 9.8, 3.6, 6.4],
+      "shape": "hip",
+      "wall": "#e9e8e2",
+      "roof": "#6f7a86",
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.82,
+        "wallKind": 5,
+        "annexes": [
+          {
+            "face": "g",
+            "from": -1.6,
+            "to": 4.9,
+            "out": 1.54,
+            "high": 2.4,
+            "low": 2.4,
+            "roof": "deck",
+            "features": []
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.28, 1.67, 1.35, 1.15],
+          ["F", 0.72, 1.67, 1.35, 1.15],
+          ["D", 0.5, 0.72, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["F", 0.28, 1.67, 1.35, 1.15],
+          ["F", 0.72, 1.67, 1.35, 1.15]
+        ],
+        "g1": [["F", 0.28, 1.67, 1.35, 1.15]],
+        "g-1": [
+          ["F", 0.28, 1.67, 1.35, 1.15],
+          ["F", 0.72, 1.67, 1.35, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1350.0, 3830.2],
+          [1346.9, 3823.3]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [1346.0, 3821.5],
+          [1341.7, 3811.9]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["fruit", 1366.2, 3814.7, 3.8],
+      ["fruit", 1368.2, 3804.7, 4.0]
+    ],
+    "bushes": [
+      ["bush", 1364.2, 3817.7, 1.6],
+      ["bush", 1360.2, 3807.7, 1.6],
+      ["bush", 1353.2, 3828.7, 1.2],
+      ["bush", 1366.2, 3801.7, 1.7],
+      ["bush", 1363.2, 3805.7, 1.8]
+    ]
+  },
+  "replaces": [[1354.3, 3817.1]]
+}
