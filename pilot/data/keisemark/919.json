@@ -1,0 +1,105 @@
+{
+  "id": "KEISEMARK-919",
+  "title": "Bloms gate 4, rødt hus",
+  "facts": [
+    "Rødt hus med brunt saltak, slik fargefotoet fra 1960 viser",
+    "På fotoet sees takopplett og utbygg",
+    "Målt i flyfotoet fra 1964 er huset omtrent 9,4 x 8,0 m",
+    "Huset er borte i dag, eller bygd om så mye at høyden ikke stemmer lenger"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002408. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Bloms gate 4",
+  "property": "130/169",
+  "buildings": [
+    {
+      "box": [262.0, 5030.0, -0.7, 9.4, 8.0, 3.6, 7.0],
+      "shape": "gable",
+      "wall": "#8c3a33",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.82,
+        "dormers": [
+          {
+            "at": -0.94,
+            "width": 1.8,
+            "sill": 3.9,
+            "eave": 5.25,
+            "ridge": 6.0,
+            "shape": "gable",
+            "features": [["T", 0.5, 4.02, 1.3, 1.0]],
+            "back": true
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": 0.6,
+            "to": 4.1,
+            "out": 2.5,
+            "high": 3.55,
+            "low": 3.0,
+            "roof": "lean",
+            "features": [["T", 0.5, 1.62, 1.1, 1.3]],
+            "back": true
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.67, 1.05, 1.35],
+          ["T", 0.72, 1.67, 1.05, 1.35],
+          ["D", 0.5, 0.72, 0.95, 2.05]
+        ],
+        "l-1": [["T", 0.5, 1.67, 1.05, 1.35]],
+        "g1": [
+          ["T", 0.28, 1.67, 1.05, 1.35],
+          ["T", 0.72, 1.67, 1.05, 1.35],
+          ["T", 0.5, 4.32, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.67, 1.05, 1.35],
+          ["T", 0.72, 1.67, 1.05, 1.35],
+          ["T", 0.5, 4.32, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [251.9, 5023.3],
+          [257.7, 5019.4]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [259.4, 5018.3],
+          [263.5, 5015.5]
+        ],
+        "pickets",
+        0.9
+      ]
+    ]
+  },
+  "replaces": [[262.0, 5030.0]]
+}
