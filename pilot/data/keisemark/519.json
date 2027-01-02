@@ -1,0 +1,92 @@
+{
+  "id": "KEISEMARK-519",
+  "title": "Otto Engers gate 11, okergult murhus",
+  "facts": [
+    "To etasjes okergult murhus med skifergrått valmet tak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees utbygg",
+    "Målt i flyfotoet fra 1964 er huset omtrent 13,4 x 13,2 m, og dagens laserhøyder gir et møne 6,8 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002464: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Otto Engers gate 11",
+  "property": "128/313",
+  "buildings": [
+    {
+      "box": [1126.2, 3631.0, -0.211, 13.4, 13.2, 6.06, 6.77],
+      "shape": "hip",
+      "wall": "#b9803f",
+      "roof": "#6f7a86",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.71,
+        "annexes": [
+          {
+            "face": "g",
+            "from": -4.14,
+            "to": -1.14,
+            "out": 2.0,
+            "high": 3.46,
+            "low": 2.91,
+            "roof": "hip",
+            "features": [["T", 0.5, 1.51, 1.1, 1.3]]
+          }
+        ],
+        "wallKind": 5
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.56, 1.05, 1.35],
+          ["T", 0.5, 1.56, 1.05, 1.35],
+          ["T", 0.83, 1.56, 1.05, 1.35],
+          ["T", 0.17, 4.24, 1.05, 1.35],
+          ["T", 0.5, 4.24, 1.05, 1.35],
+          ["T", 0.83, 4.24, 1.05, 1.35],
+          ["D", 0.67, 0.61, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.56, 1.05, 1.35],
+          ["T", 0.72, 1.56, 1.05, 1.35],
+          ["T", 0.28, 4.24, 1.05, 1.35],
+          ["T", 0.72, 4.24, 1.05, 1.35]
+        ],
+        "g1": [
+          ["T", 0.5, 1.56, 1.05, 1.35],
+          ["T", 0.28, 4.24, 1.05, 1.35],
+          ["T", 0.72, 4.24, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.56, 1.05, 1.35],
+          ["T", 0.72, 1.56, 1.05, 1.35],
+          ["T", 0.28, 4.24, 1.05, 1.35],
+          ["T", 0.72, 4.24, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 1138.5, 3621.3, 3.4],
+      ["appleInBloom", 1136.5, 3632.3, 3.9],
+      ["fruit", 1141.5, 3618.3, 3.1],
+      ["appleInBloom", 1119.5, 3641.3, 3.7],
+      ["appleInBloom", 1139.5, 3630.3, 3.8],
+      ["fruit", 1117.5, 3645.3, 4.0]
+    ],
+    "bushes": [["bush", 1138.5, 3626.3, 1.6]]
+  },
+  "replaces": [[1124.1, 3631.4]]
+}
