@@ -5,7 +5,8 @@
     "Steinkirke fra 1100-tallet, viet til St. Nikolas. Skip og kor er fra middelalderen, og veggene er pusset og hvitkalket",
     "Klokketårnet av tre foran vestgavlen kom i 1848. Det er nesten 17 meter høyt. To klokker fra 1777 henger der",
     "Sakristiet i øst er fra 1880–81. Da ble buen mellom skip og kor utvidet, og døra i sørveggen murt igjen",
-    "Alterbildet fra 1890 viser Jesu dåp. Kirken ble pusset opp i 1952–53 og hadde omtrent 140 plasser"
+    "Alterbildet fra 1890 viser Jesu dåp. Kirken ble pusset opp i 1952–53 og hadde omtrent 140 plasser",
+    "Steingjerdet mot veien og gravene sør og vest for kirken står der flyfotoet fra 1964 viser dem. Hva slags stein som sto hvor, er antatt"
   ],
   "sources": [
     "Skråfoto fra Widerøe, 20. juni 1951 (Nasjonalbiblioteket, falt i det fri), nr. 032455",
@@ -20,7 +21,8 @@
   ],
   "missing": [
     "Hvordan det ser ut inne i modellen. Kirken kan ikke besøkes inne",
-    "Farger på dører og karmer"
+    "Farger på dører og karmer",
+    "Navnene på gravene. Steinene i modellen er uten navn"
   ],
   "basis": "photo",
   "colours": "Hvite vegger og tegltak. Fargen på dørene er antatt",
@@ -127,5 +129,47 @@
         ]
       }
     }
-  ]
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [-3962.6, 4778.2],
+          [-3957.2, 4773.2],
+          [-3946, 4760.6],
+          [-3935, 4748],
+          [-3925, 4737],
+          [-3914.6, 4727.4]
+        ],
+        "stone",
+        0.8
+      ],
+      [
+        [
+          [-3964.6, 4782],
+          [-3967, 4789],
+          [-3968, 4796],
+          [-3955.6, 4799.6]
+        ],
+        "stone",
+        0.8
+      ],
+      [
+        [
+          [-3936, 4805.6],
+          [-3920, 4809]
+        ],
+        "stone",
+        1
+      ],
+      [
+        [
+          [-3896, 4814],
+          [-3888, 4797]
+        ],
+        "stone",
+        0.8
+      ]
+    ]
+  }
 }

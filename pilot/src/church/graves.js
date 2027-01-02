@@ -2,6 +2,8 @@
  * @file The graves around Borre church. Each stone and each light plot stands where it is seen in the aerial photo of
  * 18 May 1964, and `pipeline/churchyard.py` finds them. They stand in rows from north to south, and face east.
  *
+ * Those around the church in Nykirke were found in the photo of the same day.
+ *
  * What kinds of stones there were, and how many of each, is counted in Widerøe 128832 (24 June 1959), and the red
  * flowers are in the colour photo 115415 (20 July 1963). Which stone stood where is assumed. They carry no names.
  */
@@ -159,20 +161,22 @@ function setUp(shape, look, places, set) {
 
 /**
  * The stones, each kind as one mesh.
+ *
+ * @param {{stones: number[][], angle: number}} yard - where they stand, and the way they face
  */
-function raiseStones() {
+function raiseStones({ stones, angle }) {
   const kinds = GRAVE_KINDS.map(() => []);
-  for (const [x, y] of DATA.churchyard.stones) {
+  for (const [x, y] of stones) {
     let chance = graveRandom();
     const kind = GRAVE_KINDS.findIndex(({ share }) => (chance -= share) < 0);
     if (isPainterGrave(x, y)) continue;
     kinds[Math.max(0, kind)].push([x, y, -0.06]);
-    obstacles.push([x, y, GRAVE_ANGLE, 0.36, 0.2]);
+    obstacles.push([x, y, angle, 0.36, 0.2]);
   }
   GRAVE_KINDS.forEach(({ shape, look, high, wide }, i) =>
     setUp(shape(), paint(...look), kinds[i], () => {
       const lean = () => (graveRandom() - 0.5) * 0.06;
-      sharedDummy.rotation.set(lean(), GRAVE_ANGLE + lean(), 0);
+      sharedDummy.rotation.set(lean(), angle + lean(), 0);
       sharedDummy.scale.set(graveBetween(wide), graveBetween(high), 1);
       return graveBetween([0.75, 1.2]);
     }),
@@ -181,10 +185,12 @@ function raiseStones() {
 
 /**
  * The light plots: a low kerb of stone around gravel.
+ *
+ * @param {{plots: number[][]}} yard - middle, width and height of each
  */
-function layPlots() {
+function layPlots({ plots }) {
   const [kerbs, gravel] = [[], []];
-  for (const [x, y, width, height] of DATA.churchyard.plots) {
+  for (const [x, y, width, height] of plots) {
     gravel.push([x, y, -0.05, width, height]);
     for (const side of [-1, 1]) {
       kerbs.push([x, y + (side * height) / 2, -0.03, width + 0.12, 0]);
@@ -206,10 +212,12 @@ function layPlots() {
 
 /**
  * Low plants with flowers in front of half of the stones.
+ *
+ * @param {{stones: number[][], angle: number}} yard - as above
  */
-function plantGraves() {
+function plantGraves({ stones, angle }) {
   const [leaves, flowers] = [[], []];
-  for (const [x, y] of DATA.churchyard.stones) {
+  for (const [x, y] of stones) {
     if (graveRandom() > 0.5) continue;
     const [middle, colour] = [
       x + graveBetween([0.42, 0.6]),
@@ -227,7 +235,7 @@ function plantGraves() {
   }
   const mound = new THREE.SphereGeometry(0.4, 8, 5, 0, Math.PI * 2, 0, Math.PI / 2);
   setUp(mound, paint('#55683a', { kind: 4 }), leaves, () => {
-    sharedDummy.rotation.set(0, GRAVE_ANGLE, 0);
+    sharedDummy.rotation.set(0, angle, 0);
     sharedDummy.scale.set(graveBetween([0.8, 1.1]), 0.36, graveBetween([0.5, 0.7]));
     return graveBetween([0.8, 1.2]);
   });
@@ -239,12 +247,18 @@ function plantGraves() {
 }
 
 /**
- * Sets up the stones, the plots and the flowers of the whole churchyard.
+ * Sets up the stones, the plots and the flowers of the churchyards in Borre and Nykirke.
  */
 export function placeGraves() {
-  raiseStones();
-  layPlots();
-  plantGraves();
+  const { nykirke, ...borre } = DATA.churchyard;
+  for (const yard of [
+    { ...borre, angle: GRAVE_ANGLE },
+    { ...nykirke, angle: GRAVE_ANGLE },
+  ]) {
+    raiseStones(yard);
+    layPlots(yard);
+    plantGraves(yard);
+  }
   sharedDummy.rotation.set(0, 0, 0);
   sharedDummy.scale.set(1, 1, 1);
   state.randomSeed = AFTER_THE_GRAVES;

@@ -2,6 +2,7 @@
 
 A stone is a small dark spot, with a shadow to the northwest. A plot with a kerb and gravel, or with bare earth, is a
 light patch, and the stone stands at the west end of it. Under the trees nothing is seen, and there are no graves.
+The graves around the church in Nykirke were found the same way, and are in the settings.
 """
 import cv2
 import numpy as np
@@ -69,5 +70,6 @@ def run():
         if any(-.3 < x - (a + width / 2) < .9 and abs(y - b) < height / 2 + .3 for a, b, width, height in plots):
             continue
         stones.append([round(float(x), 1), round(float(y), 1)])
-    write_json(DATA / "churchyard.json", {"stones": stones, "plots": plots})
+    nykirke = {key: config["nykirke"][key] for key in ("stones", "plots")}
+    write_json(DATA / "churchyard.json", {"stones": stones, "plots": plots, "nykirke": nykirke})
     print(f"   {len(stones)} stones and {len(plots)} light plots")
