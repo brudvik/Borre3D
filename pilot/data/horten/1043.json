@@ -1,0 +1,119 @@
+{
+  "id": "HORTEN-1043",
+  "title": "H B Haraldsens gate 28C, hus",
+  "facts": [
+    "Huset sees ovenfra i flyfotoet fra 1964, med lyst saltak",
+    "Målt i flyfotoet fra 1964 er huset omtrent 19,8 x 10,5 m, og dagens laserhøyder gir et møne 8,5 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Hekken mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "H B Haraldsens gate 28C",
+  "property": "132/161",
+  "buildings": [
+    {
+      "box": [603.0, 3050.8, 1.582, 19.8, 10.5, 5.1, 8.47],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#b9b8b0",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.35,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.08, 1.2, 1.05, 1.35],
+          ["T", 0.25, 1.2, 1.05, 1.35],
+          ["T", 0.42, 1.2, 1.05, 1.35],
+          ["T", 0.58, 1.2, 1.05, 1.35],
+          ["T", 0.75, 1.2, 1.05, 1.35],
+          ["T", 0.92, 1.2, 1.05, 1.35],
+          ["T", 0.08, 3.58, 1.05, 1.35],
+          ["T", 0.25, 3.58, 1.05, 1.35],
+          ["T", 0.42, 3.58, 1.05, 1.35],
+          ["T", 0.58, 3.58, 1.05, 1.35],
+          ["T", 0.75, 3.58, 1.05, 1.35],
+          ["T", 0.92, 3.58, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.08, 1.2, 1.05, 1.35],
+          ["T", 0.25, 1.2, 1.05, 1.35],
+          ["T", 0.42, 1.2, 1.05, 1.35],
+          ["T", 0.58, 1.2, 1.05, 1.35],
+          ["T", 0.75, 1.2, 1.05, 1.35],
+          ["T", 0.92, 1.2, 1.05, 1.35],
+          ["T", 0.08, 3.58, 1.05, 1.35],
+          ["T", 0.25, 3.58, 1.05, 1.35],
+          ["T", 0.42, 3.58, 1.05, 1.35],
+          ["T", 0.58, 3.58, 1.05, 1.35],
+          ["T", 0.75, 3.58, 1.05, 1.35],
+          ["T", 0.92, 3.58, 1.05, 1.35],
+          ["D", 0.5, 0.25, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.2, 1.05, 1.35],
+          ["T", 0.72, 1.2, 1.05, 1.35],
+          ["T", 0.28, 3.58, 1.05, 1.35],
+          ["T", 0.72, 3.58, 1.05, 1.35],
+          ["T", 0.28, 5.37, 0.95, 1.15],
+          ["T", 0.72, 5.37, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.2, 1.05, 1.35],
+          ["T", 0.72, 1.2, 1.05, 1.35],
+          ["T", 0.28, 3.58, 1.05, 1.35],
+          ["T", 0.72, 3.58, 1.05, 1.35],
+          ["T", 0.28, 5.37, 0.95, 1.15],
+          ["T", 0.72, 5.37, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [588.3, 3057.1],
+          [588.7, 3047.6]
+        ],
+        1.1,
+        0.7
+      ],
+      [
+        [
+          [588.8, 3045.6],
+          [589.0, 3040.1]
+        ],
+        1.1,
+        0.7
+      ]
+    ],
+    "trees": [
+      ["fruit", 591.3, 3059.1, 4.0],
+      ["appleInBloom", 612.3, 3041.1, 3.7],
+      ["appleInBloom", 613.3, 3058.1, 3.6],
+      ["broadleaf", 612.3, 3045.1, 5.4],
+      ["fruit", 611.3, 3061.1, 3.3]
+    ],
+    "bushes": [
+      ["bush", 594.3, 3057.1, 1.5],
+      ["bush", 621.3, 3048.1, 1.5]
+    ]
+  },
+  "replaces": [[601.9, 3050.7]]
+}
