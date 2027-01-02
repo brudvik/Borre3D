@@ -1,0 +1,94 @@
+{
+  "id": "KEISEMARK-938",
+  "title": "Hagerups gate 12, hvitt hus",
+  "facts": [
+    "Hvitt hus med tegltekt halvvalmet tak, slik fargefotoet fra 1960 viser",
+    "På fotoet sees glassveranda og utbygg",
+    "Målt i flyfotoet fra 1964 er huset omtrent 9,0 x 8,6 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002408. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Hagerups gate 12",
+  "property": "130/167",
+  "buildings": [
+    {
+      "box": [371.8, 5023.8, 0.86, 9.0, 8.6, 3.5, 7.49],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#a5594a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.78,
+        "annexes": [
+          {
+            "face": "l",
+            "from": 0.3,
+            "to": 3.3,
+            "out": 1.8,
+            "high": 3.45,
+            "low": 2.9,
+            "roof": "lean",
+            "features": [["V", 0.5, 1.58, 2.6, 1.3]]
+          }
+        ],
+        "halfHip": 0.4,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [["T", 0.28, 1.62, 1.05, 1.35]],
+        "l-1": [
+          ["T", 0.28, 1.62, 1.05, 1.35],
+          ["T", 0.72, 1.62, 1.05, 1.35],
+          ["D", 0.5, 0.68, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.62, 1.05, 1.35],
+          ["T", 0.72, 1.62, 1.05, 1.35],
+          ["T", 0.28, 4.03, 0.95, 1.15],
+          ["T", 0.72, 4.03, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.62, 1.05, 1.35],
+          ["T", 0.72, 1.62, 1.05, 1.35],
+          ["T", 0.28, 4.03, 0.95, 1.15],
+          ["T", 0.72, 4.03, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [375.4, 5032.1],
+          [379.2, 5028.9]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [380.8, 5027.6],
+          [383.9, 5025.1]
+        ],
+        "boards",
+        0.9
+      ]
+    ]
+  },
+  "replaces": [[371.8, 5023.8]]
+}
