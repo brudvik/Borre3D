@@ -1,0 +1,95 @@
+{
+  "id": "KEISEMARK-482",
+  "title": "Nygata 12, kremhvitt hus",
+  "facts": [
+    "Kremhvitt hus med brunt saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,5 x 8,8 m, og dagens laserhøyder gir et møne 6,3 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002442: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Nygata 12",
+  "property": "130/77",
+  "buildings": [
+    {
+      "box": [474.9, 4546.0, -0.307, 10.5, 8.8, 3.79, 6.29],
+      "shape": "gable",
+      "wall": "#e6dfc8",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.91,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.76, 1.05, 1.35],
+          ["T", 0.5, 1.76, 1.05, 1.35],
+          ["T", 0.83, 1.76, 1.05, 1.35],
+          ["D", 0.67, 0.81, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.76, 1.05, 1.35],
+          ["T", 0.72, 1.76, 1.05, 1.35]
+        ],
+        "g1": [
+          ["T", 0.5, 1.76, 1.05, 1.35],
+          ["T", 0.5, 4.02, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.76, 1.05, 1.35],
+          ["T", 0.72, 1.76, 1.05, 1.35],
+          ["T", 0.28, 3.69, 0.95, 1.15],
+          ["T", 0.72, 3.69, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [486.5, 4548.9],
+          [478.9, 4551.3]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [477.5, 4551.7],
+          [467.4, 4554.9]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["fruit", 487.2, 4557.3, 3.4],
+      ["appleInBloom", 484.2, 4548.3, 4.0],
+      ["appleInBloom", 479.2, 4560.3, 4.0],
+      ["fruit", 475.2, 4562.3, 3.1]
+    ],
+    "bushes": [
+      ["bush", 468.2, 4552.3, 1.4],
+      ["bush", 485.2, 4543.3, 1.2],
+      ["bush", 481.2, 4539.3, 1.2]
+    ]
+  },
+  "replaces": [[474.9, 4545.0]]
+}
