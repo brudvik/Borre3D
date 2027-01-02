@@ -1,0 +1,69 @@
+{
+  "id": "KEISEMARK-315",
+  "title": "Kongsbakken 3, lyseblått hus",
+  "facts": [
+    "Lyseblått hus med lysegrått saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 9,0 x 7,0 m",
+    "Huset er borte i dag"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002442: vegger, vinduer og farger",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Kongsbakken 3",
+  "property": "130/178",
+  "buildings": [
+    {
+      "box": [423.8, 4586.9, -0.611, 9.0, 7.0, 3.03, 5.83],
+      "shape": "gable",
+      "wall": "#7fa0b6",
+      "roof": "#b9b8b0",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35],
+          ["D", 0.5, 0.45, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35]
+        ],
+        "g1": [["T", 0.5, 1.4, 1.05, 1.35]],
+        "g-1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35],
+          ["T", 0.5, 3.42, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 430.1, 4583.2, 3.6],
+      ["fruit", 430.1, 4577.2, 3.1],
+      ["appleInBloom", 420.1, 4595.2, 3.2],
+      ["appleInBloom", 436.1, 4574.2, 3.5],
+      ["appleInBloom", 409.1, 4597.2, 3.6],
+      ["broadleaf", 427.1, 4600.2, 5.2]
+    ],
+    "bushes": [["bush", 424.1, 4594.2, 1.4]]
+  },
+  "replaces": [[427.6, 4583.7]]
+}
