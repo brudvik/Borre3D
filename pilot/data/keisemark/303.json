@@ -1,0 +1,99 @@
+{
+  "id": "KEISEMARK-303",
+  "title": "Kjærlighetsstien 16, hus",
+  "facts": [
+    "Huset sees ovenfra i flyfotoet fra 1964, med mørkt saltak",
+    "Målt i flyfotoet fra 1964 er huset omtrent 15,0 x 10,0 m",
+    "Huset er borte i dag"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Høyden på huset. Den er anslått",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Kjærlighetsstien 16",
+  "property": "129/311",
+  "buildings": [
+    {
+      "box": [948.3, 4550.7, -0.611, 15.0, 10.0, 2.88, 5.68],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#54464a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1.4, 1.05, 1.35],
+          ["T", 0.38, 1.4, 1.05, 1.35],
+          ["T", 0.62, 1.4, 1.05, 1.35],
+          ["T", 0.88, 1.4, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.12, 1.4, 1.05, 1.35],
+          ["T", 0.38, 1.4, 1.05, 1.35],
+          ["T", 0.62, 1.4, 1.05, 1.35],
+          ["T", 0.88, 1.4, 1.05, 1.35],
+          ["D", 0.5, 0.45, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35],
+          ["T", 0.28, 2.91, 0.95, 1.15],
+          ["T", 0.72, 2.91, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35],
+          ["T", 0.28, 2.91, 0.95, 1.15],
+          ["T", 0.72, 2.91, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [945.5, 4567.7],
+          [957.5, 4558.7]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [959.1, 4557.5],
+          [965.4, 4552.6]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 961.6, 4552.0, 3.9],
+      ["appleInBloom", 959.6, 4555.0, 4.5],
+      ["appleInBloom", 961.6, 4541.0, 4.3],
+      ["appleInBloom", 961.6, 4548.0, 3.1],
+      ["appleInBloom", 938.6, 4561.0, 4.3]
+    ],
+    "bushes": [
+      ["bush", 939.6, 4568.0, 1.6],
+      ["bush", 959.6, 4544.0, 1.1]
+    ]
+  },
+  "replaces": [[949.0, 4551.0]]
+}
