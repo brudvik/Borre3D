@@ -1,0 +1,40 @@
+{
+  "id": "NYKIRKE-033",
+  "title": "Uthuset på Nykirke stasjon",
+  "facts": [
+    "Uthus med hvit gavl og mørkt tak. Det sto ved innkjørselen til stasjonen, mellom godshuset og veien"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1936 (Nasjonalbiblioteket, falt i det fri), nr. 007654",
+    "Skråfoto fra Widerøe, 20. juni 1951 (Nasjonalbiblioteket, falt i det fri), nr. 032455",
+    "Skråfoto fra Widerøe, 3. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 141426",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage"
+  ],
+  "missing": ["Hva det ble brukt til", "Veggene som ikke sees på bildene. Vinduene der er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "buildings": [
+    {
+      "box": [-3931.8, 4977.4, -0.74, 9.4, 6.6, 2.7, 4.9],
+      "shape": "gable",
+      "wall": "#d9d4c6",
+      "roof": "#5d5552",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.44, 0.05, 1, 2.05, "#5f554c"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ]
+}
