@@ -1,0 +1,86 @@
+{
+  "id": "KEISEMARK-158",
+  "title": "Billes gate 11A, hvitt hus",
+  "facts": [
+    "To etasjes hvitt hus med brunt saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 13,0 x 9,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002409: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Billes gate 11A",
+  "property": "130/41",
+  "buildings": [
+    {
+      "box": [558.4, 4703.3, -0.611, 13.0, 9.0, 4.0, 7.8],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [
+          [-2.6, 0, "brick"],
+          [2.6, 0, "brick"]
+        ],
+        "plinth": 1.0,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.85, 1.05, 1.35],
+          ["T", 0.83, 1.85, 1.05, 1.35],
+          ["T", 0.17, 2.6, 1.05, 1.35],
+          ["T", 0.83, 2.6, 1.05, 1.35],
+          ["D", 0.5, 0.9, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["T", 0.08, 1.85, 1.05, 1.35],
+          ["T", 0.25, 1.85, 1.05, 1.35],
+          ["T", 0.42, 1.85, 1.05, 1.35],
+          ["T", 0.58, 1.85, 1.05, 1.35],
+          ["T", 0.75, 1.85, 1.05, 1.35],
+          ["T", 0.92, 1.85, 1.05, 1.35]
+        ],
+        "g1": [
+          ["T", 0.5, 1.85, 1.05, 1.35],
+          ["T", 0.5, 3.35, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.85, 1.05, 1.35],
+          ["T", 0.72, 1.85, 1.05, 1.35],
+          ["T", 0.28, 3.35, 1.05, 1.35],
+          ["T", 0.72, 3.35, 1.05, 1.35],
+          ["T", 0.28, 4.45, 0.95, 1.15],
+          ["T", 0.72, 4.45, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 552.7, 4713.6, 3.8],
+      ["broadleaf", 572.7, 4699.6, 4.9],
+      ["appleInBloom", 568.7, 4716.6, 3.8],
+      ["fruit", 570.7, 4719.6, 4.4],
+      ["broadleaf", 567.7, 4695.6, 5.5]
+    ],
+    "bushes": [
+      ["bush", 567.7, 4711.6, 1.3],
+      ["bush", 570.7, 4702.6, 1.2]
+    ]
+  },
+  "replaces": [[558.6, 4703.3]]
+}
