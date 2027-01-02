@@ -1,0 +1,137 @@
+{
+  "id": "KEISEMARK-586",
+  "title": "Skoggata 12, lyseblått hus",
+  "facts": [
+    "To etasjes lyseblått hus med brunt valmet tak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees utbygg",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,4 x 10,2 m",
+    "Ved siden av sto et uthus eller en garasje"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002409: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Skoggata 12",
+  "property": "130/179",
+  "buildings": [
+    {
+      "box": [482.1, 4616.9, -0.545, 10.4, 10.2, 5.6, 9.8],
+      "shape": "hip",
+      "wall": "#7fa0b6",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "boarded": true,
+        "wallKind": 2,
+        "annexes": [
+          {
+            "face": "g",
+            "from": -0.11,
+            "to": 4.89,
+            "out": 3.26,
+            "high": 6.37,
+            "low": 5.21,
+            "roof": "gable",
+            "features": [
+              ["T", 0.27, 1.95, 1.05, 1.25],
+              ["T", 0.73, 1.95, 1.05, 1.25]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.2, 1.05, 1.35],
+          ["T", 0.72, 4.2, 1.05, 1.35],
+          ["D", 0.5, 1.0, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.17, 4.2, 1.05, 1.35],
+          ["T", 0.5, 4.2, 1.05, 1.35],
+          ["T", 0.83, 4.2, 1.05, 1.35]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.2, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.2, 1.05, 1.35],
+          ["T", 0.72, 4.2, 1.05, 1.35]
+        ]
+      }
+    },
+    {
+      "box": [475.0, 4609.2, 1.079, 6.4, 5.5, 3.2, 5.71],
+      "shape": "gable",
+      "wall": "#7fa0b6",
+      "roof": "#8b8c88",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [["L", 0.5, 0.05, 2.3, 2.0]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [495.0, 4619.3],
+          [484.4, 4625.0]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [481.3, 4626.6],
+          [477.3, 4628.7]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["broadleaf", 475.4, 4628.2, 5.4],
+      ["fruit", 475.4, 4622.2, 4.0],
+      ["appleInBloom", 477.4, 4625.2, 4.1],
+      ["appleInBloom", 492.4, 4612.2, 3.5],
+      ["appleInBloom", 489.4, 4606.2, 3.8],
+      ["appleInBloom", 492.4, 4619.2, 3.7]
+    ],
+    "bushes": [["bush", 494.4, 4616.2, 1.4]]
+  },
+  "replaces": [
+    [483.4, 4616.2],
+    [475.0, 4609.2]
+  ]
+}
