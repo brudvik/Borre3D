@@ -92,7 +92,7 @@
               "wood": "#5e3427",
               "openings": [["D", 8.6, 9.8]]
             },
-            "signs": [["BAGGERØD HOTELL", 7.6, 10.8, 3.0, 0.32, null, "#4a4f52", "plain"]]
+            "signs": [["BAGGERØD HOTELL", 7.6, 10.8, 2.82, 0.42, null, "#2b3034", "plain", 0.9]]
           },
           "g1": {
             "frame": "#f4f2e8",
