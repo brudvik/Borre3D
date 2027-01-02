@@ -10,12 +10,15 @@ import { buildPromenade } from './horten-promenade.js';
 import { buildHortenQuays } from './horten-quay.js';
 import { buildHortenSheds } from './horten-sheds.js';
 import { moorHydrofoil } from './hydrofoil.js';
+import { moorPilotBoat } from './pilot-boat.js';
 
-/** Boats in the harbour of Horten: as in the list of Åsgårdstrand. Places are assumed. */
+/**
+ * Boats in the harbour of Horten: as in the list of Åsgårdstrand. Places are assumed. That a dark fishing boat used to
+ * lie on the south side of the pier is in the same postcard as the pilot boat.
+ */
 const HORTEN_BOATS = [
   [1978.2, 3367.2, -37.5, 11.5, 0, 'cutter'],
-  [1934.3, 3350.1, -36, 9.5, 1, 'mast'],
-  [1914.8, 3334.9, -36, 6, 0, 'cabin'],
+  [1914.1, 3332.6, -36, 10.5, 7, 'cutter'],
   [1909.5, 3338.8, -38, 4.6, 1],
   [1918.6, 3349.6, -30, 5, 2],
   [1925.5, 3351, -20, 4.4, 0],
@@ -34,6 +37,7 @@ export function buildFerryHarbours() {
   furnishCrossing();
   launchBoats(HORTEN_BOATS);
   moorHydrofoil();
+  moorPilotBoat();
   createBuilder(0, 0, 0, 0, parts).finish();
   buildEastShore();
 }
