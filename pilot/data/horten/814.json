@@ -1,0 +1,101 @@
+{
+  "id": "HORTEN-814",
+  "title": "Bryggeriveien 6A, kremhvitt hus",
+  "facts": [
+    "To etasjes kremhvitt hus med rødt saltak, slik fargefotoet fra 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,5 x 9,5 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002477. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sørvest og sørøst sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Bryggeriveien 6A",
+  "property": "126/261",
+  "buildings": [
+    {
+      "box": [1319.8, 2379.2, -2.384, 10.5, 9.5, 5.6, 9.59],
+      "shape": "gable",
+      "wall": "#e6dfc8",
+      "roof": "#9c4f42",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.85,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.5, 1.7, 1.05, 1.35],
+          ["T", 0.5, 4.08, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.7, 1.05, 1.35],
+          ["T", 0.5, 1.7, 1.05, 1.35],
+          ["T", 0.83, 1.7, 1.05, 1.35],
+          ["T", 0.17, 4.08, 1.05, 1.35],
+          ["T", 0.5, 4.08, 1.05, 1.35],
+          ["T", 0.83, 4.08, 1.05, 1.35],
+          ["D", 0.67, 0.75, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.7, 1.05, 1.35],
+          ["T", 0.72, 1.7, 1.05, 1.35],
+          ["T", 0.28, 4.08, 1.05, 1.35],
+          ["T", 0.72, 4.08, 1.05, 1.35],
+          ["T", 0.28, 6.13, 0.95, 1.15],
+          ["T", 0.72, 6.13, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.17, 1.7, 1.05, 1.35],
+          ["T", 0.5, 1.7, 1.05, 1.35],
+          ["T", 0.83, 1.7, 1.05, 1.35],
+          ["T", 0.28, 4.08, 1.05, 1.35],
+          ["T", 0.72, 4.08, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1301.1, 2376.0],
+          [1305.7, 2387.1]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [1306.3, 2388.4],
+          [1309.1, 2394.9]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["broadleaf", 1313.1, 2385.5, 5.9],
+      ["fruit", 1325.1, 2390.5, 3.1],
+      ["fruit", 1331.1, 2379.5, 4.1],
+      ["fruit", 1326.1, 2385.5, 4.1],
+      ["fruit", 1328.1, 2373.5, 4.2],
+      ["appleInBloom", 1317.1, 2393.5, 3.6]
+    ],
+    "bushes": [["bush", 1310.1, 2393.5, 1.6]]
+  },
+  "replaces": [[1318.6, 2377.6]]
+}
