@@ -1,0 +1,84 @@
+{
+  "id": "HORTEN-736",
+  "title": "Asylgata 12, beige hus",
+  "facts": [
+    "Beige hus med brunt saltak, slik fargefotoet fra 1960 viser",
+    "På fotoet sees ark",
+    "Målt i flyfotoet fra 1964 er huset omtrent 14,8 x 7,5 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002541. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Asylgata 12",
+  "property": "128/202",
+  "buildings": [
+    {
+      "box": [1230.6, 3368.7, 1.325, 14.8, 7.5, 4.0, 6.53],
+      "shape": "gable",
+      "wall": "#cfc4ae",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.0,
+        "wings": [
+          {
+            "from": -1.5,
+            "to": 1.5,
+            "out": 0.06,
+            "eave": 4.25,
+            "ridge": 5.85,
+            "shape": "gable",
+            "features": [["T", 0.5, 3.1, 0.95, 1.2]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1.85, 1.05, 1.35],
+          ["T", 0.38, 1.85, 1.05, 1.35],
+          ["T", 0.62, 1.85, 1.05, 1.35],
+          ["T", 0.88, 1.85, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.12, 1.85, 1.05, 1.35],
+          ["T", 0.38, 1.85, 1.05, 1.35],
+          ["T", 0.62, 1.85, 1.05, 1.35],
+          ["T", 0.88, 1.85, 1.05, 1.35],
+          ["D", 0.5, 0.9, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.85, 1.05, 1.35],
+          ["T", 0.72, 1.85, 1.05, 1.35],
+          ["T", 0.5, 4.24, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.85, 1.05, 1.35],
+          ["T", 0.72, 1.85, 1.05, 1.35],
+          ["T", 0.5, 4.24, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1225.9, 3378.0, 3.0],
+      ["appleInBloom", 1221.9, 3377.0, 4.3]
+    ]
+  },
+  "replaces": [[1226.0, 3373.4]]
+}
