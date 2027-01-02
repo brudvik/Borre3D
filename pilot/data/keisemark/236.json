@@ -1,0 +1,127 @@
+{
+  "id": "KEISEMARK-236",
+  "title": "Gundersens gate 6, kremhvitt hus",
+  "facts": [
+    "To etasjes kremhvitt hus med mørkt saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees ark og utbygg",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,8 x 10,0 m",
+    "Ved siden av sto et uthus eller en garasje"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002452: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Gundersens gate 6",
+  "property": "128/25",
+  "buildings": [
+    {
+      "box": [1331.3, 3848.2, -0.767, 10.8, 10.0, 4.6, 7.62],
+      "shape": "gable",
+      "wall": "#e6dfc8",
+      "roof": "#54464a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "wings": [
+          {
+            "from": 0.7,
+            "to": 4.7,
+            "out": 0.06,
+            "eave": 4.85,
+            "ridge": 6.95,
+            "shape": "gable",
+            "features": [["T", 0.5, 3.7, 0.95, 1.2]],
+            "back": true
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -5.58,
+            "to": -1.33,
+            "out": 3.24,
+            "high": 3.11,
+            "low": 1.92,
+            "roof": "gable",
+            "features": []
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.5, 3.2, 1.05, 1.35],
+          ["T", 0.83, 3.2, 1.05, 1.35],
+          ["D", 0.67, 1.0, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.5, 3.2, 1.05, 1.35]
+        ],
+        "g1": [
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.5, 3.7, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.7, 1.05, 1.35],
+          ["T", 0.72, 3.7, 1.05, 1.35],
+          ["T", 0.28, 4.72, 0.95, 1.15],
+          ["T", 0.72, 4.72, 0.95, 1.15]
+        ]
+      }
+    },
+    {
+      "box": [1316.7, 3840.6, 0.779, 8.0, 6.0, 2.19, 4.04],
+      "shape": "gable",
+      "wall": "#a9aaa6",
+      "roof": "#6f4b43",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.05, 2.3, 2.0],
+          ["T", 0.75, 1.0, 0.9, 0.8]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 1346.6, 3852.5, 4.5],
+      ["broadleaf", 1341.6, 3836.5, 5.0],
+      ["appleInBloom", 1338.6, 3858.5, 3.1]
+    ],
+    "bushes": [
+      ["bush", 1341.6, 3840.5, 1.2],
+      ["bush", 1339.6, 3844.5, 1.6],
+      ["bush", 1343.6, 3854.5, 1.4]
+    ]
+  },
+  "replaces": [[1330.2, 3847.7]]
+}
