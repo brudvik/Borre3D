@@ -1,0 +1,103 @@
+{
+  "id": "HORTEN-681",
+  "title": "Arne Beckers gate 14, hvitt hus",
+  "facts": [
+    "Hvitt hus med grått halvvalmet tak, slik fargefotoet fra 1960 viser",
+    "På fotoet sees glassveranda og utbygg",
+    "Målt i flyfotoet fra 1964 er huset omtrent 15,5 x 9,0 m, og dagens laserhøyder gir et møne 6,5 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002543. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordøst og sørøst sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Arne Beckers gate 14",
+  "property": "128/262",
+  "buildings": [
+    {
+      "box": [1117.1, 3106.9, -0.431, 15.5, 9.0, 4.9, 6.55],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#8b8c88",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "annexes": [
+          {
+            "face": "g",
+            "from": -1.25,
+            "to": 1.25,
+            "out": 1.5,
+            "high": 3.85,
+            "low": 3.3,
+            "roof": "gable",
+            "features": [["V", 0.5, 1.9, 2.1, 1.3]],
+            "back": true
+          }
+        ],
+        "halfHip": 0.4,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.12, 1.95, 1.05, 1.35],
+          ["T", 0.38, 1.95, 1.05, 1.35],
+          ["T", 0.62, 1.95, 1.05, 1.35],
+          ["T", 0.88, 1.95, 1.05, 1.35],
+          ["D", 0.5, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35]
+        ],
+        "g-1": [["T", 0.5, 4.6, 0.95, 1.15]]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1099.6, 3098.9],
+          [1102.4, 3108.0]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [1102.8, 3109.4],
+          [1106.4, 3121.4]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 1131.4, 3108.2, 3.4],
+      ["fruit", 1128.4, 3102.2, 4.5],
+      ["fruit", 1110.4, 3118.2, 4.6],
+      ["appleInBloom", 1107.4, 3114.2, 3.6],
+      ["appleInBloom", 1125.4, 3095.2, 3.6]
+    ],
+    "bushes": [["bush", 1122.4, 3114.2, 1.1]]
+  },
+  "replaces": [[1116.1, 3102.9]]
+}
