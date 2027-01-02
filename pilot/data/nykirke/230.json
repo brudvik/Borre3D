@@ -1,0 +1,171 @@
+{
+  "id": "NYKIRKE-230",
+  "title": "Vik, den midtre gården",
+  "facts": [
+    "Hvitt våningshus med et langt, lavt bryggerhus bygd inntil. Widerøe fotograferte gården fra begge sider i 1950, og huset var like hvitt den gangen",
+    "Låven ligger nede ved veien under store løvtrær. En gammel frukthage går opp mot skogen"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1950 (Nasjonalbiblioteket, falt i det fri), nr. BK-4035 og BK-4036",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når huset ble bygd",
+    "Veggene som ikke sees på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Vikveien 130",
+  "property": "31/16",
+  "buildings": [
+    {
+      "box": [-1771.5, 4542.2, 1.57, 13.4, 9.2, 3.5, 7.6],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#a39888",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [
+          [-2, 0, "brick"],
+          [3, 0, "brick"]
+        ],
+        "wings": [
+          {
+            "from": -1.5,
+            "to": 2.5,
+            "out": 3,
+            "eave": 3.5,
+            "ridge": 6.6,
+            "features": [["F", 0.5, 1.2, 1, 1.4]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 1.2, 1, 1.3],
+          ["F", 0.5, 1.2, 1, 1.3],
+          ["D", 0.83, 0.4, 0.95, 2.05, "#7a3a34"]
+        ],
+        "l-1": [
+          ["F", 0.17, 1.2, 1, 1.3],
+          ["F", 0.83, 1.2, 1, 1.3]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1, 1.3],
+          ["F", 0.7, 1.2, 1, 1.3],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1, 1.3],
+          ["F", 0.72, 1.2, 1, 1.3],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-1754.4, 4547, -0.04, 17, 7.4, 3, 5.4],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#a8a399",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.1, 1.1, 1, 1],
+          ["F", 0.3, 1.1, 1, 1],
+          ["F", 0.5, 1.1, 1, 1],
+          ["D", 0.7, 0.1, 1, 2.1, "#6b5340"],
+          ["L", 0.88, 0.1, 2.6, 2.5, "#5f2a2c"]
+        ],
+        "l-1": [
+          ["L", 0.43, 0.1, 3.2, 3.2, "#5f554c"],
+          ["k", 0.1, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.2, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.85, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ],
+        "g1": [
+          ["k", 0.5, 5.6, 0.8, 1, "#e6e2d6"],
+          ["L", 0.5, 0.1, 2.8, 2.9, "#5f554c"]
+        ],
+        "g-1": [
+          ["k", 0.5, 5.6, 0.8, 1, "#e6e2d6"],
+          ["k", 0.25, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.75, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ]
+      }
+    },
+    {
+      "box": [-1812, 4560.5, -1.28, 28.5, 12.6, 4.6, 8.8],
+      "shape": "gable",
+      "wall": "#7b3a36",
+      "roof": "#a8a399",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.33, 0.1, 3.2, 3.2, "#6c2b2e"],
+          ["L", 0.71, 0.1, 2.8, 2.9, "#6c2b2e"]
+        ],
+        "l-1": [
+          ["L", 0.57, 0.1, 3.2, 3.2, "#6c2b2e"],
+          ["k", 0.1, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.2, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.85, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ],
+        "g1": [
+          ["k", 0.5, 6.2, 0.8, 1, "#e6e2d6"],
+          ["L", 0.5, 0.1, 2.8, 2.9, "#6c2b2e"]
+        ],
+        "g-1": [
+          ["k", 0.5, 6.2, 0.8, 1, "#e6e2d6"],
+          ["k", 0.25, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.75, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", -1796, 4557, 13],
+      ["broadleaf", -1793, 4548, 14],
+      ["broadleaf", -1799, 4542, 13],
+      ["broadleaf", -1789, 4540, 12],
+      ["fruit", -1768, 4520, 4.5],
+      ["fruit", -1765, 4511, 4.5],
+      ["fruit", -1768, 4502, 4.5],
+      ["fruit", -1765, 4493, 4.5],
+      ["fruit", -1760, 4520, 4.5],
+      ["fruit", -1757, 4511, 4.5],
+      ["fruit", -1760, 4502, 4.5],
+      ["fruit", -1757, 4493, 4.5],
+      ["fruit", -1752, 4520, 4.5],
+      ["fruit", -1749, 4511, 4.5],
+      ["fruit", -1752, 4502, 4.5],
+      ["fruit", -1749, 4493, 4.5],
+      ["fruit", -1744, 4520, 4.5],
+      ["fruit", -1741, 4511, 4.5],
+      ["fruit", -1744, 4502, 4.5],
+      ["fruit", -1741, 4493, 4.5],
+      ["fruit", -1736, 4520, 4.5],
+      ["fruit", -1733, 4511, 4.5],
+      ["fruit", -1736, 4502, 4.5],
+      ["fruit", -1733, 4493, 4.5]
+    ]
+  }
+}
