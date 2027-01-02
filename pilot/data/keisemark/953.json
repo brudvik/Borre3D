@@ -1,0 +1,62 @@
+{
+  "id": "KEISEMARK-953",
+  "title": "Sommerfeldts gate 1, hvitt hus",
+  "facts": [
+    "Hvitt hus med tegltekt halvvalmet tak, slik fargefotoet fra 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 9,8 x 8,4 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002395. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Sommerfeldts gate 1",
+  "property": "130/171",
+  "buildings": [
+    {
+      "box": [295.5, 5034.5, 0.5, 9.8, 8.4, 3.8, 7.85],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#a5594a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.91,
+        "halfHip": 0.4,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.76, 1.05, 1.35],
+          ["T", 0.72, 1.76, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.76, 1.05, 1.35],
+          ["T", 0.72, 1.76, 1.05, 1.35],
+          ["D", 0.5, 0.81, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.5, 1.76, 1.05, 1.35],
+          ["T", 0.28, 4.35, 0.95, 1.15],
+          ["T", 0.72, 4.35, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.76, 1.05, 1.35],
+          ["T", 0.72, 1.76, 1.05, 1.35],
+          ["T", 0.5, 4.41, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {},
+  "replaces": [[295.5, 5034.5]]
+}
