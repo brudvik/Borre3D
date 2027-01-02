@@ -57,6 +57,7 @@ export const HOUSE_FOLDERS = [
   'adal',
   'bastoy',
   'borre',
+  'falkensten',
   'granly',
   'horten',
   'islands',
