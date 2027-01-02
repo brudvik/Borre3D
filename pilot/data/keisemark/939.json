@@ -1,0 +1,82 @@
+{
+  "id": "KEISEMARK-939",
+  "title": "Hagerups gate 13, nytt hus",
+  "from": "1964-05-18",
+  "facts": [
+    "Da Widerøe fotograferte i 1960, var det ikke noe hus her. I flyfotoet fra 18. mai 1964 står huset ferdig",
+    "Målt i flyfotoet fra 1964 er huset omtrent 12,4 x 9,6 m, og dagens laserhøyder gir et møne 4,2 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002408. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: tomta før huset kom",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Akkurat når huset ble bygd. Datoen på kortet er dagen for flyfotoet, som er det første som viser det",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Hagerups gate 13",
+  "property": "130/72",
+  "buildings": [
+    {
+      "box": [373.8, 5063.0, -0.64, 12.4, 9.6, 3.21, 4.22],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#8b8c88",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.4, 1.05, 1.35],
+          ["T", 0.5, 1.4, 1.05, 1.35],
+          ["T", 0.83, 1.4, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.4, 1.05, 1.35],
+          ["T", 0.5, 1.4, 1.05, 1.35],
+          ["T", 0.83, 1.4, 1.05, 1.35],
+          ["D", 0.67, 0.45, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [363.5, 5049.2],
+          [365.7, 5048.0]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [367.4, 5047.0],
+          [372.2, 5044.3]
+        ],
+        "pickets",
+        0.9
+      ]
+    ]
+  },
+  "replaces": [[373.8, 5063.0]]
+}
