@@ -4,7 +4,8 @@
   "facts": [
     "To etasjes hvitt hus med brunt valmet tak, slik fargefotoet fra 1960 viser",
     "Huset ligger på hjørnet av Sverres gate og Hanchegata",
-    "På fotoet sees utbygg med altan på taket"
+    "På fotoet sees utbygg med altan på taket",
+    "Frukttrærne i hagen er plassert etter fargefotoet, der mange av dem blomstrer"
   ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
@@ -69,5 +70,19 @@
         ]
       }
     }
-  ]
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 664.9, 2051.4, 4.5],
+      ["appleInBloom", 674.0, 2066.5, 4.5],
+      ["appleInBloom", 664.0, 2080.8, 4.5],
+      ["fruit", 678.4, 2053.4, 3.0],
+      ["fruit", 676.4, 2063.3, 3.5]
+    ],
+    "bushes": [
+      ["bush", 670.1, 2051.8, 1.0],
+      ["bush", 667.7, 2049.9, 1.0],
+      ["bush", 666.2, 2045.6, 1.0]
+    ]
+  }
 }
