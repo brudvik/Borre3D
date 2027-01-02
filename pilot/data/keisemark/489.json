@@ -1,0 +1,118 @@
+{
+  "id": "KEISEMARK-489",
+  "title": "Ollebakken 3C, hus",
+  "facts": [
+    "Huset sees ovenfra i flyfotoet fra 1964, med middels mørkt saltak",
+    "Målt i flyfotoet fra 1964 er huset omtrent 18,0 x 10,0 m",
+    "Huset er borte i dag"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Høyden på huset. Den er anslått",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Ollebakken 3C",
+  "property": "129/140",
+  "buildings": [
+    {
+      "box": [1513.3, 4155.2, -0.14, 18.0, 10.0, 5.6, 9.8],
+      "shape": "gable",
+      "wall": "#e6dfc8",
+      "roof": "#a5594a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.1, 1.95, 1.05, 1.35],
+          ["T", 0.3, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.7, 1.95, 1.05, 1.35],
+          ["T", 0.9, 1.95, 1.05, 1.35],
+          ["T", 0.1, 4.2, 1.05, 1.35],
+          ["T", 0.3, 4.2, 1.05, 1.35],
+          ["T", 0.5, 4.2, 1.05, 1.35],
+          ["T", 0.7, 4.2, 1.05, 1.35],
+          ["T", 0.9, 4.2, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.1, 1.95, 1.05, 1.35],
+          ["T", 0.3, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.7, 1.95, 1.05, 1.35],
+          ["T", 0.9, 1.95, 1.05, 1.35],
+          ["T", 0.1, 4.2, 1.05, 1.35],
+          ["T", 0.3, 4.2, 1.05, 1.35],
+          ["T", 0.5, 4.2, 1.05, 1.35],
+          ["T", 0.7, 4.2, 1.05, 1.35],
+          ["T", 0.9, 4.2, 1.05, 1.35],
+          ["D", 0.6, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.2, 1.05, 1.35],
+          ["T", 0.72, 4.2, 1.05, 1.35],
+          ["T", 0.28, 6.21, 0.95, 1.15],
+          ["T", 0.72, 6.21, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.2, 1.05, 1.35],
+          ["T", 0.72, 4.2, 1.05, 1.35],
+          ["T", 0.28, 6.21, 0.95, 1.15],
+          ["T", 0.72, 6.21, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1503.0, 4169.9],
+          [1502.3, 4158.4]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [1502.2, 4156.4],
+          [1501.3, 4141.9]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["broadleaf", 1509.6, 4163.5, 4.9],
+      ["appleInBloom", 1525.6, 4159.5, 3.5],
+      ["fruit", 1513.6, 4165.5, 4.5],
+      ["fruit", 1531.6, 4158.5, 3.4]
+    ],
+    "bushes": [
+      ["bush", 1518.6, 4162.5, 1.4],
+      ["bush", 1505.6, 4164.5, 1.2],
+      ["bush", 1529.6, 4153.5, 1.1]
+    ]
+  },
+  "replaces": [
+    [1513.0, 4157.0],
+    [1508.0, 4144.0]
+  ]
+}
