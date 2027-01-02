@@ -1,0 +1,108 @@
+{
+  "id": "HORTEN-794",
+  "title": "Blix gate 12B, hvitt hus",
+  "facts": [
+    "To etasjes hvitt hus med lysegrått saltak, slik fargefotoet fra 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 11,8 x 8,8 m, og dagens laserhøyder gir et møne 8,9 m over bakken",
+    "Ved siden av sto et uthus eller en garasje"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002587. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Blix gate 12B",
+  "property": "21/118",
+  "buildings": [
+    {
+      "box": [502.6, 2230.1, 2.241, 11.8, 8.8, 5.77, 8.94],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#b9b8b0",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.02,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.87, 1.05, 1.35],
+          ["T", 0.5, 1.87, 1.05, 1.35],
+          ["T", 0.83, 1.87, 1.05, 1.35],
+          ["T", 0.17, 4.25, 1.05, 1.35],
+          ["T", 0.5, 4.25, 1.05, 1.35],
+          ["T", 0.83, 4.25, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.87, 1.05, 1.35],
+          ["T", 0.5, 1.87, 1.05, 1.35],
+          ["T", 0.83, 1.87, 1.05, 1.35],
+          ["T", 0.17, 4.25, 1.05, 1.35],
+          ["T", 0.5, 4.25, 1.05, 1.35],
+          ["T", 0.83, 4.25, 1.05, 1.35],
+          ["D", 0.67, 0.92, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.87, 1.05, 1.35],
+          ["T", 0.72, 1.87, 1.05, 1.35],
+          ["T", 0.28, 4.25, 1.05, 1.35],
+          ["T", 0.72, 4.25, 1.05, 1.35],
+          ["T", 0.28, 5.95, 0.95, 1.15],
+          ["T", 0.72, 5.95, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.5, 1.87, 1.05, 1.35],
+          ["T", 0.5, 4.25, 1.05, 1.35]
+        ]
+      }
+    },
+    {
+      "box": [503.7, 2213.8, 0.651, 6.5, 4.2, 3.2, 5.18],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#8b8c88",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [["L", 0.5, 0.05, 2.3, 2.0]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 497.9, 2237.4, 3.8],
+      ["appleInBloom", 495.9, 2240.4, 4.3],
+      ["appleInBloom", 495.9, 2247.4, 4.3],
+      ["fruit", 515.9, 2234.4, 4.4],
+      ["appleInBloom", 510.9, 2225.4, 4.3]
+    ],
+    "bushes": [
+      ["bush", 492.9, 2237.4, 1.5],
+      ["bush", 490.9, 2241.4, 1.2]
+    ]
+  },
+  "replaces": [
+    [503.1, 2229.6],
+    [503.9, 2213.6]
+  ]
+}
