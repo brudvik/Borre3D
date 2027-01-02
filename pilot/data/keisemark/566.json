@@ -1,0 +1,102 @@
+{
+  "id": "KEISEMARK-566",
+  "title": "Røreåsveien 4, kremhvitt hus",
+  "facts": [
+    "To etasjes kremhvitt hus med rødt saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 12,0 x 9,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002448: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Røreåsveien 4",
+  "property": "131/76",
+  "buildings": [
+    {
+      "box": [962.3, 4058.4, 2.903, 12.0, 9.0, 4.6, 7.6],
+      "shape": "gable",
+      "wall": "#e6dfc8",
+      "roof": "#9c4f42",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.2, 1.05, 1.35],
+          ["T", 0.72, 3.2, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.17, 3.2, 1.05, 1.35],
+          ["T", 0.5, 3.2, 1.05, 1.35],
+          ["T", 0.83, 3.2, 1.05, 1.35]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.7, 1.05, 1.35],
+          ["T", 0.72, 3.7, 1.05, 1.35],
+          ["T", 0.28, 4.71, 0.95, 1.15],
+          ["T", 0.72, 4.71, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.5, 3.7, 1.05, 1.35],
+          ["D", 0.3, 1.0, 0.95, 2.05]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [953.5, 4069.0],
+          [964.7, 4066.4]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [966.6, 4065.9],
+          [974.9, 4064.0]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["fruit", 969.6, 4047.7, 3.1],
+      ["broadleaf", 970.6, 4063.7, 5.8],
+      ["fruit", 966.6, 4064.7, 4.1],
+      ["fruit", 972.6, 4049.7, 4.3]
+    ],
+    "bushes": [
+      ["bush", 956.6, 4066.7, 1.4],
+      ["bush", 975.6, 4061.7, 1.7]
+    ]
+  },
+  "replaces": [[962.8, 4058.3]]
+}
