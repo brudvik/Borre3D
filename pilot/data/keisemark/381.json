@@ -1,0 +1,70 @@
+{
+  "id": "KEISEMARK-381",
+  "title": "Mellom Keisemark 37, mørkebrunt hus",
+  "facts": [
+    "Mørkebrunt hus med tegltak saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 13,2 x 7,8 m, og dagens laserhøyder gir et møne 4,6 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002397: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Mellom Keisemark 37",
+  "property": "130/116",
+  "buildings": [
+    {
+      "box": [788.8, 4548.8, -0.525, 13.2, 7.8, 3.1, 4.59],
+      "shape": "gable",
+      "wall": "#3f332d",
+      "roof": "#a5594a",
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.4,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.12, 1.9, 1.35, 1.15],
+          ["F", 0.38, 1.9, 1.35, 1.15],
+          ["F", 0.62, 1.9, 1.35, 1.15],
+          ["F", 0.88, 1.9, 1.35, 1.15],
+          ["D", 0.5, 1.3, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["F", 0.17, 1.9, 1.35, 1.15],
+          ["F", 0.5, 1.9, 1.35, 1.15],
+          ["F", 0.83, 1.9, 1.35, 1.15]
+        ],
+        "g1": [["F", 0.5, 2.25, 1.35, 1.15]],
+        "g-1": [
+          ["F", 0.28, 2.25, 1.35, 1.15],
+          ["F", 0.72, 2.25, 1.35, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 797.1, 4555.1, 4.4],
+      ["fruit", 799.1, 4550.1, 4.5],
+      ["fruit", 796.1, 4538.1, 4.1],
+      ["fruit", 777.1, 4557.1, 4.4],
+      ["fruit", 782.1, 4558.1, 3.1],
+      ["appleInBloom", 804.1, 4547.1, 3.2]
+    ],
+    "bushes": [["bush", 794.1, 4557.1, 1.6]]
+  },
+  "replaces": [[790.0, 4547.0]]
+}
