@@ -2,7 +2,7 @@
   "id": "ADAL-073",
   "title": "Viulsrød, det største tunet",
   "facts": [
-    "Viulsrød ligger på rekke under skogen nord i Adal. Dette er det østligste tunet, med en låve på 37 meter som har tre små utbygg mot vest",
+    "Viulsrød ligger på rekke under skogen nord i Adal. Dette er det østligste tunet, med en låve på 37 meter som har to tverrfløyer med eget saltak og et lite skur mot vest",
     "Det hvite taket på våningshuset lyser på flyfotoet. Innkjørselen kommer fra vest mellom frukttrær, og åkrene begynner rett ved låveveggen",
     "Husene er målt opp på loddrette flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
   ],
@@ -41,23 +41,23 @@
           },
           {
             "face": "l",
-            "from": 1,
-            "to": 5,
-            "out": 4,
-            "high": 3.4,
-            "low": 2.8,
-            "roof": "lean",
+            "from": -1.7,
+            "to": 5.3,
+            "out": 5,
+            "high": 4.8,
+            "low": 3.2,
+            "roof": "gable",
             "back": true,
             "features": [["k", 0.5, 1.2, 0.9, 0.9]]
           },
           {
             "face": "l",
-            "from": 11,
-            "to": 15,
-            "out": 4,
-            "high": 3.4,
-            "low": 2.8,
-            "roof": "lean",
+            "from": 7.5,
+            "to": 15.4,
+            "out": 6.4,
+            "high": 5.2,
+            "low": 3.4,
+            "roof": "gable",
             "back": true,
             "features": [["k", 0.5, 1.2, 0.9, 0.9]]
           }
