@@ -1,0 +1,106 @@
+{
+  "id": "KEISEMARK-118",
+  "title": "Aschehougs gate 27, kremhvitt hus",
+  "facts": [
+    "To etasjes kremhvitt hus med lysegrått valmet tak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 13,0 x 9,0 m",
+    "Ved siden av sto et uthus eller en garasje"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002444: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Aschehougs gate 27",
+  "property": "130/10",
+  "buildings": [
+    {
+      "box": [649.0, 4412.7, 1.225, 13.0, 9.0, 4.6, 7.0],
+      "shape": "hip",
+      "wall": "#e6dfc8",
+      "roof": "#b9b8b0",
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 3.4, 1.35, 1.15],
+          ["F", 0.5, 3.4, 1.35, 1.15],
+          ["F", 0.83, 3.4, 1.35, 1.15]
+        ],
+        "l-1": [
+          ["F", 0.17, 1.95, 1.35, 1.15],
+          ["F", 0.5, 1.95, 1.35, 1.15],
+          ["F", 0.83, 1.95, 1.35, 1.15],
+          ["F", 0.17, 3.4, 1.35, 1.15],
+          ["F", 0.5, 3.4, 1.35, 1.15],
+          ["F", 0.83, 3.4, 1.35, 1.15],
+          ["D", 0.67, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["F", 0.17, 1.95, 1.35, 1.15],
+          ["F", 0.5, 1.95, 1.35, 1.15],
+          ["F", 0.83, 1.95, 1.35, 1.15],
+          ["F", 0.28, 3.4, 1.35, 1.15],
+          ["F", 0.72, 3.4, 1.35, 1.15]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.95, 1.35, 1.15],
+          ["F", 0.72, 1.95, 1.35, 1.15],
+          ["F", 0.28, 3.4, 1.35, 1.15],
+          ["F", 0.72, 3.4, 1.35, 1.15]
+        ]
+      }
+    },
+    {
+      "box": [650.9, 4390.5, 1.229, 7.8, 3.3, 3.2, 4.79],
+      "shape": "gable",
+      "wall": "#e6dfc8",
+      "roof": "#8b8c88",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.05, 2.3, 2.0],
+          ["T", 0.75, 1.0, 0.9, 0.8]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 656.3, 4410.0, 3.7],
+      ["appleInBloom", 658.3, 4419.0, 3.7],
+      ["fruit", 666.3, 4411.0, 3.3],
+      ["fruit", 661.3, 4421.0, 3.7],
+      ["broadleaf", 654.3, 4406.0, 4.1],
+      ["fruit", 648.3, 4428.0, 3.2],
+      ["fruit", 644.3, 4432.0, 3.2]
+    ]
+  },
+  "replaces": [
+    [649.5, 4412.7],
+    [650.9, 4390.5]
+  ]
+}
