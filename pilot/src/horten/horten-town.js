@@ -63,6 +63,7 @@ import { buildStorgataNineteen } from './storgata-nineteen.js';
 import { paveStreets } from './street-paving.js';
 import { buildTankerPier } from './tanker-pier.js';
 import { buildTennisCourts } from './tennis-courts.js';
+import { buildShellStation } from './shell-storgata.js';
 import { buildUndergroundToilets } from './underground-toilets.js';
 import { buildWexahlYard } from './wexahl-yard.js';
 import { buildWoodenBridge } from './wooden-bridge.js';
@@ -176,6 +177,7 @@ export function buildHortenTown() {
   setUpMarket();
   buildBilhuset();
   buildApenesStation();
+  buildShellStation();
   buildBpStations();
   buildWexahlYard();
   buildGjengangeren();
