@@ -1,0 +1,92 @@
+{
+  "id": "NYKIRKE-028",
+  "title": "Lavt hus ytterst mot jordet",
+  "facts": [
+    "Lavt hus med grått tak, en lys gang mot sør og en hvit garasje med slakt tak. Øst for det var det jorder"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 3. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 141426",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når huset ble bygd",
+    "Veggene som ikke sees på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Skaaneveien 15",
+  "property": "70/6",
+  "buildings": [
+    {
+      "box": [-3589.2, 5050.6, -1.15, 13, 9, 2.9, 5.9],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#8d8780",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-0.3, 0, "brick"]],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -2.5,
+            "to": 2,
+            "out": 2.2,
+            "high": 2.7,
+            "low": 2.3,
+            "roof": "lean",
+            "features": [
+              ["D", 0.3, 0.3, 0.95, 2],
+              ["F", 0.72, 1.1, 1, 1.1]
+            ]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 1.2, 1.5, 1.2],
+          ["F", 0.83, 1.2, 1.5, 1.2],
+          ["D", 0.5, 0.4, 0.95, 2.05, "#5f6b62"]
+        ],
+        "l-1": [
+          ["F", 0.17, 1.2, 1.5, 1.2],
+          ["F", 0.83, 1.2, 1.5, 1.2]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.5, 1.2],
+          ["F", 0.7, 1.2, 1.5, 1.2]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1.5, 1.2],
+          ["F", 0.72, 1.2, 1.5, 1.2]
+        ]
+      }
+    },
+    {
+      "box": [-3588.5, 5032.9, -1.2, 8.2, 4.5, 2.3, 2.9],
+      "shape": "lean",
+      "wall": "#857a6c",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.35, 0.05, 2.3, 2.1, "#5f554c"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ]
+}
