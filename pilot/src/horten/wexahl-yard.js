@@ -34,13 +34,13 @@ const LOADER_PLACE = [1690.4, 3572.6, 0.1];
 
 /** The red sign on the front of the workshop. */
 function firestoneSign() {
-  const map = canvasTexture(256, 64, (c) => {
+  const map = canvasTexture(512, 128, (c) => {
     c.fillStyle = '#b3262e';
-    c.fillRect(0, 0, 256, 64);
+    c.fillRect(0, 0, 512, 128);
     c.fillStyle = '#f3efe4';
-    c.font = 'italic 800 46px Arial,sans-serif';
+    c.font = 'italic 800 94px Arial,sans-serif';
     c.textAlign = 'center';
-    c.fillText('Firestone', 128, 48);
+    c.fillText('Firestone', 256, 97, 480);
   });
   return standardMaterial({ map, roughness: 0.5 });
 }
