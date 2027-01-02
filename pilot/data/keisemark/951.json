@@ -1,0 +1,35 @@
+{
+  "id": "KEISEMARK-951",
+  "title": "Uthus ved Riecks gate 2A",
+  "facts": ["Uthus, slik fargefotoet fra 1960 viser det", "Det er omtrent 6,4 x 3,6 m"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse og tak",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002395: vegger og farger"
+  ],
+  "missing": ["Hvem som eide det, og hva det ble brukt til", "Dører og høyder er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [300.2, 4930.8, 1.87, 6.4, 3.6, 2.4, 2.45],
+      "shape": "flat",
+      "wall": "#e9e8e2",
+      "roof": "#b9b8b0",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [["L", 0.5, 0.05, 2.3, 2.0]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {},
+  "replaces": [[300.2, 4930.8]]
+}
