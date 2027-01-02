@@ -161,6 +161,7 @@ def _plant(config, image, woods, closed, rng, place):
     x, y, rows, columns = (values[apart] for values in (x, y, rows, columns))
     beyond = _outside([tile["area"] for tile in config["tiles"]], x, y)
     beside = [_area_of(tile) for name in place.beside for tile in read_json(DATA / f"{name}-land.json")["tiles"]]
+    beside += [_area_of(tile) for tile in read_json(DATA / "scene.json")["westTiles"]]
     keep = ~beyond | (woods[rows, columns] & _outside(beside, x, y))
     x, y, rows, columns = (values[keep] for values in (x, y, rows, columns))
     keep = ~_in_ditch(dark, rows, columns) | (rng.random(len(x)) < IN_DITCHES) | woods[rows, columns]

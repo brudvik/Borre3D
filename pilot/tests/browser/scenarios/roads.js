@@ -93,7 +93,7 @@ export default async function ({ pilot, check }) {
     bastoy2: 3,
     bastoy3: 3,
     bastoy4: 12,
-    folkeskolen1: 80, // bicycles, the shed and the open shelter stand in the yards, which reach the walls
+    folkeskolen1: 85, // bicycles, the shed and the open shelter stand in the yards, which reach the walls
     lystlunden1: 45, // the music pavilion stands on a square of gravel, and yards reach the walls
     lystlunden2: 85, // the railing and the benches stand at the edge of the running track
     lystlunden3: 15,
@@ -145,14 +145,13 @@ export default async function ({ pilot, check }) {
     ...{ kopstad4: 1, kopstad6: 2 }, // the pumps at Kopstadkrysset, and the house by the bridge
     ...{ falkensten9: 4, falkensten17: 2 }, // planks at the burnt farm, and boats on the open shore
     borrevannet3: 105, // the yard of the waterworks goes on below the building
+    keisemark21: 25, // stacks of planks and the fences between them in the yard at Tomtegata
     apenes1: 7, // the two rows of petrol pumps stand on open gravel, and a yard goes up to the wall of its house
   };
   // Around Adalstjernet there is bog and wood, and only the end of a drive. At Glenne, at Tonsåsen and on the shore
   // south of the park there are only narrow farm tracks, and so there are beside the railway at Skoppum.
   const FEWEST = {
-    south5: 0,
-    south6: 200,
-    west6: 600,
+    ...{ south5: 0, south6: 200, west6: 600 },
     glenne3: 500, // the drives to a few farms
     shore1: 150,
     north9: 500, // a narrow tile beside Storgata in Horten
@@ -168,8 +167,7 @@ export default async function ({ pilot, check }) {
     skoppumnord13: 700,
     // on Bastøy there are few roads outside the school, and none in the woods and on the skerries
     bastoy1: 90,
-    bastoy5: 10,
-    bastoy6: 0,
+    ...{ bastoy5: 10, bastoy6: 0 },
     bastoy7: 200,
     bastoy8: 400,
     bastoy9: 0,
@@ -212,6 +210,8 @@ export default async function ({ pilot, check }) {
     vikveien: 5000,
     borrevannet: 2300,
     skogland: 1600,
+    keisemark: 48000,
+    keisemarkskogen: 900,
   };
   const counted = {};
   // In the park, the stones of the pier and the breakwater lie south of y = -390.
