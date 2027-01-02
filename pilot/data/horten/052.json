@@ -20,7 +20,7 @@
   ],
   "missing": [
     "Om stillasene sto oppe 18. mai 1964",
-    "Hvor skiltet til Horten Glasmagasin hang, og hvordan logoen så ut i farger",
+    "Hvor skiltet til Horten Glasmagasin hang, og hvordan logoen så ut i farger. Her står bokstavene oppå taket over fortauet, og fargene på skiltene er antatt",
     "Det avrundede hjørnet mot Storgata er tegnet rett",
     "Vinduene mot gården er antatt"
   ],
@@ -167,9 +167,9 @@
               [-0.02, 31.42, 11.0, 0.06, "#d2d0c8"]
             ],
             "signs": [
-              ["Kafeteria", 21.9, 27.2, 6.45, 1.0, null, "#3f7d5c", "script"],
-              ["Konditori", 26.2, 31, 3.5, 0.95, null, "#f4f0e2", "script"],
-              ["HORTEN GLASMAGASIN", 11.6, 20, 3.5, 0.6, null, "#f4f0e2", "plain"]
+              ["Kafeteria", 21.9, 27.2, 6.45, 1.0, null, "#2c6a49", "script"],
+              ["Konditori", 26.2, 31, 3.47, 0.95, null, "#8a2f33", "script", 1.15],
+              ["HORTEN GLASMAGASIN", 11.6, 20, 3.47, 0.6, null, "#1f4257", "plain", 1.15]
             ]
           },
           "g-1": {
