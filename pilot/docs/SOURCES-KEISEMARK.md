@@ -62,6 +62,25 @@ the school. A tall house leans outwards in the aerial photo of 1964, so the bloc
 - **Two barracks at Sølvkronen** were to be torn down in 1958 (GJ 13 September 1958). They are not in the photo of 1964.
 - **Street names**: Tomtegata and Seljestien got theirs in May 1959 (GJ 22 May 1959). Cards use the address of today.
 
+## The houses after the colour photos (KEISEMARK-058 to 913)
+
+- **Walls, roofs, windows, dormers, porches and balconies** are read house by house from Widerøe's oblique colour photos
+  of 1960, nos. 002392 to 002619 (National Library of Norway, public domain). The card names the photo.
+- **The date of the photos.** The catalogue says 19 July 1960, but the fruit trees are in bloom, so they are more likely
+  from the end of May or from June.
+- **Which house is which**: the place and the direction of the camera were worked out from houses known in the photo,
+  and the houses of the map were drawn on top of it. Every house was then looked at by eye.
+- **Place and size** are from the footprints of today (OpenStreetMap contributors, ODbL) where the aerial photo of
+  18 May 1964 shows the same house, and from that photo alone where the house is gone. Heights are from today's laser.
+- **Houses that came between the two photos** have `from` 1964-05-18, the first day that is known to show them. Their
+  walls are assumed.
+- **Walls that no photo shows** are assumed after the walls that are seen. The card says which ones.
+- **Fences and hedges by the street** are assumed: the photos show that nearly every garden had one, but the kind and
+  the exact line were not read.
+- **Trees and bushes in the gardens** stand where the aerial photo is dark. The kinds are assumed.
+- **Sheds** seen only from above have assumed walls and doors.
+- **Addresses** are those of today (Kartverket). Who lived in the houses was not looked into, and is not told.
+
 ## The shore
 
 - **The piers and the boats** are measured in the photo, in `src/falkensten/apenes-bay-places.js`. Thin lines beside the
