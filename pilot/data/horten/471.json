@@ -1,61 +1,55 @@
 {
   "id": "HORTEN-471",
-  "title": "Sigurds gate 5, hus med steinlagt terrasse",
-  "facts": ["Hus med lyst, belagt uteområde på to sider. Gata utenfor var smal og svingte rundt tomta"],
+  "title": "Sigurds gate 5, hvitt hus med brutt gavl",
+  "facts": [
+    "Hvitt hus med mørkt halvvalmet tak, slik fargefotoet fra 1960 viser",
+    "Huset hadde et lyst, belagt uteområde på to sider. Gata utenfor var smal og svingte rundt tomta"
+  ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002537. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
     "Kartverkets adresseregister: dagens adresse"
   ],
   "missing": [
     "Hvem som bodde i huset",
     "Når huset ble bygd",
-    "Vegger, vinduer og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene"
+    "Veggene mot sørvest og sørøst sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått etter fotoet"
   ],
   "basis": "photo",
-  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "colours": "Fargene er fra Widerøes fargefoto",
   "address": "Sigurds gate 5",
   "property": "20/134",
   "buildings": [
     {
-      "box": [767.4, 2013.6, 0.47, 10, 9, 3.8, 6.6],
+      "box": [767.4, 2013.6, 2.041, 9.0, 10.0, 4.2, 7.6],
       "shape": "gable",
-      "wall": "#e6e2d4",
-      "roof": "#a89f94",
+      "wall": "#e9e8e2",
+      "roof": "#54464a",
+      "isOld": true,
       "parts": {
-        "chimneys": [[0, -0.1, "brick"]],
-        "annexes": [
-          {
-            "face": "l",
-            "from": -4.4,
-            "to": 4.4,
-            "out": 2.4,
-            "high": 0.35,
-            "low": 0.35,
-            "roof": "deck"
-          }
-        ],
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.09,
+        "halfHip": 0.4,
         "boarded": true,
-        "plinth": 0.6,
         "wallKind": 2
       },
       "walls": {
         "l1": [
-          ["G", 0.2, 1.2, 1.8, 1.35],
-          ["F", 0.62, 1.35, 1.15, 1.25],
-          ["F", 0.86, 1.35, 1.15, 1.25]
+          ["T", 0.28, 1.94, 1.05, 1.35],
+          ["T", 0.72, 1.94, 1.05, 1.35]
         ],
         "l-1": [
-          ["F", 0.2, 1.35, 1.15, 1.25],
-          ["F", 0.8, 1.35, 1.15, 1.25],
-          ["D", 0.5, 0.6, 0.95, 2.05, "#7a5632"]
+          ["T", 0.28, 1.94, 1.05, 1.35],
+          ["T", 0.72, 1.94, 1.05, 1.35],
+          ["D", 0.5, 0.99, 0.95, 2.05]
         ],
-        "g1": [
-          ["F", 0.3, 1.35, 1.15, 1.25],
-          ["F", 0.7, 1.35, 1.15, 1.25]
-        ],
+        "g1": [["T", 0.5, 1.94, 1.05, 1.35]],
         "g-1": [
-          ["F", 0.3, 1.35, 1.15, 1.25],
-          ["F", 0.7, 1.35, 1.15, 1.25]
+          ["T", 0.28, 1.94, 1.05, 1.35],
+          ["T", 0.72, 1.94, 1.05, 1.35],
+          ["T", 0.28, 4.48, 0.95, 1.15],
+          ["T", 0.72, 4.48, 0.95, 1.15]
         ]
       }
     }
