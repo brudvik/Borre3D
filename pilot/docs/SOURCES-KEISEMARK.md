@@ -41,7 +41,7 @@ the school. A tall house leans outwards in the aerial photo of 1964, so the bloc
 
 ## The houses with a card (KEISEMARK-001 to 057, 998 and 999)
 
-- **Lillås school** (001): GJ 16 January, 7 September and 23 September 1960. Flat roofs, wings, covered way and yard
+- **Lillås school** (001): GJ 16 January, 19 August (size and rooms), 6, 7 and 23 September 1960. Flat roofs, wings, covered way and yard
   are from the photo of 1964. The window bands and the brown fields of the long wing are from 1960. Which wing was used
   for what is assumed.
 - **Åsen terrasse** (002 to 009): GJ 7 May 1958 about the gables. The first society had flats from March 1948. Which
