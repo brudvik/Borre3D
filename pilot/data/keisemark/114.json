@@ -1,0 +1,82 @@
+{
+  "id": "KEISEMARK-114",
+  "title": "Aschehougs gate 23F, kremhvitt hus",
+  "facts": [
+    "To etasjes kremhvitt hus med rødt valmet tak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees balkong",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,0 x 9,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002446: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Aschehougs gate 23F",
+  "property": "129/213",
+  "buildings": [
+    {
+      "box": [793.6, 4346.0, -0.583, 10.0, 9.0, 5.4, 7.4],
+      "shape": "hip",
+      "wall": "#e6dfc8",
+      "roof": "#9c4f42",
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 1.95, 1.35, 1.15],
+          ["F", 0.5, 1.95, 1.35, 1.15],
+          ["F", 0.83, 1.95, 1.35, 1.15],
+          ["F", 0.17, 4.1, 1.35, 1.15],
+          ["F", 0.5, 4.1, 1.35, 1.15],
+          ["F", 0.83, 4.1, 1.35, 1.15],
+          ["D", 0.67, 1.0, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["F", 0.28, 1.95, 1.35, 1.15],
+          ["F", 0.72, 1.95, 1.35, 1.15],
+          ["F", 0.28, 4.1, 1.35, 1.15],
+          ["F", 0.72, 4.1, 1.35, 1.15]
+        ],
+        "g1": [
+          ["F", 0.5, 1.95, 1.35, 1.15],
+          ["A", 0.5, 3.3, 3.0, 1.0],
+          ["D", 0.5, 3.35, 0.85, 2.0]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.95, 1.35, 1.15],
+          ["F", 0.72, 1.95, 1.35, 1.15],
+          ["F", 0.28, 4.1, 1.35, 1.15],
+          ["F", 0.72, 4.1, 1.35, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 780.9, 4357.3, 5.9],
+      ["fruit", 801.9, 4343.3, 3.2],
+      ["appleInBloom", 800.9, 4357.3, 4.1],
+      ["fruit", 804.9, 4352.3, 3.6],
+      ["fruit", 796.9, 4353.3, 4.3]
+    ],
+    "bushes": [
+      ["bush", 782.9, 4354.3, 1.2],
+      ["bush", 800.9, 4353.3, 1.6]
+    ]
+  },
+  "replaces": [[792.5, 4345.0]]
+}
