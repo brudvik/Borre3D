@@ -103,7 +103,7 @@ function layShopRoof(build) {
   build.box(canopy, tall, 0.08, NAME_BOARD, west + canopy / 2, low, south);
   build.box(canopy + 0.06, 0.05, 0.14, DARK_WOOD, west + canopy / 2, high, south);
   const name = standardMaterial({
-    map: signTexture('LUDV. AMUNDSEN', '#eceae2', '#7d8388', 1024, 160, '700 104px Arial,sans-serif'),
+    map: signTexture('LUDV. AMUNDSEN', '#eceae2', '#3c4650', 1024, 160, '700 104px Arial,sans-serif'),
   });
   build.add(
     new THREE.PlaneGeometry(5.6, 0.875),
