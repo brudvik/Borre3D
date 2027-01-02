@@ -1,0 +1,82 @@
+{
+  "id": "KEISEMARK-618",
+  "title": "Thuegata 2A, teglrødt murbygning",
+  "facts": [
+    "To etasjes teglrødt murbygning med tegltak saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 26,0 x 10,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002406: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som holdt til her",
+    "Når huset ble bygd",
+    "Veggene mot nord sees ikke på fargefotoet. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Thuegata 2A",
+  "property": "128/78",
+  "buildings": [
+    {
+      "box": [1538.1, 3689.0, -0.13, 26.0, 10.0, 5.6, 9.0],
+      "shape": "gable",
+      "wall": "#b56a52",
+      "roof": "#a5594a",
+      "isBare": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 1.1,
+        "wallKind": 6
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.08, 1.95, 1.05, 1.35],
+          ["T", 0.25, 1.95, 1.05, 1.35],
+          ["T", 0.42, 1.95, 1.05, 1.35],
+          ["T", 0.58, 1.95, 1.05, 1.35],
+          ["T", 0.75, 1.95, 1.05, 1.35],
+          ["T", 0.92, 1.95, 1.05, 1.35],
+          ["T", 0.12, 4.2, 1.05, 1.35],
+          ["T", 0.38, 4.2, 1.05, 1.35],
+          ["T", 0.62, 4.2, 1.05, 1.35],
+          ["T", 0.88, 4.2, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.07, 1.95, 1.05, 1.35],
+          ["T", 0.21, 1.95, 1.05, 1.35],
+          ["T", 0.36, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.64, 1.95, 1.05, 1.35],
+          ["T", 0.79, 1.95, 1.05, 1.35],
+          ["T", 0.93, 1.95, 1.05, 1.35],
+          ["T", 0.07, 4.2, 1.05, 1.35],
+          ["T", 0.21, 4.2, 1.05, 1.35],
+          ["T", 0.36, 4.2, 1.05, 1.35],
+          ["T", 0.5, 4.2, 1.05, 1.35],
+          ["T", 0.64, 4.2, 1.05, 1.35],
+          ["T", 0.79, 4.2, 1.05, 1.35],
+          ["T", 0.93, 4.2, 1.05, 1.35],
+          ["D", 0.57, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.2, 1.05, 1.35],
+          ["T", 0.72, 4.2, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.2, 1.05, 1.35],
+          ["T", 0.72, 4.2, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {}
+}
