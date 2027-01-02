@@ -1,0 +1,76 @@
+{
+  "id": "KEISEMARK-311",
+  "title": "Kongeveien 6, hus",
+  "facts": [
+    "Huset sees ovenfra i flyfotoet fra 1964, med lyst saltak",
+    "Målt i flyfotoet fra 1964 er huset omtrent 16,0 x 7,0 m, og dagens laserhøyder gir et møne 4,3 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Kongeveien 6",
+  "property": "132/198",
+  "buildings": [
+    {
+      "box": [141.9, 3980.8, 1.786, 16.0, 7.0, 2.64, 4.27],
+      "shape": "gable",
+      "wall": "#e6dfc8",
+      "roof": "#b9b8b0",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1.24, 1.05, 1.35],
+          ["T", 0.38, 1.24, 1.05, 1.35],
+          ["T", 0.62, 1.24, 1.05, 1.35],
+          ["T", 0.88, 1.24, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.12, 1.24, 1.05, 1.35],
+          ["T", 0.38, 1.24, 1.05, 1.35],
+          ["T", 0.62, 1.24, 1.05, 1.35],
+          ["T", 0.88, 1.24, 1.05, 1.35],
+          ["D", 0.5, 0.45, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 137.2, 3993.1, 4.0],
+      ["appleInBloom", 150.2, 3980.1, 4.2],
+      ["appleInBloom", 151.2, 3976.1, 3.7],
+      ["fruit", 126.2, 3991.1, 4.2]
+    ],
+    "bushes": [
+      ["bush", 142.2, 3997.1, 1.2],
+      ["bush", 150.2, 3984.1, 1.3],
+      ["bush", 161.2, 3985.1, 1.7]
+    ]
+  },
+  "replaces": [[139.0, 3984.0]]
+}
