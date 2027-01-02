@@ -182,6 +182,9 @@ function raiseLamp(x, y, angle, side) {
   obstacles.push([x, y, 0, 0.16, 0.16]);
 }
 
+/** Lamps that would stand in front of the name of a shop, by number, and how many metres further on they stand. */
+const MOVED_LAMPS = { 8: 5.5 };
+
 /** Lamps along both parts of Storgata, on one side and then the other. */
 function lightStorgata() {
   for (const street of SCENE.hortenStreets) {
@@ -191,9 +194,13 @@ function lightStorgata() {
     walkAlong(
       line,
       (x, y, long, angle) => {
-        const side = count++ % 2 ? 1 : -1;
+        const side = count % 2 ? 1 : -1;
         const out = side * (width / 2 + 0.45);
-        const [a, b] = [x - Math.sin(angle) * out, y + Math.cos(angle) * out];
+        const on = MOVED_LAMPS[count++] ?? 0;
+        const [a, b] = [
+          x - Math.sin(angle) * out + Math.cos(angle) * on,
+          y + Math.cos(angle) * out + Math.sin(angle) * on,
+        ];
         if (y > 3500 && !isCarriageway(a, b, street)) raiseLamp(a, b, angle, side);
       },
       24,
