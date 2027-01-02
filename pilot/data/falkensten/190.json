@@ -1,0 +1,64 @@
+{
+  "id": "FALKENSTEN-190",
+  "title": "Selvika, det lange, hvite huset",
+  "facts": [
+    "Hvitt hus i to etasjer med lyst tak og to rekker med vinduer mot fjorden",
+    "Widerøe fotograferte husene ved Selvika fra fjorden 19. juli 1960"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002408",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står"
+  ],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når huset ble bygd",
+    "Veggene som ikke sees på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [497.3, 5052.3, -0.65, 13.4, 8.4, 5, 7.4],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#c9c7bf",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-0.8, 0, "white"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 1.2, 1.1, 1.35],
+          ["F", 0.5, 1.2, 1.1, 1.35],
+          ["D", 0.83, 0.4, 0.95, 2.05, "#6a4a35"],
+          ["F", 0.17, 3.9, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25],
+          ["F", 0.83, 3.9, 0.95, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.17, 1.2, 1.1, 1.35],
+          ["F", 0.83, 1.2, 1.1, 1.35],
+          ["F", 0.17, 3.9, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25],
+          ["F", 0.83, 3.9, 0.95, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.1, 1.35],
+          ["F", 0.7, 1.2, 1.1, 1.35],
+          ["F", 0.3, 3.9, 0.95, 1.25],
+          ["F", 0.7, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1.1, 1.35],
+          ["F", 0.72, 1.2, 1.1, 1.35],
+          ["F", 0.28, 3.9, 0.95, 1.25],
+          ["F", 0.72, 3.9, 0.95, 1.25]
+        ]
+      }
+    }
+  ]
+}
