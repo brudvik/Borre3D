@@ -1,0 +1,78 @@
+{
+  "id": "KEISEMARK-344",
+  "title": "Løkkegata 3, hus",
+  "facts": [
+    "Huset sees ovenfra i flyfotoet fra 1964, med mørkt saltak",
+    "Målt i flyfotoet fra 1964 er huset omtrent 11,2 x 9,5 m, og dagens laserhøyder gir et møne 7,1 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Løkkegata 3",
+  "property": "129/436",
+  "buildings": [
+    {
+      "box": [1646.3, 3904.4, -0.781, 11.2, 9.5, 4.73, 7.07],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#54464a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.17, 3.33, 1.05, 1.35],
+          ["T", 0.5, 3.33, 1.05, 1.35],
+          ["T", 0.83, 3.33, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.17, 3.33, 1.05, 1.35],
+          ["T", 0.5, 3.33, 1.05, 1.35],
+          ["T", 0.83, 3.33, 1.05, 1.35],
+          ["D", 0.67, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.77, 1.05, 1.35],
+          ["T", 0.72, 3.77, 1.05, 1.35],
+          ["T", 0.28, 4.56, 0.95, 1.15],
+          ["T", 0.72, 4.56, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.77, 1.05, 1.35],
+          ["T", 0.72, 3.77, 1.05, 1.35],
+          ["T", 0.28, 4.56, 0.95, 1.15],
+          ["T", 0.72, 4.56, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "bushes": [["bush", 1638.6, 3911.7, 1.3]]
+  },
+  "replaces": [[1646.2, 3904.0]]
+}
