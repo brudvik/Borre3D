@@ -1,0 +1,110 @@
+{
+  "id": "HORTEN-948",
+  "title": "Geelmuydens gate 13, hvitt hus",
+  "facts": [
+    "Hvitt hus med brunt halvvalmet tak, slik fargefotoet fra 1960 viser",
+    "På fotoet sees takoppletter",
+    "Målt i flyfotoet fra 1964 er huset omtrent 14,0 x 9,2 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002543. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og nordøst sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Geelmuydens gate 13",
+  "property": "128/209",
+  "buildings": [
+    {
+      "box": [1190.1, 3130.8, 1.111, 14.0, 9.2, 3.3, 7.18],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "dormers": [
+          {
+            "at": -4.2,
+            "width": 1.8,
+            "sill": 3.6,
+            "eave": 4.95,
+            "ridge": 5.7,
+            "shape": "gable",
+            "features": [["T", 0.5, 3.72, 1.3, 1.0]]
+          },
+          {
+            "at": 0.0,
+            "width": 1.8,
+            "sill": 3.6,
+            "eave": 4.95,
+            "ridge": 5.7,
+            "shape": "gable",
+            "features": [["T", 0.5, 3.72, 1.3, 1.0]]
+          },
+          {
+            "at": 4.2,
+            "width": 1.8,
+            "sill": 3.6,
+            "eave": 4.95,
+            "ridge": 5.7,
+            "shape": "gable",
+            "features": [["T", 0.5, 3.72, 1.3, 1.0]]
+          }
+        ],
+        "halfHip": 0.4,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1.4, 1.05, 1.35],
+          ["T", 0.38, 1.4, 1.05, 1.35],
+          ["T", 0.62, 1.4, 1.05, 1.35],
+          ["T", 0.88, 1.4, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.12, 1.4, 1.05, 1.35],
+          ["T", 0.38, 1.4, 1.05, 1.35],
+          ["T", 0.62, 1.4, 1.05, 1.35],
+          ["T", 0.88, 1.4, 1.05, 1.35],
+          ["D", 0.5, 0.45, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35],
+          ["T", 0.28, 3.78, 0.95, 1.15],
+          ["T", 0.72, 3.78, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35],
+          ["T", 0.28, 3.78, 0.95, 1.15],
+          ["T", 0.72, 3.78, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 1197.4, 3123.1, 5.0],
+      ["fruit", 1182.4, 3136.1, 4.2],
+      ["fruit", 1185.4, 3138.1, 3.6],
+      ["appleInBloom", 1208.4, 3139.1, 4.6],
+      ["appleInBloom", 1199.4, 3116.1, 4.5],
+      ["appleInBloom", 1200.4, 3121.1, 3.0],
+      ["appleInBloom", 1205.4, 3141.1, 3.1]
+    ]
+  },
+  "replaces": [[1190.9, 3132.8]]
+}
