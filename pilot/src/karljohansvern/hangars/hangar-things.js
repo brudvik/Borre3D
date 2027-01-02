@@ -164,7 +164,7 @@ function hangHangarSign(house, [X, Z, turn], text) {
     c.font = '700 58px Arial,sans-serif';
     c.textAlign = 'center';
     c.textBaseline = 'middle';
-    c.fillText(text, w / 2, h / 2 + 3);
+    c.fillText(text, w / 2, h / 2 + 3, w - 60);
   });
   indoorPicture(house.name, map);
   hangPicture(house, X, Z, turn, map, { width: 1.9, height: 0.48, y: 2.7 });
@@ -195,6 +195,8 @@ export function furnishHangar(house, deep, { platforms, tug }) {
     house.inner.box(0.06, 0.1, 0.06, house.paint('#33373a'), X, 1.38, -deep + 1.9);
   }
   hangClock(house, 0, back + 0.02, Math.PI, 6.6);
-  hangHangarSign(house, [-wall + 0.02, -deep + 5, Math.PI / 2], 'RØYKING FORBUDT');
-  hangHangarSign(house, [wall - 0.02, 6, -Math.PI / 2], 'RØYKING FORBUDT');
+  // in the middle between two ribs of steel, which are a sixth of the hall apart
+  const middle = (bay) => -deep + 0.9 + ((bay + 0.5) * (2 * deep - 2.2)) / 6;
+  hangHangarSign(house, [-wall + 0.02, middle(0), Math.PI / 2], 'RØYKING FORBUDT');
+  hangHangarSign(house, [wall - 0.02, middle(4), -Math.PI / 2], 'RØYKING FORBUDT');
 }
