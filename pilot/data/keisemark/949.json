@@ -1,0 +1,32 @@
+{
+  "id": "KEISEMARK-949",
+  "title": "Uthus ved Kiellands gate 5C",
+  "facts": ["Uthus som sees ovenfra i flyfotoet fra 1964", "Det er omtrent 5,0 x 4,0 m"],
+  "sources": ["Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse og tak"],
+  "missing": ["Hvem som eide det, og hva det ble brukt til", "Vegger, dører, farger og høyder er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er antatt",
+  "buildings": [
+    {
+      "box": [350.3, 4872.0, 0.75, 5.0, 4.0, 2.1, 2.9],
+      "shape": "gable",
+      "wall": "#8c3a33",
+      "roof": "#8b8c88",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [["L", 0.5, 0.05, 2.3, 2.0]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {},
+  "replaces": [[350.3, 4872.0]]
+}
