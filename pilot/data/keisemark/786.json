@@ -1,0 +1,131 @@
+{
+  "id": "KEISEMARK-786",
+  "title": "Wistings vei 22A, hvitt hus",
+  "facts": [
+    "To etasjes hvitt hus med mørkt saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees utbygg",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,0 x 6,8 m",
+    "Ved siden av sto et uthus eller en garasje"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002582: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Wistings vei 22A",
+  "property": "131/10",
+  "buildings": [
+    {
+      "box": [776.0, 3940.6, -0.131, 10.0, 6.8, 5.6, 8.43],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#54464a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "boarded": true,
+        "wallKind": 2,
+        "annexes": [
+          {
+            "face": "l",
+            "from": 0.46,
+            "to": 4.96,
+            "out": 1.75,
+            "high": 2.49,
+            "low": 1.72,
+            "roof": "lean",
+            "features": []
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["T", 0.28, 1.95, 1.05, 1.35]],
+        "l-1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.17, 4.2, 1.05, 1.35],
+          ["T", 0.5, 4.2, 1.05, 1.35],
+          ["T", 0.83, 4.2, 1.05, 1.35],
+          ["D", 0.67, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.5, 4.2, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.2, 1.05, 1.35],
+          ["T", 0.72, 4.2, 1.05, 1.35],
+          ["T", 0.5, 6.01, 0.95, 1.15]
+        ]
+      }
+    },
+    {
+      "box": [792.3, 3934.7, -0.087, 9.0, 7.0, 2.94, 5.54],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#54464a",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.05, 2.3, 2.0],
+          ["T", 0.75, 1.0, 0.9, 0.8]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [768.4, 3950.6],
+          [768.4, 3946.1]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [768.4, 3942.1],
+          [768.5, 3930.6]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["fruit", 782.3, 3931.9, 3.5],
+      ["fruit", 776.3, 3959.9, 3.3],
+      ["appleInBloom", 777.3, 3951.9, 3.5],
+      ["appleInBloom", 791.3, 3946.9, 4.5]
+    ],
+    "bushes": [["bush", 794.3, 3943.9, 1.4]]
+  },
+  "replaces": [
+    [777.0, 3940.1],
+    [794.0, 3935.0]
+  ]
+}
