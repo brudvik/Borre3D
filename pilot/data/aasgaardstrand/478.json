@@ -1,0 +1,61 @@
+{
+  "id": "AASGAARDSTRAND-478",
+  "title": "Hvit hytte med røde vindusrammer",
+  "facts": [
+    "Hvit hytte med brunrødt tak og hvit pipe. Den høyre delen er en veranda med en sammenhengende rad vinduer i røde rammer. Den venstre står litt lenger inne",
+    "Den lå på en liten, klippet plen mellom høye graner. Den er borte i dag, og et nyere hus står på tomta"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115446, 115452, 115467 og HTK-115458B",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plenen, og så mye av taket som granene ikke skjuler"
+  ],
+  "missing": [
+    "Hvem som eide den, og når den kom",
+    "Nøyaktig plass. Granene skjuler mye av taket på loddfotoet, og det kan være et par meter feil",
+    "Veggene mot vest og nord. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [168.7, -3283.3, 1.5, 7, 4.6, 3.9, 5.4],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#5e3a44",
+      "isOld": true,
+      "base": 33.9,
+      "parts": {
+        "plinth": 1.1,
+        "plinthColour": "#e6e4de",
+        "boarded": true,
+        "wallKind": 2,
+        "plainGables": true,
+        "chimneys": [[0, -0.4, "white"]],
+        "annexes": [
+          {
+            "from": -0.5,
+            "to": 3.5,
+            "face": "l",
+            "out": 0.9,
+            "high": 3.8,
+            "low": 3.5,
+            "roof": "lean",
+            "features": [
+              ["G", 0.27, 2.1, 1.7, 1.2, "#9a2c3a"],
+              ["G", 0.73, 2.1, 1.7, 1.2, "#9a2c3a"]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["F", 0.22, 2.3, 1.6, 0.9, "#9a2c3a"]],
+        "g-1": [["F", 0.5, 2.2, 0.9, 1.1, "#9a2c3a"]],
+        "g1": [["F", 0.5, 2.2, 0.9, 1.1, "#9a2c3a"]],
+        "l-1": [
+          ["D", 0.5, 1.1, 0.9, 2, "#8e2f38"],
+          ["F", 0.2, 2.2, 0.9, 1]
+        ]
+      }
+    }
+  ]
+}
