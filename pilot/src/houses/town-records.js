@@ -226,7 +226,7 @@ const isInOak = ([, x, y]) =>
     return Math.abs(x - a) < reach && Math.abs(y - b) < reach && Math.hypot(x - a, y - b) < reach;
   });
 
-SCENE.westTrees.push(...LANDS.flatMap(({ trees }) => trees));
+SCENE.westTrees = SCENE.westTrees.concat(...LANDS.map(({ trees }) => trees));
 for (const list of ['westTrees', 'parkTrees', 'trees', 'bushes'])
   SCENE[list] = SCENE[list].filter((plant) => mayGrow(plant) && !isInOak(plant));
 // the overgrown slopes of Åsgårdstrand come in a file of their own, and grow where trees of our time are left out

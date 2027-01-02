@@ -30,6 +30,11 @@ globalThis.DATA = {
   'skoppum-north-land': JSON.parse(read('data/skoppum-north-land.json')),
   'south-shore-land': JSON.parse(read('data/south-shore-land.json')),
   'kjaer-land': JSON.parse(read('data/kjaer-land.json')),
+  'nykirke-land': JSON.parse(read('data/nykirke-land.json')),
+  'kopstad-land': JSON.parse(read('data/kopstad-land.json')),
+  'falkensten-land': JSON.parse(read('data/falkensten-land.json')),
+  'vikveien-land': JSON.parse(read('data/vikveien-land.json')),
+  'west-country': JSON.parse(read('data/west-country.json')),
 };
 const railway = await import('../../src/railway/alignment.js');
 const { GROUND_LAYERS } = await import('../../src/ground/ground-layers.js');

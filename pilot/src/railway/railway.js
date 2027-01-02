@@ -6,6 +6,8 @@ import { ADAL_MAST, buildAdalStation } from './adal-station.js';
 import {
   ADAL_LOOP,
   ADAL_SIDING,
+  NYKIRKE_GOODS,
+  NYKIRKE_LOOP,
   GOODS_LINE,
   LOOP_LINE,
   MAIN_LINE,
@@ -79,6 +81,8 @@ export function buildRailway() {
     SKOPPUM_SIDING,
     ADAL_LOOP,
     ADAL_SIDING,
+    NYKIRKE_LOOP,
+    NYKIRKE_GOODS,
     ...YARD_TRACKS,
   ];
   layRails(tracks);
@@ -89,11 +93,13 @@ export function buildRailway() {
   const branch = buildOverheadLine(RAILWAY, firstMast, spacing, yardStart + 5);
   buildHortenYard(branch.at(-1));
   // the masts north of Skoppum go on at the same distances
+  const northMast = (NORTH_LINE.length + firstMast) % spacing;
   const north = buildOverheadLine(NORTH_LINE, NORTH_LINE.length + (firstMast % spacing), spacing);
   hangWires(north.at(-1), branch[0]);
   const adalMast = MAIN_LINE.distanceAt(...ADAL_MAST);
   buildOverheadLine(MAIN_LINE, adalMast, spacing);
   wireBeside(ADAL_LOOP, MAIN_LINE, adalMast % spacing, spacing);
+  for (const track of [NYKIRKE_LOOP, NYKIRKE_GOODS]) wireBeside(track, NORTH_LINE, northMast, spacing);
   wireBeside(SKOPPUM_SIDING, RAILWAY, firstMast % spacing, spacing);
   for (const post of LAMP_POSTS) buildLampPost(...post);
   buildPlatform(false, RAILWAY, RAILWAY.distanceAtX(186), RAILWAY.distanceAtX(244));
@@ -108,7 +114,7 @@ export function buildRailway() {
   buildHalts();
   buildAdalStation();
   for (const { at, width } of VALLEY_CROSSINGS) {
-    const [track, s] = trackAt([MAIN_LINE, ADAL_LOOP, RAILWAY, NORTH_LINE], at);
+    const [track, s] = trackAt([MAIN_LINE, ADAL_LOOP, RAILWAY, NORTH_LINE, NYKIRKE_LOOP, NYKIRKE_GOODS], at);
     layPlanks(s, width, track);
   }
   const crossing = buildLevelCrossing();

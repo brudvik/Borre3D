@@ -31,6 +31,11 @@ const [
   skoppumNorth,
   southShore,
   kjaer,
+  nykirke,
+  kopstad,
+  falkensten,
+  vikveien,
+  westCountry,
 ] = [
   'scene',
   'east',
@@ -54,6 +59,11 @@ const [
   'skoppum-north-land',
   'south-shore-land',
   'kjaer-land',
+  'nykirke-land',
+  'kopstad-land',
+  'falkensten-land',
+  'vikveien-land',
+  'west-country',
 ].map((name) => JSON.parse(read(`data/${name}.json`)));
 globalThis.DATA = {
   scene,
@@ -78,6 +88,11 @@ globalThis.DATA = {
   'skoppum-north-land': skoppumNorth,
   'south-shore-land': southShore,
   'kjaer-land': kjaer,
+  'nykirke-land': nykirke,
+  'kopstad-land': kopstad,
+  'falkensten-land': falkensten,
+  'vikveien-land': vikveien,
+  'west-country': westCountry,
 };
 const { groundHeight } = await import('../../src/core/terrain.js');
 const { BERTHS, SEA_LEVEL } = await import('../../src/ferry/berths.js');

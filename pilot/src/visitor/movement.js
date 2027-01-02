@@ -69,7 +69,7 @@ export function moveFlying(strength, forward, sideways, dt) {
     ],
     e = 1 - Math.exp(-dt * (reducedMotion ? 30 : 5));
   for (let i = 0; i < 3; i++) state.velocity[i] += (m[i] - state.velocity[i]) * e;
-  let X = Math.max(-4250, Math.min(13000, state.x + state.velocity[0] * dt)),
+  let X = Math.max(-6900, Math.min(13000, state.x + state.velocity[0] * dt)),
     Y = Math.max(-5750, Math.min(8300, state.y + state.velocity[1] * dt));
   state.flightTarget += state.velocity[2] * dt;
   // quays, landings and the decks of the ferry carry those who come from above

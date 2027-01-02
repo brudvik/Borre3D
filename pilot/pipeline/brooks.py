@@ -28,6 +28,8 @@ def find_brooks():
         points, _ = dense(brook["line"])
         if "level" in brook:
             level = np.full(len(points), float(brook["level"]))
+        elif "fall" in brook:
+            level = np.linspace(*brook["fall"], len(points))
         else:
             around = [wide_height(points[:, 0] + dx, points[:, 1] + dy) for dx in (-1, 0, 1) for dy in (-1, 0, 1)]
             # a road on a bank hides the bed for some metres, and water never runs uphill
@@ -46,6 +48,8 @@ def dig_brooks(heights, canvas):
     """Dig the beds into a raster of heights with one point for each metre."""
     for points, level, half in find_brooks():
         rows, columns = np.nonzero(canvas.stroke(points[::3], 2 * REACH) > .5)
+        if not len(rows):
+            continue
         distance, nearest = cKDTree(points).query(np.c_[canvas.west + columns, canvas.north - rows])
         out = np.maximum(distance - half + DEPTH / BANK, 0)
         bed = level[nearest] - DEPTH + out * BANK + out ** 2 * STEEPER

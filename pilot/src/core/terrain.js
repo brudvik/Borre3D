@@ -28,6 +28,9 @@ export const HILL_COUNTRY = DATA['solhoiden-land'].around;
 /** The coarse terrain along the fjord north of the wide landscape: Nykirke, Falkensten and the islands. */
 export const NORTH_COAST = DATA['islands-land'].coast;
 
+/** The coarse terrain west of the wide landscape, around Nykirke and Kopstad. */
+export const WEST_COUNTRY = DATA['west-country'];
+
 /** Levelled gardens in Åsgårdstrand, from the files of the houses. */
 const LEVELLED = STANDING_HOUSES.flatMap(({ garden }) => garden?.level ?? []);
 
@@ -55,6 +58,7 @@ for (const g of [
   SCENE.aasgaardstrandTerrain,
   HILL_COUNTRY,
   NORTH_COAST,
+  WEST_COUNTRY,
   ...SCENE.westTiles,
   EAST.town,
   EAST.shore,
@@ -253,6 +257,17 @@ export function insideHills(x, y, margin = 0) {
 const northGrid = (x, y) => (insideHills(x, y) ? HILL_COUNTRY : NORTH_COAST);
 
 /**
+ * Is the point in the coarse terrain west of all the others?
+ *
+ * @param {number} x - metres east of the origin
+ * @param {number} y - metres north of the origin
+ */
+export function insideWestCountry(x, y) {
+  const { x0, y0 } = SCENE.wideTerrain;
+  return y > WEST_COUNTRY.y0 - (WEST_COUNTRY.ny - 1) * WEST_COUNTRY.d && x < (y > y0 ? NORTH_COAST.x0 : x0);
+}
+
+/**
  * The terrain on the other side of the fjord at a point.
  *
  * @param {number} x - metres east of the origin
@@ -275,6 +290,7 @@ export function groundHeight(x, y) {
   if (insideNear(x, y)) return sampleGrid(SCENE.nearTerrain, x, y);
   if (insidePark(x, y)) return sampleGrid(SCENE.parkTerrain, x, y);
   if (x > EAST.shore.x0) return sampleGrid(westTile(x, y) ?? eastGrid(x, y), x, y);
+  if (insideWestCountry(x, y)) return sampleGrid(westTile(x, y) ?? WEST_COUNTRY, x, y);
   const north = y > SCENE.wideTerrain.y0 ? northGrid(x, y) : SCENE.wideTerrain;
   const wide = insideWide(x, y) ? north : SCENE.aasgaardstrandTerrain;
   return sampleGrid(westTile(x, y) ?? (insideFar(x, y) ? SCENE.farTerrain : wide), x, y);

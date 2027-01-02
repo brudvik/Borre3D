@@ -14,6 +14,8 @@ import { imageTexture } from '../core/materials.js';
 import {
   ADAL_LOOP,
   ADAL_SIDING,
+  NYKIRKE_GOODS,
+  NYKIRKE_LOOP,
   GOODS_LINE,
   LOOP_LINE,
   MAIN_LINE,
@@ -41,7 +43,7 @@ const WEST = SCENE.westTiles.filter((tile) => !tile.fine);
 /** The first part of the names of the tiles that have yards of gravel, besides the roads. */
 const YARD_TILES =
   'aasgaardstrand|skoppum|skoppumnord|bastoy|semb|solhoiden|apenes|langgrunn|steinsnes|karljohansvern|oyene|' +
-  'folkeskolen|adal|southshore|kjaer';
+  'folkeskolen|adal|southshore|kjaer|nykirke|kopstad|falkensten|vikveien';
 
 /** Finds those tiles. */
 const HAS_YARDS = new RegExp(`^(${YARD_TILES})\\d`);
@@ -61,6 +63,7 @@ export async function loadGround() {
     'ground-wide',
     'ground-solhoiden-wide',
     'ground-north-coast',
+    'ground-west-country',
     'ground-aasgaardstrand-wide',
     'ground-moss-town',
     'ground-east',
@@ -124,6 +127,8 @@ export function buildGround() {
       SKOPPUM_SIDING,
       ADAL_LOOP,
       ADAL_SIDING,
+      NYKIRKE_LOOP,
+      NYKIRKE_GOODS,
       ...YARD_TRACKS,
     ],
     LEVEL_CROSSINGS,

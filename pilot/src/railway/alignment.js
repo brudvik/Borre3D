@@ -147,7 +147,10 @@ export function trackAt(tracks, at) {
  */
 export const RAILWAY = createTrack(SCENE.railway);
 
-/** The main line from the direction of Nykirke, until where the page begins to draw the Horten line (photo of 1964). */
+/**
+ * The main line from north of Kopstad, past Nykirke station, until where the page begins to draw the Horten line. It
+ * follows the photos of 1954 and 1964, and the bed that the laser heights of today show.
+ */
 export const NORTH_LINE = createTrack(SCENE.northLine);
 
 /** The other tracks in Horten. The first one is where the locomotive runs around its train. */
@@ -177,3 +180,9 @@ export const ADAL_LOOP = createTrack(SCENE.adalLoop);
 
 /** The goods track at Adal station. It ends in front of the goods house (photos of 1951 and 1960). */
 export const ADAL_SIDING = createTrack(SCENE.adalSiding);
+
+/** The passing track east of the main line at Nykirke station. All three tracks there are seen in the photo of 1964. */
+export const NYKIRKE_LOOP = createTrack(SCENE.nykirkeLoop);
+
+/** The goods track at Nykirke station, farthest east. Both its ends join the passing track. */
+export const NYKIRKE_GOODS = createTrack(SCENE.nykirkeGoods);

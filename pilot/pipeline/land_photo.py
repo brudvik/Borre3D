@@ -95,7 +95,8 @@ def tree_places(image, water, woods, closed, config, lines, canvas):
     tops &= canvas.draw_polygons(bare) < 127
     rows, columns = np.nonzero(tops)
     x, y = canvas.west + columns + .5, canvas.north - rows - .5
-    keep = np.any([(x > w + 2) & (x < e - 2) & (y > s + 2) & (y < n - 2)
+    out = config.get("woodsBeyond", -2)  # metres outside the tiles where the woods go on
+    keep = np.any([(x > w - out) & (x < e + out) & (y > s - out) & (y < n + out)
                    for w, s, e, n in (tile["area"] for tile in config["tiles"])], axis=0)
     for points, half in lines:
         keep &= cKDTree(points).query(np.c_[x, y])[0] > half + 1.8

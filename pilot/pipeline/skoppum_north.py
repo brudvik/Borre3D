@@ -35,6 +35,11 @@ def _laser_height(x, y, kind="dtm"):
     return map_coordinates(_laser(kind), [AREA.north - .5 - y, x - AREA.west - .5], order=1, mode="nearest")
 
 
+def main_line_north():
+    """The main line from the north edge of the model, through Nykirke and as far as the tracks of the step ``adal``."""
+    return read_config("nykirke")["northLine"] + read_config("skoppum-north")["northLine"]
+
+
 def _branch():
     """The railway from Skoppum, where the page begins to draw the Horten line, as far south as the area goes."""
     return [point for point in read_config("west")["railway"] if point[1] > AREA.north - AREA.height + 60
@@ -58,5 +63,5 @@ def run():
     """Write the terrain and the trees, and the pictures of the tiles."""
     return make_farmland(Farmland(
         name="skoppum-north", photos="skoppum", area=AREA, laser=_laser_height, ground=_ground,
-        tracks={"northLine": read_config("skoppum-north")["northLine"]}, passing=(_branch(),),
+        tracks={"northLine": main_line_north()}, passing=(_branch(),),
         houses=("skoppum",), banks=plant_banks, beside=("skoppum", "adal")))

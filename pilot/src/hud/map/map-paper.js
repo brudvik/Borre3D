@@ -4,7 +4,7 @@
  */
 import { SCENE } from '../../core/helpers.js';
 import { isMobile } from '../../core/stage.js';
-import { EAST, HILL_COUNTRY, NORTH_COAST, groundHeight } from '../../core/terrain.js';
+import { EAST, HILL_COUNTRY, NORTH_COAST, WEST_COUNTRY, groundHeight } from '../../core/terrain.js';
 import { SEA_LEVEL } from '../../ferry/berths.js';
 import { GROUND_LAYERS } from '../../ground/ground-layers.js';
 
@@ -21,8 +21,8 @@ const AT_ONCE = 8;
 const HOME_DOT = isMobile ? 7 : 4.5;
 
 /**
- * The papers: this side of the fjord, Moss, the hills around Solhøiden, and the coast with
- * Karljohansvern and the islands. Measures are in metres east and north.
+ * The papers: this side of the fjord, Moss, the hills around Solhøiden, the coast with Karljohansvern and the islands,
+ * and the land around Nykirke and Kopstad. Measures are in metres east and north.
  */
 const PAPERS = [
   { west: -2820, north: 4760, east: EAST.shore.x0, south: -4300, dot: HOME_DOT },
@@ -47,6 +47,7 @@ const PAPERS = [
     south: 4000,
     dot: HOME_DOT * 1.5,
   },
+  { west: -6200, north: 7600, east: -2800, south: 2000, dot: HOME_DOT * 1.5 },
 ];
 
 /** North of this, the map shows the hills around Solhøiden and the coast, in metres. */

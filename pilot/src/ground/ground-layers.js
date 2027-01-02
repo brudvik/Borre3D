@@ -8,11 +8,13 @@ import {
   EAST,
   HILL_COUNTRY,
   NORTH_COAST,
+  WEST_COUNTRY,
   insideCrossing,
   insideFar,
   insideHills,
   insideNear,
   insidePark,
+  insideWestCountry,
   insideWide,
   isCovered,
 } from '../core/terrain.js';
@@ -93,6 +95,11 @@ export const GROUND_LAYERS = [
     grid: NORTH_COAST,
     name: 'north-coast',
     lowerBy: (x, y) => (insideHills(x, y, 1) || isCovered(x, y, 35) ? 16 : 0),
+  },
+  {
+    grid: WEST_COUNTRY,
+    name: 'west-country',
+    lowerBy: (x, y) => (!insideWestCountry(x - 1, y + 1) || isCovered(x, y, 35) ? 16 : 0),
   },
   {
     grid: SCENE.aasgaardstrandTerrain,

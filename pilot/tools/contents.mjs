@@ -47,6 +47,7 @@ export const DATA_FILES = [
   'skoppum-north-land',
   'south-shore-land',
   'kjaer-land',
+  ...['nykirke-land', 'kopstad-land', 'falkensten-land', 'vikveien-land', 'west-country'],
   'old-oaks',
 ];
 
@@ -120,7 +121,12 @@ export const GROUND = [
   ...Array.from({ length: 14 }, (_, i) => `skoppumnord${i + 1}`),
   ...Array.from({ length: 9 }, (_, i) => `southshore${i + 1}`),
   ...Array.from({ length: 12 }, (_, i) => `kjaer${i + 1}`),
+  ...Array.from({ length: 24 }, (_, i) => `nykirke${i + 1}`),
+  ...Array.from({ length: 22 }, (_, i) => `kopstad${i + 1}`),
+  ...Array.from({ length: 16 }, (_, i) => `falkensten${i + 1}`),
+  ...Array.from({ length: 7 }, (_, i) => `vikveien${i + 1}`),
   'north-coast',
+  'west-country',
   ...['south1', 'south2', 'south3', 'south4', 'south5', 'south6', 'shore1', 'aasgaardstrand-wide'],
   ...['aasgaardstrand1', 'aasgaardstrand2', 'aasgaardstrand3', 'aasgaardstrand4'],
   ...['aasgaardstrand5', 'aasgaardstrand6', 'aasgaardstrand7', 'aasgaardstrand8'],
@@ -129,9 +135,8 @@ export const GROUND = [
 /** Areas with a road mask, named `road-mask-near` and so on. */
 export const ROAD_MASKS = GROUND.filter(
   (name) =>
-    !['far', 'wide', 'aasgaardstrand-wide', 'moss-town', 'east', 'solhoiden-wide', 'north-coast'].includes(
-      name,
-    ),
+    !['far', 'wide', 'aasgaardstrand-wide', 'moss-town', 'east', 'solhoiden-wide'].includes(name) &&
+    !['north-coast', 'west-country'].includes(name),
 );
 
 /** Photographed surfaces, in the order of the layers in `shading/photo-surface.js`. */

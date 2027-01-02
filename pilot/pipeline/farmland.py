@@ -1,6 +1,6 @@
-"""What the steps ``adal``, ``skoppum_north``, ``south_shore`` and ``kjaer`` have in common: farmland and woods where
-the ground, the roads and the trees are made from an aerial photo of one pixel for each metre and the laser heights of
-today."""
+"""What the steps ``adal``, ``skoppum_north``, ``south_shore``, ``kjaer`` and ``nykirke`` have in common: farmland and
+woods where the ground, the roads and the trees are made from an aerial photo of one pixel for each metre and the laser
+heights of today."""
 from dataclasses import dataclass
 from typing import Callable
 
@@ -28,6 +28,7 @@ CROWNS, DARK_SHARE = 10.5, .22  # how uneven a wood is, seen without the grain o
 GLADE = 500  # square metres. Smaller openings in a wood are not seen
 SPRUCE_TONE = 78  # in the photo, the crowns of spruce are darker than this, for the other trees stood bare
 DITCH_REACH, IN_DITCHES = 6, .15  # metres along a dark line to both sides, and how many of its spots that are trees
+FINE, FINE_HALF, BRIDGE_GAP = .5, 30, 20  # metres between the points at a bridge, and how far the fine ground goes
 GARDEN_TREE = 4  # metres from a tree in the file of a house where the photo shows that same tree
 
 
@@ -46,6 +47,9 @@ class Farmland:
     has_clearings: bool = False  # the fields lie one by one in the woods
     passing: tuple = ()  # tracks from other steps, that trees are kept away from
     banks: Callable = lambda trees, *_: trees  # trees, woods, canvas and tiles to the trees with those by a brook
+    spacing: float = SPACING
+    coarse: tuple = ()  # more coarse grids that the edges meet, besides the wide landscape
+    bridged: Callable = None  # from settings, heights and roads to heights that open below bridges, and the bridges
 
 
 def _clear_scene(scene, config, place):
@@ -84,9 +88,12 @@ def _area_of(grid):
 
 
 def _tiles(config, scene, heights, roads, place):
-    """The terrain of the tiles."""
-    lattice = Lattice(config["lattice"], SPACING, lambda x, y: sample_raster(heights, x, y, place.area))
-    lattice.even_roads(roads, config["crossings"])
+    """The terrain of the tiles, the fine ones at the bridges first, and the bridges."""
+    height_at, bridges = (lambda x, y: sample_raster(heights, x, y, place.area)), []
+    if place.bridged:
+        height_at, bridges = place.bridged(config, heights, roads)
+    lattice = Lattice(config["lattice"], place.spacing, height_at)
+    lattice.even_roads(roads, config["crossings"] + [[*bridge["at"], BRIDGE_GAP] for bridge in bridges])
     others = [tile for name in place.beside for tile in read_json(DATA / f"{name}-land.json")["tiles"]]
     beside = [tile for tile in scene["westTiles"] + others
               if not tile.get("fine") and tile["x0"] < place.area.west + place.area.width + 500]
@@ -96,10 +103,16 @@ def _tiles(config, scene, heights, roads, place):
     for tile in config["tiles"]:
         grid = lattice.tile(*tile["area"])
         others = areas_beside([other for other in config["tiles"] if other is not tile])
-        join_seams(grid, [scene["wideTerrain"], scene["aasgaardstrandTerrain"]], keep=[*others, *sharper])
+        join_seams(grid, [*place.coarse, scene["wideTerrain"], scene["aasgaardstrandTerrain"]],
+                   keep=[*others, *sharper])
         join_seams(grid, beside, keep=others, margin=-.01)
         tiles.append(dict(grid, picture=tile["name"]))
-    return tiles
+    for bridge in bridges:
+        x, y = np.round(bridge["at"])
+        parent = next(tile["name"] for tile in config["tiles"]
+                      if tile["area"][0] < x < tile["area"][2] and tile["area"][1] < y < tile["area"][3])
+        tiles.insert(0, dict(lattice.fine_tile(x, y, FINE_HALF, FINE), picture=parent, fine=True))
+    return tiles, bridges
 
 
 def _first_in_squares(x, y, step, order):
@@ -125,6 +138,11 @@ def _houses(place):
             for building in read_json(file)["buildings"]]
 
 
+def _outside(areas, x, y):
+    """Which places are outside all of these areas."""
+    return ~np.any([(x > w - 2) & (x < e + 2) & (y > s - 2) & (y < n + 2) for w, s, e, n in areas], axis=0)
+
+
 def _garden_trees(place):
     """The places of the trees in the files of the houses."""
     return [tree[1:3] for folder in place.houses for file in (DATA / folder).glob("*.json")
@@ -140,6 +158,10 @@ def _plant(config, image, woods, closed, rng, place):
     x, y, rows, columns, dark = tree_places(image, np.zeros_like(woods), woods, closed, config, lines, place.area)
     apart = cKDTree(_garden_trees(place)).query(np.c_[x, y])[0] > GARDEN_TREE
     x, y, rows, columns = (values[apart] for values in (x, y, rows, columns))
+    beyond = _outside([tile["area"] for tile in config["tiles"]], x, y)
+    beside = [_area_of(tile) for name in place.beside for tile in read_json(DATA / f"{name}-land.json")["tiles"]]
+    keep = ~beyond | (woods[rows, columns] & _outside(beside, x, y))
+    x, y, rows, columns = (values[keep] for values in (x, y, rows, columns))
     keep = ~_in_ditch(dark, rows, columns) | (rng.random(len(x)) < IN_DITCHES) | woods[rows, columns]
     x, y, rows, columns = (values[keep] for values in (x, y, rows, columns))
     ways = np.zeros(place.area.shape, np.uint8)
@@ -177,20 +199,22 @@ def make_farmland(place):
     heights, graded = place.ground(config, place.area)
     image = read_photo(place.photos, config["photos"], place.area)
     closed = np.any([hidden_by_houses(folder, place.area) for folder in place.houses], axis=0)
-    sea = place.area.draw_polygons([config["sea"]] if "sea" in config else []) > 127
+    seas = config.get("seas", [config["sea"]] if "sea" in config else [])
+    sea = place.area.draw_polygons(seas) > 127
     ponds = config.get("ponds", [])
     closed |= sea | (place.area.draw_polygons([pond["outline"] for pond in ponds]) > 127)
     woods = _find_woods(image, config, closed, place)
     fill = float(image[~woods & ~closed].mean()) if place.has_clearings else 0.
     colours = paint_open_land(np.where(sea, 128, image), woods, closed, rng, fill)
-    if "sea" in config:
+    if seas:
         colours = paint_shore(colours, config, image, heights, sea, place.area)
     roads = [Road(name, line, width, *(surface or [GRAVEL])) for name, line, width, *surface in config["roads"]]
     for tile in config["tiles"]:
         write_tile(config, roads, tile, colours, place.area, houses=_houses(place))
     narrow = [road for road in graded if road[3] >= 2.9]
+    tiles, bridges = _tiles(config, scene, heights, graded, place)
     write_json(DATA / f"{place.name}-land.json", dict(
-        tiles=_tiles(config, scene, heights, graded, place), bridges=[], ponds=ponds,
+        tiles=tiles, bridges=bridges, ponds=ponds,
         trees=_plant(config, image, woods, closed, rng, place), verges=make_verges(config, narrow),
         **{name: config[name] for name in ("fences", "bushRows", "poleLines")}))
     return image, woods, heights

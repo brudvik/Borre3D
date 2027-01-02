@@ -25,7 +25,8 @@ export const LANGGRUNN_CROSSING = 2;
  * station, and Stiveien the one track farther south. `width` is that of the road in metres. What kept people off the
  * line there is not known, so there are only planks. Then come the way between the fields north of the station, which
  * crosses both tracks (photos of 1951 and 1960), and two others for the farmers and a path over the line north of
- * Skoppum (aerial photo of 18 May 1964).
+ * Skoppum (aerial photo of 18 May 1964). In Nykirke Nykirkeveien crosses the line far south, then Skreppedalsveien, and
+ * the main road crosses all three tracks at the station.
  */
 export const VALLEY_CROSSINGS = [
   { at: [-2942.6, -2269.5], width: 5.4 },
@@ -36,6 +37,11 @@ export const VALLEY_CROSSINGS = [
   { at: [-2965.6, -826], width: 3.2 },
   { at: [-2843.4, -506.7], width: 3.2 },
   { at: [-2656.5, 2511.1], width: 3.6 },
+  { at: [-2762.7, 3086], width: 5.8 },
+  { at: [-3318, 4151.6], width: 3.4 },
+  { at: [-3868.1, 4957.9], width: 7.4 },
+  { at: [-3863.9, 4960.7], width: 7.4 },
+  { at: [-3860.5, 4962.8], width: 7.4 },
 ];
 
 /**
