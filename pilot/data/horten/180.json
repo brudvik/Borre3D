@@ -2,12 +2,16 @@
   "id": "HORTEN-180",
   "title": "Storgata 44, Anders Hansen skotøy og Preus Foto",
   "facts": [
-    "Trehus med ark og glassveranda mot gården. Anders Hansen Skotøyforretning og Preus Foto hadde butikker mot Storgata",
+    "Trehus med ark og glassveranda mot gården. Preus Foto hadde hele fronten mot Storgata, og Anders Hansen Skotøyforretning holdt til vegg i vegg, i det lave huset til venstre",
+    "Bildet som fronten er tegnet etter, er kjent som et bilde av den første fotobutikken til Preus",
+    "Fronten er tegnet etter et fargebilde: en kasse av lakkerte bord med skrå stolper, hvitt skilt med «Preus Foto» og «Ilford film», og blå- og hvitstripete gardiner. Portrettene i vinduene er bare former",
+    "Bildet er omtalt som fra 1956. Men bannerne reklamerer for Kodak Instamatic, som først kom i 1963, så det må være tatt da eller senere",
     "Trygve Karlsen drev møbelforretning vegg i vegg med skobutikken. Gården tilhørte familien Karlsen, som hadde verksted i bakgården",
     "Skobutikken ble drevet til 1980",
     "Tegnet etter Widerøes fargefoto fra 19. juli 1960, og målt i flyfotoet fra mai 1964"
   ],
   "sources": [
+    "Fargebilde av butikken fra omkring 1963–64, fotograf ukjent. Brukt til sammenligning",
     "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/4e35b7983ae90990184e43cf294bf42a)",
     "Gjengangeren 10. mars 1960, 15. mai 1964 og 11. desember 1965 (nb.no)",
     "Borreminne 2002, s. 80–85 (borreminne.com)",
@@ -15,9 +19,8 @@
   ],
   "missing": [
     "Når huset ble bygd",
-    "Fasaden mot Storgata er antatt",
     "Hvilken del av gården møbelforretningen brukte",
-    "Skiltene er tegnet etter navnet i annonsene. Ingen bilder viser hvordan de så ut"
+    "Hvordan det så ut inne i butikkene"
   ],
   "basis": "drawn",
   "buildings": [
@@ -64,22 +67,7 @@
         "fronts": {
           "l-1": {
             "floors": [[4, 1.2, 1.05, [1.6, 5.7, 9.8]]],
-            "frame": "#efebe0",
-            "shop": {
-              "high": 2.9,
-              "wood": "#7a5a42",
-              "openings": [
-                ["W", 0.6, 3.4, 0.55, "shoes"],
-                ["D", 3.9, 4.9],
-                ["W", 5.4, 7.4, 0.55, "shoes"],
-                ["D", 7.8, 8.7],
-                ["W", 9, 10.9, 0.55, "photo"]
-              ]
-            },
-            "signs": [
-              ["ANDERS HANSEN SKO", 0.6, 5.4, 3.05, 0.45, "#5a3428", "#ecdcae"],
-              ["PREUS FOTO", 7, 10.9, 3.05, 0.45, "#2b2c31", "#e8c24a"]
-            ]
+            "frame": "#efebe0"
           },
           "g-1": {
             "floors": [
@@ -102,13 +90,12 @@
     {
       "box": [1538.8, 3364.3, -0.36, 8.6, 4.2, 3.4, 3.4],
       "shape": "flat",
-      "wall": "#a98a76",
+      "wall": "#dad6ca",
       "roof": "#a39e94",
       "street": "g-1",
       "parts": {
         "plinth": 0.5,
         "chimneys": [],
-        "wallKind": 6,
         "flat": {
           "edge": "#b5afa3",
           "high": 0.2,
@@ -120,13 +107,13 @@
             "frame": "#efebe0",
             "shop": {
               "high": 2.7,
-              "wood": "#7a5a42",
+              "wood": "#8d8a80",
               "openings": [
-                ["W", 0.4, 2.6, 0.55, "furniture"],
+                ["W", 0.4, 2.6, 0.55, "shoes"],
                 ["D", 2.9, 3.8]
               ]
             },
-            "signs": [["MØBLER", 0.5, 3.7, 2.9, 0.4, "#e4dcc6", "#5a3428"]]
+            "signs": [["SKO", 2.3, 3.9, 2.85, 0.42, "#1c1d1b", "#e2bf5a"]]
           },
           "l-1": {},
           "l1": {},

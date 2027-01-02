@@ -56,6 +56,7 @@ import { buildPond } from './pond.js';
 import { buildSportsHouse } from './sports-house.js';
 import { buildPhoneBoxes } from './phone-boxes.js';
 import { furnishSquare } from './square-furniture.js';
+import { dressPreusFoto } from './preus-foto.js';
 import { buildSquareThings } from './square-things.js';
 import { buildStadium } from './stadium.js';
 import { buildStorgataNineteen } from './storgata-nineteen.js';
@@ -168,6 +169,7 @@ export function buildHortenTown() {
   buildFireStation();
   layFishShopFront();
   buildAlfredBerg();
+  dressPreusFoto();
   buildFountain();
   fillFactoryYard();
   buildUndergroundToilets();
