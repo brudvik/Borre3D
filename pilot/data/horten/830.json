@@ -1,0 +1,113 @@
+{
+  "id": "HORTEN-830",
+  "title": "Dosent Brynildsens gate 10B, hus",
+  "facts": [
+    "Huset sees ovenfra i flyfotoet fra 1964, med lyst saltak",
+    "Målt i flyfotoet fra 1964 er huset omtrent 14,0 x 8,5 m, og dagens laserhøyder gir et møne 8,6 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Dosent Brynildsens gate 10B",
+  "property": "132/67",
+  "buildings": [
+    {
+      "box": [543.7, 3072.4, 1.601, 14.0, 8.5, 5.1, 8.56],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#b9b8b0",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.35,
+        "boarded": true,
+        "wallKind": 2,
+        "annexes": [
+          {
+            "face": "g",
+            "from": -4.24,
+            "to": 2.51,
+            "out": 2.96,
+            "high": 4.26,
+            "low": 3.14,
+            "roof": "gable",
+            "features": [
+              ["T", 0.27, 1.2, 1.05, 1.25],
+              ["T", 0.73, 1.2, 1.05, 1.25]
+            ]
+          },
+          {
+            "face": "g",
+            "from": 0.73,
+            "to": 3.73,
+            "out": 2.29,
+            "high": 3.32,
+            "low": 3.32,
+            "roof": "deck",
+            "features": [["T", 0.5, 1.2, 1.1, 1.2]],
+            "back": true
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1.2, 1.05, 1.35],
+          ["T", 0.38, 1.2, 1.05, 1.35],
+          ["T", 0.62, 1.2, 1.05, 1.35],
+          ["T", 0.88, 1.2, 1.05, 1.35],
+          ["T", 0.12, 3.58, 1.05, 1.35],
+          ["T", 0.38, 3.58, 1.05, 1.35],
+          ["T", 0.62, 3.58, 1.05, 1.35],
+          ["T", 0.88, 3.58, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.12, 1.2, 1.05, 1.35],
+          ["T", 0.38, 1.2, 1.05, 1.35],
+          ["T", 0.62, 1.2, 1.05, 1.35],
+          ["T", 0.88, 1.2, 1.05, 1.35],
+          ["T", 0.12, 3.58, 1.05, 1.35],
+          ["T", 0.38, 3.58, 1.05, 1.35],
+          ["T", 0.62, 3.58, 1.05, 1.35],
+          ["T", 0.88, 3.58, 1.05, 1.35],
+          ["D", 0.5, 0.25, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 5.4, 0.95, 1.15],
+          ["T", 0.72, 5.4, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.2, 1.05, 1.35],
+          ["T", 0.28, 3.58, 1.05, 1.35],
+          ["T", 0.72, 3.58, 1.05, 1.35],
+          ["T", 0.28, 5.4, 0.95, 1.15],
+          ["T", 0.72, 5.4, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 546.0, 3084.7, 3.6],
+      ["appleInBloom", 555.0, 3074.7, 4.4],
+      ["appleInBloom", 550.0, 3085.7, 3.2],
+      ["appleInBloom", 556.0, 3068.7, 3.1]
+    ],
+    "bushes": [
+      ["bush", 538.0, 3082.7, 1.4],
+      ["bush", 535.0, 3080.7, 1.7],
+      ["bush", 553.0, 3066.7, 1.2]
+    ]
+  },
+  "replaces": [[543.8, 3073.0]]
+}
