@@ -1,0 +1,59 @@
+{
+  "id": "KEISEMARK-021",
+  "title": "Samvirkelaget i Holtandalen",
+  "from": "1960-11",
+  "facts": [
+    "Horten samvirkelags avdeling 3, i Dosent Brynildsens gate 13. Butikken åpnet tidlig i november 1960",
+    "Bygningen er lang og lav med slakt tak. Samvirkelaget flyttet til et større senter i 1969"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Gjengangeren, 13. februar 1962: https://www.nb.no/items/URN:NBN:no-nb_digavis_gjengangeren_null_null_19620213_112_37_1",
+    "Gjengangeren, 4. november 1960: https://www.nb.no/items/URN:NBN:no-nb_digavis_gjengangeren_null_null_19601104_110_257_1",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Hvordan butikken så ut fra gata", "Vegger, vinduer og farger. De er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Dosent Brynildsens gate 13",
+  "property": "132/63",
+  "buildings": [
+    {
+      "box": [509, 3094.3, 0.09, 11.5, 17.5, 3.9, 5.3],
+      "shape": "gable",
+      "wall": "#d9d3c3",
+      "roof": "#a9a59b",
+      "isOld": false,
+      "parts": {
+        "plinth": 0.3,
+        "boarded": false,
+        "plainGables": true,
+        "chimneys": [],
+        "wallKind": 5
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.3, 1.5, 1.2, 1],
+          ["F", 0.7, 1.5, 1.2, 1]
+        ],
+        "l-1": [
+          ["F", 0.3, 1.5, 1.2, 1],
+          ["F", 0.7, 1.5, 1.2, 1]
+        ],
+        "g1": [
+          ["S", 0.14, 0.6, 3, 2.1],
+          ["S", 0.34, 0.6, 3, 2.1],
+          ["D", 0.5, 0.1, 1.5, 2.2, "#7a3a34"],
+          ["S", 0.66, 0.6, 3, 2.1],
+          ["S", 0.86, 0.6, 3, 2.1]
+        ],
+        "g-1": [
+          ["L", 0.3, 0.1, 2.2, 2.3, "#6b6a64"],
+          ["F", 0.55, 1.7, 1, 0.7],
+          ["F", 0.75, 1.7, 1, 0.7]
+        ]
+      }
+    }
+  ]
+}
