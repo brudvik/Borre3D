@@ -1,0 +1,35 @@
+{
+  "id": "KEISEMARK-921",
+  "title": "Uthus ved Falkenstensveien 18",
+  "facts": ["Uthus, slik fargefotoet fra 1960 viser det", "Det er omtrent 7,4 x 3,4 m"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse og tak",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002395: vegger og farger"
+  ],
+  "missing": ["Hvem som eide det, og hva det ble brukt til", "Dører og høyder er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [284.5, 4877.0, -0.75, 7.4, 3.4, 2.1, 2.9],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#b9b8b0",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [["L", 0.3, 0.05, 2.3, 2.0]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {},
+  "replaces": [[284.5, 4877.0]]
+}
