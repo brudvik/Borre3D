@@ -1,0 +1,70 @@
+{
+  "id": "FALKENSTEN-005",
+  "title": "Det lange, hvite huset ved Mølledammen",
+  "facts": [
+    "Lav, hvit murbygning med mørkt tegltak, helt på kanten av Mølledammen. Den ligger mellom driftsbygningene og hovedhuset",
+    "Bygningen klarte seg i brannen i 1963"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. mai 1950 (Nasjonalbiblioteket, falt i det fri), nr. 022295",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002453",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "https://lokalhistoriewiki.no/wiki/Falkensten: bruket, bygningene og brannen",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hva huset ble brukt til",
+    "Når huset ble bygd",
+    "Veggene som ikke sees på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Varnesveien 32A",
+  "property": "30/1",
+  "buildings": [
+    {
+      "box": [-1170.2, 6587, 1.33, 25.6, 7, 2.9, 5.6],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#5b4a44",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [
+          [-6, 0, "brick"],
+          [5, 0, "brick"]
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.07, 1.2, 1.1, 1.35],
+          ["F", 0.21, 1.2, 1.1, 1.35],
+          ["F", 0.36, 1.2, 1.1, 1.35],
+          ["F", 0.5, 1.2, 1.1, 1.35],
+          ["F", 0.64, 1.2, 1.1, 1.35],
+          ["F", 0.93, 1.2, 1.1, 1.35],
+          ["D", 0.79, 0.4, 0.95, 2.05, "#8a5a3a"]
+        ],
+        "l-1": [
+          ["F", 0.07, 1.2, 1.1, 1.35],
+          ["F", 0.36, 1.2, 1.1, 1.35],
+          ["F", 0.64, 1.2, 1.1, 1.35],
+          ["F", 0.93, 1.2, 1.1, 1.35]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.1, 1.35],
+          ["F", 0.7, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.3, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1.1, 1.35],
+          ["F", 0.72, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.3, 0.95, 1.25]
+        ]
+      }
+    }
+  ]
+}
