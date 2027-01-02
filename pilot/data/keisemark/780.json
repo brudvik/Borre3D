@@ -1,0 +1,94 @@
+{
+  "id": "KEISEMARK-780",
+  "title": "Wistings vei 12, hvitt hus",
+  "facts": [
+    "Hvitt hus med mørkt valmet tak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees takopplett",
+    "Målt i flyfotoet fra 1964 er huset omtrent 13,2 x 9,5 m, og dagens laserhøyder gir et møne 6,8 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002462: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Wistings vei 12",
+  "property": "131/49",
+  "buildings": [
+    {
+      "box": [791.2, 4085.7, 1.596, 13.2, 9.5, 3.75, 6.78],
+      "shape": "hip",
+      "wall": "#e9e8e2",
+      "roof": "#54464a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.89,
+        "dormers": [
+          {
+            "at": -1.98,
+            "width": 3.0,
+            "sill": 4.05,
+            "eave": 5.4,
+            "ridge": 6.15,
+            "shape": "gable",
+            "features": [["T", 0.5, 4.17, 1.3, 1.0]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.74, 1.05, 1.35],
+          ["T", 0.5, 1.74, 1.05, 1.35],
+          ["T", 0.83, 1.74, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.12, 1.74, 1.05, 1.35],
+          ["T", 0.38, 1.74, 1.05, 1.35],
+          ["T", 0.62, 1.74, 1.05, 1.35],
+          ["T", 0.88, 1.74, 1.05, 1.35],
+          ["D", 0.5, 0.79, 0.95, 2.05]
+        ],
+        "g1": [["T", 0.5, 1.74, 1.05, 1.35]],
+        "g-1": [
+          ["T", 0.28, 1.74, 1.05, 1.35],
+          ["T", 0.72, 1.74, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [787.0, 4109.7],
+          [793.8, 4108.1]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 783.5, 4093.0, 4.6],
+      ["fruit", 783.5, 4104.0, 4.2],
+      ["broadleaf", 810.5, 4092.0, 5.0],
+      ["appleInBloom", 802.5, 4076.0, 3.7],
+      ["broadleaf", 798.5, 4093.0, 5.8],
+      ["broadleaf", 787.5, 4096.0, 5.2],
+      ["fruit", 805.5, 4074.0, 3.7]
+    ]
+  },
+  "replaces": [[790.7, 4085.7]]
+}
