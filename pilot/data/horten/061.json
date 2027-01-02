@@ -3,29 +3,24 @@
   "title": "Kiosken på Torget",
   "facts": [
     "Gul kiosk med flatt tak nær Storgata. Den står på flyfotoet fra 18. mai 1964, og i farger på et skråfoto fra 30. september samme år",
+    "Et fargefoto av torghandelen fra 1966 viser kiosken på nært hold: stående bord i gult og kremhvitt, og et flatt tak som stikker langt ut",
     "I 1960 sto det en mindre, rød kiosk ved Storgata",
     "Adkomst og varer er antatt"
   ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
     "Skråfoto fra Widerøe, 30. september 1964 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/2f962bf159eb44142364b377c2c9c633)",
+    "Fargefoto av torghandelen fra 1966, i samlingen til Facebook-siden «Horten Før og Nå» (https://www.facebook.com/hortenforogna). Brukt til sammenligning",
     "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/217f9edeaaf0a97680ab02573b9d70f5)"
   ],
   "missing": [
-    "Hvem som drev kiosken, og hva som sto på skiltet"
+    "Hvem som drev kiosken, og hva som sto på skiltet",
+    "Om kiosken var malt i striper alt i mai 1964"
   ],
   "basis": "drawn",
   "buildings": [
     {
-      "box": [
-        1698.4,
-        3750.2,
-        -0.716,
-        3.6,
-        2.6,
-        2.45,
-        2.65
-      ],
+      "box": [1698.4, 3750.2, -0.716, 3.6, 2.6, 2.45, 2.65],
       "shape": "flat",
       "wall": "#e2cf93",
       "roof": "#b9b4a4",

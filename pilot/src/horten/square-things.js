@@ -11,15 +11,24 @@ import { shopGlass, windowPicturePane } from '../houses/shop-display.js';
 import { startHouse } from './drawn-house.js';
 import { STONE } from '../shading/masonry.js';
 
-/** The kiosk by Storgata: boards in cream yellow, a flat roof, and one hatch towards the square. */
+/** The kiosk by Storgata: upright boards in yellow and cream, a flat roof, and one hatch towards the square. */
 function buildSquareKiosk() {
   const house = startHouse('HORTEN-061');
   const { build, length, width, eaves, trim, deep, wallMat, roofMat } = house;
   build.box(length, deep + eaves, width, wallMat, 0, -deep, 0);
-  build.box(length + 0.5, 0.16, width + 0.5, trim, 0, eaves, 0);
-  build.box(length + 0.4, 0.04, width + 0.4, roofMat, 0, eaves + 0.16, 0);
+  build.box(length + 1, 0.16, width + 1, trim, 0, eaves, 0);
+  build.box(length + 0.9, 0.04, width + 0.9, roofMat, 0, eaves + 0.16, 0);
   const front = width / 2;
-  build.box(length - 1, 1.05, 0.06, trim, 0, 1, front + 0.01);
+  // every second board is cream, on all four sides
+  const cream = paint('#eee7d3', { kind: 1 });
+  for (const side of [-1, 1]) {
+    for (let X = 0.3 - length / 2; X < length / 2; X += 0.6)
+      build.box(0.3, eaves - 0.2, 0.03, cream, X + 0.15, 0.15, side * (width / 2 + 0.005));
+    for (let Z = 0.25 - width / 2; Z < width / 2; Z += 0.52)
+      build.box(0.03, eaves - 0.2, 0.26, cream, side * (length / 2 + 0.005), 0.15, Z + 0.13);
+  }
+  build.box(length + 0.08, 0.16, width + 0.08, paint('#6f6a60'), 0, 0, 0);
+  build.box(length - 1, 1.05, 0.06, trim, 0, 1, front + 0.02);
   const hatch = windowPicturePane(length - 1.16, 0.9, [61, 0, 0]);
   build.add(hatch, shopGlass('tobacco'), 0, 1.53, front + 0.06);
   build.box(length - 0.9, 0.05, 0.4, trim, 0, 0.98, front + 0.16);

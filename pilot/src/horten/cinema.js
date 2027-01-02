@@ -11,6 +11,7 @@ import { hangLetters } from '../houses/letters.js';
 import { DOOR_GLASS, drawAwning, drawShop, hangShopSign } from '../houses/street-shops.js';
 import { boxHouse, startHouse } from './drawn-house.js';
 import { growClimber } from '../semb/manor-climbers.js';
+import { standIceCreamBoy } from './ice-cream-sign.js';
 
 /** Sky, hill or figure, and lettering of the posters. */
 const FILM_POSTERS = [
@@ -104,6 +105,7 @@ function drawEntrance(house, { brick, concrete, plaster }) {
   for (let at = 0.4; at < 3.1; at += 0.18) box(at, at + 0.03, -0.2, 1.5, 0.03, steel, 0.1);
   box(3.35, length, 0.05, 3.2, 0.06, plaster, 0.02);
   drawTobacconist(board);
+  standIceCreamBoy(board, 3.15);
   box(7.8, 11.8, 0.05, 3.1, 0.05, dark, 0.05);
   for (const at of [8, 9.9]) {
     box(at, at + 1.7, 0.1, 2.75, 0.06, steel, 0.08);

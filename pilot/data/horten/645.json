@@ -1,0 +1,23 @@
+{
+  "id": "HORTEN-645",
+  "title": "Telefonkioskene på Torget",
+  "facts": [
+    "To røde telefonkiosker side om side under kastanjene, med «TELEFON» i hvitt over dørene. De står på et fargefoto av torghandelen fra 1966",
+    "Plassen er regnet ut fra fotoet, ved å finne hvor fotografen sto, og er riktig på et par meter nær",
+    "Telefonapparatene, hyllene og katalogene inne i kioskene er antatt"
+  ],
+  "sources": [
+    "Fargefoto av torghandelen fra 1966, i samlingen til Facebook-siden «Horten Før og Nå» (https://www.facebook.com/hortenforogna). Brukt til sammenligning"
+  ],
+  "missing": ["Når kioskene ble satt opp, og om de sto der alt i mai 1964"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [1678.6, 3745.7, 0.99, 1.9, 1.02, 2.3, 2.4],
+      "shape": "flat",
+      "wall": "#a3222a",
+      "roof": "#d5d1c4",
+      "drawn": "near"
+    }
+  ]
+}
