@@ -1,0 +1,72 @@
+{
+  "id": "KEISEMARK-952",
+  "title": "Rugdestien 15, hus",
+  "facts": [
+    "Huset sees ovenfra i flyfotoet fra 1964, med grått saltak",
+    "Målt i flyfotoet fra 1964 er huset omtrent 13,0 x 8,6 m",
+    "Et hus med denne høyden står ikke der i dag"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Høyden på huset. Den er anslått",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Rugdestien 15",
+  "property": "133/13",
+  "buildings": [
+    {
+      "box": [29.5, 4984.0, -0.62, 13.0, 8.6, 3.3, 6.91],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#8b8c88",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.4, 1.05, 1.35],
+          ["T", 0.5, 1.4, 1.05, 1.35],
+          ["T", 0.83, 1.4, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.4, 1.05, 1.35],
+          ["T", 0.5, 1.4, 1.05, 1.35],
+          ["T", 0.83, 1.4, 1.05, 1.35],
+          ["D", 0.67, 0.45, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35],
+          ["T", 0.28, 3.67, 0.95, 1.15],
+          ["T", 0.72, 3.67, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35],
+          ["T", 0.28, 3.67, 0.95, 1.15],
+          ["T", 0.72, 3.67, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 36.8, 4978.3, 3.8],
+      ["fruit", 42.8, 4970.3, 3.0],
+      ["fruit", 47.8, 4978.3, 4.3]
+    ]
+  },
+  "replaces": [[29.5, 4984.0]]
+}
