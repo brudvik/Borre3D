@@ -1,0 +1,91 @@
+{
+  "id": "AASGAARDSTRAND-470",
+  "title": "Hvit villa med kryssende tak",
+  "facts": [
+    "Hvitmalt trevilla med to møner i kryss, utskårne vindskier og rødoransje takstein. Mot sør står et utbygg med glassbalkong oppe og åpen veranda nede",
+    "Vinduene i østgavlen sitter høyt oppe under taket. Veggen under er tett",
+    "Huset ligger i skråningen mellom Falkestien og Edvard Munchs gate, med flaggstang i hagen. Det står der fremdeles"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002626, 002654 og 002667",
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115456, 115457 og 115470",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse og tak",
+    "Kartverkets laserhøyder fra vår tid: mønet og veggene på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Hvem som bygde det, og når", "Veggene mot vest og nord. De er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Falkestien 1B",
+  "property": "114/24",
+  "buildings": [
+    {
+      "box": [292.9, -3643.9, 0.08, 10.4, 7.6, 4.8, 7.6],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#a8623f",
+      "isOld": true,
+      "base": 27.4,
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "wallKind": 2,
+        "chimneys": [[1.4, -1, "zinc"]],
+        "wings": [
+          {
+            "from": -2.5,
+            "to": 2.5,
+            "out": 3,
+            "eave": 4.7,
+            "ridge": 7.5,
+            "features": [
+              ["T", 0.2, 3.1, 1, 1.3],
+              ["T", 0.5, 3.1, 1, 1.3],
+              ["T", 0.8, 3.1, 1, 1.3],
+              ["O", 0.2, 0.7, 1.15, 1.7],
+              ["O", 0.5, 0.7, 1.15, 1.7],
+              ["O", 0.8, 0.7, 1.15, 1.7]
+            ]
+          },
+          {
+            "from": -2.4,
+            "to": 2.4,
+            "out": 0.8,
+            "eave": 4.7,
+            "ridge": 7.5,
+            "back": true,
+            "features": [
+              ["T", 0.3, 3.9, 0.9, 1.3],
+              ["T", 0.7, 3.9, 0.9, 1.3],
+              ["T", 0.25, 1.2, 1, 1.5],
+              ["D", 0.68, 0.5, 1, 2.1, "#6a4a35"]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1.2, 0.95, 1.7],
+          ["T", 0.89, 1.2, 0.95, 1.7]
+        ],
+        "l-1": [
+          ["T", 0.12, 1.2, 1, 1.5],
+          ["T", 0.89, 1.2, 1, 1.5]
+        ],
+        "g1": [
+          ["T", 0.36, 3.8, 0.9, 1.5],
+          ["T", 0.65, 3.8, 0.9, 1.5]
+        ],
+        "g-1": [
+          ["T", 0.33, 3.8, 0.9, 1.5],
+          ["T", 0.67, 3.8, 0.9, 1.5],
+          ["T", 0.3, 1.2, 1, 1.5],
+          ["T", 0.7, 1.2, 1, 1.5]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[303.5, -3651.5, 10]]
+  }
+}
