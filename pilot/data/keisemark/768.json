@@ -1,0 +1,127 @@
+{
+  "id": "KEISEMARK-768",
+  "title": "Wistings vei 2, kremhvitt murhus",
+  "facts": [
+    "To etasjes kremhvitt murhus med oransje valmet tak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees utbygg",
+    "Målt i flyfotoet fra 1964 er huset omtrent 11,2 x 11,0 m, og dagens laserhøyder gir et møne 8,2 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002447: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Hekken mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Wistings vei 2",
+  "property": "131/38",
+  "buildings": [
+    {
+      "box": [782.2, 4232.3, -0.018, 11.2, 11.0, 6.29, 8.24],
+      "shape": "hip",
+      "wall": "#e6dfc8",
+      "roof": "#b0664a",
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.82,
+        "wallKind": 5,
+        "annexes": [
+          {
+            "face": "g",
+            "from": -0.48,
+            "to": 5.52,
+            "out": 2.05,
+            "high": 6.24,
+            "low": 5.94,
+            "roof": "lean",
+            "features": [
+              ["T", 0.27, 1.67, 1.05, 1.25],
+              ["T", 0.73, 1.67, 1.05, 1.25]
+            ]
+          },
+          {
+            "face": "g",
+            "from": -2.27,
+            "to": 2.23,
+            "out": 2.2,
+            "high": 3.54,
+            "low": 2.98,
+            "roof": "lean",
+            "features": [
+              ["T", 0.27, 1.67, 1.05, 1.25],
+              ["T", 0.73, 1.67, 1.05, 1.25]
+            ],
+            "back": true
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 1.67, 1.35, 1.15],
+          ["F", 0.5, 1.67, 1.35, 1.15],
+          ["F", 0.83, 1.67, 1.35, 1.15],
+          ["F", 0.17, 4.4, 1.35, 1.15],
+          ["F", 0.5, 4.4, 1.35, 1.15],
+          ["F", 0.83, 4.4, 1.35, 1.15],
+          ["D", 0.67, 0.72, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["F", 0.28, 1.67, 1.35, 1.15],
+          ["F", 0.72, 1.67, 1.35, 1.15],
+          ["F", 0.28, 4.4, 1.35, 1.15],
+          ["F", 0.72, 4.4, 1.35, 1.15]
+        ],
+        "g1": [
+          ["F", 0.28, 1.67, 1.35, 1.15],
+          ["F", 0.28, 4.4, 1.35, 1.15]
+        ],
+        "g-1": [
+          ["F", 0.28, 4.4, 1.35, 1.15],
+          ["F", 0.72, 4.4, 1.35, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [767.9, 4243.2],
+          [767.8, 4235.2]
+        ],
+        1.1,
+        0.7
+      ],
+      [
+        [
+          [767.7, 4233.2],
+          [767.5, 4224.2]
+        ],
+        1.1,
+        0.7
+      ]
+    ],
+    "trees": [["fruit", 791.5, 4226.6, 3.0]],
+    "bushes": [
+      ["bush", 781.5, 4241.6, 1.1],
+      ["bush", 777.5, 4243.6, 1.6],
+      ["bush", 775.5, 4240.6, 1.2],
+      ["bush", 789.5, 4243.6, 1.6],
+      ["bush", 771.5, 4241.6, 1.8],
+      ["bush", 797.5, 4238.6, 1.2]
+    ]
+  },
+  "replaces": [
+    [782.3, 4232.3],
+    [773.4, 4218.4]
+  ]
+}
