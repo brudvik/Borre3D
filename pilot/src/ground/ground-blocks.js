@@ -1,7 +1,7 @@
 /**
  * @file Divides a terrain mesh into blocks, so that the ground behind the visitor is not drawn. Far away, a block is
  * drawn with every second or every fourth point of the grid, and farther still the whole grid is drawn in one piece.
- * All blocks share the same points.
+ * Each block has its own points, so that small numbers are enough to tell which of them make a triangle.
  */
 import { addMesh } from '../core/meshes.js';
 import { keepStill } from '../core/still-things.js';
@@ -91,17 +91,70 @@ function layTriangles(indices, edges, step, across, isHidden) {
 }
 
 /**
- * A ball around the points of a block.
- *
- * @param {Float32Array} at - places of all points
- * @param {number[]} edges - first column and row of the block, and the last ones
- * @param {number} across - points in a row of the grid
+ * The numbers of the points of a block, by its size and step. Most blocks are alike, and use the same ones.
  */
-function ballAroundBlock(at, [west, north, east, south], across) {
-  const [box, point] = [new THREE.Box3(), new THREE.Vector3()];
-  for (let j = north; j <= south; j++)
-    for (let i = west; i <= east; i++) box.expandByPoint(point.fromArray(at, (j * across + i) * 3));
-  return box.getBoundingSphere(new THREE.Sphere());
+const BLOCK_PATTERNS = new Map();
+
+/**
+ * The triangles of a block that has its own points.
+ *
+ * @param {number} wide - points from west to east
+ * @param {number} deep - points from north to south
+ * @param {number} step - 1, 2 or 4
+ * @param {Uint8Array} isHidden - for every point of the block, whether it lies hidden
+ * @returns {THREE.BufferAttribute} the numbers of the points, none when all lie hidden
+ */
+function patternOf(wide, deep, step, isHidden) {
+  const key = `${wide},${deep},${step}`;
+  const isPlain = !isHidden.includes(1);
+  if (isPlain && BLOCK_PATTERNS.has(key)) return BLOCK_PATTERNS.get(key);
+  const indices = [];
+  layTriangles(indices, [0, 0, wide - 1, deep - 1], step, wide, isHidden);
+  const pattern = new THREE.BufferAttribute(new Uint16Array(indices), 1);
+  if (isPlain) BLOCK_PATTERNS.set(key, pattern);
+  return pattern;
+}
+
+/**
+ * Some of the points of a grid.
+ *
+ * @param {THREE.BufferGeometry} points - all points
+ * @param {ArrayLike<number>} chosen - the numbers of those to take
+ * @returns {THREE.BufferGeometry} with the same kinds of numbers for each point
+ */
+function takePoints(points, chosen) {
+  const taken = new THREE.BufferGeometry();
+  for (const [name, { array, itemSize }] of Object.entries(points.attributes)) {
+    const values = new array.constructor(chosen.length * itemSize);
+    for (let i = 0; i < chosen.length; i++)
+      for (let k = 0; k < itemSize; k++) values[i * itemSize + k] = array[chosen[i] * itemSize + k];
+    taken.setAttribute(name, new THREE.BufferAttribute(values, itemSize));
+  }
+  taken.computeBoundingBox();
+  taken.boundingSphere = taken.boundingBox.getBoundingSphere(new THREE.Sphere());
+  return taken;
+}
+
+/**
+ * The whole grid with every fourth point, as one shape with only the points that it uses.
+ *
+ * @param {Object} grid - terrain grid
+ * @param {THREE.BufferGeometry} points - all points of the grid
+ * @param {Uint8Array} isHidden - for every point, whether it lies hidden
+ * @returns {THREE.BufferGeometry}
+ */
+function wholeGrid({ nx, ny }, points, isHidden) {
+  const indices = [];
+  layTriangles(indices, [0, 0, nx - 1, ny - 1], 4, nx, isHidden);
+  const numbers = new Map();
+  const renumbered = indices.map((point) => {
+    if (!numbers.has(point)) numbers.set(point, numbers.size);
+    return numbers.get(point);
+  });
+  const shape = takePoints(points, [...numbers.keys()]);
+  const Numbers = numbers.size > 65535 ? Uint32Array : Uint16Array;
+  shape.setIndex(new THREE.BufferAttribute(new Numbers(renumbered), 1));
+  return shape;
 }
 
 /**
@@ -112,31 +165,33 @@ function ballAroundBlock(at, [west, north, east, south], across) {
  * @param {THREE.Material} material - of the ground
  * @param {Float32Array} lowered - how far each point is lowered, in metres
  */
-export function layBlocks({ nx, ny, d }, points, material, lowered) {
+export function layBlocks(grid, points, material, lowered) {
+  const { nx, ny, d } = grid;
   const isHidden = Uint8Array.from(lowered, (depth) => (depth >= HIDDEN_BELOW ? 1 : 0));
-  const [indices, blocks] = [[], []];
-  const all = [0, 0, nx - 1, ny - 1];
-  const { center: middle, radius } = ballAroundBlock(points.attributes.position.array, all, nx);
+  points.computeBoundingBox();
+  const { center: middle, radius } = points.boundingBox.getBoundingSphere(new THREE.Sphere());
   const isMany = d <= COARSE_GRID && Math.max(nx, ny) > BLOCK + 1;
   const group = isMany ? { middle, reach: ONE_PIECE + radius } : undefined;
-  const addBlock = (edges, step, range) => {
-    const start = indices.length;
-    layTriangles(indices, edges, step, nx, isHidden);
-    if (indices.length > start) blocks.push({ edges, range, start, count: indices.length - start });
-  };
+  const lay = (shape, range) => keepStill(addMesh(shape, material, false), range);
   for (let j = 0; j < ny - 1; j += BLOCK)
     for (let i = 0; i < nx - 1; i += BLOCK) {
-      const edges = [i, j, Math.min(i + BLOCK, nx - 1), Math.min(j + BLOCK, ny - 1)];
-      for (const { step, ...range } of detailSteps(d)) addBlock(edges, step, { ...range, group });
+      const [wide, deep] = [Math.min(BLOCK, nx - 1 - i) + 1, Math.min(BLOCK, ny - 1 - j) + 1];
+      const chosen = Array.from(
+        { length: wide * deep },
+        (_, k) => (j + Math.floor(k / wide)) * nx + i + (k % wide),
+      );
+      const hidden = Uint8Array.from(chosen, (point) => isHidden[point]);
+      if (!hidden.includes(0)) continue;
+      const own = takePoints(points, chosen);
+      for (const { step, ...range } of detailSteps(d)) {
+        const pattern = patternOf(wide, deep, step, hidden);
+        if (!pattern.count) continue;
+        const shape = new THREE.BufferGeometry();
+        for (const name in own.attributes) shape.setAttribute(name, own.attributes[name]);
+        shape.setIndex(pattern);
+        shape.boundingSphere = own.boundingSphere;
+        lay(shape, { ...range, group });
+      }
     }
-  if (group) addBlock(all, 4, { middle, farther: group.reach });
-  const index = new THREE.BufferAttribute(new Uint32Array(indices), 1);
-  for (const { edges, range, start, count } of blocks) {
-    const shape = new THREE.BufferGeometry();
-    for (const name in points.attributes) shape.setAttribute(name, points.attributes[name]);
-    shape.setIndex(index);
-    shape.setDrawRange(start, count);
-    shape.boundingSphere = ballAroundBlock(points.attributes.position.array, edges, nx);
-    keepStill(addMesh(shape, material, false), range);
-  }
+  if (group) lay(wholeGrid(grid, points, isHidden), { middle, farther: group.reach });
 }
