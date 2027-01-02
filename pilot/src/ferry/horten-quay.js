@@ -2,7 +2,8 @@
  * @file The quays of Horten: the steamship quay with the ferry berth, the north quay, the wooden piers and the rubble
  * along the promenade.
  *
- * Measured in the aerial photo of 14 June 1954. A postcard from 1965 (Normann) shows the wooden pier with tar on top.
+ * Measured in the aerial photos of 14 June 1954 and 18 May 1964.
+ * A postcard from 1965 (Normann) shows the wooden pier with tar on top.
  */
 import { createBuilder } from '../core/builder.js';
 import { paint } from '../core/materials.js';
@@ -12,6 +13,7 @@ import { addFloor } from '../core/storeys.js';
 import { groundHeight } from '../core/terrain.js';
 import { scatterStones } from '../outdoors/stones.js';
 import { BERTHS, QUAY_HEIGHT } from './berths.js';
+import { FOIL_JETTY, furnishFoilJetty } from './hydrofoil-jetty.js';
 import { buildBerth } from './ramp.js';
 import { TARRED_TIMBER, buildQuayEdge, buildTimberPier, placeBollard } from './quay-parts.js';
 
@@ -65,10 +67,15 @@ const NORTH_FRONT = [
 /** Felt with tar, on top of the wooden pier where small boats lay. */
 const TAR_FELT = paint('#474542', { kind: 5 });
 
-/** The wooden piers: the small boats' pier, which has the shape of an L, and the one at the end of the north quay. */
+/**
+ * The wooden piers, as in the aerial photo of 1964: the small boats' pier with its arm towards the north and the ledge
+ * where the kiosk stands, the new jetty for the hydrofoil boats at its end, and the one at the end of the north quay.
+ */
 const TIMBER_PIERS = [
-  { at: [1915.7, 3343.5], angle: -0.629, half: [17, 3.5], sides: [1], cover: TAR_FELT },
-  { at: [1931.2, 3343.2], angle: 0.942, half: [7.2, 4.9], cover: TAR_FELT },
+  { at: [1914.5, 3343.7], angle: -0.635, half: [16.75, 5.45], sides: [1], cover: TAR_FELT },
+  { at: [1930.3, 3344.8], angle: -0.635, half: [5.2, 4.7], sides: [-1], cover: TAR_FELT },
+  { at: [1901.5, 3346.3], angle: -0.65, half: [3.6, 2], sides: [1] },
+  FOIL_JETTY,
   { at: [2028.2, 3338.6], angle: -0.664, half: [23.6, 5] },
 ];
 
@@ -237,6 +244,7 @@ export function buildHortenQuays(parts) {
   paveCorner(parts);
   buildQuayEdge(NORTH_FRONT, parts);
   for (const { cover, ...pier } of TIMBER_PIERS) buildTimberPier(pier, parts, cover);
+  furnishFoilJetty(parts);
   for (const at of BOLLARDS) placeBollard(at, parts);
   placeRubble();
   coverStoneShores();

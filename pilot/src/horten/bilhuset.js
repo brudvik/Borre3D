@@ -2,8 +2,9 @@
  * @file Bilhuset by the ferry: the terrace on the roof, the fins with flagpoles, the petrol station in front, and a
  * lorry that stood there. The walls and signs are in the file of the house, `data/horten/067.json`.
  *
- * It is drawn from Widerøe's colour photos of 1960 and of 30 September 1964, and the newer one counts where they
- * differ: four pumps, a pink wall, and no tables. The aerial photo of 18 May 1964 shows no tables either.
+ * It is drawn from Widerøe's colour photos of 1960 and of 30 September 1964, and a photo from the street of 1959. The
+ * newest one counts where they differ: four pumps, a pink wall, and no tables. The aerial photo of 18 May 1964 shows no
+ * tables either.
  */
 import { createBuilder } from '../core/builder.js';
 import { canvasTexture, paint, standardMaterial } from '../core/materials.js';
@@ -83,6 +84,44 @@ function starPicture() {
   return standardMaterial({ map, roughness: 0.4 });
 }
 
+/** Where the small dark stars sit on the parapet, in metres along the low part. */
+const PARAPET_STARS = [-11.2, -6.5, -1.6, 1.6, 6.4, 11.3];
+
+/** The stars and the thin lines on the parapet, and the round sign that hangs out from the corner towards the west. */
+function adornParapet() {
+  const { build, width } = startHouse('HORTEN-067', 1);
+  const [dark, out] = [paint('#4f4a45', { roughness: 0.6 }), width / 2 + 0.02];
+  const star = new THREE.Shape(
+    Array.from({ length: 10 }, (_, i) => {
+      const [turn, r] = [(i * Math.PI) / 5 + Math.PI / 2, i % 2 ? 0.065 : 0.16];
+      return new THREE.Vector2(Math.cos(turn) * r, Math.sin(turn) * r);
+    }),
+  );
+  const pin = () => new THREE.ExtrudeGeometry(star, { depth: 0.03, bevelEnabled: false });
+  const high = TERRACE.floor + 0.5;
+  for (const X of PARAPET_STARS) build.add(pin(), dark, X, high, out);
+  build.add(pin(), dark, 12.9, high, 0, 0, Math.PI / 2);
+  build.add(pin(), dark, -12.9, high, 0, 0, -Math.PI / 2);
+  for (const Y of [3.16, 3.26, 3.36]) {
+    build.box(25.4, 0.025, 0.03, dark, 0, Y, out);
+    for (const e of [-1, 1]) build.box(0.03, 0.025, 6.8, dark, e * 12.92, Y, 0);
+  }
+  const [X, Y, Z] = [-13.75, 3.75, out + 0.25];
+  const rim = new THREE.CylinderGeometry(0.68, 0.68, 0.16, 32).rotateX(Math.PI / 2);
+  build.add(rim, dark, X, Y, Z);
+  for (const side of [-1, 1])
+    build.add(
+      new THREE.CircleGeometry(0.65, 32),
+      starPicture(),
+      X,
+      Y,
+      Z + side * 0.09,
+      0,
+      side < 0 ? Math.PI : 0,
+    );
+  for (const up of [-0.62, 0.62]) build.box(0.75, 0.05, 0.05, dark, X + 0.5, Y + up, Z);
+}
+
 /**
  * A petrol pump: a red case with a white head and a hose.
  *
@@ -146,6 +185,7 @@ function parkLorry() {
 /** Builds what the file of the house cannot tell. */
 export function buildBilhuset() {
   furnishTerrace();
+  adornParapet();
   buildPetrolStation();
   parkLorry();
 }

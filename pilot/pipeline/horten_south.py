@@ -90,11 +90,12 @@ def lay_setts(channels, canvas, beyond=()):
 def _houses_on(canvas):
     """Where the houses with files stand, with half a metre around them, from 0 to 1.
 
-    Halls that one can walk into from the yard are left out, so that no grass grows through their floors."""
+    Halls that one can walk into from the yard are left out, so that no grass grows through their floors, and so are
+    houses marked ``paved``, where the asphalt goes up to the walls."""
     outlines = []
     for file in sorted([*(DATA / "horten").glob("*.json"), *(DATA / "granly").glob("*.json")]):
         for x, y, angle, length, width, *_ in (building["box"] for building in read_json(file)["buildings"]
-                                               if not building.get("walkIn")):
+                                               if not (building.get("walkIn") or building.get("paved"))):
             if max(length, width) < STATUE:
                 continue  # the gravel goes up to the stone
             cos, sin = np.cos(angle), np.sin(angle)

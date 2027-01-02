@@ -3,27 +3,22 @@
   "title": "Kiosken ved småbåtbrygga i Horten",
   "facts": [
     "Gul kiosk med disk og flatt, hvitt tak",
-    "Utseendet er tegnet etter et postkort fra 1965"
+    "I 1954 sto kiosken på promenaden. I flyfotoet fra mai 1964 ligger det hvite taket ute ved brygga",
+    "Utseendet er tegnet etter et postkort fra Normann, og etter et fargebilde fra 1966"
   ],
   "sources": [
-    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
-    "Postkort fra Horten havn 1965 (Normann)"
+    "Loddrette flyfoto 14. juni 1954 og 18. mai 1964 (norgeibilder.no)",
+    "Postkort fra Horten havn (Normann)",
+    "Fargebilde av ferjehavna, 1966 (Normanns kunstforlag), gjengitt av «Horten før og nå»"
   ],
   "missing": [
-    "Hva kiosken het, og hvem som drev den"
+    "Hva kiosken het, og hvem som drev den",
+    "Om det var den samme kiosken som ble flyttet, eller en ny"
   ],
   "basis": "photo",
   "buildings": [
     {
-      "box": [
-        1897.4,
-        3354.2,
-        0.93,
-        3.9,
-        3,
-        2.35,
-        2.5
-      ],
+      "box": [1901.8, 3346.5, -0.65, 5.95, 2.75, 2.35, 2.5],
       "shape": "flat",
       "wall": "#e0b047",
       "roof": "#ecebe4",

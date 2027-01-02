@@ -1,0 +1,34 @@
+{
+  "id": "HORTEN-646",
+  "title": "Hydrofoilbrygga og «Øyfoil»",
+  "facts": [
+    "Brygga ble bygd i april 1964. Den ordinære ruta over fjorden begynte 1. mai, med «Øyfoil» og «Fjordfoil»",
+    "Ruta gikk mellom Oslo, Drøbak, Tofte, Holmestrand, Horten og Tønsberg. Om morgenen gikk en båt tidlig fra Horten, for dem som skulle med fly fra Fornebu",
+    "Båtene var av typen PT 20 fra Westermoen i Mandal. De tok 70 passasjerer og gikk i 34 knop, løftet opp av vannet på foiler",
+    "En billett fra Horten til Oslo kostet kr 20,50",
+    "I flyfotoet fra 18. mai 1964 er båten ute på fjorden. Her ligger den ved brygga, slik den gjorde på et fargefoto fra 30. september samme år"
+  ],
+  "sources": [
+    "Gjengangeren 16. og 18. april og 2. mai 1964 (nb.no)",
+    "Lokalhistoriewiki, «Hydrofoilbåter i Oslofjorden» (https://lokalhistoriewiki.no/wiki/Hydrofoilb%C3%A5ter_i_Oslofjorden)",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass og størrelse på brygga",
+    "Fargefoto fra lufta, 30. september 1964 (Widerøe 147213, Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/b88cf9d35801ae6ca22bada4a654a9fb): fargene og hvordan båten lå",
+    "Fotografi av båten ved brygga, trykt bilde fra 1960-årene. Ukjent fotograf",
+    "Fargebilde av ferjehavna, 1966 (Normanns kunstforlag), gjengitt av «Horten før og nå»"
+  ],
+  "missing": [
+    "Hvilken av de to båtene som er på bildene. Navnet på skiltet er antatt",
+    "Når båtene gikk fra Horten den dagen"
+  ],
+  "basis": "photo",
+  "buildings": [
+    {
+      "box": [1952.0, 3329.0, 2.5066, 20.7, 5, 3.4, 4.8],
+      "shape": "flat",
+      "wall": "#cf7a2c",
+      "roof": "#e9e9e2",
+      "base": 0.35,
+      "drawn": true
+    }
+  ]
+}

@@ -8,13 +8,14 @@ import { buildTrafficIslands } from './harbour-square.js';
 import { buildPromenade } from './horten-promenade.js';
 import { buildHortenQuays } from './horten-quay.js';
 import { buildHortenSheds } from './horten-sheds.js';
+import { moorHydrofoil } from './hydrofoil.js';
 
 /** Boats in the harbour of Horten: as in the list of Åsgårdstrand. Places are assumed. */
 const HORTEN_BOATS = [
   [1978.2, 3367.2, -37.5, 11.5, 0, 'cutter'],
-  [1923.4, 3331.6, -36, 9.5, 1, 'mast'],
-  [1912.4, 3339, -36, 6, 0, 'cabin'],
-  [1905.2, 3344.6, -40, 4.6, 1],
+  [1934.3, 3350.1, -36, 9.5, 1, 'mast'],
+  [1914.8, 3334.9, -36, 6, 0, 'cabin'],
+  [1909.5, 3338.8, -38, 4.6, 1],
   [1918.6, 3349.6, -30, 5, 2],
   [1925.5, 3351, -20, 4.4, 0],
   [1959.4, 3254.8, -17, 8.6, 5, 'cabin'],
@@ -30,6 +31,7 @@ export function buildFerryHarbours() {
   buildPromenade(parts);
   buildTrafficIslands(parts);
   launchBoats(HORTEN_BOATS);
+  moorHydrofoil();
   createBuilder(0, 0, 0, 0, parts).finish();
   buildEastShore();
 }
