@@ -1,0 +1,78 @@
+{
+  "id": "FALKENSTEN-176",
+  "title": "Hasselbakken, det firkantede huset",
+  "facts": ["Nesten kvadratisk hus i to etasjer med lyst tak. Garasjen ligger i enden av en lang mur"],
+  "sources": [
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står"
+  ],
+  "missing": ["Hvem som bodde der i 1964", "Når huset ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "buildings": [
+    {
+      "box": [262.7, 5180, -1.2, 12.4, 11.2, 4.8, 7.8],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#c9c7bf",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-0.5, 0, "white"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 1.2, 1.1, 1.35],
+          ["F", 0.5, 1.2, 1.1, 1.35],
+          ["D", 0.83, 0.4, 0.95, 2.05, "#5f6b62"],
+          ["F", 0.17, 3.9, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25],
+          ["F", 0.83, 3.9, 0.95, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.17, 1.2, 1.1, 1.35],
+          ["F", 0.83, 1.2, 1.1, 1.35],
+          ["F", 0.17, 3.9, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25],
+          ["F", 0.83, 3.9, 0.95, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.1, 1.35],
+          ["F", 0.7, 1.2, 1.1, 1.35],
+          ["F", 0.3, 3.9, 0.95, 1.25],
+          ["F", 0.7, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1.1, 1.35],
+          ["F", 0.72, 1.2, 1.1, 1.35],
+          ["F", 0.28, 3.9, 0.95, 1.25],
+          ["F", 0.72, 3.9, 0.95, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [253.3, 5193.6, -1.37, 7.4, 3.6, 2.3, 3],
+      "shape": "gable",
+      "wall": "#857a6c",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.35, 0.05, 2.3, 2.1, "#5f554c"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ]
+}
