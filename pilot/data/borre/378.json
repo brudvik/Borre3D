@@ -4,9 +4,11 @@
   "facts": [
     "Midt inne i skogen ligger en lysning med et gartneri. Drivhuset er over 40 meter langt, med fyrhuset på tvers i nordenden",
     "Norges handelskalender for 1964 har Bakke Gartneri på Mastebakke. Dette er det eneste store drivhuset her, så det må være det",
-    "Øst for drivhuset ligger hagebed, våningshuset og låven. Husene og fyrhuset står ennå, men drivhuset er borte"
+    "Øst for drivhuset ligger hagebed, våningshuset og låven. Husene og fyrhuset står ennå, men drivhuset er borte",
+    "Låven er rød, med teglstein på taket. Langs østsiden har den et skur med rustent blikktak"
   ],
   "sources": [
+    "Skråfoto fra fly av Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115435, i farger: den røde låven fra øst",
     "Loddrett flyfoto sommeren 1960, prosjekt Nøtterøy - Tjøme 1960 (©norgeibilder.no): plass, størrelse, drivhus og bed",
     "Kartverkets laserhøyder fra vår tid: høyden på husene som står ennå",
     "Norges handelskalender 1964, side 1261 og 1262 (Nasjonalbiblioteket): Bakke Gartneri, Mastebakke",
@@ -15,11 +17,11 @@
   "missing": [
     "Når gartneriet begynte og sluttet",
     "Hva de dyrket",
-    "Bilder fra siden. Vegger, vinduer, dører og farger er antatt",
+    "Bilder av våningshuset, fyrhuset og drivhuset fra siden. Vegger, vinduer og dører på dem er antatt",
     "Om drivhuset var ett bredt eller to smale ved siden av hverandre. Bildet viser to lyse rygger, så to er antatt"
   ],
   "basis": "map",
-  "colours": "Flyfotoet er svart-hvitt. Fargene er antatt",
+  "colours": "Fargene på låven er tatt fra et fargebilde fra 1963. Resten er antatt ut fra et svart-hvitt flyfoto",
   "buildings": [
     {
       "box": [-224.9, -1175.2, 1.45, 11.5, 9, 4, 6.4],
@@ -58,8 +60,8 @@
     {
       "box": [-236.2, -1207.6, 1.5, 17.5, 9.5, 3.6, 6.1],
       "shape": "gable",
-      "wall": "#8a3b33",
-      "roof": "#cfccc2",
+      "wall": "#96433e",
+      "roof": "#7d5650",
       "isOutbuilding": true,
       "isOld": true,
       "parts": {
@@ -74,7 +76,10 @@
             "out": 4.6,
             "high": 3.4,
             "low": 2.5,
-            "roof": "lean"
+            "roof": "lean",
+            "roofColour": "#a58d80",
+            "sheet": true,
+            "features": [["k", 0.33, 1.2, 0.8, 1.2, "#e6e2d6"]]
           }
         ]
       },
