@@ -1,0 +1,136 @@
+{
+  "id": "NYKIRKE-106",
+  "title": "Villaen med flaggstang på Guttulfsrød",
+  "facts": [
+    "Stor, hvit villa med avskåret gavl, to piper og lyst tak. Den lå fint til på en høyde mellom hovedveien og jernbanen",
+    "Flaggstangen sto midt i hagen. Uthuset nede ved veien har mørke vegger og hvitt tak"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1950 (Nasjonalbiblioteket, falt i det fri), nr. BK-4039",
+    "Skråfoto fra Widerøe, 17. september 1956 (Nasjonalbiblioteket, falt i det fri), nr. 104674",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når huset ble bygd",
+    "Veggene som ikke sees på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Nykirkeveien 180",
+  "property": "68/4",
+  "buildings": [
+    {
+      "box": [-2841.5, 3466.3, 0.28, 12.4, 9.2, 4.0, 8.4],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#a8a399",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [
+          [-1.5, 0, "brick"],
+          [2, 0, "brick"]
+        ],
+        "halfHip": 0.35,
+        "dormers": [
+          {
+            "at": -2,
+            "width": 2,
+            "sill": 4,
+            "eave": 6.1,
+            "ridge": 7.8,
+            "shape": "lean",
+            "features": [
+              ["F", 0.28, 0.3, 1, 1.2],
+              ["F", 0.72, 0.3, 1, 1.2]
+            ]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -2.5,
+            "to": 1.5,
+            "out": 2,
+            "high": 2.9,
+            "low": 2.4,
+            "roof": "lean",
+            "features": [["F", 0.5, 1, 1.8, 1.3]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 1.2, 0.95, 1.25],
+          ["F", 0.83, 1.2, 0.95, 1.25],
+          ["D", 0.5, 0.4, 0.95, 2.05, "#7a3a34"]
+        ],
+        "l-1": [
+          ["F", 0.17, 1.2, 0.95, 1.25],
+          ["F", 0.83, 1.2, 0.95, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 0.95, 1.25],
+          ["F", 0.7, 1.2, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 0.95, 1.25],
+          ["F", 0.72, 1.2, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-2862.7, 3456.5, -1.33, 13.5, 6.6, 2.8, 5],
+      "shape": "gable",
+      "wall": "#857a6c",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.35, 0.05, 2.3, 2.1, "#5f554c"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-2862.5, 3497.5, 0.28, 8, 3.4, 2.2, 2.8],
+      "shape": "lean",
+      "wall": "#857a6c",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.39, 0.05, 1, 2.05, "#5f554c"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[-2824, 3455, 13]]
+  }
+}
