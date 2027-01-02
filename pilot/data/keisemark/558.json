@@ -1,0 +1,95 @@
+{
+  "id": "KEISEMARK-558",
+  "title": "Rugdestien 1, hvitt hus",
+  "facts": [
+    "Hvitt hus med svart saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 13,0 x 6,0 m",
+    "Ved siden av sto et uthus eller en garasje"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002440: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Rugdestien 1",
+  "property": "133/1",
+  "buildings": [
+    {
+      "box": [39.7, 4736.1, 1.525, 13.0, 6.0, 3.2, 4.8],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#43434a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.4, 1.05, 1.35],
+          ["T", 0.5, 1.4, 1.05, 1.35],
+          ["T", 0.83, 1.4, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.4, 1.05, 1.35],
+          ["T", 0.5, 1.4, 1.05, 1.35],
+          ["T", 0.83, 1.4, 1.05, 1.35],
+          ["D", 0.67, 0.45, 0.95, 2.05]
+        ],
+        "g1": [],
+        "g-1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35]
+        ]
+      }
+    },
+    {
+      "box": [32.0, 4757.0, 0.0, 6.0, 4.0, 3.2, 5.08],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#8b8c88",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [["L", 0.5, 0.05, 2.3, 2.0]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 32.0, 4744.4, 3.8],
+      ["broadleaf", 46.0, 4732.4, 4.8],
+      ["fruit", 35.0, 4746.4, 3.9],
+      ["appleInBloom", 45.0, 4745.4, 3.2],
+      ["appleInBloom", 51.0, 4724.4, 4.4]
+    ],
+    "bushes": [
+      ["bush", 51.0, 4739.4, 1.6],
+      ["bush", 49.0, 4730.4, 1.2]
+    ]
+  },
+  "replaces": [
+    [40.0, 4738.0],
+    [32.0, 4757.0]
+  ]
+}
