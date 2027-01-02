@@ -1,0 +1,74 @@
+{
+  "id": "KEISEMARK-115",
+  "title": "Aschehougs gate 25, grått murhus",
+  "facts": [
+    "Grått murhus med rødt saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 14,5 x 11,2 m, og dagens laserhøyder gir et møne 7,3 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002427: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Aschehougs gate 25",
+  "property": "130/11",
+  "buildings": [
+    {
+      "box": [674.1, 4430.6, -0.171, 14.5, 11.2, 3.08, 7.28],
+      "shape": "gable",
+      "wall": "#8b8d8b",
+      "roof": "#9c4f42",
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "wallKind": 6
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.12, 1.4, 1.35, 1.15],
+          ["F", 0.38, 1.4, 1.35, 1.15],
+          ["F", 0.62, 1.4, 1.35, 1.15],
+          ["F", 0.88, 1.4, 1.35, 1.15],
+          ["D", 0.5, 0.45, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["F", 0.28, 1.4, 1.35, 1.15],
+          ["F", 0.72, 1.4, 1.35, 1.15]
+        ],
+        "g1": [
+          ["F", 0.28, 1.4, 1.35, 1.15],
+          ["F", 0.72, 1.4, 1.35, 1.15],
+          ["F", 0.5, 4.05, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.4, 1.35, 1.15],
+          ["F", 0.72, 1.4, 1.35, 1.15],
+          ["F", 0.28, 3.69, 0.95, 1.15],
+          ["F", 0.72, 3.69, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 683.4, 4422.9, 4.3],
+      ["appleInBloom", 677.4, 4438.9, 4.5],
+      ["appleInBloom", 664.4, 4438.9, 3.7],
+      ["fruit", 689.4, 4432.9, 4.3],
+      ["fruit", 693.4, 4424.9, 3.9],
+      ["fruit", 680.4, 4420.9, 3.4],
+      ["appleInBloom", 692.4, 4437.9, 3.6]
+    ]
+  },
+  "replaces": [[674.7, 4430.8]]
+}
