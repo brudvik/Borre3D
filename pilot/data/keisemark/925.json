@@ -1,0 +1,85 @@
+{
+  "id": "KEISEMARK-925",
+  "title": "Gamleveien 1, hvitt hus",
+  "facts": [
+    "Hvitt hus med grått saltak, slik fargefotoet fra 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 13,5 x 9,4 m",
+    "Huset er borte i dag, eller bygd om så mye at høyden ikke stemmer lenger"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002395. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og nordøst sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Gamleveien 1",
+  "property": "130/239",
+  "buildings": [
+    {
+      "box": [182.5, 4995.5, 0.86, 13.5, 9.4, 3.6, 7.0],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#8b8c88",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.82,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.67, 1.05, 1.35],
+          ["T", 0.5, 1.67, 1.05, 1.35],
+          ["T", 0.83, 1.67, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.12, 1.67, 1.05, 1.35],
+          ["T", 0.38, 1.67, 1.05, 1.35],
+          ["T", 0.62, 1.67, 1.05, 1.35],
+          ["T", 0.88, 1.67, 1.05, 1.35],
+          ["D", 0.5, 0.72, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.67, 1.05, 1.35],
+          ["T", 0.72, 1.67, 1.05, 1.35],
+          ["T", 0.28, 3.88, 0.95, 1.15],
+          ["T", 0.72, 3.88, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.5, 1.67, 1.05, 1.35],
+          ["T", 0.5, 4.32, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [192.4, 5004.8],
+          [192.9, 4999.8]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [193.0, 4998.3],
+          [193.9, 4989.4]
+        ],
+        "pickets",
+        0.9
+      ]
+    ]
+  },
+  "replaces": [[182.5, 4995.5]]
+}
