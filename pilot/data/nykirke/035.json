@@ -1,0 +1,123 @@
+{
+  "id": "NYKIRKE-035",
+  "title": "Landhandelen på Nykirke",
+  "facts": [
+    "Hvitt hus i to etasjer med to piper og lyst tak, og en lav butikk med flatt tak foran. Biler sto parkert på den store grusplassen",
+    "Et lavt tilbygg med skråtak lå mot nord, og en ledningsstolpe med trafo sto på hjørnet",
+    "Natt til 17. juni 1964 brøt tyver seg inn gjennom et vindu og tok tobakk og skjorter. Det samme hadde hendt i desember"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 3. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 141426",
+    "Skråfoto fra Widerøe (Nasjonalbiblioteket, falt i det fri), nr. BK-4501. Katalogen sier 1947, men ledningene over jernbanen viser at det er tatt etter 1957",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Adressebok for Vestfold 1964/65 (Nasjonalbiblioteket): Nykirke Landhandleri",
+    "Gjengangeren 17. juni 1964, side 1: innbruddet (Nasjonalbiblioteket)",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvordan butikken så ut på nært hold. Vinduene er lest av et skråfoto",
+    "Når huset ble bygd",
+    "Om huset ble ombygd eller skiftet ut etterpå. I dag ligger det en større butikk på tomta"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Skaaneveien 2",
+  "property": "100/33",
+  "buildings": [
+    {
+      "box": [-3856, 5005.2, 0.38, 14.6, 9.8, 5.3, 8.3],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#c9c7bf",
+      "isOld": true,
+      "parts": {
+        "chimneys": [
+          [-2.2, 0.2, "brick"],
+          [2.2, 0.2, "brick"]
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -7.3,
+            "to": 8.6,
+            "out": 3.6,
+            "high": 3.5,
+            "low": 3.3,
+            "roof": "flat",
+            "features": [
+              ["G", 0.13, 0.7, 2.4, 2],
+              ["G", 0.34, 0.7, 2.4, 2],
+              ["O", 0.53, 0.25, 1.9, 2.4],
+              ["G", 0.73, 0.7, 2.4, 2],
+              ["G", 0.91, 0.7, 1.9, 2]
+            ]
+          },
+          {
+            "face": "g",
+            "from": -4.9,
+            "to": -1.2,
+            "out": 1.4,
+            "high": 2.6,
+            "low": 2.2,
+            "roof": "lean"
+          }
+        ],
+        "boarded": true,
+        "plinth": 0.6,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.12, 3.9, 1.1, 1.3],
+          ["F", 0.38, 3.9, 1.1, 1.3],
+          ["F", 0.62, 3.9, 1.1, 1.3],
+          ["F", 0.86, 3.9, 1.1, 1.3]
+        ],
+        "l-1": [
+          ["F", 0.2, 3.9, 1.15, 1.25],
+          ["F", 0.5, 3.9, 1.15, 1.25],
+          ["F", 0.8, 3.9, 1.15, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 3.9, 1, 1.3],
+          ["F", 0.7, 3.9, 1, 1.3]
+        ],
+        "g-1": [
+          ["F", 0.3, 3.9, 1.0, 1.3],
+          ["F", 0.68, 3.9, 1.0, 1.3],
+          ["D", 0.5, 0.5, 0.95, 2.05, "#6a4a35"],
+          ["k", 0.5, 6.2, 0.8, 0.9],
+          ["F", 0.8, 1.2, 1, 1.3]
+        ]
+      }
+    },
+    {
+      "box": [-3864.6, 5014, -1.18, 7, 6.4, 2.5, 4.0],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.55, 0.05, 1, 2.05, "#8b8a84"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "cars": [
+      [-3838.5, 4987.5, "car", "#8fa6b5", 23],
+      [-3848.5, 4990.5, "car", "#33373b", 20]
+    ]
+  }
+}
