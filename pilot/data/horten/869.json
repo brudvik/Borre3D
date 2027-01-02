@@ -1,0 +1,91 @@
+{
+  "id": "HORTEN-869",
+  "title": "Ferjegata 8B, hvitt hus",
+  "facts": [
+    "Hvitt hus med grått saltak, slik fargefotoet fra 1960 viser",
+    "På fotoet sees ark",
+    "Målt i flyfotoet fra 1964 er huset omtrent 11,2 x 9,5 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002525. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Ferjegata 8B",
+  "property": "125/172",
+  "buildings": [
+    {
+      "box": [1621.6, 3333.6, -0.024, 11.2, 9.5, 3.9, 7.04],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#8b8c88",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.96,
+        "wings": [
+          {
+            "from": -1.5,
+            "to": 1.5,
+            "out": 0.06,
+            "eave": 4.15,
+            "ridge": 5.75,
+            "shape": "gable",
+            "features": [["T", 0.5, 3.0, 0.95, 1.2]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.81, 1.05, 1.35],
+          ["T", 0.5, 1.81, 1.05, 1.35],
+          ["T", 0.83, 1.81, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.81, 1.05, 1.35],
+          ["T", 0.5, 1.81, 1.05, 1.35],
+          ["T", 0.83, 1.81, 1.05, 1.35],
+          ["D", 0.67, 0.86, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.81, 1.05, 1.35],
+          ["T", 0.72, 1.81, 1.05, 1.35],
+          ["T", 0.5, 4.46, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.81, 1.05, 1.35],
+          ["T", 0.72, 1.81, 1.05, 1.35],
+          ["T", 0.28, 4.07, 0.95, 1.15],
+          ["T", 0.72, 4.07, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1613.9, 3342.9, 4.5],
+      ["broadleaf", 1630.9, 3336.9, 4.1],
+      ["fruit", 1614.9, 3348.9, 3.8],
+      ["fruit", 1630.9, 3342.9, 4.3],
+      ["fruit", 1627.9, 3350.9, 4.3],
+      ["appleInBloom", 1627.9, 3340.9, 3.6],
+      ["fruit", 1629.9, 3347.9, 4.1]
+    ]
+  },
+  "replaces": [
+    [1621.8, 3334.5],
+    [1618.8, 3345.8]
+  ]
+}
