@@ -1,0 +1,105 @@
+{
+  "id": "HORTEN-657",
+  "title": "Annie Skaus vei 14, kremhvitt hus",
+  "facts": [
+    "Kremhvitt hus med lysegrått halvvalmet tak, slik fargefotoet fra 1960 viser",
+    "På fotoet sees ark",
+    "Målt i flyfotoet fra 1964 er huset omtrent 14,0 x 9,0 m, og dagens laserhøyder gir et møne 4,8 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002551. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og øst sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Hekken mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Annie Skaus vei 14",
+  "property": "28/18",
+  "buildings": [
+    {
+      "box": [713.4, 2398.0, 0.163, 14.0, 9.0, 3.52, 4.76],
+      "shape": "gable",
+      "wall": "#e6dfc8",
+      "roof": "#b9b8b0",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.78,
+        "wings": [
+          {
+            "from": 1.2,
+            "to": 7.2,
+            "out": 0.06,
+            "eave": 3.77,
+            "ridge": 4.61,
+            "shape": "gable",
+            "features": [["T", 0.5, 2.62, 0.95, 1.2]]
+          }
+        ],
+        "halfHip": 0.4,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.63, 1.05, 1.35],
+          ["T", 0.5, 1.63, 1.05, 1.35],
+          ["T", 0.83, 1.63, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.12, 1.63, 1.05, 1.35],
+          ["T", 0.38, 1.63, 1.05, 1.35],
+          ["T", 0.62, 1.63, 1.05, 1.35],
+          ["T", 0.88, 1.63, 1.05, 1.35],
+          ["D", 0.5, 0.68, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.63, 1.05, 1.35],
+          ["T", 0.72, 1.63, 1.05, 1.35]
+        ],
+        "g-1": [["T", 0.5, 1.63, 1.05, 1.35]]
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [725.1, 2398.7],
+          [719.6, 2405.2]
+        ],
+        1.1,
+        0.7
+      ],
+      [
+        [
+          [718.3, 2406.7],
+          [714.8, 2410.9]
+        ],
+        1.1,
+        0.7
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 723.7, 2393.3, 3.7],
+      ["fruit", 713.7, 2407.3, 3.9],
+      ["fruit", 725.7, 2390.3, 3.1],
+      ["appleInBloom", 721.7, 2390.3, 3.7],
+      ["appleInBloom", 728.7, 2408.3, 3.5]
+    ],
+    "bushes": [
+      ["bush", 732.7, 2392.3, 1.1],
+      ["bush", 732.7, 2402.3, 1.5]
+    ]
+  },
+  "replaces": [[716.0, 2398.5]]
+}
