@@ -1,0 +1,97 @@
+{
+  "id": "SEMB-013",
+  "title": "Lite bruk i skogkanten mellom Semb og Tveten",
+  "facts": [
+    "Et hus og to uthus lå i en klynge ved skogkanten, med et jorde mot nord. De sees ovenfra i flyfotoet fra 1964",
+    "Huset er omtrent 14,7 x 8,4 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står"
+  ],
+  "missing": [
+    "Hva stedet het, og hvem som bodde der",
+    "Om det store huset var bolig eller låve",
+    "Vegger, vinduer, dører, farger og høyder. Bare takene sees på flyfotoet"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "buildings": [
+    {
+      "box": [39.4, 2186.1, 1.4, 14.7, 8.4, 3.06, 6.51],
+      "shape": "gable",
+      "wall": "#8c3a33",
+      "roof": "#b9b8b0",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.4, 1.05, 1.35],
+          ["T", 0.5, 1.4, 1.05, 1.35],
+          ["T", 0.83, 1.4, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.4, 1.05, 1.35],
+          ["T", 0.5, 1.4, 1.05, 1.35],
+          ["T", 0.83, 1.4, 1.05, 1.35]
+        ],
+        "g1": [
+          ["T", 0.5, 1.4, 1.05, 1.35],
+          ["T", 0.5, 3.81, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.5, 1.4, 1.05, 1.35],
+          ["T", 0.5, 3.81, 0.95, 1.15]
+        ]
+      }
+    },
+    {
+      "box": [65.7, 2187.8, -0.3, 8.2, 6.5, 2.5, 4.0],
+      "shape": "gable",
+      "wall": "#8c3a33",
+      "roof": "#b9b8b0",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [["D", 0.5, 0.05, 0.9, 1.85]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [81.0, 2173.0, -0.5, 8.0, 6.0, 2.4, 3.8],
+      "shape": "gable",
+      "wall": "#8c3a33",
+      "roof": "#b9b8b0",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [["D", 0.5, 0.05, 0.9, 1.85]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "replaces": [
+    [39.4, 2186.1],
+    [65.7, 2187.8],
+    [81.0, 2173.0]
+  ]
+}
