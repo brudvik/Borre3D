@@ -4,7 +4,8 @@
   "facts": [
     "To etasjes hvitt hus med brungrått valmet tak, slik fargefotoet fra 1960 viser",
     "En liten garasje står bak huset, og ved siden av lå det rader av noe lyst, kanskje drivbenker",
-    "På fotoet sees utbygg med altan på taket"
+    "På fotoet sees utbygg med altan på taket",
+    "Frukttrærne i hagen er plassert etter fargefotoet, der mange av dem blomstrer"
   ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
@@ -99,6 +100,18 @@
       [660.5, 2075.5],
       [633.5, 2098.5],
       [633.5, 2088.5]
+    ],
+    "trees": [
+      ["appleInBloom", 644.1, 2074.2, 5.0],
+      ["appleInBloom", 651.0, 2078.5, 5.0],
+      ["appleInBloom", 661.7, 2075.6, 4.5],
+      ["appleInBloom", 668.1, 2076.6, 4.5],
+      ["fruit", 650.0, 2073.5, 3.5],
+      ["birch", 637.6, 2097.1, 9.0],
+      ["birch", 641.4, 2100.3, 9.0],
+      ["birch", 640.3, 2108.6, 9.0],
+      ["fruit", 630.7, 2093.2, 3.0],
+      ["fruit", 654.9, 2092.2, 3.0]
     ]
   },
   "replaces": [[663.6, 2081.3]]
