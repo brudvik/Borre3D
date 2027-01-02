@@ -1,0 +1,40 @@
+{
+  "id": "HORTEN-787",
+  "title": "Uthus ved Blix gate 2B",
+  "facts": [
+    "Uthus som sees ovenfra i flyfotoet fra 1964",
+    "Det er omtrent 5,5 x 6,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse og tak"
+  ],
+  "missing": [
+    "Hvem som eide det, og hva det ble brukt til",
+    "Vegger, dører, farger og høyder er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt",
+  "buildings": [
+    {
+      "box": [599.7, 2155.8, 2.259, 5.5, 6.0, 2.11, 4.27],
+      "shape": "gable",
+      "wall": "#8c3a33",
+      "roof": "#8b8c88",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [["L", 0.5, 0.05, 2.3, 2.0]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {},
+  "replaces": [[598.3, 2154.2]]
+}
