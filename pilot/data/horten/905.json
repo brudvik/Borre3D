@@ -1,0 +1,86 @@
+{
+  "id": "HORTEN-905",
+  "title": "Hvitt hus ved Framveien 18",
+  "facts": [
+    "Hvitt hus med brunt saltak, slik fargefotoet fra 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 8,5 x 5,5 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002579. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [508.0, 2458.2, -0.068, 8.5, 5.5, 3.3, 5.61],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35],
+          ["D", 0.5, 0.45, 0.95, 2.05]
+        ],
+        "g1": [["T", 0.5, 1.4, 1.05, 1.35]],
+        "g-1": [
+          ["T", 0.5, 1.4, 1.05, 1.35],
+          ["T", 0.5, 3.42, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [501.7, 2465.1],
+          [503.7, 2465.1]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [505.2, 2465.1],
+          [517.2, 2465.2]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["fruit", 517.3, 2474.5, 3.7],
+      ["fruit", 508.3, 2475.5, 4.1],
+      ["fruit", 519.3, 2458.5, 3.8],
+      ["appleInBloom", 518.3, 2454.5, 3.5]
+    ],
+    "bushes": [
+      ["bush", 527.3, 2463.5, 1.5],
+      ["bush", 518.3, 2462.5, 1.2],
+      ["bush", 526.3, 2459.5, 1.8]
+    ]
+  },
+  "replaces": [[508.1, 2449.1]]
+}
