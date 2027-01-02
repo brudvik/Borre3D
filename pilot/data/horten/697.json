@@ -1,0 +1,63 @@
+{
+  "id": "HORTEN-697",
+  "title": "Ny garasje ved Arne Beckers gate 30",
+  "from": "1964-05-18",
+  "facts": [
+    "Da Widerøe fotograferte i 1960, var det ikke noe hus her. I flyfotoet fra 18. mai 1964 står huset ferdig",
+    "Målt i flyfotoet fra 1964 er huset omtrent 13,2 x 5,0 m, og dagens laserhøyder gir et møne 3,2 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002546. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: tomta før huset kom",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står"
+  ],
+  "missing": [
+    "Hvem som holdt til her",
+    "Akkurat når huset ble bygd. Datoen på kortet er dagen for flyfotoet, som er det første som viser det",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "buildings": [
+    {
+      "box": [987.3, 2851.7, -0.696, 13.2, 5.0, 2.34, 3.17],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#8b8c88",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 0.94, 1.05, 1.35],
+          ["T", 0.38, 0.94, 1.05, 1.35],
+          ["T", 0.62, 0.94, 1.05, 1.35],
+          ["T", 0.88, 0.94, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.12, 0.94, 1.05, 1.35],
+          ["T", 0.38, 0.94, 1.05, 1.35],
+          ["T", 0.62, 0.94, 1.05, 1.35],
+          ["T", 0.88, 0.94, 1.05, 1.35],
+          ["D", 0.5, 0.45, 0.95, 2.05]
+        ],
+        "g1": [["T", 0.5, 1.4, 1.05, 1.35]],
+        "g-1": [["T", 0.5, 1.4, 1.05, 1.35]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [["broadleaf", 999.6, 2843.0, 5.1]],
+    "bushes": [
+      ["bush", 978.6, 2861.0, 1.4],
+      ["bush", 996.6, 2849.0, 1.6]
+    ]
+  },
+  "replaces": [[986.2, 2853.5]]
+}
