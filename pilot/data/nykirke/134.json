@@ -1,0 +1,72 @@
+{
+  "id": "NYKIRKE-134",
+  "title": "Den midtre villaen ved Skåne",
+  "facts": [
+    "Hvitt hus i halvannen etasje med tverrgavl og veranda mot vest. Gavlen hadde tre vinduer i 1955"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 26. juni 1955 (Nasjonalbiblioteket, falt i det fri), nr. 085032",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når huset ble bygd",
+    "Veggene som ikke sees på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Nordre Skånevei 5",
+  "property": "106/7",
+  "buildings": [
+    {
+      "box": [-3173.5, 5598.6, 0.26, 12, 10, 3.7, 7.6],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#a8a399",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-1.0, 0, "brick"]],
+        "wings": [
+          {
+            "from": -5.6,
+            "to": -1.4,
+            "out": 1.4,
+            "eave": 3.7,
+            "ridge": 7,
+            "features": [
+              ["F", 0.3, 1.2, 1, 1.4],
+              ["F", 0.7, 1.2, 1, 1.4],
+              ["F", 0.5, 4.2, 1.15, 1.25]
+            ]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 1.2, 1, 1.3],
+          ["F", 0.5, 1.2, 1, 1.3],
+          ["D", 0.83, 0.4, 0.95, 2.05, "#5f6b62"]
+        ],
+        "l-1": [
+          ["F", 0.17, 1.2, 1, 1.3],
+          ["F", 0.83, 1.2, 1, 1.3]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1, 1.3],
+          ["F", 0.7, 1.2, 1, 1.3],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1, 1.3],
+          ["F", 0.72, 1.2, 1, 1.3],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    }
+  ]
+}
