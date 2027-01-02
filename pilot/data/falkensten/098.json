@@ -1,0 +1,88 @@
+{
+  "id": "FALKENSTEN-098",
+  "title": "Det røde huset ved sivet",
+  "facts": [
+    "Rødt hus i to etasjer med rødt valmtak og lange vindusrekker. Det ligger bare noen meter fra sivkanten",
+    "Frukttrær fylte hele hagen, og en allé går opp til Løvøyveien"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115407",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står"
+  ],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når huset ble bygd",
+    "Veggene som ikke sees på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [-594.5, 6892.5, 0.25, 14.4, 11.4, 5.2, 7.6],
+      "shape": "hip",
+      "wall": "#8a3a34",
+      "roof": "#b5654e",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.12, 1.2, 1.1, 1.35],
+          ["F", 0.38, 1.2, 1.1, 1.35],
+          ["F", 0.62, 1.2, 1.1, 1.35],
+          ["D", 0.88, 0.4, 0.95, 2.05, "#8a5a3a"],
+          ["F", 0.12, 3.9, 0.95, 1.25],
+          ["F", 0.38, 3.9, 0.95, 1.25],
+          ["F", 0.62, 3.9, 0.95, 1.25],
+          ["F", 0.88, 3.9, 0.95, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.12, 1.2, 1.1, 1.35],
+          ["F", 0.62, 1.2, 1.1, 1.35],
+          ["F", 0.12, 3.9, 0.95, 1.25],
+          ["F", 0.38, 3.9, 0.95, 1.25],
+          ["F", 0.62, 3.9, 0.95, 1.25],
+          ["F", 0.88, 3.9, 0.95, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.1, 1.35],
+          ["F", 0.7, 1.2, 1.1, 1.35],
+          ["F", 0.3, 3.9, 0.95, 1.25],
+          ["F", 0.7, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1.1, 1.35],
+          ["F", 0.72, 1.2, 1.1, 1.35],
+          ["F", 0.28, 3.9, 0.95, 1.25],
+          ["F", 0.72, 3.9, 0.95, 1.25]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[-571, 6918, 14]],
+    "trees": [
+      ["fruit", -636, 6935, 4],
+      ["fruit", -636, 6926, 4],
+      ["fruit", -636, 6917, 4],
+      ["fruit", -636, 6908, 4],
+      ["fruit", -627, 6935, 4],
+      ["fruit", -627, 6926, 4],
+      ["fruit", -627, 6917, 4],
+      ["fruit", -627, 6908, 4],
+      ["fruit", -618, 6935, 4],
+      ["fruit", -618, 6926, 4],
+      ["fruit", -618, 6917, 4],
+      ["fruit", -618, 6908, 4],
+      ["fruit", -609, 6935, 4],
+      ["fruit", -609, 6926, 4],
+      ["fruit", -609, 6917, 4],
+      ["fruit", -609, 6908, 4]
+    ]
+  }
+}
