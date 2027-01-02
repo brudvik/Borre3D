@@ -1,0 +1,72 @@
+{
+  "id": "KEISEMARK-146",
+  "title": "Beverstien 14, hus",
+  "facts": [
+    "Huset sees ovenfra i flyfotoet fra 1964, med middels mørkt saltak",
+    "Målt i flyfotoet fra 1964 er huset omtrent 15,2 x 7,8 m, og dagens laserhøyder gir et møne 3,5 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Beverstien 14",
+  "property": "131/103",
+  "buildings": [
+    {
+      "box": [56.4, 4205.3, -0.275, 15.2, 7.8, 2.45, 3.55],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#a5594a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1.05, 1.05, 1.35],
+          ["T", 0.38, 1.05, 1.05, 1.35],
+          ["T", 0.62, 1.05, 1.05, 1.35],
+          ["T", 0.88, 1.05, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.12, 1.05, 1.05, 1.35],
+          ["T", 0.38, 1.05, 1.05, 1.35],
+          ["T", 0.62, 1.05, 1.05, 1.35],
+          ["T", 0.88, 1.05, 1.05, 1.35],
+          ["D", 0.5, 0.45, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 43.7, 4216.6, 3.1],
+      ["appleInBloom", 67.7, 4201.6, 4.3],
+      ["appleInBloom", 57.7, 4221.6, 4.0],
+      ["fruit", 48.7, 4220.6, 3.7],
+      ["fruit", 54.7, 4223.6, 3.4]
+    ]
+  },
+  "replaces": [[56.5, 4204.5]]
+}
