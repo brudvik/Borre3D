@@ -1,0 +1,92 @@
+{
+  "id": "NYKIRKE-135",
+  "title": "Den søndre villaen ved Skåne",
+  "facts": ["Høyt, hvitt hus med valmet tak og kvister, sørligst av de tre husene i skogkanten"],
+  "sources": [
+    "Skråfoto fra Widerøe, 26. juni 1955 (Nasjonalbiblioteket, falt i det fri), nr. 085032",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når huset ble bygd",
+    "Veggene som ikke sees på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Nordre Skånevei 3",
+  "property": "106/8",
+  "buildings": [
+    {
+      "box": [-3164, 5575.5, -1.43, 11.4, 11, 4.6, 8.6],
+      "shape": "hip",
+      "wall": "#eceae2",
+      "roof": "#a8a399",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0.7, 0, "white"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 1.2, 0.95, 1.25],
+          ["F", 0.83, 1.2, 0.95, 1.25],
+          ["D", 0.5, 0.4, 0.95, 2.05, "#7a3a34"],
+          ["F", 0.17, 3.9, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25],
+          ["F", 0.83, 3.9, 0.95, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.17, 1.2, 0.95, 1.25],
+          ["F", 0.83, 1.2, 0.95, 1.25],
+          ["F", 0.17, 3.9, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25],
+          ["F", 0.83, 3.9, 0.95, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 0.95, 1.25],
+          ["F", 0.7, 1.2, 0.95, 1.25],
+          ["F", 0.3, 3.9, 0.95, 1.25],
+          ["F", 0.7, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 0.95, 1.25],
+          ["F", 0.72, 1.2, 0.95, 1.25],
+          ["F", 0.28, 3.9, 0.95, 1.25],
+          ["F", 0.72, 3.9, 0.95, 1.25]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", -3188.0, 5558.0, 3.6],
+      ["fruit", -3186.5, 5549.0, 3.6],
+      ["fruit", -3185.0, 5540.0, 3.6],
+      ["fruit", -3183.5, 5531.0, 3.6],
+      ["fruit", -3183.0, 5554.6, 3.6],
+      ["fruit", -3181.5, 5545.6, 3.6],
+      ["fruit", -3180.0, 5536.6, 3.6],
+      ["fruit", -3178.5, 5527.6, 3.6],
+      ["fruit", -3178.0, 5551.2, 3.6],
+      ["fruit", -3176.5, 5542.2, 3.6],
+      ["fruit", -3175.0, 5533.2, 3.6],
+      ["fruit", -3173.5, 5524.2, 3.6],
+      ["fruit", -3173.0, 5547.8, 3.6],
+      ["fruit", -3171.5, 5538.8, 3.6],
+      ["fruit", -3170.0, 5529.8, 3.6],
+      ["fruit", -3168.5, 5520.8, 3.6],
+      ["fruit", -3168.0, 5544.4, 3.6],
+      ["fruit", -3166.5, 5535.4, 3.6],
+      ["fruit", -3165.0, 5526.4, 3.6],
+      ["fruit", -3163.5, 5517.4, 3.6],
+      ["fruit", -3163.0, 5541.0, 3.6],
+      ["fruit", -3161.5, 5532.0, 3.6],
+      ["fruit", -3160.0, 5523.0, 3.6],
+      ["fruit", -3158.5, 5514.0, 3.6]
+    ]
+  }
+}
