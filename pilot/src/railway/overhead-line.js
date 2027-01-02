@@ -7,6 +7,7 @@ import { addMesh, mergeGeometries, obstacles } from '../core/meshes.js';
 import { scene } from '../core/stage.js';
 import { groundHeight, insideDetailed } from '../core/terrain.js';
 import { LEVEL_CROSSINGS, besideCrossingRoad } from './crossings.js';
+import { raiseWirePortal, hangFromPortal, placesOfMasts } from './portals.js';
 
 /** Height of the contact wire above the rails in metres. */
 export const WIRE_HEIGHT = 5.6;
@@ -177,17 +178,23 @@ export function buildOverheadLine(track, first, spacing, end = track.length) {
   const sideOf = mastSides(track);
   const lowered = bridges.map(({ at }) => track.distanceAt(...at));
   const places = lowered.map((s) => ({ s, isBridge: true }));
-  for (let s = first - Math.floor(first / spacing) * spacing; s < end; s += spacing)
+  for (const { s, isPortal } of placesOfMasts(track, first, spacing, end))
     if (lowered.every((bridge) => Math.abs(bridge - s) > 14))
-      places.push({ s: besideRoads(track, s, sideOf(s) * MAST_DISTANCE) });
+      places.push({ s: isPortal ? s : besideRoads(track, s, sideOf(s) * MAST_DISTANCE), isPortal });
   places.sort((a, b) => a.s - b.s);
-  const supports = places.map(({ s, isBridge }, i) => {
+  const supports = places.map(({ s, isBridge, isPortal }, i) => {
     const [x, y, z, r] = track.at(s),
       T = z + 0.375,
       side = sideOf(s),
       W = (v, h) => vec3(x - Math.sin(r) * v * side, h, -(y + Math.cos(r) * v * side)),
       v = MAST_DISTANCE;
     if (isBridge) return UNDER_BRIDGE.map((height) => W(0, T + height));
+    if (isPortal) {
+      const wires = [W(0, T + WIRE_HEIGHT), W(0, T + CARRIER_HEIGHT)];
+      raiseWirePortal(track, s, { addRod, iron });
+      hangFromPortal(wires, { addRod, iron, insulator });
+      return wires;
+    }
     const foot = groundHeight(x - Math.sin(r) * v * side, y + Math.cos(r) * v * side);
     const mast = new THREE.CylinderGeometry(0.115, 0.16, T + 7.9 - foot + 0.3, 8).toNonIndexed();
     mast.translate(...W(v, (T + 7.9 + foot - 0.3) / 2).toArray());
@@ -219,20 +226,23 @@ export function wireBeside(siding, track, first, spacing) {
   const { iron, insulator } = lineMaterials;
   const sideOf = mastSides(track);
   let last = null;
-  for (let s = first; s < track.length; s += spacing) {
+  for (const { s, isPortal } of placesOfMasts(track, first, spacing, track.length)) {
     const [x, y, z, r] = track.at(s);
     const beside = MAST_DISTANCE * sideOf(s);
     const mast = [x - Math.sin(r) * beside, y + Math.cos(r) * beside];
     const [east, north, level] = siding.at(siding.distanceAt(...mast));
-    const reach = beside > 0 ? 3.7 : MAST_DISTANCE + 5.6;
-    if (Math.hypot(east - mast[0], north - mast[1]) > reach || Math.hypot(east - x, north - y) < 0.3)
-      continue;
+    const reach = isPortal ? 11 : beside > 0 ? 3.7 : MAST_DISTANCE + 5.6;
+    if (Math.hypot(east - mast[0], north - mast[1]) > reach) continue;
+    if (Math.hypot(east - x, north - y) < 0.3) continue;
     const wires = [WIRE_HEIGHT, CARRIER_HEIGHT].map((height) => vec3(east, level + 0.375 + height, -north));
-    const foot = (height) => vec3(mast[0], z + 0.375 + height, -mast[1]);
-    addRod(foot(7.1), wires[1], 0.022, iron);
-    addRod(foot(5.35), wires[1], 0.03, iron);
-    addRod(foot(5.35), wires[0].clone().add(vec3(0, 0.12, 0)), 0.022, iron);
-    addRod(foot(7.1), foot(7.1).lerp(wires[1], 0.2), 0.065, insulator);
+    if (isPortal) hangFromPortal(wires, { addRod, iron, insulator });
+    else {
+      const foot = (height) => vec3(mast[0], z + 0.375 + height, -mast[1]);
+      addRod(foot(7.1), wires[1], 0.022, iron);
+      addRod(foot(5.35), wires[1], 0.03, iron);
+      addRod(foot(5.35), wires[0].clone().add(vec3(0, 0.12, 0)), 0.022, iron);
+      addRod(foot(7.1), foot(7.1).lerp(wires[1], 0.2), 0.065, insulator);
+    }
     if (last) hangWires(last, wires);
     last = wires;
   }

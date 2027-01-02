@@ -21,6 +21,7 @@ import { buildBridges } from './bridges.js';
 import { buildDepartureBoards } from './departure-board.js';
 import { buildHalts } from './halts.js';
 import { buildHortenYard, YARD_START } from './horten-yard.js';
+import { buildNykirkeStation } from './nykirke-station.js';
 import { VALLEY_CROSSINGS } from './crossings.js';
 import { buildLevelCrossing, layPlanks } from './level-crossing.js';
 import { buildMainLineTrain } from './main-line-train.js';
@@ -113,6 +114,7 @@ export function buildRailway() {
   buildBridges();
   buildHalts();
   buildAdalStation();
+  buildNykirkeStation();
   for (const { at, width } of VALLEY_CROSSINGS) {
     const [track, s] = trackAt([MAIN_LINE, ADAL_LOOP, RAILWAY, NORTH_LINE, NYKIRKE_LOOP, NYKIRKE_GOODS], at);
     layPlanks(s, width, track);

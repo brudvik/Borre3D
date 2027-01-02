@@ -20,11 +20,12 @@ export const mainLineTrain = { journey: null, places: [], vehicles: [], signal: 
 
 /**
  * Where the middle of the train stops, metres east and north, and the least time it stands there in seconds. That all
- * trains that stop at Skoppum also stop at Adal, is assumed.
+ * trains that stop at Skoppum also stop at Adal and Nykirke, is assumed.
  */
 const MAIN_LINE_STOPS = [
   { name: 'Skoppum', at: [-2613.5, 1186], least: 45 },
   { name: 'Adal', at: [-2959.7, -2175.5], least: 25 },
+  { name: 'Nykirke', at: [-3917, 5008.6], least: 25 },
 ];
 
 /** The train comes this long before it leaves Skoppum, and waits no longer than the second number, in seconds. */

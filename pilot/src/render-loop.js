@@ -41,6 +41,7 @@ import { updateSchoolCutter } from './boats/school-cutter.js';
 import { updateBus } from './bus/moving-bus.js';
 import { updateBusDoor } from './bus/bus-riding.js';
 import { updateMainLineTrain } from './railway/main-line-train.js';
+import { updateNykirkeCrossing } from './railway/nykirke-station.js';
 import { updateTrain } from './railway/moving-train.js';
 import { updateDoors } from './railway/riding.js';
 import { updateAmbience } from './sound/ambience.js';
@@ -99,6 +100,7 @@ export function renderFrame(now) {
   // the train and the bus move first, so that those who ride along keep their place in them
   updateTrain(dt);
   updateMainLineTrain(dt);
+  updateNykirkeCrossing(dt);
   updateBus(dt);
   updateFerry(dt);
   updateSchoolCutter(dt);
