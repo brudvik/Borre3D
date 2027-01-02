@@ -102,8 +102,11 @@ function buildWaitingRoom(parts) {
     board.userData.isGlass = 1;
     return [new THREE.PlaneGeometry(wide, wide * 0.094), board];
   };
-  build.add(...sign('A/S ALPHA   FERGEN MOSS – HORTEN', 5.4), 0.9, 2.45, -b - 0.06, 0, Math.PI);
-  build.add(...sign('VENTESAL   BILLETTER', 4), 0.9, 2.45, b + 0.06);
+  // the boards stand on the edge of the roof, since it would hide them from those who come close
+  build.box(5.44, 0.52, 0.05, whitePaint, 0.9, 2.44, -b - 1.3);
+  build.box(4.04, 0.4, 0.05, whitePaint, 0.9, 2.44, b + 1.3);
+  build.add(...sign('A/S ALPHA   FERGEN MOSS – HORTEN', 5.4), 0.9, 2.7, -b - 1.33, 0, Math.PI);
+  build.add(...sign('VENTESAL   BILLETTER', 4), 0.9, 2.64, b + 1.33);
   build.obstruct(0, 0, a + 0.25, b + 0.25);
 }
 
