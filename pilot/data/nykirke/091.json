@@ -1,0 +1,82 @@
+{
+  "id": "NYKIRKE-091",
+  "title": "Hvitt hus ved krysset",
+  "facts": [
+    "Hvitt hus med lyst tak ved krysset mellom Sletterødveien og Villaveien. Et lite skur står nedenfor"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når huset ble bygd. Det kom etter 1955",
+    "Vegger, vinduer og farger. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Villaveien 13",
+  "property": "73/42",
+  "buildings": [
+    {
+      "box": [-4110.4, 4829.3, 1.32, 13, 10, 3.6, 5.8],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#c9c7bf",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-0.5, 0, "white"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 1.2, 1.5, 1.2],
+          ["F", 0.83, 1.2, 1.5, 1.2],
+          ["D", 0.5, 0.4, 0.95, 2.05, "#5f6b62"]
+        ],
+        "l-1": [
+          ["F", 0.17, 1.2, 1.5, 1.2],
+          ["F", 0.83, 1.2, 1.5, 1.2]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.5, 1.2],
+          ["F", 0.7, 1.2, 1.5, 1.2]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1.5, 1.2],
+          ["F", 0.72, 1.2, 1.5, 1.2]
+        ]
+      }
+    },
+    {
+      "box": [-4125, 4823.6, -0.3, 5, 3.4, 2.1, 2.7],
+      "shape": "lean",
+      "wall": "#857a6c",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["D", 0.42, 0.05, 1, 2.05, "#5f554c"]],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "site": {
+      "heaps": [
+        [-4160, 4770, -0.5, 9, 5, 1.3],
+        [-4148, 4760, 0.4, 7, 4, 1],
+        [-4155, 4787, 0.9, 11, 4, 1.1]
+      ]
+    }
+  }
+}
