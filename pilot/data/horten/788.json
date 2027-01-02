@@ -1,0 +1,89 @@
+{
+  "id": "HORTEN-788",
+  "title": "Blix gate 3, gult uthus",
+  "facts": [
+    "Gult uthus med lysegrått flatt tak, slik fargefotoet fra 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 14,2 x 6,2 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002552. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som holdt til her",
+    "Når huset ble bygd",
+    "Veggene mot nordvest, nordøst og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Hekken mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Blix gate 3",
+  "property": "28/116",
+  "buildings": [
+    {
+      "box": [612.0, 2185.6, 0.658, 14.2, 6.2, 3.5, 3.5],
+      "shape": "flat",
+      "wall": "#d9b65c",
+      "roof": "#b9b8b0",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.78,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [["T", 0.5, 1.62, 1.05, 1.35]],
+        "l-1": [
+          ["T", 0.12, 1.62, 1.05, 1.35],
+          ["T", 0.38, 1.62, 1.05, 1.35],
+          ["T", 0.62, 1.62, 1.05, 1.35],
+          ["T", 0.88, 1.62, 1.05, 1.35],
+          ["D", 0.5, 0.68, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.62, 1.05, 1.35],
+          ["T", 0.72, 1.62, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.62, 1.05, 1.35],
+          ["T", 0.72, 1.62, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [608.9, 2169.1],
+          [601.2, 2179.0]
+        ],
+        1.1,
+        0.7
+      ],
+      [
+        [
+          [600.0, 2180.6],
+          [594.8, 2187.3]
+        ],
+        1.1,
+        0.7
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 607.3, 2189.9, 3.7],
+      ["appleInBloom", 626.3, 2171.9, 3.1],
+      ["appleInBloom", 623.3, 2186.9, 3.4],
+      ["fruit", 622.3, 2170.9, 4.4],
+      ["appleInBloom", 622.3, 2201.9, 3.2],
+      ["appleInBloom", 621.3, 2189.9, 3.3]
+    ],
+    "bushes": [["bush", 599.3, 2193.9, 1.1]]
+  },
+  "replaces": [[612.2, 2185.5]]
+}
