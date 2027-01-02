@@ -1,0 +1,90 @@
+{
+  "id": "HORTEN-903",
+  "title": "Framveien 16, hvitt hus",
+  "facts": [
+    "Hvitt hus med brunt halvvalmet tak, slik fargefotoet fra 1960 viser",
+    "På fotoet sees ark og balkong",
+    "Målt i flyfotoet fra 1964 er huset omtrent 11,2 x 10,5 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002585. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og øst sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Framveien 16",
+  "property": "28/34",
+  "buildings": [
+    {
+      "box": [513.3, 2422.2, -0.064, 11.2, 10.5, 4.0, 9.88],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.0,
+        "wings": [
+          {
+            "from": -4.8,
+            "to": -0.8,
+            "out": 0.06,
+            "eave": 4.25,
+            "ridge": 6.35,
+            "shape": "gable",
+            "features": [["T", 0.5, 3.1, 0.95, 1.2]]
+          }
+        ],
+        "halfHip": 0.4,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.85, 1.05, 1.35],
+          ["T", 0.5, 1.85, 1.05, 1.35],
+          ["T", 0.83, 1.85, 1.05, 1.35],
+          ["A", 0.25, 3.8, 3.0, 1.0],
+          ["D", 0.25, 3.85, 0.85, 2.0]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.85, 1.05, 1.35],
+          ["T", 0.5, 1.85, 1.05, 1.35],
+          ["T", 0.83, 1.85, 1.05, 1.35],
+          ["D", 0.67, 0.9, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.85, 1.05, 1.35],
+          ["T", 0.72, 1.85, 1.05, 1.35],
+          ["T", 0.28, 4.5, 0.95, 1.15],
+          ["T", 0.72, 4.5, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.5, 1.85, 1.05, 1.35],
+          ["T", 0.5, 4.5, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 504.6, 2429.5, 3.4],
+      ["broadleaf", 510.6, 2430.5, 4.3],
+      ["fruit", 526.6, 2425.5, 3.4],
+      ["appleInBloom", 525.6, 2433.5, 4.1],
+      ["fruit", 521.6, 2416.5, 3.6],
+      ["appleInBloom", 526.6, 2411.5, 4.3],
+      ["broadleaf", 524.6, 2422.5, 5.7]
+    ]
+  },
+  "replaces": [[513.5, 2421.9]]
+}
