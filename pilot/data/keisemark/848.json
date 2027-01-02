@@ -1,0 +1,100 @@
+{
+  "id": "KEISEMARK-848",
+  "title": "Øvre Keisemark 12A, hvitt hus",
+  "facts": [
+    "To etasjes hvitt hus med rødt saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees balkong",
+    "Målt i flyfotoet fra 1964 er huset omtrent 11,0 x 8,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002401: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Øvre Keisemark 12A",
+  "property": "129/172",
+  "buildings": [
+    {
+      "box": [994.0, 4256.1, 2.376, 11.0, 8.0, 4.4, 7.4],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#9c4f42",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.17, 3.0, 1.05, 1.35],
+          ["T", 0.5, 3.0, 1.05, 1.35],
+          ["T", 0.83, 3.0, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.17, 3.0, 1.05, 1.35],
+          ["T", 0.5, 3.0, 1.05, 1.35],
+          ["T", 0.83, 3.0, 1.05, 1.35],
+          ["D", 0.67, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.6, 1.05, 1.35],
+          ["T", 0.72, 3.6, 1.05, 1.35],
+          ["T", 0.5, 4.9, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["A", 0.5, 2.8, 2.0, 1.0],
+          ["D", 0.5, 2.85, 0.85, 2.0]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1007.0, 4257.0],
+          [1003.0, 4260.7]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [1001.5, 4262.0],
+          [992.6, 4270.1]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 987.3, 4265.4, 3.8],
+      ["appleInBloom", 995.3, 4264.4, 3.1],
+      ["appleInBloom", 998.3, 4261.4, 4.3],
+      ["appleInBloom", 1001.3, 4258.4, 3.8]
+    ]
+  },
+  "replaces": [[989.9, 4253.9]]
+}
