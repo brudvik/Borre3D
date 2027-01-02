@@ -1,0 +1,86 @@
+{
+  "id": "HORTEN-929",
+  "title": "Friggs gate 23, rødt hus",
+  "facts": [
+    "Rødt hus med grått saltak, slik fargefotoet fra 1960 viser",
+    "På fotoet sees takopplett",
+    "Målt i flyfotoet fra 1964 er huset omtrent 8,2 x 10,2 m, og dagens laserhøyder gir et møne 7,3 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002547. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og nordøst sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Friggs gate 23",
+  "property": "127/114",
+  "buildings": [
+    {
+      "box": [959.1, 2731.1, 0.928, 8.2, 10.2, 4.03, 7.3],
+      "shape": "gable",
+      "wall": "#8c3a33",
+      "roof": "#8b8c88",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.01,
+        "dormers": [
+          {
+            "at": 0.0,
+            "width": 4.0,
+            "sill": 4.33,
+            "eave": 5.68,
+            "ridge": 6.43,
+            "shape": "gable",
+            "features": [["T", 0.5, 4.45, 1.3, 1.0]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.86, 1.05, 1.35],
+          ["T", 0.5, 1.86, 1.05, 1.35],
+          ["T", 0.83, 1.86, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.86, 1.05, 1.35],
+          ["T", 0.72, 1.86, 1.05, 1.35],
+          ["D", 0.5, 0.91, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.86, 1.05, 1.35],
+          ["T", 0.72, 1.86, 1.05, 1.35],
+          ["T", 0.28, 4.25, 0.95, 1.15],
+          ["T", 0.72, 4.25, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 4.25, 0.95, 1.15],
+          ["T", 0.72, 4.25, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 973.4, 2722.4, 4.3],
+      ["broadleaf", 966.4, 2727.4, 5.9],
+      ["appleInBloom", 976.4, 2740.4, 3.2],
+      ["appleInBloom", 975.4, 2725.4, 3.9],
+      ["fruit", 952.4, 2737.4, 3.3],
+      ["appleInBloom", 968.4, 2739.4, 4.5]
+    ],
+    "bushes": [["bush", 970.4, 2724.4, 1.2]]
+  },
+  "replaces": [[960.2, 2730.6]]
+}
