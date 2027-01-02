@@ -296,5 +296,6 @@ These stood in May 1964. Most of them are outside the land that one can walk on.
 - **Geitekilling** at Lillås skole, unveiled on 17 May 1964 (HL, and GJ 10 April 1964, p. 4).
 - **The two memorials at Karljohansvern**, over the officers at Sjømilitære Samfund and over the fallen of Sjømilitære
   Korps (GJ 15 May 1964, p. 4). No picture has been found. Indoors there stands Tordenskiold by Anders Svor, 1958 (SH).
-- **The memorial at Nykirke kirke** (GJ 19 May 1964, p. 2).
+- **The memorial at Nykirke kirke**: a wreath was laid there on 17 May 1964 (GJ 19 May 1964, p. 2). The stone is known
+  from a photo of 2012, but not where it stood: see the card of NYKIRKE-041.
 - **The stone over Jacob Sverdrup** at Semb. The words are known, but not the place: see the card of SEMB-001.
