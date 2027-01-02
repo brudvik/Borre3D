@@ -30,7 +30,7 @@ What the ground of the village is made from, besides what is in [SOURCES.md](SOU
 
 - Which fields were bare, sown or green follows the photo of 18 May 1964. Light, even ground is taken to be newly worked
   soil, and dark, even ground to be grass. What grew there is not known, and the lines after the harrow are assumed. Older
-  fields nearer the vicarage are from Widerøe 2608 of 19 July 1960.
+  fields nearer the vicarage are from Widerøe 2608 of spring 1960.
 - The road down to the beach follows the same photo: light wheel tracks with grass between them, dark, high grass and
   ditches beside them, a strip where the track to the south meets the road, a dug plot, and rough places with bushes
   (`pipeline/config/verges.json`, step `verges`). A colour photo by Widerøe of 20 July 1963 shows the gravel reddish and
@@ -42,8 +42,8 @@ What the ground of the village is made from, besides what is in [SOURCES.md](SOU
 ## The market garden (BORRE-059)
 
 - The outlines are measured in the photo of 18 May 1964 (©norgeibilder.no). Heights, colours, the chimney and the boiler
-  house are read off Widerøe 2594 and 2595 (19 July 1960), 136524 (14 July 1964), and 185173 and 185174 (14 July 1968).
-- The photo of 19 July 1960 already shows three greenhouses and the boiler house. The first drawing had only two, 3–4 m too
+  house are read off Widerøe 2594 and 2595 (spring 1960), 136524 (14 July 1964), and 185173 and 185174 (14 July 1968).
+- The photo of spring 1960 already shows three greenhouses and the boiler house. The first drawing had only two, 3–4 m too
   far to the east. It is kept in the file with `to: 1960`, as the owner asked, and what is shown now has `from: 1960`.
 - The largest greenhouse was only a frame in May 1964, and had its glass in July 1968. The photo of 18 May 1964 is the
   first that shows it, so that is its `from`.

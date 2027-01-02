@@ -10,7 +10,7 @@ import { windowMaterial } from '../core/window-glass.js';
 import { addFlag } from './flags.js';
 
 /**
- * The main house, from the aerial photos of 24 June 1959 and 19 July 1960.
+ * The main house, from the aerial photos of 24 June 1959 and spring 1960.
  */
 export function buildVicarage() {
   const [x, y, angle, length, width, base, eaves, ridge] = specialBox('prest_hus'),

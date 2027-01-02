@@ -22,7 +22,7 @@ Read at the National Library of Norway, and told in our own words. No pictures w
 
 All photos below but the last are in the National Library of Norway, in the public domain.
 
-- **Widerøe 002570, 19 July 1960**, in colour: the south front, the terraces for the beds, and the lawn.
+- **Widerøe 002570, spring 1960**, in colour: the south front, the terraces for the beds, and the lawn.
 - **Widerøe 141040, 14 September 1962**: the nurses' home, the yards and the shrubs between them.
 - **Widerøe 136328, 11 July 1964**, in colour: the same from nearer. The colours of all four houses, the blasted rock,
   the willow by the pond, the lamps, the sign for parking, the bicycles and the cars are from this one.

@@ -10,16 +10,16 @@ aerial photo of 18 May 1964 (norgeibilder.no) everywhere.
 
 | Number             | Station                                        | Looks from                             | Assumed                             |
 | ------------------ | ---------------------------------------------- | -------------------------------------- | ----------------------------------- |
-| HORTEN-067         | Bilhuset, Caltex                               | W 19 July 1960 and 30 Sept 1964        | The text on the blue sign, the cars |
-| HORTEN-167         | Storgatens Service-Center, Esso, Storgata 39   | W 19 July 1960                         | The back                            |
-| HORTEN-210         | Bileiernes Innkjøpslag, Shell, Storgata 72     | W 19 July 1960                         | The north and east sides            |
+| HORTEN-067         | Bilhuset, Caltex                               | W spring 1960 and 30 Sept 1964         | The text on the blue sign, the cars |
+| HORTEN-167         | Storgatens Service-Center, Esso, Storgata 39   | W spring 1960                          | The back                            |
+| HORTEN-210         | Bileiernes Innkjøpslag, Shell, Storgata 72     | W spring 1960                          | The north and east sides            |
 | HORTEN-249         | Wålengens Auto, Mobil, Storgata 117            | Only the aerial photo                  | Walls, signs, number of pumps       |
 | HORTEN-324         | Vestfold Bil & Karosseri, BP                   | See [VBK](SOURCES-VBK.md)              | Colours of the pumps and the sign   |
 | HORTEN-351         | Horten Motorverksted, BP, by the canal harbour | W 162183 (1965) and 191468 (1969)      | Three pumps                         |
 | HORTEN-355         | The garages in Strandpromenaden                | W 142981, 30 Aug 1965                  | The owner, the number of pumps      |
 | HORTEN-382         | Ludv. Paulsen, BP, Torvgata                    | W 002495 (1960)                        | Three pumps                         |
 | HORTEN-383         | O. Wexahl, Nordre Enggate 12                   | W 147215, 30 Sept 1964                 | Where the pump stood, and its brand |
-| HORTEN-384         | Ryes Auto Service, FINA, Apenes                | W 002408, 19 July 1960                 | See below                           |
+| HORTEN-384         | Ryes Auto Service, FINA, Apenes                | W 002408, spring 1960                  | See below                           |
 | AASGAARDSTRAND-382 | The pumps in Åsgårdstrand                      | See [there](SOURCES-AASGAARDSTRAND.md) | See there                           |
 | AASGAARDSTRAND-396 | The workshop at Ra, FINA                       | See [Ra](SOURCES-RA.md)                | See there                           |
 
@@ -29,7 +29,7 @@ HORTEN-348 is Hortens Brændselforretning, which is in the lists too. Its pumps 
 
 - **The name and the brand:** «Bilutleie. Ryes Auto Service, FINA bensinstasjon, Apenes» (GJ 28 October 1960). It
   advertised on 22 August 1961, 11 December 1963, 28 July 1964 and 2 October 1965 as well, so it was open in May 1964.
-- **The looks** are from [W 002408](https://www.nb.no/items/caea62ac771c5bf5b20378456061b7fc) of 19 July 1960: five
+- **The looks** are from [W 002408](https://www.nb.no/items/caea62ac771c5bf5b20378456061b7fc) of spring 1960: five
   square windows, three wide dark red doors and a narrow one, wide openings to the upper yard, three blue pumps between
   two tall lamps, and a round, white sign.
 - **The measures** are from the aerial photo of 18 May 1964, with 0.10 metres for each pixel. It shows a second row of

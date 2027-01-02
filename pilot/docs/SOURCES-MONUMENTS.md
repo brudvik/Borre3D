@@ -280,7 +280,7 @@ TB is Tønsbergs Blad, read at NB. The numbers of photos are Widerøe's, also at
   photo of 1950, and no source tells when it came, so it is left out. The stone for the airmen came in 2006
   ([Borreminne 2008](https://www.borreminne.com/article/343-minnesmerket-i-asgardstrand), pp. 74–77).
 - **The wreath:** the procession of 17 May 1964 went to the memorial, and a wreath was laid (GJ 19 May 1964, p. 3).
-- **The park:** the colour photos 002627, 002628 and 002655 of 19 July 1960. The camera of 002655 was found from the
+- **The park:** the colour photos 002627, 002628 and 002655 of spring 1960. The camera of 002655 was found from the
   corners of the houses, and the photo was laid on the ground, to half a metre. The steps, the walls, the flagstones, the
   benches, the flagpole and the trees are measured there. 115459 and 115472 of 20 July 1963 show the same park, and that
   the place in front and the road along the harbour had a hard surface.

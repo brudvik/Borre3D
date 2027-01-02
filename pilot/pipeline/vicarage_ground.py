@@ -1,4 +1,4 @@
-"""The fields, the garden and the pasture around the vicarage, drawn from Widerøe 2608 from 19 July 1960.
+"""The fields, the garden and the pasture around the vicarage, drawn from Widerøe 2608 from spring 1960.
 
 The fields south of the vicarage are from the aerial photo of 18 May 1964, when some were sown and one was a meadow.
 They lie where three ground textures meet, so the same function paints them into all three.

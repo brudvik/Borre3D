@@ -66,7 +66,7 @@ have been asphalt.
 `src/landmarks/harbour*.js`, after Widerøe photos (National Library of Norway, public domain) and the aerial photo of 1960. The camera places of the slanting photos are 2 to 5 m off at the harbour, so places were moved to fit the
 vertical photo.
 
-- 002625 and 002626 (19 July 1960, colour): the tarred walkway below the edge of the quay, its posts, the slipway with
+- 002625 and 002626 (spring 1960, colour): the tarred walkway below the edge of the quay, its posts, the slipway with
   the jetty and the ladder, the lifting frame, lamp posts, and the shapes of the boats. The two covered floats were gone in 1963.
 - 118369 (3 July 1958), 139222 (30 July 1961) and 141598 (23 August 1963): the shed on the steamship quay, which must
   have been there in 1960 too, the row of poles with a rope inside the southern pier, and the walkways along both piers.

@@ -2,7 +2,7 @@
  * @file The lean-to along the south wall of the old hall, HORTEN-324: a slanting roof of light sheets, a closed part,
  * and an open bay where boards and sheets of plywood stood dry.
  *
- * It is seen in Widerøe's photos 104629 of 17 September 1956 and 002613 of 19 July 1960 (National Library of Norway,
+ * It is seen in Widerøe's photos 104629 of 17 September 1956 and 002613 of spring 1960 (National Library of Norway,
  * public domain). In 1964 only its roof is seen.
  */
 import { paint } from '../core/materials.js';

@@ -10,7 +10,7 @@ import numpy as np
 from .paths import INPUTS
 from .terrain import ground_height
 
-# Widerøe 2594, 2595 and 2608 from 19 July 1960. The third shows the vicarage, and is only used to read off points.
+# Widerøe 2594, 2595 and 2608 from spring 1960. The third shows the vicarage, and is only used to read off points.
 PHOTO_NUMBERS = {1: "2594", 2: "2595", 3: "2608"}
 
 

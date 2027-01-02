@@ -46,6 +46,9 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
 
 ## Houses
 
+- Widerøe's colour photos of 1960 (002383 to 002699) have the date 19 July 1960 in the catalogue. But fruit trees are in bloom,
+  the fields are newly sown and a school has its break, so they are from the end of May or June. We write «spring 1960», and on
+  the cards «forsommeren 1960».
 - Shapes, wings, dormers, chimneys and colours of the houses follow Widerøe's oblique photos in Nasjonalbiblioteket: 128831
   and 128832 (1959), 2607 and 2608 (July 1960, in colour), and 115412 to 115427 (July 1963).
 - The vicarage with its barn and storehouse, Vadlatun with its porch, and the roof of the station follow 2608.
@@ -111,7 +114,7 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
   roundabout. North of Fjugstad, Raveien is the one in config/south.json, which goes first. The streets of the town
   are those on OpenStreetMap that the photo shows; which ones was decided by looking. The main road from
   Kjær to Johan Wesmanns vei had setts, see SOURCES-GROUND.md. That Raveien and the coast road further south were
-  asphalt and the rest gravel is assumed from Widerøe's colour photos of 19 July 1960 (002626, 002627).
+  asphalt and the rest gravel is assumed from Widerøe's colour photos of 1960 (002626, 002627).
 - The houses towards Åsgårdstrand are today's footprints with a sharp edge along their outline in the photo of 1960,
   sharper than the same outline moved 3 m. Houses that are gone are missing, and some sheds in woods are wrongly kept.
 - The houses of Åsgårdstrand (`data/aasgaardstrand`): every roof in the town was measured in "Nøtterøy - Tjøme 1960" at

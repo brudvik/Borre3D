@@ -17,7 +17,7 @@ What the farm at Sandeveien 28, the house at Sandeveien 23 and Tonsåsen are bui
   sizes are measured in the photo of 18 May 1964 at 0.17 m per pixel. The owners are from the sender and the address
   book of 1962/63, p. 527. Colours are assumed.
 - Sandeveien 23 (BORRE-132) and its sheds (BORRE-125 and 129): the place, the sheds, the gravel and the garden are measured in
-  the photo of 18 May 1964. The walls to the east and south are from Widerøe 2594 and 2595 (19 July 1960, in colour), the
+  the photo of 18 May 1964. The walls to the east and south are from Widerøe 2594 and 2595 (spring 1960, in colour), the
   wall to the west and the narrow part to the north from 7617 (1936), and 32460 and 32465 (20 June 1951) show the same
   house from both ends. 185173 (14 July 1968) has the gravel all the way round. The camera of 7617 and of 185173 was found
   from the roofs. The door in the narrow part, its steps and what grew in the garden are assumed. BORRE-124 was the shed

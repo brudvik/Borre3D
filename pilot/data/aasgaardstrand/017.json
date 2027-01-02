@@ -6,12 +6,12 @@
     "Sommeren 1963 har huset fått en overbygd uteplass med pelargonier, garasje, flaggstang og hvitt stakittgjerde. I 1960 lå det nyplanert jord her, med et rødt uthus der garasjen står"
   ],
   "sources": [
-    "Fargefoto fra fly av Widerøe 19. juli 1960 (002628, 002655)",
+    "Fargefoto fra fly av Widerøe forsommeren 1960 (19. juli i katalogen, 002628, 002655)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115460, 115472, 115473, 115459B)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
     "Grunnflate fra OpenStreetMap, der huset fortsatt står"
   ],
-  "missing": ["Veggen mot gata", "Når garasjen ble bygd: den kom mellom juli 1960 og juli 1963"],
+  "missing": ["Veggen mot gata", "Når garasjen ble bygd: den kom mellom forsommeren 1960 og juli 1963"],
   "basis": "photo",
   "address": "Bakkegata 10",
   "property": "112/17",

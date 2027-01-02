@@ -8,7 +8,7 @@ Borreminne and in newspapers were only looked at.
 | ------------------ | --------------------------------------- | ---------------------------------------------- | ------------------------------------------ |
 | HORTEN-021         | Borre Sparebank, Storgata 26            | The bank's book from 1966, and W 147215        | Colours of the front, back windows         |
 | HORTEN-049         | Hortens Sparebank until 1956            | See [Horten](SOURCES-HORTEN.md)                | See there                                  |
-| HORTEN-051         | Horten & Omegns Privatbank, Storgata 14 | W 002418 and W 002419 of 19 July 1960          | Signs, doors and shop windows              |
+| HORTEN-051         | Horten & Omegns Privatbank, Storgata 14 | W 002418 and W 002419 of spring 1960           | Signs, doors and shop windows              |
 | HORTEN-060         | Hortens Sparebank, Torget               | Postcards of about 1964, W 002419 and W 147215 | The side of the wing towards the northwest |
 | AASGAARDSTRAND-025 | Aasgaardstrand og Omegns Sparebank      | See [Åsgårdstrand](SOURCES-AASGAARDSTRAND.md)  | See there                                  |
 
@@ -36,7 +36,7 @@ Borreminne and in newspapers were only looked at.
   town, the columns in the entrance and the names in the windows. The names of the men in the windows are left out.
 - **The colours** are from W 147215 of 30 September 1964: yellow letters, an oak with a green crown and a brown trunk.
 - **The back and the wing** are from [W 002419](https://www.nb.no/items/ad0b8715b313660445959426397b3173) of
-  19 July 1960: a blank wall towards Skippergata, rows of windows towards the cinema, and a balcony on the back.
+  spring 1960: a blank wall towards Skippergata, rows of windows towards the cinema, and a balcony on the back.
 - **When the sign came:** it is not on the roof in July 1960. In September 1964 it is. No paper that was searched tells
   the day, so it is taken to be there in May 1964.
 - **The arms:** what they show is from Joh. Beck's book of 1911, as quoted in
@@ -50,7 +50,7 @@ Borreminne and in newspapers were only looked at.
   18 May 1964.
 - **The roof, the walls, the windows of the upper floor, the wall against the fire and the two flagpoles** are from
   [W 002418](https://www.nb.no/items/16116e10d42741fc353fffca0258a9b9) and
-  [W 002419](https://www.nb.no/items/ad0b8715b313660445959426397b3173) of 19 July 1960.
+  [W 002419](https://www.nb.no/items/ad0b8715b313660445959426397b3173) of spring 1960.
 - **The shops:** Endre Pedersen in [Borreminne 1989](https://www.borreminne.com/article/40-det-var-da-det), p. 19: the
   bank on the corner, then the flowers of Alf Jacobsen, and then the groceries of Aagot Andersen.
 - **The gifts:** «Gaver fra Horten og Omegns Privatbank A.s», GJ 2 March 1962, p. 1.

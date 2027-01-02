@@ -6,7 +6,7 @@ import { addCoachChassis, addCoachFloor, COACH } from './coach-chassis.js';
 import { addCoachRibs } from './coach-frame.js';
 import { addCoachDoor, addCoachGlass, addCoachSeats, addCoachSheets, addCoachTrim } from './coach-skin.js';
 
-/** The two liveries in the yard on Widerøe's colour photo of 19 July 1960: below, above and on the roof. */
+/** The two liveries in the yard on Widerøe's colour photo of spring 1960: below, above and on the roof. */
 export const COACH_LIVERIES = {
   pale: { low: '#9dbcc4', high: '#a9c4ca', roof: '#9aa1a2' },
   brown: { low: '#85796a', high: '#85796a', roof: '#6aa9c4' },

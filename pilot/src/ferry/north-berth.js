@@ -3,7 +3,7 @@
  * dolphin in the basin, and the white shed with stairs up to a terrace on its roof.
  *
  * The berth was new in 1960. Places and sizes are measured in the aerial photo of 18 May 1964, where a ferry lies here.
- * The shapes follow colour photos from the air of 19 July 1960 and 30 September 1964 (National Library), and a photo
+ * The shapes follow colour photos from the air of spring 1960 and 30 September 1964 (National Library), and a photo
  * of the 1960s from the pier. How the ramp was lifted is assumed.
  */
 import { createBuilder } from '../core/builder.js';

@@ -5,7 +5,7 @@ The houses are in `data/granly`, and what is drawn by hand is in `src/granly`. T
 
 ## Pictures
 
-- Widerøe's oblique colour photos of 19 July 1960, in the public domain, at the National Library: 002588 (Granlyveien,
+- Widerøe's oblique colour photos of spring 1960, in the public domain, at the National Library: 002588 (Granlyveien,
   Tveitenveien and the bus factory from the south-east), 002589 (the school, the stone works and Strømsveien from the
   south-east), 002603 (the crossing of Granlyveien and Strømsveien), 002604 and 002605 (the houses further south).
 - Widerøe's oblique photo 104629 of 17 September 1956, in the public domain: Strømsveien 9 to 16 and Tveitenveien 5 to 9.
@@ -30,7 +30,7 @@ sign, the canopy and everything inside are assumed.
 
 ## Borre Steinhoggeri (GRANLY-002)
 
-- 002589 and 002604 of 19 July 1960 show the workshop, the two flat sheds, the derrick with its stay and jib, the raw slabs
+- 002589 and 002604 of spring 1960 show the workshop, the two flat sheds, the derrick with its stay and jib, the raw slabs
   on end, the firewood and the slates. The photo of 1964 shows the same shadows in the same places.
 - Advertisements for gravestones and slate, «ved Granly skole»: Gjengangeren, 22 April 1961, p. 7, 2 August 1961, p. 4, and
   24 April 1964, p. 6; Tønsbergs Blad, 25 August 1962, p. 2.
@@ -46,7 +46,7 @@ is the day of the photo. Tveitenveien 2, 4 and 6 (037 to 039) lie outside the ob
 
 The houses south of the shop, between Borreveien and Eikveien, with the farm and the houses west of Borreveien.
 
-- Widerøe's oblique colour photos of 19 July 1960, in the public domain, at the National Library: 002590 and 002604 (the
+- Widerøe's oblique colour photos of spring 1960, in the public domain, at the National Library: 002590 and 002604 (the
   houses along Rørehagen and Strømsveien, and Røre farm), 002605 (the north part, with the fields that were built on later)
   and 002605_HULL1 (the south part, with the market garden). The last two have the same number, but are two pictures.
 - The cameras of 002590, 002604 and 002605_HULL1 were fitted to the corners of houses in the photo of 1964. What they say

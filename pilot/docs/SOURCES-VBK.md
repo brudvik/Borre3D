@@ -10,7 +10,7 @@ All photos by Widerøe are in the National Library of Norway, in the public doma
 
 - **104629, 17 September 1956**: the oldest hall with its two skylights like small roofs of glass, the workshop, and the
   yard with finished roofs, arches, glazed frames in crates and a bare chassis. There was a garden where the long hall came.
-- **002611–002614, 19 July 1960**, in colour: the long hall with four skylights and a pink wall towards the back street,
+- **002611–002614, spring 1960**, in colour: the long hall with four skylights and a pink wall towards the back street,
   the green hall with two gates open, the lean-to with plywood, and buses in the yard. Red columns of steel stood where
   the west end of the long hall came later. The day is the one in the catalogue.
 - **136525, 14 July 1964**, in colour: the new hall across the street, with nine gates, dark red brick, grey sheets, yellow

@@ -2,7 +2,7 @@
  * @file What makes the windows of Horten sykehus look lived in: the bar below the narrow pane, blinds, and
  * sashes that stand ajar.
  *
- * Widerøe's photo of 19 July 1960 shows it all: a pale bar in each window, white blinds in many of them, most
+ * Widerøe's photo of spring 1960 shows it all: a pale bar in each window, white blinds in many of them, most
  * on the first floor, and lower sashes that were hinged at the top. The blinds hung between the panes. Which
  * ones were drawn is assumed.
  */

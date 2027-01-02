@@ -2,7 +2,7 @@
  * @file The outside of the old halls of the bus factory, HORTEN-324: the front towards the back street with its white
  * gates, walls, roofs, skylights and the white chimney.
  *
- * Colours are from Widerøe's photos of 19 July 1960: the long hall was pink towards the street, and the old one pale
+ * Colours are from Widerøe's photos of spring 1960: the long hall was pink towards the street, and the old one pale
  * green (National Library of Norway, public domain). The other walls are assumed to be pale like the rest.
  */
 import { createBuilder } from '../core/builder.js';

@@ -2,7 +2,7 @@
  * @file What stands against the walls of Horten sykehus: the canopy of the main entrance, the low house by the
  * east gable, the steps up to the yard at the back, and the low cover on the lawn.
  *
- * After Widerøe's colour photo 002570 of 19 July 1960 and Normann's photo of 1959. What the low house and the
+ * After Widerøe's colour photo 002570 of spring 1960 and Normann's photo of 1959. What the low house and the
  * cover were used for is not known.
  */
 import { paint } from '../core/materials.js';

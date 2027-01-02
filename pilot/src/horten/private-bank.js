@@ -3,7 +3,7 @@
  * angle, so the house has two wings, and a wall of its own across the corner. The walls are the three boxes in
  * `data/horten/051.json`, and the roof over them is drawn here, with its chimneys and the two flagpoles.
  *
- * The roof follows Widerøe's colour photos of 19 July 1960, and the outline the map of today: the house still stands.
+ * The roof follows Widerøe's colour photos of spring 1960, and the outline the map of today: the house still stands.
  */
 import { whitePaint } from '../core/building-parts.js';
 import { paint } from '../core/materials.js';

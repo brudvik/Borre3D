@@ -11,7 +11,7 @@ by the old border of Horten: where it is from, and what is assumed. The houses h
   still stands, and from the shadows elsewhere.
 - **Walls, windows, doors and colours** are from oblique photos by Widerøe (National Library of Norway, public
   domain): BK-4052 from 1947, 022295 from 19 May 1950, 032440 and 032450 from 20 June 1951, 104589 to 104594 from 17
-  September 1956, 002407, 002408 and 002452 to 002456 in colour from 19 July 1960, and 115388 to 115410 in colour from
+  September 1956, 002407, 002408 and 002452 to 002456 in colour from spring 1960, and 115388 to 115410 in colour from
   20 July 1963.
 - **Where the card says that no photo from the side was found**, only the plan and the roof are known. That goes for a
   little more than half of the houses: most of Hasselbakken, Kjølhalskogen and the cabins. The rest is assumed.

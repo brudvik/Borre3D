@@ -1,6 +1,6 @@
 /**
  * @file What carries the roof in the halls of the bus factory: floor, ceiling with holes for the skylights, columns,
- * beams, lamps, and a rail with hoists. Widerøe's photos of 19 July 1960 show columns of steel where the long hall was
+ * beams, lamps, and a rail with hoists. Widerøe's photos of spring 1960 show columns of steel where the long hall was
  * made longer. The rest is not known from pictures, and is assumed.
  */
 import { lampGlobe } from '../core/indoor-light.js';

@@ -2,7 +2,7 @@
  * @file The memorial park by the town hall in Åsgårdstrand, laid out in 1950: seven steps of slate from the harbour,
  * the flagstones up to the memorial, the low wall along the road, and white benches.
  *
- * Everything is measured in Widerøe's colour photos of 19 July 1960 (002627, 002628 and 002655), which were laid on
+ * Everything is measured in Widerøe's colour photos of spring 1960 (002627, 002628 and 002655), which were laid on
  * the ground with the help of the houses around and the vertical photo of the same year. Tønsbergs Blad 22 July 1950
  * shows the steps from the front, and a photo of 20 July 1963 (115472) that nearly all was still there.
  */

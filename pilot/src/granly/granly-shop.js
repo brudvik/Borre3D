@@ -2,7 +2,7 @@
  * @file T. Braathen's grocery at Røre (GRANLY-001), which opened on 1 October 1962 in the ground floor of a house by
  * Strømsveien, near Granly skole.
  *
- * The house of 1960, stained dark brown, is in Widerøe's colour photos of 19 July 1960. Its size in 1964, and the roof
+ * The house of 1960, stained dark brown, is in Widerøe's colour photos of spring 1960. Its size in 1964, and the roof
  * that goes further down to the west, are from the aerial photo of 18 May 1964. The front to the road, the sign and the
  * canopy are assumed, after small shops of the time.
  */

@@ -1,5 +1,5 @@
 /**
- * @file The barn of the vicarage, from the aerial photos of March 1954 and 19 July 1960.
+ * @file The barn of the vicarage, from the aerial photos of March 1954 and spring 1960.
  *
  * The long side with positive Z is towards the yard, and the gable with positive X is towards the garden.
  */

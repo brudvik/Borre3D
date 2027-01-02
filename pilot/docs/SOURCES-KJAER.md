@@ -18,7 +18,7 @@ what is assumed. The ground comes from the step `kjaer`. The houses are AASGAARD
 
 ## The houses
 
-- **Widerøe 002685** (19 July 1960) and **115600 and 115601** (20 July 1963) show the houses at Kirkeenga in colour: the
+- **Widerøe 002685** (spring 1960) and **115600 and 115601** (20 July 1963) show the houses at Kirkeenga in colour: the
   brick house, the white house with the red barn, the new white house, and the gravel pit with its white hut.
 - **Widerøe 115491 and 115510** (20 July 1963), taken from the sea, show the light yellow house and the new yellow house at
   the edge of the field, the white hut among the trees, and the red shed south of AASGAARDSTRAND-251.
@@ -37,7 +37,7 @@ what is assumed. The ground comes from the step `kjaer`. The houses are AASGAARD
   274, 282, 291, 292 and 295.
 - **Five houses and two sheds came between July 1960 and July 1963** (472, 473, 475, 476 and 480, and the blue and
   the yellow shed): the
-  photos of 19 July 1960 show woods, cleared ground, or, at 480, the foundation and stacks of planks.
+  photos of spring 1960 show woods, cleared ground, or, at 480, the foundation and stacks of planks.
 - **Places:** houses that still stand are placed by the laser, and those in the aerial photo of 1960 by that photo. The
   cabins under the spruces (477 to 479), the brown cabin (475) and some sheds are placed by lines of sight from two or three
   photos, and may be some metres off. Their cards say so.

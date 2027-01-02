@@ -1,7 +1,7 @@
 /**
  * @file The measures and the surfaces of Horten Bryggeri at Sollistrand.
  *
- * All measures are worked out from Widerøe's photos of 6 June 1955 and 19 July 1960, together with the aerial photo of
+ * All measures are worked out from Widerøe's photos of 6 June 1955 and spring 1960, together with the aerial photo of
  * 18 May 1964: the corners of the roofs were followed through five photos, and the cameras and the corners were solved
  * at the same time. They fit within about half a metre. In each house X runs along the ridge, and heights are above its
  * own ground floor.

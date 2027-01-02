@@ -2,7 +2,7 @@
 
 The station of Ryes Auto Service stood by the road from Horten to Falkensten, 900 metres north of the rest of the town.
 The roads, yards and houses in config/apenes.json were traced in the aerial photo of 18 May 1964 (norgeibilder.no). The
-colours of the houses are from Widerøe's photo of 19 July 1960. The heights are those of today (Kartverket), evened out
+colours of the houses are from Widerøe's photo of spring 1960. The heights are those of today (Kartverket), evened out
 where the new main road to Løvøya was dug beside the station.
 """
 import cv2

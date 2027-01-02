@@ -2,7 +2,7 @@
  * @file The outside of Horten sykehus apart from the walls: roofs, terraces, the houses on the roof, and the
  * foundation.
  *
- * After Widerøe's colour photos of 19 July 1960 and 11 July 1964, the photo by Mittet of 1964, and the laser
+ * After Widerøe's colour photos of spring 1960 and 11 July 1964, the photo by Mittet of 1964, and the laser
  * scan. How the roofs look from the north is assumed.
  */
 import { paint } from '../core/materials.js';

@@ -2,7 +2,7 @@
  * @file The FINA station of Ryes Auto Service at Apenes: the wide openings towards the upper yard, the two rows of
  * pumps with their tall lamps, and the round sign. The walls are in `data/horten/384.json`.
  *
- * The looks are from Widerøe's colour photo of 19 July 1960 (002408), and the places from the aerial photo of 18 May
+ * The looks are from Widerøe's colour photo of spring 1960 (002408), and the places from the aerial photo of 18 May
  * 1964. The outer row of pumps is only in the newer one. That it had two pumps, that they were blue as well, and what
  * the sign said, is assumed.
  */

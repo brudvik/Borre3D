@@ -3,7 +3,7 @@
  * and the shell on its curved post. The walls are in `data/horten/210.json`.
  *
  * Measured in three pictures that agree: a printed photo of the 1950s from across Storgata, Widerøe's colour photo of
- * 19 July 1960 (002513), and the aerial photo of 18 May 1964. The colours are those of 1960. By then the tall pillar
+ * spring 1960 (002513), and the aerial photo of 18 May 1964. The colours are those of 1960. By then the tall pillar
  * that said SHELL and its flower bed were gone.
  */
 import { createBuilder } from '../core/builder.js';

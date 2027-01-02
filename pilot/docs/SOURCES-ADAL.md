@@ -13,7 +13,7 @@ from, and what is assumed. The houses have files of their own in `pilot/data/ada
   between two photos, and is placed after its shadow and the laser.
 - **Walls, windows, doors and colours** are from oblique photos by Widerøe (National Library of Norway, public domain):
   BK-4499, 4528 and 4529 from 1947, 022250 and 022255 from May 1950, BK-4029, 4030, 4112, 4113, 4517, 4518 and 4520
-  to 4525 from 1956, 103129 and 103133 from 3 September 1956, 002690 in colour from 19 July 1960, and 115613 to
+  to 4525 from 1956, 103129 and 103133 from 3 September 1956, 002690 in colour from spring 1960, and 115613 to
   115616 in colour from 20 July 1963. Each card names its own.
 - **Where the card says that no photo from the side was found**, only the plan and the roof are known. The height, the
   walls, the windows and the colours are then assumed. That goes for about half of the houses, among them

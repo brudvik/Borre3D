@@ -1,5 +1,5 @@
 /**
- * @file The storehouse of the vicarage: ochre boards, on posts, from the colour photo of 19 July 1960.
+ * @file The storehouse of the vicarage: ochre boards, on posts, from the colour photo of spring 1960.
  */
 import { createBuilder } from '../core/builder.js';
 import { foundationStone, registerBox } from '../core/building-parts.js';

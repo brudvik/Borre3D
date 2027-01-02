@@ -2,7 +2,7 @@
  * @file Plan of the two old halls of the bus factory that one can walk into, HORTEN-324.
  *
  * X runs east along each hall, towards the back street, and Z runs south. Walls and skylights are measured in the
- * aerial photo of 18 May 1964. The gates are from Widerøe's colour photos 002611 to 002614 of 19 July 1960 (National
+ * aerial photo of 18 May 1964. The gates are from Widerøe's colour photos 002611 to 002614 of spring 1960 (National
  * Library of Norway, public domain). The ground falls towards the street, and the floors are level with the gates.
  */
 

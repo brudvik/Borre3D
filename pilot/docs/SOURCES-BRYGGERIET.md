@@ -15,7 +15,7 @@ All photos by Widerøe are in the National Library of Norway, in the public doma
   the railway, before the office floor came.
 - **104608** and **104605, 17 September 1956**: [one](https://www.nb.no/items/d7c53e6e639c3886d87442b2875766d6) and
   [two](https://www.nb.no/items/10dac8c5ce555a025cabae45dd1de336).
-- **002484** and **002483, 19 July 1960**, in colour: [one](https://www.nb.no/items/595d2a321a7ff01c72f4713da295d0f5) and
+- **002484** and **002483, spring 1960**, in colour: [one](https://www.nb.no/items/595d2a321a7ff01c72f4713da295d0f5) and
   [two](https://www.nb.no/items/b97c913276d7d1cb7c70d538c00cf63c). All colours are from these. They also show what was new
   since 1955: the office floor in the store, the open shed in the yard and the red storehouse.
 - **Aerial photo of 18 May 1964** (©norgeibilder.no, Statens vegvesen, Kartverket and NIBIO): where everything stood, the
