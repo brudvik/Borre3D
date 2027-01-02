@@ -51,6 +51,7 @@ import { buildPrivateBank } from './private-bank.js';
 import { buildRedSchool } from './red-school.js';
 import { buildSavingsBank } from './savings-bank.js';
 import { lightGravelPitch } from './pitch-lamps.js';
+import { dressBookshop } from './bookshop-front.js';
 import { dressNavyClub } from './navy-club-front.js';
 import { buildOilTanks } from './oil-tanks.js';
 import { buildPond } from './pond.js';
@@ -175,6 +176,7 @@ export function buildHortenTown() {
   layFishShopFront();
   buildAlfredBerg();
   dressPreusFoto();
+  dressBookshop();
   dressNavyClub();
   buildFountain();
   fillFactoryYard();
