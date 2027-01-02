@@ -1,0 +1,98 @@
+{
+  "id": "KEISEMARK-266",
+  "title": "Hagerups gate 16, hvitt hus",
+  "facts": [
+    "Hvitt hus med mørkt halvvalmet tak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees utbygg",
+    "Målt i flyfotoet fra 1964 er huset omtrent 14,0 x 8,0 m",
+    "Huset er borte i dag"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002408: vegger, vinduer og farger",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Hagerups gate 16",
+  "property": "130/33",
+  "buildings": [
+    {
+      "box": [409.3, 4963.7, -0.611, 14.0, 8.0, 3.8, 7.4],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#54464a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.91,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -2.9,
+            "to": 0.1,
+            "out": 2.0,
+            "high": 3.66,
+            "low": 3.11,
+            "roof": "gable",
+            "features": [["T", 0.5, 1.71, 1.1, 1.3]],
+            "back": true
+          },
+          {
+            "face": "l",
+            "from": 4.0,
+            "to": 7.0,
+            "out": 3.0,
+            "high": 3.66,
+            "low": 3.11,
+            "roof": "gable",
+            "features": [["T", 0.5, 1.71, 1.1, 1.3]],
+            "back": true
+          }
+        ],
+        "halfHip": 0.35,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1.76, 1.05, 1.35],
+          ["T", 0.38, 1.76, 1.05, 1.35],
+          ["T", 0.62, 1.76, 1.05, 1.35],
+          ["T", 0.88, 1.76, 1.05, 1.35],
+          ["D", 0.5, 0.81, 0.95, 2.05]
+        ],
+        "l-1": [["T", 0.17, 1.76, 1.05, 1.35]],
+        "g1": [
+          ["T", 0.5, 1.76, 1.05, 1.35],
+          ["T", 0.5, 4.41, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.76, 1.05, 1.35],
+          ["T", 0.72, 1.76, 1.05, 1.35],
+          ["T", 0.5, 4.41, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 428.6, 4967.0, 3.6],
+      ["appleInBloom", 425.6, 4952.0, 3.4],
+      ["appleInBloom", 423.6, 4958.0, 3.0]
+    ],
+    "bushes": [
+      ["bush", 407.6, 4975.0, 1.2],
+      ["bush", 400.6, 4980.0, 1.4],
+      ["bush", 395.6, 4978.0, 1.3],
+      ["bush", 423.6, 4974.0, 1.6]
+    ]
+  }
+}
