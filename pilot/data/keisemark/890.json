@@ -1,0 +1,83 @@
+{
+  "id": "KEISEMARK-890",
+  "title": "Lysegult hus ved Øvre Keisemark 40C",
+  "facts": [
+    "Lysegult hus med brunt saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 14,0 x 7,0 m",
+    "Huset er borte i dag"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002426: vegger, vinduer og farger"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [590.3, 4445.2, 0.14, 14.0, 7.0, 3.6, 5.56],
+      "shape": "gable",
+      "wall": "#e6d79c",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.82,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1.67, 1.05, 1.35],
+          ["T", 0.38, 1.67, 1.05, 1.35],
+          ["T", 0.62, 1.67, 1.05, 1.35],
+          ["T", 0.88, 1.67, 1.05, 1.35],
+          ["D", 0.5, 0.72, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.67, 1.05, 1.35],
+          ["T", 0.5, 1.67, 1.05, 1.35],
+          ["T", 0.83, 1.67, 1.05, 1.35]
+        ],
+        "g1": [
+          ["T", 0.5, 1.67, 1.05, 1.35],
+          ["T", 0.5, 3.53, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.67, 1.05, 1.35],
+          ["T", 0.72, 1.67, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [599.9, 4454.9],
+          [587.0, 4451.1]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["broadleaf", 599.6, 4453.5, 5.2],
+      ["fruit", 602.6, 4434.5, 4.5],
+      ["fruit", 589.6, 4462.5, 3.1]
+    ],
+    "bushes": [
+      ["bush", 599.6, 4440.5, 1.8],
+      ["bush", 609.6, 4442.5, 1.5],
+      ["bush", 607.6, 4447.5, 1.5]
+    ]
+  },
+  "replaces": [[592.0, 4446.0]]
+}
