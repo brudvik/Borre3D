@@ -1,0 +1,102 @@
+{
+  "id": "KEISEMARK-400",
+  "title": "Meyergata 5, lyseblått hus",
+  "facts": [
+    "To etasjes lyseblått hus med grått halvvalmet tak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 11,0 x 9,2 m, og dagens laserhøyder gir et møne 7,2 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002416: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Meyergata 5",
+  "property": "129/102",
+  "buildings": [
+    {
+      "box": [1474.9, 4041.5, 0.806, 11.0, 9.2, 4.88, 7.23],
+      "shape": "gable",
+      "wall": "#7fa0b6",
+      "roof": "#8b8c88",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "halfHip": 0.3,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.48, 1.05, 1.35],
+          ["T", 0.72, 3.48, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.17, 3.48, 1.05, 1.35],
+          ["T", 0.5, 3.48, 1.05, 1.35],
+          ["T", 0.83, 3.48, 1.05, 1.35],
+          ["D", 0.67, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.84, 1.05, 1.35],
+          ["T", 0.72, 3.84, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.84, 1.05, 1.35],
+          ["T", 0.72, 3.84, 1.05, 1.35],
+          ["T", 0.28, 4.72, 0.95, 1.15],
+          ["T", 0.72, 4.72, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1472.3, 4029.2],
+          [1478.0, 4034.9]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [1479.4, 4036.3],
+          [1487.2, 4044.0]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["fruit", 1469.2, 4046.8, 3.3],
+      ["broadleaf", 1459.2, 4051.8, 4.1]
+    ],
+    "bushes": [
+      ["bush", 1482.2, 4049.8, 1.4],
+      ["bush", 1473.2, 4055.8, 1.5],
+      ["bush", 1477.2, 4053.8, 1.1]
+    ]
+  },
+  "replaces": [[1474.4, 4041.9]]
+}
