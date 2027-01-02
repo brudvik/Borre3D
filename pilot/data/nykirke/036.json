@@ -1,0 +1,116 @@
+{
+  "id": "NYKIRKE-036",
+  "title": "Den lange bygningen med den høye pipa",
+  "facts": [
+    "Lang, lav bygning med mørkt tak og lyse, pussede vegger. Den høye, hvite pipa ved gavlen var det høyeste på Nykirke ved siden av kirketårnet",
+    "Et lavt tilbygg med flatt tak lå mot øst. Bygningen og pipa står også på bildet fra 1936",
+    "En slik pipe hører til en dampkjele, som i et meieri eller et bakeri. Hva huset ble brukt til, har vi ikke funnet"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1936 (Nasjonalbiblioteket, falt i det fri), nr. 007654",
+    "Skråfoto fra Widerøe, 20. juni 1951 (Nasjonalbiblioteket, falt i det fri), nr. 032455 og 032457",
+    "Skråfoto fra Widerøe, 3. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 141426",
+    "Skråfoto fra Widerøe (Nasjonalbiblioteket, falt i det fri), nr. BK-4501. Katalogen sier 1947, men ledningene over jernbanen viser at det er tatt etter 1957",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hva det ble brukt til",
+    "Når huset ble bygd",
+    "Hvor høy pipa var, helt nøyaktig. Den er målt på skråfoto til omtrent 15 meter"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Skaaneveien 2",
+  "property": "100/33",
+  "buildings": [
+    {
+      "box": [-3840.6, 5004.3, -1.18, 27.2, 9.8, 3.7, 7.2],
+      "shape": "gable",
+      "wall": "#dcd7ca",
+      "roof": "#5d5552",
+      "isOld": true,
+      "parts": {
+        "boarded": false,
+        "plinth": 0.3,
+        "chimneys": [],
+        "wallKind": 5
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.08, 1.0, 1.0, 1.7],
+          ["F", 0.22, 1.0, 1.0, 1.7],
+          ["F", 0.36, 1.0, 1.0, 1.7],
+          ["F", 0.5, 1.0, 1.0, 1.7],
+          ["F", 0.64, 1.0, 1.0, 1.7],
+          ["F", 0.78, 1.0, 1.0, 1.7],
+          ["F", 0.92, 1.0, 1.0, 1.7]
+        ],
+        "l-1": [
+          ["F", 0.15, 1.0, 1.0, 1.5],
+          ["F", 0.4, 1.0, 1.0, 1.5],
+          ["L", 0.7, 0.1, 2.4, 2.5, "#7d766a"]
+        ],
+        "g1": [
+          ["F", 0.16, 1.0, 1.0, 1.5],
+          ["F", 0.42, 1.0, 1.0, 1.5],
+          ["D", 0.64, 0.15, 1, 2.2, "#5d4636"],
+          ["D", 0.85, 0.15, 1, 2.2, "#5d4636"],
+          ["G", 0.5, 4.4, 1.7, 1.1]
+        ],
+        "g-1": [
+          ["L", 0.5, 0.1, 2.8, 2.6, "#7d766a"],
+          ["k", 0.5, 4.5, 1, 1]
+        ]
+      }
+    },
+    {
+      "box": [-3828.2, 5003.8, -1.18, 12.5, 11.5, 2.9, 3.1],
+      "shape": "flat",
+      "wall": "#e4e0d5",
+      "roof": "#c9c7bf",
+      "isOld": true,
+      "isOutbuilding": true,
+      "parts": {
+        "boarded": false,
+        "plinth": 0.2,
+        "chimneys": [],
+        "wallKind": 5
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [
+          ["F", 0.25, 1.1, 1.2, 1],
+          ["F", 0.5, 1.1, 1.2, 1],
+          ["F", 0.75, 1.1, 1.2, 1]
+        ],
+        "g1": [
+          ["F", 0.3, 1.1, 1.4, 1.1],
+          ["F", 0.7, 1.1, 1.4, 1.1]
+        ],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-3832.9, 4995.6, -1.18, 1.55, 1.5, 14.6, 14.8],
+      "shape": "flat",
+      "wall": "#e6e2d8",
+      "roof": "#8a857b",
+      "isOld": true,
+      "isBare": true,
+      "isOutbuilding": true,
+      "parts": {
+        "boarded": false,
+        "plinth": 0.1,
+        "chimneys": [],
+        "wallKind": 5
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ]
+}
