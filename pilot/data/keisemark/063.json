@@ -1,0 +1,126 @@
+{
+  "id": "KEISEMARK-063",
+  "title": "Amalie Jessens vei 14A, hvitt hus",
+  "facts": [
+    "To etasjes hvitt hus med rødt saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees utbygg med altan på taket og balkonger",
+    "Målt i flyfotoet fra 1964 er huset omtrent 16,8 x 9,2 m, og dagens laserhøyder gir et møne 8,2 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002583: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Amalie Jessens vei 14A",
+  "property": "128/451",
+  "buildings": [
+    {
+      "box": [750.7, 3641.2, -0.311, 16.8, 9.2, 4.88, 8.21],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#9c4f42",
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.0,
+        "boarded": true,
+        "wallKind": 2,
+        "annexes": [
+          {
+            "face": "l",
+            "from": 2.41,
+            "to": 8.41,
+            "out": 1.73,
+            "high": 3.01,
+            "low": 3.01,
+            "roof": "deck",
+            "features": [
+              ["T", 0.27, 1.85, 1.05, 1.25],
+              ["T", 0.73, 1.85, 1.05, 1.25]
+            ],
+            "back": true
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 1.85, 1.35, 1.15],
+          ["F", 0.5, 1.85, 1.35, 1.15],
+          ["F", 0.83, 1.85, 1.35, 1.15],
+          ["F", 0.5, 3.68, 1.35, 1.15],
+          ["A", 0.25, 2.99, 3.0, 1.0],
+          ["D", 0.25, 3.04, 0.85, 2.0],
+          ["A", 0.75, 2.99, 3.0, 1.0],
+          ["D", 0.75, 3.04, 0.85, 2.0]
+        ],
+        "l-1": [
+          ["F", 0.1, 1.85, 1.35, 1.15],
+          ["F", 0.3, 1.85, 1.35, 1.15],
+          ["F", 0.5, 1.85, 1.35, 1.15],
+          ["F", 0.1, 3.68, 1.35, 1.15],
+          ["F", 0.3, 3.68, 1.35, 1.15],
+          ["F", 0.5, 3.68, 1.35, 1.15],
+          ["F", 0.7, 3.68, 1.35, 1.15],
+          ["F", 0.9, 3.68, 1.35, 1.15],
+          ["D", 0.6, 0.9, 0.95, 2.05]
+        ],
+        "g1": [
+          ["F", 0.5, 1.85, 1.35, 1.15],
+          ["F", 0.5, 3.79, 1.35, 1.15],
+          ["F", 0.5, 5.56, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.85, 1.35, 1.15],
+          ["F", 0.72, 1.85, 1.35, 1.15],
+          ["F", 0.28, 3.79, 1.35, 1.15],
+          ["F", 0.72, 3.79, 1.35, 1.15],
+          ["F", 0.28, 5.13, 0.95, 1.15],
+          ["F", 0.72, 5.13, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [741.4, 3658.1],
+          [738.2, 3647.6]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [737.6, 3645.7],
+          [733.6, 3632.8]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["broadleaf", 740.0, 3648.5, 5.1],
+      ["broadleaf", 763.0, 3638.5, 4.1],
+      ["fruit", 758.0, 3631.5, 3.2],
+      ["appleInBloom", 764.0, 3643.5, 4.3],
+      ["appleInBloom", 760.0, 3647.5, 4.6],
+      ["fruit", 761.0, 3635.5, 4.2],
+      ["appleInBloom", 750.0, 3653.5, 3.1]
+    ]
+  },
+  "replaces": [
+    [753.8, 3639.5],
+    [745.4, 3640.5]
+  ]
+}
