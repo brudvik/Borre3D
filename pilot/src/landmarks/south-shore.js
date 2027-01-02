@@ -84,7 +84,7 @@ function shoreBoulder(x, y, z, size) {
  *
  * @param {Object} pier - one of `STONE_PIERS`
  */
-function tipStonePier({ line, wide, top }) {
+export function tipStonePier({ line, wide, top }) {
   const stones = [];
   const core = paint('#8d867b', { kind: STONE.granite });
   const parts = line.length - 1;
