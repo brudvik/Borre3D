@@ -9,6 +9,8 @@ import { TOWN } from '../houses/town-records.js';
 const LOW_FLOORS = [
   // the garage of the fire station, with the concrete in front of its gates
   ['HORTEN-066', 7.3, -0.8, 5.7, 5.7],
+  // the concrete in front of the fish shop
+  ['HORTEN-644', 0, -5.1, 2.6, 1.15],
   // the public toilets with the two yards in front
   ['HORTEN-056', 0, -1.1, 6.6, 3.6],
 ];

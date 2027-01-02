@@ -36,6 +36,7 @@ import { buildCanalShore } from './canal-shore.js';
 import { buildCinema } from './cinema.js';
 import { buildCoalYard } from './coal-yard.js';
 import { buildFireStation } from './fire-station.js';
+import { layFishShopFront } from './fish-shop.js';
 import { buildFountain } from './fountain.js';
 import { buildFolkSchool } from './folk-school.js';
 import { buildGjengangeren } from './gjengangeren.js';
@@ -160,6 +161,7 @@ export function buildHortenTown() {
   buildCinema();
   buildSquareThings();
   buildFireStation();
+  layFishShopFront();
   buildFountain();
   fillFactoryYard();
   buildUndergroundToilets();
