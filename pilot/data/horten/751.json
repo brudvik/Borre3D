@@ -1,0 +1,86 @@
+{
+  "id": "HORTEN-751",
+  "title": "Baggerødgata 14, hvitt hus",
+  "facts": [
+    "Hvitt hus med brunt saltak, slik fargefotoet fra 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 9,8 x 8,8 m, og dagens laserhøyder gir et møne 6,9 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002557. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Baggerødgata 14",
+  "property": "128/41",
+  "buildings": [
+    {
+      "box": [1082.5, 3390.5, 0.001, 9.8, 8.8, 3.82, 6.86],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.92,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.77, 1.05, 1.35],
+          ["T", 0.5, 1.77, 1.05, 1.35],
+          ["T", 0.83, 1.77, 1.05, 1.35],
+          ["D", 0.7, 0.82, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.77, 1.05, 1.35],
+          ["T", 0.72, 1.77, 1.05, 1.35]
+        ],
+        "g1": [
+          ["T", 0.28, 1.77, 1.05, 1.35],
+          ["T", 0.72, 1.77, 1.05, 1.35],
+          ["T", 0.5, 4.34, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.77, 1.05, 1.35],
+          ["T", 0.72, 1.77, 1.05, 1.35],
+          ["T", 0.28, 3.95, 0.95, 1.15],
+          ["T", 0.72, 3.95, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1082.8, 3375.1],
+          [1093.7, 3376.3]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 1089.8, 3405.8, 4.4],
+      ["appleInBloom", 1093.8, 3405.8, 3.1],
+      ["appleInBloom", 1073.8, 3396.8, 3.8],
+      ["appleInBloom", 1088.8, 3381.8, 3.6],
+      ["fruit", 1083.8, 3408.8, 4.5],
+      ["fruit", 1081.8, 3397.8, 4.6]
+    ],
+    "bushes": [["bush", 1093.8, 3393.8, 1.4]]
+  },
+  "replaces": [[1081.2, 3389.8]]
+}
