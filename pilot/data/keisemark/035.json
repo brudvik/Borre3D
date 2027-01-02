@@ -1,0 +1,95 @@
+{
+  "id": "KEISEMARK-035",
+  "title": "Falkenstensveien 29",
+  "facts": [
+    "Langt, smalt hus med lyst pulttak, og et toetasjes hus med to takvinduer ved siden av. Veien forbi går ned til Apenes"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står"
+  ],
+  "missing": ["Hva det ble brukt til", "Når husene ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "buildings": [
+    {
+      "box": [284.5, 4799, 0.19, 25, 5.6, 3, 3.9],
+      "shape": "lean",
+      "wall": "#857a6c",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.12, 0.05, 2.4, 2.2, "#5f554c"],
+          ["L", 0.31, 0.05, 2.4, 2.2, "#5f554c"],
+          ["L", 0.5, 0.05, 2.4, 2.2, "#5f554c"],
+          ["L", 0.69, 0.05, 2.4, 2.2, "#5f554c"],
+          ["L", 0.88, 0.05, 2.4, 2.2, "#5f554c"]
+        ],
+        "l-1": [],
+        "g1": [["F", 0.5, 1.2, 0.8, 0.7]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [264.8, 4786, 1.76, 21, 9.4, 5.4, 8.4],
+      "shape": "gable",
+      "wall": "#d8cba6",
+      "roof": "#9c7a6a",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [
+          [-5, 1, "brick"],
+          [4, 1, "brick"]
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.08, 1.2, 0.95, 1.25],
+          ["F", 0.25, 1.2, 0.95, 1.25],
+          ["F", 0.42, 1.2, 0.95, 1.25],
+          ["F", 0.75, 1.2, 0.95, 1.25],
+          ["F", 0.92, 1.2, 0.95, 1.25],
+          ["D", 0.58, 0.4, 0.95, 2.05, "#8a5a3a"],
+          ["F", 0.08, 3.9, 0.95, 1.25],
+          ["F", 0.25, 3.9, 0.95, 1.25],
+          ["F", 0.42, 3.9, 0.95, 1.25],
+          ["F", 0.58, 3.9, 0.95, 1.25],
+          ["F", 0.75, 3.9, 0.95, 1.25],
+          ["F", 0.92, 3.9, 0.95, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.08, 1.2, 0.95, 1.25],
+          ["F", 0.42, 1.2, 0.95, 1.25],
+          ["F", 0.75, 1.2, 0.95, 1.25],
+          ["F", 0.08, 3.9, 0.95, 1.25],
+          ["F", 0.25, 3.9, 0.95, 1.25],
+          ["F", 0.42, 3.9, 0.95, 1.25],
+          ["F", 0.58, 3.9, 0.95, 1.25],
+          ["F", 0.75, 3.9, 0.95, 1.25],
+          ["F", 0.92, 3.9, 0.95, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 0.95, 1.25],
+          ["F", 0.7, 1.2, 0.95, 1.25],
+          ["F", 0.3, 3.9, 0.95, 1.25],
+          ["F", 0.7, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 0.95, 1.25],
+          ["F", 0.72, 1.2, 0.95, 1.25],
+          ["F", 0.28, 3.9, 0.95, 1.25],
+          ["F", 0.72, 3.9, 0.95, 1.25]
+        ]
+      }
+    }
+  ]
+}
