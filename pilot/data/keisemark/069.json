@@ -1,0 +1,113 @@
+{
+  "id": "KEISEMARK-069",
+  "title": "Apenesbakken 2, hus",
+  "facts": [
+    "Huset sees ovenfra i flyfotoet fra 1964, med middels mørkt saltak",
+    "Målt i flyfotoet fra 1964 er huset omtrent 17,8 x 10,0 m, og dagens laserhøyder gir et møne 9,1 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Apenesbakken 2",
+  "property": "131/90",
+  "buildings": [
+    {
+      "box": [274.0, 4618.6, 1.874, 17.8, 10.0, 5.45, 9.14],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#a5594a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.1, 1.95, 1.05, 1.35],
+          ["T", 0.3, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.7, 1.95, 1.05, 1.35],
+          ["T", 0.9, 1.95, 1.05, 1.35],
+          ["T", 0.1, 4.05, 1.05, 1.35],
+          ["T", 0.3, 4.05, 1.05, 1.35],
+          ["T", 0.5, 4.05, 1.05, 1.35],
+          ["T", 0.7, 4.05, 1.05, 1.35],
+          ["T", 0.9, 4.05, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.1, 1.95, 1.05, 1.35],
+          ["T", 0.3, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.7, 1.95, 1.05, 1.35],
+          ["T", 0.9, 1.95, 1.05, 1.35],
+          ["T", 0.1, 4.05, 1.05, 1.35],
+          ["T", 0.3, 4.05, 1.05, 1.35],
+          ["T", 0.5, 4.05, 1.05, 1.35],
+          ["T", 0.7, 4.05, 1.05, 1.35],
+          ["T", 0.9, 4.05, 1.05, 1.35],
+          ["D", 0.6, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.12, 1.05, 1.35],
+          ["T", 0.72, 4.12, 1.05, 1.35],
+          ["T", 0.28, 5.85, 0.95, 1.15],
+          ["T", 0.72, 5.85, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.12, 1.05, 1.35],
+          ["T", 0.72, 4.12, 1.05, 1.35],
+          ["T", 0.28, 5.85, 0.95, 1.15],
+          ["T", 0.72, 5.85, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [284.2, 4635.5],
+          [286.5, 4626.3]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [287.0, 4624.4],
+          [290.9, 4608.9]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["broadleaf", 267.3, 4629.9, 5.0],
+      ["broadleaf", 268.3, 4633.9, 4.3],
+      ["appleInBloom", 263.3, 4626.9, 4.3],
+      ["appleInBloom", 290.3, 4606.9, 3.8],
+      ["appleInBloom", 278.3, 4630.9, 3.4],
+      ["fruit", 282.3, 4619.9, 3.1]
+    ],
+    "bushes": [["bush", 271.3, 4630.9, 1.4]]
+  },
+  "replaces": [[274.4, 4618.6]]
+}
