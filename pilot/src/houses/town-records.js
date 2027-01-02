@@ -189,6 +189,20 @@ const isCleared = (x, y) =>
 /** Trees from the measurements of our time that the photos show were not there. */
 const GONE_TREES = TOWN.flatMap(({ garden }) => garden?.gone ?? []);
 
+/** The same trees, by the square metres that they may be looked for in. */
+const goneIn = new Map();
+
+for (const gone of GONE_TREES)
+  for (const i of [-1, 0, 1])
+    for (const j of [-1, 0, 1]) {
+      const square = `${Math.floor(gone[0]) + i},${Math.floor(gone[1]) + j}`;
+      goneIn.set(square, [...(goneIn.get(square) ?? []), gone]);
+    }
+
+/** Is this one of the trees that were not there? */
+const isGone = (x, y) =>
+  !!goneIn.get(`${Math.floor(x)},${Math.floor(y)}`)?.some(([a, b]) => Math.hypot(x - a, y - b) < 0.5);
+
 /** Metres between a simple house and the place in a file that means it. */
 const SAME_PLACE = 1.5;
 
@@ -210,11 +224,24 @@ SCENE.farHouses = SCENE.farHouses.filter(
  *
  * @param {Array} plant - kind, metres east and north, and height
  */
-const mayGrow = ([, x, y]) =>
-  !isBuilt(x, y, 1.5) && !isCleared(x, y) && !GONE_TREES.some(([a, b]) => Math.hypot(x - a, y - b) < 0.5);
+const mayGrow = ([, x, y]) => !isBuilt(x, y, 1.5) && !isCleared(x, y) && !isGone(x, y);
 
 /** The old oaks that have a place in the open. Where a house stood in the way, the oak is left out. */
 SCENE.oldOaks = DATA['old-oaks'].oaks.filter(([x, y]) => !isBuilt(x, y, 0.8));
+
+/** Metres across the squares that the old oaks are found in. The widest crown reaches less far than this. */
+const OAK_SQUARE = 40;
+
+/** The old oaks that may reach into each square. */
+const oaksNear = new Map();
+
+for (const oak of SCENE.oldOaks)
+  for (const i of [-1, 0, 1])
+    for (const j of [-1, 0, 1]) {
+      const square = `${Math.floor(oak[0] / OAK_SQUARE) + i},${Math.floor(oak[1] / OAK_SQUARE) + j}`;
+      if (!oaksNear.has(square)) oaksNear.set(square, []);
+      oaksNear.get(square).push(oak);
+    }
 
 /**
  * Does a tree or a bush stand so close to an old oak that it is the oak itself, or hidden in its crown?
@@ -222,10 +249,12 @@ SCENE.oldOaks = DATA['old-oaks'].oaks.filter(([x, y]) => !isBuilt(x, y, 0.8));
  * @param {Array} plant - kind, metres east and north, and height
  */
 const isInOak = ([, x, y]) =>
-  SCENE.oldOaks.some(([a, b, , crown]) => {
-    const reach = crown * 0.3;
-    return Math.abs(x - a) < reach && Math.abs(y - b) < reach && Math.hypot(x - a, y - b) < reach;
-  });
+  (oaksNear.get(`${Math.floor(x / OAK_SQUARE)},${Math.floor(y / OAK_SQUARE)}`) ?? []).some(
+    ([a, b, , crown]) => {
+      const reach = crown * 0.3;
+      return Math.abs(x - a) < reach && Math.abs(y - b) < reach && Math.hypot(x - a, y - b) < reach;
+    },
+  );
 
 SCENE.westTrees = SCENE.westTrees.concat(...LANDS.map(({ trees }) => trees));
 for (const list of ['westTrees', 'parkTrees', 'trees', 'bushes'])

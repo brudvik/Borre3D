@@ -7,6 +7,7 @@
 import { smoothstep } from '../core/helpers.js';
 import { trackAt } from '../railway/alignment.js';
 import { ASPHALT_TOP, besideCrossingRoad, sunkInStreet } from '../railway/crossings.js';
+import { drawnHeight, triangleAt } from './drawn-height.js';
 
 /** Metres from the middle of the track to the edge of the bed. The top of the ballast ends at 1.65 metres. */
 const BED_HALF_WIDTH = 1.8;
@@ -40,53 +41,6 @@ const PAVED_SIDE = 3;
 
 /** Digging in one place lowers the ground beside it too, so a few rounds are enough. */
 const ROUNDS = 12;
-
-/**
- * The corners of the terrain triangle below a point, and how much each of them counts there.
- *
- * @param {Object} grid - terrain grid
- * @param {number} x - metres east of the origin
- * @param {number} y - metres north of the origin
- * @returns {number[][]} column, row and weight of each corner, or nothing outside the grid
- */
-function triangleAt(grid, x, y) {
-  const [column, row] = [(x - grid.x0) / grid.d, (grid.y0 - y) / grid.d];
-  if (column < 0 || row < 0 || column >= grid.nx - 1 || row >= grid.ny - 1) return [];
-  const [i, j] = [Math.floor(column), Math.floor(row)];
-  const [u, v] = [column - i, row - j];
-  const shared = [
-    [i + 1, j],
-    [i, j + 1],
-  ];
-  if (u + v <= 1)
-    return [
-      [i, j, 1 - u - v],
-      [...shared[0], u],
-      [...shared[1], v],
-    ];
-  return [
-    [i + 1, j + 1, u + v - 1],
-    [...shared[0], 1 - v],
-    [...shared[1], 1 - u],
-  ];
-}
-
-/**
- * Height in metres of one terrain mesh as it is drawn, or minus infinity outside it.
- *
- * @param {Object} layer - from GROUND_LAYERS
- * @param {number} x - metres east of the origin
- * @param {number} y - metres north of the origin
- */
-export function drawnHeight({ grid, lowerBy }, x, y) {
-  const corners = triangleAt(grid, x, y);
-  if (!corners.length) return -Infinity;
-  return corners.reduce(
-    (sum, [i, j, weight]) =>
-      sum + weight * (grid.H[j * grid.nx + i] / 100 - lowerBy(grid.x0 + i * grid.d, grid.y0 - j * grid.d)),
-    0,
-  );
-}
 
 /**
  * How far the ground may reach above the level of the track at a point in its bed.
@@ -126,6 +80,23 @@ export function bedPoints(track, crossings) {
 }
 
 /**
+ * The part of a grid that lies near a point.
+ *
+ * @param {Object} grid - terrain grid
+ * @param {number[]} place - metres east and north
+ * @param {number} reach - metres to each side
+ * @returns {number[]} first and last column, and first and last row
+ */
+function partNear({ x0, y0, d, nx, ny }, [x, y], reach) {
+  return [
+    Math.max(0, Math.floor((x - reach - x0) / d)),
+    Math.min(nx - 1, Math.ceil((x + reach - x0) / d)),
+    Math.max(0, Math.floor((y0 - y - reach) / d)),
+    Math.min(ny - 1, Math.ceil((y0 - y + reach) / d)),
+  ];
+}
+
+/**
  * Lets the road rise to the planks on both sides of a crossing.
  *
  * @param {Object} layer - from GROUND_LAYERS
@@ -134,8 +105,9 @@ export function bedPoints(track, crossings) {
  */
 function raiseRoad({ grid, lowerBy }, [x, y, level, angle], width) {
   const [cos, sin] = [Math.cos(angle), Math.sin(angle)];
-  for (let j = 0; j < grid.ny; j++)
-    for (let i = 0; i < grid.nx; i++) {
+  const [west, east, north, south] = partNear(grid, [x, y], 20);
+  for (let j = north; j <= south; j++)
+    for (let i = west; i <= east; i++) {
       const [dx, dy] = [grid.x0 + i * grid.d - x, grid.y0 - j * grid.d - y];
       if (Math.abs(dx) + Math.abs(dy) > 20 || lowerBy(x + dx, y + dy)) continue;
       const [along, across] = [Math.abs(dx * cos + dy * sin), Math.abs(dy * cos - dx * sin)];
@@ -157,8 +129,9 @@ function raiseRoad({ grid, lowerBy }, [x, y, level, angle], width) {
 function paveRoad({ grid }, track, crossing) {
   const middle = track.distanceAt(...crossing.at);
   const rails = Array.from({ length: 121 }, (_, i) => track.at(middle - 30 + i / 2));
-  for (let j = 0; j < grid.ny; j++)
-    for (let i = 0; i < grid.nx; i++) {
+  const [west, east, north, south] = partNear(grid, crossing.at, 34);
+  for (let j = north; j <= south; j++)
+    for (let i = west; i <= east; i++) {
       const [x, y] = [grid.x0 + i * grid.d, grid.y0 - j * grid.d];
       const beside = besideCrossingRoad(crossing, x, y);
       if (Math.hypot(x - crossing.at[0], y - crossing.at[1]) > 34) continue;
@@ -250,6 +223,25 @@ function closeSeam(fine, whole) {
   for (const i of [0, fine.nx - 1]) join(fine.ny, (j) => [i, j]);
 }
 
+/** Points that are looked at together, when those near a grid are picked out. */
+const TOGETHER = 900;
+
+/**
+ * Divides points into groups that follow each other, each with the area that it covers.
+ *
+ * @param {number[][]} points - metres east and north, and a height
+ * @returns {{some: number[][], area: number[]}[]} the area is west, east, south and north
+ */
+function groupPoints(points) {
+  const groups = [];
+  for (let first = 0; first < points.length; first += TOGETHER) {
+    const some = points.slice(first, first + TOGETHER);
+    const [xs, ys] = [0, 1].map((k) => some.map((point) => point[k]));
+    groups.push({ some, area: [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)] });
+  }
+  return groups;
+}
+
 /**
  * Lowers the ground below the tracks, and no more than it takes. At the crossings the road reaches the planks.
  *
@@ -259,7 +251,7 @@ function closeSeam(fine, whole) {
  */
 export function digTrackBeds(layers, tracks, crossings) {
   // every track is laid before the first spade goes in, because it follows the ground
-  const points = tracks.map((track) => bedPoints(track, crossings)).flat();
+  const groups = tracks.flatMap((track) => groupPoints(bedPoints(track, crossings)));
   const open = crossings.filter(({ heading }) => heading === undefined);
   const paved = crossings.filter((crossing) => !open.includes(crossing));
   const places = open.map(({ at }) => {
@@ -271,7 +263,13 @@ export function digTrackBeds(layers, tracks, crossings) {
       open.forEach(({ width }, i) => raiseRoad(layer, places[i], width));
       for (const crossing of paved) paveRoad(layer, tracks[0], crossing);
     }
-    digBelow(layer, points);
+    const { x0, y0, nx, ny, d } = layer.grid;
+    const isNear = ({ area: [west, east, south, north] }) =>
+      east >= x0 && west <= x0 + nx * d && north >= y0 - ny * d && south <= y0;
+    digBelow(
+      layer,
+      groups.filter(isNear).flatMap(({ some }) => some),
+    );
   }
   const grids = layers.map(({ grid }) => grid);
   for (const fine of grids.filter((grid) => grid.fine)) {

@@ -40,7 +40,8 @@ globalThis.DATA = {
 };
 const railway = await import('../../src/railway/alignment.js');
 const { GROUND_LAYERS } = await import('../../src/ground/ground-layers.js');
-const { bedPoints, digBelowRoads, digTrackBeds, drawnHeight } = await import('../../src/ground/track-bed.js');
+const { bedPoints, digBelowRoads, digTrackBeds } = await import('../../src/ground/track-bed.js');
+const { drawnHeight } = await import('../../src/ground/drawn-height.js');
 
 const { LEVEL_CROSSINGS, RAVEIEN_CROSSING, besideCrossingRoad } =
   await import('../../src/railway/crossings.js');

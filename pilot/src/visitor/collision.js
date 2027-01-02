@@ -52,10 +52,10 @@ export function canStand(east, north) {
 export const movingObstacles = [];
 
 /** The obstacles are kept in an 8 m grid, so only the nearest ones are tested. */
-let obstacleCells = null;
+let obstacleCells = new Map();
 
-/** Number of obstacles in the grid. The grid is rebuilt when this is out of date. */
-let indexedCount = -1;
+/** Number of obstacles in the grid. New ones are added when this is out of date. */
+let indexedCount = 0;
 
 /**
  * Is the point clear of all obstacles?
@@ -66,9 +66,10 @@ let indexedCount = -1;
  */
 export function isFree(east, north, feet = null) {
   if (indexedCount != obstacles.length) {
-    obstacleCells = new Map();
-    indexedCount = obstacles.length;
-    for (const h of obstacles) {
+    // while the world is built, obstacles are only added, and then the new ones are enough
+    if (indexedCount > obstacles.length) [obstacleCells, indexedCount] = [new Map(), 0];
+    for (; indexedCount < obstacles.length; indexedCount++) {
+      const h = obstacles[indexedCount];
       const [x, y, t, l, w] = h,
         c = Math.abs(Math.cos(t)),
         s = Math.abs(Math.sin(t)),
@@ -84,10 +85,10 @@ export function isFree(east, north, feet = null) {
   const nearest = obstacleCells.get(Math.floor(east / 8) * 8192 + Math.floor(north / 8)) ?? [];
   const covers = ([x, y, angle, length, width, low, high]) => {
     if (feet !== null && low !== undefined && (feet < low || feet > high)) return false;
-    const dx = east - x,
-      dy = north - y,
-      cos = Math.cos(angle),
-      sin = Math.sin(angle);
+    const [dx, dy] = [east - x, north - y];
+    // most of them are too far away, whatever way they turn
+    if (Math.abs(dx) + Math.abs(dy) > 1.5 * (length + width)) return false;
+    const [cos, sin] = [Math.cos(angle), Math.sin(angle)];
     return Math.abs(dx * cos + dy * sin) < length && Math.abs(-dx * sin + dy * cos) < width;
   };
   return !nearest.some(covers) && !movingObstacles.some(covers);
