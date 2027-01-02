@@ -55,6 +55,7 @@ import { buildOilTanks } from './oil-tanks.js';
 import { buildPond } from './pond.js';
 import { buildSportsHouse } from './sports-house.js';
 import { buildPhoneBoxes } from './phone-boxes.js';
+import { buildSquareEdge } from './square-edge.js';
 import { furnishSquare } from './square-furniture.js';
 import { dressPreusFoto } from './preus-foto.js';
 import { buildSquareThings } from './square-things.js';
@@ -97,10 +98,10 @@ const TORGET_CARS = [
   [1714.6, 3740.2, 'van', '#ddd7c6', 47],
   [1706.6, 3730.8, 'car', '#e4e0d4', -38],
   [1705.6, 3728.6, 'car', '#20262b', -38],
-  [1703.6, 3726.6, 'car', '#8c8f8a', -38],
+  [1703.6, 3726.6, 'car', '#7fa08e', -38],
   [1702.2, 3724.8, 'car', '#e0dccf', -38],
   [1700.4, 3722.6, 'car', '#23303d', -38],
-  [1698, 3720, 'car', '#d8d2c2', -38],
+  [1698, 3720, 'car', '#dccb8f', -38],
   [1696.6, 3718.2, 'car', '#2b2d30', -38],
   [1691.4, 3713, 'car', '#d9d5ca', -38],
   [1711.4, 3727.6, 'car', '#8a9a9c', -42],
@@ -109,33 +110,33 @@ const TORGET_CARS = [
   [1727, 3729.6, 'car', '#262b30', 45],
   [1729, 3727.4, 'car', '#e2ddcf', 45],
   [1731, 3725.6, 'car', '#3a4550', 45],
-  [1732.8, 3724.2, 'car', '#5b6a70', 45],
+  [1732.8, 3724.2, 'car', '#5f86a0', 45],
   [1735, 3722.6, 'van', '#e5e1d5', 45],
   [1736.8, 3720.8, 'car', '#2c3a45', 45],
   [1738.4, 3718.8, 'car', '#191c1f', 45],
-  [1740.6, 3717.2, 'car', '#4b5a52', 45],
+  [1740.6, 3717.2, 'car', '#3f6152', 45],
   [1742.6, 3715.4, 'car', '#e6e2d6', 45],
   [1748.8, 3709.6, 'car', '#ddd9cc', 60],
   [1717.4, 3717.4, 'car', '#d8d3c4', -40],
   [1720.4, 3718.6, 'car', '#8d8a80', -40],
-  [1724.2, 3716, 'car', '#6f6a60', -42],
+  [1724.2, 3716, 'car', '#8a3b2f', -42],
   [1721.8, 3713, 'car', '#ece8dc', -40],
   [1719.4, 3710.8, 'car', '#dad6c9', -40],
   [1717, 3708.4, 'car', '#30383d', -40],
   [1715.4, 3705.8, 'car', '#e7e3d8', -40],
   [1711.6, 3709.2, 'car', '#23272b', -42],
   [1709.4, 3706.8, 'car', '#5c6970', -40],
-  [1707.6, 3705, 'car', '#dfdbce', -40],
+  [1707.6, 3705, 'car', '#bcd0d6', -40],
   [1713.6, 3702.6, 'car', '#e9e5da', -40],
-  [1709.6, 3700.2, 'car', '#454f55', -40],
+  [1709.6, 3700.2, 'car', '#5a2326', -40],
   [1707.6, 3698, 'car', '#e0dccf', -40],
-  [1721.4, 3690, 'car', '#e8e4d8', -52],
+  [1721.4, 3690, 'car', '#c9d3c2', -52],
   [1723.6, 3692, 'car', '#a3a69f', -52],
-  [1725.8, 3693.2, 'car', '#7a7d78', -52],
-  [1728, 3695, 'car', '#c9c4b5', -52],
-  [1730.6, 3696.6, 'car', '#23292e', -55],
+  [1725.8, 3693.2, 'car', '#7d8a92', -52],
+  [1728, 3695, 'car', '#d8c79a', -52],
+  [1730.6, 3696.6, 'car', '#4a1f22', -55],
   [1732.8, 3698.4, 'car', '#e2decf', -60],
-  [1735.4, 3699.4, 'car', '#39434a', -72],
+  [1735.4, 3699.4, 'car', '#24463c', -72],
   [1738.6, 3699.4, 'car', '#efebe0', -80],
 ];
 
@@ -168,6 +169,7 @@ export function buildHortenTown() {
   buildSquareThings();
   buildPhoneBoxes();
   furnishSquare();
+  buildSquareEdge();
   buildFireStation();
   layFishShopFront();
   buildAlfredBerg();
