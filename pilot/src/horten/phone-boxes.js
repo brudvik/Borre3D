@@ -1,5 +1,6 @@
 /**
- * @file The two red telephone boxes below the chestnuts on Torget (HORTEN-645).
+ * @file The two red telephone boxes below the chestnuts on Torget (HORTEN-645), and one like them in Selvikveien
+ * (FALKENSTEN-203).
  *
  * They are from a colour photo of the market from 1966. The place is worked out from it, and the insides are assumed.
  */
@@ -63,11 +64,20 @@ function hangCoinPhone(build, X, back) {
   build.box(0.2, 0.04, 0.19, paint('#b9b5aa'), X + 0.17, 1.1, back + 0.16);
 }
 
-/**
- * Builds the boxes: a red frame, glass in three sides, and a pale roof.
- */
+/** Builds the boxes on Torget and the one in Selvikveien. */
 export function buildPhoneBoxes() {
-  const { build, length, width, eaves, deep } = startHouse('HORTEN-645');
+  standPhoneBoxes('HORTEN-645', [-1, 1]);
+  standPhoneBoxes('FALKENSTEN-203', [0]);
+}
+
+/**
+ * Builds boxes side by side: a red frame, glass in three sides, and a pale roof.
+ *
+ * @param {string} id - number of the house
+ * @param {number[]} places - for each box: -1 or 1 for one of two, and 0 for a single one
+ */
+function standPhoneBoxes(id, places) {
+  const { build, length, width, eaves, deep } = startHouse(id);
   const red = paint('#a3222a', { roughness: 0.4 });
   const [a, b] = [length / 2, width / 2];
   const post = 0.07;
@@ -77,7 +87,7 @@ export function buildPhoneBoxes() {
   build.box(length, 0.24, width, red, 0, eaves - 0.24, 0);
   build.box(length, eaves - 0.3, 0.05, red, 0, 0.08, -b + 0.025);
   build.box(length - 0.1, 0.02, width - 0.1, paint('#e9e5d8'), 0, eaves - 0.26, 0);
-  for (const X of [-a, 0, a].map((at) => at - (Math.sign(at) * post) / 2)) {
+  for (const X of (places.length > 1 ? [-a, 0, a] : [-a, a]).map((at) => at - (Math.sign(at) * post) / 2)) {
     build.box(post, eaves - 0.3, post, red, X, 0.08, b - post / 2);
     build.box(post, eaves - 0.3, post, red, X, 0.08, -b + post / 2);
     // the sides: a panel below and glass above
@@ -85,8 +95,8 @@ export function buildPhoneBoxes() {
     build.box(0.012, eaves - 0.95, width - 2 * post, PLAIN_PANE, X, 0.68, 0);
     build.box(0.045, 0.05, width - 0.1, red, X, 1.35, 0);
   }
-  for (const middle of [-a / 2, a / 2]) {
-    const wide = a - post * 1.5;
+  for (const middle of places.map((side) => (side * a) / 2)) {
+    const wide = length / places.length - post * 1.5;
     build.add(new THREE.PlaneGeometry(wide, 0.17), phoneSign(), middle, eaves - 0.12, b + 0.006);
     // the door: a frame, a panel below and three panes
     for (const side of [-1, 1])

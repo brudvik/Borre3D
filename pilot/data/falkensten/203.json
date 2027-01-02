@@ -1,0 +1,24 @@
+{
+  "id": "FALKENSTEN-203",
+  "title": "Telefonkiosken i Selvikveien",
+  "facts": [
+    "En telefonkiosk sto på hjørnet der Selvikveien tar av fra Gamleveien, ved det øverste rekkehuset",
+    "Widerøes fotografi fra juli 1960 viser kiosken, og i mai 1964 synes taket og skyggen på samme sted",
+    "Kiosken er tegnet lik de to røde på Torget i Horten. Apparatet, hylla og katalogene er antatt"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002407",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse og tak"
+  ],
+  "missing": ["Når kiosken ble satt opp"],
+  "basis": "drawn",
+  "buildings": [
+    {
+      "box": [181.8, 5392.6, 2.79, 1.1, 1.02, 2.3, 2.4],
+      "shape": "flat",
+      "wall": "#a3222a",
+      "roof": "#d5d1c4",
+      "drawn": "near"
+    }
+  ]
+}
