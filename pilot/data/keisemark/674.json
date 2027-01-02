@@ -1,0 +1,122 @@
+{
+  "id": "KEISEMARK-674",
+  "title": "Utheims gate 8, hvitt hus",
+  "facts": [
+    "To etasjes hvitt hus med rødt saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees ark",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,0 x 9,5 m",
+    "Ved siden av sto et uthus eller en garasje"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002452: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Utheims gate 8",
+  "property": "128/68",
+  "buildings": [
+    {
+      "box": [1253.5, 3881.2, 0.785, 10.0, 9.5, 4.4, 7.87],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#9c4f42",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "wings": [
+          {
+            "from": -3.2,
+            "to": -0.8,
+            "out": 0.06,
+            "eave": 4.65,
+            "ridge": 5.95,
+            "shape": "gable",
+            "features": [["T", 0.5, 3.5, 0.95, 1.2]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.5, 3.0, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.17, 3.0, 1.05, 1.35],
+          ["T", 0.5, 3.0, 1.05, 1.35],
+          ["T", 0.83, 3.0, 1.05, 1.35],
+          ["D", 0.67, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.5, 3.6, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.6, 1.05, 1.35],
+          ["T", 0.72, 3.6, 1.05, 1.35],
+          ["T", 0.28, 4.71, 0.95, 1.15],
+          ["T", 0.72, 4.71, 0.95, 1.15]
+        ]
+      }
+    },
+    {
+      "box": [1241.9, 3875.5, 0.785, 7.1, 4.9, 3.2, 5.46],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#8b8c88",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.05, 2.3, 2.0],
+          ["T", 0.75, 1.0, 0.9, 0.8]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 1268.8, 3882.5, 4.4],
+      ["appleInBloom", 1268.8, 3875.5, 3.5],
+      ["fruit", 1258.8, 3895.5, 3.2],
+      ["appleInBloom", 1260.8, 3888.5, 4.5],
+      ["appleInBloom", 1260.8, 3873.5, 4.5]
+    ],
+    "bushes": [
+      ["bush", 1246.8, 3888.5, 1.8],
+      ["bush", 1263.8, 3879.5, 1.7]
+    ]
+  },
+  "replaces": [
+    [1252.8, 3881.5],
+    [1241.9, 3875.5]
+  ]
+}
