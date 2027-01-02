@@ -1,0 +1,95 @@
+{
+  "id": "HORTEN-711",
+  "title": "Arne Beckers gate 44, teglrødt murhus",
+  "facts": [
+    "Teglrødt murhus med brunt halvvalmet tak, slik fargefotoet fra 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,2 x 9,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002548. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og nordøst sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Arne Beckers gate 44",
+  "property": "127/52",
+  "buildings": [
+    {
+      "box": [861.2, 2690.7, 1.06, 10.2, 9.0, 3.3, 7.08],
+      "shape": "gable",
+      "wall": "#b56a52",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "halfHip": 0.4,
+        "wallKind": 6
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.4, 1.05, 1.35],
+          ["T", 0.5, 1.4, 1.05, 1.35],
+          ["T", 0.83, 1.4, 1.05, 1.35],
+          ["D", 0.67, 0.45, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35],
+          ["T", 0.28, 3.74, 0.95, 1.15],
+          ["T", 0.72, 3.74, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35],
+          ["T", 0.28, 3.74, 0.95, 1.15],
+          ["T", 0.72, 3.74, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [847.4, 2685.5],
+          [851.9, 2696.1]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [852.7, 2698.0],
+          [855.0, 2703.5]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["fruit", 856.5, 2699.0, 3.2],
+      ["appleInBloom", 866.5, 2685.0, 4.2],
+      ["appleInBloom", 873.5, 2684.0, 4.2],
+      ["fruit", 871.5, 2680.0, 4.3],
+      ["appleInBloom", 854.5, 2696.0, 3.8],
+      ["appleInBloom", 872.5, 2693.0, 4.1],
+      ["fruit", 871.5, 2687.0, 3.2]
+    ]
+  },
+  "replaces": [[861.3, 2690.7]]
+}
