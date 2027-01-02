@@ -1,0 +1,120 @@
+{
+  "id": "HORTEN-980",
+  "title": "Grendeveien 23, hvitt hus",
+  "facts": [
+    "Hvitt hus med rødt saltak, slik fargefotoet fra 1960 viser",
+    "På fotoet sees garasje i kjelleren",
+    "Målt i flyfotoet fra 1964 er huset omtrent 15,8 x 8,5 m, og dagens laserhøyder gir et møne 7,3 m over bakken",
+    "Ved siden av sto et uthus eller en garasje"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002580. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Grendeveien 23",
+  "property": "21/156",
+  "buildings": [
+    {
+      "box": [478.3, 2376.1, 1.232, 15.8, 8.5, 3.9, 7.26],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#9c4f42",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.96,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.81, 1.05, 1.35],
+          ["T", 0.5, 1.81, 1.05, 1.35],
+          ["L", 0.8, 0.1, 2.4, 2.1]
+        ],
+        "l-1": [
+          ["T", 0.12, 1.81, 1.05, 1.35],
+          ["T", 0.38, 1.81, 1.05, 1.35],
+          ["T", 0.62, 1.81, 1.05, 1.35],
+          ["T", 0.88, 1.81, 1.05, 1.35],
+          ["D", 0.5, 0.86, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.81, 1.05, 1.35],
+          ["T", 0.72, 1.81, 1.05, 1.35],
+          ["T", 0.28, 4.16, 0.95, 1.15],
+          ["T", 0.72, 4.16, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.81, 1.05, 1.35],
+          ["T", 0.72, 1.81, 1.05, 1.35],
+          ["T", 0.5, 4.46, 0.95, 1.15]
+        ]
+      }
+    },
+    {
+      "box": [500.8, 2375.7, -0.349, 5.0, 3.2, 3.2, 4.76],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#8b8c88",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [["L", 0.5, 0.05, 2.3, 2.0]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [462.8, 2368.5],
+          [466.5, 2380.4]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [467.6, 2383.8],
+          [469.5, 2390.0]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["fruit", 472.6, 2381.4, 3.9],
+      ["appleInBloom", 495.6, 2379.4, 4.4],
+      ["appleInBloom", 474.6, 2386.4, 3.1],
+      ["appleInBloom", 485.6, 2374.4, 4.2],
+      ["appleInBloom", 489.6, 2375.4, 3.5],
+      ["appleInBloom", 487.6, 2383.4, 4.2],
+      ["fruit", 495.6, 2372.4, 4.2]
+    ]
+  },
+  "replaces": [
+    [478.3, 2375.8],
+    [500.9, 2375.6]
+  ]
+}
