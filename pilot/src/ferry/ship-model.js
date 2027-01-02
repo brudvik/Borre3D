@@ -4,8 +4,9 @@
 import { createBuilder } from '../core/builder.js';
 import { lampGlobe } from '../core/indoor-light.js';
 import { scene } from '../core/stage.js';
+import { addShipFlag } from '../landmarks/flags.js';
 import { HULL_PAINT, buildHull } from './ship-hull.js';
-import { BULWARK, DECKS, HULL_HALF, SHIP_GATES } from './ship-plan.js';
+import { BULWARK, DECKS, FLAGSTAFF, HULL_HALF, SHIP_GATES } from './ship-plan.js';
 import { SHIP_LAMPS } from './ship-paint.js';
 import { furnishSaloons } from './ship-rooms.js';
 import { dressBulkheads } from './ship-walls.js';
@@ -63,5 +64,7 @@ export function buildShip(ship) {
   group.add(plank);
   group.scale.set(ship.scale[0], 1, ship.scale[1]);
   scene.add(group);
+  const [along, up] = FLAGSTAFF;
+  addShipFlag(group, [along, 0, up + 2], 2.2);
   return { ...ship, group, inside, plank, gates: hangShipGates(group), wake: buildWake(ship) };
 }

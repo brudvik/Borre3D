@@ -2,9 +2,8 @@
  * @file The funnels, masts and lifeboats of the ferry, and the winches and the name at both ends.
  */
 import { canvasTexture, paint, standardMaterial } from '../core/materials.js';
-import { flagMaterial } from '../landmarks/flags.js';
 import { HULL_PAINT } from './ship-hull.js';
-import { BULWARK, DECKS, FUNNELS, HULL_HALF, LIFEBOATS, halfBeamAt } from './ship-plan.js';
+import { BULWARK, DECKS, FLAGSTAFF, FUNNELS, LIFEBOATS, halfBeamAt } from './ship-plan.js';
 
 /**
  * One funnel: long and narrow, with round corners, and a little shorter at the top.
@@ -90,7 +89,7 @@ function addStay(build, from, to) {
 }
 
 /**
- * Two white masts with stays, and the flag.
+ * Two white masts with stays, and the staff for the flag, which `ship-model.js` hoists.
  *
  * @param {Object} build - from createBuilder
  */
@@ -116,14 +115,8 @@ export function addMasts(build) {
   addStay(build, [12.3, 24, 0], [-18, 21.8, 0]);
   addStay(build, [12.3, 24, 0], [31, BULWARK, 0]);
   addStay(build, [-18, 21.8, 0], [-31, BULWARK, 0]);
-  const X = -HULL_HALF.length + 0.5;
-  build.add(new THREE.CylinderGeometry(0.035, 0.05, 4.2, 8), HULL_PAINT.white, X, BULWARK + 2, 0);
-  const cloth = new THREE.PlaneGeometry(2.2, 1.6, 12, 1).translate(1.1, 0, 0);
-  const { position } = cloth.attributes;
-  for (let i = 0; i < position.count; i++)
-    position.setZ(i, Math.sin(position.getX(i) * 3.4) * 0.12 * position.getX(i));
-  cloth.computeVertexNormals();
-  build.add(cloth, flagMaterial(), X, BULWARK + 3.2, 0, 0, 0.35);
+  const [along, up] = FLAGSTAFF;
+  build.add(new THREE.CylinderGeometry(0.035, 0.05, 4.2, 8), HULL_PAINT.white, along, up, 0);
 }
 
 /**

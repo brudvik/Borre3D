@@ -18,6 +18,9 @@ export const HULL_HALF = { length: 32.1, beam: 6.65 };
 /** The top of the hull at both ends, where people stand behind it. */
 export const BULWARK = 7.55;
 
+/** The staff for the flag at the stern: metres along the ship, and the height of its middle. */
+export const FLAGSTAFF = [0.5 - HULL_HALF.length, BULWARK + 2];
+
 /** Heights of the windows of the saloons above the passenger deck. */
 export const SALOON_PANE = { low: 0.92, high: 2 };
 

@@ -4,9 +4,16 @@
 import { canvasTexture, standardMaterial } from '../core/materials.js';
 import { addMesh, buildGeometry } from '../core/meshes.js';
 import { weather } from '../weather/conditions.js';
-import { advanceWaves, FLAG_GRID, flagLift, shapeFlag } from './flag-motion.js';
+import { windAt } from '../weather/gusts.js';
+import { FLAG_GRID, moveCloth, restingCloth, shapeFlag } from './flag-motion.js';
 
-/** All the flags. Their cloth is recalculated every frame. The wind blows from the west-northwest. */
+/** Flags farther away than this stand still, in metres. */
+const FLAG_SIGHT = 900;
+
+/** A ship that moves faster than this has been put in another place, in metres per second. */
+const FASTEST_SHIP = 25;
+
+/** All the flags. Their cloth is recalculated every frame. */
 const flags = [];
 
 /** The cloth of the flags, made the first time it is needed. */
@@ -41,49 +48,86 @@ export function flagMaterial() {
 }
 
 /**
+ * Makes the cloth of a flag, which shapeFlag bends.
+ *
+ * @param {number} length - of the flag in metres
+ * @param {THREE.Material} material - the cloth
+ */
+function sewFlag(length, material) {
+  const [along, down] = FLAG_GRID;
+  const [uvs, indices] = [[], []];
+  for (let i = 0; i <= along; i++)
+    for (let j = 0; j <= down; j++) {
+      uvs.push(i / along, 1 - j / down);
+      if (i && j) {
+        const [a, b] = [(i - 1) * (down + 1) + j, i * (down + 1) + j];
+        indices.push(a - 1, a, b, a - 1, b, b - 1);
+      }
+    }
+  const geometry = buildGeometry(new Float32Array((along + 1) * (down + 1) * 3), uvs, indices);
+  const mesh = addMesh(geometry, material);
+  mesh.frustumCulled = false;
+  const points = geometry.attributes.position;
+  /** Bends the cloth, which is tied at a place and points a way in radians. */
+  const bend = (cloth, [x, y, z], heading) => {
+    const [cos, sin] = [Math.cos(heading), Math.sin(heading)];
+    shapeFlag(length, cloth, (n, out, up, aside) =>
+      points.setXYZ(n, x + cos * (out + 0.08) - sin * aside, z + up, -(y + sin * (out + 0.08) + cos * aside)),
+    );
+    points.needsUpdate = true;
+    geometry.computeVertexNormals();
+  };
+  return { mesh, bend };
+}
+
+/**
  * Hoists a flag, and stores how its cloth moves.
  *
  * @param {number} x - metres east of the origin
  * @param {number} y - metres north of the origin
  * @param {number} z - height above sea level in metres
  * @param {number} poleHeight - height of the pole in metres
- * @param {THREE.Material} [cloth] - another flag than the Norwegian
+ * @param {THREE.Material} [material] - another flag than the Norwegian
  */
-export function addFlag(x, y, z, poleHeight, cloth = flagMaterial()) {
-  const [N, M] = FLAG_GRID,
-    L = flagLength(poleHeight),
-    p = new Float32Array((N + 1) * (M + 1) * 3),
-    uvs = [],
-    indices = [],
-    phase = x * 0.7;
-  for (let i = 0; i <= N; i++)
-    for (let j = 0; j <= M; j++) {
-      uvs.push(i / N, 1 - j / M);
-      if (i && j) {
-        const a = (i - 1) * (M + 1) + j,
-          b = i * (M + 1) + j;
-        indices.push(a - 1, a, b, a - 1, b, b - 1);
-      }
-    }
-  const g = buildGeometry(p, uvs, indices),
-    o = addMesh(g, cloth),
-    at = g.attributes.position;
-  o.frustumCulled = false;
-  let way = phase;
-  const pose = (time, wind, dt) => {
-    const lift = flagLift(wind, time, phase),
-      angle = -0.45 + 0.12 * Math.sin(time * 0.17 + phase),
-      cos = Math.cos(angle),
-      sin = Math.sin(angle);
-    way = advanceWaves(way, lift, dt);
-    shapeFlag(L, lift, way, (n, out, up, aside) =>
-      at.setXYZ(n, x + cos * (out + 0.08) - sin * aside, z + up, -(y + sin * (out + 0.08) + cos * aside)),
-    );
-    at.needsUpdate = true;
-    g.computeVertexNormals();
-  };
-  pose(0, weather.wind, 0);
-  flags.push({ x, y, pose });
+export function addFlag(x, y, z, poleHeight, material = flagMaterial()) {
+  const { bend } = sewFlag(flagLength(poleHeight), material);
+  const cloth = restingCloth(windAt(weather.wind, 0, x, y), x * 0.7);
+  bend(cloth, [x, y, z], cloth.heading);
+  flags.push({
+    place: () => [x, y],
+    wave: (time, dt) => {
+      moveCloth(cloth, windAt(weather.wind, time, x, y), dt);
+      bend(cloth, [x, y, z], cloth.heading);
+    },
+  });
+}
+
+/**
+ * Hoists a flag on a ship. The wind that the ship makes herself works on it too, so under way it streams aft.
+ *
+ * @param {THREE.Group} ship - what the flag follows
+ * @param {number[]} at - where the top of the flag is tied, in the metres of the ship: along, across and up
+ * @param {number} length - of the flag in metres
+ */
+export function addShipFlag(ship, at, length) {
+  const { mesh, bend } = sewFlag(length, flagMaterial());
+  ship.add(mesh);
+  const cloth = restingCloth(windAt(weather.wind, 0, 0, 0), 0);
+  bend(cloth, at, cloth.heading);
+  let before = null;
+  flags.push({
+    place: () => [ship.position.x, -ship.position.z],
+    wave: (time, dt) => {
+      const { x, z } = ship.position;
+      const { speed, heading } = windAt(weather.wind, time, x, -z);
+      let [east, north] = before && dt ? [(x - before[0]) / dt, (before[1] - z) / dt] : [0, 0];
+      if (Math.hypot(east, north) > FASTEST_SHIP) [east, north] = [0, 0];
+      before = [x, z];
+      const [along, across] = [speed * Math.cos(heading) - east, speed * Math.sin(heading) - north];
+      moveCloth(cloth, { speed: Math.hypot(along, across), heading: Math.atan2(across, along) }, dt);
+      bend(cloth, at, cloth.heading - ship.rotation.y);
+    },
+  });
 }
 
 /**
@@ -95,5 +139,8 @@ export function addFlag(x, y, z, poleHeight, cloth = flagMaterial()) {
  * @param {number} y - metres north of the origin
  */
 export function waveFlags(time, dt, x, y) {
-  for (const f of flags) if (Math.hypot(f.x - x, f.y - y) < 900) f.pose(time, weather.wind, dt);
+  for (const { place, wave } of flags) {
+    const [east, north] = place();
+    if (Math.hypot(east - x, north - y) < FLAG_SIGHT) wave(time, dt);
+  }
 }
