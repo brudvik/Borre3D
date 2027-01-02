@@ -8,12 +8,19 @@
  */
 import { createBuilder } from '../core/builder.js';
 import { whitePaint } from '../core/building-parts.js';
-import { paint } from '../core/materials.js';
 import { obstacles, walkAlong } from '../core/meshes.js';
 import { addFloor } from '../core/storeys.js';
 import { QUAY_HEIGHT } from './berths.js';
 import { BERTH_BLACK, buildTerraceShed, driveBasinDolphin, placeFerryBoard } from './north-berth-shed.js';
-import { GREY_TIMBER, PIPE_RAIL, QUAY_SIDE, QUAY_TOP, TARRED_TIMBER, bendPipe } from './quay-parts.js';
+import {
+  GREY_TIMBER,
+  PIPE_RAIL,
+  QUAY_SIDE,
+  QUAY_TOP,
+  TARRED_TIMBER,
+  bendPipe,
+  hangChain,
+} from './quay-parts.js';
 
 /** Where a ship met the ramp, and the direction out over the water. */
 const NORTH_TIP = { at: [1938.6, 3387], out: -0.675 };
@@ -191,31 +198,12 @@ function raiseLiftTowers(build) {
  */
 function guardCastCorner(parts) {
   const [a, b] = CAST_CORNER;
-  const chain = paint('#4a4a48', { metalness: 0.4, roughness: 0.6 });
   walkAlong(
     [b, a],
     (x, y, long, angle) => {
       const build = createBuilder(x, y, QUAY_HEIGHT, angle, parts);
       build.box(0.09, 0.95, 0.09, PIPE_RAIL, -long / 2, 0, 0.3);
-      for (const up of [0.45, 0.88])
-        for (let i = 0; i < 6; i++) {
-          const [u, v] = [i / 6, (i + 1) / 6];
-          const sag = (t) => up - 0.22 * (1 - (2 * t - 1) ** 2);
-          const [low, high] = [sag(u), sag(v)];
-          const step = long / 6;
-          build.box(
-            Math.hypot(step, high - low),
-            0.03,
-            0.03,
-            chain,
-            -long / 2 + step * (i + 0.5),
-            (low + high) / 2,
-            0.3,
-            0,
-            0,
-            Math.atan2(high - low, step),
-          );
-        }
+      for (const up of [0.45, 0.88]) hangChain(build, long, up, 0.3);
       obstacles.push([x, y, angle, long / 2, 0.35]);
     },
     2.2,

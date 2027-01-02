@@ -95,11 +95,18 @@ const BOLLARDS = [
   [1953, 3392],
 ];
 
-/** The slope of rubble below the north part of the promenade. */
+/** The slopes of rubble below the promenade, on both sides of the pier. */
 const PROMENADE_RUBBLE = [
-  [1905, 3355.5],
-  [1925, 3380],
-  [1930.5, 3387],
+  [
+    [1879.5, 3322.8],
+    [1886, 3332],
+    [1895.5, 3345.3],
+  ],
+  [
+    [1905, 3355.5],
+    [1925, 3380],
+    [1930.5, 3387],
+  ],
 ];
 
 /**
@@ -171,27 +178,24 @@ function coverStoneShores() {
  */
 function placeRubble() {
   const stones = [];
-  walkAlong(
-    PROMENADE_RUBBLE,
-    (x, y, long, angle) => {
-      for (let i = 0; i < 12; i++) {
-        const out = randomBetween(-0.4, 4.2);
-        const along = randomBetween(-long / 2, long / 2);
-        const size = randomBetween(0.6, 1.4);
-        const [cos, sin] = [Math.cos(angle), Math.sin(angle)];
-        const height = 1.75 - Math.max(0, out) * 0.5;
-        stones.push([
-          x + cos * along + sin * out,
-          y + sin * along - cos * out,
-          height,
-          size * 1.3,
-          size * 0.8,
-          size,
-        ]);
-      }
-    },
-    2,
-  );
+  const heap = (x, y, long, angle) => {
+    for (let i = 0; i < 12; i++) {
+      const out = randomBetween(0.8, 4.4);
+      const along = randomBetween(-long / 2, long / 2);
+      const size = randomBetween(0.6, 1.4);
+      const [cos, sin] = [Math.cos(angle), Math.sin(angle)];
+      const height = 1.75 - Math.max(0, out) * 0.5;
+      stones.push([
+        x + cos * along + sin * out,
+        y + sin * along - cos * out,
+        height,
+        size * 1.3,
+        size * 0.8,
+        size,
+      ]);
+    }
+  };
+  for (const line of PROMENADE_RUBBLE) walkAlong(line, heap, 2);
   scatterStones(stones, '#a29b90');
 }
 

@@ -250,8 +250,9 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
   at night, and the crossing time of 28 minutes.
 - Bastø I: length and width from the register of ships, the rest measured in photos from 1964 and 1965 (Normann, National
   Library). The rooms inside, and the Bastø II of 1961: [The ferry](SOURCES-FERRY.md).
-- Horten: ramp and waiting room as in photos from 1950 and 1966, the promenade as in a postcard from 1965 (Normann), and
-  the rest from the aerial photo of 14 June 1954 (©norgeibilder.no). Most colours and the painted lanes are assumed.
+- Horten: ramp and waiting room as in photos from 1950 and 1966, the promenade as in two postcards in
+  colour, from about 1958 and 1965 (Normann; the first as shown by «Horten før og nå»), and the rest from the aerial
+  photos of 14 June 1954 and 18 May 1964 (©norgeibilder.no). Most other colours are assumed. The postcards show the lanes.
 - The hydrofoil jetty in Horten (HORTEN-646): built in April 1964, in use from 1 May (Gjengangeren 16 and 18 April and
   2 May 1964, [Lokalhistoriewiki](https://lokalhistoriewiki.no/wiki/Hydrofoilb%C3%A5ter_i_Oslofjorden)). The jetty, the wider
   pier and the kiosk are measured in the aerial photo of 18 May 1964. The boat is measured in a printed photo of the 1960s,
