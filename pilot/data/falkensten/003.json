@@ -1,0 +1,274 @@
+{
+  "id": "FALKENSTEN-003",
+  "title": "Falkensten bruk, hovedbygningen",
+  "facts": [
+    "Hovedbygningen er hvitpusset, med to fløyer i vinkel og brutt tak i mørk tegl. På takene sitter rader av små arker",
+    "Hageveggen vender mot fjorden. Mellom huset og vannet står gamle løvtrær, og en blodbøk står ved gårdsplassen",
+    "Bygningen sto der fortsatt etter brannen i 1963. I dag er den fredet"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. mai 1950 (Nasjonalbiblioteket, falt i det fri), nr. 022295",
+    "Skråfoto fra Widerøe, 17. september 1956 (Nasjonalbiblioteket, falt i det fri), nr. 104594",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002453",
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115405",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "https://lokalhistoriewiki.no/wiki/Falkensten: bruket, bygningene og brannen",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når huset ble bygd",
+    "Veggene som ikke sees på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Varnesveien 29",
+  "property": "30/1",
+  "buildings": [
+    {
+      "box": [-1172.5, 6653.5, 1.34, 31, 11.6, 4, 9.6],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#5b4a44",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [
+          [-6, 0, "white"],
+          [7, 0, "white"]
+        ],
+        "knee": [1.5, 7.2],
+        "dormers": [
+          {
+            "at": -11,
+            "width": 1.9,
+            "sill": 4.9,
+            "eave": 6.5,
+            "ridge": 7,
+            "shape": "lean",
+            "features": [["F", 0.5, 5.050000000000001, 1.4, 1.2499999999999996]]
+          },
+          {
+            "at": -5.5,
+            "width": 1.9,
+            "sill": 4.9,
+            "eave": 6.5,
+            "ridge": 7,
+            "shape": "lean",
+            "features": [["F", 0.5, 5.050000000000001, 1.4, 1.2499999999999996]]
+          },
+          {
+            "at": 0,
+            "width": 1.9,
+            "sill": 4.9,
+            "eave": 6.5,
+            "ridge": 7,
+            "shape": "lean",
+            "features": [["F", 0.5, 5.050000000000001, 1.4, 1.2499999999999996]]
+          },
+          {
+            "at": 5.5,
+            "width": 1.9,
+            "sill": 4.9,
+            "eave": 6.5,
+            "ridge": 7,
+            "shape": "lean",
+            "features": [["F", 0.5, 5.050000000000001, 1.4, 1.2499999999999996]]
+          },
+          {
+            "at": 11,
+            "width": 1.9,
+            "sill": 4.9,
+            "eave": 6.5,
+            "ridge": 7,
+            "shape": "lean",
+            "features": [["F", 0.5, 5.050000000000001, 1.4, 1.2499999999999996]]
+          },
+          {
+            "at": -11,
+            "width": 1.9,
+            "sill": 4.9,
+            "eave": 6.5,
+            "ridge": 7,
+            "shape": "lean",
+            "features": [["F", 0.5, 5.050000000000001, 1.4, 1.2499999999999996]],
+            "back": true
+          },
+          {
+            "at": -5.5,
+            "width": 1.9,
+            "sill": 4.9,
+            "eave": 6.5,
+            "ridge": 7,
+            "shape": "lean",
+            "features": [["F", 0.5, 5.050000000000001, 1.4, 1.2499999999999996]],
+            "back": true
+          },
+          {
+            "at": 0,
+            "width": 1.9,
+            "sill": 4.9,
+            "eave": 6.5,
+            "ridge": 7,
+            "shape": "lean",
+            "features": [["F", 0.5, 5.050000000000001, 1.4, 1.2499999999999996]],
+            "back": true
+          },
+          {
+            "at": 5.5,
+            "width": 1.9,
+            "sill": 4.9,
+            "eave": 6.5,
+            "ridge": 7,
+            "shape": "lean",
+            "features": [["F", 0.5, 5.050000000000001, 1.4, 1.2499999999999996]],
+            "back": true
+          }
+        ],
+        "plinthColour": "#b9b5aa",
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.39, 1.2, 0.95, 1.25],
+          ["F", 0.5, 1.2, 0.95, 1.25],
+          ["F", 0.61, 1.2, 0.95, 1.25],
+          ["F", 0.72, 1.2, 0.95, 1.25],
+          ["F", 0.83, 1.2, 0.95, 1.25],
+          ["F", 0.94, 1.2, 0.95, 1.25],
+          ["D", 0.17, 0.4, 0.95, 2.05, "#6a4a35"]
+        ],
+        "l-1": [
+          ["F", 0.06, 1.2, 0.95, 1.25],
+          ["F", 0.28, 1.2, 0.95, 1.25],
+          ["F", 0.5, 1.2, 0.95, 1.25],
+          ["F", 0.72, 1.2, 0.95, 1.25],
+          ["F", 0.94, 1.2, 0.95, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 0.95, 1.25],
+          ["F", 0.7, 1.2, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 0.95, 1.25],
+          ["F", 0.72, 1.2, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-1155.5, 6667.3, -0.1, 22, 11, 4, 9.2],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#5b4a44",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[4, 0, "white"]],
+        "knee": [1.5, 7],
+        "dormers": [
+          {
+            "at": -5.5,
+            "width": 1.9,
+            "sill": 4.9,
+            "eave": 6.5,
+            "ridge": 7,
+            "shape": "lean",
+            "features": [["F", 0.5, 5.050000000000001, 1.4, 1.2499999999999996]]
+          },
+          {
+            "at": 0,
+            "width": 1.9,
+            "sill": 4.9,
+            "eave": 6.5,
+            "ridge": 7,
+            "shape": "lean",
+            "features": [["F", 0.5, 5.050000000000001, 1.4, 1.2499999999999996]]
+          },
+          {
+            "at": 5.5,
+            "width": 1.9,
+            "sill": 4.9,
+            "eave": 6.5,
+            "ridge": 7,
+            "shape": "lean",
+            "features": [["F", 0.5, 5.050000000000001, 1.4, 1.2499999999999996]]
+          },
+          {
+            "at": -5.5,
+            "width": 1.9,
+            "sill": 4.9,
+            "eave": 6.5,
+            "ridge": 7,
+            "shape": "lean",
+            "features": [["F", 0.5, 5.050000000000001, 1.4, 1.2499999999999996]],
+            "back": true
+          },
+          {
+            "at": 0,
+            "width": 1.9,
+            "sill": 4.9,
+            "eave": 6.5,
+            "ridge": 7,
+            "shape": "lean",
+            "features": [["F", 0.5, 5.050000000000001, 1.4, 1.2499999999999996]],
+            "back": true
+          },
+          {
+            "at": 5.5,
+            "width": 1.9,
+            "sill": 4.9,
+            "eave": 6.5,
+            "ridge": 7,
+            "shape": "lean",
+            "features": [["F", 0.5, 5.050000000000001, 1.4, 1.2499999999999996]],
+            "back": true
+          }
+        ],
+        "plinthColour": "#b9b5aa",
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.08, 1.2, 1, 1.3],
+          ["F", 0.25, 1.2, 1, 1.3],
+          ["F", 0.42, 1.2, 1, 1.3],
+          ["F", 0.75, 1.2, 1, 1.3],
+          ["F", 0.92, 1.2, 1, 1.3],
+          ["D", 0.58, 0.4, 0.95, 2.05, "#6a4a35"]
+        ],
+        "l-1": [
+          ["F", 0.08, 1.2, 1, 1.3],
+          ["F", 0.42, 1.2, 1, 1.3],
+          ["F", 0.75, 1.2, 1, 1.3]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1, 1.3],
+          ["F", 0.7, 1.2, 1, 1.3],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1, 1.3],
+          ["F", 0.72, 1.2, 1, 1.3],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[-1150, 6646, 14]],
+    "trees": [
+      ["broadleaf", -1186, 6668, 15],
+      ["broadleaf", -1191, 6655, 14],
+      ["broadleaf", -1188, 6637, 15],
+      ["broadleaf", -1149, 6634, 14],
+      ["broadleaf", -1155, 6640, 15],
+      ["broadleaf", -1145, 6652, 13],
+      ["broadleaf", -1165, 6686, 13]
+    ]
+  }
+}
