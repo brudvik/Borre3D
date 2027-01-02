@@ -1,0 +1,107 @@
+{
+  "id": "HORTEN-1026",
+  "title": "H B Haraldsens gate 13, nytt hus",
+  "from": "1964-05-18",
+  "facts": [
+    "Da Widerøe fotograferte i 1960, var det ikke noe hus her. I flyfotoet fra 18. mai 1964 står huset ferdig",
+    "Målt i flyfotoet fra 1964 er huset omtrent 11,2 x 9,2 m, og dagens laserhøyder gir et møne 8,7 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002575. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: tomta før huset kom",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Akkurat når huset ble bygd. Datoen på kortet er dagen for flyfotoet, som er det første som viser det",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "H B Haraldsens gate 13",
+  "property": "132/141",
+  "buildings": [
+    {
+      "box": [512.0, 2887.0, 0.978, 11.2, 9.2, 5.1, 8.7],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#b9b8b0",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.35,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.2, 1.05, 1.35],
+          ["T", 0.5, 1.2, 1.05, 1.35],
+          ["T", 0.83, 1.2, 1.05, 1.35],
+          ["T", 0.17, 3.58, 1.05, 1.35],
+          ["T", 0.5, 3.58, 1.05, 1.35],
+          ["T", 0.83, 3.58, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.2, 1.05, 1.35],
+          ["T", 0.5, 1.2, 1.05, 1.35],
+          ["T", 0.83, 1.2, 1.05, 1.35],
+          ["T", 0.17, 3.58, 1.05, 1.35],
+          ["T", 0.5, 3.58, 1.05, 1.35],
+          ["T", 0.83, 3.58, 1.05, 1.35],
+          ["D", 0.67, 0.25, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.2, 1.05, 1.35],
+          ["T", 0.72, 1.2, 1.05, 1.35],
+          ["T", 0.28, 3.58, 1.05, 1.35],
+          ["T", 0.72, 3.58, 1.05, 1.35],
+          ["T", 0.28, 5.46, 0.95, 1.15],
+          ["T", 0.72, 5.46, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.2, 1.05, 1.35],
+          ["T", 0.72, 1.2, 1.05, 1.35],
+          ["T", 0.28, 3.58, 1.05, 1.35],
+          ["T", 0.72, 3.58, 1.05, 1.35],
+          ["T", 0.28, 5.46, 0.95, 1.15],
+          ["T", 0.72, 5.46, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [525.8, 2897.3],
+          [513.2, 2900.7]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [511.3, 2901.2],
+          [505.5, 2902.8]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["fruit", 504.3, 2892.3, 4.5],
+      ["fruit", 532.3, 2887.3, 3.7],
+      ["appleInBloom", 522.3, 2886.3, 3.4],
+      ["appleInBloom", 527.3, 2885.3, 3.8],
+      ["appleInBloom", 523.3, 2890.3, 3.8],
+      ["fruit", 525.3, 2874.3, 3.7]
+    ],
+    "bushes": [["bush", 507.3, 2896.3, 1.7]]
+  },
+  "replaces": [[511.6, 2887.4]]
+}
