@@ -1,0 +1,109 @@
+{
+  "id": "HORTEN-884",
+  "title": "Framveien 1, rødt hus",
+  "facts": [
+    "Rødt hus med lysegrått halvvalmet tak, slik fargefotoet fra 1960 viser",
+    "På fotoet sees glassveranda og utbygg",
+    "Målt i flyfotoet fra 1964 er huset omtrent 13,0 x 8,0 m, og dagens laserhøyder gir et møne 7,4 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002565. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og nordøst sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Hekken mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Framveien 1",
+  "property": "28/42",
+  "buildings": [
+    {
+      "box": [732.2, 2536.2, 1.056, 13.0, 8.0, 3.97, 7.42],
+      "shape": "gable",
+      "wall": "#8c3a33",
+      "roof": "#b9b8b0",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.99,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -3.3,
+            "to": 0.7,
+            "out": 2.0,
+            "high": 3.74,
+            "low": 3.19,
+            "roof": "lean",
+            "features": [["V", 0.5, 1.79, 3.2, 1.3]]
+          }
+        ],
+        "halfHip": 0.4,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.84, 1.05, 1.35],
+          ["T", 0.83, 1.84, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.84, 1.05, 1.35],
+          ["T", 0.5, 1.84, 1.05, 1.35],
+          ["T", 0.83, 1.84, 1.05, 1.35],
+          ["D", 0.67, 0.89, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.84, 1.05, 1.35],
+          ["T", 0.72, 1.84, 1.05, 1.35],
+          ["T", 0.5, 4.49, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.5, 1.84, 1.05, 1.35],
+          ["T", 0.28, 4.27, 0.95, 1.15],
+          ["T", 0.72, 4.27, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [731.9, 2516.5],
+          [740.4, 2519.4]
+        ],
+        1.1,
+        0.7
+      ],
+      [
+        [
+          [742.3, 2520.0],
+          [749.0, 2522.2]
+        ],
+        1.1,
+        0.7
+      ]
+    ],
+    "trees": [
+      ["fruit", 724.5, 2541.5, 4.1],
+      ["appleInBloom", 740.5, 2524.5, 3.2],
+      ["fruit", 747.5, 2526.5, 4.3],
+      ["fruit", 739.5, 2530.5, 4.0],
+      ["fruit", 742.5, 2527.5, 4.5]
+    ],
+    "bushes": [
+      ["bush", 749.5, 2529.5, 1.3],
+      ["bush", 741.5, 2533.5, 1.7]
+    ]
+  },
+  "replaces": [[732.5, 2535.8]]
+}
