@@ -1,0 +1,113 @@
+{
+  "id": "HORTEN-998",
+  "title": "Grønligata 11, mintgrønt hus",
+  "facts": [
+    "To etasjes mintgrønt hus med lysegrått valmet tak, slik fargefotoet fra 1960 viser",
+    "På fotoet sees balkong",
+    "Målt i flyfotoet fra 1964 er huset omtrent 18,2 x 11,0 m, og dagens laserhøyder gir et møne 8,6 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002544. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Grønligata 11",
+  "property": "128/383",
+  "buildings": [
+    {
+      "box": [1107.3, 3080.4, 1.275, 18.2, 11.0, 5.69, 8.55],
+      "shape": "hip",
+      "wall": "#a9c4bb",
+      "roof": "#b9b8b0",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.94,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.1, 1.79, 1.05, 1.35],
+          ["T", 0.3, 1.79, 1.05, 1.35],
+          ["T", 0.5, 1.79, 1.05, 1.35],
+          ["T", 0.7, 1.79, 1.05, 1.35],
+          ["T", 0.9, 1.79, 1.05, 1.35],
+          ["T", 0.1, 4.17, 1.05, 1.35],
+          ["T", 0.3, 4.17, 1.05, 1.35],
+          ["T", 0.5, 4.17, 1.05, 1.35],
+          ["T", 0.9, 4.17, 1.05, 1.35],
+          ["A", 0.7, 3.36, 5.0, 1.0],
+          ["D", 0.67, 3.42, 0.85, 2.0],
+          ["T", 0.73, 4.21, 1.0, 1.2]
+        ],
+        "l-1": [
+          ["T", 0.1, 1.79, 1.05, 1.35],
+          ["T", 0.3, 1.79, 1.05, 1.35],
+          ["T", 0.5, 1.79, 1.05, 1.35],
+          ["T", 0.7, 1.79, 1.05, 1.35],
+          ["T", 0.9, 1.79, 1.05, 1.35],
+          ["T", 0.1, 4.17, 1.05, 1.35],
+          ["T", 0.3, 4.17, 1.05, 1.35],
+          ["T", 0.5, 4.17, 1.05, 1.35],
+          ["T", 0.7, 4.17, 1.05, 1.35],
+          ["T", 0.9, 4.17, 1.05, 1.35],
+          ["D", 0.6, 0.84, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.79, 1.05, 1.35],
+          ["T", 0.72, 1.79, 1.05, 1.35],
+          ["T", 0.28, 4.17, 1.05, 1.35],
+          ["T", 0.72, 4.17, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.79, 1.05, 1.35],
+          ["T", 0.72, 1.79, 1.05, 1.35],
+          ["T", 0.28, 4.17, 1.05, 1.35],
+          ["T", 0.72, 4.17, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1091.0, 3070.6],
+          [1094.4, 3081.6]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [1094.9, 3083.5],
+          [1099.1, 3097.4]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["broadleaf", 1124.6, 3077.7, 4.1],
+      ["fruit", 1100.6, 3090.7, 3.2],
+      ["appleInBloom", 1115.6, 3068.7, 4.3],
+      ["appleInBloom", 1120.6, 3069.7, 4.6],
+      ["fruit", 1116.6, 3079.7, 4.2],
+      ["appleInBloom", 1115.6, 3075.7, 3.1]
+    ],
+    "bushes": [["bush", 1098.6, 3087.7, 1.5]]
+  },
+  "replaces": [[1109.0, 3078.8]]
+}
