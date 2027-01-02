@@ -1,0 +1,114 @@
+{
+  "id": "HORTEN-890",
+  "title": "Framveien 6C, lysegrått hus",
+  "facts": [
+    "To etasjes lysegrått hus med rødt saltak, slik fargefotoet fra 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 20,5 x 9,5 m, og dagens laserhøyder gir et møne 7,4 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002566. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Framveien 6C",
+  "property": "28/112",
+  "buildings": [
+    {
+      "box": [596.9, 2458.0, 0.293, 20.5, 9.5, 6.12, 7.38],
+      "shape": "gable",
+      "wall": "#a9aaa6",
+      "roof": "#9c4f42",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.08, 1.95, 1.05, 1.35],
+          ["T", 0.25, 1.95, 1.05, 1.35],
+          ["T", 0.42, 1.95, 1.05, 1.35],
+          ["T", 0.58, 1.95, 1.05, 1.35],
+          ["T", 0.75, 1.95, 1.05, 1.35],
+          ["T", 0.92, 1.95, 1.05, 1.35],
+          ["T", 0.08, 4.46, 1.05, 1.35],
+          ["T", 0.25, 4.46, 1.05, 1.35],
+          ["T", 0.42, 4.46, 1.05, 1.35],
+          ["T", 0.58, 4.46, 1.05, 1.35],
+          ["T", 0.75, 4.46, 1.05, 1.35],
+          ["T", 0.92, 4.46, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.08, 1.95, 1.05, 1.35],
+          ["T", 0.25, 1.95, 1.05, 1.35],
+          ["T", 0.42, 1.95, 1.05, 1.35],
+          ["T", 0.58, 1.95, 1.05, 1.35],
+          ["T", 0.75, 1.95, 1.05, 1.35],
+          ["T", 0.92, 1.95, 1.05, 1.35],
+          ["T", 0.08, 4.46, 1.05, 1.35],
+          ["T", 0.25, 4.46, 1.05, 1.35],
+          ["T", 0.42, 4.46, 1.05, 1.35],
+          ["T", 0.58, 4.46, 1.05, 1.35],
+          ["T", 0.75, 4.46, 1.05, 1.35],
+          ["T", 0.92, 4.46, 1.05, 1.35],
+          ["D", 0.5, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.5, 4.46, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.46, 1.05, 1.35],
+          ["T", 0.72, 4.46, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [582.2, 2465.7],
+          [594.8, 2469.0]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [596.3, 2469.4],
+          [608.9, 2472.6]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["fruit", 595.2, 2465.3, 4.0],
+      ["appleInBloom", 589.2, 2464.3, 4.1],
+      ["appleInBloom", 602.2, 2467.3, 4.3],
+      ["appleInBloom", 611.2, 2469.3, 3.4],
+      ["fruit", 614.2, 2467.3, 4.3]
+    ],
+    "bushes": [
+      ["bush", 598.2, 2467.3, 1.2],
+      ["bush", 605.2, 2452.3, 1.7]
+    ]
+  },
+  "replaces": [[595.6, 2457.8]]
+}
