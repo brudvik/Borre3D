@@ -30,6 +30,8 @@ import { buildSandeveienOffices } from './sandeveien-offices.js';
 import { buildSkoppumStation } from './skoppum-station.js';
 import { buildSouthShore } from './south-shore.js';
 import { buildFalkenstenShore } from '../falkensten/shore.js';
+import { raiseStreetLights } from '../falkensten/street-lights.js';
+import { putUpTradeSigns } from '../falkensten/trade-signs.js';
 import { furnishSolhoiden } from './solhoiden-terrace.js';
 import { buildSolhoiden } from './solhoiden.js';
 import { buildStation } from './station.js';
@@ -118,4 +120,6 @@ export async function buildLandmarks() {
   buildSteinsnes();
   buildSouthShore();
   buildFalkenstenShore();
+  raiseStreetLights();
+  putUpTradeSigns();
 }
