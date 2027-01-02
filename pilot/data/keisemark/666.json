@@ -1,0 +1,74 @@
+{
+  "id": "KEISEMARK-666",
+  "title": "Uglestien 17, gult hus",
+  "facts": [
+    "Gult hus med lysegrått saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 11,0 x 8,0 m, og dagens laserhøyder gir et møne 7,2 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002440: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Uglestien 17",
+  "property": "133/4",
+  "buildings": [
+    {
+      "box": [67.6, 4737.3, 1.255, 11.0, 8.0, 4.04, 7.17],
+      "shape": "gable",
+      "wall": "#d9b65c",
+      "roof": "#b9b8b0",
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.9,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.28, 1.75, 1.35, 1.15],
+          ["F", 0.72, 1.75, 1.35, 1.15]
+        ],
+        "l-1": [
+          ["F", 0.17, 1.75, 1.35, 1.15],
+          ["F", 0.5, 1.75, 1.35, 1.15],
+          ["F", 0.83, 1.75, 1.35, 1.15],
+          ["D", 0.67, 0.8, 0.95, 2.05]
+        ],
+        "g1": [
+          ["F", 0.5, 1.75, 1.35, 1.15],
+          ["F", 0.5, 4.4, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.75, 1.35, 1.15],
+          ["F", 0.72, 1.75, 1.35, 1.15],
+          ["F", 0.5, 4.4, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 61.9, 4747.6, 3.1],
+      ["broadleaf", 77.9, 4728.6, 4.0],
+      ["appleInBloom", 80.9, 4735.6, 3.3],
+      ["appleInBloom", 73.9, 4727.6, 3.6],
+      ["appleInBloom", 61.9, 4742.6, 3.3]
+    ],
+    "bushes": [
+      ["bush", 66.9, 4747.6, 1.6],
+      ["bush", 73.9, 4733.6, 1.7]
+    ]
+  },
+  "replaces": [[66.5, 4737.7]]
+}
