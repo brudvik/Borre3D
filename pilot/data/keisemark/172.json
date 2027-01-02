@@ -1,0 +1,110 @@
+{
+  "id": "KEISEMARK-172",
+  "title": "Brochs gate 9, hus",
+  "facts": [
+    "Huset sees ovenfra i flyfotoet fra 1964, med middels mørkt saltak",
+    "Målt i flyfotoet fra 1964 er huset omtrent 9,0 x 8,5 m, og dagens laserhøyder gir et møne 8,8 m over bakken",
+    "Ved siden av sto et uthus eller en garasje"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Brochs gate 9",
+  "property": "129/108",
+  "buildings": [
+    {
+      "box": [1508.6, 4115.5, 0.81, 9.0, 8.5, 6.26, 8.81],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#a5594a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.8,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.65, 1.05, 1.35],
+          ["T", 0.72, 1.65, 1.05, 1.35],
+          ["T", 0.28, 4.38, 1.05, 1.35],
+          ["T", 0.72, 4.38, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.65, 1.05, 1.35],
+          ["T", 0.72, 1.65, 1.05, 1.35],
+          ["T", 0.28, 4.38, 1.05, 1.35],
+          ["T", 0.72, 4.38, 1.05, 1.35],
+          ["D", 0.5, 0.7, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.65, 1.05, 1.35],
+          ["T", 0.72, 1.65, 1.05, 1.35],
+          ["T", 0.28, 4.38, 1.05, 1.35],
+          ["T", 0.72, 4.38, 1.05, 1.35],
+          ["T", 0.28, 6.18, 0.95, 1.15],
+          ["T", 0.72, 6.18, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.65, 1.05, 1.35],
+          ["T", 0.72, 1.65, 1.05, 1.35],
+          ["T", 0.28, 4.38, 1.05, 1.35],
+          ["T", 0.72, 4.38, 1.05, 1.35],
+          ["T", 0.28, 6.18, 0.95, 1.15],
+          ["T", 0.72, 6.18, 0.95, 1.15]
+        ]
+      }
+    },
+    {
+      "box": [1526.3, 4125.2, -0.14, 8.0, 6.0, 3.19, 5.79],
+      "shape": "gable",
+      "wall": "#8a6b4c",
+      "roof": "#8b8c88",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.05, 2.3, 2.0],
+          ["T", 0.75, 1.0, 0.9, 0.8]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1503.9, 4122.8, 3.5],
+      ["fruit", 1518.9, 4109.8, 4.2],
+      ["appleInBloom", 1526.9, 4115.8, 4.1],
+      ["appleInBloom", 1518.9, 4125.8, 3.8],
+      ["appleInBloom", 1512.9, 4109.8, 4.3]
+    ],
+    "bushes": [
+      ["bush", 1515.9, 4127.8, 1.4],
+      ["bush", 1515.9, 4107.8, 1.6]
+    ]
+  },
+  "replaces": [
+    [1509.9, 4114.1],
+    [1526.0, 4125.0]
+  ]
+}
