@@ -1,5 +1,6 @@
 /**
- * @file The level crossing on Raveien: guard rails in the asphalt, road signals, barriers, and planks for other roads.
+ * @file The level crossing on Raveien: guard rails in the asphalt, road signals, barriers and fences. Planks for other
+ * roads.
  *
  * The asphalt itself is the ground: `ground/track-bed.js` lets the road run up to the rails and over them.
  */
@@ -8,17 +9,27 @@ import { addBox } from '../core/meshes.js';
 import { RAILWAY } from './alignment.js';
 import { buildBarrier } from './barrier.js';
 import { buildCrossingSignals } from './crossing-signals.js';
+import { fenceCrossing } from './crossing-fences.js';
 import { ASPHALT_TOP, RAVEIEN_CROSSING, besideCrossingRoad } from './crossings.js';
 import { sweepAlongTrack } from './sweep.js';
 
-/** Metres from the middle of the track to the barriers, clear of the masts of the overhead line. */
-const BARRIER_FROM_TRACK = 3.5;
+/**
+ * Where things stand for those who come: metres to the right of the middle of the road, and back from the middle of the
+ * crossing. Two arms meet across the road on each side of the track. They are measured in the printed photo of the
+ * 1960s from the side towards Horten. The other side is the same, as far as the train leaves it in sight.
+ */
+const BESIDE_ROAD = {
+  rightArm: [4.2, 12.2],
+  leftArm: [-4, 13.6],
+  cross: [3.65, 12.75],
+  repeater: [-4.75, 13.8],
+};
 
-/** Metres from the middle of the road to the post of a barrier, and to the tip of its arm. */
-const [POST_FROM_MIDDLE, TIP_FROM_MIDDLE] = [4.25, 0.15];
+/** One more signal beside the barrier, for those who come from the road through the park, and the way it faces. */
+const PARK_SIGNAL = { at: [4.9, 12.4], turn: 0.93 };
 
-/** Where a signal stands: metres to the right of the middle of the road, and back from the middle of the crossing. */
-const SIGNAL = { right: 5, back: 0.4 };
+/** Metres between the tips of two closed arms. */
+const TIP_GAP = 0.06;
 
 /** Metres to each side of the crossing where a point beside the road is looked for. */
 const SEARCH = 25;
@@ -72,28 +83,20 @@ function layGuardRails(middle) {
 }
 
 /**
- * The point at a distance from the track that is a number of metres to the right of the middle of the road.
+ * A point on the map from a place beside the road.
  *
- * @param {number} fromTrack - metres to the left of the track, seen towards Horten
- * @param {number} right - metres to the right, seen towards the north
+ * @param {number} way - 1 for those who drive towards Horten, and -1 for those who come from there
+ * @param {number[]} stand - metres to their right, and back from the middle of the crossing
  */
-function pointBesideTrack(fromTrack, right) {
+function standOnMap(way, [right, back]) {
   const { at, heading } = RAVEIEN_CROSSING;
-  const middle = RAILWAY.distanceAt(...at);
-  let best = null;
-  for (let s = middle - SEARCH; s <= middle + SEARCH; s += 0.02) {
-    const [x, y, , r] = RAILWAY.at(s);
-    const place = [x - Math.sin(r) * fromTrack, y + Math.cos(r) * fromTrack];
-    const off = (place[0] - at[0]) * Math.sin(heading) - (place[1] - at[1]) * Math.cos(heading);
-    if (!best || Math.abs(off - right) < best.error) best = { place, error: Math.abs(off - right) };
-  }
-  return best.place;
+  const [cos, sin] = [Math.cos(heading), Math.sin(heading)];
+  return [at[0] + way * (sin * right - cos * back), at[1] - way * (cos * right + sin * back)];
 }
 
 /**
  * The level crossing on Raveien. The barriers became automatic on 2 September 1960, together with the road signals
- * (Gjengangeren, 1 September 1960). Cathrine Holt recalls them in Borreminne 2018. Each barrier stands to the right of
- * those who come, runs along the track, and closes their half of the road. That, and the design, is assumed.
+ * (Gjengangeren, 1 September 1960). Cathrine Holt recalls them in Borreminne 2018.
  *
  * @returns {{moveBarriers: function(number): void, lightSignals: function(boolean, number): void}} moves the barriers,
  *   where 0 is open and 1 is closed, and lights the signals: is the road closed, and the time in seconds
@@ -101,19 +104,22 @@ function pointBesideTrack(fromTrack, right) {
 export function buildLevelCrossing() {
   const { at, heading } = RAVEIEN_CROSSING;
   layGuardRails(RAILWAY.distanceAt(...at));
-  const [cos, sin] = [Math.cos(heading), Math.sin(heading)];
   const arms = [];
   const signals = [];
-  // 1 is for those who drive towards Horten, and -1 for those who come from there
   for (const way of [1, -1]) {
-    const place = (right) => pointBesideTrack(-way * BARRIER_FROM_TRACK, way * right);
-    arms.push(buildBarrier(place(POST_FROM_MIDDLE), place(TIP_FROM_MIDDLE)));
-    signals.push([
-      at[0] + way * (sin * SIGNAL.right - cos * SIGNAL.back),
-      at[1] - way * (cos * SIGNAL.right + sin * SIGNAL.back),
-      heading - (way * Math.PI) / 2,
-    ]);
+    const [right, left] = [BESIDE_ROAD.rightArm, BESIDE_ROAD.leftArm].map((stand) => standOnMap(way, stand));
+    const long = Math.hypot(right[0] - left[0], right[1] - left[1]);
+    const tip = (from, to) => from.map((value, k) => value + (to[k] - value) * (0.5 - TIP_GAP / 2 / long));
+    arms.push(buildBarrier(right, tip(right, left), 1), buildBarrier(left, tip(left, right), 0));
+    const angle = heading - (way * Math.PI) / 2;
+    for (const stand of ['cross', 'repeater']) {
+      const [x, y] = standOnMap(way, BESIDE_ROAD[stand]);
+      signals.push({ x, y, angle, hasCross: stand == 'cross' });
+    }
   }
+  const [x, y] = standOnMap(1, PARK_SIGNAL.at);
+  signals.push({ x, y, angle: heading + PARK_SIGNAL.turn, hasCross: false });
+  fenceCrossing();
   return {
     moveBarriers: (closed) => {
       for (const move of arms) move(closed);

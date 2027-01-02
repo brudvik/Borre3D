@@ -3,23 +3,54 @@
  *
  * NSB announced them in Gjengangeren on 1 September 1960: from 2 September a white light flashed slowly when the road
  * was clear, and a red one flashed fast when it was closed. Bells rang, and the barriers came down some seconds later.
- * No photo of them has been found, so the shape is that of common signals of the time: a dark shield with one lamp
- * above the other, on a post with a warning cross.
+ * The shapes are measured in the printed photo of the 1960s: a round post with black and white bands, a
+ * dark shield with one lamp above the other under hoods, and to the right of the road a warning cross and a bell with a
+ * white cover. Red above white is assumed, and so is the red of the cross, for the photo is in black and white.
  */
 import { createBuilder } from '../core/builder.js';
 import { linearColour, paint, standardMaterial } from '../core/materials.js';
 import { obstacles } from '../core/meshes.js';
 import { groundHeight } from '../core/terrain.js';
 import { lampIsLit } from './crossing-lamps.js';
-import { STONE } from '../shading/masonry.js';
 
 /** How strongly a lit lamp shines. */
 const LAMP_STRENGTH = 2.2;
 
+/** The bands of a post from the ground up: where each ends in metres, and whether it is black. */
+const BANDS = [
+  [0.27, true],
+  [0.75, false],
+  [1.24, true],
+  [1.62, false],
+];
+
+/** Heights in metres: the bottom and the top of the shield, and the middle of the cross. */
+const [SHIELD_FROM, SHIELD_TO, CROSS_AT] = [1.62, 2.26, 2.72];
+
 /**
- * Builds a signal for each direction.
+ * Adds the warning cross: white in the middle and behind, and red arms.
  *
- * @param {number[][]} places - for each signal: metres east and north, and the angle it faces in radians
+ * @param {Object} build - from createBuilder
+ * @param {THREE.Material} white - paint
+ */
+function addWarningCross(build, white) {
+  const red = paint('#a5372c');
+  for (const turn of [-0.56, 0.56]) {
+    const Z = 0.075 + turn * 0.02;
+    build.add(new THREE.BoxGeometry(1.3, 0.135, 0.02), white, 0, CROSS_AT, Z, 0, 0, turn);
+    for (const side of [-1, 1]) {
+      const out = side * 0.43;
+      const arm = new THREE.BoxGeometry(0.438, 0.137, 0.012);
+      build.add(arm, red, out * Math.cos(turn), CROSS_AT + out * Math.sin(turn), Z + 0.006, 0, 0, turn);
+    }
+  }
+}
+
+/**
+ * Builds the signals.
+ *
+ * @param {Object[]} places - for each signal: metres east `x` and north `y`, the `angle` it faces in radians, and
+ *   whether it `hasCross` and a bell
  * @returns {function(boolean, number): void} lights the lamps: is the road closed, and the time in seconds
  */
 export function buildCrossingSignals(places) {
@@ -27,41 +58,40 @@ export function buildCrossingSignals(places) {
     white: standardMaterial({ color: linearColour('#d9d8d0'), emissive: linearColour('#fff6df') }),
     red: standardMaterial({ color: linearColour('#6d1712'), emissive: linearColour('#ff2a17') }),
   };
-  const post = paint('#d8d5ca');
-  const dark = paint('#1d1f20');
-  const edge = paint('#e6e3d8');
-  const crossRed = paint('#a5372c');
-  const steel = paint('#8f908c', { metalness: 0.6, roughness: 0.35 });
-  for (const [x, y, angle] of places) {
+  const white = paint('#e2dfd4');
+  const dark = paint('#1d1f20', { side: 2 });
+  const steel = paint('#6f706d', { metalness: 0.6, roughness: 0.35 });
+  const tube = (radius, high) => new THREE.CylinderGeometry(radius, radius, high, 18);
+  for (const { x, y, angle, hasCross } of places) {
     const build = createBuilder(x, y, groundHeight(x, y), angle);
-    build.box(0.5, 0.3, 0.5, paint('#9c9a92', { kind: STONE.concrete }), 0, -0.2, 0);
-    build.box(0.1, 3.3, 0.1, post, 0, 0, 0);
-    build.box(0.5, 0.95, 0.03, edge, 0, 1.75, 0.07);
-    build.box(0.42, 0.87, 0.05, dark, 0, 1.79, 0.08);
+    let from = -0.3;
+    for (const [to, isBlack] of BANDS) {
+      build.add(tube(0.058, to - from), isBlack ? dark : white, 0, (from + to) / 2, 0);
+      from = to;
+    }
+    const top = hasCross ? 3 : 2.35;
+    build.add(tube(0.058, top - from), white, 0, (from + top) / 2, 0);
+    build.box(0.32, SHIELD_TO - SHIELD_FROM, 0.04, white, 0, SHIELD_FROM, 0.08);
+    build.box(0.3, SHIELD_TO - SHIELD_FROM - 0.02, 0.05, dark, 0, SHIELD_FROM + 0.01, 0.083);
+    build.box(0.22, 0.5, 0.1, dark, 0, SHIELD_FROM + 0.07, 0.02);
     for (const [colour, height] of [
-      ['red', 2.45],
-      ['white', 2.0],
+      ['red', 2.09],
+      ['white', 1.79],
     ]) {
-      build.add(
-        new THREE.CylinderGeometry(0.105, 0.105, 0.04, 24),
-        lamps[colour],
-        0,
-        height,
-        0.12,
-        Math.PI / 2,
-      );
-      build.box(0.24, 0.02, 0.14, dark, 0, height + 0.1, 0.17); // the hood
+      build.add(tube(0.085, 0.03), lamps[colour], 0, height, 0.115, Math.PI / 2);
+      // the hood is half a pipe over the lamp
+      const hood = new THREE.CylinderGeometry(0.1, 0.1, 0.15, 18, 1, true, Math.PI / 2, Math.PI);
+      build.add(hood, dark, 0, height, 0.18, Math.PI / 2);
     }
-    for (const turn of [-0.52, 0.52]) {
-      build.box(1.1, 0.15, 0.025, crossRed, 0, 3.0, 0.07 + turn * 0.02, 0, 0, turn);
-      build.box(1.02, 0.08, 0.03, edge, 0, 3.035, 0.075 + turn * 0.02, 0, 0, turn);
-    }
-    // the bell on top, a bowl of steel with its hammer
-    build.box(0.05, 0.16, 0.05, dark, 0, 3.3, 0);
-    build.add(new THREE.SphereGeometry(0.12, 18, 9, 0, 2 * Math.PI, 0, Math.PI / 2), steel, 0, 3.42, 0);
-    build.box(0.03, 0.08, 0.03, dark, 0.13, 3.38, 0);
+    if (hasCross) {
+      addWarningCross(build, white);
+      const gong = new THREE.SphereGeometry(0.12, 20, 10, 0, 2 * Math.PI, 0, Math.PI / 2);
+      build.add(gong, steel, 0, 3.06, 0, Math.PI);
+      build.add(tube(0.125, 0.3), white, 0, 3.21, 0);
+      build.add(tube(0.135, 0.025), white, 0, 3.37, 0);
+    } else build.add(tube(0.075, 0.33), white, 0, 2.5, 0);
     build.finish();
-    obstacles.push([x, y, 0, 0.25, 0.25]);
+    obstacles.push([x, y, 0, 0.2, 0.2]);
   }
   return (isClosed, time) => {
     for (const colour of ['white', 'red'])

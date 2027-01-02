@@ -1,7 +1,9 @@
 /**
- * @file A barrier at the level crossing: post, machine box, and an arm with a weight that keeps it in balance.
+ * @file A barrier at the level crossing: a round post, a machine with a domed top, and an arm with a weight behind.
  *
- * No photo of the barriers of 1960 has been found, so the shape is assumed.
+ * Measured in the printed photo of the 1960s, taken after the barriers came in September 1960. It is in
+ * black and white. The dark fields are as dark as the shield of the signals, and darker than the red of the cross
+ * beside them, so they are taken to be black.
  */
 import { createBuilder } from '../core/builder.js';
 import { canvasTexture, linearColour, paint, standardMaterial } from '../core/materials.js';
@@ -14,40 +16,68 @@ import { STONE } from '../shading/masonry.js';
 const OPEN_ANGLE = 1.4;
 
 /** Height of a closed arm above the road, in metres. */
-const ARM_HEIGHT = 1.05;
+const ARM_HEIGHT = 0.98;
 
-/** Length of a red or white stripe in metres. */
-const STRIPE = 0.6;
+/** Length of a black or white field in metres. The black ones come first, seen from the machine. */
+const FIELD = 0.465;
 
-/** Metres of the arm behind the post, with the weight. */
-const TAIL = 0.95;
+/** Half the width of the machine, which is the radius of its dome, in metres. */
+const DOME = 0.23;
 
-/** Red and white stripes, one of each across the picture. */
+/** Where the rod hangs that carries the closed arm, as a share of the arm. */
+const ROD_AT = 0.81;
+
+/** Black and white fields, one of each across the picture. */
 const armPaint = () => {
-  const stripes = canvasTexture(64, 16, (c, w, h) => {
+  const fields = canvasTexture(64, 16, (c, w, h) => {
     c.fillStyle = '#e9e6dc';
     c.fillRect(0, 0, w, h);
-    c.fillStyle = '#a5281f';
+    c.fillStyle = '#1f2021';
     c.fillRect(0, 0, w / 2, h);
   });
-  stripes.wrapS = 1000;
-  const material = standardMaterial({ map: stripes, roughness: 0.55 });
+  fields.wrapS = 1000;
+  const material = standardMaterial({ map: fields, roughness: 0.55 });
   material.userData.isGlass = 1;
   return material;
 };
 
 /**
- * One straight piece of the arm with its stripes, along the X axis.
+ * The board of the arm with its fields, along the X axis.
  *
- * @param {number} from - metres from the post
- * @param {number} to - metres from the post
- * @param {number} height - height of the board in metres
+ * @param {number} from - metres from the axle
+ * @param {number} to - metres from the axle
  */
-function armPiece(from, to, height) {
-  const board = new THREE.BoxGeometry(to - from, height, 0.045);
+function armBoard(from, to) {
+  const board = new THREE.BoxGeometry(to - from, 0.13, 0.05);
   const { position, uv } = board.attributes;
-  for (let i = 0; i < position.count; i++) uv.setX(i, (position.getX(i) + (from + to) / 2) / (2 * STRIPE));
-  return board;
+  for (let i = 0; i < position.count; i++)
+    uv.setX(i, (position.getX(i) + (to - from) / 2 + 0.01) / (2 * FIELD));
+  return board.translate((from + to) / 2, 0, 0);
+}
+
+/**
+ * Builds the post and the machine, which stand still.
+ *
+ * @param {Object} build - from createBuilder, with its zero on the ground
+ * @param {number} axle - height of the axle in metres
+ */
+function buildMachine(build, axle) {
+  const white = paint('#dedbd0', { side: 2 });
+  const shade = paint('#a9a8a0');
+  const dark = paint('#2b2d2e');
+  const foot = paint('#b4b1a7', { kind: STONE.concrete });
+  build.box(0.44, 0.44, 0.44, foot, 0, -0.3, 0);
+  build.add(new THREE.CylinderGeometry(0.1, 0.11, axle - 0.3, 20), white, 0, axle / 2, 0);
+  build.add(new THREE.CylinderGeometry(0.15, 0.16, 0.04, 20), white, 0, 0.16, 0);
+  build.add(new THREE.CylinderGeometry(0.21, 0.11, 0.16, 20), dark, 0, axle - 0.15, 0);
+  // the dome lies across the arm, with a rim around a sunken face on both sides
+  build.box(2 * DOME, 0.09, 0.34, white, 0, axle - 0.08, 0);
+  const dome = new THREE.CylinderGeometry(DOME, DOME, 0.34, 28, 1, false, Math.PI / 2, Math.PI);
+  build.add(dome, white, 0, axle, 0, Math.PI / 2, 0, 0);
+  for (const side of [-1, 1]) {
+    const face = new THREE.CircleGeometry(DOME - 0.045, 24, 0, Math.PI).rotateY(side < 0 ? Math.PI : 0);
+    build.add(face, shade, 0, axle, side * 0.172);
+  }
 }
 
 /**
@@ -55,52 +85,57 @@ function armPiece(from, to, height) {
  *
  * @param {number[]} foot - where the post stands: metres east and north
  * @param {number[]} tip - where the arm ends when it is down: metres east and north
+ * @param {number} lampSide - the side of the arm where a red lamp by the tip shines: 1, -1, or 0 for no lamp
  * @returns {function(number): void} moves the arm: 0 is open, and 1 is closed
  */
-export function buildBarrier(foot, tip) {
+export function buildBarrier(foot, tip, lampSide) {
   const [x, y] = foot;
   const angle = Math.atan2(tip[1] - y, tip[0] - x);
   const length = Math.hypot(tip[0] - x, tip[1] - y);
   const z = groundHeight(x, y);
-  // the arm is level, and as high above the road at the tip as the rule says
-  const pivot = Math.max(z, groundHeight(...tip)) + ARM_HEIGHT;
-  const white = paint('#dcd9ce');
-  const dark = paint('#3b3d3e', { metalness: 0.4, roughness: 0.5 });
-
+  // the arm is level, and as high above the road at the tip as in the photo
+  const axle = Math.max(z, groundHeight(...tip)) + ARM_HEIGHT;
+  const dark = paint('#232526');
   const build = createBuilder(x, y, z, angle);
-  build.box(0.62, 0.42, 0.62, paint('#9c9a92', { kind: STONE.concrete }), 0, -0.3, 0);
-  build.box(0.32, pivot - z - 0.02, 0.26, white, 0, 0.1, 0);
-  build.box(0.38, 0.04, 0.32, dark, 0, pivot - z + 0.08, 0);
-  build.box(0.012, 0.5, 0.18, dark, -0.165, 0.42, 0);
+  buildMachine(build, axle - z);
   build.finish();
 
   const arm = new THREE.Group();
   const board = createBuilder(0, 0, 0, 0);
-  const stripes = armPaint();
-  const [first, second] = [length * 0.4, length * 0.75];
-  for (const [from, to, height] of [
-    [0.14, first, 0.15],
-    [first, second, 0.12],
-    [second, length, 0.09],
-  ])
-    board.add(armPiece(from, to, height), stripes, (from + to) / 2, 0, 0);
-  for (const side of [-0.05, 0.05]) board.box(TAIL + 0.6, 0.09, 0.02, dark, (0.6 - TAIL) / 2, -0.045, side);
-  board.box(0.34, 0.3, 0.2, dark, 0.17 - TAIL, -0.15, 0);
-  board.add(new THREE.CylinderGeometry(0.05, 0.05, 0.34, 14), dark, 0, 0, -0.06, Math.PI / 2);
-  const glass = standardMaterial({ color: linearColour('#9c1a14'), roughness: 0.25 });
-  for (const share of [0.45, 0.97])
-    board.add(new THREE.CylinderGeometry(0.055, 0.055, 0.075, 16), glass, length * share, 0, 0, Math.PI / 2);
+  board.add(armBoard(DOME - 0.02, length), armPaint(), 0, 0, 0);
+  // two flat bars carry the weight past the post when the arm goes up
+  const pale = paint('#c9c6bb');
+  for (const side of [-1, 1]) {
+    board.box(0.72, 0.05, 0.016, pale, -0.3, -0.025, side * 0.19);
+    board.add(new THREE.CylinderGeometry(0.13, 0.13, 0.05, 24), pale, -0.62, 0, side * 0.19, Math.PI / 2);
+  }
+  if (lampSide) {
+    const glass = standardMaterial({ color: linearColour('#9c1a14'), roughness: 0.25 });
+    board.add(new THREE.CylinderGeometry(0.012, 0.012, 0.1, 8), dark, length - 0.2, 0.1, 0);
+    board.add(new THREE.SphereGeometry(0.085, 18, 12), dark, length - 0.2, 0.2, 0);
+    const lens = new THREE.CylinderGeometry(0.07, 0.07, 0.06, 20);
+    board.add(lens, glass, length - 0.2, 0.2, lampSide * 0.06, Math.PI / 2);
+  }
   board.finish(arm);
 
+  // the rod hangs straight down, and reaches the road when the arm is closed
+  const rod = new THREE.Group();
+  const hanging = createBuilder(0, 0, 0, 0);
+  const reach = axle - groundHeight(x + (tip[0] - x) * ROD_AT, y + (tip[1] - y) * ROD_AT) - 0.03;
+  hanging.add(new THREE.CylinderGeometry(0.011, 0.011, reach, 8), dark, 0, -reach / 2, 0);
+  hanging.finish(rod);
+  rod.position.set(length * ROD_AT, 0, 0.04);
+  arm.add(rod);
+
   const post = new THREE.Group();
-  post.position.set(x, pivot, -y);
+  post.position.set(x, axle, -y);
   post.rotation.y = angle;
-  arm.position.z = 0.22;
   post.add(arm);
   scene.add(post);
-  obstacles.push([x, y, angle, 0.35, 0.35]);
+  obstacles.push([x, y, angle, 0.3, 0.3]);
   return (closed) => {
     // starts and lands softly
     arm.rotation.z = OPEN_ANGLE * (1 - closed * closed * (3 - 2 * closed));
+    rod.rotation.z = -arm.rotation.z;
   };
 }

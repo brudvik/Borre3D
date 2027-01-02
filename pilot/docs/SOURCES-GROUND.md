@@ -89,3 +89,15 @@ The road from Kirkebakken to Horten is drawn with setts, which were laid around 
   white dashes are on the setts at the crossroads, and by Vold there are none.
 - The level crossing got asphalt by the rails in August 1959. A photo with the barriers of 1960 (from a newspaper, rights
   not cleared) shows how far it went: about a metre outside the rails, with setts on both sides.
+
+## The level crossing on Raveien
+
+- **The photo «Bommer og tog og brostein på Borre»** (printed, photographer unknown, rights not cleared, so it is not in
+  the project) is taken from the side towards Horten, with the barriers down and a train on the road. The barriers,
+  signals, fences and the thick pole are measured in it: the machines stand about 7.6 m apart, and a field is 0.46 m.
+- **The colours are read from shades of grey.** The dark fields of the arms are as dark as the shields (51–58 of 255). The
+  arms of the crosses are as light as the red barn and the train (68–103). So the fields are black and the crosses red.
+- **Raveien crosses the track at 28 degrees**, and the barriers stand straight across the road, not along the track. The
+  road to the park came out between them, so its mouth is moved there.
+- **Assumed:** the side towards Borre behind the train, how far the fences went, the top of the pole, and which signal
+  was for the road to the park.

@@ -973,10 +973,14 @@
         "Google Street View 2009, 2010, 2012, 2017 og 2019 (smijernsporten)",
         "Nærbilder av kirken og porten, 2026"
       ],
-      "missing": ["Hvordan trappene i våpenhuset så ut", "Hvem som hogg lammet og skar skjoldene på døra, og når de mørke steinene i buen ble hogd fram. De var pusset over i 1927 og 1950, og er ikke vist", "Bilder fra sakristiet",
+      "missing": [
+        "Hvordan trappene i våpenhuset så ut",
+        "Hvem som hogg lammet og skar skjoldene på døra, og når de mørke steinene i buen ble hogd fram. De var pusset over i 1927 og 1950, og er ikke vist",
+        "Bilder fra sakristiet",
         "Hvem som tegnet og smidde porten, og hvorfor smijernet ble tatt bort",
         "Når lykta over sakristidøra kom. Den er ikke på et postkort fra 1952, og er ikke tegnet",
-        "Når oppslagstavla, bronseskiltet og flaggstengene ved porten kom. De er ikke på bildene fra 1950 og 1959, og er ikke tegnet"],
+        "Når oppslagstavla, bronseskiltet og flaggstengene ved porten kom. De er ikke på bildene fra 1950 og 1959, og er ikke tegnet"
+      ],
       "basis": "drawn",
       "boxesFrom": "church-boxes.json"
     },
@@ -1150,9 +1154,7 @@
         "Godstogene"
       ],
       "basis": "drawn",
-      "boxes": [
-        { "box": [-2608, 1222, -1.72, 13.4, 3.1, null, 4.3] }
-      ]
+      "boxes": [{ "box": [-2608, 1222, -1.72, 13.4, 3.1, null, 4.3] }]
     },
     {
       "name": "planovergang",
@@ -1160,14 +1162,16 @@
       "facts": [
         "Raveien krysset Hortenlinjen i plan her. I august 1959 fikk overgangen ledeskinner og asfalt.",
         "Fra 2. september 1960 var bommene automatiske. Et hvitt lys blinket langsomt når veien var klar. Når toget kom, blinket et rødt lys fort og klokker ringte, og noen sekunder senere gikk bommene ned.",
-        "Formen på bommene og lyssignalene er antatt. Lyden av klokkene er laget med datamaskin, for noe opptak er ikke funnet."
+        "Et fotografi fra tiden etter viser to bommer på hver side av sporet, maskinene med rund topp, lyssignalene og gjerdene langs linja. De mørke feltene på bommene er tegnet svarte, for de er mørkere enn kryssene, som er antatt røde.",
+        "Siden mot Borre står delvis bak toget på bildet, og er tegnet som den andre. Signalet for Parkveien, hvor langt gjerdene gikk og høyden på den tykke stolpen er antatt. Lyden av klokkene er laget med datamaskin, for noe opptak er ikke funnet."
       ],
       "sources": [
         "Flyfoto 18. mai 1964, Norge i bilder",
         "Gjengangeren 15. august 1959, s. 6, 26. august 1959, s. 6, og 1. september 1960, s. 5",
+        "Fotografiet «Bommer og tog og brostein på Borre», trykt bilde fra 1960-tallet. Ukjent fotograf",
         "Borreminne 2018, s. 163–168"
       ],
-      "missing": ["Bilder av bommene og lyssignalene", "Opptak av klokkene"],
+      "missing": ["Bilde av siden mot Borre, og av fargene", "Opptak av klokkene"],
       "basis": "assumed",
       "boxes": [{ "box": [334, 219.3, 1.169, 14, 9, null, 2.2], "groundAt": [334, 219] }]
     },
