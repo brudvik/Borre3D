@@ -1,0 +1,82 @@
+{
+  "id": "KEISEMARK-769",
+  "title": "Wistings vei 4, rødt hus",
+  "facts": [
+    "To etasjes rødt hus med skifergrått valmet tak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 11,0 x 8,0 m, og dagens laserhøyder gir et møne 9,9 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002447: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Wistings vei 4",
+  "property": "131/41",
+  "buildings": [
+    {
+      "box": [789.5, 4208.0, 1.588, 11.0, 8.0, 5.93, 9.89],
+      "shape": "hip",
+      "wall": "#8c3a33",
+      "roof": "#6f7a86",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.65,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.5, 1.05, 1.35],
+          ["T", 0.72, 1.5, 1.05, 1.35],
+          ["T", 0.17, 4.14, 1.05, 1.35],
+          ["T", 0.5, 4.14, 1.05, 1.35],
+          ["T", 0.83, 4.14, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.5, 1.05, 1.35],
+          ["T", 0.5, 1.5, 1.05, 1.35],
+          ["T", 0.83, 1.5, 1.05, 1.35],
+          ["T", 0.17, 4.14, 1.05, 1.35],
+          ["T", 0.5, 4.14, 1.05, 1.35],
+          ["T", 0.83, 4.14, 1.05, 1.35],
+          ["D", 0.67, 0.55, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.5, 1.05, 1.35],
+          ["T", 0.72, 1.5, 1.05, 1.35],
+          ["T", 0.28, 4.14, 1.05, 1.35],
+          ["T", 0.72, 4.14, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.5, 1.05, 1.35],
+          ["T", 0.72, 1.5, 1.05, 1.35],
+          ["T", 0.28, 4.14, 1.05, 1.35],
+          ["T", 0.72, 4.14, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 781.8, 4216.3, 3.3],
+      ["fruit", 785.8, 4218.3, 3.6],
+      ["appleInBloom", 800.8, 4198.3, 3.4],
+      ["broadleaf", 804.8, 4211.3, 4.5],
+      ["appleInBloom", 794.8, 4218.3, 4.3],
+      ["broadleaf", 795.8, 4200.3, 5.5],
+      ["appleInBloom", 791.8, 4221.3, 4.3]
+    ]
+  },
+  "replaces": [[787.5, 4205.9]]
+}
