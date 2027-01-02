@@ -1,0 +1,122 @@
+{
+  "id": "KEISEMARK-176",
+  "title": "Edvard Griegs gate 2, hvitt hus",
+  "facts": [
+    "Hvitt hus med mørkt saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees ark",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,0 x 7,0 m",
+    "Ved siden av sto et uthus eller en garasje"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002451: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Edvard Griegs gate 2",
+  "property": "128/8",
+  "buildings": [
+    {
+      "box": [1187.3, 3985.2, 2.37, 10.0, 7.0, 3.6, 6.8],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#54464a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.82,
+        "wings": [
+          {
+            "from": 0.0,
+            "to": 3.0,
+            "out": 0.06,
+            "eave": 3.85,
+            "ridge": 5.45,
+            "shape": "gable",
+            "features": [["T", 0.5, 2.7, 0.95, 1.2]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1.67, 1.05, 1.35],
+          ["T", 0.38, 1.67, 1.05, 1.35],
+          ["T", 0.62, 1.67, 1.05, 1.35],
+          ["T", 0.88, 1.67, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.67, 1.05, 1.35],
+          ["T", 0.5, 1.67, 1.05, 1.35],
+          ["T", 0.83, 1.67, 1.05, 1.35],
+          ["D", 0.67, 0.72, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.67, 1.05, 1.35],
+          ["T", 0.72, 1.67, 1.05, 1.35],
+          ["T", 0.5, 4.21, 0.95, 1.15]
+        ],
+        "g-1": [["T", 0.5, 4.21, 0.95, 1.15]]
+      }
+    },
+    {
+      "box": [1178.9, 3976.6, 0.799, 7.0, 5.0, 2.79, 4.05],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#54464a",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.05, 2.3, 2.0],
+          ["T", 0.75, 1.0, 0.9, 0.8]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1199.5, 3983.5],
+          [1195.5, 3987.3]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [1192.6, 3990.0],
+          [1186.4, 3995.9]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["broadleaf", 1192.6, 3978.5, 4.8],
+      ["appleInBloom", 1177.6, 3996.5, 4.1]
+    ],
+    "bushes": [["bush", 1195.6, 3981.5, 1.6]]
+  },
+  "replaces": [[1185.4, 3980.9]]
+}

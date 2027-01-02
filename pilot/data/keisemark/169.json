@@ -1,0 +1,84 @@
+{
+  "id": "KEISEMARK-169",
+  "title": "Brochs gate 5, hus",
+  "facts": [
+    "Huset sees ovenfra i flyfotoet fra 1964, med mørkt saltak",
+    "Målt i flyfotoet fra 1964 er huset omtrent 11,0 x 10,0 m, og dagens laserhøyder gir et møne 8,5 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Brochs gate 5",
+  "property": "129/106",
+  "buildings": [
+    {
+      "box": [1547.0, 4079.5, -0.777, 11.0, 10.0, 6.24, 8.47],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#54464a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.79,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.64, 1.05, 1.35],
+          ["T", 0.5, 1.64, 1.05, 1.35],
+          ["T", 0.83, 1.64, 1.05, 1.35],
+          ["T", 0.17, 4.37, 1.05, 1.35],
+          ["T", 0.5, 4.37, 1.05, 1.35],
+          ["T", 0.83, 4.37, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.64, 1.05, 1.35],
+          ["T", 0.5, 1.64, 1.05, 1.35],
+          ["T", 0.83, 1.64, 1.05, 1.35],
+          ["T", 0.17, 4.37, 1.05, 1.35],
+          ["T", 0.5, 4.37, 1.05, 1.35],
+          ["T", 0.83, 4.37, 1.05, 1.35],
+          ["D", 0.67, 0.69, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.64, 1.05, 1.35],
+          ["T", 0.72, 1.64, 1.05, 1.35],
+          ["T", 0.28, 4.37, 1.05, 1.35],
+          ["T", 0.72, 4.37, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.64, 1.05, 1.35],
+          ["T", 0.72, 1.64, 1.05, 1.35],
+          ["T", 0.28, 4.37, 1.05, 1.35],
+          ["T", 0.72, 4.37, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1560.3, 4084.8, 3.6],
+      ["fruit", 1556.3, 4076.8, 4.3]
+    ],
+    "bushes": [
+      ["bush", 1554.3, 4089.8, 1.7],
+      ["bush", 1556.3, 4083.8, 1.5],
+      ["bush", 1553.3, 4096.8, 1.2],
+      ["bush", 1564.3, 4083.8, 1.2],
+      ["bush", 1547.3, 4096.8, 1.5]
+    ]
+  },
+  "replaces": [[1547.2, 4079.4]]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "KEISEMARK-159",
+  "title": "Billes gate 12B, hvitt hus",
+  "facts": [
+    "To etasjes hvitt hus med brunt saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 14,0 x 8,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002396: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Hekken mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Billes gate 12B",
+  "property": "130/125",
+  "buildings": [
+    {
+      "box": [527.8, 4783.2, -0.591, 14.0, 8.0, 4.2, 8.0],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [
+          [-2.8, 0, "brick"],
+          [2.8, 0, "brick"]
+        ],
+        "plinth": 1.09,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1.94, 1.05, 1.35],
+          ["T", 0.38, 1.94, 1.05, 1.35],
+          ["T", 0.62, 1.94, 1.05, 1.35],
+          ["T", 0.88, 1.94, 1.05, 1.35],
+          ["T", 0.12, 2.8, 1.05, 1.35],
+          ["T", 0.38, 2.8, 1.05, 1.35],
+          ["T", 0.62, 2.8, 1.05, 1.35],
+          ["T", 0.88, 2.8, 1.05, 1.35],
+          ["D", 0.5, 0.99, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["T", 0.08, 1.94, 1.05, 1.35],
+          ["T", 0.25, 1.94, 1.05, 1.35],
+          ["T", 0.42, 1.94, 1.05, 1.35],
+          ["T", 0.58, 1.94, 1.05, 1.35],
+          ["T", 0.75, 1.94, 1.05, 1.35],
+          ["T", 0.92, 1.94, 1.05, 1.35]
+        ],
+        "g1": [
+          ["T", 0.28, 1.94, 1.05, 1.35],
+          ["T", 0.72, 1.94, 1.05, 1.35],
+          ["T", 0.5, 3.5, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.94, 1.05, 1.35],
+          ["T", 0.72, 1.94, 1.05, 1.35],
+          ["T", 0.28, 3.5, 1.05, 1.35],
+          ["T", 0.72, 3.5, 1.05, 1.35],
+          ["T", 0.5, 5.05, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [523.8, 4770.3],
+          [522.2, 4771.5]
+        ],
+        1.1,
+        0.7
+      ],
+      [
+        [
+          [520.6, 4772.7],
+          [510.6, 4780.2]
+        ],
+        1.1,
+        0.7
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 518.1, 4791.5, 4.2],
+      ["fruit", 538.1, 4767.5, 4.4],
+      ["fruit", 515.1, 4793.5, 4.1],
+      ["appleInBloom", 539.1, 4792.5, 4.0],
+      ["appleInBloom", 537.1, 4779.5, 3.8],
+      ["fruit", 513.1, 4796.5, 3.3],
+      ["fruit", 540.1, 4770.5, 4.4]
+    ]
+  },
+  "replaces": [[527.7, 4782.8]]
+}
