@@ -1,0 +1,40 @@
+{
+  "id": "NYKIRKE-059",
+  "title": "Det lille uthuset ved veidelet",
+  "facts": ["Lite, hvitt uthus med lyst tak ved veikrysset. To stolper i par står foran"],
+  "sources": [
+    "Skråfoto fra Widerøe, 3. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 141426",
+    "Skråfoto fra Widerøe (Nasjonalbiblioteket, falt i det fri), nr. BK-4501. Katalogen sier 1947, men ledningene over jernbanen viser at det er tatt etter 1957",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Hva det ble brukt til", "Veggene som ikke sees på bildene. Vinduene der er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Klokkeråsen 22",
+  "property": "73/17",
+  "buildings": [
+    {
+      "box": [-3972.3, 4716.6, 0.55, 8, 5.6, 2.5, 4.0],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#a8a399",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.35, 0.05, 2.3, 2.1, "#8b8a84"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ]
+}
