@@ -1,0 +1,89 @@
+{
+  "id": "KEISEMARK-181",
+  "title": "Elgestien 34, hus",
+  "facts": [
+    "Huset sees ovenfra i flyfotoet fra 1964, med mørkt saltak",
+    "Målt i flyfotoet fra 1964 er huset omtrent 9,5 x 14,2 m, og dagens laserhøyder gir et møne 5,8 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Elgestien 34",
+  "property": "131/232",
+  "buildings": [
+    {
+      "box": [71.2, 4181.7, 1.311, 9.5, 14.2, 3.88, 5.83],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#54464a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.95,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.8, 1.05, 1.35],
+          ["T", 0.72, 1.8, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.8, 1.05, 1.35],
+          ["T", 0.72, 1.8, 1.05, 1.35],
+          ["D", 0.5, 0.85, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.8, 1.05, 1.35],
+          ["T", 0.72, 1.8, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.8, 1.05, 1.35],
+          ["T", 0.72, 1.8, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [57.6, 4177.6],
+          [69.7, 4174.5]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [71.7, 4174.0],
+          [80.9, 4171.6]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 81.5, 4193.0, 3.8],
+      ["fruit", 78.5, 4190.0, 3.4],
+      ["fruit", 79.5, 4173.0, 3.9],
+      ["fruit", 65.5, 4191.0, 3.5],
+      ["appleInBloom", 75.5, 4193.0, 4.1],
+      ["broadleaf", 83.5, 4173.0, 5.5]
+    ],
+    "bushes": [["bush", 78.5, 4195.0, 1.2]]
+  },
+  "replaces": [[71.5, 4182.4]]
+}

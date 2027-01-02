@@ -169,3 +169,4 @@ the same register for Excel.
   `pipeline/config/roads.json` is the asphalt between Raveien and Sandeveien.
 - `church/*.webp`: carved and painted things inside the church, made by the step `church-pictures`
 - `church-glass.jpg`, `start-memorial.jpg`, `photo-1960.jpg`: the stained glass, the memorial and the aerial photo
+- `film-poster-spartacus.webp`: the poster for «Spartacus» from 1960 by Reynold Brown, in the public domain
