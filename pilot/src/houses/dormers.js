@@ -15,8 +15,8 @@ const DORMER_OVERHANG = 0.2;
  * @param {Object} house - measurements and materials of the house
  * @param {Object} dormer - `at` is metres to the right of the middle of the wall seen from outside, `width` the
  *   width, `sill` the height where its front meets the roof, `eave` and `ridge` heights above the ground floor,
- *   `face` the wall, `g` for the end of a hipped roof, `shape` gable, arch for a round gable, or lean for a roof that
- *   falls towards the front,
+ *   `face` the wall, `g` for the end of a hipped roof, `shape` gable, clipped for a gable without its point, arch for a
+ *   round gable, or lean for a roof that falls towards the front,
  *   `back` for the side without the photo
  */
 export function addDormer(house, dormer) {

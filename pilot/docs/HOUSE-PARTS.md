@@ -49,7 +49,7 @@ opposite side).
 - `lower`: the lower part of the walls when it is not like the upper: `to` which height, `colour` and `kind` of surface.
   With `ends`, metres from the middle with `g1` as positive, it covers only a part of the house, and there may be a list
 - `knee`: a broken roof, `[metres in from the wall, height]` of the line where the steep part ends, for `gable` and `hip`
-- `dormers`: small houses on the roof, with `shape` `gable`, `arch` or `lean`; `face` is `g` for the end of a hipped roof
+- `dormers`: small houses on the roof, with `shape` `gable`, `clipped` (a gable without its point), `arch` or `lean`; `face` is `g` for the end of a hipped roof
 - `chimneys`: `[to the right, towards the viewer, kind]`, where the kind is `brick`, `white`, `dark` or `zinc`. Without
   a list the chimneys are assumed.
 - `uneven`: a ridge that is not above the middle: metres it is moved towards `l1`, and the height of the eaves on `l-1`
