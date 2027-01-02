@@ -1,0 +1,123 @@
+{
+  "id": "KEISEMARK-356",
+  "title": "Løkkegata 11, hvitt hus",
+  "facts": [
+    "Hvitt hus med mørkt saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees takopplett, glassveranda og utbygg",
+    "Målt i flyfotoet fra 1964 er huset omtrent 8,5 x 9,2 m, og dagens laserhøyder gir et møne 6,5 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002417: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Løkkegata 11",
+  "property": "129/154",
+  "buildings": [
+    {
+      "box": [1513.8, 4028.9, -0.762, 8.5, 9.2, 3.74, 6.5],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#54464a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.88,
+        "dormers": [
+          {
+            "at": 0.0,
+            "width": 2.6,
+            "sill": 4.04,
+            "eave": 5.39,
+            "ridge": 6.14,
+            "shape": "gable",
+            "features": [["T", 0.5, 4.16, 1.3, 1.0]],
+            "back": true
+          }
+        ],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -1.5,
+            "to": 1.5,
+            "out": 2.0,
+            "high": 3.63,
+            "low": 3.08,
+            "roof": "gable",
+            "features": [["V", 0.5, 1.68, 2.6, 1.3]]
+          },
+          {
+            "face": "l",
+            "from": -0.0,
+            "to": 5.5,
+            "out": 2.57,
+            "high": 4.53,
+            "low": 2.91,
+            "roof": "gable",
+            "features": [
+              ["T", 0.27, 1.73, 1.05, 1.25],
+              ["T", 0.73, 1.73, 1.05, 1.25]
+            ]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [["T", 0.28, 1.73, 1.05, 1.35]],
+        "l-1": [
+          ["T", 0.28, 1.73, 1.05, 1.35],
+          ["T", 0.72, 1.73, 1.05, 1.35]
+        ],
+        "g1": [],
+        "g-1": [
+          ["T", 0.28, 1.73, 1.05, 1.35],
+          ["T", 0.72, 1.73, 1.05, 1.35],
+          ["T", 0.28, 3.75, 0.95, 1.15],
+          ["T", 0.72, 3.75, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1510.7, 4039.9],
+          [1518.2, 4033.3]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [1519.7, 4032.0],
+          [1525.0, 4027.4]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 1523.1, 4019.2, 3.4],
+      ["appleInBloom", 1509.1, 4035.2, 3.9],
+      ["appleInBloom", 1520.1, 4025.2, 4.2]
+    ],
+    "bushes": [
+      ["bush", 1511.1, 4038.2, 1.5],
+      ["bush", 1519.1, 4021.2, 1.3]
+    ]
+  },
+  "replaces": [[1513.7, 4027.8]]
+}
