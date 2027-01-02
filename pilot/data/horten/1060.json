@@ -1,0 +1,133 @@
+{
+  "id": "HORTEN-1060",
+  "title": "Haakons gate 1, kremhvitt hus",
+  "facts": [
+    "To etasjes kremhvitt hus med lysegrått saltak, slik fargefotoet fra 1960 viser",
+    "På fotoet sees balkong",
+    "Målt i flyfotoet fra 1964 er huset omtrent 12,2 x 9,0 m",
+    "Ved siden av sto et uthus eller en garasje"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002565. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og nordøst sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Haakons gate 1",
+  "property": "127/261",
+  "buildings": [
+    {
+      "box": [639.0, 2632.1, 1.019, 12.2, 9.0, 5.6, 9.38],
+      "shape": "gable",
+      "wall": "#e6dfc8",
+      "roof": "#b9b8b0",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.85,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.7, 1.05, 1.35],
+          ["T", 0.5, 1.7, 1.05, 1.35],
+          ["T", 0.83, 1.7, 1.05, 1.35],
+          ["T", 0.17, 4.08, 1.05, 1.35],
+          ["T", 0.5, 4.08, 1.05, 1.35],
+          ["T", 0.83, 4.08, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.7, 1.05, 1.35],
+          ["T", 0.5, 1.7, 1.05, 1.35],
+          ["T", 0.83, 1.7, 1.05, 1.35],
+          ["T", 0.17, 4.08, 1.05, 1.35],
+          ["T", 0.5, 4.08, 1.05, 1.35],
+          ["T", 0.83, 4.08, 1.05, 1.35],
+          ["D", 0.67, 0.75, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.7, 1.05, 1.35],
+          ["T", 0.72, 1.7, 1.05, 1.35],
+          ["T", 0.28, 4.08, 1.05, 1.35],
+          ["T", 0.72, 4.08, 1.05, 1.35],
+          ["T", 0.28, 6.04, 0.95, 1.15],
+          ["T", 0.72, 6.04, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.5, 1.7, 1.05, 1.35],
+          ["A", 0.5, 3.27, 3.0, 1.0],
+          ["D", 0.44, 3.33, 0.85, 2.0],
+          ["T", 0.56, 4.12, 1.0, 1.2]
+        ]
+      }
+    },
+    {
+      "box": [636.4, 2615.5, 0.326, 9.0, 5.8, 3.2, 5.8],
+      "shape": "gable",
+      "wall": "#d9b65c",
+      "roof": "#b9b8b0",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.05, 2.3, 2.0],
+          ["T", 0.75, 1.0, 0.9, 0.8]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [647.6, 2620.5],
+          [648.1, 2622.4]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [648.8, 2625.3],
+          [649.5, 2628.2]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["broadleaf", 633.3, 2640.4, 4.1],
+      ["appleInBloom", 650.3, 2643.4, 3.9],
+      ["fruit", 627.3, 2640.4, 4.0]
+    ],
+    "bushes": [
+      ["bush", 633.3, 2636.4, 1.6],
+      ["bush", 649.3, 2639.4, 1.7],
+      ["bush", 644.3, 2626.4, 1.3],
+      ["bush", 646.3, 2630.4, 1.8]
+    ]
+  },
+  "replaces": [
+    [639.2, 2632.3],
+    [636.6, 2615.4]
+  ]
+}
