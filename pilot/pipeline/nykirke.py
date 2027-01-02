@@ -1,11 +1,12 @@
 """Step ``nykirke``: the ground from Nykirke and Kopstad to Falkensten, and along Vikveien.
 
-It writes data/nykirke-land.json, kopstad-land.json, falkensten-land.json and vikveien-land.json, the pictures of their
-tiles, and data/west-country.json with the coarse land around them (west_country.py). The roads, the drives, the yards,
-the ponds and the shore are in the files of the same names in config/.
-They were traced in the aerial photos of 18 May 1964 and, west of Nykirke, of 14 June 1954 (norgeibilder.no), from
-lines in OpenStreetMap. The heights are today's (Kartverket, in UTM zone 33). What was built after 1964, the motorway
-most of all, is evened out of them. The rest is told in farmland.py.
+It writes data/nykirke-land.json, kopstad-land.json, falkensten-land.json, vikveien-land.json, borrevannet-land.json
+(the farms east of the lake) and skogland-land.json (the woods between the others, with fewer points), the pictures of
+their tiles, and data/west-country.json with the coarse land around them (west_country.py). The roads, the drives, the
+yards, the ponds and the shore are in the files of the same names in config/. They were traced in the aerial photos of
+18 May 1964 and, west of Nykirke, of 14 June 1954 (norgeibilder.no), from lines in OpenStreetMap. The heights are
+today's (Kartverket, in UTM zone 33). What was built after 1964, the motorway most of all, is evened out of them. The
+rest is told in farmland.py.
 
 The step takes the simple trees out of data/scene.json where its tiles lie, and writes the main line through Nykirke and
 the two other tracks of the station there.
@@ -37,8 +38,10 @@ SHALLOWS, STEEPNESS = (25, .045), .15  # metres out and how steep the sea floor 
 AREAS = {
     "nykirke": Canvas(west=-4380, north=7120, scale=1, width=1860, height=4540),
     "kopstad": Canvas(west=-5740, north=7360, scale=1, width=1400, height=4780),
-    "falkensten": Canvas(west=-2780, north=6866, scale=1, width=3060, height=1780),
+    "falkensten": Canvas(west=-2780, north=6866, scale=1, width=3580, height=2020),
     "vikveien": Canvas(west=-2160, north=5480, scale=1, width=740, height=2900),
+    "borrevannet": Canvas(west=-1020, north=4700, scale=1, width=780, height=2120),
+    "skogland": Canvas(west=-4080, north=7780, scale=1, width=4040, height=5200),
 }
 
 
@@ -65,6 +68,14 @@ def _sea_floor(heights, seas, canvas):
     floor = -.1 - np.minimum(from_shore, wide) * slope - np.maximum(from_shore - wide, 0) * STEEPNESS
     lowest = SHORE + np.minimum(from_water * .07, .9)
     return np.where(sea, np.maximum(floor, SEA_BED), np.maximum(heights, lowest)).astype("f4")
+
+
+def _lake_floor(heights, canvas):
+    """Give the lake a floor. The laser measured only its surface."""
+    water = read_json(DATA / "scene.json")["water"]
+    lake = canvas.draw_polygons([water["lake"]]) > 127
+    from_shore = cv2.distanceTransform(lake.astype(np.uint8), cv2.DIST_L2, 5)
+    return np.where(lake, water["level"] - .15 - np.minimum(from_shore * .08, 3.8), heights).astype("f4")
 
 
 def _climb_to_bridge(road, bridge):
@@ -102,6 +113,8 @@ def _ground(config, canvas):
     heights = _laser_height(*canvas.grid()).astype("f4")
     even_out(heights, canvas, config["changedSince"])
     heights = _sea_floor(heights, config.get("seas", []), canvas)
+    if config.get("lake"):
+        heights = _lake_floor(heights, canvas)
     dig_ponds(heights, canvas, config["ponds"])
     dig_brooks(heights, canvas)
     lines = [road[1:3] for road in config["roads"]] + [drive[:2] for drive in config["drives"] if drive[1] >= 2.6]
@@ -137,7 +150,7 @@ def _bridged(config, heights, roads):
 
 
 def make_place(name, coarse):
-    """Write the terrain and the trees of one of the four areas, and the pictures of its tiles."""
+    """Write the terrain and the trees of one of the areas, and the pictures of its tiles."""
     config = read_config(name)
     lines = {key: config[key] for key in ("nykirkeLoop", "nykirkeGoods") if key in config}
     if name == "nykirke":
@@ -151,7 +164,7 @@ def make_place(name, coarse):
 
 
 def run():
-    """Write the four areas, one after the other, so that each meets the ground of those before it."""
+    """Write the areas, one after the other, so that each meets the ground of those before it."""
     coarse = make_west_country(read_json(DATA / "scene.json"), _laser_height)
     for name in AREAS:
         make_place(name, coarse)

@@ -43,7 +43,7 @@ const WEST = SCENE.westTiles.filter((tile) => !tile.fine);
 /** The first part of the names of the tiles that have yards of gravel, besides the roads. */
 const YARD_TILES =
   'aasgaardstrand|skoppum|skoppumnord|bastoy|semb|solhoiden|apenes|langgrunn|steinsnes|karljohansvern|oyene|' +
-  'folkeskolen|adal|southshore|kjaer|nykirke|kopstad|falkensten|vikveien';
+  'folkeskolen|adal|southshore|kjaer|nykirke|kopstad|falkensten|vikveien|borrevannet|skogland';
 
 /** Finds those tiles. */
 const HAS_YARDS = new RegExp(`^(${YARD_TILES})\\d`);

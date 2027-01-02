@@ -15,7 +15,8 @@ from .raster import Canvas, blur
 from .west_terrain import sample_raster
 
 LASER = Canvas(west=-7395, north=8595, scale=.1, width=330, height=760)  # its points are in the middle of the squares
-PLACES = "nykirke", "kopstad", "falkensten", "vikveien"  # the settings with the detailed ground beside it
+# The settings with the detailed ground beside it.
+PLACES = "nykirke", "kopstad", "falkensten", "vikveien", "borrevannet", "skogland"
 WEST, NORTH, SPACING, COLUMNS, ROWS = -7210, 8390, 30, 101, 241
 PIXEL = 2.4  # metres in the picture
 CANOPY = 9  # metres that the ground is raised in the woods
@@ -46,7 +47,7 @@ def _lower_woods(name, key, laser_height):
     grid = land[key]
     x, y = np.meshgrid(grid["x0"] + grid["d"] * np.arange(grid["nx"]), grid["y0"] - grid["d"] * np.arange(grid["ny"]))
     rise, heights = _rise(x, y), unpack_heights(grid) / 100
-    near = (rise < 1) & (x > -6290) & (x < 90) & (y > 2510) & (y < 7990)
+    near = (rise < 1) & (x > -6290) & (x < 890) & (y > 2510) & (y < 7990)
     heights[near] = np.minimum(heights[near], laser_height(x[near], y[near]) + CANOPY * rise[near])
     grid["h"] = pack_heights(heights)
     write_json(DATA / f"{name}-land.json", land)

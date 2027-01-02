@@ -48,6 +48,7 @@ export const DATA_FILES = [
   'south-shore-land',
   'kjaer-land',
   ...['nykirke-land', 'kopstad-land', 'falkensten-land', 'vikveien-land', 'west-country'],
+  ...['borrevannet-land', 'skogland-land'],
   'old-oaks',
 ];
 
@@ -124,8 +125,10 @@ export const GROUND = [
   ...Array.from({ length: 12 }, (_, i) => `kjaer${i + 1}`),
   ...Array.from({ length: 24 }, (_, i) => `nykirke${i + 1}`),
   ...Array.from({ length: 22 }, (_, i) => `kopstad${i + 1}`),
-  ...Array.from({ length: 16 }, (_, i) => `falkensten${i + 1}`),
+  ...Array.from({ length: 21 }, (_, i) => `falkensten${i + 1}`),
   ...Array.from({ length: 7 }, (_, i) => `vikveien${i + 1}`),
+  ...Array.from({ length: 4 }, (_, i) => `borrevannet${i + 1}`),
+  ...Array.from({ length: 41 }, (_, i) => `skogland${i + 1}`),
   'north-coast',
   'west-country',
   ...['south1', 'south2', 'south3', 'south4', 'south5', 'south6', 'shore1', 'aasgaardstrand-wide'],
