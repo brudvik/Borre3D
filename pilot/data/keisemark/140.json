@@ -1,0 +1,65 @@
+{
+  "id": "KEISEMARK-140",
+  "title": "Hus ved Bekkegata 13B",
+  "facts": [
+    "Huset sees ovenfra i flyfotoet fra 1964, med grått saltak",
+    "Målt i flyfotoet fra 1964 er huset omtrent 15,0 x 5,0 m",
+    "Huset er borte i dag"
+  ],
+  "sources": ["Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage"],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Høyden på huset. Den er anslått",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "buildings": [
+    {
+      "box": [1632.8, 4033.7, -0.873, 15.0, 5.0, 3.4, 6.2],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#8b8c88",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.73,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1.58, 1.05, 1.35],
+          ["T", 0.38, 1.58, 1.05, 1.35],
+          ["T", 0.62, 1.58, 1.05, 1.35],
+          ["T", 0.88, 1.58, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.12, 1.58, 1.05, 1.35],
+          ["T", 0.38, 1.58, 1.05, 1.35],
+          ["T", 0.62, 1.58, 1.05, 1.35],
+          ["T", 0.88, 1.58, 1.05, 1.35],
+          ["D", 0.5, 0.63, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.5, 1.58, 1.05, 1.35],
+          ["T", 0.5, 3.79, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.5, 1.58, 1.05, 1.35],
+          ["T", 0.5, 3.79, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [["fruit", 1636.1, 4048.0, 4.3]],
+    "bushes": [
+      ["bush", 1624.1, 4042.0, 1.5],
+      ["bush", 1633.1, 4046.0, 1.2]
+    ]
+  },
+  "replaces": [[1632.0, 4035.0]]
+}
