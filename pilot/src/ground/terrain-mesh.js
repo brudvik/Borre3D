@@ -75,6 +75,7 @@ const cutHoleGlsl = (hole) => {
  * @param {THREE.Texture} [options.mask] - the road mask, or nothing for the coarse outer grids
  * @param {boolean} [options.isVillage] - true for the village, which has gardens and contact shadows
  * @param {boolean} [options.hasSetts] - true where the blue channel of the mask is setts everywhere, as in Horten
+ * @param {boolean} [options.hasSettRoad] - true where the mask has the setts of Raveien, as asphalt without blue
  * @param {boolean} [options.hasYards] - true where light places in the picture are gravel, and not fields
  * @param {boolean} [options.hasMeadows] - true where the grass goes on into that of the village
  * @param {boolean} [options.hasRock] - true where bare places are rock, and not gravel
@@ -90,6 +91,7 @@ export function buildTerrain(
     mask,
     isVillage = false,
     hasSetts = false,
+    hasSettRoad = false,
     hasYards = false,
     hasMeadows = false,
     hasRock = false,
@@ -129,7 +131,7 @@ export function buildTerrain(
   uniform sampler2D contactMap;
   vec3 cobbles(vec2 p) {
     p = mat2(.719, .695, -.695, .719) * p;
-    ${hasSetts ? SETTS_IN_ARCS : ''}
+    ${hasSetts || hasSettRoad ? SETTS_IN_ARCS : ''}
     p /= vec2(.21, .145);
     float r = floor(p.y);
     p.x += mod(r, 2.) * .5 + sin(r * 12.9) * .12;
@@ -195,7 +197,7 @@ export function buildTerrain(
       isOuter
         ? ''
         : `
-  ${roadGlsl({ isVillage, hasYards, hasSetts })}
+  ${roadGlsl({ isVillage, hasYards, hasSetts, hasSettRoad })}
   ${isVillage ? 'diffuseColor.rgb*=mix(.42,1.,texture2D(contactMap,vu).r);' : ''}
 `
     }

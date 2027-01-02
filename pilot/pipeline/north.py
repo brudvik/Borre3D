@@ -18,7 +18,7 @@ from .park_terrain import EVEN_ROADS, park_roads
 from .paths import DATA
 from .raster import Canvas, blur, noise
 from .road_mask import tile_road_channels, write_road_mask
-from .roads import ASPHALT, GRAVEL, Road
+from .roads import ASPHALT, GRAVEL, SETTS, Road
 from .terrain import surface_height
 from .terrain_lattice import Lattice
 from .terrain_seams import join_seams
@@ -47,7 +47,7 @@ def _lattice(config, lines):
 
 def _roads(config):
     """The main road, the streets and the tracks between the fields."""
-    return [Road("raveien", config["road"], config["roadWidth"], ASPHALT),
+    return [Road("raveien", config["road"], config["roadWidth"], SETTS),
             Road("townRoad", config["townRoad"], config["townRoadWidth"], ASPHALT),
             Road("stationBlock", config["stationBlock"], 5.2, GRAVEL),
             Road("lindenbrua", config["bridgeRoad"], 4.8, GRAVEL)] + granly_roads(config["streets"]) + south_roads() + [
@@ -104,10 +104,11 @@ def _colours(config, image, woods, rng):
 def _write_pictures(config, tile, colours):
     """The road mask and the ground texture of one tile. Tells whether it has setts."""
     west, south, east, north = tile["area"]
-    channels = tile_road_channels(_roads(config), *tile["area"]).copy()
+    roads = _roads(config)
+    channels = tile_road_channels(roads, *tile["area"]).copy()
     canvas = Canvas(west, north, MASK_SCALE, (east - west) * MASK_SCALE, (north - south) * MASK_SCALE)
     lay_yards(channels, canvas, south_config()["yards"] + read_config("granly")["forecourts"])
-    has_setts = lay_setts(channels, canvas)
+    has_setts = lay_setts(channels, canvas, [road for road in roads if road.surface == SETTS])
     write_road_mask(DATA / f"road-mask-{tile['name']}.jpg", (channels * 255).astype(np.uint8))
     lab = colours[NORTH.north - north:NORTH.north - south, west - NORTH.west:east - NORTH.west].copy()
     size = east - west, north - south

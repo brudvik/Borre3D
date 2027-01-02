@@ -4,9 +4,7 @@ from functools import lru_cache
 import numpy as np
 
 from .files import read_config
-from .roads import ASPHALT, GRAVEL, Road
-
-SETTS = "setts"
+from .roads import GRAVEL, SETTS, Road
 
 
 @lru_cache(maxsize=1)

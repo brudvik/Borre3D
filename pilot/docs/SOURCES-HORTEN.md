@@ -39,7 +39,7 @@ No picture from the films is in the model or the repository.
   width of the pavements is partly assumed.
 - Storgata south of Falsens gate, and Borreveien, are measured in the same photo. Widerøe's colour photos of 19 July 1960
   (002496 – 002551, 002615 – 002617, NB, public domain) show a pale, broad pavement along the west side and a narrow one
-  along the other. Borreveien was to get a hard surface in 1963; that it had asphalt in 1964 is assumed. That both had kerbs is assumed, and so is the gravel in most side streets.
+  along the other. Borreveien had setts, see [SOURCES-GROUND.md](SOURCES-GROUND.md). That both had kerbs is assumed, and so is the gravel in most side streets.
 - The cars on Torget stand where cars stood in the photo of 1964. Kinds and colours are assumed.
 
 ## Houses with sources of their own

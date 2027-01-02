@@ -14,13 +14,14 @@ from .park_terrain import PARK
 from .paths import DATA
 from .raster import Canvas
 from .road_mask import road_channels, write_road_mask
-from .roads import ASPHALT, Road, near_roads, shared_lines
+from .roads import SETTS, Road, near_roads, shared_lines
 from .west_terrain import dense
 
 NAME = "crossing"
 WEST, SOUTH, EAST, NORTH = 300, 186, 384, 262  # on the points of the grids around it
 SPACING = .5
 ROAD_WIDTH = 6.2
+ASPHALT_WIDTH = 5.6  # metres across the track: a photo after 1960 shows asphalt by the rails, and setts on both sides
 EVEN_HALF_WIDTH = 5.2  # metres from the middle of the road to where the ground may slope
 SLOPE = .3  # of the ground beside the road
 REACH = 10  # metres beside the even road where the ground may be changed
@@ -114,9 +115,11 @@ def _write_mask():
     scale = MASK_SCALE * finer
     canvas = Canvas(WEST, NORTH, scale, (EAST - WEST) * scale, (NORTH - SOUTH) * scale)
     roads = [road for road in near_roads() if road.name != "mainRoad"]
-    roads.append(Road("raveien", _raveien(), ROAD_WIDTH, ASPHALT))
+    roads.append(Road("raveien", _raveien(), ROAD_WIDTH, SETTS))
     mouth = canvas.polygon(read_config("roads")["squares"]["parkRoadMouth"])
     channels = road_channels(roads, mouth, canvas, houses=False)
+    by_rails = canvas.stroke(read_config("north")["railway"], ASPHALT_WIDTH)
+    channels[..., 0] = np.maximum(channels[..., 0], .3 * by_rails)
     size = canvas.width // finer, canvas.height // finer
     small = cv2.resize((channels * 255).astype("f4"), size, interpolation=cv2.INTER_AREA)
     write_road_mask(DATA / f"road-mask-{NAME}.jpg", small.astype(np.uint8))

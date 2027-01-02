@@ -165,8 +165,9 @@ export const YARD_GLSL = `
  * @param {boolean} options.isVillage - true for the village, with grey gravel at the crossroads
  * @param {boolean} options.hasYards - true where `FIND_YARD_GLSL` has found the yards
  * @param {boolean} options.hasSetts - true where the blue channel of the mask is setts, as in Horten
+ * @param {boolean} options.hasSettRoad - true where asphalt with no blue in the mask is setts, as on Raveien
  */
-export const roadGlsl = ({ isVillage, hasYards, hasSetts }) => `
+export const roadGlsl = ({ isVillage, hasYards, hasSetts, hasSettRoad }) => `
   vec2 vu = vec2(vWorld.x - maskArea.x, maskArea.w - maskArea.y - vWorld.z) / maskArea.zw;
   vec3 vm = texture2D(roadMask, vu).rgb;
   // nobody paves an embankment, but a road keeps its edge beside one
@@ -180,8 +181,11 @@ export const roadGlsl = ({ isVillage, hasYards, hasSetts }) => `
     gr = mix(smoothstep(.470, .530, gd), smoothstep(.40, .62, gd), trodden), as = smoothstep(.486, .514, ad);
   bool hasSetts = ${Boolean(hasSetts)};
   float cobble = hasSetts ? smoothstep(.485, .515, vm.b + (a1 - .5) * .03) * (1. - as) : 0.,
+    onRoad = ${hasSettRoad ? '1. - smoothstep(.11, .19, vm.b)' : '0.'},
     sp = hasSetts ? 0. : smoothstep(.45, .95, vm.b), median = hasSetts ? 0. : 1.
     - smoothstep(.06, .2, vm.b);
+  cobble += as * onRoad;
+  median *= 1. - onRoad * smoothstep(.3, .4, vm.g);
   // bare soil outside the edge: darkest close to the road, thinning out into the grass
   {
     // straw hangs over the soil, so the edge is ragged
@@ -234,10 +238,10 @@ export const roadGlsl = ({ isVillage, hasYards, hasSetts }) => `
     float strip = median * smoothstep(-.004, .016, k0.g - k0.r) * gr * (1. - trodden);
     ku = max(ku, strip * smoothstep(.30, .46, a1 * .55 + a3 * .45));
     diffuseColor.rgb = mix(diffuseColor.rgb, gk, gr * (1. - as) * .94 * (1. - ku * .9));
-    if (as > .01) {
+    if (as * (1. - onRoad) > .01) {
       vec3 ak = asphaltColour(vWorld.xz, ad, sp, a1, a3, a2, kd, tilt);
-      diffuseColor.rgb = mix(diffuseColor.rgb, ak, as * .94);
-      gravelNormal += tilt * as;
+      diffuseColor.rgb = mix(diffuseColor.rgb, ak, as * (1. - onRoad) * .94);
+      gravelNormal += tilt * as * (1. - onRoad);
     }
     // setts in rows, with gravel in the joints
     if (cobble > .01) {

@@ -9,13 +9,14 @@ from functools import lru_cache
 import numpy as np
 
 from .files import read_config, read_json
-from .horten_streets import SETTS, town_config
+from .horten_streets import town_config
 from .paths import DATA
 from .road_mask import edge_distance
-from .roads import ASPHALT, GRAVEL, Road
+from .roads import ASPHALT, GRAVEL, SETTS, Road
 from .west_terrain import dense, grade, levels_along
 
 TO_YARD = .5  # metres from the wall of a house to the paving of a yard
+LEAST_SETTS = 100  # square metres: a tile with less than this has none of its own
 STATUE = 2  # what is shorter than this in the files of the houses is a statue, in metres
 TO_FENCE = .8  # metres behind the pavement that are level with it
 MEETS = 9  # metres: a side street that ends this near meets the street
@@ -70,11 +71,17 @@ def setts_on(canvas):
     return setts
 
 
-def lay_setts(channels, canvas):
-    """Put the setts in the blue channel, instead of how worn the roads are. Tells whether there are any."""
+def lay_setts(channels, canvas, beyond=()):
+    """Put the setts in the blue channel, instead of how worn the roads are. Tells whether there are any.
+
+    ``beyond`` are roads with setts that go on out of the town. Where there is no street of the town, the road mask
+    marks them in its own way, see ``road_channels``.
+    """
     setts = setts_on(canvas)
-    if setts.max() < .5:
+    if setts.sum() < LEAST_SETTS * canvas.scale ** 2:
         return False
+    for road in beyond:
+        setts = np.maximum(setts, canvas.stroke(road.line, road.width))
     channels[..., 0] = edge_distance(setts, canvas.scale)
     channels[..., 1] *= channels[..., 0] < .5
     return True

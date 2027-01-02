@@ -8,10 +8,10 @@ import { insideChurch } from '../church/rooms/church-plan.js';
 const masks = [];
 
 /** What there may be at a point. */
-const COVER = { gravel: 1, asphalt: 2, setts: 4 };
+const COVER = { gravel: 1, asphalt: 2, setts: 4, settRoad: 8 };
 
 /**
- * Keeps only what is asked for: one byte for each point, instead of four.
+ * Keeps only what is asked for: one byte for each point, instead of four. Asphalt without blue has setts.
  *
  * @param {Uint8ClampedArray} pixels - red, green, blue and one more for each point
  */
@@ -21,24 +21,37 @@ function readCover(pixels) {
     cover[i] =
       (pixels[from] > 127 ? COVER.gravel : 0) +
       (pixels[from + 1] > 127 ? COVER.asphalt : 0) +
-      (pixels[from + 2] > 127 ? COVER.setts : 0);
+      (pixels[from + 2] > 127 ? COVER.setts : 0) +
+      (pixels[from + 1] > 127 && pixels[from + 2] < 38 ? COVER.settRoad : 0);
   return cover;
 }
 
 /**
  * Reads the masks: red is gravel, green is asphalt, and blue is setts in Horten.
  *
- * @param {Array} pictures - a mask, the area it covers from gridArea, and whether all its blue is setts
+ * @param {Array} pictures - for each mask its `image`, the `area` it covers from gridArea, `hasSetts` where its blue
+ *   is setts, and `hasSettRoad` where asphalt without blue is
  */
 export function readRoadMasks(pictures) {
-  for (const [image, { x, y, z: width, w: depth }, hasSetts] of pictures) {
+  for (const { image, area, hasSetts, hasSettRoad } of pictures) {
+    const { x, y, z: width, w: depth } = area;
     const canvas = document.createElement('canvas');
     canvas.width = image.width;
     canvas.height = image.height;
     const draw = canvas.getContext('2d', { willReadFrequently: true });
     draw.drawImage(image, 0, 0);
     const cover = readCover(draw.getImageData(0, 0, image.width, image.height).data);
-    masks.push({ x, y, width, depth, hasSetts, cover, columns: image.width, rows: image.height });
+    masks.push({
+      x,
+      y,
+      width,
+      depth,
+      hasSetts,
+      hasSettRoad,
+      cover,
+      columns: image.width,
+      rows: image.height,
+    });
   }
 }
 
@@ -69,6 +82,7 @@ export function surfaceAt(x, y) {
     const row = Math.floor(((mask.y - y) / mask.depth) * mask.rows);
     if (column < 0 || row < 0 || column >= mask.columns || row >= mask.rows) continue;
     const cover = mask.cover[row * mask.columns + column];
+    if (mask.hasSettRoad && cover & COVER.settRoad) return 'stone';
     if (cover & COVER.asphalt) return 'asphalt';
     if (mask.hasSetts && cover & COVER.setts) return 'stone';
     if (cover & COVER.gravel) return hasFlagstones(x, y) ? 'stone' : 'gravel';

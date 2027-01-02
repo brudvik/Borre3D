@@ -15,7 +15,7 @@ from .park_trees import find_park_trees, place_known_trees
 from .paths import DATA, WORK
 from .raster import Canvas, blur, smooth_line
 from .road_mask import road_channels, write_road_mask
-from .roads import ASPHALT, FOOTPATH
+from .roads import FOOTPATH, SETTS
 from .shore_photo import with_sharp_photo
 from .verge_ground import mark_high_grass
 from .wide_ground import forest_density, make_wide_ground
@@ -53,7 +53,7 @@ def _park_grid(heights, roads):
     cells = [(PARK.north - y) * PARK.scale, (x - PARK.west) * PARK.scale]
     sampled = map_coordinates(blur(heights, 1.2), cells, order=1, mode="nearest")
     grid = terrain_grid(PARK.west, PARK.north, len(xs), len(ys), 2, sampled)
-    return even_grid(grid, sorted(roads, key=lambda road: (road.surface != ASPHALT, -road.width)))
+    return even_grid(grid, sorted(roads, key=lambda road: (road.surface != SETTS, -road.width)))
 
 
 def _make_park(config, rng):

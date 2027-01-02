@@ -65,3 +65,27 @@ What the ground of the village is made from, besides what is in [SOURCES.md](SOU
 
 - The laser does not see the bottom of the sea. That it falls slowly outside low shores, and steeply outside quays and
   piles of stone, is assumed (`pipeline/seabed.py`). So are the sand, the weed and the surf.
+
+## Raveien and Borreveien had setts in 1964
+
+The road from Kirkebakken to Horten is drawn with setts, which were laid around 1927.
+
+- [Gjengangeren 17 December 1957](https://www.nb.no/items/URN:NBN:no-nb_digavis_gjengangeren_null_null_19571217_107_291_1?page=1):
+  the road office wants to put asphalt on top of the setts, later. The next day the setts are called thirty years old.
+- [2 September 1958](https://www.nb.no/items/URN:NBN:no-nb_digavis_gjengangeren_null_null_19580902_108_201_1?page=2): nobody
+  knows when the road from Tveiten to Borre will get its asphalt.
+- [5 February 1962](https://www.nb.no/items/URN:NBN:no-nb_digavis_gjengangeren_null_null_19620205_112_30_1?page=2): ice on
+  the setts in Borreveien.
+- [5 November 1964](https://www.nb.no/items/URN:NBN:no-nb_digavis_gjengangeren_null_null_19641105_114_258_1?page=0): a large
+  part of the main road between Borre and Horten has setts. That is half a year after the day of the model.
+- [13 March 1975](https://www.nb.no/items/URN:NBN:no-nb_digavis_gjengangeren_null_null_19750313_125_61_1?page=0): the road
+  office put asphalt on them «some years ago». The exact year is not found.
+- Borreminne 1995 and 1997: in the war only this road had setts, and a pupil at Granly from 1965 to 1972 walked on setts
+  from Kirkebakken.
+- A photo in colour of a parade on 17 May in the 1960s (Kaj Emil or Svend Aage Madsen, in the Facebook group Horten før og
+  nå, rights not cleared, so it is not in the project) shows setts across the whole crossroads by the church.
+- Widerøe 002594 (1960) and 141623 (27 August 1963) show the seam towards the asphalt from the south, opposite the
+  steps to the park. It is measured in the first one. The seam in Sandeveien is in the same photo. In the second one the
+  white dashes are on the setts at the crossroads, and by Vold there are none.
+- The level crossing got asphalt by the rails in August 1959. A photo with the barriers of 1960 (from a newspaper, rights
+  not cleared) shows how far it went: about a metre outside the rails, with setts on both sides.

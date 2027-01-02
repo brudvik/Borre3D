@@ -13,7 +13,7 @@ from .houses import clear_houses
 from .points import resolve_line
 from .raster import NEAR
 
-ASPHALT, GRAVEL, FOOTPATH = "asphalt", "gravel", "footpath"
+ASPHALT, GRAVEL, FOOTPATH, SETTS = "asphalt", "gravel", "footpath", "setts"
 
 
 @dataclass(frozen=True)

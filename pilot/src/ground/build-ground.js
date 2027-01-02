@@ -46,6 +46,9 @@ const YARD_TILES =
 /** Finds those tiles. */
 const HAS_YARDS = new RegExp(`^(${YARD_TILES})\\d`);
 
+/** Finds the tiles with Raveien from Kirkebakken to Horten, which had setts. */
+const HAS_SETT_ROAD = /^(near|park|crossing|north[1-3])$/;
+
 /**
  * Loads the pictures of the ground and the road masks.
  */
@@ -143,6 +146,7 @@ export function buildGround() {
       area: gridArea(whole ?? grid),
       isVillage,
       hasSetts: whole?.setts,
+      hasSettRoad: HAS_SETT_ROAD.test(name),
       hasRock: grid.isRock,
       hasYards: HAS_YARDS.test(name),
       hasMeadows: name.startsWith('glenne'),
@@ -150,12 +154,19 @@ export function buildGround() {
       lowerBy,
     });
   }
-  readRoadMasks([
-    [pictures['road-mask-crossing'].image, gridArea(SCENE.crossingTerrain)],
-    [pictures['road-mask-near'].image, gridArea(SCENE.nearTerrain)],
-    [pictures['road-mask-park'].image, gridArea(SCENE.parkTerrain)],
-    ...WEST.map((tile) => [pictures[`road-mask-${tile.picture}`].image, gridArea(tile), tile.setts]),
-  ]);
+  readRoadMasks(
+    [
+      ['crossing', gridArea(SCENE.crossingTerrain)],
+      ['near', gridArea(SCENE.nearTerrain)],
+      ['park', gridArea(SCENE.parkTerrain)],
+      ...WEST.map((tile) => [tile.picture, gridArea(tile), tile.setts]),
+    ].map(([name, area, hasSetts]) => ({
+      image: pictures[`road-mask-${name}`].image,
+      area,
+      hasSetts,
+      hasSettRoad: HAS_SETT_ROAD.test(name),
+    })),
+  );
 }
 
 /**
