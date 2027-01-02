@@ -1,0 +1,154 @@
+{
+  "id": "NYKIRKE-070",
+  "title": "Fagerheim skole",
+  "facts": [
+    "Skolen har to bygninger. Den høye, hvite ut mot veien har store vinduer i gavlen og en lukket gang mot skolegården",
+    "Den lave undervisningsfløyen bak har åpen, overbygd gang mot skolegården, rader av vinduer og en lys pipe. På bildene fra 1955 ser den ny ut",
+    "Skolegården var grusset, med flaggstang. En rekke busker og småtrær skilte den fra naboen",
+    "Skolen hadde ingen gymsal i 1964"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 26. juni 1955 (Nasjonalbiblioteket, falt i det fri), nr. 085028, 085019 og 085029",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets kart i dag: barnehage på samme sted",
+    "Gjengangeren: skolen hadde ikke gymsal (Nasjonalbiblioteket)"
+  ],
+  "missing": [
+    "Når de to bygningene ble tatt i bruk",
+    "Farger på vegger og dører",
+    "Veggene som ikke sees på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "buildings": [
+    {
+      "box": [-4219, 5002.8, 0.02, 19.6, 10.4, 6.4, 10.2],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#a8a399",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.9,
+        "plinthColour": "#a9a6a0",
+        "chimneys": [
+          [-4.5, 0, "brick"],
+          [3.2, 0, "brick"]
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -2.6,
+            "to": 2.6,
+            "out": 2.4,
+            "high": 3.3,
+            "low": 2.7,
+            "roof": "lean",
+            "features": [
+              ["G", 0.25, 1.2, 1.7, 1.3],
+              ["D", 0.62, 0.4, 1.1, 2.1, "#5d4636"],
+              ["F", 0.87, 1.2, 0.9, 1.3]
+            ]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.12, 1.5, 1.3, 1.7],
+          ["F", 0.24, 1.5, 1.3, 1.7],
+          ["F", 0.76, 1.5, 1.3, 1.7],
+          ["F", 0.88, 1.5, 1.3, 1.7],
+          ["F", 0.1, 4.6, 1.1, 1.35],
+          ["F", 0.24, 4.6, 1.1, 1.35],
+          ["F", 0.38, 4.6, 1.1, 1.35],
+          ["F", 0.62, 4.6, 1.1, 1.35],
+          ["F", 0.76, 4.6, 1.1, 1.35],
+          ["F", 0.9, 4.6, 1.1, 1.35]
+        ],
+        "l-1": [
+          ["S", 0.42, 1.5, 1.8, 2],
+          ["F", 0.1, 4.6, 1.1, 1.35],
+          ["F", 0.22, 4.6, 1.1, 1.35],
+          ["F", 0.46, 4.6, 1.1, 1.35],
+          ["F", 0.7, 4.6, 1.1, 1.35],
+          ["F", 0.82, 4.6, 1.1, 1.35]
+        ],
+        "g1": [
+          ["F", 0.3, 1.5, 1.2, 1.6],
+          ["F", 0.7, 1.5, 1.2, 1.6],
+          ["F", 0.3, 4.6, 1.05, 1.35],
+          ["F", 0.7, 4.6, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["S", 0.24, 1.4, 1.9, 2.1],
+          ["S", 0.5, 1.4, 1.9, 2.1],
+          ["S", 0.76, 1.4, 1.9, 2.1],
+          ["F", 0.3, 4.6, 1.05, 1.35],
+          ["F", 0.7, 4.6, 1.05, 1.35],
+          ["F", 0.38, 7.4, 0.9, 1.2],
+          ["F", 0.62, 7.4, 0.9, 1.2]
+        ]
+      }
+    },
+    {
+      "box": [-4208.5, 4971.5, 1.45, 29, 10, 3.3, 5.5],
+      "shape": "gable",
+      "wall": "#d9d3c0",
+      "roof": "#a8a399",
+      "isOld": false,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-5.5, -0.5, "white"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.1, 1.2, 2.6, 1.7],
+          ["G", 0.22, 1.2, 2.6, 1.7],
+          ["G", 0.36, 1.2, 2.6, 1.7],
+          ["G", 0.48, 1.2, 2.6, 1.7],
+          ["G", 0.62, 1.2, 2.6, 1.7],
+          ["G", 0.74, 1.2, 2.6, 1.7],
+          ["G", 0.88, 1.2, 2.6, 1.7]
+        ],
+        "l-1": [
+          ["F", 0.44, 1.9, 1.5, 0.9],
+          ["F", 0.5, 1.9, 1.5, 0.9],
+          ["F", 0.56, 1.9, 1.5, 0.9],
+          ["F", 0.62, 1.9, 1.5, 0.9],
+          ["F", 0.68, 1.9, 1.5, 0.9],
+          ["F", 0.47, 0.2, 1.2, 0.6],
+          ["F", 0.55, 0.2, 1.2, 0.6],
+          ["F", 0.63, 0.2, 1.2, 0.6],
+          ["O", 0.18, 0.1, 7.5, 2.5],
+          ["D", 0.36, 0.2, 1.1, 2.1, "#5d4636"],
+          ["F", 0.86, 1.6, 1.6, 1]
+        ],
+        "g1": [["F", 0.5, 1.4, 1.4, 1.1]],
+        "g-1": [
+          ["F", 0.5, 1.2, 1, 2],
+          ["F", 0.62, 1.2, 1, 2],
+          ["F", 0.74, 1.2, 1, 2],
+          ["F", 0.86, 1.2, 1, 2]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[-4236.5, 4974, 12]],
+    "trees": [["spruce", -4241, 4971.5, 7]],
+    "hedges": [
+      [
+        [
+          [-4264, 5006],
+          [-4263.5, 4953]
+        ],
+        1.1,
+        0.9
+      ]
+    ]
+  }
+}
