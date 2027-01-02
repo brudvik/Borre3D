@@ -1,0 +1,90 @@
+{
+  "id": "KEISEMARK-819",
+  "title": "Lysegrått murhus ved Østre Braarudgate 8",
+  "facts": [
+    "Lysegrått murhus med mørkt saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 11,0 x 9,0 m",
+    "Huset er borte i dag"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002417: vegger, vinduer og farger"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest, sørvest og sørøst sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Hekken mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [1471.3, 3959.2, -0.663, 11.0, 9.0, 5.0, 7.4],
+      "shape": "gable",
+      "wall": "#a9aaa6",
+      "roof": "#54464a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "wallKind": 5
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["D", 0.67, 1.0, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["T", 0.1, 1.95, 1.05, 1.35],
+          ["T", 0.3, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.7, 1.95, 1.05, 1.35],
+          ["T", 0.9, 1.95, 1.05, 1.35]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.6, 0.95, 1.15],
+          ["T", 0.72, 4.6, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.6, 0.95, 1.15],
+          ["T", 0.72, 4.6, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [1468.6, 3972.0],
+          [1477.6, 3964.0]
+        ],
+        1.1,
+        0.7
+      ],
+      [
+        [
+          [1479.1, 3962.7],
+          [1483.6, 3958.7]
+        ],
+        1.1,
+        0.7
+      ]
+    ],
+    "trees": [["fruit", 1465.6, 3966.5, 3.6]],
+    "bushes": [
+      ["bush", 1480.6, 3956.5, 1.2],
+      ["bush", 1459.6, 3969.5, 1.5],
+      ["bush", 1462.6, 3972.5, 1.4]
+    ]
+  }
+}
