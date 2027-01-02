@@ -1,0 +1,76 @@
+{
+  "id": "AASGAARDSTRAND-475",
+  "title": "Ny, brun hytte med høy, hvit pipe",
+  "from": "1963-07-20",
+  "facts": [
+    "Lav, brunbeiset hytte med grått tak og en høy, hvit pipe utenpå gavlen. Halve veggen mot fjorden er glass, trukket litt inn under taket",
+    "Sommeren 1960 var det bare løvskog og svaberg her. I juli 1963 sto hytta der, uten vei fram",
+    "Et større hus står på det samme stedet i dag"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002652 og 002666, før hytta kom",
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115455, 115468 og HTK-115459A",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plassen før huset kom"
+  ],
+  "missing": [
+    "Hvem som bygde det",
+    "Hvilket år det ble bygd. Det var mellom 1960 og 1963",
+    "Nøyaktig plass. Den er regnet ut fra tre skråfoto, og kan være et par meter feil",
+    "Veggene mot vest, nord og sør. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [79, -3395.6, 1.55, 11, 6, 2.9, 3.7],
+      "shape": "gable",
+      "wall": "#6e554c",
+      "roof": "#6f7885",
+      "base": 49.5,
+      "parts": {
+        "roofKind": 5,
+        "plinth": 0.4,
+        "plinthColour": "#dcd9d0",
+        "boarded": true,
+        "wallKind": 2,
+        "chimneys": [],
+        "gableColour": "#6e554c"
+      },
+      "walls": {
+        "l1": [
+          ["O", 0.07, 0.5, 1.3, 2],
+          ["O", 0.2, 0.5, 1.3, 2],
+          ["O", 0.33, 0.5, 1.3, 2],
+          ["O", 0.46, 0.5, 1.3, 2],
+          ["F", 0.67, 1.1, 1, 1.15],
+          ["F", 0.86, 1.1, 0.9, 1.15]
+        ],
+        "g1": [["F", 0.5, 1.2, 1, 1.1]],
+        "l-1": [
+          ["D", 0.55, 0.4, 0.95, 2.05, "#5b4338"],
+          ["k", 0.25, 1.6, 0.6, 0.6],
+          ["k", 0.8, 1.6, 0.6, 0.6]
+        ],
+        "g-1": []
+      }
+    },
+    {
+      "box": [79.9, -3401.6, 1.55, 1.1, 1.5, 4.6, 4.6],
+      "shape": "flat",
+      "wall": "#e6e4de",
+      "roof": "#8d8a84",
+      "base": 49.5,
+      "parts": {
+        "plinth": 0,
+        "chimneys": [],
+        "wallKind": 5
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ]
+}
