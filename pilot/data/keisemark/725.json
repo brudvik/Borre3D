@@ -1,0 +1,103 @@
+{
+  "id": "KEISEMARK-725",
+  "title": "Vestre Braarudgate 25B, mørkebrunt hus",
+  "facts": [
+    "To etasjes mørkebrunt hus med lysegrått valmet tak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees utbygg med altan på taket og balkong",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,0 x 9,0 m, og dagens laserhøyder gir et møne 7,8 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002403: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Vestre Braarudgate 25B",
+  "property": "129/30",
+  "buildings": [
+    {
+      "box": [1286.6, 4020.3, -0.715, 10.0, 9.0, 6.04, 7.85],
+      "shape": "hip",
+      "wall": "#3f332d",
+      "roof": "#b9b8b0",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.7,
+        "annexes": [
+          {
+            "face": "g",
+            "from": -2.0,
+            "to": 2.0,
+            "out": 2.5,
+            "high": 3.45,
+            "low": 3.45,
+            "roof": "deck",
+            "features": [["T", 0.5, 1.5, 1.1, 1.3]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.55, 1.05, 1.35],
+          ["T", 0.5, 1.55, 1.05, 1.35],
+          ["T", 0.83, 1.55, 1.05, 1.35],
+          ["T", 0.17, 4.22, 1.05, 1.35],
+          ["T", 0.5, 4.22, 1.05, 1.35],
+          ["T", 0.83, 4.22, 1.05, 1.35],
+          ["D", 0.67, 0.6, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.55, 1.05, 1.35],
+          ["T", 0.5, 1.55, 1.05, 1.35],
+          ["T", 0.83, 1.55, 1.05, 1.35],
+          ["T", 0.28, 4.22, 1.05, 1.35],
+          ["T", 0.72, 4.22, 1.05, 1.35],
+          ["A", 0.5, 3.42, 4.0, 1.0],
+          ["D", 0.5, 3.47, 0.85, 2.0]
+        ],
+        "g1": [["D", 0.5, 3.55, 0.85, 2.0]],
+        "g-1": [
+          ["T", 0.28, 1.55, 1.05, 1.35],
+          ["T", 0.72, 1.55, 1.05, 1.35],
+          ["T", 0.28, 4.22, 1.05, 1.35],
+          ["T", 0.72, 4.22, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1287.7, 4008.3],
+          [1284.4, 4011.4]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [1282.9, 4012.8],
+          [1275.3, 4020.1]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [["fruit", 1291.9, 4013.6, 3.5]]
+  },
+  "replaces": [[1287.0, 4020.0]]
+}
