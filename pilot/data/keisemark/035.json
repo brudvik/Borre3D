@@ -2,21 +2,23 @@
   "id": "KEISEMARK-035",
   "title": "Falkenstensveien 29",
   "facts": [
-    "Langt, smalt hus med lyst pulttak, og et toetasjes hus med to takvinduer ved siden av. Veien forbi går ned til Apenes"
+    "Langt, smalt hus med lyst pulttak, og et toetasjes hus med to takvinduer ved siden av. Veien forbi går ned til Apenes",
+    "Widerøes fargefoto fra juli 1960 viser huset hvitt, med svart og grått tak"
   ],
   "sources": [
     "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002425: farger",
     "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står"
   ],
-  "missing": ["Hva det ble brukt til", "Når husene ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "missing": ["Hva det ble brukt til", "Når husene ble bygd", "Vinduer og dører. De er antatt"],
   "basis": "photo",
-  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "colours": "Fargene er fra Widerøes fargefoto",
   "buildings": [
     {
       "box": [284.5, 4799, 0.19, 25, 5.6, 3, 3.9],
       "shape": "lean",
-      "wall": "#857a6c",
-      "roof": "#c9c7bf",
+      "wall": "#e9e8e2",
+      "roof": "#43434a",
       "isOutbuilding": true,
       "parts": {
         "plinth": 0.15,
@@ -39,8 +41,8 @@
     {
       "box": [264.8, 4786, 1.76, 21, 9.4, 5.4, 8.4],
       "shape": "gable",
-      "wall": "#d8cba6",
-      "roof": "#9c7a6a",
+      "wall": "#e9e8e2",
+      "roof": "#8b8c88",
       "isOld": true,
       "parts": {
         "plinth": 0.5,
