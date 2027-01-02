@@ -1,0 +1,83 @@
+{
+  "id": "KEISEMARK-927",
+  "title": "Gamleveien 4, rødt hus",
+  "facts": [
+    "Rødt hus med brunt halvvalmet tak, slik fargefotoet fra 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 8,0 x 6,4 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002408. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Gamleveien 4",
+  "property": "130/321",
+  "buildings": [
+    {
+      "box": [215.5, 4977.5, -0.62, 8.0, 6.4, 3.2, 6.6],
+      "shape": "gable",
+      "wall": "#8c3a33",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "halfHip": 0.4,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35],
+          ["D", 0.5, 0.45, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35]
+        ],
+        "g1": [
+          ["T", 0.5, 1.4, 1.05, 1.35],
+          ["T", 0.5, 3.92, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35],
+          ["T", 0.5, 3.92, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [202.0, 4983.2],
+          [204.6, 4973.6]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["fruit", 228.8, 4973.8, 4.2],
+      ["appleInBloom", 226.8, 4970.8, 3.2],
+      ["appleInBloom", 225.8, 4980.8, 3.0]
+    ],
+    "bushes": [
+      ["bush", 222.8, 4974.8, 1.4],
+      ["bush", 229.8, 4963.8, 1.2]
+    ]
+  },
+  "replaces": [[215.5, 4977.5]]
+}
