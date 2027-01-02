@@ -1,0 +1,94 @@
+{
+  "id": "KEISEMARK-529",
+  "title": "Prestegata 2, hvitt hus",
+  "facts": [
+    "Hvitt hus med oransje saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 11,0 x 11,2 m, og dagens laserhøyder gir et møne 6,3 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002406: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Prestegata 2",
+  "property": "128/300",
+  "buildings": [
+    {
+      "box": [1496.7, 3617.7, 1.442, 11.0, 11.2, 2.74, 6.31],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#b0664a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.34, 1.05, 1.35],
+          ["T", 0.5, 1.34, 1.05, 1.35],
+          ["T", 0.83, 1.34, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.34, 1.05, 1.35],
+          ["T", 0.5, 1.34, 1.05, 1.35],
+          ["T", 0.83, 1.34, 1.05, 1.35],
+          ["D", 0.67, 0.45, 0.95, 2.05]
+        ],
+        "g1": [["T", 0.5, 1.4, 1.05, 1.35]],
+        "g-1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35],
+          ["T", 0.28, 3.09, 0.95, 1.15],
+          ["T", 0.72, 3.09, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1493.2, 3600.4],
+          [1499.1, 3600.8]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [1501.1, 3600.9],
+          [1508.1, 3601.3]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 1503.0, 3637.0, 4.5],
+      ["appleInBloom", 1489.0, 3625.0, 3.7],
+      ["appleInBloom", 1505.0, 3617.0, 3.3],
+      ["appleInBloom", 1492.0, 3628.0, 3.1],
+      ["appleInBloom", 1503.0, 3609.0, 4.1],
+      ["fruit", 1514.0, 3609.0, 4.2],
+      ["fruit", 1505.0, 3606.0, 3.2]
+    ]
+  },
+  "replaces": [
+    [1496.8, 3617.7],
+    [1476.6, 3634.9]
+  ]
+}
