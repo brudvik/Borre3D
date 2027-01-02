@@ -1,0 +1,99 @@
+{
+  "id": "KEISEMARK-112",
+  "title": "Aschehougs gate 22, nytt hus",
+  "from": "1964-05-18",
+  "facts": [
+    "Da Widerøe fotograferte i juli 1960, var det ikke noe hus her. I flyfotoet fra 18. mai 1964 står huset ferdig",
+    "Målt i flyfotoet fra 1964 er huset omtrent 19,8 x 9,8 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002460: tomta før huset kom",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Akkurat når huset ble bygd. Datoen på kortet er dagen for flyfotoet, som er det første som viser det",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Aschehougs gate 22",
+  "property": "131/108",
+  "buildings": [
+    {
+      "box": [749.0, 4248.0, 1.575, 19.8, 9.8, 3.3, 4.6],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#8b8c88",
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.08, 1.4, 1.35, 1.15],
+          ["F", 0.25, 1.4, 1.35, 1.15],
+          ["F", 0.42, 1.4, 1.35, 1.15],
+          ["F", 0.58, 1.4, 1.35, 1.15],
+          ["F", 0.75, 1.4, 1.35, 1.15],
+          ["F", 0.92, 1.4, 1.35, 1.15]
+        ],
+        "l-1": [
+          ["F", 0.08, 1.4, 1.35, 1.15],
+          ["F", 0.25, 1.4, 1.35, 1.15],
+          ["F", 0.42, 1.4, 1.35, 1.15],
+          ["F", 0.58, 1.4, 1.35, 1.15],
+          ["F", 0.75, 1.4, 1.35, 1.15],
+          ["F", 0.92, 1.4, 1.35, 1.15],
+          ["D", 0.5, 0.45, 0.95, 2.05]
+        ],
+        "g1": [
+          ["F", 0.28, 1.4, 1.35, 1.15],
+          ["F", 0.72, 1.4, 1.35, 1.15]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.4, 1.35, 1.15],
+          ["F", 0.72, 1.4, 1.35, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [761.4, 4262.7],
+          [761.2, 4252.2]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [761.1, 4250.2],
+          [760.8, 4233.2]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 757.3, 4245.3, 3.9],
+      ["broadleaf", 748.3, 4261.3, 5.9],
+      ["appleInBloom", 757.3, 4258.3, 3.6],
+      ["appleInBloom", 757.3, 4254.3, 3.1],
+      ["appleInBloom", 757.3, 4236.3, 3.6]
+    ],
+    "bushes": [
+      ["bush", 756.3, 4262.3, 1.2],
+      ["bush", 757.3, 4250.3, 1.3]
+    ]
+  }
+}
