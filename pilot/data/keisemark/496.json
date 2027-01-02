@@ -1,0 +1,147 @@
+{
+  "id": "KEISEMARK-496",
+  "title": "Ollebakken 17, hus",
+  "facts": [
+    "Huset sees ovenfra i flyfotoet fra 1964, med lyst saltak",
+    "Målt i flyfotoet fra 1964 er huset omtrent 30,2 x 8,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Hekken mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Ollebakken 17",
+  "property": "129/294",
+  "buildings": [
+    {
+      "box": [1423.4, 4169.2, -0.015, 30.2, 8.0, 5.6, 8.2],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#b9b8b0",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "boarded": true,
+        "wallKind": 2,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -16.12,
+            "to": -7.87,
+            "out": 5.25,
+            "high": 5.55,
+            "low": 5.25,
+            "roof": "lean",
+            "features": [
+              ["T", 0.27, 1.95, 1.05, 1.25],
+              ["T", 0.73, 1.95, 1.05, 1.25]
+            ]
+          },
+          {
+            "face": "l",
+            "from": -7.87,
+            "to": -0.62,
+            "out": 2.75,
+            "high": 5.55,
+            "low": 5.55,
+            "roof": "flat",
+            "features": [
+              ["T", 0.27, 1.95, 1.05, 1.25],
+              ["T", 0.73, 1.95, 1.05, 1.25]
+            ]
+          },
+          {
+            "face": "l",
+            "from": -5.37,
+            "to": -2.87,
+            "out": 5.5,
+            "high": 5.55,
+            "low": 5.55,
+            "roof": "flat",
+            "features": [["T", 0.5, 1.95, 1.1, 1.2]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.61, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.94, 1.95, 1.05, 1.35],
+          ["T", 0.5, 4.2, 1.05, 1.35],
+          ["T", 0.61, 4.2, 1.05, 1.35],
+          ["T", 0.72, 4.2, 1.05, 1.35],
+          ["T", 0.83, 4.2, 1.05, 1.35],
+          ["T", 0.94, 4.2, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.06, 1.95, 1.05, 1.35],
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.39, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.61, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.94, 1.95, 1.05, 1.35],
+          ["T", 0.06, 4.2, 1.05, 1.35],
+          ["T", 0.17, 4.2, 1.05, 1.35],
+          ["T", 0.28, 4.2, 1.05, 1.35],
+          ["T", 0.39, 4.2, 1.05, 1.35],
+          ["T", 0.5, 4.2, 1.05, 1.35],
+          ["T", 0.61, 4.2, 1.05, 1.35],
+          ["T", 0.72, 4.2, 1.05, 1.35],
+          ["T", 0.83, 4.2, 1.05, 1.35],
+          ["T", 0.94, 4.2, 1.05, 1.35],
+          ["D", 0.56, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.2, 1.05, 1.35],
+          ["T", 0.72, 4.2, 1.05, 1.35],
+          ["T", 0.5, 5.88, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.2, 1.05, 1.35],
+          ["T", 0.72, 4.2, 1.05, 1.35],
+          ["T", 0.5, 5.88, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [1416.6, 4175.3],
+          [1418.6, 4175.4]
+        ],
+        1.1,
+        0.7
+      ],
+      [
+        [
+          [1420.6, 4175.5],
+          [1431.6, 4175.8]
+        ],
+        1.1,
+        0.7
+      ]
+    ]
+  },
+  "replaces": [[1422.1, 4167.2]]
+}
