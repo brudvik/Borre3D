@@ -1,0 +1,290 @@
+{
+  "id": "NYKIRKE-146",
+  "title": "Freberg, den søndre gården",
+  "facts": [
+    "En av de største gårdene i området. Øst for veien ligger en låve på 38 meter med grunnmur og kjeller av rød stein. Vest for veien ligger en vinkellåve med mørke vegger og hvitkalket fjøs",
+    "Det hvite våningshuset på vestsiden har to gavler i kryss. En lang, klippet hekk går langs hovedveien, og et lite, mørkt uthus ligger i hagen"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 26. juni 1955 (Nasjonalbiblioteket, falt i det fri), nr. 085038",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står"
+  ],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når huset ble bygd",
+    "Veggene som ikke sees på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "buildings": [
+    {
+      "box": [-4563, 6470.5, 1.44, 37.5, 16, 6.2, 11.8],
+      "shape": "gable",
+      "wall": "#857a6c",
+      "roof": "#a39888",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "lower": {
+          "to": 2.5,
+          "colour": "#dedbd0",
+          "kind": 5
+        },
+        "boarded": true,
+        "chimneys": [],
+        "plinthColour": "#dedbd0"
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.4, 0.1, 3.2, 3.2, "#5f554c"],
+          ["L", 0.77, 0.1, 2.8, 2.9, "#5f554c"]
+        ],
+        "l-1": [
+          ["D", 0.3, 0.2, 1.2, 2.2, "#6b6562"],
+          ["D", 0.62, 0.2, 1.2, 2.2, "#6b6562"],
+          ["k", 0.1, 1.2, 0.9, 0.8, "#e6e2d6"],
+          ["k", 0.2, 1.2, 0.9, 0.8, "#e6e2d6"],
+          ["k", 0.42, 1.2, 0.9, 0.8, "#e6e2d6"],
+          ["k", 0.52, 1.2, 0.9, 0.8, "#e6e2d6"],
+          ["k", 0.74, 1.2, 0.9, 0.8, "#e6e2d6"],
+          ["k", 0.86, 1.2, 0.9, 0.8, "#e6e2d6"]
+        ],
+        "g1": [
+          ["k", 0.5, 6.7, 0.8, 1, "#e6e2d6"],
+          ["L", 0.5, 0.1, 2.8, 2.9, "#5f554c"]
+        ],
+        "g-1": [
+          ["D", 0.35, 0.2, 1.2, 2.2, "#6b6562"],
+          ["F", 0.6, 1, 0.9, 0.9],
+          ["F", 0.8, 1, 0.9, 0.9],
+          ["T", 0.5, 8.2, 0.9, 1.1]
+        ]
+      }
+    },
+    {
+      "box": [-4615.5, 6478.8, 1.44, 31, 13, 5.8, 10.8],
+      "shape": "gable",
+      "wall": "#7b3a36",
+      "roof": "#a39888",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.39, 0.1, 3.2, 3.2, "#6c2b2e"],
+          ["L", 0.7, 0.1, 2.8, 2.9, "#6c2b2e"]
+        ],
+        "l-1": [
+          ["T", 0.15, 3.9, 0.8, 1.4],
+          ["T", 0.3, 3.9, 0.8, 1.4],
+          ["T", 0.45, 3.9, 0.8, 1.4],
+          ["T", 0.6, 3.9, 0.8, 1.4],
+          ["T", 0.75, 3.9, 0.8, 1.4]
+        ],
+        "g1": [
+          ["k", 0.5, 6.3, 0.8, 1, "#e6e2d6"],
+          ["L", 0.5, 0.1, 2.8, 2.9, "#6c2b2e"]
+        ],
+        "g-1": [
+          ["k", 0.5, 6.3, 0.8, 1, "#e6e2d6"],
+          ["k", 0.25, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.75, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ]
+      }
+    },
+    {
+      "box": [-4627, 6466.5, -0.1, 13, 9.4, 4.6, 8.4],
+      "shape": "gable",
+      "wall": "#7b3a36",
+      "roof": "#a39888",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "lower": {
+          "to": 2.5,
+          "colour": "#dedbd0",
+          "kind": 5
+        },
+        "boarded": true,
+        "chimneys": [],
+        "plinthColour": "#dedbd0"
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.29, 0.1, 3.2, 3.2, "#6c2b2e"],
+          ["L", 0.81, 0.1, 2.8, 2.9, "#6c2b2e"]
+        ],
+        "l-1": [
+          ["L", 0.56, 0.1, 3.2, 3.2, "#6c2b2e"],
+          ["k", 0.1, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.2, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.85, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ],
+        "g1": [
+          ["k", 0.5, 5.8, 0.8, 1, "#e6e2d6"],
+          ["L", 0.5, 0.1, 2.8, 2.9, "#6c2b2e"]
+        ],
+        "g-1": [
+          ["k", 0.25, 1.3, 0.9, 0.8, "#e6e2d6"],
+          ["k", 0.5, 1.3, 0.9, 0.8, "#e6e2d6"],
+          ["k", 0.75, 1.3, 0.9, 0.8, "#e6e2d6"],
+          ["T", 0.35, 4.2, 0.8, 1.3],
+          ["T", 0.65, 4.2, 0.8, 1.3]
+        ]
+      }
+    },
+    {
+      "box": [-4629, 6452.3, 1.44, 13.4, 7, 2.8, 5.4],
+      "shape": "gable",
+      "wall": "#857a6c",
+      "roof": "#8a6a5e",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.34, 0.1, 3.2, 3.2, "#5f554c"],
+          ["L", 0.78, 0.1, 2.8, 2.9, "#5f554c"]
+        ],
+        "l-1": [
+          ["L", 0.46, 0.1, 3.2, 3.2, "#5f554c"],
+          ["k", 0.1, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.2, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.85, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ],
+        "g1": [
+          ["k", 0.5, 5.5, 0.8, 1, "#e6e2d6"],
+          ["L", 0.5, 0.1, 2.8, 2.9, "#5f554c"]
+        ],
+        "g-1": [
+          ["k", 0.5, 5.5, 0.8, 1, "#e6e2d6"],
+          ["k", 0.25, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.75, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ]
+      }
+    },
+    {
+      "box": [-4618.5, 6432.2, 1.45, 11.8, 8.6, 3.9, 8.4],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#a2897c",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0, 0, "brick"]],
+        "wings": [
+          {
+            "from": -2.1,
+            "to": 2.1,
+            "out": 1.8,
+            "eave": 3.9,
+            "ridge": 8,
+            "features": [
+              ["F", 0.3, 1.2, 1, 1.5],
+              ["F", 0.7, 1.2, 1, 1.5],
+              ["F", 0.35, 4.3, 1.15, 1.3],
+              ["F", 0.65, 4.3, 1.15, 1.3]
+            ]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 1.2, 0.95, 1.25],
+          ["F", 0.5, 1.2, 0.95, 1.25],
+          ["D", 0.83, 0.4, 0.95, 2.05, "#7a3a34"]
+        ],
+        "l-1": [
+          ["F", 0.17, 1.2, 0.95, 1.25],
+          ["F", 0.83, 1.2, 0.95, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 0.95, 1.25],
+          ["F", 0.7, 1.2, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 0.95, 1.25],
+          ["F", 0.72, 1.2, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-4600.5, 6416, -1.45, 8, 5.4, 2.3, 3.9],
+      "shape": "gable",
+      "wall": "#857a6c",
+      "roof": "#a39888",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.67, 0.05, 1, 2.05, "#5f554c"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-4589, 6425, -1.45, 5.6, 3.6, 2.2, 3.1],
+      "shape": "gable",
+      "wall": "#857a6c",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.38, 0.05, 1, 2.05, "#5f554c"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [-4598, 6400],
+          [-4584, 6352],
+          [-4574, 6312]
+        ],
+        1.8,
+        1.4
+      ]
+    ],
+    "trees": [
+      ["fruit", -4608, 6424, 5],
+      ["fruit", -4603, 6430, 5],
+      ["fruit", -4606, 6437, 5],
+      ["fruit", -4597, 6434, 5]
+    ]
+  }
+}
