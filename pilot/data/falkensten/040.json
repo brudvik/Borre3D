@@ -1,0 +1,102 @@
+{
+  "id": "FALKENSTEN-040",
+  "title": "Huset med rødt valmtak ved butikken",
+  "facts": [
+    "Kremgult hus med rødt valmtak rett over butikken. Den hvite boden ved siden av har pyramidetak",
+    "Hagen er full av blomster på fargebildet fra 1960, og en gammel lund av løvtrær skjermer mot veien"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002453 og 002454",
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115389",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når huset ble bygd",
+    "Veggene som ikke sees på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Skavliveien 2",
+  "property": "30/172",
+  "buildings": [
+    {
+      "box": [-916.5, 6641, -0.72, 10.8, 9.8, 3.9, 6.8],
+      "shape": "hip",
+      "wall": "#ece3c6",
+      "roof": "#b5654e",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[1.5, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 1.2, 1, 1.3],
+          ["F", 0.5, 1.2, 1, 1.3],
+          ["D", 0.83, 0.4, 0.95, 2.05, "#6a4a35"]
+        ],
+        "l-1": [
+          ["F", 0.17, 1.2, 1, 1.3],
+          ["F", 0.83, 1.2, 1, 1.3]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1, 1.3],
+          ["F", 0.7, 1.2, 1, 1.3],
+          ["F", 0.5, 3.3, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1, 1.3],
+          ["F", 0.72, 1.2, 1, 1.3],
+          ["F", 0.5, 3.3, 0.95, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-902.5, 6632.5, 0.85, 5.4, 3.6, 2.4, 3.6],
+      "shape": "hip",
+      "wall": "#eceae2",
+      "roof": "#55545a",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.25, 1.2, 1.1, 1.35],
+          ["F", 0.75, 1.2, 1.1, 1.35],
+          ["D", 0.5, 0.4, 0.95, 2.05, "#7a3a34"]
+        ],
+        "l-1": [
+          ["F", 0.25, 1.2, 1.1, 1.35],
+          ["F", 0.75, 1.2, 1.1, 1.35]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.1, 1.35],
+          ["F", 0.7, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.3, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1.1, 1.35],
+          ["F", 0.72, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.3, 0.95, 1.25]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", -904, 6648, 10],
+      ["broadleaf", -897, 6641, 11],
+      ["broadleaf", -891, 6637, 10],
+      ["broadleaf", -899, 6654, 9]
+    ]
+  }
+}
