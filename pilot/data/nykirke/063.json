@@ -1,0 +1,66 @@
+{
+  "id": "NYKIRKE-063",
+  "title": "Hvitt hus i to etasjer i skogkanten",
+  "facts": [
+    "Stort, hvitt hus i to etasjer med lyst tak. Det ligger i skråningen øst for veien, med skogen tett bak"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe (Nasjonalbiblioteket, falt i det fri), nr. BK-4501. Katalogen sier 1947, men ledningene over jernbanen viser at det er tatt etter 1957",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når huset ble bygd",
+    "Veggene som ikke sees på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Klokkeråsen 59",
+  "property": "72/51",
+  "buildings": [
+    {
+      "box": [-3933.5, 4636.5, -1.12, 12.6, 10.4, 5.0, 7.8],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#c9c7bf",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[1.2, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 1.2, 1, 1.3],
+          ["F", 0.83, 1.2, 1, 1.3],
+          ["D", 0.5, 0.4, 0.95, 2.05, "#6a4a35"],
+          ["F", 0.17, 3.9, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25],
+          ["F", 0.83, 3.9, 0.95, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.17, 1.2, 1, 1.3],
+          ["F", 0.83, 1.2, 1, 1.3],
+          ["F", 0.17, 3.9, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25],
+          ["F", 0.83, 3.9, 0.95, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1, 1.3],
+          ["F", 0.7, 1.2, 1, 1.3],
+          ["F", 0.3, 3.9, 0.95, 1.25],
+          ["F", 0.7, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1, 1.3],
+          ["F", 0.72, 1.2, 1, 1.3],
+          ["F", 0.28, 3.9, 0.95, 1.25],
+          ["F", 0.72, 3.9, 0.95, 1.25]
+        ]
+      }
+    }
+  ]
+}
