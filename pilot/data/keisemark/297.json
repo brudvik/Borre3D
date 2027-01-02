@@ -1,0 +1,94 @@
+{
+  "id": "KEISEMARK-297",
+  "title": "Kiellands gate 12, hvitt forretning",
+  "facts": [
+    "To etasjes hvitt forretning med oransje saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees utbygg med altan på taket",
+    "Målt i flyfotoet fra 1964 er huset omtrent 16,0 x 10,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002395: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som holdt til her",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Kiellands gate 12",
+  "property": "130/17",
+  "buildings": [
+    {
+      "box": [355.2, 4914.1, 2.354, 16.0, 10.0, 5.2, 6.8],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#b0664a",
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "boarded": true,
+        "wallKind": 2,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -2.91,
+            "to": 6.34,
+            "out": 1.26,
+            "high": 3.45,
+            "low": 3.45,
+            "roof": "deck",
+            "features": [
+              ["T", 0.27, 1.95, 1.05, 1.25],
+              ["T", 0.73, 1.95, 1.05, 1.25]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["F", 0.17, 1.95, 1.35, 1.15]],
+        "l-1": [
+          ["F", 0.12, 1.95, 1.35, 1.15],
+          ["F", 0.38, 1.95, 1.35, 1.15],
+          ["F", 0.62, 1.95, 1.35, 1.15],
+          ["F", 0.88, 1.95, 1.35, 1.15],
+          ["F", 0.12, 4.0, 1.35, 1.15],
+          ["F", 0.38, 4.0, 1.35, 1.15],
+          ["F", 0.62, 4.0, 1.35, 1.15],
+          ["F", 0.88, 4.0, 1.35, 1.15],
+          ["D", 0.5, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["F", 0.28, 1.95, 1.35, 1.15],
+          ["F", 0.72, 1.95, 1.35, 1.15],
+          ["F", 0.28, 4.0, 1.35, 1.15],
+          ["F", 0.72, 4.0, 1.35, 1.15]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.95, 1.35, 1.15],
+          ["F", 0.72, 1.95, 1.35, 1.15],
+          ["F", 0.12, 4.0, 1.35, 1.15],
+          ["F", 0.38, 4.0, 1.35, 1.15],
+          ["F", 0.62, 4.0, 1.35, 1.15],
+          ["F", 0.88, 4.0, 1.35, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 360.5, 4921.4, 3.4],
+      ["appleInBloom", 347.5, 4921.4, 3.4],
+      ["appleInBloom", 350.5, 4924.4, 3.6],
+      ["fruit", 358.5, 4924.4, 3.3],
+      ["appleInBloom", 369.5, 4900.4, 3.0],
+      ["broadleaf", 341.5, 4927.4, 5.2]
+    ],
+    "bushes": [["bush", 372.5, 4905.4, 1.2]]
+  }
+}
