@@ -1,0 +1,114 @@
+{
+  "id": "KEISEMARK-285",
+  "title": "Herman Smiths gate 22, rødt hus",
+  "facts": [
+    "Rødt hus med skifergrått halvvalmet tak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees ark og utbygg med altan på taket",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,2 x 7,0 m, og dagens laserhøyder gir et møne 8,0 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002435: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Hekken mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Herman Smiths gate 22",
+  "property": "128/274",
+  "buildings": [
+    {
+      "box": [1227.6, 3767.1, 1.383, 10.2, 7.0, 4.91, 7.99],
+      "shape": "gable",
+      "wall": "#8c3a33",
+      "roof": "#6f7a86",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "wings": [
+          {
+            "from": -3.54,
+            "to": -0.54,
+            "out": 0.06,
+            "eave": 5.16,
+            "ridge": 6.76,
+            "shape": "gable",
+            "features": [["T", 0.5, 4.01, 0.95, 1.2]]
+          }
+        ],
+        "halfHip": 0.4,
+        "boarded": true,
+        "wallKind": 2,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -4.59,
+            "to": -0.59,
+            "out": 2.46,
+            "high": 4.08,
+            "low": 4.08,
+            "roof": "deck",
+            "features": [["T", 0.5, 1.95, 1.1, 1.2]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["T", 0.72, 1.95, 1.05, 1.35]],
+        "l-1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["D", 0.67, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.5, 4.6, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.5, 4.6, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [1238.8, 3755.0],
+          [1240.7, 3766.3]
+        ],
+        1.1,
+        0.7
+      ],
+      [
+        [
+          [1241.0, 3768.3],
+          [1242.1, 3774.7]
+        ],
+        1.1,
+        0.7
+      ]
+    ],
+    "trees": [
+      ["fruit", 1234.9, 3763.4, 4.4],
+      ["appleInBloom", 1233.9, 3759.4, 4.1],
+      ["fruit", 1220.9, 3772.4, 3.0],
+      ["appleInBloom", 1236.9, 3773.4, 3.4],
+      ["appleInBloom", 1237.9, 3778.4, 3.4],
+      ["fruit", 1235.9, 3767.4, 3.4]
+    ],
+    "bushes": [["bush", 1237.9, 3782.4, 1.6]]
+  },
+  "replaces": [[1227.7, 3767.0]]
+}
