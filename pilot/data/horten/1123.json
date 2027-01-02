@@ -1,0 +1,116 @@
+{
+  "id": "HORTEN-1123",
+  "title": "Harald Pedersens gate 12, kremhvitt hus",
+  "facts": [
+    "To etasjes kremhvitt hus med mørkt saltak, slik fargefotoet fra 1960 viser",
+    "På fotoet sees ark",
+    "Målt i flyfotoet fra 1964 er huset omtrent 11,0 x 9,5 m, og dagens laserhøyder gir et møne 8,3 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002569. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Harald Pedersens gate 12",
+  "property": "128/238",
+  "buildings": [
+    {
+      "box": [1079.9, 3430.8, 0.074, 11.0, 9.5, 5.37, 8.35],
+      "shape": "gable",
+      "wall": "#e6dfc8",
+      "roof": "#54464a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.62,
+        "wings": [
+          {
+            "from": -2.0,
+            "to": 2.0,
+            "out": 0.06,
+            "eave": 5.62,
+            "ridge": 7.72,
+            "shape": "gable",
+            "features": [["T", 0.5, 4.47, 0.95, 1.2]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.47, 1.05, 1.35],
+          ["T", 0.72, 1.47, 1.05, 1.35],
+          ["T", 0.28, 3.84, 1.05, 1.35],
+          ["T", 0.72, 3.84, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.47, 1.05, 1.35],
+          ["T", 0.5, 1.47, 1.05, 1.35],
+          ["T", 0.83, 1.47, 1.05, 1.35],
+          ["T", 0.17, 3.84, 1.05, 1.35],
+          ["T", 0.5, 3.84, 1.05, 1.35],
+          ["T", 0.83, 3.84, 1.05, 1.35],
+          ["D", 0.67, 0.52, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.47, 1.05, 1.35],
+          ["T", 0.72, 1.47, 1.05, 1.35],
+          ["T", 0.28, 3.84, 1.05, 1.35],
+          ["T", 0.72, 3.84, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.47, 1.05, 1.35],
+          ["T", 0.72, 1.47, 1.05, 1.35],
+          ["T", 0.28, 3.84, 1.05, 1.35],
+          ["T", 0.72, 3.84, 1.05, 1.35],
+          ["T", 0.28, 5.47, 0.95, 1.15],
+          ["T", 0.72, 5.47, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1067.3, 3445.1],
+          [1075.2, 3446.2]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [1077.2, 3446.5],
+          [1083.6, 3447.4]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 1075.2, 3438.1, 3.2],
+      ["fruit", 1070.2, 3437.1, 4.5],
+      ["appleInBloom", 1092.2, 3417.1, 3.7]
+    ],
+    "bushes": [
+      ["bush", 1089.2, 3432.1, 1.3],
+      ["bush", 1087.2, 3447.1, 1.7],
+      ["bush", 1084.2, 3445.1, 1.4],
+      ["bush", 1080.2, 3445.1, 1.5]
+    ]
+  },
+  "replaces": [[1078.6, 3431.2]]
+}
