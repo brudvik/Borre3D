@@ -1,0 +1,77 @@
+{
+  "id": "KEISEMARK-802",
+  "title": "Åsheimgata 1, gult hus",
+  "facts": [
+    "To etasjes gult hus med brunt valmet tak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 12,8 x 9,5 m, og dagens laserhøyder gir et møne 7,9 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002405: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Åsheimgata 1",
+  "property": "128/10",
+  "buildings": [
+    {
+      "box": [1411.8, 3812.0, -0.135, 12.8, 9.5, 5.59, 7.92],
+      "shape": "hip",
+      "wall": "#d9b65c",
+      "roof": "#6f4b43",
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 1.95, 1.35, 1.15],
+          ["F", 0.5, 1.95, 1.35, 1.15],
+          ["F", 0.83, 1.95, 1.35, 1.15],
+          ["F", 0.17, 4.2, 1.35, 1.15],
+          ["F", 0.5, 4.2, 1.35, 1.15],
+          ["F", 0.83, 4.2, 1.35, 1.15],
+          ["D", 0.67, 1.0, 0.95, 2.05]
+        ],
+        "l-1": [["F", 0.5, 4.2, 1.35, 1.15]],
+        "g1": [
+          ["F", 0.28, 1.95, 1.35, 1.15],
+          ["F", 0.72, 1.95, 1.35, 1.15],
+          ["F", 0.28, 4.2, 1.35, 1.15],
+          ["F", 0.72, 4.2, 1.35, 1.15]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.95, 1.35, 1.15],
+          ["F", 0.72, 1.95, 1.35, 1.15],
+          ["F", 0.28, 4.2, 1.35, 1.15],
+          ["F", 0.72, 4.2, 1.35, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 1413.1, 3820.3, 3.8],
+      ["appleInBloom", 1405.1, 3821.3, 3.2],
+      ["fruit", 1420.1, 3799.3, 3.0],
+      ["appleInBloom", 1424.1, 3798.3, 3.5],
+      ["appleInBloom", 1425.1, 3810.3, 3.5]
+    ],
+    "bushes": [
+      ["bush", 1410.1, 3831.3, 1.2],
+      ["bush", 1417.1, 3829.3, 1.5]
+    ]
+  },
+  "replaces": [[1411.7, 3812.8]]
+}
