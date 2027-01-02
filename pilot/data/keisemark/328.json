@@ -1,0 +1,84 @@
+{
+  "id": "KEISEMARK-328",
+  "title": "Leif Weldings gate 14A, hus",
+  "facts": [
+    "Huset sees ovenfra i flyfotoet fra 1964, med middels mørkt saltak",
+    "Målt i flyfotoet fra 1964 er huset omtrent 12,2 x 9,5 m, og dagens laserhøyder gir et møne 6,9 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Leif Weldings gate 14A",
+  "property": "129/18",
+  "buildings": [
+    {
+      "box": [1525.7, 3885.4, 0.836, 12.2, 9.5, 5.09, 6.87],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#a5594a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.17, 3.69, 1.05, 1.35],
+          ["T", 0.5, 3.69, 1.05, 1.35],
+          ["T", 0.83, 3.69, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.17, 3.69, 1.05, 1.35],
+          ["T", 0.5, 3.69, 1.05, 1.35],
+          ["T", 0.83, 3.69, 1.05, 1.35],
+          ["D", 0.67, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.95, 1.05, 1.35],
+          ["T", 0.72, 3.95, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.95, 1.05, 1.35],
+          ["T", 0.72, 3.95, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 1540.0, 3880.7, 4.1],
+      ["fruit", 1525.0, 3897.7, 4.2],
+      ["appleInBloom", 1537.0, 3877.7, 3.5]
+    ],
+    "bushes": [
+      ["bush", 1520.0, 3890.7, 1.7],
+      ["bush", 1538.0, 3869.7, 1.5],
+      ["bush", 1533.0, 3892.7, 1.7],
+      ["bush", 1534.0, 3873.7, 1.7]
+    ]
+  },
+  "replaces": [[1525.3, 3885.7]]
+}
