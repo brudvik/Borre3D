@@ -1,0 +1,91 @@
+{
+  "id": "KEISEMARK-125",
+  "title": "Aschehougs gate 32, kremhvitt hus",
+  "facts": [
+    "Kremhvitt hus med oransje saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees utbygg",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,0 x 7,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002444: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Aschehougs gate 32",
+  "property": "131/15",
+  "buildings": [
+    {
+      "box": [597.8, 4399.1, 0.993, 10.0, 7.0, 3.6, 5.75],
+      "shape": "gable",
+      "wall": "#e6dfc8",
+      "roof": "#b0664a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.82,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -2.75,
+            "to": -0.25,
+            "out": 2.0,
+            "high": 3.57,
+            "low": 3.02,
+            "roof": "gable",
+            "features": [["T", 0.5, 1.62, 1.1, 1.3]]
+          },
+          {
+            "face": "l",
+            "from": 0.05,
+            "to": 5.05,
+            "out": 1.77,
+            "high": 1.49,
+            "low": 1.49,
+            "roof": "flat",
+            "features": [],
+            "back": true
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [["T", 0.5, 1.67, 1.05, 1.35]],
+        "l-1": [
+          ["T", 0.17, 1.67, 1.05, 1.35],
+          ["T", 0.5, 1.67, 1.05, 1.35],
+          ["T", 0.83, 1.67, 1.05, 1.35]
+        ],
+        "g1": [
+          ["T", 0.28, 3.35, 0.95, 1.15],
+          ["T", 0.72, 3.35, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.67, 1.05, 1.35],
+          ["T", 0.72, 1.67, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 605.1, 4395.4, 3.6],
+      ["broadleaf", 592.1, 4405.4, 5.5],
+      ["appleInBloom", 616.1, 4402.4, 4.0],
+      ["fruit", 587.1, 4406.4, 4.6],
+      ["broadleaf", 603.1, 4391.4, 5.0],
+      ["appleInBloom", 582.1, 4410.4, 3.6]
+    ]
+  },
+  "replaces": [[599.0, 4395.9]]
+}
