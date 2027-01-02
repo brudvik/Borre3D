@@ -1,0 +1,124 @@
+{
+  "id": "KEISEMARK-760",
+  "title": "Wisbechs gate 9, kremhvitt hus",
+  "facts": [
+    "To etasjes kremhvitt hus med rødt saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees ark og utbygg med altan på taket",
+    "Målt i flyfotoet fra 1964 er huset omtrent 9,5 x 8,2 m, og dagens laserhøyder gir et møne 8,1 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002435: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Wisbechs gate 9",
+  "property": "128/126",
+  "buildings": [
+    {
+      "box": [1279.9, 3749.3, -0.152, 9.5, 8.2, 5.62, 8.09],
+      "shape": "gable",
+      "wall": "#e6dfc8",
+      "roof": "#9c4f42",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "wings": [
+          {
+            "from": -1.05,
+            "to": 2.95,
+            "out": 0.06,
+            "eave": 5.87,
+            "ridge": 7.94,
+            "shape": "gable",
+            "features": [["T", 0.5, 4.72, 0.95, 1.2]],
+            "back": true
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2,
+        "annexes": [
+          {
+            "face": "g",
+            "from": -2.65,
+            "to": 3.85,
+            "out": 2.46,
+            "high": 3.04,
+            "low": 3.04,
+            "roof": "deck",
+            "features": [
+              ["T", 0.27, 1.95, 1.05, 1.25],
+              ["T", 0.73, 1.95, 1.05, 1.25]
+            ],
+            "back": true
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.21, 1.05, 1.35],
+          ["T", 0.72, 4.21, 1.05, 1.35],
+          ["D", 0.5, 1.0, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.5, 4.21, 1.05, 1.35]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.21, 1.05, 1.35],
+          ["T", 0.72, 4.21, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 4.21, 1.05, 1.35],
+          ["T", 0.72, 4.21, 1.05, 1.35],
+          ["T", 0.5, 5.83, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1288.2, 3740.4],
+          [1282.8, 3741.3]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [1281.3, 3741.6],
+          [1269.0, 3743.7]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["fruit", 1273.2, 3756.6, 4.4],
+      ["appleInBloom", 1278.2, 3756.6, 3.1],
+      ["appleInBloom", 1287.2, 3743.6, 4.3],
+      ["fruit", 1283.2, 3764.6, 3.9],
+      ["fruit", 1292.2, 3750.6, 4.0],
+      ["broadleaf", 1286.2, 3758.6, 5.4],
+      ["appleInBloom", 1295.2, 3753.6, 3.7]
+    ]
+  },
+  "replaces": [[1279.2, 3750.2]]
+}
