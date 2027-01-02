@@ -160,3 +160,12 @@ Norges handelskalender 1964/65, page 1262, has a list for Skoppum. The address b
   carried is assumed, and so is one telephone pole between the road bridge and the shops. The scrub by the bridge is
   drawn thinner than in 1956, as in the photo of 1964, but not bush by bush.
 - **High grass** beside the roads is assumed. The photos show rough verges, but not which plants.
+
+## Found when everything was compared with the photo again
+
+- **Building sites on 18 May 1964**: four houses were only walls in the ground that day (by SKOPPUM-031, 042, 043 and 064).
+  They are drawn as walls, and not as the houses that stand there now. The one by 064 may also be the remains of a house.
+- **Sheds** that were missing: the one by the track south of the station (150), and those at 081 and 108. The hut at the north
+  end of the station was moved five metres to where the photo shows it.
+- **Not built**: a small house in the woods at Nykirkeveien 291, for it lies outside the detailed ground. Some dark spots in
+  the woods may be sheds, but are too unclear: (-2648, 1910), (-2504, 1980), (-2032, 2110) and (-1777, 2278).

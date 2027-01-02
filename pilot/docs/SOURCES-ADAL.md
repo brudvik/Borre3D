@@ -66,6 +66,12 @@ neither photo could be read. The woods there follow today's photo and are assume
 
 Between Lørge and Kimestad the detailed ground ends at x = −1560. East of it the woods are a simple shape.
 
+## Found when everything was compared with the photos again
+
+Every roof and shadow in the vertical photos was compared with the houses in the files. Two sheds were missing (ADAL-026 and
+047), the cross wings of the barn at Viulsrød were too small (073), and the glasshouse at ADAL-059 was too narrow. That it
+was a glasshouse is still assumed.
+
 ## Not built
 
 - The farms Guttulfsrød and Skreppedal north of Skoppum are in Widerøe's photos, but lie outside the model.
