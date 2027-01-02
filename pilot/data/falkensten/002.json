@@ -1,0 +1,119 @@
+{
+  "id": "FALKENSTEN-002",
+  "title": "Brannruinene på Falkensten bruk",
+  "from": "1963-12-05",
+  "facts": [
+    "På flyfotoet fra mai 1964 ligger driftsbygningene i ruiner etter brannen natt til 5. desember 1963. Betongmurene i fjøset langs Mølledammen står uten tak, og rundt dem ligger haugene med rester",
+    "Endeveggen på vestfløyen, med klokketårn og klokke, ble stående etter brannen",
+    "Her sto den U-formede driftsbygningen fra 1919 og 1929. Den er beskrevet i FALKENSTEN-001"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002453",
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115405",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Gjengangeren 6. desember 1963, s. 1 og 5: brannen på Falkensten bruk (Nasjonalbiblioteket)",
+    "https://lokalhistoriewiki.no/wiki/Falkensten: bruket, bygningene og brannen",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Hvor høye restene av murene var", "Om veggen med klokketårnet fortsatt sto i mai 1964"],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Varnesveien 34",
+  "property": "30/1",
+  "buildings": [
+    {
+      "box": [-1205.6, 6542, 0.94, 53, 11.5, 3.3, 3.3],
+      "shape": "flat",
+      "wall": "#cfcbc0",
+      "roof": "#3c3936",
+      "isOld": true,
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["O", 0.04, 1.2, 1.1, 1],
+          ["O", 0.1, 1.2, 1.1, 1],
+          ["O", 0.16, 1.2, 1.1, 1],
+          ["O", 0.22, 1.2, 1.1, 1],
+          ["O", 0.28, 1.2, 1.1, 1],
+          ["O", 0.34, 1.2, 1.1, 1],
+          ["O", 0.4, 1.2, 1.1, 1],
+          ["O", 0.46, 1.2, 1.1, 1],
+          ["O", 0.6, 1.2, 1.1, 1],
+          ["O", 0.66, 1.2, 1.1, 1],
+          ["O", 0.72, 1.2, 1.1, 1],
+          ["O", 0.78, 1.2, 1.1, 1],
+          ["O", 0.84, 1.2, 1.1, 1],
+          ["O", 0.9, 1.2, 1.1, 1],
+          ["O", 0.96, 1.2, 1.1, 1]
+        ],
+        "l-1": [
+          ["O", 0.1, 1.2, 1.1, 1],
+          ["O", 0.2, 1.2, 1.1, 1],
+          ["O", 0.3, 1.2, 1.1, 1],
+          ["O", 0.4, 1.2, 1.1, 1],
+          ["O", 0.6, 1.2, 1.1, 1],
+          ["O", 0.7, 1.2, 1.1, 1],
+          ["O", 0.8, 1.2, 1.1, 1],
+          ["O", 0.9, 1.2, 1.1, 1]
+        ],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-1212.9, 6581.2, 0.94, 1.3, 11.5, 5.2, 10.4],
+      "shape": "gable",
+      "wall": "#7d2f2b",
+      "roof": "#57504a",
+      "isOld": true,
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "lower": {
+          "to": 3.4,
+          "colour": "#d6d2c6",
+          "kind": 0
+        },
+        "belfry": {
+          "at": 0,
+          "spire": 2.6
+        },
+        "boarded": true,
+        "chimneys": [],
+        "plinthColour": "#d6d2c6"
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [
+          ["O", 0.5, 0.1, 3, 3],
+          ["O", 0.5, 5.4, 1.6, 1.6]
+        ],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "site": {
+      "heaps": [
+        [-1238, 6547, 0.94, 16, 8, 1.3],
+        [-1229, 6560, 0.94, 20, 8, 1],
+        [-1218, 6571, 0.94, 10, 7, 1.4],
+        [-1222, 6540, 2.5, 12, 7, 1.2]
+      ],
+      "logs": [
+        [-1250, 6560, 1, 9, 9],
+        [-1256, 6553, 0.9, 8, 7]
+      ],
+      "planks": [
+        [-1197, 6591, -0.5, 6, 2, 1],
+        [-1205, 6595, -0.5, 6, 2, 1.3]
+      ]
+    }
+  }
+}
