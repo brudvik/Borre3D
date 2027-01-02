@@ -1,0 +1,75 @@
+{
+  "id": "KEISEMARK-152",
+  "title": "Billes gate 5, kremhvitt hus",
+  "facts": [
+    "Kremhvitt hus med oransje saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,0 x 8,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002409: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Billes gate 5",
+  "property": "130/292",
+  "buildings": [
+    {
+      "box": [645.6, 4661.0, -0.528, 10.0, 8.0, 3.6, 5.57],
+      "shape": "gable",
+      "wall": "#e6dfc8",
+      "roof": "#b0664a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.82,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.67, 1.05, 1.35],
+          ["T", 0.5, 1.67, 1.05, 1.35],
+          ["T", 0.83, 1.67, 1.05, 1.35],
+          ["D", 0.67, 0.72, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.67, 1.05, 1.35],
+          ["T", 0.72, 1.67, 1.05, 1.35]
+        ],
+        "g1": [
+          ["T", 0.28, 1.67, 1.05, 1.35],
+          ["T", 0.72, 1.67, 1.05, 1.35],
+          ["T", 0.5, 3.53, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.67, 1.05, 1.35],
+          ["T", 0.72, 1.67, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 645.9, 4677.3, 3.3],
+      ["fruit", 656.9, 4659.3, 3.8],
+      ["appleInBloom", 657.9, 4653.3, 3.5],
+      ["appleInBloom", 654.9, 4665.3, 3.8],
+      ["appleInBloom", 649.9, 4667.3, 4.0]
+    ],
+    "bushes": [
+      ["bush", 634.9, 4668.3, 1.2],
+      ["bush", 638.9, 4666.3, 1.6]
+    ]
+  },
+  "replaces": [[642.1, 4657.3]]
+}
