@@ -28,7 +28,7 @@ const FOLDERS = {
   'pilot/data/karljohansvern': ['KARLJOHANSVERN', [1400, 4250, 2700, 5900]],
   'pilot/data/langgrunn': ['LANGGRUNN', [700, 400, 1500, 1400]],
   'pilot/data/moss': ['MOSS', [11000, 4000, 12500, 5500]],
-  'pilot/data/nykirke': ['NYKIRKE', [-4700, 2500, -2540, 6470]],
+  'pilot/data/nykirke': ['NYKIRKE', [-5400, 1500, -2300, 7600]],
   'pilot/data/semb': ['SEMB', [-1200, 1300, 200, 2700]],
   'pilot/data/skoppum': ['SKOPPUM', [-3400, 0, -1100, 2700]],
 };
