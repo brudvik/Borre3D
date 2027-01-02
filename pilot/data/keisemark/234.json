@@ -1,0 +1,131 @@
+{
+  "id": "KEISEMARK-234",
+  "title": "Gundersens gate 4, hvitt hus",
+  "facts": [
+    "To etasjes hvitt hus med rødt saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees ark og utbygg med altan på taket",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,0 x 9,5 m, og dagens laserhøyder gir et møne 8,7 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002435: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Hekken mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Gundersens gate 4",
+  "property": "128/32",
+  "buildings": [
+    {
+      "box": [1328.6, 3815.9, 1.133, 10.0, 9.5, 5.19, 8.66],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#9c4f42",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "wings": [
+          {
+            "from": -3.7,
+            "to": -0.3,
+            "out": 0.06,
+            "eave": 5.44,
+            "ridge": 7.24,
+            "shape": "gable",
+            "features": [["T", 0.5, 4.29, 0.95, 1.2]]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -1.05,
+            "to": 2.95,
+            "out": 2.0,
+            "high": 3.85,
+            "low": 3.85,
+            "roof": "deck",
+            "features": [["T", 0.5, 1.9, 1.1, 1.3]]
+          },
+          {
+            "face": "l",
+            "from": -4.99,
+            "to": 0.26,
+            "out": 2.46,
+            "high": 5.14,
+            "low": 5.14,
+            "roof": "flat",
+            "features": [
+              ["T", 0.27, 1.95, 1.05, 1.25],
+              ["T", 0.73, 1.95, 1.05, 1.25]
+            ],
+            "back": true
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.79, 1.05, 1.35],
+          ["T", 0.72, 3.79, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.83, 3.79, 1.05, 1.35],
+          ["D", 0.67, 1.0, 0.95, 2.05]
+        ],
+        "g1": [["D", 0.6, 3.95, 0.85, 2.0]],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.0, 1.05, 1.35],
+          ["T", 0.72, 4.0, 1.05, 1.35],
+          ["T", 0.28, 5.5, 0.95, 1.15],
+          ["T", 0.72, 5.5, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [1339.6, 3821.9],
+          [1336.5, 3815.1]
+        ],
+        1.1,
+        0.7
+      ],
+      [
+        [
+          [1335.6, 3813.3],
+          [1331.3, 3803.7]
+        ],
+        1.1,
+        0.7
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 1321.9, 3825.2, 3.6],
+      ["appleInBloom", 1325.9, 3825.2, 3.3],
+      ["appleInBloom", 1336.9, 3821.2, 4.2],
+      ["fruit", 1329.9, 3825.2, 4.6],
+      ["fruit", 1333.9, 3823.2, 3.7],
+      ["appleInBloom", 1336.9, 3825.2, 3.7]
+    ],
+    "bushes": [["bush", 1322.9, 3830.2, 1.3]]
+  },
+  "replaces": [[1328.3, 3817.0]]
+}
