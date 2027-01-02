@@ -3,15 +3,20 @@
   "title": "Rød og hvit hytte på svaberget",
   "facts": [
     "Rød hytte med blåsvart valmtak over hvit mur, og en liten hvit hytte bak",
-    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963",
+    "Sør for hytta står en liten, rød bod med grått tak inne i krattet"
   ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115468, 115481, HTK-115459A)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
-    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115467): boden"
   ],
-  "missing": ["Veggene mot vest og nord"],
+  "missing": [
+    "Veggene mot vest og nord",
+    "Nøyaktig plass for boden. Den er regnet ut fra ett skråfoto, og døra er antatt"
+  ],
   "basis": "photo",
   "colours": "Rød med blåsvart tak. Hvitt sidebygg",
   "address": "Hans Heyerdahls vei 46B",
@@ -22,7 +27,12 @@
       "shape": "hip",
       "wall": "#8a3038",
       "roof": "#303241",
-      "parts": { "plinth": 1.8, "plinthColour": "#ece8dd", "trim": "#8a3038", "chimneys": [[-1, 0, "brick"]] },
+      "parts": {
+        "plinth": 1.8,
+        "plinthColour": "#ece8dd",
+        "trim": "#8a3038",
+        "chimneys": [[-1, 0, "brick"]]
+      },
       "walls": {
         "l-1": [
           ["F", 0.3, 1, 0.9, 1.3],
@@ -41,8 +51,33 @@
       "wall": "white",
       "roof": "#969488",
       "isOutbuilding": true,
-      "parts": { "plinth": 0.4 },
-      "walls": { "l-1": [["F", 0.3, 1, 1.1, 1.1], ["F", 0.7, 1, 1.1, 1.1]] }
+      "parts": {
+        "plinth": 0.4
+      },
+      "walls": {
+        "l-1": [
+          ["F", 0.3, 1, 1.1, 1.1],
+          ["F", 0.7, 1, 1.1, 1.1]
+        ]
+      }
+    },
+    {
+      "box": [109, -3327, 0.9, 3.2, 2.4, 2, 2.8],
+      "shape": "gable",
+      "wall": "#8a3038",
+      "roof": "#8c9297",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [["D", 0.5, 0.1, 0.8, 1.8, "#6d2429"]],
+        "g-1": []
+      }
     }
   ],
   "garden": {
@@ -51,7 +86,6 @@
       ["broadleaf", 122, -3316, 6],
       ["broadleaf", 104, -3318, 7],
       ["broadleaf", 99, -3324, 7],
-      ["broadleaf", 108, -3328, 7],
       ["broadleaf", 119, -3329, 8],
       ["broadleaf", 97, -3315, 6],
       ["spruce", 128, -3318, 14],
