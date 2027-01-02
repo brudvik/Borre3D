@@ -1,0 +1,104 @@
+{
+  "id": "KEISEMARK-459",
+  "title": "Okergult hus ved Nedre Keisemark 15",
+  "facts": [
+    "Okergult hus med tegltak saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 12,0 x 5,0 m",
+    "Ved siden av sto et uthus eller en garasje",
+    "Huset er borte i dag"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002400: vegger, vinduer og farger"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [1031.3, 4382.7, 0.873, 12.0, 5.0, 2.6, 4.6],
+      "shape": "gable",
+      "wall": "#b9803f",
+      "roof": "#a5594a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.2, 1.05, 1.35],
+          ["T", 0.83, 1.2, 1.05, 1.35],
+          ["D", 0.5, 0.45, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.2, 1.05, 1.35],
+          ["T", 0.5, 1.2, 1.05, 1.35],
+          ["T", 0.83, 1.2, 1.05, 1.35]
+        ],
+        "g1": [],
+        "g-1": [["T", 0.5, 1.4, 1.05, 1.35]]
+      }
+    },
+    {
+      "box": [1015.0, 4403.2, -0.611, 4.5, 4.5, 2.86, 5.46],
+      "shape": "hip",
+      "wall": "#7fa0b6",
+      "roof": "#b9b8b0",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [["L", 0.5, 0.05, 2.3, 2.0]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1017.4, 4383.8],
+          [1022.9, 4378.7]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [1025.8, 4376.0],
+          [1033.6, 4368.9]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 1030.6, 4390.0, 4.5],
+      ["fruit", 1026.6, 4388.0, 4.3],
+      ["appleInBloom", 1042.6, 4368.0, 4.1],
+      ["fruit", 1029.6, 4394.0, 4.3],
+      ["broadleaf", 1040.6, 4382.0, 4.1]
+    ],
+    "bushes": [
+      ["bush", 1039.6, 4370.0, 1.7],
+      ["bush", 1036.6, 4376.0, 1.4]
+    ]
+  },
+  "replaces": [[1030.0, 4383.0]]
+}
