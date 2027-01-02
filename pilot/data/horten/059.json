@@ -4,130 +4,55 @@
   "facts": [
     "Åtte drivhus i to rekker, med glass som var kalket hvitt mot sola",
     "I flyfotoet fra 1954 er dette det største gartneriet i nærheten av Torget",
-    "Plass og størrelse er målt i flyfotoet fra 1954"
+    "Plass og størrelse på drivhusene er målt i flyfotoet fra 1954",
+    "Widerøes fargefoto fra september 1964 viser at gartneriet fremdeles var i drift, med benker under glass og et fyrhus med høy pipe"
   ],
   "sources": [
-    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)"
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
+    "Skråfoto fra Widerøe, 30. september 1964 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/2f962bf159eb44142364b377c2c9c633)"
   ],
-  "missing": [
-    "Hvem som drev gartneriet, hva de dyrket, og når det ble lagt ned",
-    "Utseendet til huset ved siden av drivhusene er antatt"
-  ],
+  "missing": ["Hvem som drev gartneriet, og hva de dyrket", "Hvordan fyrhuset så ut mot sør og øst"],
   "basis": "photo",
   "buildings": [
     {
-      "box": [
-        1618.6,
-        3592.5,
-        -0.175,
-        15,
-        11,
-        5.6,
-        8.8
-      ],
-      "shape": "gable",
-      "wall": "#d2d0c8",
-      "roof": "#74544a"
+      "box": [1630.6, 3581.2, -0.07, 5.6, 5, 2.7, 3],
+      "shape": "flat",
+      "wall": "#8f8f86",
+      "roof": "#7d8479",
+      "parts": {
+        "wallKind": 5,
+        "plinth": 0.05,
+        "chimneys": [],
+        "flat": {
+          "edge": "#9a9a90",
+          "high": 0.1,
+          "over": 0.12
+        },
+        "fronts": {
+          "l-1": {},
+          "l1": {
+            "shop": {
+              "high": 2.2,
+              "wood": "#6e5a48",
+              "openings": [["D", 2, 3]]
+            }
+          },
+          "g1": {},
+          "g-1": {}
+        }
+      }
     }
   ],
   "garden": {
     "glasshouses": [
-      [
-        [
-          1634.8,
-          3576.6
-        ],
-        [
-          1633.3,
-          3550.4
-        ],
-        5.2,
-        0.6
-      ],
-      [
-        [
-          1640.4,
-          3576.6
-        ],
-        [
-          1638.9,
-          3550.4
-        ],
-        5.2,
-        0.6
-      ],
-      [
-        [
-          1646.0,
-          3576.6
-        ],
-        [
-          1644.5,
-          3550.4
-        ],
-        5.2,
-        0.6
-      ],
-      [
-        [
-          1651.6,
-          3576.6
-        ],
-        [
-          1650.1,
-          3550.4
-        ],
-        5.2,
-        0.6
-      ],
-      [
-        [
-          1657.2,
-          3576.6
-        ],
-        [
-          1655.7,
-          3550.4
-        ],
-        5.2,
-        0.6
-      ],
-      [
-        [
-          1638.0,
-          3586.6
-        ],
-        [
-          1637.5,
-          3578.4
-        ],
-        5.2,
-        0.6
-      ],
-      [
-        [
-          1643.8,
-          3586.6
-        ],
-        [
-          1643.3,
-          3578.4
-        ],
-        5.2,
-        0.6
-      ],
-      [
-        [
-          1649.6,
-          3586.6
-        ],
-        [
-          1649.1,
-          3578.4
-        ],
-        5.2,
-        0.6
-      ]
+      [[1634.8, 3576.6], [1633.3, 3550.4], 5.2, 0.6],
+      [[1640.4, 3576.6], [1638.9, 3550.4], 5.2, 0.6],
+      [[1646.0, 3576.6], [1644.5, 3550.4], 5.2, 0.6],
+      [[1651.6, 3576.6], [1650.1, 3550.4], 5.2, 0.6],
+      [[1657.2, 3576.6], [1655.7, 3550.4], 5.2, 0.6],
+      [[1638.0, 3586.6], [1637.5, 3578.4], 5.2, 0.6],
+      [[1643.8, 3586.6], [1643.3, 3578.4], 5.2, 0.6],
+      [[1649.6, 3586.6], [1649.1, 3578.4], 5.2, 0.6]
     ]
   }
 }

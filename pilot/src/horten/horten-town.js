@@ -66,6 +66,7 @@ import { buildStadium } from './stadium.js';
 import { buildStorgataNineteen } from './storgata-nineteen.js';
 import { paveStreets } from './street-paving.js';
 import { buildTankerPier } from './tanker-pier.js';
+import { dressTemperanceHall } from './temperance-hall.js';
 import { buildTennisCourts } from './tennis-courts.js';
 import { dressHortenAuto } from './horten-auto.js';
 import { buildShellStation } from './shell-storgata.js';
@@ -179,6 +180,7 @@ export function buildHortenTown() {
   dressPreusFoto();
   dressBookshop();
   dressBrickHouse();
+  dressTemperanceHall();
   dressNavyClub();
   buildFountain();
   fillFactoryYard();
