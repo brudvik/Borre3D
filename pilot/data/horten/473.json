@@ -1,52 +1,56 @@
 {
   "id": "HORTEN-473",
-  "title": "Hanchegata 6, langt hus med lyst tak",
-  "facts": ["Langt hus med lyst tak og belagt gårdsplass på baksiden"],
+  "title": "Hanchegata 6, langt, hvitt hus med lyst tak",
+  "facts": [
+    "Hvitt hus med beige saltak, slik fargefotoet fra 1960 viser",
+    "Huset hadde belagt gårdsplass på baksiden"
+  ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002537. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
     "Kartverkets adresseregister: dagens adresse"
   ],
   "missing": [
     "Hvem som bodde i huset",
     "Når huset ble bygd",
-    "Vegger, vinduer og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene"
+    "Veggene mot nord og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått etter fotoet"
   ],
   "basis": "photo",
-  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "colours": "Fargene er fra Widerøes fargefoto",
   "address": "Hanchegata 6",
   "property": "20/188",
   "buildings": [
     {
-      "box": [729.8, 1998, 0.33, 12.2, 9.2, 4, 6.8],
+      "box": [729.8, 1998.0, 0.33, 12.2, 9.2, 4.4, 7.2],
       "shape": "gable",
-      "wall": "#dcd6c4",
-      "roof": "#c0bbb0",
+      "wall": "#e9e8e2",
+      "roof": "#b3a48c",
+      "isOld": true,
       "parts": {
-        "chimneys": [[-0.4, -0.1, "brick"]],
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
         "boarded": true,
-        "plinth": 0.6,
         "wallKind": 2
       },
       "walls": {
         "l1": [
-          ["G", 0.2, 1.2, 1.8, 1.35],
-          ["F", 0.62, 1.35, 1.15, 1.25],
-          ["F", 0.86, 1.35, 1.15, 1.25]
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35]
         ],
         "l-1": [
-          ["F", 0.2, 1.35, 1.15, 1.25],
-          ["F", 0.8, 1.35, 1.15, 1.25],
-          ["D", 0.5, 0.6, 0.95, 2.05, "#7a5632"]
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["D", 0.67, 1.0, 0.95, 2.05]
         ],
-        "g1": [
-          ["F", 0.3, 1.35, 1.15, 1.25],
-          ["F", 0.7, 1.35, 1.15, 1.25],
-          ["F", 0.5, 3.9, 1.15, 1.25]
-        ],
+        "g1": [["T", 0.5, 1.95, 1.05, 1.35]],
         "g-1": [
-          ["F", 0.3, 1.35, 1.15, 1.25],
-          ["F", 0.7, 1.35, 1.15, 1.25],
-          ["F", 0.5, 3.9, 1.15, 1.25]
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.43, 0.95, 1.15],
+          ["T", 0.72, 4.43, 0.95, 1.15]
         ]
       }
     }
