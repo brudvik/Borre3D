@@ -1,0 +1,95 @@
+{
+  "id": "KEISEMARK-695",
+  "title": "Vestre Braarudgate 1, hus",
+  "facts": [
+    "Huset sees ovenfra i flyfotoet fra 1964, med middels mørkt saltak",
+    "Målt i flyfotoet fra 1964 er huset omtrent 15,0 x 9,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Høyden på huset. Den er anslått",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Vestre Braarudgate 1",
+  "property": "129/130",
+  "buildings": [
+    {
+      "box": [1595.0, 3780.5, -0.7, 15.0, 9.0, 5.6, 9.38],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#a5594a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1.95, 1.05, 1.35],
+          ["T", 0.38, 1.95, 1.05, 1.35],
+          ["T", 0.62, 1.95, 1.05, 1.35],
+          ["T", 0.88, 1.95, 1.05, 1.35],
+          ["T", 0.12, 4.2, 1.05, 1.35],
+          ["T", 0.38, 4.2, 1.05, 1.35],
+          ["T", 0.62, 4.2, 1.05, 1.35],
+          ["T", 0.88, 4.2, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.12, 1.95, 1.05, 1.35],
+          ["T", 0.38, 1.95, 1.05, 1.35],
+          ["T", 0.62, 1.95, 1.05, 1.35],
+          ["T", 0.88, 1.95, 1.05, 1.35],
+          ["T", 0.12, 4.2, 1.05, 1.35],
+          ["T", 0.38, 4.2, 1.05, 1.35],
+          ["T", 0.62, 4.2, 1.05, 1.35],
+          ["T", 0.88, 4.2, 1.05, 1.35],
+          ["D", 0.5, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.2, 1.05, 1.35],
+          ["T", 0.72, 4.2, 1.05, 1.35],
+          ["T", 0.28, 6.04, 0.95, 1.15],
+          ["T", 0.72, 6.04, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.2, 1.05, 1.35],
+          ["T", 0.72, 4.2, 1.05, 1.35],
+          ["T", 0.28, 6.04, 0.95, 1.15],
+          ["T", 0.72, 6.04, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 1611.3, 3771.8, 3.0],
+      ["fruit", 1606.3, 3769.8, 3.2],
+      ["fruit", 1601.3, 3770.8, 4.3],
+      ["appleInBloom", 1586.3, 3786.8, 3.9],
+      ["fruit", 1600.3, 3786.8, 3.8]
+    ],
+    "bushes": [
+      ["bush", 1614.3, 3774.8, 1.7],
+      ["bush", 1603.3, 3767.8, 1.4]
+    ]
+  },
+  "replaces": [
+    [1597.5, 3779.0],
+    [1609.0, 3767.5]
+  ]
+}
