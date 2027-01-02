@@ -1,0 +1,97 @@
+{
+  "id": "HORTEN-670",
+  "title": "Arne Beckers gate 1A, gult hus",
+  "facts": [
+    "Gult hus med lysegrått saltak, slik fargefotoet fra 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 17,2 x 7,2 m, og dagens laserhøyder gir et møne 5,7 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002557. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord, sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Arne Beckers gate 1A",
+  "property": "128/28",
+  "buildings": [
+    {
+      "box": [1164.8, 3358.1, 1.262, 17.2, 7.2, 3.61, 5.66],
+      "shape": "gable",
+      "wall": "#d9b65c",
+      "roof": "#b9b8b0",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.82,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1.67, 1.05, 1.35],
+          ["T", 0.38, 1.67, 1.05, 1.35],
+          ["T", 0.62, 1.67, 1.05, 1.35],
+          ["T", 0.88, 1.67, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.1, 1.67, 1.05, 1.35],
+          ["T", 0.3, 1.67, 1.05, 1.35],
+          ["T", 0.5, 1.67, 1.05, 1.35],
+          ["T", 0.7, 1.67, 1.05, 1.35],
+          ["T", 0.9, 1.67, 1.05, 1.35],
+          ["D", 0.6, 0.72, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.67, 1.05, 1.35],
+          ["T", 0.72, 1.67, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.67, 1.05, 1.35],
+          ["T", 0.72, 1.67, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1167.6, 3344.5],
+          [1170.2, 3352.6]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [1170.8, 3354.5],
+          [1175.4, 3368.8]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["broadleaf", 1160.1, 3365.4, 5.6],
+      ["fruit", 1168.1, 3377.4, 4.0],
+      ["appleInBloom", 1184.1, 3361.4, 4.4],
+      ["fruit", 1170.1, 3368.4, 3.7]
+    ],
+    "bushes": [
+      ["bush", 1183.1, 3365.4, 1.3],
+      ["bush", 1179.1, 3351.4, 1.5],
+      ["bush", 1162.1, 3369.4, 1.2]
+    ]
+  },
+  "replaces": [[1165.8, 3358.2]]
+}
