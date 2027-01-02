@@ -1,0 +1,104 @@
+{
+  "id": "KEISEMARK-377",
+  "title": "Mellom Keisemark 26, kremhvitt hus",
+  "facts": [
+    "To etasjes kremhvitt hus med rødt saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees arker",
+    "Målt i flyfotoet fra 1964 er huset omtrent 11,2 x 9,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002398: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Mellom Keisemark 26",
+  "property": "129/269",
+  "buildings": [
+    {
+      "box": [906.9, 4436.6, 2.399, 11.2, 9.0, 5.0, 8.4],
+      "shape": "gable",
+      "wall": "#e6dfc8",
+      "roof": "#9c4f42",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "wings": [
+          {
+            "from": -4.5,
+            "to": -1.1,
+            "out": 0.06,
+            "eave": 5.25,
+            "ridge": 7.05,
+            "shape": "gable",
+            "features": [["T", 0.5, 4.1, 0.95, 1.2]]
+          },
+          {
+            "from": 1.1,
+            "to": 4.5,
+            "out": 0.06,
+            "eave": 5.25,
+            "ridge": 7.05,
+            "shape": "gable",
+            "features": [["T", 0.5, 4.1, 0.95, 1.2]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["D", 0.6, 1.0, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.17, 3.6, 1.05, 1.35],
+          ["T", 0.5, 3.6, 1.05, 1.35],
+          ["T", 0.83, 3.6, 1.05, 1.35]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.9, 1.05, 1.35],
+          ["T", 0.72, 3.9, 1.05, 1.35],
+          ["T", 0.28, 5.28, 0.95, 1.15],
+          ["T", 0.72, 5.28, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.9, 1.05, 1.35],
+          ["T", 0.72, 3.9, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 906.2, 4447.9, 4.6],
+      ["appleInBloom", 924.2, 4441.9, 4.5],
+      ["appleInBloom", 918.2, 4436.9, 4.1],
+      ["appleInBloom", 912.2, 4441.9, 4.0],
+      ["broadleaf", 914.2, 4444.9, 5.0]
+    ],
+    "bushes": [
+      ["bush", 914.2, 4428.9, 1.6],
+      ["bush", 913.2, 4455.9, 1.1]
+    ]
+  },
+  "replaces": [[905.9, 4435.2]]
+}
