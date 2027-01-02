@@ -1,0 +1,72 @@
+{
+  "id": "HORTEN-848",
+  "title": "Eikveien 44, hus",
+  "facts": [
+    "Huset sees ovenfra i flyfotoet fra 1964, med lyst saltak",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,2 x 14,5 m, og dagens laserhøyder gir et møne 5,0 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Eikveien 44",
+  "property": "19/176",
+  "buildings": [
+    {
+      "box": [762.7, 1730.6, 1.205, 10.2, 14.5, 2.76, 5.01],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#b9b8b0",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.36, 1.05, 1.35],
+          ["T", 0.5, 1.36, 1.05, 1.35],
+          ["T", 0.83, 1.36, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.36, 1.05, 1.35],
+          ["T", 0.5, 1.36, 1.05, 1.35],
+          ["T", 0.83, 1.36, 1.05, 1.35],
+          ["D", 0.67, 0.45, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 755.0, 1738.9, 3.4],
+      ["appleInBloom", 772.0, 1723.9, 4.6],
+      ["fruit", 774.0, 1720.9, 3.8],
+      ["fruit", 760.0, 1739.9, 4.1],
+      ["appleInBloom", 781.0, 1735.9, 3.4],
+      ["appleInBloom", 770.0, 1720.9, 3.3]
+    ],
+    "bushes": [["bush", 757.0, 1747.9, 1.5]]
+  },
+  "replaces": [[762.9, 1732.1]]
+}
