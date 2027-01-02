@@ -1,0 +1,74 @@
+{
+  "id": "KEISEMARK-933",
+  "title": "Hagerups gate 7, hvitt hus",
+  "facts": [
+    "Hvitt hus med grått saltak, slik fargefotoet fra 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 9,0 x 7,8 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002395. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Hagerups gate 7",
+  "property": "130/155",
+  "buildings": [
+    {
+      "box": [331.0, 5061.0, 0.3, 9.0, 7.8, 3.9, 7.83],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#8b8c88",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.96,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.81, 1.05, 1.35],
+          ["T", 0.72, 1.81, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.81, 1.05, 1.35],
+          ["T", 0.72, 1.81, 1.05, 1.35],
+          ["D", 0.5, 0.86, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.81, 1.05, 1.35],
+          ["T", 0.72, 1.81, 1.05, 1.35],
+          ["T", 0.28, 4.4, 0.95, 1.15],
+          ["T", 0.72, 4.4, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.81, 1.05, 1.35],
+          ["T", 0.72, 1.81, 1.05, 1.35],
+          ["T", 0.5, 4.46, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [325.0, 5049.8],
+          [331.4, 5052.7]
+        ],
+        "boards",
+        0.9
+      ]
+    ]
+  },
+  "replaces": [[331.0, 5061.0]]
+}
