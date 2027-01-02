@@ -1,0 +1,105 @@
+{
+  "id": "HORTEN-989",
+  "title": "Grønligata 1A, gult hus",
+  "facts": [
+    "Gult hus med brunt saltak, slik fargefotoet fra 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 17,8 x 9,8 m",
+    "Ved siden av sto et uthus eller en garasje"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002500. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordøst og sørøst sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Grønligata 1A",
+  "property": "128/565",
+  "buildings": [
+    {
+      "box": [1301.5, 3048.2, -0.471, 17.8, 9.8, 4.0, 6.47],
+      "shape": "gable",
+      "wall": "#d9b65c",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.0,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.85, 1.05, 1.35],
+          ["T", 0.72, 1.85, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.1, 1.85, 1.05, 1.35],
+          ["T", 0.3, 1.85, 1.05, 1.35],
+          ["T", 0.5, 1.85, 1.05, 1.35],
+          ["T", 0.7, 1.85, 1.05, 1.35],
+          ["T", 0.9, 1.85, 1.05, 1.35],
+          ["D", 0.6, 0.9, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.85, 1.05, 1.35],
+          ["T", 0.72, 1.85, 1.05, 1.35],
+          ["T", 0.28, 3.89, 0.95, 1.15],
+          ["T", 0.72, 3.89, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.85, 1.05, 1.35],
+          ["T", 0.72, 1.85, 1.05, 1.35],
+          ["T", 0.28, 3.89, 0.95, 1.15],
+          ["T", 0.72, 3.89, 0.95, 1.15]
+        ]
+      }
+    },
+    {
+      "box": [1330.5, 3045.7, -0.527, 10.8, 5.8, 2.46, 4.07],
+      "shape": "gable",
+      "wall": "#cfc4ae",
+      "roof": "#54464a",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.05, 2.3, 2.0],
+          ["T", 0.75, 1.0, 0.9, 0.8]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1315.8, 3051.5, 4.5],
+      ["appleInBloom", 1317.8, 3059.5, 4.4],
+      ["fruit", 1310.8, 3039.5, 3.3],
+      ["appleInBloom", 1305.8, 3054.5, 3.9],
+      ["appleInBloom", 1316.8, 3055.5, 3.3],
+      ["appleInBloom", 1308.8, 3058.5, 3.1],
+      ["fruit", 1310.8, 3061.5, 4.4]
+    ]
+  },
+  "replaces": [
+    [1300.4, 3047.3],
+    [1329.1, 3044.2],
+    [1319.4, 3048.1]
+  ]
+}
