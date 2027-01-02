@@ -1,0 +1,112 @@
+{
+  "id": "KEISEMARK-614",
+  "title": "Sølvkroneveien 3, hvitt hus",
+  "facts": [
+    "To etasjes hvitt hus med brunt saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 18,8 x 10,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002410: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Hekken mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Sølvkroneveien 3",
+  "property": "129/488",
+  "buildings": [
+    {
+      "box": [723.7, 4843.0, -0.248, 18.8, 10.0, 5.8, 9.0],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.0,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.85, 1.05, 1.35],
+          ["T", 0.5, 1.85, 1.05, 1.35],
+          ["T", 0.83, 1.85, 1.05, 1.35],
+          ["T", 0.17, 4.25, 1.05, 1.35],
+          ["T", 0.5, 4.25, 1.05, 1.35],
+          ["T", 0.83, 4.25, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.1, 1.85, 1.05, 1.35],
+          ["T", 0.3, 1.85, 1.05, 1.35],
+          ["T", 0.5, 1.85, 1.05, 1.35],
+          ["T", 0.7, 1.85, 1.05, 1.35],
+          ["T", 0.9, 1.85, 1.05, 1.35],
+          ["T", 0.1, 4.25, 1.05, 1.35],
+          ["T", 0.3, 4.25, 1.05, 1.35],
+          ["T", 0.5, 4.25, 1.05, 1.35],
+          ["T", 0.7, 4.25, 1.05, 1.35],
+          ["T", 0.9, 4.25, 1.05, 1.35],
+          ["D", 0.6, 0.9, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.85, 1.05, 1.35],
+          ["T", 0.72, 1.85, 1.05, 1.35],
+          ["T", 0.28, 4.25, 1.05, 1.35],
+          ["T", 0.72, 4.25, 1.05, 1.35],
+          ["T", 0.5, 6.41, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.85, 1.05, 1.35],
+          ["T", 0.72, 1.85, 1.05, 1.35],
+          ["T", 0.28, 4.25, 1.05, 1.35],
+          ["T", 0.72, 4.25, 1.05, 1.35],
+          ["T", 0.28, 5.99, 0.95, 1.15],
+          ["T", 0.72, 5.99, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [706.5, 4829.7],
+          [721.3, 4826.9]
+        ],
+        1.1,
+        0.7
+      ],
+      [
+        [
+          [723.2, 4826.6],
+          [729.1, 4825.5]
+        ],
+        1.1,
+        0.7
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 713.0, 4853.3, 4.3],
+      ["appleInBloom", 735.0, 4854.3, 3.1],
+      ["fruit", 729.0, 4850.3, 4.0],
+      ["fruit", 730.0, 4862.3, 3.9],
+      ["fruit", 737.0, 4830.3, 4.4],
+      ["fruit", 734.0, 4850.3, 3.7]
+    ],
+    "bushes": [["bush", 724.0, 4851.3, 1.1]]
+  },
+  "replaces": [
+    [723.7, 4842.4],
+    [835.0, 4854.0]
+  ]
+}
