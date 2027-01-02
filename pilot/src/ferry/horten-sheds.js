@@ -124,22 +124,23 @@ function buildFlatShed(parts) {
 }
 
 /**
- * The kiosk at the root of the small boats' pier: yellow, with a counter and a flat white roof.
+ * The kiosk at the root of the small boats' pier: yellow, with a counter and a flat white roof. In 1954 it stood on the
+ * promenade, and in 1964 out on the pier.
  *
  * @param {Map} parts - materials and geometries of the harbour
  */
 function buildPierKiosk(parts) {
-  const [x, y, angle] = [1897.4, 3354.2, 0.93];
-  const build = createBuilder(x, y, groundHeight(x - 2, y + 1.6), angle, parts);
+  const [x, y, angle] = [1901.8, 3346.5, -0.65];
+  const build = createBuilder(x, y, QUAY_HEIGHT, angle, parts);
   const yellow = paint('#e0b047', { kind: 1 });
-  build.box(3.2, 0.95, 2.3, yellow, 0, 0, 0);
-  build.box(3.06, 1.35, 2.16, paint('#2f3a3f', { roughness: 0.2 }), 0, 0.95, 0);
-  for (const X of [-1.55, -0.5, 0.5, 1.55])
-    for (const Z of [-1.1, 1.1]) build.box(0.1, 1.4, 0.1, whitePaint, X, 0.95, Z);
-  build.box(3.3, 0.06, 0.4, whitePaint, 0, 0.97, -1.3);
-  build.box(3.9, 0.2, 3, whitePaint, 0, 2.35, 0);
-  build.box(3.94, 0.1, 3.04, yellow, 0, 2.4, 0);
-  build.obstruct(0, 0, 1.8, 1.4);
+  build.box(5.2, 0.95, 2.1, yellow, 0, 0, 0);
+  build.box(5.06, 1.35, 1.96, paint('#2f3a3f', { roughness: 0.2 }), 0, 0.95, 0);
+  for (const X of [-2.55, -1.5, -0.5, 0.5, 1.5, 2.55])
+    for (const Z of [-1, 1]) build.box(0.1, 1.4, 0.1, whitePaint, X, 0.95, Z);
+  build.box(5.3, 0.06, 0.4, whitePaint, 0, 0.97, -1.2);
+  build.box(5.95, 0.2, 2.75, whitePaint, 0, 2.35, 0);
+  build.box(5.99, 0.1, 2.79, yellow, 0, 2.4, 0);
+  build.obstruct(0, 0, 2.7, 1.2);
 }
 
 /**
