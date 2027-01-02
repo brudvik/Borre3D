@@ -1,0 +1,95 @@
+{
+  "id": "KEISEMARK-622",
+  "title": "Thuegata 5H, kremhvitt hus",
+  "facts": [
+    "Kremhvitt hus med brunt saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 11,0 x 10,0 m",
+    "Ved siden av sto et uthus eller en garasje",
+    "Huset er borte i dag"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002406: vegger, vinduer og farger",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Thuegata 5H",
+  "property": "128/124",
+  "buildings": [
+    {
+      "box": [1509.8, 3671.7, -0.175, 11.0, 10.0, 2.71, 5.51],
+      "shape": "gable",
+      "wall": "#e6dfc8",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.31, 1.05, 1.35],
+          ["T", 0.5, 1.31, 1.05, 1.35],
+          ["T", 0.83, 1.31, 1.05, 1.35],
+          ["D", 0.67, 0.45, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.31, 1.05, 1.35],
+          ["T", 0.72, 1.31, 1.05, 1.35]
+        ],
+        "g1": [
+          ["T", 0.5, 1.4, 1.05, 1.35],
+          ["T", 0.5, 3.1, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35],
+          ["T", 0.28, 2.74, 0.95, 1.15],
+          ["T", 0.72, 2.74, 0.95, 1.15]
+        ]
+      }
+    },
+    {
+      "box": [1501.8, 3645.7, -0.14, 7.0, 4.0, 3.11, 5.71],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#54464a",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.05, 2.3, 2.0],
+          ["T", 0.75, 1.0, 0.9, 0.8]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1512.1, 3689.0, 3.3],
+      ["appleInBloom", 1508.1, 3689.0, 3.4],
+      ["appleInBloom", 1516.1, 3688.0, 3.7],
+      ["appleInBloom", 1502.1, 3677.0, 4.3],
+      ["fruit", 1504.1, 3690.0, 3.3]
+    ],
+    "bushes": [["bush", 1504.1, 3680.0, 1.4]]
+  }
+}
