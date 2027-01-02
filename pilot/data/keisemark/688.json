@@ -1,0 +1,105 @@
+{
+  "id": "KEISEMARK-688",
+  "title": "Valeurgata 9A, brunt murhus",
+  "facts": [
+    "Tre etasjes brunt murhus med mørkt saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees ark",
+    "Målt i flyfotoet fra 1964 er huset omtrent 12,5 x 8,5 m, og dagens laserhøyder gir et møne 10,8 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002417: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Valeurgata 9A",
+  "property": "129/295",
+  "buildings": [
+    {
+      "box": [1512.4, 4000.1, 2.342, 12.5, 8.5, 8.8, 10.76],
+      "shape": "gable",
+      "wall": "#5f4436",
+      "roof": "#54464a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.73,
+        "wings": [
+          {
+            "from": -2.0,
+            "to": 2.0,
+            "out": 0.06,
+            "eave": 9.05,
+            "ridge": 10.61,
+            "shape": "gable",
+            "features": [["T", 0.5, 7.9, 0.95, 1.2]]
+          }
+        ],
+        "wallKind": 6
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1.58, 1.05, 1.35],
+          ["T", 0.38, 1.58, 1.05, 1.35],
+          ["T", 0.62, 1.58, 1.05, 1.35],
+          ["T", 0.88, 1.58, 1.05, 1.35],
+          ["T", 0.12, 4.27, 1.05, 1.35],
+          ["T", 0.38, 4.27, 1.05, 1.35],
+          ["T", 0.62, 4.27, 1.05, 1.35],
+          ["T", 0.88, 4.27, 1.05, 1.35],
+          ["T", 0.12, 6.96, 1.05, 1.35],
+          ["T", 0.38, 6.96, 1.05, 1.35],
+          ["T", 0.62, 6.96, 1.05, 1.35],
+          ["T", 0.88, 6.96, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.58, 1.05, 1.35],
+          ["T", 0.5, 1.58, 1.05, 1.35],
+          ["T", 0.83, 1.58, 1.05, 1.35],
+          ["T", 0.17, 4.27, 1.05, 1.35],
+          ["T", 0.5, 4.27, 1.05, 1.35],
+          ["T", 0.83, 4.27, 1.05, 1.35],
+          ["T", 0.17, 6.96, 1.05, 1.35],
+          ["T", 0.5, 6.96, 1.05, 1.35],
+          ["T", 0.83, 6.96, 1.05, 1.35],
+          ["D", 0.67, 0.63, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.58, 1.05, 1.35],
+          ["T", 0.72, 1.58, 1.05, 1.35],
+          ["T", 0.28, 4.27, 1.05, 1.35],
+          ["T", 0.72, 4.27, 1.05, 1.35],
+          ["T", 0.28, 6.96, 1.05, 1.35],
+          ["T", 0.72, 6.96, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.5, 4.27, 1.05, 1.35],
+          ["T", 0.5, 6.96, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 1500.7, 4012.4, 3.7],
+      ["fruit", 1506.7, 4010.4, 3.7],
+      ["fruit", 1521.7, 4000.4, 3.9],
+      ["appleInBloom", 1505.7, 4014.4, 3.0]
+    ],
+    "bushes": [
+      ["bush", 1501.7, 4008.4, 1.6],
+      ["bush", 1522.7, 4004.4, 1.5],
+      ["bush", 1519.7, 4011.4, 1.8]
+    ]
+  },
+  "replaces": [[1513.9, 3999.0]]
+}
