@@ -1,0 +1,64 @@
+{
+  "id": "NYKIRKE-032",
+  "title": "Godshuset på Nykirke stasjon",
+  "facts": [
+    "Godshuset sto inntil sporet, nordvest for stasjonen, med kjøreport og rampe på begge sider. Plassen mellom husene var grusset",
+    "Langveggene er mørkere enn gavlene på bildet fra 1963"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1936 (Nasjonalbiblioteket, falt i det fri), nr. 007654",
+    "Skråfoto fra Widerøe, 26. juni 1955 (Nasjonalbiblioteket, falt i det fri), nr. 085028 og 085027",
+    "Skråfoto fra Widerøe, 3. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 141426",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage"
+  ],
+  "missing": ["Når bygningen ble revet", "Veggene som ikke sees på bildene. Vinduene der er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "buildings": [
+    {
+      "box": [-3928.8, 5006.9, -0.74, 11, 10.6, 3.9, 7.2],
+      "shape": "gable",
+      "wall": "#a39a88",
+      "roof": "#5d5552",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.9,
+        "plinthColour": "#a9a6a0",
+        "gableColour": "#e3dfd2",
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.45, 0.9, 2.8, 2.6, "#6a5d4c"],
+          ["k", 0.85, 1.9, 0.9, 0.8]
+        ],
+        "l-1": [["L", 0.5, 0.9, 2.8, 2.6, "#6a5d4c"]],
+        "g1": [["T", 0.5, 2.0, 1, 1.6]],
+        "g-1": [
+          ["T", 0.35, 1.6, 1, 1.5],
+          ["T", 0.65, 1.6, 1, 1.5]
+        ]
+      }
+    },
+    {
+      "box": [-3942, 5017, -0.74, 4.4, 2.4, 2.4, 2.8],
+      "shape": "lean",
+      "wall": "#857a6c",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["D", 0.67, 0.05, 1, 2.05, "#5f554c"]],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ]
+}
