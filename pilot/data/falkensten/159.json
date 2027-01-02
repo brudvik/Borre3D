@@ -1,0 +1,72 @@
+{
+  "id": "FALKENSTEN-159",
+  "title": "Hasselbakken, huset med den runde muren",
+  "facts": [
+    "Hvitt hus på hjørnet der Hasselbakken tar av fra Gamleveien. En høy, rund mur støtter hagen mot krysset"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står"
+  ],
+  "missing": ["Hvem som bodde der i 1964", "Når huset ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "buildings": [
+    {
+      "box": [191.3, 5173.5, 1.85, 12, 9.6, 4.4, 8],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#c9c7bf",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-0.9, 0, "white"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 1.2, 1.1, 1.35],
+          ["F", 0.83, 1.2, 1.1, 1.35],
+          ["D", 0.5, 0.4, 0.95, 2.05, "#7a3a34"],
+          ["F", 0.17, 3.9, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25],
+          ["F", 0.83, 3.9, 0.95, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.17, 1.2, 1.1, 1.35],
+          ["F", 0.83, 1.2, 1.1, 1.35],
+          ["F", 0.17, 3.9, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25],
+          ["F", 0.83, 3.9, 0.95, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.1, 1.35],
+          ["F", 0.7, 1.2, 1.1, 1.35],
+          ["F", 0.3, 3.9, 0.95, 1.25],
+          ["F", 0.7, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1.1, 1.35],
+          ["F", 0.72, 1.2, 1.1, 1.35],
+          ["F", 0.28, 3.9, 0.95, 1.25],
+          ["F", 0.72, 3.9, 0.95, 1.25]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [183, 5183],
+          [180, 5177],
+          [181, 5170],
+          [184, 5164]
+        ],
+        "masonry",
+        1
+      ]
+    ]
+  }
+}
