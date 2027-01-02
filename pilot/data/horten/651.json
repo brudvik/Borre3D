@@ -1,0 +1,56 @@
+{
+  "id": "HORTEN-651",
+  "title": "Uthus ved Amalie Jessens vei 11",
+  "facts": [
+    "Uthus, slik fargefotoet fra 1960 viser det",
+    "Det er omtrent 9,0 x 8,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse og tak",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002583: vegger og farger"
+  ],
+  "missing": [
+    "Hvem som eide det, og hva det ble brukt til",
+    "Dører og høyder er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [712.0, 3546.0, -0.45, 9.0, 8.0, 3.2, 5.8],
+      "shape": "gable",
+      "wall": "#8a6b4c",
+      "roof": "#6f4b43",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.05, 2.3, 2.0],
+          ["T", 0.75, 1.0, 0.9, 0.8]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 725.3, 3559.3, 3.4],
+      ["appleInBloom", 725.3, 3535.3, 4.4],
+      ["fruit", 730.3, 3553.3, 3.2]
+    ],
+    "bushes": [
+      ["bush", 722.3, 3533.3, 1.6],
+      ["bush", 721.3, 3546.3, 1.4],
+      ["bush", 719.3, 3550.3, 1.7]
+    ]
+  },
+  "replaces": [[712.0, 3546.0]]
+}
