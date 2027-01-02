@@ -1,0 +1,116 @@
+{
+  "id": "KEISEMARK-289",
+  "title": "Kiellands gate 2, lysegrått hus",
+  "facts": [
+    "To etasjes lysegrått hus med brunt saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees utbygg med altan på taket",
+    "Målt i flyfotoet fra 1964 er huset omtrent 12,0 x 8,5 m, og dagens laserhøyder gir et møne 8,8 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002425: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Kiellands gate 2",
+  "property": "130/313",
+  "buildings": [
+    {
+      "box": [468.4, 4810.7, 0.435, 12.0, 8.5, 5.72, 8.81],
+      "shape": "gable",
+      "wall": "#a9aaa6",
+      "roof": "#6f4b43",
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.2,
+        "boarded": true,
+        "wallKind": 2,
+        "annexes": [
+          {
+            "face": "g",
+            "from": -5.55,
+            "to": 0.7,
+            "out": 1.75,
+            "high": 2.45,
+            "low": 2.45,
+            "roof": "deck",
+            "features": [],
+            "back": true
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 2.05, 1.35, 1.15],
+          ["F", 0.5, 2.05, 1.35, 1.15],
+          ["F", 0.83, 2.05, 1.35, 1.15],
+          ["F", 0.17, 4.31, 1.35, 1.15],
+          ["F", 0.5, 4.31, 1.35, 1.15],
+          ["F", 0.83, 4.31, 1.35, 1.15]
+        ],
+        "l-1": [
+          ["F", 0.17, 2.05, 1.35, 1.15],
+          ["F", 0.5, 2.05, 1.35, 1.15],
+          ["F", 0.83, 2.05, 1.35, 1.15],
+          ["F", 0.17, 4.31, 1.35, 1.15],
+          ["F", 0.5, 4.31, 1.35, 1.15],
+          ["F", 0.83, 4.31, 1.35, 1.15],
+          ["D", 0.67, 1.1, 0.95, 2.05]
+        ],
+        "g1": [
+          ["F", 0.5, 2.05, 1.35, 1.15],
+          ["F", 0.5, 4.31, 1.35, 1.15]
+        ],
+        "g-1": [
+          ["F", 0.72, 2.05, 1.35, 1.15],
+          ["F", 0.28, 4.31, 1.35, 1.15],
+          ["F", 0.72, 4.31, 1.35, 1.15],
+          ["F", 0.28, 5.87, 0.95, 1.15],
+          ["F", 0.72, 5.87, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [453.7, 4808.6],
+          [457.4, 4805.3]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [458.9, 4803.9],
+          [468.9, 4794.9]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["fruit", 464.7, 4818.0, 3.3],
+      ["appleInBloom", 460.7, 4817.0, 4.5],
+      ["fruit", 478.7, 4809.0, 4.4]
+    ],
+    "bushes": [
+      ["bush", 476.7, 4799.0, 1.2],
+      ["bush", 474.7, 4806.0, 1.3],
+      ["bush", 478.7, 4805.0, 1.6],
+      ["bush", 476.7, 4829.0, 1.1]
+    ]
+  },
+  "replaces": [[467.6, 4810.8]]
+}
