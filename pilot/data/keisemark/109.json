@@ -1,0 +1,116 @@
+{
+  "id": "KEISEMARK-109",
+  "title": "Aschehougs gate 19B, mørkebrunt hus",
+  "facts": [
+    "Mørkebrunt hus med rødt saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees utbygg med altan på taket",
+    "Målt i flyfotoet fra 1964 er huset omtrent 11,5 x 9,5 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002447: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Aschehougs gate 19B",
+  "property": "129/215",
+  "buildings": [
+    {
+      "box": [835.3, 4284.6, 2.083, 11.5, 9.5, 4.6, 9.0],
+      "shape": "gable",
+      "wall": "#3f332d",
+      "roof": "#9c4f42",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.8,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -5.75,
+            "to": -1.75,
+            "out": 2.5,
+            "high": 4.55,
+            "low": 4.55,
+            "roof": "deck",
+            "features": [["T", 0.5, 2.6, 1.1, 1.3]]
+          },
+          {
+            "face": "g",
+            "from": -2.98,
+            "to": 7.02,
+            "out": 2.29,
+            "high": 3.36,
+            "low": 1.7,
+            "roof": "gable",
+            "features": [],
+            "back": true
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.72, 2.65, 1.05, 1.35],
+          ["D", 0.15, 4.65, 0.85, 2.0]
+        ],
+        "l-1": [
+          ["T", 0.17, 2.65, 1.05, 1.35],
+          ["T", 0.5, 2.65, 1.05, 1.35],
+          ["T", 0.83, 2.65, 1.05, 1.35],
+          ["D", 0.67, 1.7, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 2.65, 1.05, 1.35],
+          ["T", 0.72, 2.65, 1.05, 1.35],
+          ["T", 0.28, 5.3, 0.95, 1.15],
+          ["T", 0.72, 5.3, 0.95, 1.15]
+        ],
+        "g-1": [["T", 0.5, 5.3, 0.95, 1.15]]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [849.8, 4284.6],
+          [844.3, 4289.6]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [843.1, 4290.6],
+          [839.8, 4293.7]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["fruit", 826.6, 4290.9, 3.2],
+      ["appleInBloom", 824.6, 4293.9, 3.8],
+      ["fruit", 846.6, 4285.9, 3.0],
+      ["appleInBloom", 838.6, 4297.9, 3.4]
+    ],
+    "bushes": [
+      ["bush", 830.6, 4293.9, 1.7],
+      ["bush", 840.6, 4277.9, 1.3],
+      ["bush", 853.6, 4276.9, 1.2]
+    ]
+  },
+  "replaces": [[836.9, 4283.8]]
+}
