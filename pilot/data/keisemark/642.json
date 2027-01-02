@@ -1,0 +1,82 @@
+{
+  "id": "KEISEMARK-642",
+  "title": "Hus ved Torggata 12",
+  "facts": [
+    "Huset sees ovenfra i flyfotoet fra 1964, med middels mørkt valmet tak",
+    "Målt i flyfotoet fra 1964 er huset omtrent 14,0 x 12,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Høyden på huset. Den er anslått",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "buildings": [
+    {
+      "box": [1556.3, 3883.2, -0.7, 14.0, 12.0, 5.6, 9.8],
+      "shape": "hip",
+      "wall": "#e9e8e2",
+      "roof": "#a5594a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1.95, 1.05, 1.35],
+          ["T", 0.38, 1.95, 1.05, 1.35],
+          ["T", 0.62, 1.95, 1.05, 1.35],
+          ["T", 0.88, 1.95, 1.05, 1.35],
+          ["T", 0.12, 4.2, 1.05, 1.35],
+          ["T", 0.38, 4.2, 1.05, 1.35],
+          ["T", 0.62, 4.2, 1.05, 1.35],
+          ["T", 0.88, 4.2, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.12, 1.95, 1.05, 1.35],
+          ["T", 0.38, 1.95, 1.05, 1.35],
+          ["T", 0.62, 1.95, 1.05, 1.35],
+          ["T", 0.88, 1.95, 1.05, 1.35],
+          ["T", 0.12, 4.2, 1.05, 1.35],
+          ["T", 0.38, 4.2, 1.05, 1.35],
+          ["T", 0.62, 4.2, 1.05, 1.35],
+          ["T", 0.88, 4.2, 1.05, 1.35],
+          ["D", 0.5, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.2, 1.05, 1.35],
+          ["T", 0.72, 4.2, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.2, 1.05, 1.35],
+          ["T", 0.72, 4.2, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1552.6, 3894.5, 3.8],
+      ["appleInBloom", 1547.6, 3889.5, 3.8]
+    ],
+    "bushes": [["bush", 1549.6, 3892.5, 1.6]]
+  },
+  "replaces": [
+    [1555.0, 3885.0],
+    [1550.3, 3871.2]
+  ]
+}
