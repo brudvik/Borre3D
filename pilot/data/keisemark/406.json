@@ -1,0 +1,123 @@
+{
+  "id": "KEISEMARK-406",
+  "title": "Mullers gate 6, hvitt hus",
+  "facts": [
+    "To etasjes hvitt hus med rødt saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees ark og utbygg",
+    "Målt i flyfotoet fra 1964 er huset omtrent 9,8 x 9,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002436: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Mullers gate 6",
+  "property": "128/67",
+  "buildings": [
+    {
+      "box": [1286.3, 3651.6, 1.41, 9.8, 9.0, 4.6, 7.12],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#9c4f42",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "wings": [
+          {
+            "from": -0.82,
+            "to": 2.78,
+            "out": 0.06,
+            "eave": 4.85,
+            "ridge": 6.75,
+            "shape": "gable",
+            "features": [["T", 0.5, 3.7, 0.95, 1.2]]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -4.9,
+            "to": -1.9,
+            "out": 2.5,
+            "high": 3.85,
+            "low": 3.3,
+            "roof": "gable",
+            "features": [["T", 0.5, 1.9, 1.1, 1.3]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.5, 3.2, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.2, 1.05, 1.35],
+          ["T", 0.72, 3.2, 1.05, 1.35],
+          ["D", 0.5, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.5, 3.7, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.7, 1.05, 1.35],
+          ["T", 0.72, 3.7, 1.05, 1.35],
+          ["T", 0.28, 4.51, 0.95, 1.15],
+          ["T", 0.72, 4.51, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1297.3, 3659.6],
+          [1290.9, 3660.4]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [1288.9, 3660.7],
+          [1278.0, 3662.1]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 1294.6, 3656.9, 3.6],
+      ["appleInBloom", 1289.6, 3658.9, 4.3],
+      ["fruit", 1298.6, 3657.9, 3.7],
+      ["appleInBloom", 1292.6, 3645.9, 3.8],
+      ["fruit", 1305.6, 3656.9, 3.3]
+    ],
+    "bushes": [
+      ["bush", 1280.6, 3659.9, 1.3],
+      ["bush", 1276.6, 3657.9, 1.7]
+    ]
+  },
+  "replaces": [[1286.0, 3650.6]]
+}
