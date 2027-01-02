@@ -2,7 +2,7 @@
   "id": "ADAL-059",
   "title": "Gartneriet på Adal",
   "facts": [
-    "Mellom veien og skogen ligger det et 30 meter langt, lyst tak som ligner glass, med flere små bygninger rundt og lange rader av bed foran. Derfor tror vi at dette var et gartneri",
+    "Mellom veien og skogen ligger det et lyst tak på 30 ganger 13 meter som ligner glass, med en smal fløy mot sør, flere små bygninger rundt og lange rader av bed foran. Derfor tror vi at dette var et gartneri",
     "Huset ved siden av har to lyse tverrbygninger, og en smal vei går mellom dem og åkerlappene",
     "Husene er målt opp på loddrette flyfoto. Vi har ikke funnet noe bilde fra siden, så vegger og vinduer er antatt"
   ],
@@ -159,39 +159,50 @@
         "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
         "g-1": []
       }
+    },
+    {
+      "box": [-3068.7, -2187.5, 0, 9.3, 3.2, 2.1, 2.7],
+      "shape": "lean",
+      "wall": "#d8d5cb",
+      "roof": "#d3d0c7",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-3066, -2193.1, 1.57, 7.8, 4, 2.2, 2.6],
+      "shape": "lean",
+      "wall": "#857a6c",
+      "roof": "#c9c6bd",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [["D", 0.5, 0.05, 1, 2, "#5f554c"]],
+        "g1": [],
+        "g-1": []
+      }
     }
   ],
   "garden": {
-    "glasshouses": [[[-3095, -2183], [-3066, -2183], 7, true]],
+    "glasshouses": [
+      [[-3093.2, -2179.3], [-3064, -2179.3], 13, true],
+      [[-3091, -2186], [-3091, -2195.2], 4.3, true]
+    ],
     "beds": [
-      [
-        [
-          [-3092, -2192],
-          [-3092, -2206]
-        ],
-        1.6
-      ],
-      [
-        [
-          [-3087, -2192],
-          [-3087, -2206]
-        ],
-        1.6
-      ],
-      [
-        [
-          [-3082, -2192],
-          [-3082, -2206]
-        ],
-        1.6
-      ],
-      [
-        [
-          [-3077, -2192],
-          [-3077, -2206]
-        ],
-        1.6
-      ],
       [
         [
           [-3035, -2190],
@@ -219,6 +230,34 @@
           [-3014, -2222]
         ],
         1.2
+      ],
+      [
+        [
+          [-3092, -2198],
+          [-3092, -2205]
+        ],
+        1.6
+      ],
+      [
+        [
+          [-3087, -2198],
+          [-3087, -2205]
+        ],
+        1.6
+      ],
+      [
+        [
+          [-3082, -2198],
+          [-3082, -2205]
+        ],
+        1.6
+      ],
+      [
+        [
+          [-3077, -2198],
+          [-3077, -2205]
+        ],
+        1.6
       ]
     ]
   }
