@@ -1,0 +1,73 @@
+{
+  "id": "KEISEMARK-619",
+  "title": "Teglrødt murbygning ved Thuegata 2A",
+  "facts": [
+    "To etasjes teglrødt murbygning med grått flatt tak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 17,0 x 10,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002406: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står"
+  ],
+  "missing": [
+    "Hvem som holdt til her",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på fargefotoet. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [1546.5, 3699.0, -0.13, 17.0, 10.0, 5.6, 5.6],
+      "shape": "flat",
+      "wall": "#b56a52",
+      "roof": "#8b8c88",
+      "isBare": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 1.1,
+        "wallKind": 6
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 4.2, 1.05, 1.35],
+          ["T", 0.38, 4.2, 1.05, 1.35],
+          ["T", 0.62, 4.2, 1.05, 1.35],
+          ["T", 0.88, 4.2, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.1, 1.95, 1.05, 1.35],
+          ["T", 0.3, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.7, 1.95, 1.05, 1.35],
+          ["T", 0.9, 1.95, 1.05, 1.35],
+          ["T", 0.1, 4.2, 1.05, 1.35],
+          ["T", 0.3, 4.2, 1.05, 1.35],
+          ["T", 0.5, 4.2, 1.05, 1.35],
+          ["T", 0.7, 4.2, 1.05, 1.35],
+          ["T", 0.9, 4.2, 1.05, 1.35],
+          ["D", 0.6, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.2, 1.05, 1.35],
+          ["T", 0.72, 4.2, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.2, 1.05, 1.35],
+          ["T", 0.72, 4.2, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {},
+  "replaces": [
+    [1554.0, 3690.0],
+    [1562.0, 3684.0]
+  ]
+}
