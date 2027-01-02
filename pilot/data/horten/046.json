@@ -3,29 +3,21 @@
   "title": "Lavt trehus i Storgata mot Lystlunden",
   "facts": [
     "Plass og størrelse er målt i flyfotoet fra 1954",
-    "Utseendet er antatt"
+    "Kremgule vegger og rødbrunt tegltak, slik Widerøes fargefoto fra 1960 og 1964 viser"
   ],
   "sources": [
-    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)"
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002467, trolig fra mai eller juni: vegger og tak",
+    "Skråfoto i farger fra Widerøe, 30. september 1964 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/2f962bf159eb44142364b377c2c9c633): vegger og tak"
   ],
-  "missing": [
-    "Farge, dører og vinduer"
-  ],
+  "missing": ["Dører og vinduer er antatt"],
   "basis": "photo",
   "buildings": [
     {
-      "box": [
-        1763.6,
-        3899.8,
-        -1.71,
-        10.4,
-        9.6,
-        3.4,
-        7.2
-      ],
+      "box": [1763.6, 3899.8, -1.71, 10.4, 9.6, 3.4, 7.2],
       "shape": "gable",
-      "wall": "#b79a5a",
-      "roof": "#74544a"
+      "wall": "#e8d9a8",
+      "roof": "#7b4a42"
     }
   ]
 }

@@ -3,61 +3,32 @@
   "title": "Trehus i Storgata mot Lystlunden",
   "facts": [
     "Plass og størrelse er målt i flyfotoet fra 1954",
-    "Utseendet er antatt"
+    "Lyse vegger og rødt tak, slik Widerøes fargefoto fra 30. september 1964 viser"
   ],
   "sources": [
-    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)"
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
+    "Skråfoto i farger fra Widerøe, 30. september 1964 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/2f962bf159eb44142364b377c2c9c633): vegger og tak"
   ],
-  "missing": [
-    "Farge, dører og vinduer"
-  ],
+  "missing": ["Dører, vinduer og butikkfronten mot gata er antatt"],
   "basis": "photo",
   "buildings": [
     {
-      "box": [
-        1763.3,
-        3888.2,
-        -1.745,
-        10,
-        12,
-        5.4,
-        8.8
-      ],
+      "box": [1763.3, 3888.2, -1.745, 10, 12, 5.4, 8.8],
       "shape": "gable",
-      "wall": "#d8d4c6",
-      "roof": "#8a4a3c",
+      "wall": "#dcd8ca",
+      "roof": "#a2453f",
       "street": "l1",
       "parts": {
         "boarded": true,
         "fronts": {
           "l1": {
-            "floors": [
-              [
-                3.6,
-                1.5,
-                1.05,
-                4,
-                "plain"
-              ]
-            ],
+            "floors": [[3.6, 1.5, 1.05, 4, "plain"]],
             "shop": {
               "high": 2.75,
               "openings": [
-                [
-                  "W",
-                  0.5,
-                  3.98
-                ],
-                [
-                  "D",
-                  4.43,
-                  5.58
-                ],
-                [
-                  "W",
-                  6.03,
-                  9.5
-                ]
+                ["W", 0.5, 3.98],
+                ["D", 4.43, 5.58],
+                ["W", 6.03, 9.5]
               ],
               "wood": "#4c5a50",
               "goods": "books"
@@ -67,5 +38,10 @@
         "plinth": 0.12
       }
     }
+  ],
+  "replaces": [
+    [1779, 3901],
+    [1771.5, 3909],
+    [1784.5, 3892.5]
   ]
 }

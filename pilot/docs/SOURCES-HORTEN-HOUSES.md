@@ -1,6 +1,6 @@
 # Sources for the houses of Horten, house by house
 
-Notes on HORTEN-650 to 2077, the 1428 cards (1554 buildings) between Keisemark, Rørestrand, Storgata and the harbour.
+Notes on HORTEN-650 to 2078, the 1429 cards (1556 buildings) between Keisemark, Rørestrand, Storgata and the harbour.
 The main streets, Torget and the shops are in [SOURCES-HORTEN.md](SOURCES-HORTEN.md), and Keisemark is in
 [SOURCES-KEISEMARK.md](SOURCES-KEISEMARK.md). Short names: **NB** is the National Library of Norway, **GJ** is
 Gjengangeren, **HFN** is «Horten før og nå».
@@ -8,7 +8,7 @@ Gjengangeren, **HFN** is «Horten før og nå».
 ## What the houses are drawn from
 
 - **Widerøe's oblique colour photos of 1960**, nos. 002392 to 002619 (NB, public domain): walls, roofs, windows,
-  dormers, porches and balconies of 1176 cards, read house by house. The card names the photo.
+  dormers, porches and balconies of 1177 cards, read house by house. The card names the photo.
 - **The date of the photos.** The catalogue says 19 July 1960, but the fruit trees are in bloom, so they are more likely
   from the end of May or from June.
 - **Widerøe's oblique colour photos of 30 September 1964**, nos. 147212 to 147215 (NB): the houses by the harbour, and
@@ -30,8 +30,6 @@ Gjengangeren, **HFN** is «Horten før og nå».
   line or kind. Trees stand where the aerial photo is dark.
 - **Simple houses that were wrong.** Some of the simple houses from before stood double, or stood where the photos show a
   garden. They are taken away with `replaces` on the nearest card.
-- **Three simple houses are left** behind Storgata 2 and 4. In 1960 trees hide the place, and the part of the aerial photo
-  that we have is covered there.
 
 ## Places with a story
 
