@@ -4,7 +4,8 @@
   "facts": [
     "Hvitt hus med beige valmet tak, slik fargefotoet fra 1960 viser",
     "Hus med valmtak ved svingen der Per Deberitz vei tar av",
-    "På fotoet sees en glassveranda"
+    "På fotoet sees en glassveranda",
+    "Frukttrærne i hagen er plassert etter fargefotoet, der mange av dem blomstrer"
   ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
@@ -61,5 +62,19 @@
         ]
       }
     }
-  ]
+  ],
+  "garden": {
+    "trees": [
+      ["birch", 624.1, 2005.5, 9.0],
+      ["appleInBloom", 634.1, 1993.9, 4.5],
+      ["appleInBloom", 645.8, 2007.2, 4.0],
+      ["appleInBloom", 651.3, 2004.7, 4.5]
+    ],
+    "bushes": [
+      ["bush", 655.0, 2000.1, 1.3],
+      ["bush", 640.3, 1990.9, 1.2],
+      ["bush", 643.9, 1993.4, 1.2],
+      ["bush", 646.2, 1996.9, 1.2]
+    ]
+  }
 }
