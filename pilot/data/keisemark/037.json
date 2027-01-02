@@ -1,0 +1,130 @@
+{
+  "id": "KEISEMARK-037",
+  "title": "Festningen på Røreåsen",
+  "facts": [
+    "Et batteri for åtte 10,5 cm kanoner ble planlagt på åsen i 1903. Folk kaller stedet Festningen",
+    "Stillingene ligger i en halvsirkel på kanten av åsen, og åpningene peker inn mot midten. I 1964 var de tomme, med gress på vollene",
+    "Huset inne på plassen kom senere enn batteriet, og det var trolig bolig i 1964"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Lokalhistoriewiki, Horten kommunes historiske turstier: https://lokalhistoriewiki.no/wiki/Horten_kommunes_historiske_turstier",
+    "Horten leksikon: https://hortenleksikon.min-sky.org/artikkel/braarudaas-batteriet-og-falkenstensbatteriet",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Når kanonene ble tatt bort", "Når huset ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Festningsveien 10",
+  "property": "131/125",
+  "buildings": [
+    {
+      "box": [654.4, 3849.8, -0.39, 15.1, 10.6, 3.6, 6.4],
+      "shape": "gable",
+      "wall": "#c9a66a",
+      "roof": "#9a5f4b",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [
+          [-3, 0.4, "brick"],
+          [2, -0.4, "brick"]
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.12, 1.2, 1.1, 1.35],
+          ["F", 0.38, 1.2, 1.1, 1.35],
+          ["F", 0.88, 1.2, 1.1, 1.35],
+          ["D", 0.62, 0.4, 0.95, 2.05, "#8a5a3a"]
+        ],
+        "l-1": [
+          ["F", 0.12, 1.2, 1.1, 1.35],
+          ["F", 0.62, 1.2, 1.1, 1.35]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.1, 1.35],
+          ["F", 0.7, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1.1, 1.35],
+          ["F", 0.72, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [596.5, 3820],
+          [598.6, 3826.2],
+          [604, 3825]
+        ],
+        "stone",
+        1.5
+      ],
+      [
+        [
+          [605.6, 3822],
+          [604.2, 3816.6]
+        ],
+        "stone",
+        1.5
+      ],
+      [
+        [
+          [610.2, 3816],
+          [611.4, 3823],
+          [617, 3822]
+        ],
+        "stone",
+        1.5
+      ],
+      [
+        [
+          [619.6, 3816],
+          [625.4, 3817],
+          [626.6, 3825],
+          [631, 3826.4]
+        ],
+        "stone",
+        1.5
+      ],
+      [
+        [
+          [634, 3821.4],
+          [638.6, 3822.6],
+          [641.4, 3826]
+        ],
+        "stone",
+        1.5
+      ],
+      [
+        [
+          [646, 3832],
+          [652, 3835],
+          [652.6, 3839]
+        ],
+        "stone",
+        1.5
+      ],
+      [
+        [
+          [633.4, 3847.6],
+          [631.6, 3849.4],
+          [629.8, 3847.6],
+          [631.6, 3845.8],
+          [633.4, 3847.6]
+        ],
+        "masonry",
+        0.7
+      ]
+    ]
+  }
+}
