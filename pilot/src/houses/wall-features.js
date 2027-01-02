@@ -88,12 +88,15 @@ export function addFeature(house, face, side, [k, u, Y, W, H, f]) {
     // in a low shed, the door ends below the eaves
     const room = isOutbuilding && face == 'l' ? Math.max(1.2, house.eaves - Y - 0.16) : 2.05;
     H = H || Math.min(2.05, room);
-    const c = paint(f ?? doorColours[hash % 5]);
+    const colour = f ?? doorColours[hash % 5];
+    const c = paint(colour);
     part(W + 0.24, H + 0.12, 0.06, frameMat, 0, Y, 0.03);
     part(W, H, 0.05, c, 0, Y, 0.05);
     if (!isOutbuilding) {
       part(W * 0.62, H * 0.3, 0.04, windowMaterial(), 0, Y + H * 0.58, 0.062);
-      part(W * 0.62, H * 0.32, 0.02, paint('#2f2a26'), 0, Y + H * 0.14, 0.075);
+      // the panel below the glass lies in the shade of its frame
+      const shade = `#${new THREE.Color(colour).multiplyScalar(0.72).getHexString()}`;
+      part(W * 0.62, H * 0.32, 0.02, paint(shade), 0, Y + H * 0.14, 0.075);
       if (Y < 2) {
         // under low eaves there is no room for a canopy
         const isUnderEaves = face == 'l' && Y + H + 0.33 > house.eaves - house.overhang * house.slope;
