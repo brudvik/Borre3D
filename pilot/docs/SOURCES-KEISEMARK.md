@@ -62,7 +62,7 @@ the school. A tall house leans outwards in the aerial photo of 1964, so the bloc
 - **Two barracks at Sølvkronen** were to be torn down in 1958 (GJ 13 September 1958). They are not in the photo of 1964.
 - **Street names**: Tomtegata and Seljestien got theirs in May 1959 (GJ 22 May 1959). Cards use the address of today.
 
-## The houses after the colour photos (KEISEMARK-058 to 913)
+## The houses after the colour photos (KEISEMARK-058 to 954)
 
 - **Walls, roofs, windows, dormers, porches and balconies** are read house by house from Widerøe's oblique colour photos
   of 1960, nos. 002392 to 002619 (National Library of Norway, public domain). The card names the photo.
