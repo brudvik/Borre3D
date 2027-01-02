@@ -1,0 +1,174 @@
+{
+  "id": "NYKIRKE-143",
+  "title": "Tveitan, den nordre gården",
+  "facts": [
+    "Låven med lyst tak ligger på vestsiden av veien. Et uthus og det hvite våningshuset med stor kvist ligger på østsiden, på kanten ned mot fjorden",
+    "Rekken av unge frukttrær på åkeren nord for låven var nyplantet i 1955"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 26. juni 1955 (Nasjonalbiblioteket, falt i det fri), nr. 085022-A",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står"
+  ],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når huset ble bygd",
+    "Veggene som ikke sees på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "buildings": [
+    {
+      "box": [-4072.5, 6297.5, -1.35, 23, 14, 4.6, 9],
+      "shape": "gable",
+      "wall": "#7b3a36",
+      "roof": "#b8b0a3",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.37, 0.1, 3.2, 3.2, "#6c2b2e"],
+          ["L", 0.74, 0.1, 2.8, 2.9, "#6c2b2e"]
+        ],
+        "l-1": [
+          ["L", 0.45, 0.1, 3.2, 3.2, "#6c2b2e"],
+          ["k", 0.1, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.2, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.85, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ],
+        "g1": [
+          ["k", 0.5, 6.4, 0.8, 1, "#e6e2d6"],
+          ["L", 0.5, 0.1, 2.8, 2.9, "#6c2b2e"]
+        ],
+        "g-1": [
+          ["k", 0.5, 6.4, 0.8, 1, "#e6e2d6"],
+          ["k", 0.25, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.75, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ]
+      }
+    },
+    {
+      "box": [-4046, 6288, 0.1, 14, 8, 3.4, 7],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#a39888",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [
+          [-2.5, 0, "brick"],
+          [2, 0, "brick"]
+        ],
+        "wings": [
+          {
+            "from": -0.4,
+            "to": 4,
+            "out": 1.2,
+            "eave": 3.4,
+            "ridge": 6.8,
+            "features": [
+              ["F", 0.3, 1.2, 1, 1.4],
+              ["F", 0.7, 1.2, 1, 1.4],
+              ["F", 0.5, 4, 1.15, 1.25]
+            ]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.12, 1.2, 1, 1.3],
+          ["F", 0.62, 1.2, 1, 1.3],
+          ["F", 0.88, 1.2, 1, 1.3],
+          ["D", 0.38, 0.4, 0.95, 2.05, "#8a5a3a"]
+        ],
+        "l-1": [
+          ["F", 0.12, 1.2, 1, 1.3],
+          ["F", 0.62, 1.2, 1, 1.3]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1, 1.3],
+          ["F", 0.7, 1.2, 1, 1.3],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1, 1.3],
+          ["F", 0.72, 1.2, 1, 1.3],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-4045, 6305.7, 0.11, 11.5, 7.4, 2.9, 5.2],
+      "shape": "gable",
+      "wall": "#7b3a36",
+      "roof": "#a39888",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.35, 0.05, 2.3, 2.1, "#6c2b2e"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-4057, 6314, 1.4, 6, 4.6, 2.3, 3.4],
+      "shape": "gable",
+      "wall": "#857a6c",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.68, 0.05, 1, 2.05, "#5f554c"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-4026, 6318.5, 0.3, 7.4, 4.6, 2.3, 3.5],
+      "shape": "gable",
+      "wall": "#857a6c",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.51, 0.05, 1, 2.05, "#5f554c"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ]
+}
