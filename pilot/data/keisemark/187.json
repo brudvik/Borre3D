@@ -1,0 +1,112 @@
+{
+  "id": "KEISEMARK-187",
+  "title": "Falkenstensveien 11, lysegult hus",
+  "facts": [
+    "To etasjes lysegult hus med rødt valmet tak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,2 x 10,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002409: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest, sørvest og sørøst sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Falkenstensveien 11",
+  "property": "130/34",
+  "buildings": [
+    {
+      "box": [602.9, 4606.1, 0.396, 10.2, 10.0, 5.6, 8.8],
+      "shape": "hip",
+      "wall": "#e6d79c",
+      "roof": "#9c4f42",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.9,
+        "boarded": true,
+        "wallKind": 2,
+        "lower": {
+          "to": 3.15,
+          "colour": "#8c3a33",
+          "kind": 2
+        }
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.75, 1.05, 1.35],
+          ["T", 0.5, 1.75, 1.05, 1.35],
+          ["T", 0.83, 1.75, 1.05, 1.35],
+          ["T", 0.17, 4.1, 1.05, 1.35],
+          ["T", 0.5, 4.1, 1.05, 1.35],
+          ["T", 0.83, 4.1, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.75, 1.05, 1.35],
+          ["T", 0.5, 1.75, 1.05, 1.35],
+          ["T", 0.83, 1.75, 1.05, 1.35],
+          ["T", 0.17, 4.1, 1.05, 1.35],
+          ["T", 0.5, 4.1, 1.05, 1.35],
+          ["T", 0.83, 4.1, 1.05, 1.35],
+          ["D", 0.67, 0.8, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.75, 1.05, 1.35],
+          ["T", 0.72, 1.75, 1.05, 1.35],
+          ["T", 0.28, 4.1, 1.05, 1.35],
+          ["T", 0.72, 4.1, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.75, 1.05, 1.35],
+          ["T", 0.72, 1.75, 1.05, 1.35],
+          ["T", 0.28, 4.1, 1.05, 1.35],
+          ["T", 0.72, 4.1, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [594.5, 4618.5],
+          [600.9, 4617.6]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [602.9, 4617.3],
+          [614.3, 4615.7]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 601.2, 4615.4, 3.5],
+      ["fruit", 614.2, 4613.4, 3.3],
+      ["fruit", 592.2, 4613.4, 4.2],
+      ["broadleaf", 622.2, 4609.4, 5.2]
+    ],
+    "bushes": [
+      ["bush", 591.2, 4617.4, 1.8],
+      ["bush", 595.2, 4611.4, 1.4],
+      ["bush", 613.2, 4607.4, 1.4]
+    ]
+  },
+  "replaces": [
+    [604.1, 4605.3],
+    [630.7, 4603.1]
+  ]
+}
