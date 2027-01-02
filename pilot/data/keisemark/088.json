@@ -1,0 +1,74 @@
+{
+  "id": "KEISEMARK-088",
+  "title": "Apenesbakken 36, nytt hus",
+  "from": "1964-05-18",
+  "facts": [
+    "Da Widerøe fotograferte i juli 1960, var det ikke noe hus her. I flyfotoet fra 18. mai 1964 står huset ferdig",
+    "Målt i flyfotoet fra 1964 er huset omtrent 14,8 x 8,5 m, og dagens laserhøyder gir et møne 4,4 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002395: tomta før huset kom",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Akkurat når huset ble bygd. Datoen på kortet er dagen for flyfotoet, som er det første som viser det",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Apenesbakken 36",
+  "property": "131/99",
+  "buildings": [
+    {
+      "box": [197.0, 4877.8, 1.571, 14.8, 8.5, 3.31, 4.43],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#7a6a5a",
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.12, 1.4, 1.35, 1.15],
+          ["F", 0.38, 1.4, 1.35, 1.15],
+          ["F", 0.62, 1.4, 1.35, 1.15],
+          ["F", 0.88, 1.4, 1.35, 1.15]
+        ],
+        "l-1": [
+          ["F", 0.12, 1.4, 1.35, 1.15],
+          ["F", 0.38, 1.4, 1.35, 1.15],
+          ["F", 0.62, 1.4, 1.35, 1.15],
+          ["F", 0.88, 1.4, 1.35, 1.15],
+          ["D", 0.5, 0.45, 0.95, 2.05]
+        ],
+        "g1": [
+          ["F", 0.28, 1.4, 1.35, 1.15],
+          ["F", 0.72, 1.4, 1.35, 1.15]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.4, 1.35, 1.15],
+          ["F", 0.72, 1.4, 1.35, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 188.3, 4884.1, 3.1],
+      ["appleInBloom", 195.3, 4888.1, 4.3],
+      ["appleInBloom", 204.3, 4874.1, 3.2],
+      ["fruit", 214.3, 4869.1, 3.4],
+      ["fruit", 212.3, 4872.1, 4.4],
+      ["appleInBloom", 210.3, 4882.1, 3.6]
+    ],
+    "bushes": [["bush", 211.3, 4892.1, 1.2]]
+  }
+}
