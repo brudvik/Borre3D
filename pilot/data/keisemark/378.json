@@ -1,0 +1,103 @@
+{
+  "id": "KEISEMARK-378",
+  "title": "Mellom Keisemark 28, lysegult hus",
+  "facts": [
+    "To etasjes lysegult hus med oransje saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees utbygg med altan på taket",
+    "Målt i flyfotoet fra 1964 er huset omtrent 16,2 x 8,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002398: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Mellom Keisemark 28",
+  "property": "129/226",
+  "buildings": [
+    {
+      "box": [889.5, 4448.3, 0.829, 16.2, 8.0, 5.6, 8.96],
+      "shape": "gable",
+      "wall": "#e6d79c",
+      "roof": "#b0664a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "annexes": [
+          {
+            "face": "g",
+            "from": 0.5,
+            "to": 3.5,
+            "out": 2.5,
+            "high": 3.85,
+            "low": 3.85,
+            "roof": "deck",
+            "features": [["T", 0.5, 1.9, 1.1, 1.3]]
+          },
+          {
+            "face": "l",
+            "from": -8.07,
+            "to": 1.68,
+            "out": 4.37,
+            "high": 6.58,
+            "low": 3.61,
+            "roof": "gable",
+            "features": [
+              ["T", 0.27, 1.95, 1.05, 1.25],
+              ["T", 0.73, 1.95, 1.05, 1.25]
+            ],
+            "back": true
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.5, 4.2, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.88, 1.95, 1.05, 1.35],
+          ["T", 0.88, 4.2, 1.05, 1.35]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.5, 4.2, 1.05, 1.35],
+          ["D", 0.75, 3.95, 0.85, 2.0]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.2, 1.05, 1.35],
+          ["T", 0.72, 4.2, 1.05, 1.35],
+          ["T", 0.5, 6.3, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 886.8, 4461.6, 4.3],
+      ["fruit", 897.8, 4460.6, 4.1],
+      ["appleInBloom", 906.8, 4457.6, 3.4]
+    ],
+    "bushes": [
+      ["bush", 899.8, 4444.6, 1.8],
+      ["bush", 880.8, 4455.6, 1.3],
+      ["bush", 894.8, 4442.6, 1.6],
+      ["bush", 904.8, 4454.6, 1.4]
+    ]
+  },
+  "replaces": [[888.7, 4450.4]]
+}
