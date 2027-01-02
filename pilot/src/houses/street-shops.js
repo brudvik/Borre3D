@@ -26,6 +26,9 @@ const AWNING = { out: 1.35, fall: 0.75 };
 /** Signs by text and colours, so that two sides of a house share one. */
 const signs = new Map();
 
+/** How high the picture of a board is, in pixels. */
+const SIGN_HIGH = 128;
+
 /** How high a string course is, and how much further out a board must hang to clear it, in metres. */
 const BAND = { high: 0.28, out: 0.08 };
 
@@ -200,24 +203,38 @@ export function drawAwning({ house, point }, [from, to, high, ...rest]) {
  *
  * @param {Object} board - from drawingBoard
  * @param {Array} sign - text, from, to, the height of its lower edge, how high it is, the colour of the board or null,
- *   colour of the letters, and the font of loose letters
+ *   colour of the letters, the font of loose letters, and for a sign on a canopy, how
+ *   many metres in front of the wall it stands
  * @param {number[]} [bands] - heights of the string courses of the wall. A board that crosses one hangs outside it
  */
-export function hangShopSign(board, [text, from, to, low, high, background, letters, font], bands = []) {
-  if (!background) return hangLetters(board, [text, from, to, low, high, letters, font]);
+export function hangShopSign(
+  board,
+  [text, from, to, low, high, background, letters, font, forward = 0],
+  bands = [],
+) {
+  if (!background)
+    return hangLetters(board, [text, from, to, low, high, letters, font ?? undefined], forward || undefined);
   const { house, box, point, turn } = board;
   const key = [text, background, letters].join('|');
   if (!signs.has(key)) {
-    const wide = Math.min(1024, Math.round(((to - from) / high) * 96));
+    const wide = Math.min(1536, Math.round(((to - from) / high) * SIGN_HIGH));
     signs.set(
       key,
       standardMaterial({
-        map: signTexture(text, background, letters, wide, 96, '600 62px Georgia,serif', letters),
+        map: signTexture(text, background, letters, wide, SIGN_HIGH, '700 92px Georgia,serif', letters),
       }),
     );
   }
-  const out = bands.some((band) => band < low + high && band + BAND.high > low) ? BAND.out : 0;
-  box(from, to, low, low + high, 0.08 + out, paint(background), 0.12 + out / 2);
+  const out = bands.some((band) => band < low + high && band + BAND.high > low) ? BAND.out : forward;
+  box(
+    from,
+    to,
+    low,
+    low + high,
+    forward ? 0.08 : 0.08 + out,
+    paint(background),
+    forward ? 0.12 + out : 0.12 + out / 2,
+  );
   const [X, Y, Z] = point((from + to) / 2, low + high / 2, 0.165 + out);
   house.build.add(new THREE.PlaneGeometry(to - from, high), signs.get(key), X, Y, Z, 0, turn, 0);
 }

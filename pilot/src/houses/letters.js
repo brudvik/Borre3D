@@ -25,7 +25,7 @@ const made = new Map();
  * @param {number} shape - width divided by height
  */
 function wordMaterial(text, colour, font, shape) {
-  const wide = Math.max(64, Math.min(1024, Math.round(LETTER_HIGH * shape)));
+  const wide = Math.max(64, Math.min(2048, Math.round(LETTER_HIGH * shape)));
   const key = [text, colour, font, wide].join('|');
   if (!made.has(key)) {
     const map = canvasTexture(wide, LETTER_HIGH, (c) => {
@@ -36,12 +36,13 @@ function wordMaterial(text, colour, font, shape) {
       const stretch = (wide * 0.97) / c.measureText(text).width;
       c.setTransform(stretch, 0, 0, 1, wide / 2, LETTER_HIGH * 0.53);
       // a dark edge, since the letters stand out from the wall and cast a shadow
-      c.strokeStyle = 'rgba(38,36,34,.85)';
-      c.lineWidth = 5;
-      c.strokeText(text, 2, 2);
+      c.strokeStyle = 'rgba(38,36,34,.9)';
+      c.lineWidth = 8;
+      c.lineJoin = 'round';
+      c.strokeText(text, 1, 1);
       c.fillText(text, 0, 0);
     });
-    made.set(key, standardMaterial({ map, transparent: true, alphaTest: 0.4, side: 2, roughness: 0.5 }));
+    made.set(key, standardMaterial({ map, transparent: true, alphaTest: 0.4, side: 2, roughness: 0.95 }));
   }
   return made.get(key);
 }
