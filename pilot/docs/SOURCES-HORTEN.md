@@ -41,6 +41,8 @@ No picture from the films is in the model or the repository.
   (002496 – 002551, 002615 – 002617, NB, public domain) show a pale, broad pavement along the west side and a narrow one
   along the other. Borreveien had setts, see [SOURCES-GROUND.md](SOURCES-GROUND.md). That both had kerbs is assumed, and so is the gravel in most side streets.
 - The cars on Torget stand where cars stood in the photo of 1964. Kinds and colours are assumed.
+- The south end of Torget (the low rail, the lamp, the shrubs, two of the trees and the netting across the street) is from two
+  photos by Johan Brun, winter 1961, as shown by «Horten før og nå». The camera was found from the bank and the cinema.
 
 ## Houses with sources of their own
 
