@@ -1,0 +1,85 @@
+{
+  "id": "KEISEMARK-731",
+  "title": "Vestre Braarudgate 30B, hvitt hus",
+  "facts": [
+    "Hvitt hus med lysegrått saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,8 x 7,5 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002433: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Vestre Braarudgate 30B",
+  "property": "129/123",
+  "buildings": [
+    {
+      "box": [1247.9, 4029.8, -0.742, 10.8, 7.5, 3.4, 6.55],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#b9b8b0",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.73,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.58, 1.05, 1.35],
+          ["T", 0.5, 1.58, 1.05, 1.35],
+          ["T", 0.83, 1.58, 1.05, 1.35],
+          ["D", 0.67, 0.63, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["T", 0.1, 1.58, 1.05, 1.35],
+          ["T", 0.3, 1.58, 1.05, 1.35],
+          ["T", 0.5, 1.58, 1.05, 1.35],
+          ["T", 0.7, 1.58, 1.05, 1.35],
+          ["T", 0.9, 1.58, 1.05, 1.35]
+        ],
+        "g1": [
+          ["T", 0.5, 1.58, 1.05, 1.35],
+          ["T", 0.5, 3.98, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.58, 1.05, 1.35],
+          ["T", 0.72, 1.58, 1.05, 1.35],
+          ["T", 0.5, 3.98, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1259.4, 4026.8],
+          [1250.7, 4035.1]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [1249.2, 4036.4],
+          [1246.0, 4039.5]
+        ],
+        "pickets",
+        0.9
+      ]
+    ]
+  },
+  "replaces": [[1247.4, 4029.1]]
+}
