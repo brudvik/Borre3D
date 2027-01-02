@@ -91,6 +91,7 @@ function describe(record, parts, drawn) {
     isLean, // one slope, highest at the wall l1
     halfHip: parts.halfHip,
     cut: parts.cut,
+    holes: parts.holes,
     isOutbuilding,
     // nobody has curtains and potted plants in a barn or a factory
     isBare: record.isBare ?? isOutbuilding,

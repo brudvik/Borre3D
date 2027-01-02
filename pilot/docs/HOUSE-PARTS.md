@@ -27,7 +27,7 @@ The last three may be left out.
 | `G2`          | double doors in the door colour                                                                       |
 | `X`           | hatch or panel in the given colour                                                                    |
 | `O`           | dark opening                                                                                          |
-| `A`, `R`      | balcony with railing (the colour `iron`: dark, and without posts), balcony with a boarded front   |
+| `A`, `R`      | balcony with railing (the colour `iron`: dark, and without posts), balcony with a boarded front       |
 | `W`           | terrace with steps and a parasol                                                                      |
 
 ## house-parts.json
@@ -59,6 +59,10 @@ opposite side).
 - `finials`: the height of the spires on the gables of the house and its wings
 - `wallColour`, `gableColour`, `plinth` and `plinthColour` replace the ordinary colours and height
 - `wallKind` and `roofKind`: the surface, as `kind` in `src/core/materials.js`: a roof of corrugated sheets is 1
+
+- `holes`: holes in the walls of a house with a cut corner, for a room that one can enter: for each wall, and for the
+  corner `c`, a list of `[from, to, low, high]`, counted from the left as seen from outside. A file of its own then tells
+  what stops the visitor
 
 A building with `isBare` has no curtains or flowers in its windows, and is used for factories and halls. A hall with
 `walkIn` can be entered from the yard: the gravel goes on under it, so that no grass grows through the floor.

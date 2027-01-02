@@ -13,6 +13,10 @@ const LOW_FLOORS = [
   ['HORTEN-644', 0, -5.1, 2.6, 1.15],
   // the public toilets with the two yards in front
   ['HORTEN-056', 0, -1.1, 6.6, 3.6],
+  // the shop of Alfred Berg
+  ['HORTEN-033', -3.9, 0.3, 4.2, 4.4],
+  // the pavement along the side of his house
+  ['HORTEN-033', -9, -1.6, 0.9, 5.6],
 ];
 
 /**

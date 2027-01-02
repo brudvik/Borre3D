@@ -61,7 +61,8 @@ export function buildTown() {
       tile.x += x;
       tile.y += y;
       if (building.drawn) continue;
-      obstacles.push([x, y, angle, length / 2 + 0.35, width / 2 + 0.35]);
+      // a house with holes has a room to enter, and its own file tells what stops the visitor
+      if (!building.parts?.holes) obstacles.push([x, y, angle, length / 2 + 0.35, width / 2 + 0.35]);
       buildHouse(
         {
           ...building,

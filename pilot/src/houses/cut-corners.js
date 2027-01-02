@@ -35,6 +35,52 @@ function cutOutline({ length, halfWidth, cut: [end, side, by] }, out = 0) {
 }
 
 /**
+ * A wall with holes for the windows and doors of a room that one can enter.
+ *
+ * @param {Object} house - measurements and materials of the house
+ * @param {number[]} start - X and Z of one end
+ * @param {number[]} finish - X and Z of the other end
+ * @param {number[][]} holes - from, to, lower and upper edge, counted from the start
+ */
+function raiseWallWithHoles({ build, eaves, wallMat }, start, finish, holes) {
+  const long = Math.hypot(finish[0] - start[0], finish[1] - start[1]);
+  const at = (u) => start.map((value, i) => value + ((finish[i] - value) * u) / long);
+  const piece = (from, to, low, high) => {
+    if (to - from < 0.01 || high - low < 0.01) return;
+    const [[X, Z], [U, W]] = [at(from), at(to)];
+    build.face(wallMat, [X, low, Z], [U, low, W], [U, high, W], [X, high, Z]);
+  };
+  let reached = 0;
+  for (const [from, to, low, high] of holes) {
+    piece(reached, from, 0, eaves);
+    piece(from, to, 0, low);
+    piece(from, to, high, eaves);
+    reached = to;
+  }
+  piece(reached, long, 0, eaves);
+}
+
+/**
+ * The holes in the wall from one corner of the outline to the next, counted from the first corner. In the file they are
+ * counted from the left, as one sees the wall from outside. The outline goes from right to left.
+ *
+ * @param {Object} house - measurements and materials of the house
+ * @param {number[]} start - X and Z of the right end
+ * @param {number[]} finish - X and Z of the left end
+ */
+function holesIn({ holes = {}, length, width }, [X, Z], [U, W]) {
+  const isAcross = Math.abs(X - U) < 0.01;
+  const isCut = !isAcross && Math.abs(Z - W) > 0.01;
+  const key = isCut ? 'c' : isAcross ? `g${Math.sign(X)}` : `l${Math.sign(Z)}`;
+  const right = isCut
+    ? Math.hypot(X - U, Z - W)
+    : isAcross
+      ? width / 2 - Math.sign(X) * Z
+      : length / 2 + Math.sign(Z) * X;
+  return (holes[key] ?? []).map(([from, to, low, high]) => [right - to, right - from, low, high]).reverse();
+}
+
+/**
  * Walls and foundation, up to the eaves.
  *
  * @param {Object} house - measurements and materials of the house
@@ -45,7 +91,9 @@ export function addCutWalls(house) {
   for (const [i, [X, Z]] of walls.entries()) {
     const next = (i + 1) % walls.length;
     const [U, W] = walls[next];
-    build.face(wallMat, [X, 0, Z], [U, 0, W], [U, eaves, W], [X, eaves, Z]);
+    const holes = holesIn(house, [X, Z], [U, W]);
+    if (holes.length) raiseWallWithHoles(house, [X, Z], [U, W], holes);
+    else build.face(wallMat, [X, 0, Z], [U, 0, W], [U, eaves, W], [X, eaves, Z]);
     const [[A, B], [C, D]] = [foot[i], foot[next]];
     build.face(plinthMat, [A, plinth, B], [C, plinth, D], [C, -deep, D], [A, -deep, B]);
     build.face(plinthMat, [X, plinth, Z], [U, plinth, W], [C, plinth, D], [A, plinth, B]);

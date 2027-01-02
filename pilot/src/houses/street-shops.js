@@ -116,8 +116,8 @@ export function fitShopGlass({ house, point, turn }, [from, to, low, high], good
 
 /**
  * The openings of a shop: `W` a shop window, `D` a door with glass, `G` a gateway, `P` a pair of large doors
- * as in a garage, and `w` an ordinary window. `floor` is how high the shop's floor lies above that of the house, and
- * then the steps go down along the wall.
+ * as in a garage, and `w` an ordinary window. After the measures of a door, its colour can follow. `floor` is how high
+ * the shop's floor lies above that of the house, and then the steps go down along the wall.
  *
  * @param {Object} board - from drawingBoard
  * @param {Object} shop - from the file
@@ -141,7 +141,13 @@ export function drawShop(board, { high = 3, floor = 0, openings, wood = '#3f4a3f
       drawLargeDoors(board, from, to, high, timber);
       continue;
     }
-    box(from - 0.12, to + 0.12, kind == 'D' ? 0 : sill - 0.3, high, 0.08, timber, 0.04);
+    if (house.holes && kind == 'W') {
+      // one can look out between the boards
+      box(from - 0.12, to + 0.12, sill - 0.3, sill, 0.08, timber, 0.04);
+      box(from - 0.12, to + 0.12, high - 0.12, high, 0.08, timber, 0.04);
+      for (const edge of [from - 0.06, to + 0.06])
+        box(edge - 0.06, edge + 0.06, sill, high, 0.08, timber, 0.04);
+    } else box(from - 0.12, to + 0.12, kind == 'D' ? 0 : sill - 0.3, high, 0.08, timber, 0.04);
     if (kind == 'W') {
       fitShopGlass(board, [from, to, sill, high - 0.12], stock);
       box(from, to, high - 0.75, high - 0.69, 0.05, timber, 0.09);
@@ -149,7 +155,8 @@ export function drawShop(board, { high = 3, floor = 0, openings, wood = '#3f4a3f
         box((from + to) / 2 - 0.04, (from + to) / 2 + 0.04, sill, high - 0.12, 0.05, timber, 0.09);
       box(from - 0.15, to + 0.15, sill - 0.36, sill - 0.26, 0.2, STEP_STONE, 0.1);
     } else {
-      box(from, to, 0.1, high - 0.7, 0.05, SHOP_DOOR, 0.07);
+      const leaf = typeof sill == 'string' ? paint(sill, { roughness: 0.5 }) : SHOP_DOOR;
+      box(from, to, 0.1, high - 0.7, 0.05, leaf, 0.07);
       box(from + 0.16, to - 0.16, 0.85, high - 0.85, 0.04, DOOR_GLASS, 0.09);
       box(from, to, high - 0.6, high - 0.12, 0.05, DOOR_GLASS, 0.07);
       (floor ? drawSideSteps : drawSteps)(board, from, to);
