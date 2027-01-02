@@ -1,0 +1,141 @@
+{
+  "id": "KEISEMARK-617",
+  "title": "Sølvkroneveien 6, kremhvitt hus",
+  "facts": [
+    "To etasjes kremhvitt hus med brunt saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees takopplett og utbygg",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,5 x 9,2 m",
+    "Ved siden av sto et uthus eller en garasje"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002396: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Hekken mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Sølvkroneveien 6",
+  "property": "130/26",
+  "buildings": [
+    {
+      "box": [636.7, 4826.8, -0.257, 10.5, 9.2, 4.2, 8.4],
+      "shape": "gable",
+      "wall": "#e6dfc8",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.09,
+        "dormers": [
+          {
+            "at": 0.0,
+            "width": 3.0,
+            "sill": 4.5,
+            "eave": 5.85,
+            "ridge": 6.15,
+            "shape": "lean",
+            "features": [["T", 0.5, 4.62, 1.3, 1.0]],
+            "back": true
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2,
+        "annexes": [
+          {
+            "face": "g",
+            "from": -6.13,
+            "to": 1.12,
+            "out": 3.27,
+            "high": 4.16,
+            "low": 2.4,
+            "roof": "gable",
+            "features": [],
+            "back": true
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.94, 1.05, 1.35],
+          ["T", 0.83, 1.94, 1.05, 1.35],
+          ["T", 0.17, 2.8, 1.05, 1.35],
+          ["T", 0.83, 2.8, 1.05, 1.35],
+          ["D", 0.5, 0.99, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.94, 1.05, 1.35],
+          ["T", 0.72, 1.94, 1.05, 1.35]
+        ],
+        "g1": [
+          ["T", 0.28, 1.94, 1.05, 1.35],
+          ["T", 0.72, 1.94, 1.05, 1.35],
+          ["T", 0.5, 3.5, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.72, 1.94, 1.05, 1.35],
+          ["T", 0.72, 3.5, 1.05, 1.35],
+          ["T", 0.28, 4.81, 0.95, 1.15],
+          ["T", 0.72, 4.81, 0.95, 1.15]
+        ]
+      }
+    },
+    {
+      "box": [626.3, 4815.9, -0.237, 6.0, 5.0, 3.2, 5.5],
+      "shape": "gable",
+      "wall": "#b9803f",
+      "roof": "#54464a",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [["L", 0.5, 0.05, 2.3, 2.0]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [629.4, 4840.0],
+          [641.1, 4837.1]
+        ],
+        1.1,
+        0.7
+      ],
+      [
+        [
+          [644.5, 4836.3],
+          [649.3, 4835.1]
+        ],
+        1.1,
+        0.7
+      ]
+    ],
+    "trees": [
+      ["broadleaf", 635.0, 4846.1, 5.5],
+      ["fruit", 655.0, 4826.1, 4.2],
+      ["appleInBloom", 647.0, 4831.1, 3.8],
+      ["appleInBloom", 656.0, 4821.1, 4.2],
+      ["fruit", 648.0, 4822.1, 3.0],
+      ["appleInBloom", 654.0, 4830.1, 4.0]
+    ],
+    "bushes": [["bush", 629.0, 4832.1, 1.2]]
+  },
+  "replaces": [[635.1, 4827.7]]
+}
