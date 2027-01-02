@@ -36,6 +36,9 @@ public domain. HL is [Hortenleksikon](https://hortenleksikon.min-sky.org), CC BY
   rivningsarbeider» (GJ 11 May 1964, p. 3).
 - **W 147215** is from 30 September 1964 and shows the sides to the west and the south. The windows to the street can be
   counted in the aerial photo of 18 May 1964: five, one, three, three and one.
+- **The wooden school:** the windows, the steps and the doors to the north and the west are measured in an old photo from
+  the yard (`research/06_gamle_bilder`, no year, after 1970, photographer unknown). «Drikkende gutt» (HORTEN-483) was
+  placed from the same photo. The gable to the south is assumed to be like the one to the north.
 - **The heights** are from the shadows: 0.65 m west and 0.95 m north for each metre.
 - **The gravel** in the yard is in `lystlunden.json` and `horten-town.json`. Only the two masks were written anew.
 

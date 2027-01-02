@@ -3,7 +3,7 @@
  * and balconies, with shops below. The files in `data/horten` tell what each front has.
  */
 import { paint } from '../core/materials.js';
-import { windowMaterial } from '../core/window-glass.js';
+import { outhouseGlass, windowMaterial } from '../core/window-glass.js';
 import { drawTownWindow, drawingBoard } from './front-board.js';
 import { raiseRoofLetters } from './letters.js';
 import { raiseStairTower } from './stair-tower.js';
@@ -111,11 +111,11 @@ function raiseRoundDormer(house, key, [at, wide, low, high], frame) {
  * @param {string} key - `l1`, `l-1`, `g1` or `g-1`
  * @param {Object} front - `floors` with rows of windows `[sill, height, width, how many or places, style]`, `shop`,
  *   `awnings`, `signs`, `balconies`, `bands` with heights of string courses, `cornice`, `quoins`, `pilasters` with
- *   places, `crown`, `roundDormers`, and `frame`, the colour of the frames. `base` is another surface at the foot of
- *   the wall: how high, colour and kind. `canopies` are `[from, to, low, out, colour]`, and `roofSigns` are letters
- *   on the roof, as in letters.js. `panels` are coloured plates `[from, to, low, high, colour]`,
- *   and `tower` a round stair tower, as in stair-tower.js. With `hasFeatures`, the windows and doors that the file
- *   lists for the wall are drawn as well
+ *   places, `crown`, `roundDormers`, and `frame`, the colour of the frames. `base` is another surface at the foot
+ *   of the wall: how high, colour and kind. `canopies` are `[from, to, low, out, colour]`, and `roofSigns` are
+ *   letters on the roof, as in letters.js. `panels` are coloured plates `[from, to, low, high, colour]`, and
+ *   `tower` a round stair tower, as in stair-tower.js. With `isBare` there are no curtains. With `hasFeatures`, the
+ *   windows and doors that the file lists for the wall are drawn as well
  */
 export function addStreetFront(house, key, front) {
   const board = drawingBoard(house, key);
@@ -127,7 +127,8 @@ export function addStreetFront(house, key, front) {
     const middles = Array.isArray(places)
       ? places
       : Array.from({ length: places }, (_, i) => ((i + 0.5) * long) / places);
-    for (const at of middles) drawTownWindow(board, [at, sill, wide, high], style, frame);
+    const glass = front.isBare ? outhouseGlass() : undefined;
+    for (const at of middles) drawTownWindow(board, [at, sill, wide, high], style, frame, glass);
   }
   if (front.base) {
     const [high, colour, kind = 5] = front.base;

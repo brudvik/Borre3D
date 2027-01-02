@@ -21,10 +21,11 @@
     "Gjengangeren 13. mai 1959, s. 3, «Tirsdagsrunde», og 14. november 1964, s. 1, om skolegenserne (nb.no)",
     "Hortenleksikon: «Drikkende gutt» (Jan Ingar Hansen, CC BY-SA 4.0, https://hortenleksikon.min-sky.org/artikkel/drikkende-gutt)",
     "Lokalhistoriewiki: «Per Palle Storm» (https://lokalhistoriewiki.no/wiki/Per_Palle_Storm)",
-    "Loddrette flyfoto 18. mai 1964 og 1986 (norgeibilder.no): plassen"
+    "Loddrette flyfoto 18. mai 1964 og 1986 (norgeibilder.no): plassen",
+    "Foto av trebygningen fra skolegården, trykt bilde uten år, tatt etter 1970. Ukjent fotograf. Brukt til å måle plassen"
   ],
   "missing": [
-    "Plassen kan være en meter eller to feil. Avisen sier at den sto mellom trebygningen og den nye skolen. I flyfotoet fra 1986 er det en lys firkant med skygge der, men i 1964 lå stedet i skyggen av trebygningen",
+    "Plassen er målt i et bilde fra 1970-årene, og kan være en meter feil. Om den sto akkurat der i 1964 vet vi ikke",
     "At gutten så mot vest, er regnet ut fra trærne bak ham på bildet i avisen",
     "Baksiden av figuren. Bildene er tatt forfra og fra venstre side",
     "Om det sto noe skrevet på steinen. Den nederste delen er ikke med på bildet"
@@ -32,7 +33,7 @@
   "basis": "photo",
   "buildings": [
     {
-      "box": [1745.1, 3990.6, -1.5708, 1.02, 1.02, 0.9, 1],
+      "box": [1746.2, 3988.6, -1.5708, 1.02, 1.02, 0.9, 1],
       "base": 5.97,
       "shape": "flat",
       "wall": "#c2bcae",

@@ -59,14 +59,21 @@ export function drawingBoard(house, key) {
  * @param {number[]} hole - middle, sill, width and height in metres
  * @param {string} style - how the frame is made
  * @param {THREE.Material} frame - colour of the frame
+ * @param {THREE.Material} [glass] - another kind of glass than in a home
  */
-export function drawTownWindow({ house, box, point }, [at, sill, wide, high], style, frame) {
+export function drawTownWindow(
+  { house, box, point },
+  [at, sill, wide, high],
+  style,
+  frame,
+  glass = windowMaterial(),
+) {
   const { frameMat, build } = house;
   const [a, b, top] = [at - wide / 2, at + wide / 2, sill + high];
   if (style == 'pane' || style == 'sliding') {
     box(a - 0.05, b + 0.05, sill - 0.05, top + 0.05, 0.05, frame, 0.01);
     box(a - 0.08, b + 0.08, sill - 0.1, sill - 0.05, 0.12, frame, 0.05);
-    box(a + 0.03, b - 0.03, sill + 0.03, top - 0.03, 0.05, windowMaterial(), 0.02);
+    box(a + 0.03, b - 0.03, sill + 0.03, top - 0.03, 0.05, glass, 0.02);
     if (style == 'sliding') {
       const bar = a + wide * 0.7;
       box(bar - 0.04, bar + 0.04, sill, top, 0.04, frame, 0.05);
@@ -93,7 +100,7 @@ export function drawTownWindow({ house, box, point }, [at, sill, wide, high], st
       const half = (wide / 2 + 0.17) * Math.sqrt(1 - ((i + 0.5) / 4) ** 2);
       box(at - half, at + half, top + 0.17 + i * 0.09, top + 0.26 + i * 0.09, 0.07, frame, 0.03);
     }
-  box(a, b, sill, top, 0.05, windowMaterial(), 0.06);
+  box(a, b, sill, top, 0.05, glass, 0.06);
   box(at - 0.045, at + 0.045, sill, top, 0.05, frameMat, 0.075);
   box(a, b, sill + high * 0.68, sill + high * 0.68 + 0.07, 0.05, frameMat, 0.075);
 }
