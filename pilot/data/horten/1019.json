@@ -1,0 +1,104 @@
+{
+  "id": "HORTEN-1019",
+  "title": "H B Haraldsens gate 6, kremhvitt hus",
+  "facts": [
+    "To etasjes kremhvitt hus med lysegrått saltak, slik fargefotoet fra 1960 viser",
+    "På fotoet sees garasje i kjelleren",
+    "Målt i flyfotoet fra 1964 er huset omtrent 11,8 x 8,8 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002577. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og nordøst sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "H B Haraldsens gate 6",
+  "property": "132/30",
+  "buildings": [
+    {
+      "box": [495.3, 2786.8, 0.988, 11.8, 8.8, 5.6, 9.27],
+      "shape": "gable",
+      "wall": "#e6dfc8",
+      "roof": "#b9b8b0",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.85,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.7, 1.05, 1.35],
+          ["T", 0.5, 1.7, 1.05, 1.35],
+          ["T", 0.12, 4.08, 1.05, 1.35],
+          ["T", 0.38, 4.08, 1.05, 1.35],
+          ["T", 0.62, 4.08, 1.05, 1.35],
+          ["T", 0.88, 4.08, 1.05, 1.35],
+          ["L", 0.9, 0.1, 2.4, 2.1]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.7, 1.05, 1.35],
+          ["T", 0.5, 1.7, 1.05, 1.35],
+          ["T", 0.83, 1.7, 1.05, 1.35],
+          ["T", 0.17, 4.08, 1.05, 1.35],
+          ["T", 0.5, 4.08, 1.05, 1.35],
+          ["T", 0.83, 4.08, 1.05, 1.35],
+          ["D", 0.67, 0.75, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.7, 1.05, 1.35],
+          ["T", 0.72, 1.7, 1.05, 1.35],
+          ["T", 0.28, 4.08, 1.05, 1.35],
+          ["T", 0.72, 4.08, 1.05, 1.35],
+          ["T", 0.28, 5.99, 0.95, 1.15],
+          ["T", 0.72, 5.99, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.5, 1.7, 1.05, 1.35],
+          ["T", 0.5, 4.08, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [489.1, 2804.0],
+          [482.2, 2793.5]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [480.3, 2790.6],
+          [477.2, 2786.0]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["fruit", 490.6, 2794.1, 4.0],
+      ["fruit", 488.6, 2797.1, 3.9],
+      ["fruit", 485.6, 2794.1, 3.5],
+      ["broadleaf", 502.6, 2796.1, 4.3],
+      ["fruit", 499.6, 2798.1, 4.2],
+      ["fruit", 505.6, 2786.1, 3.3],
+      ["appleInBloom", 496.6, 2800.1, 4.4]
+    ]
+  },
+  "replaces": [[495.1, 2787.1]]
+}
