@@ -1,0 +1,133 @@
+{
+  "id": "KEISEMARK-375",
+  "title": "Mellom Keisemark 20, kremhvitt hus",
+  "facts": [
+    "To etasjes kremhvitt hus med rødt halvvalmet tak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees ark, utbygg og balkong",
+    "Målt i flyfotoet fra 1964 er huset omtrent 12,8 x 9,8 m",
+    "Ved siden av sto et uthus eller en garasje"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002399: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Mellom Keisemark 20",
+  "property": "129/159",
+  "buildings": [
+    {
+      "box": [956.1, 4391.0, -0.742, 12.8, 9.8, 4.8, 6.81],
+      "shape": "gable",
+      "wall": "#e6dfc8",
+      "roof": "#9c4f42",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "wings": [
+          {
+            "from": -0.52,
+            "to": 3.08,
+            "out": 0.06,
+            "eave": 5.05,
+            "ridge": 6.66,
+            "shape": "gable",
+            "features": [["T", 0.5, 3.9, 0.95, 1.2]],
+            "back": true
+          }
+        ],
+        "halfHip": 0.35,
+        "boarded": true,
+        "wallKind": 2,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -6.11,
+            "to": -2.36,
+            "out": 1.98,
+            "high": 4.75,
+            "low": 4.45,
+            "roof": "lean",
+            "features": [["T", 0.5, 1.95, 1.1, 1.2]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.5, 3.4, 1.05, 1.35],
+          ["T", 0.83, 3.4, 1.05, 1.35],
+          ["D", 0.67, 1.0, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.4, 1.05, 1.35],
+          ["T", 0.72, 3.4, 1.05, 1.35],
+          ["A", 0.6, 3.0, 3.0, 1.0],
+          ["D", 0.6, 3.05, 0.85, 2.0]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.5, 3.8, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.8, 1.05, 1.35],
+          ["T", 0.72, 3.8, 1.05, 1.35]
+        ]
+      }
+    },
+    {
+      "box": [944.9, 4383.6, 0.839, 10.0, 6.0, 2.89, 4.86],
+      "shape": "gable",
+      "wall": "#e6dfc8",
+      "roof": "#a5594a",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.05, 2.3, 2.0],
+          ["T", 0.75, 1.0, 0.9, 0.8]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 964.4, 4382.3, 3.2],
+      ["appleInBloom", 966.4, 4385.3, 3.7],
+      ["appleInBloom", 960.4, 4403.3, 4.2],
+      ["appleInBloom", 970.4, 4392.3, 3.8],
+      ["appleInBloom", 962.4, 4400.3, 3.6],
+      ["appleInBloom", 975.4, 4394.3, 3.2],
+      ["fruit", 955.4, 4402.3, 4.2]
+    ]
+  },
+  "replaces": [
+    [955.6, 4390.2],
+    [945.1, 4383.6]
+  ]
+}
