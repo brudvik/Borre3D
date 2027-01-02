@@ -1,0 +1,51 @@
+{
+  "id": "KEISEMARK-791",
+  "title": "Uthus ved Wistings vei 34",
+  "facts": ["Uthus som sees ovenfra i flyfotoet fra 1964", "Det er omtrent 8,3 x 5,7 m"],
+  "sources": ["Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse og tak"],
+  "missing": [
+    "Hvem som eide det, og hva det ble brukt til",
+    "Vegger, dører, farger og høyder er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt",
+  "buildings": [
+    {
+      "box": [799.5, 3766.7, 1.288, 8.3, 5.7, 3.2, 5.79],
+      "shape": "gable",
+      "wall": "#8c3a33",
+      "roof": "#8b8c88",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.05, 2.3, 2.0],
+          ["T", 0.75, 1.0, 0.9, 0.8]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 801.8, 3777.0, 3.2],
+      ["appleInBloom", 800.8, 3781.0, 3.3],
+      ["fruit", 794.8, 3771.0, 4.4],
+      ["appleInBloom", 814.8, 3773.0, 4.3],
+      ["appleInBloom", 798.8, 3786.0, 3.5]
+    ],
+    "bushes": [
+      ["bush", 786.8, 3775.0, 1.2],
+      ["bush", 818.8, 3773.0, 1.2]
+    ]
+  },
+  "replaces": [[799.5, 3766.7]]
+}
