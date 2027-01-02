@@ -18,8 +18,8 @@ const STICKS = 0.14;
  * Adds the rail on the sides without steps, and the flight of wooden steps.
  *
  * @param {Object} house - measurements and materials of the house
- * @param {Object} porch - from the file of the house: `face`, `from`, `to`, `out`, `floor`, `rail`, `stairs` and
- *   `stairWidth`
+ * @param {Object} porch - from the file of the house: `face`, `from`, `to`, `out`, `floor`, `rail`, `stairs`,
+ *   `stairWidth`, and `boarded` for a rail of boards instead of sticks
  * @param {number} side - side of the house, -1 or 1
  * @param {function(number, number, number, number, number, number, number): void} box - width along the wall, height,
  *   depth, material, metres along the wall, height of the underside, and metres out from the wall
@@ -31,12 +31,17 @@ export function addPorchRail(house, porch, side, box) {
   // one length of rail, along the wall or out from it, with a gap where the steps begin
   const lay = (isAlong, start, end, fixed) => {
     const long = end - start;
-    if (long < 0.1) return;
+    if (long < 0.1) return null;
     const put = (w, h, mid, Y) =>
       isAlong ? box(w, h, 0.05, trim, mid, Y, fixed) : box(0.05, h, w, trim, fixed, Y, mid);
+    if (porch.boarded) {
+      put(long, rail - 0.05, (start + end) / 2, floor);
+      return put(long, 0.05, (start + end) / 2, floor + rail - 0.05);
+    }
     for (const Y of [floor + 0.1, floor + rail - 0.07]) put(long, 0.07, (start + end) / 2, Y);
     const sticks = Math.round(long / STICKS);
     for (let i = 1; i < sticks; i++) put(0.035, rail - 0.2, start + (i * long) / sticks, floor + 0.14);
+    return null;
   };
   const middle = (from + to) / 2,
     half = stairWidth / 2;

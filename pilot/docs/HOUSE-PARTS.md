@@ -44,7 +44,7 @@ opposite side).
 - `annexes`: lower parts on the long wall (`face` is `l`) or the gable (`g`): `out`, `high` at the house, `low` in front, and
   `roof`: `lean`, `gable`, `flat` or `deck` (a terrace with a parapet, unless `parapet` is `none`, and `steps` in
   front, or `sideSteps` to both sides: half the length of the landing between them). An open porch has `open`, a `floor`,
-  a `rail` and `stairs` (-1 to the left, 1 to the right, 0 straight out), and `skirt` for the boards below it
+  a `rail` and `stairs` (-1 to the left, 1 to the right, 0 straight out), `skirt` for the boards below it, `bays` for how many openings the posts make, and `boarded` for a rail of boards
 - `halfHip`: the share of the gable, from the ridge downwards, that a half-hipped roof cuts off, on a house or a wing
 - `lower`: the lower part of the walls when it is not like the upper: `to` which height, `colour` and `kind` of surface.
   With `ends`, metres from the middle with `g1` as positive, it covers only a part of the house, and there may be a list
