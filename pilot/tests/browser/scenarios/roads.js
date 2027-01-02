@@ -146,7 +146,8 @@ export default async function ({ pilot, check }) {
     ...{ falkensten9: 4, falkensten17: 2 }, // planks at the burnt farm, and boats on the open shore
     borrevannet3: 105, // the yard of the waterworks goes on below the building
     keisemark21: 25, // stacks of planks and the fences between them in the yard at Tomtegata
-    apenes1: 7, // the two rows of petrol pumps stand on open gravel, and a yard goes up to the wall of its house
+    // petrol pumps and a house stand on open gravel, and two corners of houses come out to the edge of the street
+    ...{ apenes1: 8, apenes2: 1, keisemark19: 1 },
   };
   // Around Adalstjernet there is bog and wood, and only the end of a drive. At Glenne, at Tonsåsen and on the shore
   // south of the park there are only narrow farm tracks, and so there are beside the railway at Skoppum.
