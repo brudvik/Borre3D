@@ -1,0 +1,76 @@
+{
+  "id": "KEISEMARK-342",
+  "title": "Nytt hus ved Lilaasveien 14",
+  "from": "1964-05-18",
+  "facts": [
+    "Da Widerøe fotograferte i juli 1960, var det ikke noe hus her. I flyfotoet fra 18. mai 1964 står huset ferdig",
+    "Målt i flyfotoet fra 1964 er huset omtrent 19,0 x 7,0 m",
+    "Huset er borte i dag"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002445: tomta før huset kom"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Akkurat når huset ble bygd. Datoen på kortet er dagen for flyfotoet, som er det første som viser det",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Høyden på huset. Den er anslått",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "buildings": [
+    {
+      "box": [416.3, 4105.7, 0.384, 19.0, 7.0, 2.8, 5.6],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#8b8c88",
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.1, 1.4, 1.35, 1.15],
+          ["F", 0.3, 1.4, 1.35, 1.15],
+          ["F", 0.5, 1.4, 1.35, 1.15],
+          ["F", 0.7, 1.4, 1.35, 1.15],
+          ["F", 0.9, 1.4, 1.35, 1.15]
+        ],
+        "l-1": [
+          ["F", 0.1, 1.4, 1.35, 1.15],
+          ["F", 0.3, 1.4, 1.35, 1.15],
+          ["F", 0.5, 1.4, 1.35, 1.15],
+          ["F", 0.7, 1.4, 1.35, 1.15],
+          ["F", 0.9, 1.4, 1.35, 1.15],
+          ["D", 0.6, 0.45, 0.95, 2.05]
+        ],
+        "g1": [
+          ["F", 0.28, 1.4, 1.35, 1.15],
+          ["F", 0.72, 1.4, 1.35, 1.15],
+          ["F", 0.5, 3.19, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.4, 1.35, 1.15],
+          ["F", 0.72, 1.4, 1.35, 1.15],
+          ["F", 0.5, 3.19, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 414.6, 4113.0, 3.1],
+      ["appleInBloom", 424.6, 4100.0, 4.0],
+      ["fruit", 428.6, 4122.0, 3.6],
+      ["appleInBloom", 421.6, 4098.0, 3.3],
+      ["fruit", 404.6, 4122.0, 4.6],
+      ["fruit", 408.6, 4111.0, 4.6],
+      ["broadleaf", 423.6, 4095.0, 5.2]
+    ]
+  },
+  "replaces": [[413.0, 4108.0]]
+}
