@@ -1,0 +1,120 @@
+{
+  "id": "NYKIRKE-198",
+  "title": "Huset med den lange hagen ved riksveien",
+  "facts": [
+    "Hus med pipe og lyst tak i en lysning mellom riksveien og skogen. I hagen sto frukttrær og bærbusker i tre rette rader"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 14. juni 1954 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som eide bruket",
+    "Om husene var endret mellom flyfotoet fra 1954 og 1964",
+    "Vegger, vinduer og farger. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Kopstadveien 47",
+  "property": "99/9",
+  "buildings": [
+    {
+      "box": [-4913, 5208.3, -0.08, 11, 9.4, 3.2, 6.4],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#a8a399",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-1.3, 0, "white"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 1.2, 1.1, 1.35],
+          ["F", 0.83, 1.2, 1.1, 1.35],
+          ["D", 0.5, 0.4, 0.95, 2.05, "#6a4a35"]
+        ],
+        "l-1": [
+          ["F", 0.17, 1.2, 1.1, 1.35],
+          ["F", 0.83, 1.2, 1.1, 1.35]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.1, 1.35],
+          ["F", 0.7, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1.1, 1.35],
+          ["F", 0.72, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-4898.8, 5217.8, 1.5, 9, 7.6, 2.8, 4.8],
+      "shape": "gable",
+      "wall": "#7b3a36",
+      "roof": "#a8a399",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.38, 0.05, 1, 2.05, "#6c2b2e"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-4900.5, 5232.5, -0.25, 8, 3.6, 2.2, 2.8],
+      "shape": "gable",
+      "wall": "#857a6c",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.3, 0.05, 1, 2.05, "#5f554c"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [-4938, 5180],
+          [-4898, 5178]
+        ],
+        1.2,
+        0.9
+      ]
+    ],
+    "trees": [
+      ["fruit", -4930.0, 5190, 3],
+      ["fruit", -4925.4, 5190, 3],
+      ["fruit", -4920.8, 5190, 3],
+      ["fruit", -4916.2, 5190, 3],
+      ["fruit", -4911.6, 5190, 3]
+    ]
+  }
+}

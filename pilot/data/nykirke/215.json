@@ -1,0 +1,91 @@
+{
+  "id": "NYKIRKE-215",
+  "title": "Det hvite bygget mellom veiene",
+  "facts": [
+    "Høy, hvit bygning med lyst tak, på en gruset plass mellom riksveien og den gamle veien. En grushaug lå på sørsiden i 1954",
+    "Bygningen ble fotografert fra fly i 1955, med to rader små vinduer i gavlen"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 9. juli 1955 (Nasjonalbiblioteket, falt i det fri), nr. 086668",
+    "Loddrett flyfoto fra 14. juni 1954 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hva det ble brukt til",
+    "Når huset ble bygd",
+    "Om bygget var endret mellom 1955 og 1964",
+    "Vegger, vinduer og farger. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Moskvilveien 21",
+  "property": "81/11",
+  "buildings": [
+    {
+      "box": [-5079.5, 3336, 1.55, 15, 12, 4.8, 8.8],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.2, 1.3, 1, 1],
+          ["F", 0.4, 1.3, 1, 1],
+          ["F", 0.6, 1.3, 1, 1],
+          ["L", 0.82, 0.1, 3, 2.8, "#7d766a"]
+        ],
+        "l-1": [
+          ["L", 0.5, 0.1, 3.2, 3.2, "#5f554c"],
+          ["k", 0.1, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.2, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.85, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ],
+        "g1": [
+          ["k", 0.5, 6.2, 0.8, 1, "#e6e2d6"],
+          ["L", 0.5, 0.1, 2.8, 2.9, "#5f554c"]
+        ],
+        "g-1": [
+          ["F", 0.25, 1.3, 1, 1],
+          ["F", 0.5, 1.3, 1, 1],
+          ["F", 0.75, 1.3, 1, 1],
+          ["F", 0.35, 4.4, 1, 1],
+          ["F", 0.65, 4.4, 1, 1]
+        ]
+      }
+    },
+    {
+      "box": [-5088.5, 3329, 0.05, 7, 8, 2.8, 4],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.32, 0.05, 1, 2.05, "#8b8a84"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "site": {
+      "heaps": [[-5085, 3319, 0.4, 11, 6, 2]]
+    }
+  }
+}
