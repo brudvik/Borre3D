@@ -5,30 +5,71 @@
     "På situasjonsplanen til kinoen fra 1935 er dette huset merket «Bad»",
     "Ved Skippergata",
     "Plass og størrelse er målt i flyfotoet fra 1954",
-    "Utseendet er antatt"
+    "Gult hus i to etasjer med oransje tegltak. Gavlen mot sørøst hadde et lite vindfang med eget tegltak, slik Widerøes fargefoto fra forsommeren 1960 viser"
   ],
   "sources": [
     "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
-    "Hortenleksikon: «Horten kino», arkitektens tegning"
+    "Hortenleksikon: «Horten kino», arkitektens tegning",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002495, trolig fra mai eller juni: vegger og tak"
   ],
   "missing": [
-    "Når badet ble bygd og revet"
+    "Når badet ble bygd og revet",
+    "De andre veggene er antatt. Et stort tre dekker en del av huset på fotoet"
   ],
   "basis": "photo",
   "buildings": [
     {
-      "box": [
-        1785.4,
-        3764.3,
-        -0.873,
-        14,
-        10,
-        6,
-        8.8
-      ],
-      "shape": "hip",
-      "wall": "#d2cdbd",
-      "roof": "#55504d"
+      "box": [1785.4, 3764.3, -0.873, 14, 10, 6.2, 9],
+      "shape": "gable",
+      "wall": "#dcc078",
+      "roof": "#b0623f",
+      "parts": {
+        "chimneys": [],
+        "boarded": true,
+        "plinth": 0.35,
+        "annexes": [
+          {
+            "face": "g",
+            "from": -1.8,
+            "to": 1.5,
+            "out": 2,
+            "high": 3.5,
+            "low": 2.7,
+            "roof": "lean",
+            "features": [
+              ["T", 0.3, 1, 0.9, 1.15],
+              ["D", 0.72, 0.2, 1, 2, "#9a7a45"]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "g1": [
+          ["T", 0.72, 4, 0.95, 1.25],
+          ["T", 0.8, 1.2, 0.8, 1.1]
+        ],
+        "l1": [
+          ["T", 0.15, 1.1, 0.95, 1.3],
+          ["T", 0.38, 1.1, 0.95, 1.3],
+          ["T", 0.62, 1.1, 0.95, 1.3],
+          ["T", 0.85, 1.1, 0.95, 1.3],
+          ["T", 0.15, 4, 0.95, 1.3],
+          ["T", 0.38, 4, 0.95, 1.3],
+          ["T", 0.62, 4, 0.95, 1.3],
+          ["T", 0.85, 4, 0.95, 1.3]
+        ],
+        "l-1": [
+          ["T", 0.15, 1.1, 0.95, 1.3],
+          ["T", 0.38, 1.1, 0.95, 1.3],
+          ["T", 0.62, 1.1, 0.95, 1.3],
+          ["T", 0.85, 1.1, 0.95, 1.3],
+          ["T", 0.15, 4, 0.95, 1.3],
+          ["T", 0.38, 4, 0.95, 1.3],
+          ["T", 0.62, 4, 0.95, 1.3],
+          ["T", 0.85, 4, 0.95, 1.3]
+        ],
+        "g-1": [["T", 0.5, 4, 0.95, 1.25]]
+      }
     }
   ]
 }
