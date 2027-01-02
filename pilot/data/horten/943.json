@@ -1,0 +1,133 @@
+{
+  "id": "HORTEN-943",
+  "title": "Geelmuydens gate 8, hvitt hus",
+  "facts": [
+    "To etasjes hvitt hus med brunt saltak, slik fargefotoet fra 1960 viser",
+    "På fotoet sees ark og utbygg",
+    "Målt i flyfotoet fra 1964 er huset omtrent 13,0 x 10,0 m, og dagens laserhøyder gir et møne 9,2 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002542. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og nordøst sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Geelmuydens gate 8",
+  "property": "128/217",
+  "buildings": [
+    {
+      "box": [1272.7, 3216.9, 1.116, 13.0, 10.0, 5.46, 9.21],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.71,
+        "wings": [
+          {
+            "from": -2.8,
+            "to": 0.2,
+            "out": 0.06,
+            "eave": 5.71,
+            "ridge": 7.31,
+            "shape": "gable",
+            "features": [["T", 0.5, 4.56, 0.95, 1.2]]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": 2.0,
+            "to": 4.5,
+            "out": 1.5,
+            "high": 3.46,
+            "low": 2.91,
+            "roof": "gable",
+            "features": [["T", 0.5, 1.51, 1.1, 1.3]]
+          },
+          {
+            "face": "g",
+            "from": -2.25,
+            "to": 0.25,
+            "out": 2.0,
+            "high": 3.46,
+            "low": 2.91,
+            "roof": "gable",
+            "features": [["T", 0.5, 1.51, 1.1, 1.3]],
+            "back": true
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.56, 1.05, 1.35],
+          ["T", 0.28, 3.94, 1.05, 1.35],
+          ["T", 0.72, 3.94, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.56, 1.05, 1.35],
+          ["T", 0.5, 1.56, 1.05, 1.35],
+          ["T", 0.83, 1.56, 1.05, 1.35],
+          ["T", 0.17, 3.94, 1.05, 1.35],
+          ["T", 0.5, 3.94, 1.05, 1.35],
+          ["T", 0.83, 3.94, 1.05, 1.35],
+          ["D", 0.67, 0.61, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.56, 1.05, 1.35],
+          ["T", 0.72, 1.56, 1.05, 1.35],
+          ["T", 0.28, 3.94, 1.05, 1.35],
+          ["T", 0.72, 3.94, 1.05, 1.35],
+          ["T", 0.28, 5.88, 0.95, 1.15],
+          ["T", 0.72, 5.88, 0.95, 1.15]
+        ],
+        "g-1": [["T", 0.5, 3.94, 1.05, 1.35]]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1266.2, 3228.8],
+          [1262.1, 3220.2]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [1261.3, 3218.4],
+          [1257.9, 3211.2]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 1284.0, 3204.2, 3.3],
+      ["fruit", 1289.0, 3222.2, 4.6],
+      ["appleInBloom", 1280.0, 3225.2, 3.7],
+      ["fruit", 1292.0, 3220.2, 3.5],
+      ["appleInBloom", 1281.0, 3206.2, 3.1]
+    ],
+    "bushes": [
+      ["bush", 1265.0, 3223.2, 1.6],
+      ["bush", 1268.0, 3229.2, 1.7]
+    ]
+  },
+  "replaces": [[1273.5, 3215.0]]
+}
