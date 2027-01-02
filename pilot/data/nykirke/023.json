@@ -1,0 +1,69 @@
+{
+  "id": "NYKIRKE-023",
+  "title": "Toetasjes hus med to balkonger",
+  "facts": [
+    "Stort hus i to etasjer med lyst tak. Mot sør har begge etasjene en bred balkong, så det var trolig to leiligheter",
+    "Veien mellom tomtene møttes rett ved huset"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 3. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 141426",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når huset ble bygd",
+    "Veggene som ikke sees på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Myraveien 11",
+  "property": "72/47",
+  "buildings": [
+    {
+      "box": [-3734, 4890.9, 0.38, 13.2, 9, 6.0, 9.1],
+      "shape": "gable",
+      "wall": "#dcd6c6",
+      "roof": "#a8a399",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0.1, 0, "white"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.14, 1.3, 1.1, 1.25],
+          ["F", 0.36, 1.3, 1.1, 1.25],
+          ["R", 0.66, 0.6, 4.2, 2.2],
+          ["F", 0.9, 1.3, 1.1, 1.25],
+          ["F", 0.14, 4.1, 1.1, 1.25],
+          ["F", 0.36, 4.1, 1.1, 1.25],
+          ["R", 0.66, 3.3, 4.2, 2.2],
+          ["F", 0.9, 4.1, 1.1, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.17, 1.2, 1.1, 1.35],
+          ["F", 0.83, 1.2, 1.1, 1.35],
+          ["F", 0.17, 3.9, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25],
+          ["F", 0.83, 3.9, 0.95, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.1, 1.35],
+          ["F", 0.7, 1.2, 1.1, 1.35],
+          ["F", 0.3, 3.9, 0.95, 1.25],
+          ["F", 0.7, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1.1, 1.35],
+          ["F", 0.72, 1.2, 1.1, 1.35],
+          ["F", 0.28, 3.9, 0.95, 1.25],
+          ["F", 0.72, 3.9, 0.95, 1.25]
+        ]
+      }
+    }
+  ]
+}
