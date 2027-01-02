@@ -22,7 +22,7 @@ const CLUB_PORCH = { from: -3.5, to: 1.7, out: 2, floor: 1, under: 3.85, deck: 4
 const COLUMNS = [-3.35, -1.95, 0.15, 1.55];
 
 /** Middle of the ring of posts around the anchor, and its radius. */
-const ANCHOR_RING = { x: 1557.4, y: 3586.2, radius: 1.55, posts: 8 };
+const ANCHOR_RING = { x: 1559.4, y: 3588.6, radius: 1.55, posts: 8 };
 
 /** White paint on the woodwork. */
 const PORCH_WHITE = paint('#efece2');

@@ -1,0 +1,173 @@
+{
+  "id": "HORTEN-649",
+  "title": "Håndverkeren, Prestegata",
+  "facts": [
+    "Hvitt trehus på hjørnet mot Storgata, med valmede gavler, rosa teglstein og en bred ark med tre vinduer",
+    "Hortens første prest, Honoratius Halling, bodde her. Det er etter ham Prestegata har navnet sitt. Siden eide kommandør C.W. Wisbech huset",
+    "I 1964 het det Håndverkeren, og foreninger i Horten holdt møter og årsmøter her",
+    "I hagen mot Storgata sto en hengebjørk og en blodbøk. Det lange uthuset på nordsiden hadde rødt tak",
+    "Prestegata ble utvidet til det dobbelte rundt 1950"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/b30c7a639ecdba05dec11f166ecc4e1f)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Jan Ingar Hansen, «Gatenavn og deres opprinnelse», Borreminne 1993, s. 61–62 (https://www.borreminne.com/article/96-gatenavn-og-deres-oprinnelse)",
+    "Jan Ingar Hansen, «Wisbechs gate», Hortenleksikon (https://hortenleksikon.min-sky.org/artikkel/wisbechs-gate)",
+    "Gjengangeren 13. februar, 9. april, 28. juli og 12. november 1964 (nb.no)",
+    "Fotografi av fronten mot hagen fra en senere tid, trykt bilde uten år. Ukjent fotograf"
+  ],
+  "missing": [
+    "Når huset ble bygd",
+    "Om det hang et skilt på huset i 1964. Skiltene på det yngre fotografiet er ikke tegnet",
+    "Baksiden mot vest er antatt",
+    "Hva uthuset ble brukt til"
+  ],
+  "basis": "drawn",
+  "replaces": [
+    [1560.7, 3619.5],
+    [1567, 3630]
+  ],
+  "buildings": [
+    {
+      "box": [1542, 3616.1, 1.571, 15, 10.4, 4.7, 9],
+      "shape": "gable",
+      "wall": "#ece8dc",
+      "roof": "#a06f66",
+      "parts": {
+        "plinth": 0.9,
+        "plinthColour": "#a29c90",
+        "halfHip": 0.45,
+        "chimneys": [
+          [3.2, -0.6, "brick"],
+          [-3.6, -1.6, "brick"]
+        ],
+        "dormers": [
+          {
+            "at": 0.1,
+            "width": 6.8,
+            "sill": 5.2,
+            "eave": 7,
+            "ridge": 8.6,
+            "shape": "clipped",
+            "roofColour": "#b9a79b",
+            "features": [
+              ["T", 0.19, 5.75, 1.1, 1.5],
+              ["T", 0.5, 5.75, 1.1, 1.5],
+              ["T", 0.81, 5.75, 1.1, 1.5]
+            ]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "back": true,
+            "from": -6,
+            "to": -1.5,
+            "out": 3,
+            "high": 3.6,
+            "low": 2.8,
+            "roof": "lean",
+            "wall": "#ece8dc",
+            "roofColour": "#8f9698",
+            "features": [["T", 0.5, 1.3, 1.1, 1.1]]
+          }
+        ],
+        "wallKind": 2
+      },
+      "walls": {
+        "trim": "#f0ece1",
+        "l1": [
+          ["T", 0.12, 1.6, 1.15, 1.75],
+          ["T", 0.36, 1.6, 1.15, 1.75],
+          ["D", 0.5, 0.9, 1.1, 2.5, "#d9d4c6"],
+          ["T", 0.64, 1.6, 1.15, 1.75],
+          ["K", 0.833, 2.6, 0.8, 0.9]
+        ],
+        "g-1": [
+          ["T", 0.26, 1.6, 0.95, 1.75],
+          ["T", 0.36, 1.6, 0.95, 1.75],
+          ["T", 0.72, 1.6, 1.1, 1.75],
+          ["T", 0.5, 5.3, 1.1, 1.4]
+        ],
+        "g1": [
+          ["T", 0.3, 1.6, 1.1, 1.75],
+          ["T", 0.7, 1.6, 1.1, 1.75],
+          ["T", 0.5, 5.3, 1.1, 1.4]
+        ],
+        "l-1": [
+          ["T", 0.16, 1.6, 1.1, 1.7],
+          ["T", 0.34, 1.6, 1.1, 1.7]
+        ]
+      }
+    },
+    {
+      "box": [1561.3, 3627.4, -0.11, 21.5, 6.6, 2.8, 4.9],
+      "shape": "gable",
+      "wall": "#e6e1d4",
+      "roof": "#7a3a35",
+      "parts": {
+        "boarded": true,
+        "plinth": 0.2,
+        "halfHip": 0.9
+      },
+      "isOutbuilding": true,
+      "walls": {
+        "l1": [
+          ["X", 0.1, 0.15, 3, 2.2, "#231f1d"],
+          ["D", 0.3, 0.15, 0.95, 2, "#6b4a36"],
+          ["F", 0.42, 1.1, 1, 1],
+          ["F", 0.56, 1.1, 1, 1],
+          ["X", 0.72, 0.15, 2.3, 2.2, "#5d6a62"],
+          ["D", 0.88, 0.15, 0.95, 2, "#6b4a36"]
+        ],
+        "l-1": [
+          ["F", 0.3, 1.2, 0.9, 0.8],
+          ["F", 0.7, 1.2, 0.9, 0.8]
+        ]
+      }
+    },
+    {
+      "box": [1545.9, 3630.6, 1.571, 8, 5, 2.5, 2.8],
+      "shape": "flat",
+      "wall": "#dad5c7",
+      "roof": "#8f9698",
+      "isOutbuilding": true,
+      "parts": {
+        "boarded": true
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.3, 0.1, 1, 2, "#6b4a36"],
+          ["F", 0.68, 1.1, 1, 0.9]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[1552.3, 3611.4, 11]],
+    "trees": [
+      ["birch", 1560.6, 3606.3, 9],
+      ["copperBeech", 1568.4, 3613, 11],
+      ["appleInBloom", 1563.6, 3612.2, 5.5],
+      ["appleInBloom", 1572, 3607, 4.5],
+      ["broadleaf", 1557.5, 3620.6, 5],
+      ["ash", 1532.6, 3617.6, 13],
+      ["ash", 1533.5, 3610.6, 11],
+      ["appleInBloom", 1534.5, 3630, 6],
+      ["broadleaf", 1526, 3622, 8]
+    ],
+    "bushes": [
+      ["bush", 1555.6, 3622, 1.3],
+      ["whiteBush", 1566.4, 3608.2, 1.7],
+      ["bush", 1570.3, 3617, 1.5]
+    ],
+    "clear": [
+      [
+        [1523, 3604.5],
+        [1578, 3604.5],
+        [1574, 3634],
+        [1523, 3637]
+      ]
+    ]
+  }
+}

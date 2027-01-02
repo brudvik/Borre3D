@@ -17,7 +17,7 @@ const ARCH_STEPS = 6;
 
 /**
  * The outline of the front of a wing or a dormer, as distance from the middle and height, from the eaves to the ridge.
- * The roof of an `arch` is a half circle, or flatter.
+ * The roof of an `arch` is a half circle, or flatter, and a `clipped` one is nearly flat on top.
  *
  * @param {Object} wing - from house-parts.json
  * @param {number} half - half the width of the wing
@@ -29,6 +29,12 @@ export function slopeOf({ shape, eave, ridge }, half) {
       const turn = ((i / ARCH_STEPS) * Math.PI) / 2;
       return [half * Math.cos(turn), eave + (ridge - eave) * Math.sin(turn)];
     });
+  if (shape == 'clipped')
+    return [
+      [half, eave],
+      [half * 0.66, eave + (ridge - eave) * 0.82],
+      [0, ridge],
+    ];
   return shape == 'gambrel'
     ? [[half, eave], knee, [0, ridge]]
     : [

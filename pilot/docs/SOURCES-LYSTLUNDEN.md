@@ -28,6 +28,9 @@ The buildings have files of their own in `pilot/data/horten` (057 and 335–341)
 
 ## The gravel pitch and the big stand (HORTEN-338)
 
+- Two photos in the local collection, photographers unknown and without years, used for comparison only. One shows a
+  skating race before full benches, with the house on top, its window and the loudspeaker. The other shows the stand from
+  the south in later years: boards all the way down, a door with an oval window and plastered chimneys.
 - **The stand**: the year 1919, a thousand seats and what the rooms were used for are from the book of 1960. The rows, the
   passage, the house on top, the gable and the colours are from the photo of 1969. Its height, about 5.5 m, is worked out
   from the same photo.

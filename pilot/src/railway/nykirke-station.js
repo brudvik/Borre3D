@@ -1,11 +1,11 @@
 /**
- * @file What stands along the tracks at Nykirke station: the platform, the name board, the lamps, and the barriers where
- * the main road crosses. The houses are in `data/nykirke`.
+ * @file What stands along the tracks at Nykirke station: the platform, the name board, the lamps, and the barriers
+ * where the main road crosses. The houses are in `data/nykirke`.
  *
- * The platform is a light strip of gravel between the station house and the main line in the aerial photo of
- * 18 May 1964, and Widerøe's photo 32457 of June 1951 shows its edge. Gjengangeren told on 27 June 1962 that the
- * crossing had barriers that were worked from the station. What they looked like is not known, so they are like
- * those at Borre. The board and the lamps are assumed.
+ * The platform is a light strip of gravel between the station house and the main line in the aerial photo of 18 May
+ * 1964, and Widerøe's photo 32457 of June 1951 shows its edge. Gjengangeren told on 27 June 1962 that the crossing
+ * had barriers that were worked from the station. What they looked like is not known, so they are like those at
+ * Borre. The board and the lamps are assumed.
  */
 import { NORTH_LINE } from './alignment.js';
 import { buildBarrier } from './barrier.js';
