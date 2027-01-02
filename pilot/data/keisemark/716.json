@@ -1,0 +1,77 @@
+{
+  "id": "KEISEMARK-716",
+  "title": "Vestre Braarudgate 17A, nytt hus",
+  "from": "1964-05-18",
+  "facts": [
+    "Da Widerøe fotograferte i juli 1960, var det ikke noe hus her. I flyfotoet fra 18. mai 1964 står huset ferdig",
+    "Målt i flyfotoet fra 1964 er huset omtrent 9,8 x 13,5 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002403: tomta før huset kom",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Akkurat når huset ble bygd. Datoen på kortet er dagen for flyfotoet, som er det første som viser det",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Høyden på huset. Den er anslått",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Vestre Braarudgate 17A",
+  "property": "129/325",
+  "buildings": [
+    {
+      "box": [1368.7, 3987.7, 0.587, 9.8, 13.5, 3.4, 7.6],
+      "shape": "gable",
+      "wall": "#cfc4ae",
+      "roof": "#7a6a5a",
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.73,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.28, 1.58, 1.35, 1.15],
+          ["F", 0.72, 1.58, 1.35, 1.15]
+        ],
+        "l-1": [
+          ["F", 0.28, 1.58, 1.35, 1.15],
+          ["F", 0.72, 1.58, 1.35, 1.15],
+          ["D", 0.5, 0.63, 0.95, 2.05]
+        ],
+        "g1": [
+          ["F", 0.28, 1.58, 1.35, 1.15],
+          ["F", 0.72, 1.58, 1.35, 1.15],
+          ["F", 0.28, 4.01, 0.95, 1.15],
+          ["F", 0.72, 4.01, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.58, 1.35, 1.15],
+          ["F", 0.72, 1.58, 1.35, 1.15],
+          ["F", 0.28, 4.01, 0.95, 1.15],
+          ["F", 0.72, 4.01, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1374.0, 4003.0, 3.0],
+      ["appleInBloom", 1374.0, 3995.0, 3.5],
+      ["appleInBloom", 1387.0, 3984.0, 4.0],
+      ["fruit", 1381.0, 3996.0, 4.1]
+    ],
+    "bushes": [
+      ["bush", 1364.0, 3997.0, 1.3],
+      ["bush", 1368.0, 4006.0, 1.2],
+      ["bush", 1379.0, 3990.0, 1.5]
+    ]
+  },
+  "replaces": [[1368.7, 3987.5]]
+}
