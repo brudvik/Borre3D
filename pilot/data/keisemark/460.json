@@ -1,0 +1,151 @@
+{
+  "id": "KEISEMARK-460",
+  "title": "Nedre Keisemark 17, hus",
+  "facts": [
+    "Huset sees ovenfra i flyfotoet fra 1964, med grått saltak",
+    "Målt i flyfotoet fra 1964 er huset omtrent 11,8 x 9,2 m, og dagens laserhøyder gir et møne 6,5 m over bakken",
+    "I hagen sto det to uthus og garasjer"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Nedre Keisemark 17",
+  "property": "129/235",
+  "buildings": [
+    {
+      "box": [979.9, 4453.7, -0.729, 11.8, 9.2, 5.29, 6.53],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#8b8c88",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.17, 3.89, 1.05, 1.35],
+          ["T", 0.5, 3.89, 1.05, 1.35],
+          ["T", 0.83, 3.89, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.17, 3.89, 1.05, 1.35],
+          ["T", 0.5, 3.89, 1.05, 1.35],
+          ["T", 0.83, 3.89, 1.05, 1.35],
+          ["D", 0.67, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.04, 1.05, 1.35],
+          ["T", 0.72, 4.04, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.04, 1.05, 1.35],
+          ["T", 0.72, 4.04, 1.05, 1.35]
+        ]
+      }
+    },
+    {
+      "box": [961.3, 4444.7, 0.785, 10.0, 6.0, 2.47, 5.07],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#54464a",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.05, 2.3, 2.0],
+          ["T", 0.75, 1.0, 0.9, 0.8]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [967.2, 4442.6, 0.846, 9.0, 4.7, 3.2, 5.37],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#8b8c88",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.05, 2.3, 2.0],
+          ["T", 0.75, 1.0, 0.9, 0.8]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [982.2, 4460.9],
+          [984.3, 4458.8]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [986.8, 4456.4],
+          [992.2, 4451.1]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["fruit", 973.2, 4460.0, 3.2],
+      ["fruit", 989.2, 4451.0, 3.7],
+      ["fruit", 985.2, 4446.0, 3.2],
+      ["appleInBloom", 989.2, 4444.0, 4.1],
+      ["appleInBloom", 992.2, 4448.0, 4.2]
+    ],
+    "bushes": [
+      ["bush", 993.2, 4444.0, 1.1],
+      ["bush", 997.2, 4461.0, 1.8]
+    ]
+  },
+  "replaces": [
+    [979.5, 4453.1],
+    [967.2, 4442.6]
+  ]
+}

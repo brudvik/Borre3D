@@ -1,0 +1,85 @@
+{
+  "id": "KEISEMARK-432",
+  "title": "Nedre Bjerggate 10, lysegult hus",
+  "facts": [
+    "Lysegult hus med mørkt saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees ark",
+    "Målt i flyfotoet fra 1964 er huset omtrent 9,0 x 8,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002437: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Nedre Bjerggate 10",
+  "property": "128/478",
+  "buildings": [
+    {
+      "box": [1425.5, 3686.4, 1.309, 9.0, 8.0, 4.0, 7.0],
+      "shape": "gable",
+      "wall": "#e6d79c",
+      "roof": "#54464a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.0,
+        "wings": [
+          {
+            "from": -2.65,
+            "to": 0.85,
+            "out": 0.06,
+            "eave": 4.25,
+            "ridge": 6.1,
+            "shape": "gable",
+            "features": [["T", 0.5, 3.1, 0.95, 1.2]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.85, 1.05, 1.35],
+          ["T", 0.5, 1.85, 1.05, 1.35],
+          ["T", 0.83, 1.85, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.85, 1.05, 1.35],
+          ["T", 0.72, 1.85, 1.05, 1.35],
+          ["D", 0.5, 0.9, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.85, 1.05, 1.35],
+          ["T", 0.72, 1.85, 1.05, 1.35],
+          ["T", 0.5, 4.5, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.85, 1.05, 1.35],
+          ["T", 0.72, 1.85, 1.05, 1.35],
+          ["T", 0.5, 4.5, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 1422.8, 3694.7, 3.2],
+      ["appleInBloom", 1440.8, 3685.7, 3.3]
+    ],
+    "bushes": [
+      ["bush", 1428.8, 3693.7, 1.7],
+      ["bush", 1438.8, 3682.7, 1.6]
+    ]
+  },
+  "replaces": [[1422.7, 3680.5]]
+}

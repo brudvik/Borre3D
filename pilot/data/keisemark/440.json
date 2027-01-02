@@ -1,0 +1,72 @@
+{
+  "id": "KEISEMARK-440",
+  "title": "Grått hus ved Nedre Bjerggate 20A",
+  "facts": [
+    "Grått hus med mørkt saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 11,0 x 8,0 m",
+    "Huset er borte i dag"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002405: vegger, vinduer og farger"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [1467.3, 3787.7, 0.0, 11.0, 8.0, 3.4, 6.76],
+      "shape": "gable",
+      "wall": "#8b8d8b",
+      "roof": "#54464a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.73,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.58, 1.05, 1.35],
+          ["T", 0.5, 1.58, 1.05, 1.35],
+          ["T", 0.83, 1.58, 1.05, 1.35],
+          ["D", 0.67, 0.63, 0.95, 2.05]
+        ],
+        "l-1": [["T", 0.5, 1.58, 1.05, 1.35]],
+        "g1": [
+          ["T", 0.5, 1.58, 1.05, 1.35],
+          ["T", 0.5, 4.1, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.58, 1.05, 1.35],
+          ["T", 0.72, 1.58, 1.05, 1.35],
+          ["T", 0.5, 4.1, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 1466.6, 3795.0, 4.3],
+      ["fruit", 1476.6, 3773.0, 3.8],
+      ["fruit", 1480.6, 3789.0, 3.1],
+      ["appleInBloom", 1473.6, 3806.0, 3.5],
+      ["appleInBloom", 1478.6, 3798.0, 3.5]
+    ],
+    "bushes": [
+      ["bush", 1478.6, 3776.0, 1.4],
+      ["bush", 1475.6, 3790.0, 1.8]
+    ]
+  },
+  "replaces": [
+    [1467.0, 3778.0],
+    [1473.5, 3763.0]
+  ]
+}

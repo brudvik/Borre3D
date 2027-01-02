@@ -1,0 +1,118 @@
+{
+  "id": "KEISEMARK-444",
+  "title": "Nedre Keisemark 1E, okergult hus",
+  "facts": [
+    "To etasjes okergult hus med brunt saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees ark",
+    "Målt i flyfotoet fra 1964 er huset omtrent 17,0 x 12,0 m, og dagens laserhøyder gir et møne 8,1 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002414: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Nedre Keisemark 1E",
+  "property": "129/20",
+  "buildings": [
+    {
+      "box": [1175.1, 4257.8, -0.751, 17.0, 12.0, 6.17, 8.13],
+      "shape": "gable",
+      "wall": "#b9803f",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.76,
+        "wings": [
+          {
+            "from": -2.5,
+            "to": 2.5,
+            "out": 0.06,
+            "eave": 6.42,
+            "ridge": 7.98,
+            "shape": "gable",
+            "features": [
+              ["T", 0.3, 5.27, 0.95, 1.2],
+              ["T", 0.7, 5.27, 0.95, 1.2]
+            ],
+            "back": true
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.1, 1.61, 1.05, 1.35],
+          ["T", 0.3, 1.61, 1.05, 1.35],
+          ["T", 0.5, 1.61, 1.05, 1.35],
+          ["T", 0.7, 1.61, 1.05, 1.35],
+          ["T", 0.9, 1.61, 1.05, 1.35],
+          ["T", 0.1, 4.32, 1.05, 1.35],
+          ["T", 0.3, 4.32, 1.05, 1.35],
+          ["T", 0.5, 4.32, 1.05, 1.35],
+          ["T", 0.7, 4.32, 1.05, 1.35],
+          ["T", 0.9, 4.32, 1.05, 1.35],
+          ["D", 0.6, 0.66, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["T", 0.12, 1.61, 1.05, 1.35],
+          ["T", 0.38, 1.61, 1.05, 1.35],
+          ["T", 0.62, 1.61, 1.05, 1.35],
+          ["T", 0.88, 1.61, 1.05, 1.35]
+        ],
+        "g1": [
+          ["T", 0.5, 1.61, 1.05, 1.35],
+          ["T", 0.5, 4.32, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.61, 1.05, 1.35],
+          ["T", 0.72, 1.61, 1.05, 1.35],
+          ["T", 0.28, 4.32, 1.05, 1.35],
+          ["T", 0.72, 4.32, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1157.5, 4256.9],
+          [1164.3, 4250.9]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [1165.7, 4249.6],
+          [1176.9, 4239.6]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 1162.4, 4267.1, 3.2],
+      ["fruit", 1169.4, 4269.1, 3.4],
+      ["appleInBloom", 1190.4, 4265.1, 3.6],
+      ["appleInBloom", 1186.4, 4274.1, 3.3],
+      ["appleInBloom", 1188.4, 4271.1, 3.9],
+      ["fruit", 1162.4, 4271.1, 4.2],
+      ["appleInBloom", 1181.4, 4276.1, 3.9]
+    ]
+  },
+  "replaces": [[1175.5, 4258.1]]
+}

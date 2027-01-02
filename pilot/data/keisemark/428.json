@@ -1,0 +1,136 @@
+{
+  "id": "KEISEMARK-428",
+  "title": "Nedre Bjerggate 6, kremhvitt hus",
+  "facts": [
+    "To etasjes kremhvitt hus med skifergrått valmet tak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees takoppletter",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,2 x 9,0 m",
+    "Ved siden av sto et uthus eller en garasje"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002437: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Nedre Bjerggate 6",
+  "property": "128/44",
+  "buildings": [
+    {
+      "box": [1417.2, 3659.2, 1.355, 10.2, 9.0, 4.8, 8.8],
+      "shape": "hip",
+      "wall": "#e6dfc8",
+      "roof": "#6f7a86",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "dormers": [
+          {
+            "at": -3.06,
+            "width": 1.6,
+            "sill": 5.1,
+            "eave": 6.45,
+            "ridge": 7.2,
+            "shape": "gable",
+            "features": [["T", 0.5, 5.22, 1.1, 1.0]]
+          },
+          {
+            "at": 2.04,
+            "width": 1.6,
+            "sill": 5.1,
+            "eave": 6.45,
+            "ridge": 7.2,
+            "shape": "gable",
+            "features": [["T", 0.5, 5.22, 1.1, 1.0]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.4, 1.05, 1.35],
+          ["T", 0.72, 3.4, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.17, 3.4, 1.05, 1.35],
+          ["T", 0.5, 3.4, 1.05, 1.35],
+          ["T", 0.83, 3.4, 1.05, 1.35],
+          ["D", 0.67, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.4, 1.05, 1.35],
+          ["T", 0.72, 3.4, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.4, 1.05, 1.35],
+          ["T", 0.72, 3.4, 1.05, 1.35]
+        ]
+      }
+    },
+    {
+      "box": [1405.3, 3666.2, -0.175, 11.0, 9.0, 2.46, 5.06],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#54464a",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.05, 2.3, 2.0],
+          ["T", 0.75, 1.0, 0.9, 0.8]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1424.8, 3650.2],
+          [1419.3, 3650.8]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [1415.9, 3651.2],
+          [1406.4, 3652.4]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [["appleInBloom", 1426.5, 3655.5, 4.4]]
+  },
+  "replaces": [[1417.0, 3659.1]]
+}

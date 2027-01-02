@@ -1,0 +1,105 @@
+{
+  "id": "KEISEMARK-461",
+  "title": "Nedre Keisemark 18, hus",
+  "facts": [
+    "Huset sees ovenfra i flyfotoet fra 1964, med mørkt saltak",
+    "Målt i flyfotoet fra 1964 er huset omtrent 12,8 x 8,0 m, og dagens laserhøyder gir et møne 9,2 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Nedre Keisemark 18",
+  "property": "129/218",
+  "buildings": [
+    {
+      "box": [981.1, 4482.9, -0.734, 12.8, 8.0, 5.14, 9.24],
+      "shape": "gable",
+      "wall": "#e6d79c",
+      "roof": "#54464a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.17, 3.74, 1.05, 1.35],
+          ["T", 0.5, 3.74, 1.05, 1.35],
+          ["T", 0.83, 3.74, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.17, 3.74, 1.05, 1.35],
+          ["T", 0.5, 3.74, 1.05, 1.35],
+          ["T", 0.83, 3.74, 1.05, 1.35],
+          ["D", 0.67, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.97, 1.05, 1.35],
+          ["T", 0.72, 3.97, 1.05, 1.35],
+          ["T", 0.5, 5.99, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.97, 1.05, 1.35],
+          ["T", 0.72, 3.97, 1.05, 1.35],
+          ["T", 0.5, 5.99, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [966.6, 4483.5],
+          [977.2, 4474.3]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [978.7, 4473.0],
+          [983.6, 4468.8]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["fruit", 974.4, 4490.2, 3.9],
+      ["broadleaf", 991.4, 4476.2, 4.7],
+      ["appleInBloom", 996.4, 4485.2, 4.2]
+    ],
+    "bushes": [
+      ["bush", 972.4, 4493.2, 1.6],
+      ["bush", 993.4, 4479.2, 1.7],
+      ["bush", 976.4, 4499.2, 1.1],
+      ["bush", 995.4, 4476.2, 1.7]
+    ]
+  },
+  "replaces": [[980.8, 4483.3]]
+}
