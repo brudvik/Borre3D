@@ -1,0 +1,70 @@
+{
+  "id": "KEISEMARK-777",
+  "title": "Wistings vei 9, lyseblått hus",
+  "facts": [
+    "Lyseblått hus med lysegrått flatt tak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 9,0 x 8,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002462: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Wistings vei 9",
+  "property": "131/69",
+  "buildings": [
+    {
+      "box": [731.6, 4036.6, 0.101, 9.0, 8.0, 4.0, 4.0],
+      "shape": "flat",
+      "wall": "#7fa0b6",
+      "roof": "#b9b8b0",
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.0,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.28, 1.85, 1.35, 1.15],
+          ["F", 0.72, 1.85, 1.35, 1.15],
+          ["D", 0.5, 0.9, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["F", 0.28, 1.85, 1.35, 1.15],
+          ["F", 0.72, 1.85, 1.35, 1.15]
+        ],
+        "g1": [
+          ["F", 0.28, 1.85, 1.35, 1.15],
+          ["F", 0.72, 1.85, 1.35, 1.15]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.85, 1.35, 1.15],
+          ["F", 0.72, 1.85, 1.35, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 725.9, 4042.9, 3.9],
+      ["fruit", 741.9, 4039.9, 3.4],
+      ["appleInBloom", 744.9, 4030.9, 3.9],
+      ["fruit", 730.9, 4043.9, 3.0],
+      ["appleInBloom", 738.9, 4027.9, 3.2],
+      ["appleInBloom", 724.9, 4051.9, 3.8]
+    ],
+    "bushes": [["bush", 727.9, 4045.9, 1.6]]
+  },
+  "replaces": [[731.7, 4036.1]]
+}
