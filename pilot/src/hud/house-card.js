@@ -2,6 +2,7 @@
  * @file The card about a house, with a permanent number others can refer to.
  */
 import { canContribute, openContribute } from '../contribute/contribute.js';
+import { QUAY } from '../core/harbour-ground.js';
 import { TAU, byId, escapeHtml } from '../core/helpers.js';
 import { view } from '../core/stage.js';
 import { floorAt } from '../core/storeys.js';
@@ -121,11 +122,11 @@ export function selectHouse(record) {
  *
  * @param {number} x - metres east of the origin
  * @param {number} y - metres north of the origin
- * @param {number} from - height of the house, which stands on the same quay
+ * @param {number} from - height of the house, which stands on the same quay, or of a boat that lies lower
  */
 function quayHeight(x, y, from) {
   const ground = groundHeight(x, y);
-  return ground < 0.6 ? Math.max(ground, floorAt(x, y, from) ?? ground) : ground;
+  return ground < 0.6 ? Math.max(ground, floorAt(x, y, Math.max(from, QUAY)) ?? ground) : ground;
 }
 
 /**
@@ -179,13 +180,15 @@ function findViewpoint(box, isClose) {
         if (!isFree(p + Math.cos(k * 0.785) * 2.2, q + Math.sin(k * 0.785) * 2.2)) sp += 2;
       if (sp >= most) continue;
       const eye = quayHeight(p, q, base) + 1.7;
+      // what the visitor looks at: the middle of the house, or the foot of it from far below
+      const aim = Math.min(base + height * 0.5, Math.max(base + 1, eye + 0.31 * R));
       const vx = -(y0 - q) / R,
         vy = (x0 - p) / R;
       for (let u = 0.02; u < 0.96 && sp < most; u += 0.5 / R) {
         const X = p + (x0 - p) * u,
           Y = q + (y0 - q) * u;
         if (Math.hypot(X - x0, Y - y0) < outside + 1) break;
-        if (quayHeight(X, Y, base) > eye + (base + height * 0.5 - eye) * u - 0.2) sp += 1; // a bank hides the house
+        if (quayHeight(X, Y, base) > eye + (aim - eye) * u - 0.2) sp += 1; // a bank hides the house
         for (const e of [-1.1, -0.4, 0.4, 1.1]) if (!isFree(X + vx * e, Y + vy * e)) sp += 0.5;
       }
       const v = sp * 10 + least;
