@@ -1,0 +1,108 @@
+{
+  "id": "KEISEMARK-058",
+  "title": "Amalie Jessens vei 6, hus",
+  "facts": [
+    "Huset sees ovenfra i flyfotoet fra 1964, med middels mørkt valmet tak",
+    "Målt i flyfotoet fra 1964 er huset omtrent 17,5 x 10,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Høyden på huset. Den er anslått",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Amalie Jessens vei 6",
+  "property": "128/297",
+  "buildings": [
+    {
+      "box": [767.1, 3551.4, -0.446, 17.5, 10.0, 5.6, 9.8],
+      "shape": "hip",
+      "wall": "#e9e8e2",
+      "roof": "#a5594a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.1, 1.95, 1.05, 1.35],
+          ["T", 0.3, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.7, 1.95, 1.05, 1.35],
+          ["T", 0.9, 1.95, 1.05, 1.35],
+          ["T", 0.1, 4.2, 1.05, 1.35],
+          ["T", 0.3, 4.2, 1.05, 1.35],
+          ["T", 0.5, 4.2, 1.05, 1.35],
+          ["T", 0.7, 4.2, 1.05, 1.35],
+          ["T", 0.9, 4.2, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.1, 1.95, 1.05, 1.35],
+          ["T", 0.3, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.7, 1.95, 1.05, 1.35],
+          ["T", 0.9, 1.95, 1.05, 1.35],
+          ["T", 0.1, 4.2, 1.05, 1.35],
+          ["T", 0.3, 4.2, 1.05, 1.35],
+          ["T", 0.5, 4.2, 1.05, 1.35],
+          ["T", 0.7, 4.2, 1.05, 1.35],
+          ["T", 0.9, 4.2, 1.05, 1.35],
+          ["D", 0.6, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.2, 1.05, 1.35],
+          ["T", 0.72, 4.2, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.2, 1.05, 1.35],
+          ["T", 0.72, 4.2, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [749.1, 3540.2],
+          [757.9, 3534.4]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [759.1, 3533.5],
+          [762.5, 3531.3]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 756.4, 3558.7, 3.5],
+      ["appleInBloom", 780.4, 3540.7, 4.6],
+      ["appleInBloom", 775.4, 3541.7, 3.5],
+      ["appleInBloom", 770.4, 3558.7, 3.8],
+      ["appleInBloom", 773.4, 3563.7, 3.6],
+      ["fruit", 761.4, 3566.7, 3.4]
+    ]
+  },
+  "replaces": [[767.1, 3551.4]]
+}
