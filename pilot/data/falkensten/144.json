@@ -1,0 +1,64 @@
+{
+  "id": "FALKENSTEN-144",
+  "title": "Selvikveien, sveitserhuset",
+  "facts": [
+    "Rødbrunt hus med hvite lister og bratt tak. Blomstrende frukttrær fylte hagen i 1960, og en mur støtter den mot veien"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002407",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står"
+  ],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når huset ble bygd",
+    "Veggene som ikke sees på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [308.7, 5373, 0.02, 9.2, 9, 3.6, 7.8],
+      "shape": "gable",
+      "wall": "#4f2b2b",
+      "roof": "#a39888",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.25, 1.2, 0.95, 1.25],
+          ["F", 0.75, 1.2, 0.95, 1.25],
+          ["D", 0.5, 0.4, 0.95, 2.05, "#6a4a35"]
+        ],
+        "l-1": [
+          ["F", 0.25, 1.2, 0.95, 1.25],
+          ["F", 0.75, 1.2, 0.95, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 0.95, 1.25],
+          ["F", 0.7, 1.2, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 0.95, 1.25],
+          ["F", 0.72, 1.2, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 298, 5369, 4.5],
+      ["fruit", 301, 5364, 4],
+      ["fruit", 295, 5376, 4.5],
+      ["fruit", 323, 5369, 4.5],
+      ["fruit", 325, 5380, 4]
+    ]
+  }
+}
