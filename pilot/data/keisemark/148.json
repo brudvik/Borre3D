@@ -1,0 +1,94 @@
+{
+  "id": "KEISEMARK-148",
+  "title": "Billes gate 1, nytt hus",
+  "from": "1964-05-18",
+  "facts": [
+    "Da Widerøe fotograferte i juli 1960, var det ikke noe hus her. I flyfotoet fra 18. mai 1964 står huset ferdig",
+    "Målt i flyfotoet fra 1964 er huset omtrent 11,2 x 8,0 m, og dagens laserhøyder gir et møne 4,9 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002411: tomta før huset kom",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Akkurat når huset ble bygd. Datoen på kortet er dagen for flyfotoet, som er det første som viser det",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Hekken mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Billes gate 1",
+  "property": "130/289",
+  "buildings": [
+    {
+      "box": [679.3, 4627.3, -0.221, 11.2, 8.0, 3.42, 4.93],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#7a6a5a",
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.74,
+        "boarded": true,
+        "wallKind": 2,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -2.12,
+            "to": 5.63,
+            "out": 1.54,
+            "high": 2.51,
+            "low": 2.51,
+            "roof": "deck",
+            "features": []
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["F", 0.17, 1.59, 1.35, 1.15]],
+        "l-1": [
+          ["F", 0.17, 1.59, 1.35, 1.15],
+          ["F", 0.5, 1.59, 1.35, 1.15],
+          ["F", 0.83, 1.59, 1.35, 1.15],
+          ["D", 0.67, 0.64, 0.95, 2.05]
+        ],
+        "g1": [
+          ["F", 0.28, 1.59, 1.35, 1.15],
+          ["F", 0.72, 1.59, 1.35, 1.15]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.59, 1.35, 1.15],
+          ["F", 0.72, 1.59, 1.35, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [691.1, 4634.3],
+          [682.5, 4644.0]
+        ],
+        1.1,
+        0.7
+      ]
+    ],
+    "trees": [
+      ["broadleaf", 677.6, 4634.6, 5.0],
+      ["appleInBloom", 671.6, 4632.6, 3.0],
+      ["appleInBloom", 671.6, 4636.6, 3.5],
+      ["appleInBloom", 688.6, 4623.6, 3.9],
+      ["fruit", 696.6, 4626.6, 3.4]
+    ],
+    "bushes": [
+      ["bush", 682.6, 4640.6, 1.6],
+      ["bush", 688.6, 4632.6, 1.6]
+    ]
+  },
+  "replaces": [[680.5, 4626.2]]
+}
