@@ -14,6 +14,9 @@ const DUSK = 0.55;
 /** Farther away than this, no lamp gives any light that can be seen, in metres. */
 const LAMP_REACH = 130;
 
+/** How much nearer than the next a lamp must be to give all its light, in metres. */
+const TAKES_OVER = 6;
+
 /** All the lamps: where they are in the picture, and how strong. */
 const outdoorLamps = [];
 
@@ -59,10 +62,11 @@ export function updateOutdoorLamps() {
     .sort((a, b) => a.away - b.away);
   for (let i = 0; i < NEAR_LAMPS; i++) {
     const lamp = near[i];
-    // a lamp far away fades in, so that it does not come with a jump
+    // a lamp far away fades in, and so does one that takes over from another, so that none comes with a jump
     if (lamp) {
       const { x, y, z } = lamp.place;
-      const share = Math.min(1, (LAMP_REACH - lamp.away) / 30);
+      const next = near[NEAR_LAMPS]?.away ?? LAMP_REACH;
+      const share = Math.min(1, (LAMP_REACH - lamp.away) / 30, (next - lamp.away) / TAKES_OVER);
       uDoorLamps.value[i].set(x, y, z, lamp.strength * share);
     } else uDoorLamps.value[i].set(0, 0, 0, 0);
   }

@@ -4,6 +4,7 @@
 import { createBuilder } from '../core/builder.js';
 import { launchBoats } from '../landmarks/harbour-boats.js';
 import { buildEastShore } from './east-shore.js';
+import { furnishCrossing } from './harbour-crossing.js';
 import { buildTrafficIslands } from './harbour-square.js';
 import { buildPromenade } from './horten-promenade.js';
 import { buildHortenQuays } from './horten-quay.js';
@@ -30,6 +31,7 @@ export function buildFerryHarbours() {
   buildHortenSheds(parts);
   buildPromenade(parts);
   buildTrafficIslands(parts);
+  furnishCrossing();
   launchBoats(HORTEN_BOATS);
   moorHydrofoil();
   createBuilder(0, 0, 0, 0, parts).finish();
