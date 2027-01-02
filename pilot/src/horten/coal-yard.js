@@ -154,11 +154,11 @@ function heapCoal(build) {
 /** Paints the name of the firm on the side of the wall that faces the harbour. */
 function paintFirmName() {
   const [x, y, angle] = NAME_ON_WALL;
-  const map = canvasTexture(1024, 48, (c) => {
-    c.font = '700 44px Arial,sans-serif';
+  const map = canvasTexture(2048, 96, (c) => {
+    c.font = '700 92px Arial,sans-serif';
     c.textAlign = 'center';
-    c.fillStyle = '#4c4a46';
-    c.fillText('HORTENS BRÆNDSELFORRETNING', 512, 40, 1010);
+    c.fillStyle = '#211f1b';
+    c.fillText('HORTENS BRÆNDSELFORRETNING', 1024, 81, 2020);
   });
   const letters = standardMaterial({ map, transparent: true, roughness: 0.9 });
   letters.userData.noShadow = true;
