@@ -1,0 +1,58 @@
+{
+  "id": "NYKIRKE-029",
+  "title": "Hvitt hus i skogkanten",
+  "facts": [
+    "Hvitt hus med lyst tak. Skogen gikk helt inn til hagen på to sider, og på vestsiden var det en åpen sandplass"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 3. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 141426",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når huset ble bygd",
+    "Veggene som ikke sees på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Myraveien 17",
+  "property": "72/56",
+  "buildings": [
+    {
+      "box": [-3624, 4991.4, -1.17, 11, 8.8, 3.9, 6.9],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#a8a399",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-1.2, 0, "white"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 1.2, 0.95, 1.25],
+          ["F", 0.5, 1.2, 0.95, 1.25],
+          ["D", 0.83, 0.4, 0.95, 2.05, "#8a5a3a"]
+        ],
+        "l-1": [
+          ["F", 0.17, 1.2, 0.95, 1.25],
+          ["F", 0.83, 1.2, 0.95, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 0.95, 1.25],
+          ["F", 0.7, 1.2, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 0.95, 1.25],
+          ["F", 0.72, 1.2, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    }
+  ]
+}
