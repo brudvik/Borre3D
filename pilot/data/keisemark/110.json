@@ -1,0 +1,116 @@
+{
+  "id": "KEISEMARK-110",
+  "title": "Aschehougs gate 20, kremhvitt hus",
+  "facts": [
+    "To etasjes kremhvitt hus med skifergrått valmet tak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees utbygg",
+    "Målt i flyfotoet fra 1964 er huset omtrent 9,2 x 9,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002447: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Hekken mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Aschehougs gate 20",
+  "property": "131/39",
+  "buildings": [
+    {
+      "box": [818.5, 4219.3, 1.034, 9.2, 9.0, 5.2, 7.6],
+      "shape": "hip",
+      "wall": "#e6dfc8",
+      "roof": "#6f7a86",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "boarded": true,
+        "wallKind": 2,
+        "annexes": [
+          {
+            "face": "g",
+            "from": -8.47,
+            "to": -3.97,
+            "out": 3.01,
+            "high": 3.78,
+            "low": 3.1,
+            "roof": "lean",
+            "features": [
+              ["T", 0.27, 1.95, 1.05, 1.25],
+              ["T", 0.73, 1.95, 1.05, 1.25]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.8, 1.05, 1.35],
+          ["T", 0.72, 3.8, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.8, 1.05, 1.35],
+          ["T", 0.72, 3.8, 1.05, 1.35],
+          ["D", 0.5, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.8, 1.05, 1.35],
+          ["T", 0.72, 3.8, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.8, 1.05, 1.35],
+          ["T", 0.72, 3.8, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [815.3, 4232.5],
+          [825.6, 4226.3]
+        ],
+        1.1,
+        0.7
+      ],
+      [
+        [
+          [827.3, 4225.2],
+          [831.5, 4222.6]
+        ],
+        1.1,
+        0.7
+      ]
+    ],
+    "trees": [
+      ["broadleaf", 833.8, 4219.6, 4.3],
+      ["fruit", 824.8, 4209.6, 3.7],
+      ["appleInBloom", 828.8, 4233.6, 4.5],
+      ["appleInBloom", 836.8, 4217.6, 3.4],
+      ["appleInBloom", 805.8, 4229.6, 4.0]
+    ],
+    "bushes": [
+      ["bush", 812.8, 4228.6, 1.4],
+      ["bush", 837.8, 4213.6, 1.2]
+    ]
+  },
+  "replaces": [[819.1, 4218.8]]
+}
