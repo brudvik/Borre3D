@@ -1,0 +1,124 @@
+{
+  "id": "HORTEN-1079",
+  "title": "Haakons gate 24B, hvitt hus",
+  "facts": [
+    "To etasjes hvitt hus med rødt saltak, slik fargefotoet fra 1960 viser",
+    "På fotoet sees utbygg",
+    "Målt i flyfotoet fra 1964 er huset omtrent 13,0 x 8,8 m, og dagens laserhøyder gir et møne 8,4 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002615. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Haakons gate 24B",
+  "property": "127/291",
+  "buildings": [
+    {
+      "box": [800.7, 2887.6, 1.645, 13.0, 8.8, 6.27, 8.43],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#9c4f42",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -5.15,
+            "to": -2.65,
+            "out": 1.5,
+            "high": 3.85,
+            "low": 3.3,
+            "roof": "gable",
+            "features": [["T", 0.5, 1.9, 1.1, 1.3]]
+          },
+          {
+            "face": "l",
+            "from": 3.3,
+            "to": 5.8,
+            "out": 1.5,
+            "high": 3.85,
+            "low": 3.3,
+            "roof": "gable",
+            "features": [["T", 0.5, 1.9, 1.1, 1.3]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.7, 1.95, 1.05, 1.35],
+          ["T", 0.1, 4.54, 1.05, 1.35],
+          ["T", 0.3, 4.54, 1.05, 1.35],
+          ["T", 0.5, 4.54, 1.05, 1.35],
+          ["T", 0.7, 4.54, 1.05, 1.35],
+          ["T", 0.9, 4.54, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.17, 4.54, 1.05, 1.35],
+          ["T", 0.5, 4.54, 1.05, 1.35],
+          ["T", 0.83, 4.54, 1.05, 1.35],
+          ["D", 0.67, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.54, 1.05, 1.35],
+          ["T", 0.72, 4.54, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.5, 4.54, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [789.4, 2875.4],
+          [789.0, 2883.4]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [788.8, 2885.4],
+          [788.1, 2898.4]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 793.0, 2892.9, 3.5],
+      ["appleInBloom", 791.0, 2896.9, 3.7],
+      ["fruit", 806.0, 2900.9, 3.3],
+      ["fruit", 798.0, 2896.9, 3.0],
+      ["fruit", 791.0, 2902.9, 4.4],
+      ["fruit", 811.0, 2889.9, 3.1],
+      ["appleInBloom", 812.0, 2882.9, 3.6]
+    ]
+  },
+  "replaces": [[801.4, 2887.5]]
+}
