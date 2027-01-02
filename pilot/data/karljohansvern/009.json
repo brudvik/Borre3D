@@ -3,11 +3,13 @@
   "title": "Verftsporten, porten til Marinens Hovedverft",
   "facts": [
     "Ferdig i 1859, av teglstein uten puss. Huset var vakthus og port i muren mellom verftet og marinebyen",
+    "På sørgavlen sitter tre buevinduer i en stor blindbue, med par av smale nisjer med trappede topper på hver side. Under er det fire vinduer i rad med brutte murbånd over",
     "I første etasje var det vakt, arrest, rettslokale, brannvesen og politi. Vaktrommet med arresten ved siden av kan du gå inn i",
     "Horten tekniske skole holdt til her fra 1859/60. Den flyttet til Skippergata i november 1952",
     "Etter krigen var det kontorer for verftet her, til det nye kontorbygget sto ferdig på 1950-tallet",
     "Karljohansvern hadde eget politi- og brannkorps med vanlige politiuniformer omkring 1950. De hadde vakt i porten og gikk runder om natten",
-    "Muren sør for porten sto rett overfor kirken. Muren kom i 1850-årene, i stedet for et plankegjerde"
+    "Muren sør for porten sto rett overfor kirken. Muren kom i 1850-årene, i stedet for et plankegjerde",
+    "I 1962 lå det brostein foran porten, og busser ventet utenfor når arbeidsdagen var slutt. Da sto det også ei lav portstue av tegl rett sør for huset. I flyfotoet fra 18. mai 1964 er den borte"
   ],
   "sources": [
     "Landsverneplan for Forsvaret, Karljohansvern (inventar 0111 og 0854)",
@@ -15,6 +17,8 @@
     "Borreminne 2018, s. 38, «200 år med skole på marinestasjonen» (https://www.borreminne.com/article/488-200-ar-med-skole-pa-marinestasjonen)",
     "Borreminne 2005, s. 23–29, «Horten ingeniørhøgskole 1855–2005» (https://www.borreminne.com/article/284-horten-ingeniorhogskole-1855-2005)",
     "Hortenleksikon, «Verftsporten» (https://hortenleksikon.min-sky.org/artikkel/verftsporten)",
+    "Fotografi, «Arbeidsdag slutt», 1962, gjengitt av «Horten før og nå»: sørgavlen, arkaden og brosteinen",
+    "Fotografi av Kaja Eides vei, 1950-årene, gjengitt av «Horten før og nå»: asfalten og det hvite stakittet",
     "Foto fra 2008 av Jensens (Wikimedia Commons, falt i det fri): fasaden mot gaten",
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene, tårnet og muren",
     "Skråfoto i farger fra Widerøe, 8. juni 1967 (Nasjonalbiblioteket, falt i det fri), nr. 176046: takene og murene",
@@ -24,17 +28,31 @@
     "Hvordan siden mot verftet så ut. Den er tegnet lik siden mot gaten",
     "Hva tårnet i nordenden ble brukt til. Det er tatt for et trappehus",
     "Møblene i vaktrommet, og om porten sto åpen om dagen",
-    "Hva de gamle klasserommene ble brukt til i 1964"
+    "Hva de gamle klasserommene ble brukt til i 1964",
+    "Hva som sto på skiltene på hjørnet, og om nordgavlen var lik den i sør"
   ],
   "basis": "drawn",
   "colours": "Rød teglstein, hvite vinduer, grågrønn port og svart glasert tegl. Vestre takflate mot sør er lysere på flyfotoet, og er tegnet med rød tegl",
   "buildings": [
     {
-      "box": [2085.86, 4876.1, 1.5376, 33.4, 13.6, 9.9, 13.1],
+      "box": [2085.94, 4874, 1.5376, 29.9, 15.6, 9.9, 13.1],
       "shape": "gable",
       "wall": "#a67a60",
       "roof": "#2e3236",
       "drawn": true
     }
-  ]
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [2111.5, 4873.3],
+          [2139, 4873.6],
+          [2166, 4873.2]
+        ],
+        "pickets",
+        1.05
+      ]
+    ]
+  }
 }

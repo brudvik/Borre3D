@@ -9,7 +9,7 @@ import { paint } from '../../core/materials.js';
 export const YARD_GATE = { at: [2085.82, 4873.9], angle: (88.1 * Math.PI) / 180 };
 
 /** Where the walls are: half the length, half the middle part, and the walls across, from the yard to the street. */
-export const GATE_WALLS = { half: 14.9, middle: 6, yard: -7.2, front: 1.7, street: 6 };
+export const GATE_WALLS = { half: 14.9, middle: 6, yard: -7.4, front: 5.6, street: 8.1 };
 
 /** Heights above the ground: the eaves and the ridge of the wings, and the deck over the arcades. */
 export const GATE_HEIGHTS = { eaves: 9.9, ridge: 13.05, deck: 4.25, parapet: 5.15, porch: 0.34 };
@@ -28,15 +28,15 @@ export const HIGH_STEPS = [
 
 /** The steps of the gables at the ends. */
 export const END_STEPS = [
-  [4.45, 10.9],
-  [3.7, 11.6],
-  [2.8, 12.3],
-  [1.9, 13],
-  [0.8, 13.7],
+  [6.5, 11.05],
+  [5.15, 11.8],
+  [3.8, 12.55],
+  [2.45, 13.3],
+  [1, 14.1],
 ];
 
 /** The guardroom and the cell beside the gateway: from and to along X and Z. */
-export const GUARD_ROOMS = { guard: [-5.6, -1.9, 0.9, 5.6], cell: [-5.6, -1.9, -2.2, 0.75], height: 3.3 };
+export const GUARD_ROOMS = { guard: [-5.6, -1.9, 3, 7.7], cell: [-5.6, -1.9, -0.1, 2.85], height: 3.3 };
 
 /** The materials outside. */
 export const gateLooks = () => ({
