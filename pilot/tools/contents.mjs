@@ -76,6 +76,7 @@ export const IMAGES = {
   churchGlass: 'church-glass.jpg',
   startMemorial: 'start-memorial.jpg',
   photo1960: 'photo-1960.jpg',
+  spartacus: 'film-poster-spartacus.webp',
 };
 
 /** Pictures cut from photographs of the church inside, named `church-altarpiece` and so on. */

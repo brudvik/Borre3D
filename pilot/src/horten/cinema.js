@@ -2,49 +2,17 @@
  * @file Horten kino from 1936, in brick with a flat roof, by the architect Kristofer Lange.
  *
  * The front is from two photographs of Torget from about 1964: nine windows, a clock without a face, the name on
- * the canopy, and a tobacconist nearest the bank. The cases with posters are from a colour film of the 1960s, and the
- * posters are made up. Sizes are from the aerial photo of 1954.
+ * the canopy, and a tobacconist nearest the bank. The cases with posters are from a colour film of the 1960s. What
+ * hangs in them is in film-posters.js. Sizes are from the aerial photo of 1954.
  */
-import { canvasTexture, paint, standardMaterial } from '../core/materials.js';
+import { paint } from '../core/materials.js';
 import { drawTownWindow, drawingBoard } from '../houses/front-board.js';
 import { hangLetters } from '../houses/letters.js';
 import { DOOR_GLASS, drawAwning, drawShop, hangShopSign } from '../houses/street-shops.js';
 import { boxHouse, startHouse } from './drawn-house.js';
+import { posterCase } from './film-posters.js';
 import { growClimber } from '../semb/manor-climbers.js';
 import { standIceCreamBoy } from './ice-cream-sign.js';
-
-/** Sky, hill or figure, and lettering of the posters. */
-const FILM_POSTERS = [
-  ['#27415f', '#c9563a', '#efe2b8', 'I KVELD'],
-  ['#8a2f28', '#e2b04a', '#f4ead0', 'NESTE FILM'],
-  ['#35503f', '#d8c48a', '#f1ead6', 'KOMMER'],
-];
-
-/** The posters side by side, as one picture for each case. */
-function posterCase() {
-  const map = canvasTexture(384, 192, (c) => {
-    c.fillStyle = '#1f1c1a';
-    c.fillRect(0, 0, 384, 192);
-    for (const [i, [sky, shape, letters, text]] of FILM_POSTERS.entries()) {
-      const x = 10 + i * 124;
-      c.fillStyle = sky;
-      c.fillRect(x, 10, 116, 172);
-      c.fillStyle = shape;
-      c.beginPath();
-      if (i == 0) c.arc(x + 58, 100, 36, 0, 7);
-      else if (i == 1) c.rect(x + 34, 58, 48, 84);
-      else c.ellipse(x + 58, 118, 48, 26, 0, 0, 7);
-      c.fill();
-      c.fillStyle = letters;
-      c.font = '700 19px Arial,sans-serif';
-      c.textAlign = 'center';
-      c.fillText(text, x + 58, 36, 106);
-      c.fillRect(x + 16, 160, 84, 4);
-      c.fillRect(x + 28, 169, 60, 3);
-    }
-  });
-  return standardMaterial({ map, roughness: 0.5 });
-}
 
 /**
  * The clock on the bricks: twelve strokes in a ring, and two hands.
