@@ -1,0 +1,107 @@
+{
+  "id": "BORRE-391",
+  "title": "Hyttene på østsiden av Borrevannet",
+  "facts": ["To hytter og en bu i den bratte lia rett over vannet"],
+  "sources": [
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Hvem som bodde der i 1964", "Når huset ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Knudsrødveien 79",
+  "property": "26/23",
+  "buildings": [
+    {
+      "box": [-839.5, 3586, 1.5, 9, 6.6, 2.6, 4.6],
+      "shape": "gable",
+      "wall": "#6e5140",
+      "roof": "#c9c7bf",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0.3, 0, "white"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.25, 1.2, 0.95, 1.25],
+          ["F", 0.75, 1.2, 0.95, 1.25],
+          ["D", 0.5, 0.4, 0.95, 2.05, "#5f6b62"]
+        ],
+        "l-1": [
+          ["F", 0.25, 1.2, 0.95, 1.25],
+          ["F", 0.75, 1.2, 0.95, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 0.95, 1.25],
+          ["F", 0.7, 1.2, 0.95, 1.25],
+          ["F", 0.5, 3.3, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 0.95, 1.25],
+          ["F", 0.72, 1.2, 0.95, 1.25],
+          ["F", 0.5, 3.3, 0.95, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-850, 3567, 1.55, 8, 6, 2.6, 4.6],
+      "shape": "gable",
+      "wall": "#6e5140",
+      "roof": "#c9c7bf",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-0.7, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.25, 1.2, 0.95, 1.25],
+          ["F", 0.75, 1.2, 0.95, 1.25],
+          ["D", 0.5, 0.4, 0.95, 2.05, "#5f6b62"]
+        ],
+        "l-1": [
+          ["F", 0.25, 1.2, 0.95, 1.25],
+          ["F", 0.75, 1.2, 0.95, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 0.95, 1.25],
+          ["F", 0.7, 1.2, 0.95, 1.25],
+          ["F", 0.5, 3.3, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 0.95, 1.25],
+          ["F", 0.72, 1.2, 0.95, 1.25],
+          ["F", 0.5, 3.3, 0.95, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-848.5, 3536.7, -0.15, 6, 4, 2.1, 2.9],
+      "shape": "gable",
+      "wall": "#857a6c",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.52, 0.05, 1, 2.05, "#5f554c"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ]
+}
