@@ -1,0 +1,86 @@
+{
+  "id": "HORTEN-880",
+  "title": "Rødt uthus ved Fjordveien 10C",
+  "facts": [
+    "Rødt uthus med rødt saltak, slik fargefotoet fra 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 14,5 x 8,0 m",
+    "Huset er borte i dag, eller bygd om så mye at høyden ikke stemmer lenger"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002477. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger"
+  ],
+  "missing": [
+    "Hvem som holdt til her",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [1356.5, 2302.0, 0.0, 14.5, 8.0, 3.41, 6.61],
+      "shape": "gable",
+      "wall": "#8c3a33",
+      "roof": "#9c4f42",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.73,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [["T", 0.5, 1.58, 1.05, 1.35]],
+        "l-1": [
+          ["T", 0.12, 1.58, 1.05, 1.35],
+          ["T", 0.38, 1.58, 1.05, 1.35],
+          ["T", 0.62, 1.58, 1.05, 1.35],
+          ["T", 0.88, 1.58, 1.05, 1.35],
+          ["D", 0.5, 0.63, 0.95, 2.05]
+        ],
+        "g1": [],
+        "g-1": [
+          ["T", 0.28, 1.58, 1.05, 1.35],
+          ["T", 0.72, 1.58, 1.05, 1.35],
+          ["T", 0.5, 4.02, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1342.5, 2317.0],
+          [1340.6, 2313.0]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [1340.0, 2311.6],
+          [1334.3, 2299.3]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 1366.8, 2293.3, 4.6],
+      ["appleInBloom", 1366.8, 2303.3, 3.2]
+    ],
+    "bushes": [
+      ["bush", 1367.8, 2307.3, 1.4],
+      ["bush", 1352.8, 2309.3, 1.4],
+      ["bush", 1372.8, 2307.3, 1.6],
+      ["bush", 1361.8, 2313.3, 1.5],
+      ["bush", 1345.8, 2315.3, 1.6]
+    ]
+  },
+  "replaces": [[1356.5, 2302.0]]
+}
