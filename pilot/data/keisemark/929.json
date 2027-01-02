@@ -1,0 +1,76 @@
+{
+  "id": "KEISEMARK-929",
+  "title": "Gamleveien 8, gult hus",
+  "facts": [
+    "Gult hus med brunt saltak, slik fargefotoet fra 1960 viser",
+    "På fotoet sees ark",
+    "Målt i flyfotoet fra 1964 er huset omtrent 11,0 x 6,0 m",
+    "Huset er borte i dag, eller bygd om så mye at høyden ikke stemmer lenger"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002408. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord, sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Gamleveien 8",
+  "property": "130/304",
+  "buildings": [
+    {
+      "box": [204.5, 5029.5, 1.4, 11.0, 6.0, 3.4, 6.6],
+      "shape": "gable",
+      "wall": "#d9b65c",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.73,
+        "wings": [
+          {
+            "from": -1.5,
+            "to": 1.5,
+            "out": 0.06,
+            "eave": 3.65,
+            "ridge": 5.25,
+            "shape": "gable",
+            "features": [["T", 0.5, 2.5, 0.95, 1.2]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.58, 1.05, 1.35],
+          ["T", 0.5, 1.58, 1.05, 1.35],
+          ["T", 0.83, 1.58, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.58, 1.05, 1.35],
+          ["T", 0.5, 1.58, 1.05, 1.35],
+          ["T", 0.83, 1.58, 1.05, 1.35],
+          ["D", 0.67, 0.63, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.58, 1.05, 1.35],
+          ["T", 0.72, 1.58, 1.05, 1.35],
+          ["T", 0.5, 4.01, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.58, 1.05, 1.35],
+          ["T", 0.72, 1.58, 1.05, 1.35],
+          ["T", 0.5, 4.01, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {},
+  "replaces": [[204.5, 5029.5]]
+}
