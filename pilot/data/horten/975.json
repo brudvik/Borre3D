@@ -1,0 +1,74 @@
+{
+  "id": "HORTEN-975",
+  "title": "Grendeveien 1B, hvitt hus",
+  "facts": [
+    "Hvitt hus med rødt saltak, slik fargefotoet fra 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,5 x 9,0 m, og dagens laserhøyder gir et møne 7,8 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002587. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og nordøst sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Grendeveien 1B",
+  "property": "21/116",
+  "buildings": [
+    {
+      "box": [542.2, 2177.5, 0.678, 10.5, 9.0, 3.94, 7.82],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#9c4f42",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.97,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.82, 1.05, 1.35],
+          ["T", 0.72, 1.82, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.82, 1.05, 1.35],
+          ["T", 0.5, 1.82, 1.05, 1.35],
+          ["T", 0.83, 1.82, 1.05, 1.35],
+          ["D", 0.67, 0.87, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.82, 1.05, 1.35],
+          ["T", 0.72, 1.82, 1.05, 1.35],
+          ["T", 0.28, 4.42, 0.95, 1.15],
+          ["T", 0.72, 4.42, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.5, 1.82, 1.05, 1.35],
+          ["T", 0.5, 4.47, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 546.5, 2171.8, 3.5],
+      ["appleInBloom", 551.5, 2181.8, 3.8],
+      ["appleInBloom", 553.5, 2185.8, 3.3],
+      ["appleInBloom", 558.5, 2177.8, 4.5],
+      ["fruit", 549.5, 2184.8, 3.7],
+      ["appleInBloom", 532.5, 2183.8, 3.5]
+    ],
+    "bushes": [["bush", 537.5, 2184.8, 1.2]]
+  },
+  "replaces": [[542.0, 2177.9]]
+}
