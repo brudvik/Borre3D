@@ -87,6 +87,7 @@ function describe(record, parts, drawn) {
     // the walls below a flat roof end at the eaves on all sides, as below a hipped one
     isHipped: record.shape == 'hip' || !!parts.flat,
     isUneven: !!parts.uneven,
+    isMasonry: [5, 6].includes(parts.wallKind), // plaster or brick, without boards at the corners
     hasPlainGables: parts.plainGables, // an old house without decorated gables
     isLean, // one slope, highest at the wall l1
     halfHip: parts.halfHip,

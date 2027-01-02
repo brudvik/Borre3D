@@ -14,7 +14,8 @@
     "Gjengangeren 30. april 1955 og 1. juni 1957 (nb.no)",
     "Loddrett flyfoto 18. mai 1964 (norgeibilder.no): mål, overlys og det som lå på plassen",
     "Gjengangeren 16. desember 1964, s. 7: «Pålitelig vikar søkes til bensinstasjon» (nb.no)",
-    "Norges handelskalender 1958/59, 1962/63 og 1964/65, «Bensinstasjoner» under Horten (nb.no)"
+    "Norges handelskalender 1958/59, 1962/63 og 1964/65, «Bensinstasjoner» under Horten (nb.no)",
+    "Foto av kontoret og verkstedet fra gårdsplassen, trykt bilde uten år, tatt etter at kontoret fikk en tredje etasje. Ukjent fotograf. Brukt til sammenligning: pussen, vinduene mot gården og hvordan verkstedet er bygd inntil"
   ],
   "missing": [
     "Når den vestre delen av den store hallen sto ferdig. På flyfotoet fra mai 1964 er den der",
@@ -22,7 +23,8 @@
     "Vinduene mot vest og nord i den store hallen er antatt",
     "Forsiden mot veien er tegnet etter et bilde fra omkring 1950. Skiltet med firmanavnet er antatt",
     "Fargene på pumpene og BP-skiltet er antatt",
-    "Hva bygningen i sør ble brukt til. Portene er antatt"
+    "Hva bygningen i sør ble brukt til. Portene er antatt",
+    "Når kontoret fikk den tredje etasjen. Den er ikke tegnet, for på bildene fra 1960 er det to"
   ],
   "basis": "drawn",
   "buildings": [
@@ -61,16 +63,17 @@
           },
           "l1": {
             "floors": [
-              [4.2, 1.4, 1.3, [2, 5, 9, 12, 16, 20]],
-              [1.3, 1.1, 1.4, [2, 5, 9]]
+              [4.2, 1.4, 1.6, [4, 9.2, 16.1, 18.5]],
+              [4.2, 1.4, 0.75, [13.7]],
+              [1.25, 1.35, 1.6, [4, 9]]
             ],
             "frame": "#efebe0",
             "bands": [3.6]
           },
           "g-1": {
             "floors": [
-              [4.2, 1.4, 1.2, [2, 5, 8]],
-              [1.2, 1.1, 1.4, [2, 5, 8]]
+              [4.2, 1.4, 1.15, [1.95, 4.8, 7.6]],
+              [1.15, 1.4, 1.15, [1.95, 4.8, 7.6]]
             ],
             "frame": "#efebe0",
             "bands": [3.6]
@@ -80,11 +83,12 @@
             "frame": "#efebe0",
             "bands": [3.6]
           }
-        }
+        },
+        "wallKind": 5
       }
     },
     {
-      "box": [479.6, 1905, -0.38, 33, 15, 4.6, 4.6],
+      "box": [478.39, 1905.48, -0.38, 35.6, 15, 4.6, 4.6],
       "shape": "flat",
       "wall": "#c8d1ba",
       "roof": "#5f6366",
@@ -99,27 +103,28 @@
         "fronts": {
           "l1": {
             "floors": [
-              [3.35, 0.95, 2.8, [31.1]],
-              [1.5, 1.7, 2.6, [6.9]],
-              [1.5, 1.7, 2.6, [21]],
-              [1.2, 1.3, 1.4, [31.8]]
+              [3.35, 0.95, 2.8, [33.7]],
+              [1.5, 1.7, 2.6, [9.5]],
+              [1.5, 1.7, 2.6, [23.6]],
+              [1.2, 1.3, 1.4, [34.4]]
             ],
             "frame": "#efebe0",
             "shop": {
               "high": 3.5,
               "wood": "#dfe2d6",
               "openings": [
-                ["P", 10.1, 13.4],
-                ["P", 14.5, 17.7],
-                ["P", 24.2, 27.4],
-                ["D", 29.6, 30.6]
+                ["P", 12.7, 16.0],
+                ["P", 17.1, 20.3],
+                ["P", 26.8, 30.0],
+                ["D", 32.2, 33.2]
               ]
             }
           },
           "l-1": {},
           "g1": {},
           "g-1": {}
-        }
+        },
+        "wallKind": 5
       },
       "base": 37.45
     },

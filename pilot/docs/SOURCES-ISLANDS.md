@@ -90,9 +90,15 @@ owned the cabins.
 
 ## The bridge over Løvøysund (OYENE-035)
 
+The trestles, the white rails with struts, the gate with its round signs, the lamps, the abutment of concrete and the
+guard house (the last two buildings of OYENE-037) are drawn from a printed photo without a year, taken from the shore of
+Løvøya (photographer unknown, used for comparison, not in the project). That the gate stood there in 1964 is assumed: the
+aerial photo of 18 May 1964 has a dark spot by the rail at the same place.
+
 The line, the length and the width are from the photo of 1964, and the road meets the ground of today's laser heights at
 both ends, about four metres above the sea. [ut.no](https://ut.no/turforslag/115305) tells that the Germans built it on
-piles in the early 1940s, and that it stood until 1995. **Assumed:** the trestles, the beams, the planks and the rails.
+piles in the early 1940s, and that it stood until 1995. **Assumed:** the beams
+below the planks, and the colours.
 
 ## The jetties and the small boats (OYENE-036)
 

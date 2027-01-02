@@ -13,7 +13,7 @@ from .landscape_textures import smooth_step
 from .park_terrain import PARK
 from .paths import DATA
 from .raster import Canvas
-from .road_mask import road_channels, write_road_mask
+from .road_mask import lay_asphalt_on_setts, road_channels, write_road_mask
 from .roads import SETTS, Road, near_roads, shared_lines
 from .west_terrain import dense
 
@@ -120,6 +120,7 @@ def _write_mask():
     channels = road_channels(roads, mouth, canvas, houses=False)
     by_rails = canvas.stroke(read_config("north")["railway"], ASPHALT_WIDTH)
     channels[..., 0] = np.maximum(channels[..., 0], .3 * by_rails)
+    lay_asphalt_on_setts(channels, canvas)
     size = canvas.width // finer, canvas.height // finer
     small = cv2.resize((channels * 255).astype("f4"), size, interpolation=cv2.INTER_AREA)
     write_road_mask(DATA / f"road-mask-{NAME}.jpg", small.astype(np.uint8))

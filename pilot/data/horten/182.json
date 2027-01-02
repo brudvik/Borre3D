@@ -2,7 +2,8 @@
   "id": "HORTEN-182",
   "title": "Central Hotell, Storgata 45",
   "facts": [
-    "Lyseblå murgård i fire etasjer med hotell og restaurant, på hjørnet av Falsens gate. «Central» sto i hvite bokstaver over inngangen, og «Hotel» på veggen over",
+    "Lyseblå murgård i fire etasjer med hotell og restaurant, på hjørnet av Falsens gate. «Central» sto i hvite bokstaver over inngangen, og «Hotel» på veggen over. Hjørnet er skåret av, med en egen dør og en trapp",
+    "Et bilde fra før krigen viser huset med mørke felter under lyse buer, og «Central Hotel» malt med store bokstaver på veggen mot Falsens gate. I 1960 var alt malt lyseblått",
     "Navnet er kjent fra 1927. Grand Hotell overtok 1. februar 1958. I første etasje lå kafeteriaen Bagatelle fra mai 1960. 17. mai 1964 åpnet den klokken 9",
     "Taket mot Storgata og Falsens gate ble hevet i 1955, og i 1961 ble det innredet rom for de ansatte på loftet. Øverst på begge sider henger små, hvite balkonger",
     "Tegnet etter Widerøes fargefoto fra 1960, og målt i flyfotoet fra mai 1964"
@@ -10,28 +11,30 @@
   "sources": [
     "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/4e35b7983ae90990184e43cf294bf42a)",
     "Gjengangeren 1. februar 1927, 18. august 1955, 22. januar 1958, 13. februar 1960, 13. juni 1961 og 11. juli 1964 (nb.no)",
-    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Foto av hotellet fra Storgata, trykt bilde uten år, tatt før taket ble hevet i 1955. Ukjent fotograf. Brukt til sammenligning: det skårne hjørnet, trappen og veggen mot Falsens gate",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)"
   ],
   "missing": [
     "Når huset ble bygd",
     "Om Bagatelle hadde et eget skilt. Det er ikke funnet noe bilde av det",
-    "Hva som sto med falmede bokstaver på sørveggen",
-    "Nord- og vestsiden er antatt"
+    "Hva som sto med falmede bokstaver på sørveggen i 1960. «Central Hotel» er antatt, for det sto på den andre gavlen før krigen",
+    "Om døren på hjørnet var i bruk i 1964. Vestsiden, og balkongens plass mot Falsens gate, er antatt"
   ],
   "basis": "drawn",
   "buildings": [
     {
-      "box": [1522.9, 3389.9, 1.187, 18.8, 11, 13.2, 15.6],
+      "box": [1522.87, 3391.27, 1.217, 22.1, 11, 13.2, 15.6],
       "shape": "hip",
       "wall": "#b6c5d0",
       "roof": "#98958f",
       "street": "l1",
       "parts": {
         "chimneys": [
-          [-5.7, -0.7, "brick"],
-          [-2.1, -0.7, "brick"],
-          [2.8, -0.7, "brick"],
-          [4.1, -0.7, "brick"]
+          [-6.9, -0.7, "brick"],
+          [-3.3, -0.7, "brick"],
+          [1.6, -0.7, "brick"],
+          [2.9, -0.7, "brick"]
         ],
         "wallKind": 5,
         "plinth": 1.7,
@@ -70,16 +73,19 @@
               [0.45, 0.45, 0.75, [2.9]]
             ],
             "frame": "#efebe0",
-            "balconies": [[3.6, 11.2, 2.1, "#eeeadf"]]
+            "balconies": [[3.6, 11.2, 2.1, "#eeeadf"]],
+            "signs": [["CENTRAL HOTEL", 5.1, 10.3, 7.75, 0.72, null, "#c6d0d6", "plain"]]
           },
           "g1": {
             "floors": [
-              [2.35, 1.95, 1.75, [3, 7.6]],
-              [5.5, 1.95, 1.75, [3, 7.6]],
-              [8.65, 1.95, 1.75, [3, 7.6]]
+              [2.1, 2.2, 1.4, [9.3]],
+              [5.3, 2.2, 1.4, [9.3]],
+              [8.5, 2.2, 1.4, [9.3]],
+              [11.95, 0.95, 1, [4.4, 9.3]],
+              [0.45, 0.45, 0.75, [4.6]]
             ],
             "frame": "#efebe0",
-            "balconies": [[2, 11.2, 2.1, "#eeeadf"]]
+            "balconies": [[6.7, 11.2, 2.1, "#eeeadf"]]
           },
           "l-1": {
             "floors": [
@@ -88,12 +94,38 @@
               [8.8, 1.5, 1.05, [12, 16]]
             ],
             "frame": "#efebe0"
+          },
+          "c": {
+            "floors": [
+              [5.3, 2.2, 1.4, [1.84]],
+              [8.5, 2.2, 1.4, [1.84]],
+              [11.95, 0.95, 1, [1.84]]
+            ],
+            "frame": "#efebe0",
+            "panels": [
+              [1.0, 1.14, 0.75, 3.95, "#efebe0"],
+              [2.54, 2.68, 0.75, 3.95, "#efebe0"],
+              [1.14, 2.54, 3.81, 3.95, "#efebe0"],
+              [1.14, 2.54, 0.75, 1.6, "#54413a"],
+              [1.14, 2.54, 2.75, 3.05, "#54413a"],
+              [1.14, 2.54, 3.65, 3.81, "#54413a"],
+              [1.14, 1.3, 1.6, 2.75, "#54413a"],
+              [1.8, 1.88, 1.6, 2.75, "#54413a"],
+              [2.38, 2.54, 1.6, 2.75, "#54413a"],
+              [1.3, 1.8, 1.6, 2.75, "#2f3436"],
+              [1.88, 2.38, 1.6, 2.75, "#2f3436"],
+              [1.14, 1.3, 3.05, 3.65, "#54413a"],
+              [2.38, 2.54, 3.05, 3.65, "#54413a"],
+              [1.3, 2.38, 3.05, 3.65, "#3a4246"]
+            ]
           }
-        }
-      }
+        },
+        "cut": [1, 1, 2.6]
+      },
+      "base": 19.72
     },
     {
-      "box": [1513.6, 3390.7, 1.187, 13, 7.4, 12, 14.4],
+      "box": [1513.6, 3390.7, 1.217, 13, 7.4, 12, 14.4],
       "shape": "gable",
       "wall": "#b6c5d0",
       "roof": "#5d3f3c",
@@ -124,6 +156,42 @@
           "l1": {}
         }
       }
+    },
+    {
+      "box": [1518.25, 3399.97, 1.217, 9, 4.1, 12, 14.0],
+      "base": 19.72,
+      "shape": "gable",
+      "wall": "#b6c5d0",
+      "roof": "#5d3f3c",
+      "parts": {
+        "chimneys": [],
+        "wallKind": 5,
+        "plinth": 1.7,
+        "plinthColour": "#a39b8b",
+        "fronts": {
+          "g1": {
+            "floors": [
+              [2.8, 1.15, 0.75, [1.9]],
+              [5.95, 1.15, 0.75, [1.9]],
+              [9.1, 1.15, 0.75, [1.9]]
+            ],
+            "frame": "#efebe0"
+          },
+          "l-1": {
+            "floors": [
+              [2.3, 1.6, 1.05, [2.5, 6.5]],
+              [5.8, 1.5, 1.05, [2.5, 6.5]],
+              [8.8, 1.5, 1.05, [2.5, 6.5]]
+            ],
+            "frame": "#efebe0"
+          },
+          "g-1": {},
+          "l1": {}
+        }
+      }
     }
-  ]
+  ],
+  "garden": {
+    "steps": [[1531.38, 3399.5, -2.711, 2.0, 0.29, 20.45]]
+  }
 }
