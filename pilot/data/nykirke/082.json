@@ -1,0 +1,135 @@
+{
+  "id": "NYKIRKE-082",
+  "title": "Det lange toetasjes huset ved Sletterødveien",
+  "facts": [
+    "Langt, hvitt hus i to etasjer med stor ark og valm i den ene enden. To mørke uthus med lyst tak sto inntil på hver side",
+    "Huset var større enn de andre på stedet og kan ha hatt flere leiligheter"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 26. juni 1955 (Nasjonalbiblioteket, falt i det fri), nr. 085019 og 085029",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når huset ble bygd",
+    "Veggene som ikke sees på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Teienveien 7B",
+  "property": "100/46",
+  "buildings": [
+    {
+      "box": [-4377.6, 4914.7, 1.31, 18.2, 9.4, 5.0, 8.2],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#a8a399",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [
+          [-2, 0, "brick"],
+          [3, 0, "brick"]
+        ],
+        "dormers": [
+          {
+            "at": -3.5,
+            "width": 4.6,
+            "sill": 5.1,
+            "eave": 6.6,
+            "ridge": 7.5,
+            "shape": "lean",
+            "features": [
+              ["F", 0.25, 0.3, 1, 1.1],
+              ["F", 0.75, 0.3, 1, 1.1]
+            ]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.1, 1.2, 0.95, 1.25],
+          ["F", 0.5, 1.2, 0.95, 1.25],
+          ["F", 0.7, 1.2, 0.95, 1.25],
+          ["F", 0.9, 1.2, 0.95, 1.25],
+          ["D", 0.3, 0.4, 0.95, 2.05, "#7a3a34"],
+          ["F", 0.1, 3.9, 0.95, 1.25],
+          ["F", 0.3, 3.9, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25],
+          ["F", 0.7, 3.9, 0.95, 1.25],
+          ["F", 0.9, 3.9, 0.95, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.1, 1.2, 0.95, 1.25],
+          ["F", 0.5, 1.2, 0.95, 1.25],
+          ["F", 0.9, 1.2, 0.95, 1.25],
+          ["F", 0.1, 3.9, 0.95, 1.25],
+          ["F", 0.3, 3.9, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25],
+          ["F", 0.7, 3.9, 0.95, 1.25],
+          ["F", 0.9, 3.9, 0.95, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 0.95, 1.25],
+          ["F", 0.7, 1.2, 0.95, 1.25],
+          ["F", 0.3, 3.9, 0.95, 1.25],
+          ["F", 0.7, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 0.95, 1.25],
+          ["F", 0.72, 1.2, 0.95, 1.25],
+          ["F", 0.28, 3.9, 0.95, 1.25],
+          ["F", 0.72, 3.9, 0.95, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-4379.3, 4898.4, -0.29, 10.8, 4.9, 2.5, 4.0],
+      "shape": "gable",
+      "wall": "#7b3a36",
+      "roof": "#a8a399",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.35, 0.05, 2.3, 2.1, "#6c2b2e"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-4371.4, 4927.6, -0.25, 11, 4.8, 2.4, 3.8],
+      "shape": "gable",
+      "wall": "#7b3a36",
+      "roof": "#a8a399",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.35, 0.05, 2.3, 2.1, "#6c2b2e"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ]
+}
