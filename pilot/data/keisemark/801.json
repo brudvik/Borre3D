@@ -1,0 +1,73 @@
+{
+  "id": "KEISEMARK-801",
+  "title": "Uthus ved Åsen terrasse 7B",
+  "facts": ["Uthus, slik fargefotoet fra juli 1960 viser det", "Det er omtrent 24,5 x 6,8 m"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse og tak",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002450: vegger og farger"
+  ],
+  "missing": [
+    "Hvem som eide det, og hva det ble brukt til",
+    "Dører og høyder er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [1064.2, 3916.9, 1.87, 24.5, 6.8, 3.2, 5.8],
+      "shape": "gable",
+      "wall": "#a9aaa6",
+      "roof": "#8b8c88",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.05, 2.3, 2.0],
+          ["T", 0.75, 1.0, 0.9, 0.8]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1074.8, 3905.8],
+          [1070.5, 3919.7]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [1069.4, 3923.0],
+          [1065.5, 3935.4]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 1076.5, 3928.2, 4.5],
+      ["fruit", 1080.5, 3920.2, 4.3],
+      ["appleInBloom", 1075.5, 3932.2, 4.1],
+      ["appleInBloom", 1078.5, 3925.2, 4.3],
+      ["appleInBloom", 1082.5, 3917.2, 4.2]
+    ],
+    "bushes": [
+      ["bush", 1082.5, 3909.2, 1.5],
+      ["bush", 1061.5, 3932.2, 1.5]
+    ]
+  },
+  "replaces": [[1064.5, 3916.8]]
+}
