@@ -1,0 +1,77 @@
+{
+  "id": "KEISEMARK-064",
+  "title": "Amalie Jessens vei 15B, hvitt hus",
+  "facts": [
+    "To etasjes hvitt hus med lysegrått saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,0 x 9,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002583: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Amalie Jessens vei 15B",
+  "property": "128/361",
+  "buildings": [
+    {
+      "box": [693.5, 3603.2, 2.821, 10.0, 9.0, 5.2, 7.6],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#b9b8b0",
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.28, 1.95, 1.35, 1.15],
+          ["F", 0.72, 1.95, 1.35, 1.15],
+          ["F", 0.28, 4.0, 1.35, 1.15],
+          ["F", 0.72, 4.0, 1.35, 1.15]
+        ],
+        "l-1": [
+          ["F", 0.17, 1.95, 1.35, 1.15],
+          ["F", 0.5, 1.95, 1.35, 1.15],
+          ["F", 0.83, 1.95, 1.35, 1.15],
+          ["F", 0.17, 4.0, 1.35, 1.15],
+          ["F", 0.5, 4.0, 1.35, 1.15],
+          ["F", 0.83, 4.0, 1.35, 1.15],
+          ["D", 0.67, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["F", 0.28, 1.95, 1.35, 1.15],
+          ["F", 0.72, 1.95, 1.35, 1.15],
+          ["F", 0.28, 4.0, 1.35, 1.15],
+          ["F", 0.72, 4.0, 1.35, 1.15]
+        ],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 686.8, 3608.5, 3.4],
+      ["fruit", 682.8, 3610.5, 3.7],
+      ["fruit", 701.8, 3602.5, 3.8],
+      ["fruit", 692.8, 3611.5, 3.2],
+      ["fruit", 699.8, 3594.5, 3.7]
+    ],
+    "bushes": [
+      ["bush", 711.8, 3599.5, 1.7],
+      ["bush", 706.8, 3608.5, 1.6]
+    ]
+  },
+  "replaces": [[693.6, 3603.1]]
+}
