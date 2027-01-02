@@ -4,7 +4,8 @@
   "facts": [
     "Hvitt hus med tegltekt halvvalmet tak, slik fargefotoet fra 1960 viser",
     "Villaen er omgitt av store trær. Uthuset står ved oppkjørselen fra Sverres gate",
-    "På fotoet sees takopplett"
+    "På fotoet sees takopplett",
+    "Frukttrærne i hagen er plassert etter fargefotoet, der mange av dem blomstrer"
   ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
@@ -94,7 +95,14 @@
       [707.5, 2033.5],
       [727.5, 2044.5],
       [710.5, 2036.5]
-    ]
+    ],
+    "trees": [
+      ["appleInBloom", 702.7, 2048.1, 4.5],
+      ["birch", 696.5, 2054.4, 7.0],
+      ["fruit", 700.3, 2056.9, 3.5],
+      ["fruit", 703.8, 2044.2, 2.5]
+    ],
+    "bushes": [["bush", 721.1, 2049.6, 1.2]]
   },
   "replaces": [[722.8, 2050.8]]
 }
