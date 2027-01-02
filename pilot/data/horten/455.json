@@ -3,7 +3,8 @@
   "title": "Sverres gate 16, stort, gult hus på hjørnet",
   "facts": [
     "To etasjes gult hus med lysegrått valmet tak, slik fargefotoet fra 1960 viser",
-    "Huset har en fløy mot sør og ligger på hjørnet av Sverres gate og Hanchegata"
+    "Huset har en fløy mot sør og ligger på hjørnet av Sverres gate og Hanchegata",
+    "Frukttrærne i hagen er plassert etter fargefotoet, der mange av dem blomstrer"
   ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
@@ -92,5 +93,12 @@
         ]
       }
     }
-  ]
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 672.2, 2024.7, 2.5],
+      ["fruit", 672.6, 2021.5, 2.0],
+      ["fruit", 688.9, 2037.6, 2.5]
+    ]
+  }
 }
