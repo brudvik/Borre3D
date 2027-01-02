@@ -1,0 +1,66 @@
+{
+  "id": "KEISEMARK-045",
+  "title": "Seljestien 8",
+  "facts": ["Hus med lyst tak på en murt hylle i bakken. Seljestien fikk navnet sitt i 1959"],
+  "sources": [
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Gjengangeren, 22. mai 1959: https://www.nb.no/items/URN:NBN:no-nb_digavis_gjengangeren_null_null_19590522_109_115_1",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Hvem som bodde der i 1964", "Når huset ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Seljestien 8",
+  "property": "128/474",
+  "buildings": [
+    {
+      "box": [1106, 3727.5, -1.28, 17, 10, 3.2, 5.2],
+      "shape": "gable",
+      "wall": "#d8cba6",
+      "roof": "#9c7a6a",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-0.9, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.1, 1.2, 1.5, 1.2],
+          ["F", 0.5, 1.2, 1.5, 1.2],
+          ["F", 0.9, 1.2, 1.5, 1.2]
+        ],
+        "l-1": [
+          ["F", 0.1, 1.2, 1.5, 1.2],
+          ["F", 0.3, 1.2, 1.5, 1.2],
+          ["F", 0.5, 1.2, 1.5, 1.2],
+          ["F", 0.9, 1.2, 1.5, 1.2],
+          ["D", 0.7, 0.4, 0.95, 2.05, "#8a5a3a"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.5, 1.2],
+          ["F", 0.7, 1.2, 1.5, 1.2]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1.5, 1.2],
+          ["F", 0.72, 1.2, 1.5, 1.2]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1100, 3718.4],
+          [1107, 3716.6],
+          [1116, 3721]
+        ],
+        "stone",
+        0.9
+      ]
+    ]
+  }
+}
