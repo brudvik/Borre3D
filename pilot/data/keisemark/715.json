@@ -1,0 +1,103 @@
+{
+  "id": "KEISEMARK-715",
+  "title": "Vestre Braarudgate 17, hvitt hus",
+  "facts": [
+    "Hvitt hus med brunt saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 15,8 x 6,2 m, og dagens laserhøyder gir et møne 5,1 m over bakken",
+    "Ved siden av sto et uthus eller en garasje"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002403: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Vestre Braarudgate 17",
+  "property": "129/142",
+  "buildings": [
+    {
+      "box": [1340.3, 3984.2, 0.719, 15.8, 6.2, 2.79, 5.13],
+      "shape": "gable",
+      "wall": "#dfe6dc",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.39, 1.05, 1.35],
+          ["T", 0.5, 1.39, 1.05, 1.35],
+          ["T", 0.83, 1.39, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.12, 1.39, 1.05, 1.35],
+          ["T", 0.38, 1.39, 1.05, 1.35],
+          ["T", 0.62, 1.39, 1.05, 1.35],
+          ["T", 0.88, 1.39, 1.05, 1.35],
+          ["D", 0.5, 0.45, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35],
+          ["T", 0.5, 2.93, 0.95, 1.15]
+        ]
+      }
+    },
+    {
+      "box": [1329.7, 3985.3, 0.828, 12.2, 7.2, 3.2, 5.8],
+      "shape": "gable",
+      "wall": "#8b8d8b",
+      "roof": "#6f4b43",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.05, 2.3, 2.0],
+          ["T", 0.75, 1.0, 0.9, 0.8]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1338.6, 3997.5, 4.3],
+      ["fruit", 1335.6, 3995.5, 4.5],
+      ["fruit", 1347.6, 3994.5, 4.5],
+      ["appleInBloom", 1351.6, 3979.5, 4.1],
+      ["appleInBloom", 1348.6, 3976.5, 4.0]
+    ],
+    "bushes": [
+      ["bush", 1339.6, 3991.5, 1.2],
+      ["bush", 1347.6, 3982.5, 1.5]
+    ]
+  },
+  "replaces": [
+    [1342.2, 3983.2],
+    [1329.9, 3985.3]
+  ]
+}
