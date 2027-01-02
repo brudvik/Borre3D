@@ -1,0 +1,73 @@
+{
+  "id": "KEISEMARK-713",
+  "title": "Vestre Braarudgate 15B, rødt hus",
+  "facts": [
+    "Rødt hus med brunt saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 17,0 x 6,2 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002403: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Vestre Braarudgate 15B",
+  "property": "129/104",
+  "buildings": [
+    {
+      "box": [1362.3, 3962.1, 0.781, 17.0, 6.2, 3.4, 6.03],
+      "shape": "gable",
+      "wall": "#8c3a33",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.73,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.58, 1.05, 1.35],
+          ["T", 0.72, 1.58, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.1, 1.58, 1.05, 1.35],
+          ["T", 0.3, 1.58, 1.05, 1.35],
+          ["T", 0.5, 1.58, 1.05, 1.35],
+          ["T", 0.7, 1.58, 1.05, 1.35],
+          ["T", 0.9, 1.58, 1.05, 1.35],
+          ["D", 0.6, 0.63, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.58, 1.05, 1.35],
+          ["T", 0.72, 1.58, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.58, 1.05, 1.35],
+          ["T", 0.72, 1.58, 1.05, 1.35],
+          ["T", 0.5, 3.7, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 1371.6, 3960.4, 3.8],
+      ["appleInBloom", 1374.6, 3971.4, 4.4],
+      ["appleInBloom", 1369.6, 3972.4, 4.3],
+      ["fruit", 1349.6, 3970.4, 3.5]
+    ],
+    "bushes": [["bush", 1359.6, 3968.4, 1.4]]
+  },
+  "replaces": [[1362.8, 3960.4]]
+}
