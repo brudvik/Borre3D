@@ -1,0 +1,82 @@
+{
+  "id": "KEISEMARK-202",
+  "title": "Festningsveien 5, rødt hus",
+  "facts": [
+    "Rødt hus med grått saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees utbygg med altan på taket",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,2 x 10,2 m, og dagens laserhøyder gir et møne 4,7 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002462: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Festningsveien 5",
+  "property": "131/66",
+  "buildings": [
+    {
+      "box": [713.0, 4024.6, 1.76, 10.2, 10.2, 3.13, 4.65],
+      "shape": "gable",
+      "wall": "#8c3a33",
+      "roof": "#8b8c88",
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.6,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -2.0,
+            "to": 2.0,
+            "out": 1.6,
+            "high": 3.08,
+            "low": 3.08,
+            "roof": "deck",
+            "features": [["F", 0.5, 2.4, 1.1, 1.3]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 1.93, 1.35, 1.15],
+          ["F", 0.83, 1.93, 1.35, 1.15],
+          ["D", 0.5, 3.18, 0.85, 2.0]
+        ],
+        "l-1": [
+          ["F", 0.17, 1.93, 1.35, 1.15],
+          ["F", 0.5, 1.93, 1.35, 1.15],
+          ["F", 0.83, 1.93, 1.35, 1.15],
+          ["D", 0.67, 1.5, 0.95, 2.05]
+        ],
+        "g1": [["F", 0.5, 2.45, 1.35, 1.15]],
+        "g-1": [
+          ["F", 0.28, 2.45, 1.35, 1.15],
+          ["F", 0.72, 2.45, 1.35, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 708.3, 4032.9, 4.1],
+      ["fruit", 704.3, 4030.9, 3.7],
+      ["appleInBloom", 714.3, 4036.9, 4.3],
+      ["appleInBloom", 722.3, 4017.9, 4.6],
+      ["appleInBloom", 710.3, 4037.9, 3.1],
+      ["broadleaf", 700.3, 4039.9, 5.0]
+    ],
+    "bushes": [["bush", 717.3, 4034.9, 1.6]]
+  },
+  "replaces": [[713.6, 4024.6]]
+}
