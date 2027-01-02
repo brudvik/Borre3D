@@ -26,6 +26,7 @@ import { buildRampartGate } from './ramparts/rampart-gate.js';
 import { buildTivoliBattery } from './ramparts/tivoli-battery.js';
 import { buildVollenBeach } from './vollen.js';
 import { buildYardHalls } from './yard-halls.js';
+import { dressNidarosGable } from './nidaros-gable.js';
 import { buildYardWalls } from './yard-walls.js';
 import { buildFloatingDocks } from './ships/floating-docks.js';
 import { buildNavyShips } from './ships/navy-ships.js';
@@ -72,6 +73,7 @@ export function buildNavalBase() {
   buildVollenBeach(parts);
   buildYardHalls();
   buildYardWalls();
+  dressNidarosGable();
   dressWorkshops();
   furnishYardSquare();
   laySteelStores();

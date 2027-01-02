@@ -289,7 +289,7 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
 ## The pond and the wall by the school (in the cards KARLJOHANSVERN-022 and 056)
 
 - Both are measured in the aerial photo of 1964. The bank of sand and the two trees are in Widerøe 176046 of June 1967.
-- The shadow of the wall gives a height of about 2.5 m. That it was of brick, and the gate at its east end, is assumed.
+- The shadow of the wall gives a height of about 2.5 m. A printed photo shows that it was of brick.
 
 ## The docks
 

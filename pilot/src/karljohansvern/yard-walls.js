@@ -2,8 +2,8 @@
  * @file The wall around the small yard between the school and the barracks Nidaros, and the rim of the pond by
  * Marinemusikken, which nobody walks into.
  *
- * Both are measured in the aerial photo of 18 May 1964. That the wall was of brick, like the houses at its ends, is
- * assumed.
+ * Both are measured in the aerial photo of 18 May 1964, where the wall throws no shadow at the wide gate. A printed
+ * photo without a year shows that it was of brick with pillars, and the gate of wood.
  */
 import { createBuilder } from '../core/builder.js';
 import { paint } from '../core/materials.js';
@@ -25,7 +25,7 @@ const SCHOOL_WALL = {
 };
 
 /** The gate in the first stretch of the wall: metres from its start to the middle, and half the width. */
-const SCHOOL_WALL_GATE = { at: 21.4, half: 1.5 };
+const SCHOOL_WALL_GATE = { at: 21.2, half: 3.1 };
 
 /** The edge of the water in the pond by Marinemusikken, in metres east and north. */
 const POND_RIM = [
@@ -62,7 +62,10 @@ function raiseWallPiece([x0, y0], [x1, y1]) {
     const build = createBuilder(x, y, groundHeight(x, y), angle, sharedTile(x, y));
     const piece = long / count;
     build.box(piece + 0.01, high + 0.6, thick, YARD_WALL_LOOKS.brick, 0, -0.6, 0);
-    build.box(piece + 0.01, 0.1, thick + 0.14, YARD_WALL_LOOKS.coping, 0, high, 0);
+    build.box(piece + 0.01, 0.12, thick + 0.26, YARD_WALL_LOOKS.coping, 0, high, 0);
+    // a pillar at the end of each bay, and a course of brick that stands out under the coping
+    build.box(0.5, high + 0.6, thick + 0.14, YARD_WALL_LOOKS.brick, piece / 2 - 0.25, -0.6, 0);
+    build.box(piece + 0.01, 0.16, thick + 0.14, YARD_WALL_LOOKS.brick, 0, high - 0.16, 0);
     build.obstruct(0, 0, piece / 2, thick / 2);
   }
 }
@@ -84,7 +87,11 @@ function raiseYardWall() {
     build.box(0.5, high + 0.85, thick + 0.16, YARD_WALL_LOOKS.brick, e * (half + 0.1), -0.6, 0);
     build.box(0.62, 0.12, thick + 0.28, YARD_WALL_LOOKS.coping, e * (half + 0.1), high + 0.25, 0);
     // the leaves stand open into the yard
-    build.box(1.3, 1.9, 0.07, YARD_WALL_LOOKS.gate, e * (half - 0.2), 0.08, -0.85, 0, (e * Math.PI) / 2);
+    const [X, leaf] = [e * (half - 0.2), 2 * half * 0.48];
+    build.box(leaf, 2.15, 0.07, YARD_WALL_LOOKS.gate, X, 0.08, -0.2 - leaf / 2, 0, Math.PI / 2);
+    for (const Y of [0.3, 1.1, 1.95])
+      build.box(leaf, 0.14, 0.13, YARD_WALL_LOOKS.gate, X, Y, -0.2 - leaf / 2, 0, Math.PI / 2);
+    build.obstruct(X, -0.2 - leaf / 2, 0.1, leaf / 2);
   }
 }
 
