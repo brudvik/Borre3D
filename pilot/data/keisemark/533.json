@@ -1,0 +1,74 @@
+{
+  "id": "KEISEMARK-533",
+  "title": "Prestegata 4B, lysegrått murhus",
+  "facts": [
+    "To etasjes lysegrått murhus med mørkt saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 12,0 x 10,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002437: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Prestegata 4B",
+  "property": "128/115",
+  "buildings": [
+    {
+      "box": [1427.3, 3601.7, 3.134, 12.0, 10.0, 6.0, 9.5],
+      "shape": "gable",
+      "wall": "#a9aaa6",
+      "roof": "#54464a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.68,
+        "wallKind": 5
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.53, 1.05, 1.35],
+          ["T", 0.5, 1.53, 1.05, 1.35],
+          ["T", 0.83, 1.53, 1.05, 1.35],
+          ["T", 0.17, 4.19, 1.05, 1.35],
+          ["T", 0.5, 4.19, 1.05, 1.35],
+          ["T", 0.83, 4.19, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.53, 1.05, 1.35],
+          ["T", 0.5, 1.53, 1.05, 1.35],
+          ["T", 0.83, 1.53, 1.05, 1.35],
+          ["T", 0.17, 4.19, 1.05, 1.35],
+          ["T", 0.5, 4.19, 1.05, 1.35],
+          ["T", 0.83, 4.19, 1.05, 1.35],
+          ["D", 0.67, 0.58, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.53, 1.05, 1.35],
+          ["T", 0.72, 1.53, 1.05, 1.35],
+          ["T", 0.28, 4.19, 1.05, 1.35],
+          ["T", 0.72, 4.19, 1.05, 1.35],
+          ["T", 0.28, 6.32, 0.95, 1.15],
+          ["T", 0.72, 6.32, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.53, 1.05, 1.35],
+          ["T", 0.72, 1.53, 1.05, 1.35],
+          ["T", 0.28, 4.19, 1.05, 1.35],
+          ["T", 0.72, 4.19, 1.05, 1.35],
+          ["T", 0.5, 6.78, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {},
+  "replaces": [[1427.4, 3602.3]]
+}
