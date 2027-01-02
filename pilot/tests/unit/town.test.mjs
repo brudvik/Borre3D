@@ -24,7 +24,7 @@ const FOLDERS = {
   'pilot/data/borre': ['BORRE', [-3000, -2500, 2000, 5200]],
   'pilot/data/falkensten': ['FALKENSTEN', [-3400, 4800, 800, 7600]],
   'pilot/data/granly': ['GRANLY', [100, 1000, 800, 2100]],
-  'pilot/data/horten': ['HORTEN', [100, 1600, 2600, 5200]],
+  'pilot/data/horten': ['HORTEN', [100, 1550, 2600, 5200]],
   'pilot/data/islands': ['OYENE', [-1100, 5880, 2540, 7990]],
   'pilot/data/karljohansvern': ['KARLJOHANSVERN', [1400, 4250, 2700, 5900]],
   'pilot/data/keisemark': ['KEISEMARK', [-460, 2080, 1800, 5150]],
