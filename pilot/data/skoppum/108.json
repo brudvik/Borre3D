@@ -3,7 +3,8 @@
   "title": "Eikelund",
   "facts": [
     "Hvitt hus for seg selv ved veien til Ødegården. På bildet fra september 1956 ser vi den hvite gavlen mot jordet, med et lite vindu under mønet og pipa på det mørke taket bak",
-    "Et tett holt med store lauvtrær skiller det fra Ødegården"
+    "Et tett holt med store lauvtrær skiller det fra Ødegården",
+    "I skogen 30 meter nord for huset skimter vi en liten låve. Den lyse taksiden mot sør er 10 meter lang"
   ],
   "sources": [
     "Skråfoto fra Widerøe, 17. september 1956 (Nasjonalbiblioteket, falt i det fri), nr. 104664",
@@ -14,7 +15,8 @@
   "missing": [
     "Hvem som bodde der i 1964",
     "Når huset ble bygd",
-    "Det meste av veggene. De står skjult bak trær på bildet"
+    "Det meste av veggene. De står skjult bak trær på bildet",
+    "Veggene på låven, og taksiden mot nord. Den ligger i skyggen på flyfotoet"
   ],
   "basis": "photo",
   "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
@@ -68,6 +70,25 @@
           ["F", 0.7, 1.1, 1, 1.35],
           ["F", 0.5, 4, 0.95, 1.25]
         ]
+      }
+    },
+    {
+      "box": [-1409.4, 2088.8, -0.05, 10.3, 5, 2.6, 4.6],
+      "shape": "gable",
+      "wall": "#7d4f45",
+      "roof": "#b9b6ab",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": [],
+        "roofKind": 1
+      },
+      "walls": {
+        "l1": [["L", 0.5, 0.05, 2.4, 2.3, "#5f554c"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
       }
     }
   ]
