@@ -1,0 +1,49 @@
+{
+  "id": "AASGAARDSTRAND-471",
+  "title": "Hvitt uthus ved Falkestien",
+  "facts": [
+    "Hvitt uthus med mørkt tegltak på tunet bak det høye huset ved Falkestien. Den venstre delen er lukket. Til høyre er det to åpne rom under en hvit bjelke",
+    "Uthuset står der fremdeles"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002652 og 002666",
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115455 og HTK-115459A",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse og tak",
+    "Kartverkets laserhøyder fra vår tid: mønet og veggene på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Hva det ble brukt til", "Veggene mot vest og nord. De er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Falkestien 13B",
+  "property": "114/41",
+  "buildings": [
+    {
+      "box": [245.7, -3500.7, 1.34, 10.2, 5.2, 3.6, 5.8],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#5b4b48",
+      "isOutbuilding": true,
+      "isOld": true,
+      "base": 24.3,
+      "parts": {
+        "plinth": 0.3,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.1, 1.1, 2, "#dedbd0"],
+          ["O", 0.6, 0.1, 1.9, 2.2],
+          ["O", 0.84, 0.1, 1.9, 2.2]
+        ],
+        "l-1": [
+          ["k", 0.3, 1.5, 0.7, 0.6],
+          ["k", 0.7, 1.5, 0.7, 0.6]
+        ],
+        "g1": [["k", 0.5, 3.8, 0.6, 0.7]],
+        "g-1": [["F", 0.5, 1.3, 0.9, 1]]
+      }
+    }
+  ]
+}
