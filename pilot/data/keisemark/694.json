@@ -1,0 +1,103 @@
+{
+  "id": "KEISEMARK-694",
+  "title": "Veggbakken 5B, hvitt hus",
+  "facts": [
+    "To etasjes hvitt hus med skifergrått valmet tak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 11,0 x 9,0 m",
+    "Ved siden av sto et uthus eller en garasje"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002446: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Veggbakken 5B",
+  "property": "129/110",
+  "buildings": [
+    {
+      "box": [745.9, 4370.2, 2.772, 11.0, 9.0, 5.0, 7.2],
+      "shape": "hip",
+      "wall": "#e9e8e2",
+      "roof": "#6f7a86",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.17, 3.6, 1.05, 1.35],
+          ["T", 0.5, 3.6, 1.05, 1.35],
+          ["T", 0.83, 3.6, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.17, 3.6, 1.05, 1.35],
+          ["T", 0.5, 3.6, 1.05, 1.35],
+          ["T", 0.83, 3.6, 1.05, 1.35],
+          ["D", 0.67, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.6, 1.05, 1.35],
+          ["T", 0.72, 3.6, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.5, 3.6, 1.05, 1.35]
+        ]
+      }
+    },
+    {
+      "box": [756.2, 4366.2, 1.201, 5.0, 5.0, 3.2, 5.8],
+      "shape": "gable",
+      "wall": "#b9803f",
+      "roof": "#6f4b43",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [["L", 0.5, 0.05, 2.3, 2.0]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 738.2, 4377.5, 4.1],
+      ["appleInBloom", 762.2, 4368.5, 3.5],
+      ["fruit", 761.2, 4357.5, 3.8],
+      ["fruit", 750.2, 4387.5, 3.2],
+      ["appleInBloom", 760.2, 4371.5, 4.0]
+    ],
+    "bushes": [
+      ["bush", 764.2, 4371.5, 1.6],
+      ["bush", 753.2, 4380.5, 1.6]
+    ]
+  },
+  "replaces": [[749.8, 4368.9]]
+}
