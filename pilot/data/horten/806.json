@@ -1,0 +1,68 @@
+{
+  "id": "HORTEN-806",
+  "title": "Kremhvitt uthus ved Brages gate 6",
+  "facts": [
+    "Kremhvitt uthus med rødt saltak, slik fargefotoet fra 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 8,0 x 8,8 m, og dagens laserhøyder gir et møne 4,5 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002548. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står"
+  ],
+  "missing": [
+    "Hvem som holdt til her",
+    "Når huset ble bygd",
+    "Veggene mot nordvest, nordøst og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [889.1, 2606.2, 0.961, 8.0, 8.8, 2.46, 4.51],
+      "shape": "gable",
+      "wall": "#e6dfc8",
+      "roof": "#9c4f42",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.06, 1.05, 1.35],
+          ["T", 0.72, 1.06, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.06, 1.05, 1.35],
+          ["T", 0.72, 1.06, 1.05, 1.35],
+          ["D", 0.5, 0.45, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 892.4, 2613.5, 4.3],
+      ["appleInBloom", 885.4, 2615.5, 4.4],
+      ["fruit", 894.4, 2598.5, 3.2],
+      ["fruit", 902.4, 2607.5, 3.6],
+      ["fruit", 904.4, 2611.5, 4.3],
+      ["broadleaf", 899.4, 2614.5, 5.6]
+    ],
+    "bushes": [["bush", 897.4, 2600.5, 1.4]]
+  },
+  "replaces": [[889.2, 2604.7]]
+}
