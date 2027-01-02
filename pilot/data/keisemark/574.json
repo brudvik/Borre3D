@@ -1,0 +1,96 @@
+{
+  "id": "KEISEMARK-574",
+  "title": "Seljestien 1, lysegult hus",
+  "facts": [
+    "To etasjes lysegult hus med rødt valmet tak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 9,2 x 9,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002463: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sørvest og sørøst sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Hekken mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Seljestien 1",
+  "property": "128/343",
+  "buildings": [
+    {
+      "box": [1143.5, 3724.9, 0.417, 9.2, 9.0, 5.0, 7.4],
+      "shape": "hip",
+      "wall": "#e6d79c",
+      "roof": "#9c4f42",
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.28, 1.95, 1.35, 1.15],
+          ["F", 0.72, 1.95, 1.35, 1.15],
+          ["F", 0.28, 3.8, 1.35, 1.15],
+          ["F", 0.72, 3.8, 1.35, 1.15],
+          ["D", 0.5, 1.0, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["F", 0.5, 1.95, 1.35, 1.15],
+          ["F", 0.28, 3.8, 1.35, 1.15],
+          ["F", 0.72, 3.8, 1.35, 1.15]
+        ],
+        "g1": [
+          ["F", 0.28, 1.95, 1.35, 1.15],
+          ["F", 0.72, 1.95, 1.35, 1.15],
+          ["F", 0.28, 3.8, 1.35, 1.15],
+          ["F", 0.72, 3.8, 1.35, 1.15]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.95, 1.35, 1.15],
+          ["F", 0.72, 1.95, 1.35, 1.15],
+          ["F", 0.28, 3.8, 1.35, 1.15],
+          ["F", 0.72, 3.8, 1.35, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [1129.3, 3727.3],
+          [1131.6, 3722.8]
+        ],
+        1.1,
+        0.7
+      ],
+      [
+        [
+          [1132.5, 3721.1],
+          [1137.5, 3711.3]
+        ],
+        1.1,
+        0.7
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 1134.8, 3731.2, 4.1],
+      ["appleInBloom", 1152.8, 3725.2, 4.1],
+      ["appleInBloom", 1151.8, 3717.2, 3.6],
+      ["fruit", 1150.8, 3731.2, 3.8],
+      ["appleInBloom", 1155.8, 3735.2, 4.5],
+      ["appleInBloom", 1154.8, 3728.2, 4.6]
+    ],
+    "bushes": [["bush", 1151.8, 3740.2, 1.5]]
+  },
+  "replaces": [[1143.1, 3724.5]]
+}
