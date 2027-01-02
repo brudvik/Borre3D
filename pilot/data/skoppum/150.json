@@ -1,0 +1,50 @@
+{
+  "id": "SKOPPUM-150",
+  "title": "Uthus sør for stasjonen",
+  "facts": [
+    "Et uthus med mørkt saltak står tett ved Hortensporet, rett sør for stasjonsplassen. Et lite skur står noen meter lenger øst",
+    "Begge er borte i dag"
+  ],
+  "sources": ["Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse og tak"],
+  "missing": ["Hva uthuset ble brukt til, og om jernbanen eide det", "Veggene og fargene. De er antatt"],
+  "basis": "map",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "buildings": [
+    {
+      "box": [-2606.5, 1093.9, 1.32, 7.7, 4.4, 2.5, 3.9],
+      "shape": "gable",
+      "wall": "#7d4f45",
+      "roof": "#6f6a64",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["L", 0.5, 0.05, 2, 2.1, "#5f554c"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-2588.8, 1092.6, 1.5, 4.8, 2.3, 2, 2.3],
+      "shape": "lean",
+      "wall": "#857a6c",
+      "roof": "#6f6a64",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [["D", 0.5, 0.05, 0.9, 1.9, "#5f554c"]]
+      }
+    }
+  ]
+}
