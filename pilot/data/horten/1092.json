@@ -1,0 +1,85 @@
+{
+  "id": "HORTEN-1092",
+  "title": "Hvitt garasje ved Halvdan Svartes gate 7",
+  "facts": [
+    "Hvitt garasje med lysegrått flatt tak, slik fargefotoet fra 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 8,0 x 7,8 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002533. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)"
+  ],
+  "missing": [
+    "Hvem som holdt til her",
+    "Når huset ble bygd",
+    "Dører, og små detaljer på veggene, er antatt",
+    "Høyden på huset. Den er anslått",
+    "Hekken mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [1196.5, 2330.5, 1.208, 8.0, 7.8, 3.5, 3.5],
+      "shape": "flat",
+      "wall": "#e9e8e2",
+      "roof": "#b9b8b0",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.78,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.62, 1.05, 1.35],
+          ["T", 0.72, 1.62, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.62, 1.05, 1.35],
+          ["T", 0.72, 1.62, 1.05, 1.35],
+          ["D", 0.5, 0.68, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.62, 1.05, 1.35],
+          ["T", 0.72, 1.62, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.62, 1.05, 1.35],
+          ["T", 0.72, 1.62, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [1205.5, 2317.4],
+          [1209.6, 2328.2]
+        ],
+        1.1,
+        0.7
+      ],
+      [
+        [
+          [1210.3, 2330.0],
+          [1211.9, 2334.2]
+        ],
+        1.1,
+        0.7
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 1203.8, 2327.8, 3.1],
+      ["appleInBloom", 1200.8, 2336.8, 3.1],
+      ["fruit", 1201.8, 2322.8, 3.6],
+      ["appleInBloom", 1204.8, 2338.8, 3.9],
+      ["appleInBloom", 1204.8, 2331.8, 3.8]
+    ]
+  },
+  "replaces": [[1198.1, 2328.9]]
+}
