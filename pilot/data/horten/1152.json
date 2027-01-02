@@ -1,0 +1,77 @@
+{
+  "id": "HORTEN-1152",
+  "title": "Hiorths gate 5, kremhvitt hus",
+  "facts": [
+    "Kremhvitt hus med rødt halvvalmet tak, slik fargefotoet fra 1960 viser",
+    "På fotoet sees balkong",
+    "Målt i flyfotoet fra 1964 er huset omtrent 9,2 x 14,0 m, og dagens laserhøyder gir et møne 7,2 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002533. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og nordøst sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Hiorths gate 5",
+  "property": "126/222",
+  "buildings": [
+    {
+      "box": [1104.0, 2338.4, 1.019, 9.2, 14.0, 4.39, 7.21],
+      "shape": "gable",
+      "wall": "#e6dfc8",
+      "roof": "#9c4f42",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "halfHip": 0.4,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["D", 0.5, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.42, 0.95, 1.15],
+          ["T", 0.72, 4.42, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["A", 0.5, 3.9, 3.0, 1.0],
+          ["D", 0.5, 3.95, 0.85, 2.0]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1117.3, 2324.7, 3.5],
+      ["appleInBloom", 1114.3, 2331.7, 3.3],
+      ["fruit", 1121.3, 2330.7, 3.0],
+      ["appleInBloom", 1112.3, 2328.7, 3.3],
+      ["fruit", 1094.3, 2352.7, 4.4],
+      ["appleInBloom", 1114.3, 2341.7, 3.9]
+    ],
+    "bushes": [["bush", 1106.3, 2351.7, 1.7]]
+  },
+  "replaces": [[1105.9, 2337.4]]
+}
