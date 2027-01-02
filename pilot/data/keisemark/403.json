@@ -1,0 +1,64 @@
+{
+  "id": "KEISEMARK-403",
+  "title": "Hvitt hus ved Mullers gate 2C",
+  "facts": [
+    "Hvitt hus med mørkt saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 11,0 x 5,0 m",
+    "Huset er borte i dag"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002437: vegger, vinduer og farger"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [1358.8, 3627.7, -0.262, 11.0, 5.0, 2.73, 5.53],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#54464a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.33, 1.05, 1.35],
+          ["T", 0.5, 1.33, 1.05, 1.35],
+          ["T", 0.83, 1.33, 1.05, 1.35],
+          ["D", 0.67, 0.45, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.33, 1.05, 1.35],
+          ["T", 0.5, 1.33, 1.05, 1.35],
+          ["T", 0.83, 1.33, 1.05, 1.35]
+        ],
+        "g1": [["T", 0.5, 1.4, 1.05, 1.35]],
+        "g-1": [
+          ["T", 0.5, 1.4, 1.05, 1.35],
+          ["T", 0.5, 3.12, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1351.1, 3633.0, 3.1],
+      ["appleInBloom", 1355.1, 3634.0, 3.2],
+      ["appleInBloom", 1364.1, 3632.0, 4.5],
+      ["appleInBloom", 1370.1, 3634.0, 3.8]
+    ]
+  },
+  "replaces": [[1357.2, 3627.7]]
+}
