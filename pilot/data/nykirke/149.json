@@ -1,0 +1,116 @@
+{
+  "id": "NYKIRKE-149",
+  "title": "Huset ved heia nord for Freberg",
+  "facts": [
+    "Hvitt hus med uthus i kanten av en gammel beitemark full av einer. Innkjørselen går rett ut til hovedveien",
+    "Nyplantede frukttrær sto på rad nord og sør for huset i 1954"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 14. juni 1954 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Hvem som bodde der i 1964", "Når huset ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Hellandveien 220",
+  "property": "97/8",
+  "buildings": [
+    {
+      "box": [-4762, 7020.5, 0.13, 11, 8.6, 3.4, 7],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#c9c7bf",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-0.8, 0, "white"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 1.2, 0.95, 1.25],
+          ["F", 0.83, 1.2, 0.95, 1.25],
+          ["D", 0.5, 0.4, 0.95, 2.05, "#5f6b62"]
+        ],
+        "l-1": [
+          ["F", 0.17, 1.2, 0.95, 1.25],
+          ["F", 0.83, 1.2, 0.95, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 0.95, 1.25],
+          ["F", 0.7, 1.2, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 0.95, 1.25],
+          ["F", 0.72, 1.2, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-4778, 7032, 0.13, 8.6, 9.4, 2.7, 4.4],
+      "shape": "gable",
+      "wall": "#7b3a36",
+      "roof": "#a39888",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.35, 0.05, 2.3, 2.1, "#6c2b2e"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-4762.5, 7032, 1.2, 6, 4.5, 2.3, 3.3],
+      "shape": "gable",
+      "wall": "#857a6c",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.6, 0.05, 1, 2.05, "#5f554c"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", -4775, 7006, 2.4],
+      ["fruit", -4775, 6998, 2.4],
+      ["fruit", -4766, 7006, 2.4],
+      ["fruit", -4766, 6998, 2.4],
+      ["fruit", -4757, 7006, 2.4],
+      ["fruit", -4757, 6998, 2.4],
+      ["fruit", -4748, 7006, 2.4],
+      ["fruit", -4748, 6998, 2.4],
+      ["fruit", -4739, 7006, 2.4],
+      ["fruit", -4739, 6998, 2.4],
+      ["fruit", -4752, 7044, 2.4],
+      ["fruit", -4752, 7035, 2.4],
+      ["fruit", -4743, 7044, 2.4],
+      ["fruit", -4743, 7035, 2.4]
+    ]
+  }
+}
