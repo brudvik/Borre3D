@@ -1,0 +1,119 @@
+{
+  "id": "KEISEMARK-119",
+  "title": "Aschehougs gate 28A, rosa hus",
+  "facts": [
+    "To etasjes rosa hus med rødt saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees utbygg med altan på taket",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,0 x 8,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002444: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Aschehougs gate 28A",
+  "property": "131/44",
+  "buildings": [
+    {
+      "box": [640.5, 4370.5, 2.776, 10.0, 8.0, 4.6, 7.4],
+      "shape": "gable",
+      "wall": "#c9a59a",
+      "roof": "#9c4f42",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "boarded": true,
+        "wallKind": 2,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -5.0,
+            "to": 11.25,
+            "out": 1.18,
+            "high": 3.73,
+            "low": 2.78,
+            "roof": "gable",
+            "features": [],
+            "back": true
+          },
+          {
+            "face": "l",
+            "from": -5.0,
+            "to": 1.75,
+            "out": 2.93,
+            "high": 2.36,
+            "low": 2.36,
+            "roof": "deck",
+            "features": [],
+            "back": true
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.2, 1.05, 1.35],
+          ["T", 0.72, 3.2, 1.05, 1.35]
+        ],
+        "l-1": [],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.7, 1.05, 1.35],
+          ["T", 0.72, 3.7, 1.05, 1.35],
+          ["T", 0.5, 4.99, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.5, 3.7, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [636.5, 4381.3],
+          [640.3, 4379.9]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [642.2, 4379.2],
+          [652.9, 4375.2]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 644.8, 4389.8, 4.4],
+      ["fruit", 654.8, 4369.8, 4.4],
+      ["fruit", 656.8, 4362.8, 4.1],
+      ["fruit", 653.8, 4384.8, 3.4],
+      ["fruit", 651.8, 4367.8, 3.8]
+    ],
+    "bushes": [
+      ["bush", 640.8, 4389.8, 1.2],
+      ["bush", 654.8, 4365.8, 1.8]
+    ]
+  },
+  "replaces": [[645.8, 4367.0]]
+}
