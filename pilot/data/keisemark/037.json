@@ -4,29 +4,35 @@
   "facts": [
     "Et batteri for åtte 10,5 cm kanoner ble planlagt på åsen i 1903. Folk kaller stedet Festningen",
     "Stillingene ligger i en halvsirkel på kanten av åsen, og åpningene peker inn mot midten. I 1964 var de tomme, med gress på vollene",
-    "Huset inne på plassen kom senere enn batteriet, og det var trolig bolig i 1964"
+    "Huset inne på plassen kom senere enn batteriet, og det var trolig bolig i 1964",
+    "Widerøes fargefoto fra juli 1960 viser huset gult med svart tak"
   ],
   "sources": [
     "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002582: vegger, vinduer og farger",
     "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
     "Lokalhistoriewiki, Horten kommunes historiske turstier: https://lokalhistoriewiki.no/wiki/Horten_kommunes_historiske_turstier",
     "Horten leksikon: https://hortenleksikon.min-sky.org/artikkel/braarudaas-batteriet-og-falkenstensbatteriet",
     "Kartverkets adresseregister: dagens adresse"
   ],
-  "missing": ["Når kanonene ble tatt bort", "Når huset ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "missing": [
+    "Når kanonene ble tatt bort",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på fargefotoet. Dører og vinduer der er antatt"
+  ],
   "basis": "photo",
-  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "colours": "Fargene er fra Widerøes fargefoto",
   "address": "Festningsveien 10",
   "property": "131/125",
   "buildings": [
     {
       "box": [654.4, 3849.8, -0.39, 15.1, 10.6, 3.6, 6.4],
       "shape": "gable",
-      "wall": "#c9a66a",
-      "roof": "#9a5f4b",
+      "wall": "#d9b65c",
+      "roof": "#43434a",
       "isOld": true,
       "parts": {
-        "plinth": 0.5,
+        "plinth": 0.82,
         "chimneys": [
           [-3, 0.4, "brick"],
           [2, -0.4, "brick"]
@@ -36,24 +42,25 @@
       },
       "walls": {
         "l1": [
-          ["F", 0.12, 1.2, 1.1, 1.35],
-          ["F", 0.38, 1.2, 1.1, 1.35],
-          ["F", 0.88, 1.2, 1.1, 1.35],
-          ["D", 0.62, 0.4, 0.95, 2.05, "#8a5a3a"]
+          ["F", 0.28, 1.67, 1.35, 1.15],
+          ["F", 0.72, 1.67, 1.35, 1.15]
         ],
         "l-1": [
-          ["F", 0.12, 1.2, 1.1, 1.35],
-          ["F", 0.62, 1.2, 1.1, 1.35]
+          ["F", 0.12, 1.67, 1.35, 1.15],
+          ["F", 0.38, 1.67, 1.35, 1.15],
+          ["F", 0.62, 1.67, 1.35, 1.15],
+          ["F", 0.88, 1.67, 1.35, 1.15],
+          ["D", 0.5, 0.72, 0.95, 2.05]
         ],
         "g1": [
-          ["F", 0.3, 1.2, 1.1, 1.35],
-          ["F", 0.7, 1.2, 1.1, 1.35],
-          ["F", 0.5, 3.9, 0.95, 1.25]
+          ["F", 0.28, 1.67, 1.35, 1.15],
+          ["F", 0.72, 1.67, 1.35, 1.15]
         ],
         "g-1": [
-          ["F", 0.28, 1.2, 1.1, 1.35],
-          ["F", 0.72, 1.2, 1.1, 1.35],
-          ["F", 0.5, 3.9, 0.95, 1.25]
+          ["F", 0.28, 1.67, 1.35, 1.15],
+          ["F", 0.72, 1.67, 1.35, 1.15],
+          ["F", 0.28, 3.63, 0.95, 1.15],
+          ["F", 0.72, 3.63, 0.95, 1.15]
         ]
       }
     }
