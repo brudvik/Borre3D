@@ -175,3 +175,37 @@ export function bendPipe(build, points, radius = 0.027, bend = 0.22) {
     build.add(new THREE.TubeGeometry(curve, parts, radius, 7, false), PIPE_RAIL, 0, 0, 0);
   }
 }
+
+/** Chains along the edges. */
+const CHAIN_IRON = paint('#3f3e3c', { metalness: 0.4, roughness: 0.6 });
+
+/**
+ * Hangs a chain between two posts, along X.
+ *
+ * @param {Object} build - from createBuilder, halfway between the posts
+ * @param {number} long - metres between the posts
+ * @param {number} high - height of its ends
+ * @param {number} Z - how far to the side it hangs
+ * @param {number} [sag] - metres it hangs down in the middle
+ */
+export function hangChain(build, long, high, Z, sag = 0.22) {
+  const count = 6;
+  const level = (i) => high - sag * (1 - ((2 * i) / count - 1) ** 2);
+  for (let i = 0; i < count; i++) {
+    const [low, top] = [level(i), level(i + 1)];
+    const step = long / count;
+    const [X, Y] = [-long / 2 + step * (i + 0.5), (low + top) / 2];
+    build.box(
+      Math.hypot(step, top - low),
+      0.032,
+      0.032,
+      CHAIN_IRON,
+      X,
+      Y,
+      Z,
+      0,
+      0,
+      Math.atan2(top - low, step),
+    );
+  }
+}

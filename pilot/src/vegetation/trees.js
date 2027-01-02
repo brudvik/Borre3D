@@ -13,7 +13,8 @@ import { patchMaterial } from '../shading/patch-material.js';
 import { barkTexture, foliageTextures } from './foliage.js';
 import { DISTANT_STEM, plantSimpleTrees } from './simple-trees.js';
 import { crownLight, growTree } from './tree-growth.js';
-import { TREE_TYPES, treeVariety } from './tree-types.js';
+import { TREE_TYPES } from './tree-types.js';
+import { treeVariety } from './tree-varieties.js';
 
 /** Layer in the photographed surfaces and strength of the furrows, where it is not the bark of a broadleaf. */
 const BARK = { birch: [8, 0.3], spruce: [9, 0.8], conifer: [9, 1], pine: [9, 1], copperBeech: [8, 0.4] };

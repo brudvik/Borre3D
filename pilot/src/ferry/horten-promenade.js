@@ -2,8 +2,8 @@
  * @file The promenade in Horten: a low wall with chains towards the water, a walk, a lawn with trees, flower beds and
  * red benches, and the wide street with lanes where cars wait for the ferry.
  *
- * It follows a postcard from 1965 (Normann). The row of trees was already there in the aerial photo of 1954. When the
- * lanes were painted is not known.
+ * It follows two postcards in colour, from about 1958 and from 1965 (Normann). The aerial photo of 18 May 1964 shows
+ * the row of young trees, and the opening in the wall and in the lawn where one goes out on the pier.
  */
 import { createBuilder } from '../core/builder.js';
 import { whitePaint } from '../core/building-parts.js';
@@ -13,7 +13,7 @@ import { paint } from '../core/materials.js';
 import { obstacles, walkAlong } from '../core/meshes.js';
 import { addFloor } from '../core/storeys.js';
 import { groundHeight } from '../core/terrain.js';
-import { QUAY_SIDE, QUAY_TOP, TARRED_TIMBER } from './quay-parts.js';
+import { QUAY_SIDE, QUAY_TOP, TARRED_TIMBER, hangChain } from './quay-parts.js';
 
 /** The edge towards the water, from south to north. The water is on the right. */
 const PROMENADE_EDGE = [
@@ -42,6 +42,19 @@ const WALK_HEIGHT = 2.06;
 
 /** Metres from the wall to the middle of the lawn, and half the width of the lawn. */
 const LAWN = { middle: 4.6, half: 1.55 };
+
+/** Where one goes out on the pier: metres east and north, and half the width of the opening. */
+const PIER_ENTRANCE = { at: [1902.4, 3352.4], half: 4.3 };
+
+/**
+ * Is a point of the wall at the entrance to the pier?
+ *
+ * @param {number} x - metres east of the origin
+ * @param {number} y - metres north of the origin
+ * @param {number} [room] - metres to keep free beside it
+ */
+const isPierEntrance = (x, y, room = 0) =>
+  Math.hypot(x - PIER_ENTRANCE.at[0], y - PIER_ENTRANCE.at[1]) < PIER_ENTRANCE.half + room;
 
 /**
  * A bench of red planks on an iron frame.
@@ -89,22 +102,27 @@ function placeDoubleLamp(x, y, angle, parts) {
  * @param {Map} parts - materials and geometries of the harbour
  */
 function buildWalk(parts) {
-  const gravel = paint('#cfc8b8', { kind: 4 });
+  const gravel = paint('#aaa393', { kind: 4 });
   const lawn = paint('#56702f');
-  const chain = paint('#3b3a38', { metalness: 0.4, roughness: 0.6 });
+  const iron = paint('#2f3030', { metalness: 0.3, roughness: 0.6 });
   walkAlong(
     PROMENADE_EDGE,
     (x, y, long, angle) => {
       const build = createBuilder(x, y, WALK_HEIGHT, angle, parts);
       // Z is to the right, where the water is
-      build.box(long + 0.3, 4.4, 0.42, QUAY_SIDE, 0, -4.05, 0);
-      build.box(long + 0.3, 0.1, 0.52, QUAY_TOP, 0, 0.35, 0);
-      build.box(0.24, 0.42, 0.24, QUAY_TOP, -long / 2, 0.45, 0);
-      build.box(long, 0.035, 0.035, chain, 0, 0.62, 0, 0, 0, 0);
+      const isOpen = isPierEntrance(x, y);
+      build.box(long + 0.3, isOpen ? 4 : 4.4, 0.42, QUAY_SIDE, 0, -4.05, 0);
       build.box(long + 0.3, 0.3, 2.9, gravel, 0, -0.3, -1.6);
-      build.box(long + 0.3, 0.34, 2 * LAWN.half, lawn, 0, -0.28, -LAWN.middle);
-      for (const Z of [-LAWN.middle + LAWN.half, -LAWN.middle - LAWN.half - 0.08])
-        build.box(long + 0.3, 0.36, 0.16, QUAY_TOP, 0, -0.29, Z);
+      if (isOpen) build.box(long + 0.3, 0.3, 3.5, gravel, 0, -0.3, -LAWN.middle - 0.1);
+      else {
+        build.box(long + 0.3, 0.1, 0.52, QUAY_TOP, 0, 0.35, 0);
+        build.box(0.07, 0.5, 0.07, iron, -long / 2, 0.45, 0);
+        build.add(new THREE.SphereGeometry(0.065, 8, 6), iron, -long / 2, 0.97, 0);
+        hangChain(build, long, 0.88, 0, 0.26);
+        build.box(long + 0.3, 0.34, 2 * LAWN.half, lawn, 0, -0.28, -LAWN.middle);
+        for (const Z of [-LAWN.middle + LAWN.half, -LAWN.middle - LAWN.half - 0.08])
+          build.box(long + 0.3, 0.36, 0.16, QUAY_TOP, 0, -0.29, Z);
+      }
       const [sin, cos] = [Math.sin(angle), Math.cos(angle)];
       addFloor({
         at: [x - sin * 3.1, y + cos * 3.1],
@@ -113,7 +131,7 @@ function buildWalk(parts) {
         heights: [WALK_HEIGHT, WALK_HEIGHT],
         along: 'x',
       });
-      obstacles.push([x, y, angle, long / 2 + 0.1, 0.35]);
+      if (!isOpen) obstacles.push([x, y, angle, long / 2 + 0.1, 0.35]);
     },
     2.8,
   );
@@ -127,7 +145,7 @@ function buildWalk(parts) {
 function furnishWalk(parts) {
   const soil = paint('#4b3a2c', { kind: 4 });
   const flowers = ['#b3352c', '#c94a34', '#8f2b2a'].map((colour) => paint(colour));
-  const leaves = paint('#4c6a2d');
+  const [leaves, shrub] = [paint('#4c6a2d'), paint('#3f5a2b', { kind: 4 })];
   let number = 0;
   walkAlong(
     PROMENADE_EDGE,
@@ -137,15 +155,22 @@ function furnishWalk(parts) {
         x - Math.sin(angle) * out + Math.cos(angle) * along,
         y + Math.cos(angle) * out + Math.sin(angle) * along,
       ];
-      SCENE.westTrees.push(['broadleaf', ...inland(LAWN.middle), 3.6 + (number % 3) * 0.35]);
+      if (isPierEntrance(x, y, 1.5)) return;
+      // young trees, kept round
+      SCENE.westTrees.push(['streetTree', ...inland(LAWN.middle - 0.2), 3.6 + (number % 3) * 0.3]);
       const build = createBuilder(...inland(LAWN.middle, long / 2), WALK_HEIGHT, angle, parts);
-      build.box(4.2, 0.1, 1.1, soil, 0, 0.03, 0.2);
-      for (let i = 0; i < 90; i++) {
-        const [X, Z] = [((i % 30) - 14.5) * 0.135, 0.2 + ((i % 3) - 1) * 0.3 + Math.sin(i * 5) * 0.07];
+      build.box(5.4, 0.1, 0.8, soil, 0, 0.03, 0.35);
+      for (let i = 0; i < 112; i++) {
+        const [X, Z] = [((i % 38) - 18.5) * 0.138, 0.35 + ((i % 3) - 1) * 0.23 + Math.sin(i * 5) * 0.06];
         const isLeaf = i % 5 > 2;
-        const size = isLeaf ? 0.13 : 0.085;
+        const size = isLeaf ? 0.12 : 0.085;
         const cover = isLeaf ? leaves : flowers[(i * 7) % 3];
         build.add(new THREE.IcosahedronGeometry(size, 0), cover, X, isLeaf ? 0.13 : 0.24, Z, i, i * 2, 0);
+      }
+      // low shrubs at the foot of the tree
+      for (let i = 0; i < 7; i++) {
+        const [X, Z] = [-long / 2 + Math.cos(i * 2.4) * 0.62, 0.1 + Math.sin(i * 2.4) * 0.5];
+        build.add(new THREE.IcosahedronGeometry(0.24 + (i % 3) * 0.06, 1), shrub, X, 0.24, Z, i, i, 0);
       }
       // the benches stand on the walk with their backs to the lawn
       if (number % 2) placeRedBench(...inland(2.75, 1.6), angle, parts);
@@ -188,11 +213,17 @@ function paintLanes(parts) {
 function placeQuaySigns(parts) {
   const [x, y] = [1877.2, 3327.6];
   const build = createBuilder(x, y, groundHeight(x, y), 0.9, parts);
-  build.box(0.08, 2.9, 0.08, whitePaint, 0, 0, 0);
-  build.box(0.55, 0.75, 0.05, paint('#2c5f94', { roughness: 0.5 }), 0, 2.1, 0.06);
+  const blue = paint('#2c5f94', { roughness: 0.5 });
+  // the post has bands of blue and white
+  for (let i = 0; i < 8; i++) build.box(0.085, 0.37, 0.085, i % 2 ? whitePaint : blue, 0, i * 0.37, 0);
+  build.box(0.55, 0.75, 0.05, blue, 0, 2.1, 0.06);
   build.box(0.09, 0.5, 0.02, whitePaint, -0.1, 2.22, 0.09);
   for (const Y of [2.42, 2.64]) build.box(0.24, 0.08, 0.02, whitePaint, 0, Y, 0.09);
   build.box(0.09, 0.28, 0.02, whitePaint, 0.12, 2.43, 0.09);
+  // a litter bin of sheet metal on the post
+  const bin = paint('#8d918f', { metalness: 0.3, roughness: 0.6 });
+  build.add(new THREE.CylinderGeometry(0.19, 0.15, 0.5, 12, 1, true), bin, 0, 0.75, 0.25);
+  build.add(new THREE.CylinderGeometry(0.15, 0.15, 0.03, 12), bin, 0, 0.52, 0.25);
   obstacles.push([x, y, 0, 0.2, 0.2]);
 }
 

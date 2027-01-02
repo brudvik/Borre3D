@@ -8,7 +8,7 @@ import { isMobile, scene } from '../core/stage.js';
 import { switchThings } from '../core/still-things.js';
 import { groundHeight, sampleGrid } from '../core/terrain.js';
 import { plantSimpleTrees } from '../vegetation/simple-trees.js';
-import { treeVariety } from '../vegetation/tree-types.js';
+import { treeVariety } from '../vegetation/tree-varieties.js';
 
 /** Trees farther away than this are behind other trees and hills, in metres. */
 const OUT_OF_VIEW = 1300;
@@ -25,7 +25,7 @@ const [ISLAND_WEST] = DATA['bastoy-land'].area;
 /** The kinds of trees in the forest that have a full shape. */
 const FULL_KINDS = [
   ...['broadleaf', 'linden', 'ash', 'oak', 'rowan', 'apple', 'appleInBloom'],
-  ...['spruce', 'birch', 'conifer', 'pine'],
+  ...['spruce', 'birch', 'conifer', 'pine', 'streetTree'],
 ];
 
 /** How many trees of each kind and shape can have their full shape at the same time. */
