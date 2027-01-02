@@ -1,0 +1,81 @@
+{
+  "id": "NYKIRKE-031",
+  "title": "Nykirke stasjon",
+  "facts": [
+    "Stasjonsbygningen lå midt mellom sporet og veien. Den var bygd i tre med stående panel, tegltak, to piper og sveitserstil i gavlene",
+    "Postkontoret lå i venterommet, med to luker. Det skrev Gjengangeren i oktober 1960",
+    "På skråfotoet fra 1936 har huset mørke vegger. I 1955 og 1963 er det malt hvitt",
+    "Nytt stillverk ble prøvd her i juni 1962, og bommene ved planovergangen ble automatiske"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1936 (Nasjonalbiblioteket, falt i det fri), nr. 007654",
+    "Skråfoto fra Widerøe, 20. juni 1951 (Nasjonalbiblioteket, falt i det fri), nr. 032455",
+    "Skråfoto fra Widerøe, 26. juni 1955 (Nasjonalbiblioteket, falt i det fri), nr. 085028",
+    "Skråfoto fra Widerøe, 3. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 141426",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Gjengangeren, oktober 1960 og 27. juni 1962 (Nasjonalbiblioteket)"
+  ],
+  "missing": [
+    "Plantegningen. Dører og vinduer er lest av skråfoto som er tatt på avstand",
+    "Når bygningen ble revet",
+    "Veggene som ikke sees på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "buildings": [
+    {
+      "box": [-3904, 4984.8, -0.73, 13.4, 8.4, 5.0, 8.6],
+      "shape": "gable",
+      "wall": "#e3dfd2",
+      "roof": "#7d6257",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "plinthColour": "#a9a6a0",
+        "chimneys": [
+          [-2.9, 0, "brick"],
+          [2.9, 0, "brick"]
+        ],
+        "finials": 0.9,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.15, 1.3, 1.05, 1.7],
+          ["T", 0.4, 1.3, 1.05, 1.7],
+          ["T", 0.85, 1.3, 1.05, 1.7],
+          ["D", 0.62, 0.35, 1.05, 2.2, "#5d4636"]
+        ],
+        "l-1": [
+          ["T", 0.12, 1.3, 1.05, 1.7],
+          ["T", 0.38, 1.3, 1.05, 1.7],
+          ["T", 0.62, 1.3, 1.05, 1.7],
+          ["T", 0.88, 1.3, 1.05, 1.7],
+          ["D", 0.25, 0.35, 1.2, 2.3, "#5d4636"],
+          ["D", 0.75, 0.35, 1.2, 2.3, "#5d4636"]
+        ],
+        "g1": [
+          ["T", 0.28, 1.3, 1.05, 1.7],
+          ["T", 0.72, 1.3, 1.05, 1.7],
+          ["F", 0.35, 4.6, 0.95, 1.45],
+          ["F", 0.65, 4.6, 0.95, 1.45]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.3, 1.05, 1.7],
+          ["T", 0.72, 1.3, 1.05, 1.7],
+          ["F", 0.35, 4.6, 0.95, 1.45],
+          ["F", 0.65, 4.6, 0.95, 1.45]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[-3884.5, 4972.5, 10]],
+    "trees": [
+      ["birch", -3908, 4969, 11],
+      ["birch", -3899, 4967.5, 12],
+      ["birch", -3915, 4972, 10]
+    ]
+  }
+}
