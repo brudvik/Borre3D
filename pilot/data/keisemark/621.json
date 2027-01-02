@@ -1,0 +1,69 @@
+{
+  "id": "KEISEMARK-621",
+  "title": "Thuegata 5G, hvitt hus",
+  "facts": [
+    "Hvitt hus med brunt saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 11,0 x 9,0 m",
+    "Huset er borte i dag"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002406: vegger, vinduer og farger",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Thuegata 5G",
+  "property": "128/124",
+  "buildings": [
+    {
+      "box": [1523.3, 3670.2, -0.175, 11.0, 9.0, 2.25, 5.05],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 0.85, 1.05, 1.35],
+          ["T", 0.5, 0.85, 1.05, 1.35],
+          ["T", 0.83, 0.85, 1.05, 1.35],
+          ["D", 0.67, 0.45, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["T", 0.28, 0.85, 1.05, 1.35],
+          ["T", 0.72, 0.85, 1.05, 1.35]
+        ],
+        "g1": [
+          ["T", 0.5, 1.4, 1.05, 1.35],
+          ["T", 0.5, 2.64, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35],
+          ["T", 0.28, 2.28, 0.95, 1.15],
+          ["T", 0.72, 2.28, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1524.6, 3677.5, 3.8],
+      ["fruit", 1519.6, 3678.5, 4.3],
+      ["fruit", 1530.6, 3659.5, 3.4]
+    ]
+  }
+}
