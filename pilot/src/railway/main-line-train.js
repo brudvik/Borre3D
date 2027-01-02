@@ -222,7 +222,9 @@ function skoppumFront() {
 export function bringMainLineTrain() {
   startJourney(-1, true);
   const { journey } = mainLineTrain;
-  Object.assign(journey, { front: skoppumFront(), speed: 0, standing: 60 });
+  const front = skoppumFront();
+  const stop = journey.stops.findIndex((place) => place.front == front);
+  Object.assign(journey, { front, stop, speed: 0, standing: 60 });
   placeTrain();
 }
 

@@ -102,7 +102,8 @@ async function testMainLine({ pilot, wait, check }) {
   const before = mainLineTrain.journey.front;
   await wait(4000);
   check('it leaves towards the south', mainLineTrain.journey.front < before - 2, mainLineTrain.journey.front);
-  Object.assign(mainLineTrain.journey, { front: -60, stop: 2, speed: 19 });
+  const stop = mainLineTrain.journey.stops.length;
+  Object.assign(mainLineTrain.journey, { front: -60, stop, speed: 19 });
   await wait(2500);
   check('it is hidden when it has left', !mainLineTrain.vehicles.some(({ group }) => group.visible));
   check('and the track is free again', !mainLineTrain.journey && pilot.isFree(x, y));
