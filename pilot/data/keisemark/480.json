@@ -1,0 +1,111 @@
+{
+  "id": "KEISEMARK-480",
+  "title": "Nygata 9, hvitt hus",
+  "facts": [
+    "Hvitt hus med brunt saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 9,0 x 7,0 m",
+    "Ved siden av sto et uthus eller en garasje",
+    "Huset er borte i dag"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002442: vegger, vinduer og farger",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Nygata 9",
+  "property": "130/109",
+  "buildings": [
+    {
+      "box": [503.0, 4561.9, 1.484, 9.0, 7.0, 3.6, 6.6],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.82,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.67, 1.05, 1.35],
+          ["D", 0.8, 0.72, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.67, 1.05, 1.35],
+          ["T", 0.72, 1.67, 1.05, 1.35]
+        ],
+        "g1": [
+          ["T", 0.28, 1.67, 1.05, 1.35],
+          ["T", 0.72, 1.67, 1.05, 1.35],
+          ["T", 0.5, 4.1, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.5, 1.67, 1.05, 1.35],
+          ["T", 0.5, 4.1, 0.95, 1.15]
+        ]
+      }
+    },
+    {
+      "box": [503.8, 4570.9, 1.484, 5.0, 5.0, 3.13, 5.73],
+      "shape": "gable",
+      "wall": "#a9aaa6",
+      "roof": "#6f4b43",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [["L", 0.5, 0.05, 2.3, 2.0]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [508.3, 4548.6],
+          [498.3, 4551.7]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [494.4, 4552.9],
+          [490.6, 4554.1]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 493.3, 4571.2, 3.8],
+      ["appleInBloom", 506.3, 4579.2, 3.7],
+      ["broadleaf", 512.3, 4578.2, 6.0],
+      ["appleInBloom", 510.3, 4555.2, 4.6],
+      ["appleInBloom", 519.3, 4568.2, 3.3]
+    ],
+    "bushes": [
+      ["bush", 513.3, 4558.2, 1.5],
+      ["bush", 494.3, 4575.2, 1.4]
+    ]
+  }
+}
