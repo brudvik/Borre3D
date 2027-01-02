@@ -11,7 +11,8 @@ import { heightAt } from './wall-geometry.js';
 export function addTrim(house) {
   const { build, name, length, width, halfWidth, eaves, ridge, slope, plinth, overhang } = house,
     { isOutbuilding, isOld, isHipped, hash, trim } = house;
-  if (!house.cut && ((!isOutbuilding && (isOld || hash % 2)) || /laave|n_g_/.test(name)))
+  const isBoarded = !house.cut && !house.isMasonry;
+  if (isBoarded && ((!isOutbuilding && (isOld || hash % 2)) || /laave|n_g_/.test(name)))
     for (const e of [-1, 1])
       for (const f of [-1, 1]) {
         build.box(
@@ -33,7 +34,7 @@ export function addTrim(house) {
           f * (halfWidth - 0.05),
         );
       }
-  if (isOld && eaves > 4.2 && !isHipped) {
+  if (isOld && eaves > 4.2 && !isHipped && !house.isMasonry) {
     for (const e of [-1, 1]) {
       build.box(length, 0.16, 0.05, trim, 0, 3.05, e * (halfWidth + 0.02));
       build.box(0.05, 0.16, width, trim, e * (length / 2 + 0.02), 3.05, 0);
