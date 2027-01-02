@@ -1,0 +1,85 @@
+{
+  "id": "FALKENSTEN-194",
+  "title": "Det svarte huset i den store hagen",
+  "facts": [
+    "Svartbrunt hus med bratt tak og hvit pipe, omgitt av store løvtrær. Et lite uthus står ved hekken",
+    "Widerøe fotograferte husene ved Selvika fra fjorden 19. juli 1960"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002408",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står"
+  ],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når huset ble bygd",
+    "Veggene som ikke sees på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [465.8, 4976, 0.93, 11.4, 8.8, 4, 8.4],
+      "shape": "gable",
+      "wall": "#4d332c",
+      "roof": "#55545a",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-0.6, 0, "white"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 1.2, 0.95, 1.25],
+          ["F", 0.83, 1.2, 0.95, 1.25],
+          ["D", 0.5, 0.4, 0.95, 2.05, "#8a5a3a"]
+        ],
+        "l-1": [
+          ["F", 0.17, 1.2, 0.95, 1.25],
+          ["F", 0.83, 1.2, 0.95, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 0.95, 1.25],
+          ["F", 0.7, 1.2, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 0.95, 1.25],
+          ["F", 0.72, 1.2, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [462, 4959.5, 0.35, 7, 6, 2.4, 3.4],
+      "shape": "gable",
+      "wall": "#857a6c",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.49, 0.05, 1, 2.05, "#5f554c"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 452, 4989, 12],
+      ["broadleaf", 480, 4985, 11],
+      ["broadleaf", 450, 4966, 12]
+    ]
+  }
+}
