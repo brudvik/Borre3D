@@ -1,0 +1,158 @@
+{
+  "id": "KEISEMARK-247",
+  "title": "Gundersens gate 18, kremhvitt hus",
+  "facts": [
+    "To etasjes kremhvitt hus med rødt saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees ark, takopplett, glassveranda og utbygg",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,8 x 9,5 m, og dagens laserhøyder gir et møne 8,6 m over bakken",
+    "Ved siden av sto et uthus eller en garasje"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002450: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Gundersens gate 18",
+  "property": "128/5",
+  "buildings": [
+    {
+      "box": [1117.7, 4049.7, -0.739, 10.8, 9.5, 5.69, 8.61],
+      "shape": "gable",
+      "wall": "#e6dfc8",
+      "roof": "#9c4f42",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "wings": [
+          {
+            "from": 1.66,
+            "to": 5.26,
+            "out": 0.06,
+            "eave": 5.94,
+            "ridge": 7.84,
+            "shape": "gable",
+            "features": [["T", 0.5, 4.79, 0.95, 1.2]],
+            "back": true
+          }
+        ],
+        "dormers": [
+          {
+            "at": 0.0,
+            "width": 1.6,
+            "sill": 5.99,
+            "eave": 7.34,
+            "ridge": 8.09,
+            "shape": "gable",
+            "features": [["T", 0.5, 6.11, 1.1, 1.0]],
+            "back": true
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -2.54,
+            "to": 1.46,
+            "out": 2.0,
+            "high": 3.85,
+            "low": 3.3,
+            "roof": "lean",
+            "features": [["V", 0.5, 1.9, 3.2, 1.3]],
+            "back": true
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.17, 4.25, 1.05, 1.35],
+          ["T", 0.5, 4.25, 1.05, 1.35],
+          ["T", 0.83, 4.25, 1.05, 1.35],
+          ["D", 0.67, 1.0, 0.95, 2.05]
+        ],
+        "l-1": [["T", 0.5, 4.25, 1.05, 1.35]],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.25, 1.05, 1.35],
+          ["T", 0.72, 4.25, 1.05, 1.35],
+          ["T", 0.5, 6.15, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.25, 1.05, 1.35],
+          ["T", 0.72, 4.25, 1.05, 1.35],
+          ["T", 0.28, 5.77, 0.95, 1.15],
+          ["T", 0.72, 5.77, 0.95, 1.15]
+        ]
+      }
+    },
+    {
+      "box": [1119.3, 4024.7, 0.807, 6.7, 3.4, 3.2, 4.83],
+      "shape": "gable",
+      "wall": "#e6dfc8",
+      "roof": "#8b8c88",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [["L", 0.5, 0.05, 2.3, 2.0]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1130.3, 4048.0],
+          [1126.7, 4051.4]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [1124.1, 4053.8],
+          [1117.2, 4060.3]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 1133.0, 4040.0, 3.5],
+      ["appleInBloom", 1126.0, 4042.0, 4.4],
+      ["fruit", 1126.0, 4038.0, 3.6],
+      ["appleInBloom", 1129.0, 4035.0, 3.7],
+      ["fruit", 1128.0, 4045.0, 4.0]
+    ],
+    "bushes": [["bush", 1130.0, 4042.0, 1.8]]
+  },
+  "replaces": [
+    [1118.3, 4050.2],
+    [1119.3, 4024.7]
+  ]
+}
