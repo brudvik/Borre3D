@@ -1,0 +1,101 @@
+{
+  "id": "KEISEMARK-078",
+  "title": "Apenesbakken 16B, hvitt hus",
+  "facts": [
+    "To etasjes hvitt hus med mørkt saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 9,0 x 8,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002425: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest, nordøst og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Apenesbakken 16B",
+  "property": "131/89",
+  "buildings": [
+    {
+      "box": [252.5, 4717.0, 0.547, 9.0, 8.0, 5.0, 8.0],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#54464a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.17, 3.6, 1.05, 1.35],
+          ["T", 0.5, 3.6, 1.05, 1.35],
+          ["T", 0.83, 3.6, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.6, 1.05, 1.35],
+          ["T", 0.72, 3.6, 1.05, 1.35],
+          ["D", 0.5, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.9, 1.05, 1.35],
+          ["T", 0.72, 3.9, 1.05, 1.35],
+          ["T", 0.5, 5.5, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.9, 1.05, 1.35],
+          ["T", 0.72, 3.9, 1.05, 1.35],
+          ["T", 0.5, 5.5, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [261.5, 4728.7],
+          [262.5, 4723.8]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [263.0, 4721.8],
+          [264.3, 4715.5]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 257.8, 4709.3, 4.1],
+      ["appleInBloom", 247.8, 4724.3, 3.6],
+      ["fruit", 260.8, 4725.3, 3.8],
+      ["appleInBloom", 268.8, 4729.3, 3.4],
+      ["fruit", 259.8, 4706.3, 4.4],
+      ["fruit", 250.8, 4728.3, 4.5],
+      ["appleInBloom", 254.8, 4727.3, 4.3]
+    ]
+  },
+  "replaces": [[252.1, 4709.6]]
+}
