@@ -3,14 +3,20 @@
   "title": "Hus med pipe ute på jordet",
   "facts": [
     "Et mørkt lite hus på høy, hvit mur, alene ute på beitet nord for Mellom-Adal. Det har pipe i den ene enden og ingen vinduer mot jordet",
-    "Hva det var, vet vi ikke. Det ligner på tørkehus eller bryggerhus, som gjerne ble lagt langt fra gården på grunn av brannfaren"
+    "Hva det var, vet vi ikke. Det ligner på tørkehus eller bryggerhus, som gjerne ble lagt langt fra gården på grunn av brannfaren",
+    "Tjue meter lenger nord står et skur med lyst, flatt tak"
   ],
   "sources": [
     "Skråfoto fra Widerøe, 1956 (Nasjonalbiblioteket, falt i det fri), nr. BK-4520",
     "Skråfoto fra Widerøe, 3. september 1956 (Nasjonalbiblioteket, falt i det fri), nr. 103129",
     "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse, tak og hage"
   ],
-  "missing": ["Hva huset ble brukt til", "Når det ble bygd", "Veggene mot øst. De er antatt"],
+  "missing": [
+    "Hva huset ble brukt til",
+    "Når det ble bygd",
+    "Veggene mot øst. De er antatt",
+    "Veggene på skuret. De er antatt"
+  ],
   "basis": "photo",
   "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
   "buildings": [
@@ -33,6 +39,24 @@
         "l-1": [],
         "g1": [],
         "g-1": [["k", 0.5, 1.6, 0.7, 0.7]]
+      }
+    },
+    {
+      "box": [-2811.3, -2089.5, -0.03, 5.7, 4.2, 2.2, 2.5],
+      "shape": "flat",
+      "wall": "#857a6c",
+      "roof": "#d3d0c7",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["L", 0.35, 0.05, 1.8, 1.9, "#5f554c"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
       }
     }
   ]
