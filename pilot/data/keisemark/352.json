@@ -1,0 +1,114 @@
+{
+  "id": "KEISEMARK-352",
+  "title": "Løkkegata 8, hus",
+  "facts": [
+    "Huset sees ovenfra i flyfotoet fra 1964, med mørkt saltak",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,2 x 9,0 m, og dagens laserhøyder gir et møne 8,0 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Løkkegata 8",
+  "property": "129/50",
+  "buildings": [
+    {
+      "box": [1572.4, 4001.9, -0.745, 10.2, 9.0, 6.1, 8.02],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#54464a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.73,
+        "boarded": true,
+        "wallKind": 2,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -5.13,
+            "to": 1.12,
+            "out": 5.26,
+            "high": 3.65,
+            "low": 1.71,
+            "roof": "gable",
+            "features": [],
+            "back": true
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.58, 1.05, 1.35],
+          ["T", 0.5, 1.58, 1.05, 1.35],
+          ["T", 0.83, 1.58, 1.05, 1.35],
+          ["T", 0.17, 4.26, 1.05, 1.35],
+          ["T", 0.5, 4.26, 1.05, 1.35],
+          ["T", 0.83, 4.26, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.83, 1.58, 1.05, 1.35],
+          ["T", 0.17, 4.26, 1.05, 1.35],
+          ["T", 0.5, 4.26, 1.05, 1.35],
+          ["T", 0.83, 4.26, 1.05, 1.35],
+          ["D", 0.67, 0.63, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.58, 1.05, 1.35],
+          ["T", 0.72, 1.58, 1.05, 1.35],
+          ["T", 0.28, 4.26, 1.05, 1.35],
+          ["T", 0.72, 4.26, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.58, 1.05, 1.35],
+          ["T", 0.72, 1.58, 1.05, 1.35],
+          ["T", 0.28, 4.26, 1.05, 1.35],
+          ["T", 0.72, 4.26, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1562.6, 4003.3],
+          [1570.2, 3996.1]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [1571.7, 3994.7],
+          [1573.9, 3992.7]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 1587.7, 4009.2, 3.9],
+      ["fruit", 1574.7, 4013.2, 4.2],
+      ["appleInBloom", 1576.7, 4016.2, 4.1],
+      ["fruit", 1584.7, 4007.2, 4.1],
+      ["fruit", 1556.7, 4012.2, 4.5]
+    ],
+    "bushes": [
+      ["bush", 1579.7, 4018.2, 1.2],
+      ["bush", 1584.7, 4013.2, 1.4]
+    ]
+  },
+  "replaces": [[1574.8, 4003.1]]
+}
