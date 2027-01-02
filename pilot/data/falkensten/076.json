@@ -1,0 +1,118 @@
+{
+  "id": "FALKENSTEN-076",
+  "title": "Murbygget ved starten av Løvøyveien",
+  "facts": [
+    "Lavt bygg av rød teglstein med flatt tak og store vinduer, på en stor grusplass. Det kan ha vært et verksted eller et lite produksjonslokale",
+    "Adresseboka for 1964/65 har «Husmorens Maskinservise», et reparasjonsverksted for vaskemaskiner, på Falkensten. Om det lå her, er ikke bekreftet",
+    "En lang garasje med lyst tak lå på nedsiden, og et lite, rødt hus sto bak"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115402, 115403, 115404 og 115406",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Adressebok for Vestfold 1964/65 (Nasjonalbiblioteket): reparasjonsverksted på Falkensten",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Hva bygget ble brukt til", "Når huset ble bygd"],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Drasundveien 2A",
+  "property": "30/311",
+  "buildings": [
+    {
+      "box": [-996, 6740.5, 1.84, 18.4, 11.6, 3.7, 3.7],
+      "shape": "flat",
+      "wall": "#a75f50",
+      "roof": "#b9b6ab",
+      "isOld": false,
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.4,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["S", 0.14, 0.9, 2.4, 1.5],
+          ["S", 0.34, 0.9, 2.4, 1.5],
+          ["S", 0.54, 0.9, 2.4, 1.5],
+          ["S", 0.74, 0.9, 2.4, 1.5],
+          ["D", 0.9, 0.1, 1.1, 2.1, "#5d4636"]
+        ],
+        "l-1": [
+          ["S", 0.2, 1, 2.2, 1.4],
+          ["S", 0.45, 1, 2.2, 1.4],
+          ["L", 0.78, 0.1, 2.8, 2.7, "#8f6a52"]
+        ],
+        "g1": [["S", 0.5, 0.9, 2.8, 1.5]],
+        "g-1": [
+          ["S", 0.3, 0.9, 2.4, 1.5],
+          ["S", 0.7, 0.9, 2.4, 1.5]
+        ]
+      }
+    },
+    {
+      "box": [-1049.5, 6746.5, 0.98, 20, 8.4, 2.7, 3.2],
+      "shape": "gable",
+      "wall": "#8d8a85",
+      "roof": "#a8a399",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.43, 0.05, 1, 2.05, "#5f554c"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-1025.8, 6757, 1.5, 6, 4.6, 2.6, 3.8],
+      "shape": "gable",
+      "wall": "#8a3a34",
+      "roof": "#c9c7bf",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.25, 1.2, 0.95, 1.25],
+          ["F", 0.75, 1.2, 0.95, 1.25],
+          ["D", 0.5, 0.4, 0.95, 2.05, "#5f6b62"]
+        ],
+        "l-1": [
+          ["F", 0.25, 1.2, 0.95, 1.25],
+          ["F", 0.75, 1.2, 0.95, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 0.95, 1.25],
+          ["F", 0.7, 1.2, 0.95, 1.25],
+          ["F", 0.5, 3.3, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 0.95, 1.25],
+          ["F", 0.72, 1.2, 0.95, 1.25],
+          ["F", 0.5, 3.3, 0.95, 1.25]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "cars": [
+      [-1020, 6739, "car", "#54636f", 100],
+      [-1019, 6733, "van", "#a8a79f", 95],
+      [-1006.5, 6727, "car", "#7f8f6e", 80]
+    ]
+  }
+}
