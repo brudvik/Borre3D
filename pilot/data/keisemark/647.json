@@ -1,0 +1,95 @@
+{
+  "id": "KEISEMARK-647",
+  "title": "Torggata 19, kremhvitt hus",
+  "facts": [
+    "Kremhvitt hus med rødt saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees ark og utbygg",
+    "Målt i flyfotoet fra 1964 er huset omtrent 12,5 x 9,5 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002417: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Torggata 19",
+  "property": "129/137",
+  "buildings": [
+    {
+      "box": [1511.5, 3924.7, -0.709, 12.5, 9.5, 4.6, 6.96],
+      "shape": "gable",
+      "wall": "#e6dfc8",
+      "roof": "#9c4f42",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "wings": [
+          {
+            "from": -1.37,
+            "to": 2.63,
+            "out": 0.06,
+            "eave": 4.85,
+            "ridge": 6.81,
+            "shape": "gable",
+            "features": [["T", 0.5, 3.7, 0.95, 1.2]],
+            "back": true
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -2.98,
+            "to": 0.77,
+            "out": 1.99,
+            "high": 4.55,
+            "low": 4.25,
+            "roof": "lean",
+            "features": [["T", 0.5, 1.95, 1.1, 1.2]]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["D", 0.67, 1.0, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35]
+        ],
+        "g1": [
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.5, 4.6, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.44, 0.95, 1.15],
+          ["T", 0.72, 4.44, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 1505.8, 3933.0, 4.3],
+      ["fruit", 1501.8, 3931.0, 3.4],
+      ["appleInBloom", 1516.8, 3917.0, 3.6]
+    ],
+    "bushes": [["bush", 1499.8, 3934.0, 1.7]]
+  },
+  "replaces": [[1511.0, 3924.0]]
+}
