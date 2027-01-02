@@ -1,7 +1,7 @@
 /**
  * @file Divides a terrain mesh into blocks, so that the ground behind the visitor is not drawn. Far away, a block is
- * drawn with every second or every fourth point of the grid, and farther still the whole grid is drawn in one piece. All
- * blocks share the same points.
+ * drawn with every second or every fourth point of the grid, and farther still the whole grid is drawn in one piece.
+ * All blocks share the same points.
  */
 import { addMesh } from '../core/meshes.js';
 import { keepStill } from '../core/still-things.js';
