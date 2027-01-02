@@ -1,0 +1,108 @@
+{
+  "id": "HORTEN-767",
+  "title": "Baglerveien 2, hvitt hus",
+  "facts": [
+    "Hvitt hus med grått halvvalmet tak, slik fargefotoet fra 1960 viser",
+    "På fotoet sees ark",
+    "Målt i flyfotoet fra 1964 er huset omtrent 8,8 x 12,2 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002552. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og nordøst sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Hekken mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Baglerveien 2",
+  "property": "28/43",
+  "buildings": [
+    {
+      "box": [705.6, 2266.3, 1.048, 8.8, 12.2, 4.0, 6.0],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#8b8c88",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.0,
+        "wings": [
+          {
+            "from": 0.2,
+            "to": 4.2,
+            "out": 0.06,
+            "eave": 4.25,
+            "ridge": 5.85,
+            "shape": "gable",
+            "features": [["T", 0.5, 3.1, 0.95, 1.2]]
+          }
+        ],
+        "halfHip": 0.4,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.85, 1.05, 1.35],
+          ["T", 0.5, 1.85, 1.05, 1.35],
+          ["T", 0.83, 1.85, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.85, 1.05, 1.35],
+          ["T", 0.72, 1.85, 1.05, 1.35],
+          ["D", 0.5, 0.9, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.85, 1.05, 1.35],
+          ["T", 0.72, 1.85, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.85, 1.05, 1.35],
+          ["T", 0.72, 1.85, 1.05, 1.35],
+          ["T", 0.28, 3.69, 0.95, 1.15],
+          ["T", 0.72, 3.69, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [713.6, 2252.1],
+          [700.4, 2255.3]
+        ],
+        1.1,
+        0.7
+      ],
+      [
+        [
+          [698.5, 2255.8],
+          [692.7, 2257.2]
+        ],
+        1.1,
+        0.7
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 714.9, 2255.6, 3.8],
+      ["fruit", 707.9, 2276.6, 4.0]
+    ],
+    "bushes": [
+      ["bush", 717.9, 2271.6, 1.4],
+      ["bush", 717.9, 2275.6, 1.4],
+      ["bush", 714.9, 2273.6, 1.5],
+      ["bush", 711.9, 2275.6, 1.4],
+      ["bush", 711.9, 2257.6, 1.5]
+    ]
+  },
+  "replaces": [[706.7, 2266.4]]
+}
