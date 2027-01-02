@@ -1,0 +1,87 @@
+{
+  "id": "KEISEMARK-634",
+  "title": "Torggata 4, hus",
+  "facts": [
+    "Huset sees ovenfra i flyfotoet fra 1964, med mørkt saltak",
+    "Målt i flyfotoet fra 1964 er huset omtrent 12,8 x 12,2 m, og dagens laserhøyder gir et møne 8,3 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Torggata 4",
+  "property": "129/428",
+  "buildings": [
+    {
+      "box": [1632.2, 3846.3, -0.726, 12.8, 12.2, 3.39, 8.32],
+      "shape": "gable",
+      "wall": "#d9b65c",
+      "roof": "#54464a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.4, 1.05, 1.35],
+          ["T", 0.5, 1.4, 1.05, 1.35],
+          ["T", 0.83, 1.4, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.4, 1.05, 1.35],
+          ["T", 0.5, 1.4, 1.05, 1.35],
+          ["T", 0.83, 1.4, 1.05, 1.35],
+          ["D", 0.67, 0.45, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35],
+          ["T", 0.28, 4.05, 0.95, 1.15],
+          ["T", 0.72, 4.05, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35],
+          ["T", 0.28, 4.05, 0.95, 1.15],
+          ["T", 0.72, 4.05, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1618.1, 3849.2],
+          [1626.7, 3841.5]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 1621.5, 3853.6, 3.4],
+      ["broadleaf", 1627.5, 3854.6, 4.3],
+      ["appleInBloom", 1623.5, 3856.6, 3.7],
+      ["appleInBloom", 1637.5, 3864.6, 3.8],
+      ["fruit", 1626.5, 3860.6, 3.6],
+      ["appleInBloom", 1638.5, 3855.6, 3.5],
+      ["appleInBloom", 1631.5, 3863.6, 3.8]
+    ]
+  },
+  "replaces": [[1632.6, 3848.3]]
+}
