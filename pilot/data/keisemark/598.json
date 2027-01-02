@@ -1,0 +1,96 @@
+{
+  "id": "KEISEMARK-598",
+  "title": "Stenersens vei 3A, lyseblått hus",
+  "facts": [
+    "Lyseblått hus med rødt saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 12,0 x 8,0 m",
+    "Ved siden av sto et uthus eller en garasje",
+    "Huset er borte i dag"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002460: vegger, vinduer og farger",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sørvest og sørøst sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Stenersens vei 3A",
+  "property": "131/366",
+  "buildings": [
+    {
+      "box": [706.8, 4210.2, 2.007, 12.0, 8.0, 3.6, 6.6],
+      "shape": "gable",
+      "wall": "#7fa0b6",
+      "roof": "#9c4f42",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.82,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.67, 1.05, 1.35],
+          ["T", 0.72, 1.67, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.67, 1.05, 1.35],
+          ["T", 0.5, 1.67, 1.05, 1.35],
+          ["T", 0.83, 1.67, 1.05, 1.35],
+          ["D", 0.67, 0.72, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.5, 1.67, 1.05, 1.35],
+          ["T", 0.5, 4.1, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.67, 1.05, 1.35],
+          ["T", 0.72, 1.67, 1.05, 1.35],
+          ["T", 0.5, 4.1, 0.95, 1.15]
+        ]
+      }
+    },
+    {
+      "box": [694.3, 4216.7, 2.094, 8.0, 5.0, 2.32, 4.92],
+      "shape": "gable",
+      "wall": "#a9aaa6",
+      "roof": "#54464a",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.05, 2.3, 2.0],
+          ["T", 0.75, 1.0, 0.9, 0.8]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 717.1, 4211.5, 5.8],
+      ["appleInBloom", 716.1, 4224.5, 3.2],
+      ["fruit", 713.1, 4202.5, 4.4],
+      ["appleInBloom", 718.1, 4197.5, 3.4],
+      ["appleInBloom", 710.1, 4225.5, 4.3],
+      ["appleInBloom", 708.1, 4221.5, 4.2]
+    ],
+    "bushes": [["bush", 700.1, 4218.5, 1.5]]
+  },
+  "replaces": [[697.0, 4215.0]]
+}
