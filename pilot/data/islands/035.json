@@ -5,20 +5,24 @@
     "Trebru på peler mellom Løvøya og Mellomøya, omtrent 95 meter lang",
     "Tyskerne bygde brua tidlig i 1940-årene, sammen med veien langs stranda på Løvøya",
     "Mellomøya var stengt for folk flest. Øya var militær, og brua førte rett inn på området til marinen",
+    "Ute på brua sto en port med to hvite grinder. Et rundt skilt hang på hver side, og lamper på høye stolper lyste over veien",
+    "Rekkverket var hvitmalt, med skråstøtter på utsida. Mot Mellomøya endte brua i et landkar av betong",
     "Brua sto til 1995"
   ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
     "Høydene til Kartverket (CC BY 4.0), målt med laser: mål, høyder og retning",
+    "Foto av brua fra Løvøysida, trykt bilde uten år. Ukjent fotograf. Brukt til sammenligning: pelebukkene, rekkverket, porten, lampene, landkaret og skiltet mot sjøen",
     "ut.no, «Løvøya i Horten» (https://ut.no/turforslag/115305): brua, veien og årene",
     "Wikipedia, «Løvøya (Horten)» (https://no.wikipedia.org/wiki/L%C3%B8v%C3%B8ya_(Horten))"
   ],
   "missing": [
-    "Bilder av brua fra siden. Pelebukkene, bjelkene og rekkverket er antatt",
-    "Om det sto port eller skilt her i 1964"
+    "Året bildet av brua er tatt. At porten sto slik i 1964, er antatt. På flyfotoet fra 1964 er det en mørk flekk ved rekkverket på samme sted",
+    "Hva som sto på de runde skiltene. Teksten «ADGANG FORBUDT» er antatt",
+    "Teksten på skiltet mot sjøen er vanskelig å lese på bildet. «LANDING FORBUDT» er det mest sannsynlige"
   ],
   "basis": "photo",
-  "colours": "Grått, værbitt treverk på mørke, tjærede peler. Fargene er antatt",
+  "colours": "Grått, værbitt treverk på mørke, tjærede peler, og hvitmalt rekkverk. Fargene er antatt ut fra et gulnet bilde",
   "buildings": [
     {
       "box": [356.5, 6997.6, -0.2443, 94, 5, 4.2, 4.9],
