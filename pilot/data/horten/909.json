@@ -1,0 +1,103 @@
+{
+  "id": "HORTEN-909",
+  "title": "Friggs gate 4A, nytt hus",
+  "from": "1964-05-18",
+  "facts": [
+    "Da Widerøe fotograferte i 1960, var byggingen nettopp begynt. I flyfotoet fra 18. mai 1964 står huset ferdig",
+    "Målt i flyfotoet fra 1964 er huset omtrent 14,8 x 9,2 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002514. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: tomta før huset kom",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Akkurat når huset ble bygd. Datoen på kortet er dagen for flyfotoet, som er det første som viser det",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Høyden på huset. Den er anslått",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Friggs gate 4A",
+  "property": "127/340",
+  "buildings": [
+    {
+      "box": [1207.2, 2962.9, -0.5, 14.8, 9.2, 5.6, 9.48],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#b9b8b0",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.85,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1.7, 1.05, 1.35],
+          ["T", 0.38, 1.7, 1.05, 1.35],
+          ["T", 0.62, 1.7, 1.05, 1.35],
+          ["T", 0.88, 1.7, 1.05, 1.35],
+          ["T", 0.12, 4.08, 1.05, 1.35],
+          ["T", 0.38, 4.08, 1.05, 1.35],
+          ["T", 0.62, 4.08, 1.05, 1.35],
+          ["T", 0.88, 4.08, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.12, 1.7, 1.05, 1.35],
+          ["T", 0.38, 1.7, 1.05, 1.35],
+          ["T", 0.62, 1.7, 1.05, 1.35],
+          ["T", 0.88, 1.7, 1.05, 1.35],
+          ["T", 0.12, 4.08, 1.05, 1.35],
+          ["T", 0.38, 4.08, 1.05, 1.35],
+          ["T", 0.62, 4.08, 1.05, 1.35],
+          ["T", 0.88, 4.08, 1.05, 1.35],
+          ["D", 0.5, 0.75, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.7, 1.05, 1.35],
+          ["T", 0.72, 1.7, 1.05, 1.35],
+          ["T", 0.28, 4.08, 1.05, 1.35],
+          ["T", 0.72, 4.08, 1.05, 1.35],
+          ["T", 0.28, 6.08, 0.95, 1.15],
+          ["T", 0.72, 6.08, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.7, 1.05, 1.35],
+          ["T", 0.72, 1.7, 1.05, 1.35],
+          ["T", 0.28, 4.08, 1.05, 1.35],
+          ["T", 0.72, 4.08, 1.05, 1.35],
+          ["T", 0.28, 6.08, 0.95, 1.15],
+          ["T", 0.72, 6.08, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1191.3, 2964.1],
+          [1195.8, 2971.9]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 1198.5, 2970.2, 4.2],
+      ["broadleaf", 1218.5, 2963.2, 4.8],
+      ["fruit", 1215.5, 2968.2, 4.5],
+      ["fruit", 1215.5, 2950.2, 4.4],
+      ["appleInBloom", 1212.5, 2971.2, 4.2],
+      ["appleInBloom", 1213.5, 2953.2, 3.6],
+      ["appleInBloom", 1219.5, 2967.2, 3.6]
+    ]
+  },
+  "replaces": [[1207.3, 2962.7]]
+}
