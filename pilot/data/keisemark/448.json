@@ -1,0 +1,146 @@
+{
+  "id": "KEISEMARK-448",
+  "title": "Nedre Keisemark 5, kremhvitt hus",
+  "facts": [
+    "To etasjes kremhvitt hus med rødt halvvalmet tak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees ark og utbygg",
+    "Målt i flyfotoet fra 1964 er huset omtrent 12,0 x 9,2 m",
+    "Ved siden av sto et uthus eller en garasje"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002414: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Nedre Keisemark 5",
+  "property": "129/233",
+  "buildings": [
+    {
+      "box": [1135.2, 4310.9, 2.408, 12.0, 9.2, 4.6, 7.8],
+      "shape": "gable",
+      "wall": "#e6dfc8",
+      "roof": "#9c4f42",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "wings": [
+          {
+            "from": -1.7,
+            "to": 1.7,
+            "out": 0.06,
+            "eave": 4.85,
+            "ridge": 6.65,
+            "shape": "gable",
+            "features": [["T", 0.5, 3.7, 0.95, 1.2]]
+          }
+        ],
+        "halfHip": 0.35,
+        "boarded": true,
+        "wallKind": 2,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -3.99,
+            "to": 6.01,
+            "out": 1.78,
+            "high": 5.4,
+            "low": 2.22,
+            "roof": "gable",
+            "features": [],
+            "back": true
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.5, 3.2, 1.05, 1.35]
+        ],
+        "l-1": [],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.7, 1.05, 1.35],
+          ["T", 0.72, 3.7, 1.05, 1.35],
+          ["T", 0.28, 4.79, 0.95, 1.15],
+          ["T", 0.72, 4.79, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.5, 3.7, 1.05, 1.35]
+        ]
+      }
+    },
+    {
+      "box": [1117.7, 4301.6, 0.822, 9.0, 9.2, 3.2, 5.8],
+      "shape": "gable",
+      "wall": "#e6dfc8",
+      "roof": "#6f4b43",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [
+          ["L", 0.3, 0.05, 2.3, 2.0],
+          ["T", 0.75, 1.0, 0.9, 0.8]
+        ],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1131.4, 4323.4],
+          [1140.2, 4316.0]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [1143.2, 4313.4],
+          [1148.2, 4309.1]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["fruit", 1126.5, 4318.2, 3.5],
+      ["broadleaf", 1145.5, 4308.2, 4.3],
+      ["fruit", 1141.5, 4301.2, 4.3],
+      ["appleInBloom", 1147.5, 4321.2, 3.8]
+    ],
+    "bushes": [
+      ["bush", 1143.5, 4304.2, 1.4],
+      ["bush", 1130.5, 4321.2, 1.2],
+      ["bush", 1149.5, 4318.2, 1.2]
+    ]
+  },
+  "replaces": [
+    [1134.7, 4310.2],
+    [1117.8, 4301.6]
+  ]
+}
