@@ -1,0 +1,105 @@
+{
+  "id": "NYKIRKE-074",
+  "title": "Det kaldmurte huset med to småkvister",
+  "facts": [
+    "Nytt, lavt hus i 1955 med to små gavler mot veien, brede vinduer og terrasse foran. Uthuset med lyst tak kom senere"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 26. juni 1955 (Nasjonalbiblioteket, falt i det fri), nr. 085028, 085019 og 085029",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når huset ble bygd",
+    "Veggene som ikke sees på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Kopstadveien 22",
+  "property": "100/45",
+  "buildings": [
+    {
+      "box": [-4285.2, 4988.6, 0.0, 11.8, 8.2, 3.0, 5.9],
+      "shape": "gable",
+      "wall": "#b7a98d",
+      "roof": "#a8a399",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [
+          [-0.8, 0, "brick"],
+          [2, 0, "brick"]
+        ],
+        "wings": [
+          {
+            "from": -4.6,
+            "to": -1.4,
+            "out": 0.9,
+            "eave": 3.0,
+            "ridge": 4.9,
+            "features": [["G", 0.5, 1.2, 2.2, 1.3]]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -2,
+            "to": 2,
+            "out": 1.8,
+            "high": 2.7,
+            "low": 2.3,
+            "roof": "lean",
+            "features": [["F", 0.5, 1.1, 1.4, 1.1]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 1.2, 1, 1.3],
+          ["F", 0.83, 1.2, 1, 1.3]
+        ],
+        "l-1": [
+          ["G", 0.2, 1.2, 2.2, 1.3],
+          ["G", 0.76, 1.2, 2.2, 1.3],
+          ["D", 0.5, 0.5, 1, 2.1, "#5d4636"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1, 1.3],
+          ["F", 0.7, 1.2, 1, 1.3],
+          ["F", 0.5, 3.3, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1, 1.3],
+          ["F", 0.72, 1.2, 1, 1.3],
+          ["F", 0.5, 3.3, 0.95, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-4274.2, 4976.5, -1.56, 9, 5.4, 2.3, 3.6],
+      "shape": "gable",
+      "wall": "#857a6c",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.35, 0.05, 2.3, 2.1, "#5f554c"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ]
+}
