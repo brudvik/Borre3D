@@ -255,7 +255,7 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
 - The hydrofoil jetty in Horten (HORTEN-646): built in April 1964, in use from 1 May (Gjengangeren 16 and 18 April and
   2 May 1964, [Lokalhistoriewiki](https://lokalhistoriewiki.no/wiki/Hydrofoilb%C3%A5ter_i_Oslofjorden)). The jetty, the wider
   pier and the kiosk are measured in the aerial photo of 18 May 1964. The boat is measured in a printed photo of the 1960s,
-  with the 20.75 m of the type PT 20 as the scale, and has the colours of a photo by Normann of 1966.
+  with the 20.75 m of the type PT 20 as the scale, and has the colours of Widerøe 147213 of 30 September 1964.
 - Moss: measured in the aerial photo of 1960 (©norgeibilder.no). Stairs, towers, waiting house and posts look as in the
   film "Med Mossekråka på Mossebesøk" (1950s, Østfoldmuseene, youtube.com/watch?v=tc4Tf0eCnJw, 8:07), used only to look
   at. The pavilion follows a photo from the 1940s (National Library, NB_HS_47_01566), and the warehouse, the breakwater

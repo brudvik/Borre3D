@@ -7,7 +7,7 @@
 import { paint } from '../core/materials.js';
 import { buildGeometry } from '../core/meshes.js';
 
-/** The paint, after a colour photo of 1966. */
+/** The paint, after colour photos of September 1964 and of 1966. */
 export const FOIL_PAINT = {
   hull: paint('#cf7a2c', { roughness: 0.45, side: 2 }),
   white: paint('#e9e9e2', { roughness: 0.45, side: 2 }),
