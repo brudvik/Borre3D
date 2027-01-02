@@ -1,0 +1,94 @@
+{
+  "id": "KEISEMARK-740",
+  "title": "Vestre Braarudgate 37A, mintgrønt hus",
+  "facts": [
+    "To etasjes mintgrønt hus med grått valmet tak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees utbygg",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,0 x 9,0 m, og dagens laserhøyder gir et møne 8,3 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002402: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Vestre Braarudgate 37A",
+  "property": "129/194",
+  "buildings": [
+    {
+      "box": [1242.4, 4108.6, 2.185, 10.0, 9.0, 6.09, 8.32],
+      "shape": "hip",
+      "wall": "#a9c4bb",
+      "roof": "#8b8c88",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.73,
+        "boarded": true,
+        "wallKind": 2,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -5.04,
+            "to": -0.54,
+            "out": 2.51,
+            "high": 5.32,
+            "low": 4.76,
+            "roof": "lean",
+            "features": [
+              ["T", 0.27, 1.58, 1.05, 1.25],
+              ["T", 0.73, 1.58, 1.05, 1.25]
+            ],
+            "back": true
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.5, 1.58, 1.05, 1.35],
+          ["T", 0.28, 4.26, 1.05, 1.35],
+          ["T", 0.72, 4.26, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.5, 1.58, 1.05, 1.35],
+          ["T", 0.83, 1.58, 1.05, 1.35],
+          ["T", 0.5, 4.26, 1.05, 1.35],
+          ["T", 0.83, 4.26, 1.05, 1.35],
+          ["D", 0.67, 0.63, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.58, 1.05, 1.35],
+          ["T", 0.72, 1.58, 1.05, 1.35],
+          ["T", 0.28, 4.26, 1.05, 1.35],
+          ["T", 0.72, 4.26, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.5, 1.58, 1.05, 1.35],
+          ["T", 0.28, 4.26, 1.05, 1.35],
+          ["T", 0.72, 4.26, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1235.7, 4116.9, 3.0],
+      ["broadleaf", 1238.7, 4119.9, 4.3],
+      ["appleInBloom", 1253.7, 4124.9, 3.2],
+      ["appleInBloom", 1249.7, 4103.9, 3.2],
+      ["fruit", 1254.7, 4106.9, 3.2],
+      ["appleInBloom", 1242.7, 4119.9, 3.8]
+    ],
+    "bushes": [["bush", 1252.7, 4092.9, 1.6]]
+  },
+  "replaces": [[1241.5, 4107.9]]
+}
