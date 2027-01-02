@@ -1,0 +1,105 @@
+{
+  "id": "KEISEMARK-128",
+  "title": "Auberts gate 3, hvitt hus",
+  "facts": [
+    "To etasjes hvitt hus med rødt saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees glassveranda og utbygg",
+    "Målt i flyfotoet fra 1964 er huset omtrent 9,0 x 8,2 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002409: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Hekken mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Auberts gate 3",
+  "property": "130/89",
+  "buildings": [
+    {
+      "box": [684.7, 4790.8, 1.683, 9.0, 8.2, 4.6, 8.6],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#9c4f42",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -4.25,
+            "to": -0.25,
+            "out": 2.0,
+            "high": 3.85,
+            "low": 3.3,
+            "roof": "lean",
+            "features": [["V", 0.5, 1.9, 3.2, 1.3]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [["T", 0.5, 1.95, 1.05, 1.35]],
+        "l-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.2, 1.05, 1.35],
+          ["T", 0.72, 3.2, 1.05, 1.35],
+          ["D", 0.5, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.5, 3.7, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.7, 1.05, 1.35],
+          ["T", 0.72, 3.7, 1.05, 1.35],
+          ["T", 0.5, 5.45, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [669.1, 4798.8],
+          [670.1, 4788.8]
+        ],
+        1.1,
+        0.7
+      ],
+      [
+        [
+          [670.3, 4786.8],
+          [671.0, 4779.9]
+        ],
+        1.1,
+        0.7
+      ]
+    ],
+    "trees": [
+      ["broadleaf", 692.0, 4786.1, 5.7],
+      ["broadleaf", 683.0, 4799.1, 4.9],
+      ["broadleaf", 690.0, 4783.1, 5.0],
+      ["appleInBloom", 679.0, 4801.1, 4.2],
+      ["appleInBloom", 702.0, 4801.1, 3.1],
+      ["appleInBloom", 675.0, 4800.1, 3.2]
+    ],
+    "bushes": [["bush", 696.0, 4793.1, 1.6]]
+  },
+  "replaces": [[686.2, 4790.3]]
+}
