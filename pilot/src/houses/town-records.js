@@ -1,7 +1,8 @@
 /**
  * @file Houses with one file for each, in `data/aasgaardstrand`, `data/adal`, `data/bastoy`, `data/borre`,
- * `data/falkensten`, `data/granly`, `data/horten`, `data/islands`, `data/karljohansvern`, `data/langgrunn`, `data/moss`,
- * `data/nykirke`, `data/semb` and `data/skoppum`: puts them on the ground, and adds them to the register of houses.
+ * `data/falkensten`, `data/granly`, `data/horten`, `data/islands`, `data/karljohansvern`, `data/langgrunn`,
+ * `data/moss`, `data/nykirke`, `data/semb` and `data/skoppum`: puts them on the ground, and adds them to the register
+ * of houses.
  */
 import { isWithin } from '../core/harbour-ground.js';
 import { LANDS, SCENE } from '../core/helpers.js';
