@@ -1,0 +1,107 @@
+{
+  "id": "HORTEN-846",
+  "title": "Eikveien 39, hus",
+  "facts": [
+    "Huset sees ovenfra i flyfotoet fra 1964, med middels mørkt saltak",
+    "Målt i flyfotoet fra 1964 er huset omtrent 11,2 x 9,2 m, og dagens laserhøyder gir et møne 8,8 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Eikveien 39",
+  "property": "19/151",
+  "buildings": [
+    {
+      "box": [716.6, 1705.3, 1.264, 11.2, 9.2, 5.53, 8.8],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#a5594a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.78,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.63, 1.05, 1.35],
+          ["T", 0.5, 1.63, 1.05, 1.35],
+          ["T", 0.83, 1.63, 1.05, 1.35],
+          ["T", 0.17, 4.0, 1.05, 1.35],
+          ["T", 0.5, 4.0, 1.05, 1.35],
+          ["T", 0.83, 4.0, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.63, 1.05, 1.35],
+          ["T", 0.5, 1.63, 1.05, 1.35],
+          ["T", 0.83, 1.63, 1.05, 1.35],
+          ["T", 0.17, 4.0, 1.05, 1.35],
+          ["T", 0.5, 4.0, 1.05, 1.35],
+          ["T", 0.83, 4.0, 1.05, 1.35],
+          ["D", 0.67, 0.68, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.63, 1.05, 1.35],
+          ["T", 0.72, 1.63, 1.05, 1.35],
+          ["T", 0.28, 4.0, 1.05, 1.35],
+          ["T", 0.72, 4.0, 1.05, 1.35],
+          ["T", 0.28, 5.75, 0.95, 1.15],
+          ["T", 0.72, 5.75, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.63, 1.05, 1.35],
+          ["T", 0.72, 1.63, 1.05, 1.35],
+          ["T", 0.28, 4.0, 1.05, 1.35],
+          ["T", 0.72, 4.0, 1.05, 1.35],
+          ["T", 0.28, 5.75, 0.95, 1.15],
+          ["T", 0.72, 5.75, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [724.5, 1687.7],
+          [717.6, 1688.8]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [715.6, 1689.1],
+          [703.8, 1691.0]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 710.9, 1716.6, 4.2],
+      ["fruit", 708.9, 1713.6, 3.6],
+      ["fruit", 715.9, 1714.6, 4.4],
+      ["fruit", 726.9, 1701.6, 4.0],
+      ["fruit", 722.9, 1699.6, 3.9]
+    ],
+    "bushes": [
+      ["bush", 724.9, 1694.6, 1.2],
+      ["bush", 724.9, 1714.6, 1.5]
+    ]
+  },
+  "replaces": [[717.1, 1704.1]]
+}
