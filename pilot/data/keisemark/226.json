@@ -1,0 +1,101 @@
+{
+  "id": "KEISEMARK-226",
+  "title": "Geddes gate 8A, hvitt hus",
+  "facts": [
+    "Hvitt hus med brunt saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees utbygg",
+    "Målt i flyfotoet fra 1964 er huset omtrent 9,0 x 7,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002396: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Geddes gate 8A",
+  "property": "130/75",
+  "buildings": [
+    {
+      "box": [544.4, 4848.3, 1.043, 9.0, 7.0, 3.8, 7.0],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.91,
+        "annexes": [
+          {
+            "face": "g",
+            "from": -1.5,
+            "to": 1.5,
+            "out": 2.0,
+            "high": 3.66,
+            "low": 3.11,
+            "roof": "lean",
+            "features": [["T", 0.5, 1.71, 1.1, 1.3]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.76, 1.05, 1.35],
+          ["T", 0.72, 1.76, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.76, 1.05, 1.35],
+          ["T", 0.72, 1.76, 1.05, 1.35],
+          ["D", 0.5, 0.81, 0.95, 2.05]
+        ],
+        "g1": [["T", 0.5, 4.41, 0.95, 1.15]],
+        "g-1": [
+          ["T", 0.28, 1.76, 1.05, 1.35],
+          ["T", 0.72, 1.76, 1.05, 1.35],
+          ["T", 0.5, 4.41, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [532.4, 4844.2],
+          [537.2, 4852.9]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [538.2, 4854.6],
+          [540.7, 4859.0]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["fruit", 553.7, 4839.6, 4.1],
+      ["broadleaf", 539.7, 4852.6, 5.2],
+      ["fruit", 542.7, 4858.6, 3.3],
+      ["fruit", 562.7, 4847.6, 4.2],
+      ["appleInBloom", 546.7, 4856.6, 3.4],
+      ["appleInBloom", 561.7, 4858.6, 4.4]
+    ],
+    "bushes": [["bush", 545.7, 4861.6, 1.3]]
+  },
+  "replaces": [[543.0, 4846.4]]
+}
