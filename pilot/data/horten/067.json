@@ -3,13 +3,17 @@
   "title": "Bilhuset",
   "facts": [
     "Bilhuset sto ferdig i 1958, med Caltex-stasjon, verksted og kafeteria. Oppå den lave delen lå en terrasse. I 1960 sto det bord i sterke farger der",
+    "Den 20. april 1959 åpnet NSB reisebyrå i enden mot ferja, med plakater i vinduet",
+    "Bergans Auto flyttet inn 1. juni 1963 og solgte Opel. Før det holdt et annet bilfirma til her",
     "Andersen-søstrenes gamle kiosk, «Stabburkiosken», flyttet inn hit. Fra juni 1960 drev Arne Mathisen forretningen",
     "Den gamle kiosken ble heist bort med kran, i to deler",
-    "Fargene og skiltene er tegnet etter Widerøes fargefoto fra 30. september 1964. Da var det fire pumper, rosa vegg mot terrassen og DUNLOP på veggen. På flyfotoet fra mai 1964 ser vi ingen bord. Grunnrisset følger dagens kart, for huset står ennå"
+    "Fargene og skiltene er tegnet etter Widerøes fargefoto fra 30. september 1964 og 1960, og etter et foto fra 1959. I 1964 var det fire pumper, rosa vegg mot terrassen og DUNLOP på veggen. På flyfotoet fra mai 1964 ser vi ingen bord. Grunnrisset følger dagens kart, for huset står ennå"
   ],
   "sources": [
     "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/09b6c5d0b2fa94ab481c8d31662d5709)",
     "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/32de14efc54d0adec60b6232e666e077)",
+    "Foto fra Ferjegata, 1959 (Leif Preus), gjengitt av «Horten før og nå»: sidene mot vest",
+    "Gjengangeren 16. og 21. april 1959, 1. og 7. juni 1963, og januar til mars 1964 (nb.no)",
     "Fargefoto fra lufta, 30. september 1964 (Widerøe 147213, Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/b88cf9d35801ae6ca22bada4a654a9fb)",
     "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
     "Dagens kart (© OpenStreetMap contributors)",
@@ -18,7 +22,7 @@
     "Norges handelskalender 1958/59, 1962/63 og 1964/65, «Bensinstasjoner» under Horten (nb.no)"
   ],
   "missing": [
-    "Hva det stod på det blå skiltet over vinduet: her står «Bilhuset», og det er antatt",
+    "Hvordan skiltet til Bergans Auto så ut. Det er tegnet som skiltet til firmaet som var her før",
     "Om noe ble endret mellom mai og september 1964",
     "Hva slags lastebil og biler som sto her 18. mai 1964. Plassene er fra flyfotoet",
     "Innsiden"
@@ -72,7 +76,10 @@
             ]
           },
           "l1": {},
-          "g-1": {}
+          "g-1": {
+            "frame": "#d9d4c4",
+            "floors": [[4.2, 1.55, 2.3, [4, 8, 12]]]
+          }
         }
       }
     },
@@ -99,10 +106,9 @@
               "wood": "#33413f",
               "goods": "food",
               "openings": [
-                ["W", 0.7, 3.9, 0.4, "motor"],
-                ["W", 4.3, 7.5, 0.4, "motor"],
-                ["D", 7.9, 9],
-                ["W", 9.4, 12.2, 0.4, "motor"],
+                ["D", 1.1, 2.7],
+                ["W", 3.8, 9.5, 0.35, "cars"],
+                ["D", 10.3, 12.2],
                 ["W", 13.7, 17, 0.7, "motor"],
                 ["D", 17.4, 18.5],
                 ["W", 18.9, 21.2, 0.7, "tobacco"],
@@ -110,7 +116,10 @@
                 ["D", 24.2, 25.2]
               ]
             },
-            "signs": [["CALTEX", 8.8, 12.3, 2.8, 0.42, "#b3262e", "#f4efe2"]],
+            "signs": [
+              ["BERGANS AUTO", 4.2, 9.2, 2.82, 0.42, null, "#2c6f96"],
+              ["CALTEX", 9.8, 12.4, 2.8, 0.42, "#b3262e", "#f4efe2"]
+            ],
             "awnings": [[12.9, 16.2, 2.95, "#c9ab82", "#d2b68e"]]
           },
           "g1": {
@@ -119,11 +128,18 @@
               "high": 2.75,
               "wood": "#4f5a5e",
               "goods": "books",
-              "openings": [["W", 1.6, 6, 1, "motor"]]
+              "openings": [["W", 1.6, 6, 1, "travel"]]
             },
-            "signs": [["Bilhuset", 1.9, 5.6, 2.65, 0.75, null, "#2c7fa6", "script"]]
+            "signs": [["Reisebyrå", 1.9, 5.6, 2.65, 0.75, null, "#2c7fa6", "script"]]
           },
-          "g-1": {},
+          "g-1": {
+            "frame": "#efeadb",
+            "shop": {
+              "high": 2.75,
+              "wood": "#4f5a5e",
+              "openings": [["W", 0.25, 5.6, 0.35, "cars"]]
+            }
+          },
           "l-1": {}
         }
       }
@@ -156,7 +172,7 @@
           },
           "g-1": {
             "frame": "#efeadb",
-            "floors": [[1.4, 1.1, 1.8, [4, 8]]]
+            "floors": [[1.2, 1.7, 1.9, [4, 8, 12.6]]]
           },
           "g1": {},
           "l1": {}

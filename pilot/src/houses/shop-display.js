@@ -10,6 +10,7 @@ import { FRESH_WINDOWS } from './shop-goods-fresh.js';
 import { HOUSEHOLD_WINDOWS } from './shop-goods-home.js';
 import { LEISURE_WINDOWS } from './shop-goods-leisure.js';
 import { WEAR_WINDOWS } from './shop-goods-wear.js';
+import { TRAVEL_WINDOWS } from './shop-goods-travel.js';
 import { WORKSHOP_WINDOWS } from './shop-goods-workshop.js';
 import { createPen } from './shop-pen.js';
 
@@ -20,6 +21,7 @@ const KINDS = {
   ...WEAR_WINDOWS,
   ...HOUSEHOLD_WINDOWS,
   ...LEISURE_WINDOWS,
+  ...TRAVEL_WINDOWS,
   ...WORKSHOP_WINDOWS,
 };
 
