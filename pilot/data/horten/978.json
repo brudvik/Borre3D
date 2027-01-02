@@ -1,0 +1,95 @@
+{
+  "id": "HORTEN-978",
+  "title": "Grendeveien 19, hvitt hus",
+  "facts": [
+    "Hvitt hus med lysegrått saltak, slik fargefotoet fra 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 17,8 x 9,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002580. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og øst sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Grendeveien 19",
+  "property": "21/121",
+  "buildings": [
+    {
+      "box": [471.2, 2336.6, -0.203, 17.8, 9.0, 3.0, 4.95],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#b9b8b0",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.07, 1.4, 1.05, 1.35],
+          ["T", 0.21, 1.4, 1.05, 1.35],
+          ["T", 0.36, 1.4, 1.05, 1.35],
+          ["T", 0.5, 1.4, 1.05, 1.35],
+          ["T", 0.64, 1.4, 1.05, 1.35],
+          ["T", 0.79, 1.4, 1.05, 1.35],
+          ["T", 0.93, 1.4, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.1, 1.4, 1.05, 1.35],
+          ["T", 0.3, 1.4, 1.05, 1.35],
+          ["T", 0.5, 1.4, 1.05, 1.35],
+          ["T", 0.7, 1.4, 1.05, 1.35],
+          ["T", 0.9, 1.4, 1.05, 1.35],
+          ["D", 0.6, 0.45, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35]
+        ],
+        "g-1": [["T", 0.5, 1.4, 1.05, 1.35]]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [453.6, 2325.4],
+          [455.5, 2336.8]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [455.8, 2338.7],
+          [457.2, 2347.1]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["fruit", 460.5, 2344.9, 3.9],
+      ["appleInBloom", 478.5, 2326.9, 4.3],
+      ["appleInBloom", 489.5, 2329.9, 3.0],
+      ["fruit", 483.5, 2341.9, 4.5],
+      ["appleInBloom", 490.5, 2334.9, 3.9],
+      ["fruit", 481.5, 2344.9, 4.0]
+    ],
+    "bushes": [["bush", 490.5, 2342.9, 1.1]]
+  },
+  "replaces": [[470.9, 2335.1]]
+}
