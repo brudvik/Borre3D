@@ -1,0 +1,137 @@
+{
+  "id": "KEISEMARK-896",
+  "title": "Øvre Keisemark 44, hvitt hus",
+  "facts": [
+    "To etasjes hvitt hus med grått saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees takopplett",
+    "Målt i flyfotoet fra 1964 er huset omtrent 14,5 x 9,5 m",
+    "Ved siden av sto et uthus eller en garasje"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002443: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Hekken mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Øvre Keisemark 44",
+  "property": "131/20",
+  "buildings": [
+    {
+      "box": [529.9, 4443.9, -0.245, 14.5, 9.5, 4.2, 7.4],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#8b8c88",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.09,
+        "dormers": [
+          {
+            "at": 1.45,
+            "width": 5.0,
+            "sill": 4.5,
+            "eave": 5.85,
+            "ridge": 6.15,
+            "shape": "lean",
+            "features": [["T", 0.5, 4.62, 1.3, 1.0]],
+            "back": true
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1.94, 1.05, 1.35],
+          ["T", 0.38, 1.94, 1.05, 1.35],
+          ["T", 0.62, 1.94, 1.05, 1.35],
+          ["T", 0.88, 1.94, 1.05, 1.35],
+          ["T", 0.12, 2.8, 1.05, 1.35],
+          ["T", 0.38, 2.8, 1.05, 1.35],
+          ["T", 0.62, 2.8, 1.05, 1.35],
+          ["T", 0.88, 2.8, 1.05, 1.35],
+          ["D", 0.5, 0.99, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["T", 0.12, 1.94, 1.05, 1.35],
+          ["T", 0.38, 1.94, 1.05, 1.35],
+          ["T", 0.62, 1.94, 1.05, 1.35],
+          ["T", 0.88, 1.94, 1.05, 1.35]
+        ],
+        "g1": [
+          ["T", 0.5, 1.94, 1.05, 1.35],
+          ["T", 0.5, 3.5, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.94, 1.05, 1.35],
+          ["T", 0.72, 1.94, 1.05, 1.35],
+          ["T", 0.28, 3.5, 1.05, 1.35],
+          ["T", 0.72, 3.5, 1.05, 1.35],
+          ["T", 0.28, 4.39, 0.95, 1.15],
+          ["T", 0.72, 4.39, 0.95, 1.15]
+        ]
+      }
+    },
+    {
+      "box": [522.2, 4433.5, 1.33, 9.0, 4.1, 3.2, 5.12],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#8b8c88",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.05, 2.3, 2.0],
+          ["T", 0.75, 1.0, 0.9, 0.8]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [520.3, 4455.8],
+          [527.6, 4454.3]
+        ],
+        1.1,
+        0.7
+      ],
+      [
+        [
+          [531.1, 4453.6],
+          [538.4, 4452.1]
+        ],
+        1.1,
+        0.7
+      ]
+    ],
+    "trees": [["broadleaf", 539.2, 4440.2, 5.4]],
+    "bushes": [
+      ["bush", 522.2, 4452.2, 1.2],
+      ["bush", 541.2, 4446.2, 1.1]
+    ]
+  },
+  "replaces": [
+    [529.9, 4442.9],
+    [522.2, 4433.5]
+  ]
+}
