@@ -1,0 +1,115 @@
+{
+  "id": "HORTEN-1124",
+  "title": "Harald Pedersens gate 13B, okergult hus",
+  "facts": [
+    "To etasjes okergult hus med rødt saltak, slik fargefotoet fra 1960 viser",
+    "På fotoet sees balkong",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,8 x 10,5 m, og dagens laserhøyder gir et møne 8,3 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002569. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Harald Pedersens gate 13B",
+  "property": "128/398",
+  "buildings": [
+    {
+      "box": [1057.4, 3466.5, 0.189, 10.8, 10.5, 5.68, 8.26],
+      "shape": "gable",
+      "wall": "#b9803f",
+      "roof": "#9c4f42",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.93,
+        "boarded": true,
+        "wallKind": 2,
+        "lower": {
+          "to": 3.21,
+          "colour": "#e9e8e2",
+          "kind": 2
+        }
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1.78, 1.05, 1.35],
+          ["T", 0.38, 1.78, 1.05, 1.35],
+          ["T", 0.62, 1.78, 1.05, 1.35],
+          ["T", 0.88, 1.78, 1.05, 1.35],
+          ["T", 0.17, 4.16, 1.05, 1.35],
+          ["T", 0.5, 4.16, 1.05, 1.35],
+          ["T", 0.83, 4.16, 1.05, 1.35],
+          ["A", 0.3, 3.35, 4.0, 1.0],
+          ["D", 0.25, 3.41, 0.85, 2.0],
+          ["T", 0.35, 4.21, 1.0, 1.2]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.78, 1.05, 1.35],
+          ["T", 0.5, 1.78, 1.05, 1.35],
+          ["T", 0.83, 1.78, 1.05, 1.35],
+          ["T", 0.17, 4.16, 1.05, 1.35],
+          ["T", 0.5, 4.16, 1.05, 1.35],
+          ["T", 0.83, 4.16, 1.05, 1.35],
+          ["D", 0.67, 0.83, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.5, 1.78, 1.05, 1.35],
+          ["T", 0.28, 4.16, 1.05, 1.35],
+          ["T", 0.72, 4.16, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.78, 1.05, 1.35],
+          ["T", 0.72, 1.78, 1.05, 1.35],
+          ["T", 0.28, 4.16, 1.05, 1.35],
+          ["T", 0.72, 4.16, 1.05, 1.35],
+          ["T", 0.28, 5.61, 0.95, 1.15],
+          ["T", 0.72, 5.61, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1049.2, 3450.0],
+          [1062.1, 3451.8]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [1064.1, 3452.0],
+          [1069.5, 3452.8]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 1070.7, 3456.8, 4.6],
+      ["fruit", 1063.7, 3456.8, 3.6],
+      ["fruit", 1048.7, 3474.8, 3.5]
+    ],
+    "bushes": [
+      ["bush", 1053.7, 3473.8, 1.4],
+      ["bush", 1066.7, 3470.8, 1.8],
+      ["bush", 1068.7, 3467.8, 1.3],
+      ["bush", 1070.7, 3464.8, 1.4]
+    ]
+  },
+  "replaces": [[1056.0, 3465.0]]
+}
