@@ -1,6 +1,6 @@
 /**
- * @file Signs at Nykirke and Falkensten: the large letters on the planing mill, the boards on the shop in the bend, and
- * the post with a transformer by the shop at Nykirke.
+ * @file Signs at Nykirke and Falkensten: the large letters on the planing mill, the boards on the shop in the bend,
+ * the sign at Kopstadkrysset (seen from above in 1964), and the post with a transformer by the shop at Nykirke.
  *
  * Widerøe's photos show that they were there. What the boards said cannot be read, so they are without words.
  */
@@ -15,6 +15,9 @@ import { whitePaint } from '../core/building-parts.js';
 
 /** Metres east and north of the post with the transformer, its direction in radians, and its height. */
 const TRANSFORMER_POST = [-3871, 5002, 0.38, 9.5];
+
+/** Metres east and north of the sign at Kopstadkrysset, and its direction in radians. */
+const PETROL_SIGN = [-4953.6, 4878.6, 0.75];
 
 /** The name on the long wall towards the railway. */
 function letterMill() {
@@ -51,9 +54,21 @@ function raiseVillageTransformer() {
   obstacles.push([x, y, angle, 0.25, 0.25]);
 }
 
+/** A sign on two posts at the corner of the petrol station at Kopstadkrysset. What it said is not known. */
+function raisePetrolSign() {
+  const [x, y, angle] = PETROL_SIGN;
+  const build = createBuilder(x, y, groundHeight(x, y), angle, sharedTile(x, y));
+  for (const X of [-0.7, 0.7]) build.box(0.1, 4.2, 0.1, paint('#8b9092', { metalness: 0.3 }), X, -0.2, 0);
+  build.box(1.9, 1.3, 0.14, whitePaint, 0, 2.75, 0);
+  build.box(1.96, 0.1, 0.2, paint('#a3302a'), 0, 2.7, 0);
+  build.box(1.96, 0.1, 0.2, paint('#a3302a'), 0, 4, 0);
+  obstacles.push([x, y, angle, 1, 0.2]);
+}
+
 /** Puts up all of them. */
 export function putUpTradeSigns() {
   letterMill();
   hangShopBoards();
   raiseVillageTransformer();
+  raisePetrolSign();
 }
