@@ -1,0 +1,92 @@
+{
+  "id": "HORTEN-734",
+  "title": "Asylgata 8A, lysegult hus",
+  "facts": [
+    "Lysegult hus med lysegrått saltak, slik fargefotoet fra 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 11,5 x 8,5 m, og dagens laserhøyder gir et møne 5,3 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002512. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og nordøst sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Asylgata 8A",
+  "property": "128/455",
+  "buildings": [
+    {
+      "box": [1343.7, 3322.0, -0.416, 11.5, 8.5, 3.17, 5.27],
+      "shape": "gable",
+      "wall": "#e6d79c",
+      "roof": "#b9b8b0",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.4, 1.05, 1.35],
+          ["T", 0.5, 1.4, 1.05, 1.35],
+          ["T", 0.83, 1.4, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.4, 1.05, 1.35],
+          ["T", 0.5, 1.4, 1.05, 1.35],
+          ["T", 0.83, 1.4, 1.05, 1.35],
+          ["D", 0.67, 0.45, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.5, 1.4, 1.05, 1.35],
+          ["T", 0.5, 3.17, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1333.2, 3315.9],
+          [1340.6, 3312.8]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [1342.0, 3312.2],
+          [1349.8, 3308.9]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["fruit", 1353.0, 3325.3, 3.3],
+      ["appleInBloom", 1344.0, 3334.3, 4.4],
+      ["appleInBloom", 1353.0, 3321.3, 3.4],
+      ["appleInBloom", 1351.0, 3311.3, 4.1],
+      ["broadleaf", 1350.0, 3315.3, 4.6],
+      ["appleInBloom", 1348.0, 3334.3, 4.1]
+    ],
+    "bushes": [["bush", 1350.0, 3339.3, 1.7]]
+  },
+  "replaces": [[1342.9, 3322.1]]
+}
