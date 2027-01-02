@@ -1,18 +1,23 @@
 {
   "id": "KEISEMARK-022",
-  "title": "Gartnerhallen",
+  "title": "Hallen i Grønligata",
+  "from": "1960",
   "facts": [
-    "Gartnernes salgslag tok imot grønnsaker, frukt og blomster her. Hallen var i drift i 1956",
-    "Fra begynnelsen av 1964 skulle bybussen stanse utenfor. Lasteplassen ligger mot Grønligata i sør",
-    "At Gartnerhallen holdt til i nettopp denne bygningen, er svært sannsynlig, men ikke bekreftet"
+    "Lang, lav hall med lasteplass mot Grønligata i sør. Flyfotoet fra 1964 viser den ferdig",
+    "Da Widerøe fotograferte stedet forsommeren 1960, var her bare gress. Hallen er altså bygd mellom 1960 og 1964",
+    "Den sto en tid i modellen som Gartnerhallen. Fargebildene viser at Gartnerhallen var den gule bygningen ved Grønligata lenger øst"
   ],
   "sources": [
+    "Skråfoto i farger fra Widerøe, forsommeren 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002574: tomta før hallen ble bygd",
     "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
     "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
-    "Gjengangeren, 24. desember 1963: https://www.nb.no/items/URN:NBN:no-nb_digavis_gjengangeren_null_null_19631224_113_298_1",
     "Kartverkets adresseregister: dagens adresse"
   ],
-  "missing": ["Når hallen ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "missing": [
+    "Hva hallen ble brukt til",
+    "Nøyaktig når den ble bygd",
+    "Vegger, vinduer og farger. De er antatt"
+  ],
   "basis": "photo",
   "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
   "address": "Grønligata 21B",
