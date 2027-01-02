@@ -97,7 +97,8 @@ aerial photo of 18 May 1964 has a dark spot by the rail at the same place.
 
 The line, the length and the width are from the photo of 1964, and the road meets the ground of today's laser heights at
 both ends, about four metres above the sea. [ut.no](https://ut.no/turforslag/115305) tells that the Germans built it on
-piles in the early 1940s, and that it stood until 1995. **Assumed:** the trestles, the beams, the planks and the rails.
+piles in the early 1940s, and that it stood until 1995. **Assumed:** the beams
+below the planks, and the colours.
 
 ## The jetties and the small boats (OYENE-036)
 

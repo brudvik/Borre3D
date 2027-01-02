@@ -1,19 +1,24 @@
 {
   "id": "KARLJOHANSVERN-076",
-  "title": "Parkeringsplassen og skuret ved Møringaveien",
+  "title": "Porten til Møringa, med vakthus og parkeringsplass",
   "facts": [
+    "Her gikk veien inn til Horten Flyfabrikk. Porten hadde bom, to grinder av stål og netting, og skilt med fartsgrense",
+    "De to mørke husene til venstre hørte til vakta. Mellom dem gikk en gang under tak, med rekkverk mot veien",
     "18. mai 1964 sto det rundt tretti biler her. De fleste sto i tre tette rekker, og noen sto langs veien",
-    "Ved siden av plassen ligger et langt skur med lyst tak",
-    "Lenger nord ligger en mørk brakke med ei lita bu ved siden av seg"
+    "Ved siden av plassen ligger et langt skur med lyst tak"
   ],
-  "sources": ["Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen, takene og det som sto ute",
+    "Foto av vakta i porten, trykt bilde fra jubileumsåret 1968, da verftet fylte 150 år. Ukjent fotograf. Brukt til sammenligning: bommen, grindene, skiltene, gjerdet og taket over gangen"
+  ],
   "missing": [
+    "Om bommen og skiltene var de samme i 1964. Bildet er fra 1968, og det er antatt at porten så slik ut i 1964 også",
     "Hva slags biler det var. De er antatt",
-    "Hva skuret og brakka ble brukt til",
-    "Veggene. De er antatt"
+    "Hva skuret ved plassen ble brukt til",
+    "Veggene på husene mot sør og vest. De er antatt"
   ],
   "basis": "photo",
-  "colours": "Lyst tak på skuret og mørkt på brakka, som på flyfotoet. Veggene er antatt",
+  "colours": "Lyst tak på skuret og mørkt på vakthusene, som på flyfotoet. Mørke bordvegger er fra bildet, men fargen er antatt",
   "buildings": [
     {
       "box": [2313.4, 5092, 1.5708, 18.4, 7.2, 2.9, 4],

@@ -8,6 +8,7 @@
  */
 import { canvasTexture, paint, standardMaterial } from '../core/materials.js';
 import { lightOutdoorLamp, outdoorLampGlass } from '../core/outdoor-lamps.js';
+import { hangRoundSign } from '../outdoors/round-sign.js';
 
 /** Where the gate is, in metres from the west end of the bridge. */
 const GATE_AT = 65;
@@ -107,27 +108,6 @@ function raiseGuardLamp(build, place, [X, low, Z], arm) {
 }
 
 /**
- * A round sign with a red ring, perhaps with words.
- *
- * @param {string[]} lines - what it says
- */
-function roundSignFace(lines) {
-  const map = canvasTexture(256, 256, (c) => {
-    c.fillStyle = '#b32a26';
-    c.fillRect(0, 0, 256, 256);
-    c.fillStyle = '#efece2';
-    c.beginPath();
-    c.arc(128, 128, 96, 0, 7);
-    c.fill();
-    c.fillStyle = '#1d1d1d';
-    c.font = '700 34px Arial,sans-serif';
-    c.textAlign = 'center';
-    lines.forEach((line, i) => c.fillText(line, 128, 140 + (i - (lines.length - 1) / 2) * 40, 170));
-  });
-  return standardMaterial({ map, roughness: 0.5 });
-}
-
-/**
  * The gate: two white posts, two leaves that stand open along the rails, and a round sign on each side.
  *
  * @param {Object} build - builder along the bridge
@@ -145,11 +125,8 @@ function hangBridgeGate(build, deck, half) {
     build.obstruct(X, Z, 1.15, 0.08);
     const signZ = e * (half + 0.12);
     build.box(0.06, 2.6, 0.06, paint('#4b4a46'), GATE_AT - 0.5, deck - 0.4, signZ);
-    const face = new THREE.CircleGeometry(0.36, 28);
-    const material = roundSignFace(e < 0 ? ['ADGANG', 'FORBUDT'] : []);
-    build.add(face, material, GATE_AT - 0.54, deck + 1.85, signZ, 0, -Math.PI / 2);
-    const back = new THREE.CylinderGeometry(0.37, 0.37, 0.03, 28).rotateZ(Math.PI / 2);
-    build.add(back, paint('#6d6e6a'), GATE_AT - 0.52, deck + 1.85, signZ);
+    const words = e < 0 ? ['ADGANG', 'FORBUDT'] : [];
+    hangRoundSign(build, words, 34, [GATE_AT - 0.52, deck + 1.85, signZ], -Math.PI / 2);
   }
 }
 

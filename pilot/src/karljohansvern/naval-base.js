@@ -18,6 +18,7 @@ import { buildMagazines } from './magazines/magazines.js';
 import { hangClothes, plasterLongGarage } from './long-garage.js';
 import { buildMoringaBattery } from './moringa/battery.js';
 import { buildKilns } from './moringa/kilns.js';
+import { buildMoringaGate } from './moringa/moringa-gate.js';
 import { dressAircraftWorks } from './moringa/works.js';
 import { buildNavyQuays } from './navy-quays.js';
 import { buildFyllingBattery } from './ramparts/fylling-battery.js';
@@ -63,6 +64,7 @@ export function buildNavalBase() {
   buildBoatHarbour(parts);
   buildSchoolJetties(parts);
   dressAircraftWorks(parts);
+  buildMoringaGate();
   buildNavyOffices(parts);
   buildLaboratoryFront(parts);
   plasterLongGarage(parts);
