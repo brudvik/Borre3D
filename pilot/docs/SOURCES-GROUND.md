@@ -87,6 +87,11 @@ The road from Kirkebakken to Horten is drawn with setts, which were laid around 
 - Widerøe 002594 (1960) and 141623 (27 August 1963) show the seam towards the asphalt from the south, opposite the
   steps to the park. It is measured in the first one. The seam in Sandeveien is in the same photo. In the second one the
   white dashes are on the setts at the crossroads, and by Vold there are none.
+- **The bend by the vicarage had asphalt on top of the setts.** [Widerøe 128831](https://www.nb.no/items/d78315f672c3627ea7eae5ce7ba36cc7) of 24 June 1959 and
+  [002608](https://www.nb.no/items/31861682fc0adbe3f7a2638eaddc0e79) of 1960, in colour (NB, public domain), show black asphalt with a sharp edge by the drive of
+  the vicarage. It ends a little before the level crossing, in the north lane some 20 metres before the south one. On
+  both sides of it the road is as pale and brown as the setts. The ends are measured in the second one, within a few
+  metres, and are in `asphaltOnSetts` in `pipeline/config/roads.json`.
 - The level crossing got asphalt by the rails in August 1959. A photo with the barriers of 1960 (from a newspaper, rights
   not cleared) shows how far it went: about a metre outside the rails, with setts on both sides.
 

@@ -69,6 +69,13 @@ def road_channels(roads, squares, canvas, paved=None, houses=True, setts=None):
     return np.dstack([details * (1 - stones), to_edge, edge_distance(gravel, canvas.scale)])
 
 
+def lay_asphalt_on_setts(channels, canvas):
+    """Mark the bend by the vicarage as asphalt again. It lay on top of the setts from 1959 at the latest, and ended
+    just before the level crossing, in one lane before the other, as Widerøe 002608 from 1960 shows."""
+    bend = canvas.polygon(read_config("roads")["asphaltOnSetts"])
+    channels[..., 0] = np.maximum(channels[..., 0], .3 * bend * (channels[..., 1] > .2))
+
+
 def _comes_near(road, area, margin=12):
     """Whether a road may be seen in an area: the rectangle around one of its pieces reaches it."""
     west, south, east, north = area
@@ -122,6 +129,7 @@ def run():
     """Write data/road-mask-near.jpg at half the resolution of the ground texture."""
     paved, setts = (NEAR.draw_polygons([read_config("roads")[name]]).astype("f4") / 255 for name in ("paved", "setts"))
     channels = road_channels(near_roads(), squares_mask(), NEAR, paved, setts=setts)
+    lay_asphalt_on_setts(channels, NEAR)
     channels[..., 0] = mark_high_grass(channels[..., 0], NEAR)
     size = NEAR.width // 2, NEAR.height // 2
     small = cv2.resize((channels * 255).astype("f4"), size, interpolation=cv2.INTER_AREA)
