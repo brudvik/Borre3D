@@ -3,15 +3,17 @@
   "title": "Liten utkikkshytte på hvit mur",
   "facts": [
     "Smal, mørk hytte på høy hvit mur, med vindusrekke i gavlen mot fjorden",
-    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963",
+    "Like ved står en liten, blå bod med to hvite vinduer. Den er med på bildene fra 1963, men synes ikke på flyfotoet fra 1960"
   ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115466, 115446)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
-    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115465, 115466): den blå boden"
   ],
-  "missing": ["Veggene mot vest og nord"],
+  "missing": ["Veggene mot vest og nord", "Når den blå boden kom. Plassen kan være et par meter feil"],
   "basis": "photo",
   "colours": "Mørkebrun over hvit mur, lyst tak",
   "address": "Hans Heyerdahls vei 40",
@@ -22,7 +24,11 @@
       "shape": "gable",
       "wall": "#4a2a28",
       "roof": "#8d8d82",
-      "parts": { "plinth": 2, "plinthColour": "#ece8dd", "chimneys": [] },
+      "parts": {
+        "plinth": 2,
+        "plinthColour": "#ece8dd",
+        "chimneys": []
+      },
       "walls": {
         "g1": [
           ["F", 0.25, 1.1, 1, 1.1],
@@ -30,9 +36,34 @@
           ["F", 0.75, 1.1, 1, 1.1],
           ["K", 0.5, -1.1, 0.8, 0.6]
         ],
-        "l1": [["F", 0.3, 1, 1.1, 1.1], ["F", 0.7, 1, 1.1, 1.1]],
+        "l1": [
+          ["F", 0.3, 1, 1.1, 1.1],
+          ["F", 0.7, 1, 1.1, 1.1]
+        ],
         "l-1": [["F", 0.5, 1, 1.1, 1.1]],
         "g-1": [["D", 0.5, 0.1]]
+      }
+    },
+    {
+      "box": [106.8, -3200.3, 1.5, 3.6, 2.6, 2.1, 2.5],
+      "shape": "flat",
+      "wall": "#4c6a7c",
+      "roof": "#9b9a94",
+      "isOutbuilding": true,
+      "from": "1963-07-20",
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.22, 0.9, 0.7, 0.7, "#eceae2"],
+          ["F", 0.78, 0.9, 0.7, 0.7, "#eceae2"]
+        ],
+        "l-1": [],
+        "g1": [["D", 0.5, 0.1, 0.8, 1.85, "#eceae2"]],
+        "g-1": []
       }
     }
   ],
