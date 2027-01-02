@@ -1,0 +1,94 @@
+{
+  "id": "KEISEMARK-935",
+  "title": "Hagerups gate 10, hvitt hus",
+  "facts": [
+    "Hvitt hus med brunt halvvalmet tak, slik fargefotoet fra 1960 viser",
+    "På fotoet sees utbygg",
+    "Målt i flyfotoet fra 1964 er huset omtrent 9,0 x 11,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002408. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Hekken mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Hagerups gate 10",
+  "property": "130/165",
+  "buildings": [
+    {
+      "box": [326.0, 5012.5, 2.321, 9.0, 11.0, 3.8, 8.3],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.91,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -4.2,
+            "to": -1.2,
+            "out": 1.8,
+            "high": 3.66,
+            "low": 3.11,
+            "roof": "lean",
+            "features": [["T", 0.5, 1.71, 1.1, 1.3]]
+          }
+        ],
+        "halfHip": 0.4,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [["T", 0.72, 1.76, 1.05, 1.35]],
+        "l-1": [
+          ["T", 0.28, 1.76, 1.05, 1.35],
+          ["T", 0.72, 1.76, 1.05, 1.35],
+          ["D", 0.5, 0.81, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.76, 1.05, 1.35],
+          ["T", 0.72, 1.76, 1.05, 1.35],
+          ["T", 0.28, 4.41, 0.95, 1.15],
+          ["T", 0.72, 4.41, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.76, 1.05, 1.35],
+          ["T", 0.72, 1.76, 1.05, 1.35],
+          ["T", 0.28, 4.41, 0.95, 1.15],
+          ["T", 0.72, 4.41, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [315.0, 5020.1],
+          [315.4, 5009.6]
+        ],
+        1.1,
+        0.7
+      ],
+      [
+        [
+          [315.5, 5007.6],
+          [315.6, 5004.6]
+        ],
+        1.1,
+        0.7
+      ]
+    ]
+  },
+  "replaces": [[326.0, 5012.5]]
+}
