@@ -28,8 +28,8 @@ const BICYCLE_RAIL = [
 /** Bicycles outside the shops by Torget: both ends of each row. */
 const SHOP_BICYCLES = [
   [
-    [1734.4, 3746.7],
-    [1736.7, 3744.7],
+    [1735.3, 3747.7],
+    [1737.6, 3745.7],
   ],
   // on the side street by Alfred Berg, where a colour photo of 1964 shows some
   [
