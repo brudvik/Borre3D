@@ -1,0 +1,77 @@
+{
+  "id": "KEISEMARK-664",
+  "title": "Uglestien 13, nytt hus",
+  "from": "1964-05-18",
+  "facts": [
+    "Da Widerøe fotograferte i juli 1960, var det ikke noe hus her. I flyfotoet fra 18. mai 1964 står huset ferdig",
+    "Målt i flyfotoet fra 1964 er huset omtrent 13,0 x 9,5 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002440: tomta før huset kom",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Akkurat når huset ble bygd. Datoen på kortet er dagen for flyfotoet, som er det første som viser det",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Høyden på huset. Den er anslått",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Uglestien 13",
+  "property": "133/11",
+  "buildings": [
+    {
+      "box": [85.5, 4794.5, 1.419, 13.0, 9.5, 3.4, 7.39],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#7a6a5a",
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.73,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 1.58, 1.35, 1.15],
+          ["F", 0.5, 1.58, 1.35, 1.15],
+          ["F", 0.83, 1.58, 1.35, 1.15]
+        ],
+        "l-1": [
+          ["F", 0.17, 1.58, 1.35, 1.15],
+          ["F", 0.5, 1.58, 1.35, 1.15],
+          ["F", 0.83, 1.58, 1.35, 1.15],
+          ["D", 0.67, 0.63, 0.95, 2.05]
+        ],
+        "g1": [
+          ["F", 0.28, 1.58, 1.35, 1.15],
+          ["F", 0.72, 1.58, 1.35, 1.15],
+          ["F", 0.28, 3.93, 0.95, 1.15],
+          ["F", 0.72, 3.93, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.58, 1.35, 1.15],
+          ["F", 0.72, 1.58, 1.35, 1.15],
+          ["F", 0.28, 3.93, 0.95, 1.15],
+          ["F", 0.72, 3.93, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 82.8, 4804.8, 4.0],
+      ["fruit", 78.8, 4800.8, 4.0],
+      ["fruit", 94.8, 4794.8, 3.9],
+      ["fruit", 93.8, 4807.8, 3.2],
+      ["broadleaf", 98.8, 4792.8, 4.9],
+      ["appleInBloom", 91.8, 4786.8, 3.5]
+    ],
+    "bushes": [["bush", 86.8, 4804.8, 1.2]]
+  },
+  "replaces": [[86.1, 4794.4]]
+}
