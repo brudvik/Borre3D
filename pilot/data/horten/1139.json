@@ -1,0 +1,69 @@
+{
+  "id": "HORTEN-1139",
+  "title": "Heimdals gate 13, nytt hus",
+  "from": "1964-05-18",
+  "facts": [
+    "Da Widerøe fotograferte i 1960, var det ikke noe hus her. I flyfotoet fra 18. mai 1964 står huset ferdig",
+    "Målt i flyfotoet fra 1964 er huset omtrent 9,5 x 11,5 m, og dagens laserhøyder gir et møne 7,8 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002562. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: tomta før huset kom",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Akkurat når huset ble bygd. Datoen på kortet er dagen for flyfotoet, som er det første som viser det",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Heimdals gate 13",
+  "property": "127/201",
+  "buildings": [
+    {
+      "box": [897.4, 2894.0, -0.163, 9.5, 11.5, 3.6, 7.82],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#b9b8b0",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.82,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.67, 1.05, 1.35],
+          ["T", 0.72, 1.67, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.67, 1.05, 1.35],
+          ["T", 0.72, 1.67, 1.05, 1.35],
+          ["D", 0.5, 0.72, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.67, 1.05, 1.35],
+          ["T", 0.72, 1.67, 1.05, 1.35],
+          ["T", 0.28, 4.22, 0.95, 1.15],
+          ["T", 0.72, 4.22, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.67, 1.05, 1.35],
+          ["T", 0.72, 1.67, 1.05, 1.35],
+          ["T", 0.28, 4.22, 0.95, 1.15],
+          ["T", 0.72, 4.22, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [["appleInBloom", 905.7, 2896.3, 3.4]],
+    "bushes": [["bush", 892.7, 2908.3, 1.8]]
+  },
+  "replaces": [[896.1, 2892.5]]
+}
