@@ -1,0 +1,59 @@
+{
+  "id": "KEISEMARK-023",
+  "title": "Paul Bentsens gate 31",
+  "facts": [
+    "Lang bygning med ett høyt bolig- eller verkstedhus bak, mellom veien og en stor hage. En grusvei går rundt nordenden"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Hva det ble brukt til", "Når huset ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Paul Bentsens gate 31",
+  "property": "127/323",
+  "buildings": [
+    {
+      "box": [853.3, 2826.2, 1.78, 24, 10.6, 4.2, 7.4],
+      "shape": "gable",
+      "wall": "#d2c8b0",
+      "roof": "#6f6a66",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[2, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.07, 1.2, 0.95, 1.25],
+          ["F", 0.21, 1.2, 0.95, 1.25],
+          ["F", 0.36, 1.2, 0.95, 1.25],
+          ["F", 0.5, 1.2, 0.95, 1.25],
+          ["F", 0.64, 1.2, 0.95, 1.25],
+          ["F", 0.79, 1.2, 0.95, 1.25],
+          ["D", 0.93, 0.4, 0.95, 2.05, "#8a5a3a"]
+        ],
+        "l-1": [
+          ["F", 0.07, 1.2, 0.95, 1.25],
+          ["F", 0.36, 1.2, 0.95, 1.25],
+          ["F", 0.64, 1.2, 0.95, 1.25],
+          ["F", 0.93, 1.2, 0.95, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 0.95, 1.25],
+          ["F", 0.7, 1.2, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 0.95, 1.25],
+          ["F", 0.72, 1.2, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    }
+  ]
+}
