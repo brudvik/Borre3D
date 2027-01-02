@@ -1,9 +1,10 @@
 /**
  * @file The two wings of Verftsporten, with arcades towards the street, and the tower with stairs at the north end.
  */
-import { archRing, backStepped, brickWall, steppedOutline } from '../brick-walls.js';
-import { roofPiece } from '../gothic-walls.js';
-import { END_STEPS, GATE_HEIGHTS, GATE_WALLS } from './yard-gate-plan.js';
+import { archRing, brickWall } from '../brick-walls.js';
+import { alongWall, roofPiece } from '../gothic-walls.js';
+import { buildEndGable, layHoodMould } from './yard-gate-gable.js';
+import { GATE_HEIGHTS, GATE_WALLS } from './yard-gate-plan.js';
 
 /** The middles of the three arches in an arcade, from the middle part outwards. */
 const ARCADE = [1.5, 4.42, 7.34];
@@ -36,10 +37,10 @@ function buildArcade(build, looks, e) {
   ];
   const sideArch = {
     at: (street - front) / 2,
-    half: 1.3,
+    half: 0.78,
     low: 0,
-    spring: 1.7,
-    top: 3,
+    spring: 1.95,
+    top: 2.75,
     kind: 'bare',
     deep: 0.5,
   };
@@ -112,24 +113,13 @@ function buildWing(build, looks, e) {
       [eaves - 0.25, 0.14],
     ])
       build.box(long, 0.1, far * 2, looks.ring, X, y, Z);
-    // flat arches of bricks over the windows
-    for (const u of [1.55, 4.45, 7.35])
-      build.box(1.6, 0.3, 0.05, looks.ring, e * (middle + u), 7.72, Z + out * 0.02);
+    const along = alongWall(build, ...(out > 0 ? street : back));
+    for (const u of out > 0 ? [1.55, 4.45, 7.35] : [1.6, 4.5, 7.3])
+      layHoodMould(along, out > 0 ? where(u) : u, upper.top, looks.ring);
   }
   const wide = (front - yard) / 2;
   const across = (front + yard) / 2;
-  const gable = [
-    [e * half, e > 0 ? front : yard],
-    [e * half, e > 0 ? yard : front],
-  ];
-  const ends = [-2, 2].flatMap((u) => [
-    { at: wide + u, ...upper },
-    { at: wide + u, half: 0.6, low: 1.05, spring: 2.45, top: 3.05, rows: 3 },
-  ]);
-  if (e > 0) ends.splice(0);
-  ends.push({ at: wide, half: 0.4, low: 9.9, spring: 10.9, top: 11.3, rows: 2 });
-  brickWall(build, gable, { outline: steppedOutline(wide, -0.8, END_STEPS) }, ends, looks);
-  backStepped(build, gable, { middle: wide, steps: END_STEPS, from: eaves - 0.2, thick: 0.5 }, looks);
+  buildEndGable(build, looks, e);
   const slope = (ridge - eaves) / wide;
   for (const s of [-1, 1]) {
     const edge = across + s * (wide + 0.3);

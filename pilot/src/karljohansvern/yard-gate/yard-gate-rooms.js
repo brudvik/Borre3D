@@ -21,7 +21,7 @@ import { YARD_ARCH, GATE_WALLS, GUARD_ROOMS } from './yard-gate-plan.js';
 const YARD_PASSAGE = { half: 1.6, spring: 2.35, top: 3.7 };
 
 /** The door from the gateway to the guardroom. */
-const GUARD_DOOR = { at: 3.3, width: 0.95, y0: 0.1, y1: 2.15, kind: 'door', hinge: 1 };
+const GUARD_DOOR = { at: 5.4, width: 0.95, y0: 0.1, y1: 2.15, kind: 'door', hinge: 1 };
 
 /**
  * The gateway: paving, walls of brick, a vault, and gates at both ends.
@@ -61,8 +61,8 @@ function buildGateway(house, looks) {
   }
   // the door to the offices on the other side stays shut
   const door = house.paint('#6d705f', { roughness: 0.6 });
-  build.box(0.06, 2.1, 1, door, YARD_PASSAGE.half - 0.02, 0.06, 3.3);
-  for (const y of [0.3, 1.2]) build.box(0.03, 0.7, 0.7, looks.trim, YARD_PASSAGE.half - 0.05, y, 3.3);
+  build.box(0.06, 2.1, 1, door, YARD_PASSAGE.half - 0.02, 0.06, 5.4);
+  for (const y of [0.3, 1.2]) build.box(0.03, 0.7, 0.7, looks.trim, YARD_PASSAGE.half - 0.05, y, 5.4);
   house.floor(-YARD_PASSAGE.half, YARD_PASSAGE.half, yard - 0.6, street + 0.6, 0.06);
   for (const [out, Z, wicket] of [
     [1, near - 0.1, true],
@@ -82,7 +82,7 @@ function buildGateway(house, looks) {
       },
     );
   }
-  for (const Z of [-4, 1.5]) hangLamp(house, 0, Z, { drop: 0.55, radius: 0.14, ceiling: YARD_PASSAGE.top });
+  for (const Z of [-3.5, 3]) hangLamp(house, 0, Z, { drop: 0.55, radius: 0.14, ceiling: YARD_PASSAGE.top });
   const { middle } = GATE_WALLS;
   house.block(
     (middle + YARD_PASSAGE.half) / 2,
@@ -100,16 +100,16 @@ function buildGateway(house, looks) {
 function furnishGuard(house) {
   const [west, east, south, north] = GUARD_ROOMS.guard;
   const turn = Math.PI / 2;
-  placeDesk(house, -3.6, 4.75, 0, { colour: '#6b4a30' });
+  placeDesk(house, -3.6, 6.85, 0, { colour: '#6b4a30' });
   placeStove(house, west + 0.45, south + 0.5);
-  placeCabinet(house, west + 0.02, 3.5, turn);
+  placeCabinet(house, west + 0.02, 5.6, turn);
   placeBench(house, west + 1.9, south + 0.3, 0, 1.3, { hasBack: true });
-  placeTable(house, west + 0.5, 4.9, turn, [0.8, 0.6, 0.74]);
-  hangClock(house, east + 0.01, 2.2, -turn, 2.3);
+  placeTable(house, west + 0.5, 7, turn, [0.8, 0.6, 0.74]);
+  hangClock(house, east + 0.01, 4.3, -turn, 2.3);
   // the board with the keys of the yard
   const wood = house.paint('#5d4026', { roughness: 0.6 });
   const metal = house.paint('#a7a294', { metalness: 0.6, roughness: 0.4 });
-  const board = standHere(house, west + 0.02, 2.45, turn);
+  const board = standHere(house, west + 0.02, 4.55, turn);
   board.box(0.9, 0.7, 0.03, wood, 0, 1.35, 0.02);
   for (let i = 0; i < 24; i++) {
     const [u, y] = [-0.38 + (i % 8) * 0.108, 1.9 - Math.floor(i / 8) * 0.22];
@@ -151,7 +151,7 @@ export function buildYardGateRooms(house, looks) {
     layFloorAndCeiling(house, area, { colour: '#77634a' }, { colour: '#d8d3c4' });
     house.floor(...area, 0.1);
   }
-  house.floor(-2, -1.5, 2.8, 3.8, 0.1);
+  house.floor(-2, -1.5, 4.9, 5.9, 0.1);
   house.floor(west, east, cell[3] - 0.1, south + 0.1, 0.1);
   furnishGuard(house);
   // what the visitor cannot enter of the middle part

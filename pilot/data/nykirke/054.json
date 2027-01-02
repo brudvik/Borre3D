@@ -42,7 +42,7 @@
             "eave": 5.9,
             "ridge": 6.6,
             "shape": "lean",
-            "features": [["F", 0.5, 0.1, 0.9, 0.6]]
+            "features": [["F", 0.5, 5.3, 0.9, 0.6]]
           }
         ],
         "boarded": true,

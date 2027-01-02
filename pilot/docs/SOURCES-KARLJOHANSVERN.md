@@ -71,13 +71,16 @@ What the naval base in Horten is built from, and what is assumed. The ground is 
 
 ## Verftsporten (KARLJOHANSVERN-009)
 
-- The front is measured in a photo by Jensens from 2008 (Commons, public domain), with the height of the gable from the laser
-  model as the scale: wings of 9 m, a middle part of 12 m, arcades that stand 4.3 m out.
+- The front is measured in a photo by Jensens from 2008 (Commons, public domain), with the gable of the laser model as the
+  scale: wings of 9 m, a middle part of 12 m. How far the arcades stand out is from the photos below, and not from this one.
 - In the aerial photo the gable of the north wing throws its shadow on the lower house beyond it, so the outline on the map of
   today, which is 37.7 m, covers a piece of that house too. The tower with a flat roof by the gable is there both in 1964 and
   in the laser model.
 - The guardroom with the cell beside it is told of in Borreminne 454. Its place south of the gateway, and its furniture, are
   assumed. So is the front towards the yard.
+- The south gable, the narrow arcade and the setts are from a photo of 1962, and the asphalt and the white pickets in Kaja
+  Eides vei from one of the 1950s (both as shown by «Horten før og nå»). The main house is 13 m wide in the aerial photo. A
+  low gatehouse that stood south of it in 1962 is gone there. The north gable and the words on the signs are assumed.
 
 ## The two magazines (KARLJOHANSVERN-010 and 011)
 

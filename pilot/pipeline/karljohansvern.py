@@ -13,7 +13,7 @@ from .langgrunn import make_verges
 from .navy_ground import navy_ground
 from .paths import DATA
 from .raster import Canvas, blur
-from .roads import ASPHALT, GRAVEL, Road
+from .roads import ASPHALT, GRAVEL, SETTS, Road
 from .terrain_lattice import Lattice, dig_ponds
 from .terrain_seams import areas_beside, join_seams
 from .west_terrain import dense, grade_side_roads, sample_raster
@@ -101,7 +101,7 @@ def run():
     colours = paint_open_land(np.where(sea, 128, image), woods, hidden | sea, rng)
     colours = paint_shore(colours, config, image, heights, sea)
     colours = cv2.resize(colours.astype("f4"), FINE.shape[::-1], interpolation=cv2.INTER_LINEAR)
-    surfaces = {"concrete": ASPHALT, "gravel": GRAVEL}
+    surfaces = {"concrete": ASPHALT, "asphalt": ASPHALT, "setts": SETTS, "gravel": GRAVEL}
     laid = [Road(name, line, width, surfaces[surface]) for name, line, width, surface in config["roads"]]
     for tile in config["tiles"]:
         write_tile(config, laid, tile, colours, FINE, 86)
