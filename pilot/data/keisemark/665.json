@@ -1,0 +1,100 @@
+{
+  "id": "KEISEMARK-665",
+  "title": "Uglestien 15, gult hus",
+  "facts": [
+    "Gult hus med rødt saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 12,0 x 9,0 m, og dagens laserhøyder gir et møne 6,7 m over bakken",
+    "Ved siden av sto et uthus eller en garasje"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002440: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Uglestien 15",
+  "property": "133/5",
+  "buildings": [
+    {
+      "box": [74.5, 4763.4, 1.341, 12.0, 9.0, 3.28, 6.74],
+      "shape": "gable",
+      "wall": "#d9b65c",
+      "roof": "#9c4f42",
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.9,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 1.75, 1.35, 1.15],
+          ["F", 0.5, 1.75, 1.35, 1.15],
+          ["F", 0.83, 1.75, 1.35, 1.15]
+        ],
+        "l-1": [
+          ["F", 0.17, 1.75, 1.35, 1.15],
+          ["F", 0.5, 1.75, 1.35, 1.15],
+          ["F", 0.83, 1.75, 1.35, 1.15],
+          ["D", 0.67, 0.8, 0.95, 2.05]
+        ],
+        "g1": [
+          ["F", 0.5, 1.75, 1.35, 1.15],
+          ["F", 0.5, 4.03, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.75, 1.35, 1.15],
+          ["F", 0.72, 1.75, 1.35, 1.15],
+          ["F", 0.28, 3.58, 0.95, 1.15],
+          ["F", 0.72, 3.58, 0.95, 1.15]
+        ]
+      }
+    },
+    {
+      "box": [47.7, 4777.8, 1.227, 8.0, 5.0, 2.6, 4.2],
+      "shape": "gable",
+      "wall": "#7fa0b6",
+      "roof": "#54464a",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.05, 2.3, 2.0],
+          ["T", 0.75, 1.0, 0.9, 0.8]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 70.8, 4773.7, 3.7],
+      ["appleInBloom", 74.8, 4773.7, 4.1],
+      ["fruit", 68.8, 4770.7, 3.6],
+      ["fruit", 85.8, 4754.7, 3.1],
+      ["broadleaf", 87.8, 4757.7, 5.1],
+      ["appleInBloom", 89.8, 4760.7, 3.1]
+    ],
+    "bushes": [["bush", 77.8, 4779.7, 1.5]]
+  },
+  "replaces": [
+    [46.5, 4778.6],
+    [74.1, 4763.5]
+  ]
+}
