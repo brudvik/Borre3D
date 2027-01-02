@@ -1,0 +1,88 @@
+{
+  "id": "NYKIRKE-107",
+  "title": "Det smale, hvite huset ved jernbanen",
+  "facts": [
+    "Lite, høyt og hvitt hus i to etasjer med tegltak. Det ligger bare 25 meter fra jernbanesporet",
+    "Et lite uthus ligger nord for huset"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1950 (Nasjonalbiblioteket, falt i det fri), nr. BK-4039",
+    "Skråfoto fra Widerøe, 17. september 1956 (Nasjonalbiblioteket, falt i det fri), nr. 104674",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når huset ble bygd",
+    "Veggene som ikke sees på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Nykirkeveien 190",
+  "property": "68/21",
+  "buildings": [
+    {
+      "box": [-2785, 3449, -1.33, 8.6, 7.2, 5.0, 8.0],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#a3897c",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.25, 1.2, 1.1, 1.35],
+          ["F", 0.75, 1.2, 1.1, 1.35],
+          ["D", 0.5, 0.4, 0.95, 2.05, "#6a4a35"],
+          ["F", 0.25, 3.9, 0.95, 1.25],
+          ["F", 0.75, 3.9, 0.95, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.25, 1.2, 1.1, 1.35],
+          ["F", 0.75, 1.2, 1.1, 1.35],
+          ["F", 0.25, 3.9, 0.95, 1.25],
+          ["F", 0.75, 3.9, 0.95, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.1, 1.35],
+          ["F", 0.7, 1.2, 1.1, 1.35],
+          ["F", 0.3, 3.9, 0.95, 1.25],
+          ["F", 0.7, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1.1, 1.35],
+          ["F", 0.72, 1.2, 1.1, 1.35],
+          ["F", 0.28, 3.9, 0.95, 1.25],
+          ["F", 0.72, 3.9, 0.95, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-2796, 3467.8, -1.3, 7.4, 5.8, 2.4, 3.8],
+      "shape": "gable",
+      "wall": "#7b3a36",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.4, 0.05, 1, 2.05, "#6c2b2e"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ]
+}
