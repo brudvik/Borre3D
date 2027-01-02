@@ -1,0 +1,101 @@
+{
+  "id": "NYKIRKE-108",
+  "title": "Det gamle småbruket ved hovedveien",
+  "facts": [
+    "Gammelt, lavt hus med hvit gavl, og en umalt låve rett ved veikanten. Stedet var tett omkranset av løvtrær",
+    "Nord for her følger hovedveien fortsatt det gamle sporet. Sørover ble den nettopp rettet ut, og grusen er ny og bred"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1950 (Nasjonalbiblioteket, falt i det fri), nr. BK-4039",
+    "Skråfoto fra Widerøe, 17. september 1956 (Nasjonalbiblioteket, falt i det fri), nr. 104674",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når huset ble bygd",
+    "Veggene som ikke sees på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Nykirkeveien 194",
+  "property": "68/3",
+  "buildings": [
+    {
+      "box": [-2798.5, 3365, -1.25, 11.6, 8, 2.9, 6.2],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#8a7f74",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[1, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 1.2, 1.1, 1.35],
+          ["F", 0.83, 1.2, 1.1, 1.35],
+          ["D", 0.5, 0.4, 0.95, 2.05, "#7a3a34"]
+        ],
+        "l-1": [
+          ["F", 0.17, 1.2, 1.1, 1.35],
+          ["F", 0.83, 1.2, 1.1, 1.35]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.1, 1.35],
+          ["F", 0.7, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.3, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1.1, 1.35],
+          ["F", 0.72, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.3, 0.95, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-2813.3, 3342.8, -1.2, 14, 7.4, 3.6, 6.8],
+      "shape": "gable",
+      "wall": "#857a6c",
+      "roof": "#a39888",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.33, 0.1, 3.2, 3.2, "#5f554c"],
+          ["L", 0.71, 0.1, 2.8, 2.9, "#5f554c"]
+        ],
+        "l-1": [
+          ["L", 0.59, 0.1, 3.2, 3.2, "#5f554c"],
+          ["k", 0.1, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.2, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.85, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ],
+        "g1": [
+          ["k", 0.5, 5.6, 0.8, 1, "#e6e2d6"],
+          ["L", 0.5, 0.1, 2.8, 2.9, "#5f554c"]
+        ],
+        "g-1": [
+          ["k", 0.5, 5.6, 0.8, 1, "#e6e2d6"],
+          ["k", 0.25, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.75, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", -2812, 3372, 11],
+      ["broadleaf", -2818, 3377, 10],
+      ["broadleaf", -2786, 3372, 7]
+    ]
+  }
+}
