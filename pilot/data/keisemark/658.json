@@ -1,0 +1,129 @@
+{
+  "id": "KEISEMARK-658",
+  "title": "Torggata 28, rosa murhus",
+  "facts": [
+    "To etasjes rosa murhus med brunt saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees takopplett og utbygg",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,8 x 9,0 m, og dagens laserhøyder gir et møne 8,5 m over bakken",
+    "Ved siden av sto et uthus eller en garasje"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002416: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Torggata 28",
+  "property": "129/168",
+  "buildings": [
+    {
+      "box": [1366.3, 4080.6, 2.427, 10.8, 9.0, 5.24, 8.46],
+      "shape": "gable",
+      "wall": "#c9a59a",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "dormers": [
+          {
+            "at": 2.16,
+            "width": 5.0,
+            "sill": 5.54,
+            "eave": 6.89,
+            "ridge": 7.19,
+            "shape": "lean",
+            "features": [["T", 0.5, 5.66, 1.3, 1.0]]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": 2.53,
+            "to": 5.03,
+            "out": 1.8,
+            "high": 3.85,
+            "low": 3.3,
+            "roof": "gable",
+            "features": [["T", 0.5, 1.9, 1.1, 1.3]]
+          }
+        ],
+        "wallKind": 5
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.84, 1.05, 1.35],
+          ["T", 0.72, 3.84, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.17, 3.84, 1.05, 1.35],
+          ["T", 0.5, 3.84, 1.05, 1.35],
+          ["T", 0.83, 3.84, 1.05, 1.35],
+          ["D", 0.67, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.02, 1.05, 1.35],
+          ["T", 0.72, 4.02, 1.05, 1.35],
+          ["T", 0.28, 5.44, 0.95, 1.15],
+          ["T", 0.72, 5.44, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.5, 4.02, 1.05, 1.35],
+          ["T", 0.5, 5.86, 0.95, 1.15]
+        ]
+      }
+    },
+    {
+      "box": [1386.3, 4079.7, 2.094, 8.0, 8.0, 2.77, 5.37],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#6f4b43",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.05, 2.3, 2.0],
+          ["T", 0.75, 1.0, 0.9, 0.8]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1362.6, 4088.9, 3.5],
+      ["fruit", 1371.6, 4073.9, 4.2],
+      ["fruit", 1373.6, 4070.9, 3.2],
+      ["appleInBloom", 1376.6, 4066.9, 3.3]
+    ],
+    "bushes": [
+      ["bush", 1377.6, 4081.9, 1.6],
+      ["bush", 1374.6, 4075.9, 1.2],
+      ["bush", 1377.6, 4077.9, 1.7]
+    ]
+  },
+  "replaces": [[1366.9, 4081.3]]
+}
