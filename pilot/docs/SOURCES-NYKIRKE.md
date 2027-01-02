@@ -5,7 +5,7 @@ from, and what is assumed. The houses have files of their own in `pilot/data/nyk
 step `nykirke`. Solhøiden Turisthytte has its own part in [the hotels](SOURCES-HOTELS.md), and the land towards Horten
 is in [Falkensten and Selvika](SOURCES-FALKENSTEN.md).
 
-## The houses (NYKIRKE-012 to NYKIRKE-246)
+## The houses (NYKIRKE-012 to NYKIRKE-247)
 
 - **Where they stand, how large they are, and which way the roofs turn** is measured in the aerial photo from straight
   above of 18 May 1964 (©norgeibilder.no). West of x = -4950 the houses were measured in the one of 14 June 1954, and

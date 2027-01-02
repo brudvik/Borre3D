@@ -209,10 +209,10 @@ def make_farmland(place):
     if seas:
         colours = paint_shore(colours, config, image, heights, sea, place.area)
     roads = [Road(name, line, width, *(surface or [GRAVEL])) for name, line, width, *surface in config["roads"]]
-    for tile in config["tiles"]:
-        write_tile(config, roads, tile, colours, place.area, houses=_houses(place))
-    narrow = [road for road in graded if road[3] >= 2.9]
     tiles, bridges = _tiles(config, scene, heights, graded, place)
+    for tile in config["tiles"]:
+        write_tile(config, roads, tile, colours, place.area, houses=_houses(place), bridges=bridges)
+    narrow = [road for road in graded if road[3] >= 2.9]
     write_json(DATA / f"{place.name}-land.json", dict(
         tiles=tiles, bridges=bridges, ponds=ponds,
         trees=_plant(config, image, woods, closed, rng, place), verges=make_verges(config, narrow),

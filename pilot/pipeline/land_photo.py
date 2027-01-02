@@ -9,7 +9,7 @@ from .aasgaardstrand_yards import add_yards
 from .files import read_json, write_jpeg
 from .paths import AERIAL_SCREENSHOTS, DATA
 from .raster import Canvas, blur
-from .road_mask import tile_road_channels, write_road_mask
+from .road_mask import clear_below_bridges, tile_road_channels, write_road_mask
 
 SHADOW = -.65, .95  # east and north to the shadow in the photo, for each metre of height
 BARE_GRAVEL = np.array([0, 131, 137], "f4")  # Lab, as the ground of the other tiles
@@ -56,14 +56,15 @@ def _leave_out(channels, houses, area):
     channels[canvas.draw_polygons([_corners(box, .5) for box in houses]) > 127, 1:] = 0
 
 
-def write_tile(config, roads, tile, colours, canvas, quality=82, houses=()):
+def write_tile(config, roads, tile, colours, canvas, quality=82, houses=(), bridges=()):
     """The road mask and the ground texture of a tile. ``colours`` is the whole land in Lab, on the canvas.
 
-    ``houses`` are boxes that yards are not drawn below.
+    ``houses`` are boxes that yards are not drawn below, and the roads are taken away below ``bridges``.
     """
     west, south, east, north = tile["area"]
     channels = add_yards(tile_road_channels(roads, *tile["area"]), config, tile["area"])
     _leave_out(channels, houses, tile["area"])
+    clear_below_bridges(channels, bridges, tile["area"])
     write_road_mask(DATA / f"road-mask-{tile['name']}.jpg", (channels * 255).astype(np.uint8))
     rows = np.rint(np.array([canvas.north - north, canvas.north - south]) * canvas.scale).astype(int)
     columns = np.rint(np.array([west - canvas.west, east - canvas.west]) * canvas.scale).astype(int)
