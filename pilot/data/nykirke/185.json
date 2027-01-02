@@ -1,0 +1,84 @@
+{
+  "id": "NYKIRKE-185",
+  "title": "Skuret i lysningen",
+  "facts": [
+    "Langt, åpent skur på 25 meter i en rund lysning langt inne i skogen, med materialer stablet på begge sider. Ved siden av står en mørk bu",
+    "Trolig var det et sted for tømmer, men det kan også ha vært et skytehus eller et lager"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står"
+  ],
+  "missing": ["Hva det ble brukt til", "Når huset ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "buildings": [
+    {
+      "box": [-4166, 2738, -1.32, 25, 7.6, 3, 4.6],
+      "shape": "gable",
+      "wall": "#857a6c",
+      "roof": "#a8a399",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["O", 0.16, 0.1, 6, 2.5],
+          ["O", 0.5, 0.1, 6, 2.5],
+          ["O", 0.84, 0.1, 6, 2.5]
+        ],
+        "l-1": [
+          ["L", 0.51, 0.1, 3.2, 3.2, "#5f554c"],
+          ["k", 0.1, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.2, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.85, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ],
+        "g1": [
+          ["k", 0.5, 5.6, 0.8, 1, "#e6e2d6"],
+          ["L", 0.5, 0.1, 2.8, 2.9, "#5f554c"]
+        ],
+        "g-1": [
+          ["k", 0.5, 5.6, 0.8, 1, "#e6e2d6"],
+          ["k", 0.25, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.75, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ]
+      }
+    },
+    {
+      "box": [-4173, 2712.5, 0.2, 7, 7, 2.6, 4],
+      "shape": "gable",
+      "wall": "#6b6562",
+      "roof": "#8d857b",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.53, 0.05, 1, 2.05, "#5f554c"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "site": {
+      "planks": [
+        [-4180, 2744, -1.32, 7, 2.4, 1.2],
+        [-4179, 2733, -1.32, 7, 2.4, 1.5],
+        [-4155, 2740, -1.32, 8, 2.2, 1]
+      ],
+      "logs": [[-4176, 2752, 0.2, 7, 9]]
+    }
+  }
+}
