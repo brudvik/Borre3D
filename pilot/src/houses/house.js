@@ -8,7 +8,7 @@ import { addGableHood, addRidgeBelfry } from './belfries.js';
 import { addBrokenRoof, brokenProfile } from './broken-roofs.js';
 import { addDormer } from './dormers.js';
 import { assumedFeatures } from './assumed-features.js';
-import { addFinials } from './finials.js';
+import { addFinials, addGableWoodwork } from './finials.js';
 import { addFlatRoof } from './flat-roof.js';
 import { addCutRoof, addCutWalls, cutCornerWall } from './cut-corners.js';
 import { cutProfile } from './half-hips.js';
@@ -211,6 +211,7 @@ export function buildHouse(record, parts = PARTS[record.name] || {}, drawn = FAC
   if (parts.belfry != null) addRidgeBelfry(house, parts.belfry);
   if (parts.hood) addGableHood(house, parts.hood);
   if (parts.finials) addFinials(house, wings, parts.finials);
+  if (parts.woodwork) addGableWoodwork(house, wings);
 
   for (const face of ['l', 'g'])
     for (const side of [-1, 1]) {
