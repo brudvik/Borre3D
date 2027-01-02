@@ -1,0 +1,145 @@
+{
+  "id": "KEISEMARK-644",
+  "title": "Torggata 16, hvitt hus",
+  "facts": [
+    "To etasjes hvitt hus med brunt saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees takopplett og utbygg",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,8 x 9,5 m, og dagens laserhøyder gir et møne 6,8 m over bakken",
+    "Ved siden av sto et uthus eller en garasje"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002417: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Torggata 16",
+  "property": "129/183",
+  "buildings": [
+    {
+      "box": [1520.0, 3944.8, -0.73, 10.8, 9.5, 5.22, 6.81],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "dormers": [
+          {
+            "at": 0.0,
+            "width": 1.8,
+            "sill": 5.52,
+            "eave": 6.46,
+            "ridge": 6.76,
+            "shape": "gable",
+            "features": [["T", 0.5, 5.64, 1.3, 0.74]],
+            "back": true
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": 2.88,
+            "to": 4.68,
+            "out": 1.2,
+            "high": 3.85,
+            "low": 3.3,
+            "roof": "gable",
+            "features": [["T", 0.5, 1.9, 1.1, 1.3]],
+            "back": true
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["D", 0.67, 1.0, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35]
+        ],
+        "g1": [
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.5, 4.67, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35]
+        ]
+      }
+    },
+    {
+      "box": [1524.5, 3957.7, 0.821, 10.2, 5.0, 3.2, 5.8],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#6f4b43",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.05, 2.3, 2.0],
+          ["T", 0.75, 1.0, 0.9, 0.8]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1508.5, 3947.5],
+          [1517.4, 3939.5]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [1520.0, 3937.2],
+          [1523.7, 3933.8]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 1511.3, 3951.1, 3.1],
+      ["fruit", 1514.3, 3954.1, 3.7],
+      ["appleInBloom", 1526.3, 3935.1, 3.4],
+      ["broadleaf", 1527.3, 3951.1, 4.9],
+      ["fruit", 1529.3, 3932.1, 3.6]
+    ],
+    "bushes": [
+      ["bush", 1536.3, 3936.1, 1.5],
+      ["bush", 1531.3, 3929.1, 1.6]
+    ]
+  },
+  "replaces": [
+    [1520.5, 3945.2],
+    [1524.7, 3957.7]
+  ]
+}
