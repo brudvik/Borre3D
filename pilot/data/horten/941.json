@@ -1,0 +1,110 @@
+{
+  "id": "HORTEN-941",
+  "title": "Geelmuydens gate 6, kremhvitt hus",
+  "facts": [
+    "To etasjes kremhvitt hus med rødt saltak, slik fargefotoet fra 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 18,2 x 16,5 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002512. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og nordøst sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Geelmuydens gate 6",
+  "property": "128/647",
+  "buildings": [
+    {
+      "box": [1283.9, 3238.2, 1.122, 18.2, 16.5, 5.6, 9.8],
+      "shape": "gable",
+      "wall": "#e6dfc8",
+      "roof": "#9c4f42",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.85,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1.7, 1.05, 1.35],
+          ["T", 0.38, 1.7, 1.05, 1.35],
+          ["T", 0.62, 1.7, 1.05, 1.35],
+          ["T", 0.88, 1.7, 1.05, 1.35],
+          ["T", 0.28, 4.08, 1.05, 1.35],
+          ["T", 0.72, 4.08, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.1, 1.7, 1.05, 1.35],
+          ["T", 0.3, 1.7, 1.05, 1.35],
+          ["T", 0.5, 1.7, 1.05, 1.35],
+          ["T", 0.7, 1.7, 1.05, 1.35],
+          ["T", 0.9, 1.7, 1.05, 1.35],
+          ["T", 0.1, 4.08, 1.05, 1.35],
+          ["T", 0.3, 4.08, 1.05, 1.35],
+          ["T", 0.5, 4.08, 1.05, 1.35],
+          ["T", 0.7, 4.08, 1.05, 1.35],
+          ["T", 0.9, 4.08, 1.05, 1.35],
+          ["D", 0.6, 0.75, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.7, 1.05, 1.35],
+          ["T", 0.72, 1.7, 1.05, 1.35],
+          ["T", 0.28, 4.08, 1.05, 1.35],
+          ["T", 0.72, 4.08, 1.05, 1.35],
+          ["T", 0.28, 6.21, 0.95, 1.15],
+          ["T", 0.72, 6.21, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.7, 1.05, 1.35],
+          ["T", 0.72, 1.7, 1.05, 1.35],
+          ["T", 0.28, 4.08, 1.05, 1.35],
+          ["T", 0.72, 4.08, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1279.6, 3256.0],
+          [1272.8, 3242.1]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [1271.9, 3240.3],
+          [1267.9, 3232.2]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 1293.2, 3231.5, 4.3],
+      ["appleInBloom", 1281.2, 3252.5, 3.0],
+      ["fruit", 1299.2, 3230.5, 4.0],
+      ["appleInBloom", 1295.2, 3228.5, 3.5]
+    ],
+    "bushes": [
+      ["bush", 1294.2, 3246.5, 1.4],
+      ["bush", 1282.2, 3257.5, 1.7],
+      ["bush", 1297.2, 3240.5, 1.1]
+    ]
+  },
+  "replaces": [[1283.3, 3237.0]]
+}
