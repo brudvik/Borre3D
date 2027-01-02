@@ -1,0 +1,86 @@
+{
+  "id": "KEISEMARK-395",
+  "title": "Mellom Keisemark 48A, mørkebrunt hus",
+  "facts": [
+    "To etasjes mørkebrunt hus med oransje valmet tak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees balkong",
+    "Målt i flyfotoet fra 1964 er huset omtrent 15,5 x 10,2 m, og dagens laserhøyder gir et møne 7,9 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002426: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Mellom Keisemark 48A",
+  "property": "130/45",
+  "buildings": [
+    {
+      "box": [661.7, 4519.7, -0.097, 15.5, 10.2, 5.18, 7.87],
+      "shape": "hip",
+      "wall": "#3f332d",
+      "roof": "#b0664a",
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.12, 1.95, 1.35, 1.15],
+          ["F", 0.38, 1.95, 1.35, 1.15],
+          ["F", 0.62, 1.95, 1.35, 1.15],
+          ["F", 0.88, 1.95, 1.35, 1.15],
+          ["F", 0.12, 3.98, 1.35, 1.15],
+          ["F", 0.38, 3.98, 1.35, 1.15],
+          ["F", 0.62, 3.98, 1.35, 1.15],
+          ["F", 0.88, 3.98, 1.35, 1.15],
+          ["D", 0.5, 1.0, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["F", 0.12, 1.95, 1.35, 1.15],
+          ["F", 0.38, 1.95, 1.35, 1.15],
+          ["F", 0.62, 1.95, 1.35, 1.15],
+          ["F", 0.88, 1.95, 1.35, 1.15],
+          ["F", 0.12, 3.98, 1.35, 1.15],
+          ["F", 0.38, 3.98, 1.35, 1.15],
+          ["F", 0.88, 3.98, 1.35, 1.15],
+          ["A", 0.7, 3.19, 3.0, 1.0],
+          ["D", 0.7, 3.24, 0.85, 2.0]
+        ],
+        "g1": [
+          ["F", 0.5, 1.95, 1.35, 1.15],
+          ["F", 0.5, 3.98, 1.35, 1.15]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.95, 1.35, 1.15],
+          ["F", 0.72, 1.95, 1.35, 1.15],
+          ["F", 0.28, 3.98, 1.35, 1.15],
+          ["F", 0.72, 3.98, 1.35, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 659.0, 4530.0, 3.1],
+      ["appleInBloom", 671.0, 4530.0, 3.6],
+      ["appleInBloom", 668.0, 4511.0, 3.7],
+      ["fruit", 655.0, 4531.0, 3.2],
+      ["appleInBloom", 679.0, 4510.0, 4.2],
+      ["appleInBloom", 663.0, 4529.0, 4.5],
+      ["broadleaf", 675.0, 4522.0, 5.6]
+    ]
+  },
+  "replaces": [[661.7, 4518.5]]
+}
