@@ -1,0 +1,102 @@
+{
+  "id": "HORTEN-972",
+  "title": "Granlyveien 12, hus",
+  "facts": [
+    "Huset sees ovenfra i flyfotoet fra 1964, med lyst saltak",
+    "Målt i flyfotoet fra 1964 er huset omtrent 13,0 x 9,5 m, og dagens laserhøyder gir et møne 5,0 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Hekken mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Granlyveien 12",
+  "property": "19/159",
+  "buildings": [
+    {
+      "box": [799.8, 1684.1, 1.243, 13.0, 9.5, 4.48, 5.03],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#b9b8b0",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "boarded": true,
+        "wallKind": 2,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -1.47,
+            "to": 6.53,
+            "out": 3.49,
+            "high": 3.8,
+            "low": 3.8,
+            "roof": "flat",
+            "features": [
+              ["T", 0.27, 1.95, 1.05, 1.25],
+              ["T", 0.73, 1.95, 1.05, 1.25]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["T", 0.17, 1.95, 1.05, 1.35]],
+        "l-1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["D", 0.67, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [806.4, 1665.1],
+          [792.9, 1669.0]
+        ],
+        1.1,
+        0.7
+      ],
+      [
+        [
+          [791.0, 1669.5],
+          [784.2, 1671.4]
+        ],
+        1.1,
+        0.7
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 794.1, 1690.4, 3.5],
+      ["fruit", 814.1, 1670.4, 4.3],
+      ["appleInBloom", 816.1, 1673.4, 3.0],
+      ["fruit", 817.1, 1679.4, 4.5],
+      ["broadleaf", 810.1, 1680.4, 5.8],
+      ["appleInBloom", 808.1, 1677.4, 4.4]
+    ],
+    "bushes": [["bush", 801.1, 1693.4, 1.7]]
+  },
+  "replaces": [[801.6, 1683.6]]
+}
