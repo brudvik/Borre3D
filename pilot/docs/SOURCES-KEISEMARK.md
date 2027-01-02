@@ -16,6 +16,20 @@ GJ is Gjengangeren, read at the National Library of Norway. Newspaper text was r
 - **Roof and wall colours** are assumed. The photo is black and white.
 - A few garages and sheds may be missing, and a house rebuilt after 1964 may have the plan of today.
 
+## The colour photos of 1960
+
+The National Library has about 150 oblique photos in colour that Widerøe took over this part of Horten (numbers 002392 to
+002600, public domain). The catalogue says 19 July 1960. But fruit trees are in bloom, and Lillås school stands in its
+scaffolding, so they are from the end of May or June 1960.
+
+Their cameras were found by matching the photos with each other (structure from motion), and then with the ground and the
+outlines of the houses. Points seen from two sides come within half a metre to a metre, and a little more on the hill by
+the school. A tall house leans outwards in the aerial photo of 1964, so the blocks were placed after the laser instead.
+
+- Colours, storeys, balconies and doors of 001 to 009, 024, 042, 998 and 999 are from these photos. A house may have been
+  painted again before 1964.
+- A building that is missing in them, but is there on 18 May 1964, was built in between, as the hall in Grønligata (022).
+
 ## The ground
 
 - **Roads and paths** are the lines of OpenStreetMap that the photo shows, moved where the photo shows another line, and
@@ -25,17 +39,21 @@ GJ is Gjengangeren, read at the National Library of Norway. Newspaper text was r
 - **The ponds on Braarudåsen** have the height of the ground there today. Their use is not known: perhaps basins for
   the waterworks.
 
-## The houses with a card (KEISEMARK-001 to 057)
+## The houses with a card (KEISEMARK-001 to 057, 998 and 999)
 
 - **Lillås school** (001): GJ 16 January, 7 September and 23 September 1960. Flat roofs, wings, covered way and yard
-  are from the photo of 1964. Which wing was used for what, and the walls, are assumed.
+  are from the photo of 1964. The window bands and the brown fields of the long wing are from 1960. Which wing was used
+  for what is assumed.
 - **Åsen terrasse** (002 to 009): GJ 7 May 1958 about the gables. The first society had flats from March 1948. Which
   blocks belonged to the first is not known. The number of storeys is from the laser.
 - **Wistings vei** (010 to 019): GJ 8 and 15 March 1952 and 17 January 1953 about the building societies.
 - **The grocer in Olavs gate** (020): opened on 10 February 1958 (Horten leksikon), and in a list of 7 March 1963 in GJ.
 - **The co-operative shop** (021): GJ 4 November 1960 and 13 February 1962.
-- **Gartnerhallen** (022): GJ 24 December 1963 about the bus stop in Grønligaten. That this was the building is likely,
-  but not certain.
+- **Gartnerhallen** (998): GJ 24 December 1963 about the bus stop in Grønligaten. Widerøe's photo 002559 has the name of
+  the hall as its title. The model first had it in the long hall further west (022), where there was only grass in 1960.
+- **The tower house** (024), **the transformer station** (042) and **the transformer tower** (999) are drawn after the
+  photos of 1960. What they were called and who owned them is not known. Masts of steel stood south of the tower in 1960. They are not certain in the photo of 1964, and are left out.
+- **998 and 999** were taken from the end of the row, because another agent was giving out the numbers from 058.
 - **The basin of the navy yard** (036): GJ 21 April 1964, and Horten leksikon, «Bassengbakken». It was filled in later,
   so its depth is not known.
 - **Røreåsen** (037): [Lokalhistoriewiki](https://lokalhistoriewiki.no/wiki/Horten_kommunes_historiske_turstier) and
