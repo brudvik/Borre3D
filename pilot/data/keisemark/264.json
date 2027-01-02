@@ -1,0 +1,122 @@
+{
+  "id": "KEISEMARK-264",
+  "title": "Hagerups gate 4, hvitt hus",
+  "facts": [
+    "To etasjes hvitt hus med mørkt saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees takopplett og utbygg",
+    "Målt i flyfotoet fra 1964 er huset omtrent 9,0 x 8,0 m",
+    "Ved siden av sto et uthus eller en garasje"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002408: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Hagerups gate 4",
+  "property": "130/99",
+  "buildings": [
+    {
+      "box": [375.7, 4933.9, -0.233, 9.0, 8.0, 4.4, 8.0],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#54464a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "dormers": [
+          {
+            "at": 0.0,
+            "width": 3.0,
+            "sill": 4.7,
+            "eave": 6.05,
+            "ridge": 6.35,
+            "shape": "lean",
+            "features": [["T", 0.5, 4.82, 1.3, 1.0]],
+            "back": true
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -0.35,
+            "to": 2.15,
+            "out": 1.5,
+            "high": 3.85,
+            "low": 3.3,
+            "roof": "gable",
+            "features": [["T", 0.5, 1.9, 1.1, 1.3]],
+            "back": true
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.0, 1.05, 1.35],
+          ["T", 0.72, 3.0, 1.05, 1.35],
+          ["D", 0.5, 1.0, 0.95, 2.05]
+        ],
+        "l-1": [["T", 0.28, 1.95, 1.05, 1.35]],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.5, 3.6, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.6, 1.05, 1.35],
+          ["T", 0.72, 3.6, 1.05, 1.35],
+          ["T", 0.5, 5.23, 0.95, 1.15]
+        ]
+      }
+    },
+    {
+      "box": [363.8, 4936.1, 0.917, 7.5, 6.2, 3.2, 3.25],
+      "shape": "flat",
+      "wall": "#8c3a33",
+      "roof": "#b9b8b0",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.05, 2.3, 2.0],
+          ["T", 0.75, 1.0, 0.9, 0.8]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 380.0, 4941.2, 6.0],
+      ["appleInBloom", 372.0, 4942.2, 4.3],
+      ["appleInBloom", 384.0, 4936.2, 4.4],
+      ["appleInBloom", 392.0, 4927.2, 4.4],
+      ["appleInBloom", 388.0, 4927.2, 4.1],
+      ["appleInBloom", 395.0, 4929.2, 3.1]
+    ],
+    "bushes": [["bush", 393.0, 4937.2, 1.3]]
+  }
+}
