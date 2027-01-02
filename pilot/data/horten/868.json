@@ -1,0 +1,91 @@
+{
+  "id": "HORTEN-868",
+  "title": "Ferjegata 8, lysegult hus",
+  "facts": [
+    "Lysegult hus med mørkt saltak, slik fargefotoet fra 1960 viser",
+    "På fotoet sees ark",
+    "Målt i flyfotoet fra 1964 er huset omtrent 15,0 x 10,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002525. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Ferjegata 8",
+  "property": "125/133",
+  "buildings": [
+    {
+      "box": [1599.3, 3332.9, 0.042, 15.0, 10.0, 3.3, 7.5],
+      "shape": "gable",
+      "wall": "#e6d79c",
+      "roof": "#54464a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "wings": [
+          {
+            "from": -4.0,
+            "to": -0.5,
+            "out": 0.06,
+            "eave": 3.55,
+            "ridge": 5.4,
+            "shape": "gable",
+            "features": [["T", 0.5, 2.4, 0.95, 1.2]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.1, 1.4, 1.05, 1.35],
+          ["T", 0.3, 1.4, 1.05, 1.35],
+          ["T", 0.5, 1.4, 1.05, 1.35],
+          ["T", 0.7, 1.4, 1.05, 1.35],
+          ["T", 0.9, 1.4, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.12, 1.4, 1.05, 1.35],
+          ["T", 0.38, 1.4, 1.05, 1.35],
+          ["T", 0.62, 1.4, 1.05, 1.35],
+          ["T", 0.88, 1.4, 1.05, 1.35],
+          ["D", 0.5, 0.45, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.5, 1.4, 1.05, 1.35],
+          ["T", 0.5, 4.05, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35],
+          ["T", 0.28, 3.91, 0.95, 1.15],
+          ["T", 0.72, 3.91, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1605.6, 3351.2, 4.1],
+      ["appleInBloom", 1609.6, 3331.2, 3.3],
+      ["fruit", 1601.6, 3341.2, 3.4],
+      ["appleInBloom", 1606.6, 3342.2, 4.5]
+    ],
+    "bushes": [
+      ["bush", 1609.6, 3338.2, 1.7],
+      ["bush", 1597.6, 3346.2, 1.1]
+    ]
+  },
+  "replaces": [[1600.2, 3332.9]]
+}
