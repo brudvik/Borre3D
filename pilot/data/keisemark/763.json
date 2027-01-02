@@ -1,0 +1,83 @@
+{
+  "id": "KEISEMARK-763",
+  "title": "Wisbechs gate 12, hvitt hus",
+  "facts": [
+    "Hvitt hus med rødt saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees utbygg",
+    "Målt i flyfotoet fra 1964 er huset omtrent 8,2 x 9,0 m, og dagens laserhøyder gir et møne 7,1 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002435: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Wisbechs gate 12",
+  "property": "128/97",
+  "buildings": [
+    {
+      "box": [1274.2, 3711.1, 1.41, 8.2, 9.0, 3.17, 7.12],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#9c4f42",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -4.1,
+            "to": -0.6,
+            "out": 2.0,
+            "high": 3.12,
+            "low": 2.57,
+            "roof": "lean",
+            "features": [["T", 0.5, 1.35, 1.1, 1.3]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [["T", 0.72, 1.4, 1.05, 1.35]],
+        "l-1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35],
+          ["D", 0.5, 0.45, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.5, 1.4, 1.05, 1.35],
+          ["T", 0.5, 4.05, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35],
+          ["T", 0.28, 3.68, 0.95, 1.15],
+          ["T", 0.72, 3.68, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1267.5, 3719.4, 3.1],
+      ["appleInBloom", 1281.5, 3717.4, 3.6],
+      ["appleInBloom", 1281.5, 3721.4, 3.7],
+      ["fruit", 1282.5, 3725.4, 3.5],
+      ["appleInBloom", 1279.5, 3703.4, 4.0],
+      ["appleInBloom", 1281.5, 3711.4, 3.9]
+    ],
+    "bushes": [["bush", 1271.5, 3724.4, 1.5]]
+  },
+  "replaces": [[1274.2, 3712.2]]
+}
