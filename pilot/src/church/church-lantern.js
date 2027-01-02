@@ -3,13 +3,13 @@
  *
  * Drawn after a close photograph from 2026. A photo from 1950 and the shadow in a slide from 1964 show the same shape.
  */
-import { paint, standardMaterial } from '../core/materials.js';
+import { paint } from '../core/materials.js';
+import { outdoorLampGlass } from '../core/outdoor-lamps.js';
 
-/** The iron of the bracket, the copper of the case, and the glass, which is frosted. */
+/** The iron of the bracket, and the copper of the case. */
 const LANTERN_PARTS = {
   iron: paint('#2a2526', { metalness: 0.4, roughness: 0.7 }),
   copper: paint('#2b3130', { metalness: 0.4, roughness: 0.6, side: 2 }),
-  glass: standardMaterial({ color: '#c3cbca', roughness: 0.35 }),
 };
 
 /** Half the width of the case, across its corners, and its height. */
@@ -47,9 +47,10 @@ function forgeFan(front, u, y, end) {
  * @param {number} u - to the right
  * @param {number} y - height of the bar it hangs from
  * @param {number} wall - the face of the wall
+ * @returns {number[]} metres to the right, height and metres out from the wall of the middle of the glass
  */
 export function hangLantern(front, u, y, wall) {
-  const { iron, copper, glass } = LANTERN_PARTS;
+  const { iron, copper } = LANTERN_PARTS;
   const { radius, high } = LANTERN_CASE;
   const place = { box: front.box, add: (shape, mat, a, b, c) => front.add(shape, mat, a, b, c + wall) };
   const end = 0.46;
@@ -71,7 +72,7 @@ export function hangLantern(front, u, y, wall) {
   six(0.09, 0.165, 0.055, copper, top - 0.055);
   six(0.165, 0.165, 0.008, copper, top - 0.063);
   const foot = top - 0.063 - high;
-  six(radius - 0.012, radius - 0.022, high, glass, foot);
+  six(radius - 0.012, radius - 0.022, high, outdoorLampGlass(), foot);
   six(radius, radius, 0.045, copper, foot + high - 0.045, true);
   six(radius - 0.003, radius - 0.005, 0.022, copper, foot + high - 0.1, true);
   six(radius - 0.006, radius - 0.01, 0.026, copper, foot, true);
@@ -87,4 +88,5 @@ export function hangLantern(front, u, y, wall) {
     );
     place.add(new THREE.CylinderGeometry(0.011, 0.011, 0.035, 6), copper, u + a, foot - 0.012, end + b);
   }
+  return [u, foot + high / 2, end];
 }

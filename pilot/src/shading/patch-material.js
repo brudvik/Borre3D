@@ -10,6 +10,7 @@ import {
   GLASS_NORMAL_GLSL,
 } from './glass.js';
 import { MASONRY_GLSL } from './masonry.js';
+import { OUTDOOR_HEAD_GLSL, OUTDOOR_LIGHT_GLSL } from './outdoor-light.js';
 import { PHOTO_GLSL } from './photo-surface.js';
 import { sharedUniforms } from './uniforms.js';
 import { SURF_GLSL, WATER_GLSL, WAVE_GLSL } from './waves.js';
@@ -107,6 +108,7 @@ export function patchMaterial(material, options = {}) {
   ${CLOUD_GLSL}
   ${WET_GLSL}
   ${RELIEF_GLSL}
+  ${options.isIndoors ? '' : OUTDOOR_HEAD_GLSL}
   ${hasPhoto ? PHOTO_GLSL : ''}
   ${options.kind || options.baked ? WEATHERING_GLSL + MASONRY_GLSL : ''}
   ${options.detailed ? PEBBLE_GLSL : ''}
@@ -139,6 +141,12 @@ export function patchMaterial(material, options = {}) {
   }
 `,
       );
+    if (!options.isIndoors) {
+      const facing = material.isMeshStandardMaterial
+        ? 'inverseTransformDirection(normal, viewMatrix)'
+        : 'normalize(vWorldNormal) * (gl_FrontFacing ? 1. : -1.)';
+      f = f.replace('#include <aomap_fragment>', OUTDOOR_LIGHT_GLSL(facing) + '#include <aomap_fragment>');
+    }
     if (options.lightCode)
       f = f.replace('#include <aomap_fragment>', '#include <aomap_fragment>\n' + options.lightCode);
     if (options.mapCode)

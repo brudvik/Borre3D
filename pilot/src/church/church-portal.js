@@ -5,12 +5,13 @@
  * Drawn after close photographs from 2026. A photo from 1950 (Riksantikvaren, A078-0004) and a slide from 1964 (Olden,
  * PA_AMO_1_115) show the same things between the branches.
  */
+import { lightOutdoorLamp } from '../core/outdoor-lamps.js';
 import { figureShape } from '../monuments/cast-figures.js';
 import { carvedStar, fromTheWest, withGrain } from './carved-faces.js';
 import { hangLantern } from './church-lantern.js';
 import { buildSideLeaves } from './oak-door.js';
 import { CORNICE_HIGH, layCornice, layFootAndStep, redGranite, setDoorFrame } from './portal-stones.js';
-import { PORTAL_NICHE } from './rooms/church-plan.js';
+import { churchPlace, PORTAL_NICHE } from './rooms/church-plan.js';
 import { OUTER_DOOR } from './rooms/church-porch.js';
 import { flatWall, nicheOutline, rectangle, reveal } from './rooms/church-shapes.js';
 
@@ -42,5 +43,9 @@ export function buildPortal(build, plaster) {
     front.add(disc, redGranite, e * 0.735, spring + 0.22, 0.015);
     front.add(carvedStar(0.078, 0.026), redGranite, e * 0.735, spring + 0.22, 0.031);
   }
-  hangLantern(front, 0, 4.92, deep);
+  const [, up, out] = hangLantern(front, 0, 4.92, deep);
+  const [x, y, ground, angle] = churchPlace();
+  const [cos, sin] = [Math.cos(angle), Math.sin(angle)];
+  const X = WEST_FACE - out;
+  lightOutdoorLamp([x + cos * X + sin * Z, y + sin * X - cos * Z, ground + up]);
 }

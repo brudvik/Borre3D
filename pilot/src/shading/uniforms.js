@@ -1,6 +1,7 @@
 /**
  * @file Uniforms shared by all patched materials and the sky.
  */
+import { NEAR_LAMPS } from './outdoor-light.js';
 
 /** Direction to the sun. */
 export const sunDirection = new THREE.Vector3(-0.8, 0.42, 0.46).normalize();
@@ -29,6 +30,10 @@ export const sharedUniforms = {
   sunDir: { value: sunDirection },
   uCamera: { value: new THREE.Vector3() },
   daylight: { value: 1 },
+  /** The nearest lamps outside doors: where, and how strong. */
+  uDoorLamps: { value: Array.from({ length: NEAR_LAMPS }, () => new THREE.Vector4(0, 0, 0, 0)) },
+  /** How much they are lit, 0..1. */
+  uDoorLampLit: { value: 0 },
 };
 
 /** Uniforms that only the sky uses. */

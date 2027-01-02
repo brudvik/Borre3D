@@ -5,6 +5,7 @@ import { updateIronGate } from './church/iron-gate.js';
 import { aimFarShadows, endFarShadows } from './core/far-shadows.js';
 import { SCENE, byId, vec3 } from './core/helpers.js';
 import { updateIndoorLight } from './core/indoor-light.js';
+import { updateOutdoorLamps } from './core/outdoor-lamps.js';
 import { camera, isMobile, reducedMotion, renderer, scene, sunLight } from './core/stage.js';
 import { leaveOutSmallThings } from './core/small-things.js';
 import { state } from './core/state.js';
@@ -146,6 +147,7 @@ export function renderFrame(now) {
   updateClearGlass(dt);
   updateIndoorLight(sharedUniforms.daylight.value);
   updateShoreLamps(dt);
+  updateOutdoorLamps();
   updateChurchLight();
   updateClocks();
   updateTraffic(dt);
