@@ -1,0 +1,264 @@
+{
+  "id": "KEISEMARK-041",
+  "title": "Trelasttomta ved Tomtegata",
+  "facts": [
+    "Industritomt mellom Bankløkka og havna. Rader av planker eller skrap ligger mellom høye gjerder, og langs innkjørselen står en lang hall med lyst tak",
+    "Tomtegata fikk navnet sitt i mai 1959",
+    "Bak hallen ligger flere lange stabler ute på plassen"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Gjengangeren, 22. mai 1959: https://www.nb.no/items/URN:NBN:no-nb_digavis_gjengangeren_null_null_19590522_109_115_1"
+  ],
+  "missing": [
+    "Hvilken bedrift som holdt til her",
+    "Når husene ble bygd",
+    "Vegger, vinduer og farger. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "buildings": [
+    {
+      "box": [1571.3, 4327.5, 1.53, 22, 12.6, 4.6, 5.4],
+      "shape": "gable",
+      "wall": "#b9b5aa",
+      "roof": "#b3afa5",
+      "isOutbuilding": true,
+      "isBare": true,
+      "parts": {
+        "plinth": 0.2,
+        "boarded": false,
+        "plainGables": true,
+        "chimneys": [],
+        "wallKind": 5
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.132, 2.2, 1.6, 1],
+          ["F", 0.316, 2.2, 1.6, 1],
+          ["F", 0.5, 2.2, 1.6, 1],
+          ["F", 0.684, 2.2, 1.6, 1],
+          ["F", 0.868, 2.2, 1.6, 1]
+        ],
+        "l-1": [
+          ["L", 0.2, 0.1, 3.4, 3.4, "#6b6a64"],
+          ["L", 0.5, 0.1, 3.4, 3.4, "#6b6a64"],
+          ["L", 0.8, 0.1, 3.4, 3.4, "#6b6a64"]
+        ],
+        "g1": [["F", 0.5, 2.2, 1.6, 1]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [1571.8, 4306, 1.53, 21, 13.6, 4.2, 5],
+      "shape": "gable",
+      "wall": "#a9a8a2",
+      "roof": "#9b978d",
+      "isOutbuilding": true,
+      "isBare": true,
+      "parts": {
+        "plinth": 0.2,
+        "boarded": false,
+        "plainGables": true,
+        "chimneys": [],
+        "wallKind": 5
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.132, 2.2, 1.6, 1],
+          ["F", 0.316, 2.2, 1.6, 1],
+          ["F", 0.5, 2.2, 1.6, 1],
+          ["F", 0.684, 2.2, 1.6, 1],
+          ["F", 0.868, 2.2, 1.6, 1]
+        ],
+        "l-1": [
+          ["L", 0.25, 0.1, 3.4, 3.2, "#6b6a64"],
+          ["L", 0.7, 0.1, 3.4, 3.2, "#6b6a64"]
+        ],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [1540.5, 4357.6, -0.06, 26, 10, 3.8, 5.6],
+      "shape": "gable",
+      "wall": "#857a6c",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.26, 0.1, 3.2, 3.2, "#5f554c"],
+          ["L", 0.69, 0.1, 2.8, 2.9, "#5f554c"]
+        ],
+        "l-1": [
+          ["L", 0.59, 0.1, 3.2, 3.2, "#5f554c"],
+          ["k", 0.1, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.2, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.85, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ],
+        "g1": [
+          ["k", 0.5, 5.9, 0.8, 1, "#e6e2d6"],
+          ["L", 0.5, 0.1, 2.8, 2.9, "#5f554c"]
+        ],
+        "g-1": [
+          ["k", 0.5, 5.9, 0.8, 1, "#e6e2d6"],
+          ["k", 0.25, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.75, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ]
+      }
+    },
+    {
+      "box": [1545.5, 4342.4, -0.06, 20, 8, 3.6, 5.6],
+      "shape": "gable",
+      "wall": "#857a6c",
+      "roof": "#6f6a66",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.35, 0.1, 3.2, 3.2, "#5f554c"],
+          ["L", 0.79, 0.1, 2.8, 2.9, "#5f554c"]
+        ],
+        "l-1": [
+          ["L", 0.54, 0.1, 3.2, 3.2, "#5f554c"],
+          ["k", 0.1, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.2, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.85, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ],
+        "g1": [
+          ["k", 0.5, 5.6, 0.8, 1, "#e6e2d6"],
+          ["L", 0.5, 0.1, 2.8, 2.9, "#5f554c"]
+        ],
+        "g-1": [
+          ["k", 0.5, 5.6, 0.8, 1, "#e6e2d6"],
+          ["k", 0.25, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.75, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ]
+      }
+    },
+    {
+      "box": [1526, 4347.6, -0.06, 8, 5, 2.4, 4.0],
+      "shape": "gable",
+      "wall": "#857a6c",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.52, 0.05, 1, 2.05, "#5f554c"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [1523.6, 4323, 1.51, 16, 4.6, 2.6, 3.2],
+      "shape": "lean",
+      "wall": "#857a6c",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.2, 0.05, 2.6, 2.2, "#5f554c"],
+          ["L", 0.5, 0.05, 2.6, 2.2, "#5f554c"],
+          ["L", 0.8, 0.05, 2.6, 2.2, "#5f554c"]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [1523.4, 4304, 1.51, 9, 5, 2.4, 4.0],
+      "shape": "gable",
+      "wall": "#857a6c",
+      "roof": "#6f6a66",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.44, 0.05, 1, 2.05, "#5f554c"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1489, 4333.6],
+          [1554, 4328.6]
+        ],
+        "grey",
+        1.8
+      ],
+      [
+        [
+          [1488.6, 4317],
+          [1553, 4314.6]
+        ],
+        "grey",
+        1.8
+      ],
+      [
+        [
+          [1527, 4299.6],
+          [1553, 4298.4]
+        ],
+        "grey",
+        1.8
+      ]
+    ],
+    "site": {
+      "planks": [
+        [1533, 4322, -0.05, 9, 1.4, 1.3],
+        [1545, 4321.4, -0.05, 9, 1.4, 1],
+        [1535, 4336, -0.05, 8, 1.3, 1.1],
+        [1546, 4335, -0.05, 8, 1.3, 1.4],
+        [1500, 4325, -0.05, 7, 1.3, 0.8],
+        [1536, 4307, -0.05, 9, 1.4, 1.2],
+        [1596, 4335, -0.03, 13, 1.3, 1.3],
+        [1596, 4331.4, -0.03, 13, 1.3, 1.5],
+        [1596, 4327.6, -0.03, 12, 1.3, 1.2],
+        [1596, 4322, -0.03, 12, 1.3, 1.4],
+        [1594, 4309.5, -0.08, 12, 1.6, 1.2]
+      ],
+      "heaps": [
+        [1510, 4340, 0, 7, 4, 1.1],
+        [1505, 4309, 0.4, 6, 4, 1]
+      ]
+    }
+  }
+}
