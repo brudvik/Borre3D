@@ -1,0 +1,173 @@
+{
+  "id": "FALKENSTEN-001",
+  "title": "Falkensten bruk, driftsbygningene før brannen",
+  "from": "1929",
+  "to": "1963-12-05",
+  "facts": [
+    "Driftsbygningene lå i en stor U på vestsiden av Mølledammen: to fløyer på 53 meter og en tverrfløy mellom dem. Nede var det hvitkalket mur, oppe røde bordvegger",
+    "Vestfløyen sto ferdig i 1919 og hadde klokketårn på gavlen. Østfløyen kom i 1929, med fjøs i støpt betong i første etasje",
+    "Natt til 5. desember 1963 brant alt ned. Bare endeveggen med klokketårnet og betongmurene i østfløyen sto igjen"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 19. mai 1950 (Nasjonalbiblioteket, falt i det fri), nr. 022295",
+    "Skråfoto fra Widerøe, 17. september 1956 (Nasjonalbiblioteket, falt i det fri), nr. 104594",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002453 og 002454",
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115405 og 115406",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Gjengangeren 6. desember 1963, s. 1 og 5: brannen på Falkensten bruk (Nasjonalbiblioteket)",
+    "https://lokalhistoriewiki.no/wiki/Falkensten: bruket, bygningene og brannen",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Hvordan sidene mot vest så ut", "Hva de ulike delene ble brukt til"],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Varnesveien 34",
+  "property": "30/1",
+  "buildings": [
+    {
+      "box": [-1205.6, 6542, 0.94, 53, 11.5, 3.6, 8.2],
+      "shape": "gable",
+      "wall": "#7d2f2b",
+      "roof": "#a5563f",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [
+          [-12, 0, "zinc"],
+          [-2, 0, "zinc"],
+          [12, 0, "zinc"]
+        ],
+        "lower": {
+          "to": 2.5,
+          "colour": "#dedbd0",
+          "kind": 5
+        },
+        "boarded": true,
+        "plinthColour": "#dedbd0"
+      },
+      "walls": {
+        "l1": [
+          ["k", 0.04, 1.3, 0.9, 0.8, "#e6e2d6"],
+          ["k", 0.1, 1.3, 0.9, 0.8, "#e6e2d6"],
+          ["k", 0.16, 1.3, 0.9, 0.8, "#e6e2d6"],
+          ["k", 0.22, 1.3, 0.9, 0.8, "#e6e2d6"],
+          ["k", 0.28, 1.3, 0.9, 0.8, "#e6e2d6"],
+          ["k", 0.34, 1.3, 0.9, 0.8, "#e6e2d6"],
+          ["k", 0.4, 1.3, 0.9, 0.8, "#e6e2d6"],
+          ["k", 0.46, 1.3, 0.9, 0.8, "#e6e2d6"],
+          ["k", 0.6, 1.3, 0.9, 0.8, "#e6e2d6"],
+          ["k", 0.66, 1.3, 0.9, 0.8, "#e6e2d6"],
+          ["k", 0.72, 1.3, 0.9, 0.8, "#e6e2d6"],
+          ["k", 0.78, 1.3, 0.9, 0.8, "#e6e2d6"],
+          ["k", 0.84, 1.3, 0.9, 0.8, "#e6e2d6"],
+          ["k", 0.9, 1.3, 0.9, 0.8, "#e6e2d6"],
+          ["k", 0.96, 1.3, 0.9, 0.8, "#e6e2d6"]
+        ],
+        "l-1": [
+          ["k", 0.1, 1.3, 0.9, 0.8, "#e6e2d6"],
+          ["k", 0.2, 1.3, 0.9, 0.8, "#e6e2d6"],
+          ["k", 0.3, 1.3, 0.9, 0.8, "#e6e2d6"],
+          ["k", 0.4, 1.3, 0.9, 0.8, "#e6e2d6"],
+          ["k", 0.6, 1.3, 0.9, 0.8, "#e6e2d6"],
+          ["k", 0.7, 1.3, 0.9, 0.8, "#e6e2d6"],
+          ["k", 0.8, 1.3, 0.9, 0.8, "#e6e2d6"],
+          ["k", 0.9, 1.3, 0.9, 0.8, "#e6e2d6"]
+        ],
+        "g1": [
+          ["k", 0.5, 6.1, 0.8, 1, "#e6e2d6"],
+          ["L", 0.5, 0.1, 2.8, 2.9, "#5f554c"]
+        ],
+        "g-1": [
+          ["k", 0.5, 6.1, 0.8, 1, "#e6e2d6"],
+          ["k", 0.25, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.75, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ]
+      }
+    },
+    {
+      "box": [-1228, 6560.3, 0.94, 53, 11.5, 5.2, 10.4],
+      "shape": "gable",
+      "wall": "#7d2f2b",
+      "roof": "#c9c6ba",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "belfry": {
+          "at": 24,
+          "spire": 2.6
+        },
+        "lower": {
+          "to": 2.5,
+          "colour": "#dedbd0",
+          "kind": 5
+        },
+        "boarded": true,
+        "chimneys": [],
+        "plinthColour": "#dedbd0"
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.33, 0.1, 3.2, 3.2, "#5f554c"],
+          ["L", 0.8, 0.1, 2.8, 2.9, "#5f554c"]
+        ],
+        "l-1": [
+          ["L", 0.52, 0.1, 3.2, 3.2, "#5f554c"],
+          ["k", 0.1, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.2, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.85, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ],
+        "g1": [
+          ["k", 0.5, 6.1, 0.8, 1, "#e6e2d6"],
+          ["L", 0.5, 0.1, 2.8, 2.9, "#5f554c"]
+        ],
+        "g-1": [
+          ["k", 0.5, 6.1, 0.8, 1, "#e6e2d6"],
+          ["k", 0.25, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.75, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ]
+      }
+    },
+    {
+      "box": [-1224.5, 6540.8, 2.511, 18.5, 11, 4.6, 9],
+      "shape": "gable",
+      "wall": "#7d2f2b",
+      "roof": "#5b4a44",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "lower": {
+          "to": 2.5,
+          "colour": "#dedbd0",
+          "kind": 5
+        },
+        "boarded": true,
+        "chimneys": [],
+        "plinthColour": "#dedbd0"
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.37, 0.1, 3.2, 3.2, "#5f554c"],
+          ["L", 0.7, 0.1, 2.8, 2.9, "#5f554c"]
+        ],
+        "l-1": [
+          ["L", 0.53, 0.1, 3.2, 3.2, "#5f554c"],
+          ["k", 0.1, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.2, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.85, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ],
+        "g1": [
+          ["k", 0.5, 6.0, 0.8, 1, "#e6e2d6"],
+          ["L", 0.5, 0.1, 2.8, 2.9, "#5f554c"]
+        ],
+        "g-1": [
+          ["k", 0.5, 6.0, 0.8, 1, "#e6e2d6"],
+          ["k", 0.25, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.75, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ]
+      }
+    }
+  ]
+}
