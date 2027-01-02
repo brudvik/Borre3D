@@ -7,6 +7,7 @@ import { growOutline } from '../core/outlines.js';
 import { factoryCellars } from '../bus-factory/old-factory-plan.js';
 import { churchCellars } from '../church/rooms/church-plan.js';
 import { isStanding } from '../core/period.js';
+import { toiletPits } from '../horten/toilet-yards.js';
 import { hospitalCellars } from '../hospital/hospital-plan.js';
 import { loadImage } from '../core/load-image.js';
 import { imageTexture } from '../core/materials.js';
@@ -84,13 +85,15 @@ function villageCellars() {
 }
 
 /**
- * The halls of the bus factory and the basement of the hospital, where the ground is higher than the floor at the back.
+ * The halls of the bus factory, the toilets by Torget in Horten and the basement of the hospital, where the
+ * ground is higher than the floor at the back.
  *
  * @param {Object} grid - the tile
  */
 function dugOutFloors({ picture }) {
   if (picture == 'north11' || picture == 'sykehuset1')
     return isStanding('HORTEN-377') ? hospitalCellars() : [];
+  if (picture == 'horten1') return isStanding('HORTEN-056') ? toiletPits() : [];
   // the decks along the docks cover the edge of the hole
   if (/^karljohansvern[12]$/.test(picture)) {
     const docks = SCENE.docks.map(({ outline }) => ({

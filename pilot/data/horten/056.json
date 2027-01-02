@@ -3,8 +3,9 @@
   "title": "«Den underjordiske», toalettene på Torget",
   "facts": [
     "Offentlig toalett i skråningen mellom Apotekergata og Torget, bygd av kommunen som vinterarbeid i 1947–48 og i bruk i 1949. Det var én avdeling for menn og én for kvinner",
+    "Gå ned trappene og inn: bak de to dørene ligger hvert sitt rom med fliser, vasker og båser. Ingen bilder viser hvordan det så ut inne, så rommene er antatt",
     "Her sto politi- og brannstasjonen før krigen",
-    "Taket lå i høyde med gata. En trapp i hver ende gikk ned til Torget, og på den lave blokken i midten var det plantet blomster",
+    "Taket lå i høyde med gata. En trapp i hver ende gikk ned til Torget. Foran lå to nedsenkede ganger med rekkverk, og på den lave blokken mellom dem var det plantet blomster",
     "Tegnet etter et postkort fra begynnelsen av 1950-årene og et flyfoto i farger fra 1960. Plasseringen er målt i flyfotoet fra 18. mai 1964"
   ],
   "sources": [
@@ -16,22 +17,14 @@
     "Endre Pedersen: «Det var da, det …», Borreminne 1989, s. 20"
   ],
   "missing": [
-    "Hvilken side som var for menn og hvilken for kvinner",
+    "Hvilken side som var for menn og hvilken for kvinner. Skiltene er antatt",
     "Hvilken dag det åpnet, og når det ble stengt for godt",
-    "Farger på dører og gitter er antatt. Veggen er lavere enn den var, fordi terrenget i modellen er fra vår tid"
+    "Farger på dører og gitter er antatt. Veggen er litt lavere enn den var, fordi terrenget i modellen er fra vår tid"
   ],
   "basis": "drawn",
   "buildings": [
     {
-      "box": [
-        1690.5,
-        3700.9,
-        -0.66,
-        10,
-        4.8,
-        2.0,
-        2.1
-      ],
+      "box": [1690.5, 3700.9, -0.66, 10, 4.8, 2.0, 2.1],
       "shape": "flat",
       "wall": "#b4b1a6",
       "roof": "#85866f",
@@ -43,39 +36,15 @@
     "level": [
       [
         [
-          [
-            1688.5,
-            3711.3,
-            11.55
-          ],
-          [
-            1701.1,
-            3701.5,
-            11.36
-          ],
-          [
-            1692.1,
-            3703.0,
-            11.5
-          ]
+          [1688.5, 3711.3, 11.55],
+          [1701.1, 3701.5, 11.36],
+          [1692.1, 3703.0, 11.5]
         ],
         [
-          [
-            1687.4,
-            3711.6
-          ],
-          [
-            1701.6,
-            3700.5
-          ],
-          [
-            1698.8,
-            3696.9
-          ],
-          [
-            1684.6,
-            3707.9
-          ]
+          [1687.4, 3711.6],
+          [1701.6, 3700.5],
+          [1698.8, 3696.9],
+          [1684.6, 3707.9]
         ]
       ]
     ]
