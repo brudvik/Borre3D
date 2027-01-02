@@ -1,0 +1,96 @@
+{
+  "id": "KEISEMARK-606",
+  "title": "Stenersens vei 23, lysegult hus",
+  "facts": [
+    "To etasjes lysegult hus med grønt saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees utbygg",
+    "Målt i flyfotoet fra 1964 er huset omtrent 15,8 x 8,8 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002459: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Stenersens vei 23",
+  "property": "131/92",
+  "buildings": [
+    {
+      "box": [575.3, 4283.1, -0.524, 15.8, 8.8, 5.6, 9.27],
+      "shape": "gable",
+      "wall": "#e6d79c",
+      "roof": "#6f8575",
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "boarded": true,
+        "wallKind": 2,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -4.08,
+            "to": 3.42,
+            "out": 1.46,
+            "high": 0.9,
+            "low": 0.9,
+            "roof": "flat",
+            "features": [],
+            "back": true
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.12, 1.95, 1.35, 1.15],
+          ["F", 0.38, 1.95, 1.35, 1.15],
+          ["F", 0.62, 1.95, 1.35, 1.15],
+          ["F", 0.88, 1.95, 1.35, 1.15],
+          ["F", 0.12, 4.2, 1.35, 1.15],
+          ["F", 0.38, 4.2, 1.35, 1.15],
+          ["F", 0.62, 4.2, 1.35, 1.15],
+          ["F", 0.88, 4.2, 1.35, 1.15],
+          ["D", 0.5, 1.0, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["F", 0.28, 1.95, 1.35, 1.15],
+          ["F", 0.72, 1.95, 1.35, 1.15],
+          ["F", 0.28, 4.2, 1.35, 1.15],
+          ["F", 0.72, 4.2, 1.35, 1.15]
+        ],
+        "g1": [
+          ["F", 0.5, 1.95, 1.35, 1.15],
+          ["F", 0.5, 4.2, 1.35, 1.15]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.95, 1.35, 1.15],
+          ["F", 0.72, 1.95, 1.35, 1.15],
+          ["F", 0.28, 4.2, 1.35, 1.15],
+          ["F", 0.72, 4.2, 1.35, 1.15],
+          ["F", 0.28, 5.99, 0.95, 1.15],
+          ["F", 0.72, 5.99, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 584.6, 4287.4, 3.1],
+      ["appleInBloom", 566.6, 4295.4, 4.3],
+      ["fruit", 583.6, 4296.4, 4.5],
+      ["broadleaf", 583.6, 4276.4, 5.2],
+      ["fruit", 589.6, 4281.4, 3.3],
+      ["appleInBloom", 568.6, 4298.4, 4.4],
+      ["appleInBloom", 571.6, 4296.4, 3.9]
+    ]
+  },
+  "replaces": [[575.4, 4283.4]]
+}
