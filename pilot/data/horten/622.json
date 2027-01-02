@@ -2,41 +2,58 @@
   "id": "HORTEN-622",
   "title": "Bryggeriveien 16, det siste huset i Bryggeriveien",
   "facts": [
-    "Huset er bredt og har lyst tak på flyfotoet fra 1964",
-    "På et fargefoto fra 1960 sees bare kanten av huset, med rødt tak og hvit vegg",
+    "Bredt, hvitt hus i to etasjer. Taket var lagt med rødbrun teglstein, og gikk lenger ut over den ene halvdelen av langsiden",
+    "På fargefotoet fra 1960 sees gavlen mot sør og langsiden mot øst",
     "Veien fikk navnet Bryggeriveien i 1953. Den stoppet her, ved skogen",
     "Målt i flyfotoet er huset omtrent 12,6 x 11,4 m"
   ],
   "sources": [
     "Hortenleksikon, «Bryggeriveien» (https://hortenleksikon.min-sky.org/artikkel/bryggeriveien)",
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
-    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002485: litt av taket",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002534. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
     "Kartverkets adresseregister: dagens adresse"
   ],
   "missing": [
     "Når huset ble bygd",
-    "Vegger, vinduer og høyder. Huset sees bare ovenfra, og resten er antatt etter nabohusene"
+    "Veggene mot nord og vest sees ikke på fargefotoet. Dører og vinduer der er antatt. Høyden er anslått"
   ],
   "basis": "photo",
-  "colours": "Rødt tak og hvit vegg sees i kanten av et fargefoto fra 1960",
+  "colours": "Fargene er fra Widerøes fargefoto",
   "address": "Bryggeriveien 16",
   "property": "126/359",
   "buildings": [
     {
-      "box": [1239.6, 2196.4, 1.352, 12.6, 11.4, 3.5, 6.6],
+      "box": [1239.6, 2196.4, 1.352, 12.6, 11.4, 5, 7.2],
       "shape": "gable",
-      "wall": "#e9e6db",
-      "roof": "#b9877a",
+      "wall": "#eceae0",
+      "roof": "#a9766a",
       "parts": {
-        "plinth": 0.6,
-        "chimneys": [[0.8, -0.3, "brick"]],
-        "boarded": true
+        "plinth": 0.5,
+        "chimneys": [[-0.6, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -6.2,
+            "to": 0.6,
+            "out": 1.5,
+            "high": 4.95,
+            "low": 4.5,
+            "roof": "lean",
+            "features": [
+              ["G", 0.3, 3.1, 2.2, 1.1],
+              ["G", 0.7, 3.1, 2.2, 1.1],
+              ["T", 0.3, 0.9, 1.1, 1.1]
+            ]
+          }
+        ]
       },
       "walls": {
         "l1": [
-          ["G", 0.24, 1.0, 2.2, 1.35],
-          ["F", 0.56, 1.15, 1.15, 1.2],
-          ["F", 0.84, 1.15, 1.15, 1.2]
+          ["T", 0.68, 0.9, 1, 1.1],
+          ["T", 0.68, 3.3, 1, 1.15],
+          ["T", 0.88, 3.3, 1, 1.15]
         ],
         "l-1": [
           ["F", 0.2, 1.15, 1.1, 1.2],
@@ -49,9 +66,10 @@
           ["F", 0.5, 1.9, 1.1, 1.1]
         ],
         "g-1": [
-          ["F", 0.3, 1.15, 1.1, 1.2],
-          ["F", 0.72, 1.15, 1.1, 1.2],
-          ["F", 0.5, 1.9, 1.1, 1.1]
+          ["T", 0.28, 3.3, 1.3, 1.2],
+          ["T", 0.66, 3.3, 1.3, 1.2],
+          ["T", 0.28, 0.9, 1.1, 1.1],
+          ["T", 0.66, 0.9, 1.1, 1.1]
         ]
       }
     }
