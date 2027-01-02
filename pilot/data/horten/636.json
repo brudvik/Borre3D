@@ -37,5 +37,6 @@
   ],
   "garden": {
     "isNew": true
-  }
+  },
+  "replaces": [[1426.8, 2511.9]]
 }

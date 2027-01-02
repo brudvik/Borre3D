@@ -2,12 +2,14 @@
   "id": "KEISEMARK-023",
   "title": "Paul Bentsens gate 31",
   "facts": [
-    "Lang bygning med ett høyt bolig- eller verkstedhus bak, mellom veien og en stor hage. En grusvei går rundt nordenden"
+    "Lang bygning med ett høyt bolig- eller verkstedhus bak, mellom veien og en stor hage. En grusvei går rundt nordenden",
+    "På Widerøes fargefoto fra forsommeren 1960 sto det en stor, rødbrun låve og et gult verksted på tunet her. De var borte i 1964, og dette huset er ikke på fotoet"
   ],
   "sources": [
     "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
     "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
-    "Kartverkets adresseregister: dagens adresse"
+    "Kartverkets adresseregister: dagens adresse",
+    "Widerøe nr. 002563, 1960 (Nasjonalbiblioteket, falt i det fri): tunet før huset kom"
   ],
   "missing": ["Hva det ble brukt til", "Når huset ble bygd", "Vegger, vinduer og farger. De er antatt"],
   "basis": "photo",
@@ -55,5 +57,6 @@
         ]
       }
     }
-  ]
+  ],
+  "replaces": [[845.5, 2825.2]]
 }
