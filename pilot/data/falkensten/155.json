@@ -1,0 +1,84 @@
+{
+  "id": "FALKENSTEN-155",
+  "title": "Gamleveien, det store huset innerst",
+  "facts": ["Stort hus med lyst tak innerst i den lille veien. Det har en bred utbygning mot nord"],
+  "sources": [
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Hvem som bodde der i 1964", "Når huset ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Gamleveien 27",
+  "property": "130/267",
+  "buildings": [
+    {
+      "box": [104.3, 5234, -1.4, 15, 11, 4, 7.6],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#c9c7bf",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-0.3, 0, "white"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.12, 1.2, 0.95, 1.25],
+          ["F", 0.62, 1.2, 0.95, 1.25],
+          ["F", 0.88, 1.2, 0.95, 1.25],
+          ["D", 0.38, 0.4, 0.95, 2.05, "#6a4a35"],
+          ["F", 0.12, 3.9, 0.95, 1.25],
+          ["F", 0.38, 3.9, 0.95, 1.25],
+          ["F", 0.62, 3.9, 0.95, 1.25],
+          ["F", 0.88, 3.9, 0.95, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.12, 1.2, 0.95, 1.25],
+          ["F", 0.62, 1.2, 0.95, 1.25],
+          ["F", 0.12, 3.9, 0.95, 1.25],
+          ["F", 0.38, 3.9, 0.95, 1.25],
+          ["F", 0.62, 3.9, 0.95, 1.25],
+          ["F", 0.88, 3.9, 0.95, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 0.95, 1.25],
+          ["F", 0.7, 1.2, 0.95, 1.25],
+          ["F", 0.3, 3.9, 0.95, 1.25],
+          ["F", 0.7, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 0.95, 1.25],
+          ["F", 0.72, 1.2, 0.95, 1.25],
+          ["F", 0.28, 3.9, 0.95, 1.25],
+          ["F", 0.72, 3.9, 0.95, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [98, 5243.5, 0.17, 7, 6, 2.8, 3.4],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.56, 0.05, 1, 2.05, "#8b8a84"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ]
+}
