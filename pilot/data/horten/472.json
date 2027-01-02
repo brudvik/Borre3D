@@ -1,50 +1,53 @@
 {
   "id": "HORTEN-472",
-  "title": "Hanchegata 4, hus med valmtak i Hanchegata",
-  "facts": ["Hus med valmtak ovenfor Hanchegata, med trapp ned til gata"],
+  "title": "Hanchegata 4, hvitt hus med rødbrunt valmtak",
+  "facts": [
+    "Hvitt hus med rødt valmet tak, slik fargefotoet fra 1960 viser",
+    "Huset ligger ovenfor Hanchegata, med trapp ned til gata"
+  ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002537. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
     "Kartverkets adresseregister: dagens adresse"
   ],
   "missing": [
     "Hvem som bodde i huset",
     "Når huset ble bygd",
-    "Vegger, vinduer og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene"
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått etter fotoet"
   ],
   "basis": "photo",
-  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "colours": "Fargene er fra Widerøes fargefoto",
   "address": "Hanchegata 4",
   "property": "20/174",
   "buildings": [
     {
-      "box": [722.4, 2023.6, 0.42, 10.8, 9.2, 3.8, 6.8],
+      "box": [722.4, 2023.6, 0.42, 10.8, 9.2, 3.9, 6.8],
       "shape": "hip",
-      "wall": "#e4e1d5",
-      "roof": "#a89f94",
+      "wall": "#e9e8e2",
+      "roof": "#9c4f42",
+      "isOld": true,
       "parts": {
-        "chimneys": [[0, -0.1, "brick"]],
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.96,
         "boarded": true,
-        "plinth": 0.6,
         "wallKind": 2
       },
       "walls": {
         "l1": [
-          ["G", 0.2, 1.2, 1.8, 1.35],
-          ["F", 0.62, 1.35, 1.15, 1.25],
-          ["F", 0.86, 1.35, 1.15, 1.25]
+          ["T", 0.28, 1.81, 1.05, 1.35],
+          ["T", 0.72, 1.81, 1.05, 1.35]
         ],
         "l-1": [
-          ["F", 0.2, 1.35, 1.15, 1.25],
-          ["F", 0.8, 1.35, 1.15, 1.25],
-          ["D", 0.5, 0.6, 0.95, 2.05, "#7a5632"]
+          ["T", 0.17, 1.81, 1.05, 1.35],
+          ["T", 0.5, 1.81, 1.05, 1.35],
+          ["T", 0.83, 1.81, 1.05, 1.35],
+          ["D", 0.67, 0.86, 0.95, 2.05]
         ],
-        "g1": [
-          ["F", 0.3, 1.35, 1.15, 1.25],
-          ["F", 0.7, 1.35, 1.15, 1.25]
-        ],
+        "g1": [["T", 0.5, 1.81, 1.05, 1.35]],
         "g-1": [
-          ["F", 0.3, 1.35, 1.15, 1.25],
-          ["F", 0.7, 1.35, 1.15, 1.25]
+          ["T", 0.28, 1.81, 1.05, 1.35],
+          ["T", 0.72, 1.81, 1.05, 1.35]
         ]
       }
     }
