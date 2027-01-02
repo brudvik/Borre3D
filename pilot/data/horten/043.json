@@ -3,30 +3,20 @@
   "title": "Lite hvitt trehus i Løkkegata",
   "facts": [
     "Plass og størrelse er målt i flyfotoet fra 1954",
-    "Utseendet er antatt"
+    "Hvite vegger og rødbrunt tegltak, slik Widerøes fargefoto fra forsommeren 1960 viser"
   ],
   "sources": [
-    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)"
+    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002495, trolig fra mai eller juni: vegger og tak"
   ],
-  "missing": [
-    "Når huset ble revet",
-    "Farge, dører og vinduer"
-  ],
+  "missing": ["Når huset ble revet", "Dører og vinduer er antatt"],
   "basis": "photo",
   "buildings": [
     {
-      "box": [
-        1719,
-        3911,
-        -0.07,
-        11,
-        8.6,
-        3.4,
-        7.2
-      ],
+      "box": [1719, 3911, -0.07, 11, 8.6, 3.4, 7.2],
       "shape": "gable",
-      "wall": "#dcd9ce",
-      "roof": "#74544a"
+      "wall": "#e4e1d6",
+      "roof": "#8a5044"
     }
   ]
 }
