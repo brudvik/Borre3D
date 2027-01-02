@@ -2,68 +2,121 @@
   "id": "KEISEMARK-029",
   "title": "Ollebakken 20",
   "facts": [
-    "Stor villa med tverrfløyer, ytterst på kanten mot sjøen. En nabobygning med flatt tak ligger på vestsida, og innkjørselen kommer opp fra sør"
+    "Stor villa med tverrfløyer, ytterst på kanten mot sjøen. En nabobygning med flatt tak ligger på vestsida, og innkjørselen kommer opp fra sør",
+    "Widerøes fargefoto fra juli 1960 viser husene hvitt med svart tak og hvitt med mørkt tegltak"
   ],
   "sources": [
     "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002415: vegger, vinduer og farger",
     "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
     "Kartverkets adresseregister: dagens adresse"
   ],
-  "missing": ["Hvem som bodde der i 1964", "Når huset ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når huset ble bygd",
+    "Veggene som ikke sees på fargefotoet, er antatt"
+  ],
   "basis": "photo",
-  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "colours": "Fargene er fra Widerøes fargefoto",
   "address": "Ollebakken 20A",
   "property": "129/279",
   "buildings": [
     {
       "box": [1328.5, 4217.5, -0.7, 19, 9.5, 5.4, 9.2],
       "shape": "gable",
-      "wall": "#e0ded6",
-      "roof": "#8a4a3c",
+      "wall": "#e9e8e2",
+      "roof": "#43434a",
       "isOld": true,
       "parts": {
-        "plinth": 0.5,
+        "plinth": 1.0,
         "chimneys": [
           [-3, 0, "brick"],
           [4, 0, "brick"]
         ],
         "boarded": true,
-        "wallKind": 2
+        "wallKind": 2,
+        "wings": [
+          {
+            "from": 3.65,
+            "to": 9.65,
+            "out": 0.06,
+            "eave": 5.65,
+            "ridge": 8.75,
+            "shape": "gable",
+            "features": [["T", 0.5, 4.5, 0.95, 1.2]],
+            "back": true
+          }
+        ],
+        "dormers": [
+          {
+            "at": -3.8,
+            "width": 2.0,
+            "sill": 5.7,
+            "eave": 7.05,
+            "ridge": 7.8,
+            "shape": "gable",
+            "features": [["T", 0.5, 5.82, 1.3, 1.0]],
+            "back": true
+          },
+          {
+            "at": -1.52,
+            "width": 2.0,
+            "sill": 5.7,
+            "eave": 7.05,
+            "ridge": 7.8,
+            "shape": "gable",
+            "features": [["T", 0.5, 5.82, 1.3, 1.0]],
+            "back": true
+          },
+          {
+            "at": 0.76,
+            "width": 2.0,
+            "sill": 5.7,
+            "eave": 7.05,
+            "ridge": 7.8,
+            "shape": "gable",
+            "features": [["T", 0.5, 5.82, 1.3, 1.0]],
+            "back": true
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -2.0,
+            "to": 2.0,
+            "out": 2.0,
+            "high": 3.75,
+            "low": 3.2,
+            "roof": "gable",
+            "features": [["T", 0.5, 1.8, 1.1, 1.3]],
+            "back": true
+          }
+        ]
       },
       "walls": {
         "l1": [
-          ["F", 0.1, 1.2, 1.1, 1.35],
-          ["F", 0.3, 1.2, 1.1, 1.35],
-          ["F", 0.5, 1.2, 1.1, 1.35],
-          ["F", 0.9, 1.2, 1.1, 1.35],
-          ["D", 0.7, 0.4, 0.95, 2.05, "#6a4a35"],
-          ["F", 0.1, 3.9, 0.95, 1.25],
-          ["F", 0.3, 3.9, 0.95, 1.25],
-          ["F", 0.5, 3.9, 0.95, 1.25],
-          ["F", 0.7, 3.9, 0.95, 1.25],
-          ["F", 0.9, 3.9, 0.95, 1.25]
+          ["T", 0.1, 1.85, 1.05, 1.35],
+          ["T", 0.3, 1.85, 1.05, 1.35],
+          ["T", 0.5, 1.85, 1.05, 1.35],
+          ["T", 0.7, 1.85, 1.05, 1.35],
+          ["T", 0.9, 1.85, 1.05, 1.35],
+          ["D", 0.6, 0.9, 0.95, 2.05]
         ],
         "l-1": [
-          ["F", 0.1, 1.2, 1.1, 1.35],
-          ["F", 0.5, 1.2, 1.1, 1.35],
-          ["F", 0.9, 1.2, 1.1, 1.35],
-          ["F", 0.1, 3.9, 0.95, 1.25],
-          ["F", 0.3, 3.9, 0.95, 1.25],
-          ["F", 0.5, 3.9, 0.95, 1.25],
-          ["F", 0.7, 3.9, 0.95, 1.25],
-          ["F", 0.9, 3.9, 0.95, 1.25]
+          ["T", 0.08, 1.85, 1.05, 1.35],
+          ["T", 0.25, 1.85, 1.05, 1.35],
+          ["T", 0.75, 1.85, 1.05, 1.35],
+          ["T", 0.92, 1.85, 1.05, 1.35]
         ],
         "g1": [
-          ["F", 0.3, 1.2, 1.1, 1.35],
-          ["F", 0.7, 1.2, 1.1, 1.35],
-          ["F", 0.3, 3.9, 0.95, 1.25],
-          ["F", 0.7, 3.9, 0.95, 1.25]
+          ["T", 0.5, 1.85, 1.05, 1.35],
+          ["T", 0.5, 4.85, 0.95, 1.15]
         ],
         "g-1": [
-          ["F", 0.28, 1.2, 1.1, 1.35],
-          ["F", 0.72, 1.2, 1.1, 1.35],
-          ["F", 0.28, 3.9, 0.95, 1.25],
-          ["F", 0.72, 3.9, 0.95, 1.25]
+          ["T", 0.28, 1.85, 1.05, 1.35],
+          ["T", 0.72, 1.85, 1.05, 1.35],
+          ["T", 0.28, 4.85, 0.95, 1.15],
+          ["T", 0.72, 4.85, 0.95, 1.15]
         ]
       }
     },
@@ -112,49 +165,45 @@
     {
       "box": [1311.5, 4228.5, 0.86, 19.5, 8.5, 5.4, 7.6],
       "shape": "gable",
-      "wall": "#d2d0c8",
-      "roof": "#6f6a66",
+      "wall": "#e9e8e2",
+      "roof": "#54464a",
       "isOld": true,
       "parts": {
-        "plinth": 0.5,
+        "plinth": 1.1,
         "chimneys": [],
         "boarded": true,
         "wallKind": 2
       },
       "walls": {
         "l1": [
-          ["F", 0.1, 1.2, 0.95, 1.25],
-          ["F", 0.3, 1.2, 0.95, 1.25],
-          ["F", 0.5, 1.2, 0.95, 1.25],
-          ["F", 0.7, 1.2, 0.95, 1.25],
-          ["D", 0.9, 0.4, 0.95, 2.05, "#8a5a3a"],
-          ["F", 0.1, 3.9, 0.95, 1.25],
-          ["F", 0.3, 3.9, 0.95, 1.25],
-          ["F", 0.5, 3.9, 0.95, 1.25],
-          ["F", 0.7, 3.9, 0.95, 1.25],
-          ["F", 0.9, 3.9, 0.95, 1.25]
+          ["T", 0.1, 1.95, 1.05, 1.35],
+          ["T", 0.3, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.7, 1.95, 1.05, 1.35],
+          ["T", 0.9, 1.95, 1.05, 1.35],
+          ["T", 0.1, 4.0, 1.05, 1.35],
+          ["T", 0.3, 4.0, 1.05, 1.35],
+          ["T", 0.5, 4.0, 1.05, 1.35],
+          ["T", 0.7, 4.0, 1.05, 1.35],
+          ["T", 0.9, 4.0, 1.05, 1.35],
+          ["D", 0.6, 1.0, 0.95, 2.05]
         ],
         "l-1": [
-          ["F", 0.1, 1.2, 0.95, 1.25],
-          ["F", 0.5, 1.2, 0.95, 1.25],
-          ["F", 0.9, 1.2, 0.95, 1.25],
-          ["F", 0.1, 3.9, 0.95, 1.25],
-          ["F", 0.3, 3.9, 0.95, 1.25],
-          ["F", 0.5, 3.9, 0.95, 1.25],
-          ["F", 0.7, 3.9, 0.95, 1.25],
-          ["F", 0.9, 3.9, 0.95, 1.25]
+          ["T", 0.1, 1.95, 1.05, 1.35],
+          ["T", 0.3, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.7, 1.95, 1.05, 1.35],
+          ["T", 0.9, 1.95, 1.05, 1.35]
         ],
         "g1": [
-          ["F", 0.3, 1.2, 0.95, 1.25],
-          ["F", 0.7, 1.2, 0.95, 1.25],
-          ["F", 0.3, 3.9, 0.95, 1.25],
-          ["F", 0.7, 3.9, 0.95, 1.25]
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.5, 4.1, 1.05, 1.35]
         ],
         "g-1": [
-          ["F", 0.28, 1.2, 0.95, 1.25],
-          ["F", 0.72, 1.2, 0.95, 1.25],
-          ["F", 0.28, 3.9, 0.95, 1.25],
-          ["F", 0.72, 3.9, 0.95, 1.25]
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.1, 1.05, 1.35],
+          ["T", 0.72, 4.1, 1.05, 1.35]
         ]
       }
     }
