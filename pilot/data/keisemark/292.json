@@ -1,0 +1,84 @@
+{
+  "id": "KEISEMARK-292",
+  "title": "Kiellands gate 5C, hvitt hus",
+  "facts": [
+    "Hvitt hus med skifergrått saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees utbygg",
+    "Målt i flyfotoet fra 1964 er huset omtrent 11,0 x 8,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002395: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Kiellands gate 5C",
+  "property": "130/202",
+  "buildings": [
+    {
+      "box": [342.1, 4862.4, 2.344, 11.0, 8.0, 3.6, 6.6],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#6f7a86",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.82,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -1.5,
+            "to": 1.5,
+            "out": 1.5,
+            "high": 3.55,
+            "low": 3.0,
+            "roof": "lean",
+            "features": [["T", 0.5, 1.62, 1.1, 1.3]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.67, 1.05, 1.35],
+          ["T", 0.72, 1.67, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.67, 1.05, 1.35],
+          ["T", 0.5, 1.67, 1.05, 1.35],
+          ["T", 0.83, 1.67, 1.05, 1.35],
+          ["D", 0.67, 0.72, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.67, 1.05, 1.35],
+          ["T", 0.72, 1.67, 1.05, 1.35],
+          ["T", 0.5, 4.1, 0.95, 1.15]
+        ],
+        "g-1": [["T", 0.5, 4.1, 0.95, 1.15]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 332.4, 4870.7, 4.5],
+      ["appleInBloom", 353.4, 4862.7, 3.9],
+      ["appleInBloom", 352.4, 4870.7, 4.0]
+    ],
+    "bushes": [
+      ["bush", 347.4, 4875.7, 1.3],
+      ["bush", 348.4, 4852.7, 1.5],
+      ["bush", 343.4, 4870.7, 1.4],
+      ["bush", 356.4, 4860.7, 1.7]
+    ]
+  }
+}
