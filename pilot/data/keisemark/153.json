@@ -1,0 +1,124 @@
+{
+  "id": "KEISEMARK-153",
+  "title": "Billes gate 6, hvitt hus",
+  "facts": [
+    "To etasjes hvitt hus med brunt saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees takopplett, glassveranda og utbygg",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,0 x 9,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002396: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Hekken mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Billes gate 6",
+  "property": "130/160",
+  "buildings": [
+    {
+      "box": [604.3, 4730.9, -0.571, 10.0, 9.0, 4.2, 8.0],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.09,
+        "dormers": [
+          {
+            "at": 0.0,
+            "width": 4.0,
+            "sill": 4.5,
+            "eave": 5.85,
+            "ridge": 6.15,
+            "shape": "lean",
+            "features": [["T", 0.5, 4.62, 1.3, 1.0]],
+            "back": true
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": 0.8,
+            "to": 4.2,
+            "out": 2.0,
+            "high": 3.84,
+            "low": 3.29,
+            "roof": "hip",
+            "features": [["T", 0.5, 1.89, 1.1, 1.3]],
+            "back": true
+          },
+          {
+            "face": "g",
+            "from": -3.75,
+            "to": -0.75,
+            "out": 2.4,
+            "high": 3.84,
+            "low": 3.29,
+            "roof": "hip",
+            "features": [["V", 0.5, 1.89, 2.6, 1.3]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.94, 1.05, 1.35],
+          ["T", 0.83, 1.94, 1.05, 1.35],
+          ["T", 0.17, 2.8, 1.05, 1.35],
+          ["T", 0.83, 2.8, 1.05, 1.35],
+          ["D", 0.5, 0.99, 0.95, 2.05]
+        ],
+        "l-1": [["T", 0.5, 1.94, 1.05, 1.35]],
+        "g1": [
+          ["T", 0.5, 1.94, 1.05, 1.35],
+          ["T", 0.5, 3.5, 1.05, 1.35]
+        ],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [603.8, 4713.1],
+          [599.4, 4716.3]
+        ],
+        1.1,
+        0.7
+      ],
+      [
+        [
+          [597.7, 4717.4],
+          [587.6, 4724.7]
+        ],
+        1.1,
+        0.7
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 596.6, 4737.2, 4.1],
+      ["broadleaf", 613.6, 4738.2, 5.3],
+      ["appleInBloom", 616.6, 4746.2, 3.4],
+      ["fruit", 612.6, 4746.2, 4.1]
+    ],
+    "bushes": [
+      ["bush", 605.6, 4744.2, 1.6],
+      ["bush", 612.6, 4719.2, 1.1],
+      ["bush", 613.6, 4733.2, 1.2]
+    ]
+  },
+  "replaces": [[604.9, 4730.6]]
+}
