@@ -1,0 +1,89 @@
+{
+  "id": "KEISEMARK-999",
+  "title": "Transformatortårnet ved Lillås skole",
+  "facts": [
+    "Høyt, firkantet tårn av tegl med valmet tak, og en lavere del med rødt tak mot sør. Høyt oppe på østveggen går ledningene inn gjennom tre hvite isolatorer",
+    "På bildene fra 1960 står en rekke gittermaster sør for tårnet",
+    "Tårnet er borte i dag"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe (Nasjonalbiblioteket, falt i det fri), nr. 002412, 002427, 002444 og 002459. Katalogen sier 19. juli 1960, men frukttrærne blomstrer og Lillås skole er under bygging, så bildene er fra slutten av mai eller juni: vegger, vinduer og farger",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse og tak"
+  ],
+  "missing": [
+    "Hvem som eide tårnet, og når det ble bygd og revet",
+    "Om gittermastene fra 1960 fremdeles sto i 1964. De sees ikke sikkert på flyfotoet, og er ikke tegnet",
+    "Sidene mot sør og vest. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [521.7, 4339.2, -0.3, 10, 5.4, 12.6, 15.5],
+      "shape": "hip",
+      "wall": "#c0967e",
+      "roof": "#6b5a55",
+      "isBare": true,
+      "parts": {
+        "plinth": 0.2,
+        "boarded": false,
+        "wallKind": 6,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [
+          ["O", 0.2, 1, 0.95, 1.5],
+          ["O", 0.2, 5, 0.95, 1.5],
+          ["O", 0.2, 9.3, 0.95, 1.5],
+          ["O", 0.5, 1, 0.95, 1.5],
+          ["O", 0.5, 5, 0.95, 1.5],
+          ["O", 0.5, 9.3, 0.95, 1.5],
+          ["O", 0.8, 1, 0.95, 1.5],
+          ["O", 0.8, 5, 0.95, 1.5],
+          ["O", 0.8, 9.3, 0.95, 1.5]
+        ],
+        "g1": [
+          ["G2", 0.5, 0.1, 1, 2.4],
+          ["X", 0.22, 10.4, 0.5, 0.5, "#e9e7df"],
+          ["X", 0.5, 10.4, 0.5, 0.5, "#e9e7df"],
+          ["X", 0.78, 10.4, 0.5, 0.5, "#e9e7df"]
+        ],
+        "g-1": [["O", 0.5, 9.3, 0.9, 1.4]]
+      }
+    },
+    {
+      "box": [519.927, 4333.468, 1.271, 6.8, 10, 5.8, 8.6],
+      "shape": "gable",
+      "wall": "#c0967e",
+      "roof": "#b0614a",
+      "isBare": true,
+      "parts": {
+        "plinth": 0.2,
+        "boarded": false,
+        "plainGables": true,
+        "wallKind": 6,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.1, 2, 3.1, "#4d6a48"],
+          ["D", 0.68, 0.1, 1, 2.2, "#3b3836"]
+        ],
+        "l-1": [["O", 0.5, 2.5, 1, 1.4]],
+        "g1": [],
+        "g-1": [
+          ["O", 0.3, 2.5, 1, 1.4],
+          ["O", 0.7, 2.5, 1, 1.4]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "cars": [
+      [517.6, 4328.2, "van", "#d9d6cb", -12],
+      [513.2, 4324, "van", "#d3cfc2", -10]
+    ]
+  },
+  "replaces": [[520, 4335]]
+}
