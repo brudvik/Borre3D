@@ -8,16 +8,19 @@
 import { scene } from './stage.js';
 
 /** A thing is left out when it is farther away than this many times its own radius: some pixels on the screen. */
-export const TIMES_ITS_SIZE = 380;
+export const TIMES_ITS_SIZE = 300;
 
 /** Things larger than this, in metres from the middle, are drawn however small they look. */
 export const LARGE = 60;
+
+/** By day, window glass is left out when it is farther away than this, in metres: a pane is less than a pixel wide. */
+const GLASS_SIGHT = 1500;
 
 /** Metres the eyes move before the list is gone through again. */
 const LOOK_STEP = 4;
 
 /** The things that are drawn now. */
-const stillThings = new THREE.Group();
+export const stillThings = new THREE.Group();
 
 scene.add(stillThings);
 
@@ -25,7 +28,7 @@ scene.add(stillThings);
 const allStill = [];
 
 /** Where the eyes were the last time, and how far one could see then. */
-const lastSight = { eyes: null, haze: 0 };
+const lastSight = { eyes: null, haze: 0, isDark: false };
 
 // those who look for something in the scene find everything, and not only what is drawn now
 stillThings.traverse = (visit) => {
@@ -36,6 +39,46 @@ stillThings.traverse = (visit) => {
 /** What shines in the dark is seen from far away. */
 const shines = ({ emissive, blending }) => !!emissive?.getHex() || blending != THREE.NormalBlending;
 
+/** The radius of the shapes that many copies are made of, by their points. */
+const shapeSizes = new WeakMap();
+
+/**
+ * How large the largest copy of a shape is.
+ *
+ * @param {THREE.InstancedMesh} mesh - the copies
+ * @returns {number} its radius in metres
+ */
+export function sizeOfCopies({ geometry, instanceMatrix, count }) {
+  const { position } = geometry.attributes;
+  if (!shapeSizes.has(position)) {
+    const box = new THREE.Box3().setFromBufferAttribute(position);
+    shapeSizes.set(position, box.getSize(new THREE.Vector3()).length() / 2);
+  }
+  const matrix = new THREE.Matrix4();
+  let widest = 0;
+  for (let i = 0; i < count; i++)
+    widest = Math.max(widest, matrix.fromArray(instanceMatrix.array, i * 16).getMaxScaleOnAxis());
+  return shapeSizes.get(position) * widest;
+}
+
+/**
+ * How far away a thing can be seen.
+ *
+ * @param {THREE.Mesh} mesh - the thing
+ * @param {number} radius - of the ball around all of it
+ * @returns {number} metres from the eyes to the middle of it
+ */
+function sightOf(mesh, radius) {
+  const materials = [mesh.material].flat();
+  if (materials.some(shines)) return Infinity;
+  // the crowns of trees are seen together, as a wood
+  if (mesh.isInstancedMesh)
+    return materials.some(({ alphaTest }) => alphaTest)
+      ? Infinity
+      : sizeOfCopies(mesh) * TIMES_ITS_SIZE + radius;
+  return radius < LARGE ? radius * TIMES_ITS_SIZE : Infinity;
+}
+
 /**
  * Hands over a mesh that never moves or turns, and never changes its shape. Whoever made it may still hide it.
  *
@@ -44,18 +87,31 @@ const shines = ({ emissive, blending }) => !!emissive?.getHex() || blending != T
  * @param {THREE.Vector3} [range.middle] - what the distances are measured to, when it is not the middle of the mesh
  * @param {number} [range.nearer] - shown when the eyes are nearer than this, in metres
  * @param {number} [range.farther] - shown when the eyes are not nearer than this, in metres
+ * @param {Object} [range.group] - when it belongs to something that is drawn as one piece from afar: `middle`, and
+ *   `reach`, the metres from there to where the one piece takes over
  * @returns {Object} the thing, for `switchThings`
  */
-export function keepStill(mesh, { middle, nearer = Infinity, farther = 0 } = {}) {
+export function keepStill(mesh, { middle, nearer = Infinity, farther = 0, group } = {}) {
   mesh.updateMatrix();
   mesh.matrixWorld.copy(mesh.matrix);
   mesh.matrixAutoUpdate = false;
   mesh.geometry.userData.isFixed = true;
   if (!mesh.geometry.boundingSphere) mesh.geometry.computeBoundingSphere();
   const ball = mesh.geometry.boundingSphere.clone().applyMatrix4(mesh.matrix);
-  const isSmall = !mesh.isInstancedMesh && ball.radius < LARGE && ![mesh.material].flat().some(shines);
-  const sight = isSmall ? ball.radius * TIMES_ITS_SIZE : Infinity;
-  const thing = { mesh, ball, middle: middle ?? ball.center, nearer, farther, sight, isOff: false };
+  const sight = sightOf(mesh, ball.radius);
+  const isGlass = [mesh.material].flat().every(({ userData }) => userData.isGlass);
+  const sightByDay = isGlass ? Math.min(sight, GLASS_SIGHT + ball.radius) : sight;
+  const thing = {
+    mesh,
+    ball,
+    middle: middle ?? ball.center,
+    nearer,
+    farther,
+    group,
+    sight,
+    sightByDay,
+    isOff: false,
+  };
   allStill.push(thing);
   scene.remove(mesh);
   mesh.parent = stillThings;
@@ -80,17 +136,19 @@ export function switchThings(things, isOn) {
  *
  * @param {THREE.Vector3} eyes - where the camera is
  * @param {number} haze - metres to where the haze hides everything
+ * @param {boolean} isDark - true when lamps are lit behind the windows
  */
-export function showStillThings(eyes, haze) {
-  if (lastSight.eyes?.distanceTo(eyes) < LOOK_STEP && Math.abs(lastSight.haze - haze) < 100) return;
-  Object.assign(lastSight, { eyes: eyes.clone(), haze });
+export function showStillThings(eyes, haze, isDark) {
+  const isSame = lastSight.isDark == isDark && Math.abs(lastSight.haze - haze) < 100;
+  if (isSame && lastSight.eyes?.distanceTo(eyes) < LOOK_STEP) return;
+  Object.assign(lastSight, { eyes: eyes.clone(), haze, isDark });
   const seen = [];
-  for (const { mesh, ball, middle, nearer, farther, sight, isOff } of allStill) {
-    if (isOff) continue;
+  for (const { mesh, ball, middle, nearer, farther, group, sight, sightByDay, isOff } of allStill) {
+    if (isOff || (group && group.middle.distanceTo(eyes) >= group.reach)) continue;
     const away = middle.distanceTo(eyes);
     if (away >= nearer || away < farther) continue;
     const toBall = middle == ball.center ? away : ball.center.distanceTo(eyes);
-    if (toBall < sight && toBall < haze + ball.radius) seen.push(mesh);
+    if (toBall < (isDark ? sight : sightByDay) && toBall < haze + ball.radius) seen.push(mesh);
   }
   stillThings.children = seen;
 }

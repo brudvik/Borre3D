@@ -1,6 +1,7 @@
 /**
  * @file Divides a terrain mesh into blocks, so that the ground behind the visitor is not drawn. Far away, a block is
- * drawn with every second or every fourth point of the grid. All blocks share the same points.
+ * drawn with every second or every fourth point of the grid, and farther still the whole grid is drawn in one piece. All
+ * blocks share the same points.
  */
 import { addMesh } from '../core/meshes.js';
 import { keepStill } from '../core/still-things.js';
@@ -10,6 +11,9 @@ const BLOCK = 128;
 
 /** Grids with more metres than this between the points are only drawn far away, and have no simpler blocks. */
 const COARSE_GRID = 5;
+
+/** Metres from the middle of a grid to where it is drawn in one piece. */
+const ONE_PIECE = 1800;
 
 /** Ground that is lowered at least this much, in metres, lies hidden below finer ground. */
 const HIDDEN_BELOW = 4;
@@ -111,15 +115,21 @@ function ballAroundBlock(at, [west, north, east, south], across) {
 export function layBlocks({ nx, ny, d }, points, material, lowered) {
   const isHidden = Uint8Array.from(lowered, (depth) => (depth >= HIDDEN_BELOW ? 1 : 0));
   const [indices, blocks] = [[], []];
+  const all = [0, 0, nx - 1, ny - 1];
+  const { center: middle, radius } = ballAroundBlock(points.attributes.position.array, all, nx);
+  const isMany = d <= COARSE_GRID && Math.max(nx, ny) > BLOCK + 1;
+  const group = isMany ? { middle, reach: ONE_PIECE + radius } : undefined;
+  const addBlock = (edges, step, range) => {
+    const start = indices.length;
+    layTriangles(indices, edges, step, nx, isHidden);
+    if (indices.length > start) blocks.push({ edges, range, start, count: indices.length - start });
+  };
   for (let j = 0; j < ny - 1; j += BLOCK)
     for (let i = 0; i < nx - 1; i += BLOCK) {
       const edges = [i, j, Math.min(i + BLOCK, nx - 1), Math.min(j + BLOCK, ny - 1)];
-      for (const { step, ...range } of detailSteps(d)) {
-        const start = indices.length;
-        layTriangles(indices, edges, step, nx, isHidden);
-        if (indices.length > start) blocks.push({ edges, range, start, count: indices.length - start });
-      }
+      for (const { step, ...range } of detailSteps(d)) addBlock(edges, step, { ...range, group });
     }
+  if (group) addBlock(all, 4, { middle, farther: group.reach });
   const index = new THREE.BufferAttribute(new Uint32Array(indices), 1);
   for (const { edges, range, start, count } of blocks) {
     const shape = new THREE.BufferGeometry();

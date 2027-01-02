@@ -9,6 +9,9 @@ import { TREE_TYPES } from './tree-types.js';
 /** Stem of a tree far away, one unit high like the crown. */
 export const DISTANT_STEM = new THREE.CylinderGeometry(0.012, 0.024, 0.5, 5).translate(0, 0.25, 0);
 
+/** Stems are left out when they are farther away than this, in metres: then they are less than a pixel wide. */
+const STEM_SIGHT = 1300;
+
 /** Which simple model a kind of tree is drawn as. */
 const modelOf = (kind) => (kind == 'spruce' || kind == 'conifer' ? 'spruce' : 'broadleaf');
 
@@ -55,7 +58,8 @@ export function plantSimpleTrees(simpleTrees, trees, { wider = 1, ...options } =
       crowns.setColorAt(i, treeTint.setRGB(f * 1.02, f, f * 0.95).multiply(tone));
     });
     for (const mesh of [crowns, stems]) {
-      const spread = addInSquares(mesh, mesh == crowns ? options : { ...options, castsFar: false });
+      const nearer = Math.min(options.nearer ?? Infinity, STEM_SIGHT);
+      const spread = addInSquares(mesh, mesh == crowns ? options : { ...options, nearer, castsFar: false });
       squares.push(...spread.squares);
       spread.spots.forEach((spot, i) => spots[members[i]].push(spot));
     }

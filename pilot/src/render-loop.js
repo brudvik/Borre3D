@@ -156,7 +156,7 @@ export function renderFrame(now) {
   updateLife(dt);
   leaveOutSmallThings(camera.position, scene.fog.far);
   aimSun();
-  showStillThings(camera.position, scene.fog.far);
+  showStillThings(camera.position, scene.fog.far, sharedUniforms.daylight.value < 0.9);
   updateStones(camera.position);
   sharedUniforms.uCamera.value.copy(camera.position);
   if (!reducedMotion) {

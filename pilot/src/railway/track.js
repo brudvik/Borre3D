@@ -5,7 +5,7 @@ import { vec3 } from '../core/helpers.js';
 import { canvasTexture, paint, standardMaterial } from '../core/materials.js';
 import { addBox } from '../core/meshes.js';
 import { random, randomBetween } from '../core/random.js';
-import { scene } from '../core/stage.js';
+import { keepStill } from '../core/still-things.js';
 import { RAILWAY } from './alignment.js';
 import { RAVEIEN_CROSSING } from './crossings.js';
 import { sweepAlongTrack } from './sweep.js';
@@ -102,6 +102,9 @@ export function laySleepers(dummy, track) {
 /** Metres of track in one piece of sleepers. */
 const SLEEPER_PIECE = 204;
 
+/** Farther away than this, in metres, one sees the rails and the ballast, but not each sleeper. */
+const SLEEPER_SIGHT = 900;
+
 /**
  * Lays one piece of sleepers.
  *
@@ -127,7 +130,7 @@ function laySleeperPiece(dummy, track, a, b) {
   // three.js measures the first sleeper only, so the sphere around the whole piece is given here
   instances.geometry.boundingSphere = new THREE.Sphere(vec3(0, 0, 0), SLEEPER_PIECE / 2 + 4);
   instances.position.set(middleX, middleZ, -middleY);
-  scene.add(instances);
+  keepStill(instances, { nearer: SLEEPER_SIGHT });
 }
 
 /**
