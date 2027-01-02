@@ -120,7 +120,7 @@ export function buildBenchesAndSign(whitePaint) {
     sz = groundHeight(sx, sy);
   addBox(sx, sy, sz, 0.09, 2.3, 0.09, 0, paint('#4c4a45'));
   for (const [X, Y, Z, r, t] of [
-    [0.5, 0.2, 2.05, 0.4, 'Kirkebakken'],
+    [0.62, 0.262, 2.05, 0.4, 'Kirkebakken'],
     [-0.45, 0.05, 1.65, 0.1, ''],
   ]) {
     addBox(sx + X, sy + Y, sz + Z, 1.25, 0.32, 0.05, r, paint('#e0b53a'));
