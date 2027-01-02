@@ -1,0 +1,104 @@
+{
+  "id": "KEISEMARK-222",
+  "title": "Geddes gate 3, hvitt hus",
+  "facts": [
+    "To etasjes hvitt hus med mørkt halvvalmet tak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 9,2 x 8,8 m",
+    "Ved siden av sto et uthus eller en garasje"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002396: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Geddes gate 3",
+  "property": "130/84",
+  "buildings": [
+    {
+      "box": [613.6, 4768.2, -0.432, 9.2, 8.8, 4.0, 8.0],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#54464a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.0,
+        "halfHip": 0.35,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.85, 1.05, 1.35],
+          ["T", 0.72, 1.85, 1.05, 1.35],
+          ["T", 0.28, 2.6, 1.05, 1.35],
+          ["T", 0.72, 2.6, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.85, 1.05, 1.35],
+          ["T", 0.83, 1.85, 1.05, 1.35],
+          ["D", 0.5, 0.9, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.5, 1.85, 1.05, 1.35],
+          ["T", 0.5, 3.35, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.85, 1.05, 1.35],
+          ["T", 0.72, 1.85, 1.05, 1.35],
+          ["T", 0.28, 3.35, 1.05, 1.35],
+          ["T", 0.72, 3.35, 1.05, 1.35],
+          ["T", 0.28, 4.53, 0.95, 1.15],
+          ["T", 0.72, 4.53, 0.95, 1.15]
+        ]
+      }
+    },
+    {
+      "box": [620.6, 4765.5, 1.171, 8.6, 4.3, 3.2, 5.21],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#8b8c88",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.05, 2.3, 2.0],
+          ["T", 0.75, 1.0, 0.9, 0.8]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 607.9, 4777.5, 4.3],
+      ["fruit", 613.9, 4776.5, 3.8],
+      ["broadleaf", 621.9, 4772.5, 5.2],
+      ["fruit", 611.9, 4779.5, 4.0],
+      ["appleInBloom", 626.9, 4770.5, 3.5],
+      ["appleInBloom", 605.9, 4783.5, 3.9]
+    ],
+    "bushes": [["bush", 605.9, 4774.5, 1.2]]
+  },
+  "replaces": [
+    [613.4, 4767.4],
+    [620.6, 4765.5]
+  ]
+}
