@@ -1,0 +1,92 @@
+{
+  "id": "HORTEN-850",
+  "title": "Eikveien 52B, hus",
+  "facts": [
+    "Huset sees ovenfra i flyfotoet fra 1964, med grått valmet tak",
+    "Målt i flyfotoet fra 1964 er huset omtrent 16,2 x 10,2 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Høyden på huset. Den er anslått",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Eikveien 52B",
+  "property": "19/108",
+  "buildings": [
+    {
+      "box": [714.6, 1591.2, 1.256, 16.2, 10.2, 5.6, 9.8],
+      "shape": "hip",
+      "wall": "#e9e8e2",
+      "roof": "#8b8c88",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.85,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1.7, 1.05, 1.35],
+          ["T", 0.38, 1.7, 1.05, 1.35],
+          ["T", 0.62, 1.7, 1.05, 1.35],
+          ["T", 0.88, 1.7, 1.05, 1.35],
+          ["T", 0.12, 4.08, 1.05, 1.35],
+          ["T", 0.38, 4.08, 1.05, 1.35],
+          ["T", 0.62, 4.08, 1.05, 1.35],
+          ["T", 0.88, 4.08, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.12, 1.7, 1.05, 1.35],
+          ["T", 0.38, 1.7, 1.05, 1.35],
+          ["T", 0.62, 1.7, 1.05, 1.35],
+          ["T", 0.88, 1.7, 1.05, 1.35],
+          ["T", 0.12, 4.08, 1.05, 1.35],
+          ["T", 0.38, 4.08, 1.05, 1.35],
+          ["T", 0.62, 4.08, 1.05, 1.35],
+          ["T", 0.88, 4.08, 1.05, 1.35],
+          ["D", 0.5, 0.75, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.7, 1.05, 1.35],
+          ["T", 0.72, 1.7, 1.05, 1.35],
+          ["T", 0.28, 4.08, 1.05, 1.35],
+          ["T", 0.72, 4.08, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.7, 1.05, 1.35],
+          ["T", 0.72, 1.7, 1.05, 1.35],
+          ["T", 0.28, 4.08, 1.05, 1.35],
+          ["T", 0.72, 4.08, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 707.9, 1600.5, 3.5],
+      ["appleInBloom", 714.9, 1611.5, 3.2],
+      ["appleInBloom", 717.9, 1609.5, 3.8],
+      ["appleInBloom", 731.9, 1601.5, 4.3]
+    ],
+    "bushes": [
+      ["bush", 725.9, 1591.5, 1.6],
+      ["bush", 709.9, 1603.5, 1.4],
+      ["bush", 720.9, 1606.5, 1.7]
+    ]
+  },
+  "replaces": [
+    [715.3, 1590.7],
+    [705.1, 1570.8],
+    [736.6, 1596.3]
+  ]
+}
