@@ -1,0 +1,138 @@
+{
+  "id": "HORTEN-1071",
+  "title": "Haakons gate 12, hvitt hus",
+  "facts": [
+    "To etasjes hvitt hus med grønt saltak, slik fargefotoet fra 1960 viser",
+    "På fotoet sees utbygg",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,5 x 9,0 m, og dagens laserhøyder gir et møne 8,2 m over bakken",
+    "Ved siden av sto et uthus eller en garasje"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002564. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og nordøst sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Haakons gate 12",
+  "property": "127/387",
+  "buildings": [
+    {
+      "box": [734.6, 2735.0, 1.032, 10.5, 9.0, 5.76, 8.19],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#6f8575",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.01,
+        "annexes": [
+          {
+            "face": "l",
+            "from": 0.3,
+            "to": 1.8,
+            "out": 1.3,
+            "high": 3.76,
+            "low": 3.21,
+            "roof": "gable",
+            "features": [["T", 0.5, 1.81, 1.1, 1.3]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.86, 1.05, 1.35],
+          ["T", 0.72, 1.86, 1.05, 1.35],
+          ["T", 0.28, 4.23, 1.05, 1.35],
+          ["T", 0.72, 4.23, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.86, 1.05, 1.35],
+          ["T", 0.5, 1.86, 1.05, 1.35],
+          ["T", 0.83, 1.86, 1.05, 1.35],
+          ["T", 0.17, 4.23, 1.05, 1.35],
+          ["T", 0.5, 4.23, 1.05, 1.35],
+          ["T", 0.83, 4.23, 1.05, 1.35],
+          ["D", 0.67, 0.91, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.86, 1.05, 1.35],
+          ["T", 0.72, 1.86, 1.05, 1.35],
+          ["T", 0.28, 4.23, 1.05, 1.35],
+          ["T", 0.72, 4.23, 1.05, 1.35],
+          ["T", 0.28, 5.63, 0.95, 1.15],
+          ["T", 0.72, 5.63, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.86, 1.05, 1.35],
+          ["T", 0.72, 1.86, 1.05, 1.35],
+          ["T", 0.28, 4.23, 1.05, 1.35],
+          ["T", 0.72, 4.23, 1.05, 1.35]
+        ]
+      }
+    },
+    {
+      "box": [750.1, 2734.9, 1.02, 5.5, 5.8, 3.2, 5.8],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#8b8c88",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [["L", 0.5, 0.05, 2.3, 2.0]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [719.4, 2732.2],
+          [724.6, 2740.8]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [726.4, 2743.8],
+          [730.0, 2749.8]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["fruit", 728.9, 2740.3, 4.2],
+      ["appleInBloom", 745.9, 2740.3, 3.7],
+      ["appleInBloom", 729.9, 2744.3, 4.4],
+      ["appleInBloom", 742.9, 2731.3, 4.6],
+      ["broadleaf", 738.9, 2743.3, 4.9],
+      ["fruit", 740.9, 2728.3, 4.6],
+      ["appleInBloom", 733.9, 2746.3, 3.9]
+    ]
+  },
+  "replaces": [
+    [735.3, 2734.6],
+    [750.8, 2735.9]
+  ]
+}
