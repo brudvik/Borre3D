@@ -1,0 +1,103 @@
+{
+  "id": "KEISEMARK-043",
+  "title": "Grunnmurene ved Lilaasveien",
+  "facts": [
+    "Murer til et hus i vinkel, like sør for den nye skolen. På flyfotoet fra mai 1964 er det ingen vegger eller tak over dem",
+    "Det er mest sannsynlig et nytt hus som var under arbeid. Det hvite huset ved siden av har valmet kvist på begge sider, og veien går i sløyfe rundt en trekant foran døra"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Hva som ble bygd her", "Når arbeidet begynte"],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Røyskattstien 11",
+  "property": "132/349",
+  "buildings": [
+    {
+      "box": [421, 4072.3, 0.04, 12.6, 8.8, 3.6, 6.8],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#9a5f4b",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[0.8, 0, "white"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 1.2, 1, 1.3],
+          ["F", 0.83, 1.2, 1, 1.3]
+        ],
+        "l-1": [
+          ["F", 0.17, 1.2, 1, 1.3],
+          ["F", 0.5, 1.2, 1, 1.3],
+          ["D", 0.83, 0.4, 0.95, 2.05, "#5f6b62"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1, 1.3],
+          ["F", 0.7, 1.2, 1, 1.3],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1, 1.3],
+          ["F", 0.72, 1.2, 1, 1.3],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [385.4, 4091.4],
+          [395, 4093.4],
+          [399.4, 4093.8],
+          [398, 4083],
+          [399, 4073.6],
+          [395, 4073],
+          [389.4, 4074.6],
+          [385.4, 4091.4]
+        ],
+        "footing",
+        0.7
+      ],
+      [
+        [
+          [391.4, 4091.6],
+          [390.4, 4086.6],
+          [385.8, 4086]
+        ],
+        "footing",
+        0.7
+      ],
+      [
+        [
+          [390.4, 4086.6],
+          [394.6, 4074]
+        ],
+        "footing",
+        0.7
+      ],
+      [
+        [
+          [392.8, 4079.8],
+          [398, 4081.4]
+        ],
+        "footing",
+        0.7
+      ]
+    ],
+    "site": {
+      "heaps": [
+        [403, 4089, 0.2, 7, 4, 1.3],
+        [383, 4080, 1.2, 6, 3, 0.9]
+      ],
+      "planks": [[402, 4080, 0.3, 4.5, 1.2, 0.7]]
+    }
+  }
+}
