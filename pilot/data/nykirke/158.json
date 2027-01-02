@@ -1,0 +1,58 @@
+{
+  "id": "NYKIRKE-158",
+  "title": "Nytt hus på boligfeltet, nr. 2",
+  "facts": [
+    "Bredt, hvitt hus på sørsiden av den nye veien. Tomta var ikke ferdig, og jorda lå bar bak huset",
+    "Fire nye hus med lyst tak lå på rekke i 1964. Veien var grusset og helt ny, og på åkeren ved siden av sees sporene etter gravemaskiner"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når huset ble bygd. Det sto ikke der i 1955",
+    "Vegger, vinduer og farger. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Stubbveien 4",
+  "property": "73/39",
+  "buildings": [
+    {
+      "box": [-4071.5, 4622.5, -1.05, 14, 11.2, 3.3, 5.6],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#c9c7bf",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.8,
+        "chimneys": [[0, 0, "brick"]],
+        "plinthColour": "#b9b5aa",
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.12, 1.2, 1.5, 1.2],
+          ["F", 0.38, 1.2, 1.5, 1.2],
+          ["F", 0.88, 1.2, 1.5, 1.2],
+          ["D", 0.62, 0.4, 0.95, 2.05, "#5f6b62"]
+        ],
+        "l-1": [
+          ["F", 0.12, 1.2, 1.5, 1.2],
+          ["F", 0.62, 1.2, 1.5, 1.2]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.5, 1.2],
+          ["F", 0.7, 1.2, 1.5, 1.2]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1.5, 1.2],
+          ["F", 0.72, 1.2, 1.5, 1.2]
+        ]
+      }
+    }
+  ]
+}
