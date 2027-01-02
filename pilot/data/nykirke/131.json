@@ -140,7 +140,7 @@
   ],
   "garden": {
     "trees": [
-      ["broadleaf", -3345, 5668, 17],
+      ["broadleaf", -3344.0, 5669.5, 17],
       ["broadleaf", -3397, 5700, 11],
       ["broadleaf", -3391, 5705, 9],
       ["broadleaf", -3350, 5688, 9]
