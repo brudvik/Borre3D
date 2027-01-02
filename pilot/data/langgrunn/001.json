@@ -8,7 +8,9 @@
     "I fritidsrommet var det bordtennis og dart. I desember 1963 skrev Gjengangeren om en storsal og en kantine med små bord",
     "404 gutter gikk på de 16 kursene i 1963. De lærte om dekk, maskin og bysse før de dro til sjøs første gang",
     "Staten overtok området fra Marinen i 1962. På bildene fra 1947 står bygget her, men uten den store hvite hallen bak",
-    "I april 1963 var veggene lyse helt ned. I 1966 var de okergule med hvit grunnmur"
+    "I april 1963 var veggene lyse helt ned. I 1966 var de okergule med hvit grunnmur",
+    "Før skolen kom, hadde Marinens artilleriinspeksjon undervisning her. Et høyt skilt ved veien viste da vei til «Batteri dekk», «Søndre–Nordre batteri» og elevverkstedet. Skiltet er ikke tegnet, for Marinen flyttet ut i 1962",
+    "Et hvitt gjerde med brede bord sto langs veien. Flyfotoet fra 1964 viser kanten det sto i"
   ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, takform, skygger og vei",
@@ -16,12 +18,14 @@
     "Gjengangeren 17. april og 20. desember 1963: rommene, disken og antall elever",
     "Skråfoto i farger fra Widerøe, juli 1966, nr. 166215 og 166216 (Nasjonalbiblioteket, falt i det fri): østgavlen, arkene, hallen og fargene",
     "Skråfoto fra Widerøe, 1947 (Nasjonalbiblioteket, falt i det fri): bygget før skolen kom",
-    "Borreminne 2005, s. 37–42: Egil Bexrud, «MAZA», med tysk kart over anlegget og nøkkel til det (borreminne.com/article/287)"
+    "Borreminne 2005, s. 37–42: Egil Bexrud, «MAZA», med tysk kart over anlegget og nøkkel til det (borreminne.com/article/287)",
+    "Fotografi fra tida som Marinens artilleriinspeksjon, uten år (Marinemuseet), gjengitt av «Horten før og nå»: gjerdet, skiltet, vinduene og døra til venstre"
   ],
   "missing": [
     "Veggen mot nord og vestgavlen er antatt",
     "Når bygget ble malt okergult",
-    "Hvordan rommene lå, og hva hallen ble brukt til i 1964. Hallen var lagt inn som mulig gymsal"
+    "Hvordan rommene lå, og hva hallen ble brukt til i 1964. Hallen var lagt inn som mulig gymsal",
+    "Om det hvite gjerdet fortsatt sto der i mai 1964. Det er antatt"
   ],
   "basis": "photo",
   "colours": "Lyse vegger, sidene uten kjent farge i 1964. Rødbrun takstein og hvit hall med grå plater på taket, etter fargebildene fra 1966",
@@ -203,6 +207,32 @@
     [987.1, 1014.2]
   ],
   "garden": {
-    "goals": [[910.6, 1076.8, 0]]
+    "goals": [[910.6, 1076.8, 0]],
+    "fences": [
+      [
+        [
+          [966, 984.3],
+          [979.5, 984.3]
+        ],
+        "rail",
+        0.85
+      ],
+      [
+        [
+          [988.5, 984.3],
+          [1009.5, 984.3]
+        ],
+        "rail",
+        0.85
+      ],
+      [
+        [
+          [1017, 984.3],
+          [1036.8, 984.3]
+        ],
+        "rail",
+        0.85
+      ]
+    ]
   }
 }
