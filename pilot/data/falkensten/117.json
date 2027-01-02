@@ -2,14 +2,20 @@
   "id": "FALKENSTEN-117",
   "title": "Kjølhalskogen, huset over idrettsplassen",
   "facts": [
-    "Hvitt hus med lyst tak på et lite platå over idrettsplassen. En bueformet mur holder plassen foran"
+    "Hvitt hus med lyst tak på et lite platå over idrettsplassen. En bueformet mur holder plassen foran",
+    "Nedenfor huset lå en liten fotballøkke på omtrent 50 meter. Gresset foran målet i nord var slitt bort"
   ],
   "sources": [
     "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
     "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
     "Kartverkets adresseregister: dagens adresse"
   ],
-  "missing": ["Hvem som bodde der i 1964", "Når huset ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når huset ble bygd",
+    "Vegger, vinduer og farger. De er antatt",
+    "Hvordan målene på løkka så ut. De er antatt, og det i sør ligger i skygge på flyfotoet"
+  ],
   "basis": "photo",
   "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
   "address": "Kjølhalstien 2E",
@@ -49,5 +55,11 @@
         ]
       }
     }
-  ]
+  ],
+  "garden": {
+    "goals": [
+      [157.5, 5632, 3.14, 5],
+      [163, 5583, 0, 5]
+    ]
+  }
 }
