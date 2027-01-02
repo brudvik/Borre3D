@@ -3,10 +3,12 @@
   "title": "Wistings vei 21",
   "facts": [
     "Strøket ble kalt Bikjenmyra. Flere borettslag bygde firemannsboliger og tomannsboliger her i 1952 og 1953, og marineverftet hadde tillatelse til å bygge på samme sted",
-    "De fem husene på vestsida er like, med fire piper på taket"
+    "De fem husene på vestsida er like, med fire piper på taket",
+    "Widerøes fargefoto fra juli 1960 viser huset hvitt med oransje tegltak"
   ],
   "sources": [
     "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002582: vegger, vinduer og farger",
     "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
     "Gjengangeren, 8. mars 1952: https://www.nb.no/items/URN:NBN:no-nb_digavis_gjengangeren_null_null_19520308_102_58_1",
     "Gjengangeren, 15. mars 1952: https://www.nb.no/items/URN:NBN:no-nb_digavis_gjengangeren_null_null_19520315_102_64_1",
@@ -16,20 +18,20 @@
   "missing": [
     "Hvilket borettslag huset hørte til",
     "Hvem som bodde der i 1964",
-    "Vegger, vinduer og farger. De er antatt"
+    "Veggene mot nordvest og nordøst sees ikke på fargefotoet. Dører og vinduer der er antatt"
   ],
   "basis": "photo",
-  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "colours": "Fargene er fra Widerøes fargefoto",
   "address": "Wistings vei 21",
   "property": "131/87",
   "buildings": [
     {
       "box": [746.9, 3856.2, -0.48, 17.4, 9.8, 5.7, 8.7],
       "shape": "gable",
-      "wall": "#d8cba6",
-      "roof": "#8f6657",
+      "wall": "#dfe6dc",
+      "roof": "#b0664a",
       "parts": {
-        "plinth": 0.55,
+        "plinth": 1.0,
         "chimneys": [
           [-5.9, 0.4, "brick"],
           [-2.1, -0.4, "brick"],
@@ -42,42 +44,42 @@
       },
       "walls": {
         "l1": [
-          ["F", 0.124, 1.25, 1.4, 1.25],
-          ["F", 0.312, 1.25, 1.4, 1.25],
-          ["F", 0.5, 1.25, 1.4, 1.25],
-          ["F", 0.688, 1.25, 1.4, 1.25],
-          ["F", 0.876, 1.25, 1.4, 1.25],
-          ["F", 0.124, 3.95, 1.4, 1.2],
-          ["F", 0.312, 3.95, 1.4, 1.2],
-          ["F", 0.5, 3.95, 1.4, 1.2],
-          ["F", 0.688, 3.95, 1.4, 1.2],
-          ["F", 0.876, 3.95, 1.4, 1.2]
+          ["F", 0.17, 1.85, 1.35, 1.15],
+          ["F", 0.5, 1.85, 1.35, 1.15],
+          ["F", 0.83, 1.85, 1.35, 1.15],
+          ["F", 0.5, 4.2, 1.35, 1.15],
+          ["A", 0.25, 3.4, 3.0, 1.0],
+          ["D", 0.25, 3.45, 0.85, 2.0],
+          ["A", 0.75, 3.4, 3.0, 1.0],
+          ["D", 0.75, 3.45, 0.85, 2.0]
         ],
         "l-1": [
-          ["F", 0.1, 1.25, 1.25, 1.25],
-          ["F", 0.5, 1.25, 1.25, 1.25],
-          ["F", 0.9, 1.25, 1.25, 1.25],
-          ["D", 0.3, 0.45, 1, 2.05, "#6a4a35"],
-          ["D", 0.7, 0.45, 1, 2.05, "#6a4a35"],
-          ["F", 0.1, 3.95, 1.15, 1.2],
-          ["F", 0.3, 3.95, 1.15, 1.2],
-          ["F", 0.5, 3.95, 1.15, 1.2],
-          ["F", 0.7, 3.95, 1.15, 1.2],
-          ["F", 0.9, 3.95, 1.15, 1.2]
+          ["F", 0.1, 1.85, 1.35, 1.15],
+          ["F", 0.3, 1.85, 1.35, 1.15],
+          ["F", 0.5, 1.85, 1.35, 1.15],
+          ["F", 0.7, 1.85, 1.35, 1.15],
+          ["F", 0.9, 1.85, 1.35, 1.15],
+          ["F", 0.1, 4.2, 1.35, 1.15],
+          ["F", 0.3, 4.2, 1.35, 1.15],
+          ["F", 0.5, 4.2, 1.35, 1.15],
+          ["F", 0.7, 4.2, 1.35, 1.15],
+          ["F", 0.9, 4.2, 1.35, 1.15],
+          ["D", 0.6, 0.9, 0.95, 2.05]
         ],
         "g1": [
-          ["F", 0.3, 1.25, 1.05, 1.2],
-          ["F", 0.7, 1.25, 1.05, 1.2],
-          ["F", 0.3, 3.95, 1.05, 1.2],
-          ["F", 0.7, 3.95, 1.05, 1.2],
-          ["F", 0.5, 6.5, 0.8, 0.8]
+          ["F", 0.28, 1.85, 1.35, 1.15],
+          ["F", 0.72, 1.85, 1.35, 1.15],
+          ["F", 0.28, 4.2, 1.35, 1.15],
+          ["F", 0.72, 4.2, 1.35, 1.15],
+          ["F", 0.5, 6.2, 0.95, 1.15]
         ],
         "g-1": [
-          ["F", 0.3, 1.25, 1.05, 1.2],
-          ["F", 0.7, 1.25, 1.05, 1.2],
-          ["F", 0.3, 3.95, 1.05, 1.2],
-          ["F", 0.7, 3.95, 1.05, 1.2],
-          ["F", 0.5, 6.5, 0.8, 0.8]
+          ["F", 0.28, 1.85, 1.35, 1.15],
+          ["F", 0.72, 1.85, 1.35, 1.15],
+          ["F", 0.28, 4.2, 1.35, 1.15],
+          ["F", 0.72, 4.2, 1.35, 1.15],
+          ["F", 0.28, 5.81, 0.95, 1.15],
+          ["F", 0.72, 5.81, 0.95, 1.15]
         ]
       }
     }
