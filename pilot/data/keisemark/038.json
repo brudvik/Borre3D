@@ -3,23 +3,25 @@
   "title": "Bankløkka",
   "facts": [
     "Fotballbane med oppmerking og to mål, på den flate løkka mellom Ollebakken og sjøen. Flyfotoet viser både midtsirkel og straffefelt",
-    "Sør for banen ligger de gamle husene i Ollebakken, og i øst lå trelasttomta og havna"
+    "Sør for banen ligger de gamle husene i Ollebakken, og i øst lå trelasttomta og havna",
+    "Widerøes fargefoto fra juli 1960 viser huset okergult, i to etasjer, med mørkt tak"
   ],
   "sources": [
     "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002415: farger",
     "Kartverkets adresseregister: dagens adresse"
   ],
-  "missing": ["Hvem som spilte her"],
+  "missing": ["Hvem som spilte her", "Vinduer og dører. De er antatt"],
   "basis": "photo",
-  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "colours": "Fargene er fra Widerøes fargefoto",
   "address": "Løkkegata 21B",
   "property": "129/356",
   "buildings": [
     {
       "box": [1391.5, 4227.8, -0.36, 14.5, 8.6, 3.6, 6.6],
       "shape": "gable",
-      "wall": "#d6c98f",
-      "roof": "#6f6a66",
+      "wall": "#d9b65c",
+      "roof": "#54464a",
       "isOld": true,
       "parts": {
         "plinth": 0.5,
