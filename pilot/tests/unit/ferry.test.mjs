@@ -35,6 +35,8 @@ const [
   kopstad,
   falkensten,
   vikveien,
+  borrevannet,
+  skogland,
   westCountry,
 ] = [
   'scene',
@@ -63,6 +65,8 @@ const [
   'kopstad-land',
   'falkensten-land',
   'vikveien-land',
+  'borrevannet-land',
+  'skogland-land',
   'west-country',
 ].map((name) => JSON.parse(read(`data/${name}.json`)));
 globalThis.DATA = {
@@ -92,6 +96,8 @@ globalThis.DATA = {
   'kopstad-land': kopstad,
   'falkensten-land': falkensten,
   'vikveien-land': vikveien,
+  'borrevannet-land': borrevannet,
+  'skogland-land': skogland,
   'west-country': westCountry,
 };
 const { groundHeight } = await import('../../src/core/terrain.js');

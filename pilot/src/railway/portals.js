@@ -1,9 +1,9 @@
 /**
  * @file The two portals of iron that carry the wires over all three tracks at Nykirke station.
  *
- * Widerøe's oblique photo BK 4506, taken after the overhead line came in 1957, shows both: one beside the level crossing
- * and one north of the station house. Their shadows are in the aerial photo of 18 May 1964. How the iron is put
- * together is assumed.
+ * Widerøe's oblique photo BK 4506, taken after the overhead line came in 1957, shows both: one beside the level
+ * crossing and one north of the station house. Their shadows are in the aerial photo of 18 May 1964. How the iron is
+ * put together is assumed.
  */
 import { vec3 } from '../core/helpers.js';
 import { obstacles } from '../core/meshes.js';
