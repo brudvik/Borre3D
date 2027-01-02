@@ -1,0 +1,93 @@
+{
+  "id": "KEISEMARK-032",
+  "title": "Huset med teltak i Apenesbukta",
+  "facts": [
+    "Høyt hus med kvadratisk grunnplan og tak som går opp i en spiss. En lavere fløy ligger på nordsida",
+    "Huset står på en knaus rett over strandveien"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står"
+  ],
+  "missing": ["Hvem som bodde der i 1964", "Når huset ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "buildings": [
+    {
+      "box": [775.5, 4813.5, -0.25, 12, 11.6, 5.8, 10.8],
+      "shape": "hip",
+      "wall": "#e8e2cf",
+      "roof": "#8a5a48",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.7,
+        "chimneys": [[0.8, 0.6, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.5, 0.5, 1.1, 2.05, "#6a4a35"],
+          ["F", 0.2, 1.4, 1.2, 1.4],
+          ["F", 0.8, 1.4, 1.2, 1.4],
+          ["F", 0.2, 4.2, 1.1, 1.3],
+          ["F", 0.5, 4.2, 1.1, 1.3],
+          ["F", 0.8, 4.2, 1.1, 1.3]
+        ],
+        "l-1": [
+          ["F", 0.25, 1.4, 1.1, 1.4],
+          ["F", 0.75, 1.4, 1.1, 1.4],
+          ["F", 0.25, 4.2, 1.1, 1.3],
+          ["F", 0.75, 4.2, 1.1, 1.3]
+        ],
+        "g1": [
+          ["F", 0.25, 1.4, 1.2, 1.4],
+          ["F", 0.75, 1.4, 1.2, 1.4],
+          ["F", 0.25, 4.2, 1.1, 1.3],
+          ["F", 0.75, 4.2, 1.1, 1.3]
+        ],
+        "g-1": [
+          ["F", 0.25, 1.4, 1.2, 1.4],
+          ["F", 0.75, 1.4, 1.2, 1.4],
+          ["F", 0.25, 4.2, 1.1, 1.3],
+          ["F", 0.75, 4.2, 1.1, 1.3]
+        ]
+      }
+    },
+    {
+      "box": [768.5, 4823, -0.05, 16, 5.4, 3.2, 5],
+      "shape": "gable",
+      "wall": "#e8e2cf",
+      "roof": "#7d6a62",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.12, 1.2, 1.1, 1.35],
+          ["F", 0.38, 1.2, 1.1, 1.35],
+          ["F", 0.62, 1.2, 1.1, 1.35],
+          ["D", 0.88, 0.4, 0.95, 2.05, "#7a3a34"]
+        ],
+        "l-1": [
+          ["F", 0.12, 1.2, 1.1, 1.35],
+          ["F", 0.62, 1.2, 1.1, 1.35]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.1, 1.35],
+          ["F", 0.7, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1.1, 1.35],
+          ["F", 0.72, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    }
+  ]
+}
