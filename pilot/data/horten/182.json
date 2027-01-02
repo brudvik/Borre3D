@@ -58,7 +58,7 @@
             },
             "canopies": [[7.3, 10.4, 3.05, 1.2, "#dfe3e4"]],
             "signs": [
-              ["CENTRAL", 7.3, 10.6, 3.3, 0.6, null, "#f1eee6", "plain"],
+              ["CENTRAL", 7.3, 10.6, 3.27, 0.6, null, "#f7f5ee", "plain", 1.1],
               ["HOTEL", 7.8, 9.9, 4.5, 0.5, null, "#efe6c4", "plain"]
             ]
           },
