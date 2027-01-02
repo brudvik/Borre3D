@@ -2,62 +2,85 @@
   "id": "BORRE-379",
   "title": "Huset sør i lysningen på Mastebakke",
   "facts": [
-    "Et høyt hus med lyst tak, alene i sørenden av lysningen. En hjulvei går hit fra gartneriet",
-    "Huset står ennå"
+    "Et hvitt hus i to etasjer, med rødt teglsteinstak, alene i sørenden av lysningen. En hjulvei går hit fra gartneriet",
+    "Inngangen er i et lavt tilbygg i nord, med steintrapp i kroken mot huset. Mot øst har stua en dobbel glassdør med røde karmer",
+    "Huset står ennå, men det er bygd på mot vest"
   ],
   "sources": [
+    "Skråfoto fra fly av Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115435, i farger: veggene mot øst og sør, tak og farger",
     "Loddrett flyfoto sommeren 1960, prosjekt Nøtterøy - Tjøme 1960 (©norgeibilder.no): plass, størrelse og tak",
     "Kartverkets laserhøyder fra vår tid: høyden på huset, som står ennå"
   ],
-  "missing": [
-    "Når det ble bygd, og hvem som bodde der. Taket er så lyst på bildet fra 1960 at huset kan ha vært nytt",
-    "Bilder fra siden. Vegger, vinduer, dører og farger er antatt"
-  ],
-  "basis": "map",
-  "colours": "Flyfotoet er svart-hvitt. Fargene er antatt",
+  "missing": ["Når det ble bygd, og hvem som bodde der", "Veggene mot vest og nord. De er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er tatt fra et fargebilde fra 1963",
   "buildings": [
     {
-      "box": [-244.4, -1287.3, 1.55, 14.5, 9.5, 5.3, 8.7],
+      "box": [-244.8, -1289, 1.55, 11.2, 8.6, 5.6, 9],
+      "base": 26.4,
       "shape": "gable",
-      "wall": "#eceae2",
-      "roof": "#d5d2c8",
+      "wall": "#f1efe9",
+      "roof": "#99625a",
       "isOld": true,
       "parts": {
         "plinth": 0.5,
+        "plinthColour": "#a9a69d",
         "boarded": true,
-        "chimneys": [[0, 0, "brick"]]
+        "wallKind": 2,
+        "chimneys": [[1, 0, "brick"]]
       },
       "walls": {
         "l1": [
-          ["T", 0.15, 1.15, 1, 1.35],
-          ["T", 0.4, 1.15, 1, 1.35],
-          ["T", 0.65, 1.15, 1, 1.35],
-          ["T", 0.88, 1.15, 1, 1.35],
-          ["T", 0.15, 3.7, 1, 1.35],
-          ["T", 0.4, 3.7, 1, 1.35],
-          ["T", 0.65, 3.7, 1, 1.35],
-          ["T", 0.88, 3.7, 1, 1.35]
+          ["F", 0.2, 3.95, 1.1, 1.2],
+          ["F", 0.49, 3.95, 1.1, 1.2],
+          ["F", 0.79, 3.95, 1.1, 1.2],
+          ["F", 0.2, 1.55, 1.2, 1.1, "#a5484a"],
+          ["X", 0.2, 0.6, 1.2, 0.9, "#b4c8d2"],
+          ["F", 0.49, 1.5, 1.1, 1.2],
+          ["F", 0.79, 1.5, 1.1, 1.2],
+          ["K", 0.52, -0.1, 0.6, 0.4],
+          ["K", 0.8, -0.1, 1, 0.4]
         ],
         "l-1": [
-          ["T", 0.2, 1.15, 1, 1.35],
-          ["D", 0.5, 0.45, 1.1, 2.1, "#6b4a3a"],
-          ["T", 0.8, 1.15, 1, 1.35],
-          ["T", 0.2, 3.7, 1, 1.35],
-          ["T", 0.5, 3.7, 1, 1.35],
-          ["T", 0.8, 3.7, 1, 1.35]
+          ["F", 0.2, 3.95, 1.1, 1.2],
+          ["F", 0.5, 3.95, 0.8, 1],
+          ["F", 0.8, 3.95, 1.1, 1.2],
+          ["F", 0.2, 1.5, 1.1, 1.2],
+          ["F", 0.5, 1.5, 0.8, 1],
+          ["F", 0.8, 1.5, 1.1, 1.2]
         ],
-        "g1": [
-          ["T", 0.3, 1.15, 1, 1.35],
-          ["T", 0.7, 1.15, 1, 1.35],
-          ["T", 0.3, 3.7, 1, 1.35],
-          ["T", 0.7, 3.7, 1, 1.35]
-        ],
+        "g1": [["F", 0.5, 6.4, 0.9, 1]],
         "g-1": [
-          ["T", 0.3, 1.15, 1, 1.35],
-          ["T", 0.7, 1.15, 1, 1.35],
-          ["T", 0.3, 3.7, 1, 1.35],
-          ["T", 0.7, 3.7, 1, 1.35]
+          ["F", 0.27, 3.95, 1, 1.2],
+          ["F", 0.73, 3.95, 1, 1.2],
+          ["F", 0.27, 1.5, 1, 1.2],
+          ["F", 0.73, 1.5, 1, 1.2],
+          ["F", 0.5, 6.4, 0.9, 1]
         ]
+      }
+    },
+    {
+      "box": [-244.6, -1281.9, 1.55, 3, 5.2, 3, 4.6],
+      "base": 26.4,
+      "shape": "gable",
+      "wall": "#f1efe9",
+      "roof": "#99625a",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "plinthColour": "#a9a69d",
+        "boarded": true,
+        "wallKind": 2,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.25, 0.5, 0.85, 2, "#5a4a42"],
+          ["F", 0.66, 1.3, 0.7, 1.1]
+        ],
+        "l-1": [["F", 0.5, 1.3, 0.7, 1]],
+        "g1": [["F", 0.5, 1.3, 0.9, 1]],
+        "g-1": []
       }
     }
   ]
