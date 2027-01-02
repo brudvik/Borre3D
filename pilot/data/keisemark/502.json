@@ -1,0 +1,129 @@
+{
+  "id": "KEISEMARK-502",
+  "title": "Ollebakken 23, hus",
+  "facts": [
+    "Huset sees ovenfra i flyfotoet fra 1964, med grått saltak",
+    "Målt i flyfotoet fra 1964 er huset omtrent 13,2 x 9,0 m",
+    "Ved siden av sto et uthus eller en garasje"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Hekken mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Ollebakken 23",
+  "property": "129/223",
+  "buildings": [
+    {
+      "box": [1359.7, 4149.6, 2.211, 13.2, 9.0, 3.8, 6.8],
+      "shape": "gable",
+      "wall": "#7fa0b6",
+      "roof": "#8b8c88",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.91,
+        "boarded": true,
+        "wallKind": 2,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -0.87,
+            "to": 2.63,
+            "out": 1.94,
+            "high": 2.95,
+            "low": 2.19,
+            "roof": "lean",
+            "features": [],
+            "back": true
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.76, 1.05, 1.35],
+          ["T", 0.5, 1.76, 1.05, 1.35],
+          ["T", 0.83, 1.76, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.12, 1.76, 1.05, 1.35],
+          ["T", 0.38, 1.76, 1.05, 1.35],
+          ["T", 0.88, 1.76, 1.05, 1.35]
+        ],
+        "g1": [
+          ["T", 0.5, 1.76, 1.05, 1.35],
+          ["T", 0.5, 4.3, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.5, 1.76, 1.05, 1.35],
+          ["T", 0.5, 4.3, 0.95, 1.15]
+        ]
+      }
+    },
+    {
+      "box": [1351.3, 4130.7, -0.611, 10.0, 7.0, 2.92, 5.52],
+      "shape": "gable",
+      "wall": "#8c3a33",
+      "roof": "#54464a",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.05, 2.3, 2.0],
+          ["T", 0.75, 1.0, 0.9, 0.8]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [1350.8, 4170.3],
+          [1354.8, 4170.7]
+        ],
+        1.1,
+        0.7
+      ],
+      [
+        [
+          [1358.3, 4171.0],
+          [1365.3, 4171.6]
+        ],
+        1.1,
+        0.7
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 1352.0, 4157.9, 4.4],
+      ["appleInBloom", 1367.0, 4141.9, 4.1],
+      ["fruit", 1356.0, 4159.9, 3.9],
+      ["appleInBloom", 1363.0, 4160.9, 3.5],
+      ["appleInBloom", 1373.0, 4154.9, 4.6],
+      ["appleInBloom", 1365.0, 4157.9, 3.2],
+      ["appleInBloom", 1376.0, 4139.9, 3.4]
+    ]
+  },
+  "replaces": [
+    [1360.2, 4147.9],
+    [1353.0, 4130.0]
+  ]
+}
