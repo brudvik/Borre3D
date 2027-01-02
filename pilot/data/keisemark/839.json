@@ -1,0 +1,132 @@
+{
+  "id": "KEISEMARK-839",
+  "title": "Øvre Keisemark 5, hvitt hus",
+  "facts": [
+    "To etasjes hvitt hus med rødt saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees takopplett og utbygg",
+    "Målt i flyfotoet fra 1964 er huset omtrent 17,2 x 9,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002431: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Øvre Keisemark 5",
+  "property": "129/257",
+  "buildings": [
+    {
+      "box": [1058.3, 4233.7, -0.74, 17.2, 9.0, 5.0, 9.0],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#9c4f42",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "dormers": [
+          {
+            "at": 3.44,
+            "width": 4.0,
+            "sill": 5.3,
+            "eave": 6.65,
+            "ridge": 6.95,
+            "shape": "lean",
+            "features": [["T", 0.5, 5.42, 1.3, 1.0]],
+            "back": true
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -3.22,
+            "to": -0.22,
+            "out": 2.5,
+            "high": 3.85,
+            "low": 3.3,
+            "roof": "lean",
+            "features": [["T", 0.5, 1.9, 1.1, 1.3]],
+            "back": true
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.1, 1.95, 1.05, 1.35],
+          ["T", 0.3, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.7, 1.95, 1.05, 1.35],
+          ["T", 0.9, 1.95, 1.05, 1.35],
+          ["T", 0.1, 3.6, 1.05, 1.35],
+          ["T", 0.3, 3.6, 1.05, 1.35],
+          ["T", 0.5, 3.6, 1.05, 1.35],
+          ["T", 0.7, 3.6, 1.05, 1.35],
+          ["T", 0.9, 3.6, 1.05, 1.35],
+          ["D", 0.6, 1.0, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.6, 1.05, 1.35],
+          ["T", 0.72, 3.6, 1.05, 1.35]
+        ],
+        "g1": [
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.5, 3.9, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.9, 1.05, 1.35],
+          ["T", 0.72, 3.9, 1.05, 1.35],
+          ["T", 0.28, 5.53, 0.95, 1.15],
+          ["T", 0.72, 5.53, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1061.6, 4217.0],
+          [1051.2, 4226.4]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [1049.7, 4227.7],
+          [1041.9, 4234.8]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["fruit", 1050.6, 4242.0, 4.1],
+      ["fruit", 1052.6, 4245.0, 4.3]
+    ],
+    "bushes": [
+      ["bush", 1065.6, 4223.0, 1.5],
+      ["bush", 1067.6, 4242.0, 1.4],
+      ["bush", 1070.6, 4228.0, 1.6],
+      ["bush", 1070.6, 4232.0, 1.1],
+      ["bush", 1073.6, 4236.0, 1.3]
+    ]
+  },
+  "replaces": [[1058.4, 4233.6]]
+}
