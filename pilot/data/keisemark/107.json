@@ -1,0 +1,92 @@
+{
+  "id": "KEISEMARK-107",
+  "title": "Aschehougs gate 18, gult hus",
+  "facts": [
+    "Gult hus med brunt saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,0 x 8,0 m",
+    "Huset er borte i dag"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002430: vegger, vinduer og farger",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Aschehougs gate 18",
+  "property": "131/35",
+  "buildings": [
+    {
+      "box": [855.3, 4189.7, 0.611, 10.0, 8.0, 3.02, 5.82],
+      "shape": "gable",
+      "wall": "#d9b65c",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.4, 1.05, 1.35],
+          ["T", 0.5, 1.4, 1.05, 1.35],
+          ["T", 0.83, 1.4, 1.05, 1.35],
+          ["D", 0.67, 0.45, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35],
+          ["T", 0.5, 3.41, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [856.4, 4208.9],
+          [860.4, 4206.8]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [862.2, 4205.9],
+          [871.9, 4200.7]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["fruit", 864.6, 4187.0, 4.1],
+      ["fruit", 866.6, 4190.0, 4.1],
+      ["appleInBloom", 843.6, 4198.0, 4.3],
+      ["appleInBloom", 863.6, 4183.0, 4.3],
+      ["appleInBloom", 847.6, 4198.0, 4.3],
+      ["fruit", 859.6, 4203.0, 3.5],
+      ["broadleaf", 865.6, 4200.0, 5.6]
+    ]
+  },
+  "replaces": [[852.6, 4191.8]]
+}
