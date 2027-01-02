@@ -1,0 +1,61 @@
+{
+  "id": "FALKENSTEN-137",
+  "title": "Selvikveien, det lyseblå huset",
+  "facts": ["Lyseblått hus med lyst tak rett ved krysset. I 1960 var tomta ennå ikke planert"],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002407",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står"
+  ],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når huset ble bygd",
+    "Veggene som ikke sees på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [214, 5399.5, 1.26, 12, 11, 4.6, 7.6],
+      "shape": "gable",
+      "wall": "#b9c6cb",
+      "roof": "#c9c7bf",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-0.4, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 1.2, 1.1, 1.35],
+          ["F", 0.83, 1.2, 1.1, 1.35],
+          ["D", 0.5, 0.4, 0.95, 2.05, "#5f6b62"],
+          ["F", 0.17, 3.9, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25],
+          ["F", 0.83, 3.9, 0.95, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.17, 1.2, 1.1, 1.35],
+          ["F", 0.83, 1.2, 1.1, 1.35],
+          ["F", 0.17, 3.9, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25],
+          ["F", 0.83, 3.9, 0.95, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.1, 1.35],
+          ["F", 0.7, 1.2, 1.1, 1.35],
+          ["F", 0.3, 3.9, 0.95, 1.25],
+          ["F", 0.7, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1.1, 1.35],
+          ["F", 0.72, 1.2, 1.1, 1.35],
+          ["F", 0.28, 3.9, 0.95, 1.25],
+          ["F", 0.72, 3.9, 0.95, 1.25]
+        ]
+      }
+    }
+  ]
+}
