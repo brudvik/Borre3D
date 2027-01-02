@@ -96,7 +96,7 @@ export default async function ({ pilot, check }) {
     folkeskolen1: 85, // bicycles, the shed and the open shelter stand in the yards, which reach the walls
     lystlunden1: 45, // the music pavilion stands on a square of gravel, and yards reach the walls
     lystlunden2: 85, // the railing and the benches stand at the edge of the running track
-    lystlunden3: 15,
+    lystlunden3: 16, // the yard behind Bekkegata 15 is gravel up to the shed
     // along the canal, boats, benches, heaps of coal and houses stand on open gravel
     kanalen1: 560,
     kanalen2: 8,
