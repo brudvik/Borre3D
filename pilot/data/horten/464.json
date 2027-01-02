@@ -1,61 +1,74 @@
 {
   "id": "HORTEN-464",
-  "title": "Sverres gate 11, nytt hus med stor grusplass",
+  "title": "Sverres gate 11, lysebrunt hus i to etasjer",
   "facts": [
-    "Hus med valmtak i lys, nylagt grus. Små busker sto i rekker i grusen på flyfotoet, så hagen må ha vært ny",
+    "To etasjes beige hus med grått valmet tak, slik fargefotoet fra 1960 viser",
+    "Huset sto i lys, nylagt grus. Små busker sto i rekker i grusen på flyfotoet, så hagen må ha vært ny",
+    "På fotoet sees balkong",
     "To garasjer hører til"
   ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002587. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
     "Kartverkets adresseregister: dagens adresse"
   ],
   "missing": [
     "Hvem som bodde i huset",
     "Når huset ble bygd",
-    "Vegger, vinduer og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene"
+    "Veggene mot nord og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått etter fotoet"
   ],
   "basis": "photo",
-  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "colours": "Fargene er fra Widerøes fargefoto",
   "address": "Sverres gate 11",
   "property": "21/41",
   "buildings": [
     {
-      "box": [647, 2049.4, 0.3, 10, 9, 3.8, 5.8],
+      "box": [647.0, 2049.4, 0.3, 10.0, 9.0, 5.9, 8.1],
       "shape": "hip",
-      "wall": "#e6e3d8",
-      "roof": "#b7b0a4",
+      "wall": "#cfc4ae",
+      "roof": "#8b8c88",
+      "isOld": true,
       "parts": {
-        "chimneys": [[0.4, -0.1, "brick"]],
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
         "boarded": true,
-        "plinth": 0.6,
         "wallKind": 2
       },
       "walls": {
         "l1": [
-          ["G", 0.2, 1.2, 1.8, 1.35],
-          ["F", 0.62, 1.35, 1.15, 1.25],
-          ["F", 0.86, 1.35, 1.15, 1.25]
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.35, 1.05, 1.35],
+          ["T", 0.72, 4.35, 1.05, 1.35],
+          ["A", 0.42, 3.55, 3.2, 1.0],
+          ["D", 0.42, 3.6, 0.85, 2.0],
+          ["D", 0.36, 1.0, 0.95, 2.05]
         ],
         "l-1": [
-          ["F", 0.2, 1.35, 1.15, 1.25],
-          ["F", 0.8, 1.35, 1.15, 1.25],
-          ["D", 0.5, 0.6, 0.95, 2.05, "#7a5632"]
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.17, 4.35, 1.05, 1.35],
+          ["T", 0.5, 4.35, 1.05, 1.35],
+          ["T", 0.83, 4.35, 1.05, 1.35]
         ],
         "g1": [
-          ["F", 0.3, 1.35, 1.15, 1.25],
-          ["F", 0.7, 1.35, 1.15, 1.25]
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.5, 4.35, 1.05, 1.35]
         ],
         "g-1": [
-          ["F", 0.3, 1.35, 1.15, 1.25],
-          ["F", 0.7, 1.35, 1.15, 1.25]
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.35, 1.05, 1.35],
+          ["T", 0.72, 4.35, 1.05, 1.35]
         ]
       }
     },
     {
       "box": [656, 2061.4, 0.6, 7, 5.6, 2.4, 3],
       "shape": "gable",
-      "wall": "#dedace",
-      "roof": "#c4c0b5",
+      "wall": "#e6e3d8",
+      "roof": "#7a4f48",
       "isOutbuilding": true,
       "parts": {
         "plinth": 0.1,
@@ -72,8 +85,8 @@
     {
       "box": [634.8, 2050, 0.58, 6.2, 3.8, 2.3, 2.8],
       "shape": "gable",
-      "wall": "#cfc6ac",
-      "roof": "#a39a8f",
+      "wall": "#e6e3d8",
+      "roof": "#9c4740",
       "isOutbuilding": true,
       "parts": {
         "plinth": 0.1,
