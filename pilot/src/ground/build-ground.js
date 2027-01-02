@@ -49,8 +49,11 @@ const YARD_TILES =
 /** Finds those tiles. */
 const HAS_YARDS = new RegExp(`^(${YARD_TILES})\\d`);
 
-/** Finds the tiles with a road of setts: Raveien from Kirkebakken to Horten, and the street by Verftsporten. */
-const HAS_SETT_ROAD = /^(near|park|crossing|north[1-3]|karljohansvern2)$/;
+/**
+ * Finds the tiles with a road of setts: Raveien from Kirkebakken to Horten, the street by Verftsporten, and the main
+ * road from Kjær through Åsgårdstrand.
+ */
+const HAS_SETT_ROAD = /^(near|park|crossing|north[1-3]|karljohansvern2|aasgaardstrand[235-8])$/;
 
 /**
  * Loads the pictures of the ground and the road masks.
