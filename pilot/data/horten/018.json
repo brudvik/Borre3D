@@ -1,97 +1,50 @@
 {
   "id": "HORTEN-018",
-  "title": "Rødt trehus på hjørnet mot Anders Jørgensens gate",
+  "title": "Lyst trehus på hjørnet mot Anders Jørgensens gate",
   "facts": [
     "Plass og størrelse er målt i flyfotoet fra 1954",
     "Ved Storgata",
-    "Huset står ennå, og utseendet er tegnet etter det"
+    "Huset står ennå, og formen er tegnet etter det. I dag er det rødt, men på Widerøes fargefoto fra forsommeren 1960 var det nesten hvitt, med mørkt, valmet tak"
   ],
   "sources": [
     "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)",
-    "Huset slik det står i dag, sett fra gata"
+    "Huset slik det står i dag, sett fra gata",
+    "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/b30c7a639ecdba05dec11f166ecc4e1f): fargene"
   ],
   "missing": [
-    "Hvem som eide huset i 1960, og hvilke butikker som var der"
+    "Hvem som eide huset i 1960, og hvilke butikker som var der",
+    "Fargene på veggene mot Storgata og Anders Jørgensens gate. De er antatt lik baksiden, som fotoet viser"
   ],
   "basis": "drawn",
   "buildings": [
     {
-      "box": [
-        1608.6,
-        3619.8,
-        -1.885,
-        12.4,
-        13,
-        6,
-        9.6
-      ],
+      "box": [1608.6, 3619.8, -1.885, 12.4, 13, 6, 9.6],
       "shape": "hip",
-      "wall": "#8a3b30",
-      "roof": "#74544a",
+      "wall": "#e2dccb",
+      "roof": "#625c5a",
       "street": "l1",
       "parts": {
         "boarded": true,
         "fronts": {
           "l1": {
-            "bands": [
-              3.3
-            ],
-            "floors": [
-              [
-                3.85,
-                1.6,
-                1.05,
-                5,
-                "hood"
-              ]
-            ],
+            "bands": [3.3],
+            "floors": [[3.85, 1.6, 1.05, 5, "hood"]],
             "shop": {
               "high": 2.85,
               "openings": [
-                [
-                  "W",
-                  0.5,
-                  4.66
-                ],
-                [
-                  "D",
-                  5.62,
-                  6.78
-                ],
-                [
-                  "W",
-                  7.74,
-                  11.9
-                ]
+                ["W", 0.5, 4.66],
+                ["D", 5.62, 6.78],
+                ["W", 7.74, 11.9]
               ],
               "wood": "#e8e3d4",
               "goods": "food"
             }
           },
           "g-1": {
-            "bands": [
-              3.3
-            ],
+            "bands": [3.3],
             "floors": [
-              [
-                3.85,
-                1.6,
-                1.05,
-                5,
-                "hood"
-              ],
-              [
-                0.95,
-                1.55,
-                1.05,
-                [
-                  2,
-                  5,
-                  8,
-                  11
-                ],
-                "plain"
-              ]
+              [3.85, 1.6, 1.05, 5, "hood"],
+              [0.95, 1.55, 1.05, [2, 5, 8, 11], "plain"]
             ]
           }
         },
