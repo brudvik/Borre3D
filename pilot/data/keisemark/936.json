@@ -1,0 +1,95 @@
+{
+  "id": "KEISEMARK-936",
+  "title": "Hagerups gate 10A, okergult hus",
+  "facts": [
+    "To etasjes okergult hus med lysegrått saltak, slik fargefotoet fra 1960 viser",
+    "På fotoet sees balkong",
+    "Målt i flyfotoet fra 1964 er huset omtrent 11,0 x 8,8 m",
+    "Huset er borte i dag, eller bygd om så mye at høyden ikke stemmer lenger"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002395. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Hekken mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Hagerups gate 10A",
+  "property": "130/207",
+  "buildings": [
+    {
+      "box": [336.5, 5039.5, 0.32, 11.0, 8.8, 6.0, 8.3],
+      "shape": "gable",
+      "wall": "#b9803f",
+      "roof": "#b9b8b0",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.4,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 2.25, 1.05, 1.35],
+          ["T", 0.72, 2.25, 1.05, 1.35],
+          ["T", 0.72, 4.55, 1.05, 1.35],
+          ["A", 0.3, 3.75, 3.5, 1.0],
+          ["D", 0.25, 3.8, 0.85, 2.0],
+          ["T", 0.35, 4.6, 1.0, 1.2]
+        ],
+        "l-1": [
+          ["T", 0.17, 2.25, 1.05, 1.35],
+          ["T", 0.5, 2.25, 1.05, 1.35],
+          ["T", 0.83, 2.25, 1.05, 1.35],
+          ["T", 0.17, 4.55, 1.05, 1.35],
+          ["T", 0.5, 4.55, 1.05, 1.35],
+          ["T", 0.83, 4.55, 1.05, 1.35],
+          ["D", 0.67, 1.3, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 2.25, 1.05, 1.35],
+          ["T", 0.72, 2.25, 1.05, 1.35],
+          ["T", 0.28, 4.55, 1.05, 1.35],
+          ["T", 0.72, 4.55, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 2.25, 1.05, 1.35],
+          ["T", 0.72, 2.25, 1.05, 1.35],
+          ["T", 0.28, 4.55, 1.05, 1.35],
+          ["T", 0.72, 4.55, 1.05, 1.35],
+          ["T", 0.28, 5.82, 0.95, 1.15],
+          ["T", 0.72, 5.82, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [325.3, 5041.2],
+          [331.6, 5044.1]
+        ],
+        1.1,
+        0.7
+      ],
+      [
+        [
+          [333.5, 5045.0],
+          [336.7, 5046.4]
+        ],
+        1.1,
+        0.7
+      ]
+    ]
+  },
+  "replaces": [[336.5, 5039.5]]
+}
