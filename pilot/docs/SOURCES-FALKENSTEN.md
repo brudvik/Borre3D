@@ -36,6 +36,11 @@ by the old border of Horten: where it is from, and what is assumed. The houses h
 - **The main road** was being rebuilt: widened at Veggsletten in 1962, and with a new line by Søndre Vegge,
   Kotterøddalen and Øvre Mølle (GJ 14 June 1963). The model shows the road as it lies in the photo of May 1964.
 - **Borrevannet**: GJ 22 May 1959 and 22 May 1963, p. 1, about the waterworks and the height of the water.
+- **The waterworks** (BORRE-392): GJ 22 June 1957, pp. 2, 3 and 5; Borreminne 1992, pp. 24–31, and 2005, pp. 8–18. The
+  plan, the windows to the east, the bridge, the tower and the boat are measured in the photo of 1964. The look of the
+  tower is from a photo of 2018 (Peter Fiskerstrand, Wikimedia Commons, CC BY-SA 4.0), and the house, the shed and the
+  wall of the quay from an old photo without a year. The sides towards the lake and the doors are assumed.
+- **The bay by the waterworks**: the step `pump-bay` gives the lake the shore of 1964 there.
 - **The telephone box** in Selvikveien (203) is in 002407, and its roof and shadow are in the photo of 1964. Its look
   is that of the two on Torget in Horten, and its colour and inside are assumed.
 

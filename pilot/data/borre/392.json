@@ -2,20 +2,28 @@
   "id": "BORRE-392",
   "title": "Hortens pumpestasjon og renseanlegg ved Borrevannet",
   "facts": [
-    "Horten fikk drikkevannet herfra. Pumpestasjonen og renseanlegget sto samlet i en stor bygning med flatt tak ved vannkanten, med en lang rekke vinduer mot øst",
-    "Fra Øvre Mølle på Falkensten kunne byen heve vannet i Borrevannet og lagre det der. En dom i mai 1963 slo fast at Horten kunne ta ut så mye vann byen trengte",
-    "En kort brygge av betong går ut i vannet på sørsiden, trolig ved inntaket",
-    "Et lite hus med lyst tak står rett øst for anlegget"
+    "Horten fikk drikkevannet herfra. Pumpestasjonen ble satt i drift i 1905. På et bilde fra de første årene er den et lite hus av murstein med høy pipe, for pumpene gikk på damp",
+    "21. juni 1957 ble renseanlegget overlevert til byen. Det kostet halvannen million kroner, og ble kalt det mest moderne i Norden. Arbeidet hadde pågått siden 1952",
+    "Vannet fikk kalk, klor og fellingsmidler, ble rørt rundt i store kummer og rant så gjennom et sandfilter. Før 1957 kunne det komme småfisk i springen",
+    "Det åttekantede tårnet ute i vannet er vanninntaket. Det er av rød murstein på en fot av betong, har tak av kobber, og en bro fører ut til det",
+    "Det hvite huset øst for anlegget ble bygd som bolig for maskinisten. Det og uthuset står på det gamle bildet",
+    "En dom i mai 1963 slo fast at Horten kunne ta ut så mye vann byen trengte. Borrevannet var byens vannkilde til 1. oktober 1975. Nå ligger Horten natursenter her"
   ],
   "sources": [
-    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
-    "Gjengangeren 22. mai 1959, s. 1: Hortens pumpestasjon og renseanlegg (Nasjonalbiblioteket)",
-    "Gjengangeren 22. mai 1963, s. 1: dommen i Borrevann-saken (Nasjonalbiblioteket)",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak, vinduene mot øst, broen, tårnet og båten",
+    "Gjengangeren 22. juni 1957, s. 2, 3 og 5 (Nasjonalbiblioteket): åpningen, kostnaden og hvordan vannet ble renset",
+    "Øivind Beckmann: «Horten vannverk 1905–2005», Borreminne 2005, s. 8–18 (https://www.borreminne.com/article/282-horten-vannverk-1905-2005)",
+    "Jan Ingar Hansen: «Vannmangel og vannverk», Borreminne 1992, s. 24–31 (https://www.borreminne.com/article/70-vannmangel-og-vannverk)",
+    "Foto av vanninntaket av Peter Fiskerstrand, 18. juli 2018 (Wikimedia Commons, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Inntakst%C3%A5rn_Borrevannet_vannvek.jpg)",
+    "Foto av pumpestasjonen, trykt bilde uten år. Ukjent fotograf. Brukt til sammenligning: boligen, uthuset og steinmuren mot vannet",
+    "Gjengangeren 22. mai 1959, s. 1, og 22. mai 1963, s. 1 (Nasjonalbiblioteket): anlegget, og dommen i Borrevann-saken",
     "Kartverkets adresseregister: dagens adresse"
   ],
   "missing": [
-    "Når renseanlegget ble bygd",
-    "Hvordan vinduene og dørene så ut: bare rekken mot øst sees på flyfotoet",
+    "Hvordan anlegget så ut mot vannet og mot sør. Vinduene og dørene der er antatt, og portene mot øst også",
+    "Hvor mye av pumpestasjonen fra 1905 som sto igjen inne i det nye bygget",
+    "Når vanninntaket ble bygd. Tårnet kaster skygge på flyfotoet fra 1964, men er tegnet etter et bilde fra 2018",
+    "Hva den mørke firkanten på det lave taket mot sør var. Den er ikke tegnet",
     "Hvor høyt bygget var: det er regnet ut fra skyggen"
   ],
   "basis": "photo",
@@ -24,125 +32,179 @@
   "property": "26/3",
   "buildings": [
     {
-      "box": [-939.5, 3970, 1.09, 38, 25, 7.6, 7.6],
+      "box": [-935.6, 3975.8, 1.107, 25.6, 23.1, 7.7, 7.7],
+      "base": 11.7,
       "shape": "flat",
-      "wall": "#d9d5ca",
+      "wall": "#ebe7da",
       "roof": "#b4b0a6",
       "isOld": false,
       "isOutbuilding": true,
+      "isBare": true,
       "parts": {
-        "plinth": 0.8,
-        "boarded": true,
-        "chimneys": []
-      },
-      "walls": {
-        "l1": [
-          ["F", 0.05, 5.6, 1.1, 1.5],
-          ["F", 0.1245, 5.6, 1.1, 1.5],
-          ["F", 0.199, 5.6, 1.1, 1.5],
-          ["F", 0.27349999999999997, 5.6, 1.1, 1.5],
-          ["F", 0.348, 5.6, 1.1, 1.5],
-          ["F", 0.4225, 5.6, 1.1, 1.5],
-          ["F", 0.49699999999999994, 5.6, 1.1, 1.5],
-          ["F", 0.5715, 5.6, 1.1, 1.5],
-          ["F", 0.646, 5.6, 1.1, 1.5],
-          ["F", 0.7205, 5.6, 1.1, 1.5],
-          ["F", 0.795, 5.6, 1.1, 1.5],
-          ["F", 0.8695, 5.6, 1.1, 1.5],
-          ["F", 0.944, 5.6, 1.1, 1.5],
-          ["L", 0.5, 0.1, 3, 3, "#55606a"],
-          ["D", 0.62, 0.1, 1, 2.1, "#4f5a52"]
-        ],
-        "l-1": [
-          ["F", 0.08, 4.6, 1.4, 1.6],
-          ["F", 0.22000000000000003, 4.6, 1.4, 1.6],
-          ["F", 0.36000000000000004, 4.6, 1.4, 1.6],
-          ["F", 0.5, 4.6, 1.4, 1.6],
-          ["F", 0.64, 4.6, 1.4, 1.6],
-          ["F", 0.78, 4.6, 1.4, 1.6],
-          ["F", 0.92, 4.6, 1.4, 1.6]
-        ],
-        "g1": [
-          ["F", 0.2, 4.6, 1.4, 1.6],
-          ["F", 0.4, 4.6, 1.4, 1.6],
-          ["F", 0.6, 4.6, 1.4, 1.6],
-          ["F", 0.8, 4.6, 1.4, 1.6]
-        ],
-        "g-1": [
-          ["F", 0.2, 4.6, 1.4, 1.6],
-          ["F", 0.4, 4.6, 1.4, 1.6],
-          ["F", 0.6, 4.6, 1.4, 1.6],
-          ["F", 0.8, 4.6, 1.4, 1.6]
-        ]
-      }
-    },
-    {
-      "box": [-921.5, 3954.5, -0.55, 11, 8, 3.2, 6.2],
-      "shape": "gable",
-      "wall": "#eceae2",
-      "roof": "#c9c7bf",
-      "isOld": true,
-      "parts": {
+        "wallKind": 5,
         "plinth": 0.5,
-        "chimneys": [[0.6, 0, "brick"]],
-        "boarded": true,
-        "wallKind": 2
-      },
-      "walls": {
-        "l1": [
-          ["F", 0.17, 1.2, 1.1, 1.35],
-          ["F", 0.83, 1.2, 1.1, 1.35],
-          ["D", 0.5, 0.4, 0.95, 2.05, "#5f6b62"]
-        ],
-        "l-1": [
-          ["F", 0.17, 1.2, 1.1, 1.35],
-          ["F", 0.83, 1.2, 1.1, 1.35]
-        ],
-        "g1": [
-          ["F", 0.3, 1.2, 1.1, 1.35],
-          ["F", 0.7, 1.2, 1.1, 1.35],
-          ["F", 0.5, 3.9, 0.95, 1.25]
-        ],
-        "g-1": [
-          ["F", 0.28, 1.2, 1.1, 1.35],
-          ["F", 0.72, 1.2, 1.1, 1.35],
-          ["F", 0.5, 3.9, 0.95, 1.25]
-        ]
+        "chimneys": [],
+        "flat": {
+          "edge": "#cfcabc",
+          "high": 0.3,
+          "over": 0.1
+        },
+        "fronts": {
+          "l1": {
+            "frame": "#5d625f",
+            "floors": [[4.2, 2.3, 1.2, [2.88, 5.54, 8.2, 10.86, 13.52, 16.18, 18.84, 21.5]]],
+            "isBare": true
+          },
+          "l-1": {
+            "frame": "#5d625f",
+            "floors": [[4.2, 2.3, 1.2, [4.1, 6.76, 9.42, 12.08, 14.74, 17.4, 20.06, 22.72]]],
+            "isBare": true
+          },
+          "g1": {},
+          "g-1": {}
+        }
       }
     },
     {
-      "box": [-927.5, 3959.5, -0.55, 6, 6, 3.4, 5.6],
+      "box": [-942.4, 3961.4, 1.107, 6.2, 22.1, 7.7, 7.7],
+      "base": 11.7,
       "shape": "flat",
-      "wall": "#eceae2",
-      "roof": "#77736c",
+      "wall": "#ebe7da",
+      "roof": "#b0aca1",
+      "isOld": false,
+      "isOutbuilding": true,
+      "isBare": true,
+      "parts": {
+        "wallKind": 5,
+        "plinth": 0.5,
+        "chimneys": [],
+        "flat": {
+          "edge": "#cfcabc",
+          "high": 0.3,
+          "over": 0.1
+        },
+        "fronts": {
+          "l1": {
+            "frame": "#5d625f",
+            "floors": [[4.2, 2.3, 1.2, [5.1]]],
+            "panels": [[1.2, 3.4, 0.5, 3.1, "#56625c"]],
+            "isBare": true
+          },
+          "l-1": {
+            "frame": "#5d625f",
+            "floors": [[4.2, 2.3, 1.2, [1.6, 4.3]]],
+            "isBare": true
+          },
+          "g-1": {
+            "frame": "#5d625f",
+            "floors": [[4.2, 2.3, 1.2, [3, 7, 11, 15, 19]]],
+            "isBare": true
+          },
+          "g1": {}
+        }
+      }
+    },
+    {
+      "box": [-945.8, 3956, 1.107, 6.5, 19.6, 2.9, 2.9],
+      "base": 11.35,
+      "shape": "flat",
+      "wall": "#e6e1d3",
+      "roof": "#aaa69b",
+      "isOld": false,
+      "isOutbuilding": true,
+      "isBare": true,
+      "parts": {
+        "wallKind": 5,
+        "plinth": 0.3,
+        "chimneys": [],
+        "flat": {
+          "edge": "#cfcabc",
+          "high": 0.3,
+          "over": 0.1
+        },
+        "fronts": {
+          "l1": {
+            "panels": [[2.6, 3.7, 0.1, 2.2, "#56625c"]]
+          },
+          "g-1": {
+            "frame": "#5d625f",
+            "floors": [[1.1, 1.1, 1.3, [2.5, 5, 7.5, 16]]],
+            "panels": [[10.2, 13, 0.05, 2.5, "#56625c"]],
+            "isBare": true
+          },
+          "l-1": {},
+          "g1": {}
+        }
+      }
+    },
+    {
+      "box": [-921.8, 3955.4, -0.484, 10, 7.2, 3.3, 5.8],
+      "base": 12.75,
+      "shape": "gable",
+      "wall": "#efece2",
+      "roof": "#5d5a57",
       "isOld": true,
       "parts": {
-        "plinth": 0.5,
-        "chimneys": [[0.1, 0, "brick"]],
-        "boarded": true,
-        "wallKind": 2
+        "wallKind": 2,
+        "plinth": 0.9,
+        "chimneys": [[-0.5, 0.3, "brick"]]
       },
       "walls": {
         "l1": [
-          ["F", 0.25, 1.2, 1.1, 1.35],
-          ["F", 0.75, 1.2, 1.1, 1.35],
-          ["D", 0.5, 0.4, 0.95, 2.05, "#5f6b62"]
+          ["T", 0.17, 1.0, 1.1, 1.65],
+          ["T", 0.5, 1.0, 1.1, 1.65],
+          ["T", 0.83, 1.0, 1.1, 1.65],
+          ["K", 0.17, -0.72, 0.8, 0.5],
+          ["K", 0.5, -0.72, 0.8, 0.5]
         ],
         "l-1": [
-          ["F", 0.25, 1.2, 1.1, 1.35],
-          ["F", 0.75, 1.2, 1.1, 1.35]
+          ["T", 0.2, 1.0, 1.1, 1.65],
+          ["T", 0.8, 1.0, 1.1, 1.65],
+          ["D", 0.5, 0.1, 0.95, 2.05, "#5f6b62"]
         ],
         "g1": [
-          ["F", 0.3, 1.2, 1.1, 1.35],
-          ["F", 0.7, 1.2, 1.1, 1.35],
-          ["F", 0.5, 3.9, 0.95, 1.25]
+          ["T", 0.28, 1.0, 1.1, 1.65],
+          ["T", 0.72, 1.0, 1.1, 1.65],
+          ["T", 0.5, 3.75, 0.95, 1.25]
         ],
         "g-1": [
-          ["F", 0.28, 1.2, 1.1, 1.35],
-          ["F", 0.72, 1.2, 1.1, 1.35],
-          ["F", 0.5, 3.9, 0.95, 1.25]
+          ["T", 0.3, 1.0, 1.1, 1.65],
+          ["T", 0.7, 1.0, 1.1, 1.65],
+          ["T", 0.5, 3.75, 0.95, 1.25]
         ]
+      }
+    },
+    {
+      "box": [-913.7, 3950.9, 1.107, 5.4, 3.3, 2.1, 3.3],
+      "shape": "gable",
+      "wall": "#dcd7ca",
+      "roof": "#5d5a57",
+      "isOld": true,
+      "isOutbuilding": true,
+      "parts": {
+        "wallKind": 1,
+        "plinth": 0.15,
+        "chimneys": [],
+        "boarded": true
+      },
+      "walls": {
+        "l1": [["k", 0.3, 1.1, 0.6, 0.6]],
+        "g-1": [["D", 0.5, 0.1, 0.9, 1.9, "#6a6257"]],
+        "l-1": [],
+        "g1": []
       }
     }
-  ]
+  ],
+  "garden": {
+    "bushes": [
+      ["broadleaf", -928.5, 3990.5, 2.2],
+      ["broadleaf", -924.6, 3989.4, 1.8],
+      ["broadleaf", -921, 3987.8, 2],
+      ["broadleaf", -932.6, 3992.4, 2.4],
+      ["broadleaf", -917.6, 3985.6, 1.6],
+      ["broadleaf", -927.3, 3950.6, 1.5],
+      ["broadleaf", -922.8, 3947.8, 1.2],
+      ["broadleaf", -918.6, 3946.2, 1.4]
+    ]
+  }
 }

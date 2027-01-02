@@ -10,6 +10,7 @@ import { paint } from '../core/materials.js';
 import { windowMaterial } from '../core/window-glass.js';
 import { drawingBoard } from '../houses/front-board.js';
 import { startHouse } from './drawn-house.js';
+import { dressOldSchool } from './old-school-walls.js';
 
 /** Colours of the tower, the plaster, the panels by the stairs, the doors and the glass in the old roof. */
 const GYMNAS_PAINTS = {
@@ -133,4 +134,5 @@ export function buildGymnas() {
   );
   adornBrickSchool(paints);
   glazeOldRoof(paints);
+  dressOldSchool();
 }
