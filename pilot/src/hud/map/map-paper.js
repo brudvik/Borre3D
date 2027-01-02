@@ -4,7 +4,7 @@
  */
 import { SCENE } from '../../core/helpers.js';
 import { isMobile } from '../../core/stage.js';
-import { EAST, HILL_COUNTRY, NORTH_COAST, WEST_COUNTRY, groundHeight } from '../../core/terrain.js';
+import { EAST, HILL_COUNTRY, NORTH_COAST, groundHeight } from '../../core/terrain.js';
 import { SEA_LEVEL } from '../../ferry/berths.js';
 import { GROUND_LAYERS } from '../../ground/ground-layers.js';
 
