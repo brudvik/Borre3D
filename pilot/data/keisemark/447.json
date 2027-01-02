@@ -1,0 +1,91 @@
+{
+  "id": "KEISEMARK-447",
+  "title": "Nedre Keisemark 3, mintgrønt hus",
+  "facts": [
+    "To etasjes mintgrønt hus med lysegrått saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees takopplett",
+    "Målt i flyfotoet fra 1964 er huset omtrent 13,2 x 9,8 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002414: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Nedre Keisemark 3",
+  "property": "129/212",
+  "buildings": [
+    {
+      "box": [1152.9, 4295.2, -0.738, 13.2, 9.8, 4.6, 6.8],
+      "shape": "gable",
+      "wall": "#a9c4bb",
+      "roof": "#b9b8b0",
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "dormers": [
+          {
+            "at": 1.32,
+            "width": 4.5,
+            "sill": 4.9,
+            "eave": 6.25,
+            "ridge": 6.55,
+            "shape": "lean",
+            "features": [["F", 0.5, 5.02, 1.3, 1.0]],
+            "back": true
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.12, 1.95, 1.35, 1.15],
+          ["F", 0.38, 1.95, 1.35, 1.15],
+          ["F", 0.62, 1.95, 1.35, 1.15],
+          ["F", 0.88, 1.95, 1.35, 1.15],
+          ["F", 0.12, 3.4, 1.35, 1.15],
+          ["F", 0.38, 3.4, 1.35, 1.15],
+          ["F", 0.62, 3.4, 1.35, 1.15],
+          ["F", 0.88, 3.4, 1.35, 1.15],
+          ["D", 0.5, 1.0, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["F", 0.17, 1.95, 1.35, 1.15],
+          ["F", 0.5, 1.95, 1.35, 1.15],
+          ["F", 0.83, 1.95, 1.35, 1.15]
+        ],
+        "g1": [
+          ["F", 0.5, 1.95, 1.35, 1.15],
+          ["F", 0.5, 3.7, 1.35, 1.15]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.95, 1.35, 1.15],
+          ["F", 0.72, 1.95, 1.35, 1.15],
+          ["F", 0.28, 3.7, 1.35, 1.15],
+          ["F", 0.72, 3.7, 1.35, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1148.2, 4305.5, 3.9],
+      ["broadleaf", 1163.2, 4291.5, 5.6],
+      ["appleInBloom", 1159.2, 4286.5, 4.5],
+      ["appleInBloom", 1169.2, 4287.5, 3.0],
+      ["fruit", 1167.2, 4290.5, 3.1],
+      ["broadleaf", 1165.2, 4282.5, 5.2]
+    ]
+  },
+  "replaces": [[1152.9, 4295.0]]
+}
