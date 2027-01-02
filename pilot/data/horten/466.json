@@ -1,31 +1,38 @@
 {
   "id": "HORTEN-466",
-  "title": "Sverres gate 7B, stort hus med mørkt tak",
+  "title": "Sverres gate 7B, hvitt hus med halvvalmet tak",
   "facts": [
-    "Stort hus med mørkt tak på hjørnet av Sverres gate og Hanchegata, med et lavere tilbygg mot nordøst"
+    "Hvitt hus med brunt halvvalmet tak, slik fargefotoet fra 1960 viser",
+    "Huset ligger på hjørnet av Sverres gate og Hanchegata, med et lavere tilbygg mot nordøst"
   ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002587. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
     "Kartverkets adresseregister: dagens adresse"
   ],
   "missing": [
     "Hvem som bodde i huset",
     "Når huset ble bygd",
-    "Vegger, vinduer og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene"
+    "Veggene mot nordvest, nordøst og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått etter fotoet"
   ],
   "basis": "photo",
-  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "colours": "Fargene er fra Widerøes fargefoto",
   "address": "Sverres gate 7B",
   "property": "20/416",
   "buildings": [
     {
-      "box": [685.4, 2089.8, 0.72, 12.4, 9.6, 4.4, 7.4],
+      "box": [685.4, 2089.8, 0.72, 12.4, 9.6, 4.3, 8.0],
       "shape": "gable",
-      "wall": "#e6e2d4",
-      "roof": "#5d5c5e",
+      "wall": "#e9e8e2",
+      "roof": "#6f4b43",
+      "isOld": true,
       "parts": {
-        "plinth": 0.7,
-        "chimneys": [[-0.4, 0.1, "brick"]],
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "halfHip": 0.4,
+        "boarded": true,
+        "wallKind": 2,
         "annexes": [
           {
             "face": "g",
@@ -37,30 +44,30 @@
             "roof": "lean",
             "features": [["F", 0.5, 1.2, 1.1, 1.2]]
           }
-        ],
-        "boarded": true,
-        "wallKind": 2
+        ]
       },
       "walls": {
         "l1": [
-          ["G", 0.2, 1.2, 1.8, 1.35],
-          ["F", 0.62, 1.35, 1.15, 1.25],
-          ["F", 0.86, 1.35, 1.15, 1.25]
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35]
         ],
         "l-1": [
-          ["F", 0.2, 1.35, 1.15, 1.25],
-          ["F", 0.8, 1.35, 1.15, 1.25],
-          ["D", 0.5, 0.6, 0.95, 2.05, "#7a5632"]
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["D", 0.67, 1.0, 0.95, 2.05]
         ],
         "g1": [
-          ["F", 0.3, 1.35, 1.15, 1.25],
-          ["F", 0.7, 1.35, 1.15, 1.25],
-          ["F", 0.5, 3.9, 1.15, 1.25]
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.6, 0.95, 1.15],
+          ["T", 0.72, 4.6, 0.95, 1.15]
         ],
         "g-1": [
-          ["F", 0.3, 1.35, 1.15, 1.25],
-          ["F", 0.7, 1.35, 1.15, 1.25],
-          ["F", 0.5, 3.9, 1.15, 1.25]
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.6, 0.95, 1.15],
+          ["T", 0.72, 4.6, 0.95, 1.15]
         ]
       }
     }
