@@ -1,0 +1,112 @@
+{
+  "id": "KEISEMARK-700",
+  "title": "Vestre Braarudgate 4, beige hus",
+  "facts": [
+    "To etasjes beige hus med brunt saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees utbygg med altan på taket",
+    "Målt i flyfotoet fra 1964 er huset omtrent 20,0 x 11,5 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002405: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Vestre Braarudgate 4",
+  "property": "128/199",
+  "buildings": [
+    {
+      "box": [1492.8, 3802.2, 1.649, 20.0, 11.5, 5.5, 8.89],
+      "shape": "gable",
+      "wall": "#cfc4ae",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -0.0,
+            "to": 4.0,
+            "out": 2.5,
+            "high": 3.85,
+            "low": 3.85,
+            "roof": "deck",
+            "features": [["T", 0.5, 1.9, 1.1, 1.3]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.06, 1.95, 1.05, 1.35],
+          ["T", 0.19, 1.95, 1.05, 1.35],
+          ["T", 0.31, 1.95, 1.05, 1.35],
+          ["T", 0.44, 1.95, 1.05, 1.35],
+          ["T", 0.81, 1.95, 1.05, 1.35],
+          ["T", 0.94, 1.95, 1.05, 1.35],
+          ["T", 0.06, 4.1, 1.05, 1.35],
+          ["T", 0.19, 4.1, 1.05, 1.35],
+          ["T", 0.31, 4.1, 1.05, 1.35],
+          ["T", 0.44, 4.1, 1.05, 1.35],
+          ["T", 0.69, 4.1, 1.05, 1.35],
+          ["T", 0.81, 4.1, 1.05, 1.35],
+          ["T", 0.94, 4.1, 1.05, 1.35],
+          ["D", 0.6, 3.95, 0.85, 2.0]
+        ],
+        "l-1": [
+          ["T", 0.08, 1.95, 1.05, 1.35],
+          ["T", 0.25, 1.95, 1.05, 1.35],
+          ["T", 0.42, 1.95, 1.05, 1.35],
+          ["T", 0.58, 1.95, 1.05, 1.35],
+          ["T", 0.75, 1.95, 1.05, 1.35],
+          ["T", 0.92, 1.95, 1.05, 1.35],
+          ["T", 0.08, 4.1, 1.05, 1.35],
+          ["T", 0.25, 4.1, 1.05, 1.35],
+          ["T", 0.42, 4.1, 1.05, 1.35],
+          ["T", 0.58, 4.1, 1.05, 1.35],
+          ["T", 0.75, 4.1, 1.05, 1.35],
+          ["T", 0.92, 4.1, 1.05, 1.35],
+          ["D", 0.5, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.5, 4.15, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.15, 1.05, 1.35],
+          ["T", 0.72, 4.15, 1.05, 1.35],
+          ["T", 0.28, 5.77, 0.95, 1.15],
+          ["T", 0.72, 5.77, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 1486.1, 3816.5, 4.1],
+      ["appleInBloom", 1490.1, 3817.5, 3.4],
+      ["fruit", 1498.1, 3821.5, 3.3],
+      ["broadleaf", 1502.1, 3796.5, 5.6],
+      ["fruit", 1483.1, 3814.5, 3.2]
+    ],
+    "bushes": [
+      ["bush", 1502.1, 3800.5, 1.6],
+      ["bush", 1490.1, 3821.5, 1.3]
+    ]
+  },
+  "replaces": [[1491.7, 3802.0]]
+}
