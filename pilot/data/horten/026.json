@@ -48,7 +48,7 @@
             "frame": "#efebdf",
             "signs": [
               ["HORTEN FARVEHANDEL", 1, 7.6, 3, 0.42, "#2f4a5c", "#f0e6cc"],
-              ["Vestfold kafé", 9.4, 13, 5.55, 0.5, null, "#8c2a2a", "script"]
+              ["Vestfold kafé", 9.4, 13, 2.88, 0.5, null, "#8c2a2a", "script", 0.27]
             ]
           },
           "g-1": {
