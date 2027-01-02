@@ -1,0 +1,91 @@
+{
+  "id": "KEISEMARK-477",
+  "title": "Nygata 6, gult hus",
+  "facts": [
+    "Gult hus med rødt saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 14,8 x 8,2 m, og dagens laserhøyder gir et møne 5,9 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002443: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Nygata 6",
+  "property": "130/20",
+  "buildings": [
+    {
+      "box": [533.6, 4527.3, -0.305, 14.8, 8.2, 2.73, 5.86],
+      "shape": "gable",
+      "wall": "#d9b65c",
+      "roof": "#9c4f42",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1.33, 1.05, 1.35],
+          ["T", 0.38, 1.33, 1.05, 1.35],
+          ["T", 0.62, 1.33, 1.05, 1.35],
+          ["T", 0.88, 1.33, 1.05, 1.35],
+          ["D", 0.5, 0.45, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.33, 1.05, 1.35],
+          ["T", 0.5, 1.33, 1.05, 1.35],
+          ["T", 0.83, 1.33, 1.05, 1.35]
+        ],
+        "g1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35],
+          ["T", 0.5, 3.3, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35],
+          ["T", 0.5, 3.3, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [547.4, 4530.0],
+          [533.1, 4534.5]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [531.2, 4535.0],
+          [527.4, 4536.2]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 544.9, 4522.6, 3.5],
+      ["appleInBloom", 539.9, 4518.6, 3.0]
+    ],
+    "bushes": [["bush", 545.9, 4526.6, 1.4]]
+  },
+  "replaces": [[532.0, 4527.0]]
+}
