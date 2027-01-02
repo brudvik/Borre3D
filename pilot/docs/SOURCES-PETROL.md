@@ -47,5 +47,5 @@ HORTEN-348 is Hortens Brændselforretning, which is in the lists too. Its pumps 
 - The new station in Torvgata 9–13 came later. The houses there were to be torn down in March 1964.
 - The old petrol roof at Horten Standard, Storgata 42 (HORTEN-178), was gone in May 1964.
 - Skoppum Landhandleri is in the lists only until 1960/61 (SKOPPUM-003).
-- The stations at Nykirke and Kopstadkrysset are outside the model.
+- The station at Kopstadkrysset is shown, and told of in [SOURCES-NYKIRKE.md](SOURCES-NYKIRKE.md).
 - No source tells of a station by the ferry quay in Moss, the only part of Moss where one can walk.

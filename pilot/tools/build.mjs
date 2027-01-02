@@ -113,8 +113,9 @@ function readScripts(place) {
 function fillPage(styles, scripts) {
   return text('src/page/index.html')
     .replace('<!-- build:about -->', () => text('src/page/about.html'))
-    .replaceAll(/<!-- build:(assumed|assumed-places|credits|contribute|help|places) -->/g, (_, name) =>
-      text(`src/page/${name}.html`),
+    .replaceAll(
+      /<!-- build:(about-places|assumed|assumed-places|credits|contribute|help|places) -->/g,
+      (_, name) => text(`src/page/${name}.html`),
     )
     .replace('<!-- build:styles -->', () => styles)
     .replace('<!-- build:scripts -->', () => scripts);
