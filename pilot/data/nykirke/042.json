@@ -1,0 +1,71 @@
+{
+  "id": "NYKIRKE-042",
+  "title": "Gravkapellet på Nykirke",
+  "from": "1936",
+  "facts": [
+    "Hvitt trekapell fra 1936 med tegltak og fire høye vinduer mot sør. Det står øst for kirken og skrått overfor sakristiet",
+    "I 1958 ble det sprengt ut plass til et kisterom under, og en utvidelse var planlagt i 1962"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 20. juni 1951 (Nasjonalbiblioteket, falt i det fri), nr. 032455",
+    "Skråfoto fra Widerøe, 3. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 141426",
+    "Skråfoto fra Widerøe (Nasjonalbiblioteket, falt i det fri), nr. BK-4501. Katalogen sier 1947, men ledningene over jernbanen viser at det er tatt etter 1957",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Gjengangeren 1958 og 1962 (Nasjonalbiblioteket)"
+  ],
+  "missing": ["Om utvidelsen var ferdig i 1964", "Veggene som ikke sees på bildene. Vinduene der er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "buildings": [
+    {
+      "box": [-3901.4, 4782.8, 0.04, 14.2, 7.6, 3.8, 7.0],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#9a705f",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.4,
+        "chimneys": [],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["S", 0.16, 1.5, 0.85, 1.8],
+          ["S", 0.38, 1.5, 0.85, 1.8],
+          ["S", 0.62, 1.5, 0.85, 1.8],
+          ["S", 0.84, 1.5, 0.85, 1.8]
+        ],
+        "l-1": [
+          ["S", 0.25, 1.5, 0.85, 1.8],
+          ["S", 0.75, 1.5, 0.85, 1.8]
+        ],
+        "g1": [],
+        "g-1": [
+          ["D", 0.5, 0.3, 1.5, 2.4, "#5d4636"],
+          ["k", 0.5, 4.6, 0.8, 0.9]
+        ]
+      }
+    },
+    {
+      "box": [-3891.3, 4783.1, 0.04, 6.2, 5.6, 2.7, 4.8],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#9a705f",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.3,
+        "boarded": true,
+        "chimneys": [],
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [["F", 0.5, 1.2, 1, 1.2]],
+        "l-1": [],
+        "g1": [["D", 0.5, 0.25, 0.95, 2.05, "#5d4636"]],
+        "g-1": []
+      }
+    }
+  ]
+}
