@@ -136,12 +136,15 @@ heights of today and `pipeline/config/islands.json`, with the same keys as `karl
 coarse grid along the fjord from Nykirke, which is used north of the wide landscape in `scene.json`. In the settings,
 `landThen` was land in 1964 and is not today, and `filledLater` the other way around.
 
-## nykirke-land.json, kopstad-land.json, falkensten-land.json, vikveien-land.json, borrevannet-land.json, skogland-land.json
+## nykirke-land.json, kopstad-land.json, falkensten-land.json, keisemark-land.json and the others of the step nykirke
 
-The land from Borrevannet to Breiangen, and from Kopstad to Selvika. One step, `nykirke`, makes all six in the same way as
-`adal-land.json`, from the aerial photo of 1964, today's laser heights and the settings of the same names in
+The land from Borrevannet to Breiangen, from Kopstad to Selvika, and the town from Keisemark to Apenes, with
+`vikveien-land.json`, `borrevannet-land.json`, `skogland-land.json` and `keisemarkskogen-land.json`. One step, `nykirke`,
+makes them all in the same way as `adal-land.json`, from the aerial photo of 1964, today's laser heights and the settings of the same names in
 `pipeline/config`. `skogland` is the woods and fields between the others, with points five metres apart. In the settings,
 `seas` is the water of 1964: where the shore was filled up later, the land slopes down to it. `lake` gives Borrevannet a
 floor, `bridges` are roads over the railway, `changedSince` is ground that is made even, and `sideTracks` lie at the
-station. `west-country.json` is the coarse land farther west, from the photo of 1954, where nobody can walk. Run the step
-again after a change in `data/nykirke` or `data/falkensten` that adds, moves or removes a building.
+station. `simpleHouses` are the houses of the town without a file of their own, `[x, y, angle, length, width, tone,
+height, wall, roof]`; they become `houses` in the land file, and a house file in the same place hides them.
+`west-country.json` is the coarse land farther west, from the photo of 1954, where nobody can walk. Run the step
+again after a change in `data/nykirke`, `data/falkensten` or `data/keisemark` that adds, moves or removes a building.

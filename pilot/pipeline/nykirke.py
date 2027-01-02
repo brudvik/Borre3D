@@ -1,7 +1,8 @@
 """Step ``nykirke``: the ground from Nykirke and Kopstad to Falkensten, and along Vikveien.
 
 It writes data/nykirke-land.json, kopstad-land.json, falkensten-land.json, vikveien-land.json, borrevannet-land.json
-(the farms east of the lake) and skogland-land.json (the woods between the others, with fewer points), the pictures of
+(the farms east of the lake), keisemark-land.json (the town from Apenes to Keisemark, with its simple houses),
+skogland-land.json and keisemarkskogen-land.json (the woods between the others, with fewer points), the pictures of
 their tiles, and data/west-country.json with the coarse land around them (west_country.py). The roads, the drives, the
 yards, the ponds and the shore are in the files of the same names in config/. They were traced in the aerial photos of
 18 May 1964 and, west of Nykirke, of 14 June 1954 (norgeibilder.no), from lines in OpenStreetMap. The heights are
@@ -43,6 +44,8 @@ AREAS = {
     "vikveien": Canvas(west=-2160, north=5480, scale=1, width=840, height=2900),
     "borrevannet": Canvas(west=-1020, north=4700, scale=1, width=780, height=2120),
     "skogland": Canvas(west=-4080, north=7780, scale=1, width=4040, height=5200),
+    "keisemark": Canvas(west=-100, north=5124, scale=1, width=1700, height=3044),
+    "keisemarkskogen": Canvas(west=-280, north=4900, scale=1, width=500, height=2800),
 }
 
 
@@ -166,11 +169,12 @@ def make_place(name, coarse):
     lines = {key: config[key] for key in ("nykirkeLoop", "nykirkeGoods") if key in config}
     if name == "nykirke":
         lines["northLine"] = main_line_north()
-    others = ("skoppum-north", "solhoiden", "islands", "apenes", *(other for other in AREAS if other != name))
+    others = ("skoppum-north", "solhoiden", "islands", "apenes", "semb", "lystlunden",
+              *(other for other in AREAS if other != name))
     beside = tuple(other for other in others if (DATA / f"{other}-land.json").exists())
     return make_farmland(Farmland(
         name=name, photos="nykirke", area=AREAS[name], laser=_laser_height, ground=_ground, tracks=lines,
-        passing=(main_line_north(),), houses=("nykirke", "falkensten"), beside=beside,
+        passing=(main_line_north(),), houses=("nykirke", "falkensten", "keisemark"), beside=beside,
         spacing=config["spacing"], coarse=coarse, bridged=_bridged if config.get("bridges") else None))
 
 

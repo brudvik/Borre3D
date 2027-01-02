@@ -36,6 +36,8 @@ globalThis.DATA = {
   'vikveien-land': JSON.parse(read('data/vikveien-land.json')),
   'borrevannet-land': JSON.parse(read('data/borrevannet-land.json')),
   'skogland-land': JSON.parse(read('data/skogland-land.json')),
+  'keisemark-land': JSON.parse(read('data/keisemark-land.json')),
+  'keisemarkskogen-land': JSON.parse(read('data/keisemarkskogen-land.json')),
   'west-country': JSON.parse(read('data/west-country.json')),
 };
 const railway = await import('../../src/railway/alignment.js');

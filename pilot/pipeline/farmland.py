@@ -53,9 +53,10 @@ class Farmland:
 
 
 def _clear_scene(scene, config, place):
-    """Take the simple trees out where the tiles lie. Write the scene only if something goes."""
+    """Take the simple trees out where the tiles lie, and the simple houses where the settings have better ones. Write
+    the scene only if something goes."""
     gone = 0
-    for name, at in SMALL_TREES:
+    for name, at in (*SMALL_TREES, *([("farHouses", 0)] if "simpleHouses" in config else [])):
         x, y = np.array([item[at:at + 2] for item in scene[name]], float).T
         hidden = np.any([(x > w) & (x < e) & (y > s) & (y < n)
                          for w, s, e, n in (tile["area"] for tile in config["tiles"])], axis=0)
@@ -64,7 +65,7 @@ def _clear_scene(scene, config, place):
     if gone or any(scene.get(name) != line for name, line in place.tracks.items()):
         scene.update(place.tracks)
         write_json(DATA / "scene.json", scene)
-    print(f"{gone} trees taken out of scene.json")
+    print(f"{gone} trees and houses taken out of scene.json")
 
 
 def _find_woods(image, config, closed, place):
@@ -132,10 +133,10 @@ def _in_ditch(dark, rows, columns):
     return line
 
 
-def _houses(place):
+def _houses(place, config):
     """The boxes of the houses in the area and around it."""
     return [building["box"] for folder in place.houses for file in (DATA / folder).glob("*.json")
-            for building in read_json(file)["buildings"]]
+            for building in read_json(file)["buildings"]] + config.get("simpleHouses", [])
 
 
 def _outside(areas, x, y):
@@ -198,7 +199,8 @@ def make_farmland(place):
     _clear_scene(scene, config, place)
     heights, graded = place.ground(config, place.area)
     image = read_photo(place.photos, config["photos"], place.area)
-    closed = np.any([hidden_by_houses(folder, place.area) for folder in place.houses], axis=0)
+    simple = config.get("simpleHouses", [])
+    closed = np.any([hidden_by_houses(folder, place.area, simple) for folder in place.houses], axis=0)
     seas = config.get("seas", [config["sea"]] if "sea" in config else [])
     sea = place.area.draw_polygons(seas) > 127
     ponds = config.get("ponds", [])
@@ -211,10 +213,10 @@ def make_farmland(place):
     roads = [Road(name, line, width, *(surface or [GRAVEL])) for name, line, width, *surface in config["roads"]]
     tiles, bridges = _tiles(config, scene, heights, graded, place)
     for tile in config["tiles"]:
-        write_tile(config, roads, tile, colours, place.area, houses=_houses(place), bridges=bridges)
+        write_tile(config, roads, tile, colours, place.area, houses=_houses(place, config), bridges=bridges)
     narrow = [road for road in graded if road[3] >= 2.9]
     write_json(DATA / f"{place.name}-land.json", dict(
-        tiles=tiles, bridges=bridges, ponds=ponds,
+        tiles=tiles, bridges=bridges, ponds=ponds, houses=config.get("simpleHouses", []),
         trees=_plant(config, image, woods, closed, rng, place), verges=make_verges(config, narrow),
         **{name: config[name] for name in ("fences", "bushRows", "poleLines")}))
     return image, woods, heights

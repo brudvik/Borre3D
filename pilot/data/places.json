@@ -154,5 +154,14 @@
   "selvika": [300, 5366, 95, 1, 0],
   "selvikabrygga": [408, 5346, 110, -3, 0],
   "soelvkronen": [690, 5030, 25, -2, 0],
-  "knudsroed": [-640, 3070, 300, 3, 0]
+  "knudsroed": [-640, 3070, 300, 3, 0],
+  "lillaasskole": [476, 4328, 300, 1, 0],
+  "aasenterrasse": [1152, 3800, 325, 4, 0],
+  "olavsgate": [636, 2876, 62, 2, 0],
+  "gartnerhallen": [724, 3119, 0, 2, 0],
+  "apenesbukta": [834, 4750, 35, -2, 0],
+  "bankloekka": [1479, 4240, 300, -1, 0],
+  "roereaasen": [600, 3842, 105, -1, 0],
+  "braaruddammen": [612, 4182, 170, -4, 0],
+  "knutsroedgrenda": [-278, 4532, 140, 2, 0]
 }

@@ -1,0 +1,56 @@
+# Sources for Keisemark, Braarudåsen, Holtandalen and Apenes
+
+The part of Horten between the centre, the hospital, Borrevannet and Apenes: where it is from, and what is assumed. The
+houses with a card have files in `pilot/data/keisemark`. All the others are `simpleHouses` in
+`pipeline/config/keisemark.json`, and the ground comes from the step `nykirke`.
+
+GJ is Gjengangeren, read at the National Library of Norway. Newspaper text was read by a machine.
+
+## The simple houses
+
+- **Where they stand, how large they are and which way they turn**: the aerial photo of 18 May 1964 (©norgeibilder.no).
+  About 6350 footprints of today (OpenStreetMap contributors, ODbL) were laid over the photo, and a classifier told
+  which of them had a roof there in 1964. It was trained on houses marked by eye, and the result was then looked over
+  by eye, sheet by sheet. Houses that are gone today were drawn by hand in the photo.
+- **Heights** are from today's laser (Kartverket, CC BY 4.0) where the house still stands. Elsewhere they are assumed.
+- **Roof and wall colours** are assumed. The photo is black and white.
+- A few garages and sheds may be missing, and a house rebuilt after 1964 may have the plan of today.
+
+## The ground
+
+- **Roads and paths** are the lines of OpenStreetMap that the photo shows, moved where the photo shows another line, and
+  lanes that are gone were traced in the photo: the old end of Kongeveien, Dammyrveien, the road through Knutsrød, and
+  the path along the shore. Which streets had asphalt is assumed.
+- **Roads, car parks and fills from after 1964** are evened out. The shore is that of the photo.
+- **The ponds on Braarudåsen** have the height of the ground there today. Their use is not known: perhaps basins for
+  the waterworks.
+
+## The houses with a card (KEISEMARK-001 to 057)
+
+- **Lillås school** (001): GJ 16 January, 7 September and 23 September 1960. Flat roofs, wings, covered way and yard
+  are from the photo of 1964. Which wing was used for what, and the walls, are assumed.
+- **Åsen terrasse** (002 to 009): GJ 7 May 1958 about the gables. The first society had flats from March 1948. Which
+  blocks belonged to the first is not known. The number of storeys is from the laser.
+- **Wistings vei** (010 to 019): GJ 8 and 15 March 1952 and 17 January 1953 about the building societies.
+- **The grocer in Olavs gate** (020): opened on 10 February 1958 (Horten leksikon), and in a list of 7 March 1963 in GJ.
+- **The co-operative shop** (021): GJ 4 November 1960 and 13 February 1962.
+- **Gartnerhallen** (022): GJ 24 December 1963 about the bus stop in Grønligaten. That this was the building is likely,
+  but not certain.
+- **The basin of the navy yard** (036): GJ 21 April 1964, and Horten leksikon, «Bassengbakken». It was filled in later,
+  so its depth is not known.
+- **Røreåsen** (037): [Lokalhistoriewiki](https://lokalhistoriewiki.no/wiki/Horten_kommunes_historiske_turstier) and
+  Horten leksikon about the battery planned in 1903. The pits are measured in the photo; the height of the banks is
+  assumed.
+- **Two barracks at Sølvkronen** were to be torn down in 1958 (GJ 13 September 1958). They are not in the photo of 1964.
+- **Street names**: Tomtegata and Seljestien got theirs in May 1959 (GJ 22 May 1959). Cards use the address of today.
+
+## The shore
+
+- **The piers and the boats** are measured in the photo, in `src/falkensten/apenes-bay-places.js`. Thin lines beside the
+  boats are taken to be masts. The kinds and colours of the boats are assumed.
+- **The bathing pier** ends in a platform. It is probably that of Keisemarkens badehus from 1853 (GJ 18 June 1953).
+
+## Not read
+
+Borreminne 1992, 1995, 2004 and 2005 have articles about the waterworks, the building societies and the battery. Their
+full texts could not be read on the net.

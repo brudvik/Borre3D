@@ -1,7 +1,7 @@
 /**
  * @file Tests the houses that have one file each, in `data/aasgaardstrand`, `data/adal`, `data/borre`, `data/horten`,
- * `data/granly`, `data/karljohansvern`, `data/langgrunn`, `data/moss`,
- * `data/nykirke`, `data/semb`, `data/skoppum` and `data/bastoy`.
+ * `data/granly`, `data/karljohansvern`, `data/keisemark`, `data/langgrunn`,
+ * `data/moss`, `data/nykirke`, `data/semb`, `data/skoppum` and `data/bastoy`.
  */
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
@@ -27,6 +27,7 @@ const FOLDERS = {
   'pilot/data/horten': ['HORTEN', [100, 1600, 2600, 5200]],
   'pilot/data/islands': ['OYENE', [-1100, 5880, 2540, 7990]],
   'pilot/data/karljohansvern': ['KARLJOHANSVERN', [1400, 4250, 2700, 5900]],
+  'pilot/data/keisemark': ['KEISEMARK', [-460, 2080, 1800, 5150]],
   'pilot/data/langgrunn': ['LANGGRUNN', [700, 400, 1500, 1400]],
   'pilot/data/moss': ['MOSS', [11000, 4000, 12500, 5500]],
   'pilot/data/nykirke': ['NYKIRKE', [-7500, 500, -1000, 9000]],

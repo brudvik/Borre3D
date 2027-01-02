@@ -30,8 +30,8 @@ SCENE.westTiles.push(DATA.east.harbour);
 
 /**
  * Skoppum and the land north of it, Bastøy, Lystlunden, the hospital, the folkeskole, the brewery, Semb, Glenne,
- * Solhøiden, Apenes, Langgrunn, Steinsnes, Karljohansvern, the islands, the Adal valley, Nykirke and Falkensten have
- * files of their own with the ground, the trees and what stands along the roads.
+ * Solhøiden, Apenes, Langgrunn, Steinsnes, Karljohansvern, the islands, the Adal valley, Nykirke, Falkensten and
+ * Keisemark have files of their own with the ground, the trees and what stands along the roads.
  */
 export const LANDS = [
   'skoppum',
@@ -59,6 +59,8 @@ export const LANDS = [
   'vikveien',
   'borrevannet',
   'skogland',
+  'keisemark',
+  'keisemarkskogen',
 ].map((name) => DATA[`${name}-land`]);
 
 for (const { tiles, bridges, ponds, bushes = [], houses = [] } of LANDS) {
