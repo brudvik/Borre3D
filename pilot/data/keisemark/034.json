@@ -2,24 +2,26 @@
   "id": "KEISEMARK-034",
   "title": "Kiellands gate 3",
   "facts": [
-    "Sammensatt hus med flere valmtak og en smal hage ned mot gata, nær krysset med Falkenstensveien"
+    "Sammensatt hus med flere valmtak og en smal hage ned mot gata, nær krysset med Falkenstensveien",
+    "Widerøes fargefoto fra juli 1960 viser huset hvitt med brunt tegltak og flere takoppletter"
   ],
   "sources": [
     "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002425: farger",
     "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
     "Kartverkets adresseregister: dagens adresse"
   ],
-  "missing": ["Hvem som bodde der i 1964", "Når huset ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "missing": ["Hvem som bodde der i 1964", "Når huset ble bygd", "Vinduer og dører. De er antatt"],
   "basis": "photo",
-  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "colours": "Fargene er fra Widerøes fargefoto",
   "address": "Kiellands gate 3B",
   "property": "130/284",
   "buildings": [
     {
       "box": [425.5, 4804.5, -0.7, 15, 7, 4.8, 7.8],
       "shape": "gable",
-      "wall": "#e4ddcb",
-      "roof": "#9a5f4b",
+      "wall": "#e9e8e2",
+      "roof": "#6f4b43",
       "isOld": true,
       "parts": {
         "plinth": 0.5,
@@ -63,8 +65,8 @@
     {
       "box": [436, 4805, 0.87, 15, 6.6, 4.8, 7.8],
       "shape": "gable",
-      "wall": "#e4ddcb",
-      "roof": "#9a5f4b",
+      "wall": "#e9e8e2",
+      "roof": "#6f4b43",
       "isOld": true,
       "parts": {
         "plinth": 0.5,
