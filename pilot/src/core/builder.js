@@ -5,8 +5,27 @@ import { placedBox } from './box-shape.js';
 import { vec3 } from './helpers.js';
 import { paint } from './materials.js';
 import { addMesh, buildGeometry, mergeGeometries, obstacles } from './meshes.js';
+import { mergeByPaint } from './mixed-paint.js';
 import { keepStill } from './still-things.js';
 import { windowMaterial } from './window-glass.js';
+
+/** Whether the builders only tell what is in the way, and make no shapes. */
+const measuring = { isOn: false };
+
+/**
+ * Builds without making any shapes, for what will only be drawn when somebody comes near. What is in the way, and
+ * where the chimneys are, is known at once.
+ *
+ * @param {Function} build - builds with the builders in this file
+ */
+export function withoutShapes(build) {
+  measuring.isOn = true;
+  try {
+    build();
+  } finally {
+    measuring.isOn = false;
+  }
+}
 
 /**
  * Buildings drawn one by one: all boxes that share a material are merged into one mesh.
@@ -34,13 +53,17 @@ export function createBuilder(x, y, z, angle, shared) {
     K.get(mat).push(geometry);
   };
   const add = (geometry, mat, X, Y, Z, rx = 0, rotY = 0, rz = 0) => {
+    if (measuring.isOn) return;
     const g = geometry.index ? geometry.toNonIndexed() : geometry;
     collect(g.applyMatrix4(place(X, Y, Z, rx, rotY, rz)), mat);
   };
   // Y is the underside
-  const box = (w, h, d, mat, X, Y, Z, rx = 0, rotY = 0, rz = 0) =>
+  const box = (w, h, d, mat, X, Y, Z, rx = 0, rotY = 0, rz = 0) => {
+    if (measuring.isOn) return;
     collect(placedBox([w, h, d], place(X, Y + h / 2, Z, rx, rotY, rz), !mat.userData.isGlass), mat);
+  };
   const face = (mat, ...p) => {
+    if (measuring.isOn) return;
     const positions = [],
       uvs = [],
       a = vec3(...p[1]).sub(vec3(...p[0])),
@@ -112,12 +135,10 @@ export function createBuilder(x, y, z, angle, shared) {
   };
   // with a group, the parts follow the group instead of the place given above
   const finish = (group) => {
-    for (const [mat, l] of K) {
-      const o = addMesh(mergeGeometries(l), mat);
-      if (group) {
-        group.add(o);
-        continue;
-      }
+    // what moves may change its colours and lamps, so there the materials are kept apart
+    if (group) for (const [mat, l] of K) group.add(addMesh(mergeGeometries(l), mat));
+    for (const [shape, mat] of group ? [] : mergeByPaint(K)) {
+      const o = addMesh(shape, mat);
       o.position.set(x, z, -y);
       o.rotation.y = angle;
       keepStill(o);

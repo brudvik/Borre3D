@@ -82,6 +82,13 @@ When a rule is broken, split or document the code. Do not raise the limits.
   what is large enough to be seen from where the visitor is, and three.js never looks at the rest. Things that may
   move go through `core/small-things.js`. Trees, bushes and leaves are divided in squares by `core/squares.js`, and trees
   far away have a simple shape (`vegetation/simple-trees.js`).
+- **Houses are built when the visitor comes near.** The houses with files lie in tiles of 260 m. Where no house in a tile
+  has a shop front, a room or hand-drawn parts, the tile waits: `houses/nearby-houses.js` builds it a little in every
+  frame when its middle is nearer than 800 m, and throws it away beyond 1200 m. Until then its simple houses are shown.
+  What a house puts in the way of the visitor is known from the start. So `buildHouse` and `buildTownFence` may only use
+  builders with a shared tile, and must not add meshes, lamps or sounds of their own.
+- **Plain paints are drawn together.** `core/mixed-paint.js` stores the colour in the corners of the shapes, so that all
+  paints that only differ in colour take one call to the graphics card. Do not change the colour of a `paint()` later.
 - **The ground** is laid in blocks with fewer points far away (`ground/ground-blocks.js`).
 - **Memory**: `core/compact-geometry.js` shortens the shapes that never change, and lets go of the browser's copy when the
   graphics card has them. Do not read or change `position`, `normal` or `uv` of a merged mesh after the first frame.

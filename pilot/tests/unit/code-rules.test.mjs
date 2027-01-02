@@ -87,7 +87,7 @@ test('every top-level name in the model is documented', () => {
     .filter(({ name }) => name.startsWith('pilot/src/') || name.startsWith('pilot/tools/'))
     .flatMap(({ name, lines }) =>
       lines.flatMap((line, i) => {
-        const declared = line.match(/^(?:export )?(?:async )?(?:function|const|let|class) (\w+)/);
+        const declared = line.match(/^(?:export )?(?:async )?(?:function\*?|const|let|class) (\w+)/);
         return declared && !lines[i - 1]?.endsWith('*/') ? [`${name}:${i + 1}: ${declared[1]}`] : [];
       }),
     );

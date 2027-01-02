@@ -2,6 +2,7 @@
  * @file Which houses count as old houses or outbuildings, their colours, and the windows read from photos.
  */
 import { addMesh } from '../core/meshes.js';
+import { mergeByPaint } from '../core/mixed-paint.js';
 import { keepStill } from '../core/still-things.js';
 
 /** Parts of ordinary houses, collected per 260 m tile. */
@@ -15,6 +16,24 @@ const sharedTiles = new Map();
  */
 export const sharedTileKey = (x, y) => Math.floor(x / 260) + ',' + Math.floor(y / 260);
 
+/** Where the parts go while one tile is built by itself. Otherwise null. */
+const gathering = { parts: null };
+
+/**
+ * Collects all parts that are made in one map, whatever tile they lie in.
+ *
+ * @param {Map} parts - by material
+ * @param {Function} build - makes the parts
+ */
+export function gatherParts(parts, build) {
+  gathering.parts = parts;
+  try {
+    build();
+  } finally {
+    gathering.parts = null;
+  }
+}
+
 /**
  * Material map shared by all houses in the same 260 m tile.
  *
@@ -22,9 +41,54 @@ export const sharedTileKey = (x, y) => Math.floor(x / 260) + ',' + Math.floor(y 
  * @param {number} y - metres north of the origin
  */
 export function sharedTile(x, y) {
+  if (gathering.parts) return gathering.parts;
   const k = sharedTileKey(x, y);
   if (!sharedTiles.has(k)) sharedTiles.set(k, new Map());
   return sharedTiles.get(k);
+}
+
+/**
+ * The middle of a tile. Its meshes are measured from there: some kilometres from the origin, numbers of 32 bits are
+ * too coarse for the shader of the window glass.
+ *
+ * @param {string} tile - its name
+ * @returns {number[]} metres east and north
+ */
+const tileMiddle = (tile) => tile.split(',').map((index) => (Number(index) + 0.5) * 260);
+
+/**
+ * The shapes of a tile, one at a time.
+ *
+ * @param {string} tile - the name of the tile that they are measured from
+ * @param {Map} parts - by material, in their places in the world
+ * @returns {Generator<Array>} geometry and material
+ */
+export function* mergeTileParts(tile, parts) {
+  const [east, north] = tileMiddle(tile);
+  for (const [geometry, material] of mergeByPaint(parts)) {
+    const { array } = geometry.attributes.position;
+    for (let k = 0; k < array.length; k += 3) {
+      array[k] -= east;
+      array[k + 2] += north;
+    }
+    yield [geometry, material];
+  }
+}
+
+/**
+ * Puts such a shape where it belongs.
+ *
+ * @param {string} tile - the name of the tile
+ * @param {THREE.BufferGeometry} geometry - from `mergeTileParts`
+ * @param {THREE.Material} material - what it is made of
+ * @param {Object} [range] - when it is shown, as in `keepStill`
+ * @returns {Object} the thing, as from `keepStill`
+ */
+export function placeTilePart(tile, geometry, material, range) {
+  const [east, north] = tileMiddle(tile);
+  const mesh = addMesh(geometry, material, !material.userData.noShadow && !material.userData.isGlass);
+  mesh.position.set(east, 0, -north);
+  return keepStill(mesh, range);
 }
 
 /**
@@ -33,36 +97,9 @@ export function sharedTile(x, y) {
  * @param {function(string): Object} [rangeOf] - when the meshes of a tile are shown, as in `keepStill`
  */
 export function flushSharedTiles(rangeOf = () => ({})) {
-  for (const [tile, K] of sharedTiles) {
-    // measured from the middle of the tile: some kilometres from the origin, numbers of 32 bits are too coarse for the
-    // shader of the window glass
-    const [east, north] = tile.split(',').map((index) => (Number(index) + 0.5) * 260);
-    for (const [mat, l] of K) {
-      let n = 0;
-      for (const g of l) n += g.attributes.position.count;
-      const p = new Float32Array(n * 3),
-        q = new Float32Array(n * 3),
-        u = new Float32Array(n * 2);
-      let i = 0;
-      for (const g of l) {
-        p.set(g.attributes.position.array, i * 3);
-        q.set(g.attributes.normal.array, i * 3);
-        if (g.attributes.uv) u.set(g.attributes.uv.array, i * 2);
-        i += g.attributes.position.count;
-      }
-      for (let k = 0; k < p.length; k += 3) {
-        p[k] -= east;
-        p[k + 2] += north;
-      }
-      const g = new THREE.BufferGeometry();
-      g.setAttribute('position', new THREE.BufferAttribute(p, 3));
-      g.setAttribute('normal', new THREE.BufferAttribute(q, 3));
-      g.setAttribute('uv', new THREE.BufferAttribute(u, 2));
-      const mesh = addMesh(g, mat, !mat.userData.noShadow && !mat.userData.isGlass);
-      mesh.position.set(east, 0, -north);
-      keepStill(mesh, rangeOf(tile));
-    }
-  }
+  for (const [tile, parts] of sharedTiles)
+    for (const [geometry, material] of mergeTileParts(tile, parts))
+      placeTilePart(tile, geometry, material, rangeOf(tile));
   sharedTiles.clear();
 }
 

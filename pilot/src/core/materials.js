@@ -7,12 +7,12 @@ import { patchMaterial } from '../shading/patch-material.js';
  * Standard material with the patched shader; `kind` picks the surface relief.
  *
  * @param {Object} settings - for MeshStandardMaterial, with `kind`, and `glows` for things in lamplight, which the
- *   shadows of the clouds do not reach at night
+ *   shadows of the clouds do not reach at night, and `mixed` for shapes that bring their own colours
  */
-export function standardMaterial({ kind, glows, ...options }) {
+export function standardMaterial({ kind, glows, mixed, ...options }) {
   return patchMaterial(
     new THREE.MeshStandardMaterial({ roughness: 0.93, metalness: 0, envMapIntensity: 0.35, ...options }),
-    { ...(kind && { kind }), ...(glows && { glows }) },
+    { ...(kind && { kind }), ...(glows && { glows }), ...(mixed && { mixed }) },
   );
 }
 
@@ -45,13 +45,14 @@ const materialCache = {};
  * @param {Object} [options] - settings
  */
 export function paint(colour, options = {}) {
-  return (
-    materialCache[colour + JSON.stringify(options)] ||
-    (materialCache[colour + JSON.stringify(options)] = standardMaterial({
-      color: linearColour(colour),
-      ...options,
-    }))
-  );
+  const settings = JSON.stringify(options);
+  const name = colour + settings;
+  if (!materialCache[name]) {
+    materialCache[name] = standardMaterial({ color: linearColour(colour), ...options });
+    // what shines is switched on and off, and pictures have no single colour
+    if (!/map|emissive|glows|transparent/i.test(settings)) materialCache[name].userData.settings = settings;
+  }
+  return materialCache[name];
 }
 
 /**

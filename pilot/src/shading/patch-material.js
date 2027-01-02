@@ -40,6 +40,7 @@ export function patchMaterial(material, options = {}) {
   varying vec3 vBaked;
   varying float vHeight;
   ${options.baked ? 'attribute vec3 baked;' : ''}
+  ${options.mixed ? 'attribute vec4 mixedPaint; varying vec3 vPaint;' : ''}
   ${options.vertexHead || ''}
 `,
       )
@@ -47,6 +48,7 @@ export function patchMaterial(material, options = {}) {
         '#include <begin_vertex>',
         `#include <begin_vertex>
   ${options.baked ? 'vBaked=baked;' : 'vBaked=vec3(0.);'}
+  ${options.mixed ? 'vPaint = mixedPaint.rgb;' : ''}
   vHeight = ${options.baked ? 'baked.y' : 'uv.y'};
   ${
     options.sway
@@ -105,6 +107,7 @@ export function patchMaterial(material, options = {}) {
   varying vec3 vWorldNormal;
   varying vec3 vBaked;
   varying float vHeight;
+  ${options.mixed ? 'varying vec3 vPaint;' : ''}
   ${CLOUD_GLSL}
   ${WET_GLSL}
   ${RELIEF_GLSL}
@@ -127,6 +130,8 @@ export function patchMaterial(material, options = {}) {
 #include <tonemapping_fragment>
 `,
       );
+    // the colours are stored as their square roots, see mixed-paint.js
+    if (options.mixed) f = f.replace('#include <map_fragment>', 'diffuseColor.rgb = vPaint * vPaint;');
     // a card of leaves that is seen from its edge would be a streak
     if (options.cards)
       f = f.replace(

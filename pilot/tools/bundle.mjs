@@ -8,7 +8,7 @@ import path from 'node:path';
 /** An import statement, as Prettier writes it. */
 const IMPORT = /^import (?:\{([^}]*)\} from )?'([^']+)';\n/gm;
 /** A top-level declaration. */
-const DECLARATION = /^(?:export )?(?:async )?(?:function|const|let|class) (\w+)/gm;
+const DECLARATION = /^(?:export )?(?:async )?(?:function\*?|const|let|class) (\w+)/gm;
 
 /**
  * Reads one module.
@@ -32,7 +32,7 @@ export function readModule(file) {
       .filter((match) => match[0].startsWith('export'))
       .map((match) => match[1]),
   );
-  const code = source.replace(IMPORT, '').replace(/^export (?=async |function |const |let |class )/gm, '');
+  const code = source.replace(IMPORT, '').replace(/^export (?=async |function\*? |const |let |class )/gm, '');
   return { file, imports, names, exports, code };
 }
 

@@ -8,6 +8,7 @@ import { byId } from './core/helpers.js';
 import { endLoading } from './core/loading-screen.js';
 import { obstacles } from './core/meshes.js';
 import { prepareGraphics } from './core/prepare-graphics.js';
+import { buildNearbyHouses, builtTiles } from './houses/nearby-houses.js';
 import { herds } from './life/livestock.js';
 import { renderer, scene, view } from './core/stage.js';
 import { state } from './core/state.js';
@@ -134,6 +135,7 @@ async function openModel() {
   openAddress(location.hash.slice(1));
   openTime();
   initWeather();
+  buildNearbyHouses(new THREE.Vector3(state.x, 0, -state.y), Infinity);
   await prepareGraphics(0.36);
   state.ready = true;
   // the first frame takes longer than the others
@@ -152,6 +154,7 @@ const testApi = {
   keys,
   info: renderer.info,
   selectHouse,
+  builtTiles,
   goToHouse,
   goToPlace,
   pickHouse,

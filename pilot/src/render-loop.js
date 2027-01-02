@@ -11,6 +11,7 @@ import { leaveOutSmallThings } from './core/small-things.js';
 import { state } from './core/state.js';
 import { showStillThings } from './core/still-things.js';
 import { groundHeight } from './core/terrain.js';
+import { buildNearbyHouses } from './houses/nearby-houses.js';
 import { showGrass } from './ground/grass.js';
 import { drawCompass } from './hud/compass.js';
 import { drawMap } from './hud/map/map-view.js';
@@ -156,6 +157,7 @@ export function renderFrame(now) {
   updateLife(dt);
   leaveOutSmallThings(camera.position, scene.fog.far);
   aimSun();
+  buildNearbyHouses(camera.position);
   showStillThings(camera.position, scene.fog.far, sharedUniforms.daylight.value < 0.9);
   updateStones(camera.position);
   sharedUniforms.uCamera.value.copy(camera.position);

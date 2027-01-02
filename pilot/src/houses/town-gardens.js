@@ -18,7 +18,8 @@ import { raiseBarnRamp } from './barn-ramps.js';
 import { raiseCurvedRamp } from './curved-ramps.js';
 import { buildBellFrame } from './belfries.js';
 import { buildGardenDetails } from './garden-details.js';
-import { sharedTile } from './house-types.js';
+import { sharedTile, sharedTileKey } from './house-types.js';
+import { buildWhenNear } from './nearby-houses.js';
 import { buildBasin, buildHotbeds, buildTownGlasshouse } from './market-gardens.js';
 import { stringPoleLine } from './pole-lines.js';
 import { TOWN } from './town-records.js';
@@ -195,8 +196,11 @@ export function buildTownGardens() {
   const hedges = [...DATA.plots.hedges];
   [...DATA.plots.fences, ...ofLands('fences')].forEach(buildTownFence);
   ofLands('poleLines').forEach(stringPoleLine);
-  for (const { garden = {} } of TOWN) {
-    garden.fences?.forEach(buildTownFence);
+  for (const { garden = {}, buildings } of TOWN) {
+    for (const fence of garden.fences ?? [])
+      // dry walls are laid stone by stone, with meshes of their own
+      if (fence[1] == 'stone' || !buildings[0]) buildTownFence(fence);
+      else buildWhenNear(sharedTileKey(...buildings[0].box), () => buildTownFence(fence));
     garden.flagpoles?.forEach(raiseFlagpole);
     garden.goals?.forEach(raiseGoal);
     garden.pumps?.forEach(setUpPump);

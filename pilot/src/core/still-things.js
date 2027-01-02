@@ -132,6 +132,31 @@ export function switchThings(things, isOn) {
 }
 
 /**
+ * Changes where a thing gives way to something with more details.
+ *
+ * @param {Object} thing - from `keepStill`
+ * @param {number} metres - shown when the eyes are not nearer than this, and always when it is 0
+ */
+export function giveWayAt(thing, metres) {
+  thing.farther = metres;
+  lastSight.eyes = null;
+}
+
+/**
+ * Takes things away for good, and gives their memory back.
+ *
+ * @param {Object[]} things - from `keepStill`
+ */
+export function discardThings(things) {
+  const gone = new Set(things);
+  const left = allStill.filter((thing) => !gone.has(thing));
+  allStill.length = 0;
+  for (const thing of left) allStill.push(thing);
+  for (const { mesh } of things) mesh.geometry.dispose();
+  lastSight.eyes = null;
+}
+
+/**
  * Picks out the things that can be seen. Call this when the camera is in place.
  *
  * @param {THREE.Vector3} eyes - where the camera is

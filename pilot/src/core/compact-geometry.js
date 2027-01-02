@@ -8,7 +8,7 @@
 import { scene } from './stage.js';
 
 /** The numbers of a shape that are put on the graphics card once and for all. */
-const LASTING = ['position', 'normal', 'uv', 'color', 'baked'];
+const LASTING = ['position', 'normal', 'uv', 'color', 'baked', 'mixedPaint'];
 
 /** Kinds of numbers for directions. The ground is smooth, and shows steps in the light sooner than a house does. */
 const DIGITS = {
@@ -41,6 +41,25 @@ function forgetNumbers() {
 }
 
 /**
+ * Makes one shape take less memory. It must not change after this.
+ *
+ * @param {THREE.BufferGeometry} geometry - the shape
+ * @param {Map} [shortened] - directions that were shortened before, for shapes that share them
+ */
+export function compactShape(geometry, shortened = new Map()) {
+  const { attributes, index } = geometry;
+  if (!geometry.boundingSphere) geometry.computeBoundingSphere();
+  const { normal } = attributes;
+  if (normal?.itemSize == 3 && normal.array instanceof Float32Array) {
+    if (!shortened.has(normal))
+      shortened.set(normal, shortenNormals(normal, index ? DIGITS.ground : DIGITS.house));
+    geometry.setAttribute('normal', shortened.get(normal));
+  }
+  for (const lasting of [...LASTING.map((name) => attributes[name]), index])
+    lasting?.onUpload?.(forgetNumbers);
+}
+
+/**
  * Goes through all shapes in the scene. Call this when everything is built, and before the first frame.
  */
 export function compactGeometry() {
@@ -48,15 +67,6 @@ export function compactGeometry() {
   scene.traverse(({ geometry }) => {
     if (!geometry?.userData.isFixed || seen.has(geometry)) return;
     seen.add(geometry);
-    const { attributes, index } = geometry;
-    if (!geometry.boundingSphere) geometry.computeBoundingSphere();
-    const { normal } = attributes;
-    if (normal?.itemSize == 3 && normal.array instanceof Float32Array) {
-      if (!shortened.has(normal))
-        shortened.set(normal, shortenNormals(normal, index ? DIGITS.ground : DIGITS.house));
-      geometry.setAttribute('normal', shortened.get(normal));
-    }
-    for (const lasting of [...LASTING.map((name) => attributes[name]), index])
-      lasting?.onUpload?.(forgetNumbers);
+    compactShape(geometry, shortened);
   });
 }

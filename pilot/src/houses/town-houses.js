@@ -18,11 +18,30 @@ import { buildTownLandmarks } from '../landmarks/town-landmarks.js';
 import { buildSimpleHouses } from './distant-houses.js';
 import { ROOF_COLOURS, WALL_COLOURS, flushSharedTiles, sharedTileKey } from './house-types.js';
 import { buildHouse } from './house.js';
+import { DETAIL_REACH, buildWhenNear, finishPlan, planTile } from './nearby-houses.js';
 import { buildTownGardens } from './town-gardens.js';
 import { TOWN } from './town-records.js';
 
-/** Metres from the visitor to the middle of a tile where its houses change between simple and detailed. */
-const DETAIL_REACH = 620;
+/**
+ * Can a building wait until the visitor is near? Shops have signs, goods and lamps, houses with rooms have doors, and
+ * what is drawn by hand is built together with the rest of the place.
+ *
+ * @param {Object} building - from the file of the house
+ */
+const canWait = ({ drawn, parts }) => !drawn && !parts?.fronts && !parts?.holes;
+
+/**
+ * Plans the tiles where all houses can wait.
+ */
+function planTiles() {
+  const waits = new Map();
+  for (const building of TOWN.flatMap(({ buildings }) => buildings)) {
+    if (building.drawn && building.drawn != 'near') continue;
+    const key = sharedTileKey(...building.box);
+    waits.set(key, (waits.get(key) ?? true) && canWait(building));
+  }
+  for (const [key, isWaiting] of waits) if (isWaiting) planTile(key);
+}
 
 /**
  * The house as a simple one, in the form of SCENE.farHouses.
@@ -50,6 +69,7 @@ export function buildTown() {
   // what is built after this must look the same as before
   const seed = state.randomSeed;
   const simple = new Map();
+  planTiles();
   for (const house of TOWN)
     for (const [i, building] of house.buildings.entries()) {
       if (building.drawn && building.drawn != 'near') continue;
@@ -63,19 +83,17 @@ export function buildTown() {
       if (building.drawn) continue;
       // a house with holes has a room to enter, and its own file tells what stops the visitor
       if (!building.parts?.holes) obstacles.push([x, y, angle, length / 2 + 0.35, width / 2 + 0.35]);
-      buildHouse(
-        {
-          ...building,
-          name: `${house.id}-${i}`,
-          box: [x, y, angle, length, width, building.base, eaves, ridge],
-          photoSide: -1,
-          photoGable: 1,
-          isOld: !!building.isOld,
-          isOutbuilding: !!building.isOutbuilding,
-        },
-        { deep: building.deep, ...building.parts },
-        building.walls,
-      );
+      const record = {
+        ...building,
+        name: `${house.id}-${i}`,
+        box: [x, y, angle, length, width, building.base, eaves, ridge],
+        photoSide: -1,
+        photoGable: 1,
+        isOld: !!building.isOld,
+        isOutbuilding: !!building.isOutbuilding,
+      };
+      const parts = { deep: building.deep, ...building.parts };
+      buildWhenNear(key, () => buildHouse(record, parts, building.walls));
     }
   buildTownGardens();
   buildTownLandmarks();
@@ -92,10 +110,11 @@ export function buildTown() {
   for (const [key, { x, y, houses }] of simple) {
     const middle = new THREE.Vector3(x / houses.length, 0, -y / houses.length);
     middles.set(key, middle);
-    keepStill(
+    const thing = keepStill(
       buildSimpleHouses(houses, () => false),
       { middle, farther: DETAIL_REACH },
     );
+    finishPlan(key, middle, thing);
   }
   flushSharedTiles((key) => (middles.has(key) ? { middle: middles.get(key), nearer: DETAIL_REACH } : {}));
   state.randomSeed = seed;
