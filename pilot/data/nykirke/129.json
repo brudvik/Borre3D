@@ -1,0 +1,144 @@
+{
+  "id": "NYKIRKE-129",
+  "title": "Utheim",
+  "facts": [
+    "Gården ligger i skogkanten ved enden av Utheimveien. Låven er 22 meter lang med mørkt tak, og huset har tverrgavl og hvitt tak",
+    "Sør for tunet var det kjøkkenhage med lange, rette bed og en rekke hagebusker"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Hvem som bodde der i 1964", "Når huset ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Skaaneveien 21",
+  "property": "70/7",
+  "buildings": [
+    {
+      "box": [-3322.7, 5082.6, 0.02, 13.6, 9.4, 3.6, 7.6],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#c9c7bf",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-1.4, 0, "brick"]],
+        "wings": [
+          {
+            "from": -2,
+            "to": 2,
+            "out": 1.8,
+            "eave": 3.6,
+            "ridge": 7,
+            "features": [
+              ["F", 0.3, 1.2, 1, 1.4],
+              ["F", 0.7, 1.2, 1, 1.4]
+            ]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -3.5,
+            "to": 1,
+            "out": 2.6,
+            "high": 2.8,
+            "low": 2.3,
+            "roof": "lean"
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.12, 1.2, 1.1, 1.35],
+          ["F", 0.38, 1.2, 1.1, 1.35],
+          ["F", 0.62, 1.2, 1.1, 1.35],
+          ["D", 0.88, 0.4, 0.95, 2.05, "#5f6b62"]
+        ],
+        "l-1": [
+          ["F", 0.12, 1.2, 1.1, 1.35],
+          ["F", 0.62, 1.2, 1.1, 1.35]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.1, 1.35],
+          ["F", 0.7, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1.1, 1.35],
+          ["F", 0.72, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-3302.2, 5080, 1.51, 22, 9.4, 4.4, 8.2],
+      "shape": "gable",
+      "wall": "#7b3a36",
+      "roof": "#8d857b",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.39, 0.1, 3.2, 3.2, "#6c2b2e"],
+          ["L", 0.75, 0.1, 2.8, 2.9, "#6c2b2e"]
+        ],
+        "l-1": [
+          ["L", 0.58, 0.1, 3.2, 3.2, "#6c2b2e"],
+          ["k", 0.1, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.2, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.85, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ],
+        "g1": [
+          ["k", 0.5, 5.8, 0.8, 1, "#e6e2d6"],
+          ["L", 0.5, 0.1, 2.8, 2.9, "#6c2b2e"]
+        ],
+        "g-1": [
+          ["k", 0.5, 5.8, 0.8, 1, "#e6e2d6"],
+          ["k", 0.25, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.75, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ]
+      }
+    },
+    {
+      "box": [-3312.6, 5096.8, 1.53, 5.6, 6.8, 2.4, 3.9],
+      "shape": "gable",
+      "wall": "#7b3a36",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.35, 0.05, 2.3, 2.1, "#6c2b2e"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "beds": [],
+    "trees": [
+      ["fruit", -3337.5, 5068, 3.5],
+      ["fruit", -3337.5, 5061, 3.5],
+      ["fruit", -3337.5, 5054, 3.5],
+      ["fruit", -3337.5, 5047, 3.5]
+    ]
+  }
+}
