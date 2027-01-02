@@ -1,0 +1,72 @@
+{
+  "id": "HORTEN-737",
+  "title": "Hvitt hus ved Asylgata 12",
+  "facts": [
+    "Hvitt hus med mørkt saltak, slik fargefotoet fra 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,7 x 9,2 m",
+    "Huset er borte i dag, eller bygd om så mye at høyden ikke stemmer lenger"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002541. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [1225.8, 3348.5, 1.22, 10.7, 9.2, 3.85, 7.05],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#54464a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.93,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1.78, 1.05, 1.35],
+          ["T", 0.38, 1.78, 1.05, 1.35],
+          ["T", 0.62, 1.78, 1.05, 1.35],
+          ["T", 0.88, 1.78, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.78, 1.05, 1.35],
+          ["T", 0.5, 1.78, 1.05, 1.35],
+          ["T", 0.83, 1.78, 1.05, 1.35],
+          ["D", 0.67, 0.83, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.78, 1.05, 1.35],
+          ["T", 0.72, 1.78, 1.05, 1.35],
+          ["T", 0.28, 4.04, 0.95, 1.15],
+          ["T", 0.72, 4.04, 0.95, 1.15]
+        ],
+        "g-1": [["T", 0.5, 1.78, 1.05, 1.35]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1215.1, 3355.8, 4.5],
+      ["appleInBloom", 1212.1, 3357.8, 3.0],
+      ["fruit", 1219.1, 3354.8, 3.4],
+      ["appleInBloom", 1237.1, 3340.8, 4.6]
+    ],
+    "bushes": [
+      ["bush", 1243.1, 3345.8, 1.2],
+      ["bush", 1236.1, 3344.8, 1.3],
+      ["bush", 1240.1, 3342.8, 1.3]
+    ]
+  },
+  "replaces": [[1225.8, 3348.5]]
+}
