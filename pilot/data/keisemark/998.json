@@ -1,0 +1,117 @@
+{
+  "id": "KEISEMARK-998",
+  "title": "Gartnerhallen",
+  "facts": [
+    "Gartnernes salgslag tok imot grønnsaker, frukt og blomster her. Hallen var i drift i 1956",
+    "Gul trebygning på hvit grunnmur, med stort teglsteinstak. Foran står en lav fløy med brede garasjeporter, og bak ligger en lasterampe under et stort, rødbrunt tak",
+    "Widerøes bilde av bygningen heter «Gartnerhallen» i katalogen til Nasjonalbiblioteket",
+    "Fra begynnelsen av 1964 skulle bybussen stanse utenfor"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe (Nasjonalbiblioteket, falt i det fri), nr. 002544, 002545, 002559 og 002561. Katalogen sier 19. juli 1960, men frukttrærne blomstrer og Lillås skole er under bygging, så bildene er fra slutten av mai eller juni: vegger, vinduer og farger",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står, men er bygd på",
+    "Gjengangeren, 24. desember 1963: https://www.nb.no/items/URN:NBN:no-nb_digavis_gjengangeren_null_null_19631224_113_298_1"
+  ],
+  "missing": ["Når hallen ble bygd", "Nordsida og det som er under taket over lasterampa. Det er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [1036.6, 3093.5, 1.117, 22.9, 10.5, 4.8, 10.0],
+      "shape": "gable",
+      "wall": "#ecd6a2",
+      "roof": "#8f5b45",
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "plainGables": true,
+        "lower": {
+          "to": 1.9,
+          "colour": "#e2ded2",
+          "kind": 5
+        },
+        "plinthColour": "#8f8f8c",
+        "chimneys": [],
+        "wallKind": 2,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -5.2,
+            "to": 10.7,
+            "out": 14.5,
+            "high": 5.2,
+            "low": 3.5,
+            "roof": "gable",
+            "open": "posts",
+            "bays": 3,
+            "roofColour": "#7d4a42",
+            "back": true
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["S", 0.46, 2.9, 1.2, 1.1],
+          ["S", 0.68, 2.9, 1.2, 1.1],
+          ["S", 0.86, 2.9, 1.2, 1.1],
+          ["L", 0.36, -0.9, 1.8, 2.2, "#d9d5c8"]
+        ],
+        "l-1": [
+          ["L", 0.45, -0.1, 2.4, 2.3, "#b98a4a"],
+          ["L", 0.7, -0.1, 2.4, 2.3, "#b98a4a"]
+        ],
+        "g1": [
+          ["S", 0.3, 2.7, 1.1, 1.2],
+          ["S", 0.7, 2.7, 1.1, 1.2],
+          ["F", 0.5, 6.1, 1.5, 1.2]
+        ],
+        "g-1": [
+          ["S", 0.22, 2.7, 1.1, 1.2],
+          ["S", 0.46, 2.7, 1.1, 1.2],
+          ["S", 0.7, 2.7, 1.1, 1.2],
+          ["F", 0.5, 6.1, 1.5, 1.2],
+          ["O", 0.2, -0.1, 0.9, 1],
+          ["O", 0.42, -0.1, 0.9, 1],
+          ["O", 0.64, -0.1, 0.9, 1]
+        ]
+      }
+    },
+    {
+      "box": [1042.6, 3081.1, 2.688, 7.2, 7.4, 3.1, 6.6],
+      "shape": "gable",
+      "wall": "#ecd6a2",
+      "roof": "#8b705c",
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "plainGables": true,
+        "lower": {
+          "to": 2.4,
+          "colour": "#e2ded2",
+          "kind": 5
+        },
+        "plinthColour": "#8f8f8c",
+        "chimneys": [[1.5, 0, "brick"]],
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["k", 0.3, 0.9, 0.7, 0.5],
+          ["k", 0.7, 0.9, 0.7, 0.5]
+        ],
+        "l-1": [["D", 0.6, 0.1, 1, 2.05, "#8a4f2c"]],
+        "g1": [],
+        "g-1": [
+          ["L", 0.28, 0.05, 2.9, 2.3, "#c08a3c"],
+          ["L", 0.72, 0.05, 2.9, 2.3, "#c08a3c"],
+          ["F", 0.5, 3.6, 1.1, 1.2]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "cars": [[1047, 3092, "car", "#a5333a", 63]]
+  },
+  "replaces": [[1036, 3092]]
+}
