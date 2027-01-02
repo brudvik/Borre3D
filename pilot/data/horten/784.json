@@ -1,0 +1,90 @@
+{
+  "id": "HORTEN-784",
+  "title": "Gult hus ved Balders gate 4A",
+  "facts": [
+    "To etasjes gult hus med rødt saltak, slik fargefotoet fra 1960 viser",
+    "På fotoet sees balkonger",
+    "Målt i flyfotoet fra 1964 er huset omtrent 15,0 x 5,8 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002515. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [1208.5, 2921.8, 1.046, 15.0, 5.8, 5.6, 8.02],
+      "shape": "gable",
+      "wall": "#d9b65c",
+      "roof": "#9c4f42",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.85,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1.7, 1.05, 1.35],
+          ["T", 0.38, 1.7, 1.05, 1.35],
+          ["T", 0.62, 1.7, 1.05, 1.35],
+          ["T", 0.88, 1.7, 1.05, 1.35],
+          ["T", 0.38, 4.08, 1.05, 1.35],
+          ["T", 0.62, 4.08, 1.05, 1.35],
+          ["A", 0.1, 3.27, 3.0, 1.0],
+          ["D", 0.06, 3.33, 0.85, 2.0],
+          ["T", 0.14, 4.12, 1.0, 1.2],
+          ["A", 0.8, 3.27, 3.0, 1.0],
+          ["D", 0.76, 3.33, 0.85, 2.0],
+          ["T", 0.84, 4.12, 1.0, 1.2]
+        ],
+        "l-1": [
+          ["T", 0.12, 1.7, 1.05, 1.35],
+          ["T", 0.38, 1.7, 1.05, 1.35],
+          ["T", 0.62, 1.7, 1.05, 1.35],
+          ["T", 0.88, 1.7, 1.05, 1.35],
+          ["T", 0.12, 4.08, 1.05, 1.35],
+          ["T", 0.38, 4.08, 1.05, 1.35],
+          ["T", 0.62, 4.08, 1.05, 1.35],
+          ["T", 0.88, 4.08, 1.05, 1.35],
+          ["D", 0.5, 0.75, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.5, 1.7, 1.05, 1.35],
+          ["T", 0.5, 4.08, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.7, 1.05, 1.35],
+          ["T", 0.72, 1.7, 1.05, 1.35],
+          ["T", 0.28, 4.08, 1.05, 1.35],
+          ["T", 0.72, 4.08, 1.05, 1.35],
+          ["T", 0.5, 5.78, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 1219.8, 2929.1, 4.3],
+      ["fruit", 1204.8, 2928.1, 4.4],
+      ["broadleaf", 1217.8, 2922.1, 4.8],
+      ["broadleaf", 1211.8, 2933.1, 4.7],
+      ["fruit", 1207.8, 2938.1, 4.2]
+    ],
+    "bushes": [
+      ["bush", 1212.8, 2918.1, 1.3],
+      ["bush", 1218.8, 2918.1, 1.7]
+    ]
+  },
+  "replaces": [[1210.1, 2920.3]]
+}
