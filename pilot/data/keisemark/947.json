@@ -1,0 +1,99 @@
+{
+  "id": "KEISEMARK-947",
+  "title": "Hasselbakken 9B, hvitt hus",
+  "facts": [
+    "To etasjes hvitt hus med tegltekt saltak, slik fargefotoet fra 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 13,5 x 10,5 m",
+    "Ved siden av sto et uthus eller en garasje"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002408. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Hasselbakken 9B",
+  "property": "130/232",
+  "buildings": [
+    {
+      "box": [273.0, 5068.0, 1.571, 13.5, 10.5, 4.6, 7.7],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#a5594a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.38, 1.95, 1.05, 1.35],
+          ["T", 0.62, 1.95, 1.05, 1.35],
+          ["T", 0.88, 1.95, 1.05, 1.35],
+          ["T", 0.12, 3.2, 1.05, 1.35],
+          ["T", 0.38, 3.2, 1.05, 1.35],
+          ["T", 0.62, 3.2, 1.05, 1.35],
+          ["T", 0.88, 3.2, 1.05, 1.35],
+          ["D", 0.15, 1.0, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["T", 0.12, 1.95, 1.05, 1.35],
+          ["T", 0.38, 1.95, 1.05, 1.35],
+          ["T", 0.62, 1.95, 1.05, 1.35],
+          ["T", 0.88, 1.95, 1.05, 1.35],
+          ["T", 0.12, 3.2, 1.05, 1.35],
+          ["T", 0.38, 3.2, 1.05, 1.35],
+          ["T", 0.62, 3.2, 1.05, 1.35],
+          ["T", 0.88, 3.2, 1.05, 1.35]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.7, 1.05, 1.35],
+          ["T", 0.72, 3.7, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.7, 1.05, 1.35],
+          ["T", 0.72, 3.7, 1.05, 1.35],
+          ["T", 0.28, 4.75, 0.95, 1.15],
+          ["T", 0.72, 4.75, 0.95, 1.15]
+        ]
+      }
+    },
+    {
+      "box": [283.5, 5065.0, 1.57, 6.6, 3.6, 2.1, 2.9],
+      "shape": "gable",
+      "wall": "#8c3a33",
+      "roof": "#6f4b43",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [["L", 0.5, 0.05, 2.3, 2.0]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {},
+  "replaces": [
+    [283.5, 5065.0],
+    [273.0, 5068.0]
+  ]
+}
