@@ -1,0 +1,50 @@
+{
+  "id": "AASGAARDSTRAND-481",
+  "title": "Liten hvit hytte på jordet",
+  "facts": [
+    "Liten, hvit hytte med gråbrunt tak og en åpen veranda med hvite stolper, alene på jordet under veien. Den er så liten at den trolig var en lekestue",
+    "Hytta er borte i dag"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002631, 002634 og 002658",
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115491",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plass, størrelse og tak"
+  ],
+  "missing": ["Hvem den hørte til. At den var en lekestue, er antatt", "Veggen mot vest. Den er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [562, -4107.2, 1.35, 2.5, 2.2, 2, 2.6],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#8f857c",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.2,
+        "boarded": true,
+        "plainGables": true,
+        "chimneys": [],
+        "annexes": [
+          {
+            "from": -1.1,
+            "to": 1.1,
+            "face": "g",
+            "out": 1.2,
+            "high": 2,
+            "low": 1.9,
+            "roof": "flat",
+            "open": "posts",
+            "floor": 0.2
+          }
+        ]
+      },
+      "walls": {
+        "l1": [["k", 0.4, 1, 0.5, 0.5]],
+        "l-1": [],
+        "g1": [["D", 0.5, 0.2, 0.75, 1.6, "#d9d6cc"]],
+        "g-1": [["k", 0.5, 1, 0.5, 0.5]]
+      }
+    }
+  ]
+}
