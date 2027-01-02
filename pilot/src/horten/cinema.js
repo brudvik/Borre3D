@@ -79,8 +79,8 @@ function drawTobacconist(board) {
     ['W', 4.7, 7.2],
   ];
   drawShop(board, { high: 2.9, wood: '#4a3a2c', openings });
-  hangShopSign(board, ['TIEDEMANNS TOBAK', 3.6, 7.5, 2.95, 0.42, '#e9e3d2', '#7c2a22', 'plain']);
-  drawAwning(board, [4.5, 7.4, 2.85, '#efe9da', '#9a4a3a']);
+  hangShopSign(board, ['TIEDEMANNS TOBAK', 3.6, 7.5, 2.74, 0.42, '#e9e3d2', '#7c2a22', null, 0.25]);
+  drawAwning(board, [4.5, 7.4, 2.7, '#efe9da', '#9a4a3a']);
 }
 
 /**
