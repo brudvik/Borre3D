@@ -206,14 +206,12 @@ export default async function ({ pilot, check }) {
   };
   // Around Nykirke and Falkensten many tiles are only woods and fields, so the roads are counted for the whole area.
   const WIDE = {
-    ...{
-      nykirke: 24000,
-      kopstad: 32000,
-      falkensten: 26000,
-      vikveien: 5000,
-      borrevannet: 2300,
-      skogland: 1600,
-    },
+    nykirke: 24000,
+    kopstad: 32000,
+    falkensten: 26000,
+    vikveien: 5000,
+    borrevannet: 2300,
+    skogland: 1600,
   };
   const counted = {};
   // In the park, the stones of the pier and the breakwater lie south of y = -390.
