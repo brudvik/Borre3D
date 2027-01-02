@@ -1,0 +1,84 @@
+{
+  "id": "KEISEMARK-625",
+  "title": "Thuegata 9C, hvitt hus",
+  "facts": [
+    "Hvitt hus med mørkt saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees utbygg",
+    "Målt i flyfotoet fra 1964 er huset omtrent 14,5 x 5,5 m, og dagens laserhøyder gir et møne 4,7 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002406: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Thuegata 9C",
+  "property": "128/566",
+  "buildings": [
+    {
+      "box": [1478.5, 3661.7, -0.143, 14.5, 5.5, 3.12, 4.66],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#54464a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "boarded": true,
+        "wallKind": 2,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -7.23,
+            "to": -1.23,
+            "out": 3.73,
+            "high": 3.93,
+            "low": 3.1,
+            "roof": "gable",
+            "features": [
+              ["T", 0.27, 1.4, 1.05, 1.25],
+              ["T", 0.73, 1.4, 1.05, 1.25]
+            ],
+            "back": true
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1.4, 1.05, 1.35],
+          ["T", 0.38, 1.4, 1.05, 1.35],
+          ["T", 0.62, 1.4, 1.05, 1.35],
+          ["T", 0.88, 1.4, 1.05, 1.35],
+          ["D", 0.5, 0.45, 0.95, 2.05]
+        ],
+        "l-1": [["T", 0.72, 1.4, 1.05, 1.35]],
+        "g1": [["T", 0.5, 1.4, 1.05, 1.35]],
+        "g-1": [["T", 0.5, 1.4, 1.05, 1.35]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1495.8, 3662.0, 4.2],
+      ["fruit", 1491.8, 3652.0, 3.6],
+      ["appleInBloom", 1493.8, 3665.0, 4.2],
+      ["appleInBloom", 1491.8, 3668.0, 4.5],
+      ["appleInBloom", 1468.8, 3668.0, 3.0],
+      ["appleInBloom", 1494.8, 3654.0, 4.1]
+    ],
+    "bushes": [["bush", 1485.8, 3651.0, 1.8]]
+  },
+  "replaces": [
+    [1479.3, 3663.0],
+    [1475.8, 3648.0]
+  ]
+}
