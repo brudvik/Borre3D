@@ -1,0 +1,64 @@
+{
+  "id": "KEISEMARK-348",
+  "title": "Uthus ved Løkkegata 5",
+  "facts": [
+    "Bygningen sees ovenfra i flyfotoet fra 1964, med mørkt saltak",
+    "Målt i flyfotoet fra 1964 er huset omtrent 7,8 x 7,5 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)"
+  ],
+  "missing": [
+    "Hvem som holdt til her",
+    "Når huset ble bygd",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Høyden på huset. Den er anslått",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "buildings": [
+    {
+      "box": [1621.6, 3909.6, 0.827, 7.8, 7.5, 3.4, 6.55],
+      "shape": "gable",
+      "wall": "#8a6b4c",
+      "roof": "#54464a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.73,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.58, 1.05, 1.35],
+          ["T", 0.72, 1.58, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.58, 1.05, 1.35],
+          ["T", 0.72, 1.58, 1.05, 1.35],
+          ["D", 0.5, 0.63, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.58, 1.05, 1.35],
+          ["T", 0.72, 1.58, 1.05, 1.35],
+          ["T", 0.5, 3.98, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.58, 1.05, 1.35],
+          ["T", 0.72, 1.58, 1.05, 1.35],
+          ["T", 0.5, 3.98, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 1615.9, 3914.9, 4.9],
+      ["appleInBloom", 1628.9, 3911.9, 3.6]
+    ]
+  },
+  "replaces": [[1621.6, 3909.6]]
+}
