@@ -1,0 +1,75 @@
+{
+  "id": "HORTEN-949",
+  "title": "Hvitt hus ved Geelmuydens gate 13",
+  "facts": [
+    "Hvitt hus med brunt saltak, slik fargefotoet fra 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 12,2 x 10,7 m",
+    "Huset er borte i dag, eller bygd om så mye at høyden ikke stemmer lenger"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002543. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordøst og sørøst sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [1221.5, 3119.5, -0.52, 12.2, 10.7, 4.03, 7.23],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.01,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.86, 1.05, 1.35],
+          ["T", 0.5, 1.86, 1.05, 1.35],
+          ["T", 0.83, 1.86, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.86, 1.05, 1.35],
+          ["T", 0.5, 1.86, 1.05, 1.35],
+          ["T", 0.83, 1.86, 1.05, 1.35],
+          ["D", 0.67, 0.91, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.86, 1.05, 1.35],
+          ["T", 0.72, 1.86, 1.05, 1.35],
+          ["T", 0.28, 4.22, 0.95, 1.15],
+          ["T", 0.72, 4.22, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.86, 1.05, 1.35],
+          ["T", 0.72, 1.86, 1.05, 1.35],
+          ["T", 0.5, 4.51, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 1239.8, 3111.8, 3.9],
+      ["fruit", 1240.8, 3115.8, 3.1],
+      ["appleInBloom", 1231.8, 3109.8, 4.3],
+      ["appleInBloom", 1236.8, 3123.8, 4.0]
+    ],
+    "bushes": [
+      ["bush", 1237.8, 3108.8, 1.6],
+      ["bush", 1227.8, 3109.8, 1.6],
+      ["bush", 1224.8, 3138.8, 1.1]
+    ]
+  },
+  "replaces": [[1221.5, 3119.5]]
+}
