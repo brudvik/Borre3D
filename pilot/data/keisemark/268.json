@@ -1,0 +1,74 @@
+{
+  "id": "KEISEMARK-268",
+  "title": "Harestien 26, hus",
+  "facts": [
+    "Huset sees ovenfra i flyfotoet fra 1964, med grått saltak",
+    "Målt i flyfotoet fra 1964 er huset omtrent 7,0 x 14,8 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Høyden på huset. Den er anslått",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Harestien 26",
+  "property": "131/257",
+  "buildings": [
+    {
+      "box": [-114.7, 4386.7, 1.662, 7.0, 14.8, 3.3, 7.5],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#8b8c88",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35],
+          ["D", 0.5, 0.45, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35],
+          ["T", 0.28, 3.91, 0.95, 1.15],
+          ["T", 0.72, 3.91, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35],
+          ["T", 0.28, 3.91, 0.95, 1.15],
+          ["T", 0.72, 3.91, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", -118.4, 4393.0, 5.3],
+      ["appleInBloom", -108.4, 4397.0, 3.7],
+      ["appleInBloom", -106.4, 4394.0, 4.3],
+      ["broadleaf", -97.4, 4388.0, 5.9],
+      ["broadleaf", -113.4, 4394.0, 4.9],
+      ["appleInBloom", -101.4, 4395.0, 4.3]
+    ],
+    "bushes": [["bush", -105.4, 4372.0, 1.6]]
+  },
+  "replaces": [[-114.3, 4385.7]]
+}
