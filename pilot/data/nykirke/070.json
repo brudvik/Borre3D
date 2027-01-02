@@ -2,25 +2,27 @@
   "id": "NYKIRKE-070",
   "title": "Fagerheim skole",
   "facts": [
-    "Skolen har to bygninger. Den høye, hvite ut mot veien har store vinduer i gavlen og en lukket gang mot skolegården",
+    "Skolen har to bygninger. Den høye, hvite med stående panel ble tatt i bruk 13. november 1900. Den har tre store klasseromsvinduer i gavlen, og mot skolegården en åpen veranda på stolper med valmet tak",
     "Den lave undervisningsfløyen bak har åpen, overbygd gang mot skolegården, rader av vinduer og en lys pipe. På bildene fra 1955 ser den ny ut",
     "Skolegården var grusset, med flaggstang. En rekke busker og småtrær skilte den fra naboen",
     "Skolen hadde ingen gymsal i 1964"
   ],
   "sources": [
     "Skråfoto fra Widerøe, 26. juni 1955 (Nasjonalbiblioteket, falt i det fri), nr. 085028, 085019 og 085029",
+    "Fotografi fra 1950-årene (Borreboka, Borre Historielag), gjengitt av «Horten før og nå»: gavlen mot vest, veggen mot skolegården, verandaen og pipene, og dagen skolen åpnet",
     "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
     "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
     "Kartverkets kart i dag: barnehage på samme sted",
     "Gjengangeren: skolen hadde ikke gymsal (Nasjonalbiblioteket)"
   ],
   "missing": [
-    "Når de to bygningene ble tatt i bruk",
+    "Når den lave bygningen ble tatt i bruk",
     "Farger på vegger og dører",
-    "Veggene som ikke sees på bildene. Vinduene der er antatt"
+    "Veggene mot nord og øst. Vinduene der er antatt"
   ],
   "basis": "photo",
   "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "from": "1900",
   "buildings": [
     {
       "box": [-4219, 5002.8, 0.02, 19.6, 10.4, 6.4, 10.2],
@@ -29,43 +31,42 @@
       "roof": "#a8a399",
       "isOld": true,
       "parts": {
-        "plinth": 0.9,
-        "plinthColour": "#a9a6a0",
+        "plinth": 0.6,
+        "plinthColour": "#8f8b84",
         "chimneys": [
-          [-4.5, 0, "brick"],
-          [3.2, 0, "brick"]
+          [-3.1, 0, "brick"],
+          [3, 0, "brick"]
         ],
         "annexes": [
           {
             "face": "l",
-            "from": -2.6,
-            "to": 2.6,
-            "out": 2.4,
-            "high": 3.3,
-            "low": 2.7,
-            "roof": "lean",
-            "features": [
-              ["G", 0.25, 1.2, 1.7, 1.3],
-              ["D", 0.62, 0.4, 1.1, 2.1, "#5d4636"],
-              ["F", 0.87, 1.2, 0.9, 1.3]
-            ]
+            "from": -3.2,
+            "to": 4.6,
+            "out": 2.9,
+            "high": 4.3,
+            "low": 3,
+            "floor": 0.4,
+            "roof": "hip",
+            "open": "posts",
+            "bays": 3,
+            "wall": "#eceae2",
+            "rail": 1,
+            "boarded": true,
+            "stairs": 0,
+            "stairWidth": 2.4
           }
         ],
-        "boarded": true,
-        "wallKind": 2
+        "boarded": true
       },
       "walls": {
         "l1": [
-          ["F", 0.12, 1.5, 1.3, 1.7],
-          ["F", 0.24, 1.5, 1.3, 1.7],
-          ["F", 0.76, 1.5, 1.3, 1.7],
-          ["F", 0.88, 1.5, 1.3, 1.7],
-          ["F", 0.1, 4.6, 1.1, 1.35],
-          ["F", 0.24, 4.6, 1.1, 1.35],
-          ["F", 0.38, 4.6, 1.1, 1.35],
-          ["F", 0.62, 4.6, 1.1, 1.35],
-          ["F", 0.76, 4.6, 1.1, 1.35],
-          ["F", 0.9, 4.6, 1.1, 1.35]
+          ["F", 0.111, 4.35, 1.3, 1.35],
+          ["S", 0.332, 4.35, 1.4, 1.35],
+          ["S", 0.461, 4.35, 1.4, 1.35],
+          ["S", 0.591, 4.35, 1.4, 1.35],
+          ["F", 0.853, 4.35, 1.2, 1.35],
+          ["D", 0.42, 0.5, 1.5, 2.3],
+          ["D", 0.62, 0.5, 1, 2.1]
         ],
         "l-1": [
           ["S", 0.42, 1.5, 1.8, 2],
@@ -82,13 +83,13 @@
           ["F", 0.7, 4.6, 1.05, 1.35]
         ],
         "g-1": [
-          ["S", 0.24, 1.4, 1.9, 2.1],
-          ["S", 0.5, 1.4, 1.9, 2.1],
-          ["S", 0.76, 1.4, 1.9, 2.1],
-          ["F", 0.3, 4.6, 1.05, 1.35],
-          ["F", 0.7, 4.6, 1.05, 1.35],
-          ["F", 0.38, 7.4, 0.9, 1.2],
-          ["F", 0.62, 7.4, 0.9, 1.2]
+          ["S", 0.24, 1.35, 1.9, 1.9],
+          ["S", 0.48, 1.35, 1.9, 1.9],
+          ["S", 0.72, 1.35, 1.9, 1.9],
+          ["F", 0.36, 4.3, 1.05, 1.4],
+          ["F", 0.66, 4.3, 1.05, 1.4],
+          ["F", 0.4, 7.2, 0.85, 1.25],
+          ["F", 0.6, 7.2, 0.85, 1.25]
         ]
       }
     },
