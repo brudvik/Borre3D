@@ -1,0 +1,73 @@
+{
+  "id": "KEISEMARK-180",
+  "title": "Elgestien 30, hus",
+  "facts": [
+    "Huset sees ovenfra i flyfotoet fra 1964, med middels mørkt saltak",
+    "Målt i flyfotoet fra 1964 er huset omtrent 9,5 x 10,5 m, og dagens laserhøyder gir et møne 6,6 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Elgestien 30",
+  "property": "131/194",
+  "buildings": [
+    {
+      "box": [70.5, 4232.9, 2.217, 9.5, 10.5, 4.58, 6.58],
+      "shape": "gable",
+      "wall": "#e6d79c",
+      "roof": "#a5594a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["D", 0.5, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 62.8, 4239.2, 4.1],
+      ["appleInBloom", 71.8, 4243.2, 3.4],
+      ["fruit", 74.8, 4241.2, 3.1],
+      ["appleInBloom", 79.8, 4234.2, 4.0],
+      ["fruit", 67.8, 4241.2, 4.4],
+      ["broadleaf", 81.8, 4249.2, 4.6],
+      ["appleInBloom", 87.8, 4236.2, 3.3]
+    ]
+  },
+  "replaces": [
+    [69.9, 4233.9],
+    [84.2, 4424.3]
+  ]
+}
