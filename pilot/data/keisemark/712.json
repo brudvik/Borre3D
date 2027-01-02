@@ -1,0 +1,108 @@
+{
+  "id": "KEISEMARK-712",
+  "title": "Vestre Braarudgate 15A, okergult hus",
+  "facts": [
+    "To etasjes okergult hus med mørkt saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees ark",
+    "Målt i flyfotoet fra 1964 er huset omtrent 16,0 x 10,2 m, og dagens laserhøyder gir et møne 7,2 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002404: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Vestre Braarudgate 15A",
+  "property": "129/104",
+  "buildings": [
+    {
+      "box": [1369.5, 3948.3, -0.705, 16.0, 10.2, 4.97, 7.22],
+      "shape": "gable",
+      "wall": "#b9803f",
+      "roof": "#54464a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "wings": [
+          {
+            "from": -2.8,
+            "to": 1.2,
+            "out": 0.06,
+            "eave": 5.22,
+            "ridge": 7.07,
+            "shape": "gable",
+            "features": [["T", 0.5, 4.07, 0.95, 1.2]],
+            "back": true
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1.95, 1.05, 1.35],
+          ["T", 0.38, 1.95, 1.05, 1.35],
+          ["T", 0.62, 1.95, 1.05, 1.35],
+          ["T", 0.88, 1.95, 1.05, 1.35],
+          ["T", 0.12, 3.57, 1.05, 1.35],
+          ["T", 0.38, 3.57, 1.05, 1.35],
+          ["T", 0.62, 3.57, 1.05, 1.35],
+          ["T", 0.88, 3.57, 1.05, 1.35],
+          ["D", 0.5, 1.0, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["T", 0.12, 1.95, 1.05, 1.35],
+          ["T", 0.38, 1.95, 1.05, 1.35],
+          ["T", 0.62, 1.95, 1.05, 1.35],
+          ["T", 0.88, 1.95, 1.05, 1.35]
+        ],
+        "g1": [
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.88, 1.05, 1.35],
+          ["T", 0.72, 3.88, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.88, 1.05, 1.35],
+          ["T", 0.72, 3.88, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1362.8, 3938.8],
+          [1354.7, 3946.2]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 1385.8, 3948.6, 4.4],
+      ["fruit", 1378.8, 3933.6, 4.3],
+      ["fruit", 1379.8, 3956.6, 4.4],
+      ["broadleaf", 1378.8, 3939.6, 4.3],
+      ["appleInBloom", 1382.8, 3954.6, 3.3]
+    ],
+    "bushes": [
+      ["bush", 1380.8, 3936.6, 1.2],
+      ["bush", 1377.8, 3959.6, 1.6]
+    ]
+  },
+  "replaces": [[1369.6, 3948.4]]
+}
