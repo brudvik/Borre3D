@@ -54,6 +54,7 @@ STEPS = [
     ("south_shore", "south_shore", "data/south-shore-land.json and the ground textures south of Steinbrygga"),
     ("kjaer", "kjaer", "data/kjaer-land.json and the ground textures between Raveien and Åsgårdstrand"),
     ("nykirke", "nykirke", "the ground from Nykirke and Kopstad to Falkensten and Vikveien, in four files"),
+    ("pump-bay", "pump_bay", "the bay of Borrevannet by the waterworks, in data/borrevannet-land.json and the scene"),
     ("churchyard", "churchyard", "data/churchyard.json, the graves around Borre church"),
     ("old-oaks", "old_oaks", "data/old-oaks.json, the oldest oaks as they were in 1964"),
     ("register", "register", "data/register.json and husregister.csv"),
