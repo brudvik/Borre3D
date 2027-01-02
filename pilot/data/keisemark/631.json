@@ -1,0 +1,96 @@
+{
+  "id": "KEISEMARK-631",
+  "title": "Lagerhall ved Tomtegata 2",
+  "facts": [
+    "Bygningen sees ovenfra i flyfotoet fra 1964, med lyst saltak",
+    "Målt i flyfotoet fra 1964 er huset omtrent 20,0 x 14,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)"
+  ],
+  "missing": [
+    "Hvem som holdt til her",
+    "Når huset ble bygd",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Høyden på huset. Den er anslått",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "buildings": [
+    {
+      "box": [1563.0, 4283.0, 1.5, 20.0, 14.0, 4.6, 7.0],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#b9b8b0",
+      "isOld": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 1.1,
+        "wallKind": 5
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.08, 1.95, 1.05, 1.35],
+          ["T", 0.25, 1.95, 1.05, 1.35],
+          ["T", 0.42, 1.95, 1.05, 1.35],
+          ["T", 0.58, 1.95, 1.05, 1.35],
+          ["T", 0.75, 1.95, 1.05, 1.35],
+          ["T", 0.92, 1.95, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.08, 1.95, 1.05, 1.35],
+          ["T", 0.25, 1.95, 1.05, 1.35],
+          ["T", 0.42, 1.95, 1.05, 1.35],
+          ["T", 0.58, 1.95, 1.05, 1.35],
+          ["T", 0.75, 1.95, 1.05, 1.35],
+          ["T", 0.92, 1.95, 1.05, 1.35],
+          ["D", 0.5, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.46, 0.95, 1.15],
+          ["T", 0.72, 4.46, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.46, 0.95, 1.15],
+          ["T", 0.72, 4.46, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1553.7, 4268.4],
+          [1554.1, 4279.9]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [1554.2, 4281.8],
+          [1554.9, 4298.3]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["broadleaf", 1560.3, 4297.3, 4.7],
+      ["appleInBloom", 1582.3, 4289.3, 3.4],
+      ["fruit", 1583.3, 4283.3, 4.1],
+      ["fruit", 1573.3, 4268.3, 3.1],
+      ["appleInBloom", 1580.3, 4286.3, 3.2],
+      ["appleInBloom", 1580.3, 4292.3, 4.3]
+    ]
+  },
+  "replaces": [[1563.0, 4283.0]]
+}
