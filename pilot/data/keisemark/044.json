@@ -1,15 +1,22 @@
 {
   "id": "KEISEMARK-044",
   "title": "Prestegata 28",
+  "from": "1964-05-18",
   "facts": [
-    "Langt hus med slakt, lyst tak, alene i skogkanten øverst i Prestegata. Anleggsveien rundt huset var fersk da flyfotoet ble tatt, så huset var trolig nytt"
+    "Langt hus med slakt, lyst tak, alene i skogkanten øverst i Prestegata. Anleggsveien rundt huset var fersk da flyfotoet ble tatt, så huset var trolig nytt",
+    "Da Widerøe fotograferte i juli 1960, var det ikke noe hus her. I flyfotoet fra 18. mai 1964 står huset ferdig"
   ],
   "sources": [
     "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002464: tomta før huset kom",
     "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
     "Kartverkets adresseregister: dagens adresse"
   ],
-  "missing": ["Hvem som bodde der i 1964", "Når huset ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Akkurat når huset ble bygd. Datoen på kortet er dagen for flyfotoet, som er det første som viser det",
+    "Vegger, vinduer og farger. De er antatt"
+  ],
   "basis": "photo",
   "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
   "address": "Prestegata 28A",
