@@ -22,12 +22,12 @@ const CHIMNEYS = {
 /**
  * Adds an annex on a long wall or a gable.
  *
- * `roof` is `lean` (falls from the house), `gable` (ridge out from the house), `flat`, or `deck`: a terrace
- * with a parapet, where `steps` go down in front, or `sideSteps` along the house to both sides. The colour of the
- * `parapet` can be its own, and `"none"` leaves it out; `closed` goes round a corner. `open` leaves the front
- * out, as in a shed for carts, and `"posts"` leaves out the sides too; `bays` is how many openings the posts make.
- * An open porch has a `floor`, a `rail` and `stairs`, as in open-porches.js, and `skirt` is the colour of the boards
- * below.
+ * `roof` is `lean` (falls from the house), `hip` (falls to the sides too), `gable` (ridge out from the house),
+ * `flat`, or `deck`: a terrace with a parapet, where `steps` go down in front, or `sideSteps` along the house to
+ * both sides. The colour of the `parapet` can be its own, and `"none"` leaves it out; `closed` goes round a corner.
+ * `open` leaves the front out, as in a shed for carts, and `"posts"` leaves out the sides too; `bays` is how many
+ * openings the posts make. An open porch has a `floor`, a `rail` and `stairs`, as in open-porches.js, and `skirt` is
+ * the colour of the boards below.
  *
  * @param {Object} house - measurements and materials of the house
  * @param {Object} annex - from house-parts.json
@@ -122,14 +122,24 @@ export function addAnnex(house, annex) {
     }
     if (annex.steps) addDoorSteps(house, wallSide, { width: gap + 0.2, top: high - 0.17, out });
   } else {
-    const drop = (o * (high - low)) / out;
-    build.face(
-      cover,
-      at(from - o, high + 0.1, 0),
-      at(to + o, high + 0.1, 0),
-      at(to + o, low - drop + 0.1, out + o),
-      at(from - o, low - drop + 0.1, out + o),
-    );
+    const drop = (o * (high - low)) / out,
+      // a hipped roof falls to the sides as well
+      inset = roof == 'hip' ? out : -o,
+      corners = [
+        at(from + inset, high + 0.1, 0),
+        at(to - inset, high + 0.1, 0),
+        at(to + o, low - drop + 0.1, out + o),
+        at(from - o, low - drop + 0.1, out + o),
+      ];
+    build.face(cover, ...corners);
+    if (roof == 'hip')
+      for (const [e, top, foot] of [
+        [from - o, 0, 3],
+        [to + o, 1, 2],
+      ]) {
+        build.face(cover, corners[top], corners[foot], at(e, low - drop + 0.1, 0));
+        box(0.05, 0.16, out + o, boards, e, low - drop - 0.05, (out + o) / 2);
+      }
     box(to - from + 2 * o, 0.16, 0.05, boards, middle, low - drop - 0.05, out + o);
   }
   for (const [code, u, ...rest] of annex.features || [])
