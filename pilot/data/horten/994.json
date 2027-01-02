@@ -1,0 +1,121 @@
+{
+  "id": "HORTEN-994",
+  "title": "Grønligata 4, okergult hus",
+  "facts": [
+    "Okergult hus med brunt saltak, slik fargefotoet fra 1960 viser",
+    "På fotoet sees arker",
+    "Målt i flyfotoet fra 1964 er huset omtrent 16,8 x 11,2 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002514. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest, nordøst og sørøst sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Hekken mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Grønligata 4",
+  "property": "127/21",
+  "buildings": [
+    {
+      "box": [1242.5, 3025.2, -0.496, 16.8, 11.2, 3.3, 7.5],
+      "shape": "gable",
+      "wall": "#b9803f",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "wings": [
+          {
+            "from": -1.5,
+            "to": 1.5,
+            "out": 0.06,
+            "eave": 3.55,
+            "ridge": 5.15,
+            "shape": "gable",
+            "features": [["T", 0.5, 2.4, 0.95, 1.2]]
+          },
+          {
+            "from": 3.54,
+            "to": 6.54,
+            "out": 0.06,
+            "eave": 3.55,
+            "ridge": 5.15,
+            "shape": "gable",
+            "features": [["T", 0.5, 2.4, 0.95, 1.2]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.4, 1.05, 1.35],
+          ["T", 0.5, 1.4, 1.05, 1.35],
+          ["T", 0.83, 1.4, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.1, 1.4, 1.05, 1.35],
+          ["T", 0.3, 1.4, 1.05, 1.35],
+          ["T", 0.5, 1.4, 1.05, 1.35],
+          ["T", 0.7, 1.4, 1.05, 1.35],
+          ["T", 0.9, 1.4, 1.05, 1.35],
+          ["D", 0.6, 0.45, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35],
+          ["T", 0.28, 3.91, 0.95, 1.15],
+          ["T", 0.72, 3.91, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35],
+          ["T", 0.28, 3.91, 0.95, 1.15],
+          ["T", 0.72, 3.91, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [1224.4, 3021.3],
+          [1231.4, 3033.4]
+        ],
+        1.1,
+        0.7
+      ],
+      [
+        [
+          [1232.4, 3035.2],
+          [1237.2, 3043.4]
+        ],
+        1.1,
+        0.7
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 1260.8, 3030.5, 3.3],
+      ["fruit", 1251.8, 3014.5, 3.1],
+      ["broadleaf", 1257.8, 3027.5, 5.1],
+      ["fruit", 1246.8, 3034.5, 3.9],
+      ["fruit", 1255.8, 3019.5, 4.0]
+    ],
+    "bushes": [
+      ["bush", 1233.8, 3033.5, 1.2],
+      ["bush", 1247.8, 3038.5, 1.6]
+    ]
+  },
+  "replaces": [[1241.2, 3023.7]]
+}
