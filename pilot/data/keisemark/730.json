@@ -1,0 +1,110 @@
+{
+  "id": "KEISEMARK-730",
+  "title": "Vestre Braarudgate 29B, hvitt hus",
+  "facts": [
+    "To etasjes hvitt hus med rødt saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees takopplett",
+    "Målt i flyfotoet fra 1964 er huset omtrent 9,5 x 8,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002402: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Hekken mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Vestre Braarudgate 29B",
+  "property": "129/57",
+  "buildings": [
+    {
+      "box": [1257.5, 4045.6, 2.377, 9.5, 8.0, 4.3, 7.0],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#9c4f42",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "dormers": [
+          {
+            "at": 0.95,
+            "width": 4.0,
+            "sill": 4.6,
+            "eave": 5.95,
+            "ridge": 6.25,
+            "shape": "lean",
+            "features": [["T", 0.5, 4.72, 1.3, 1.0]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.5, 2.9, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 2.9, 1.05, 1.35],
+          ["T", 0.72, 2.9, 1.05, 1.35],
+          ["D", 0.5, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.55, 1.05, 1.35],
+          ["T", 0.72, 3.55, 1.05, 1.35],
+          ["T", 0.5, 4.63, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.5, 3.55, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [1259.5, 4035.0],
+          [1251.9, 4042.3]
+        ],
+        1.1,
+        0.7
+      ],
+      [
+        [
+          [1250.8, 4043.3],
+          [1246.9, 4047.1]
+        ],
+        1.1,
+        0.7
+      ]
+    ],
+    "trees": [
+      ["fruit", 1253.8, 4053.9, 3.8],
+      ["fruit", 1262.8, 4058.9, 3.6],
+      ["fruit", 1264.8, 4041.9, 4.1],
+      ["appleInBloom", 1272.8, 4053.9, 3.5]
+    ],
+    "bushes": [
+      ["bush", 1250.8, 4050.9, 1.1],
+      ["bush", 1264.8, 4047.9, 1.6],
+      ["bush", 1265.8, 4051.9, 1.2]
+    ]
+  },
+  "replaces": [[1257.6, 4045.6]]
+}
