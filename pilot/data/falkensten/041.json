@@ -1,0 +1,112 @@
+{
+  "id": "FALKENSTEN-041",
+  "title": "Det hvite huset med den lange trappa",
+  "facts": [
+    "Hvitt hus i to etasjer med rødbrunt tak og altan mot fjorden. En lang trapp går i sving ned til veien",
+    "Bak ligger et smalt, hvitt uthus, og en klippet hekk følger tomtegrensa nedover. Flaggstangen sto midt i hagen i 1960"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002454 og 002455",
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115389",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når huset ble bygd",
+    "Veggene som ikke sees på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Falkenstensveien 307",
+  "property": "30/220",
+  "buildings": [
+    {
+      "box": [-880, 6618.3, 0.72, 9.4, 8.6, 5, 7.8],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#a98b7c",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-0.9, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.25, 1.2, 0.95, 1.25],
+          ["F", 0.75, 1.2, 0.95, 1.25],
+          ["D", 0.5, 0.4, 0.95, 2.05, "#7a3a34"],
+          ["F", 0.25, 3.9, 0.95, 1.25],
+          ["F", 0.75, 3.9, 0.95, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.25, 1.2, 0.95, 1.25],
+          ["F", 0.75, 1.2, 0.95, 1.25],
+          ["F", 0.25, 3.9, 0.95, 1.25],
+          ["F", 0.75, 3.9, 0.95, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 0.95, 1.25],
+          ["F", 0.7, 1.2, 0.95, 1.25],
+          ["F", 0.3, 3.9, 0.95, 1.25],
+          ["F", 0.7, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 0.95, 1.25],
+          ["F", 0.72, 1.2, 0.95, 1.25],
+          ["F", 0.28, 3.9, 0.95, 1.25],
+          ["F", 0.72, 3.9, 0.95, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-892.7, 6620, 0.62, 12, 4.2, 2.3, 2.9],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#a8a399",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.32, 0.05, 1, 2.05, "#8b8a84"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[-872, 6622, 9]],
+    "hedges": [
+      [
+        [
+          [-871, 6611],
+          [-846, 6625]
+        ],
+        1.4,
+        0.9
+      ]
+    ],
+    "fences": [
+      [
+        [
+          [-871, 6627],
+          [-864, 6620],
+          [-866, 6612]
+        ],
+        "masonry",
+        0.8
+      ]
+    ]
+  }
+}
