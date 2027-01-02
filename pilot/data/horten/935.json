@@ -1,0 +1,108 @@
+{
+  "id": "HORTEN-935",
+  "title": "Friggs gate 34, hvitt hus",
+  "facts": [
+    "To etasjes hvitt hus med oransje valmet tak, slik fargefotoet fra 1960 viser",
+    "På fotoet sees balkonger",
+    "Målt i flyfotoet fra 1964 er huset omtrent 15,5 x 10,0 m, og dagens laserhøyder gir et møne 9,0 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002547. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og nordøst sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Friggs gate 34",
+  "property": "127/121",
+  "buildings": [
+    {
+      "box": [978.1, 2693.2, 0.93, 15.5, 10.0, 5.98, 8.96],
+      "shape": "hip",
+      "wall": "#e9e8e2",
+      "roof": "#b0664a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1.95, 1.05, 1.35],
+          ["T", 0.38, 1.95, 1.05, 1.35],
+          ["T", 0.62, 1.95, 1.05, 1.35],
+          ["T", 0.88, 1.95, 1.05, 1.35],
+          ["T", 0.12, 4.39, 1.05, 1.35],
+          ["T", 0.38, 4.39, 1.05, 1.35],
+          ["T", 0.62, 4.39, 1.05, 1.35],
+          ["A", 0.85, 3.59, 3.0, 1.0],
+          ["D", 0.81, 3.64, 0.85, 2.0],
+          ["T", 0.89, 4.44, 1.0, 1.2]
+        ],
+        "l-1": [
+          ["T", 0.12, 1.95, 1.05, 1.35],
+          ["T", 0.38, 1.95, 1.05, 1.35],
+          ["T", 0.62, 1.95, 1.05, 1.35],
+          ["T", 0.88, 1.95, 1.05, 1.35],
+          ["T", 0.12, 4.39, 1.05, 1.35],
+          ["T", 0.38, 4.39, 1.05, 1.35],
+          ["T", 0.62, 4.39, 1.05, 1.35],
+          ["T", 0.88, 4.39, 1.05, 1.35],
+          ["D", 0.5, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.39, 1.05, 1.35],
+          ["T", 0.72, 4.39, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.5, 4.39, 1.05, 1.35],
+          ["A", 0.3, 3.59, 3.0, 1.0],
+          ["D", 0.24, 3.64, 0.85, 2.0],
+          ["T", 0.35, 4.44, 1.0, 1.2]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [963.2, 2690.0],
+          [970.9, 2699.8]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [971.8, 2701.0],
+          [978.3, 2709.3]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 987.4, 2704.5, 4.3],
+      ["appleInBloom", 993.4, 2700.5, 3.9],
+      ["appleInBloom", 990.4, 2702.5, 3.1],
+      ["appleInBloom", 984.4, 2686.5, 4.4]
+    ],
+    "bushes": [["bush", 973.4, 2700.5, 1.6]]
+  },
+  "replaces": [[979.6, 2694.8]]
+}
