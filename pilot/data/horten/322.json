@@ -2,26 +2,24 @@
   "id": "HORTEN-322",
   "title": "Borreveien 30, det gamle huset som ble fordoblet",
   "facts": [
-    "Hvitt trehus med lysegrått tak og gavlen mot veien. Huset var gammelt, og ble senere bygd til dobbel størrelse",
+    "Hvitt trehus med rødt tak og gavlen mot veien. Huset var gammelt, og ble senere bygd til dobbel størrelse",
     "Mellom nr. 30 og 28 lå en stor frukthage",
-    "Målt i flyfotoet fra mai 1964. Fasadene er antatt"
+    "Målt i flyfotoet fra mai 1964. Farger og gavlen mot hagen er fra fargefotoet fra 1960",
+    "Frukttrærne i hagen er plassert etter fargefotoet, der mange av dem blomstrer"
   ],
   "sources": [
     "Borreminne 1989, s. 13–14 (borreminne.com)",
-    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002587. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: gavlen mot hagen, farger og trær"
   ],
-  "missing": [
-    "Hvem som bodde i huset",
-    "Når huset ble bygd",
-    "Ingen skråfoto viser huset. Vinduer og farger er antatt"
-  ],
+  "missing": ["Hvem som bodde i huset", "Når huset ble bygd", "Veggene mot veien og naboene er antatt"],
   "basis": "drawn",
   "buildings": [
     {
       "box": [586.4, 2073.8, -0.75, 10.4, 8.6, 4.8, 8.4],
       "shape": "gable",
-      "wall": "#e4e2d8",
-      "roof": "#a8a69e",
+      "wall": "#e9e6da",
+      "roof": "#b5766a",
       "street": "g-1",
       "parts": {
         "boarded": true,
@@ -62,7 +60,7 @@
       "box": [599.4, 2067.6, -0.75, 8.6, 4.8, 2.6, 4.2],
       "shape": "gable",
       "wall": "#e4e2d8",
-      "roof": "#8a8781",
+      "roof": "#9a6a58",
       "parts": {
         "boarded": true,
         "plinth": 0.5,
@@ -88,7 +86,13 @@
     "trees": [
       ["appleInBloom", 592, 2086, 5.5],
       ["appleInBloom", 598, 2082, 5],
-      ["appleInBloom", 603.6, 2088, 5]
+      ["appleInBloom", 603.6, 2088, 5],
+      ["fruit", 573.1, 2078.4, 6.5],
+      ["appleInBloom", 588.7, 2062.6, 4.5],
+      ["fruit", 595.1, 2079.7, 3.5],
+      ["appleInBloom", 560.7, 2081.4, 4.0],
+      ["appleInBloom", 559.8, 2090.7, 4.0],
+      ["appleInBloom", 563.1, 2094.8, 4.0]
     ],
     "fences": [
       [
