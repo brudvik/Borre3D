@@ -2,7 +2,8 @@
   "id": "HORTEN-180",
   "title": "Storgata 44, Anders Hansen skotøy og Preus Foto",
   "facts": [
-    "Trehus med ark og glassveranda mot gården. Preus Foto hadde hele fronten mot Storgata, og Anders Hansen Skotøyforretning holdt til vegg i vegg, i det lave huset til venstre",
+    "Trehus i halvannen etasje med én stor ark mot Storgata, med utskårne kanter, og glassveranda mot gården. Preus Foto hadde hele fronten mot Storgata, og Anders Hansen Skotøyforretning holdt til vegg i vegg, i det lave huset til venstre",
+    "Før Preus Foto lå Fabrikkutsalget her. Det annonserte fra Storgata 44 i juni 1956",
     "Bildet som fronten er tegnet etter, er kjent som et bilde av den første fotobutikken til Preus",
     "Fronten er tegnet etter et fargebilde: en kasse av lakkerte bord med skrå stolper, hvitt skilt med «Preus Foto» og «Ilford film», og blå- og hvitstripete gardiner. Portrettene i vinduene er bare former",
     "Bildet er omtalt som fra 1956. Men bannerne reklamerer for Kodak Instamatic, som først kom i 1963, så det må være tatt da eller senere",
@@ -12,8 +13,9 @@
   ],
   "sources": [
     "Fargebilde av butikken fra omkring 1963–64, fotograf ukjent. Brukt til sammenligning",
+    "Foto av Fabrikkutsalget i Storgata 44 i 1950-årene, trykt bilde uten år. Ukjent fotograf. Brukt til sammenligning",
     "Skråfoto fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/4e35b7983ae90990184e43cf294bf42a)",
-    "Gjengangeren 10. mars 1960, 15. mai 1964 og 11. desember 1965 (nb.no)",
+    "Gjengangeren 23. juni 1956, 10. mars 1960, 15. mai 1964 og 11. desember 1965 (nb.no)",
     "Borreminne 2002, s. 80–85 (borreminne.com)",
     "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
   ],
@@ -25,7 +27,7 @@
   "basis": "drawn",
   "buildings": [
     {
-      "box": [1534.9, 3356, 1.196, 11.4, 10.4, 5.6, 9.6],
+      "box": [1534.9, 3356, 1.196, 11.4, 10.4, 4.75, 8.7],
       "shape": "gable",
       "wall": "#d3cdbe",
       "roof": "#6d4e46",
@@ -33,30 +35,16 @@
       "parts": {
         "boarded": true,
         "plinth": 0.5,
-        "chimneys": [
-          [-1.6, 0, "brick"],
-          [1.6, 0, "brick"]
-        ],
-        "dormers": [
-          {
-            "at": 0,
-            "width": 4,
-            "sill": 3.8,
-            "eave": 6,
-            "ridge": 8,
-            "shape": "gable",
-            "features": [["T", 0.5, 4.25, 1.35, 1.1]],
-            "back": true
-          }
-        ],
+        "chimneys": [[3.4, 0, "brick"]],
+        "dormers": [],
         "annexes": [
           {
             "face": "l",
             "from": -1.6,
             "to": 2.4,
             "out": 1.8,
-            "high": 6.6,
-            "low": 5.8,
+            "high": 6.4,
+            "low": 5.6,
             "roof": "gable",
             "features": [
               ["G", 0.5, 1.2, 2.6, 1.4],
@@ -66,7 +54,7 @@
         ],
         "fronts": {
           "l-1": {
-            "floors": [[4, 1.2, 1.05, [1.6, 5.7, 9.8]]],
+            "floors": [],
             "frame": "#efebe0"
           },
           "g-1": {
@@ -84,7 +72,19 @@
             "floors": [[1.0, 1.5, 1.05, [1.4, 9.6]]],
             "frame": "#efebe0"
           }
-        }
+        },
+        "wings": [
+          {
+            "from": -0.9,
+            "to": 3.2,
+            "out": 0.05,
+            "eave": 6.75,
+            "ridge": 8.75,
+            "shape": "gable",
+            "back": true,
+            "features": []
+          }
+        ]
       }
     },
     {

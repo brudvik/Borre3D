@@ -7,6 +7,7 @@
  */
 import { canvasTexture, paint, standardMaterial } from '../core/materials.js';
 import { drawingBoard } from '../houses/front-board.js';
+import { carveDormer } from './carved-gable.js';
 import { startHouse } from './drawn-house.js';
 import { PLAIN_PANE } from './phone-boxes.js';
 import { dressPreusWindow, PREUS_CASE, preusInvitation } from './preus-windows.js';
@@ -248,14 +249,13 @@ function hangPreusGate({ house, box, point, pavement, long }) {
   }
 }
 
-/**
- * Builds the front.
- */
+/** Builds the front. */
 export function dressPreusFoto() {
   const house = startHouse('HORTEN-180');
   const board = drawingBoard(house, 'l-1');
   const { point, turn, long, pavement } = board;
   const { head, top, sill, out } = PREUS_CASE;
+  carveDormer(house);
   raisePreusCase(board);
   PREUS_WINDOWS.forEach(([from, to], number) => dressPreusWindow(board, from, to, number));
   dressPreusDoor(board);
