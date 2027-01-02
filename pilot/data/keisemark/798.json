@@ -1,0 +1,116 @@
+{
+  "id": "KEISEMARK-798",
+  "title": "Wistings vei 44, hvitt hus",
+  "facts": [
+    "To etasjes hvitt hus med oransje saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 18,0 x 9,8 m, og dagens laserhøyder gir et møne 9,0 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002583: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Wistings vei 44",
+  "property": "128/435",
+  "buildings": [
+    {
+      "box": [818.8, 3600.7, 1.811, 18.0, 9.8, 5.75, 9.01],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#b0664a",
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.0,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.08, 1.85, 1.35, 1.15],
+          ["F", 0.25, 1.85, 1.35, 1.15],
+          ["F", 0.42, 1.85, 1.35, 1.15],
+          ["F", 0.58, 1.85, 1.35, 1.15],
+          ["F", 0.75, 1.85, 1.35, 1.15],
+          ["F", 0.92, 1.85, 1.35, 1.15],
+          ["F", 0.08, 4.22, 1.35, 1.15],
+          ["F", 0.25, 4.22, 1.35, 1.15],
+          ["F", 0.42, 4.22, 1.35, 1.15],
+          ["F", 0.58, 4.22, 1.35, 1.15],
+          ["F", 0.75, 4.22, 1.35, 1.15],
+          ["F", 0.92, 4.22, 1.35, 1.15],
+          ["D", 0.5, 0.9, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["F", 0.1, 1.85, 1.35, 1.15],
+          ["F", 0.3, 1.85, 1.35, 1.15],
+          ["F", 0.5, 1.85, 1.35, 1.15],
+          ["F", 0.7, 1.85, 1.35, 1.15],
+          ["F", 0.9, 1.85, 1.35, 1.15],
+          ["F", 0.1, 4.22, 1.35, 1.15],
+          ["F", 0.3, 4.22, 1.35, 1.15],
+          ["F", 0.5, 4.22, 1.35, 1.15],
+          ["F", 0.7, 4.22, 1.35, 1.15],
+          ["F", 0.9, 4.22, 1.35, 1.15]
+        ],
+        "g1": [
+          ["F", 0.28, 1.85, 1.35, 1.15],
+          ["F", 0.72, 1.85, 1.35, 1.15],
+          ["F", 0.28, 4.22, 1.35, 1.15],
+          ["F", 0.72, 4.22, 1.35, 1.15],
+          ["F", 0.28, 5.97, 0.95, 1.15],
+          ["F", 0.72, 5.97, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.85, 1.35, 1.15],
+          ["F", 0.72, 1.85, 1.35, 1.15],
+          ["F", 0.28, 4.22, 1.35, 1.15],
+          ["F", 0.72, 4.22, 1.35, 1.15],
+          ["F", 0.5, 6.39, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [802.6, 3611.2],
+          [805.0, 3601.0]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [805.5, 3599.0],
+          [809.1, 3584.0]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 812.1, 3613.0, 3.8],
+      ["appleInBloom", 829.1, 3604.0, 3.5],
+      ["fruit", 832.1, 3609.0, 3.6],
+      ["fruit", 835.1, 3603.0, 3.3]
+    ],
+    "bushes": [
+      ["bush", 809.1, 3608.0, 1.5],
+      ["bush", 809.1, 3615.0, 1.5],
+      ["bush", 816.1, 3613.0, 1.6]
+    ]
+  },
+  "replaces": [[819.0, 3600.6]]
+}
