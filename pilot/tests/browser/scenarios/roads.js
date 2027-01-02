@@ -143,7 +143,7 @@ export default async function ({ pilot, check }) {
     // the wall of the churchyard at Nykirke, and corners of houses and a barn close to the road
     ...{ nykirke9: 2, nykirke11: 2, nykirke12: 1, nykirke17: 1 },
     ...{ kopstad4: 1, kopstad6: 2 }, // the pumps at Kopstadkrysset, and the house by the bridge
-    falkensten17: 2, // boats on the open shore
+    ...{ falkensten9: 4, falkensten17: 2 }, // planks at the burnt farm, and boats on the open shore
     borrevannet3: 105, // the yard of the waterworks goes on below the building
     apenes1: 7, // the two rows of petrol pumps stand on open gravel, and a yard goes up to the wall of its house
   };
