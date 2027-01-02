@@ -1,0 +1,59 @@
+{
+  "id": "NYKIRKE-057",
+  "title": "Huset under bygging på hjørnet",
+  "facts": [
+    "På skråfotoet fra begynnelsen av 1960-årene står bare murene av et nytt hus her. I mai 1964 er det fremdeles en mørk, ujevn flate på samme sted",
+    "Et lite skur med hvitt tak står ved siden av"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe (Nasjonalbiblioteket, falt i det fri), nr. BK-4501. Katalogen sier 1947, men ledningene over jernbanen viser at det er tatt etter 1957",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvor langt bygget var kommet 18. mai 1964. Murene er satt halvferdige",
+    "Veggene som ikke sees på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Klokkeråsen 2",
+  "property": "73/43",
+  "buildings": [
+    {
+      "box": [-4003.5, 4691, 1, 7.2, 4, 2.2, 2.8],
+      "shape": "lean",
+      "wall": "#857a6c",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.39, 0.05, 1, 2.05, "#5f554c"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [-4002, 4678.5],
+          [-3993.5, 4682],
+          [-3988.8, 4670.5],
+          [-3997.3, 4667],
+          [-4002, 4678.5]
+        ],
+        "masonry",
+        1.1
+      ]
+    ]
+  }
+}
