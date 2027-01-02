@@ -1,0 +1,101 @@
+{
+  "id": "KEISEMARK-550",
+  "title": "Prestegata 15, hvitt hus",
+  "facts": [
+    "Hvitt hus med mørkt saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees ark",
+    "Målt i flyfotoet fra 1964 er huset omtrent 13,0 x 5,5 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002437: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Hekken mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Prestegata 15",
+  "property": "128/353",
+  "buildings": [
+    {
+      "box": [1245.5, 3568.5, 1.439, 13.0, 5.5, 3.4, 6.3],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#54464a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.73,
+        "wings": [
+          {
+            "from": -3.15,
+            "to": -0.75,
+            "out": 0.06,
+            "eave": 3.65,
+            "ridge": 4.95,
+            "shape": "gable",
+            "features": [["T", 0.5, 2.5, 0.95, 1.2]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.58, 1.05, 1.35],
+          ["T", 0.5, 1.58, 1.05, 1.35],
+          ["T", 0.83, 1.58, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.58, 1.05, 1.35],
+          ["T", 0.5, 1.58, 1.05, 1.35],
+          ["T", 0.83, 1.58, 1.05, 1.35],
+          ["D", 0.67, 0.63, 0.95, 2.05]
+        ],
+        "g1": [["T", 0.5, 1.58, 1.05, 1.35]],
+        "g-1": [
+          ["T", 0.5, 1.58, 1.05, 1.35],
+          ["T", 0.5, 3.85, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [1238.1, 3575.9],
+          [1241.6, 3576.1]
+        ],
+        1.1,
+        0.7
+      ],
+      [
+        [
+          [1243.6, 3576.2],
+          [1256.6, 3576.9]
+        ],
+        1.1,
+        0.7
+      ]
+    ],
+    "trees": [
+      ["fruit", 1252.8, 3586.8, 3.9],
+      ["fruit", 1251.8, 3571.8, 3.1],
+      ["appleInBloom", 1255.8, 3562.8, 3.8],
+      ["fruit", 1261.8, 3573.8, 3.1],
+      ["fruit", 1254.8, 3574.8, 4.5],
+      ["appleInBloom", 1255.8, 3570.8, 4.5]
+    ],
+    "bushes": [["bush", 1238.8, 3574.8, 1.4]]
+  },
+  "replaces": [[1244.1, 3568.6]]
+}
