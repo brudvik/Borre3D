@@ -1,0 +1,70 @@
+{
+  "id": "KEISEMARK-306",
+  "title": "Knattenveien 3, hvitt hus",
+  "facts": [
+    "Hvitt hus med brunt saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 9,2 x 8,2 m, og dagens laserhøyder gir et møne 5,4 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002449: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Knattenveien 3",
+  "property": "129/65",
+  "buildings": [
+    {
+      "box": [1083.4, 4079.4, 2.338, 9.2, 8.2, 3.32, 5.37],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35],
+          ["D", 0.5, 0.45, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35]
+        ],
+        "g-1": [["T", 0.5, 3.3, 0.95, 1.15]]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 1075.7, 4084.7, 5.9],
+      ["fruit", 1089.7, 4070.7, 4.2],
+      ["fruit", 1086.7, 4088.7, 3.0],
+      ["appleInBloom", 1092.7, 4086.7, 4.5],
+      ["appleInBloom", 1072.7, 4089.7, 4.2]
+    ],
+    "bushes": [
+      ["bush", 1090.7, 4083.7, 1.7],
+      ["bush", 1088.7, 4092.7, 1.2]
+    ]
+  },
+  "replaces": [[1083.0, 4079.9]]
+}
