@@ -1,0 +1,52 @@
+{
+  "id": "KEISEMARK-036",
+  "title": "Pumpehuset i Verftsbassenget",
+  "facts": [
+    "Bassenget ga vann til marineverftet og Karljohansvern. Det var tømt i 1957, da det ble lagt kloakk der",
+    "I april 1964 skrev avisen at bunnen var delvis grodd igjen, og at det sto en grønn dam ved det gamle pumpehuset. Demningen i nord hadde et hull med en midlertidig bro av planker",
+    "Bassenget ble senere fylt igjen og bygd på. Derfor er bunnen høyere i modellen enn den var i 1964"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Gjengangeren, 21. april 1964: https://www.nb.no/items/URN:NBN:no-nb_digavis_gjengangeren_null_null_19640421_114_92_1",
+    "Horten leksikon: https://hortenleksikon.min-sky.org/artikkel/bassengbakken"
+  ],
+  "missing": ["Når bassenget ble bygd", "Hvor dypt det var"],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "buildings": [
+    {
+      "box": [160.6, 4687.6, 1.52, 5, 4.4, 2.4, 3.9],
+      "shape": "gable",
+      "wall": "#b9b5aa",
+      "roof": "#6f6a66",
+      "isOutbuilding": true,
+      "isOld": true,
+      "base": 33.1,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["D", 0.54, 0.05, 1, 2.05, "#5f554c"]],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [151, 4696.6],
+          [160, 4697],
+          [170, 4695.5]
+        ],
+        "stone",
+        0.9
+      ]
+    ]
+  }
+}
