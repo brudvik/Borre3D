@@ -1,0 +1,98 @@
+{
+  "id": "KEISEMARK-205",
+  "title": "Festningsveien 8C, nytt hus",
+  "from": "1964-05-18",
+  "facts": [
+    "Da Widerøe fotograferte i juli 1960, var det ikke noe hus her. I flyfotoet fra 18. mai 1964 står huset ferdig",
+    "Målt i flyfotoet fra 1964 er huset omtrent 16,8 x 9,0 m, og dagens laserhøyder gir et møne 5,2 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002582: tomta før huset kom",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Akkurat når huset ble bygd. Datoen på kortet er dagen for flyfotoet, som er det første som viser det",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Festningsveien 8C",
+  "property": "131/114",
+  "buildings": [
+    {
+      "box": [688.8, 3888.6, 0.527, 16.8, 9.0, 3.23, 5.16],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#7a6a5a",
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.1, 1.4, 1.35, 1.15],
+          ["F", 0.3, 1.4, 1.35, 1.15],
+          ["F", 0.5, 1.4, 1.35, 1.15],
+          ["F", 0.7, 1.4, 1.35, 1.15],
+          ["F", 0.9, 1.4, 1.35, 1.15]
+        ],
+        "l-1": [
+          ["F", 0.1, 1.4, 1.35, 1.15],
+          ["F", 0.3, 1.4, 1.35, 1.15],
+          ["F", 0.5, 1.4, 1.35, 1.15],
+          ["F", 0.7, 1.4, 1.35, 1.15],
+          ["F", 0.9, 1.4, 1.35, 1.15],
+          ["D", 0.6, 0.45, 0.95, 2.05]
+        ],
+        "g1": [
+          ["F", 0.28, 1.4, 1.35, 1.15],
+          ["F", 0.72, 1.4, 1.35, 1.15]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.4, 1.35, 1.15],
+          ["F", 0.72, 1.4, 1.35, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [666.8, 3889.5],
+          [672.6, 3881.3]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [673.8, 3879.7],
+          [674.9, 3878.0]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 688.1, 3896.9, 4.1],
+      ["fruit", 700.1, 3883.9, 4.0],
+      ["fruit", 680.1, 3894.9, 3.9],
+      ["appleInBloom", 697.1, 3875.9, 3.8],
+      ["appleInBloom", 696.1, 3900.9, 3.9]
+    ],
+    "bushes": [
+      ["bush", 696.1, 3879.9, 1.4],
+      ["bush", 702.1, 3902.9, 1.6]
+    ]
+  },
+  "replaces": [[688.9, 3889.1]]
+}

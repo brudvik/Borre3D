@@ -1,0 +1,110 @@
+{
+  "id": "KEISEMARK-210",
+  "title": "Fjellgata 1A, hvitt hus",
+  "facts": [
+    "Hvitt hus med mørkt saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 9,0 x 8,0 m",
+    "Ved siden av sto et uthus eller en garasje"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002451: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Fjellgata 1A",
+  "property": "128/163",
+  "buildings": [
+    {
+      "box": [1251.3, 3923.0, 2.382, 9.0, 8.0, 3.6, 6.8],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#54464a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.82,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.67, 1.05, 1.35],
+          ["T", 0.72, 1.67, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.67, 1.05, 1.35],
+          ["T", 0.72, 1.67, 1.05, 1.35],
+          ["D", 0.5, 0.72, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.67, 1.05, 1.35],
+          ["T", 0.72, 1.67, 1.05, 1.35],
+          ["T", 0.5, 4.21, 0.95, 1.15]
+        ],
+        "g-1": [["T", 0.5, 4.21, 0.95, 1.15]]
+      }
+    },
+    {
+      "box": [1244.7, 3916.1, 0.811, 6.0, 4.0, 2.87, 4.46],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#54464a",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [["L", 0.5, 0.05, 2.3, 2.0]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1262.4, 3923.8],
+          [1260.9, 3925.1]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [1258.0, 3927.9],
+          [1250.0, 3935.5]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["fruit", 1257.6, 3919.3, 3.6],
+      ["appleInBloom", 1254.6, 3929.3, 4.5],
+      ["appleInBloom", 1249.6, 3934.3, 3.4],
+      ["appleInBloom", 1260.6, 3923.3, 3.1]
+    ],
+    "bushes": [
+      ["bush", 1245.6, 3932.3, 1.2],
+      ["bush", 1243.6, 3929.3, 1.6],
+      ["bush", 1257.6, 3926.3, 1.2]
+    ]
+  },
+  "replaces": [[1247.8, 3922.3]]
+}
