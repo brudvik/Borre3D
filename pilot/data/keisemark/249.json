@@ -1,0 +1,120 @@
+{
+  "id": "KEISEMARK-249",
+  "title": "Gundersens gate 25, hvitt hus",
+  "facts": [
+    "To etasjes hvitt hus med brunt saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees ark og utbygg",
+    "Målt i flyfotoet fra 1964 er huset omtrent 12,0 x 9,8 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002434: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Gundersens gate 25",
+  "property": "129/217",
+  "buildings": [
+    {
+      "box": [1244.3, 3959.9, -0.752, 12.0, 9.8, 4.0, 8.0],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.0,
+        "wings": [
+          {
+            "from": -0.3,
+            "to": 2.7,
+            "out": 0.06,
+            "eave": 4.25,
+            "ridge": 5.85,
+            "shape": "gable",
+            "features": [["T", 0.5, 3.1, 0.95, 1.2]],
+            "back": true
+          }
+        ],
+        "annexes": [
+          {
+            "face": "g",
+            "from": -2.0,
+            "to": 2.0,
+            "out": 2.5,
+            "high": 3.75,
+            "low": 3.2,
+            "roof": "hip",
+            "features": [["T", 0.5, 1.8, 1.1, 1.3]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.85, 1.05, 1.35],
+          ["T", 0.83, 1.85, 1.05, 1.35],
+          ["T", 0.17, 2.6, 1.05, 1.35],
+          ["T", 0.83, 2.6, 1.05, 1.35],
+          ["D", 0.5, 0.9, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.85, 1.05, 1.35],
+          ["T", 0.72, 1.85, 1.05, 1.35]
+        ],
+        "g1": [["T", 0.5, 3.35, 1.05, 1.35]],
+        "g-1": [
+          ["T", 0.28, 1.85, 1.05, 1.35],
+          ["T", 0.72, 1.85, 1.05, 1.35],
+          ["T", 0.28, 3.35, 1.05, 1.35],
+          ["T", 0.72, 3.35, 1.05, 1.35],
+          ["T", 0.28, 4.53, 0.95, 1.15],
+          ["T", 0.72, 4.53, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1247.0, 3946.8],
+          [1238.7, 3954.7]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [1237.2, 3956.1],
+          [1232.1, 3960.9]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["fruit", 1252.6, 3949.2, 3.7],
+      ["fruit", 1245.6, 3970.2, 4.4],
+      ["broadleaf", 1254.6, 3952.2, 4.4],
+      ["fruit", 1255.6, 3967.2, 4.3],
+      ["broadleaf", 1253.6, 3957.2, 5.0]
+    ],
+    "bushes": [
+      ["bush", 1256.6, 3973.2, 1.3],
+      ["bush", 1250.6, 3952.2, 1.2]
+    ]
+  },
+  "replaces": [[1245.5, 3961.2]]
+}
