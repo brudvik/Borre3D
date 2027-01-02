@@ -18,7 +18,7 @@
   "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
   "buildings": [
     {
-      "box": [1643.3, 3936.7, 0.698, 13.0, 8.0, 2.54, 5.34],
+      "box": [1643.8, 3937.1, 0.698, 13.0, 8.0, 2.54, 5.34],
       "shape": "gable",
       "wall": "#e6dfc8",
       "roof": "#54464a",
