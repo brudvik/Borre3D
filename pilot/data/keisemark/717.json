@@ -1,0 +1,69 @@
+{
+  "id": "KEISEMARK-717",
+  "title": "Vestre Braarudgate 18A, lysegult hus",
+  "facts": [
+    "Lysegult hus med mørkt saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,0 x 6,0 m, og dagens laserhøyder gir et møne 4,0 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002403: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Vestre Braarudgate 18A",
+  "property": "129/76",
+  "buildings": [
+    {
+      "box": [1321.2, 3953.8, 0.817, 10.0, 6.0, 2.29, 4.02],
+      "shape": "gable",
+      "wall": "#e6d79c",
+      "roof": "#54464a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [["T", 0.5, 0.89, 1.05, 1.35]],
+        "l-1": [
+          ["T", 0.17, 0.89, 1.05, 1.35],
+          ["T", 0.5, 0.89, 1.05, 1.35],
+          ["T", 0.83, 0.89, 1.05, 1.35],
+          ["D", 0.67, 0.45, 0.95, 2.05]
+        ],
+        "g1": [["T", 0.5, 1.4, 1.05, 1.35]],
+        "g-1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1329.0, 3961.6],
+          [1327.5, 3962.9]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [["appleInBloom", 1327.5, 3960.1, 4.3]]
+  },
+  "replaces": [[1320.8, 3954.3]]
+}
