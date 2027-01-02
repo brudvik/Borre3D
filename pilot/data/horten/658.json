@@ -1,0 +1,75 @@
+{
+  "id": "HORTEN-658",
+  "title": "Hvitt hus ved Annie Skaus vei 14",
+  "facts": [
+    "Hvitt hus med lysegrått saltak, slik fargefotoet fra 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 13,2 x 7,4 m",
+    "Huset er borte i dag, eller bygd om så mye at høyden ikke stemmer lenger"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002551. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [704.1, 2405.1, 1.4, 13.2, 7.4, 3.81, 7.01],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#b9b8b0",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.91,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.76, 1.05, 1.35],
+          ["T", 0.5, 1.76, 1.05, 1.35],
+          ["T", 0.83, 1.76, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.12, 1.76, 1.05, 1.35],
+          ["T", 0.38, 1.76, 1.05, 1.35],
+          ["T", 0.62, 1.76, 1.05, 1.35],
+          ["T", 0.88, 1.76, 1.05, 1.35],
+          ["D", 0.5, 0.81, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.76, 1.05, 1.35],
+          ["T", 0.72, 1.76, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.76, 1.05, 1.35],
+          ["T", 0.72, 1.76, 1.05, 1.35],
+          ["T", 0.5, 4.41, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [714.2, 2411.6],
+          [707.2, 2420.0]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "bushes": [["bush", 698.4, 2412.4, 1.2]]
+  },
+  "replaces": [[704.1, 2405.1]]
+}
