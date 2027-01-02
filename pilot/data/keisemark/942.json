@@ -1,0 +1,91 @@
+{
+  "id": "KEISEMARK-942",
+  "title": "Hagerups gate 17A, hvitt hus",
+  "facts": [
+    "To etasjes hvitt hus med lysegrått saltak, slik fargefotoet fra 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 11,6 x 9,0 m",
+    "Huset er borte i dag, eller bygd om så mye at høyden ikke stemmer lenger"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002408. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest, sørvest og sørøst sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Hagerups gate 17A",
+  "property": "130/279",
+  "buildings": [
+    {
+      "box": [425.4, 4994.4, 0.86, 11.6, 9.0, 4.8, 7.2],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#b9b8b0",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "boarded": true,
+        "wallKind": 2,
+        "lower": {
+          "to": 2.85,
+          "colour": "#8c3a33",
+          "kind": 2
+        }
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.17, 3.4, 1.05, 1.35],
+          ["T", 0.5, 3.4, 1.05, 1.35],
+          ["T", 0.83, 3.4, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.17, 3.4, 1.05, 1.35],
+          ["T", 0.5, 3.4, 1.05, 1.35],
+          ["T", 0.83, 3.4, 1.05, 1.35],
+          ["D", 0.67, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.8, 1.05, 1.35],
+          ["T", 0.72, 3.8, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.8, 1.05, 1.35],
+          ["T", 0.72, 3.8, 1.05, 1.35],
+          ["T", 0.28, 4.66, 0.95, 1.15],
+          ["T", 0.72, 4.66, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [413.2, 4985.4],
+          [420.5, 4976.5]
+        ],
+        "pickets",
+        0.9
+      ]
+    ]
+  },
+  "replaces": [[425.4, 4994.4]]
+}
