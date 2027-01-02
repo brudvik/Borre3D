@@ -35,11 +35,12 @@ SIDE_TRACK_HALF_WIDTH = 2.6
 CUTTING = 34  # metres from the road bridge where the cutting is dug by cut_below_road
 RAMP = 120  # metres of road that climb to the bridge
 SHALLOWS, STEEPNESS = (25, .045), .15  # metres out and how steep the sea floor is there, and how steep farther out
+FILLED, FILLING, BANK = .9, 5000, .32  # land where there was sea: lowest height and square metres; slope of the bank
 AREAS = {
     "nykirke": Canvas(west=-4380, north=7120, scale=1, width=1860, height=4540),
-    "kopstad": Canvas(west=-5740, north=7360, scale=1, width=1400, height=4780),
+    "kopstad": Canvas(west=-5900, north=7360, scale=1, width=1560, height=4840),
     "falkensten": Canvas(west=-2780, north=6866, scale=1, width=3580, height=2020),
-    "vikveien": Canvas(west=-2160, north=5480, scale=1, width=740, height=2900),
+    "vikveien": Canvas(west=-2160, north=5480, scale=1, width=840, height=2900),
     "borrevannet": Canvas(west=-1020, north=4700, scale=1, width=780, height=2120),
     "skogland": Canvas(west=-4080, north=7780, scale=1, width=4040, height=5200),
 }
@@ -57,6 +58,15 @@ def _laser_height(x, y, kind="dtm"):
     return map_coordinates(_laser(kind), [LASER_NORTH - .5 - y, x - LASER_WEST - .5], order=1, mode="nearest")
 
 
+def _bank_by_filling(filled):
+    """The highest the land may be near a shore that was filled up later: it slopes evenly to where the water was."""
+    _, parts, stats, _ = cv2.connectedComponentsWithStats(filled.astype(np.uint8))
+    large = [part for part in range(1, len(stats)) if stats[part, cv2.CC_STAT_AREA] > FILLING]
+    away = np.ones(filled.shape, np.uint8)
+    away[np.isin(parts, large)] = 0
+    return SHORE + .1 + cv2.distanceTransform(away, cv2.DIST_L2, 5) * BANK if large else np.inf
+
+
 def _sea_floor(heights, seas, canvas):
     """Give the sea a floor, and the land along it a beach."""
     sea = canvas.draw_polygons(seas) > 127
@@ -67,7 +77,8 @@ def _sea_floor(heights, seas, canvas):
     wide, slope = SHALLOWS
     floor = -.1 - np.minimum(from_shore, wide) * slope - np.maximum(from_shore - wide, 0) * STEEPNESS
     lowest = SHORE + np.minimum(from_water * .07, .9)
-    return np.where(sea, np.maximum(floor, SEA_BED), np.maximum(heights, lowest)).astype("f4")
+    land = np.maximum(np.minimum(heights, _bank_by_filling(sea & (heights > FILLED))), lowest)
+    return np.where(sea, np.maximum(floor, SEA_BED), land).astype("f4")
 
 
 def _lake_floor(heights, canvas):
