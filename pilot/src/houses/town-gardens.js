@@ -84,7 +84,7 @@ function addFenceLength(build, kind, long, high, rise, colour) {
   const lean = (more, tall, deep, material, foot, out) =>
     build.box(Math.hypot(long, rise) + more, tall, deep, material, 0, foot, out, 0, 0, tilt);
   if (kind == 'masonry') {
-    lean(0.04, high + 0.5, 0.24, STREET_WALL, -0.5, 0);
+    lean(0.04, high + 0.5, 0.24, colour ? paint(colour, { kind: 5 }) : STREET_WALL, -0.5, 0);
     return lean(0.04, 0.07, 0.34, whitePaint, high, 0);
   }
   if (kind == 'capped') {

@@ -75,13 +75,16 @@ const onStreet =
     build.box(wide, high, deep, LIGHT_BRICK, length / 2 - at, Y, -(halfWidth + ahead), 0, 0, turn);
 
 /**
- * The top of the gable in the north: a coping along both slopes, and a block at the foot of each and on the ridge.
+ * The top of a gable of bricks: a coping along both slopes, and a block at the foot of each and on the ridge.
  *
  * @param {Object} house - from startHouse
+ * @param {number} end - 1 for the gable g1, -1 for g-1
+ * @param {THREE.Material} brick - the wall
+ * @param {THREE.Material} coping - what lies on top of it
+ * @param {THREE.Material} [foot] - the blocks
  */
-function copeBrickGable({ build, length, halfWidth, eaves, ridge }) {
-  const X = length / 2 - 0.06;
-  const brick = paint('#8f5f4c', { kind: 6, side: 2 });
+export function copeBrickGable({ build, length, halfWidth, eaves, ridge }, end, brick, coping, foot = brick) {
+  const X = end * (length / 2 - 0.06);
   const rise = 0.42;
   const slope = (ridge - eaves) / halfWidth;
   for (const side of [-1, 1]) {
@@ -96,12 +99,12 @@ function copeBrickGable({ build, length, halfWidth, eaves, ridge }) {
     const long = Math.hypot(halfWidth, ridge - eaves);
     const turn = side * Math.atan2(ridge - eaves, halfWidth);
     const middle = eaves + rise + (slope * halfWidth) / 2;
-    build.box(0.42, 0.06, long, COPING_TIN, X, middle, (side * halfWidth) / 2, turn);
-    build.box(0.46, 0.95, 0.6, brick, X, eaves - 0.25, side * (halfWidth - 0.1));
-    build.box(0.56, 0.08, 0.72, COPING_TIN, X, eaves + 0.7, side * (halfWidth - 0.1));
+    build.box(0.42, 0.06, long, coping, X, middle, (side * halfWidth) / 2, turn);
+    build.box(0.46, 0.95, 0.6, foot, X, eaves - 0.25, side * (halfWidth - 0.1));
+    build.box(0.56, 0.08, 0.72, coping, X, eaves + 0.7, side * (halfWidth - 0.1));
   }
-  build.box(0.46, 0.8, 0.62, brick, X, ridge - 0.05, 0);
-  build.box(0.56, 0.08, 0.74, COPING_TIN, X, ridge + 0.75, 0);
+  build.box(0.46, 0.8, 0.62, foot, X, ridge - 0.05, 0);
+  build.box(0.56, 0.08, 0.74, coping, X, ridge + 0.75, 0);
 }
 
 /** Dresses the house. */
@@ -112,7 +115,7 @@ export function dressBrickHouse() {
   for (const at of [1.6, 4.4, 7.2, 10, 12.8, 15.8]) layBrickArch(put, at, 6.5, 1.75);
   layToothFrieze(put, 0, house.length, 3.75, 0.45);
   layToothFrieze(put, 0.5, house.length, 7, 0.36);
-  copeBrickGable(house);
+  copeBrickGable(house, 1, paint('#8f5f4c', { kind: 6, side: 2 }), COPING_TIN);
   const narrow = startHouse(BRICK_HOUSE, 1);
   const side = onStreet(narrow);
   layBrickArch(side, 1.8, 6.35, 1.75);

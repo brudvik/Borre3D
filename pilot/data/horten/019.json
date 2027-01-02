@@ -1,78 +1,146 @@
 {
   "id": "HORTEN-019",
-  "title": "Trehus med gavl mot Storgata",
+  "title": "Storgata 22, Mariusgården",
   "facts": [
-    "Plass og størrelse er målt i flyfotoet fra 1954",
-    "Utseendet er antatt"
+    "Funkisgård i mur, med terrasse mot gata utenfor den øverste etasjen, og rekkverk rundt hele taket",
+    "Gården var bygget for kjøpmann Marius Kristiansen, og navnet hans sto på veggen over butikken. I avisene fra 1938 heter den Mariusgården",
+    "Våren 1964 holdt Radio-TV A/S og gullsmed Finn Andersen til her. Oppe var det kontorer, og en lege hadde praksis i gården fra 1958",
+    "I 1939 hadde Reidar Nilsen herreekvipering her",
+    "Bakerst står en smal, høy fløy med balkonger og brannstige"
   ],
   "sources": [
-    "Loddrett flyfoto 14. juni 1954 (norgeibilder.no)"
+    "Skråfoto fra Widerøe, 30. september 1964 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/2f962bf159eb44142364b377c2c9c633)",
+    "Foto av Storgata 24 i 1930-årene, med funkisgården i bakgrunnen, trykt bilde uten år. Ukjent fotograf. Brukt til sammenligning",
+    "Gjengangeren 7. februar 1938, 28. juni 1939, 11. januar og 29. mars 1958, 8. januar, 23. mars og 11. desember 1964 (nb.no)",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere)",
+    "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)"
   ],
   "missing": [
-    "Når huset ble revet",
-    "Farge, dører og vinduer"
+    "Når gården ble bygd. Den sto her i februar 1938",
+    "Hvordan butikkfronten og skiltene så ut i 1964. De er antatt",
+    "Hvem som tegnet huset",
+    "Fargen på veggen mot gata, som ligger i skygge på fargebildet",
+    "Vinduene mot nord og øst, som er antatt"
   ],
-  "basis": "photo",
+  "basis": "drawn",
   "buildings": [
     {
-      "box": [
-        1608.2,
-        3609.2,
-        2.932,
-        18,
-        8.8,
-        5.4,
-        8.8
-      ],
-      "shape": "gable",
-      "wall": "#dad6c9",
-      "roof": "#8b8983",
-      "street": "g1",
+      "box": [1605.62, 3608.99, 1.38, 9.1, 14.3, 9.1, 9.3],
+      "shape": "flat",
+      "wall": "#c6c1b2",
+      "roof": "#6d7377",
+      "street": "l-1",
       "parts": {
-        "boarded": true,
+        "wallKind": 5,
+        "plinth": 0.15,
+        "chimneys": [],
+        "flat": {
+          "edge": "#8d8c86",
+          "high": 0.12,
+          "over": 0.08
+        },
         "fronts": {
-          "g1": {
+          "l-1": {
+            "frame": "#5d564c",
             "floors": [
-              [
-                3.6,
-                1.5,
-                1,
-                3,
-                "plain"
-              ],
-              [
-                6.3,
-                1.1,
-                0.9,
-                1,
-                "plain"
-              ]
+              [3.95, 1.45, 1.5, [1.5, 3.6, 5.5, 7.6], "pane"],
+              [6.75, 1.45, 1.5, [1.5, 3.6, 5.5, 7.6], "pane"]
             ],
             "shop": {
-              "high": 2.75,
+              "high": 2.6,
+              "wood": "#4b4640",
               "openings": [
-                [
-                  "W",
-                  0.5,
-                  3.38
-                ],
-                [
-                  "D",
-                  3.83,
-                  4.98
-                ],
-                [
-                  "W",
-                  5.43,
-                  8.3
-                ]
-              ],
-              "wood": "#5a4030",
-              "goods": "books"
-            }
+                ["W", 0.35, 3.0, 0.5, "jewellery"],
+                ["D", 3.2, 4.15],
+                ["D", 4.45, 5.4],
+                ["W", 5.65, 8.75, 0.5, "electrical"]
+              ]
+            },
+            "signs": [
+              ["FINN ANDERSEN", 0.5, 3.9, 2.95, 0.42, null, "#3a3128", "serif"],
+              ["RADIO-TV A/S", 4.9, 8.6, 2.95, 0.42, null, "#9c2f2a", "plain"]
+            ]
+          },
+          "g1": {
+            "frame": "#5d564c",
+            "floors": [[6.75, 1.35, 1.2, [9, 12]]]
+          },
+          "g-1": {},
+          "l1": {
+            "frame": "#5d564c",
+            "floors": [
+              [3.95, 1.35, 1.2, [2, 5]],
+              [6.75, 1.35, 1.2, [2, 5]]
+            ]
           }
+        }
+      }
+    },
+    {
+      "box": [1606.85, 3608.76, 1.38, 9.04, 11.8, 12, 12.2],
+      "shape": "flat",
+      "wall": "#c6c1b2",
+      "roof": "#6d7377",
+      "parts": {
+        "wallKind": 5,
+        "plinth": 0.05,
+        "chimneys": [],
+        "flat": {
+          "edge": "#8d8c86",
+          "high": 0.12,
+          "over": 0.08,
+          "hats": [[1.1, -0.6, 2.6, 2.3, 1.7, "#8d8175"]]
         },
-        "plinth": 0.12
+        "fronts": {
+          "l-1": {
+            "frame": "#5d564c",
+            "floors": [[9.85, 1.5, 1.6, [1.9, 6.6], "pane"]]
+          },
+          "g1": {},
+          "g-1": {},
+          "l1": {}
+        }
+      }
+    },
+    {
+      "box": [1615.2, 3608.75, -0.28, 6.6, 3.4, 12, 12.2],
+      "shape": "flat",
+      "wall": "#dbd7ca",
+      "roof": "#6d7377",
+      "parts": {
+        "wallKind": 5,
+        "plinth": 0.05,
+        "chimneys": [],
+        "flat": {
+          "edge": "#8d8c86",
+          "high": 0.12,
+          "over": 0.08
+        },
+        "fronts": {
+          "l1": {
+            "frame": "#e9e6da",
+            "floors": [
+              [3.95, 2, 0.9, [1.3]],
+              [6.75, 2, 0.9, [1.3]],
+              [9.6, 2, 0.9, [1.3]]
+            ],
+            "balconies": [
+              [1.5, 3.75, 2.6],
+              [1.5, 6.55, 2.6],
+              [1.5, 9.4, 2.6]
+            ]
+          },
+          "l-1": {
+            "frame": "#e9e6da",
+            "floors": [
+              [3.95, 1.3, 0.9, [2, 4.6]],
+              [6.75, 1.3, 0.9, [2, 4.6]],
+              [9.6, 1.3, 0.9, [2, 4.6]]
+            ]
+          },
+          "g1": {},
+          "g-1": {}
+        }
       }
     }
   ]
