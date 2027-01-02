@@ -1,0 +1,96 @@
+{
+  "id": "HORTEN-821",
+  "title": "Dosent Brynildsens gate 2, okergult hus",
+  "facts": [
+    "Okergult hus med rødt saltak, slik fargefotoet fra 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 9,0 x 10,5 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002575. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og sør sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Dosent Brynildsens gate 2",
+  "property": "132/49",
+  "buildings": [
+    {
+      "box": [529.3, 2925.7, 1.304, 9.0, 10.5, 4.0, 7.96],
+      "shape": "gable",
+      "wall": "#b9803f",
+      "roof": "#9c4f42",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.0,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.85, 1.05, 1.35],
+          ["T", 0.72, 1.85, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.85, 1.05, 1.35],
+          ["T", 0.72, 1.85, 1.05, 1.35]
+        ],
+        "g1": [
+          ["T", 0.28, 1.85, 1.05, 1.35],
+          ["T", 0.72, 1.85, 1.05, 1.35],
+          ["T", 0.28, 4.5, 0.95, 1.15],
+          ["T", 0.72, 4.5, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.85, 1.05, 1.35],
+          ["T", 0.72, 1.85, 1.05, 1.35],
+          ["T", 0.28, 4.5, 0.95, 1.15],
+          ["T", 0.72, 4.5, 0.95, 1.15],
+          ["D", 0.5, 0.9, 0.95, 2.05]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [516.4, 2936.5],
+          [514.4, 2928.8]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [514.0, 2927.3],
+          [512.0, 2919.6]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 540.6, 2926.0, 3.1],
+      ["fruit", 530.6, 2934.0, 3.2],
+      ["appleInBloom", 539.6, 2922.0, 4.3],
+      ["appleInBloom", 523.6, 2935.0, 3.3],
+      ["fruit", 538.6, 2929.0, 4.5]
+    ],
+    "bushes": [
+      ["bush", 521.6, 2932.0, 1.8],
+      ["bush", 517.6, 2934.0, 1.4]
+    ]
+  },
+  "replaces": [[529.6, 2926.2]]
+}
