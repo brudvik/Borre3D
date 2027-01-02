@@ -1,0 +1,71 @@
+{
+  "id": "KEISEMARK-171",
+  "title": "Hus ved Brochs gate 7",
+  "facts": [
+    "Huset sees ovenfra i flyfotoet fra 1964, med middels mørkt saltak",
+    "Målt i flyfotoet fra 1964 er huset omtrent 12,0 x 8,0 m",
+    "Huset er borte i dag"
+  ],
+  "sources": ["Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage"],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Høyden på huset. Den er anslått",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "buildings": [
+    {
+      "box": [1530.3, 4097.7, -0.733, 12.0, 8.0, 3.24, 6.04],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#a5594a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.4, 1.05, 1.35],
+          ["T", 0.5, 1.4, 1.05, 1.35],
+          ["T", 0.83, 1.4, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.4, 1.05, 1.35],
+          ["T", 0.5, 1.4, 1.05, 1.35],
+          ["T", 0.83, 1.4, 1.05, 1.35],
+          ["D", 0.67, 0.45, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35],
+          ["T", 0.5, 3.63, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35],
+          ["T", 0.5, 3.63, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1536.6, 4113.0, 4.5],
+      ["appleInBloom", 1543.6, 4108.0, 3.9],
+      ["fruit", 1530.6, 4118.0, 4.5],
+      ["broadleaf", 1545.6, 4111.0, 5.1]
+    ],
+    "bushes": [
+      ["bush", 1524.6, 4105.0, 1.5],
+      ["bush", 1544.6, 4100.0, 1.6],
+      ["bush", 1520.6, 4107.0, 1.5]
+    ]
+  },
+  "replaces": [[1530.0, 4095.0]]
+}
