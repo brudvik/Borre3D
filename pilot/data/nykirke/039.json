@@ -1,0 +1,79 @@
+{
+  "id": "NYKIRKE-039",
+  "title": "Huset på høvleriplassen",
+  "facts": [
+    "Hus med kvist i gavlen og lyst bølgetak, på nordsiden av høvleriplassen. En fløy med hvitt tak går mot sørvest",
+    "På bildet fra 1955 står det et eldre, mørkt hus her. Det kan ha vært kontoret til bruket"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 26. juni 1955 (Nasjonalbiblioteket, falt i det fri), nr. 085027",
+    "Skråfoto fra Widerøe, 3. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 141426",
+    "Skråfoto fra Widerøe (Nasjonalbiblioteket, falt i det fri), nr. BK-4501. Katalogen sier 1947, men ledningene over jernbanen viser at det er tatt etter 1957",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage"
+  ],
+  "missing": [
+    "Hva det ble brukt til",
+    "Når huset ble bygd",
+    "Veggene som ikke sees på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "buildings": [
+    {
+      "box": [-3864.7, 4921.7, 0.72, 13, 8.4, 3.2, 6.3],
+      "shape": "gable",
+      "wall": "#6e5140",
+      "roof": "#c9c7bf",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-2, 0, "brick"]],
+        "roofKind": 1,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 1.2, 0.95, 1.25],
+          ["F", 0.83, 1.2, 0.95, 1.25],
+          ["D", 0.5, 0.4, 0.95, 2.05, "#6a4a35"]
+        ],
+        "l-1": [
+          ["F", 0.17, 1.2, 0.95, 1.25],
+          ["F", 0.83, 1.2, 0.95, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 0.95, 1.25],
+          ["F", 0.7, 1.2, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 0.95, 1.25],
+          ["F", 0.72, 1.2, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-3874, 4917.6, -0.85, 9.6, 6.6, 2.7, 3.6],
+      "shape": "lean",
+      "wall": "#d9d4c6",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.58, 0.05, 1, 2.05, "#5f554c"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ]
+}
