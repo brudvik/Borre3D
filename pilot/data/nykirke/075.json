@@ -1,0 +1,80 @@
+{
+  "id": "NYKIRKE-075",
+  "title": "Hvitt hus med halvvalm og balkong",
+  "facts": [
+    "Hvitt hus i halvannen etasje med avskåret gavl, brede vinduer i hjørnet og balkong på taket av en utbygd del",
+    "Kjøkkenhagen bak huset hadde rette bed med gangstier mellom"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 26. juni 1955 (Nasjonalbiblioteket, falt i det fri), nr. 085019 og 085029",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når huset ble bygd",
+    "Veggene som ikke sees på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Kopstadveien 24",
+  "property": "100/37",
+  "buildings": [
+    {
+      "box": [-4312.1, 4988.3, 1.55, 11.2, 8.8, 3.5, 8.2],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#a8a399",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-1.0, 0, "white"]],
+        "halfHip": 0.35,
+        "wings": [],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.3, 1.2, 2, 1.4],
+          ["D", 0.62, 0.5, 1, 2.1, "#5d4636"],
+          ["A", 0.62, 3.5, 3.2, 1.2]
+        ],
+        "l-1": [
+          ["F", 0.17, 1.2, 1.1, 1.35],
+          ["F", 0.83, 1.2, 1.1, 1.35]
+        ],
+        "g1": [
+          ["G", 0.25, 1.2, 2, 1.4],
+          ["G", 0.72, 1.2, 2, 1.4],
+          ["F", 0.35, 4.1, 1.15, 1.25],
+          ["F", 0.65, 4.1, 1.15, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1.1, 1.35],
+          ["F", 0.72, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-4326, 4955.5, -0.1, 5, 3.4, 2.2, 2.8],
+      "shape": "lean",
+      "wall": "#eceae2",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["D", 0.52, 0.05, 1, 2.05, "#8b8a84"]],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ]
+}
