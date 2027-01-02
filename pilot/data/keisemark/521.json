@@ -1,0 +1,92 @@
+{
+  "id": "KEISEMARK-521",
+  "title": "Otto Engers gate 15, teglrødt murhus",
+  "facts": [
+    "Teglrødt murhus med svart saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees utbygg og balkong",
+    "Målt i flyfotoet fra 1964 er huset omtrent 13,0 x 9,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002465: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Otto Engers gate 15",
+  "property": "128/319",
+  "buildings": [
+    {
+      "box": [1117.6, 3583.6, 1.357, 13.0, 9.0, 3.8, 7.6],
+      "shape": "gable",
+      "wall": "#b56a52",
+      "roof": "#43434a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.91,
+        "wallKind": 6,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -4.4,
+            "to": 4.6,
+            "out": 2.34,
+            "high": 3.75,
+            "low": 3.45,
+            "roof": "lean",
+            "features": [
+              ["T", 0.27, 1.76, 1.05, 1.25],
+              ["T", 0.73, 1.76, 1.05, 1.25]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [
+          ["T", 0.17, 1.76, 1.05, 1.35],
+          ["T", 0.5, 1.76, 1.05, 1.35],
+          ["T", 0.83, 1.76, 1.05, 1.35],
+          ["D", 0.67, 0.81, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.76, 1.05, 1.35],
+          ["T", 0.72, 1.76, 1.05, 1.35],
+          ["T", 0.28, 4.25, 0.95, 1.15],
+          ["T", 0.72, 4.25, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.76, 1.05, 1.35],
+          ["T", 0.72, 1.76, 1.05, 1.35],
+          ["T", 0.28, 4.25, 0.95, 1.15],
+          ["T", 0.72, 4.25, 0.95, 1.15],
+          ["A", 0.5, 3.71, 7.0, 1.0],
+          ["D", 0.5, 3.76, 0.85, 2.0]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 1129.9, 3578.9, 3.0],
+      ["broadleaf", 1123.9, 3573.9, 5.9],
+      ["fruit", 1126.9, 3592.9, 4.6],
+      ["appleInBloom", 1129.9, 3574.9, 3.9],
+      ["broadleaf", 1121.9, 3595.9, 5.8]
+    ],
+    "bushes": [
+      ["bush", 1110.9, 3588.9, 1.6],
+      ["bush", 1130.9, 3582.9, 1.2]
+    ]
+  },
+  "replaces": [[1118.3, 3583.5]]
+}
