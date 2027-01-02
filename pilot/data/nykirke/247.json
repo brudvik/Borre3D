@@ -1,0 +1,53 @@
+{
+  "id": "NYKIRKE-247",
+  "title": "Huset ved brua på Kopstad",
+  "facts": [
+    "Lite hus med saltak like ved jernbanesporet, der riksveien krysser over på bru. Et stort tre sto ved gavlen",
+    "Huset står på flyfotoet fra 1964. I dag er det borte"
+  ],
+  "sources": ["Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse og tak"],
+  "missing": [
+    "Hva huset ble brukt til. Det ligger slik banevokterboliger og venteskur ofte lå, men ingen kilde sier det",
+    "Når det ble bygd og revet",
+    "Høyde, vegger, vinduer og farger. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. De er ikke kjent",
+  "buildings": [
+    {
+      "box": [-4892.2, 5821.4, -0.78, 8.6, 7.4, 2.8, 5.2],
+      "shape": "gable",
+      "wall": "#c9a860",
+      "roof": "#a8a399",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.4,
+        "boarded": true,
+        "wallKind": 2,
+        "chimneys": [[0, 0, "brick"]]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.2, 1.1, 0.95, 1.25],
+          ["F", 0.8, 1.1, 0.95, 1.25],
+          ["D", 0.5, 0.3, 0.95, 2.05, "#6c4a2e"]
+        ],
+        "l-1": [
+          ["F", 0.25, 1.1, 0.95, 1.25],
+          ["F", 0.75, 1.1, 0.95, 1.25]
+        ],
+        "g1": [
+          ["F", 0.5, 1.1, 0.95, 1.25],
+          ["k", 0.5, 3.3, 0.7, 0.7, "#e6e2d6"]
+        ],
+        "g-1": [
+          ["F", 0.5, 1.1, 0.95, 1.25],
+          ["k", 0.5, 3.3, 0.7, 0.7, "#e6e2d6"]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [["broadleaf", -4896, 5830, 9]]
+  }
+}
