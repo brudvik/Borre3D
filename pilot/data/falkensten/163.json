@@ -1,0 +1,75 @@
+{
+  "id": "FALKENSTEN-163",
+  "title": "Hasselbakken, tomannsbolig på hjørnet",
+  "facts": [
+    "Hvit tomannsbolig i to etasjer med to piper, på hjørnet der veien deler seg. Hekken følger hele svingen",
+    "Veien rundt haugen heter Hasselbakken i dag"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står"
+  ],
+  "missing": ["Hvem som bodde der i 1964", "Når huset ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "buildings": [
+    {
+      "box": [310.8, 5103, 1.73, 13.4, 9.4, 4.8, 7.8],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#c9c7bf",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [
+          [-3, 0, "brick"],
+          [3, 0, "brick"]
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 1.2, 1.1, 1.35],
+          ["F", 0.83, 1.2, 1.1, 1.35],
+          ["D", 0.5, 0.4, 0.95, 2.05, "#5f6b62"],
+          ["F", 0.17, 3.9, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25],
+          ["F", 0.83, 3.9, 0.95, 1.25]
+        ],
+        "l-1": [
+          ["F", 0.17, 1.2, 1.1, 1.35],
+          ["F", 0.83, 1.2, 1.1, 1.35],
+          ["F", 0.17, 3.9, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25],
+          ["F", 0.83, 3.9, 0.95, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.1, 1.35],
+          ["F", 0.7, 1.2, 1.1, 1.35],
+          ["F", 0.3, 3.9, 0.95, 1.25],
+          ["F", 0.7, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1.1, 1.35],
+          ["F", 0.72, 1.2, 1.1, 1.35],
+          ["F", 0.28, 3.9, 0.95, 1.25],
+          ["F", 0.72, 3.9, 0.95, 1.25]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [300, 5108],
+          [301, 5097],
+          [304, 5090]
+        ],
+        1.4,
+        0.9
+      ]
+    ]
+  }
+}
