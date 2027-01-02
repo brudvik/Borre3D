@@ -1,0 +1,104 @@
+{
+  "id": "HORTEN-1133",
+  "title": "Heimdals gate 6, hvitt hus",
+  "facts": [
+    "To etasjes hvitt hus med grått valmet tak, slik fargefotoet fra 1960 viser",
+    "På fotoet sees balkong",
+    "Målt i flyfotoet fra 1964 er huset omtrent 11,0 x 8,8 m, og dagens laserhøyder gir et møne 8,1 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002517. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og nordøst sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Heimdals gate 6",
+  "property": "127/173",
+  "buildings": [
+    {
+      "box": [1057.3, 2744.2, 0.875, 11.0, 8.8, 5.94, 8.11],
+      "shape": "hip",
+      "wall": "#e9e8e2",
+      "roof": "#8b8c88",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.17, 4.37, 1.05, 1.35],
+          ["T", 0.83, 4.37, 1.05, 1.35],
+          ["A", 0.5, 3.57, 3.0, 1.0],
+          ["D", 0.5, 3.62, 0.85, 2.0]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.17, 4.37, 1.05, 1.35],
+          ["T", 0.5, 4.37, 1.05, 1.35],
+          ["T", 0.83, 4.37, 1.05, 1.35],
+          ["D", 0.67, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.37, 1.05, 1.35],
+          ["T", 0.72, 4.37, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.5, 4.37, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1071.7, 2746.0],
+          [1063.4, 2735.9]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [1062.1, 2734.4],
+          [1058.3, 2729.8]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 1049.6, 2749.5, 3.8],
+      ["appleInBloom", 1066.6, 2744.5, 3.8],
+      ["broadleaf", 1064.6, 2741.5, 5.5],
+      ["appleInBloom", 1063.6, 2749.5, 3.4],
+      ["broadleaf", 1051.6, 2756.5, 4.1]
+    ],
+    "bushes": [
+      ["bush", 1053.6, 2751.5, 1.6],
+      ["bush", 1062.6, 2738.5, 1.4]
+    ]
+  },
+  "replaces": [[1058.7, 2742.9]]
+}
