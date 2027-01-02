@@ -4,7 +4,7 @@
   "from": "1964-05-18",
   "facts": [
     "Da Widerøe fotograferte i juli 1960, var det ikke noe hus her. I flyfotoet fra 18. mai 1964 står huset ferdig",
-    "Målt i flyfotoet fra 1964 er huset omtrent 20,0 x 7,0 m",
+    "Målt i flyfotoet fra 1964 er huset omtrent 20,5 x 6,6 m",
     "Huset er borte i dag"
   ],
   "sources": [
@@ -22,7 +22,7 @@
   "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
   "buildings": [
     {
-      "box": [144.8, 4893.7, 1.449, 20.0, 7.0, 3.4, 6.34],
+      "box": [144.8, 4897.5, 1.806, 20.5, 6.6, 3.4, 6.34],
       "shape": "gable",
       "wall": "#e9e8e2",
       "roof": "#b9b8b0",
