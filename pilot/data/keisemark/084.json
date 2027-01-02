@@ -1,0 +1,112 @@
+{
+  "id": "KEISEMARK-084",
+  "title": "Apenesbakken 28, lysegrått hus",
+  "facts": [
+    "To etasjes lysegrått hus med rødt saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 17,5 x 9,8 m, og dagens laserhøyder gir et møne 9,1 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002440: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Apenesbakken 28",
+  "property": "131/89",
+  "buildings": [
+    {
+      "box": [226.9, 4806.1, 2.108, 17.5, 9.8, 5.26, 9.14],
+      "shape": "gable",
+      "wall": "#a9aaa6",
+      "roof": "#9c4f42",
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.0,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.08, 1.85, 1.35, 1.15],
+          ["F", 0.25, 1.85, 1.35, 1.15],
+          ["F", 0.42, 1.85, 1.35, 1.15],
+          ["F", 0.58, 1.85, 1.35, 1.15],
+          ["F", 0.75, 1.85, 1.35, 1.15],
+          ["F", 0.92, 1.85, 1.35, 1.15],
+          ["F", 0.08, 3.98, 1.35, 1.15],
+          ["F", 0.25, 3.98, 1.35, 1.15],
+          ["F", 0.42, 3.98, 1.35, 1.15],
+          ["F", 0.58, 3.98, 1.35, 1.15],
+          ["F", 0.75, 3.98, 1.35, 1.15],
+          ["F", 0.92, 3.98, 1.35, 1.15],
+          ["D", 0.5, 0.9, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["F", 0.1, 1.85, 1.35, 1.15],
+          ["F", 0.3, 1.85, 1.35, 1.15],
+          ["F", 0.5, 1.85, 1.35, 1.15],
+          ["F", 0.7, 1.85, 1.35, 1.15],
+          ["F", 0.9, 1.85, 1.35, 1.15],
+          ["F", 0.1, 3.98, 1.35, 1.15],
+          ["F", 0.3, 3.98, 1.35, 1.15],
+          ["F", 0.5, 3.98, 1.35, 1.15],
+          ["F", 0.7, 3.98, 1.35, 1.15],
+          ["F", 0.9, 3.98, 1.35, 1.15]
+        ],
+        "g1": [
+          ["F", 0.28, 1.85, 1.35, 1.15],
+          ["F", 0.72, 1.85, 1.35, 1.15],
+          ["F", 0.28, 3.98, 1.35, 1.15],
+          ["F", 0.72, 3.98, 1.35, 1.15],
+          ["F", 0.28, 5.74, 0.95, 1.15],
+          ["F", 0.72, 5.74, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["F", 0.5, 1.85, 1.35, 1.15],
+          ["F", 0.5, 3.98, 1.35, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [244.1, 4821.8],
+          [245.2, 4811.4]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [245.4, 4809.9],
+          [245.9, 4804.9]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["fruit", 232.2, 4822.4, 4.3],
+      ["appleInBloom", 217.2, 4815.4, 3.7],
+      ["appleInBloom", 215.2, 4820.4, 4.1],
+      ["fruit", 230.2, 4825.4, 3.7],
+      ["fruit", 233.2, 4818.4, 3.9]
+    ],
+    "bushes": [
+      ["bush", 221.2, 4817.4, 1.2],
+      ["bush", 219.2, 4820.4, 1.4]
+    ]
+  }
+}
