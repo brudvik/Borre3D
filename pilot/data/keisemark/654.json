@@ -1,0 +1,87 @@
+{
+  "id": "KEISEMARK-654",
+  "title": "Torggata 24B, kremhvitt hus",
+  "facts": [
+    "Kremhvitt hus med brunt saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 9,2 x 7,2 m, og dagens laserhøyder gir et møne 6,3 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002416: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Hekken mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Torggata 24B",
+  "property": "129/430",
+  "buildings": [
+    {
+      "box": [1473.4, 4013.0, 0.782, 9.2, 7.2, 4.12, 6.27],
+      "shape": "gable",
+      "wall": "#e6dfc8",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.05,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.9, 1.05, 1.35],
+          ["T", 0.72, 1.9, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.9, 1.05, 1.35],
+          ["T", 0.72, 1.9, 1.05, 1.35],
+          ["D", 0.5, 0.95, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.9, 1.05, 1.35],
+          ["T", 0.72, 1.9, 1.05, 1.35],
+          ["T", 0.5, 4.15, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.9, 1.05, 1.35],
+          ["T", 0.72, 1.9, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [1465.2, 4013.2],
+          [1470.7, 4018.9]
+        ],
+        1.1,
+        0.7
+      ],
+      [
+        [
+          [1472.1, 4020.4],
+          [1473.9, 4022.2]
+        ],
+        1.1,
+        0.7
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 1479.7, 4010.3, 4.4],
+      ["fruit", 1479.7, 4004.3, 4.5],
+      ["fruit", 1464.7, 4027.3, 3.8]
+    ]
+  },
+  "replaces": [[1473.7, 4012.9]]
+}
