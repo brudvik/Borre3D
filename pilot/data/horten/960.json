@@ -1,0 +1,93 @@
+{
+  "id": "HORTEN-960",
+  "title": "Geelmuydens gate 21, hvitt hus",
+  "facts": [
+    "Hvitt hus med brunt saltak, slik fargefotoet fra 1960 viser",
+    "På fotoet sees takopplett og balkong",
+    "Målt i flyfotoet fra 1964 er huset omtrent 11,8 x 7,8 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002544. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og nordøst sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Geelmuydens gate 21",
+  "property": "127/103",
+  "buildings": [
+    {
+      "box": [1128.9, 3008.9, 1.104, 11.8, 7.8, 4.0, 7.52],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.0,
+        "dormers": [
+          {
+            "at": 0.0,
+            "width": 4.0,
+            "sill": 4.3,
+            "eave": 5.65,
+            "ridge": 6.4,
+            "shape": "gable",
+            "features": [["T", 0.5, 4.42, 1.3, 1.0]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.85, 1.05, 1.35],
+          ["T", 0.5, 1.85, 1.05, 1.35],
+          ["T", 0.83, 1.85, 1.05, 1.35],
+          ["A", 0.5, 3.8, 4.0, 1.0],
+          ["D", 0.5, 3.85, 0.85, 2.0]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.85, 1.05, 1.35],
+          ["T", 0.5, 1.85, 1.05, 1.35],
+          ["T", 0.83, 1.85, 1.05, 1.35],
+          ["D", 0.67, 0.9, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.85, 1.05, 1.35],
+          ["T", 0.72, 1.85, 1.05, 1.35],
+          ["T", 0.5, 4.5, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.85, 1.05, 1.35],
+          ["T", 0.72, 1.85, 1.05, 1.35],
+          ["T", 0.5, 4.5, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 1125.2, 3016.2, 4.2],
+      ["broadleaf", 1123.2, 3013.2, 4.1],
+      ["fruit", 1138.2, 2996.2, 3.9],
+      ["appleInBloom", 1145.2, 3008.2, 4.1],
+      ["appleInBloom", 1137.2, 3010.2, 3.3],
+      ["appleInBloom", 1147.2, 3012.2, 4.6],
+      ["fruit", 1142.2, 3000.2, 4.3]
+    ]
+  },
+  "replaces": [
+    [1129.3, 3008.0],
+    [1118.2, 3003.3],
+    [1124.6, 2998.5]
+  ]
+}
