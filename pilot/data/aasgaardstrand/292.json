@@ -4,15 +4,17 @@
   "facts": [
     "Brunsvart villa med rødt tegltak, hvite hjørner og glassveranda",
     "Høy flaggstang ved siden av huset",
-    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963"
+    "Loddbildet fra 1960 viser huset. Farger og fasader er fra skråbildene fra 1963",
+    "Mellom trærne nord for huset står et uthus med grått tak, der en del er lappet med rød takstein"
   ],
   "sources": [
     "Fargefoto fra fly av Widerøe 19. juli 1960 (norgeibilder 1960)",
     "Fargefoto fra fly av Widerøe 20. juli 1963 (115466, 115481, 115468)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
-    "Grunnflate fra OpenStreetMap, der huset fortsatt står"
+    "Grunnflate fra OpenStreetMap, der huset fortsatt står",
+    "Fargefoto fra fly av Widerøe 20. juli 1963 (115465, 115466): uthuset"
   ],
-  "missing": ["Veggene mot vest og nord"],
+  "missing": ["Veggene mot vest og nord", "Veggene på uthuset. Bare taket er synlig, og veggene er antatt"],
   "basis": "photo",
   "colours": "Brunsvart med hvite lister og rødt tegltak",
   "address": "Damgata 31A",
@@ -50,7 +52,10 @@
         "halfHip": 0.55
       },
       "walls": {
-        "l1": [["T", 0.3, 3.4, 1, 1.1], ["T", 0.7, 3.4, 1, 1.1]],
+        "l1": [
+          ["T", 0.3, 3.4, 1, 1.1],
+          ["T", 0.7, 3.4, 1, 1.1]
+        ],
         "g1": [
           ["T", 0.2, 3.4, 0.7, 1.1],
           ["T", 0.5, 3.6, 1, 1.6],
@@ -58,8 +63,34 @@
           ["T", 0.3, 1, 1, 1.4],
           ["T", 0.7, 1, 1, 1.4]
         ],
-        "l-1": [["T", 0.3, 3.4, 1, 1.1], ["T", 0.7, 3.4, 1, 1.1], ["D", 0.5, 0.2]],
-        "g-1": [["T", 0.3, 3.4, 1, 1.1], ["T", 0.7, 3.4, 1, 1.1], ["T", 0.5, 1, 1, 1.4]]
+        "l-1": [
+          ["T", 0.3, 3.4, 1, 1.1],
+          ["T", 0.7, 3.4, 1, 1.1],
+          ["D", 0.5, 0.2]
+        ],
+        "g-1": [
+          ["T", 0.3, 3.4, 1, 1.1],
+          ["T", 0.7, 3.4, 1, 1.1],
+          ["T", 0.5, 1, 1, 1.4]
+        ]
+      }
+    },
+    {
+      "box": [-60.2, -3179.5, 0.12, 7, 4.6, 2.2, 3.6],
+      "shape": "gable",
+      "wall": "#8d8880",
+      "roof": "#9b958d",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["L", 0.35, 0.1, 1.8, 2, "#6f6a64"]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
       }
     }
   ],
@@ -75,9 +106,14 @@
       ["broadleaf", -52, -3207, 6],
       ["broadleaf", -46, -3203, 7],
       ["broadleaf", -70, -3186, 6],
-      ["broadleaf", -49, -3186, 7],
-      ["broadleaf", -55, -3182, 7]
+      ["broadleaf", -49, -3186, 7]
     ]
   },
-  "replaces": [[-34.0, -3138.0], [-30.0, -3167.0], [9.0, -3117.0], [-99.0, -3089.0], [-65, -3184]]
+  "replaces": [
+    [-34.0, -3138.0],
+    [-30.0, -3167.0],
+    [9.0, -3117.0],
+    [-99.0, -3089.0],
+    [-65, -3184]
+  ]
 }
