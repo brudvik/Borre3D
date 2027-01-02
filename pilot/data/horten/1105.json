@@ -1,0 +1,93 @@
+{
+  "id": "HORTEN-1105",
+  "title": "Hanchegata 17, hus",
+  "facts": [
+    "Huset sees ovenfra i flyfotoet fra 1964, med lyst saltak",
+    "Målt i flyfotoet fra 1964 er huset omtrent 17,8 x 9,8 m, og dagens laserhøyder gir et møne 7,6 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Hanchegata 17",
+  "property": "21/68",
+  "buildings": [
+    {
+      "box": [640.9, 1761.3, 1.211, 17.8, 9.8, 4.11, 7.62],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#b9b8b0",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.05,
+        "boarded": true,
+        "wallKind": 2,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -8.89,
+            "to": -0.64,
+            "out": 4.99,
+            "high": 4.06,
+            "low": 4.06,
+            "roof": "flat",
+            "features": [
+              ["T", 0.27, 1.9, 1.05, 1.25],
+              ["T", 0.73, 1.9, 1.05, 1.25]
+            ]
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.5, 1.9, 1.05, 1.35],
+          ["T", 0.7, 1.9, 1.05, 1.35],
+          ["T", 0.9, 1.9, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.1, 1.9, 1.05, 1.35],
+          ["T", 0.3, 1.9, 1.05, 1.35],
+          ["T", 0.5, 1.9, 1.05, 1.35],
+          ["T", 0.7, 1.9, 1.05, 1.35],
+          ["T", 0.9, 1.9, 1.05, 1.35],
+          ["D", 0.6, 0.95, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.9, 1.05, 1.35],
+          ["T", 0.72, 1.9, 1.05, 1.35],
+          ["T", 0.28, 4.43, 0.95, 1.15],
+          ["T", 0.72, 4.43, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.9, 1.05, 1.35],
+          ["T", 0.72, 1.9, 1.05, 1.35],
+          ["T", 0.28, 4.43, 0.95, 1.15],
+          ["T", 0.72, 4.43, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 657.2, 1761.6, 4.2],
+      ["appleInBloom", 654.2, 1764.6, 3.5],
+      ["fruit", 635.2, 1772.6, 4.4],
+      ["broadleaf", 650.2, 1774.6, 5.8],
+      ["broadleaf", 654.2, 1753.6, 5.3],
+      ["appleInBloom", 648.2, 1758.6, 4.1]
+    ],
+    "bushes": [["bush", 651.2, 1745.6, 1.4]]
+  },
+  "replaces": [[644.7, 1759.8]]
+}
