@@ -18,8 +18,8 @@ export const CUTTER_BERTHS = [
 
 /** Where she turns on the way from Horten, in metres east and north. */
 const CUTTER_MARKS = [
-  [1953.5, 3353.5],
-  [1969, 3348],
+  [1953.5, 3350.5],
+  [1969, 3344],
   [2001, 3318],
   [2046, 3280],
   [2110, 3190],

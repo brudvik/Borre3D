@@ -14,6 +14,7 @@ import { groundHeight } from '../core/terrain.js';
 import { scatterStones } from '../outdoors/stones.js';
 import { BERTHS, QUAY_HEIGHT } from './berths.js';
 import { FOIL_JETTY, furnishFoilJetty } from './hydrofoil-jetty.js';
+import { buildNorthBerth } from './north-berth.js';
 import { buildBerth } from './ramp.js';
 import { TARRED_TIMBER, buildQuayEdge, buildTimberPier, placeBollard } from './quay-parts.js';
 
@@ -61,7 +62,8 @@ const CORNER_PAVING = [
 /** The north quay. */
 const NORTH_FRONT = [
   [2007, 3349.2],
-  [1944, 3397.5],
+  [1953.4, 3390.3],
+  [1948.4, 3391.4],
 ];
 
 /** Felt with tar, on top of the wooden pier where small boats lay. */
@@ -97,7 +99,7 @@ const BOLLARDS = [
 const PROMENADE_RUBBLE = [
   [1905, 3355.5],
   [1925, 3380],
-  [1939, 3397.8],
+  [1930.5, 3387],
 ];
 
 /**
@@ -250,6 +252,7 @@ export function buildHortenQuays(parts) {
   coverStoneShores();
   fenceStation(parts);
   buildBerth(BERTHS[0], parts, { text: 'HORTEN – MOSS', beyond: RAIL_ON_LAND });
+  buildNorthBerth(parts);
   // the small shed at the end of the north pier
   const shed = createBuilder(2043.4, 3329, 1.95, -0.664, parts);
   shed.box(4.6, 2.3, 3, paint('#8a3a2e', { kind: 1 }), 0, 0, -2.6);

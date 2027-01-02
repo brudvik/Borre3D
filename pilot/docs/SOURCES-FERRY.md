@@ -11,6 +11,10 @@ copied into the model. No photo from inside Bastø I has been found, only one fr
   55 cars, and in all that matters like Bastø I (Moss Avis, 20 May 1961, p. 6, and 29 May 1961, p. 3; Moss Dagblad,
   3 June 1961, p. 4; Gjengangeren, 16 June 1961, pp. 1 and 8). She is drawn as Bastø I.
 - Until then an older and smaller Bastø II sailed. She is kept in `ship-plan.js` with `to`, and is not shown.
+- The northern berth in Horten (HORTEN-647) was new in the summer of 1960 and in use all the year from 1961
+  (Gjengangeren, 29 August and 10 December 1960, 18 March 1961). In March 1962 it was the main one (29 March 1962, p. 3).
+  On 18 May 1964 a ferry of 64 metres lies there. In the model it is empty: the ferries still use the old berth, which
+  the queue of cars, the timetable and the sounds are made for. «Bastø III», a reserve in 1963, is not drawn.
 - The timetable is still that of 1960. None from 1964 has been found.
 
 ## The rooms

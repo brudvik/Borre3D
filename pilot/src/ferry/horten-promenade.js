@@ -22,7 +22,7 @@ const PROMENADE_EDGE = [
   [1899, 3350],
   [1908, 3358.5],
   [1925, 3380],
-  [1939, 3397.8],
+  [1930, 3386.4],
 ];
 
 /** The middle of the street, from south to north, and the lanes: how many, and how wide. */
