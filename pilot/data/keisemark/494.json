@@ -1,0 +1,67 @@
+{
+  "id": "KEISEMARK-494",
+  "title": "Hvitt hus ved Ollebakken 15A",
+  "facts": [
+    "Hvitt hus med brunt saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 16,0 x 6,2 m, og dagens laserhøyder gir et møne 3,8 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002416: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [1447.2, 4096.9, 1.698, 16.0, 6.2, 2.58, 3.84],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.55,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.15, 0.45, 0.95, 2.05],
+          ["D", 0.35, 0.45, 0.95, 2.05],
+          ["D", 0.5, 0.45, 0.95, 2.05],
+          ["D", 0.85, 0.45, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["T", 0.12, 1.18, 1.05, 1.35],
+          ["T", 0.38, 1.18, 1.05, 1.35],
+          ["T", 0.62, 1.18, 1.05, 1.35],
+          ["T", 0.88, 1.18, 1.05, 1.35]
+        ],
+        "g1": [],
+        "g-1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 1442.5, 4107.2, 4.5],
+      ["fruit", 1438.5, 4104.2, 3.8],
+      ["fruit", 1453.5, 4087.2, 3.1],
+      ["appleInBloom", 1462.5, 4106.2, 3.2],
+      ["appleInBloom", 1458.5, 4090.2, 3.5]
+    ],
+    "bushes": [["bush", 1456.5, 4096.2, 1.7]]
+  },
+  "replaces": [[1447.3, 4096.8]]
+}
