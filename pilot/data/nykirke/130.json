@@ -1,0 +1,212 @@
+{
+  "id": "NYKIRKE-130",
+  "title": "Skåne, den søndre gården",
+  "facts": [
+    "Låven er bygd i vinkel: en høy del på stein ut mot veien og en bredere del bak. Vindskiene var hvite, og små, hvite luker satt i gavlen",
+    "Våningshuset er hvitt, med utskårne vindskier, tverrgavl og veranda. Flaggstangen sto i hagen ut mot hovedveien",
+    "Sør for låven lå en gammel frukthage. Bak tunet var det bart svaberg med enkelte store eiker"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 26. juni 1955 (Nasjonalbiblioteket, falt i det fri), nr. 085032",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står"
+  ],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når huset ble bygd",
+    "Veggene som ikke sees på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "buildings": [
+    {
+      "box": [-3319.5, 5370.5, 1.57, 22, 14, 5.2, 11],
+      "shape": "gable",
+      "wall": "#7b3a36",
+      "roof": "#a39888",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["L", 0.5, 0.2, 3, 3, "#5f2a2c"]],
+        "l-1": [
+          ["L", 0.6, 0.1, 3.2, 3.2, "#6c2b2e"],
+          ["k", 0.1, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.2, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.85, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ],
+        "g1": [
+          ["k", 0.5, 6.4, 0.8, 1, "#e6e2d6"],
+          ["L", 0.5, 0.1, 2.8, 2.9, "#6c2b2e"]
+        ],
+        "g-1": [
+          ["k", 0.3, 1.2, 0.9, 0.8, "#e6e2d6"],
+          ["k", 0.7, 1.2, 0.9, 0.8, "#e6e2d6"]
+        ]
+      }
+    },
+    {
+      "box": [-3335, 5374.5, 0.05, 14, 11, 5.4, 9.6],
+      "shape": "gable",
+      "wall": "#7b3a36",
+      "roof": "#a39888",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "lower": {
+          "to": 2.5,
+          "colour": "#dedbd0",
+          "kind": 5
+        },
+        "boarded": true,
+        "chimneys": [],
+        "plinthColour": "#dedbd0"
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.26, 0.1, 3.2, 3.2, "#6c2b2e"],
+          ["L", 0.79, 0.1, 2.8, 2.9, "#6c2b2e"]
+        ],
+        "l-1": [
+          ["L", 0.41, 0.1, 3.2, 3.2, "#6c2b2e"],
+          ["k", 0.1, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.2, 1.3, 0.8, 0.7, "#e6e2d6"],
+          ["k", 0.85, 1.3, 0.8, 0.7, "#e6e2d6"]
+        ],
+        "g1": [
+          ["k", 0.5, 6.0, 0.8, 1, "#e6e2d6"],
+          ["L", 0.5, 0.1, 2.8, 2.9, "#6c2b2e"]
+        ],
+        "g-1": [
+          ["k", 0.2, 3.2, 0.9, 0.8, "#e6e2d6"],
+          ["k", 0.4, 3.2, 0.9, 0.8, "#e6e2d6"],
+          ["k", 0.6, 3.2, 0.9, 0.8, "#e6e2d6"],
+          ["k", 0.8, 3.2, 0.9, 0.8, "#e6e2d6"],
+          ["T", 0.5, 6.6, 0.9, 1.1]
+        ]
+      }
+    },
+    {
+      "box": [-3310.5, 5406.1, -1.57, 13.2, 9, 3.8, 8],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#a0857a",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [
+          [-2, 0, "brick"],
+          [2.5, 0, "brick"]
+        ],
+        "wings": [
+          {
+            "from": -2,
+            "to": 2,
+            "out": 1.4,
+            "eave": 3.8,
+            "ridge": 7.4,
+            "features": [
+              ["F", 0.5, 1.2, 1.6, 1.5],
+              ["F", 0.5, 4.2, 1, 1.4]
+            ]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.17, 1.2, 1.1, 1.35],
+          ["F", 0.83, 1.2, 1.1, 1.35]
+        ],
+        "l-1": [
+          ["F", 0.17, 1.2, 1.1, 1.35],
+          ["F", 0.5, 1.2, 1.1, 1.35],
+          ["D", 0.83, 0.4, 0.95, 2.05, "#6a4a35"]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.1, 1.35],
+          ["F", 0.7, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1.1, 1.35],
+          ["F", 0.72, 1.2, 1.1, 1.35],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    },
+    {
+      "box": [-3317, 5421.9, 0.0, 6.6, 4.6, 2.3, 3.6],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#a8a399",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.52, 0.05, 1, 2.05, "#8b8a84"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-3299.5, 5345.5, 0, 7.4, 4.6, 2.3, 3.5],
+      "shape": "gable",
+      "wall": "#857a6c",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.54, 0.05, 1, 2.05, "#5f554c"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[-3329, 5405, 12]],
+    "trees": [
+      ["broadleaf", -3290, 5392, 13],
+      ["broadleaf", -3284, 5372, 11],
+      ["broadleaf", -3279, 5405, 12],
+      ["fruit", -3340, 5352, 5],
+      ["fruit", -3340, 5344, 5],
+      ["fruit", -3340, 5336, 5],
+      ["fruit", -3333, 5352, 5],
+      ["fruit", -3333, 5344, 5],
+      ["fruit", -3333, 5336, 5],
+      ["fruit", -3326, 5352, 5],
+      ["fruit", -3326, 5344, 5],
+      ["fruit", -3326, 5336, 5],
+      ["fruit", -3319, 5352, 5],
+      ["fruit", -3319, 5344, 5],
+      ["fruit", -3319, 5336, 5],
+      ["fruit", -3312, 5352, 5],
+      ["fruit", -3312, 5344, 5],
+      ["fruit", -3312, 5336, 5]
+    ]
+  }
+}
