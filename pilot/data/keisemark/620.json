@@ -1,0 +1,85 @@
+{
+  "id": "KEISEMARK-620",
+  "title": "Thuegata 5F, lysegult hus",
+  "facts": [
+    "To etasjes lysegult hus med brunt saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 9,0 x 9,0 m",
+    "Huset er borte i dag"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002406: vegger, vinduer og farger",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Thuegata 5F",
+  "property": "128/124",
+  "buildings": [
+    {
+      "box": [1535.3, 3671.7, -0.175, 9.0, 9.0, 5.0, 8.0],
+      "shape": "gable",
+      "wall": "#e6d79c",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.6, 1.05, 1.35],
+          ["T", 0.72, 3.6, 1.05, 1.35],
+          ["D", 0.5, 1.0, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.17, 3.6, 1.05, 1.35],
+          ["T", 0.5, 3.6, 1.05, 1.35],
+          ["T", 0.83, 3.6, 1.05, 1.35]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.9, 1.05, 1.35],
+          ["T", 0.72, 3.9, 1.05, 1.35],
+          ["T", 0.5, 5.5, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.9, 1.05, 1.35],
+          ["T", 0.72, 3.9, 1.05, 1.35],
+          ["T", 0.28, 5.11, 0.95, 1.15],
+          ["T", 0.72, 5.11, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1542.6, 3672.0, 3.3],
+      ["broadleaf", 1555.6, 3672.0, 5.8],
+      ["fruit", 1547.6, 3669.0, 3.3]
+    ],
+    "bushes": [
+      ["bush", 1548.6, 3659.0, 1.7],
+      ["bush", 1546.6, 3665.0, 1.8],
+      ["bush", 1554.6, 3667.0, 1.6]
+    ]
+  },
+  "replaces": [[1543.5, 3667.0]]
+}
