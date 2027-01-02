@@ -1,0 +1,91 @@
+{
+  "id": "KEISEMARK-501",
+  "title": "Ollebakken 22A, beige murhus",
+  "facts": [
+    "Beige murhus med tegltak saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,8 x 9,5 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002415: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Ollebakken 22A",
+  "property": "129/297",
+  "buildings": [
+    {
+      "box": [1185.0, 4174.7, 1.651, 10.8, 9.5, 4.2, 7.6],
+      "shape": "gable",
+      "wall": "#cfc4ae",
+      "roof": "#a5594a",
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.6,
+        "wallKind": 5
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.28, 2.45, 1.35, 1.15],
+          ["F", 0.72, 2.45, 1.35, 1.15]
+        ],
+        "l-1": [
+          ["F", 0.17, 2.45, 1.35, 1.15],
+          ["F", 0.5, 2.45, 1.35, 1.15],
+          ["F", 0.83, 2.45, 1.35, 1.15],
+          ["D", 0.67, 1.5, 0.95, 2.05]
+        ],
+        "g1": [
+          ["F", 0.5, 2.45, 1.35, 1.15],
+          ["F", 0.5, 4.92, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["F", 0.28, 2.45, 1.35, 1.15],
+          ["F", 0.72, 2.45, 1.35, 1.15],
+          ["F", 0.28, 4.48, 0.95, 1.15],
+          ["F", 0.72, 4.48, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1175.5, 4163.8],
+          [1188.4, 4164.8]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [1190.4, 4165.0],
+          [1195.9, 4165.5]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["broadleaf", 1179.3, 4184.0, 5.0],
+      ["appleInBloom", 1177.3, 4181.0, 4.2],
+      ["appleInBloom", 1183.3, 4183.0, 4.0],
+      ["appleInBloom", 1194.3, 4169.0, 4.4],
+      ["fruit", 1192.3, 4184.0, 3.1],
+      ["appleInBloom", 1176.3, 4186.0, 3.9]
+    ],
+    "bushes": [["bush", 1189.3, 4186.0, 1.4]]
+  },
+  "replaces": [[1184.5, 4174.6]]
+}
