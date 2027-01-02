@@ -37,7 +37,7 @@ const PAPERS = [
     west: HILL_COUNTRY.x0,
     north: HILL_COUNTRY.y0,
     east: HILL_COUNTRY.x0 + (HILL_COUNTRY.nx - 1) * HILL_COUNTRY.d,
-    south: 4400,
+    south: 3900,
     dot: HOME_DOT * 1.5,
   },
   {
@@ -51,7 +51,7 @@ const PAPERS = [
 ];
 
 /** North of this, the map shows the hills around Solhøiden and the coast, in metres. */
-const HILLS_FROM = 5200;
+const HILLS_FROM = 4600;
 
 /**
  * Loads a picture.
@@ -142,8 +142,9 @@ async function paintPaper(paper) {
  * @returns {Object} from PAPERS, with `picture` when it is ready
  */
 export function paperAt(x, y, done) {
-  const north = x > PAPERS[3].west ? 3 : 2;
-  const paper = PAPERS[x > PAPERS[0].east ? 1 : y > HILLS_FROM ? north : 0];
+  const isFarWest = x < PAPERS[4].east && y > PAPERS[4].south + 300;
+  const north = isFarWest ? 4 : x > PAPERS[3].west ? 3 : 2;
+  const paper = PAPERS[x > PAPERS[0].east ? 1 : isFarWest || y > HILLS_FROM ? north : 0];
   paper.painting ??= paintPaper(paper).then(done, (error) => console.error(error));
   return paper;
 }

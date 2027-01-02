@@ -139,5 +139,20 @@
   "mtbhallen": [2118.9, 6698.6, 75, 6],
   "norskelove": [2202, 6611, 33, 7],
   "norskelovekantine": [2237.5, 6639.8, 75, 2, 0, 7.2],
-  "norskelovetarnet": [2250.9, 6636.1, 250, -8, 0, 22.3]
+  "norskelovetarnet": [2250.9, 6636.1, 250, -8, 0, 22.3],
+  "nykirke": [-3891, 4964, 318, 2, 0],
+  "nykirkebutikk": [-3874, 4990, 70, 2, 0],
+  "nykirkekirke": [-3947, 4780, 62, 8, 0],
+  "nykirkeskole": [-4240, 4940, 10, 3, 0],
+  "hoevleriet": [-3985, 5040, 310, 3, 0],
+  "kopstad": [-4975, 4868, 150, 3, 0],
+  "tveitanbrygga": [-3934, 6764.6, 112, -3, 0],
+  "falkenstenbruk": [-1188, 6598, 200, 4, 0],
+  "falkenstenbutikk": [-962, 6690, 190, 1, 0],
+  "falkenstenskole": [-1232, 6040, 120, 3, 0],
+  "oevremoelle": [-1290, 5842, 160, 1, 0],
+  "selvika": [300, 5366, 95, 1, 0],
+  "selvikabrygga": [408, 5346, 110, -3, 0],
+  "soelvkronen": [690, 5030, 25, -2, 0],
+  "knudsroed": [-640, 3070, 300, 3, 0]
 }
