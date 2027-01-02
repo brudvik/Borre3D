@@ -1,0 +1,115 @@
+{
+  "id": "NYKIRKE-038",
+  "title": "Nykirke Høvleri",
+  "facts": [
+    "Nykirke Høvleri var sagbruk, høvleri og trelast, og det største bruket i bygda. Navnet sto med store bokstaver på veggen mot jernbanen",
+    "Hovedhallen har saltak. I 1955 lå et lavere skur under det samme taket mot sporet, og i 1964 var hallen forlenget mot sørøst",
+    "Planker lå til tørk i lange rekker helt ned mot jordet"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1955 (Nasjonalbiblioteket, falt i det fri), nr. BK-4020",
+    "Skråfoto fra Widerøe, 26. juni 1955 (Nasjonalbiblioteket, falt i det fri), nr. 085027",
+    "Skråfoto fra Widerøe, 3. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 141426",
+    "Skråfoto fra Widerøe (Nasjonalbiblioteket, falt i det fri), nr. BK-4501. Katalogen sier 1947, men ledningene over jernbanen viser at det er tatt etter 1957",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Adressebok for Vestfold 1964/65 (Nasjonalbiblioteket): Nykirke Høvleri, sagbruk, trelast og byggeartikler",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Maskinene og hva som var inne",
+    "Når huset ble bygd",
+    "Veggene som ikke sees på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Kirkesvingen 2",
+  "property": "72/21",
+  "buildings": [
+    {
+      "box": [-3841.8, 4885, -0.89, 33, 20.5, 4.6, 8.9],
+      "shape": "gable",
+      "wall": "#6e5140",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "isBare": true,
+      "parts": {
+        "plinth": 0.25,
+        "roofKind": 1,
+        "chimneys": [],
+        "boarded": true
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.12, 1.6, 1.1, 1.1],
+          ["F", 0.3, 1.6, 1.1, 1.1],
+          ["F", 0.5, 1.6, 1.1, 1.1],
+          ["F", 0.7, 1.6, 1.1, 1.1],
+          ["F", 0.88, 1.6, 1.1, 1.1],
+          ["L", 0.4, 0.1, 3, 3, "#5a4436"]
+        ],
+        "l-1": [
+          ["X", 0.3, 2.2, 6.6, 0.75, "#ded9cb"],
+          ["L", 0.62, 0.1, 3.4, 3.2, "#8a7f6c"],
+          ["F", 0.9, 1.6, 1, 1.2]
+        ],
+        "g1": [
+          ["O", 0.35, 0.1, 4, 3.3],
+          ["O", 0.7, 0.1, 3.6, 3.3],
+          ["F", 0.5, 5.4, 1, 1.3]
+        ],
+        "g-1": [
+          ["L", 0.24, 0.1, 3.6, 3.3, "#8a7f6c"],
+          ["L", 0.7, 0.1, 2.6, 2.8, "#5a4436"],
+          ["F", 0.5, 5.2, 1, 1.3],
+          ["X", 0.5, 4.1, 4.6, 0.6, "#ded9cb"],
+          ["F", 0.82, 1.6, 1, 1.2]
+        ]
+      }
+    },
+    {
+      "box": [-3829.2, 4859.6, -0.89, 18, 7.6, 3.0, 4.4],
+      "shape": "lean",
+      "wall": "#857a6c",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "isBare": true,
+      "parts": {
+        "plinth": 0.1,
+        "roofKind": 1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["k", 0.5, 1.4, 1, 0.8]],
+        "l-1": [
+          ["O", 0.25, 0.1, 4, 2.5],
+          ["O", 0.7, 0.1, 4, 2.5]
+        ],
+        "g1": [],
+        "g-1": []
+      }
+    },
+    {
+      "box": [-3857.4, 4898.4, -0.89, 6.6, 4.6, 2.5, 3.3],
+      "shape": "lean",
+      "wall": "#857a6c",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.1,
+        "roofKind": 1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [],
+        "g1": [],
+        "g-1": [["L", 0.5, 0.05, 2, 2, "#5a4436"]]
+      }
+    }
+  ]
+}
