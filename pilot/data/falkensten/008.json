@@ -1,0 +1,94 @@
+{
+  "id": "FALKENSTEN-008",
+  "title": "Falkensten Landhandleri",
+  "facts": [
+    "Dagligvarebutikken lå i den store svingen på Falkenstensveien, der Løvøyveien tar av. Bygningen er lav og kremhvit med vinduer hele veien rundt. Taket er grått i den ene enden og rødt i den andre",
+    "På gavlen hang røde reklameskilt, og trappa gikk ned til en bred grusplass. Da Widerøe fotograferte stedet 19. juli 1960, sto en lastebil ved døra",
+    "Plassen foran butikken var også bussholdeplass og snuplass. Veien rundt svingen hadde asfalt og gul midtstripe alt i 1960"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002453 og 002454",
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115389 og 115406",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Adressebok for Vestfold 1964/65 (Nasjonalbiblioteket): dagligvarer på Falkensten",
+    "Gjengangeren i april 1963: fjorten gatelys fra butikken til Horten grense (Nasjonalbiblioteket)"
+  ],
+  "missing": ["Hva det sto på skiltene", "Hvem som drev butikken: navnet er utelatt", "Når huset ble bygd"],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [-968.6, 6670.2, -0.05, 17.6, 10, 3.3, 5],
+      "shape": "hip",
+      "wall": "#e8e2cf",
+      "roof": "#8d4a42",
+      "isOld": false,
+      "parts": {
+        "plinth": 0.7,
+        "plinthColour": "#a9a49a",
+        "chimneys": [[1, 0, "brick"]],
+        "annexes": [],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["S", 0.14, 0.8, 2.2, 1.5],
+          ["D", 0.27, 0.1, 1, 2.1, "#7a4a3a"],
+          ["S", 0.42, 0.8, 2.6, 1.5],
+          ["S", 0.62, 0.8, 2.6, 1.5],
+          ["S", 0.84, 0.8, 2.6, 1.5]
+        ],
+        "l-1": [
+          ["S", 0.18, 0.8, 2.4, 1.5],
+          ["S", 0.4, 0.8, 2.4, 1.5],
+          ["D", 0.56, 0.1, 1, 2.1, "#7a4a3a"],
+          ["F", 0.72, 1.1, 1.4, 1.2],
+          ["F", 0.88, 1.1, 1.4, 1.2]
+        ],
+        "g1": [
+          ["S", 0.3, 0.8, 2.4, 1.5],
+          ["S", 0.7, 0.8, 2.4, 1.5]
+        ],
+        "g-1": [
+          ["F", 0.25, 1.1, 1.5, 1.2],
+          ["D", 0.55, 0.1, 1, 2.1, "#7a4a3a"],
+          ["F", 0.8, 1.1, 1.2, 1.2]
+        ]
+      }
+    },
+    {
+      "box": [-924.5, 6661, -0.1, 5.5, 3, 2.2, 2.5],
+      "shape": "gable",
+      "wall": "#7d8a72",
+      "roof": "#a8a399",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.39, 0.05, 1, 2.05, "#5f554c"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "cars": [
+      [-984.5, 6666.5, "van", "#c9a03c", 100],
+      [-962, 6681, "car", "#5d7488", 4]
+    ],
+    "benches": [],
+    "trees": [
+      ["broadleaf", -912, 6655, 9],
+      ["broadleaf", -905, 6651, 8]
+    ]
+  }
+}
