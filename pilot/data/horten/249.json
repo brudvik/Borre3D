@@ -124,7 +124,7 @@
             "frame": "#efebe0",
             "shop": {
               "high": 3,
-              "goods": "hardware",
+              "goods": "motor",
               "wood": "#5a6066",
               "openings": [
                 ["W", 7, 10.6],
@@ -139,7 +139,7 @@
             "frame": "#efebe0",
             "shop": {
               "high": 2.9,
-              "goods": "hardware",
+              "goods": "motor",
               "wood": "#5a6066",
               "openings": [
                 ["W", 0.5, 3.2],

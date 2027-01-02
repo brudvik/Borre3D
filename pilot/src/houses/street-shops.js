@@ -5,7 +5,7 @@ import { signTexture } from '../core/building-parts.js';
 import { paint, standardMaterial } from '../core/materials.js';
 import { drawTownWindow } from './front-board.js';
 import { hangLetters } from './letters.js';
-import { shopGlass } from './shop-display.js';
+import { shopGlass, windowPicturePane } from './shop-display.js';
 import { STONE } from '../shading/masonry.js';
 
 /** Granite in the steps and the lowest course. */
@@ -101,6 +101,20 @@ function raiseBoard(board, floor) {
 }
 
 /**
+ * The glass of a shop window, with goods behind it.
+ *
+ * @param {Object} board - from drawingBoard
+ * @param {number[]} pane - from, to, lower and upper edge
+ * @param {string} goods - what the shop sells, as in shopGlass
+ * @param {number} [out] - metres in front of the wall
+ */
+export function fitShopGlass({ house, point, turn }, [from, to, low, high], goods, out = 0.095) {
+  const [X, Y, Z] = point((from + to) / 2, (low + high) / 2, out);
+  const pane = windowPicturePane(to - from, high - low, [house.box[0], house.box[1], from + turn]);
+  house.build.add(pane, shopGlass(goods), X, Y, Z, 0, turn, 0);
+}
+
+/**
  * The openings of a shop: `W` a shop window, `D` a door with glass, `G` a gateway, `P` a pair of large doors
  * as in a garage, and `w` an ordinary window. `floor` is how high the shop's floor lies above that of the house, and
  * then the steps go down along the wall.
@@ -129,7 +143,7 @@ export function drawShop(board, { high = 3, floor = 0, openings, wood = '#3f4a3f
     }
     box(from - 0.12, to + 0.12, kind == 'D' ? 0 : sill - 0.3, high, 0.08, timber, 0.04);
     if (kind == 'W') {
-      box(from, to, sill, high - 0.12, 0.05, shopGlass(stock), 0.07);
+      fitShopGlass(board, [from, to, sill, high - 0.12], stock);
       box(from, to, high - 0.75, high - 0.69, 0.05, timber, 0.09);
       if (to - from > 2.4)
         box((from + to) / 2 - 0.04, (from + to) / 2 + 0.04, sill, high - 0.12, 0.05, timber, 0.09);

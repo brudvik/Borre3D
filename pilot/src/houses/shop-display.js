@@ -1,114 +1,91 @@
 /**
- * @file What one sees in the shop windows along the streets of Horten: tins and parcels, clothes, and books. The
- * lamps are on behind the glass when it is dark. The goods are assumed.
+ * @file The glass of the shop windows along the streets. What one sees behind it is drawn here, one picture for each
+ * kind of shop, and shading/shop-window.js puts it in a room with depth. The goods are assumed.
  */
 import { canvasTexture } from '../core/materials.js';
-import { createRandom } from '../core/random.js';
-import { SHOP_GOODS } from './shop-goods.js';
-import { patchMaterial } from '../shading/patch-material.js';
+import { makeGlass } from '../core/window-glass.js';
+import { SHOP_WINDOW_OPTIONS } from '../shading/shop-window.js';
+import { FOOD_WINDOWS } from './shop-goods-food.js';
+import { FRESH_WINDOWS } from './shop-goods-fresh.js';
+import { HOUSEHOLD_WINDOWS } from './shop-goods-home.js';
+import { LEISURE_WINDOWS } from './shop-goods-leisure.js';
+import { WEAR_WINDOWS } from './shop-goods-wear.js';
+import { WORKSHOP_WINDOWS } from './shop-goods-workshop.js';
+import { createPen } from './shop-pen.js';
 
-/** Lamps in the window, lit when it is dark. */
-const WINDOW_LAMPS = `
-  totalEmissiveRadiance += diffuseColor.rgb * vec3(1.5, 1.2, .8) * (1. - smoothstep(.12, .5, daylight));
-`;
+/** All kinds of windows by name. */
+const KINDS = {
+  ...FOOD_WINDOWS,
+  ...FRESH_WINDOWS,
+  ...WEAR_WINDOWS,
+  ...HOUSEHOLD_WINDOWS,
+  ...LEISURE_WINDOWS,
+  ...WORKSHOP_WINDOWS,
+};
 
-/** Muted colours of packages and cloth. */
-const GOODS = ['#8c3b2e', '#c9a94e', '#3f5b6e', '#d8cfb8', '#54683f', '#a8683a', '#e6dcc4', '#6d4a58'];
-
-/** Pixels across and down in the picture of a window. */
-const [WIDE, HIGH] = [512, 320];
-
-/**
- * Tins and parcels stacked on two shelves.
- *
- * @param {CanvasRenderingContext2D} c - the picture of the window
- * @param {function(): number} random - gives numbers in 0..1
- */
-function drawGroceries(c, random) {
-  for (const floor of [180, 306]) {
-    c.fillStyle = '#b9a98a';
-    c.fillRect(0, floor, WIDE, 8);
-    for (let x = 14; x < WIDE - 40;) {
-      const [w, h] = [16 + random() * 26, 26 + random() * 62];
-      c.fillStyle = GOODS[Math.floor(random() * GOODS.length)];
-      c.fillRect(x, floor - h, w, h);
-      c.fillStyle = 'rgba(240,232,210,.75)';
-      c.fillRect(x + 3, floor - h * 0.7, w - 6, h * 0.28);
-      x += w + 3 + random() * 12;
-    }
-  }
-}
+/** Pixels across and down in the picture of the goods. */
+const PICTURE = [768, 512];
 
 /**
- * Dresses and coats on stands.
+ * A pane for the glass of a shop window. It stands like a flat picture, with its middle at 0. The shader reads the
+ * measures and the number of the pane from its picture coordinates.
  *
- * @param {CanvasRenderingContext2D} c - the picture of the window
- * @param {function(): number} random - gives numbers in 0..1
+ * @param {number} wide - metres, up to 7
+ * @param {number} high - metres, up to 6
+ * @param {number[]} place - numbers that tell this window from the others, such as where it is
  */
-function drawClothes(c, random) {
-  for (let x = 52; x < WIDE - 20; x += 92) {
-    c.fillStyle = GOODS[Math.floor(random() * GOODS.length)];
-    c.beginPath();
-    c.moveTo(x - 20, 92);
-    c.lineTo(x + 20, 92);
-    c.lineTo(x + 15, 160);
-    c.lineTo(x + 34, 262);
-    c.lineTo(x - 34, 262);
-    c.lineTo(x - 15, 160);
-    c.fill();
-    c.fillStyle = '#6b5136';
-    c.fillRect(x - 2, 262, 4, 42);
-    c.fillRect(x - 16, 302, 32, 5);
-  }
+export function windowPicturePane(wide, high, place) {
+  const pane = new THREE.PlaneGeometry(wide, high);
+  const { position, uv } = pane.attributes;
+  const mixed = place.reduce((sum, value, i) => sum + value * [12.99, 78.23, 37.72][i % 3], 0);
+  const number = Math.floor(Math.abs(Math.sin(mixed)) * 250);
+  for (let i = 0; i < uv.count; i++)
+    uv.setXY(
+      i,
+      Math.round(wide * 20) * 8 + 4 + position.getX(i),
+      number * 8 + 1 + position.getY(i) + high / 2,
+    );
+  return pane;
 }
 
-/**
- * Books and boxes lying on a slope, with cards on the wall behind.
- *
- * @param {CanvasRenderingContext2D} c - the picture of the window
- * @param {function(): number} random - gives numbers in 0..1
- */
-function drawBooks(c, random) {
-  for (let row = 0; row < 3; row++)
-    for (let x = 18 + row * 9; x < WIDE - 50; x += 46 + random() * 14) {
-      c.fillStyle = GOODS[Math.floor(random() * GOODS.length)];
-      c.fillRect(x, 128 + row * 62, 34, 46);
-      c.fillStyle = 'rgba(240,232,210,.7)';
-      c.fillRect(x + 6, 138 + row * 62, 22, 6);
-    }
-}
-
-/** The kinds of windows, made on first use. */
+/** The glass of each kind, made on first use. */
 const displays = {};
+
+/**
+ * The picture with both rows of goods, clear between them.
+ *
+ * @param {string} goods - one of KINDS
+ */
+function goodsPicture(goods) {
+  const [wide, high] = PICTURE;
+  const map = canvasTexture(wide, high, (c) => {
+    for (const [i, row] of ['front', 'back'].entries()) {
+      const top = (i * high) / 2;
+      c.save();
+      c.beginPath();
+      c.rect(0, top + 1, wide, high / 2 - 2);
+      c.clip();
+      KINDS[goods][row](createPen(c, [0, top, wide, high / 2], goods.length * 77 + i));
+      c.restore();
+    }
+  });
+  map.encoding = THREE.LinearEncoding;
+  map.wrapS = THREE.RepeatWrapping;
+  // the shader divides by how much is covered, so that the edges do not turn dark
+  map.premultiplyAlpha = true;
+  return map;
+}
 
 /**
  * The glass of a shop window.
  *
- * @param {string} goods - `food`, `clothes`, `books` or one of the kinds in shop-goods.js
+ * @param {string} goods - what the shop sells: one of the kinds in the files `shop-goods-….js`
  */
 export function shopGlass(goods) {
   displays[goods] ??= (() => {
-    const random = createRandom(goods.length * 77);
-    const map = canvasTexture(WIDE, HIGH, (c) => {
-      const back = c.createLinearGradient(0, 0, 0, HIGH);
-      back.addColorStop(0, '#1d1d1c');
-      back.addColorStop(1, '#54493b');
-      c.fillStyle = back;
-      c.fillRect(0, 0, WIDE, HIGH);
-      ({ food: drawGroceries, clothes: drawClothes, books: drawBooks, ...SHOP_GOODS })[goods](c, random);
-      // the street is brighter than the shop, and the glass shows some of it
-      const sheen = c.createLinearGradient(0, 0, WIDE, HIGH);
-      sheen.addColorStop(0, 'rgba(150,170,180,.28)');
-      sheen.addColorStop(0.5, 'rgba(60,70,75,.22)');
-      sheen.addColorStop(1, 'rgba(120,140,150,.1)');
-      c.fillStyle = sheen;
-      c.fillRect(0, 0, WIDE, HIGH);
-    });
-    const glass = patchMaterial(
-      new THREE.MeshStandardMaterial({ map, color: '#9a9a9a', roughness: 0.12, envMapIntensity: 0.9 }),
-      { lightCode: WINDOW_LAMPS },
-    );
-    glass.userData.isGlass = 1;
+    const glass = makeGlass(1, SHOP_WINDOW_OPTIONS);
+    glass.envMapIntensity = 0.8;
+    glass.userData.u = { shopGoods: { value: goodsPicture(goods) } };
     return glass;
   })();
   return displays[goods];

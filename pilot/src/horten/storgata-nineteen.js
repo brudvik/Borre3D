@@ -7,10 +7,9 @@
  */
 import { canvasTexture, paint, standardMaterial } from '../core/materials.js';
 import { windowMaterial } from '../core/window-glass.js';
-import { shopGlass } from '../houses/shop-display.js';
 import { drawTownWindow, drawingBoard } from '../houses/front-board.js';
 import { addStreetFront } from '../houses/street-front.js';
-import { DOOR_GLASS, drawAwning, hangShopSign } from '../houses/street-shops.js';
+import { DOOR_GLASS, drawAwning, fitShopGlass, hangShopSign } from '../houses/street-shops.js';
 import { boxHouse, startHouse } from './drawn-house.js';
 
 /** The tower: from and to in metres from the left corner, how far it stands out, and its height. */
@@ -91,7 +90,7 @@ export function buildStorgataNineteen() {
     [23.4, 26.4, 'books'],
   ]) {
     box(a - 0.1, b + 0.1, 0.45, 2.95, 0.07, steel, 0.05);
-    box(a, b, 0.55, 2.85, 0.06, shopGlass(goods), 0.08);
+    fitShopGlass(board, [a, b, 0.55, 2.85], goods, 0.11);
   }
   for (const at of [4.55, 14.6, 17.6, 27.4]) {
     box(at - 0.55, at + 0.55, 0.05, 2.9, 0.08, paint('#5a3a24', { kind: 1 }), 0.05);

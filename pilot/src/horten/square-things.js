@@ -7,7 +7,7 @@
  */
 import { paint } from '../core/materials.js';
 import { createRandom } from '../core/random.js';
-import { shopGlass } from '../houses/shop-display.js';
+import { shopGlass, windowPicturePane } from '../houses/shop-display.js';
 import { startHouse } from './drawn-house.js';
 import { STONE } from '../shading/masonry.js';
 
@@ -20,7 +20,8 @@ function buildSquareKiosk() {
   build.box(length + 0.4, 0.04, width + 0.4, roofMat, 0, eaves + 0.16, 0);
   const front = width / 2;
   build.box(length - 1, 1.05, 0.06, trim, 0, 1, front + 0.01);
-  build.box(length - 1.16, 0.9, 0.06, shopGlass('food'), 0, 1.08, front + 0.03);
+  const hatch = windowPicturePane(length - 1.16, 0.9, [61, 0, 0]);
+  build.add(hatch, shopGlass('tobacco'), 0, 1.53, front + 0.06);
   build.box(length - 0.9, 0.05, 0.4, trim, 0, 0.98, front + 0.16);
   build.box(0.8, 1.95, 0.05, paint('#6b4a35', { kind: 1 }), 0.5, 0.05, -front - 0.01);
   build.obstruct(0, 0, length / 2 + 0.2, width / 2 + 0.2);
