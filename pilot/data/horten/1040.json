@@ -1,0 +1,130 @@
+{
+  "id": "HORTEN-1040",
+  "title": "H B Haraldsens gate 25, hus",
+  "facts": [
+    "Huset sees ovenfra i flyfotoet fra 1964, med lyst saltak",
+    "Målt i flyfotoet fra 1964 er huset omtrent 12,0 x 8,8 m, og dagens laserhøyder gir et møne 9,1 m over bakken",
+    "Ved siden av sto et uthus eller en garasje"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "H B Haraldsens gate 25",
+  "property": "132/46",
+  "buildings": [
+    {
+      "box": [567.2, 3055.2, 1.589, 12.0, 8.8, 5.28, 9.08],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#b9b8b0",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.53,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.38, 1.05, 1.35],
+          ["T", 0.5, 1.38, 1.05, 1.35],
+          ["T", 0.83, 1.38, 1.05, 1.35],
+          ["T", 0.17, 3.75, 1.05, 1.35],
+          ["T", 0.5, 3.75, 1.05, 1.35],
+          ["T", 0.83, 3.75, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.38, 1.05, 1.35],
+          ["T", 0.5, 1.38, 1.05, 1.35],
+          ["T", 0.83, 1.38, 1.05, 1.35],
+          ["T", 0.17, 3.75, 1.05, 1.35],
+          ["T", 0.5, 3.75, 1.05, 1.35],
+          ["T", 0.83, 3.75, 1.05, 1.35],
+          ["D", 0.67, 0.43, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.38, 1.05, 1.35],
+          ["T", 0.72, 1.38, 1.05, 1.35],
+          ["T", 0.28, 3.75, 1.05, 1.35],
+          ["T", 0.72, 3.75, 1.05, 1.35],
+          ["T", 0.28, 5.73, 0.95, 1.15],
+          ["T", 0.72, 5.73, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.38, 1.05, 1.35],
+          ["T", 0.72, 1.38, 1.05, 1.35],
+          ["T", 0.28, 3.75, 1.05, 1.35],
+          ["T", 0.72, 3.75, 1.05, 1.35],
+          ["T", 0.28, 5.73, 0.95, 1.15],
+          ["T", 0.72, 5.73, 0.95, 1.15]
+        ]
+      }
+    },
+    {
+      "box": [553.2, 3055.8, 0.011, 5.8, 5.5, 3.2, 5.71],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#8b8c88",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [["L", 0.5, 0.05, 2.3, 2.0]],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [581.0, 3066.8],
+          [581.5, 3055.3]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [581.6, 3051.3],
+          [581.9, 3044.8]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["fruit", 561.5, 3065.5, 4.1],
+      ["appleInBloom", 559.5, 3060.5, 4.1],
+      ["fruit", 574.5, 3059.5, 3.8],
+      ["fruit", 575.5, 3051.5, 3.4],
+      ["appleInBloom", 578.5, 3043.5, 3.6]
+    ],
+    "bushes": [
+      ["bush", 575.5, 3046.5, 1.3],
+      ["bush", 578.5, 3057.5, 1.3]
+    ]
+  },
+  "replaces": [
+    [567.3, 3055.2],
+    [553.4, 3055.8]
+  ]
+}
