@@ -3,22 +3,24 @@
   "title": "Tunet i Apenesbukta",
   "facts": [
     "Lange, lave bygninger i vinkel rundt et tun, med lyst tak. Innkjørselen kommer opp fra strandveien",
-    "Like ved har Horten leksikon og avisene omtalt to tyske brakker på Sølvkronen. Den nederste skulle rives i 1958. Brakkene er ikke funnet på flyfotoet fra 1964"
+    "Like ved har Horten leksikon og avisene omtalt to tyske brakker på Sølvkronen. Den nederste skulle rives i 1958. Brakkene er ikke funnet på flyfotoet fra 1964",
+    "Widerøes fargefoto fra juli 1960 viser hvite uthus med lyse tak og garasjeporter"
   ],
   "sources": [
     "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002425: farger",
     "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
     "Gjengangeren, 13. september 1958: https://www.nb.no/items/URN:NBN:no-nb_digavis_gjengangeren_null_null_19580913_108_211_1"
   ],
-  "missing": ["Hva det ble brukt til", "Når husene ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "missing": ["Hva det ble brukt til", "Når husene ble bygd", "Vinduer og dører. De er antatt"],
   "basis": "photo",
-  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "colours": "Fargene er fra Widerøes fargefoto",
   "buildings": [
     {
       "box": [752.6, 4833, 1.5, 15, 7.4, 3.4, 6],
       "shape": "gable",
-      "wall": "#857a6c",
-      "roof": "#c9c7bf",
+      "wall": "#e9e8e2",
+      "roof": "#b9b8b0",
       "isOutbuilding": true,
       "isOld": true,
       "parts": {
@@ -51,8 +53,8 @@
     {
       "box": [755.2, 4850, 1.5, 17, 7.6, 3.2, 5.6],
       "shape": "gable",
-      "wall": "#857a6c",
-      "roof": "#c9c7bf",
+      "wall": "#e9e8e2",
+      "roof": "#b9b8b0",
       "isOutbuilding": true,
       "isOld": true,
       "parts": {
@@ -85,8 +87,8 @@
     {
       "box": [767.3, 4854.6, -0.06, 16, 7, 3.2, 5.4],
       "shape": "gable",
-      "wall": "#857a6c",
-      "roof": "#c9c7bf",
+      "wall": "#e9e8e2",
+      "roof": "#8b8c88",
       "isOutbuilding": true,
       "isOld": true,
       "parts": {
