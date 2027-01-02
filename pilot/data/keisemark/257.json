@@ -1,0 +1,79 @@
+{
+  "id": "KEISEMARK-257",
+  "title": "Gundersens gate 45, lysegrått murhus",
+  "facts": [
+    "To etasjes lysegrått murhus med rødt saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees balkong",
+    "Målt i flyfotoet fra 1964 er huset omtrent 9,0 x 8,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002432: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Gundersens gate 45",
+  "property": "129/276",
+  "buildings": [
+    {
+      "box": [1118.8, 4075.7, 2.413, 9.0, 8.0, 5.4, 8.6],
+      "shape": "gable",
+      "wall": "#a9aaa6",
+      "roof": "#9c4f42",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.2,
+        "wallKind": 5
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.5, 2.05, 1.05, 1.35],
+          ["T", 0.28, 4.0, 1.05, 1.35],
+          ["T", 0.72, 4.0, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.28, 2.05, 1.05, 1.35],
+          ["T", 0.72, 2.05, 1.05, 1.35],
+          ["T", 0.28, 4.0, 1.05, 1.35],
+          ["T", 0.72, 4.0, 1.05, 1.35],
+          ["D", 0.5, 1.1, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 2.05, 1.05, 1.35],
+          ["T", 0.72, 2.05, 1.05, 1.35],
+          ["T", 0.28, 4.15, 1.05, 1.35],
+          ["T", 0.72, 4.15, 1.05, 1.35],
+          ["T", 0.5, 6.01, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.5, 2.05, 1.05, 1.35],
+          ["T", 0.5, 6.01, 0.95, 1.15],
+          ["A", 0.5, 3.35, 2.0, 1.0],
+          ["D", 0.5, 3.4, 0.85, 2.0]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 1114.1, 4082.0, 6.0],
+      ["appleInBloom", 1110.1, 4084.0, 3.8],
+      ["appleInBloom", 1125.1, 4068.0, 4.6],
+      ["fruit", 1125.1, 4083.0, 3.8],
+      ["fruit", 1126.1, 4072.0, 3.5],
+      ["appleInBloom", 1122.1, 4085.0, 3.2]
+    ],
+    "bushes": [["bush", 1130.1, 4077.0, 1.7]]
+  },
+  "replaces": [[1119.0, 4075.6]]
+}
