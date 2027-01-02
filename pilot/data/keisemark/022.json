@@ -1,0 +1,85 @@
+{
+  "id": "KEISEMARK-022",
+  "title": "Gartnerhallen",
+  "facts": [
+    "Gartnernes salgslag tok imot grønnsaker, frukt og blomster her. Hallen var i drift i 1956",
+    "Fra begynnelsen av 1964 skulle bybussen stanse utenfor. Lasteplassen ligger mot Grønligata i sør",
+    "At Gartnerhallen holdt til i nettopp denne bygningen, er svært sannsynlig, men ikke bekreftet"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Gjengangeren, 24. desember 1963: https://www.nb.no/items/URN:NBN:no-nb_digavis_gjengangeren_null_null_19631224_113_298_1",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Når hallen ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Grønligata 21B",
+  "property": "132/422",
+  "buildings": [
+    {
+      "box": [724.6, 3154, 1.403, 36.5, 21.5, 4.1, 5.3],
+      "shape": "gable",
+      "wall": "#cfc9ba",
+      "roof": "#b3afa5",
+      "isOutbuilding": true,
+      "isBare": true,
+      "isOld": false,
+      "parts": {
+        "plinth": 0.9,
+        "boarded": false,
+        "plainGables": true,
+        "chimneys": [],
+        "wallKind": 5
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.091, 2, 1.6, 1.1],
+          ["F", 0.193, 2, 1.6, 1.1],
+          ["F", 0.296, 2, 1.6, 1.1],
+          ["F", 0.398, 2, 1.6, 1.1],
+          ["F", 0.5, 2, 1.6, 1.1],
+          ["F", 0.602, 2, 1.6, 1.1],
+          ["F", 0.704, 2, 1.6, 1.1],
+          ["F", 0.807, 2, 1.6, 1.1],
+          ["F", 0.909, 2, 1.6, 1.1]
+        ],
+        "l-1": [
+          ["F", 0.091, 2, 1.6, 1.1],
+          ["F", 0.193, 2, 1.6, 1.1],
+          ["F", 0.296, 2, 1.6, 1.1],
+          ["F", 0.398, 2, 1.6, 1.1],
+          ["F", 0.5, 2, 1.6, 1.1],
+          ["F", 0.602, 2, 1.6, 1.1],
+          ["F", 0.704, 2, 1.6, 1.1],
+          ["F", 0.807, 2, 1.6, 1.1],
+          ["F", 0.909, 2, 1.6, 1.1]
+        ],
+        "g1": [
+          ["F", 0.3, 1.8, 1.4, 1.1],
+          ["F", 0.7, 1.8, 1.4, 1.1]
+        ],
+        "g-1": [
+          ["L", 0.24, 0.9, 3.2, 2.6, "#6b6a64"],
+          ["L", 0.5, 0.9, 3.2, 2.6, "#6b6a64"],
+          ["L", 0.76, 0.9, 3.2, 2.6, "#6b6a64"]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [738, 3170.5],
+          [756, 3167.5],
+          [755, 3158.5]
+        ],
+        "boards",
+        1.6
+      ]
+    ],
+    "cars": [[716, 3130, "van", "#b9b5aa", 80]]
+  }
+}
