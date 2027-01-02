@@ -1,0 +1,91 @@
+{
+  "id": "KEISEMARK-707",
+  "title": "Vestre Braarudgate 10, okergult hus",
+  "facts": [
+    "Okergult hus med rødt saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,0 x 8,0 m",
+    "Huset er borte i dag"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002404: vegger, vinduer og farger",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Hekken mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Vestre Braarudgate 10",
+  "property": "128/308",
+  "buildings": [
+    {
+      "box": [1384.3, 3885.7, -0.663, 10.0, 8.0, 2.75, 5.55],
+      "shape": "gable",
+      "wall": "#b9803f",
+      "roof": "#9c4f42",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.35, 1.05, 1.35],
+          ["T", 0.5, 1.35, 1.05, 1.35],
+          ["T", 0.83, 1.35, 1.05, 1.35],
+          ["D", 0.67, 0.45, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.35, 1.05, 1.35],
+          ["T", 0.72, 1.35, 1.05, 1.35]
+        ],
+        "g1": [
+          ["T", 0.5, 1.4, 1.05, 1.35],
+          ["T", 0.5, 3.14, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35],
+          ["T", 0.5, 3.14, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [1394.0, 3895.5],
+          [1383.5, 3895.2]
+        ],
+        1.1,
+        0.7
+      ],
+      [
+        [
+          [1381.5, 3895.1],
+          [1374.5, 3894.9]
+        ],
+        1.1,
+        0.7
+      ]
+    ],
+    "trees": [
+      ["broadleaf", 1379.6, 3894.0, 5.2],
+      ["fruit", 1375.6, 3894.0, 4.5]
+    ],
+    "bushes": [
+      ["bush", 1389.6, 3893.0, 1.7],
+      ["bush", 1399.6, 3892.0, 1.4]
+    ]
+  },
+  "replaces": [[1378.1, 3887.3]]
+}
