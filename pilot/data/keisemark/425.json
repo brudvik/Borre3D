@@ -1,0 +1,129 @@
+{
+  "id": "KEISEMARK-425",
+  "title": "Mørchebakken 4, lyseblått hus",
+  "facts": [
+    "To etasjes lyseblått hus med rødt halvvalmet tak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees ark, utbygg og balkong",
+    "Målt i flyfotoet fra 1964 er huset omtrent 14,5 x 9,0 m, og dagens laserhøyder gir et møne 7,2 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002398: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Mørchebakken 4",
+  "property": "129/31",
+  "buildings": [
+    {
+      "box": [853.8, 4485.2, -0.742, 14.5, 9.0, 4.49, 7.2],
+      "shape": "gable",
+      "wall": "#7fa0b6",
+      "roof": "#9c4f42",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "wings": [
+          {
+            "from": -2.0,
+            "to": 2.0,
+            "out": 0.06,
+            "eave": 4.74,
+            "ridge": 6.84,
+            "shape": "gable",
+            "features": [["T", 0.5, 3.59, 0.95, 1.2]],
+            "back": true
+          }
+        ],
+        "halfHip": 0.4,
+        "boarded": true,
+        "wallKind": 2,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -2.26,
+            "to": 3.99,
+            "out": 1.49,
+            "high": 2.01,
+            "low": 1.7,
+            "roof": "gable",
+            "features": []
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1.95, 1.05, 1.35],
+          ["T", 0.88, 1.95, 1.05, 1.35],
+          ["T", 0.12, 3.09, 1.05, 1.35],
+          ["T", 0.38, 3.09, 1.05, 1.35],
+          ["T", 0.62, 3.09, 1.05, 1.35],
+          ["T", 0.88, 3.09, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.12, 1.95, 1.05, 1.35],
+          ["T", 0.38, 1.95, 1.05, 1.35],
+          ["T", 0.62, 1.95, 1.05, 1.35],
+          ["T", 0.88, 1.95, 1.05, 1.35],
+          ["A", 0.5, 2.84, 2.0, 1.0],
+          ["D", 0.5, 2.9, 0.85, 2.0]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.65, 1.05, 1.35],
+          ["T", 0.72, 3.65, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.65, 1.05, 1.35],
+          ["T", 0.72, 3.65, 1.05, 1.35],
+          ["T", 0.28, 4.48, 0.95, 1.15],
+          ["T", 0.72, 4.48, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [835.4, 4485.6],
+          [840.9, 4491.5]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [841.9, 4492.6],
+          [852.1, 4503.5]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 843.1, 4492.5, 3.8],
+      ["appleInBloom", 861.1, 4477.5, 4.5],
+      ["broadleaf", 856.1, 4493.5, 5.0],
+      ["appleInBloom", 867.1, 4486.5, 4.4],
+      ["fruit", 855.1, 4504.5, 3.9],
+      ["appleInBloom", 865.1, 4501.5, 3.0],
+      ["appleInBloom", 872.1, 4491.5, 4.3]
+    ]
+  },
+  "replaces": [[853.4, 4484.7]]
+}
