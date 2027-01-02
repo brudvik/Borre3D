@@ -260,12 +260,12 @@ export function buildSkoppumStation() {
   ])
     placeSign(new THREE.PlaneGeometry(2.6, 0.5), board, x, y, base, angle, X, Y, Z, turn);
   // the dark hut at the north end, seen in the photos from 1951 and 1964
-  const hut = createBuilder(-2606.5, 1209, 39.9, angle);
+  const hut = createBuilder(-2602.3, 1211.4, 39.9, -0.2);
   const brown = paint('#5f4034', { kind: 1, side: 2 });
   wallBox(hut, brown, -2.6, 2.6, -1.9, 1.9, 2.4);
   for (const X of [-2.6, 2.6]) hut.face(brown, [X, 2.4, -1.9], [X, 2.4, 1.9], [X, 3.5, 0]);
   hut.gableRoof(paint('#5b5651', { side: 2 }), -2.6, 2.6, 0, 1.9, 2.4, 3.5, 0.3, 0.3);
   hut.finish();
-  obstacles.push([-2606.5, 1209, angle, 2.9, 2.2]);
+  obstacles.push([-2602.3, 1211.4, -0.2, 2.9, 2.2]);
   buildSkoppumYard(GOODS_LINE);
 }
