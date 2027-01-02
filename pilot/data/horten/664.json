@@ -1,0 +1,102 @@
+{
+  "id": "HORTEN-664",
+  "title": "Annie Skaus vei 20, nytt hus",
+  "from": "1964-05-18",
+  "facts": [
+    "Da Widerøe fotograferte i 1960, var det ikke noe hus her. I flyfotoet fra 18. mai 1964 står huset ferdig",
+    "Målt i flyfotoet fra 1964 er huset omtrent 11,8 x 16,8 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002566. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: tomta før huset kom",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Akkurat når huset ble bygd. Datoen på kortet er dagen for flyfotoet, som er det første som viser det",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Høyden på huset. Den er anslått",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Annie Skaus vei 20",
+  "property": "28/140",
+  "buildings": [
+    {
+      "box": [619.2, 2499.4, 2.265, 11.8, 16.8, 5.6, 9.8],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#b9b8b0",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.85,
+        "boarded": true,
+        "wallKind": 2,
+        "annexes": [
+          {
+            "face": "g",
+            "from": -0.1,
+            "to": 8.9,
+            "out": 4.21,
+            "high": 5.02,
+            "low": 5.02,
+            "roof": "flat",
+            "features": [
+              ["T", 0.27, 1.7, 1.05, 1.25],
+              ["T", 0.73, 1.7, 1.05, 1.25]
+            ],
+            "back": true
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.7, 1.05, 1.35],
+          ["T", 0.5, 1.7, 1.05, 1.35],
+          ["T", 0.83, 1.7, 1.05, 1.35],
+          ["T", 0.17, 4.08, 1.05, 1.35],
+          ["T", 0.5, 4.08, 1.05, 1.35],
+          ["T", 0.83, 4.08, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.7, 1.05, 1.35],
+          ["T", 0.5, 1.7, 1.05, 1.35],
+          ["T", 0.83, 1.7, 1.05, 1.35],
+          ["T", 0.17, 4.08, 1.05, 1.35],
+          ["T", 0.5, 4.08, 1.05, 1.35],
+          ["T", 0.83, 4.08, 1.05, 1.35],
+          ["D", 0.67, 0.75, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.7, 1.05, 1.35],
+          ["T", 0.72, 1.7, 1.05, 1.35],
+          ["T", 0.28, 4.08, 1.05, 1.35],
+          ["T", 0.72, 4.08, 1.05, 1.35],
+          ["T", 0.28, 6.21, 0.95, 1.15],
+          ["T", 0.72, 6.21, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.7, 1.05, 1.35],
+          ["T", 0.28, 4.08, 1.05, 1.35],
+          ["T", 0.28, 6.21, 0.95, 1.15],
+          ["T", 0.72, 6.21, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [["fruit", 615.5, 2507.7, 3.7]],
+    "bushes": [
+      ["bush", 612.5, 2505.7, 1.5],
+      ["bush", 635.5, 2493.7, 1.8],
+      ["bush", 636.5, 2489.7, 1.6],
+      ["bush", 625.5, 2490.7, 1.6],
+      ["bush", 632.5, 2502.7, 1.7],
+      ["bush", 621.5, 2514.7, 1.4]
+    ]
+  },
+  "replaces": [[620.9, 2498.2]]
+}
