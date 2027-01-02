@@ -1,0 +1,106 @@
+{
+  "id": "KEISEMARK-708",
+  "title": "Vestre Braarudgate 11, okergult hus",
+  "facts": [
+    "Okergult hus med brunt saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees ark",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,0 x 8,0 m, og dagens laserhøyder gir et møne 6,0 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002404: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Vestre Braarudgate 11",
+  "property": "129/17",
+  "buildings": [
+    {
+      "box": [1407.5, 3913.2, -0.715, 10.0, 8.0, 4.16, 6.03],
+      "shape": "gable",
+      "wall": "#b9803f",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.07,
+        "wings": [
+          {
+            "from": -1.8,
+            "to": 1.8,
+            "out": 0.06,
+            "eave": 4.41,
+            "ridge": 5.88,
+            "shape": "gable",
+            "features": [["T", 0.5, 3.26, 0.95, 1.2]],
+            "back": true
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.92, 1.05, 1.35],
+          ["T", 0.5, 1.92, 1.05, 1.35],
+          ["T", 0.83, 1.92, 1.05, 1.35],
+          ["D", 0.67, 0.97, 0.95, 2.05]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.92, 1.05, 1.35],
+          ["T", 0.72, 1.92, 1.05, 1.35]
+        ],
+        "g1": [
+          ["T", 0.5, 1.92, 1.05, 1.35],
+          ["T", 0.5, 4.04, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.92, 1.05, 1.35],
+          ["T", 0.72, 1.92, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1404.2, 3900.7],
+          [1398.7, 3905.8]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [1397.2, 3907.2],
+          [1392.4, 3911.6]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 1409.8, 3923.5, 4.6],
+      ["appleInBloom", 1401.8, 3920.5, 4.5],
+      ["appleInBloom", 1417.8, 3909.5, 3.2]
+    ],
+    "bushes": [
+      ["bush", 1413.8, 3907.5, 1.2],
+      ["bush", 1417.8, 3929.5, 1.2],
+      ["bush", 1412.8, 3925.5, 1.2],
+      ["bush", 1419.8, 3916.5, 1.5]
+    ]
+  },
+  "replaces": [[1407.2, 3914.3]]
+}
