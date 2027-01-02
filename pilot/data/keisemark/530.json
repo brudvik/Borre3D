@@ -1,0 +1,107 @@
+{
+  "id": "KEISEMARK-530",
+  "title": "Hvitt hus ved Prestegata 2A",
+  "facts": [
+    "To etasjes hvitt hus med mørkt saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 17,0 x 10,0 m",
+    "Ved siden av sto et uthus eller en garasje",
+    "Huset er borte i dag"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002406: vegger, vinduer og farger"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [1554.8, 3641.7, 1.484, 17.0, 10.0, 5.6, 9.2],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#54464a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1.95, 1.05, 1.35],
+          ["T", 0.38, 1.95, 1.05, 1.35],
+          ["T", 0.62, 1.95, 1.05, 1.35],
+          ["T", 0.88, 1.95, 1.05, 1.35],
+          ["T", 0.12, 4.2, 1.05, 1.35],
+          ["T", 0.38, 4.2, 1.05, 1.35],
+          ["T", 0.62, 4.2, 1.05, 1.35],
+          ["T", 0.88, 4.2, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.1, 1.95, 1.05, 1.35],
+          ["T", 0.3, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.7, 1.95, 1.05, 1.35],
+          ["T", 0.9, 1.95, 1.05, 1.35],
+          ["T", 0.1, 4.2, 1.05, 1.35],
+          ["T", 0.3, 4.2, 1.05, 1.35],
+          ["T", 0.5, 4.2, 1.05, 1.35],
+          ["T", 0.7, 4.2, 1.05, 1.35],
+          ["T", 0.9, 4.2, 1.05, 1.35],
+          ["D", 0.6, 1.0, 0.95, 2.05]
+        ],
+        "g1": [],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.2, 1.05, 1.35],
+          ["T", 0.72, 4.2, 1.05, 1.35],
+          ["T", 0.28, 5.96, 0.95, 1.15],
+          ["T", 0.72, 5.96, 0.95, 1.15]
+        ]
+      }
+    },
+    {
+      "box": [1541.8, 3655.7, 1.449, 12.0, 6.0, 3.2, 5.8],
+      "shape": "gable",
+      "wall": "#b9803f",
+      "roof": "#6f4b43",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.05, 2.3, 2.0],
+          ["T", 0.75, 1.0, 0.9, 0.8]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 1547.1, 3647.0, 3.5],
+      ["appleInBloom", 1567.1, 3648.0, 3.6],
+      ["fruit", 1565.1, 3645.0, 3.1],
+      ["fruit", 1571.1, 3650.0, 3.6],
+      ["fruit", 1555.1, 3654.0, 4.6]
+    ],
+    "bushes": [
+      ["bush", 1574.1, 3648.0, 1.6],
+      ["bush", 1552.1, 3657.0, 1.1]
+    ]
+  }
+}
