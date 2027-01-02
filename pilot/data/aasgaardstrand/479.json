@@ -1,0 +1,107 @@
+{
+  "id": "AASGAARDSTRAND-479",
+  "title": "Rød hytte med oransje markiser",
+  "facts": [
+    "Liten, rød hytte på høy, grønn mur, med gul glassdør midt på og oransje markiser over vinduene på begge sider",
+    "Den lå på en liten, klippet plen mellom høye graner. Den er borte i dag, og et nyere hus står på tomta",
+    "Bak hytta sto et rødt anneks med lysegrønt tak, og nede på plenen en rød bod. Flaggstangen og de hvite hagemøblene er med på bildene fra 1963"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115452, 115467, 115468 og HTK-115458B",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plenen, og så mye av taket som granene ikke skjuler"
+  ],
+  "missing": [
+    "Hvem som eide den, og når den kom",
+    "Nøyaktig plass. Granene skjuler mye av taket på loddfotoet, og det kan være et par meter feil",
+    "Veggene mot vest og nord. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [160.8, -3300.8, 1.5, 6.4, 5.2, 3.8, 5.2],
+      "shape": "gable",
+      "wall": "#8e2f38",
+      "roof": "#5b5058",
+      "isOld": true,
+      "base": 34.4,
+      "parts": {
+        "plinth": 0.2,
+        "boarded": true,
+        "wallKind": 2,
+        "plainGables": true,
+        "lower": {
+          "to": 1.25,
+          "colour": "#3e5a50",
+          "kind": 2
+        },
+        "chimneys": [[0.2, -0.4, "zinc"]],
+        "annexes": [
+          {
+            "from": -0.7,
+            "to": 0.7,
+            "face": "l",
+            "out": 0.7,
+            "high": 1.2,
+            "low": 1.2,
+            "roof": "deck",
+            "parapet": "none",
+            "steps": true
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["G", 0.22, 2, 2.2, 1.1, "#eceae2"],
+          ["G", 0.78, 2, 2.2, 1.1, "#eceae2"],
+          ["X", 0.22, 2.75, 2.3, 0.7, "#d8693c"],
+          ["X", 0.78, 2.75, 2.3, 0.7, "#d8693c"],
+          ["D", 0.5, 1.25, 0.9, 2.1, "#c08a3c"]
+        ],
+        "g-1": [["F", 0.5, 2.1, 1, 1.1]],
+        "g1": [["F", 0.5, 2.1, 1, 1.1]],
+        "l-1": [["F", 0.5, 2.1, 1, 1.1]]
+      }
+    },
+    {
+      "box": [157.6, -3293.8, 1.5, 3.4, 3, 2.3, 3.3],
+      "shape": "gable",
+      "wall": "#8e2f38",
+      "roof": "#93a69c",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.2,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["F", 0.5, 1.1, 0.7, 0.8]],
+        "g1": [],
+        "g-1": [["D", 0.5, 0.2, 0.8, 1.9, "#eceae2"]],
+        "l-1": []
+      }
+    },
+    {
+      "box": [174.4, -3297.2, 1.5, 2.5, 2.2, 2.1, 2.3],
+      "shape": "flat",
+      "wall": "#9a2c34",
+      "roof": "#8a8d90",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.1,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["F", 0.5, 1.1, 1.2, 0.5, "#eceae2"]],
+        "g1": [],
+        "g-1": [["D", 0.5, 0.1, 0.8, 1.85, "#7a2730"]],
+        "l-1": []
+      }
+    }
+  ],
+  "garden": {
+    "flagpoles": [[169.3, -3308.1, 10]],
+    "benches": [[169.3, -3299.4, 1.5, 1.6, "white"]]
+  }
+}
