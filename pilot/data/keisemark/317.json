@@ -1,0 +1,74 @@
+{
+  "id": "KEISEMARK-317",
+  "title": "Leif Weldings gate 1, hus",
+  "facts": [
+    "Huset sees ovenfra i flyfotoet fra 1964, med mørkt saltak",
+    "Målt i flyfotoet fra 1964 er huset omtrent 11,0 x 9,0 m, og dagens laserhøyder gir et møne 7,0 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Leif Weldings gate 1",
+  "property": "129/134",
+  "buildings": [
+    {
+      "box": [1654.4, 3993.2, 0.832, 11.0, 9.0, 5.98, 7.0],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#54464a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.68,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.53, 1.05, 1.35],
+          ["T", 0.5, 1.53, 1.05, 1.35],
+          ["T", 0.83, 1.53, 1.05, 1.35],
+          ["T", 0.17, 4.18, 1.05, 1.35],
+          ["T", 0.5, 4.18, 1.05, 1.35],
+          ["T", 0.83, 4.18, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.53, 1.05, 1.35],
+          ["T", 0.5, 1.53, 1.05, 1.35],
+          ["T", 0.83, 1.53, 1.05, 1.35],
+          ["T", 0.17, 4.18, 1.05, 1.35],
+          ["T", 0.5, 4.18, 1.05, 1.35],
+          ["T", 0.83, 4.18, 1.05, 1.35],
+          ["D", 0.67, 0.58, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.53, 1.05, 1.35],
+          ["T", 0.72, 1.53, 1.05, 1.35],
+          ["T", 0.28, 4.18, 1.05, 1.35],
+          ["T", 0.72, 4.18, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.53, 1.05, 1.35],
+          ["T", 0.72, 1.53, 1.05, 1.35],
+          ["T", 0.28, 4.18, 1.05, 1.35],
+          ["T", 0.72, 4.18, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {},
+  "replaces": [
+    [1656.6, 3991.8],
+    [1666.4, 3987.7]
+  ]
+}
