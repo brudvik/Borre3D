@@ -1,0 +1,94 @@
+{
+  "id": "KEISEMARK-556",
+  "title": "Riecks gate 3, kremhvitt hus",
+  "facts": [
+    "To etasjes kremhvitt hus med brunt saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 9,8 x 8,5 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002395: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Hekken mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Riecks gate 3",
+  "property": "130/146",
+  "buildings": [
+    {
+      "box": [272.4, 4897.2, 0.297, 9.8, 8.5, 5.4, 9.4],
+      "shape": "gable",
+      "wall": "#e6dfc8",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.0, 1.05, 1.35],
+          ["T", 0.72, 4.0, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.0, 1.05, 1.35],
+          ["T", 0.72, 4.0, 1.05, 1.35],
+          ["D", 0.5, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.1, 1.05, 1.35],
+          ["T", 0.72, 4.1, 1.05, 1.35],
+          ["T", 0.5, 6.25, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.1, 1.05, 1.35],
+          ["T", 0.72, 4.1, 1.05, 1.35],
+          ["T", 0.28, 5.93, 0.95, 1.15],
+          ["T", 0.72, 5.93, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [256.3, 4883.5],
+          [264.0, 4875.6]
+        ],
+        1.1,
+        0.7
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 268.7, 4907.5, 4.0],
+      ["fruit", 262.7, 4905.5, 4.0],
+      ["appleInBloom", 282.7, 4883.5, 3.9],
+      ["fruit", 283.7, 4895.5, 3.6],
+      ["appleInBloom", 278.7, 4887.5, 3.5]
+    ],
+    "bushes": [
+      ["bush", 271.7, 4904.5, 1.2],
+      ["bush", 280.7, 4906.5, 1.7]
+    ]
+  }
+}
