@@ -131,9 +131,10 @@ function describe(record, parts, drawn) {
  * Builds the walls and the foundation.
  *
  * @param {Object} house - measurements and materials of the house
- * @param {string} [gableColour] - colour of the gable in the photo, when it is not like the other walls
+ * @param {{gableColour?: string, endColour?: string}} parts - colour of the gable in the photo, or of both, when it is
+ *   not like the other walls
  */
-function buildHouseWalls(house, gableColour) {
+function buildHouseWalls(house, { gableColour, endColour }) {
   const { build, length, width, isHipped, halfWidth, profile, wallMat, plinthMat, plinth } = house,
     { isOutbuilding, trim, gableSide } = house;
   for (const s of [-1, 1])
@@ -149,10 +150,14 @@ function buildHouseWalls(house, gableColour) {
     : house.halfHip
       ? cutProfile(house.halfHip, profile, house.overhang)
       : profile;
+  const endMat = (s) => {
+    const colour = endColour ?? (s == gableSide && gableColour);
+    return colour ? paint(colour, { kind: 1, side: 2 }) : wallMat;
+  };
   for (const s of [-1, 1]) {
     const X = (s * length) / 2;
     build.face(
-      s == gableSide && gableColour ? paint(gableColour, { kind: 1, side: 2 }) : wallMat,
+      endMat(s),
       [X, 0, -halfWidth],
       [X, 0, halfWidth],
       ...(s == house.openEnd ? profile : top).map(([z, Y]) => [X, Y, z]),
@@ -196,7 +201,7 @@ export function buildHouse(record, parts = PARTS[record.name] || {}, drawn = FAC
   const wings = parts.wings ?? (record.dormers || []),
     openings = (side) => openingsInEaves(house, { ...parts, wings }, side);
   if (house.cut) addCutWalls(house);
-  else buildHouseWalls(house, parts.gableColour);
+  else buildHouseWalls(house, parts);
   if (parts.flat) addFlatRoof(house, parts.flat);
   else if (house.cut && house.cut[3] != 2) addCutRoof(house);
   else if (house.knee) addBrokenRoof(house, openings);

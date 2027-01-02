@@ -12,23 +12,23 @@ get assumed windows. `trim` is the colour of the trim. Each feature is a list:
 
 The last three may be left out.
 
-| Code          | Feature                                                                                               |
-| ------------- | ----------------------------------------------------------------------------------------------------- |
-| `T`, `t`      | window with a mullion and a transom, large and small. All windows but `Y` take a colour for the frame |
-| `S`           | window with small panes at the top                                                                    |
-| `F`           | plain window with two panes                                                                           |
-| `G`           | wide window with three panes                                                                          |
-| `Y`           | window with shutters, in the colour given                                                             |
-| `N`           | tall window with a pointed arch                                                                       |
-| `K`, `k`      | cellar window, small window                                                                           |
-| `D`           | door, with steps and a canopy if it is low on the wall                                                |
-| `B`, `P`, `V` | closed porch, open porch, glazed porch                                                                |
-| `L`           | light double doors, as on a barn or a garage                                                          |
-| `G2`          | double doors in the door colour                                                                       |
-| `X`           | hatch or panel in the given colour                                                                    |
-| `O`           | dark opening                                                                                          |
-| `A`, `R`      | balcony with railing (the colour `iron`: dark, and without posts), balcony with a boarded front       |
-| `W`           | terrace with steps and a parasol                                                                      |
+| Code          | Feature                                                                                                                 |
+| ------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| `T`, `t`      | window with a mullion and a transom, large and small. All windows but `Y` take a colour for the frame                   |
+| `S`           | window with small panes at the top                                                                                      |
+| `F`           | plain window with two panes                                                                                             |
+| `G`           | wide window with three panes                                                                                            |
+| `Y`           | window with shutters, in the colour given                                                                               |
+| `N`           | tall window with a pointed arch                                                                                         |
+| `K`, `k`      | cellar window, small window                                                                                             |
+| `D`           | door, with steps and a canopy if it is low on the wall                                                                  |
+| `B`, `P`, `V` | closed porch, open porch, glazed porch                                                                                  |
+| `L`           | light double doors, as on a barn or a garage                                                                            |
+| `G2`          | double doors in the door colour                                                                                         |
+| `X`           | hatch or panel in the given colour                                                                                      |
+| `O`           | dark opening                                                                                                            |
+| `A`, `R`      | balcony with railing (`iron`: dark, no posts; `hung`: white, no posts), balcony with a boarded front (`#…`: its colour) |
+| `W`           | terrace with steps and a parasol                                                                                        |
 
 ## house-parts.json
 
@@ -58,7 +58,7 @@ opposite side).
 - `plainGables`: an old house without decorated gables
 - `belfry`: a bell turret on the ridge: metres from the middle, or `{at, spire}` with the height of a pointed spire
 - `finials`: the height of the spires on the gables of the house and its wings
-- `wallColour`, `gableColour`, `plinth` and `plinthColour` replace the ordinary colours and height
+- `wallColour`, `gableColour`, `endColour` (both gables), `plinth` and `plinthColour` replace the ordinary colours and height
 - `wallKind` and `roofKind`: the surface, as `kind` in `src/core/materials.js`: a roof of corrugated sheets is 1
 
 - `holes`: holes in the walls of a house with a cut corner, for a room that one can enter: for each wall, and for the

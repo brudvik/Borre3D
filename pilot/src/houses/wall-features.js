@@ -180,7 +180,7 @@ export function addFeature(house, face, side, [k, u, Y, W, H, f]) {
     part(W + 0.16, H + 0.08, 0.05, trim, 0, Y, 0.02);
     part(W, H, 0.05, paint('#17161a'), 0, Y, 0.035);
   } else if (k == 'A') {
-    // a balcony of iron hangs on the wall, without posts
+    // a balcony of iron hangs on the wall, without posts, and so does a white one that is `hung`
     const isIron = f == 'iron',
       rail = isIron ? paint('#3c3b3a') : trim;
     part(W, 0.14, H, stoneMat, 0, Y - 0.14, H / 2);
@@ -189,10 +189,12 @@ export function addFeature(house, face, side, [k, u, Y, W, H, f]) {
     part(W, 0.06, 0.06, rail, 0, Y + 0.9, H - 0.05);
     for (const q of [-1, 1]) {
       part(0.05, 0.06, H, rail, (q * W) / 2, Y + 0.9, H / 2);
-      if (!isIron) stand(0.1, 0.1, trim, q * (W / 2 - 0.1), Y - 0.1, H - 0.1);
+      if (!isIron && f != 'hung') stand(0.1, 0.1, trim, q * (W / 2 - 0.1), Y - 0.1, H - 0.1);
     }
   } else if (k == 'R') {
-    const m = f ? wallMat : paint('#7d2f31', { kind: 1, side: 2 });
+    // the front has a colour of its own, or that of the wall
+    const isColour = typeof f == 'string' && f[0] == '#',
+      m = f && !isColour ? wallMat : paint(isColour ? f : '#7d2f31', { kind: 1, side: 2 });
     part(W, 0.16, H, stoneMat, 0, Y - 0.16, H / 2);
     part(W, 0.95, 0.07, m, 0, Y, H - 0.04);
     for (const q of [-1, 1]) part(0.07, 0.95, H, m, q * (W / 2 - 0.035), Y, H / 2);
