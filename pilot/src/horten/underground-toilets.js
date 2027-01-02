@@ -5,10 +5,10 @@
  * The place, the roof and the two stairs are measured in the aerial photo of 18 May 1964.
  */
 import { paint } from '../core/materials.js';
-import { createRandom } from '../core/random.js';
 import { addFloor } from '../core/storeys.js';
 import { groundHeight } from '../core/terrain.js';
 import { startHouse } from './drawn-house.js';
+import { plantFlowerBed } from '../outdoors/flower-bed.js';
 import { buildToiletRooms, startToiletRooms } from './toilet-rooms.js';
 import {
   TOILET_CONCRETE,
@@ -110,38 +110,6 @@ function layStair({ build, box, length, width, eaves }, side) {
 }
 
 /**
- * Flowers in a bed: tulips and pansies between green leaves.
- *
- * @param {Object} build - from createBuilder
- * @param {number[]} bed - from and to along the front, the height of the soil, and the front and back edge
- * @param {number} seed - of the random numbers
- */
-function plantBed(build, [from, to, low, front, back], seed) {
-  const random = createRandom(seed);
-  const colours = ['#c23b32', '#e8dfc8', '#d9a93c', '#b75b8a', '#7d4f93'].map((colour) => paint(colour));
-  const leaves = ['#4c6a35', '#5c7d40'].map((colour) => paint(colour, { side: 2 }));
-  build.box(to - from, 0.14, back - front, paint('#4b3a2b'), (from + to) / 2, low - 0.12, (front + back) / 2);
-  const count = Math.round((to - from) * (back - front) * 70);
-  for (let i = 0; i < count; i++) {
-    const [X, Z] = [from + random() * (to - from), front + 0.04 + random() * (back - front - 0.08)];
-    const high = 0.09 + random() * 0.11;
-    const turn = random() * 3;
-    for (let k = 0; k < 4; k++) {
-      const [a, lean] = [turn + k * 1.6, 0.05 + random() * 0.04];
-      const [dx, dz] = [Math.cos(a), Math.sin(a)];
-      build.face(
-        leaves[k % 2],
-        [X - dz * 0.014, low, Z + dx * 0.014],
-        [X + dz * 0.014, low, Z - dx * 0.014],
-        [X + dx * lean, low + high * 0.85, Z + dz * lean],
-      );
-    }
-    const blossom = new THREE.ConeGeometry(0.026 + random() * 0.012, 0.05, 5).rotateX(Math.PI);
-    build.add(blossom, colours[Math.floor(random() * 5)], X, low + high, Z);
-  }
-}
-
-/**
  * Builds the toilets. Seen from the square: a sunken yard with a door to the left, a low block with two small windows
  * and flowers on top, and another sunken yard to the right.
  */
@@ -170,7 +138,7 @@ export function buildUndergroundToilets() {
     -deep,
     front - TOILET_OUT / 2,
   );
-  plantBed(
+  plantFlowerBed(
     build,
     [at(right - 0.12), at(left + 0.12), blockTop + 0.04, front - TOILET_OUT + 0.12, front - 0.05],
     47,
@@ -200,7 +168,7 @@ export function buildUndergroundToilets() {
         y + Math.sin(angle) * X - Math.cos(angle) * Z,
       );
     const soil = under(near - 0.1) - base + 0.09;
-    plantBed(build, [X - 0.53, X + 0.53, soil, near, far], 48 + i);
+    plantFlowerBed(build, [X - 0.53, X + 0.53, soil, near, far], 48 + i);
     build.box(1.06, 0.4, 0.07, TOILET_CONCRETE, X, soil - 0.37, near - 0.03);
   }
   // a rail along the edge of the roof, and a low one towards the street

@@ -5,11 +5,13 @@
     "Hotellet i Strandgata 9 åpnet 20. juni 1956. Det hadde 20 gjesterom, spisesal, salong og to selskapslokaler i kjelleren, der det var jazzklubb om vinteren",
     "Hovedinngangen er i Søndre Enggate. Navnet sto med lysende bokstaver både der og på fronten mot Strandgata",
     "Foran spisesalen lå en liten friluftsrestaurant med hvite møbler, og en trapp ned til flere bord. Hagen hadde plen, lav steinkant, fontene og fem flaggstenger",
-    "Baggerød begynte som hospits i Strandgata 1 i 1932, og hadde fortsatt det huset i 1964. Der nybygget kom, hadde det ligget eldre hoteller. Senere ble det Fagforeningenes Hus"
+    "Baggerød begynte som hospits i Strandgata 1 i 1932, og hadde fortsatt det huset i 1964. Der nybygget kom, hadde det ligget eldre hoteller. Senere ble det Fagforeningenes Hus",
+    "På et postkort fra 1960-årene vaier flagg fra mange land på stengene, og det står potter med blomster på muren rundt terrassen, roser foran den og hvite benker på plenen. At flaggene var oppe akkurat 18. mai, er antatt"
   ],
   "sources": [
     "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/09b6c5d0b2fa94ab481c8d31662d5709)",
     "Skråfoto fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri, https://www.nb.no/items/32de14efc54d0adec60b6232e666e077)",
+    "Postkort av hotellet i farger, Normanns Kunstforlag, 1960-årene. Brukt til sammenligning",
     "Gjengangeren 21. juni 1956, s. 2–3, med bilde av fronten (Nasjonalbiblioteket)",
     "Adressebok for Vestfold 1964/65 (Nasjonalbiblioteket)",
     "Loddrett flyfoto 18. mai 1964 (norgeibilder.no)",
@@ -19,7 +21,8 @@
   "missing": [
     "Hvor mange bord som var satt ut i mai 1964, og nøyaktig hvor de sto",
     "Hvordan fontenen så ut på nært hold",
-    "Baksiden"
+    "Baksiden",
+    "Hvilke flagg som hang hvor, ut over dem som vises på postkortet"
   ],
   "basis": "drawn",
   "buildings": [
@@ -78,11 +81,7 @@
               [1.95, 1.35, 1.1, [2.4, 4.9, 7.3]],
               [0.3, 0.6, 1, [4.9]]
             ],
-            "signs": [["BAGGERØD HOTELL", 0.65, 4.35, 3.65, 0.36, null, "#4a4f52", "plain"]],
-            "panels": [
-              [1.75, 3.05, 7.35, 8.15, "#dfddd3"],
-              [1.75, 3.05, 4.15, 4.95, "#dfddd3"]
-            ]
+            "signs": [["BAGGERØD HOTELL", 0.75, 4.3, 3.62, 0.34, "#c9d3de", "#2c4a74"]]
           },
           "g-1": {
             "frame": "#33424f",
@@ -118,11 +117,13 @@
   ],
   "garden": {
     "flagpoles": [
-      [1834.5, 3434.1, 6.5],
-      [1837.0, 3432.1, 6.5],
-      [1839.5, 3430.2, 6.5],
-      [1842.1, 3428.2, 6.5],
-      [1844.6, 3426.3, 6.5]
+      [1834.5, 3434.1, 7.5],
+      [1837.0, 3432.1, 7.5],
+      [1839.5, 3430.2, 7.5],
+      [1842.1, 3428.2, 7.5],
+      [1844.6, 3426.3, 7.5],
+      [1826.1, 3418.6, 7.5],
+      [1823.2, 3419.3, 6.7]
     ],
     "hedges": [
       [
@@ -130,8 +131,8 @@
           [1833.5, 3434.0],
           [1843.8, 3426.0]
         ],
-        0.9,
-        0.6
+        1.9,
+        1.2
       ]
     ],
     "clear": [

@@ -10,6 +10,7 @@ import { paint } from '../core/materials.js';
 import { groundHeight } from '../core/terrain.js';
 import { windowMaterial } from '../core/window-glass.js';
 import { drawingBoard } from '../houses/front-board.js';
+import { dressHotelGarden } from './baggerod-garden.js';
 import { startHouse } from './drawn-house.js';
 
 /** White garden furniture of wood. */
@@ -89,6 +90,7 @@ function buildHotelTerrace() {
   build.add(new THREE.CylinderGeometry(0.62, 0.66, 0.16, 18), foundationStone, X, low + 0.12, Z);
   build.add(new THREE.CylinderGeometry(0.14, 0.2, 0.5, 10), PALE_CONCRETE, X, low + 0.36, Z);
   build.add(new THREE.SphereGeometry(0.15, 10, 8), PALE_CONCRETE, X, low + 0.72, Z);
+  dressHotelGarden(house, rail, edge, (at, out) => lawnHeight(house, at, out));
   build.obstruct(13 - length / 2, width / 2 + edge / 2, 7.1, edge / 2 + 0.2);
 }
 

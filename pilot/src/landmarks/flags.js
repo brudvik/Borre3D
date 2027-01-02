@@ -47,8 +47,9 @@ export function flagMaterial() {
  * @param {number} y - metres north of the origin
  * @param {number} z - height above sea level in metres
  * @param {number} poleHeight - height of the pole in metres
+ * @param {THREE.Material} [cloth] - another flag than the Norwegian
  */
-export function addFlag(x, y, z, poleHeight) {
+export function addFlag(x, y, z, poleHeight, cloth = flagMaterial()) {
   const [N, M] = FLAG_GRID,
     L = flagLength(poleHeight),
     p = new Float32Array((N + 1) * (M + 1) * 3),
@@ -65,7 +66,7 @@ export function addFlag(x, y, z, poleHeight) {
       }
     }
   const g = buildGeometry(p, uvs, indices),
-    o = addMesh(g, flagMaterial()),
+    o = addMesh(g, cloth),
     at = g.attributes.position;
   o.frustumCulled = false;
   let way = phase;
