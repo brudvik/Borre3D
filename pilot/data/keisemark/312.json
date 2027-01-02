@@ -1,0 +1,41 @@
+{
+  "id": "KEISEMARK-312",
+  "title": "Uthus ved Kongeveien 20",
+  "facts": ["Uthus som sees ovenfra i flyfotoet fra 1964", "Det er omtrent 8,4 x 3,9 m"],
+  "sources": ["Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse og tak"],
+  "missing": ["Hvem som eide det, og hva det ble brukt til", "Vegger, dører, farger og høyder er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er antatt",
+  "buildings": [
+    {
+      "box": [207.4, 3734.3, -1.279, 8.4, 3.9, 3.2, 5.04],
+      "shape": "gable",
+      "wall": "#8c3a33",
+      "roof": "#8b8c88",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.05, 2.3, 2.0],
+          ["T", 0.75, 1.0, 0.9, 0.8]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {},
+  "replaces": [
+    [207.4, 3734.3],
+    [-31.9, 3751.2],
+    [74.5, 3720.9],
+    [-171.6, 3667.9],
+    [-84.2, 3610.0]
+  ]
+}
