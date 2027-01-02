@@ -1,0 +1,63 @@
+{
+  "id": "AASGAARDSTRAND-480",
+  "title": "Nytt, lavt hus bak funkisvillaen",
+  "from": "1963-07-20",
+  "facts": [
+    "Hvitt hus med bredt, lavt tak med grå papp og gule kanter. Kjelleren åpner seg mot øst, der tomta faller",
+    "I juli 1960 var bare grunnmuren støpt. Ved siden av lå stabler med planker. I 1963 sto huset ferdig",
+    "Huset står der fremdeles"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002654, 002667 og 002675: grunnmuren og plankene",
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115596",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plassen før huset kom",
+    "Kartverkets laserhøyder fra vår tid: mønet og veggene på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bygde det",
+    "Veggene mot vest og nord, og det meste av veggen mot øst, som er skjult av trær. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Ola Abrahamssons vei 1",
+  "property": "114/66",
+  "buildings": [
+    {
+      "box": [181.8, -3632.2, 1.4, 9.8, 11, 4.6, 6.5],
+      "shape": "gable",
+      "wall": "#e9e7de",
+      "roof": "#8f8d89",
+      "base": 32.4,
+      "parts": {
+        "roofKind": 5,
+        "plinth": 0.3,
+        "plinthColour": "#dcd9d0",
+        "wallKind": 5,
+        "chimneys": [[-1.8, 0.3, "white"]],
+        "gableColour": "#dcd3b8"
+      },
+      "walls": {
+        "g-1": [
+          ["F", 0.3, 2.9, 1.2, 1.1],
+          ["F", 0.68, 2.9, 1.2, 1.1]
+        ],
+        "l1": [
+          ["O", 0.13, 0.1, 2.4, 2],
+          ["F", 0.42, 2.9, 1.3, 1.2],
+          ["F", 0.72, 2.9, 1.3, 1.2],
+          ["K", 0.45, 1, 0.9, 0.5]
+        ],
+        "g1": [
+          ["F", 0.35, 2.9, 1.2, 1.1],
+          ["F", 0.7, 2.9, 1.2, 1.1]
+        ],
+        "l-1": [
+          ["F", 0.18, 2.9, 1.2, 1.1],
+          ["D", 0.45, 1.8, 1, 2.05, "#7a5a3c"],
+          ["F", 0.75, 2.9, 1.2, 1.1]
+        ]
+      }
+    }
+  ]
+}
