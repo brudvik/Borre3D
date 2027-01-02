@@ -1,0 +1,64 @@
+{
+  "id": "AASGAARDSTRAND-472",
+  "title": "Nytt, lavt hus ved Damgata",
+  "from": "1963-07-20",
+  "facts": [
+    "Langt, hvitt hus i en etasje med lavt, grått tak. Gavlen mot sør er gul øverst. Sommeren 1960 var det trær og gress her. I juli 1963 sto huset ferdig",
+    "Mellom huset og det røde huset ovenfor står en høy transformatormast",
+    "Huset står der fremdeles"
+  ],
+  "sources": [
+    "Skråfoto i farger fra Widerøe, 20. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 115446, 115465, 115466 og 115467",
+    "Loddrett flyfoto fra 1960 (©norgeibilder.no): plassen før huset kom",
+    "Kartverkets laserhøyder fra vår tid: mønet og veggene på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bygde det",
+    "Hvilket år det ble bygd. Det var mellom 1960 og 1963",
+    "Veggene mot vest og nord, og den søndre delen av østveggen, som er skjult av trær. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Damgata 29",
+  "property": "2/206",
+  "buildings": [
+    {
+      "box": [-47.9, -3226.7, 2.03, 16.6, 8.2, 2.9, 4.4],
+      "shape": "gable",
+      "wall": "#e9e7df",
+      "roof": "#7c7f86",
+      "base": 54.0,
+      "parts": {
+        "roofKind": 5,
+        "plinth": 0.8,
+        "plinthColour": "#bdb8ad",
+        "boarded": true,
+        "wallKind": 2,
+        "gableColour": "#c9a14a",
+        "chimneys": [[3.4, -0.7, "brick"]]
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.1, 1.1, 1.2, 1.2],
+          ["G", 0.34, 1.1, 1.9, 1.3],
+          ["F", 0.55, 1.1, 1.5, 1.3],
+          ["F", 0.71, 1, 0.8, 1.5],
+          ["F", 0.82, 1.1, 1.2, 1.3]
+        ],
+        "l-1": [
+          ["F", 0.12, 1.2, 1.1, 1.1],
+          ["F", 0.3, 1.2, 1.1, 1.1],
+          ["D", 0.48, 0.6, 1, 2.05, "#7a5a3c"],
+          ["F", 0.66, 1.5, 0.7, 0.7],
+          ["F", 0.86, 1.2, 1.1, 1.1]
+        ],
+        "g1": [["F", 0.5, 1.2, 1.1, 1.1]],
+        "g-1": [
+          ["G", 0.36, 1.1, 1.9, 1.3],
+          ["D", 0.75, 0.7, 0.95, 2.05, "#e4e1d8"]
+        ]
+      }
+    }
+  ]
+}
