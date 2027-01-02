@@ -1,0 +1,106 @@
+{
+  "id": "KEISEMARK-843",
+  "title": "Beige hus ved Øvre Keisemark 8",
+  "facts": [
+    "To etasjes beige hus med mørkt saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees ark",
+    "Målt i flyfotoet fra 1964 er huset omtrent 9,0 x 8,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002431: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [1018.8, 4234.1, 2.358, 9.0, 8.0, 4.6, 7.4],
+      "shape": "gable",
+      "wall": "#cfc4ae",
+      "roof": "#54464a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "wings": [
+          {
+            "from": -1.05,
+            "to": 1.95,
+            "out": 0.06,
+            "eave": 4.85,
+            "ridge": 6.45,
+            "shape": "gable",
+            "features": [["T", 0.5, 3.7, 0.95, 1.2]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.2, 1.05, 1.35],
+          ["T", 0.72, 3.2, 1.05, 1.35],
+          ["D", 0.5, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.7, 1.05, 1.35],
+          ["T", 0.72, 3.7, 1.05, 1.35],
+          ["T", 0.5, 4.99, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.5, 3.7, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1031.9, 4234.5],
+          [1028.2, 4237.8]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [1026.7, 4239.2],
+          [1017.8, 4247.2]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 1027.1, 4235.4, 4.2],
+      ["fruit", 1025.1, 4229.4, 4.4],
+      ["fruit", 1022.1, 4240.4, 3.5],
+      ["fruit", 1030.1, 4226.4, 4.4],
+      ["appleInBloom", 1036.1, 4225.4, 4.2]
+    ],
+    "bushes": [
+      ["bush", 1029.1, 4231.4, 1.5],
+      ["bush", 1032.1, 4229.4, 1.6]
+    ]
+  },
+  "replaces": [[1017.1, 4231.6]]
+}
