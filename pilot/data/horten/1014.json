@@ -1,0 +1,102 @@
+{
+  "id": "HORTEN-1014",
+  "title": "Grønligata 38, hus",
+  "facts": [
+    "Huset sees ovenfra i flyfotoet fra 1964, med lyst saltak",
+    "Målt i flyfotoet fra 1964 er huset omtrent 15,5 x 10,2 m, og dagens laserhøyder gir et møne 5,0 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Grønligata 38",
+  "property": "132/212",
+  "buildings": [
+    {
+      "box": [195.9, 3051.5, -0.293, 15.5, 10.2, 2.84, 4.99],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#b9b8b0",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "boarded": true,
+        "wallKind": 2,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -7.73,
+            "to": 4.27,
+            "out": 2.28,
+            "high": 1.62,
+            "low": 1.62,
+            "roof": "flat",
+            "features": [],
+            "back": true
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1.4, 1.05, 1.35],
+          ["T", 0.38, 1.4, 1.05, 1.35],
+          ["T", 0.62, 1.4, 1.05, 1.35],
+          ["T", 0.88, 1.4, 1.05, 1.35]
+        ],
+        "l-1": [["T", 0.88, 1.4, 1.05, 1.35]],
+        "g1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [181.1, 3066.7],
+          [194.4, 3068.5]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [195.9, 3068.7],
+          [206.3, 3070.0]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 201.2, 3060.8, 3.8],
+      ["broadleaf", 205.2, 3059.8, 4.2],
+      ["appleInBloom", 211.2, 3061.8, 4.4]
+    ],
+    "bushes": [
+      ["bush", 199.2, 3063.8, 1.6],
+      ["bush", 197.2, 3066.8, 1.4],
+      ["bush", 185.2, 3065.8, 1.2],
+      ["bush", 189.2, 3066.8, 1.4]
+    ]
+  },
+  "replaces": [[196.3, 3052.5]]
+}
