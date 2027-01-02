@@ -1,0 +1,89 @@
+{
+  "id": "KEISEMARK-156",
+  "title": "Billes gate 9A, hvitt hus",
+  "facts": [
+    "To etasjes hvitt hus med brunt saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 14,2 x 9,2 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002409: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Billes gate 9A",
+  "property": "130/40",
+  "buildings": [
+    {
+      "box": [583.1, 4689.2, -0.574, 14.2, 9.2, 4.4, 7.9],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [
+          [-4.3, 0, "brick"],
+          [4.3, 0, "brick"]
+        ],
+        "plinth": 1.1,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1.95, 1.05, 1.35],
+          ["T", 0.38, 1.95, 1.05, 1.35],
+          ["T", 0.62, 1.95, 1.05, 1.35],
+          ["T", 0.88, 1.95, 1.05, 1.35],
+          ["T", 0.12, 3.0, 1.05, 1.35],
+          ["T", 0.38, 3.0, 1.05, 1.35],
+          ["T", 0.62, 3.0, 1.05, 1.35],
+          ["T", 0.88, 3.0, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.3, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.7, 1.95, 1.05, 1.35],
+          ["D", 0.15, 1.0, 0.95, 2.05],
+          ["D", 0.85, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.17, 3.6, 1.05, 1.35],
+          ["T", 0.5, 3.6, 1.05, 1.35],
+          ["T", 0.83, 3.6, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.6, 1.05, 1.35],
+          ["T", 0.72, 3.6, 1.05, 1.35],
+          ["T", 0.28, 4.72, 0.95, 1.15],
+          ["T", 0.72, 4.72, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 573.4, 4695.5, 3.3],
+      ["appleInBloom", 591.4, 4702.5, 3.0],
+      ["appleInBloom", 599.4, 4683.5, 4.5]
+    ],
+    "bushes": [
+      ["bush", 595.4, 4679.5, 1.3],
+      ["bush", 582.4, 4708.5, 1.6],
+      ["bush", 576.4, 4698.5, 1.7],
+      ["bush", 598.4, 4693.5, 1.7]
+    ]
+  },
+  "replaces": [[583.2, 4688.8]]
+}
