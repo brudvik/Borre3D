@@ -1,0 +1,102 @@
+{
+  "id": "KEISEMARK-371",
+  "title": "Mellom Keisemark 8, hvitt hus",
+  "facts": [
+    "To etasjes hvitt hus med brunt saltak, slik fargefotoet fra juli 1960 viser",
+    "På fotoet sees ark og utbygg",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,5 x 9,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002414: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Mellom Keisemark 8",
+  "property": "129/259",
+  "buildings": [
+    {
+      "box": [1072.0, 4285.2, 2.382, 10.5, 9.0, 4.6, 7.6],
+      "shape": "gable",
+      "wall": "#dfe6dc",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "wings": [
+          {
+            "from": -0.75,
+            "to": 2.85,
+            "out": 0.06,
+            "eave": 4.85,
+            "ridge": 6.75,
+            "shape": "gable",
+            "features": [["T", 0.5, 3.7, 0.95, 1.2]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2,
+        "annexes": [
+          {
+            "face": "l",
+            "from": -5.27,
+            "to": -1.27,
+            "out": 2.53,
+            "high": 4.55,
+            "low": 4.25,
+            "roof": "lean",
+            "features": [["T", 0.5, 1.95, 1.1, 1.2]],
+            "back": true
+          }
+        ]
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.5, 3.2, 1.05, 1.35],
+          ["T", 0.83, 3.2, 1.05, 1.35],
+          ["D", 0.67, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 3.7, 1.05, 1.35],
+          ["T", 0.72, 3.7, 1.05, 1.35],
+          ["T", 0.28, 4.71, 0.95, 1.15],
+          ["T", 0.72, 4.71, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.5, 3.7, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1063.3, 4292.5, 4.4],
+      ["appleInBloom", 1080.3, 4280.5, 3.9],
+      ["appleInBloom", 1067.3, 4293.5, 4.2],
+      ["appleInBloom", 1080.3, 4272.5, 4.2],
+      ["fruit", 1082.3, 4289.5, 3.9],
+      ["fruit", 1085.3, 4286.5, 3.2],
+      ["fruit", 1077.3, 4277.5, 3.5]
+    ]
+  },
+  "replaces": [[1067.6, 4281.3]]
+}
