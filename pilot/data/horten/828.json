@@ -1,0 +1,107 @@
+{
+  "id": "HORTEN-828",
+  "title": "Dosent Brynildsens gate 8, lysegrått hus",
+  "facts": [
+    "To etasjes lysegrått hus med rødt saltak, slik fargefotoet fra 1960 viser",
+    "På fotoet sees balkong",
+    "Målt i flyfotoet fra 1964 er huset omtrent 11,0 x 9,5 m, og dagens laserhøyder gir et møne 9,0 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002575. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Dosent Brynildsens gate 8",
+  "property": "132/52",
+  "buildings": [
+    {
+      "box": [540.0, 3048.3, 1.585, 11.0, 9.5, 6.3, 8.97],
+      "shape": "gable",
+      "wall": "#a9aaa6",
+      "roof": "#9c4f42",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.1,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.55, 1.05, 1.35],
+          ["T", 0.72, 4.55, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.95, 1.05, 1.35],
+          ["T", 0.5, 1.95, 1.05, 1.35],
+          ["T", 0.83, 1.95, 1.05, 1.35],
+          ["T", 0.17, 4.55, 1.05, 1.35],
+          ["T", 0.5, 4.55, 1.05, 1.35],
+          ["T", 0.83, 4.55, 1.05, 1.35],
+          ["D", 0.67, 1.0, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.28, 4.55, 1.05, 1.35],
+          ["T", 0.72, 4.55, 1.05, 1.35],
+          ["T", 0.28, 6.27, 0.95, 1.15],
+          ["T", 0.72, 6.27, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.95, 1.05, 1.35],
+          ["T", 0.72, 1.95, 1.05, 1.35],
+          ["T", 0.72, 4.55, 1.05, 1.35],
+          ["A", 0.3, 3.75, 3.0, 1.0],
+          ["D", 0.24, 3.8, 0.85, 2.0],
+          ["T", 0.36, 4.6, 1.0, 1.2]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [530.3, 3058.6],
+          [530.5, 3051.6]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [530.5, 3049.6],
+          [530.8, 3037.6]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["fruit", 535.3, 3057.6, 4.0],
+      ["fruit", 547.3, 3056.6, 3.2],
+      ["appleInBloom", 545.3, 3059.6, 4.4],
+      ["appleInBloom", 541.3, 3060.6, 3.6],
+      ["fruit", 547.3, 3041.6, 3.7]
+    ],
+    "bushes": [
+      ["bush", 532.3, 3053.6, 1.1],
+      ["bush", 532.3, 3059.6, 1.4]
+    ]
+  },
+  "replaces": [[540.2, 3048.2]]
+}
