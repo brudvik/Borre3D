@@ -1,0 +1,38 @@
+{
+  "id": "KEISEMARK-594",
+  "title": "Uthus ved Skoggata 34",
+  "facts": ["Uthus, slik fargefotoet fra juli 1960 viser det", "Det er omtrent 7,0 x 5,0 m"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse og tak",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002425: vegger og farger"
+  ],
+  "missing": ["Hvem som eide det, og hva det ble brukt til", "Dører og høyder er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [292.3, 4703.7, 1.047, 7.0, 5.0, 2.86, 5.46],
+      "shape": "gable",
+      "wall": "#8a6b4c",
+      "roof": "#6f4b43",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.05, 2.3, 2.0],
+          ["T", 0.75, 1.0, 0.9, 0.8]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {},
+  "replaces": [[292.9, 4699.2]]
+}
