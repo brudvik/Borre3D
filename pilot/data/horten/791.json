@@ -1,0 +1,102 @@
+{
+  "id": "HORTEN-791",
+  "title": "Blix gate 8, hvitt hus",
+  "facts": [
+    "To etasjes hvitt hus med rødt saltak, slik fargefotoet fra 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 11,5 x 9,0 m, og dagens laserhøyder gir et møne 8,5 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002587. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Blix gate 8",
+  "property": "21/112",
+  "buildings": [
+    {
+      "box": [542.6, 2224.9, 2.234, 11.5, 9.0, 5.33, 8.47],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#9c4f42",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.58,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.43, 1.05, 1.35],
+          ["T", 0.5, 1.43, 1.05, 1.35],
+          ["T", 0.83, 1.43, 1.05, 1.35],
+          ["T", 0.17, 3.8, 1.05, 1.35],
+          ["T", 0.5, 3.8, 1.05, 1.35],
+          ["T", 0.83, 3.8, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.43, 1.05, 1.35],
+          ["T", 0.5, 1.43, 1.05, 1.35],
+          ["T", 0.83, 1.43, 1.05, 1.35],
+          ["T", 0.17, 3.8, 1.05, 1.35],
+          ["T", 0.5, 3.8, 1.05, 1.35],
+          ["T", 0.83, 3.8, 1.05, 1.35],
+          ["D", 0.67, 0.48, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.43, 1.05, 1.35],
+          ["T", 0.72, 1.43, 1.05, 1.35],
+          ["T", 0.28, 3.8, 1.05, 1.35],
+          ["T", 0.72, 3.8, 1.05, 1.35],
+          ["T", 0.28, 5.5, 0.95, 1.15],
+          ["T", 0.72, 5.5, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.5, 1.43, 1.05, 1.35],
+          ["T", 0.5, 3.8, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [544.1, 2239.5],
+          [552.2, 2228.7]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [553.1, 2227.5],
+          [556.7, 2222.7]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 535.9, 2233.2, 3.2],
+      ["fruit", 546.9, 2231.2, 4.0],
+      ["appleInBloom", 540.9, 2235.2, 3.1],
+      ["appleInBloom", 533.9, 2236.2, 3.1],
+      ["fruit", 544.9, 2234.2, 4.5],
+      ["fruit", 549.9, 2218.2, 3.8]
+    ],
+    "bushes": [["bush", 550.9, 2243.2, 1.3]]
+  },
+  "replaces": [[543.1, 2225.0]]
+}
