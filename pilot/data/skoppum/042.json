@@ -3,7 +3,7 @@
   "title": "Mørkt hus ved kryss mot Adalsveien",
   "facts": [
     "Mørkt trehus med gavlen mot nordøst, to vinduer oppe og inngang med tak nede",
-    "Et grunnarbeid av mur lå bak huset"
+    "Bak huset lå murene til et nytt hus i mai 1964. Det står et hus på samme sted i dag"
   ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no)",
@@ -38,9 +38,66 @@
           }
         ]
       },
-      "walls": { "g1": [["F", 0.3, 4.1, 1.2, 1.3], ["F", 0.7, 4.1, 1.2, 1.3], ["F", 0.72, 1.2, 1.3, 1.3]] }
+      "walls": {
+        "g1": [
+          ["F", 0.3, 4.1, 1.2, 1.3],
+          ["F", 0.7, 4.1, 1.2, 1.3],
+          ["F", 0.72, 1.2, 1.3, 1.3]
+        ]
+      }
     }
   ],
-  "garden": { "fences": [[[[-2788.9, 350], [-2783.9, 355], [-2778.9, 349.5]], "footing", 0.7]] },
-  "replaces": [[-2785.5, 354.8], [-2773.2, 342.7]]
+  "garden": {
+    "fences": [
+      [
+        [
+          [-2788.9, 350],
+          [-2783.9, 355],
+          [-2778.9, 349.5]
+        ],
+        "footing",
+        0.7
+      ],
+      [
+        [
+          [-2791, 348.8],
+          [-2784.8, 354.1],
+          [-2782.4, 351],
+          [-2789.6, 345.2],
+          [-2791, 348.8]
+        ],
+        "footing",
+        0.6
+      ],
+      [
+        [
+          [-2788.2, 348.4],
+          [-2785.6, 350]
+        ],
+        "footing",
+        0.6
+      ],
+      [
+        [
+          [-2785.2, 348.7],
+          [-2781.1, 345.1],
+          [-2779.5, 347.3]
+        ],
+        "footing",
+        0.6
+      ],
+      [
+        [
+          [-2781.1, 343.2],
+          [-2778.5, 345.7]
+        ],
+        "footing",
+        0.6
+      ]
+    ]
+  },
+  "replaces": [
+    [-2785.5, 354.8],
+    [-2773.2, 342.7]
+  ]
 }
