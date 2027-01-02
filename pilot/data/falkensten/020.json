@@ -14,7 +14,8 @@
   "missing": [
     "Hvem som bodde der i 1964",
     "Når huset ble bygd",
-    "Veggene som ikke sees på bildene. Vinduene der er antatt"
+    "Veggene som ikke sees på bildene. Vinduene der er antatt",
+    "Hvordan kjørebroen var bygd. Plassen og lengden er målt på flyfotoet, og høyden er antatt"
   ],
   "basis": "photo",
   "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
@@ -54,7 +55,7 @@
         ],
         "g1": [
           ["k", 0.5, 6.2, 0.8, 1, "#e6e2d6"],
-          ["L", 0.5, 0.1, 2.8, 2.9, "#5f554c"]
+          ["L", 0.45, 2.4, 3.2, 2.8, "#5f554c"]
         ],
         "g-1": [
           ["k", 0.5, 6.2, 0.8, 1, "#e6e2d6"],
@@ -253,6 +254,7 @@
       ["broadleaf", -3010, 6880, 12],
       ["broadleaf", -3018, 6872, 11],
       ["broadleaf", -3026, 6862, 12]
-    ]
+    ],
+    "barnRamps": [[[-2942, 6862], [-2947.6, 6847.9], 4, 61.65]]
   }
 }
