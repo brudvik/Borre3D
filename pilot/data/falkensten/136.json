@@ -1,0 +1,86 @@
+{
+  "id": "FALKENSTEN-136",
+  "title": "Rekkehuset ved Smieveien",
+  "facts": [
+    "Langt rekkehus med seks leiligheter og hver sin støpte trapp mot veien. Taket er lyst, og det sitter to piper på hver bolig",
+    "Hekken svinger i en bue rundt hjørnet i sør"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Hvem som bodde der i 1964", "Når huset ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Gamleveien 41C",
+  "property": "130/318",
+  "buildings": [
+    {
+      "box": [146, 5380.8, 1.412, 45, 12.4, 4.4, 7.4],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#c9c7bf",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [
+          [-18.5, 0, "brick"],
+          [-11, 0, "brick"],
+          [-3.6, 0, "brick"],
+          [3.8, 0, "brick"],
+          [11.2, 0, "brick"],
+          [18.6, 0, "brick"]
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.049999999999999996, 0.1, 1, 2.1, "#6b4a3a"],
+          ["F", 0.11333333333333334, 1, 1.8, 1.4],
+          ["F", 0.08333333333333333, 3.1, 1.2, 0.9],
+          ["D", 0.21666666666666667, 0.1, 1, 2.1, "#6b4a3a"],
+          ["F", 0.28, 1, 1.8, 1.4],
+          ["F", 0.25, 3.1, 1.2, 0.9],
+          ["D", 0.3833333333333333, 0.1, 1, 2.1, "#6b4a3a"],
+          ["F", 0.4466666666666667, 1, 1.8, 1.4],
+          ["F", 0.4166666666666667, 3.1, 1.2, 0.9],
+          ["D", 0.5499999999999999, 0.1, 1, 2.1, "#6b4a3a"],
+          ["F", 0.6133333333333334, 1, 1.8, 1.4],
+          ["F", 0.5833333333333334, 3.1, 1.2, 0.9],
+          ["D", 0.7166666666666667, 0.1, 1, 2.1, "#6b4a3a"],
+          ["F", 0.7799999999999999, 1, 1.8, 1.4],
+          ["F", 0.75, 3.1, 1.2, 0.9],
+          ["D", 0.8833333333333333, 0.1, 1, 2.1, "#6b4a3a"],
+          ["F", 0.9466666666666667, 1, 1.8, 1.4],
+          ["F", 0.9166666666666666, 3.1, 1.2, 0.9]
+        ],
+        "l-1": [
+          ["F", 0.049999999999999996, 1, 1.5, 1.3],
+          ["F", 0.12, 1, 1.2, 1.3],
+          ["F", 0.21666666666666667, 1, 1.5, 1.3],
+          ["F", 0.2866666666666667, 1, 1.2, 1.3],
+          ["F", 0.3833333333333333, 1, 1.5, 1.3],
+          ["F", 0.4533333333333333, 1, 1.2, 1.3],
+          ["F", 0.5499999999999999, 1, 1.5, 1.3],
+          ["F", 0.62, 1, 1.2, 1.3],
+          ["F", 0.7166666666666667, 1, 1.5, 1.3],
+          ["F", 0.7866666666666666, 1, 1.2, 1.3],
+          ["F", 0.8833333333333333, 1, 1.5, 1.3],
+          ["F", 0.9533333333333333, 1, 1.2, 1.3]
+        ],
+        "g1": [
+          ["F", 0.3, 1, 1.3, 1.3],
+          ["F", 0.7, 1, 1.3, 1.3],
+          ["F", 0.5, 4.4, 1.2, 1.1]
+        ],
+        "g-1": [
+          ["F", 0.3, 1, 1.3, 1.3],
+          ["F", 0.7, 1, 1.3, 1.3],
+          ["F", 0.5, 4.4, 1.2, 1.1]
+        ]
+      }
+    }
+  ]
+}
