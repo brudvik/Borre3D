@@ -1,0 +1,98 @@
+{
+  "id": "NYKIRKE-048",
+  "title": "Hvit villa med kvist og veranda",
+  "facts": [
+    "Hvit villa med kvist og mørke vinduer, rett overfor stasjonen. Gavlen mot sørøst har to høye vinduer. Et lite uthus lå nærmere veien"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 1936 (Nasjonalbiblioteket, falt i det fri), nr. 007654",
+    "Skråfoto fra Widerøe, 20. juni 1951 (Nasjonalbiblioteket, falt i det fri), nr. 032455",
+    "Skråfoto fra Widerøe, 3. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 141426",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når huset ble bygd",
+    "Veggene som ikke sees på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Kopstadveien 2",
+  "property": "100/97",
+  "buildings": [
+    {
+      "box": [-3944.8, 4929.2, 0.56, 12.6, 8.6, 4.0, 7.6],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#6b5750",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.6,
+        "chimneys": [
+          [-1.5, 0, "brick"],
+          [2.2, 0, "brick"]
+        ],
+        "wings": [
+          {
+            "from": -2.2,
+            "to": 2.2,
+            "out": 1.6,
+            "eave": 4.0,
+            "ridge": 7.2,
+            "features": [
+              ["D", 0.5, 0.5, 0.95, 2.05, "#5d4636"],
+              ["F", 0.5, 4.1, 1.2, 1.4]
+            ]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.2, 1.3, 1.05, 1.5],
+          ["F", 0.8, 1.3, 1.05, 1.5]
+        ],
+        "l-1": [
+          ["F", 0.2, 1.3, 1.05, 1.5],
+          ["F", 0.5, 1.3, 1.05, 1.5],
+          ["F", 0.8, 1.3, 1.05, 1.5]
+        ],
+        "g1": [
+          ["F", 0.3, 1.3, 1.05, 1.5],
+          ["F", 0.7, 1.3, 1.05, 1.5],
+          ["F", 0.35, 4.1, 1, 1.4],
+          ["F", 0.65, 4.1, 1, 1.4]
+        ],
+        "g-1": [
+          ["F", 0.3, 1.3, 1.05, 1.5],
+          ["F", 0.7, 1.3, 1.05, 1.5],
+          ["F", 0.5, 4.1, 1, 1.4]
+        ]
+      }
+    },
+    {
+      "box": [-3949.5, 4954.6, 0.67, 8, 5.6, 2.3, 4.0],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#a8a399",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.35, 0.05, 2.3, 2.1, "#8b8a84"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ]
+}
