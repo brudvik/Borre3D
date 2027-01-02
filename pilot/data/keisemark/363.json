@@ -1,0 +1,89 @@
+{
+  "id": "KEISEMARK-363",
+  "title": "Løkkegata 17, hus",
+  "facts": [
+    "Huset sees ovenfra i flyfotoet fra 1964, med middels mørkt saltak",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,0 x 9,0 m",
+    "Huset er borte i dag"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Høyden på huset. Den er anslått",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Løkkegata 17",
+  "property": "129/318",
+  "buildings": [
+    {
+      "box": [1478.3, 4127.7, -0.052, 10.0, 9.0, 3.05, 5.85],
+      "shape": "gable",
+      "wall": "#e6d79c",
+      "roof": "#a5594a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.4, 1.05, 1.35],
+          ["T", 0.5, 1.4, 1.05, 1.35],
+          ["T", 0.83, 1.4, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.4, 1.05, 1.35],
+          ["T", 0.5, 1.4, 1.05, 1.35],
+          ["T", 0.83, 1.4, 1.05, 1.35],
+          ["D", 0.67, 0.45, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35],
+          ["T", 0.28, 3.08, 0.95, 1.15],
+          ["T", 0.72, 3.08, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35],
+          ["T", 0.28, 3.08, 0.95, 1.15],
+          ["T", 0.72, 3.08, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1494.1, 4137.3],
+          [1494.5, 4126.8]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["fruit", 1486.6, 4128.0, 3.2],
+      ["appleInBloom", 1486.6, 4137.0, 4.3],
+      ["broadleaf", 1487.6, 4142.0, 5.3],
+      ["fruit", 1470.6, 4133.0, 3.3],
+      ["appleInBloom", 1486.6, 4120.0, 4.1]
+    ],
+    "bushes": [
+      ["bush", 1486.6, 4146.0, 1.5],
+      ["bush", 1486.6, 4116.0, 1.2]
+    ]
+  },
+  "replaces": [[1478.1, 4125.7]]
+}
