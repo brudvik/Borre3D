@@ -1,0 +1,65 @@
+{
+  "id": "HORTEN-720",
+  "title": "Hvitt uthus ved Arne Beckers gate 49",
+  "facts": [
+    "Hvitt uthus med rødt saltak, slik fargefotoet fra 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 11,0 x 5,3 m",
+    "Huset er borte i dag, eller bygd om så mye at høyden ikke stemmer lenger"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002563. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger"
+  ],
+  "missing": [
+    "Hvem som holdt til her",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Høyden på huset. Den er anslått",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [896.7, 2827.9, 0.935, 11.0, 5.3, 4.05, 7.25],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#9c4f42",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.02,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [],
+        "l-1": [
+          ["T", 0.17, 1.87, 1.05, 1.35],
+          ["T", 0.5, 1.87, 1.05, 1.35],
+          ["T", 0.83, 1.87, 1.05, 1.35],
+          ["D", 0.67, 0.92, 0.95, 2.05]
+        ],
+        "g1": [["T", 0.5, 1.87, 1.05, 1.35]],
+        "g-1": [
+          ["T", 0.5, 1.87, 1.05, 1.35],
+          ["T", 0.5, 4.52, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 893.0, 2832.2, 4.6],
+      ["fruit", 903.0, 2827.2, 3.1],
+      ["broadleaf", 901.0, 2835.2, 4.5],
+      ["fruit", 897.0, 2840.2, 3.9],
+      ["appleInBloom", 901.0, 2841.2, 3.3]
+    ],
+    "bushes": [["bush", 906.0, 2837.2, 1.6]]
+  },
+  "replaces": [
+    [896.7, 2827.9],
+    [906.1, 2824.4]
+  ]
+}
