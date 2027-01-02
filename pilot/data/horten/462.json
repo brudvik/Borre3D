@@ -1,7 +1,10 @@
 {
   "id": "HORTEN-462",
   "title": "Hanchegata 1B, hvitt hus i to etasjer",
-  "facts": ["To etasjes hvitt hus med brunt valmet tak, slik fargefotoet fra 1960 viser"],
+  "facts": [
+    "To etasjes hvitt hus med brunt valmet tak, slik fargefotoet fra 1960 viser",
+    "Frukttrærne i hagen er plassert etter fargefotoet, der mange av dem blomstrer"
+  ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
     "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002587. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
@@ -61,6 +64,15 @@
     "gone": [
       [605.5, 2057.5],
       [630.6, 2054.9]
+    ],
+    "trees": [
+      ["appleInBloom", 640.4, 2064.6, 4.0],
+      ["appleInBloom", 641.4, 2069.3, 4.5],
+      ["appleInBloom", 638.7, 2076.8, 4.5],
+      ["appleInBloom", 613.9, 2090.4, 4.5],
+      ["fruit", 616.8, 2085.3, 3.5],
+      ["fruit", 620.6, 2087.4, 3.5],
+      ["fruit", 618.9, 2069.2, 3.0]
     ]
   },
   "replaces": [[597.7, 2057.9]]
