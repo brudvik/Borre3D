@@ -5,38 +5,55 @@
     "Her bodde Torger Braathen, som drev et sagbruk på nordsiden av Bråtenbakken. Bakken ble kalt opp etter ham",
     "Saga brant ned en gang på 1920-tallet. Gnister fra et lokomotiv skal ha tent en haug med sagflis",
     "Braathen solgte huset 4. september 1928 til skipsfører Alfred Johnsen",
+    "Huset var rødt med hvite lister og et bratt, oransje tegltak ned til første etasje. Et bredt takopplett vendte mot øst",
     "Målt i flyfotoet er huset omtrent 13,0 x 9,0 m"
   ],
   "sources": [
     "Borreminne 2004 s. 91–92 (Øivind Beckmann, «Uoffisielle stedsnavn»), https://www.borreminne.com/article/274-uoffisielle-stednavn",
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
-    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002488: litt av taket",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002534. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
     "Kartverkets adresseregister: dagens adresse"
   ],
   "missing": [
     "Når huset ble bygd",
-    "Vegger, vinduer og høyder. Huset sees bare ovenfra, og resten er antatt etter nabohusene"
+    "Veggene mot nord og vest sees ikke på fargefotoet. Dører og vinduer der er antatt. Høyden er anslått"
   ],
   "basis": "photo",
-  "colours": "Det oransje taket sees så vidt på et fargefoto fra 1960. Veggfargen er antatt",
+  "colours": "Fargene er fra Widerøes fargefoto",
   "address": "Halvdan Svartes gate 12",
   "property": "126/329",
   "buildings": [
     {
-      "box": [1204.6, 2224.9, 1.335, 13, 9, 4.7, 8.2],
+      "box": [1204.6, 2224.9, 1.335, 13, 9, 3.5, 9.9],
       "shape": "gable",
-      "wall": "#e9e6db",
-      "roof": "#b9785a",
+      "wall": "#8c3436",
+      "roof": "#b5744a",
       "parts": {
         "plinth": 0.6,
-        "chimneys": [[0.8, -0.3, "brick"]],
-        "boarded": true
+        "chimneys": [[0.8, 0, "brick"]],
+        "boarded": true,
+        "wallKind": 2,
+        "plainGables": true,
+        "dormers": [
+          {
+            "at": 0.3,
+            "width": 9,
+            "sill": 4.2,
+            "eave": 5.75,
+            "ridge": 9.3,
+            "shape": "lean",
+            "features": [
+              ["T", 0.25, 4.45, 1.6, 1.1],
+              ["T", 0.72, 4.45, 1.6, 1.1]
+            ]
+          }
+        ]
       },
       "walls": {
         "l1": [
-          ["G", 0.24, 1.0, 2.2, 1.35],
-          ["F", 0.56, 1.15, 1.15, 1.2],
-          ["F", 0.84, 1.15, 1.15, 1.2]
+          ["T", 0.2, 1.3, 1.5, 1.35],
+          ["T", 0.55, 1.3, 1.5, 1.35],
+          ["T", 0.82, 1.3, 1.1, 1.35]
         ],
         "l-1": [
           ["F", 0.2, 1.15, 1.1, 1.2],
@@ -44,16 +61,20 @@
           ["F", 0.8, 1.15, 1.1, 1.2]
         ],
         "g1": [
-          ["F", 0.3, 1.15, 1.1, 1.2],
-          ["F", 0.72, 1.15, 1.1, 1.2],
-          ["F", 0.5, 3.1, 1.1, 1.1]
+          ["T", 0.3, 1.3, 1.35, 1.35],
+          ["T", 0.7, 1.3, 1.35, 1.35],
+          ["T", 0.36, 4.3, 1.1, 1.25],
+          ["T", 0.64, 4.3, 1.1, 1.25]
         ],
         "g-1": [
-          ["F", 0.3, 1.15, 1.1, 1.2],
-          ["F", 0.72, 1.15, 1.1, 1.2],
-          ["F", 0.5, 3.1, 1.1, 1.1]
+          ["T", 0.3, 1.3, 1.35, 1.35],
+          ["T", 0.7, 1.3, 1.35, 1.35],
+          ["T", 0.36, 4.3, 1.1, 1.25],
+          ["T", 0.64, 4.3, 1.1, 1.25],
+          ["T", 0.5, 7.2, 0.6, 0.6]
         ]
-      }
+      },
+      "isOld": true
     }
   ],
   "garden": {
