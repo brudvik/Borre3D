@@ -1,0 +1,113 @@
+{
+  "id": "KEISEMARK-033",
+  "title": "Strandpromenaden 50",
+  "facts": [
+    "Hvitt hus med lyst, nesten flatt tak, i en firkantet hage med gjerde mot stranda",
+    "Båtene til folk i strøket lå på land rett foran hagen"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Hvem som bodde der i 1964", "Når huset ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Strandpromenaden 50",
+  "property": "129/389",
+  "buildings": [
+    {
+      "box": [811.3, 4800.5, 1.5, 17, 9.6, 4.6, 6],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#c9c7bf",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-3, 0, "white"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.1, 1.2, 1.5, 1.2],
+          ["F", 0.3, 1.2, 1.5, 1.2],
+          ["F", 0.7, 1.2, 1.5, 1.2],
+          ["F", 0.9, 1.2, 1.5, 1.2],
+          ["D", 0.5, 0.4, 0.95, 2.05, "#5f6b62"]
+        ],
+        "l-1": [
+          ["F", 0.1, 1.2, 1.5, 1.2],
+          ["F", 0.5, 1.2, 1.5, 1.2],
+          ["F", 0.9, 1.2, 1.5, 1.2]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.5, 1.2],
+          ["F", 0.7, 1.2, 1.5, 1.2]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 1.5, 1.2],
+          ["F", 0.72, 1.2, 1.5, 1.2]
+        ]
+      }
+    },
+    {
+      "box": [808, 4806, 1.5, 7, 5, 2.4, 4.0],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.61, 0.05, 1, 2.05, "#8b8a84"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [815, 4811.5, -0.03, 9, 2.4, 2.4, 2.8],
+      "shape": "lean",
+      "wall": "#eceae2",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.33, 0.05, 1, 2.05, "#8b8a84"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [800.6, 4785],
+          [800.9, 4812.6],
+          [822, 4812.8],
+          [823.4, 4802],
+          [825, 4786]
+        ],
+        "pickets",
+        1
+      ]
+    ]
+  }
+}
