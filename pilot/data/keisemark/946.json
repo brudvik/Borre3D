@@ -1,0 +1,68 @@
+{
+  "id": "KEISEMARK-946",
+  "title": "Hans Gudes gate 4A, hvitt hus",
+  "facts": [
+    "To etasjes hvitt hus med oransje saltak, slik fargefotoet fra 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 9,4 x 8,4 m, og dagens laserhøyder gir et møne 8,7 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002408. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Hans Gudes gate 4A",
+  "property": "130/192",
+  "buildings": [
+    {
+      "box": [438.6, 5044.6, 0.86, 9.4, 8.4, 5.77, 8.65],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#b0664a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.58,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.28, 1.43, 1.05, 1.35],
+          ["T", 0.72, 1.43, 1.05, 1.35],
+          ["T", 0.28, 4.03, 1.05, 1.35],
+          ["T", 0.72, 4.03, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.28, 1.43, 1.05, 1.35],
+          ["T", 0.72, 1.43, 1.05, 1.35],
+          ["T", 0.28, 4.03, 1.05, 1.35],
+          ["T", 0.72, 4.03, 1.05, 1.35],
+          ["D", 0.5, 0.48, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.43, 1.05, 1.35],
+          ["T", 0.72, 1.43, 1.05, 1.35],
+          ["T", 0.28, 4.03, 1.05, 1.35],
+          ["T", 0.72, 4.03, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.43, 1.05, 1.35],
+          ["T", 0.72, 1.43, 1.05, 1.35],
+          ["T", 0.28, 4.03, 1.05, 1.35],
+          ["T", 0.72, 4.03, 1.05, 1.35],
+          ["T", 0.5, 6.2, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {},
+  "replaces": [[438.6, 5044.6]]
+}
