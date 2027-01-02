@@ -1,0 +1,60 @@
+{
+  "id": "NYKIRKE-022",
+  "title": "Hvit gavl med tre vinduer oppe",
+  "facts": [
+    "Hvitt hus i halvannen etasje. I gavlen mot sør er det to høye vinduer oppe med et lite over, og to nede"
+  ],
+  "sources": [
+    "Skråfoto fra Widerøe, 3. juli 1963 (Nasjonalbiblioteket, falt i det fri), nr. 141426",
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde der i 1964",
+    "Når huset ble bygd",
+    "Veggene som ikke sees på bildene. Vinduene der er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Myraveien 10B",
+  "property": "72/50",
+  "buildings": [
+    {
+      "box": [-3655.7, 4977.8, -1.17, 9.8, 8.8, 3.8, 7.3],
+      "shape": "gable",
+      "wall": "#eceae2",
+      "roof": "#a8a399",
+      "isOld": true,
+      "parts": {
+        "plinth": 0.5,
+        "chimneys": [[-0.1, 0, "white"]],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["F", 0.25, 1.2, 0.95, 1.25],
+          ["F", 0.75, 1.2, 0.95, 1.25],
+          ["D", 0.5, 0.4, 0.95, 2.05, "#7a3a34"]
+        ],
+        "l-1": [
+          ["F", 0.25, 1.2, 0.95, 1.25],
+          ["F", 0.75, 1.2, 0.95, 1.25]
+        ],
+        "g1": [
+          ["F", 0.3, 1.2, 1.1, 1.3],
+          ["F", 0.7, 1.2, 1.1, 1.3],
+          ["F", 0.36, 3.9, 0.8, 1.5],
+          ["F", 0.64, 3.9, 0.8, 1.5],
+          ["k", 0.5, 5.9, 0.6, 0.5]
+        ],
+        "g-1": [
+          ["F", 0.28, 1.2, 0.95, 1.25],
+          ["F", 0.72, 1.2, 0.95, 1.25],
+          ["F", 0.5, 3.9, 0.95, 1.25]
+        ]
+      }
+    }
+  ]
+}
