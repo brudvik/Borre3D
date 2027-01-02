@@ -109,9 +109,9 @@ The originals are the previews at Freesound, in `research/01_fritt_public-domain
   Kjærveien were traced in the photo "Nøtterøy - Tjøme 1960" at norgeibilder.no (project 4439), taken as screenshots
   of the map view at 0.33 and 0.66 m per pixel. The road followed today's line within a few metres, with no
   roundabout. North of Fjugstad, Raveien is the one in config/south.json, which goes first. The streets of the town
-  are those on OpenStreetMap that the photo shows; which ones was decided by looking. That Raveien, Kjærveien, the
-  coast road and Grev Wedels gate were asphalt and the rest gravel is assumed from Widerøe's colour photos of
-  19 July 1960 (002626, 002627).
+  are those on OpenStreetMap that the photo shows; which ones was decided by looking. The main road from
+  Kjær to Johan Wesmanns vei had setts, see SOURCES-GROUND.md. That Raveien and the coast road further south were
+  asphalt and the rest gravel is assumed from Widerøe's colour photos of 19 July 1960 (002626, 002627).
 - The houses towards Åsgårdstrand are today's footprints with a sharp edge along their outline in the photo of 1960,
   sharper than the same outline moved 3 m. Houses that are gone are missing, and some sheds in woods are wrongly kept.
 - The houses of Åsgårdstrand (`data/aasgaardstrand`): every roof in the town was measured in "Nøtterøy - Tjøme 1960" at

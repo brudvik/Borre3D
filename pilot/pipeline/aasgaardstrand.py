@@ -21,7 +21,7 @@ from .paths import DATA
 from .raster import blur
 from .retained_ground import hold_ground
 from .road_mask import tile_road_channels, write_road_mask
-from .roads import ASPHALT, GRAVEL, Road
+from .roads import ASPHALT, SETTS, Road
 from .terrain import surface_height
 from .terrain_lattice import Lattice
 from .terrain_seams import areas_beside, join_seams
@@ -36,10 +36,10 @@ NEAR_AREAS = [[-480, -480, 350, 230], [200, -700, 950, 340]]  # the village and 
 
 
 def _roads(config):
-    """The main roads, asphalt, and the streets of the town."""
-    roads = [Road(name, line, width, ASPHALT) for name, (line, width) in main_roads(config).items()]
-    return roads + [Road(name, line, width, ASPHALT if surface == "asphalt" else GRAVEL)
-                    for line, width, surface, name in config["streets"]]
+    """The main roads and the streets of the town. Kjærveien got setts in 1939, as the town did in 1934."""
+    roads = [Road(name, line, width, SETTS if name == "kjaerveien" else ASPHALT)
+             for name, (line, width) in main_roads(config).items()]
+    return roads + [Road(name, line, width, surface) for line, width, surface, name in config["streets"]]
 
 
 def _clear_roads(houses, roads):

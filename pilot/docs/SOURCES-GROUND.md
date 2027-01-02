@@ -106,3 +106,16 @@ The road from Kirkebakken to Horten is drawn with setts, which were laid around 
   road to the park came out between them, so its mouth is moved there.
 - **Assumed:** the side towards Borre behind the train, how far the fences went, the top of the pole, and which signal
   was for the road to the park.
+
+## The main road through Åsgårdstrand had setts in 1964
+
+Knut Nergaard tells it in «Da vi fikk brostein» (Broen, Aasgaardstrandiana 2006, pp. 35–37):
+
+- The town council voted for setts on 18 April 1934. The work began at the southern border, by Johan Wesmanns vei, in
+  May, and ended at Bedehuset in June. Until then every street in the town was gravel.
+- The road from Kjær to the town got setts in the autumn of 1939.
+- Strandveien got asphalt on top of the setts after 1975, and the rest was taken up in 1986.
+
+So the whole road from Raveien at Kjær to Johan Wesmanns vei is drawn with setts (`setts` in
+`pipeline/config/aasgaardstrand.json`). The other streets still had gravel or asphalt, as the photos of 1960 show. The
+pattern of the stones is taken from Horten.
