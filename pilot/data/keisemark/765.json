@@ -1,0 +1,52 @@
+{
+  "id": "KEISEMARK-765",
+  "title": "Uthus ved Wisbechs gate 15",
+  "facts": ["Uthus, slik fargefotoet fra juli 1960 viser det", "Det er omtrent 25,8 x 6,0 m"],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse og tak",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002452: vegger og farger"
+  ],
+  "missing": [
+    "Hvem som eide det, og hva det ble brukt til",
+    "Dører og høyder er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "buildings": [
+    {
+      "box": [1208.8, 3799.7, 2.193, 25.8, 6.0, 3.2, 5.8],
+      "shape": "gable",
+      "wall": "#a9aaa6",
+      "roof": "#8b8c88",
+      "isOutbuilding": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.15,
+        "boarded": true,
+        "wallKind": 1
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.3, 0.05, 2.3, 2.0],
+          ["T", 0.75, 1.0, 0.9, 0.8]
+        ],
+        "l-1": [],
+        "g1": [],
+        "g-1": []
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["broadleaf", 1224.1, 3804.0, 4.6],
+      ["fruit", 1222.1, 3807.0, 3.3],
+      ["broadleaf", 1224.1, 3791.0, 5.0],
+      ["appleInBloom", 1222.1, 3811.0, 3.9],
+      ["fruit", 1222.1, 3815.0, 3.7],
+      ["appleInBloom", 1219.1, 3788.0, 3.3]
+    ],
+    "bushes": [["bush", 1225.1, 3809.0, 1.4]]
+  },
+  "replaces": [[1207.0, 3795.0]]
+}
