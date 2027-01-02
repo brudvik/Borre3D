@@ -21,7 +21,7 @@ const FOLDERS = {
   'pilot/data/aasgaardstrand': ['AASGAARDSTRAND', [-1950, -4520, 1100, -2500]],
   'pilot/data/adal': ['ADAL', [-3400, -3100, -500, 200]],
   'pilot/data/bastoy': ['BASTOY', [2700, -2850, 4640, 1000]],
-  'pilot/data/borre': ['BORRE', [-3000, -2500, 2000, 4600]],
+  'pilot/data/borre': ['BORRE', [-3000, -2500, 2000, 5200]],
   'pilot/data/falkensten': ['FALKENSTEN', [-3400, 5000, 700, 7600]],
   'pilot/data/granly': ['GRANLY', [100, 1000, 800, 2100]],
   'pilot/data/horten': ['HORTEN', [100, 1600, 2600, 5200]],
@@ -29,7 +29,7 @@ const FOLDERS = {
   'pilot/data/karljohansvern': ['KARLJOHANSVERN', [1400, 4250, 2700, 5900]],
   'pilot/data/langgrunn': ['LANGGRUNN', [700, 400, 1500, 1400]],
   'pilot/data/moss': ['MOSS', [11000, 4000, 12500, 5500]],
-  'pilot/data/nykirke': ['NYKIRKE', [-5900, 2500, -1400, 7400]],
+  'pilot/data/nykirke': ['NYKIRKE', [-7500, 500, -1000, 9000]],
   'pilot/data/semb': ['SEMB', [-1200, 1300, 200, 2700]],
   'pilot/data/skoppum': ['SKOPPUM', [-3400, 0, -1100, 2700]],
 };

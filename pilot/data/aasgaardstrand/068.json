@@ -4,15 +4,17 @@
   "facts": [
     "Grendeskolen ved Kjærkrysset, i sveitserstil, trolig fra 1895–1900",
     "To etasjer med klasserom i begge, og vaktmesterbolig i første etasje. Skolen hadde ingen gymsal",
-    "Mellom 1951 og 1960 ble loftet hevet mot veien, og inngangen der fikk bislag"
+    "Mellom 1951 og 1960 ble loftet hevet mot veien. Et fotografi fra 1950-årene viser fire høye vinduer oppe og tre små nede, og et åpent inngangsbygg på stolper",
+    "Ved sørhjørnet vokste det høye, smale busker, og foran huset sto et gjerde på tynne stolper"
   ],
   "sources": [
     "Flyfoto av Widerøe 20. juni 1951, merket «Rå skole» (032480, 032481, BK-4047)",
     "Fargefoto fra fly av Widerøe 19. juli 1960 (002690)",
     "Loddrett flyfoto 1960 (norgeibilder.no)",
+    "Fotografi fra 1950-årene (Borreboka, Borre Historielag), gjengitt av «Horten før og nå»: veggen mot veien, inngangen, pipene og buskene",
     "Borreminne 2003 (borreminne.com)"
   ],
-  "missing": ["Når skolen ble lagt ned og revet", "Vinduene i første etasje mot veien står bak trær på bildet fra 1960"],
+  "missing": ["Når skolen ble lagt ned og revet"],
   "basis": "photo",
   "colours": "Lys gul med hvite karmer. Rødbrun tegl, nyere og mer oransje mot veien",
   "address": "Raveien 347",
@@ -29,18 +31,29 @@
         "plinth": 0.8,
         "plinthColour": "#8f8a80",
         "trim": "#efe9d6",
-        "raised": [{"from": -7.6, "to": 8.4, "eave": 6.7}],
+        "raised": [
+          {
+            "from": -7.6,
+            "to": 8.4,
+            "eave": 6.7
+          }
+        ],
         "annexes": [
           {
             "face": "l",
-            "from": -0.2,
-            "to": 3.6,
-            "out": 2.4,
-            "high": 3.7,
-            "low": 2.6,
-            "roof": "gable",
-            "wall": "#e6dcb4",
-            "features": [["D", 0.5, 0.1]]
+            "from": -0.4,
+            "to": 3.8,
+            "out": 2.3,
+            "high": 4.5,
+            "low": 3.1,
+            "roof": "lean",
+            "open": "posts",
+            "floor": 0.45,
+            "wall": "#efe9d6",
+            "roofColour": "#8f8c84",
+            "sheet": true,
+            "rail": 0.85,
+            "stairs": 0
           }
         ],
         "wings": [
@@ -51,7 +64,10 @@
             "eave": 6.6,
             "ridge": 8.9,
             "back": true,
-            "features": [["T", 0.45, 4.4, 1.3, 1.6], ["G", 0.4, 1.9, 1.4, 1.1]]
+            "features": [
+              ["T", 0.45, 4.4, 1.3, 1.6],
+              ["G", 0.4, 1.9, 1.4, 1.1]
+            ]
           }
         ],
         "dormers": [
@@ -66,18 +82,28 @@
             "features": [["F", 0.5, 4.7, 1, 1.1]]
           }
         ],
-        "chimneys": [[1.9, 0, "brick"], [-0.9, 0, "brick"]]
+        "chimneys": [
+          [1.9, 0, "brick"],
+          [-0.9, 0, "brick"]
+        ]
       },
       "walls": {
         "l1": [
-          ["T", 0.12, 1.6, 1.1, 1.8],
-          ["T", 0.3, 1.6, 1.1, 1.8],
-          ["T", 0.18, 4.6, 1, 1.5],
-          ["T", 0.36, 4.6, 1, 1.5],
-          ["T", 0.62, 4.6, 1, 1.5],
-          ["T", 0.86, 4.6, 1, 1.5]
+          ["S", 0.155, 4.6, 1.4, 1.75],
+          ["S", 0.295, 4.6, 1.4, 1.75],
+          ["S", 0.56, 4.55, 1.4, 1.7],
+          ["S", 0.853, 4.5, 1.3, 1.6],
+          ["F", 0.333, 1.5, 1.2, 1.05],
+          ["F", 0.79, 1.45, 1.1, 0.95],
+          ["F", 0.907, 1.45, 1.1, 0.95],
+          ["D", 0.6, 0.5, 1.1, 2.1]
         ],
-        "l-1": [["G", 0.13, 1.2, 1.7, 1.9], ["T", 0.69, 1.7, 1.4, 1.8], ["T", 0.9, 1.7, 1.4, 1.8], ["D", 0.6, 0.5]],
+        "l-1": [
+          ["G", 0.13, 1.2, 1.7, 1.9],
+          ["T", 0.69, 1.7, 1.4, 1.8],
+          ["T", 0.9, 1.7, 1.4, 1.8],
+          ["D", 0.6, 0.5]
+        ],
         "g-1": [
           ["S", 0.27, 1.7, 2.1, 2],
           ["S", 0.6, 1.7, 2.1, 2],
@@ -156,14 +182,60 @@
       "roof": "#81807c",
       "isOutbuilding": true,
       "base": 83.1,
-      "parts": { "plinth": 0.1 },
-      "walls": { "l1": [["D", 0.3, 0.05]] }
+      "parts": {
+        "plinth": 0.1
+      },
+      "walls": {
+        "l1": [["D", 0.3, 0.05]]
+      }
     }
   ],
   "garden": {
-    "fences": [[[[-1389, -3118], [-1389.3, -3131]], "rail", 1]],
-    "hedges": [[[[-1386.2, -3164.5], [-1402, -3165.5], [-1415, -3164]], 1.6, 1.4]],
+    "fences": [
+      [
+        [
+          [-1389, -3118],
+          [-1389.3, -3131]
+        ],
+        "rail",
+        1
+      ],
+      [
+        [
+          [-1386.9, -3146.5],
+          [-1386.9, -3149.3]
+        ],
+        "wire",
+        1
+      ],
+      [
+        [
+          [-1386.5, -3154],
+          [-1385.2, -3164.5]
+        ],
+        "wire",
+        1
+      ]
+    ],
+    "hedges": [
+      [
+        [
+          [-1386.2, -3164.5],
+          [-1402, -3165.5],
+          [-1415, -3164]
+        ],
+        1.6,
+        1.4
+      ]
+    ],
     "flagpoles": [[-1396.7, -3130.8, 10]],
-    "trees": [["broadleaf", -1388.8, -3141.5, 10], ["broadleaf", -1417, -3155.5, 7], ["broadleaf", -1409, -3160.5, 6]]
+    "trees": [
+      ["broadleaf", -1388.8, -3141.5, 10],
+      ["broadleaf", -1417, -3155.5, 7],
+      ["broadleaf", -1409, -3160.5, 6],
+      ["bush", -1388.4, -3163.6, 3.4],
+      ["bush", -1388.2, -3161.2, 3.2],
+      ["bush", -1388.3000000000002, -3158.9, 3.5]
+    ]
   }
 }

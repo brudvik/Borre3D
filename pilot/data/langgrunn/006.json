@@ -5,21 +5,20 @@
     "Ett av tre like, hvite hus langs sideveien på Langgrunn. De sto her allerede i 1947",
     "Tyskerne bygde de fire like husene som boliger for våpeninspektører ved artilleriarsenalet MAZA. Dette er nr. 52 på kartet deres",
     "Marinen hadde området før staten laget sjøguttskole her i 1963",
-    "I 1966 var dette huset lysegrått, mens de to andre var hvite"
+    "I 1966 var dette huset lysegrått, mens de to andre var hvite",
+    "I 1947 hadde huset to piper. På et nyere fotografi fra Marinens tid er bare den i øst igjen"
   ],
   "sources": [
     "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, takform, skygger og vei",
     "Skråfoto fra Widerøe, 1947 (Nasjonalbiblioteket, falt i det fri): vinduene mot veien, trappa på baksiden og pipene",
     "Skråfoto i farger fra Widerøe, juli 1966, nr. 166215 og 166216 (Nasjonalbiblioteket, falt i det fri): gavlene mot fjorden og fargene",
     "Laserskanning (© Kartverket): bakken",
-    "Borreminne 2005, s. 37–42: Egil Bexrud, «MAZA», med tysk kart over anlegget og nøkkel til det (borreminne.com/article/287)"
+    "Borreminne 2005, s. 37–42: Egil Bexrud, «MAZA», med tysk kart over anlegget og nøkkel til det (borreminne.com/article/287)",
+    "Fotografi fra tida som Marinens artilleriinspeksjon, uten år (Marinemuseet), gjengitt av «Horten før og nå»: vestgavlen, panelet og pipa"
   ],
-  "missing": [
-    "Hva huset ble brukt til. Det kan ha vært bolig for lærerne",
-    "Vestgavlen er antatt lik østgavlen"
-  ],
+  "missing": ["Hva huset ble brukt til. Det kan ha vært bolig for lærerne"],
   "basis": "photo",
-  "colours": "Hvite vegger med rødbrunt tegltak og grågrønne vindusrammer, etter bildene fra 1966",
+  "colours": "Hvite vegger med rødbrunt tegltak og grågrønne vindusrammer, etter bildene fra 1966. Veggene har stående bord",
   "buildings": [
     {
       "box": [1058.2, 1062.4, 0, 16.4, 9.7, 3.1, 5.9],
@@ -27,12 +26,10 @@
       "wall": "#ecebe4",
       "roof": "#7a5148",
       "parts": {
-        "chimneys": [
-          [-2.4, -0.7, "brick"],
-          [4.6, -0.5, "brick"]
-        ],
+        "chimneys": [[4.6, -0.5, "brick"]],
         "plinth": 0.5,
-        "plinthColour": "#dedad0"
+        "plinthColour": "#dedad0",
+        "boarded": true
       },
       "walls": {
         "l1": [
@@ -51,9 +48,9 @@
           ["K", 0.74, -0.6, 0.85, 0.35]
         ],
         "g-1": [
-          ["T", 0.26, 1.35, 1.05, 1.25],
-          ["T", 0.74, 1.35, 1.05, 1.25],
-          ["t", 0.5, 3.9, 0.9, 0.95]
+          ["T", 0.34, 1.35, 0.95, 1.25],
+          ["T", 0.7, 1.35, 0.95, 1.25],
+          ["t", 0.56, 3.9, 0.85, 1]
         ],
         "l-1": [
           ["D", 0.52, 0.55, 0.95, 2.05, "#4f5a55"],
@@ -61,7 +58,8 @@
           ["F", 0.36, 1.35, 0.95, 1.2],
           ["F", 0.72, 1.35, 0.95, 1.2],
           ["F", 0.88, 1.35, 0.95, 1.2]
-        ]
+        ],
+        "trim": "#6a756d"
       }
     }
   ],

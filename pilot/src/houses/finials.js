@@ -1,5 +1,5 @@
 /**
- * @file The spires on the tops of the gables of old houses in the Swiss style.
+ * @file The spires on the tops of the gables of old houses in the Swiss style, and the open woodwork below them.
  */
 import { FRONT_OVERHANG } from './wings.js';
 
@@ -32,5 +32,40 @@ export function addFinials(house, wings, height) {
       build.add(new THREE.CylinderGeometry(above, below, high, 8), boards, x, foot + high / 2, z);
       foot += high;
     }
+  }
+}
+
+/** One gable: a place from metres to the side and up, half the width, the heights of ridge and eaves, the turn. */
+const GABLE_STRUTS = [
+  [-0.68, 0.24],
+  [-0.24, 0.68],
+  [-0.4, 0.4],
+];
+
+/**
+ * Sets open woodwork in the gables, just inside the bargeboards: two struts that cross below the ridge, and a tie.
+ *
+ * @param {Object} house - measurements and materials of the house
+ * @param {Array} wings - from house-parts.json
+ */
+export function addGableWoodwork(house, wings) {
+  const { build, length, halfWidth, eaves, ridge, overhang, photoSide, boards } = house;
+  /** One gable: a place from how far to the side and how high, half the width, and the heights of ridge and eaves. */
+  const fill = (place, half, top, low, turn) => {
+    for (const [a, b] of GABLE_STRUTS) {
+      const [from, to] = [a, b].map((share) => [share * half, top - 0.12 - Math.abs(share) * (top - low)]);
+      const [across, up] = [to[0] - from[0], to[1] - from[1]];
+      const strut = new THREE.BoxGeometry(Math.hypot(across, up), 0.11, 0.06);
+      strut.rotateZ(Math.atan2(up, across)).rotateY(turn);
+      build.add(strut, boards, ...place((from[0] + to[0]) / 2, (from[1] + to[1]) / 2));
+    }
+  };
+  const out = length / 2 + overhang - 0.06;
+  for (const end of [-1, 1]) fill((side, Y) => [end * out, Y, -side], halfWidth, ridge, eaves, Math.PI / 2);
+  for (const wing of wings.filter(({ shape }) => shape != 'hip')) {
+    const side = wing.back ? -photoSide : photoSide;
+    const Z = side * (halfWidth + (wing.out ?? 0) + FRONT_OVERHANG - 0.06);
+    const middle = (side * (wing.from + wing.to)) / 2;
+    fill((across, Y) => [middle + across, Y, Z], (wing.to - wing.from) / 2, wing.ridge, wing.eave, 0);
   }
 }
