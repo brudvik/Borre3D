@@ -1,0 +1,79 @@
+{
+  "id": "FALKENSTEN-125",
+  "title": "Skurene ved Gamleveien",
+  "facts": [
+    "Et skur med mørkt tak og to mindre boder på oversiden av Gamleveien, like ved idrettsplassen på Kjølhalen"
+  ],
+  "sources": [
+    "Loddrett flyfoto fra 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": ["Hva det ble brukt til", "Når huset ble bygd", "Vegger, vinduer og farger. De er antatt"],
+  "basis": "photo",
+  "colours": "Fargene er antatt ut fra svart-hvite bilder. De er ikke kjent",
+  "address": "Kjølhalstien 1",
+  "property": "130/373",
+  "buildings": [
+    {
+      "box": [93, 5613, 1.35, 9, 6.4, 2.6, 3.8],
+      "shape": "gable",
+      "wall": "#7b3a36",
+      "roof": "#a39888",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [
+          ["D", 0.61, 0.05, 1, 2.05, "#6c2b2e"],
+          ["k", 0.85, 1, 0.7, 0.6, "#e6e2d6"]
+        ],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [100, 5606.5, -0.3, 5, 3.4, 2.1, 2.8],
+      "shape": "gable",
+      "wall": "#857a6c",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["D", 0.65, 0.05, 1, 2.05, "#5f554c"]],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    },
+    {
+      "box": [102, 5618.5, 0.3, 4, 3.4, 2.1, 2.8],
+      "shape": "gable",
+      "wall": "#857a6c",
+      "roof": "#c9c7bf",
+      "isOutbuilding": true,
+      "isOld": true,
+      "parts": {
+        "plinth": 0.15,
+        "boarded": true,
+        "chimneys": []
+      },
+      "walls": {
+        "l1": [["D", 0.53, 0.05, 1, 2.05, "#5f554c"]],
+        "l-1": [],
+        "g1": [["k", 0.5, 1.1, 0.7, 0.6, "#e6e2d6"]],
+        "g-1": []
+      }
+    }
+  ]
+}
