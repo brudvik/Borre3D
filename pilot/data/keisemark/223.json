@@ -1,0 +1,95 @@
+{
+  "id": "KEISEMARK-223",
+  "title": "Geddes gate 4, hvitt hus",
+  "facts": [
+    "To etasjes hvitt hus med brunt halvvalmet tak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 10,0 x 9,0 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002396: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sørvest og sørøst sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Hekken mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Geddes gate 4",
+  "property": "130/25",
+  "buildings": [
+    {
+      "box": [586.0, 4814.5, 1.092, 10.0, 9.0, 4.0, 8.0],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.0,
+        "halfHip": 0.4,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.17, 1.85, 1.05, 1.35],
+          ["T", 0.83, 1.85, 1.05, 1.35],
+          ["T", 0.17, 2.6, 1.05, 1.35],
+          ["T", 0.83, 2.6, 1.05, 1.35],
+          ["D", 0.5, 0.9, 0.95, 2.05]
+        ],
+        "l-1": [],
+        "g1": [
+          ["T", 0.28, 1.85, 1.05, 1.35],
+          ["T", 0.72, 1.85, 1.05, 1.35],
+          ["T", 0.5, 3.35, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.85, 1.05, 1.35],
+          ["T", 0.72, 1.85, 1.05, 1.35],
+          ["T", 0.28, 3.35, 1.05, 1.35],
+          ["T", 0.72, 3.35, 1.05, 1.35],
+          ["T", 0.28, 4.53, 0.95, 1.15],
+          ["T", 0.72, 4.53, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "hedges": [
+      [
+        [
+          [571.7, 4809.1],
+          [576.6, 4806.5]
+        ],
+        1.1,
+        0.7
+      ],
+      [
+        [
+          [578.3, 4805.6],
+          [587.1, 4800.8]
+        ],
+        1.1,
+        0.7
+      ]
+    ],
+    "trees": [
+      ["broadleaf", 580.3, 4821.8, 5.8],
+      ["appleInBloom", 595.3, 4810.8, 3.1],
+      ["fruit", 591.3, 4806.8, 4.5],
+      ["appleInBloom", 596.3, 4814.8, 3.9],
+      ["fruit", 591.3, 4828.8, 3.7],
+      ["fruit", 585.3, 4826.8, 3.2],
+      ["fruit", 599.3, 4824.8, 4.0]
+    ]
+  },
+  "replaces": [[586.6, 4814.4]]
+}
