@@ -1,0 +1,90 @@
+{
+  "id": "HORTEN-754",
+  "title": "Baggerødgata 20, hus",
+  "facts": [
+    "Huset sees ovenfra i flyfotoet fra 1964, med mørkt saltak",
+    "Målt i flyfotoet fra 1964 er huset omtrent 16,0 x 8,5 m, og dagens laserhøyder gir et møne 4,7 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "address": "Baggerødgata 20",
+  "property": "128/505",
+  "buildings": [
+    {
+      "box": [994.7, 3345.8, -0.714, 16.0, 8.5, 2.95, 4.71],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 0.55,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 1.4, 1.05, 1.35],
+          ["T", 0.38, 1.4, 1.05, 1.35],
+          ["T", 0.62, 1.4, 1.05, 1.35],
+          ["T", 0.88, 1.4, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.12, 1.4, 1.05, 1.35],
+          ["T", 0.38, 1.4, 1.05, 1.35],
+          ["T", 0.62, 1.4, 1.05, 1.35],
+          ["T", 0.88, 1.4, 1.05, 1.35],
+          ["D", 0.5, 0.45, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.4, 1.05, 1.35],
+          ["T", 0.72, 1.4, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1007.9, 3345.7],
+          [1003.3, 3339.2]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [1002.1, 3337.5],
+          [996.1, 3328.9]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["fruit", 1004.0, 3349.1, 4.3],
+      ["broadleaf", 986.0, 3352.1, 4.2],
+      ["fruit", 996.0, 3354.1, 4.1]
+    ],
+    "bushes": [["bush", 981.0, 3360.1, 1.5]]
+  },
+  "replaces": [[993.3, 3344.3]]
+}
