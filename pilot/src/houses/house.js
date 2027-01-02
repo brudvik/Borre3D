@@ -91,6 +91,7 @@ function describe(record, parts, drawn) {
     isLean, // one slope, highest at the wall l1
     halfHip: parts.halfHip,
     cut: parts.cut,
+    openEnd: parts.openEnd, // the end of a hipped house that has a gable
     holes: parts.holes,
     isOutbuilding,
     // nobody has curtains and potted plants in a barn or a factory
@@ -153,7 +154,7 @@ function buildHouseWalls(house, gableColour) {
       s == gableSide && gableColour ? paint(gableColour, { kind: 1, side: 2 }) : wallMat,
       [X, 0, -halfWidth],
       [X, 0, halfWidth],
-      ...top.map(([z, Y]) => [X, Y, z]),
+      ...(s == house.openEnd ? profile : top).map(([z, Y]) => [X, Y, z]),
     );
   }
   build.box(length + 0.1, house.deep + plinth, width + 0.1, plinthMat, 0, -house.deep, 0);

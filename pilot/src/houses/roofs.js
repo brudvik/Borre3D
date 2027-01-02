@@ -27,35 +27,38 @@ function addDownpipe({ build, halfWidth, overhang, gutterMat, deep = 0 }, x, sid
 }
 
 /**
- * Hipped roof with eaves and gutters.
+ * Hipped roof with eaves and gutters. An `openEnd` has a gable of stone that the roof ends against.
  *
  * @param {Object} house - measurements and materials of the building
  */
 export function addHippedRoof(house) {
   const { length, width, overhang, halfWidth, eaves, slope, build, roofMat, ridge, trim, gutterMat } = house;
-  const { boards = trim } = house;
-  const r = Math.max(0.4, (length - width) / 2),
-    roofX = length / 2 + overhang,
-    roofZ = halfWidth + overhang,
-    y0 = eaves - overhang * slope * 0.6 + 0.06;
+  const { boards = trim, openEnd } = house;
+  const roofZ = halfWidth + overhang;
+  const y0 = eaves - overhang * slope * 0.6 + 0.06;
+  // how far the eaves and the ridge reach towards each end
+  const edge = (q) => q * (length / 2 + (openEnd == q ? -0.02 : overhang));
+  const tip = (q) => q * (openEnd == q ? length / 2 - 0.02 : Math.max(0.4, (length - width) / 2));
+  const [long, middle] = [edge(1) - edge(-1), (edge(1) + edge(-1)) / 2];
   for (const q of [-1, 1]) {
     build.face(
       roofMat,
-      [-roofX, y0, q * roofZ],
-      [roofX, y0, q * roofZ],
-      [r, ridge + 0.1, 0],
-      [-r, ridge + 0.1, 0],
+      [edge(-1), y0, q * roofZ],
+      [edge(1), y0, q * roofZ],
+      [tip(1), ridge + 0.1, 0],
+      [tip(-1), ridge + 0.1, 0],
     );
-    build.face(roofMat, [q * roofX, y0, -roofZ], [q * roofX, y0, roofZ], [q * r, ridge + 0.1, 0]);
-    build.box(2 * roofX, 0.16, 0.06, boards, 0, y0 - 0.17, q * roofZ);
-    build.box(0.06, 0.16, 2 * roofZ, boards, q * roofX, y0 - 0.17, 0);
-    build.box(2 * roofX, 0.09, 0.11, gutterMat, 0, y0 - 0.1, q * (roofZ + 0.07));
+    build.box(long, 0.16, 0.06, boards, middle, y0 - 0.17, q * roofZ);
+    build.box(long, 0.09, 0.11, gutterMat, middle, y0 - 0.1, q * (roofZ + 0.07));
+    if (openEnd == q) continue;
+    build.face(roofMat, [edge(q), y0, -roofZ], [edge(q), y0, roofZ], [tip(q), ridge + 0.1, 0]);
+    build.box(0.06, 0.16, 2 * roofZ, boards, edge(q), y0 - 0.17, 0);
   }
   // the town hall and other buildings that only borrow the roof have pipes of their own
   if (house.hash != null && !house.isOutbuilding)
     for (const q of [-1, 1]) addDownpipe(house, (q * length) / 2 - q * 0.05, q, y0 - 0.06);
-  build.box(2 * roofX - 0.1, 0.04, 2 * roofZ - 0.1, trim, 0, y0 - 0.16, 0);
-  build.box(2 * r + 0.2, 0.1, 0.24, roofMat, 0, ridge + 0.06, 0);
+  build.box(long - 0.1, 0.04, 2 * roofZ - 0.1, trim, middle, y0 - 0.16, 0);
+  build.box(tip(1) - tip(-1) + 0.2, 0.1, 0.24, roofMat, (tip(1) + tip(-1)) / 2, ridge + 0.06, 0);
 }
 
 /**
