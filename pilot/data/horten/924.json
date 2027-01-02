@@ -1,0 +1,117 @@
+{
+  "id": "HORTEN-924",
+  "title": "Friggs gate 18, kremhvitt hus",
+  "facts": [
+    "Kremhvitt hus med brunt saltak, slik fargefotoet fra 1960 viser",
+    "På fotoet sees arker",
+    "Målt i flyfotoet fra 1964 er huset omtrent 15,8 x 9,2 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002546. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nordvest, nordøst og sørvest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Friggs gate 18",
+  "property": "127/58",
+  "buildings": [
+    {
+      "box": [1101.5, 2818.9, 0.616, 15.8, 9.2, 4.0, 4.81],
+      "shape": "gable",
+      "wall": "#e6dfc8",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.0,
+        "wings": [
+          {
+            "from": -2.0,
+            "to": 2.0,
+            "out": 0.06,
+            "eave": 4.25,
+            "ridge": 4.66,
+            "shape": "gable",
+            "features": [["T", 0.5, 3.1, 0.95, 1.2]]
+          },
+          {
+            "from": 4.32,
+            "to": 8.32,
+            "out": 0.06,
+            "eave": 4.25,
+            "ridge": 4.66,
+            "shape": "gable",
+            "features": [["T", 0.5, 3.1, 0.95, 1.2]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.1, 1.85, 1.05, 1.35],
+          ["T", 0.3, 1.85, 1.05, 1.35],
+          ["T", 0.5, 1.85, 1.05, 1.35],
+          ["T", 0.7, 1.85, 1.05, 1.35],
+          ["T", 0.9, 1.85, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.12, 1.85, 1.05, 1.35],
+          ["T", 0.38, 1.85, 1.05, 1.35],
+          ["T", 0.62, 1.85, 1.05, 1.35],
+          ["T", 0.88, 1.85, 1.05, 1.35],
+          ["D", 0.5, 0.9, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.85, 1.05, 1.35],
+          ["T", 0.72, 1.85, 1.05, 1.35]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.85, 1.05, 1.35],
+          ["T", 0.72, 1.85, 1.05, 1.35]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [1086.2, 2819.0],
+          [1097.6, 2826.2]
+        ],
+        "boards",
+        0.9
+      ],
+      [
+        [
+          [1099.3, 2827.3],
+          [1103.1, 2829.7]
+        ],
+        "boards",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["appleInBloom", 1113.8, 2831.2, 3.6],
+      ["broadleaf", 1113.8, 2816.2, 5.5],
+      ["appleInBloom", 1108.8, 2829.2, 4.4]
+    ],
+    "bushes": [
+      ["bush", 1104.8, 2830.2, 1.1],
+      ["bush", 1091.8, 2831.2, 1.6],
+      ["bush", 1110.8, 2835.2, 1.6]
+    ]
+  },
+  "replaces": [[1103.3, 2820.4]]
+}
