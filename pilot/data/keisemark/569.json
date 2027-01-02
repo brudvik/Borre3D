@@ -1,0 +1,95 @@
+{
+  "id": "KEISEMARK-569",
+  "title": "Røreåsveien 7, lysegult hus",
+  "facts": [
+    "Lysegult hus med lysegrått saltak, slik fargefotoet fra juli 1960 viser",
+    "Målt i flyfotoet fra 1964 er huset omtrent 11,8 x 9,2 m, og dagens laserhøyder gir et møne 6,9 m over bakken"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 19. juli 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002462: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot sør og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Gjerdet mot veien. Fargefotoene viser slike ved nesten alle hagene, men akkurat hvordan det var her, er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Røreåsveien 7",
+  "property": "131/51",
+  "buildings": [
+    {
+      "box": [811.8, 4122.9, 1.321, 11.8, 9.2, 3.89, 6.93],
+      "shape": "gable",
+      "wall": "#e6d79c",
+      "roof": "#b9b8b0",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.6,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.12, 2.45, 1.05, 1.35],
+          ["T", 0.38, 2.45, 1.05, 1.35],
+          ["T", 0.62, 2.45, 1.05, 1.35],
+          ["T", 0.88, 2.45, 1.05, 1.35]
+        ],
+        "l-1": [
+          ["T", 0.17, 2.45, 1.05, 1.35],
+          ["T", 0.5, 2.45, 1.05, 1.35],
+          ["T", 0.83, 2.45, 1.05, 1.35],
+          ["D", 0.67, 1.5, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.5, 2.45, 1.05, 1.35],
+          ["T", 0.5, 4.41, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 2.45, 1.05, 1.35],
+          ["T", 0.72, 2.45, 1.05, 1.35],
+          ["T", 0.28, 4.02, 0.95, 1.15],
+          ["T", 0.72, 4.02, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "fences": [
+      [
+        [
+          [798.5, 4114.1],
+          [805.8, 4112.4]
+        ],
+        "pickets",
+        0.9
+      ],
+      [
+        [
+          [807.8, 4111.9],
+          [819.5, 4109.2]
+        ],
+        "pickets",
+        0.9
+      ]
+    ],
+    "trees": [
+      ["fruit", 806.1, 4130.2, 4.5],
+      ["appleInBloom", 821.1, 4122.2, 4.0],
+      ["appleInBloom", 810.1, 4132.2, 3.4],
+      ["fruit", 823.1, 4119.2, 4.1],
+      ["appleInBloom", 816.1, 4133.2, 3.8],
+      ["fruit", 825.1, 4132.2, 3.8]
+    ],
+    "bushes": [["bush", 821.1, 4116.2, 1.1]]
+  },
+  "replaces": [[814.6, 4123.2]]
+}
