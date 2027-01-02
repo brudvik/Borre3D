@@ -1,0 +1,74 @@
+{
+  "id": "KEISEMARK-499",
+  "title": "Uthuslengen ved Ollebakken 18",
+  "facts": [
+    "Bygningen sees ovenfra i flyfotoet fra 1964, med mørkt saltak",
+    "Målt i flyfotoet fra 1964 er huset omtrent 27,0 x 9,0 m",
+    "Huset er borte i dag"
+  ],
+  "sources": ["Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage"],
+  "missing": [
+    "Hvem som holdt til her",
+    "Når huset ble bygd",
+    "Vegger, vinduer, dører og farger. Bare taket sees på flyfotoet, resten er antatt etter nabohusene",
+    "Høyden på huset. Den er anslått",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er antatt. Flyfotoet fra 1964 er i svart-hvitt",
+  "buildings": [
+    {
+      "box": [1395.3, 4210.7, -0.506, 27.0, 9.0, 3.6, 7.0],
+      "shape": "gable",
+      "wall": "#8a6b4c",
+      "roof": "#54464a",
+      "isOld": true,
+      "parts": {
+        "chimneys": [],
+        "plinth": 0.82,
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["L", 0.2, 0.1, 2.4, 2.1],
+          ["L", 0.5, 0.1, 2.4, 2.1],
+          ["L", 0.8, 0.1, 2.4, 2.1]
+        ],
+        "l-1": [
+          ["T", 0.06, 1.67, 1.05, 1.35],
+          ["T", 0.19, 1.67, 1.05, 1.35],
+          ["T", 0.31, 1.67, 1.05, 1.35],
+          ["T", 0.44, 1.67, 1.05, 1.35],
+          ["T", 0.56, 1.67, 1.05, 1.35],
+          ["T", 0.69, 1.67, 1.05, 1.35],
+          ["T", 0.81, 1.67, 1.05, 1.35],
+          ["T", 0.94, 1.67, 1.05, 1.35],
+          ["D", 0.5, 0.72, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.28, 1.67, 1.05, 1.35],
+          ["T", 0.72, 1.67, 1.05, 1.35],
+          ["T", 0.28, 3.88, 0.95, 1.15],
+          ["T", 0.72, 3.88, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.67, 1.05, 1.35],
+          ["T", 0.72, 1.67, 1.05, 1.35],
+          ["T", 0.28, 3.88, 0.95, 1.15],
+          ["T", 0.72, 3.88, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["appleInBloom", 1381.6, 4221.0, 3.1],
+      ["fruit", 1410.6, 4200.0, 4.4],
+      ["fruit", 1402.6, 4222.0, 4.4],
+      ["fruit", 1413.6, 4204.0, 3.4],
+      ["fruit", 1406.6, 4222.0, 4.4]
+    ]
+  },
+  "replaces": [[1393.0, 4211.0]]
+}
