@@ -22,7 +22,7 @@ const FOLDERS = {
   'pilot/data/adal': ['ADAL', [-3400, -3100, -500, 200]],
   'pilot/data/bastoy': ['BASTOY', [2700, -2850, 4640, 1000]],
   'pilot/data/borre': ['BORRE', [-3000, -2500, 2000, 5200]],
-  'pilot/data/falkensten': ['FALKENSTEN', [-3400, 5000, 700, 7600]],
+  'pilot/data/falkensten': ['FALKENSTEN', [-3400, 4800, 800, 7600]],
   'pilot/data/granly': ['GRANLY', [100, 1000, 800, 2100]],
   'pilot/data/horten': ['HORTEN', [100, 1600, 2600, 5200]],
   'pilot/data/islands': ['OYENE', [-1100, 5880, 2540, 7990]],
