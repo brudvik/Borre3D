@@ -1,8 +1,10 @@
 /**
- * @file The shore from Tveitan past Falkensten to Selvika: jetties, piers of stone, boats, and the dam at the works.
+ * @file The shore from Tveitan past Falkensten, Selvika and Apenes to Bankløkka: jetties, piers of stone, boats,
+ * and the dam at the works.
  *
- * Where they stand is in `shore-places.js`. The long pier at Sølvkronen has a deck of concrete on a fill of stone, and
- * the jetties are narrow, pale lines with shadows of piles. How high they are is assumed.
+ * Where they stand is in `shore-places.js` and `apenes-bay-places.js`. The long pier at Sølvkronen
+ * has a deck of concrete on a fill of stone, and the jetties are narrow, pale lines with shadows of piles. How high
+ * they are is assumed.
  */
 import { driveQuayPiles, layQuayDeck } from '../bastoy/quay-decks.js';
 import { createBuilder } from '../core/builder.js';
@@ -14,6 +16,7 @@ import { lineBetween } from '../horten/canal-moorings.js';
 import { launchBoats, placeTrestles } from '../landmarks/harbour-boats.js';
 import { tipStonePier } from '../landmarks/south-shore.js';
 import { STONE } from '../shading/masonry.js';
+import { BAY_BEACHED, BAY_BOATS, BAY_JETTIES, BAY_PIERS } from './apenes-bay-places.js';
 import {
   BEACHED_BOATS,
   MILL_DAM,
@@ -35,7 +38,7 @@ const SEA_CONCRETE = paint('#b3aea1', { kind: STONE.concrete });
  * @param {Map} parts - geometries by material
  */
 function buildPlankJetties(parts) {
-  for (const [land, sea, wide] of PLANK_JETTIES) {
+  for (const [land, sea, wide] of [...PLANK_JETTIES, ...BAY_JETTIES]) {
     const { x, y, angle, long } = lineBetween([land, sea]);
     const build = createBuilder(x, y, 0, angle, parts);
     const area = [-long / 2, long / 2, -wide / 2, wide / 2];
@@ -85,8 +88,9 @@ export function buildFalkenstenShore() {
   buildPlankJetties(parts);
   castSilverPier(parts);
   castMillDam(parts);
-  placeTrestles(BEACHED_BOATS, parts);
+  const ashore = [...BEACHED_BOATS, ...BAY_BEACHED];
+  placeTrestles(ashore, parts);
   createBuilder(0, 0, 0, 0, parts).finish();
-  for (const pier of [...TIPPED_PIERS, SILVER_PIER.root]) tipStonePier(pier);
-  launchBoats(SHORE_BOATS, BEACHED_BOATS);
+  for (const pier of [...TIPPED_PIERS, ...BAY_PIERS, SILVER_PIER.root]) tipStonePier(pier);
+  launchBoats([...SHORE_BOATS, ...BAY_BOATS], ashore);
 }
