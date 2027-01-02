@@ -10,7 +10,7 @@ import { canvasTexture, paint, standardMaterial } from '../core/materials.js';
 import { groundHeight } from '../core/terrain.js';
 import { sharedTile } from '../houses/house-types.js';
 import { parkBicycleRows } from '../outdoors/bicycles.js';
-import { PLAIN_PANE } from './phone-boxes.js';
+import { parkMoped } from './moped.js';
 
 /** The flagpoles: metres east and north, and height. The third stood before the police station. */
 const SQUARE_POLES = [
@@ -19,10 +19,27 @@ const SQUARE_POLES = [
   [1771.5, 3707.5, 9],
 ];
 
-/** The rail for bicycles along the kerb: both ends. */
-const BICYCLE_RAIL = [
-  [1729.1, 3733.3],
-  [1733.3, 3729.7],
+/**
+ * The rails for bicycles along the kerb: both ends. The second, and the mopeds beside the fountain, are in a photo of
+ * the savings bank from 1964, which the card HORTEN-063 names.
+ */
+const BICYCLE_RAILS = [
+  [
+    [1729.1, 3733.3],
+    [1733.3, 3729.7],
+  ],
+  [
+    [1708.6, 3749.1],
+    [1713.9, 3744.7],
+  ],
+];
+
+/** The mopeds: metres east and north, direction in radians, colour, and whether it is packed for a trip. */
+const SQUARE_MOPEDS = [
+  [1726.9, 3734.6, 0.75, '#7c2b26', true],
+  [1716.4, 3739.9, 0.9, '#2f5546', false],
+  [1717.05, 3739.4, 0.84, '#8f9a9c', false],
+  [1717.7, 3738.9, 0.93, '#23272e', true],
 ];
 
 /** Bicycles outside the shops by Torget: both ends of each row. */
@@ -60,15 +77,18 @@ function raiseSquarePoles() {
   }
 }
 
-/** The rail: a pipe on four legs, with bicycles on both sides of it. */
-function parkByTheRail() {
-  const [from, to] = BICYCLE_RAIL;
+/**
+ * A rail: two pipes on four legs.
+ *
+ * @param {number[][]} ends - metres east and north of both ends
+ */
+function raiseBicycleRail([from, to]) {
   const [dx, dy] = [to[0] - from[0], to[1] - from[1]];
   const long = Math.hypot(dx, dy);
   const white = paint('#dddad0', { roughness: 0.5 });
   const aside = [-dy / long, dx / long].map((part) => part * -0.62);
-  const ends = [from, to].map(([x, y]) => [x + aside[0], y + aside[1]]);
-  const middle = [(ends[0][0] + ends[1][0]) / 2, (ends[0][1] + ends[1][1]) / 2];
+  const stands = [from, to].map(([x, y]) => [x + aside[0], y + aside[1]]);
+  const middle = [(stands[0][0] + stands[1][0]) / 2, (stands[0][1] + stands[1][1]) / 2];
   const build = startOnSquare(...middle, Math.atan2(dy, dx));
   const [cos, sin] = [dx / long, dy / long];
   for (const high of [0.28, 0.52]) {
@@ -80,7 +100,6 @@ function parkByTheRail() {
     const low = groundHeight(middle[0] + cos * X, middle[1] + sin * X) - groundHeight(...middle);
     build.add(new THREE.CylinderGeometry(0.028, 0.028, 0.8, 8), white, X, 0.14 + low / 2, 0);
   }
-  parkBicycleRows([BICYCLE_RAIL, ...SHOP_BICYCLES]);
 }
 
 /** Three round labels above each other, as in the postcard. What they said cannot be read. */
@@ -120,71 +139,14 @@ function hangPostedCase() {
   build.box(0.26, 0.035, 0.01, paint('#0e1512'), 0, 1.77, -0.152);
 }
 
-/** The moped, with a tall windscreen, a cover for the legs and bags at the back. */
-function parkMoped() {
-  const build = startOnSquare(1726.9, 3734.6, 0.75);
-  const rubber = paint('#1b1b1b', { roughness: 0.8 });
-  const red = paint('#7c2b26', { roughness: 0.35 });
-  const steel = paint('#b9bcbd', { roughness: 0.3, metalness: 0.6 });
-  const canvas = paint('#4f5148', { roughness: 0.9, side: 2 });
-  const rod = (from, to, radius, material) => {
-    const [a, b] = [from, to].map((point) => new THREE.Vector3(...point));
-    const along = b.clone().sub(a);
-    const turn = new THREE.Quaternion().setFromUnitVectors(
-      new THREE.Vector3(0, 1, 0),
-      along.clone().normalize(),
-    );
-    const shape = new THREE.CylinderGeometry(radius, radius, along.length(), 8);
-    const [X, Y, Z] = a.add(b).multiplyScalar(0.5).toArray();
-    build.add(shape.applyMatrix4(new THREE.Matrix4().makeRotationFromQuaternion(turn)), material, X, Y, Z);
-  };
-  for (const X of [-0.58, 0.58]) {
-    build.add(new THREE.TorusGeometry(0.26, 0.035, 8, 24), rubber, X, 0.3, 0);
-    build.add(new THREE.TorusGeometry(0.225, 0.012, 6, 24), steel, X, 0.3, 0);
-    build.add(new THREE.CylinderGeometry(0.06, 0.06, 0.09, 12).rotateX(Math.PI / 2), steel, X, 0.3, 0);
-    for (let i = 0; i < 6; i++) build.box(0.006, 0.44, 0.006, steel, X, 0.08, 0, 0, 0, (i * Math.PI) / 6);
-    build.add(new THREE.TorusGeometry(0.31, 0.03, 5, 14, Math.PI * 0.75).rotateZ(0.4), red, X, 0.3, 0);
-  }
-  for (const side of [-0.055, 0.055]) {
-    rod([0.58, 0.3, side], [0.4, 0.86, side], 0.018, steel);
-    rod([-0.58, 0.3, side], [-0.2, 0.42, side], 0.018, red);
-    rod([-0.58, 0.3, side], [-0.34, 0.7, side], 0.014, red);
-  }
-  rod([0.41, 0.8, 0], [-0.02, 0.4, 0], 0.035, red);
-  rod([-0.02, 0.4, 0], [-0.3, 0.72, 0], 0.03, red);
-  rod([0.4, 0.84, 0], [0.34, 1, 0], 0.02, steel);
-  rod([0.3, 1, -0.3], [0.3, 1, 0.3], 0.014, steel);
-  build.add(new THREE.SphereGeometry(0.14, 14, 10).scale(1.5, 0.75, 0.75), red, 0.14, 0.72, 0);
-  build.add(new THREE.SphereGeometry(0.075, 12, 8), steel, 0.47, 0.88, 0);
-  build.box(0.2, 0.2, 0.17, steel, -0.05, 0.24, 0);
-  build.add(new THREE.SphereGeometry(0.13, 12, 8).scale(1.25, 0.45, 1), rubber, -0.3, 0.8, 0);
-  build.box(0.36, 0.02, 0.2, steel, -0.62, 0.66, 0);
-  for (const side of [-1, 1]) {
-    build.box(0.38, 0.3, 0.13, canvas, -0.62, 0.38, side * 0.18);
-    build.box(0.4, 0.09, 0.15, paint('#5f6156'), -0.62, 0.62, side * 0.18);
-    // the cover for the legs, and the grips
-    build.box(0.02, 0.46, 0.3, canvas, 0.41, 0.52, side * 0.2, 0, side * 0.35, 0.22);
-    build.add(
-      new THREE.CylinderGeometry(0.018, 0.018, 0.12, 8).rotateX(Math.PI / 2),
-      rubber,
-      0.3,
-      1,
-      side * 0.3,
-    );
-  }
-  // the windscreen, clear above and canvas below
-  build.box(0.014, 0.42, 0.56, PLAIN_PANE, 0.33, 1.1, 0, 0, 0, 0.16);
-  build.box(0.02, 0.24, 0.6, canvas, 0.39, 0.88, 0, 0, 0, 0.16);
-  rod([0.1, 0.26, 0.08], [0, 0.01, 0.24], 0.012, steel);
-  build.obstruct(0, 0, 0.95, 0.4);
-}
-
 /**
  * Sets up all of it.
  */
 export function furnishSquare() {
   raiseSquarePoles();
-  parkByTheRail();
+  BICYCLE_RAILS.forEach(raiseBicycleRail);
+  parkBicycleRows([...BICYCLE_RAILS, ...SHOP_BICYCLES]);
   hangPostedCase();
-  parkMoped();
+  for (const [x, y, angle, colour, isPacked] of SQUARE_MOPEDS)
+    parkMoped(startOnSquare(x, y, angle), colour, isPacked);
 }
