@@ -1,0 +1,69 @@
+{
+  "id": "HORTEN-648",
+  "title": "Rørestrand Camping",
+  "from": "1957",
+  "facts": [
+    "Campingplassen til Norges Automobil-Forbund, avdeling Nordre Vestfold. Den ble innviet i juni 1957, og byggmester Harald Braathen var bestyrer",
+    "Våren 1963 ble plassen pusset opp. Den fikk et nytt og større hus med dusjer, toaletter, vaskerom og strykerom, og en ny salgskiosk ved siden av trafokiosken. Den gamle kiosken ble vaktstue",
+    "Kiosken solgte is, brus og ukeblader under et tak som stakk ut over disken. Slik er den på et fargefoto fra 1966",
+    "Plassen hadde også hytter til leie. I 1963 var de fleste leid bort til langt ut på sommeren",
+    "Flyfotoet fra 18. mai 1964 viser ingen telt. Sesongen hadde ikke begynt ennå, og den våren ble det arbeidet med en ny vei og en ny planovergang ved plassen"
+  ],
+  "sources": [
+    "Gjengangeren 19. juli 1957, 28. juni 1958, 24. juli 1961, 10. mai 1963, s. 8 og 25. mars 1964, s. 1 (Nasjonalbiblioteket)",
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plassen til de tre husene",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002489: trafokiosken, veiene og et enslig telt på jordet, https://www.nb.no/items/910b2d92062658d399b393d24c18c9f5",
+    "Fargefoto av campingplassen fra 1966, gjengitt av «Horten før og nå»: kiosken, gjerdet, oljefatene, bordene og skiltene"
+  ],
+  "missing": [
+    "Hvor utleiehyttene og den gamle kiosken sto etter ombyggingen. De er ikke tegnet",
+    "Om gjerdet, oljefatene, bordet og skiltene fra fotoet i 1966 sto der alt i mai 1964. Det er antatt",
+    "Veggene og fargene på huset med dusjer og toaletter. De er antatt"
+  ],
+  "basis": "photo",
+  "colours": "Kiosken er gul og brun med rødbrunt tak, etter fotoet fra 1966. Trafokiosken er kremgul, etter fotoet fra 1960",
+  "buildings": [
+    {
+      "box": [1145.2, 1694.7, 0.87, 7, 5.7, 2.3, 3.1],
+      "shape": "gable",
+      "wall": "#e0c065",
+      "roof": "#8a4a3c",
+      "drawn": "near"
+    },
+    {
+      "box": [1145.4, 1702.3, 0.87, 3.4, 3.2, 3.5, 3.9],
+      "shape": "lean",
+      "wall": "#ddd7bb",
+      "roof": "#3f3c42",
+      "isOutbuilding": true,
+      "parts": { "boarded": false, "plinth": 0.1, "chimneys": [] },
+      "walls": { "l1": [], "l-1": [["X", 0.5, 0.1, 1.1, 2.1, "#4f5a52"]], "g1": [], "g-1": [] }
+    },
+    {
+      "box": [1129.8, 1668.6, -0.613, 10, 5.2, 2.5, 3.6],
+      "shape": "gable",
+      "wall": "#e7e2d0",
+      "roof": "#b9b6ac",
+      "parts": { "boarded": true, "plinth": 0.25, "chimneys": [] },
+      "walls": {
+        "l1": [
+          ["k", 0.1, 1.6, 0.9, 0.5],
+          ["k", 0.3, 1.6, 0.9, 0.5],
+          ["k", 0.5, 1.6, 0.9, 0.5],
+          ["k", 0.7, 1.6, 0.9, 0.5],
+          ["k", 0.9, 1.6, 0.9, 0.5]
+        ],
+        "l-1": [
+          ["D", 0.12, 0.1],
+          ["k", 0.28, 1.6, 0.9, 0.5],
+          ["D", 0.44, 0.1],
+          ["k", 0.58, 1.6, 0.9, 0.5],
+          ["D", 0.74, 0.1],
+          ["k", 0.9, 1.6, 0.9, 0.5]
+        ],
+        "g1": [["F", 0.5, 1.1, 1.1, 1]],
+        "g-1": [["k", 0.5, 1.6, 0.9, 0.5]]
+      }
+    }
+  ]
+}

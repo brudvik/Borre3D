@@ -46,3 +46,16 @@ straight line out from the shore north of the harbour is in the photo of 1964, b
 - What the yellow shed by the crossing was for, and where the name of the halt stood. No photo shows a board with the name.
 - The colour of houses that were built between 1960 and 1964.
 - Names of people who may be living are left out, also where the sources have them.
+
+## The campsite (HORTEN-648)
+
+- Gjengangeren, 19 July 1957, 28 June 1958, 24 July 1961, 10 May 1963, p. 8, and 25 March 1964, p. 1. The one of 1963 tells
+  that the old washhouse was to be replaced by a larger one below it, the three upper cabins moved, the old kiosk made into
+  a room for the watchman, and a new kiosk built beside the transformer.
+- The photo of 1964 has the new washhouse with its light roof, the dark roof of the transformer, and the shadow of the
+  kiosk beside it. The transformer is at the left edge of 002489 from 1960, cream with a dark roof.
+- A colour photo of 1966 from «Horten før og nå» shows the kiosk, the fence, the oil drums, the signs and the tables. The
+  place of the camera was worked out from the size of the kiosk and the direction to the red house at Rørestrand.
+- **Assumed:** that the loose things of 1966 stood there in May 1964, and the walls of the washhouse. No source tells where
+  the cabins and the old kiosk stood after 1963, so they are left out. The photo of 1964 shows no tents.
+- The track into the campsite was drawn through the place of the kiosk. It was moved to where the photo of 1964 has it.
