@@ -1,0 +1,108 @@
+{
+  "id": "HORTEN-900",
+  "title": "Framveien 13, hvitt hus",
+  "facts": [
+    "Hvitt hus med brunt saltak, slik fargefotoet fra 1960 viser",
+    "På fotoet sees arker, glassveranda og utbygg med altan på taket",
+    "Målt i flyfotoet fra 1964 er huset omtrent 11,2 x 9,8 m"
+  ],
+  "sources": [
+    "Loddrett flyfoto 18. mai 1964 (©norgeibilder.no): plass, størrelse, tak og hage",
+    "Skråfoto i farger fra Widerøe, 1960 (Nasjonalbiblioteket, falt i det fri), nr. 002579. Katalogen sier 19. juli, men frukttrærne blomstrer, så det er nok fra mai eller juni: vegger, vinduer og farger",
+    "Omrisset av huset i dag (© OpenStreetMap-bidragsytere, ODbL)",
+    "Kartverkets laserhøyder fra vår tid: høyden på huset, som fremdeles står",
+    "Kartverkets adresseregister: dagens adresse"
+  ],
+  "missing": [
+    "Hvem som bodde i huset",
+    "Når huset ble bygd",
+    "Veggene mot nord og vest sees ikke på fargefotoet. Dører og vinduer der er antatt",
+    "Trær og busker i hagen er satt der flyfotoet er mørkt. Slagene er antatt: fargefotoene viser at mange hager hadde frukttrær i blomst"
+  ],
+  "basis": "photo",
+  "colours": "Fargene er fra Widerøes fargefoto",
+  "address": "Framveien 13",
+  "property": "28/19",
+  "buildings": [
+    {
+      "box": [510.0, 2502.4, -0.068, 11.2, 9.8, 4.0, 7.53],
+      "shape": "gable",
+      "wall": "#e9e8e2",
+      "roof": "#6f4b43",
+      "isOld": true,
+      "parts": {
+        "chimneys": [[0.0, 0, "brick"]],
+        "plinth": 1.0,
+        "wings": [
+          {
+            "from": -5.92,
+            "to": -1.92,
+            "out": 0.06,
+            "eave": 4.25,
+            "ridge": 6.35,
+            "shape": "gable",
+            "features": [["T", 0.5, 3.1, 0.95, 1.2]]
+          },
+          {
+            "from": 0.24,
+            "to": 4.24,
+            "out": 0.06,
+            "eave": 4.25,
+            "ridge": 6.35,
+            "shape": "gable",
+            "features": [["T", 0.5, 3.1, 0.95, 1.2]]
+          }
+        ],
+        "annexes": [
+          {
+            "face": "l",
+            "from": -5.6,
+            "to": -1.6,
+            "out": 1.5,
+            "high": 3.75,
+            "low": 3.75,
+            "roof": "deck",
+            "features": [["V", 0.5, 1.8, 3.2, 1.3]]
+          }
+        ],
+        "boarded": true,
+        "wallKind": 2
+      },
+      "walls": {
+        "l1": [
+          ["T", 0.5, 1.85, 1.05, 1.35],
+          ["T", 0.83, 1.85, 1.05, 1.35],
+          ["D", 0.15, 3.85, 0.85, 2.0]
+        ],
+        "l-1": [
+          ["T", 0.17, 1.85, 1.05, 1.35],
+          ["T", 0.5, 1.85, 1.05, 1.35],
+          ["T", 0.83, 1.85, 1.05, 1.35],
+          ["D", 0.67, 0.9, 0.95, 2.05]
+        ],
+        "g1": [
+          ["T", 0.5, 1.85, 1.05, 1.35],
+          ["T", 0.5, 4.5, 0.95, 1.15]
+        ],
+        "g-1": [
+          ["T", 0.28, 1.85, 1.05, 1.35],
+          ["T", 0.72, 1.85, 1.05, 1.35],
+          ["T", 0.28, 4.33, 0.95, 1.15],
+          ["T", 0.72, 4.33, 0.95, 1.15]
+        ]
+      }
+    }
+  ],
+  "garden": {
+    "trees": [
+      ["fruit", 503.3, 2515.7, 3.5],
+      ["appleInBloom", 501.3, 2512.7, 3.9],
+      ["appleInBloom", 504.3, 2510.7, 3.0],
+      ["appleInBloom", 513.3, 2513.7, 3.2],
+      ["fruit", 498.3, 2510.7, 4.3],
+      ["fruit", 522.3, 2510.7, 3.3]
+    ],
+    "bushes": [["bush", 510.3, 2515.7, 1.1]]
+  },
+  "replaces": [[509.8, 2502.7]]
+}
